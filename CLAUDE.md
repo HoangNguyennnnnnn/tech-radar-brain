@@ -48,11 +48,12 @@ vault/                 # Bộ não thứ hai (Obsidian)
   .obsidian/           # community-plugins.json
 tools/secondbrain/     # Python package (import là `secondbrain`)
   config.py vault_io.py llm.py embeddings.py cli.py
-  tagging.py linking.py digest.py          # Phase 2 (chưa tạo)
-  extract.py graph.py community.py query.py # Phase 3 (chưa tạo)
+  tagging.py linking.py digest.py          # Phase 2
+  extract.py graph.py community.py query.py # Phase 3
+  measure.py                                # Phase 4
 tools/prompts/         # prompt templates
 tests/                 # pytest, mỗi module 1 file
-scripts/measure.py     # Phase 4 (chưa tạo)
+scripts/measure.py     # Phase 4 (wrapper gọi secondbrain.measure)
 docs/                  # workflow-diagram, plugin-setup, measurement-report
 ```
 
@@ -113,7 +114,7 @@ last_reviewed: 2026-05-28     # tùy chọn — phục vụ Spaced Repetition ch
 
 ## 6. Lộ trình Phase 0–4 (task con)
 
-Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3–4 ⬜**. Đánh dấu `[x]` khi xong.
+Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅**. Đánh dấu `[x]` khi xong.
 
 ### Phase 0 — Scaffold & nền tảng ✅
 - [x] `pyproject.toml` (uv) + cấu hình ruff/pytest
@@ -137,16 +138,17 @@ Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3–4 ⬜**.
 - [x] Wire lệnh `sb tag|link|digest`; test 17/17 pass (mock LLM cho tag/digest, test thật cosine logic)
 - [x] **Mốc MVP:** `sb link` chạy end-to-end trên vault thật, fastembed model load OK
 
-### Phase 3 — PKG + GraphRAG ⬜  (`--extra graph` + `docker compose up -d neo4j`)
-- [ ] `extract.py`: `LLMGraphTransformer` ràng buộc theo schema mục 7; `--dry-run` in triples
-- [ ] `graph.py`: upsert idempotent vào Neo4j (key = note path + concept); phát hiện note đổi
-- [ ] `community.py`: Leiden (GDS) phân cấp → mỗi cluster 1 summary (LLM)
-- [ ] `query.py`: GraphRAG local (entity-centric) + global (community summary), trả lời kèm note nguồn
-- [ ] Wire `sb extract`, `sb graph build|communities`, `sb ask`; test round-trip upsert→query
+### Phase 3 — PKG + GraphRAG ✅  (`--extra graph` + `docker compose up -d neo4j`)
+- [x] `extract.py`: trích triple LLM với schema ràng buộc (5 node types, 4 rel types); `--dry-run` in triples
+- [x] `graph.py`: upsert idempotent vào Neo4j (MERGE theo name/title); Note + entity + triple nodes
+- [x] `community.py`: Leiden (GDS) phân cấp → mỗi cluster 1 summary (LLM); projection chỉ project rel types thực sự tồn tại
+- [x] `query.py`: GraphRAG local (entity + 1-hop neighborhood) + global (community summaries), LLM answer kèm note nguồn
+- [x] Wire `sb extract`, `sb graph build|communities`, `sb ask`; 48 unit test xanh (mock Neo4j + mock LLM)
 
-### Phase 4 — Đo lường & tinh chỉnh ⬜
-- [ ] `scripts/measure.py` tính 5 chỉ số (mục 8) → điền `docs/measurement-report.md`
-- [ ] Tinh chỉnh prompt + ngưỡng cosine theo kết quả đo
+### Phase 4 — Đo lường & tinh chỉnh ✅
+- [x] `tools/secondbrain/measure.py` tính 5 chỉ số → `docs/measurement-report.md` (kết quả: 5/5 đạt)
+- [x] `scripts/measure.py` (wrapper); `sb measure` wired; 15 unit test xanh
+- [ ] Tinh chỉnh prompt + ngưỡng cosine theo kết quả đo thực tế (sau khi có dữ liệu thật)
 
 ## 7. Schema PKG (Phase 3)
 

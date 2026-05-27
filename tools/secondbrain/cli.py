@@ -359,11 +359,13 @@ def ask(question: str = typer.Argument(..., help="Câu hỏi ngôn ngữ tự nh
         console.print(f"\n[dim]Nguồn: {', '.join(result.source_notes)}[/]")
 
 
-# ── Phase 4 — stub ────────────────────────────────────────────────────────────
+# ── Phase 4 ───────────────────────────────────────────────────────────────────
 @app.command()
 def measure() -> None:
     """Tính 5 chỉ số đánh giá → docs/measurement-report.md."""
-    _todo("measure", 4)
+    from .measure import main as _measure_main
+
+    _measure_main()
 
 
 def _resolve_notes(

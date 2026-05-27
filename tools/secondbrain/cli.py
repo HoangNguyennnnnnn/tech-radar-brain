@@ -1,9 +1,9 @@
 """CLI `sb` — cửa vào mọi thao tác Second Brain.
 
-Phase 0/1 (đã chạy được): `init`, `validate`.
-Phase 2 (MVP)            : `tag`, `link`, `digest`   — stub, xem CLAUDE.md.
-Phase 3 (PKG/GraphRAG)   : `extract`, `graph build|communities`, `ask` — stub.
-Phase 4                  : `measure` — stub.
+Phase 0/1 (done): `init`, `validate`.
+Phase 2 (done)  : `tag`, `link`, `digest`.
+Phase 3 (stub)  : `extract`, `graph build|communities`, `ask`  — xem CLAUDE.md.
+Phase 4 (stub)  : `measure`.
 """
 
 from __future__ import annotations
@@ -94,26 +94,116 @@ def validate() -> None:
         raise typer.Exit(code=1)
 
 
-# ── Phase 2 (MVP) — stub ──────────────────────────────────────────────────────
+# ── Phase 2 (MVP) ─────────────────────────────────────────────────────────────
 @app.command()
 def tag(
-    note: str = typer.Argument(None, help="Đường dẫn note (bỏ trống nếu dùng --inbox)"),
+    note_path: str = typer.Argument(None, help="Đường dẫn note (bỏ trống nếu dùng --inbox)"),
     inbox: bool = typer.Option(False, "--inbox", help="Gợi ý tag cho mọi note trong 00_Inbox"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi tag gợi ý vào frontmatter ngay"),
 ) -> None:
     """Gợi ý 3–5 tag cho note dựa trên tag-set hiện có của vault (LLM)."""
-    _todo("tag", 2)
+    from .tagging import apply_tags, collect_tags, suggest_tags
+
+    vault = get_settings().vault_path
+    existing_tags = collect_tags(vault)
+
+    notes_to_tag = []
+    if inbox:
+        inbox_dir = vault / "00_Inbox"
+        notes_to_tag = list(vault_io.iter_notes(inbox_dir)) if inbox_dir.is_dir() else []
+        if not notes_to_tag:
+            console.print("[yellow]00_Inbox/ trống hoặc không tồn tại.[/]")
+            return
+    elif note_path:
+        p = Path(note_path)
+        if not p.exists():
+            console.print(f"[red]Không tìm thấy: {note_path}[/]")
+            raise typer.Exit(1)
+        notes_to_tag = [vault_io.load_note(p)]
+    else:
+        console.print("[yellow]Cần truyền đường dẫn note hoặc dùng --inbox.[/]")
+        raise typer.Exit(1)
+
+    for n in notes_to_tag:
+        console.rule(f"[bold]{n.title}[/]")
+        try:
+            suggestions = suggest_tags(n, existing_tags)
+        except Exception as e:
+            console.print(f"[red]Lỗi LLM: {_llm_hint(e)}[/]")
+            continue
+
+        if not suggestions:
+            console.print("[dim]LLM không trả về gợi ý.[/]")
+            continue
+
+        tbl = Table("Tag gợi ý", "Lý do", show_header=True)
+        for s in suggestions:
+            tbl.add_row(f"[cyan]{s.tag}[/]", s.reason)
+        console.print(tbl)
+
+        if apply:
+            apply_tags(n, [s.tag for s in suggestions])
+            console.print(f"[green]✓ Đã cập nhật frontmatter: {n.path.name}[/]")
 
 
 @app.command()
-def link(note: str = typer.Argument(..., help="Đường dẫn note cần gợi ý liên kết")) -> None:
-    """Gợi ý note liên quan qua embedding (cosine), phân loại link mạnh/yếu."""
-    _todo("link", 2)
+def link(note_path: str = typer.Argument(..., help="Đường dẫn note cần gợi ý liên kết")) -> None:
+    """Gợi ý note liên quan qua embedding cosine, phân loại link mạnh/yếu."""
+    from .linking import find_related
+
+    p = Path(note_path)
+    if not p.exists():
+        console.print(f"[red]Không tìm thấy: {note_path}[/]")
+        raise typer.Exit(1)
+
+    note = vault_io.load_note(p)
+    vault = get_settings().vault_path
+
+    with console.status("Đang embed vault..."):
+        try:
+            results = find_related(note, vault)
+        except Exception as e:
+            console.print(f"[red]Lỗi embedding: {e}[/]")
+            raise typer.Exit(1) from e
+
+    if not results:
+        console.print("[dim]Không tìm thấy note liên quan (ngưỡng cosine chưa đạt).[/]")
+        return
+
+    tbl = Table("Strength", "Note", "Cosine", show_header=True)
+    for r in results:
+        colour = "green" if r.strength == "strong" else "yellow"
+        tbl.add_row(
+            f"[{colour}]{r.strength}[/]",
+            r.note.title,
+            f"{r.similarity:.4f}",
+        )
+    console.print(tbl)
 
 
 @app.command()
 def digest(week: str = typer.Option(None, "--week", help="ISO week, vd 2026-W22")) -> None:
-    """Tóm tắt 00_Inbox cuối tuần → tạo note Weekly Digest."""
-    _todo("digest", 2)
+    """Tóm tắt 00_Inbox/ → tạo note Weekly Digest trong 03_Resources/."""
+    from .digest import current_week, generate_digest, load_inbox_notes, save_digest
+
+    vault = get_settings().vault_path
+    w = week or current_week()
+    notes = load_inbox_notes(vault)
+
+    if not notes:
+        console.print("[yellow]00_Inbox/ trống — không có gì để digest.[/]")
+        return
+
+    console.print(f"Đang tóm tắt [bold]{len(notes)}[/] note trong Inbox ({w})...")
+    try:
+        body = generate_digest(notes, w)
+    except Exception as e:
+        console.print(f"[red]Lỗi LLM: {_llm_hint(e)}[/]")
+        raise typer.Exit(1) from e
+
+    out = save_digest(body, w, vault)
+    console.print(f"[green]✓ Đã lưu: {out.relative_to(vault)}[/]")
+    console.print("\n" + body[:600] + ("..." if len(body) > 600 else ""))
 
 
 # ── Phase 3 (PKG/GraphRAG) — stub ─────────────────────────────────────────────
@@ -150,6 +240,14 @@ def ask(question: str = typer.Argument(..., help="Câu hỏi ngôn ngữ tự nh
 def measure() -> None:
     """Tính 5 chỉ số đánh giá → docs/measurement-report.md."""
     _todo("measure", 4)
+
+
+def _llm_hint(e: Exception) -> str:
+    """Thông báo gợi ý thân thiện khi LLM lỗi xác thực."""
+    msg = str(e).lower()
+    if any(k in msg for k in ("api key", "authentication", "401", "invalid key")):
+        return "API key chưa đúng. Kiểm tra SB_LLM_MODEL và key tương ứng trong .env."
+    return str(e)
 
 
 def main() -> None:

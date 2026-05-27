@@ -1,0 +1,16 @@
+Bạn là trợ lý tổng kết kiến thức. Dưới đây là các ghi chú trong Inbox tuần {week}. Hãy viết bản tóm tắt tuần (Weekly Digest) súc tích, hữu ích.
+
+=== CÁC GHI CHÚ TRONG INBOX ===
+{notes_content}
+
+=== YÊU CẦU ===
+Viết nội dung markdown theo cấu trúc sau (không có YAML frontmatter, không lặp lại tiêu đề):
+
+## Tóm tắt Inbox tuần này
+[3-5 bullet points về chủ đề chính đã ghi lại]
+
+## Note mới đáng chú ý
+[2-3 ý tưởng / note nổi bật nhất; dùng [[TenNote]] nếu biết tên chính xác]
+
+## Cần xử lý tuần sau
+- [ ] [Các việc hoặc câu hỏi còn dang dở, rút ra từ các note]

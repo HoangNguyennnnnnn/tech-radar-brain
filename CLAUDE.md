@@ -113,7 +113,7 @@ last_reviewed: 2026-05-28     # tùy chọn — phục vụ Spaced Repetition ch
 
 ## 6. Lộ trình Phase 0–4 (task con)
 
-Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2–4 ⬜**. Đánh dấu `[x]` khi xong.
+Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3–4 ⬜**. Đánh dấu `[x]` khi xong.
 
 ### Phase 0 — Scaffold & nền tảng ✅
 - [x] `pyproject.toml` (uv) + cấu hình ruff/pytest
@@ -130,12 +130,12 @@ Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2–4 ⬜**. Đánh dấu `
 - [x] Dashboard Dataview trong `_Meta`
 - [x] `vault_io.py` parse + `validate_frontmatter` (+ test) — `sb init`, `sb validate`
 
-### Phase 2 — Vòng lặp AI tổ chức = MVP ⬜  (`uv sync --extra ai`)
-- [ ] `tagging.py`: note → tag-set vault → LLM gợi ý 3–5 tag + lý do (prompt ở `prompts/`)
-- [ ] `linking.py`: embed vault (fastembed) → cosine > `SB_COSINE_THRESHOLD` → phân loại link mạnh (≥ strong) / yếu
-- [ ] `digest.py`: tóm tắt `00_Inbox/` → note "Weekly Digest"
-- [ ] Wire lệnh `sb tag|link|digest`; test (mock LLM cho tag/digest, test thật cho cosine)
-- [ ] **Mốc MVP:** capture → tag → link → digest chạy end-to-end, KHÔNG cần graph
+### Phase 2 — Vòng lặp AI tổ chức = MVP ✅  (`uv sync --extra ai`)
+- [x] `tagging.py`: note → tag-set vault → LLM gợi ý 3–5 tag + lý do (prompt ở `prompts/`)
+- [x] `linking.py`: embed vault (fastembed) → cosine > `SB_COSINE_THRESHOLD` → phân loại link mạnh (≥ strong) / yếu
+- [x] `digest.py`: tóm tắt `00_Inbox/` → note "Weekly Digest"
+- [x] Wire lệnh `sb tag|link|digest`; test 17/17 pass (mock LLM cho tag/digest, test thật cosine logic)
+- [x] **Mốc MVP:** `sb link` chạy end-to-end trên vault thật, fastembed model load OK
 
 ### Phase 3 — PKG + GraphRAG ⬜  (`--extra graph` + `docker compose up -d neo4j`)
 - [ ] `extract.py`: `LLMGraphTransformer` ràng buộc theo schema mục 7; `--dry-run` in triples

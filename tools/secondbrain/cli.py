@@ -206,33 +206,157 @@ def digest(week: str = typer.Option(None, "--week", help="ISO week, vd 2026-W22"
     console.print("\n" + body[:600] + ("..." if len(body) > 600 else ""))
 
 
-# ── Phase 3 (PKG/GraphRAG) — stub ─────────────────────────────────────────────
+# ── Phase 3 (PKG / GraphRAG) ──────────────────────────────────────────────────
 @app.command()
 def extract(
-    note: str = typer.Argument(None),
+    note_path: str = typer.Argument(None, help="Đường dẫn note (bỏ trống nếu dùng --all)"),
     all_: bool = typer.Option(False, "--all", help="Trích cho toàn vault"),
-    dry_run: bool = typer.Option(False, "--dry-run", help="Chỉ in triples, không ghi DB"),
+    dry_run: bool = typer.Option(False, "--dry-run", help="Chỉ in triples, không ghi Neo4j"),
 ) -> None:
-    """Trích semantic triples từ note (LLMGraphTransformer)."""
-    _todo("extract", 3)
+    """Preview semantic triples của note (LLM). Dùng --dry-run để kiểm tra trước graph build."""
+    from .extract import ALLOWED_NODE_TYPES, ALLOWED_REL_TYPES, preview_triples
+
+    vault = get_settings().vault_path
+    notes = _resolve_notes(note_path, all_, vault)
+    if notes is None:
+        return
+
+    for n in notes:
+        console.rule(f"[bold]{n.title}[/]")
+        try:
+            triples = preview_triples(n)
+        except Exception as e:
+            console.print(f"[red]Lỗi LLM: {_llm_hint(e)}[/]")
+            continue
+        if not triples:
+            console.print("[dim]Không trích được triple nào.[/]")
+            continue
+        tbl = Table("Subj", "Subj Type", "Relation", "Obj", "Obj Type", show_header=True)
+        for t in triples:
+            valid = t.subject_type in ALLOWED_NODE_TYPES and t.relation in ALLOWED_REL_TYPES
+            colour = "green" if valid else "red"
+            tbl.add_row(t.subject, t.subject_type, f"[{colour}]{t.relation}[/]",
+                        t.object_, t.object_type)
+        console.print(tbl)
+        if not dry_run:
+            console.print("[dim](Dùng --dry-run để chỉ xem; `sb graph build` để ghi Neo4j.)[/]")
 
 
 @graph_app.command("build")
-def graph_build() -> None:
-    """Upsert triples vào Neo4j (idempotent)."""
-    _todo("graph build", 3)
+def graph_build(
+    note_path: str = typer.Argument(None, help="Đường dẫn note (bỏ trống nếu dùng --all)"),
+    all_: bool = typer.Option(False, "--all", help="Build graph cho toàn vault"),
+) -> None:
+    """Extract triples từ note(s) → upsert vào Neo4j (idempotent)."""
+    from rich.progress import track
+
+    from .extract import extract_triples
+    from .graph import ensure_constraints, get_session, upsert_note, upsert_triple
+
+    vault = get_settings().vault_path
+    notes = _resolve_notes(note_path, all_, vault)
+    if notes is None:
+        return
+
+    try:
+        with get_session() as session:
+            ensure_constraints(session)
+            total_triples = 0
+            for n in track(notes, description="Building graph..."):
+                upsert_note(session, n)
+                try:
+                    triples = extract_triples(n)
+                except Exception as e:
+                    console.print(f"[yellow]⚠ {n.title}: {_llm_hint(e)}[/]")
+                    continue
+                for t in triples:
+                    upsert_triple(session, t, n.title)
+                total_triples += len(triples)
+        console.print(
+            f"[green]✓ {len(notes)} note, {total_triples} triples → Neo4j[/]"
+        )
+    except Exception as e:
+        console.print(f"[red]Neo4j error: {e}[/]")
+        console.print("[dim]Kiểm tra `docker compose up -d neo4j` và .env (SB_NEO4J_*).[/]")
+        raise typer.Exit(1) from e
 
 
 @graph_app.command("communities")
 def graph_communities() -> None:
-    """Chạy Leiden community detection + sinh summary mỗi cluster."""
-    _todo("graph communities", 3)
+    """Chạy Leiden (GDS) + LLM sinh summary mỗi community → lưu vào Neo4j."""
+    from .community import (
+        build_gds_projection,
+        check_gds,
+        drop_gds_projection,
+        fetch_communities,
+        generate_summary,
+        run_leiden,
+        save_community_summaries,
+    )
+    from .graph import get_session
+
+    try:
+        with get_session() as session:
+            if not check_gds(session):
+                console.print("[red]Neo4j GDS plugin chưa cài. Kiểm tra docker-compose.yml.[/]")
+                raise typer.Exit(1)
+
+            with console.status("Tạo GDS graph projection..."):
+                info = build_gds_projection(session)
+            console.print(
+                f"Graph: {info['nodeCount']} nodes, {info['relationshipCount']} relationships"
+            )
+            if info["nodeCount"] == 0:
+                console.print("[yellow]Graph trống. Chạy `sb graph build --all` trước.[/]")
+                drop_gds_projection(session)
+                return
+
+            with console.status("Chạy Leiden algorithm..."):
+                n_communities = run_leiden(session)
+            console.print(f"Leiden phát hiện {n_communities} communities")
+
+            communities = fetch_communities(session)
+            console.print(f"Communities có > 1 node: {len(communities)}")
+
+            for c in communities:
+                with console.status(f"LLM sinh summary Community_{c.id}..."):
+                    try:
+                        c.summary = generate_summary(c)
+                    except Exception as e:
+                        c.summary = f"(lỗi LLM: {_llm_hint(e)})"
+
+            save_community_summaries(session, communities)
+            drop_gds_projection(session)
+
+        console.print(f"[green]✓ {len(communities)} community summaries đã lưu.[/]")
+        for c in communities[:3]:
+            console.print(f"\n[bold]Community_{c.id}[/] ({', '.join(c.member_names[:4])}...)")
+            console.print(c.summary)
+    except typer.Exit:
+        raise
+    except Exception as e:
+        console.print(f"[red]Lỗi: {e}[/]")
+        raise typer.Exit(1) from e
 
 
 @app.command()
 def ask(question: str = typer.Argument(..., help="Câu hỏi ngôn ngữ tự nhiên")) -> None:
-    """Hỏi-đáp GraphRAG (local + global search), trả lời kèm note nguồn."""
-    _todo("ask", 3)
+    """Hỏi-đáp GraphRAG (local entity search + global community summaries)."""
+    from .graph import get_session
+    from .query import ask as _ask
+
+    try:
+        with get_session() as session:
+            with console.status("Đang truy vấn Knowledge Graph..."):
+                result = _ask(question, session)
+    except Exception as e:
+        console.print(f"[red]Neo4j error: {e}[/]")
+        console.print("[dim]Kiểm tra `docker compose up -d neo4j` và SB_NEO4J_* trong .env.[/]")
+        raise typer.Exit(1) from e
+
+    console.print("\n" + result.answer)
+    if result.source_notes:
+        console.print(f"\n[dim]Nguồn: {', '.join(result.source_notes)}[/]")
 
 
 # ── Phase 4 — stub ────────────────────────────────────────────────────────────
@@ -240,6 +364,25 @@ def ask(question: str = typer.Argument(..., help="Câu hỏi ngôn ngữ tự nh
 def measure() -> None:
     """Tính 5 chỉ số đánh giá → docs/measurement-report.md."""
     _todo("measure", 4)
+
+
+def _resolve_notes(
+    note_path: str | None, all_: bool, vault: Path
+) -> list[vault_io.Note] | None:
+    """Trả về danh sách Note cần xử lý, hoặc None nếu thiếu tham số."""
+    if note_path:
+        p = Path(note_path)
+        if not p.exists():
+            console.print(f"[red]Không tìm thấy: {note_path}[/]")
+            return None
+        return [vault_io.load_note(p)]
+    if all_:
+        notes = list(vault_io.iter_notes(vault))
+        if not notes:
+            console.print("[yellow]Vault không có note nào.[/]")
+        return notes
+    console.print("[yellow]Cần truyền đường dẫn note hoặc dùng --all.[/]")
+    return None
 
 
 def _llm_hint(e: Exception) -> str:

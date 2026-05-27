@@ -1,0 +1,7 @@
+Dưới đây là một nhóm (community) các khái niệm liên quan từ Personal Knowledge Graph.
+
+THÀNH VIÊN TRONG NHÓM:
+{members}
+
+Hãy viết một đoạn tóm tắt ngắn (2-3 câu) mô tả chủ đề chung của nhóm này, bằng tiếng Việt.
+Chỉ trả về đoạn văn, không có tiêu đề hay bullet points.

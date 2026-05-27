@@ -1,0 +1,20 @@
+You are an expert knowledge extractor for a Personal Knowledge Graph. From the note below, extract meaningful semantic relationships between entities.
+
+ALLOWED ENTITY TYPES (use exactly): Concept, Project, Person, Event, Idea
+ALLOWED RELATION TYPES (use exactly): RELATES_TO, DERIVED_FROM, CONTRADICTS, SUPPORTS
+
+Rules:
+- Extract 3-10 relationships (skip if note has minimal content)
+- Entity names: short, precise (1-5 words), in the note's language
+- Prefer entity names that appear literally in the note content
+- description: ≤10 words explaining the relationship, in Vietnamese
+
+Note title: {title}
+Note content:
+{body}
+
+Return ONLY a JSON array — no other text:
+[
+  {{"subject": "RAG", "subject_type": "Concept", "relation": "RELATES_TO", "object": "Vector Embedding", "object_type": "Concept", "description": "RAG dùng embedding để truy hồi"}},
+  {{"subject": "GraphRAG", "subject_type": "Concept", "relation": "DERIVED_FROM", "object": "RAG", "object_type": "Concept", "description": "GraphRAG mở rộng RAG bằng knowledge graph"}}
+]

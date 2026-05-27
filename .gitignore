@@ -1,0 +1,23 @@
+.aider*
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# fastembed model cache
+.fastembed_cache/
+
+# Obsidian (giữ cấu hình plugin, bỏ state máy-cá-nhân)
+vault/.obsidian/workspace*.json
+vault/.obsidian/cache/
+vault/.smart-env/
+.trash/

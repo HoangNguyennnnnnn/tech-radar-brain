@@ -1,0 +1,49 @@
+"""Cấu hình tập trung, đọc từ biến môi trường / .env.
+
+Quy ước: các thiết lập của app dùng tiền tố `SB_` (vd `SB_VAULT_PATH`).
+Riêng API key giữ tên chuẩn (`GEMINI_API_KEY`, `ANTHROPIC_API_KEY`) để litellm /
+langchain tự nhận ra — `load_dotenv()` nạp chúng vào os.environ.
+"""
+
+from __future__ import annotations
+
+from functools import lru_cache
+from pathlib import Path
+
+from dotenv import load_dotenv
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+# Nạp .env vào os.environ để các SDK (litellm, langchain, neo4j) thấy được API key.
+load_dotenv()
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_prefix="SB_", env_file=".env", extra="ignore")
+
+    # Đường dẫn
+    vault_path: Path = Path("vault")
+
+    # LLM — chuỗi model theo định dạng litellm, đổi provider chỉ bằng cách sửa biến này.
+    #   Gemini : "gemini/gemini-2.0-flash"     (cần GEMINI_API_KEY)
+    #   Claude : "anthropic/claude-sonnet-4-5" (cần ANTHROPIC_API_KEY)
+    #   Local  : "ollama/qwen3"                (cần Ollama đang chạy)
+    llm_model: str = "gemini/gemini-2.0-flash"
+    llm_temperature: float = 0.2
+
+    # Embedding (fastembed). Vault tiếng Việt nên đổi sang model đa ngữ,
+    # vd "intfloat/multilingual-e5-large" hoặc "BAAI/bge-m3".
+    embedding_model: str = "BAAI/bge-small-en-v1.5"
+
+    # Ngưỡng auto-link (Phase 2)
+    cosine_threshold: float = 0.75       # link "yếu" (cùng domain)
+    strong_link_threshold: float = 0.85  # link "mạnh" (cùng concept)
+
+    # Neo4j (Phase 3)
+    neo4j_uri: str = "bolt://localhost:7687"
+    neo4j_user: str = "neo4j"
+    neo4j_password: str = "secondbrain"
+
+
+@lru_cache
+def get_settings() -> Settings:
+    return Settings()

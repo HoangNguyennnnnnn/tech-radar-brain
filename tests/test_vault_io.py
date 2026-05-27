@@ -1,0 +1,70 @@
+"""Test cho vault_io: parse frontmatter, wikilinks, validate schema."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+from secondbrain import vault_io
+
+VALID = """\
+---
+created: 2026-05-28
+tags: [domain/ai, type/learning]
+status: evergreen
+confidence: high
+related: ["[[Khac]]"]
+last_reviewed: 2026-05-28
+---
+Nội dung có liên kết [[Note_A]] và [[Note_B|alias]] và tag #domain/ai.
+"""
+
+INVALID = """\
+---
+status: bogus
+confidence: super
+---
+Thiếu created và tags.
+"""
+
+
+def _write(dirpath: Path, name: str, text: str) -> Path:
+    p = dirpath / name
+    p.write_text(text, encoding="utf-8")
+    return p
+
+
+def test_load_note_parses_meta_and_body(tmp_path: Path):
+    p = _write(tmp_path, "ok.md", VALID)
+    note = vault_io.load_note(p)
+    assert note.meta["status"] == "evergreen"
+    assert note.tags == ["domain/ai", "type/learning"]
+    assert "liên kết" in note.body
+
+
+def test_wikilinks_extracted_without_alias_or_anchor(tmp_path: Path):
+    note = vault_io.load_note(_write(tmp_path, "ok.md", VALID))
+    assert note.wikilinks == ["Note_A", "Note_B"]
+
+
+def test_validate_passes_for_valid_note(tmp_path: Path):
+    note = vault_io.load_note(_write(tmp_path, "ok.md", VALID))
+    assert vault_io.validate_frontmatter(note) == []
+
+
+def test_validate_flags_missing_and_bad_fields(tmp_path: Path):
+    note = vault_io.load_note(_write(tmp_path, "bad.md", INVALID))
+    issues = vault_io.validate_frontmatter(note)
+    joined = " | ".join(issues)
+    assert "created" in joined
+    assert "tags" in joined
+    assert "status" in joined
+    assert "confidence" in joined
+
+
+def test_iter_notes_skips_template_dirs(tmp_path: Path):
+    (tmp_path / "_Atomic").mkdir()
+    (tmp_path / "_Templates").mkdir()
+    _write(tmp_path / "_Atomic", "real.md", VALID)
+    _write(tmp_path / "_Templates", "tpl.md", VALID)
+    names = [n.path.name for n in vault_io.iter_notes(tmp_path)]
+    assert names == ["real.md"]

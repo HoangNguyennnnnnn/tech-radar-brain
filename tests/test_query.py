@@ -38,12 +38,14 @@ def test_local_search_formats_triples():
     session = MagicMock()
     # First call: entity lookup
     entity_data = [{"name": "AI Orchestration", "type": "Concept", "desc": "điều phối agent"}]
-    # Second call: neighborhood
+    # Second call: chunk lookup (Phase 9C — empty)
+    chunk_data: list = []
+    # Third call: neighborhood
     neighbor_data = [
         {"src": "AI Orchestration", "rel": "RELATES_TO", "tgt": "Prompt Injection",
          "tgt_desc": "rủi ro bảo mật", "note_ref": "AI_Orchestration.md"}
     ]
-    session.run.return_value.data.side_effect = [entity_data, neighbor_data]
+    session.run.return_value.data.side_effect = [entity_data, chunk_data, neighbor_data]
 
     ctx, sources = _local_search("AI Orchestration security", session)
     assert "AI Orchestration" in ctx
@@ -93,19 +95,20 @@ def test_ask_returns_no_graph_message_when_empty():
 def test_ask_calls_llm_when_context_found():
     session = MagicMock()
     entity_data = [{"name": "RAG", "type": "Concept", "desc": "retrieval augmented"}]
+    chunk_data: list = []  # Phase 9C chunk query (empty)
     neighbor_data = [
         {"src": "RAG", "rel": "RELATES_TO", "tgt": "Vector Embedding",
          "tgt_desc": "", "note_ref": "RAG.md"}
     ]
     community_data = [{"s": "Nhóm AI retrieval", "m": ["RAG", "Vector Embedding"]}]
     session.run.return_value.data.side_effect = [
-        entity_data, neighbor_data, community_data
+        entity_data, chunk_data, neighbor_data, community_data
     ]
 
     with patch(
         "secondbrain.llm.complete", return_value="RAG sử dụng vector embedding."
     ) as mock_llm:
-        result = ask("RAG là gì?", session)
+        result = ask("RAG là gì?", session, use_cache=False)
 
     mock_llm.assert_called_once()
     assert result.answer == "RAG sử dụng vector embedding."

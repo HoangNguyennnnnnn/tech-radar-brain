@@ -26,6 +26,7 @@ class InsightReport:
     orphan_notes: list[str] = field(default_factory=list)
     contradictions: list[dict[str, str]] = field(default_factory=list)
     overdue_reviews: list[dict[str, Any]] = field(default_factory=list)
+    knowledge_gaps: list[str] = field(default_factory=list)  # Phase 11C
     total_notes: int = 0
     generated_at: str = ""
 
@@ -173,8 +174,63 @@ def run_insight_agent(vault: Path, session: Any = None) -> InsightReport:
     report.orphan_notes = detect_orphan_notes(vault, session)
     report.contradictions = detect_contradictions(session)
     report.overdue_reviews = detect_overdue_reviews(vault)
+    report.knowledge_gaps = detect_knowledge_gaps(vault, session=session)  # Phase 11C
 
     return report
+
+
+def detect_knowledge_gaps(
+    vault: Path,
+    query_history_path: Path | None = None,
+    session: Any = None,
+) -> list[str]:
+    """Phase 11C: So sánh query history với community summaries → tìm knowledge gaps.
+
+    Logic:
+    1. Đọc recent queries từ _Meta/query_history.jsonl
+    2. Tìm queries không có source_notes (câu trả lời không có nguồn = gap)
+    3. So sánh với community member_names → topics không covered = gap
+
+    Returns:
+        List of topic strings describing knowledge gaps
+    """
+    gaps: list[str] = []
+
+    try:
+        # 1. Tìm queries không có source notes
+        cache_path = query_history_path or (vault / "_Meta" / "query_history.jsonl")
+        if cache_path.exists():
+            import json as _json
+            lines = cache_path.read_text(encoding="utf-8").strip().splitlines()
+            unanswered = []
+            for line in lines:
+                try:
+                    entry = _json.loads(line)
+                    if not entry.get("source_notes"):
+                        unanswered.append(entry.get("question", ""))
+                except Exception:
+                    pass
+            for q in unanswered[:5]:
+                if q:
+                    gaps.append(f"Unanswered query: {q[:100]}")
+
+        # 2. Topics không xuất hiện trong vault nhưng liên quan qua graph
+        if session:
+            # Tìm entity nodes không có :Note liên kết → entity chưa được note về
+            orphan_entities = session.run(
+                "MATCH (e)"
+                " WHERE any(l IN labels(e) WHERE l IN"
+                "   ['Concept','Project','Person','Event','Idea'])"
+                "   AND NOT (e)<-[:MENTIONS]-()"
+                " RETURN e.name AS name LIMIT 10"
+            ).data()
+            for row in orphan_entities:
+                gaps.append(f"Entity not documented: {row['name']}")
+
+    except Exception:
+        pass
+
+    return gaps
 
 
 def format_insight_report(report: InsightReport) -> str:
@@ -218,6 +274,13 @@ def format_insight_report(report: InsightReport) -> str:
                 f"- {item['title']} ({item['confidence']}) "
                 f"— {item['days_overdue']} days overdue"
             )
+        lines.append("")
+
+    if report.knowledge_gaps:
+        lines.append(f"## 🔍 Knowledge Gaps ({len(report.knowledge_gaps)})\n")
+        lines.append("_Topics referenced but not yet documented_\n")
+        for gap in report.knowledge_gaps:
+            lines.append(f"- {gap}")
         lines.append("")
 
     return "\n".join(lines)

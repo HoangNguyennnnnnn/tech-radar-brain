@@ -128,7 +128,13 @@ def test_preview_triples_keeps_invalid(tmp_path: Path):
 # ── allowed sets sanity ───────────────────────────────────────────────────
 
 def test_allowed_sets_not_empty():
-    assert len(ALLOWED_NODE_TYPES) == 5
-    assert len(ALLOWED_REL_TYPES) == 4
+    # Phase 9C: ALLOWED_NODE_TYPES mở rộng (5 entity + 3 NodeRAG = 8)
+    assert len(ALLOWED_NODE_TYPES) == 8
+    # Phase 9C: ALLOWED_REL_TYPES mở rộng (4 semantic + 4 structural = 8)
+    assert len(ALLOWED_REL_TYPES) == 8
     assert "Concept" in ALLOWED_NODE_TYPES
     assert "RELATES_TO" in ALLOWED_REL_TYPES
+    # Entity types (dùng trong Triple.is_valid) vẫn là 5
+    from secondbrain.extract import ENTITY_NODE_TYPES, SEMANTIC_REL_TYPES
+    assert len(ENTITY_NODE_TYPES) == 5
+    assert len(SEMANTIC_REL_TYPES) == 4

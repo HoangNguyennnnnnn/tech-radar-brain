@@ -290,6 +290,40 @@ def graph_build(
         raise typer.Exit(1) from e
 
 
+@graph_app.command("canvas")
+def graph_canvas(
+    community_id: int = typer.Option(
+        None, "--community", help="ID community cụ thể (bỏ trống = tất cả)"
+    ),
+) -> None:
+    """Phase 9B: Tạo Obsidian Canvas cho community(-ies) từ Neo4j → vault/_Meta/Maps/."""
+    from .canvas import generate_all_canvases, generate_single_canvas
+    from .graph import get_session
+
+    vault = get_settings().vault_path
+    try:
+        with get_session() as session:
+            if community_id is not None:
+                out = generate_single_canvas(session, community_id, vault)
+                if out:
+                    console.print(f"[green]✓ Canvas: {out.relative_to(vault)}[/]")
+                else:
+                    console.print(f"[red]Community {community_id} không tồn tại.[/]")
+            else:
+                paths = generate_all_canvases(session, vault)
+                if paths:
+                    console.print(f"[green]✓ {len(paths)} canvas đã tạo:[/]")
+                    for p in paths:
+                        console.print(f"  {p.relative_to(vault)}")
+                else:
+                    console.print(
+                        "[yellow]Không có community. Chạy `sb graph communities` trước.[/]"
+                    )
+    except Exception as e:
+        console.print(f"[red]Neo4j error: {e}[/]")
+        raise typer.Exit(1) from e
+
+
 @graph_app.command("communities")
 def graph_communities() -> None:
     """Chạy Leiden (GDS) + LLM sinh summary mỗi community → lưu vào Neo4j."""

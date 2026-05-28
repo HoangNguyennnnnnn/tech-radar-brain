@@ -86,6 +86,95 @@ def _upsert_contradiction(session: Any, src: str, tgt: str, rationale: str) -> N
     )
 
 
+# ── Phase 11B: Contradiction Resolution Agent ─────────────────────────────────
+
+_RECONCILIATION_PROMPT = """Two notes in the knowledge base appear to CONTRADICT each other.
+
+Note A: {title_a}
+{body_a}
+
+Note B: {title_b}
+{body_b}
+
+Please write a short "Reconciliation Note" (3-5 sentences) that:
+1. Acknowledges both perspectives are valid in different contexts
+2. Explains WHEN each view applies (context-dependent)
+3. Suggests how to resolve or live with this contradiction
+4. Links both notes as complementary, not conflicting
+
+Write in Vietnamese. Be concrete and actionable.
+"""
+
+
+def resolve_contradiction(
+    note_a: Note,
+    note_b: Note,
+    session: Any,
+    vault: Path,
+    dry_run: bool = False,
+) -> str | None:
+    """Phase 11B: LLM sinh Reconciliation Note cho một cặp mâu thuẫn.
+
+    Lưu note vào vault/00_Inbox/ với tag status/needs-resolution.
+    Trả về path của note đã tạo, hoặc None nếu dry_run.
+    """
+    from . import llm
+
+    prompt = _RECONCILIATION_PROMPT.format(
+        title_a=note_a.title,
+        body_a=note_a.body[:800],
+        title_b=note_b.title,
+        body_b=note_b.body[:800],
+    )
+    reconciliation_text = llm.complete(prompt).strip()
+
+    if dry_run:
+        return reconciliation_text
+
+    # Tạo note trong 00_Inbox
+    today = date.today().isoformat()
+    frontmatter_str = (
+        "---\n"
+        f"created: {today}\n"
+        f"tags: [type/reconciliation, status/needs-resolution]\n"
+        "status: review\n"
+        "confidence: low\n"
+        f"related: [\"[[{note_a.title}]]\", \"[[{note_b.title}]]\"]\n"
+        "---\n"
+    )
+    title_line = f"# Reconciliation: {note_a.title} vs {note_b.title}\n\n"
+    safe_name = f"Reconciliation_{note_a.title[:20]}_{note_b.title[:20]}".replace(" ", "_")
+    out = vault / "00_Inbox" / f"{safe_name}.md"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(frontmatter_str + title_line + reconciliation_text + "\n", encoding="utf-8")
+    return str(out)
+
+
+def resolve_all_contradictions(
+    vault: Path,
+    session: Any,
+    dry_run: bool = False,
+    max_pairs: int = 5,
+) -> list[str]:
+    """Phase 11B: Resolve tất cả cặp CONTRADICTS trong graph.
+
+    Returns list of created reconciliation note paths.
+    """
+    pairs = list_existing_contradictions(session)
+    results: list[str] = []
+    notes_by_title = {n.title: n for n in iter_notes(vault)}
+
+    for pair in pairs[:max_pairs]:
+        note_a = notes_by_title.get(pair.src)
+        note_b = notes_by_title.get(pair.tgt)
+        if not note_a or not note_b:
+            continue
+        out = resolve_contradiction(note_a, note_b, session, vault, dry_run=dry_run)
+        if out:
+            results.append(out)
+    return results
+
+
 # ── Weekly Insight ─────────────────────────────────────────────────────────────
 
 def _recent_notes(vault: Path, days: int) -> list[Note]:

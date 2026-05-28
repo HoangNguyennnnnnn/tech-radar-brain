@@ -1,4 +1,5 @@
 """Phase 3 — Trích semantic triples từ note dùng LLM.
+Phase 9C — NodeRAG: mở rộng node/edge types cho heterogeneous graph.
 
 LLM đọc note → JSON array of triples → validate schema → list[Triple].
 """
@@ -14,9 +15,33 @@ from .vault_io import Note
 
 _PROMPTS_DIR = Path(__file__).parent.parent / "prompts"
 
-ALLOWED_NODE_TYPES: frozenset[str] = frozenset({"Concept", "Project", "Person", "Event", "Idea"})
-ALLOWED_REL_TYPES: frozenset[str] = frozenset(
+# Phase 3: entity node types (giữ nguyên cho backward compat)
+ENTITY_NODE_TYPES: frozenset[str] = frozenset(
+    {"Concept", "Project", "Person", "Event", "Idea"}
+)
+
+# Phase 9C: NodeRAG-style heterogeneous node types (superset)
+ALLOWED_NODE_TYPES: frozenset[str] = ENTITY_NODE_TYPES | frozenset(
+    {
+        "Chunk",     # Sub-note section (H2/H3) — Phase 9A
+        "Relation",  # Relation-as-node: edge context — Phase 9C
+        "Attribute", # Property node: domain, date, confidence — Phase 9C
+    }
+)
+
+# Phase 3: semantic edge types (giữ nguyên)
+SEMANTIC_REL_TYPES: frozenset[str] = frozenset(
     {"RELATES_TO", "DERIVED_FROM", "CONTRADICTS", "SUPPORTS"}
+)
+
+# Phase 9C: NodeRAG structural edge types (thêm)
+ALLOWED_REL_TYPES: frozenset[str] = SEMANTIC_REL_TYPES | frozenset(
+    {
+        "HAS_CHUNK",    # Note → Chunk (Phase 9A)
+        "HAS_ATTRIBUTE", # Entity → Attribute (Phase 9C)
+        "CONTEXT_OF",   # Relation-node → (subject, object) (Phase 9C)
+        "INVOLVES",     # HyperEdge Relation → Entity (Phase 10C)
+    }
 )
 
 
@@ -39,18 +64,67 @@ class Triple:
 
     @property
     def is_valid(self) -> bool:
+        # LLM-extracted triples chỉ dùng entity types + semantic rel types
+        # (Chunk/Relation/Attribute và HAS_CHUNK/... được tạo programmatically)
         return (
             bool(self.subject)
             and bool(self.object_)
-            and self.subject_type in ALLOWED_NODE_TYPES
-            and self.object_type in ALLOWED_NODE_TYPES
-            and self.relation in ALLOWED_REL_TYPES
+            and self.subject_type in ENTITY_NODE_TYPES
+            and self.object_type in ENTITY_NODE_TYPES
+            and self.relation in SEMANTIC_REL_TYPES
         )
+
+
+@dataclass
+class Hyperedge:
+    """Phase 10C — HyperGraphRAG: quan hệ n-chiều giữa nhiều entity."""
+    name: str            # Tên mô tả (vd: "MCP Bridge Architecture")
+    entities: list[str]  # Các entity tham gia (≥ 2)
+    context: str = ""    # Mô tả ngữ cảnh
+
+    @property
+    def is_valid(self) -> bool:
+        return bool(self.name) and len(self.entities) >= 2
 
 
 def extract_triples(note: Note) -> list[Triple]:
     """Trích triples từ note bằng LLM. Chỉ trả về triple hợp lệ."""
     return [t for t in _run_llm(note) if t.is_valid]
+
+
+def extract_hyperedges(note: Note) -> list[Hyperedge]:
+    """Phase 10C: Trích hyperedge (quan hệ n-chiều) từ note bằng LLM."""
+    from . import llm
+
+    template = (_PROMPTS_DIR / "hyperedge_extract.txt").read_text(encoding="utf-8")
+    raw = llm.complete(template.format(title=note.title, body=note.body[:3000]))
+    return _parse_hyperedges(raw)
+
+
+def _parse_hyperedges(raw: str) -> list[Hyperedge]:
+    match = re.search(r"\[.*\]", raw, re.DOTALL)
+    if not match:
+        return []
+    try:
+        items = json.loads(match.group())
+    except json.JSONDecodeError:
+        return []
+
+    result: list[Hyperedge] = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        try:
+            he = Hyperedge(
+                name=str(item.get("name", "")),
+                entities=[str(e) for e in item.get("entities", [])],
+                context=str(item.get("context", "")),
+            )
+            if he.is_valid:
+                result.append(he)
+        except (TypeError, AttributeError):
+            continue
+    return result
 
 
 def preview_triples(note: Note) -> list[Triple]:

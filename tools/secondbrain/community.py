@@ -1,12 +1,14 @@
 """Phase 3 — Leiden community detection (Neo4j GDS) + LLM community summaries.
+Phase 10B — ArchRAG: attributed community detection (kết hợp node attributes).
 
 Pipeline:
-1. build_gds_projection()  — tạo named graph trên entity nodes
-2. run_leiden()            — ghi communityId vào mỗi node
-3. fetch_communities()     — gom nodes theo communityId
-4. generate_summary()      — LLM sinh summary cho mỗi cụm
-5. save_community_summaries() — lưu vào Community nodes
-6. drop_gds_projection()   — dọn dẹp sau khi xong
+1. build_gds_projection()           — structural (Phase 3)
+   build_gds_projection_attributed() — với node attributes (Phase 10B, optional)
+2. run_leiden()                     — ghi communityId vào mỗi node
+3. fetch_communities()              — gom nodes theo communityId
+4. generate_summary()               — LLM sinh summary cho mỗi cụm
+5. save_community_summaries()       — lưu vào Community nodes
+6. drop_gds_projection()            — dọn dẹp sau khi xong
 """
 
 from __future__ import annotations
@@ -125,6 +127,67 @@ def save_community_summaries(session: Any, communities: list[Community]) -> None
             summary=c.summary,
             members=c.member_names,
         )
+
+
+def build_gds_projection_attributed(
+    session: Any,
+    node_attrs: list[str] | None = None,
+) -> dict[str, int]:
+    """Phase 10B — ArchRAG: tạo GDS projection với node attributes.
+
+    Node attributes (domain_tag, confidence, importance) được đưa vào projection
+    để Leiden có thể tính attribute similarity khi phân cụm.
+
+    Args:
+        node_attrs: Danh sách property names của node cần include.
+                    Mặc định: ["communityId"] (chỉ cần để Leiden ghi lại).
+
+    Returns:
+        dict nodeCount/relationshipCount
+    """
+    _drop_projection(session)
+    attrs = node_attrs or ["communityId"]
+
+    existing_types = {
+        row["t"]
+        for row in session.run(
+            "MATCH (n)-[r]->(m)"
+            " WHERE any(l IN labels(n) WHERE l IN $labels)"
+            "   AND any(l IN labels(m) WHERE l IN $labels)"
+            " RETURN DISTINCT type(r) AS t",
+            labels=_ENTITY_LABELS,
+        ).data()
+    }
+    valid_rels = [r for r in _GRAPH_RELS if r in existing_types]
+    if not valid_rels:
+        return {"nodeCount": 0, "relationshipCount": 0}
+
+    rel_map = {r: {"orientation": "UNDIRECTED"} for r in valid_rels}
+
+    # Kiểm tra properties thực sự tồn tại trên nodes trước khi project
+    existing_props = set()
+    for prop in attrs:
+        count = session.run(
+            "MATCH (n) WHERE any(l IN labels(n) WHERE l IN $labels)"
+            f"   AND n.{prop} IS NOT NULL RETURN count(n) AS c",
+            labels=_ENTITY_LABELS,
+        ).single()
+        if count and count["c"] > 0:
+            existing_props.add(prop)
+
+    node_spec: dict = {label: {"properties": list(existing_props)} for label in _ENTITY_LABELS}
+
+    result = session.run(
+        "CALL gds.graph.project($name, $nodes, $rels)"
+        " YIELD nodeCount, relationshipCount",
+        name=_GDS_GRAPH,
+        nodes=node_spec,
+        rels=rel_map,
+    ).single()
+    return {
+        "nodeCount": result["nodeCount"] if result else 0,
+        "relationshipCount": result["relationshipCount"] if result else 0,
+    }
 
 
 def drop_gds_projection(session: Any) -> None:

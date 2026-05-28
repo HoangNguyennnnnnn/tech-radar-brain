@@ -17,11 +17,13 @@ import frontmatter
 REQUIRED_FIELDS = ("created", "tags", "status", "confidence")
 VALID_STATUS = {"draft", "review", "evergreen"}
 VALID_CONFIDENCE = {"low", "medium", "high"}
+VALID_IMPORTANCE = {"low", "medium", "high", "critical"}  # Phase 9A optional field
 
 # Thư mục không coi là "note nội dung"
 IGNORED_DIRS = {"_Templates", "_Meta", ".obsidian", ".trash"}
 
 _WIKILINK_RE = re.compile(r"\[\[([^\]|#]+)")
+_HEADING_RE = re.compile(r"^(#{2,3})\s+(.+)$", re.MULTILINE)
 
 
 @dataclass
@@ -43,6 +45,21 @@ class Note:
     def wikilinks(self) -> list[str]:
         """Tên các note được [[liên kết]] trong body."""
         return [m.strip() for m in _WIKILINK_RE.findall(self.body)]
+
+    @property
+    def importance(self) -> str:
+        """Optional importance level (Phase 9A). Mặc định 'medium' nếu không có."""
+        return str(self.meta.get("importance", "medium"))
+
+
+@dataclass
+class Chunk:
+    """Sub-note unit: một section H2/H3 trong note (Phase 9A — NodeRAG chunk nodes)."""
+    id: str          # "{note_title}::{heading}" — unique key
+    heading: str     # Text của heading
+    body: str        # Nội dung section
+    note_title: str  # Note parent
+    note_path: str   # Path của note gốc
 
 
 def load_note(path: str | Path) -> Note:
@@ -74,7 +91,48 @@ def validate_frontmatter(note: Note) -> list[str]:
     if conf is not None and conf not in VALID_CONFIDENCE:
         issues.append(f"confidence không hợp lệ: {conf!r} (cho phép {sorted(VALID_CONFIDENCE)})")
 
+    imp = note.meta.get("importance")
+    if imp is not None and imp not in VALID_IMPORTANCE:
+        issues.append(f"importance không hợp lệ: {imp!r} (cho phép {sorted(VALID_IMPORTANCE)})")
+
     return issues
+
+
+def extract_chunks(note: Note) -> list[Chunk]:
+    """Split note body theo H2/H3 headings → list[Chunk].
+
+    Dùng cho NodeRAG chunk-level retrieval (Phase 9A).
+    Note không có heading → 1 chunk duy nhất với toàn bộ body.
+    """
+    chunks: list[Chunk] = []
+    matches = list(_HEADING_RE.finditer(note.body))
+
+    if not matches:
+        if note.body.strip():
+            chunks.append(Chunk(
+                id=f"{note.title}::__body__",
+                heading="",
+                body=note.body.strip(),
+                note_title=note.title,
+                note_path=str(note.path),
+            ))
+        return chunks
+
+    for i, m in enumerate(matches):
+        heading_text = m.group(2).strip()
+        start = m.end()
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(note.body)
+        body = note.body[start:end].strip()
+        if body:
+            chunks.append(Chunk(
+                id=f"{note.title}::{heading_text}",
+                heading=heading_text,
+                body=body,
+                note_title=note.title,
+                note_path=str(note.path),
+            ))
+
+    return chunks
 
 
 def save_note(note: Note, path: str | Path = None) -> None:

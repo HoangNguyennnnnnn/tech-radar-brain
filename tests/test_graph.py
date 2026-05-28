@@ -45,8 +45,8 @@ def _invalid_triple() -> Triple:
 def test_ensure_constraints_calls_session_run(tmp_path: Path):
     session = MagicMock()
     graph.ensure_constraints(session)
-    # 5 entity labels + Note + Community = 7 constraints
-    assert session.run.call_count == 7
+    # Phase 9C: 8 ALLOWED_NODE_TYPES + Note + Community + Chunk = 11 constraints
+    assert session.run.call_count == 11
 
 
 # ── upsert_note ──────────────────────────────────────────────────────────

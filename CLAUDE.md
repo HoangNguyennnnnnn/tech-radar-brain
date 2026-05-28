@@ -19,12 +19,16 @@ Xây "bộ não thứ hai" gồm 3 lớp chồng lên nhau:
 **Quyết định kiến trúc đã chốt (không tự đổi nếu chưa hỏi người dùng):**
 MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Phase 6-8) ✅** — LLM qua Antigravity 2.0 thông qua MCP protocol (không quản lý API key), Neo4j local (Docker), Fallback chain (Antigravity → Ollama).
 
-**Trạng thái hiện tại (2026-05-28):** Toàn bộ 8 phase đã hoàn thành. Vault trống, sẵn sàng dùng thật. 132 unit test xanh.
+**Trạng thái hiện tại (2026-05-28):** Phase 0–11 hoàn thành. Vault trống, sẵn sàng dùng thật. 132 unit test xanh.
+NodeRAG heterogeneous graph (Phase 9) + FSRS + HyperGraph (Phase 10) + Adaptive routing + Proactive agents (Phase 11).
 
 ## 2. Tech stack
 
 | Lớp | Lựa chọn |
 |---|---|
+| Phase 9 | **NodeRAG** heterogeneous graph (Chunk/Relation/Attribute nodes) + **Canvas** auto-gen + query cache |
+| Phase 10 | **FSRS** spaced rep + **ArchRAG** attributed community + **HyperGraphRAG** n-ary hyperedge |
+| Phase 11 | **Adaptive query routing** (Deep GraphRAG) + **Contradiction Resolution Agent** + **Knowledge Gap Detection** |
 | Tooling | Python 3.11+, quản lý bằng **uv** |
 | CLI | **Typer** + **Rich** (lệnh `sb`) |
 | Đọc note | **python-frontmatter** + **markdown-it-py** |
@@ -102,6 +106,10 @@ uv run sb review [--apply]           # spaced repetition
 uv run sb contradictions [--detect]  # liệt kê / dò mâu thuẫn
 uv run sb insight [--save]           # narrative tuần → _Meta/
 
+# Phase 9B: Canvas visualization
+uv run sb graph canvas                   # tất cả communities → vault/_Meta/Maps/*.canvas
+uv run sb graph canvas --community 0    # chỉ community 0
+
 # Chất lượng — luôn chạy trước khi báo "done"
 uv run pytest && uv run ruff check .
 ```
@@ -117,6 +125,9 @@ status: draft                # bắt buộc: draft | review | evergreen
 confidence: medium           # bắt buộc: low | medium | high
 related: ["[[Agent_Design]]"]  # tùy chọn
 last_reviewed: 2026-05-28     # tùy chọn — phục vụ Spaced Repetition chống lỗi thời
+importance: medium           # tùy chọn (Phase 9A): low | medium | high | critical
+fsrs_stability: 1.0          # tùy chọn (Phase 10A): FSRS stability parameter
+fsrs_difficulty: 0.5         # tùy chọn (Phase 10A): FSRS difficulty (0.1–1.0)
 ---
 ```
 
@@ -132,7 +143,7 @@ last_reviewed: 2026-05-28     # tùy chọn — phục vụ Spaced Repetition ch
 
 ## 6. Lộ trình Phase 0–4 (task con)
 
-Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅ · Phase 5 ✅ · Phase 6 ✅ · Phase 7 ✅ · Phase 8 ✅**. 132 unit test xanh.
+Trạng thái: **Phase 0–8 ✅ · Phase 9 ✅ · Phase 10 ✅ · Phase 11 ✅**. 132 unit test xanh.
 
 ### Phase 0 — Scaffold & nền tảng ✅
 - [x] `pyproject.toml` (uv) + cấu hình ruff/pytest
@@ -198,12 +209,40 @@ Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Pha
 - [x] **Templates**: 5 Obsidian templates + docs/SECURITY_POLICY.md + docs/OUTDATED_INFO_POLICY.md
 - [x] 132 unit test xanh (16 test file)
 
-## 7. Schema PKG (Phase 3)
+### Phase 9 — NodeRAG Foundation + Canvas + Quick Wins ✅
+- [x] **9A-1 Chunk nodes**: `vault_io.extract_chunks()` + `graph.upsert_chunk()` — sub-note retrieval granularity
+- [x] **9A-2 `importance` field**: YAML optional field `low|medium|high|critical`; validated in `validate_frontmatter`
+- [x] **9A-3 Obsidian URI**: `reflect_to_brain()` trả về `obsidian_uri` để click mở note
+- [x] **9A-4 Query cache**: `_Meta/query_history.jsonl`, TTL 24h, `ask(use_cache=True)`
+- [x] **9B Canvas**: `canvas.py` + `sb graph canvas [--community id]` + MCP `generate_canvas`
+- [x] **9C NodeRAG refactor**: `ALLOWED_NODE_TYPES` += Chunk/Relation/Attribute; `ENTITY_NODE_TYPES` (5) cho Triple.is_valid; `ensure_heterogeneous_constraints()`, `upsert_relation_node()`; `_local_search()` traverse Chunk nodes
 
-- **Node types:** `Concept`, `Project`, `Person`, `Event`, `Idea` (+ `Note` cho note gốc, để truy vết nguồn).
-- **Edge types:** `RELATES_TO`, `DERIVED_FROM`, `CONTRADICTS`, `SUPPORTS` (+ `MENTIONS` từ Note → entity).
-- Ràng buộc qua `ALLOWED_NODE_TYPES` / `ALLOWED_REL_TYPES` (frozensets ở [extract.py](tools/secondbrain/extract.py)); LLM trả JSON, parser validate trước khi upsert.
-- `CONTRADICTS` có thể được trích bởi `sb extract`, hoặc dò chuyên biệt qua `sb contradictions --detect` (Phase 5).
+### Phase 10 — HyperGraph + FSRS + ArchRAG ✅
+- [x] **10A FSRS**: `review.py` — `fsrs_next_review()`, `update_fsrs_stability()`; backward compat với fixed intervals
+- [x] **10B ArchRAG**: `community.py` — `build_gds_projection_attributed()` với node properties
+- [x] **10C HyperGraph**: `extract.py` — `Hyperedge` dataclass + `extract_hyperedges()`; `graph.py` — `upsert_hyperedge()` + INVOLVES edges; `prompts/hyperedge_extract.txt`
+
+### Phase 11 — Adaptive Query + Proactive Agents ✅
+- [x] **11A Adaptive routing**: `query.py` — `classify_query()` → local/community/global/multi_hop; `_local_search_deep()` cho 2-hop; `ask(adaptive=True)`
+- [x] **11B Contradiction Resolution**: `insight.py` — `resolve_contradiction()` + `resolve_all_contradictions()` → tạo Reconciliation Note trong `00_Inbox/`
+- [x] **11C Knowledge Gap Detection**: `insight_agent.py` — `detect_knowledge_gaps()` từ query history + orphan entities; `InsightReport.knowledge_gaps` field
+
+## 7. Schema PKG (Phase 3 + 9C)
+
+**Entity node types** (LLM-extracted, `ENTITY_NODE_TYPES`):
+`Concept`, `Project`, `Person`, `Event`, `Idea`
+
+**NodeRAG node types** (programmatic, Phase 9C):
+`Chunk` (sub-note section), `Relation` (edge-as-node), `Attribute` (property node)
+
+**Semantic edge types** (LLM-extracted, `SEMANTIC_REL_TYPES`):
+`RELATES_TO`, `DERIVED_FROM`, `CONTRADICTS`, `SUPPORTS`
+
+**Structural edge types** (programmatic, Phase 9C–10C):
+`HAS_CHUNK` (Note→Chunk), `HAS_ATTRIBUTE` (Entity→Attribute), `CONTEXT_OF` (Relation→Entity), `INVOLVES` (HyperEdge→Entity)
+
+Ràng buộc: `Triple.is_valid` chỉ cho phép `ENTITY_NODE_TYPES` + `SEMANTIC_REL_TYPES`; `Hyperedge` dùng `INVOLVES` edges.
+`CONTRADICTS` có thể được trích bởi `sb extract`, dò qua `sb contradictions --detect`, hoặc resolved qua `insight.resolve_all_contradictions()`.
 
 ## 8. Definition of Done & chỉ số nghiệm thu
 

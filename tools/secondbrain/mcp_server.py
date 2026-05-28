@@ -196,6 +196,23 @@ class MCPServer:
                                         }
                                     }
                                 }
+                            },
+                            {
+                                "name": "generate_canvas",
+                                "description": (
+                                    "Generate Obsidian Canvas files from Neo4j communities. "
+                                    "Each community becomes a visual .canvas file in "
+                                    "vault/_Meta/Maps/. Run after build_graph + communities."
+                                ),
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "community_id": {
+                                            "type": "integer",
+                                            "description": "Community ID (omit for all)"
+                                        }
+                                    }
+                                }
                             }
                         ]
                     },
@@ -225,6 +242,8 @@ class MCPServer:
                     result = self.get_contradiction_pairs()
                 elif tool_name == "build_graph":
                     result = self.build_graph(tool_args.get("folder"))
+                elif tool_name == "generate_canvas":
+                    result = self.generate_canvas(tool_args.get("community_id"))
                 else:
                     return MCPResponse(
                         error={"code": -32601, "message": f"Tool not found: {tool_name}"},
@@ -331,8 +350,9 @@ class MCPServer:
             note_path: Optional path; if None, creates in 00_Inbox/ with timestamp
 
         Returns:
-            dict: path, status (created/updated)
+            dict: path, status (created/updated), obsidian_uri (click to open)
         """
+        import urllib.parse
         from datetime import datetime
 
         try:
@@ -346,10 +366,18 @@ class MCPServer:
             status = "created" if not note_path.exists() else "updated"
             note_path.write_text(content, encoding="utf-8")
 
-            logger.info(f"Reflected to brain: {note_path.relative_to(self.vault_path)}")
+            rel = str(note_path.relative_to(self.vault_path)).replace("\\", "/")
+            vault_name = self.vault_path.name
+            obsidian_uri = (
+                f"obsidian://open?vault={urllib.parse.quote(vault_name)}"
+                f"&file={urllib.parse.quote(rel)}"
+            )
+
+            logger.info(f"Reflected to brain: {rel}")
             return {
-                "path": str(note_path.relative_to(self.vault_path)).replace("\\", "/"),
+                "path": rel,
                 "status": status,
+                "obsidian_uri": obsidian_uri,
             }
 
         except Exception as e:
@@ -519,7 +547,13 @@ class MCPServer:
         """
         from . import vault_io
         from .extract import extract_triples
-        from .graph import ensure_constraints, prune_orphan_notes, upsert_note, upsert_triple
+        from .graph import (
+            ensure_constraints,
+            prune_orphan_notes,
+            upsert_chunk,
+            upsert_note,
+            upsert_triple,
+        )
 
         session = self._get_graph_session()
         if not session:
@@ -533,10 +567,19 @@ class MCPServer:
 
         ensure_constraints(session)
         total_triples = 0
+        total_chunks = 0
         errors = []
 
         for note in notes:
             upsert_note(session, note)
+            # Upsert chunk nodes (Phase 9A — NodeRAG granularity)
+            try:
+                for chunk in vault_io.extract_chunks(note):
+                    upsert_chunk(session, chunk)
+                    total_chunks += 1
+            except Exception as e:
+                errors.append(f"{note.title} [chunks]: {e}")
+            # Extract semantic triples
             try:
                 triples = extract_triples(note)
                 for t in triples:
@@ -551,15 +594,45 @@ class MCPServer:
             pruned = prune_orphan_notes(session, {n.title for n in notes})
 
         logger.info(
-            f"build_graph: {len(notes)} notes, {total_triples} triples"
+            f"build_graph: {len(notes)} notes, {total_chunks} chunks,"
+            f" {total_triples} triples"
             f"{f', {pruned} pruned' if pruned else ''}"
         )
         return {
             "status": "done",
             "notes": len(notes),
+            "chunks": total_chunks,
             "triples": total_triples,
             "pruned": pruned,
             "errors": errors,
+        }
+
+    def generate_canvas(self, community_id: int | None = None) -> dict:
+        """Generate Obsidian Canvas files from Neo4j communities (Phase 9B).
+
+        Args:
+            community_id: Specific community ID, or None for all communities
+
+        Returns:
+            dict with generated canvas paths
+        """
+        from .canvas import generate_all_canvases, generate_single_canvas
+
+        session = self._get_graph_session()
+        if not session:
+            return {"status": "skipped", "reason": "Neo4j offline"}
+
+        if community_id is not None:
+            out = generate_single_canvas(session, community_id, self.vault_path)
+            if out:
+                return {"status": "done", "canvas": str(out), "count": 1}
+            return {"status": "not_found", "community_id": community_id}
+
+        paths = generate_all_canvases(session, self.vault_path)
+        return {
+            "status": "done",
+            "count": len(paths),
+            "canvases": [str(p) for p in paths],
         }
 
     def run(self):

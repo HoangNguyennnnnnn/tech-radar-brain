@@ -134,9 +134,28 @@ def preview_triples(note: Note) -> list[Triple]:
 
 def _run_llm(note: Note) -> list[Triple]:
     from . import llm
+    from .config import get_settings
+
+    body = note.body[:3000]
+
+    # Phase 12: Noise gate — filter chunks trước khi gọi LLM extract
+    if get_settings().noise_filter_enabled:
+        try:
+            from . import vault_io
+            from .noise_filter import filter_note_chunks
+
+            chunks = vault_io.extract_chunks(note)
+            if chunks:
+                kept, _ = filter_note_chunks(note, chunks)
+                body = "\n\n".join(c.body for c in kept)[:3000]
+        except Exception as e:
+            import logging
+            logging.getLogger("secondbrain.extract").warning(
+                f"Noise filter failed for {note.title}, using full body: {e}"
+            )
 
     template = (_PROMPTS_DIR / "extract_triples.txt").read_text(encoding="utf-8")
-    raw = llm.complete(template.format(title=note.title, body=note.body[:3000]))
+    raw = llm.complete(template.format(title=note.title, body=body))
     return _parse(raw)
 
 

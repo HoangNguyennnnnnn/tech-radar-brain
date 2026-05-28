@@ -198,6 +198,49 @@ class MCPServer:
                                 }
                             },
                             {
+                                "name": "get_persona_context",
+                                "description": (
+                                    "Phase 13: Get persona system prompt for the vault owner. "
+                                    "Returns empty string if no persona profile exists. "
+                                    "Inject this into your system prompt for personalized answers."
+                                ),
+                                "inputSchema": {"type": "object", "properties": {}}
+                            },
+                            {
+                                "name": "rebuild_persona",
+                                "description": (
+                                    "Phase 13: Rebuild persona profile from vault notes. "
+                                    "Saves to _Meta/Persona_Profile.md. LLM-intensive."
+                                ),
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "owner_name": {
+                                            "type": "string",
+                                            "description": "Name of vault owner"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "name": "filter_note",
+                                "description": (
+                                    "Phase 12: Classify note chunks as signal/boilerplate/noise. "
+                                    "Returns kept vs dropped counts. "
+                                    "Call before build_graph to reduce graph noise."
+                                ),
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "note_path": {
+                                            "type": "string",
+                                            "description": "Relative path to note in vault"
+                                        }
+                                    },
+                                    "required": ["note_path"]
+                                }
+                            },
+                            {
                                 "name": "generate_canvas",
                                 "description": (
                                     "Generate Obsidian Canvas files from Neo4j communities. "
@@ -242,6 +285,12 @@ class MCPServer:
                     result = self.get_contradiction_pairs()
                 elif tool_name == "build_graph":
                     result = self.build_graph(tool_args.get("folder"))
+                elif tool_name == "get_persona_context":
+                    result = self.get_persona_context()
+                elif tool_name == "rebuild_persona":
+                    result = self.rebuild_persona(tool_args.get("owner_name", "the user"))
+                elif tool_name == "filter_note":
+                    result = self.filter_note(tool_args.get("note_path"))
                 elif tool_name == "generate_canvas":
                     result = self.generate_canvas(tool_args.get("community_id"))
                 else:
@@ -606,6 +655,74 @@ class MCPServer:
             "pruned": pruned,
             "errors": errors,
         }
+
+    def get_persona_context(self) -> dict:
+        """Phase 13: Load persona profile → return system prompt string."""
+        try:
+            from .persona import load_persona
+
+            profile = load_persona(self.vault_path)
+            if not profile:
+                return {"persona_context": "", "available": False}
+            return {
+                "persona_context": profile.to_system_prompt(),
+                "available": True,
+                "owner": profile.owner_name,
+                "source_note_count": profile.source_note_count,
+            }
+        except Exception as e:
+            logger.warning(f"get_persona_context error: {e}")
+            return {"persona_context": "", "available": False}
+
+    def rebuild_persona(self, owner_name: str = "the user") -> dict:
+        """Phase 13: Rebuild persona by scanning vault. LLM-intensive — call sparingly."""
+        try:
+            from .persona import build_persona
+
+            profile = build_persona(self.vault_path, save=True, owner_name=owner_name)
+            return {
+                "status": "done",
+                "owner": profile.owner_name,
+                "source_note_count": profile.source_note_count,
+                "expertise_domains": profile.expertise_domains,
+            }
+        except Exception as e:
+            logger.error(f"rebuild_persona error: {e}")
+            return {"status": "error", "reason": str(e)}
+
+    def filter_note(self, note_path: str) -> dict:
+        """Phase 12: Classify and filter note chunks for noise (Memory Gate).
+
+        Args:
+            note_path: Relative path to note in vault
+
+        Returns:
+            dict with kept/dropped chunk counts and noise_summary
+        """
+        try:
+            from . import vault_io
+            from .noise_filter import filter_note_chunks
+
+            full_path = self.vault_path / note_path
+            if not full_path.exists():
+                return {"status": "error", "reason": f"Note not found: {note_path}"}
+
+            note = vault_io.load_note(full_path)
+            chunks = vault_io.extract_chunks(note)
+            if not chunks:
+                return {"status": "done", "total": 0, "kept": 0, "dropped": 0}
+
+            kept, noise_summary = filter_note_chunks(note, chunks)
+            return {
+                "status": "done",
+                "total": len(chunks),
+                "kept": len(kept),
+                "dropped": len(chunks) - len(kept),
+                "noise_summary": noise_summary or None,
+            }
+        except Exception as e:
+            logger.error(f"filter_note error: {e}")
+            return {"status": "error", "reason": str(e)}
 
     def generate_canvas(self, community_id: int | None = None) -> dict:
         """Generate Obsidian Canvas files from Neo4j communities (Phase 9B).

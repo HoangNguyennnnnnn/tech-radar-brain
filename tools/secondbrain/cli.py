@@ -20,7 +20,11 @@ from .config import get_settings
 
 app = typer.Typer(no_args_is_help=True, add_completion=False, help="Second Brain CLI (sb)")
 graph_app = typer.Typer(no_args_is_help=True, help="PKG / Neo4j (Phase 3)")
+persona_app = typer.Typer(no_args_is_help=True, help="Persona synthesis (Phase 13)")
+benchmark_app = typer.Typer(no_args_is_help=True, help="Evaluation benchmark (Phase 15)")
 app.add_typer(graph_app, name="graph")
+app.add_typer(persona_app, name="persona")
+app.add_typer(benchmark_app, name="benchmark")
 console = Console()
 
 PARA_DIRS = [
@@ -520,6 +524,40 @@ def insight(
 
 
 @app.command()
+def filter(
+    folder: str = typer.Option(None, "--folder", help="Folder cụ thể (bỏ trống = toàn vault)"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi noise_summary vào frontmatter"),
+    report: bool = typer.Option(False, "--report", help="In FilterReport chi tiết"),
+) -> None:
+    """Phase 12: Phân loại và lọc noise trong vault trước khi index Neo4j.
+
+    Mặc định dry-run (không ghi). Dùng --apply để cập nhật frontmatter.
+    """
+    from .noise_filter import filter_report_to_text, filter_vault
+
+    vault = get_settings().vault_path
+    dry_run = not apply
+
+    with console.status("Đang phân loại chunks (LLM)..."):
+        try:
+            rpt = filter_vault(vault, folder=folder, dry_run=dry_run)
+        except Exception as e:
+            console.print(f"[red]Lỗi: {e}[/]")
+            raise typer.Exit(1) from e
+
+    console.print(filter_report_to_text(rpt))
+    if dry_run and rpt.total > 0:
+        console.print("[dim](dry-run: không ghi file. Dùng --apply để lưu noise_summary.)[/]")
+    elif apply and rpt.noise_summaries:
+        console.print(f"[green]✓ Đã ghi noise_summary cho {len(rpt.noise_summaries)} note.[/]")
+
+    if report and rpt.noise_summaries:
+        console.rule("[bold]Chi tiết noise summaries[/]")
+        for title, summary in rpt.noise_summaries.items():
+            console.print(f"\n[bold]{title}[/]\n{summary}")
+
+
+@app.command()
 def auto_relink(
     dry_run: bool = typer.Option(False, "--dry-run", help="Chỉ xem, không ghi"),
 ) -> None:
@@ -594,6 +632,123 @@ def auto_relink(
     )
     if dry_run:
         console.print("[dim](--dry-run mode, không ghi gì cả)[/]")
+
+
+# ── Phase 13 — Persona synthesis ─────────────────────────────────────────────
+
+@persona_app.command("build")
+def persona_build(
+    save: bool = typer.Option(False, "--save", help="Lưu vào _Meta/Persona_Profile.md"),
+    owner: str = typer.Option("the user", "--owner", help="Tên chủ vault"),
+) -> None:
+    """Quét vault → trích persona signals → tổng hợp PersonaProfile (LLM)."""
+    from .persona import build_persona
+
+    vault = get_settings().vault_path
+    with console.status("LLM đang trích persona signals..."):
+        try:
+            profile = build_persona(vault, save=save, owner_name=owner)
+        except Exception as e:
+            console.print(f"[red]Lỗi: {_llm_hint(e)}[/]")
+            raise typer.Exit(1) from e
+
+    console.print(profile.to_markdown())
+    if save:
+        console.print(
+            f"[green]✓ Đã lưu _Meta/Persona_Profile.md ({profile.source_note_count} note)[/]"
+        )
+
+
+@persona_app.command("show")
+def persona_show() -> None:
+    """Đọc PersonaProfile hiện tại từ _Meta/Persona_Profile.md."""
+    from .persona import load_persona
+
+    vault = get_settings().vault_path
+    profile = load_persona(vault)
+    if not profile:
+        console.print("[yellow]Chưa có Persona Profile. Chạy `sb persona build --save`.[/]")
+        return
+    console.print(profile.to_markdown())
+
+
+@persona_app.command("system-prompt")
+def persona_system_prompt() -> None:
+    """In system prompt sẽ được inject vào query."""
+    from .persona import load_persona
+
+    vault = get_settings().vault_path
+    profile = load_persona(vault)
+    if not profile:
+        console.print("[yellow]Chưa có Persona Profile. Chạy `sb persona build --save`.[/]")
+        return
+    console.print(profile.to_system_prompt())
+
+
+# ── Phase 15 — Benchmark ──────────────────────────────────────────────────────
+
+@benchmark_app.command("generate")
+def benchmark_generate(
+    n: int = typer.Option(2, "--n", help="Số Q&A mỗi note"),
+) -> None:
+    """Sinh Q&A pairs từ vault (lưu docs/benchmark_qa.jsonl)."""
+    from .benchmark import generate_qa_pairs, save_qa_pairs
+
+    vault = get_settings().vault_path
+    with console.status("LLM đang sinh Q&A pairs..."):
+        try:
+            pairs = generate_qa_pairs(vault, n_per_note=n)
+        except Exception as e:
+            console.print(f"[red]Lỗi: {_llm_hint(e)}[/]")
+            raise typer.Exit(1) from e
+
+    out = save_qa_pairs(pairs)
+    console.print(f"[green]✓ {len(pairs)} Q&A pairs → {out}[/]")
+
+
+@benchmark_app.command("run")
+def benchmark_run(
+    no_persona: bool = typer.Option(False, "--no-persona"),
+    no_filter: bool = typer.Option(False, "--no-filter"),
+) -> None:
+    """Chạy benchmark evaluation (cần Neo4j online)."""
+    from .benchmark import load_qa_pairs, run_benchmark, save_report
+    from .graph import get_session
+
+    vault = get_settings().vault_path
+    qa_pairs = load_qa_pairs()
+    if not qa_pairs:
+        console.print("[yellow]Chưa có Q&A. Chạy `sb benchmark generate` trước.[/]")
+        return
+
+    try:
+        with get_session() as session:
+            with console.status("Đang chạy evaluation..."):
+                report = run_benchmark(
+                    qa_pairs,
+                    session,
+                    vault,
+                    use_persona=not no_persona,
+                    use_noise_filter=not no_filter,
+                )
+    except Exception as e:
+        console.print(f"[red]Neo4j / LLM error: {e}[/]")
+        raise typer.Exit(1) from e
+
+    from .benchmark import format_report
+    console.print(format_report(report))
+    out = save_report(report, vault)
+    console.print(f"[green]✓ Report: {out}[/]")
+
+
+@benchmark_app.command("report")
+def benchmark_report() -> None:
+    """In docs/benchmark-report.md."""
+    report_path = Path("docs") / "benchmark-report.md"
+    if not report_path.exists():
+        console.print("[yellow]Chưa có report. Chạy `sb benchmark run`.[/]")
+        return
+    console.print(report_path.read_text(encoding="utf-8"))
 
 
 def _resolve_notes(

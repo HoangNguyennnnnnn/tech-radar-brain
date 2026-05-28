@@ -48,6 +48,16 @@ class Settings(BaseSettings):
     neo4j_user: str = "neo4j"
     neo4j_password: str = "secondbrain"
 
+    # Phase 12 — Noise Filter (Selective Memory Gate)
+    noise_filter_enabled: bool = False
+    noise_threshold: float = 0.6
+    noise_keep_knowledge_ref: bool = True
+
+    # Phase 14 — Adaptive Retrieval (Dynamic Weighted PageRank)
+    pagerank_enabled: bool = False
+    subgraph_max_nodes: int = 50
+    edge_weight_threshold: float = 0.3
+
 
 @lru_cache
 def get_settings() -> Settings:

@@ -19,8 +19,8 @@ Xây "bộ não thứ hai" gồm 3 lớp chồng lên nhau:
 **Quyết định kiến trúc đã chốt (không tự đổi nếu chưa hỏi người dùng):**
 MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Phase 6-8) ✅** — LLM qua Antigravity 2.0 thông qua MCP protocol (không quản lý API key), Neo4j local (Docker), Fallback chain (Antigravity → Ollama).
 
-**Trạng thái hiện tại (2026-05-28):** Phase 0–11 hoàn thành. Vault trống, sẵn sàng dùng thật. 132 unit test xanh.
-NodeRAG heterogeneous graph (Phase 9) + FSRS + HyperGraph (Phase 10) + Adaptive routing + Proactive agents (Phase 11).
+**Trạng thái hiện tại (2026-05-28):** Phase 0–15 hoàn thành. Vault trống, sẵn sàng dùng thật. 170 unit test xanh.
+Phase 12–15: Noise Gate + Persona Synthesis + Dynamic PageRank + Real Benchmark.
 
 ## 2. Tech stack
 
@@ -29,6 +29,10 @@ NodeRAG heterogeneous graph (Phase 9) + FSRS + HyperGraph (Phase 10) + Adaptive 
 | Phase 9 | **NodeRAG** heterogeneous graph (Chunk/Relation/Attribute nodes) + **Canvas** auto-gen + query cache |
 | Phase 10 | **FSRS** spaced rep + **ArchRAG** attributed community + **HyperGraphRAG** n-ary hyperedge |
 | Phase 11 | **Adaptive query routing** (Deep GraphRAG) + **Contradiction Resolution Agent** + **Knowledge Gap Detection** |
+| Phase 12 | **Noise Gate** (MemORAI dual-layer) — filter boilerplate/noise trước khi index Neo4j |
+| Phase 13 | **Persona Synthesis** — PersonaProfile từ vault, inject vào mọi LLM query |
+| Phase 14 | **Dynamic Weighted PageRank** — networkx subgraph + personalization từ seed scores |
+| Phase 15 | **Real Benchmark** — QA pairs + LLM-as-judge, A/B comparison (noise/persona impact) |
 | Tooling | Python 3.11+, quản lý bằng **uv** |
 | CLI | **Typer** + **Rich** (lệnh `sb`) |
 | Đọc note | **python-frontmatter** + **markdown-it-py** |
@@ -110,6 +114,22 @@ uv run sb insight [--save]           # narrative tuần → _Meta/
 uv run sb graph canvas                   # tất cả communities → vault/_Meta/Maps/*.canvas
 uv run sb graph canvas --community 0    # chỉ community 0
 
+# Phase 12: Noise filter
+uv run sb filter                         # dry-run: in tỷ lệ kept/dropped
+uv run sb filter --apply                 # ghi noise_summary vào frontmatter
+SB_NOISE_FILTER_ENABLED=true uv run sb graph build --all  # build với noise gate
+
+# Phase 13: Persona synthesis
+uv run sb persona build --save           # tạo _Meta/Persona_Profile.md
+uv run sb persona show                   # đọc profile hiện tại
+uv run sb persona system-prompt          # in system prompt inject vào query
+
+# Phase 15: Benchmark
+uv run sb benchmark generate            # sinh Q&A pairs → docs/benchmark_qa.jsonl
+uv run sb benchmark run                 # chạy evaluation (cần Neo4j)
+uv run sb benchmark run --no-persona    # A/B: không dùng persona
+uv run sb benchmark report              # in docs/benchmark-report.md
+
 # Chất lượng — luôn chạy trước khi báo "done"
 uv run pytest && uv run ruff check .
 ```
@@ -128,6 +148,7 @@ last_reviewed: 2026-05-28     # tùy chọn — phục vụ Spaced Repetition ch
 importance: medium           # tùy chọn (Phase 9A): low | medium | high | critical
 fsrs_stability: 1.0          # tùy chọn (Phase 10A): FSRS stability parameter
 fsrs_difficulty: 0.5         # tùy chọn (Phase 10A): FSRS difficulty (0.1–1.0)
+noise_summary: "..."         # tùy chọn (Phase 12): auto-generated bởi sb filter --apply
 ---
 ```
 
@@ -143,7 +164,7 @@ fsrs_difficulty: 0.5         # tùy chọn (Phase 10A): FSRS difficulty (0.1–1
 
 ## 6. Lộ trình Phase 0–4 (task con)
 
-Trạng thái: **Phase 0–8 ✅ · Phase 9 ✅ · Phase 10 ✅ · Phase 11 ✅**. 132 unit test xanh.
+Trạng thái: **Phase 0–15 ✅**. 170 unit test xanh.
 
 ### Phase 0 — Scaffold & nền tảng ✅
 - [x] `pyproject.toml` (uv) + cấu hình ruff/pytest
@@ -226,6 +247,36 @@ Trạng thái: **Phase 0–8 ✅ · Phase 9 ✅ · Phase 10 ✅ · Phase 11 ✅*
 - [x] **11A Adaptive routing**: `query.py` — `classify_query()` → local/community/global/multi_hop; `_local_search_deep()` cho 2-hop; `ask(adaptive=True)`
 - [x] **11B Contradiction Resolution**: `insight.py` — `resolve_contradiction()` + `resolve_all_contradictions()` → tạo Reconciliation Note trong `00_Inbox/`
 - [x] **11C Knowledge Gap Detection**: `insight_agent.py` — `detect_knowledge_gaps()` từ query history + orphan entities; `InsightReport.knowledge_gaps` field
+
+### Phase 12 — Selective Memory Gate (Noise Filter) ✅
+- [x] `noise_filter.py`: `ChunkRelevance` enum + `ChunkFilterResult` + `FilterReport`; `classify_chunk()` (LLM) + `filter_note_chunks()` (dual-layer) + `filter_vault()`
+- [x] Prompts: `memory_gate.txt` (phân loại chunk) + `noise_summary.txt` (tóm tắt dropped)
+- [x] `extract.py`: noise gate trong `_run_llm()` khi `SB_NOISE_FILTER_ENABLED=true`
+- [x] CLI: `sb filter [--apply] [--folder] [--report]`; MCP tool: `filter_note`
+- [x] Config: `SB_NOISE_FILTER_ENABLED`, `SB_NOISE_THRESHOLD`, `SB_NOISE_KNOWLEDGE_REF`
+- [x] 9 unit test xanh
+
+### Phase 13 — Persona Synthesis Layer ✅
+- [x] `persona.py`: `PersonaSignal` + `PersonaProfile` (with `to_system_prompt()`, `to_markdown()`)
+- [x] `extract_persona_signals()` (skip draft), `synthesize_persona()`, `build_persona()`, `load_persona()` (cache file)
+- [x] Prompts: `persona_extract.txt` + `persona_synthesize.txt`
+- [x] `query.py`: `ask()` load persona → inject vào `_generate_answer()` với `persona_ctx`
+- [x] CLI: `sb persona build|show|system-prompt`; MCP tools: `get_persona_context`, `rebuild_persona`
+- [x] 10 unit test xanh
+
+### Phase 14 — Dynamic Weighted PageRank ✅
+- [x] `query.py`: `SearchResult` dataclass + `_cosine_sim()` + `_find_seed_nodes()` (BM25) + `_build_query_subgraph()` (edge weights) + `_dynamic_pagerank()` (networkx) + `_local_search_pagerank()`
+- [x] `_local_search(use_pagerank=False)` flag; `ask()` đọc `SB_PAGERANK_ENABLED`
+- [x] `pyproject.toml`: thêm `networkx>=3.0` vào extras "graph"
+- [x] Config: `SB_PAGERANK_ENABLED`, `SB_SUBGRAPH_MAX_NODES`, `SB_EDGE_WEIGHT_THRESHOLD`
+- [x] 11 unit test xanh
+
+### Phase 15 — Real Benchmark & Evaluation ✅
+- [x] `benchmark.py`: `BenchmarkQA`, `BenchmarkResult`, `BenchmarkReport`; `generate_qa_pairs()` + `run_benchmark()` (A/B) + `save_report()`
+- [x] Prompts: `qa_generate_persona.txt` + `qa_judge_faithfulness.txt`
+- [x] CLI: `sb benchmark generate|run|report`; A/B flags: `--no-persona`, `--no-filter`
+- [x] Output: `docs/benchmark_qa.jsonl` (ground truth) + `docs/benchmark-report.md`
+- [x] 8 unit test xanh
 
 ## 7. Schema PKG (Phase 3 + 9C)
 

@@ -1,0 +1,9 @@
+Summarize the following dropped content in 1-2 sentences.
+Preserve any global context that might be useful for understanding related kept content.
+Do NOT include specific details — just the gist.
+If the dropped content has no useful context, output an empty string.
+
+Dropped chunks:
+"""
+{dropped_chunks}
+"""

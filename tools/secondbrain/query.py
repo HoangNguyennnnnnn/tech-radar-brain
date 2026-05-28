@@ -100,6 +100,205 @@ def _append_cache(question: str, result: AnswerResult) -> None:
         logger.warning(f"Query cache write failed: {e}")
 
 
+@dataclass
+class SearchResult:
+    """Phase 14 — Structured search result with provenance."""
+    content: str
+    source_note: str
+    score: float
+    pagerank_score: float = 0.0
+    seed_distance: int = 0
+    provenance_path: list[str] = field(default_factory=list)
+
+
+def _cosine_sim(a: list[float], b: list[float]) -> float:
+    """Cosine similarity giữa 2 vector."""
+    if not a or not b:
+        return 0.0
+    min_len = min(len(a), len(b))
+    dot = sum(x * y for x, y in zip(a[:min_len], b[:min_len], strict=False))
+    norm_a = sum(x * x for x in a[:min_len]) ** 0.5
+    norm_b = sum(x * x for x in b[:min_len]) ** 0.5
+    return dot / (norm_a * norm_b + 1e-10)
+
+
+def _find_seed_nodes(question: str, session: Any, top_k: int = 10) -> list[dict]:
+    """Phase 14: Tìm seed nodes bằng entity name match + BM25 scoring.
+
+    Reuse _search_terms() để extract terms, sau đó query Neo4j.
+    Returns list[{id, name, initial_score}].
+    """
+    terms = _search_terms(question)
+    if not terms:
+        return []
+
+    _ENTITY_LABELS = ["Concept", "Project", "Person", "Event", "Idea"]
+    rows = session.run(
+        "MATCH (n)"
+        " WHERE any(l IN labels(n) WHERE l IN $labels)"
+        "   AND any(term IN $terms WHERE toLower(n.name) CONTAINS toLower(term))"
+        " RETURN elementId(n) AS node_id, n.name AS name,"
+        "        size([term IN $terms WHERE toLower(n.name) CONTAINS toLower(term)]) AS match_count"
+        " LIMIT $top_k",
+        labels=_ENTITY_LABELS,
+        terms=terms,
+        top_k=top_k,
+    ).data()
+
+    max_count = max((r["match_count"] for r in rows), default=1)
+    return [
+        {
+            "id": r["node_id"],
+            "name": r["name"],
+            "initial_score": r["match_count"] / max_count,
+        }
+        for r in rows
+    ]
+
+
+def _build_query_subgraph(
+    seed_nodes: list[dict],
+    question: str,
+    session: Any,
+    max_nodes: int = 50,
+    max_hops: int = 2,
+) -> Any:
+    """Phase 14: Tạo DiGraph với edge weights từ query-content cosine similarity.
+
+    Lazy import networkx — chỉ load khi Phase 14 enabled.
+    """
+    import networkx as nx  # lazy import
+
+    try:
+        from . import embeddings as _emb
+        q_emb = _emb.embed(question)
+    except Exception:
+        q_emb = []
+
+    G = nx.DiGraph()
+    seed_ids = {n["id"] for n in seed_nodes}
+
+    for seed in seed_nodes:
+        G.add_node(seed["id"], name=seed["name"], score=seed["initial_score"])
+
+    if not seed_ids:
+        return G
+
+    seed_names = [n["name"] for n in seed_nodes]
+    rows = session.run(
+        "MATCH (n)-[r]->(m)"
+        " WHERE n.name IN $names"
+        "   AND any(l IN labels(m) WHERE l IN ['Concept','Project','Person','Event','Idea'])"
+        " RETURN elementId(n) AS src_id, n.name AS src_name,"
+        "        elementId(m) AS tgt_id, m.name AS tgt_name,"
+        "        type(r) AS rel_type,"
+        "        coalesce(r.source_note, '') AS note_ref"
+        " LIMIT $limit",
+        names=seed_names,
+        limit=max_nodes * 2,
+    ).data()
+
+    from .config import get_settings
+
+    threshold = get_settings().edge_weight_threshold
+
+    for row in rows:
+        edge_content = f"{row['src_name']} {row['rel_type']} {row['tgt_name']}"
+        try:
+            if q_emb:
+                from . import embeddings as _emb
+                edge_emb = _emb.embed(edge_content)
+                weight = _cosine_sim(q_emb, edge_emb)
+            else:
+                weight = 0.5  # fallback nếu embedding unavailable
+        except Exception:
+            weight = 0.5
+
+        if weight >= threshold:
+            G.add_node(row["tgt_id"], name=row["tgt_name"], note_ref=row["note_ref"])
+            G.add_edge(row["src_id"], row["tgt_id"], weight=weight, rel=row["rel_type"])
+
+    # Trim to max_nodes
+    if len(G.nodes) > max_nodes:
+        top_nodes = sorted(
+            G.nodes(data=True),
+            key=lambda x: x[1].get("score", 0),
+            reverse=True,
+        )[:max_nodes]
+        keep = {n[0] for n in top_nodes}
+        nodes_to_remove = [n for n in list(G.nodes) if n not in keep]
+        G.remove_nodes_from(nodes_to_remove)
+
+    return G
+
+
+def _dynamic_pagerank(
+    subgraph: Any,
+    seed_nodes: list[dict],
+) -> dict[str, float]:
+    """Phase 14: PageRank với edge weights + personalization từ seed scores."""
+    import networkx as nx  # lazy import
+
+    if len(subgraph.nodes) == 0:
+        return {}
+
+    personalization: dict[str, float] = {}
+    for seed in seed_nodes:
+        if seed["id"] in subgraph.nodes:
+            personalization[seed["id"]] = seed["initial_score"]
+
+    if not personalization:
+        return {}
+
+    total = sum(personalization.values()) or 1.0
+    personalization = {k: v / total for k, v in personalization.items()}
+
+    try:
+
+        scores = nx.pagerank(
+            subgraph,
+            weight="weight",
+            personalization=personalization,
+            alpha=0.85,
+            max_iter=100,
+        )
+    except nx.PowerIterationFailedConvergence:
+        scores = personalization
+
+    return scores
+
+
+def _local_search_pagerank(question: str, session: Any) -> tuple[str, list[str]]:
+    """Phase 14: PageRank-based local search. Trả về (context_str, source_notes)."""
+    from .config import get_settings
+
+    s = get_settings()
+    seeds = _find_seed_nodes(question, session, top_k=10)
+    if not seeds:
+        return "", []
+
+    subgraph = _build_query_subgraph(seeds, question, session, max_nodes=s.subgraph_max_nodes)
+    scores = _dynamic_pagerank(subgraph, seeds)
+
+    if not scores:
+        return "", []
+
+    top_nodes = sorted(scores.items(), key=lambda x: x[1], reverse=True)[:10]
+
+    lines: list[str] = []
+    source_notes: list[str] = []
+
+    for node_id, pr_score in top_nodes:
+        node_data = subgraph.nodes.get(node_id, {})
+        name = node_data.get("name", str(node_id))
+        note_ref = node_data.get("note_ref", "")
+        lines.append(f"• {name} (PageRank: {pr_score:.4f})")
+        if note_ref:
+            source_notes.append(note_ref)
+
+    return "\n".join(lines), source_notes
+
+
 def classify_query(question: str) -> str:
     """Phase 11A: Phân loại query để route đến chiến lược tìm kiếm phù hợp.
 
@@ -139,28 +338,29 @@ def ask(question: str, session: Any, use_cache: bool = True, adaptive: bool = Tr
             logger.info(f"Cache hit: {question[:60]}")
             return cached
 
+    # Phase 14: check if PageRank is enabled
+    from .config import get_settings
+    use_pagerank = get_settings().pagerank_enabled
+
     if adaptive:
         route = classify_query(question)
-        logger.info(f"Query route: {route} | {question[:60]}")
+        logger.info(f"Query route: {route} | PageRank: {use_pagerank} | {question[:60]}")
 
         if route == "community":
-            # Chủ yếu dùng community summaries
             local_ctx, sources = "", []
             global_ctx = _global_search(question, session)
         elif route == "global":
-            # Cả local và global, ưu tiên global
-            local_ctx, sources = _local_search(question, session)
+            local_ctx, sources = _local_search(question, session, use_pagerank=use_pagerank)
             global_ctx = _global_search(question, session)
         elif route == "multi_hop":
-            # Local 2-hop + global (deep traversal)
             local_ctx, sources = _local_search_deep(question, session)
             global_ctx = _global_search(question, session)
         else:
-            # "local" — entity-focused
-            local_ctx, sources = _local_search(question, session)
+            # "local" — entity-focused; use PageRank if enabled
+            local_ctx, sources = _local_search(question, session, use_pagerank=use_pagerank)
             global_ctx = ""
     else:
-        local_ctx, sources = _local_search(question, session)
+        local_ctx, sources = _local_search(question, session, use_pagerank=use_pagerank)
         global_ctx = _global_search(question, session)
 
     if not local_ctx and not global_ctx:
@@ -171,7 +371,21 @@ def ask(question: str, session: Any, use_cache: bool = True, adaptive: bool = Tr
             ),
         )
 
-    answer_text = _generate_answer(question, local_ctx, global_ctx)
+    # Phase 13: load persona context (cache file, no LLM call)
+    persona_ctx = ""
+    try:
+        from pathlib import Path as _Path
+
+        from .persona import load_persona
+
+        _vault = _Path(__file__).parent.parent.parent / "vault"
+        _persona = load_persona(_vault)
+        if _persona:
+            persona_ctx = _persona.to_system_prompt()
+    except Exception:
+        pass
+
+    answer_text = _generate_answer(question, local_ctx, global_ctx, persona_ctx=persona_ctx)
     result = AnswerResult(
         answer=answer_text,
         source_notes=sorted(set(sources)),
@@ -192,12 +406,19 @@ def _search_terms(question: str) -> list[str]:
     ][:12]
 
 
-def _local_search(question: str, session: Any) -> tuple[str, list[str]]:
+def _local_search(
+    question: str,
+    session: Any,
+    use_pagerank: bool = False,
+) -> tuple[str, list[str]]:
     """Tìm entity + chunk nodes khớp term → lấy 1-hop neighborhood.
 
     Phase 9C: kết hợp entity-level (ALLOWED_NODE_TYPES) và chunk-level
     để retrieval granularity tốt hơn.
     """
+    if use_pagerank:
+        return _local_search_pagerank(question, session)
+
     terms = _search_terms(question)
     if not terms:
         return "", []
@@ -441,10 +662,18 @@ def hybrid_search(
     return results
 
 
-def _generate_answer(question: str, local_ctx: str, global_ctx: str) -> str:
+def _generate_answer(
+    question: str,
+    local_ctx: str,
+    global_ctx: str,
+    persona_ctx: str = "",
+) -> str:
+    """LLM tổng hợp câu trả lời. Phase 13: inject persona_ctx vào system prompt."""
     from . import llm
 
     parts: list[str] = []
+    if persona_ctx:
+        parts.append(f"=== PERSONA CONTEXT ===\n{persona_ctx}")
     if local_ctx:
         parts.append(f"=== QUAN HỆ TRONG GRAPH ===\n{local_ctx}")
     if global_ctx:

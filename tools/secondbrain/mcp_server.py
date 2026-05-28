@@ -79,6 +79,138 @@ class MCPServer:
             method = request.method
             params = request.params or {}
 
+            # MCP Protocol: initialize
+            if method == "initialize":
+                return MCPResponse(
+                    result={
+                        "protocolVersion": "2024-11-05",
+                        "capabilities": {
+                            "tools": {}
+                        },
+                        "serverInfo": {
+                            "name": "secondbrain",
+                            "version": "1.0.0"
+                        }
+                    },
+                    id=request.id,
+                )
+
+            # MCP Protocol: initialized (confirmation)
+            if method == "initialized":
+                return MCPResponse(result={}, id=request.id)
+
+            # MCP Protocol: tools/list
+            if method == "tools/list":
+                return MCPResponse(
+                    result={
+                        "tools": [
+                            {
+                                "name": "read_brain",
+                                "description": "Search brain: vector + graph context",
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "query": {
+                                            "type": "string",
+                                            "description": "Search query"
+                                        },
+                                        "depth": {
+                                            "type": "integer",
+                                            "description": "Graph hops (1-2)",
+                                            "default": 1
+                                        }
+                                    },
+                                    "required": ["query"]
+                                }
+                            },
+                            {
+                                "name": "reflect_to_brain",
+                                "description": "Write/update note to Obsidian vault",
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "content": {
+                                            "type": "string",
+                                            "description": "Markdown with YAML frontmatter"
+                                        },
+                                        "note_path": {
+                                            "type": "string",
+                                            "description": "Path (default: 00_Inbox/)"
+                                        }
+                                    },
+                                    "required": ["content"]
+                                }
+                            },
+                            {
+                                "name": "search_graph",
+                                "description": "Find 1-hop neighbors in graph",
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "entity": {
+                                            "type": "string",
+                                            "description": "Entity name"
+                                        }
+                                    },
+                                    "required": ["entity"]
+                                }
+                            },
+                            {
+                                "name": "list_notes",
+                                "description": "List notes in folder",
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "folder": {
+                                            "type": "string",
+                                            "description": "Folder path"
+                                        }
+                                    },
+                                    "required": ["folder"]
+                                }
+                            },
+                            {
+                                "name": "get_contradiction_pairs",
+                                "description": "Get all contradictions",
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {}
+                                }
+                            }
+                        ]
+                    },
+                    id=request.id,
+                )
+
+            # MCP Protocol: tools/call
+            if method == "tools/call":
+                tool_name = params.get("name")
+                tool_args = params.get("arguments", {})
+
+                if tool_name == "read_brain":
+                    result = self.read_brain(
+                        tool_args.get("query"),
+                        tool_args.get("depth", 1)
+                    )
+                elif tool_name == "reflect_to_brain":
+                    result = self.reflect_to_brain(
+                        tool_args.get("content"),
+                        tool_args.get("note_path")
+                    )
+                elif tool_name == "search_graph":
+                    result = self.search_graph(tool_args.get("entity"))
+                elif tool_name == "list_notes":
+                    result = self.list_notes(tool_args.get("folder"))
+                elif tool_name == "get_contradiction_pairs":
+                    result = self.get_contradiction_pairs()
+                else:
+                    return MCPResponse(
+                        error={"code": -32601, "message": f"Tool not found: {tool_name}"},
+                        id=request.id,
+                    )
+                return MCPResponse(result=result, id=request.id)
+
+            # Legacy method dispatch (for direct calls)
             if method == "read_brain":
                 result = self.read_brain(params.get("query"), params.get("depth", 1))
             elif method == "reflect_to_brain":
@@ -357,6 +489,12 @@ class MCPServer:
 
 def main():
     """CLI entry point."""
+    import os
+
+    # Mark that we're running under Antigravity MCP
+    # This tells llm.py to use Antigravity's LLM integration
+    os.environ["ANTIGRAVITY_MCP_MODE"] = "true"
+
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s [%(name)s] %(levelname)s: %(message)s",
@@ -365,6 +503,13 @@ def main():
     from .config import get_settings
 
     vault = get_settings().vault_path
+    logger.info("=" * 60)
+    logger.info("🧠 Second Brain MCP Server — Antigravity Integration")
+    logger.info("=" * 60)
+    logger.info(f"Vault: {vault}")
+    logger.info("LLM: Antigravity (primary) → Ollama (fallback)")
+    logger.info("=" * 60)
+
     server = MCPServer(vault)
     server.run()
 

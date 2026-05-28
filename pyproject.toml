@@ -52,5 +52,6 @@ select = ["E", "F", "I", "UP", "B"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-q"
+# Mặc định bỏ qua integration test (cần Neo4j). Chạy chúng bằng `pytest -m integration`.
+addopts = "-q -m 'not integration'"
 markers = ["integration: requires a running Neo4j container (docker compose up -d neo4j)"]

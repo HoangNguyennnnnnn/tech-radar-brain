@@ -105,3 +105,24 @@ def rel_count(session: Any) -> int:
         types=list(ALLOWED_REL_TYPES),
     ).single()
     return int(result["c"]) if result else 0
+
+
+def existing_note_titles(session: Any) -> set[str]:
+    """Tên (title) của mọi :Note hiện có trong graph."""
+    rows = session.run("MATCH (n:Note) RETURN n.name AS name").data()
+    return {r["name"] for r in rows if r.get("name")}
+
+
+def prune_orphan_notes(session: Any, vault_titles: set[str]) -> int:
+    """Xoá :Note mồ côi (title không còn trong vault). Trả về số node đã xoá.
+
+    Idempotent: chạy lại khi vault không đổi → xoá 0 node.
+    """
+    result = session.run(
+        "MATCH (n:Note) WHERE NOT n.name IN $keep"
+        " WITH collect(n) AS orphans, count(n) AS deleted"
+        " FOREACH (x IN orphans | DETACH DELETE x)"
+        " RETURN deleted",
+        keep=list(vault_titles),
+    ).single()
+    return int(result["deleted"]) if result else 0

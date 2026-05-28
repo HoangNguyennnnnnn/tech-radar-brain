@@ -1,0 +1,14 @@
+Bạn là chuyên gia ra đề khảo bài để đánh giá hệ thống Knowledge Graph.
+
+NOTE TIÊU ĐỀ: {title}
+
+NỘI DUNG:
+{body}
+
+NHIỆM VỤ: Đặt MỘT câu hỏi tự nhiên bằng tiếng Việt, mà người trả lời ĐÚNG
+nhất khi đã đọc note này. Yêu cầu:
+- Câu hỏi phải cụ thể (không quá tổng quát).
+- Trả lời câu hỏi này cần thông tin xuất hiện trong note.
+- KHÔNG nhắc tới tên note trong câu hỏi.
+
+CHỈ TRẢ VỀ câu hỏi (một dòng, có dấu '?'). Không giải thích, không tiền tố.

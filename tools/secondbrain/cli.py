@@ -251,7 +251,13 @@ def graph_build(
     from rich.progress import track
 
     from .extract import extract_triples
-    from .graph import ensure_constraints, get_session, upsert_note, upsert_triple
+    from .graph import (
+        ensure_constraints,
+        get_session,
+        prune_orphan_notes,
+        upsert_note,
+        upsert_triple,
+    )
 
     vault = get_settings().vault_path
     notes = _resolve_notes(note_path, all_, vault)
@@ -272,9 +278,12 @@ def graph_build(
                 for t in triples:
                     upsert_triple(session, t, n.title)
                 total_triples += len(triples)
-        console.print(
-            f"[green]✓ {len(notes)} note, {total_triples} triples → Neo4j[/]"
-        )
+            # Chỉ prune khi build toàn vault — tránh xoá nhầm khi build 1 note.
+            pruned = prune_orphan_notes(session, {n.title for n in notes}) if all_ else 0
+        msg = f"[green]✓ {len(notes)} note, {total_triples} triples → Neo4j[/]"
+        if pruned:
+            msg += f" [dim](prune {pruned} note rác)[/]"
+        console.print(msg)
     except Exception as e:
         console.print(f"[red]Neo4j error: {e}[/]")
         console.print("[dim]Kiểm tra `docker compose up -d neo4j` và .env (SB_NEO4J_*).[/]")
@@ -361,11 +370,119 @@ def ask(question: str = typer.Argument(..., help="Câu hỏi ngôn ngữ tự nh
 
 # ── Phase 4 ───────────────────────────────────────────────────────────────────
 @app.command()
-def measure() -> None:
-    """Tính 5 chỉ số đánh giá → docs/measurement-report.md."""
+def measure(
+    semantic: bool = typer.Option(
+        False, "--semantic",
+        help="Bật eval ngữ nghĩa (LLM-as-judge tag quality + blind QA). Tốn LLM call.",
+    ),
+) -> None:
+    """Tính chỉ số đánh giá → docs/measurement-report.md.
+
+    Mặc định chỉ chạy nhóm cấu trúc (proxy, rẻ, không cần LLM).
+    Dùng --semantic để chạy thêm LLM-as-judge cho chất lượng tag + GraphRAG.
+    """
     from .measure import main as _measure_main
 
-    _measure_main()
+    _measure_main(semantic=semantic)
+
+
+# ── Phase 5 — Spaced repetition / Contradictions / Insight ───────────────────
+@app.command()
+def review(
+    apply: bool = typer.Option(
+        False, "--apply", help="Cập nhật last_reviewed=today cho note được liệt kê"
+    ),
+) -> None:
+    """Liệt kê note đến hạn ôn tập (theo confidence + last_reviewed)."""
+    from .review import list_due_in_vault, mark_reviewed
+
+    vault = get_settings().vault_path
+    due = list_due_in_vault(vault)
+    if not due:
+        console.print("[green]✓ Không có note nào đến hạn ôn tập.[/]")
+        return
+
+    tbl = Table("Note", "Confidence", "Last reviewed", "Quá hạn", "Chu kỳ", show_header=True)
+    for d in due:
+        conf = str(d.note.meta.get("confidence") or "medium")
+        last = d.last_reviewed.isoformat() if d.last_reviewed else "(chưa)"
+        tbl.add_row(d.note.title, conf, last, f"{d.days_overdue} ngày", f"{d.interval_days}d")
+    console.print(tbl)
+    console.print(f"[bold]{len(due)}[/] note đến hạn.")
+
+    if apply:
+        for d in due:
+            mark_reviewed(d.note)
+        console.print(f"[green]✓ Đã cập nhật last_reviewed cho {len(due)} note.[/]")
+
+
+@app.command()
+def contradictions(
+    detect: bool = typer.Option(
+        False, "--detect", help="Dùng LLM dò mâu thuẫn mới giữa các note liên quan"
+    ),
+) -> None:
+    """Liệt kê (hoặc dò) các mâu thuẫn trong Knowledge Graph."""
+    from .graph import get_session
+    from .insight import detect_contradictions, list_existing_contradictions
+
+    vault = get_settings().vault_path
+    try:
+        with get_session() as session:
+            if detect:
+                with console.status("LLM đang dò mâu thuẫn..."):
+                    new_pairs = detect_contradictions(vault, session)
+                console.print(f"[green]✓ Dò xong, phát hiện {len(new_pairs)} cặp mâu thuẫn mới.[/]")
+            existing = list_existing_contradictions(session)
+    except Exception as e:
+        console.print(f"[red]Neo4j error: {e}[/]")
+        raise typer.Exit(1) from e
+
+    if not existing:
+        console.print("[dim]Chưa có cạnh CONTRADICTS nào trong graph.[/]")
+        return
+    tbl = Table("Source", "→", "Target", "Lý do", show_header=True)
+    for p in existing:
+        tbl.add_row(p.src, "[red]CONTRADICTS[/]", p.tgt, p.rationale[:80])
+    console.print(tbl)
+
+
+@app.command()
+def insight(
+    days: int = typer.Option(14, "--days", help="Khoảng nhìn lại (ngày) cho 'note gần đây'"),
+    save: bool = typer.Option(False, "--save", help="Lưu narrative thành note trong _Meta/"),
+) -> None:
+    """Sinh insight tuần: chủ đề gần đây + cộng đồng + note quá hạn ôn."""
+    from .graph import get_session
+    from .insight import generate_insight, save_insight
+
+    vault = get_settings().vault_path
+    session_cm = None
+    try:
+        try:
+            session_cm = get_session()
+            session = session_cm.__enter__()
+        except Exception:
+            session = None  # không có Neo4j → vẫn chạy được nhưng không có community
+
+        with console.status("LLM đang sinh insight..."):
+            try:
+                body = generate_insight(vault, session, days=days)
+            except Exception as e:
+                console.print(f"[red]Lỗi LLM: {_llm_hint(e)}[/]")
+                raise typer.Exit(1) from e
+    finally:
+        if session_cm is not None:
+            try:
+                session_cm.__exit__(None, None, None)
+            except Exception:
+                pass
+
+    console.print("\n" + body)
+    if save:
+        from .digest import current_week
+        out = save_insight(body, current_week(), vault)
+        console.print(f"\n[green]✓ Đã lưu: {out.relative_to(vault)}[/]")
 
 
 def _resolve_notes(

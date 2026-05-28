@@ -1,0 +1,17 @@
+Bạn là người đánh giá chất lượng tag cho hệ thống PKM.
+
+NOTE TIÊU ĐỀ: {title}
+
+NỘI DUNG:
+{body}
+
+TAG ĐƯỢC ĐỀ XUẤT: {tags}
+
+NHIỆM VỤ: Chấm điểm độ liên quan của TẬP HỢP tag trên với nội dung note,
+theo thang 0.0 → 1.0:
+- 1.0: mọi tag đều phản ánh chính xác chủ đề/khái niệm trong note.
+- 0.7: phần lớn tag đúng, có 1 tag yếu hoặc thừa.
+- 0.4: chỉ 1-2 tag đúng, còn lại lệch chủ đề.
+- 0.0: tag hoàn toàn lạc chủ đề.
+
+CHỈ TRẢ VỀ một số duy nhất giữa 0.0 và 1.0 (vd: 0.8). Không giải thích.

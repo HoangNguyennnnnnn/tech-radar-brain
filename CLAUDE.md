@@ -28,10 +28,10 @@ MVP trước rồi mới PKG • LLM qua Cloud API (adapter `litellm`, đổi pr
 | Đọc note | **python-frontmatter** + **markdown-it-py** |
 | LLM gateway | **litellm** (`SB_LLM_MODEL` đổi provider) |
 | Embedding | **fastembed** (local, ONNX) |
-| Triple extraction | **langchain** + **langchain-neo4j** (`LLMGraphTransformer`) |
-| Graph DB | **Neo4j 5** (docker-compose) + driver `neo4j` |
-| Community detection | **Neo4j GDS** Leiden (fallback `leidenalg`+`igraph`) |
-| GraphRAG query | **neo4j-graphrag** (local + global search) |
+| Triple extraction | **LLM custom JSON** (schema ràng buộc theo `ALLOWED_NODE_TYPES`/`ALLOWED_REL_TYPES` ở [extract.py](tools/secondbrain/extract.py)) |
+| Graph DB | **Neo4j 5** (docker-compose) + driver `neo4j`; MERGE-only, idempotent; `prune_orphan_notes` dọn rác |
+| Community detection | **Neo4j GDS** Leiden (UNDIRECTED projection, chỉ rel type thực sự tồn tại) |
+| GraphRAG query | Custom local (entity + 1-hop) + global (community summaries) ở [query.py](tools/secondbrain/query.py) |
 | Test / lint | **pytest**, **ruff** |
 | Obsidian | Smart Connections, Dataview, Templater, Calendar, Obsidian Git, Spaced Repetition |
 
@@ -51,6 +51,7 @@ tools/secondbrain/     # Python package (import là `secondbrain`)
   tagging.py linking.py digest.py          # Phase 2
   extract.py graph.py community.py query.py # Phase 3
   measure.py                                # Phase 4
+  review.py insight.py                      # Phase 5 (spaced rep + contradictions + insight)
 tools/prompts/         # prompt templates
 tests/                 # pytest, mỗi module 1 file
 scripts/measure.py     # Phase 4 (wrapper gọi secondbrain.measure)
@@ -78,10 +79,14 @@ uv run sb tag --inbox                # Phase 2
 uv run sb link <note>                # Phase 2
 uv run sb digest                     # Phase 2
 uv run sb extract --all --dry-run    # Phase 3
-uv run sb graph build                # Phase 3
+uv run sb graph build --all          # Phase 3 (kèm prune orphan note)
 uv run sb graph communities          # Phase 3
 uv run sb ask "..."                  # Phase 3
-uv run sb measure                    # Phase 4
+uv run sb measure                    # Phase 4 (chỉ cấu trúc — rẻ, không LLM)
+uv run sb measure --semantic         # Phase 5: + LLM-as-judge (tốn LLM call)
+uv run sb review [--apply]           # Phase 5: spaced repetition
+uv run sb contradictions [--detect]  # Phase 5: liệt kê / dò mâu thuẫn
+uv run sb insight [--save]           # Phase 5: narrative tuần
 
 # Chất lượng — luôn chạy trước khi báo "done"
 uv run pytest
@@ -114,7 +119,7 @@ last_reviewed: 2026-05-28     # tùy chọn — phục vụ Spaced Repetition ch
 
 ## 6. Lộ trình Phase 0–4 (task con)
 
-Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅**. Đánh dấu `[x]` khi xong.
+Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅ · Phase 5 ✅**. Đánh dấu `[x]` khi xong.
 
 ### Phase 0 — Scaffold & nền tảng ✅
 - [x] `pyproject.toml` (uv) + cấu hình ruff/pytest
@@ -146,25 +151,50 @@ Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Pha
 - [x] Wire `sb extract`, `sb graph build|communities`, `sb ask`; 48 unit test xanh (mock Neo4j + mock LLM)
 
 ### Phase 4 — Đo lường & tinh chỉnh ✅
-- [x] `tools/secondbrain/measure.py` tính 5 chỉ số → `docs/measurement-report.md` (kết quả: 5/5 đạt)
-- [x] `scripts/measure.py` (wrapper); `sb measure` wired; 15 unit test xanh
+- [x] `tools/secondbrain/measure.py` tính 5 chỉ số cấu trúc → `docs/measurement-report.md`
+- [x] `scripts/measure.py` (wrapper); `sb measure` wired; unit test xanh
 - [ ] Tinh chỉnh prompt + ngưỡng cosine theo kết quả đo thực tế (sau khi có dữ liệu thật)
+
+### Phase 5 — Hardening + tính năng "second-brain" thực ✅
+- [x] **A1 — Fix PKG Coverage**: intersection-based (≤100%); `graph.existing_note_titles` + `prune_orphan_notes` (gọi cuối `sb graph build --all`)
+- [x] **A2 — LLM fallback chain**: `SB_LLM_FALLBACK` (csv litellm ids) → `llm.complete()` tự chuyển sang Ollama khi cloud 429/auth
+- [x] **B — Semantic eval**: `sb measure --semantic` chạy `eval_tag_quality` (LLM-as-judge) + `eval_blind_qa` (GraphRAG end-to-end QA); tách 2 nhóm "Cấu trúc" / "Ngữ nghĩa"
+- [x] **D1 — `sb review`**: spaced repetition theo `confidence` (low 7d/medium 21d/high 60d, override `SB_REVIEW_INTERVALS`); `--apply` cập nhật `last_reviewed`
+- [x] **D2 — `sb contradictions`**: liệt kê cạnh CONTRADICTS, `--detect` dùng LLM dò mới qua cặp note top-related
+- [x] **D3 — `sb insight`**: narrative tuần (chủ đề gần đây + community + note quá hạn); `--save` lưu `_Meta/Insight_YYYY-Www.md`
+- [x] Tests: `test_review`, `test_insight`, `test_llm` + cập nhật `test_measure` (94 unit test xanh)
 
 ## 7. Schema PKG (Phase 3)
 
 - **Node types:** `Concept`, `Project`, `Person`, `Event`, `Idea` (+ `Note` cho note gốc, để truy vết nguồn).
-- **Edge types:** `relates_to`, `derived_from`, `contradicts`, `supports` (+ `MENTIONS` từ Note → entity).
-- Ràng buộc các type này trong `LLMGraphTransformer(allowed_nodes=..., allowed_relationships=...)` để graph nhất quán.
+- **Edge types:** `RELATES_TO`, `DERIVED_FROM`, `CONTRADICTS`, `SUPPORTS` (+ `MENTIONS` từ Note → entity).
+- Ràng buộc qua `ALLOWED_NODE_TYPES` / `ALLOWED_REL_TYPES` (frozensets ở [extract.py](tools/secondbrain/extract.py)); LLM trả JSON, parser validate trước khi upsert.
+- `CONTRADICTS` có thể được trích bởi `sb extract`, hoặc dò chuyên biệt qua `sb contradictions --detect` (Phase 5).
 
-## 8. Definition of Done & 5 chỉ số
+## 8. Definition of Done & chỉ số nghiệm thu
 
-Một phase "done" khi: code chạy đúng theo lệnh ở mục 4, `pytest` + `ruff` xanh, và (Phase 1+) verify thủ công trong Obsidian. Chỉ số nghiệm thu (Phase 4):
+Một phase "done" khi: code chạy đúng theo lệnh ở mục 4, `pytest` + `ruff` xanh, và (Phase 1+) verify thủ công trong Obsidian.
 
-| Chỉ số | Target | Chỉ số | Target |
-|---|---|---|---|
-| Tỷ lệ tái sử dụng kiến thức | > 40% | PKG coverage | > 70% |
-| Tốc độ tìm kiếm | < 30s | Retrieval precision (top-5) | > 3/5 |
-| Độ chính xác auto-tag | > 80% | | |
+**Hai nhóm chỉ số — đọc với sự nghi ngờ phù hợp:**
+
+**Cấu trúc** (proxy, rẻ, deterministic — chạy mặc định `sb measure`). Đo *format & coverage*, KHÔNG đo chất lượng AI:
+
+| Chỉ số | Cách đo | Target |
+|---|---|---|
+| Tỷ lệ tái sử dụng kiến thức | % note có wikilink nội bộ (body hoặc `related`) | > 40% |
+| Tốc độ tìm kiếm | latency trung bình `_local_search` Neo4j | < 30 000 ms |
+| Tag namespace compliance | % tag bắt đầu bằng `project/ area/ domain/ type/` | > 80% |
+| PKG Coverage | **(intersection)** # title vault có :Note / # note vault, ≤100% | > 70% |
+| Retrieval precision (top-5) | recall của `related` trong top-5 cosine (ground truth tự gán) | > 60% |
+
+**Ngữ nghĩa** (LLM-as-judge — chỉ chạy `sb measure --semantic`, tốn LLM call). Đo *chất lượng output thực sự*:
+
+| Chỉ số | Cách đo | Target |
+|---|---|---|
+| Tag quality | LLM chấm tag gợi ý 0–1 trên N note mẫu | > 0.70 |
+| Blind QA (GraphRAG end-to-end) | LLM sinh Q từ note → `sb ask` → LLM judge đúng + cite nguồn | > 0.50 |
+
+> **Lưu ý đọc số.** Trên seed vault 17 note, các con số cấu trúc là proxy — *cái dễ đo*, không phải chất lượng AI thật. Chất lượng thực sự cần `--semantic` + vault lớn hơn + chạy nhiều lần. PKG Coverage trước Phase 5 *từng báo >100%* do `:Note` rác từ build cũ — đã fix bằng intersection-based + `prune_orphan_notes`.
 
 ## 9. Guardrails cho AI agent
 

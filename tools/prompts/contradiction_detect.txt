@@ -1,0 +1,18 @@
+Bạn là người soát mâu thuẫn (contradiction checker) cho một bộ ghi chú PKM.
+
+NOTE A — "{title_a}":
+{body_a}
+
+NOTE B — "{title_b}":
+{body_b}
+
+NHIỆM VỤ: Hai note trên có MÂU THUẪN trực tiếp về sự kiện / số liệu /
+khẳng định nào không? (Khác chủ đề ≠ mâu thuẫn. Bổ sung nhau ≠ mâu thuẫn.)
+
+QUY TẮC OUTPUT:
+- Nếu CÓ mâu thuẫn: trả về 2 dòng:
+    Yes
+    <giải thích ngắn 1 câu mâu thuẫn ở đâu>
+- Nếu KHÔNG: trả về duy nhất 1 dòng: No
+
+Tuyệt đối không xuất gì khác.

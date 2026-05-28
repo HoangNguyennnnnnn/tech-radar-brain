@@ -148,28 +148,58 @@ def test_tag_accuracy_na_when_no_tags(tmp_path: Path):
     assert m.value == "N/A"
 
 
-# ── measure_pkg_coverage ───────────────────────────────────────────────────────
+# ── measure_pkg_coverage (intersection-based, ≤100%) ─────────────────────────
 
-def test_pkg_coverage_with_mock_session(tmp_path: Path):
+@patch("secondbrain.graph.get_session")
+@patch("secondbrain.graph.existing_note_titles")
+def test_pkg_coverage_intersection(mock_titles, mock_session, tmp_path: Path):
+    # Vault có 2 note (A, B). Graph có A và Stale (mồ côi).
     n1 = _note(tmp_path, "A.md", NOTE_LINKED)
     n2 = _note(tmp_path, "B.md", NOTE_UNLINKED)
-    session = MagicMock()
-    session.run.return_value.single.return_value = {"c": 1}
+    mock_session.return_value.__enter__.return_value = MagicMock()
+    mock_titles.return_value = {"A", "Stale"}
 
-    with patch("secondbrain.measure.measure_pkg_coverage") as mock_fn:
-        mock_fn.return_value = Metric("PKG Coverage", 0.5, "> 70%", False, "1/2 note")
-        result = mock_fn([n1, n2])
+    from secondbrain.measure import measure_pkg_coverage
+    m = measure_pkg_coverage([n1, n2])
+    # Chỉ A khớp → 1/2 = 50%. KHÔNG vượt 100% dù graph có node thừa.
+    assert m.value == 0.5
+    assert m.passed is False
+    assert "1/2" in m.detail
 
-    assert result.value == 0.5
-    assert result.passed is False
 
-
-def test_pkg_coverage_na_when_neo4j_offline(tmp_path: Path):
+@patch("secondbrain.graph.get_session")
+@patch("secondbrain.graph.existing_note_titles")
+def test_pkg_coverage_caps_at_100(mock_titles, mock_session, tmp_path: Path):
+    # Vault 1 note, graph có node đó + 5 node rác → coverage = 100%, không > 100%.
     n = _note(tmp_path, "A.md", NOTE_LINKED)
-    with patch("secondbrain.measure.measure_pkg_coverage") as mock_fn:
-        mock_fn.return_value = Metric("PKG Coverage", "N/A", "> 70%", None, "offline")
-        result = mock_fn([n])
-    assert result.passed is None
+    mock_session.return_value.__enter__.return_value = MagicMock()
+    mock_titles.return_value = {"A", "Stale1", "Stale2", "Stale3", "Stale4", "Stale5"}
+
+    from secondbrain.measure import measure_pkg_coverage
+    m = measure_pkg_coverage([n])
+    assert m.value == 1.0
+    assert m.passed is True
+
+
+@patch("secondbrain.graph.get_session", side_effect=RuntimeError("Neo4j offline"))
+def test_pkg_coverage_na_when_neo4j_offline(mock_session, tmp_path: Path):
+    n = _note(tmp_path, "A.md", NOTE_LINKED)
+    from secondbrain.measure import measure_pkg_coverage
+    m = measure_pkg_coverage([n])
+    assert m.passed is None
+    assert m.value == "N/A"
+
+
+# ── Metric.kind default ──────────────────────────────────────────────────────
+
+def test_metric_default_kind_is_structural():
+    m = Metric("X", 0.5, "> 0", True, "")
+    assert m.kind == "structural"
+
+
+def test_metric_explicit_semantic_kind():
+    m = Metric("Y", 0.8, "> 0", True, "", kind="semantic")
+    assert m.kind == "semantic"
 
 
 # ── render_report ──────────────────────────────────────────────────────────────
@@ -200,3 +230,87 @@ def test_render_report_all_na():
     metrics = [Metric("X", "N/A", "> 0%", None, "") for _ in range(5)]
     report = render_report(metrics, "2026-01-01", 0)
     assert "0 đạt · 0 chưa đạt · 5 N/A" in report
+
+
+def test_render_report_splits_structural_and_semantic():
+    metrics = [
+        Metric("Reuse", 0.6, "> 40%", True, "", kind="structural"),
+        Metric("TagJudge", 0.8, "> 0.7", True, "", kind="semantic"),
+    ]
+    report = render_report(metrics, "2026-05-28", 10)
+    assert "## Cấu trúc" in report
+    assert "## Ngữ nghĩa" in report
+    assert "Lưu ý đọc số" in report  # caveat present
+    # Cả 2 đều xuất hiện trong đúng section
+    structural_section = report.split("## Cấu trúc")[1].split("## Ngữ nghĩa")[0]
+    semantic_section = report.split("## Ngữ nghĩa")[1].split("## Chi tiết")[0]
+    assert "Reuse" in structural_section
+    assert "TagJudge" in semantic_section
+
+
+def test_render_report_semantic_section_empty_when_no_semantic():
+    metrics = [Metric("X", 0.5, "> 0", True, "", kind="structural")]
+    report = render_report(metrics, "2026-05-28", 1)
+    assert "## Ngữ nghĩa" in report
+    assert "sb measure --semantic" in report  # fallback hint shown
+
+
+# ── Semantic evals (mocked LLM) ──────────────────────────────────────────────
+
+def test_score_from_text_parses_float():
+    from secondbrain.measure import _score_from_text
+    assert _score_from_text("0.8") == 0.8
+    assert _score_from_text("Score: 0.45 because...") == 0.45
+    assert _score_from_text("1.0 (perfect)") == 1.0
+    assert _score_from_text("không có số") is None
+
+
+def test_eval_tag_quality_averages_llm_scores(tmp_path: Path):
+    n = _note(tmp_path, "A.md", NOTE_LINKED)
+    from secondbrain.measure import eval_tag_quality
+    from secondbrain.tagging import TagSuggestion
+
+    with patch("secondbrain.tagging.collect_tags", return_value=["domain/ai"]), \
+         patch("secondbrain.tagging.suggest_tags",
+               return_value=[TagSuggestion("domain/ai", "fits")]), \
+         patch("secondbrain.llm.complete", return_value="0.85"):
+        m = eval_tag_quality([n], tmp_path)
+    assert m.kind == "semantic"
+    assert m.value == 0.85
+    assert m.passed is True
+
+
+def test_eval_tag_quality_na_when_no_body(tmp_path: Path):
+    # Note có body trống → bỏ qua sample
+    p = tmp_path / "empty.md"
+    p.write_text(
+        "---\ncreated: 2026-05-28\ntags: [type/concept]\n"
+        "status: draft\nconfidence: low\n---\n",
+        encoding="utf-8",
+    )
+    n = vault_io.load_note(p)
+    from secondbrain.measure import eval_tag_quality
+    m = eval_tag_quality([n], tmp_path)
+    assert m.passed is None
+    assert m.value == "N/A"
+
+
+def test_eval_blind_qa_judges_via_llm(tmp_path: Path):
+    body = "RAG dùng vector embedding để truy hồi đoạn văn." * 10  # > 200 chars
+    frontmatter = (
+        "---\ncreated: 2026-05-28\ntags: [type/concept]\n"
+        "status: draft\nconfidence: low\n---\n"
+    )
+    n = _note(tmp_path, "RAG.md", frontmatter + body)
+    from secondbrain.measure import eval_blind_qa
+    from secondbrain.query import AnswerResult
+
+    fake_ask = AnswerResult(answer="RAG dùng vector.", source_notes=["RAG"])
+    with patch("secondbrain.graph.get_session") as mock_gs, \
+         patch("secondbrain.query.ask", return_value=fake_ask), \
+         patch("secondbrain.llm.complete", side_effect=["RAG là gì?", "0.9"]):
+        mock_gs.return_value.__enter__.return_value = MagicMock()
+        m = eval_blind_qa([n])
+    assert m.kind == "semantic"
+    assert m.value == 0.9
+    assert m.passed is True

@@ -30,6 +30,11 @@ class Settings(BaseSettings):
     llm_model: str = "gemini/gemini-2.0-flash"
     llm_temperature: float = 0.2
 
+    # Fallback chain khi model chính lỗi quota/auth (csv litellm model ids).
+    #   vd "ollama/llama3.2,ollama/qwen2.5:3b" — cần Ollama đang chạy local.
+    # Để rỗng = không fallback. Phục vụ chống-quota: cloud hết → local đỡ.
+    llm_fallback: str = ""
+
     # Embedding (fastembed). Vault tiếng Việt nên đổi sang model đa ngữ,
     # vd "intfloat/multilingual-e5-large" hoặc "BAAI/bge-m3".
     embedding_model: str = "BAAI/bge-small-en-v1.5"

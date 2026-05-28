@@ -299,7 +299,9 @@ class MCPServer:
         }
 
     def reflect_to_brain(self, content: str, note_path: str | None = None) -> dict:
-        """Write/update note in Obsidian.
+        """Write/update note in Obsidian, then auto-index into Neo4j graph.
+
+        Flow: Save note → load note → extract triples → upsert to Neo4j
 
         Args:
             content: Note markdown content (with frontmatter)
@@ -309,32 +311,67 @@ class MCPServer:
             dict with keys:
                 - path: path to created/updated note
                 - status: "created" | "updated"
+                - graph: triples count indexed, or error message
         """
         from datetime import datetime
 
         try:
             if note_path is None:
-                # Create new note with timestamp
                 timestamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
                 note_path = self.vault_path / "00_Inbox" / f"auto_{timestamp}.md"
             else:
                 note_path = self.vault_path / note_path
 
-            # Ensure parent directory exists
             note_path.parent.mkdir(parents=True, exist_ok=True)
-
             status = "created" if not note_path.exists() else "updated"
             note_path.write_text(content, encoding="utf-8")
 
             logger.info(f"Reflected to brain: {note_path.relative_to(self.vault_path)}")
+
+            # Auto-index into graph
+            graph_result = self._auto_index_note(note_path)
+
             return {
-                "path": str(note_path.relative_to(self.vault_path)),
+                "path": str(note_path.relative_to(self.vault_path)).replace("\\", "/"),
                 "status": status,
+                "graph": graph_result,
             }
 
         except Exception as e:
             logger.error(f"reflect_to_brain error: {e}")
             raise
+
+    def _auto_index_note(self, note_path: Path) -> dict:
+        """Auto-extract triples from note and upsert into Neo4j.
+
+        Called automatically after reflect_to_brain().
+        Graceful: if Neo4j offline or LLM fails, returns error info (no crash).
+        """
+        try:
+            from . import vault_io
+            from .extract import extract_triples
+            from .graph import ensure_constraints, upsert_note, upsert_triple
+
+            note = vault_io.load_note(note_path)
+            session = self._get_graph_session()
+
+            if session is None:
+                return {"status": "skipped", "reason": "Neo4j offline"}
+
+            ensure_constraints(session)
+            upsert_note(session, note)
+
+            triples = extract_triples(note)
+            for t in triples:
+                upsert_triple(session, t, note.title)
+
+            logger.info(f"Auto-indexed: {note.title} ({len(triples)} triples)")
+            return {"status": "indexed", "triples": len(triples), "note": note.title}
+
+        except Exception as e:
+            # Non-fatal: note is saved, graph indexing failed
+            logger.warning(f"Auto-index failed (non-fatal): {e}")
+            return {"status": "failed", "reason": str(e)}
 
     def search_graph(self, entity: str) -> dict:
         """Local entity search (1-hop).

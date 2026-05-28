@@ -176,6 +176,26 @@ class MCPServer:
                                     "type": "object",
                                     "properties": {}
                                 }
+                            },
+                            {
+                                "name": "build_graph",
+                                "description": (
+                                    "Extract semantic triples from all vault notes "
+                                    "and upsert into Neo4j. Call after reflect_to_brain "
+                                    "or when user asks to rebuild knowledge graph."
+                                ),
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "folder": {
+                                            "type": "string",
+                                            "description": (
+                                                "Folder to index (default: all vault). "
+                                                "e.g. '00_Inbox', '_Atomic'"
+                                            )
+                                        }
+                                    }
+                                }
                             }
                         ]
                     },
@@ -203,6 +223,8 @@ class MCPServer:
                     result = self.list_notes(tool_args.get("folder"))
                 elif tool_name == "get_contradiction_pairs":
                     result = self.get_contradiction_pairs()
+                elif tool_name == "build_graph":
+                    result = self.build_graph(tool_args.get("folder"))
                 else:
                     return MCPResponse(
                         error={"code": -32601, "message": f"Tool not found: {tool_name}"},
@@ -495,6 +517,64 @@ class MCPServer:
         return {
             "pairs": pairs,
             "count": len(pairs),
+        }
+
+    def build_graph(self, folder: str | None = None) -> dict:
+        """Extract triples from vault and upsert into Neo4j.
+
+        Called by Antigravity when user asks to rebuild knowledge graph,
+        or automatically after a batch of reflect_to_brain() calls.
+        Uses Antigravity's LLM (via ANTIGRAVITY_MCP_MODE=true) for extraction.
+
+        Args:
+            folder: Optional sub-folder to limit scope (e.g. "00_Inbox")
+
+        Returns:
+            dict with notes, triples counts and any errors
+        """
+        from . import vault_io
+        from .extract import extract_triples
+        from .graph import ensure_constraints, prune_orphan_notes, upsert_note, upsert_triple
+
+        session = self._get_graph_session()
+        if not session:
+            return {"status": "skipped", "reason": "Neo4j offline"}
+
+        target = self.vault_path / folder if folder else self.vault_path
+        notes = list(vault_io.iter_notes(target))
+
+        if not notes:
+            return {"status": "skipped", "reason": f"No notes in {target}"}
+
+        ensure_constraints(session)
+        total_triples = 0
+        errors = []
+
+        for note in notes:
+            upsert_note(session, note)
+            try:
+                triples = extract_triples(note)
+                for t in triples:
+                    upsert_triple(session, t, note.title)
+                total_triples += len(triples)
+            except Exception as e:
+                errors.append(f"{note.title}: {e}")
+
+        # Prune orphan nodes if full vault rebuild
+        pruned = 0
+        if not folder:
+            pruned = prune_orphan_notes(session, {n.title for n in notes})
+
+        logger.info(
+            f"build_graph: {len(notes)} notes, {total_triples} triples"
+            f"{f', {pruned} pruned' if pruned else ''}"
+        )
+        return {
+            "status": "done",
+            "notes": len(notes),
+            "triples": total_triples,
+            "pruned": pruned,
+            "errors": errors,
         }
 
     def run(self):

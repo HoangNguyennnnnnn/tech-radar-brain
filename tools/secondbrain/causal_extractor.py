@@ -13,7 +13,6 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import dataclass
-from typing import Any
 
 from . import llm
 
@@ -37,7 +36,8 @@ class CausalChain:
     reasoning: str
 
 
-CAUSAL_EXTRACTION_PROMPT = """Analyze the note and identify causal relationships. Extract chains of cause→effect.
+CAUSAL_EXTRACTION_PROMPT = """Analyze the note and identify causal relationships.
+Extract chains of cause→effect.
 
 Note title: {title}
 Note body: {body}
@@ -113,7 +113,7 @@ def extract_causal_chains(title: str, body: str) -> list[CausalChain]:
 
         return chains
 
-    except Exception as e:
+    except Exception:
         return []
 
 

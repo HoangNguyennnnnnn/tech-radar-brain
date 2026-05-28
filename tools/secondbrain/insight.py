@@ -153,3 +153,80 @@ def save_insight(body: str, week: str, vault: Path) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(frontmatter + title + body.strip() + "\n", encoding="utf-8")
     return out
+
+
+# ── Phase 8: Decision Records ──────────────────────────────────────────────────
+
+def generate_decision_records(
+    contradictions: list[ContradictionPair],
+    session: Any | None = None,
+) -> dict[str, str]:
+    """Phase 8: Generate LLM explanation for each contradiction.
+
+    Args:
+        contradictions: List of ContradictionPair
+        session: Neo4j session (optional)
+
+    Returns:
+        Dict mapping "src→tgt" to LLM-generated rationale
+    """
+    from . import llm
+
+    records = {}
+
+    template = (_PROMPTS_DIR / "contradiction_rationale.txt").read_text(encoding="utf-8")
+
+    for pair in contradictions[:10]:  # Limit to avoid excessive LLM calls
+        try:
+            rationale = llm.complete(
+                template.format(
+                    src=pair.src,
+                    tgt=pair.tgt,
+                    existing_rationale=pair.rationale,
+                )
+            ).strip()
+            records[f"{pair.src} → {pair.tgt}"] = rationale
+        except Exception:
+            continue
+
+    return records
+
+
+def save_decision_records(
+    records: dict[str, str],
+    week: str,
+    vault: Path,
+) -> Path:
+    """Save decision records markdown file.
+
+    Args:
+        records: Dict mapping contradiction to rationale
+        week: Week string (e.g., "2026-W22")
+        vault: Vault path
+
+    Returns:
+        Path to created file
+    """
+    today = date.today().isoformat()
+    frontmatter = (
+        "---\n"
+        f"created: {today}\n"
+        "tags: [type/decision]\n"
+        "status: reference\n"
+        "---\n"
+    )
+
+    lines = [
+        frontmatter,
+        f"# Decision Records — {week}\n",
+        "_Explanations for detected contradictions_\n",
+    ]
+
+    for pair, rationale in records.items():
+        lines.append(f"## {pair}\n")
+        lines.append(f"{rationale}\n")
+
+    out = vault / _INSIGHT_OUTPUT_DIR / f"Decisions_{week}.md"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text("\n".join(lines), encoding="utf-8")
+    return out

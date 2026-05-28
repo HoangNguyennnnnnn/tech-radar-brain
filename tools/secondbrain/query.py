@@ -10,10 +10,9 @@ Answer       : LLM tổng hợp từ context local + global, kèm note nguồn.
 
 from __future__ import annotations
 
+import logging
 from dataclasses import dataclass, field
 from typing import Any
-
-import logging
 
 logger = logging.getLogger("secondbrain.query")
 
@@ -173,17 +172,23 @@ def hybrid_search(
                     term=term,
                 ).data()
                 for match in matches:
-                    name = match["n.name"] if isinstance(match["n.name"], str) else match.get("name")
+                    if isinstance(match["n.name"], str):
+                        name = match["n.name"]
+                    else:
+                        name = match.get("name")
                     if name:
-                        bm25_scores[name] = bm25_scores.get(name, 0) + match.get("freq", 1)
-            results["bm25_results"] = sorted(bm25_scores.items(), key=lambda x: x[1], reverse=True)[:10]
+                        freq = match.get("freq", 1)
+                        bm25_scores[name] = bm25_scores.get(name, 0) + freq
+            results["bm25_results"] = sorted(
+                bm25_scores.items(), key=lambda x: x[1], reverse=True
+            )[:10]
 
         # Vector: Semantic search (using vault embedding if available)
         if use_vector:
             try:
-                from . import vault_io
-                from . import embeddings
                 from pathlib import Path
+
+                from . import embeddings, vault_io
 
                 vault_path = Path(__file__).parent.parent.parent / "vault"
                 notes = list(vault_io.iter_notes(vault_path))
@@ -192,11 +197,16 @@ def hybrid_search(
                     scores = []
                     for note in notes:
                         note_emb = embeddings.embed(note.body[:500])
-                        # Simple cosine-like score
-                        score = sum(a*b for a, b in zip(query_emb[:min(len(query_emb), len(note_emb))],
-                                                        note_emb[:min(len(query_emb), len(note_emb))])) / (sum(a*a for a in query_emb)**0.5 + 1e-10)
+                        min_len = min(len(query_emb), len(note_emb))
+                        q = query_emb[:min_len]
+                        n = note_emb[:min_len]
+                        dot = sum(a * b for a, b in zip(q, n, strict=False))
+                        norm = (sum(a * a for a in q) ** 0.5) + 1e-10
+                        score = dot / norm
                         scores.append((note.title, score))
-                    results["vector_results"] = sorted(scores, key=lambda x: x[1], reverse=True)[:10]
+                    results["vector_results"] = sorted(
+                        scores, key=lambda x: x[1], reverse=True
+                    )[:10]
             except Exception as e:
                 logger.warning(f"Vector search unavailable: {e}")
 
@@ -215,7 +225,7 @@ def hybrid_search(
             all_scores[entity] = all_scores.get(entity, 0) + score
         for entity, score in results["vector_results"]:
             all_scores[entity] = all_scores.get(entity, 0) + score * 0.8
-        for entity, score in results["graph_results"]:
+        for entity, _score in results["graph_results"]:
             all_scores[entity] = all_scores.get(entity, 0) + 5  # Graph results heavily weighted
 
         results["merged"] = sorted(all_scores.items(), key=lambda x: x[1], reverse=True)[:15]

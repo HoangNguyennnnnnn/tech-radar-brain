@@ -493,8 +493,8 @@ def auto_relink(
 
     Dùng khi Antigravity agent chạy đêm để tự động sắp xếp orphan notes.
     """
-    from .tagging import apply_tags, suggest_tags, collect_tags
     from .linking import find_related
+    from .tagging import apply_tags, collect_tags, suggest_tags
 
     vault = get_settings().vault_path
     inbox = vault / "00_Inbox"

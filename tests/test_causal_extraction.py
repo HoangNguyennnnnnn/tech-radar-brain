@@ -3,9 +3,8 @@
 from __future__ import annotations
 
 from secondbrain.causal_extractor import (
-    CausalTriple,
     CausalChain,
-    extract_causal_chains,
+    CausalTriple,
     format_causal_edges,
 )
 

@@ -3,9 +3,9 @@
 from __future__ import annotations
 
 import json
-import pytest
 from pathlib import Path
 
+import pytest
 from secondbrain.mcp_server import MCPRequest, MCPResponse, MCPServer
 
 

@@ -1,7 +1,8 @@
 """Phase 6 — Antigravity MCP Server Bridge.
 
 MCP (Model Context Protocol) server that exposes Second Brain as tools for Antigravity.
-Antigravity acts as the "Brain" (reasoning, LLM calls), this server is the "Brawn" (tools) + "Memory" (graph/vault).
+Antigravity acts as the "Brain" (reasoning, LLM calls), this server is the
+"Brawn" (tools) + "Memory" (graph/vault).
 
 Tools exposed:
 - read_brain(query, depth) → Search graph + vector, return context
@@ -16,8 +17,8 @@ Communication: JSON-RPC over stdio (no Internet, no API key needed for local con
 from __future__ import annotations
 
 import json
-import sys
 import logging
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -122,18 +123,16 @@ class MCPServer:
 
         try:
             # 1. Vector search (semantic)
-            from .linking import find_related
             from . import vault_io
+            from .linking import find_related
 
             notes = list(vault_io.iter_notes(self.vault_path))
 
             # Find notes by vector similarity
             best_match = None
-            best_score = 0
             for n in notes:
                 if query.lower() in n.title.lower():
                     best_match = n
-                    best_score = 0.9
                     break
 
             if best_match:

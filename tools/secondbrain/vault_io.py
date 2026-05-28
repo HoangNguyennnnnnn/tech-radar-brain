@@ -75,3 +75,21 @@ def validate_frontmatter(note: Note) -> list[str]:
         issues.append(f"confidence không hợp lệ: {conf!r} (cho phép {sorted(VALID_CONFIDENCE)})")
 
     return issues
+
+
+def save_note(note: Note, path: str | Path = None) -> None:
+    """Lưu note vào file (cập nhật frontmatter + body)."""
+    path = Path(path or note.path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    post = frontmatter.Post(note.body, **note.meta)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(frontmatter.dumps(post))
+
+    # Cập nhật path của note nếu đã move
+    note.path = path
+
+
+def delete_note(path: str | Path) -> None:
+    """Xoá file note."""
+    Path(path).unlink(missing_ok=True)

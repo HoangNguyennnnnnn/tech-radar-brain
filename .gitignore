@@ -19,5 +19,6 @@ dist/
 # Obsidian (giữ cấu hình plugin, bỏ state máy-cá-nhân)
 vault/.obsidian/workspace*.json
 vault/.obsidian/cache/
+vault/.obsidian/graph.json
 vault/.smart-env/
 .trash/

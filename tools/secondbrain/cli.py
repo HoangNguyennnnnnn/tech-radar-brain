@@ -485,6 +485,83 @@ def insight(
         console.print(f"\n[green]✓ Đã lưu: {out.relative_to(vault)}[/]")
 
 
+@app.command()
+def auto_relink(
+    dry_run: bool = typer.Option(False, "--dry-run", help="Chỉ xem, không ghi"),
+) -> None:
+    """Phase 7: Dọn dẹp Inbox — auto-tag + auto-link + auto-move to _Atomic.
+
+    Dùng khi Antigravity agent chạy đêm để tự động sắp xếp orphan notes.
+    """
+    from .tagging import apply_tags, suggest_tags, collect_tags
+    from .linking import find_related
+
+    vault = get_settings().vault_path
+    inbox = vault / "00_Inbox"
+
+    if not inbox.is_dir():
+        console.print("[yellow]00_Inbox/ không tồn tại.[/]")
+        return
+
+    notes = list(vault_io.iter_notes(inbox))
+    if not notes:
+        console.print("[yellow]00_Inbox/ trống.[/]")
+        return
+
+    existing_tags = collect_tags(vault)
+    linked = 0
+    tagged = 0
+    moved = 0
+
+    console.print(f"[bold]Dọn dẹp {len(notes)} note trong Inbox...[/]")
+
+    for note in notes:
+        # 1. Auto-tag
+        try:
+            suggestions = suggest_tags(note, existing_tags)
+            if suggestions:
+                if not dry_run:
+                    apply_tags(note, [s.tag for s in suggestions])
+                tagged += 1
+        except Exception:
+            pass
+
+        # 2. Auto-link
+        try:
+            related = find_related(note, vault)
+            if related and not dry_run:
+                # Link top 3 related notes (simple: just add to related field)
+                for r in related[:3]:
+                    if "related" not in note.meta or note.meta["related"] is None:
+                        note.meta["related"] = []
+                    if f"[[{r.note.title}]]" not in str(note.meta["related"]):
+                        note.meta["related"].append(f"[[{r.note.title}]]")
+                linked += 1
+        except Exception:
+            pass
+
+        # 3. Auto-move single-concept notes to _Atomic
+        is_single_concept = (
+            len(note.body.strip()) < 500 and
+            "type/concept" in note.tags and
+            note.meta.get("status") == "draft"
+        )
+        if is_single_concept and not dry_run:
+            atomic_dir = vault / "_Atomic"
+            atomic_dir.mkdir(exist_ok=True)
+            new_path = atomic_dir / note.path.name
+            note.meta["status"] = "evergreen"
+            vault_io.save_note(note, new_path)
+            vault_io.delete_note(note.path)
+            moved += 1
+
+    console.print(
+        f"\n[green]✓ Dọn dẹp xong:[/] {tagged} tagged, {linked} linked, {moved} moved"
+    )
+    if dry_run:
+        console.print("[dim](--dry-run mode, không ghi gì cả)[/]")
+
+
 def _resolve_notes(
     note_path: str | None, all_: bool, vault: Path
 ) -> list[vault_io.Note] | None:

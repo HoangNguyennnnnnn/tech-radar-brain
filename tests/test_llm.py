@@ -22,7 +22,7 @@ def _clear_settings_cache():
 
 def test_chain_just_primary_when_no_fallback(monkeypatch: pytest.MonkeyPatch):
     monkeypatch.setenv("SB_LLM_MODEL", "gemini/x")
-    monkeypatch.delenv("SB_LLM_FALLBACK", raising=False)
+    monkeypatch.setenv("SB_LLM_FALLBACK", "")  # Empty string = no fallback
     get_settings.cache_clear()
     assert llm._model_chain(None) == ["gemini/x"]
 

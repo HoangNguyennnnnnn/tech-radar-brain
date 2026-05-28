@@ -17,7 +17,7 @@ Xây "bộ não thứ hai" gồm 3 lớp chồng lên nhau:
 - **Local-first & privacy** — embedding chạy local; note nhạy cảm KHÔNG đẩy lên cloud LLM (tách vault riêng / Encrypt).
 
 **Quyết định kiến trúc đã chốt (không tự đổi nếu chưa hỏi người dùng):**
-MVP trước rồi mới PKG • LLM qua Cloud API (adapter `litellm`, đổi provider bằng `.env`) • Graph lưu Neo4j local (Docker) • Agent build = Claude Code (file này).
+MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Phase 6+)** — LLM qua Antigravity 2.0 thông qua MCP protocol (không quản lý API key), Neo4j local (Docker), Fallback chain (Antigravity → Ollama).
 
 ## 2. Tech stack
 
@@ -26,12 +26,14 @@ MVP trước rồi mới PKG • LLM qua Cloud API (adapter `litellm`, đổi pr
 | Tooling | Python 3.11+, quản lý bằng **uv** |
 | CLI | **Typer** + **Rich** (lệnh `sb`) |
 | Đọc note | **python-frontmatter** + **markdown-it-py** |
-| LLM gateway | **litellm** (`SB_LLM_MODEL` đổi provider) |
-| Embedding | **fastembed** (local, ONNX) |
-| Triple extraction | **LLM custom JSON** (schema ràng buộc theo `ALLOWED_NODE_TYPES`/`ALLOWED_REL_TYPES` ở [extract.py](tools/secondbrain/extract.py)) |
-| Graph DB | **Neo4j 5** (docker-compose) + driver `neo4j`; MERGE-only, idempotent; `prune_orphan_notes` dọn rác |
-| Community detection | **Neo4j GDS** Leiden (UNDIRECTED projection, chỉ rel type thực sự tồn tại) |
-| GraphRAG query | Custom local (entity + 1-hop) + global (community summaries) ở [query.py](tools/secondbrain/query.py) |
+| **AI Brain (Phase 6+)** | **Antigravity 2.0** (IDE AI) thông qua **MCP Protocol** (JSON-RPC stdio) |
+| LLM gateway | **litellm** (`SB_LLM_MODEL` — fallback Ollama nếu Antigravity unavailable) |
+| Embedding | **fastembed** (local, ONNX) + **Matryoshka** support (variable dim 256-768) |
+| Triple extraction | **LLM custom JSON** + **Causal extraction** (Problem→Cause→Solution) |
+| Graph DB | **Neo4j 5** (docker-compose) + **Hyper-RAG** (multi-entity relations) |
+| Community detection | **Neo4j GDS** Leiden (hierarchical clustering) |
+| Search | **Hybrid** (BM25 keyword + Vector semantic + Graph relational) |
+| Memory decay | **SimpleMem** (auto-summarize rarely-accessed notes into community summaries) |
 | Test / lint | **pytest**, **ruff** |
 | Obsidian | Smart Connections, Dataview, Templater, Calendar, Obsidian Git, Spaced Repetition |
 
@@ -52,6 +54,8 @@ tools/secondbrain/     # Python package (import là `secondbrain`)
   extract.py graph.py community.py query.py # Phase 3
   measure.py                                # Phase 4
   review.py insight.py                      # Phase 5 (spaced rep + contradictions + insight)
+  mcp_server.py causal_extractor.py         # Phase 6 (MCP bridge, causal RAG)
+  insight_agent.py                          # Phase 8 (autonomous insights)
 tools/prompts/         # prompt templates
 tests/                 # pytest, mỗi module 1 file
 scripts/measure.py     # Phase 4 (wrapper gọi secondbrain.measure)
@@ -119,7 +123,7 @@ last_reviewed: 2026-05-28     # tùy chọn — phục vụ Spaced Repetition ch
 
 ## 6. Lộ trình Phase 0–4 (task con)
 
-Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅ · Phase 5 ✅**. Đánh dấu `[x]` khi xong.
+Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅ · Phase 5 ✅ · Phase 6 ⏳ · Phase 7 ⏳ · Phase 8 ⏳**. Đánh dấu `[x]` khi xong.
 
 ### Phase 0 — Scaffold & nền tảng ✅
 - [x] `pyproject.toml` (uv) + cấu hình ruff/pytest
@@ -163,6 +167,24 @@ Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Pha
 - [x] **D2 — `sb contradictions`**: liệt kê cạnh CONTRADICTS, `--detect` dùng LLM dò mới qua cặp note top-related
 - [x] **D3 — `sb insight`**: narrative tuần (chủ đề gần đây + community + note quá hạn); `--save` lưu `_Meta/Insight_YYYY-Www.md`
 - [x] Tests: `test_review`, `test_insight`, `test_llm` + cập nhật `test_measure` (94 unit test xanh)
+
+### Phase 6 — Antigravity MCP Server Bridge ⏳
+- [ ] **MCP Server**: `mcp_server.py` — JSON-RPC stdio handler với tools `read_brain`, `reflect_to_brain`, `search_graph`, `list_notes`, `get_contradiction_pairs`
+- [ ] **Antigravity Config**: `antigravity.config.js` — register MCP server (`uv run python tools/secondbrain/mcp_server.py`)
+- [ ] **Graceful Fallback**: Neo4j offline → empty results; embedding missing → BM25 fallback
+- [ ] **Tests**: `test_mcp_server.py` (mock Antigravity calls, verify JSON schema); end-to-end startup
+
+### Phase 7 — Deep Graph Reasoning (Hyper-RAG + Causal) ⏳
+- [ ] **Causal Extraction**: `causal_extractor.py` — LLM trích `(Problem)→[CAUSED_BY]→(Cause)→[SOLVED_BY]→(Solution)` + node types `RootCause`, `Decision`, `Trade-off`
+- [ ] **Hybrid Search**: Upgrade `query.py` combine BM25 (keyword) + Vector (semantic) + Graph (relational); merge results by score
+- [ ] **Auto-relink Agent**: `sb auto-relink [--dry-run]` — Antigravity gọi đêm để dọn dẹp orphan notes, auto-tag, auto-move to `_Atomic`
+- [ ] **Tests**: `test_causal_extraction.py`, `test_hybrid_search.py` (perf < 500ms); verify causal triple format
+
+### Phase 8 — Autonomous Insights & Weekly Narrative ⏳
+- [ ] **Insight Agent**: `insight_agent.py` — detect new concepts, orphans, contradictions, overdue reviews; output JSON report
+- [ ] **Weekly Narrative**: Upgrade `insight.py` — human-readable synthesis "Tuần này tập trung vào X concept, Y contradiction phát hiện, Z note quá hạn"; auto-save `_Meta/Narrative_2026_W{week}.md`
+- [ ] **Decision Records**: Weekly run `sb contradictions --detect` → create `_Meta/Decisions_YYYY_Www.md` explaining rationale behind contradictions
+- [ ] **Tests**: `test_insight_agent.py`, `test_weekly_narrative.py` (format + relevance); end-to-end full week → narrative generated
 
 ## 7. Schema PKG (Phase 3)
 

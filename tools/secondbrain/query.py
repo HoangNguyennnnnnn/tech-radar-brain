@@ -122,6 +122,24 @@ def _cosine_sim(a: list[float], b: list[float]) -> float:
     return dot / (norm_a * norm_b + 1e-10)
 
 
+def _freshness_weight(valid_from: str, halflife_days: int) -> float:
+    """Phase 18: trọng số freshness theo exponential half-life.
+
+    Triple mới → ~1.0; cũ hơn half-life → 0.5; rất cũ → tiến về 0.
+    valid_from rỗng/invalid → 1.0 (không phạt).
+    """
+    import math
+    from datetime import date
+
+    from .review import _parse_date
+
+    d = _parse_date(valid_from)
+    if d is None:
+        return 1.0
+    age_days = max(0, (date.today() - d).days)
+    return math.pow(0.5, age_days / max(1, halflife_days))
+
+
 def _find_seed_nodes(question: str, session: Any, top_k: int = 10) -> list[dict]:
     """Phase 14: Tìm seed nodes bằng entity name match + BM25 scoring.
 
@@ -192,7 +210,8 @@ def _build_query_subgraph(
         " RETURN elementId(n) AS src_id, n.name AS src_name,"
         "        elementId(m) AS tgt_id, m.name AS tgt_name,"
         "        type(r) AS rel_type,"
-        "        coalesce(r.source_note, '') AS note_ref"
+        "        coalesce(r.source_note, '') AS note_ref,"
+        "        coalesce(r.valid_from, '') AS valid_from"
         " LIMIT $limit",
         names=seed_names,
         limit=max_nodes * 2,
@@ -200,7 +219,8 @@ def _build_query_subgraph(
 
     from .config import get_settings
 
-    threshold = get_settings().edge_weight_threshold
+    settings = get_settings()
+    threshold = settings.edge_weight_threshold
 
     for row in rows:
         edge_content = f"{row['src_name']} {row['rel_type']} {row['tgt_name']}"
@@ -213,6 +233,10 @@ def _build_query_subgraph(
                 weight = 0.5  # fallback nếu embedding unavailable
         except Exception:
             weight = 0.5
+
+        # Phase 18: boost edge mới hơn, phạt edge cũ (freshness)
+        if settings.freshness_enabled:
+            weight *= _freshness_weight(row.get("valid_from", ""), settings.freshness_halflife_days)
 
         if weight >= threshold:
             G.add_node(row["tgt_id"], name=row["tgt_name"], note_ref=row["note_ref"])

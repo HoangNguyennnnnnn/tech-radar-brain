@@ -38,6 +38,7 @@ class Note:
 
     @property
     def tags(self) -> list[str]:
+        
         t = self.meta.get("tags") or []
         return [str(x) for x in t] if isinstance(t, (list, tuple)) else [str(t)]
 
@@ -50,6 +51,27 @@ class Note:
     def importance(self) -> str:
         """Optional importance level (Phase 9A). Mặc định 'medium' nếu không có."""
         return str(self.meta.get("importance", "medium"))
+
+    @property
+    def memory_strength(self) -> float:
+        """Phase 16A — độ "mạnh" của memory [0.0–1.0]. Mặc định 1.0 (mới tạo)."""
+        try:
+            return float(self.meta.get("memory_strength", 1.0))
+        except (TypeError, ValueError):
+            return 1.0
+
+    @property
+    def memory_layer(self) -> str:
+        """Phase 16A — tầng memory: long_term | short_term. Mặc định long_term."""
+        return str(self.meta.get("memory_layer", "long_term"))
+
+    @property
+    def access_count(self) -> int:
+        """Phase 16A — tổng số lần note được truy cập qua read_brain."""
+        try:
+            return int(self.meta.get("access_count", 0))
+        except (TypeError, ValueError):
+            return 0
 
 
 @dataclass

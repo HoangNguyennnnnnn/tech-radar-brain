@@ -256,6 +256,24 @@ class MCPServer:
                                         }
                                     }
                                 }
+                            },
+                            {
+                                "name": "capture_from_url",
+                                "description": (
+                                    "Phase 17: Fetch a web page, strip HTML, run noise gate, "
+                                    "and save as a note in 00_Inbox/. Call when the user is "
+                                    "reading a URL they want to remember."
+                                ),
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "url": {
+                                            "type": "string",
+                                            "description": "URL of the web page to capture"
+                                        }
+                                    },
+                                    "required": ["url"]
+                                }
                             }
                         ]
                     },
@@ -293,6 +311,8 @@ class MCPServer:
                     result = self.filter_note(tool_args.get("note_path"))
                 elif tool_name == "generate_canvas":
                     result = self.generate_canvas(tool_args.get("community_id"))
+                elif tool_name == "capture_from_url":
+                    result = self.capture_from_url(tool_args.get("url"))
                 else:
                     return MCPResponse(
                         error={"code": -32601, "message": f"Tool not found: {tool_name}"},
@@ -364,6 +384,15 @@ class MCPServer:
                 for r in related[:depth]:
                     context.append(f"## Related: {r.note.title} (cosine: {r.similarity:.3f})")
                     entities.append(r.note.title)
+
+                # Phase 16A: reinforce — note được truy cập → bump access_count + strength
+                from .config import get_settings
+                if get_settings().decay_enabled:
+                    try:
+                        from .decay import reinforce
+                        reinforce(best_match.path)
+                    except Exception as e:
+                        logger.debug(f"reinforce skipped: {e}")
 
             # 2. Graph search (relational)
             session = self._get_graph_session()
@@ -595,8 +624,10 @@ class MCPServer:
             dict with notes, triples counts and any errors
         """
         from . import vault_io
+        from .config import get_settings
         from .extract import extract_triples
         from .graph import (
+            detect_insert_conflicts,
             ensure_constraints,
             prune_orphan_notes,
             upsert_chunk,
@@ -608,6 +639,7 @@ class MCPServer:
         if not session:
             return {"status": "skipped", "reason": "Neo4j offline"}
 
+        settings = get_settings()
         target = self.vault_path / folder if folder else self.vault_path
         notes = list(vault_io.iter_notes(target))
 
@@ -617,6 +649,7 @@ class MCPServer:
         ensure_constraints(session)
         total_triples = 0
         total_chunks = 0
+        new_entities: list[str] = []
         errors = []
 
         for note in notes:
@@ -628,14 +661,24 @@ class MCPServer:
                     total_chunks += 1
             except Exception as e:
                 errors.append(f"{note.title} [chunks]: {e}")
-            # Extract semantic triples
+            # Extract semantic triples (Phase 18: valid_from = note created date)
             try:
+                valid_from = str(note.meta.get("created", "")) or None
                 triples = extract_triples(note)
                 for t in triples:
-                    upsert_triple(session, t, note.title)
+                    upsert_triple(session, t, note.title, valid_from=valid_from)
+                    new_entities.extend([t.subject, t.object_])
                 total_triples += len(triples)
             except Exception as e:
                 errors.append(f"{note.title}: {e}")
+
+        # Phase 16B: real-time conflict detection (suggest-only)
+        conflicts: list[dict] = []
+        if settings.conflict_detect_on_insert and new_entities:
+            try:
+                conflicts = detect_insert_conflicts(session, new_entities)
+            except Exception as e:
+                logger.warning(f"conflict detection failed: {e}")
 
         # Prune orphan nodes if full vault rebuild
         pruned = 0
@@ -646,6 +689,7 @@ class MCPServer:
             f"build_graph: {len(notes)} notes, {total_chunks} chunks,"
             f" {total_triples} triples"
             f"{f', {pruned} pruned' if pruned else ''}"
+            f"{f', {len(conflicts)} conflicts' if conflicts else ''}"
         )
         return {
             "status": "done",
@@ -653,6 +697,7 @@ class MCPServer:
             "chunks": total_chunks,
             "triples": total_triples,
             "pruned": pruned,
+            "conflicts": conflicts,
             "errors": errors,
         }
 
@@ -722,6 +767,22 @@ class MCPServer:
             }
         except Exception as e:
             logger.error(f"filter_note error: {e}")
+            return {"status": "error", "reason": str(e)}
+
+    def capture_from_url(self, url: str) -> dict:
+        """Phase 17: Fetch URL → strip HTML → noise gate → save note in 00_Inbox/."""
+        try:
+            from .capture import capture_from_url as _capture
+
+            result = _capture(url, self.vault_path, save=True)
+            return {
+                "status": "done",
+                "title": result.title,
+                "path": result.saved_path,
+                "source": result.source,
+            }
+        except Exception as e:
+            logger.error(f"capture_from_url error: {e}")
             return {"status": "error", "reason": str(e)}
 
     def generate_canvas(self, community_id: int | None = None) -> dict:

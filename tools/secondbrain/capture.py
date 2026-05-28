@@ -1,0 +1,338 @@
+"""Phase 17 — Passive Capture Pipeline (Natural Information Collection).
+
+Thu thập tự nhiên từ digital footprint thay vì bắt user viết note thủ công:
+  - capture_from_url(url)         : fetch web page → strip HTML → note
+  - capture_from_commit(message)  : git commit message → Decision note
+  - capture_from_rss(feeds)       : RSS/Atom feed → note mỗi item
+  - capture_from_transcript(text) : meeting transcript → causal extract → Meeting note
+
+Core Python: dùng stdlib (urllib + html.parser + xml.etree), không dep nặng.
+Differentiator: chạy Noise Gate (Phase 12) trước khi save khi SB_NOISE_FILTER_ENABLED.
+
+Guardrail: capture luôn lưu vào 00_Inbox/ (capture-first), xử lý batch sau.
+"""
+
+from __future__ import annotations
+
+import logging
+import re
+from dataclasses import dataclass
+from datetime import date
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+logger = logging.getLogger("secondbrain.capture")
+
+_INBOX = "00_Inbox"
+_UA = "Mozilla/5.0 (compatible; SecondBrain/1.0; +local)"
+
+
+@dataclass
+class CaptureResult:
+    title: str
+    content: str           # full markdown (frontmatter + body)
+    source: str            # url / commit / rss / transcript
+    saved_path: str | None = None
+
+
+# ── HTML → text (stdlib) ───────────────────────────────────────────────────────
+
+class _TextExtractor(HTMLParser):
+    """Bóc text từ HTML, bỏ qua script/style/nav."""
+
+    _SKIP = {"script", "style", "noscript", "nav", "footer", "svg"}
+
+    def __init__(self) -> None:
+        super().__init__()
+        self._parts: list[str] = []
+        self._skip_depth = 0
+        self.title = ""
+        self._in_title = False
+
+    def handle_starttag(self, tag: str, attrs: list) -> None:
+        if tag in self._SKIP:
+            self._skip_depth += 1
+        elif tag == "title":
+            self._in_title = True
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in self._SKIP and self._skip_depth > 0:
+            self._skip_depth -= 1
+        elif tag == "title":
+            self._in_title = False
+        elif tag in ("p", "div", "br", "li", "h1", "h2", "h3"):
+            self._parts.append("\n")
+
+    def handle_data(self, data: str) -> None:
+        if self._in_title:
+            self.title += data.strip()
+            return
+        if self._skip_depth > 0:
+            return
+        text = data.strip()
+        if text:
+            self._parts.append(text)
+
+    def get_text(self) -> str:
+        raw = " ".join(self._parts)
+        # gộp khoảng trắng thừa, giữ xuống dòng đoạn
+        raw = re.sub(r"[ \t]+", " ", raw)
+        raw = re.sub(r"\n{3,}", "\n\n", raw)
+        return raw.strip()
+
+
+def _strip_html(html: str) -> tuple[str, str]:
+    """Trả về (title, plain_text) từ HTML."""
+    parser = _TextExtractor()
+    try:
+        parser.feed(html)
+    except Exception as e:
+        logger.warning(f"HTML parse error: {e}")
+    return parser.title, parser.get_text()
+
+
+def _fetch_url(url: str, timeout: int = 15) -> str:
+    """Tải nội dung HTML từ URL (tách riêng để test mock được)."""
+    req = Request(url, headers={"User-Agent": _UA})
+    with urlopen(req, timeout=timeout) as resp:  # noqa: S310 — URL do user cung cấp
+        charset = resp.headers.get_content_charset() or "utf-8"
+        return resp.read().decode(charset, errors="replace")
+
+
+# ── Note builder ────────────────────────────────────────────────────────────
+
+def _slugify(text: str, maxlen: int = 40) -> str:
+    s = re.sub(r"[^\w\s-]", "", text).strip()
+    s = re.sub(r"[\s]+", "_", s)
+    return s[:maxlen] or "capture"
+
+
+def _build_note(
+    title: str,
+    body: str,
+    source: str,
+    tags: list[str],
+    extra_meta: dict | None = None,
+) -> str:
+    """Tạo markdown note với frontmatter chuẩn schema."""
+    today = date.today().isoformat()
+    tag_str = ", ".join(tags)
+    lines = [
+        "---",
+        f"created: {today}",
+        f"tags: [{tag_str}]",
+        "status: draft",
+        "confidence: low",
+        f"source: {source}",
+    ]
+    for k, v in (extra_meta or {}).items():
+        lines.append(f"{k}: {v}")
+    lines.append("---")
+    lines.append("")
+    lines.append(f"# {title}")
+    lines.append("")
+    lines.append(body)
+    lines.append("")
+    return "\n".join(lines)
+
+
+def _apply_noise_gate(title: str, body: str) -> str:
+    """Phase 12 integration: chạy noise gate trên body trước khi save (nếu enabled)."""
+    from .config import get_settings
+
+    if not get_settings().noise_filter_enabled:
+        return body
+    try:
+        from .noise_filter import filter_note_chunks
+        from .vault_io import Chunk, Note
+
+        # Tách body thành chunks theo đoạn để filter
+        paras = [p.strip() for p in body.split("\n\n") if p.strip()]
+        chunks = [
+            Chunk(id=f"{title}::{i}", heading="", body=p, note_title=title, note_path="")
+            for i, p in enumerate(paras)
+        ]
+        fake_note = Note(path=Path(f"{title}.md"), meta={"status": "draft"}, body=body)
+        kept, _ = filter_note_chunks(fake_note, chunks)
+        if kept:
+            return "\n\n".join(c.body for c in kept)
+    except Exception as e:
+        logger.warning(f"noise gate skipped in capture: {e}")
+    return body
+
+
+def _save(content: str, filename: str, vault: Path) -> str:
+    """Lưu note vào 00_Inbox/. Trả về relative path."""
+    out = vault / _INBOX / filename
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(content, encoding="utf-8")
+    return str(out.relative_to(vault)).replace("\\", "/")
+
+
+# ── Capture sources ───────────────────────────────────────────────────────────
+
+def capture_from_url(
+    url: str,
+    vault: Path,
+    save: bool = True,
+    noise_gate: bool = True,
+) -> CaptureResult:
+    """Fetch web page → strip HTML → (noise gate) → note trong 00_Inbox."""
+    html = _fetch_url(url)
+    title, text = _strip_html(html)
+    title = title or url
+
+    body = text[:5000]
+    if noise_gate:
+        body = _apply_noise_gate(title, body)
+
+    body = f"> Nguồn: {url}\n\n{body}"
+    content = _build_note(title, body, source=url, tags=["type/web-capture"])
+
+    saved = None
+    if save:
+        fname = f"{date.today().isoformat()}_{_slugify(title)}.md"
+        saved = _save(content, fname, vault)
+
+    return CaptureResult(title=title, content=content, source=url, saved_path=saved)
+
+
+def capture_from_commit(
+    message: str,
+    vault: Path,
+    repo: str = "",
+    save: bool = True,
+) -> CaptureResult:
+    """Git commit message → Decision note (link với Project trong graph sau)."""
+    first_line = message.strip().splitlines()[0] if message.strip() else "commit"
+    title = f"Commit: {first_line[:60]}"
+    body_parts = [f"```\n{message.strip()}\n```"]
+    if repo:
+        body_parts.insert(0, f"> Repo: {repo}")
+    content = _build_note(
+        title,
+        "\n\n".join(body_parts),
+        source=f"git:{repo}" if repo else "git",
+        tags=["type/decision", "type/commit"],
+    )
+
+    saved = None
+    if save:
+        fname = f"{date.today().isoformat()}_commit_{_slugify(first_line, 30)}.md"
+        saved = _save(content, fname, vault)
+
+    return CaptureResult(title=title, content=content, source="git", saved_path=saved)
+
+
+def _parse_feed(xml_text: str) -> list[dict]:
+    """Parse RSS hoặc Atom feed → list[{title, link, summary}]. Stdlib xml.etree."""
+    import xml.etree.ElementTree as ET
+
+    items: list[dict] = []
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError as e:
+        logger.warning(f"feed parse error: {e}")
+        return items
+
+    # RSS: channel/item; Atom: entry (namespaced)
+    def _tag(el: object) -> str:
+        return el.tag.split("}")[-1] if isinstance(el.tag, str) else ""
+
+    for el in root.iter():
+        name = _tag(el)
+        if name in ("item", "entry"):
+            entry = {"title": "", "link": "", "summary": ""}
+            for child in el:
+                cname = _tag(child)
+                if cname == "title":
+                    entry["title"] = (child.text or "").strip()
+                elif cname == "link":
+                    entry["link"] = (child.text or child.get("href", "") or "").strip()
+                elif cname in ("description", "summary", "content"):
+                    entry["summary"] = (child.text or "").strip()
+            if entry["title"]:
+                items.append(entry)
+    return items
+
+
+def capture_from_rss(
+    feed_urls: list[str],
+    vault: Path,
+    save: bool = True,
+    max_items: int = 10,
+) -> list[CaptureResult]:
+    """Fetch RSS/Atom feeds → note mỗi item (đã strip HTML trong summary)."""
+    results: list[CaptureResult] = []
+    for feed_url in feed_urls:
+        try:
+            xml_text = _fetch_url(feed_url)
+        except Exception as e:
+            logger.warning(f"fetch feed failed {feed_url}: {e}")
+            continue
+
+        for item in _parse_feed(xml_text)[:max_items]:
+            _, summary = _strip_html(item.get("summary", ""))
+            link = item.get("link", feed_url)
+            body = f"> Nguồn: {link}\n\n{summary[:2000]}"
+            content = _build_note(
+                item["title"],
+                body,
+                source=link,
+                tags=["type/rss-capture"],
+            )
+            saved = None
+            if save:
+                fname = f"{date.today().isoformat()}_rss_{_slugify(item['title'], 30)}.md"
+                saved = _save(content, fname, vault)
+            results.append(CaptureResult(
+                title=item["title"], content=content, source=link, saved_path=saved
+            ))
+    return results
+
+
+def capture_from_transcript(
+    text: str,
+    vault: Path,
+    title: str = "",
+    save: bool = True,
+) -> CaptureResult:
+    """Meeting transcript → causal extract (Problem→Cause→Solution) → Meeting note.
+
+    Whisper transcription nằm ngoài scope — user cung cấp transcript text sẵn.
+    """
+    title = title or f"Meeting {date.today().isoformat()}"
+
+    # Causal extraction (reuse Phase 7) — best-effort, không fail nếu LLM lỗi
+    causal_section = ""
+    try:
+        from .causal_extractor import extract_causal_chains
+
+        chains = extract_causal_chains(title, text)
+        lines: list[str] = []
+        for chain in chains:
+            for triple in chain.chains:
+                lines.append(
+                    f"- **{triple.cause}** —[{triple.relation}]→ **{triple.effect}**"
+                    f" ({triple.rationale})"
+                )
+        if lines:
+            causal_section = "\n\n## Causal Chains\n" + "\n".join(lines)
+    except Exception as e:
+        logger.debug(f"causal extract skipped in transcript: {e}")
+
+    body = f"## Transcript\n\n{text[:5000]}{causal_section}"
+    content = _build_note(
+        title,
+        body,
+        source="transcript",
+        tags=["type/meeting"],
+    )
+
+    saved = None
+    if save:
+        fname = f"{date.today().isoformat()}_meeting_{_slugify(title, 30)}.md"
+        saved = _save(content, fname, vault)
+
+    return CaptureResult(title=title, content=content, source="transcript", saved_path=saved)

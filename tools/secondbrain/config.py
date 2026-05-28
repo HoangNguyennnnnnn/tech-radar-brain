@@ -58,6 +58,23 @@ class Settings(BaseSettings):
     subgraph_max_nodes: int = 50
     edge_weight_threshold: float = 0.3
 
+    # Phase 16 — Dynamic Memory Decay (FadeMem-style)
+    decay_enabled: bool = False
+    decay_lambda: float = 0.05          # tốc độ decay cơ sở
+    decay_beta_long: float = 0.8        # sub-linear cho long_term (decay chậm)
+    decay_beta_short: float = 1.2       # super-linear cho short_term (decay nhanh)
+    decay_archive_threshold: float = 0.3  # < ngưỡng → đề xuất archive
+    decay_prune_threshold: float = 0.1    # < ngưỡng → đề xuất prune khỏi graph
+    decay_layer_threshold: float = 0.5    # importance ≥ ngưỡng → long_term
+
+    # Phase 16B — Real-time conflict detection on insert
+    conflict_detect_on_insert: bool = False
+    conflict_similarity_threshold: float = 0.85
+
+    # Phase 18 — Temporal freshness (boost recent triples)
+    freshness_enabled: bool = False
+    freshness_halflife_days: int = 180  # triple cũ hơn → score giảm
+
 
 @lru_cache
 def get_settings() -> Settings:

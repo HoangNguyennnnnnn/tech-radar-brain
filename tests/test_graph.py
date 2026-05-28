@@ -101,6 +101,41 @@ def test_rel_count_returns_zero_on_empty():
     assert graph.rel_count(session) == 0
 
 
+# ── Phase 16B: conflict detection ────────────────────────────────────────
+
+def test_find_similar_entities_above_threshold(monkeypatch):
+    session = MagicMock()
+    session.run.return_value.data.return_value = [{"name": "RAG System"}, {"name": "Caching"}]
+
+    # Mock embeddings: "RAG" gần "RAG System", xa "Caching"
+    def fake_embed(text: str):
+        if "RAG" in text:
+            return [1.0, 0.0, 0.0]
+        return [0.0, 1.0, 0.0]
+
+    monkeypatch.setattr("secondbrain.embeddings.embed", fake_embed)
+    result = graph.find_similar_entities(session, "RAG", threshold=0.85)
+    names = [r["name"] for r in result]
+    assert "RAG System" in names
+    assert "Caching" not in names
+
+
+def test_detect_insert_conflicts_dedups(monkeypatch):
+    session = MagicMock()
+    session.run.return_value.data.return_value = [{"name": "RAG System"}]
+
+    monkeypatch.setattr("secondbrain.embeddings.embed", lambda t: [1.0, 0.0])
+    conflicts = graph.detect_insert_conflicts(session, ["RAG", "RAG"], threshold=0.5)
+    # "RAG" xuất hiện 2 lần nhưng chỉ check 1 lần (dedup)
+    assert all(c["new"] == "RAG" for c in conflicts)
+
+
+def test_find_similar_entities_empty_when_no_existing():
+    session = MagicMock()
+    session.run.return_value.data.return_value = []
+    assert graph.find_similar_entities(session, "Anything", threshold=0.85) == []
+
+
 # ── integration marker (skipped unless -m integration) ───────────────────
 
 @pytest.mark.integration

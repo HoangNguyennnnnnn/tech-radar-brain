@@ -80,14 +80,24 @@ def upsert_chunk(session: Any, chunk: Chunk) -> None:
     )
 
 
-def upsert_triple(session: Any, triple: Triple, note_title: str) -> None:
+def upsert_triple(
+    session: Any,
+    triple: Triple,
+    note_title: str,
+    valid_from: str | None = None,
+) -> None:
     """Upsert subject, object, relationship và MENTIONS edge (4 MERGE statements).
 
     Dùng f-string cho label vì Neo4j driver không hỗ trợ parameterized labels.
     An toàn: triple.is_valid đảm bảo type chỉ từ ALLOWED_NODE_TYPES/REL_TYPES.
+
+    Phase 18: set `r.valid_from` (ngày triple có hiệu lực) để freshness scoring.
     """
     if not triple.is_valid:
         return
+
+    from datetime import date as _date
+    valid_from = valid_from or _date.today().isoformat()
 
     # Upsert subject
     session.run(
@@ -102,15 +112,18 @@ def upsert_triple(session: Any, triple: Triple, note_title: str) -> None:
         f"MERGE (n:{triple.object_type} {{name: $name}})",
         name=triple.object_,
     )
-    # Upsert relationship
+    # Upsert relationship (Phase 18: valid_from cho freshness)
     session.run(
         f"MATCH (a:{triple.subject_type} {{name: $subj}})"
         f" MATCH (b:{triple.object_type} {{name: $obj}})"
         f" MERGE (a)-[r:{triple.relation}]->(b)"
-        " SET r.source_note = $note",
+        " SET r.source_note = $note,"
+        "     r.valid_from = coalesce(r.valid_from, $valid_from),"
+        "     r.updated_at = $valid_from",
         subj=triple.subject,
         obj=triple.object_,
         note=note_title,
+        valid_from=valid_from,
     )
     # Note → entity MENTIONS
     session.run(
@@ -248,3 +261,88 @@ def prune_orphan_notes(session: Any, vault_titles: set[str]) -> int:
         keep=list(vault_titles),
     ).single()
     return int(result["deleted"]) if result else 0
+
+
+# ── Phase 16B — Real-time conflict detection on insert ──────────────────────────
+
+def _cosine(a: list[float], b: list[float]) -> float:
+    """Cosine similarity giữa 2 vector (helper cục bộ cho conflict detection)."""
+    if not a or not b:
+        return 0.0
+    n = min(len(a), len(b))
+    dot = sum(x * y for x, y in zip(a[:n], b[:n], strict=False))
+    na = sum(x * x for x in a[:n]) ** 0.5
+    nb = sum(x * x for x in b[:n]) ** 0.5
+    return dot / (na * nb + 1e-10)
+
+
+def find_similar_entities(
+    session: Any,
+    entity_name: str,
+    threshold: float | None = None,
+) -> list[dict]:
+    """Phase 16B: Tìm entity hiện có gần giống `entity_name` (embedding cosine ≥ threshold).
+
+    Dùng để phát hiện conflict/duplicate khi insert entity mới: nếu một entity
+    rất giống đã tồn tại → có thể là cùng concept với tên khác → cần resolve.
+
+    Returns: list[{name, similarity}] sắp theo similarity giảm dần.
+    """
+    s = get_settings()
+    threshold = threshold if threshold is not None else s.conflict_similarity_threshold
+
+    rows = session.run(
+        "MATCH (n) WHERE any(l IN labels(n) WHERE l IN $labels)"
+        "   AND n.name <> $name"
+        " RETURN n.name AS name",
+        labels=list(ENTITY_NODE_TYPES),
+        name=entity_name,
+    ).data()
+    if not rows:
+        return []
+
+    from . import embeddings
+
+    try:
+        target_emb = embeddings.embed(entity_name)
+    except Exception:
+        return []
+
+    out: list[dict] = []
+    for r in rows:
+        other = r["name"]
+        if not other:
+            continue
+        try:
+            sim = _cosine(target_emb, embeddings.embed(other))
+        except Exception:
+            continue
+        if sim >= threshold:
+            out.append({"name": other, "similarity": round(sim, 3)})
+
+    out.sort(key=lambda x: x["similarity"], reverse=True)
+    return out
+
+
+def detect_insert_conflicts(
+    session: Any,
+    entity_names: list[str],
+    threshold: float | None = None,
+) -> list[dict]:
+    """Phase 16B: Với mỗi entity sắp insert, tìm entity hiện có gần trùng.
+
+    Returns: list[{new, existing, similarity}] — suggest-only, KHÔNG tự merge/xoá.
+    """
+    conflicts: list[dict] = []
+    seen: set[str] = set()
+    for name in entity_names:
+        if name in seen:
+            continue
+        seen.add(name)
+        for match in find_similar_entities(session, name, threshold):
+            conflicts.append({
+                "new": name,
+                "existing": match["name"],
+                "similarity": match["similarity"],
+            })
+    return conflicts

@@ -22,9 +22,11 @@ app = typer.Typer(no_args_is_help=True, add_completion=False, help="Second Brain
 graph_app = typer.Typer(no_args_is_help=True, help="PKG / Neo4j (Phase 3)")
 persona_app = typer.Typer(no_args_is_help=True, help="Persona synthesis (Phase 13)")
 benchmark_app = typer.Typer(no_args_is_help=True, help="Evaluation benchmark (Phase 15)")
+capture_app = typer.Typer(no_args_is_help=True, help="Passive capture (Phase 17)")
 app.add_typer(graph_app, name="graph")
 app.add_typer(persona_app, name="persona")
 app.add_typer(benchmark_app, name="benchmark")
+app.add_typer(capture_app, name="capture")
 console = Console()
 
 PARA_DIRS = [
@@ -558,6 +560,32 @@ def filter(
 
 
 @app.command()
+def decay(
+    apply: bool = typer.Option(False, "--apply", help="Ghi memory_strength vào frontmatter"),
+) -> None:
+    """Phase 16A: Tính memory decay (Ebbinghaus) cho mọi note → đề xuất archive/prune.
+
+    Mặc định dry-run (chỉ báo cáo). Dùng --apply để ghi memory_strength + memory_layer.
+    KHÔNG tự move/xoá note — chỉ liệt kê candidates.
+    """
+    from .decay import decay_report_to_text, run_decay
+
+    vault = get_settings().vault_path
+    dry_run = not apply
+
+    rpt = run_decay(vault, dry_run=dry_run)
+    if rpt.total == 0:
+        console.print("[yellow]Vault trống — không có note nào để decay.[/]")
+        return
+
+    console.print(decay_report_to_text(rpt))
+    if dry_run:
+        console.print("[dim](dry-run: không ghi file. Dùng --apply để lưu memory_strength.)[/]")
+    else:
+        console.print(f"[green]✓ Đã cập nhật memory_strength cho {rpt.decayed} note.[/]")
+
+
+@app.command()
 def auto_relink(
     dry_run: bool = typer.Option(False, "--dry-run", help="Chỉ xem, không ghi"),
 ) -> None:
@@ -749,6 +777,84 @@ def benchmark_report() -> None:
         console.print("[yellow]Chưa có report. Chạy `sb benchmark run`.[/]")
         return
     console.print(report_path.read_text(encoding="utf-8"))
+
+
+# ── Phase 17 — Passive capture ────────────────────────────────────────────────
+
+@capture_app.command("url")
+def capture_url(
+    url: str = typer.Argument(..., help="URL trang web cần capture"),
+    no_save: bool = typer.Option(False, "--no-save", help="Chỉ xem, không lưu vào vault"),
+) -> None:
+    """Fetch web page → strip HTML → (noise gate) → note trong 00_Inbox/."""
+    from .capture import capture_from_url
+
+    vault = get_settings().vault_path
+    with console.status(f"Đang fetch {url}..."):
+        try:
+            result = capture_from_url(url, vault, save=not no_save)
+        except Exception as e:
+            console.print(f"[red]Lỗi fetch: {e}[/]")
+            raise typer.Exit(1) from e
+
+    if result.saved_path:
+        console.print(f"[green]✓ Đã lưu: {result.saved_path}[/]")
+    else:
+        console.print(f"[bold]{result.title}[/]\n\n{result.content[:600]}...")
+
+
+@capture_app.command("commit")
+def capture_commit(
+    message: str = typer.Argument(..., help="Commit message"),
+    repo: str = typer.Option("", "--repo", help="Tên repo"),
+) -> None:
+    """Git commit message → Decision note trong 00_Inbox/."""
+    from .capture import capture_from_commit
+
+    vault = get_settings().vault_path
+    result = capture_from_commit(message, vault, repo=repo)
+    console.print(f"[green]✓ Đã lưu: {result.saved_path}[/]")
+
+
+@capture_app.command("rss")
+def capture_rss(
+    feeds: list[str] = typer.Argument(..., help="Danh sách feed URL (cách nhau bởi space)"),
+    max_items: int = typer.Option(10, "--max", help="Số item tối đa mỗi feed"),
+) -> None:
+    """Fetch RSS/Atom feeds → note mỗi item trong 00_Inbox/."""
+    from .capture import capture_from_rss
+
+    vault = get_settings().vault_path
+    with console.status("Đang fetch feeds..."):
+        try:
+            results = capture_from_rss(feeds, vault, max_items=max_items)
+        except Exception as e:
+            console.print(f"[red]Lỗi: {e}[/]")
+            raise typer.Exit(1) from e
+
+    console.print(f"[green]✓ {len(results)} item đã capture từ {len(feeds)} feed.[/]")
+    for r in results[:10]:
+        console.print(f"  • {r.title}")
+
+
+@capture_app.command("meeting")
+def capture_meeting(
+    transcript_file: str = typer.Argument(..., help="File transcript (.txt/.md)"),
+    title: str = typer.Option("", "--title", help="Tiêu đề meeting"),
+) -> None:
+    """Meeting transcript file → causal extract → Meeting note trong 00_Inbox/."""
+    from .capture import capture_from_transcript
+
+    p = Path(transcript_file)
+    if not p.exists():
+        console.print(f"[red]Không tìm thấy: {transcript_file}[/]")
+        raise typer.Exit(1)
+
+    text = p.read_text(encoding="utf-8")
+    vault = get_settings().vault_path
+    with console.status("Đang trích causal chains..."):
+        result = capture_from_transcript(text, vault, title=title)
+    console.print(f"[green]✓ Đã lưu: {result.saved_path}[/]")
 
 
 def _resolve_notes(

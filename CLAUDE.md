@@ -19,8 +19,9 @@ Xây "bộ não thứ hai" gồm 3 lớp chồng lên nhau:
 **Quyết định kiến trúc đã chốt (không tự đổi nếu chưa hỏi người dùng):**
 MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Phase 6-8) ✅** — LLM qua Antigravity 2.0 thông qua MCP protocol (không quản lý API key), Neo4j local (Docker), Fallback chain (Antigravity → Ollama).
 
-**Trạng thái hiện tại (2026-05-28):** Phase 0–15 hoàn thành. Vault trống, sẵn sàng dùng thật. 170 unit test xanh.
+**Trạng thái hiện tại (2026-05-28):** Phase 0–18 hoàn thành. Vault trống, sẵn sàng dùng thật. 205 unit test xanh.
 Phase 12–15: Noise Gate + Persona Synthesis + Dynamic PageRank + Real Benchmark.
+Phase 16–18: Dynamic Memory Decay (FadeMem) + Passive Capture (Second Me) + Temporal Freshness.
 
 ## 2. Tech stack
 
@@ -33,6 +34,9 @@ Phase 12–15: Noise Gate + Persona Synthesis + Dynamic PageRank + Real Benchmar
 | Phase 13 | **Persona Synthesis** — PersonaProfile từ vault, inject vào mọi LLM query |
 | Phase 14 | **Dynamic Weighted PageRank** — networkx subgraph + personalization từ seed scores |
 | Phase 15 | **Real Benchmark** — QA pairs + LLM-as-judge, A/B comparison (noise/persona impact) |
+| Phase 16 | **Dynamic Memory Decay** (FadeMem) — Ebbinghaus decay + reinforce + real-time conflict detect |
+| Phase 17 | **Passive Capture** (Second Me) — URL/commit/RSS/meeting → 00_Inbox (stdlib, no heavy deps) |
+| Phase 18 | **Temporal Freshness** — valid_from triples + freshness boost + stale triple detection |
 | Tooling | Python 3.11+, quản lý bằng **uv** |
 | CLI | **Typer** + **Rich** (lệnh `sb`) |
 | Đọc note | **python-frontmatter** + **markdown-it-py** |
@@ -43,7 +47,7 @@ Phase 12–15: Noise Gate + Persona Synthesis + Dynamic PageRank + Real Benchmar
 | Graph DB | **Neo4j 5** (docker-compose) + **Hyper-RAG** (multi-entity relations) |
 | Community detection | **Neo4j GDS** Leiden (hierarchical clustering) |
 | Search | **Hybrid** (BM25 keyword + Vector semantic + Graph relational) |
-| Memory decay | **SimpleMem** (auto-summarize rarely-accessed notes into community summaries) |
+| Memory decay | **FadeMem-style** (Phase 16): Ebbinghaus decay `memory_strength` + reinforce on access; SimpleMem summaries làm fallback |
 | Test / lint | **pytest**, **ruff** |
 | Obsidian | Smart Connections, Dataview, Templater, Calendar, Obsidian Git, Spaced Repetition |
 
@@ -67,10 +71,13 @@ tools/secondbrain/     # Python package (import là `secondbrain`)
   review.py insight.py                      # Phase 5 (spaced rep + contradictions + insight)
   mcp_server.py causal_extractor.py         # Phase 6 (MCP bridge, causal RAG)
   insight_agent.py                          # Phase 8 (autonomous insights)
-tools/prompts/         # prompt templates (tag_eval, qa_generate, qa_judge, insight_weekly, contradiction_rationale, ...)
-tests/                 # 132 unit test xanh (16 file)
-scripts/measure.py     # Phase 4 (wrapper gọi secondbrain.measure)
-docs/                  # workflow-diagram, plugin-setup, measurement-report, SECURITY_POLICY, OUTDATED_INFO_POLICY
+  canvas.py                                 # Phase 9B (Obsidian Canvas từ community)
+  noise_filter.py persona.py benchmark.py   # Phase 12/13/15 (noise gate, persona, benchmark)
+  decay.py capture.py                       # Phase 16/17 (memory decay, passive capture)
+tools/prompts/         # prompt templates (tag_eval, qa_*, memory_gate, persona_*, hyperedge_extract, ...)
+tests/                 # 205 unit test xanh (22 file)
+scripts/measure.py post-commit.sh          # Phase 4 wrapper + Phase 17 git hook
+docs/                  # workflow-diagram, plugin-setup, measurement-report, SECURITY_POLICY, OUTDATED_INFO_POLICY, benchmark-report
 ```
 
 > Package nằm ở `tools/secondbrain/` nhưng import là `secondbrain` (cấu hình ở `[tool.hatch.build.targets.wheel] packages`).
@@ -89,12 +96,17 @@ docker compose up -d neo4j           # http://localhost:7474 (neo4j/secondbrain)
 python -m secondbrain.mcp_server     # hoặc để Antigravity tự gọi
 
 # MCP Tools (gọi qua Antigravity):
-#   read_brain(query)                → search vault + graph
+#   read_brain(query)                → search vault + graph (Phase 16: reinforce note)
 #   reflect_to_brain(content, path) → lưu note vào vault (0 LLM cost)
 #   search_graph(entity)            → 1-hop graph search
 #   list_notes(folder)              → liệt kê note
 #   get_contradiction_pairs()       → xem mâu thuẫn
-#   build_graph(folder?)            → extract triples + upsert Neo4j (LLM call)
+#   build_graph(folder?)            → extract triples + upsert Neo4j (+ conflict detect)
+#   generate_canvas(community_id?)  → Obsidian Canvas từ community
+#   filter_note(note_path)          → noise gate cho 1 note
+#   get_persona_context()           → persona system prompt
+#   rebuild_persona(owner_name?)    → build lại Persona Profile
+#   capture_from_url(url)           → fetch web → noise gate → note (Phase 17)
 
 # CLI — chạy trực tiếp khi cần
 uv run sb validate                   # kiểm tra YAML mọi note
@@ -130,6 +142,17 @@ uv run sb benchmark run                 # chạy evaluation (cần Neo4j)
 uv run sb benchmark run --no-persona    # A/B: không dùng persona
 uv run sb benchmark report              # in docs/benchmark-report.md
 
+# Phase 16: Dynamic memory decay
+uv run sb decay                          # dry-run: đề xuất archive/prune theo strength
+uv run sb decay --apply                  # ghi memory_strength + memory_layer
+
+# Phase 17: Passive capture (00_Inbox/)
+uv run sb capture url <url>              # fetch web → noise gate → note
+uv run sb capture commit "<msg>"        # commit message → Decision note
+uv run sb capture rss <feed-url>...      # RSS/Atom → note mỗi item
+uv run sb capture meeting <transcript>   # transcript file → causal extract → Meeting note
+# Git hook: cp scripts/post-commit.sh .git/hooks/post-commit && chmod +x ...
+
 # Chất lượng — luôn chạy trước khi báo "done"
 uv run pytest && uv run ruff check .
 ```
@@ -149,6 +172,11 @@ importance: medium           # tùy chọn (Phase 9A): low | medium | high | cri
 fsrs_stability: 1.0          # tùy chọn (Phase 10A): FSRS stability parameter
 fsrs_difficulty: 0.5         # tùy chọn (Phase 10A): FSRS difficulty (0.1–1.0)
 noise_summary: "..."         # tùy chọn (Phase 12): auto-generated bởi sb filter --apply
+memory_strength: 0.85        # tùy chọn (Phase 16): auto bởi sb decay / reinforce
+memory_layer: long_term      # tùy chọn (Phase 16): long_term | short_term
+last_accessed: 2026-05-28    # tùy chọn (Phase 16): auto khi read_brain hit note
+access_count: 12             # tùy chọn (Phase 16): số lần truy cập
+source: https://...          # tùy chọn (Phase 17): nguồn capture (URL/git/rss/transcript)
 ---
 ```
 
@@ -164,7 +192,7 @@ noise_summary: "..."         # tùy chọn (Phase 12): auto-generated bởi sb f
 
 ## 6. Lộ trình Phase 0–4 (task con)
 
-Trạng thái: **Phase 0–15 ✅**. 170 unit test xanh.
+Trạng thái: **Phase 0–18 ✅**. 205 unit test xanh.
 
 ### Phase 0 — Scaffold & nền tảng ✅
 - [x] `pyproject.toml` (uv) + cấu hình ruff/pytest
@@ -277,6 +305,24 @@ Trạng thái: **Phase 0–15 ✅**. 170 unit test xanh.
 - [x] CLI: `sb benchmark generate|run|report`; A/B flags: `--no-persona`, `--no-filter`
 - [x] Output: `docs/benchmark_qa.jsonl` (ground truth) + `docs/benchmark-report.md`
 - [x] 8 unit test xanh
+
+### Phase 16 — Dynamic Memory Decay (FadeMem-style) ✅
+- [x] **16A `decay.py`**: `ebbinghaus_strength()` v(t)=v₀·exp(-λ·Δt^β) + `importance_score()` + `assign_layer()`; `run_decay()` (suggest-only, `--apply` ghi `memory_strength`/`memory_layer`); `reinforce()` bump khi read_brain hit
+- [x] `vault_io.Note`: properties `memory_strength`, `memory_layer`, `access_count`; CLI `sb decay [--apply]`
+- [x] **16B conflict detect**: `graph.find_similar_entities()` + `detect_insert_conflicts()` (embedding cosine ≥ threshold); wired vào `build_graph` khi `SB_CONFLICT_DETECT_ON_INSERT`
+- [x] Config: `SB_DECAY_*`, `SB_CONFLICT_*`; 13 unit test xanh
+
+### Phase 17 — Passive Capture (Second Me-style) ✅
+- [x] `capture.py` (stdlib only): `capture_from_url()` (urllib + html.parser + noise gate), `capture_from_commit()`, `capture_from_rss()` (xml.etree), `capture_from_transcript()` (causal extract)
+- [x] CLI: `sb capture url|commit|rss|meeting`; MCP tool `capture_from_url`; git hook `scripts/post-commit.sh`
+- [x] Capture-first: luôn lưu `00_Inbox/`; chạy Noise Gate (Phase 12) trước khi save nếu enabled
+- [x] 11 unit test xanh
+
+### Phase 18 — Temporal Knowledge Freshness ✅
+- [x] `graph.upsert_triple(valid_from=...)`: set `r.valid_from` + `r.updated_at` trên relationship
+- [x] `query._freshness_weight()` (exponential half-life) → boost edge mới trong PageRank subgraph khi `SB_FRESHNESS_ENABLED`
+- [x] `insight_agent.detect_stale_triples()` → flag triple `valid_from` cũ; `InsightReport.stale_triples`
+- [x] Config: `SB_FRESHNESS_*`; 8 unit test xanh
 
 ## 7. Schema PKG (Phase 3 + 9C)
 

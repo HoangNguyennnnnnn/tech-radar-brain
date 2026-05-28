@@ -27,6 +27,7 @@ class InsightReport:
     contradictions: list[dict[str, str]] = field(default_factory=list)
     overdue_reviews: list[dict[str, Any]] = field(default_factory=list)
     knowledge_gaps: list[str] = field(default_factory=list)  # Phase 11C
+    stale_triples: list[dict[str, str]] = field(default_factory=list)  # Phase 18
     total_notes: int = 0
     generated_at: str = ""
 
@@ -151,6 +152,48 @@ def detect_overdue_reviews(vault: Path) -> list[dict[str, Any]]:
     return overdue
 
 
+def detect_stale_triples(session: Any = None, older_than_days: int = 365) -> list[dict[str, str]]:
+    """Phase 18: Tìm triple có valid_from cũ (potential outdated knowledge).
+
+    Args:
+        session: Neo4j session
+        older_than_days: Triple cũ hơn ngưỡng này → flag
+
+    Returns:
+        List of dicts {src, rel, tgt, valid_from}
+    """
+    stale: list[dict[str, str]] = []
+    if not session:
+        return stale
+
+    try:
+        from datetime import date, timedelta
+
+        cutoff = (date.today() - timedelta(days=older_than_days)).isoformat()
+        rows = session.run(
+            "MATCH (a)-[r]->(b)"
+            " WHERE r.valid_from IS NOT NULL AND r.valid_from < $cutoff"
+            " RETURN a.name AS src, type(r) AS rel, b.name AS tgt,"
+            "        r.valid_from AS valid_from"
+            " ORDER BY r.valid_from ASC"
+            " LIMIT 20",
+            cutoff=cutoff,
+        ).data()
+        stale = [
+            {
+                "src": r["src"],
+                "rel": r["rel"],
+                "tgt": r["tgt"],
+                "valid_from": r["valid_from"],
+            }
+            for r in rows
+        ]
+    except Exception:
+        pass
+
+    return stale
+
+
 def run_insight_agent(vault: Path, session: Any = None) -> InsightReport:
     """Run autonomous insight detection.
 
@@ -175,6 +218,7 @@ def run_insight_agent(vault: Path, session: Any = None) -> InsightReport:
     report.contradictions = detect_contradictions(session)
     report.overdue_reviews = detect_overdue_reviews(vault)
     report.knowledge_gaps = detect_knowledge_gaps(vault, session=session)  # Phase 11C
+    report.stale_triples = detect_stale_triples(session)  # Phase 18
 
     return report
 
@@ -281,6 +325,15 @@ def format_insight_report(report: InsightReport) -> str:
         lines.append("_Topics referenced but not yet documented_\n")
         for gap in report.knowledge_gaps:
             lines.append(f"- {gap}")
+        lines.append("")
+
+    if report.stale_triples:
+        lines.append(f"## 🕰️ Stale Triples ({len(report.stale_triples)})\n")
+        lines.append("_Có thể đã outdated — valid_from cũ_\n")
+        for t in report.stale_triples[:10]:
+            lines.append(
+                f"- **{t['src']}** —[{t['rel']}]→ **{t['tgt']}** (from {t['valid_from']})"
+            )
         lines.append("")
 
     return "\n".join(lines)

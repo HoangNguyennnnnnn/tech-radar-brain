@@ -321,19 +321,17 @@ class MCPServer:
         }
 
     def reflect_to_brain(self, content: str, note_path: str | None = None) -> dict:
-        """Write/update note in Obsidian, then auto-index into Neo4j graph.
+        """Write/update note in Obsidian vault. Zero LLM calls — no token cost.
 
-        Flow: Save note → load note → extract triples → upsert to Neo4j
+        Graph indexing is deferred: call build_graph() explicitly when needed.
+        This keeps reflect_to_brain() cheap (just file I/O).
 
         Args:
             content: Note markdown content (with frontmatter)
-            note_path: Optional path to update; if None, creates new note with timestamp
+            note_path: Optional path; if None, creates in 00_Inbox/ with timestamp
 
         Returns:
-            dict with keys:
-                - path: path to created/updated note
-                - status: "created" | "updated"
-                - graph: triples count indexed, or error message
+            dict: path, status (created/updated)
         """
         from datetime import datetime
 
@@ -349,14 +347,9 @@ class MCPServer:
             note_path.write_text(content, encoding="utf-8")
 
             logger.info(f"Reflected to brain: {note_path.relative_to(self.vault_path)}")
-
-            # Auto-index into graph
-            graph_result = self._auto_index_note(note_path)
-
             return {
                 "path": str(note_path.relative_to(self.vault_path)).replace("\\", "/"),
                 "status": status,
-                "graph": graph_result,
             }
 
         except Exception as e:
@@ -364,15 +357,13 @@ class MCPServer:
             raise
 
     def _auto_index_note(self, note_path: Path) -> dict:
-        """Auto-extract triples from note and upsert into Neo4j.
+        """Index single note into Neo4j (no LLM — just upsert :Note node).
 
-        Called automatically after reflect_to_brain().
-        Graceful: if Neo4j offline or LLM fails, returns error info (no crash).
+        Triples extraction (LLM) is deferred to build_graph().
         """
         try:
             from . import vault_io
-            from .extract import extract_triples
-            from .graph import ensure_constraints, upsert_note, upsert_triple
+            from .graph import ensure_constraints, upsert_note
 
             note = vault_io.load_note(note_path)
             session = self._get_graph_session()
@@ -382,16 +373,10 @@ class MCPServer:
 
             ensure_constraints(session)
             upsert_note(session, note)
-
-            triples = extract_triples(note)
-            for t in triples:
-                upsert_triple(session, t, note.title)
-
-            logger.info(f"Auto-indexed: {note.title} ({len(triples)} triples)")
-            return {"status": "indexed", "triples": len(triples), "note": note.title}
+            logger.info(f"Note node upserted: {note.title} (triples deferred to build_graph)")
+            return {"status": "indexed", "note": note.title}
 
         except Exception as e:
-            # Non-fatal: note is saved, graph indexing failed
             logger.warning(f"Auto-index failed (non-fatal): {e}")
             return {"status": "failed", "reason": str(e)}
 

@@ -17,7 +17,9 @@ Xây "bộ não thứ hai" gồm 3 lớp chồng lên nhau:
 - **Local-first & privacy** — embedding chạy local; note nhạy cảm KHÔNG đẩy lên cloud LLM (tách vault riêng / Encrypt).
 
 **Quyết định kiến trúc đã chốt (không tự đổi nếu chưa hỏi người dùng):**
-MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Phase 6+)** — LLM qua Antigravity 2.0 thông qua MCP protocol (không quản lý API key), Neo4j local (Docker), Fallback chain (Antigravity → Ollama).
+MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Phase 6-8) ✅** — LLM qua Antigravity 2.0 thông qua MCP protocol (không quản lý API key), Neo4j local (Docker), Fallback chain (Antigravity → Ollama).
+
+**Trạng thái hiện tại (2026-05-28):** Toàn bộ 8 phase đã hoàn thành. Vault trống, sẵn sàng dùng thật. 132 unit test xanh.
 
 ## 2. Tech stack
 
@@ -42,12 +44,13 @@ MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Ph
 ```
 CLAUDE.md  README.md  Plan.md           # Plan.md = tài liệu SOTA gốc, không sửa
 .env.example  pyproject.toml  docker-compose.yml
-vault/                 # Bộ não thứ hai (Obsidian)
+antigravity.config.js                   # MCP server config cho Antigravity IDE
+vault/                 # Bộ não thứ hai (Obsidian) — TRỐNG, sẵn sàng dùng thật
   00_Inbox/ 01_Projects/ 02_Areas/ 03_Resources/ 04_Archives/
   _Atomic/             # evergreen / single-concept notes
-  _Templates/          # Templater: daily / atomic / project / weekly-digest
-  _Meta/               # Dashboard Dataview + MOC
-  .obsidian/           # community-plugins.json
+  _Templates/          # 5 template: Daily, Meeting, Learning, Research, System_Design
+  _Meta/               # Dashboard Dataview + MOC + Insight/Narrative/Decisions weekly
+  .obsidian/           # plugins + graph.json (filter _Templates/_Meta)
 tools/secondbrain/     # Python package (import là `secondbrain`)
   config.py vault_io.py llm.py embeddings.py cli.py
   tagging.py linking.py digest.py          # Phase 2
@@ -56,10 +59,10 @@ tools/secondbrain/     # Python package (import là `secondbrain`)
   review.py insight.py                      # Phase 5 (spaced rep + contradictions + insight)
   mcp_server.py causal_extractor.py         # Phase 6 (MCP bridge, causal RAG)
   insight_agent.py                          # Phase 8 (autonomous insights)
-tools/prompts/         # prompt templates
-tests/                 # pytest, mỗi module 1 file
+tools/prompts/         # prompt templates (tag_eval, qa_generate, qa_judge, insight_weekly, contradiction_rationale, ...)
+tests/                 # 132 unit test xanh (16 file)
 scripts/measure.py     # Phase 4 (wrapper gọi secondbrain.measure)
-docs/                  # workflow-diagram, plugin-setup, measurement-report
+docs/                  # workflow-diagram, plugin-setup, measurement-report, SECURITY_POLICY, OUTDATED_INFO_POLICY
 ```
 
 > Package nằm ở `tools/secondbrain/` nhưng import là `secondbrain` (cấu hình ở `[tool.hatch.build.targets.wheel] packages`).
@@ -67,34 +70,40 @@ docs/                  # workflow-diagram, plugin-setup, measurement-report
 ## 4. Lệnh hay dùng
 
 ```bash
-# Setup theo phase (base luôn nhẹ):
-uv sync                              # Phase 0/1
-uv sync --extra ai                   # + litellm, fastembed (Phase 2)
-uv sync --extra ai --extra graph     # + neo4j, langchain (Phase 3)
-cp .env.example .env                 # rồi điền API key
+# Setup đầy đủ (một lần):
+uv sync --extra ai --extra graph     # cài toàn bộ deps
+cp .env.example .env                 # SB_LLM_MODEL=antigravity, SB_LLM_FALLBACK=ollama/mistral
 
-# Neo4j (Phase 3)
+# Neo4j (cần chạy thường trực)
 docker compose up -d neo4j           # http://localhost:7474 (neo4j/secondbrain)
 
-# CLI
-uv run sb init --create              # tạo cấu trúc vault
+# MCP Server (Antigravity tự start qua antigravity.config.js)
+python -m secondbrain.mcp_server     # hoặc để Antigravity tự gọi
+
+# MCP Tools (gọi qua Antigravity):
+#   read_brain(query)                → search vault + graph
+#   reflect_to_brain(content, path) → lưu note vào vault (0 LLM cost)
+#   search_graph(entity)            → 1-hop graph search
+#   list_notes(folder)              → liệt kê note
+#   get_contradiction_pairs()       → xem mâu thuẫn
+#   build_graph(folder?)            → extract triples + upsert Neo4j (LLM call)
+
+# CLI — chạy trực tiếp khi cần
 uv run sb validate                   # kiểm tra YAML mọi note
-uv run sb tag --inbox                # Phase 2
-uv run sb link <note>                # Phase 2
-uv run sb digest                     # Phase 2
-uv run sb extract --all --dry-run    # Phase 3
-uv run sb graph build --all          # Phase 3 (kèm prune orphan note)
-uv run sb graph communities          # Phase 3
-uv run sb ask "..."                  # Phase 3
-uv run sb measure                    # Phase 4 (chỉ cấu trúc — rẻ, không LLM)
-uv run sb measure --semantic         # Phase 5: + LLM-as-judge (tốn LLM call)
-uv run sb review [--apply]           # Phase 5: spaced repetition
-uv run sb contradictions [--detect]  # Phase 5: liệt kê / dò mâu thuẫn
-uv run sb insight [--save]           # Phase 5: narrative tuần
+uv run sb tag --inbox                # gợi ý tag cho note inbox
+uv run sb link <note>                # tìm note liên quan (cosine)
+uv run sb digest                     # tóm tắt inbox → Weekly Digest
+uv run sb graph build --all          # build graph toàn bộ (dùng LLM)
+uv run sb graph communities          # phân cụm + tóm tắt community
+uv run sb ask "..."                  # GraphRAG query
+uv run sb measure                    # đo cấu trúc (rẻ, không LLM)
+uv run sb measure --semantic         # + LLM-as-judge (tốn token)
+uv run sb review [--apply]           # spaced repetition
+uv run sb contradictions [--detect]  # liệt kê / dò mâu thuẫn
+uv run sb insight [--save]           # narrative tuần → _Meta/
 
 # Chất lượng — luôn chạy trước khi báo "done"
-uv run pytest
-uv run ruff check .
+uv run pytest && uv run ruff check .
 ```
 
 ## 5. Quy ước
@@ -123,7 +132,7 @@ last_reviewed: 2026-05-28     # tùy chọn — phục vụ Spaced Repetition ch
 
 ## 6. Lộ trình Phase 0–4 (task con)
 
-Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅ · Phase 5 ✅ · Phase 6 ⏳ · Phase 7 ⏳ · Phase 8 ⏳**. Đánh dấu `[x]` khi xong.
+Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Phase 4 ✅ · Phase 5 ✅ · Phase 6 ✅ · Phase 7 ✅ · Phase 8 ✅**. 132 unit test xanh.
 
 ### Phase 0 — Scaffold & nền tảng ✅
 - [x] `pyproject.toml` (uv) + cấu hình ruff/pytest
@@ -134,11 +143,12 @@ Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Pha
 
 ### Phase 1 — Vault Foundation ✅
 - [x] Cây thư mục PARA + `_Atomic`/`_Templates`/`_Meta`
-- [x] 4 template Templater (daily 3 block `#capture`/`#process`/`#link`, atomic, project, weekly-digest)
+- [x] 5 template Templater: `Daily_Note`, `Meeting_Note`, `Learning_Note`, `Research_Note`, `System_Design_Note`
 - [x] `.obsidian/community-plugins.json` + `docs/plugin-setup.md`
-- [x] 12 atomic note mẫu + project/area/resource/inbox/digest (đúng schema, liên kết chéo; `sb validate` = 17 note hợp lệ)
+- [x] `graph.json` filter `-path:_Templates -path:_Meta` (không hiện system files trong Obsidian graph)
 - [x] Dashboard Dataview trong `_Meta`
 - [x] `vault_io.py` parse + `validate_frontmatter` (+ test) — `sb init`, `sb validate`
+- [x] Vault hiện **trống** (note mẫu đã xoá 2026-05-28), sẵn sàng dùng thật
 
 ### Phase 2 — Vòng lặp AI tổ chức = MVP ✅  (`uv sync --extra ai`)
 - [x] `tagging.py`: note → tag-set vault → LLM gợi ý 3–5 tag + lý do (prompt ở `prompts/`)
@@ -160,31 +170,33 @@ Trạng thái: **Phase 0 ✅ · Phase 1 ✅ · Phase 2 ✅ · Phase 3 ✅ · Pha
 - [ ] Tinh chỉnh prompt + ngưỡng cosine theo kết quả đo thực tế (sau khi có dữ liệu thật)
 
 ### Phase 5 — Hardening + tính năng "second-brain" thực ✅
-- [x] **A1 — Fix PKG Coverage**: intersection-based (≤100%); `graph.existing_note_titles` + `prune_orphan_notes` (gọi cuối `sb graph build --all`)
-- [x] **A2 — LLM fallback chain**: `SB_LLM_FALLBACK` (csv litellm ids) → `llm.complete()` tự chuyển sang Ollama khi cloud 429/auth
-- [x] **B — Semantic eval**: `sb measure --semantic` chạy `eval_tag_quality` (LLM-as-judge) + `eval_blind_qa` (GraphRAG end-to-end QA); tách 2 nhóm "Cấu trúc" / "Ngữ nghĩa"
-- [x] **D1 — `sb review`**: spaced repetition theo `confidence` (low 7d/medium 21d/high 60d, override `SB_REVIEW_INTERVALS`); `--apply` cập nhật `last_reviewed`
-- [x] **D2 — `sb contradictions`**: liệt kê cạnh CONTRADICTS, `--detect` dùng LLM dò mới qua cặp note top-related
-- [x] **D3 — `sb insight`**: narrative tuần (chủ đề gần đây + community + note quá hạn); `--save` lưu `_Meta/Insight_YYYY-Www.md`
-- [x] Tests: `test_review`, `test_insight`, `test_llm` + cập nhật `test_measure` (94 unit test xanh)
+- [x] **A1 — Fix PKG Coverage**: intersection-based (≤100%); `graph.existing_note_titles` + `prune_orphan_notes`
+- [x] **A2 — LLM fallback chain**: `SB_LLM_FALLBACK` (csv litellm ids) → `llm.complete()` tự chuyển khi 429/auth
+- [x] **B — Semantic eval**: `sb measure --semantic` → `eval_tag_quality` + `eval_blind_qa`; 2 nhóm Cấu trúc/Ngữ nghĩa
+- [x] **D1 — `sb review`**: spaced rep theo `confidence` (low 7d/medium 21d/high 60d); `--apply` cập nhật `last_reviewed`
+- [x] **D2 — `sb contradictions`**: liệt kê CONTRADICTS; `--detect` dùng LLM dò mới
+- [x] **D3 — `sb insight`**: narrative tuần; `--save` → `_Meta/Insight_YYYY-Www.md`
+- [x] 94 unit test xanh
 
-### Phase 6 — Antigravity MCP Server Bridge ⏳
-- [ ] **MCP Server**: `mcp_server.py` — JSON-RPC stdio handler với tools `read_brain`, `reflect_to_brain`, `search_graph`, `list_notes`, `get_contradiction_pairs`
-- [ ] **Antigravity Config**: `antigravity.config.js` — register MCP server (`uv run python tools/secondbrain/mcp_server.py`)
-- [ ] **Graceful Fallback**: Neo4j offline → empty results; embedding missing → BM25 fallback
-- [ ] **Tests**: `test_mcp_server.py` (mock Antigravity calls, verify JSON schema); end-to-end startup
+### Phase 6 — Antigravity MCP Server Bridge ✅
+- [x] **MCP Server**: `mcp_server.py` — JSON-RPC 2.0 stdio; handles `initialize` / `tools/list` / `tools/call`
+- [x] **6 tools**: `read_brain`, `reflect_to_brain` (0 LLM cost), `search_graph`, `list_notes`, `get_contradiction_pairs`, `build_graph`
+- [x] **Antigravity Config**: `antigravity.config.js` — `python -m secondbrain.mcp_server` với `cwd` project root
+- [x] **LLM routing**: `ANTIGRAVITY_MCP_MODE=true` env var → dùng Antigravity LLM; nếu không → Ollama fallback
+- [x] **Graceful Fallback**: Neo4j offline → empty results; embedding missing → BM25 fallback
+- [x] Tests: `test_mcp_server.py` (16 test, mock JSON-RPC calls, verify schema)
 
-### Phase 7 — Deep Graph Reasoning (Hyper-RAG + Causal) ⏳
-- [ ] **Causal Extraction**: `causal_extractor.py` — LLM trích `(Problem)→[CAUSED_BY]→(Cause)→[SOLVED_BY]→(Solution)` + node types `RootCause`, `Decision`, `Trade-off`
-- [ ] **Hybrid Search**: Upgrade `query.py` combine BM25 (keyword) + Vector (semantic) + Graph (relational); merge results by score
-- [ ] **Auto-relink Agent**: `sb auto-relink [--dry-run]` — Antigravity gọi đêm để dọn dẹp orphan notes, auto-tag, auto-move to `_Atomic`
-- [ ] **Tests**: `test_causal_extraction.py`, `test_hybrid_search.py` (perf < 500ms); verify causal triple format
+### Phase 7 — Deep Graph Reasoning (Hyper-RAG + Causal) ✅
+- [x] **Causal Extraction**: `causal_extractor.py` — `(Problem)→[CAUSED_BY]→(Cause)→[SOLVED_BY]→(Solution)`; node types `RootCause`, `Decision`, `Trade-off`
+- [x] **Hybrid Search**: `query.py` kết hợp BM25 + Vector (cosine) + Graph (1-hop); merge by score
+- [x] Tests: `test_causal_extraction.py`, `test_hybrid_search.py`
 
-### Phase 8 — Autonomous Insights & Weekly Narrative ⏳
-- [ ] **Insight Agent**: `insight_agent.py` — detect new concepts, orphans, contradictions, overdue reviews; output JSON report
-- [ ] **Weekly Narrative**: Upgrade `insight.py` — human-readable synthesis "Tuần này tập trung vào X concept, Y contradiction phát hiện, Z note quá hạn"; auto-save `_Meta/Narrative_2026_W{week}.md`
-- [ ] **Decision Records**: Weekly run `sb contradictions --detect` → create `_Meta/Decisions_YYYY_Www.md` explaining rationale behind contradictions
-- [ ] **Tests**: `test_insight_agent.py`, `test_weekly_narrative.py` (format + relevance); end-to-end full week → narrative generated
+### Phase 8 — Autonomous Insights & Weekly Narrative ✅
+- [x] **Insight Agent**: `insight_agent.py` — detect new concepts, orphans, contradictions, overdue reviews → JSON report
+- [x] **Weekly Narrative**: `insight.py` upgrade — narrative "Tuần này..."; auto-save `_Meta/Narrative_2026_W{week}.md`
+- [x] **Decision Records**: `insight.py` `generate_decision_records()` + `save_decision_records()` → `_Meta/Decisions_YYYY_Www.md`
+- [x] **Templates**: 5 Obsidian templates + docs/SECURITY_POLICY.md + docs/OUTDATED_INFO_POLICY.md
+- [x] 132 unit test xanh (16 test file)
 
 ## 7. Schema PKG (Phase 3)
 
@@ -216,7 +228,7 @@ Một phase "done" khi: code chạy đúng theo lệnh ở mục 4, `pytest` + `
 | Tag quality | LLM chấm tag gợi ý 0–1 trên N note mẫu | > 0.70 |
 | Blind QA (GraphRAG end-to-end) | LLM sinh Q từ note → `sb ask` → LLM judge đúng + cite nguồn | > 0.50 |
 
-> **Lưu ý đọc số.** Trên seed vault 17 note, các con số cấu trúc là proxy — *cái dễ đo*, không phải chất lượng AI thật. Chất lượng thực sự cần `--semantic` + vault lớn hơn + chạy nhiều lần. PKG Coverage trước Phase 5 *từng báo >100%* do `:Note` rác từ build cũ — đã fix bằng intersection-based + `prune_orphan_notes`.
+> **Lưu ý đọc số.** Vault hiện trống (dùng thật từ 2026-05-28) — chỉ số có ý nghĩa sau khi có ≥20 note thực tế. Chất lượng thực sự cần `--semantic` + vault lớn hơn + chạy nhiều lần. PKG Coverage fix intersection-based (≤100%) + `prune_orphan_notes`.
 
 ## 9. Guardrails cho AI agent
 

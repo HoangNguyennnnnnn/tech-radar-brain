@@ -572,11 +572,13 @@ class MCPServer:
             "",
         ])
 
-        # Reuse reflect_to_brain để lưu vào vault
+        # ASCII slug cho tên file — tránh encoding bug Windows với Vietnamese
         import re
+        import unicodedata
 
-        slug = re.sub(r"[^\w\s-]", "", title).strip()
-        slug = re.sub(r"\s+", "_", slug)[:40] or "learning"
+        ascii_title = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode("ascii")
+        slug = re.sub(r"[^\w\s-]", "", ascii_title).strip()
+        slug = re.sub(r"\s+", "_", slug)[:50] or "learning"
         note_path = f"00_Inbox/{today}_{slug}.md"
 
         result = self.reflect_to_brain(content=content, note_path=note_path)
@@ -912,9 +914,13 @@ class MCPServer:
 
     def run(self):
         """Run MCP server loop (stdio-based JSON-RPC)."""
-        logger.info("MCP Server started. Listening on stdin...")
+        # Force UTF-8 on Windows — default cp1252 mangles Vietnamese/emoji in JSON
+        stdin = open(sys.stdin.fileno(), encoding="utf-8", closefd=False)
+        stdout = open(sys.stdout.fileno(), "w", encoding="utf-8", closefd=False)
 
-        for line in sys.stdin:
+        logger.info("MCP Server started. Listening on stdin (utf-8)...")
+
+        for line in stdin:
             line = line.strip()
             if not line:
                 continue
@@ -923,16 +929,16 @@ class MCPServer:
                 data = json.loads(line)
                 request = MCPRequest(**data)
                 response = self.handle_request(request)
-                sys.stdout.write(response.to_json() + "\n")
-                sys.stdout.flush()
+                stdout.write(response.to_json() + "\n")
+                stdout.flush()
             except json.JSONDecodeError:
                 logger.error(f"Invalid JSON: {line}")
                 response = MCPResponse(
                     error={"code": -32700, "message": "Parse error"},
                     id=None,
                 )
-                sys.stdout.write(response.to_json() + "\n")
-                sys.stdout.flush()
+                stdout.write(response.to_json() + "\n")
+                stdout.flush()
             except Exception as e:
                 logger.exception(f"Unexpected error: {e}")
 

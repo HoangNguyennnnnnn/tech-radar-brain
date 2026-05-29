@@ -19,9 +19,23 @@ Xây "bộ não thứ hai" gồm 3 lớp chồng lên nhau:
 **Quyết định kiến trúc đã chốt (không tự đổi nếu chưa hỏi người dùng):**
 MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Phase 6-8) ✅** — LLM qua Antigravity 2.0 thông qua MCP protocol (không quản lý API key), Neo4j local (Docker), Fallback chain (Antigravity → Ollama).
 
-**Trạng thái hiện tại (2026-05-28):** Phase 0–18 hoàn thành. Vault trống, sẵn sàng dùng thật. 205 unit test xanh.
-Phase 12–15: Noise Gate + Persona Synthesis + Dynamic PageRank + Real Benchmark.
-Phase 16–18: Dynamic Memory Decay (FadeMem) + Passive Capture (Second Me) + Temporal Freshness.
+**Trạng thái hiện tại (2026-05-29):** Phase 0–18 hoàn thành + Phase 19 (save_learning + MCP multi-IDE). 205 unit test xanh.
+
+**Tính năng hiện có (tóm tắt nhanh):**
+
+| Nhóm | Làm được gì | Lệnh / Tool |
+|---|---|---|
+| **Capture** | Lưu note, web page, git commit, RSS, transcript họp | `sb capture url/commit/rss/meeting` · MCP `capture_from_url` |
+| **Tổ chức** | Auto-tag, auto-link (cosine), weekly digest | `sb tag` · `sb link` · `sb digest` |
+| **Knowledge Graph** | Trích triple → Neo4j, community Leiden, Canvas visualize | `sb graph build/communities/canvas` |
+| **Hỏi-đáp** | GraphRAG (local+global+multi-hop), adaptive PageRank | `sb ask` · MCP `read_brain` |
+| **Lưu hội thoại** | Sau khi giải thích concept → hỏi lưu → tạo Learning Note | MCP `save_learning` |
+| **Memory** | Ebbinghaus decay, reinforce on access, conflict detect | `sb decay` |
+| **Ôn tập** | Spaced repetition (FSRS), nhắc note quá hạn | `sb review` · Obsidian Spaced Repetition |
+| **Persona** | Build profile từ vault, inject vào mọi LLM query | `sb persona build/show` |
+| **Freshness** | Triples có valid_from, boost mới/phạt cũ, flag stale | tự động trong `ask` |
+| **Đo lường** | 5 chỉ số cấu trúc + LLM-as-judge semantic | `sb measure [--semantic]` |
+| **Benchmark** | A/B QA pairs + faithfulness judge | `sb benchmark generate/run/report` |
 
 ## 2. Tech stack
 
@@ -324,6 +338,13 @@ Trạng thái: **Phase 0–18 ✅**. 205 unit test xanh.
 - [x] `insight_agent.detect_stale_triples()` → flag triple `valid_from` cũ; `InsightReport.stale_triples`
 - [x] Config: `SB_FRESHNESS_*`; 8 unit test xanh
 
+### Phase 19 — Conversation Capture + Multi-IDE MCP ✅
+- [x] `mcp_server.save_learning(question, answer, tags, title)` → tạo Learning Note chuẩn schema vào `00_Inbox/`
+- [x] `.claude/settings.json`: kết nối Claude Code với `sb-mcp` (vault absolute path, không cần cwd)
+- [x] `CLAUDE.md` mục 10: sau khi giải thích technical → **hỏi user** trước khi lưu → gọi `save_learning`
+- [ ] Phase 19B: HTTP bridge (`sb serve --port 7280`) → capture từ web UI (Claude.ai, ChatGPT) + bookmarklet
+- [ ] Phase 19C: Config snippet cho Cursor / Windsurf / VS Code / Zed / JetBrains
+
 ## 7. Schema PKG (Phase 3 + 9C)
 
 **Entity node types** (LLM-extracted, `ENTITY_NODE_TYPES`):
@@ -380,30 +401,25 @@ Một phase "done" khi: code chạy đúng theo lệnh ở mục 4, `pytest` + `
 
 Người dùng đang xây "bộ não thứ hai" — mọi kiến thức học được phải được lưu lại, không để mất sau khi đóng hội thoại.
 
-**Quy tắc:** Sau khi trả lời bất kỳ câu hỏi nào thuộc các dạng sau, **PHẢI** gọi MCP tool `save_learning` để lưu vào vault:
+**Quy tắc:** Sau khi trả lời câu hỏi học thuật/kỹ thuật có giá trị tham khảo lại, **HỎI USER** trước khi lưu:
 
-- Câu hỏi về **khái niệm kỹ thuật**: "GraphRAG là gì?", "FSRS hoạt động thế nào?", "MCP protocol là gì?"
-- Câu hỏi về **so sánh / lựa chọn**: "nên dùng A hay B?", "khác nhau giữa X và Y?"
-- Câu hỏi về **cách làm / workflow**: "làm thế nào để…?", "cách tốt nhất để…?"
-- Câu hỏi về **lý do / nguyên nhân**: "tại sao…?", "vì sao…?"
-- Bất kỳ giải thích nào **dài hơn 3 dòng** và có giá trị tham khảo lại
+> "Bạn có muốn lưu kiến thức này vào vault không?"
 
-**Cách gọi:**
+Nếu user đồng ý (hoặc nói "có", "lưu đi", "save"), gọi `save_learning`. Nếu user không trả lời hoặc nói "không" → bỏ qua.
+
+**Loại câu hỏi NÊN hỏi lưu:**
+- Khái niệm kỹ thuật: "GraphRAG là gì?", "FSRS hoạt động thế nào?"
+- So sánh / lựa chọn: "nên dùng A hay B?", "khác nhau giữa X và Y?"
+- Cách làm / workflow: "làm thế nào để…?"
+- Giải thích **dài hơn 3 dòng** có giá trị tham khảo lại
+
+**KHÔNG hỏi lưu:** thao tác file, câu xác nhận ngắn, chit-chat.
+
+**Cách gọi khi user đồng ý:**
 ```
-save_learning(
-  question="<câu hỏi gốc của user>",
-  answer="<phần trả lời đầy đủ, markdown>",
-  tags=["domain/<chủ_đề>", "type/learning"],
-  title="<tiêu đề ngắn gọn>"
-)
+save_learning(question, answer, tags=["domain/<chủ_đề>", "type/learning"], title)
 ```
 
-**Ví dụ tags theo chủ đề:**
-- GraphRAG, Knowledge Graph, Neo4j → `domain/knowledge-graph`
-- AI, LLM, Agent, RAG → `domain/ai`
-- Python, code, tools → `domain/engineering`
-- PKM, note-taking, Obsidian → `domain/pkm`
+Tags gợi ý: `domain/knowledge-graph`, `domain/ai`, `domain/engineering`, `domain/pkm`
 
-**KHÔNG lưu:** câu hỏi thao tác file (`xóa file này`), câu xác nhận (`ok done`), chit-chat ngắn.
-
-**Thông báo cho user:** Sau khi lưu, nói ngắn: `→ Đã lưu vào vault: 00_Inbox/<tên_file>.md`
+**Thông báo sau khi lưu:** `→ Đã lưu vào vault: 00_Inbox/<tên_file>.md`

@@ -61,18 +61,51 @@ class MCPServer:
         """Initialize MCP server."""
         self.vault_path = vault_path or Path(__file__).parent.parent.parent / "vault"
         self._graph_session = None
+        self._graph_driver = None
         logger.info(f"MCP Server initialized. Vault: {self.vault_path}")
 
     def _get_graph_session(self):
-        """Lazy load Neo4j session (avoid error if Neo4j offline)."""
+        """Lazy connect Neo4j session, giữ sống suốt vòng đời server.
+
+        get_session() trong graph.py là @contextmanager (dành cho CLI dùng `with`).
+        Server sống lâu nên ta tạo driver + session trực tiếp và giữ lại, đóng khi
+        shutdown. Trả None nếu Neo4j offline (graceful degrade).
+        """
         if self._graph_session is None:
             try:
-                from .graph import get_session
-                self._graph_session = get_session()
+                from neo4j import GraphDatabase
+
+                from .config import get_settings
+
+                s = get_settings()
+                self._graph_driver = GraphDatabase.driver(
+                    s.neo4j_uri, auth=(s.neo4j_user, s.neo4j_password)
+                )
+                self._graph_session = self._graph_driver.session()
+                # Verify kết nối thật sự (driver tạo lazy, chưa connect)
+                self._graph_session.run("RETURN 1")
             except Exception as e:
                 logger.warning(f"Neo4j unavailable: {e}")
+                self._graph_session = None
+                if self._graph_driver is not None:
+                    try:
+                        self._graph_driver.close()
+                    except Exception:
+                        pass
+                    self._graph_driver = None
                 return None
         return self._graph_session
+
+    def close(self):
+        """Đóng Neo4j session + driver khi shutdown."""
+        for obj in (self._graph_session, self._graph_driver):
+            if obj is not None:
+                try:
+                    obj.close()
+                except Exception:
+                    pass
+        self._graph_session = None
+        self._graph_driver = None
 
     def handle_request(self, request: MCPRequest) -> MCPResponse:
         """Dispatch request to appropriate handler."""
@@ -357,7 +390,16 @@ class MCPServer:
                         error={"code": -32601, "message": f"Tool not found: {tool_name}"},
                         id=request.id,
                     )
-                return MCPResponse(result=result, id=request.id)
+                # MCP spec: tools/call trả về CallToolResult với `content` array.
+                # Bọc dict kết quả thành text JSON để client (Claude/Antigravity) đọc đúng.
+                return MCPResponse(
+                    result={
+                        "content": [
+                            {"type": "text", "text": json.dumps(result, ensure_ascii=False)}
+                        ]
+                    },
+                    id=request.id,
+                )
 
             # Legacy method dispatch (for direct calls)
             if method == "read_brain":
@@ -401,48 +443,43 @@ class MCPServer:
         context = []
         entities = []
         graph_paths = []
+        top_k = max(depth + 2, 3)
 
         try:
-            # 1. Vector search (semantic)
             from . import vault_io
-            from .linking import find_related
 
             notes = list(vault_io.iter_notes(self.vault_path))
 
-            # Find notes by vector similarity
-            best_match = None
-            for n in notes:
-                if query.lower() in n.title.lower():
-                    best_match = n
-                    break
+            # 1. Semantic search: embed query + rank toàn vault theo cosine.
+            #    Fallback sang keyword scoring nếu embedding chưa cài / lỗi.
+            ranked = self._rank_notes(query, notes, top_k)
 
-            if best_match:
-                related = find_related(best_match, self.vault_path)
-                context.append(f"# {best_match.title}\n\n{best_match.body[:500]}")
-                entities.append(best_match.title)
-                for r in related[:depth]:
-                    context.append(f"## Related: {r.note.title} (cosine: {r.similarity:.3f})")
-                    entities.append(r.note.title)
+            for note, score in ranked:
+                snippet = note.body[:600].strip()
+                context.append(f"# {note.title} (score: {score:.3f})\n\n{snippet}")
+                entities.append(note.title)
 
-                # Phase 16A: reinforce — note được truy cập → bump access_count + strength
+            # Phase 16A: reinforce note khớp nhất → bump access_count + strength
+            if ranked:
                 from .config import get_settings
                 if get_settings().decay_enabled:
                     try:
                         from .decay import reinforce
-                        reinforce(best_match.path)
+                        reinforce(ranked[0][0].path)
                     except Exception as e:
                         logger.debug(f"reinforce skipped: {e}")
 
-            # 2. Graph search (relational)
+            # 2. Graph search (relational) — bổ sung entity từ Neo4j nếu có
             session = self._get_graph_session()
             if session:
                 try:
                     result = session.run(
-                        "MATCH (n) WHERE n.name CONTAINS $query RETURN n.name, n.type LIMIT 5",
+                        "MATCH (n) WHERE toLower(n.name) CONTAINS toLower($query) "
+                        "RETURN n.name AS name LIMIT 5",
                         query=query,
                     )
                     for record in result:
-                        entities.append(record[0])
+                        entities.append(record["name"])
                 except Exception as e:
                     logger.warning(f"Graph search failed: {e}")
 
@@ -452,9 +489,49 @@ class MCPServer:
 
         return {
             "context": context,
-            "entities": list(set(entities)),  # deduplicate
+            "entities": list(dict.fromkeys(entities)),  # dedupe, giữ thứ tự
             "graph_paths": graph_paths,
+            "found": len(context) > 0,
         }
+
+    def _rank_notes(self, query: str, notes: list, top_k: int) -> list[tuple]:
+        """Rank notes theo độ liên quan với query.
+
+        Ưu tiên cosine embedding; fallback keyword overlap nếu embedding lỗi.
+        Trả về list[(Note, score)] sắp xếp giảm dần, đã lọc score > 0.
+        """
+        if not notes:
+            return []
+
+        # Thử semantic (embedding)
+        try:
+            from . import embeddings
+
+            texts = [query] + [f"{n.title}\n{n.body[:500]}" for n in notes]
+            vecs = embeddings.embed(texts)
+            q_vec, note_vecs = vecs[0], vecs[1:]
+            scored = [
+                (n, embeddings.cosine(q_vec, v))
+                for n, v in zip(notes, note_vecs, strict=False)
+            ]
+            scored.sort(key=lambda x: x[1], reverse=True)
+            from .config import get_settings
+            threshold = get_settings().cosine_threshold * 0.6  # nới lỏng cho recall
+            hits = [(n, s) for n, s in scored if s >= threshold]
+            return hits[:top_k] if hits else scored[:1]  # luôn trả ít nhất 1
+        except Exception as e:
+            logger.debug(f"embedding rank failed, fallback keyword: {e}")
+
+        # Fallback: keyword overlap (BM25-lite)
+        q_terms = {t for t in query.lower().split() if len(t) > 2}
+        scored = []
+        for n in notes:
+            haystack = f"{n.title} {n.body}".lower()
+            overlap = sum(1 for t in q_terms if t in haystack)
+            if overlap:
+                scored.append((n, overlap / max(len(q_terms), 1)))
+        scored.sort(key=lambda x: x[1], reverse=True)
+        return scored[:top_k]
 
     def reflect_to_brain(self, content: str, note_path: str | None = None) -> dict:
         """Write/update note in Obsidian vault. Zero LLM calls — no token cost.
@@ -920,27 +997,30 @@ class MCPServer:
 
         logger.info("MCP Server started. Listening on stdin (utf-8)...")
 
-        for line in stdin:
-            line = line.strip()
-            if not line:
-                continue
+        try:
+            for line in stdin:
+                line = line.strip()
+                if not line:
+                    continue
 
-            try:
-                data = json.loads(line)
-                request = MCPRequest(**data)
-                response = self.handle_request(request)
-                stdout.write(response.to_json() + "\n")
-                stdout.flush()
-            except json.JSONDecodeError:
-                logger.error(f"Invalid JSON: {line}")
-                response = MCPResponse(
-                    error={"code": -32700, "message": "Parse error"},
-                    id=None,
-                )
-                stdout.write(response.to_json() + "\n")
-                stdout.flush()
-            except Exception as e:
-                logger.exception(f"Unexpected error: {e}")
+                try:
+                    data = json.loads(line)
+                    request = MCPRequest(**data)
+                    response = self.handle_request(request)
+                    stdout.write(response.to_json() + "\n")
+                    stdout.flush()
+                except json.JSONDecodeError:
+                    logger.error(f"Invalid JSON: {line}")
+                    response = MCPResponse(
+                        error={"code": -32700, "message": "Parse error"},
+                        id=None,
+                    )
+                    stdout.write(response.to_json() + "\n")
+                    stdout.flush()
+                except Exception as e:
+                    logger.exception(f"Unexpected error: {e}")
+        finally:
+            self.close()
 
 
 def main():

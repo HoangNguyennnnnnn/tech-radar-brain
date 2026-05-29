@@ -55,6 +55,32 @@ class TestMCPServer:
         result = server.read_brain("concept", depth=2)
         assert result is not None
 
+    def test_read_brain_finds_note_by_content_not_title(self, server, monkeypatch):
+        """read_brain phải tìm được note qua NỘI DUNG, không chỉ substring title.
+
+        Đây là regression cho bug cũ: query không khớp title → trả rỗng → web search.
+        Dùng keyword fallback (monkeypatch embeddings lỗi) để test nhanh, deterministic.
+        """
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        (inbox / "2026-05-29_Tim_hieu.md").write_text(
+            "---\ntags: [type/learning]\nstatus: draft\nconfidence: low\n---\n"
+            "# Tim hieu\n\nGraphRAG là kỹ thuật retrieval augmented generation trên graph.",
+            encoding="utf-8",
+        )
+
+        # Ép fallback keyword path
+        import secondbrain.embeddings as emb
+
+        def _boom(*a, **k):
+            raise RuntimeError("no model")
+
+        monkeypatch.setattr(emb, "embed", _boom)
+
+        result = server.read_brain("GraphRAG retrieval")
+        assert result["found"] is True
+        assert any("GraphRAG" in c for c in result["context"])
+
     def test_reflect_to_brain_returns_dict(self, server):
         """reflect_to_brain returns expected structure."""
         content = "---\ntags: [type/test]\n---\n# Test\nContent"

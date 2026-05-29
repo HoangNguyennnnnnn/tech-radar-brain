@@ -397,9 +397,22 @@ Một phase "done" khi: code chạy đúng theo lệnh ở mục 4, `pytest` + `
 - ✅ Giữ pipeline idempotent; thêm test cho mỗi module mới.
 - ✅ Cập nhật trạng thái `[x]` ở mục 6 sau khi hoàn thành task.
 
-## 10. Hành vi tự động lưu kiến thức (BẮT BUỘC)
+## 10. Hành vi với "bộ não" (BẮT BUỘC)
 
-Người dùng đang xây "bộ não thứ hai" — mọi kiến thức học được phải được lưu lại, không để mất sau khi đóng hội thoại.
+### 10.1. Tra vault TRƯỚC khi search web
+
+Người dùng đang xây "bộ não thứ hai". Khi user hỏi một câu kiến thức/kỹ thuật:
+
+1. **LUÔN gọi `read_brain(query)` TRƯỚC TIÊN** để xem vault đã có chưa.
+2. Nếu `read_brain` trả về `found: true` + context liên quan → **trả lời dựa trên vault**, trích nguồn note. Bổ sung web chỉ khi cần cập nhật/mở rộng.
+3. Chỉ search web khi vault không có (`found: false`) hoặc thông tin trong vault rõ ràng thiếu/cũ.
+4. Khi đã dùng vault, nói rõ: `(Từ vault: <tên note>)` để user biết kiến thức đến từ bộ não của họ.
+
+> ⚠️ KHÔNG search web ngay lập tức khi chưa hỏi vault — đó là phá vỡ mục đích của dự án.
+
+### 10.2. Hỏi lưu kiến thức mới
+
+Mọi kiến thức học được nên được lưu lại, không để mất sau khi đóng hội thoại.
 
 **Quy tắc:** Sau khi trả lời câu hỏi học thuật/kỹ thuật có giá trị tham khảo lại, **HỎI USER** trước khi lưu:
 

@@ -22,3 +22,12 @@ vault/.obsidian/cache/
 vault/.obsidian/graph.json
 vault/.smart-env/
 .trash/
+
+# Vault — note cá nhân (dữ liệu thật). KHÔNG version control nội dung note.
+# Giữ cấu trúc thư mục PARA qua .gitkeep; scaffold (_Templates, _Meta) vẫn track.
+vault/00_Inbox/*.md
+vault/01_Projects/*.md
+vault/02_Areas/*.md
+vault/03_Resources/*.md
+vault/04_Archives/*.md
+vault/_Atomic/*.md

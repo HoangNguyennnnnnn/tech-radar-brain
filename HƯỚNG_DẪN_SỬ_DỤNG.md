@@ -1,807 +1,220 @@
-# 📚 SECOND BRAIN — Hướng dẫn sử dụng chi tiết
+# 🧠 Second Brain — Hướng dẫn cho người mới (không cần biết kỹ thuật)
 
-> Hệ thống quản lý kiến thức cá nhân (PKM) với AI tự động tổ chức + Knowledge Graph
-
----
-
-## 📋 Mục lục
-
-1. [Yêu cầu hệ thống](#yêu-cầu-hệ-thống)
-2. [Cài đặt](#cài-đặt)
-3. [Cấu hình](#cấu-hình)
-4. [Sử dụng](#sử-dụng)
-5. [Workflow hàng ngày](#workflow-hàng-ngày)
-6. [Troubleshooting](#troubleshooting)
+> Đọc cái này nếu bạn **không rành máy tính** và chỉ muốn dùng được, không muốn học lệnh lằng nhằng.
 
 ---
 
-## 🔧 Yêu cầu hệ thống
+## 1. Nói đơn giản, đây là cái gì?
 
-### Bắt buộc:
-- **Windows/Mac/Linux** (OS gì cũng được)
-- **Python 3.11+** — check: `python --version`
-- **Git** — check: `git --version`
+Hãy tưởng tượng bạn có một **cuốn sổ tay thông minh**:
 
-### Tùy chọn:
-- **Docker** (nếu muốn dùng Knowledge Graph — khuyến dùng)
-- **API key** từ Gemini / Claude / OpenAI (tùy chọn, có fallback Ollama)
-- **Ollama** (local LLM backup — khuyến dùng)
+- Bạn **nói** cho nó nghe điều bạn học/nghĩ/quyết định → nó **tự ghi lại** gọn gàng.
+- Lúc cần, bạn **hỏi** nó → nó **tự tìm** lại và trả lời, kèm chỉ rõ "câu này lấy từ ghi chú nào".
+- Càng dùng lâu, nó càng **tự nối** các ý tưởng liên quan với nhau, và **tự quên** thứ đã cũ — giống bộ não thật.
 
----
+Bạn **không cần gõ lệnh gì cả**. Bạn chỉ **trò chuyện bằng tiếng Việt** với một trợ lý AI tên là **Antigravity**. Antigravity lo hết phần còn lại.
 
-## ⚙️ Cài đặt
-
-### **Bước 1: Cài `uv` (package manager)**
-
-```bash
-pip install uv
-uv --version  # Kiểm tra
+```
+  BẠN nói chuyện  ──►  Antigravity (trợ lý AI)  ──►  tự lưu vào sổ tay (Obsidian)
+  BẠN hỏi         ──►  Antigravity tìm giúp     ──►  trả lời + chỉ nguồn
 ```
 
-### **Bước 2: Vào thư mục dự án**
-
-```bash
-cd /path/to/Second_Brain
-
-# Kiểm tra có CLAUDE.md, pyproject.toml
-ls
-```
-
-### **Bước 3: Install dependencies**
-
-```bash
-# Base (Phase 0–1)
-uv sync
-
-# + AI features (Phase 2)
-uv sync --extra ai
-
-# + Graph features (Phase 3)
-uv sync --extra ai --extra graph
-```
-
-**Kiểm tra:**
-```bash
-uv run python -c "import secondbrain; print('✅ OK')"
-```
-
-### **Bước 4: Cài Docker (để dùng Neo4j)**
-
-Vào https://www.docker.com/products/docker-desktop → tải + cài
-
-Kiểm tra:
-```bash
-docker --version
-docker compose --version
-```
-
-### **Bước 5: Cài Ollama (optional nhưng khuyến dùng)**
-
-Vào https://ollama.ai → tải + cài
-
-```bash
-ollama --version
-
-# Pull model
-ollama pull mistral   # Hoặc llama2
-```
+> **Quan trọng:** Bạn chỉ làm việc với 2 ứng dụng: **Antigravity** (để nói chuyện) và **Obsidian** (để xem lại ghi chú). Hết.
 
 ---
 
-## 🔐 Cấu hình
+## 2. Lần đầu cài đặt (làm MỘT lần duy nhất)
 
-### **Bước 1: Copy `.env.example` → `.env`**
+> 💡 **Thành thật mà nói:** phần cài đặt này hơi kỹ thuật. Nếu bạn thấy khó, **nhờ một người biết máy tính cài giúp 1 lần** (~20 phút). Cài xong rồi thì dùng cực dễ, không bao giờ phải đụng lại.
 
-```bash
-cp .env.example .env
-```
+Bạn (hoặc người giúp bạn) cần cài 2 thứ chính:
 
-### **Bước 2: Mở `.env` và điền thông tin**
+### A. Obsidian — để xem ghi chú
+1. Vào trang **https://obsidian.md** → bấm **Download** → cài như cài app bình thường.
+2. Mở Obsidian → chọn **"Open folder as vault"** → trỏ tới thư mục `vault` nằm trong dự án này.
+3. Xong. Mọi ghi chú sẽ hiện ở đây.
 
-#### **Chọn LLM provider (1 trong 3):**
+### B. Antigravity — để trò chuyện
+1. Cài **Antigravity** (IDE AI của Google) theo hướng dẫn của họ.
+2. Mở dự án `Second_Brain` này bằng Antigravity.
+3. Antigravity sẽ tự kết nối tới "sổ tay" qua một cầu nối gọi là **MCP server**.
 
-**Option A — Gemini (FREE, khuyến dùng)**
-```env
-SB_LLM_MODEL=gemini/gemini-2.0-flash-exp
-GOOGLE_API_KEY=your_gemini_api_key_here
-```
-- Cách lấy key: https://ai.google.dev/ → Get API key
+### C. Mấy thứ chạy ngầm (người IT lo giúp)
+Người cài giúp bạn cần làm thêm vài bước (chỉ 1 lần):
+- Cài **Python** + **uv** (công cụ chạy code).
+- Bật **cầu nối MCP** để Antigravity nói chuyện được với sổ tay.
+- (Tùy chọn) Cài **Docker + Neo4j** nếu muốn dùng tính năng "hỏi sâu, nối kiến thức".
+- (Tùy chọn) Cài **Ollama** làm AI dự phòng khi mạng yếu.
 
-**Option B — Claude**
-```env
-SB_LLM_MODEL=claude-3-5-sonnet-20241022
-ANTHROPIC_API_KEY=your_claude_api_key_here
-```
+> ✅ **Tin tốt:** Bạn **KHÔNG cần đăng ký, KHÔNG cần mua API key, KHÔNG cần nhập mật khẩu gì cả.** Antigravity tự lo phần AI.
 
-**Option C — OpenAI GPT**
-```env
-SB_LLM_MODEL=gpt-4o-mini
-OPENAI_API_KEY=your_openai_api_key_here
-```
-
-#### **Thêm Ollama fallback (khuyến dùng)**
-```env
-SB_LLM_FALLBACK=ollama/mistral,ollama/llama2
-```
-
-#### **Neo4j config (nếu dùng Graph)**
-```env
-SB_NEO4J_URI=bolt://localhost:7687
-SB_NEO4J_USERNAME=neo4j
-SB_NEO4J_PASSWORD=secondbrain
-```
-
-### **Bước 3: Kiểm tra `.env`**
-
-```bash
-cat .env | grep -E "SB_LLM|GOOGLE_API"
-# Nên thấy các thông tin bạn điền
-```
+**Mức tối thiểu để bắt đầu:** chỉ cần **Obsidian + Antigravity + cầu nối MCP** là đã ghi và xem được ghi chú. Neo4j/Ollama là nâng cao, thêm sau cũng được.
 
 ---
 
-## 🚀 Sử dụng
+## 3. Dùng hàng ngày — chỉ cần NÓI CHUYỆN
 
-### **Bước 1: Khởi tạo Vault**
+Đây là phần bạn dùng 99% thời gian. Mở **Antigravity** lên và gõ bằng tiếng Việt như nhắn tin cho một người bạn.
 
-```bash
-# Tạo cấu trúc thư mục PARA
-uv run sb init --create
+### ✍️ Khi muốn LƯU một điều gì đó
 
-# Output: "Đã tạo 8 thư mục"
-```
+Cứ nói tự nhiên, ví dụ:
 
-**Kết quả:**
-```
-vault/
-├── 00_Inbox/           # Inbox (capture nhanh)
-├── 01_Projects/        # Dự án có deadline
-├── 02_Areas/          # Lĩnh vực trách nhiệm
-├── 03_Resources/      # Tài liệu tham khảo
-├── 04_Archives/       # Đã xong
-├── _Atomic/           # Khái niệm đơn lẻ (evergreen)
-├── _Templates/        # Template Templater
-└── _Meta/             # Dashboard + MOC
-```
+> *"Lưu vào brain giúp tôi: Hôm nay học được rằng caching giúp web chạy nhanh hơn vì không phải tính lại mỗi lần."*
 
-### **Bước 2: Kiểm tra schema**
+> *"Ghi lại quyết định: nhóm mình chọn dùng Neo4j thay vì PostgreSQL vì cần truy vấn quan hệ phức tạp."*
 
-```bash
-uv run sb validate
+> *"Nhớ giùm tôi: anh Minh phụ trách phần thanh toán, deadline 15/6."*
 
-# Output: "✓ 17 note hợp lệ" (seed notes mẫu)
-```
+Antigravity sẽ tự tạo một ghi chú gọn gàng, đặt đúng chỗ, và báo cho bạn. **Bạn không cần nghĩ tới định dạng hay thư mục.**
 
-### **Bước 3: Start Neo4j (nếu muốn dùng Graph)**
+### ❓ Khi muốn HỎI lại
 
-```bash
-docker compose up -d neo4j
+> *"Trong brain tôi có ghi gì về caching không?"*
 
-# Chờ ~30 giây
-# Truy cập: http://localhost:7474
-# Login: neo4j / secondbrain
-```
+> *"Tôi từng quyết định gì về database?"*
 
-### **Bước 4: Start Ollama (tùy chọn)**
+> *"Tóm tắt những gì tôi biết về AI agents."*
 
-```bash
-ollama serve
-# Output: Server started at http://localhost:11434
-```
+Antigravity tìm trong sổ tay và trả lời, kèm câu *"(lấy từ ghi chú X)"* để bạn kiểm chứng.
+
+### 📎 Khi đang đọc một trang web hay và muốn giữ lại
+
+> *"Lưu trang này vào brain: https://link-bai-viet..."*
+
+Antigravity tự tải nội dung, lọc bỏ phần rác, và lưu phần đáng giá.
+
+> **Mẹo:** Nói càng tự nhiên càng tốt. Không có "câu lệnh đúng/sai". Antigravity hiểu ý bạn.
 
 ---
 
-## 📝 Workflow hàng ngày
+## 4. Dùng thẳng trong Obsidian (KHÔNG cần Antigravity)
 
-### **Sáng — Capture (viết note)**
+**Có chứ!** Nếu bạn thấy Obsidian quen tay hơn, bạn dùng nó một mình vẫn ổn cho phần lớn việc hằng ngày. Sổ tay chẳng qua là các file nằm trong thư mục `vault` — Obsidian mở thẳng được.
 
-**Trong Obsidian:**
-1. Mở Obsidian
-2. Vào `vault/00_Inbox/`
-3. Tạo note mới (hotkey: Ctrl+N)
-4. Viết nội dung tự do (không cần format lúc này)
+### 4.1. Đọc & viết ghi chú
+1. Mở **Obsidian**.
+2. Ghi chú mới nằm trong thư mục **`00_Inbox`** (hộp thư đến).
+3. Tạo ghi chú mới: nhấn `Ctrl+N`. Gõ thoải mái. Lưu: `Ctrl+S`.
 
-**Template mẫu:**
-```yaml
----
-created: 2026-05-28
-tags: [type/test]
-status: draft
-confidence: low
----
+Các thư mục sắp theo kiểu **PARA** (không cần nhớ, AI tự xếp khi bạn nhờ):
 
-# Tiêu đề
+| Thư mục | Để chứa gì |
+|---|---|
+| `00_Inbox` | Ghi chú mới, chưa sắp xếp |
+| `01_Projects` | Việc đang làm, có hạn chót |
+| `02_Areas` | Trách nhiệm dài hạn (sức khỏe, công việc...) |
+| `03_Resources` | Tài liệu tham khảo |
+| `04_Archives` | Việc đã xong |
+| `_Atomic` | Từng khái niệm riêng lẻ |
 
-Nội dung note...
-```
+### 4.2. Viết nhanh bằng mẫu có sẵn (Templater)
+Trong Obsidian, mở bảng lệnh (`Ctrl+P`) → gõ *"Templater"* → chọn **Insert template** → chọn mẫu:
+- **Daily_Note** — nhật ký ngày
+- **Meeting_Note** — biên bản họp
+- **Learning_Note** — ghi chú học tập
+- **Research_Note** — nghiên cứu
+- **System_Design_Note** — thiết kế hệ thống
 
-**Lưu:** Ctrl+S
+Mẫu tự điền sẵn khung (ngày, mục lục) để bạn chỉ việc viết nội dung.
 
----
+### 4.3. Xem ghi chú liên quan — tự động (Smart Connections)
+Đây là tính năng **AI chạy thẳng trong Obsidian, không cần internet, không cần Antigravity.**
+- Mở một ghi chú → nhìn panel **Smart Connections** ở cạnh phải.
+- Nó tự gợi ý những ghi chú có nội dung **gần giống** → bấm để nhảy qua.
+- Lần đầu nó cần vài phút "đọc" hết vault, cứ để máy chạy.
 
-### **Trưa — Organize (tự động gợi ý)**
+### 4.4. Ôn lại kiến thức (Spaced Repetition)
+- Mở bảng lệnh (`Ctrl+P`) → *"Spaced Repetition: Review"*.
+- Plugin nhắc bạn xem lại những ghi chú lâu chưa đọc, để khỏi quên.
 
-#### **1. Auto-tag (gợi ý tag dựa trên nội dung)**
+### 4.5. Xem bảng điều khiển (Dataview)
+- Mở các ghi chú trong thư mục **`_Meta`** → có sẵn bảng thống kê tự cập nhật (số ghi chú, ghi chú cần ôn, v.v.).
 
-```bash
-# Gợi ý tag cho mọi note trong Inbox
-uv run sb tag --inbox
+### ⚖️ Làm được gì ở đâu?
 
-# Output: hiển thị tag gợi ý + lý do
-```
+| Việc | Trong **Obsidian** | Cần **Antigravity** (hoặc người IT) |
+|---|:---:|:---:|
+| Viết / đọc / sửa ghi chú | ✅ | ✅ |
+| Dùng mẫu (template) | ✅ | — |
+| Gợi ý ghi chú liên quan | ✅ (Smart Connections) | ✅ |
+| Ôn tập chống quên | ✅ (Spaced Repetition) | ✅ |
+| Lưu trang web vào sổ | ❌ | ✅ |
+| Hỏi-đáp "thông minh" qua cả kho kiến thức | ❌ | ✅ |
+| Tự gắn nhãn / nối / tóm tắt bằng AI | ❌ | ✅ |
+| Phát hiện mâu thuẫn, tổng kết tuần | ❌ | ✅ |
 
-**Xem gợi ý và chọn:**
-```
-┌─────────────────────────────────────┐
-│ Tag gợi ý      │ Lý do              │
-├─────────────────────────────────────┤
-│ domain/ai      │ Nội dung nói về AI │
-│ type/concept   │ Giải thích khái niệm│
-└─────────────────────────────────────┘
+> **Kết luận dễ nhớ:** Việc **ghi chép thường ngày** → dùng Obsidian cũng đủ. Khi cần **AI làm việc nặng** (hỏi sâu, nối kiến thức, tóm tắt) → nói với Antigravity.
 
-Apply? (y/n): y
-✓ Đã cập nhật frontmatter
-```
-
-**Hoặc gợi ý tag cho 1 note:**
-```bash
-uv run sb tag path/to/note.md
-uv run sb tag --apply  # Tự động apply ngay
-```
-
-#### **2. Auto-link (liên kết notes liên quan)**
-
-```bash
-# Tìm note liên quan
-uv run sb link vault/00_Inbox/note.md
-
-# Output:
-# ┌──────────────────────────────────┐
-# │ Strength  │ Note                 │
-# ├───────────┼──────────────────────┤
-# │ strong    │ AI_Orchestration     │
-# │ weak      │ Multi_Agent_Systems  │
-# └──────────────────────────────────┘
-```
-
-**Cách dùng:**
-- Copy tên note từ output
-- Thêm vào `[[note_name]]` trong body của note
-
-#### **3. Weekly digest (tóm tắt Inbox)**
-
-```bash
-# Tóm tắt tất cả note trong Inbox
-uv run sb digest
-
-# Output:
-# Đang tóm tắt 5 note trong Inbox (2026-W22)...
-# ✓ Đã lưu: vault/03_Resources/Weekly_Digest_2026_W22.md
-```
-
-**Kết quả:** Note `Weekly_Digest_...` được tạo trong `03_Resources/`
+> 🛠️ *(Nâng cao, cho người IT)* Có thể cài thêm plugin **Shell Commands** trong Obsidian để bấm nút chạy lệnh `sb …` ngay trong Obsidian (vd `sb ask`, `sb tag`). Cách làm trong `CLAUDE.md`.
 
 ---
 
-### **Chiều — Build Knowledge Graph**
+## 5. Mỗi tuần "dọn dẹp" một lần (tùy chọn)
 
-#### **Trích semantic triple + upsert vào Neo4j**
+Mỗi cuối tuần, để sổ tay thông minh hơn, bạn chỉ cần nói với Antigravity:
 
-```bash
-# Build graph cho toàn vault
-uv run sb graph build --all
+> *"Dọn dẹp và kết nối lại kiến thức trong brain giúp tôi."*
+> → Antigravity nối các ghi chú liên quan, gắn nhãn, sắp xếp.
 
-# Output:
-# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-# Building graph... [████████████] 100%
-# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-# ✓ 18 note, 42 triples → Neo4j
-```
+> *"Tuần này tôi học được gì? Cho tôi một bản tóm tắt."*
+> → Antigravity viết một đoạn tổng kết tuần.
 
-**Điều gì xảy ra:**
-- LLM trích semantic triple từ mỗi note
-  - Ví dụ: `(AI_Orchestration) —[RELATES_TO]→ (Multi_Agent_Systems)`
-- Upsert vào Neo4j (idempotent — chạy lại không nhân đôi)
-- Tự động xoá orphan nodes (note cũ không còn trong vault)
-- Detect communities (Leiden algorithm)
+> *"Có ghi chú nào mâu thuẫn nhau không?"*
+> → Antigravity chỉ ra những chỗ bạn ghi trái ngược (ví dụ tuần trước nói A, tuần này nói ngược lại).
 
-**Kiểm tra Neo4j:**
-- Vào http://localhost:7474
-- Chạy query: `MATCH (n) RETURN count(n) as nodes`
-- Output: ~50 nodes
+> *"Có gì tôi nên ôn lại không?"*
+> → Antigravity nhắc những ghi chú lâu rồi chưa xem lại.
+
+Nếu lười, **bỏ qua cũng không sao** — sổ tay vẫn hoạt động bình thường.
 
 ---
 
-### **Tối — Query + Reflect**
+## 6. Khi gặp trục trặc (hỏi đáp nhanh)
 
-#### **1. Hỏi-đáp (GraphRAG)**
+**❓ Tôi nói chuyện mà Antigravity không lưu được / báo lỗi kết nối?**
+→ Cầu nối MCP có thể chưa chạy. Nhờ người IT bật lại, hoặc khởi động lại Antigravity. (Người IT: chạy lại MCP server bằng lệnh `uv run python -m secondbrain.mcp_server` ở thư mục dự án.)
 
-```bash
-# Đặt câu hỏi bất kỳ
-uv run sb ask "AI orchestration có những pattern nào?"
+**❓ Hỏi mà nó nói "không tìm thấy trong Knowledge Graph"?**
+→ Bình thường nếu sổ tay còn ít ghi chú, hoặc chưa "kết nối kiến thức". Bảo Antigravity: *"Kết nối lại kiến thức trong brain"* rồi hỏi lại.
 
-# Output:
-# ┌──────────────────────────────────────────────────┐
-# │ AI orchestration có các pattern như:              │
-# │ 1. Sequential orchestration                       │
-# │ 2. Parallel orchestration                         │
-# │ ...                                               │
-# │                                                  │
-# │ Nguồn: AI_Orchestration, Pattern_Design         │
-# └──────────────────────────────────────────────────┘
-```
+**❓ AI trả lời chậm hoặc báo hết lượt (rate limit)?**
+→ Chờ vài phút rồi thử lại. Nếu có cài Ollama (AI chạy ngầm trong máy), hệ thống tự chuyển sang nó.
 
-**Cách hoạt động:**
-- Local entity search (tìm node matching question)
-- 1-hop neighborhood (note liên quan)
-- Community summaries (tổng hợp từ Leiden)
-- LLM synthesis + cite sources
+**❓ Tôi không thấy ghi chú mới trong Obsidian?**
+→ Kiểm tra thư mục `00_Inbox`. Nếu vẫn không có, bấm vào Obsidian rồi nhấn `Ctrl+R` để làm mới.
 
-#### **2. Ôn tập (Spaced Repetition)**
-
-```bash
-# Liệt kê note quá hạn ôn
-uv run sb review
-
-# Output:
-# ┌──────────────────────────────┐
-# │ Note               │ Quá hạn  │
-# ├──────────────────────────────┤
-# │ AI_Orchestration   │ 15 ngày  │
-# │ Multi_Agent        │ 8 ngày   │
-# └──────────────────────────────┘
-# 2 note đến hạn.
-```
-
-**Đánh dấu đã ôn tập:**
-```bash
-uv run sb review --apply
-
-# ✓ Cập nhật last_reviewed cho 2 note
-```
-
-**Cách tính:**
-- Interval mặc định: low=7 ngày, medium=21 ngày, high=60 ngày
-- Due = today - last_reviewed ≥ interval
-- Override: `SB_REVIEW_INTERVALS=low:7,medium:21,high:60`
-
-#### **3. Tìm mâu thuẫn**
-
-```bash
-# Liệt kê mâu thuẫn đã biết
-uv run sb contradictions
-
-# Output:
-# ┌──────────────────────────────────────┐
-# │ Source         → Target              │ Lý do
-# ├──────────────────────────────────────┤
-# │ Sync_Agents    → Async_Agents        │ "Conflict..."
-# └──────────────────────────────────────┘
-
-# Dò mâu thuẫn mới (tốn LLM call)
-uv run sb contradictions --detect
-
-# ✓ Phát hiện 1 cặp mâu thuẫn mới
-# (LLM phân tích mỗi note vs top-related)
-```
-
-#### **4. Weekly insight (tóm tắt tuần)**
-
-```bash
-# Sinh insight narrative
-uv run sb insight
-
-# Output:
-# ━━━━━━━━━━━━━━━━━━━━━━━━
-# LLM đang sinh insight...
-# ━━━━━━━━━━━━━━━━━━━━━━━━
-#
-# Tuần này focus 5 note mới về AI agents.
-# Community "Architecture" có 4 concept.
-# 2 note quá hạn ôn tập.
-# ...
-
-# Lưu vào vault
-uv run sb insight --save
-
-# ✓ Đã lưu: vault/_Meta/Insight_2026_W22.md
-```
+**❓ Tôi lỡ xóa/sửa nhầm ghi chú?**
+→ Ghi chú là file thường trong thư mục `vault`. Nếu dự án có bật **Obsidian Git** thì có thể khôi phục bản cũ. Hỏi người IT.
 
 ---
 
-### **Cuối tuần — Đo lường**
+## 7. Bảng "câu nói mẫu" để bạn copy
 
-#### **1. Chỉ số cấu trúc (nhanh, deterministic)**
+Cứ chép mấy câu này vào Antigravity rồi sửa cho hợp việc của bạn:
 
-```bash
-uv run sb measure
-
-# Output:
-# ┌────────────────────────────────────┐
-# │ Chỉ số              │ Giá trị │ ✓  │
-# ├────────────────────────────────────┤
-# │ Tỷ lệ tái sử dụng   │ 88.2%   │ ✅ │
-# │ Tốc độ tìm kiếm     │ 150 ms  │ ✅ │
-# │ Tag accuracy        │ 95.0%   │ ✅ │
-# │ PKG Coverage        │ 100.0%  │ ✅ │
-# │ Retrieval precision │ 70.0%   │ ✅ │
-# └────────────────────────────────────┘
-#
-# Báo cáo: docs/measurement-report.md
-```
-
-#### **2. Chỉ số chất lượng (tốn LLM call)**
-
-```bash
-# Đo chất lượng tag + GraphRAG end-to-end
-uv run sb measure --semantic
-
-# Output:
-# ┌────────────────────────────────────┐
-# │ Cấu trúc (proxy)                   │
-# ├────────────────────────────────────┤
-# │ PKG Coverage        │ 100.0% │ ✅  │
-# │ Tag accuracy        │ 95.0%  │ ✅  │
-# ├────────────────────────────────────┤
-# │ Ngữ nghĩa (LLM judge)              │
-# ├────────────────────────────────────┤
-# │ Tag quality         │ 0.85   │ ✅  │
-# │ Blind QA            │ 0.72   │ ✅  │
-# └────────────────────────────────────┘
-```
-
-**Giải thích:**
-- **Cấu trúc**: Đo format, coverage, latency (proxy metrics)
-- **Ngữ nghĩa**: LLM chấm điểm chất lượng thực sự (0-1)
+| Bạn muốn | Nói với Antigravity |
+|---|---|
+| Lưu một ý | *"Lưu vào brain: ……"* |
+| Lưu một quyết định | *"Ghi lại quyết định: …… vì ……"* |
+| Lưu trang web | *"Lưu trang này vào brain: <link>"* |
+| Hỏi lại | *"Trong brain có gì về …… không?"* |
+| Tóm tắt chủ đề | *"Tóm tắt những gì tôi biết về ……"* |
+| Dọn dẹp tuần | *"Dọn dẹp và kết nối lại kiến thức giúp tôi"* |
+| Tổng kết tuần | *"Tuần này tôi học được gì?"* |
+| Tìm mâu thuẫn | *"Có ghi chú nào mâu thuẫn nhau không?"* |
+| Nhắc ôn tập | *"Có gì tôi nên ôn lại không?"* |
 
 ---
 
-## 📊 Ví dụ thực tế
+## 8. Ba quy tắc vàng để xài lâu dài
 
-### **Scenario: Học về AI Agents (1 tuần)**
-
-**Thứ 2 — Capture (30 phút)**
-```
-Viết 5 note vào Inbox:
-  - 2026-05-28_What_are_Agents.md
-  - 2026-05-28_Multi_Agent_Systems.md
-  - 2026-05-28_Orchestration_Patterns.md
-  - 2026-05-29_Tool_Calling.md
-  - 2026-05-29_Agent_Reflection.md
-```
-
-**Thứ 3 — Organize (15 phút)**
-```bash
-# Auto-tag
-$ uv run sb tag --inbox --apply
-→ Tự động thêm: domain/ai, type/concept, project/thesis
-
-# Auto-link
-$ uv run sb link vault/00_Inbox/What_are_Agents.md
-→ Gợi ý: Multi_Agent_Systems (strong), Orchestration_Patterns (weak)
-→ Thêm [[Multi_Agent_Systems]] vào body
-
-# Digest
-$ uv run sb digest
-→ Tóm tắt 5 note → Weekly_Digest_2026_W22.md
-```
-
-**Thứ 4 — Build Graph (10 phút)**
-```bash
-$ uv run sb graph build --all
-→ Trích triple:
-  (Agents) —[RELATES_TO]→ (Multi_Agent_Systems)
-  (Orchestration_Patterns) —[SUPPORTS]→ (Agents)
-→ Detect 2 communities: "Concepts" và "Architecture"
-```
-
-**Thứ 5 — Query (5 phút)**
-```bash
-# Hỏi
-$ uv run sb ask "Làm sao orchestrate multiple agents?"
-→ Output: "Dùng orchestration pattern... (từ Orchestration_Patterns.md)"
-
-# Review
-$ uv run sb review
-→ Agents_Definition (low confidence) quá hạn 7 ngày
-$ uv run sb review --apply
-→ Mark last_reviewed=2026-05-29
-
-# Insight
-$ uv run sb insight --save
-→ Narrative: "Tuần này AI agents (5 note). 2 concept quá hạn..."
-```
-
-**Thứ 7 — Measure (5 phút)**
-```bash
-$ uv run sb measure --semantic
-→ Tag quality: 0.85/1.0 ✅
-→ Blind QA: 0.72/1.0 ✅
-→ PKG Coverage: 100% ✅
-```
+1. **Cứ ghi thoải mái, đừng cầu toàn.** Ném ý vào Inbox trước, AI sắp xếp sau.
+2. **Đừng lưu thông tin nhạy cảm** (mật khẩu, số tài khoản, thông tin cá nhân người khác) vào sổ tay. Sổ tay này không phải két sắt.
+3. **Thỉnh thoảng nhờ AI "dọn dẹp"** để kiến thức được nối với nhau và thứ cũ tự mờ đi.
 
 ---
 
-## 🎯 Cấu trúc note tốt
+> 🧠 **Tóm lại trong 1 câu:** Mở Antigravity, nói chuyện bằng tiếng Việt như nhắn tin — muốn lưu thì bảo "lưu giúp tôi", muốn nhớ lại thì bảo "tìm giúp tôi". Vậy thôi!
 
-### **Frontmatter (YAML) — Bắt buộc**
-
-```yaml
----
-created: 2026-05-28                              # Ngày tạo (bắt buộc)
-tags: [domain/ai, type/concept, project/thesis] # Tag namespace (bắt buộc)
-status: draft                                    # draft|review|evergreen (bắt buộc)
-confidence: medium                               # low|medium|high (bắt buộc)
-last_reviewed: 2026-05-28                        # Lần cuối ôn (tùy chọn)
-related: ["[[Multi_Agent_Systems]]"]            # Note liên quan (tùy chọn)
----
-```
-
-### **Body (Markdown)**
-
-```markdown
-# Tiêu đề (H1)
-
-Giới thiệu ngắn gọn.
-
-## Khái niệm cốt lõi
-
-Giải thích chi tiết.
-
-- Điểm 1
-- Điểm 2
-- Có thể mention [[Other_Note]]
-
-## Ví dụ
-
-```python
-# code example
-```
-
-## Liên hệ
-
-Liên hệ với concept [[AI_Orchestration]].
-```
-
-### **Tag namespace**
-
-```
-project/  — công việc cụ thể (project/thesis, project/startup)
-area/     — lĩnh vực trách nhiệm (area/learning, area/health)
-domain/   — chủ đề (domain/ai, domain/web3)
-type/     — loại note (type/concept, type/tool, type/meeting)
-```
-
----
-
-## 🔄 LLM Fallback Chain
-
-### **Vấn đề**
-
-API key cloud có rate limit:
-- Gemini free: 15 req/phút
-- Claude free: 5 req/phút
-- OpenAI: 3 req/phút
-
-**Khi hết quota:**
-```
-Error: 429 Too Many Requests (Rate Limit Exceeded)
-```
-
-### **Giải pháp: Fallback tự động**
-
-```env
-# .env
-SB_LLM_MODEL=gemini/gemini-2.0-flash-exp        # Primary (cloud)
-GOOGLE_API_KEY=your_key
-
-SB_LLM_FALLBACK=ollama/mistral,ollama/llama2    # Fallback (local)
-```
-
-**Cách hoạt động:**
-1. Thử Gemini → nếu OK, dùng
-2. Nếu Gemini fail (429/401/network) → thử Ollama mistral
-3. Nếu mistral fail → thử llama2
-4. Nếu tất cả fail → raise error
-
-**Setup Ollama:**
-
-```bash
-# 1. Cài Ollama: https://ollama.ai
-
-# 2. Pull model
-ollama pull mistral
-
-# 3. Start server
-ollama serve
-# Output: Server started at http://localhost:11434
-
-# 4. Test
-curl http://localhost:11434/api/tags
-# Nên thấy: {"models":[{"name":"mistral:latest",...}]}
-
-# 5. Dùng Second Brain (sẽ tự fallback khi cần)
-uv run sb tag --inbox
-```
-
----
-
-## 🚨 Troubleshooting
-
-### **Lỗi: API key không đúng**
-
-```
-Error: 401 Invalid authentication credentials
-```
-
-**Fix:**
-```bash
-# 1. Kiểm tra .env
-cat .env | grep GOOGLE_API_KEY
-
-# 2. Lấy key mới từ https://ai.google.dev/
-
-# 3. Update .env
-GOOGLE_API_KEY=new_key_here
-
-# 4. Test
-uv run python -c "from secondbrain.llm import complete; print(complete('test'))"
-```
-
-### **Lỗi: Neo4j không kết nối**
-
-```
-Error: Service unavailable (Connection refused)
-```
-
-**Fix:**
-```bash
-# 1. Kiểm tra container
-docker ps | grep neo4j
-
-# 2. Nếu không chạy, start
-docker compose up -d neo4j
-
-# 3. Chờ ~30 giây
-sleep 30
-
-# 4. Test
-curl http://localhost:7474
-```
-
-### **Lỗi: Port 11434 (Ollama) bị dùng**
-
-```
-Error: bind: Only one usage of each socket address
-```
-
-**Fix:**
-```bash
-# 1. Kill process cũ
-pkill -f "ollama serve"
-
-# 2. Hoặc check nếu đã running
-curl http://localhost:11434/api/tags
-# Nếu có output → OK, không cần start lại
-
-# 3. Nếu persistent, restart máy
-```
-
-### **Lỗi: fastembed model không tải**
-
-```
-Error: Failed to download model
-```
-
-**Fix:**
-```bash
-# 1. Check network
-ping google.com
-
-# 2. fastembed tự tải lần 1, chờ ~5 phút
-
-# 3. Hoặc pre-download
-uv run python -c "from fastembed import SparseTextEmbedding; SparseTextEmbedding()"
-```
-
-### **Lỗi: Vault không tìm thấy**
-
-```
-Error: Vault không tìm thấy tại /path/to/vault
-```
-
-**Fix:**
-```bash
-# 1. Kiểm tra đường dẫn trong config
-cat .env | grep VAULT_PATH
-
-# 2. Nếu config đúng, khởi tạo vault
-uv run sb init --create
-
-# 3. Kiểm tra
-ls vault/
-# Nên thấy: 00_Inbox, 01_Projects, ...
-```
-
-### **Lỗi: Test fail**
-
-```
-FAILED tests/test_measure.py::test_pkg_coverage
-```
-
-**Fix:**
-```bash
-# 1. Chạy test với verbose
-uv run pytest -v
-
-# 2. Nếu fail liên quan Neo4j → start Neo4j
-docker compose up -d neo4j
-
-# 3. Chạy lại
-uv run pytest
-```
-
----
-
-## 📖 Tham khảo thêm
-
-- **CLAUDE.md** — Hướng dẫn dev + architecture
-- **README.md** — Overview dự án
-- **docs/measurement-report.md** — Báo cáo đo lường
-- **vault/_Meta** — Dashboard Dataview
-
----
-
-## 💡 Tips & Tricks
-
-### **Tối ưu tốc độ**
-
-```bash
-# Dùng model Ollama nhanh hơn
-ollama pull mistral  # nhanh + tốt
-# thay vì
-ollama pull llama2:13b  # chậm
-
-# Hoặc dùng LLM rẻ hơn trên cloud
-SB_LLM_MODEL=gpt-4o-mini  # $0.00015/1K token
-```
-
-### **Tiết kiệm API quota**
-
-```bash
-# Chỉ dùng --semantic khi cần (tốn 2 LLM call/note)
-uv run sb measure              # Nhanh, không dùng LLM
-uv run sb measure --semantic   # Tốn LLM call
-
-# Tắt feature nặng khi offline
-# (fallback tự động sang Ollama)
-```
-
-### **Privacy**
-
-```bash
-# Note nhạy cảm không gửi cloud
-# → Tách vault riêng hoặc dùng Ollama local
-
-# Hoặc encrypt folder sensitive
-# vault/04_Personal_Secrets/ (encrypted)
-```
-
----
-
-## ✨ Tóm lắp
-
-| Phase | Tính năng | Lệnh | Cần gì |
-|-------|----------|------|--------|
-| **Capture** | Viết note vào Inbox | `sb init` | Editor |
-| **Organize** | Auto-tag, link, digest | `sb tag`, `sb link`, `sb digest` | LLM key |
-| **Graph** | Build Knowledge Graph | `sb graph build --all` | Neo4j + LLM |
-| **Query** | Hỏi-đáp | `sb ask` | Neo4j + LLM |
-| **Reflect** | Review, contradiction, insight | `sb review`, `sb contradictions`, `sb insight` | LLM (tùy) |
-| **Measure** | Đo lường | `sb measure [--semantic]` | LLM (--semantic) |
-
----
-
-**Chúc bạn sử dụng Second Brain vui vẻ! 🧠✨**
-
-Nếu có câu hỏi, báo ở đâu trong hướng dẫn này không rõ nhé.
+*Phần dành cho người IT (lệnh `sb …`, build graph, đo lường, cấu hình) nằm trong `CLAUDE.md` và `README.md`.*

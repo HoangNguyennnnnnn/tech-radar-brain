@@ -15,9 +15,11 @@ module.exports = {
   mcp_servers: {
     secondbrain: {
       type: "stdio",
-      // Command to start the MCP server
-      // Note: Requires Python 3.11+, uv, and Second Brain project structure
-      command: "uv run python tools/secondbrain/mcp_server.py",
+      // Command to start the MCP server.
+      // IMPORTANT: dùng dạng module (-m secondbrain.mcp_server), KHÔNG dùng đường dẫn file
+      // (chạy file trực tiếp gây ImportError: relative import with no known parent package).
+      // Note: Requires Python 3.11+, uv, and Second Brain project structure.
+      command: "uv run python -m secondbrain.mcp_server",
 
       // Optional: working directory (default: project root)
       // cwd: "/path/to/Second_Brain",
@@ -118,6 +120,83 @@ module.exports = {
         type: "object",
         properties: {},
         required: [],
+      },
+    },
+
+    // Graph building (Phase 6/9/16/18) — extract triples + chunks, conflict detect, valid_from
+    "build_graph": {
+      description:
+        "Extract semantic triples + chunks from vault notes and upsert into Neo4j. " +
+        "Call after a batch of reflect_to_brain, or when user asks to rebuild the graph.",
+      input_schema: {
+        type: "object",
+        properties: {
+          folder: {
+            type: "string",
+            description: "Optional sub-folder to index (default: whole vault)",
+          },
+        },
+        required: [],
+      },
+    },
+
+    // Canvas visualization (Phase 9B)
+    "generate_canvas": {
+      description: "Generate Obsidian Canvas files from Neo4j communities into _Meta/Maps/.",
+      input_schema: {
+        type: "object",
+        properties: {
+          community_id: {
+            type: "integer",
+            description: "Specific community ID (omit for all)",
+          },
+        },
+        required: [],
+      },
+    },
+
+    // Noise gate (Phase 12)
+    "filter_note": {
+      description: "Classify note chunks as signal/boilerplate/noise; return kept vs dropped.",
+      input_schema: {
+        type: "object",
+        properties: {
+          note_path: {
+            type: "string",
+            description: "Relative path to note in vault",
+          },
+        },
+        required: ["note_path"],
+      },
+    },
+
+    // Persona (Phase 13)
+    "get_persona_context": {
+      description: "Return the vault owner's persona system prompt for personalized answers.",
+      input_schema: { type: "object", properties: {}, required: [] },
+    },
+    "rebuild_persona": {
+      description: "Rebuild persona profile from vault notes; saves _Meta/Persona_Profile.md.",
+      input_schema: {
+        type: "object",
+        properties: {
+          owner_name: { type: "string", description: "Name of vault owner" },
+        },
+        required: [],
+      },
+    },
+
+    // Passive capture (Phase 17)
+    "capture_from_url": {
+      description:
+        "Fetch a web page, strip HTML, run noise gate, and save as a note in 00_Inbox/. " +
+        "Call when the user is reading a URL they want to remember.",
+      input_schema: {
+        type: "object",
+        properties: {
+          url: { type: "string", description: "URL of the web page to capture" },
+        },
+        required: ["url"],
       },
     },
   },

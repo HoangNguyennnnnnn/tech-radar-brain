@@ -36,6 +36,7 @@ dev = [
 
 [project.scripts]
 sb = "secondbrain.cli:main"
+sb-mcp = "secondbrain.mcp_server:main"
 
 [build-system]
 requires = ["hatchling"]

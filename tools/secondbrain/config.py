@@ -16,12 +16,17 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 # Nạp .env vào os.environ để các SDK (litellm, langchain, neo4j) thấy được API key.
 load_dotenv()
 
+# Vault mặc định = <repo>/vault (suy từ vị trí file này, KHÔNG phụ thuộc thư mục đang đứng).
+# Nhờ vậy `sb` / MCP server đọc đúng "bộ não" dù chạy ở bất kỳ đâu trên máy.
+# config.py ở tools/secondbrain/ → parent.parent.parent = repo root.
+_DEFAULT_VAULT = Path(__file__).resolve().parent.parent.parent / "vault"
+
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_prefix="SB_", env_file=".env", extra="ignore")
 
-    # Đường dẫn
-    vault_path: Path = Path("vault")
+    # Đường dẫn — tuyệt đối theo repo; override bằng SB_VAULT_PATH (tốt nhất dùng absolute path).
+    vault_path: Path = _DEFAULT_VAULT
 
     # LLM — chuỗi model theo định dạng litellm, đổi provider chỉ bằng cách sửa biến này.
     #   Gemini : "gemini/gemini-2.0-flash"     (cần GEMINI_API_KEY)

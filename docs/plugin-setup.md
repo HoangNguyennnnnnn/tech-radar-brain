@@ -5,7 +5,7 @@ Mở thư mục `vault/` bằng Obsidian → Settings → Community plugins → 
 
 | Plugin | Vai trò | Phase | Lưu ý |
 |---|---|---|---|
-| **Templater** | Template note (daily/atomic/project/digest) | 1 | **Tắt** core plugin "Templates" để tránh xung đột |
+| **Templater** | Template note (Daily/Meeting/Learning/Research/System_Design) | 1 | **Tắt** core plugin "Templates" để tránh xung đột |
 | **Dataview** | Dashboard động trong `_Meta/` | 1 | Bật "Enable JavaScript Queries" nếu dùng `dataviewjs` |
 | **Calendar** | Điều hướng daily note | 1 | |
 | **Obsidian Git** | Version history + backup vault | 1 | Đặt auto-commit, ví dụ mỗi 30 phút |
@@ -16,7 +16,7 @@ Mở thư mục `vault/` bằng Obsidian → Settings → Community plugins → 
 ## Sau khi cài
 
 1. Settings → Templater → Template folder location = `_Templates`.
-2. Settings → Daily notes (hoặc Periodic Notes) → template = `_Templates/daily-note`.
+2. Settings → Daily notes (hoặc Periodic Notes) → template = `_Templates/Daily_Note`.
 3. Bật Dataview, mở `_Meta/Dashboard` để kiểm tra render.
 4. (Phase 2) Mở Smart Connections, để nó index toàn vault lần đầu.
 

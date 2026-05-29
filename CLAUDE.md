@@ -19,7 +19,7 @@ Xây "bộ não thứ hai" gồm 3 lớp chồng lên nhau:
 **Quyết định kiến trúc đã chốt (không tự đổi nếu chưa hỏi người dùng):**
 MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Phase 6-8) ✅** — LLM qua Antigravity 2.0 thông qua MCP protocol (không quản lý API key), Neo4j local (Docker), Fallback chain (Antigravity → Ollama).
 
-**Trạng thái hiện tại (2026-05-29):** Phase 0–18 hoàn thành + Phase 19 (save_learning + MCP multi-IDE). 205 unit test xanh.
+**Trạng thái hiện tại (2026-05-29):** Phase 0–20 hoàn thành (Phase 19 save_learning + multi-IDE; Phase 20 wikilink graph 0-LLM kiểu Obsidian). 209 unit test xanh.
 
 **Tính năng hiện có (tóm tắt nhanh):**
 
@@ -28,6 +28,7 @@ MVP (Phase 0-1) ✅ • PKG/GraphRAG (Phase 2-5) ✅ • **MCP Server Bridge (Ph
 | **Capture** | Lưu note, web page, git commit, RSS, transcript họp | `sb capture url/commit/rss/meeting` · MCP `capture_from_url` |
 | **Tổ chức** | Auto-tag, auto-link (cosine), weekly digest | `sb tag` · `sb link` · `sb digest` |
 | **Knowledge Graph** | Trích triple → Neo4j, community Leiden, Canvas visualize | `sb graph build/communities/canvas` |
+| **Wikilink Graph (0 LLM)** | AI tự gắn `[[link]]` khi lưu → graph kiểu Obsidian, miễn phí | `sb graph links` · MCP `build_graph(links_only)` |
 | **Hỏi-đáp** | GraphRAG (local+global+multi-hop), adaptive PageRank | `sb ask` · MCP `read_brain` |
 | **Lưu hội thoại** | Sau khi giải thích concept → hỏi lưu → tạo Learning Note | MCP `save_learning` |
 | **Memory** | Ebbinghaus decay, reinforce on access, conflict detect | `sb decay` |
@@ -345,6 +346,13 @@ Trạng thái: **Phase 0–18 ✅**. 205 unit test xanh.
 - [ ] Phase 19B: HTTP bridge (`sb serve --port 7280`) → capture từ web UI (Claude.ai, ChatGPT) + bookmarklet
 - [ ] Phase 19C: Config snippet cho Cursor / Windsurf / VS Code / Zed / JetBrains
 
+### Phase 20 — Wikilink Graph kiểu Obsidian (0 LLM) ✅
+- [x] `graph.upsert_links()` → cạnh `(:Note)-[:LINKS_TO]->(:Note)` từ `[[wikilink]]`; stub node cho note chưa tồn tại; idempotent
+- [x] `mcp_server.build_graph(links_only=True)` → dựng graph chỉ wikilink, bỏ qua trích triple LLM; wikilink luôn upsert ở cả 2 chế độ (free)
+- [x] `mcp_server._inject_related_links()` → khi `save_learning`, tự thêm mục `## Liên quan` với `[[link]]` tới note match 'strong' (cosine embedding local, 0 LLM)
+- [x] CLI `sb graph links [--all/--inbox]`; tool schema `build_graph.links_only`
+- [x] 3 unit test (upsert_links ×2 + save_learning auto-link); verify e2e trên Neo4j thật
+
 ## 7. Schema PKG (Phase 3 + 9C)
 
 **Entity node types** (LLM-extracted, `ENTITY_NODE_TYPES`):
@@ -356,8 +364,8 @@ Trạng thái: **Phase 0–18 ✅**. 205 unit test xanh.
 **Semantic edge types** (LLM-extracted, `SEMANTIC_REL_TYPES`):
 `RELATES_TO`, `DERIVED_FROM`, `CONTRADICTS`, `SUPPORTS`
 
-**Structural edge types** (programmatic, Phase 9C–10C):
-`HAS_CHUNK` (Note→Chunk), `HAS_ATTRIBUTE` (Entity→Attribute), `CONTEXT_OF` (Relation→Entity), `INVOLVES` (HyperEdge→Entity)
+**Structural edge types** (programmatic, Phase 9C–20):
+`HAS_CHUNK` (Note→Chunk), `HAS_ATTRIBUTE` (Entity→Attribute), `CONTEXT_OF` (Relation→Entity), `INVOLVES` (HyperEdge→Entity), `LINKS_TO` (Note→Note, từ `[[wikilink]]` — Phase 20, 0 LLM)
 
 Ràng buộc: `Triple.is_valid` chỉ cho phép `ENTITY_NODE_TYPES` + `SEMANTIC_REL_TYPES`; `Hyperedge` dùng `INVOLVES` edges.
 `CONTRADICTS` có thể được trích bởi `sb extract`, dò qua `sb contradictions --detect`, hoặc resolved qua `insight.resolve_all_contradictions()`.
@@ -435,4 +443,6 @@ save_learning(question, answer, tags=["domain/<chủ_đề>", "type/learning"], 
 
 Tags gợi ý: `domain/knowledge-graph`, `domain/ai`, `domain/engineering`, `domain/pkm`
 
-**Thông báo sau khi lưu:** `→ Đã lưu vào vault: 00_Inbox/<tên_file>.md`
+**Tự gắn link (Phase 20):** `save_learning` tự thêm mục `## Liên quan` với `[[wikilink]]` tới note giống nhất (cosine embedding local, 0 LLM) → graph tự dựng kiểu Obsidian. Chạy `sb graph links` (hoặc `build_graph(links_only=True)`) để cập nhật cạnh `LINKS_TO` — KHÔNG cần LLM. Chỉ chạy `build_graph` đầy đủ (LLM) khi cần hỏi-đáp đa-hop sâu.
+
+**Thông báo sau khi lưu:** `→ Đã lưu vào vault: 00_Inbox/<tên_file>.md (đã gắn link: [[...]])`

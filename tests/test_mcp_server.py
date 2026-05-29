@@ -55,6 +55,33 @@ class TestMCPServer:
         result = server.read_brain("concept", depth=2)
         assert result is not None
 
+    def test_save_learning_injects_wikilinks(self, server, monkeypatch):
+        """Phase 20: save_learning tự gắn [[wikilink]] tới note liên quan (strong)."""
+        from types import SimpleNamespace
+
+        # Mock find_related → 1 match strong + 1 weak
+        def fake_find_related(note, vault):
+            return [
+                SimpleNamespace(
+                    note=SimpleNamespace(title="GraphRAG"), strength="strong", similarity=0.9
+                ),
+                SimpleNamespace(
+                    note=SimpleNamespace(title="Lan man"), strength="weak", similarity=0.5
+                ),
+            ]
+
+        import secondbrain.linking as lk
+        monkeypatch.setattr(lk, "find_related", fake_find_related)
+
+        res = server.save_learning(
+            question="RAG là gì?", answer="Retrieval augmented generation.", tags=["domain/ai"]
+        )
+        content = (server.vault_path / res["path"]).read_text(encoding="utf-8")
+        assert "## Liên quan" in content
+        assert "[[GraphRAG]]" in content      # strong → có
+        assert "[[Lan man]]" not in content   # weak → bỏ
+        assert res["linked_to"] == ["GraphRAG"]
+
     def test_read_brain_finds_note_by_content_not_title(self, server, monkeypatch):
         """read_brain phải tìm được note qua NỘI DUNG, không chỉ substring title.
 

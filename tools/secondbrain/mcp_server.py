@@ -245,9 +245,10 @@ class MCPServer:
                             {
                                 "name": "build_graph",
                                 "description": (
-                                    "Extract semantic triples from all vault notes "
-                                    "and upsert into Neo4j. Call after reflect_to_brain "
-                                    "or when user asks to rebuild knowledge graph."
+                                    "Build knowledge graph in Neo4j. links_only=true → "
+                                    "Obsidian-style wikilink graph, ZERO LLM cost, instant "
+                                    "(prefer this). links_only=false → also extract semantic "
+                                    "triples via LLM (expensive, for deep multi-hop Q&A)."
                                 ),
                                 "inputSchema": {
                                     "type": "object",
@@ -258,6 +259,14 @@ class MCPServer:
                                                 "Folder to index (default: all vault). "
                                                 "e.g. '00_Inbox', '_Atomic'"
                                             )
+                                        },
+                                        "links_only": {
+                                            "type": "boolean",
+                                            "description": (
+                                                "True = wikilink graph only, no LLM "
+                                                "(cheap). Default false."
+                                            ),
+                                            "default": False
                                         }
                                     }
                                 }
@@ -374,7 +383,10 @@ class MCPServer:
                 elif tool_name == "get_contradiction_pairs":
                     result = self.get_contradiction_pairs()
                 elif tool_name == "build_graph":
-                    result = self.build_graph(tool_args.get("folder"))
+                    result = self.build_graph(
+                        tool_args.get("folder"),
+                        links_only=tool_args.get("links_only", False),
+                    )
                 elif tool_name == "get_persona_context":
                     result = self.get_persona_context()
                 elif tool_name == "rebuild_persona":
@@ -660,7 +672,39 @@ class MCPServer:
 
         result = self.reflect_to_brain(content=content, note_path=note_path)
         result["title"] = title
+
+        # Phase 20: tự gắn [[wikilink]] tới note liên quan (embedding local, 0 LLM)
+        # → graph tự dựng kiểu Obsidian khi chạy build_graph(links_only).
+        try:
+            linked = self._inject_related_links(self.vault_path / note_path)
+            result["linked_to"] = linked
+        except Exception as e:
+            logger.debug(f"auto-link skipped: {e}")
+
         return result
+
+    def _inject_related_links(self, note_path: Path, max_links: int = 5) -> list[str]:
+        """Phase 20: thêm mục '## Liên quan' với [[wikilink]] tới note giống nhất.
+
+        Dùng cosine embedding (local, miễn phí). Chỉ link match 'strong'.
+        Idempotent: nếu đã có mục Liên quan thì bỏ qua. Trả về list title đã link.
+        """
+        from . import vault_io
+        from .linking import find_related
+
+        note = vault_io.load_note(note_path)
+        if "## Liên quan" in note.body:
+            return []
+
+        related = find_related(note, self.vault_path)
+        strong = [r.note.title for r in related if r.strength == "strong"][:max_links]
+        if not strong:
+            return []
+
+        links_block = "\n## Liên quan\n" + "\n".join(f"- [[{t}]]" for t in strong) + "\n"
+        with open(note_path, "a", encoding="utf-8") as f:
+            f.write(links_block)
+        return strong
 
     def search_graph(self, entity: str) -> dict:
         """Local entity search (1-hop).
@@ -786,27 +830,29 @@ class MCPServer:
             "count": len(pairs),
         }
 
-    def build_graph(self, folder: str | None = None) -> dict:
-        """Extract triples from vault and upsert into Neo4j.
+    def build_graph(self, folder: str | None = None, links_only: bool = False) -> dict:
+        """Build knowledge graph trong Neo4j từ vault.
 
-        Called by Antigravity when user asks to rebuild knowledge graph,
-        or automatically after a batch of reflect_to_brain() calls.
-        Uses Antigravity's LLM (via ANTIGRAVITY_MCP_MODE=true) for extraction.
+        Hai chế độ:
+        - links_only=True  → CHỈ dựng graph wikilink kiểu Obsidian (0 LLM, tức thì):
+          Note nodes + cạnh LINKS_TO từ [[wikilink]]. Rẻ, dùng thường xuyên.
+        - links_only=False → đầy đủ: + chunk + semantic triple (LLM, tốn). Dùng khi
+          cần hỏi-đáp đa-hop sâu.
+
+        Wikilink LINKS_TO luôn được dựng ở cả 2 chế độ (vì free).
 
         Args:
-            folder: Optional sub-folder to limit scope (e.g. "00_Inbox")
-
-        Returns:
-            dict with notes, triples counts and any errors
+            folder: Sub-folder giới hạn phạm vi (vd "00_Inbox"); None = cả vault.
+            links_only: True để bỏ qua trích triple LLM.
         """
         from . import vault_io
         from .config import get_settings
-        from .extract import extract_triples
         from .graph import (
             detect_insert_conflicts,
             ensure_constraints,
             prune_orphan_notes,
             upsert_chunk,
+            upsert_links,
             upsert_note,
             upsert_triple,
         )
@@ -825,20 +871,31 @@ class MCPServer:
         ensure_constraints(session)
         total_triples = 0
         total_chunks = 0
+        total_links = 0
         new_entities: list[str] = []
         errors = []
 
         for note in notes:
             upsert_note(session, note)
-            # Upsert chunk nodes (Phase 9A — NodeRAG granularity)
+            # Phase 20: cạnh wikilink LINKS_TO — luôn dựng (0 LLM)
+            try:
+                total_links += upsert_links(session, note)
+            except Exception as e:
+                errors.append(f"{note.title} [links]: {e}")
+
+            if links_only:
+                continue
+
+            # Chunk nodes (Phase 9A — NodeRAG granularity)
             try:
                 for chunk in vault_io.extract_chunks(note):
                     upsert_chunk(session, chunk)
                     total_chunks += 1
             except Exception as e:
                 errors.append(f"{note.title} [chunks]: {e}")
-            # Extract semantic triples (Phase 18: valid_from = note created date)
+            # Semantic triples — LLM (Phase 18: valid_from = note created date)
             try:
+                from .extract import extract_triples
                 valid_from = str(note.meta.get("created", "")) or None
                 triples = extract_triples(note)
                 for t in triples:
@@ -850,7 +907,7 @@ class MCPServer:
 
         # Phase 16B: real-time conflict detection (suggest-only)
         conflicts: list[dict] = []
-        if settings.conflict_detect_on_insert and new_entities:
+        if not links_only and settings.conflict_detect_on_insert and new_entities:
             try:
                 conflicts = detect_insert_conflicts(session, new_entities)
             except Exception as e:
@@ -862,14 +919,15 @@ class MCPServer:
             pruned = prune_orphan_notes(session, {n.title for n in notes})
 
         logger.info(
-            f"build_graph: {len(notes)} notes, {total_chunks} chunks,"
+            f"build_graph({'links' if links_only else 'full'}): "
+            f"{len(notes)} notes, {total_links} links, {total_chunks} chunks,"
             f" {total_triples} triples"
-            f"{f', {pruned} pruned' if pruned else ''}"
-            f"{f', {len(conflicts)} conflicts' if conflicts else ''}"
         )
         return {
             "status": "done",
+            "mode": "links_only" if links_only else "full",
             "notes": len(notes),
+            "links": total_links,
             "chunks": total_chunks,
             "triples": total_triples,
             "pruned": pruned,

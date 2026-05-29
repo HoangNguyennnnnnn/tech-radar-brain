@@ -56,6 +56,28 @@ def upsert_note(session: Any, note: Note) -> None:
     )
 
 
+def upsert_links(session: Any, note: Note) -> int:
+    """Phase 20: Tạo cạnh (:Note)-[:LINKS_TO]->(:Note) từ [[wikilink]] trong body.
+
+    Graph kiểu Obsidian — 0 LLM. Note đích chưa tồn tại vẫn tạo stub node
+    (Obsidian cho phép link tới note chưa viết). Idempotent (MERGE).
+    Trả về số cạnh đã tạo/cập nhật.
+    """
+    count = 0
+    for target in note.wikilinks:
+        if not target or target == note.title:
+            continue
+        session.run(
+            "MERGE (src:Note {name: $src})"
+            " MERGE (tgt:Note {name: $tgt})"
+            " MERGE (src)-[:LINKS_TO]->(tgt)",
+            src=note.title,
+            tgt=target,
+        )
+        count += 1
+    return count
+
+
 def upsert_chunk(session: Any, chunk: Chunk) -> None:
     """Upsert Chunk node và edge Note→Chunk (Phase 9A — NodeRAG chunk granularity).
 

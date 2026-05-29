@@ -296,6 +296,38 @@ def graph_build(
         raise typer.Exit(1) from e
 
 
+@graph_app.command("links")
+def graph_links(
+    all_: bool = typer.Option(True, "--all/--inbox", help="Toàn vault (mặc định) hay chỉ 00_Inbox"),
+) -> None:
+    """Phase 20: Dựng graph wikilink kiểu Obsidian (0 LLM, tức thì).
+
+    Tạo cạnh (:Note)-[:LINKS_TO]->(:Note) từ [[wikilink]] trong note.
+    Không gọi LLM — rẻ, chạy thường xuyên được.
+    """
+    from rich.progress import track
+
+    from .graph import ensure_constraints, get_session, upsert_links, upsert_note
+
+    vault = get_settings().vault_path
+    notes = _resolve_notes(None, all_, vault)
+    if notes is None:
+        return
+
+    try:
+        with get_session() as session:
+            ensure_constraints(session)
+            total_links = 0
+            for n in track(notes, description="Building wikilink graph..."):
+                upsert_note(session, n)
+                total_links += upsert_links(session, n)
+        console.print(f"[green]✓ {len(notes)} note, {total_links} wikilink → Neo4j (0 LLM)[/]")
+    except Exception as e:
+        console.print(f"[red]Neo4j error: {e}[/]")
+        console.print("[dim]Kiểm tra `docker compose up -d neo4j` và .env (SB_NEO4J_*).[/]")
+        raise typer.Exit(1) from e
+
+
 @graph_app.command("canvas")
 def graph_canvas(
     community_id: int = typer.Option(

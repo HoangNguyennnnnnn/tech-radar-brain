@@ -61,6 +61,38 @@ def test_upsert_note_calls_merge(tmp_path: Path):
     assert "Note" in cypher
 
 
+# ── upsert_links (Phase 20 — wikilink graph) ──────────────────────────────
+
+def test_upsert_links_creates_edge_per_wikilink(tmp_path: Path):
+    session = MagicMock()
+    p = tmp_path / "src.md"
+    p.write_text(
+        "---\ncreated: 2026-05-29\ntags: [type/learning]\nstatus: draft\n"
+        "confidence: low\n---\n# Src\n\nXem [[Note A]] và [[Note B]].",
+        encoding="utf-8",
+    )
+    note = vault_io.load_note(p)
+    count = graph.upsert_links(session, note)
+    assert count == 2
+    assert session.run.call_count == 2
+    cypher = session.run.call_args[0][0]
+    assert "LINKS_TO" in cypher
+
+
+def test_upsert_links_skips_self_and_empty(tmp_path: Path):
+    session = MagicMock()
+    p = tmp_path / "Src.md"
+    p.write_text(
+        "---\ncreated: 2026-05-29\ntags: [type/learning]\nstatus: draft\n"
+        "confidence: low\n---\n# Src\n\nTự trỏ [[Src]] và [[Khac]].",
+        encoding="utf-8",
+    )
+    note = vault_io.load_note(p)
+    count = graph.upsert_links(session, note)
+    # [[Src]] = chính nó → bỏ; chỉ còn [[Khac]]
+    assert count == 1
+
+
 # ── upsert_triple ────────────────────────────────────────────────────────
 
 def test_upsert_triple_valid_calls_4_run(tmp_path: Path):

@@ -375,3 +375,35 @@ Một phase "done" khi: code chạy đúng theo lệnh ở mục 4, `pytest` + `
 - ✅ Test trước khi báo "done" (`uv run pytest && uv run ruff check .`).
 - ✅ Giữ pipeline idempotent; thêm test cho mỗi module mới.
 - ✅ Cập nhật trạng thái `[x]` ở mục 6 sau khi hoàn thành task.
+
+## 10. Hành vi tự động lưu kiến thức (BẮT BUỘC)
+
+Người dùng đang xây "bộ não thứ hai" — mọi kiến thức học được phải được lưu lại, không để mất sau khi đóng hội thoại.
+
+**Quy tắc:** Sau khi trả lời bất kỳ câu hỏi nào thuộc các dạng sau, **PHẢI** gọi MCP tool `save_learning` để lưu vào vault:
+
+- Câu hỏi về **khái niệm kỹ thuật**: "GraphRAG là gì?", "FSRS hoạt động thế nào?", "MCP protocol là gì?"
+- Câu hỏi về **so sánh / lựa chọn**: "nên dùng A hay B?", "khác nhau giữa X và Y?"
+- Câu hỏi về **cách làm / workflow**: "làm thế nào để…?", "cách tốt nhất để…?"
+- Câu hỏi về **lý do / nguyên nhân**: "tại sao…?", "vì sao…?"
+- Bất kỳ giải thích nào **dài hơn 3 dòng** và có giá trị tham khảo lại
+
+**Cách gọi:**
+```
+save_learning(
+  question="<câu hỏi gốc của user>",
+  answer="<phần trả lời đầy đủ, markdown>",
+  tags=["domain/<chủ_đề>", "type/learning"],
+  title="<tiêu đề ngắn gọn>"
+)
+```
+
+**Ví dụ tags theo chủ đề:**
+- GraphRAG, Knowledge Graph, Neo4j → `domain/knowledge-graph`
+- AI, LLM, Agent, RAG → `domain/ai`
+- Python, code, tools → `domain/engineering`
+- PKM, note-taking, Obsidian → `domain/pkm`
+
+**KHÔNG lưu:** câu hỏi thao tác file (`xóa file này`), câu xác nhận (`ok done`), chit-chat ngắn.
+
+**Thông báo cho user:** Sau khi lưu, nói ngắn: `→ Đã lưu vào vault: 00_Inbox/<tên_file>.md`

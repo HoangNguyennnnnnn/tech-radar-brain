@@ -7,6 +7,7 @@ Antigravity acts as the "Brain" (reasoning, LLM calls), this server is the
 Tools exposed:
 - read_brain(query, depth) → Search graph + vector, return context
 - reflect_to_brain(content, note_path?) → Write/update note in Obsidian
+- save_learning(question, answer, tags?) → Lưu Q&A thành Learning Note
 - search_graph(entity) → Local entity search (1-hop)
 - list_notes(folder) → List notes in folder
 - get_contradiction_pairs() → List all contradictions
@@ -139,6 +140,37 @@ class MCPServer:
                                         }
                                     },
                                     "required": ["content"]
+                                }
+                            },
+                            {
+                                "name": "save_learning",
+                                "description": (
+                                    "Lưu Q&A / kiến thức vào vault thành Learning Note. "
+                                    "Gọi sau khi trả lời câu hỏi technical/học thuật để "
+                                    "kiến thức không bị mất."
+                                ),
+                                "inputSchema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "question": {
+                                            "type": "string",
+                                            "description": "Câu hỏi của người dùng"
+                                        },
+                                        "answer": {
+                                            "type": "string",
+                                            "description": "Câu trả lời markdown"
+                                        },
+                                        "tags": {
+                                            "type": "array",
+                                            "items": {"type": "string"},
+                                            "description": "Tags, vd [\"domain/ai\"]"
+                                        },
+                                        "title": {
+                                            "type": "string",
+                                            "description": "Tiêu đề (tự suy từ question nếu bỏ)"
+                                        }
+                                    },
+                                    "required": ["question", "answer"]
                                 }
                             },
                             {
@@ -294,6 +326,13 @@ class MCPServer:
                     result = self.reflect_to_brain(
                         tool_args.get("content"),
                         tool_args.get("note_path")
+                    )
+                elif tool_name == "save_learning":
+                    result = self.save_learning(
+                        question=tool_args.get("question", ""),
+                        answer=tool_args.get("answer", ""),
+                        tags=tool_args.get("tags"),
+                        title=tool_args.get("title"),
                     )
                 elif tool_name == "search_graph":
                     result = self.search_graph(tool_args.get("entity"))
@@ -485,6 +524,64 @@ class MCPServer:
         except Exception as e:
             logger.warning(f"Auto-index failed (non-fatal): {e}")
             return {"status": "failed", "reason": str(e)}
+
+    def save_learning(
+        self,
+        question: str,
+        answer: str,
+        tags: list[str] | None = None,
+        title: str | None = None,
+    ) -> dict:
+        """Lưu Q&A thành Learning Note chuẩn schema vào 00_Inbox/.
+
+        Tự động gọi sau khi trả lời câu hỏi học thuật/technical để kiến thức
+        không bị mất sau khi đóng hội thoại.
+        """
+        from datetime import date
+
+        today = date.today().isoformat()
+
+        # Suy title từ question nếu không truyền vào
+        if not title:
+            first_line = question.strip().splitlines()[0][:80]
+            title = first_line if first_line else "Learning Note"
+
+        # Tags mặc định nếu không truyền
+        resolved_tags = tags or ["type/learning"]
+        if "type/learning" not in resolved_tags:
+            resolved_tags = ["type/learning"] + resolved_tags
+        tag_str = ", ".join(resolved_tags)
+
+        content = "\n".join([
+            "---",
+            f"created: {today}",
+            f"tags: [{tag_str}]",
+            "status: draft",
+            "confidence: medium",
+            "---",
+            "",
+            f"# {title}",
+            "",
+            "## Câu hỏi",
+            "",
+            question.strip(),
+            "",
+            "## Kiến thức",
+            "",
+            answer.strip(),
+            "",
+        ])
+
+        # Reuse reflect_to_brain để lưu vào vault
+        import re
+
+        slug = re.sub(r"[^\w\s-]", "", title).strip()
+        slug = re.sub(r"\s+", "_", slug)[:40] or "learning"
+        note_path = f"00_Inbox/{today}_{slug}.md"
+
+        result = self.reflect_to_brain(content=content, note_path=note_path)
+        result["title"] = title
+        return result
 
     def search_graph(self, entity: str) -> dict:
         """Local entity search (1-hop).

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "secondbrain": {
+      "type": "stdio",
+      "command": "C:\\Users\\admin\\.local\\bin\\sb-mcp.exe"
+    }
+  }
+}

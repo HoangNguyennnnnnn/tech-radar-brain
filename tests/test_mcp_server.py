@@ -156,7 +156,8 @@ class TestMCPProtocol:
     def test_json_rpc_version(self):
         assert json.loads(MCPResponse(result="t", id=1).to_json())["jsonrpc"] == "2.0"
 
-    def test_request_response_id_matching(self):
+    def test_request_response_id_matching(self, tmp_path: Path):
+        # vault_path=tmp_path: KHÔNG để test ghi log "query" vào vault THẬT (test isolation).
         for tid in [1, "string_id", "uuid-1234"]:
             req = MCPRequest(jsonrpc="2.0", method="read_brain", params={"query": "t"}, id=tid)
-            assert MCPServer().handle_request(req).id == tid
+            assert MCPServer(vault_path=tmp_path).handle_request(req).id == tid

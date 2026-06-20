@@ -85,6 +85,23 @@ class TestMCPServer:
         assert res["status"] == "rejected"
         assert not (server.vault_path.parent.parent / "escape.md").exists()
 
+    def test_wiki_ingest_delegates_under_antigravity(self, server, monkeypatch):
+        # SB_LLM_MODEL=antigravity → KHÔNG gọi litellm; giao việc + trả nội dung nguồn cho agent.
+        from types import SimpleNamespace
+
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        (inbox / "src.md").write_text(
+            "---\ntags: []\n---\n# Src\n\nNội dung nguồn cần tổng hợp.", encoding="utf-8"
+        )
+        import secondbrain.config as cfg
+
+        monkeypatch.setattr(cfg, "get_settings", lambda: SimpleNamespace(llm_model="antigravity"))
+        res = server.wiki_ingest("00_Inbox/src.md")
+        assert res["action"] == "delegate_to_agent"
+        assert "wiki_save" in res["message"]
+        assert "Nội dung nguồn cần tổng hợp" in res["source_content"]
+
     def test_list_notes_returns_dict(self, server):
         result = server.list_notes("00_Inbox")
         assert isinstance(result, dict)

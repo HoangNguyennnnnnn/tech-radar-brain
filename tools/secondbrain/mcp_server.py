@@ -386,9 +386,32 @@ class MCPServer:
     # ── wiki ────────────────────────────────────────────────────────────────────
     def wiki_ingest(self, source: str, title: str | None = None) -> dict:
         from . import wiki
+        from .config import get_settings
 
         if not source:
             return {"error": "source required"}
+        # Dưới Antigravity, LLM do IDE quản lý → wiki_ingest (gọi litellm) KHÔNG tự tổng hợp được.
+        # Giao việc lại: trả nguyên nội dung nguồn + hướng dẫn để agent tự tổng hợp rồi wiki_save.
+        if get_settings().llm_model == "antigravity":
+            from .vault_io import load_note
+
+            src_path = Path(source) if Path(source).is_absolute() else self.vault_path / source
+            content = ""
+            try:
+                content = load_note(src_path).body
+            except Exception as e:  # noqa: BLE001
+                logger.warning(f"wiki_ingest đọc nguồn lỗi: {e}")
+            return {
+                "action": "delegate_to_agent",
+                "message": (
+                    "Đang chạy dưới Antigravity (LLM do IDE quản lý) nên wiki_ingest không tự gọi "
+                    "LLM. HÃY tự tổng hợp nguồn dưới đây thành 1 trang wiki concept (tiếng Việt "
+                    "diễn giải, giữ thuật ngữ Anh; tích hợp nếu trang đã tồn tại; gắn cờ "
+                    "'> ⚠️ Mâu thuẫn:' nếu trái claim cũ) rồi gọi wiki_save(title, body)."
+                ),
+                "source": source,
+                "source_content": content,
+            }
         return wiki.ingest(self.vault_path, source, page_title=title or None)
 
     def wiki_query(self, question: str, k: int = 5) -> dict:

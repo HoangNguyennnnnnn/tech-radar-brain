@@ -77,6 +77,28 @@ def test_capture_no_silent_overwrite(tmp_path: Path):
     assert (tmp_path / r1.saved_path).exists() and (tmp_path / r2.saved_path).exists()
 
 
+def test_capture_gist_uses_raw_and_comments(tmp_path: Path):
+    # GitHub gist: phải lấy RAW + comment qua API, KHÔNG strip HTML đầy chrome.
+    def fake_fetch(url, timeout=15):
+        if url.endswith("/raw"):
+            return "# LLM Wiki\n\nNội dung gist sạch và đầy đủ."
+        if "api.github.com" in url:
+            return '[{"user":{"login":"alice"},"created_at":"2026-04-04","body":"hay quá"}]'
+        return "<html><body>Sign in · Star 5000 · Download ZIP · chrome rác</body></html>"
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake_fetch):
+        res = capture_from_url(
+            "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+            tmp_path, save=True,
+        )
+    content = (tmp_path / res.saved_path).read_text(encoding="utf-8")
+    assert "Nội dung gist sạch" in content        # raw, không phải chrome
+    assert "chrome rác" not in content
+    assert "## Comments (1)" in content
+    assert "alice" in content and "hay quá" in content
+    assert "type/gist" in content
+
+
 def test_fetch_url_rejects_non_http_scheme():
     import pytest
     from secondbrain.capture import _fetch_url

@@ -22,6 +22,9 @@ from pathlib import Path
 from .vault_io import Note, iter_notes, load_note, save_note
 
 WIKI_SUBDIR = "_Wiki"
+# Số ký tự nguồn raw đưa vào prompt ingest. Capture lưu ĐỦ; còn đây bị chặn bởi context
+# window của LLM (không thể vô hạn). 12000 ký tự ≈ 3K token — đủ cho bài/gist dài.
+_SRC_LIMIT = 12000
 _STOP = set(
     "the a an of to in and or is are was were be been being for on at by with as that this "
     "it its from which who whom what when where how why his her their he she they them you "
@@ -539,7 +542,7 @@ def _compile_prompt(title: str, existing: str, src: Note, pinned: list[str]) -> 
         "(tiếng Việt diễn giải, giữ thuật ngữ tiếng Anh). Nếu đã có nội dung cũ, TÍCH HỢP "
         "thêm chứ đừng xoá; gắn cờ '> ⚠️ Mâu thuẫn:' nếu nguồn mới trái với claim cũ.\n\n"
         f"# Trang hiện tại ({title})\n{existing or '(chưa có)'}\n\n"
-        f"# Nguồn raw: {src.title}\n{src.body[:3000]}"
+        f"# Nguồn raw: {src.title}\n{src.body[:_SRC_LIMIT]}"
         f"{pin_block}\n\n"
         "Trả về DUY NHẤT body markdown của trang (không frontmatter)."
     )
@@ -558,7 +561,7 @@ def _probe_question(src: Note) -> str:
     p = (
         "Sinh 1 câu hỏi kiểm tra (probe) NGẮN, nhắm vào MỘT fact quan trọng/cụ thể trong nguồn "
         "(số liệu, tên, quan hệ, kết luận). Trả về DUY NHẤT câu hỏi.\n\n"
-        f"# Nguồn: {src.title}\n{src.body[:3000]}"
+        f"# Nguồn: {src.title}\n{src.body[:_SRC_LIMIT]}"
     )
     return llm.complete(p).strip().splitlines()[0][:200]
 
@@ -581,7 +584,8 @@ def _diagnose_lost(src: Note, page_body: str, question: str) -> list[str]:
     p = (
         "Trang wiki thiếu thông tin để trả lời câu hỏi. Fact nào bị thiếu (có trong nguồn nhưng "
         "vắng ở trang)? Liệt kê tối đa 3 fact, mỗi fact 1 dòng bắt đầu '- '.\n\n"
-        f"# Câu hỏi\n{question}\n\n# Nguồn\n{src.body[:3000]}\n\n# Trang wiki\n{page_body[:2000]}"
+        f"# Câu hỏi\n{question}\n\n# Nguồn\n{src.body[:_SRC_LIMIT]}\n\n"
+        f"# Trang wiki\n{page_body[:2000]}"
     )
     out = llm.complete(p)
     return [ln.strip()[1:].strip() for ln in out.splitlines() if ln.strip().startswith("-")][:3]

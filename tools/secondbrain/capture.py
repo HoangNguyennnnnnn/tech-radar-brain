@@ -14,6 +14,7 @@ Guardrail: capture luôn lưu vào 00_Inbox/ (capture-first), xử lý batch sau
 
 from __future__ import annotations
 
+import json
 import logging
 import re
 from dataclasses import dataclass
@@ -26,6 +27,9 @@ logger = logging.getLogger("secondbrain.capture")
 
 _INBOX = "00_Inbox"
 _UA = "Mozilla/5.0 (compatible; SecondBrain/1.0; +local)"
+# GitHub gist: trang HTML đầy chrome (Sign in/Star/Download) → strip ra rác.
+# Bắt URL gist để lấy RAW (sạch, đủ) + comment qua API thay vì parse HTML.
+_GIST_RE = re.compile(r"gist\.github\.com/([^/?#]+)/([0-9a-fA-F]{16,})")
 
 
 @dataclass
@@ -166,18 +170,47 @@ def _save(content: str, filename: str, vault: Path) -> str:
 
 # ── Capture sources ───────────────────────────────────────────────────────────
 
+def _capture_gist(url: str, user: str, gid: str, vault: Path, save: bool) -> CaptureResult:
+    """GitHub gist → raw (sạch, không cắt) + comment qua API (thay vì strip HTML đầy chrome)."""
+    raw = _fetch_url(f"https://gist.github.com/{user}/{gid}/raw").strip()
+    title = next((ln.lstrip("# ").strip() for ln in raw.splitlines() if ln.strip()), gid)[:80]
+    parts = [f"> Nguồn: {url}", "", raw]
+    try:
+        comments = json.loads(_fetch_url(f"https://api.github.com/gists/{gid}/comments"))
+    except Exception as e:  # noqa: BLE001 — không có comment/API lỗi → vẫn lưu phần raw
+        logger.warning(f"gist comments lỗi: {e}")
+        comments = []
+    if comments:
+        parts += ["", f"## Comments ({len(comments)})", ""]
+        for c in comments:
+            who = (c.get("user") or {}).get("login", "?")
+            when = (c.get("created_at") or "")[:10]
+            parts.append(f"**{who}** ({when}):\n\n{(c.get('body') or '').strip()}\n")
+    content = _build_note(title, "\n".join(parts), source=url,
+                          tags=["type/web-capture", "type/gist"])
+    saved = None
+    if save:
+        fname = f"{date.today().isoformat()}_gist_{_slugify(title, 30)}.md"
+        saved = _save(content, fname, vault)
+    return CaptureResult(title=title, content=content, source=url, saved_path=saved)
+
+
 def capture_from_url(
     url: str,
     vault: Path,
     save: bool = True,
     noise_gate: bool = True,
 ) -> CaptureResult:
-    """Fetch web page → strip HTML → (noise gate) → note trong 00_Inbox."""
+    """Fetch web page → strip HTML → note 00_Inbox. GitHub gist: dùng raw + comment API."""
+    m = _GIST_RE.search(url)
+    if m:
+        return _capture_gist(url, m.group(1), m.group(2), vault, save)
+
     html = _fetch_url(url)
     title, text = _strip_html(html)
     title = title or url
 
-    body = text[:5000]
+    body = text                       # KHÔNG cắt — lớp raw giữ đủ nội dung nguồn
     if noise_gate:
         body = _apply_noise_gate(title, body)
 
@@ -269,7 +302,7 @@ def capture_from_rss(
         for item in _parse_feed(xml_text)[:max_items]:
             _, summary = _strip_html(item.get("summary", ""))
             link = item.get("link", feed_url)
-            body = f"> Nguồn: {link}\n\n{summary[:2000]}"
+            body = f"> Nguồn: {link}\n\n{summary}"
             content = _build_note(
                 item["title"],
                 body,
@@ -297,7 +330,7 @@ def capture_from_transcript(
     Whisper transcription nằm ngoài scope — user cung cấp transcript text sẵn.
     """
     title = title or f"Meeting {date.today().isoformat()}"
-    body = f"## Transcript\n\n{text[:5000]}"
+    body = f"## Transcript\n\n{text}"
     content = _build_note(
         title,
         body,

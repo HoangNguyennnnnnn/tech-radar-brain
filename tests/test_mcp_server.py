@@ -151,6 +151,26 @@ class TestMCPRequestHandling:
         resp = server.handle_request(req)
         assert resp.error is None and resp.id == 5
 
+    def test_notification_returns_no_response(self, server):
+        # notifications/initialized (KHÔNG id) → không trả response, KHÔNG sập
+        notif = '{"jsonrpc":"2.0","method":"notifications/initialized"}'
+        assert server._process_line(notif) is None
+
+    def test_handshake_initialize_notification_then_tools_list(self, server):
+        # Regression EOF: sau initialize + notification, tools/list vẫn phải trả đủ tool.
+        init = '{"jsonrpc":"2.0","method":"initialize","params":{},"id":1}'
+        notif = '{"jsonrpc":"2.0","method":"notifications/initialized"}'
+        tools = '{"jsonrpc":"2.0","method":"tools/list","id":2}'
+        assert server._process_line(init)
+        assert server._process_line(notif) is None
+        data = json.loads(server._process_line(tools))
+        assert data["id"] == 2 and len(data["result"]["tools"]) == 9
+
+    def test_process_line_missing_params_no_crash(self, server):
+        # thiếu params/jsonrpc không được TypeError (trước đây MCPRequest(**) sập)
+        out = server._process_line('{"method":"tools/list","id":3}')
+        assert out is not None and json.loads(out)["id"] == 3
+
 
 class TestMCPProtocol:
     def test_json_rpc_version(self):

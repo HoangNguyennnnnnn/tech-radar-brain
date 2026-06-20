@@ -16,7 +16,7 @@ from __future__ import annotations
 import json
 import logging
 import sys
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -25,10 +25,10 @@ logger = logging.getLogger("secondbrain.mcp_server")
 
 @dataclass
 class MCPRequest:
-    jsonrpc: str
-    method: str
-    params: dict[str, Any]
-    id: int | str
+    method: str = ""
+    jsonrpc: str = "2.0"
+    params: dict[str, Any] = field(default_factory=dict)
+    id: int | str | None = None         # None = notification (JSON-RPC không trả response)
 
 
 @dataclass
@@ -431,6 +431,26 @@ class MCPServer:
             return {"status": "failed", "reason": str(e)}
 
     # ── stdio loop ──────────────────────────────────────────────────────────────
+    def _process_line(self, line: str) -> str | None:
+        """Xử lý 1 dòng JSON-RPC → JSON response, hoặc None nếu là notification (không trả).
+
+        Dựng request PHÒNG THỦ (không `**` unpack): client gửi `notifications/initialized`
+        thiếu `id`/`params` — unpack sẽ TypeError làm sập server → client báo EOF ở tools/list.
+        """
+        try:
+            data = json.loads(line)
+        except json.JSONDecodeError:
+            return MCPResponse(error={"code": -32700, "message": "Parse error"}, id=None).to_json()
+        req = MCPRequest(
+            jsonrpc=data.get("jsonrpc", "2.0"),
+            method=data.get("method", ""),
+            params=data.get("params") or {},
+            id=data.get("id"),
+        )
+        if req.id is None:          # notification (vd notifications/initialized) → không trả
+            return None
+        return self.handle_request(req).to_json()
+
     def run(self):
         """Run MCP server loop (stdio JSON-RPC, UTF-8)."""
         stdin = open(sys.stdin.fileno(), encoding="utf-8", closefd=False)
@@ -441,14 +461,10 @@ class MCPServer:
                 line = line.strip()
                 if not line:
                     continue
-                try:
-                    request = MCPRequest(**json.loads(line))
-                    response = self.handle_request(request)
-                except json.JSONDecodeError:
-                    err = {"code": -32700, "message": "Parse error"}
-                    response = MCPResponse(error=err, id=None)
-                stdout.write(response.to_json() + "\n")
-                stdout.flush()
+                out = self._process_line(line)
+                if out is not None:
+                    stdout.write(out + "\n")
+                    stdout.flush()
         finally:
             self.close()
 

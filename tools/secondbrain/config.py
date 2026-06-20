@@ -40,8 +40,9 @@ class Settings(BaseSettings):
     # Để rỗng = không fallback. Phục vụ chống-quota: cloud hết → local đỡ.
     llm_fallback: str = ""
 
-    # Embedding (fastembed). Vault tiếng Việt nên đổi sang model đa ngữ,
-    # vd "intfloat/multilingual-e5-large" hoặc "BAAI/bge-m3".
+    # Embedding (fastembed). Vault đa ngữ (Việt/Nhật) → model đa ngữ fastembed HỖ TRỢ:
+    # "sentence-transformers/paraphrase-multilingual-mpnet-base-v2" (drop-in, không cần prefix).
+    # Lưu ý: BAAI/bge-m3 KHÔNG có trong fastembed; e5-large có nhưng cần prefix query:/passage:.
     embedding_model: str = "BAAI/bge-small-en-v1.5"
 
     # Ngưỡng auto-link + search (cosine embedding, local)

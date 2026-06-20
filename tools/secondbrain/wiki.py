@@ -445,7 +445,8 @@ def measure_report(vault: str | Path) -> str:
 > chính chữ của trang nên gần như luôn cao. Trên dữ liệu thật lộn xộn (ghi chú họp, transcript
 > đầy từ đệm, code) recall thực sẽ thấp hơn (~70–80%). Hai van để vá: `ingest --verify` (WiCER)
 > giữ fact lúc nạp, và `wiki lint` tìm lỗ hổng. Vault đa ngữ (Việt/Nhật/Anh): đổi
-> `SB_EMBEDDING_MODEL=BAAI/bge-m3` (phủ 100+ ngôn ngữ) để recall không tụt vì model chỉ-tiếng-Anh.
+> `SB_EMBEDDING_MODEL=sentence-transformers/paraphrase-multilingual-mpnet-base-v2` (drop-in)
+> để recall không tụt vì model chỉ-tiếng-Anh.
 
 ## Chi phí token
 Đo lường + search + lint = **0 token**. Chỉ `ingest` gọi LLM; ledger bỏ qua nguồn chưa đổi.

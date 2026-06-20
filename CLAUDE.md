@@ -1,7 +1,7 @@
 # CLAUDE.md — Second Brain (LLM-Wiki)
 
 > Hướng dẫn cho AI agent. Quy ước: diễn giải tiếng Việt, thuật ngữ + định danh code giữ tiếng Anh.
-> **Hợp đồng bảo trì wiki chi tiết: [`vault/_Wiki/_SCHEMA.md`](vault/_Wiki/_SCHEMA.md) — đọc trước khi đụng `_Wiki/`.**
+> **Hợp đồng bảo trì wiki chi tiết: [`vault/_Wiki/_meta/_SCHEMA.md`](vault/_Wiki/_meta/_SCHEMA.md) — đọc trước khi đụng `_Wiki/`.**
 
 ## 1. Dự án là gì
 
@@ -17,7 +17,7 @@ luôn cập nhật. Người dùng: tìm nguồn, hỏi câu đúng. LLM: tóm t
 |---|---|---|
 | **Raw sources** (bất biến) | `00_Inbox/` — thả MỌI nguồn vào 1 chỗ | người curate; **LLM chỉ đọc** |
 | **Wiki** (tích lũy) | `_Wiki/` — trang concept/entity + `index.md` + `log.md` | **LLM sở hữu hoàn toàn** |
-| **Schema** | `_Wiki/_SCHEMA.md` + file này | người + LLM co-evolve |
+| **Schema** | `_Wiki/_meta/_SCHEMA.md` + file này | người + LLM co-evolve |
 
 ## 2. Cấu trúc code
 
@@ -43,15 +43,16 @@ uv run sb capture url|commit|rss|meeting <...>   # → 00_Inbox (raw, immutable)
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki query "<câu hỏi>"     # index-first hybrid search → trang liên quan
 uv run sb wiki search "<từ khoá>"    # BM25 + cosine trên _Wiki
-uv run sb wiki index                 # sinh lại _Wiki/index.md
-uv run sb wiki lint                  # orphan/broken/stale/missing-xref
+uv run sb wiki index                 # sinh lại _Wiki/_meta/index.md
+uv run sb wiki lint                  # orphan/broken/stale/missing-xref/mâu thuẫn
+uv run sb wiki measure --report      # tỷ lệ tái sử dụng + recall + latency → docs/measurement-report.md
 uv run sb link <note>                # gợi ý note liên quan (cosine, 0 LLM)
 
 uv run pytest && uv run ruff check .   # luôn chạy trước khi báo "done"
 ```
 MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_ingest` `wiki_query` `wiki_lint` `capture_from_url`.
 
-## 4. Workflow (chi tiết ở `_Wiki/_SCHEMA.md`)
+## 4. Workflow (chi tiết ở `_Wiki/_meta/_SCHEMA.md`)
 
 - **Ingest**: đọc nguồn raw (KHÔNG sửa) → tổng hợp vào trang concept (TÍCH HỢP, không chép) → gắn cờ `> ⚠️ Mâu thuẫn:` nếu trái claim cũ → cập nhật `index.md` → append `log.md` (`## [date] ingest | <nguồn>`).
 - **Query**: đọc `index.md` trước → drill trang liên quan → trả lời **kèm trích nguồn** `[[...]]` → câu trả lời giá trị thì lưu thành trang wiki mới (đừng để trôi vào chat).

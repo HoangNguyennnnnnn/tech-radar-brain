@@ -93,6 +93,18 @@ class TestMCPServer:
         assert isinstance(result, dict)
         assert "found" in result and "pages" in result
 
+    def test_read_brain_injects_persona(self, server):
+        """'AI của [Tên]': _Persona.md được tiêm lên đầu context của read_brain."""
+        wd = server.vault_path / "_Wiki"
+        wd.mkdir(parents=True, exist_ok=True)
+        (wd / "_Persona.md").write_text(
+            "---\ntype: persona\n---\n# Hồ sơ\n\nƯu tiên đơn giản, kiểm chứng bằng số liệu.",
+            encoding="utf-8",
+        )
+        result = server.read_brain("bất kỳ")
+        assert result["found"] is True
+        assert any("persona" in c.lower() or "Hồ sơ" in c for c in result["context"])
+
 
 class TestMCPRequestHandling:
     @pytest.fixture

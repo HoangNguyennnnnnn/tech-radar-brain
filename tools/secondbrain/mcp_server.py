@@ -242,18 +242,25 @@ class MCPServer:
 
     # ── search / write ────────────────────────────────────────────────────────
     def read_brain(self, query: str, depth: int = 1) -> dict:
-        """Tra bộ não: query WIKI trước (index-first, hybrid, đã cache). Fallback note raw."""
+        """Tra bộ não: query WIKI trước (index-first, hybrid, đã cache). Fallback note raw.
+
+        Tiêm 'Hồ sơ chủ nhân' (_Persona.md) lên đầu → câu trả lời mang chất 'AI của [Tên]'.
+        """
         from . import wiki
 
         context, entities = [], []
         top_k = max(depth + 2, 3)
+        persona = wiki.load_persona(self.vault_path)
+        if persona:
+            context.append(f"# Hồ sơ chủ nhân (persona)\n\n{persona}")
         try:
             res = wiki.query_context(self.vault_path, query, k=top_k)
             for p in res.get("pages", []):
                 context.append(f"# {p['title']}\n\n{p.get('snippet', '')}")
                 entities.append(p["title"])
-            if not context:                       # wiki chưa có trang liên quan → quét note raw
-                context, entities = self._raw_keyword_search(query, top_k)
+            if not entities:                      # wiki chưa có trang liên quan → quét note raw
+                ctx, entities = self._raw_keyword_search(query, top_k)
+                context.extend(ctx)
         except Exception as e:
             logger.warning(f"read_brain error: {e}")
             context.append(f"Error searching brain: {e}")
@@ -261,7 +268,7 @@ class MCPServer:
             "context": context,
             "entities": list(dict.fromkeys(entities)),
             "graph_paths": [],
-            "found": len(context) > 0,
+            "found": len(entities) > 0 or bool(persona),
         }
 
     def _raw_keyword_search(self, query: str, top_k: int) -> tuple[list[str], list[str]]:

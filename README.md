@@ -16,10 +16,12 @@ rồi giữ luôn cập nhật — cross-reference có sẵn, mâu thuẫn đã 
 vault/
 ├── 00_Inbox/     ← RAW: thả MỌI nguồn vào đây (bất biến, LLM chỉ đọc)
 ├── _Wiki/        ← WIKI: bộ não LLM sở hữu (tổ chức bằng [[link]], không bằng folder)
-│   ├── _SCHEMA.md   # hợp đồng bảo trì wiki
-│   ├── index.md     # catalog mọi trang (đọc đầu tiên khi query)
-│   ├── log.md       # nhật ký: ## [date] ingest|query|lint|save | ...
-│   └── *.md         # trang concept/entity (synthesis liên kết chéo)
+│   ├── *.md         # trang concept/entity KIẾN THỨC (synthesis liên kết chéo)
+│   └── _meta/       # file HỆ THỐNG (tách riêng, lọc khỏi graph view)
+│       ├── _SCHEMA.md   # hợp đồng bảo trì wiki
+│       ├── _Persona.md  # hồ sơ chủ nhân → "AI của [Tên]"
+│       ├── index.md     # catalog mọi trang (đọc đầu tiên khi query)
+│       └── log.md       # nhật ký: ## [date] ingest|query|lint|save | ...
 └── _Templates/   ← scaffold (tùy chọn)
 ```
 
@@ -27,7 +29,7 @@ vault/
 |---|---|
 | **Raw sources** (`00_Inbox/`) | người curate; **LLM chỉ đọc** |
 | **Wiki** (`_Wiki/`) | **LLM sở hữu hoàn toàn** |
-| **Schema** (`_Wiki/_SCHEMA.md` + `CLAUDE.md`) | người + LLM co-evolve |
+| **Schema** (`_Wiki/_meta/_SCHEMA.md` + `CLAUDE.md`) | người + LLM co-evolve |
 
 **0 Neo4j, 0 vector DB** — ở quy mô vừa, `index.md` + hybrid search (BM25 + cosine local) là đủ.
 
@@ -99,8 +101,9 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 
 ## Tài liệu
 - **[CLAUDE.md](CLAUDE.md)** — schema cho AI agent (kiến trúc, lệnh, quy ước, guardrails).
-- **[vault/_Wiki/_SCHEMA.md](vault/_Wiki/_SCHEMA.md)** — hợp đồng bảo trì wiki. Đọc trước khi sửa `_Wiki/`.
-- [docs/plugin-setup.md](docs/plugin-setup.md) — cài plugin Obsidian · [docs/SECURITY_POLICY.md](docs/SECURITY_POLICY.md) — privacy.
+- **[vault/_Wiki/_meta/_SCHEMA.md](vault/_Wiki/_meta/_SCHEMA.md)** — hợp đồng bảo trì wiki. Đọc trước khi sửa `_Wiki/`.
+- [docs/workflow.md](docs/workflow.md) — sơ đồ vận hành · [docs/plugin-setup.md](docs/plugin-setup.md) — cài plugin · [docs/SECURITY_POLICY.md](docs/SECURITY_POLICY.md) — privacy.
+- **Báo cáo:** [measurement-report.md](docs/measurement-report.md) (hiệu quả) · [noise-verification.md](docs/noise-verification.md) (kiểm chứng "dư thừa → kém", −14.5đ recall).
 
 ## Phát triển
 ```bash

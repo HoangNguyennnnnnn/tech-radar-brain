@@ -35,21 +35,40 @@ def wiki_dir(vault: str | Path) -> Path:
     return Path(vault) / WIKI_SUBDIR
 
 
+def meta_dir(vault: str | Path) -> Path:
+    """File hệ thống (index/log/_SCHEMA/_Persona) tách riêng → KHÔNG lẫn vào graph kiến thức."""
+    return wiki_dir(vault) / "_meta"
+
+
 def index_path(vault: str | Path) -> Path:
-    return wiki_dir(vault) / "index.md"
+    return meta_dir(vault) / "index.md"
 
 
 def log_path(vault: str | Path) -> Path:
-    return wiki_dir(vault) / "log.md"
+    return meta_dir(vault) / "log.md"
 
 
 def iter_wiki_pages(vault: str | Path) -> list[Note]:
-    """Trang wiki = mọi .md trong _Wiki/ trừ index/log/_SCHEMA."""
+    """Trang wiki = mọi .md trong _Wiki/ TRỪ thư mục _meta (file hệ thống)."""
     wd = wiki_dir(vault)
     if not wd.exists():
         return []
-    skip = {"index", "log", "_schema"}
-    return [load_note(p) for p in sorted(wd.rglob("*.md")) if p.stem.lower() not in skip]
+    md = meta_dir(vault).resolve()
+    return [
+        load_note(p) for p in sorted(wd.rglob("*.md"))
+        if md not in p.resolve().parents
+    ]
+
+
+def load_persona(vault: str | Path) -> str:
+    """Hồ sơ chủ nhân (`_Wiki/_meta/_Persona.md`) — tiêm vào context → 'AI của [Tên]'.
+
+    Markdown thuần, 0 infra. Rỗng nếu chưa có.
+    """
+    p = meta_dir(vault) / "_Persona.md"
+    if not p.exists():
+        return ""
+    return load_note(p).body.strip()
 
 
 # ── log ───────────────────────────────────────────────────────────────────────
@@ -306,6 +325,120 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     rep.orphans = [p.title for p in pages if inbound[p.title] == 0 and p.meta.get("type") != "moc"]
     rep.missing_pages = [f"{t} ({c} trang trỏ tới)" for t, c in broken_by.most_common() if c >= 2]
     return rep
+
+
+# ── measure (đo lường hiệu quả, 0 LLM) ────────────────────────────────────────
+
+@dataclass
+class WikiMetrics:
+    pages: int = 0
+    by_type: dict[str, int] = field(default_factory=dict)
+    reuse_rate: float = 0.0        # % trang có ≥1 liên kết wiki (vào HOẶC ra) — tái sử dụng
+    orphan_rate: float = 0.0       # % trang không có inbound link
+    recall_at5: float | None = None    # self-test: query trang bằng nội dung → có trong top-5?
+    median_latency_ms: float | None = None
+    broken_links: int = 0
+    contradictions: int = 0
+
+    def to_text(self) -> str:
+        def pct(x): return f"{x * 100:.1f}%"
+        r5 = pct(self.recall_at5) if self.recall_at5 is not None else "N/A"
+        lat = f"{self.median_latency_ms:.0f} ms" if self.median_latency_ms is not None else "N/A"
+        types = " · ".join(f"{k}={v}" for k, v in sorted(self.by_type.items()))
+        return (
+            f"Đo lường wiki: {self.pages} trang ({types})\n"
+            f"  Tỷ lệ tái sử dụng (có link)   : {pct(self.reuse_rate)}   (target > 70%)\n"
+            f"  Tỷ lệ orphan (cô lập)         : {pct(self.orphan_rate)}\n"
+            f"  Retrieval recall@5 (self-test): {r5}   (target > 80%)\n"
+            f"  Search latency (median)       : {lat}\n"
+            f"  Broken links / mâu thuẫn      : {self.broken_links} / {self.contradictions}"
+        )
+
+
+def measure(vault: str | Path) -> WikiMetrics:
+    """Đo sức khoẻ + hiệu quả retrieval của wiki. 0 LLM, deterministic, tái lập được."""
+    pages = iter_wiki_pages(vault)
+    m = WikiMetrics(pages=len(pages))
+    if not pages:
+        return m
+    for p in pages:
+        m.by_type[str(p.meta.get("type", "concept"))] = m.by_type.get(
+            str(p.meta.get("type", "concept")), 0) + 1
+
+    titles = {p.title for p in pages}
+    # Tái sử dụng = trang có ≥1 link ra/vào với trang wiki khác.
+    out_links = {p.title: {t.split("|")[0].strip() for t in p.wikilinks} & titles for p in pages}
+    has_in = {t for links in out_links.values() for t in links}
+    connected = sum(1 for p in pages if out_links[p.title] - {p.title} or p.title in has_in)
+    m.reuse_rate = connected / len(pages)
+
+    rep = lint(vault)
+    m.orphan_rate = len(rep.orphans) / len(pages)
+    m.broken_links = len(rep.broken_links)
+    m.contradictions = len(rep.contradictions)
+
+    # Self-test retrieval: query mỗi trang bằng ~10 từ trong body → trang đó có trong top-5?
+    import time as _t
+
+    hits, lat = 0, []
+    tested = 0
+    for p in pages:
+        words = " ".join(p.body.split()[1:12])
+        if len(words) < 15:
+            continue
+        tested += 1
+        t0 = _t.perf_counter()
+        top = [h.title for h in search(vault, words, k=5)]
+        lat.append((_t.perf_counter() - t0) * 1000)
+        if p.title in top:
+            hits += 1
+    if tested:
+        m.recall_at5 = hits / tested
+        m.median_latency_ms = sorted(lat)[len(lat) // 2]
+    return m
+
+
+def measure_report(vault: str | Path) -> str:
+    """Sinh báo cáo markdown docs/measurement-report.md (đề bài: 効果測定レポート)."""
+    m = measure(vault)
+    today = datetime.date.today().isoformat()
+
+    def pct(x): return f"{x * 100:.1f}%" if x is not None else "N/A"
+
+    r5 = pct(m.recall_at5)
+    lat = f"{m.median_latency_ms:.0f} ms" if m.median_latency_ms is not None else "N/A"
+    ok_reuse = "✅" if m.reuse_rate > 0.7 else "⚠️"
+    ok_recall = "✅" if (m.recall_at5 or 0) > 0.8 else "⚠️"
+    ok_lat = "✅" if (m.median_latency_ms or 9999) < 1000 else "⚠️"
+    ok_broken = "✅" if m.broken_links == 0 else "⚠️"
+    sizes = " · ".join(f"{k}: {v}" for k, v in sorted(m.by_type.items()))
+    return f"""# Báo cáo đo lường hiệu quả — LLM-Wiki
+
+> Sinh tự động: `sb wiki measure --report` · {today} · **0 LLM** (deterministic, tái lập được).
+
+## Quy mô
+- **{m.pages} trang wiki** ({sizes})
+
+## Chỉ số (đề bài: 知識の再利用率 + 回想検索の精度・スピード)
+| Chỉ số | Giá trị | Target | |
+|---|---|---|---|
+| Tỷ lệ tái sử dụng kiến thức (trang có link) | {pct(m.reuse_rate)} | > 70% | {ok_reuse} |
+| Retrieval recall@5 (self-test) | {r5} | > 80% | {ok_recall} |
+| Search latency (median) | {lat} | < 1000 ms | {ok_lat} |
+| Tỷ lệ orphan (cô lập) | {pct(m.orphan_rate)} | thấp | — |
+| Broken links / mâu thuẫn | {m.broken_links} / {m.contradictions} | 0 | {ok_broken} |
+
+## Cách đo
+- **Tái sử dụng**: % trang có ≥1 `[[wikilink]]` nối tới/từ trang wiki khác (không cô lập).
+- **Recall@5**: với mỗi trang, query bằng ~10 từ trong nội dung → trang đó có nằm trong top-5
+  hybrid search (BM25+cosine) không. Đo trên chính wiki, không cần nhãn ngoài.
+- **Latency**: trung vị thời gian 1 query (đã có embedding cache).
+
+## Chi phí token
+Đo lường + search + lint = **0 token**. Chỉ `ingest` gọi LLM; ledger bỏ qua nguồn chưa đổi.
+
+> Kiểm chứng "thông tin dư thừa làm kém đi": xem `docs/noise-verification.md`.
+"""
 
 
 # ── write / ingest / save ─────────────────────────────────────────────────────

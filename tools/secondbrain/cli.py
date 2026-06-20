@@ -286,6 +286,24 @@ def wiki_lint(
     wiki.log_event(vault, "lint", f"{rep.total_pages} trang", detail)
 
 
+@wiki_app.command("measure")
+def wiki_measure(
+    report: bool = typer.Option(False, "--report", help="Ghi docs/measurement-report.md"),
+) -> None:
+    """Đo hiệu quả: tỷ lệ tái sử dụng + retrieval recall/latency + sức khoẻ (0 LLM)."""
+    from pathlib import Path
+
+    from . import wiki
+
+    vault = get_settings().vault_path
+    console.print(wiki.measure(vault).to_text())
+    if report:
+        out = Path("docs/measurement-report.md")
+        out.parent.mkdir(exist_ok=True)
+        out.write_text(wiki.measure_report(vault), encoding="utf-8")
+        console.print(f"[green]✓ Báo cáo → {out}[/]")
+
+
 def main() -> None:
     # Windows console mặc định cp1252 → Rich crash khi in ✓/emoji. Ép UTF-8.
     for stream in (sys.stdout, sys.stderr):

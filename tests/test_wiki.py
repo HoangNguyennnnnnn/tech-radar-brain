@@ -127,6 +127,27 @@ def test_ingest_folder_batch(tmp_path: Path, monkeypatch):
     assert res2["ingested"] == 0 and res2["skipped"] == 2 and calls["n"] == 2
 
 
+def test_ingest_splits_into_multiple_linked_pages(tmp_path: Path, monkeypatch):
+    # 1 nguồn → NHIỀU trang wiki nối nhau bằng [[link]] 2 chiều (đúng LLM-Wiki).
+    raw = tmp_path / "00_Inbox"
+    raw.mkdir(parents=True, exist_ok=True)
+    src = raw / "s.md"
+    src.write_text("---\ntags: []\n---\n# S\n\nGraphRAG dùng Neo4j.", encoding="utf-8")
+    import secondbrain.llm as llm
+
+    out = (
+        "=== PAGE: GraphRAG ===\n"
+        "GraphRAG là kỹ thuật retrieval trên graph. Liên quan [[Neo4j]].\n"
+        "=== PAGE: Neo4j ===\n"
+        "Neo4j là graph database. Dùng trong [[GraphRAG]].\n"
+    )
+    monkeypatch.setattr(llm, "complete", lambda p: out)
+    res = wiki.ingest(tmp_path, src)
+    assert {w["title"] for w in res["pages"]} == {"GraphRAG", "Neo4j"}     # tách 2 trang
+    assert "[[Neo4j]]" in wiki.load_note(tmp_path / "_Wiki" / "GraphRAG.md").body
+    assert "[[GraphRAG]]" in wiki.load_note(tmp_path / "_Wiki" / "Neo4j.md").body  # 2 chiều
+
+
 def test_embed_cached_reuses(tmp_path: Path, monkeypatch):
     import secondbrain.embeddings as emb
 

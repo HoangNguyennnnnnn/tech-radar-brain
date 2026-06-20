@@ -526,33 +526,61 @@ def _src_hash(src: Note) -> str:
     return hashlib.sha1(src.body.encode("utf-8")).hexdigest()
 
 
-# ── WiCER: Compile · Evaluate · Refine (chống "blind compilation" mất fact) ────
-# Karpathy LLM-Wiki + Huerta "WiCER" (arXiv 2605.07068): blind compile mất 53–60% fact.
-# Vòng probe→chấm→pin→recompile (≤2 vòng) phục hồi ~80%. Opt-in vì tốn thêm token.
+# ── WiCER + phân rã đa-trang: 1 nguồn → NHIỀU trang wiki liên kết (đúng LLM-Wiki) ──
+# Karpathy: "a single source might touch 10-15 wiki pages". Huerta "WiCER" (arXiv
+# 2605.07068): blind compile mất 53–60% fact; probe→pin→recompile phục hồi ~80%.
 
-def _compile_prompt(title: str, existing: str, src: Note, pinned: list[str]) -> str:
+_PAGE_RE = re.compile(r"^===\s*PAGE:\s*(.+?)\s*===\s*$", re.MULTILINE)
+
+
+def _compile_prompt(src: Note, existing_titles: list[str], pinned: list[str]) -> str:
+    """Phân rã 1 nguồn → nhiều trang wiki liên kết chéo; link grounded tới trang đã có."""
+    avail = ", ".join(f"[[{t}]]" for t in sorted(existing_titles)) or "(chưa có trang nào)"
     pin_block = ""
     if pinned:
         pin_block = (
-            "\n\n# BẮT BUỘC giữ các fact sau (nguồn có, đừng bỏ sót khi tổng hợp):\n"
-            + "\n".join(f"- {f}" for f in pinned)
+            "\n# BẮT BUỘC giữ các fact sau (nguồn có, đừng bỏ sót):\n"
+            + "\n".join(f"- {f}" for f in pinned) + "\n"
         )
     return (
-        "Bạn là người bảo trì wiki. Tổng hợp nguồn dưới đây vào trang wiki concept "
-        "(tiếng Việt diễn giải, giữ thuật ngữ tiếng Anh). Nếu đã có nội dung cũ, TÍCH HỢP "
-        "thêm chứ đừng xoá; gắn cờ '> ⚠️ Mâu thuẫn:' nếu nguồn mới trái với claim cũ.\n\n"
-        f"# Trang hiện tại ({title})\n{existing or '(chưa có)'}\n\n"
-        f"# Nguồn raw: {src.title}\n{src.body[:_SRC_LIMIT]}"
-        f"{pin_block}\n\n"
-        "Trả về DUY NHẤT body markdown của trang (không frontmatter)."
+        "Bạn là người bảo trì wiki theo pattern LLM-Wiki (Karpathy). Đọc NGUỒN và PHÂN RÃ "
+        "thành 1 HOẶC NHIỀU trang wiki liên kết chéo:\n"
+        "- 1 trang concept CHÍNH (chủ đề bao quát của nguồn).\n"
+        "- Trang RIÊNG cho mỗi entity/khái niệm con đáng có trang riêng "
+        "(người/sản phẩm/kỹ thuật/thuật ngữ).\n"
+        "- Diễn giải tiếng Việt, giữ thuật ngữ tiếng Anh; TÍCH HỢP không chép; gắn cờ "
+        "'> ⚠️ Mâu thuẫn:' nếu trái claim cũ.\n"
+        "- Nối các trang bằng [[Tên trang]] (trang mới lẫn trang ĐÃ CÓ khi liên quan), "
+        "ưu tiên 2 chiều.\n"
+        f"\n# Trang ĐÃ CÓ (chỉ dùng đúng tên này khi link trang cũ):\n{avail}\n"
+        f"{pin_block}"
+        f"\n# NGUỒN: {src.title}\n{src.body[:_SRC_LIMIT]}\n\n"
+        "TRẢ VỀ đúng format, mỗi trang một khối (KHÔNG frontmatter, KHÔNG thêm gì ngoài khối):\n"
+        "=== PAGE: <Tên trang> ===\n<body markdown có [[link]]>\n"
     )
 
 
-def _compile_body(title: str, existing: str, src: Note, pinned: list[str]) -> str:
+def _parse_pages(raw: str, fallback_title: str) -> list[tuple[str, str]]:
+    """Tách output → [(title, body)]. Không theo format → coi cả output là 1 trang (fallback)."""
+    raw = _strip_leading_frontmatter(raw.strip())
+    parts = _PAGE_RE.split(raw)
+    pages: list[tuple[str, str]] = []
+    for i in range(1, len(parts), 2):
+        title = safe_title(parts[i].strip())
+        body = _strip_leading_frontmatter(parts[i + 1].strip())
+        if title and body:
+            pages.append((title, body))
+    if not pages and raw:
+        pages = [(safe_title(fallback_title), raw)]
+    return pages
+
+
+def _synthesize(
+    src: Note, existing_titles: list[str], pinned: list[str], fallback: str
+) -> list[tuple[str, str]]:
     from . import llm
 
-    raw = llm.complete(_compile_prompt(title, existing, src, pinned)).strip()
-    return _strip_leading_frontmatter(raw)
+    return _parse_pages(llm.complete(_compile_prompt(src, existing_titles, pinned)), fallback)
 
 
 def _probe_question(src: Note) -> str:
@@ -591,43 +619,45 @@ def _diagnose_lost(src: Note, page_body: str, question: str) -> list[str]:
     return [ln.strip()[1:].strip() for ln in out.splitlines() if ln.strip().startswith("-")][:3]
 
 
-def _compile_verified(title: str, existing: str, src: Note, max_iter: int = 2) -> tuple[str, dict]:
-    """Compile → Evaluate (probe) → Refine (pin fact + recompile). Trả (body, thông tin verify)."""
+def _synthesize_verified(
+    src: Note, existing_titles: list[str], fallback: str, max_iter: int = 2
+) -> tuple[list[tuple[str, str]], dict]:
+    """WiCER trên tập đa-trang: probe→chấm (toàn bộ trang)→pin fact mất→tổng hợp lại (≤2 vòng)."""
     pinned: list[str] = []
-    body = _compile_body(title, existing, src, pinned)
+    pages = _synthesize(src, existing_titles, pinned, fallback)
     probe = _probe_question(src)
     iters, scores = 0, []
     for _ in range(max_iter):
-        score = _judge_answerable(body, probe)
+        combined = "\n\n".join(b for _, b in pages)
+        score = _judge_answerable(combined, probe)
         scores.append(score)
-        if score >= 3:                          # fact sống sót → đạt
+        if score >= 3:
             break
-        lost = _diagnose_lost(src, body, probe)
+        lost = _diagnose_lost(src, combined, probe)
         if not lost:
             break
         pinned.extend(f for f in lost if f not in pinned)
-        body = _compile_body(title, existing, src, pinned)
+        pages = _synthesize(src, existing_titles, pinned, fallback)
         iters += 1
-    return body, {"probe": probe, "iters": iters, "pinned": pinned, "scores": scores}
+    return pages, {"probe": probe, "iters": iters, "pinned": pinned, "scores": scores}
 
 
 def ingest(
     vault: str | Path, source: str | Path, *,
     page_title: str | None = None, force: bool = False, verify: bool = False,
 ) -> dict:
-    """Đọc 1 nguồn raw → LLM tổng hợp → ghi/cập nhật trang concept → index → log.
+    """Đọc 1 nguồn raw → LLM phân rã → NHIỀU trang wiki liên kết chéo → index → log.
 
-    Tiết kiệm token: bỏ qua (0 LLM call) nếu nguồn KHÔNG đổi từ lần ingest trước (ledger hash).
-    `verify=True` (WiCER, opt-in): probe→chấm→pin fact bị mất→recompile (≤2 vòng) chống mất fact;
-    tốn thêm 2–5 LLM call/nguồn nên mặc định TẮT. KHÔNG sửa nguồn raw. Trả {page, action, source}.
+    Đúng LLM-Wiki: 1 nguồn có thể tạo trang concept chính + các trang entity/khái niệm con,
+    nối nhau bằng [[link]] (grounded vào trang đã có). Tiết kiệm token: bỏ qua nếu nguồn KHÔNG
+    đổi (ledger hash). `verify=True` (WiCER, opt-in): chống mất fact. KHÔNG sửa nguồn raw.
+    Trả {action, page (trang chính), pages (mọi trang), source}.
     """
     import json
 
     src = load_note(source)
-    title = safe_title(page_title or src.title.replace("_", " "))
-    page_file = wiki_dir(vault) / f"{title}.md"
+    fallback = safe_title(page_title or src.title.replace("_", " "))
 
-    # Ledger: bỏ qua nếu nguồn chưa đổi + trang đích đã tồn tại → không gọi LLM.
     ledger_file = _ingest_ledger(vault)
     ledger: dict[str, str] = {}
     if ledger_file.exists():
@@ -636,33 +666,38 @@ def ingest(
         except (ValueError, OSError):
             ledger = {}
     h = _src_hash(src)
-    if not force and ledger.get(str(src.path)) == h and page_file.exists():
-        return {"page": str(page_file), "action": "skipped", "source": src.title}
+    if not force and ledger.get(str(src.path)) == h:
+        return {"action": "skipped", "source": src.title, "pages": []}
 
-    existing = page_file.read_text(encoding="utf-8") if page_file.exists() else ""
+    existing_titles = [p.title for p in iter_wiki_pages(vault)]
     vinfo: dict | None = None
     try:
         if verify:
-            body, vinfo = _compile_verified(title, existing, src)
+            pages, vinfo = _synthesize_verified(src, existing_titles, fallback)
         else:
-            body = _compile_body(title, existing, src, [])
+            pages = _synthesize(src, existing_titles, [], fallback)
     except Exception as e:  # noqa: BLE001
-        return {"page": str(page_file), "action": "failed", "error": str(e)}
+        return {"action": "failed", "error": str(e), "source": src.title}
+    if not pages:
+        return {"action": "failed", "error": "LLM không trả trang nào", "source": src.title}
 
     src_link = f"[[{src.title}|{src.title.replace('_', ' ')}]]"
-    res = write_page(vault, title, body, sources=[src_link], page_type="concept")
-    ledger[str(src.path)] = h                  # ghi nhận đã ingest hash này (tiết kiệm lần sau)
+    written = [write_page(vault, t, b, sources=[src_link], page_type="concept") for t, b in pages]
+    ledger[str(src.path)] = h
     try:
         ledger_file.write_text(json.dumps(ledger), encoding="utf-8")
     except OSError:
         pass
-    detail = f"→ [[{title}]] ({res['action']})"
+    detail = f"→ {len(written)} trang: " + ", ".join(f"[[{w['title']}]]" for w in written)
     if vinfo:
         detail += f" · verify {vinfo['iters']} vòng, pin {len(vinfo['pinned'])} fact"
-        res["verify"] = vinfo
     log_event(vault, "ingest", src.title, detail)
-    res["source"] = src.title
-    return res
+    main = written[0]
+    out = {"action": main["action"], "page": main["page"], "title": main["title"],
+           "source": src.title, "pages": written}
+    if vinfo:
+        out["verify"] = vinfo
+    return out
 
 
 def ingest_folder(

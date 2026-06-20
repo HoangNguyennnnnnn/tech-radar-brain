@@ -401,16 +401,20 @@ class MCPServer:
                 content = load_note(src_path).body
             except Exception as e:  # noqa: BLE001
                 logger.warning(f"wiki_ingest đọc nguồn lỗi: {e}")
+            existing = [p.title for p in wiki.iter_wiki_pages(self.vault_path)]
             return {
                 "action": "delegate_to_agent",
                 "message": (
-                    "Đang chạy dưới Antigravity (LLM do IDE quản lý) nên wiki_ingest không tự gọi "
-                    "LLM. HÃY tự tổng hợp nguồn dưới đây thành 1 trang wiki concept (tiếng Việt "
-                    "diễn giải, giữ thuật ngữ Anh; tích hợp nếu trang đã tồn tại; gắn cờ "
-                    "'> ⚠️ Mâu thuẫn:' nếu trái claim cũ) rồi gọi wiki_save(title, body)."
+                    "Antigravity quản lý LLM nên wiki_ingest không tự gọi được. HÃY tự PHÂN RÃ "
+                    "nguồn dưới đây thành 1 HOẶC NHIỀU trang: 1 concept chính + trang RIÊNG cho "
+                    "mỗi entity/khái niệm con; nối nhau bằng [[link]] (ưu tiên 2 chiều) và link "
+                    "tới trang ĐÃ CÓ (xem existing_pages); diễn giải tiếng Việt giữ thuật ngữ Anh; "
+                    "gắn cờ '> ⚠️ Mâu thuẫn:' nếu trái claim cũ. Lưu MỖI trang bằng "
+                    "wiki_save(title, body), KHÔNG dùng reflect_to_brain (thiếu frontmatter)."
                 ),
                 "source": source,
                 "source_content": content,
+                "existing_pages": existing,
             }
         return wiki.ingest(self.vault_path, source, page_title=title or None)
 

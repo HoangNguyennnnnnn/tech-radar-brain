@@ -209,9 +209,12 @@ def wiki_ingest(
     if res.get("action") == "failed":
         console.print(f"[red]Ingest lỗi: {res.get('error')}[/]")
         raise typer.Exit(1)
+    pages = res.get("pages", [])
     v = res.get("verify")
     vmsg = f" · verify {v['iters']} vòng, pin {len(v['pinned'])} fact" if v else ""
-    console.print(f"[green]✓ {res['action']}: {res['page']}[/] (nguồn: {res['source']}){vmsg}")
+    console.print(f"[green]✓ {len(pages)} trang từ nguồn '{res['source']}'[/]{vmsg}")
+    for w in pages:
+        console.print(f"   - [[{w['title']}]] ({w['action']})")
 
 
 @wiki_app.command("query")

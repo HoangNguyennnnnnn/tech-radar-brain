@@ -1,42 +1,73 @@
-# ── Secrets ─────────────────────────────────────────────────────────
+# =====================================================================
+#  Second Brain — .gitignore
+#  Nguyên tắc: TRACK code + wiki (_Wiki) + scaffold + docs.
+#             BỎ secret, cache/artifact dựng-lại-được, state máy-cá-nhân,
+#             và nguồn raw (dữ liệu thật của user).
+# =====================================================================
+
+# ── Secrets / khoá API ──────────────────────────────────────────────
 .env
 .env.*
 !.env.example
+*.key
+*.pem
 
-# ── MCP config (đường dẫn máy-cá-nhân, mỗi máy mỗi khác) ────────────
+# ── MCP config (đường dẫn máy-cá-nhân, mỗi máy mỗi khác) ─────────────
 .mcp.json
 
 # ── Python ──────────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
 .venv/
+venv/
+env/
 .pytest_cache/
 .ruff_cache/
+.mypy_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
 *.egg-info/
+.eggs/
 build/
 dist/
+.python-version
 
-# ── Caches & artifacts sinh ra (đều dựng lại được) ──────────────────
-# model embedding tải về / benchmark tạm / cache vector + ledger ingest
+# ── Caches & artifact sinh ra (đều dựng lại được, KHÔNG version) ─────
+# embedding tải về · benchmark tạm · cache vector wiki/link · ledger ingest
 .fastembed_cache/
 .bench_wiki/
 **/.embcache.json
 **/.linkcache.json
 **/.ingest_ledger.json
 
-# ── Obsidian (giữ cấu hình plugin, bỏ state máy-cá-nhân) ────────────
+# ── Obsidian: giữ cấu hình chung, BỎ state máy + DỮ LIỆU NHẠY CẢM ────
 vault/.obsidian/workspace*.json
 vault/.obsidian/cache/
 vault/.obsidian/graph.json
 vault/.smart-env/
+# data.json của plugin hay chứa khoá (vd local-rest-api API key) → KHÔNG commit
+vault/.obsidian/plugins/*/data.json
 .trash/
 
 # ── Vault RAW — nguồn cá nhân (dữ liệu thật). KHÔNG version control. ─
 # _Wiki (LLM tổng hợp) + _Templates VẪN track — artifact giá trị + scaffold.
 vault/00_Inbox/*.md
 
-# ── OS / editor junk ────────────────────────────────────────────────
+# ── Claude Code / agent — state máy-cá-nhân ─────────────────────────
+.claude/settings.local.json
+.aider*
+
+# ── Editor / IDE ────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+
+# ── OS junk ─────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
 *.log
-.aider*

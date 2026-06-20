@@ -100,6 +100,41 @@ def test_ingest_folder_batch(tmp_path: Path, monkeypatch):
     assert res2["ingested"] == 0 and res2["skipped"] == 2 and calls["n"] == 2
 
 
+def test_embed_cached_reuses(tmp_path: Path, monkeypatch):
+    import secondbrain.embeddings as emb
+
+    calls = {"n": 0}
+
+    def fake_embed(texts, **kw):
+        calls["n"] += len(texts)
+        return [[float(len(t))] for t in texts]
+
+    monkeypatch.setattr(emb, "embed", fake_embed)
+    cache = tmp_path / ".embcache.json"
+    v1 = emb.embed_cached(["a", "bb"], cache)
+    assert calls["n"] == 2
+    v2 = emb.embed_cached(["a", "bb"], cache)        # cached → 0 embed mới
+    assert calls["n"] == 2 and v2 == v1
+    emb.embed_cached(["a", "ccc"], cache)             # chỉ "ccc" mới
+    assert calls["n"] == 3
+
+
+def test_answer_synthesize_and_fallback(tmp_path: Path, monkeypatch):
+    _page(tmp_path, "RAG", "Retrieval augmented generation nối LLM với nguồn ngoài.")
+    import secondbrain.llm as llm
+
+    monkeypatch.setattr(llm, "complete", lambda p: "RAG nối LLM với nguồn. [[RAG]]")
+    res = wiki.answer(tmp_path, "RAG là gì")
+    assert res["found"] and "[[RAG]]" in res["answer"]
+
+    def boom(p):
+        raise RuntimeError("no llm")
+
+    monkeypatch.setattr(llm, "complete", boom)
+    res2 = wiki.answer(tmp_path, "RAG là gì")
+    assert res2["answer"] is None and res2["pages"]   # fallback trả pages
+
+
 def test_all_notes_outside_wiki(tmp_path: Path):
     _page(tmp_path, "WikiPage", "in wiki")
     raw = tmp_path / "03_Resources"

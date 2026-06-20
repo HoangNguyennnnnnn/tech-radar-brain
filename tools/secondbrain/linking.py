@@ -31,9 +31,10 @@ def find_related(note: Note, vault: Path) -> list[LinkResult]:
     if not all_notes:
         return []
 
-    # Embed target + tất cả note trong một batch duy nhất (hiệu quả hơn 1 lần mỗi note)
+    # Embed qua cache hash chung (wiki + link) → chỉ embed note mới/đổi, không O(n²) mỗi lần.
+    cache = Path(vault) / "_Wiki" / "_meta" / ".embcache.json"
     texts = [_note_text(n) for n in [note, *all_notes]]
-    vecs = embeddings.embed(texts)
+    vecs = embeddings.embed_cached(texts, cache)
     target_vec, *candidate_vecs = vecs
 
     results: list[LinkResult] = []

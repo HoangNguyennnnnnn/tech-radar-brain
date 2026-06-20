@@ -111,39 +111,16 @@ def _emb_text(p: Note) -> str:
     return f"{p.title}\n{p.body[:500]}"
 
 
+def embcache_path(vault: str | Path):
+    """Cache vector dùng chung (wiki search + auto-link). Derived, gitignored."""
+    return meta_dir(vault) / ".embcache.json"
+
+
 def _page_vectors(vault: str | Path, pages: list[Note]) -> list[list[float]]:
-    """Vector embedding cho trang wiki, cache trên đĩa theo hash nội dung.
-
-    Chỉ embed trang MỚI/ĐỔI (hash miss) → search steady-state chỉ embed query.
-    Cache: `_Wiki/.embcache.json` (derived, gitignored).
-    """
-    import hashlib
-    import json
-
+    """Vector embedding cho trang wiki — cache hash nội dung (chỉ embed trang mới/đổi)."""
     from . import embeddings
 
-    cache_file = wiki_dir(vault) / ".embcache.json"
-    cache: dict[str, list[float]] = {}
-    if cache_file.exists():
-        try:
-            cache = json.loads(cache_file.read_text(encoding="utf-8"))
-        except (ValueError, OSError):
-            cache = {}
-
-    texts = [_emb_text(p) for p in pages]
-    hashes = [hashlib.sha1(t.encode("utf-8")).hexdigest() for t in texts]
-    miss = [i for i, h in enumerate(hashes) if h not in cache]
-    if miss:
-        new_vecs = embeddings.embed([texts[i] for i in miss])
-        for i, v in zip(miss, new_vecs, strict=False):
-            cache[hashes[i]] = [float(x) for x in v]
-        keep = set(hashes)                      # prune entry của trang đã xoá/đổi
-        cache = {h: cache[h] for h in cache if h in keep}
-        try:
-            cache_file.write_text(json.dumps(cache), encoding="utf-8")
-        except OSError:
-            pass
-    return [cache[h] for h in hashes]
+    return embeddings.embed_cached([_emb_text(p) for p in pages], embcache_path(vault))
 
 
 def search(
@@ -477,7 +454,7 @@ def write_page(
 
 
 def _ingest_ledger(vault: str | Path) -> Path:
-    return wiki_dir(vault) / ".ingest_ledger.json"
+    return meta_dir(vault) / ".ingest_ledger.json"
 
 
 def _src_hash(src: Note) -> str:
@@ -585,6 +562,33 @@ def query_context(vault: str | Path, question: str, k: int = 5) -> dict:
         "index_matches": index_matches,
         "pages": [{"title": t, "snippet": snip.get(t, "")} for t in ordered[:k]],
     }
+
+
+def answer(vault: str | Path, question: str, k: int = 5) -> dict:
+    """Khép vòng query: truy hồi (index-first) → LLM tổng hợp câu trả lời kèm trích nguồn.
+
+    Tiêm persona ('AI của [Tên]'). Fallback: trả pages nếu LLM lỗi/không cấu hình.
+    """
+    res = query_context(vault, question, k=k)
+    pages = res["pages"]
+    if not pages:
+        return {"answer": None, "pages": [], "found": False}
+
+    from . import llm
+
+    persona = load_persona(vault)
+    src = "\n\n".join(f"## {p['title']}\n{p['snippet']}" for p in pages)
+    prompt = (
+        (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
+        + "Dựa CHỈ trên các trang wiki dưới đây, trả lời câu hỏi (tiếng Việt), kèm trích "
+        "nguồn [[Tên trang]]. Thiếu thông tin thì nói rõ, KHÔNG bịa.\n\n"
+        f"# Câu hỏi\n{question}\n\n# Trang wiki liên quan\n{src}"
+    )
+    try:
+        ans = llm.complete(prompt).strip()
+    except Exception as e:  # noqa: BLE001 — không có LLM → fallback trả pages
+        return {"answer": None, "pages": pages, "found": True, "error": str(e)}
+    return {"answer": ans, "pages": pages, "found": True}
 
 
 def all_notes_outside_wiki(vault: str | Path) -> list[Note]:

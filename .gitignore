@@ -17,8 +17,8 @@ dist/
 # model embedding tải về / benchmark tạm / cache vector + ledger ingest
 .fastembed_cache/
 .bench_wiki/
-vault/_Wiki/.embcache.json
-vault/_Wiki/.ingest_ledger.json
+**/.embcache.json
+**/.ingest_ledger.json
 
 # ── Obsidian (giữ cấu hình plugin, bỏ state máy-cá-nhân) ────────────
 vault/.obsidian/workspace*.json

@@ -76,7 +76,8 @@ uv run sb wiki ingest --folder 00_Inbox      # batch (bỏ qua nguồn chưa đ�
 uv run sb wiki ingest vault/00_Inbox/x.md    # một nguồn
 
 # 3. QUERY: hỏi dựa trên wiki (index-first, 0 LLM ở khâu tìm)
-uv run sb wiki query "câu hỏi của bạn"
+uv run sb wiki query "câu hỏi của bạn"       # trả về trang liên quan
+uv run sb wiki ask "câu hỏi của bạn"         # LLM tổng hợp câu trả lời + trích nguồn (cần LLM)
 uv run sb wiki search "từ khoá"              # BM25 + cosine thuần
 echo "<nội dung>" | uv run sb wiki save "Tên trang"   # lưu câu trả lời thành trang wiki
 

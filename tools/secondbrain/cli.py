@@ -229,6 +229,31 @@ def wiki_query(
     console.print(tbl)
 
 
+@wiki_app.command("ask")
+def wiki_ask(
+    question: str = typer.Argument(..., help="Câu hỏi"),
+    k: int = typer.Option(5, "--k"),
+    save: str = typer.Option("", "--save", help="Lưu câu trả lời thành trang wiki tên này"),
+) -> None:
+    """Khép vòng query: truy hồi + LLM tổng hợp câu trả lời kèm trích nguồn (cần LLM)."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    res = wiki.answer(vault, question, k=k)
+    if not res["found"]:
+        console.print("[yellow]Wiki chưa có trang liên quan. Ingest thêm nguồn trước.[/]")
+        return
+    if res.get("answer"):
+        console.print(res["answer"])
+        if save:
+            r = wiki.save_page(vault, save, res["answer"])
+            console.print(f"[green]✓ Đã lưu → {r['page']}[/]")
+    else:
+        console.print(f"[yellow]Không gọi được LLM ({res.get('error', '')}). Trang liên quan:[/]")
+        for p in res["pages"]:
+            console.print(f"  - {p['title']}: {p['snippet'][:60]}")
+
+
 @wiki_app.command("save")
 def wiki_save(
     title: str = typer.Argument(..., help="Tên trang wiki"),

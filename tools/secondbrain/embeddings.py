@@ -24,6 +24,39 @@ def embed(texts: list[str], *, model: str | None = None) -> list[list[float]]:
     return [v.tolist() for v in vectors]
 
 
+def embed_cached(texts: list[str], cache_path) -> list[list[float]]:
+    """Embed với cache đĩa theo hash nội dung — chỉ embed text MỚI/ĐỔI.
+
+    Dùng chung cho wiki search + auto-link → tránh embed lại toàn corpus mỗi lần (O(n²)).
+    Cache tự prune entry không còn dùng. Cùng text → cùng hash → tái dùng vector.
+    """
+    import hashlib
+    import json
+    from pathlib import Path
+
+    cache_path = Path(cache_path)
+    cache: dict[str, list[float]] = {}
+    if cache_path.exists():
+        try:
+            cache = json.loads(cache_path.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            cache = {}
+
+    hashes = [hashlib.sha1(t.encode("utf-8")).hexdigest() for t in texts]
+    miss = [i for i, h in enumerate(hashes) if h not in cache]
+    if miss:
+        for i, v in zip(miss, embed([texts[i] for i in miss]), strict=False):
+            cache[hashes[i]] = v
+        keep = set(hashes)
+        cache = {h: cache[h] for h in cache if h in keep}
+        try:
+            cache_path.parent.mkdir(parents=True, exist_ok=True)
+            cache_path.write_text(json.dumps(cache), encoding="utf-8")
+        except OSError:
+            pass
+    return [cache[h] for h in hashes]
+
+
 def cosine(a: list[float], b: list[float]) -> float:
     dot = sum(x * y for x, y in zip(a, b, strict=False))
     na = math.sqrt(sum(x * x for x in a))

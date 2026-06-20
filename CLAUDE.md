@@ -42,6 +42,7 @@ uv run sb validate                   # kiểm YAML note raw (bỏ qua _Wiki)
 uv run sb capture url|commit|rss|meeting <...>   # → 00_Inbox (raw, immutable)
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki query "<câu hỏi>"     # index-first hybrid search → trang liên quan
+uv run sb wiki ask "<câu hỏi>"       # truy hồi + LLM tổng hợp câu trả lời + trích nguồn (cần LLM)
 uv run sb wiki search "<từ khoá>"    # BM25 + cosine trên _Wiki
 uv run sb wiki index                 # sinh lại _Wiki/_meta/index.md
 uv run sb wiki lint                  # orphan/broken/stale/missing-xref/mâu thuẫn

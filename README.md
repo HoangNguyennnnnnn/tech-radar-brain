@@ -105,6 +105,7 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 - 👉 **[docs/huong-dan-tong-quan.md](docs/huong-dan-tong-quan.md)** — **bắt đầu từ đây** nếu bạn mới: giải thích toàn bộ ứng dụng từ số 0 (làm gì, phương pháp, thiết kế hệ thống, cách dùng, thuật ngữ).
 - **[CLAUDE.md](CLAUDE.md)** — schema cho AI agent (kiến trúc, lệnh, quy ước, guardrails).
 - **[vault/_Wiki/_meta/_SCHEMA.md](vault/_Wiki/_meta/_SCHEMA.md)** — hợp đồng bảo trì wiki. Đọc trước khi sửa `_Wiki/`.
+- [docs/mcp-setup.md](docs/mcp-setup.md) — **cài MCP cho Claude Code / Antigravity / Cursor / Claude Desktop / Windsurf**.
 - [docs/workflow.md](docs/workflow.md) — sơ đồ vận hành · [docs/plugin-setup.md](docs/plugin-setup.md) — cài plugin · [docs/SECURITY_POLICY.md](docs/SECURITY_POLICY.md) — privacy.
 - **Báo cáo:** [measurement-report.md](docs/measurement-report.md) (hiệu quả) · [noise-verification.md](docs/noise-verification.md) (kiểm chứng "dư thừa → kém", −14.5đ recall).
 

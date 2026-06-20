@@ -14,6 +14,7 @@
 
 # ── MCP config (đường dẫn máy-cá-nhân, mỗi máy mỗi khác) ─────────────
 .mcp.json
+.cursor/mcp.json
 
 # ── Python ──────────────────────────────────────────────────────────
 __pycache__/

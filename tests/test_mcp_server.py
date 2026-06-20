@@ -72,11 +72,18 @@ class TestMCPServer:
 
         monkeypatch.setattr(lk, "find_related", fake_find_related)
         res = server.save_learning(question="RAG là gì?", answer="Retrieval.", tags=["domain/ai"])
+        # Guardrail: LLM ghi vào _Wiki/, KHÔNG vào lớp raw 00_Inbox.
+        assert res["path"].startswith("_Wiki/")
         content = (server.vault_path / res["path"]).read_text(encoding="utf-8")
         assert "## Liên quan" in content
         assert "[[GraphRAG]]" in content
         assert "[[Lan man]]" not in content
         assert res["linked_to"] == ["GraphRAG"]
+
+    def test_reflect_to_brain_rejects_path_outside_vault(self, server):
+        res = server.reflect_to_brain("evil", note_path="../../escape.md")
+        assert res["status"] == "rejected"
+        assert not (server.vault_path.parent.parent / "escape.md").exists()
 
     def test_list_notes_returns_dict(self, server):
         result = server.list_notes("00_Inbox")
@@ -95,9 +102,9 @@ class TestMCPServer:
 
     def test_read_brain_injects_persona(self, server):
         """'AI của [Tên]': _Persona.md được tiêm lên đầu context của read_brain."""
-        wd = server.vault_path / "_Wiki"
-        wd.mkdir(parents=True, exist_ok=True)
-        (wd / "_Persona.md").write_text(
+        meta = server.vault_path / "_Wiki" / "_meta"      # persona ở _meta (tách system file)
+        meta.mkdir(parents=True, exist_ok=True)
+        (meta / "_Persona.md").write_text(
             "---\ntype: persona\n---\n# Hồ sơ\n\nƯu tiên đơn giản, kiểm chứng bằng số liệu.",
             encoding="utf-8",
         )

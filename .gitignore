@@ -3,6 +3,9 @@
 .env.*
 !.env.example
 
+# ── MCP config (đường dẫn máy-cá-nhân, mỗi máy mỗi khác) ────────────
+.mcp.json
+
 # ── Python ──────────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
@@ -18,6 +21,7 @@ dist/
 .fastembed_cache/
 .bench_wiki/
 **/.embcache.json
+**/.linkcache.json
 **/.ingest_ledger.json
 
 # ── Obsidian (giữ cấu hình plugin, bỏ state máy-cá-nhân) ────────────

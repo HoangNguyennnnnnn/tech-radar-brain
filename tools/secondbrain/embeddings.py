@@ -42,7 +42,10 @@ def embed_cached(texts: list[str], cache_path) -> list[list[float]]:
         except (ValueError, OSError):
             cache = {}
 
-    hashes = [hashlib.sha1(t.encode("utf-8")).hexdigest() for t in texts]
+    # Khoá băm gồm CẢ tên model → đổi SB_EMBEDDING_MODEL sẽ tự miss, không tái dùng
+    # vector model cũ (khác số chiều → search hỏng âm thầm).
+    model = get_settings().embedding_model
+    hashes = [hashlib.sha1(f"{model}\x00{t}".encode()).hexdigest() for t in texts]
     miss = [i for i, h in enumerate(hashes) if h not in cache]
     if miss:
         for i, v in zip(miss, embed([texts[i] for i in miss]), strict=False):

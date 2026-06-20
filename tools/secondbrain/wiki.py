@@ -96,7 +96,8 @@ def recent_log(vault: str | Path, n: int = 5) -> list[str]:
 # ── search (BM25 + cosine hybrid) ─────────────────────────────────────────────
 
 def _tok(text: str) -> list[str]:
-    return [w for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) > 1 and w not in _STOP]
+    # \w+ (Unicode) giữ tiếng Việt/Nhật; [a-z0-9] cũ chặt cụt dấu → BM25 hỏng với đa ngữ.
+    return [w for w in re.findall(r"\w+", text.lower()) if len(w) > 1 and w not in _STOP]
 
 
 @dataclass
@@ -187,6 +188,20 @@ def search(
 
 # ── index ─────────────────────────────────────────────────────────────────────
 
+def _first_prose(body: str) -> str:
+    """Câu mô tả 1 dòng cho index: dòng prose ĐẦU TIÊN, bỏ qua H1/heading (tránh lặp tiêu đề).
+
+    Giữ blockquote (thường là tóm tắt của trang MOC), bỏ dấu '>' '-' '*' và '**' đầu dòng.
+    """
+    for ln in body.splitlines():
+        s = ln.strip().lstrip(">").strip()
+        if not s or s.startswith("#"):
+            continue
+        s = re.sub(r"^[-*]\s+", "", s).replace("**", "").replace("__", "")
+        return s.strip()
+    return ""
+
+
 def rebuild_index(vault: str | Path, *, apply: bool = True) -> str:
     """Sinh lại index.md từ frontmatter mọi trang wiki, gom theo `type`."""
     pages = iter_wiki_pages(vault)
@@ -214,7 +229,7 @@ def rebuild_index(vault: str | Path, *, apply: bool = True) -> str:
         lines.append(f"## {labels.get(t, t.capitalize())}")
         lines.append("")
         for p in sorted(by_type[t], key=lambda x: x.title.lower()):
-            summary = (p.body.strip().split("\n", 1)[0] or "").lstrip("# ").strip()[:90]
+            summary = _first_prose(p.body)[:90]
             sc = p.meta.get("source_count")
             meta = f" · {sc} nguồn" if sc else ""
             lines.append(f"- [[{p.title}]] — {summary}{meta}")
@@ -240,6 +255,7 @@ class LintReport:
     missing_xrefs: list[str] = field(default_factory=list)  # A nhắc tên B nhưng chưa [[link]]
     missing_pages: list[str] = field(default_factory=list)   # khái niệm nhắc nhiều, chưa có trang
     contradictions: list[str] = field(default_factory=list)  # trang có cờ ⚠️ Mâu thuẫn chưa xử lý
+    unreviewed_writeback: list[str] = field(default_factory=list)  # note LLM tự viết, chưa duyệt
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -251,6 +267,7 @@ class LintReport:
             ("Thiếu frontmatter type/updated", self.missing_frontmatter),
             ("Thiếu cross-ref (nhắc tên, chưa link)", self.missing_xrefs),
             ("Khái niệm nên có trang riêng", self.missing_pages),
+            ("Write-back chưa review (LLM tự viết, status=draft)", self.unreviewed_writeback),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
@@ -268,8 +285,13 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     # Đếm broken-link target theo số trang trỏ tới → khái niệm nhắc nhiều nhưng chưa có trang.
     broken_by: Counter = Counter()
 
-    # Tên trang dùng để dò "nhắc tới": tên hiển thị ≥ 4 ký tự, regex word-boundary.
-    mentionable = {p.title: p.title.replace("_", " ") for p in pages if len(p.title) >= 4}
+    # Dò "nhắc tên nhưng chưa link": gộp mọi tên trang ≥4 ký tự thành 1 regex alternation
+    # → quét mỗi body ĐÚNG MỘT LẦN (O(n) thay cho O(n²) vòng lồng vòng ở quy mô lớn).
+    mentionable = {p.title.replace("_", " ").lower(): p.title for p in pages if len(p.title) >= 4}
+    xref_re = None
+    if mentionable:
+        alt = "|".join(re.escape(d) for d in sorted(mentionable, key=len, reverse=True))
+        xref_re = re.compile(rf"\b(?:{alt})\b")
 
     for p in pages:
         link_targets = {t.split("|")[0].strip() for t in p.wikilinks}
@@ -283,6 +305,10 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
             rep.missing_frontmatter.append(p.title)
         if "Mâu thuẫn" in p.body:
             rep.contradictions.append(p.title)
+        # Compounding-hallucination guard: trang LLM tự viết (type=note) chưa người duyệt.
+        if str(p.meta.get("type")) == "note" and \
+                str(p.meta.get("status", "draft")) not in ("review", "evergreen"):
+            rep.unreviewed_writeback.append(p.title)
         upd = str(p.meta.get("updated", ""))
         try:
             d = datetime.date.fromisoformat(upd[:10])
@@ -292,12 +318,16 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
             pass
 
         # Missing cross-ref: body nhắc tên trang khác (text thường) mà chưa [[link]] tới.
-        body_lower = p.body.lower()
-        for other_slug, other_disp in mentionable.items():
-            if other_slug == p.title or other_slug in link_targets:
-                continue
-            if re.search(rf"\b{re.escape(other_disp.lower())}\b", body_lower):
-                rep.missing_xrefs.append(f"{p.title} nhắc '{other_disp}' → nên [[{other_slug}]]")
+        if xref_re:
+            seen: set[str] = set()
+            for mobj in xref_re.finditer(p.body.lower()):
+                slug = mentionable.get(mobj.group(0))
+                if not slug or slug == p.title or slug in link_targets or slug in seen:
+                    continue
+                seen.add(slug)
+                rep.missing_xrefs.append(
+                    f"{p.title} nhắc '{slug.replace('_', ' ')}' → nên [[{slug}]]"
+                )
 
     rep.orphans = [p.title for p in pages if inbound[p.title] == 0 and p.meta.get("type") != "moc"]
     rep.missing_pages = [f"{t} ({c} trang trỏ tới)" for t, c in broken_by.most_common() if c >= 2]
@@ -411,6 +441,12 @@ def measure_report(vault: str | Path) -> str:
   hybrid search (BM25+cosine) không. Đo trên chính wiki, không cần nhãn ngoài.
 - **Latency**: trung vị thời gian 1 query (đã có embedding cache).
 
+> ⚠️ **Recall@5 là self-test trên nội dung-trang-sạch → con số LẠC QUAN.** Nó query trang bằng
+> chính chữ của trang nên gần như luôn cao. Trên dữ liệu thật lộn xộn (ghi chú họp, transcript
+> đầy từ đệm, code) recall thực sẽ thấp hơn (~70–80%). Hai van để vá: `ingest --verify` (WiCER)
+> giữ fact lúc nạp, và `wiki lint` tìm lỗ hổng. Vault đa ngữ (Việt/Nhật/Anh): đổi
+> `SB_EMBEDDING_MODEL=BAAI/bge-m3` (phủ 100+ ngôn ngữ) để recall không tụt vì model chỉ-tiếng-Anh.
+
 ## Chi phí token
 Đo lường + search + lint = **0 token**. Chỉ `ingest` gọi LLM; ledger bỏ qua nguồn chưa đổi.
 
@@ -419,6 +455,28 @@ def measure_report(vault: str | Path) -> str:
 
 
 # ── write / ingest / save ─────────────────────────────────────────────────────
+
+_ILLEGAL_FS = re.compile(r'[<>:"/\\|?*\x00-\x1f]')
+_WIN_RESERVED = re.compile(r"^(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$", re.IGNORECASE)
+
+
+def safe_title(title: str) -> str:
+    """Title trang wiki ĐỒNG THỜI là filename VÀ đích `[[wikilink]]` → phải hợp lệ mọi OS.
+
+    Thay ký tự cấm Windows (`< > : " / \\ | ? *`) bằng '-', gộp khoảng trắng, bỏ đuôi
+    './space'. Giữ Unicode (tiếng Việt) — NTFS + Obsidian chấp nhận. Idempotent.
+    """
+    t = re.sub(r"\s+", " ", _ILLEGAL_FS.sub("-", title or "")).strip().rstrip(". ")
+    if _WIN_RESERVED.match(t):
+        t = f"_{t}"
+    return t or "untitled"
+
+
+def _strip_leading_frontmatter(text: str) -> str:
+    """LLM đôi khi trả kèm khối '---...---' dù bị cấm → bỏ, tránh write_page tạo frontmatter kép."""
+    m = re.match(r"^---\s*\n.*?\n---\s*\n?", text, re.DOTALL)
+    return text[m.end():].lstrip() if m else text
+
 
 def write_page(
     vault: str | Path,
@@ -434,6 +492,7 @@ def write_page(
 
     KHÔNG gọi LLM. Trả {page, action}.
     """
+    title = safe_title(title)
     page_file = wiki_dir(vault) / f"{title}.md"
     action = "updated" if page_file.exists() else "created"
     note = Note(
@@ -463,20 +522,104 @@ def _src_hash(src: Note) -> str:
     return hashlib.sha1(src.body.encode("utf-8")).hexdigest()
 
 
+# ── WiCER: Compile · Evaluate · Refine (chống "blind compilation" mất fact) ────
+# Karpathy LLM-Wiki + Huerta "WiCER" (arXiv 2605.07068): blind compile mất 53–60% fact.
+# Vòng probe→chấm→pin→recompile (≤2 vòng) phục hồi ~80%. Opt-in vì tốn thêm token.
+
+def _compile_prompt(title: str, existing: str, src: Note, pinned: list[str]) -> str:
+    pin_block = ""
+    if pinned:
+        pin_block = (
+            "\n\n# BẮT BUỘC giữ các fact sau (nguồn có, đừng bỏ sót khi tổng hợp):\n"
+            + "\n".join(f"- {f}" for f in pinned)
+        )
+    return (
+        "Bạn là người bảo trì wiki. Tổng hợp nguồn dưới đây vào trang wiki concept "
+        "(tiếng Việt diễn giải, giữ thuật ngữ tiếng Anh). Nếu đã có nội dung cũ, TÍCH HỢP "
+        "thêm chứ đừng xoá; gắn cờ '> ⚠️ Mâu thuẫn:' nếu nguồn mới trái với claim cũ.\n\n"
+        f"# Trang hiện tại ({title})\n{existing or '(chưa có)'}\n\n"
+        f"# Nguồn raw: {src.title}\n{src.body[:3000]}"
+        f"{pin_block}\n\n"
+        "Trả về DUY NHẤT body markdown của trang (không frontmatter)."
+    )
+
+
+def _compile_body(title: str, existing: str, src: Note, pinned: list[str]) -> str:
+    from . import llm
+
+    raw = llm.complete(_compile_prompt(title, existing, src, pinned)).strip()
+    return _strip_leading_frontmatter(raw)
+
+
+def _probe_question(src: Note) -> str:
+    from . import llm
+
+    p = (
+        "Sinh 1 câu hỏi kiểm tra (probe) NGẮN, nhắm vào MỘT fact quan trọng/cụ thể trong nguồn "
+        "(số liệu, tên, quan hệ, kết luận). Trả về DUY NHẤT câu hỏi.\n\n"
+        f"# Nguồn: {src.title}\n{src.body[:3000]}"
+    )
+    return llm.complete(p).strip().splitlines()[0][:200]
+
+
+def _judge_answerable(page_body: str, question: str) -> int:
+    from . import llm
+
+    p = (
+        "Chấm điểm 1–5: trang wiki dưới đây có ĐỦ thông tin để trả lời câu hỏi không "
+        "(1=hoàn toàn không, 5=đầy đủ)? Trả về DUY NHẤT một chữ số.\n\n"
+        f"# Câu hỏi\n{question}\n\n# Trang wiki\n{page_body[:3000]}"
+    )
+    m = re.search(r"[1-5]", llm.complete(p))
+    return int(m.group()) if m else 5          # không parse được → coi như đạt (khỏi lặp vô ích)
+
+
+def _diagnose_lost(src: Note, page_body: str, question: str) -> list[str]:
+    from . import llm
+
+    p = (
+        "Trang wiki thiếu thông tin để trả lời câu hỏi. Fact nào bị thiếu (có trong nguồn nhưng "
+        "vắng ở trang)? Liệt kê tối đa 3 fact, mỗi fact 1 dòng bắt đầu '- '.\n\n"
+        f"# Câu hỏi\n{question}\n\n# Nguồn\n{src.body[:3000]}\n\n# Trang wiki\n{page_body[:2000]}"
+    )
+    out = llm.complete(p)
+    return [ln.strip()[1:].strip() for ln in out.splitlines() if ln.strip().startswith("-")][:3]
+
+
+def _compile_verified(title: str, existing: str, src: Note, max_iter: int = 2) -> tuple[str, dict]:
+    """Compile → Evaluate (probe) → Refine (pin fact + recompile). Trả (body, thông tin verify)."""
+    pinned: list[str] = []
+    body = _compile_body(title, existing, src, pinned)
+    probe = _probe_question(src)
+    iters, scores = 0, []
+    for _ in range(max_iter):
+        score = _judge_answerable(body, probe)
+        scores.append(score)
+        if score >= 3:                          # fact sống sót → đạt
+            break
+        lost = _diagnose_lost(src, body, probe)
+        if not lost:
+            break
+        pinned.extend(f for f in lost if f not in pinned)
+        body = _compile_body(title, existing, src, pinned)
+        iters += 1
+    return body, {"probe": probe, "iters": iters, "pinned": pinned, "scores": scores}
+
+
 def ingest(
-    vault: str | Path, source: str | Path, *, page_title: str | None = None, force: bool = False
+    vault: str | Path, source: str | Path, *,
+    page_title: str | None = None, force: bool = False, verify: bool = False,
 ) -> dict:
     """Đọc 1 nguồn raw → LLM tổng hợp → ghi/cập nhật trang concept → index → log.
 
     Tiết kiệm token: bỏ qua (0 LLM call) nếu nguồn KHÔNG đổi từ lần ingest trước (ledger hash).
-    KHÔNG sửa nguồn raw. Trả {page, action, source}.
+    `verify=True` (WiCER, opt-in): probe→chấm→pin fact bị mất→recompile (≤2 vòng) chống mất fact;
+    tốn thêm 2–5 LLM call/nguồn nên mặc định TẮT. KHÔNG sửa nguồn raw. Trả {page, action, source}.
     """
     import json
 
-    from . import llm
-
     src = load_note(source)
-    title = page_title or src.title.replace("_", " ")
+    title = safe_title(page_title or src.title.replace("_", " "))
     page_file = wiki_dir(vault) / f"{title}.md"
 
     # Ledger: bỏ qua nếu nguồn chưa đổi + trang đích đã tồn tại → không gọi LLM.
@@ -492,16 +635,12 @@ def ingest(
         return {"page": str(page_file), "action": "skipped", "source": src.title}
 
     existing = page_file.read_text(encoding="utf-8") if page_file.exists() else ""
-    prompt = (
-        "Bạn là người bảo trì wiki. Tổng hợp nguồn dưới đây vào trang wiki concept "
-        "(tiếng Việt diễn giải, giữ thuật ngữ tiếng Anh). Nếu đã có nội dung cũ, TÍCH HỢP "
-        "thêm chứ đừng xoá; gắn cờ '> ⚠️ Mâu thuẫn:' nếu nguồn mới trái với claim cũ.\n\n"
-        f"# Trang hiện tại ({title})\n{existing or '(chưa có)'}\n\n"
-        f"# Nguồn raw: {src.title}\n{src.body[:3000]}\n\n"
-        "Trả về DUY NHẤT body markdown của trang (không frontmatter)."
-    )
+    vinfo: dict | None = None
     try:
-        body = llm.complete(prompt).strip()
+        if verify:
+            body, vinfo = _compile_verified(title, existing, src)
+        else:
+            body = _compile_body(title, existing, src, [])
     except Exception as e:  # noqa: BLE001
         return {"page": str(page_file), "action": "failed", "error": str(e)}
 
@@ -512,16 +651,22 @@ def ingest(
         ledger_file.write_text(json.dumps(ledger), encoding="utf-8")
     except OSError:
         pass
-    log_event(vault, "ingest", src.title, f"→ [[{title}]] ({res['action']})")
+    detail = f"→ [[{title}]] ({res['action']})"
+    if vinfo:
+        detail += f" · verify {vinfo['iters']} vòng, pin {len(vinfo['pinned'])} fact"
+        res["verify"] = vinfo
+    log_event(vault, "ingest", src.title, detail)
     res["source"] = src.title
     return res
 
 
-def ingest_folder(vault: str | Path, folder: str, *, force: bool = False) -> dict:
+def ingest_folder(
+    vault: str | Path, folder: str, *, force: bool = False, verify: bool = False
+) -> dict:
     """Batch ingest mọi note raw trong 1 thư mục. Bỏ qua nguồn chưa đổi (tiết kiệm token)."""
     target = (Path(vault) / folder).resolve()
     notes = [n for n in all_notes_outside_wiki(vault) if target in n.path.resolve().parents]
-    results = [ingest(vault, n.path, force=force) for n in notes]
+    results = [ingest(vault, n.path, force=force, verify=verify) for n in notes]
     ok = [r for r in results if r.get("action") not in ("failed", "skipped")]
     skipped = [r for r in results if r.get("action") == "skipped"]
     log_event(vault, "ingest", f"batch {folder}", f"{len(ok)} mới, {len(skipped)} bỏ qua")
@@ -538,8 +683,14 @@ def save_page(
     return res
 
 
-def query_context(vault: str | Path, question: str, k: int = 5) -> dict:
-    """Index-first: đọc index.md tìm trang theo summary, RỒI hybrid search → gộp."""
+def query_context(
+    vault: str | Path, question: str, k: int = 5, *, full_body: bool = False
+) -> dict:
+    """Index-first: đọc index.md tìm trang theo summary, RỒI hybrid search → gộp.
+
+    `full_body=True`: nhét cả thân trang (cắt 1500 ký tự) vào mỗi page — để LLM tổng hợp
+    đọc FULL PAGE chứ không phải snippet 200 ký tự (đúng pattern Karpathy LLM-Wiki).
+    """
     q_terms = set(_tok(question))
     # 1. Index-first: quét dòng catalog "[[Trang]] — summary" khớp từ khoá.
     index_matches: list[str] = []
@@ -556,11 +707,18 @@ def query_context(vault: str | Path, question: str, k: int = 5) -> dict:
     ordered = index_matches + [t for t in hit_titles if t not in index_matches]
     log_event(vault, "query", question[:80])
     snip = {h.title: h.snippet for h in hits}
+    pages: list[dict] = []
+    for t in ordered[:k]:
+        entry = {"title": t, "snippet": snip.get(t, "")}
+        if full_body:
+            pf = wiki_dir(vault) / f"{t}.md"
+            entry["body"] = load_note(pf).body[:1500] if pf.exists() else snip.get(t, "")
+        pages.append(entry)
     return {
         "question": question,
         "found": bool(ordered),
         "index_matches": index_matches,
-        "pages": [{"title": t, "snippet": snip.get(t, "")} for t in ordered[:k]],
+        "pages": pages,
     }
 
 
@@ -569,7 +727,7 @@ def answer(vault: str | Path, question: str, k: int = 5) -> dict:
 
     Tiêm persona ('AI của [Tên]'). Fallback: trả pages nếu LLM lỗi/không cấu hình.
     """
-    res = query_context(vault, question, k=k)
+    res = query_context(vault, question, k=k, full_body=True)
     pages = res["pages"]
     if not pages:
         return {"answer": None, "pages": [], "found": False}
@@ -577,7 +735,7 @@ def answer(vault: str | Path, question: str, k: int = 5) -> dict:
     from . import llm
 
     persona = load_persona(vault)
-    src = "\n\n".join(f"## {p['title']}\n{p['snippet']}" for p in pages)
+    src = "\n\n".join(f"## {p['title']}\n{p.get('body') or p['snippet']}" for p in pages)
     prompt = (
         (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
         + "Dựa CHỈ trên các trang wiki dưới đây, trả lời câu hỏi (tiếng Việt), kèm trích "

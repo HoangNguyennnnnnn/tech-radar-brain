@@ -183,6 +183,10 @@ def wiki_ingest(
     title: str = typer.Option("", "--title", help="Tên trang wiki đích"),
     folder: str = typer.Option("", "--folder", help="Batch: ingest mọi note raw trong thư mục"),
     force: bool = typer.Option(False, "--force", help="Ingest lại cả nguồn không đổi (bỏ ledger)"),
+    verify: bool = typer.Option(
+        False, "--verify",
+        help="WiCER: probe→pin fact bị mất→recompile chống mất fact (tốn thêm token)",
+    ),
 ) -> None:
     """Nguồn raw → LLM tổng hợp → trang wiki + index + log (cần LLM). 1 note hoặc --folder."""
     from . import wiki
@@ -190,7 +194,7 @@ def wiki_ingest(
     vault = get_settings().vault_path
     if folder:
         with console.status(f"Batch ingest {folder}..."):
-            res = wiki.ingest_folder(vault, folder, force=force)
+            res = wiki.ingest_folder(vault, folder, force=force, verify=verify)
         console.print(f"[green]✓ {res['ingested']} mới, {res['skipped']} bỏ qua "
                       f"(chưa đổi)/{res['total']} note[/]")
         return
@@ -198,14 +202,16 @@ def wiki_ingest(
         console.print("[red]Cần <source> hoặc --folder.[/]")
         raise typer.Exit(1)
     with console.status("Đang tổng hợp vào wiki..."):
-        res = wiki.ingest(vault, source, page_title=title or None, force=force)
+        res = wiki.ingest(vault, source, page_title=title or None, force=force, verify=verify)
     if res.get("action") == "skipped":
         console.print("[dim]Bỏ qua: nguồn chưa đổi từ lần ingest trước (--force để ép).[/]")
         return
     if res.get("action") == "failed":
         console.print(f"[red]Ingest lỗi: {res.get('error')}[/]")
         raise typer.Exit(1)
-    console.print(f"[green]✓ {res['action']}: {res['page']}[/] (nguồn: {res['source']})")
+    v = res.get("verify")
+    vmsg = f" · verify {v['iters']} vòng, pin {len(v['pinned'])} fact" if v else ""
+    console.print(f"[green]✓ {res['action']}: {res['page']}[/] (nguồn: {res['source']}){vmsg}")
 
 
 @wiki_app.command("query")

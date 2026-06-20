@@ -23,6 +23,13 @@ def test_log_event_and_recent(tmp_path: Path):
     assert heads[0].startswith("## [") and "ingest | Knowledge Graph" in heads[0]
 
 
+def test_tok_keeps_unicode_multilingual():
+    # BM25 tokenizer phải giữ tiếng Việt (dấu) + tiếng Nhật, không chặt cụt thành ASCII.
+    toks = wiki._tok("Trí tuệ nhân tạo")
+    assert "trí" in toks and "tuệ" in toks          # không bị cắt thành 'tr'/'tu'
+    assert wiki._tok("検索拡張生成")                  # tiếng Nhật → có token, không rỗng
+
+
 def test_search_bm25(tmp_path: Path):
     _page(tmp_path, "GraphRAG", "GraphRAG combines knowledge graph and retrieval generation.")
     _page(tmp_path, "PageRank", "PageRank ranks pages by link importance for search engines.")
@@ -39,6 +46,15 @@ def test_rebuild_index(tmp_path: Path):
     assert "3 nguồn" in text
 
 
+def test_index_summary_is_prose_not_title_echo(tmp_path: Path):
+    # Summary trong index phải là CÂU prose đầu, KHÔNG lặp lại tiêu đề (H1).
+    _page(tmp_path, "GraphRAG", "Kỹ thuật kết hợp knowledge graph với retrieval generation.")
+    text = wiki.rebuild_index(tmp_path)
+    line = next(ln for ln in text.splitlines() if "[[GraphRAG]]" in ln)
+    assert "Kỹ thuật kết hợp" in line          # có câu mô tả thật
+    assert line.strip() != "- [[GraphRAG]] — GraphRAG"   # không phải chỉ echo tên
+
+
 def test_lint_detects_orphan_and_broken(tmp_path: Path):
     # A links to B (exists) and to Ghost (missing). B has no inbound except from A.
     _page(tmp_path, "A", "See [[B]] and [[Ghost]].")
@@ -48,6 +64,17 @@ def test_lint_detects_orphan_and_broken(tmp_path: Path):
     assert any("Ghost" in x for x in rep.broken_links)
     assert "A" in rep.orphans          # A has no inbound link
     assert "B" not in rep.orphans      # B is linked from A
+
+
+def test_lint_flags_unreviewed_writeback(tmp_path: Path):
+    # type=note (LLM tự viết) + draft → cần review. concept draft / note evergreen → bỏ qua.
+    wiki.write_page(tmp_path, "Câu trả lời tự lưu", "Nội dung LLM viết.", page_type="note")
+    wiki.write_page(tmp_path, "Khái niệm nguồn", "Từ nguồn.", page_type="concept")
+    wiki.write_page(tmp_path, "Đã duyệt", "Đã đọc.", page_type="note", status="evergreen")
+    rep = wiki.lint(tmp_path)
+    assert "Câu trả lời tự lưu" in rep.unreviewed_writeback
+    assert "Khái niệm nguồn" not in rep.unreviewed_writeback   # concept = nạp-từ-nguồn, khác
+    assert "Đã duyệt" not in rep.unreviewed_writeback          # đã promote evergreen
 
 
 def test_lint_missing_xref(tmp_path: Path):
@@ -119,6 +146,34 @@ def test_embed_cached_reuses(tmp_path: Path, monkeypatch):
     assert calls["n"] == 3
 
 
+def test_embed_cache_keyed_by_model(tmp_path: Path, monkeypatch):
+    # Đổi SB_EMBEDDING_MODEL → KHÔNG được tái dùng vector model cũ (khác số chiều → hỏng).
+    import secondbrain.embeddings as emb
+
+    calls = {"n": 0}
+
+    def fake_embed(texts, **kw):
+        calls["n"] += len(texts)
+        return [[1.0] for _ in texts]
+
+    monkeypatch.setattr(emb, "embed", fake_embed)
+    cache = tmp_path / ".embcache.json"
+
+    class S1:
+        embedding_model = "model-A"
+
+    monkeypatch.setattr(emb, "get_settings", lambda: S1)
+    emb.embed_cached(["x"], cache)
+    assert calls["n"] == 1
+
+    class S2:
+        embedding_model = "model-B"
+
+    monkeypatch.setattr(emb, "get_settings", lambda: S2)
+    emb.embed_cached(["x"], cache)                     # cùng text, khác model → embed lại
+    assert calls["n"] == 2
+
+
 def test_answer_synthesize_and_fallback(tmp_path: Path, monkeypatch):
     _page(tmp_path, "RAG", "Retrieval augmented generation nối LLM với nguồn ngoài.")
     import secondbrain.llm as llm
@@ -133,6 +188,123 @@ def test_answer_synthesize_and_fallback(tmp_path: Path, monkeypatch):
     monkeypatch.setattr(llm, "complete", boom)
     res2 = wiki.answer(tmp_path, "RAG là gì")
     assert res2["answer"] is None and res2["pages"]   # fallback trả pages
+
+
+def test_ingest_strips_double_frontmatter(tmp_path: Path, monkeypatch):
+    raw = tmp_path / "00_Inbox"
+    raw.mkdir(parents=True, exist_ok=True)
+    src = raw / "s.md"
+    src.write_text("---\ntags: []\n---\n# S\n\nnội dung nguồn", encoding="utf-8")
+    import secondbrain.llm as llm
+
+    # LLM lỡ trả kèm frontmatter dù bị cấm → ingest phải bóc, không để frontmatter kép.
+    monkeypatch.setattr(
+        llm, "complete", lambda p: "---\ntype: bịa\n---\n# Trang\n\nThân bài đã tổng hợp."
+    )
+    res = wiki.ingest(tmp_path, src)
+    raw_text = Path(res["page"]).read_text(encoding="utf-8")
+    assert raw_text.count("---") == 2          # chỉ 1 khối frontmatter (mở + đóng)
+    assert "type: bịa" not in raw_text         # frontmatter LLM bịa đã bị bóc
+    loaded = wiki.load_note(Path(res["page"]))
+    assert loaded.meta.get("type") == "concept" and "Thân bài" in loaded.body
+
+
+def test_ingest_verify_recovers_lost_fact(tmp_path: Path, monkeypatch):
+    # WiCER: blind compile làm RỚT fact → probe phát hiện → pin → recompile phục hồi.
+    raw = tmp_path / "00_Inbox"
+    raw.mkdir(parents=True, exist_ok=True)
+    src = raw / "vn.md"
+    src.write_text("---\ntags: []\n---\n# VN\n\nThủ đô Việt Nam là Hà Nội.", encoding="utf-8")
+    import secondbrain.llm as llm
+
+    def fake(prompt):
+        if "Sinh 1 câu hỏi kiểm tra" in prompt:          # probe
+            return "Thủ đô Việt Nam là gì?"
+        if "Chấm điểm" in prompt:                          # judge: đủ fact thì 5, thiếu thì 1
+            return "5" if "Hà Nội" in prompt else "1"
+        if "Fact nào bị thiếu" in prompt:                  # diagnose
+            return "- Thủ đô Việt Nam là Hà Nội"
+        if "BẮT BUỘC giữ" in prompt:                       # recompile (có pin)
+            return "# Việt Nam\n\nQuốc gia Đông Nam Á. Thủ đô là Hà Nội."
+        return "# Việt Nam\n\nQuốc gia Đông Nam Á."        # blind compile (thiếu fact)
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.ingest(tmp_path, src, verify=True)
+    page = Path(res["page"]).read_text(encoding="utf-8")
+    assert "Hà Nội" in page                                # fact bị mất đã phục hồi
+    assert res["verify"]["iters"] == 1 and res["verify"]["pinned"]
+    assert res["verify"]["scores"] == [1, 5]               # trượt → pin → đạt
+
+
+def test_safe_title_sanitizes_illegal_chars(tmp_path: Path):
+    # Ký tự cấm Windows phải bị thay, Unicode (tiếng Việt) giữ nguyên.
+    assert wiki.safe_title("RAG: A Survey") == "RAG- A Survey"
+    assert wiki.safe_title('a/b\\c:d*e?f"g|h<i>j') == "a-b-c-d-e-f-g-h-i-j"
+    assert wiki.safe_title("  Trí tuệ nhân tạo  ") == "Trí tuệ nhân tạo"
+    assert wiki.safe_title("trailing...") == "trailing"
+    assert wiki.safe_title("CON").startswith("_")     # reserved device name
+    assert wiki.safe_title("") == "untitled"
+
+
+def test_write_page_sanitizes_title_no_crash(tmp_path: Path):
+    # Title có ':' '/' '|' từng làm OSError trên Windows → giờ phải ghi được + link khớp file.
+    res = wiki.write_page(tmp_path, "GPT-4o: Vision/Audio | Notes", "thân bài")
+    assert res["action"] == "created"
+    assert res["title"] == "GPT-4o- Vision-Audio - Notes"      # title trả về = đã sanitize
+    assert (tmp_path / "_Wiki" / f"{res['title']}.md").exists()  # filename khớp [[wikilink]]
+
+
+def test_query_context_full_body_returns_page_body(tmp_path: Path):
+    long_body = "Khởi đầu. " + "nội dung dài " * 60      # > 200 ký tự
+    _page(tmp_path, "RAG", long_body)
+    wiki.rebuild_index(tmp_path)
+    res = wiki.query_context(tmp_path, "nội dung dài", k=3, full_body=True)
+    body = res["pages"][0]["body"]
+    assert len(body) > 200 and "nội dung dài" in body        # full page, không phải snippet 200
+
+
+def test_answer_feeds_full_page_not_snippet(tmp_path: Path, monkeypatch):
+    # Câu khác biệt nằm SAU mốc 200 ký tự → chỉ lọt vào prompt nếu answer đọc full body.
+    tail = "ĐIỂM_MẤU_CHỐT_CUỐI_TRANG"
+    _page(tmp_path, "RAG", "mở đầu " * 50 + tail)
+    wiki.rebuild_index(tmp_path)
+    import secondbrain.llm as llm
+
+    captured = {}
+
+    def cap(prompt):
+        captured["p"] = prompt
+        return "trả lời [[RAG]]"
+
+    monkeypatch.setattr(llm, "complete", cap)
+    res = wiki.answer(tmp_path, "RAG")
+    assert res["found"] and tail in captured["p"]            # full page tới được LLM
+
+
+def test_wiki_and_link_caches_do_not_thrash(tmp_path: Path, monkeypatch):
+    # Regression: link cache và wiki cache TÁCH file → gọi find_related KHÔNG xoá vector wiki.
+    _page(tmp_path, "GraphRAG", "graph retrieval augmented generation " * 20)
+    raw = tmp_path / "00_Inbox"
+    raw.mkdir(parents=True, exist_ok=True)
+    (raw / "n.md").write_text("---\ntags: []\n---\n# N\n\nmột note raw bất kỳ", encoding="utf-8")
+
+    import secondbrain.embeddings as emb
+
+    calls = {"n": 0}
+
+    def counting(texts, **kw):
+        calls["n"] += len(texts)
+        return [[float(len(t)), 1.0] for t in texts]
+
+    monkeypatch.setattr(emb, "embed", counting)
+    from secondbrain import linking, vault_io
+
+    wiki.search(tmp_path, "graph retrieval", k=3)            # embed trang wiki + query
+    note = vault_io.load_note(raw / "n.md")
+    linking.find_related(note, tmp_path)                     # KHÔNG được evict cache wiki
+    before = calls["n"]
+    wiki.search(tmp_path, "graph retrieval", k=3)            # trang wiki vẫn cached
+    assert calls["n"] == before + 1                          # +1 = chỉ embed lại query, 0 trang
 
 
 def test_all_notes_outside_wiki(tmp_path: Path):

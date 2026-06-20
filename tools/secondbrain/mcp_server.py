@@ -72,7 +72,7 @@ _TOOLS = [
     {
         "name": "save_learning",
         "description": (
-            "Lưu Q&A vào vault thành Learning Note + tự gắn [[wikilink]]. "
+            "Lưu Q&A thành trang note trong _Wiki/ (LLM-owned) + tự gắn [[wikilink]]. "
             "Gọi sau khi trả lời câu hỏi technical để kiến thức không bị mất."
         ),
         "inputSchema": {
@@ -254,9 +254,9 @@ class MCPServer:
         if persona:
             context.append(f"# Hồ sơ chủ nhân (persona)\n\n{persona}")
         try:
-            res = wiki.query_context(self.vault_path, query, k=top_k)
+            res = wiki.query_context(self.vault_path, query, k=top_k, full_body=True)
             for p in res.get("pages", []):
-                context.append(f"# {p['title']}\n\n{p.get('snippet', '')}")
+                context.append(f"# {p['title']}\n\n{p.get('body') or p.get('snippet', '')}")
                 entities.append(p["title"])
             if not entities:                      # wiki chưa có trang liên quan → quét note raw
                 ctx, entities = self._raw_keyword_search(query, top_k)
@@ -296,6 +296,10 @@ class MCPServer:
             note_path = self.vault_path / "00_Inbox" / f"auto_{timestamp}.md"
         else:
             note_path = self.vault_path / note_path
+        # Guardrail: chặn path-traversal — KHÔNG cho ghi ra ngoài vault (../../etc...).
+        base = self.vault_path.resolve()
+        if base != note_path.resolve() and base not in note_path.resolve().parents:
+            return {"status": "rejected", "reason": "path ngoài vault", "path": str(note_path)}
         note_path.parent.mkdir(parents=True, exist_ok=True)
         status = "created" if not note_path.exists() else "updated"
         note_path.write_text(content, encoding="utf-8")
@@ -311,36 +315,35 @@ class MCPServer:
         self, question: str, answer: str,
         tags: list[str] | None = None, title: str | None = None,
     ) -> dict:
-        """Q&A → Learning Note chuẩn schema vào 00_Inbox/ + auto-link."""
-        import re
-        import unicodedata
-        from datetime import date
+        """Q&A → trang note trong _Wiki/ (LLM-owned) + auto-link [[wikilink]].
 
-        today = date.today().isoformat()
+        Trước đây ghi vào 00_Inbox (lớp raw của user) → vi phạm guardrail 'LLM chỉ ghi _Wiki'.
+        Nay đi qua wiki.write_page: title được sanitize, index rebuild, log ghi nhận.
+        """
+        from . import wiki
+
         if not title:
             first_line = question.strip().splitlines()[0][:80] if question.strip() else ""
             title = first_line or "Learning Note"
-        resolved_tags = tags or ["type/learning"]
+        resolved_tags = list(tags) if tags else []
         if "type/learning" not in resolved_tags:
-            resolved_tags = ["type/learning"] + resolved_tags
-        content = "\n".join([
-            "---", f"created: {today}", f"tags: [{', '.join(resolved_tags)}]",
-            "status: draft", "confidence: medium", "---", "",
+            resolved_tags = ["type/learning", *resolved_tags]
+        body = "\n".join([
             f"# {title}", "", "## Câu hỏi", "", question.strip(), "",
-            "## Kiến thức", "", answer.strip(), "",
+            "## Kiến thức", "", answer.strip(),
         ])
-        ascii_title = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode("ascii")
-        slug = re.sub(r"[^\w\s-]", "", ascii_title).strip()
-        slug = re.sub(r"\s+", "_", slug)[:50] or "learning"
-        note_path = f"00_Inbox/{today}_{slug}.md"
-
-        result = self.reflect_to_brain(content=content, note_path=note_path)
-        result["title"] = title
+        res = wiki.write_page(
+            self.vault_path, title, body, page_type="note", tags=resolved_tags
+        )
+        wiki.log_event(
+            self.vault_path, "save", res["title"], f"→ [[{res['title']}]] ({res['action']})"
+        )
+        res["path"] = str(Path(res["page"]).relative_to(self.vault_path)).replace("\\", "/")
         try:
-            result["linked_to"] = self._inject_related_links(self.vault_path / note_path)
+            res["linked_to"] = self._inject_related_links(Path(res["page"]))
         except Exception as e:
             logger.debug(f"auto-link skipped: {e}")
-        return result
+        return res
 
     def _inject_related_links(self, note_path: Path, max_links: int = 5) -> list[str]:
         """Thêm mục '## Liên quan' với [[wikilink]] tới note 'strong' (cosine, 0 LLM)."""
@@ -414,6 +417,7 @@ class MCPServer:
             "missing_xrefs": rep.missing_xrefs,
             "missing_pages": rep.missing_pages,
             "contradictions": rep.contradictions,
+            "unreviewed_writeback": rep.unreviewed_writeback,
         }
 
     def capture_from_url(self, url: str) -> dict:

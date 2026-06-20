@@ -67,6 +67,24 @@ def test_capture_from_url_no_save(tmp_path: Path):
     assert result.saved_path is None
 
 
+def test_capture_no_silent_overwrite(tmp_path: Path):
+    # Hai capture cùng title/ngày KHÔNG được đè nhau → file thứ 2 có hậu tố _2.
+    html = "<html><head><title>Same</title></head><body><p>v1</p></body></html>"
+    with patch("secondbrain.capture._fetch_url", return_value=html):
+        r1 = capture_from_url("https://a.com", tmp_path, save=True, noise_gate=False)
+        r2 = capture_from_url("https://b.com", tmp_path, save=True, noise_gate=False)
+    assert r1.saved_path != r2.saved_path
+    assert (tmp_path / r1.saved_path).exists() and (tmp_path / r2.saved_path).exists()
+
+
+def test_fetch_url_rejects_non_http_scheme():
+    import pytest
+    from secondbrain.capture import _fetch_url
+
+    with pytest.raises(ValueError, match="scheme"):
+        _fetch_url("file:///etc/passwd")
+
+
 # ── capture_from_commit ───────────────────────────────────────────────────────
 
 def test_capture_from_commit_creates_decision_note(tmp_path: Path):

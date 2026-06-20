@@ -94,6 +94,10 @@ def _strip_html(html: str) -> tuple[str, str]:
 
 def _fetch_url(url: str, timeout: int = 15) -> str:
     """Tải nội dung HTML từ URL (tách riêng để test mock được)."""
+    from urllib.parse import urlparse
+
+    if urlparse(url).scheme not in ("http", "https"):
+        raise ValueError(f"scheme không hỗ trợ (chỉ http/https): {url!r}")
     req = Request(url, headers={"User-Agent": _UA})
     with urlopen(req, timeout=timeout) as resp:  # noqa: S310 — URL do user cung cấp
         charset = resp.headers.get_content_charset() or "utf-8"
@@ -142,9 +146,19 @@ def _apply_noise_gate(title: str, body: str) -> str:
     return body
 
 
+def _unique_path(path: Path) -> Path:
+    """Tránh ghi đè im lặng: nếu trùng tên → thêm hậu tố _2, _3… (giữ nguồn raw an toàn)."""
+    if not path.exists():
+        return path
+    i = 2
+    while (cand := path.with_name(f"{path.stem}_{i}{path.suffix}")).exists():
+        i += 1
+    return cand
+
+
 def _save(content: str, filename: str, vault: Path) -> str:
-    """Lưu note vào 00_Inbox/. Trả về relative path."""
-    out = vault / _INBOX / filename
+    """Lưu note vào 00_Inbox/ (không ghi đè bản trùng tên). Trả về relative path."""
+    out = _unique_path(vault / _INBOX / filename)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(content, encoding="utf-8")
     return str(out.relative_to(vault)).replace("\\", "/")

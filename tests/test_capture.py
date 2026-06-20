@@ -115,13 +115,12 @@ def test_capture_from_rss_saves_items(tmp_path: Path):
 # ── capture_from_transcript ───────────────────────────────────────────────────
 
 def test_capture_from_transcript_saves_meeting(tmp_path: Path):
-    # causal extract gọi LLM → mock để tránh
-    with patch("secondbrain.causal_extractor.extract_causal_chains", return_value=[]):
-        result = capture_from_transcript(
-            "We decided to use Neo4j because of graph traversal.",
-            tmp_path,
-            title="Sprint Planning",
-        )
+    # Pivot LLM-Wiki: transcript lưu raw vào 00_Inbox, không còn causal extract (0 LLM).
+    result = capture_from_transcript(
+        "We decided to use Neo4j because of graph traversal.",
+        tmp_path,
+        title="Sprint Planning",
+    )
     assert result.saved_path is not None
     content = (tmp_path / result.saved_path).read_text(encoding="utf-8")
     assert "type/meeting" in content

@@ -1,10 +1,8 @@
-"""Second Brain tooling package (Theme 02).
+"""Second Brain tooling package (Theme 02) — pivot LLM-Wiki.
 
-Phase 0/1: config, vault_io, cli (init/validate).
-Phase 2  : tagging, linking, digest  (MVP — vòng lặp AI tổ chức).
-Phase 3  : extract, graph, community, query  (PKG + GraphRAG).
-
-Xem CLAUDE.md để biết lộ trình và task con của từng phase.
+Markdown-first: vault Obsidian + lớp wiki (_Wiki/) LLM tự bảo trì.
+Module chính: config, vault_io, llm, embeddings, linking, capture, wiki, cli, mcp_server.
+Xem vault/_Wiki/_SCHEMA.md cho workflow ingest/query/lint; CLAUDE.md cho lộ trình.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"

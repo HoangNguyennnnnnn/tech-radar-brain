@@ -1,0 +1,460 @@
+"""LLM-Wiki core (Phase 21) — ingest / query / lint trên markdown thuần, 0 Neo4j.
+
+Triết lý (Karpathy "LLM Wiki"): biên dịch kiến thức MỘT LẦN vào wiki markdown liên kết
+chéo trong `vault/_Wiki/`, giữ nó luôn cập nhật — thay vì RAG tra-cứu-lại mỗi query.
+
+Hai file điều hướng:
+  - index.md : catalog content-oriented, đọc đầu tiên khi query.
+  - log.md   : append-only chronological, prefix `## [YYYY-MM-DD] op | title`.
+
+Search local: hybrid BM25 (keyword) + cosine (embedding) trên trang wiki — đủ ở quy mô vừa.
+"""
+
+from __future__ import annotations
+
+import datetime
+import math
+import re
+from collections import Counter
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from .vault_io import Note, iter_notes, load_note, save_note
+
+WIKI_SUBDIR = "_Wiki"
+_STOP = set(
+    "the a an of to in and or is are was were be been being for on at by with as that this "
+    "it its from which who whom what when where how why his her their he she they them you "
+    "your our we i not no but if then than also more most some any all".split()
+)
+
+
+# ── đường dẫn ─────────────────────────────────────────────────────────────────
+
+def wiki_dir(vault: str | Path) -> Path:
+    return Path(vault) / WIKI_SUBDIR
+
+
+def index_path(vault: str | Path) -> Path:
+    return wiki_dir(vault) / "index.md"
+
+
+def log_path(vault: str | Path) -> Path:
+    return wiki_dir(vault) / "log.md"
+
+
+def iter_wiki_pages(vault: str | Path) -> list[Note]:
+    """Trang wiki = mọi .md trong _Wiki/ trừ index/log/_SCHEMA."""
+    wd = wiki_dir(vault)
+    if not wd.exists():
+        return []
+    skip = {"index", "log", "_schema"}
+    return [load_note(p) for p in sorted(wd.rglob("*.md")) if p.stem.lower() not in skip]
+
+
+# ── log ───────────────────────────────────────────────────────────────────────
+
+def log_event(vault: str | Path, op: str, title: str, detail: str = "") -> None:
+    """Append 1 dòng vào log.md theo format parse được bằng grep '^## \\['."""
+    today = datetime.date.today().isoformat()
+    lp = log_path(vault)
+    lp.parent.mkdir(parents=True, exist_ok=True)
+    entry = f"\n## [{today}] {op} | {title}\n"
+    if detail:
+        entry += f"{detail}\n"
+    with lp.open("a", encoding="utf-8") as f:
+        f.write(entry)
+
+
+def recent_log(vault: str | Path, n: int = 5) -> list[str]:
+    lp = log_path(vault)
+    if not lp.exists():
+        return []
+    heads = [ln for ln in lp.read_text(encoding="utf-8").splitlines() if ln.startswith("## [")]
+    return heads[-n:]
+
+
+# ── search (BM25 + cosine hybrid) ─────────────────────────────────────────────
+
+def _tok(text: str) -> list[str]:
+    return [w for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) > 1 and w not in _STOP]
+
+
+@dataclass
+class SearchHit:
+    title: str
+    path: str
+    score: float
+    snippet: str
+
+
+def _emb_text(p: Note) -> str:
+    return f"{p.title}\n{p.body[:500]}"
+
+
+def _page_vectors(vault: str | Path, pages: list[Note]) -> list[list[float]]:
+    """Vector embedding cho trang wiki, cache trên đĩa theo hash nội dung.
+
+    Chỉ embed trang MỚI/ĐỔI (hash miss) → search steady-state chỉ embed query.
+    Cache: `_Wiki/.embcache.json` (derived, gitignored).
+    """
+    import hashlib
+    import json
+
+    from . import embeddings
+
+    cache_file = wiki_dir(vault) / ".embcache.json"
+    cache: dict[str, list[float]] = {}
+    if cache_file.exists():
+        try:
+            cache = json.loads(cache_file.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            cache = {}
+
+    texts = [_emb_text(p) for p in pages]
+    hashes = [hashlib.sha1(t.encode("utf-8")).hexdigest() for t in texts]
+    miss = [i for i, h in enumerate(hashes) if h not in cache]
+    if miss:
+        new_vecs = embeddings.embed([texts[i] for i in miss])
+        for i, v in zip(miss, new_vecs, strict=False):
+            cache[hashes[i]] = [float(x) for x in v]
+        keep = set(hashes)                      # prune entry của trang đã xoá/đổi
+        cache = {h: cache[h] for h in cache if h in keep}
+        try:
+            cache_file.write_text(json.dumps(cache), encoding="utf-8")
+        except OSError:
+            pass
+    return [cache[h] for h in hashes]
+
+
+def search(
+    vault: str | Path, query: str, k: int = 5, *, use_vector: bool = True
+) -> list[SearchHit]:
+    """Hybrid BM25 + cosine trên trang wiki. Fallback BM25-only nếu embedding lỗi."""
+    pages = iter_wiki_pages(vault)
+    if not pages:
+        return []
+
+    docs = [_tok(f"{p.title} {p.body}") for p in pages]
+    n = len(pages)
+    avgdl = sum(len(d) for d in docs) / n or 1.0
+    df: Counter = Counter()
+    for d in docs:
+        df.update(set(d))
+    idf = {t: math.log((n - c + 0.5) / (c + 0.5) + 1) for t, c in df.items()}
+    q_terms = _tok(query)
+
+    k1, b = 1.5, 0.75
+    bm25 = []
+    for d in docs:
+        tf = Counter(d)
+        s = sum(
+            idf.get(t, 0.0) * (tf[t] * (k1 + 1)) / (tf[t] + k1 * (1 - b + b * len(d) / avgdl))
+            for t in q_terms
+        )
+        bm25.append(s)
+
+    cos = [0.0] * n
+    if use_vector:
+        try:
+            from . import embeddings
+
+            page_vecs = _page_vectors(vault, pages)          # cache đĩa, chỉ embed trang mới
+            qv = embeddings.embed([query])[0]                 # chỉ embed query mỗi lần hỏi
+            cos = [embeddings.cosine(v, qv) for v in page_vecs]
+        except Exception:  # noqa: BLE001 — offline / no model → BM25-only
+            cos = [0.0] * n
+
+    def _norm(xs: list[float]) -> list[float]:
+        lo, hi = min(xs), max(xs)
+        return [(x - lo) / (hi - lo) if hi > lo else 0.0 for x in xs]
+
+    bn, cn = _norm(bm25), _norm(cos)
+    ranked = sorted(
+        range(n), key=lambda i: 0.5 * cn[i] + 0.5 * bn[i], reverse=True
+    )[:k]
+    hits: list[SearchHit] = []
+    for i in ranked:
+        if bm25[i] == 0 and cos[i] == 0:
+            continue
+        body = pages[i].body.strip().replace("\n", " ")
+        hits.append(
+            SearchHit(
+                title=pages[i].title,
+                path=str(pages[i].path),
+                score=round(0.5 * cn[i] + 0.5 * bn[i], 4),
+                snippet=body[:200],
+            )
+        )
+    return hits
+
+
+# ── index ─────────────────────────────────────────────────────────────────────
+
+def rebuild_index(vault: str | Path, *, apply: bool = True) -> str:
+    """Sinh lại index.md từ frontmatter mọi trang wiki, gom theo `type`."""
+    pages = iter_wiki_pages(vault)
+    by_type: dict[str, list[Note]] = {}
+    for p in pages:
+        by_type.setdefault(str(p.meta.get("type", "concept")), []).append(p)
+
+    today = datetime.date.today().isoformat()
+    lines = [
+        "---",
+        "type: moc",
+        f"updated: {today}",
+        "---",
+        "",
+        "# Index — Catalog wiki",
+        "",
+        f"> {len(pages)} trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.",
+        "",
+    ]
+    labels = {
+        "concept": "Concepts", "entity": "Entities",
+        "source": "Source summaries", "moc": "Maps",
+    }
+    for t in sorted(by_type):
+        lines.append(f"## {labels.get(t, t.capitalize())}")
+        lines.append("")
+        for p in sorted(by_type[t], key=lambda x: x.title.lower()):
+            summary = (p.body.strip().split("\n", 1)[0] or "").lstrip("# ").strip()[:90]
+            sc = p.meta.get("source_count")
+            meta = f" · {sc} nguồn" if sc else ""
+            lines.append(f"- [[{p.title}]] — {summary}{meta}")
+        lines.append("")
+
+    text = "\n".join(lines)
+    if apply:
+        ip = index_path(vault)
+        ip.parent.mkdir(parents=True, exist_ok=True)
+        ip.write_text(text, encoding="utf-8")
+    return text
+
+
+# ── lint ──────────────────────────────────────────────────────────────────────
+
+@dataclass
+class LintReport:
+    total_pages: int = 0
+    orphans: list[str] = field(default_factory=list)        # không có inbound link
+    broken_links: list[str] = field(default_factory=list)   # [[X]] tới trang không tồn tại
+    stale: list[str] = field(default_factory=list)          # updated quá cũ
+    missing_frontmatter: list[str] = field(default_factory=list)
+    missing_xrefs: list[str] = field(default_factory=list)  # A nhắc tên B nhưng chưa [[link]]
+    missing_pages: list[str] = field(default_factory=list)   # khái niệm nhắc nhiều, chưa có trang
+    contradictions: list[str] = field(default_factory=list)  # trang có cờ ⚠️ Mâu thuẫn chưa xử lý
+
+    def to_text(self) -> str:
+        out = [f"Lint wiki: {self.total_pages} trang"]
+        for label, items in (
+            ("⚠️ Mâu thuẫn chưa giải quyết", self.contradictions),
+            ("Orphan (không inbound link)", self.orphans),
+            ("Broken link [[...]]", self.broken_links),
+            ("Stale (updated cũ)", self.stale),
+            ("Thiếu frontmatter type/updated", self.missing_frontmatter),
+            ("Thiếu cross-ref (nhắc tên, chưa link)", self.missing_xrefs),
+            ("Khái niệm nên có trang riêng", self.missing_pages),
+        ):
+            out.append(f"  {label}: {len(items)}")
+            out.extend(f"    - {x}" for x in items[:15])
+        return "\n".join(out)
+
+
+def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
+    pages = iter_wiki_pages(vault)
+    titles = {p.title for p in pages}
+    # Link tới nguồn raw (ngoài _Wiki) là HỢP LỆ — chỉ broken nếu không tồn tại ở đâu cả.
+    all_titles = titles | {n.title for n in all_notes_outside_wiki(vault)}
+    inbound: Counter = Counter()
+    rep = LintReport(total_pages=len(pages))
+    today = datetime.date.today()
+    # Đếm broken-link target theo số trang trỏ tới → khái niệm nhắc nhiều nhưng chưa có trang.
+    broken_by: Counter = Counter()
+
+    # Tên trang dùng để dò "nhắc tới": tên hiển thị ≥ 4 ký tự, regex word-boundary.
+    mentionable = {p.title: p.title.replace("_", " ") for p in pages if len(p.title) >= 4}
+
+    for p in pages:
+        link_targets = {t.split("|")[0].strip() for t in p.wikilinks}
+        for t in link_targets:
+            if t in titles and t != p.title:
+                inbound[t] += 1
+            elif t not in all_titles:
+                rep.broken_links.append(f"{p.title} → [[{t}]]")
+                broken_by[t] += 1
+        if not p.meta.get("type") or not p.meta.get("updated"):
+            rep.missing_frontmatter.append(p.title)
+        if "Mâu thuẫn" in p.body:
+            rep.contradictions.append(p.title)
+        upd = str(p.meta.get("updated", ""))
+        try:
+            d = datetime.date.fromisoformat(upd[:10])
+            if (today - d).days > stale_days:
+                rep.stale.append(f"{p.title} (updated {upd})")
+        except (ValueError, TypeError):
+            pass
+
+        # Missing cross-ref: body nhắc tên trang khác (text thường) mà chưa [[link]] tới.
+        body_lower = p.body.lower()
+        for other_slug, other_disp in mentionable.items():
+            if other_slug == p.title or other_slug in link_targets:
+                continue
+            if re.search(rf"\b{re.escape(other_disp.lower())}\b", body_lower):
+                rep.missing_xrefs.append(f"{p.title} nhắc '{other_disp}' → nên [[{other_slug}]]")
+
+    rep.orphans = [p.title for p in pages if inbound[p.title] == 0 and p.meta.get("type") != "moc"]
+    rep.missing_pages = [f"{t} ({c} trang trỏ tới)" for t, c in broken_by.most_common() if c >= 2]
+    return rep
+
+
+# ── write / ingest / save ─────────────────────────────────────────────────────
+
+def write_page(
+    vault: str | Path,
+    title: str,
+    body: str,
+    *,
+    sources: list[str] | None = None,
+    page_type: str = "concept",
+    tags: list[str] | None = None,
+    status: str = "draft",
+) -> dict:
+    """Ghi/cập nhật 1 trang wiki + rebuild index. Dùng chung cho ingest & save_page.
+
+    KHÔNG gọi LLM. Trả {page, action}.
+    """
+    page_file = wiki_dir(vault) / f"{title}.md"
+    action = "updated" if page_file.exists() else "created"
+    note = Note(
+        path=page_file,
+        meta={
+            "type": page_type,
+            "tags": tags or [f"type/{page_type}"],
+            "sources": sources or [],
+            "updated": datetime.date.today().isoformat(),
+            "status": status,
+            "source_count": len(sources or []),
+        },
+        body=body if body.lstrip().startswith("#") else f"# {title}\n\n{body}",
+    )
+    save_note(note)
+    rebuild_index(vault)
+    return {"page": str(page_file), "action": action, "title": title}
+
+
+def _ingest_ledger(vault: str | Path) -> Path:
+    return wiki_dir(vault) / ".ingest_ledger.json"
+
+
+def _src_hash(src: Note) -> str:
+    import hashlib
+
+    return hashlib.sha1(src.body.encode("utf-8")).hexdigest()
+
+
+def ingest(
+    vault: str | Path, source: str | Path, *, page_title: str | None = None, force: bool = False
+) -> dict:
+    """Đọc 1 nguồn raw → LLM tổng hợp → ghi/cập nhật trang concept → index → log.
+
+    Tiết kiệm token: bỏ qua (0 LLM call) nếu nguồn KHÔNG đổi từ lần ingest trước (ledger hash).
+    KHÔNG sửa nguồn raw. Trả {page, action, source}.
+    """
+    import json
+
+    from . import llm
+
+    src = load_note(source)
+    title = page_title or src.title.replace("_", " ")
+    page_file = wiki_dir(vault) / f"{title}.md"
+
+    # Ledger: bỏ qua nếu nguồn chưa đổi + trang đích đã tồn tại → không gọi LLM.
+    ledger_file = _ingest_ledger(vault)
+    ledger: dict[str, str] = {}
+    if ledger_file.exists():
+        try:
+            ledger = json.loads(ledger_file.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            ledger = {}
+    h = _src_hash(src)
+    if not force and ledger.get(str(src.path)) == h and page_file.exists():
+        return {"page": str(page_file), "action": "skipped", "source": src.title}
+
+    existing = page_file.read_text(encoding="utf-8") if page_file.exists() else ""
+    prompt = (
+        "Bạn là người bảo trì wiki. Tổng hợp nguồn dưới đây vào trang wiki concept "
+        "(tiếng Việt diễn giải, giữ thuật ngữ tiếng Anh). Nếu đã có nội dung cũ, TÍCH HỢP "
+        "thêm chứ đừng xoá; gắn cờ '> ⚠️ Mâu thuẫn:' nếu nguồn mới trái với claim cũ.\n\n"
+        f"# Trang hiện tại ({title})\n{existing or '(chưa có)'}\n\n"
+        f"# Nguồn raw: {src.title}\n{src.body[:3000]}\n\n"
+        "Trả về DUY NHẤT body markdown của trang (không frontmatter)."
+    )
+    try:
+        body = llm.complete(prompt).strip()
+    except Exception as e:  # noqa: BLE001
+        return {"page": str(page_file), "action": "failed", "error": str(e)}
+
+    src_link = f"[[{src.title}|{src.title.replace('_', ' ')}]]"
+    res = write_page(vault, title, body, sources=[src_link], page_type="concept")
+    ledger[str(src.path)] = h                  # ghi nhận đã ingest hash này (tiết kiệm lần sau)
+    try:
+        ledger_file.write_text(json.dumps(ledger), encoding="utf-8")
+    except OSError:
+        pass
+    log_event(vault, "ingest", src.title, f"→ [[{title}]] ({res['action']})")
+    res["source"] = src.title
+    return res
+
+
+def ingest_folder(vault: str | Path, folder: str, *, force: bool = False) -> dict:
+    """Batch ingest mọi note raw trong 1 thư mục. Bỏ qua nguồn chưa đổi (tiết kiệm token)."""
+    target = (Path(vault) / folder).resolve()
+    notes = [n for n in all_notes_outside_wiki(vault) if target in n.path.resolve().parents]
+    results = [ingest(vault, n.path, force=force) for n in notes]
+    ok = [r for r in results if r.get("action") not in ("failed", "skipped")]
+    skipped = [r for r in results if r.get("action") == "skipped"]
+    log_event(vault, "ingest", f"batch {folder}", f"{len(ok)} mới, {len(skipped)} bỏ qua")
+    return {"folder": folder, "total": len(notes), "ingested": len(ok),
+            "skipped": len(skipped), "results": results}
+
+
+def save_page(
+    vault: str | Path, title: str, body: str, *, sources: list[str] | None = None
+) -> dict:
+    """Query → file back: lưu câu trả lời/phân tích thành trang wiki mới (compounding)."""
+    res = write_page(vault, title, body, sources=sources, page_type="note")
+    log_event(vault, "save", title, f"→ [[{title}]] ({res['action']})")
+    return res
+
+
+def query_context(vault: str | Path, question: str, k: int = 5) -> dict:
+    """Index-first: đọc index.md tìm trang theo summary, RỒI hybrid search → gộp."""
+    q_terms = set(_tok(question))
+    # 1. Index-first: quét dòng catalog "[[Trang]] — summary" khớp từ khoá.
+    index_matches: list[str] = []
+    ip = index_path(vault)
+    if ip.exists():
+        for line in ip.read_text(encoding="utf-8").splitlines():
+            m = re.match(r"- \[\[([^\]|]+)", line.strip())
+            if m and q_terms & set(_tok(line)):
+                index_matches.append(m.group(1))
+    # 2. Hybrid search trên nội dung trang.
+    hits = search(vault, question, k=k)
+    hit_titles = [h.title for h in hits]
+    # Gộp: trang index khớp mà search bỏ sót → thêm vào đầu.
+    ordered = index_matches + [t for t in hit_titles if t not in index_matches]
+    log_event(vault, "query", question[:80])
+    snip = {h.title: h.snippet for h in hits}
+    return {
+        "question": question,
+        "found": bool(ordered),
+        "index_matches": index_matches,
+        "pages": [{"title": t, "snippet": snip.get(t, "")} for t in ordered[:k]],
+    }
+
+
+def all_notes_outside_wiki(vault: str | Path) -> list[Note]:
+    """Nguồn raw = note ngoài _Wiki (đọc, không sửa)."""
+    wd = wiki_dir(vault).resolve()
+    return [n for n in iter_notes(vault) if wd not in n.path.resolve().parents]

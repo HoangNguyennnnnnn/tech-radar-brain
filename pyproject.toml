@@ -1,7 +1,7 @@
 [project]
 name = "secondbrain"
 version = "0.1.0"
-description = "Second Brain (Theme 02) — Obsidian PKG + GraphRAG tooling"
+description = "Second Brain (Theme 02) — Obsidian LLM-Wiki tooling (markdown-first)"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -13,21 +13,13 @@ dependencies = [
     "python-dotenv>=1.0",
 ]
 
-# Cài theo phase để base luôn nhẹ:
-#   Phase 0/1: uv sync
-#   Phase 2  : uv sync --extra ai
-#   Phase 3  : uv sync --extra ai --extra graph
+# Base nhẹ (chỉ markdown). Thêm `--extra ai` để có LLM (ingest) + embedding (search/link):
+#   uv sync            → CLI markdown-first (validate, wiki lint/search BM25)
+#   uv sync --extra ai → + litellm (wiki ingest) + fastembed (cosine search/link)
 [project.optional-dependencies]
 ai = [
     "litellm>=1.40",
     "fastembed>=0.3",
-]
-graph = [
-    "neo4j>=5.20",
-    "langchain>=0.2",
-    "langchain-neo4j>=0.1",
-    "neo4j-graphrag>=1.0",
-    "networkx>=3.0",
 ]
 dev = [
     "pytest>=8.2",
@@ -59,6 +51,4 @@ extend-immutable-calls = ["typer.Argument", "typer.Option"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-# Mặc định bỏ qua integration test (cần Neo4j). Chạy chúng bằng `pytest -m integration`.
-addopts = "-q -m 'not integration'"
-markers = ["integration: requires a running Neo4j container (docker compose up -d neo4j)"]
+addopts = "-q"

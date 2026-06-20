@@ -19,8 +19,8 @@ VALID_STATUS = {"draft", "review", "evergreen"}
 VALID_CONFIDENCE = {"low", "medium", "high"}
 VALID_IMPORTANCE = {"low", "medium", "high", "critical"}  # Phase 9A optional field
 
-# Thư mục không coi là "note nội dung"
-IGNORED_DIRS = {"_Templates", "_Meta", ".obsidian", ".trash"}
+# Thư mục không coi là "note nội dung" (raw/PARA). _Wiki có lint schema riêng (wiki.py).
+IGNORED_DIRS = {"_Templates", "_Meta", "_Wiki", ".obsidian", ".trash"}
 
 _WIKILINK_RE = re.compile(r"\[\[([^\]|#]+)")
 _HEADING_RE = re.compile(r"^(#{2,3})\s+(.+)$", re.MULTILINE)

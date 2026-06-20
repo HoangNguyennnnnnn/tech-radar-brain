@@ -1,28 +1,109 @@
-# Second Brain (Theme 02)
+# Second Brain — LLM-Wiki
 
-"Bộ não thứ hai": một **Obsidian Vault** + lớp **AI tự tổ chức** (auto-tag, auto-link, weekly digest) + lớp **Personal Knowledge Graph (PKG) / GraphRAG** để hỏi-đáp tri thức cá nhân bằng ngôn ngữ tự nhiên.
+Một **Obsidian Vault** + lớp **wiki do LLM tự bảo trì**. Thay vì RAG tra-cứu-lại tài liệu trên
+mỗi câu hỏi, LLM **biên dịch kiến thức MỘT LẦN** vào wiki markdown liên kết chéo (`vault/_Wiki/`)
+rồi giữ luôn cập nhật — cross-reference có sẵn, mâu thuẫn đã gắn cờ, synthesis phản ánh mọi nguồn.
 
-> Nguyên tắc cốt lõi: **thiết kế ngược từ truy xuất** — trước khi tạo note, hỏi *"tôi sẽ tìm lại nó bằng cách nào?"*.
+> Pattern: [Karpathy "LLM Wiki"](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) ·
+> tinh thần Vannevar Bush "Memex" (1945). **Bạn** lo tìm nguồn + hỏi câu đúng;
+> **LLM** lo tóm tắt, liên kết chéo, ghi sổ.
 
-## Bắt đầu nhanh
+---
 
-```bash
-# 1. Cài tooling (base — đủ cho Phase 0/1)
-uv sync
+## Kiến trúc — 3 lớp, 3 thư mục
 
-# 2. Kiểm tra / tạo cấu trúc vault
-uv run sb init --create
-uv run sb validate
-
-# 3. Mở thư mục vault/ bằng Obsidian (xem docs/plugin-setup.md để cài plugin)
+```
+vault/
+├── 00_Inbox/     ← RAW: thả MỌI nguồn vào đây (bất biến, LLM chỉ đọc)
+├── _Wiki/        ← WIKI: bộ não LLM sở hữu (tổ chức bằng [[link]], không bằng folder)
+│   ├── _SCHEMA.md   # hợp đồng bảo trì wiki
+│   ├── index.md     # catalog mọi trang (đọc đầu tiên khi query)
+│   ├── log.md       # nhật ký: ## [date] ingest|query|lint|save | ...
+│   └── *.md         # trang concept/entity (synthesis liên kết chéo)
+└── _Templates/   ← scaffold (tùy chọn)
 ```
 
-Phase 2 cần `uv sync --extra ai`; Phase 3 cần thêm `--extra graph` và `docker compose up -d neo4j`.
+| Lớp | Ai sửa |
+|---|---|
+| **Raw sources** (`00_Inbox/`) | người curate; **LLM chỉ đọc** |
+| **Wiki** (`_Wiki/`) | **LLM sở hữu hoàn toàn** |
+| **Schema** (`_Wiki/_SCHEMA.md` + `CLAUDE.md`) | người + LLM co-evolve |
+
+**0 Neo4j, 0 vector DB** — ở quy mô vừa, `index.md` + hybrid search (BM25 + cosine local) là đủ.
+
+---
+
+## Cài đặt
+
+```bash
+# 1. Tooling (Python 3.11+ qua uv)
+uv sync --extra ai                 # base + litellm (ingest) + fastembed (search/link)
+
+# 2. Model embedding cho search/auto-link (local, chạy 1 lần)
+uv run python scripts/fetch_embed_model.py
+
+# 3. Tạo cấu trúc vault
+uv run sb init --create            # 00_Inbox + _Wiki + _Templates
+
+# 4. Mở thư mục vault/ bằng Obsidian (xem docs/plugin-setup.md để cài plugin)
+```
+
+### Chọn "bộ não" LLM (chỉ cần cho `ingest` — tổng hợp nguồn)
+```bash
+cp .env.example .env               # rồi sửa SB_LLM_MODEL:
+```
+| Lựa chọn | Chi phí | Ghi chú |
+|---|---|---|
+| `ollama/qwen3` | **miễn phí**, offline | cần cài [Ollama](https://ollama.com) + `ollama serve` |
+| `gemini/gemini-2.0-flash` | rẻ (cần `GEMINI_API_KEY`) | nhanh, đủ tốt cho synthesis |
+| `antigravity` | 0đ thêm | khi chạy trong Antigravity IDE qua MCP |
+
+> Search / lint / index / link / capture **không cần LLM** — chạy được ngay, $0.
+
+---
+
+## Cách dùng — vòng capture → ingest → query → lint
+
+```bash
+# 1. CAPTURE nguồn raw → 00_Inbox (bất biến)
+uv run sb capture url https://...            # web article → markdown
+#   (hoặc kéo thả file / dùng Obsidian Web Clipper vào 00_Inbox/)
+
+# 2. INGEST: LLM tổng hợp nguồn → trang wiki + index + log  (cần LLM)
+uv run sb wiki ingest --folder 00_Inbox      # batch (bỏ qua nguồn chưa đổi → tiết kiệm token)
+uv run sb wiki ingest vault/00_Inbox/x.md    # một nguồn
+
+# 3. QUERY: hỏi dựa trên wiki (index-first, 0 LLM ở khâu tìm)
+uv run sb wiki query "câu hỏi của bạn"
+uv run sb wiki search "từ khoá"              # BM25 + cosine thuần
+echo "<nội dung>" | uv run sb wiki save "Tên trang"   # lưu câu trả lời thành trang wiki
+
+# 4. LINT: kiểm tra sức khoẻ wiki định kỳ (0 LLM)
+uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross-ref · nên tạo trang
+```
+
+> **Cách đơn giản nhất:** không cần gõ lệnh — chỉ cần **nói chuyện với AI agent** (Claude Code /
+> Antigravity): *"tổng hợp bài này vào não"*, *"tra trong não xem có gì về X"*. Agent tự đọc/viết
+> `_Wiki/`, bạn mở Obsidian xem graph + đọc trang.
+
+**MCP tools:** `read_brain` · `reflect_to_brain` · `save_learning` · `wiki_ingest` ·
+`wiki_query` · `wiki_save` · `wiki_lint` · `capture_from_url` · `list_notes`.
+
+---
+
+## Hiệu quả & chi phí
+
+- **Search:** benchmark 146 trang thật → recall@1/@5 **100%**, latency **79ms** (embedding cache).
+- **Token:** chỉ `ingest` tốn LLM; ledger bỏ qua nguồn không đổi; embedding local $0.
+- Chi tiết: `uv run python scripts/bench_wiki_scale.py`.
 
 ## Tài liệu
+- **[CLAUDE.md](CLAUDE.md)** — schema cho AI agent (kiến trúc, lệnh, quy ước, guardrails).
+- **[vault/_Wiki/_SCHEMA.md](vault/_Wiki/_SCHEMA.md)** — hợp đồng bảo trì wiki. Đọc trước khi sửa `_Wiki/`.
+- [docs/plugin-setup.md](docs/plugin-setup.md) — cài plugin Obsidian · [docs/SECURITY_POLICY.md](docs/SECURITY_POLICY.md) — privacy.
 
-- **[CLAUDE.md](CLAUDE.md)** — hướng dẫn đầy đủ cho AI agent: tech stack, quy ước, lộ trình Phase 0–4 + task con. **Đọc file này trước khi code.**
-- [Plan.md](Plan.md) — bản tham khảo SOTA gốc (tầm nhìn chiến lược).
-- [docs/workflow-diagram.md](docs/workflow-diagram.md) — luồng Capture → Process → Link → Graph → Query.
-- [docs/plugin-setup.md](docs/plugin-setup.md) — hướng dẫn cài plugin Obsidian.
-- [docs/measurement-report.md](docs/measurement-report.md) — mẫu báo cáo 5 chỉ số đánh giá.
+## Phát triển
+```bash
+uv run pytest && uv run ruff check .    # 51 test xanh
+```
+Stack: Python 3.11 · uv · Typer/Rich · python-frontmatter · litellm · fastembed · pytest/ruff.

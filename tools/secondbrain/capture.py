@@ -138,27 +138,7 @@ def _build_note(
 
 
 def _apply_noise_gate(title: str, body: str) -> str:
-    """Phase 12 integration: chạy noise gate trên body trước khi save (nếu enabled)."""
-    from .config import get_settings
-
-    if not get_settings().noise_filter_enabled:
-        return body
-    try:
-        from .noise_filter import filter_note_chunks
-        from .vault_io import Chunk, Note
-
-        # Tách body thành chunks theo đoạn để filter
-        paras = [p.strip() for p in body.split("\n\n") if p.strip()]
-        chunks = [
-            Chunk(id=f"{title}::{i}", heading="", body=p, note_title=title, note_path="")
-            for i, p in enumerate(paras)
-        ]
-        fake_note = Note(path=Path(f"{title}.md"), meta={"status": "draft"}, body=body)
-        kept, _ = filter_note_chunks(fake_note, chunks)
-        if kept:
-            return "\n\n".join(c.body for c in kept)
-    except Exception as e:
-        logger.warning(f"noise gate skipped in capture: {e}")
+    """Noise gate đã gỡ ở pivot LLM-Wiki — giữ chữ ký hàm cho tương thích, trả body nguyên."""
     return body
 
 
@@ -298,31 +278,12 @@ def capture_from_transcript(
     title: str = "",
     save: bool = True,
 ) -> CaptureResult:
-    """Meeting transcript → causal extract (Problem→Cause→Solution) → Meeting note.
+    """Meeting transcript → Meeting note trong 00_Inbox (nguồn raw để ingest sau).
 
     Whisper transcription nằm ngoài scope — user cung cấp transcript text sẵn.
     """
     title = title or f"Meeting {date.today().isoformat()}"
-
-    # Causal extraction (reuse Phase 7) — best-effort, không fail nếu LLM lỗi
-    causal_section = ""
-    try:
-        from .causal_extractor import extract_causal_chains
-
-        chains = extract_causal_chains(title, text)
-        lines: list[str] = []
-        for chain in chains:
-            for triple in chain.chains:
-                lines.append(
-                    f"- **{triple.cause}** —[{triple.relation}]→ **{triple.effect}**"
-                    f" ({triple.rationale})"
-                )
-        if lines:
-            causal_section = "\n\n## Causal Chains\n" + "\n".join(lines)
-    except Exception as e:
-        logger.debug(f"causal extract skipped in transcript: {e}")
-
-    body = f"## Transcript\n\n{text[:5000]}{causal_section}"
+    body = f"## Transcript\n\n{text[:5000]}"
     content = _build_note(
         title,
         body,

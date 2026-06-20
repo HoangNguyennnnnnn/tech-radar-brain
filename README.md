@@ -74,6 +74,7 @@ uv run sb capture url https://...            # web article → markdown
 # 2. INGEST: LLM tổng hợp nguồn → trang wiki + index + log  (cần LLM)
 uv run sb wiki ingest --folder 00_Inbox      # batch (bỏ qua nguồn chưa đổi → tiết kiệm token)
 uv run sb wiki ingest vault/00_Inbox/x.md    # một nguồn
+uv run sb wiki ingest x.md --verify          # WiCER: kiểm chứng fact không bị mất khi tổng hợp (opt-in, tốn thêm token)
 
 # 3. QUERY: hỏi dựa trên wiki (index-first, 0 LLM ở khâu tìm)
 uv run sb wiki query "câu hỏi của bạn"       # trả về trang liên quan
@@ -101,6 +102,7 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 - Chi tiết: `uv run python scripts/bench_wiki_scale.py`.
 
 ## Tài liệu
+- 👉 **[docs/huong-dan-tong-quan.md](docs/huong-dan-tong-quan.md)** — **bắt đầu từ đây** nếu bạn mới: giải thích toàn bộ ứng dụng từ số 0 (làm gì, phương pháp, thiết kế hệ thống, cách dùng, thuật ngữ).
 - **[CLAUDE.md](CLAUDE.md)** — schema cho AI agent (kiến trúc, lệnh, quy ước, guardrails).
 - **[vault/_Wiki/_meta/_SCHEMA.md](vault/_Wiki/_meta/_SCHEMA.md)** — hợp đồng bảo trì wiki. Đọc trước khi sửa `_Wiki/`.
 - [docs/workflow.md](docs/workflow.md) — sơ đồ vận hành · [docs/plugin-setup.md](docs/plugin-setup.md) — cài plugin · [docs/SECURITY_POLICY.md](docs/SECURITY_POLICY.md) — privacy.
@@ -108,6 +110,6 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 
 ## Phát triển
 ```bash
-uv run pytest && uv run ruff check .    # 51 test xanh
+uv run pytest && uv run ruff check .    # 67 test xanh
 ```
 Stack: Python 3.11 · uv · Typer/Rich · python-frontmatter · litellm · fastembed · pytest/ruff.

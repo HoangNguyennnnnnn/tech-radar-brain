@@ -21,6 +21,11 @@ ai = [
     "litellm>=1.40",
     "fastembed>=0.3",
 ]
+# Đọc PDF (capture file). .docx/.xlsx/.pptx là zip-of-xml → stdlib, KHÔNG cần extra này.
+#   uv sync --extra pdf → pypdf (pure-Python, không dep hệ thống)
+pdf = [
+    "pypdf>=4.0",
+]
 dev = [
     "pytest>=8.2",
     "ruff>=0.5",

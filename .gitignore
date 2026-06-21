@@ -60,7 +60,14 @@ vault/00_Inbox/*.md
 
 # ── Claude Code / agent — state máy-cá-nhân ─────────────────────────
 .claude/settings.local.json
+# skill cài cục bộ (vd gitnexus) — không phải code dự án
+.claude/skills/
+# scratch của agent (Antigravity) trong vault
+vault/.agents/
 .aider*
+
+# ── Obsidian plugin bên thứ 3 (JS build sẵn + khoá) — KHÔNG version ──
+vault/.obsidian/plugins/obsidian-local-rest-api/
 
 # ── Editor / IDE ────────────────────────────────────────────────────
 .vscode/

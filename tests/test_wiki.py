@@ -336,3 +336,163 @@ def test_all_notes_outside_wiki(tmp_path: Path):
     outside = {n.title for n in wiki.all_notes_outside_wiki(tmp_path)}
     assert "Source" in outside
     assert "WikiPage" not in outside
+
+
+# ── Nightly Dreaming (SOTA) ──────────────────────────────────────────────────
+
+def test_coverage_label_thresholds():
+    assert wiki.coverage_label(15).startswith("high")
+    assert wiki.coverage_label(3).startswith("medium")
+    assert wiki.coverage_label(1).startswith("low")
+    assert wiki.coverage_label(0) == "unsourced"
+    assert wiki.coverage_label(None) == "unsourced"
+
+
+def test_weak_ties_detects_similar_unlinked(tmp_path: Path, monkeypatch):
+    # 2 trang giống nhau (vector giả trùng hướng → cosine 1.0) nhưng chưa nối → weak-tie.
+    _page(tmp_path, "Alpha", "noi dung")
+    _page(tmp_path, "Beta", "noi dung")
+    monkeypatch.setattr(wiki, "_page_vectors", lambda v, pages: [[1.0, 0.0]] * len(pages))
+    ties = wiki.weak_ties(tmp_path, threshold=0.5)
+    assert len(ties) == 1
+    assert {ties[0][0], ties[0][1]} == {"Alpha", "Beta"}
+
+
+def test_weak_ties_skips_already_linked(tmp_path: Path, monkeypatch):
+    _page(tmp_path, "Alpha", "xem [[Beta]]")           # đã link
+    _page(tmp_path, "Beta", "noi dung")
+    monkeypatch.setattr(wiki, "_page_vectors", lambda v, pages: [[1.0, 0.0]] * len(pages))
+    assert wiki.weak_ties(tmp_path, threshold=0.5) == []
+
+
+def test_weak_ties_excludes_moc(tmp_path: Path, monkeypatch):
+    _page(tmp_path, "Bản đồ", "map", type="moc")
+    _page(tmp_path, "Alpha", "noi dung")
+    monkeypatch.setattr(wiki, "_page_vectors", lambda v, pages: [[1.0, 0.0]] * len(pages))
+    assert wiki.weak_ties(tmp_path, threshold=0.5) == []   # moc bị loại → còn 1 trang
+
+
+def test_forgotten_sources_lists_uningested_inbox(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    (inbox / "GhiChu.md").write_text(
+        "---\ntags: []\n---\n# GhiChu\n\nchưa ingest", encoding="utf-8"
+    )
+    assert "GhiChu" in wiki.forgotten_sources(tmp_path)
+
+
+def test_dream_report_flags_low_coverage(tmp_path: Path):
+    _page(tmp_path, "Draft", "khong nguon", type="note", source_count=0)
+    rep = wiki.dream(tmp_path)
+    assert "Draft" in rep.low_coverage
+    assert hasattr(rep, "weak_ties") and hasattr(rep, "forgotten")
+
+
+def test_generate_insight_creates_draft_linking_both(tmp_path: Path, monkeypatch):
+    # Không có LLM → stub có cấu trúc, draft (lint sẽ bắt để duyệt), link cả 2 trang.
+    import secondbrain.llm as llm
+
+    def _no_llm(*a, **k):
+        raise RuntimeError("no llm")
+
+    monkeypatch.setattr(llm, "complete", _no_llm)
+    _page(tmp_path, "Alpha", "noi dung a")
+    _page(tmp_path, "Beta", "noi dung b")
+    res = wiki.generate_insight(tmp_path, "Alpha", "Beta")
+    body = (tmp_path / "_Wiki" / f"{res['title']}.md").read_text(encoding="utf-8")
+    assert "[[Alpha]]" in body and "[[Beta]]" in body
+    assert "status: draft" in body                          # chờ người duyệt
+
+
+# ── Memory Evolution v4.0 (Mem0 ADD/UPDATE/NOOP + A-MEM) ─────────────────────
+
+def test_resolve_action_add_update_noop(tmp_path: Path):
+    assert wiki.resolve_action(tmp_path, "Mới")["action"] == "add"       # chưa có trang
+    _page(tmp_path, "GraphRAG", "GraphRAG là retrieval trên đồ thị tri thức.")
+    upd = wiki.resolve_action(tmp_path, "GraphRAG", body="Điều hoàn toàn mới")
+    assert upd["action"] == "update"
+    noop = wiki.resolve_action(tmp_path, "GraphRAG", body="retrieval trên đồ thị")
+    assert noop["action"] == "noop"                                       # nội dung đã có sẵn
+
+
+def test_resolve_action_fuzzy_title_updates_existing(tmp_path: Path):
+    _page(tmp_path, "Hermes Agent", "agent tự trị")
+    res = wiki.resolve_action(tmp_path, "Hermes  Agent")                  # tên gần trùng
+    assert res["action"] == "update" and res["target"] == "Hermes Agent"
+
+
+def test_merge_page_appends_without_overwrite(tmp_path: Path):
+    wiki.write_page(tmp_path, "Mem0", "Định nghĩa gốc.", sources=["s1"], page_type="concept")
+    res = wiki.merge_page(tmp_path, "Mem0", "Thêm: ADD/UPDATE/DELETE.", sources=["s2"])
+    assert res["action"] == "merged"
+    page = (tmp_path / "_Wiki" / "Mem0.md").read_text(encoding="utf-8")
+    assert "Định nghĩa gốc." in page                       # fact cũ KHÔNG mất
+    assert "ADD/UPDATE/DELETE" in page                     # fact mới được thêm
+    assert "## Cập nhật" in page and "s1" in page and "s2" in page   # hợp nhất sources
+
+
+def test_merge_page_flags_contradiction(tmp_path: Path):
+    # Thông tin mới TRÁI claim cũ → callout ⚠️ Mâu thuẫn → lint bắt được, người duyệt.
+    wiki.write_page(tmp_path, "X", "Ra mắt 2024.", page_type="concept")
+    res = wiki.merge_page(tmp_path, "X", "Thực ra ra mắt 2026.", contradicts="Ra mắt 2024.")
+    assert res["action"] == "conflict"
+    page = (tmp_path / "_Wiki" / "X.md").read_text(encoding="utf-8")
+    assert "[!warning] Mâu thuẫn" in page
+    assert "Ra mắt 2024." in page and "ra mắt 2026." in page
+    assert "X" in wiki.lint(tmp_path).contradictions     # lint nhặt cờ mâu thuẫn
+
+
+def test_supersede_claim_moves_old_to_history(tmp_path: Path):
+    # Thông tin mới ĐÈ cũ AN TOÀN: thân chính thành mới, claim cũ vào lịch sử (không xoá).
+    wiki.write_page(tmp_path, "Y", "Giá là 5 đô.", page_type="concept")
+    res = wiki.supersede_claim(tmp_path, "Y", "Giá là 5 đô.", "Giá là 8 đô.")
+    assert res["action"] == "superseded" and res["found_old"] is True
+    page = (tmp_path / "_Wiki" / "Y.md").read_text(encoding="utf-8")
+    assert "Giá là 8 đô." in page                          # thân chính = mới
+    assert "## Đã thay thế (lịch sử)" in page and "~~Giá là 5 đô.~~" in page  # cũ giữ ở lịch sử
+
+
+def test_pages_referencing_for_propagation(tmp_path: Path):
+    _page(tmp_path, "Core", "trung tâm")
+    _page(tmp_path, "User", "xem [[Core]] để biết")
+    _page(tmp_path, "Other", "không liên quan")
+    refs = wiki.pages_referencing(tmp_path, "Core")
+    assert refs == ["User"]                               # chỉ trang trỏ tới Core
+
+
+def test_lint_flags_untraceable_url_source(tmp_path: Path):
+    # Nguồn URL ngoài không có bản capture → provenance đáng ngờ (D2).
+    _page(tmp_path, "Fake", "claim mạnh", type="note", sources=["https://made-up.example/x"])
+    rep = wiki.lint(tmp_path)
+    assert any("made-up.example" in s for s in rep.untraceable_sources)
+
+
+def test_lint_traceable_when_source_captured(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    (inbox / "cap.md").write_text(
+        "---\nsource: https://real.example/x\ntags: []\n---\n# Cap\n\nnội dung", encoding="utf-8"
+    )
+    _page(tmp_path, "Good", "claim", type="note", sources=["https://real.example/x"])
+    rep = wiki.lint(tmp_path)
+    assert not any("real.example" in s for s in rep.untraceable_sources)
+
+
+def test_query_context_tags_coverage_for_gate(tmp_path: Path):
+    # D4: query_context gắn coverage + status để LLM cân nhắc độ tin.
+    _page(tmp_path, "Solid", "graphrag là gì", source_count=5, status="evergreen")
+    res = wiki.query_context(tmp_path, "graphrag", full_body=True)
+    p = next((x for x in res["pages"] if x["title"] == "Solid"), None)
+    assert p and p["coverage"].startswith("high") and p["status"] == "evergreen"
+
+
+def test_evolve_neighbors_auto_links_similar(tmp_path: Path, monkeypatch):
+    _page(tmp_path, "Alpha", "noi dung")
+    _page(tmp_path, "Beta", "noi dung")                    # giống nhưng chưa nối
+    monkeypatch.setattr(wiki, "_page_vectors", lambda v, pages: [[1.0, 0.0]] * len(pages))
+    linked = wiki.evolve_neighbors(tmp_path, "Alpha")
+    assert "Beta" in linked
+    alpha = (tmp_path / "_Wiki" / "Alpha.md").read_text(encoding="utf-8")
+    beta = (tmp_path / "_Wiki" / "Beta.md").read_text(encoding="utf-8")
+    assert "[[Beta]]" in alpha and "[[Alpha]]" in beta     # nối 2 chiều
+    assert "## Liên quan" in alpha

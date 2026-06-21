@@ -98,8 +98,9 @@ _TOOLS = [
     {
         "name": "wiki_ingest",
         "description": (
-            "Tích hợp 1 nguồn raw vào lớp wiki (_Wiki/): LLM tổng hợp → trang concept "
-            "+ cập nhật index.md + log.md. KHÔNG sửa nguồn raw."
+            "Tích hợp 1 nguồn raw vào lớp wiki (_Wiki/): PHÂN RÃ thành NHIỀU trang concept/entity "
+            "liên kết chéo, ground [[link]] tới trang đã có. KHÔNG sửa nguồn raw. Dưới Antigravity "
+            "trả về hướng dẫn 4 bước + existing_pages + source_outline để agent tự tổng hợp."
         ),
         "inputSchema": {
             "type": "object",
@@ -125,8 +126,9 @@ _TOOLS = [
     {
         "name": "wiki_save",
         "description": (
-            "Query → file back: lưu câu trả lời/phân tích giá trị thành trang wiki mới "
-            "(_Wiki/) để kiến thức tích lũy thay vì trôi vào chat."
+            "Lưu/GHI ĐÈ 1 trang wiki (_Wiki/). Trả decision (add/update/noop) + auto_linked "
+            "(trang tự nối) + broken_links. Khi UPDATE: hãy wiki_query đọc trang cũ rồi gửi body "
+            "ĐÃ TÍCH HỢP. Chỉ bổ sung 1 ý → dùng wiki_update thay vì wiki_save."
         ),
         "inputSchema": {
             "type": "object",
@@ -139,9 +141,57 @@ _TOOLS = [
         },
     },
     {
+        "name": "wiki_update",
+        "description": (
+            "UPDATE an toàn (Mem0/A-MEM): BỔ SUNG tri thức mới vào trang ĐÃ CÓ, KHÔNG ghi đè "
+            "(append section có ngày + hợp nhất sources). Nếu info mới TRÁI claim cũ → truyền "
+            "contradicts để gắn cờ ⚠️ Mâu thuẫn. Trả review_neighbors (trang cần rà lại sau update)."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "title": {"type": "string"},
+                "new_info": {"type": "string", "description": "Tri thức mới cần thêm"},
+                "contradicts": {"type": "string", "description": "Claim cũ bị mâu thuẫn (nếu có)"},
+                "sources": {"type": "array", "items": {"type": "string"}},
+            },
+            "required": ["title", "new_info"],
+        },
+    },
+    {
+        "name": "wiki_supersede",
+        "description": (
+            "Thông tin mới ĐÈ thông tin cũ khi claim cũ SAI/lỗi thời: thay trong thân chính, "
+            "claim cũ chuyển vào '## Đã thay thế (lịch sử)' (KHÔNG xoá → giữ provenance). "
+            "Khác wiki_update (chỉ bổ sung). Trả review_neighbors để cập nhật bộ nhớ lan toả."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "title": {"type": "string"},
+                "old_claim": {"type": "string", "description": "Câu/đoạn cũ cần thay"},
+                "new_claim": {"type": "string", "description": "Thông tin đúng thay thế"},
+                "sources": {"type": "array", "items": {"type": "string"}},
+            },
+            "required": ["title", "new_claim"],
+        },
+    },
+    {
         "name": "wiki_lint",
         "description": "Health-check wiki: orphan / broken link / stale / thiếu frontmatter.",
         "inputSchema": {"type": "object", "properties": {}},
+    },
+    {
+        "name": "wiki_dream",
+        "description": (
+            "Nightly Dreaming (0 LLM): tìm weak-tie (trang giống nhau nhưng chưa nối) + nguồn "
+            "raw bị quên + trang coverage thấp. Dùng để tự sinh trang Insight: với mỗi weak-tie "
+            "đáng giá → viết góc nhìn mới rồi wiki_save, hoặc thêm [[link]] 2 chiều."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {"threshold": {"type": "number", "default": 0.55}},
+        },
     },
     {
         "name": "capture_from_url",
@@ -150,6 +200,18 @@ _TOOLS = [
             "type": "object",
             "properties": {"url": {"type": "string"}},
             "required": ["url"],
+        },
+    },
+    {
+        "name": "capture_file",
+        "description": (
+            "Đọc file .docx/.xlsx/.pptx/.pdf → trích text → note 00_Inbox/ (nguồn raw). "
+            ".pdf cần 'uv sync --extra pdf'. Sau đó wiki_ingest để tổng hợp vào wiki."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {"path": {"type": "string", "description": "Đường dẫn file"}},
+            "required": ["path"],
         },
     },
 ]
@@ -234,10 +296,24 @@ class MCPServer:
             return self.wiki_query(args.get("question"), args.get("k", 5))
         if name == "wiki_save":
             return self.wiki_save(args.get("title"), args.get("body"), args.get("sources"))
+        if name == "wiki_update":
+            return self.wiki_update(
+                args.get("title"), args.get("new_info"),
+                args.get("sources"), args.get("contradicts"),
+            )
+        if name == "wiki_supersede":
+            return self.wiki_supersede(
+                args.get("title"), args.get("old_claim"),
+                args.get("new_claim"), args.get("sources"),
+            )
         if name == "wiki_lint":
             return self.wiki_lint()
+        if name == "wiki_dream":
+            return self.wiki_dream(args.get("threshold", 0.55))
         if name == "capture_from_url":
             return self.capture_from_url(args.get("url"))
+        if name == "capture_file":
+            return self.capture_file(args.get("path"))
         return None
 
     # ── search / write ────────────────────────────────────────────────────────
@@ -401,19 +477,38 @@ class MCPServer:
                 content = load_note(src_path).body
             except Exception as e:  # noqa: BLE001
                 logger.warning(f"wiki_ingest đọc nguồn lỗi: {e}")
-            existing = [p.title for p in wiki.iter_wiki_pages(self.vault_path)]
+            # Bản đồ trang đã có (title+summary) → agent ĐỐI CHIẾU node để ground link.
+            existing = wiki.page_digest(self.vault_path)
+            # Dàn ý nguồn (heading) → khung gợi ý PHÂN RÃ thành nhiều trang.
+            outline = [
+                ln.strip() for ln in content.splitlines() if ln.lstrip().startswith("#")
+            ][:40]
+            words = len(content.split())
+            min_pages = 3 if (words > 600 or len(outline) >= 3) else (2 if words > 200 else 1)
             return {
                 "action": "delegate_to_agent",
                 "message": (
-                    "Antigravity quản lý LLM nên wiki_ingest không tự gọi được. HÃY tự PHÂN RÃ "
-                    "nguồn dưới đây thành 1 HOẶC NHIỀU trang: 1 concept chính + trang RIÊNG cho "
-                    "mỗi entity/khái niệm con; nối nhau bằng [[link]] (ưu tiên 2 chiều) và link "
-                    "tới trang ĐÃ CÓ (xem existing_pages); diễn giải tiếng Việt giữ thuật ngữ Anh; "
-                    "gắn cờ '> ⚠️ Mâu thuẫn:' nếu trái claim cũ. Lưu MỖI trang bằng "
-                    "wiki_save(title, body), KHÔNG dùng reflect_to_brain (thiếu frontmatter)."
+                    "Antigravity quản lý LLM nên wiki_ingest KHÔNG tự tổng hợp. "
+                    "Bạn tự làm theo 4 BƯỚC:\n"
+                    "1) PHÂN RÃ: tách nguồn thành NHIỀU trang — mỗi entity/khái niệm "
+                    "đáng-tra-cứu-lại = 1 trang RIÊNG (type concept hoặc entity). Dùng "
+                    f"source_outline làm khung; nguồn này nên ≥{min_pages} trang. "
+                    "ĐỪNG nhồi tất cả vào 1 trang.\n"
+                    "2) ĐỐI CHIẾU (ADD/UPDATE/NOOP — Mem0): với MỖI khái niệm soi existing_pages. "
+                    "CHƯA có → ADD (wiki_save trang mới). ĐÃ có trang → đừng tạo trùng: hoặc "
+                    "wiki_query đọc trang cũ rồi wiki_save body ĐÃ TÍCH HỢP, hoặc wiki_update "
+                    "(chỉ thêm 1 ý). Trùng hẳn, 0 info mới → NOOP (bỏ qua).\n"
+                    "3) MÂU THUẪN/ĐÈ: info mới TRÁI claim cũ → wiki_update(contradicts=claim_cũ) "
+                    "(gắn cờ ⚠️ cho người duyệt); claim cũ SAI/lỗi thời → wiki_supersede (đưa cũ "
+                    "vào lịch sử). NỐI link 2 chiều (wiki_save tự nối qua auto_linked).\n"
+                    "4) LƯU + LAN TOẢ: wiki_save (ADD/ghi đè) / wiki_update (bổ sung) mỗi trang. "
+                    "Đọc review_neighbors trả về → rà các trang trỏ tới trang vừa đổi (cập nhật "
+                    "bộ nhớ sau update). Diễn giải tiếng Việt, giữ thuật ngữ Anh."
                 ),
                 "source": source,
                 "source_content": content,
+                "source_outline": outline,
+                "suggested_min_pages": min_pages,
                 "existing_pages": existing,
             }
         return wiki.ingest(self.vault_path, source, page_title=title or None)
@@ -428,7 +523,63 @@ class MCPServer:
 
         if not title or not body:
             return {"error": "title + body required"}
-        return wiki.save_page(self.vault_path, title, body, sources=sources)
+        # Mem0: quyết định ADD/UPDATE/NOOP TRƯỚC khi ghi (cảnh báo nếu khái niệm đã có trang).
+        decision = wiki.resolve_action(self.vault_path, title, body=body)
+        res = wiki.save_page(self.vault_path, title, body, sources=sources)
+        res["decision"] = decision["action"]
+        if decision["action"] == "update":
+            res["note"] = (
+                f"Concept đã có trang [[{decision['target']}]] — vừa GHI ĐÈ. Nếu chỉ muốn "
+                "BỔ SUNG (giữ nội dung cũ) thì dùng wiki_update(title, new_info)."
+            )
+        # A-MEM: tự nối 2 chiều tới trang giống nhất chưa nối → graph tự dày lên.
+        res["auto_linked"] = wiki.evolve_neighbors(self.vault_path, title)
+        # Feedback ground-link: báo [[link]] trỏ trang chưa có + gợi ý tên gần đúng để agent sửa.
+        chk = wiki.check_links(self.vault_path, body)
+        res["broken_links"] = chk["broken_links"]
+        res["link_suggestions"] = chk["suggestions"]
+        if chk["broken_links"]:
+            res["hint"] = (
+                "Có [[link]] trỏ trang CHƯA tồn tại. Khái niệm đã có tên khác → sửa theo "
+                "link_suggestions (ground); thật sự mới → wiki_save thêm trang đó."
+            )
+        return res
+
+    def wiki_update(
+        self, title: str, new_info: str, sources: list[str] | None = None,
+        contradicts: str | None = None,
+    ) -> dict:
+        """UPDATE an toàn (A-MEM/Mem0): BỔ SUNG tri thức mới vào trang đã có, KHÔNG ghi đè.
+
+        `contradicts`: claim cũ mà info mới mâu thuẫn → gắn cờ ⚠️ cho người duyệt.
+        """
+        from . import wiki
+
+        if not title or not new_info:
+            return {"error": "title + new_info required"}
+        res = wiki.merge_page(
+            self.vault_path, title, new_info, sources=sources, contradicts=contradicts
+        )
+        res["auto_linked"] = wiki.evolve_neighbors(self.vault_path, title)
+        # Propagation: trang trỏ tới title có thể đang nhắc info cũ → agent rà lại.
+        res["review_neighbors"] = wiki.pages_referencing(self.vault_path, title)
+        return res
+
+    def wiki_supersede(
+        self, title: str, old_claim: str, new_claim: str, sources: list[str] | None = None
+    ) -> dict:
+        """Thông tin mới ĐÈ thông tin cũ (claim cũ SAI/lỗi thời): thay trong thân chính, claim cũ
+        chuyển vào mục lịch sử (không xoá). Trả review_neighbors để cập nhật bộ nhớ lan toả."""
+        from . import wiki
+
+        if not title or not new_claim:
+            return {"error": "title + new_claim required"}
+        res = wiki.supersede_claim(
+            self.vault_path, title, old_claim or "", new_claim, sources=sources
+        )
+        if "error" not in res:
+            res["review_neighbors"] = wiki.pages_referencing(self.vault_path, title)
+        return res
 
     def wiki_lint(self) -> dict:
         from . import wiki
@@ -445,6 +596,21 @@ class MCPServer:
             "missing_pages": rep.missing_pages,
             "contradictions": rep.contradictions,
             "unreviewed_writeback": rep.unreviewed_writeback,
+            "untraceable_sources": rep.untraceable_sources,
+        }
+
+    def wiki_dream(self, threshold: float = 0.55) -> dict:
+        from . import wiki
+
+        rep = wiki.dream(self.vault_path, threshold=threshold)
+        return {
+            "weak_ties": [{"a": a, "b": b, "similarity": s} for a, b, s in rep.weak_ties],
+            "forgotten_sources": rep.forgotten,
+            "low_coverage": rep.low_coverage,
+            "hint": (
+                "Weak-tie → viết 1 trang Insight nối 2 góc nhìn rồi wiki_save, hoặc thêm "
+                "[[link]] 2 chiều. Forgotten → wiki_ingest. Low-coverage → bổ sung nguồn."
+            ),
         }
 
     def capture_from_url(self, url: str) -> dict:
@@ -455,6 +621,18 @@ class MCPServer:
             return {"title": result.title, "saved_path": result.saved_path, "status": "captured"}
         except Exception as e:
             logger.warning(f"capture_from_url error: {e}")
+            return {"status": "failed", "reason": str(e)}
+
+    def capture_file(self, path: str) -> dict:
+        if not path:
+            return {"status": "failed", "reason": "path required"}
+        try:
+            from .capture import capture_from_file
+
+            result = capture_from_file(path, self.vault_path, save=True)
+            return {"title": result.title, "saved_path": result.saved_path, "status": "captured"}
+        except Exception as e:
+            logger.warning(f"capture_file error: {e}")
             return {"status": "failed", "reason": str(e)}
 
     # ── stdio loop ──────────────────────────────────────────────────────────────

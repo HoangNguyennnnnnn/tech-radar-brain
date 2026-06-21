@@ -1,0 +1,43 @@
+# Nightly Dreaming ($0 cloud — kế thừa ý "Cloud Automation" của SOTA v3.0).
+# Chạy 2:00 sáng giờ VN (19:00 UTC): wiki dream (weak-tie 0 LLM) + lint → commit báo cáo.
+# Insight (LLM) là việc của agent: đọc báo cáo → wiki_save. CI chỉ lo phần KHÁM PHÁ 0-token.
+name: nightly-dreaming
+
+on:
+  schedule:
+    - cron: "0 19 * * *"   # 19:00 UTC = 02:00 Asia/Ho_Chi_Minh
+  workflow_dispatch: {}      # cho phép chạy tay
+
+permissions:
+  contents: write            # commit báo cáo + index/log
+
+jobs:
+  dream:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Cache fastembed model        # tránh tải lại model embedding mỗi đêm
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/fastembed
+          key: fastembed-mpnet-multilingual
+
+      - run: uv sync --extra ai
+
+      - name: Dream + lint
+        run: |
+          uv run sb wiki dream --out "docs/nightly/$(date +%Y-%m-%d).md"
+          uv run sb wiki lint >> "docs/nightly/$(date +%Y-%m-%d).md" || true
+          uv run sb wiki index
+
+      - name: Commit report
+        run: |
+          git config user.name  "nightly-bot"
+          git config user.email "nightly@local"
+          git add docs/nightly vault/_Wiki/_meta/index.md vault/_Wiki/_meta/log.md
+          git commit -m "chore(nightly): wiki dream + lint $(date +%F)" || echo "không có thay đổi"
+          git push || echo "không push được (bỏ qua)"

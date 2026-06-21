@@ -233,9 +233,9 @@ def rebuild_index(vault: str | Path, *, apply: bool = True) -> str:
         lines.append("")
         for p in sorted(by_type[t], key=lambda x: x.title.lower()):
             summary = _first_prose(p.body)[:90]
-            sc = p.meta.get("source_count")
-            meta = f" · {sc} nguồn" if sc else ""
-            lines.append(f"- [[{p.title}]] — {summary}{meta}")
+            # Coverage indicator (SOTA): báo độ tin cậy theo số nguồn. MOC không cần.
+            cov = "" if t == "moc" else f" · coverage: {coverage_label(p.meta.get('source_count'))}"
+            lines.append(f"- [[{p.title}]] — {summary}{cov}")
         lines.append("")
 
     text = "\n".join(lines)
@@ -259,6 +259,7 @@ class LintReport:
     missing_pages: list[str] = field(default_factory=list)   # khái niệm nhắc nhiều, chưa có trang
     contradictions: list[str] = field(default_factory=list)  # trang có cờ ⚠️ Mâu thuẫn chưa xử lý
     unreviewed_writeback: list[str] = field(default_factory=list)  # note LLM tự viết, chưa duyệt
+    untraceable_sources: list[str] = field(default_factory=list)  # URL nguồn không có bản capture
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -271,6 +272,8 @@ class LintReport:
             ("Thiếu cross-ref (nhắc tên, chưa link)", self.missing_xrefs),
             ("Khái niệm nên có trang riêng", self.missing_pages),
             ("Write-back chưa review (LLM tự viết, status=draft)", self.unreviewed_writeback),
+            ("Nguồn không truy được (URL chưa capture → provenance đáng ngờ)",
+             self.untraceable_sources),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
@@ -280,8 +283,12 @@ class LintReport:
 def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     pages = iter_wiki_pages(vault)
     titles = {p.title for p in pages}
+    raw_notes = all_notes_outside_wiki(vault)
     # Link tới nguồn raw (ngoài _Wiki) là HỢP LỆ — chỉ broken nếu không tồn tại ở đâu cả.
-    all_titles = titles | {n.title for n in all_notes_outside_wiki(vault)}
+    all_titles = titles | {n.title for n in raw_notes}
+    # Provenance audit (D2): URL nào ĐÃ capture (có note inbox với source: == URL đó).
+    captured_urls = {str(n.meta.get("source", "")).strip() for n in raw_notes}
+    captured_urls.discard("")
     inbound: Counter = Counter()
     rep = LintReport(total_pages=len(pages))
     today = datetime.date.today()
@@ -308,6 +315,11 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
             rep.missing_frontmatter.append(p.title)
         if "Mâu thuẫn" in p.body:
             rep.contradictions.append(p.title)
+        # D2: nguồn là URL ngoài nhưng KHÔNG có bản capture → provenance không truy được.
+        for s in p.meta.get("sources") or []:
+            s = str(s).strip()
+            if s.startswith(("http://", "https://")) and s not in captured_urls:
+                rep.untraceable_sources.append(f"{p.title} → {s}")
         # Compounding-hallucination guard: trang LLM tự viết (type=note) chưa người duyệt.
         if str(p.meta.get("type")) == "note" and \
                 str(p.meta.get("status", "draft")) not in ("review", "evergreen"):
@@ -335,6 +347,147 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     rep.orphans = [p.title for p in pages if inbound[p.title] == 0 and p.meta.get("type") != "moc"]
     rep.missing_pages = [f"{t} ({c} trang trỏ tới)" for t, c in broken_by.most_common() if c >= 2]
     return rep
+
+
+# ── Nightly Dreaming (SOTA: weak-tie discovery, 0 LLM) ────────────────────────
+
+def coverage_label(source_count: int | None) -> str:
+    """Chỉ báo độ tin cậy theo số nguồn (SOTA coverage indicator). high≥5 · medium≥2 · low=1."""
+    n = int(source_count or 0)
+    if n >= 5:
+        return f"high ({n} nguồn)"
+    if n >= 2:
+        return f"medium ({n} nguồn)"
+    if n == 1:
+        return "low (1 nguồn)"
+    return "unsourced"
+
+
+def _link_graph(pages: list[Note]) -> dict[str, set[str]]:
+    """title → tập trang được [[link]] tới (bỏ phần |nhãn)."""
+    return {p.title: {t.split("|")[0].strip() for t in p.wikilinks} for p in pages}
+
+
+def weak_ties(
+    vault: str | Path, *, threshold: float = 0.55, limit: int = 15
+) -> list[tuple[str, str, float]]:
+    """Cặp trang GIỐNG nhau (cosine ≥ threshold) nhưng CHƯA [[link]] → gợi ý nối (serendipity).
+
+    Lõi 'Nightly Dreaming': 0 LLM, dùng lại vector cache của search. Trang `moc` bỏ qua (bản đồ
+    nối mọi thứ → nhiễu). Embedding lỗi/offline → trả [] (degrade, không sập).
+    """
+    from . import embeddings
+
+    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) != "moc"]
+    if len(pages) < 2:
+        return []
+    try:
+        vecs = _page_vectors(vault, pages)
+    except Exception:  # noqa: BLE001 — offline / no model
+        return []
+    links = _link_graph(pages)
+    out: list[tuple[str, str, float]] = []
+    for i in range(len(pages)):
+        ti = pages[i].title
+        for j in range(i + 1, len(pages)):
+            tj = pages[j].title
+            if tj in links[ti] or ti in links[tj]:
+                continue                          # đã nối rồi
+            sim = embeddings.cosine(vecs[i], vecs[j])
+            if sim >= threshold:
+                out.append((ti, tj, round(sim, 3)))
+    out.sort(key=lambda x: x[2], reverse=True)
+    return out[:limit]
+
+
+def forgotten_sources(vault: str | Path, *, limit: int = 30) -> list[str]:
+    """Note raw trong 00_Inbox CHƯA từng ingest (không có trong ledger) → 'bị bỏ quên'."""
+    import json
+
+    seen: set = set()
+    ledger_file = _ingest_ledger(vault)
+    if ledger_file.exists():
+        try:
+            seen = {Path(k).resolve() for k in json.loads(ledger_file.read_text(encoding="utf-8"))}
+        except (ValueError, OSError):
+            seen = set()
+    inbox = (Path(vault) / "00_Inbox").resolve()
+    out: list[str] = []
+    for n in all_notes_outside_wiki(vault):
+        rp = n.path.resolve()
+        if inbox in rp.parents and rp not in seen:
+            out.append(n.title)
+    return sorted(out)[:limit]
+
+
+@dataclass
+class DreamReport:
+    weak_ties: list[tuple[str, str, float]] = field(default_factory=list)
+    forgotten: list[str] = field(default_factory=list)
+    low_coverage: list[str] = field(default_factory=list)
+
+    def to_text(self) -> str:
+        out = ["🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)"]
+        out.append(f"\nLiên kết yếu (giống nhau nhưng CHƯA nối) — {len(self.weak_ties)}:")
+        out.extend(f"    - [[{a}]] ↔ [[{b}]]  (sim {s})" for a, b, s in self.weak_ties)
+        out.append(f"\nNguồn bị bỏ quên (raw chưa ingest) — {len(self.forgotten)}:")
+        out.extend(f"    - {t}" for t in self.forgotten[:15])
+        out.append(f"\nTrang thiếu nguồn (coverage thấp) — {len(self.low_coverage)}:")
+        out.extend(f"    - {t}" for t in self.low_coverage[:15])
+        return "\n".join(out)
+
+
+def dream(vault: str | Path, *, threshold: float = 0.55, limit: int = 15) -> DreamReport:
+    """Nightly Dreaming: weak-tie + nguồn bị quên + coverage thấp. Agent dùng để tự sinh Insight."""
+    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) != "moc"]
+    rep = DreamReport(
+        weak_ties=weak_ties(vault, threshold=threshold, limit=limit),
+        forgotten=forgotten_sources(vault),
+        low_coverage=[p.title for p in pages if not p.meta.get("source_count")],
+    )
+    log_event(
+        vault, "dream",
+        f"{len(rep.weak_ties)} weak-tie · {len(rep.forgotten)} nguồn quên · "
+        f"{len(rep.low_coverage)} thiếu nguồn",
+    )
+    return rep
+
+
+def generate_insight(vault: str | Path, title_a: str, title_b: str) -> dict:
+    """C2 'Insight Generation': từ 1 cặp weak-tie → trang draft 'Insight — A ↔ B'.
+
+    LLM tổng hợp góc nhìn chung nếu cấu hình được; nếu không (vd Antigravity/offline) → STUB
+    có cấu trúc để agent/người tự viết tiếp. Luôn `status=draft` → lint bắt để duyệt.
+    """
+    ta, tb = safe_title(title_a), safe_title(title_b)
+    pa, pb = wiki_dir(vault) / f"{ta}.md", wiki_dir(vault) / f"{tb}.md"
+    if not (pa.exists() and pb.exists()):
+        return {"error": "cần cả 2 trang tồn tại"}
+    body = ""
+    try:
+        from . import llm
+
+        prompt = (
+            "Hai trang wiki dưới đây tương đồng (weak-tie) nhưng CHƯA nối. Viết 1 đoạn ngắn "
+            "(tiếng Việt) nêu MỐI LIÊN HỆ ẩn / góc nhìn chung đáng ghi lại, link "
+            f"[[{ta}]] và [[{tb}]]. KHÔNG bịa ngoài 2 trang.\n\n"
+            f"# {ta}\n{load_note(pa).body[:1200]}\n\n# {tb}\n{load_note(pb).body[:1200]}"
+        )
+        body = llm.complete(prompt).strip()
+    except Exception:  # noqa: BLE001 — không có LLM → stub
+        body = ""
+    if not body:
+        body = (
+            f"> [!note] Insight nháp — cần tổng hợp\n"
+            f"> [[{ta}]] và [[{tb}]] tương đồng (weak-tie) nhưng chưa nối. "
+            f"Góc nhìn/mối liên hệ chung là gì?\n\n## Liên quan\n- [[{ta}]]\n- [[{tb}]]"
+        )
+    res = write_page(
+        vault, f"Insight — {ta} ↔ {tb}", body,
+        sources=[f"[[{ta}]]", f"[[{tb}]]"], page_type="note", status="draft",
+    )
+    log_event(vault, "insight", res["title"], f"← weak-tie [[{ta}]]↔[[{tb}]]")
+    return res
 
 
 # ── measure (đo lường hiệu quả, 0 LLM) ────────────────────────────────────────
@@ -642,6 +795,38 @@ def _synthesize_verified(
     return pages, {"probe": probe, "iters": iters, "pinned": pinned, "scores": scores}
 
 
+def _write_pages_evolving(
+    vault: str | Path, pages: list[tuple[str, str]], src_link: str
+) -> list[dict]:
+    """Ghi nhiều trang theo ngữ nghĩa Mem0 + tự nối A-MEM:
+
+    - Trang CHƯA có → ADD (write_page).
+    - Trang đã có & nguồn này ĐÃ đóng góp (src_link trong sources) → ghi đè lại trang của chính
+      nguồn (re-ingest nguồn đã sửa, không nhân đôi).
+    - Trang đã có nhưng từ nguồn KHÁC → MERGE (tích luỹ, không mất fact cũ).
+    Sau khi ghi xong tất cả → evolve_neighbors mỗi trang (graph tự dày lên).
+    """
+    written: list[dict] = []
+    for t, b in pages:
+        pf = wiki_dir(vault) / f"{safe_title(t)}.md"
+        if pf.exists():
+            ex = load_note(pf)
+            ex_srcs = ex.meta.get("sources") or []
+            if src_link in ex_srcs:                   # cùng nguồn → cập nhật trang của chính nó
+                res = write_page(
+                    vault, t, b, sources=ex_srcs,
+                    page_type=str(ex.meta.get("type", "concept")),
+                )
+            else:                                     # nguồn khác chạm khái niệm cũ → tích luỹ
+                res = merge_page(vault, t, b, sources=[src_link])
+        else:
+            res = write_page(vault, t, b, sources=[src_link], page_type="concept")
+        written.append(res)
+    for w in written:
+        w["auto_linked"] = evolve_neighbors(vault, w["title"])
+    return written
+
+
 def ingest(
     vault: str | Path, source: str | Path, *,
     page_title: str | None = None, force: bool = False, verify: bool = False,
@@ -682,7 +867,7 @@ def ingest(
         return {"action": "failed", "error": "LLM không trả trang nào", "source": src.title}
 
     src_link = f"[[{src.title}|{src.title.replace('_', ' ')}]]"
-    written = [write_page(vault, t, b, sources=[src_link], page_type="concept") for t, b in pages]
+    written = _write_pages_evolving(vault, pages, src_link)
     ledger[str(src.path)] = h
     try:
         ledger_file.write_text(json.dumps(ledger), encoding="utf-8")
@@ -723,6 +908,229 @@ def save_page(
     return res
 
 
+def page_digest(
+    vault: str | Path, *, limit: int = 120, summary_len: int = 110
+) -> list[dict]:
+    """Bản đồ trang ĐÃ CÓ: ``[{title, type, summary}]`` — để agent ĐỐI CHIẾU & ground ``[[link]]``.
+
+    Khác list tên trơ: kèm summary 1 dòng (``_first_prose``) nên agent semantic-match được
+    khái niệm đang viết ↔ trang sẵn có, link đúng tên thay vì đoán mò ra broken link. MOC lên
+    đầu (đó là bản đồ cụm). Cắt ``limit`` để không thổi context khi vault lớn.
+    """
+    out = [
+        {
+            "title": p.title,
+            "type": str(p.meta.get("type", "concept")),
+            "summary": _first_prose(p.body)[:summary_len],
+        }
+        for p in iter_wiki_pages(vault)
+    ]
+    out.sort(key=lambda d: (d["type"] != "moc", d["title"].lower()))
+    return out[:limit]
+
+
+def check_links(vault: str | Path, body: str) -> dict:
+    """Soi ``[[link]]`` trong ``body`` → target CHƯA có trang + gợi ý tên gần đúng.
+
+    Dùng làm feedback sau ``wiki_save``: agent thấy link 'lửng' thì sửa trỏ trang đã có (ground)
+    hoặc tạo trang mới. 'Hợp lệ' = trang wiki HOẶC note raw (giống định nghĩa broken ở ``lint``).
+    """
+    import difflib
+
+    wiki_titles = sorted(p.title for p in iter_wiki_pages(vault))
+    valid = set(wiki_titles) | {n.title for n in all_notes_outside_wiki(vault)}
+    targets = {m.split("|")[0].strip() for m in re.findall(r"\[\[([^\]]+)\]\]", body)}
+    broken = sorted(t for t in targets if t and t not in valid)
+    suggestions = {
+        t: near
+        for t in broken
+        if (near := difflib.get_close_matches(t, wiki_titles, n=2, cutoff=0.6))
+    }
+    return {"broken_links": broken, "suggestions": suggestions}
+
+
+# ── Memory Evolution v4.0 (Mem0 ADD/UPDATE/NOOP + A-MEM cập nhật ngược) ───────
+
+def _norm_text(s: str) -> str:
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def resolve_action(vault: str | Path, title: str, *, body: str = "") -> dict:
+    """Quyết định ADD / UPDATE / NOOP cho 1 concept (Mem0-style), 0 LLM.
+
+    - Trùng tên (sau safe_title): NOOP nếu nội dung mới đã nằm trong trang cũ, ngược lại UPDATE.
+    - Tên rất giống trang đã có (difflib ≥ 0.9): UPDATE vào trang đó → tránh tách đôi 1 khái niệm.
+    - Còn lại: ADD. Trả {"action", "target"} với target = trang đích khi UPDATE.
+    """
+    import difflib
+
+    title_s = safe_title(title)
+    by_title = {p.title: p for p in iter_wiki_pages(vault)}
+    if title_s in by_title:
+        if body and _norm_text(body) in _norm_text(by_title[title_s].body):
+            return {"action": "noop", "target": title_s}
+        return {"action": "update", "target": title_s}
+    near = difflib.get_close_matches(title_s, list(by_title), n=1, cutoff=0.9)
+    if near:
+        return {"action": "update", "target": near[0]}
+    return {"action": "add", "target": title_s}
+
+
+def merge_page(
+    vault: str | Path,
+    title: str,
+    new_body: str,
+    *,
+    sources: list[str] | None = None,
+    contradicts: str | None = None,
+) -> dict:
+    """UPDATE an toàn (A-MEM): KHÔNG ghi đè — append section có ngày + hợp nhất sources.
+
+    Giữ nguyên fact cũ (chống mất mát), thêm tri thức mới phía dưới. Tích hợp 'thông minh'
+    (viết lại gọn) là việc của agent qua wiki_save; merge_page là primitive an toàn mặc định.
+
+    `contradicts`: nếu thông tin mới TRÁI với claim cũ → chèn callout '⚠️ Mâu thuẫn' (Obsidian)
+    trích claim cũ + mới để lint bắt được + người duyệt (không tự ý quyết bên nào đúng).
+    """
+    title = safe_title(title)
+    page_file = wiki_dir(vault) / f"{title}.md"
+    if not page_file.exists():
+        return write_page(vault, title, new_body, sources=sources, page_type="concept")
+    existing = load_note(page_file)
+    today = datetime.date.today().isoformat()
+    addition = _strip_leading_frontmatter(new_body).strip()
+    if addition.startswith("#"):                      # bỏ H1 lặp tiêu đề
+        addition = re.sub(r"^#.*\n+", "", addition, count=1)
+    merged_sources = list(dict.fromkeys((existing.meta.get("sources") or []) + (sources or [])))
+    meta = dict(existing.meta)
+    meta.update(sources=merged_sources, source_count=len(merged_sources), updated=today)
+    if contradicts:
+        section = (
+            f"\n\n> [!warning] Mâu thuẫn (cần người duyệt) [{today}]\n"
+            f"> **Claim cũ:** {contradicts.strip()}\n"
+            f"> **Claim mới:** {addition}\n"
+        )
+        action = "conflict"
+    else:
+        section = f"\n\n## Cập nhật [{today}]\n\n{addition}\n"
+        action = "merged"
+    save_note(Note(path=page_file, meta=meta, body=existing.body.rstrip() + section))
+    rebuild_index(vault)
+    log_event(vault, "update", title, f"→ {action} ({len(merged_sources)} nguồn)")
+    return {"page": str(page_file), "action": action, "title": title}
+
+
+def supersede_claim(
+    vault: str | Path, title: str, old_claim: str, new_claim: str,
+    *, sources: list[str] | None = None,
+) -> dict:
+    """Thông tin mới ĐÈ thông tin cũ — AN TOÀN: thay claim cũ bằng mới trong thân chính, ĐỒNG THỜI
+    lưu claim cũ vào mục '## Đã thay thế (lịch sử)' (gạch ngang + ngày). Không mất provenance.
+
+    Dùng khi claim cũ SAI/lỗi thời (khác merge_page = bổ sung). 0 LLM (thao tác chuỗi).
+    """
+    title = safe_title(title)
+    page_file = wiki_dir(vault) / f"{title}.md"
+    if not page_file.exists():
+        return {"error": f"không có trang [[{title}]]"}
+    note = load_note(page_file)
+    today = datetime.date.today().isoformat()
+    old, new = old_claim.strip(), new_claim.strip()
+    found = bool(old) and old in note.body
+    body = note.body.replace(old, new, 1) if found else note.body
+    if not found:                                     # không thấy claim cũ → thêm mới vào cuối
+        body = body.rstrip() + f"\n\n{new}\n"
+    hist_entry = f"- [{today}] ~~{old}~~ → {new}"
+    if "## Đã thay thế (lịch sử)" in body:
+        body = body.replace(
+            "## Đã thay thế (lịch sử)", f"## Đã thay thế (lịch sử)\n{hist_entry}", 1
+        )
+    else:
+        body = body.rstrip() + f"\n\n## Đã thay thế (lịch sử)\n{hist_entry}\n"
+    meta = dict(note.meta)
+    meta["sources"] = list(dict.fromkeys((meta.get("sources") or []) + (sources or [])))
+    meta["source_count"] = len(meta["sources"])
+    meta["updated"] = today
+    save_note(Note(path=page_file, meta=meta, body=body))
+    rebuild_index(vault)
+    log_event(vault, "supersede", title, "→ claim cũ chuyển vào lịch sử")
+    return {
+        "page": str(page_file), "action": "superseded", "title": title, "found_old": bool(found),
+    }
+
+
+def pages_referencing(vault: str | Path, title: str) -> list[str]:
+    """Propagation (A-MEM 'cập nhật bộ nhớ sau update'): trang nào [[link]] tới `title`.
+
+    Sau khi đổi trang X → các trang trỏ tới X có thể đang nhắc thông tin cũ → nên rà lại.
+    """
+    title = safe_title(title)
+    return sorted(
+        p.title for p in iter_wiki_pages(vault)
+        if p.title != title and title in {t.split("|")[0].strip() for t in p.wikilinks}
+    )
+
+
+def _append_related_link(vault: str | Path, page_title: str, link_target: str) -> bool:
+    """Thêm [[link_target]] vào mục '## Liên quan' của trang (Obsidian: hiện ở graph + backlink)."""
+    pf = wiki_dir(vault) / f"{page_title}.md"
+    if not pf.exists():
+        return False
+    note = load_note(pf)
+    if f"[[{link_target}]]" in note.body:
+        return False
+    lines = note.body.rstrip().split("\n")
+    bullet = f"- [[{link_target}]]"
+    for i, ln in enumerate(lines):
+        if ln.strip() == "## Liên quan":
+            lines.insert(i + 1, bullet)
+            break
+    else:
+        lines += ["", "## Liên quan", bullet]
+    meta = dict(note.meta)
+    meta["updated"] = datetime.date.today().isoformat()
+    save_note(Note(path=pf, meta=meta, body="\n".join(lines)))
+    return True
+
+
+def evolve_neighbors(
+    vault: str | Path, title: str, *, k: int = 3, threshold: float = 0.55
+) -> list[str]:
+    """A-MEM 'link-then-evolve': sau khi viết trang X, tự nối 2 chiều tới top-k trang giống nhất
+    CHƯA nối. Graph tự dày lên mỗi lần ingest, 0 LLM (tái dùng vector cache). Trả tên trang đã nối.
+    """
+    from . import embeddings
+
+    title = safe_title(title)
+    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) != "moc"]
+    idx = {p.title: i for i, p in enumerate(pages)}
+    if title not in idx or len(pages) < 2:
+        return []
+    try:
+        vecs = _page_vectors(vault, pages)
+    except Exception:  # noqa: BLE001 — offline / no model
+        return []
+    xi = idx[title]
+    links = _link_graph(pages)
+    cands: list[tuple[str, float]] = []
+    for j, p in enumerate(pages):
+        if j == xi or p.title in links[title] or title in links[p.title]:
+            continue
+        sim = embeddings.cosine(vecs[xi], vecs[j])
+        if sim >= threshold:
+            cands.append((p.title, sim))
+    cands.sort(key=lambda x: x[1], reverse=True)
+    linked = []
+    for tj, _ in cands[:k]:
+        _append_related_link(vault, tj, title)        # láng giềng ← [[X]]
+        _append_related_link(vault, title, tj)        # X → [[láng giềng]]
+        linked.append(tj)
+    if linked:
+        rebuild_index(vault)
+        log_event(vault, "evolve", title, f"→ nối {', '.join(linked)}")
+    return linked
+
+
 def query_context(
     vault: str | Path, question: str, k: int = 5, *, full_body: bool = False
 ) -> dict:
@@ -752,7 +1160,14 @@ def query_context(
         entry = {"title": t, "snippet": snip.get(t, "")}
         if full_body:
             pf = wiki_dir(vault) / f"{t}.md"
-            entry["body"] = load_note(pf).body[:1500] if pf.exists() else snip.get(t, "")
+            if pf.exists():
+                note = load_note(pf)
+                entry["body"] = note.body[:1500]
+                # D4 coverage gate: gắn nhãn độ tin để LLM cân nhắc, không tin trang lửng.
+                entry["coverage"] = coverage_label(note.meta.get("source_count"))
+                entry["status"] = str(note.meta.get("status", ""))
+            else:
+                entry["body"] = snip.get(t, "")
         pages.append(entry)
     return {
         "question": question,
@@ -775,11 +1190,20 @@ def answer(vault: str | Path, question: str, k: int = 5) -> dict:
     from . import llm
 
     persona = load_persona(vault)
-    src = "\n\n".join(f"## {p['title']}\n{p.get('body') or p['snippet']}" for p in pages)
+
+    def _hdr(p: dict) -> str:
+        cov = p.get("coverage")
+        flag = " ⚠️CHƯA KIỂM CHỨNG" if p.get("status") in ("unverified", "draft") else ""
+        tag = f" (coverage: {cov}{flag})" if cov else ""
+        return f"## {p['title']}{tag}\n{p.get('body') or p['snippet']}"
+
+    src = "\n\n".join(_hdr(p) for p in pages)
     prompt = (
         (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
         + "Dựa CHỈ trên các trang wiki dưới đây, trả lời câu hỏi (tiếng Việt), kèm trích "
-        "nguồn [[Tên trang]]. Thiếu thông tin thì nói rõ, KHÔNG bịa.\n\n"
+        "nguồn [[Tên trang]]. Thiếu thông tin thì nói rõ, KHÔNG bịa.\n"
+        "Trang 'unsourced' hoặc '⚠️CHƯA KIỂM CHỨNG' CHỈ tham khảo — đừng dùng làm căn cứ "
+        "chắc chắn; nếu phải dùng, nêu rõ độ tin thấp.\n\n"
         f"# Câu hỏi\n{question}\n\n# Trang wiki liên quan\n{src}"
     )
     try:

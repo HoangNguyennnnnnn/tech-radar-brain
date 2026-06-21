@@ -102,6 +102,41 @@ class TestMCPServer:
         assert "wiki_save" in res["message"]
         assert "Nội dung nguồn cần tổng hợp" in res["source_content"]
 
+    def test_delegate_existing_pages_carry_summary_and_outline(self, server, monkeypatch):
+        # ĐỐI CHIẾU node: existing_pages phải kèm summary (không phải tên trơ) + có source_outline.
+        from types import SimpleNamespace
+
+        from secondbrain import wiki
+
+        wiki.write_page(
+            server.vault_path, "GraphRAG", "GraphRAG là retrieval trên đồ thị tri thức.",
+            page_type="concept",
+        )
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        (inbox / "long.md").write_text(
+            "---\ntags: []\n---\n# Tổng quan\n\n" + ("nội dung dài. " * 80)
+            + "\n## Neo4j\n\nLà CSDL đồ thị.\n## Cypher\n\nNgôn ngữ truy vấn.",
+            encoding="utf-8",
+        )
+        import secondbrain.config as cfg
+
+        monkeypatch.setattr(cfg, "get_settings", lambda: SimpleNamespace(llm_model="antigravity"))
+        res = server.wiki_ingest("00_Inbox/long.md")
+        gr = next(p for p in res["existing_pages"] if p["title"] == "GraphRAG")
+        assert "đồ thị" in gr["summary"]                  # có summary để semantic-match
+        assert any("Neo4j" in h for h in res["source_outline"])  # dàn ý để phân rã
+        assert res["suggested_min_pages"] >= 3            # nguồn dài → ép nhiều trang
+
+    def test_wiki_save_reports_broken_links_with_suggestions(self, server):
+        from secondbrain import wiki
+
+        wiki.write_page(server.vault_path, "GraphRAG", "Đồ thị tri thức.", page_type="concept")
+        res = server.wiki_save("Truy hồi", "Liên quan [[GraphRAGG]] và [[Neo4j]].")
+        assert "GraphRAGG" in res["broken_links"]          # link lửng được phát hiện
+        assert "GraphRAG" in res["link_suggestions"].get("GraphRAGG", [])  # gợi ý ground
+        assert "hint" in res
+
     def test_list_notes_returns_dict(self, server):
         result = server.list_notes("00_Inbox")
         assert isinstance(result, dict)
@@ -111,6 +146,45 @@ class TestMCPServer:
         result = server.wiki_lint()
         assert isinstance(result, dict)
         assert "total_pages" in result and "orphans" in result
+
+    def test_wiki_dream_returns_dict(self, server):
+        result = server.wiki_dream()
+        assert isinstance(result, dict)
+        assert {"weak_ties", "forgotten_sources", "low_coverage", "hint"} <= result.keys()
+
+    def test_wiki_save_reports_update_decision(self, server):
+        from secondbrain import wiki
+
+        wiki.write_page(server.vault_path, "Mem0", "cũ", page_type="concept")
+        res = server.wiki_save("Mem0", "nội dung mới khác hẳn")
+        assert res["decision"] == "update"
+        assert "note" in res and "auto_linked" in res
+
+    def test_wiki_update_appends_safely(self, server):
+        from secondbrain import wiki
+
+        wiki.write_page(server.vault_path, "A-MEM", "fact gốc.", page_type="concept")
+        res = server.wiki_update("A-MEM", "fact bổ sung.")
+        assert res["action"] == "merged"
+        assert "review_neighbors" in res                  # propagation list
+        page = (server.vault_path / "_Wiki" / "A-MEM.md").read_text(encoding="utf-8")
+        assert "fact gốc." in page and "fact bổ sung." in page
+
+    def test_wiki_update_flags_contradiction(self, server):
+        from secondbrain import wiki
+
+        wiki.write_page(server.vault_path, "Ver", "v1 năm 2024.", page_type="concept")
+        res = server.wiki_update("Ver", "v1 năm 2026.", contradicts="v1 năm 2024.")
+        assert res["action"] == "conflict"
+
+    def test_wiki_supersede_overwrites_with_history(self, server):
+        from secondbrain import wiki
+
+        wiki.write_page(server.vault_path, "Price", "Giá 5 đô.", page_type="concept")
+        res = server.wiki_supersede("Price", "Giá 5 đô.", "Giá 9 đô.")
+        assert res["action"] == "superseded" and "review_neighbors" in res
+        page = (server.vault_path / "_Wiki" / "Price.md").read_text(encoding="utf-8")
+        assert "Giá 9 đô." in page and "## Đã thay thế (lịch sử)" in page
 
     def test_wiki_query_returns_dict(self, server):
         result = server.wiki_query("graphrag")
@@ -181,7 +255,7 @@ class TestMCPRequestHandling:
         assert server._process_line(init)
         assert server._process_line(notif) is None
         data = json.loads(server._process_line(tools))
-        assert data["id"] == 2 and len(data["result"]["tools"]) == 9
+        assert data["id"] == 2 and len(data["result"]["tools"]) == 13
 
     def test_process_line_missing_params_no_crash(self, server):
         # thiếu params/jsonrpc không được TypeError (trước đây MCPRequest(**) sập)

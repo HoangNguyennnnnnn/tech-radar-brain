@@ -25,10 +25,11 @@ luôn cập nhật. Người dùng: tìm nguồn, hỏi câu đúng. LLM: tóm t
 tools/secondbrain/   # import là `secondbrain`
   config.py vault_io.py llm.py embeddings.py   # nền tảng (đọc/ghi note, LLM, embed)
   linking.py          # auto-link cosine (0 LLM)
-  capture.py          # capture web/commit/rss/meeting → 00_Inbox (raw)
+  capture.py          # capture web/commit/rss/meeting/file → 00_Inbox (raw)
+  office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
-tests/  67 xanh · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY}.md
+tests/  110 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
 ```
 Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · fastembed (search/link) · pytest/ruff. **0 Neo4j, 0 vector DB** — index.md + hybrid search đủ ở quy mô vừa.
 
@@ -40,19 +41,24 @@ uv run sb init --create              # PARA + _Atomic + _Wiki
 uv run sb validate                   # kiểm YAML note raw (bỏ qua _Wiki)
 
 uv run sb capture url|commit|rss|meeting <...>   # → 00_Inbox (raw, immutable)
+uv run sb capture file <path>        # .docx/.xlsx/.pptx (stdlib) + .pdf (cần --extra pdf) → 00_Inbox
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki ingest <note> --verify  # WiCER: probe→pin fact mất→recompile (≤2 vòng, chống mất fact; tốn thêm token)
 uv run sb wiki query "<câu hỏi>"     # index-first hybrid search → trang liên quan
 uv run sb wiki ask "<câu hỏi>"       # truy hồi + LLM tổng hợp câu trả lời + trích nguồn (cần LLM)
 uv run sb wiki search "<từ khoá>"    # BM25 + cosine trên _Wiki
 uv run sb wiki index                 # sinh lại _Wiki/_meta/index.md
+uv run sb wiki dream                 # Nightly Dreaming: weak-tie (giống nhưng chưa nối) + nguồn quên + coverage (0 LLM)
+uv run sb wiki dream --write-insights 3  # + sinh 3 trang Insight draft từ weak-tie hàng đầu (cần LLM, không thì stub)
 uv run sb wiki lint                  # orphan/broken/stale/missing-xref/mâu thuẫn/write-back chưa duyệt
 uv run sb wiki measure --report      # tỷ lệ tái sử dụng + recall + latency → docs/measurement-report.md
 uv run sb link <note>                # gợi ý note liên quan (cosine, 0 LLM)
 
 uv run pytest && uv run ruff check .   # luôn chạy trước khi báo "done"
 ```
-MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_ingest` `wiki_query` `wiki_lint` `capture_from_url`.
+MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_ingest` `wiki_query` `wiki_save` `wiki_update` `wiki_supersede` `wiki_lint` `wiki_dream` `capture_from_url` `capture_file`.
+
+> **Memory Evolution (v4.0, A-MEM/Mem0):** `wiki_save` trả `decision` (add/update/noop) + `auto_linked` (tự nối 2 chiều trang giống nhau). Khái niệm đã có trang → `wiki_update` (BỔ SUNG, không ghi đè; `contradicts=` để gắn cờ ⚠️ Mâu thuẫn) thay vì tạo trùng. Claim cũ SAI → `wiki_update`/`wiki_supersede` đưa claim cũ vào `## Đã thay thế (lịch sử)`. Cả hai trả `review_neighbors` (trang trỏ tới trang vừa đổi → rà lại = cập nhật bộ nhớ lan toả). Chi tiết: [`docs/SOTA-v4-plan.md`](docs/SOTA-v4-plan.md).
 
 ## 4. Workflow (chi tiết ở `_Wiki/_meta/_SCHEMA.md`)
 

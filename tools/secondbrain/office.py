@@ -1,0 +1,191 @@
+"""Trích text từ Office Open XML (.docx / .xlsx / .pptx) bằng stdlib zipfile + xml.etree.
+
+Triết lý 'không dep nặng' (xem `capture.py`): .docx/.xlsx/.pptx thực chất là ZIP chứa XML →
+đọc thẳng bằng stdlib, đủ tốt để feed LLM tổng hợp (lớp raw cần *nội dung*, không cần
+fidelity hoàn hảo). Trả markdown để giữ chút cấu trúc (heading Word, slide PPTX, bảng Excel).
+
+.pdf KHÔNG phải zip → cần parser riêng: dùng `pypdf` (pure-Python) qua `--extra pdf`. Thiếu
+thì báo lỗi rõ. Ngoài scope: .doc/.xls/.ppt cũ (OLE compound) — gợi ý 'Save As' bản mới.
+"""
+
+from __future__ import annotations
+
+import logging
+import re
+import zipfile
+from pathlib import Path
+from xml.etree import ElementTree as ET
+
+logger = logging.getLogger("secondbrain.office")
+
+# Namespace OOXML
+_W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"      # Word
+_A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"            # DrawingML (PPTX text)
+_S = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"        # Excel
+
+SUPPORTED = {".docx", ".xlsx", ".pptx", ".pdf"}
+
+_MAX_XLSX_ROWS = 1000   # chặn file Excel khổng lồ thổi tung note raw
+
+
+def extract_text(path: str | Path) -> str:
+    """Trích text (markdown) từ .docx/.xlsx/.pptx/.pdf. ValueError nếu định dạng không hỗ trợ."""
+    p = Path(path)
+    ext = p.suffix.lower()
+    if ext == ".docx":
+        return _docx(p)
+    if ext == ".xlsx":
+        return _xlsx(p)
+    if ext == ".pptx":
+        return _pptx(p)
+    if ext == ".pdf":
+        return _pdf(p)
+    raise ValueError(f"office.extract_text không hỗ trợ {ext!r} (chỉ {sorted(SUPPORTED)})")
+
+
+# ── PDF (.pdf) ────────────────────────────────────────────────────────────────
+
+def _pdf(path: Path) -> str:
+    """PDF → text mỗi trang, qua pypdf (lazy import). Thiếu dep → ValueError hướng dẫn cài."""
+    try:
+        from pypdf import PdfReader
+    except ModuleNotFoundError as e:
+        raise ValueError(
+            "đọc .pdf cần pypdf — chạy: uv sync --extra pdf  (rồi capture lại)"
+        ) from e
+    reader = PdfReader(str(path))
+    out: list[str] = []
+    for i, page in enumerate(reader.pages, 1):
+        try:
+            text = (page.extract_text() or "").strip()
+        except Exception as exc:  # noqa: BLE001 — 1 trang lỗi không nên hỏng cả file
+            logger.warning(f"pypdf trang {i} lỗi: {exc}")
+            text = ""
+        if text:
+            out.append(f"## Trang {i}\n\n{text}")
+    return "\n\n".join(out)
+
+
+# ── Word (.docx) ──────────────────────────────────────────────────────────────
+
+def _docx(path: Path) -> str:
+    """word/document.xml: mỗi <w:p> 1 đoạn; <w:t> chứa text; <w:pStyle> Heading → '#'."""
+    with zipfile.ZipFile(path) as z:
+        root = ET.fromstring(z.read("word/document.xml"))
+    out: list[str] = []
+    for para in root.iter(f"{_W}p"):
+        text = "".join(t.text for t in para.iter(f"{_W}t") if t.text).strip()
+        if not text:
+            continue
+        style = para.find(f"{_W}pPr/{_W}pStyle")
+        val = style.get(f"{_W}val", "") if style is not None else ""
+        if val.lower().startswith("heading"):
+            level = next((c for c in val if c.isdigit()), "2")
+            out.append(f"{'#' * min(int(level), 6)} {text}")
+        else:
+            out.append(text)
+    return "\n\n".join(out)
+
+
+# ── PowerPoint (.pptx) ────────────────────────────────────────────────────────
+
+def _pptx(path: Path) -> str:
+    """ppt/slides/slideN.xml: text nằm trong <a:t>. Gom theo từng slide, đúng thứ tự."""
+    out: list[str] = []
+    with zipfile.ZipFile(path) as z:
+        slides = sorted(
+            (n for n in z.namelist() if re.fullmatch(r"ppt/slides/slide\d+\.xml", n)),
+            key=lambda n: int(re.search(r"(\d+)", n).group(1)),
+        )
+        for i, name in enumerate(slides, 1):
+            root = ET.fromstring(z.read(name))
+            texts = [t.text.strip() for t in root.iter(f"{_A}t") if t.text and t.text.strip()]
+            if texts:
+                out.append(f"## Slide {i}\n\n" + "\n".join(texts))
+    return "\n\n".join(out)
+
+
+# ── Excel (.xlsx) ─────────────────────────────────────────────────────────────
+
+def _col_index(ref: str) -> int:
+    """'B3' → 1 (cột B, 0-based). Giữ đúng vị trí cột kể cả ô trống ở giữa."""
+    letters = "".join(ch for ch in ref if ch.isalpha())
+    idx = 0
+    for ch in letters:
+        idx = idx * 26 + (ord(ch.upper()) - ord("A") + 1)
+    return idx - 1 if letters else 0
+
+
+def _shared_strings(z: zipfile.ZipFile) -> list[str]:
+    root = ET.fromstring(z.read("xl/sharedStrings.xml"))
+    return ["".join(t.text or "" for t in si.iter(f"{_S}t")) for si in root.findall(f"{_S}si")]
+
+
+def _sheet_names(z: zipfile.ZipFile) -> list[str]:
+    try:
+        root = ET.fromstring(z.read("xl/workbook.xml"))
+    except KeyError:
+        return []
+    return [s.get("name", "") for s in root.iter(f"{_S}sheet")]
+
+
+def _cell_value(cell: ET.Element, shared: list[str]) -> str:
+    t = cell.get("t", "")
+    if t == "s":                                   # shared string: <v> là index
+        v = cell.find(f"{_S}v")
+        if v is not None and v.text and v.text.isdigit():
+            i = int(v.text)
+            return shared[i] if 0 <= i < len(shared) else ""
+        return ""
+    if t == "inlineStr":
+        return "".join(x.text or "" for x in cell.iter(f"{_S}t"))
+    v = cell.find(f"{_S}v")
+    return (v.text or "") if v is not None else ""
+
+
+def _sheet_to_md(xml_bytes: bytes, shared: list[str]) -> str:
+    """1 worksheet → bảng markdown. Hàng đầu làm header. Cắt ở _MAX_XLSX_ROWS."""
+    root = ET.fromstring(xml_bytes)
+    rows: list[list[str]] = []
+    for row in root.iter(f"{_S}row"):
+        cells: dict[int, str] = {}
+        for c in row.findall(f"{_S}c"):
+            cells[_col_index(c.get("r", ""))] = _cell_value(c, shared)
+        if not cells:
+            continue
+        line = [cells.get(i, "") for i in range(max(cells) + 1)]
+        if any(v.strip() for v in line):
+            rows.append(line)
+        if len(rows) >= _MAX_XLSX_ROWS:
+            rows.append([f"… (cắt bớt — vượt quá {_MAX_XLSX_ROWS} hàng)"])
+            break
+    if not rows:
+        return ""
+    width = max(len(r) for r in rows)
+
+    def _fmt(r: list[str]) -> str:
+        padded = r + [""] * (width - len(r))
+        return "| " + " | ".join(s.replace("|", r"\|").strip() for s in padded) + " |"
+
+    md = [_fmt(rows[0])]
+    md.append("| " + " | ".join(["---"] * width) + " |")
+    md.extend(_fmt(r) for r in rows[1:])
+    return "\n".join(md)
+
+
+def _xlsx(path: Path) -> str:
+    with zipfile.ZipFile(path) as z:
+        names = set(z.namelist())
+        shared = _shared_strings(z) if "xl/sharedStrings.xml" in names else []
+        labels = _sheet_names(z)
+        sheet_files = sorted(
+            (n for n in names if re.fullmatch(r"xl/worksheets/sheet\d+\.xml", n)),
+            key=lambda n: int(re.search(r"(\d+)", n).group(1)),
+        )
+        out: list[str] = []
+        for i, sf in enumerate(sheet_files):
+            label = labels[i] if i < len(labels) else f"Sheet{i + 1}"
+            table = _sheet_to_md(z.read(sf), shared)
+            if table:
+                out.append(f"## {label}\n\n{table}")
+    return "\n\n".join(out)

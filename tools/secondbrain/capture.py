@@ -5,6 +5,7 @@ Thu thập tự nhiên từ digital footprint thay vì bắt user viết note th
   - capture_from_commit(message)  : git commit message → Decision note
   - capture_from_rss(feeds)       : RSS/Atom feed → note mỗi item
   - capture_from_transcript(text) : meeting transcript → causal extract → Meeting note
+  - capture_from_file(path)       : .docx/.xlsx/.pptx → trích text (stdlib) → note
 
 Core Python: dùng stdlib (urllib + html.parser + xml.etree), không dep nặng.
 Differentiator: chạy Noise Gate (Phase 12) trước khi save khi SB_NOISE_FILTER_ENABLED.
@@ -223,6 +224,43 @@ def capture_from_url(
         saved = _save(content, fname, vault)
 
     return CaptureResult(title=title, content=content, source=url, saved_path=saved)
+
+
+_FILE_TAG = {
+    ".docx": "type/word", ".xlsx": "type/excel", ".pptx": "type/pptx", ".pdf": "type/pdf",
+}
+
+
+def capture_from_file(path: str | Path, vault: Path, save: bool = True) -> CaptureResult:
+    """Office/PDF file (.docx/.xlsx/.pptx/.pdf) → trích text → note 00_Inbox (nguồn raw).
+
+    .docx/.xlsx/.pptx: stdlib. .pdf: cần `uv sync --extra pdf`. .doc/.xls/.ppt cũ chưa hỗ trợ.
+    """
+    from . import office
+
+    src = Path(path)
+    if not src.exists():
+        raise FileNotFoundError(f"không thấy file: {src}")
+    ext = src.suffix.lower()
+    if ext not in office.SUPPORTED:
+        raise ValueError(
+            f"định dạng {ext or '(không rõ)'} chưa hỗ trợ. Hỗ trợ: "
+            f"{', '.join(sorted(office.SUPPORTED))}. "
+            "(.pdf/.doc/.xls/.ppt cần dep riêng — hãy 'Save As' .docx/.xlsx/.pptx)"
+        )
+    text = office.extract_text(src).strip()
+    if not text:
+        text = "_(không trích được text — file rỗng hoặc chỉ chứa ảnh/đối tượng nhúng)_"
+    title = src.stem
+    body = f"> Nguồn (file): {src.name}\n\n{text}"
+    content = _build_note(
+        title, body, source=f"file:{src.name}", tags=["type/file-capture", _FILE_TAG[ext]]
+    )
+    saved = None
+    if save:
+        fname = f"{date.today().isoformat()}_{_slugify(title)}.md"
+        saved = _save(content, fname, vault)
+    return CaptureResult(title=title, content=content, source=f"file:{src.name}", saved_path=saved)
 
 
 def capture_from_commit(

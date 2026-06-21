@@ -126,6 +126,26 @@ def capture_url(
         console.print(f"[bold]{result.title}[/]\n\n{result.content[:600]}...")
 
 
+@capture_app.command("file")
+def capture_file(
+    path: str = typer.Argument(..., help="File .docx / .xlsx / .pptx / .pdf"),
+    no_save: bool = typer.Option(False, "--no-save", help="Chỉ xem, không lưu"),
+) -> None:
+    """Office/PDF file (.docx/.xlsx/.pptx/.pdf) → trích text → note trong 00_Inbox/."""
+    from .capture import capture_from_file
+
+    vault = get_settings().vault_path
+    try:
+        result = capture_from_file(path, vault, save=not no_save)
+    except Exception as e:
+        console.print(f"[red]Lỗi: {e}[/]")
+        raise typer.Exit(1) from e
+    if result.saved_path:
+        console.print(f"[green]✓ Đã lưu: {result.saved_path}[/]")
+    else:
+        console.print(f"[bold]{result.title}[/]\n\n{result.content[:600]}...")
+
+
 @capture_app.command("commit")
 def capture_commit(
     message: str = typer.Argument(..., help="Commit message"),
@@ -318,6 +338,35 @@ def wiki_lint(
     console.print(rep.to_text())
     detail = f"orphan={len(rep.orphans)} broken={len(rep.broken_links)} stale={len(rep.stale)}"
     wiki.log_event(vault, "lint", f"{rep.total_pages} trang", detail)
+
+
+@wiki_app.command("dream")
+def wiki_dream(
+    threshold: float = typer.Option(0.55, "--threshold", help="Ngưỡng cosine coi là liên kết yếu"),
+    limit: int = typer.Option(15, "--limit", help="Số cặp weak-tie tối đa"),
+    out: str = typer.Option("", "--out", help="Ghi báo cáo ra file (cho nightly CI)"),
+    write_insights: int = typer.Option(
+        0, "--write-insights", help="Sinh N trang Insight draft từ weak-tie hàng đầu"
+    ),
+) -> None:
+    """Nightly Dreaming: weak-tie discovery + nguồn bị quên + coverage thấp (0 LLM)."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    with console.status("Đang trầm tư (đối chiếu chéo các trang)..."):
+        rep = wiki.dream(vault, threshold=threshold, limit=limit)
+    text = rep.to_text()
+    console.print(text)
+    for a, b, _ in rep.weak_ties[:write_insights]:
+        res = wiki.generate_insight(vault, a, b)
+        if "error" not in res:
+            console.print(f"[green]✓ Insight draft: {res['title']}[/]")
+    if out:
+        p = Path(out)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        today = __import__("datetime").date.today().isoformat()
+        p.write_text(f"# Nightly Dreaming — {today}\n\n```\n{text}\n```\n", encoding="utf-8")
+        console.print(f"[green]✓ Báo cáo: {out}[/]")
 
 
 @wiki_app.command("measure")

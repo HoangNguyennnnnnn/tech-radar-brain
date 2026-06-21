@@ -344,8 +344,11 @@ def test_guide_type_is_navigational_not_noise(tmp_path: Path):
     # Trang type=guide (hướng dẫn): không bị tính orphan / low_coverage / weak-tie dù 0 nguồn.
     _page(tmp_path, "Concept", "noi dung", type="concept")
     _page(tmp_path, "Huong dan", "cách dùng", type="guide", source_count=0)
+    # Guide giải thích marker '[!warning] Mâu thuẫn' KHÔNG bị tính là trang mâu thuẫn.
+    _page(tmp_path, "Doc mau thuan", "ví dụ marker: > [!warning] Mâu thuẫn ...", type="guide")
     rep = wiki.lint(tmp_path)
     assert "Huong dan" not in rep.orphans                 # guide không cần inbound link
+    assert "Doc mau thuan" not in rep.contradictions      # guide chỉ giải thích, không phải cờ thật
     dr = wiki.dream(tmp_path)
     assert "Huong dan" not in dr.low_coverage             # guide không bị đòi nguồn
 

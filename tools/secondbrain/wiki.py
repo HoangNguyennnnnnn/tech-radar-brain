@@ -319,8 +319,10 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
                 broken_by[t] += 1
         if not p.meta.get("type") or not p.meta.get("updated"):
             rep.missing_frontmatter.append(p.title)
-        # Chỉ tính khi có CỜ mâu thuẫn thật (callout/marker), không phải mọi lần nhắc chữ.
-        if re.search(r"(?:\[!warning\]|⚠️)\s*Mâu thuẫn", p.body):
+        # Chỉ tính khi có CỜ mâu thuẫn thật (callout/marker) trên trang TRI THỨC — trang
+        # hướng dẫn/bản đồ giải thích marker thì bỏ qua (tránh false-positive).
+        if str(p.meta.get("type")) not in _NAV_TYPES and \
+                re.search(r"(?:\[!warning\]|⚠️)\s*Mâu thuẫn", p.body):
             rep.contradictions.append(p.title)
         # D2: nguồn là URL ngoài nhưng KHÔNG có bản capture → provenance không truy được.
         for s in p.meta.get("sources") or []:

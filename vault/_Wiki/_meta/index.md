@@ -5,7 +5,7 @@ updated: 2026-06-21
 
 # Index — Catalog wiki
 
-> 40 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 33 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
@@ -32,12 +32,7 @@ updated: 2026-06-21
 
 ## Note
 
-- [[20 Quy luật Tiền bạc trong Kỷ nguyên AI]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
-- [[Agent-to-Agent Commerce]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
-- [[Agentic Money Loops]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
-- [[AI Client Acquisition (Agency)]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
 - [[AutoGPT]] — AutoGPT (bởi Significant-Gravitas) là một trong những nền tảng AI Agent tự trị (Autonomous · coverage: low (1 nguồn)
-- [[Automated AI Monetization]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
 - [[Awesome LLM Knowledge Bases]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md` · coverage: low (1 nguồn)
 - [[Cloud Automation (Zero-Cost)]] — Cloud Automation (Zero-Cost) là giải pháp đưa các tác vụ tự động hóa của Second Brain (như · coverage: unsourced
 - [[ECC (Agent Harness System)]] — ECC (phát triển bởi *affaan-m*) là một "hệ điều hành" (Harness/Operator System) dành riêng · coverage: low (1 nguồn)
@@ -46,11 +41,9 @@ updated: 2026-06-21
 - [[LLM Router (Cost Optimization)]] — LLM Router (Bộ định tuyến Mô hình) là một chiến lược tối ưu chi phí cốt lõi trong kiến trú · coverage: unsourced
 - [[LLM Wiki App (lucasastorian)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc.md` · coverage: low (1 nguồn)
 - [[LLM Wiki App (nashsu)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr.md` · coverage: low (1 nguồn)
-- [[Micro-SaaS Seeding]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
 - [[Nightly Dreaming (LLM Wiki)]] — Nightly Dreaming (Ngủ mơ hàng đêm) là một cơ chế tự động hóa bậc cao trong kiến trúc [[LLM · coverage: low (1 nguồn)
 - [[OpenHermes (Dataset)]] — OpenHermes (Tiêu biểu là phiên bản OpenHermes 2.5) là một tập dữ liệu (dataset) và chuỗi m · coverage: low (1 nguồn)
 - [[SOTA Second Brain v3.0]] — SOTA Second Brain v3.0 là bản thiết kế nâng cấp toàn diện dựa trên triết lý [[LLM Wiki Pat · coverage: unsourced
-- [[The Cold Start Problem (AI)]] — The Cold Start Problem (Vấn đề Khởi đầu lạnh) trong bối cảnh thương mại AI là nghịch lý kh · coverage: unsourced
 - [[Tong-quan-ve-MCP-Second-Brain]] — Hệ thống MCP secondbrain của tôi có những công cụ gì và phân biệt chúng như thế nào? · coverage: unsourced
 - [[Two-Vault Model (LLM Wiki)]] — Two-Vault Model (Mô hình Hai Hầm chứa) hay còn gọi là Separation of Concerns, là một giải  · coverage: unsourced
 - [[Understand-Anything (Graph Tool)]] — Understand-Anything (bởi Egonex-AI) là một công cụ phân tích tự động, giúp chuyển đổi bất  · coverage: low (1 nguồn)

@@ -26,9 +26,7 @@ updated: '2026-06-21'
 - **Tư duy Nhân sự (Harness):** Thay vì chỉ gọi API đơn thuần, AI tự động rút kinh nghiệm (Instincts) khi phân tích tài liệu lỗi.
 
 ## Ứng dụng Thực tiễn
-Kiến trúc SOTA v3.0 được sinh ra để làm động cơ lõi cho các chiến dịch **[[Automated AI Monetization]]** và thực thi tự động **[[20 Quy luật Tiền bạc trong Kỷ nguyên AI]]**.
-
-So với AutoGPT (cồng kềnh, cần Docker, kéo thả UI), kiến trúc của chúng ta ưu tiên "Markdown-first" và "Local-first" với chi phí vận hành **$0/tháng**.
+So với [[AutoGPT]] (cồng kềnh, cần Docker, kéo thả UI), kiến trúc của chúng ta ưu tiên "Markdown-first" và "Local-first" với chi phí vận hành **$0/tháng**.
 
 ## Liên quan
 - [[AI Hermes (Nous Research)]]

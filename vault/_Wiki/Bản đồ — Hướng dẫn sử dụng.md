@@ -1,0 +1,24 @@
+---
+type: moc
+tags: [type/moc, domain/pkm]
+status: evergreen
+updated: 2026-06-21
+---
+
+# Bản đồ — Hướng dẫn sử dụng
+
+> **MOC**: điểm vào để học cách dùng "bộ não thứ hai". Bắt đầu từ trên xuống.
+
+## Bắt đầu ở đây
+- [[Hướng dẫn — Second Brain vận hành thế nào]] — triết lý, 3 lớp, 3 thao tác, Memory Evolution.
+- [[Hướng dẫn — Sử dụng hằng ngày]] — vòng lặp Nạp → Tổng hợp → Hỏi → Trầm tư & Duyệt.
+- [[Hướng dẫn — Lệnh & MCP tools]] — tra cứu lệnh `sb` + MCP tools.
+
+## Nền tảng & kiến trúc
+- [[Tong-quan-ve-MCP-Second-Brain]] — cách AI agent nối vào não qua MCP.
+- [[SOTA Second Brain v3.0]] — bản thiết kế tổng thể.
+- [[Nightly Dreaming (LLM Wiki)]] — cơ chế tự khám phá liên kết.
+
+## Lý thuyết SOTA đứng sau Memory Evolution
+- [[A-MEM (Agentic Memory)]] — mạng note Zettelkasten + cập nhật ngược.
+- [[Mem0]] — quyết định ADD/UPDATE/DELETE/NOOP cho bộ nhớ.

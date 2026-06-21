@@ -5,7 +5,7 @@ updated: 2026-06-21
 
 # Index — Catalog wiki
 
-> 33 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 37 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
@@ -25,8 +25,15 @@ updated: 2026-06-21
 - [[Hermes 3 (LLM)]] — Hermes 3 là dòng LLM tổng quát của [[AI Hermes (Nous Research)]], fine-tune trên Llama · coverage: low (1 nguồn)
 - [[Hermes Agent]] — Hermes Agent là AI agent tự cải thiện (self-improving) mã nguồn mở của · coverage: low (1 nguồn)
 
+## Hướng dẫn
+
+- [[Hướng dẫn — Lệnh & MCP tools]] — Tra cứu nhanh. Workflow đầy đủ ở [[Hướng dẫn — Sử dụng hằng ngày]].
+- [[Hướng dẫn — Second Brain vận hành thế nào]] — [!abstract] Tóm tắt 1 câu
+- [[Hướng dẫn — Sử dụng hằng ngày]] — [!tip] Vòng lặp 1 ngày
+
 ## Maps
 
+- [[Bản đồ — Hướng dẫn sử dụng]] — MOC: điểm vào để học cách dùng "bộ não thứ hai". Bắt đầu từ trên xuống.
 - [[Bản đồ — Quản lý tri thức]] — MOC: bản đồ về cách *tổ chức & truy hồi tri thức cá nhân*, và vì sao dự án chọn LLM-Wiki.
 - [[Bản đồ — RAG và Truy hồi]] — MOC (Map of Content): trang điều hướng gom mọi trang về *truy hồi tăng cường sinh* và
 

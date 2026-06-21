@@ -1,0 +1,54 @@
+---
+type: guide
+tags: [type/guide, domain/pkm]
+status: evergreen
+updated: 2026-06-21
+source_count: 0
+sources: []
+---
+
+# Hướng dẫn — Lệnh & MCP tools
+
+> Tra cứu nhanh. Workflow đầy đủ ở [[Hướng dẫn — Sử dụng hằng ngày]].
+
+## Lệnh CLI (`sb ...`)
+| Lệnh | Việc |
+|---|---|
+| `sb init --create` | Tạo cấu trúc PARA + `_Wiki` |
+| `sb capture url\|file\|commit\|rss\|meeting <...>` | Nạp nguồn → `00_Inbox/` (thô, bất biến) |
+| `sb wiki ingest <note> [--verify]` | Nguồn → phân rã nhiều trang wiki (cần LLM) |
+| `sb wiki query "<hỏi>"` | Index-first hybrid search → trang liên quan (0 LLM) |
+| `sb wiki ask "<hỏi>"` | Truy hồi + LLM trả lời kèm trích nguồn (cần LLM) |
+| `sb wiki search "<từ khoá>"` | BM25 + cosine trên `_Wiki` |
+| `sb wiki dream [--write-insights N]` | Weak-tie + nguồn quên + coverage; tuỳ chọn sinh Insight draft |
+| `sb wiki lint` | Sức khoẻ wiki: orphan/broken/mâu thuẫn/nguồn không truy được |
+| `sb wiki index` | Sinh lại `index.md` |
+| `sb wiki measure --report` | Tỷ lệ tái dùng + recall + latency |
+| `sb link <note>` | Gợi ý note liên quan (cosine, 0 LLM) |
+
+> Cài LLM cục bộ để chạy ingest/ask không cần agent: đặt `SB_LLM_MODEL` (Ollama/API) trong `.env`.
+> `--extra pdf` để đọc PDF; `--extra ai` để có LLM + embedding.
+
+## MCP tools (cho AI agent: Antigravity / Claude / Cursor…)
+Xem cách nối: [[Tong-quan-ve-MCP-Second-Brain]].
+
+| Tool | Việc |
+|---|---|
+| `read_brain` | Tra não (wiki trước, fallback note thô) + tiêm persona |
+| `wiki_query` | Index-first search → trang liên quan |
+| `wiki_ingest` | Tổng hợp 1 nguồn → nhiều trang (dưới Antigravity: giao việc cho agent) |
+| `wiki_save` | Lưu/ghi đè 1 trang; trả `decision` (add/update/noop) + `auto_linked` |
+| `wiki_update` | **Bổ sung** vào trang đã có (không ghi đè); `contradicts=` để gắn cờ ⚠️ |
+| `wiki_supersede` | Thông tin mới **đè** cái cũ; claim cũ vào `## Đã thay thế (lịch sử)` |
+| `wiki_dream` | Weak-tie + nguồn quên + coverage → gợi ý tự sinh Insight |
+| `wiki_lint` | Health-check wiki |
+| `save_learning` | Lưu câu trả lời giá trị thành trang (tự gắn wikilink) |
+| `capture_from_url` / `capture_file` | Nạp web / file Office-PDF → `00_Inbox/` |
+| `list_notes` / `reflect_to_brain` | Liệt kê note / ghi nhanh ghi chú |
+
+## Khi nào dùng tool nào? (cập nhật bộ nhớ)
+- Khái niệm **mới hoàn toàn** → `wiki_save` (tạo trang).
+- Khái niệm **đã có**, thêm ý → `wiki_update`.
+- Thông tin mới **trái** cái cũ → `wiki_update(contradicts="claim cũ")` → ⚠️ chờ duyệt.
+- Cái cũ **SAI/lỗi thời** → `wiki_supersede(old, new)` → cũ vào lịch sử.
+- Sau khi đổi 1 trang → đọc `review_neighbors` để rà các trang liên quan.

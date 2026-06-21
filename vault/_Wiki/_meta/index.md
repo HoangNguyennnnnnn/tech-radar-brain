@@ -5,7 +5,7 @@ updated: 2026-06-21
 
 # Index — Catalog wiki
 
-> 37 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 57 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
@@ -27,13 +27,33 @@ updated: 2026-06-21
 
 ## Hướng dẫn
 
+- [[Case 1 — ADD (khái niệm mới)]] — [[Tool — Memory Evolution (tổng quan)]] · trước: — · sau: [[Case 2 — MERGE (nguồn khác bổ 
+- [[Case 2 — MERGE (nguồn khác bổ sung)]] — [[Tool — Memory Evolution (tổng quan)]] · trước: [[Case 1 — ADD (khái niệm mới)]] · sau: [
+- [[Case 3 — Re-ingest (ghi đè trang của nguồn)]] — [[Tool — Memory Evolution (tổng quan)]] · trước: [[Case 2 — MERGE (nguồn khác bổ sung)]] ·
+- [[Case 4 — NOOP (tránh trùng lặp)]] — [[Tool — Memory Evolution (tổng quan)]] · trước: [[Case 3 — Re-ingest (ghi đè trang của ng
+- [[Case 5 — Mâu thuẫn (thông tin trái nhau)]] — [[Tool — Memory Evolution (tổng quan)]] · trước: [[Case 4 — NOOP (tránh trùng lặp)]] · sau
+- [[Case 6 — Supersede (claim cũ sai)]] — [[Tool — Memory Evolution (tổng quan)]] · trước: [[Case 5 — Mâu thuẫn (thông tin trái nhau
+- [[Case 7 — Evolve (tự nối láng giềng)]] — [[Tool — Memory Evolution (tổng quan)]] · trước: [[Case 6 — Supersede (claim cũ sai)]] · s
+- [[Case 8 — Propagation (lan toả sau update)]] — [[Tool — Memory Evolution (tổng quan)]] · trước: [[Case 7 — Evolve (tự nối láng giềng)]] ·
 - [[Hướng dẫn — Lệnh & MCP tools]] — Tra cứu nhanh. Workflow đầy đủ ở [[Hướng dẫn — Sử dụng hằng ngày]].
 - [[Hướng dẫn — Second Brain vận hành thế nào]] — [!abstract] Tóm tắt 1 câu
 - [[Hướng dẫn — Sử dụng hằng ngày]] — [!tip] Vòng lặp 1 ngày
+- [[Kiến trúc — Hai chế độ chạy]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. Điểm dễ nhầm nhất của project.
+- [[Kiến trúc — Luồng dữ liệu end-to-end]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. Đi từ nguồn thô tới câu trả lời.
+- [[Kiến trúc — Triết lý, 3 lớp & module]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]].
+- [[Tham chiếu — Cấu hình & cài đặt]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]].
+- [[Tham chiếu — Guardrails & Edge cases]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. Những gì giữ hệ thống an toàn & không sập.
+- [[Tool — Capture (nạp nguồn)]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. File: `capture.py`, `office.py`.
+- [[Tool — Dream (Nightly Dreaming)]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. File: `wiki.py` → `dream`. Nền: [[Nightly Dr
+- [[Tool — Ingest & WiCER]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. File: `wiki.py` → `ingest()`.
+- [[Tool — Lint & Hygiene]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. File: `wiki.py` → `lint` (`LintReport`).
+- [[Tool — Memory Evolution (tổng quan)]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. Lõi v4.0, theo [[A-MEM (Agentic Memory)]] + 
+- [[Tool — Truy hồi (Search, Query, Ask)]] — Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. File: `wiki.py` → `search`/`query_context`/`
 
 ## Maps
 
 - [[Bản đồ — Hướng dẫn sử dụng]] — MOC: điểm vào để học cách dùng "bộ não thứ hai". Bắt đầu từ trên xuống.
+- [[Bản đồ — Kiến trúc kỹ thuật]] — MOC kỹ thuật: giải thích toàn bộ tool ở mức module/hàm. Dành cho người muốn hiểu sâu
 - [[Bản đồ — Quản lý tri thức]] — MOC: bản đồ về cách *tổ chức & truy hồi tri thức cá nhân*, và vì sao dự án chọn LLM-Wiki.
 - [[Bản đồ — RAG và Truy hồi]] — MOC (Map of Content): trang điều hướng gom mọi trang về *truy hồi tăng cường sinh* và
 

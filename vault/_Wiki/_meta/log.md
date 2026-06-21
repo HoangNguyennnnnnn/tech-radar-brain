@@ -363,3 +363,14 @@ orphan=0 broken=0 stale=0
 
 ## [2026-06-21] lint | 37 trang
 orphan=0 broken=0 stale=0
+
+## [2026-06-21] query | SOTA Second Brain v3.0
+
+## [2026-06-21] lint | 57 trang
+orphan=0 broken=4 stale=0
+
+## [2026-06-21] lint | 57 trang
+orphan=0 broken=1 stale=0
+
+## [2026-06-21] lint | 57 trang
+orphan=0 broken=0 stale=0

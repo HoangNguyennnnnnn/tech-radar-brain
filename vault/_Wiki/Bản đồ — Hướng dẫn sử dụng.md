@@ -19,6 +19,9 @@ updated: 2026-06-21
 - [[SOTA Second Brain v3.0]] — bản thiết kế tổng thể.
 - [[Nightly Dreaming (LLM Wiki)]] — cơ chế tự khám phá liên kết.
 
+## Đi sâu kỹ thuật (toàn bộ tool, mức hàm/file)
+- [[Bản đồ — Kiến trúc kỹ thuật]] — giải thích **toàn bộ tool**: kiến trúc, từng tool, 8 case, tham chiếu.
+
 ## Lý thuyết SOTA đứng sau Memory Evolution
 - [[A-MEM (Agentic Memory)]] — mạng note Zettelkasten + cập nhật ngược.
 - [[Mem0]] — quyết định ADD/UPDATE/DELETE/NOOP cho bộ nhớ.

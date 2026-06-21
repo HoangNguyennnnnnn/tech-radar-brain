@@ -340,6 +340,16 @@ def test_all_notes_outside_wiki(tmp_path: Path):
 
 # ── Nightly Dreaming (SOTA) ──────────────────────────────────────────────────
 
+def test_guide_type_is_navigational_not_noise(tmp_path: Path):
+    # Trang type=guide (hướng dẫn): không bị tính orphan / low_coverage / weak-tie dù 0 nguồn.
+    _page(tmp_path, "Concept", "noi dung", type="concept")
+    _page(tmp_path, "Huong dan", "cách dùng", type="guide", source_count=0)
+    rep = wiki.lint(tmp_path)
+    assert "Huong dan" not in rep.orphans                 # guide không cần inbound link
+    dr = wiki.dream(tmp_path)
+    assert "Huong dan" not in dr.low_coverage             # guide không bị đòi nguồn
+
+
 def test_coverage_label_thresholds():
     assert wiki.coverage_label(15).startswith("high")
     assert wiki.coverage_label(3).startswith("medium")

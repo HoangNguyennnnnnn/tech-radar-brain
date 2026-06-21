@@ -22,6 +22,9 @@ from pathlib import Path
 from .vault_io import Note, iter_notes, load_note, save_note
 
 WIKI_SUBDIR = "_Wiki"
+# Trang ĐIỀU HƯỚNG/meta (bản đồ, hướng dẫn): không phải tri thức từ nguồn → loại khỏi
+# orphan / weak-tie / coverage để không gây nhiễu lint & dream.
+_NAV_TYPES = {"moc", "guide"}
 # Số ký tự nguồn raw đưa vào prompt ingest. Capture lưu ĐỦ; còn đây bị chặn bởi context
 # window của LLM (không thể vô hạn). 12000 ký tự ≈ 3K token — đủ cho bài/gist dài.
 _SRC_LIMIT = 12000
@@ -226,7 +229,7 @@ def rebuild_index(vault: str | Path, *, apply: bool = True) -> str:
     ]
     labels = {
         "concept": "Concepts", "entity": "Entities",
-        "source": "Source summaries", "moc": "Maps",
+        "source": "Source summaries", "moc": "Maps", "guide": "Hướng dẫn",
     }
     for t in sorted(by_type):
         lines.append(f"## {labels.get(t, t.capitalize())}")
@@ -234,7 +237,10 @@ def rebuild_index(vault: str | Path, *, apply: bool = True) -> str:
         for p in sorted(by_type[t], key=lambda x: x.title.lower()):
             summary = _first_prose(p.body)[:90]
             # Coverage indicator (SOTA): báo độ tin cậy theo số nguồn. MOC không cần.
-            cov = "" if t == "moc" else f" · coverage: {coverage_label(p.meta.get('source_count'))}"
+            cov = (
+                "" if t in _NAV_TYPES
+                else f" · coverage: {coverage_label(p.meta.get('source_count'))}"
+            )
             lines.append(f"- [[{p.title}]] — {summary}{cov}")
         lines.append("")
 
@@ -313,7 +319,8 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
                 broken_by[t] += 1
         if not p.meta.get("type") or not p.meta.get("updated"):
             rep.missing_frontmatter.append(p.title)
-        if "Mâu thuẫn" in p.body:
+        # Chỉ tính khi có CỜ mâu thuẫn thật (callout/marker), không phải mọi lần nhắc chữ.
+        if re.search(r"(?:\[!warning\]|⚠️)\s*Mâu thuẫn", p.body):
             rep.contradictions.append(p.title)
         # D2: nguồn là URL ngoài nhưng KHÔNG có bản capture → provenance không truy được.
         for s in p.meta.get("sources") or []:
@@ -344,7 +351,10 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
                     f"{p.title} nhắc '{slug.replace('_', ' ')}' → nên [[{slug}]]"
                 )
 
-    rep.orphans = [p.title for p in pages if inbound[p.title] == 0 and p.meta.get("type") != "moc"]
+    rep.orphans = [
+        p.title for p in pages
+        if inbound[p.title] == 0 and str(p.meta.get("type")) not in _NAV_TYPES
+    ]
     rep.missing_pages = [f"{t} ({c} trang trỏ tới)" for t, c in broken_by.most_common() if c >= 2]
     return rep
 
@@ -378,7 +388,7 @@ def weak_ties(
     """
     from . import embeddings
 
-    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) != "moc"]
+    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) not in _NAV_TYPES]
     if len(pages) < 2:
         return []
     try:
@@ -439,7 +449,7 @@ class DreamReport:
 
 def dream(vault: str | Path, *, threshold: float = 0.55, limit: int = 15) -> DreamReport:
     """Nightly Dreaming: weak-tie + nguồn bị quên + coverage thấp. Agent dùng để tự sinh Insight."""
-    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) != "moc"]
+    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) not in _NAV_TYPES]
     rep = DreamReport(
         weak_ties=weak_ties(vault, threshold=threshold, limit=limit),
         forgotten=forgotten_sources(vault),
@@ -925,7 +935,7 @@ def page_digest(
         }
         for p in iter_wiki_pages(vault)
     ]
-    out.sort(key=lambda d: (d["type"] != "moc", d["title"].lower()))
+    out.sort(key=lambda d: (d["type"] not in _NAV_TYPES, d["title"].lower()))
     return out[:limit]
 
 
@@ -1102,7 +1112,7 @@ def evolve_neighbors(
     from . import embeddings
 
     title = safe_title(title)
-    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) != "moc"]
+    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) not in _NAV_TYPES]
     idx = {p.title: i for i, p in enumerate(pages)}
     if title not in idx or len(pages) < 2:
         return []

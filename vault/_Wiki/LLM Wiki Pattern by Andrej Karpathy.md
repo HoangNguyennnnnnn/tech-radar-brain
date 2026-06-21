@@ -5,7 +5,7 @@ tags:
 - type/concept
 - domain/ai
 type: concept
-updated: '2026-06-20'
+updated: '2026-06-21'
 ---
 
 # LLM Wiki Pattern by Andrej Karpathy
@@ -31,3 +31,6 @@ Dựa trên triết lý này, cộng đồng đã phát triển các ứng dụn
 - [[LLM Wiki App (lucasastorian)]]: Phiên bản open-source tập trung mạnh vào **sự duy trì tự động (autonomous maintenance)** qua "Claude Routine" định kỳ và MCP.
 - [[Awesome LLM Knowledge Bases]]: Danh sách tổng hợp tất cả các hệ sinh thái công cụ hỗ trợ xây dựng PKM với LLM (từ trình Parser, Compiler đến RAG và Viewer).
 - **[[Wiki Compiler]]**: Các trình biên dịch biến tài liệu thô thành Wiki được liên kết chặt chẽ (VD: [[Wiki Compiler App (ussumant)]], [[Wiki Compiler App (atomicstrata)]], [[Wiki Compiler App (zhangpelf)]]). Đặc biệt có cơ chế [[Nightly Dreaming (LLM Wiki)]] tự động sinh tri thức.
+
+## Liên quan
+- [[AI Hermes (Nous Research)]]

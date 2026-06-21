@@ -5,7 +5,7 @@ status: draft
 tags:
 - type/note
 type: note
-updated: '2026-06-20'
+updated: '2026-06-21'
 ---
 
 # Two-Vault Model (LLM Wiki)
@@ -30,3 +30,6 @@ Kiến trúc [[SOTA Second Brain v3.0]] tách biệt vật lý kho tri thức th
    - Khi chạy quá trình biên dịch hoặc [[Semantic Search]], AI được cấp quyền **đọc** Vault này để lấy ngữ cảnh (context), nhưng **tuyệt đối không được cấp quyền ghi**.
 
 Thông qua mô hình này, hệ thống sẽ bảo vệ được sự sáng tạo của con người, đồng thời vẫn tận dụng được tốc độ biên dịch khối lượng kiến thức khổng lồ của AI.
+
+## Liên quan
+- [[Hermes 3 (LLM)]]

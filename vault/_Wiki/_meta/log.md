@@ -330,3 +330,18 @@ orphan=0 broken=0 stale=0
 
 ## [2026-06-21] lint | 38 trang
 orphan=0 broken=0 stale=0
+
+## [2026-06-21] evolve | AI Hermes (Nous Research)
+→ nối LLM Wiki Pattern by Andrej Karpathy, SOTA Second Brain v3.0, LLM Wiki App (lucasastorian)
+
+## [2026-06-21] evolve | Hermes 3 (LLM)
+→ nối LLM Wiki App (lucasastorian), Two-Vault Model (LLM Wiki)
+
+## [2026-06-21] lint | 40 trang
+orphan=1 broken=1 stale=0
+
+## [2026-06-21] lint | 40 trang
+orphan=1 broken=1 stale=0
+
+## [2026-06-21] lint | 40 trang
+orphan=0 broken=0 stale=0

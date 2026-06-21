@@ -5,7 +5,7 @@ status: draft
 tags:
 - type/note
 type: note
-updated: '2026-06-20'
+updated: '2026-06-21'
 ---
 
 # SOTA Second Brain v3.0
@@ -29,3 +29,6 @@ updated: '2026-06-20'
 Kiến trúc SOTA v3.0 được sinh ra để làm động cơ lõi cho các chiến dịch **[[Automated AI Monetization]]** và thực thi tự động **[[20 Quy luật Tiền bạc trong Kỷ nguyên AI]]**.
 
 So với AutoGPT (cồng kềnh, cần Docker, kéo thả UI), kiến trúc của chúng ta ưu tiên "Markdown-first" và "Local-first" với chi phí vận hành **$0/tháng**.
+
+## Liên quan
+- [[AI Hermes (Nous Research)]]

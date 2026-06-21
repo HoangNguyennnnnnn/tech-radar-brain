@@ -5,17 +5,25 @@ updated: 2026-06-21
 
 # Index — Catalog wiki
 
-> 38 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 40 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
+- [[A-MEM (Agentic Memory)]] — A-MEM (Agentic Memory, arXiv 2502.12110, NeurIPS 2025) là hệ thống bộ nhớ tự quản cho · coverage: low (1 nguồn)
 - [[GraphRAG]] — GraphRAG = [[Retrieval_augmented_generation|RAG]] nhưng truy hồi trên một · coverage: medium (3 nguồn)
 - [[Knowledge Graph]] — Knowledge base dùng mô hình dữ liệu đồ thị (node = thực thể: đối tượng/sự kiện/khái · coverage: medium (3 nguồn)
 - [[LLM Wiki Pattern by Andrej Karpathy]] — Nguồn: [[2026-06-20_llm-wiki_GitHub]], 00_Inbox/2026-06-20_gist_LLM_Wiki_2.md · coverage: unsourced
+- [[Mem0]] — Mem0 (arXiv 2504.19413) là kiến trúc bộ nhớ dài hạn cho AI agent, tập trung · coverage: low (1 nguồn)
 - [[Personal Knowledge Management]] — PKM là quy trình một người thu thập – phân loại – lưu – tìm – chia sẻ kiến thức phục vụ · coverage: medium (2 nguồn)
 - [[Retrieval Augmented Generation]] — RAG cho phép một [[Large_language_model|Large Language Model]] truy xuất và chèn thông tin · coverage: low (1 nguồn)
 - [[Semantic Search]] — Tìm kiếm theo nghĩa thay vì khớp từ khoá (lexical). Hiểu *ý định* của người hỏi và ngữ · coverage: medium (2 nguồn)
 - [[Vector Database]] — Cơ sở dữ liệu lưu embedding (vector) của dữ liệu trong không gian vector, dùng thuật toán · coverage: low (1 nguồn)
+
+## Entities
+
+- [[AI Hermes (Nous Research)]] — AI Hermes là hệ sinh thái mô hình + công cụ mã nguồn mở của Nous Research — sứ mệnh đưa · coverage: low (1 nguồn)
+- [[Hermes 3 (LLM)]] — Hermes 3 là dòng LLM tổng quát của [[AI Hermes (Nous Research)]], fine-tune trên Llama · coverage: low (1 nguồn)
+- [[Hermes Agent]] — Hermes Agent là AI agent tự cải thiện (self-improving) mã nguồn mở của · coverage: low (1 nguồn)
 
 ## Maps
 
@@ -28,15 +36,12 @@ updated: 2026-06-21
 - [[Agent-to-Agent Commerce]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
 - [[Agentic Money Loops]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
 - [[AI Client Acquisition (Agency)]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
-- [[AI Hermes (Nous Research)]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: medium (2 nguồn)
 - [[AutoGPT]] — AutoGPT (bởi Significant-Gravitas) là một trong những nền tảng AI Agent tự trị (Autonomous · coverage: low (1 nguồn)
 - [[Automated AI Monetization]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
 - [[Awesome LLM Knowledge Bases]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md` · coverage: low (1 nguồn)
 - [[Cloud Automation (Zero-Cost)]] — Cloud Automation (Zero-Cost) là giải pháp đưa các tác vụ tự động hóa của Second Brain (như · coverage: unsourced
 - [[ECC (Agent Harness System)]] — ECC (phát triển bởi *affaan-m*) là một "hệ điều hành" (Harness/Operator System) dành riêng · coverage: low (1 nguồn)
 - [[Gemini API Free Tier]] — Gemini API Free Tier là chương trình miễn phí của Google cho phép sử dụng các mô hình Gemi · coverage: unsourced
-- [[Hermes 3 (LLM)]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: medium (2 nguồn)
-- [[Hermes Agent]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: medium (2 nguồn)
 - [[Learning Layers (LLM Wiki)]] — Learning Layers (Lớp Học tập/Mastery Systems) là một khái niệm nâng cao giúp biến hệ thống · coverage: unsourced
 - [[LLM Router (Cost Optimization)]] — LLM Router (Bộ định tuyến Mô hình) là một chiến lược tối ưu chi phí cốt lõi trong kiến trú · coverage: unsourced
 - [[LLM Wiki App (lucasastorian)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc.md` · coverage: low (1 nguồn)

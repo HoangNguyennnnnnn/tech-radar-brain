@@ -15,7 +15,7 @@ tiếp nên truy vấn "đi theo cạnh" rất nhanh — nền tảng là một 
 Vì các thực thể đã nối sẵn, knowledge graph hợp với câu hỏi **đa-hop** hơn là khớp văn bản bề
 mặt — đó là ý tưởng của [[GraphRAG]]. Đối lập về triết lý: dự án này đã **gỡ** tầng graph DB,
 chuyển sang [[Personal Knowledge Management]] kiểu wiki markdown liên kết bằng wikilink —
-chính nó cũng là một dạng knowledge graph nhẹ (note = node, wikilink = edge), Obsidian vẽ được.
+chính nó cũng là một dạng knowledge graph nhẹ (note = node, wikilink = edge), Obsidian vẽ được. Nếu cần trực quan hóa hoặc hỏi đáp sâu trên Graph này, có thể dùng công cụ AI chuyên dụng như [[Understand-Anything (Graph Tool)]] thay vì cài đặt Neo4j phức tạp.
 
 ## Nguồn
 - [[Knowledge_graph|Wikipedia: Knowledge graph]]

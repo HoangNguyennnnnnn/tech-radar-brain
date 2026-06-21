@@ -1,0 +1,32 @@
+---
+source_count: 3
+sources:
+- 00_Inbox/2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud.md
+- 00_Inbox/2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T.md
+- 00_Inbox/2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub.md
+status: draft
+tags:
+- type/note
+type: note
+updated: '2026-06-20'
+---
+
+# Wiki Compiler
+
+**Wiki Compiler** (Trình biên dịch Wiki) là một cách gọi khác, mang tính kỹ thuật và thực thi hơn của mô hình [[LLM Wiki Pattern by Andrej Karpathy]]. 
+
+Thay vì sử dụng các hệ thống [[Retrieval Augmented Generation|RAG]] truyền thống (vốn lấy dữ liệu thô và tái tạo lại câu trả lời mỗi lần truy vấn), phương pháp "Wiki Compiler" coi LLM như một **trình biên dịch (compiler)** tương tự như trong lập trình phần mềm.
+
+## Cơ chế hoạt động (Compilation Workflow)
+1. **Raw Sources (Mã nguồn thô):** Bạn đổ các tài liệu thô (PDF, Markdown, Source code, Web clips) vào một thư mục `raw/` hoặc `sources/`.
+2. **The Compilation (Biên dịch):** LLM chạy một tác vụ biên dịch hàng loạt. Nó đọc các file này, trích xuất thực thể, giải quyết mâu thuẫn, và "biên dịch" chúng thành các trang Wiki gọn gàng, được liên kết chéo với nhau.
+3. **The Wiki (Kết quả biên dịch):** Đầu ra là một thư mục `wiki/` chứa các file Markdown có cấu trúc. Đây là sản phẩm cuối cùng mà bạn (hoặc AI) có thể đọc nhanh hơn rất nhiều so với mã nguồn thô.
+
+## Các Triển khai Nổi bật (Implementations)
+Cộng đồng đã phát triển nhiều công cụ Compiler chuyên biệt:
+- **[[Wiki Compiler App (ussumant)]]**: Một plugin dành riêng cho Claude Code, hỗ trợ biên dịch cả kho mã nguồn (codebase) thành Wiki. Tiết kiệm đến 90% token ngữ cảnh.
+- **[[Wiki Compiler App (atomicstrata)]]**: Tập trung vào tính minh bạch và độ tin cậy với **Trích dẫn cấp độ đoạn văn (Paragraph-level citations)** và định dạng Open Knowledge Format (OKF).
+- **[[Wiki Compiler App (zhangpelf)]]**: Phiên bản "thuần học thuật" với chuẩn thiết kế VK Spec 1.0 và cơ chế [[Nightly Dreaming (LLM Wiki)|Nightly Dreaming]] tự động sinh ra tri thức mới.
+
+## Ưu điểm so với RAG
+Giống như mã nguồn đã được biên dịch thành file thực thi chạy rất nhanh, kiến thức đã được LLM "biên dịch" thành Wiki sẽ giúp việc tìm kiếm bằng [[Semantic Search]] hoặc trích xuất biểu đồ [[Knowledge Graph]] trở nên chính xác, ít tốn kém token và cung cấp bức tranh toàn cảnh (bird's-eye view) rõ ràng hơn hẳn.

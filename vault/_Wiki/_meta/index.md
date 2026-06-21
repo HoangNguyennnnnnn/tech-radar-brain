@@ -1,22 +1,55 @@
 ---
 type: moc
-updated: 2026-06-20
+updated: 2026-06-21
 ---
 
 # Index — Catalog wiki
 
-> 8 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 38 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
-- [[GraphRAG]] — GraphRAG = [[Retrieval_augmented_generation|RAG]] nhưng truy hồi trên một · 3 nguồn
-- [[Knowledge Graph]] — Knowledge base dùng mô hình dữ liệu đồ thị (node = thực thể: đối tượng/sự kiện/khái · 3 nguồn
-- [[Personal Knowledge Management]] — PKM là quy trình một người thu thập – phân loại – lưu – tìm – chia sẻ kiến thức phục vụ · 2 nguồn
-- [[Retrieval Augmented Generation]] — RAG cho phép một [[Large_language_model|Large Language Model]] truy xuất và chèn thông tin · 1 nguồn
-- [[Semantic Search]] — Tìm kiếm theo nghĩa thay vì khớp từ khoá (lexical). Hiểu *ý định* của người hỏi và ngữ · 2 nguồn
-- [[Vector Database]] — Cơ sở dữ liệu lưu embedding (vector) của dữ liệu trong không gian vector, dùng thuật toán · 1 nguồn
+- [[GraphRAG]] — GraphRAG = [[Retrieval_augmented_generation|RAG]] nhưng truy hồi trên một · coverage: medium (3 nguồn)
+- [[Knowledge Graph]] — Knowledge base dùng mô hình dữ liệu đồ thị (node = thực thể: đối tượng/sự kiện/khái · coverage: medium (3 nguồn)
+- [[LLM Wiki Pattern by Andrej Karpathy]] — Nguồn: [[2026-06-20_llm-wiki_GitHub]], 00_Inbox/2026-06-20_gist_LLM_Wiki_2.md · coverage: unsourced
+- [[Personal Knowledge Management]] — PKM là quy trình một người thu thập – phân loại – lưu – tìm – chia sẻ kiến thức phục vụ · coverage: medium (2 nguồn)
+- [[Retrieval Augmented Generation]] — RAG cho phép một [[Large_language_model|Large Language Model]] truy xuất và chèn thông tin · coverage: low (1 nguồn)
+- [[Semantic Search]] — Tìm kiếm theo nghĩa thay vì khớp từ khoá (lexical). Hiểu *ý định* của người hỏi và ngữ · coverage: medium (2 nguồn)
+- [[Vector Database]] — Cơ sở dữ liệu lưu embedding (vector) của dữ liệu trong không gian vector, dùng thuật toán · coverage: low (1 nguồn)
 
 ## Maps
 
 - [[Bản đồ — Quản lý tri thức]] — MOC: bản đồ về cách *tổ chức & truy hồi tri thức cá nhân*, và vì sao dự án chọn LLM-Wiki.
 - [[Bản đồ — RAG và Truy hồi]] — MOC (Map of Content): trang điều hướng gom mọi trang về *truy hồi tăng cường sinh* và
+
+## Note
+
+- [[20 Quy luật Tiền bạc trong Kỷ nguyên AI]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
+- [[Agent-to-Agent Commerce]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
+- [[Agentic Money Loops]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
+- [[AI Client Acquisition (Agency)]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
+- [[AI Hermes (Nous Research)]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: medium (2 nguồn)
+- [[AutoGPT]] — AutoGPT (bởi Significant-Gravitas) là một trong những nền tảng AI Agent tự trị (Autonomous · coverage: low (1 nguồn)
+- [[Automated AI Monetization]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
+- [[Awesome LLM Knowledge Bases]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md` · coverage: low (1 nguồn)
+- [[Cloud Automation (Zero-Cost)]] — Cloud Automation (Zero-Cost) là giải pháp đưa các tác vụ tự động hóa của Second Brain (như · coverage: unsourced
+- [[ECC (Agent Harness System)]] — ECC (phát triển bởi *affaan-m*) là một "hệ điều hành" (Harness/Operator System) dành riêng · coverage: low (1 nguồn)
+- [[Gemini API Free Tier]] — Gemini API Free Tier là chương trình miễn phí của Google cho phép sử dụng các mô hình Gemi · coverage: unsourced
+- [[Hermes 3 (LLM)]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: medium (2 nguồn)
+- [[Hermes Agent]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: medium (2 nguồn)
+- [[Learning Layers (LLM Wiki)]] — Learning Layers (Lớp Học tập/Mastery Systems) là một khái niệm nâng cao giúp biến hệ thống · coverage: unsourced
+- [[LLM Router (Cost Optimization)]] — LLM Router (Bộ định tuyến Mô hình) là một chiến lược tối ưu chi phí cốt lõi trong kiến trú · coverage: unsourced
+- [[LLM Wiki App (lucasastorian)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc.md` · coverage: low (1 nguồn)
+- [[LLM Wiki App (nashsu)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr.md` · coverage: low (1 nguồn)
+- [[Micro-SaaS Seeding]] — [!warning] Chưa kiểm chứng (D1 hygiene 2026-06-21) · coverage: unsourced
+- [[Nightly Dreaming (LLM Wiki)]] — Nightly Dreaming (Ngủ mơ hàng đêm) là một cơ chế tự động hóa bậc cao trong kiến trúc [[LLM · coverage: low (1 nguồn)
+- [[OpenHermes (Dataset)]] — OpenHermes (Tiêu biểu là phiên bản OpenHermes 2.5) là một tập dữ liệu (dataset) và chuỗi m · coverage: low (1 nguồn)
+- [[SOTA Second Brain v3.0]] — SOTA Second Brain v3.0 là bản thiết kế nâng cấp toàn diện dựa trên triết lý [[LLM Wiki Pat · coverage: unsourced
+- [[The Cold Start Problem (AI)]] — The Cold Start Problem (Vấn đề Khởi đầu lạnh) trong bối cảnh thương mại AI là nghịch lý kh · coverage: unsourced
+- [[Tong-quan-ve-MCP-Second-Brain]] — Hệ thống MCP secondbrain của tôi có những công cụ gì và phân biệt chúng như thế nào? · coverage: unsourced
+- [[Two-Vault Model (LLM Wiki)]] — Two-Vault Model (Mô hình Hai Hầm chứa) hay còn gọi là Separation of Concerns, là một giải  · coverage: unsourced
+- [[Understand-Anything (Graph Tool)]] — Understand-Anything (bởi Egonex-AI) là một công cụ phân tích tự động, giúp chuyển đổi bất  · coverage: low (1 nguồn)
+- [[Wiki Compiler]] — Wiki Compiler (Trình biên dịch Wiki) là một cách gọi khác, mang tính kỹ thuật và thực thi  · coverage: medium (3 nguồn)
+- [[Wiki Compiler App (atomicstrata)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T.md` · coverage: low (1 nguồn)
+- [[Wiki Compiler App (ussumant)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud.md` · coverage: low (1 nguồn)
+- [[Wiki Compiler App (zhangpelf)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub.md` · coverage: low (1 nguồn)

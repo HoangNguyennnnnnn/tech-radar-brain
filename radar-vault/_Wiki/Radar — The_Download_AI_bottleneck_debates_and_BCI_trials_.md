@@ -15,16 +15,13 @@ updated: '2026-06-22'
 
 ## Tóm tắt bài báo
 
-This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. 
- A startup claims it broke through a bottleneck that’s holding back LLMs 
- AI startup Subquadratic came out of stealth last month with a huge claim: it had solved a mathematical bottleneck that had held back large language models for almost a decade. 
- The purported breakthrough comes from slashing the number of computations transformers need to carry out to generate answers. The result is a faster and cheaper LLM that uses far less energy than any other model on the market. 
- Many experts remained skeptical—but Subquadratic has started to share the receipts. They suggest that their approach might be worth paying attention to. 
- Here’s how the system w
+Bản tin "The Download" đề cập đến việc một startup tên Subquadratic tuyên bố đã giải quyết được nút thắt toán học kìm hãm các mô hình ngôn ngữ lớn (LLMs) trong gần một thập kỷ. Bản tin cũng nhắc đến các thử nghiệm giao diện não-máy tính (BCI).
 
 ## Vấn đề & ý tưởng kinh doanh
 
-_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+**🎯 Vấn đề / nỗi đau:** Hiệu suất và khả năng mở rộng của LLMs vẫn bị hạn chế bởi các nút thắt kỹ thuật, đặc biệt là về mặt toán học và tính toán, cần những giải pháp đột phá.
+
+**💡 Ý tưởng kinh doanh:** Tạo một blog hoặc kênh YouTube chuyên sâu phân tích và giải thích các công nghệ đột phá trong AI, đặc biệt là những giải pháp cho các nút thắt hiện tại, cung cấp các khóa học hoặc workshop về tối ưu hóa hiệu suất LLM.
 
 ## Liên quan
 - [[Radar — Google_just_redesigned_the_search_box_for_the_firs]]

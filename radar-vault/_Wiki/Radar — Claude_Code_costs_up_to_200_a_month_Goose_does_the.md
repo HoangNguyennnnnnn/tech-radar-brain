@@ -13,11 +13,10 @@ status: draft
 
 ## Tóm tắt bài báo
 
-The artificial intelligence coding revolution comes with a catch: it's expensive. 
- Claude Code , Anthropic's terminal-based AI agent that can write, debug, and deploy code autonomously, has captured the imagination of software developers worldwide. But its pricing — ranging from $20 to $200 per month depending on usage — has sparked a growing rebellion among the very programmers it aims to serve. 
- Now, a free alternative is gaining traction. Goose , an open-source AI agent developed by Block (the financial technology company formerly known as Square), offers nearly identical functionality to Claude Code but runs entirely on a user's local machine. No subscription fees. No cloud dependency. No rate limits that reset every five hours. 
- "Your data stays with you, period," said Parth Sareen
+Claude Code, một tác nhân AI của Anthropic giúp viết, gỡ lỗi và triển khai mã, có chi phí lên tới 200 USD/tháng. Tuy nhiên, một giải pháp thay thế tên Goose cung cấp chức năng tương tự hoàn toàn miễn phí, gây ra sự bất mãn trong cộng đồng lập trình viên.
 
 ## Vấn đề & ý tưởng kinh doanh
 
-_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+**🎯 Vấn đề / nỗi đau:** Các công cụ AI hỗ trợ lập trình mạnh mẽ thường có chi phí cao, tạo ra rào cản cho nhiều lập trình viên cá nhân hoặc đội nhóm nhỏ, làm tăng nhu cầu về các giải pháp mã nguồn mở hoặc miễn phí.
+
+**💡 Ý tưởng kinh doanh:** Xây dựng một cộng đồng hoặc nền tảng tổng hợp và đánh giá các công cụ AI hỗ trợ lập trình miễn phí/mã nguồn mở, hoặc phát triển một công cụ AI hỗ trợ lập trình mã nguồn mở tập trung vào một ngôn ngữ hoặc framework cụ thể.

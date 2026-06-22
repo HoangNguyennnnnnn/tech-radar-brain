@@ -15,25 +15,13 @@ updated: '2026-06-22'
 
 ## Tóm tắt bài báo
 
-Hugging Face 
- Back to Articles 
- Beyond LoRA: Can you beat the most popular fine-tuning technique? 
- Published
- June 18, 2026 
- Update on GitHub 
- Upvote 45 
- +39 
- Benjamin Bossan BenjaminB Follow 
- Sayak Paul sayakpaul Follow 
- Marian hubnemo Follow 
- Kashif Rasul kashif Follow 
- When you plan to fine-tune a model in a parameter-efficient way, think beyond LoRA 
- If you want to fine-tune an open model on your own data, you are probably interested in so-called parameter-efficient fine-tuning, in short PEFT . This term describes techniques that significantly reduce the memory requirement to fine-tune a model. Although there are dozens of these techniques, almost everyone chooses one called “LoRA”. In this blog post, we explore whether LoRA is really the best choice, what tools are availab
+Bài viết của Hugging Face thảo luận về các kỹ thuật tinh chỉnh mô hình hiệu quả tham số (parameter-efficient fine-tuning) ngoài LoRA. Nó gợi ý rằng các nhà phát triển nên xem xét các phương pháp khác khi muốn tinh chỉnh mô hình một cách hiệu quả.
 
 ## Vấn đề & ý tưởng kinh doanh
 
-_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+**🎯 Vấn đề / nỗi đau:** LoRA là kỹ thuật tinh chỉnh phổ biến nhưng có thể không phải là tối ưu nhất cho mọi trường hợp, đòi hỏi cộng đồng AI cần cập nhật và khám phá các phương pháp mới, hiệu quả hơn.
+
+**💡 Ý tưởng kinh doanh:** Xây dựng một nền tảng hoặc thư viện mã nguồn mở tổng hợp và so sánh các kỹ thuật fine-tuning tiên tiến (ngoài LoRA), cung cấp các ví dụ thực tế và benchmark hiệu suất để cộng đồng dễ dàng lựa chọn.
 
 ## Liên quan
-- [[Radar — MosaicLeaks_Can_your_research_agent_keep_a_secret]]
 - [[Radar — PP-OCRv6_on_Hugging_Face_50-Language_OCR_from_15M_]]

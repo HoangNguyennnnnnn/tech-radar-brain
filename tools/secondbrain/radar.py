@@ -194,28 +194,63 @@ def synthesize_brief(vault: str | Path, *, limit: int = 40) -> dict:
     return {"title": title, "items": len(recs), "mode": mode, "action": res.get("action")}
 
 
-_NOTES_PROMPT = """Dưới đây là các tin công nghệ/AI (đánh số). Với MỖI tin, viết ĐÚNG 1 dòng:
-<số>| <vấn đề / nỗi đau tin hé lộ> >> <ý tưởng kinh doanh hoặc sản phẩm ngắn>
-Chỉ dựa trên tin, tiếng Việt, cụ thể, KHÔNG bịa. Không thêm dòng nào khác.
+_NOTES_PROMPT = """Bạn là biên tập viên công nghệ người Việt. Dưới đây là các tin (đánh số), \
+phần lớn bằng tiếng Anh. Với MỖI tin, viết ĐÚNG 1 DÒNG bằng TIẾNG VIỆT theo mẫu (3 phần, \
+ngăn bằng dấu '||', GIỮ NGUYÊN nhãn):
+<số>| TÓM TẮT: <2–3 câu tiếng Việt tóm tắt bài báo, trung thực> || VẤN ĐỀ: <nỗi đau/khoảng \
+trống tin hé lộ> || Ý TƯỞNG: <một ý tưởng kinh doanh/sản phẩm cụ thể cho cá nhân hoặc đội nhỏ>
+Chỉ dựa trên tin, KHÔNG bịa số liệu/tên riêng. Mỗi tin đúng 1 dòng, không thêm dòng nào khác.
 
 {digest}
 """
 
+_FIELDS = (("TÓM TẮT", "summary"), ("VẤN ĐỀ", "problem"), ("Ý TƯỞNG", "idea"))
 
-def _parse_note_analyses(text: str) -> dict[int, str]:
-    """Tách output LLM '<số>| phân tích' → {index: text}. Linh hoạt dấu phân cách."""
+
+def _parse_note_analyses(text: str) -> dict[int, dict[str, str]]:
+    """Tách output LLM '<số>| TÓM TẮT:.. || VẤN ĐỀ:.. || Ý TƯỞNG:..' → {index: {field: text}}.
+
+    Linh hoạt: chấp nhận thiếu nhãn (gán theo thứ tự) và dấu phân cách đầu dòng khác nhau.
+    """
     import re
 
-    out: dict[int, str] = {}
+    out: dict[int, dict[str, str]] = {}
     for line in text.splitlines():
         m = re.match(r"\s*(\d+)\s*[|.)\-:]\s*(.+)", line)
-        if m:
-            out[int(m.group(1))] = m.group(2).strip()
+        if not m:
+            continue
+        parts = [p.strip() for p in m.group(2).split("||") if p.strip()]
+        rec: dict[str, str] = {}
+        for j, part in enumerate(parts):
+            key = _FIELDS[j][1] if j < len(_FIELDS) else None
+            for label, fkey in _FIELDS:           # nhãn tường minh thắng thứ tự
+                mm = re.match(rf"\s*{label}\s*[:：]\s*(.+)", part, re.IGNORECASE)
+                if mm:
+                    key, part = fkey, mm.group(1).strip()
+                    break
+            if key:
+                rec[key] = part
+        if rec:
+            out[int(m.group(1))] = rec
     return out
 
 
-def _render_note(rec: dict, analysis: str, today: str) -> str:
+def _render_note(rec: dict, analysis: dict[str, str] | None, today: str) -> str:
     src, pub = rec["source"], rec["published"]
+    analysis = analysis or {}
+    summary = analysis.get("summary") or rec["summary"] or (
+        "_(feed không kèm tóm tắt — mở link nguồn để đọc đầy đủ)_"
+    )
+    problem, idea = analysis.get("problem", "").strip(), analysis.get("idea", "").strip()
+    if problem or idea:
+        block = []
+        if problem:
+            block.append(f"**🎯 Vấn đề / nỗi đau:** {problem}")
+        if idea:
+            block.append(f"**💡 Ý tưởng kinh doanh:** {idea}")
+        analysis_md = "\n\n".join(block)
+    else:
+        analysis_md = "_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_"
     lines = [
         "---",
         "type: note",
@@ -232,11 +267,11 @@ def _render_note(rec: dict, analysis: str, today: str) -> str:
         "",
         "## Tóm tắt bài báo",
         "",
-        rec["summary"] or "_(feed không kèm tóm tắt — mở link nguồn để đọc đầy đủ)_",
+        summary,
         "",
         "## Vấn đề & ý tưởng kinh doanh",
         "",
-        analysis or "_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_",
+        analysis_md,
     ]
     return "\n".join(lines) + "\n"
 
@@ -259,7 +294,7 @@ def synthesize_notes(
     mode = "raw"
     if analyze:
         digest = "\n".join(
-            f"{i + 1}. {r['title']} — {r['summary'][:200]}" for i, r in enumerate(recs)
+            f"{i + 1}. {r['title']} — {r['summary'][:400]}" for i, r in enumerate(recs)
         )
         try:
             from . import llm
@@ -273,7 +308,7 @@ def synthesize_notes(
     created: list[str] = []
     for i, r in enumerate(recs):
         fname = wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}")
-        (wdir / f"{fname}.md").write_text(_render_note(r, analyses.get(i + 1, ""), today), "utf-8")
+        (wdir / f"{fname}.md").write_text(_render_note(r, analyses.get(i + 1), today), "utf-8")
         created.append(fname)
     wiki.rebuild_index(vault)
     wiki.log_event(vault, "radar", f"{len(created)} note", f"→ mode={mode}")

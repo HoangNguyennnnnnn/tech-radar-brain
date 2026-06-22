@@ -1,12 +1,10 @@
 ---
-published: Thu, 18 Jun 2026 18:13:13 GMT
-source: https://huggingface.co/blog/ServiceNow/mosaicleaks
-status: draft
-tags:
-- type/radar
-- domain/tech
 type: note
-updated: '2026-06-22'
+tags: [type/radar, domain/tech]
+source: https://huggingface.co/blog/ServiceNow/mosaicleaks
+published: "Thu, 18 Jun 2026 18:13:13 GMT"
+updated: 2026-06-22
+status: draft
 ---
 
 # MosaicLeaks: Can your research agent keep a secret?
@@ -15,23 +13,10 @@ updated: '2026-06-22'
 
 ## Tóm tắt bài báo
 
-Hugging Face 
- Back to Articles 
- MosaicLeaks: Can your research agent keep a secret? 
- Enterprise Article Published
- June 18, 2026 
- Upvote 9 
- +3 
- Alexander Gurung agurung Follow 
- ServiceNow 
- Rafael Pardinas rafapi-snow Follow 
- ServiceNow 
- TL;DR 
- Deep research agents increasingly combine private local documents with external tools like web retrieval, creating a privacy risk: an agent's external queries may leak sensitive information. MosaicLeaks proposes a new deep-research task with multi-hop questions that interleave public and private information. Across the models we tested, agents frequently leaked private information, and training only for task performance made it worse. We propose a mosaic-leakage-aware RL training method, Privacy-Aware Deep Research (PA-DR) , which raises s
+Bài viết cảnh báo về rủi ro quyền riêng tư khi các tác nhân nghiên cứu AI (research agents) kết hợp tài liệu riêng tư cục bộ với các công cụ bên ngoài như truy xuất web. Điều này tạo ra nguy cơ rò rỉ thông tin nhạy cảm.
 
 ## Vấn đề & ý tưởng kinh doanh
 
-_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+**🎯 Vấn đề / nỗi đau:** Các tác nhân AI ngày càng mạnh mẽ nhưng cũng tiềm ẩn rủi ro bảo mật thông tin nghiêm trọng, đặc biệt khi xử lý dữ liệu nhạy cảm từ nhiều nguồn.
 
-## Liên quan
-- [[Radar — Beyond_LoRA_Can_you_beat_the_most_popular_fine-tun]]
+**💡 Ý tưởng kinh doanh:** Phát triển một công cụ hoặc thư viện mã nguồn mở giúp kiểm soát và giám sát luồng dữ liệu của các tác nhân AI, đảm bảo rằng thông tin nhạy cảm không bị rò rỉ ra bên ngoài, có thể tích hợp tính năng "sandbox" cho tác nhân AI.

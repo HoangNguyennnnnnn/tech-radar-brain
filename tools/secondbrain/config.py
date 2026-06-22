@@ -29,10 +29,10 @@ class Settings(BaseSettings):
     vault_path: Path = _DEFAULT_VAULT
 
     # LLM — chuỗi model theo định dạng litellm, đổi provider chỉ bằng cách sửa biến này.
-    #   Gemini : "gemini/gemini-2.0-flash"     (cần GEMINI_API_KEY)
+    #   Gemini : "gemini/gemini-2.5-flash"     (cần GEMINI_API_KEY; bản free tier mới nhất)
     #   Claude : "anthropic/claude-sonnet-4-5" (cần ANTHROPIC_API_KEY)
     #   Local  : "ollama/qwen3"                (cần Ollama đang chạy)
-    llm_model: str = "gemini/gemini-2.0-flash"
+    llm_model: str = "gemini/gemini-2.5-flash"
     llm_temperature: float = 0.2
 
     # Fallback chain khi model chính lỗi quota/auth (csv litellm model ids).

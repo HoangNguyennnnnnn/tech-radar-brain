@@ -13,8 +13,10 @@ status: draft
 
 ## Tóm tắt bài báo
 
-The Brazilian National Secretariat for Civil Protection and Defense (SEDEC) and Federal Police (PF) are investigating a suspected hack of the country's emergency alert system after an unauthorized "extreme" alert pinged devices across the country. Defesa Civil Nacional confirmed that its dispatch platform, often used to inform the public about severe weather events, was taken offline in the early hours of Saturday, June 20, after Brazilians reported the alert, which read: "Alerta extremo - Defesa Civil:misantropi4." "Misantropia" is Portuguese for misanthropy, hatred of humankind. The message reached an unknown number of devices, with reports coming from São Paulo, Rio de Janeiro, Paraná, and the Federal District. Civil defense authorities in all four areas confirmed the alerts were bogus 
+Brazil đang điều tra nghi vấn hệ thống cảnh báo khẩn cấp quốc gia bị tấn công sau khi một cảnh báo "cực đoan" trái phép được gửi đến các thiết bị trên toàn quốc. Nền tảng này, thường dùng để thông báo về thời tiết khắc nghiệt, đã phải tạm ngừng hoạt động.
 
 ## Vấn đề & ý tưởng kinh doanh
 
-_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+**🎯 Vấn đề / nỗi đau:** Hệ thống cảnh báo khẩn cấp quốc gia là cơ sở hạ tầng quan trọng, việc bị tấn công hoặc phát đi thông báo giả mạo có thể gây hoang mang và mất niềm tin vào hệ thống.
+
+**💡 Ý tưởng kinh doanh:** Phát triển một giải pháp bảo mật chuyên biệt cho các hệ thống cảnh báo công cộng, bao gồm các lớp xác thực đa yếu tố mạnh mẽ, giám sát bất thường bằng AI và cơ chế khôi phục nhanh chóng.

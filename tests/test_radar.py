@@ -137,9 +137,20 @@ def test_radar_notes_attaches_llm_analysis(tmp_path: Path, monkeypatch):
     import secondbrain.llm as llm
     monkeypatch.setattr(
         llm, "complete",
-        lambda *a, **k: "1| Vấn đề A >> Ý tưởng A\n2| Vấn đề B >> Ý tưởng B",
+        lambda *a, **k: (
+            "1| TÓM TẮT: Tin một bằng tiếng Việt. || VẤN ĐỀ: Nỗi đau A || Ý TƯỞNG: Sản phẩm A\n"
+            "2| TÓM TẮT: Tin hai bằng tiếng Việt. || VẤN ĐỀ: Nỗi đau B || Ý TƯỞNG: Sản phẩm B"
+        ),
     )
     res = radar.synthesize_notes(tmp_path, limit=10, link=False)
     assert res["mode"] == "llm" and res["notes"] == 2
     blob = "".join(p.read_text(encoding="utf-8") for p in (tmp_path / "_Wiki").glob("Radar — *.md"))
-    assert "Vấn đề & ý tưởng" in blob and "Ý tưởng" in blob
+    assert "Ý tưởng kinh doanh" in blob and "Sản phẩm A" in blob   # phân tích VI vào note
+    assert "tiếng Việt" in blob                                    # tóm tắt được dịch sang VI
+
+
+def test_radar_parse_note_analyses_structured():
+    parsed = radar._parse_note_analyses(
+        "1| TÓM TẮT: Bản tóm tắt. || VẤN ĐỀ: Vấn đề X || Ý TƯỞNG: Ý tưởng Y"
+    )
+    assert parsed[1] == {"summary": "Bản tóm tắt.", "problem": "Vấn đề X", "idea": "Ý tưởng Y"}

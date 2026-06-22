@@ -15,14 +15,13 @@ updated: '2026-06-22'
 
 ## Tóm tắt bài báo
 
-It’s cold, it’s very, very noisy, and—if I can be quite honest with you—I’m not feeling super relaxed. 
- I’m currently around 300 meters, or 1,000 feet, beneath the North Sea, in a dark, dank cave. It smells weird. And I am increasingly aware of the pressure from millions of tons of seawater just above my head, pushing down with a force of more than 500 pounds per square inch. Picture a baby rhino standing on a postage stamp. 
- Only fabulous engineering is keeping me from being crushed, drowned, disappeared. My safety goggles are foggy. 
- Just a few hundred meters away, someone is about to blow up a giant rock wall. Luckily, earlier that day I was given a full safety briefing, and I’ve got a special hard hat on. “Don’t worry—if you don’t make it, we’ll have your stuff sent back to your off
+Bài viết mô tả trải nghiệm bên trong đường hầm đường bộ dưới biển sâu nhất và dài nhất thế giới, nằm sâu khoảng 300 mét dưới Biển Bắc. Tác giả chia sẻ cảm giác lạnh, ồn ào và áp lực nước khổng lồ.
 
 ## Vấn đề & ý tưởng kinh doanh
 
-_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+**🎯 Vấn đề / nỗi đau:** Các công trình kỹ thuật vĩ đại thường ít được công chúng biết đến chi tiết về quá trình xây dựng, vận hành và những thách thức kỹ thuật, thiếu cách truyền tải câu chuyện hấp dẫn.
+
+**💡 Ý tưởng kinh doanh:** Phát triển một ứng dụng thực tế ảo (VR) hoặc trải nghiệm tương tác 3D cho phép người dùng "tham quan" và tìm hiểu về các công trình kỹ thuật vĩ đại trên thế giới, bao gồm đường hầm dưới biển, cầu vượt biển, hoặc các dự án cơ sở hạ tầng phức tạp khác.
 
 ## Liên quan
 - [[Radar — The_Download_record-breaking_subsea_tunnels_and_fl]]

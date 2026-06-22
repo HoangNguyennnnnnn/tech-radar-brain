@@ -13,8 +13,10 @@ status: draft
 
 ## Tóm tắt bài báo
 
-A Canadian healthcare organization has apologized after its IT team carried out a phishing test falsely offering staff an additional paid day off work. Newfoundland and Labrador Health Services said the phishing test was sent to employees and physicians, acknowledging the theme was inappropriate. "We acknowledge the approach taken in this particular exercise was not appropriate, and we sincerely apologize to employees, physicians, and union representatives," said Ron Johnson, interim CEO at NL Health Services. "We value the feedback and are reviewing how future awareness exercises are developed and communicated. It is important they reflect employee and physician perspectives, as well as our organizational values, to foster a respectful and supportive workplace culture." The test came duri
+Một tổ chức y tế Canada đã xin lỗi sau khi đội IT của họ thực hiện bài kiểm tra lừa đảo bằng cách gửi email giả mạo đề nghị thêm một ngày nghỉ phép có lương. Tổ chức này thừa nhận chủ đề của bài kiểm tra là không phù hợp và gây hiểu lầm cho nhân viên.
 
 ## Vấn đề & ý tưởng kinh doanh
 
-_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+**🎯 Vấn đề / nỗi đau:** Các bài kiểm tra an ninh mạng thiếu nhạy cảm có thể gây mất niềm tin và phản ứng tiêu cực từ nhân viên, làm giảm hiệu quả của mục tiêu giáo dục an ninh.
+
+**💡 Ý tưởng kinh doanh:** Phát triển một dịch vụ tư vấn chuyên biệt về thiết kế các bài kiểm tra phishing "nhân văn" và hiệu quả, tập trung vào giáo dục thay vì đánh lừa, với các kịch bản thực tế nhưng không gây tổn hại tinh thần.

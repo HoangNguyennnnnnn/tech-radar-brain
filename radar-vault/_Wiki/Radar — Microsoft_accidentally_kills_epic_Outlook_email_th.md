@@ -13,8 +13,10 @@ status: draft
 
 ## Tóm tắt bài báo
 
-Microsoft has managed to break a very basic Outlook function – the ability to include the previous email in a reply. The issue, which afflicts Outlook for Mac, was introduced in version 16.110, build 26061317, which rolled out to users last week. Before the update, the original message appeared in the reply window. After the update, nothing. One affected user said: "It makes it impossible to have a proper email thread because the recipient can't see the conversation history." Another remarked: "This is an extremely frustrating bug in this last update, and I hope a fix is on the way. This is frankly quite disappointing that something major like this completely evaded the software testing process before it was being rolled out." The solution, according to one of Microsoft's forum moderators,
+Microsoft đã vô tình làm hỏng chức năng cơ bản của Outlook cho Mac, khiến người dùng không thể xem nội dung email trước đó trong thư trả lời. Vấn đề này xuất hiện sau bản cập nhật 16.110, gây gián đoạn nghiêm trọng cho quy trình làm việc.
 
 ## Vấn đề & ý tưởng kinh doanh
 
-_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+**🎯 Vấn đề / nỗi đau:** Các bản cập nhật phần mềm có thể vô tình phá vỡ các chức năng cốt lõi, gây gián đoạn nghiêm trọng cho quy trình làm việc của người dùng, đặc biệt trong môi trường doanh nghiệp.
+
+**💡 Ý tưởng kinh doanh:** Tạo một tiện ích mở rộng (add-on) hoặc ứng dụng độc lập cho Outlook giúp người dùng dễ dàng lưu trữ, quản lý và truy xuất các chuỗi email một cách hiệu quả, ngay cả khi phần mềm chính gặp lỗi hiển thị.

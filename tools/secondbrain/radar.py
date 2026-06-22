@@ -132,7 +132,7 @@ def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
         ).strip()
         out.append({
             "title": title,
-            "summary": prose[:400],
+            "summary": prose[:800],
             "source": str(post.get("source", "")),
             "published": str(post.get("published", "")),
         })
@@ -221,10 +221,14 @@ def _render_note(rec: dict, analysis: str, today: str) -> str:
         "",
         f"> 📰 [Nguồn]({src})" + (f" · 📅 Đăng: {pub}" if pub else ""),
         "",
-        rec["summary"] or "_(không có tóm tắt)_",
+        "## Tóm tắt bài báo",
+        "",
+        rec["summary"] or "_(feed không kèm tóm tắt — mở link nguồn để đọc đầy đủ)_",
+        "",
+        "## Vấn đề & ý tưởng kinh doanh",
+        "",
+        analysis or "_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_",
     ]
-    if analysis:
-        lines += ["", "## Vấn đề & ý tưởng", "", analysis]
     return "\n".join(lines) + "\n"
 
 

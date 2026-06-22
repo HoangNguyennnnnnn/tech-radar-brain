@@ -44,6 +44,6 @@ jobs:
           git config user.name  "radar-bot"
           git config user.email "radar@local"
           git add -f radar-vault/_Wiki/_meta/.radar_seen.json || true
-          git add radar-vault/_Wiki
-          git commit -m "chore(radar): brief cơ hội $(date +%F)" || echo "không có thay đổi"
+          git add radar-vault/00_Inbox radar-vault/_Wiki
+          git commit -m "chore(radar): tin + note ý tưởng $(date +%F)" || echo "không có thay đổi"
           git push || echo "không push được (bỏ qua)"

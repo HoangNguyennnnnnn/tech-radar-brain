@@ -46,14 +46,24 @@ def _parse_pub(s: str) -> datetime | None:
 # Feed RSS/Atom MIỄN PHÍ, chất lượng cao — công nghệ tổng hợp + AI + nghiên cứu.
 # Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL mỗi dòng) cho crawl().
 DEFAULT_FEEDS: list[str] = [
-    "https://hnrss.org/frontpage?points=100",           # Hacker News (≥100 điểm → bớt nhiễu)
-    "https://techcrunch.com/feed/",                     # TechCrunch (công nghệ/startup)
+    # --- Tổng hợp & Hạ tầng ---
+    "https://hnrss.org/frontpage?points=100",           # Hacker News (≥100 điểm)
+    "https://www.theregister.com/headlines.atom",       # The Register (Enterprise tech)
+    
+    # --- AI & Cập nhật xu hướng ---
+    "https://techcrunch.com/feed/",                     # TechCrunch (Startup)
     "https://venturebeat.com/category/ai/feed/",        # VentureBeat — AI
     "https://www.technologyreview.com/feed/",           # MIT Technology Review
-    "http://export.arxiv.org/rss/cs.AI",                # arXiv cs.AI (nghiên cứu)
-    "http://export.arxiv.org/rss/cs.LG",                # arXiv cs.LG (machine learning)
     "https://huggingface.co/blog/feed.xml",             # Hugging Face blog
-    "https://www.theregister.com/headlines.atom",       # The Register (enterprise tech)
+    
+    # --- Học thuật (AI/ML/Computer Vision) ---
+    "http://export.arxiv.org/rss/cs.AI",                # arXiv cs.AI (Nghiên cứu)
+    "http://export.arxiv.org/rss/cs.LG",                # arXiv cs.LG (Machine learning)
+    "http://export.arxiv.org/rss/cs.CV",                # arXiv cs.CV (Computer Vision, 3D, Image processing)
+    
+    # --- Lập trình Web & Engineering ---
+    "https://www.smashingmagazine.com/feed",            # Smashing Mag (Web/Frontend/Next.js)
+    "https://developer.nvidia.com/blog/feed/"           # NVIDIA Blog (GPU, CUDA, Hardware optimization)
 ]
 
 

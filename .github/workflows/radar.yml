@@ -36,7 +36,7 @@ jobs:
           SB_VAULT_PATH: radar-vault         # vault RIÊNG — không lẫn vault kiến thức cá nhân
         run: |
           uv run sb radar crawl --max 12 --enrich --days 7
-          uv run sb radar notes --limit 12
+          uv run sb radar notes --limit 25
           uv run sb wiki index
 
       - name: Commit brief

@@ -1,29 +1,32 @@
 ---
 type: moc
 tags: [type/radar-trending]
-updated: 2026-06-22
+updated: 2026-06-23
 ---
 
-# Bảng tin nổi cộm (2026-06-22)
+# Bảng tin nổi cộm (2026-06-23)
 
-> Tự tổng hợp từ tin sát ngày. Chủ đề nhiều tin = đang nóng.
+> Tự tổng hợp từ tin sát ngày. Chủ đề nhiều nguồn = đang nóng.
 
-## 🔥 Chủ đề nổi cộm
+## 🔥 Chủ đề theo độ nóng
 
-- **AI** — 3 tin · [[Chủ đề — AI]]
-- **An ninh mạng** — 2 tin · [[Chủ đề — An ninh mạng]]
-- **Đạo đức AI** — 2 tin · [[Chủ đề — Đạo đức AI]]
-- **Điện toán tài nguyên thấp** — 1 tin · [[Chủ đề — Điện toán tài nguyên thấp]]
-- **AI biên** — 1 tin · [[Chủ đề — AI biên]]
-- **Công nghệ quân sự** — 1 tin · [[Chủ đề — Công nghệ quân sự]]
-- **Khủng hoảng chip** — 1 tin · [[Chủ đề — Khủng hoảng chip]]
-- **Chuỗi cung ứng** — 1 tin · [[Chủ đề — Chuỗi cung ứng]]
-- **Cơ sở dữ liệu** — 1 tin · [[Chủ đề — Cơ sở dữ liệu]]
-- **Điện toán đám mây** — 1 tin · [[Chủ đề — Điện toán đám mây]]
+- [[Radar — An ninh mạng và Bảo mật Dữ liệu]] — 5 nguồn · *vấn đề*
+- [[Radar — Trí tuệ Nhân tạo (AI) và Tương lai Dữ liệu]] — 3 nguồn · *xu hướng*
+- [[Radar — Chiến lược Kinh doanh và Đầu tư Công nghệ]] — 3 nguồn · *xu hướng*
+- [[Radar — Phát triển Phần mềm và Hệ sinh thái Nguồn mở]] — 3 nguồn · *xu hướng*
+- [[Radar — Chính sách Công nghệ và Tác động Xã hội]] — 3 nguồn · *vấn đề*
+- [[Radar — Thách thức và Đổi mới Phần cứng]] — 2 nguồn · *vấn đề*
+- [[Radar — Vận hành và Chất lượng Sản phẩm Phần mềm]] — 2 nguồn · *vấn đề*
+- [[Radar — Quyền riêng tư và Giám sát Kỹ thuật số]] — 1 nguồn · *vấn đề*
+- [[Radar — Ngành Công nghiệp Xe điện (EV) và Tái cấu trúc]] — 1 nguồn · *vấn đề*
+- [[Radar — Môi trường Không gian và Công nghệ]] — 1 nguồn · *vấn đề*
 
 ## ⚠️ Vấn đề / cơ hội đang nổi
 
-- [[Radar — Canadian_utility_fesses_up_to_data_breach_but_key_]] — *vấn đề*
-- [[Radar — Lucid_Motors_new_CEO_cuts_18_of_staff_to_simplify_]] — *vấn đề*
-- [[Radar — Never_Give_Them_Your_Face]] — *vấn đề*
-- [[Radar — The_memory_crisis_is_getting_so_bad_that_even_retr]] — *vấn đề*
+- [[Radar — An ninh mạng và Bảo mật Dữ liệu]] — *vấn đề*
+- [[Radar — Chính sách Công nghệ và Tác động Xã hội]] — *vấn đề*
+- [[Radar — Môi trường Không gian và Công nghệ]] — *vấn đề*
+- [[Radar — Ngành Công nghiệp Xe điện (EV) và Tái cấu trúc]] — *vấn đề*
+- [[Radar — Quyền riêng tư và Giám sát Kỹ thuật số]] — *vấn đề*
+- [[Radar — Thách thức và Đổi mới Phần cứng]] — *vấn đề*
+- [[Radar — Vận hành và Chất lượng Sản phẩm Phần mềm]] — *vấn đề*

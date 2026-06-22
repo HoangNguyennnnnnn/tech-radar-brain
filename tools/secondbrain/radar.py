@@ -189,6 +189,7 @@ def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
             "summary": prose[:800],
             "source": str(post.get("source", "")),
             "published": pub,
+            "file": f.stem,                   # để topic note trỏ [[raw]] về tin gốc (truy nguồn)
             "_dt": _parse_pub(pub) or datetime.fromtimestamp(f.stat().st_mtime, tz=UTC),
         })
     out.sort(key=lambda r: r["_dt"], reverse=True)
@@ -243,65 +244,68 @@ def synthesize_brief(vault: str | Path, *, limit: int = 40) -> dict:
     return {"title": title, "items": len(recs), "mode": mode, "action": res.get("action")}
 
 
-_NOTES_PROMPT = """Bạn là nhà phân tích công nghệ người Việt. Phân tích theo phương pháp TÍN HIỆU, \
-viết SÂU và CỤ THỂ — KHÔNG ép mọi tin thành ý tưởng kinh doanh (nhiều tin chỉ là thông tin).
+_NOTES_PROMPT = """Bạn là biên tập viên công nghệ người Việt, xây "bộ não" tri thức. Dưới đây là \
+các tin (đánh số, phần lớn tiếng Anh). NHIỆM VỤ: GOM tin liên quan thành các CHỦ ĐỀ rồi viết note \
+tổng hợp cho mỗi chủ đề — KHÔNG chép lại từng tin.
 
-Dưới đây là các tin (đánh số). Với MỖI tin, xuất 1 KHỐI bằng TIẾNG VIỆT, mở đầu bằng '### <số>', \
-mỗi nhãn 1 dòng, GIỮ NGUYÊN nhãn:
+TỰ QUYẾT số lượng note: tin lẻ có thể đứng riêng; nhiều tin cùng mảng gộp 1 note; 1 tin có thể \
+xuất hiện ở >1 chủ đề nếu hợp lý. Phủ hết các tin đáng chú ý.
 
-### <số>
+Với MỖI chủ đề, xuất 1 KHỐI bằng TIẾNG VIỆT, mở đầu bằng '### <Tên chủ đề ngắn>', mỗi nhãn 1 dòng:
+
+### <Tên chủ đề ngắn, cụ thể>
+BÀI: <số thứ tự các tin thuộc chủ đề, vd 2, 5, 9>
 LOẠI: <thông tin|vấn đề|xu hướng|cơ hội>
-TÓM TẮT: <2–3 câu thuật lại tin, trung thực>
-PHÂN TÍCH: <4–6 câu đào sâu: bối cảnh, vì sao quan trọng, hệ quả/tác động, ai hưởng lợi hay chịu \
-thiệt, điểm đáng theo dõi tiếp>
-CHỦ ĐỀ: <1–3 chủ đề ngắn, phân tách bằng dấu phẩy; TÁI DÙNG giữa các tin cùng mảng>
-LIÊN QUAN: <số thứ tự các tin KHÁC liên quan, vd '2, 5'; không có thì ghi '—'>
+TỔNG HỢP: <4–8 câu: bức tranh chung qua các tin này, điểm chung/khác biệt, diễn biến, liên hệ>
+Ý NGHĨA: <vì sao đáng chú ý / hệ quả>
 CƠ HỘI: <ý tưởng kinh doanh/sản phẩm cụ thể CHỈ khi LOẠI=cơ hội; nếu không ghi '—'>
 
-Chỉ dựa trên tin, KHÔNG bịa số liệu/tên riêng. Đủ 6 nhãn cho mỗi tin.
+Chỉ dựa trên tin, KHÔNG bịa số liệu/tên riêng.
 
 {digest}
 """
 
 _KINDS = {"thông tin", "vấn đề", "xu hướng", "cơ hội"}
 _EMPTY = {"", "—", "-", "–", "none", "n/a", "không", "không có"}
-_LABEL_KEY = {
-    "LOẠI": "kind", "TÓM TẮT": "summary", "PHÂN TÍCH": "analysis",
-    "CHỦ ĐỀ": "topics", "LIÊN QUAN": "related", "CƠ HỘI": "idea",
+_CLUSTER_LABELS = {
+    "BÀI": "articles", "LOẠI": "kind", "TỔNG HỢP": "synthesis",
+    "Ý NGHĨA": "significance", "CƠ HỘI": "idea",
 }
 
 
-def _parse_note_analyses(text: str) -> dict[int, dict]:
-    """Tách output LLM dạng khối '### <số>\\nLOẠI:..\\nPHÂN TÍCH:..' → {index: {kind,analysis,...}}.
+def _parse_clusters(text: str, n_articles: int) -> list[dict]:
+    """Tách output LLM dạng khối '### <chủ đề>\\nBÀI:..\\nTỔNG HỢP:..' → list cluster.
 
-    Trích từng nhãn tới nhãn kế (giá trị nhiều dòng OK). ``topics``/``related`` → list,
-    ``idea`` rỗng/'—' → "" (tin không có cơ hội). ``kind`` chuẩn hoá về 1 trong _KINDS.
+    Mỗi cluster: {title, articles:[int đã lọc 1..n], kind, synthesis, significance, idea}.
+    AI tự quyết số cluster (gộp/tách tuỳ ý) → wiki là lớp tổng hợp, không phải bản sao 1:1.
     """
     import re
 
-    labels = "|".join(map(re.escape, _LABEL_KEY))
-    out: dict[int, dict] = {}
-    block_re = re.compile(
-        r"(?ms)^\s*#{0,3}\s*(\d+)\s*[).:]?\s*\n(.*?)(?=^\s*#{0,3}\s*\d+\s*[).:]?\s*\n|\Z)"
-    )
+    labels = "|".join(map(re.escape, _CLUSTER_LABELS))
+    block_re = re.compile(r"(?ms)^\s*#{1,6}\s+(.+?)\s*$\n(.*?)(?=^\s*#{1,6}\s+|\Z)")
     field_re = re.compile(rf"(?ms)^\s*({labels})\s*[:：]\s*(.*?)(?=^\s*(?:{labels})\s*[:：]|\Z)")
+    out: list[dict] = []
     for bm in block_re.finditer(text):
+        title = bm.group(1).strip().strip("*").strip()
+        if not title or title.upper() in _CLUSTER_LABELS:
+            continue
         raw: dict[str, str] = {}
         for fm in field_re.finditer(bm.group(2)):
-            raw[_LABEL_KEY[fm.group(1)]] = " ".join(fm.group(2).split())   # gộp xuống dòng
-        if not raw:
+            raw[_CLUSTER_LABELS[fm.group(1)]] = " ".join(fm.group(2).split())
+        arts = [int(x) for x in re.findall(r"\d+", raw.get("articles", ""))]
+        arts = [a for a in dict.fromkeys(arts) if 1 <= a <= n_articles][:12]
+        if not raw.get("synthesis") and not arts:
             continue
         kind = next((k for k in _KINDS if k in raw.get("kind", "").lower()), "thông tin")
         idea = raw.get("idea", "").strip()
-        topics = [t.strip() for t in re.split(r"[,;/]", raw.get("topics", "")) if t.strip()]
-        out[int(bm.group(1))] = {
+        out.append({
+            "title": title[:80],
+            "articles": arts,
             "kind": kind,
-            "summary": raw.get("summary", "").strip(),
-            "analysis": raw.get("analysis", "").strip(),
-            "topics": topics[:3],
-            "related": [int(x) for x in re.findall(r"\d+", raw.get("related", ""))][:5],
+            "synthesis": raw.get("synthesis", "").strip(),
+            "significance": raw.get("significance", "").strip(),
             "idea": "" if idea.lower() in _EMPTY else idea,
-        }
+        })
     return out
 
 
@@ -311,185 +315,153 @@ _KIND_BADGE = {
 }
 
 
-def _theme_title(topic: str) -> str:
-    """Tên trang hub chủ đề (cũng là đích `[[wikilink]]`)."""
-    from . import wiki
+def _cite(r: dict) -> str:
+    """1 dòng nguồn trong '## Nguồn': [[raw|tiêu đề]] · link · ngày → truy nguồn được."""
+    cite = f"- [[{r['file']}|{r['title']}]]"
+    if r.get("source"):
+        cite += f" · [link]({r['source']})"
+    if r.get("published"):
+        cite += f" · 📅 {r['published']}"
+    return cite
 
-    return wiki.safe_title(f"Chủ đề — {topic.strip()}")
 
-
-def _render_note(
-    rec: dict, analysis: dict | None, today: str, related: list[str] | None = None,
-) -> str:
+def _render_raw_note(rec: dict, today: str) -> str:
+    """Fallback offline/không-LLM: note thô 1 tin (giữ thông tin, chưa tổng hợp)."""
     src, pub = rec["source"], rec["published"]
-    a = analysis or {}
-    related = related or []
-    summary = a.get("summary") or rec["summary"] or (
-        "_(feed không kèm tóm tắt — mở link nguồn để đọc đầy đủ)_"
-    )
-    kind = a.get("kind") or "thông tin"
-    deep = a.get("analysis", "").strip()
-    idea = a.get("idea", "").strip()
-    topics = a.get("topics") or []
     lines = [
-        "---",
-        "type: note",
-        f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}]",
-        f"source: {src}",
-        f'published: "{pub}"' if pub else "published:",
-        f"updated: {today}",
-        "status: draft",
-        "---",
-        "",
-        f"# {rec['title']}",
-        "",
-        f"> 📰 [Nguồn]({src})" + (f" · 📅 Đăng: {pub}" if pub else "")
-        + f" · {_KIND_BADGE.get(kind, '📄 Thông tin')}",
-        "",
-        "## Tóm tắt",
-        "",
-        summary,
+        "---", "type: note", "tags: [type/radar, domain/tech]",
+        f"source: {src}", f'published: "{pub}"' if pub else "published:",
+        f"updated: {today}", "status: draft", "---", "",
+        f"# {rec['title']}", "",
+        f"> 📰 [Nguồn]({src})" + (f" · 📅 Đăng: {pub}" if pub else ""), "",
+        "## Tóm tắt", "", rec["summary"] or "_(mở link nguồn để đọc đầy đủ)_", "",
+        "_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy `sb radar notes`)_",
     ]
-    if deep:                               # phần phân tích SÂU — phần thịt của note
-        lines += ["", "## Phân tích", "", deep]
-    if idea and kind == "cơ hội":          # CHỈ tin 'cơ hội' mới gắn ý tưởng KD
-        lines += ["", "## 💡 Cơ hội kinh doanh", "", idea]
-    if not analysis:
-        lines += ["", "_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy `sb radar notes`)_"]
-    if related:                            # wikilink GIỮA CÁC TIN (LLM chọn, nối thêm cosine sau)
-        lines += ["", "## Liên quan", *[f"- [[{s}]]" for s in related]]
-    if topics:                             # chủ đề → wikilink hub (nối tin cùng mảng)
-        chips = " · ".join(f"[[{_theme_title(t)}|{t}]]" for t in topics)
-        lines += ["", f"**Chủ đề:** {chips}"]
     return "\n".join(lines) + "\n"
 
 
-def _build_theme_hubs(vault: str | Path, note_topics: dict[str, list[str]], today: str) -> int:
-    """Mỗi chủ đề → 1 trang hub `Chủ đề — X` liệt kê tin liên quan (tích luỹ qua các lần chạy).
+def _upsert_topic_note(wdir: Path, stem: str, c: dict, srcs: list[dict], today: str) -> str:
+    """Ghi/CẬP NHẬT 1 topic note. Chủ đề đã có → GỘP nguồn cũ + làm mới tổng hợp + bump ngày.
 
-    Nhiều tin trỏ về 1 hub ⇒ backlink dày ⇒ chủ đề ĐANG NÓNG. Trả số hub đã ghi.
+    → wiki "sống": tin cũ không bị bỏ, chủ đề tái xuất được cập nhật thay vì tạo trùng.
+    Trả 'add' (mới) hoặc 'update' (đã tồn tại).
     """
     import re
 
-    from . import wiki
+    fp = wdir / f"{stem}.md"
+    kind = c["kind"]
+    cites = [_cite(r) for r in srcs]
+    seen = {r["file"] for r in srcs}
+    action = "add"
+    if fp.exists():                          # gộp nguồn cũ (giữ tin lịch sử của chủ đề)
+        action = "update"
+        old = fp.read_text(encoding="utf-8")
+        for m in re.finditer(r"^- \[\[(\d{4}-\d{2}-\d{2}_radar_[^\]|]+)\|.*$", old, re.M):
+            if m.group(1) not in seen:
+                seen.add(m.group(1))
+                cites.append(m.group(0))
+    badge = _KIND_BADGE.get(kind, "📄 Thông tin")
+    note = "🔄 Cập nhật" if action == "update" else "🆕 Mới"
+    lines = [
+        "---", "type: note",
+        f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}]",
+        f"updated: {today}", "status: draft", f"source_count: {len(cites)}", "---", "",
+        f"# {c['title']}", "",
+        f"> {badge} · {len(cites)} nguồn · 🗓 {note} {today}", "",
+        "## Tổng hợp", "", c["synthesis"] or "_(chưa có)_",
+    ]
+    if c["significance"]:
+        lines += ["", "## Vì sao đáng chú ý", "", c["significance"]]
+    if c["idea"] and kind == "cơ hội":
+        lines += ["", "## 💡 Cơ hội kinh doanh", "", c["idea"]]
+    lines += ["", f"## Nguồn ({len(cites)})", *cites]
+    fp.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return action
 
-    wdir = wiki.wiki_dir(vault)
-    hubs: dict[str, dict] = {}
-    for note, topics in note_topics.items():
-        for t in topics:
-            info = hubs.setdefault(_theme_title(t), {"display": t, "articles": set()})
-            info["articles"].add(note)
-    for stem, info in hubs.items():
-        fp = wdir / f"{stem}.md"
-        prev: set[str] = set()
-        if fp.exists():                       # tích luỹ tin cũ → backlink phản ánh độ nóng dồn lại
-            prev = set(re.findall(r"\[\[(Radar — [^\]|]+)", fp.read_text("utf-8")))
-        arts = sorted(prev | info["articles"])
-        body = [
-            "---", "type: moc", "tags: [type/radar-theme]",
-            f"updated: {today}", "status: draft", "---", "",
-            f"# {info['display']}", "",
-            "> 🧭 Chủ đề radar — tin liên quan tự gom. Backlink càng nhiều ⇒ càng nóng.", "",
-            f"## Tin liên quan ({len(arts)})", "",
-            *[f"- [[{a}]]" for a in arts],
-        ]
-        fp.write_text("\n".join(body) + "\n", encoding="utf-8")
-    return len(hubs)
 
-
-def _build_trending(
-    vault: str | Path, note_topics: dict[str, list[str]],
-    note_kind: dict[str, str], today: str,
+def _build_trending_topics(
+    vault: str | Path, topics: list[tuple[str, str, int]], today: str,
 ) -> None:
-    """Trang ảnh chụp 'Đang nổi cộm': chủ đề theo số tin + danh sách tin vấn đề/cơ hội."""
-    from collections import Counter
+    """Trang 'Bảng tin nổi cộm': topic note xếp theo SỐ NGUỒN (nóng) + tin vấn đề/cơ hội.
 
+    Ghi đè mỗi lần chạy → luôn là ảnh chụp HIỆN TẠI (tin mới đẩy chủ đề lên đầu).
+    """
     from . import wiki
 
-    cnt: Counter[str] = Counter()
-    disp: dict[str, str] = {}
-    for topics in note_topics.values():
-        for t in topics:
-            stem = _theme_title(t)
-            cnt[stem] += 1
-            disp[stem] = t
+    hot = sorted(topics, key=lambda x: x[2], reverse=True)
     lines = [
         "---", "type: moc", "tags: [type/radar-trending]", f"updated: {today}", "---", "",
         f"# Bảng tin nổi cộm ({today})", "",
-        "> Tự tổng hợp từ tin sát ngày. Chủ đề nhiều tin = đang nóng.", "",
-        "## 🔥 Chủ đề nổi cộm", "",
+        "> Tự tổng hợp từ tin sát ngày. Chủ đề nhiều nguồn = đang nóng.", "",
+        "## 🔥 Chủ đề theo độ nóng", "",
     ]
-    lines += (
-        [f"- **{disp[s]}** — {c} tin · [[{s}]]" for s, c in cnt.most_common(10)]
-        or ["_(chưa đủ dữ liệu)_"]
-    )
-    pains = [n for n, k in note_kind.items() if k in {"vấn đề", "cơ hội"}]
+    lines += [f"- [[{s}]] — {n} nguồn · *{k}*" for s, k, n in hot] or ["_(chưa đủ dữ liệu)_"]
+    pains = [(s, k) for s, k, _ in topics if k in {"vấn đề", "cơ hội"}]
     lines += ["", "## ⚠️ Vấn đề / cơ hội đang nổi", ""]
-    lines += [f"- [[{n}]] — *{note_kind[n]}*" for n in sorted(pains)] or ["_(không có)_"]
+    lines += [f"- [[{s}]] — *{k}*" for s, k in sorted(pains)] or ["_(không có)_"]
     (wiki.wiki_dir(vault) / "Bảng tin nổi cộm.md").write_text(
         "\n".join(lines) + "\n", encoding="utf-8"
     )
 
 
 def synthesize_notes(
-    vault: str | Path, *, limit: int = 10, analyze: bool = True, link: bool = True
+    vault: str | Path, *, limit: int = 25, analyze: bool = True, link: bool = True
 ) -> dict:
-    """Tạo NHIỀU note (mỗi tin 1 file, ghi rõ nguồn + ngày đăng) trong _Wiki. 1 call LLM (batch).
+    """Đọc tin radar gần đây → AI GOM thành topic note tổng hợp (tự quyết số lượng). 1 call LLM.
 
-    Mỗi tin được PHÂN LOẠI (thông tin/vấn đề/xu hướng/cơ hội) + 'vì sao đáng chú ý'; chỉ tin
-    'cơ hội' mới gắn ý tưởng KD. Quota/offline → note vẫn ra (thiếu phân tích).
-    Sau khi tạo: (1) hub `Chủ đề — X` gom tin cùng mảng, (2) trang 'Bảng tin nổi cộm' chụp chủ đề
-    nóng + tin vấn đề, (3) ``link`` → cosine nối tin tương tự (evolve_neighbors, 0 LLM).
+    Có LLM: cluster → mỗi chủ đề 1 note (tổng hợp + nguồn truy vết [[raw]]). Chủ đề tái xuất được
+    CẬP NHẬT (gộp nguồn cũ + làm mới tổng hợp) thay vì tạo trùng → wiki luôn mới, tin cũ bồi đắp.
+    Trang 'Bảng tin nổi cộm' chụp chủ đề nóng. ``link`` → cosine nối topic note tương tự (0 LLM).
+    Offline/quota → fallback note thô 1 tin (giữ thông tin).
     """
     from . import capture, wiki
 
     recs = _recent_radar_records(vault, limit)
     if not recs:
         return {"error": "chưa có tin radar — chạy `sb radar crawl` trước"}
-    analyses: dict[int, dict] = {}
+    clusters: list[dict] = []
     mode = "raw"
     if analyze:
         digest = "\n".join(
-            f"{i + 1}. {r['title']} — {r['summary'][:600]}" for i, r in enumerate(recs)
+            f"{i + 1}. {r['title']} — {r['summary'][:500]}" for i, r in enumerate(recs)
         )
         try:
             from . import llm
-            analyses = _parse_note_analyses(llm.complete(_NOTES_PROMPT.format(digest=digest)))
-            mode = "llm" if analyses else "raw"
-        except Exception as e:  # noqa: BLE001 — quota/offline → note thô, không phân tích
+            raw = llm.complete(_NOTES_PROMPT.format(digest=digest))
+            clusters = _parse_clusters(raw, len(recs))
+            mode = "llm" if clusters else "raw"
+        except Exception as e:  # noqa: BLE001 — quota/offline → fallback note thô
             logger.warning(f"radar notes: LLM lỗi ({e}) → note thô")
     today = date.today().isoformat()
     wdir = wiki.wiki_dir(vault)
     wdir.mkdir(parents=True, exist_ok=True)
-    stems = [wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}") for r in recs]
     created: list[str] = []
-    note_topics: dict[str, list[str]] = {}
-    note_kind: dict[str, str] = {}
-    for i, r in enumerate(recs):
-        a = analyses.get(i + 1)
-        related = [                                  # LLM chỉ tin liên quan → wikilink giữa các tin
-            stems[n - 1] for n in (a.get("related", []) if a else [])
-            if 1 <= n <= len(stems) and n != i + 1
-        ]
-        fname = stems[i]
-        (wdir / f"{fname}.md").write_text(_render_note(r, a, today, related), "utf-8")
-        created.append(fname)
-        if a:
-            note_topics[fname] = a.get("topics") or []
-            note_kind[fname] = a.get("kind") or "thông tin"
-    hubs = 0
-    if mode == "llm":                         # có phân tích → dựng hub chủ đề + bảng nổi cộm
-        hubs = _build_theme_hubs(vault, note_topics, today)
-        _build_trending(vault, note_topics, note_kind, today)
+    updated = 0
+    if mode == "llm":                         # gom chủ đề → topic note (upsert: mới/cập nhật)
+        topics_meta: list[tuple[str, str, int]] = []
+        for c in clusters:
+            stem = wiki.safe_title(f"Radar — {c['title']}")
+            srcs = [recs[i - 1] for i in c["articles"]]
+            if _upsert_topic_note(wdir, stem, c, srcs, today) == "update":
+                updated += 1
+            created.append(stem)
+            topics_meta.append((stem, c["kind"], len(srcs)))
+        _build_trending_topics(vault, topics_meta, today)
+    else:                                     # fallback: note thô 1 tin (giữ thông tin)
+        for r in recs:
+            stem = wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}")
+            (wdir / f"{stem}.md").write_text(_render_raw_note(r, today), "utf-8")
+            created.append(stem)
     wiki.rebuild_index(vault)
-    wiki.log_event(vault, "radar", f"{len(created)} note", f"→ mode={mode} · {hubs} hub chủ đề")
+    wiki.log_event(vault, "radar", f"{len(created)} note", f"→ mode={mode} · {updated} cập nhật")
     linked = 0
-    if link:                                  # nối tin liên quan (cosine, 0 LLM); offline → bỏ qua
+    if link and mode == "llm":                # nối topic note tương tự (cosine); offline → bỏ
         for t in created:
             try:
                 linked += len(wiki.evolve_neighbors(vault, t))
             except Exception:  # noqa: BLE001 — không có model/offline → không nối, không sập
                 break
     return {
-        "notes": len(created), "mode": mode, "hubs": hubs, "linked": linked, "titles": created,
+        "notes": len(created), "mode": mode, "updated": updated,
+        "linked": linked, "titles": created,
     }

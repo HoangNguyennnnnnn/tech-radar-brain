@@ -134,79 +134,72 @@ def test_radar_crawl_enrich_fetches_article(tmp_path: Path, monkeypatch):
     assert "Full article content" in f.read_text(encoding="utf-8")  # đã fetch bài báo bù nội dung
 
 
-_LLM_BLOCKS = """### 1
+_LLM_CLUSTERS = """### Phần cứng AI tăng tốc
+BÀI: 1
 LOẠI: cơ hội
-TÓM TẮT: Tin một bằng tiếng Việt về phần cứng AI.
-PHÂN TÍCH: Đây là phân tích sâu nhiều câu về bối cảnh. Nó giải thích vì sao quan trọng. \
-Nó nêu hệ quả và ai hưởng lợi. Nó chỉ ra điểm cần theo dõi tiếp.
-CHỦ ĐỀ: phần cứng AI, suy luận
-LIÊN QUAN: 2
+TỔNG HỢP: Tổng hợp tiếng Việt sâu về phần cứng AI và suy luận. Nhiều câu để note không quá ngắn. \
+Bức tranh chung của mảng hạ tầng rõ ràng.
+Ý NGHĨA: Vì sao đáng chú ý cho hạ tầng AI.
 CƠ HỘI: Sản phẩm tăng tốc suy luận cho đội nhỏ.
 
-### 2
+### Mô hình mã nguồn mở
+BÀI: 2
 LOẠI: thông tin
-TÓM TẮT: Tin hai bằng tiếng Việt về mô hình mã nguồn mở.
-PHÂN TÍCH: Phân tích sâu cho tin hai với bối cảnh và hệ quả rõ ràng cho cộng đồng. \
-Có nhiều câu để note không bị quá ngắn.
-CHỦ ĐỀ: mã nguồn mở, LLM
-LIÊN QUAN: 1
+TỔNG HỢP: Tổng hợp về mô hình mã nguồn mở vượt benchmark, bức tranh cộng đồng và diễn biến.
+Ý NGHĨA: Cộng đồng hưởng lợi.
 CƠ HỘI: —
 """
 
 
-def test_radar_notes_attaches_llm_analysis(tmp_path: Path, monkeypatch):
+def test_radar_notes_cluster_into_topic_notes(tmp_path: Path, monkeypatch):
     _mock_fetch(monkeypatch)
     radar.crawl(tmp_path, feeds=["http://feed"])
     import secondbrain.llm as llm
-    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_BLOCKS)
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_CLUSTERS)
     res = radar.synthesize_notes(tmp_path, limit=10, link=False)
-    assert res["mode"] == "llm" and res["notes"] == 2
+    assert res["mode"] == "llm" and res["notes"] == 2          # 2 chủ đề (AI tự gom), không 1:1
     notes = {
         p.name: p.read_text(encoding="utf-8")
         for p in (tmp_path / "_Wiki").glob("Radar — *.md")
     }
     blob = "".join(notes.values())
-    assert "## Phân tích" in blob and "phân tích sâu" in blob       # phân tích SÂU vào note
-    assert "## 💡 Cơ hội kinh doanh" in blob                        # tin 'cơ hội' có ý tưởng
-    # tin 'thông tin' KHÔNG bị ép ý tưởng kinh doanh
-    info_note = next(v for k, v in notes.items() if "Open-source" in k)
-    assert "Cơ hội kinh doanh" not in info_note
-    assert "## Liên quan" in blob                                   # wikilink GIỮA các tin
+    assert "## Tổng hợp" in blob and "## Nguồn" in blob         # tổng hợp + truy nguồn
+    assert "[[" in blob and "_radar_" in blob                  # trỏ [[raw]] về tin gốc
+    assert "## 💡 Cơ hội kinh doanh" in blob                    # chủ đề 'cơ hội' có ý tưởng
+    info = next(v for k, v in notes.items() if "mã nguồn mở" in k)
+    assert "Cơ hội kinh doanh" not in info                     # chủ đề 'thông tin' KHÔNG bị ép
 
 
-def test_radar_notes_cross_link_between_items(tmp_path: Path, monkeypatch):
+def test_radar_topic_note_updates_on_rerun(tmp_path: Path, monkeypatch):
     _mock_fetch(monkeypatch)
     radar.crawl(tmp_path, feeds=["http://feed"])
     import secondbrain.llm as llm
-    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_BLOCKS)
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_CLUSTERS)
     radar.synthesize_notes(tmp_path, limit=10, link=False)
-    notes = {
-        p.name: p.read_text(encoding="utf-8")
-        for p in (tmp_path / "_Wiki").glob("Radar — *.md")
-    }
-    # tin 1 (LIÊN QUAN: 2) phải có [[<stem tin 2>]]
-    n1 = next(v for k, v in notes.items() if "AI_chip" in k)
-    assert "[[Radar — " in n1 and "Open-source" in n1
+    res2 = radar.synthesize_notes(tmp_path, limit=10, link=False)   # chạy lại
+    assert res2["updated"] >= 1                                 # chủ đề cũ được CẬP NHẬT lại
+    note = next((tmp_path / "_Wiki").glob("Radar — Phần*.md")).read_text(encoding="utf-8")
+    assert note.count("- [[") == 1                             # nguồn gộp dedup, không nhân đôi
 
 
-def test_radar_theme_hub_and_trending_built(tmp_path: Path, monkeypatch):
+def test_radar_trending_built(tmp_path: Path, monkeypatch):
     _mock_fetch(monkeypatch)
     radar.crawl(tmp_path, feeds=["http://feed"])
     import secondbrain.llm as llm
-    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_BLOCKS)
-    res = radar.synthesize_notes(tmp_path, limit=10, link=False)
-    assert res["hubs"] >= 1
-    assert list((tmp_path / "_Wiki").glob("Chủ đề — *.md"))         # hub chủ đề
-    assert (tmp_path / "_Wiki" / "Bảng tin nổi cộm.md").exists()    # bảng nổi cộm
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_CLUSTERS)
+    radar.synthesize_notes(tmp_path, limit=10, link=False)
+    trending = tmp_path / "_Wiki" / "Bảng tin nổi cộm.md"
+    assert trending.exists()
+    assert "nổi cộm" in trending.read_text(encoding="utf-8")
 
 
-def test_radar_parse_note_analyses_structured():
-    parsed = radar._parse_note_analyses(_LLM_BLOCKS)
-    assert parsed[1]["kind"] == "cơ hội" and parsed[1]["idea"]
-    assert parsed[1]["topics"] == ["phần cứng AI", "suy luận"]
-    assert parsed[1]["related"] == [2]
-    assert "phân tích sâu" in parsed[1]["analysis"]
-    assert parsed[2]["kind"] == "thông tin" and parsed[2]["idea"] == ""   # '—' → không ý tưởng
+def test_radar_parse_clusters_structured():
+    clusters = radar._parse_clusters(_LLM_CLUSTERS, 2)
+    assert len(clusters) == 2
+    assert clusters[0]["title"].startswith("Phần cứng")
+    assert clusters[0]["articles"] == [1] and clusters[0]["kind"] == "cơ hội"
+    assert clusters[0]["idea"] and "Tổng hợp" in clusters[0]["synthesis"]
+    assert clusters[1]["kind"] == "thông tin" and clusters[1]["idea"] == ""   # '—' → không ý tưởng
 
 
 def test_radar_crawl_filters_stale_by_days(tmp_path: Path, monkeypatch):

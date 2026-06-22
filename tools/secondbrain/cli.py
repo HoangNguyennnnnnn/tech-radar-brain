@@ -244,21 +244,21 @@ def radar_brief(
 
 @radar_app.command("notes")
 def radar_notes(
-    limit: int = typer.Option(10, "--limit", help="Số tin tạo note (mỗi tin 1 file)"),
-    no_analyze: bool = typer.Option(False, "--no-analyze", help="Bỏ phân tích LLM, chỉ note thô"),
+    limit: int = typer.Option(25, "--limit", help="Số tin gần nhất đưa vào tổng hợp"),
+    no_analyze: bool = typer.Option(False, "--no-analyze", help="Bỏ LLM, chỉ note thô từng tin"),
 ) -> None:
-    """Tạo NHIỀU note (mỗi tin 1 file: nguồn + ngày đăng + phân tích vấn đề/ý tưởng qua Gemini)."""
+    """AI gom tin liên quan → topic note tổng hợp (tự quyết số lượng), cập nhật chủ đề cũ."""
     from . import radar
 
     vault = get_settings().vault_path
-    with console.status("Đang tạo note..."):
+    with console.status("Đang tổng hợp note..."):
         res = radar.synthesize_notes(vault, limit=limit, analyze=not no_analyze)
     if "error" in res:
         console.print(f"[yellow]{res['error']}[/]")
         raise typer.Exit(1)
-    tag = {"llm": "có phân tích Gemini", "raw": "note thô (chưa có key/quota)"}[res["mode"]]
-    extra = f" · {res['hubs']} hub chủ đề · {res['linked']} link" if res["mode"] == "llm" else ""
-    console.print(f"[green]✓ {res['notes']} note[/] ({tag}){extra}")
+    tag = {"llm": "AI tổng hợp", "raw": "note thô (chưa có key/quota)"}[res["mode"]]
+    extra = f" · {res['updated']} cập nhật · {res['linked']} link" if res["mode"] == "llm" else ""
+    console.print(f"[green]✓ {res['notes']} topic note[/] ({tag}){extra}")
     for t in res["titles"][:15]:
         console.print(f"  • {t}")
 

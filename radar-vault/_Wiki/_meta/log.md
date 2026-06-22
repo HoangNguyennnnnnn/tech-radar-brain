@@ -34,3 +34,20 @@
 
 ## [2026-06-22] radar | 12 note
 → mode=llm · 32 hub chủ đề
+
+## [2026-06-22] query | memory crisis chip
+
+## [2026-06-23] radar | 10 note
+→ mode=llm · 0 cập nhật
+
+## [2026-06-23] evolve | Radar — Trí tuệ Nhân tạo (AI) và Tương lai Dữ liệu
+→ nối Radar — Quyền riêng tư và Giám sát Kỹ thuật số, Radar — Chính sách Công nghệ và Tác động Xã hội, Radar — Thách thức và Đổi mới Phần cứng
+
+## [2026-06-23] evolve | Radar — An ninh mạng và Bảo mật Dữ liệu
+→ nối Radar — Quyền riêng tư và Giám sát Kỹ thuật số, Radar — Vận hành và Chất lượng Sản phẩm Phần mềm
+
+## [2026-06-23] evolve | Radar — Quyền riêng tư và Giám sát Kỹ thuật số
+→ nối Radar — Chính sách Công nghệ và Tác động Xã hội, Radar — Vận hành và Chất lượng Sản phẩm Phần mềm
+
+## [2026-06-23] evolve | Radar — Chiến lược Kinh doanh và Đầu tư Công nghệ
+→ nối Radar — Trí tuệ Nhân tạo (AI) và Tương lai Dữ liệu

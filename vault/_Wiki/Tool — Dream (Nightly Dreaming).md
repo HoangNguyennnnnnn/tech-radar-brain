@@ -1,10 +1,12 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: '2026-06-22'
 ---
 
 # Tool — Dream (Nightly Dreaming)
@@ -24,7 +26,7 @@ sources: []
 ## Cơ chế weak-tie (chi tiết)
 - Dùng lại vector cache của search (`_page_vectors`) → 0 token.
 - Xây đồ thị link hiện có (`_link_graph`); cặp đã nối → bỏ qua.
-- O(n²) cosine — đủ nhanh ở quy mô vừa; offline/no-model → trả `[]` (degrade).
+- O(n²) [[Cosine similarity|cosine]] — đủ nhanh ở quy mô vừa; offline/no-model → trả `[]` (degrade).
 
 ## Sinh Insight (tuỳ chọn)
 `generate_insight(vault, A, B)`: từ 1 cặp weak-tie → trang draft "Insight — A ↔ B".

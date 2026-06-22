@@ -374,3 +374,229 @@ orphan=0 broken=1 stale=0
 
 ## [2026-06-21] lint | 57 trang
 orphan=0 broken=0 stale=0
+
+## [2026-06-21] query | hệ thống
+
+## [2026-06-21] query | Tong-quan-ve-MCP-Second-Brain
+
+## [2026-06-21] query | LLM Wiki Pattern by Andrej Karpathy
+
+## [2026-06-21] query | Wiki Compiler
+
+## [2026-06-21] query | so sánh RAG
+
+## [2026-06-21] query | giới hạn quy mô scale vault
+
+## [2026-06-21] query | sqlite
+
+## [2026-06-21] lint | 57 trang
+orphan=0 broken=0 stale=0
+
+## [2026-06-21] update | Knowledge Graph
+→ merged (3 nguồn)
+
+## [2026-06-21] evolve | Knowledge Graph
+→ nối Awesome LLM Knowledge Bases
+
+## [2026-06-21] query | cách gắn wikilink
+
+## [2026-06-21] query | cơ chế query wiki_query
+
+## [2026-06-21] save | Modular RAG
+→ [[Modular RAG]] (created)
+
+## [2026-06-21] save | Agentic RAG
+→ [[Agentic RAG]] (created)
+
+## [2026-06-21] evolve | Agentic RAG
+→ nối Hermes Agent, AutoGPT, AI Hermes (Nous Research)
+
+## [2026-06-21] save | Self-RAG
+→ [[Self-RAG]] (created)
+
+## [2026-06-21] evolve | Self-RAG
+→ nối LLM Wiki Pattern by Andrej Karpathy
+
+## [2026-06-21] save | FLARE
+→ [[FLARE]] (created)
+
+## [2026-06-21] evolve | FLARE
+→ nối Retrieval Augmented Generation
+
+## [2026-06-21] save | Corrective RAG
+→ [[Corrective RAG]] (created)
+
+## [2026-06-21] save | Bản đồ — Các biến thể RAG SOTA
+→ [[Bản đồ — Các biến thể RAG SOTA]] (created)
+
+## [2026-06-21] update | GraphRAG
+→ merged (6 nguồn)
+
+## [2026-06-21] update | Bản đồ — RAG và Truy hồi
+→ merged (1 nguồn)
+
+## [2026-06-21] save | Non-neural network AI
+→ [[Non-neural network AI]] (created)
+
+## [2026-06-21] evolve | Non-neural network AI
+→ nối AI Hermes (Nous Research)
+
+## [2026-06-21] save | Synthetic Data
+→ [[Synthetic Data]] (created)
+
+## [2026-06-21] save | Machine Learning
+→ [[Machine Learning]] (created)
+
+## [2026-06-21] save | Traditional Machine Learning
+→ [[Traditional Machine Learning]] (created)
+
+## [2026-06-21] evolve | Traditional Machine Learning
+→ nối Machine Learning
+
+## [2026-06-21] save | Expert Systems
+→ [[Expert Systems]] (created)
+
+## [2026-06-21] save | Genetic and Evolutionary Algorithms
+→ [[Genetic and Evolutionary Algorithms]] (created)
+
+## [2026-06-21] save | Symbolic AI
+→ [[Symbolic AI]] (created)
+
+## [2026-06-21] evolve | Symbolic AI
+→ nối AI Hermes (Nous Research), AutoGPT
+
+## [2026-06-21] save | Probabilistic Models
+→ [[Probabilistic Models]] (created)
+
+## [2026-06-21] save | Symbolic AI
+→ [[Symbolic AI]] (updated)
+
+## [2026-06-21] save | Traditional Machine Learning
+→ [[Traditional Machine Learning]] (updated)
+
+## [2026-06-21] save | Expert Systems
+→ [[Expert Systems]] (updated)
+
+## [2026-06-21] save | Genetic and Evolutionary Algorithms
+→ [[Genetic and Evolutionary Algorithms]] (updated)
+
+## [2026-06-21] save | Network-free AI
+→ [[Network-free AI]] (created)
+
+## [2026-06-21] evolve | Network-free AI
+→ nối Non-neural network AI, AI Hermes (Nous Research), Symbolic AI
+
+## [2026-06-21] save | Statistically Consistent Interpolation
+→ [[Statistically Consistent Interpolation]] (created)
+
+## [2026-06-21] save | Hilbert Kernel Interpolator
+→ [[Hilbert Kernel Interpolator]] (created)
+
+## [2026-06-21] save | Applications of Network-free AI
+→ [[Applications of Network-free AI]] (created)
+
+## [2026-06-21] evolve | Applications of Network-free AI
+→ nối Non-neural network AI, AI Hermes (Nous Research)
+
+## [2026-06-21] lint | 70 trang
+
+## [2026-06-21] dream | 15 weak-tie · 30 nguồn quên · 5 thiếu nguồn
+
+## [2026-06-21] save | Wiki Compiler Implementations (Insight)
+→ [[Wiki Compiler Implementations (Insight)]] (created)
+
+## [2026-06-21] evolve | Wiki Compiler Implementations (Insight)
+→ nối LLM Wiki App (nashsu)
+
+## [2026-06-21] query | 
+
+## [2026-06-21] query | 
+
+## [2026-06-21] query | 
+
+## [2026-06-21] query | 
+
+## [2026-06-21] save | Nadaraya-Watson Estimator
+→ [[Nadaraya-Watson Estimator]] (created)
+
+## [2026-06-21] save | Benign Overfitting
+→ [[Benign Overfitting]] (created)
+
+## [2026-06-21] save | Model Predictive Control
+→ [[Model Predictive Control]] (created)
+
+## [2026-06-21] save | Collective Animal Behavior Modeling
+→ [[Collective Animal Behavior Modeling]] (created)
+
+## [2026-06-21] save | Credit Assignment in Generative AI
+→ [[Credit Assignment in Generative AI]] (created)
+
+## [2026-06-21] save | Network-free AI
+→ [[Network-free AI]] (updated)
+
+## [2026-06-21] save | Hilbert Kernel Interpolator
+→ [[Hilbert Kernel Interpolator]] (updated)
+
+## [2026-06-21] save | Statistically Consistent Interpolation
+→ [[Statistically Consistent Interpolation]] (updated)
+
+## [2026-06-21] save | Applications of Network-free AI
+→ [[Applications of Network-free AI]] (updated)
+
+## [2026-06-22] lint | 83 trang
+orphan=1 broken=2 stale=0
+
+## [2026-06-22] lint | 83 trang
+orphan=1 broken=2 stale=0
+
+## [2026-06-22] lint | 83 trang
+orphan=1 broken=0 stale=0
+
+## [2026-06-22] maintain | dọn cũ + auto-linker fuzzy/alias + ingest concept nền
+→ xoá 6 trang lệch-mission (SOTA v3.0, Cloud Automation, Gemini Free Tier, LLM Router, ECC, Understand-Anything) + vá 12 inbound
+→ wiki_save fuzzy-match (viết tắt/ký hiệu) + alias-aware (frontmatter aliases:) — 118 test xanh
+→ ingest 7 concept nền: Large Language Model, Transformer, Cosine similarity, Prompt engineering, Spaced repetition, Forgetting curve, Obsidian
+
+## [2026-06-22] lint | 83 trang
+orphan=1 broken=0 stale=0
+
+## [2026-06-22] dream | 15 weak-tie · 30 nguồn quên · 6 thiếu nguồn
+
+## [2026-06-22] autolink | 14 link
+trên 12 trang
+
+## [2026-06-22] lint | 83 trang
+orphan=1 broken=0 stale=0
+
+## [2026-06-22] ingest | GraphRAG
+→ merged kiến trúc 4 bước (nguồn: Tim_hieu_ve_GraphRAG_v2), inline grounded links
+
+## [2026-06-22] lint | 83 trang
+orphan=1 broken=0 stale=0
+
+## [2026-06-22] ingest | Community structure
+→ created (supporting concept cụm GraphRAG, inline grounded links)
+
+## [2026-06-22] ingest | Named entity recognition
+→ created (supporting concept cụm GraphRAG, inline grounded links)
+
+## [2026-06-22] ingest | Leiden algorithm
+→ created (supporting concept cụm GraphRAG, inline grounded links)
+
+## [2026-06-22] ingest | Ontology (information science)
+→ created (supporting concept cụm GraphRAG, inline grounded links)
+
+## [2026-06-22] autolink | 1 link
+trên 1 trang
+
+## [2026-06-22] lint | 87 trang
+orphan=1 broken=0 stale=0
+
+## [2026-06-22] ingest | Knowledge base
+→ created (cụm symbolic AI: Expert Systems/Knowledge Graph/Ontology)
+
+## [2026-06-22] autolink | 5 link
+trên 5 trang
+
+## [2026-06-22] lint | 88 trang
+orphan=1 broken=0 stale=0

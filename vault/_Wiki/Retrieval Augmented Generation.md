@@ -1,11 +1,15 @@
 ---
-type: concept
-tags: [domain/ai, type/concept]
-sources: ["[[Retrieval_augmented_generation|Wikipedia: RAG]]"]
-updated: 2026-06-20
-status: review
 source_count: 1
+sources:
+- '[[Retrieval_augmented_generation|Wikipedia: RAG]]'
+status: review
+tags:
+- domain/ai
+- type/concept
+type: concept
+updated: '2026-06-21'
 ---
+
 # Retrieval Augmented Generation
 
 **RAG** cho phép một [[Large_language_model|Large Language Model]] truy xuất và chèn thông tin mới từ nguồn ngoài
@@ -22,3 +26,6 @@ yếu — đó là lý do [[GraphRAG]] thêm tầng [[Knowledge Graph]] để đ
 
 ## Nguồn
 - [[Retrieval_augmented_generation|Wikipedia: Retrieval-augmented generation]]
+
+## Liên quan
+- [[FLARE]]

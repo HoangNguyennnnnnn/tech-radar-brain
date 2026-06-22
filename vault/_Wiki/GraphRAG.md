@@ -1,10 +1,19 @@
 ---
-type: concept
-tags: [domain/knowledge-graph, type/concept]
-sources: ["[[Retrieval_augmented_generation]]", "[[Knowledge_graph]]", "[[PageRank]]"]
-updated: 2026-06-20
+source_count: 7
+sources:
+- '[[Retrieval_augmented_generation]]'
+- '[[Knowledge_graph]]'
+- '[[PageRank]]'
+- https://alphaxiv.org/abs/2506.05690
+- https://alphaxiv.org/abs/2502.01113
+- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
+- 00_Inbox/2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
 status: draft
-source_count: 3
+tags:
+- domain/knowledge-graph
+- type/concept
+type: concept
+updated: '2026-06-22'
 ---
 
 # GraphRAG
@@ -28,6 +37,18 @@ Khi một câu hỏi chạm nhiều node, cần biết node nào quan trọng h�
 tầm quan trọng". GraphRAG mượn ý tưởng đó (personalized PageRank trên subgraph quanh câu hỏi)
 để rerank ngữ cảnh trước khi đưa cho LLM.
 
+## Kiến trúc hoạt động (4 bước)
+
+1. **Trích xuất thực thể & quan hệ ([[Named entity recognition|NER]]):** [[Large Language Model|LLM]]
+   đọc tài liệu, bóc ra **node** (thực thể) và **edge** (quan hệ) → dựng [[Knowledge Graph|knowledge graph]].
+2. **Xây đồ thị:** lưu cấu trúc bằng NetworkX hoặc graph DB (Neo4j, FalkorDB).
+3. **Phân cụm & tóm tắt ([[Community structure|community detection]], vd [[Leiden algorithm]]):** gom
+   thực thể liên quan thành cụm rồi viết báo cáo tóm tắt — trả lời câu hỏi **vĩ mô/global** mà top-k bỏ sót.
+4. **Truy hồi hybrid:** trộn [[Semantic Search|tìm vector ngữ nghĩa]] với **duyệt cạnh đồ thị**
+   (traversal), thay vì chỉ [[Vector Database|vector top-k]] thuần.
+
+> Framework: Microsoft GraphRAG, LlamaIndex, LangChain · Graph DB: Neo4j, FalkorDB.
+
 ## Quan hệ với dự án này (LLM-Wiki pivot)
 
 Bản thân Second Brain đã **gỡ tầng GraphRAG/Neo4j** (2026-06-20) vì ở quy mô vừa, một
@@ -39,3 +60,11 @@ wiki markdown liên kết tay + index.md là đủ, và rẻ hơn nhiều. Graph
 - [[Retrieval_augmented_generation|Wikipedia: Retrieval-augmented generation]]
 - [[Knowledge_graph|Wikipedia: Knowledge graph]]
 - [[PageRank|Wikipedia: PageRank]]
+
+## Cập nhật [2026-06-21]
+
+**Benchmark mới (2026):** Paper "When to use Graphs in RAG" (arXiv 2506.05690, Zhishang Xiang et al.) đề xuất **GraphRAG-Bench** — benchmark đầu tiên đánh giá toàn diện khi nào GraphRAG thực sự vượt trội vanilla RAG. Kết quả chỉ ra: GraphRAG thường underperform với fact retrieval đơn giản, chỉ mạnh hơn rõ rệt ở complex reasoning và contextual summarization yêu cầu hiểu cấu trúc phân cấp.
+
+**GFM-RAG** (arXiv 2502.01113): Graph Foundation Model chuyên dụng cho graph retrieval, có thể generalize qua nhiều domain khác nhau.
+
+Chuỗi tiến hoá: [[Retrieval Augmented Generation]] → [[Modular RAG]] → GraphRAG → [[Agentic RAG]] (Graph-Based Agentic RAG). Xem [[Bản đồ — Các biến thể RAG SOTA]].

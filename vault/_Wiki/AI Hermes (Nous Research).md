@@ -22,6 +22,10 @@ AI tiên tiến tới cộng đồng mở, không kiểm duyệt.
 3. [[Hermes Agent]] — agent tự trị tự cải thiện (2/2026).
 
 ## Liên quan
+- [[Applications of Network-free AI]]
+- [[Network-free AI]]
+- [[Symbolic AI]]
+- [[Non-neural network AI]]
+- [[Agentic RAG]]
 - [[LLM Wiki App (lucasastorian)]]
-- [[SOTA Second Brain v3.0]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]

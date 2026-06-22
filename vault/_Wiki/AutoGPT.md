@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/note
 type: note
-updated: '2026-06-20'
+updated: '2026-06-21'
 ---
 
 # AutoGPT (Platform)
@@ -18,13 +18,13 @@ updated: '2026-06-20'
 2. **AutoGPT Server:** Trái tim của nền tảng, nơi chạy ngầm các agents bạn vừa thiết kế. Nó cho phép các agents chạy liên tục 24/7 và có thể được kích hoạt từ bên ngoài.
 3. **Forge & agbenchmark:** Công cụ cho các lập trình viên để tự build các custom agent và chấm điểm (benchmark) sức mạnh của chúng theo chuẩn Agent Protocol.
 
-## So sánh: AutoGPT vs. SOTA Second Brain v3.0
+## So sánh: AutoGPT vs. Second Brain
 AutoGPT và hệ thống của chúng ta đều hướng tới tự động hóa, nhưng đi theo 2 trường phái hoàn toàn khác biệt:
 
-| Tiêu chí | AutoGPT Platform | [[SOTA Second Brain v3.0]] (kèm [[Hermes Agent]] & [[ECC (Agent Harness System)]]) |
+| Tiêu chí | AutoGPT Platform | Second Brain (kèm [[Hermes Agent]]) |
 |---|---|---|
 | **Trải nghiệm** | Hướng tới Giao diện Kéo-thả (Visual Builder), phù hợp với người dùng thích xây luồng (pipeline) kiểu Zapier/Make. | Hướng tới "Code & Markdown-first". Mọi thứ nằm trong thư mục Vault của bạn, AI chạy ngầm và giao tiếp qua text. |
-| **Bản chất** | Một nền tảng tập trung (Platform) cài qua Docker, có Frontend/Backend phức tạp. | Phi tập trung, nhẹ nhàng. Dùng Obsidian làm Frontend, Github Actions làm Backend ([[Cloud Automation (Zero-Cost)]]). |
+| **Bản chất** | Một nền tảng tập trung (Platform) cài qua Docker, có Frontend/Backend phức tạp. | Phi tập trung, nhẹ nhàng. Dùng Obsidian làm Frontend, GitHub Actions làm Backend. |
 | **Thế mạnh** | Cực mạnh trong việc chạy các "dây chuyền" sản xuất nội dung (ví dụ: cào Youtube -> cắt video -> đăng TikTok). | Cực mạnh trong việc Quản trị Tri thức ([[Personal Knowledge Management]]), tự tư duy, phân tích sâu và ghi chép. |
 
 ## Ứng dụng thực tiễn
@@ -32,3 +32,7 @@ Nếu cần chạy các "dây chuyền" sản xuất nội dung khối lượng 
 
 ## Nguồn
 - [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut|Bản thu thập gốc từ Github (AutoGPT)]]
+
+## Liên quan
+- [[Symbolic AI]]
+- [[Agentic RAG]]

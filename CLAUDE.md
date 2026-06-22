@@ -29,7 +29,7 @@ tools/secondbrain/   # import là `secondbrain`
   office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
-tests/  111 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
+tests/  124 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
 ```
 Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · fastembed (search/link) · pytest/ruff. **0 Neo4j, 0 vector DB** — index.md + hybrid search đủ ở quy mô vừa.
 
@@ -50,6 +50,8 @@ uv run sb wiki search "<từ khoá>"    # BM25 + cosine trên _Wiki
 uv run sb wiki index                 # sinh lại _Wiki/_meta/index.md
 uv run sb wiki dream                 # Nightly Dreaming: weak-tie (giống nhưng chưa nối) + nguồn quên + coverage (0 LLM)
 uv run sb wiki dream --write-insights 3  # + sinh 3 trang Insight draft từ weak-tie hàng đầu (cần LLM, không thì stub)
+uv run sb wiki autolink              # quét cả vault: nhắc tên/alias trang chưa [[link]] → tự gắn (DRY-RUN; --apply để ghi)
+uv run sb wiki autolink --semantic   # + cổng ngữ nghĩa: chỉ nối khi ngữ cảnh gần nghĩa trang (chính xác hơn, 0 LLM)
 uv run sb wiki lint                  # orphan/broken/stale/missing-xref/mâu thuẫn/write-back chưa duyệt
 uv run sb wiki measure --report      # tỷ lệ tái sử dụng + recall + latency → docs/measurement-report.md
 uv run sb link <note>                # gợi ý note liên quan (cosine, 0 LLM)

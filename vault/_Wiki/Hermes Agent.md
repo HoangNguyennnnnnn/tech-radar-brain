@@ -29,10 +29,13 @@ khép kín** chạy nền lâu dài.
 
 ## Liên hệ Second Brain
 Minh chứng SOTA cho hướng [[Nightly Dreaming (LLM Wiki)]] + [[Wiki Compiler]]: "skill từ kinh
-nghiệm" ≈ playbook, **FTS5 memory** ≈ Phase B của [[SOTA Second Brain v3.0]]. So với [[Mem0]] /
+nghiệm" ≈ playbook, **FTS5 memory** ≈ tầng tìm kiếm nhanh trong kế hoạch SOTA v4 (`docs/SOTA-v4-plan.md`). So với [[Mem0]] /
 [[A-MEM (Agentic Memory)]] (bộ nhớ), Hermes là **runtime agent** đầy đủ. Nhẹ hơn nhiều so với
 [[AutoGPT]] (cần Docker, UI) — thiết kế CLI/script, chạy serverless gần như $0.
 
 ## Cài đặt (chính thức)
 - Linux/macOS/WSL: `curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash`
 - Windows: `iex (irm https://hermes-agent.nousresearch.com/install.ps1)`
+
+## Liên quan
+- [[Agentic RAG]]

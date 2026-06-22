@@ -5,7 +5,7 @@ status: draft
 tags:
 - type/note
 type: note
-updated: '2026-06-20'
+updated: '2026-06-22'
 ---
 
 # Learning Layers (LLM Wiki)
@@ -16,12 +16,12 @@ updated: '2026-06-20'
 Mục đích cốt lõi của [[Personal Knowledge Management]] không phải là "tích trữ thật nhiều tài liệu vào ổ cứng", mà là đưa kiến thức đó vào trong vỏ não con người. Một hệ thống [[Wiki Compiler]] xuất sắc có thể tạo ra các bản tóm tắt hoàn hảo, nhưng nếu người dùng không bao giờ đọc lại, kiến thức đó vẫn là "kiến thức chết".
 
 ## Cách Learning Layers hoạt động
-Trong [[SOTA Second Brain v3.0]], Lớp Học tập hoạt động bằng cách sử dụng chính các trang Wiki đã được biên dịch để tạo ra hệ thống thực hành tự động:
+Trong kiến trúc Second Brain, Lớp Học tập hoạt động bằng cách sử dụng chính các trang Wiki đã được biên dịch để tạo ra hệ thống thực hành tự động:
 
 1. **Auto-Flashcards (Tạo Thẻ ghi nhớ tự động):** 
    Vào ban đêm (kết hợp với cơ chế [[Nightly Dreaming (LLM Wiki)]]), AI sẽ lướt qua các trang Wiki quan trọng và tự động bóc tách thành các cặp câu hỏi-đáp ngắn gọn (Flashcards).
 
-2. **Spaced Repetition (Lặp lại ngắt quãng):**
+2. **[[Spaced repetition|Spaced Repetition]] (Lặp lại ngắt quãng):**
    Thay vì để người dùng tự do tra cứu, hệ thống sẽ chủ động gửi một vài câu đố (quizzes) hoặc flashcard qua giao diện chat mỗi ngày. Thuật toán Spaced Repetition (như Anki) sẽ đo lường xem bạn nhớ câu nào, quên câu nào để quyết định tần suất xuất hiện lại của chúng trong tương lai.
 
 Bằng cách này, hệ thống không chỉ "giữ" kiến thức hộ bạn, mà còn ép bạn phải "tiêu hóa" kiến thức đó một cách khoa học nhất.

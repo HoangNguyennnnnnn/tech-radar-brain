@@ -17,10 +17,14 @@ status: evergreen
   cross-reference có sẵn, mâu thuẫn đã gắn cờ. Đây là triết lý của chính dự án này.
 
 ## Đi sâu LLM-Wiki
-- [[LLM Wiki Pattern by Andrej Karpathy]] · [[LLM Wiki Pattern by Andrej Karpathy|LLM Wiki Pattern]] — pattern gốc.
-- [[SOTA Second Brain v3.0]] — kiến trúc SOTA tổng hợp (5 lớp, LLM Router, [[Hermes Agent]]).
+- [[LLM Wiki Pattern by Andrej Karpathy]] — pattern gốc.
 - [[Wiki Compiler]] — cơ chế biên dịch lõi (ingest/query/lint).
+- [[Bản đồ — Kiến trúc kỹ thuật]] — kiến trúc thực tế của dự án (toàn bộ tool, mức hàm/file).
 - [[Tong-quan-ve-MCP-Second-Brain]] — cách MCP nối AI agent với "bộ não".
 
 ## Kỹ thuật bổ trợ (dùng cục bộ trong vault, 0 hạ tầng)
-- [[Semantic Search]] · [[Vector Database]] — nền cho search + auto-link giữa các trang.
+- [[Semantic Search]] · [[Vector Database]] · [[Cosine similarity]] — nền search + auto-link.
+- [[Obsidian (software)]] — giao diện Markdown của vault (Graph View, wikilink, callout).
+
+## Học để nhớ (không chỉ lưu)
+- [[Spaced repetition]] · [[Forgetting curve]] — vì sao cần ôn; nền của [[Learning Layers (LLM Wiki)]].

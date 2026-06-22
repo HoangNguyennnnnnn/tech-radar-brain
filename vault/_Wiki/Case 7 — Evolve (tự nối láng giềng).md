@@ -1,10 +1,13 @@
 ---
-type: guide
-tags: [type/guide, domain/dev, case]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/dev
+- case
+type: guide
+updated: '2026-06-22'
 ---
 
 # Case 7 — Evolve (tự nối láng giềng)
@@ -18,7 +21,7 @@ Sau khi viết/cập nhật 1 trang, có thể tồn tại các trang **rất gi
 Đây là cơ chế "link-then-evolve" của [[A-MEM (Agentic Memory)]]:
 1. Lấy vector các trang (cache `_page_vectors`), tính cosine giữa trang vừa ghi và các trang khác.
 2. Bỏ qua trang đã nối và trang `moc`/`guide`.
-3. Top-k trang cosine ≥ threshold → **thêm link 2 chiều** (mục `## Liên quan` ở cả hai phía).
+3. Top-k trang [[Cosine similarity|cosine]] ≥ threshold → **thêm link 2 chiều** (mục `## Liên quan` ở cả hai phía).
 - 0 LLM (chỉ cosine). Offline/no-model → trả `[]`.
 
 ## Hiệu ứng

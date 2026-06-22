@@ -1,9 +1,15 @@
 ---
-type: moc
-tags: [domain/ai, type/moc]
-updated: 2026-06-20
+source_count: 1
+sources:
+- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 status: evergreen
+tags:
+- domain/ai
+- type/moc
+type: moc
+updated: '2026-06-21'
 ---
+
 # Bản đồ — RAG và Truy hồi
 
 > **MOC (Map of Content)**: trang điều hướng gom mọi trang về *truy hồi tăng cường sinh* và
@@ -17,8 +23,18 @@ status: evergreen
 ## Khâu "retrieval" dựa trên
 - [[Vector Database]] — lưu & tìm vector embedding theo độ gần.
 - [[Semantic Search]] — tìm theo *nghĩa*, không khớp từ khoá.
+- [[Cosine similarity]] — phép đo "gần nghĩa" thực tế dùng trong search + auto-link.
 - [[Knowledge Graph]] — biểu diễn quan hệ thực thể, cho phép đi theo cạnh (traversal).
+
+## Nền tảng mô hình
+- [[Large Language Model]] — bộ sinh/tổng hợp; "trình biên dịch" của LLM-Wiki.
+- [[Transformer (deep learning)]] — kiến trúc nền của cả LLM lẫn model embedding.
+- [[Prompt engineering]] — cấu trúc đầu vào để LLM bám nguồn, không bịa.
 
 ## Đối lập trong dự án này
 > RAG tra-cứu-lại **mỗi query**; pattern **LLM-Wiki** (dự án dùng) biên dịch kiến thức **một lần**
 > vào wiki rồi giữ cập nhật. Xem [[Bản đồ — Quản lý tri thức]].
+
+## Cập nhật [2026-06-21]
+
+Cập nhật 2026-06-21: Thêm bản đồ chuyên sâu về các biến thể RAG SOTA tại [[Bản đồ — Các biến thể RAG SOTA]], bao gồm: [[Modular RAG]], [[Self-RAG]], [[FLARE]], [[Corrective RAG]], [[Agentic RAG]], và các hướng nghiên cứu mới (RAG-RL, Stable-RAG, RAG-MCP, MASS-RAG, HM-RAG, A-RAG, MRAG, GFM-RAG).

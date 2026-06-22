@@ -22,7 +22,7 @@ LLM agent: tổ chức ký ức thành **mạng note liên kết kiểu Zettelka
   điều khiển. Thực nghiệm 6 foundation model vượt baseline SOTA.
 
 ## Liên hệ Second Brain
-Đây là nền lý thuyết cho lớp **Memory Evolution v4.0** (xem [[SOTA Second Brain v3.0]]):
+Đây là nền lý thuyết cho lớp **Memory Evolution v4.0** (xem [[Tool — Memory Evolution (tổng quan)]]):
 note Zettelkasten ↔ trang wiki nối bằng wikilink; "cập nhật ngược note cũ" ↔ `evolve_neighbors`
 + `merge_page`/`supersede_claim`. So với [[Mem0]] (thiên extract→update fact), A-MEM thiên
 **tổ chức mạng + tiến hoá liên kết**.

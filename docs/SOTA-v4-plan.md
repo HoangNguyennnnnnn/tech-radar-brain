@@ -54,6 +54,12 @@
 > (thông tin mới ĐÈ cũ AN TOÀN — claim cũ vào `## Đã thay thế (lịch sử)`, không xoá);
 > `pages_referencing` (propagation: rà trang trỏ tới trang vừa đổi = cập nhật bộ nhớ lan toả).
 > MCP: `wiki_save`(decision+auto_linked), `wiki_update`(contradicts+review_neighbors), `wiki_supersede`.
+>
+> **+ Auto-linker thông minh (2026-06-22):** `resolve_link_target` — khớp **viết tắt** (AI ↔
+> Artificial Intelligence qua acronym), **ký hiệu** (`&` ↔ `and`), **alias** (`aliases:` trong
+> frontmatter kiểu Obsidian) + fuzzy difflib. `resolve_action` dùng nó → không tách đôi 1 khái niệm
+> thành trang trùng; `lint`/`check_links` alias-aware (link `[[AI]]` tới trang có alias không bị
+> báo broken, vẫn tính inbound). `write_page`/`save_page`/MCP `wiki_save` nhận `aliases`.
 > **Còn lại:** wiring vào `wiki.ingest` lập trình + UPDATE thông minh (LLM tích hợp tự động).
 
 **A1. Quyết định per-concept ADD/UPDATE/NOOP (Mem0).**

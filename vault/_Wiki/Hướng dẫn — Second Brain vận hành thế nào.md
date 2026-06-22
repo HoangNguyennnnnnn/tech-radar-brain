@@ -16,8 +16,7 @@ sources: []
 ## Triết lý: khác RAG ở đâu?
 - **RAG**: mỗi câu hỏi → lục lại tài liệu thô từ đầu → tốn token, dễ ảo giác.
 - **LLM-Wiki (ta)**: LLM đọc nguồn **một lần**, viết thành trang concept gọn, liên kết chéo bằng
-  wikilink, rồi tái dùng mãi. Kiến thức **tích luỹ** (compounding) chứ không tính lại. Xem
-  [[SOTA Second Brain v3.0]].
+  wikilink, rồi tái dùng mãi. Kiến thức **tích luỹ** (compounding) chứ không tính lại.
 
 ## Ba lớp dữ liệu
 | Lớp | Ở đâu | Ai sửa |

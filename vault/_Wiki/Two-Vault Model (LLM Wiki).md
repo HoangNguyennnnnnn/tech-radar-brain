@@ -17,7 +17,7 @@ Trong các hệ thống [[Wiki Compiler]] thông thường, AI đóng vai trò n
 Tuy nhiên, nếu người dùng tự tay viết một bài phân tích sâu sắc (human-curated insight) vào chính thư mục này, trong lần chạy `wiki_compile` tiếp theo, AI có thể vô tình xóa bỏ những suy nghĩ cá nhân đó và thay thế bằng văn bản tóm tắt trung lập của nó.
 
 ## Giải pháp Hai Hầm chứa
-Kiến trúc [[SOTA Second Brain v3.0]] tách biệt vật lý kho tri thức thành hai "Vault" (hoặc hai nhánh thư mục không can thiệp nhau):
+Kiến trúc Second Brain tách biệt vật lý kho tri thức thành hai "Vault" (hoặc hai nhánh thư mục không can thiệp nhau):
 
 1. **Machine-Compiled Vault:** 
    - Khu vực "sân chơi" của AI. 

@@ -1,0 +1,32 @@
+---
+source_count: 2
+sources:
+- https://alphaxiv.org/abs/2407.21059
+- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
+status: draft
+tags:
+- type/note
+type: note
+updated: '2026-06-21'
+---
+
+# Self-RAG
+
+**Self-RAG** huấn luyện LLM tạo ra các **special reflection tokens** để tự điều khiển quá trình retrieval:
+- `[Retrieve]`: Có cần retrieve không?
+- `[IsREL]`: Passage retrieved có liên quan không?
+- `[IsSUP]`: Câu trả lời có được hỗ trợ bởi passage không?
+- `[IsUSE]`: Câu trả lời có hữu ích không?
+
+## Ưu nhược điểm
+- **Ưu**: Không retrieve khi không cần → giảm latency và noise.
+- **Nhược**: Cần fine-tuning LLM (không plug-and-play).
+
+## Vị trí
+Thuộc **Looping Pattern** trong [[Modular RAG]]. Liên quan: [[FLARE]], [[Corrective RAG]].
+
+## Nguồn
+- arXiv 2407.21059 (Modular RAG survey)
+
+## Liên quan
+- [[LLM Wiki Pattern by Andrej Karpathy]]

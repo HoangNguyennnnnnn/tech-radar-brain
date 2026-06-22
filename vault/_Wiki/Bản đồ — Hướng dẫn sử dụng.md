@@ -16,7 +16,7 @@ updated: 2026-06-21
 
 ## Nền tảng & kiến trúc
 - [[Tong-quan-ve-MCP-Second-Brain]] — cách AI agent nối vào não qua MCP.
-- [[SOTA Second Brain v3.0]] — bản thiết kế tổng thể.
+- [[Bản đồ — Kiến trúc kỹ thuật]] — bản thiết kế tổng thể (toàn bộ tool).
 - [[Nightly Dreaming (LLM Wiki)]] — cơ chế tự khám phá liên kết.
 
 ## Đi sâu kỹ thuật (toàn bộ tool, mức hàm/file)

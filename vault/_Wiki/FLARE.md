@@ -1,0 +1,22 @@
+---
+source_count: 1
+sources:
+- https://alphaxiv.org/abs/2407.21059
+status: draft
+tags:
+- type/note
+type: note
+updated: '2026-06-21'
+---
+
+# FLARE (Forward-Looking Active Retrieval)
+
+**FLARE** sử dụng cơ chế **lặp có điều kiện**: LLM sinh ra câu tiếp theo, nếu có token có xác suất thấp → trigger retrieval → regenerate câu đó.
+
+Thuộc **Looping Pattern** trong [[Modular RAG]]. Liên quan: [[Self-RAG]], [[Corrective RAG]].
+
+## Nguồn
+- arXiv 2407.21059 (Modular RAG survey)
+
+## Liên quan
+- [[Retrieval Augmented Generation]]

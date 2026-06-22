@@ -6,14 +6,14 @@ status: draft
 tags:
 - type/note
 type: note
-updated: '2026-06-20'
+updated: '2026-06-22'
 ---
 
 # Awesome LLM Knowledge Bases
 
 > Nguồn: `00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md`
 
-**Awesome LLM Knowledge Bases** là một danh sách tuyển chọn (curated list) các công cụ và quy trình làm việc (workflows) dành riêng cho việc xây dựng Cơ sở Tri thức Cá nhân (Personal Knowledge Bases) được hỗ trợ bởi LLM, theo định hướng của [[LLM Wiki Pattern by Andrej Karpathy|LLM Wiki Pattern]].
+**Awesome LLM Knowledge Bases** là một danh sách tuyển chọn (curated list) các công cụ và quy trình làm việc (workflows) dành riêng cho việc xây dựng [[Knowledge base|Cơ sở Tri thức]] Cá nhân (Personal Knowledge Bases) được hỗ trợ bởi LLM, theo định hướng của [[LLM Wiki Pattern by Andrej Karpathy|LLM Wiki Pattern]].
 
 Quy trình chuẩn được hệ thống hóa qua danh sách này bao gồm: **Ingest → Compile → Lint → View → Query → Enhance → Repeat**.
 
@@ -23,11 +23,11 @@ Danh sách này phân loại các công cụ thành các nhóm chính phục v�
 
 ### 1. Data Ingestion (Thu thập và chuyển đổi dữ liệu)
 Các công cụ giúp chuyển đổi web, PDF, tài liệu thành định dạng markdown sạch sẽ để LLM dễ đọc:
-- **Web Clippers/Converters:** Obsidian Web Clipper, Markdownload, Jina Reader (đọc JS-rendered pages), Firecrawl, Crawl4AI.
+- **Web Clippers/Converters:** [[Obsidian (software)|Obsidian]] Web Clipper, Markdownload, Jina Reader (đọc JS-rendered pages), Firecrawl, Crawl4AI.
 - **Document Parsers:** Docling (IBM), Marker (xử lý PDF/EPUB/layout phức tạp), Unstructured, Zerox (Vision OCR), MinerU, MarkItDown.
 
 ### 2. Wiki Compilation & Linting (Tổng hợp và Kiểm tra)
-- **Compilation:** `wiki-compiler`, Fabric, Khoj, Quivr, Mem0 (memory layer).
+- **Compilation:** `wiki-compiler`, Fabric, Khoj, Quivr, [[Mem0]] (memory layer).
 - **Linting:** `kb-lint` (tìm link hỏng, trang mồ côi, mâu thuẫn thuật ngữ), Markdownlint, Obsidian Linter, Vale.
 
 ### 3. IDE & Viewers (Trình xem và chỉnh sửa)
@@ -48,3 +48,6 @@ Nếu wiki quá lớn, các công cụ [[Retrieval Augmented Generation|RAG]] h�
 - **Fine-tuning:** Distilabel, Unsloth, Axolotl (Dùng dữ liệu wiki để fine-tune mô hình cá nhân).
 
 Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghép (building blocks) phù hợp khi bạn muốn tự xây dựng một hệ thống LLM Wiki cho riêng mình, thay vì dùng một giải pháp đóng gói sẵn.
+
+## Liên quan
+- [[Knowledge Graph]]

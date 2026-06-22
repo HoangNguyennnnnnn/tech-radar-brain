@@ -18,7 +18,6 @@ Mô hình này chia làm 3 thành phần chính:
 1. [[Wiki Compiler]]: Cơ chế biên dịch lõi và so sánh với RAG.
 2. [[Nightly Dreaming (LLM Wiki)]]: AI tự suy nghĩ ban đêm, tạo tri thức mới.
 3. [[Learning Layers (LLM Wiki)]]: Tự tạo Flashcards để rèn luyện trí não.
-4. **[[SOTA Second Brain v3.0]]**: Bản thiết kế Đỉnh cao tổng hợp mọi công nghệ tốt nhất + tối ưu chi phí $0.
 
 ## Triết lý
 Công việc nhàm chán nhất của việc giữ một kho kiến thức không phải là đọc hay suy nghĩ, mà là **bảo trì** (bookkeeping): cập nhật link, sửa mâu thuẫn, tóm tắt lại. Con người thường bỏ cuộc vì việc bảo trì quá mệt, nhưng AI thì không bao giờ chán. 
@@ -33,4 +32,5 @@ Dựa trên triết lý này, cộng đồng đã phát triển các ứng dụn
 - **[[Wiki Compiler]]**: Các trình biên dịch biến tài liệu thô thành Wiki được liên kết chặt chẽ (VD: [[Wiki Compiler App (ussumant)]], [[Wiki Compiler App (atomicstrata)]], [[Wiki Compiler App (zhangpelf)]]). Đặc biệt có cơ chế [[Nightly Dreaming (LLM Wiki)]] tự động sinh tri thức.
 
 ## Liên quan
+- [[Self-RAG]]
 - [[AI Hermes (Nous Research)]]

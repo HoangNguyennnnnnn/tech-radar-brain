@@ -57,6 +57,8 @@ vault/.obsidian/plugins/*/data.json
 # ── Vault RAW — nguồn cá nhân (dữ liệu thật). KHÔNG version control. ─
 # _Wiki (LLM tổng hợp) + _Templates VẪN track — artifact giá trị + scaffold.
 vault/00_Inbox/*.md
+# Tech-Radar vault: tin thô crawl về cũng là raw transient → chỉ track _Wiki (Brief).
+radar-vault/00_Inbox/*.md
 
 # ── Claude Code / agent — state máy-cá-nhân ─────────────────────────
 .claude/settings.local.json

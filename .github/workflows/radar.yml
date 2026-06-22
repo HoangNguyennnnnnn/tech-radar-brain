@@ -33,6 +33,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SB_LLM_MODEL: gemini/gemini-2.0-flash
+          SB_VAULT_PATH: radar-vault         # vault RIÊNG — không lẫn vault kiến thức cá nhân
         run: |
           uv run sb radar crawl --max 15
           uv run sb radar brief
@@ -42,7 +43,7 @@ jobs:
         run: |
           git config user.name  "radar-bot"
           git config user.email "radar@local"
-          git add -f vault/_Wiki/_meta/.radar_seen.json || true
-          git add vault/_Wiki
+          git add -f radar-vault/_Wiki/_meta/.radar_seen.json || true
+          git add radar-vault/_Wiki
           git commit -m "chore(radar): brief cơ hội $(date +%F)" || echo "không có thay đổi"
           git push || echo "không push được (bỏ qua)"

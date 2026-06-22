@@ -1,0 +1,25 @@
+---
+type: moc
+tags: [type/moc, domain/radar]
+status: evergreen
+updated: 2026-06-22
+---
+
+# Bản đồ — Tech Radar
+
+> **Vault RIÊNG cho Tech-Radar** — tách khỏi vault kiến thức cá nhân (`vault/`). Nơi AI hút tin
+> công nghệ/AI mỗi đêm rồi tổng hợp thành **vấn đề mới phát sinh + ý tưởng kinh doanh**.
+
+## Cách hoạt động
+- **Đêm:** GitHub Action (`radar.yml`) chạy `sb radar crawl` (RSS, 0 LLM) → `sb radar brief`
+  (Gemini) → commit.
+- Tin thô vào `00_Inbox/` (tạm thời, gitignored). **Sản phẩm** là các trang **Radar Brief — <ngày>**.
+
+## Brief gần đây
+- *(Các trang `Radar Brief — …` sẽ tự xuất hiện ở đây sau mỗi lần chạy.)*
+
+## Cấu hình
+- Vault này được chọn qua `SB_VAULT_PATH=radar-vault`; workflow `radar.yml` đã trỏ sẵn.
+- Vault kiến thức cá nhân vẫn ở `vault/` — **hai bộ não tách biệt, không lẫn nhau**.
+- Muốn thêm/bớt nguồn tin: sửa `DEFAULT_FEEDS` trong `tools/secondbrain/radar.py` hoặc truyền
+  `sb radar crawl --feeds <file>`.

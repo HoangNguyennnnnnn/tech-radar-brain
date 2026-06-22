@@ -1,10 +1,12 @@
 ---
-type: note
-tags: [type/radar, domain/tech]
+published: Tue, 19 May 2026 17:45:00 GMT
 source: https://venturebeat.com/technology/google-just-redesigned-the-search-box-for-the-first-time-in-25-years-heres-why-it-matters-more-than-you-think
-published: "Tue, 19 May 2026 17:45:00 GMT"
-updated: 2026-06-22
 status: draft
+tags:
+- type/radar
+- domain/tech
+type: note
+updated: '2026-06-22'
 ---
 
 # Google just redesigned the search box for the first time in 25 years — here’s why it matters more than you think.
@@ -19,3 +21,6 @@ For a quarter century, the Google search box has been one of the most recognizab
 ## Vấn đề & ý tưởng kinh doanh
 
 _(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+
+## Liên quan
+- [[Radar — The_Download_AI_bottleneck_debates_and_BCI_trials_]]

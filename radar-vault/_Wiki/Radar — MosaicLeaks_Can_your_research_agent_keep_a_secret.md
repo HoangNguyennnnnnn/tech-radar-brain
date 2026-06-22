@@ -1,10 +1,12 @@
 ---
-type: note
-tags: [type/radar, domain/tech]
+published: Thu, 18 Jun 2026 18:13:13 GMT
 source: https://huggingface.co/blog/ServiceNow/mosaicleaks
-published: "Thu, 18 Jun 2026 18:13:13 GMT"
-updated: 2026-06-22
 status: draft
+tags:
+- type/radar
+- domain/tech
+type: note
+updated: '2026-06-22'
 ---
 
 # MosaicLeaks: Can your research agent keep a secret?
@@ -30,3 +32,6 @@ Hugging Face
 ## Vấn đề & ý tưởng kinh doanh
 
 _(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+
+## Liên quan
+- [[Radar — Beyond_LoRA_Can_you_beat_the_most_popular_fine-tun]]

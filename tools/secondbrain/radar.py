@@ -22,16 +22,14 @@ logger = logging.getLogger("secondbrain.radar")
 # Feed RSS/Atom MIỄN PHÍ, chất lượng cao — công nghệ tổng hợp + AI + nghiên cứu.
 # Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL mỗi dòng) cho crawl().
 DEFAULT_FEEDS: list[str] = [
-    "https://hnrss.org/frontpage",                      # Hacker News (front page)
-    "https://techcrunch.com/feed/",                     # TechCrunch
-    "https://feeds.arstechnica.com/arstechnica/index",  # Ars Technica
-    "https://www.theverge.com/rss/index.xml",           # The Verge
-    "https://www.technologyreview.com/feed/",           # MIT Technology Review
-    "https://www.wired.com/feed/rss",                   # Wired
+    "https://hnrss.org/frontpage?points=100",           # Hacker News (≥100 điểm → bớt nhiễu)
+    "https://techcrunch.com/feed/",                     # TechCrunch (công nghệ/startup)
     "https://venturebeat.com/category/ai/feed/",        # VentureBeat — AI
-    "http://export.arxiv.org/rss/cs.AI",                # arXiv cs.AI (nghiên cứu mới)
+    "https://www.technologyreview.com/feed/",           # MIT Technology Review
+    "http://export.arxiv.org/rss/cs.AI",                # arXiv cs.AI (nghiên cứu)
+    "http://export.arxiv.org/rss/cs.LG",                # arXiv cs.LG (machine learning)
     "https://huggingface.co/blog/feed.xml",             # Hugging Face blog
-    "https://www.theregister.com/headlines.atom",       # The Register
+    "https://www.theregister.com/headlines.atom",       # The Register (enterprise tech)
 ]
 
 
@@ -243,10 +241,14 @@ def _render_note(rec: dict, analysis: str, today: str) -> str:
     return "\n".join(lines) + "\n"
 
 
-def synthesize_notes(vault: str | Path, *, limit: int = 10, analyze: bool = True) -> dict:
+def synthesize_notes(
+    vault: str | Path, *, limit: int = 10, analyze: bool = True, link: bool = True
+) -> dict:
     """Tạo NHIỀU note (mỗi tin 1 file, ghi rõ nguồn + ngày đăng) trong _Wiki. 1 call LLM (batch).
 
     LLM thêm 1 dòng 'vấn đề >> ý tưởng KD' mỗi tin. Quota/offline → note vẫn ra (thiếu phân tích).
+    ``link``: sau khi tạo, tự nối các tin LIÊN QUAN bằng cosine (evolve_neighbors, 0 LLM) → graph
+    radar gom cụm theo chủ đề.
     """
     from . import capture, wiki
 
@@ -275,4 +277,11 @@ def synthesize_notes(vault: str | Path, *, limit: int = 10, analyze: bool = True
         created.append(fname)
     wiki.rebuild_index(vault)
     wiki.log_event(vault, "radar", f"{len(created)} note", f"→ mode={mode}")
-    return {"notes": len(created), "mode": mode, "titles": created}
+    linked = 0
+    if link:                                  # nối tin liên quan (cosine, 0 LLM); offline → bỏ qua
+        for t in created:
+            try:
+                linked += len(wiki.evolve_neighbors(vault, t))
+            except Exception:  # noqa: BLE001 — không có model/offline → không nối, không sập
+                break
+    return {"notes": len(created), "mode": mode, "linked": linked, "titles": created}

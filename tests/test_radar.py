@@ -95,7 +95,7 @@ def test_radar_notes_creates_per_item_files_with_source(tmp_path: Path, monkeypa
 
     import secondbrain.llm as llm
     monkeypatch.setattr(llm, "complete", _raise)
-    res = radar.synthesize_notes(tmp_path, limit=10)           # quota lỗi → note thô vẫn ra
+    res = radar.synthesize_notes(tmp_path, limit=10, link=False)  # quota lỗi → note thô vẫn ra
     assert res["mode"] == "raw" and res["notes"] == 2
     notes = list((tmp_path / "_Wiki").glob("Radar — *.md"))
     assert len(notes) == 2                                     # NHIỀU note, mỗi tin 1 file
@@ -139,7 +139,7 @@ def test_radar_notes_attaches_llm_analysis(tmp_path: Path, monkeypatch):
         llm, "complete",
         lambda *a, **k: "1| Vấn đề A >> Ý tưởng A\n2| Vấn đề B >> Ý tưởng B",
     )
-    res = radar.synthesize_notes(tmp_path, limit=10)
+    res = radar.synthesize_notes(tmp_path, limit=10, link=False)
     assert res["mode"] == "llm" and res["notes"] == 2
     blob = "".join(p.read_text(encoding="utf-8") for p in (tmp_path / "_Wiki").glob("Radar — *.md"))
     assert "Vấn đề & ý tưởng" in blob and "Ý tưởng" in blob

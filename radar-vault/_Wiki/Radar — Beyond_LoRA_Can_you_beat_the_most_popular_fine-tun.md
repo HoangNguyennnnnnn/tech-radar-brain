@@ -1,10 +1,12 @@
 ---
-type: note
-tags: [type/radar, domain/tech]
+published: Thu, 18 Jun 2026 00:00:00 GMT
 source: https://huggingface.co/blog/peft-beyond-lora
-published: "Thu, 18 Jun 2026 00:00:00 GMT"
-updated: 2026-06-22
 status: draft
+tags:
+- type/radar
+- domain/tech
+type: note
+updated: '2026-06-22'
 ---
 
 # Beyond LoRA: Can you beat the most popular fine-tuning technique?
@@ -31,3 +33,7 @@ Hugging Face
 ## Vấn đề & ý tưởng kinh doanh
 
 _(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_
+
+## Liên quan
+- [[Radar — MosaicLeaks_Can_your_research_agent_keep_a_secret]]
+- [[Radar — PP-OCRv6_on_Hugging_Face_50-Language_OCR_from_15M_]]

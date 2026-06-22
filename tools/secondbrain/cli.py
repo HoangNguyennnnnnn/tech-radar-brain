@@ -204,6 +204,7 @@ def radar_crawl(
     max_items: int = typer.Option(15, "--max", help="Số item tối đa mỗi feed"),
     feeds_file: str = typer.Option("", "--feeds", help="File feed (1 URL/dòng); rỗng = mặc định"),
     no_dedup: bool = typer.Option(False, "--no-dedup", help="Bỏ ledger, nạp lại cả tin cũ"),
+    enrich: bool = typer.Option(False, "--enrich", help="Tin thiếu nội dung → fetch bài báo"),
 ) -> None:
     """Hút tin công nghệ/AI từ RSS feeds → 00_Inbox (tin mới, 0 LLM, chống lặp)."""
     from . import radar
@@ -211,7 +212,9 @@ def radar_crawl(
     vault = get_settings().vault_path
     feeds = radar.load_feeds(feeds_file or None)
     with console.status(f"Đang quét {len(feeds)} feed..."):
-        rep = radar.crawl(vault, feeds=feeds, max_items=max_items, dedup=not no_dedup)
+        rep = radar.crawl(
+            vault, feeds=feeds, max_items=max_items, dedup=not no_dedup, enrich=enrich
+        )
     console.print(
         f"[green]✓ {rep.new_items} tin mới[/] · bỏ qua {rep.skipped} (đã thấy) · "
         f"{rep.failed_feeds}/{rep.feeds} feed lỗi"

@@ -315,8 +315,10 @@ def _parse_feed(xml_text: str) -> list[dict]:
                     entry["title"] = (child.text or "").strip()
                 elif cname == "link":
                     entry["link"] = (child.text or child.get("href", "") or "").strip()
-                elif cname in ("description", "summary", "content"):
-                    entry["summary"] = (child.text or "").strip()
+                elif cname in ("description", "summary", "content", "encoded"):
+                    txt = (child.text or "").strip()
+                    if len(txt) > len(entry["summary"]):   # giữ bản DÀI nhất (encoded > teaser)
+                        entry["summary"] = txt
                 elif cname in ("pubDate", "published", "updated", "date"):
                     if not entry["published"]:
                         entry["published"] = (child.text or "").strip()  # ngày đăng RSS/Atom/dc

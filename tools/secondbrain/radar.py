@@ -77,9 +77,13 @@ class RadarReport:
 
 def crawl(
     vault: str | Path, *, feeds: list[str] | None = None,
-    max_items: int = 15, dedup: bool = True,
+    max_items: int = 15, dedup: bool = True, enrich: bool = False, enrich_min: int = 200,
 ) -> RadarReport:
-    """Fetch feeds → lưu tin MỚI vào 00_Inbox (tag `radar`). 0 LLM. Dedup theo link đã thấy."""
+    """Fetch feeds → lưu tin MỚI vào 00_Inbox (tag `radar`). 0 LLM. Dedup theo link đã thấy.
+
+    ``enrich``: feed nào tóm tắt < ``enrich_min`` ký tự (HN/HF chỉ có tiêu đề) → tự fetch bài báo
+    lấy nội dung thật. Graceful: paywall/timeout/chặn → giữ tóm tắt gốc, không sập.
+    """
     from . import capture
 
     feeds = feeds if feeds is not None else list(DEFAULT_FEEDS)
@@ -99,6 +103,13 @@ def crawl(
                 rep.skipped += 1
                 continue
             _, summary = capture._strip_html(item.get("summary", ""))
+            if enrich and len(summary) < enrich_min and link.startswith("http"):
+                try:                                          # tin thiếu nội dung → lấy từ bài báo
+                    _, full = capture._strip_html(capture._fetch_url(link, timeout=8))
+                    if len(full) > len(summary):
+                        summary = full[:2000]
+                except Exception:  # noqa: BLE001 — paywall/timeout/chặn → giữ summary gốc
+                    pass
             pub = (item.get("published") or "").replace('"', "'").strip()
             head = f"> Nguồn: {link}" + (f" · 📅 {pub}" if pub else "")
             body = f"{head}\n\n{summary}"

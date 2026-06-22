@@ -103,6 +103,34 @@ def test_radar_notes_creates_per_item_files_with_source(tmp_path: Path, monkeypa
     assert "source:" in txt and "https://ex.com" in txt        # ghi rõ nguồn
 
 
+_RSS_ENCODED = """<?xml version="1.0"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel>
+<item><title>WordPress style</title><link>https://ex.com/w</link>
+<description>short teaser</description>
+<content:encoded>FULL article body with much more detail here and there.</content:encoded></item>
+</channel></rss>"""
+
+
+def test_parse_feed_prefers_content_encoded():
+    items = capture._parse_feed(_RSS_ENCODED)
+    assert items and "FULL article body" in items[0]["summary"]   # lấy bản dài, không phải teaser
+
+
+def test_radar_crawl_enrich_fetches_article(tmp_path: Path, monkeypatch):
+    rss = ('<?xml version="1.0"?><rss version="2.0"><channel><item><title>Thin</title>'
+           "<link>https://ex.com/a</link><description></description></item></channel></rss>")
+
+    def fake_fetch(url, timeout=15):
+        if "ex.com/a" in url:
+            return "<html><body><p>Full article content fetched from page.</p></body></html>"
+        return rss
+
+    monkeypatch.setattr(capture, "_fetch_url", fake_fetch)
+    radar.crawl(tmp_path, feeds=["http://feed"], enrich=True, enrich_min=50)
+    f = next(iter((tmp_path / "00_Inbox").glob("*_radar_*.md")))
+    assert "Full article content" in f.read_text(encoding="utf-8")  # đã fetch bài báo bù nội dung
+
+
 def test_radar_notes_attaches_llm_analysis(tmp_path: Path, monkeypatch):
     _mock_fetch(monkeypatch)
     radar.crawl(tmp_path, feeds=["http://feed"])

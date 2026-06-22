@@ -13,7 +13,19 @@ status: draft
 
 ## Tóm tắt bài báo
 
-_(feed không kèm tóm tắt — mở link nguồn để đọc đầy đủ)_
+Hugging Face 
+ Back to Articles 
+ MosaicLeaks: Can your research agent keep a secret? 
+ Enterprise Article Published
+ June 18, 2026 
+ Upvote 9 
+ +3 
+ Alexander Gurung agurung Follow 
+ ServiceNow 
+ Rafael Pardinas rafapi-snow Follow 
+ ServiceNow 
+ TL;DR 
+ Deep research agents increasingly combine private local documents with external tools like web retrieval, creating a privacy risk: an agent's external queries may leak sensitive information. MosaicLeaks proposes a new deep-research task with multi-hop questions that interleave public and private information. Across the models we tested, agents frequently leaked private information, and training only for task performance made it worse. We propose a mosaic-leakage-aware RL training method, Privacy-Aware Deep Research (PA-DR) , which raises s
 
 ## Vấn đề & ý tưởng kinh doanh
 

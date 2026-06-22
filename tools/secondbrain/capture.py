@@ -308,7 +308,7 @@ def _parse_feed(xml_text: str) -> list[dict]:
     for el in root.iter():
         name = _tag(el)
         if name in ("item", "entry"):
-            entry = {"title": "", "link": "", "summary": ""}
+            entry = {"title": "", "link": "", "summary": "", "published": ""}
             for child in el:
                 cname = _tag(child)
                 if cname == "title":
@@ -317,6 +317,9 @@ def _parse_feed(xml_text: str) -> list[dict]:
                     entry["link"] = (child.text or child.get("href", "") or "").strip()
                 elif cname in ("description", "summary", "content"):
                     entry["summary"] = (child.text or "").strip()
+                elif cname in ("pubDate", "published", "updated", "date"):
+                    if not entry["published"]:
+                        entry["published"] = (child.text or "").strip()  # ngày đăng RSS/Atom/dc
             if entry["title"]:
                 items.append(entry)
     return items

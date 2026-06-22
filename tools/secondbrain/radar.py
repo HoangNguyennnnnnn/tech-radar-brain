@@ -99,9 +99,12 @@ def crawl(
                 rep.skipped += 1
                 continue
             _, summary = capture._strip_html(item.get("summary", ""))
-            body = f"> Nguồn: {link}\n\n{summary}"
+            pub = (item.get("published") or "").replace('"', "'").strip()
+            head = f"> Nguồn: {link}" + (f" · 📅 {pub}" if pub else "")
+            body = f"{head}\n\n{summary}"
             content = capture._build_note(
-                item["title"], body, source=link, tags=["type/rss-capture", "radar"]
+                item["title"], body, source=link, tags=["type/rss-capture", "radar"],
+                extra_meta={"published": f'"{pub}"'} if pub else None,
             )
             fname = f"{date.today().isoformat()}_radar_{capture._slugify(item['title'], 30)}.md"
             capture._save(content, fname, Path(vault))
@@ -113,20 +116,26 @@ def crawl(
     return rep
 
 
-def _recent_radar_items(vault: str | Path, limit: int) -> list[tuple[str, str]]:
-    """Gom (title, summary) các tin radar mới nhất trong 00_Inbox (theo mtime). 0 LLM."""
-    import re
+def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
+    """Tin radar mới nhất (theo mtime) → dict {title, summary, source, published}. 0 LLM."""
+    import frontmatter
 
     inbox = Path(vault) / "00_Inbox"
     files = sorted(inbox.glob("*_radar_*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
-    out: list[tuple[str, str]] = []
+    out: list[dict] = []
     for f in files[:limit]:
-        text = f.read_text(encoding="utf-8")
-        body = re.sub(r"^---.*?---\s*", "", text, count=1, flags=re.DOTALL)  # bỏ frontmatter
-        title = next((ln.lstrip("# ").strip() for ln in body.splitlines() if ln.strip()), f.stem)
-        prose = re.sub(r"^>.*$", "", body, flags=re.MULTILINE)              # bỏ dòng '> Nguồn'
-        prose = re.sub(r"^#.*$", "", prose, flags=re.MULTILINE).strip()
-        out.append((title, prose[:300]))
+        post = frontmatter.load(f)
+        lines = post.content.splitlines()
+        title = next((ln.lstrip("# ").strip() for ln in lines if ln.strip()), f.stem)
+        prose = "\n".join(
+            ln for ln in lines if ln.strip() and not ln.lstrip().startswith(("#", ">"))
+        ).strip()
+        out.append({
+            "title": title,
+            "summary": prose[:400],
+            "source": str(post.get("source", "")),
+            "published": str(post.get("published", "")),
+        })
     return out
 
 
@@ -150,16 +159,16 @@ Ngắn gọn, cụ thể, ưu tiên ý khả thi cho cá nhân/đội nhỏ.
 
 
 def synthesize_brief(vault: str | Path, *, limit: int = 40) -> dict:
-    """Đọc tin radar gần đây → LLM (Gemini) sinh trang 'Radar Brief — <date>' (status draft).
+    """Đọc tin radar gần đây → LLM sinh 1 trang 'Radar Brief — <date>' (status draft).
 
     Không có LLM/key → vẫn tạo trang stub liệt kê tin thô để người tự đọc (không sập).
     """
     from . import wiki
 
-    items = _recent_radar_items(vault, limit)
-    if not items:
+    recs = _recent_radar_records(vault, limit)
+    if not recs:
         return {"error": "chưa có tin radar — chạy `sb radar crawl` trước"}
-    digest = "\n".join(f"- {t}: {s}" for t, s in items)
+    digest = "\n".join(f"- {r['title']}: {r['summary']}" for r in recs)
     try:
         from . import llm
         out = llm.complete(_BRIEF_PROMPT.format(digest=digest))
@@ -168,9 +177,87 @@ def synthesize_brief(vault: str | Path, *, limit: int = 40) -> dict:
         logger.warning(f"radar brief: LLM lỗi ({e}) → stub")
         out = (
             "> [!note] LLM chưa cấu hình — đây là danh sách tin thô để bạn tự đọc.\n\n"
-            + "\n".join(f"- **{t}** — {s}" for t, s in items)
+            + "\n".join(f"- **{r['title']}** — {r['summary']}" for r in recs)
         )
         mode = "stub"
     title = f"Radar Brief — {date.today().isoformat()}"
     res = wiki.save_page(vault, title, out)        # type=note, status=draft (chờ người duyệt)
-    return {"title": title, "items": len(items), "mode": mode, "action": res.get("action")}
+    return {"title": title, "items": len(recs), "mode": mode, "action": res.get("action")}
+
+
+_NOTES_PROMPT = """Dưới đây là các tin công nghệ/AI (đánh số). Với MỖI tin, viết ĐÚNG 1 dòng:
+<số>| <vấn đề / nỗi đau tin hé lộ> >> <ý tưởng kinh doanh hoặc sản phẩm ngắn>
+Chỉ dựa trên tin, tiếng Việt, cụ thể, KHÔNG bịa. Không thêm dòng nào khác.
+
+{digest}
+"""
+
+
+def _parse_note_analyses(text: str) -> dict[int, str]:
+    """Tách output LLM '<số>| phân tích' → {index: text}. Linh hoạt dấu phân cách."""
+    import re
+
+    out: dict[int, str] = {}
+    for line in text.splitlines():
+        m = re.match(r"\s*(\d+)\s*[|.)\-:]\s*(.+)", line)
+        if m:
+            out[int(m.group(1))] = m.group(2).strip()
+    return out
+
+
+def _render_note(rec: dict, analysis: str, today: str) -> str:
+    src, pub = rec["source"], rec["published"]
+    lines = [
+        "---",
+        "type: note",
+        "tags: [type/radar, domain/tech]",
+        f"source: {src}",
+        f'published: "{pub}"' if pub else "published:",
+        f"updated: {today}",
+        "status: draft",
+        "---",
+        "",
+        f"# {rec['title']}",
+        "",
+        f"> 📰 [Nguồn]({src})" + (f" · 📅 Đăng: {pub}" if pub else ""),
+        "",
+        rec["summary"] or "_(không có tóm tắt)_",
+    ]
+    if analysis:
+        lines += ["", "## Vấn đề & ý tưởng", "", analysis]
+    return "\n".join(lines) + "\n"
+
+
+def synthesize_notes(vault: str | Path, *, limit: int = 10, analyze: bool = True) -> dict:
+    """Tạo NHIỀU note (mỗi tin 1 file, ghi rõ nguồn + ngày đăng) trong _Wiki. 1 call LLM (batch).
+
+    LLM thêm 1 dòng 'vấn đề >> ý tưởng KD' mỗi tin. Quota/offline → note vẫn ra (thiếu phân tích).
+    """
+    from . import capture, wiki
+
+    recs = _recent_radar_records(vault, limit)
+    if not recs:
+        return {"error": "chưa có tin radar — chạy `sb radar crawl` trước"}
+    analyses: dict[int, str] = {}
+    mode = "raw"
+    if analyze:
+        digest = "\n".join(
+            f"{i + 1}. {r['title']} — {r['summary'][:200]}" for i, r in enumerate(recs)
+        )
+        try:
+            from . import llm
+            analyses = _parse_note_analyses(llm.complete(_NOTES_PROMPT.format(digest=digest)))
+            mode = "llm" if analyses else "raw"
+        except Exception as e:  # noqa: BLE001 — quota/offline → note thô, không phân tích
+            logger.warning(f"radar notes: LLM lỗi ({e}) → note thô")
+    today = date.today().isoformat()
+    wdir = wiki.wiki_dir(vault)
+    wdir.mkdir(parents=True, exist_ok=True)
+    created: list[str] = []
+    for i, r in enumerate(recs):
+        fname = wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}")
+        (wdir / f"{fname}.md").write_text(_render_note(r, analyses.get(i + 1, ""), today), "utf-8")
+        created.append(fname)
+    wiki.rebuild_index(vault)
+    wiki.log_event(vault, "radar", f"{len(created)} note", f"→ mode={mode}")
+    return {"notes": len(created), "mode": mode, "titles": created}

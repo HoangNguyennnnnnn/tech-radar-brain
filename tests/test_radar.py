@@ -68,3 +68,50 @@ def test_radar_load_feeds_default_and_file(tmp_path: Path):
     f = tmp_path / "feeds.txt"
     f.write_text("# comment\nhttps://a.com/rss\n\nhttps://b.com/rss\n", encoding="utf-8")
     assert radar.load_feeds(f) == ["https://a.com/rss", "https://b.com/rss"]
+
+
+_RSS_DATED = """<?xml version="1.0"?><rss version="2.0"><channel>
+<item><title>Dated tech news</title><link>https://ex.com/d</link>
+<description>x</description><pubDate>Mon, 22 Jun 2026 10:00:00 GMT</pubDate></item>
+</channel></rss>"""
+
+
+def test_radar_crawl_captures_published_date(tmp_path: Path, monkeypatch):
+    monkeypatch.setattr(capture, "_fetch_url", lambda url, timeout=15: _RSS_DATED)
+    radar.crawl(tmp_path, feeds=["http://feed"])
+    f = next(iter((tmp_path / "00_Inbox").glob("*_radar_*.md")))
+    txt = f.read_text(encoding="utf-8")
+    assert "published:" in txt and "22 Jun 2026" in txt          # ngày đăng vào frontmatter
+    recs = radar._recent_radar_records(tmp_path, 5)
+    assert recs[0]["published"] and recs[0]["source"] == "https://ex.com/d"
+
+
+def test_radar_notes_creates_per_item_files_with_source(tmp_path: Path, monkeypatch):
+    _mock_fetch(monkeypatch)
+    radar.crawl(tmp_path, feeds=["http://feed"])
+
+    def _raise(*a, **k):
+        raise RuntimeError("quota")
+
+    import secondbrain.llm as llm
+    monkeypatch.setattr(llm, "complete", _raise)
+    res = radar.synthesize_notes(tmp_path, limit=10)           # quota lỗi → note thô vẫn ra
+    assert res["mode"] == "raw" and res["notes"] == 2
+    notes = list((tmp_path / "_Wiki").glob("Radar — *.md"))
+    assert len(notes) == 2                                     # NHIỀU note, mỗi tin 1 file
+    txt = notes[0].read_text(encoding="utf-8")
+    assert "source:" in txt and "https://ex.com" in txt        # ghi rõ nguồn
+
+
+def test_radar_notes_attaches_llm_analysis(tmp_path: Path, monkeypatch):
+    _mock_fetch(monkeypatch)
+    radar.crawl(tmp_path, feeds=["http://feed"])
+    import secondbrain.llm as llm
+    monkeypatch.setattr(
+        llm, "complete",
+        lambda *a, **k: "1| Vấn đề A >> Ý tưởng A\n2| Vấn đề B >> Ý tưởng B",
+    )
+    res = radar.synthesize_notes(tmp_path, limit=10)
+    assert res["mode"] == "llm" and res["notes"] == 2
+    blob = "".join(p.read_text(encoding="utf-8") for p in (tmp_path / "_Wiki").glob("Radar — *.md"))
+    assert "Vấn đề & ý tưởng" in blob and "Ý tưởng" in blob

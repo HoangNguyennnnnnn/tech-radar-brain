@@ -237,6 +237,26 @@ def radar_brief(
     console.print(f"[green]✓ {res['title']}[/] ({res['items']} tin · {tag})")
 
 
+@radar_app.command("notes")
+def radar_notes(
+    limit: int = typer.Option(10, "--limit", help="Số tin tạo note (mỗi tin 1 file)"),
+    no_analyze: bool = typer.Option(False, "--no-analyze", help="Bỏ phân tích LLM, chỉ note thô"),
+) -> None:
+    """Tạo NHIỀU note (mỗi tin 1 file: nguồn + ngày đăng + phân tích vấn đề/ý tưởng qua Gemini)."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    with console.status("Đang tạo note..."):
+        res = radar.synthesize_notes(vault, limit=limit, analyze=not no_analyze)
+    if "error" in res:
+        console.print(f"[yellow]{res['error']}[/]")
+        raise typer.Exit(1)
+    tag = {"llm": "có phân tích Gemini", "raw": "note thô (chưa có key/quota)"}[res["mode"]]
+    console.print(f"[green]✓ {res['notes']} note[/] ({tag})")
+    for t in res["titles"][:15]:
+        console.print(f"  • {t}")
+
+
 @radar_app.command("feeds")
 def radar_feeds() -> None:
     """In danh sách feed RSS mặc định."""

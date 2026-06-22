@@ -1,0 +1,48 @@
+# Tech-Radar nền ($0): mỗi sáng hút tin công nghệ/AI (RSS) → Gemini tổng hợp 'Brief cơ hội'.
+# KÍCH HOẠT cần: (1) repo có remote trên GitHub, (2) thêm Secret GEMINI_API_KEY
+#   (Settings → Secrets and variables → Actions → New repository secret).
+# Tin thô vào 00_Inbox (gitignored, tạm trong runner); chỉ Brief + index/log + ledger được commit.
+name: tech-radar
+
+on:
+  schedule:
+    - cron: "0 23 * * *"     # 23:00 UTC = 06:00 Asia/Ho_Chi_Minh (brief đọc sáng)
+  workflow_dispatch: {}        # cho phép chạy tay
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Cache fastembed model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/fastembed
+          key: fastembed-radar
+
+      - run: uv sync --extra ai
+
+      - name: Crawl tin + tổng hợp Brief cơ hội
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SB_LLM_MODEL: gemini/gemini-2.0-flash
+        run: |
+          uv run sb radar crawl --max 15
+          uv run sb radar brief
+          uv run sb wiki index
+
+      - name: Commit brief
+        run: |
+          git config user.name  "radar-bot"
+          git config user.email "radar@local"
+          git add -f vault/_Wiki/_meta/.radar_seen.json || true
+          git add vault/_Wiki
+          git commit -m "chore(radar): brief cơ hội $(date +%F)" || echo "không có thay đổi"
+          git push || echo "không push được (bỏ qua)"

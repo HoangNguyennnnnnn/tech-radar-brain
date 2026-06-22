@@ -26,10 +26,11 @@ tools/secondbrain/   # import là `secondbrain`
   config.py vault_io.py llm.py embeddings.py   # nền tảng (đọc/ghi note, LLM, embed)
   linking.py          # auto-link cosine (0 LLM)
   capture.py          # capture web/commit/rss/meeting/file → 00_Inbox (raw)
+  radar.py            # Tech-Radar: crawl RSS tin công nghệ/AI (dedup) → Brief cơ hội (Gemini)
   office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
-tests/  124 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
+tests/  129 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; radar crawl/dedup) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
 ```
 Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · fastembed (search/link) · pytest/ruff. **0 Neo4j, 0 vector DB** — index.md + hybrid search đủ ở quy mô vừa.
 
@@ -42,6 +43,8 @@ uv run sb validate                   # kiểm YAML note raw (bỏ qua _Wiki)
 
 uv run sb capture url|commit|rss|meeting <...>   # → 00_Inbox (raw, immutable)
 uv run sb capture file <path>        # .docx/.xlsx/.pptx (stdlib) + .pdf (cần --extra pdf) → 00_Inbox
+uv run sb radar crawl                # hút tin công nghệ/AI từ RSS (dedup) → 00_Inbox (0 LLM)
+uv run sb radar brief                # Gemini đọc tin gần đây → trang 'Radar Brief' (vấn đề + ý tưởng KD)
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki ingest <note> --verify  # WiCER: probe→pin fact mất→recompile (≤2 vòng, chống mất fact; tốn thêm token)
 uv run sb wiki query "<câu hỏi>"     # index-first hybrid search → trang liên quan

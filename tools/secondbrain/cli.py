@@ -22,8 +22,10 @@ from .config import get_settings
 app = typer.Typer(no_args_is_help=True, add_completion=False, help="Second Brain CLI (sb)")
 capture_app = typer.Typer(no_args_is_help=True, help="Passive capture → 00_Inbox (raw)")
 wiki_app = typer.Typer(no_args_is_help=True, help="LLM-Wiki: ingest/query/lint (_Wiki/)")
+radar_app = typer.Typer(no_args_is_help=True, help="Tech-Radar: crawl tin → Brief cơ hội")
 app.add_typer(capture_app, name="capture")
 app.add_typer(wiki_app, name="wiki")
+app.add_typer(radar_app, name="radar")
 console = Console()
 
 # LLM-Wiki tối giản: 1 chỗ thả nguồn raw + bộ não wiki + templates tùy chọn.
@@ -194,6 +196,54 @@ def capture_meeting(
     vault = get_settings().vault_path
     result = capture_from_transcript(p.read_text(encoding="utf-8"), vault, title=title)
     console.print(f"[green]✓ Đã lưu: {result.saved_path}[/]")
+
+
+# ── Radar (tech news → opportunity brief) ─────────────────────────────────────
+@radar_app.command("crawl")
+def radar_crawl(
+    max_items: int = typer.Option(15, "--max", help="Số item tối đa mỗi feed"),
+    feeds_file: str = typer.Option("", "--feeds", help="File feed (1 URL/dòng); rỗng = mặc định"),
+    no_dedup: bool = typer.Option(False, "--no-dedup", help="Bỏ ledger, nạp lại cả tin cũ"),
+) -> None:
+    """Hút tin công nghệ/AI từ RSS feeds → 00_Inbox (tin mới, 0 LLM, chống lặp)."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    feeds = radar.load_feeds(feeds_file or None)
+    with console.status(f"Đang quét {len(feeds)} feed..."):
+        rep = radar.crawl(vault, feeds=feeds, max_items=max_items, dedup=not no_dedup)
+    console.print(
+        f"[green]✓ {rep.new_items} tin mới[/] · bỏ qua {rep.skipped} (đã thấy) · "
+        f"{rep.failed_feeds}/{rep.feeds} feed lỗi"
+    )
+    for t in rep.titles[:15]:
+        console.print(f"  • {t}")
+
+
+@radar_app.command("brief")
+def radar_brief(
+    limit: int = typer.Option(40, "--limit", help="Số tin gần nhất đưa vào tổng hợp"),
+) -> None:
+    """Gemini đọc tin radar gần đây → trang wiki 'Radar Brief — <date>' (vấn đề + ý tưởng KD)."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    with console.status("Đang tổng hợp brief (LLM)..."):
+        res = radar.synthesize_brief(vault, limit=limit)
+    if "error" in res:
+        console.print(f"[yellow]{res['error']}[/]")
+        raise typer.Exit(1)
+    tag = "LLM" if res["mode"] == "llm" else "stub (chưa có key)"
+    console.print(f"[green]✓ {res['title']}[/] ({res['items']} tin · {tag})")
+
+
+@radar_app.command("feeds")
+def radar_feeds() -> None:
+    """In danh sách feed RSS mặc định."""
+    from . import radar
+
+    for u in radar.DEFAULT_FEEDS:
+        console.print(f"  • {u}")
 
 
 # ── Wiki (LLM-maintained layer) ───────────────────────────────────────────────

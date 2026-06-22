@@ -1,0 +1,176 @@
+"""Tech-Radar — tự hút tin công nghệ/AI (RSS) → 00_Inbox → tổng hợp 'Brief cơ hội'.
+
+Vòng lặp đêm (GitHub Action):
+  1. `radar.crawl()`  — fetch các feed RSS/Atom MIỄN PHÍ → lưu tin MỚI vào 00_Inbox (0 LLM).
+     Chống lặp bằng ledger link đã thấy (`_Wiki/_meta/.radar_seen.json`) → mỗi tin chỉ nạp 1 lần.
+  2. `radar.synthesize_brief()` — Gemini đọc tin gần đây → sinh trang wiki 'Radar Brief — <date>'
+     (xu hướng + vấn đề mới phát sinh + ý tưởng kinh doanh). Không có key → stub liệt kê tin thô.
+
+Hợp pháp + $0: chỉ dùng RSS/Atom (kênh feed công khai), KHÔNG scrape HTML thẳng.
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+from dataclasses import dataclass, field
+from datetime import date
+from pathlib import Path
+
+logger = logging.getLogger("secondbrain.radar")
+
+# Feed RSS/Atom MIỄN PHÍ, chất lượng cao — công nghệ tổng hợp + AI + nghiên cứu.
+# Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL mỗi dòng) cho crawl().
+DEFAULT_FEEDS: list[str] = [
+    "https://hnrss.org/frontpage",                      # Hacker News (front page)
+    "https://techcrunch.com/feed/",                     # TechCrunch
+    "https://feeds.arstechnica.com/arstechnica/index",  # Ars Technica
+    "https://www.theverge.com/rss/index.xml",           # The Verge
+    "https://www.technologyreview.com/feed/",           # MIT Technology Review
+    "https://www.wired.com/feed/rss",                   # Wired
+    "https://venturebeat.com/category/ai/feed/",        # VentureBeat — AI
+    "http://export.arxiv.org/rss/cs.AI",                # arXiv cs.AI (nghiên cứu mới)
+    "https://huggingface.co/blog/feed.xml",             # Hugging Face blog
+    "https://www.theregister.com/headlines.atom",       # The Register
+]
+
+
+def _seen_path(vault: str | Path) -> Path:
+    return Path(vault) / "_Wiki" / "_meta" / ".radar_seen.json"
+
+
+def _load_seen(vault: str | Path) -> set[str]:
+    p = _seen_path(vault)
+    if not p.exists():
+        return set()
+    try:
+        return set(json.loads(p.read_text(encoding="utf-8")))
+    except Exception as e:  # noqa: BLE001 — ledger hỏng → coi như rỗng, không sập
+        logger.warning(f"radar seen ledger lỗi: {e}")
+        return set()
+
+
+def _save_seen(vault: str | Path, seen: set[str]) -> None:
+    p = _seen_path(vault)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    # giữ tối đa 5000 link gần nhất → ledger không phình vô hạn
+    p.write_text(json.dumps(sorted(seen)[-5000:], ensure_ascii=False), encoding="utf-8")
+
+
+def load_feeds(feeds_file: str | Path | None) -> list[str]:
+    """Đọc danh sách feed từ file (1 URL/dòng, bỏ dòng trống + dòng '#'). None → DEFAULT_FEEDS."""
+    if not feeds_file:
+        return list(DEFAULT_FEEDS)
+    lines = Path(feeds_file).read_text(encoding="utf-8").splitlines()
+    urls = [ln.strip() for ln in lines if ln.strip() and not ln.lstrip().startswith("#")]
+    return urls or list(DEFAULT_FEEDS)
+
+
+@dataclass
+class RadarReport:
+    feeds: int = 0
+    new_items: int = 0
+    skipped: int = 0           # đã thấy trước đó (dedup)
+    failed_feeds: int = 0
+    titles: list[str] = field(default_factory=list)
+
+
+def crawl(
+    vault: str | Path, *, feeds: list[str] | None = None,
+    max_items: int = 15, dedup: bool = True,
+) -> RadarReport:
+    """Fetch feeds → lưu tin MỚI vào 00_Inbox (tag `radar`). 0 LLM. Dedup theo link đã thấy."""
+    from . import capture
+
+    feeds = feeds if feeds is not None else list(DEFAULT_FEEDS)
+    seen = _load_seen(vault) if dedup else set()
+    rep = RadarReport(feeds=len(feeds))
+    for feed_url in feeds:
+        try:
+            xml_text = capture._fetch_url(feed_url)
+        except Exception as e:  # noqa: BLE001 — 1 feed lỗi không chặn các feed khác
+            logger.warning(f"radar feed lỗi {feed_url}: {e}")
+            rep.failed_feeds += 1
+            continue
+        for item in capture._parse_feed(xml_text)[:max_items]:
+            link = item.get("link") or ""
+            key = link or item["title"]
+            if dedup and key in seen:
+                rep.skipped += 1
+                continue
+            _, summary = capture._strip_html(item.get("summary", ""))
+            body = f"> Nguồn: {link}\n\n{summary}"
+            content = capture._build_note(
+                item["title"], body, source=link, tags=["type/rss-capture", "radar"]
+            )
+            fname = f"{date.today().isoformat()}_radar_{capture._slugify(item['title'], 30)}.md"
+            capture._save(content, fname, Path(vault))
+            seen.add(key)
+            rep.new_items += 1
+            rep.titles.append(item["title"])
+    if dedup:
+        _save_seen(vault, seen)
+    return rep
+
+
+def _recent_radar_items(vault: str | Path, limit: int) -> list[tuple[str, str]]:
+    """Gom (title, summary) các tin radar mới nhất trong 00_Inbox (theo mtime). 0 LLM."""
+    import re
+
+    inbox = Path(vault) / "00_Inbox"
+    files = sorted(inbox.glob("*_radar_*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
+    out: list[tuple[str, str]] = []
+    for f in files[:limit]:
+        text = f.read_text(encoding="utf-8")
+        body = re.sub(r"^---.*?---\s*", "", text, count=1, flags=re.DOTALL)  # bỏ frontmatter
+        title = next((ln.lstrip("# ").strip() for ln in body.splitlines() if ln.strip()), f.stem)
+        prose = re.sub(r"^>.*$", "", body, flags=re.MULTILINE)              # bỏ dòng '> Nguồn'
+        prose = re.sub(r"^#.*$", "", prose, flags=re.MULTILINE).strip()
+        out.append((title, prose[:300]))
+    return out
+
+
+_BRIEF_PROMPT = """Bạn là nhà phân tích cơ hội công nghệ. Dưới đây là tin công nghệ/AI mới nhất \
+(tiêu đề + tóm tắt). Chỉ dựa trên các tin này (KHÔNG bịa), viết một bản brief tiếng Việt, markdown:
+
+## Xu hướng nổi bật
+3–5 gạch đầu dòng: điều gì đang tăng tốc / lặp lại nhiều nguồn.
+
+## Vấn đề / nỗi đau mới phát sinh
+3–5 gạch đầu dòng: pain point hoặc rủi ro chưa được giải quyết tốt.
+
+## Ý tưởng kinh doanh
+3–5 ý, mỗi ý 2–3 dòng: **Vấn đề giải quyết** · **Giải pháp** · **Khách hàng** · **Vì sao bây giờ**.
+
+Ngắn gọn, cụ thể, ưu tiên ý khả thi cho cá nhân/đội nhỏ.
+
+--- TIN ---
+{digest}
+"""
+
+
+def synthesize_brief(vault: str | Path, *, limit: int = 40) -> dict:
+    """Đọc tin radar gần đây → LLM (Gemini) sinh trang 'Radar Brief — <date>' (status draft).
+
+    Không có LLM/key → vẫn tạo trang stub liệt kê tin thô để người tự đọc (không sập).
+    """
+    from . import wiki
+
+    items = _recent_radar_items(vault, limit)
+    if not items:
+        return {"error": "chưa có tin radar — chạy `sb radar crawl` trước"}
+    digest = "\n".join(f"- {t}: {s}" for t, s in items)
+    try:
+        from . import llm
+        out = llm.complete(_BRIEF_PROMPT.format(digest=digest))
+        mode = "llm"
+    except Exception as e:  # noqa: BLE001 — chưa cấu hình key / offline → stub
+        logger.warning(f"radar brief: LLM lỗi ({e}) → stub")
+        out = (
+            "> [!note] LLM chưa cấu hình — đây là danh sách tin thô để bạn tự đọc.\n\n"
+            + "\n".join(f"- **{t}** — {s}" for t, s in items)
+        )
+        mode = "stub"
+    title = f"Radar Brief — {date.today().isoformat()}"
+    res = wiki.save_page(vault, title, out)        # type=note, status=draft (chờ người duyệt)
+    return {"title": title, "items": len(items), "mode": mode, "action": res.get("action")}

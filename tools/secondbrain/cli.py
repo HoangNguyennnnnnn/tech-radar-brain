@@ -257,7 +257,10 @@ def radar_notes(
         console.print(f"[yellow]{res['error']}[/]")
         raise typer.Exit(1)
     tag = {"llm": "AI tổng hợp", "raw": "note thô (chưa có key/quota)"}[res["mode"]]
-    extra = f" · {res['updated']} cập nhật · {res['linked']} link" if res["mode"] == "llm" else ""
+    extra = (
+        f" · {res['updated']} cập nhật · {res['archived']} archived · {res['linked']} link"
+        if res["mode"] == "llm" else ""
+    )
     console.print(f"[green]✓ {res['notes']} topic note[/] ({tag}){extra}")
     for t in res["titles"][:15]:
         console.print(f"  • {t}")

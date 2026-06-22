@@ -51,3 +51,27 @@
 
 ## [2026-06-23] evolve | Radar — Chiến lược Kinh doanh và Đầu tư Công nghệ
 → nối Radar — Trí tuệ Nhân tạo (AI) và Tương lai Dữ liệu
+
+## [2026-06-23] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-23] evolve | Radar — Tác động của AI đến Hạ tầng Công nghệ & Dữ liệu
+→ nối Radar — Chính sách Công nghệ của Chính phủ & Tác động Xã hội, Radar — Đổi mới & Thách thức trong Phát triển Phần mềm & Phần cứng, Radar — An ninh Mạng & Quyền riêng tư Dữ liệu
+
+## [2026-06-23] evolve | Radar — An ninh Mạng & Quyền riêng tư Dữ liệu
+→ nối Radar — Phát triển Hạ tầng & Bền vững trong Kỷ nguyên Mới
+
+## [2026-06-23] evolve | Radar — Chiến lược Nền tảng & Cạnh tranh của các Ông lớn Công nghệ
+→ nối Radar — Hệ sinh thái Khởi nghiệp & Đầu tư Mạo hiểm
+
+## [2026-06-23] evolve | Radar — Đổi mới & Thách thức trong Phát triển Phần mềm & Phần cứng
+→ nối Radar — Phát triển Hạ tầng & Bền vững trong Kỷ nguyên Mới, Radar — Chính sách Công nghệ của Chính phủ & Tác động Xã hội, Radar — Tái cấu trúc Doanh nghiệp & Thị trường
+
+## [2026-06-23] evolve | Radar — Chính sách Công nghệ của Chính phủ & Tác động Xã hội
+→ nối Radar — Phát triển Hạ tầng & Bền vững trong Kỷ nguyên Mới, Radar — Tái cấu trúc Doanh nghiệp & Thị trường
+
+## [2026-06-23] evolve | Radar — Phát triển Hạ tầng & Bền vững trong Kỷ nguyên Mới
+→ nối Radar — Tác động của AI đến Hạ tầng Công nghệ & Dữ liệu, Radar — Tái cấu trúc Doanh nghiệp & Thị trường
+
+## [2026-06-23] evolve | Radar — Tái cấu trúc Doanh nghiệp & Thị trường
+→ nối Radar — Tác động của AI đến Hạ tầng Công nghệ & Dữ liệu

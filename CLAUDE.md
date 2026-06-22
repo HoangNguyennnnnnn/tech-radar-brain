@@ -26,7 +26,7 @@ tools/secondbrain/   # import là `secondbrain`
   config.py vault_io.py llm.py embeddings.py   # nền tảng (đọc/ghi note, LLM, embed)
   linking.py          # auto-link cosine (0 LLM)
   capture.py          # capture web/commit/rss/meeting/file → 00_Inbox (raw)
-  radar.py            # Tech-Radar: crawl RSS tin công nghệ/AI SÁT NGÀY (dedup + lọc --days) → AI GOM tin thành topic note tổng hợp tiếng Việt (tự quyết số lượng, cập nhật chủ đề cũ, truy nguồn [[raw]]) + bảng nổi cộm (Gemini)
+  radar.py            # Tech-Radar: crawl RSS tin công nghệ/AI SÁT NGÀY (dedup + lọc --days) → AI GOM tin thành topic note tổng hợp (điểm chính/phân tích sâu/chiến lược KD/công nghệ, tự quyết số lượng, cập nhật chủ đề cũ, truy nguồn [[raw]]) + bảng nổi cộm có DECAY quên chủ đề nguội (Gemini)
   office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
@@ -44,7 +44,7 @@ uv run sb validate                   # kiểm YAML note raw (bỏ qua _Wiki)
 uv run sb capture url|commit|rss|meeting <...>   # → 00_Inbox (raw, immutable)
 uv run sb capture file <path>        # .docx/.xlsx/.pptx (stdlib) + .pdf (cần --extra pdf) → 00_Inbox
 uv run sb radar crawl --days 7 --enrich  # hút tin công nghệ/AI SÁT NGÀY (dedup, lọc 7 ngày, bù nội dung) → 00_Inbox (0 LLM)
-uv run sb radar notes --limit 25     # Gemini GOM tin liên quan → topic note tổng hợp tiếng Việt (tự quyết số lượng; chủ đề cũ được CẬP NHẬT gộp nguồn) + truy nguồn [[raw]] + 'Bảng tin nổi cộm'
+uv run sb radar notes --limit 25     # Gemini GOM tin → topic note (điểm chính/phân tích/chiến lược KD/công nghệ; chủ đề cũ CẬP NHẬT gộp nguồn; nguội >60d → archived) + 'Bảng tin nổi cộm' decay theo tuổi
 uv run sb radar brief                # (cũ) Gemini gộp tin gần đây → 1 trang 'Radar Brief'
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki ingest <note> --verify  # WiCER: probe→pin fact mất→recompile (≤2 vòng, chống mất fact; tốn thêm token)

@@ -137,17 +137,25 @@ def test_radar_crawl_enrich_fetches_article(tmp_path: Path, monkeypatch):
 _LLM_CLUSTERS = """### Phần cứng AI tăng tốc
 BÀI: 1
 LOẠI: cơ hội
-TỔNG HỢP: Tổng hợp tiếng Việt sâu về phần cứng AI và suy luận. Nhiều câu để note không quá ngắn. \
-Bức tranh chung của mảng hạ tầng rõ ràng.
-Ý NGHĨA: Vì sao đáng chú ý cho hạ tầng AI.
-CƠ HỘI: Sản phẩm tăng tốc suy luận cho đội nhỏ.
+ĐIỂM CHÍNH:
+- Điểm chính một về phần cứng AI và suy luận.
+- Điểm chính hai mạch lạc, đầy đủ.
+PHÂN TÍCH:
+Phân tích sâu nhiều câu về bối cảnh và hệ quả cho mảng hạ tầng AI.
+CHIẾN LƯỢC:
+- Sản phẩm tăng tốc suy luận cho đội nhỏ.
+CÔNG NGHỆ:
+- Chip suy luận thế hệ mới.
 
 ### Mô hình mã nguồn mở
 BÀI: 2
 LOẠI: thông tin
-TỔNG HỢP: Tổng hợp về mô hình mã nguồn mở vượt benchmark, bức tranh cộng đồng và diễn biến.
-Ý NGHĨA: Cộng đồng hưởng lợi.
-CƠ HỘI: —
+ĐIỂM CHÍNH:
+- Mô hình mã nguồn mở vượt benchmark.
+PHÂN TÍCH:
+Bức tranh cộng đồng nguồn mở và diễn biến.
+CHIẾN LƯỢC: —
+CÔNG NGHỆ: —
 """
 
 
@@ -163,11 +171,11 @@ def test_radar_notes_cluster_into_topic_notes(tmp_path: Path, monkeypatch):
         for p in (tmp_path / "_Wiki").glob("Radar — *.md")
     }
     blob = "".join(notes.values())
-    assert "## Tổng hợp" in blob and "## Nguồn" in blob         # tổng hợp + truy nguồn
-    assert "[[" in blob and "_radar_" in blob                  # trỏ [[raw]] về tin gốc
-    assert "## 💡 Cơ hội kinh doanh" in blob                    # chủ đề 'cơ hội' có ý tưởng
+    assert "## Điểm chính" in blob and "## Phân tích" in blob   # trình bày mạch lạc, có mục
+    assert "## Nguồn" in blob and "[[" in blob and "_radar_" in blob   # truy nguồn [[raw]]
+    assert "## 💡 Cơ hội & chiến lược kinh doanh" in blob       # chủ đề có chiến lược KD
     info = next(v for k, v in notes.items() if "mã nguồn mở" in k)
-    assert "Cơ hội kinh doanh" not in info                     # chủ đề 'thông tin' KHÔNG bị ép
+    assert "chiến lược kinh doanh" not in info                 # chủ đề không có ý tưởng → không ép
 
 
 def test_radar_topic_note_updates_on_rerun(tmp_path: Path, monkeypatch):
@@ -198,8 +206,33 @@ def test_radar_parse_clusters_structured():
     assert len(clusters) == 2
     assert clusters[0]["title"].startswith("Phần cứng")
     assert clusters[0]["articles"] == [1] and clusters[0]["kind"] == "cơ hội"
-    assert clusters[0]["idea"] and "Tổng hợp" in clusters[0]["synthesis"]
-    assert clusters[1]["kind"] == "thông tin" and clusters[1]["idea"] == ""   # '—' → không ý tưởng
+    assert "\n- " in clusters[0]["points"]                     # GIỮ gạch đầu dòng (mạch lạc)
+    assert clusters[0]["strategy"] and clusters[0]["tech"]     # có chiến lược + công nghệ
+    assert clusters[1]["kind"] == "thông tin"
+    assert clusters[1]["strategy"] == "" and clusters[1]["tech"] == ""   # '—' → rỗng
+
+
+def test_radar_decay_archives_and_forgets_cold(tmp_path: Path):
+    import datetime as _dt
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+    today = _dt.date.today()
+    (wdir / "Radar — Nóng.md").write_text(
+        "---\ntype: note\ntags: [type/radar, radar-kind/xu-hướng]\n"
+        f"updated: {today.isoformat()}\nsource_count: 4\nstatus: draft\n---\n# Nóng\n",
+        encoding="utf-8",
+    )
+    old = (today - _dt.timedelta(days=100)).isoformat()
+    (wdir / "Radar — Nguội.md").write_text(
+        "---\ntype: note\ntags: [type/radar, radar-kind/thông-tin]\n"
+        f"updated: {old}\nsource_count: 9\nstatus: draft\n---\n# Nguội\n",
+        encoding="utf-8",
+    )
+    assert radar._archive_cold_topics(tmp_path, today.isoformat(), archive_days=60) == 1
+    assert "archived" in (wdir / "Radar — Nguội.md").read_text(encoding="utf-8")
+    radar._build_trending_topics(tmp_path, today.isoformat(), decay_days=21)
+    board = (wdir / "Bảng tin nổi cộm.md").read_text(encoding="utf-8")
+    assert "Nóng" in board and "Nguội" not in board            # nguội bị quên dù nhiều nguồn
 
 
 def test_radar_crawl_filters_stale_by_days(tmp_path: Path, monkeypatch):

@@ -136,6 +136,10 @@ _TOOLS = [
                 "title": {"type": "string"},
                 "body": {"type": "string", "description": "Body markdown"},
                 "sources": {"type": "array", "items": {"type": "string"}},
+                "aliases": {
+                    "type": "array", "items": {"type": "string"},
+                    "description": "Tên đồng nghĩa/viết tắt (vd 'AI') → [[AI]] tự quy về trang này",
+                },
             },
             "required": ["title", "body"],
         },
@@ -295,7 +299,9 @@ class MCPServer:
         if name == "wiki_query":
             return self.wiki_query(args.get("question"), args.get("k", 5))
         if name == "wiki_save":
-            return self.wiki_save(args.get("title"), args.get("body"), args.get("sources"))
+            return self.wiki_save(
+                args.get("title"), args.get("body"), args.get("sources"), args.get("aliases")
+            )
         if name == "wiki_update":
             return self.wiki_update(
                 args.get("title"), args.get("new_info"),
@@ -518,14 +524,17 @@ class MCPServer:
 
         return wiki.query_context(self.vault_path, question or "", k=k)
 
-    def wiki_save(self, title: str, body: str, sources: list[str] | None = None) -> dict:
+    def wiki_save(
+        self, title: str, body: str, sources: list[str] | None = None,
+        aliases: list[str] | None = None,
+    ) -> dict:
         from . import wiki
 
         if not title or not body:
             return {"error": "title + body required"}
         # Mem0: quyết định ADD/UPDATE/NOOP TRƯỚC khi ghi (cảnh báo nếu khái niệm đã có trang).
         decision = wiki.resolve_action(self.vault_path, title, body=body)
-        res = wiki.save_page(self.vault_path, title, body, sources=sources)
+        res = wiki.save_page(self.vault_path, title, body, sources=sources, aliases=aliases)
         res["decision"] = decision["action"]
         if decision["action"] == "update":
             res["note"] = (

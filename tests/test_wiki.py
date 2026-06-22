@@ -509,3 +509,127 @@ def test_evolve_neighbors_auto_links_similar(tmp_path: Path, monkeypatch):
     beta = (tmp_path / "_Wiki" / "Beta.md").read_text(encoding="utf-8")
     assert "[[Beta]]" in alpha and "[[Alpha]]" in beta     # nối 2 chiều
     assert "## Liên quan" in alpha
+
+
+# ── Auto-linker thông minh: fuzzy viết tắt/ký hiệu + alias (Todo wiki_save) ──────
+
+def test_norm_name_and_acronym_helpers():
+    assert wiki._norm_name("AI & ML") == "ai and ml"       # '&' → 'and'
+    assert wiki._norm_name("A.I.") == "ai"                 # bỏ dấu chấm
+    assert wiki._acronym("Artificial Intelligence") == "ai"
+    assert wiki._acronym("RAG") == ""                      # 1 từ → không có acronym
+
+
+def test_resolve_action_acronym_avoids_duplicate(tmp_path: Path):
+    # 'AI' nạp khi đã có 'Artificial Intelligence' → UPDATE trang cũ, KHÔNG tạo trang trùng.
+    _page(tmp_path, "Artificial Intelligence", "trí tuệ nhân tạo")
+    res = wiki.resolve_action(tmp_path, "AI")
+    assert res["action"] == "update" and res["target"] == "Artificial Intelligence"
+
+
+def test_resolve_action_symbol_variant(tmp_path: Path):
+    _page(tmp_path, "Research and Development", "R&D")
+    res = wiki.resolve_action(tmp_path, "Research & Development")  # '&' ↔ 'and'
+    assert res["action"] == "update" and res["target"] == "Research and Development"
+
+
+def test_resolve_action_matches_frontmatter_alias(tmp_path: Path):
+    # Alias KHÔNG phải acronym → chỉ khớp được nhờ đọc frontmatter aliases.
+    _page(tmp_path, "Mem0", "bộ nhớ", aliases=["Memory Zero"])
+    res = wiki.resolve_action(tmp_path, "Memory Zero")
+    assert res["action"] == "update" and res["target"] == "Mem0"
+
+
+def test_check_links_alias_link_not_broken(tmp_path: Path):
+    _page(tmp_path, "Artificial Intelligence", "tri tue", aliases=["AI"])
+    chk = wiki.check_links(tmp_path, "Xem thêm [[AI]] và [[Không Có Trang]].")
+    assert "AI" not in chk["broken_links"]                 # alias → hợp lệ
+    assert "Không Có Trang" in chk["broken_links"]         # thật sự thiếu → vẫn báo
+
+
+def test_lint_alias_link_valid_and_counts_inbound(tmp_path: Path):
+    _page(tmp_path, "Artificial Intelligence", "tri tue", aliases=["AI"])
+    _page(tmp_path, "User", "tham khảo [[AI]] ở đây")
+    rep = wiki.lint(tmp_path)
+    assert rep.broken_links == []                          # [[AI]] không bị tính gãy
+    assert "Artificial Intelligence" not in rep.orphans    # alias link vẫn tính inbound
+
+
+def test_write_page_persists_aliases(tmp_path: Path):
+    wiki.write_page(tmp_path, "Large Language Model", "mô hình", aliases=["LLM", "đại ngôn ngữ"])
+    page = (tmp_path / "_Wiki" / "Large Language Model.md").read_text(encoding="utf-8")
+    assert "aliases:" in page and "LLM" in page
+
+
+# ── Autolink: quét cả vault, gắn [[link]] cho mention chưa nối ───────────────────
+
+def test_autolink_wraps_first_mention_only(tmp_path: Path):
+    _page(tmp_path, "GraphRAG", "đồ thị")
+    _page(tmp_path, "Note", "GraphRAG rất tốt. GraphRAG cũng mạnh.")
+    rep = wiki.autolink(tmp_path, apply=True)
+    body = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
+    assert body.count("[[GraphRAG]]") == 1          # chỉ lần nhắc ĐẦU
+    assert "GraphRAG cũng mạnh" in body             # lần 2 giữ nguyên
+    assert rep.links_added == 1 and rep.applied is True
+
+
+def test_autolink_dry_run_does_not_modify(tmp_path: Path):
+    _page(tmp_path, "GraphRAG", "x")
+    _page(tmp_path, "Note", "GraphRAG tốt")
+    before = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
+    rep = wiki.autolink(tmp_path, apply=False)
+    after = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
+    assert before == after                          # DRY-RUN: không ghi
+    assert rep.links_added == 1 and rep.applied is False
+
+
+def test_autolink_skips_code_and_existing_link(tmp_path: Path):
+    _page(tmp_path, "GraphRAG", "x")
+    _page(tmp_path, "Note", "Đã có [[GraphRAG]]. Còn `GraphRAG` trong code.")
+    rep = wiki.autolink(tmp_path, apply=True)
+    body = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
+    assert body.count("[[GraphRAG]]") == 1          # không nhân đôi link sẵn
+    assert "`GraphRAG`" in body                     # trong code giữ nguyên
+    assert "Note" not in rep.by_page                # không gắn gì mới
+
+
+def test_autolink_uses_alias_with_label(tmp_path: Path):
+    _page(tmp_path, "Mem0", "bộ nhớ", aliases=["Memory Zero"])
+    _page(tmp_path, "Note", "Tôi thích Memory Zero lắm.")
+    wiki.autolink(tmp_path, apply=True)
+    body = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
+    assert "[[Mem0|Memory Zero]]" in body           # alias → link có nhãn giữ chữ gốc
+
+
+def test_autolink_skips_heading_and_self(tmp_path: Path):
+    _page(tmp_path, "GraphRAG", "# GraphRAG\n\nGraphRAG là chính nó, không tự link.")
+    rep = wiki.autolink(tmp_path, apply=True)
+    body = (tmp_path / "_Wiki" / "GraphRAG.md").read_text(encoding="utf-8")
+    assert "[[GraphRAG]]" not in body               # không tự-link + không đụng heading
+    assert "GraphRAG" not in rep.by_page
+
+
+def test_autolink_semantic_gate_filters_homonym(tmp_path: Path, monkeypatch):
+    # 'Python' (ngôn ngữ) vs câu nói về con rắn → cổng ngữ nghĩa chỉ nối câu ĐÚNG chủ đề.
+    _page(tmp_path, "Python", "ngôn ngữ lập trình để code")
+    _page(tmp_path, "Note A", "Tôi học Python để code mỗi ngày.")     # liên quan
+    _page(tmp_path, "Note B", "Con Python siết chặt con mồi rồi nuốt.")  # con rắn
+
+    def fake_embed(texts, **kw):
+        out = []
+        for t in texts:
+            tl = t.lower()
+            prog = 1.0 if ("code" in tl or "lập trình" in tl or "học" in tl) else 0.0
+            snake = 1.0 if ("mồi" in tl or "siết" in tl or "nuốt" in tl) else 0.0
+            out.append([prog, snake] if (prog or snake) else [0.0, 0.0])
+        return out
+
+    monkeypatch.setattr(
+        wiki, "_page_vectors", lambda v, pages: fake_embed([wiki._emb_text(p) for p in pages])
+    )
+    monkeypatch.setattr("secondbrain.embeddings.embed", fake_embed)
+    wiki.autolink(tmp_path, apply=True, semantic=True, sem_threshold=0.5)
+    a = (tmp_path / "_Wiki" / "Note A.md").read_text(encoding="utf-8")
+    b = (tmp_path / "_Wiki" / "Note B.md").read_text(encoding="utf-8")
+    assert "[[Python]]" in a                         # ngữ cảnh lập trình → nối
+    assert "[[Python]]" not in b                     # ngữ cảnh con rắn → cổng chặn

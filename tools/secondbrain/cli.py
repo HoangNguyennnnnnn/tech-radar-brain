@@ -340,6 +340,26 @@ def wiki_lint(
     wiki.log_event(vault, "lint", f"{rep.total_pages} trang", detail)
 
 
+@wiki_app.command("autolink")
+def wiki_autolink(
+    apply: bool = typer.Option(
+        False, "--apply", help="Ghi link vào file (mặc định DRY-RUN, chỉ báo cáo)"
+    ),
+    semantic: bool = typer.Option(
+        False, "--semantic", help="Cổng ngữ nghĩa: chỉ nối khi ngữ cảnh gần nghĩa trang"
+    ),
+    threshold: float = typer.Option(0.35, "--threshold", help="Ngưỡng cosine cho cổng ngữ nghĩa"),
+) -> None:
+    """Quét cả vault: nhắc tên/alias trang nhưng chưa [[link]] → tự gắn (alias-aware, 0 LLM)."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    rep = wiki.autolink(vault, apply=apply, semantic=semantic, sem_threshold=threshold)
+    console.print(rep.to_text())
+    if not apply and rep.links_added:
+        console.print("\n[yellow]Đây là DRY-RUN. Chạy lại với --apply để ghi link.[/]")
+
+
 @wiki_app.command("dream")
 def wiki_dream(
     threshold: float = typer.Option(0.55, "--threshold", help="Ngưỡng cosine coi là liên kết yếu"),

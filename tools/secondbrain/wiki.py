@@ -292,6 +292,9 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     raw_notes = all_notes_outside_wiki(vault)
     # Link tới nguồn raw (ngoài _Wiki) là HỢP LỆ — chỉ broken nếu không tồn tại ở đâu cả.
     all_titles = titles | {n.title for n in raw_notes}
+    # Alias/viết tắt: link [[AI]] tới trang 'Artificial Intelligence' (alias/acronym) là HỢP LỆ
+    # — đúng cách Obsidian resolve alias. Tránh false-broken (Todo wiki_save: alias auto-link).
+    amap = _alias_map(pages)
     # Provenance audit (D2): URL nào ĐÃ capture (có note inbox với source: == URL đó).
     captured_urls = {str(n.meta.get("source", "")).strip() for n in raw_notes}
     captured_urls.discard("")
@@ -312,9 +315,13 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     for p in pages:
         link_targets = {t.split("|")[0].strip() for t in p.wikilinks}
         for t in link_targets:
-            if t in titles and t != p.title:
-                inbound[t] += 1
-            elif t not in all_titles:
+            # Quy về title chuẩn: trùng tên, hoặc khớp alias/acronym/ký-hiệu của 1 trang.
+            canon = t if t in titles else (amap.get(_norm_name(t)) or amap.get(_acronym(t)))
+            if canon in titles and canon != p.title:
+                inbound[canon] += 1                  # alias link vẫn tính inbound cho trang đích
+            elif t in all_titles:
+                pass                                 # link tới nguồn raw — hợp lệ
+            elif canon is None:
                 rep.broken_links.append(f"{p.title} → [[{t}]]")
                 broken_by[t] += 1
         if not p.meta.get("type") or not p.meta.get("updated"):
@@ -656,24 +663,28 @@ def write_page(
     page_type: str = "concept",
     tags: list[str] | None = None,
     status: str = "draft",
+    aliases: list[str] | None = None,
 ) -> dict:
     """Ghi/cập nhật 1 trang wiki + rebuild index. Dùng chung cho ingest & save_page.
 
-    KHÔNG gọi LLM. Trả {page, action}.
+    KHÔNG gọi LLM. Trả {page, action}. ``aliases`` (chuẩn Obsidian) → khớp link viết tắt/đồng nghĩa.
     """
     title = safe_title(title)
     page_file = wiki_dir(vault) / f"{title}.md"
     action = "updated" if page_file.exists() else "created"
+    meta = {
+        "type": page_type,
+        "tags": tags or [f"type/{page_type}"],
+        "sources": sources or [],
+        "updated": datetime.date.today().isoformat(),
+        "status": status,
+        "source_count": len(sources or []),
+    }
+    if aliases:
+        meta["aliases"] = list(dict.fromkeys(aliases))
     note = Note(
         path=page_file,
-        meta={
-            "type": page_type,
-            "tags": tags or [f"type/{page_type}"],
-            "sources": sources or [],
-            "updated": datetime.date.today().isoformat(),
-            "status": status,
-            "source_count": len(sources or []),
-        },
+        meta=meta,
         body=body if body.lstrip().startswith("#") else f"# {title}\n\n{body}",
     )
     save_note(note)
@@ -912,10 +923,14 @@ def ingest_folder(
 
 
 def save_page(
-    vault: str | Path, title: str, body: str, *, sources: list[str] | None = None
+    vault: str | Path, title: str, body: str, *,
+    sources: list[str] | None = None, aliases: list[str] | None = None,
 ) -> dict:
-    """Query → file back: lưu câu trả lời/phân tích thành trang wiki mới (compounding)."""
-    res = write_page(vault, title, body, sources=sources, page_type="note")
+    """Query → file back: lưu câu trả lời/phân tích thành trang wiki mới (compounding).
+
+    ``aliases``: tên đồng nghĩa/viết tắt (vd 'AI') → link [[AI]] tự quy về trang này (alias-aware).
+    """
+    res = write_page(vault, title, body, sources=sources, page_type="note", aliases=aliases)
     log_event(vault, "save", title, f"→ [[{title}]] ({res['action']})")
     return res
 
@@ -949,10 +964,16 @@ def check_links(vault: str | Path, body: str) -> dict:
     """
     import difflib
 
-    wiki_titles = sorted(p.title for p in iter_wiki_pages(vault))
+    pages = list(iter_wiki_pages(vault))
+    wiki_titles = sorted(p.title for p in pages)
     valid = set(wiki_titles) | {n.title for n in all_notes_outside_wiki(vault)}
+    amap = _alias_map(pages)        # alias/acronym/ký-hiệu → title: [[AI]] không bị tính broken
+
+    def _resolvable(t: str) -> bool:
+        return t in valid or _norm_name(t) in amap or bool(_acronym(t)) and _acronym(t) in amap
+
     targets = {m.split("|")[0].strip() for m in re.findall(r"\[\[([^\]]+)\]\]", body)}
-    broken = sorted(t for t in targets if t and t not in valid)
+    broken = sorted(t for t in targets if t and not _resolvable(t))
     suggestions = {
         t: near
         for t in broken
@@ -967,24 +988,96 @@ def _norm_text(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
+def _norm_name(s: str) -> str:
+    """Chuẩn hoá TÊN để khớp mờ: '&'→'and', bỏ dấu nháy/chấm ('A.I.'→'ai'), bỏ dấu câu, gộp space.
+
+    Giữ chữ Unicode (tiếng Việt) + chữ số. Dùng cho fuzzy-match viết tắt + ký hiệu (Todo wiki_save).
+    """
+    s = (s or "").lower().replace("&", " and ")
+    s = re.sub(r"['.’]", "", s)                 # A.I. → ai ; don't → dont
+    s = re.sub(r"[^\w\s]", " ", s).replace("_", " ")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _acronym(s: str) -> str:
+    """Acronym chữ đầu mỗi từ nếu ≥2 từ ('Artificial Intelligence'→'ai', 'RAG'→'')."""
+    words = re.findall(r"[^\W_]+", (s or "").lower())
+    return "".join(w[0] for w in words) if len(words) >= 2 else ""
+
+
+def _page_aliases(meta: dict) -> list[str]:
+    """Đọc `aliases:`/`alias:` (chuẩn Obsidian) từ frontmatter — list hoặc chuỗi đơn."""
+    a = meta.get("aliases", meta.get("alias")) or []
+    if isinstance(a, str):
+        a = [a]
+    return [str(x).strip() for x in a if str(x).strip()]
+
+
+def _name_variants(title: str, aliases: list[str]) -> set[str]:
+    """Tập 'tên chuẩn hoá' khớp 1 trang: norm(title)+norm(alias) + acronym của chúng."""
+    out: set[str] = set()
+    for n in (title, *aliases):
+        if nn := _norm_name(n):
+            out.add(nn)
+        if ac := _acronym(n):
+            out.add(ac)
+    return out
+
+
+def _alias_map(pages: list[Note]) -> dict[str, str]:
+    """norm-variant (title/alias/acronym) → title trang. Khớp link/alias O(1), 0 LLM.
+
+    Trang đầu tiên chiếm 1 variant (setdefault) → ổn định khi acronym trùng (vd 2 trang cùng 'ai').
+    """
+    m: dict[str, str] = {}
+    for p in pages:
+        for v in _name_variants(p.title, _page_aliases(p.meta)):
+            m.setdefault(v, p.title)
+    return m
+
+
+def resolve_link_target(
+    vault: str | Path, name: str, *, pages: list[Note] | None = None, fuzzy: float = 0.9
+) -> str | None:
+    """Tên bất kỳ (title/alias/viết tắt/ký hiệu) → title trang ĐÃ CÓ, hoặc None. 0 LLM.
+
+    Thứ tự: (1) trùng title chính xác → (2) khớp alias/acronym/ký-hiệu đã chuẩn hoá →
+    (3) fuzzy difflib trên title chuẩn hoá (≥ ``fuzzy``). Nền cho dedup + link alias kiểu Obsidian.
+    """
+    import difflib
+
+    pages = list(iter_wiki_pages(vault)) if pages is None else pages
+    by_title = {p.title for p in pages}
+    name_s = safe_title(name)
+    if name_s in by_title:
+        return name_s
+    amap = _alias_map(pages)
+    for cand in (_norm_name(name), _acronym(name)):
+        if cand and cand in amap:
+            return amap[cand]
+    norm_to_title = {_norm_name(p.title): p.title for p in pages}
+    near = difflib.get_close_matches(_norm_name(name), list(norm_to_title), n=1, cutoff=fuzzy)
+    return norm_to_title[near[0]] if near else None
+
+
 def resolve_action(vault: str | Path, title: str, *, body: str = "") -> dict:
     """Quyết định ADD / UPDATE / NOOP cho 1 concept (Mem0-style), 0 LLM.
 
     - Trùng tên (sau safe_title): NOOP nếu nội dung mới đã nằm trong trang cũ, ngược lại UPDATE.
-    - Tên rất giống trang đã có (difflib ≥ 0.9): UPDATE vào trang đó → tránh tách đôi 1 khái niệm.
+    - Khớp mờ trang đã có (alias / viết tắt 'AI'↔'Artificial Intelligence' / ký hiệu '&'↔'and' /
+      difflib ≥ 0.9): UPDATE vào trang đó → tránh tách đôi 1 khái niệm thành trang trùng.
     - Còn lại: ADD. Trả {"action", "target"} với target = trang đích khi UPDATE.
     """
-    import difflib
-
+    pages = list(iter_wiki_pages(vault))
+    by_title = {p.title: p for p in pages}
     title_s = safe_title(title)
-    by_title = {p.title: p for p in iter_wiki_pages(vault)}
     if title_s in by_title:
         if body and _norm_text(body) in _norm_text(by_title[title_s].body):
             return {"action": "noop", "target": title_s}
         return {"action": "update", "target": title_s}
-    near = difflib.get_close_matches(title_s, list(by_title), n=1, cutoff=0.9)
-    if near:
-        return {"action": "update", "target": near[0]}
+    target = resolve_link_target(vault, title, pages=pages)
+    if target:
+        return {"action": "update", "target": target}
     return {"action": "add", "target": title_s}
 
 
@@ -1141,6 +1234,159 @@ def evolve_neighbors(
         rebuild_index(vault)
         log_event(vault, "evolve", title, f"→ nối {', '.join(linked)}")
     return linked
+
+
+@dataclass
+class AutolinkReport:
+    """Kết quả quét-cả-vault gắn wikilink cho 'nhắc tên trang nhưng chưa link' (alias-aware)."""
+
+    scanned: int = 0
+    links_added: int = 0
+    applied: bool = False
+    by_page: dict[str, list[str]] = field(default_factory=dict)
+
+    def to_text(self) -> str:
+        mode = "ĐÃ GHI" if self.applied else "DRY-RUN (chưa ghi, thêm --apply để ghi)"
+        head = f"🔗 Autolink — {mode}: {self.links_added} link trên {len(self.by_page)} trang " \
+               f"(quét {self.scanned})"
+        lines = [head]
+        for page, items in sorted(self.by_page.items()):
+            lines.append(f"\n  ▸ {page}")
+            lines.extend(f"      {it}" for it in items)
+        return "\n".join(lines)
+
+
+def _autolink_segment(
+    seg: str, surfaces: list[str], surface_map: dict[str, str],
+    linked: set[str], added: list[str], confirm=None,
+) -> str:
+    """Gắn `[[link]]` cho lần-nhắc-ĐẦU của mỗi trang trong 1 đoạn prose (đã tách code/link sẵn).
+
+    Thu mọi match, chọn KHÔNG chồng lấn (trái→phải, ưu tiên surface dài: 'Knowledge Graph' trước
+    'Graph'), mỗi trang đích link đúng 1 lần/trang. Giữ nguyên chữ gốc qua nhãn `[[Canon|chữ gốc]]`.
+    ``confirm(canon, ctx)``: cổng tuỳ chọn — chỉ nối nếu ngữ cảnh đủ gần nghĩa trang đích.
+    """
+    matches = []
+    for surf in surfaces:
+        canon = surface_map[surf]
+        if canon in linked:
+            continue
+        m = re.search(rf"\b{re.escape(surf)}\b", seg, re.IGNORECASE)
+        if not m:
+            continue
+        if confirm is not None and not confirm(canon, seg):   # cổng ngữ nghĩa
+            continue
+        matches.append((m.start(), m.end(), canon, seg[m.start():m.end()]))
+    matches.sort(key=lambda x: (x[0], -(x[1] - x[0])))
+    out: list[str] = []
+    cursor = 0
+    for start, end, canon, matched in matches:
+        if start < cursor or canon in linked:        # chồng lấn / đã link ở match trước
+            continue
+        out.append(seg[cursor:start])
+        out.append(f"[[{canon}]]" if matched == canon else f"[[{canon}|{matched}]]")
+        cursor = end
+        linked.add(canon)
+        added.append(f"{matched} → [[{canon}]]")
+    out.append(seg[cursor:])
+    return "".join(out)
+
+
+def _autolink_body(
+    page: Note, surfaces: list[str], surface_map: dict[str, str], confirm=None
+) -> tuple[str, list]:
+    """Quét thân 1 trang, gắn link cho mention chưa nối. Bỏ qua code/heading/callout/link sẵn."""
+    linked = {
+        surface_map.get(t.split("|")[0].strip().lower(), t.split("|")[0].strip())
+        for t in page.wikilinks
+    }
+    linked.add(page.title)                            # không tự-link chính mình
+    added: list[str] = []
+    out_lines: list[str] = []
+    in_fence = False
+    for line in page.body.split("\n"):
+        stripped = line.lstrip()
+        if stripped.startswith("```"):
+            in_fence = not in_fence
+            out_lines.append(line)
+            continue
+        if in_fence or stripped.startswith(("#", ">", "|")):   # code/heading/callout/bảng
+            out_lines.append(line)
+            continue
+        # Bảo vệ [[link]] sẵn và `inline code` — chỉ sửa các đoạn xen giữa.
+        parts = re.split(r"(\[\[[^\]]*\]\]|`[^`]*`)", line)
+        for i in range(0, len(parts), 2):
+            parts[i] = _autolink_segment(parts[i], surfaces, surface_map, linked, added, confirm)
+        out_lines.append("".join(parts))
+    return "\n".join(out_lines), added
+
+
+def _semantic_confirm(vault: str | Path, pages: list[Note], threshold: float):
+    """Trả callback ``confirm(canon, ctx)`` dựa cosine(ngữ cảnh, vector trang); None nếu offline.
+
+    'Chuẩn hơn' min_len thuần từ vựng: chỉ nối khi CÂU chứa mention thật sự gần nghĩa trang — chặn
+    đồng âm khác nghĩa (vd 'Python' con rắn vs ngôn ngữ). 0 LLM (embedding cục bộ), cache ngữ cảnh.
+    """
+    from . import embeddings
+
+    try:
+        vecs = _page_vectors(vault, pages)
+    except Exception:  # noqa: BLE001 — offline / no model → bỏ cổng, quay về thuần từ vựng
+        return None
+    title_vec = {p.title: vecs[i] for i, p in enumerate(pages)}
+    ctx_cache: dict[str, list[float]] = {}
+
+    def confirm(canon: str, ctx: str) -> bool:
+        tv = title_vec.get(canon)
+        if tv is None:
+            return True
+        cv = ctx_cache.get(ctx)
+        if cv is None:
+            cv = embeddings.embed([ctx])[0]
+            ctx_cache[ctx] = cv
+        return embeddings.cosine(cv, tv) >= threshold
+
+    return confirm
+
+
+def autolink(
+    vault: str | Path, *, apply: bool = False, min_len: int = 4,
+    semantic: bool = False, sem_threshold: float = 0.35,
+) -> AutolinkReport:
+    """Quét CẢ vault: chỗ nào nhắc tên/alias 1 trang mà chưa `[[link]]` → tự gắn (alias-aware).
+
+    Bổ trợ `evolve_neighbors` (nối theo cosine) bằng nối theo **mention thực sự**. Mặc định DRY-RUN:
+    chỉ báo cáo; `apply=True` mới ghi. An toàn: lần-nhắc-đầu, bỏ qua code/heading/link-sẵn.
+
+    ``semantic=True``: bật **cổng ngữ nghĩa** — chỉ nối khi ngữ cảnh đủ gần nghĩa trang đích (chống
+    đồng âm). Chính xác hơn nhưng cần model embedding; offline → tự bỏ cổng.
+    """
+    pages = list(iter_wiki_pages(vault))
+    surface_map: dict[str, str] = {}
+    for p in pages:
+        for name in (p.title, *_page_aliases(p.meta)):
+            # ≥ min_len (4): tránh nối nhầm từ ngắn (vd 'ai' tiếng Việt = đại từ).
+            # Alias/acronym ngắn vẫn được resolve_action/check_links lo (dedup + validate link).
+            key = name.replace("_", " ").lower()
+            if len(key) >= min_len:
+                surface_map.setdefault(key, p.title)
+    surfaces = sorted(surface_map, key=len, reverse=True)   # dài trước để khớp cụm trước từ đơn
+    confirm = _semantic_confirm(vault, pages, sem_threshold) if semantic else None
+    rep = AutolinkReport(scanned=len(pages), applied=apply)
+    for p in pages:
+        new_body, added = _autolink_body(p, surfaces, surface_map, confirm)
+        if not added:
+            continue
+        rep.by_page[p.title] = added
+        rep.links_added += len(added)
+        if apply:
+            meta = dict(p.meta)
+            meta["updated"] = datetime.date.today().isoformat()
+            save_note(Note(path=p.path, meta=meta, body=new_body))
+    if apply and rep.links_added:
+        rebuild_index(vault)
+        log_event(vault, "autolink", f"{rep.links_added} link", f"trên {len(rep.by_page)} trang")
+    return rep
 
 
 def query_context(

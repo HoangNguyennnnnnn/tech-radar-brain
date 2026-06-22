@@ -1,7 +1,7 @@
-# Tech-Radar nền ($0): mỗi sáng hút tin công nghệ/AI (RSS) → Gemini tổng hợp 'Brief cơ hội'.
+# Tech-Radar nền ($0): mỗi sáng hút tin công nghệ/AI SÁT NGÀY (RSS, lọc 7 ngày) → Gemini phân
+# tích sâu mỗi tin (loại/tóm tắt/phân tích/cơ hội) + tự nối wikilink giữa tin + bảng nổi cộm.
 # KÍCH HOẠT cần: (1) repo có remote trên GitHub, (2) thêm Secret GEMINI_API_KEY
 #   (Settings → Secrets and variables → Actions → New repository secret).
-# Tin thô vào 00_Inbox (gitignored, tạm trong runner); chỉ Brief + index/log + ledger được commit.
 name: tech-radar
 
 on:
@@ -35,7 +35,7 @@ jobs:
           SB_LLM_MODEL: gemini/gemini-2.5-flash
           SB_VAULT_PATH: radar-vault         # vault RIÊNG — không lẫn vault kiến thức cá nhân
         run: |
-          uv run sb radar crawl --max 15 --enrich
+          uv run sb radar crawl --max 12 --enrich --days 7
           uv run sb radar notes --limit 12
           uv run sb wiki index
 

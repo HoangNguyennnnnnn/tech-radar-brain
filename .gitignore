@@ -52,6 +52,10 @@ vault/.obsidian/graph.json
 vault/.smart-env/
 # data.json của plugin hay chứa khoá (vd local-rest-api API key) → KHÔNG commit
 vault/.obsidian/plugins/*/data.json
+# radar-vault (bot): state máy biến động liên tục → KHÔNG version
+radar-vault/.obsidian/workspace*.json
+radar-vault/.obsidian/cache/
+radar-vault/.obsidian/graph.json
 .trash/
 
 # ── Vault RAW — nguồn cá nhân (dữ liệu thật). KHÔNG version control. ─

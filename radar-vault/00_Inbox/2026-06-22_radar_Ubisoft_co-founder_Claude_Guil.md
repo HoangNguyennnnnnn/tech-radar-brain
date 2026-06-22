@@ -103,7 +103,7 @@ TechCrunch Desktop Logo TechCrunch Mobile Logo
  11:34 AM PDT · June 21, 2026 
  
  
- Image Credits: Bloomberg / Getty Images 
+ Image Credits: Nathan Laine/Bloomberg / Getty Images 
  Anthony Ha 
  
  
@@ -116,16 +116,14 @@ TechCrunch Desktop Logo TechCrunch Mobile Logo
  
  Guillemot founded Ubisoft with his four brothers in 1986. Since then, the company has published the Assassin’s Creed, Far Cry, Prince of Persia, and Tom Clancy video game franchises, as well as many other titles. The family retains control of Ubisoft, and Guillemot’s brother Yves is still CEO. 
  Guillemot was also chairman of Guillemot Corp., which makes gaming and audio accessories. 
- “Ubisoft was deeply saddened to learn of the death of Claude Guillemot, co-founder of the group and chairman of Guillemot Corp., in an accident,” Ubisoft said in a statement. “Our thoughts are with his family and loved ones during this difficult time. No further statements will be made at this time.”” 
+ “Ubisoft was deeply saddened to learn of the death of Claude Guillemot, co-founder of the group and chairman of Guillemot Corp., in an accident,” Ubisoft said in a statement. “Our thoughts are with his family and loved ones during this difficult time. No further statements will be made at this time.” 
  
  Topics 
- claude guillemot , Gaming , Media & Entertainment , ubisoft 
+ claude guillemot , Gaming , In Brief , Media & Entertainment , ubisoft 
  
  
  
  
  
  June 18 
- Los Angeles 
- 
- Get an
+

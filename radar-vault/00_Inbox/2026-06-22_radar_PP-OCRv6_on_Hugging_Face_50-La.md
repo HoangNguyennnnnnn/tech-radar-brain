@@ -7,7 +7,7 @@ source: https://huggingface.co/blog/PaddlePaddle/pp-ocrv6
 published: "Mon, 22 Jun 2026 13:18:56 GMT"
 ---
 
-# PP\-OCRv6 on Hugging Face: 50\-Language OCR from 1\.5M to 34\.5M Parameters
+# PP-OCRv6 on Hugging Face: 50-Language OCR from 1.5M to 34.5M Parameters
 
 > Nguồn: https://huggingface.co/blog/PaddlePaddle/pp-ocrv6 · 📅 Mon, 22 Jun 2026 13:18:56 GMT
 
@@ -61,10 +61,15 @@ Hugging Face
  June 22, 2026 
  
  
- Upvote 1 
+ Upvote 8 
  
  
  
+ 
+ 
+ 
+ 
+ +2 
  
  
  
@@ -104,6 +109,13 @@ Hugging Face
  PaddlePaddle 
  
  
+ leo-q8 leo-q8 Follow 
+ 
+ 
+ 
+ PaddlePaddle 
+ 
+ 
  yubo zhangyubo0722 Follow 
  
  
@@ -111,7 +123,7 @@ Hugging Face
  PaddlePaddle 
  
  
- leo-q8 leo-q8 Follow 
+ Yi Liu michaelowenliu Follow 
  
  
  
@@ -142,6 +154,4 @@ Hugging Face
  
  On PaddleOCR’s official in-house multi-scenario OCR benchmarks, PP-OCRv6_medium reaches 86.2% detection Hmean and 83.2% recognition accuracy . Compared with PP-OCRv5_server, it improves text detection by +4.6 percentage points and text recognition by +5.1 percentage points . 
  
- PP-OCRv6 focuses on a practical OCR need: producing accurate, structured text outputs with small models and flexible deployment options. For a deeper discussion of why specialized OCR models remain useful in the VLM era, see our previous blog: PP-OCRv5 on Hugging Face: A Specialized Approach to OCR . 
- What’s new in PP-OCRv6 
- PP-OCRv6 introduces archite
+ PP-OCRv6 focuses on a practical OCR need: producing accurate, structured text outputs with small models and flexible deployment options. For a deeper discussion of why specialized OCR models remain useful in the VLM era, see our previous blog: PP-OCRv5 on Hugging Face: A Specialized App

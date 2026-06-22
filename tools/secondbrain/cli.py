@@ -205,19 +205,21 @@ def radar_crawl(
     feeds_file: str = typer.Option("", "--feeds", help="File feed (1 URL/dòng); rỗng = mặc định"),
     no_dedup: bool = typer.Option(False, "--no-dedup", help="Bỏ ledger, nạp lại cả tin cũ"),
     enrich: bool = typer.Option(False, "--enrich", help="Tin thiếu nội dung → fetch bài báo"),
+    days: int = typer.Option(7, "--days", help="Chỉ giữ tin đăng trong N ngày (0 = không lọc)"),
 ) -> None:
-    """Hút tin công nghệ/AI từ RSS feeds → 00_Inbox (tin mới, 0 LLM, chống lặp)."""
+    """Hút tin công nghệ/AI từ RSS feeds → 00_Inbox (tin MỚI, sát ngày, 0 LLM, chống lặp)."""
     from . import radar
 
     vault = get_settings().vault_path
     feeds = radar.load_feeds(feeds_file or None)
     with console.status(f"Đang quét {len(feeds)} feed..."):
         rep = radar.crawl(
-            vault, feeds=feeds, max_items=max_items, dedup=not no_dedup, enrich=enrich
+            vault, feeds=feeds, max_items=max_items, dedup=not no_dedup,
+            enrich=enrich, days=days or None,
         )
     console.print(
         f"[green]✓ {rep.new_items} tin mới[/] · bỏ qua {rep.skipped} (đã thấy) · "
-        f"{rep.failed_feeds}/{rep.feeds} feed lỗi"
+        f"{rep.stale} cũ (>{days}d) · {rep.failed_feeds}/{rep.feeds} feed lỗi"
     )
     for t in rep.titles[:15]:
         console.print(f"  • {t}")
@@ -255,7 +257,8 @@ def radar_notes(
         console.print(f"[yellow]{res['error']}[/]")
         raise typer.Exit(1)
     tag = {"llm": "có phân tích Gemini", "raw": "note thô (chưa có key/quota)"}[res["mode"]]
-    console.print(f"[green]✓ {res['notes']} note[/] ({tag})")
+    extra = f" · {res['hubs']} hub chủ đề · {res['linked']} link" if res["mode"] == "llm" else ""
+    console.print(f"[green]✓ {res['notes']} note[/] ({tag}){extra}")
     for t in res["titles"][:15]:
         console.print(f"  • {t}")
 

@@ -31,3 +31,6 @@
 
 ## [2026-06-22] evolve | Radar — Inside_the_worlds_deepest_and_longest_subsea_road_
 → nối Radar — The_Download_record-breaking_subsea_tunnels_and_fl
+
+## [2026-06-22] radar | 12 note
+→ mode=llm · 32 hub chủ đề

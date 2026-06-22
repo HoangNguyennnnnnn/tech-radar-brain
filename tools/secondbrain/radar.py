@@ -14,10 +14,34 @@ from __future__ import annotations
 import json
 import logging
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import UTC, date, datetime, timedelta
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 logger = logging.getLogger("secondbrain.radar")
+
+# Mốc "rất cũ" để tin KHÔNG đọc được ngày tháng xếp xuống cuối khi sort theo ngày.
+_MIN_DT = datetime.min.replace(tzinfo=UTC)
+
+
+def _parse_pub(s: str) -> datetime | None:
+    """Ngày đăng (RFC822 'Mon, 22 Jun 2026 14:00:00 +0200' hoặc ISO) → datetime UTC. Lỗi → None."""
+    s = (s or "").strip().strip('"')
+    if not s:
+        return None
+    dt: datetime | None = None
+    try:
+        dt = parsedate_to_datetime(s)              # RFC822/2822 (đa số RSS/Atom)
+    except (TypeError, ValueError, IndexError):
+        try:
+            dt = datetime.fromisoformat(s.replace("Z", "+00:00"))   # ISO 8601 dự phòng
+        except ValueError:
+            return None
+    if dt is None:
+        return None
+    if dt.tzinfo is None:                          # naive → coi như UTC
+        dt = dt.replace(tzinfo=UTC)
+    return dt.astimezone(UTC)
 
 # Feed RSS/Atom MIỄN PHÍ, chất lượng cao — công nghệ tổng hợp + AI + nghiên cứu.
 # Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL mỗi dòng) cho crawl().
@@ -69,6 +93,7 @@ class RadarReport:
     feeds: int = 0
     new_items: int = 0
     skipped: int = 0           # đã thấy trước đó (dedup)
+    stale: int = 0             # quá cũ so với --days (lọc tin lỗi thời)
     failed_feeds: int = 0
     titles: list[str] = field(default_factory=list)
 
@@ -76,8 +101,13 @@ class RadarReport:
 def crawl(
     vault: str | Path, *, feeds: list[str] | None = None,
     max_items: int = 15, dedup: bool = True, enrich: bool = False, enrich_min: int = 200,
+    days: int | None = None,
 ) -> RadarReport:
     """Fetch feeds → lưu tin MỚI vào 00_Inbox (tag `radar`). 0 LLM. Dedup theo link đã thấy.
+
+    ``days``: chỉ giữ tin đăng trong N ngày gần đây (crawl SÁT NGÀY, bỏ tin lỗi thời evergreen
+    mà feed kẹp vào). Tin không đọc được ngày → vẫn giữ. ``None``/≤0 = không lọc.
+    Mỗi feed lấy tin MỚI NHẤT trước (sort theo ngày đăng) rồi mới cắt ``max_items``.
 
     ``enrich``: feed nào tóm tắt < ``enrich_min`` ký tự (HN/HF chỉ có tiêu đề) → tự fetch bài báo
     lấy nội dung thật. Graceful: paywall/timeout/chặn → giữ tóm tắt gốc, không sập.
@@ -86,6 +116,7 @@ def crawl(
 
     feeds = feeds if feeds is not None else list(DEFAULT_FEEDS)
     seen = _load_seen(vault) if dedup else set()
+    cutoff = datetime.now(UTC) - timedelta(days=days) if days and days > 0 else None
     rep = RadarReport(feeds=len(feeds))
     for feed_url in feeds:
         try:
@@ -94,11 +125,20 @@ def crawl(
             logger.warning(f"radar feed lỗi {feed_url}: {e}")
             rep.failed_feeds += 1
             continue
-        for item in capture._parse_feed(xml_text)[:max_items]:
+        items = capture._parse_feed(xml_text)
+        items.sort(key=lambda it: _parse_pub(it.get("published", "")) or _MIN_DT, reverse=True)
+        kept = 0
+        for item in items:
+            if kept >= max_items:
+                break
             link = item.get("link") or ""
             key = link or item["title"]
             if dedup and key in seen:
                 rep.skipped += 1
+                continue
+            pub_dt = _parse_pub(item.get("published", ""))
+            if cutoff and pub_dt and pub_dt < cutoff:        # tin quá cũ → bỏ (giữ tin sát ngày)
+                rep.stale += 1
                 continue
             _, summary = capture._strip_html(item.get("summary", ""))
             if enrich and len(summary) < enrich_min and link.startswith("http"):
@@ -120,32 +160,41 @@ def crawl(
             seen.add(key)
             rep.new_items += 1
             rep.titles.append(item["title"])
+            kept += 1
     if dedup:
         _save_seen(vault, seen)
     return rep
 
 
 def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
-    """Tin radar mới nhất (theo mtime) → dict {title, summary, source, published}. 0 LLM."""
+    """Tin radar MỚI NHẤT theo NGÀY ĐĂNG → dict {title, summary, source, published}. 0 LLM.
+
+    Sort theo ngày đăng (không phải mtime) → note luôn ưu tiên tin sát ngày; tin lỗi thời
+    còn sót trong inbox bị đẩy xuống cuối, rơi khỏi ``limit``.
+    """
     import frontmatter
 
     inbox = Path(vault) / "00_Inbox"
-    files = sorted(inbox.glob("*_radar_*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
     out: list[dict] = []
-    for f in files[:limit]:
+    for f in inbox.glob("*_radar_*.md"):
         post = frontmatter.load(f)
         lines = post.content.splitlines()
         title = next((ln.lstrip("# ").strip() for ln in lines if ln.strip()), f.stem)
         prose = "\n".join(
             ln for ln in lines if ln.strip() and not ln.lstrip().startswith(("#", ">"))
         ).strip()
+        pub = str(post.get("published", ""))
         out.append({
             "title": title,
             "summary": prose[:800],
             "source": str(post.get("source", "")),
-            "published": str(post.get("published", "")),
+            "published": pub,
+            "_dt": _parse_pub(pub) or datetime.fromtimestamp(f.stat().st_mtime, tz=UTC),
         })
-    return out
+    out.sort(key=lambda r: r["_dt"], reverse=True)
+    for r in out:
+        r.pop("_dt", None)
+    return out[:limit]
 
 
 _BRIEF_PROMPT = """Bạn là nhà phân tích cơ hội công nghệ. Dưới đây là tin công nghệ/AI mới nhất \
@@ -194,67 +243,98 @@ def synthesize_brief(vault: str | Path, *, limit: int = 40) -> dict:
     return {"title": title, "items": len(recs), "mode": mode, "action": res.get("action")}
 
 
-_NOTES_PROMPT = """Bạn là biên tập viên công nghệ người Việt. Dưới đây là các tin (đánh số), \
-phần lớn bằng tiếng Anh. Với MỖI tin, viết ĐÚNG 1 DÒNG bằng TIẾNG VIỆT theo mẫu (3 phần, \
-ngăn bằng dấu '||', GIỮ NGUYÊN nhãn):
-<số>| TÓM TẮT: <2–3 câu tiếng Việt tóm tắt bài báo, trung thực> || VẤN ĐỀ: <nỗi đau/khoảng \
-trống tin hé lộ> || Ý TƯỞNG: <một ý tưởng kinh doanh/sản phẩm cụ thể cho cá nhân hoặc đội nhỏ>
-Chỉ dựa trên tin, KHÔNG bịa số liệu/tên riêng. Mỗi tin đúng 1 dòng, không thêm dòng nào khác.
+_NOTES_PROMPT = """Bạn là nhà phân tích công nghệ người Việt. Phân tích theo phương pháp TÍN HIỆU, \
+viết SÂU và CỤ THỂ — KHÔNG ép mọi tin thành ý tưởng kinh doanh (nhiều tin chỉ là thông tin).
+
+Dưới đây là các tin (đánh số). Với MỖI tin, xuất 1 KHỐI bằng TIẾNG VIỆT, mở đầu bằng '### <số>', \
+mỗi nhãn 1 dòng, GIỮ NGUYÊN nhãn:
+
+### <số>
+LOẠI: <thông tin|vấn đề|xu hướng|cơ hội>
+TÓM TẮT: <2–3 câu thuật lại tin, trung thực>
+PHÂN TÍCH: <4–6 câu đào sâu: bối cảnh, vì sao quan trọng, hệ quả/tác động, ai hưởng lợi hay chịu \
+thiệt, điểm đáng theo dõi tiếp>
+CHỦ ĐỀ: <1–3 chủ đề ngắn, phân tách bằng dấu phẩy; TÁI DÙNG giữa các tin cùng mảng>
+LIÊN QUAN: <số thứ tự các tin KHÁC liên quan, vd '2, 5'; không có thì ghi '—'>
+CƠ HỘI: <ý tưởng kinh doanh/sản phẩm cụ thể CHỈ khi LOẠI=cơ hội; nếu không ghi '—'>
+
+Chỉ dựa trên tin, KHÔNG bịa số liệu/tên riêng. Đủ 6 nhãn cho mỗi tin.
 
 {digest}
 """
 
-_FIELDS = (("TÓM TẮT", "summary"), ("VẤN ĐỀ", "problem"), ("Ý TƯỞNG", "idea"))
+_KINDS = {"thông tin", "vấn đề", "xu hướng", "cơ hội"}
+_EMPTY = {"", "—", "-", "–", "none", "n/a", "không", "không có"}
+_LABEL_KEY = {
+    "LOẠI": "kind", "TÓM TẮT": "summary", "PHÂN TÍCH": "analysis",
+    "CHỦ ĐỀ": "topics", "LIÊN QUAN": "related", "CƠ HỘI": "idea",
+}
 
 
-def _parse_note_analyses(text: str) -> dict[int, dict[str, str]]:
-    """Tách output LLM '<số>| TÓM TẮT:.. || VẤN ĐỀ:.. || Ý TƯỞNG:..' → {index: {field: text}}.
+def _parse_note_analyses(text: str) -> dict[int, dict]:
+    """Tách output LLM dạng khối '### <số>\\nLOẠI:..\\nPHÂN TÍCH:..' → {index: {kind,analysis,...}}.
 
-    Linh hoạt: chấp nhận thiếu nhãn (gán theo thứ tự) và dấu phân cách đầu dòng khác nhau.
+    Trích từng nhãn tới nhãn kế (giá trị nhiều dòng OK). ``topics``/``related`` → list,
+    ``idea`` rỗng/'—' → "" (tin không có cơ hội). ``kind`` chuẩn hoá về 1 trong _KINDS.
     """
     import re
 
-    out: dict[int, dict[str, str]] = {}
-    for line in text.splitlines():
-        m = re.match(r"\s*(\d+)\s*[|.)\-:]\s*(.+)", line)
-        if not m:
+    labels = "|".join(map(re.escape, _LABEL_KEY))
+    out: dict[int, dict] = {}
+    block_re = re.compile(
+        r"(?ms)^\s*#{0,3}\s*(\d+)\s*[).:]?\s*\n(.*?)(?=^\s*#{0,3}\s*\d+\s*[).:]?\s*\n|\Z)"
+    )
+    field_re = re.compile(rf"(?ms)^\s*({labels})\s*[:：]\s*(.*?)(?=^\s*(?:{labels})\s*[:：]|\Z)")
+    for bm in block_re.finditer(text):
+        raw: dict[str, str] = {}
+        for fm in field_re.finditer(bm.group(2)):
+            raw[_LABEL_KEY[fm.group(1)]] = " ".join(fm.group(2).split())   # gộp xuống dòng
+        if not raw:
             continue
-        parts = [p.strip() for p in m.group(2).split("||") if p.strip()]
-        rec: dict[str, str] = {}
-        for j, part in enumerate(parts):
-            key = _FIELDS[j][1] if j < len(_FIELDS) else None
-            for label, fkey in _FIELDS:           # nhãn tường minh thắng thứ tự
-                mm = re.match(rf"\s*{label}\s*[:：]\s*(.+)", part, re.IGNORECASE)
-                if mm:
-                    key, part = fkey, mm.group(1).strip()
-                    break
-            if key:
-                rec[key] = part
-        if rec:
-            out[int(m.group(1))] = rec
+        kind = next((k for k in _KINDS if k in raw.get("kind", "").lower()), "thông tin")
+        idea = raw.get("idea", "").strip()
+        topics = [t.strip() for t in re.split(r"[,;/]", raw.get("topics", "")) if t.strip()]
+        out[int(bm.group(1))] = {
+            "kind": kind,
+            "summary": raw.get("summary", "").strip(),
+            "analysis": raw.get("analysis", "").strip(),
+            "topics": topics[:3],
+            "related": [int(x) for x in re.findall(r"\d+", raw.get("related", ""))][:5],
+            "idea": "" if idea.lower() in _EMPTY else idea,
+        }
     return out
 
 
-def _render_note(rec: dict, analysis: dict[str, str] | None, today: str) -> str:
+_KIND_BADGE = {
+    "thông tin": "📄 Thông tin", "vấn đề": "⚠️ Vấn đề",
+    "xu hướng": "📈 Xu hướng", "cơ hội": "💡 Cơ hội",
+}
+
+
+def _theme_title(topic: str) -> str:
+    """Tên trang hub chủ đề (cũng là đích `[[wikilink]]`)."""
+    from . import wiki
+
+    return wiki.safe_title(f"Chủ đề — {topic.strip()}")
+
+
+def _render_note(
+    rec: dict, analysis: dict | None, today: str, related: list[str] | None = None,
+) -> str:
     src, pub = rec["source"], rec["published"]
-    analysis = analysis or {}
-    summary = analysis.get("summary") or rec["summary"] or (
+    a = analysis or {}
+    related = related or []
+    summary = a.get("summary") or rec["summary"] or (
         "_(feed không kèm tóm tắt — mở link nguồn để đọc đầy đủ)_"
     )
-    problem, idea = analysis.get("problem", "").strip(), analysis.get("idea", "").strip()
-    if problem or idea:
-        block = []
-        if problem:
-            block.append(f"**🎯 Vấn đề / nỗi đau:** {problem}")
-        if idea:
-            block.append(f"**💡 Ý tưởng kinh doanh:** {idea}")
-        analysis_md = "\n\n".join(block)
-    else:
-        analysis_md = "_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy lại `sb radar notes`)_"
+    kind = a.get("kind") or "thông tin"
+    deep = a.get("analysis", "").strip()
+    idea = a.get("idea", "").strip()
+    topics = a.get("topics") or []
     lines = [
         "---",
         "type: note",
-        "tags: [type/radar, domain/tech]",
+        f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}]",
         f"source: {src}",
         f'published: "{pub}"' if pub else "published:",
         f"updated: {today}",
@@ -263,17 +343,92 @@ def _render_note(rec: dict, analysis: dict[str, str] | None, today: str) -> str:
         "",
         f"# {rec['title']}",
         "",
-        f"> 📰 [Nguồn]({src})" + (f" · 📅 Đăng: {pub}" if pub else ""),
+        f"> 📰 [Nguồn]({src})" + (f" · 📅 Đăng: {pub}" if pub else "")
+        + f" · {_KIND_BADGE.get(kind, '📄 Thông tin')}",
         "",
-        "## Tóm tắt bài báo",
+        "## Tóm tắt",
         "",
         summary,
-        "",
-        "## Vấn đề & ý tưởng kinh doanh",
-        "",
-        analysis_md,
     ]
+    if deep:                               # phần phân tích SÂU — phần thịt của note
+        lines += ["", "## Phân tích", "", deep]
+    if idea and kind == "cơ hội":          # CHỈ tin 'cơ hội' mới gắn ý tưởng KD
+        lines += ["", "## 💡 Cơ hội kinh doanh", "", idea]
+    if not analysis:
+        lines += ["", "_(chưa phân tích — cần GEMINI_API_KEY hợp lệ rồi chạy `sb radar notes`)_"]
+    if related:                            # wikilink GIỮA CÁC TIN (LLM chọn, nối thêm cosine sau)
+        lines += ["", "## Liên quan", *[f"- [[{s}]]" for s in related]]
+    if topics:                             # chủ đề → wikilink hub (nối tin cùng mảng)
+        chips = " · ".join(f"[[{_theme_title(t)}|{t}]]" for t in topics)
+        lines += ["", f"**Chủ đề:** {chips}"]
     return "\n".join(lines) + "\n"
+
+
+def _build_theme_hubs(vault: str | Path, note_topics: dict[str, list[str]], today: str) -> int:
+    """Mỗi chủ đề → 1 trang hub `Chủ đề — X` liệt kê tin liên quan (tích luỹ qua các lần chạy).
+
+    Nhiều tin trỏ về 1 hub ⇒ backlink dày ⇒ chủ đề ĐANG NÓNG. Trả số hub đã ghi.
+    """
+    import re
+
+    from . import wiki
+
+    wdir = wiki.wiki_dir(vault)
+    hubs: dict[str, dict] = {}
+    for note, topics in note_topics.items():
+        for t in topics:
+            info = hubs.setdefault(_theme_title(t), {"display": t, "articles": set()})
+            info["articles"].add(note)
+    for stem, info in hubs.items():
+        fp = wdir / f"{stem}.md"
+        prev: set[str] = set()
+        if fp.exists():                       # tích luỹ tin cũ → backlink phản ánh độ nóng dồn lại
+            prev = set(re.findall(r"\[\[(Radar — [^\]|]+)", fp.read_text("utf-8")))
+        arts = sorted(prev | info["articles"])
+        body = [
+            "---", "type: moc", "tags: [type/radar-theme]",
+            f"updated: {today}", "status: draft", "---", "",
+            f"# {info['display']}", "",
+            "> 🧭 Chủ đề radar — tin liên quan tự gom. Backlink càng nhiều ⇒ càng nóng.", "",
+            f"## Tin liên quan ({len(arts)})", "",
+            *[f"- [[{a}]]" for a in arts],
+        ]
+        fp.write_text("\n".join(body) + "\n", encoding="utf-8")
+    return len(hubs)
+
+
+def _build_trending(
+    vault: str | Path, note_topics: dict[str, list[str]],
+    note_kind: dict[str, str], today: str,
+) -> None:
+    """Trang ảnh chụp 'Đang nổi cộm': chủ đề theo số tin + danh sách tin vấn đề/cơ hội."""
+    from collections import Counter
+
+    from . import wiki
+
+    cnt: Counter[str] = Counter()
+    disp: dict[str, str] = {}
+    for topics in note_topics.values():
+        for t in topics:
+            stem = _theme_title(t)
+            cnt[stem] += 1
+            disp[stem] = t
+    lines = [
+        "---", "type: moc", "tags: [type/radar-trending]", f"updated: {today}", "---", "",
+        f"# Bảng tin nổi cộm ({today})", "",
+        "> Tự tổng hợp từ tin sát ngày. Chủ đề nhiều tin = đang nóng.", "",
+        "## 🔥 Chủ đề nổi cộm", "",
+    ]
+    lines += (
+        [f"- **{disp[s]}** — {c} tin · [[{s}]]" for s, c in cnt.most_common(10)]
+        or ["_(chưa đủ dữ liệu)_"]
+    )
+    pains = [n for n, k in note_kind.items() if k in {"vấn đề", "cơ hội"}]
+    lines += ["", "## ⚠️ Vấn đề / cơ hội đang nổi", ""]
+    lines += [f"- [[{n}]] — *{note_kind[n]}*" for n in sorted(pains)] or ["_(không có)_"]
+    (wiki.wiki_dir(vault) / "Bảng tin nổi cộm.md").write_text(
+        "\n".join(lines) + "\n", encoding="utf-8"
+    )
 
 
 def synthesize_notes(
@@ -281,20 +436,21 @@ def synthesize_notes(
 ) -> dict:
     """Tạo NHIỀU note (mỗi tin 1 file, ghi rõ nguồn + ngày đăng) trong _Wiki. 1 call LLM (batch).
 
-    LLM thêm 1 dòng 'vấn đề >> ý tưởng KD' mỗi tin. Quota/offline → note vẫn ra (thiếu phân tích).
-    ``link``: sau khi tạo, tự nối các tin LIÊN QUAN bằng cosine (evolve_neighbors, 0 LLM) → graph
-    radar gom cụm theo chủ đề.
+    Mỗi tin được PHÂN LOẠI (thông tin/vấn đề/xu hướng/cơ hội) + 'vì sao đáng chú ý'; chỉ tin
+    'cơ hội' mới gắn ý tưởng KD. Quota/offline → note vẫn ra (thiếu phân tích).
+    Sau khi tạo: (1) hub `Chủ đề — X` gom tin cùng mảng, (2) trang 'Bảng tin nổi cộm' chụp chủ đề
+    nóng + tin vấn đề, (3) ``link`` → cosine nối tin tương tự (evolve_neighbors, 0 LLM).
     """
     from . import capture, wiki
 
     recs = _recent_radar_records(vault, limit)
     if not recs:
         return {"error": "chưa có tin radar — chạy `sb radar crawl` trước"}
-    analyses: dict[int, str] = {}
+    analyses: dict[int, dict] = {}
     mode = "raw"
     if analyze:
         digest = "\n".join(
-            f"{i + 1}. {r['title']} — {r['summary'][:400]}" for i, r in enumerate(recs)
+            f"{i + 1}. {r['title']} — {r['summary'][:600]}" for i, r in enumerate(recs)
         )
         try:
             from . import llm
@@ -305,13 +461,28 @@ def synthesize_notes(
     today = date.today().isoformat()
     wdir = wiki.wiki_dir(vault)
     wdir.mkdir(parents=True, exist_ok=True)
+    stems = [wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}") for r in recs]
     created: list[str] = []
+    note_topics: dict[str, list[str]] = {}
+    note_kind: dict[str, str] = {}
     for i, r in enumerate(recs):
-        fname = wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}")
-        (wdir / f"{fname}.md").write_text(_render_note(r, analyses.get(i + 1), today), "utf-8")
+        a = analyses.get(i + 1)
+        related = [                                  # LLM chỉ tin liên quan → wikilink giữa các tin
+            stems[n - 1] for n in (a.get("related", []) if a else [])
+            if 1 <= n <= len(stems) and n != i + 1
+        ]
+        fname = stems[i]
+        (wdir / f"{fname}.md").write_text(_render_note(r, a, today, related), "utf-8")
         created.append(fname)
+        if a:
+            note_topics[fname] = a.get("topics") or []
+            note_kind[fname] = a.get("kind") or "thông tin"
+    hubs = 0
+    if mode == "llm":                         # có phân tích → dựng hub chủ đề + bảng nổi cộm
+        hubs = _build_theme_hubs(vault, note_topics, today)
+        _build_trending(vault, note_topics, note_kind, today)
     wiki.rebuild_index(vault)
-    wiki.log_event(vault, "radar", f"{len(created)} note", f"→ mode={mode}")
+    wiki.log_event(vault, "radar", f"{len(created)} note", f"→ mode={mode} · {hubs} hub chủ đề")
     linked = 0
     if link:                                  # nối tin liên quan (cosine, 0 LLM); offline → bỏ qua
         for t in created:
@@ -319,4 +490,6 @@ def synthesize_notes(
                 linked += len(wiki.evolve_neighbors(vault, t))
             except Exception:  # noqa: BLE001 — không có model/offline → không nối, không sập
                 break
-    return {"notes": len(created), "mode": mode, "linked": linked, "titles": created}
+    return {
+        "notes": len(created), "mode": mode, "hubs": hubs, "linked": linked, "titles": created,
+    }

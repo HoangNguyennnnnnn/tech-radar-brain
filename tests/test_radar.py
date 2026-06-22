@@ -7,12 +7,15 @@ from pathlib import Path
 
 from secondbrain import capture, radar
 
+# pubDate cố định → _recent_radar_records sort ổn định (AI chip mới hơn → là tin số 1).
 _SAMPLE_RSS = """<?xml version="1.0"?>
 <rss version="2.0"><channel>
 <item><title>AI chip startup raises 100M</title><link>https://ex.com/a</link>
-<description>New AI hardware accelerates inference.</description></item>
+<description>New AI hardware accelerates inference.</description>
+<pubDate>Sun, 21 Jun 2026 10:00:00 GMT</pubDate></item>
 <item><title>Open-source LLM beats GPT on benchmark</title><link>https://ex.com/b</link>
-<description>Community model news.</description></item>
+<description>Community model news.</description>
+<pubDate>Sat, 20 Jun 2026 10:00:00 GMT</pubDate></item>
 </channel></rss>"""
 
 
@@ -131,26 +134,110 @@ def test_radar_crawl_enrich_fetches_article(tmp_path: Path, monkeypatch):
     assert "Full article content" in f.read_text(encoding="utf-8")  # đã fetch bài báo bù nội dung
 
 
+_LLM_BLOCKS = """### 1
+LOẠI: cơ hội
+TÓM TẮT: Tin một bằng tiếng Việt về phần cứng AI.
+PHÂN TÍCH: Đây là phân tích sâu nhiều câu về bối cảnh. Nó giải thích vì sao quan trọng. \
+Nó nêu hệ quả và ai hưởng lợi. Nó chỉ ra điểm cần theo dõi tiếp.
+CHỦ ĐỀ: phần cứng AI, suy luận
+LIÊN QUAN: 2
+CƠ HỘI: Sản phẩm tăng tốc suy luận cho đội nhỏ.
+
+### 2
+LOẠI: thông tin
+TÓM TẮT: Tin hai bằng tiếng Việt về mô hình mã nguồn mở.
+PHÂN TÍCH: Phân tích sâu cho tin hai với bối cảnh và hệ quả rõ ràng cho cộng đồng. \
+Có nhiều câu để note không bị quá ngắn.
+CHỦ ĐỀ: mã nguồn mở, LLM
+LIÊN QUAN: 1
+CƠ HỘI: —
+"""
+
+
 def test_radar_notes_attaches_llm_analysis(tmp_path: Path, monkeypatch):
     _mock_fetch(monkeypatch)
     radar.crawl(tmp_path, feeds=["http://feed"])
     import secondbrain.llm as llm
-    monkeypatch.setattr(
-        llm, "complete",
-        lambda *a, **k: (
-            "1| TÓM TẮT: Tin một bằng tiếng Việt. || VẤN ĐỀ: Nỗi đau A || Ý TƯỞNG: Sản phẩm A\n"
-            "2| TÓM TẮT: Tin hai bằng tiếng Việt. || VẤN ĐỀ: Nỗi đau B || Ý TƯỞNG: Sản phẩm B"
-        ),
-    )
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_BLOCKS)
     res = radar.synthesize_notes(tmp_path, limit=10, link=False)
     assert res["mode"] == "llm" and res["notes"] == 2
-    blob = "".join(p.read_text(encoding="utf-8") for p in (tmp_path / "_Wiki").glob("Radar — *.md"))
-    assert "Ý tưởng kinh doanh" in blob and "Sản phẩm A" in blob   # phân tích VI vào note
-    assert "tiếng Việt" in blob                                    # tóm tắt được dịch sang VI
+    notes = {
+        p.name: p.read_text(encoding="utf-8")
+        for p in (tmp_path / "_Wiki").glob("Radar — *.md")
+    }
+    blob = "".join(notes.values())
+    assert "## Phân tích" in blob and "phân tích sâu" in blob       # phân tích SÂU vào note
+    assert "## 💡 Cơ hội kinh doanh" in blob                        # tin 'cơ hội' có ý tưởng
+    # tin 'thông tin' KHÔNG bị ép ý tưởng kinh doanh
+    info_note = next(v for k, v in notes.items() if "Open-source" in k)
+    assert "Cơ hội kinh doanh" not in info_note
+    assert "## Liên quan" in blob                                   # wikilink GIỮA các tin
+
+
+def test_radar_notes_cross_link_between_items(tmp_path: Path, monkeypatch):
+    _mock_fetch(monkeypatch)
+    radar.crawl(tmp_path, feeds=["http://feed"])
+    import secondbrain.llm as llm
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_BLOCKS)
+    radar.synthesize_notes(tmp_path, limit=10, link=False)
+    notes = {
+        p.name: p.read_text(encoding="utf-8")
+        for p in (tmp_path / "_Wiki").glob("Radar — *.md")
+    }
+    # tin 1 (LIÊN QUAN: 2) phải có [[<stem tin 2>]]
+    n1 = next(v for k, v in notes.items() if "AI_chip" in k)
+    assert "[[Radar — " in n1 and "Open-source" in n1
+
+
+def test_radar_theme_hub_and_trending_built(tmp_path: Path, monkeypatch):
+    _mock_fetch(monkeypatch)
+    radar.crawl(tmp_path, feeds=["http://feed"])
+    import secondbrain.llm as llm
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_BLOCKS)
+    res = radar.synthesize_notes(tmp_path, limit=10, link=False)
+    assert res["hubs"] >= 1
+    assert list((tmp_path / "_Wiki").glob("Chủ đề — *.md"))         # hub chủ đề
+    assert (tmp_path / "_Wiki" / "Bảng tin nổi cộm.md").exists()    # bảng nổi cộm
 
 
 def test_radar_parse_note_analyses_structured():
-    parsed = radar._parse_note_analyses(
-        "1| TÓM TẮT: Bản tóm tắt. || VẤN ĐỀ: Vấn đề X || Ý TƯỞNG: Ý tưởng Y"
+    parsed = radar._parse_note_analyses(_LLM_BLOCKS)
+    assert parsed[1]["kind"] == "cơ hội" and parsed[1]["idea"]
+    assert parsed[1]["topics"] == ["phần cứng AI", "suy luận"]
+    assert parsed[1]["related"] == [2]
+    assert "phân tích sâu" in parsed[1]["analysis"]
+    assert parsed[2]["kind"] == "thông tin" and parsed[2]["idea"] == ""   # '—' → không ý tưởng
+
+
+def test_radar_crawl_filters_stale_by_days(tmp_path: Path, monkeypatch):
+    import datetime as _dt
+    from email.utils import format_datetime
+    now = _dt.datetime.now(_dt.UTC)
+    fresh = format_datetime(now - _dt.timedelta(days=1))           # đăng hôm qua → giữ
+    old = format_datetime(now - _dt.timedelta(days=400))           # >1 năm → lọc
+    rss = (
+        '<?xml version="1.0"?><rss version="2.0"><channel>'
+        f"<item><title>Tin moi</title><link>https://ex.com/new</link>"
+        f"<description>x</description><pubDate>{fresh}</pubDate></item>"
+        f"<item><title>Tin cu</title><link>https://ex.com/old</link>"
+        f"<description>y</description><pubDate>{old}</pubDate></item>"
+        "</channel></rss>"
     )
-    assert parsed[1] == {"summary": "Bản tóm tắt.", "problem": "Vấn đề X", "idea": "Ý tưởng Y"}
+    monkeypatch.setattr(capture, "_fetch_url", lambda url, timeout=15: rss)
+    rep = radar.crawl(tmp_path, feeds=["http://feed"], days=7)
+    assert rep.new_items == 1 and rep.stale == 1                    # tin cũ bị lọc
+    files = list((tmp_path / "00_Inbox").glob("*_radar_*.md"))
+    assert len(files) == 1 and "new" in files[0].read_text(encoding="utf-8")
+
+
+def test_radar_records_sorted_by_published(tmp_path: Path, monkeypatch):
+    rss = """<?xml version="1.0"?><rss version="2.0"><channel>
+<item><title>Cũ</title><link>https://ex.com/a</link><description>a</description>
+<pubDate>Tue, 19 May 2026 10:00:00 GMT</pubDate></item>
+<item><title>Mới</title><link>https://ex.com/b</link><description>b</description>
+<pubDate>Sun, 21 Jun 2026 10:00:00 GMT</pubDate></item>
+</channel></rss>"""
+    monkeypatch.setattr(capture, "_fetch_url", lambda url, timeout=15: rss)
+    radar.crawl(tmp_path, feeds=["http://feed"])                    # không lọc ngày
+    recs = radar._recent_radar_records(tmp_path, 5)
+    assert recs[0]["title"] == "Mới" and recs[-1]["title"] == "Cũ"  # mới nhất lên đầu

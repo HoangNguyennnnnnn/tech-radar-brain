@@ -43,8 +43,9 @@ uv run sb validate                   # kiểm YAML note raw (bỏ qua _Wiki)
 
 uv run sb capture url|commit|rss|meeting <...>   # → 00_Inbox (raw, immutable)
 uv run sb capture file <path>        # .docx/.xlsx/.pptx (stdlib) + .pdf (cần --extra pdf) → 00_Inbox
-uv run sb radar crawl --days 7 --enrich  # hút tin công nghệ/AI SÁT NGÀY (dedup, lọc 7 ngày, bù nội dung) → 00_Inbox (0 LLM)
-uv run sb radar notes --limit 25     # Gemini GOM tin → topic note (điểm chính/phân tích/chiến lược KD/công nghệ; chủ đề cũ CẬP NHẬT gộp nguồn; nguội >60d → archived) + 'Bảng tin nổi cộm' decay theo tuổi
+uv run sb radar crawl --days 7 --enrich  # hút tin công nghệ/AI SÁT NGÀY (dedup, lọc 7 ngày, --max 0=không giới hạn) → 00_Inbox (0 LLM)
+uv run sb radar enrich --min 400     # tin nào quá ngắn → fetch lại trang gốc lấy nội dung đầy đủ (ghi 00_Inbox)
+uv run sb radar notes --limit 0      # Gemini GOM tin (theo lô ≤60/call) → topic note (điểm chính/phân tích/chiến lược KD/công nghệ; chủ đề cũ CẬP NHẬT gộp nguồn; nguội >60d → archived) + 'Bảng tin nổi cộm' decay theo tuổi
 uv run sb radar brief                # (cũ) Gemini gộp tin gần đây → 1 trang 'Radar Brief'
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki ingest <note> --verify  # WiCER: probe→pin fact mất→recompile (≤2 vòng, chống mất fact; tốn thêm token)

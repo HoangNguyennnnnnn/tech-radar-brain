@@ -78,3 +78,165 @@
 
 ## [2026-06-23] radar | 25 note
 → mode=raw · 0 cập nhật · 0 archived
+
+## [2026-06-23] radar | 80 note
+→ mode=raw · 0 cập nhật · 0 archived
+
+## [2026-06-23] radar | 43 note
+→ mode=llm · 1 cập nhật · 0 archived
+
+## [2026-06-23] evolve | Radar — Tiến Bộ & Ứng Dụng AI
+→ nối Radar — Tiến Hóa của Mô hình AI & Hệ sinh thái Agent- Bối cảnh dài và Khám phá Tài nguyê, Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI, Radar — Tương Lai AI- Từ Chính Sách Đến Ứng Dụng Thực Tiễn
+
+## [2026-06-23] evolve | Radar — Quản Lý, Đạo Đức & Rủi Ro AI
+→ nối Radar — Quyền Riêng Tư và Giám Sát Định Danh, Radar — AI Ứng Dụng & Trải Nghiệm Người Dùng, Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra
+
+## [2026-06-23] evolve | Radar — An Ninh Mạng & Quyền Riêng Tư Dữ Liệu
+→ nối Radar — AI Ứng Dụng & Trải Nghiệm Người Dùng, Radar — An ninh Mạng và Rủi ro Dữ liệu, Radar — Chính Sách, Đạo Đức & Rủi Ro AI
+
+## [2026-06-23] evolve | Radar — Năng Lượng & Bền Vững trong Ngành Công Nghệ
+→ nối Radar — Hạ Tầng Kỹ Thuật Số và Giải Pháp Năng Lượng Xanh, Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra, Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ
+
+## [2026-06-23] evolve | Radar — Trách Nhiệm Doanh Nghiệp & Quản Trị Rủi Ro
+→ nối Radar — Vận Tải Tự Hành & Cạnh Tranh Địa Chính Trị, Radar — Amazon và Quyền của Người Lao Động, Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra
+
+## [2026-06-23] evolve | Radar — Xu hướng AI và Hạ tầng Điện toán
+→ nối Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra, Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI, Radar — Tiến Bộ & Ứng Dụng AI
+
+## [2026-06-23] evolve | Radar — Phát triển Sản phẩm AI và Chiến lược Thị trường
+→ nối Radar — Thị trường Ấn Độ- Trọng tâm Chiến lược của các Gã khổng lồ Công nghệ, Radar — AI Ứng Dụng & Trải Nghiệm Người Dùng, Radar — Tương Lai AI- Từ Chính Sách Đến Ứng Dụng Thực Tiễn
+
+## [2026-06-23] evolve | Radar — Minh bạch, Kiểm soát và Công cụ cho AI
+→ nối Radar — Đổi mới trong Phát triển Phần mềm và Công cụ Lập trình, Radar — AI Ứng Dụng & Trải Nghiệm Người Dùng, Radar — Tiến Hóa của Mô hình AI & Hệ sinh thái Agent- Bối cảnh dài và Khám phá Tài nguyê
+
+## [2026-06-23] evolve | Radar — Thị trường Ấn Độ- Trọng tâm Chiến lược của các Gã khổng lồ Công nghệ
+→ nối Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra, Radar — AI Ứng Dụng & Trải Nghiệm Người Dùng, Radar — Nền tảng Nội dung và Cuộc chiến Truyền hình
+
+## [2026-06-23] evolve | Radar — Điện toán Biên và Hệ thống Tối thiểu Tài nguyên
+→ nối Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI, Radar — Hạ Tầng Kỹ Thuật Số và Giải Pháp Năng Lượng Xanh, Radar — AI Nền Tảng & Tối Ưu Hiệu Năng
+
+## [2026-06-23] evolve | Radar — An ninh Mạng và Rủi ro Dữ liệu
+→ nối Radar — An ninh mạng- Thách thức, Giải pháp và Tác động của Chính sách, Radar — Chính Sách, Đạo Đức & Rủi Ro AI, Radar — Quản Lý, Đạo Đức & Rủi Ro AI
+
+## [2026-06-23] evolve | Radar — Nền tảng Nội dung và Cuộc chiến Truyền hình
+→ nối Radar — Phát triển Sản phẩm AI và Chiến lược Thị trường, Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra, Radar — AI Ứng Dụng & Trải Nghiệm Người Dùng
+
+## [2026-06-23] evolve | Radar — Cập nhật Hệ điều hành và Trải nghiệm Người dùng
+→ nối Radar — Tiến Bộ & Ứng Dụng AI
+
+## [2026-06-23] evolve | Radar — Quyền Riêng Tư và Giám Sát Định Danh
+→ nối Radar — An ninh mạng- Thách thức, Giải pháp và Tác động của Chính sách, Radar — AI Ứng Dụng & Trải Nghiệm Người Dùng, Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ
+
+## [2026-06-23] evolve | Radar — Tương Lai AI- Từ Chính Sách Đến Ứng Dụng Thực Tiễn
+→ nối Radar — Tiến Hóa của Mô hình AI & Hệ sinh thái Agent- Bối cảnh dài và Khám phá Tài nguyê, Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI, Radar — AI Nền Tảng & Tối Ưu Hiệu Năng
+
+## [2026-06-23] evolve | Radar — Biến Động Thị Trường và Chiến Lược Đầu Tư
+→ nối Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ, Radar — Hạ Tầng Kỹ Thuật Số và Giải Pháp Năng Lượng Xanh, Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI
+
+## [2026-06-23] evolve | Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ
+→ nối Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra, Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI, Radar — Công nghệ Tiên phong & Những Vấn đề Xã hội- Từ Khí hậu đến Sinh học
+
+## [2026-06-23] evolve | Radar — Trải Nghiệm Người Dùng và Mô Hình Kinh Doanh Bền Vững
+→ nối Radar — Đổi mới trong Phát triển Phần mềm và Công cụ Lập trình, Radar — An ninh mạng- Thách thức, Giải pháp và Tác động của Chính sách, Radar — Thách Thức Hợp Tác Nguồn Mở và Hỗ Trợ Phần Cứng
+
+## [2026-06-23] evolve | Radar — Hạ Tầng Kỹ Thuật Số và Giải Pháp Năng Lượng Xanh
+→ nối Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ, Radar — Công nghệ Tiên phong & Những Vấn đề Xã hội- Từ Khí hậu đến Sinh học, Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI
+
+## [2026-06-23] evolve | Radar — Thách Thức Hợp Tác Nguồn Mở và Hỗ Trợ Phần Cứng
+→ nối Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ, Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI, Radar — Tương Lai AI- Từ Chính Sách Đến Ứng Dụng Thực Tiễn
+
+## [2026-06-23] evolve | Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI
+→ nối Radar — Tiến Hóa của Mô hình AI & Hệ sinh thái Agent- Bối cảnh dài và Khám phá Tài nguyê, Radar — AI Nền Tảng & Tối Ưu Hiệu Năng, Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra
+
+## [2026-06-23] evolve | Radar — An ninh mạng- Thách thức, Giải pháp và Tác động của Chính sách
+→ nối Radar — Quản Lý, Đạo Đức & Rủi Ro AI, Radar — Chính Sách, Đạo Đức & Rủi Ro AI, Radar — Trách Nhiệm Doanh Nghiệp & Quản Trị Rủi Ro
+
+## [2026-06-23] evolve | Radar — Đổi mới trong Phát triển Phần mềm và Công cụ Lập trình
+→ nối Radar — Tương Lai AI- Từ Chính Sách Đến Ứng Dụng Thực Tiễn, Radar — Tiến Bộ & Ứng Dụng AI, Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI
+
+## [2026-06-23] evolve | Radar — Kinh tế Vũ trụ và Bền vững trong Không gian
+→ nối Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ, Radar — Công nghệ Tiên phong & Những Vấn đề Xã hội- Từ Khí hậu đến Sinh học, Radar — Xu hướng AI và Hạ tầng Điện toán
+
+## [2026-06-23] evolve | Radar — Khởi nghiệp Quốc phòng và Đạo đức trong Đầu tư Mạo hiểm
+→ nối Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra, Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ, Radar — Năng Lượng & Bền Vững trong Ngành Công Nghệ
+
+## [2026-06-23] evolve | Radar — Kỹ thuật Hạ tầng Quy mô lớn- Vượt qua Giới hạn
+→ nối Radar — Kinh tế Vũ trụ và Bền vững trong Không gian, Radar — Công nghệ Tiên phong & Những Vấn đề Xã hội- Từ Khí hậu đến Sinh học, Radar — Khoa Học Cơ Bản & Khám Phá Vũ Trụ
+
+## [2026-06-23] evolve | Radar — AI Nền Tảng & Tối Ưu Hiệu Năng
+→ nối Radar — Tiến Bộ & Ứng Dụng AI, Radar — Tiến Hóa của Mô hình AI & Hệ sinh thái Agent- Bối cảnh dài và Khám phá Tài nguyê, Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ
+
+## [2026-06-23] evolve | Radar — Chính Sách, Đạo Đức & Rủi Ro AI
+→ nối Radar — Quản Lý, Đạo Đức & Rủi Ro AI, Radar — Vận Tải Tự Hành & Cạnh Tranh Địa Chính Trị, Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra
+
+## [2026-06-23] evolve | Radar — Giao Diện Não-Máy Tính (BCI)
+→ nối Radar — Tương Lai AI- Từ Chính Sách Đến Ứng Dụng Thực Tiễn
+
+## [2026-06-23] evolve | Radar — Vận Tải Tự Hành & Cạnh Tranh Địa Chính Trị
+→ nối Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra, Radar — AI & Robotics trong Thế giới Thực- Từ Dự đoán Chuyển động đến Triển khai Robot, Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ
+
+## [2026-06-23] evolve | Radar — Năng Lượng Sạch & Giải Pháp Khí Hậu
+→ nối Radar — Hạ Tầng Kỹ Thuật Số và Giải Pháp Năng Lượng Xanh
+
+## [2026-06-23] evolve | Radar — Tác Động Kinh Tế & Chuỗi Cung Ứng Công Nghệ
+→ nối Radar — AI Mở, Mô hình Đa tác tử và Tương lai của Phát triển AI, Radar — AI Ứng Dụng & Trải Nghiệm Người Dùng, Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra
+
+## [2026-06-23] evolve | Radar — AI Ứng Dụng & Trải Nghiệm Người Dùng
+→ nối Radar — AI & Robotics trong Thế giới Thực- Từ Dự đoán Chuyển động đến Triển khai Robot, Radar — Tiến Hóa của Mô hình AI & Hệ sinh thái Agent- Bối cảnh dài và Khám phá Tài nguyê, Radar — Vận Tải Tự Hành & Cạnh Tranh Địa Chính Trị
+
+## [2026-06-23] evolve | Radar — Khoa Học Cơ Bản & Khám Phá Vũ Trụ
+→ nối Radar — Kinh tế Vũ trụ và Bền vững trong Không gian
+
+## [2026-06-23] evolve | Radar — Amazon và Quyền của Người Lao Động
+→ nối Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ, Radar — Hạ Tầng Kỹ Thuật Số và Giải Pháp Năng Lượng Xanh
+
+## [2026-06-23] evolve | Radar — Khám Phá Hóa Thạch Mới
+→ nối Radar — Công nghệ Tiên phong & Những Vấn đề Xã hội- Từ Khí hậu đến Sinh học
+
+## [2026-06-23] evolve | Radar — AI & Robotics trong Thế giới Thực- Từ Dự đoán Chuyển động đến Triển khai Robot
+→ nối Radar — Tiến Bộ & Ứng Dụng AI, Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra, Radar — Tiến Hóa của Mô hình AI & Hệ sinh thái Agent- Bối cảnh dài và Khám phá Tài nguyê
+
+## [2026-06-23] evolve | Radar — Tiến Hóa của Mô hình AI & Hệ sinh thái Agent- Bối cảnh dài và Khám phá Tài nguyê
+→ nối Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra, Radar — Phát triển Sản phẩm AI và Chiến lược Thị trường, Radar — Thách Thức Trong Quản Lý và Chính Sách Công Nghệ của Chính Phủ
+
+## [2026-06-23] evolve | Radar — Địa chính trị Công nghệ & Cuộc đua AI Toàn cầu- Quyền lực, Kiểm soát và Cạnh tra
+→ nối Radar — Tiến Bộ & Ứng Dụng AI, Radar — Công nghệ Tiên phong & Những Vấn đề Xã hội- Từ Khí hậu đến Sinh học, Radar — Phát triển Sản phẩm AI và Chiến lược Thị trường
+
+## [2026-06-23] evolve | Radar — Công nghệ Tiên phong & Những Vấn đề Xã hội- Từ Khí hậu đến Sinh học
+→ nối Radar — Năng Lượng & Bền Vững trong Ngành Công Nghệ, Radar — Thách Thức Hợp Tác Nguồn Mở và Hỗ Trợ Phần Cứng, Radar — AI & Robotics trong Thế giới Thực- Từ Dự đoán Chuyển động đến Triển khai Robot
+
+## [2026-06-23] radar | 15 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-23] evolve | Radar — Hạ tầng AI và Thách thức Bền vững
+→ nối Radar — Các vấn đề Công nghệ và Xã hội rộng hơn, Radar — Mô hình AI, Phát triển và Nguồn mở, Radar — Đầu tư, Tài trợ và Khởi nghiệp
+
+## [2026-06-23] evolve | Radar — Mô hình AI, Phát triển và Nguồn mở
+→ nối Radar — AI Agents & Ứng Dụng Thực Tế, Radar — Tiến Bộ Công Nghệ AI Nền Tảng (LLMs & Fine-tuning), Radar — Thách thức An ninh mạng và Quyền riêng tư
+
+## [2026-06-23] evolve | Radar — Thách thức An ninh mạng và Quyền riêng tư
+→ nối Radar — Chính Sách, Đạo Đức & Rủi Ro AI, Radar — AI Agents & Ứng Dụng Thực Tế, Radar — Dữ Liệu Cá Nhân & Giá Trị Của Metrics
+
+## [2026-06-23] evolve | Radar — Cập nhật Phần mềm và Hệ sinh thái
+→ nối Radar — AI Agents & Ứng Dụng Thực Tế, Radar — Mô hình AI, Phát triển và Nguồn mở, Radar — Tiến Bộ Công Nghệ AI Nền Tảng (LLMs & Fine-tuning)
+
+## [2026-06-23] evolve | Radar — Đầu tư, Tài trợ và Khởi nghiệp
+→ nối Radar — Mô hình AI, Phát triển và Nguồn mở, Radar — Tiến Bộ Công Nghệ AI Nền Tảng (LLMs & Fine-tuning)
+
+## [2026-06-23] evolve | Radar — Các vấn đề Công nghệ và Xã hội rộng hơn
+→ nối Radar — Năng Lượng & Giải Pháp Khí Hậu, Radar — Khoa Học Cơ Bản & Khám Phá Vũ Trụ
+
+## [2026-06-23] evolve | Radar — Tiến Bộ Công Nghệ AI Nền Tảng (LLMs & Fine-tuning)
+→ nối Radar — Robotics & Hệ Thống Tự Hành, Radar — AI Agents & Ứng Dụng Thực Tế, Radar — Hạ tầng AI và Thách thức Bền vững
+
+## [2026-06-23] evolve | Radar — AI Agents & Ứng Dụng Thực Tế
+→ nối Radar — Chính Sách, Đạo Đức & Rủi Ro AI, Radar — Dữ Liệu Cá Nhân & Giá Trị Của Metrics, Radar — Hạ tầng AI và Thách thức Bền vững
+
+## [2026-06-23] evolve | Radar — Chính Sách, Đạo Đức & Rủi Ro AI
+→ nối Radar — Mô hình AI, Phát triển và Nguồn mở, Radar — Dữ Liệu Cá Nhân & Giá Trị Của Metrics, Radar — Cập nhật Phần mềm và Hệ sinh thái
+
+## [2026-06-23] evolve | Radar — Robotics & Hệ Thống Tự Hành
+→ nối Radar — Mô hình AI, Phát triển và Nguồn mở
+
+## [2026-06-23] evolve | Radar — Dữ Liệu Cá Nhân & Giá Trị Của Metrics
+→ nối Radar — Mô hình AI, Phát triển và Nguồn mở

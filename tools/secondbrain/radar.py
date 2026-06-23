@@ -49,21 +49,18 @@ DEFAULT_FEEDS: list[str] = [
     # --- Tổng hợp & Hạ tầng ---
     "https://hnrss.org/frontpage?points=100",           # Hacker News (≥100 điểm)
     "https://www.theregister.com/headlines.atom",       # The Register (Enterprise tech)
-    
     # --- AI & Cập nhật xu hướng ---
     "https://techcrunch.com/feed/",                     # TechCrunch (Startup)
     "https://venturebeat.com/category/ai/feed/",        # VentureBeat — AI
     "https://www.technologyreview.com/feed/",           # MIT Technology Review
     "https://huggingface.co/blog/feed.xml",             # Hugging Face blog
-    
     # --- Học thuật (AI/ML/Computer Vision) ---
-    "http://export.arxiv.org/rss/cs.AI",                # arXiv cs.AI (Nghiên cứu)
-    "http://export.arxiv.org/rss/cs.LG",                # arXiv cs.LG (Machine learning)
-    "http://export.arxiv.org/rss/cs.CV",                # arXiv cs.CV (Computer Vision, 3D, Image processing)
-    
+    "http://export.arxiv.org/rss/cs.AI",                # arXiv cs.AI (nghiên cứu)
+    "http://export.arxiv.org/rss/cs.LG",                # arXiv cs.LG (machine learning)
+    "http://export.arxiv.org/rss/cs.CV",                # arXiv cs.CV (computer vision)
     # --- Lập trình Web & Engineering ---
-    "https://www.smashingmagazine.com/feed",            # Smashing Mag (Web/Frontend/Next.js)
-    "https://developer.nvidia.com/blog/feed/"           # NVIDIA Blog (GPU, CUDA, Hardware optimization)
+    "https://www.smashingmagazine.com/feed",            # Smashing Mag (web/frontend)
+    "https://developer.nvidia.com/blog/feed/",          # NVIDIA Blog (GPU/CUDA/hardware)
 ]
 
 
@@ -139,7 +136,7 @@ def crawl(
         items.sort(key=lambda it: _parse_pub(it.get("published", "")) or _MIN_DT, reverse=True)
         kept = 0
         for item in items:
-            if kept >= max_items:
+            if max_items and kept >= max_items:   # max_items ≤ 0 → không giới hạn số tin/feed
                 break
             link = item.get("link") or ""
             key = link or item["title"]
@@ -153,9 +150,9 @@ def crawl(
             _, summary = capture._strip_html(item.get("summary", ""))
             if enrich and len(summary) < enrich_min and link.startswith("http"):
                 try:                                          # tin thiếu nội dung → lấy từ bài báo
-                    _, full = capture._strip_html(capture._fetch_url(link, timeout=8))
+                    _, full = capture._strip_html(capture._fetch_url(link, timeout=10))
                     if len(full) > len(summary):
-                        summary = full[:2000]
+                        summary = full[:15000]                # lấy gần như toàn bài, không cắt cụt
                 except Exception:  # noqa: BLE001 — paywall/timeout/chặn → giữ summary gốc
                     pass
             pub = (item.get("published") or "").replace('"', "'").strip()
@@ -196,7 +193,7 @@ def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
         pub = str(post.get("published", ""))
         out.append({
             "title": title,
-            "summary": prose[:800],
+            "summary": prose[:8000],          # gần như đầy đủ (tin đã enrich) cho AI phân tích sâu
             "source": str(post.get("source", "")),
             "published": pub,
             "file": f.stem,                   # để topic note trỏ [[raw]] về tin gốc (truy nguồn)
@@ -205,7 +202,56 @@ def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
     out.sort(key=lambda r: r["_dt"], reverse=True)
     for r in out:
         r.pop("_dt", None)
-    return out[:limit]
+    return out if limit <= 0 else out[:limit]   # limit ≤ 0 → lấy TẤT CẢ (không giới hạn)
+
+
+def enrich_inbox(
+    vault: str | Path, *, min_len: int = 400, max_chars: int = 15000,
+    timeout: int = 12, limit: int | None = None,
+) -> dict:
+    """Bù nội dung: tin radar nào nội dung < ``min_len`` → fetch lại TRANG GỐC lấy nội dung đầy đủ.
+
+    Ghi đè phần thân note trong 00_Inbox (giữ frontmatter + tiêu đề + dòng Nguồn). Chỉ cập nhật khi
+    nội dung mới DÀI HƠN (không làm tệ đi). Graceful: fetch lỗi → giữ nguyên. Trả số đã bù/lỗi.
+    """
+    import frontmatter
+
+    from . import capture
+
+    inbox = Path(vault) / "00_Inbox"
+    files = sorted(inbox.glob("*_radar_*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
+    if limit:
+        files = files[:limit]
+    res = {"checked": 0, "enriched": 0, "failed": 0}
+    for f in files:
+        post = frontmatter.load(f)
+        lines = post.content.splitlines()
+        prose = "\n".join(
+            ln for ln in lines
+            if ln.strip() and not ln.startswith("#") and not ln.lstrip().startswith(">")
+        ).strip()
+        if len(prose) >= min_len:                 # đã đủ nội dung → bỏ qua
+            continue
+        res["checked"] += 1
+        src = str(post.get("source", ""))
+        if not src.startswith("http"):
+            continue
+        try:
+            _, full = capture._strip_html(capture._fetch_url(src, timeout=timeout))
+        except Exception as e:  # noqa: BLE001 — paywall/timeout/chặn → giữ nguyên
+            res["failed"] += 1
+            logger.warning(f"radar enrich lỗi {src}: {e}")
+            continue
+        full = full.strip()[:max_chars]
+        if len(full) <= len(prose):               # không dài hơn → không ghi đè
+            continue
+        title_line = next((ln for ln in lines if ln.startswith("# ")), f"# {f.stem}")
+        head_line = next((ln for ln in lines if ln.lstrip().startswith(">")), "")
+        parts = [title_line, ""] + ([head_line, ""] if head_line else []) + [full]
+        post.content = "\n".join(parts).strip() + "\n"
+        f.write_text(frontmatter.dumps(post), encoding="utf-8")
+        res["enriched"] += 1
+    return res
 
 
 _BRIEF_PROMPT = """Bạn là nhà phân tích cơ hội công nghệ. Dưới đây là tin công nghệ/AI mới nhất \
@@ -484,15 +530,15 @@ def _build_trending_topics(
 
 
 def synthesize_notes(
-    vault: str | Path, *, limit: int = 25, analyze: bool = True, link: bool = True,
-    decay_days: int = 21, archive_days: int = 60,
+    vault: str | Path, *, limit: int = 40, analyze: bool = True, link: bool = True,
+    decay_days: int = 21, archive_days: int = 60, batch_size: int = 60,
 ) -> dict:
-    """Đọc tin radar gần đây → AI GOM thành topic note tổng hợp (tự quyết số lượng). 1 call LLM.
+    """Đọc tin radar gần đây → AI GOM thành topic note tổng hợp (tự quyết số lượng).
 
-    Có LLM: cluster → mỗi chủ đề 1 note (điểm chính/phân tích/chiến lược/công nghệ + nguồn truy vết
-    [[raw]]). Chủ đề tái xuất được CẬP NHẬT (gộp nguồn) thay vì tạo trùng → wiki luôn mới, tin cũ
-    bồi đắp. ``decay_days``: chủ đề lâu hơn N ngày không có tin mới rơi khỏi 'Bảng tin nổi cộm';
-    ``archive_days``: quá M ngày → status: archived. ``link`` → cosine nối topic note tương tự.
+    Phân tích theo LÔ ``batch_size`` tin/lần gọi (tránh 1 prompt quá lớn rớt mạng) → phủ HẾT tin;
+    chủ đề trùng giữa các lô được UPSERT gộp lại. Mỗi chủ đề 1 note (điểm chính/phân tích/chiến
+    lược/công nghệ + nguồn truy vết [[raw]]); chủ đề tái xuất CẬP NHẬT thay vì tạo trùng.
+    ``decay_days`` chủ đề nguội rơi khỏi 'Bảng tin nổi cộm'; ``archive_days`` quá lâu → archived.
     Offline/quota → fallback note thô 1 tin (giữ thông tin).
     """
     from . import capture, wiki
@@ -500,31 +546,39 @@ def synthesize_notes(
     recs = _recent_radar_records(vault, limit)
     if not recs:
         return {"error": "chưa có tin radar — chạy `sb radar crawl` trước"}
-    clusters: list[dict] = []
-    mode = "raw"
-    if analyze:
-        digest = "\n".join(
-            f"{i + 1}. {r['title']} — {r['summary'][:800]}" for i, r in enumerate(recs)
-        )
-        try:
-            from . import llm
-            raw = llm.complete(_NOTES_PROMPT.format(digest=digest))
-            clusters = _parse_clusters(raw, len(recs))
-            mode = "llm" if clusters else "raw"
-        except Exception as e:  # noqa: BLE001 — quota/offline → fallback note thô
-            logger.warning(f"radar notes: LLM lỗi ({e}) → note thô")
     today = date.today().isoformat()
     wdir = wiki.wiki_dir(vault)
     wdir.mkdir(parents=True, exist_ok=True)
     created: list[str] = []
     updated = archived = 0
-    if mode == "llm":                         # gom chủ đề → topic note (upsert: mới/cập nhật)
-        for c in clusters:
-            stem = wiki.safe_title(f"Radar — {c['title']}")
-            srcs = [recs[i - 1] for i in c["articles"]]
-            if _upsert_topic_note(wdir, stem, c, srcs, today) == "update":
-                updated += 1
-            created.append(stem)
+    mode = "raw"
+    if analyze:
+        from . import llm
+        seen: set[str] = set()
+        for start in range(0, len(recs), max(batch_size, 1)):   # chia lô → tránh call quá lớn
+            batch = recs[start:start + max(batch_size, 1)]
+            # ~1500 ký tự/tin: đủ để AI gom + phân tích; ≤60 tin gọn trong 1 lần gọi nên chủ đề
+            # KHÔNG bị tách trùng giữa các lô (full nội dung vẫn nằm ở 00_Inbox).
+            digest = "\n".join(
+                f"{i + 1}. {r['title']} — {r['summary'][:1500]}" for i, r in enumerate(batch)
+            )
+            try:
+                clusters = _parse_clusters(
+                    llm.complete(_NOTES_PROMPT.format(digest=digest)), len(batch)
+                )
+            except Exception as e:  # noqa: BLE001 — lô lỗi không chặn lô khác
+                logger.warning(f"radar notes: lô {start // max(batch_size, 1)} lỗi ({e})")
+                continue
+            for c in clusters:
+                stem = wiki.safe_title(f"Radar — {c['title']}")
+                srcs = [batch[i - 1] for i in c["articles"]]
+                if _upsert_topic_note(wdir, stem, c, srcs, today) == "update":
+                    updated += 1
+                if stem not in seen:        # chủ đề trùng giữa các lô → đã gộp, không đếm lại
+                    seen.add(stem)
+                    created.append(stem)
+        mode = "llm" if created else "raw"
+    if mode == "llm":                         # có phân tích → decay + bảng nổi cộm
         archived = _archive_cold_topics(vault, today, archive_days=archive_days)
         _build_trending_topics(vault, today, decay_days=decay_days)
     else:                                     # fallback: note thô 1 tin (giữ thông tin)

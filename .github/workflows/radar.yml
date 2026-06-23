@@ -35,8 +35,9 @@ jobs:
           SB_LLM_MODEL: gemini/gemini-2.5-flash
           SB_VAULT_PATH: radar-vault         # vault RIÊNG — không lẫn vault kiến thức cá nhân
         run: |
-          uv run sb radar crawl --max 12 --enrich --days 7
-          uv run sb radar notes --limit 25
+          uv run sb radar crawl --max 50 --enrich --days 7
+          uv run sb radar enrich --min 400
+          uv run sb radar notes --limit 40
           uv run sb wiki index
 
       - name: Commit brief

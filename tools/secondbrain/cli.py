@@ -201,7 +201,7 @@ def capture_meeting(
 # ── Radar (tech news → opportunity brief) ─────────────────────────────────────
 @radar_app.command("crawl")
 def radar_crawl(
-    max_items: int = typer.Option(15, "--max", help="Số item tối đa mỗi feed"),
+    max_items: int = typer.Option(50, "--max", help="Số item tối đa mỗi feed (0 = không giới hạn)"),
     feeds_file: str = typer.Option("", "--feeds", help="File feed (1 URL/dòng); rỗng = mặc định"),
     no_dedup: bool = typer.Option(False, "--no-dedup", help="Bỏ ledger, nạp lại cả tin cũ"),
     enrich: bool = typer.Option(False, "--enrich", help="Tin thiếu nội dung → fetch bài báo"),
@@ -225,6 +225,22 @@ def radar_crawl(
         console.print(f"  • {t}")
 
 
+@radar_app.command("enrich")
+def radar_enrich(
+    min_len: int = typer.Option(400, "--min", help="Tin ngắn hơn N ký tự → fetch lại bài gốc"),
+    limit: int = typer.Option(0, "--limit", help="Chỉ xử lý N tin gần nhất (0 = tất cả)"),
+) -> None:
+    """Bù nội dung: tin nào quá ngắn → fetch lại trang gốc lấy nội dung đầy đủ → ghi 00_Inbox."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    with console.status("Đang bù nội dung tin ngắn..."):
+        res = radar.enrich_inbox(vault, min_len=min_len, limit=limit or None)
+    console.print(
+        f"[green]✓ bù {res['enriched']}[/] / {res['checked']} tin ngắn · {res['failed']} lỗi fetch"
+    )
+
+
 @radar_app.command("brief")
 def radar_brief(
     limit: int = typer.Option(40, "--limit", help="Số tin gần nhất đưa vào tổng hợp"),
@@ -244,7 +260,7 @@ def radar_brief(
 
 @radar_app.command("notes")
 def radar_notes(
-    limit: int = typer.Option(25, "--limit", help="Số tin gần nhất đưa vào tổng hợp"),
+    limit: int = typer.Option(40, "--limit", help="Số tin đưa vào tổng hợp (0 = tất cả)"),
     no_analyze: bool = typer.Option(False, "--no-analyze", help="Bỏ LLM, chỉ note thô từng tin"),
 ) -> None:
     """AI gom tin liên quan → topic note tổng hợp (tự quyết số lượng), cập nhật chủ đề cũ."""

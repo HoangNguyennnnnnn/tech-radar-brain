@@ -119,6 +119,23 @@ def test_parse_feed_prefers_content_encoded():
     assert items and "FULL article body" in items[0]["summary"]   # lấy bản dài, không phải teaser
 
 
+def test_radar_enrich_inbox_fills_thin(tmp_path: Path, monkeypatch):
+    thin_rss = ('<?xml version="1.0"?><rss version="2.0"><channel><item><title>Thin</title>'
+                "<link>https://ex.com/a</link><description></description></item></channel></rss>")
+
+    def fake(url, timeout=15):
+        if "ex.com/a" in url:
+            return "<html><body><p>" + "Nội dung đầy đủ của bài báo. " * 20 + "</p></body></html>"
+        return thin_rss
+
+    monkeypatch.setattr(capture, "_fetch_url", fake)
+    radar.crawl(tmp_path, feeds=["http://feed"])               # KHÔNG enrich → note rỗng
+    res = radar.enrich_inbox(tmp_path, min_len=100)
+    assert res["enriched"] == 1                                # đã bù nội dung
+    f = next(iter((tmp_path / "00_Inbox").glob("*_radar_*.md")))
+    assert "Nội dung đầy đủ" in f.read_text(encoding="utf-8")
+
+
 def test_radar_crawl_enrich_fetches_article(tmp_path: Path, monkeypatch):
     rss = ('<?xml version="1.0"?><rss version="2.0"><channel><item><title>Thin</title>'
            "<link>https://ex.com/a</link><description></description></item></channel></rss>")

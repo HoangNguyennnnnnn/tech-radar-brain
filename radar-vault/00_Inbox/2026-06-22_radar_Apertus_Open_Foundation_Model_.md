@@ -1,10 +1,12 @@
 ---
-created: 2026-06-22
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-22
+published: Sun, 21 Jun 2026 21:29:43 +0000
 source: https://apertvs.ai/
-published: "Sun, 21 Jun 2026 21:29:43 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # Apertus – Open Foundation Model for Sovereign AI
@@ -14,6 +16,7 @@ published: "Sun, 21 Jun 2026 21:29:43 +0000"
 Fully Open Foundation Model for Sovereign AI 
  Developed by the Swiss AI Initiative as a collaborative effort between EPFL, ETH Zurich, and CSCS. Open weights, open data, open science. 
  Get Started Technical Information 
+ 
  
  
  
@@ -39,13 +42,15 @@ Fully Open Foundation Model for Sovereign AI
  
  
  
+ 
  Stay Updated 
  Our newsletter will keep you on top of Apertus releases, our team's research, and community news. 
- A confirmation email has been sent to you. Please check your inbox. « 
  
  
- Subscribe 
- Your email address will only be used to send you our newsletter and information about our activities. You can unsubscribe at any time using the link in our emails. 
+ 
+ 
+ 
+ 
  
  
  

@@ -1,105 +1,19 @@
 ---
-created: 2026-06-22
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-22
+published: Sun, 21 Jun 2026 18:34:31 +0000
 source: https://techcrunch.com/2026/06/21/ubisoft-co-founder-claude-guillemot-dies-in-plane-crash/
-published: "Sun, 21 Jun 2026 18:34:31 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # Ubisoft co-founder Claude Guillemot dies in plane crash
 
 > Nguồn: https://techcrunch.com/2026/06/21/ubisoft-co-founder-claude-guillemot-dies-in-plane-crash/ · 📅 Sun, 21 Jun 2026 18:34:31 +0000
 
-TechCrunch Desktop Logo TechCrunch Mobile Logo 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Search Submit 
- 
- 
- 
- Site Search Toggle 
- Mega Menu Toggle Topics 
- Latest 
- AI 
- Amazon 
- Apps 
- Biotech & Health 
- Climate 
- Cloud Computing 
- Commerce 
- Crypto 
- Enterprise 
- EVs 
- Fintech 
- Fundraising 
- Gadgets 
- Gaming 
- Google 
- Government & Policy 
- 
- Hardware 
- Instagram 
- Layoffs 
- Media & Entertainment 
- Meta 
- Microsoft 
- Privacy 
- Robotics 
- Security 
- Social 
- Space 
- Startups 
- TikTok 
- Transportation 
- Venture 
- 
- 
- 
- 
- 
- More from TechCrunch 
- Staff 
- Events 
- Startup Battlefield 
- StrictlyVC 
- Newsletters 
- Podcasts 
- Videos 
- Partner Content 
- TechCrunch Brand Studio 
- Crunchboard 
- Contact Us 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- In Brief Posted: 
+In Brief Posted: 
  11:34 AM PDT · June 21, 2026 
  
  
@@ -125,5 +39,71 @@ TechCrunch Desktop Logo TechCrunch Mobile Logo
  
  
  
- June 18 
-
+ November 4 
+ Boston 
+ 
+ Last chance to save up to $190 on TechCrunch Founder Summit. Join 1,000+ founders and VCs at all stages for real-world scaling insights and connections that move the needle. Savings end June 26, 11:59 p.m. PT . 
+ REGISTER NOW 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Newsletters 
+ See More 
+ 
+ Subscribe for the industry’s biggest tech news 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related 
+ AI 
+ When the Trump administration cracks down on Anthropic, who benefits? 
+ Anthony Ha 
+ 2 days ago 
+ 
+ 
+ 
+ 
+ 
+ 
+ Latest in Gaming 
+ 
+ In Brief 
+ 
+ Ubisoft co-founder Claude Guillemot dies in plane crash 
+ Anthony Ha 
+ 1 day ago 
+ 
+ 
+ 
+ 
+ Apps 
+ MapTap, a daily geography game, is my new Wordle 
+ Amanda Silberling 
+ 4 days ago 
+ 
+ 
+ 
+ 
+ Media & Entertainment 
+ Netflix expands revamped mobile app across Asia and doubles down on kids’ gaming 
+ Lauren Forristal 
+ Jun 10, 2026

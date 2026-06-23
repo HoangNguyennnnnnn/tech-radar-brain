@@ -1,10 +1,12 @@
 ---
-created: 2026-06-23
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-23
+published: Sat, 20 Jun 2026 01:55:16 +0000
 source: https://lmao.center/blog/wiggle-accidents/
-published: "Sat, 20 Jun 2026 01:55:16 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # Help I accidentally a wigglegram
@@ -30,4 +32,14 @@ published: "Sat, 20 Jun 2026 01:55:16 +0000"
  ↳ space mountain? ↳ block island ↳ deland ↳ probably also disney? A few of them I am guilty of taking intentionally. But most are true accidents. As such many of them come out as less "stereoscopic" and more "kinescopic" - like little unintentional movies. 
  ↳ notting hill ↳ perugia Animals are a natural fit for the concept, unpredictable as they are: 
  ↳ cat ↳ another cat ↳ dog ↳ pigeon Design-work also. (I am always indecisive.) 
- ↳ ipad sidecar I should writ
+ ↳ ipad sidecar I should write on ↳ baby book ↳ same but doing a rad flip ↳ resistor bridge ↳ leg in pieces And sculpture: 
+ ↳ olivetti ↳ charlotte? ↳ frog with a joint What fun. I have the script up on Github if you want to play with it - it'll work on your iCloud photos library if you're on a Mac, or you can point it at a directory of pictures otherwise. 
+ Cheers~ 
+ ↳ and happy birthday ig <<< older 
+ home ~ posted june 04 2026 
+ 
+ 
+ 
+ 
+ spacer 
+ more juicy text for you to read

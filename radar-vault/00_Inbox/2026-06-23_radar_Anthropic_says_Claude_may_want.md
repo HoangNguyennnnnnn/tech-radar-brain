@@ -1,126 +1,19 @@
 ---
-created: 2026-06-23
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-23
+published: Mon, 22 Jun 2026 18:05:13 +0000
 source: https://techcrunch.com/2026/06/22/anthropic-says-claude-may-want-to-see-your-id/
-published: "Mon, 22 Jun 2026 18:05:13 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # Anthropic says Claude may want to see your ID
 
 > Nguồn: https://techcrunch.com/2026/06/22/anthropic-says-claude-may-want-to-see-your-id/ · 📅 Mon, 22 Jun 2026 18:05:13 +0000
 
-TechCrunch Desktop Logo TechCrunch Mobile Logo 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Search Submit 
- 
- 
- 
- Site Search Toggle 
- Mega Menu Toggle Topics 
- Latest 
- AI 
- Amazon 
- Apps 
- Biotech & Health 
- Climate 
- Cloud Computing 
- Commerce 
- Crypto 
- Enterprise 
- EVs 
- Fintech 
- Fundraising 
- Gadgets 
- Gaming 
- Google 
- Government & Policy 
- 
- Hardware 
- Instagram 
- Layoffs 
- Media & Entertainment 
- Meta 
- Microsoft 
- Privacy 
- Robotics 
- Security 
- Social 
- Space 
- Startups 
- TikTok 
- Transportation 
- Venture 
- 
- 
- 
- 
- 
- More from TechCrunch 
- Staff 
- Events 
- Startup Battlefield 
- StrictlyVC 
- Newsletters 
- Podcasts 
- Videos 
- Partner Content 
- TechCrunch Brand Studio 
- Crunchboard 
- Contact Us 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Image Credits: Samuel Boivin/NurPhoto / Getty Images 
- 
- 
- Security 
- 
- 
- 
- 
- Anthropic says Claude may want to see your ID 
- 
- Zack Whittaker 
- 
- 
- 
- 11:05 AM PDT · June 22, 2026 
- 
- 
- 
- 
- 
- 
- 
- 
- Anthropic may ask Claude users to verify their age and identity by uploading their government-issued documents, according to a new version of the company’s privacy policy. 
+Anthropic may ask Claude users to verify their age and identity by uploading their government-issued documents, according to a new version of the company’s privacy policy. 
  The AI giant says the move was to allow users to appeal having their account flagged for potentially fraudulent activity rather than outright banning them, but comes at a time when Anthropic seeks to placate the Trump administration amid an ongoing standoff over who gets access to the company’s AI tools. 
  
  
@@ -128,4 +21,126 @@ TechCrunch Desktop Logo TechCrunch Mobile Logo
  
  According to a new section in its latest privacy policy published earlier in June and set to take effect on July 8, Anthropic says it will ask for a user to prove their age or identity “in certain circumstances,” without providing specific examples. 
  While Anthropic has long required users to be over 18 to use Claude, the company earlier this year introduced age-verification checks to comply with various states and countries that require them. Identity checks were also announced but weren’t reflected in the company’s privacy policy until more recently. 
- When triggered, the 
+ When triggered, the policy would require those users to upload a photo scan of a government-issued passport or driver’s license. Anthropic says it will also collect a person’s selfie photo or video and the person’s digitized version as a face geometry template (which some states, like Illinois, consider to be legally protected biometric data). Anthropic says it will also keep a record of the verification result, such as whether the user has reached a certain age. 
+ When reached by TechCrunch, Anthropic spokesperson Michael Aciman shared a link to an X post from Anthropic’s Thariq Shihipar saying that the change applies only to a “small subset of users” whose accounts are flagged but not outright banned. (Anthropic’s spokesperson would not say how many users is a subset, but the company is thought to have tens of millions of users monthly .) 
+ “[Anthropic’s identity verification policy ] was updated on June 17 as an update to the appeals process,” said Shihipar in the post. “It’s unrelated to the Fable or Mythos rollout.” 
+ Anthropic said it is allowed to require users to upload a copy of their IDs for a number of reasons, such as for requiring users to verify themselves for creating and administering their Claude account, and enforcing its terms of service, such as to prevent and investigate fraud, abuse, and violations of its terms, including unlawful or criminal conduct, and to investigate and resolve security issues. 
+ The move to keep closer tabs on who is using Anthropic’s AI tools may be one way for the company to comply with a variety of ongoing legal challenges, regulatory changes, and inbound pressures from the Trump administration. 
+ The tech giant remains largely at an impasse with the White House, more than a week after Trump officials effectively forced Anthropic to pull its latest cybersecurity models over allegations that an apparent jailbreak could break the models’ guardrails. Other reports have pointed to personality clashes between the company and the Trump administration as the greater culprit of the breakdown in relations. 
+ 
+ 
+ 
+ 
+ This latest clash comes months after the Department of Defense designated Anthropic a “supply chain risk”, apparently in retaliation for not allowing the government to use its technology for mass domestic surveillance or powering fully autonomous weapons. 
+ Anthropic said it uses the San Francisco-based company Persona as its identity-checking provider and that users may “see a verification prompt when accessing certain capabilities, as part of our routine platform integrity checks, or other safety and compliance measures.” 
+ Anthropic said that it decides how long Persona will retain its users’ identity documents, but Anthropic’s spokesperson did not immediately say when the data was deleted. (For context, Roblox, another customer of Persona, says users’ images are deleted “immediately” after they are processed, limiting the chance of the information later being leaked or stolen.) 
+ Persona can still face U.S. government demands for users’ information that it stores on its servers. 
+ Persona is backed by Founders Fund, an investment firm founded by Trump backer Peter Thiel, who also invests in Anthropic. The identity-checking firm has faced criticism from users for its links to Thiel. Earlier this year, Discord chose Persona for its age-verification checks , then quickly reneged following user backlash for choosing Persona. 
+ 
+ Topics 
+ age verification , Anthropic , Claude , cybersecurity , identity check , Privacy , Security 
+ 
+ When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Zack Whittaker 
+ Security Editor 
+ 
+ 
+ 
+ 
+ 
+ Zack Whittaker is the security editor at TechCrunch. He also authors the weekly cybersecurity newsletter, this week in security . 
+ He can be reached via encrypted message at zackwhittaker.1337 on Signal. You can also contact him by email, or to verify outreach, at zack.whittaker@techcrunch.com . 
+ 
+ 
+ View Bio 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ November 4 
+ Boston 
+ 
+ Last chance to save up to $190 on TechCrunch Founder Summit. Join 1,000+ founders and VCs at all stages for real-world scaling insights and connections that move the needle. Savings end June 26, 11:59 p.m. PT . 
+ REGISTER NOW 
+ 
+ 
+ 
+ Most Popular 
+ 
+ 
+ Every new iOS 27 feature that’s worth knowing about 
+ 
+ Lauren Forristal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Aura’s impressive e-ink photo frame doesn’t even look digital 
+ 
+ Amanda Silberling 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The CEO of Allbirds’ new AI biz has a plan. Now she needs a “brand-new team” 
+ 
+ Tim Fernholz 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The US says ASML’s top chip tool may be in China, but how? 
+ 
+ Connie Loizos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The 11 standout startups from YC’s Demo Day, according to VCs 
+ 
+ Marina Temkin 
+ Dominic-Madori Davis 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NASA picks Eric Schmidt’s rocket company for Mars mission, setting up a race with SpaceX 
+ 
+ Tim Fernholz 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SpaceX to acquire Cursor for $60B in stock, days after blockbuster IPO 
+ 
+ Sean O'Kane

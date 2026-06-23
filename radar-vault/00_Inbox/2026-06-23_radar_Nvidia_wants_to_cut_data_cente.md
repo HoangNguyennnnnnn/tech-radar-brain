@@ -1,126 +1,19 @@
 ---
-created: 2026-06-23
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-23
+published: Mon, 22 Jun 2026 20:08:15 +0000
 source: https://techcrunch.com/2026/06/22/nvidia-wants-to-cut-data-center-water-use-but-thats-not-the-same-as-fixing-ais-water-problem/
-published: "Mon, 22 Jun 2026 20:08:15 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # Nvidia wants to cut data center water use, but that’s not the same as fixing AI’s water problem
 
 > Nguồn: https://techcrunch.com/2026/06/22/nvidia-wants-to-cut-data-center-water-use-but-thats-not-the-same-as-fixing-ais-water-problem/ · 📅 Mon, 22 Jun 2026 20:08:15 +0000
 
-TechCrunch Desktop Logo TechCrunch Mobile Logo 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Search Submit 
- 
- 
- 
- Site Search Toggle 
- Mega Menu Toggle Topics 
- Latest 
- AI 
- Amazon 
- Apps 
- Biotech & Health 
- Climate 
- Cloud Computing 
- Commerce 
- Crypto 
- Enterprise 
- EVs 
- Fintech 
- Fundraising 
- Gadgets 
- Gaming 
- Google 
- Government & Policy 
- 
- Hardware 
- Instagram 
- Layoffs 
- Media & Entertainment 
- Meta 
- Microsoft 
- Privacy 
- Robotics 
- Security 
- Social 
- Space 
- Startups 
- TikTok 
- Transportation 
- Venture 
- 
- 
- 
- 
- 
- More from TechCrunch 
- Staff 
- Events 
- Startup Battlefield 
- StrictlyVC 
- Newsletters 
- Podcasts 
- Videos 
- Partner Content 
- TechCrunch Brand Studio 
- Crunchboard 
- Contact Us 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Image Credits: Ron and Patty Thomas / Getty Images 
- 
- 
- Climate 
- 
- 
- 
- 
- Nvidia wants to cut data center water use, but that’s not the same as fixing AI’s water problem 
- 
- Tim De Chant 
- 
- 
- 
- 1:08 PM PDT · June 22, 2026 
- 
- 
- 
- 
- 
- 
- 
- 
- Nvidia just announced a warm-water cooling system that it says can dramatically reduce the amount of water a data center uses — eliminating “pretty much all water usage” inside the data center, according to an Nvidia executive in a press release . 
+Nvidia just announced a warm-water cooling system that it says can dramatically reduce the amount of water a data center uses — eliminating “pretty much all water usage” inside the data center, according to an Nvidia executive in a press release . 
  “The water consumption challenge for data centers is largely solved,” Josh Parker, chief sustainability officer at Nvidia, recently told Axios. 
  
  
@@ -128,4 +21,128 @@ TechCrunch Desktop Logo TechCrunch Mobile Logo
  
  But that’s only part of the water story. As long as AI data centers run on fossil fuels — a choice tech companies are increasingly making — the savings stop at the data center’s walls. 
  The core issue is how Nvidia measures data center water use. According to its blog post, the company essentially draws a line around the data center. Anything inside gets counted, and anything outside gets ignored. 
- To be fair, Nvidia’s system does appear to deliver on its facility-level promise — the coolant runs in a closed loop, filled once and recirculated for the life of the facility, meaning no new water is consumed to cool th
+ To be fair, Nvidia’s system does appear to deliver on its facility-level promise — the coolant runs in a closed loop, filled once and recirculated for the life of the facility, meaning no new water is consumed to cool the chips. In favorable climates, the company says, that can amount to a 100% reduction in on-site water use. 
+ TechCrunch has asked Nvidia to clarify the matter, and we’ll update this article if we receive a reply. 
+ The problem is, water use outside of the data center — primarily in electricity generation and chip manufacturing — can double or triple the total water footprint of a facility. That means Nvidia’s solution addresses about a quarter to a third of AI data centers’ total water consumption. 
+ 
+ 
+ The new system is clever, pumping coolant into racks at 45°C (113°F). That’s hot for humans but not for computer chips. After passing through a server, the coolant emerges at 55°C (131°F), Nvidia said, bringing a significant amount of heat away from the hardware. 
+ At that temperature, the outside air in most climates can draw heat off passive radiators without evaporative cooling or, in some cases, fans. A data center without fans or chillers would not only use less water, but it would also be more efficient and quieter. 
+ But no data center can operate without an electricity supply, and many types of power plants are themselves major water consumers. 
+ 
+ 
+ 
+ 
+ Fossil fuel power plants are one of the largest water users in the U.S., consuming 2.7 billion gallons per day, according to the U.S. Geological Survey — most of it for evaporative cooling. Natural gas power plants use 1.17 liters of water for every kilowatt-hour of electricity they generate, according to a recent study . Coal plants are even more water-intensive, using 2.2 liters per kilowatt-hour. Fossil fuel power plants collectively generate about half of all data center power today, according to the IEA. 
+ Hydropower dams, which supply around 10% of data center power, don’t consume water in the same direct way, but evaporation from their reservoirs amounts to 6.8 liters lost per kilowatt-hour generated. Geothermal, a source that tech companies are starting to explore, varies widely — it can be higher or lower depending on the specific technology. Some enhanced geothermal startups, like Fervo, have pledged to use mostly “degraded” water that would otherwise go unused. 
+ Wind and solar power, on the other hand, use vanishingly small amounts of water, about 0.01 liters and 0.03 liters per kilowatt-hour, respectively — figures that include the water needed for manufacturing and cleaning solar panels. 
+ While renewables are providing a growing share of new electricity capacity, natural gas and coal are expected to provide more than 40% of new electricity needed to meet data center demand through 2030, the IEA projects. Without major changes to that trajectory, data centers will still consume large amounts of water, regardless of what Nvidia does inside its walls. 
+ 
+ Topics 
+ AI , Climate , data centers , liquid cooling , nvidia 
+ 
+ When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Tim De Chant 
+ Senior Reporter, Climate 
+ 
+ 
+ 
+ 
+ 
+ Tim De Chant is a senior climate reporter at TechCrunch. He has written for a wide range of publications, including Wired magazine, the Chicago Tribune, Ars Technica, The Wire China, and NOVA Next, where he was founding editor. 
+ De Chant is also a lecturer in MIT’s Graduate Program in Science Writing, and he was awarded a Knight Science Journalism Fellowship at MIT in 2018, during which time he studied climate technologies and explored new business models for journalism. He received his PhD in environmental science, policy, and management from the University of California, Berkeley, and his BA degree in environmental studies, English, and biology from St. Olaf College. 
+ You can contact or verify outreach from Tim by emailing tim.dechant@techcrunch.com . 
+ 
+ 
+ View Bio 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ November 4 
+ Boston 
+ 
+ Last chance to save up to $190 on TechCrunch Founder Summit. Join 1,000+ founders and VCs at all stages for real-world scaling insights and connections that move the needle. Savings end June 26, 11:59 p.m. PT . 
+ REGISTER NOW 
+ 
+ 
+ 
+ Most Popular 
+ 
+ 
+ Every new iOS 27 feature that’s worth knowing about 
+ 
+ Lauren Forristal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Aura’s impressive e-ink photo frame doesn’t even look digital 
+ 
+ Amanda Silberling 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The CEO of Allbirds’ new AI biz has a plan. Now she needs a “brand-new team” 
+ 
+ Tim Fernholz 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The US says ASML’s top chip tool may be in China, but how? 
+ 
+ Connie Loizos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The 11 standout startups from YC’s Demo Day, according to VCs 
+ 
+ Marina Temkin 
+ Dominic-Madori Davis 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NASA picks Eric Schmidt’s rocket company for Mars mission, setting up a race with SpaceX 
+ 
+ Tim Fernholz 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SpaceX to acquire Cursor for $60B in stock, days after blockbuster IPO 
+ 
+ Sean O'Kane

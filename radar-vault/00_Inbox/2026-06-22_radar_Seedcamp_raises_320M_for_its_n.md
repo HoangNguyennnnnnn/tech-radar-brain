@@ -1,131 +1,137 @@
 ---
-created: 2026-06-22
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-22
+published: Mon, 22 Jun 2026 13:37:25 +0000
 source: https://techcrunch.com/2026/06/22/seedcamp-raises-320m-for-its-new-fund-to-expand-its-us-footprint/
-published: "Mon, 22 Jun 2026 13:37:25 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # Seedcamp raises $320M for its new fund to expand its US footprint
 
 > Nguồn: https://techcrunch.com/2026/06/22/seedcamp-raises-320m-for-its-new-fund-to-expand-its-us-footprint/ · 📅 Mon, 22 Jun 2026 13:37:25 +0000
 
-TechCrunch Desktop Logo TechCrunch Mobile Logo 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Search Submit 
- 
- 
- 
- Site Search Toggle 
- Mega Menu Toggle Topics 
- Latest 
- AI 
- Amazon 
- Apps 
- Biotech & Health 
- Climate 
- Cloud Computing 
- Commerce 
- Crypto 
- Enterprise 
- EVs 
- Fintech 
- Fundraising 
- Gadgets 
- Gaming 
- Google 
- Government & Policy 
- 
- Hardware 
- Instagram 
- Layoffs 
- Media & Entertainment 
- Meta 
- Microsoft 
- Privacy 
- Robotics 
- Security 
- Social 
- Space 
- Startups 
- TikTok 
- Transportation 
- Venture 
- 
- 
- 
- 
- 
- More from TechCrunch 
- Staff 
- Events 
- Startup Battlefield 
- StrictlyVC 
- Newsletters 
- Podcasts 
- Videos 
- Partner Content 
- TechCrunch Brand Studio 
- Crunchboard 
- Contact Us 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Image Credits: Seedcamp / 
- 
- 
- Venture 
- 
- 
- 
- 
- Seedcamp raises $320M for its new fund to expand its US footprint 
- 
- Ram Iyer 
- 
- 
- 
- 6:37 AM PDT · June 22, 2026 
- 
- 
- 
- 
- 
- 
- 
- 
- After 18 years of focusing on Europe, early-stage investor Seedcamp said on Monday that it had raised $320 million for its latest fund which will see it expanding its presence in the United States. 
+After 18 years of focusing on Europe, early-stage investor Seedcamp said on Monday that it had raised $320 million for its latest fund, which will see it expanding its presence in the United States. 
  Fund VII is the investment firm’s largest so far, double the $180 million it had raised for Fund VI in 2023 . However, Seedcamp is splitting that amount to focus more on growth-stage investments: $220 million is slated for Seedcamp VII, its vehicle for early-stage investments, while the remaining $100 million is being set aside for growth-stage, follow-on investments via a new fund called Select. 
  
  
  
  
- Seedcamp already has offices in New York City and Miami, but the firm is now setting out to grow the team Stateside in an effort to connect more of its European portfolio to U.S. customers and investors, especially with San Francisco and Silicon Valley regaining their position as a center of gravity in recent years. 
+ Seedcamp already has offices in New York City and Miami, but the firm is now setting out to grow the team stateside in an effort to connect more of its European portfolio to U.S. customers and investors, especially with San Francisco and Silicon Valley regaining their position as a center of gravity in recent years. 
  “We need to plug founders to nodes that are connective,” Reshma Sohoni, Seedcamp’s co-founder and managing partner, told TechCrunch. 
- Sohoni said the firm w
+ Sohoni said the firm will continue its thesis of being one of the first investors in upcoming startups, be they pre-product, pre-revenue, or even pre-traction. The firm is tapping its extensive network of portfolio startups and LPs for deal flow. 
+ That thesis has served Seedcamp well. The firm was one of the first investors in several successful tech companies, including Fluidstack, Hopin, Pleo, Revolut, Synthesia, UiPath, and Wise. It has 12 unicorns in its portfolio of more than 550 companies and $1 billion in assets under management. 
+ Seedcamp VII is looking to invest roughly $1 million as a first check in about 100 to 120 startups, and follow on in later rounds, per Sohoni. The growth fund will invest about $3 million to $5 million per check, following on in Series B rounds and later. 
+ Sohoni said limited partners in Fund VII include British Business Bank, HarbourVest, Schroders, and Sofina, as well as 80 of its portfolio company founders who have pitched in as angel investors. 
+ Seedcamp will continue to invest across sectors, Sohoni said, though she did note the firm will continue to steer clear of capital-intensive businesses, like mobility or marketplaces. 
+ “We tend to avoid capital-intensive startups because funding working capital isn’t a great model on day one … We’re definitely a commercial-driven investor,” said Sohoni. 
+ 
+ Topics 
+ early stage funding , SeedCamp , Venture 
+ 
+ When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ram Iyer 
+ Editor 
+ 
+ 
+ 
+ 
+ 
+ Ram is a financial and tech reporter and editor. He covered North American and European M&A, equity, regulatory news and debt markets at Reuters and Acuris Global, and has also written about travel, tourism, entertainment and books. 
+ You can contact or verify outreach from Ram by emailing ram.iyer@techcrunch.com . 
+ 
+ 
+ View Bio 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ November 4 
+ Boston 
+ 
+ Last chance to save up to $190 on TechCrunch Founder Summit. Join 1,000+ founders and VCs at all stages for real-world scaling insights and connections that move the needle. Savings end June 26, 11:59 p.m. PT . 
+ REGISTER NOW 
+ 
+ 
+ 
+ Most Popular 
+ 
+ 
+ Every new iOS 27 feature that’s worth knowing about 
+ 
+ Lauren Forristal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Aura’s impressive e-ink photo frame doesn’t even look digital 
+ 
+ Amanda Silberling 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The CEO of Allbirds’ new AI biz has a plan. Now she needs a “brand-new team” 
+ 
+ Tim Fernholz 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The US says ASML’s top chip tool may be in China, but how? 
+ 
+ Connie Loizos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The 11 standout startups from YC’s Demo Day, according to VCs 
+ 
+ Marina Temkin 
+ Dominic-Madori Davis 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NASA picks Eric Schmidt’s rocket company for Mars mission, setting up a race with SpaceX 
+ 
+ Tim Fernholz 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SpaceX to acquire Cursor for $60B in stock, days after blockbuster IPO 
+ 
+ Sean O'Kane

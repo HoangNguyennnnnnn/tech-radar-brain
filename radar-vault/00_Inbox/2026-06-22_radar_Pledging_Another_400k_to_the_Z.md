@@ -1,10 +1,12 @@
 ---
-created: 2026-06-22
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-22
+published: Mon, 22 Jun 2026 13:43:01 +0000
 source: https://mitchellh.com/writing/zig-donation-2026
-published: "Mon, 22 Jun 2026 13:43:01 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # Pledging Another $400k to the Zig Software Foundation
@@ -12,16 +14,6 @@ published: "Mon, 22 Jun 2026 13:43:01 +0000"
 > Nguồn: https://mitchellh.com/writing/zig-donation-2026 · 📅 Mon, 22 Jun 2026 13:43:01 +0000
 
 Mitchell Hashimoto 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Mitchell Hashimoto 
  Pledging Another $400,000 to the Zig Software Foundation 
  June 21, 2026 
  My family is pledging another $400,000 1 to the Zig Software Foundation (ZSF). This brings
@@ -47,4 +39,14 @@ boundaries, build their own culture, and pursue quality in ways that won't make
 sense to everyone. 
  Zig is exceptional software: ambitious,
 practical, independent, and unusually serious about quality. Ghostty exists in
-large part because Zig made it possibl
+large part because Zig made it possible for me to build the kind of software I
+wanted to build. This is why I support Zig. 
+ I'm proud to support Zig and the Zig Software Foundation again. Please
+consider donating if you can. 
+ Footnotes 
+ $200,000 per year split over two years, the same structure as our 2024 donation. ↩ 
+ 
+ 
+ 
+ 
+ June 21, 2026

@@ -1,126 +1,19 @@
 ---
-created: 2026-06-22
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-22
+published: Mon, 22 Jun 2026 14:00:00 +0000
 source: https://techcrunch.com/2026/06/22/the-founder-conference-built-for-growth-techcrunch-founder-summit-pass-rates-increase-june-26/
-published: "Mon, 22 Jun 2026 14:00:00 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # The founder conference built for growth: TechCrunch Founder Summit pass rates increase June 26
 
 > Nguồn: https://techcrunch.com/2026/06/22/the-founder-conference-built-for-growth-techcrunch-founder-summit-pass-rates-increase-june-26/ · 📅 Mon, 22 Jun 2026 14:00:00 +0000
 
-TechCrunch Desktop Logo TechCrunch Mobile Logo 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Search Submit 
- 
- 
- 
- Site Search Toggle 
- Mega Menu Toggle Topics 
- Latest 
- AI 
- Amazon 
- Apps 
- Biotech & Health 
- Climate 
- Cloud Computing 
- Commerce 
- Crypto 
- Enterprise 
- EVs 
- Fintech 
- Fundraising 
- Gadgets 
- Gaming 
- Google 
- Government & Policy 
- 
- Hardware 
- Instagram 
- Layoffs 
- Media & Entertainment 
- Meta 
- Microsoft 
- Privacy 
- Robotics 
- Security 
- Social 
- Space 
- Startups 
- TikTok 
- Transportation 
- Venture 
- 
- 
- 
- 
- 
- More from TechCrunch 
- Staff 
- Events 
- Startup Battlefield 
- StrictlyVC 
- Newsletters 
- Podcasts 
- Videos 
- Partner Content 
- TechCrunch Brand Studio 
- Crunchboard 
- Contact Us 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Image Credits: Halo Creative 
- 
- 
- Startups 
- 
- 
- 
- 
- The founder conference built for growth: TechCrunch Founder Summit pass rates increase June 26 
- 
- TechCrunch Events 
- 
- 
- 
- 7:00 AM PDT · June 22, 2026 
- 
- 
- 
- 
- 
- 
- 
- 
- Founders don’t grow alone. They learn from peers tackling similar challenges, connect with those who have already navigated the road ahead, and build relationships with investors aligned with their vision. 
+Founders don’t grow alone. They learn from peers tackling similar challenges, connect with those who have already navigated the road ahead, and build relationships with investors aligned with their vision. 
  For the next five days, save up to $190 on your pass to TechCrunch Founder Summit 2026 . 
  
  
@@ -128,4 +21,139 @@ TechCrunch Desktop Logo TechCrunch Mobile Logo
  
  On November 4 in Boston, TechCrunch Founder Summit 2026 brings together 1,000+ founders and investors for a day focused on growth, execution, and building lasting connections. This is TechCrunch’s flagship founder conference, designed for founders first. The experience centers on peer-to-peer learning, candid conversations, and practical, expert-led insights, with opportunities to connect directly with investors aligned with your goals and stage of growth. 
  Early Bird pricing is available through June 26 at 11:59 p.m. PT. Save up to $190 on your pass or save even more with group discounts of up to 30% for teams of four or more. Register here . 
- Image Credits: Halo Creative A founder-focused room designed to help you move faste
+ Image Credits: Halo Creative A founder-focused room designed to help you move faster 
+ TechCrunch Founder Summit is built to help founders accelerate growth by learning directly from experienced operators, successful founders, and investors who understand the realities of building a company. 
+ At Founder Summit, you’ll connect with: 
+ Founders navigating similar growth stages. 
+ Veteran founders who have built and expanded teams, revenue, and products. 
+ Investors sharing where they’re placing their bets and where the industry is headed. 
+ Whether you’re preparing to raise capital, refining your pitch, or working toward your next milestone, Founder Summit creates opportunities for meaningful conversations and high-value connections. Grab your Early Bird ticket savings before June 26 . 
+ 
+ 
+ Image Credits: Halo Creative Practical insights for every stage of growth 
+ Founder Summit sessions focus on the moments that shape a company’s trajectory. Breakout and roundtable discussions are designed to be actionable, relevant, and immediately useful. 
+ Past topics have included: 
+ How to raise a Series A. 
+ Building pitch decks that resonate with investors. 
+ Knowing when to raise for Series C and beyond. 
+ Reaching $10 million ARR. 
+ How and when to sell your startup. 
+ Preparing your company to go public. 
+ These sessions are designed to give founders the clarity, confidence, and strategies needed to reach the next stage. Register now to lock in up to $190 in ticket savings. 
+ Image Credits: Halo Creative Learn from founders and investors shaping the future of innovation 
+ Past speakers have shared candid lessons on building companies, raising capital, and navigating growth, including: 
+ 
+ 
+ 
+ 
+ Jon McNeill, former president of Tesla turned investor, on why reviewing the real product over a mockup drives innovation . 
+ Cathy Gao, partner at Sapphire Ventures, on what founders need to prepare for heading into Series C . 
+ Jahanvi Sardana, partner at Index Ventures, on what founders should focus on instead of TAM . 
+ Additional speakers have included leaders from Sequoia Capital, NFX, Underscore VC, Glasswing Ventures, Wing Venture Capital, Construct Capital, Greylock, and Precursor Ventures. 
+ The 2026 agenda is taking shape, with additional founders, operators, and investors to be announced soon. Visit the event website for the latest updates. 
+ If you’re interested in leading the conversation in a roundtable or breakout session, submit your speaking topic for a chance to be voted onto the agenda by the TechCrunch audience. 
+ Image Credits: Halo Creative Build the relationships that help your company grow at the lowest rates 
+ TechCrunch Founder Summit 2026 is where founders come to learn faster, connect more intentionally, and gain practical insights for growth. 
+ Join founder-focused conversations. Learn proven strategies. Build relationships that support your next stage of growth. 
+ Save up to $190 on your pass and up to 30% when registering as a group by June 26 at 11:59 p.m. PT. Register now and secure your spot in Boston . 
+ Interested in exhibiting at TechCrunch Founder Summit 2026? Reserve your exhibit table and connect directly with founders, investors, and startup decision-makers. 
+ Image Credits: Halo Creative 
+ Topics 
+ AI , Fundraising , Startups , TechCrunch Founder Summit 2026 , Venture 
+ 
+ When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. 
+ 
+ 
+ 
+ 
+ 
+ 
+ TechCrunch Events 
+ 
+ 
+ 
+ View Bio 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ November 4 
+ Boston 
+ 
+ Last chance to save up to $190 on TechCrunch Founder Summit. Join 1,000+ founders and VCs at all stages for real-world scaling insights and connections that move the needle. Savings end June 26, 11:59 p.m. PT . 
+ REGISTER NOW 
+ 
+ 
+ 
+ Most Popular 
+ 
+ 
+ Every new iOS 27 feature that’s worth knowing about 
+ 
+ Lauren Forristal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Aura’s impressive e-ink photo frame doesn’t even look digital 
+ 
+ Amanda Silberling 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The CEO of Allbirds’ new AI biz has a plan. Now she needs a “brand-new team” 
+ 
+ Tim Fernholz 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The US says ASML’s top chip tool may be in China, but how? 
+ 
+ Connie Loizos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The 11 standout startups from YC’s Demo Day, according to VCs 
+ 
+ Marina Temkin 
+ Dominic-Madori Davis 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NASA picks Eric Schmidt’s rocket company for Mars mission, setting up a race with SpaceX 
+ 
+ Tim Fernholz 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SpaceX to acquire Cursor for $60B in stock, days after blockbuster IPO 
+ 
+ Sean O'Kane

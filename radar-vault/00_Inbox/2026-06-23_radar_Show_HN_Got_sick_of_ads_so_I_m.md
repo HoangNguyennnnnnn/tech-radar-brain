@@ -22,15 +22,16 @@ Tuesday, June 23, 2026
  Logic puzzles, set fresh every morning 
  
  Puzzle types 10 
- · Puzzles solved 3,460 
+ · Puzzles solved 3,906 
  · New puzzles Daily 
  · Cost to play Free 
+ 
  The lead story 
  Fresh grids, printed daily. 
  A daily workout for the part of you that loves a hard problem.
  Free to play, no ads. When a puzzle type wins you over, a one-time
  unlock opens its full catalog forever. 
- Play today's puzzle, Nonogram → Browse all puzzles ↓ 
+ Browse all puzzles ↓ 
  A different game is featured every day. 
  
  5 
@@ -116,7 +117,8 @@ Tuesday, June 23, 2026
  9 
  
  
- Fig. 1, the day's grid, replayed No. 174 Section B · The puzzle page 
+ Fig. 1, the day's grid, replayed No. 174 
+ Section B · The puzzle page 
  Pick your puzzle 
  
  View leaderboards → 
@@ -125,87 +127,56 @@ Tuesday, June 23, 2026
  Sudoku 
  Fill a 9-by-9 grid with no repeats. 
  
- Easy Med Hard 
+ 
  
  
  Killer Sudoku 
  Sudoku with cage sum clues. 
  
- Easy Med Hard 
+ 
  
  
  Calcudoku 
  Sudoku with cage arithmetic clues. 
  
- Easy Med Hard 
+ 
  
  
  X Sudoku 
  Sudoku plus main diagonals contain 1-9. 
  
- Easy Med Hard 
+ 
  
  
  Kakuro 
  Fill runs to match clue sums, no repeats. 
  
- Easy Med Hard 
+ 
  
  
  Ripple Effect 
  Fill the rooms, space out the repeats. 
  
- Easy Med Hard 
+ 
  
  
  Crossmath 
  Crossword + math = fun! 
  
- Easy Med Hard 
+ 
  
  
  Nonogram 
  Reveal pixel art by filling a grid. 
  
- Easy Med Hard 
+ 
  
  
  Number Loop 
  Draw a closed loop to match number edges. 
  
- Easy Med Hard 
+ 
  
  
  Star Battle 
- Place the stars, no two may touch. 
- 
- Easy Med Hard 
- 
- 
- How it works 
- Free to play, no surprises. 
- 
- Step one 
- Try it, no account 
- Play one puzzle at each difficulty in every type with no account, just to see what you like. 
- 
- Step two 
- A free account, lots more free 
- A free account unlocks plenty more free puzzles, plus saved progress, stats, achievements,
- leaderboards and dark mode. 
- 
- Step three 
- One-time unlock, when ready 
- Love a puzzle type? A single one-time purchase opens its full catalog forever. No subscription, ever. 
- 
- That is the whole business model. No ads, no subscription, and we never sell your data.
- Read more about Puzzle Lair . 
- Create free account Log in 
- 
- 
- 
- 
- Confirm action 
- 
- 
- Cancel Confirm
+ Place the stars, no two may touch.

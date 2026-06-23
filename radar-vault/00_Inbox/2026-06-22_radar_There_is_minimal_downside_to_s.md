@@ -1,10 +1,12 @@
 ---
-created: 2026-06-22
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-22
+published: Sun, 21 Jun 2026 20:56:01 +0000
 source: https://www.marble.onl/posts/cancel_claude.html
-published: "Sun, 21 Jun 2026 20:56:01 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # There is minimal downside to switching to open models
@@ -43,4 +45,43 @@ and trust them to handle them appropriately.
  Open models are served via various means, some by the companies that
 released them and some by third parties like OpenRouter. Unfortunately,
 both of these routes are dodgier in terms of privacy and data sharing,
-and I would not feel th
+and I would not feel the same comfort sending API calls containing
+client or confidential data to them 3 . 
+ The other option or course is to run them yourself. This solves the
+privacy issue but is at least two of expensive, complicated, and
+comparatively slow. 
+ Up until recently, open models had mostly been a hobby for me. I’ve
+tinkered with them since the original Llama leak, and occasionally used
+them when I has a niche use case, but for most professional work, I
+stuck with the Big 2. This appears to be changing, with Claude’s ID
+verification rollout 4 . It was inevitable that things would
+get worse for users, and the writing was on the wall anyway recently
+with all the new “safeguards” on recent models and the whole Mythos
+thing. I’m not going to spend time talking about why I’m not going to
+indulge ID verification (or the LARPing that surrounds it) but what is
+immediately concerning is what kind of professional penalty it will
+incur to stop using the top models. 
+ I’m hoping it’s going to be minimal. I’m already set up to run a
+range of open models either locally or in the cloud, there are good
+coding harnesses for open models, and most importantly the open models
+are now very close to the leaders and typically trail only by a few
+months. This doesn’t feel like 2008 Linux vs Windows, it’s much closer.
+I expect productivity will take a short-term hit, but don’t think it’s a
+deal breaker the way switching from Matlab to GNU Octave would have been
+when I was doing research. 
+ I’m assuming a technical job that includes general
+purpose work that requires productivity software like MS Office etc. ↩︎ 
+ 
+ I use “open” here to mean the weights are available, I
+have written extensively on why I don’t consider this automatically open
+source, but I’m using “open” as shorthand. And unlike when I addressed
+this previously, the current leading open models generally are MIT
+licensed which I do consider open source, though many don’t. ↩︎ 
+ 
+ I won’t dwell on this, happy to be corrected, but in my
+experience under normal circumstances nobody balks if you tell them
+you’re using OpenAI or Anthropic. If you’re sending requests to Deepseek
+or OpenRouter etc. there are likely to be more concerns, regardless of
+the underlying truth. ↩︎ 
+ 
+ https://support.claude.com/en/articles/14328960-identity-verification-on-claude ↩︎

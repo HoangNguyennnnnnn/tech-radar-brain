@@ -584,11 +584,18 @@ def synthesize_notes(
     if mode == "llm":                         # có phân tích → decay + bảng nổi cộm
         archived = _archive_cold_topics(vault, today, archive_days=archive_days)
         _build_trending_topics(vault, today, decay_days=decay_days)
-    else:                                     # fallback: note thô 1 tin (giữ thông tin)
+    elif not analyze:                         # --no-analyze: chủ ý lấy note thô 1 tin/file
         for r in recs:
             stem = wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}")
             (wdir / f"{stem}.md").write_text(_render_raw_note(r, today), "utf-8")
             created.append(stem)
+    else:                                     # analyze=True nhưng LLM lỗi toàn bộ lô (vd 503)
+        logger.warning("radar notes: mọi lô LLM lỗi → GIỮ topic note cũ, không tạo note thô")
+        wiki.log_event(vault, "radar", "0 note", "→ LLM tạm lỗi, giữ note cũ")
+        return {
+            "error": "LLM tạm lỗi (vd 503 quá tải) — giữ note cũ, thử lại sau",
+            "mode": "raw", "notes": 0, "updated": 0, "archived": 0, "linked": 0, "titles": [],
+        }
     wiki.rebuild_index(vault)
     wiki.log_event(
         vault, "radar", f"{len(created)} note",

@@ -10,31 +10,28 @@ updated: 2026-06-23
 
 ## 🔥 Chủ đề đang nóng
 
-- [[Radar — Mô hình AI, Phát triển và Nguồn mở]] — 15 nguồn · mới hôm nay · *cơ hội*
-- [[Radar — Thách thức An ninh mạng và Quyền riêng tư]] — 12 nguồn · mới hôm nay · *xu hướng*
-- [[Radar — AI Agents & Ứng Dụng Thực Tế]] — 6 nguồn · mới hôm nay · *cơ hội*
-- [[Radar — Các vấn đề Công nghệ và Xã hội rộng hơn]] — 6 nguồn · mới hôm nay · *cơ hội*
-- [[Radar — Cập nhật Phần mềm và Hệ sinh thái]] — 6 nguồn · mới hôm nay · *xu hướng*
-- [[Radar — Hạ tầng AI và Thách thức Bền vững]] — 5 nguồn · mới hôm nay · *cơ hội*
-- [[Radar — Đầu tư, Tài trợ và Khởi nghiệp]] — 5 nguồn · mới hôm nay · *cơ hội*
-- [[Radar — Tiến Bộ Công Nghệ AI Nền Tảng (LLMs & Fine-tuning)]] — 4 nguồn · mới hôm nay · *cơ hội*
-- [[Radar — Chính Sách, Đạo Đức & Rủi Ro AI]] — 3 nguồn · mới hôm nay · *xu hướng*
-- [[Radar — Công Nghệ Y Sinh & Giao Diện Não-Máy Tính (BCI)]] — 3 nguồn · mới hôm nay · *cơ hội*
-- [[Radar — Năng Lượng & Giải Pháp Khí Hậu]] — 3 nguồn · mới hôm nay · *cơ hội*
-- [[Radar — Robotics & Hệ Thống Tự Hành]] — 3 nguồn · mới hôm nay · *cơ hội*
-- [[Radar — Thị trường Xe điện (EV) và An toàn Giao thông]] — 3 nguồn · mới hôm nay · *xu hướng*
-- [[Radar — Dữ Liệu Cá Nhân & Giá Trị Của Metrics]] — 2 nguồn · mới hôm nay · *vấn đề*
-- [[Radar — Khoa Học Cơ Bản & Khám Phá Vũ Trụ]] — 2 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Xu hướng & Chiến lược kinh doanh công nghệ]] — 13 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — An ninh mạng & Quyền riêng tư dữ liệu]] — 12 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — AI Models & Nền tảng]] — 11 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Phát triển phần mềm & Công cụ]] — 10 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Chính sách & Quản lý AI]] — 6 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Công Nghệ Khí Hậu và Năng Lượng Tái Tạo]] — 5 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Năng lượng & Bền vững trong ngành Tech]] — 5 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Đột Phá và Tối Ưu Hóa Mô Hình AI Lớn (LLM)]] — 5 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — AI Agents & Tự động hóa]] — 4 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống]] — 3 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Giao Diện Não-Máy Tính (BCI) và Ứng Dụng Y Tế]] — 3 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Khoa Học Cơ Bản- Săn Lùng Vật Chất Tối]] — 3 nguồn · mới hôm nay · *thông tin*
+- [[Radar — AI Trong Robot và Tự Động Hóa Chuyển Động]] — 2 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — AI Ứng Dụng Thực Tế và Trải Nghiệm Người Dùng]] — 2 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Hạ tầng & Kỹ thuật]] — 2 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Khoa Học Về Cảm Giác Nội Tại (Interoception)]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Bền vững & Khai thác không gian]] — 1 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số]] — 1 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Minh Bạch và Đạo Đức Trong Thị Trường Số]] — 1 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất]] — 1 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Triết Lý Về Số Liệu và Đo Lường]] — 1 nguồn · mới hôm nay · *thông tin*
 
 ## ⚠️ Vấn đề / cơ hội đang nổi
 
-- [[Radar — AI Agents & Ứng Dụng Thực Tế]] — *cơ hội*
-- [[Radar — Các vấn đề Công nghệ và Xã hội rộng hơn]] — *cơ hội*
-- [[Radar — Công Nghệ Y Sinh & Giao Diện Não-Máy Tính (BCI)]] — *cơ hội*
-- [[Radar — Dữ Liệu Cá Nhân & Giá Trị Của Metrics]] — *vấn đề*
-- [[Radar — Hạ tầng AI và Thách thức Bền vững]] — *cơ hội*
-- [[Radar — Mô hình AI, Phát triển và Nguồn mở]] — *cơ hội*
-- [[Radar — Năng Lượng & Giải Pháp Khí Hậu]] — *cơ hội*
-- [[Radar — Robotics & Hệ Thống Tự Hành]] — *cơ hội*
-- [[Radar — Tiến Bộ Công Nghệ AI Nền Tảng (LLMs & Fine-tuning)]] — *cơ hội*
-- [[Radar — Đầu tư, Tài trợ và Khởi nghiệp]] — *cơ hội*
+_(không có)_

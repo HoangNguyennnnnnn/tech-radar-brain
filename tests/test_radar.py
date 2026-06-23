@@ -92,16 +92,10 @@ def test_radar_crawl_captures_published_date(tmp_path: Path, monkeypatch):
 def test_radar_notes_creates_per_item_files_with_source(tmp_path: Path, monkeypatch):
     _mock_fetch(monkeypatch)
     radar.crawl(tmp_path, feeds=["http://feed"])
-
-    def _raise(*a, **k):
-        raise RuntimeError("quota")
-
-    import secondbrain.llm as llm
-    monkeypatch.setattr(llm, "complete", _raise)
-    res = radar.synthesize_notes(tmp_path, limit=10, link=False)  # quota lỗi → note thô vẫn ra
+    res = radar.synthesize_notes(tmp_path, limit=10, analyze=False, link=False)  # --no-analyze
     assert res["mode"] == "raw" and res["notes"] == 2
     notes = list((tmp_path / "_Wiki").glob("Radar — *.md"))
-    assert len(notes) == 2                                     # NHIỀU note, mỗi tin 1 file
+    assert len(notes) == 2                                     # note thô, mỗi tin 1 file
     txt = notes[0].read_text(encoding="utf-8")
     assert "source:" in txt and "https://ex.com" in txt        # ghi rõ nguồn
 
@@ -193,6 +187,20 @@ def test_radar_notes_cluster_into_topic_notes(tmp_path: Path, monkeypatch):
     assert "## 💡 Cơ hội & chiến lược kinh doanh" in blob       # chủ đề có chiến lược KD
     info = next(v for k, v in notes.items() if "mã nguồn mở" in k)
     assert "chiến lược kinh doanh" not in info                 # chủ đề không có ý tưởng → không ép
+
+
+def test_radar_notes_llm_fail_keeps_existing(tmp_path: Path, monkeypatch):
+    _mock_fetch(monkeypatch)
+    radar.crawl(tmp_path, feeds=["http://feed"])
+
+    def boom(*a, **k):
+        raise RuntimeError("503 ServiceUnavailable")
+
+    import secondbrain.llm as llm
+    monkeypatch.setattr(llm, "complete", boom)
+    res = radar.synthesize_notes(tmp_path, limit=10, link=False)   # analyze mặc định, LLM lỗi
+    assert "error" in res and res["notes"] == 0                    # KHÔNG clobber bằng note thô
+    assert not list((tmp_path / "_Wiki").glob("Radar — *.md"))     # giữ nguyên (không tạo note rác)
 
 
 def test_radar_topic_note_updates_on_rerun(tmp_path: Path, monkeypatch):

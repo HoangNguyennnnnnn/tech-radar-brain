@@ -93,7 +93,10 @@ def complete(
     for i, m in enumerate(chain):
         try:
             logger.info(f"Calling LLM: {m}")
-            resp = litellm.completion(model=m, messages=messages, temperature=temp)
+            # num_retries: litellm tự thử lại với backoff khi lỗi tạm (429/503 quá tải) → bớt rớt
+            resp = litellm.completion(
+                model=m, messages=messages, temperature=temp, num_retries=3,
+            )
             logger.info(f"✓ {m} responded ({len(resp.choices[0].message.content or '')} chars)")
             return resp.choices[0].message.content or ""
         except Exception as e:  # quota/auth/network — thử model kế tiếp nếu còn

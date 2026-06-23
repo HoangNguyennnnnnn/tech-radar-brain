@@ -240,3 +240,68 @@
 
 ## [2026-06-23] evolve | Radar — Dữ Liệu Cá Nhân & Giá Trị Của Metrics
 → nối Radar — Mô hình AI, Phát triển và Nguồn mở
+
+## [2026-06-23] query | công nghệ mới
+
+## [2026-06-23] radar | 80 note
+→ mode=raw · 0 cập nhật · 0 archived
+
+## [2026-06-23] radar | 21 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-23] evolve | Radar — AI Models & Nền tảng
+→ nối Radar — Đột Phá và Tối Ưu Hóa Mô Hình AI Lớn (LLM), Radar — AI Agents & Tự động hóa, Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống
+
+## [2026-06-23] evolve | Radar — AI Agents & Tự động hóa
+→ nối Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống, Radar — AI Ứng Dụng Thực Tế và Trải Nghiệm Người Dùng, Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất
+
+## [2026-06-23] evolve | Radar — An ninh mạng & Quyền riêng tư dữ liệu
+→ nối Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống, Radar — AI Ứng Dụng Thực Tế và Trải Nghiệm Người Dùng, Radar — Chính sách & Quản lý AI
+
+## [2026-06-23] evolve | Radar — Năng lượng & Bền vững trong ngành Tech
+→ nối Radar — Công Nghệ Khí Hậu và Năng Lượng Tái Tạo, Radar — Bền vững & Khai thác không gian, Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất
+
+## [2026-06-23] evolve | Radar — Xu hướng & Chiến lược kinh doanh công nghệ
+→ nối Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất, Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống, Radar — Chính sách & Quản lý AI
+
+## [2026-06-23] evolve | Radar — Phát triển phần mềm & Công cụ
+→ nối Radar — AI Models & Nền tảng
+
+## [2026-06-23] evolve | Radar — Chính sách & Quản lý AI
+→ nối Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số, Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống, Radar — AI Agents & Tự động hóa
+
+## [2026-06-23] evolve | Radar — Bền vững & Khai thác không gian
+→ nối Radar — Công Nghệ Khí Hậu và Năng Lượng Tái Tạo, Radar — Khoa Học Cơ Bản- Săn Lùng Vật Chất Tối, Radar — Triết Lý Về Số Liệu và Đo Lường
+
+## [2026-06-23] evolve | Radar — Đột Phá và Tối Ưu Hóa Mô Hình AI Lớn (LLM)
+→ nối Radar — AI Agents & Tự động hóa, Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất, Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống
+
+## [2026-06-23] evolve | Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống
+→ nối Radar — AI Ứng Dụng Thực Tế và Trải Nghiệm Người Dùng, Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất, Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số
+
+## [2026-06-23] evolve | Radar — AI Trong Robot và Tự Động Hóa Chuyển Động
+→ nối Radar — AI Agents & Tự động hóa, Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất, Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống
+
+## [2026-06-23] evolve | Radar — AI Ứng Dụng Thực Tế và Trải Nghiệm Người Dùng
+→ nối Radar — Chính sách & Quản lý AI, Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất, Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số
+
+## [2026-06-23] evolve | Radar — Giao Diện Não-Máy Tính (BCI) và Ứng Dụng Y Tế
+→ nối Radar — Khoa Học Về Cảm Giác Nội Tại (Interoception), Radar — Triết Lý Về Số Liệu và Đo Lường, Radar — AI Agents & Tự động hóa
+
+## [2026-06-23] evolve | Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số
+→ nối Radar — AI Agents & Tự động hóa, Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất, Radar — Xu hướng & Chiến lược kinh doanh công nghệ
+
+## [2026-06-23] evolve | Radar — Công Nghệ Khí Hậu và Năng Lượng Tái Tạo
+→ nối Radar — Triết Lý Về Số Liệu và Đo Lường, Radar — Chính sách & Quản lý AI, Radar — Khoa Học Cơ Bản- Săn Lùng Vật Chất Tối
+
+## [2026-06-23] evolve | Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất
+→ nối Radar — Chính sách & Quản lý AI, Radar — Triết Lý Về Số Liệu và Đo Lường, Radar — AI Models & Nền tảng
+
+## [2026-06-23] evolve | Radar — Khoa Học Cơ Bản- Săn Lùng Vật Chất Tối
+→ nối Radar — Khoa Học Về Cảm Giác Nội Tại (Interoception), Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống
+
+## [2026-06-23] evolve | Radar — Khoa Học Về Cảm Giác Nội Tại (Interoception)
+→ nối Radar — Triết Lý Về Số Liệu và Đo Lường, Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống, Radar — AI Agents & Tự động hóa
+
+## [2026-06-23] evolve | Radar — Triết Lý Về Số Liệu và Đo Lường
+→ nối Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống, Radar — AI Agents & Tự động hóa, Radar — Chính sách & Quản lý AI

@@ -1,105 +1,19 @@
 ---
-created: 2026-06-22
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-22
+published: Sun, 21 Jun 2026 16:35:00 +0000
 source: https://techcrunch.com/2026/06/21/polymarket-reportedly-paid-creators-to-post-deceptive-videos-about-fake-bets/
-published: "Sun, 21 Jun 2026 16:35:00 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
 ---
 
 # Polymarket reportedly paid creators to post deceptive videos about fake bets
 
 > Nguồn: https://techcrunch.com/2026/06/21/polymarket-reportedly-paid-creators-to-post-deceptive-videos-about-fake-bets/ · 📅 Sun, 21 Jun 2026 16:35:00 +0000
 
-TechCrunch Desktop Logo TechCrunch Mobile Logo 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Search Submit 
- 
- 
- 
- Site Search Toggle 
- Mega Menu Toggle Topics 
- Latest 
- AI 
- Amazon 
- Apps 
- Biotech & Health 
- Climate 
- Cloud Computing 
- Commerce 
- Crypto 
- Enterprise 
- EVs 
- Fintech 
- Fundraising 
- Gadgets 
- Gaming 
- Google 
- Government & Policy 
- 
- Hardware 
- Instagram 
- Layoffs 
- Media & Entertainment 
- Meta 
- Microsoft 
- Privacy 
- Robotics 
- Security 
- Social 
- Space 
- Startups 
- TikTok 
- Transportation 
- Venture 
- 
- 
- 
- 
- 
- More from TechCrunch 
- Staff 
- Events 
- Startup Battlefield 
- StrictlyVC 
- Newsletters 
- Podcasts 
- Videos 
- Partner Content 
- TechCrunch Brand Studio 
- Crunchboard 
- Contact Us 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- In Brief Posted: 
+In Brief Posted: 
  9:35 AM PDT · June 21, 2026 
  
  
@@ -116,4 +30,89 @@ TechCrunch Desktop Logo TechCrunch Mobile Logo
  
  The WSJ said the company also told those creators not to specify that they’d been paid by Polymarket, although the creators started adding “@polymarket partner” to their bios after journalists began asking questions. 
  Razeen Khan, a college student and creator who worked with Polymarket until March, compared the practice to commercials that make fast food look more appealing than it is in real life: “We’re depicting what actually happens.” 
- Polyma
+ Polymarket said it is “committed to maintaining accurate, fair, and transparent markets” and plans to conduct an audit of its promotional content. 
+ 
+ Topics 
+ Crypto , In Brief , Media & Entertainment , Polymarket 
+ 
+ 
+ 
+ 
+ 
+ November 4 
+ Boston 
+ 
+ Last chance to save up to $190 on TechCrunch Founder Summit. Join 1,000+ founders and VCs at all stages for real-world scaling insights and connections that move the needle. Savings end June 26, 11:59 p.m. PT . 
+ REGISTER NOW 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Newsletters 
+ See More 
+ 
+ Subscribe for the industry’s biggest tech news 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related 
+ AI 
+ The AI world is getting ‘loopy’ 
+ Russell Brandom 
+ 7 hours ago 
+ 
+ 
+ 
+ 
+ Apps 
+ Instagram looks to take on streaming services with longer-form, episodic and live formats for its TV app 
+ Aisha Malik 
+ 13 hours ago 
+ 
+ 
+ 
+ 
+ 
+ 
+ Latest in Crypto 
+ 
+ In Brief 
+ 
+ Polymarket reportedly paid creators to post deceptive videos about fake bets 
+ Anthony Ha 
+ 1 day ago 
+ 
+ 
+ 
+ 
+ In Brief 
+ 
+ Sam Bankman-Fried applies for a pardon from Trump 
+ Sean O'Kane 
+ Jun 8, 2026 
+ 
+ 
+ 
+ 
+ TechCrunch Disrupt 2026 
+ Today is the last day to apply to speak at TechCrunch Disrupt 2026 
+ TechCrunch Events 
+ May 29, 2026

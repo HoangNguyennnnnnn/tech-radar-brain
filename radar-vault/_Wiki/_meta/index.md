@@ -5,7 +5,7 @@ updated: 2026-06-23
 
 # Index — Catalog wiki
 
-> 17 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 23 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Maps
 
@@ -14,18 +14,24 @@ updated: 2026-06-23
 
 ## Note
 
-- [[Radar — AI Agents & Ứng Dụng Thực Tế]] — 💡 Cơ hội · 6 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (6 nguồn)
-- [[Radar — Chính Sách, Đạo Đức & Rủi Ro AI]] — 📈 Xu hướng · 3 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (3 nguồn)
-- [[Radar — Các vấn đề Công nghệ và Xã hội rộng hơn]] — 💡 Cơ hội · 6 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (6 nguồn)
-- [[Radar — Công Nghệ Y Sinh & Giao Diện Não-Máy Tính (BCI)]] — 💡 Cơ hội · 3 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (3 nguồn)
-- [[Radar — Cập nhật Phần mềm và Hệ sinh thái]] — 📈 Xu hướng · 6 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (6 nguồn)
-- [[Radar — Dữ Liệu Cá Nhân & Giá Trị Của Metrics]] — ⚠️ Vấn đề · 2 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (2 nguồn)
-- [[Radar — Hạ tầng AI và Thách thức Bền vững]] — 💡 Cơ hội · 5 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (5 nguồn)
-- [[Radar — Khoa Học Cơ Bản & Khám Phá Vũ Trụ]] — 📈 Xu hướng · 2 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (2 nguồn)
-- [[Radar — Mô hình AI, Phát triển và Nguồn mở]] — 💡 Cơ hội · 15 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (15 nguồn)
-- [[Radar — Năng Lượng & Giải Pháp Khí Hậu]] — 💡 Cơ hội · 3 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (3 nguồn)
-- [[Radar — Robotics & Hệ Thống Tự Hành]] — 💡 Cơ hội · 3 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (3 nguồn)
-- [[Radar — Thách thức An ninh mạng và Quyền riêng tư]] — 📈 Xu hướng · 12 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (12 nguồn)
-- [[Radar — Thị trường Xe điện (EV) và An toàn Giao thông]] — 📈 Xu hướng · 3 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (3 nguồn)
-- [[Radar — Tiến Bộ Công Nghệ AI Nền Tảng (LLMs & Fine-tuning)]] — 💡 Cơ hội · 4 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (4 nguồn)
-- [[Radar — Đầu tư, Tài trợ và Khởi nghiệp]] — 💡 Cơ hội · 5 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (5 nguồn)
+- [[Radar — AI Agents & Tự động hóa]] — 📈 Xu hướng · 4 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (4 nguồn)
+- [[Radar — AI Models & Nền tảng]] — 📈 Xu hướng · 11 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (11 nguồn)
+- [[Radar — AI Trong Robot và Tự Động Hóa Chuyển Động]] — 📈 Xu hướng · 2 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (2 nguồn)
+- [[Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống]] — 📈 Xu hướng · 3 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (3 nguồn)
+- [[Radar — AI Ứng Dụng Thực Tế và Trải Nghiệm Người Dùng]] — 📈 Xu hướng · 2 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (2 nguồn)
+- [[Radar — An ninh mạng & Quyền riêng tư dữ liệu]] — 📈 Xu hướng · 12 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (12 nguồn)
+- [[Radar — Bền vững & Khai thác không gian]] — 📈 Xu hướng · 1 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: low (1 nguồn)
+- [[Radar — Chính sách & Quản lý AI]] — 📈 Xu hướng · 6 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (6 nguồn)
+- [[Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số]] — 📄 Thông tin · 1 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: low (1 nguồn)
+- [[Radar — Công Nghệ Khí Hậu và Năng Lượng Tái Tạo]] — 📈 Xu hướng · 5 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (5 nguồn)
+- [[Radar — Giao Diện Não-Máy Tính (BCI) và Ứng Dụng Y Tế]] — 📈 Xu hướng · 3 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (3 nguồn)
+- [[Radar — Hạ tầng & Kỹ thuật]] — 📈 Xu hướng · 2 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (2 nguồn)
+- [[Radar — Khoa Học Cơ Bản- Săn Lùng Vật Chất Tối]] — 📄 Thông tin · 3 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (3 nguồn)
+- [[Radar — Khoa Học Về Cảm Giác Nội Tại (Interoception)]] — 📄 Thông tin · 2 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: medium (2 nguồn)
+- [[Radar — Minh Bạch và Đạo Đức Trong Thị Trường Số]] — 📄 Thông tin · 1 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: low (1 nguồn)
+- [[Radar — Năng lượng & Bền vững trong ngành Tech]] — 📈 Xu hướng · 5 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (5 nguồn)
+- [[Radar — Phát triển phần mềm & Công cụ]] — 📈 Xu hướng · 10 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (10 nguồn)
+- [[Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất]] — 📈 Xu hướng · 1 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: low (1 nguồn)
+- [[Radar — Triết Lý Về Số Liệu và Đo Lường]] — 📄 Thông tin · 1 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: low (1 nguồn)
+- [[Radar — Xu hướng & Chiến lược kinh doanh công nghệ]] — 📈 Xu hướng · 13 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (13 nguồn)
+- [[Radar — Đột Phá và Tối Ưu Hóa Mô Hình AI Lớn (LLM)]] — 📈 Xu hướng · 5 nguồn · 🗓 🆕 Mới 2026-06-23 · coverage: high (5 nguồn)

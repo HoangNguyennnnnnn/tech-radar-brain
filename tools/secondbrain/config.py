@@ -35,10 +35,13 @@ class Settings(BaseSettings):
     llm_model: str = "gemini/gemini-2.5-flash"
     llm_temperature: float = 0.2
 
-    # Fallback chain khi model chính lỗi quota/auth (csv litellm model ids).
-    #   vd "ollama/llama3.2,ollama/qwen2.5:3b" — cần Ollama đang chạy local.
-    # Để rỗng = không fallback. Phục vụ chống-quota: cloud hết → local đỡ.
-    llm_fallback: str = ""
+    # Fallback chain khi model chính lỗi quota/auth (csv litellm model ids) — thử lần lượt.
+    # Mặc định: khi gemini-2.5-flash hết 20 req/ngày (free tier) → nhảy sang model còn quota.
+    #   3.1-flash-lite có 500 req/ngày → "ngựa thồ" hiếm khi cạn; rồi 3.5-flash, 2.5-flash-lite.
+    # Đổi/ thêm tuỳ ý (vd thêm "ollama/qwen2.5" để chạy local khi offline). Rỗng = không fallback.
+    llm_fallback: str = (
+        "gemini/gemini-3.1-flash-lite,gemini/gemini-3.5-flash,gemini/gemini-2.5-flash-lite"
+    )
 
     # Embedding (fastembed). Vault đa ngữ (Việt/Nhật) → model đa ngữ fastembed HỖ TRỢ:
     # "sentence-transformers/paraphrase-multilingual-mpnet-base-v2" (drop-in, không cần prefix).

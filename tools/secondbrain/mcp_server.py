@@ -519,7 +519,7 @@ class MCPServer:
             }
         return wiki.ingest(self.vault_path, source, page_title=title or None)
 
-    def wiki_query(self, question: str, k: int = 5) -> dict:
+    def wiki_query(self, question: str, k: int = 100) -> dict:
         from . import wiki
 
         return wiki.query_context(self.vault_path, question or "", k=k)

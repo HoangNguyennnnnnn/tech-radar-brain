@@ -75,3 +75,6 @@
 
 ## [2026-06-23] evolve | Radar — Tái cấu trúc Doanh nghiệp & Thị trường
 → nối Radar — Tác động của AI đến Hạ tầng Công nghệ & Dữ liệu
+
+## [2026-06-23] radar | 25 note
+→ mode=raw · 0 cập nhật · 0 archived

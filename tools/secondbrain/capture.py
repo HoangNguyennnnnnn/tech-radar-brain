@@ -27,7 +27,10 @@ from urllib.request import Request, urlopen
 logger = logging.getLogger("secondbrain.capture")
 
 _INBOX = "00_Inbox"
-_UA = "Mozilla/5.0 (compatible; SecondBrain/1.0; +local)"
+_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+)
 # GitHub gist: trang HTML đầy chrome (Sign in/Star/Download) → strip ra rác.
 # Bắt URL gist để lấy RAW (sạch, đủ) + comment qua API thay vì parse HTML.
 _GIST_RE = re.compile(r"gist\.github\.com/([^/?#]+)/([0-9a-fA-F]{16,})")
@@ -44,30 +47,47 @@ class CaptureResult:
 # ── HTML → text (stdlib) ───────────────────────────────────────────────────────
 
 class _TextExtractor(HTMLParser):
-    """Bóc text từ HTML, bỏ qua script/style/nav."""
+    """Bóc text từ HTML. ƯU TIÊN nội dung trong <article>/<main> → bỏ nav/menu/quảng cáo.
 
-    _SKIP = {"script", "style", "noscript", "nav", "footer", "svg"}
+    Nhiều trang tin (TechCrunch, HF blog) bọc bài trong <article>/<main>, còn menu/footer nằm
+    ngoài. Nếu tìm thấy phần body chính (đủ dài) → chỉ lấy nó; không thì fallback toàn trang.
+    """
+
+    _SKIP = {
+        "script", "style", "noscript", "nav", "footer", "header", "aside",
+        "form", "button", "svg", "select", "menu", "dialog",
+    }
+    _MAIN = {"article", "main"}
+    _BREAK = {"p", "div", "br", "li", "h1", "h2", "h3", "h4", "section", "tr"}
 
     def __init__(self) -> None:
         super().__init__()
-        self._parts: list[str] = []
+        self._all: list[str] = []
+        self._main: list[str] = []
         self._skip_depth = 0
+        self._main_depth = 0
         self.title = ""
         self._in_title = False
 
     def handle_starttag(self, tag: str, attrs: list) -> None:
         if tag in self._SKIP:
             self._skip_depth += 1
+        elif tag in self._MAIN:
+            self._main_depth += 1
         elif tag == "title":
             self._in_title = True
 
     def handle_endtag(self, tag: str) -> None:
         if tag in self._SKIP and self._skip_depth > 0:
             self._skip_depth -= 1
+        elif tag in self._MAIN and self._main_depth > 0:
+            self._main_depth -= 1
         elif tag == "title":
             self._in_title = False
-        elif tag in ("p", "div", "br", "li", "h1", "h2", "h3"):
-            self._parts.append("\n")
+        elif tag in self._BREAK:
+            self._all.append("\n")
+            if self._main_depth > 0:
+                self._main.append("\n")
 
     def handle_data(self, data: str) -> None:
         if self._in_title:
@@ -76,12 +96,16 @@ class _TextExtractor(HTMLParser):
         if self._skip_depth > 0:
             return
         text = data.strip()
-        if text:
-            self._parts.append(text)
+        if not text:
+            return
+        self._all.append(text)
+        if self._main_depth > 0:
+            self._main.append(text)
 
     def get_text(self) -> str:
-        raw = " ".join(self._parts)
-        # gộp khoảng trắng thừa, giữ xuống dòng đoạn
+        # Body chính đủ dài → dùng (loại nav/menu); không thì lấy toàn trang.
+        parts = self._main if len("".join(self._main)) > 200 else self._all
+        raw = " ".join(parts)
         raw = re.sub(r"[ \t]+", " ", raw)
         raw = re.sub(r"\n{3,}", "\n\n", raw)
         return raw.strip()
@@ -103,7 +127,11 @@ def _fetch_url(url: str, timeout: int = 15) -> str:
 
     if urlparse(url).scheme not in ("http", "https"):
         raise ValueError(f"scheme không hỗ trợ (chỉ http/https): {url!r}")
-    req = Request(url, headers={"User-Agent": _UA})
+    req = Request(url, headers={                  # giả trình duyệt → trang trả nội dung đầy đủ hơn
+        "User-Agent": _UA,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9,vi;q=0.8",
+    })
     with urlopen(req, timeout=timeout) as resp:  # noqa: S310 — URL do user cung cấp
         charset = resp.headers.get_content_charset() or "utf-8"
         return resp.read().decode(charset, errors="replace")

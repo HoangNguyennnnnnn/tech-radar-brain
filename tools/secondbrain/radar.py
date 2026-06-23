@@ -207,12 +207,13 @@ def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
 
 def enrich_inbox(
     vault: str | Path, *, min_len: int = 400, max_chars: int = 15000,
-    timeout: int = 12, limit: int | None = None,
+    timeout: int = 12, limit: int | None = None, force: bool = False,
 ) -> dict:
     """Bù nội dung: tin radar nào nội dung < ``min_len`` → fetch lại TRANG GỐC lấy nội dung đầy đủ.
 
     Ghi đè phần thân note trong 00_Inbox (giữ frontmatter + tiêu đề + dòng Nguồn). Chỉ cập nhật khi
-    nội dung mới DÀI HƠN (không làm tệ đi). Graceful: fetch lỗi → giữ nguyên. Trả số đã bù/lỗi.
+    nội dung mới DÀI HƠN (không làm tệ đi). ``force``: fetch lại MỌI tin (kể cả đã dài) để làm sạch
+    nội dung cũ lẫn nav/menu. Graceful: fetch lỗi → giữ nguyên. Trả số đã bù/lỗi.
     """
     import frontmatter
 
@@ -230,7 +231,7 @@ def enrich_inbox(
             ln for ln in lines
             if ln.strip() and not ln.startswith("#") and not ln.lstrip().startswith(">")
         ).strip()
-        if len(prose) >= min_len:                 # đã đủ nội dung → bỏ qua
+        if not force and len(prose) >= min_len:    # đã đủ nội dung → bỏ qua (trừ khi --force)
             continue
         res["checked"] += 1
         src = str(post.get("source", ""))
@@ -243,7 +244,9 @@ def enrich_inbox(
             logger.warning(f"radar enrich lỗi {src}: {e}")
             continue
         full = full.strip()[:max_chars]
-        if len(full) <= len(prose):               # không dài hơn → không ghi đè
+        if len(full) < 200:                        # fetch ra gần rỗng → giữ nguyên
+            continue
+        if not force and len(full) <= len(prose):  # không dài hơn → không ghi đè
             continue
         title_line = next((ln for ln in lines if ln.startswith("# ")), f"# {f.stem}")
         head_line = next((ln for ln in lines if ln.lstrip().startswith(">")), "")

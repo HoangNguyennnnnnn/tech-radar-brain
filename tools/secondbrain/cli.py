@@ -229,13 +229,14 @@ def radar_crawl(
 def radar_enrich(
     min_len: int = typer.Option(400, "--min", help="Tin ngắn hơn N ký tự → fetch lại bài gốc"),
     limit: int = typer.Option(0, "--limit", help="Chỉ xử lý N tin gần nhất (0 = tất cả)"),
+    force: bool = typer.Option(False, "--force", help="Fetch lại MỌI tin (làm sạch nav/menu cũ)"),
 ) -> None:
     """Bù nội dung: tin nào quá ngắn → fetch lại trang gốc lấy nội dung đầy đủ → ghi 00_Inbox."""
     from . import radar
 
     vault = get_settings().vault_path
     with console.status("Đang bù nội dung tin ngắn..."):
-        res = radar.enrich_inbox(vault, min_len=min_len, limit=limit or None)
+        res = radar.enrich_inbox(vault, min_len=min_len, limit=limit or None, force=force)
     console.print(
         f"[green]✓ bù {res['enriched']}[/] / {res['checked']} tin ngắn · {res['failed']} lỗi fetch"
     )

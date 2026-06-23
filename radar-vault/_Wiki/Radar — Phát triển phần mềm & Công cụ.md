@@ -64,4 +64,5 @@ Nhu cầu về công nghệ tính toán tài nguyên thấp và các hệ thốn
 - [[2026-06-22_radar_Deno_Desktop|Deno Desktop]] · [link](https://docs.deno.com/runtime/desktop/) · 📅 Mon, 22 Jun 2026 05:38:40 +0000
 
 ## Liên quan
+- [[Radar — Công nghệ Y tế & Sinh học]]
 - [[Radar — AI Models & Nền tảng]]

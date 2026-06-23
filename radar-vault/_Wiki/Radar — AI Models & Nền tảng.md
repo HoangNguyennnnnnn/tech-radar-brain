@@ -64,6 +64,7 @@ Sự xuất hiện của các sáng kiến như Apertus, tập trung vào "AI c�
 - [[2026-06-22_radar_There_is_minimal_downside_to_s|There is minimal downside to switching to open models]] · [link](https://www.marble.onl/posts/cancel_claude.html) · 📅 Sun, 21 Jun 2026 20:56:01 +0000
 
 ## Liên quan
+- [[Radar — Hạ tầng AI & Tối ưu Hiệu suất]]
 - [[Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất]]
 - [[Radar — Phát triển phần mềm & Công cụ]]
 - [[Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống]]

@@ -50,6 +50,7 @@ Cuối cùng, tiêu chuẩn Khám phá Tài nguyên Tác tử (ARD) là một b�
 - [[2026-06-22_radar_Agentic_Resource_Discovery_Let|Agentic Resource Discovery: Let agents search]] · [link](https://huggingface.co/blog/agentic-resource-discovery-launch) · 📅 Wed, 17 Jun 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — AI Agents & Tương tác Doanh nghiệp]]
 - [[Radar — Triết Lý Về Số Liệu và Đo Lường]]
 - [[Radar — Khoa Học Về Cảm Giác Nội Tại (Interoception)]]
 - [[Radar — Khoa Học Cơ Bản- Săn Lùng Vật Chất Tối]]

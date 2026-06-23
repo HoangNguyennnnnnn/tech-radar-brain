@@ -305,3 +305,36 @@
 
 ## [2026-06-23] evolve | Radar — Triết Lý Về Số Liệu và Đo Lường
 → nối Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống, Radar — AI Agents & Tự động hóa, Radar — Chính sách & Quản lý AI
+
+## [2026-06-23] radar | 10 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-23] evolve | Radar — AI Agents & Tương tác Doanh nghiệp
+→ nối Radar — AI Agents & Tự động hóa, Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống, Radar — Thị trường AI & Mô hình Kinh doanh
+
+## [2026-06-23] evolve | Radar — Hạ tầng AI & Tối ưu Hiệu suất
+→ nối Radar — AI Models & Nền tảng, Radar — Đột Phá và Tối Ưu Hóa Mô Hình AI Lớn (LLM), Radar — Hạ tầng & Kỹ thuật
+
+## [2026-06-23] evolve | Radar — Thị trường AI & Mô hình Kinh doanh
+→ nối Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất, Radar — Đột Phá và Tối Ưu Hóa Mô Hình AI Lớn (LLM), Radar — Hạ tầng AI & Tối ưu Hiệu suất
+
+## [2026-06-23] evolve | Radar — Robot & Tự động hóa
+→ nối Radar — AI Trong Robot và Tự Động Hóa Chuyển Động, Radar — Chính sách & Tác động xã hội của Công nghệ, Radar — AI Agents & Tự động hóa
+
+## [2026-06-23] evolve | Radar — Công nghệ Y tế & Sinh học
+→ nối Radar — Chính sách & Tác động xã hội của Công nghệ, Radar — Công Nghệ Khí Hậu và Năng Lượng Tái Tạo, Radar — Phát triển phần mềm & Công cụ
+
+## [2026-06-23] evolve | Radar — An ninh mạng & Bảo mật dữ liệu
+→ nối Radar — An ninh mạng & Quyền riêng tư dữ liệu, Radar — Triết Lý Về Số Liệu và Đo Lường, Radar — Công nghệ mới nổi & Ứng dụng đặc thù
+
+## [2026-06-23] evolve | Radar — Chính sách & Tác động xã hội của Công nghệ
+→ nối Radar — Chính sách & Quản lý AI, Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số, Radar — Công Nghệ Khí Hậu và Năng Lượng Tái Tạo
+
+## [2026-06-23] evolve | Radar — Hạ tầng cũ & Chuyển đổi số
+→ nối Radar — Hạ tầng & Kỹ thuật, Radar — An ninh mạng & Quyền riêng tư dữ liệu, Radar — Công nghệ Y tế & Sinh học
+
+## [2026-06-23] evolve | Radar — Công nghệ mới nổi & Ứng dụng đặc thù
+→ nối Radar — Công nghệ Y tế & Sinh học, Radar — AI Ứng Dụng Thực Tế và Trải Nghiệm Người Dùng, Radar — Chính sách & Tác động xã hội của Công nghệ
+
+## [2026-06-23] evolve | Radar — Không thuộc chủ đề chính (Khác)
+→ nối Radar — Công nghệ Y tế & Sinh học, Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số, Radar — Bền vững & Khai thác không gian

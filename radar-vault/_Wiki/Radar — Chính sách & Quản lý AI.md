@@ -52,6 +52,7 @@ Sự xuất hiện của các mô hình AI được thiết kế để tuân th�
 - [[2026-06-22_radar_Apertus_Open_Foundation_Model_|Apertus – Open Foundation Model for Sovereign AI]] · [link](https://apertvs.ai/) · 📅 Sun, 21 Jun 2026 21:29:43 +0000
 
 ## Liên quan
+- [[Radar — Chính sách & Tác động xã hội của Công nghệ]]
 - [[Radar — Triết Lý Về Số Liệu và Đo Lường]]
 - [[Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất]]
 - [[Radar — Công Nghệ Khí Hậu và Năng Lượng Tái Tạo]]

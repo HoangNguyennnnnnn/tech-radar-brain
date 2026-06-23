@@ -49,6 +49,8 @@ Sakana Fugu minh họa cho xu hướng xây dựng các hệ thống AI phức t
 - [[2026-06-22_radar_Sakana_Fugu|Sakana Fugu]] · [link](https://sakana.ai/fugu/) · 📅 Mon, 22 Jun 2026 02:08:18 +0000
 
 ## Liên quan
+- [[Radar — Robot & Tự động hóa]]
+- [[Radar — AI Agents & Tương tác Doanh nghiệp]]
 - [[Radar — Triết Lý Về Số Liệu và Đo Lường]]
 - [[Radar — Khoa Học Về Cảm Giác Nội Tại (Interoception)]]
 - [[Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số]]

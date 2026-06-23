@@ -1,9 +1,12 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng]
-updated: 2026-06-23
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+type: note
+updated: '2026-06-23'
 ---
 
 # Hạ tầng & Kỹ thuật
@@ -35,3 +38,7 @@ Sự kết nối giữa hạ tầng vật lý (như hầm đường bộ) và h�
 ## Nguồn (2)
 - [[2026-06-22_radar_The_Download_record-breaking_s|The Download: record-breaking subsea tunnels and flexible data centers]] · [link](https://www.technologyreview.com/2026/06/22/1139385/the-download-rogfast-subsea-tunnel-flexible-data-centers/) · 📅 Mon, 22 Jun 2026 12:10:00 +0000
 - [[2026-06-22_radar_Inside_the_worlds_deepest_and_|Inside the world’s deepest and longest subsea road tunnel]] · [link](https://www.technologyreview.com/2026/06/22/1138821/inside-worlds-deepest-longest-subsea-road-tunnel/) · 📅 Mon, 22 Jun 2026 08:00:00 +0000
+
+## Liên quan
+- [[Radar — Hạ tầng cũ & Chuyển đổi số]]
+- [[Radar — Hạ tầng AI & Tối ưu Hiệu suất]]

@@ -43,6 +43,7 @@ Hệ quả là các nhà lãnh đạo và nhà quản lý cần phải cẩn tr�
 - [[2026-06-22_radar_The_inevitable_weakness_of_met|The inevitable weakness of metrics]] · [link](https://www.technologyreview.com/2026/06/19/1138778/inevitable-weakness-metrics-quantified-life-book-review/) · 📅 Fri, 19 Jun 2026 09:00:00 +0000
 
 ## Liên quan
+- [[Radar — An ninh mạng & Bảo mật dữ liệu]]
 - [[Radar — Chính sách & Quản lý AI]]
 - [[Radar — AI Agents & Tự động hóa]]
 - [[Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống]]

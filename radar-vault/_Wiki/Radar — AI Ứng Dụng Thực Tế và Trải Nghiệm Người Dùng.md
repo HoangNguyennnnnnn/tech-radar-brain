@@ -52,6 +52,7 @@ Hệ quả là người dùng sẽ có được những trải nghiệm mượt 
 - [[2026-06-23_radar_Help_I_accidentally_a_wigglegr|Help I accidentally a wigglegram]] · [link](https://lmao.center/blog/wiggle-accidents/) · 📅 Sat, 20 Jun 2026 01:55:16 +0000
 
 ## Liên quan
+- [[Radar — Công nghệ mới nổi & Ứng dụng đặc thù]]
 - [[Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số]]
 - [[Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất]]
 - [[Radar — Chính sách & Quản lý AI]]

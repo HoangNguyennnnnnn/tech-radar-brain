@@ -50,6 +50,7 @@ Hệ quả là việc phát triển robot sẽ trở nên nhanh hơn, hiệu qu�
 - [[2026-06-22_radar_From_the_Hugging_Face_Hub_to_r|From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot]] · [link](https://huggingface.co/blog/amazon/strands-lerobot-hub-to-hardware) · 📅 Wed, 17 Jun 2026 10:18:05 GMT
 
 ## Liên quan
+- [[Radar — Robot & Tự động hóa]]
 - [[Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống]]
 - [[Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất]]
 - [[Radar — AI Agents & Tự động hóa]]

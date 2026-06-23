@@ -51,6 +51,8 @@ Hệ quả là các công ty nhỏ hơn và các nhà nghiên cứu độc lập
 - [[2026-06-22_radar_GLM-52_Built_for_Long-Horizon_|GLM-5.2: Built for Long-Horizon Tasks]] · [link](https://huggingface.co/blog/zai-org/glm-52-blog) · 📅 Wed, 17 Jun 2026 09:01:25 GMT
 
 ## Liên quan
+- [[Radar — Thị trường AI & Mô hình Kinh doanh]]
+- [[Radar — Hạ tầng AI & Tối ưu Hiệu suất]]
 - [[Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống]]
 - [[Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất]]
 - [[Radar — AI Agents & Tự động hóa]]

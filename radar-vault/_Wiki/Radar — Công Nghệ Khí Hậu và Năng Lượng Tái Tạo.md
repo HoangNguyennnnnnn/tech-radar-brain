@@ -50,6 +50,8 @@ Hệ quả là các chính phủ và doanh nghiệp cần cân nhắc kỹ lư�
 - [[2026-06-22_radar_Polymarket_reportedly_paid_cre|Polymarket reportedly paid creators to post deceptive videos about fake bets]] · [link](https://techcrunch.com/2026/06/21/polymarket-reportedly-paid-creators-to-post-deceptive-videos-about-fake-bets/) · 📅 Sun, 21 Jun 2026 16:35:00 +0000
 
 ## Liên quan
+- [[Radar — Chính sách & Tác động xã hội của Công nghệ]]
+- [[Radar — Công nghệ Y tế & Sinh học]]
 - [[Radar — Khoa Học Cơ Bản- Săn Lùng Vật Chất Tối]]
 - [[Radar — Chính sách & Quản lý AI]]
 - [[Radar — Triết Lý Về Số Liệu và Đo Lường]]

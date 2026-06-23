@@ -63,6 +63,8 @@ Các lỗ hổng "không thể vá" và các cuộc tấn công chuỗi cung ứ
 - [[2026-06-22_radar_Gizmodo_readers_hit_with_Click|Gizmodo readers hit with ClickFix malware prompts after account compromise]] · [link](https://www.theregister.com/security/2026/06/22/gizmodo-readers-hit-with-clickfix-malware-prompts-after-account-compromise/5259226) · 📅 Mon, 22 Jun 2026 11:56:00 +0200
 
 ## Liên quan
+- [[Radar — Hạ tầng cũ & Chuyển đổi số]]
+- [[Radar — An ninh mạng & Bảo mật dữ liệu]]
 - [[Radar — Chính sách & Quản lý AI]]
 - [[Radar — AI Ứng Dụng Thực Tế và Trải Nghiệm Người Dùng]]
 - [[Radar — AI Tác Tử (Agentic AI), Bảo Mật và Tương Tác Hệ Thống]]

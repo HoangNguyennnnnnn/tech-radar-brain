@@ -45,6 +45,8 @@ Sự kiện này cũng có thể tạo ra một tiền lệ cho việc chính ph
 - [[2026-06-22_radar_When_the_Trump_administration_|When the Trump administration cracks down on Anthropic, who benefits?]] · [link](https://techcrunch.com/2026/06/21/when-the-trump-administration-cracks-down-on-anthropic-who-benefits/) · 📅 Sun, 21 Jun 2026 15:28:17 +0000
 
 ## Liên quan
+- [[Radar — Không thuộc chủ đề chính (Khác)]]
+- [[Radar — Chính sách & Tác động xã hội của Công nghệ]]
 - [[Radar — Xu hướng & Chiến lược kinh doanh công nghệ]]
 - [[Radar — Thị Trường Xe Tự Lái và Đánh Giá Hiệu Suất]]
 - [[Radar — AI Agents & Tự động hóa]]

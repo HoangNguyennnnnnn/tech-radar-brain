@@ -51,6 +51,7 @@ Hệ quả là các nhà đầu tư sẽ có công cụ tốt hơn để đưa r
 - [[2026-06-22_radar_TechCrunch_Mobility_A_new_robo|TechCrunch Mobility: A new robotaxi scorecard shows China’s dominance]] · [link](https://techcrunch.com/2026/06/21/techcrunch-mobility-a-new-robotaxi-scorecard-shows-chinas-dominance/) · 📅 Sun, 21 Jun 2026 16:05:00 +0000
 
 ## Liên quan
+- [[Radar — Thị trường AI & Mô hình Kinh doanh]]
 - [[Radar — AI Models & Nền tảng]]
 - [[Radar — Triết Lý Về Số Liệu và Đo Lường]]
 - [[Radar — Chính sách & Quản lý AI]]

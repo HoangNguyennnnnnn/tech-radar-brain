@@ -29,18 +29,18 @@ class Settings(BaseSettings):
     vault_path: Path = _DEFAULT_VAULT
 
     # LLM — chuỗi model theo định dạng litellm, đổi provider chỉ bằng cách sửa biến này.
-    #   Gemini : "gemini/gemini-2.5-flash"     (cần GEMINI_API_KEY; bản free tier mới nhất)
+    #   Gemini : "gemini/gemini-3.5-flash"     (cần GEMINI_API_KEY; bản flash mới/mạnh nhất)
     #   Claude : "anthropic/claude-sonnet-4-5" (cần ANTHROPIC_API_KEY)
     #   Local  : "ollama/qwen3"                (cần Ollama đang chạy)
-    llm_model: str = "gemini/gemini-2.5-flash"
+    llm_model: str = "gemini/gemini-3.5-flash"
     llm_temperature: float = 0.2
 
     # Fallback chain khi model chính lỗi quota/auth (csv litellm model ids) — thử lần lượt.
-    # Mặc định: khi gemini-2.5-flash hết 20 req/ngày (free tier) → nhảy sang model còn quota.
-    #   3.1-flash-lite có 500 req/ngày → "ngựa thồ" hiếm khi cạn; rồi 3.5-flash, 2.5-flash-lite.
-    # Đổi/ thêm tuỳ ý (vd thêm "ollama/qwen2.5" để chạy local khi offline). Rỗng = không fallback.
+    # XẾP TỪ MODEL XỊN → GIẢM DẦN: chạy bản tốt nhất trước, hết quota/lỗi thì tụt xuống bản nhẹ hơn.
+    #   3.5-flash (chính) → 3.1-flash-lite (500 req/ngày, "ngựa thồ" hiếm cạn) → 2.5-flash →
+    #   2.5-flash-lite (đáy, quota rộng nhất). Thêm "ollama/qwen3" nếu muốn chạy local khi offline.
     llm_fallback: str = (
-        "gemini/gemini-3.1-flash-lite,gemini/gemini-3.5-flash,gemini/gemini-2.5-flash-lite"
+        "gemini/gemini-3.1-flash-lite,gemini/gemini-2.5-flash,gemini/gemini-2.5-flash-lite"
     )
 
     # Embedding (fastembed). Vault đa ngữ (Việt/Nhật) → model đa ngữ fastembed HỖ TRỢ:

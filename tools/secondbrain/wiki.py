@@ -1390,7 +1390,7 @@ def autolink(
 
 
 def query_context(
-    vault: str | Path, question: str, k: int = 5, *, full_body: bool = False
+    vault: str | Path, question: str, k: int = 8, *, full_body: bool = False
 ) -> dict:
     """Index-first: đọc index.md tìm trang theo summary, RỒI hybrid search → gộp.
 
@@ -1435,10 +1435,37 @@ def query_context(
     }
 
 
-def answer(vault: str | Path, question: str, k: int = 5) -> dict:
-    """Khép vòng query: truy hồi (index-first) → LLM tổng hợp câu trả lời kèm trích nguồn.
+_ANSWER_TEMPLATE = """Dựa CHỈ trên các trang wiki dưới đây, trả lời câu hỏi bằng TIẾNG VIỆT theo \
+ĐÚNG khuôn mẫu sau (giữ nguyên các tiêu đề ##). Mục tiêu: minh bạch, trích đủ nguồn, nhiều thông \
+tin, dễ theo dõi. KHÔNG bịa — thiếu thì nói rõ.
 
-    Tiêm persona ('AI của [Tên]'). Fallback: trả pages nếu LLM lỗi/không cấu hình.
+**TL;DR:** <1–2 câu trả lời thẳng vào câu hỏi, đọc là nắm ngay>
+
+## Trả lời chi tiết
+<Trình bày mạch lạc bằng gạch đầu dòng hoặc đoạn ngắn. MỖI ý gắn trích nguồn [[Tên trang]] ngay \
+sau ý đó. Đi từ ý quan trọng nhất xuống. Có số liệu/tên riêng thì nêu kèm.>
+
+## Nguồn đã dùng
+<Mỗi trang đã dùng 1 dòng: - [[Tên trang]] — trang này cho biết gì (coverage: <nhãn nếu có>)>
+
+## Độ tin cậy & khoảng trống
+- ✅ Chắc chắn: <điều wiki khẳng định rõ, nhiều nguồn>
+- ⚠️ Dè chừng: <trang draft / unsourced / ⚠️CHƯA KIỂM CHỨNG — nêu rõ độ tin thấp>
+- ❓ Wiki chưa có: <khía cạnh câu hỏi mà wiki KHÔNG trả lời được; nếu phủ hết thì ghi "không">
+
+# Câu hỏi
+{question}
+
+# Trang wiki liên quan
+{src}
+"""
+
+
+def answer(vault: str | Path, question: str, k: int = 8) -> dict:
+    """Khép vòng query: truy hồi (index-first) → LLM tổng hợp theo MẪU trả lời chuẩn.
+
+    Mẫu: TL;DR → Trả lời chi tiết (trích nguồn từng ý) → Nguồn đã dùng → Độ tin cậy & khoảng trống
+    → minh bạch + dễ theo dõi. Tiêm persona ('AI của [Tên]'). LLM lỗi/không cấu hình → trả pages.
     """
     res = query_context(vault, question, k=k, full_body=True)
     pages = res["pages"]
@@ -1458,11 +1485,7 @@ def answer(vault: str | Path, question: str, k: int = 5) -> dict:
     src = "\n\n".join(_hdr(p) for p in pages)
     prompt = (
         (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
-        + "Dựa CHỈ trên các trang wiki dưới đây, trả lời câu hỏi (tiếng Việt), kèm trích "
-        "nguồn [[Tên trang]]. Thiếu thông tin thì nói rõ, KHÔNG bịa.\n"
-        "Trang 'unsourced' hoặc '⚠️CHƯA KIỂM CHỨNG' CHỈ tham khảo — đừng dùng làm căn cứ "
-        "chắc chắn; nếu phải dùng, nêu rõ độ tin thấp.\n\n"
-        f"# Câu hỏi\n{question}\n\n# Trang wiki liên quan\n{src}"
+        + _ANSWER_TEMPLATE.format(question=question, src=src)
     )
     try:
         ans = llm.complete(prompt).strip()

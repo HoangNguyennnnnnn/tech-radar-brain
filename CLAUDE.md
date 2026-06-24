@@ -26,11 +26,11 @@ tools/secondbrain/   # import là `secondbrain`
   config.py vault_io.py llm.py embeddings.py   # nền tảng (đọc/ghi note, LLM, embed)
   linking.py          # auto-link cosine (0 LLM)
   capture.py          # capture web/commit/rss/meeting/file → 00_Inbox (raw)
-  radar.py            # Tech-Radar: crawl RSS tin công nghệ/AI SÁT NGÀY (dedup + lọc --days) → AI GOM tin thành topic note tổng hợp (điểm chính/phân tích sâu/chiến lược KD/công nghệ, tự quyết số lượng, cập nhật chủ đề cũ, truy nguồn [[raw]]) + bảng nổi cộm có DECAY quên chủ đề nguội (Gemini)
+  radar.py            # Tech-Radar: crawl RSS tin công nghệ/AI SÁT NGÀY (dedup + lọc --days) → AI GOM tin thành 2 LỚP/chủ đề: note TÓM TẮT (chắt lọc Điểm chính) ↔ note CHI TIẾT (bản đầy đủ) — CHỈ thông tin, KHÔNG ý tưởng KD; tự quyết số lượng, cập nhật chủ đề cũ, truy nguồn [[raw]] + bảng nổi cộm có DECAY quên chủ đề nguội (Gemini)
   office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
-tests/  139 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; radar crawl/dedup/lọc-ngày/phân-tích-sâu/cross-link) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
+tests/  142 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; radar crawl/dedup/lọc-ngày/2-lớp-tóm-tắt+chi-tiết/decay) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
 ```
 Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · fastembed (search/link) · pytest/ruff. **0 Neo4j, 0 vector DB** — index.md + hybrid search đủ ở quy mô vừa.
 
@@ -45,12 +45,12 @@ uv run sb capture url|commit|rss|meeting <...>   # → 00_Inbox (raw, immutable)
 uv run sb capture file <path>        # .docx/.xlsx/.pptx (stdlib) + .pdf (cần --extra pdf) → 00_Inbox
 uv run sb radar crawl --days 7 --enrich  # hút tin công nghệ/AI SÁT NGÀY (dedup, lọc 7 ngày, --max 0=không giới hạn) → 00_Inbox (0 LLM)
 uv run sb radar enrich --min 400     # tin nào quá ngắn → fetch lại trang gốc lấy nội dung đầy đủ (ghi 00_Inbox)
-uv run sb radar notes --limit 0      # Gemini GOM tin (theo lô ≤60/call) → topic note (điểm chính/phân tích/chiến lược KD/công nghệ; chủ đề cũ CẬP NHẬT gộp nguồn; nguội >60d → archived) + 'Bảng tin nổi cộm' decay theo tuổi
+uv run sb radar notes --limit 0      # Gemini GOM tin (theo lô ≤60/call) → 2 LỚP/chủ đề: 'Radar — X' (Điểm chính, chắt lọc) link sang 'Radar — X (chi tiết)' (bản đầy đủ); CHỈ thông tin; chủ đề cũ CẬP NHẬT gộp nguồn; nguội >60d → archived; + 'Bảng tin nổi cộm' decay theo tuổi
 uv run sb radar brief                # (cũ) Gemini gộp tin gần đây → 1 trang 'Radar Brief'
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki ingest <note> --verify  # WiCER: probe→pin fact mất→recompile (≤2 vòng, chống mất fact; tốn thêm token)
-uv run sb wiki query "<câu hỏi>"     # index-first hybrid search → trang liên quan
-uv run sb wiki ask "<câu hỏi>"       # truy hồi + LLM tổng hợp câu trả lời + trích nguồn (cần LLM)
+uv run sb wiki query "<câu hỏi>"     # index-first hybrid search → trang liên quan (k=8, tìm rộng)
+uv run sb wiki ask "<câu hỏi>"       # truy hồi (k=8) + LLM trả lời theo MẪU: TL;DR → chi tiết (trích nguồn từng ý) → nguồn đã dùng → độ tin cậy & khoảng trống (cần LLM)
 uv run sb wiki search "<từ khoá>"    # BM25 + cosine trên _Wiki
 uv run sb wiki index                 # sinh lại _Wiki/_meta/index.md
 uv run sb wiki dream                 # Nightly Dreaming: weak-tie (giống nhưng chưa nối) + nguồn quên + coverage (0 LLM)

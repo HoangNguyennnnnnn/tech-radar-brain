@@ -336,7 +336,7 @@ def wiki_ingest(
 @wiki_app.command("query")
 def wiki_query(
     question: str = typer.Argument(..., help="Câu hỏi"),
-    k: int = typer.Option(5, "--k", help="Số trang lấy về"),
+    k: int = typer.Option(8, "--k", help="Số trang lấy về (rộng để bắt nhiều ngữ cảnh)"),
 ) -> None:
     """Index-first + hybrid search → trang wiki liên quan (LLM tự tổng hợp câu trả lời)."""
     from . import wiki
@@ -357,7 +357,7 @@ def wiki_query(
 @wiki_app.command("ask")
 def wiki_ask(
     question: str = typer.Argument(..., help="Câu hỏi"),
-    k: int = typer.Option(5, "--k"),
+    k: int = typer.Option(8, "--k", help="Số trang đưa vào tổng hợp (rộng để trả lời đầy đủ)"),
     save: str = typer.Option("", "--save", help="Lưu câu trả lời thành trang wiki tên này"),
 ) -> None:
     """Khép vòng query: truy hồi + LLM tổng hợp câu trả lời kèm trích nguồn (cần LLM)."""

@@ -147,26 +147,19 @@ def test_radar_crawl_enrich_fetches_article(tmp_path: Path, monkeypatch):
 
 _LLM_CLUSTERS = """### Phần cứng AI tăng tốc
 BÀI: 1
-LOẠI: cơ hội
+LOẠI: nghiên cứu
 ĐIỂM CHÍNH:
 - Điểm chính một về phần cứng AI và suy luận.
 - Điểm chính hai mạch lạc, đầy đủ.
-PHÂN TÍCH:
-Phân tích sâu nhiều câu về bối cảnh và hệ quả cho mảng hạ tầng AI.
-CHIẾN LƯỢC:
-- Sản phẩm tăng tốc suy luận cho đội nhỏ.
-CÔNG NGHỆ:
-- Chip suy luận thế hệ mới.
+CHI TIẾT:
+Bản tổng hợp đầy đủ nhiều câu về bối cảnh, diễn biến và chip suy luận thế hệ mới cho hạ tầng AI.
 
 ### Mô hình mã nguồn mở
 BÀI: 2
 LOẠI: thông tin
 ĐIỂM CHÍNH:
 - Mô hình mã nguồn mở vượt benchmark.
-PHÂN TÍCH:
-Bức tranh cộng đồng nguồn mở và diễn biến.
-CHIẾN LƯỢC: —
-CÔNG NGHỆ: —
+CHI TIẾT: —
 """
 
 
@@ -182,11 +175,15 @@ def test_radar_notes_cluster_into_topic_notes(tmp_path: Path, monkeypatch):
         for p in (tmp_path / "_Wiki").glob("Radar — *.md")
     }
     blob = "".join(notes.values())
-    assert "## Điểm chính" in blob and "## Phân tích" in blob   # trình bày mạch lạc, có mục
+    assert "## Điểm chính" in blob and "## Tổng hợp đầy đủ" in blob   # 2 lớp: tóm tắt + chi tiết
     assert "## Nguồn" in blob and "[[" in blob and "_radar_" in blob   # truy nguồn [[raw]]
-    assert "## 💡 Cơ hội & chiến lược kinh doanh" in blob       # chủ đề có chiến lược KD
+    assert "chiến lược kinh doanh" not in blob                 # CHỈ thông tin, KHÔNG ý tưởng KD
+    # chủ đề có CHI TIẾT → note tóm tắt link sang note '(chi tiết)' riêng
+    assert any("(chi tiết)" in k for k in notes)
+    summ = next(v for k, v in notes.items() if "Phần cứng" in k and "(chi tiết)" not in k)
+    assert "## Chi tiết" in summ and "(chi tiết)" in summ      # tóm tắt trỏ sang bản đầy đủ
     info = next(v for k, v in notes.items() if "mã nguồn mở" in k)
-    assert "chiến lược kinh doanh" not in info                 # chủ đề không có ý tưởng → không ép
+    assert "## Tổng hợp đầy đủ" not in info        # CHI TIẾT '—' → không có note chi tiết
 
 
 def test_radar_notes_llm_fail_keeps_existing(tmp_path: Path, monkeypatch):
@@ -211,7 +208,7 @@ def test_radar_topic_note_updates_on_rerun(tmp_path: Path, monkeypatch):
     radar.synthesize_notes(tmp_path, limit=10, link=False)
     res2 = radar.synthesize_notes(tmp_path, limit=10, link=False)   # chạy lại
     assert res2["updated"] >= 1                                 # chủ đề cũ được CẬP NHẬT lại
-    note = next((tmp_path / "_Wiki").glob("Radar — Phần*.md")).read_text(encoding="utf-8")
+    note = (tmp_path / "_Wiki" / "Radar — Phần cứng AI tăng tốc.md").read_text(encoding="utf-8")
     assert note.count("- [[") == 1                             # nguồn gộp dedup, không nhân đôi
 
 
@@ -230,11 +227,11 @@ def test_radar_parse_clusters_structured():
     clusters = radar._parse_clusters(_LLM_CLUSTERS, 2)
     assert len(clusters) == 2
     assert clusters[0]["title"].startswith("Phần cứng")
-    assert clusters[0]["articles"] == [1] and clusters[0]["kind"] == "cơ hội"
+    assert clusters[0]["articles"] == [1] and clusters[0]["kind"] == "nghiên cứu"
     assert "\n- " in clusters[0]["points"]                     # GIỮ gạch đầu dòng (mạch lạc)
-    assert clusters[0]["strategy"] and clusters[0]["tech"]     # có chiến lược + công nghệ
+    assert clusters[0]["detail"]                               # có bản chi tiết đầy đủ
     assert clusters[1]["kind"] == "thông tin"
-    assert clusters[1]["strategy"] == "" and clusters[1]["tech"] == ""   # '—' → rỗng
+    assert clusters[1]["detail"] == ""                         # '—' → rỗng (không có note chi tiết)
 
 
 def test_radar_decay_archives_and_forgets_cold(tmp_path: Path):

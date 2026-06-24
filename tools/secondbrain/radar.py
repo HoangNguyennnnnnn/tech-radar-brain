@@ -303,45 +303,44 @@ def synthesize_brief(vault: str | Path, *, limit: int = 40) -> dict:
     return {"title": title, "items": len(recs), "mode": mode, "action": res.get("action")}
 
 
-_NOTES_PROMPT = """Bạn là nhà phân tích công nghệ & chiến lược kinh doanh người Việt, xây "bộ não" \
-giúp người đọc nắm THÔNG TIN TỐT NHẤT để (a) rút ý tưởng/chiến lược kinh doanh, (b) cập nhật công \
-nghệ mới. Dưới đây là các tin (đánh số, phần lớn tiếng Anh).
+_NOTES_PROMPT = """Bạn là biên tập viên tin công nghệ/AI người Việt, xây "bộ não" giúp người đọc \
+NẮM THÔNG TIN nhanh và chính xác. CHỈ tổng hợp THÔNG TIN — KHÔNG gợi ý ý tưởng kinh doanh, KHÔNG \
+lời khuyên hay chiến lược. Dưới đây là các tin (đánh số, phần lớn tiếng Anh).
 
 NHIỆM VỤ: GOM tin liên quan thành các CHỦ ĐỀ (tự quyết số lượng; tin lẻ đứng riêng được, nhiều tin \
-cùng mảng gộp 1 chủ đề, 1 tin có thể ở >1 chủ đề). Với MỖI chủ đề viết 1 note TIẾNG VIỆT MẠCH LẠC, \
-KHÔNG giới hạn độ dài — viết đủ sâu, ưu tiên gạch đầu dòng rõ ý. Mở đầu '### <Tên chủ đề>', mỗi \
-nhãn xuống dòng riêng (nội dung dưới mỗi nhãn có thể nhiều dòng / nhiều gạch đầu dòng):
+cùng mảng gộp 1 chủ đề, 1 tin có thể ở >1 chủ đề). Mỗi chủ đề viết TIẾNG VIỆT, mở đầu \
+'### <Tên chủ đề>', mỗi nhãn xuống dòng riêng (nội dung có thể nhiều dòng / nhiều gạch đầu dòng):
 
 ### <Tên chủ đề ngắn, cụ thể>
 BÀI: <số thứ tự các tin thuộc chủ đề, vd 2, 5, 9>
-LOẠI: <thông tin|vấn đề|xu hướng|cơ hội>
+LOẠI: <thông tin|xu hướng|vấn đề|nghiên cứu>
 ĐIỂM CHÍNH:
-- <các ý chính, mỗi ý 1 gạch đầu dòng, mạch lạc, đầy đủ>
-PHÂN TÍCH:
-<bức tranh sâu: bối cảnh, vì sao quan trọng, hệ quả, ai hưởng lợi hay chịu thiệt, xu thế tiếp theo>
-CHIẾN LƯỢC:
-<cơ hội / ý tưởng kinh doanh / nước đi cụ thể rút ra từ tin; nếu thực sự không có ghi '—'>
-CÔNG NGHỆ:
-<công nghệ / sản phẩm / xu hướng mới đáng theo dõi trong chủ đề này; nếu không có ghi '—'>
+- <3–6 gạch đầu dòng CÔ ĐỌNG NHẤT: ý cốt lõi, số liệu, tên công ty/sản phẩm — đủ để nắm tin ngay \
+mà chưa cần đọc thêm>
+CHI TIẾT:
+<bản tổng hợp ĐẦY ĐỦ, mạch lạc (nhiều đoạn / gạch đầu dòng) cho người muốn hiểu sâu: bối cảnh, \
+diễn biến, số liệu, các bên liên quan, công nghệ/sản phẩm cụ thể, điều đáng theo dõi tiếp>
 
-Chỉ dựa trên tin, KHÔNG bịa số liệu/tên riêng. Viết sâu, đúng trọng tâm, có chiều phân tích.
+ĐIỂM CHÍNH = bản RÚT GỌN; CHI TIẾT = bản ĐẦY ĐỦ của cùng chủ đề. Chỉ dựa trên tin, KHÔNG bịa số \
+liệu/tên riêng, KHÔNG đưa ý tưởng hay lời khuyên kinh doanh.
 
 {digest}
 """
 
-_KINDS = {"thông tin", "vấn đề", "xu hướng", "cơ hội"}
+_KINDS = {"thông tin", "xu hướng", "vấn đề", "nghiên cứu"}
 _EMPTY = {"", "—", "-", "–", "none", "n/a", "không", "không có"}
 _CLUSTER_LABELS = {
-    "BÀI": "articles", "LOẠI": "kind", "ĐIỂM CHÍNH": "points",
-    "PHÂN TÍCH": "analysis", "CHIẾN LƯỢC": "strategy", "CÔNG NGHỆ": "tech",
+    "BÀI": "articles", "LOẠI": "kind", "ĐIỂM CHÍNH": "points", "CHI TIẾT": "detail",
 }
-_PROSE_KEYS = ("points", "analysis", "strategy", "tech")
+_PROSE_KEYS = ("points", "detail")
+# Hậu tố tên trang chi tiết: 'Radar — X' (tóm tắt) ↔ 'Radar — X (chi tiết)' (bản đầy đủ).
+_DETAIL_SUFFIX = " (chi tiết)"
 
 
 def _parse_clusters(text: str, n_articles: int) -> list[dict]:
     """Tách output LLM dạng khối '### <chủ đề>\\nBÀI:..\\nĐIỂM CHÍNH:..' → list cluster.
 
-    Giữ NGUYÊN xuống dòng/gạch đầu dòng của các trường văn xuôi (points/analysis/strategy/tech)
+    Giữ NGUYÊN xuống dòng/gạch đầu dòng của các trường văn xuôi (points = tóm tắt, detail = đầy đủ)
     để note trình bày mạch lạc. AI tự quyết số cluster → wiki là lớp tổng hợp, không phải 1:1.
     """
     import re
@@ -359,7 +358,7 @@ def _parse_clusters(text: str, n_articles: int) -> list[dict]:
             raw[_CLUSTER_LABELS[fm.group(1)]] = fm.group(2).strip()   # giữ xuống dòng/bullet
         arts = [int(x) for x in re.findall(r"\d+", raw.get("articles", ""))]
         arts = [a for a in dict.fromkeys(arts) if 1 <= a <= n_articles][:15]
-        if not raw.get("points") and not raw.get("analysis") and not arts:
+        if not raw.get("points") and not raw.get("detail") and not arts:
             continue
         kind = next((k for k in _KINDS if k in raw.get("kind", "").lower()), "thông tin")
         cluster = {"title": title[:80], "articles": arts, "kind": kind}
@@ -371,8 +370,8 @@ def _parse_clusters(text: str, n_articles: int) -> list[dict]:
 
 
 _KIND_BADGE = {
-    "thông tin": "📄 Thông tin", "vấn đề": "⚠️ Vấn đề",
-    "xu hướng": "📈 Xu hướng", "cơ hội": "💡 Cơ hội",
+    "thông tin": "📄 Thông tin", "xu hướng": "📈 Xu hướng",
+    "vấn đề": "⚠️ Vấn đề", "nghiên cứu": "🔬 Nghiên cứu",
 }
 
 
@@ -401,48 +400,79 @@ def _render_raw_note(rec: dict, today: str) -> str:
     return "\n".join(lines) + "\n"
 
 
-def _upsert_topic_note(wdir: Path, stem: str, c: dict, srcs: list[dict], today: str) -> str:
-    """Ghi/CẬP NHẬT 1 topic note. Chủ đề đã có → GỘP nguồn cũ + làm mới tổng hợp + bump ngày.
+def _merged_cites(fp: Path, srcs: list[dict]) -> tuple[list[str], str]:
+    """Cites cho 1 note = nguồn mới + GỘP nguồn cũ còn trong file (giữ lịch sử chủ đề, dedup).
 
-    → wiki "sống": tin cũ không bị bỏ, chủ đề tái xuất được cập nhật thay vì tạo trùng.
-    Trả 'add' (mới) hoặc 'update' (đã tồn tại).
+    Trả (danh sách dòng cite, 'add'|'update'). Dùng chung cho cả note tóm tắt lẫn note chi tiết
+    → chủ đề tái xuất được cập nhật, tin cũ không rơi mất.
     """
     import re
 
-    fp = wdir / f"{stem}.md"
-    kind = c["kind"]
     cites = [_cite(r) for r in srcs]
     seen = {r["file"] for r in srcs}
     action = "add"
-    if fp.exists():                          # gộp nguồn cũ (giữ tin lịch sử của chủ đề)
+    if fp.exists():
         action = "update"
         old = fp.read_text(encoding="utf-8")
         for m in re.finditer(r"^- \[\[(\d{4}-\d{2}-\d{2}_radar_[^\]|]+)\|.*$", old, re.M):
             if m.group(1) not in seen:
                 seen.add(m.group(1))
                 cites.append(m.group(0))
+    return cites, action
+
+
+def _upsert_summary_note(
+    wdir: Path, stem: str, detail_stem: str | None, c: dict, srcs: list[dict], today: str,
+) -> str:
+    """Note TÓM TẮT: chắt lọc ý chính nhất (LOẠI + Điểm chính), link sang bản chi tiết + nguồn.
+
+    KHÔNG có mục ý tưởng/chiến lược — đúng yêu cầu "chỉ thông tin". Trả 'add'|'update'.
+    """
+    fp = wdir / f"{stem}.md"
+    kind = c["kind"]
+    cites, action = _merged_cites(fp, srcs)
     badge = _KIND_BADGE.get(kind, "📄 Thông tin")
     note = "🔄 Cập nhật" if action == "update" else "🆕 Mới"
     lines = [
         "---", "type: note",
-        f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}]",
+        f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}, radar-summary]",
         f"updated: {today}", "status: draft", f"source_count: {len(cites)}", "---", "",
         f"# {c['title']}", "",
         f"> {badge} · {len(cites)} nguồn · 🗓 {note} {today}",
     ]
     if c.get("points"):
         lines += ["", "## Điểm chính", "", c["points"]]
-    if c.get("analysis"):
-        lines += ["", "## Phân tích", "", c["analysis"]]
-    if c.get("strategy"):                    # ý tưởng/chiến lược KD rút ra (mọi loại tin, nếu có)
-        lines += ["", "## 💡 Cơ hội & chiến lược kinh doanh", "", c["strategy"]]
-    if c.get("tech"):                        # công nghệ mới đáng theo dõi
-        lines += ["", "## 🔬 Công nghệ đáng theo dõi", "", c["tech"]]
-    if not c.get("points") and not c.get("analysis"):
+    else:
         lines += ["", "_(chưa tổng hợp — xem nguồn bên dưới)_"]
+    if detail_stem:                          # có bản chi tiết → link sang để đọc đầy đủ
+        lines += ["", "## Chi tiết", "",
+                  f"📖 Đọc bản đầy đủ: [[{detail_stem}|{c['title']} — chi tiết]]"]
     lines += ["", f"## Nguồn ({len(cites)})", *cites]
     fp.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return action
+
+
+def _write_detail_note(
+    wdir: Path, detail_stem: str, summary_stem: str, c: dict, srcs: list[dict], today: str,
+) -> None:
+    """Note CHI TIẾT: bản tổng hợp đầy đủ từ tin crawl được (vẫn chỉ thông tin), link về tóm tắt.
+
+    Đây là "bản chi tiết khi muốn biết rõ" mà note tóm tắt trỏ tới. Gộp nguồn cũ như tóm tắt.
+    """
+    fp = wdir / f"{detail_stem}.md"
+    kind = c["kind"]
+    cites, _ = _merged_cites(fp, srcs)
+    lines = [
+        "---", "type: note",
+        f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}, radar-detail]",
+        f"updated: {today}", "status: draft", f"source_count: {len(cites)}", "---", "",
+        f"# {c['title']} — Chi tiết", "",
+        f"> 📋 Bản chi tiết · tóm tắt nhanh: [[{summary_stem}]] · {len(cites)} nguồn · 🗓 {today}",
+        "", "## Tổng hợp đầy đủ", "",
+        c.get("detail") or c.get("points") or "_(mở nguồn bên dưới để đọc)_",
+        "", f"## Nguồn ({len(cites)})", *cites,
+    ]
+    fp.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def _topic_notes(vault: str | Path):
@@ -506,8 +536,8 @@ def _build_trending_topics(
     today_dt = date.fromisoformat(today)
     rows = []   # (stem, kind, source_count, age, score)
     for f, post in _topic_notes(vault):
-        if str(post.get("status")) == "archived":
-            continue
+        if str(post.get("status")) == "archived" or f.stem.endswith(_DETAIL_SUFFIX):
+            continue                         # bỏ archived + note chi tiết (chỉ xếp note tóm tắt)
         age = _age_days(post, today_dt)
         if age > decay_days:                 # nguội → quên khỏi bảng
             continue
@@ -524,8 +554,8 @@ def _build_trending_topics(
         f"- [[{s}]] — {sc} nguồn · {'mới hôm nay' if age == 0 else f'{age} ngày trước'} · *{k}*"
         for s, k, sc, age, _ in rows
     ] or ["_(chưa đủ dữ liệu)_"]
-    pains = [(s, k) for s, k, _, _, _ in rows if k in {"vấn đề", "cơ hội"}]
-    lines += ["", "## ⚠️ Vấn đề / cơ hội đang nổi", ""]
+    pains = [(s, k) for s, k, _, _, _ in rows if k in {"vấn đề", "xu hướng"}]
+    lines += ["", "## ⚠️ Vấn đề & xu hướng đáng chú ý", ""]
     lines += [f"- [[{s}]] — *{k}*" for s, k in sorted(pains)] or ["_(không có)_"]
     (wiki.wiki_dir(vault) / "Bảng tin nổi cộm.md").write_text(
         "\n".join(lines) + "\n", encoding="utf-8"
@@ -536,11 +566,12 @@ def synthesize_notes(
     vault: str | Path, *, limit: int = 40, analyze: bool = True, link: bool = True,
     decay_days: int = 21, archive_days: int = 60, batch_size: int = 60,
 ) -> dict:
-    """Đọc tin radar gần đây → AI GOM thành topic note tổng hợp (tự quyết số lượng).
+    """Đọc tin radar gần đây → AI GOM thành topic note (CHỈ thông tin, không ý tưởng KD).
 
+    HAI LỚP mỗi chủ đề: note TÓM TẮT 'Radar — X' (chắt lọc Điểm chính) link sang note CHI TIẾT
+    'Radar — X (chi tiết)' (bản tổng hợp đầy đủ). Cả hai do AI quản lý trong _Wiki.
     Phân tích theo LÔ ``batch_size`` tin/lần gọi (tránh 1 prompt quá lớn rớt mạng) → phủ HẾT tin;
-    chủ đề trùng giữa các lô được UPSERT gộp lại. Mỗi chủ đề 1 note (điểm chính/phân tích/chiến
-    lược/công nghệ + nguồn truy vết [[raw]]); chủ đề tái xuất CẬP NHẬT thay vì tạo trùng.
+    chủ đề trùng giữa các lô được UPSERT gộp lại; chủ đề tái xuất CẬP NHẬT thay vì tạo trùng.
     ``decay_days`` chủ đề nguội rơi khỏi 'Bảng tin nổi cộm'; ``archive_days`` quá lâu → archived.
     Offline/quota → fallback note thô 1 tin (giữ thông tin).
     """
@@ -575,8 +606,14 @@ def synthesize_notes(
             for c in clusters:
                 stem = wiki.safe_title(f"Radar — {c['title']}")
                 srcs = [batch[i - 1] for i in c["articles"]]
-                if _upsert_topic_note(wdir, stem, c, srcs, today) == "update":
+                detail_stem = (
+                    wiki.safe_title(f"Radar — {c['title']}{_DETAIL_SUFFIX}")
+                    if c.get("detail") else None
+                )
+                if _upsert_summary_note(wdir, stem, detail_stem, c, srcs, today) == "update":
                     updated += 1
+                if detail_stem:             # bản chi tiết đi kèm (note tóm tắt link sang)
+                    _write_detail_note(wdir, detail_stem, stem, c, srcs, today)
                 if stem not in seen:        # chủ đề trùng giữa các lô → đã gộp, không đếm lại
                     seen.add(stem)
                     created.append(stem)

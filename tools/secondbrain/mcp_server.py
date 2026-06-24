@@ -118,7 +118,7 @@ _TOOLS = [
             "type": "object",
             "properties": {
                 "question": {"type": "string"},
-                "k": {"type": "integer", "default": 5},
+                "k": {"type": "integer", "default": 8},
             },
             "required": ["question"],
         },
@@ -297,7 +297,7 @@ class MCPServer:
         if name == "wiki_ingest":
             return self.wiki_ingest(args.get("source"), args.get("title"))
         if name == "wiki_query":
-            return self.wiki_query(args.get("question"), args.get("k", 5))
+            return self.wiki_query(args.get("question"), args.get("k", 8))
         if name == "wiki_save":
             return self.wiki_save(
                 args.get("title"), args.get("body"), args.get("sources"), args.get("aliases")

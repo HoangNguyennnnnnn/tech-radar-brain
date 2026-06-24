@@ -42,7 +42,9 @@ jobs:
         run: |
           uv run sb radar crawl --max 50 --enrich --days 7
           uv run sb radar enrich --min 400
-          uv run sb radar notes --limit 0
+          # --limit 60: gom 60 tin MỚI NHẤT trong 1 lô → chủ đề gọn, mạch lạc (tránh phân mảnh khi
+          # gom cả kho inbox cũ). Tin cũ vẫn nằm ở 00_Inbox; chủ đề nguội tự decay/archive.
+          uv run sb radar notes --limit 60
           uv run sb wiki index
 
       - name: Vault cá nhân — bảo trì 0-LLM (index + dreaming + lint)

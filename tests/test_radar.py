@@ -51,6 +51,28 @@ def test_radar_feed_failure_isolated(tmp_path: Path, monkeypatch):
     assert rep.failed_feeds == 1 and rep.new_items == 2        # 1 feed lỗi không chặn feed kia
 
 
+def test_radar_is_relevant_ai_it_only():
+    assert radar._is_relevant("New LLM beats GPT on benchmark")     # AI
+    assert radar._is_relevant("Critical Linux kernel vulnerability") # IT/bảo mật
+    assert radar._is_relevant("NVIDIA unveils next-gen GPU")         # phần cứng
+    assert not radar._is_relevant("Scientists hunt for dark matter") # vật lý → bỏ
+    assert not radar._is_relevant("Germany trains cancelled today")  # 'trains' KHÔNG dính 'ai'
+    assert not radar._is_relevant("How to invest when markets move") # tài chính → bỏ
+
+
+def test_radar_crawl_filters_off_topic(tmp_path: Path, monkeypatch):
+    rss = ('<?xml version="1.0"?><rss version="2.0"><channel>'
+           "<item><title>New AI model released</title><link>https://ex.com/ai</link>"
+           "<description>x</description></item>"
+           "<item><title>Dark matter detector breakthrough</title><link>https://ex.com/sci</link>"
+           "<description>physics</description></item></channel></rss>")
+    monkeypatch.setattr(capture, "_fetch_url", lambda url, timeout=15: rss)
+    rep = radar.crawl(tmp_path, feeds=["http://feed"])              # mặc định lọc AI/IT
+    assert rep.new_items == 1 and rep.off_topic == 1               # chỉ giữ tin AI, bỏ vật lý
+    f = next(iter((tmp_path / "00_Inbox").glob("*_radar_*.md")))
+    assert "AI model" in f.read_text(encoding="utf-8")
+
+
 def test_radar_brief_stub_without_llm(tmp_path: Path, monkeypatch):
     _mock_fetch(monkeypatch)
     radar.crawl(tmp_path, feeds=["http://feed"])
@@ -74,7 +96,7 @@ def test_radar_load_feeds_default_and_file(tmp_path: Path):
 
 
 _RSS_DATED = """<?xml version="1.0"?><rss version="2.0"><channel>
-<item><title>Dated tech news</title><link>https://ex.com/d</link>
+<item><title>Dated AI news</title><link>https://ex.com/d</link>
 <description>x</description><pubDate>Mon, 22 Jun 2026 10:00:00 GMT</pubDate></item>
 </channel></rss>"""
 
@@ -123,7 +145,7 @@ def test_radar_enrich_inbox_fills_thin(tmp_path: Path, monkeypatch):
         return thin_rss
 
     monkeypatch.setattr(capture, "_fetch_url", fake)
-    radar.crawl(tmp_path, feeds=["http://feed"])               # KHÔNG enrich → note rỗng
+    radar.crawl(tmp_path, feeds=["http://feed"], topic_filter=False)  # KHÔNG enrich → note rỗng
     res = radar.enrich_inbox(tmp_path, min_len=100)
     assert res["enriched"] == 1                                # đã bù nội dung
     f = next(iter((tmp_path / "00_Inbox").glob("*_radar_*.md")))
@@ -140,7 +162,7 @@ def test_radar_crawl_enrich_fetches_article(tmp_path: Path, monkeypatch):
         return rss
 
     monkeypatch.setattr(capture, "_fetch_url", fake_fetch)
-    radar.crawl(tmp_path, feeds=["http://feed"], enrich=True, enrich_min=50)
+    radar.crawl(tmp_path, feeds=["http://feed"], enrich=True, enrich_min=50, topic_filter=False)
     f = next(iter((tmp_path / "00_Inbox").glob("*_radar_*.md")))
     assert "Full article content" in f.read_text(encoding="utf-8")  # đã fetch bài báo bù nội dung
 
@@ -272,7 +294,7 @@ def test_radar_crawl_filters_stale_by_days(tmp_path: Path, monkeypatch):
         "</channel></rss>"
     )
     monkeypatch.setattr(capture, "_fetch_url", lambda url, timeout=15: rss)
-    rep = radar.crawl(tmp_path, feeds=["http://feed"], days=7)
+    rep = radar.crawl(tmp_path, feeds=["http://feed"], days=7, topic_filter=False)
     assert rep.new_items == 1 and rep.stale == 1                    # tin cũ bị lọc
     files = list((tmp_path / "00_Inbox").glob("*_radar_*.md"))
     assert len(files) == 1 and "new" in files[0].read_text(encoding="utf-8")
@@ -286,6 +308,6 @@ def test_radar_records_sorted_by_published(tmp_path: Path, monkeypatch):
 <pubDate>Sun, 21 Jun 2026 10:00:00 GMT</pubDate></item>
 </channel></rss>"""
     monkeypatch.setattr(capture, "_fetch_url", lambda url, timeout=15: rss)
-    radar.crawl(tmp_path, feeds=["http://feed"])                    # không lọc ngày
+    radar.crawl(tmp_path, feeds=["http://feed"], topic_filter=False)   # không lọc ngày/chủ đề
     recs = radar._recent_radar_records(tmp_path, 5)
     assert recs[0]["title"] == "Mới" and recs[-1]["title"] == "Cũ"  # mới nhất lên đầu

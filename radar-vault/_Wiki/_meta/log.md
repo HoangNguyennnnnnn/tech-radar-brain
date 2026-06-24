@@ -338,3 +338,275 @@
 
 ## [2026-06-23] evolve | Radar — Không thuộc chủ đề chính (Khác)
 → nối Radar — Công nghệ Y tế & Sinh học, Radar — Chính Sách AI và Chủ Quyền Kỹ Thuật Số, Radar — Bền vững & Khai thác không gian
+
+## [2026-06-24] radar | 75 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-24] evolve | Radar — Đầu tư và Tăng trưởng trong Kỷ nguyên AI
+→ nối Radar — Trí tuệ nhân tạo (AI) và Siêu máy tính (chi tiết), Radar — Kinh tế học AI và Khủng hoảng chi phí vận hành, Radar — Thị trường, Đầu tư và Thương vụ M&A Công nghệ
+
+## [2026-06-24] evolve | Radar — Sự cố Hạ tầng Viễn thông và Rò rỉ Dữ liệu Quy mô lớn
+→ nối Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm, Radar — Cáo buộc phá hoại hạ tầng mạng và gian lận truyền thông (chi tiết), Radar — Tấn công chuỗi cung ứng và Rò rỉ dữ liệu doanh nghiệp
+
+## [2026-06-24] evolve | Radar — Tối ưu hóa, Suy luận và Đánh giá Mô hình Ngôn ngữ Lớn (LLM-MLLM)
+→ nối Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL), Radar — Tác nhân AI (AI Agents) và Ứng dụng Thực tế, Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL) (chi tiết)
+
+## [2026-06-24] evolve | Radar — Ứng dụng AI trong Y tế, Sinh học và Chăm sóc Sức khỏe
+→ nối Radar — Ứng dụng AI trong Y tế và Phân tích Hình ảnh Sinh học (chi tiết), Radar — Ứng dụng AI trong Y tế và Phân tích Hình ảnh Sinh học, Radar — Ứng dụng AI trong Y sinh và Nghiên cứu Khoa học
+
+## [2026-06-24] evolve | Radar — Công nghệ Tạo và Chỉnh sửa Hình ảnh, Video và Mô hình 3D
+→ nối Radar — Thị giác Máy tính, Mô hình Đa phương tiện (VLM) và Công nghệ 3D, Radar — Công nghệ in 3D từ dữ liệu Gaussian Splat (chi tiết), Radar — Robot học và Mô hình hóa chuyển động 3D (chi tiết)
+
+## [2026-06-24] evolve | Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL)
+→ nối Radar — Lý thuyết học máy, thuật toán tối ưu và kiến trúc mô hình, Radar — Tối ưu hóa, Suy luận và Đánh giá Mô hình Ngôn ngữ Lớn (LLM-MLLM) (chi tiết), Radar — Tăng tốc suy luận và tối ưu hóa xử lý đa phương tiện
+
+## [2026-06-24] evolve | Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình
+→ nối Radar — Tác nhân AI (AI Agents) và Ứng dụng Thực tế (chi tiết), Radar — Tác nhân AI (AI Agents) và Hệ thống Đa tác nhân (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết)
+
+## [2026-06-24] evolve | Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội
+→ nối Radar — AI trong Công nghiệp, IoT, Robot và Tự hành, Radar — AI trong Công nghiệp, IoT, Robot và Tự hành (chi tiết), Radar — Tác nhân AI (AI Agents) và Hệ thống Đa tác nhân
+
+## [2026-06-24] evolve | Radar — Tối ưu hóa Hiệu năng, Kiến trúc và Huấn luyện LLM
+→ nối Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL), Radar — Lý thuyết học máy, thuật toán tối ưu và kiến trúc mô hình, Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL) (chi tiết)
+
+## [2026-06-24] evolve | Radar — Tác nhân AI (AI Agents) và Hệ thống Đa tác nhân
+→ nối Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình (chi tiết), Radar — Tác nhân AI (AI Agents) và Ứng dụng Thực tế (chi tiết), Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình
+
+## [2026-06-24] evolve | Radar — An toàn, Căn chỉnh (Alignment), Bảo mật và Quyền riêng tư AI
+→ nối Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm (chi tiết), Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm, Radar — Xu hướng dịch chuyển sang AI nguồn mở và Chủ quyền AI (Sovereign AI) (chi tiết)
+
+## [2026-06-24] evolve | Radar — Thị giác Máy tính, Mô hình Đa phương tiện (VLM) và Công nghệ 3D
+→ nối Radar — Công nghệ Tạo và Chỉnh sửa Hình ảnh, Video và Mô hình 3D (chi tiết), Radar — Robot học và Mô hình hóa chuyển động 3D (chi tiết), Radar — Thị giác máy tính, xử lý hình ảnh và thế hệ tài sản 3D
+
+## [2026-06-24] evolve | Radar — Ứng dụng AI trong Y tế và Phân tích Hình ảnh Sinh học
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Chăm sóc Sức khỏe (chi tiết), Radar — Ứng dụng AI trong Y sinh và Nghiên cứu Khoa học, Radar — Đánh giá, kiểm định và xác thực khả năng lập luận của LLM
+
+## [2026-06-24] evolve | Radar — AI trong Khoa học, Dự báo và Giám sát Môi trường
+→ nối Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL), Radar — AI trong Công nghiệp, IoT, Robot và Tự hành, Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL) (chi tiết)
+
+## [2026-06-24] evolve | Radar — AI trong Công nghiệp, IoT, Robot và Tự hành
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết), Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình, Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình (chi tiết)
+
+## [2026-06-24] evolve | Radar — AI trong Tài chính và Đầu tư
+→ nối Radar — Đầu tư và Tăng trưởng trong Kỷ nguyên AI (chi tiết), Radar — Kinh tế học AI và Khủng hoảng chi phí vận hành (chi tiết), Radar — Kinh tế học AI và Khủng hoảng chi phí vận hành
+
+## [2026-06-24] evolve | Radar — Lý thuyết Học máy và Phát hiện Nhân quả
+→ nối Radar — Lý thuyết học máy, thuật toán tối ưu và kiến trúc mô hình, Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL), Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL) (chi tiết)
+
+## [2026-06-24] evolve | Radar — Lý thuyết học máy, thuật toán tối ưu và kiến trúc mô hình
+→ nối Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL) (chi tiết), Radar — Lý thuyết Học máy và Phát hiện Nhân quả (chi tiết), Radar — Tăng tốc suy luận và tối ưu hóa xử lý đa phương tiện
+
+## [2026-06-24] evolve | Radar — Tăng tốc suy luận và tối ưu hóa xử lý đa phương tiện
+→ nối Radar — Tối ưu hóa Hiệu năng, Kiến trúc và Huấn luyện LLM (chi tiết), Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL) (chi tiết), Radar — Tối ưu hóa Hiệu năng, Kiến trúc và Huấn luyện LLM
+
+## [2026-06-24] evolve | Radar — Đánh giá, kiểm định và xác thực khả năng lập luận của LLM
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Chăm sóc Sức khỏe, Radar — Tối ưu hóa, Suy luận và Đánh giá Mô hình Ngôn ngữ Lớn (LLM-MLLM) (chi tiết), Radar — Tối ưu hóa, Suy luận và Đánh giá Mô hình Ngôn ngữ Lớn (LLM-MLLM)
+
+## [2026-06-24] evolve | Radar — Thị giác máy tính, xử lý hình ảnh và thế hệ tài sản 3D
+→ nối Radar — Thị giác Máy tính, Mô hình Đa phương tiện (VLM) và Công nghệ 3D (chi tiết), Radar — Robot học và Mô hình hóa chuyển động 3D (chi tiết), Radar — Công nghệ Tạo và Chỉnh sửa Hình ảnh, Video và Mô hình 3D (chi tiết)
+
+## [2026-06-24] evolve | Radar — Tác nhân AI (AI Agents) và Ứng dụng Thực tế
+→ nối Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình, Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết)
+
+## [2026-06-24] evolve | Radar — Ứng dụng AI trong Y sinh và Nghiên cứu Khoa học
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Chăm sóc Sức khỏe (chi tiết), Radar — Lý thuyết Học máy và Phát hiện Nhân quả (chi tiết), Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình (chi tiết)
+
+## [2026-06-24] evolve | Radar — Các phát minh và nghiên cứu khoa học đột phá từ MIT
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Chăm sóc Sức khỏe, Radar — Ứng dụng AI trong Y sinh và Nghiên cứu Khoa học, Radar — Ứng dụng AI trong Y tế, Sinh học và Chăm sóc Sức khỏe (chi tiết)
+
+## [2026-06-24] evolve | Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm
+→ nối Radar — An toàn, Căn chỉnh (Alignment), Bảo mật và Quyền riêng tư AI (chi tiết), Radar — An ninh mạng và Lỗ hổng bảo mật phần cứng, Radar — Tấn công chuỗi cung ứng và Rò rỉ dữ liệu doanh nghiệp
+
+## [2026-06-24] evolve | Radar — Thị trường, Đầu tư và Thương vụ M&A Công nghệ
+→ nối Radar — Đầu tư và Tăng trưởng trong Kỷ nguyên AI (chi tiết), Radar — Trí tuệ nhân tạo (AI) và Siêu máy tính (chi tiết), Radar — Trí tuệ nhân tạo (AI) và Siêu máy tính
+
+## [2026-06-24] evolve | Radar — Siêu máy tính và hạ tầng phần cứng hiệu năng cao
+→ nối Radar — Điện toán đám mây và Hạ tầng Serverless, Radar — Lý thuyết học máy, thuật toán tối ưu và kiến trúc mô hình, Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL) (chi tiết)
+
+## [2026-06-24] evolve | Radar — Chính sách công nghệ, hạ tầng và đời sống số
+→ nối Radar — Chính sách công nghệ quốc gia và Quản lý nhà nước, Radar — Địa chính trị, Kiểm soát xuất khẩu và Công nghệ Quốc phòng, Radar — Chính sách công nghệ quốc gia và Quản lý nhà nước (chi tiết)
+
+## [2026-06-24] evolve | Radar — Làn sóng sa thải trong ngành công nghệ do AI
+→ nối Radar — Ứng dụng AI trong tuyển dụng và những tranh cãi (chi tiết), Radar — Kinh tế học AI và Khủng hoảng chi phí vận hành, Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết)
+
+## [2026-06-24] evolve | Radar — Xu hướng -Vòng lặp AI- (AI Loops) và Tác vụ tự động liên tục
+→ nối Radar — Sự bùng nổ của Công nghệ Tác nhân AI (AI Agents) và các Tiêu chuẩn mới, Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết), Radar — Sự bùng nổ của Công nghệ Tác nhân AI (AI Agents) và các Tiêu chuẩn mới (chi tiết)
+
+## [2026-06-24] evolve | Radar — An ninh mạng, Phát hiện lỗ hổng và Sáng kiến bảo mật bằng AI
+→ nối Radar — Lỗi phần mềm và các vấn đề kỹ thuật hệ thống (chi tiết), Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm (chi tiết), Radar — Các bước tiến mới của mô hình AI mã nguồn mở và Công cụ phát triển (chi tiết)
+
+## [2026-06-24] evolve | Radar — Tấn công chuỗi cung ứng và Rò rỉ dữ liệu doanh nghiệp
+→ nối Radar — Các vụ tấn công mạng và rò rỉ dữ liệu doanh nghiệp, Radar — An ninh mạng và Lỗ hổng bảo mật phần cứng, Radar — Các vụ tấn công mạng và rò rỉ dữ liệu doanh nghiệp (chi tiết)
+
+## [2026-06-24] evolve | Radar — Hạ tầng năng lượng và Môi trường cho Trung tâm dữ liệu AI
+→ nối Radar — Hạ tầng năng lượng cho Trung tâm dữ liệu và Công trình vĩ đại, Radar — Hạ tầng năng lượng cho Trung tâm dữ liệu và Công trình vĩ đại (chi tiết), Radar — Thách thức kỹ thuật của Địa kỹ thuật mặt trời (Solar Geoengineering)
+
+## [2026-06-24] evolve | Radar — Công nghệ phần cứng, Tối ưu hóa chip và Hệ điều hành AI
+→ nối Radar — Trí tuệ nhân tạo (AI) và Siêu máy tính, Radar — Các bước tiến mới của mô hình AI mã nguồn mở và Công cụ phát triển (chi tiết), Radar — Trí tuệ nhân tạo (AI) và Siêu máy tính (chi tiết)
+
+## [2026-06-24] evolve | Radar — Ứng dụng AI trong tuyển dụng và những tranh cãi
+→ nối Radar — Kinh tế học AI và Khủng hoảng chi phí vận hành (chi tiết), Radar — Làn sóng sa thải trong ngành công nghệ do AI (chi tiết), Radar — Tác nhân AI (AI Agents) và Ứng dụng Thực tế (chi tiết)
+
+## [2026-06-24] evolve | Radar — Các bước tiến mới của mô hình AI mã nguồn mở và Công cụ phát triển
+→ nối Radar — Sự bùng nổ của Công nghệ Tác nhân AI (AI Agents) và các Tiêu chuẩn mới, Radar — Phát triển ngôn ngữ lập trình và cộng đồng mã nguồn mở, Radar — Các cập nhật công nghệ tiêu dùng, phần mềm và công cụ sáng tạo
+
+## [2026-06-24] evolve | Radar — Thiết bị tiêu dùng, Phần mềm và Sự kiện công nghệ
+→ nối Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm (chi tiết), Radar — Các cập nhật công nghệ tiêu dùng, phần mềm và công cụ sáng tạo (chi tiết), Radar — Các cập nhật công nghệ tiêu dùng, phần mềm và công cụ sáng tạo
+
+## [2026-06-24] evolve | Radar — Vấn đề quyền riêng tư, Hạ tầng mạng và Quản lý lưu lượng
+→ nối Radar — An ninh mạng, Phát hiện lỗ hổng và Sáng kiến bảo mật bằng AI, Radar — Xu hướng giải trí và truyền thông số (chi tiết), Radar — Xu hướng giải trí và truyền thông số
+
+## [2026-06-24] evolve | Radar — Tranh chấp pháp lý và Trách nhiệm của các tập đoàn công nghệ
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết), Radar — AI trong Công nghiệp, IoT, Robot và Tự hành, Radar — AI trong Công nghiệp, IoT, Robot và Tự hành (chi tiết)
+
+## [2026-06-24] evolve | Radar — Lịch sử công nghệ, Nghệ thuật tư liệu và Đời sống
+→ nối Radar — Lý thuyết Học máy và Phát hiện Nhân quả (chi tiết), Radar — Triết lý định lượng bản thân và giới hạn của các chỉ số đo lường (chi tiết), Radar — Các cập nhật công nghệ tiêu dùng, phần mềm và công cụ sáng tạo (chi tiết)
+
+## [2026-06-24] evolve | Radar — Công nghệ Robotics và Tự động hóa dịch vụ
+→ nối Radar — Trí tuệ nhân tạo (AI) và Siêu máy tính (chi tiết), Radar — Robot học và Mô hình hóa chuyển động 3D (chi tiết), Radar — AI trong Công nghiệp, IoT, Robot và Tự hành (chi tiết)
+
+## [2026-06-24] evolve | Radar — Kinh tế học AI và Khủng hoảng chi phí vận hành
+→ nối Radar — Đầu tư và Tăng trưởng trong Kỷ nguyên AI (chi tiết), Radar — AI trong Tài chính và Đầu tư (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết)
+
+## [2026-06-24] evolve | Radar — Công nghệ vũ trụ, Quốc phòng và Máy tính lượng tử
+→ nối Radar — Các dự án công nghệ quốc phòng và nghiên cứu đặc biệt (chi tiết), Radar — Các dự án công nghệ quốc phòng và nghiên cứu đặc biệt, Radar — Thách thức kỹ thuật của Địa kỹ thuật mặt trời (Solar Geoengineering)
+
+## [2026-06-24] evolve | Radar — Thiết kế AI trong trò chơi điện tử
+→ nối Radar — Tác nhân AI (AI Agents) và Ứng dụng Thực tế (chi tiết), Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết)
+
+## [2026-06-24] evolve | Radar — Điện toán đám mây và Hạ tầng Serverless
+→ nối Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm (chi tiết), Radar — Tác nhân AI (AI Agents) và Hệ thống Đa tác nhân, Radar — Tối ưu hóa Hiệu năng, Kiến trúc và Huấn luyện LLM
+
+## [2026-06-24] evolve | Radar — Chính sách thuế và Thị trường phần cứng toàn cầu
+→ nối Radar — Chính sách công nghệ quốc gia và Quản lý nhà nước, Radar — Chính sách công nghệ quốc gia và Quản lý nhà nước (chi tiết), Radar — Xu hướng dịch chuyển sang AI nguồn mở và Chủ quyền AI (Sovereign AI) (chi tiết)
+
+## [2026-06-24] evolve | Radar — Trí tuệ nhân tạo (AI) và Siêu máy tính
+→ nối Radar — Đầu tư và Tăng trưởng trong Kỷ nguyên AI (chi tiết), Radar — Đầu tư và Tăng trưởng trong Kỷ nguyên AI, Radar — Công nghệ phần cứng, Tối ưu hóa chip và Hệ điều hành AI (chi tiết)
+
+## [2026-06-24] evolve | Radar — Tranh cãi về Quyền riêng tư, Kiểm soát xuất khẩu và Xác thực danh tính trong AI
+→ nối Radar — Địa chính trị, Kiểm soát xuất khẩu và Công nghệ Quốc phòng (chi tiết), Radar — Xu hướng dịch chuyển sang AI nguồn mở và Chủ quyền AI (Sovereign AI) (chi tiết), Radar — Xu hướng dịch chuyển sang AI nguồn mở và Chủ quyền AI (Sovereign AI)
+
+## [2026-06-24] evolve | Radar — Khủng hoảng bộ nhớ DRAM toàn cầu và sự trỗi dậy của RAM thế hệ cũ
+→ nối Radar — Kinh tế học AI và Khủng hoảng chi phí vận hành, Radar — Công nghệ phần cứng, Tối ưu hóa chip và Hệ điều hành AI, Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL) (chi tiết)
+
+## [2026-06-24] evolve | Radar — Các vụ tấn công mạng và rò rỉ dữ liệu doanh nghiệp
+→ nối Radar — Cáo buộc phá hoại hạ tầng mạng và gian lận truyền thông (chi tiết), Radar — Tấn công chuỗi cung ứng và Rò rỉ dữ liệu doanh nghiệp (chi tiết), Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm
+
+## [2026-06-24] evolve | Radar — Hạ tầng năng lượng cho Trung tâm dữ liệu và Công trình vĩ đại
+→ nối Radar — Hạ tầng năng lượng và Môi trường cho Trung tâm dữ liệu AI (chi tiết), Radar — Đột phá năng lượng địa nhiệt bằng công nghệ sóng milimét (chi tiết), Radar — Thách thức kỹ thuật của Địa kỹ thuật mặt trời (Solar Geoengineering)
+
+## [2026-06-24] evolve | Radar — Thay đổi nhân sự và đầu tư tại các tập đoàn công nghệ lớn
+→ nối Radar — Đầu tư và Tăng trưởng trong Kỷ nguyên AI (chi tiết), Radar — Đầu tư và Tăng trưởng trong Kỷ nguyên AI, Radar — Thị trường, Đầu tư và Thương vụ M&A Công nghệ
+
+## [2026-06-24] evolve | Radar — Lỗi phần mềm và các vấn đề kỹ thuật hệ thống
+→ nối Radar — An ninh mạng và Lỗ hổng bảo mật phần cứng, Radar — Tấn công chuỗi cung ứng và Rò rỉ dữ liệu doanh nghiệp, Radar — Tấn công chuỗi cung ứng và Rò rỉ dữ liệu doanh nghiệp (chi tiết)
+
+## [2026-06-24] evolve | Radar — Phát triển ngôn ngữ lập trình và cộng đồng mã nguồn mở
+→ nối Radar — Các bước tiến mới của mô hình AI mã nguồn mở và Công cụ phát triển (chi tiết), Radar — Sự bùng nổ của Công nghệ Tác nhân AI (AI Agents) và các Tiêu chuẩn mới, Radar — Đột phá tối ưu hóa hiệu năng, năng lượng và kiến trúc LLM
+
+## [2026-06-24] evolve | Radar — Các dự án công nghệ quốc phòng và nghiên cứu đặc biệt
+→ nối Radar — Công nghệ vũ trụ, Quốc phòng và Máy tính lượng tử (chi tiết), Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm (chi tiết), Radar — Đột phá tối ưu hóa hiệu năng, năng lượng và kiến trúc LLM (chi tiết)
+
+## [2026-06-24] evolve | Radar — Xu hướng giải trí và truyền thông số
+→ nối Radar — Vấn đề quyền riêng tư, Hạ tầng mạng và Quản lý lưu lượng (chi tiết), Radar — Các cập nhật công nghệ tiêu dùng, phần mềm và công cụ sáng tạo (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết)
+
+## [2026-06-24] evolve | Radar — Chính sách công nghệ quốc gia và Quản lý nhà nước
+→ nối Radar — Xu hướng dịch chuyển sang AI nguồn mở và Chủ quyền AI (Sovereign AI) (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết), Radar — Địa chính trị, Kiểm soát xuất khẩu và Công nghệ Quốc phòng (chi tiết)
+
+## [2026-06-24] evolve | Radar — Xu hướng dịch chuyển sang AI nguồn mở và Chủ quyền AI (Sovereign AI)
+→ nối Radar — Địa chính trị, Kiểm soát xuất khẩu và Công nghệ Quốc phòng (chi tiết), Radar — Tranh cãi về Quyền riêng tư, Kiểm soát xuất khẩu và Xác thực danh tính trong AI (chi tiết), Radar — Sự bùng nổ của Công nghệ Tác nhân AI (AI Agents) và các Tiêu chuẩn mới
+
+## [2026-06-24] evolve | Radar — Sự bùng nổ của Công nghệ Tác nhân AI (AI Agents) và các Tiêu chuẩn mới
+→ nối Radar — Tác nhân AI (AI Agents) và Hệ thống Đa tác nhân (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết), Radar — Tác nhân AI (AI Agents) và Khả năng Giải thích Mô hình (chi tiết)
+
+## [2026-06-24] evolve | Radar — Đột phá tối ưu hóa hiệu năng, năng lượng và kiến trúc LLM
+→ nối Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL), Radar — Tối ưu hóa Hiệu năng, Kiến trúc và Huấn luyện LLM (chi tiết), Radar — Lý thuyết Học máy, Thuật toán Tối ưu hóa và Học tăng cường (RL) (chi tiết)
+
+## [2026-06-24] evolve | Radar — Robot học và Mô hình hóa chuyển động 3D
+→ nối Radar — Công nghệ Tạo và Chỉnh sửa Hình ảnh, Video và Mô hình 3D, Radar — Thị giác Máy tính, Mô hình Đa phương tiện (VLM) và Công nghệ 3D (chi tiết), Radar — AI trong Công nghiệp, IoT, Robot và Tự hành (chi tiết)
+
+## [2026-06-24] evolve | Radar — Giao diện não - máy tính (BCI) bước vào giai đoạn thử nghiệm thực tế
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Chăm sóc Sức khỏe, Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết), Radar — Tác nhân AI (AI Agents) và Ứng dụng Thực tế
+
+## [2026-06-24] evolve | Radar — Địa chính trị, Kiểm soát xuất khẩu và Công nghệ Quốc phòng
+→ nối Radar — Xu hướng dịch chuyển sang AI nguồn mở và Chủ quyền AI (Sovereign AI) (chi tiết), Radar — Xu hướng dịch chuyển sang AI nguồn mở và Chủ quyền AI (Sovereign AI), Radar — Tranh cãi về Quyền riêng tư, Kiểm soát xuất khẩu và Xác thực danh tính trong AI (chi tiết)
+
+## [2026-06-24] evolve | Radar — Thách thức kỹ thuật của Địa kỹ thuật mặt trời (Solar Geoengineering)
+→ nối Radar — Đột phá năng lượng địa nhiệt bằng công nghệ sóng milimét (chi tiết), Radar — Các dự án công nghệ quốc phòng và nghiên cứu đặc biệt (chi tiết), Radar — AI trong Khoa học, Dự báo và Giám sát Môi trường (chi tiết)
+
+## [2026-06-24] evolve | Radar — Vật lý hiện đại và cuộc săn tìm Vật chất tối
+→ nối Radar — Công nghệ vũ trụ, Quốc phòng và Máy tính lượng tử (chi tiết), Radar — Đột phá năng lượng địa nhiệt bằng công nghệ sóng milimét, Radar — Công nghệ vũ trụ, Quốc phòng và Máy tính lượng tử
+
+## [2026-06-24] evolve | Radar — An ninh mạng và Lỗ hổng bảo mật phần cứng
+→ nối Radar — Tấn công chuỗi cung ứng và Rò rỉ dữ liệu doanh nghiệp (chi tiết), Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm (chi tiết), Radar — An ninh mạng, Phát hiện lỗ hổng và Sáng kiến bảo mật bằng AI
+
+## [2026-06-24] evolve | Radar — Cáo buộc phá hoại hạ tầng mạng và gian lận truyền thông
+→ nối Radar — Các vụ tấn công mạng và rò rỉ dữ liệu doanh nghiệp, Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm, Radar — Các vụ tấn công mạng và rò rỉ dữ liệu doanh nghiệp (chi tiết)
+
+## [2026-06-24] evolve | Radar — Các cập nhật công nghệ tiêu dùng, phần mềm và công cụ sáng tạo
+→ nối Radar — An ninh mạng, rò rỉ dữ liệu và sự cố phần mềm (chi tiết), Radar — Tấn công chuỗi cung ứng và Rò rỉ dữ liệu doanh nghiệp, Radar — Sự bùng nổ của Công nghệ Tác nhân AI (AI Agents) và các Tiêu chuẩn mới
+
+## [2026-06-24] evolve | Radar — Đột phá năng lượng địa nhiệt bằng công nghệ sóng milimét
+→ nối Radar — Thách thức kỹ thuật của Địa kỹ thuật mặt trời (Solar Geoengineering), Radar — Vật lý hiện đại và cuộc săn tìm Vật chất tối (chi tiết), Radar — Thách thức kỹ thuật của Địa kỹ thuật mặt trời (Solar Geoengineering) (chi tiết)
+
+## [2026-06-24] evolve | Radar — Sự gia tăng kích thước xe SUV-Bán tải và tỷ lệ tử vong của người đi bộ tại Mỹ
+→ nối Radar — Tranh chấp pháp lý và Trách nhiệm của các tập đoàn công nghệ (chi tiết), Radar — Tranh chấp pháp lý và Trách nhiệm của các tập đoàn công nghệ, Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết)
+
+## [2026-06-24] evolve | Radar — Nghi vấn gian lận tài chính tại quỹ đầu tư Frost VP và startup GenieDB
+→ nối Radar — Các vụ tấn công mạng và rò rỉ dữ liệu doanh nghiệp, Radar — Các vụ tấn công mạng và rò rỉ dữ liệu doanh nghiệp (chi tiết), Radar — Cáo buộc phá hoại hạ tầng mạng và gian lận truyền thông
+
+## [2026-06-24] evolve | Radar — Công nghệ in 3D từ dữ liệu Gaussian Splat
+→ nối Radar — Công nghệ Tạo và Chỉnh sửa Hình ảnh, Video và Mô hình 3D (chi tiết), Radar — Công nghệ Tạo và Chỉnh sửa Hình ảnh, Video và Mô hình 3D, Radar — Thị giác Máy tính, Mô hình Đa phương tiện (VLM) và Công nghệ 3D
+
+## [2026-06-24] evolve | Radar — Triết lý định lượng bản thân và giới hạn của các chỉ số đo lường
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Giao thông và Đời sống Xã hội (chi tiết), Radar — Tác nhân AI (AI Agents) và Ứng dụng Thực tế (chi tiết), Radar — Ứng dụng AI trong tuyển dụng và những tranh cãi (chi tiết)
+
+## [2026-06-24] query | today
+
+## [2026-06-24] query | Reinforcement Learning LLM MLLM
+
+## [2026-06-24] query | 3D Video VLM
+
+## [2026-06-24] query | IoT Robotics Industry
+
+## [2026-06-25] radar | 14 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-25] evolve | Radar — Đầu tư và Xu hướng Thị trường AI
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết), Radar — AI trong Pháp luật và Quản trị Doanh nghiệp
+
+## [2026-06-25] evolve | Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D
+→ nối Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần
+
+## [2026-06-25] evolve | Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật, Radar — Mô hình Đa phương tiện và Thị giác Máy tính, Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)
+
+## [2026-06-25] evolve | Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)
+→ nối Radar — Mô hình Đa phương tiện và Thị giác Máy tính, Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật
+
+## [2026-06-25] evolve | Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn
+→ nối Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết), Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video, Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật
+
+## [2026-06-25] evolve | Radar — Mô hình Đa phương tiện và Thị giác Máy tính
+→ nối Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video, Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết), Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết)
+
+## [2026-06-25] evolve | Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn
+→ nối Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật, Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy
+
+## [2026-06-25] evolve | Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video
+→ nối Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết), Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)
+
+## [2026-06-25] evolve | Radar — Tác nhân AI và Khả năng Giải thích Mô hình
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video, Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết)
+
+## [2026-06-25] evolve | Radar — AI trong Pháp luật và Quản trị Doanh nghiệp
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết), Radar — Tác nhân AI và Khả năng Giải thích Mô hình
+
+## [2026-06-25] evolve | Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật, Radar — Mô hình Đa phương tiện và Thị giác Máy tính, Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)
+
+## [2026-06-25] evolve | Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật
+→ nối Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết), Radar — Mô hình Đa phương tiện và Thị giác Máy tính, Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết)
+
+## [2026-06-25] evolve | Radar — Công nghệ Lái xe Tự động và Hệ thống VLA
+→ nối Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết), Radar — Mô hình Đa phương tiện và Thị giác Máy tính, Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết)

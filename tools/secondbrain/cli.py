@@ -206,8 +206,11 @@ def radar_crawl(
     no_dedup: bool = typer.Option(False, "--no-dedup", help="Bỏ ledger, nạp lại cả tin cũ"),
     enrich: bool = typer.Option(False, "--enrich", help="Tin thiếu nội dung → fetch bài báo"),
     days: int = typer.Option(7, "--days", help="Chỉ giữ tin đăng trong N ngày (0 = không lọc)"),
+    all_topics: bool = typer.Option(
+        False, "--all-topics", help="Lấy mọi chủ đề (mặc định CHỈ AI/IT)"
+    ),
 ) -> None:
-    """Hút tin công nghệ/AI từ RSS feeds → 00_Inbox (tin MỚI, sát ngày, 0 LLM, chống lặp)."""
+    """Hút tin AI/IT từ RSS feeds → 00_Inbox (tin MỚI, sát ngày, chỉ AI/IT, 0 LLM, chống lặp)."""
     from . import radar
 
     vault = get_settings().vault_path
@@ -215,11 +218,12 @@ def radar_crawl(
     with console.status(f"Đang quét {len(feeds)} feed..."):
         rep = radar.crawl(
             vault, feeds=feeds, max_items=max_items, dedup=not no_dedup,
-            enrich=enrich, days=days or None,
+            enrich=enrich, days=days or None, topic_filter=not all_topics,
         )
     console.print(
         f"[green]✓ {rep.new_items} tin mới[/] · bỏ qua {rep.skipped} (đã thấy) · "
-        f"{rep.stale} cũ (>{days}d) · {rep.failed_feeds}/{rep.feeds} feed lỗi"
+        f"{rep.stale} cũ (>{days}d) · {rep.off_topic} lệch chủ đề · "
+        f"{rep.failed_feeds}/{rep.feeds} feed lỗi"
     )
     for t in rep.titles[:15]:
         console.print(f"  • {t}")

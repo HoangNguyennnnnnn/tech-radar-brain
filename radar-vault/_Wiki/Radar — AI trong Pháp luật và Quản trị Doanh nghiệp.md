@@ -1,0 +1,36 @@
+---
+source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-06-25'
+---
+
+# AI trong Pháp luật và Quản trị Doanh nghiệp
+
+> 🔬 Nghiên cứu · 2 nguồn · 🗓 🆕 Mới 2026-06-25
+
+## Điểm chính
+
+- Đề xuất kiến trúc sử dụng luật đã được xác thực hình thức (formally verified law) làm tín hiệu phần thưởng để huấn luyện AI pháp lý tự cải thiện.
+- Nghiên cứu mối quan hệ giữa AI lấy con người làm trung tâm (HCAI) và rủi ro đặc trưng của doanh nghiệp (idiosyncratic risks - IR).
+- HCAI giúp giảm rủi ro đặc trưng của doanh nghiệp bằng cách giảm thiểu rủi ro đạo đức và thúc đẩy sự hiệp đồng giữa người và máy.
+- Các yếu tố như mức độ số hóa và tỷ lệ sở hữu cổ phần của ban điều hành giúp tăng cường hiệu quả giảm rủi ro của HCAI.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết)|AI trong Pháp luật và Quản trị Doanh nghiệp — chi tiết]]
+
+## Nguồn (2)
+- [[2026-06-24_radar_Closing_the_Loop_Formally_Veri|Closing the Loop: Formally Verified Law as a Reward Signal for Self-Improving Legal AI]] · [link](https://arxiv.org/abs/2606.23913) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+- [[2026-06-24_radar_Exploring_the_relationship_bet|Exploring the relationship between human-centric AI and firm idiosyncratic risks]] · [link](https://arxiv.org/abs/2606.24224) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình]]
+- [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)]]
+- [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]
+- [[Radar — Đầu tư và Xu hướng Thị trường AI]]

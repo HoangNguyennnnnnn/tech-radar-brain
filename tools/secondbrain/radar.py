@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
 from email.utils import parsedate_to_datetime
@@ -43,17 +44,17 @@ def _parse_pub(s: str) -> datetime | None:
         dt = dt.replace(tzinfo=UTC)
     return dt.astimezone(UTC)
 
-# Feed RSS/Atom MIỄN PHÍ, chất lượng cao — công nghệ tổng hợp + AI + nghiên cứu.
+# Feed RSS/Atom MIỄN PHÍ — CHỈ AI/IT (đã bỏ nguồn khoa học rộng như MIT Tech Review để tránh tin
+# vật lý/sinh học/khí hậu/vũ trụ). Tin lệch chủ đề còn sót (HN/TechCrunch) bị _is_relevant() lọc.
 # Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL mỗi dòng) cho crawl().
 DEFAULT_FEEDS: list[str] = [
-    # --- Tổng hợp & Hạ tầng ---
-    "https://hnrss.org/frontpage?points=100",           # Hacker News (≥100 điểm)
-    "https://www.theregister.com/headlines.atom",       # The Register (Enterprise tech)
+    # --- Tổng hợp IT & Hạ tầng ---
+    "https://hnrss.org/frontpage?points=100",           # Hacker News (≥100 điểm; lọc lại AI/IT)
+    "https://www.theregister.com/headlines.atom",       # The Register (Enterprise IT)
     # --- AI & Cập nhật xu hướng ---
-    "https://techcrunch.com/feed/",                     # TechCrunch (Startup)
+    "https://techcrunch.com/feed/",                     # TechCrunch (startup công nghệ)
     "https://venturebeat.com/category/ai/feed/",        # VentureBeat — AI
-    "https://www.technologyreview.com/feed/",           # MIT Technology Review
-    "https://huggingface.co/blog/feed.xml",             # Hugging Face blog
+    "https://huggingface.co/blog/feed.xml",             # Hugging Face blog (AI)
     # --- Học thuật (AI/ML/Computer Vision) ---
     "http://export.arxiv.org/rss/cs.AI",                # arXiv cs.AI (nghiên cứu)
     "http://export.arxiv.org/rss/cs.LG",                # arXiv cs.LG (machine learning)
@@ -62,6 +63,36 @@ DEFAULT_FEEDS: list[str] = [
     "https://www.smashingmagazine.com/feed",            # Smashing Mag (web/frontend)
     "https://developer.nvidia.com/blog/feed/",          # NVIDIA Blog (GPU/CUDA/hardware)
 ]
+
+# Lọc chủ đề: CHỈ giữ tin AI / IT (phần mềm, hạ tầng, bảo mật, phần cứng máy tính). Khớp theo
+# RANH GIỚI TỪ (\b) để 'ai' KHÔNG dính 'trains'/'available'… (chống false-positive). 0 LLM.
+_TOPIC_TERMS = [
+    r"a\.?i", "agi", "ml", "llms?", "genai", "gpt", "chatgpt", "openai", "anthropic",
+    "claude", "gemini", "llama", "mistral", "deepmind", "deepseek", "huggingface",
+    "machine learning", "deep learning", "neural", "transformers?", "diffusion",
+    "generative", "multimodal", "nlp", "computer vision", "reinforcement learning",
+    "embeddings?", "inference", r"fine-?tun\w*", r"pre-?train\w*", "benchmark", "datasets?",
+    "agents?", "agentic", "rag", "models?", "chatbot",
+    "software", "hardware", "developers?", "programming", "programmer", "coding",
+    "code", "codebase", "apis?", "sdk", "framework", "library", "compiler", r"open-?source",
+    "javascript", "typescript", "python", "rust", "golang", "kotlin", "webassembly",
+    "cloud", "aws", "azure", "kubernetes", "docker", "container", "serverless",
+    "database", "server", "linux", "unix", "windows", "macos", "android", "ios",
+    "browser", "frontend", "backend", "devops", "saas",
+    "cybersecurity", "infosec", "security", "hackers?", "hacking", "malware",
+    "ransomware", "phishing", "spyware", "botnet", "encryption", r"cryptograph\w*",
+    r"vulnerabilit\w+", "zero-day", "exploits?", r"breach\w*", "ddos", "firewall",
+    "nvidia", "amd", "intel", "arm", "tsmc", "gpus?", "tpu", "cpu", "npu",
+    "chips?", "silicon", "semiconductors?", "datacenter", "data center", r"supercomput\w+",
+    r"quantum comput\w+", "robots?", "robotics", "autonomous", "automation",
+    "blockchain", "crypto", "startups?",
+]
+_TOPIC_RE = re.compile(r"\b(?:" + "|".join(_TOPIC_TERMS) + r")\b", re.IGNORECASE)
+
+
+def _is_relevant(*texts: str) -> bool:
+    """True nếu tiêu đề/tóm tắt có ÍT NHẤT 1 từ khoá AI/IT → giữ; không có → tin lệch chủ đề, bỏ."""
+    return bool(_TOPIC_RE.search(" ".join(t for t in texts if t)))
 
 
 def _seen_path(vault: str | Path) -> Path:
@@ -101,6 +132,7 @@ class RadarReport:
     new_items: int = 0
     skipped: int = 0           # đã thấy trước đó (dedup)
     stale: int = 0             # quá cũ so với --days (lọc tin lỗi thời)
+    off_topic: int = 0         # không phải AI/IT → bỏ (lọc chủ đề)
     failed_feeds: int = 0
     titles: list[str] = field(default_factory=list)
 
@@ -108,13 +140,16 @@ class RadarReport:
 def crawl(
     vault: str | Path, *, feeds: list[str] | None = None,
     max_items: int = 15, dedup: bool = True, enrich: bool = False, enrich_min: int = 200,
-    days: int | None = None,
+    days: int | None = None, topic_filter: bool = True,
 ) -> RadarReport:
     """Fetch feeds → lưu tin MỚI vào 00_Inbox (tag `radar`). 0 LLM. Dedup theo link đã thấy.
 
     ``days``: chỉ giữ tin đăng trong N ngày gần đây (crawl SÁT NGÀY, bỏ tin lỗi thời evergreen
     mà feed kẹp vào). Tin không đọc được ngày → vẫn giữ. ``None``/≤0 = không lọc.
     Mỗi feed lấy tin MỚI NHẤT trước (sort theo ngày đăng) rồi mới cắt ``max_items``.
+
+    ``topic_filter``: CHỈ giữ tin AI/IT (``_is_relevant``) — bỏ tin khoa học/chính trị/tài chính
+    lệch chủ đề. Tắt bằng ``topic_filter=False`` nếu muốn lấy tất cả.
 
     ``enrich``: feed nào tóm tắt < ``enrich_min`` ký tự (HN/HF chỉ có tiêu đề) → tự fetch bài báo
     lấy nội dung thật. Graceful: paywall/timeout/chặn → giữ tóm tắt gốc, không sập.
@@ -148,6 +183,9 @@ def crawl(
                 rep.stale += 1
                 continue
             _, summary = capture._strip_html(item.get("summary", ""))
+            if topic_filter and not _is_relevant(item["title"], summary):   # chỉ giữ AI/IT
+                rep.off_topic += 1
+                continue
             if enrich and len(summary) < enrich_min and link.startswith("http"):
                 try:                                          # tin thiếu nội dung → lấy từ bài báo
                     _, full = capture._strip_html(capture._fetch_url(link, timeout=10))

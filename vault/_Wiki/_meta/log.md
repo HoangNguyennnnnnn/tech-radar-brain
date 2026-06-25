@@ -622,3 +622,6 @@ orphan=1 broken=8 stale=0
 
 ## [2026-06-25] lint | 88 trang
 orphan=1 broken=8 stale=0
+
+## [2026-06-25] save | MediaCrawler (NanmiCoder)
+→ [[MediaCrawler (NanmiCoder)]] (created)

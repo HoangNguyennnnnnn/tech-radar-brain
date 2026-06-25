@@ -5,7 +5,7 @@ updated: 2026-06-25
 
 # Index — Catalog wiki
 
-> 88 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 89 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
@@ -89,6 +89,7 @@ updated: 2026-06-25
 - [[LLM Wiki App (lucasastorian)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc.md` · coverage: low (1 nguồn)
 - [[LLM Wiki App (nashsu)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr.md` · coverage: low (1 nguồn)
 - [[Machine Learning]] — Machine Learning (Học máy) là một nhánh của Trí tuệ nhân tạo (AI) liên quan đến việc phát  · coverage: low (1 nguồn)
+- [[MediaCrawler (NanmiCoder)]] — Công cụ thu thập dữ liệu mạng xã hội đa nền tảng (Python). Điểm hay nhất: không reverse-en · coverage: unsourced
 - [[Model Predictive Control]] — Model Predictive Control (MPC) (Điều khiển Dự báo Mô hình) là một chiến lược điều khiển ti · coverage: low (1 nguồn)
 - [[Modular RAG]] — Modular RAG (arXiv 2407.21059, Yunfan Gao et al.) phá vỡ pipeline tuyến tính cứng nhắc của · coverage: medium (2 nguồn)
 - [[Nadaraya-Watson Estimator]] — Nadaraya-Watson Estimator (Bộ ước lượng Nadaraya-Watson) là một phương pháp hồi quy phi th · coverage: low (1 nguồn)

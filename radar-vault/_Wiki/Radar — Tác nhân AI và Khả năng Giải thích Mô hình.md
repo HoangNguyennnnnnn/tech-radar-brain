@@ -32,6 +32,7 @@ updated: '2026-06-25'
 - [[2026-06-24_radar_Cycle-Consistent_Neural_Explan|Cycle-Consistent Neural Explanation of Formal Verification Certificates]] · [link](https://arxiv.org/abs/2606.24414) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp]]
 - [[Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết)]]
 - [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]]

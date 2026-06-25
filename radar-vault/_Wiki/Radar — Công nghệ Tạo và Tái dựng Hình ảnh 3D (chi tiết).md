@@ -29,4 +29,5 @@ Nghiên cứu thứ hai (arXiv:2606.24180v1) thực hiện một cuộc khảo s
 - [[2026-06-24_radar_Deep_Learning_Approaches_for_3|Deep Learning Approaches for 3D Medical Scene Completion: From Geometric Modeling to Generative Paradigms]] · [link](https://arxiv.org/abs/2606.24180) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]
 - [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]]

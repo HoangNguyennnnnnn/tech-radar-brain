@@ -610,3 +610,36 @@
 
 ## [2026-06-25] evolve | Radar — Công nghệ Lái xe Tự động và Hệ thống VLA
 → nối Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết), Radar — Mô hình Đa phương tiện và Thị giác Máy tính, Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết)
+
+## [2026-06-25] radar | 10 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-25] evolve | Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI
+→ nối Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết), Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu, Radar — Sự cố Rò rỉ Dữ liệu của KDDI Nhật Bản (chi tiết)
+
+## [2026-06-25] evolve | Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token
+→ nối Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết), Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết)
+
+## [2026-06-25] evolve | Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật, Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)
+
+## [2026-06-25] evolve | Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)
+→ nối Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết), Radar — Tác nhân AI và Khả năng Giải thích Mô hình, Radar — Mô hình Đa phương tiện và Thị giác Máy tính
+
+## [2026-06-25] evolve | Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
+→ nối Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết), Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ (chi tiết), Radar — Sự cố Rò rỉ Dữ liệu của KDDI Nhật Bản (chi tiết)
+
+## [2026-06-25] evolve | Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông
+→ nối Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống, Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống (chi tiết)
+
+## [2026-06-25] evolve | Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm
+→ nối Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết), Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ (chi tiết), Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)
+
+## [2026-06-25] evolve | Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)
+→ nối Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn (chi tiết), Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn, Radar — Mô hình Đa phương tiện và Thị giác Máy tính
+
+## [2026-06-25] evolve | Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần, Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật
+
+## [2026-06-25] evolve | Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ
+→ nối Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết), Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-06-25
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-06-25'
 ---
 
 # Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn — Chi tiết
@@ -26,3 +30,6 @@ source_count: 3
 - [[2026-06-24_radar_AdversaBench_Automated_LLM_Red|AdversaBench: Automated LLM Red-Teaming with Multi-Judge Confirmation and Cross-Model Transferability]] · [link](https://arxiv.org/abs/2606.24589) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Age_of_LLM_A_Strategic_1v1_Ben|Age of LLM: A Strategic 1v1 Benchmark for Reasoning, Diplomacy and Reliability of Large Language Models under Fog of War]] · [link](https://arxiv.org/abs/2606.24391) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Are_Safety_Guarantees_in_Neura|Are Safety Guarantees in Neural Networks Safe? How to Compute Trustworthy Robustness Certifications]] · [link](https://arxiv.org/abs/2606.23858) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)]]

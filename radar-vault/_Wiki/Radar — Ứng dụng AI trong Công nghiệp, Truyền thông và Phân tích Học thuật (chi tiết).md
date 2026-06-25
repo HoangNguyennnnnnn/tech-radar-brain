@@ -35,6 +35,8 @@ AI đang chứng minh giá trị thực tiễn trong các bài toán công nghi�
 - [[2026-06-24_radar_Exploring_Academic_Influence_o|Exploring Academic Influence of Algorithms by Co-occurrence Network Based on Full-text of Academic Papers]] · [link](https://arxiv.org/abs/2606.24099) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông]]
+- [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp]]
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình]]
 - [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]]

@@ -32,6 +32,8 @@ updated: '2026-06-25'
 - [[2026-06-24_radar_Exploring_Academic_Influence_o|Exploring Academic Influence of Algorithms by Co-occurrence Network Based on Full-text of Academic Papers]] · [link](https://arxiv.org/abs/2606.24099) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống]]
+- [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ]]
 - [[Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết)]]
 - [[Radar — Mô hình Đa phương tiện và Thị giác Máy tính]]
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)]]

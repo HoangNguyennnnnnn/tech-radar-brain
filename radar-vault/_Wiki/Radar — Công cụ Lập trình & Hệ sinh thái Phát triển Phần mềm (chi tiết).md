@@ -1,0 +1,35 @@
+---
+source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-06-25'
+---
+
+# Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]] · 7 nguồn · 🗓 2026-06-25
+
+## Tổng hợp đầy đủ
+
+- **Figma tích hợp sâu với Code**: Figma bổ sung các lớp mã nguồn (code layers) trực tiếp vào canvas cộng tác, cho phép các nhóm nhân sự nhân bản kho lưu trữ (clone repositories) và trích xuất luồng từ mã nguồn sang thiết kế để thử nghiệm nhanh mà không cần lo lắng về chất lượng mã nguồn sản xuất.
+- **Deno Desktop tối ưu dung lượng**: Bằng cách sử dụng WebView mặc định của hệ điều hành thay vì đóng gói Chromium Embedded Framework (CEF), ứng dụng Deno Desktop trên macOS chỉ nặng khoảng 68,5MB (so với 308,9MB nếu dùng CEF), giúp tăng tốc độ khởi động và giảm dung lượng đáng kể.
+- **RubyLLM đơn giản hóa tích hợp AI**: RubyLLM giải quyết sự cồng kềnh của các thư viện client riêng lẻ bằng cách cung cấp một giao diện đồng nhất cho mọi nhà cung cấp AI, chỉ yêu cầu 3 thư viện phụ thuộc (Faraday, Zeitwerk, Marcel) và hỗ trợ đầy đủ các tính năng từ chat, thị giác máy, âm thanh đến gọi hàm (tool calling).
+- **Nghiên cứu kiến trúc mã nguồn mới (Bài 43)**: Bài viết chỉ ra các hạn chế của mô hình tự hồi quy (AR) trong việc lập kế hoạch toàn cục và duy trì phụ thuộc dài hạn khi viết mã. Nghiên cứu đề xuất tiềm năng của mô hình Diffusion (khử nhiễu toàn diện), Code World Models (mô phỏng trạng thái thực thi) và State Space Models (hiệu suất thời gian tuyến tính cho ngữ cảnh lớn).
+
+## Nguồn (7)
+- [[2026-06-25_radar_GitHub_shouldnt_be_a_dependenc|GitHub shouldn't be a dependency for publishing Rust on crates.io]] · [link](https://infosec.exchange/@mttaggart/116806641273303255) · 📅 Wed, 24 Jun 2026 19:40:11 +0000
+- [[2026-06-25_radar_Figma_adds_code_layers_support|Figma adds code layers, support for animations, more AI features in new update]] · [link](https://techcrunch.com/2026/06/24/figma-adds-code-layers-support-for-animations-more-ai-features-in-new-update/) · 📅 Wed, 24 Jun 2026 16:15:00 +0000
+- [[2026-06-25_radar_Deno_project_is_going_to_add_c|Deno project is going to add cross-platform desktop apps in next major update]] · [link](https://www.theregister.com/software/2026/06/24/deno-project-is-going-to-add-cross-platform-desktop-apps-in-next-major-update/5261388) · 📅 Wed, 24 Jun 2026 17:32:00 +0200
+- [[2026-06-25_radar_RubyLLM_A_Ruby_framework_for_a|RubyLLM: A Ruby framework for all major AI providers]] · [link](https://rubyllm.com/) · 📅 Wed, 24 Jun 2026 14:41:41 +0000
+- [[2026-06-25_radar_Show_HN_Nub_A_Bun-like_all-in-|Show HN: Nub – A Bun-like all-in-one toolkit for Node.js]] · [link](https://github.com/nubjs/nub) · 📅 Wed, 24 Jun 2026 14:14:18 +0000
+- [[2026-06-25_radar_Alpine_Linux_324_scales_new_de|Alpine Linux 3.24 scales new desktop heights with COSMIC]] · [link](https://www.theregister.com/os-platforms/2026/06/24/alpine-linux-324-scales-new-desktop-heights-with-cosmic/5259985) · 📅 Wed, 24 Jun 2026 11:35:00 +0200
+- [[2026-06-25_radar_Beyond_the_Autoregressive_Hori|Beyond the Autoregressive Horizon: A Comprehensive Survey of Diffusion Models, World Modelling, and State Space Models for Code]] · [link](https://arxiv.org/abs/2606.23690) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ]]
+- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]]

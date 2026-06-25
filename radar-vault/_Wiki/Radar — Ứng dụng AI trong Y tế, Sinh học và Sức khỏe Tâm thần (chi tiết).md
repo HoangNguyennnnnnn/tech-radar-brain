@@ -41,4 +41,6 @@ AI đang thâm nhập sâu vào các nghiên cứu y sinh và hỗ trợ lâm s�
 - [[2026-06-24_radar_Ensemble_Feature_Selection_and|Ensemble Feature Selection and Harris Hawks Optimization for Explainable Mental Health Risk Prediction in Female Sex Workers]] · [link](https://arxiv.org/abs/2606.24047) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống]]
+- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]]
 - [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D]]

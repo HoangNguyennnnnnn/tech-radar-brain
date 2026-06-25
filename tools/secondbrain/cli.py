@@ -209,6 +209,9 @@ def radar_crawl(
     all_topics: bool = typer.Option(
         False, "--all-topics", help="Lấy mọi chủ đề (mặc định CHỈ AI/IT)"
     ),
+    concurrency: int = typer.Option(
+        5, "--concurrency", help="Số feed tải song song (1 = tuần tự)"
+    ),
 ) -> None:
     """Hút tin AI/IT từ RSS feeds → 00_Inbox (tin MỚI, sát ngày, chỉ AI/IT, 0 LLM, chống lặp)."""
     from . import radar
@@ -219,6 +222,7 @@ def radar_crawl(
         rep = radar.crawl(
             vault, feeds=feeds, max_items=max_items, dedup=not no_dedup,
             enrich=enrich, days=days or None, topic_filter=not all_topics,
+            concurrency=concurrency,
         )
     console.print(
         f"[green]✓ {rep.new_items} tin mới[/] · bỏ qua {rep.skipped} (đã thấy) · "
@@ -234,13 +238,16 @@ def radar_enrich(
     min_len: int = typer.Option(400, "--min", help="Tin ngắn hơn N ký tự → fetch lại bài gốc"),
     limit: int = typer.Option(0, "--limit", help="Chỉ xử lý N tin gần nhất (0 = tất cả)"),
     force: bool = typer.Option(False, "--force", help="Fetch lại MỌI tin (làm sạch nav/menu cũ)"),
+    sleep: float = typer.Option(0.5, "--sleep", help="Nghỉ ngẫu nhiên 0..N giây giữa các fetch"),
 ) -> None:
     """Bù nội dung: tin nào quá ngắn → fetch lại trang gốc lấy nội dung đầy đủ → ghi 00_Inbox."""
     from . import radar
 
     vault = get_settings().vault_path
     with console.status("Đang bù nội dung tin ngắn..."):
-        res = radar.enrich_inbox(vault, min_len=min_len, limit=limit or None, force=force)
+        res = radar.enrich_inbox(
+            vault, min_len=min_len, limit=limit or None, force=force, sleep_sec=sleep,
+        )
     console.print(
         f"[green]✓ bù {res['enriched']}[/] / {res['checked']} tin ngắn · {res['failed']} lỗi fetch"
     )

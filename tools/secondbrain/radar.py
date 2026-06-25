@@ -13,7 +13,9 @@ from __future__ import annotations
 
 import json
 import logging
+import random
 import re
+import time
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
 from email.utils import parsedate_to_datetime
@@ -137,10 +139,32 @@ class RadarReport:
     titles: list[str] = field(default_factory=list)
 
 
+def _fetch_feeds(feeds: list[str], concurrency: int) -> list[tuple[str, str | None]]:
+    """Tải XML các feed SONG SONG (mỗi feed 1 domain → lịch sự, an toàn) → [(url, xml|None)].
+
+    Học MediaCrawler: crawl đồng thời có kiểm soát. Feed lỗi → (url, None), không chặn feed khác.
+    ``concurrency`` ≤ 1 hoặc ≤ 1 feed → chạy tuần tự.
+    """
+    from . import capture
+
+    def _one(u: str) -> tuple[str, str | None]:
+        try:
+            return u, capture._fetch_url(u)
+        except Exception as e:  # noqa: BLE001 — 1 feed lỗi không chặn feed khác
+            logger.warning(f"radar feed lỗi {u}: {e}")
+            return u, None
+
+    if concurrency <= 1 or len(feeds) <= 1:
+        return [_one(u) for u in feeds]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=min(concurrency, len(feeds))) as ex:
+        return list(ex.map(_one, feeds))
+
+
 def crawl(
     vault: str | Path, *, feeds: list[str] | None = None,
     max_items: int = 15, dedup: bool = True, enrich: bool = False, enrich_min: int = 200,
-    days: int | None = None, topic_filter: bool = True,
+    days: int | None = None, topic_filter: bool = True, concurrency: int = 5,
 ) -> RadarReport:
     """Fetch feeds → lưu tin MỚI vào 00_Inbox (tag `radar`). 0 LLM. Dedup theo link đã thấy.
 
@@ -160,11 +184,8 @@ def crawl(
     seen = _load_seen(vault) if dedup else set()
     cutoff = datetime.now(UTC) - timedelta(days=days) if days and days > 0 else None
     rep = RadarReport(feeds=len(feeds))
-    for feed_url in feeds:
-        try:
-            xml_text = capture._fetch_url(feed_url)
-        except Exception as e:  # noqa: BLE001 — 1 feed lỗi không chặn các feed khác
-            logger.warning(f"radar feed lỗi {feed_url}: {e}")
+    for _url, xml_text in _fetch_feeds(feeds, concurrency):   # tải feed song song, xử lý tuần tự
+        if xml_text is None:                          # feed lỗi (đã log trong _fetch_feeds)
             rep.failed_feeds += 1
             continue
         items = capture._parse_feed(xml_text)
@@ -245,13 +266,16 @@ def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
 
 def enrich_inbox(
     vault: str | Path, *, min_len: int = 400, max_chars: int = 15000,
-    timeout: int = 12, limit: int | None = None, force: bool = False,
+    timeout: int = 12, limit: int | None = None, force: bool = False, sleep_sec: float = 0.5,
 ) -> dict:
     """Bù nội dung: tin radar nào nội dung < ``min_len`` → fetch lại TRANG GỐC lấy nội dung đầy đủ.
 
     Ghi đè phần thân note trong 00_Inbox (giữ frontmatter + tiêu đề + dòng Nguồn). Chỉ cập nhật khi
     nội dung mới DÀI HƠN (không làm tệ đi). ``force``: fetch lại MỌI tin (kể cả đã dài) để làm sạch
     nội dung cũ lẫn nav/menu. Graceful: fetch lỗi → giữ nguyên. Trả số đã bù/lỗi.
+
+    ``sleep_sec``: nghỉ ngẫu nhiên 0..sleep_sec giây GIỮA các lần fetch (học MediaCrawler) → lịch
+    sự, đỡ bị rate-limit/chặn. 0 = không nghỉ (test).
     """
     import frontmatter
 
@@ -275,6 +299,8 @@ def enrich_inbox(
         src = str(post.get("source", ""))
         if not src.startswith("http"):
             continue
+        if sleep_sec > 0:                          # lịch sự: giãn cách giữa các lần fetch
+            time.sleep(random.uniform(0, sleep_sec))
         try:
             _, full = capture._strip_html(capture._fetch_url(src, timeout=timeout))
         except Exception as e:  # noqa: BLE001 — paywall/timeout/chặn → giữ nguyên

@@ -5,6 +5,7 @@ from __future__ import annotations
 import datetime
 from pathlib import Path
 
+import pytest
 from secondbrain import capture, radar
 
 # pubDate cố định → _recent_radar_records sort ổn định (AI chip mới hơn → là tin số 1).
@@ -49,6 +50,65 @@ def test_radar_feed_failure_isolated(tmp_path: Path, monkeypatch):
     monkeypatch.setattr(capture, "_fetch_url", boom)
     rep = radar.crawl(tmp_path, feeds=["http://bad", "http://good"])
     assert rep.failed_feeds == 1 and rep.new_items == 2        # 1 feed lỗi không chặn feed kia
+
+
+class _FakeHeaders:
+    def get_content_charset(self):
+        return "utf-8"
+
+
+class _FakeResp:
+    headers = _FakeHeaders()
+
+    def read(self):
+        return b"OK CONTENT"
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+
+def test_fetch_url_retries_transient_then_succeeds(monkeypatch):
+    cap = capture
+    n = {"calls": 0}
+
+    def flaky(req, timeout=15):
+        n["calls"] += 1
+        if n["calls"] < 3:
+            raise cap.URLError("tạm sập")           # lỗi tạm → retry
+        return _FakeResp()
+
+    monkeypatch.setattr(cap, "urlopen", flaky)
+    monkeypatch.setattr(cap.time, "sleep", lambda *_: None)   # khỏi backoff thật
+    assert cap._fetch_url("https://ex.com", retries=2) == "OK CONTENT"
+    assert n["calls"] == 3                          # thử lại 2 lần rồi mới được
+
+
+def test_fetch_url_no_retry_on_403(monkeypatch):
+    cap = capture
+    n = {"calls": 0}
+
+    def forbidden(req, timeout=15):
+        n["calls"] += 1
+        raise cap.HTTPError("https://ex.com", 403, "Forbidden", {}, None)
+
+    monkeypatch.setattr(cap, "urlopen", forbidden)
+    monkeypatch.setattr(cap.time, "sleep", lambda *_: None)
+    with pytest.raises(cap.HTTPError):
+        cap._fetch_url("https://ex.com", retries=3)
+    assert n["calls"] == 1                          # lỗi vĩnh viễn → KHÔNG thử lại
+
+
+def test_radar_crawl_concurrent_multifeed(tmp_path: Path, monkeypatch):
+    rss_a = ('<?xml version="1.0"?><rss version="2.0"><channel><item><title>AI model A</title>'
+             "<link>https://a.com/1</link><description>x</description></item></channel></rss>")
+    rss_b = ('<?xml version="1.0"?><rss version="2.0"><channel><item><title>GPU chip B</title>'
+             "<link>https://b.com/1</link><description>x</description></item></channel></rss>")
+    monkeypatch.setattr(capture, "_fetch_url", lambda u, timeout=15: rss_a if "a" in u else rss_b)
+    rep = radar.crawl(tmp_path, feeds=["http://feeda", "http://feedb"], concurrency=5)
+    assert rep.new_items == 2                        # cả 2 feed (tải song song) đều vào
 
 
 def test_radar_is_relevant_ai_it_only():
@@ -146,7 +206,7 @@ def test_radar_enrich_inbox_fills_thin(tmp_path: Path, monkeypatch):
 
     monkeypatch.setattr(capture, "_fetch_url", fake)
     radar.crawl(tmp_path, feeds=["http://feed"], topic_filter=False)  # KHÔNG enrich → note rỗng
-    res = radar.enrich_inbox(tmp_path, min_len=100)
+    res = radar.enrich_inbox(tmp_path, min_len=100, sleep_sec=0)
     assert res["enriched"] == 1                                # đã bù nội dung
     f = next(iter((tmp_path / "00_Inbox").glob("*_radar_*.md")))
     assert "Nội dung đầy đủ" in f.read_text(encoding="utf-8")

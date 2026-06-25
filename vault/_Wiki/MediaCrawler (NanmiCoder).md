@@ -39,6 +39,14 @@ Python 3.11+ · **uv** (khuyến nghị) · **Playwright** · Node.js ≥16 (ký
 4. **Cache trạng thái phiên** — lưu session trình duyệt để tái dùng (đỡ đăng nhập lại) nếu sau này cần nguồn cần auth.
 5. **Tách Node.js cho phần ký** — kiến trúc gọi Node làm "signer" rời: gợi ý pattern tách phần phụ thuộc nặng/đặc thù khỏi lõi Python.
 
+## ✅ Đã áp dụng vào hệ thống (2026-06-25)
+Lấy phần crawl-engineering **hợp pháp + chạy được trên GitHub Action** (bỏ CDP-nối-Chrome-local vì CI headless, không có phiên đăng nhập của user):
+- **Retry + backoff** trong `capture._fetch_url`: thử lại lỗi TẠM (timeout/5xx/429) có lùi dần + jitter; KHÔNG retry lỗi vĩnh viễn (403/404) — bền bỉ hơn, đỡ phiền server.
+- **Tải feed song song** (`radar.crawl --concurrency 5`): mỗi feed 1 domain → nhanh mà vẫn lịch sự; feed lỗi không chặn feed khác.
+- **Giãn cách lịch sự khi enrich** (`radar.enrich --sleep 0.5`): nghỉ ngẫu nhiên giữa các lần fetch (đúng tinh thần `CRAWLER_MAX_SLEEP_SEC=2`, `MAX_CONCURRENCY_NUM=1` của họ) → giảm bị rate-limit/chặn.
+
+Chưa làm (cân nhắc sau): headless Playwright fallback cho trang 403/JS nặng (thêm `--extra browser` + bước `playwright install` trong Action — nặng CI, hiệu quả không chắc với anti-bot); WebUI dashboard; agent tự chọn từ khoá crawl bù khoảng trống.
+
 ## ⚠️ Lưu ý pháp lý
 MediaCrawler **scrape** nền tảng MXH (rủi ro ToS/pháp lý). [[Tech Radar]] cố ý chỉ dùng **RSS công khai ($0, hợp pháp)**. Khi mượn ý tưởng browser-automation: chỉ fetch **trang công khai user có quyền truy cập hợp pháp**, tôn trọng robots/ToS — giữ nguyên lập trường hợp pháp của hệ mình.
 

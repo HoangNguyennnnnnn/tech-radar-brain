@@ -17,14 +17,20 @@ from __future__ import annotations
 
 import json
 import logging
+import random
 import re
+import time
 from dataclasses import dataclass
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 logger = logging.getLogger("secondbrain.capture")
+
+# Mã lỗi TẠM THỜI → đáng retry (server quá tải / rate-limit). 403/404/401/410 là VĨNH VIỄN → bỏ.
+_RETRY_CODES = {429, 500, 502, 503, 504}
 
 _INBOX = "00_Inbox"
 _UA = (
@@ -121,8 +127,13 @@ def _strip_html(html: str) -> tuple[str, str]:
     return parser.title, parser.get_text()
 
 
-def _fetch_url(url: str, timeout: int = 15) -> str:
-    """Tải nội dung HTML từ URL (tách riêng để test mock được)."""
+def _fetch_url(url: str, timeout: int = 15, *, retries: int = 2, backoff: float = 0.6) -> str:
+    """Tải HTML từ URL — giả trình duyệt + RETRY có backoff cho lỗi TẠM (timeout/5xx/429).
+
+    Học cách crawl bền bỉ + lịch sự của MediaCrawler: thử lại lỗi tạm (lùi dần + jitter để không
+    dồn dập), nhưng KHÔNG retry lỗi VĨNH VIỄN (403/404/401/410) — vô ích, chỉ tổ phiền server.
+    Tách riêng để test mock được.
+    """
     from urllib.parse import urlparse
 
     if urlparse(url).scheme not in ("http", "https"):
@@ -132,9 +143,22 @@ def _fetch_url(url: str, timeout: int = 15) -> str:
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.9,vi;q=0.8",
     })
-    with urlopen(req, timeout=timeout) as resp:  # noqa: S310 — URL do user cung cấp
-        charset = resp.headers.get_content_charset() or "utf-8"
-        return resp.read().decode(charset, errors="replace")
+    last_exc: Exception | None = None
+    for attempt in range(retries + 1):
+        try:
+            with urlopen(req, timeout=timeout) as resp:  # noqa: S310 — URL do user cung cấp
+                charset = resp.headers.get_content_charset() or "utf-8"
+                return resp.read().decode(charset, errors="replace")
+        except HTTPError as e:
+            if e.code not in _RETRY_CODES:           # vĩnh viễn → khỏi thử lại, ném luôn
+                raise
+            last_exc = e
+        except (URLError, TimeoutError, ConnectionError, OSError) as e:   # tạm → thử lại
+            last_exc = e
+        if attempt < retries:
+            time.sleep(backoff * (2 ** attempt) + random.uniform(0, 0.3))
+    assert last_exc is not None                      # luôn có lỗi nếu tới đây (đã thử hết)
+    raise last_exc
 
 
 # ── Note builder ────────────────────────────────────────────────────────────

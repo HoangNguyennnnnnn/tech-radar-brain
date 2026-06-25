@@ -294,6 +294,25 @@ def radar_notes(
         console.print(f"  • {t}")
 
 
+@radar_app.command("terms")
+def radar_terms(
+    days: int = typer.Option(14, "--days", help="Cửa sổ N ngày gần đây"),
+    top: int = typer.Option(25, "--top", help="Số thuật ngữ hàng đầu"),
+) -> None:
+    """Word-cloud bản chữ (0 LLM): thuật ngữ/cụm từ nổi bật trong tiêu đề tin gần đây."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    terms = radar.term_trends(vault, days=days, top=top)
+    if not terms:
+        console.print("[yellow]Chưa đủ tin để phân tích.[/]")
+        return
+    tbl = Table("Thuật ngữ", "Số lần")
+    for t, c in terms:
+        tbl.add_row(t, str(c))
+    console.print(tbl)
+
+
 @radar_app.command("feeds")
 def radar_feeds() -> None:
     """In danh sách feed RSS mặc định."""

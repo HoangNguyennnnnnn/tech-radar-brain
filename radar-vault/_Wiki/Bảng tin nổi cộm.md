@@ -44,3 +44,31 @@ updated: 2026-06-25
 - [[Radar — Sự cố Rò rỉ Dữ liệu của KDDI Nhật Bản]] — *vấn đề*
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]] — *xu hướng*
 - [[Radar — Đầu tư và Xu hướng Thị trường AI]] — *xu hướng*
+
+## 🔤 Từ khoá nổi bật (21 ngày · định lượng, 0 LLM)
+
+- **AI** · 58×
+- **Models** · 47×
+- **Learning** · 39×
+- **data** · 29×
+- **Language** · 24×
+- **Agents** · 20×
+- **Generation** · 20×
+- **LLM** · 19×
+- **Reasoning** · 19×
+- **Model** · 18×
+- **Video** · 17×
+- **Efficient** · 15×
+- **Image** · 15×
+- **Large** · 14×
+- **Agentic** · 14×
+- **Neural** · 13×
+- **Language Models** · 13×
+- **Visual** · 13×
+- **Memory** · 13×
+- **Systems** · 13×
+- **Foundation** · 13×
+- **Multimodal** · 13×
+- **Detection** · 13×
+- **open** · 13×
+- **Reinforcement** · 12×

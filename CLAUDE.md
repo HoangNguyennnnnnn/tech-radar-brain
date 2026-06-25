@@ -30,7 +30,7 @@ tools/secondbrain/   # import là `secondbrain`
   office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
-tests/  147 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
+tests/  148 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay/term-trends; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
 ```
 Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · fastembed (search/link) · pytest/ruff. **0 Neo4j, 0 vector DB** — index.md + hybrid search đủ ở quy mô vừa.
 
@@ -46,6 +46,7 @@ uv run sb capture file <path>        # .docx/.xlsx/.pptx (stdlib) + .pdf (cần 
 uv run sb radar crawl --days 7 --enrich  # hút tin SÁT NGÀY, CHỈ AI/IT (--all-topics=lấy tất cả; dedup, lọc 7 ngày, tải feed song song --concurrency, retry-backoff, --max 0=không giới hạn) → 00_Inbox (0 LLM)
 uv run sb radar enrich --min 400     # tin ngắn → fetch lại trang gốc (retry-backoff + --sleep lịch sự giữa các fetch, học MediaCrawler) lấy nội dung đầy đủ (ghi 00_Inbox)
 uv run sb radar notes --limit 0      # Gemini GOM tin (theo lô ≤60/call) → 2 LỚP/chủ đề: 'Radar — X' (Điểm chính, chắt lọc) link sang 'Radar — X (chi tiết)' (bản đầy đủ); CHỈ thông tin; chủ đề cũ CẬP NHẬT gộp nguồn; nguội >60d → archived; + 'Bảng tin nổi cộm' decay theo tuổi
+uv run sb radar terms --days 7       # word-cloud bản chữ (0 LLM): thuật ngữ/cụm-2-từ nổi bật trong tiêu đề tin → định lượng bổ trợ note LLM (cũng nhúng vào 'Bảng tin nổi cộm')
 uv run sb radar brief                # (cũ) Gemini gộp tin gần đây → 1 trang 'Radar Brief'
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki ingest <note> --verify  # WiCER: probe→pin fact mất→recompile (≤2 vòng, chống mất fact; tốn thêm token)

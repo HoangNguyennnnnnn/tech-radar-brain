@@ -111,6 +111,19 @@ def test_radar_crawl_concurrent_multifeed(tmp_path: Path, monkeypatch):
     assert rep.new_items == 2                        # cả 2 feed (tải song song) đều vào
 
 
+def test_radar_term_trends_counts_title_terms(tmp_path: Path, monkeypatch):
+    rss = ('<?xml version="1.0"?><rss version="2.0"><channel>'
+           "<item><title>Large Language Model breakthrough in reasoning</title>"
+           "<link>https://ex.com/1</link><description>x</description></item>"
+           "<item><title>New Language Model beats GPT benchmark</title>"
+           "<link>https://ex.com/2</link><description>y</description></item></channel></rss>")
+    monkeypatch.setattr(capture, "_fetch_url", lambda u, timeout=15: rss)
+    radar.crawl(tmp_path, feeds=["http://feed"])               # cả 2 tin đều AI/IT
+    terms = {t.lower(): c for t, c in radar.term_trends(tmp_path, days=0)}
+    assert terms.get("language model", 0) >= 2                 # cụm 2-từ lặp lại được đếm
+    assert "the" not in terms and "new" not in terms          # stopword bị loại
+
+
 def test_radar_is_relevant_ai_it_only():
     assert radar._is_relevant("New LLM beats GPT on benchmark")     # AI
     assert radar._is_relevant("Critical Linux kernel vulnerability") # IT/bảo mật

@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-06-25'
+updated: '2026-06-26'
 ---
 
 # Mô hình Đa phương tiện và Thị giác Máy tính — Chi tiết
@@ -47,5 +47,6 @@ Các nghiên cứu mới trong lĩnh vực thị giác máy tính và xử lý �
 - [[2026-06-24_radar_Fabric_Image_Demoireing_Benchm|Fabric Image Demoir\'eing Benchmark from Synthesis to Restoration]] · [link](https://arxiv.org/abs/2606.24072) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]]
 - [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]]
 - [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]]

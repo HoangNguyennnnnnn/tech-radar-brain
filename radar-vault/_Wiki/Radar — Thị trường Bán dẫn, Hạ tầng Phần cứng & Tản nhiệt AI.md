@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-06-25'
+updated: '2026-06-26'
 ---
 
 # Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI
@@ -37,6 +37,8 @@ updated: '2026-06-25'
 - [[2026-06-25_radar_Explainer_Why_your_legacy_stor|Explainer: Why your legacy storage is choking your expensive GPU]] · [link](https://www.theregister.com/storage/2026/06/24/explainer-why-your-legacy-storage-is-choking-your-expensive-gpu/5260472) · 📅 Wed, 24 Jun 2026 10:00:00 +0200
 
 ## Liên quan
+- [[Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n]]
+- [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng]]
 - [[Radar — Sự cố Rò rỉ Dữ liệu của KDDI Nhật Bản (chi tiết)]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]
 - [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết)]]

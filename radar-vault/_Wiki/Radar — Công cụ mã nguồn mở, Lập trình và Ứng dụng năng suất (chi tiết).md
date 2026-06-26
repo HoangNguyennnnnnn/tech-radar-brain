@@ -1,0 +1,36 @@
+---
+source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-06-26'
+---
+
+# Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]] · 7 nguồn · 🗓 2026-06-26
+
+## Tổng hợp đầy đủ
+
+- **Hạ tầng và Lập trình**: Hugging Face Jobs cung cấp giải pháp triển khai nhanh mô hình ngôn ngữ lớn (như Qwen3-4B) thông qua Docker trên hạ tầng GPU (như A10G) với phương thức thanh toán theo giây, không cần thiết lập Kubernetes. Trong khi đó, Allen Institute for AI (Ai2) công bố báo cáo so sánh mô hình lai Olmo Hybrid và mô hình transformer Olmo 3 để phân tích sâu về hiệu quả dự đoán ở cấp độ token của kiến trúc lai. Ngoài ra, tài liệu kỹ thuật mới của Vulkan hướng dẫn cách tối ưu hóa liên kết tài nguyên (resource binding) thông qua hỗ trợ toàn diện cho Vulkan Descriptor Heaps.
+- **Sự thay đổi của Swift Package Index**: Công cụ tìm kiếm gói mã nguồn mở cho ngôn ngữ Swift (SPI) do Dave Verwer và Sven A. Schmidt sáng lập đã được sáp nhập vào Apple. Verwer sẽ gia nhập Apple để tiếp tục phát triển dự án. Apple đặt mục tiêu xây dựng một hệ thống đăng ký gói (package registry) toàn diện cho Swift, bổ sung tính năng ký số (package signing) và định danh để tăng cường bảo mật.
+- **Ứng dụng năng suất thế hệ mới**: OpenKnowledge ra mắt phiên bản ứng dụng MacOS và Web UI, hỗ trợ đồng bộ hóa thời gian thực thông qua CRDT và tích hợp sâu với các trợ lý AI như Claude, Codex, Cursor để tối ưu hóa việc viết tài liệu kỹ thuật. Ở mảng văn phòng đám mây, Collabora CODE 26.04 mang đến cải tiến cho Writer (chế độ xem nhiều trang, hỗ trợ Markdown) và Calc, đồng thời tích hợp AI hỗ trợ nhưng chỉ kích hoạt khi người dùng chủ động thiết lập để tuân thủ các quy định như Đạo luật Phát triển Đám mây và AI của EU (CADA).
+- **BASIC trên LLVM**: Nhà phát triển Boisy Pitre giới thiệu trình biên dịch độc lập `basic09c` dành cho ngôn ngữ Microware BASIC09 (một biến thể BASIC cấu trúc chạy trên hệ điều hành OS-9 cũ), sử dụng LLVM làm thư viện liên kết.
+
+---
+
+## Nguồn (7)
+- [[2026-06-26_radar_Run_a_vLLM_Server_on_HF_Jobs_i|Run a vLLM Server on HF Jobs in One Command]] · [link](https://huggingface.co/blog/vllm-jobs) · 📅 Fri, 26 Jun 2026 00:00:00 GMT
+- [[2026-06-26_radar_Streamlining_Resource_Binding_|Streamlining Resource Binding with End-to-End Support for Vulkan Descriptor Heaps]] · [link](https://developer.nvidia.com/blog/streamlining-resource-binding-with-end-to-end-support-for-vulkan-descriptor-heaps/feed/) · 📅 2026-06-25T22:26:05Z
+- [[2026-06-26_radar_Which_tokens_does_a_hybrid_mod|Which tokens does a hybrid model predict better?]] · [link](https://huggingface.co/blog/allenai/hybrid-token-prediction) · 📅 Thu, 25 Jun 2026 16:11:42 GMT
+- [[2026-06-26_radar_Show_HN_OpenKnowledge_open_sou|Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion]] · [link](https://github.com/inkeep/open-knowledge) · 📅 Thu, 25 Jun 2026 16:04:46 +0000
+- [[2026-06-26_radar_FOSS_dev_builds_a_BASIC_compil|FOSS dev builds a BASIC compiler using LLVM]] · [link](https://www.theregister.com/personal-tech/2026/06/25/foss-dev-builds-a-basic-compiler-using-llvm/5262171) · 📅 Thu, 25 Jun 2026 17:10:00 +0200
+- [[2026-06-26_radar_Apple_takes_over_Swift_Package|Apple takes over Swift Package Index, vows to remove  GitHub dependency]] · [link](https://www.theregister.com/software/2026/06/25/apple-takes-over-swift-package-index-vows-to-remove-github-dependency/5262048) · 📅 Thu, 25 Jun 2026 16:01:00 +0200
+- [[2026-06-26_radar_Collabora_releases_CODE_2604_a|Collabora releases CODE 26.04 as rivalry between FOSS cloudy office suites heats up]] · [link](https://www.theregister.com/applications/2026/06/25/collabora-releases-code-2604-as-rivalry-between-foss-cloudy-office-suites-heats-up/5261468) · 📅 Thu, 25 Jun 2026 13:47:00 +0200
+
+## Liên quan
+- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI]]

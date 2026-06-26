@@ -643,3 +643,39 @@
 
 ## [2026-06-25] evolve | Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ
 → nối Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết), Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
+
+## [2026-06-26] radar | 11 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-26] evolve | Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị
+→ nối Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI), Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI) (chi tiết), Radar — Tác nhân AI và Khả năng Giải thích Mô hình
+
+## [2026-06-26] evolve | Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết), Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning) (chi tiết)
+
+## [2026-06-26] evolve | Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)
+→ nối Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video, Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần
+
+## [2026-06-26] evolve | Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng
+→ nối Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu, Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống
+
+## [2026-06-26] evolve | Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết), Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)
+
+## [2026-06-26] evolve | Radar — Hạ tầng đám mây- Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu
+→ nối Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu, Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết), Radar — Tin tức Công nghệ và Tài chính nổi bật khác
+
+## [2026-06-26] evolve | Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Tin tức Công nghệ và Tài chính nổi bật khác, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất
+
+## [2026-06-26] evolve | Radar — ZTE và Chiến lược -AI Factory- tại MWC Shanghai 2026
+→ nối Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết), Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết), Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
+
+## [2026-06-26] evolve | Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất
+→ nối Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm, Radar — Tin tức Công nghệ và Tài chính nổi bật khác, Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết)
+
+## [2026-06-26] evolve | Radar — AI trong Khảo cổ học và Khám phá Khoa học
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết), Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống, Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ
+
+## [2026-06-26] evolve | Radar — Tin tức Công nghệ và Tài chính nổi bật khác
+→ nối Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI), Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm, Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI) (chi tiết)

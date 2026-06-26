@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-06-25
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-06-26'
 ---
 
 # Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI) — Chi tiết
@@ -22,3 +26,7 @@ source_count: 4
 - [[2026-06-24_radar_Reinforcement_Learning_for_Com|Reinforcement Learning for Computer-Use Agents with Autonomous Evaluation]] · [link](https://arxiv.org/abs/2606.24515) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-25_radar_SAFARI_Scaling_Long_Horizon_Ag|SAFARI: Scaling Long Horizon Agentic Fault Attribution via Active Investigation]] · [link](https://arxiv.org/abs/2606.24626) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-25_radar_OpenThoughts-Agent_Data_Recipe|OpenThoughts-Agent: Data Recipes for Agentic Models]] · [link](https://arxiv.org/abs/2606.24855) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]]
+- [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị]]

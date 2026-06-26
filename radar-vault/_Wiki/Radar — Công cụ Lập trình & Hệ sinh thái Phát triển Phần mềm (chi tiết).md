@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-06-25'
+updated: '2026-06-26'
 ---
 
 # Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm — Chi tiết
@@ -31,5 +31,6 @@ updated: '2026-06-25'
 - [[2026-06-25_radar_Beyond_the_Autoregressive_Hori|Beyond the Autoregressive Horizon: A Comprehensive Survey of Diffusion Models, World Modelling, and State Space Models for Code]] · [link](https://arxiv.org/abs/2606.23690) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]]
 - [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ]]
 - [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]]

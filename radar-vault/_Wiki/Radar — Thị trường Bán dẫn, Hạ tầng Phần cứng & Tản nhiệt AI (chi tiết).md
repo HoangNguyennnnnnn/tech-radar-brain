@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-06-25
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-06-26'
 ---
 
 # Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI — Chi tiết
@@ -27,3 +31,6 @@ source_count: 7
 - [[2026-06-25_radar_OpenAI_unveils_its_first_custo|OpenAI unveils its first custom chip, built by Broadcom]] · [link](https://techcrunch.com/2026/06/24/openai-unveils-its-first-custom-chip-built-by-broadcom/) · 📅 Wed, 24 Jun 2026 17:47:00 +0000
 - [[2026-06-25_radar_45C_cooling_design_cuts_data_c|45°C cooling design cuts data center water use to near zero]] · [link](https://blogs.nvidia.com/blog/liquid-cooling-ai-factories/) · 📅 Wed, 24 Jun 2026 14:10:11 +0000
 - [[2026-06-25_radar_Explainer_Why_your_legacy_stor|Explainer: Why your legacy storage is choking your expensive GPU]] · [link](https://www.theregister.com/storage/2026/06/24/explainer-why-your-legacy-storage-is-choking-your-expensive-gpu/5260472) · 📅 Wed, 24 Jun 2026 10:00:00 +0200
+
+## Liên quan
+- [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]]

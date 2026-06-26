@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-06-25
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-06-26'
 ---
 
 # Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning) — Chi tiết
@@ -38,3 +42,6 @@ Các nghiên cứu mới đang mở rộng ranh giới của học tăng cườn
 - [[2026-06-24_radar_A_Comparative_Study_of_Bayesia|A Comparative Study of Bayesian Contextual Bandits for Real-Time Warehouse Sorter Optimization]] · [link](https://arxiv.org/abs/2606.23977) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_A_Survey_on_Federated_Causal_D|A Survey on Federated Causal Discovery and Inference]] · [link](https://arxiv.org/abs/2606.23741) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_EMAgnet_Parameter-Space_EMA_Re|EMAgnet: Parameter-Space EMA Regularization for Policy Gradient Self-Play in Large Games]] · [link](https://arxiv.org/abs/2606.23995) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI]]

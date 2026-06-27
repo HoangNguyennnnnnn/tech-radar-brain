@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-06-26
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-06-27'
 ---
 
 # Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ — Chi tiết
@@ -25,3 +29,6 @@ source_count: 5
 - [[2026-06-26_radar_Anthropics_Claude_is_winning_o|Anthropic’s Claude is winning over paid consumers, a market owned by ChatGPT]] · [link](https://techcrunch.com/2026/06/25/anthropics-claude-is-winning-over-paid-consumers-a-market-owned-by-chatgpt/) · 📅 Thu, 25 Jun 2026 17:38:27 +0000
 - [[2026-06-26_radar_Political_bias_in_AI_Where_the|Political bias in AI: Where the AI models stand]] · [link](https://trakkr.ai/bias) · 📅 Thu, 25 Jun 2026 13:08:31 +0000
 - [[2026-06-26_radar_Elastic_stretches_workforce_7_|Elastic stretches workforce 7% thinner as AI does more of the heavy lifting]] · [link](https://www.theregister.com/databases/2026/06/25/elastic-stretches-workforce-7-thinner-as-ai-does-more-of-the-heavy-lifting/5261993) · 📅 Thu, 25 Jun 2026 12:55:00 +0200
+
+## Liên quan
+- [[Radar — Chính sách và Quản lý AI]]

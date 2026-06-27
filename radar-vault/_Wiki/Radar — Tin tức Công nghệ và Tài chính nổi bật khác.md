@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-06-26'
+updated: '2026-06-27'
 ---
 
 # Tin tức Công nghệ và Tài chính nổi bật khác
@@ -36,6 +36,7 @@ updated: '2026-06-26'
 - [[2026-06-26_radar_Show_HN_I_made_Google_Trends_f|Show HN: I made Google Trends for Hacker News by indexing 18 years of comments]] · [link](https://hackernewstrends.com) · 📅 Thu, 25 Jun 2026 14:08:55 +0000
 
 ## Liên quan
+- [[Radar — Tin tức khác]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI) (chi tiết)]]
 - [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]

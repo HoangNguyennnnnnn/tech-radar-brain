@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-06-26'
+updated: '2026-06-27'
 ---
 
 # Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ
@@ -33,6 +33,7 @@ updated: '2026-06-26'
 - [[2026-06-26_radar_Elastic_stretches_workforce_7_|Elastic stretches workforce 7% thinner as AI does more of the heavy lifting]] · [link](https://www.theregister.com/databases/2026/06/25/elastic-stretches-workforce-7-thinner-as-ai-does-more-of-the-heavy-lifting/5261993) · 📅 Thu, 25 Jun 2026 12:55:00 +0200
 
 ## Liên quan
+- [[Radar — Chính sách và Quản lý AI]]
 - [[Radar — AI trong Khảo cổ học và Khám phá Khoa học]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]
 - [[Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết)]]

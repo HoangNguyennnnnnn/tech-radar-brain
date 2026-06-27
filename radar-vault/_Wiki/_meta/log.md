@@ -679,3 +679,21 @@
 
 ## [2026-06-26] evolve | Radar — Tin tức Công nghệ và Tài chính nổi bật khác
 → nối Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI), Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm, Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI) (chi tiết)
+
+## [2026-06-27] radar | 5 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-27] evolve | Radar — Chính sách và Quản lý AI
+→ nối Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết), Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ, Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)
+
+## [2026-06-27] evolve | Radar — Hạ tầng, Phần cứng và Năng lượng
+→ nối Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết), Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-06-27] evolve | Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống
+→ nối Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống, Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông (chi tiết), Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống (chi tiết)
+
+## [2026-06-27] evolve | Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)
+→ nối Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI
+
+## [2026-06-27] evolve | Radar — Tin tức khác
+→ nối Radar — Tin tức Công nghệ và Tài chính nổi bật khác, Radar — Tin tức Công nghệ và Tài chính nổi bật khác (chi tiết), Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)

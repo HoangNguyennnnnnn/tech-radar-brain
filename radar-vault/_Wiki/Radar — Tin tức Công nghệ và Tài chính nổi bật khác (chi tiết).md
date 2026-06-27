@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-06-26
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-06-27'
 ---
 
 # Tin tức Công nghệ và Tài chính nổi bật khác — Chi tiết
@@ -31,3 +35,6 @@ source_count: 8
 - [[2026-06-26_radar_OS9Map|OS9Map]] · [link](https://yllan.org/software/OS9Map/) · 📅 Thu, 25 Jun 2026 15:01:06 +0000
 - [[2026-06-26_radar_Windows_11_can_now_turn_back_t|Windows 11 can now turn back the clock when updates go bad]] · [link](https://www.theregister.com/personal-tech/2026/06/25/windows-11-can-now-turn-back-the-clock-when-updates-go-bad/5262226) · 📅 Thu, 25 Jun 2026 16:29:00 +0200
 - [[2026-06-26_radar_Show_HN_I_made_Google_Trends_f|Show HN: I made Google Trends for Hacker News by indexing 18 years of comments]] · [link](https://hackernewstrends.com) · 📅 Thu, 25 Jun 2026 14:08:55 +0000
+
+## Liên quan
+- [[Radar — Tin tức khác]]

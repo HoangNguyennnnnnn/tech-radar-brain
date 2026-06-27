@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-06-25
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-06-27'
 ---
 
 # Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông — Chi tiết
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-06-25_radar_Deezer_says_its_new_feature_le|Deezer says its new feature lets fans remix songs with artist consent]] · [link](https://techcrunch.com/2026/06/24/deezer-says-its-new-feature-lets-fans-remix-songs-with-artist-consent/) · 📅 Wed, 24 Jun 2026 17:14:33 +0000
 - [[2026-06-25_radar_UK_government_wants_trusted_ne|UK government wants 'trusted' news sources promoted above the social media noise]] · [link](https://www.theregister.com/personal-tech/2026/06/24/uk-government-wants-trusted-news-sources-promoted-above-the-social-media-noise/5261359) · 📅 Wed, 24 Jun 2026 15:45:00 +0200
 - [[2026-06-24_radar_Geometry-Instructed_Video_Edit|Geometry-Instructed Video Editing]] · [link](https://arxiv.org/abs/2606.24225) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-06-26
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-06-27'
 ---
 
 # NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI — Chi tiết
@@ -34,3 +38,7 @@ source_count: 15
 - [[2026-06-26_radar_Boosting_MoE_Training_Throughp|Boosting MoE Training Throughput with Advanced Fusion Kernels]] · [link](https://developer.nvidia.com/blog/boosting-moe-training-throughput-with-advanced-fusion-kernels/feed/) · 📅 2026-06-25T18:06:28Z
 - [[2026-06-26_radar_Fine-Tuning_Biological_Foundat|Fine-Tuning Biological Foundation Models with LoRA Using NVIDIA BioNeMo Recipes]] · [link](https://developer.nvidia.com/blog/fine-tuning-biological-foundation-models-with-lora-using-nvidia-bionemo-recipes/feed/) · 📅 2026-06-25T18:06:27Z
 - [[2026-06-26_radar_Build_On-Device_AI_Companions_|Build On-Device AI Companions with the NVIDIA ACE Game Agent SDK and Unreal Engine 5 Plugins]] · [link](https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/feed/) · 📅 2026-06-25T18:06:26Z
+
+## Liên quan
+- [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]]
+- [[Radar — Hạ tầng, Phần cứng và Năng lượng]]

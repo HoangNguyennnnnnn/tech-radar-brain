@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-06-27
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-06-28'
 ---
 
 # Chính sách và Quản lý AI — Chi tiết
@@ -21,3 +25,6 @@ Chính phủ Mỹ đang gia tăng quyền kiểm soát đối với các mô hì
 - [[2026-06-27_radar_US_government_will_decide_who_|U.S. government will decide who gets to use GPT-5.6]] · [link](https://www.washingtonpost.com/technology/2026/06/26/openai-says-us-government-will-vet-users-its-latest-ai-model/) · 📅 Fri, 26 Jun 2026 18:23:14 +0000
 - [[2026-06-27_radar_Its_not_about_Anthropic_vs_Ope|It’s not about Anthropic vs. OpenAI anymore]] · [link](https://techcrunch.com/2026/06/26/its-not-about-anthropic-vs-openai-anymore/) · 📅 Fri, 26 Jun 2026 16:24:47 +0000
 - [[2026-06-27_radar_Italy_probes_AI-fueled_price_h|Italy probes AI-fueled price hikes in Microsoft 365]] · [link](https://www.theregister.com/saas/2026/06/26/italy-probes-ai-fueled-price-hikes-in-microsoft-365/5262986) · 📅 Fri, 26 Jun 2026 13:25:00 +0200
+
+## Liên quan
+- [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á]]

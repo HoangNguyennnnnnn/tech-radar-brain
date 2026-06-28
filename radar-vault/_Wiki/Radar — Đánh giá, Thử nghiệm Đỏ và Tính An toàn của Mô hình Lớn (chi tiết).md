@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-06-25'
+updated: '2026-06-28'
 ---
 
 # Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn — Chi tiết
@@ -32,4 +32,5 @@ updated: '2026-06-25'
 - [[2026-06-24_radar_Are_Safety_Guarantees_in_Neura|Are Safety Guarantees in Neural Networks Safe? How to Compute Trustworthy Robustness Certifications]] · [link](https://arxiv.org/abs/2606.23858) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)]]

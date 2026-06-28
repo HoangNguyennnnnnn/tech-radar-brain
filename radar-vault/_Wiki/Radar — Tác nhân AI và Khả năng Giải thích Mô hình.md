@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-26'
+updated: '2026-06-28'
 ---
 
 # Tác nhân AI và Khả năng Giải thích Mô hình
@@ -32,6 +32,7 @@ updated: '2026-06-26'
 - [[2026-06-24_radar_Cycle-Consistent_Neural_Explan|Cycle-Consistent Neural Explanation of Formal Verification Certificates]] · [link](https://arxiv.org/abs/2606.24414) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent]]
 - [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp]]

@@ -697,3 +697,27 @@
 
 ## [2026-06-27] evolve | Radar — Tin tức khác
 → nối Radar — Tin tức Công nghệ và Tài chính nổi bật khác, Radar — Tin tức Công nghệ và Tài chính nổi bật khác (chi tiết), Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)
+
+## [2026-06-28] radar | 7 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-06-28] evolve | Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á
+→ nối Radar — Chính sách và Quản lý AI (chi tiết), Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ, Radar — Chính sách và Quản lý AI
+
+## [2026-06-28] evolve | Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El
+→ nối Radar — Hạ tầng, Phần cứng và Năng lượng, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Hạ tầng, Phần cứng và Năng lượng (chi tiết)
+
+## [2026-06-28] evolve | Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết), Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất
+
+## [2026-06-28] evolve | Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần, Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật
+
+## [2026-06-28] evolve | Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent
+→ nối Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn (chi tiết), Radar — Tác nhân AI và Khả năng Giải thích Mô hình, Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)
+
+## [2026-06-28] evolve | Radar — AI trong Sáng tạo, Bản quyền và Kinh tế
+→ nối Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết), Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ, Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe
+
+## [2026-06-28] evolve | Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới
+→ nối Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết), Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết), Radar — Chính sách và Quản lý AI

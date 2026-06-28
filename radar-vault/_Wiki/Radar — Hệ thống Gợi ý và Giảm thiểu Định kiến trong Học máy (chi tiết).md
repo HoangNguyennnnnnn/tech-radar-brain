@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-06-25'
+updated: '2026-06-28'
 ---
 
 # Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy — Chi tiết
@@ -29,6 +29,7 @@ Giải quyết các vấn đề về định kiến dữ liệu và hiện tư�
 - [[2026-06-24_radar_Dual-Branch_Cross-Projection_D|Dual-Branch Cross-Projection Debiasing through Diffusion-based Disentanglement]] · [link](https://arxiv.org/abs/2606.24161) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật]]
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình]]
 - [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn]]

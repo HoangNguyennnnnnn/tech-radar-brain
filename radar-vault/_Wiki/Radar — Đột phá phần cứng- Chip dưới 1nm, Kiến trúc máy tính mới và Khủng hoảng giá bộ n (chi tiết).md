@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-06-26
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-06-30'
 ---
 
 # Đột phá phần cứng: Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n — Chi tiết
@@ -22,3 +26,7 @@ source_count: 3
 - [[2026-06-26_radar_Databricks_former_AI_chief_thi|Databricks’ former AI chief thinks he can cut AI’s power bill by 1,000x]] · [link](https://techcrunch.com/2026/06/25/databricks-former-ai-chief-thinks-he-can-cut-ais-power-bill-by-1000x/) · 📅 Thu, 25 Jun 2026 16:48:11 +0000
 - [[2026-06-26_radar_IBM_debuts_sub-1_nanometer_chi|IBM debuts sub-1 nanometer chip technology]] · [link](https://newsroom.ibm.com/2026-06-25-ibm-debuts-worlds-first-sub-1-nanometer-chip-technology) · 📅 Thu, 25 Jun 2026 15:33:37 +0000
 - [[2026-06-26_radar_Apple_passes_RAMpocalypse_cost|Apple passes RAMpocalypse costs on to consumers]] · [link](https://www.theregister.com/personal-tech/2026/06/25/apple-passes-rampocalypse-costs-on-to-consumers/5262266) · 📅 Thu, 25 Jun 2026 16:48:00 +0200
+
+## Liên quan
+- [[Radar — Lịch sử phần cứng & Hạ tầng Internet (Hardware History & Internet Infrastructure]]
+- [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati]]

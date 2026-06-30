@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-06-28
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-06-30'
 ---
 
 # Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM/Agent — Chi tiết
@@ -39,3 +43,6 @@ source_count: 14
 - [[2026-06-28_radar_Diagnosing_Task_Insensitivity_|Diagnosing Task Insensitivity in Language Agents]] · [link](https://arxiv.org/abs/2606.26918) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_TOPS_First-Principles_Visual_T|TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference]] · [link](https://arxiv.org/abs/2606.27161) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Helpfulness_Hurts_Domain-Depen|Helpfulness Hurts: Domain-Dependent Degradation of Mid-Trained Compassion Values Under Post-Training]] · [link](https://arxiv.org/abs/2606.26102) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Nghiên cứu Hệ thống Đa đại lý & Môi trường Đánh giá (Multi-Agent Systems & Evalu]]

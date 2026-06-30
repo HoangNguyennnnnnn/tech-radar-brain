@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-06-26'
+updated: '2026-06-30'
 ---
 
 # Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ — Chi tiết
@@ -33,6 +33,7 @@ updated: '2026-06-26'
 - [[2026-06-24_radar_How_to_invest_when_everything_|How to invest when everything is moving too fast]] · [link](https://techcrunch.com/2026/06/23/how-to-invest-when-everything-is-moving-too-fast/) · 📅 Wed, 24 Jun 2026 06:26:11 +0000
 
 ## Liên quan
+- [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati]]
 - [[Radar — ZTE và Chiến lược -AI Factory- tại MWC Shanghai 2026]]
 - [[Radar — Hạ tầng đám mây- Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-06-28'
+updated: '2026-06-30'
 ---
 
 # AI trong Sáng tạo, Bản quyền và Kinh tế
@@ -33,6 +33,7 @@ updated: '2026-06-28'
 - [[2026-06-28_radar_From_Lexicon_to_AI_A_Structure|From Lexicon to AI: A Structured-Data Pipeline for Specialized Conversational Systems in Low-Resource Languages]] · [link](https://arxiv.org/abs/2606.26112) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Bản quyền âm nhạc thời đại AI (AI Music Copyright & Monetization)]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết)]]

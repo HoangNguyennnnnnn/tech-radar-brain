@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-06-26
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-06-30'
 ---
 
 # AI vật lý, Robot học và Mô hình Thế giới (World-Action Models) — Chi tiết
@@ -22,3 +26,6 @@ source_count: 3
 - [[2026-06-26_radar_Pretrained_to_Imagine_Fine-Tun|Pretrained to Imagine, Fine-Tuned to Act: The Rise of World-Action Models]] · [link](https://developer.nvidia.com/blog/pretrained-to-imagine-fine-tuned-to-act-the-rise-of-world-action-models/feed/) · 📅 2026-06-25T18:06:29Z
 - [[2026-06-26_radar_Develop_Physical_AI_Reasoning_|Develop Physical AI Reasoning, World, and Action Models with NVIDIA Cosmos 3]] · [link](https://developer.nvidia.com/blog/develop-physical-ai-reasoning-world-and-action-models-with-nvidia-cosmos-3/feed/) · 📅 2026-06-25T17:41:54Z
 - [[2026-06-26_radar_General_Intuitions_23B_bet_tha|General Intuition’s $2.3B bet that video games can train AI agents for the real world]] · [link](https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/) · 📅 Thu, 25 Jun 2026 16:55:00 +0000
+
+## Liên quan
+- [[Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics)]]

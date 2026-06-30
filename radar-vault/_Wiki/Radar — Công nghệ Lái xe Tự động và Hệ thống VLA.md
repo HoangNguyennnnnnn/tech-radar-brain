@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-25'
+updated: '2026-06-30'
 ---
 
 # Công nghệ Lái xe Tự động và Hệ thống VLA
@@ -30,6 +30,7 @@ updated: '2026-06-25'
 - [[2026-06-24_radar_DriveStack-VLA_Render-Teacher_|DriveStack-VLA: Render-Teacher Alignment for BEV-Based DeepStack Vision-Language-Action Model]] · [link](https://arxiv.org/abs/2606.24051) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics)]]
 - [[Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết)]]
 - [[Radar — Mô hình Đa phương tiện và Thị giác Máy tính]]
 - [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết)]]

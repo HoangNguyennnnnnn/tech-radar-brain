@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-30'
+updated: '2026-07-01'
 ---
 
 # Nghiên cứu và Phát triển AI (Kỹ thuật)
@@ -42,6 +42,7 @@ updated: '2026-06-30'
 - [[2026-06-27_radar_What_We_are_Missing_in_Multimo|What We are Missing in Multimodal LLM Evaluation?]] · [link](https://arxiv.org/abs/2606.26348) · 📅 Fri, 26 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm]]
 - [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl]]
 - [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn]]
 - [[Radar — Nghiên cứu Tối ưu hóa Kiến trúc Transformer & Học máy (Transformer Optimization]]

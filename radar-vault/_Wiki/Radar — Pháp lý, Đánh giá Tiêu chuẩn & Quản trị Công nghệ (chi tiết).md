@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-06-25'
+updated: '2026-07-01'
 ---
 
 # Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ — Chi tiết
@@ -32,5 +32,6 @@ updated: '2026-06-25'
 - [[2026-06-25_radar_Abstractions_of_Queries_in_Ont|Abstractions of Queries in Ontology-Based Data Access]] · [link](https://arxiv.org/abs/2606.24618) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng]]
 - [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-06-30'
+updated: '2026-07-01'
 ---
 
 # Đột phá phần cứng: Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n — Chi tiết
@@ -28,5 +28,6 @@ updated: '2026-06-30'
 - [[2026-06-26_radar_Apple_passes_RAMpocalypse_cost|Apple passes RAMpocalypse costs on to consumers]] · [link](https://www.theregister.com/personal-tech/2026/06/25/apple-passes-rampocalypse-costs-on-to-consumers/5262266) · 📅 Thu, 25 Jun 2026 16:48:00 +0200
 
 ## Liên quan
+- [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]
 - [[Radar — Lịch sử phần cứng & Hạ tầng Internet (Hardware History & Internet Infrastructure]]
 - [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati]]

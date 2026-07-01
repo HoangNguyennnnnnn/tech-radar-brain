@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-06-30'
+updated: '2026-07-01'
 ---
 
 # Hạ tầng, Phần cứng và Năng lượng
@@ -32,6 +32,8 @@ updated: '2026-06-30'
 - [[2026-06-27_radar_Engineer_accused_of_insider_tr|Engineer accused of insider trading tied to Microsoft's reboot of Three Mile Island nuclear plant]] · [link](https://www.theregister.com/systems/2026/06/26/engineer-accused-of-insider-trading-tied-to-microsofts-reboot-of-three-mile-island-nuclear-plant/5262452) · 📅 Fri, 26 Jun 2026 12:44:00 +0200
 
 ## Liên quan
+- [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng]]
+- [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]
 - [[Radar — Lịch sử phần cứng & Hạ tầng Internet (Hardware History & Internet Infrastructure]]
 - [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent]]
 - [[Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El]]

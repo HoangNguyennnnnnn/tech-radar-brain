@@ -763,3 +763,33 @@
 
 ## [2026-06-30] evolve | Radar — Lịch sử phần cứng & Hạ tầng Internet (Hardware History & Internet Infrastructure
 → nối Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n (chi tiết), Radar — Hạ tầng, Phần cứng và Năng lượng, Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI
+
+## [2026-07-01] radar | 9 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-01] evolve | Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị
+→ nối Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents), Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị (chi tiết), Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents) (chi tiết)
+
+## [2026-07-01] evolve | Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)
+→ nối Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ, Radar — Chính sách và Quản lý AI
+
+## [2026-07-01] evolve | Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Hạ tầng, Phần cứng và Năng lượng, Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n (chi tiết)
+
+## [2026-07-01] evolve | Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến
+→ nối Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl (chi tiết)
+
+## [2026-07-01] evolve | Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Nghiên cứu và Phát triển AI (Kỹ thuật), Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)
+
+## [2026-07-01] evolve | Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin
+→ nối Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu, Radar — Tin tức khác, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-01] evolve | Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp
+→ nối Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống, Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết), Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati (chi tiết)
+
+## [2026-07-01] evolve | Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng
+→ nối Radar — Chính sách và Quản lý AI, Radar — Hạ tầng, Phần cứng và Năng lượng, Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ (chi tiết)
+
+## [2026-07-01] evolve | Radar — Tin tức sự kiện & Thiết kế
+→ nối Radar — Tin tức Công nghệ và Tài chính nổi bật khác (chi tiết), Radar — Tin tức Công nghệ và Tài chính nổi bật khác, Radar — Tin tức khác

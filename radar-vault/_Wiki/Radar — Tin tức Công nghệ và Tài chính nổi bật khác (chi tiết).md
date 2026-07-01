@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-06-27'
+updated: '2026-07-01'
 ---
 
 # Tin tức Công nghệ và Tài chính nổi bật khác — Chi tiết
@@ -37,4 +37,5 @@ updated: '2026-06-27'
 - [[2026-06-26_radar_Show_HN_I_made_Google_Trends_f|Show HN: I made Google Trends for Hacker News by indexing 18 years of comments]] · [link](https://hackernewstrends.com) · 📅 Thu, 25 Jun 2026 14:08:55 +0000
 
 ## Liên quan
+- [[Radar — Tin tức sự kiện & Thiết kế]]
 - [[Radar — Tin tức khác]]

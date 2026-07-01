@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-06-30'
+updated: '2026-07-01'
 ---
 
 # Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl — Chi tiết
@@ -52,4 +52,5 @@ updated: '2026-06-30'
 - [[2026-06-30_radar_RANSAC_Scoring_Done_Right|RANSAC Scoring Done Right]] · [link](https://arxiv.org/abs/2606.27385) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]
 - [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn]]

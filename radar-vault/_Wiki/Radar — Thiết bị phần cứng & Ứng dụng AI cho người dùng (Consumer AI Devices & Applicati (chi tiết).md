@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-06-30
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-01'
 ---
 
 # Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati — Chi tiết
@@ -20,3 +24,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-06-30_radar_Geminis_personalized_AI_image_|Gemini’s personalized AI image generation is now free for US users]] · [link](https://techcrunch.com/2026/06/29/geminis-personalized-ai-image-generation-is-now-free-for-u-s-users/) · 📅 Mon, 29 Jun 2026 20:12:59 +0000
 - [[2026-06-30_radar_Pocket_raises_11M_in_bet_on_ri|Pocket raises $11M in bet on rising demand for AI note-taking devices]] · [link](https://techcrunch.com/2026/06/29/pocket-raises-11m-in-bet-on-rising-demand-for-ai-note-taking-devices/) · 📅 Mon, 29 Jun 2026 13:16:00 +0000
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp]]

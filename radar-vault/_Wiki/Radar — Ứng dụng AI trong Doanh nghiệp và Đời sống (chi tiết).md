@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-06-27
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-01'
 ---
 
 # Ứng dụng AI trong Doanh nghiệp và Đời sống — Chi tiết
@@ -23,3 +27,6 @@ AI đang thay đổi cách vận hành doanh nghiệp và thói quen người d�
 - [[2026-06-27_radar_ZTE_and_Tianyi_Digital_Life_jo|ZTE and Tianyi Digital Life jointly unveil flagship home AI router]] · [link](https://www.theregister.com/networks/2026/06/26/zte-and-tianyi-digital-life-jointly-unveil-flagship-home-ai-router/5263090) · 📅 Fri, 26 Jun 2026 14:17:29 +0200
 - [[2026-06-27_radar_ZTE_advances_AI_and_Gaming_str|ZTE advances "AI and Gaming" strategy at MWC Shanghai 2026 with nubia Neo 5 Series leading the way]] · [link](https://www.theregister.com/personal-tech/2026/06/26/zte-advances-ai-and-gaming-strategy-at-mwc-shanghai-2026-with-nubia-neo-5-series-leading-the-way/5263035) · 📅 Fri, 26 Jun 2026 13:45:29 +0200
 - [[2026-06-27_radar_ZTE_AIR_Core_unleashes_a_new_e|ZTE AIR Core unleashes a new era of agent services beyond connectivity]] · [link](https://www.theregister.com/networks/2026/06/26/zte-air-core-unleashes-a-new-era-of-agent-services-beyond-connectivity/5262945) · 📅 Fri, 26 Jun 2026 12:51:44 +0200
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp]]

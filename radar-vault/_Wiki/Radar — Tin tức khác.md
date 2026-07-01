@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-06-27'
+updated: '2026-07-01'
 ---
 
 # Tin tức khác
@@ -33,6 +33,8 @@ updated: '2026-06-27'
 - [[2026-06-27_radar_Microsoft_extends_extended_upd|Microsoft extends extended updates for Windows 10 in the most muted way imaginable]] · [link](https://www.theregister.com/os-platforms/2026/06/26/microsoft-extends-extended-updates-for-windows-10-in-the-most-muted-way-imaginable/5262673) · 📅 Fri, 26 Jun 2026 07:35:25 +0200
 
 ## Liên quan
+- [[Radar — Tin tức sự kiện & Thiết kế]]
+- [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]
 - [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác (chi tiết)]]
 - [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]]

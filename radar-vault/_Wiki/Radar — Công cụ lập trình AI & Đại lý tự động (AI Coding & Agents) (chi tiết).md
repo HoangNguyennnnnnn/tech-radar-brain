@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-06-30
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-01'
 ---
 
 # Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents) — Chi tiết
@@ -24,3 +28,6 @@ source_count: 4
 - [[2026-06-30_radar_Ornith-10_self-improving_open-|Ornith-1.0: self-improving open-source models for agentic coding]] · [link](https://github.com/deepreinforce-ai/Ornith-1) · 📅 Mon, 29 Jun 2026 17:16:17 +0000
 - [[2026-06-30_radar_Cursor_now_has_a_mobile_app_fo|Cursor now has a mobile app for guiding your coding agent on the go]] · [link](https://techcrunch.com/2026/06/29/cursor-now-has-a-mobile-app-for-guiding-your-coding-agent-on-the-go/) · 📅 Mon, 29 Jun 2026 17:03:50 +0000
 - [[2026-06-30_radar_How_to_Govern_Autonomous_Agent|How to Govern Autonomous Agents in Enterprise AI Factories]] · [link](https://developer.nvidia.com/blog/how-to-govern-autonomous-agents-in-enterprise-ai-factories/feed/) · 📅 2026-06-29T15:50:28Z
+
+## Liên quan
+- [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]

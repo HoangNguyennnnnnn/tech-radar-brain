@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-06-30'
+updated: '2026-07-01'
 ---
 
 # Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ
@@ -33,6 +33,7 @@ updated: '2026-06-30'
 - [[2026-06-26_radar_Elastic_stretches_workforce_7_|Elastic stretches workforce 7% thinner as AI does more of the heavy lifting]] · [link](https://www.theregister.com/databases/2026/06/25/elastic-stretches-workforce-7-thinner-as-ai-does-more-of-the-heavy-lifting/5261993) · 📅 Thu, 25 Jun 2026 12:55:00 +0200
 
 ## Liên quan
+- [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization]]
 - [[Radar — AI trong Sáng tạo, Bản quyền và Kinh tế]]
 - [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á]]

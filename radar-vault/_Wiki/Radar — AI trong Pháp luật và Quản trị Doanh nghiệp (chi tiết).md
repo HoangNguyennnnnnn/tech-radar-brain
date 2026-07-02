@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-06-26'
+updated: '2026-07-02'
 ---
 
 # AI trong Pháp luật và Quản trị Doanh nghiệp — Chi tiết
@@ -29,6 +29,7 @@ updated: '2026-06-26'
 - [[2026-06-24_radar_Exploring_the_relationship_bet|Exploring the relationship between human-centric AI and firm idiosyncratic risks]] · [link](https://arxiv.org/abs/2606.24224) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Mạng 6G bằng Trí tuệ Nhân tạo]]
 - [[Radar — ZTE và Chiến lược -AI Factory- tại MWC Shanghai 2026]]
 - [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ]]
 - [[Radar — Đầu tư và Xu hướng Thị trường AI]]

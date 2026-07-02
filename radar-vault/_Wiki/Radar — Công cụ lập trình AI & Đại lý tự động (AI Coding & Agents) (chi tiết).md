@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-01'
+updated: '2026-07-02'
 ---
 
 # Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents) — Chi tiết
@@ -30,4 +30,6 @@ updated: '2026-07-01'
 - [[2026-06-30_radar_How_to_Govern_Autonomous_Agent|How to Govern Autonomous Agents in Enterprise AI Factories]] · [link](https://developer.nvidia.com/blog/how-to-govern-autonomous-agents-in-enterprise-ai-factories/feed/) · 📅 2026-06-29T15:50:28Z
 
 ## Liên quan
+- [[Radar — Thị trường Việc làm Công nghệ (Hacker News)]]
+- [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]

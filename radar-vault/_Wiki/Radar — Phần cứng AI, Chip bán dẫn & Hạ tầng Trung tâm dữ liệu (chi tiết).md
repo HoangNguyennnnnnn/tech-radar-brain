@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-01
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-02'
 ---
 
 # Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu — Chi tiết
@@ -27,3 +31,6 @@ source_count: 6
 - [[2026-07-01_radar_What_the_OCI_MSA_didnt_solve_f|What the OCI MSA didn't solve for AI scaling]] · [link](https://www.theregister.com/hpc/2026/06/30/what-the-oci-msa-didnt-solve-for-ai-scaling/5262624) · 📅 Tue, 30 Jun 2026 17:00:00 +0200
 - [[2026-07-01_radar_How_is_AI_changing_datacenter_|How is AI changing datacenter network fabrics?]] · [link](https://www.theregister.com/networks/2026/06/30/how-is-ai-changing-datacenter-network-fabrics/5262667) · 📅 Tue, 30 Jun 2026 10:00:00 +0200
 - [[2026-07-01_radar_South_Koreas_hot_new_sensation|South Korea’s hot new sensation is 3S+1F – a quadrillion-Won AI plan, not a band]] · [link](https://www.theregister.com/ai-and-ml/2026/06/30/south-koreas-hot-new-sensation-is-3s1f-a-quadrillion-won-ai-plan-not-a-band/5264175) · 📅 Tue, 30 Jun 2026 07:06:32 +0200
+
+## Liên quan
+- [[Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute]]

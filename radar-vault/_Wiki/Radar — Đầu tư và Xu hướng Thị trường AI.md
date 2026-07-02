@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-06-25'
+updated: '2026-07-02'
 ---
 
 # Đầu tư và Xu hướng Thị trường AI
@@ -29,6 +29,7 @@ updated: '2026-06-25'
 - [[2026-06-24_radar_How_to_invest_when_everything_|How to invest when everything is moving too fast]] · [link](https://techcrunch.com/2026/06/23/how-to-invest-when-everything-is-moving-too-fast/) · 📅 Wed, 24 Jun 2026 06:26:11 +0000
 
 ## Liên quan
+- [[Radar — Thị trường IPO và Xu hướng Đầu tư Công nghệ]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]

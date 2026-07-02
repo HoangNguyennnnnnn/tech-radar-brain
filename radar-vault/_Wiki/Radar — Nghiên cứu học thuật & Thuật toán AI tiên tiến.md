@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-01'
+updated: '2026-07-02'
 ---
 
 # Nghiên cứu học thuật & Thuật toán AI tiên tiến
@@ -43,6 +43,7 @@ updated: '2026-07-01'
 - [[2026-07-01_radar_When_LLMs_Develop_Languages_Sy|When LLMs Develop Languages: Symbolic Communication for Efficient Multi-Agent Reasoning]] · [link](https://arxiv.org/abs/2606.29354) · 📅 Tue, 30 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI]]
 - [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]
 - [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)]]

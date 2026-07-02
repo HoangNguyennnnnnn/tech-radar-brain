@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-06-30
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-02'
 ---
 
 # Xe tự hành & Robot học (Autonomous Vehicles & Robotics) — Chi tiết
@@ -22,3 +26,6 @@ source_count: 3
 - [[2026-06-30_radar_Waymo_and_Uber_quietly_part_wa|Waymo and Uber quietly part ways in Phoenix]] · [link](https://techcrunch.com/2026/06/29/waymo-and-uber-quietly-part-ways-in-phoenix/) · 📅 Mon, 29 Jun 2026 18:45:12 +0000
 - [[2026-06-30_radar_Robot_hand_company_settles_Tes|Robot hand company settles Tesla trade secret suit and announces $11M raise]] · [link](https://techcrunch.com/2026/06/29/robot-hand-company-settles-tesla-trade-secret-suit-and-announces-11m-raise/) · 📅 Mon, 29 Jun 2026 14:00:08 +0000
 - [[2026-06-30_radar_SceneBot_Contact-Prompted_Gene|SceneBot: Contact-Prompted General Humanoid Whole Body Tracking with Scene-Interaction]] · [link](https://arxiv.org/abs/2606.27581) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]

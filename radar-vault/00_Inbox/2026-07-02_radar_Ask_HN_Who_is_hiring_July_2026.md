@@ -1,0 +1,22 @@
+---
+created: 2026-07-02
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://news.ycombinator.com/item?id=48747976
+published: "Wed, 01 Jul 2026 15:01:21 +0000"
+---
+
+# Ask HN: Who is hiring? (July 2026)
+
+> Nguồn: https://news.ycombinator.com/item?id=48747976 · 📅 Wed, 01 Jul 2026 15:01:21 +0000
+
+Please state the location and include REMOTE for remote work, REMOTE (US)
+or similar if the country is restricted, and ONSITE when remote work is not an option. Please only post if you personally are part of the hiring company—no
+recruiting firms or job boards. One post per company. If it isn't a household name,
+explain what your company does. Please only post if you are actively filling a position and are committed
+to replying to applicants. Commenters: please don't reply to job posts to complain about
+something. It's off topic here. Readers: please only email if you are personally interested in the job. Searchers: try https://nthesis.ai/public/hn-who-is-hiring , https://dheerajck.github.io/hnwhoishiring/ , http://nchelluri.github.io/hnjobs/ , https://hnjobs.emilburzo.com . Don't miss this other fine thread: Who wants to be hired? https://news.ycombinator.com/item?id=48747975 
+ Comments URL: https://news.ycombinator.com/item?id=48747976 
+ Points: 151 
+ # Comments: 162

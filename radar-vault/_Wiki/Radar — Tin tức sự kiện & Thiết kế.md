@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-01'
+updated: '2026-07-02'
 ---
 
 # Tin tức sự kiện & Thiết kế
@@ -28,6 +28,7 @@ updated: '2026-07-01'
 - [[2026-07-01_radar_Snapshots_Of_Summer_July_2026_|Snapshots Of Summer (July 2026 Wallpapers Edition)]] · [link](https://smashingmagazine.com/2026/06/desktop-wallpaper-calendars-july-2026/) · 📅 Tue, 30 Jun 2026 11:00:00 GMT
 
 ## Liên quan
+- [[Radar — Sự kiện Công nghệ TechCrunch Disrupt 2026]]
 - [[Radar — Tin tức khác]]
 - [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]]
 - [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác (chi tiết)]]

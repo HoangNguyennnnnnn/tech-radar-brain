@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-01
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-02'
 ---
 
 # Tin tức sự kiện & Thiết kế — Chi tiết
@@ -18,3 +22,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-07-01_radar_Startup_Battlefield_Australia_|Startup Battlefield Australia application closes in days: Apply before July 6]] · [link](https://techcrunch.com/2026/06/30/last-chance-to-apply-startup-battlefield-australia-applications-close-july-6/) · 📅 Tue, 30 Jun 2026 23:00:00 +0000
 - [[2026-07-01_radar_Snapshots_Of_Summer_July_2026_|Snapshots Of Summer (July 2026 Wallpapers Edition)]] · [link](https://smashingmagazine.com/2026/06/desktop-wallpaper-calendars-july-2026/) · 📅 Tue, 30 Jun 2026 11:00:00 GMT
+
+## Liên quan
+- [[Radar — Sự kiện Công nghệ TechCrunch Disrupt 2026]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-25'
+updated: '2026-07-02'
 ---
 
 # Mô hình Đa phương tiện và Thị giác Máy tính
@@ -40,6 +40,7 @@ updated: '2026-06-25'
 - [[2026-06-24_radar_Fabric_Image_Demoireing_Benchm|Fabric Image Demoir\'eing Benchmark from Synthesis to Restoration]] · [link](https://arxiv.org/abs/2606.24072) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]
 - [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]]

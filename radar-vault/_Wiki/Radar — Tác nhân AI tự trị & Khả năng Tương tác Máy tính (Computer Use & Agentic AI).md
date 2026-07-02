@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-27'
+updated: '2026-07-02'
 ---
 
 # Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)
@@ -32,6 +32,8 @@ updated: '2026-06-27'
 - [[2026-06-25_radar_OpenThoughts-Agent_Data_Recipe|OpenThoughts-Agent: Data Recipes for Agentic Models]] · [link](https://arxiv.org/abs/2606.24855) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở]]
+- [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng]]
 - [[Radar — Tin tức khác]]
 - [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]]
 - [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị]]

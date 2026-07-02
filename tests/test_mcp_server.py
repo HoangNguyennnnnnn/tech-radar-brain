@@ -224,6 +224,15 @@ class TestMCPRequestHandling:
         assert resp.error is None
         assert "content" in resp.result
 
+    def test_read_brain_injects_report_template_for_report_query(self, server):
+        # Câu hỏi dạng báo cáo → read_brain/wiki_query kèm 'report_template' → agent điền theo mẫu
+        # DÙ gọi read_brain (không riêng wiki_ask). Câu hỏi thường (qa) → KHÔNG nhồi mẫu.
+        news = server.read_brain("tổng hợp tin công nghệ gần đây")
+        assert news.get("mode") == "news" and "BẢN TIN TỔNG HỢP" in news.get("report_template", "")
+        assert "report_hint" in news
+        qa = server.read_brain("định nghĩa RAG là gì")
+        assert "report_template" not in qa      # câu hỏi thường không nhồi mẫu
+
     def test_wiki_ask_returns_report_template(self, server):
         # wiki_ask trả MẪU đúng loại (news) + pages để agent tự điền → 'chịu dùng template'.
         req = MCPRequest(

@@ -266,14 +266,36 @@ def _tools_for(vault_path: Path) -> list[dict]:
             t["description"] = (
                 f"TRA CỨU vault này TRƯỚC KHI search web hay tự trả lời. Vault chứa: {focus}. "
                 "Gọi NGAY khi người dùng hỏi về chủ đề trong vault (kể cả 'gần đây có công nghệ/"
-                "AI gì mới'). Trả trang liên quan + trích nguồn."
+                "AI gì mới'). Trả trang liên quan + trích nguồn. Câu hỏi dạng BÁO CÁO → kết quả "
+                "kèm 'report_template' + 'report_hint' → PHẢI điền theo mẫu đó (giữ bảng, nguồn)."
             )
         elif t["name"] == "wiki_query":
             t["description"] = (
                 f"Hybrid search (index-first) trên _Wiki của vault này. Vault chứa: {focus}. "
-                "Lấy trang liên quan để tổng hợp câu trả lời — TRA Ở ĐÂY TRƯỚC khi web search."
+                "Lấy trang liên quan để tổng hợp — TRA Ở ĐÂY TRƯỚC khi web search. Câu hỏi dạng "
+                "BÁO CÁO → kèm 'report_template' → điền theo mẫu (giữ bảng, trích [[nguồn]])."
             )
     return tools
+
+
+def _report_scaffold(query: str) -> dict:
+    """Câu hỏi dạng BÁO CÁO (news/deepdive/daily/compare/decision) → trả kèm MẪU + hint để agent
+    ĐIỀN theo mẫu, KỂ CẢ khi nó gọi read_brain/wiki_query (không riêng wiki_ask) → luôn 'chịu dùng
+    template'. Câu hỏi thường (qa) → {} (không nhồi mẫu)."""
+    from . import wiki
+
+    mode, template = wiki.report_template("auto", query or "")
+    if mode == "qa":
+        return {}
+    skeleton = template.format(question=query or "", src="(dùng 'context'/'pages' ở trên)")
+    return {
+        "mode": mode,
+        "report_template": skeleton,
+        "report_hint": (
+            f"Câu hỏi này là dạng BÁO CÁO '{mode}'. HÃY trả lời theo ĐÚNG 'report_template': "
+            "giữ tiêu đề ## và BẢNG, điền từ dữ liệu trên, trích [[nguồn]] từng ô, KHÔNG bịa."
+        ),
+    }
 
 
 class MCPServer:
@@ -408,6 +430,7 @@ class MCPServer:
             "entities": list(dict.fromkeys(entities)),
             "graph_paths": [],
             "found": len(entities) > 0 or bool(persona),
+            **_report_scaffold(query),      # câu hỏi dạng báo cáo → kèm mẫu để điền theo
         }
 
     def _raw_keyword_search(self, query: str, top_k: int) -> tuple[list[str], list[str]]:
@@ -579,7 +602,9 @@ class MCPServer:
     def wiki_query(self, question: str, k: int = 100) -> dict:
         from . import wiki
 
-        return wiki.query_context(self.vault_path, question or "", k=k)
+        res = wiki.query_context(self.vault_path, question or "", k=k)
+        res.update(_report_scaffold(question or ""))   # dạng báo cáo → kèm mẫu để điền theo
+        return res
 
     def wiki_ask(self, question: str, mode: str = "auto", k: int = 8) -> dict:
         """Trả MẪU BÁO CÁO đúng loại + nguồn để agent TỰ ĐIỀN (giữ template, trích [[...]] từng ô).

@@ -91,5 +91,6 @@ MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_in
 
 ## 7. Hành vi với "bộ não" (BẮT BUỘC)
 
+0. **DÙNG MCP TOOL, ĐỪNG `ls`/`cat`/`grep` vault thủ công.** Khi cần đọc kiến thức trong vault: gọi `read_brain` / `wiki_query` (server `secondbrain`) hoặc server `tech-radar` cho radar-vault — TRƯỚC TIÊN, chủ động, không đợi user nhắc. Chỉ đọc file thô bằng shell khi tool báo không có hoặc cần sửa file. Lý do: tool đã lo hybrid search (BM25+cosine, lọc stopword Việt) + tiêm persona → chính xác hơn `cat` nhiều.
 1. **Tra wiki TRƯỚC khi search web.** User hỏi kiến thức → gọi `wiki_query` / `read_brain` trước. Có thì trả lời dựa trên wiki, nói rõ `(Từ wiki: <tên trang>)`. Chỉ search web khi wiki thiếu/cũ.
 2. **Hỏi lưu kiến thức mới.** Sau khi giải thích concept có giá trị tham khảo lại → hỏi *"Lưu vào vault không?"* → nếu đồng ý gọi `save_learning` (tự gắn `[[wikilink]]`). Cân nhắc `wiki_ingest` để tổng hợp vào trang concept. KHÔNG hỏi lưu với thao tác file / chit-chat.

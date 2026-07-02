@@ -85,3 +85,6 @@ vault/.obsidian/plugins/obsidian-local-rest-api/
 .DS_Store
 Thumbs.db
 *.log
+
+# ── research-vault (điều tra có uỷ quyền) — KHÔNG đẩy dữ liệu cá nhân người khác lên repo công khai
+research-vault/

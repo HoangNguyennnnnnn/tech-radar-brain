@@ -655,3 +655,16 @@ orphan=2 broken=10 stale=0
 
 ## [2026-07-02] lint | 89 trang
 orphan=2 broken=10 stale=0
+
+## [2026-07-02] query | MediaCrawler có gì đáng học
+
+## [2026-07-02] query | GraphRAG là gì
+
+## [2026-07-02] query | lộ trình học crypto
+
+## [2026-07-02] query | MediaCrawler có gì đáng học
+
+## [2026-07-02] query | GraphRAG là gì
+
+## [2026-07-02] persona | _Persona.md
+→ cập nhật từ 89 trang + 40 note

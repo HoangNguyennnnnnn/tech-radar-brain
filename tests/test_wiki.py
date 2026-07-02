@@ -30,6 +30,36 @@ def test_tok_keeps_unicode_multilingual():
     assert wiki._tok("検索拡張生成")                  # tiếng Nhật → có token, không rỗng
 
 
+def test_tok_drops_vietnamese_stopwords():
+    # Từ chức năng/động từ phổ biến tiếng Việt phải bị lọc → query bám TỪ NỘI DUNG, bớt nhiễu.
+    toks = wiki._tok("MediaCrawler có gì đáng học không")
+    assert "mediacrawler" in toks
+    assert not ({"có", "gì", "học", "không"} & set(toks))   # stopword Việt bị loại
+
+
+def test_build_persona_synthesizes_from_vault(tmp_path: Path, monkeypatch):
+    _page(tmp_path, "GraphRAG", "Đồ thị tri thức cho RAG.")
+    _page(tmp_path, "Crypto Roadmap", "Lộ trình blockchain.")
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    (inbox / "quyet-dinh.md").write_text(
+        "---\ntags: []\n---\n# Quyết định dùng markdown\n\nƯu tiên rẻ và đơn giản.\n",
+        encoding="utf-8",
+    )
+    import secondbrain.llm as llm
+    captured = {}
+
+    def fake(prompt):
+        captured["p"] = prompt
+        return "# Hồ sơ chủ nhân\n\n## Lĩnh vực quan tâm & chuyên môn\n- GraphRAG, crypto."
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.build_persona(tmp_path)
+    assert res["pages_seen"] >= 2 and res["inbox_seen"] >= 1
+    assert "Lĩnh vực quan tâm" in wiki.load_persona(tmp_path)       # đã ghi _Persona.md
+    assert "GraphRAG" in captured["p"] and "markdown" in captured["p"]  # bằng chứng vault → prompt
+
+
 def test_search_bm25(tmp_path: Path):
     _page(tmp_path, "GraphRAG", "GraphRAG combines knowledge graph and retrieval generation.")
     _page(tmp_path, "PageRank", "PageRank ranks pages by link importance for search engines.")

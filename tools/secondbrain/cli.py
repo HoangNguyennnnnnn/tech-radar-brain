@@ -515,6 +515,25 @@ def wiki_dream(
         console.print(f"[green]✓ Báo cáo: {out}[/]")
 
 
+@wiki_app.command("persona")
+def wiki_persona(
+    show: bool = typer.Option(False, "--show", help="Chỉ in hồ sơ hiện có, không build lại"),
+) -> None:
+    """Tổng hợp HỒ SƠ CHỦ NHÂN từ vault → _Persona.md để AI 'trở thành' bạn (cần LLM)."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    if show:
+        console.print(wiki.load_persona(vault) or "[yellow]Chưa có _Persona.md.[/]")
+        return
+    with console.status("Đang tổng hợp hồ sơ chủ nhân từ vault (LLM)..."):
+        res = wiki.build_persona(vault)
+    console.print(
+        f"[green]✓ {res['action']} _Persona.md[/] "
+        f"(từ {res['pages_seen']} trang + {res['inbox_seen']} note thô)"
+    )
+
+
 @wiki_app.command("measure")
 def wiki_measure(
     report: bool = typer.Option(False, "--report", help="Ghi docs/measurement-report.md"),

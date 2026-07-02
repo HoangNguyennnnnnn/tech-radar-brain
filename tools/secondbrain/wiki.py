@@ -32,6 +32,14 @@ _STOP = set(
     "the a an of to in and or is are was were be been being for on at by with as that this "
     "it its from which who whom what when where how why his her their he she they them you "
     "your our we i not no but if then than also more most some any all".split()
+    # Từ chức năng + động từ phổ biến tiếng Việt — KHÔNG lọc thì query Việt bị nhiễu (vd 'có gì
+    # đáng học' khớp nhầm trang chứa 'học/gì'). Lọc để BM25 + index-first bám từ NỘI DUNG.
+    + (
+        "và của có là các một những được người này đó cho khi nếu thì mà như cũng đã đang sẽ bị "
+        "bởi tại vì nên hay hoặc rồi nữa chỉ cả còn rất quá không chưa gì ai đâu nào sao vậy thế "
+        "ấy kia đây đấy mình bạn tôi ta họ nó cái con cách làm việc điều thứ nơi lúc cần muốn phải "
+        "biết thấy xem học tìm hiểu đến với để từ về theo trong ngoài trên dưới đi lại nhiều ít"
+    ).split()
 )
 
 
@@ -75,6 +83,85 @@ def load_persona(vault: str | Path) -> str:
     if not p.exists():
         return ""
     return load_note(p).body.strip()
+
+
+_PERSONA_PROMPT = """Bạn đang xây "HỒ SƠ CHỦ NHÂN" để một AI trợ lý nói/nghĩ/quyết định ĐÚNG CHẤT \
+người này — biến nó thành "bộ não thứ hai" CỦA HỌ, không phải một trợ lý xa lạ. Dựa trên BẰNG \
+CHỨNG: (a) hồ sơ hiện có, (b) các trang wiki CHÍNH HỌ biên soạn (lộ mối quan tâm & chuyên môn), \
+(c) ghi chú thô họ thu thập (lộ dự án & cách nghĩ). Viết hồ sơ TIẾNG VIỆT, markdown, theo đúng các \
+mục dưới. CHỈ dựa trên bằng chứng; mục nào là suy đoán thì ghi '(suy luận)'. Giữ điều người dùng \
+đã tự khẳng định. KHÔNG bịa tên/sự kiện/số liệu.
+
+# Hồ sơ chủ nhân — "AI của tôi"
+
+## Lĩnh vực quan tâm & chuyên môn
+<mảng họ quan tâm/giỏi — suy từ chủ đề trang wiki họ soạn nhiều nhất>
+
+## Giá trị & ưu tiên
+<điều họ coi trọng khi chọn giải pháp (vd chi phí, đơn giản, kiểm chứng bằng số liệu)>
+
+## Lối tư duy & cách ra quyết định
+<cách họ tiếp cận vấn đề — suy từ ghi chú/quyết định>
+
+## Phong cách trả lời mong muốn
+<ngôn ngữ, độ dài, mức kỹ thuật — GIỮ nguyên nếu họ đã ghi rõ>
+
+## Dự án & mục tiêu hiện tại
+<đang làm gì — suy từ note gần đây>
+
+--- HỒ SƠ HIỆN CÓ ---
+{existing}
+
+--- TRANG WIKI HỌ ĐÃ SOẠN (mối quan tâm / chuyên môn) ---
+{pages}
+
+--- GHI CHÚ THÔ GẦN ĐÂY (dự án / cách nghĩ) ---
+{inbox}
+"""
+
+
+def build_persona(vault: str | Path, *, page_limit: int = 150, inbox_limit: int = 40) -> dict:
+    """Tổng hợp HỒ SƠ CHỦ NHÂN từ CHÍNH vault → `_meta/_Persona.md` (để AI 'trở thành' người dùng).
+
+    Gom bằng chứng: trang wiki họ biên soạn (mối quan tâm/chuyên môn) + note thô gần đây (dự án/cách
+    nghĩ) + hồ sơ hiện có → LLM suy hồ sơ grounded (đánh dấu '(suy luận)'). status=draft để duyệt;
+    load_persona tiêm nó vào MỌI câu trả lời. Cần LLM. Trả {action, path, pages_seen, inbox_seen}.
+    """
+    from . import llm
+
+    existing = load_persona(vault) or "(chưa có)"
+    pages = page_digest(vault, limit=page_limit)
+    pages_txt = "\n".join(
+        f"- {p['title']} ({p['type']}): {p['summary']}" for p in pages
+    ) or "(trống)"
+    raws = sorted(
+        all_notes_outside_wiki(vault), key=lambda n: n.path.stat().st_mtime, reverse=True
+    )[:inbox_limit]
+    inbox_txt = "\n".join(
+        f"- {n.title}: {_first_prose(n.body)[:120]}" for n in raws
+    ) or "(trống)"
+    body = _strip_leading_frontmatter(
+        llm.complete(
+            _PERSONA_PROMPT.format(existing=existing, pages=pages_txt, inbox=inbox_txt)
+        ).strip()
+    )
+    today = datetime.date.today().isoformat()
+    out = (
+        f"---\ntype: persona\nupdated: {today}\nstatus: draft\n---\n{body}\n\n---\n"
+        f"*Tự sinh từ vault {today} — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*\n"
+    )
+    pf = meta_dir(vault) / "_Persona.md"
+    pf.parent.mkdir(parents=True, exist_ok=True)
+    existed = pf.exists()
+    pf.write_text(out, encoding="utf-8")
+    log_event(
+        vault, "persona", "_Persona.md",
+        f"→ {'cập nhật' if existed else 'tạo'} từ {len(pages)} trang + {len(raws)} note",
+    )
+    return {
+        "action": "updated" if existed else "created", "path": str(pf),
+        "pages_seen": len(pages), "inbox_seen": len(raws),
+    }
 
 
 # ── log ───────────────────────────────────────────────────────────────────────
@@ -1398,14 +1485,20 @@ def query_context(
     đọc FULL PAGE chứ không phải snippet 200 ký tự (đúng pattern Karpathy LLM-Wiki).
     """
     q_terms = set(_tok(question))
-    # 1. Index-first: quét dòng catalog "[[Trang]] — summary" khớp từ khoá.
-    index_matches: list[str] = []
+    # 1. Index-first: xếp trang theo SỐ từ NỘI DUNG khớp dòng catalog (khớp nhiều = liên quan hơn)
+    # → tránh 1 từ chung kéo trang lạc lên đầu (q_terms đã bỏ stopword Việt/Anh).
+    scored: list[tuple[int, str]] = []
     ip = index_path(vault)
     if ip.exists():
         for line in ip.read_text(encoding="utf-8").splitlines():
             m = re.match(r"- \[\[([^\]|]+)", line.strip())
-            if m and q_terms & set(_tok(line)):
-                index_matches.append(m.group(1))
+            if not m:
+                continue
+            overlap = len(q_terms & set(_tok(line)))
+            if overlap:
+                scored.append((overlap, m.group(1)))
+    scored.sort(key=lambda x: x[0], reverse=True)
+    index_matches: list[str] = [t for _, t in scored]
     # 2. Hybrid search trên nội dung trang.
     hits = search(vault, question, k=k)
     hit_titles = [h.title for h in hits]

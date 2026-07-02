@@ -202,6 +202,25 @@ def _tok(text: str) -> list[str]:
     return [w for w in re.findall(r"\w+", text.lower()) if len(w) > 1 and w not in _STOP]
 
 
+# Recency prior: nửa đời 180 ngày → hôm nay=1.0, ~6 tháng≈0.5, rất cũ→~0. Prior NHẸ (weight nhỏ
+# ở search) nên KHÔNG lấn relevance — trang cũ mà đúng vẫn thắng trang mới mà lạc đề.
+_RECENCY_HALFLIFE_DAYS = 180.0
+
+
+def _page_age_days(p: Note, today: datetime.date) -> int:
+    """Số ngày kể từ `updated`. Không parse được → coi rất cũ (KHÔNG được thưởng recency)."""
+    try:
+        upd = datetime.date.fromisoformat(str(p.meta.get("updated", ""))[:10])
+        return max(0, (today - upd).days)
+    except (ValueError, TypeError):
+        return 10_000
+
+
+def _recency_score(age_days: int) -> float:
+    """[0,1] decay mượt theo tuổi trang (nửa đời `_RECENCY_HALFLIFE_DAYS`)."""
+    return 0.5 ** (age_days / _RECENCY_HALFLIFE_DAYS)
+
+
 @dataclass
 class SearchHit:
     title: str
@@ -227,9 +246,21 @@ def _page_vectors(vault: str | Path, pages: list[Note]) -> list[list[float]]:
 
 
 def search(
-    vault: str | Path, query: str, k: int = 5, *, use_vector: bool = True
+    vault: str | Path,
+    query: str,
+    k: int = 5,
+    *,
+    use_vector: bool = True,
+    title_weight: float = 0.20,
+    recency_weight: float = 0.10,
 ) -> list[SearchHit]:
-    """Hybrid BM25 + cosine trên trang wiki. Fallback BM25-only nếu embedding lỗi."""
+    """Hybrid BM25 + cosine trên trang wiki, + thưởng KHỚP-TIÊU-ĐỀ và prior RECENCY nhẹ.
+
+    Điểm = relevance (0.5·cosine + 0.5·BM25, chuẩn hoá [0,1])
+           + `title_weight`·(tỷ lệ từ query có trong tiêu đề)   ← tìm đúng "trang tên nó"
+           + `recency_weight`·recency([0,1], decay nửa đời 180d) ← ưu tiên mới, NHẸ.
+    Trang có 0 khớp chữ (bm25=cos=0) bị loại → recency KHÔNG bao giờ kéo trang lạc đề lên.
+    Fallback BM25-only nếu embedding lỗi."""
     pages = iter_wiki_pages(vault)
     if not pages:
         return []
@@ -269,19 +300,30 @@ def search(
         return [(x - lo) / (hi - lo) if hi > lo else 0.0 for x in xs]
 
     bn, cn = _norm(bm25), _norm(cos)
-    ranked = sorted(
-        range(n), key=lambda i: 0.5 * cn[i] + 0.5 * bn[i], reverse=True
-    )[:k]
+
+    # Precision: khớp TIÊU ĐỀ = tín hiệu "đúng trang" mạnh (tên concept). Tỷ lệ từ query (đã bỏ
+    # stopword) xuất hiện trong tiêu đề. title>0 ⟹ bm25>0 → không tự surface trang 0-liên-quan.
+    q_set = set(q_terms)
+    title_bonus = [
+        len(q_set & set(_tok(p.title))) / len(q_set) if q_set else 0.0 for p in pages
+    ]
+    today = datetime.date.today()
+    rec = [_recency_score(_page_age_days(p, today)) for p in pages]
+
+    def _final(i: int) -> float:
+        return 0.5 * cn[i] + 0.5 * bn[i] + title_weight * title_bonus[i] + recency_weight * rec[i]
+
+    ranked = sorted(range(n), key=_final, reverse=True)[:k]
     hits: list[SearchHit] = []
     for i in ranked:
         if bm25[i] == 0 and cos[i] == 0:
-            continue
+            continue                    # 0 khớp chữ → recency/title KHÔNG kéo trang lạc lên
         body = pages[i].body.strip().replace("\n", " ")
         hits.append(
             SearchHit(
                 title=pages[i].title,
                 path=str(pages[i].path),
-                score=round(0.5 * cn[i] + 0.5 * bn[i], 4),
+                score=round(_final(i), 4),
                 snippet=body[:200],
             )
         )
@@ -1496,7 +1538,10 @@ def query_context(
     q_terms = set(_tok(question))
     # 1. Index-first: xếp trang theo SỐ từ NỘI DUNG khớp dòng catalog (khớp nhiều = liên quan hơn)
     # → tránh 1 từ chung kéo trang lạc lên đầu (q_terms đã bỏ stopword Việt/Anh).
-    scored: list[tuple[int, str]] = []
+    # Tie-break: cùng số khớp thì trang MỚI hơn nhỉnh trước (recency nhẹ, không lấn số-khớp).
+    today = datetime.date.today()
+    ages = {p.title: _page_age_days(p, today) for p in iter_wiki_pages(vault)}
+    scored: list[tuple[int, float, str]] = []
     ip = index_path(vault)
     if ip.exists():
         for line in ip.read_text(encoding="utf-8").splitlines():
@@ -1505,9 +1550,10 @@ def query_context(
                 continue
             overlap = len(q_terms & set(_tok(line)))
             if overlap:
-                scored.append((overlap, m.group(1)))
-    scored.sort(key=lambda x: x[0], reverse=True)
-    index_matches: list[str] = [t for _, t in scored]
+                title = m.group(1)
+                scored.append((overlap, _recency_score(ages.get(title, 10_000)), title))
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    index_matches: list[str] = [t for *_, t in scored]
     # 2. Hybrid search trên nội dung trang.
     hits = search(vault, question, k=k)
     hit_titles = [h.title for h in hits]
@@ -1537,7 +1583,13 @@ def query_context(
     }
 
 
-_ANSWER_TEMPLATE = """Dựa CHỈ trên các trang wiki dưới đây, trả lời câu hỏi bằng TIẾNG VIỆT theo \
+# ── Thư viện MẪU BÁO CÁO (report templates) ───────────────────────────────────
+# Mỗi mẫu tối ưu cho 1 loại câu hỏi. Nguyên tắc chung (rút từ BLUF/kim-tự-tháp/inverted-pyramid):
+#   kết luận TRƯỚC (TL;DR) → chi tiết → trích nguồn [[...]] từng ý → độ tin cậy & khoảng trống.
+# Tất cả nhận đúng 2 chỗ điền: {question} và {src}.
+
+# 1) qa — hỏi–đáp thường (mặc định).
+_TEMPLATE_QA = """Dựa CHỈ trên các trang wiki dưới đây, trả lời câu hỏi bằng TIẾNG VIỆT theo \
 ĐÚNG khuôn mẫu sau (giữ nguyên các tiêu đề ##). Mục tiêu: minh bạch, trích đủ nguồn, nhiều thông \
 tin, dễ theo dõi. KHÔNG bịa — thiếu thì nói rõ.
 
@@ -1562,17 +1614,221 @@ sau ý đó. Đi từ ý quan trọng nhất xuống. Có số liệu/tên riên
 {src}
 """
 
+# 2) news — tổng hợp tin công nghệ gần đây (bản tin). Ưu tiên MỚI, gom chủ đề, nêu "vì sao".
+_TEMPLATE_NEWS = """Dựa CHỈ trên các tin/trang dưới đây, viết BẢN TIN TỔNG HỢP bằng TIẾNG VIỆT \
+theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Ưu tiên tin MỚI, gom theo chủ đề, mỗi mục nêu "có gì mới" \
++ "vì sao quan trọng". CHỈ thông tin — KHÔNG bịa, KHÔNG gợi ý ý tưởng kinh doanh. Thiếu thì nói rõ.
 
-def answer(vault: str | Path, question: str, k: int = 8) -> dict:
-    """Khép vòng query: truy hồi (index-first) → LLM tổng hợp theo MẪU trả lời chuẩn.
+**TL;DR:** <2–3 câu bức tranh chung của giai đoạn: chủ đề nào đang nóng nhất>
 
-    Mẫu: TL;DR → Trả lời chi tiết (trích nguồn từng ý) → Nguồn đã dùng → Độ tin cậy & khoảng trống
-    → minh bạch + dễ theo dõi. Tiêm persona ('AI của [Tên]'). LLM lỗi/không cấu hình → trả pages.
+## 🔥 Điểm nóng
+<3–6 tin đáng chú ý nhất. MỖI tin 1 dòng:
+- **<Tiêu đề tin>** — <có gì mới, 1 câu>. *Vì sao quan trọng:* <1 câu>. [[nguồn]] · <ngày nếu có>>
+
+## 📈 Xu hướng nổi lên
+<Gom tin cùng hướng thành 2–4 cụm chủ đề; mỗi cụm 1–2 câu nối các tin lại
+→ thấy "dòng chảy". [[nguồn]]>
+
+## 👀 Đáng theo dõi
+<Điều còn mở / sắp tới / tín hiệu yếu cần để mắt tiếp>
+
+## Nguồn đã dùng
+<Mỗi nguồn 1 dòng: - [[Tên]] — tin gì>
+
+# Chủ đề / phạm vi cần tổng hợp
+{question}
+
+# Tin & trang liên quan
+{src}
+"""
+
+# 3) deepdive — đào sâu 1 vấn đề (báo cáo nghiên cứu). Nhiều góc nhìn, đánh đổi, khoảng trống.
+_TEMPLATE_DEEPDIVE = """Dựa CHỈ trên các trang wiki dưới đây, viết BÁO CÁO ĐÀO SÂU bằng TIẾNG VIỆT \
+theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Mục tiêu: hiểu thấu đáo, nhiều góc nhìn, trích đủ nguồn TỪNG \
+ý. KHÔNG bịa; thiếu thì nói rõ ở "Khoảng trống".
+
+**TL;DR:** <2–3 câu chốt hiểu biết cốt lõi>
+
+## Bối cảnh & vì sao quan trọng
+<Vấn đề là gì, nằm trong bức tranh nào, vì sao đáng đào sâu. [[nguồn]]>
+
+## Phân tích chi tiết
+<Chia 3–5 khía cạnh/tiểu mục. MỖI ý gắn [[nguồn]] ngay sau. Có số liệu/tên riêng thì nêu.>
+
+## Góc nhìn & đánh đổi
+<Các quan điểm khác nhau, ưu/nhược, đánh đổi. Wiki có ⚠️ mâu thuẫn → nêu rõ cả 2 phía. [[nguồn]]>
+
+## Kết luận & hàm ý
+<Rút ra gì, ảnh hưởng thế nào, ứng dụng ra sao>
+
+## Câu hỏi mở & khoảng trống
+- ❓ Wiki chưa trả lời: <...>
+- 🔬 Đáng nghiên cứu tiếp: <...>
+
+## Nguồn & độ tin cậy
+<Mỗi trang 1 dòng: - [[Tên]] — cho biết gì (coverage: <nhãn>). Nêu rõ trang draft/unsourced.>
+
+# Câu hỏi
+{question}
+
+# Trang wiki liên quan
+{src}
+"""
+
+# 4) daily — báo cáo công việc hằng ngày. Dựa nhật ký log.md + trang mới. Thực tế, không bịa việc.
+_TEMPLATE_DAILY = """Dựa trên NHẬT KÝ HOẠT ĐỘNG + trang wiki dưới đây, viết BÁO CÁO CÔNG VIỆC bằng \
+TIẾNG VIỆT theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Ngắn gọn, thực tế, ĐÚNG việc đã ghi lại — KHÔNG \
+bịa việc không có bằng chứng trong nhật ký/nguồn.
+
+**Tóm tắt:** <1–2 câu: kỳ này xoay quanh gì>
+
+## ✅ Đã làm
+<Bullet các việc hoàn thành CÓ bằng chứng trong log/nguồn. [[nguồn]] nếu có>
+
+## 🔄 Đang làm / dang dở
+<Việc đang tiến hành, note mới thêm nhưng chưa tổng hợp xong>
+
+## ⛔ Vướng mắc & câu hỏi mở
+<Điều bị chặn, chưa rõ, hoặc ⚠️ mâu thuẫn chưa giải quyết>
+
+## ⏭️ Kế tiếp
+<Việc nên làm tiếp / nguồn bị bỏ quên cần xử lý>
+
+## 🧠 Quyết định & ghi chú
+<Quyết định đã chốt, insight đáng nhớ trong kỳ>
+
+# Yêu cầu / phạm vi báo cáo
+{question}
+
+# Nhật ký hoạt động & trang liên quan
+{src}
+"""
+
+# 5) compare — so sánh 2+ thứ. Có bảng, công bằng, khuyến nghị theo ngữ cảnh.
+_TEMPLATE_COMPARE = """Dựa CHỈ trên các trang wiki dưới đây, viết BẢN SO SÁNH bằng TIẾNG VIỆT theo \
+ĐÚNG khuôn mẫu (giữ tiêu đề ##). Công bằng, có bằng chứng, trích nguồn. KHÔNG bịa.
+
+**TL;DR:** <1–2 câu: khác biệt cốt lõi + nên chọn cái nào khi nào>
+
+## Bảng so sánh
+| Tiêu chí | <A> | <B> |
+|---|---|---|
+| <tiêu chí 1> | ... | ... |
+| <tiêu chí 2> | ... | ... |
+<đủ các tiêu chí quan trọng; ô nào wiki không có → ghi "chưa rõ">
+
+## Khác biệt then chốt
+<2–4 điểm khác biệt quan trọng nhất, mỗi điểm gắn [[nguồn]]>
+
+## Nên chọn cái nào & khi nào
+<Khuyến nghị theo ngữ cảnh: A hợp khi..., B hợp khi...>
+
+## Nguồn & khoảng trống
+<Nguồn đã dùng + tiêu chí wiki CHƯA phủ được>
+
+# Câu hỏi
+{question}
+
+# Trang wiki liên quan
+{src}
+"""
+
+# 6) decision — khuyến nghị quyết định. Nêu rõ đánh đổi, rủi ro, điều kiện xem lại.
+_TEMPLATE_DECISION = """Dựa CHỈ trên các trang wiki dưới đây, viết BẢN KHUYẾN NGHỊ QUYẾT ĐỊNH bằng \
+TIẾNG VIỆT theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Thẳng thắn, nêu rõ đánh đổi & rủi ro. KHÔNG bịa.
+
+**Khuyến nghị:** <1–2 câu: nên làm gì + mức độ chắc chắn>
+
+## Bối cảnh & điều cần quyết
+<Đang quyết cái gì, ràng buộc nào (chi phí / đơn giản / thời gian...). [[nguồn]]>
+
+## Lựa chọn & đánh đổi
+<Mỗi phương án: ưu / nhược / chi phí. [[nguồn]]>
+
+## Khuyến nghị & lý do
+<Chọn gì, VÌ SAO, hợp với giá trị/ràng buộc nào>
+
+## Rủi ro & điều kiện đảo ngược
+<Rủi ro chính; khi nào NÊN xem lại quyết định này>
+
+## Nguồn & độ tin cậy
+<Nguồn đã dùng + khoảng trống>
+
+# Câu hỏi
+{question}
+
+# Trang wiki liên quan
+{src}
+"""
+
+_ANSWER_TEMPLATE = _TEMPLATE_QA          # tương thích ngược: mẫu mặc định
+
+_REPORT_TEMPLATES: dict[str, str] = {
+    "qa": _TEMPLATE_QA,
+    "news": _TEMPLATE_NEWS,
+    "deepdive": _TEMPLATE_DEEPDIVE,
+    "daily": _TEMPLATE_DAILY,
+    "compare": _TEMPLATE_COMPARE,
+    "decision": _TEMPLATE_DECISION,
+}
+
+# Auto-detect mẫu từ câu hỏi. Thứ tự QUAN TRỌNG: cụm hẹp (news/daily/compare/decision) xét TRƯỚC
+# 'deepdive' (rộng), 'qa' là fallback cuối. Từ khoá bọc dấu cách 2 đầu → khớp cả câu.
+_MODE_HINTS: dict[str, tuple[str, ...]] = {
+    "news": ("tin tức", "gần đây", "tuần này", "tuần qua", "mới nhất", "cập nhật", "có gì mới",
+             "radar", "điểm tin", "bản tin", "tổng hợp tin", "diễn biến"),
+    "daily": ("báo cáo công việc", "báo cáo ngày", "hôm nay", "hằng ngày", "hàng ngày",
+              "đã làm gì", "standup", "nhật ký", "tiến độ", "báo cáo tuần"),
+    "compare": ("so sánh", " vs ", " vs.", "khác nhau", "khác gì", "đối chiếu", "hơn kém",
+                "cái nào tốt", "nên dùng cái nào"),
+    "decision": ("có nên", "nên chọn", "nên dùng", "quyết định", "khuyến nghị", "lựa chọn nào",
+                 "chọn cái nào", "có đáng"),
+    "deepdive": ("đào sâu", "phân tích", "vì sao", "tại sao", "giải thích kỹ", "chuyên sâu",
+                 "cơ chế", "bản chất", "nghiên cứu về", "hiểu sâu"),
+}
+
+
+def detect_mode(question: str) -> str:
+    """Đoán loại báo cáo từ câu hỏi (news/daily/compare/decision/deepdive); mặc định 'qa'."""
+    q = f" {question.lower()} "
+    for mode, hints in _MODE_HINTS.items():
+        if any(h in q for h in hints):
+            return mode
+    return "qa"
+
+
+def _recent_activity_block(vault: str | Path, *, log_n: int = 15, pages_n: int = 8) -> str:
+    """Khối 'hoạt động gần đây' cho daily/news: log.md mới nhất + trang mới cập nhật nhất."""
+    lines: list[str] = []
+    heads = recent_log(vault, n=log_n)
+    if heads:
+        lines.append("## Nhật ký gần đây (log.md)")
+        lines.extend(heads)
+    today = datetime.date.today()
+    fresh = sorted(iter_wiki_pages(vault), key=lambda p: _page_age_days(p, today))[:pages_n]
+    if fresh:
+        lines.append("\n## Trang mới cập nhật nhất")
+        lines += [f"- [[{p.title}]] (updated {p.meta.get('updated', '?')})" for p in fresh]
+    return "\n".join(lines)
+
+
+def answer(vault: str | Path, question: str, k: int = 8, *, mode: str = "auto") -> dict:
+    """Khép vòng query: truy hồi (index-first) → LLM tổng hợp theo MẪU BÁO CÁO phù hợp.
+
+    `mode`: 'auto' (đoán từ câu hỏi) | qa | news | deepdive | daily | compare | decision.
+    Mọi mẫu: kết luận TRƯỚC → chi tiết (trích nguồn [[...]] từng ý) → độ tin & khoảng trống.
+    daily/news được BỔ SUNG khối 'hoạt động gần đây' (log.md + trang mới). Tiêm persona.
+    LLM lỗi/không cấu hình → trả pages (kèm `mode` đã chọn).
     """
+    if mode == "auto":
+        mode = detect_mode(question)
+    template = _REPORT_TEMPLATES.get(mode, _TEMPLATE_QA)
+
     res = query_context(vault, question, k=k, full_body=True)
     pages = res["pages"]
-    if not pages:
-        return {"answer": None, "pages": [], "found": False}
+    activity = _recent_activity_block(vault) if mode in ("daily", "news") else ""
+    if not pages and not activity:
+        return {"answer": None, "pages": [], "found": False, "mode": mode}
 
     from . import llm
 
@@ -1585,15 +1841,17 @@ def answer(vault: str | Path, question: str, k: int = 8) -> dict:
         return f"## {p['title']}{tag}\n{p.get('body') or p['snippet']}"
 
     src = "\n\n".join(_hdr(p) for p in pages)
+    if activity:
+        src = f"{activity}\n\n{src}" if src else activity
     prompt = (
         (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
-        + _ANSWER_TEMPLATE.format(question=question, src=src)
+        + template.format(question=question, src=src)
     )
     try:
         ans = llm.complete(prompt).strip()
     except Exception as e:  # noqa: BLE001 — không có LLM → fallback trả pages
-        return {"answer": None, "pages": pages, "found": True, "error": str(e)}
-    return {"answer": ans, "pages": pages, "found": True}
+        return {"answer": None, "pages": pages, "found": True, "error": str(e), "mode": mode}
+    return {"answer": ans, "pages": pages, "found": True, "mode": mode}
 
 
 def all_notes_outside_wiki(vault: str | Path) -> list[Note]:

@@ -86,6 +86,78 @@ def test_search_bm25(tmp_path: Path):
     assert hits[0].title == "GraphRAG"
 
 
+def test_search_title_boost_prefers_named_page(tmp_path: Path):
+    # Cùng thân bài, trang có TÊN = khái niệm phải xếp trên (thưởng khớp-tiêu-đề → tìm đúng trang).
+    body = "Đây là công cụ lưu embedding để tìm kiếm ngữ nghĩa, dùng vector database."
+    _page(tmp_path, "Vector Database", body)      # tên = đúng khái niệm cần tìm
+    _page(tmp_path, "Ghi chú của tôi", body)       # cùng thân bài, tên không khớp
+    hits = wiki.search(tmp_path, "vector database", k=5, use_vector=False)
+    assert hits[0].title == "Vector Database"
+
+
+def test_search_recency_prior_is_mild(tmp_path: Path):
+    # Hai trang liên quan NGANG nhau (cùng thân bài) → trang cập nhật MỚI hơn xếp trên.
+    _page(tmp_path, "RAG bản cũ", "Kỹ thuật retrieval augmented generation.", updated="2025-01-01")
+    _page(tmp_path, "RAG bản mới", "Kỹ thuật retrieval augmented generation.", updated="2026-07-01")
+    hits = wiki.search(tmp_path, "retrieval augmented generation", k=5, use_vector=False)
+    assert hits[0].title == "RAG bản mới"
+
+
+def test_search_recency_does_not_override_relevance(tmp_path: Path):
+    # "Đừng ưu tiên quá": trang CŨ nhưng đúng hơn hẳn vẫn thắng trang MỚI chỉ hơi liên quan.
+    _page(tmp_path, "GraphRAG chi tiết",
+          "GraphRAG kết hợp knowledge graph và retrieval generation, đồ thị tri thức.",
+          updated="2025-01-01")
+    _page(tmp_path, "Tin mới", "Một mẩu tin có nhắc graph một lần.", updated="2026-07-01")
+    hits = wiki.search(tmp_path, "graphrag knowledge graph retrieval", k=5, use_vector=False)
+    assert hits[0].title == "GraphRAG chi tiết"
+
+
+def test_detect_mode_routes_questions():
+    # Câu hỏi → đúng mẫu báo cáo. Cụm hẹp xét trước 'deepdive'; còn lại là 'qa'.
+    assert wiki.detect_mode("Tổng hợp tin tức AI tuần này") == "news"
+    assert wiki.detect_mode("Báo cáo công việc hôm nay của tôi") == "daily"
+    assert wiki.detect_mode("So sánh GraphRAG vs vector search") == "compare"
+    assert wiki.detect_mode("Có nên dùng Neo4j cho dự án này?") == "decision"
+    assert wiki.detect_mode("Phân tích sâu cơ chế của RAG") == "deepdive"
+    assert wiki.detect_mode("Định nghĩa RAG") == "qa"
+
+
+def test_answer_uses_mode_specific_template(tmp_path: Path, monkeypatch):
+    # answer('auto') phải chọn ĐÚNG mẫu theo câu hỏi và nhồi mẫu đó vào prompt LLM.
+    _page(tmp_path, "GraphRAG", "GraphRAG kết hợp knowledge graph và retrieval.")
+    import secondbrain.llm as llm
+    captured = {}
+
+    def fake(prompt):
+        captured["p"] = prompt
+        return "OK"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.answer(tmp_path, "Phân tích sâu GraphRAG", mode="auto")
+    assert res["mode"] == "deepdive"
+    assert "BÁO CÁO ĐÀO SÂU" in captured["p"]           # đúng mẫu deepdive
+    assert "Góc nhìn & đánh đổi" in captured["p"]
+
+
+def test_answer_daily_injects_recent_activity(tmp_path: Path, monkeypatch):
+    # Mẫu 'daily' bổ sung khối hoạt động gần đây (log.md + trang mới) vào ngữ cảnh.
+    _page(tmp_path, "Dự án X", "Ghi chú dự án.")
+    wiki.log_event(tmp_path, "ingest", "Dự án X", "→ created")     # sinh log.md
+    import secondbrain.llm as llm
+    captured = {}
+
+    def fake(prompt):
+        captured["p"] = prompt
+        return "OK"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.answer(tmp_path, "Báo cáo công việc hôm nay", mode="daily")
+    assert res["mode"] == "daily"
+    assert "BÁO CÁO CÔNG VIỆC" in captured["p"]
+    assert "Nhật ký gần đây" in captured["p"] and "Dự án X" in captured["p"]
+
+
 def test_rebuild_index(tmp_path: Path):
     _page(tmp_path, "GraphRAG", "Synthesis page.", source_count=3)
     text = wiki.rebuild_index(tmp_path)

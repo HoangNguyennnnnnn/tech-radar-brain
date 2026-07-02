@@ -2,7 +2,14 @@
   "mcpServers": {
     "secondbrain": {
       "type": "stdio",
-      "command": "C:\\Users\\admin\\.local\\bin\\sb-mcp.exe"
+      "command": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\uv.exe",
+      "args": ["run", "--directory", "c:/Users/admin/Desktop/Intern/Second_Brain", "sb-mcp"]
+    },
+    "tech-radar": {
+      "type": "stdio",
+      "command": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\uv.exe",
+      "args": ["run", "--directory", "c:/Users/admin/Desktop/Intern/Second_Brain", "sb-mcp"],
+      "env": { "SB_VAULT_PATH": "c:/Users/admin/Desktop/Intern/Second_Brain/radar-vault" }
     }
   }
 }

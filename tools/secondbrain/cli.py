@@ -388,16 +388,25 @@ def wiki_query(
 def wiki_ask(
     question: str = typer.Argument(..., help="Câu hỏi"),
     k: int = typer.Option(8, "--k", help="Số trang đưa vào tổng hợp (rộng để trả lời đầy đủ)"),
+    mode: str = typer.Option(
+        "auto", "--mode",
+        help="Mẫu báo cáo: auto|qa|news|deepdive|daily|compare|decision (auto=đoán từ câu hỏi)",
+    ),
     save: str = typer.Option("", "--save", help="Lưu câu trả lời thành trang wiki tên này"),
 ) -> None:
-    """Khép vòng query: truy hồi + LLM tổng hợp câu trả lời kèm trích nguồn (cần LLM)."""
+    """Khép vòng query: truy hồi + LLM tổng hợp theo MẪU BÁO CÁO phù hợp, kèm trích nguồn (cần LLM).
+
+    Mẫu: auto (đoán) · qa (hỏi–đáp) · news (bản tin) · deepdive (đào sâu) · daily (báo cáo ngày) ·
+    compare (so sánh) · decision (khuyến nghị quyết định).
+    """
     from . import wiki
 
     vault = get_settings().vault_path
-    res = wiki.answer(vault, question, k=k)
+    res = wiki.answer(vault, question, k=k, mode=mode)
     if not res["found"]:
         console.print("[yellow]Wiki chưa có trang liên quan. Ingest thêm nguồn trước.[/]")
         return
+    console.print(f"[dim]mẫu: {res.get('mode', mode)}[/]")
     if res.get("answer"):
         console.print(res["answer"])
         if save:

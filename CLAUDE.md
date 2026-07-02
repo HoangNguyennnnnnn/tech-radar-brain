@@ -30,7 +30,7 @@ tools/secondbrain/   # import là `secondbrain`
   office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
-tests/  150 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; retrieval lọc stopword Việt + persona tự sinh từ vault; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay/term-trends; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
+tests/  157 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; retrieval lọc stopword Việt + thưởng khớp-tiêu-đề + recency prior (mild, không lấn relevance); mẫu báo cáo auto-detect (news/deepdive/daily/compare/decision) + nhồi log.md cho daily; persona tự sinh từ vault; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay/term-trends; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
 ```
 Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · fastembed (search/link) · pytest/ruff. **0 Neo4j, 0 vector DB** — index.md + hybrid search đủ ở quy mô vừa.
 
@@ -51,8 +51,8 @@ uv run sb radar brief                # (cũ) Gemini gộp tin gần đây → 1 
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki ingest <note> --verify  # WiCER: probe→pin fact mất→recompile (≤2 vòng, chống mất fact; tốn thêm token)
 uv run sb wiki query "<câu hỏi>"     # index-first hybrid search → trang liên quan (k=8, tìm rộng)
-uv run sb wiki ask "<câu hỏi>"       # truy hồi (k=8) + LLM trả lời theo MẪU: TL;DR → chi tiết (trích nguồn từng ý) → nguồn đã dùng → độ tin cậy & khoảng trống (cần LLM)
-uv run sb wiki search "<từ khoá>"    # BM25 + cosine trên _Wiki (tokenizer lọc stopword Việt+Anh → chính xác cho query tiếng Việt)
+uv run sb wiki ask "<câu hỏi>" [--mode auto|qa|news|deepdive|daily|compare|decision]  # truy hồi (k=8) + LLM trả lời theo MẪU BÁO CÁO phù hợp (auto=đoán từ câu hỏi): qa (TL;DR→chi tiết→nguồn→độ tin) · news (bản tin: điểm nóng/xu hướng) · deepdive (đào sâu: góc nhìn/đánh đổi/khoảng trống) · daily (báo cáo ngày, tự nhồi log.md+trang mới) · compare (bảng so sánh) · decision (khuyến nghị+rủi ro). Mọi mẫu trích nguồn [[...]] từng ý (cần LLM)
+uv run sb wiki search "<từ khoá>"    # BM25 + cosine trên _Wiki + thưởng KHỚP-TIÊU-ĐỀ (tìm đúng "trang tên nó") + prior RECENCY nhẹ (mới hơn nhỉnh, KHÔNG lấn relevance); tokenizer lọc stopword Việt+Anh → chính xác cho query tiếng Việt
 uv run sb wiki persona               # tổng hợp HỒ SƠ CHỦ NHÂN từ chính vault (trang + note thô) → _meta/_Persona.md; load_persona tiêm vào mọi câu trả lời → AI 'trở thành' bạn (cần LLM; --show để xem)
 uv run sb wiki index                 # sinh lại _Wiki/_meta/index.md
 uv run sb wiki dream                 # Nightly Dreaming: weak-tie (giống nhưng chưa nối) + nguồn quên + coverage (0 LLM)

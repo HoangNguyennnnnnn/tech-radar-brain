@@ -518,6 +518,9 @@ def wiki_dream(
 @wiki_app.command("persona")
 def wiki_persona(
     show: bool = typer.Option(False, "--show", help="Chỉ in hồ sơ hiện có, không build lại"),
+    if_draft: bool = typer.Option(
+        False, "--if-draft", help="Chỉ build khi _Persona.md còn draft (đừng đè bản đã chốt tay)"
+    ),
 ) -> None:
     """Tổng hợp HỒ SƠ CHỦ NHÂN từ vault → _Persona.md để AI 'trở thành' bạn (cần LLM)."""
     from . import wiki
@@ -527,7 +530,10 @@ def wiki_persona(
         console.print(wiki.load_persona(vault) or "[yellow]Chưa có _Persona.md.[/]")
         return
     with console.status("Đang tổng hợp hồ sơ chủ nhân từ vault (LLM)..."):
-        res = wiki.build_persona(vault)
+        res = wiki.build_persona(vault, only_if_draft=if_draft)
+    if res["action"] == "skipped":
+        console.print(f"[dim]Bỏ qua: {res['reason']} — bản đã chốt tay, không đè.[/]")
+        return
     console.print(
         f"[green]✓ {res['action']} _Persona.md[/] "
         f"(từ {res['pages_seen']} trang + {res['inbox_seen']} note thô)"

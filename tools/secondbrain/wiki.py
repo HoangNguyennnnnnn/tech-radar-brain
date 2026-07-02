@@ -120,15 +120,25 @@ mục dưới. CHỈ dựa trên bằng chứng; mục nào là suy đoán thì 
 """
 
 
-def build_persona(vault: str | Path, *, page_limit: int = 150, inbox_limit: int = 40) -> dict:
+def build_persona(
+    vault: str | Path, *, page_limit: int = 150, inbox_limit: int = 40, only_if_draft: bool = False,
+) -> dict:
     """Tổng hợp HỒ SƠ CHỦ NHÂN từ CHÍNH vault → `_meta/_Persona.md` (để AI 'trở thành' người dùng).
 
     Gom bằng chứng: trang wiki họ biên soạn (mối quan tâm/chuyên môn) + note thô gần đây (dự án/cách
     nghĩ) + hồ sơ hiện có → LLM suy hồ sơ grounded (đánh dấu '(suy luận)'). status=draft để duyệt;
     load_persona tiêm nó vào MỌI câu trả lời. Cần LLM. Trả {action, path, pages_seen, inbox_seen}.
+
+    ``only_if_draft``: chỉ build lại khi _Persona.md còn ``status: draft`` (chưa chốt) — để bản tự
+    cập nhật ở nightly KHÔNG đè bản người dùng đã sửa & khoá (đặt status khác 'draft' để đóng băng).
     """
     from . import llm
 
+    pf = meta_dir(vault) / "_Persona.md"
+    if only_if_draft and pf.exists():
+        status = str(load_note(pf).meta.get("status", "draft")).lower()
+        if status not in ("", "draft"):     # người dùng đã chốt tay → tôn trọng, không đè
+            return {"action": "skipped", "path": str(pf), "reason": f"status={status}"}
     existing = load_persona(vault) or "(chưa có)"
     pages = page_digest(vault, limit=page_limit)
     pages_txt = "\n".join(
@@ -150,7 +160,6 @@ def build_persona(vault: str | Path, *, page_limit: int = 150, inbox_limit: int 
         f"---\ntype: persona\nupdated: {today}\nstatus: draft\n---\n{body}\n\n---\n"
         f"*Tự sinh từ vault {today} — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*\n"
     )
-    pf = meta_dir(vault) / "_Persona.md"
     pf.parent.mkdir(parents=True, exist_ok=True)
     existed = pf.exists()
     pf.write_text(out, encoding="utf-8")

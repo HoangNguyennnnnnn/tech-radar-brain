@@ -55,9 +55,17 @@ jobs:
           uv run sb wiki dream --out "docs/nightly/$(date +%Y-%m-%d).md"
           uv run sb wiki lint >> "docs/nightly/$(date +%Y-%m-%d).md" || true
           uv run sb wiki index
-          # Muốn tự tổng hợp inbox vào wiki cá nhân (cần LLM/quota) thì mở 2 dòng dưới:
-          # SB_LLM_MODEL=gemini/gemini-3.5-flash GEMINI_API_KEY=${{ secrets.GEMINI_API_KEY }} \
-          #   uv run sb wiki ingest --folder 00_Inbox
+
+      - name: Persona TỰ CẬP NHẬT (Chủ nhật hằng tuần, chỉ khi còn draft)
+        env:
+          SB_VAULT_PATH: vault
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SB_LLM_MODEL: gemini/gemini-3.5-flash
+          SB_LLM_FALLBACK: gemini/gemini-3.1-flash-lite,gemini/gemini-2.5-flash,gemini/gemini-2.5-flash-lite
+        run: |
+          # AI tự cập nhật "chân dung" chủ nhân từ vault đang lớn dần (1 lệnh LLM/tuần, Chủ nhật).
+          # --if-draft: KHÔNG đè nếu bạn đã sửa tay & đổi status ≠ draft (chốt tay = status: evergreen).
+          if [ "$(date +%u)" = "7" ]; then uv run sb wiki persona --if-draft || true; fi
 
       - name: Commit thay đổi cả 2 vault
         run: |

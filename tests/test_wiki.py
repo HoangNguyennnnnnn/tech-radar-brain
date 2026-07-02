@@ -60,6 +60,24 @@ def test_build_persona_synthesizes_from_vault(tmp_path: Path, monkeypatch):
     assert "GraphRAG" in captured["p"] and "markdown" in captured["p"]  # bằng chứng vault → prompt
 
 
+def test_build_persona_only_if_draft_respects_finalized(tmp_path: Path, monkeypatch):
+    # Người dùng chốt tay (status != draft) → auto-update nightly KHÔNG đè.
+    meta = tmp_path / "_Wiki" / "_meta"
+    meta.mkdir(parents=True, exist_ok=True)
+    (meta / "_Persona.md").write_text(
+        "---\ntype: persona\nstatus: evergreen\n---\n# Hồ sơ chốt tay\n", encoding="utf-8"
+    )
+    import secondbrain.llm as llm
+
+    def boom(_):
+        raise AssertionError("KHÔNG được gọi LLM khi persona đã chốt")
+
+    monkeypatch.setattr(llm, "complete", boom)
+    res = wiki.build_persona(tmp_path, only_if_draft=True)
+    assert res["action"] == "skipped"
+    assert "chốt tay" in wiki.load_persona(tmp_path)               # giữ nguyên bản người dùng
+
+
 def test_search_bm25(tmp_path: Path):
     _page(tmp_path, "GraphRAG", "GraphRAG combines knowledge graph and retrieval generation.")
     _page(tmp_path, "PageRank", "PageRank ranks pages by link importance for search engines.")

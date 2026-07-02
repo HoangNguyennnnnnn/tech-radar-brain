@@ -1614,26 +1614,34 @@ sau ý đó. Đi từ ý quan trọng nhất xuống. Có số liệu/tên riên
 {src}
 """
 
-# 2) news — tổng hợp tin công nghệ gần đây (bản tin). Ưu tiên MỚI, gom chủ đề, nêu "vì sao".
+# 2) news — tổng hợp tin công nghệ gần đây (bản tin, dạng BẢNG). Ưu tiên MỚI, gom chủ đề.
 _TEMPLATE_NEWS = """Dựa CHỈ trên các tin/trang dưới đây, viết BẢN TIN TỔNG HỢP bằng TIẾNG VIỆT \
-theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Ưu tiên tin MỚI, gom theo chủ đề, mỗi mục nêu "có gì mới" \
-+ "vì sao quan trọng". CHỈ thông tin — KHÔNG bịa, KHÔNG gợi ý ý tưởng kinh doanh. Thiếu thì nói rõ.
+theo ĐÚNG khuôn mẫu (giữ nguyên tiêu đề ## và cấu trúc BẢNG). Ưu tiên tin MỚI, gom theo chủ đề. \
+CHỈ thông tin — KHÔNG bịa, KHÔNG gợi ý ý tưởng kinh doanh. Ô nào thiếu → ghi "chưa rõ".
 
-**TL;DR:** <2–3 câu bức tranh chung của giai đoạn: chủ đề nào đang nóng nhất>
+> [!tldr] Bức tranh chung
+> <2–3 câu: chủ đề nào đang nóng nhất giai đoạn này>
 
 ## 🔥 Điểm nóng
-<3–6 tin đáng chú ý nhất. MỖI tin 1 dòng:
-- **<Tiêu đề tin>** — <có gì mới, 1 câu>. *Vì sao quan trọng:* <1 câu>. [[nguồn]] · <ngày nếu có>>
+| # | Tin | Có gì mới | Vì sao quan trọng | Tác động | Nguồn | Ngày |
+|:--:|---|---|---|:--:|---|:--:|
+<3–6 hàng, mỗi tin 1 hàng. Tác động: 🔴 lớn / 🟡 vừa / 🟢 nhỏ.
+Nguồn = [[Tên trang]]; Ngày = YYYY-MM-DD.>
 
 ## 📈 Xu hướng nổi lên
-<Gom tin cùng hướng thành 2–4 cụm chủ đề; mỗi cụm 1–2 câu nối các tin lại
-→ thấy "dòng chảy". [[nguồn]]>
+| Xu hướng | Tín hiệu (các tin liên quan) | Hàm ý |
+|---|---|---|
+<2–4 hàng: mỗi hàng gom các tin cùng hướng ([[nguồn]] trong cột tín hiệu) → hàm ý>
 
 ## 👀 Đáng theo dõi
-<Điều còn mở / sắp tới / tín hiệu yếu cần để mắt tiếp>
+| Việc / sự kiện | Vì sao để mắt | Mốc thời gian |
+|---|---|:--:|
+<điều còn mở / sắp tới / tín hiệu yếu>
 
-## Nguồn đã dùng
-<Mỗi nguồn 1 dòng: - [[Tên]] — tin gì>
+## 📚 Nguồn đã dùng
+| Nguồn | Cho biết gì |
+|---|---|
+<mỗi [[trang]] 1 hàng>
 
 # Chủ đề / phạm vi cần tổng hợp
 {question}
@@ -1642,31 +1650,34 @@ theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Ưu tiên tin MỚI, gom theo c
 {src}
 """
 
-# 3) deepdive — đào sâu 1 vấn đề (báo cáo nghiên cứu). Nhiều góc nhìn, đánh đổi, khoảng trống.
+# 3) deepdive — đào sâu 1 vấn đề (báo cáo nghiên cứu, dạng BẢNG). Nhiều góc nhìn, đánh đổi.
 _TEMPLATE_DEEPDIVE = """Dựa CHỈ trên các trang wiki dưới đây, viết BÁO CÁO ĐÀO SÂU bằng TIẾNG VIỆT \
-theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Mục tiêu: hiểu thấu đáo, nhiều góc nhìn, trích đủ nguồn TỪNG \
-ý. KHÔNG bịa; thiếu thì nói rõ ở "Khoảng trống".
+theo ĐÚNG khuôn mẫu (giữ nguyên tiêu đề ## và BẢNG). Trích nguồn [[...]] từng ý. KHÔNG bịa; \
+thiếu thì nêu ở "Khoảng trống".
 
-**TL;DR:** <2–3 câu chốt hiểu biết cốt lõi>
+> [!tldr] Cốt lõi
+> <2–3 câu chốt hiểu biết quan trọng nhất>
 
-## Bối cảnh & vì sao quan trọng
-<Vấn đề là gì, nằm trong bức tranh nào, vì sao đáng đào sâu. [[nguồn]]>
+## 🧭 Bối cảnh & vì sao quan trọng
+<1 đoạn ngắn: vấn đề là gì, nằm trong bức tranh nào. [[nguồn]]>
 
-## Phân tích chi tiết
-<Chia 3–5 khía cạnh/tiểu mục. MỖI ý gắn [[nguồn]] ngay sau. Có số liệu/tên riêng thì nêu.>
+## 🔬 Phân tích theo khía cạnh
+| Khía cạnh | Điều rút ra | Bằng chứng / số liệu | Nguồn | Độ tin |
+|---|---|---|---|:--:|
+<3–5 hàng. Độ tin: 🟢 nhiều nguồn / 🟡 1 nguồn / 🔴 chưa kiểm chứng>
 
-## Góc nhìn & đánh đổi
-<Các quan điểm khác nhau, ưu/nhược, đánh đổi. Wiki có ⚠️ mâu thuẫn → nêu rõ cả 2 phía. [[nguồn]]>
+## ⚖️ Góc nhìn & đánh đổi
+| Quan điểm / phương án | Ưu | Nhược | Khi nào hợp |
+|---|---|---|---|
+<các quan điểm; wiki có ⚠️ mâu thuẫn → nêu cả 2 phía>
 
-## Kết luận & hàm ý
+## 🎯 Kết luận & hàm ý
 <Rút ra gì, ảnh hưởng thế nào, ứng dụng ra sao>
 
-## Câu hỏi mở & khoảng trống
-- ❓ Wiki chưa trả lời: <...>
-- 🔬 Đáng nghiên cứu tiếp: <...>
-
-## Nguồn & độ tin cậy
-<Mỗi trang 1 dòng: - [[Tên]] — cho biết gì (coverage: <nhãn>). Nêu rõ trang draft/unsourced.>
+## ❓ Khoảng trống & câu hỏi mở
+| Chưa rõ | Vì sao quan trọng | Cách kiểm chứng |
+|---|---|---|
+<khía cạnh wiki chưa trả lời được>
 
 # Câu hỏi
 {question}
@@ -1675,27 +1686,31 @@ theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Mục tiêu: hiểu thấu đá
 {src}
 """
 
-# 4) daily — báo cáo công việc hằng ngày. Dựa nhật ký log.md + trang mới. Thực tế, không bịa việc.
+# 4) daily — báo cáo công việc (dạng BẢNG). Dựa nhật ký log.md + trang mới. Thực tế, không bịa.
 _TEMPLATE_DAILY = """Dựa trên NHẬT KÝ HOẠT ĐỘNG + trang wiki dưới đây, viết BÁO CÁO CÔNG VIỆC bằng \
-TIẾNG VIỆT theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Ngắn gọn, thực tế, ĐÚNG việc đã ghi lại — KHÔNG \
-bịa việc không có bằng chứng trong nhật ký/nguồn.
+TIẾNG VIỆT theo ĐÚNG khuôn mẫu (giữ nguyên tiêu đề ## và BẢNG). ĐÚNG việc đã ghi lại — KHÔNG bịa \
+việc không có bằng chứng.
 
-**Tóm tắt:** <1–2 câu: kỳ này xoay quanh gì>
+> [!tldr] Tóm tắt
+> <1–2 câu: kỳ này xoay quanh gì>
 
-## ✅ Đã làm
-<Bullet các việc hoàn thành CÓ bằng chứng trong log/nguồn. [[nguồn]] nếu có>
+## ✅ Tiến độ công việc
+| Việc | Trạng thái | Kết quả / còn lại gì | Liên kết |
+|---|:--:|---|---|
+<mỗi việc CÓ bằng chứng 1 hàng. Trạng thái: 🟢 xong / 🟡 đang làm / 🔴 chặn. [[nguồn]] nếu có.>
 
-## 🔄 Đang làm / dang dở
-<Việc đang tiến hành, note mới thêm nhưng chưa tổng hợp xong>
-
-## ⛔ Vướng mắc & câu hỏi mở
-<Điều bị chặn, chưa rõ, hoặc ⚠️ mâu thuẫn chưa giải quyết>
+## ⛔ Vướng mắc & cần hỗ trợ
+| Vấn đề | Ảnh hưởng | Cần gì để gỡ |
+|---|:--:|---|
+<điều bị chặn / chưa rõ / ⚠️ mâu thuẫn chưa giải quyết>
 
 ## ⏭️ Kế tiếp
-<Việc nên làm tiếp / nguồn bị bỏ quên cần xử lý>
+| Ưu tiên | Việc | Mục tiêu |
+|:--:|---|---|
+<P1/P2...; gồm cả nguồn bị bỏ quên cần xử lý>
 
 ## 🧠 Quyết định & ghi chú
-<Quyết định đã chốt, insight đáng nhớ trong kỳ>
+<Quyết định đã chốt + insight đáng nhớ>
 
 # Yêu cầu / phạm vi báo cáo
 {question}
@@ -1704,27 +1719,28 @@ bịa việc không có bằng chứng trong nhật ký/nguồn.
 {src}
 """
 
-# 5) compare — so sánh 2+ thứ. Có bảng, công bằng, khuyến nghị theo ngữ cảnh.
+# 5) compare — so sánh 2+ thứ (ma trận tiêu chí × phương án), khuyến nghị theo ngữ cảnh.
 _TEMPLATE_COMPARE = """Dựa CHỈ trên các trang wiki dưới đây, viết BẢN SO SÁNH bằng TIẾNG VIỆT theo \
-ĐÚNG khuôn mẫu (giữ tiêu đề ##). Công bằng, có bằng chứng, trích nguồn. KHÔNG bịa.
+ĐÚNG khuôn mẫu (giữ nguyên tiêu đề ## và BẢNG). Công bằng, trích nguồn. Ô thiếu → "chưa rõ". \
+KHÔNG bịa.
 
-**TL;DR:** <1–2 câu: khác biệt cốt lõi + nên chọn cái nào khi nào>
+> [!tldr] Kết luận
+> <1–2 câu: khác biệt cốt lõi + nên chọn cái nào khi nào>
 
-## Bảng so sánh
-| Tiêu chí | <A> | <B> |
-|---|---|---|
-| <tiêu chí 1> | ... | ... |
-| <tiêu chí 2> | ... | ... |
-<đủ các tiêu chí quan trọng; ô nào wiki không có → ghi "chưa rõ">
+## 📊 Bảng so sánh
+| Tiêu chí | Trọng số | <A> | <B> | Ai nhỉnh |
+|---|:--:|---|---|:--:|
+<các tiêu chí quan trọng (chi phí, độ phức tạp, hệ sinh thái...); cột "Ai nhỉnh" ghi A/B/hoà>
 
-## Khác biệt then chốt
-<2–4 điểm khác biệt quan trọng nhất, mỗi điểm gắn [[nguồn]]>
+## 🔑 Khác biệt then chốt
+| Khác biệt | <A> | <B> | Nguồn |
+|---|---|---|---|
+<2–4 điểm khác biệt lớn nhất, [[nguồn]] mỗi hàng>
 
-## Nên chọn cái nào & khi nào
-<Khuyến nghị theo ngữ cảnh: A hợp khi..., B hợp khi...>
-
-## Nguồn & khoảng trống
-<Nguồn đã dùng + tiêu chí wiki CHƯA phủ được>
+## 🎯 Nên chọn khi nào
+| Ngữ cảnh | Nên chọn |
+|---|:--:|
+<A hợp khi...; B hợp khi...>
 
 # Câu hỏi
 {question}
@@ -1733,26 +1749,29 @@ _TEMPLATE_COMPARE = """Dựa CHỈ trên các trang wiki dưới đây, viết B
 {src}
 """
 
-# 6) decision — khuyến nghị quyết định. Nêu rõ đánh đổi, rủi ro, điều kiện xem lại.
-_TEMPLATE_DECISION = """Dựa CHỈ trên các trang wiki dưới đây, viết BẢN KHUYẾN NGHỊ QUYẾT ĐỊNH bằng \
-TIẾNG VIỆT theo ĐÚNG khuôn mẫu (giữ tiêu đề ##). Thẳng thắn, nêu rõ đánh đổi & rủi ro. KHÔNG bịa.
+# 6) decision — khuyến nghị quyết định (ma trận chấm điểm + bảng rủi ro). Nêu rõ đánh đổi.
+_TEMPLATE_DECISION = """Dựa CHỈ trên các trang wiki dưới đây, viết BẢN KHUYẾN NGHỊ QUYẾT ĐỊNH \
+bằng TIẾNG VIỆT theo ĐÚNG khuôn mẫu (giữ nguyên tiêu đề ## và BẢNG). Nêu rõ đánh đổi & rủi ro; \
+KHÔNG bịa.
 
-**Khuyến nghị:** <1–2 câu: nên làm gì + mức độ chắc chắn>
+> [!tldr] Khuyến nghị
+> <1–2 câu: nên làm gì + mức độ chắc chắn>
 
-## Bối cảnh & điều cần quyết
-<Đang quyết cái gì, ràng buộc nào (chi phí / đơn giản / thời gian...). [[nguồn]]>
+## 🧭 Bối cảnh & ràng buộc
+- **Đang quyết:** <...> · **Ràng buộc:** <chi phí / thời gian / đơn giản...> [[nguồn]]
 
-## Lựa chọn & đánh đổi
-<Mỗi phương án: ưu / nhược / chi phí. [[nguồn]]>
+## ⚖️ Ma trận lựa chọn (chấm 1–5 × trọng số → tổng)
+| Tiêu chí (trọng số) | PA A | PA B | PA C |
+|---|:--:|:--:|:--:|
+<các tiêu chí + hàng cuối "**Tổng có trọng số**" in đậm>
 
-## Khuyến nghị & lý do
-<Chọn gì, VÌ SAO, hợp với giá trị/ràng buộc nào>
+## ✅ Khuyến nghị & lý do
+<Chọn PA nào, VÌ SAO, hợp ràng buộc/giá trị nào>
 
-## Rủi ro & điều kiện đảo ngược
-<Rủi ro chính; khi nào NÊN xem lại quyết định này>
-
-## Nguồn & độ tin cậy
-<Nguồn đã dùng + khoảng trống>
+## 🚨 Rủi ro & điều kiện xem lại
+| Rủi ro | Khả năng | Mức độ | Giảm thiểu | Khi nào xem lại |
+|---|:--:|:--:|---|---|
+<Khả năng / Mức độ: 🔴 cao / 🟡 vừa / 🟢 thấp>
 
 # Câu hỏi
 {question}

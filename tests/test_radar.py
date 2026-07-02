@@ -384,3 +384,73 @@ def test_radar_records_sorted_by_published(tmp_path: Path, monkeypatch):
     radar.crawl(tmp_path, feeds=["http://feed"], topic_filter=False)   # không lọc ngày/chủ đề
     recs = radar._recent_radar_records(tmp_path, 5)
     assert recs[0]["title"] == "Mới" and recs[-1]["title"] == "Cũ"  # mới nhất lên đầu
+
+
+def _fake_vec(text: str) -> list[float]:
+    """Vector 3D giả (0 gọi model) cho test khớp/gộp chủ đề — theo từ khoá."""
+    t = text.lower()
+    if "y tế" in t or "health" in t:
+        return [1.0, 0.0, 0.0]
+    if "chip" in t or "bán dẫn" in t:
+        return [0.0, 1.0, 0.0]
+    return [0.0, 0.0, 1.0]
+
+
+def test_match_existing_topic_reuses_title(monkeypatch):
+    # Chủ đề tái xuất (đổi chữ tiêu đề) phải KHỚP về note cũ → không tạo trùng.
+    import secondbrain.embeddings as emb
+    monkeypatch.setattr(emb, "embed", lambda ts: [_fake_vec(t) for t in ts])
+    index = [("AI trong Y tế", _fake_vec("y tế")), ("Chip bán dẫn", _fake_vec("chip"))]
+    assert radar._match_existing_topic("Ứng dụng AI Y tế", "bệnh viện", index) == "AI trong Y tế"
+    assert radar._match_existing_topic("Trí tuệ bầy đàn", "swarm", index) is None   # khác → tạo mới
+
+
+def test_integrate_detail_zero_loss_on_llm_error(monkeypatch):
+    # LLM lỗi khi tích hợp → UNION giữ nguyên cũ + nối mới, KHÔNG mất thông tin.
+    import secondbrain.llm as llm
+
+    def boom(*a, **k):
+        raise RuntimeError("503")
+
+    monkeypatch.setattr(llm, "complete", boom)
+    out = radar._integrate_detail("- Fact cũ A\n- Fact cũ B", "- Fact mới C", "2026-07-02")
+    assert "Fact cũ A" in out and "Fact cũ B" in out and "Fact mới C" in out
+
+
+def test_integrate_detail_union_when_llm_drops(monkeypatch):
+    # LLM rút ngắn bất thường (dấu hiệu rơi fact) → guard chuyển sang UNION giữ cũ.
+    import secondbrain.llm as llm
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: "- ngắn cụt")
+    old = "- Fact A dài dòng\n- Fact B dài dòng\n- Fact C dài dòng\n- Fact D dài dòng"
+    out = radar._integrate_detail(old, "- Fact mới E", "2026-07-02")
+    assert "Fact A" in out and "Fact D" in out and "Fact mới E" in out
+
+
+def test_integrate_detail_keeps_good_llm_merge(monkeypatch):
+    # LLM gộp tử tế (đủ dài, giữ cũ + thêm mới) → dùng bản gộp.
+    import secondbrain.llm as llm
+    good = "- Fact A\n- Fact B\n- Fact mới C — bản gộp đủ dài vượt guard 0.9*len(cũ)"
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: good)
+    assert radar._integrate_detail("- Fact A\n- Fact B", "- Fact mới C", "2026-07-02") == good
+
+
+def test_topic_dupes_finds_near_duplicates(tmp_path: Path, monkeypatch):
+    # 2 note gần trùng nghĩa → 1 cặp đề xuất gộp; note nhiều nguồn hơn được GIỮ.
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+
+    def _note(name: str, sc: int) -> None:
+        (wdir / f"{name}.md").write_text(
+            f"---\ntype: note\nstatus: draft\nsource_count: {sc}\nupdated: 2026-07-01\n---\n"
+            f"# {name}\n\nnội dung\n", encoding="utf-8",
+        )
+
+    _note("Radar — AI trong Y tế A", 5)
+    _note("Radar — AI trong Y tế B", 2)
+    _note("Radar — Chip bán dẫn", 3)
+    import secondbrain.embeddings as emb
+    monkeypatch.setattr(emb, "embed", lambda ts: [_fake_vec(t) for t in ts])
+    dupes = radar.topic_dupes(tmp_path, threshold=0.85)
+    assert len(dupes) == 1
+    assert dupes[0]["keep"] == "Radar — AI trong Y tế A"   # 5 nguồn > 2 → giữ
+    assert dupes[0]["drop"] == "Radar — AI trong Y tế B"

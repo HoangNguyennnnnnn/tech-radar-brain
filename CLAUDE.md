@@ -26,11 +26,11 @@ tools/secondbrain/   # import là `secondbrain`
   config.py vault_io.py llm.py embeddings.py   # nền tảng (đọc/ghi note, LLM, embed)
   linking.py          # auto-link cosine (0 LLM)
   capture.py          # capture web/commit/rss/meeting/file → 00_Inbox (raw)
-  radar.py            # Tech-Radar: crawl RSS tin SÁT NGÀY, lọc CHỈ AI/IT (_is_relevant, bỏ vật lý/khí hậu/chính trị) + dedup + lọc --days → AI GOM thành 2 LỚP/chủ đề: note TÓM TẮT (chắt lọc Điểm chính) ↔ note CHI TIẾT (bản đầy đủ) — CHỈ thông tin, KHÔNG ý tưởng KD; tự quyết số lượng, cập nhật chủ đề cũ, truy nguồn [[raw]] + bảng nổi cộm có DECAY quên chủ đề nguội (Gemini)
+  radar.py            # Tech-Radar: crawl RSS tin SÁT NGÀY, lọc CHỈ AI/IT (_is_relevant, bỏ vật lý/khí hậu/chính trị) + dedup + lọc --days → AI GOM thành 2 LỚP/chủ đề: note TÓM TẮT (chắt lọc Điểm chính) ↔ note CHI TIẾT (KHO tích luỹ) — CHỈ thông tin, KHÔNG ý tưởng KD; chủ đề ỔN ĐỊNH ĐỊNH DANH (cosine khớp chủ đề tái xuất về note cũ → chống phình/trùng), CHI TIẾT khi cập nhật thì LLM TÍCH HỢP mới vào cũ (guard union zero-loss → không mất fact) thay vì ghi đè; truy nguồn [[raw]] + bảng nổi cộm DECAY + `dedupe` gộp trùng (Gemini)
   office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
-tests/  159 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; retrieval lọc stopword Việt + thưởng khớp-tiêu-đề + recency prior (mild, không lấn relevance); mẫu báo cáo auto-detect (news/deepdive/daily/compare/decision) + nhồi log.md cho daily; MCP tool tự-nhận-diện-vault + wiki_ask trả template; persona tự sinh từ vault; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay/term-trends; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
+tests/  164 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; retrieval lọc stopword Việt + thưởng khớp-tiêu-đề + recency prior (mild, không lấn relevance); mẫu báo cáo auto-detect (news/deepdive/daily/compare/decision) + nhồi log.md cho daily; MCP tool tự-nhận-diện-vault + wiki_ask trả template; persona tự sinh từ vault; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay/term-trends + khớp-chủ-đề-ổn-định + detail tích-hợp-zero-loss + dedupe trùng; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
 ```
 Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · fastembed (search/link) · pytest/ruff. **0 Neo4j, 0 vector DB** — index.md + hybrid search đủ ở quy mô vừa.
 
@@ -47,6 +47,7 @@ uv run sb radar crawl --days 7 --enrich  # hút tin SÁT NGÀY, CHỈ AI/IT (--a
 uv run sb radar enrich --min 400     # tin ngắn → fetch lại trang gốc (retry-backoff + --sleep lịch sự giữa các fetch, học MediaCrawler) lấy nội dung đầy đủ (ghi 00_Inbox)
 uv run sb radar notes --limit 0      # Gemini GOM tin (theo lô ≤60/call) → 2 LỚP/chủ đề: 'Radar — X' (Điểm chính, chắt lọc) link sang 'Radar — X (chi tiết)' (bản đầy đủ); CHỈ thông tin; chủ đề cũ CẬP NHẬT gộp nguồn; nguội >60d → archived; + 'Bảng tin nổi cộm' decay theo tuổi
 uv run sb radar terms --days 7       # word-cloud bản chữ (0 LLM): thuật ngữ/cụm-2-từ nổi bật trong tiêu đề tin → định lượng bổ trợ note LLM (cũng nhúng vào 'Bảng tin nổi cộm')
+uv run sb radar dedupe --threshold 0.85  # tìm chủ đề TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để DUYỆT (DRY-RUN, không ghi)
 uv run sb radar brief                # (cũ) Gemini gộp tin gần đây → 1 trang 'Radar Brief'
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki ingest <note> --verify  # WiCER: probe→pin fact mất→recompile (≤2 vòng, chống mất fact; tốn thêm token)

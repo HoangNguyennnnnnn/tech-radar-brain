@@ -516,24 +516,78 @@ def _upsert_summary_note(
     return action
 
 
+def _extract_section(text: str, header: str) -> str:
+    """Lấy phần thân dưới `header` (## …) đến heading `## ` kế tiếp. Không có → ''."""
+    out, grab = [], False
+    for ln in text.splitlines():
+        if ln.strip() == header:
+            grab = True
+            continue
+        if grab and ln.startswith("## "):
+            break
+        if grab:
+            out.append(ln)
+    return "\n".join(out).strip()
+
+
+_DETAIL_MERGE_PROMPT = """Bạn đang CẬP NHẬT một note tổng hợp tin công nghệ. TÍCH HỢP thông tin \
+MỚI vào bản CŨ theo nguyên tắc:
+- GIỮ LẠI toàn bộ ý / sự kiện / số liệu / tên riêng của bản CŨ (TUYỆT ĐỐI không bỏ bớt).
+- THÊM thông tin mới; trùng thì gộp, không lặp lại.
+- CHỈ thông tin (không ý tưởng kinh doanh). Tiếng Việt, gạch đầu dòng gọn, giữ mọi [[nguồn]].
+
+# BẢN CŨ (phải giữ HẾT)
+{old}
+
+# THÔNG TIN MỚI (thêm vào)
+{new}
+
+# KẾT QUẢ (bản đã tích hợp = giữ hết cũ + thêm mới):"""
+
+
+def _integrate_detail(old: str, new: str, today: str) -> str:
+    """Gộp detail cũ + mới KHÔNG mất thông tin. LLM tích hợp; guard zero-loss → UNION nếu nghi ngờ.
+
+    WiCER-lite: bản gộp PHẢI không ngắn hơn đáng kể bản cũ (vì phải chứa cũ + thêm mới). LLM lỗi
+    hoặc rút ngắn bất thường (dấu hiệu rơi fact) → giữ NGUYÊN bản cũ và nối phần mới → 0 mất mát.
+    """
+    old, new = (old or "").strip(), (new or "").strip()
+    if not old:
+        return new
+    if not new:
+        return old
+    from . import llm
+
+    try:
+        merged = llm.complete(_DETAIL_MERGE_PROMPT.format(old=old, new=new)).strip()
+    except Exception:  # noqa: BLE001 — LLM lỗi → union, không mất gì
+        merged = ""
+    if len(merged) < 0.9 * len(old):
+        return f"{old}\n\n**🔄 Bổ sung {today}:**\n{new}"
+    return merged
+
+
 def _write_detail_note(
     wdir: Path, detail_stem: str, summary_stem: str, c: dict, srcs: list[dict], today: str,
 ) -> None:
-    """Note CHI TIẾT: bản tổng hợp đầy đủ từ tin crawl được (vẫn chỉ thông tin), link về tóm tắt.
-
-    Đây là "bản chi tiết khi muốn biết rõ" mà note tóm tắt trỏ tới. Gộp nguồn cũ như tóm tắt.
+    """Note CHI TIẾT = KHO TÍCH LUỸ: khi cập nhật, TÍCH HỢP mới vào cũ (không ghi đè) → không mất
+    thông tin. Vẫn chỉ thông tin, link về tóm tắt, gộp nguồn cũ như tóm tắt.
     """
     fp = wdir / f"{detail_stem}.md"
     kind = c["kind"]
-    cites, _ = _merged_cites(fp, srcs)
+    cites, action = _merged_cites(fp, srcs)
+    new_detail = c.get("detail") or c.get("points") or "_(mở nguồn bên dưới để đọc)_"
+    body = new_detail
+    if action == "update":                       # đã có bản cũ → TÍCH HỢP thay vì ghi đè
+        old_detail = _extract_section(fp.read_text(encoding="utf-8"), "## Tổng hợp đầy đủ")
+        body = _integrate_detail(old_detail, new_detail, today)
     lines = [
         "---", "type: note",
         f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}, radar-detail]",
         f"updated: {today}", "status: draft", f"source_count: {len(cites)}", "---", "",
         f"# {c['title']} — Chi tiết", "",
         f"> 📋 Bản chi tiết · tóm tắt nhanh: [[{summary_stem}]] · {len(cites)} nguồn · 🗓 {today}",
-        "", "## Tổng hợp đầy đủ", "",
-        c.get("detail") or c.get("points") or "_(mở nguồn bên dưới để đọc)_",
+        "", "## Tổng hợp đầy đủ", "", body,
         "", f"## Nguồn ({len(cites)})", *cites,
     ]
     fp.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -676,6 +730,103 @@ def _build_trending_topics(
     )
 
 
+_TOPIC_MATCH_THRESHOLD = 0.82   # ≥ ngưỡng → coi là CÙNG chủ đề (khớp về note cũ, không tạo trùng)
+
+
+def _summary_topic_texts(wdir: Path) -> tuple[list[tuple[str, str, int, str]], list[str]]:
+    """Đọc mọi note TÓM TẮT radar (bỏ detail/archived) → (metas, texts) để embed.
+
+    metas = [(stem, title, source_count, updated)]; texts song song để `embeddings.embed`.
+    """
+    import frontmatter
+
+    metas: list[tuple[str, str, int, str]] = []
+    texts: list[str] = []
+    for f in sorted(wdir.glob("Radar — *.md")):
+        if f.stem.endswith(_DETAIL_SUFFIX):
+            continue
+        try:
+            post = frontmatter.load(f)
+        except Exception:  # noqa: BLE001 — file hỏng → bỏ qua
+            continue
+        if str(post.get("status")) == "archived":
+            continue
+        title = next(
+            (ln.lstrip("# ").strip() for ln in post.content.splitlines() if ln.startswith("# ")),
+            f.stem,
+        )
+        sc = int(post.get("source_count") or 0)
+        metas.append((f.stem, title, sc, str(post.get("updated") or "")))
+        texts.append(f"{title}\n{post.content[:400]}")
+    return metas, texts
+
+
+def _existing_summary_index(wdir: Path) -> list[tuple[str, list[float]]]:
+    """[(title, vector)] cho mọi chủ đề đã có → khớp chủ đề tái xuất về ĐÚNG note (chống trùng)."""
+    from . import embeddings
+
+    metas, texts = _summary_topic_texts(wdir)
+    if not texts:
+        return []
+    try:
+        vecs = embeddings.embed(texts)
+    except Exception:  # noqa: BLE001 — offline/không model → bỏ khớp (vẫn tạo theo tiêu đề LLM)
+        return []
+    return [(m[1], v) for m, v in zip(metas, vecs, strict=False)]
+
+
+def _match_existing_topic(
+    title: str, points: str | None, index: list[tuple[str, list[float]]],
+    *, threshold: float = _TOPIC_MATCH_THRESHOLD,
+) -> str | None:
+    """Khớp cluster (title + points) với chủ đề đã có (cosine). Trả TITLE cũ nếu ≥ threshold."""
+    if not index:
+        return None
+    from . import embeddings
+
+    try:
+        qv = embeddings.embed([f"{title}\n{(points or '')[:400]}"])[0]
+    except Exception:  # noqa: BLE001
+        return None
+    best_t, best_s = None, 0.0
+    for t, v in index:
+        s = embeddings.cosine(qv, v)
+        if s > best_s:
+            best_t, best_s = t, s
+    return best_t if best_s >= threshold else None
+
+
+def topic_dupes(vault: str | Path, *, threshold: float = 0.85) -> list[dict]:
+    """Cặp note TÓM TẮT radar TRÙNG NGHĨA (cosine ≥ threshold) → đề xuất gộp (0 LLM, DRY-RUN).
+
+    'keep' = note nhiều nguồn hơn (tie: mới hơn) — giữ; 'drop' = bản trùng nên gộp vào keep.
+    """
+    from . import embeddings, wiki
+
+    wdir = wiki.wiki_dir(vault)
+    metas, texts = _summary_topic_texts(wdir)
+    if len(texts) < 2:
+        return []
+    try:
+        vecs = embeddings.embed(texts)
+    except Exception:  # noqa: BLE001
+        return []
+    out: list[dict] = []
+    for i in range(len(metas)):
+        for j in range(i + 1, len(metas)):
+            s = embeddings.cosine(vecs[i], vecs[j])
+            if s >= threshold:
+                a, b = metas[i], metas[j]
+                keep, drop = (a, b) if (a[2], a[3]) >= (b[2], b[3]) else (b, a)
+                out.append({
+                    "score": round(s, 3),
+                    "keep": keep[1], "keep_stem": keep[0],
+                    "drop": drop[1], "drop_stem": drop[0],
+                })
+    out.sort(key=lambda x: x["score"], reverse=True)
+    return out
+
+
 def synthesize_notes(
     vault: str | Path, *, limit: int = 40, analyze: bool = True, link: bool = True,
     decay_days: int = 21, archive_days: int = 60, batch_size: int = 60,
@@ -703,6 +854,7 @@ def synthesize_notes(
     if analyze:
         from . import llm
         seen: set[str] = set()
+        existing_index = _existing_summary_index(wdir)   # chủ đề đã có → khớp về, không tạo trùng
         for start in range(0, len(recs), max(batch_size, 1)):   # chia lô → tránh call quá lớn
             batch = recs[start:start + max(batch_size, 1)]
             # ~1500 ký tự/tin: đủ để AI gom + phân tích; ≤60 tin gọn trong 1 lần gọi nên chủ đề
@@ -718,6 +870,9 @@ def synthesize_notes(
                 logger.warning(f"radar notes: lô {start // max(batch_size, 1)} lỗi ({e})")
                 continue
             for c in clusters:
+                canon = _match_existing_topic(c["title"], c.get("points"), existing_index)
+                if canon:                        # tái xuất → gắn về note cũ (không tạo trùng)
+                    c = {**c, "title": canon}
                 stem = wiki.safe_title(f"Radar — {c['title']}")
                 srcs = [batch[i - 1] for i in c["articles"]]
                 detail_stem = (

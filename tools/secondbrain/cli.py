@@ -313,6 +313,28 @@ def radar_terms(
     console.print(tbl)
 
 
+@radar_app.command("dedupe")
+def radar_dedupe(
+    threshold: float = typer.Option(0.85, "--threshold", help="Ngưỡng cosine coi là trùng nghĩa"),
+) -> None:
+    """Tìm chủ đề radar TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để duyệt (DRY-RUN, không ghi)."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    dupes = radar.topic_dupes(vault, threshold=threshold)
+    if not dupes:
+        console.print(f"[green]Không thấy chủ đề trùng (ngưỡng {threshold:.2f}).[/]")
+        return
+    tbl = Table("Cosine", "GIỮ (nhiều nguồn hơn)", "GỘP vào")
+    for d in dupes:
+        tbl.add_row(str(d["score"]), d["keep"], d["drop"])
+    console.print(tbl)
+    console.print(
+        f"[dim]{len(dupes)} cặp nghi trùng. Duyệt rồi gộp tay trong Obsidian "
+        "(hoặc nhờ AI gộp union detail + nguồn).[/]"
+    )
+
+
 @radar_app.command("feeds")
 def radar_feeds() -> None:
     """In danh sách feed RSS mặc định."""

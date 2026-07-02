@@ -85,3 +85,6 @@ vault/.obsidian/plugins/obsidian-local-rest-api/
 .DS_Store
 Thumbs.db
 *.log
+
+# ── me-vault (hồ sơ cá nhân của chính user) — KHÔNG đẩy thông tin cá nhân lên repo công khai
+me-vault/

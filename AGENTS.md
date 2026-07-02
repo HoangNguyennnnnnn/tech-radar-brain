@@ -41,3 +41,19 @@ This project is indexed by GitNexus as **Second_Brain** (3839 symbols, 5204 rela
 | Index, status, clean, wiki CLI commands | `.claude/skills/gitnexus/gitnexus-cli/SKILL.md` |
 
 <!-- gitnexus:end -->
+
+# Second Brain — quy tắc agent (LLM-Wiki)
+
+> Cho MỌI trợ lý AI đọc file này. Bản đầy đủ: CLAUDE.md §7. (Phần trên do GitNexus quản lý — đừng sửa.)
+
+## Ưu tiên MCP tool (BẮT BUỘC)
+- Đọc kiến thức trong vault → gọi MCP tool TRƯỚC TIÊN: `read_brain` / `wiki_query`. KHÔNG `ls`/`cat`/`grep` vault thủ công, KHÔNG web-search trước khi tra vault.
+- Chọn đúng server: tin công nghệ/AI/"gần đây có gì mới"/xu hướng → **tech-radar**; kiến thức cá nhân/concept/dự án → **secondbrain**.
+- Trả lời từ vault → nói rõ "(Từ wiki: <tên trang>)" + trích `[[nguồn]]`.
+
+## Báo cáo theo MẪU (BẮT BUỘC)
+- Muốn tổng hợp / bản tin / đào sâu / so sánh / khuyến nghị / báo cáo ngày → gọi `wiki_ask(question, mode)` lấy `report_template` + `pages`, rồi ĐIỀN theo mẫu: giữ tiêu đề `##` và BẢNG, trích `[[nguồn]]` từng ô, KHÔNG bịa (thiếu → "chưa rõ"). mode = auto|qa|news|deepdive|daily|compare|decision.
+
+## Ghi vault
+- Kiến thức mới đáng tra lại → hỏi "Lưu vào vault không?" rồi `save_learning` / `wiki_ingest`.
+- LLM CHỈ ghi `_Wiki/`. KHÔNG sửa/xoá nguồn raw (`00_Inbox/`) khi chưa hỏi.

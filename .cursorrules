@@ -1,0 +1,21 @@
+# Quy tắc agent — Second Brain (LLM-Wiki)
+
+> Áp dụng cho MỌI trợ lý AI trong repo này (Cursor, Antigravity/Windsurf…). Bản đầy đủ: CLAUDE.md §7.
+
+## 1. Ưu tiên MCP tool (BẮT BUỘC)
+- Cần đọc kiến thức trong vault → gọi MCP tool TRƯỚC TIÊN, chủ động: `read_brain` / `wiki_query`.
+  KHÔNG `ls`/`cat`/`grep` vault thủ công. KHÔNG web-search trước khi tra vault.
+- Chọn ĐÚNG server theo câu hỏi:
+  - Tin công nghệ / AI / "gần đây có gì mới" / xu hướng → server **tech-radar**.
+  - Kiến thức cá nhân, concept, ghi chú, dự án → server **secondbrain**.
+- Trả lời từ vault → nói rõ "(Từ wiki: <tên trang>)" và trích `[[nguồn]]` từng ý.
+
+## 2. Báo cáo theo MẪU (BẮT BUỘC)
+- Khi người dùng muốn tổng hợp / bản tin / đào sâu / so sánh / khuyến nghị / báo cáo ngày →
+  gọi **`wiki_ask(question, mode)`** để lấy `report_template` + `pages`, rồi ĐIỀN theo mẫu:
+  giữ nguyên tiêu đề `##` và BẢNG, trích `[[nguồn]]` từng ô, KHÔNG bịa (thiếu → ghi "chưa rõ").
+- mode = auto | qa | news | deepdive | daily | compare | decision (auto = đoán từ câu hỏi).
+
+## 3. Ghi vault
+- Kiến thức mới đáng tra lại → hỏi "Lưu vào vault không?" rồi `save_learning` / `wiki_ingest`.
+- LLM CHỈ ghi vào `_Wiki/`. KHÔNG sửa/xoá nguồn raw (`00_Inbox/`) khi chưa hỏi.

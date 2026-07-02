@@ -124,6 +124,24 @@ _TOOLS = [
         },
     },
     {
+        "name": "wiki_ask",
+        "description": (
+            "BÁO CÁO THEO MẪU: trả 'report_template' (mẫu ĐÚNG loại) + 'pages' (nguồn) để bạn "
+            "ĐIỀN. DÙNG khi người dùng muốn tổng hợp tin / bản tin / đào sâu / so sánh / khuyến "
+            "nghị / báo cáo ngày. mode=auto|qa|news|deepdive|daily|compare|decision (auto=đoán). "
+            "Giữ nguyên tiêu đề ## và BẢNG của mẫu, trích [[nguồn]] từng ô, KHÔNG bịa."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "question": {"type": "string"},
+                "mode": {"type": "string", "default": "auto"},
+                "k": {"type": "integer", "default": 8},
+            },
+            "required": ["question"],
+        },
+    },
+    {
         "name": "wiki_save",
         "description": (
             "Lưu/GHI ĐÈ 1 trang wiki (_Wiki/). Trả decision (add/update/noop) + auto_linked "
@@ -221,6 +239,43 @@ _TOOLS = [
 ]
 
 
+def _vault_focus(vault_path: Path) -> str:
+    """TRỌNG TÂM của vault này. 2 server (secondbrain/tech-radar) DÙNG CHUNG code, chỉ khác
+    SB_VAULT_PATH → mô tả tool phải TỰ NHẬN DIỆN, nếu không agent thấy 2 tool giống hệt và không
+    biết cái nào giữ gì mà chủ động gọi đúng (vd hỏi 'công nghệ mới' → phải chọn tech-radar)."""
+    import os
+
+    label = os.getenv("SB_VAULT_LABEL", "").strip()
+    if label:
+        return label
+    if "radar" in vault_path.name.lower():
+        return (
+            "TIN CÔNG NGHỆ / AI mới nhất (Tech Radar) — dùng cho MỌI câu hỏi về công nghệ, AI, "
+            "IT, 'gần đây có gì mới', xu hướng, tin tức"
+        )
+    return "KIẾN THỨC CÁ NHÂN của chủ nhân (concept, ghi chú, dự án đã tổng hợp)"
+
+
+def _tools_for(vault_path: Path) -> list[dict]:
+    """_TOOLS nhưng mô tả read_brain/wiki_query GẮN trọng tâm vault + trigger rõ → agent chủ động
+    gọi đúng server TRƯỚC khi search web (client nào cũng đọc mô tả này, kể cả Antigravity)."""
+    focus = _vault_focus(vault_path)
+    tools = [dict(t) for t in _TOOLS]
+    for t in tools:
+        if t["name"] == "read_brain":
+            t["description"] = (
+                f"TRA CỨU vault này TRƯỚC KHI search web hay tự trả lời. Vault chứa: {focus}. "
+                "Gọi NGAY khi người dùng hỏi về chủ đề trong vault (kể cả 'gần đây có công nghệ/"
+                "AI gì mới'). Trả trang liên quan + trích nguồn."
+            )
+        elif t["name"] == "wiki_query":
+            t["description"] = (
+                f"Hybrid search (index-first) trên _Wiki của vault này. Vault chứa: {focus}. "
+                "Lấy trang liên quan để tổng hợp câu trả lời — TRA Ở ĐÂY TRƯỚC khi web search."
+            )
+    return tools
+
+
 class MCPServer:
     """MCP Server — LLM-Wiki bridge (markdown-first, 0 Neo4j)."""
 
@@ -248,7 +303,7 @@ class MCPServer:
             if method == "initialized":
                 return MCPResponse(result={}, id=request.id)
             if method == "tools/list":
-                return MCPResponse(result={"tools": _TOOLS}, id=request.id)
+                return MCPResponse(result={"tools": _tools_for(self.vault_path)}, id=request.id)
 
             if method == "tools/call":
                 tool_name = params.get("name")
@@ -298,6 +353,8 @@ class MCPServer:
             return self.wiki_ingest(args.get("source"), args.get("title"))
         if name == "wiki_query":
             return self.wiki_query(args.get("question"), args.get("k", 8))
+        if name == "wiki_ask":
+            return self.wiki_ask(args.get("question"), args.get("mode", "auto"), args.get("k", 8))
         if name == "wiki_save":
             return self.wiki_save(
                 args.get("title"), args.get("body"), args.get("sources"), args.get("aliases")
@@ -523,6 +580,28 @@ class MCPServer:
         from . import wiki
 
         return wiki.query_context(self.vault_path, question or "", k=k)
+
+    def wiki_ask(self, question: str, mode: str = "auto", k: int = 8) -> dict:
+        """Trả MẪU BÁO CÁO đúng loại + nguồn để agent TỰ ĐIỀN (giữ template, trích [[...]] từng ô).
+
+        Không gọi LLM server-side → agent (Claude/Antigravity) tự viết theo mẫu bằng giọng của nó
+        → mọi client đều 'chịu dùng template' khi báo cáo, không cần Gemini key.
+        """
+        from . import wiki
+
+        m, template = wiki.report_template(mode, question or "")
+        res = wiki.query_context(self.vault_path, question or "", k=k, full_body=True)
+        skeleton = template.format(question=question or "", src="(điền từ trường 'pages' bên dưới)")
+        return {
+            "mode": m,
+            "report_template": skeleton,
+            "pages": res.get("pages", []),
+            "found": res.get("found", False),
+            "instruction": (
+                f"Viết báo cáo theo ĐÚNG report_template (mode={m}): giữ nguyên tiêu đề ## và "
+                "BẢNG, điền từ 'pages', trích [[Tên trang]] từng ô, KHÔNG bịa; thiếu → 'chưa rõ'."
+            ),
+        }
 
     def wiki_save(
         self, title: str, body: str, sources: list[str] | None = None,

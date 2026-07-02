@@ -1816,6 +1816,12 @@ def detect_mode(question: str) -> str:
     return "qa"
 
 
+def report_template(mode: str = "auto", question: str = "") -> tuple[str, str]:
+    """(mode đã chốt, chuỗi template) — để MCP/agent TỰ ĐIỀN báo cáo theo MẪU đúng loại."""
+    m = detect_mode(question) if mode == "auto" else mode
+    return m, _REPORT_TEMPLATES.get(m, _TEMPLATE_QA)
+
+
 def _recent_activity_block(vault: str | Path, *, log_n: int = 15, pages_n: int = 8) -> str:
     """Khối 'hoạt động gần đây' cho daily/news: log.md mới nhất + trang mới cập nhật nhất."""
     lines: list[str] = []

@@ -224,6 +224,28 @@ class TestMCPRequestHandling:
         assert resp.error is None
         assert "content" in resp.result
 
+    def test_wiki_ask_returns_report_template(self, server):
+        # wiki_ask trả MẪU đúng loại (news) + pages để agent tự điền → 'chịu dùng template'.
+        req = MCPRequest(
+            jsonrpc="2.0", method="tools/call",
+            params={"name": "wiki_ask",
+                    "arguments": {"question": "tổng hợp tin công nghệ gần đây"}}, id=9,
+        )
+        resp = server.handle_request(req)
+        assert resp.error is None
+        payload = json.loads(resp.result["content"][0]["text"])
+        assert payload["mode"] == "news"
+        assert "BẢN TIN TỔNG HỢP" in payload["report_template"]
+        assert "pages" in payload
+
+    def test_tools_self_identify_vault(self, tmp_path):
+        # 2 server dùng chung code → mô tả tool PHẢI tự nhận diện vault (radar vs cá nhân).
+        from secondbrain.mcp_server import _tools_for
+        radar = {t["name"]: t["description"] for t in _tools_for(tmp_path / "radar-vault")}
+        personal = {t["name"]: t["description"] for t in _tools_for(tmp_path / "vault")}
+        assert "công nghệ" in radar["read_brain"].lower()
+        assert "cá nhân" in personal["read_brain"].lower()
+
     def test_handle_unknown_method(self, server):
         req = MCPRequest(jsonrpc="2.0", method="nope", params={}, id=3)
         resp = server.handle_request(req)
@@ -255,7 +277,7 @@ class TestMCPRequestHandling:
         assert server._process_line(init)
         assert server._process_line(notif) is None
         data = json.loads(server._process_line(tools))
-        assert data["id"] == 2 and len(data["result"]["tools"]) == 13
+        assert data["id"] == 2 and len(data["result"]["tools"]) == 14
 
     def test_process_line_missing_params_no_crash(self, server):
         # thiếu params/jsonrpc không được TypeError (trước đây MCPRequest(**) sập)

@@ -30,7 +30,7 @@ tools/secondbrain/   # import là `secondbrain`
   office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
-tests/  157 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; retrieval lọc stopword Việt + thưởng khớp-tiêu-đề + recency prior (mild, không lấn relevance); mẫu báo cáo auto-detect (news/deepdive/daily/compare/decision) + nhồi log.md cho daily; persona tự sinh từ vault; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay/term-trends; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
+tests/  159 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; retrieval lọc stopword Việt + thưởng khớp-tiêu-đề + recency prior (mild, không lấn relevance); mẫu báo cáo auto-detect (news/deepdive/daily/compare/decision) + nhồi log.md cho daily; MCP tool tự-nhận-diện-vault + wiki_ask trả template; persona tự sinh từ vault; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay/term-trends; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
 ```
 Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · fastembed (search/link) · pytest/ruff. **0 Neo4j, 0 vector DB** — index.md + hybrid search đủ ở quy mô vừa.
 
@@ -65,7 +65,9 @@ uv run sb link <note>                # gợi ý note liên quan (cosine, 0 LLM)
 
 uv run pytest && uv run ruff check .   # luôn chạy trước khi báo "done"
 ```
-MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_ingest` `wiki_query` `wiki_save` `wiki_update` `wiki_supersede` `wiki_lint` `wiki_dream` `capture_from_url` `capture_file`.
+MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_ingest` `wiki_query` `wiki_ask` `wiki_save` `wiki_update` `wiki_supersede` `wiki_lint` `wiki_dream` `capture_from_url` `capture_file`.
+
+> **Chủ động dùng MCP (v4.1):** mô tả tool TỰ NHẬN DIỆN vault (tech-radar='tin công nghệ/AI mới nhất' vs secondbrain='kiến thức cá nhân') → agent chọn đúng server khi hỏi "gần đây có gì mới". `wiki_ask(question, mode)` trả `report_template` (mẫu đúng loại) + `pages` để agent ĐIỀN theo mẫu (giữ bảng, trích [[nguồn]]) — nên client nào cũng "chịu dùng template" khi báo cáo, không cần LLM server-side.
 
 > **Memory Evolution (v4.0, A-MEM/Mem0):** `wiki_save` trả `decision` (add/update/noop) + `auto_linked` (tự nối 2 chiều trang giống nhau). Khái niệm đã có trang → `wiki_update` (BỔ SUNG, không ghi đè; `contradicts=` để gắn cờ ⚠️ Mâu thuẫn) thay vì tạo trùng. Claim cũ SAI → `wiki_update`/`wiki_supersede` đưa claim cũ vào `## Đã thay thế (lịch sử)`. Cả hai trả `review_neighbors` (trang trỏ tới trang vừa đổi → rà lại = cập nhật bộ nhớ lan toả). Chi tiết: [`docs/SOTA-v4-plan.md`](docs/SOTA-v4-plan.md).
 

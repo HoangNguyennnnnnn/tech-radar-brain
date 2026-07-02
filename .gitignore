@@ -56,6 +56,9 @@ vault/.obsidian/plugins/*/data.json
 radar-vault/.obsidian/workspace*.json
 radar-vault/.obsidian/cache/
 radar-vault/.obsidian/graph.json
+# plugin bên thứ 3 (Templater…) = JS build sẵn + có thể chứa khoá → KHÔNG version
+# (giữ community-plugins.json để biết cần bật plugin nào khi clone)
+radar-vault/.obsidian/plugins/
 .trash/
 
 # ── Vault RAW — nguồn cá nhân (dữ liệu thật). KHÔNG version control. ─

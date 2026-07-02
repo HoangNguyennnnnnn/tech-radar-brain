@@ -850,3 +850,7 @@
 
 ## [2026-07-02] evolve | Radar — Tối ưu hóa Mạng 6G bằng Trí tuệ Nhân tạo
 → nối Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết), Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết), Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n (chi tiết)
+
+## [2026-07-02] query | tóm tắt thông tin công nghệ gần đây
+
+## [2026-07-02] query | tóm tắt tin công nghệ gần đây

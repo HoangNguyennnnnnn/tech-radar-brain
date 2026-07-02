@@ -668,3 +668,7 @@ orphan=2 broken=10 stale=0
 
 ## [2026-07-02] persona | _Persona.md
 → cập nhật từ 89 trang + 40 note
+
+## [2026-07-02] query | GraphRAG l? g?
+
+## [2026-07-02] query | GraphRAG l? g?

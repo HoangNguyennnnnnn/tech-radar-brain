@@ -854,3 +854,36 @@
 ## [2026-07-02] query | tóm tắt thông tin công nghệ gần đây
 
 ## [2026-07-02] query | tóm tắt tin công nghệ gần đây
+
+## [2026-07-03] radar | 10 note
+→ mode=llm · 6 cập nhật · 0 archived
+
+## [2026-07-03] evolve | Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp
+→ nối Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết), Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết), Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết)
+
+## [2026-07-03] evolve | Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu
+→ nối Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati, Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent, Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết)
+
+## [2026-07-03] evolve | Radar — Tác động môi trường của AI
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết), Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu (chi tiết), Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI
+
+## [2026-07-03] evolve | Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu
+→ nối Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu, Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web (chi tiết), Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web
+
+## [2026-07-03] evolve | Radar — Công nghệ Lái xe Tự động và Hệ thống VLA
+→ nối Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết), Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El, Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn (chi tiết)
+
+## [2026-07-03] evolve | Radar — Ứng dụng AI thực tế, Giải trí và Đời sống
+→ nối Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp (chi tiết), Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống, Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống (chi tiết)
+
+## [2026-07-03] evolve | Radar — Chính sách, Quản trị và Đạo đức AI
+→ nối Radar — Chính sách và Quản lý AI, Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết), Radar — Chính sách và Quản lý AI (chi tiết)
+
+## [2026-07-03] evolve | Radar — Hạ tầng, Phần cứng và Năng lượng
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết), Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El (chi tiết), Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu (chi tiết)
+
+## [2026-07-03] evolve | Radar — Mô hình Đa phương tiện và Thị giác Máy tính
+→ nối Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn (chi tiết), Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết), Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến
+
+## [2026-07-03] evolve | Radar — Tin tức sự kiện & Thiết kế
+→ nối Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu, Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm, Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)

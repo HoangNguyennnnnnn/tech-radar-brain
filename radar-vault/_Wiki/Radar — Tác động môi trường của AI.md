@@ -1,0 +1,33 @@
+---
+source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-07-03'
+---
+
+# Tác động môi trường của AI
+
+> ⚠️ Vấn đề · 1 nguồn · 🗓 🆕 Mới 2026-07-03
+
+## Điểm chính
+
+- Báo cáo phát triển bền vững của Google và Amazon cho thấy lượng khí thải carbon tăng mạnh do nhu cầu năng lượng của AI.
+- Lượng phát thải carbon của Google tăng 25% so với năm trước; Amazon tăng 16%.
+- Cả hai gã khổng lồ công nghệ đều thừa nhận AI làm trầm trọng thêm mục tiêu đạt mức phát thải ròng bằng không (net-zero).
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Tác động môi trường của AI (chi tiết)|Tác động môi trường của AI — chi tiết]]
+
+## Nguồn (1)
+- [[2026-07-03_radar_A_warning_sign_about_AIs_real_|A warning sign about AI’s real cost, courtesy of Google and Amazon]] · [link](https://techcrunch.com/2026/07/02/a-warning-sign-about-ais-real-cost-courtesy-of-google-and-amazon/) · 📅 Thu, 02 Jul 2026 19:14:46 +0000
+
+## Liên quan
+- [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]
+- [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu (chi tiết)]]
+- [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết)]]

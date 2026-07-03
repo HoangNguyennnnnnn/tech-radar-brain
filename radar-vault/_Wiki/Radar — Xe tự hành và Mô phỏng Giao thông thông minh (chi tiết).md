@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-02
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-03'
 ---
 
 # Xe tự hành và Mô phỏng Giao thông thông minh — Chi tiết
@@ -21,3 +25,6 @@ source_count: 3
 - [[2026-07-02_radar_Autonomous_vehicle_hype_is_bac|Autonomous vehicle hype is back, and Humble Robotics is bringing it to freight]] · [link](https://techcrunch.com/video/autonomous-vehicle-hype-is-back-and-humble-robotics-is-bringing-it-to-freights/) · 📅 Wed, 01 Jul 2026 16:48:58 +0000
 - [[2026-07-02_radar_Long-term_Traffic_Simulation_v|Long-term Traffic Simulation via Structured Autoregressive Modeling]] · [link](https://arxiv.org/abs/2606.31209) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 - [[2026-07-02_radar_TrafficAlign_Aligning_Large_La|TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation]] · [link](https://arxiv.org/abs/2606.29097) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]]

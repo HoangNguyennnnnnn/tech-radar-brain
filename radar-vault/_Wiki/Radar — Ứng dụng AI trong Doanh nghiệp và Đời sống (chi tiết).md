@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-07-01'
+updated: '2026-07-03'
 ---
 
 # Ứng dụng AI trong Doanh nghiệp và Đời sống — Chi tiết
@@ -29,4 +29,5 @@ AI đang thay đổi cách vận hành doanh nghiệp và thói quen người d�
 - [[2026-06-27_radar_ZTE_AIR_Core_unleashes_a_new_e|ZTE AIR Core unleashes a new era of agent services beyond connectivity]] · [link](https://www.theregister.com/networks/2026/06/26/zte-air-core-unleashes-a-new-era-of-agent-services-beyond-connectivity/5262945) · 📅 Fri, 26 Jun 2026 12:51:44 +0200
 
 ## Liên quan
+- [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp]]
 - [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp]]

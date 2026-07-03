@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-01'
+updated: '2026-07-03'
 ---
 
 # An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
@@ -34,6 +34,7 @@ updated: '2026-07-01'
 - [[2026-06-24_radar_PHANTOM_A_Large-Scale_Dataset_|PHANTOM: A Large-Scale Dataset of Multimodal Adversarial Attacks for Vision-Language Models]] · [link](https://arxiv.org/abs/2606.24388) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu]]
 - [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin]]
 - [[Radar — ZTE và Chiến lược -AI Factory- tại MWC Shanghai 2026]]
 - [[Radar — Hạ tầng đám mây- Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-01
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-03'
 ---
 
 # Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp — Chi tiết
@@ -31,3 +35,6 @@ source_count: 8
 - [[2026-07-01_radar_Podcasting_platform_Riverside_|Podcasting platform Riverside enters the newsletter publishing game]] · [link](https://techcrunch.com/2026/06/30/podcasting-platform-riverside-enters-the-newsletter-publishing-game/) · 📅 Tue, 30 Jun 2026 15:00:00 +0000
 - [[2026-07-01_radar_Lumo_Protons_privacy-focused_A|Lumo, Proton’s privacy-focused AI chatbot, gets an upgrade]] · [link](https://techcrunch.com/2026/06/30/lumo-protons-privacy-focused-ai-chatbot-gets-an-upgrade/) · 📅 Tue, 30 Jun 2026 14:00:00 +0000
 - [[2026-07-01_radar_Where_theres_a_will_AI_still_h|Where there's a will, AI still has work to do]] · [link](https://www.theregister.com/ai-and-ml/2026/06/30/where-theres-a-will-ai-still-has-work-to-do/5264033) · 📅 Tue, 30 Jun 2026 13:30:00 +0200
+
+## Liên quan
+- [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống]]

@@ -113,6 +113,19 @@ def test_search_recency_does_not_override_relevance(tmp_path: Path):
     assert hits[0].title == "GraphRAG chi tiết"
 
 
+def test_deprioritize_noise_pushes_meta_last():
+    # Báo cáo phải dẫn bằng TOOLS/AI/công nghệ; cáo phó/sự kiện/tuyển dụng bị đẩy xuống cuối.
+    pages = [
+        {"title": "Radar — Tin tức Tài chính (Om Malik qua đời)"},
+        {"title": "Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM)"},
+        {"title": "Radar — Sự kiện TechCrunch Disrupt 2026"},
+        {"title": "Radar — Công cụ Lập trình AI & Agents"},
+    ]
+    titles = [p["title"] for p in wiki.deprioritize_noise(pages)]
+    assert "LLM" in titles[0] and "Công cụ" in titles[1]     # kỹ thuật lên đầu (giữ thứ tự)
+    assert "qua đời" in titles[2] and "Disrupt" in titles[3]  # meta dồn về cuối
+
+
 def test_detect_mode_routes_questions():
     # Câu hỏi → đúng mẫu báo cáo. Cụm hẹp xét trước 'deepdive'; còn lại là 'qa'.
     assert wiki.detect_mode("Tổng hợp tin tức AI tuần này") == "news"

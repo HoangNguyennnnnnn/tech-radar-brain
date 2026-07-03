@@ -1822,6 +1822,25 @@ def report_template(mode: str = "auto", question: str = "") -> tuple[str, str]:
     return m, _REPORT_TEMPLATES.get(m, _TEMPLATE_QA)
 
 
+# Chủ nhân quan tâm TOOLS / công nghệ mới / AI — KHÔNG phải cáo phó, sự kiện, tuyển dụng, biến
+# động nhân sự thuần. Trang khớp các từ này bị ĐẨY XUỐNG cuối trong báo cáo → nội dung kỹ thuật dẫn.
+_REPORT_NOISE = (
+    "qua đời", "tưởng niệm", "obituary", "passed away", " died", " dies",
+    "tuyển dụng", "việc làm", "who is hiring", "hiring", "job market", "thị trường việc làm",
+    "sự kiện", "hội nghị", "conference", "summit", "disrupt", "techcrunch", "mwc",
+)
+
+
+def deprioritize_noise(pages: list[dict]) -> list[dict]:
+    """Đẩy trang 'meta/nhiễu' (cáo phó / sự kiện / tuyển dụng) xuống CUỐI để báo cáo dẫn bằng nội
+    dung kỹ thuật (tools/AI/công nghệ mới) — đúng mối quan tâm chủ nhân. Sort ỔN ĐỊNH."""
+    def _is_noise(p: dict) -> bool:
+        t = str(p.get("title", "")).lower()
+        return any(w in t for w in _REPORT_NOISE)
+
+    return sorted(pages, key=_is_noise)   # False (0) đứng trước, noise (1) dồn về cuối
+
+
 def _recent_activity_block(vault: str | Path, *, log_n: int = 15, pages_n: int = 8) -> str:
     """Khối 'hoạt động gần đây' cho daily/news: log.md mới nhất + trang mới cập nhật nhất."""
     lines: list[str] = []

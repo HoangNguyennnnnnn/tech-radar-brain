@@ -410,13 +410,18 @@ class MCPServer:
         from . import wiki
 
         context, entities = [], []
-        top_k = max(depth + 2, 3)
+        mode, _ = wiki.report_template("auto", query or "")
+        is_report = mode != "qa"
+        top_k = 8 if is_report else max(depth + 2, 3)   # báo cáo → tra RỘNG hơn để đủ chất liệu
         persona = wiki.load_persona(self.vault_path)
         if persona:
             context.append(f"# Hồ sơ chủ nhân (persona)\n\n{persona}")
         try:
             res = wiki.query_context(self.vault_path, query, k=top_k, full_body=True)
-            for p in res.get("pages", []):
+            pages = res.get("pages", [])
+            if is_report:                    # cáo phó/sự kiện/tuyển dụng xuống cuối → tech dẫn
+                pages = wiki.deprioritize_noise(pages)
+            for p in pages:
                 context.append(f"# {p['title']}\n\n{p.get('body') or p.get('snippet', '')}")
                 entities.append(p["title"])
             if not entities:                      # wiki chưa có trang liên quan → quét note raw
@@ -616,11 +621,14 @@ class MCPServer:
 
         m, template = wiki.report_template(mode, question or "")
         res = wiki.query_context(self.vault_path, question or "", k=k, full_body=True)
+        pages = res.get("pages", [])
+        if m != "qa":                        # báo cáo → nội dung kỹ thuật dẫn, meta xuống cuối
+            pages = wiki.deprioritize_noise(pages)
         skeleton = template.format(question=question or "", src="(điền từ trường 'pages' bên dưới)")
         return {
             "mode": m,
             "report_template": skeleton,
-            "pages": res.get("pages", []),
+            "pages": pages,
             "found": res.get("found", False),
             "instruction": (
                 f"Viết báo cáo theo ĐÚNG report_template (mode={m}): giữ nguyên tiêu đề ## và "

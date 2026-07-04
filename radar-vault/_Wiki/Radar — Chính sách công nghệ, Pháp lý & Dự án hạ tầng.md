@@ -1,32 +1,33 @@
 ---
-source_count: 5
+source_count: 8
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-01'
+updated: '2026-07-04'
 ---
 
 # Chính sách công nghệ, Pháp lý & Dự án hạ tầng
 
-> ⚠️ Vấn đề · 5 nguồn · 🗓 🆕 Mới 2026-07-01
+> 📄 Thông tin · 8 nguồn · 🗓 🔄 Cập nhật 2026-07-04
 
 ## Điểm chính
 
-- NVIDIA ra mắt bộ công cụ MCG Toolkit giúp tự động hóa việc tạo tài liệu "model cards" nhằm tuân thủ các đạo luật AI như AB-2013 của California và EU AI Act.
-- Cơ quan Quản lý Cạnh tranh và Thị trường Anh (CMA) xem xét yêu cầu Apple và Google cho phép nhà phát triển điều hướng người dùng thanh toán ngoài App Store để tránh phí.
-- Dự án đường sắt cao tốc HS2 của Anh loại bỏ công nghệ vận hành tàu tự động (ATO) và giảm tốc độ tối đa xuống 320 km/h để tiết kiệm chi phí và đẩy nhanh tiến độ.
-- Hệ thống quản lý nhập cư mới Atlas của Bộ Nội vụ Anh (phát triển trong 8 năm) bị báo cáo là không thể giúp các nhân viên học hỏi từ kết quả của các vụ kháng cáo.
-- Startup Arcturus công bố công nghệ truyền dẫn kim loại pha trộn nano carbon giúp giảm một nửa tổn thất điện năng trên lưới điện.
+- **Valve mở nguồn "Inkterface"**: Valve công bố toàn bộ thiết kế và mã nguồn màn hình e-ink cho Steam Machine trên GitLab theo giấy phép MIT để cộng đồng tự chế tạo.
+- **Wordgard**: Thư viện JavaScript mã nguồn mở mới giúp xây dựng các trình soạn thảo rich-text tùy biến cao trong trình duyệt, phát triển bởi tác giả của ProseMirror.
+- **Hawk**: Khung tối ưu hóa không cần huấn luyện giúp tự động tạo nhân (kernel) hiệu năng cao cho NPU, nâng độ chính xác tạo mã từ 49.4% lên 80.0% và tăng tốc độ thực thi lên tới 2.2 lần.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng (chi tiết)|Chính sách công nghệ, Pháp lý & Dự án hạ tầng — chi tiết]]
 
-## Nguồn (5)
+## Nguồn (8)
+- [[2026-07-04_radar_Valve_open-source_the_Steam_Ma|Valve open-source the Steam Machine e-ink screen so you can make your own]] · [link](https://www.gamingonlinux.com/2026/07/valve-open-source-the-steam-machine-e-ink-screen-so-you-can-make-your-own/) · 📅 Fri, 03 Jul 2026 13:01:49 +0000
+- [[2026-07-04_radar_Wordgard_In-browser_rich-text_|Wordgard: In-browser rich-text editor from the creator of ProseMirror]] · [link](https://wordgard.net/) · 📅 Fri, 03 Jul 2026 08:50:47 +0000
+- [[2026-07-04_radar_Hawk_Harnessing_Hardware-Aware|Hawk: Harnessing Hardware-Aware Knowledge for High-Performance NPU Kernel Generation]] · [link](https://arxiv.org/abs/2607.01590) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-01_radar_How_to_Automate_AI_Model_Docum|How to Automate AI Model Documentation with the NVIDIA MCG Toolkit]] · [link](https://developer.nvidia.com/blog/how-to-automate-ai-model-documentation-with-the-nvidia-mcg-toolkit/feed/) · 📅 2026-06-30T22:41:36Z
 - [[2026-07-01_radar_Arcturus_could_halve_the_grids|Arcturus could halve the grid’s electrical losses using its nano-infused metals]] · [link](https://techcrunch.com/2026/06/30/arcturus-could-halve-the-grids-electrical-losses-using-its-nano-infused-copper/) · 📅 Tue, 30 Jun 2026 15:01:42 +0000
 - [[2026-07-01_radar_UK_regulator_wants_Apple_and_G|UK regulator wants Apple and Google to let devs steer clear of app store fees]] · [link](https://www.theregister.com/applications/2026/06/30/uk-regulator-wants-apple-and-google-to-let-devs-steer-clear-of-app-store-fees/5264370) · 📅 Tue, 30 Jun 2026 15:52:09 +0200
@@ -34,6 +35,6 @@ updated: '2026-07-01'
 - [[2026-07-01_radar_Atlas_shrugs_New_UK_asylum_see|Atlas shrugs: New UK asylum seeker IT system failed to help case workers learn from appeals]] · [link](https://www.theregister.com/public-sector/2026/06/30/atlas-shrugs-new-uk-asylum-seeker-it-system-failed-to-help-case-workers-learn-from-appeals/5263557) · 📅 Tue, 30 Jun 2026 10:30:00 +0200
 
 ## Liên quan
-- [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ (chi tiết)]]
-- [[Radar — Hạ tầng, Phần cứng và Năng lượng]]
-- [[Radar — Chính sách và Quản lý AI]]
+- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
+- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]]
+- [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]

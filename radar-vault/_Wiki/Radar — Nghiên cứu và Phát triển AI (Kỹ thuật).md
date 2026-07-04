@@ -1,5 +1,5 @@
 ---
-source_count: 15
+source_count: 25
 status: draft
 tags:
 - type/radar
@@ -7,24 +7,37 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-01'
+updated: '2026-07-04'
 ---
 
 # Nghiên cứu và Phát triển AI (Kỹ thuật)
 
-> 🔬 Nghiên cứu · 15 nguồn · 🗓 🆕 Mới 2026-06-27
+> 🔬 Nghiên cứu · 25 nguồn · 🗓 🔄 Cập nhật 2026-07-04
 
 ## Điểm chính
 
-- Các nghiên cứu mới tập trung vào: tối ưu hóa mô hình (quantization NVFP4, CascadeFormer), AI agentic (tự động hóa quy trình, quản trị DAO), và đánh giá mô hình (benchmark cho dữ liệu nhân đạo, đánh giá MLLM).
-- Công cụ mới: KernelPro (tối ưu hóa GPU), LearniBridge (tăng tốc diffusion models), \chisao{} (tối ưu hóa black-box).
-- Bảo mật: Chiến dịch mã độc Miasma tấn công các gói npm để đánh cắp thông tin xác thực của lập trình viên.
+- **Lý thuyết học sâu**: Cuốn sách "From Approximation to Emergence" phát triển một hệ thống lý thuyết chứng minh toàn diện cho học sâu hiện đại, từ xấp xỉ cổ điển đến các cơ chế mới như in-context learning và sự trỗi dậy (emergence).
+- **X-LogSMask**: Phương pháp đưa trực tiếp cấu trúc liên kết đồ thị chuẩn hóa đối xứng vào logits chú ý của Transformer, đạt hiệu suất SOTA trên 13/20 bộ dữ liệu benchmark đồ thị.
+- **SemHash-LLM**: Khung băm ngữ nghĩa đa tầng giúp loại bỏ trùng lặp tài liệu quy mô lớn hiệu quả với chi phí xác thực mạng thần kinh dưới 1%.
+- **MAS (Monotone Alternating Splines)**: Khung toán học mới thay thế mạng thần kinh đơn điệu (MNN) trong việc mô hình hóa hàm mật độ tích lũy điều kiện (CCIF) của quá trình điểm thời gian (TPP).
+- **Điều khiển Quadrotor thích ứng gió**: Quy trình học máy hai giai đoạn giúp ước lượng gió từ động học trên bo mạch và tối ưu hóa bộ điều khiển RL, giảm 48% sai số bám quỹ đạo trong điều kiện gió nhiễu động.
+- **Độ bền vững PBE (Programming-by-Example)**: Nghiên cứu về sự phá hoại ví dụ có chủ đích (worst-case corruption) và đề xuất cơ chế phòng thủ VPA (Version-space Partition Aggregation).
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)|Nghiên cứu và Phát triển AI (Kỹ thuật) — chi tiết]]
 
-## Nguồn (15)
+## Nguồn (25)
+- [[2026-07-04_radar_Verifiable_Knowledge_Expansion|Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis]] · [link](https://arxiv.org/abs/2607.01773) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Wind-Aware_Reinforcement_Learn|Wind-Aware Reinforcement Learning Control of a Small Quadrotor Using Learned Onboard Wind Estimation in Simulated Atmospheric Turbulence]] · [link](https://arxiv.org/abs/2607.01528) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_X-LogSMask_Expand_Transformer_|X-LogSMask: Expand Transformer for Graph-Structured Data]] · [link](https://arxiv.org/abs/2607.01553) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Role-Aware_Neural_Convex_Diver|Role-Aware Neural Convex Divergence Heads for Asymmetric Representation Learning]] · [link](https://arxiv.org/abs/2607.01762) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_From_Approximation_to_Emergenc|From Approximation to Emergence: A Theory of Deep Learning]] · [link](https://arxiv.org/abs/2607.01311) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_SemHash-LLM_A_Multi-Granularit|SemHash-LLM: A Multi-Granularity Semantic Hashing Framework for Document Deduplication]] · [link](https://arxiv.org/abs/2607.01601) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Actual_causality_in_fault_tree|Actual causality in fault trees]] · [link](https://arxiv.org/abs/2607.01840) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Efficient_Temporal_Point_Proce|Efficient Temporal Point Processes via Monotone Alternating Splines]] · [link](https://arxiv.org/abs/2607.01752) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Predicting_Closed-Loop_Perform|Predicting Closed-Loop Performance of Latent World Models: Offline Checkpoint Selection for MPC and Model-Based RL Under Non-Markovian Rewards in LunarLander]] · [link](https://arxiv.org/abs/2607.01736) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Fixed-Set_Robustness_in_Progra|Fixed-Set Robustness in Programming by Example: Example Corruption and Semantic Partition Recovery]] · [link](https://arxiv.org/abs/2607.01280) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-06-27_radar_Creating_the_NVIDIA_Nemotron_3|Creating the NVIDIA Nemotron 3 Ultra NVFP4 Checkpoint with NVIDIA Model Optimizer]] · [link](https://developer.nvidia.com/blog/creating-the-nvidia-nemotron-3-ultra-nvfp4-checkpoint-with-nvidia-model-optimizer/feed/) · 📅 2026-06-26T18:55:13Z
 - [[2026-06-27_radar_Show_HN_Smart_model_routing_di|Show HN: Smart model routing directly in Claude, Codex and Cursor]] · [link](https://github.com/workweave/router) · 📅 Fri, 26 Jun 2026 16:40:11 +0000
 - [[2026-06-27_radar_One_man_two_kernels_and_a_lot_|One man, two kernels, and a lot of RISC-V]] · [link](https://www.theregister.com/software/2026/06/26/one-man-two-kernels-and-a-lot-of-risc-v/5262858) · 📅 Fri, 26 Jun 2026 15:46:00 +0200
@@ -42,10 +55,6 @@ updated: '2026-07-01'
 - [[2026-06-27_radar_What_We_are_Missing_in_Multimo|What We are Missing in Multimodal LLM Evaluation?]] · [link](https://arxiv.org/abs/2606.26348) · 📅 Fri, 26 Jun 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm]]
-- [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl]]
-- [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn]]
-- [[Radar — Nghiên cứu Tối ưu hóa Kiến trúc Transformer & Học máy (Transformer Optimization]]
-- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI]]
-- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
-- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết)]]
+- [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]
+- [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến (chi tiết)]]
+- [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl (chi tiết)]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-02
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-04'
 ---
 
 # Phát triển Phần mềm và Lập trình Đồ họa — Chi tiết
@@ -21,3 +25,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-07-02_radar_ZCode_Harness_for_GLM-52|ZCode – Harness for GLM-5.2]] · [link](https://zcode.z.ai/en) · 📅 Wed, 01 Jul 2026 22:03:36 +0000
 - [[2026-07-02_radar_What_to_learn_to_be_a_graphics|What to learn to be a graphics programmer]] · [link](https://blog.demofox.org/2026/07/01/what-to-learn-to-be-a-graphics-programmer/) · 📅 Wed, 01 Jul 2026 17:53:44 +0000
+
+## Liên quan
+- [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]

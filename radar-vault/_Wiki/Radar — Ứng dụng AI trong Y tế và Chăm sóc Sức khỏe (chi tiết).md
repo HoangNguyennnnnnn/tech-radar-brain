@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-02'
+updated: '2026-07-04'
 ---
 
 # Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe — Chi tiết
@@ -33,4 +33,5 @@ updated: '2026-07-02'
 - [[2026-06-28_radar_Language-Based_Digital_Twins_f|Language-Based Digital Twins for Elderly Cognitive Assistance]] · [link](https://arxiv.org/abs/2606.27334) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]]
 - [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web]]

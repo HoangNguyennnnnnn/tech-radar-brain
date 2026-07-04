@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-01
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-04'
 ---
 
 # Nghiên cứu học thuật & Thuật toán AI tiên tiến — Chi tiết
@@ -49,3 +53,6 @@ source_count: 15
 - [[2026-07-01_radar_HiComm_Hierarchical_Communicat|HiComm: Hierarchical Communication for Multi-agent Reinforcement Learning]] · [link](https://arxiv.org/abs/2606.29126) · 📅 Tue, 30 Jun 2026 00:00:00 -0400
 - [[2026-07-01_radar_ReGuide_From_Test-Time_Guidanc|ReGuide: From Test-Time Guidance to Self-Improving Diffusion Policies]] · [link](https://arxiv.org/abs/2606.28939) · 📅 Tue, 30 Jun 2026 00:00:00 -0400
 - [[2026-07-01_radar_When_LLMs_Develop_Languages_Sy|When LLMs Develop Languages: Symbolic Communication for Efficient Multi-Agent Reasoning]] · [link](https://arxiv.org/abs/2606.29354) · 📅 Tue, 30 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]]

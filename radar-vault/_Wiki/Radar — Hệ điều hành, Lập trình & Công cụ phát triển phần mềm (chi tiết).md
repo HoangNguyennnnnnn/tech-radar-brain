@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-02'
+updated: '2026-07-04'
 ---
 
 # Hệ điều hành, Lập trình & Công cụ phát triển phần mềm — Chi tiết
@@ -36,4 +36,5 @@ updated: '2026-07-02'
 - [[2026-07-01_radar_No_more_Java_refills_for_Intel|No more Java refills for Intel Macs after JDK 27, says Oracle]] · [link](https://www.theregister.com/software/2026/06/30/no-more-java-refills-for-intel-macs-after-jdk-27-says-oracle/5263667) · 📅 Tue, 30 Jun 2026 12:00:00 +0200
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]
 - [[Radar — Phát triển Phần mềm và Lập trình Đồ họa]]

@@ -887,3 +887,30 @@
 
 ## [2026-07-03] evolve | Radar — Tin tức sự kiện & Thiết kế
 → nối Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu, Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm, Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)
+
+## [2026-07-04] radar | 8 note
+→ mode=llm · 7 cập nhật · 0 archived
+
+## [2026-07-04] evolve | Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasus
+→ nối Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết), Radar — Phát triển Phần mềm và Lập trình Đồ họa, Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết)
+
+## [2026-07-04] evolve | Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị
+→ nối Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết), Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị, Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)
+
+## [2026-07-04] evolve | Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm
+→ nối Radar — Phát triển Phần mềm và Lập trình Đồ họa (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)
+
+## [2026-07-04] evolve | Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn (chi tiết), Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết)
+
+## [2026-07-04] evolve | Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính
+→ nối Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)
+
+## [2026-07-04] evolve | Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn
+→ nối Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe, Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology, Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết)
+
+## [2026-07-04] evolve | Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-04] evolve | Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)
+→ nối Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl (chi tiết), Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến (chi tiết), Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến

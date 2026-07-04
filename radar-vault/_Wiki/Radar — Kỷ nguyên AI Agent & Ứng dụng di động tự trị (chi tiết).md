@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-01
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-04'
 ---
 
 # Kỷ nguyên AI Agent & Ứng dụng di động tự trị — Chi tiết
@@ -25,3 +29,6 @@ source_count: 5
 - [[2026-07-01_radar_Claude_Sonnet_5|Claude Sonnet 5]] · [link](https://www.anthropic.com/news/claude-sonnet-5) · 📅 Tue, 30 Jun 2026 17:59:52 +0000
 - [[2026-07-01_radar_Acti_puts_AI_agents_directly_i|Acti puts AI agents directly into your smartphone keyboard]] · [link](https://techcrunch.com/2026/06/30/acti-puts-ai-agents-directly-into-your-smartphone-keyboard/) · 📅 Tue, 30 Jun 2026 17:52:46 +0000
 - [[2026-07-01_radar_Crypto_exchange_OKX_wants_AI_a|Crypto exchange OKX wants AI agents to hire and pay each other]] · [link](https://techcrunch.com/2026/06/30/crypto-exchange-okx-wants-ai-agents-to-hire-and-pay-each-other/) · 📅 Tue, 30 Jun 2026 09:00:00 +0000
+
+## Liên quan
+- [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị]]

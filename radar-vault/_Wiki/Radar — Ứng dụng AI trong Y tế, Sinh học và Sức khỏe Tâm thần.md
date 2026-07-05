@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-30'
+updated: '2026-07-05'
 ---
 
 # Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần
@@ -36,6 +36,7 @@ updated: '2026-06-30'
 - [[2026-06-24_radar_Ensemble_Feature_Selection_and|Ensemble Feature Selection and Harris Hawks Optimization for Explainable Mental Health Risk Prediction in Female Sex Workers]] · [link](https://arxiv.org/abs/2606.24047) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]
 - [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-03
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-05'
 ---
 
 # Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp — Chi tiết
@@ -24,3 +28,6 @@ source_count: 4
 - [[2026-07-03_radar_Jersey_Mikes_IPO_illustrates_h|Jersey Mike’s IPO illustrates how bad the AI hype has become]] · [link](https://techcrunch.com/2026/07/02/jersey-mikes-ipo-illustrates-how-bad-the-ai-hype-has-become/) · 📅 Thu, 02 Jul 2026 20:11:59 +0000
 - [[2026-07-03_radar_Popular_TV-tracking_app_TV_Tim|Popular TV-tracking app TV Time is shutting down as company focuses on AI]] · [link](https://techcrunch.com/2026/07/02/popular-tv-tracking-app-tv-time-is-shutting-down-as-company-focuses-on-ai/) · 📅 Thu, 02 Jul 2026 15:14:03 +0000
 - [[2026-07-03_radar_Microsoft_launches_its_own_AI_|Microsoft launches its own AI deployment company with $2.5 billion commitment]] · [link](https://techcrunch.com/2026/07/02/microsoft-launches-its-own-ai-deployment-company-with-2-5-billion-commitment/) · 📅 Thu, 02 Jul 2026 13:53:00 +0000
+
+## Liên quan
+- [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-02'
+updated: '2026-07-05'
 ---
 
 # Tối ưu hóa Mạng 6G bằng Trí tuệ Nhân tạo
@@ -29,6 +29,7 @@ updated: '2026-07-02'
 - [[2026-07-02_radar_Optimization_Algorithms_for_Jo|Optimization Algorithms for Joint OFDM Waveform Design and RIS Configuration in 6G Networks: From Convex Relaxation to Foundation Models]] · [link](https://arxiv.org/abs/2606.31334) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasus]]
 - [[Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n (chi tiết)]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết)]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết)]]

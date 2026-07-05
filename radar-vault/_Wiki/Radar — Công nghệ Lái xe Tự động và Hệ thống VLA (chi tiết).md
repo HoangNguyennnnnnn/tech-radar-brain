@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-03
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-05'
 ---
 
 # Công nghệ Lái xe Tự động và Hệ thống VLA — Chi tiết
@@ -35,3 +39,6 @@ source_count: 6
 - [[2026-06-24_radar_A_Geometry-Informed_Computer_V|A Geometry-Informed Computer Vision Method for Detecting and Examining Overtaking Vehicles From A Bicycle]] · [link](https://arxiv.org/abs/2606.23699) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Beyond_Bayer_Task-Optimal_Sens|Beyond Bayer: Task-Optimal Sensor Co-Design for Robust Autonomous-Driving Segmentation]] · [link](https://arxiv.org/abs/2606.24096) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_DriveStack-VLA_Render-Teacher_|DriveStack-VLA: Render-Teacher Alignment for BEV-Based DeepStack Vision-Language-Action Model]] · [link](https://arxiv.org/abs/2606.24051) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật]]

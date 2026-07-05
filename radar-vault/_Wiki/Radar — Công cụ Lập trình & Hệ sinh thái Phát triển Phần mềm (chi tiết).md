@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-07-04'
+updated: '2026-07-05'
 ---
 
 # Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm — Chi tiết
@@ -37,4 +37,5 @@ updated: '2026-07-04'
 - [[2026-06-25_radar_Beyond_the_Autoregressive_Hori|Beyond the Autoregressive Horizon: A Comprehensive Survey of Diffusion Models, World Modelling, and State Space Models for Code]] · [link](https://arxiv.org/abs/2606.23690) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasus]]

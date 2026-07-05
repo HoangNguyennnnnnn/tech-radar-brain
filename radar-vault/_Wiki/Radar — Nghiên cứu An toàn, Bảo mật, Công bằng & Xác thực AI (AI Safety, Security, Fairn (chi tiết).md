@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-03'
+updated: '2026-07-05'
 ---
 
 # Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn — Chi tiết
@@ -34,5 +34,6 @@ updated: '2026-07-03'
 - [[2026-06-30_radar_ToE_A_Hierarchical_and_Explain|ToE: A Hierarchical and Explainable Claim Verification Framework with Dynamic Multi-source Evidence Retrieval and Aggregation]] · [link](https://arxiv.org/abs/2606.27736) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật]]
 - [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]]
 - [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl]]

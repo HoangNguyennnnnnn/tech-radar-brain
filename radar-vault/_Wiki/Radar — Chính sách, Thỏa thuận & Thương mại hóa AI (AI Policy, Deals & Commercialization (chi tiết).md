@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-06-30
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-05'
 ---
 
 # Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization — Chi tiết
@@ -20,3 +24,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-06-30_radar_Anthropic_and_Gov_Newsom_forge|Anthropic and Gov. Newsom forge deal allowing California government to use Claude at half price]] · [link](https://techcrunch.com/2026/06/29/anthropic-and-gov-newsom-forge-deal-allowing-california-government-to-use-claude-at-half-price/) · 📅 Mon, 29 Jun 2026 18:10:26 +0000
 - [[2026-06-30_radar_Arena_the_AI_leaderboard_every|Arena, the AI leaderboard everyone uses, is now a $100M business]] · [link](https://techcrunch.com/2026/06/29/arena-the-ai-leaderboard-everyone-uses-is-now-a-100m-business/) · 📅 Mon, 29 Jun 2026 17:39:17 +0000
+
+## Liên quan
+- [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]

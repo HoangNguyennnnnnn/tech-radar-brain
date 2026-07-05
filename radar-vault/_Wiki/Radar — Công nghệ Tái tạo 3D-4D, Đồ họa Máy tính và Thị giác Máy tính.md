@@ -1,5 +1,5 @@
 ---
-source_count: 19
+source_count: 26
 status: draft
 tags:
 - type/radar
@@ -7,26 +7,34 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-04'
+updated: '2026-07-05'
 ---
 
 # Công nghệ Tái tạo 3D/4D, Đồ họa Máy tính và Thị giác Máy tính
 
-> 🔬 Nghiên cứu · 19 nguồn · 🗓 🔄 Cập nhật 2026-07-04
+> 🔬 Nghiên cứu · 26 nguồn · 🗓 🔄 Cập nhật 2026-07-05
 
 ## Điểm chính
 
-- **3D Gaussian Splatting (3DGS)**: Nghiên cứu chỉ ra các đánh giá tiêu chuẩn hiện nay chủ yếu đo lường khả năng nội suy gần quỹ đạo thay vì khả năng khái quát hóa không gian (sai lệch từ 3–12dB).
-- **AnchorSplat**: Khung tinh chỉnh chi tiết 3DGS trực tiếp trên cấu trúc 3D, không cần ảnh đa góc nhìn gốc, đạt tốc độ xử lý nhanh hơn tới $10^5$ lần so với các phương pháp tối ưu hóa truyền thống.
-- **Kiểu hình thực vật 3D**: Ứng dụng mô hình nền tảng 3D (3DFM) giúp rút ngắn thời gian tái tạo kiểu hình cây trồng từ 6.52 phút xuống còn 1.58 giây từ video điện thoại.
-- **LASER**: Khung hậu huấn luyện giúp khắc phục hiện tượng "quên thị giác" (visual forgetting) ở các mô hình thị giác-ngôn ngữ lớn (LVLM) bằng cách điều hòa quỹ đạo chú ý và triệt tiêu các token "bồn chứa" (sink tokens) không liên quan.
-- **Chưng cất mô hình MASt3R**: Nén mô hình nền tảng hình học 3D MASt3R (688M tham số) xuống 7 lần phục vụ cho việc tái tạo 3D bề mặt Mặt Trăng trên các thiết bị phần cứng hạn chế.
+- Thư viện số Anna's Archive treo thưởng 200.000 USD cho bất kỳ ai tìm ra phương pháp khả thi để quét và tải xuống toàn bộ cơ sở dữ liệu sách của Google Books.
+- Nghiên cứu chỉ ra các đánh giá 3D Gaussian Splatting (3DGS) tiêu chuẩn hiện nay chủ yếu đo lường khả năng nội suy gần quỹ đạo (interpolation) thay vì khả năng tổng quát hóa không gian (extrapolation).
+- Đề xuất X-LogSMask giới thiệu mặt nạ cấu trúc logarit đa đầu giúp nhúng trực tiếp cấu trúc liên kết đồ thị vào logits chú ý của Transformer.
+- Nghiên cứu đề xuất đầu phân kỳ lồi thần kinh nhận biết vai trò (role-aware neural convex divergence head) phục vụ cho việc học biểu diễn bất đối xứng trong các quan hệ có hướng.
+- Nghiên cứu Spatial-Temporal Expert Learning đề xuất mô hình chuyên gia nhận biết đầu vào để nâng cao khả năng khai thác thông tin chi tiết trong bài toán nhận diện lại người qua video (Video Re-ID).
+- David Potter, nhà tiên phong của ngành công nghệ Anh và là người sáng lập hãng máy tính bỏ túi mang tính biểu tượng Psion, qua đời ở tuổi 82 vào ngày 28/6/2026.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính (chi tiết)|Công nghệ Tái tạo 3D/4D, Đồ họa Máy tính và Thị giác Máy tính — chi tiết]]
 
-## Nguồn (19)
+## Nguồn (26)
+- [[2026-07-05_radar_Google_Books_or_similar_all_bo|Google Books (or similar) all book scans – $200k bounty (2025)]] · [link](https://software.annas-archive.gl/AnnaArchivist/annas-archive/-/work_items/234) · 📅 Sat, 04 Jul 2026 16:51:26 +0000
+- [[2026-07-04_radar_The_only_AI_glossary_youll_nee|The only AI glossary you’ll need this year]] · [link](https://techcrunch.com/2026/07/03/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/) · 📅 Fri, 03 Jul 2026 21:20:00 +0000
+- [[2026-07-04_radar_I_Wasnt_Allowed_Prompting_Chat|I Wasn't Allowed Prompting ChatGPT During My Chalk Talk: This Is Discrimination (2025)]] · [link](https://inpreparation.substack.com/p/opinion-i-was-not-allowed-to-type) · 📅 Fri, 03 Jul 2026 17:46:10 +0000
+- [[2026-07-05_radar_David_Potter_the_man_who_put_P|David Potter, the man who put Psion in the palm of your hand, logs off at 82]] · [link](https://www.theregister.com/personal-tech/2026/07/03/david-potter-the-man-who-put-psion-in-the-palm-of-your-hand-logs-off-at-82/5266624) · 📅 Fri, 03 Jul 2026 19:24:00 +0200
+- [[2026-07-04_radar_Wind-Aware_Reinforcement_Learn|Wind-Aware Reinforcement Learning Control of a Small Quadrotor Using Learned Onboard Wind Estimation in Simulated Atmospheric Turbulence]] · [link](https://arxiv.org/abs/2607.01528) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_X-LogSMask_Expand_Transformer_|X-LogSMask: Expand Transformer for Graph-Structured Data]] · [link](https://arxiv.org/abs/2607.01553) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Role-Aware_Neural_Convex_Diver|Role-Aware Neural Convex Divergence Heads for Asymmetric Representation Learning]] · [link](https://arxiv.org/abs/2607.01762) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_Spatial-Temporal_Expert_Learni|Spatial-Temporal Expert Learning for Video-based Person Re-identification]] · [link](https://arxiv.org/abs/2607.01353) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_Mind_the_Gap_Standard_3DGS_Eva|Mind the Gap: Standard 3DGS Evaluation Primarily Measures Near-Trajectory Interpolation]] · [link](https://arxiv.org/abs/2607.01556) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_MIBE_Multi-subject_Interaction|MIBE: Multi-subject Interaction Benchmark and Evaluator for Personalized Image Generation]] · [link](https://arxiv.org/abs/2607.01383) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
@@ -48,6 +56,6 @@ updated: '2026-07-04'
 - [[2026-07-02_radar_Thinking_Before_Retrieving_Rob|Thinking Before Retrieving: Robust Zero-Shot Composed Image Retrieval via Strategic Planning and Self-Criticism]] · [link](https://arxiv.org/abs/2606.31222) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)]]
-- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
-- [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)]]
+- [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần]]
+- [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết)]]
+- [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-03
-status: draft
 source_count: 18
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-05'
 ---
 
 # Mô hình Đa phương tiện và Thị giác Máy tính — Chi tiết
@@ -69,3 +73,6 @@ Các nghiên cứu mới trong lĩnh vực thị giác máy tính và xử lý �
 - [[2026-06-24_radar_Beyond_Bayer_Task-Optimal_Sens|Beyond Bayer: Task-Optimal Sensor Co-Design for Robust Autonomous-Driving Segmentation]] · [link](https://arxiv.org/abs/2606.24096) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Data_Scale_Not_Latency_Shapes_|Data Scale, Not Latency, Shapes Cross-Lingual Encoder Transfer in Streaming ASR]] · [link](https://arxiv.org/abs/2606.24169) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Fabric_Image_Demoireing_Benchm|Fabric Image Demoir\'eing Benchmark from Synthesis to Restoration]] · [link](https://arxiv.org/abs/2606.24072) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình]]

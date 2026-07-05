@@ -914,3 +914,33 @@
 
 ## [2026-07-04] evolve | Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)
 → nối Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl (chi tiết), Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến (chi tiết), Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến
+
+## [2026-07-05] radar | 9 note
+→ mode=llm · 7 cập nhật · 0 archived
+
+## [2026-07-05] evolve | Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)
+→ nối Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization (chi tiết), Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á
+
+## [2026-07-05] evolve | Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasus
+→ nối Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết), Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n (chi tiết), Radar — Tối ưu hóa Mạng 6G bằng Trí tuệ Nhân tạo
+
+## [2026-07-05] evolve | Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp
+→ nối Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp, Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp (chi tiết), Radar — AI trong Pháp luật và Quản trị Doanh nghiệp
+
+## [2026-07-05] evolve | Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật
+→ nối Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn (chi tiết), Radar — AI trong Pháp luật và Quản trị Doanh nghiệp, Radar — Công nghệ Lái xe Tự động và Hệ thống VLA (chi tiết)
+
+## [2026-07-05] evolve | Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng
+→ nối Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI, Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu, Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ
+
+## [2026-07-05] evolve | Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn
+→ nối Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI, Radar — Hạ tầng, Phần cứng và Năng lượng, Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI (chi tiết)
+
+## [2026-07-05] evolve | Radar — Tác nhân AI và Khả năng Giải thích Mô hình
+→ nối Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết), Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI (chi tiết), Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn (chi tiết)
+
+## [2026-07-05] evolve | Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật, Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)
+
+## [2026-07-05] evolve | Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính
+→ nối Radar — Tin tức Công nghệ và Tài chính nổi bật khác, Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần

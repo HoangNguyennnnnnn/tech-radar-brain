@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-02
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-06'
 ---
 
 # Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI — Chi tiết
@@ -18,3 +22,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-07-02_radar_Venice_AI_becomes_a_unicorn_wi|Venice AI becomes a unicorn with $65M Series A as its privacy-first AI platform takes off]] · [link](https://techcrunch.com/2026/07/01/venice-ai-becomes-a-unicorn-with-65m-series-a-as-its-privacy-first-ai-platform-takes-off/) · 📅 Wed, 01 Jul 2026 14:25:23 +0000
 - [[2026-07-02_radar_ComplianceGate_Classifier-Gate|ComplianceGate: Classifier-Gated Multi-Tier LLM Routing for Inference in Regulated Industries]] · [link](https://arxiv.org/abs/2606.31163) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI]]

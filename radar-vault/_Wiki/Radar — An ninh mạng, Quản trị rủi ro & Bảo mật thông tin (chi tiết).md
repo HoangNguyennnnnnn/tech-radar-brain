@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-01
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-06'
 ---
 
 # An ninh mạng, Quản trị rủi ro & Bảo mật thông tin — Chi tiết
@@ -26,3 +30,6 @@ source_count: 5
 - [[2026-07-01_radar_AI_agents_Cause_of_database_sp|AI agents: Cause of database sprawl. And also the proposed solution]] · [link](https://www.theregister.com/ai-and-ml/2026/06/30/ai-agents-cause-of-database-sprawl-and-also-the-proposed-solution/5264430) · 📅 Tue, 30 Jun 2026 18:01:00 +0200
 - [[2026-07-01_radar_Why_Accessibility_Is_An_Operat|Why Accessibility Is An Operational Capability, Not A Feature]] · [link](https://smashingmagazine.com/2026/06/why-accessibility-operational-capability-not-feature/) · 📅 Tue, 30 Jun 2026 12:00:00 GMT
 - [[2026-07-01_radar_Microsoft_builds_a_bouncer_to_|Microsoft builds a bouncer to keep bots out of Teams meetings]] · [link](https://www.theregister.com/software/2026/06/30/microsoft-builds-a-bouncer-to-keep-bots-out-of-teams-meetings/5264199) · 📅 Tue, 30 Jun 2026 08:11:03 +0200
+
+## Liên quan
+- [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]

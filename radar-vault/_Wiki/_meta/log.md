@@ -944,3 +944,39 @@
 
 ## [2026-07-05] evolve | Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính
 → nối Radar — Tin tức Công nghệ và Tài chính nổi bật khác, Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần
+
+## [2026-07-06] radar | 11 note
+→ mode=llm · 7 cập nhật · 0 archived
+
+## [2026-07-06] evolve | Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasus
+→ nối Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-06] evolve | Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI
+→ nối Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati, Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường, Radar — Đầu tư và Xu hướng Thị trường AI (chi tiết)
+
+## [2026-07-06] evolve | Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI
+→ nối Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web, Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ, Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết)
+
+## [2026-07-06] evolve | Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng
+→ nối Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe, Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-06] evolve | Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm
+→ nối Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết), Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude) (chi tiết), Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)
+
+## [2026-07-06] evolve | Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường
+→ nối Radar — Hạ tầng, Phần cứng và Năng lượng, Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El (chi tiết), Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El
+
+## [2026-07-06] evolve | Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng
+→ nối Radar — Chính sách và Quản lý AI (chi tiết), Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết), Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống
+
+## [2026-07-06] evolve | Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm
+→ nối Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — Phát triển Phần mềm và Lập trình Đồ họa, Radar — Phát triển Phần mềm và Lập trình Đồ họa (chi tiết)
+
+## [2026-07-06] evolve | Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần, Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology (chi tiết), Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết)
+
+## [2026-07-06] evolve | Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính
+→ nối Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường (chi tiết), Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin (chi tiết)
+
+## [2026-07-06] evolve | Radar — Thiết bị Phần cứng AI Thế hệ mới
+→ nối Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati, Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết), Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI

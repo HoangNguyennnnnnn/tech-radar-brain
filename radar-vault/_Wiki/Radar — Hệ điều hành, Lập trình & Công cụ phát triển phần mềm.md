@@ -1,32 +1,46 @@
 ---
-source_count: 7
+source_count: 20
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-01'
+updated: '2026-07-06'
 ---
 
 # Hệ điều hành, Lập trình & Công cụ phát triển phần mềm
 
-> 📄 Thông tin · 7 nguồn · 🗓 🆕 Mới 2026-07-01
+> 🔬 Nghiên cứu · 20 nguồn · 🗓 🔄 Cập nhật 2026-07-06
 
 ## Điểm chính
 
-- Nhà phát triển công bố "webernetes", phiên bản chuyển đổi một phần của Kubernetes sang TypeScript chạy trực tiếp trên trình duyệt web.
-- IBM Research giới thiệu ScarfBench, bộ công cụ đánh giá (benchmark) khả năng của AI Agent trong việc di chuyển (migration) các framework Java doanh nghiệp.
-- Microsoft ra mắt bản thử nghiệm WSL containers, cho phép chạy container Linux trực tiếp trên Windows thông qua dòng lệnh `wslc.exe`.
-- Kỹ sư Marcin Juszkiewicz kết thúc thử nghiệm dùng máy tính Arm64 (Ampere Altra) làm việc hàng ngày vì hiệu năng kém hơn chip AMD Ryzen 5 3600 từ năm 2019.
-- Oracle ngừng hỗ trợ cổng macOS/x64 cho bộ công cụ JDK từ phiên bản 27 (tháng 9/2026), đồng bộ với lộ trình khai tử chip Intel của Apple.
+- Lỗi phân cụm token suy luận (reasoning-token clustering) tại các mốc cố định trên GPT-5.5 Codex gây suy giảm hiệu năng trong các tác vụ phức tạp.
+- Phương pháp PMD (Procedural Memory Distillation) giúp LLM tự cải thiện bằng cách chuyển đổi tín hiệu liên kết giữa các tập phim thành bộ nhớ quy trình.
+- Khung nghiên cứu InfoDelphi chứng minh việc thiết lập bất đối xứng thông tin (information asymmetry) giúp cải thiện hiệu quả thảo luận của hệ thống đa tác nhân (multi-agent).
+- Giao thức BOUNDARY_SYNC đo lường hiện tượng đồng nhất hóa biểu diễn (representational coupling) khi các tác nhân LLM giao tiếp với nhau.
+- Thuật toán C3RL và chiến lược CAS giúp hiệu chuẩn độ tự tin của LLM để tối ưu hóa tài nguyên tính toán khi suy luận.
+- Hệ thống DeadPool hỗ trợ huấn luyện LLM quy mô lớn không gián đoạn nhờ cơ chế thay thế nóng (hot-swapping) nút lỗi với chi phí sao lưu bằng không.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)|Hệ điều hành, Lập trình & Công cụ phát triển phần mềm — chi tiết]]
 
-## Nguồn (7)
+## Nguồn (20)
+- [[2026-07-05_radar_GPT-55_Codex_reasoning-token_c|GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance]] · [link](https://github.com/openai/codex/issues/30364) · 📅 Sat, 04 Jul 2026 21:51:09 +0000
+- [[2026-07-04_radar_Verifiable_Knowledge_Expansion|Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis]] · [link](https://arxiv.org/abs/2607.01773) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_X-LogSMask_Expand_Transformer_|X-LogSMask: Expand Transformer for Graph-Structured Data]] · [link](https://arxiv.org/abs/2607.01553) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Role-Aware_Neural_Convex_Diver|Role-Aware Neural Convex Divergence Heads for Asymmetric Representation Learning]] · [link](https://arxiv.org/abs/2607.01762) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Procedural_Memory_Distillation|Procedural Memory Distillation: Online Reflection for Self-Improving Language Models]] · [link](https://arxiv.org/abs/2607.01480) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Diverse_Evidence_Better_Foreca|Diverse Evidence, Better Forecasts: Multi-Agent Deliberation Under Information Asymmetry]] · [link](https://arxiv.org/abs/2607.01661) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_From_Approximation_to_Emergenc|From Approximation to Emergence: A Theory of Deep Learning]] · [link](https://arxiv.org/abs/2607.01311) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_BOUNDARY_SYNC_Measuring_Commun|BOUNDARY_SYNC: Measuring Communication-Induced Representational Coupling in Multi-Agent LLM Systems]] · [link](https://arxiv.org/abs/2607.01600) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_SemHash-LLM_A_Multi-Granularit|SemHash-LLM: A Multi-Granularity Semantic Hashing Framework for Document Deduplication]] · [link](https://arxiv.org/abs/2607.01601) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_Scaling_with_Confidence_Calibr|Scaling with Confidence: Calibrating Confidence of LLMs for Adaptive Test Time Scaling]] · [link](https://arxiv.org/abs/2607.01612) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_EO-Agents_A_Three-Agent_LLM_Pi|EO-Agents: A Three-Agent LLM Pipeline for Earth Observation Hypothesis Generation]] · [link](https://arxiv.org/abs/2607.01584) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_WARP_Weight-Space_Analysis_for|WARP: Weight-Space Analysis for Recovering Training Data Portfolios]] · [link](https://arxiv.org/abs/2607.01686) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+- [[2026-07-04_radar_DeadPool_Resilient_LLM_Trainin|DeadPool: Resilient LLM Training with Hot-Swapping via Zero-Overhead Checkpoint]] · [link](https://arxiv.org/abs/2607.01646) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-01_radar_I_ported_Kubernetes_to_the_bro|I ported Kubernetes to the browser]] · [link](https://ngrok.com/blog/i-ported-kubernetes-to-the-browser) · 📅 Tue, 30 Jun 2026 20:48:36 +0000
 - [[2026-07-01_radar_ScarfBench_Benchmarking_AI_Age|ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration]] · [link](https://huggingface.co/blog/ibm-research/scarfbench) · 📅 Tue, 30 Jun 2026 18:32:50 GMT
 - [[2026-07-01_radar_Microsoft_previews_Linux_conta|Microsoft previews Linux containers that run in Windows]] · [link](https://www.theregister.com/virtualization/2026/06/30/microsoft-previews-linux-containers-that-run-in-windows/5264468) · 📅 Tue, 30 Jun 2026 17:18:00 +0200
@@ -36,6 +50,6 @@ updated: '2026-07-01'
 - [[2026-07-01_radar_No_more_Java_refills_for_Intel|No more Java refills for Intel Macs after JDK 27, says Oracle]] · [link](https://www.theregister.com/software/2026/06/30/no-more-java-refills-for-intel-macs-after-jdk-27-says-oracle/5263667) · 📅 Tue, 30 Jun 2026 12:00:00 +0200
 
 ## Liên quan
-- [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
-- [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]]
-- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
+- [[Radar — Phát triển Phần mềm và Lập trình Đồ họa (chi tiết)]]
+- [[Radar — Phát triển Phần mềm và Lập trình Đồ họa]]
+- [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết)]]

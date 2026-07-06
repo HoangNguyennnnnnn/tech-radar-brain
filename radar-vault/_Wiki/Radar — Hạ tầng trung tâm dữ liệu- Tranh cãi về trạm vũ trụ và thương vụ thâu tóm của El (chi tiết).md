@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-03'
+updated: '2026-07-06'
 ---
 
 # Hạ tầng trung tâm dữ liệu: Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El — Chi tiết
@@ -27,4 +27,5 @@ updated: '2026-07-03'
 - [[2026-06-28_radar_FTC_gives_Musk_the_OK_to_acqui|FTC gives Musk the OK to acquire SpaceX alumni startup Mesh]] · [link](https://techcrunch.com/2026/06/26/ftc-gives-musk-the-ok-to-acquire-spacex-alumni-startup-mesh/) · 📅 Sat, 27 Jun 2026 00:38:34 +0000
 
 ## Liên quan
+- [[Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường]]
 - [[Radar — Hạ tầng, Phần cứng và Năng lượng]]

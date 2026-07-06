@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-06-30
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-06'
 ---
 
 # Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology  — Chi tiết
@@ -30,3 +34,6 @@ source_count: 7
 - [[2026-06-30_radar_Compression-Driven_Anomaly_Det|Compression-Driven Anomaly Detection in Brain MRI Using an Interpretable Quantum Autoencoder]] · [link](https://arxiv.org/abs/2606.27411) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 - [[2026-06-30_radar_Aloe-Vision_Robust_Vision-Lang|Aloe-Vision: Robust Vision-Language Models for Healthcare]] · [link](https://arxiv.org/abs/2606.27500) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 - [[2026-06-30_radar_Explainable_AI_for_Biodiversit|Explainable AI for Biodiversity Monitoring and Ecological Image Analysis]] · [link](https://arxiv.org/abs/2606.27667) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]]

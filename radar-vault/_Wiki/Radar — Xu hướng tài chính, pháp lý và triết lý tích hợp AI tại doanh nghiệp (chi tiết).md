@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-05
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-06'
 ---
 
 # Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp — Chi tiết
@@ -25,3 +29,6 @@ source_count: 5
 - [[2026-07-05_radar_What_is_Mistral_AI_Everything_|What is Mistral AI? Everything to know about the OpenAI competitor]] · [link](https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/) · 📅 Sat, 04 Jul 2026 15:51:32 +0000
 - [[2026-07-04_radar_Users_Dont_Need_More_Tools_The|Users Don’t Need More Tools: They Need Seamless Integrations]] · [link](https://smashingmagazine.com/2026/07/users-dont-need-more-tools-need-seamless-integrations/) · 📅 Fri, 03 Jul 2026 13:00:00 GMT
 - [[2026-07-05_radar_AI_bills_are_baffling_the_C-su|AI bills are baffling the C-suite after shift to usage-based pricing]] · [link](https://www.theregister.com/ai-and-ml/2026/07/03/ai-bills-are-baffling-the-c-suite-after-shift-to-usage-based-pricing/5266383) · 📅 Fri, 03 Jul 2026 12:35:00 +0200
+
+## Liên quan
+- [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]]

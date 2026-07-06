@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-04'
+updated: '2026-07-06'
 ---
 
 # Phát triển Phần mềm và Lập trình Đồ họa — Chi tiết
@@ -27,4 +27,5 @@ updated: '2026-07-04'
 - [[2026-07-02_radar_What_to_learn_to_be_a_graphics|What to learn to be a graphics programmer]] · [link](https://blog.demofox.org/2026/07/01/what-to-learn-to-be-a-graphics-programmer/) · 📅 Wed, 01 Jul 2026 17:53:44 +0000
 
 ## Liên quan
+- [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm]]
 - [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]

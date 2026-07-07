@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-06'
+updated: '2026-07-07'
 ---
 
 # Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng
@@ -35,6 +35,7 @@ updated: '2026-07-06'
 - [[2026-07-04_radar_Users_Dont_Need_More_Tools_The|Users Don’t Need More Tools: They Need Seamless Integrations]] · [link](https://smashingmagazine.com/2026/07/users-dont-need-more-tools-need-seamless-integrations/) · 📅 Fri, 03 Jul 2026 13:00:00 GMT
 
 ## Liên quan
+- [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]

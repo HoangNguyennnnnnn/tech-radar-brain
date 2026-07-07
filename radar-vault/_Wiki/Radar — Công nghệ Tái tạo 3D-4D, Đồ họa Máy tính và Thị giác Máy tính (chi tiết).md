@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-06
-status: draft
 source_count: 26
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-07'
 ---
 
 # Công nghệ Tái tạo 3D/4D, Đồ họa Máy tính và Thị giác Máy tính — Chi tiết
@@ -55,3 +59,6 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, đã tích h
 - [[2026-07-02_radar_Patch-PODiff-ViT_Structured_La|Patch-PODiff-ViT: Structured Latent Diffusion with Patchwise POD for Super-Resolution and Uncertainty Quantification]] · [link](https://arxiv.org/abs/2606.31290) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 - [[2026-07-02_radar_DLGStream_Dynamic_Language-emb|DLGStream: Dynamic Language-embedded Guassian Splatting for Open-vocabulary Enabled Free-viewpoint Video Streaming]] · [link](https://arxiv.org/abs/2606.28840) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 - [[2026-07-02_radar_Thinking_Before_Retrieving_Rob|Thinking Before Retrieving: Robust Zero-Shot Composed Image Retrieval via Strategic Planning and Self-Criticism]] · [link](https://arxiv.org/abs/2606.31222) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]]

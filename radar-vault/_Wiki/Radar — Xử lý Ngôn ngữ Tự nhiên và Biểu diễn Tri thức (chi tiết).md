@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-02'
+updated: '2026-07-07'
 ---
 
 # Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức — Chi tiết
@@ -29,4 +29,5 @@ updated: '2026-07-02'
 - [[2026-07-02_radar_Visualizing_High-Dimensional_G|Visualizing High-Dimensional Graph Embeddings via Informed Multi-View Projections]] · [link](https://arxiv.org/abs/2606.31119) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Thuế nhập khẩu mới của EU và rào cản đối với linh kiện giá rẻ]]
 - [[Radar — Giới hạn Đo lường và Đạo đức trong AI Nhận diện Cảm xúc]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-26'
+updated: '2026-07-07'
 ---
 
 # AI trong Khảo cổ học và Khám phá Khoa học
@@ -28,6 +28,7 @@ updated: '2026-06-26'
 - [[2026-06-26_radar_Perseverance_rover_finds_even_|Perseverance rover finds even more signs of extinct life on Mars]] · [link](https://www.theregister.com/offbeat/2026/06/25/perseverance-rover-finds-even-more-signs-of-extinct-life-on-mars/5262477) · 📅 Thu, 25 Jun 2026 20:38:12 +0200
 
 ## Liên quan
+- [[Radar — Nghiên cứu khoa học và giải mã mô hình ngôn ngữ lớn (LLM)]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]]
 - [[Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết)]]

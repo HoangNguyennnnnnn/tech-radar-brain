@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-25'
+updated: '2026-07-07'
 ---
 
 # Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn
@@ -30,6 +30,7 @@ updated: '2026-06-25'
 - [[2026-06-24_radar_Are_Safety_Guarantees_in_Neura|Are Safety Guarantees in Neural Networks Safe? How to Compute Trustworthy Robustness Certifications]] · [link](https://arxiv.org/abs/2606.23858) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật]]
 - [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]]

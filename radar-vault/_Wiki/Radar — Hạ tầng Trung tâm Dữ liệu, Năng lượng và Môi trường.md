@@ -1,5 +1,5 @@
 ---
-source_count: 2
+source_count: 4
 status: draft
 tags:
 - type/radar
@@ -7,29 +7,30 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-06'
+updated: '2026-07-07'
 ---
 
 # Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường
 
-> 📈 Xu hướng · 2 nguồn · 🗓 🆕 Mới 2026-07-06
+> 📈 Xu hướng · 4 nguồn · 🗓 🔄 Cập nhật 2026-07-07
 
 ## Điểm chính
 
-- Startup Ampera (Mỹ) ra mắt mô-đun lò phản ứng hạt nhân in 3D đầu tiên sử dụng nhiên liệu thorium hướng tới cung cấp năng lượng cho các trung tâm dữ liệu.
-- Liên minh Châu Âu (EU) nới lỏng dự thảo xếp hạng môi trường cho các trung tâm dữ liệu sau áp lực vận động hành lang từ các ông lớn công nghệ.
-- Quy định mới cho phép các trung tâm dữ liệu bù đắp lượng khí thải bằng chứng chỉ năng lượng sạch từ các quốc gia thành viên EU khác nhau.
+- Startup Ampera (Mỹ) ra mắt mô hình lò phản ứng hạt nhân vi mô in 3D đầu tiên sử dụng lõi silicon carbide và nhiên liệu thorium nhằm cung cấp năng lượng sạch cho các trung tâm dữ liệu.
+- Samsung Heavy Industries đặt mục tiêu vận hành trung tâm dữ liệu nổi (FDC) công suất 50 MW đầu tiên vào quý 2 năm 2028, sử dụng nước biển để làm mát.
+- Nghiên cứu từ Phòng thí nghiệm Quốc gia Oak Ridge (ORNL), Cleveland Clinic và IBM đề xuất sử dụng máy tính lượng tử (QPU) và AI để giải quyết bài toán sản xuất hàng loạt nhiên liệu tritium cho phản ứng hạt nhân hợp hạch.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường (chi tiết)|Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường — chi tiết]]
 
-## Nguồn (2)
+## Nguồn (4)
+- [[2026-07-07_radar_Boffins_bet_on_quantum_compute|Boffins bet on quantum computers, AI supers to solve fusion fuel dilemma]] · [link](https://www.theregister.com/science/2026/07/06/boffins-bet-on-quantum-computers-ai-supers-to-solve-fusion-fuel-dilemma/5267199) · 📅 Mon, 06 Jul 2026 22:20:39 +0200
+- [[2026-07-07_radar_Samsung_floats_2028_launch_for|Samsung floats 2028 launch for seaborne datacenter]] · [link](https://www.theregister.com/on-prem/2026/07/06/samsung-floats-2028-launch-for-seaborne-datacenter/5266981) · 📅 Mon, 06 Jul 2026 18:34:00 +0200
 - [[2026-07-05_radar_Startup_targets_datacenters_wi|Startup targets datacenters with 3D-printed nuclear reactor module]] · [link](https://www.theregister.com/systems/2026/07/03/startup-targets-datacenters-with-3d-printed-nuclear-reactor-module/5266480) · 📅 Fri, 03 Jul 2026 15:36:00 +0200
 - [[2026-07-05_radar_EU_appears_to_find_datacenter_|EU appears to find datacenter emissions easier to offset than lobbyists]] · [link](https://www.theregister.com/on-prem/2026/07/03/eu-appears-to-find-datacenter-emissions-easier-to-offset-than-lobbyists/5265814) · 📅 Fri, 03 Jul 2026 11:15:00 +0200
 
 ## Liên quan
-- [[Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El]]
-- [[Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El (chi tiết)]]
-- [[Radar — Hạ tầng, Phần cứng và Năng lượng]]
-- [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]
+- [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]
+- [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent (chi tiết)]]
+- [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent]]

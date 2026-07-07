@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-01'
+updated: '2026-07-07'
 ---
 
 # An ninh mạng, Quản trị rủi ro & Bảo mật thông tin
@@ -33,6 +33,8 @@ updated: '2026-07-01'
 - [[2026-07-01_radar_Microsoft_builds_a_bouncer_to_|Microsoft builds a bouncer to keep bots out of Teams meetings]] · [link](https://www.theregister.com/software/2026/06/30/microsoft-builds-a-bouncer-to-keep-bots-out-of-teams-meetings/5264199) · 📅 Tue, 30 Jun 2026 08:11:03 +0200
 
 ## Liên quan
+- [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]]
+- [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Tin tức khác]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-02'
+updated: '2026-07-07'
 ---
 
 # Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati — Chi tiết
@@ -26,5 +26,6 @@ updated: '2026-07-02'
 - [[2026-06-30_radar_Pocket_raises_11M_in_bet_on_ri|Pocket raises $11M in bet on rising demand for AI note-taking devices]] · [link](https://techcrunch.com/2026/06/29/pocket-raises-11m-in-bet-on-rising-demand-for-ai-note-taking-devices/) · 📅 Mon, 29 Jun 2026 13:16:00 +0000
 
 ## Liên quan
+- [[Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasus]]
 - [[Radar — Thiết bị Phần cứng AI Thế hệ mới]]
 - [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp]]

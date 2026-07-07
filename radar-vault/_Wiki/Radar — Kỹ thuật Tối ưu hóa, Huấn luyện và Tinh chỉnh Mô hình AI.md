@@ -1,33 +1,42 @@
 ---
-source_count: 22
+source_count: 33
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/nghiên-cứu
+- radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-06'
+updated: '2026-07-07'
 ---
 
 # Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI
 
-> 🔬 Nghiên cứu · 22 nguồn · 🗓 🔄 Cập nhật 2026-07-04
+> 📄 Thông tin · 33 nguồn · 🗓 🔄 Cập nhật 2026-07-07
 
 ## Điểm chính
 
-- **Chạy LLM cục bộ**: Hướng dẫn của jamesob cho thấy cấu hình phần cứng từ $2k (chạy Qwen) đến $40k (gần đạt mức Opus) sử dụng GPU RTX PRO 6000 và CPU EPYC cũ để tự vận hành các mô hình SOTA tại nhà.
-- **Kiến trúc Wiola**: Mô hình ngôn ngữ nhỏ (SLM) hoàn toàn mới, không kế thừa từ GPT/LLaMA, giới thiệu các cải tiến như SRPE, GCLA, ATM, DSFF và WiolaRMSNorm.
-- **DeadPool**: Giải pháp huấn luyện LLM có khả năng phục hồi lỗi phần cứng bằng cơ chế "hot-swapping" (thay nóng node lỗi) và checkpoint trong bộ nhớ không gây hao tổn tài nguyên (zero-overhead).
-- **FADE & SDPO**: FADE tự thích ứng trọng số gradient trong RL giúp tăng tốc độ hội tụ của LLM thêm 20k bước ở quy mô 7B; trong khi SDPO (tự chưng cất on-policy) cảnh báo nguy cơ quên kiến thức cũ và sụp đổ mô hình khi hậu huấn luyện liên tục.
-- **NightVision & WARP**: NightVision ước tính kích thước ẩn, độ sâu và số lượng tham số của LLM thông qua các API bị hạn chế nghiêm ngặt; WARP khôi phục tỷ lệ dữ liệu huấn luyện trực tiếp từ trọng số của mô hình đã fine-tune.
-- **HECATE**: Công cụ đầu tiên đánh giá độ phức tạp của ứng dụng tích hợp LLM ở cả lớp code và lớp prompt (Prompt-as-Specification).
+- Ngôn ngữ lập trình Zig chuyển toàn bộ tính năng quản lý gói từ trình biên dịch sang hệ thống build (maker process) để tăng tính linh hoạt và an toàn.
+- Kani, một công cụ kiểm tra mô hình (model checker) mã nguồn mở dành cho Rust, giúp xác minh tính đúng đắn của các thao tác không an toàn (unsafe) và ngăn chặn lỗi runtime panic.
+- GitHub rút lại chương trình tặng đĩa CD chứa mã nguồn kho lưu trữ (repo) công khai sau khi hứng chịu làn sóng chế giễu từ cộng đồng mạng.
+- Trang web OpenWrt One áp dụng giải pháp "Anubis" (sử dụng cơ chế Proof-of-Work) để ngăn chặn các công ty AI tự ý quét dữ liệu (scraping) gây nghẽn máy chủ.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI (chi tiết)|Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI — chi tiết]]
 
-## Nguồn (22)
+## Nguồn (33)
+- [[2026-07-07_radar_GitHub_cuts_short_offer_to_bur|GitHub cuts short offer to burn repos on CD after mockery ensues]] · [link](https://www.theregister.com/devops/2026/07/06/github-cuts-short-offer-to-burn-repos-on-cd-after-mockery-ensues/5267113) · 📅 Mon, 06 Jul 2026 20:46:45 +0200
+- [[2026-07-07_radar_OpenWrt_One_Open_Hardware_Rout|OpenWrt One – Open Hardware Router]] · [link](https://openwrt.org/toh/openwrt/one) · 📅 Mon, 06 Jul 2026 18:23:12 +0000
+- [[2026-07-07_radar_Kani_A_Model_Checker_for_Rust|Kani: A Model Checker for Rust]] · [link](https://arxiv.org/abs/2607.01504) · 📅 Mon, 06 Jul 2026 15:53:24 +0000
+- [[2026-07-06_radar_C_programmers_commit_fresh_cri|C programmers commit fresh crimes against readability]] · [link](https://www.theregister.com/offbeat/2026/07/05/c-programmers-commit-fresh-crimes-against-readability/5265981) · 📅 Sun, 05 Jul 2026 14:00:00 +0200
+- [[2026-07-06_radar_Introduction_to_Compilers_and_|Introduction to Compilers and Language Design (2021)]] · [link](https://dthain.github.io/books/compiler/) · 📅 Sun, 05 Jul 2026 11:54:16 +0000
+- [[2026-07-05_radar_Zig_All_Package_Management_Fun|Zig: All Package Management Functionality Moved from Compiler to Build System]] · [link](https://ziglang.org/devlog/2026/#2026-06-30) · 📅 Sat, 04 Jul 2026 16:30:10 +0000
+- [[2026-07-05_radar_Explanation_of_everything_you_|Explanation of everything you can see in htop/top on Linux (2019)]] · [link](https://peteris.rocks/blog/htop/) · 📅 Sat, 04 Jul 2026 12:00:57 +0000
+- [[2026-07-07_radar_US_investors_will_soon_get_acc|US investors will soon get access to SK Hynix, another memory maker riding the AI boom]] · [link](https://techcrunch.com/2026/07/06/us-investors-will-soon-get-access-to-sk-hynix-another-memory-maker-riding-the-ai-boom/) · 📅 Mon, 06 Jul 2026 23:21:03 +0000
+- [[2026-07-07_radar_Madlad_builds_homebrew_GPU_usi|Madlad builds homebrew GPU using 8,192 RISC-V chips]] · [link](https://www.theregister.com/systems/2026/07/06/madlad-builds-homebrew-gpu-using-8192-risc-v-chips/5267175) · 📅 Mon, 06 Jul 2026 21:39:04 +0200
+- [[2026-07-07_radar_AMD_Ryzen_AI_Halo_4k_AI_Dev_Ki|AMD Ryzen AI Halo – $4k AI Dev Kit]] · [link](https://www.lttlabs.com/articles/2026/07/06/amd-ryzen-ai-halo) · 📅 Mon, 06 Jul 2026 15:01:18 +0000
+- [[2026-07-07_radar_AMDs_Ryzen_AI_Halo_makes_local|AMD’s Ryzen AI Halo makes local AI look easy, but at $4K, easy doesn't come cheap]] · [link](https://www.theregister.com/ai-and-ml/2026/07/06/amds-ryzen-ai-halo-makes-local-ai-look-easy-but-at-4k-easy-doesnt-come-cheap/5266711) · 📅 Mon, 06 Jul 2026 17:00:00 +0200
 - [[2026-07-04_radar_Jamesobs_guide_to_running_SOTA|Jamesob's guide to running SOTA LLMs locally]] · [link](https://github.com/jamesob/local-llm) · 📅 Fri, 03 Jul 2026 15:03:43 +0000
 - [[2026-07-04_radar_Procedural_Memory_Distillation|Procedural Memory Distillation: Online Reflection for Self-Improving Language Models]] · [link](https://arxiv.org/abs/2607.01480) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_Scaling_with_Confidence_Calibr|Scaling with Confidence: Calibrating Confidence of LLMs for Adaptive Test Time Scaling]] · [link](https://arxiv.org/abs/2607.01612) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
@@ -52,9 +61,7 @@ updated: '2026-07-06'
 - [[2026-07-02_radar_ISMSelf-Improving_Strategy_Mem|ISM:Self-Improving Strategy Memory for Continual Mathematical Reasoning]] · [link](https://arxiv.org/abs/2606.31191) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Thiết bị Phần cứng AI Thế hệ mới]]
-- [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn]]
-- [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng]]
-- [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết)]]
-- [[Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn (chi tiết)]]
-- [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]
+- [[Radar — Lịch sử máy tính, hệ điều hành cổ điển và tranh chấp bản quyền]]
+- [[Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn]]
+- [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn (chi tiết)]]
+- [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]

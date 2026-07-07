@@ -4,22 +4,21 @@ status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-06'
+updated: '2026-07-07'
 ---
 
 # Thị trường Startup, Tài chính và Xu hướng Định giá AI
 
-> 📈 Xu hướng · 3 nguồn · 🗓 🆕 Mới 2026-07-06
+> 📄 Thông tin · 3 nguồn · 🗓 🔄 Cập nhật 2026-07-07
 
 ## Điểm chính
 
-- Gần 90 startup kỳ lân (unicorn) mới được ghi nhận trong năm 2026, dẫn đầu bởi làn sóng đầu tư vào lĩnh vực AI.
-- Các kỳ lân AI nổi bật bao gồm MainFunc (định giá 2,6 tỷ USD với Genspark), Socket (1 tỷ USD) và EXA (1,95 tỷ USD).
-- Mistral AI (Pháp) đang gọi vốn 3,5 tỷ USD ở mức định giá 23,15 tỷ USD, áp dụng chiến lược triển khai kỹ sư trực tiếp tương tự Palantir.
-- 29% lãnh đạo doanh nghiệp gặp khó khăn trong việc kiểm soát và dự báo chi phí vận hành AI do sự chuyển dịch sang mô hình tính phí theo mức độ sử dụng (usage-based pricing).
+- Gần 90 startup đã đạt danh hiệu kỳ lân (định giá từ 1 tỷ USD trở lên) trong năm 2026 nhờ làn sóng đầu tư mạnh mẽ vào AI và các lĩnh vực khác.
+- MainFunc (sở hữu không gian làm việc AI Genspark) đạt định giá 2,6 tỷ USD sau khi gọi vốn thành công 485 triệu USD vòng Series B.
+- Các kỳ lân nổi bật khác bao gồm nền tảng quản lý tài sản Farther (định giá 1,25 tỷ USD), startup an ninh mạng Socket (định giá 1 tỷ USD) và công ty EXA (định giá 1,95 tỷ USD).
 
 ## Chi tiết
 
@@ -31,6 +30,7 @@ updated: '2026-07-06'
 - [[2026-07-05_radar_AI_bills_are_baffling_the_C-su|AI bills are baffling the C-suite after shift to usage-based pricing]] · [link](https://www.theregister.com/ai-and-ml/2026/07/03/ai-bills-are-baffling-the-c-suite-after-shift-to-usage-based-pricing/5266383) · 📅 Fri, 03 Jul 2026 12:35:00 +0200
 
 ## Liên quan
-- [[Radar — Đầu tư và Xu hướng Thị trường AI (chi tiết)]]
-- [[Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường]]
-- [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati]]
+- [[Radar — Tin tức khác]]
+- [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết)]]
+- [[Radar — Đầu tư và Xu hướng Thị trường AI]]
+- [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính]]

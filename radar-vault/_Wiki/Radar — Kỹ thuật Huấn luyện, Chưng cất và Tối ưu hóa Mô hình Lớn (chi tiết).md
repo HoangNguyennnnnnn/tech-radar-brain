@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-05'
+updated: '2026-07-07'
 ---
 
 # Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn — Chi tiết
@@ -84,4 +84,5 @@ Các kỹ thuật tối ưu hóa toán học, kiến trúc huấn luyện mới 
 - [[2026-06-24_radar_Fast_and_Slow_Variational_Cont|Fast and Slow Variational Continual Learning]] · [link](https://arxiv.org/abs/2606.24007) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI]]
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình]]

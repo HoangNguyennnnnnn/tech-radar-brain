@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-03'
+updated: '2026-07-07'
 ---
 
 # Ứng dụng AI trong Y tế, Khoa học & Đời sống — Chi tiết
@@ -30,6 +30,7 @@ updated: '2026-07-03'
 - [[2026-06-25_radar_Zero-Shot_Neural_Priors_for_Ge|Zero-Shot Neural Priors for Generalizable Cross-Subject and Cross-Task EEG Decoding]] · [link](https://arxiv.org/abs/2606.23706) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]
 - [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông]]

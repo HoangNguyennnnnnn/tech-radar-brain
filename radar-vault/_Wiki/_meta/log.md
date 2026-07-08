@@ -1034,3 +1034,30 @@
 
 ## [2026-07-07] evolve | Radar — Tin tức Công nghệ và Tài chính nổi bật khác
 → nối Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin, Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính (chi tiết), Radar — Tin tức sự kiện & Thiết kế (chi tiết)
+
+## [2026-07-08] radar | 8 note
+→ mode=llm · 5 cập nhật · 0 archived
+
+## [2026-07-08] evolve | Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ
+→ nối Radar — Chính sách và Quản lý AI, Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ, Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết)
+
+## [2026-07-08] evolve | Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị
+→ nối Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị (chi tiết), Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati, Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết)
+
+## [2026-07-08] evolve | Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L
+→ nối Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM), Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy, Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến (chi tiết)
+
+## [2026-07-08] evolve | Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính, Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết)
+
+## [2026-07-08] evolve | Radar — Tin tức sự kiện & Thiết kế
+→ nối Radar — Tin tức Công nghệ và Tài chính nổi bật khác, Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI (chi tiết), Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết)
+
+## [2026-07-08] evolve | Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video
+→ nối Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết), Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-08] evolve | Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính
+→ nối Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết), Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI, Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati
+
+## [2026-07-08] evolve | Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
+→ nối Radar — Tin tức sự kiện & Thiết kế (chi tiết), Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng, Radar — Tin tức sự kiện & Thiết kế

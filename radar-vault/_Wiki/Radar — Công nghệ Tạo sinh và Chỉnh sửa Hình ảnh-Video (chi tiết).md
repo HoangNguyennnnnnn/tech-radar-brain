@@ -1,22 +1,22 @@
 ---
-source_count: 8
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-detail
 type: note
-updated: '2026-06-25'
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
+updated: 2026-07-08
+status: draft
+source_count: 15
 ---
 
 # Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh/Video — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]] · 8 nguồn · 🗓 2026-06-25
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]] · 15 nguồn · 🗓 2026-07-08
 
 ## Tổng hợp đầy đủ
 
-Các nghiên cứu mới tập trung vào việc nâng cao khả năng kiểm soát, tính đa dạng, độ an toàn và khả năng bảo vệ dữ liệu trong các mô hình tạo sinh hình ảnh và video:
+Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật và tích hợp đầy đủ thông tin mới theo các yêu cầu của bạn:
+
+# BẢN CẬP NHẬT TIN CÔNG NGHỆ
+
+## 1. Nghiên cứu mới về mô hình tạo sinh hình ảnh và video (Kiểm soát, đa dạng, an toàn và bảo vệ dữ liệu)
 
 - **Chưng cất mô hình khuếch tán với ARIA (arXiv:2606.23898v1):** Việc chưng cất mô hình khuếch tán có điều kiện từ giáo viên sang học sinh thường gặp khó khăn ngoài phân phối huấn luyện do không gian điều kiện (như prompt văn bản) quá lớn. ARIA giải quyết bằng cách ước tính trực tuyến sự khác biệt giữa giáo viên và học sinh ở cấp độ vùng, từ đó tập trung tài nguyên huấn luyện vào các vùng không gian điều kiện có độ lệch lớn nhất mà vẫn giữ nguyên mục tiêu chưng cất ban đầu.
 
@@ -34,9 +34,30 @@ Các nghiên cứu mới tập trung vào việc nâng cao khả năng kiểm so
 
 - **Ứng dụng chỉnh sửa ảnh EPEdit (arXiv:2606.24057v1):** EPEdit tích hợp một khung backend mạnh mẽ với giao diện người dùng trực quan, hỗ trợ các tác vụ chỉnh sửa ảnh zero-shot dựa trên mô hình Stable Diffusion (như thay thế/xóa đối tượng, đổi nền, đổi tư thế) thông qua mặt nạ (masks) và câu lệnh (prompts) mà không cần huấn luyện lại mô hình.
 
----
+## 2. Nghiên cứu và mô hình AI nền tảng mới
 
-## Nguồn (8)
+- **Cơ chế phối hợp "não - tiểu não" của iFLYTEK-Embodied-Omni:** Báo cáo kỹ thuật từ iFLYTEK công bố mô hình nền tảng đa phương thức hợp nhất cho robot. Hệ thống thiết lập cơ chế phối hợp: mô hình thị giác-ngôn ngữ đóng vai trò là "não" cấp cao để hiểu chỉ thị và lập kế hoạch, trong khi mô hình tạo hành động đóng vai trò là "tiểu não" cấp thấp để chuyển đổi kế hoạch thành các lệnh điều khiển robot cụ thể.
+
+- **Tư duy không gian qua mã hình họa vector với MentalThink (bài 36):** Nghiên cứu giới thiệu phương pháp tư duy bằng mã hình họa vector (SVG) nhằm giải quyết các giới hạn về mặt không gian và thời gian của LLM. Phương pháp này giúp mô hình tự vẽ ra các giả thuyết không gian, kết xuất thử nghiệm và tự sửa lỗi thông qua học tăng cường.
+
+- **Tối ưu hóa bộ nhớ video dài với khung Homer (bài 50):** Khung công nghệ này vượt qua các phương pháp lưu trữ truyền thống bằng cách tổ chức bộ nhớ video dài theo cấu trúc phân cấp (từ nhận thức thô, thực thể lặp lại cho đến các sự kiện có liên kết nhân quả), giúp cải thiện đáng kể điểm số trên các bài kiểm tra Video-MME-Long.
+
+- **Học tăng cường hợp nhất cho lập luận đa phương thức với BRAID (bài 54):** Đề xuất một khung học tăng cường hợp nhất (unified MDP) cho các tác vụ lập luận xen kẽ văn bản-hình ảnh, giúp tối ưu hóa đồng thời cả việc sinh từ và khử nhiễu ảnh thông qua phản hồi từ một giám khảo VLM.
+
+## 3. Sản phẩm và ứng dụng tiêu dùng mới
+
+- **Trình tạo ảnh AI Muse Image của Meta:** Được phát triển bởi Meta Superintelligence Labs và tích hợp miễn phí vào các nền t nền tảng cốt lõi của Meta. Muse Image cung cấp các tính năng bao gồm: gợi ý mẫu (presets), chỉnh sửa ảnh bằng văn bản, xóa vật thể nền, tạo mã QR hoạt động được, và khả năng phối cảnh nội thất tích hợp trực tiếp vào Facebook Marketplace.
+
+- **Trình chỉnh sửa video mới của X (Twitter) trên iOS:** Công cụ do mạng xã hội X của Elon Musk ra mắt nhằm khuyến khích người dùng đăng tải nội dung gốc thay vì sao chép. Công cụ này cho phép phủ phụ đề đa ngôn ngữ và sử dụng ảnh từ thư viện máy làm phông nền xanh.
+
+## Nguồn (15)
+- [[2026-07-08_radar_Meta_rolls_out_Muse_a_new_AI_i|Meta rolls out Muse, a new AI image generator]] · [link](https://techcrunch.com/2026/07/07/meta-rolls-out-muse-a-new-ai-image-generator/) · 📅 Tue, 07 Jul 2026 22:18:10 +0000
+- [[2026-07-08_radar_X_adds_a_video_editor_to_encou|X adds a video editor to encourage creators to post original content, not stolen reposts]] · [link](https://techcrunch.com/2026/07/07/x-adds-a-video-editor-to-encourage-creators-to-post-original-content-not-stolen-reposts/) · 📅 Tue, 07 Jul 2026 15:19:33 +0000
+- [[2026-07-08_radar_iFLYTEK-Embodied-Omni_Technica|iFLYTEK-Embodied-Omni Technical Report]] · [link](https://arxiv.org/abs/2607.02542) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
+- [[2026-07-08_radar_MentalThink_Shaping_Thoughts_i|MentalThink: Shaping Thoughts in Mental SVG World]] · [link](https://arxiv.org/abs/2607.03530) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
+- [[2026-07-08_radar_Attention_Dynamics_in_Diffusio|Attention Dynamics in Diffusion Models: A Visual Analytics Framework for Human-AI Collaboration]] · [link](https://arxiv.org/abs/2607.02563) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
+- [[2026-07-08_radar_Homer_Understanding_Long-form_|Homer: Understanding Long-form Videos with Hierarchical Memory and Agentic Reasoning]] · [link](https://arxiv.org/abs/2607.02588) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
+- [[2026-07-08_radar_Bridging_Interleaved_Multi-Mod|Bridging Interleaved Multi-Modal Reasoning as a Unified Decision Process]] · [link](https://arxiv.org/abs/2607.03748) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 - [[2026-06-24_radar_ARIA_Adaptive_Region-Based_Imp|ARIA: Adaptive Region-Based Importance Allocation for Conditional Diffusion Distillation]] · [link](https://arxiv.org/abs/2606.23898) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Autonomous_Video_Generation_wi|Autonomous Video Generation with Counterfactual Controllability for Self-Evolving World Models]] · [link](https://arxiv.org/abs/2606.24152) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Catastrophic_Compositional_Gen|Catastrophic Compositional Generation: Why Vanilla Diffusion Models Fail to Extrapolate]] · [link](https://arxiv.org/abs/2606.23920) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
@@ -45,6 +66,3 @@ Các nghiên cứu mới tập trung vào việc nâng cao khả năng kiểm so
 - [[2026-06-24_radar_DivRL_Disentangled_Self-Simila|DivRL: Disentangled Self-Similarity Rewards for Diverse Subject-Driven Generation]] · [link](https://arxiv.org/abs/2606.23950) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_DramaDirector_Geometry-Guided_|DramaDirector: Geometry-Guided Short Drama Generation]] · [link](https://arxiv.org/abs/2606.24107) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_EPEdit_Redefining_Image_Editin|EPEdit: Redefining Image Editing with Generative AI and User-Centric Design]] · [link](https://arxiv.org/abs/2606.24057) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
-
-## Liên quan
-- [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D]]

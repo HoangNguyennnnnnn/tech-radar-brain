@@ -1,11 +1,11 @@
 ---
 type: moc
-updated: 2026-07-07
+updated: 2026-07-08
 ---
 
 # Index — Catalog wiki
 
-> 213 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 219 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Maps
 
@@ -22,8 +22,8 @@ updated: 2026-07-07
 - [[Radar — AI trong Sáng tạo, Bản quyền và Kinh tế (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI trong Sáng tạo, Bản quyền và Kinh tế]] · 5 ng · coverage: high (5 nguồn)
 - [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)]] — 📈 Xu hướng · 3 nguồn · 🗓 🆕 Mới 2026-06-26 · coverage: medium (3 nguồn)
 - [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models) (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World- · coverage: medium (3 nguồn)
-- [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]] — ⚠️ Vấn đề · 9 nguồn · 🗓 🔄 Cập nhật 2026-07-07 · coverage: high (9 nguồn)
-- [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư  · coverage: high (9 nguồn)
+- [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]] — 📄 Thông tin · 17 nguồn · 🗓 🔄 Cập nhật 2026-07-08 · coverage: high (17 nguồn)
+- [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư  · coverage: high (17 nguồn)
 - [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin]] — ⚠️ Vấn đề · 5 nguồn · 🗓 🆕 Mới 2026-07-01 · coverage: high (5 nguồn)
 - [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông ti · coverage: high (5 nguồn)
 - [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ]] — 📈 Xu hướng · 7 nguồn · 🗓 🆕 Mới 2026-06-25 · coverage: high (7 nguồn)
@@ -46,6 +46,8 @@ updated: 2026-07-07
 - [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI P · coverage: medium (2 nguồn)
 - [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á]] — 📄 Thông tin · 4 nguồn · 🗓 🆕 Mới 2026-06-28 · coverage: medium (4 nguồn)
 - [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fa · coverage: medium (4 nguồn)
+- [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L]] — 🔬 Nghiên cứu · 10 nguồn · 🗓 🆕 Mới 2026-07-08 · coverage: high (10 nguồn)
+- [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ t · coverage: high (10 nguồn)
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới]] — 🔬 Nghiên cứu · 15 nguồn · 🗓 🆕 Mới 2026-06-28 · coverage: high (15 nguồn)
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thu · coverage: high (15 nguồn)
 - [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng]] — ⚠️ Vấn đề · 3 nguồn · 🗓 🆕 Mới 2026-07-07 · coverage: medium (3 nguồn)
@@ -60,8 +62,8 @@ updated: 2026-07-07
 - [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]] · 6 n · coverage: high (6 nguồn)
 - [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]] — 🔬 Nghiên cứu · 26 nguồn · 🗓 🔄 Cập nhật 2026-07-06 · coverage: high (26 nguồn)
 - [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị  · coverage: high (26 nguồn)
-- [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]] — 🔬 Nghiên cứu · 8 nguồn · 🗓 🆕 Mới 2026-06-25 · coverage: high (8 nguồn)
-- [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]] · coverage: high (8 nguồn)
+- [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]] — 📄 Thông tin · 15 nguồn · 🗓 🔄 Cập nhật 2026-07-08 · coverage: high (15 nguồn)
+- [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]] · coverage: high (15 nguồn)
 - [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D]] — 🔬 Nghiên cứu · 2 nguồn · 🗓 🆕 Mới 2026-06-25 · coverage: medium (2 nguồn)
 - [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D]] · 2 nguồ · coverage: medium (2 nguồn)
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]] — 📈 Xu hướng · 5 nguồn · 🗓 🆕 Mới 2026-06-26 · coverage: high (5 nguồn)
@@ -96,8 +98,8 @@ updated: 2026-07-07
 - [[Radar — Học máy và Học tăng cường trong Bài toán Tối ưu (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Học máy và Học tăng cường trong Bài toán Tối ưu] · coverage: high (5 nguồn)
 - [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng]] — ⚠️ Vấn đề · 8 nguồn · 🗓 🔄 Cập nhật 2026-07-07 · coverage: high (8 nguồn)
 - [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor t · coverage: high (8 nguồn)
-- [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]] — 📈 Xu hướng · 5 nguồn · 🗓 🆕 Mới 2026-07-01 · coverage: high (5 nguồn)
-- [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]] · · coverage: high (5 nguồn)
+- [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]] — 📈 Xu hướng · 14 nguồn · 🗓 🔄 Cập nhật 2026-07-08 · coverage: high (14 nguồn)
+- [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]] · · coverage: high (14 nguồn)
 - [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị]] — 🔬 Nghiên cứu · 21 nguồn · 🗓 🔄 Cập nhật 2026-07-04 · coverage: high (21 nguồn)
 - [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sa · coverage: high (21 nguồn)
 - [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn]] — 🔬 Nghiên cứu · 21 nguồn · 🗓 🔄 Cập nhật 2026-07-05 · coverage: high (21 nguồn)
@@ -165,8 +167,8 @@ updated: 2026-07-07
 - [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]] — 📄 Thông tin · 16 nguồn · 🗓 🔄 Cập nhật 2026-07-07 · coverage: high (16 nguồn)
 - [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]] ·  · coverage: high (16 nguồn)
 - [[Radar — Tin tức khác]] — ⚠️ Vấn đề · 8 nguồn · 🗓 🆕 Mới 2026-06-27 · coverage: high (8 nguồn)
-- [[Radar — Tin tức sự kiện & Thiết kế]] — 📄 Thông tin · 3 nguồn · 🗓 🔄 Cập nhật 2026-07-03 · coverage: medium (3 nguồn)
-- [[Radar — Tin tức sự kiện & Thiết kế (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tin tức sự kiện & Thiết kế]] · 3 nguồn · 🗓 2026- · coverage: medium (3 nguồn)
+- [[Radar — Tin tức sự kiện & Thiết kế]] — ⚠️ Vấn đề · 10 nguồn · 🗓 🔄 Cập nhật 2026-07-08 · coverage: high (10 nguồn)
+- [[Radar — Tin tức sự kiện & Thiết kế (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tin tức sự kiện & Thiết kế]] · 10 nguồn · 🗓 2026 · coverage: high (10 nguồn)
 - [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI]] — ⚠️ Vấn đề · 2 nguồn · 🗓 🆕 Mới 2026-07-06 · coverage: medium (2 nguồn)
 - [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong  · coverage: medium (2 nguồn)
 - [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]] — 📈 Xu hướng · 1 nguồn · 🗓 🆕 Mới 2026-07-07 · coverage: low (1 nguồn)
@@ -189,6 +191,8 @@ updated: 2026-07-07
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]] · · coverage: medium (3 nguồn)
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp]] — 📈 Xu hướng · 5 nguồn · 🗓 🆕 Mới 2026-07-05 · coverage: high (5 nguồn)
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp · coverage: high (5 nguồn)
+- [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]] — 📈 Xu hướng · 3 nguồn · 🗓 🆕 Mới 2026-07-08 · coverage: medium (3 nguồn)
+- [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của · coverage: medium (3 nguồn)
 - [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp]] — 📈 Xu hướng · 4 nguồn · 🗓 🆕 Mới 2026-07-03 · coverage: medium (4 nguồn)
 - [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI tro · coverage: medium (4 nguồn)
 - [[Radar — Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức]] — 🔬 Nghiên cứu · 4 nguồn · 🗓 🆕 Mới 2026-07-02 · coverage: medium (4 nguồn)
@@ -211,8 +215,8 @@ updated: 2026-07-07
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]] · 8 · coverage: high (8 nguồn)
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông]] — 📄 Thông tin · 4 nguồn · 🗓 🆕 Mới 2026-06-25 · coverage: medium (4 nguồn)
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & T · coverage: medium (4 nguồn)
-- [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]] — 🔬 Nghiên cứu · 9 nguồn · 🗓 🔄 Cập nhật 2026-07-02 · coverage: high (9 nguồn)
-- [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]] ·  · coverage: high (9 nguồn)
+- [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]] — 🔬 Nghiên cứu · 16 nguồn · 🗓 🔄 Cập nhật 2026-07-08 · coverage: high (16 nguồn)
+- [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]] ·  · coverage: high (16 nguồn)
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]] — 🔬 Nghiên cứu · 12 nguồn · 🗓 🔄 Cập nhật 2026-07-06 · coverage: high (12 nguồn)
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An t · coverage: high (12 nguồn)
 - [[Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống]] — 🔬 Nghiên cứu · 6 nguồn · 🗓 🆕 Mới 2026-06-25 · coverage: high (6 nguồn)
@@ -223,5 +227,7 @@ updated: 2026-07-07
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm · coverage: high (6 nguồn)
 - [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp]] — 📄 Thông tin · 8 nguồn · 🗓 🆕 Mới 2026-07-01 · coverage: high (8 nguồn)
 - [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh ngh · coverage: high (8 nguồn)
+- [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]] — 📄 Thông tin · 8 nguồn · 🗓 🆕 Mới 2026-07-08 · coverage: high (8 nguồn)
+- [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vậ · coverage: high (8 nguồn)
 - [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]] — 📈 Xu hướng · 6 nguồn · 🗓 🆕 Mới 2026-07-06 · coverage: high (6 nguồn)
 - [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghi · coverage: high (6 nguồn)

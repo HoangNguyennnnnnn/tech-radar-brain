@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-07'
+updated: '2026-07-08'
 ---
 
 # Chính sách và Quản lý AI
@@ -34,6 +34,7 @@ updated: '2026-07-07'
 - [[2026-06-27_radar_Italy_probes_AI-fueled_price_h|Italy probes AI-fueled price hikes in Microsoft 365]] · [link](https://www.theregister.com/saas/2026/06/26/italy-probes-ai-fueled-price-hikes-in-microsoft-365/5262986) · 📅 Fri, 26 Jun 2026 13:25:00 +0200
 
 ## Liên quan
+- [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]]
 - [[Radar — Lịch sử máy tính, hệ điều hành cổ điển và tranh chấp bản quyền]]
 - [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng]]
 - [[Radar — Chính sách, Quản trị và Đạo đức AI]]

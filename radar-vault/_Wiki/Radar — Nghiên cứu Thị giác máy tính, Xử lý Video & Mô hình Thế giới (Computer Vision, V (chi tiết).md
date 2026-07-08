@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-06-30
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-08'
 ---
 
 # Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V — Chi tiết
@@ -30,3 +34,6 @@ source_count: 7
 - [[2026-06-30_radar_Structured-Li-GS_Structured_3D|Structured-Li-GS: Structured 3D Gaussians Splatting with LiDAR Incorporation and Spatial Constraints]] · [link](https://arxiv.org/abs/2606.27509) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 - [[2026-06-30_radar_Temporal-Emerged_Prompting_for|Temporal-Emerged Prompting for Segment Anything in Multiframe Infrared Small Target Detection]] · [link](https://arxiv.org/abs/2606.27655) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 - [[2026-06-30_radar_MASS_Motion-Aligned_Selective_|MASS: Motion-Aligned Selective Scan for Refinement in Flow-Based Video Frame Interpolation]] · [link](https://arxiv.org/abs/2606.27718) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]]

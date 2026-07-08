@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-04
-status: draft
 source_count: 21
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-08'
 ---
 
 # Kỷ nguyên AI Agent: Sự chuyển dịch từ Chatbot sang Tác tử tự trị — Chi tiết
@@ -64,3 +68,6 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ đã đ�
 - [[2026-06-26_radar_NVIDIA_Achieves_Leading_Agenti|NVIDIA Achieves Leading Agentic Coding Performance on First Agentic AI Benchmark]] · [link](https://developer.nvidia.com/blog/nvidia-achieves-leading-agentic-coding-performance-on-first-agentic-ai-benchmark/feed/) · 📅 2026-06-25T18:06:30Z
 - [[2026-06-26_radar_Build_On-Device_AI_Companions_|Build On-Device AI Companions with the NVIDIA ACE Game Agent SDK and Unreal Engine 5 Plugins]] · [link](https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/feed/) · 📅 2026-06-25T18:06:26Z
 - [[2026-06-26_radar_Recovery_has_to_keep_up_with_A|Recovery has to keep up with AI]] · [link](https://www.theregister.com/ai-and-ml/2026/06/25/recovery-has-to-keep-up-with-ai/5260452) · 📅 Thu, 25 Jun 2026 17:00:00 +0200
+
+## Liên quan
+- [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]

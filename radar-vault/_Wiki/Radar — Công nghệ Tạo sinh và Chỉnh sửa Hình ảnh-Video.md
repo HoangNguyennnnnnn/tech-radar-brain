@@ -1,35 +1,39 @@
 ---
-source_count: 8
+source_count: 15
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/nghiên-cứu
+- radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-02'
+updated: '2026-07-08'
 ---
 
 # Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh/Video
 
-> 🔬 Nghiên cứu · 8 nguồn · 🗓 🆕 Mới 2026-06-25
+> 📄 Thông tin · 15 nguồn · 🗓 🔄 Cập nhật 2026-07-08
 
 ## Điểm chính
 
-- ARIA đề xuất khung phân bổ nỗ lực huấn luyện thích ứng theo vùng không gian điều kiện để chưng cất mô hình khuếch tán có điều kiện.
-- Đề xuất góc nhìn mới về mô hình thế giới tự tiến hóa (self-evolving world models) dựa trên khả năng kiểm soát phản thực tế (counterfactual controllability) của video tạo ra.
-- Nghiên cứu chỉ ra lỗi ước tính điểm số (score estimation error) là nguyên nhân khiến các mô hình khuếch tán vanilla thất bại trong việc ngoại suy tạo sinh thành phần (compositional generation).
-- Khung ReCARE giúp bảo vệ các khái niệm lành tính đồng xuất hiện (CARE) không bị xóa nhầm trong quá trình loại bỏ nội dung độc hại (Diffusion Unlearning).
-- Tấn công "Cyclic Denoising" chứng minh sự tồn tại của các ký ức siêu bền (ultrastable memories) - các ảnh huấn luyện bị ghi nhớ sâu trong mô hình khuếch tán.
-- DivRL giải quyết nghịch lý "Nhất quán - Đa dạng" trong tạo ảnh theo chủ thể bằng chiến lược tối ưu hóa ràng buộc cổng (gated constraint).
-- DramaDirector là khung tạo phim truyền hình ngắn có hướng dẫn hình học từ cốt truyện toàn cục và ngữ cảnh cục bộ.
-- EPEdit là ứng dụng chỉnh sửa ảnh zero-shot thân thiện với người dùng dựa trên mô hình Stable Diffusion mà không cần tinh chỉnh lại.
+- Meta ra mắt công cụ tạo ảnh AI "Muse" (tên mã Mango) miễn phí trên ứng dụng Meta AI, Instagram Stories và WhatsApp.
+- X (Twitter) bổ sung trình chỉnh sửa và ghi video mới trên iOS, hỗ trợ chèn phụ đề đa ngôn ngữ và tính năng màn hình xanh (Green Screen).
+- iFLYTEK giới thiệu iFLYTEK-Embodied-Omni, mô hình nền tảng hợp nhất thị giác, ngôn ngữ và hành động cho robot tự chủ.
+- Đề xuất khung phân tích trực quan giúp con người cộng tác và hiểu rõ động lực chú ý (attention dynamics) theo từng bước trong mô hình khuếch tán tạo ảnh.
+- Khung "Homer" cải tiến khả năng hiểu video dài (hàng giờ) bằng cách xây dựng bộ nhớ phân cấp dựa trên thực thể và quan hệ nhân quả.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video (chi tiết)|Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh/Video — chi tiết]]
 
-## Nguồn (8)
+## Nguồn (15)
+- [[2026-07-08_radar_Meta_rolls_out_Muse_a_new_AI_i|Meta rolls out Muse, a new AI image generator]] · [link](https://techcrunch.com/2026/07/07/meta-rolls-out-muse-a-new-ai-image-generator/) · 📅 Tue, 07 Jul 2026 22:18:10 +0000
+- [[2026-07-08_radar_X_adds_a_video_editor_to_encou|X adds a video editor to encourage creators to post original content, not stolen reposts]] · [link](https://techcrunch.com/2026/07/07/x-adds-a-video-editor-to-encourage-creators-to-post-original-content-not-stolen-reposts/) · 📅 Tue, 07 Jul 2026 15:19:33 +0000
+- [[2026-07-08_radar_iFLYTEK-Embodied-Omni_Technica|iFLYTEK-Embodied-Omni Technical Report]] · [link](https://arxiv.org/abs/2607.02542) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
+- [[2026-07-08_radar_MentalThink_Shaping_Thoughts_i|MentalThink: Shaping Thoughts in Mental SVG World]] · [link](https://arxiv.org/abs/2607.03530) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
+- [[2026-07-08_radar_Attention_Dynamics_in_Diffusio|Attention Dynamics in Diffusion Models: A Visual Analytics Framework for Human-AI Collaboration]] · [link](https://arxiv.org/abs/2607.02563) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
+- [[2026-07-08_radar_Homer_Understanding_Long-form_|Homer: Understanding Long-form Videos with Hierarchical Memory and Agentic Reasoning]] · [link](https://arxiv.org/abs/2607.02588) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
+- [[2026-07-08_radar_Bridging_Interleaved_Multi-Mod|Bridging Interleaved Multi-Modal Reasoning as a Unified Decision Process]] · [link](https://arxiv.org/abs/2607.03748) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 - [[2026-06-24_radar_ARIA_Adaptive_Region-Based_Imp|ARIA: Adaptive Region-Based Importance Allocation for Conditional Diffusion Distillation]] · [link](https://arxiv.org/abs/2606.23898) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Autonomous_Video_Generation_wi|Autonomous Video Generation with Counterfactual Controllability for Self-Evolving World Models]] · [link](https://arxiv.org/abs/2606.24152) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Catastrophic_Compositional_Gen|Catastrophic Compositional Generation: Why Vanilla Diffusion Models Fail to Extrapolate]] · [link](https://arxiv.org/abs/2606.23920) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
@@ -40,12 +44,6 @@ updated: '2026-07-02'
 - [[2026-06-24_radar_EPEdit_Redefining_Image_Editin|EPEdit: Redefining Image Editing with Generative AI and User-Centric Design]] · [link](https://arxiv.org/abs/2606.24057) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]
-- [[Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V]]
-- [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)]]
-- [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình]]
-- [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]
-- [[Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết)]]
-- [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)]]
-- [[Radar — Mô hình Đa phương tiện và Thị giác Máy tính]]
-- [[Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn]]
+- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
+- [[Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V (chi tiết)]]
+- [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết)]]

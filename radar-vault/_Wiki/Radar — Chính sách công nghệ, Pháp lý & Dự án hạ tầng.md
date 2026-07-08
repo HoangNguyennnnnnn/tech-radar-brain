@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-06'
+updated: '2026-07-08'
 ---
 
 # Chính sách công nghệ, Pháp lý & Dự án hạ tầng
@@ -47,6 +47,7 @@ updated: '2026-07-06'
 - [[2026-07-01_radar_Atlas_shrugs_New_UK_asylum_see|Atlas shrugs: New UK asylum seeker IT system failed to help case workers learn from appeals]] · [link](https://www.theregister.com/public-sector/2026/06/30/atlas-shrugs-new-uk-asylum-seeker-it-system-failed-to-help-case-workers-learn-from-appeals/5263557) · 📅 Tue, 30 Jun 2026 10:30:00 +0200
 
 ## Liên quan
+- [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]
 - [[Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết)]]
 - [[Radar — Chính sách và Quản lý AI (chi tiết)]]

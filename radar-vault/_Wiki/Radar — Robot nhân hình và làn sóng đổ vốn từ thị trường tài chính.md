@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-07'
+updated: '2026-07-09'
 ---
 
 # Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính
@@ -28,6 +28,7 @@ updated: '2026-07-07'
 - [[2026-07-07_radar_This_humanoid_robotics_company|This humanoid robotics company is going public, but its CEO isn’t promising a robot in your home anytime soon]] · [link](https://techcrunch.com/2026/07/05/this-humanoid-robotics-company-is-going-public-but-its-ceo-isnt-promising-a-robot-in-your-home-anytime-soon/) · 📅 Mon, 06 Jul 2026 06:05:29 +0000
 
 ## Liên quan
+- [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)]]
 - [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models) (chi tiết)]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]
 - [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ]]

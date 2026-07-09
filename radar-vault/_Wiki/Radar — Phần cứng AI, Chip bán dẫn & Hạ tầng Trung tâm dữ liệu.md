@@ -1,31 +1,35 @@
 ---
-source_count: 8
+source_count: 12
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-07'
+updated: '2026-07-09'
 ---
 
 # Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu
 
-> 📄 Thông tin · 8 nguồn · 🗓 🔄 Cập nhật 2026-07-03
+> 📈 Xu hướng · 12 nguồn · 🗓 🔄 Cập nhật 2026-07-09
 
 ## Điểm chính
 
-- Startup chip AI Etched (định giá 5 tỷ USD) đã sản xuất chip đầu tiên tại TSMC và chuẩn bị giao hàng vào cuối mùa hè này.
-- Quỹ đầu tư Copper Sky Capital của Jack Selby hỗ trợ Etched dịch chuyển sản xuất từ Đài Loan sang nhà máy TSMC tại Arizona (Mỹ).
-- Anthropic đàm phán với Samsung để phát triển chip AI tùy chỉnh riêng nhằm giảm sự phụ thuộc vào Nvidia.
-- OpenAI hợp tác với Broadcom phát triển bộ xử lý suy luận tùy chỉnh mang tên "Jalapeño".
+- Apple ký thỏa thuận nhiều năm trị giá hơn $30 tỷ với Broadcom để thiết kế và sản xuất hơn 15 tỷ chip kết nối không dây tại Mỹ.
+- SambaNova công bố benchmark dòng chip tăng tốc SN50, kết hợp GPU Nvidia H200 để đạt tốc độ xử lý suy luận vượt trội (lên tới 763 tokens/giây).
+- Startup QuantumDiamonds nhận €76 triệu tài trợ không pha loãng từ chính phủ Đức và €15 triệu vốn cổ phần để xây dựng nhà máy thiết bị kiểm thử chip tại Munich.
+- Lượng PC xuất xưởng toàn cầu giảm 5% trong Q2 2026 do cuộc khủng hoảng thiếu hụt chip nhớ phục vụ cho AI.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu (chi tiết)|Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu — chi tiết]]
 
-## Nguồn (8)
+## Nguồn (12)
+- [[2026-07-09_radar_With_EU_backing_QuantumDiamond|With EU backing, QuantumDiamonds aims to speed up chip manufacturing]] · [link](https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/) · 📅 Wed, 08 Jul 2026 20:29:50 +0000
+- [[2026-07-09_radar_Intel-backed_AI_chip_startup_S|Intel-backed AI chip startup SambaNova breathes new life into aging Nvidia GPUs in latest benchmarks]] · [link](https://www.theregister.com/ai-and-ml/2026/07/08/intel-backed-ai-chip-startup-sambanova-breathes-new-life-into-aging-nvidia-gpus-in-latest-benchmarks/5268721) · 📅 Wed, 08 Jul 2026 22:19:03 +0200
+- [[2026-07-09_radar_AI_memory_crunch_takes_a_bite_|AI memory crunch takes a bite out of PC shipments]] · [link](https://www.theregister.com/personal-tech/2026/07/08/ai-memory-crunch-takes-a-bite-out-of-pc-shipments/5268593) · 📅 Wed, 08 Jul 2026 17:57:34 +0200
+- [[2026-07-09_radar_Apple_to_produce_Made_in_Ameri|Apple to produce Made in America wireless chips with Broadcom]] · [link](https://techcrunch.com/2026/07/08/apple-to-produce-made-in-america-wireless-chips-with-broadcom/) · 📅 Wed, 08 Jul 2026 14:43:00 +0000
 - [[2026-07-03_radar_Thiel_Capitals_Jack_Selby_nabs|Thiel Capital’s Jack Selby nabs stakes in hot startups like Etched through Arizona connections]] · [link](https://techcrunch.com/2026/07/02/thiel-capitals-jack-selby-nabs-stakes-in-hot-startups-like-etched-through-arizona-connections/) · 📅 Thu, 02 Jul 2026 21:57:10 +0000
 - [[2026-07-03_radar_Anthropic_is_discussing_a_new_|Anthropic is discussing a new custom chip with Samsung]] · [link](https://techcrunch.com/2026/07/02/anthropic-is-discussing-a-new-custom-chip-with-samsung/) · 📅 Thu, 02 Jul 2026 18:31:09 +0000
 - [[2026-07-01_radar_Qualcomms_proposed_solution_to|Qualcomm's proposed solution to catch up in AI infra: Bury the compute under the DRAM]] · [link](https://www.theregister.com/systems/2026/06/30/qualcomms-proposed-solution-to-catch-up-in-ai-infra-bury-the-compute-under-the-dram/5264071) · 📅 Tue, 30 Jun 2026 22:25:00 +0200
@@ -36,8 +40,6 @@ updated: '2026-07-07'
 - [[2026-07-01_radar_South_Koreas_hot_new_sensation|South Korea’s hot new sensation is 3S+1F – a quadrillion-Won AI plan, not a band]] · [link](https://www.theregister.com/ai-and-ml/2026/06/30/south-koreas-hot-new-sensation-is-3s1f-a-quadrillion-won-ai-plan-not-a-band/5264175) · 📅 Tue, 30 Jun 2026 07:06:32 +0200
 
 ## Liên quan
-- [[Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường]]
-- [[Radar — Tin tức sự kiện & Thiết kế]]
-- [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết)]]
-- [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent]]
-- [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati]]
+- [[Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute (chi tiết)]]
+- [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent (chi tiết)]]
+- [[Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n]]

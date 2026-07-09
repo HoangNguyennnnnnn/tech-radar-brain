@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-02
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-09'
 ---
 
 # Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute — Chi tiết
@@ -18,3 +22,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-07-02_radar_Neocloud_Together_AI_raises_80|Neocloud Together AI raises $800M, leaps to $8.3B valuation]] · [link](https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800m-leaps-to-8-3b-valuation/) · 📅 Wed, 01 Jul 2026 18:29:14 +0000
 - [[2026-07-02_radar_Meta_like_SpaceX_looks_to_turn|Meta, like SpaceX, looks to turn excess AI compute into cash]] · [link](https://techcrunch.com/2026/07/01/meta-like-spacex-looks-to-turn-excess-ai-compute-into-cash/) · 📅 Wed, 01 Jul 2026 13:43:07 +0000
+
+## Liên quan
+- [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]

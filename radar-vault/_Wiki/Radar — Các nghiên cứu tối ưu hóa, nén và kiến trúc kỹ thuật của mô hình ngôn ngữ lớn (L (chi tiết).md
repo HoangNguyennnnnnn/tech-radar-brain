@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-08'
+updated: '2026-07-09'
 ---
 
 # Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L — Chi tiết
@@ -37,6 +37,8 @@ Trong lĩnh vực giải thích cơ chế (mechanistic interpretability), nghiê
 - [[2026-07-08_radar_Variable_Bit-width_Quantizatio|Variable Bit-width Quantization: Learning Per-Group Precision for "Bigger-but-Smaller" Language Models]] · [link](https://arxiv.org/abs/2607.02893) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu]]
+- [[Radar — Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp]]
 - [[Radar — Tin tức sự kiện & Thiết kế]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]]

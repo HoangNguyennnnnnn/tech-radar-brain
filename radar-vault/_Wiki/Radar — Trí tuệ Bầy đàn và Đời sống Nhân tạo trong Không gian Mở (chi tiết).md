@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-02
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-09'
 ---
 
 # Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở — Chi tiết
@@ -19,3 +23,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-07-02_radar_OpenLife_Toward_Open-World_Art|OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents]] · [link](https://arxiv.org/abs/2606.31046) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 - [[2026-07-02_radar_Wisdom_Of_The_AI_Crowd_Investi|Wisdom Of The (AI) Crowd: Investigating Artificial Swarm Intelligence In Large Language Models]] · [link](https://arxiv.org/abs/2606.31404) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống]]

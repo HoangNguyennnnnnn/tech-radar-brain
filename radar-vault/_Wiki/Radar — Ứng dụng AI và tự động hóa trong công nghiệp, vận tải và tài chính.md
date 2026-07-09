@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-08'
+updated: '2026-07-09'
 ---
 
 # Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính
@@ -37,6 +37,7 @@ updated: '2026-07-08'
 - [[2026-07-08_radar_Anticipatory_Reinforcement_Lea|Anticipatory Reinforcement Learning for Trajectory Tracking]] · [link](https://arxiv.org/abs/2607.03132) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]]
 - [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]
 - [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết)]]

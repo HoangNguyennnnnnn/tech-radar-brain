@@ -49,7 +49,7 @@ def test_build_persona_synthesizes_from_vault(tmp_path: Path, monkeypatch):
     import secondbrain.llm as llm
     captured = {}
 
-    def fake(prompt):
+    def fake(prompt, **kwargs):
         captured["p"] = prompt
         return "# Hồ sơ chủ nhân\n\n## Lĩnh vực quan tâm & chuyên môn\n- GraphRAG, crypto."
 
@@ -142,7 +142,7 @@ def test_answer_uses_mode_specific_template(tmp_path: Path, monkeypatch):
     import secondbrain.llm as llm
     captured = {}
 
-    def fake(prompt):
+    def fake(prompt, **kwargs):
         captured["p"] = prompt
         return "OK"
 
@@ -160,7 +160,7 @@ def test_answer_daily_injects_recent_activity(tmp_path: Path, monkeypatch):
     import secondbrain.llm as llm
     captured = {}
 
-    def fake(prompt):
+    def fake(prompt, **kwargs):
         captured["p"] = prompt
         return "OK"
 
@@ -247,7 +247,7 @@ def test_ingest_folder_batch(tmp_path: Path, monkeypatch):
 
     calls = {"n": 0}
 
-    def fake_complete(prompt):
+    def fake_complete(prompt, **kwargs):
         calls["n"] += 1
         return "# Trang\n\nTổng hợp."
 
@@ -274,7 +274,7 @@ def test_ingest_splits_into_multiple_linked_pages(tmp_path: Path, monkeypatch):
         "=== PAGE: Neo4j ===\n"
         "Neo4j là graph database. Dùng trong [[GraphRAG]].\n"
     )
-    monkeypatch.setattr(llm, "complete", lambda p: out)
+    monkeypatch.setattr(llm, "complete", lambda p, **k: out)
     res = wiki.ingest(tmp_path, src)
     assert {w["title"] for w in res["pages"]} == {"GraphRAG", "Neo4j"}     # tách 2 trang
     assert "[[Neo4j]]" in wiki.load_note(tmp_path / "_Wiki" / "GraphRAG.md").body
@@ -332,7 +332,7 @@ def test_answer_synthesize_and_fallback(tmp_path: Path, monkeypatch):
     _page(tmp_path, "RAG", "Retrieval augmented generation nối LLM với nguồn ngoài.")
     import secondbrain.llm as llm
 
-    monkeypatch.setattr(llm, "complete", lambda p: "RAG nối LLM với nguồn. [[RAG]]")
+    monkeypatch.setattr(llm, "complete", lambda p, **k: "RAG nối LLM với nguồn. [[RAG]]")
     res = wiki.answer(tmp_path, "RAG là gì")
     assert res["found"] and "[[RAG]]" in res["answer"]
 
@@ -353,7 +353,7 @@ def test_ingest_strips_double_frontmatter(tmp_path: Path, monkeypatch):
 
     # LLM lỡ trả kèm frontmatter dù bị cấm → ingest phải bóc, không để frontmatter kép.
     monkeypatch.setattr(
-        llm, "complete", lambda p: "---\ntype: bịa\n---\n# Trang\n\nThân bài đã tổng hợp."
+        llm, "complete", lambda p, **k: "---\ntype: bịa\n---\n# Trang\n\nThân bài đã tổng hợp."
     )
     res = wiki.ingest(tmp_path, src)
     raw_text = Path(res["page"]).read_text(encoding="utf-8")
@@ -371,7 +371,7 @@ def test_ingest_verify_recovers_lost_fact(tmp_path: Path, monkeypatch):
     src.write_text("---\ntags: []\n---\n# VN\n\nThủ đô Việt Nam là Hà Nội.", encoding="utf-8")
     import secondbrain.llm as llm
 
-    def fake(prompt):
+    def fake(prompt, **kwargs):
         if "Sinh 1 câu hỏi kiểm tra" in prompt:          # probe
             return "Thủ đô Việt Nam là gì?"
         if "Chấm điểm" in prompt:                          # judge: đủ fact thì 5, thiếu thì 1
@@ -426,7 +426,7 @@ def test_answer_feeds_full_page_not_snippet(tmp_path: Path, monkeypatch):
 
     captured = {}
 
-    def cap(prompt):
+    def cap(prompt, **kwargs):
         captured["p"] = prompt
         return "trả lời [[RAG]]"
 

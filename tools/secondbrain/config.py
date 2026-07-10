@@ -32,8 +32,16 @@ class Settings(BaseSettings):
     #   Gemini : "gemini/gemini-3.5-flash"     (cần GEMINI_API_KEY; bản flash mới/mạnh nhất)
     #   Claude : "anthropic/claude-sonnet-4-5" (cần ANTHROPIC_API_KEY)
     #   Local  : "ollama/qwen3"                (cần Ollama đang chạy)
-    llm_model: str = "gemini/gemini-3.5-flash"
+    llm_model: str = "gemini/gemini-3.5-flash"       # mặc định (task="default")
     llm_temperature: float = 0.2
+
+    # Multi-AI routing theo TASK (dùng NHIỀU AI thay vì 1 mình) — rỗng => rơi về llm_model.
+    #   compile: suy luận NẶNG (ingest/persona/verify/answer) → nên model mạnh, vd Claude.
+    #   cheap  : batch RẺ (radar, T2-linking, paraphrase) → model rẻ/quota rộng (Gemini Flash).
+    #   privacy: note nhạy cảm / offline → model LOCAL, vd "ollama/qwen3" (không gửi cloud).
+    llm_compile: str = ""
+    llm_cheap: str = ""
+    llm_privacy: str = ""
 
     # Fallback chain khi model chính lỗi quota/auth (csv litellm model ids) — thử lần lượt.
     # XẾP TỪ MODEL XỊN → GIẢM DẦN: chạy bản tốt nhất trước, hết quota/lỗi thì tụt xuống bản nhẹ hơn.
@@ -51,6 +59,14 @@ class Settings(BaseSettings):
     # Ngưỡng auto-link + search (cosine embedding, local)
     cosine_threshold: float = 0.75       # link "yếu" (cùng domain)
     strong_link_threshold: float = 0.85  # link "mạnh" (cùng concept)
+
+    def model_for(self, task: str) -> str:
+        """Model PRIMARY cho 1 loại task (multi-AI routing). Rỗng/không rõ → llm_model mặc định."""
+        return {
+            "compile": self.llm_compile,
+            "cheap": self.llm_cheap,
+            "privacy": self.llm_privacy,
+        }.get(task, "") or self.llm_model
 
 
 @lru_cache

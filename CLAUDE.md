@@ -83,6 +83,7 @@ MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_in
 - Trang wiki: frontmatter `type/tags/sources/updated/status/source_count` (xem `_SCHEMA.md`). Tên trang ngôn ngữ tự nhiên, **không trùng** slug note raw.
 - Link wiki↔wiki: `[[Tên Trang]]`. Trích nguồn raw: `[[slug|Nhãn đọc được]]`.
 - Code: mọi LLM qua `llm.complete()`; embedding qua `embeddings.embed()`; đọc note qua `vault_io`. Import dep nặng lười (trong hàm). Type hints + pass `ruff`. Pipeline idempotent.
+- **Multi-AI routing (dùng NHIỀU AI, không khoá 1 model):** `llm.complete(prompt, task=...)` route theo việc → `Settings.model_for(task)`. `task="compile"` (SB_LLM_COMPILE, suy luận nặng: ingest/persona/answer/verify — nên Claude) · `task="cheap"` (SB_LLM_CHEAP, batch rẻ: radar gom tin/tích-hợp — nên Gemini Flash) · `task="privacy"` (SB_LLM_PRIVACY, note nhạy cảm/offline — nên Ollama local) · `task="default"` (SB_LLM_MODEL). Rỗng ⇒ rơi về `llm_model`; mọi task vẫn qua `SB_LLM_FALLBACK` chain. **MCP server** là mặt phẳng đa-client: Claude Code (reasoning/refactor) · Antigravity (Gemini, vault ops) · Cursor (code) — cùng đọc/ghi 1 vault.
 - Commit: tiền tố `feat/fix/docs/refactor/chore:`, mô tả "tại sao".
 
 ## 6. Guardrails

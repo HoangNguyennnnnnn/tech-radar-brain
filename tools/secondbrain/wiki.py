@@ -173,7 +173,8 @@ def build_persona(
     ) or "(trống)"
     body = _strip_leading_frontmatter(
         llm.complete(
-            _PERSONA_PROMPT.format(existing=existing, pages=pages_txt, inbox=inbox_txt)
+            _PERSONA_PROMPT.format(existing=existing, pages=pages_txt, inbox=inbox_txt),
+            task="compile",
         ).strip()
     )
     today = datetime.date.today().isoformat()
@@ -704,7 +705,7 @@ def generate_insight(vault: str | Path, title_a: str, title_b: str) -> dict:
             f"[[{ta}]] và [[{tb}]]. KHÔNG bịa ngoài 2 trang.\n\n"
             f"# {ta}\n{load_note(pa).body[:1200]}\n\n# {tb}\n{load_note(pb).body[:1200]}"
         )
-        body = llm.complete(prompt).strip()
+        body = llm.complete(prompt, task="cheap").strip()
     except Exception:  # noqa: BLE001 — không có LLM → stub
         body = ""
     if not body:
@@ -968,7 +969,9 @@ def _synthesize(
 ) -> list[tuple[str, str]]:
     from . import llm
 
-    return _parse_pages(llm.complete(_compile_prompt(src, existing_titles, pinned)), fallback)
+    return _parse_pages(
+        llm.complete(_compile_prompt(src, existing_titles, pinned), task="compile"), fallback
+    )
 
 
 def _probe_question(src: Note) -> str:
@@ -979,7 +982,7 @@ def _probe_question(src: Note) -> str:
         "(số liệu, tên, quan hệ, kết luận). Trả về DUY NHẤT câu hỏi.\n\n"
         f"# Nguồn: {src.title}\n{src.body[:_SRC_LIMIT]}"
     )
-    return llm.complete(p).strip().splitlines()[0][:200]
+    return llm.complete(p, task="cheap").strip().splitlines()[0][:200]
 
 
 def _judge_answerable(page_body: str, question: str) -> int:
@@ -990,7 +993,7 @@ def _judge_answerable(page_body: str, question: str) -> int:
         "(1=hoàn toàn không, 5=đầy đủ)? Trả về DUY NHẤT một chữ số.\n\n"
         f"# Câu hỏi\n{question}\n\n# Trang wiki\n{page_body[:3000]}"
     )
-    m = re.search(r"[1-5]", llm.complete(p))
+    m = re.search(r"[1-5]", llm.complete(p, task="cheap"))
     return int(m.group()) if m else 5          # không parse được → coi như đạt (khỏi lặp vô ích)
 
 
@@ -1003,7 +1006,7 @@ def _diagnose_lost(src: Note, page_body: str, question: str) -> list[str]:
         f"# Câu hỏi\n{question}\n\n# Nguồn\n{src.body[:_SRC_LIMIT]}\n\n"
         f"# Trang wiki\n{page_body[:2000]}"
     )
-    out = llm.complete(p)
+    out = llm.complete(p, task="cheap")
     return [ln.strip()[1:].strip() for ln in out.splitlines() if ln.strip().startswith("-")][:3]
 
 
@@ -1637,7 +1640,9 @@ def query_context(
 
     def _canon(target: str) -> str | None:
         target = target.split("|")[0].strip()
-        return target if target in page_by_title else alias.get(_norm_name(target)) or alias.get(_acronym(target))
+        if target in page_by_title:
+            return target
+        return alias.get(_norm_name(target)) or alias.get(_acronym(target))
 
     q_terms = set(_tok(question))
     # 1. Index-first: xếp trang theo SỐ từ NỘI DUNG khớp dòng catalog (khớp nhiều = liên quan hơn)
@@ -2022,7 +2027,7 @@ def answer(vault: str | Path, question: str, k: int = 8, *, mode: str = "auto") 
         + template.format(question=question, src=src)
     )
     try:
-        ans = llm.complete(prompt).strip()
+        ans = llm.complete(prompt, task="compile").strip()
     except Exception as e:  # noqa: BLE001 — không có LLM → fallback trả pages
         return {"answer": None, "pages": pages, "found": True, "error": str(e), "mode": mode}
     return {"answer": ans, "pages": pages, "found": True, "mode": mode}

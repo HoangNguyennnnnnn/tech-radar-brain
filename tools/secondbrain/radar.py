@@ -513,7 +513,7 @@ def _integrate_detail(old: str, new: str, today: str) -> str:
     from . import llm
 
     try:
-        merged = llm.complete(_DETAIL_MERGE_PROMPT.format(old=old, new=new)).strip()
+        merged = llm.complete(_DETAIL_MERGE_PROMPT.format(old=old, new=new), task="cheap").strip()
     except Exception:  # noqa: BLE001 — LLM lỗi → union, không mất gì
         merged = ""
     if len(merged) < 0.9 * len(old):
@@ -818,7 +818,7 @@ def synthesize_notes(
             )
             try:
                 clusters = _parse_clusters(
-                    llm.complete(_NOTES_PROMPT.format(digest=digest)), len(batch)
+                    llm.complete(_NOTES_PROMPT.format(digest=digest), task="cheap"), len(batch)
                 )
             except Exception as e:  # noqa: BLE001 — lô lỗi không chặn lô khác
                 logger.warning(f"radar notes: lô {start // max(batch_size, 1)} lỗi ({e})")

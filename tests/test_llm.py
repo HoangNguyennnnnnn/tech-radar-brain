@@ -48,6 +48,43 @@ def test_chain_dedupes(monkeypatch: pytest.MonkeyPatch):
     assert llm._model_chain(None) == ["ollama/llama3.2", "gemini/x"]
 
 
+# ── multi-AI routing theo task ────────────────────────────────────────────────
+
+def test_chain_routes_by_task(monkeypatch: pytest.MonkeyPatch):
+    # compile→Claude, cheap→Gemini, privacy→Ollama; task chưa cấu hình → llm_model mặc định.
+    monkeypatch.setenv("SB_LLM_MODEL", "gemini/default")
+    monkeypatch.setenv("SB_LLM_COMPILE", "anthropic/claude-x")
+    monkeypatch.setenv("SB_LLM_CHEAP", "gemini/flash")
+    monkeypatch.setenv("SB_LLM_PRIVACY", "ollama/qwen3")
+    monkeypatch.setenv("SB_LLM_FALLBACK", "ollama/llama3.2")
+    get_settings.cache_clear()
+    assert llm._model_chain(None, task="compile")[0] == "anthropic/claude-x"
+    assert llm._model_chain(None, task="cheap")[0] == "gemini/flash"
+    assert llm._model_chain(None, task="privacy")[0] == "ollama/qwen3"
+    assert llm._model_chain(None, task="default")[0] == "gemini/default"
+    assert llm._model_chain(None, task="compile")[-1] == "ollama/llama3.2"   # vẫn có fallback
+
+
+def test_task_falls_back_to_default_model_when_unset(monkeypatch: pytest.MonkeyPatch):
+    # Không đặt SB_LLM_COMPILE → task=compile dùng llm_model (không sập, không rỗng).
+    monkeypatch.setenv("SB_LLM_MODEL", "gemini/default")
+    monkeypatch.delenv("SB_LLM_COMPILE", raising=False)
+    monkeypatch.setenv("SB_LLM_FALLBACK", "")
+    get_settings.cache_clear()
+    assert llm._model_chain(None, task="compile") == ["gemini/default"]
+
+
+def test_complete_routes_task_to_model(monkeypatch: pytest.MonkeyPatch):
+    monkeypatch.setenv("SB_LLM_MODEL", "gemini/default")
+    monkeypatch.setenv("SB_LLM_COMPILE", "anthropic/claude-x")
+    monkeypatch.setenv("SB_LLM_FALLBACK", "")
+    get_settings.cache_clear()
+    fake = _fake_litellm([_ok_response("compiled")])
+    monkeypatch.setitem(sys.modules, "litellm", fake)
+    assert llm.complete("hi", task="compile") == "compiled"
+    assert fake.completion.call_args.kwargs["model"] == "anthropic/claude-x"  # type: ignore[attr-defined]
+
+
 # ── complete() with fallback ─────────────────────────────────────────────────
 
 def _fake_litellm(side_effects: list) -> types.ModuleType:

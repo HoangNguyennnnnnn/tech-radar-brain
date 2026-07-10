@@ -25,15 +25,18 @@ from .config import get_settings
 logger = logging.getLogger("secondbrain.llm")
 
 
-def _model_chain(model_override: str | None) -> list[str]:
-    """Danh sách model để thử lần lượt: [chính] + [fallback...].
+def _model_chain(model_override: str | None, task: str = "default") -> list[str]:
+    """Danh sách model để thử lần lượt: [chính theo task] + [fallback...].
+
+    `task`: default | compile (suy luận nặng) | cheap (batch rẻ) | privacy (local) — route tới
+    model phù hợp qua `Settings.model_for` → dùng NHIỀU AI (Claude/Gemini/Ollama) đúng việc.
 
     Special handling for "antigravity":
     - When SB_LLM_MODEL=antigravity, skip it if NOT running under Antigravity
     - Go straight to fallback (local Ollama) for standalone CLI usage
     """
     s = get_settings()
-    primary = model_override or s.llm_model
+    primary = model_override or s.model_for(task)
     chain = []
 
     # Skip "antigravity" if not running under Antigravity IDE
@@ -70,12 +73,12 @@ def complete(
     system: str | None = None,
     model: str | None = None,
     temperature: float | None = None,
+    task: str = "default",
 ) -> str:
     """Gọi LLM một lượt, trả về text. Tự fallback qua các model dự phòng nếu lỗi.
 
-    Priority:
-    1. Antigravity IDE (if SB_LLM_MODEL=antigravity and under Antigravity)
-    2. Local Ollama fallback (SB_LLM_FALLBACK)
+    `task` route tới model phù hợp (multi-AI): compile (mạnh) · cheap (rẻ/batch) · privacy (local).
+    Priority: model của task → fallback chain (SB_LLM_FALLBACK) → antigravity-skip khi standalone.
     """
     import litellm  # lazy import — cần `uv sync --extra ai`
 
@@ -86,8 +89,8 @@ def complete(
     messages.append({"role": "user", "content": prompt})
     temp = s.llm_temperature if temperature is None else temperature
 
-    chain = _model_chain(model)
-    logger.debug(f"LLM chain: {' → '.join(chain)}")
+    chain = _model_chain(model, task=task)
+    logger.debug("LLM chain (task=%s): %s", task, " → ".join(chain))
 
     last_exc: Exception | None = None
     for i, m in enumerate(chain):

@@ -33,14 +33,26 @@ Con người: tìm nguồn, hỏi câu đúng, định hướng. LLM: tóm tắt
 ### Frontmatter chuẩn cho trang wiki
 ```yaml
 ---
-type: concept            # concept | entity | source | moc | schema
+type: concept            # concept | entity | source | moc | schema | decision
 tags: [domain/...]       # namespace như CLAUDE.md
+aliases: [Đồ thị tri thức, ナレッジグラフ, Knowledge Graph]  # ĐỦ 3 NGỮ (VN/JP/EN) — xem §2.4
+summary: "Một dòng tóm tắt trang."   # BẮT BUỘC entity/concept — nuôi auto-link T1 + index.md
 sources: ["[[Knowledge_graph]]", "[[PageRank]]"]   # raw notes đã tổng hợp
 updated: 2026-06-19      # ngày sửa gần nhất
-status: draft            # draft | review | evergreen
+status: draft            # draft | review | evergreen | unverified | superseded
 source_count: 3          # số nguồn đã tích hợp (Dataview đếm được)
+review_by: 2026-12-01    # (tùy chọn) quá hạn → lint đề xuất archive (temporal hygiene)
+superseded_by: ""        # (tùy chọn) đường dẫn trang thay thế nếu status=superseded
 ---
 ```
+
+### 2.4. Aliases đa ngữ & `summary` (nền cho auto-wikilink)
+- **`aliases` khai đủ 3 biến thể VN / JP / EN** cho trang entity/concept → đây là cách RẺ NHẤT
+  đa-ngữ-hoá matching (T0 Aho-Corasick khớp alias, không cần model). Vd trang "Knowledge Graph"
+  khai `aliases: [Đồ thị tri thức, ナレッジグラフ, Knowledge Graph, KG]`. Link `[[Đồ thị tri thức]]`
+  hay `[[KG]]` đều resolve đúng (đã hỗ trợ alias/acronym trong `resolve_link_target`).
+- **`summary` bắt buộc** cho entity/concept: T1 linking dùng nó làm *profile embedding*, `index.md`
+  dùng làm dòng catalog. `sb wiki lint` cảnh báo trang thiếu `aliases`/`summary`.
 
 ## 3. Quy ước liên kết
 

@@ -199,6 +199,15 @@ def test_lint_detects_orphan_and_broken(tmp_path: Path):
     assert "B" not in rep.orphans      # B is linked from A
 
 
+def test_lint_flags_entity_missing_aliases_or_summary(tmp_path: Path):
+    # Entity/concept thiếu aliases/summary → lint cảnh báo (nền auto-link đa ngữ + index).
+    _page(tmp_path, "Neo4j thiếu meta", "Graph DB.", type="entity")   # thiếu aliases+summary
+    _page(tmp_path, "Đầy đủ", "Có đủ.", type="concept", aliases="[A, B]", summary="Tóm tắt.")
+    rep = wiki.lint(tmp_path)
+    assert "Neo4j thiếu meta" in rep.missing_meta
+    assert "Đầy đủ" not in rep.missing_meta
+
+
 def test_lint_flags_unreviewed_writeback(tmp_path: Path):
     # type=note (LLM tự viết) + draft → cần review. concept draft / note evergreen → bỏ qua.
     wiki.write_page(tmp_path, "Câu trả lời tự lưu", "Nội dung LLM viết.", page_type="note")

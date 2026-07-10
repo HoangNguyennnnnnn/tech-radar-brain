@@ -51,10 +51,10 @@ class Settings(BaseSettings):
         "gemini/gemini-3.1-flash-lite,gemini/gemini-2.5-flash,gemini/gemini-2.5-flash-lite"
     )
 
-    # Embedding (fastembed). Vault đa ngữ (Việt/Nhật) → model đa ngữ fastembed HỖ TRỢ:
-    # "sentence-transformers/paraphrase-multilingual-mpnet-base-v2" (drop-in, không cần prefix).
+    # Embedding (fastembed). Vault ĐA NGỮ (Việt/Nhật/Anh) → default ĐA NGỮ (không cần prefix).
     # Lưu ý: BAAI/bge-m3 KHÔNG có trong fastembed; e5-large có nhưng cần prefix query:/passage:.
-    embedding_model: str = "BAAI/bge-small-en-v1.5"
+    # (Trước default bge-small-en CHỈ tiếng Anh → cosine VN/JP kém; đổi đa ngữ để khớp vault.)
+    embedding_model: str = "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"
 
     # Ngưỡng auto-link + search (cosine embedding, local)
     cosine_threshold: float = 0.75       # link "yếu" (cùng domain)

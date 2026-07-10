@@ -468,6 +468,7 @@ class LintReport:
     unreviewed_writeback: list[str] = field(default_factory=list)  # note LLM tự viết, chưa duyệt
     untraceable_sources: list[str] = field(default_factory=list)  # URL nguồn không có bản capture
     sensitive_notes: list[str] = field(default_factory=list)  # bị loại khỏi retrieval/persona
+    missing_meta: list[str] = field(default_factory=list)  # entity/concept thiếu aliases/summary
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -483,6 +484,7 @@ class LintReport:
             ("Nguồn không truy được (URL chưa capture → provenance đáng ngờ)",
              self.untraceable_sources),
             ("Sensitive note (bị loại khỏi retrieval/persona)", self.sensitive_notes),
+            ("Entity/concept thiếu aliases/summary (nền auto-link đa ngữ)", self.missing_meta),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
@@ -531,6 +533,11 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
                 broken_by[t] += 1
         if not p.meta.get("type") or not p.meta.get("updated"):
             rep.missing_frontmatter.append(p.title)
+        # Entity/concept nên có aliases (đa ngữ T0) + summary (profile T1 + index) — _SCHEMA §2.4.
+        if str(p.meta.get("type")) in ("entity", "concept") and (
+            not p.meta.get("aliases") or not str(p.meta.get("summary", "")).strip()
+        ):
+            rep.missing_meta.append(p.title)
         # Chỉ tính khi có CỜ mâu thuẫn thật (callout/marker) trên trang TRI THỨC — trang
         # hướng dẫn/bản đồ giải thích marker thì bỏ qua (tránh false-positive).
         if str(p.meta.get("type")) not in _NAV_TYPES and \

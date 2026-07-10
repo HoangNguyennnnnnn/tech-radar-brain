@@ -24,13 +24,14 @@ luôn cập nhật. Người dùng: tìm nguồn, hỏi câu đúng. LLM: tóm t
 ```
 tools/secondbrain/   # import là `secondbrain`
   config.py vault_io.py llm.py embeddings.py   # nền tảng (đọc/ghi note, LLM, embed)
-  linking.py          # auto-link cosine (0 LLM)
+  linking.py          # auto-link cosine (0 LLM) — gợi ý note liên quan (`sb link`)
+  wikilink.py         # Cascade auto-wikilink PRECISION-FIRST: T0 Aho-Corasick từ-điển alias (đa ngữ VN/JP/EN, mask code/frontmatter/link giữ-offset, boundary \p{L}, longest-match, first-occurrence) → 1 candidate auto-link; ≥2 → T1 margin-rule (cosine ngữ cảnh vs profile) → link/gray; gray → link-review.md (chờ duyệt). Dry-run diff; GLiNER/T2 opt-in
   capture.py          # capture web/commit/rss/meeting/file → 00_Inbox (raw)
   radar.py            # Tech-Radar: crawl RSS tin SÁT NGÀY, lọc CHỈ AI/IT (_is_relevant, bỏ vật lý/khí hậu/chính trị) + dedup + lọc --days → AI GOM thành 2 LỚP/chủ đề: note TÓM TẮT (chắt lọc Điểm chính) ↔ note CHI TIẾT (KHO tích luỹ) — CHỈ thông tin, KHÔNG ý tưởng KD; chủ đề ỔN ĐỊNH ĐỊNH DANH (cosine khớp chủ đề tái xuất về note cũ → chống phình/trùng), CHI TIẾT khi cập nhật thì LLM TÍCH HỢP mới vào cũ (guard union zero-loss → không mất fact) thay vì ghi đè; truy nguồn [[raw]] + bảng nổi cộm DECAY + `dedupe` gộp trùng (Gemini)
   office.py           # trích text .docx/.xlsx/.pptx (stdlib zip+xml) + .pdf (pypdf, --extra pdf)
   wiki.py        ★    # ingest/query/lint + index.md/log.md + search BM25+cosine
   cli.py mcp_server.py
-tests/  166 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; retrieval lọc stopword Việt + thưởng khớp-tiêu-đề + recency prior (mild, không lấn relevance); mẫu báo cáo auto-detect (news/deepdive/daily/compare/decision) + nhồi log.md cho daily; MCP tool tự-nhận-diện-vault + wiki_ask trả template + read_brain/wiki_query nhồi report_template cho câu hỏi báo cáo; persona tự sinh từ vault; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay/term-trends + khớp-chủ-đề-ổn-định + detail tích-hợp-zero-loss + dedupe trùng; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
+tests/  182 xanh (gồm test_integration_memory: vòng đời bộ nhớ E2E; auto-linker fuzzy/alias; autolink + cổng ngữ nghĩa; cascade wikilink T0/T1 (mask giữ-offset, boundary VN, CJK longest-match, idempotent, alias đa ngữ, gray); multi-AI routing theo task; lint thiếu-aliases/summary; retrieval lọc stopword Việt + thưởng khớp-tiêu-đề + recency prior (mild, không lấn relevance); mẫu báo cáo auto-detect (news/deepdive/daily/compare/decision) + nhồi log.md cho daily; MCP tool tự-nhận-diện-vault + wiki_ask trả template + read_brain/wiki_query nhồi report_template cho câu hỏi báo cáo; persona tự sinh từ vault; radar crawl/dedup/lọc-ngày/lọc-AI-IT/2-lớp/decay/term-trends + khớp-chủ-đề-ổn-định + detail tích-hợp-zero-loss + dedupe trùng; fetch retry-backoff + feed song song) · scripts/fetch_embed_model.py · docs/{plugin-setup,SECURITY_POLICY,SOTA-v4-plan}.md
 ```
 Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · fastembed (search/link) · pytest/ruff. **0 Neo4j, 0 vector DB** — index.md + hybrid search đủ ở quy mô vừa.
 
@@ -59,6 +60,8 @@ uv run sb wiki dream                 # Nightly Dreaming: weak-tie (giống nhưn
 uv run sb wiki dream --write-insights 3  # + sinh 3 trang Insight draft từ weak-tie hàng đầu (cần LLM, không thì stub)
 uv run sb wiki autolink              # quét cả vault: nhắc tên/alias trang chưa [[link]] → tự gắn (DRY-RUN; --apply để ghi)
 uv run sb wiki autolink --semantic   # + cổng ngữ nghĩa: chỉ nối khi ngữ cảnh gần nghĩa trang (chính xác hơn, 0 LLM)
+uv run sb wiki link [<trang>] [--apply]  # CASCADE auto-wikilink: T0 từ-điển alias Aho-Corasick (đa ngữ) → T1 margin-rule; nhập nhằng → link-review.md. DRY-RUN diff mặc định (cần --extra ai)
+uv run sb wiki alias-index           # xây từ-điển alias (title + aliases đa ngữ) cho cascade T0 → báo số alias + collision (nhập nhằng)
 uv run sb wiki dedupe --threshold 0.92  # trang wiki TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để DUYỆT (DRY-RUN; kiểm chứng E2: bắt 26/26 bản trùng, 0 oan)
 uv run sb wiki lint                  # orphan/broken/stale/missing-xref/mâu thuẫn/write-back chưa duyệt
 uv run sb wiki measure --report      # tỷ lệ tái sử dụng + recall + latency → docs/measurement-report.md

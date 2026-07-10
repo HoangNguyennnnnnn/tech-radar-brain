@@ -15,16 +15,23 @@ dependencies = [
 
 # Base nhẹ (chỉ markdown). Thêm `--extra ai` để có LLM (ingest) + embedding (search/link):
 #   uv sync            → CLI markdown-first (validate, wiki lint/search BM25)
-#   uv sync --extra ai → + litellm (wiki ingest) + fastembed (cosine search/link)
+#   uv sync --extra ai → + litellm (wiki ingest) + fastembed (cosine search/link) + cascade link
 [project.optional-dependencies]
 ai = [
     "litellm>=1.40",
     "fastembed>=0.3",
+    "pyahocorasick>=2.0",   # T0 auto-wikilink: từ-điển alias O(n), CJK không cần tách từ
+    "regex>=2024.0",        # boundary check Unicode \p{L}\p{N} (re chuẩn không hỗ trợ)
 ]
 # Đọc PDF (capture file). .docx/.xlsx/.pptx là zip-of-xml → stdlib, KHÔNG cần extra này.
 #   uv sync --extra pdf → pypdf (pure-Python, không dep hệ thống)
 pdf = [
     "pypdf>=4.0",
+]
+# GLiNER (opt-in, nặng): phát hiện entity MỚI chưa có trang → link-review. Chỉ khi cần.
+#   uv sync --extra ner → gliner
+ner = [
+    "gliner>=0.2",
 ]
 dev = [
     "pytest>=8.2",

@@ -522,6 +522,39 @@ def wiki_autolink(
         console.print("\n[yellow]Đây là DRY-RUN. Chạy lại với --apply để ghi link.[/]")
 
 
+@wiki_app.command("link")
+def wiki_link(
+    note: str = typer.Argument("", help="Tên trang (rỗng = cả _Wiki)"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi link + link-review (dry-run mặc định)"),
+) -> None:
+    """Cascade auto-wikilink: T0 từ-điển alias (đa ngữ) → T1 margin. Nhập nhằng → link-review.md."""
+    from . import wikilink
+
+    vault = get_settings().vault_path
+    with console.status("Cascade link (T0 Aho-Corasick + T1 margin)..."):
+        res = wikilink.run(vault, note or None, apply=apply)
+    console.print(
+        f"[green]{res['links']}[/] link / {res['files_changed']} trang · "
+        f"[yellow]{res['gray']}[/] nhập nhằng → link-review.md"
+    )
+    if res["diff"] and not apply:
+        console.print(res["diff"][:4000])
+        console.print("\n[yellow]DRY-RUN. Chạy lại với --apply để ghi.[/]")
+
+
+@wiki_app.command("alias-index")
+def wiki_alias_index() -> None:
+    """Xây từ-điển alias (title + aliases đa ngữ) cho cascade T0 — báo số alias/collision."""
+    from . import wikilink
+
+    vault = get_settings().vault_path
+    idx = wikilink.build_alias_index(vault)
+    collide = {k: v for k, v in idx.alias_pages.items() if len(v) > 1}
+    console.print(f"[green]{len(idx.alias_pages)}[/] alias · {len(collide)} nhập nhằng (≥2 trang)")
+    for k, v in list(collide.items())[:15]:
+        console.print(f"  [yellow]{k}[/] → {', '.join(v)}")
+
+
 @wiki_app.command("dream")
 def wiki_dream(
     threshold: float = typer.Option(0.55, "--threshold", help="Ngưỡng cosine coi là liên kết yếu"),

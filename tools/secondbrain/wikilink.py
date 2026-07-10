@@ -1,0 +1,322 @@
+"""Cascade auto-wikilink — PRECISION-FIRST, đa ngữ (VN/JP/EN), dry-run mặc định.
+
+Nâng cấp `wiki.autolink` (cosine) thành cascade "rẻ trước, đắt sau":
+  T0 (0 LLM): Aho-Corasick khớp title + `aliases` frontmatter → mask code/frontmatter/link sẵn có
+              → boundary check → longest-match → first-occurrence → cap. 1 candidate → auto-link;
+              ≥2 candidate (mention nhập nhằng) → T1.
+  T1 (0 API): margin rule — cosine ngữ cảnh quanh mention vs profile embedding candidate:
+              top1≥TAU_AUTO & (top1-top2)≥DELTA → link; ≥TAU_FLOOR → gray (chờ duyệt); else bỏ.
+  Gray + entity mới → `link-review.md` (hàng chờ người duyệt).
+
+Reuse: `embeddings`, `wiki` (iter_wiki_pages, meta_dir). Dep: pyahocorasick, regex (extra `ai`).
+Mọi thay đổi qua DIFF; chỉ ghi khi `apply=True` (khớp approval-gate + Git rollback).
+"""
+
+from __future__ import annotations
+
+import unicodedata
+from dataclasses import dataclass, field
+from pathlib import Path
+
+# ── Tuning (điểm khởi đầu — hiệu chỉnh trên golden set ở Phase 4) ──────────────
+TAU_AUTO = 0.82      # T1: cosine tối thiểu để auto-link mention nhập nhằng
+DELTA = 0.03         # T1: margin top1-top2 tối thiểu (điểm dồn dải hẹp → margin > ngưỡng)
+TAU_FLOOR = 0.60     # dưới ngưỡng này → bỏ qua, không đẩy gray
+MAX_LINKS_PER_NOTE = 25
+_MIN_LEN_LATIN = 3   # alias Latin < 3 ký tự → bỏ (quá chung, dễ nhiễu)
+_MIN_LEN_CJK = 2     # alias CJK < 2 ký tự → bỏ
+
+_MASK = "\x00"       # placeholder giữ NGUYÊN offset khi che vùng cấm
+
+
+def _nfc(s: str) -> str:
+    return unicodedata.normalize("NFC", s)
+
+
+def _norm(s: str) -> str:
+    """Chuẩn hoá KHỚP: NFC + lower. Giữ độ dài cho Latin/VN/CJK → offset align với bản gốc."""
+    return _nfc(s).lower()
+
+
+def _has_cjk(s: str) -> bool:
+    return any(
+        "぀" <= c <= "ヿ"        # Hiragana/Katakana
+        or "一" <= c <= "鿿"     # CJK ideographs
+        or "가" <= c <= "힣"     # Hangul
+        for c in s
+    )
+
+
+def _too_short(key: str) -> bool:
+    return len(key) < (_MIN_LEN_CJK if _has_cjk(key) else _MIN_LEN_LATIN)
+
+
+def _aliases_of(page) -> list[str]:
+    a = page.meta.get("aliases") or []
+    if isinstance(a, str):
+        a = [x.strip() for x in a.strip("[]").split(",") if x.strip()]
+    return [str(x) for x in a]
+
+
+# ── Alias index (T0) ──────────────────────────────────────────────────────────
+
+@dataclass
+class AliasIndex:
+    automaton: object                       # ahocorasick.Automaton
+    alias_pages: dict[str, list[str]]       # norm alias → [page title]
+    profiles: dict[str, str]                # page title → profile text (title + summary) cho T1
+
+
+def build_alias_index(vault: str | Path, *, blocklist: set[str] | None = None) -> AliasIndex:
+    """Xây automaton từ title + aliases mọi trang wiki (đa ngữ). 0 LLM."""
+    import ahocorasick
+
+    from . import wiki
+
+    blocklist = blocklist or _load_blocklist(vault)
+    alias_pages: dict[str, list[str]] = {}
+    profiles: dict[str, str] = {}
+    for p in wiki.iter_wiki_pages(vault):
+        if str(p.meta.get("type")) in wiki._NAV_TYPES:      # moc/guide: bỏ (nối mọi thứ → nhiễu)
+            continue
+        profiles[p.title] = f"{p.title}\n{p.meta.get('summary', '')}"
+        for name in [p.title, *_aliases_of(p)]:
+            key = _norm(name).strip()
+            if not key or _too_short(key) or key in blocklist:
+                continue
+            alias_pages.setdefault(key, [])
+            if p.title not in alias_pages[key]:
+                alias_pages[key].append(p.title)
+    a = ahocorasick.Automaton()
+    for key, titles in alias_pages.items():
+        a.add_word(key, (key, titles))
+    if alias_pages:
+        a.make_automaton()
+    return AliasIndex(a, alias_pages, profiles)
+
+
+def _load_blocklist(vault: str | Path) -> set[str]:
+    from . import wiki
+
+    fp = wiki.meta_dir(vault) / "_data" / "blocklist.txt"
+    if fp.exists():
+        raw = fp.read_text(encoding="utf-8").splitlines()
+        return {_norm(ln).strip() for ln in raw if ln.strip()}
+    return set()
+
+
+# ── Masking (giữ offset) ──────────────────────────────────────────────────────
+
+def _mask_regions(text: str) -> str:
+    """Thay vùng CẤM bằng placeholder cùng độ dài (giữ offset): frontmatter đầu file, code
+    fenced/inline, wikilink/markdown-link sẵn có, URL, heading."""
+    import regex as re
+
+    patterns = [
+        re.compile(r"(?s)\A---\r?\n.*?\r?\n---"),      # YAML frontmatter (CHỈ đầu file)
+        re.compile(r"(?s)```.*?```"),                   # fenced code
+        re.compile(r"`[^`\n]*`"),                       # inline code
+        re.compile(r"\[\[[^\]]*\]\]"),                  # wikilink sẵn có
+        re.compile(r"\[[^\]]*\]\([^)]*\)"),             # markdown link
+        re.compile(r"https?://\S+"),                    # URL
+        re.compile(r"(?m)^#{1,6}\s[^\n]*$"),            # dòng heading
+    ]
+    masked = list(text)
+    for pat in patterns:
+        for m in pat.finditer(text):
+            for i in range(m.start(), m.end()):
+                masked[i] = _MASK
+    return "".join(masked)
+
+
+def _ok_boundary(hay: str, start: int, end: int) -> bool:
+    """Biên hợp lệ: chứa CJK → bỏ qua (không khoảng trắng); Latin → 2 đầu không phải chữ/số."""
+    import regex as re
+
+    if _has_cjk(hay[start:end]):
+        return True
+    before = hay[start - 1] if start > 0 else " "
+    after = hay[end] if end < len(hay) else " "
+    word = re.compile(r"[\p{L}\p{N}_]")
+    return not word.match(before) and not word.match(after)
+
+
+# ── Cascade link_pass ─────────────────────────────────────────────────────────
+
+@dataclass
+class LinkPassResult:
+    new_text: str
+    linked: list[tuple[str, str]] = field(default_factory=list)     # (mention, page)
+    ambiguous: list[dict] = field(default_factory=list)             # gray → link-review
+    changed: bool = False
+
+
+def link_pass(
+    text: str, index: AliasIndex, *, self_title: str = "", max_links: int = MAX_LINKS_PER_NOTE,
+) -> LinkPassResult:
+    """T0 + T1 trên 1 note. Trả text mới (chưa ghi) + danh sách link + case nhập nhằng (gray)."""
+    text = _nfc(text)
+    if not index.alias_pages:
+        return LinkPassResult(text)
+    hay = _mask_regions(text).lower()          # lower giữ độ dài → offset align với text
+
+    # 1. Thu match, bỏ match chạm vùng mask, boundary check.
+    raw: list[tuple[int, int, list[str]]] = []
+    for end_i, (key, titles) in index.automaton.iter(hay):
+        start = end_i - len(key) + 1
+        seg = hay[start:end_i + 1]
+        if _MASK in seg or not _ok_boundary(hay, start, end_i + 1):
+            continue
+        raw.append((start, end_i + 1, titles))
+
+    # 2. Longest-match: overlap thì giữ match DÀI nhất (quét trái→phải, ưu tiên dài).
+    raw.sort(key=lambda x: (x[0], -(x[1] - x[0])))
+    occupied: list[tuple[int, int]] = []
+    chosen: list[tuple[int, int, list[str]]] = []
+    for start, end, titles in raw:
+        if any(start < e and end > s for s, e in occupied):
+            continue
+        occupied.append((start, end))
+        chosen.append((start, end, titles))
+    chosen.sort(key=lambda x: x[0])            # về lại document order
+
+    # 3. Quyết định T0/T1 + first-occurrence + cap. Chèn từ CUỐI về ĐẦU (không lệch offset).
+    linked_targets: set[str] = set()
+    edits: list[tuple[int, int, str]] = []     # (start, end, replacement)
+    result = LinkPassResult(text)
+    for start, end, titles in chosen:
+        if len(edits) >= max_links:
+            break
+        mention = text[start:end]
+        cands = [t for t in titles if t != self_title]
+        if not cands:
+            continue
+        if len(cands) == 1:
+            target = cands[0]
+        else:                                  # T1: nhập nhằng → margin rule
+            ctx = text[max(0, start - 120):end + 120]
+            decision, target = _disambiguate(ctx, cands, index.profiles)
+            if decision == "gray":
+                result.ambiguous.append({"mention": mention, "candidates": cands, "context": ctx})
+                continue
+            if decision == "skip" or not target:
+                continue
+        if target in linked_targets:           # first-occurrence per target
+            continue
+        linked_targets.add(target)
+        repl = f"[[{target}]]" if _norm(mention) == _norm(target) else f"[[{target}|{mention}]]"
+        edits.append((start, end, repl))
+        result.linked.append((mention, target))
+
+    for start, end, repl in sorted(edits, key=lambda x: -x[0]):
+        text = text[:start] + repl + text[end:]
+    result.new_text = text
+    result.changed = bool(edits)
+    return result
+
+
+def _disambiguate(
+    context: str, candidates: list[str], profiles: dict[str, str],
+) -> tuple[str, str | None]:
+    """Margin rule (0 API): cosine ngữ cảnh vs profile candidate → (link|gray|skip, target)."""
+    from . import embeddings
+
+    try:
+        ctx_vec = embeddings.embed([context])[0]
+        cand_vecs = embeddings.embed([profiles.get(t, t) for t in candidates])
+    except Exception:  # noqa: BLE001 — offline/no model → coi như gray (để người duyệt)
+        return "gray", candidates[0]
+    scored = sorted(
+        ((embeddings.cosine(ctx_vec, v), t) for v, t in zip(cand_vecs, candidates, strict=False)),
+        reverse=True,
+    )
+    top1 = scored[0][0]
+    top2 = scored[1][0] if len(scored) > 1 else 0.0
+    if top1 >= TAU_AUTO and (top1 - top2) >= DELTA:
+        return "link", scored[0][1]
+    if top1 >= TAU_FLOOR:
+        return "gray", scored[0][1]
+    return "skip", None
+
+
+# ── Driver + link-review.md ───────────────────────────────────────────────────
+
+def _review_path(vault: str | Path) -> Path:
+    from . import wiki
+
+    return wiki.meta_dir(vault) / "link-review.md"
+
+
+def run(vault: str | Path, target: str | Path | None = None, *, apply: bool = False) -> dict:
+    """Chạy cascade trên 1 note (hoặc CẢ _Wiki nếu target=None). DRY-RUN mặc định (chỉ diff).
+
+    apply=True → ghi link vào file + append gray vào link-review.md. Idempotent (link sẵn bị mask).
+    """
+    import difflib
+
+    import frontmatter
+
+    from . import wiki
+
+    index = build_alias_index(vault)
+    wdir = wiki.wiki_dir(vault)
+    if target is not None:
+        fp = Path(target)
+        files = [fp if fp.is_absolute() or fp.exists() else wdir / f"{target}.md"]
+    else:
+        files = [f for f in sorted(wdir.rglob("*.md")) if f.parent.name != "_meta"]
+
+    diffs: list[str] = []
+    total_links = 0
+    gray: list[dict] = []
+    changed_files = 0
+    for fp in files:
+        if not fp.exists():
+            continue
+        note = wiki.load_note(fp)
+        res = link_pass(note.body, index, self_title=note.title)
+        for amb in res.ambiguous:
+            gray.append({**amb, "note": fp.name})
+        if not res.changed:
+            continue
+        changed_files += 1
+        total_links += len(res.linked)
+        diff = "\n".join(difflib.unified_diff(
+            note.body.splitlines(), res.new_text.splitlines(),
+            fromfile=f"a/{fp.name}", tofile=f"b/{fp.name}", lineterm="",
+        ))
+        diffs.append(diff)
+        if apply:
+            post = frontmatter.load(fp)
+            post.content = res.new_text
+            fp.write_text(frontmatter.dumps(post), encoding="utf-8")
+
+    if gray:
+        _append_review(vault, gray, apply=apply)
+    if apply and changed_files:
+        wiki.log_event(vault, "link", f"{total_links} link / {changed_files} trang",
+                       f"→ cascade T0/T1 · {len(gray)} gray")
+    return {
+        "files_changed": changed_files, "links": total_links,
+        "gray": len(gray), "diff": "\n\n".join(diffs),
+    }
+
+
+def _append_review(vault: str | Path, gray: list[dict], *, apply: bool) -> None:
+    """Ghi case nhập nhằng vào link-review.md (Obsidian dashboard, checkbox) để người duyệt."""
+    import datetime
+
+    fp = _review_path(vault)
+    lines = [
+        "---", "type: moc", f"updated: {datetime.date.today().isoformat()}", "---", "",
+        "# Link review — hàng chờ duyệt (auto-wikilink cascade)", "",
+        "> Tick `[x]` mục đã chọn rồi chạy `sb wiki review --apply` (hoặc sửa tay).", "",
+        "## Mention nhập nhằng (chọn 1 trang)", "",
+    ]
+    for g in gray:
+        cands = " · ".join(f"[[{c}]]" for c in g["candidates"])
+        lines.append(f"- [ ] `{g['note']}` — \"{g['mention']}\" → {cands}")
+    text = "\n".join(lines) + "\n"
+    if apply:
+        fp.parent.mkdir(parents=True, exist_ok=True)
+        fp.write_text(text, encoding="utf-8")

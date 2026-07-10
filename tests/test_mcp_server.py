@@ -15,12 +15,12 @@ class TestMCPResponse:
         assert data["jsonrpc"] == "2.0"
         assert data["result"] == {"key": "value"}
         assert data["id"] == 1
-        assert data["error"] is None
+        assert "error" not in data      # JSON-RPC 2.0: success response KHÔNG kèm error
 
     def test_error_response_to_json(self):
         data = json.loads(MCPResponse(error={"code": -32601, "message": "x"}, id=2).to_json())
         assert data["error"]["code"] == -32601
-        assert data["result"] is None
+        assert "result" not in data     # JSON-RPC 2.0: error response KHÔNG kèm result
 
 
 class TestMCPServer:
@@ -214,6 +214,14 @@ class TestMCPRequestHandling:
         resp = server.handle_request(req)
         names = {t["name"] for t in resp.result["tools"]}
         assert {"read_brain", "save_learning", "wiki_ingest", "wiki_lint"} <= names
+
+    def test_initialize_echoes_client_protocol_version(self, server):
+        # Client MCP bản mới gửi protocolVersion mới → server PHẢI echo lại, không thì client
+        # ngắt kết nối ngay sau initialize (biểu hiện: "connection timed out").
+        req = MCPRequest(jsonrpc="2.0", method="initialize",
+                         params={"protocolVersion": "2025-11-25"}, id=1)
+        resp = server.handle_request(req)
+        assert resp.result["protocolVersion"] == "2025-11-25"
 
     def test_tools_call_read_brain(self, server):
         req = MCPRequest(

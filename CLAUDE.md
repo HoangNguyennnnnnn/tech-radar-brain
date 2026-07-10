@@ -48,7 +48,6 @@ uv run sb radar enrich --min 400     # tin ngắn → fetch lại trang gốc (r
 uv run sb radar notes --limit 0      # Gemini GOM tin (theo lô ≤60/call) → 2 LỚP/chủ đề: 'Radar — X' (Điểm chính, chắt lọc) link sang 'Radar — X (chi tiết)' (bản đầy đủ); CHỈ thông tin; chủ đề cũ CẬP NHẬT gộp nguồn; nguội >60d → archived; + 'Bảng tin nổi cộm' decay theo tuổi
 uv run sb radar terms --days 7       # word-cloud bản chữ (0 LLM): thuật ngữ/cụm-2-từ nổi bật trong tiêu đề tin → định lượng bổ trợ note LLM (cũng nhúng vào 'Bảng tin nổi cộm')
 uv run sb radar dedupe --threshold 0.85  # tìm chủ đề TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để DUYỆT (DRY-RUN, không ghi)
-uv run sb radar brief                # (cũ) Gemini gộp tin gần đây → 1 trang 'Radar Brief'
 uv run sb wiki ingest <note>         # raw → LLM tổng hợp → trang wiki + index + log (cần LLM)
 uv run sb wiki ingest <note> --verify  # WiCER: probe→pin fact mất→recompile (≤2 vòng, chống mất fact; tốn thêm token)
 uv run sb wiki query "<câu hỏi>"     # index-first hybrid search → trang liên quan (k=8, tìm rộng)
@@ -60,6 +59,7 @@ uv run sb wiki dream                 # Nightly Dreaming: weak-tie (giống nhưn
 uv run sb wiki dream --write-insights 3  # + sinh 3 trang Insight draft từ weak-tie hàng đầu (cần LLM, không thì stub)
 uv run sb wiki autolink              # quét cả vault: nhắc tên/alias trang chưa [[link]] → tự gắn (DRY-RUN; --apply để ghi)
 uv run sb wiki autolink --semantic   # + cổng ngữ nghĩa: chỉ nối khi ngữ cảnh gần nghĩa trang (chính xác hơn, 0 LLM)
+uv run sb wiki dedupe --threshold 0.92  # trang wiki TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để DUYỆT (DRY-RUN; kiểm chứng E2: bắt 26/26 bản trùng, 0 oan)
 uv run sb wiki lint                  # orphan/broken/stale/missing-xref/mâu thuẫn/write-back chưa duyệt
 uv run sb wiki measure --report      # tỷ lệ tái sử dụng + recall + latency → docs/measurement-report.md
 uv run sb link <note>                # gợi ý note liên quan (cosine, 0 LLM)
@@ -97,3 +97,56 @@ MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_in
 0. **DÙNG MCP TOOL, ĐỪNG `ls`/`cat`/`grep` vault thủ công.** Khi cần đọc kiến thức trong vault: gọi `read_brain` / `wiki_query` (server `secondbrain`) hoặc server `tech-radar` cho radar-vault — TRƯỚC TIÊN, chủ động, không đợi user nhắc. Chỉ đọc file thô bằng shell khi tool báo không có hoặc cần sửa file. Lý do: tool đã lo hybrid search (BM25+cosine, lọc stopword Việt) + tiêm persona → chính xác hơn `cat` nhiều.
 1. **Tra wiki TRƯỚC khi search web.** User hỏi kiến thức → gọi `wiki_query` / `read_brain` trước. Có thì trả lời dựa trên wiki, nói rõ `(Từ wiki: <tên trang>)`. Chỉ search web khi wiki thiếu/cũ.
 2. **Hỏi lưu kiến thức mới.** Sau khi giải thích concept có giá trị tham khảo lại → hỏi *"Lưu vào vault không?"* → nếu đồng ý gọi `save_learning` (tự gắn `[[wikilink]]`). Cân nhắc `wiki_ingest` để tổng hợp vào trang concept. KHÔNG hỏi lưu với thao tác file / chit-chat.
+
+<!-- open-knowledge:begin -->
+## Open Knowledge (POC — editor, chưa đăng ký MCP)
+
+- OpenKnowledge (v0.28+, cần Node ≥ 24) làm **EDITOR** WYSIWYG + Graph/Backlinks cho CẢ 2 vault (sidebar hiện 2 thư mục `vault/` + `radar-vault/` — chọn thư mục = switch). Scope: `.ok/config.yml` (`content.dir: .`) + `.okignore` (chỉ hiện 2 vault; giấu `00_Inbox/` raw ~2.5k file + `_Wiki/_meta/`).
+- Chạy: `powershell -File scripts/openknowledge.ps1 start` → mở **http://localhost:3001**. Dừng: `... stop`. Server CRDT tự cấp cổng — không cần nhớ.
+- **MCP của OpenKnowledge CHƯA đăng ký** — đọc/tra vault vẫn qua MCP `secondbrain`/`tech-radar` như quy tắc §7. SKILL.md nó tự cài (bảo agent dùng MCP chưa có) đã gỡ; muốn bật lại: `open-knowledge init` không kèm `--no-mcp` rồi `repair-skills`.
+<!-- open-knowledge:end -->
+
+<!-- gitnexus:start -->
+# GitNexus — Code Intelligence
+
+This project is indexed by GitNexus as **tech-radar-brain** (8613 symbols, 9773 relationships, 145 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
+
+> Index stale? Run `node .gitnexus/run.cjs analyze` from the project root — it auto-selects an available runner. No `.gitnexus/run.cjs` yet? `npx gitnexus analyze` (npm 11 crash → `npm i -g gitnexus`; #1939).
+
+## Always Do
+
+- **MUST run impact analysis before editing any symbol.** Before modifying a function, class, or method, run `impact({target: "symbolName", direction: "upstream"})` and report the blast radius (direct callers, affected processes, risk level) to the user.
+- **MUST run `detect_changes()` before committing** to verify your changes only affect expected symbols and execution flows. For regression review, compare against the default branch: `detect_changes({scope: "compare", base_ref: "main"})`.
+- **MUST warn the user** if impact analysis returns HIGH or CRITICAL risk before proceeding with edits.
+- When exploring unfamiliar code, use `query({search_query: "concept"})` to find execution flows instead of grepping. It returns process-grouped results ranked by relevance.
+- When you need full context on a specific symbol — callers, callees, which execution flows it participates in — use `context({name: "symbolName"})`.
+- For security review, `explain({target: "fileOrSymbol"})` lists taint findings (source→sink flows; needs `analyze --pdg`).
+
+## Never Do
+
+- NEVER edit a function, class, or method without first running `impact` on it.
+- NEVER ignore HIGH or CRITICAL risk warnings from impact analysis.
+- NEVER rename symbols with find-and-replace — use `rename` which understands the call graph.
+- NEVER commit changes without running `detect_changes()` to check affected scope.
+
+## Resources
+
+| Resource | Use for |
+|----------|---------|
+| `gitnexus://repo/tech-radar-brain/context` | Codebase overview, check index freshness |
+| `gitnexus://repo/tech-radar-brain/clusters` | All functional areas |
+| `gitnexus://repo/tech-radar-brain/processes` | All execution flows |
+| `gitnexus://repo/tech-radar-brain/process/{name}` | Step-by-step execution trace |
+
+## CLI
+
+| Task | Read this skill file |
+|------|---------------------|
+| Understand architecture / "How does X work?" | `.claude/skills/gitnexus/gitnexus-exploring/SKILL.md` |
+| Blast radius / "What breaks if I change X?" | `.claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md` |
+| Trace bugs / "Why is X failing?" | `.claude/skills/gitnexus/gitnexus-debugging/SKILL.md` |
+| Rename / extract / split / refactor | `.claude/skills/gitnexus/gitnexus-refactoring/SKILL.md` |
+| Tools, resources, schema reference | `.claude/skills/gitnexus/gitnexus-guide/SKILL.md` |
+| Index, status, clean, wiki CLI commands | `.claude/skills/gitnexus/gitnexus-cli/SKILL.md` |
+
+<!-- gitnexus:end -->

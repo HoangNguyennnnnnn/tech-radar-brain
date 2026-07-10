@@ -766,3 +766,35 @@ def test_autolink_semantic_gate_filters_homonym(tmp_path: Path, monkeypatch):
     b = (tmp_path / "_Wiki" / "Note B.md").read_text(encoding="utf-8")
     assert "[[Python]]" in a                         # ngữ cảnh lập trình → nối
     assert "[[Python]]" not in b                     # ngữ cảnh con rắn → cổng chặn
+
+
+def test_find_duplicates_flags_near_dupe_keeps_canonical(tmp_path: Path, monkeypatch):
+    # Bản gần-trùng chiếm chỗ top-k khi search (E2) → máy dò phải bắt đúng cặp, giữ bản canonical.
+    _page(tmp_path, "GraphRAG", "Đồ thị tri thức cho RAG. Xem thêm [[Vector DB]].")
+    _page(tmp_path, "GraphRAG (bản nháp)", "Đồ thị tri thức cho RAG.")
+    _page(tmp_path, "Vector DB", "Cơ sở dữ liệu vector cho embedding.")
+
+    import secondbrain.embeddings as emb
+
+    def fake_cached(texts, path):
+        return [[1.0, 0.0] if "GraphRAG" in t else [0.0, 1.0] for t in texts]
+
+    monkeypatch.setattr(emb, "embed_cached", fake_cached)
+    dupes = wiki.find_duplicates(tmp_path, threshold=0.92)
+    assert len(dupes) == 1                            # KHÔNG oan trang khác nghĩa (Vector DB)
+    assert dupes[0]["keep"] == "GraphRAG"             # canonical: body dài hơn (tie inbound=0)
+    assert dupes[0]["drop"] == "GraphRAG (bản nháp)"
+
+
+def test_find_duplicates_offline_returns_empty(tmp_path: Path, monkeypatch):
+    # Offline / thiếu model embedding → không đề xuất bừa, trả rỗng thay vì sập.
+    _page(tmp_path, "A", "Nội dung A.")
+    _page(tmp_path, "B", "Nội dung B.")
+
+    import secondbrain.embeddings as emb
+
+    def boom(texts, path):
+        raise RuntimeError("no model")
+
+    monkeypatch.setattr(emb, "embed_cached", boom)
+    assert wiki.find_duplicates(tmp_path) == []

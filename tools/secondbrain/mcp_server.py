@@ -39,12 +39,14 @@ class MCPResponse:
     id: int | str | None = None
 
     def to_json(self) -> str:
-        return json.dumps({
-            "jsonrpc": self.jsonrpc,
-            "result": self.result,
-            "error": self.error,
-            "id": self.id,
-        })
+        # JSON-RPC 2.0: response có ĐÚNG MỘT trong result|error, KHÔNG cả hai. Trước đây luôn kèm
+        # "error": null cạnh result → client MCP bản mới (strict) từ chối response → "timeout".
+        msg: dict[str, Any] = {"jsonrpc": self.jsonrpc, "id": self.id}
+        if self.error is not None:
+            msg["error"] = self.error
+        else:
+            msg["result"] = self.result
+        return json.dumps(msg)
 
 
 _TOOLS = [
@@ -314,9 +316,12 @@ class MCPServer:
             params = request.params or {}
 
             if method == "initialize":
+                # ECHO phiên bản client yêu cầu (client mới dùng 2025-11-25; nếu ta cứ trả
+                # 2024-11-05 cứng thì client bản mới ngắt kết nối ngay sau initialize → "timeout").
+                client_ver = (params.get("protocolVersion") or "2024-11-05")
                 return MCPResponse(
                     result={
-                        "protocolVersion": "2024-11-05",
+                        "protocolVersion": client_ver,
                         "capabilities": {"tools": {}},
                         "serverInfo": {"name": "secondbrain", "version": "2.0.0"},
                     },
@@ -778,18 +783,26 @@ class MCPServer:
         return self.handle_request(req).to_json()
 
     def run(self):
-        """Run MCP server loop (stdio JSON-RPC, UTF-8)."""
-        stdin = open(sys.stdin.fileno(), encoding="utf-8", closefd=False)
-        stdout = open(sys.stdout.fileno(), "w", encoding="utf-8", closefd=False)
+        """Run MCP server loop (stdio JSON-RPC, UTF-8).
+
+        Đọc BINARY `readline()` (KHÔNG dùng iterator text `for line in f`) → trả NGAY từng dòng.
+        Iterator text read-ahead có thể chặn dòng đầu trên pipe Windows tới khi EOF → client báo
+        "connection timed out"; readline binary tránh hẳn.
+        """
+        stdin = sys.stdin.buffer
+        stdout = sys.stdout.buffer
         logger.info("MCP Server started. Listening on stdin (utf-8)...")
         try:
-            for line in stdin:
-                line = line.strip()
+            while True:
+                raw = stdin.readline()
+                if not raw:                          # EOF → client đóng kết nối
+                    break
+                line = raw.decode("utf-8", errors="replace").strip()
                 if not line:
                     continue
                 out = self._process_line(line)
                 if out is not None:
-                    stdout.write(out + "\n")
+                    stdout.write((out + "\n").encode("utf-8"))
                     stdout.flush()
         finally:
             self.close()
@@ -797,7 +810,14 @@ class MCPServer:
 
 def main():
     import os
+    import sys
 
+    # Ép UTF-8 cho stdio dù client spawn không đặt PYTHONUTF8 (Windows cp1252 → lỗi ký tự log).
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:  # noqa: BLE001 — stream không hỗ trợ reconfigure → bỏ qua
+            pass
     os.environ["ANTIGRAVITY_MCP_MODE"] = "true"
     logging.basicConfig(
         level=logging.INFO, format="%(asctime)s [%(name)s] %(levelname)s: %(message)s"
@@ -805,10 +825,8 @@ def main():
     from .config import get_settings
 
     vault = get_settings().vault_path
-    logger.info("=" * 60)
-    logger.info("🧠 Second Brain MCP Server — LLM-Wiki")
+    logger.info("Second Brain MCP Server (LLM-Wiki) starting")
     logger.info(f"Vault: {vault}")
-    logger.info("=" * 60)
     MCPServer(vault).run()
 
 

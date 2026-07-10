@@ -85,6 +85,25 @@ def load_persona(vault: str | Path) -> str:
     return load_note(p).body.strip()
 
 
+def is_sensitive_note(note: Note) -> bool:
+    """True nếu note phải bị loại khỏi context agent/cloud LLM theo privacy guardrail."""
+    markers = {
+        "classification/confidential", "confidential", "sensitive", "secret",
+        "_sensitive", "secrets",
+    }
+    parts = {p.lower() for p in note.path.parts}
+    if parts & markers or any(m in part for part in parts for m in ("_sensitive", "secret")):
+        return True
+    vals: list[str] = []
+    for key in ("tags", "tag", "classification", "privacy", "sensitivity"):
+        v = note.meta.get(key)
+        if isinstance(v, (list, tuple, set)):
+            vals.extend(str(x).strip().lower() for x in v)
+        elif v:
+            vals.append(str(v).strip().lower())
+    return any(v in markers or v.startswith("classification/confidential") for v in vals)
+
+
 _PERSONA_PROMPT = """Bạn đang xây "HỒ SƠ CHỦ NHÂN" để một AI trợ lý nói/nghĩ/quyết định ĐÚNG CHẤT \
 người này — biến nó thành "bộ não thứ hai" CỦA HỌ, không phải một trợ lý xa lạ. Dựa trên BẰNG \
 CHỨNG: (a) hồ sơ hiện có, (b) các trang wiki CHÍNH HỌ biên soạn (lộ mối quan tâm & chuyên môn), \
@@ -140,12 +159,14 @@ def build_persona(
         if status not in ("", "draft"):     # người dùng đã chốt tay → tôn trọng, không đè
             return {"action": "skipped", "path": str(pf), "reason": f"status={status}"}
     existing = load_persona(vault) or "(chưa có)"
-    pages = page_digest(vault, limit=page_limit)
+    pages = page_digest(vault, limit=page_limit, exclude_sensitive=True)
     pages_txt = "\n".join(
         f"- {p['title']} ({p['type']}): {p['summary']}" for p in pages
     ) or "(trống)"
     raws = sorted(
-        all_notes_outside_wiki(vault), key=lambda n: n.path.stat().st_mtime, reverse=True
+        (n for n in all_notes_outside_wiki(vault) if not is_sensitive_note(n)),
+        key=lambda n: n.path.stat().st_mtime,
+        reverse=True,
     )[:inbox_limit]
     inbox_txt = "\n".join(
         f"- {n.title}: {_first_prose(n.body)[:120]}" for n in raws
@@ -243,6 +264,47 @@ def _page_vectors(vault: str | Path, pages: list[Note]) -> list[list[float]]:
     from . import embeddings
 
     return embeddings.embed_cached([_emb_text(p) for p in pages], embcache_path(vault))
+
+
+def find_duplicates(vault: str | Path, *, threshold: float = 0.92) -> list[dict]:
+    """Cặp trang wiki TRÙNG NGHĨA (cosine ≥ threshold) → đề xuất gộp (0 LLM, DRY-RUN).
+
+    Vì sao cần: bản gần-trùng chiếm chỗ top-k khi search (đo được ~30% slot bị lãng phí ở thí
+    nghiệm nhồi 30% bản trùng — docs/personal-ai-verification-plan.md §8-E2), đẩy trang khác ra.
+    'keep' = trang nhiều inbound-link hơn (tie: body dài hơn) — bản "canonical" nên giữ;
+    'drop' = bản nên gộp vào keep. Ngưỡng 0.92 bắt đúng 26/26 bản nhồi, 0 trang bị oan.
+    """
+    pages = iter_wiki_pages(vault)
+    if len(pages) < 2:
+        return []
+    try:
+        vecs = _page_vectors(vault, pages)
+    except Exception:  # noqa: BLE001 — offline / thiếu model → không đề xuất gì
+        return []
+    from . import embeddings
+
+    inbound: dict[str, int] = {p.title: 0 for p in pages}
+    for p in pages:
+        for ln in p.wikilinks:
+            t = ln.split("|")[0].strip()
+            if t in inbound and t != p.title:
+                inbound[t] += 1
+
+    out: list[dict] = []
+    for i in range(len(pages)):
+        for j in range(i + 1, len(pages)):
+            s = embeddings.cosine(vecs[i], vecs[j])
+            if s < threshold:
+                continue
+            a, b = pages[i], pages[j]
+            keep, drop = (
+                (a, b)
+                if (inbound[a.title], len(a.body)) >= (inbound[b.title], len(b.body))
+                else (b, a)
+            )
+            out.append({"score": round(s, 3), "keep": keep.title, "drop": drop.title})
+    out.sort(key=lambda x: x["score"], reverse=True)
+    return out
 
 
 def search(
@@ -404,6 +466,7 @@ class LintReport:
     contradictions: list[str] = field(default_factory=list)  # trang có cờ ⚠️ Mâu thuẫn chưa xử lý
     unreviewed_writeback: list[str] = field(default_factory=list)  # note LLM tự viết, chưa duyệt
     untraceable_sources: list[str] = field(default_factory=list)  # URL nguồn không có bản capture
+    sensitive_notes: list[str] = field(default_factory=list)  # bị loại khỏi retrieval/persona
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -418,6 +481,7 @@ class LintReport:
             ("Write-back chưa review (LLM tự viết, status=draft)", self.unreviewed_writeback),
             ("Nguồn không truy được (URL chưa capture → provenance đáng ngờ)",
              self.untraceable_sources),
+            ("Sensitive note (bị loại khỏi retrieval/persona)", self.sensitive_notes),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
@@ -451,6 +515,8 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
         xref_re = re.compile(rf"\b(?:{alt})\b")
 
     for p in pages:
+        if is_sensitive_note(p):
+            rep.sensitive_notes.append(p.title)
         link_targets = {t.split("|")[0].strip() for t in p.wikilinks}
         for t in link_targets:
             # Quy về title chuẩn: trùng tên, hoặc khớp alias/acronym/ký-hiệu của 1 trang.
@@ -497,6 +563,14 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
                 rep.missing_xrefs.append(
                     f"{p.title} nhắc '{slug.replace('_', ' ')}' → nên [[{slug}]]"
                 )
+
+    for n in raw_notes:
+        if is_sensitive_note(n):
+            try:
+                rel = n.path.relative_to(Path(vault))
+            except ValueError:
+                rel = n.path
+            rep.sensitive_notes.append(str(rel).replace("\\", "/"))
 
     rep.orphans = [
         p.title for p in pages
@@ -969,22 +1043,27 @@ def _write_pages_evolving(
     """
     written: list[dict] = []
     for t, b in pages:
-        pf = wiki_dir(vault) / f"{safe_title(t)}.md"
-        if pf.exists():
+        decision = resolve_action(vault, t, body=b)
+        target = decision["target"]
+        pf = wiki_dir(vault) / f"{target}.md"
+        if decision["action"] == "noop":
+            res = {"page": str(pf), "action": "noop", "title": target}
+        elif decision["action"] == "update" and pf.exists():
             ex = load_note(pf)
             ex_srcs = ex.meta.get("sources") or []
-            if src_link in ex_srcs:                   # cùng nguồn → cập nhật trang của chính nó
+            if src_link in ex_srcs and set(ex_srcs) == {src_link}:
+                # Re-ingest đúng một nguồn đã tạo trang này: được replace bản tổng hợp của nguồn đó.
                 res = write_page(
-                    vault, t, b, sources=ex_srcs,
+                    vault, target, b, sources=ex_srcs,
                     page_type=str(ex.meta.get("type", "concept")),
                 )
-            else:                                     # nguồn khác chạm khái niệm cũ → tích luỹ
-                res = merge_page(vault, t, b, sources=[src_link])
+            else:
+                res = merge_page(vault, target, b, sources=[src_link])
         else:
             res = write_page(vault, t, b, sources=[src_link], page_type="concept")
         written.append(res)
     for w in written:
-        w["auto_linked"] = evolve_neighbors(vault, w["title"])
+        w["auto_linked"] = [] if w["action"] == "noop" else evolve_neighbors(vault, w["title"])
     return written
 
 
@@ -1068,13 +1147,24 @@ def save_page(
 
     ``aliases``: tên đồng nghĩa/viết tắt (vd 'AI') → link [[AI]] tự quy về trang này (alias-aware).
     """
-    res = write_page(vault, title, body, sources=sources, page_type="note", aliases=aliases)
-    log_event(vault, "save", title, f"→ [[{title}]] ({res['action']})")
+    decision = resolve_action(vault, title, body=body)
+    target = decision["target"]
+    if decision["action"] == "noop":
+        res = {"page": str(wiki_dir(vault) / f"{target}.md"), "action": "noop", "title": target}
+        log_event(vault, "save", title, f"→ NOOP [[{target}]]")
+    elif decision["action"] == "update":
+        res = merge_page(vault, target, body, sources=sources)
+        log_event(vault, "save", title, f"→ UPDATE [[{target}]] ({res['action']})")
+    else:
+        res = write_page(vault, title, body, sources=sources, page_type="note", aliases=aliases)
+        log_event(vault, "save", title, f"→ [[{res['title']}]] ({res['action']})")
+    res["decision"] = decision["action"]
     return res
 
 
 def page_digest(
-    vault: str | Path, *, limit: int = 120, summary_len: int = 110
+    vault: str | Path, *, limit: int = 120, summary_len: int = 110,
+    exclude_sensitive: bool = True,
 ) -> list[dict]:
     """Bản đồ trang ĐÃ CÓ: ``[{title, type, summary}]`` — để agent ĐỐI CHIẾU & ground ``[[link]]``.
 
@@ -1089,6 +1179,7 @@ def page_digest(
             "summary": _first_prose(p.body)[:summary_len],
         }
         for p in iter_wiki_pages(vault)
+        if not exclude_sensitive or not is_sensitive_note(p)
     ]
     out.sort(key=lambda d: (d["type"] not in _NAV_TYPES, d["title"].lower()))
     return out[:limit]
@@ -1528,19 +1619,32 @@ def autolink(
 
 
 def query_context(
-    vault: str | Path, question: str, k: int = 8, *, full_body: bool = False
+    vault: str | Path, question: str, k: int = 8, *, full_body: bool = False,
+    graph_hops: int = 1, neighbor_budget: int = 4, exclude_sensitive: bool = True,
 ) -> dict:
     """Index-first: đọc index.md tìm trang theo summary, RỒI hybrid search → gộp.
 
     `full_body=True`: nhét cả thân trang (cắt 1500 ký tự) vào mỗi page — để LLM tổng hợp
     đọc FULL PAGE chứ không phải snippet 200 ký tự (đúng pattern Karpathy LLM-Wiki).
+    `graph_hops=1`: thêm wikilink/backlink 1-hop từ trang direct, có budget riêng.
     """
+    all_pages = iter_wiki_pages(vault)
+    page_by_title = {
+        p.title: p for p in all_pages
+        if not exclude_sensitive or not is_sensitive_note(p)
+    }
+    alias = _alias_map(list(page_by_title.values()))
+
+    def _canon(target: str) -> str | None:
+        target = target.split("|")[0].strip()
+        return target if target in page_by_title else alias.get(_norm_name(target)) or alias.get(_acronym(target))
+
     q_terms = set(_tok(question))
     # 1. Index-first: xếp trang theo SỐ từ NỘI DUNG khớp dòng catalog (khớp nhiều = liên quan hơn)
     # → tránh 1 từ chung kéo trang lạc lên đầu (q_terms đã bỏ stopword Việt/Anh).
     # Tie-break: cùng số khớp thì trang MỚI hơn nhỉnh trước (recency nhẹ, không lấn số-khớp).
     today = datetime.date.today()
-    ages = {p.title: _page_age_days(p, today) for p in iter_wiki_pages(vault)}
+    ages = {p.title: _page_age_days(p, today) for p in page_by_title.values()}
     scored: list[tuple[int, float, str]] = []
     ip = index_path(vault)
     if ip.exists():
@@ -1551,29 +1655,55 @@ def query_context(
             overlap = len(q_terms & set(_tok(line)))
             if overlap:
                 title = m.group(1)
-                scored.append((overlap, _recency_score(ages.get(title, 10_000)), title))
+                if title in page_by_title:
+                    scored.append((overlap, _recency_score(ages.get(title, 10_000)), title))
     scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
     index_matches: list[str] = [t for *_, t in scored]
     # 2. Hybrid search trên nội dung trang.
     hits = search(vault, question, k=k)
-    hit_titles = [h.title for h in hits]
+    hit_titles = [h.title for h in hits if h.title in page_by_title]
     # Gộp: trang index khớp mà search bỏ sót → thêm vào đầu.
-    ordered = index_matches + [t for t in hit_titles if t not in index_matches]
+    direct = (index_matches + [t for t in hit_titles if t not in index_matches])[:k]
+
+    # 3. Graph 1-hop: wikilink + backlink từ các trang direct, budget riêng.
+    backlink: dict[str, list[str]] = {t: [] for t in page_by_title}
+    outgoing: dict[str, list[str]] = {}
+    for p in page_by_title.values():
+        outs = [c for raw in p.wikilinks if (c := _canon(raw)) and c != p.title]
+        outgoing[p.title] = list(dict.fromkeys(outs))
+        for c in outgoing[p.title]:
+            backlink.setdefault(c, []).append(p.title)
+    graph_added: list[str] = []
+    linked_from: dict[str, list[str]] = {t: [] for t in direct}
+    if graph_hops >= 1 and neighbor_budget > 0:
+        for t in direct:
+            for cand in outgoing.get(t, []) + backlink.get(t, []):
+                if cand in direct or cand in graph_added or cand not in page_by_title:
+                    continue
+                graph_added.append(cand)
+                linked_from[cand] = [t]
+                if len(graph_added) >= neighbor_budget:
+                    break
+            if len(graph_added) >= neighbor_budget:
+                break
+    ordered = direct + graph_added
     log_event(vault, "query", question[:80])
     snip = {h.title: h.snippet for h in hits}
     pages: list[dict] = []
-    for t in ordered[:k]:
-        entry = {"title": t, "snippet": snip.get(t, "")}
+    for t in ordered:
+        note = page_by_title.get(t)
+        if note is None:
+            continue
+        entry = {
+            "title": t,
+            "snippet": snip.get(t, note.body.strip().replace("\n", " ")[:200]),
+            "retrieval_reason": "direct" if t in direct else "graph_1hop",
+            "linked_from": linked_from.get(t, []),
+            "coverage": coverage_label(note.meta.get("source_count")),
+            "status": str(note.meta.get("status", "")),
+        }
         if full_body:
-            pf = wiki_dir(vault) / f"{t}.md"
-            if pf.exists():
-                note = load_note(pf)
-                entry["body"] = note.body[:1500]
-                # D4 coverage gate: gắn nhãn độ tin để LLM cân nhắc, không tin trang lửng.
-                entry["coverage"] = coverage_label(note.meta.get("source_count"))
-                entry["status"] = str(note.meta.get("status", ""))
-            else:
-                entry["body"] = snip.get(t, "")
+            entry["body"] = note.body[:1500]
         pages.append(entry)
     return {
         "question": question,

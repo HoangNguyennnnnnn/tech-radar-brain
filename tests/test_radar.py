@@ -1,8 +1,7 @@
-"""Test Tech-Radar: crawl RSS (mock fetch) + dedup + brief stub (không cần LLM/mạng)."""
+"""Test Tech-Radar: crawl RSS (mock fetch) + dedup (không cần LLM/mạng)."""
 
 from __future__ import annotations
 
-import datetime
 from pathlib import Path
 
 import pytest
@@ -144,21 +143,6 @@ def test_radar_crawl_filters_off_topic(tmp_path: Path, monkeypatch):
     assert rep.new_items == 1 and rep.off_topic == 1               # chỉ giữ tin AI, bỏ vật lý
     f = next(iter((tmp_path / "00_Inbox").glob("*_radar_*.md")))
     assert "AI model" in f.read_text(encoding="utf-8")
-
-
-def test_radar_brief_stub_without_llm(tmp_path: Path, monkeypatch):
-    _mock_fetch(monkeypatch)
-    radar.crawl(tmp_path, feeds=["http://feed"])
-
-    def _raise(*a, **k):
-        raise RuntimeError("no key")
-
-    import secondbrain.llm as llm
-    monkeypatch.setattr(llm, "complete", _raise)
-    res = radar.synthesize_brief(tmp_path)
-    assert res["mode"] == "stub" and res["items"] == 2
-    page = tmp_path / "_Wiki" / f"Radar Brief — {datetime.date.today().isoformat()}.md"
-    assert page.exists()
 
 
 def test_radar_load_feeds_default_and_file(tmp_path: Path):

@@ -253,23 +253,6 @@ def radar_enrich(
     )
 
 
-@radar_app.command("brief")
-def radar_brief(
-    limit: int = typer.Option(40, "--limit", help="Số tin gần nhất đưa vào tổng hợp"),
-) -> None:
-    """Gemini đọc tin radar gần đây → trang wiki 'Radar Brief — <date>' (vấn đề + ý tưởng KD)."""
-    from . import radar
-
-    vault = get_settings().vault_path
-    with console.status("Đang tổng hợp brief (LLM)..."):
-        res = radar.synthesize_brief(vault, limit=limit)
-    if "error" in res:
-        console.print(f"[yellow]{res['error']}[/]")
-        raise typer.Exit(1)
-    tag = "LLM" if res["mode"] == "llm" else "stub (chưa có key)"
-    console.print(f"[green]✓ {res['title']}[/] ({res['items']} tin · {tag})")
-
-
 @radar_app.command("notes")
 def radar_notes(
     limit: int = typer.Option(40, "--limit", help="Số tin đưa vào tổng hợp (0 = tất cả)"),
@@ -471,6 +454,28 @@ def wiki_search(
     for h in hits:
         tbl.add_row(f"{h.score:.3f}", h.title, h.snippet[:70])
     console.print(tbl)
+
+
+@wiki_app.command("dedupe")
+def wiki_dedupe(
+    threshold: float = typer.Option(0.92, "--threshold", help="Ngưỡng cosine coi là trùng nghĩa"),
+) -> None:
+    """Tìm trang wiki TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để duyệt (DRY-RUN, không ghi)."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    dupes = wiki.find_duplicates(vault, threshold=threshold)
+    if not dupes:
+        console.print(f"[green]Không thấy trang trùng nghĩa (ngưỡng {threshold:.2f}).[/]")
+        return
+    tbl = Table("Cosine", "GIỮ (nhiều link/dài hơn)", "GỘP vào")
+    for d in dupes:
+        tbl.add_row(str(d["score"]), d["keep"], d["drop"])
+    console.print(tbl)
+    console.print(
+        f"[dim]{len(dupes)} cặp nghi trùng — bản trùng chiếm chỗ top-k khi search. "
+        "Duyệt rồi gộp bằng wiki_update (BỔ SUNG vào bản GIỮ) hoặc gộp tay.[/]"
+    )
 
 
 @wiki_app.command("index")

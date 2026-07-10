@@ -1,10 +1,10 @@
-"""Tech-Radar — tự hút tin công nghệ/AI (RSS) → 00_Inbox → tổng hợp 'Brief cơ hội'.
+"""Tech-Radar — tự hút tin công nghệ/AI (RSS) → 00_Inbox → gom note 2 lớp theo chủ đề.
 
 Vòng lặp đêm (GitHub Action):
   1. `radar.crawl()`  — fetch các feed RSS/Atom MIỄN PHÍ → lưu tin MỚI vào 00_Inbox (0 LLM).
      Chống lặp bằng ledger link đã thấy (`_Wiki/_meta/.radar_seen.json`) → mỗi tin chỉ nạp 1 lần.
-  2. `radar.synthesize_brief()` — Gemini đọc tin gần đây → sinh trang wiki 'Radar Brief — <date>'
-     (xu hướng + vấn đề mới phát sinh + ý tưởng kinh doanh). Không có key → stub liệt kê tin thô.
+  2. `radar.synthesize_notes()` — Gemini GOM tin thành chủ đề 2 lớp: note TÓM TẮT (Điểm chính)
+     ↔ note CHI TIẾT (kho tích luỹ). CHỈ thông tin, không ý tưởng KD.
 
 Hợp pháp + $0: chỉ dùng RSS/Atom (kênh feed công khai), KHÔNG scrape HTML thẳng.
 """
@@ -319,52 +319,6 @@ def enrich_inbox(
         f.write_text(frontmatter.dumps(post), encoding="utf-8")
         res["enriched"] += 1
     return res
-
-
-_BRIEF_PROMPT = """Bạn là nhà phân tích cơ hội công nghệ. Dưới đây là tin công nghệ/AI mới nhất \
-(tiêu đề + tóm tắt). Chỉ dựa trên các tin này (KHÔNG bịa), viết một bản brief tiếng Việt, markdown:
-
-## Xu hướng nổi bật
-3–5 gạch đầu dòng: điều gì đang tăng tốc / lặp lại nhiều nguồn.
-
-## Vấn đề / nỗi đau mới phát sinh
-3–5 gạch đầu dòng: pain point hoặc rủi ro chưa được giải quyết tốt.
-
-## Ý tưởng kinh doanh
-3–5 ý, mỗi ý 2–3 dòng: **Vấn đề giải quyết** · **Giải pháp** · **Khách hàng** · **Vì sao bây giờ**.
-
-Ngắn gọn, cụ thể, ưu tiên ý khả thi cho cá nhân/đội nhỏ.
-
---- TIN ---
-{digest}
-"""
-
-
-def synthesize_brief(vault: str | Path, *, limit: int = 40) -> dict:
-    """Đọc tin radar gần đây → LLM sinh 1 trang 'Radar Brief — <date>' (status draft).
-
-    Không có LLM/key → vẫn tạo trang stub liệt kê tin thô để người tự đọc (không sập).
-    """
-    from . import wiki
-
-    recs = _recent_radar_records(vault, limit)
-    if not recs:
-        return {"error": "chưa có tin radar — chạy `sb radar crawl` trước"}
-    digest = "\n".join(f"- {r['title']}: {r['summary']}" for r in recs)
-    try:
-        from . import llm
-        out = llm.complete(_BRIEF_PROMPT.format(digest=digest))
-        mode = "llm"
-    except Exception as e:  # noqa: BLE001 — chưa cấu hình key / offline → stub
-        logger.warning(f"radar brief: LLM lỗi ({e}) → stub")
-        out = (
-            "> [!note] LLM chưa cấu hình — đây là danh sách tin thô để bạn tự đọc.\n\n"
-            + "\n".join(f"- **{r['title']}** — {r['summary']}" for r in recs)
-        )
-        mode = "stub"
-    title = f"Radar Brief — {date.today().isoformat()}"
-    res = wiki.save_page(vault, title, out)        # type=note, status=draft (chờ người duyệt)
-    return {"title": title, "items": len(recs), "mode": mode, "action": res.get("action")}
 
 
 _NOTES_PROMPT = """Bạn là biên tập viên tin công nghệ/AI người Việt, xây "bộ não" giúp người đọc \

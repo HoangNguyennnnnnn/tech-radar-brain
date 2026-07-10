@@ -1091,3 +1091,21 @@
 
 ## [2026-07-09] evolve | Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu
 → nối Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM), Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết), Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)
+
+## [2026-07-10] radar | 5 note
+→ mode=llm · 3 cập nhật · 0 archived
+
+## [2026-07-10] evolve | Radar — Thiết bị Phần cứng AI Thế hệ mới
+→ nối Radar — Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp, Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-10] evolve | Radar — Meta- AI Chip, Mô hình và Tranh cãi dữ liệu
+→ nối Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video, Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI) (chi tiết), Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng
+
+## [2026-07-10] evolve | Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính
+→ nối Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp, Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật, Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống
+
+## [2026-07-10] evolve | Radar — Nghiên cứu và Ứng dụng AI
+→ nối Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn (chi tiết), Radar — Nghiên cứu khoa học và giải mã mô hình ngôn ngữ lớn (LLM), Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl
+
+## [2026-07-10] evolve | Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
+→ nối Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng, Radar — Thiết bị Phần cứng AI Thế hệ mới, Radar — Xe tự hành và Mô phỏng Giao thông thông minh

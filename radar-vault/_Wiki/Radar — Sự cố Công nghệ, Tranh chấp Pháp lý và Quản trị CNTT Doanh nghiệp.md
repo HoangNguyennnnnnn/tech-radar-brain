@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-09'
+updated: '2026-07-10'
 ---
 
 # Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp
@@ -41,6 +41,7 @@ updated: '2026-07-09'
 - [[2026-07-09_radar_Microsoft_intros_tech_that_reb|Microsoft intros tech that rebuilds dead PCs without requiring local copies of Windows]] · [link](https://www.theregister.com/os-platforms/2026/07/08/microsoft-intros-tech-that-rebuilds-dead-pcs-without-requiring-local-copies-of-windows/5268133) · 📅 Wed, 08 Jul 2026 06:28:39 +0200
 
 ## Liên quan
+- [[Radar — Thiết bị Phần cứng AI Thế hệ mới]]
 - [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết)]]
 - [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ]]
 - [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ (chi tiết)]]

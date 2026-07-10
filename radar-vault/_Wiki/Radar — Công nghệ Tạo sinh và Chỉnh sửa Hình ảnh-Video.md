@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-08'
+updated: '2026-07-10'
 ---
 
 # Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh/Video
@@ -44,6 +44,7 @@ updated: '2026-07-08'
 - [[2026-06-24_radar_EPEdit_Redefining_Image_Editin|EPEdit: Redefining Image Editing with Generative AI and User-Centric Design]] · [link](https://arxiv.org/abs/2606.24057) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Meta- AI Chip, Mô hình và Tranh cãi dữ liệu]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V (chi tiết)]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết)]]

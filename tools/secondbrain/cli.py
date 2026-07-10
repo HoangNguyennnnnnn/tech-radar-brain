@@ -9,6 +9,7 @@ Surface gọn sau pivot:
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -23,9 +24,71 @@ app = typer.Typer(no_args_is_help=True, add_completion=False, help="Second Brain
 capture_app = typer.Typer(no_args_is_help=True, help="Passive capture → 00_Inbox (raw)")
 wiki_app = typer.Typer(no_args_is_help=True, help="LLM-Wiki: ingest/query/lint (_Wiki/)")
 radar_app = typer.Typer(no_args_is_help=True, help="Tech-Radar: crawl tin → Brief cơ hội")
+eval_app = typer.Typer(no_args_is_help=True, help="Eval: A1 naive-RAG vs A2 wiki + noise (H2/H3)")
 app.add_typer(capture_app, name="capture")
 app.add_typer(wiki_app, name="wiki")
 app.add_typer(radar_app, name="radar")
+app.add_typer(eval_app, name="eval")
+
+
+@eval_app.command("qa")
+def eval_qa_cmd(
+    golden: str = typer.Option("docs/eval/golden_qa.jsonl", "--golden", help="Golden set JSONL"),
+    k: int = typer.Option(8, "--k", help="Top-k retrieval"),
+    report_out: str = typer.Option("docs/eval/report.md", "--out", help="File báo cáo"),
+) -> None:
+    """So recall@k A1 (naive RAG) vs A2 (compiled wiki) trên golden set → báo cáo (H2, 0 LLM)."""
+    from . import eval as ev
+
+    vault = get_settings().vault_path
+    gold = ev.load_golden(golden)
+    if not gold:
+        console.print(f"[yellow]Golden trống/thiếu ({golden}). `sb eval golden` để sinh nháp.[/]")
+        return
+    with console.status("Đang eval (A1 naive vs A2 wiki)..."):
+        text = ev.report(vault, gold, k=k)
+    console.print(text)
+    p = Path(report_out)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(text, encoding="utf-8")
+    console.print(f"[green]✓ Báo cáo → {report_out}[/]")
+
+
+@eval_app.command("golden")
+def eval_golden_cmd(
+    n: int = typer.Option(20, "--n", help="Số câu sinh"),
+    out: str = typer.Option("docs/eval/golden_qa.jsonl", "--out", help="File golden JSONL"),
+) -> None:
+    """Sinh NHÁP golden set từ vault (LLM đề xuất câu hỏi + gold_notes). Người CHỐT rồi mới eval."""
+    from . import eval as ev
+
+    vault = get_settings().vault_path
+    with console.status("LLM đang đề xuất câu hỏi từ vault..."):
+        items = ev.generate_golden(vault, n=n)
+    p = Path(out)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with p.open("a", encoding="utf-8") as f:
+        for it in items:
+            f.write(json.dumps(it, ensure_ascii=False) + "\n")
+    console.print(f"[green]✓ Thêm {len(items)} câu (status draft) → {out}. Duyệt/sửa rồi eval.[/]")
+
+
+@eval_app.command("noise")
+def eval_noise_cmd(
+    level: int = typer.Option(50, "--level", help="% note raw bị paraphrase (bản trùng mềm)"),
+    distractors: int = typer.Option(30, "--distractors", help="Số note lạc chủ đề"),
+    out: str = typer.Option("", "--out", help="Thư mục vault nhiễu (mặc định <vault>-noisy-N)"),
+) -> None:
+    """Sinh vault NHIỄU cho ablation H3 (paraphrase + distractors). Cần LLM (task=cheap)."""
+    from . import eval as ev
+
+    vault = get_settings().vault_path
+    out = out or f"{vault}-noisy-{level}"
+    with console.status(f"Sinh nhiễu {level}% + {distractors} distractor..."):
+        res = ev.make_noise(vault, out, level=level, distractors=distractors)
+    console.print(
+        f"[green]✓ {res['paraphrased']} trùng + {res['distractors']} distractor → {res['out']}[/]"
+    )
 console = Console()
 
 # LLM-Wiki tối giản: 1 chỗ thả nguồn raw + bộ não wiki + templates tùy chọn.

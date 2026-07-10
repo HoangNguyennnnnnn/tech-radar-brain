@@ -1,0 +1,9 @@
+# Golden QA set (JSONL) — mỗi dòng 1 câu. gold_notes = tên trang/note chứa đáp án.
+# type: single-hop | multi-hop | temporal | knowledge-update | abstention (taxonomy LongMemEval).
+# status: draft (nháp, cần người CHỐT) | gold (đã duyệt). Dòng '#' bị bỏ qua.
+# Mở rộng: `sb eval golden --n 20` (LLM đề xuất nháp) rồi sửa tay. Chạy: `sb eval qa`.
+{"question": "A-MEM tổ chức ký ức của agent theo kiểu gì?", "gold_notes": ["A-MEM (Agentic Memory)"], "type": "single-hop", "status": "draft"}
+{"question": "Mem0 ra quyết định gì khi ghi một fact mới?", "gold_notes": ["Mem0"], "type": "single-hop", "status": "draft"}
+{"question": "Self-RAG quyết định khi nào retrieve bằng cơ chế nào?", "gold_notes": ["Self-RAG"], "type": "single-hop", "status": "draft"}
+{"question": "LLM Wiki pattern của Karpathy coi Obsidian là gì?", "gold_notes": ["LLM Wiki Pattern by Andrej Karpathy"], "type": "single-hop", "status": "draft"}
+{"question": "Giá cổ phiếu Anthropic ngày mai là bao nhiêu?", "gold_notes": [], "type": "abstention", "status": "draft"}

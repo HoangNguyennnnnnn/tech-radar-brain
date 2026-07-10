@@ -208,6 +208,25 @@ def test_lint_flags_entity_missing_aliases_or_summary(tmp_path: Path):
     assert "Đầy đủ" not in rep.missing_meta
 
 
+def test_lint_flags_review_overdue(tmp_path: Path):
+    _page(tmp_path, "Cũ cần rà", "x", review_by="2020-01-01")     # quá hạn
+    _page(tmp_path, "Còn hạn", "x", review_by="2999-01-01")
+    rep = wiki.lint(tmp_path)
+    assert any("Cũ cần rà" in x for x in rep.review_overdue)
+    assert not any("Còn hạn" in x for x in rep.review_overdue)
+
+
+def test_archive_excludes_from_search(tmp_path: Path):
+    _page(tmp_path, "GraphRAG", "Đồ thị RAG kết hợp knowledge graph retrieval.")
+    seen = [h.title for h in wiki.search(tmp_path, "graph rag retrieval", k=5, use_vector=False)]
+    assert "GraphRAG" in seen                                     # trước archive: thấy
+    res = wiki.archive_page(tmp_path, "GraphRAG")
+    assert res.get("archived") == "GraphRAG"
+    assert (tmp_path / "_Wiki" / "archive" / "GraphRAG.md").exists()
+    seen2 = [h.title for h in wiki.search(tmp_path, "graph rag retrieval", k=5, use_vector=False)]
+    assert "GraphRAG" not in seen2                                # sau archive: loại khỏi tra cứu
+
+
 def test_lint_flags_unreviewed_writeback(tmp_path: Path):
     # type=note (LLM tự viết) + draft → cần review. concept draft / note evergreen → bỏ qua.
     wiki.write_page(tmp_path, "Câu trả lời tự lưu", "Nội dung LLM viết.", page_type="note")

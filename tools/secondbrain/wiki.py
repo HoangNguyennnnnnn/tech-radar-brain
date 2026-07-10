@@ -74,6 +74,14 @@ def iter_wiki_pages(vault: str | Path) -> list[Note]:
     ]
 
 
+def _is_active(note: Note) -> bool:
+    """Trang còn HIỆU LỰC (vào retrieval): không trong `archive/`, status ≠ archived/superseded.
+    (Temporal hygiene: lỗi thời → loại khỏi tra cứu mặc định, KHÔNG xoá — giữ lịch sử.)"""
+    if note.path.parent.name == "archive":
+        return False
+    return str(note.meta.get("status", "")) not in ("archived", "superseded")
+
+
 def load_persona(vault: str | Path) -> str:
     """Hồ sơ chủ nhân (`_Wiki/_meta/_Persona.md`) — tiêm vào context → 'AI của [Tên]'.
 
@@ -323,8 +331,8 @@ def search(
            + `title_weight`·(tỷ lệ từ query có trong tiêu đề)   ← tìm đúng "trang tên nó"
            + `recency_weight`·recency([0,1], decay nửa đời 180d) ← ưu tiên mới, NHẸ.
     Trang có 0 khớp chữ (bm25=cos=0) bị loại → recency KHÔNG bao giờ kéo trang lạc đề lên.
-    Fallback BM25-only nếu embedding lỗi."""
-    pages = iter_wiki_pages(vault)
+    Loại trang archived/superseded (temporal hygiene). Fallback BM25-only nếu embedding lỗi."""
+    pages = [p for p in iter_wiki_pages(vault) if _is_active(p)]
     if not pages:
         return []
 
@@ -410,8 +418,8 @@ def _first_prose(body: str) -> str:
 
 
 def rebuild_index(vault: str | Path, *, apply: bool = True) -> str:
-    """Sinh lại index.md từ frontmatter mọi trang wiki, gom theo `type`."""
-    pages = iter_wiki_pages(vault)
+    """Sinh lại index.md từ frontmatter trang wiki CÒN HIỆU LỰC, gom theo `type` (bỏ archived)."""
+    pages = [p for p in iter_wiki_pages(vault) if _is_active(p)]
     by_type: dict[str, list[Note]] = {}
     for p in pages:
         by_type.setdefault(str(p.meta.get("type", "concept")), []).append(p)
@@ -469,6 +477,7 @@ class LintReport:
     untraceable_sources: list[str] = field(default_factory=list)  # URL nguồn không có bản capture
     sensitive_notes: list[str] = field(default_factory=list)  # bị loại khỏi retrieval/persona
     missing_meta: list[str] = field(default_factory=list)  # entity/concept thiếu aliases/summary
+    review_overdue: list[str] = field(default_factory=list)  # review_by quá hạn → đề xuất archive
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -485,10 +494,31 @@ class LintReport:
              self.untraceable_sources),
             ("Sensitive note (bị loại khỏi retrieval/persona)", self.sensitive_notes),
             ("Entity/concept thiếu aliases/summary (nền auto-link đa ngữ)", self.missing_meta),
+            ("review_by quá hạn (đề xuất archive — temporal hygiene)", self.review_overdue),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
         return "\n".join(out)
+
+
+def archive_page(vault: str | Path, title: str) -> dict:
+    """Chuyển 1 trang vào `_Wiki/archive/` + status=archived → loại khỏi retrieval, KHÔNG xoá."""
+    import frontmatter
+
+    wdir = wiki_dir(vault)
+    src = wdir / f"{title}.md"
+    if not src.exists():
+        return {"error": f"không thấy trang: {title}"}
+    arch = wdir / "archive"
+    arch.mkdir(parents=True, exist_ok=True)
+    post = frontmatter.load(src)
+    post["status"] = "archived"
+    post["updated"] = datetime.date.today().isoformat()
+    (arch / f"{title}.md").write_text(frontmatter.dumps(post), encoding="utf-8")
+    src.unlink()
+    log_event(vault, "archive", title, "→ _Wiki/archive/")
+    rebuild_index(vault)
+    return {"archived": title, "path": f"archive/{title}.md"}
 
 
 def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
@@ -559,6 +589,13 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
                 rep.stale.append(f"{p.title} (updated {upd})")
         except (ValueError, TypeError):
             pass
+        rb = str(p.meta.get("review_by", ""))[:10]
+        if rb:
+            try:
+                if datetime.date.fromisoformat(rb) < today:
+                    rep.review_overdue.append(f"{p.title} (review_by {rb})")
+            except ValueError:
+                pass
 
         # Missing cross-ref: body nhắc tên trang khác (text thường) mà chưa [[link]] tới.
         if xref_re:

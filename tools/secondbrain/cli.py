@@ -551,6 +551,21 @@ def wiki_index() -> None:
     console.print(f"[green]✓ Đã cập nhật {wiki.index_path(vault)}[/]")
 
 
+@wiki_app.command("archive")
+def wiki_archive(
+    title: str = typer.Argument(..., help="Tên trang cần archive"),
+) -> None:
+    """Chuyển trang vào _Wiki/archive/ + status=archived → loại khỏi retrieval (KHÔNG xoá)."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    res = wiki.archive_page(vault, title)
+    if "error" in res:
+        console.print(f"[red]{res['error']}[/]")
+    else:
+        console.print(f"[green]✓ Archived → {res['path']}[/] (loại khỏi tra cứu, giữ lịch sử)")
+
+
 @wiki_app.command("lint")
 def wiki_lint(
     stale_days: int = typer.Option(120, "--stale-days", help="Ngưỡng coi là stale"),

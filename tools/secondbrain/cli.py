@@ -598,22 +598,35 @@ def wiki_lint(
 @wiki_app.command("errorbook")
 def wiki_errorbook(
     fix: bool = typer.Option(False, "--fix", help="Layer-1 tự sửa (rebuild index) + đóng lỗi hết"),
+    verify_facts: int = typer.Option(
+        0, "--verify-facts", help="Layer-2 (LLM): kiểm N trang claim-vô-căn-cứ vs nguồn (0=tắt)"
+    ),
     out: str = typer.Option("", "--out", help="Ghi báo cáo markdown ra file"),
 ) -> None:
     """Error Book (LLM-Wiki SOTA): giữ sổ lỗi bền + luật INJECT vào ingest → LLM ngừng lặp lỗi.
 
     Vòng discover→constrain→inject→verify→close. Lõi 0 LLM. Luật lỗi mở tự nhét vào compile
     prompt mỗi lần `sb wiki ingest`. `--fix`: Layer-1 an toàn (rebuild index, không xoá dangling).
+    `--verify-facts N`: Layer-2 LLM đối chiếu N trang với nguồn (tốn token).
     """
     from . import errorbook
 
     vault = get_settings().vault_path
     stat = errorbook.discover(vault)
+    if verify_facts > 0:
+        with console.status(f"Layer-2: LLM kiểm {verify_facts} trang..."):
+            vres = errorbook.verify_facts_llm(vault, limit=verify_facts)
+        console.print(
+            f"[green]✓ Layer-2: kiểm {vres['checked']} trang, gắn cờ {vres['flagged']} "
+            "claim vô căn cứ.[/]"
+        )
     if fix:
         res = errorbook.autofix(vault)
         console.print(f"[green]✓ Layer-1: reindex + đóng {res['closed']} lỗi.[/]")
+    book = errorbook.load_book(vault)               # đếm lại sau mọi thao tác (fix/verify)
+    open_n = sum(1 for e in book if e.status == "open")
     console.print(
-        f"[cyan]Error Book:[/] {stat['open']} lỗi mở / {stat['total']} tổng "
+        f"[cyan]Error Book:[/] {open_n} lỗi mở / {len(book)} tổng "
         f"(+{stat['new']} mới) · {len(errorbook.open_constraints(vault))} luật đang inject."
     )
     text = errorbook.report(vault)

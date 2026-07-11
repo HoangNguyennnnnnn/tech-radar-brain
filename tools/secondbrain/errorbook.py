@@ -99,7 +99,9 @@ def save_book(vault: str | Path, entries: list[ErrorEntry]) -> None:
 
 
 def _detect_index_inconsistency(vault: str | Path) -> list[tuple[str, str, str]]:
-    """index.md liệt kê trang không có trên đĩa (hoặc ngược lại) → index_inconsistency."""
+    """ENTRY index (link ĐẦU mỗi mục '- [[Title]]') trỏ tới trang đã biến mất → stale entry.
+    Chỉ xét link ENTRY, KHÔNG xét link trong phần tóm tắt sau '—' (tránh false-positive).
+    rebuild_index (Layer-1 autofix) sinh lại đúng danh sách → verify_close đóng lỗi này."""
     import re
 
     from . import wiki
@@ -108,12 +110,13 @@ def _detect_index_inconsistency(vault: str | Path) -> list[tuple[str, str, str]]
     if not idx.exists():
         return []
     titles = {p.title for p in wiki.iter_wiki_pages(vault) if wiki._is_active(p)}
-    raw = idx.read_text("utf-8")
-    listed = {m.split("|")[0].strip() for m in re.findall(r"\[\[([^\]]+)\]\]", raw)}
-    out: list[tuple[str, str, str]] = []
-    for t in listed - titles:
-        out.append(("index_inconsistency", "index.md", f"liệt kê trang không tồn tại: {t}"))
-    return out
+    entries = {
+        m.strip() for m in re.findall(r"^-\s*\[\[([^\]|]+)", idx.read_text("utf-8"), re.MULTILINE)
+    }
+    return [
+        ("index_inconsistency", "index.md", f"liệt kê trang không tồn tại: {t}")
+        for t in entries - titles
+    ]
 
 
 def _detect(vault: str | Path) -> list[tuple[str, str, str]]:
@@ -189,6 +192,67 @@ def autofix(vault: str | Path) -> dict:
     wiki.rebuild_index(vault)
     closed = verify_close(vault)
     return {"reindexed": True, "closed": closed}
+
+
+_FACT_CHECK_PROMPT = (
+    "Kiểm tra TRANG WIKI có claim nào KHÔNG có trong NGUỒN không (bịa/suy diễn quá đà). "
+    "Liệt kê tối đa 3 claim vô căn cứ — mỗi dòng 1 claim NGẮN, bắt đầu '- '. Nếu mọi claim đều "
+    "có căn cứ trong nguồn, trả DUY NHẤT 'OK'.\n\n# NGUỒN\n{src}\n\n# TRANG WIKI\n{page}"
+)
+
+
+def _sources_text(vault: str | Path, page) -> str:
+    """Gộp nội dung các nguồn raw mà trang trích dẫn (frontmatter sources) → đối chiếu fact."""
+    from . import wiki
+
+    raws = {n.title: n for n in wiki.all_notes_outside_wiki(vault)}
+    out: list[str] = []
+    for s in page.meta.get("sources") or []:
+        slug = str(s).split("|")[0].strip("[] ")
+        n = raws.get(slug)
+        if n:
+            out.append(n.body[:1500])
+    return "\n\n".join(out)
+
+
+def verify_facts_llm(vault: str | Path, *, limit: int = 10) -> dict:
+    """Layer-2 (LLM opt-in, task=cheap): trang CÓ nguồn → LLM đối chiếu claim vs nguồn → gắn cờ
+    `unsupported_fact` vào sổ. Tốn token (1 call/trang) → có `limit`. Trả {checked, flagged}."""
+    from . import llm, wiki
+
+    today = datetime.datetime.now().date().isoformat()
+    pages = [
+        p for p in wiki.iter_wiki_pages(vault)
+        if wiki._is_active(p) and p.meta.get("sources")
+    ]
+    book = {e.id: e for e in load_book(vault)}
+    checked = flagged = 0
+    for p in pages[:limit]:
+        src_txt = _sources_text(vault, p)
+        if not src_txt:
+            continue
+        checked += 1
+        try:
+            out = llm.complete(
+                _FACT_CHECK_PROMPT.format(src=src_txt[:3000], page=p.body[:2000]), task="cheap",
+            ).strip()
+        except Exception:  # noqa: BLE001 — LLM lỗi → bỏ qua trang này
+            continue
+        if not out or out.upper().startswith("OK"):
+            continue
+        for ln in out.splitlines()[:3]:
+            claim = ln.strip("-•* ").strip()
+            if not claim or claim.upper() == "OK":
+                continue
+            eid = _eid("unsupported_fact", p.title, claim)
+            if eid not in book:
+                book[eid] = ErrorEntry(
+                    id=eid, category="unsupported_fact", page=p.title, detail=claim,
+                    first_seen=today, last_seen=today,
+                )
+                flagged += 1
+    save_book(vault, list(book.values()))
+    return {"checked": checked, "flagged": flagged}
 
 
 def report(vault: str | Path) -> str:

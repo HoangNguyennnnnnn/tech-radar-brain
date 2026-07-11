@@ -61,6 +61,31 @@ def test_discover_reopens_and_counts_occurrences(tmp_path: Path):
     assert dangling and dangling[0].occurrences >= 2
 
 
+def test_verify_facts_llm_flags_unsupported(tmp_path: Path, monkeypatch):
+    """Layer-2: trang có nguồn → LLM báo claim vô căn cứ → thêm unsupported_fact vào sổ."""
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True)
+    (inbox / "src1.md").write_text("---\ntags: []\n---\n# src1\n\nsự thật A\n", encoding="utf-8")
+    _page(tmp_path, "P1", "sự thật A và claim bịa B", sources="[src1]")
+    import secondbrain.llm as llm  # noqa: PLC0415
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: "- claim bịa B không có trong nguồn")
+    res = eb.verify_facts_llm(tmp_path, limit=5)
+    assert res["checked"] == 1 and res["flagged"] >= 1
+    assert any(e.category == "unsupported_fact" for e in eb.load_book(tmp_path))
+
+
+def test_verify_facts_llm_ok_no_flag(tmp_path: Path, monkeypatch):
+    """LLM trả 'OK' → không gắn cờ."""
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True)
+    (inbox / "s.md").write_text("---\ntags: []\n---\n# s\n\nnội dung\n", encoding="utf-8")
+    _page(tmp_path, "P1", "nội dung", sources="[s]")
+    import secondbrain.llm as llm  # noqa: PLC0415
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: "OK")
+    res = eb.verify_facts_llm(tmp_path, limit=5)
+    assert res["checked"] == 1 and res["flagged"] == 0
+
+
 def test_book_roundtrip_stable_id(tmp_path: Path):
     e = eb.ErrorEntry(id=eb._eid("dangling_link", "P", "d"), category="dangling_link",
                       page="P", detail="d")

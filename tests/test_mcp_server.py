@@ -191,6 +191,16 @@ class TestMCPServer:
         assert isinstance(result, dict)
         assert "found" in result and "pages" in result
 
+    def test_wiki_read_returns_pages_with_links(self, server):
+        """wiki_read (compositional): trả body + 'links' [[RA]] resolve → traversal affordance."""
+        from secondbrain import wiki
+
+        wiki.write_page(server.vault_path, "Alpha", "trỏ [[Beta]] nhé", page_type="concept")
+        wiki.write_page(server.vault_path, "Beta", "nội dung Beta", page_type="concept")
+        res = server.wiki_read(["Alpha"])
+        assert res["found"] and res["pages"][0]["title"] == "Alpha"
+        assert res["pages"][0]["links"] == ["Beta"]
+
     def test_read_brain_injects_persona(self, server):
         """'AI của [Tên]': _Persona.md được tiêm lên đầu context của read_brain."""
         meta = server.vault_path / "_Wiki" / "_meta"      # persona ở _meta (tách system file)
@@ -294,7 +304,7 @@ class TestMCPRequestHandling:
         assert server._process_line(init)
         assert server._process_line(notif) is None
         data = json.loads(server._process_line(tools))
-        assert data["id"] == 2 and len(data["result"]["tools"]) == 14
+        assert data["id"] == 2 and len(data["result"]["tools"]) == 15
 
     def test_process_line_missing_params_no_crash(self, server):
         # thiếu params/jsonrpc không được TypeError (trước đây MCPRequest(**) sập)

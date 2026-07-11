@@ -7,6 +7,7 @@ JSON-RPC over stdio. Tools exposed:
 - list_notes(folder)           → liệt kê note
 - wiki_ingest(source, title?)  → nguồn raw → trang wiki (LLM tổng hợp) + index + log
 - wiki_query(question)         → index-first hybrid search trên _Wiki
+- wiki_read(paths)             → đọc full trang + [[link]] RA → compositional multi-hop (SOTA)
 - wiki_lint()                  → health-check wiki (orphan/broken/stale)
 - capture_from_url(url)        → fetch web → note 00_Inbox (raw)
 """
@@ -141,6 +142,22 @@ _TOOLS = [
                 "k": {"type": "integer", "default": 8},
             },
             "required": ["question"],
+        },
+    },
+    {
+        "name": "wiki_read",
+        "description": (
+            "ĐỌC nguyên trang wiki + trả [[link]] RA (đường đi hop tiếp) → COMPOSITIONAL "
+            "retrieval cho câu ĐA-HOP: sau wiki_query, gọi wiki_read(paths) để đọc FULL trang "
+            "rồi ĐI THEO 'links' sang trang liên quan, lặp read→theo link→read tới khi ĐỦ trả "
+            "lời (agent-native, LLM-Wiki SOTA). paths=['Tên trang', ...] hoặc ['index'] xem mục."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "paths": {"type": "array", "items": {"type": "string"}},
+            },
+            "required": ["paths"],
         },
     },
     {
@@ -382,6 +399,8 @@ class MCPServer:
             return self.wiki_query(args.get("question"), args.get("k", 8))
         if name == "wiki_ask":
             return self.wiki_ask(args.get("question"), args.get("mode", "auto"), args.get("k", 8))
+        if name == "wiki_read":
+            return self.wiki_read(args.get("paths") or [])
         if name == "wiki_save":
             return self.wiki_save(
                 args.get("title"), args.get("body"), args.get("sources"), args.get("aliases")
@@ -638,6 +657,21 @@ class MCPServer:
             "instruction": (
                 f"Viết báo cáo theo ĐÚNG report_template (mode={m}): giữ nguyên tiêu đề ## và "
                 "BẢNG, điền từ 'pages', trích [[Tên trang]] từng ô, KHÔNG bịa; thiếu → 'chưa rõ'."
+            ),
+        }
+
+    def wiki_read(self, paths: list[str]) -> dict:
+        """Compositional retrieval (agent-native): đọc full trang + trả 'links' [[RA]] để agent
+        ĐI THEO sang trang liên quan (câu đa-hop). Lặp wiki_query→wiki_read→theo link→wiki_read."""
+        from . import wiki
+
+        pages = wiki.wiki_read(self.vault_path, paths or [])
+        return {
+            "pages": pages,
+            "found": bool(pages),
+            "instruction": (
+                "Đọc 'body' mỗi trang. Chưa đủ trả lời? ĐI THEO 'links' — gọi lại wiki_read với "
+                "trang liên quan (bridge A→B→đáp án). Trích [[Tên trang]] từng ý khi trả lời."
             ),
         }
 

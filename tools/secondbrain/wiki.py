@@ -2129,6 +2129,134 @@ def answer(vault: str | Path, question: str, k: int = 8, *, mode: str = "auto") 
     return {"answer": ans, "pages": pages, "found": True, "mode": mode}
 
 
+# ── Compositional retrieval (composability) — LLM-Wiki SOTA arXiv 2605.25480 ──
+# Thay vì 1-shot top-k, agent COMPOSE search→read→đi theo [[link]]→sufficiency→replan.
+# Ablation bài gốc: bỏ traversal này −11.7…13.8 F1 (giảm mạnh NHẤT). Multi-hop cần đi cạnh.
+
+_OPEN_ENDED = (
+    "liệt kê", "những gì", "có gì", "tổng quan", "danh sách", "gần đây", "so sánh",
+    "overview", "list", "what are", "recent", "compare",
+)
+
+
+def _is_open_ended(q: str) -> bool:
+    """Câu MỞ/liệt kê → browse-first (đọc index trước); câu có thực thể → search-first."""
+    return any(w in q.lower() for w in _OPEN_ENDED)
+
+
+def wiki_read(vault: str | Path, paths: list[str]) -> list[dict]:
+    """Batch-đọc trang (traversal affordance): trả [{title, body, links}] — `links` = wikilink RA
+    đã resolve về trang TỒN TẠI, làm đường đi hop tiếp. `path='index'` → đọc directory index.md."""
+    pages = {p.title: p for p in iter_wiki_pages(vault) if _is_active(p)}
+    amap = _alias_map(list(pages.values()))
+
+    def _canon(t: str) -> str | None:
+        t = t.split("|")[0].strip()
+        return t if t in pages else (amap.get(_norm_name(t)) or amap.get(_acronym(t)))
+
+    out: list[dict] = []
+    for path in paths:
+        if path in ("index", "index.md"):
+            ip = index_path(vault)
+            if ip.exists():
+                out.append({"title": "index", "body": ip.read_text("utf-8")[:2000], "links": []})
+            continue
+        canon = _canon(path)
+        if not canon or canon not in pages:
+            continue
+        p = pages[canon]
+        links = []
+        for lk in p.wikilinks:
+            c = _canon(lk)
+            if c and c != canon and c not in links:
+                links.append(c)
+        out.append({"title": canon, "body": p.body, "links": links})
+    return out
+
+
+def answer_multihop(
+    vault: str | Path, question: str, *, max_steps: int = 15, patience: int = 3,
+    k: int = 5, suff_threshold: int = 4, mode: str = "auto",
+) -> dict:
+    """Compositional retrieval (LLM-Wiki SOTA): search→read→đi theo [[link]]→sufficiency→replan.
+
+    Chọn CHIẾN LƯỢC: search-first (câu có thực thể) vs browse-first (câu mở → đọc index trước).
+    Mỗi bước đọc 1 trang, gộp bằng chứng, thêm [[link]] RA vào frontier (bridge A→B→đáp án),
+    rồi LLM chấm ĐỦ CHƯA (sufficiency). Dừng khi: đủ / hết budget `max_steps` (Tmax) / `patience`
+    bước liên tiếp không thêm link mới. Cuối: tổng hợp theo mẫu báo cáo. Trả path traversal.
+    """
+    pages_by_title = {
+        p.title: p for p in iter_wiki_pages(vault)
+        if _is_active(p) and not is_sensitive_note(p)
+    }
+    amap = _alias_map(list(pages_by_title.values()))
+
+    def _canon(t: str) -> str | None:
+        t = t.split("|")[0].strip()
+        return t if t in pages_by_title else (amap.get(_norm_name(t)) or amap.get(_acronym(t)))
+
+    browse = _is_open_ended(question)
+    evidence: list[tuple[str, str]] = []
+    path: list[str] = []
+    visited: set[str] = set()
+    frontier: list[str] = []
+    if browse:
+        ip = index_path(vault)
+        if ip.exists():
+            evidence.append(("index", ip.read_text("utf-8")[:1500]))
+    for h in search(vault, question, k=k):        # seed frontier (search-first hoặc sau index)
+        if h.title not in frontier:
+            frontier.append(h.title)
+
+    stall = steps = 0
+    sufficient = False
+    while frontier and steps < max_steps and stall < patience:
+        canon = _canon(frontier.pop(0))
+        if not canon or canon in visited or canon not in pages_by_title:
+            continue
+        visited.add(canon)
+        steps += 1
+        p = pages_by_title[canon]
+        evidence.append((canon, p.body))
+        path.append(canon)
+        added = 0                                  # đi theo [[link]] RA → hop tiếp
+        for lk in p.wikilinks:
+            c = _canon(lk)
+            if c and c not in visited and c not in frontier:
+                frontier.append(c)
+                added += 1
+        combined = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
+        if _judge_answerable(combined, question) >= suff_threshold:
+            sufficient = True
+            break
+        stall = 0 if added else stall + 1          # không thêm link mới → tiến gần patience
+
+    strategy = "browse-first" if browse else "search-first"
+    page_out = [{"title": t} for t, _ in evidence if t != "index"]
+    if not page_out:
+        return {"answer": None, "pages": [], "found": False, "path": path,
+                "steps": steps, "strategy": strategy}
+
+    if mode == "auto":
+        mode = detect_mode(question)
+    template = _REPORT_TEMPLATES.get(mode, _TEMPLATE_QA)
+    persona = load_persona(vault)
+    src = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
+    prompt = (
+        (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
+        + template.format(question=question, src=src)
+    )
+    try:
+        from . import llm
+
+        ans = llm.complete(prompt, task="compile").strip()
+    except Exception as e:  # noqa: BLE001 — không LLM → trả path + pages đã traverse
+        return {"answer": None, "pages": page_out, "found": True, "path": path,
+                "steps": steps, "strategy": strategy, "error": str(e)}
+    return {"answer": ans, "pages": page_out, "found": True, "path": path, "steps": steps,
+            "sufficient": sufficient, "strategy": strategy, "mode": mode}
+
+
 def all_notes_outside_wiki(vault: str | Path) -> list[Note]:
     """Nguồn raw = note ngoài _Wiki (đọc, không sửa)."""
     wd = wiki_dir(vault).resolve()

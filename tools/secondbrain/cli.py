@@ -465,19 +465,30 @@ def wiki_ask(
         help="Mẫu báo cáo: auto|qa|news|deepdive|daily|compare|decision (auto=đoán từ câu hỏi)",
     ),
     save: str = typer.Option("", "--save", help="Lưu câu trả lời thành trang wiki tên này"),
+    multihop: bool = typer.Option(
+        False, "--multihop",
+        help="Compositional retrieval: search→read→đi theo [[link]]→sufficiency (multi-hop, SOTA)",
+    ),
 ) -> None:
     """Khép vòng query: truy hồi + LLM tổng hợp theo MẪU BÁO CÁO phù hợp, kèm trích nguồn (cần LLM).
 
     Mẫu: auto (đoán) · qa (hỏi–đáp) · news (bản tin) · deepdive (đào sâu) · daily (báo cáo ngày) ·
     compare (so sánh) · decision (khuyến nghị quyết định).
+    `--multihop`: đi theo [[link]] qua nhiều trang (hợp câu đa-hop; LLM-Wiki SOTA arXiv 2605.25480).
     """
     from . import wiki
 
     vault = get_settings().vault_path
-    res = wiki.answer(vault, question, k=k, mode=mode)
+    res = wiki.answer_multihop(vault, question, mode=mode) if multihop \
+        else wiki.answer(vault, question, k=k, mode=mode)
     if not res["found"]:
         console.print("[yellow]Wiki chưa có trang liên quan. Ingest thêm nguồn trước.[/]")
         return
+    if multihop:
+        console.print(
+            f"[dim]multihop: {res.get('strategy')} · {res.get('steps')} bước · "
+            f"path: {' → '.join(res.get('path', [])) or '—'}[/]"
+        )
     console.print(f"[dim]mẫu: {res.get('mode', mode)}[/]")
     if res.get("answer"):
         console.print(res["answer"])
@@ -487,7 +498,7 @@ def wiki_ask(
     else:
         console.print(f"[yellow]Không gọi được LLM ({res.get('error', '')}). Trang liên quan:[/]")
         for p in res["pages"]:
-            console.print(f"  - {p['title']}: {p['snippet'][:60]}")
+            console.print(f"  - {p['title']}: {p.get('snippet', '')[:60]}")
 
 
 @wiki_app.command("save")

@@ -1,6 +1,7 @@
 # Second Brain — LLM-Wiki
 
 > 🟢 **Người mới / không rành kỹ thuật?** Đọc [**Hướng dẫn dễ hiểu nhất**](docs/huong-dan-don-gian.md) (5 phút) trước.
+> · ⚠️ Biết trước [**điểm yếu & giới hạn**](docs/diem-yeu-va-gioi-han.md) (trung thực, không tô hồng).
 
 Một **Obsidian Vault** + lớp **wiki do LLM tự bảo trì**. Thay vì RAG tra-cứu-lại tài liệu trên
 mỗi câu hỏi, LLM **biên dịch kiến thức MỘT LẦN** vào wiki markdown liên kết chéo (`vault/_Wiki/`)

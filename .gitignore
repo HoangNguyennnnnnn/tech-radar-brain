@@ -41,6 +41,7 @@ dist/
 # embedding tải về · benchmark tạm · cache vector wiki/link · ledger ingest
 .fastembed_cache/
 .bench_wiki/
+docs/nightly/            # báo cáo dreaming/lint tự-sinh theo ngày (đã đổi sang docs/nightly-latest.md)
 **/.embcache.json
 **/.linkcache.json
 **/.ingest_ledger.json

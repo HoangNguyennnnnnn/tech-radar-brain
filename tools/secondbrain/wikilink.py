@@ -29,20 +29,28 @@ _MIN_LEN_CJK = 2     # alias CJK < 2 ký tự → bỏ
 _MASK = "\x00"       # placeholder giữ NGUYÊN offset khi che vùng cấm
 
 
+# Full-width ASCII (U+FF01–FF5E) → half-width (1:1, GIỮ offset); ideographic space → space.
+# → 'ＧＰＴ' khớp alias 'GPT'. Dùng NFKC toàn cục sẽ đổi độ dài (㍿→株式会社) làm lệch offset.
+_FW = {c: c - 0xFEE0 for c in range(0xFF01, 0xFF5F)}
+_FW[0x3000] = 0x20
+
+
 def _nfc(s: str) -> str:
     return unicodedata.normalize("NFC", s)
 
 
 def _norm(s: str) -> str:
-    """Chuẩn hoá KHỚP: NFC + lower. Giữ độ dài cho Latin/VN/CJK → offset align với bản gốc."""
-    return _nfc(s).lower()
+    """Chuẩn hoá KHỚP: NFC + lower + gập full-width→half. Giữ độ dài → offset align với text gốc."""
+    return _nfc(s).lower().translate(_FW)
 
 
 def _has_cjk(s: str) -> bool:
     return any(
-        "぀" <= c <= "ヿ"        # Hiragana/Katakana
-        or "一" <= c <= "鿿"     # CJK ideographs
-        or "가" <= c <= "힣"     # Hangul
+        "ぁ" <= c <= "ヿ"      # Hiragana + Katakana
+        or "㐀" <= c <= "鿿"   # CJK ideographs (+ Extension A)
+        or "豈" <= c <= "﫿"   # CJK compatibility ideographs
+        or "ｦ" <= c <= "ﾝ"   # half-width Katakana
+        or "가" <= c <= "힣"   # Hangul
         for c in s
     )
 
@@ -130,7 +138,8 @@ def _mask_regions(text: str) -> str:
 
 
 def _ok_boundary(hay: str, start: int, end: int) -> bool:
-    """Biên hợp lệ: chứa CJK → bỏ qua (không khoảng trắng); Latin → 2 đầu không phải chữ/số."""
+    """Biên hợp lệ: match CJK → luôn OK (không dấu cách). Match Latin → 2 đầu KHÔNG phải chữ/số,
+    HOẶC là ký tự CJK (kana/kanji tách run Latin: 'GPTは' → GPT vẫn nối; 'GPTX' → không)."""
     import regex as re
 
     if _has_cjk(hay[start:end]):
@@ -138,7 +147,11 @@ def _ok_boundary(hay: str, start: int, end: int) -> bool:
     before = hay[start - 1] if start > 0 else " "
     after = hay[end] if end < len(hay) else " "
     word = re.compile(r"[\p{L}\p{N}_]")
-    return not word.match(before) and not word.match(after)
+
+    def _sep(c: str) -> bool:
+        return not word.match(c) or _has_cjk(c)
+
+    return _sep(before) and _sep(after)
 
 
 # ── Cascade link_pass ─────────────────────────────────────────────────────────
@@ -158,7 +171,8 @@ def link_pass(
     text = _nfc(text)
     if not index.alias_pages:
         return LinkPassResult(text)
-    hay = _mask_regions(text).lower()          # lower giữ độ dài → offset align với text
+    # lower + gập full-width (đều 1:1, giữ độ dài) → offset align với text gốc + khớp alias _norm.
+    hay = _mask_regions(text).lower().translate(_FW)
 
     # 1. Thu match, bỏ match chạm vùng mask, boundary check.
     raw: list[tuple[int, int, list[str]]] = []

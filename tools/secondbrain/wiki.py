@@ -227,9 +227,26 @@ def recent_log(vault: str | Path, n: int = 5) -> list[str]:
 
 # ── search (BM25 + cosine hybrid) ─────────────────────────────────────────────
 
+def _has_cjk(s: str) -> bool:
+    """Có chữ CJK (Nhật/Trung/Hàn) — dùng để bổ sung bigram cho BM25 (CJK không có dấu cách)."""
+    return any(
+        "ぁ" <= c <= "ヿ" or "㐀" <= c <= "鿿" or "豈" <= c <= "﫿"
+        or "ｦ" <= c <= "ﾝ" or "가" <= c <= "힣"
+        for c in s
+    )
+
+
 def _tok(text: str) -> list[str]:
     # \w+ (Unicode) giữ tiếng Việt/Nhật; [a-z0-9] cũ chặt cụt dấu → BM25 hỏng với đa ngữ.
-    return [w for w in re.findall(r"\w+", text.lower()) if len(w) > 1 and w not in _STOP]
+    # CJK KHÔNG có dấu cách → 1 câu = 1 token khổng lồ → BM25 vô dụng. Thêm BIGRAM ký tự cho
+    # run CJK (言語モデル → 言語/語モ/モデ/デル) để khớp sub-term (kỹ thuật BM25 chuẩn cho CJK).
+    toks: list[str] = []
+    for w in re.findall(r"\w+", text.lower()):
+        if len(w) > 1 and w not in _STOP:
+            toks.append(w)
+        if _has_cjk(w) and len(w) >= 2:
+            toks.extend(w[i:i + 2] for i in range(len(w) - 1))
+    return toks
 
 
 # Recency prior: nửa đời 180 ngày → hôm nay=1.0, ~6 tháng≈0.5, rất cũ→~0. Prior NHẸ (weight nhỏ

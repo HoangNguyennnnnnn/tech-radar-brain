@@ -58,6 +58,28 @@ def eval_qa_cmd(
     console.print(f"[green]✓ Báo cáo → {report_out}[/]")
 
 
+@eval_app.command("multihop")
+def eval_multihop_cmd(
+    golden: str = typer.Option("docs/eval/golden_qa.jsonl", "--golden", help="Golden set JSONL"),
+    out: str = typer.Option("docs/eval/multihop-report.md", "--out", help="File báo cáo"),
+) -> None:
+    """A/B bandit vs FIFO cho multi-hop (recall@budget + độ trùng, 0 LLM — arXiv 2510.18633)."""
+    from . import eval as ev
+
+    vault = get_settings().vault_path
+    gold = ev.load_golden(golden)
+    if not gold:
+        console.print(f"[yellow]Golden trống/thiếu ({golden}).[/]")
+        return
+    with console.status("A/B bandit vs FIFO (traverse thuần)..."):
+        text = ev.report_multihop(vault, gold)
+    console.print(text)
+    p = Path(out)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(text, encoding="utf-8")
+    console.print(f"[green]✓ Báo cáo → {out}[/]")
+
+
 @eval_app.command("golden")
 def eval_golden_cmd(
     n: int = typer.Option(20, "--n", help="Số câu sinh"),

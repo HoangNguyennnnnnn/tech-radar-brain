@@ -126,6 +126,27 @@ def test_compare_full_reuses_prebuilt_index(tmp_path: Path, monkeypatch):
     assert c["cost"]["a1_query_ops"] == len(idx.chunks)
 
 
+def test_compare_multihop_bandit_vs_fifo(tmp_path: Path, monkeypatch):
+    """A/B: bandit gặp gold ở bước 1, FIFO ở bước 2 → recall@1 khác, recall@2 bằng."""
+    import secondbrain.wiki as w
+
+    def fake_traverse(vault, q, *, max_steps, k, use_bandit, stop_fn):
+        order = ["Gold", "Other"] if use_bandit else ["Other", "Gold"]
+        return [(t, "body") for t in order], order, 2, False, "search-first"
+    monkeypatch.setattr(w, "_traverse", fake_traverse)
+    monkeypatch.setattr(w, "iter_wiki_pages", lambda v: [])
+    monkeypatch.setattr(w, "_frontier_vectors", lambda vault, q, pages: (None, {}))
+    golden = [{"question": "q", "gold_notes": ["Gold"]}, {"question": "q2", "gold_notes": []}]
+    c = ev.compare_multihop(tmp_path, golden, budgets=(1, 2))
+    assert c["n"] == 1                               # bỏ câu abstention (gold rỗng)
+    assert c["arms"]["bandit"]["recall"][1] == 1.0   # bandit gold @1
+    assert c["arms"]["fifo"]["recall"][1] == 0.0     # fifo gold @2
+    assert c["arms"]["fifo"]["recall"][2] == 1.0
+    assert c["arms"]["bandit"]["avg_gold_rank"] == 1.0
+    text = ev.report_multihop(tmp_path, golden, budgets=(1, 2))
+    assert "Bandit" in text and "Recall@budget" in text
+
+
 def test_scale_probe_grows_with_factor(tmp_path: Path, monkeypatch):
     """scale_probe: ×N → số chunk (và RAM) nở tuyến tính theo factor."""
     import secondbrain.embeddings as emb  # noqa: PLC0415

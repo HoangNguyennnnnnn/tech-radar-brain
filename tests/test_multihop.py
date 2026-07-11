@@ -98,21 +98,25 @@ def test_bandit_pick_prefers_relevant_penalizes_redundant():
     assert real_cos(qv, vecs["A"]) > real_cos(qv, vecs["B"])   # sanity cosine thật
 
 
-def test_multihop_bandit_orders_by_reward(tmp_path: Path, monkeypatch):
-    """Với bandit BẬT: frontier [xa, gần] → đọc trang GẦN query trước (không FIFO)."""
+def test_multihop_bandit_reranks_followed_links(tmp_path: Path, monkeypatch):
+    """Bandit re-rank các LINK ĐI THEO (non-seed) theo relevance: A→[Far,Near] → đọc Near trước Far.
+    (Seed thì bandit GIỮ thứ hạng search — title-boost; chỉ link mới re-rank theo cosine.)"""
+    _page(tmp_path, "A", "seed trỏ [[Far]] và [[Near]]")
     _page(tmp_path, "Near", "khớp truy vấn")
     _page(tmp_path, "Far", "lạc đề hoàn toàn")
-    monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("Far"), _Hit("Near")])  # Far trước
+    monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])   # chỉ A là seed
     monkeypatch.setattr(
         wiki, "_frontier_vectors",
-        lambda vault, q, pages: ([1.0, 0.0], {"Near": [1.0, 0.0], "Far": [0.0, 1.0]}),
+        lambda vault, q, pages: (
+            [1.0, 0.0], {"A": [0.5, 0.5], "Near": [1.0, 0.0], "Far": [0.0, 1.0]},
+        ),
     )
-    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 5)   # đủ ngay sau 1 trang
+    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 1)   # không đủ → traverse
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
     import secondbrain.llm as llm
     monkeypatch.setattr(llm, "complete", lambda *a, **k: "X")
-    res = wiki.answer_multihop(tmp_path, "câu hỏi thực thể")
-    assert res["path"][0] == "Near"                  # bandit đọc trang GẦN trước dù search xếp sau
+    res = wiki.answer_multihop(tmp_path, "câu hỏi thực thể", max_steps=3)
+    assert res["path"][:2] == ["A", "Near"]          # A (seed) rồi Near (link relevant) trước Far
 
 
 def test_multihop_patience_stops_wandering(tmp_path: Path, monkeypatch):

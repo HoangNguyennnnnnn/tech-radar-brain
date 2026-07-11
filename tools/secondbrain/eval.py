@@ -522,6 +522,148 @@ def report_full(
     return "\n".join(lines) + "\n"
 
 
+# ── A/B multi-hop: Bandit budget allocation vs FIFO (arXiv 2510.18633) ─────────
+# Đo THUẦN retrieval (0 LLM, không sufficiency): traverse tới hết budget, so recall@budget của
+# gold PAGE + hạng gặp gold đầu tiên + độ TRÙNG trang đọc (diversity). Chứng minh bandit tiêu
+# budget khôn hơn FIFO. Lưu ý: golden đa số single-hop → recall dễ bằng nhau; diversity mới khác.
+
+
+def _first_gold_rank(visited: list[str], gold: list[str]) -> int | None:
+    """Hạng (1-index) trang gold ĐẦU TIÊN gặp trong path; None nếu không gặp. Thấp = tới nhanh."""
+    from .wiki import _norm_name
+
+    gs = [_norm_name(g) for g in gold]
+    for i, v in enumerate(visited):
+        vn = _norm_name(v)
+        if any(g == vn or g in vn or vn in g for g in gs):
+            return i + 1
+    return None
+
+
+def _mean_pairwise_cos(vecs: list) -> float:
+    """Độ TRÙNG trung bình giữa các trang đã đọc (cosine cặp). Thấp = đọc trang ĐA DẠNG hơn."""
+    from . import embeddings
+
+    tot = cnt = 0.0
+    for i in range(len(vecs)):
+        for j in range(i + 1, len(vecs)):
+            tot += embeddings.cosine(vecs[i], vecs[j])
+            cnt += 1
+    return tot / cnt if cnt else 0.0
+
+
+def compare_multihop(vault: str | Path, golden: list[dict], *, budgets=(1, 3, 5, 8)) -> dict:
+    """A/B bandit vs FIFO cho multi-hop traversal (0 LLM). Đo recall@budget của gold PAGE, hạng
+    gold đầu tiên gặp, độ trùng trang đọc — trên cùng golden set, cùng seed search."""
+    from . import wiki
+
+    maxb = max(budgets)
+    answerable = [it for it in golden if it.get("gold_notes")]
+    all_pages = [p for p in wiki.iter_wiki_pages(vault) if wiki._is_active(p)]
+    arms: dict[str, dict] = {}
+    for arm, use_bandit in (("fifo", False), ("bandit", True)):
+        recall = {b: 0.0 for b in budgets}
+        ranks: list[int] = []
+        redun: list[float] = []
+        for it in answerable:
+            q = it["question"]
+            gold = it["gold_notes"]
+            ev, _path, _steps, _stopped, _strat = wiki._traverse(
+                vault, q, max_steps=maxb, k=maxb, use_bandit=use_bandit, stop_fn=None,
+            )
+            visited = [t for t, _ in ev if t != "index"]
+            for b in budgets:
+                recall[b] += recall_at_k(visited[:b], gold)
+            r = _first_gold_rank(visited, gold)
+            if r:
+                ranks.append(r)
+            _qv, vbt = wiki._frontier_vectors(vault, q, all_pages)
+            redun.append(_mean_pairwise_cos([vbt[t] for t in visited if t in vbt]))
+        n = len(answerable) or 1
+        arms[arm] = {
+            "recall": {b: recall[b] / n for b in budgets},
+            "avg_gold_rank": (sum(ranks) / len(ranks)) if ranks else None,
+            "found_frac": len(ranks) / n,
+            "redundancy": (sum(redun) / len(redun)) if redun else 0.0,
+        }
+    return {"budgets": list(budgets), "n": len(answerable), "arms": arms}
+
+
+def report_multihop(vault: str | Path, golden: list[dict], *, budgets=(1, 3, 5, 8)) -> str:
+    """Báo cáo A/B bandit vs FIFO (markdown Obsidian)."""
+    import datetime
+
+    c = compare_multihop(vault, golden, budgets=budgets)
+    f, b = c["arms"]["fifo"], c["arms"]["bandit"]
+
+    def pc(x: float) -> str:
+        return f"{x * 100:.0f}%"
+
+    def rank(x) -> str:
+        return f"{x:.1f}" if x is not None else "—"
+
+    lines = [
+        "# A/B Multi-hop — Bandit budget allocation vs FIFO",
+        "",
+        f"> `sb eval multihop` · {datetime.date.today().isoformat()} · {c['n']} câu có gold · "
+        "0 LLM (traverse THUẦN, không sufficiency) · arXiv 2510.18633.",
+        "",
+        "## 1. Recall@budget (gold PAGE gặp trong N bước đầu)",
+        "| budget | FIFO | Bandit | Δ |",
+        "|---:|---:|---:|---:|",
+    ]
+    for bud in c["budgets"]:
+        rf, rb = f["recall"][bud], b["recall"][bud]
+        lines.append(f"| {bud} | {pc(rf)} | {pc(rb)} | {(rb - rf) * 100:+.0f}pp |")
+    lines += [
+        "",
+        "## 2. Chất lượng traversal (thấp = tốt cho rank/trùng)",
+        "| Chỉ số | FIFO | Bandit | Ý nghĩa |",
+        "|---|---:|---:|---|",
+        f"| Hạng gold gặp đầu tiên | {rank(f['avg_gold_rank'])} | {rank(b['avg_gold_rank'])} | "
+        "tới trang đúng ở bước thứ mấy (thấp hơn = nhanh hơn) |",
+        f"| Tỷ lệ gặp gold | {pc(f['found_frac'])} | {pc(b['found_frac'])} | có tới được gold |",
+        f"| Độ TRÙNG trang đọc | {f['redundancy']:.3f} | {b['redundancy']:.3f} | "
+        "cosine cặp TB (thấp = đọc trang đa dạng, ÍT phí budget cho trùng) |",
+        "",
+        "## 3. Kết luận",
+        _multihop_verdict(f, b, c["n"]),
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def _multihop_verdict(f: dict, b: dict, n: int) -> str:
+    """Diễn giải TRUNG THỰC theo số thực đo được (không hard-code kết quả)."""
+    dr = b["redundancy"] - f["redundancy"]
+    same_recall = all(abs(b["recall"][k] - f["recall"][k]) < 0.01 for k in f["recall"])
+    parts = []
+    if same_recall:
+        parts.append(
+            f"- **Recall bằng nhau**: golden set {n} câu chủ yếu single-hop → gold thường là "
+            "hit search hạng 1, cả 2 arm đọc nó ngay bước 1. Bandit KHÔNG hại recall."
+        )
+    else:
+        parts.append("- **Recall khác nhau** giữa 2 arm — xem bảng §1.")
+    if dr < -0.001:
+        parts.append(
+            f"- **Bandit đọc ĐA DẠNG hơn**: độ trùng {b['redundancy']:.3f} < FIFO "
+            f"{f['redundancy']:.3f} ({dr:+.3f}) → phạt-trùng hoạt động, ít phí budget cho trang "
+            "gần-giống (đúng lợi ích α-nDCG của bài gốc)."
+        )
+    elif dr > 0.001:
+        parts.append(
+            f"- ⚠️ Bandit trùng CAO hơn ({b['redundancy']:.3f} > {f['redundancy']:.3f}) trên set."
+        )
+    else:
+        parts.append("- Độ trùng ~ bằng nhau trên set này.")
+    parts.append(
+        "- **Nhận định:** lợi ích bandit rõ nhất ở câu ĐA-HOP / khi gold KHÔNG phải hit hạng 1 "
+        "(tiêu budget đúng chỗ). Set này single-hop nên chênh lệch khiêm tốn — cần golden đa-hop "
+        "để đo đầy đủ (giới hạn đã ghi ở docs/diem-yeu-va-gioi-han.md §1)."
+    )
+    return "\n".join(parts)
+
+
 # ── H3: noise ablation (opt-in, cần LLM) ──────────────────────────────────────
 
 _PARAPHRASE_PROMPT = (

@@ -2175,9 +2175,13 @@ def wiki_read(vault: str | Path, paths: list[str]) -> list[dict]:
 
 
 # Bandit budget allocation cho frontier (arXiv 2510.18633): chọn trang tiếp theo cân bằng
-# KHAI THÁC (relevance) vs KHÁM PHÁ (UCB) + PHẠT TRÙNG (diversity) → tiêu budget Tmax khôn hơn
-# FIFO. Reward = relevance·(1−max_sim_đã_đọc) + C·√(log(steps)/evidence). 0 LLM (cosine sẵn).
-_UCB_C = 0.15
+# KHAI THÁC (relevance) vs KHÁM PHÁ (UCB) + PHẠT TRÙNG (diversity) → tiêu budget Tmax khôn hơn.
+# Reward = relevance − W·max_sim_đã_đọc + C·√(log(steps)/evidence). 0 LLM (cosine sẵn).
+# LƯU Ý (kiểm chứng eval): phạt trùng dạng NHÂN (rel·(1−red)) của bài gốc quá mạnh cho wiki —
+# trang liên quan (GraphRAG↔Knowledge Graph) cosine cao nhưng CẢ HAI đúng → mất gold (−25pp
+# recall). Đổi sang phạt TRỪ NHẸ (W=0.25) → relevance chiếm ưu thế, diversity chỉ nudge.
+_UCB_C = 0.1
+_DIVERSITY_W = 0.25
 
 
 def _frontier_vectors(
@@ -2197,12 +2201,16 @@ def _frontier_vectors(
 def _bandit_pick(
     frontier: list[str], qv: list[float], vec_by_title: dict[str, list[float]],
     visited_vecs: list[list[float]], link_count: Counter, steps: int,
+    seed_rank: dict[str, int] | None = None, n_seed: int = 0,
 ) -> int:
-    """Chỉ số ứng viên có REWARD cao nhất: relevance·(1−trùng) + C·UCB(khám phá)."""
+    """Chỉ số ứng viên có REWARD cao nhất: relevance − W·trùng + C·UCB(khám phá).
+    `rel` = max(cosine, SEED-BOOST) — seed từ search (đã có title-boost/BM25) giữ tín hiệu mạnh,
+    tránh bandit cosine-thuần đọc trang gần-nghĩa TRƯỚC trang-đúng-tên (eval: rank tệ hơn)."""
     import math
 
     from . import embeddings
 
+    seed_rank = seed_rank or {}
     best_i, best_s = 0, -1e18
     for i, t in enumerate(frontier):
         v = vec_by_title.get(t)
@@ -2210,26 +2218,23 @@ def _bandit_pick(
             s = 0.0
         else:
             rel = embeddings.cosine(qv, v)
+            if t in seed_rank and n_seed:        # giữ thứ hạng search (title-boost) cho seed
+                rel = max(rel, (n_seed - seed_rank[t]) / n_seed)
             red = max((embeddings.cosine(v, vv) for vv in visited_vecs), default=0.0)
             explore = _UCB_C * math.sqrt(math.log(steps + 2) / (1 + link_count.get(t, 0)))
-            s = rel * (1.0 - red) + explore
+            s = rel - _DIVERSITY_W * red + explore   # relevance ưu thế, diversity nudge nhẹ
         if s > best_s:
             best_s, best_i = s, i
     return best_i
 
 
-def answer_multihop(
+def _traverse(
     vault: str | Path, question: str, *, max_steps: int = 15, patience: int = 3,
-    k: int = 5, suff_threshold: int = 4, mode: str = "auto",
-) -> dict:
-    """Compositional retrieval (LLM-Wiki SOTA): search→read→đi theo [[link]]→sufficiency→replan.
-
-    Chọn CHIẾN LƯỢC: search-first (câu có thực thể) vs browse-first (câu mở → đọc index trước).
-    Mỗi bước chọn trang frontier theo BANDIT (arXiv 2510.18633): relevance·(1−trùng)+UCB khám
-    phá → tiêu budget khôn hơn FIFO (giảm đọc trùng, phủ rộng hơn); thiếu embedding → FIFO. Đọc
-    trang → gộp bằng chứng → thêm [[link]] RA (bridge A→B→đáp án) → LLM chấm ĐỦ CHƯA. Dừng khi:
-    đủ / hết budget `max_steps` (Tmax) / `patience` bước không thêm link mới. Trả path traversal.
-    """
+    k: int = 5, use_bandit: bool = True, stop_fn=None,
+) -> tuple[list[tuple[str, str]], list[str], int, bool, str]:
+    """Đi frontier theo [[link]] (bandit/FIFO) — 0 LLM (trừ `stop_fn`). Dừng: budget `max_steps`
+    (Tmax) / `patience` bước không thêm link / `stop_fn(evidence)`→True. Trả
+    (evidence[(title,body)], path, steps, stopped, strategy). Tách khỏi tổng-hợp để A/B & test."""
     pages_by_title = {
         p.title: p for p in iter_wiki_pages(vault)
         if _is_active(p) and not is_sensitive_note(p)
@@ -2249,18 +2254,25 @@ def answer_multihop(
         ip = index_path(vault)
         if ip.exists():
             evidence.append(("index", ip.read_text("utf-8")[:1500]))
+    seed_rank: dict[str, int] = {}
     for h in search(vault, question, k=k):        # seed frontier (search-first hoặc sau index)
         if h.title not in frontier:
             frontier.append(h.title)
+        seed_rank.setdefault(h.title, len(seed_rank))   # giữ thứ hạng search (title-boost)
 
-    qv, vec_by_title = _frontier_vectors(vault, question, list(pages_by_title.values()))
+    qv, vec_by_title = (
+        _frontier_vectors(vault, question, list(pages_by_title.values()))
+        if use_bandit else (None, {})
+    )
+    n_seed = len(seed_rank)
     visited_vecs: list[list[float]] = []
     link_count: Counter = Counter()
     stall = steps = 0
-    sufficient = False
+    stopped = False
     while frontier and steps < max_steps and stall < patience:
-        idx = _bandit_pick(frontier, qv, vec_by_title, visited_vecs, link_count, steps) \
-            if qv is not None else 0
+        idx = _bandit_pick(
+            frontier, qv, vec_by_title, visited_vecs, link_count, steps, seed_rank, n_seed,
+        ) if qv is not None else 0
         canon = _canon(frontier.pop(idx))
         if not canon or canon in visited or canon not in pages_by_title:
             continue
@@ -2281,17 +2293,38 @@ def answer_multihop(
             if c not in visited and c not in frontier:
                 frontier.append(c)
                 added += 1
-        combined = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
-        try:
-            enough = _judge_answerable(combined, question) >= suff_threshold
-        except Exception:  # noqa: BLE001 — LLM lỗi/thiếu → coi CHƯA đủ, cứ traverse (không sập)
-            enough = False
-        if enough:
-            sufficient = True
+        if stop_fn is not None and stop_fn(evidence):
+            stopped = True
             break
         stall = 0 if added else stall + 1          # không thêm link mới → tiến gần patience
 
     strategy = "browse-first" if browse else "search-first"
+    return evidence, path, steps, stopped, strategy
+
+
+def answer_multihop(
+    vault: str | Path, question: str, *, max_steps: int = 15, patience: int = 3,
+    k: int = 5, suff_threshold: int = 4, mode: str = "auto",
+) -> dict:
+    """Compositional retrieval (LLM-Wiki SOTA): search→read→đi theo [[link]]→sufficiency→replan.
+
+    Chọn CHIẾN LƯỢC: search-first (câu có thực thể) vs browse-first (câu mở → đọc index trước).
+    Mỗi bước chọn trang frontier theo BANDIT (arXiv 2510.18633): relevance·(1−trùng)+UCB khám
+    phá → tiêu budget khôn hơn FIFO (giảm đọc trùng, phủ rộng hơn); thiếu embedding → FIFO. Đọc
+    trang → gộp bằng chứng → thêm [[link]] RA (bridge A→B→đáp án) → LLM chấm ĐỦ CHƯA. Dừng khi:
+    đủ / hết budget `max_steps` (Tmax) / `patience` bước không thêm link mới. Trả path traversal.
+    """
+    def _enough(evidence: list[tuple[str, str]]) -> bool:
+        combined = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
+        try:
+            return _judge_answerable(combined, question) >= suff_threshold
+        except Exception:  # noqa: BLE001 — LLM lỗi/thiếu → coi CHƯA đủ, cứ traverse (không sập)
+            return False
+
+    evidence, path, steps, sufficient, strategy = _traverse(
+        vault, question, max_steps=max_steps, patience=patience, k=k,
+        use_bandit=True, stop_fn=_enough,
+    )
     page_out = [{"title": t} for t, _ in evidence if t != "index"]
     if not page_out:
         return {"answer": None, "pages": [], "found": False, "path": path,

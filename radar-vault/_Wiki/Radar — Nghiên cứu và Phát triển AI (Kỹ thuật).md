@@ -1,5 +1,5 @@
 ---
-source_count: 25
+source_count: 29
 status: draft
 tags:
 - type/radar
@@ -7,27 +7,29 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-04'
+updated: '2026-07-11'
 ---
 
 # Nghiên cứu và Phát triển AI (Kỹ thuật)
 
-> 🔬 Nghiên cứu · 25 nguồn · 🗓 🔄 Cập nhật 2026-07-04
+> 🔬 Nghiên cứu · 29 nguồn · 🗓 🔄 Cập nhật 2026-07-11
 
 ## Điểm chính
 
-- **Lý thuyết học sâu**: Cuốn sách "From Approximation to Emergence" phát triển một hệ thống lý thuyết chứng minh toàn diện cho học sâu hiện đại, từ xấp xỉ cổ điển đến các cơ chế mới như in-context learning và sự trỗi dậy (emergence).
-- **X-LogSMask**: Phương pháp đưa trực tiếp cấu trúc liên kết đồ thị chuẩn hóa đối xứng vào logits chú ý của Transformer, đạt hiệu suất SOTA trên 13/20 bộ dữ liệu benchmark đồ thị.
-- **SemHash-LLM**: Khung băm ngữ nghĩa đa tầng giúp loại bỏ trùng lặp tài liệu quy mô lớn hiệu quả với chi phí xác thực mạng thần kinh dưới 1%.
-- **MAS (Monotone Alternating Splines)**: Khung toán học mới thay thế mạng thần kinh đơn điệu (MNN) trong việc mô hình hóa hàm mật độ tích lũy điều kiện (CCIF) của quá trình điểm thời gian (TPP).
-- **Điều khiển Quadrotor thích ứng gió**: Quy trình học máy hai giai đoạn giúp ước lượng gió từ động học trên bo mạch và tối ưu hóa bộ điều khiển RL, giảm 48% sai số bám quỹ đạo trong điều kiện gió nhiễu động.
-- **Độ bền vững PBE (Programming-by-Example)**: Nghiên cứu về sự phá hoại ví dụ có chủ đích (worst-case corruption) và đề xuất cơ chế phòng thủ VPA (Version-space Partition Aggregation).
+- Đề xuất **ConOrd**, khung học tương phản cho hồi quy thứ tự (ordinal regression) giúp mô hình hóa mối quan hệ thứ tự mịn giữa các cặp mẫu.
+- Giới thiệu phương pháp tạo dữ liệu tổng hợp bảo mật vi phân (DP) bảo toàn khối lượng công việc phục vụ suy luận nhân quả (Causal Inference).
+- Khảo sát vai trò của Tối ưu hóa Tổ hợp (Combinatorial Optimization - CO) trong việc xây dựng hệ thống học máy đáng tin cậy (Trustworthy ML).
+- Đề xuất chiến lược phân loại hình ảnh lấy cảm hứng từ lượng tử (quantum-inspired) kết hợp cơ chế Mixture of Experts (MoE).
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)|Nghiên cứu và Phát triển AI (Kỹ thuật) — chi tiết]]
 
-## Nguồn (25)
+## Nguồn (29)
+- [[2026-07-11_radar_Contrastive_Order_Learning_A_G|Contrastive Order Learning: A General Framework for Ordinal Regression]] · [link](https://arxiv.org/abs/2607.08109) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Workload-Preserving_Differenti|Workload-Preserving Differentially Private Synthetic Data for Causal Inference via Maximum-Entropy Calibration]] · [link](https://arxiv.org/abs/2607.08122) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Trustworthy_Machine_Learning_t|Trustworthy Machine Learning through the Lens of Combinatorial Optimization: Survey and Research Perspectives]] · [link](https://arxiv.org/abs/2607.07762) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Image_classification_via_a_qua|Image classification via a quantum-inspired strategy involving a mixture of experts]] · [link](https://arxiv.org/abs/2607.07754) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_Verifiable_Knowledge_Expansion|Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis]] · [link](https://arxiv.org/abs/2607.01773) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_Wind-Aware_Reinforcement_Learn|Wind-Aware Reinforcement Learning Control of a Small Quadrotor Using Learned Onboard Wind Estimation in Simulated Atmospheric Turbulence]] · [link](https://arxiv.org/abs/2607.01528) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_X-LogSMask_Expand_Transformer_|X-LogSMask: Expand Transformer for Graph-Structured Data]] · [link](https://arxiv.org/abs/2607.01553) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
@@ -55,6 +57,7 @@ updated: '2026-07-04'
 - [[2026-06-27_radar_What_We_are_Missing_in_Multimo|What We are Missing in Multimodal LLM Evaluation?]] · [link](https://arxiv.org/abs/2606.26348) · 📅 Fri, 26 Jun 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]
-- [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến (chi tiết)]]
-- [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl (chi tiết)]]
+- [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết)]]
+- [[Radar — Học máy và Học tăng cường trong Bài toán Tối ưu]]
+- [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)]]
+- [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm]]

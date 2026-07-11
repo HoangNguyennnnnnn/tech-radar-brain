@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-09
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-11'
 ---
 
 # Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ — Chi tiết
@@ -41,3 +45,6 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-07-08_radar_Why_the_rise_of_open_source_AI|Why the rise of open source AI isn’t hurting Anthropic … yet]] · [link](https://techcrunch.com/2026/07/07/why-the-rise-of-open-source-ai-isnt-hurting-anthropic-yet/) · 📅 Tue, 07 Jul 2026 20:04:32 +0000
 - [[2026-07-08_radar_Microsoft_joins_AI_cost-cuttin|Microsoft joins AI cost-cutting trend by relying more on its own models]] · [link](https://techcrunch.com/2026/07/07/microsoft-joins-ai-cost-cutting-trend-by-relying-more-on-its-own-models/) · 📅 Tue, 07 Jul 2026 19:58:20 +0000
 - [[2026-07-08_radar_Hugging_Face_Models_on_Foundry|Hugging Face Models on Foundry Managed Compute]] · [link](https://huggingface.co/blog/microsoft/foundry-managed-compute) · 📅 Tue, 07 Jul 2026 15:20:06 GMT
+
+## Liên quan
+- [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp]]

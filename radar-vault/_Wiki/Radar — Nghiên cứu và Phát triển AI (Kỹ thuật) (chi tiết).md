@@ -1,18 +1,14 @@
 ---
-source_count: 25
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-detail
 type: note
-updated: '2026-07-07'
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-07-11
+status: draft
+source_count: 29
 ---
 
 # Nghiên cứu và Phát triển AI (Kỹ thuật) — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]] · 25 nguồn · 🗓 2026-07-04
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]] · 29 nguồn · 🗓 2026-07-11
 
 ## Tổng hợp đầy đủ
 
@@ -23,6 +19,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   Cuốn sách **"From Approximation to Emergence: A Theory of Deep Learning"** cung cấp một bản đồ lý thuyết nghiêm ngặt cho các nhà nghiên cứu, kết nối các khái niệm nền tảng về tối ưu hóa, khái quát hóa với các hiện tượng hiện đại như overparameterization, scaling laws, và căn chỉnh (alignment).
     *   **X-LogSMask** giải quyết sự bất tương thích giữa cơ chế tự chú ý (self-attention) toàn bộ của Transformer và cấu trúc thưa thớt của dữ liệu đồ thị. Bằng cách chuyển đổi tính kết nối cấu trúc thành tín hiệu cổng nhận biết cấu trúc liên kết thông qua phép biến đổi logarit, phương pháp này giúp hạn chế các tương tác nút không được hỗ trợ mà vẫn giữ được sự chú ý phụ thuộc vào đặc trưng.
     *   **Role-Aware Neural Convex Divergence Heads** đề xuất một đầu đo khoảng cách bất đối xứng có cấu trúc cho việc học biểu diễn các quan hệ có hướng (như phân cấp thực thể, liên kết trích dẫn), cải thiện độ chính xác hướng trên các benchmark ngữ nghĩa.
+    *   **Khung lai cổ điển - lượng tử cho phân loại ảnh**: Sử dụng mã hóa biên độ của hình ảnh, tích chập bằng các phép toán unitary cục bộ, xử lý đa chuyên gia với các tham số khác nhau và trích xuất đặc trưng bằng mã ổn định lượng tử (quantum stabiliser codes). Thử nghiệm trên MNIST và Fashion-MNIST cho thấy phân tích chuyên gia kết hợp giúp giảm một nửa tỷ lệ lỗi dự báo.
 
 *   **Thuật toán tối ưu hóa, Xử lý dữ liệu và Mô hình học máy:**
     *   **SemHash-LLM** kết hợp băm chiếu ngữ nghĩa, MinHash trọng số chú ý, học ranh giới tương phản và phân xử chọn lọc bằng LLM để loại bỏ trùng lặp tài liệu quy mô lớn, bảo vệ tính tương đương ngữ nghĩa trước các nhiễu loạn văn bản ngắn hoặc rác tiêu đề (template pollution).
@@ -30,6 +27,8 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   Nghiên cứu về **Latent World Models** trong môi trường LunarLander chỉ ra rằng ROF (Reward Observability Fraction) là chỉ số dự báo mạnh nhất cho hiệu suất vòng lặp kín của mô hình thế giới ngoại tuyến. Kết hợp ROF thành điểm số CROF giúp chọn checkpoint tối ưu để huấn luyện chính sách model-based A2C vượt trội hơn model-free A2C trong khi dùng ít hơn 65 lần tương tác môi trường.
     *   **Độ bền vững của PBE**: Nghiên cứu chỉ ra rằng các hệ thống lập trình qua ví dụ (PBE) rất dễ bị tấn công bởi các ví dụ bị sửa đổi có chủ ý bởi kẻ đối nghịch (adversary). Cơ chế phòng thủ VPA thực hiện tổng hợp phân vùng không gian phiên bản bằng cách bỏ phiếu dựa trên chữ ký ngữ nghĩa, giúp khôi phục chương trình chính xác trong một số điều kiện biên nhất định.
     *   **FCA (Formal Concept Analysis)**: Đề xuất khung SLM tăng cường truy xuất sử dụng FCA làm vòng lặp xác thực ký hiệu để mở rộng tri thức có thể kiểm chứng.
+    *   **Tối ưu hóa tổ hợp (CO) trong Trustworthy ML**: Khảo sát hệ thống hóa các tiến bộ tại giao lộ của CO và học máy đáng tin cậy, bao gồm học mô hình có thể giải thích, phân tích độ bền vững, kiểm toán tính công bằng, nén mô hình và bảo vệ quyền riêng tư. Các công thức CO cung cấp các bảo chứng toàn cục và chứng chỉ chính thức vượt trội hơn các phương pháp heuristic dựa trên gradient.
+    *   **Dữ liệu tổng hợp DP (Differential Privacy) cho suy luận nhân quả**: Đề xuất các "causal workloads" - tập hợp các truy vấn DP được thiết kế xung quanh các moment trực giao được sử dụng bởi các bộ ước lượng nhân quả doubly robust. Phương pháp này cho phép tái tạo dữ liệu tổng hợp thông qua hiệu chuẩn entropy tối đa (maximum-entropy calibration), hỗ trợ phân tích tác động điều trị trung bình (ATE) mà không tốn thêm ngân sách bảo mật vi phân.
 
 *   **AI Agent, Ứng dụng Y tế và An toàn hệ thống:**
     *   Trong lĩnh vực AI agent, các nghiên cứu tập trung vào việc quản trị hành động thay vì chỉ giám sát suy luận (Institutional Attestation).
@@ -37,7 +36,11 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   Các mối đe dọa chuỗi cung ứng phần mềm như chiến dịch **Miasma** vẫn là thách thức lớn đối với các nhà phát triển.
     *   **Actual causality in fault trees**: Nghiên cứu phân tích cây lỗi hệ thống phức tạp dưới góc độ lý thuyết nhân quả thực tế của Halpern & Pearl để trả lời câu hỏi "tại sao hệ thống bị lỗi?", hỗ trợ chẩn đoán sự cố.
 
-## Nguồn (25)
+## Nguồn (29)
+- [[2026-07-11_radar_Contrastive_Order_Learning_A_G|Contrastive Order Learning: A General Framework for Ordinal Regression]] · [link](https://arxiv.org/abs/2607.08109) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Workload-Preserving_Differenti|Workload-Preserving Differentially Private Synthetic Data for Causal Inference via Maximum-Entropy Calibration]] · [link](https://arxiv.org/abs/2607.08122) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Trustworthy_Machine_Learning_t|Trustworthy Machine Learning through the Lens of Combinatorial Optimization: Survey and Research Perspectives]] · [link](https://arxiv.org/abs/2607.07762) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Image_classification_via_a_qua|Image classification via a quantum-inspired strategy involving a mixture of experts]] · [link](https://arxiv.org/abs/2607.07754) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_Verifiable_Knowledge_Expansion|Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis]] · [link](https://arxiv.org/abs/2607.01773) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_Wind-Aware_Reinforcement_Learn|Wind-Aware Reinforcement Learning Control of a Small Quadrotor Using Learned Onboard Wind Estimation in Simulated Atmospheric Turbulence]] · [link](https://arxiv.org/abs/2607.01528) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_X-LogSMask_Expand_Transformer_|X-LogSMask: Expand Transformer for Graph-Structured Data]] · [link](https://arxiv.org/abs/2607.01553) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
@@ -63,7 +66,3 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-06-27_radar_CascadeFormer_Depth-Tapered_Tr|CascadeFormer: Depth-Tapered Transformers Motivated by Gradient Fan-in Asymmetry]] · [link](https://arxiv.org/abs/2606.26538) · 📅 Fri, 26 Jun 2026 00:00:00 -0400
 - [[2026-06-27_radar_Clinical_Harness_for_Governabl|Clinical Harness for Governable Medical AI Skill Ecosystems]] · [link](https://arxiv.org/abs/2606.26494) · 📅 Fri, 26 Jun 2026 00:00:00 -0400
 - [[2026-06-27_radar_What_We_are_Missing_in_Multimo|What We are Missing in Multimodal LLM Evaluation?]] · [link](https://arxiv.org/abs/2606.26348) · 📅 Fri, 26 Jun 2026 00:00:00 -0400
-
-## Liên quan
-- [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]]
-- [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]

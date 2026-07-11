@@ -1109,3 +1109,45 @@
 
 ## [2026-07-10] evolve | Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
 → nối Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng, Radar — Thiết bị Phần cứng AI Thế hệ mới, Radar — Xe tự hành và Mô phỏng Giao thông thông minh
+
+## [2026-07-11] radar | 13 note
+→ mode=llm · 7 cập nhật · 0 archived
+
+## [2026-07-11] evolve | Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI
+→ nối Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu, Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n, Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati (chi tiết)
+
+## [2026-07-11] evolve | Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video
+→ nối Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính (chi tiết), Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết), Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết)
+
+## [2026-07-11] evolve | Radar — Thị trường IPO và Xu hướng Đầu tư Công nghệ
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Đầu tư và Xu hướng Thị trường AI (chi tiết), Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính
+
+## [2026-07-11] evolve | Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI
+→ nối Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính, Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ, Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization
+
+## [2026-07-11] evolve | Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI
+→ nối Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin, Radar — Tối ưu hóa Mạng 6G bằng Trí tuệ Nhân tạo, Radar — Tác động môi trường của AI
+
+## [2026-07-11] evolve | Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp
+→ nối Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp, Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ (chi tiết), Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp
+
+## [2026-07-11] evolve | Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe
+→ nối Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn, Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính (chi tiết), Radar — Nghiên cứu và Ứng dụng AI (chi tiết)
+
+## [2026-07-11] evolve | Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM
+→ nối Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết), Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-11] evolve | Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm
+→ nối Radar — Nghiên cứu và Phát triển AI (Kỹ thuật), Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl (chi tiết), Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn
+
+## [2026-07-11] evolve | Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D
+→ nối Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D, Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết), Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính
+
+## [2026-07-11] evolve | Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp
+→ nối Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến, Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết), Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ
+
+## [2026-07-11] evolve | Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)
+→ nối Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning), Radar — Học máy và Học tăng cường trong Bài toán Tối ưu, Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết)
+
+## [2026-07-11] evolve | Radar — Thiết kế thương hiệu và định hướng hình ảnh
+→ nối Radar — Mô hình Đa phương tiện và Thị giác Máy tính, Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết), Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến

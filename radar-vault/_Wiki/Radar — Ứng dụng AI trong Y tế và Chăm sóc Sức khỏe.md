@@ -1,5 +1,5 @@
 ---
-source_count: 16
+source_count: 23
 status: draft
 tags:
 - type/radar
@@ -7,26 +7,33 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-08'
+updated: '2026-07-11'
 ---
 
 # Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe
 
-> 🔬 Nghiên cứu · 16 nguồn · 🗓 🔄 Cập nhật 2026-07-08
+> 🔬 Nghiên cứu · 23 nguồn · 🗓 🔄 Cập nhật 2026-07-11
 
 ## Điểm chính
 
-- ShishuRaksha AI: Khung hỗ trợ quyết định đa phương thức (bảng hỏi, văn bản, hình vẽ, biểu cảm khuôn mặt) giúp sàng lọc chấn thương tâm lý do lạm dụng ở trẻ em Bangladesh.
-- Dual-Adaptive SAM3 (DA-SAM3) tối ưu hóa việc phân vùng ảnh y tế, giảm hơn 80% chi phí tham số của phương pháp Mixture-of-Experts (MoE) truyền thống.
-- Học máy giải thích được (SVR, Random Forest, XGBoost) dự đoán thành công mức độ nghiêm trọng của bệnh Parkinson từ dữ liệu MRI và fMRI.
-- Khung CISM sử dụng spectrogram độc lập kênh kết hợp luồng dữ liệu thiếu (missingness stream) để dự đoán tỷ lệ tử vong trong phòng hồi sức tích cực (ICU).
-- Đề xuất GRCD giúp phát hiện và định vị các thay đổi bệnh lý trên các cặp ảnh X-quang ngực của bệnh nhân.
+- Giới thiệu **MentalHospital**, môi trường ảo đánh giá khả năng lâm sàng tâm thần của LLM dựa trên quy trình S.O.A.P và 1.193 ca bệnh thực tế.
+- Công bố **OmniFood-Bench** đánh giá mô hình thị giác - ngôn ngữ (VLM) trong tư vấn dinh dưỡng, phát hiện "Khoảng cách Ngữ nghĩa - Vật lý" nghiêm trọng khi ước lượng khối lượng thức ăn.
+- Đề xuất khung pháp lý **Alignment Plausibility** (Sự hợp lý về căn chỉnh) nhằm kiểm soát an toàn cấu trúc của LLM trong hỗ trợ sức khỏe tâm thần.
+- Phát hiện sự thiếu nhất quán nghiêm trọng trong đánh giá phân tách polyp đại tràng qua cuộc kiểm toán 27 bài báo khoa học (25/27 bài bỏ qua chỉ số khoảng cách Hausdorff).
+- Ứng dụng cơ chế chú ý (BAM, CBAM) kết hợp Attention U-Net giúp phân tách tổn thương chất trắng (WMHs) và phân biệt bệnh lý mạch máu với mất myelin trên ảnh MRI não.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết)|Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe — chi tiết]]
 
-## Nguồn (16)
+## Nguồn (23)
+- [[2026-07-11_radar_MentalHospital_A_Virtual_Envir|MentalHospital: A Virtual Environment for Evaluating Psychiatric Clinical Encounters]] · [link](https://arxiv.org/abs/2607.08257) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_OmniFood-Bench_Evaluating_VLMs|OmniFood-Bench: Evaluating VLMs for Nutrient Reasoning and Personalized Health Advice]] · [link](https://arxiv.org/abs/2607.08423) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Attention-Based_Segmentation_o|Attention-Based Segmentation of WMHs and Differentiation of Vascular vs. Demyelinating Lesions]] · [link](https://arxiv.org/abs/2607.08171) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Attribute_Retrieving_for_Open-|Attribute Retrieving for Open-Vocabulary Endoscopic Compositional Referring Segmentation]] · [link](https://arxiv.org/abs/2607.08397) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Metrics_or_Mirage_An_Audit_of_|Metrics or Mirage? An Audit of Evaluation Inconsistencies in Colonoscopy Polyp Segmentation Benchmarks]] · [link](https://arxiv.org/abs/2607.08203) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Alignment_Plausibility_A_New_S|Alignment Plausibility: A New Standard for Assuring AI in Healthcare]] · [link](https://arxiv.org/abs/2607.07766) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Evaluating_the_Effect_of_Frame|Evaluating the Effect of Frame Rate in Sequence-Based Classification of Autism-Related Self-Stimulatory Hand Idiosyncrasies]] · [link](https://arxiv.org/abs/2607.07957) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-08_radar_GRCD_Grounded_Region_Change_De|GRCD: Grounded Region Change Detection for Multi-Finding Chest X-Ray Pairs]] · [link](https://arxiv.org/abs/2607.02719) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 - [[2026-07-08_radar_Explainable_AI_for_Screening_A|Explainable AI for Screening Abuse-Related Trauma in Bangladeshi Children: A Training-Free Multimodal Framework Evaluated on Noise-Aware Synthetic Data]] · [link](https://arxiv.org/abs/2607.04010) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 - [[2026-07-08_radar_Dual-Adaptive_SAM3_Hierarchica|Dual-Adaptive SAM3: Hierarchical Routing over Low-Rank Expert Layers for Parameter-Efficient Medical Image Segmentation]] · [link](https://arxiv.org/abs/2607.02571) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
@@ -45,6 +52,6 @@ updated: '2026-07-08'
 - [[2026-06-28_radar_Language-Based_Digital_Twins_f|Language-Based Digital Twins for Elderly Cognitive Assistance]] · [link](https://arxiv.org/abs/2606.27334) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết)]]
-- [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]
-- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
+- [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]]
+- [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính (chi tiết)]]
+- [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]]

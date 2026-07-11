@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-10
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-11'
 ---
 
 # Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính — Chi tiết
@@ -48,3 +52,7 @@ Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật
 - [[2026-07-08_radar_A_Clustering-Based_Framework_f|A Clustering-Based Framework for Identifying Suspicious Trading Patterns in Capital Market]] · [link](https://arxiv.org/abs/2607.04184) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 - [[2026-07-08_radar_A_Sliding-Window-Based_Reinfor|A Sliding-Window-Based Reinforcement Learning for Dynamic Assembly Flow Shop Scheduling with Multi-Product Delivery]] · [link](https://arxiv.org/abs/2607.02941) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 - [[2026-07-08_radar_Anticipatory_Reinforcement_Lea|Anticipatory Reinforcement Learning for Trajectory Tracking]] · [link](https://arxiv.org/abs/2607.03132) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]
+- [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]]

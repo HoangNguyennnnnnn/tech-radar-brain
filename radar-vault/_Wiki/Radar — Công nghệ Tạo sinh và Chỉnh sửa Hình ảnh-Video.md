@@ -1,32 +1,33 @@
 ---
-source_count: 15
+source_count: 17
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-10'
+updated: '2026-07-11'
 ---
 
 # Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh/Video
 
-> 📄 Thông tin · 15 nguồn · 🗓 🔄 Cập nhật 2026-07-08
+> ⚠️ Vấn đề · 17 nguồn · 🗓 🔄 Cập nhật 2026-07-11
 
 ## Điểm chính
 
-- Meta ra mắt công cụ tạo ảnh AI "Muse" (tên mã Mango) miễn phí trên ứng dụng Meta AI, Instagram Stories và WhatsApp.
-- X (Twitter) bổ sung trình chỉnh sửa và ghi video mới trên iOS, hỗ trợ chèn phụ đề đa ngôn ngữ và tính năng màn hình xanh (Green Screen).
-- iFLYTEK giới thiệu iFLYTEK-Embodied-Omni, mô hình nền tảng hợp nhất thị giác, ngôn ngữ và hành động cho robot tự chủ.
-- Đề xuất khung phân tích trực quan giúp con người cộng tác và hiểu rõ động lực chú ý (attention dynamics) theo từng bước trong mô hình khuếch tán tạo ảnh.
-- Khung "Homer" cải tiến khả năng hiểu video dài (hàng giờ) bằng cách xây dựng bộ nhớ phân cấp dựa trên thực thể và quan hệ nhân quả.
+- Meta gỡ bỏ tính năng AI gây tranh cãi trên Instagram cho phép người dùng chỉnh sửa ảnh từ các tài khoản công khai khác bằng AI.
+- Tính năng này thuộc công cụ tạo ảnh Muse Image do Meta Superintelligence Labs phát triển, bị phản đối dữ dội vì không thông báo cho chủ sở hữu ảnh.
+- Liên minh Châu Âu (EU) đe dọa phạt Meta vì các tính năng thiết kế gây nghiện trên Facebook và Instagram vi phạm Đạo luật Dịch vụ Kỹ thuật số (DSA).
+- Ủy ban Châu Âu yêu cầu Meta tắt mặc định các tính năng như cuộn vô hạn (infinite scroll) và tự động phát (autoplay) đối với trẻ vị thành niên.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video (chi tiết)|Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh/Video — chi tiết]]
 
-## Nguồn (15)
+## Nguồn (17)
+- [[2026-07-11_radar_Meta_removes_controversial_AI_|Meta removes controversial AI feature on Instagram after backlash]] · [link](https://techcrunch.com/2026/07/10/meta-removes-controversial-ai-feature-on-instagram-after-backlash/) · 📅 Fri, 10 Jul 2026 23:55:07 +0000
+- [[2026-07-11_radar_EU_threatens_Meta_with_fines_o|EU threatens Meta with fines over addictive features on Facebook and Instagram]] · [link](https://techcrunch.com/2026/07/10/eu-threatens-meta-with-fines-over-addictive-features-on-facebook-and-instagram/) · 📅 Fri, 10 Jul 2026 14:19:40 +0000
 - [[2026-07-08_radar_Meta_rolls_out_Muse_a_new_AI_i|Meta rolls out Muse, a new AI image generator]] · [link](https://techcrunch.com/2026/07/07/meta-rolls-out-muse-a-new-ai-image-generator/) · 📅 Tue, 07 Jul 2026 22:18:10 +0000
 - [[2026-07-08_radar_X_adds_a_video_editor_to_encou|X adds a video editor to encourage creators to post original content, not stolen reposts]] · [link](https://techcrunch.com/2026/07/07/x-adds-a-video-editor-to-encourage-creators-to-post-original-content-not-stolen-reposts/) · 📅 Tue, 07 Jul 2026 15:19:33 +0000
 - [[2026-07-08_radar_iFLYTEK-Embodied-Omni_Technica|iFLYTEK-Embodied-Omni Technical Report]] · [link](https://arxiv.org/abs/2607.02542) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
@@ -44,7 +45,6 @@ updated: '2026-07-10'
 - [[2026-06-24_radar_EPEdit_Redefining_Image_Editin|EPEdit: Redefining Image Editing with Generative AI and User-Centric Design]] · [link](https://arxiv.org/abs/2606.24057) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Meta- AI Chip, Mô hình và Tranh cãi dữ liệu]]
-- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
-- [[Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V (chi tiết)]]
-- [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết)]]
+- [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết)]]
+- [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết)]]
+- [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính (chi tiết)]]

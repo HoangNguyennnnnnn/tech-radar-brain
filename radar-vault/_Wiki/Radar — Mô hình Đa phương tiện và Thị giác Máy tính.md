@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-03'
+updated: '2026-07-11'
 ---
 
 # Mô hình Đa phương tiện và Thị giác Máy tính
@@ -47,6 +47,7 @@ updated: '2026-07-03'
 - [[2026-06-24_radar_Fabric_Image_Demoireing_Benchm|Fabric Image Demoir\'eing Benchmark from Synthesis to Restoration]] · [link](https://arxiv.org/abs/2606.24072) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Thiết kế thương hiệu và định hướng hình ảnh]]
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết)]]
 - [[Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn (chi tiết)]]

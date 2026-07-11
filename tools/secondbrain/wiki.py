@@ -2226,7 +2226,11 @@ def answer_multihop(
                 frontier.append(c)
                 added += 1
         combined = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
-        if _judge_answerable(combined, question) >= suff_threshold:
+        try:
+            enough = _judge_answerable(combined, question) >= suff_threshold
+        except Exception:  # noqa: BLE001 — LLM lỗi/thiếu → coi CHƯA đủ, cứ traverse (không sập)
+            enough = False
+        if enough:
             sufficient = True
             break
         stall = 0 if added else stall + 1          # không thêm link mới → tiến gần patience

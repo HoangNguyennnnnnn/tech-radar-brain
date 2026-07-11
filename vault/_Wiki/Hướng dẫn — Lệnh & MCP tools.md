@@ -1,10 +1,12 @@
 ---
-type: guide
-tags: [type/guide, domain/pkm]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/pkm
+type: guide
+updated: 2026-06-21
 ---
 
 # Hướng dẫn — Lệnh & MCP tools
@@ -16,10 +18,10 @@ sources: []
 |---|---|
 | `sb init --create` | Tạo cấu trúc PARA + `_Wiki` |
 | `sb capture url\|file\|commit\|rss\|meeting <...>` | Nạp nguồn → `00_Inbox/` (thô, bất biến) |
-| `sb wiki ingest <note> [--verify]` | Nguồn → phân rã nhiều trang wiki (cần LLM) |
+| `sb wiki ingest <note> [--verify]` | Nguồn → phân rã nhiều trang wiki (cần [[Large Language Model|LLM]]) |
 | `sb wiki query "<hỏi>"` | Index-first hybrid search → trang liên quan (0 LLM) |
 | `sb wiki ask "<hỏi>"` | Truy hồi + LLM trả lời kèm trích nguồn (cần LLM) |
-| `sb wiki search "<từ khoá>"` | BM25 + cosine trên `_Wiki` |
+| `sb wiki search "<từ khoá>"` | BM25 + [[Cosine similarity|cosine]] trên `_Wiki` |
 | `sb wiki dream [--write-insights N]` | Weak-tie + nguồn quên + coverage; tuỳ chọn sinh Insight draft |
 | `sb wiki lint` | Sức khoẻ wiki: orphan/broken/mâu thuẫn/nguồn không truy được |
 | `sb wiki index` | Sinh lại `index.md` |

@@ -1092,6 +1092,18 @@
 ## [2026-07-09] evolve | Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu
 → nối Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM), Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết), Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)
 
+## [2026-07-09] query | Gần đây có tin gì hay, công nghệ AI/IT gì mới nổi bật?
+
+## [2026-07-09] query | Kỷ nguyên AI Agent ứng dụng di động tự trị điểm chính
+
+## [2026-07-09] query | Hạ tầng phần cứng năng lượng AI điểm chính
+
+## [2026-07-09] query | An ninh mạng lỗ hổng phần mềm quyền riêng tư dữ liệu điểm chính mới nhất
+
+## [2026-07-09] query | công cụ lập trình mới, tool mã nguồn mở hay, Show HN đáng chú ý
+
+## [2026-07-09] query | Hệ điều hành lập trình công cụ phát triển phần mềm điểm chính
+
 ## [2026-07-10] radar | 5 note
 → mode=llm · 3 cập nhật · 0 archived
 

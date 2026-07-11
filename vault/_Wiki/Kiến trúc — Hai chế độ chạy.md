@@ -1,10 +1,12 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: 2026-06-21
 ---
 
 # Kiến trúc — Hai chế độ chạy
@@ -14,7 +16,7 @@ sources: []
 ## Bảng so sánh
 | | **Antigravity / Claude (agent)** | **CLI / lập trình** |
 |---|---|---|
-| `SB_LLM_MODEL` | `antigravity` (IDE giữ LLM) | model litellm thật (Ollama/API) |
+| `SB_LLM_MODEL` | `antigravity` (IDE giữ [[Large Language Model|LLM]]) | model litellm thật (Ollama/API) |
 | Ai tổng hợp? | **Chính AI-agent** | hàm `llm.complete()` |
 | Vào não qua | **MCP** (13 tools) | lệnh `sb ...` |
 | `wiki_ingest` làm gì | Trả **delegate dict** giao việc | Chạy full synthesis trong `wiki.ingest()` |

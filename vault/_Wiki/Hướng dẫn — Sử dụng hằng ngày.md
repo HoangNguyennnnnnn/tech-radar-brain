@@ -1,10 +1,12 @@
 ---
-type: guide
-tags: [type/guide, domain/pkm]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/pkm
+type: guide
+updated: 2026-06-21
 ---
 
 # Hướng dẫn — Sử dụng hằng ngày
@@ -34,7 +36,7 @@ Khi nguồn mới **mâu thuẫn** hoặc **sửa** cái cũ:
 
 ## 3. Hỏi não (Query / Ask) — TRƯỚC khi search web
 - **Agent:** *"Hỏi não: \<câu hỏi\>"* → trả lời dựa trên wiki, ghi rõ *(Từ wiki: \<trang\>)*.
-- **CLI:** `sb wiki query "<câu hỏi>"` (tìm trang) · `sb wiki ask "<câu hỏi>"` (LLM trả lời + trích nguồn).
+- **CLI:** `sb wiki query "<câu hỏi>"` (tìm trang) · `sb wiki ask "<câu hỏi>"` ([[Large Language Model|LLM]] trả lời + trích nguồn).
 - Câu trả lời giá trị → lưu thành trang mới (`wiki_save`) để **không trôi vào chat**.
 
 ## 4. Định kỳ: Trầm tư & Dọn dẹp

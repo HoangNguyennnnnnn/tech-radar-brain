@@ -1,10 +1,12 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: 2026-06-21
 ---
 
 # Kiến trúc — Triết lý, 3 lớp & module
@@ -12,7 +14,7 @@ sources: []
 > Một phần của [[Bản đồ — Kiến trúc kỹ thuật]].
 
 ## 1. Triết lý: LLM-Wiki thay vì RAG
-| | RAG | LLM-Wiki (project này) |
+| | RAG | [[Large Language Model|LLM]]-Wiki (project này) |
 |---|---|---|
 | Khi hỏi | Lục lại tài liệu thô **mỗi lần** | Đọc trang **đã biên dịch** |
 | Token | Cao (đọc lại) | Thấp (biên dịch 1 lần) |
@@ -38,7 +40,7 @@ sources: []
 | `vault_io.py` | `Note(path, meta, body)`, thuộc tính `.title`/`.wikilinks`, `load_note`/`save_note`/`iter_notes` |
 | `llm.py` | `llm.complete()` — **mọi** lần gọi LLM đi qua đây (litellm) |
 | `embeddings.py` | `embed()`, `embed_cached()` (cache theo hash+model), `cosine()` |
-| `linking.py` | `find_related()` auto-link cosine (cache riêng `.linkcache.json`) |
+| `linking.py` | `find_related()` auto-link [[Cosine similarity|cosine]] (cache riêng `.linkcache.json`) |
 | `capture.py` | Nạp nguồn → `00_Inbox` (xem [[Tool — Capture (nạp nguồn)]]) |
 | `office.py` | Trích text Office/PDF (xem [[Tool — Capture (nạp nguồn)]]) |
 | `wiki.py` ★ | Lõi: ingest/query/lint/dream/memory-evolution |

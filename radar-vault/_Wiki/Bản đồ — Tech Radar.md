@@ -2,24 +2,23 @@
 type: moc
 tags: [type/moc, domain/radar]
 status: evergreen
-updated: 2026-06-22
+updated: 2026-07-09
 ---
 
 # Bản đồ — Tech Radar
 
 > **Vault RIÊNG cho Tech-Radar** — tách khỏi vault kiến thức cá nhân (`vault/`). Nơi AI hút tin
-> công nghệ/AI mỗi đêm rồi tổng hợp thành **vấn đề mới phát sinh + ý tưởng kinh doanh**.
+> công nghệ/AI mỗi đêm rồi GOM thành **chủ đề 2 lớp: tóm tắt ↔ chi tiết** (CHỈ thông tin).
 
 ## Cách hoạt động
-- **Đêm:** GitHub Action (`radar.yml`) chạy `sb radar crawl` (RSS, 0 LLM) → `sb radar brief`
-  (Gemini) → commit.
-- Tin thô vào `00_Inbox/` (tạm thời, gitignored). **Sản phẩm** là các trang **Radar Brief — <ngày>**.
-
-## Brief gần đây
-- *(Các trang `Radar Brief — …` sẽ tự xuất hiện ở đây sau mỗi lần chạy.)*
+- **Đêm:** GitHub Action (`nightly.yml`) chạy `sb radar crawl` (RSS, 0 LLM) → `sb radar enrich`
+  (bù nội dung tin ngắn) → `sb radar notes` (Gemini gom chủ đề 2 lớp) → commit.
+- Tin thô vào `00_Inbox/` (truy nguồn `[[raw]]`). **Sản phẩm** là các cặp trang
+  **`Radar — <chủ đề>`** (Điểm chính) ↔ **`Radar — <chủ đề> (chi tiết)`** (kho tích luỹ),
+  cùng **[[Bảng tin nổi cộm]]** (decay theo tuổi tin).
 
 ## Cấu hình
-- Vault này được chọn qua `SB_VAULT_PATH=radar-vault`; workflow `radar.yml` đã trỏ sẵn.
+- Vault này được chọn qua `SB_VAULT_PATH=radar-vault`; workflow `nightly.yml` đã trỏ sẵn.
 - Vault kiến thức cá nhân vẫn ở `vault/` — **hai bộ não tách biệt, không lẫn nhau**.
 - Muốn thêm/bớt nguồn tin: sửa `DEFAULT_FEEDS` trong `tools/secondbrain/radar.py` hoặc truyền
   `sb radar crawl --feeds <file>`.

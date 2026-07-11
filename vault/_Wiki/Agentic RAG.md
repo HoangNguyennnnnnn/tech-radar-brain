@@ -20,7 +20,7 @@ Agents tận dụng 4 **agentic design patterns**: Reflection (tự đánh giá)
 | Kiến trúc | Đặc điểm | Phù hợp |
 |---|---|---|
 | **Single-Agent Router** | Một agent trung tâm định tuyến đến nguồn dữ liệu | Queries đơn giản, latency thấp |
-| **Multi-Agent RAG** | Nhiều agent chuyên biệt chạy song song, LLM tổng hợp | Multi-domain synthesis |
+| **Multi-Agent RAG** | Nhiều agent chuyên biệt chạy song song, [[Large Language Model|LLM]] tổng hợp | Multi-domain synthesis |
 | **Hierarchical RAG** | Agent cao cấp điều phối agent cấp thấp | Tasks phức tạp, độ tin cậy cao |
 | **Corrective Agentic RAG** | Vòng phản hồi tự sửa lỗi | High-stakes applications |
 | **Graph-Based Agentic RAG** | Kết hợp [[GraphRAG]] với agent reasoning | Knowledge-intensive domains |

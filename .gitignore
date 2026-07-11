@@ -73,6 +73,9 @@ vault/00_Inbox/*.md
 .claude/skills/
 # scratch của agent (Antigravity) trong vault
 vault/.agents/
+# OpenKnowledge editor tự sinh skill/scaffolding trong vault nội dung (đã gỡ, xem CLAUDE.md)
+vault/.ok/
+radar-vault/.ok/
 .aider*
 
 # ── Obsidian plugin bên thứ 3 (JS build sẵn + khoá) — KHÔNG version ──

@@ -14,12 +14,12 @@ updated: '2026-06-22'
 > Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. File: `wiki.py` → `dream`. Nền: [[Nightly Dreaming (LLM Wiki)]].
 
 ## Nhiệm vụ
-"Trầm tư" định kỳ (0 LLM): tìm điều cần làm mà mắt thường khó thấy.
+"Trầm tư" định kỳ (0 [[Large Language Model|LLM]]): tìm điều cần làm mà mắt thường khó thấy.
 
 ## Ba thành phần (`DreamReport`)
 | Thành phần | Hàm | Logic |
 |---|---|---|
-| **Weak-tie** | `weak_ties()` | Mọi cặp trang: cosine ≥ `threshold` (mặc định 0.55) **và chưa nối** → gợi ý liên kết. Loại trang `moc`/`guide`. |
+| **Weak-tie** | `weak_ties()` | Mọi cặp trang: [[Cosine similarity|cosine]] ≥ `threshold` (mặc định 0.55) **và chưa nối** → gợi ý liên kết. Loại trang `moc`/`guide`. |
 | **Nguồn bị quên** | `forgotten_sources()` | Note `00_Inbox` **không có** trong `.ingest_ledger.json` → chưa từng ingest |
 | **Coverage thấp** | trong `dream()` | Trang `source_count = 0` |
 

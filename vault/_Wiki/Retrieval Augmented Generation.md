@@ -13,7 +13,7 @@ updated: '2026-06-21'
 # Retrieval Augmented Generation
 
 **RAG** cho phép một [[Large_language_model|Large Language Model]] truy xuất và chèn thông tin mới từ nguồn ngoài
-trước khi trả lời, thay vì chỉ dựa vào tri thức đã huấn luyện. LLM tham chiếu một tập tài liệu
+trước khi trả lời, thay vì chỉ dựa vào tri thức đã huấn luyện. [[Large Language Model|LLM]] tham chiếu một tập tài liệu
 được chỉ định → trả lời theo đó, nên dùng được dữ liệu **cập nhật** hoặc **riêng tư** (dữ liệu
 nội bộ công ty) mà model chưa từng thấy. Đề xuất 2020, nay là cách tiếp cận phổ biến.
 

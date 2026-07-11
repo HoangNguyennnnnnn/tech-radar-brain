@@ -12,7 +12,7 @@ updated: '2026-06-21'
 # Hermes Agent
 
 **Hermes Agent** là **AI agent tự cải thiện** (self-improving) mã nguồn mở của
-[[AI Hermes (Nous Research)]] (phát hành 2/2026). Khác LLM chat thường, nó có **vòng lặp tự học
+[[AI Hermes (Nous Research)]] (phát hành 2/2026). Khác [[Large Language Model|LLM]] chat thường, nó có **vòng lặp tự học
 khép kín** chạy nền lâu dài.
 
 ## Năng lực (theo README chính thức)

@@ -11,7 +11,7 @@ updated: '2026-06-21'
 
 # Hermes 3 (LLM)
 
-**Hermes 3** là dòng LLM tổng quát của [[AI Hermes (Nous Research)]], fine-tune trên **Llama
+**Hermes 3** là dòng [[Large Language Model|LLM]] tổng quát của [[AI Hermes (Nous Research)]], fine-tune trên **Llama
 3.1** (8B/70B/405B); nổi tiếng roleplay + tư duy logic, ít kiểm duyệt.
 
 > [!info] Đã có thế hệ mới

@@ -711,6 +711,8 @@ orphan=2 broken=10 stale=0
 ## [2026-07-09] lint | 89 trang
 orphan=2 broken=10 stale=0
 
+## [2026-07-09] query | kiến trúc dự án Second Brain hoạt động thế nào ba lớp hai vault
+
 ## [2026-07-10] dream | 15 weak-tie · 0 nguồn quên · 7 thiếu nguồn
 
 ## [2026-07-10] lint | 89 trang
@@ -718,5 +720,11 @@ orphan=2 broken=10 stale=0
 
 ## [2026-07-11] dream | 15 weak-tie · 0 nguồn quên · 7 thiếu nguồn
 
+## [2026-07-11] link | 61 link / 46 trang
+→ cascade T0/T1 · 0 gray
+
 ## [2026-07-11] lint | 89 trang
 orphan=2 broken=10 stale=0
+
+## [2026-07-11] lint | 89 trang
+orphan=2 broken=1 stale=0

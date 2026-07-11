@@ -59,4 +59,4 @@ Có thể mở rộng bằng các biến đổi tọa độ $x \to \Phi(x)$ vớ
 | wiNN (Devroye 2018) | Có ($k$, $\delta$) | ✅ | ❌ |
 | Simplex Interpolation | Có | ❌ | ❌ |
 | Ridgeless Kernel Regression | Có | ❌ | ❌ |
-| ANNs (Transformer…) | Hàng tỷ | Phụ thuộc kiến trúc | ❌ |
+| ANNs ([[Transformer (deep learning)|Transformer]]…) | Hàng tỷ | Phụ thuộc kiến trúc | ❌ |

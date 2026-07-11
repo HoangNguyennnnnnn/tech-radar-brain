@@ -15,7 +15,7 @@ updated: '2026-06-20'
 
 **Wiki Compiler** (Trình biên dịch Wiki) là một cách gọi khác, mang tính kỹ thuật và thực thi hơn của mô hình [[LLM Wiki Pattern by Andrej Karpathy]]. 
 
-Thay vì sử dụng các hệ thống [[Retrieval Augmented Generation|RAG]] truyền thống (vốn lấy dữ liệu thô và tái tạo lại câu trả lời mỗi lần truy vấn), phương pháp "Wiki Compiler" coi LLM như một **trình biên dịch (compiler)** tương tự như trong lập trình phần mềm.
+Thay vì sử dụng các hệ thống [[Retrieval Augmented Generation|RAG]] truyền thống (vốn lấy dữ liệu thô và tái tạo lại câu trả lời mỗi lần truy vấn), phương pháp "Wiki Compiler" coi [[Large Language Model|LLM]] như một **trình biên dịch (compiler)** tương tự như trong lập trình phần mềm.
 
 ## Cơ chế hoạt động (Compilation Workflow)
 1. **Raw Sources (Mã nguồn thô):** Bạn đổ các tài liệu thô (PDF, Markdown, Source code, Web clips) vào một thư mục `raw/` hoặc `sources/`.

@@ -1,11 +1,15 @@
 ---
-type: concept
-tags: [domain/ai, type/concept]
-sources: ["[[Vector_database|Wikipedia: Vector database]]"]
-updated: 2026-06-20
-status: review
 source_count: 1
+sources:
+- '[[Vector_database|Wikipedia: Vector database]]'
+status: review
+tags:
+- domain/ai
+- type/concept
+type: concept
+updated: 2026-06-20
 ---
+
 # Vector Database
 
 Cơ sở dữ liệu lưu **embedding** (vector) của dữ liệu trong không gian vector, dùng thuật toán
@@ -13,7 +17,7 @@ Cơ sở dữ liệu lưu **embedding** (vector) của dữ liệu trong không 
 truyền thống chỉ khớp chính xác. Ứng dụng: similarity search, [[Semantic Search]], multi-modal,
 recommendation, và là khâu retrieval của [[Retrieval Augmented Generation]].
 
-> ⚠️ Trong dự án này: ở quy mô vừa **không cần** vector DB riêng — `index.md` + cosine local
+> ⚠️ Trong dự án này: ở quy mô vừa **không cần** vector DB riêng — `index.md` + [[Cosine similarity|cosine]] local
 > (fastembed) qua một [[Embedding Cache]] hash-nội-dung là đủ (search 100% recall@5 @146 trang).
 
 ## Nguồn

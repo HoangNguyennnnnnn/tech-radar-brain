@@ -12,7 +12,7 @@ updated: '2026-06-21'
 # A-MEM (Agentic Memory)
 
 **A-MEM** (Agentic Memory, arXiv 2502.12110, NeurIPS 2025) là hệ thống **bộ nhớ tự quản** cho
-LLM agent: tổ chức ký ức thành **mạng note liên kết kiểu Zettelkasten** thay vì kho phẳng.
+[[Large Language Model|LLM]] agent: tổ chức ký ức thành **mạng note liên kết kiểu Zettelkasten** thay vì kho phẳng.
 
 ## Cơ chế
 - **Note có cấu trúc:** mỗi ký ức mới → 1 note kèm mô tả ngữ cảnh, keyword, tag.

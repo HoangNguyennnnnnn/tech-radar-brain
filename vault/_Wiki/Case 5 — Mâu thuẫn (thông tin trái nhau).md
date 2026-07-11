@@ -1,10 +1,13 @@
 ---
-type: guide
-tags: [type/guide, domain/dev, case]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/dev
+- case
+type: guide
+updated: 2026-06-21
 ---
 
 # Case 5 — Mâu thuẫn (thông tin trái nhau)
@@ -19,7 +22,7 @@ nguồn B nói "2026"). Hệ thống **không được tự ý chọn**.
 Agent/người nhận ra xung đột → truyền tham số `contradicts="<claim cũ>"` khi cập nhật.
 
 ## Xử lý — `merge_page(contradicts=...)`
-Thay vì append thường, chèn **callout Obsidian** trích CẢ hai:
+Thay vì append thường, chèn **callout [[Obsidian (software)|Obsidian]]** trích CẢ hai:
 ```
 > [!warning] Mâu thuẫn (cần người duyệt) [ngày]
 > **Claim cũ:** Ra mắt 2024.

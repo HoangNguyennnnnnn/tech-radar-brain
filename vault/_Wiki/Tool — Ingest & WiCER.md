@@ -1,10 +1,12 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: 2026-06-21
 ---
 
 # Tool — Ingest & WiCER
@@ -12,7 +14,7 @@ sources: []
 > Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. File: `wiki.py` → `ingest()`.
 
 ## Nhiệm vụ
-Biên dịch **1 nguồn thô → NHIỀU trang wiki** liên kết chéo (đúng LLM-Wiki: "1 nguồn chạm 10–15 trang").
+Biên dịch **1 nguồn thô → NHIỀU trang wiki** liên kết chéo (đúng [[Large Language Model|LLM]]-Wiki: "1 nguồn chạm 10–15 trang").
 
 ## Các bước
 1. **Idempotency** — `_src_hash()` (SHA1 body) so với `.ingest_ledger.json`. Không đổi → `skipped`. `--force` bỏ qua.

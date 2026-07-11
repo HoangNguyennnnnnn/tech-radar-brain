@@ -1,7 +1,10 @@
 ---
-type: moc
-tags: [type/moc, domain/pkm, domain/dev]
 status: evergreen
+tags:
+- type/moc
+- domain/pkm
+- domain/dev
+type: moc
 updated: 2026-06-21
 ---
 
@@ -11,14 +14,14 @@ updated: 2026-06-21
 > hoặc phát triển tiếp. Bản dành cho người dùng: [[Bản đồ — Hướng dẫn sử dụng]].
 
 ## Tầng kiến trúc
-- [[Kiến trúc — Triết lý, 3 lớp & module]] — vì sao LLM-Wiki, 3 lớp dữ liệu, bản đồ code.
+- [[Kiến trúc — Triết lý, 3 lớp & module]] — vì sao [[Large Language Model|LLM]]-Wiki, 3 lớp dữ liệu, bản đồ code.
 - [[Kiến trúc — Luồng dữ liệu end-to-end]] — đi từ nguồn thô tới câu trả lời.
 - [[Kiến trúc — Hai chế độ chạy]] — Antigravity (agent) vs CLI (litellm), vì sao có delegate.
 
 ## Từng tool (chi tiết hàm)
 - [[Tool — Capture (nạp nguồn)]] — web/gist/office/pdf/rss → `00_Inbox`.
 - [[Tool — Ingest & WiCER]] — biên dịch nguồn → nhiều trang wiki + chống mất fact.
-- [[Tool — Truy hồi (Search, Query, Ask)]] — hybrid BM25+cosine, index-first, coverage gate.
+- [[Tool — Truy hồi (Search, Query, Ask)]] — hybrid BM25+[[Cosine similarity|cosine]], index-first, coverage gate.
 - [[Tool — Dream (Nightly Dreaming)]] — weak-tie, nguồn quên, insight.
 - [[Tool — Lint & Hygiene]] — 9 nhóm kiểm tra + chống ảo giác (D1/D2/D4).
 - [[Tool — Memory Evolution (tổng quan)]] — tiến hoá bộ nhớ + **8 case** dưới đây.

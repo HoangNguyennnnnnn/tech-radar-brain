@@ -32,7 +32,7 @@ Dựa trên ý tưởng gốc về [[LLM Wiki Pattern by Andrej Karpathy]] và k
 4. **[[Wiki Compiler App (atomicstrata)]] - Hướng tới Minh bạch (Auditability)**
    - **Đặc trưng:** Chống ảo giác (hallucination) tối đa bằng cơ chế kiểm duyệt chặt chẽ.
    - **Thế mạnh:** Mọi văn bản sinh ra đều có *Citation-traceable output* (truy xuất nguồn gốc từng dòng). Hỗ trợ chuẩn OKF (Open Knowledge Format) để di chuyển dữ liệu. Tích hợp sẵn `wiki_lint` và `wiki_eval`.
-   - **Phù hợp cho:** Môi trường doanh nghiệp đòi hỏi tính chính xác tuyệt đối và khả năng kiểm toán dữ liệu sinh ra bởi LLM.
+   - **Phù hợp cho:** Môi trường doanh nghiệp đòi hỏi tính chính xác tuyệt đối và khả năng kiểm toán dữ liệu sinh ra bởi [[Large Language Model|LLM]].
 
 5. **[[Wiki Compiler App (ussumant)]] - Hướng tới Lập trình viên (Codebase Mode)**
    - **Đặc trưng:** Được thiết kế dưới dạng Plugin cho Claude Code/Codex.

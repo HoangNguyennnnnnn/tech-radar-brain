@@ -12,7 +12,7 @@ updated: '2026-06-21'
 
 **Nguồn:** [[2026-06-20_llm-wiki_GitHub]], 00_Inbox/2026-06-20_gist_LLM_Wiki_2.md
 
-"LLM Wiki" là một mô hình xây dựng hệ thống [[Personal Knowledge Management]] (Second Brain) bằng cách sử dụng AI (LLM) làm "thủ thư" thay vì chỉ dùng công nghệ [[Retrieval Augmented Generation|RAG]] truyền thống. 
+"[[Large Language Model|LLM]] Wiki" là một mô hình xây dựng hệ thống [[Personal Knowledge Management]] (Second Brain) bằng cách sử dụng AI (LLM) làm "thủ thư" thay vì chỉ dùng công nghệ [[Retrieval Augmented Generation|RAG]] truyền thống. 
 
 Mô hình này chia làm 3 thành phần chính:
 1. [[Wiki Compiler]]: Cơ chế biên dịch lõi và so sánh với RAG.

@@ -35,7 +35,7 @@ tín hiệu ra ngoài. [[Knowledge Graph]] nối sẵn các thực thể liên q
 Khi một câu hỏi chạm nhiều node, cần biết node nào quan trọng hơn để ưu tiên.
 [[PageRank]] giải đúng bài này: "đếm số lượng và chất lượng link tới một node để ước lượng
 tầm quan trọng". GraphRAG mượn ý tưởng đó (personalized PageRank trên subgraph quanh câu hỏi)
-để rerank ngữ cảnh trước khi đưa cho LLM.
+để rerank ngữ cảnh trước khi đưa cho [[Large Language Model|LLM]].
 
 ## Kiến trúc hoạt động (4 bước)
 
@@ -67,4 +67,4 @@ wiki markdown liên kết tay + index.md là đủ, và rẻ hơn nhiều. Graph
 
 **GFM-RAG** (arXiv 2502.01113): Graph Foundation Model chuyên dụng cho graph retrieval, có thể generalize qua nhiều domain khác nhau.
 
-Chuỗi tiến hoá: [[Retrieval Augmented Generation]] → [[Modular RAG]] → GraphRAG → [[Agentic RAG]] (Graph-Based Agentic RAG). Xem [[Bản đồ — Các biến thể RAG SOTA]].
+Chuỗi tiến hoá: [[Retrieval Augmented Generation]] → [[Modular RAG]] → GraphRAG → [[Agentic RAG]] (Graph-Based [[Agentic RAG]]). Xem [[Bản đồ — Các biến thể RAG SOTA]].

@@ -17,7 +17,7 @@ updated: '2026-06-21'
 > điều mà folder cứng không làm được.
 
 ## Cốt lõi
-- [[Retrieval Augmented Generation]] — LLM truy xuất nguồn ngoài trước khi trả lời; nền của cả cụm.
+- [[Retrieval Augmented Generation]] — [[Large Language Model|LLM]] truy xuất nguồn ngoài trước khi trả lời; nền của cả cụm.
 - [[GraphRAG]] — thêm tầng [[Knowledge Graph]] để trả lời câu hỏi multi-hop mà RAG vector thuần còn yếu.
 
 ## Khâu "retrieval" dựa trên

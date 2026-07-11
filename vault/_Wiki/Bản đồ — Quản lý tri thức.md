@@ -1,12 +1,15 @@
 ---
-type: moc
-tags: [domain/pkm, type/moc]
-updated: 2026-06-20
 status: evergreen
+tags:
+- domain/pkm
+- type/moc
+type: moc
+updated: 2026-06-20
 ---
+
 # Bản đồ — Quản lý tri thức
 
-> **MOC**: bản đồ về cách *tổ chức & truy hồi tri thức cá nhân*, và vì sao dự án chọn LLM-Wiki.
+> **MOC**: bản đồ về cách *tổ chức & truy hồi tri thức cá nhân*, và vì sao dự án chọn [[Large Language Model|LLM]]-Wiki.
 
 ## Nền tảng
 - [[Personal Knowledge Management]] — phương pháp thu thập, tổ chức, truy hồi tri thức cá nhân.

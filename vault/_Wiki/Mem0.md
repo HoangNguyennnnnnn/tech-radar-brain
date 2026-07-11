@@ -15,7 +15,7 @@ updated: '2026-06-21'
 **trích xuất → hợp nhất → truy hồi** thông tin nổi bật qua nhiều phiên hội thoại.
 
 ## Cơ chế
-- Hai pha **extract → update**: LLM rút fact quan trọng rồi quyết định **ADD / UPDATE /
+- Hai pha **extract → update**: [[Large Language Model|LLM]] rút fact quan trọng rồi quyết định **ADD / UPDATE /
   DELETE / NOOP** để giữ bộ nhớ nhất quán.
 - Biến thể **graph memory**: node thực thể + cạnh quan hệ cho cấu trúc phức tạp.
 

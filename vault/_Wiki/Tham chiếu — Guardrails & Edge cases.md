@@ -1,10 +1,12 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: 2026-06-21
 ---
 
 # Tham chiếu — Guardrails & Edge cases
@@ -14,7 +16,7 @@ sources: []
 ## Guardrails (bất di bất dịch)
 - ⛔ AI **chỉ ghi vào `_Wiki/`**. KHÔNG sửa/xoá `00_Inbox` (nguồn thô = dữ liệu thật) khi chưa hỏi.
 - ⛔ KHÔNG commit `.env` / API key.
-- ⚠️ Note nhạy cảm không gửi lên cloud LLM — nghi ngờ thì hỏi.
+- ⚠️ Note nhạy cảm không gửi lên cloud [[Large Language Model|LLM]] — nghi ngờ thì hỏi.
 - 🔒 `reflect_to_brain` chặn path traversal (chỉ ghi trong vault).
 - ✅ Trước khi báo "done": `pytest && ruff check`.
 

@@ -16,7 +16,7 @@ AI tiên tiến tới cộng đồng mở, không kiểm duyệt.
 
 ## 3 trụ cột
 1. [[OpenHermes (Dataset)]] — dữ liệu tổng hợp (synthetic) nền tảng.
-2. [[Hermes 3 (LLM)]] / **Hermes 4** — dòng LLM fine-tune trên Llama 3.1. **Hermes 4** (8/2025,
+2. [[Hermes 3 (LLM)]] / **Hermes 4** — dòng [[Large Language Model|LLM]] fine-tune trên Llama 3.1. **Hermes 4** (8/2025,
    14B/70B/405B) thêm *hybrid reasoning* (`<think>`); Hermes 4.3 train phi tập trung qua mạng
    **Psyche** (trên base ByteDance Seed 36B).
 3. [[Hermes Agent]] — agent tự trị tự cải thiện (2/2026).

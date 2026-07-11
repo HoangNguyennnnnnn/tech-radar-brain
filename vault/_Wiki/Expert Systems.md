@@ -15,7 +15,7 @@ updated: '2026-06-22'
 
 ## Các Thành phần Cốt lõi
 Hệ chuyên gia thường bao gồm các module chính làm việc cùng nhau [6][7]:
-* **[[Knowledge base|Cơ sở tri thức]] (Knowledge Base):** Là "bộ não" của hệ thống, chứa các sự kiện đặc thù của lĩnh vực, các quy tắc (thường là "Nếu-Thì") và các kinh nghiệm thực tế (heuristics) [6][8][7]. 
+* **[[Knowledge base|Cơ sở tri thức]] ([[Knowledge base]]):** Là "bộ não" của hệ thống, chứa các sự kiện đặc thù của lĩnh vực, các quy tắc (thường là "Nếu-Thì") và các kinh nghiệm thực tế (heuristics) [6][8][7]. 
 * **Động cơ suy luận (Inference Engine):** Là bộ phận áp dụng các quy tắc logic vào cơ sở tri thức để rút ra kết luận. Thường sử dụng **Suy luận tiến (forward chaining)** (từ sự kiện suy ra mục tiêu) hoặc **Suy luận lùi (backward chaining)** (từ mục tiêu lùi về tìm kiếm sự kiện hỗ trợ) [9][8].
 * **Giao diện người dùng (User Interface):** Nơi tương tác để nhập dữ liệu và nhận kết quả [10][11][7].
 * **Khả năng diễn giải (Explanation Facility):** Tính năng cho phép hệ thống giải thích lý do tại sao nó đưa ra kết luận hoặc đề xuất đó, giúp tăng cường độ tin cậy [12][7].

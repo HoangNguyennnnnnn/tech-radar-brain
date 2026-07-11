@@ -1,11 +1,16 @@
 ---
-type: concept
-tags: [type/concept, domain/ml]
-aliases: [Cosine, Độ tương đồng cosine]
-sources: ["[[Cosine_similarity|Wikipedia: Cosine similarity]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- Cosine
+- Độ tương đồng cosine
 source_count: 1
+sources:
+- '[[Cosine_similarity|Wikipedia: Cosine similarity]]'
+status: review
+tags:
+- type/concept
+- domain/ml
+type: concept
+updated: 2026-06-22
 ---
 
 # Cosine similarity
@@ -15,7 +20,7 @@ tích vô hướng chia cho tích độ dài. Không phụ thuộc độ lớn v
 trong [−1, 1]: cùng hướng = +1, vuông góc = 0, ngược hướng = −1 (với thành phần không âm thì [0, 1]).
 
 ## Vai trò trong dự án
-Đây là **lõi của mọi liên kết tự động** ở đây (0 LLM): [[Semantic Search]] trộn cosine với BM25;
+Đây là **lõi của mọi liên kết tự động** ở đây (0 [[Large Language Model|LLM]]): [[Semantic Search]] trộn cosine với BM25;
 `evolve_neighbors` và [[Tool — Dream (Nightly Dreaming)]] dùng cosine giữa vector các trang để tìm
 trang **giống nhau mà chưa nối** (weak-tie). Vector lấy từ embedding ([[Vector Database]]).
 

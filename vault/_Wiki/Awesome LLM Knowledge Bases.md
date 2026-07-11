@@ -13,7 +13,7 @@ updated: '2026-06-22'
 
 > Nguồn: `00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md`
 
-**Awesome LLM Knowledge Bases** là một danh sách tuyển chọn (curated list) các công cụ và quy trình làm việc (workflows) dành riêng cho việc xây dựng [[Knowledge base|Cơ sở Tri thức]] Cá nhân (Personal Knowledge Bases) được hỗ trợ bởi LLM, theo định hướng của [[LLM Wiki Pattern by Andrej Karpathy|LLM Wiki Pattern]].
+**Awesome LLM Knowledge Bases** là một danh sách tuyển chọn (curated list) các công cụ và quy trình làm việc (workflows) dành riêng cho việc xây dựng [[Knowledge base|Cơ sở Tri thức]] Cá nhân (Personal Knowledge Bases) được hỗ trợ bởi [[Large Language Model|LLM]], theo định hướng của [[LLM Wiki Pattern by Andrej Karpathy|LLM Wiki Pattern]].
 
 Quy trình chuẩn được hệ thống hóa qua danh sách này bao gồm: **Ingest → Compile → Lint → View → Query → Enhance → Repeat**.
 
@@ -28,7 +28,7 @@ Các công cụ giúp chuyển đổi web, PDF, tài liệu thành định dạn
 
 ### 2. Wiki Compilation & Linting (Tổng hợp và Kiểm tra)
 - **Compilation:** `wiki-compiler`, Fabric, Khoj, Quivr, [[Mem0]] (memory layer).
-- **Linting:** `kb-lint` (tìm link hỏng, trang mồ côi, mâu thuẫn thuật ngữ), Markdownlint, Obsidian Linter, Vale.
+- **Linting:** `kb-lint` (tìm link hỏng, trang mồ côi, mâu thuẫn thuật ngữ), Markdownlint, [[Obsidian (software)|Obsidian]] Linter, Vale.
 
 ### 3. IDE & Viewers (Trình xem và chỉnh sửa)
 Nơi con người tương tác với wiki:

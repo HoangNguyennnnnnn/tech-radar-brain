@@ -1,11 +1,16 @@
 ---
-type: concept
-tags: [type/concept, domain/ai]
-aliases: [Kỹ thuật prompt, Context engineering]
-sources: ["[[Prompt_engineering|Wikipedia: Prompt engineering]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- Kỹ thuật prompt
+- Context engineering
 source_count: 1
+sources:
+- '[[Prompt_engineering|Wikipedia: Prompt engineering]]'
+status: review
+tags:
+- type/concept
+- domain/ai
+type: concept
+updated: 2026-06-22
 ---
 
 # Prompt engineering
@@ -15,7 +20,7 @@ muốn. Khái niệm họ hàng: **context engineering** — quản lý ngữ c�
 instruction, metadata, tool/API, token).
 
 ## Vai trò trong dự án
-Mọi lời gọi LLM ở đây đi qua **prompt cố định** (ingest, [[Tool — Truy hồi (Search, Query, Ask)|ask]]).
+Mọi lời gọi [[Large Language Model|LLM]] ở đây đi qua **prompt cố định** (ingest, [[Tool — Truy hồi (Search, Query, Ask)|ask]]).
 Coverage gate, WiCER probe, persona... đều là context/prompt engineering để LLM **bám nguồn, không
 bịa** (xem [[Tool — Lint & Hygiene]]).
 

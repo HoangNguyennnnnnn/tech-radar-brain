@@ -19,7 +19,7 @@ updated: '2026-06-22'
 - [[Modular RAG]] — LEGO-like modules, 6 flow patterns (Linear, Conditional, Branching, Looping, Tuning).
 
 ## Biến thể chuyên biệt
-- [[Self-RAG]] — LLM tự quyết định khi nào retrieve bằng reflection tokens.
+- [[Self-RAG]] — [[Large Language Model|LLM]] tự quyết định khi nào retrieve bằng reflection tokens.
 - [[FLARE]] — Lặp có điều kiện: token xác suất thấp → trigger retrieval.
 - [[Corrective RAG]] — Tự sửa lỗi retrieval: score thấp → tìm web bổ sung.
 - [[GraphRAG]] — [[Knowledge Graph]] + RAG cho câu hỏi multi-hop.

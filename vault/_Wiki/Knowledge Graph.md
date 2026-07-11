@@ -29,7 +29,7 @@ chính nó cũng là một dạng knowledge graph nhẹ (note = node, wikilink =
 
 ## Cập nhật [2026-06-21]
 
-Cập nhật: Mặc dù dự án đã gỡ bỏ Neo4j/GraphDB cồng kềnh, nhưng ở dưới nền (VaultFS Local), hệ thống vẫn đang sử dụng SQLite để cache vector và index đồ thị siêu nhẹ. Khẳng định: Obsidian + SQLite là combo chuẩn cho $0 hạ tầng.
+Cập nhật: Mặc dù dự án đã gỡ bỏ Neo4j/GraphDB cồng kềnh, nhưng ở dưới nền (VaultFS Local), hệ thống vẫn đang sử dụng SQLite để cache vector và index đồ thị siêu nhẹ. Khẳng định: [[Obsidian (software)|Obsidian]] + SQLite là combo chuẩn cho $0 hạ tầng.
 
 ## Liên quan
 - [[Awesome LLM Knowledge Bases]]

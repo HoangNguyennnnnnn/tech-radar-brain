@@ -62,10 +62,17 @@ def main() -> None:
     idx = {t: i for i, t in enumerate(titles)}
     print(f"  {len(questions)} câu · {len(titles)} tài liệu (corpus)")
 
+    def embed_chunked(texts: list[str], size: int = 64) -> list[list[float]]:
+        # embed theo lô nhỏ — corpus ~1000 doc dồn 1 call làm onnxruntime xin ~3GB buffer → OOM
+        out: list[list[float]] = []
+        for i in range(0, len(texts), size):
+            out.extend(embeddings.embed(texts[i : i + size]))
+        return out
+
     print("Embed corpus + câu hỏi (local fastembed)…")
-    cvec = np.asarray(embeddings.embed([corpus[t] for t in titles]), dtype=np.float32)
+    cvec = np.asarray(embed_chunked([corpus[t] for t in titles]), dtype=np.float32)
     cvec /= np.clip(np.linalg.norm(cvec, axis=1, keepdims=True), 1e-9, None)
-    qvec = np.asarray(embeddings.embed(questions), dtype=np.float32)
+    qvec = np.asarray(embed_chunked(questions), dtype=np.float32)
     qvec /= np.clip(np.linalg.norm(qvec, axis=1, keepdims=True), 1e-9, None)
 
     clean_pool = np.array(sorted({idx[t] for sup in supporting_of for t in sup if t in idx}))

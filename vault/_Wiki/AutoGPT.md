@@ -24,7 +24,7 @@ AutoGPT và hệ thống của chúng ta đều hướng tới tự động hóa
 | Tiêu chí | AutoGPT Platform | Second Brain (kèm [[Hermes Agent]]) |
 |---|---|---|
 | **Trải nghiệm** | Hướng tới Giao diện Kéo-thả (Visual Builder), phù hợp với người dùng thích xây luồng (pipeline) kiểu Zapier/Make. | Hướng tới "Code & Markdown-first". Mọi thứ nằm trong thư mục Vault của bạn, AI chạy ngầm và giao tiếp qua text. |
-| **Bản chất** | Một nền tảng tập trung (Platform) cài qua Docker, có Frontend/Backend phức tạp. | Phi tập trung, nhẹ nhàng. Dùng Obsidian làm Frontend, GitHub Actions làm Backend. |
+| **Bản chất** | Một nền tảng tập trung (Platform) cài qua Docker, có Frontend/Backend phức tạp. | Phi tập trung, nhẹ nhàng. Dùng [[Obsidian (software)|Obsidian]] làm Frontend, GitHub Actions làm Backend. |
 | **Thế mạnh** | Cực mạnh trong việc chạy các "dây chuyền" sản xuất nội dung (ví dụ: cào Youtube -> cắt video -> đăng TikTok). | Cực mạnh trong việc Quản trị Tri thức ([[Personal Knowledge Management]]), tự tư duy, phân tích sâu và ghi chép. |
 
 ## Ứng dụng thực tiễn

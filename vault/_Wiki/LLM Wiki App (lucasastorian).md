@@ -18,7 +18,7 @@ updated: '2026-06-21'
 ## Đặc điểm nổi bật
 - **Kiến trúc 3 tỷ lệ (Three scales):**
   - *Cá nhân*: Một Wikipedia cá nhân tự động cập nhật những gì bạn đã đọc.
-  - *Cho AI*: Lớp ngữ cảnh để LLM áp dụng các mental models của riêng bạn khi làm việc cùng.
+  - *Cho AI*: Lớp ngữ cảnh để [[Large Language Model|LLM]] áp dụng các mental models của riêng bạn khi làm việc cùng.
   - *Cho tổ chức*: Xây dựng lớp kiến thức doanh nghiệp (institutional memory) tự duy trì.
   
 - **Tự bảo trì (Self-maintaining) qua Claude Routine:**

@@ -1,10 +1,12 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: 2026-06-21
 ---
 
 # Tool — Truy hồi (Search, Query, Ask)
@@ -21,7 +23,7 @@ cosine (nghĩa)  : _page_vectors() (cache .embcache.json, chỉ embed trang mớ
 chuẩn hoá min-max từng vế → trộn 0.5/0.5 → top-k
 fallback: model lỗi/offline → BM25-only (không sập)
 ```
-> Vì sao đủ: ở quy mô vừa (vài trăm–nghìn trang), BM25+cosine cho recall tốt mà **0 Neo4j, 0 vector DB**.
+> Vì sao đủ: ở quy mô vừa (vài trăm–nghìn trang), BM25+[[Cosine similarity|cosine]] cho recall tốt mà **0 Neo4j, 0 vector DB**.
 
 ## 2. Query (`query_context`) — index-first
 1. Đọc `index.md`, khớp từ khoá với dòng catalog (mỗi dòng "- wikilink — summary") → ưu tiên.
@@ -34,7 +36,7 @@ fallback: model lỗi/offline → BM25-only (không sập)
 - **Coverage gate**: prompt dặn *trang `unsourced`/`⚠️CHƯA KIỂM CHỨNG` CHỈ tham khảo, không làm
   căn cứ chắc chắn* → chống tin trang lửng (xem [[Tool — Lint & Hygiene]]).
 - Trả lời **kèm trích nguồn** (tên trang). Thiếu thông tin → nói rõ, KHÔNG bịa.
-- Fallback: LLM lỗi/không cấu hình → trả thẳng `pages`.
+- Fallback: [[Large Language Model|LLM]] lỗi/không cấu hình → trả thẳng `pages`.
 
 ## Cache embedding
 - Wiki search dùng `.embcache.json`; auto-link (`linking.py`) dùng `.linkcache.json` — **tách riêng**

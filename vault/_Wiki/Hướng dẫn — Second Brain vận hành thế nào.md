@@ -1,17 +1,19 @@
 ---
-type: guide
-tags: [type/guide, domain/pkm]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/pkm
+type: guide
+updated: 2026-06-21
 ---
 
 # Hướng dẫn — Second Brain vận hành thế nào
 
 > [!abstract] Tóm tắt 1 câu
 > "Bộ não thứ hai" **biên dịch kiến thức MỘT LẦN** vào wiki markdown liên kết chéo (pattern
-> LLM-Wiki của Karpathy), rồi giữ luôn cập nhật — thay vì RAG tra-cứu-lại mỗi lần hỏi.
+> [[Large Language Model|LLM]]-Wiki của Karpathy), rồi giữ luôn cập nhật — thay vì RAG tra-cứu-lại mỗi lần hỏi.
 
 ## Triết lý: khác RAG ở đâu?
 - **RAG**: mỗi câu hỏi → lục lại tài liệu thô từ đầu → tốn token, dễ ảo giác.
@@ -33,7 +35,7 @@ sources: []
 
 ## Memory Evolution v4.0 (điểm mạnh mới — theo [[A-MEM (Agentic Memory)]] + [[Mem0]])
 Bộ não **không chỉ thêm trang**, mà **tiến hoá** như trí nhớ thật:
-- **ADD / UPDATE / NOOP**: khái niệm đã có trang → *cập nhật* thay vì tạo trùng (Mem0).
+- **ADD / UPDATE / NOOP**: khái niệm đã có trang → *cập nhật* thay vì tạo trùng ([[Mem0]]).
 - **Merge an toàn**: thông tin mới **bổ sung** vào trang cũ, KHÔNG ghi đè → không mất fact.
 - **Supersede**: claim cũ SAI → đưa vào `## Đã thay thế (lịch sử)` (gạch ngang), không xoá.
 - **Xung đột thông tin**: khi trái nhau → AI gắn callout cảnh báo (`[!warning]`) để **bạn duyệt**,

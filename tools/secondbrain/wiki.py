@@ -991,14 +991,27 @@ def _src_hash(src: Note) -> str:
 _PAGE_RE = re.compile(r"^===\s*PAGE:\s*(.+?)\s*===\s*$", re.MULTILINE)
 
 
-def _compile_prompt(src: Note, existing_titles: list[str], pinned: list[str]) -> str:
-    """Phân rã 1 nguồn → nhiều trang wiki liên kết chéo; link grounded tới trang đã có."""
+def _compile_prompt(
+    src: Note, existing_titles: list[str], pinned: list[str],
+    constraints: list[str] | None = None,
+) -> str:
+    """Phân rã 1 nguồn → nhiều trang wiki liên kết chéo; link grounded tới trang đã có.
+
+    `constraints`: luật từ Error Book (lỗi lặp trước) → nhét vào prompt để LLM tránh lặp
+    (constraint injection, evolvability — LLM-Wiki SOTA arXiv 2605.25480).
+    """
     avail = ", ".join(f"[[{t}]]" for t in sorted(existing_titles)) or "(chưa có trang nào)"
     pin_block = ""
     if pinned:
         pin_block = (
             "\n# BẮT BUỘC giữ các fact sau (nguồn có, đừng bỏ sót):\n"
             + "\n".join(f"- {f}" for f in pinned) + "\n"
+        )
+    con_block = ""
+    if constraints:
+        con_block = (
+            "\n# LUẬT TRÁNH LỖI (rút từ lỗi đã gặp — TUÂN THỦ nghiêm):\n"
+            + "\n".join(f"- {c}" for c in constraints) + "\n"
         )
     return (
         "Bạn là người bảo trì wiki theo pattern LLM-Wiki (Karpathy). Đọc NGUỒN và PHÂN RÃ "
@@ -1011,7 +1024,7 @@ def _compile_prompt(src: Note, existing_titles: list[str], pinned: list[str]) ->
         "- Nối các trang bằng [[Tên trang]] (trang mới lẫn trang ĐÃ CÓ khi liên quan), "
         "ưu tiên 2 chiều.\n"
         f"\n# Trang ĐÃ CÓ (chỉ dùng đúng tên này khi link trang cũ):\n{avail}\n"
-        f"{pin_block}"
+        f"{pin_block}{con_block}"
         f"\n# NGUỒN: {src.title}\n{src.body[:_SRC_LIMIT]}\n\n"
         "TRẢ VỀ đúng format, mỗi trang một khối (KHÔNG frontmatter, KHÔNG thêm gì ngoài khối):\n"
         "=== PAGE: <Tên trang> ===\n<body markdown có [[link]]>\n"
@@ -1034,12 +1047,16 @@ def _parse_pages(raw: str, fallback_title: str) -> list[tuple[str, str]]:
 
 
 def _synthesize(
-    src: Note, existing_titles: list[str], pinned: list[str], fallback: str
+    src: Note, existing_titles: list[str], pinned: list[str], fallback: str,
+    constraints: list[str] | None = None,
 ) -> list[tuple[str, str]]:
     from . import llm
 
     return _parse_pages(
-        llm.complete(_compile_prompt(src, existing_titles, pinned), task="compile"), fallback
+        llm.complete(
+            _compile_prompt(src, existing_titles, pinned, constraints), task="compile"
+        ),
+        fallback,
     )
 
 
@@ -1080,11 +1097,12 @@ def _diagnose_lost(src: Note, page_body: str, question: str) -> list[str]:
 
 
 def _synthesize_verified(
-    src: Note, existing_titles: list[str], fallback: str, max_iter: int = 2
+    src: Note, existing_titles: list[str], fallback: str, max_iter: int = 2,
+    constraints: list[str] | None = None,
 ) -> tuple[list[tuple[str, str]], dict]:
     """WiCER trên tập đa-trang: probe→chấm (toàn bộ trang)→pin fact mất→tổng hợp lại (≤2 vòng)."""
     pinned: list[str] = []
-    pages = _synthesize(src, existing_titles, pinned, fallback)
+    pages = _synthesize(src, existing_titles, pinned, fallback, constraints)
     probe = _probe_question(src)
     iters, scores = 0, []
     for _ in range(max_iter):
@@ -1097,7 +1115,7 @@ def _synthesize_verified(
         if not lost:
             break
         pinned.extend(f for f in lost if f not in pinned)
-        pages = _synthesize(src, existing_titles, pinned, fallback)
+        pages = _synthesize(src, existing_titles, pinned, fallback, constraints)
         iters += 1
     return pages, {"probe": probe, "iters": iters, "pinned": pinned, "scores": scores}
 
@@ -1167,12 +1185,21 @@ def ingest(
         return {"action": "skipped", "source": src.title, "pages": []}
 
     existing_titles = [p.title for p in iter_wiki_pages(vault)]
+    # Error Book: nhét luật (lỗi lặp trước) vào compile prompt → LLM tránh lặp (evolvability).
+    from . import errorbook
+
+    try:
+        constraints = errorbook.open_constraints(vault)
+    except Exception:  # noqa: BLE001 — sổ lỗi hỏng/thiếu → bỏ qua, không chặn ingest
+        constraints = []
     vinfo: dict | None = None
     try:
         if verify:
-            pages, vinfo = _synthesize_verified(src, existing_titles, fallback)
+            pages, vinfo = _synthesize_verified(
+                src, existing_titles, fallback, constraints=constraints
+            )
         else:
-            pages = _synthesize(src, existing_titles, [], fallback)
+            pages = _synthesize(src, existing_titles, [], fallback, constraints)
     except Exception as e:  # noqa: BLE001
         return {"action": "failed", "error": str(e), "source": src.title}
     if not pages:

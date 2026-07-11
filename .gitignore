@@ -44,6 +44,7 @@ dist/
 **/.embcache.json
 **/.linkcache.json
 **/.ingest_ledger.json
+**/.error_book.jsonl
 
 # ── Obsidian: giữ cấu hình chung, BỎ state máy + DỮ LIỆU NHẠY CẢM ────
 vault/.obsidian/workspace*.json

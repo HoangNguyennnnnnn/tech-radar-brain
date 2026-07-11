@@ -584,6 +584,36 @@ def wiki_lint(
     wiki.log_event(vault, "lint", f"{rep.total_pages} trang", detail)
 
 
+@wiki_app.command("errorbook")
+def wiki_errorbook(
+    fix: bool = typer.Option(False, "--fix", help="Layer-1 tự sửa (rebuild index) + đóng lỗi hết"),
+    out: str = typer.Option("", "--out", help="Ghi báo cáo markdown ra file"),
+) -> None:
+    """Error Book (LLM-Wiki SOTA): giữ sổ lỗi bền + luật INJECT vào ingest → LLM ngừng lặp lỗi.
+
+    Vòng discover→constrain→inject→verify→close. Lõi 0 LLM. Luật lỗi mở tự nhét vào compile
+    prompt mỗi lần `sb wiki ingest`. `--fix`: Layer-1 an toàn (rebuild index, không xoá dangling).
+    """
+    from . import errorbook
+
+    vault = get_settings().vault_path
+    stat = errorbook.discover(vault)
+    if fix:
+        res = errorbook.autofix(vault)
+        console.print(f"[green]✓ Layer-1: reindex + đóng {res['closed']} lỗi.[/]")
+    console.print(
+        f"[cyan]Error Book:[/] {stat['open']} lỗi mở / {stat['total']} tổng "
+        f"(+{stat['new']} mới) · {len(errorbook.open_constraints(vault))} luật đang inject."
+    )
+    text = errorbook.report(vault)
+    console.print(text)
+    if out:
+        p = Path(out)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(text, encoding="utf-8")
+        console.print(f"[green]✓ Báo cáo → {out}[/]")
+
+
 @wiki_app.command("autolink")
 def wiki_autolink(
     apply: bool = typer.Option(

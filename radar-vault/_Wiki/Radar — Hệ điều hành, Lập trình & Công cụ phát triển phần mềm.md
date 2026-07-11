@@ -1,5 +1,5 @@
 ---
-source_count: 20
+source_count: 31
 status: draft
 tags:
 - type/radar
@@ -7,27 +7,37 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-06'
+updated: '2026-07-11'
 ---
 
 # Hệ điều hành, Lập trình & Công cụ phát triển phần mềm
 
-> 🔬 Nghiên cứu · 20 nguồn · 🗓 🔄 Cập nhật 2026-07-06
+> 🔬 Nghiên cứu · 31 nguồn · 🗓 🔄 Cập nhật 2026-07-11
 
 ## Điểm chính
 
-- Lỗi phân cụm token suy luận (reasoning-token clustering) tại các mốc cố định trên GPT-5.5 Codex gây suy giảm hiệu năng trong các tác vụ phức tạp.
-- Phương pháp PMD (Procedural Memory Distillation) giúp LLM tự cải thiện bằng cách chuyển đổi tín hiệu liên kết giữa các tập phim thành bộ nhớ quy trình.
-- Khung nghiên cứu InfoDelphi chứng minh việc thiết lập bất đối xứng thông tin (information asymmetry) giúp cải thiện hiệu quả thảo luận của hệ thống đa tác nhân (multi-agent).
-- Giao thức BOUNDARY_SYNC đo lường hiện tượng đồng nhất hóa biểu diễn (representational coupling) khi các tác nhân LLM giao tiếp với nhau.
-- Thuật toán C3RL và chiến lược CAS giúp hiệu chuẩn độ tự tin của LLM để tối ưu hóa tài nguyên tính toán khi suy luận.
-- Hệ thống DeadPool hỗ trợ huấn luyện LLM quy mô lớn không gián đoạn nhờ cơ chế thay thế nóng (hot-swapping) nút lỗi với chi phí sao lưu bằng không.
+- Mô hình **GPT-5.6 Sol Ultra** tạo ra chứng minh toán học cho Giả thuyết Phủ kép Chu trình (Cycle Double Cover Conjecture).
+- Chưng cất tri thức (Distillation) mô hình lý luận 8B (DeepSeek-R1:8B) sang mô hình on-device nhỏ dưới 1B (Qwen3-0.6B) giúp cải thiện đáng kể chất lượng tóm tắt văn bản cấu trúc.
+- Nghiên cứu entropy chuỗi suy nghĩ (thinking chain entropy) trong các mô hình thị giác - ngôn ngữ (VLM) như Qwen3-VL-8B-Thinking và GLM-4.1V-9B-Thinking.
+- Đề xuất **Concretized Proposition Prompting (CPP)** giải quyết mâu thuẫn giữa khả năng lập luận cấu trúc và kiến thức thực tế (Composition-Knowledge Dichotomy) của LLM.
+- Giới thiệu **DeepPySR**, khung hồi quy biểu thức (Symbolic Regression) đa tầng giúp tìm ra các công thức toán học tường minh từ dữ liệu thực tế.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)|Hệ điều hành, Lập trình & Công cụ phát triển phần mềm — chi tiết]]
 
-## Nguồn (20)
+## Nguồn (31)
+- [[2026-07-11_radar_GPT-56_Sol_Ultra_produces_proo|GPT-5.6 Sol Ultra produces proof of the Cycle Double Cover Conjecture [pdf]]] · [link](https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf) · 📅 Fri, 10 Jul 2026 18:29:19 +0000
+- [[2026-07-11_radar_Different_Teachers_Different_C|Different Teachers, Different Capabilities: Sub-1B On-Device Distillation for Structured Text Enrichment]] · [link](https://arxiv.org/abs/2607.08268) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_When_Thinking_Hurts_Epistemic_|When Thinking Hurts: Epistemic Signals in the Reasoning Chains of Visual Language Models]] · [link](https://arxiv.org/abs/2607.08059) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_VectorizationLLM_Smart_Vectori|VectorizationLLM: Smart Vectorization Based AI Assistant]] · [link](https://arxiv.org/abs/2607.07846) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Answer_Set_Programming_Energis|Answer Set Programming Energised! End-to-End Neurosymbolic Reasoning and Learning with ASP and Energy Based Models]] · [link](https://arxiv.org/abs/2607.08136) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Architecture_Generalization_wi|Architecture Generalization with MetaNCA]] · [link](https://arxiv.org/abs/2607.07743) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_DeepPySR_--_A_Symbolic_Regress|DeepPySR -- A Symbolic Regression Framework with Dynamic Pruning, Pareto Selection, and Hierarchical Composition for Real-World Scientific Discovery]] · [link](https://arxiv.org/abs/2607.08150) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Explaining_Near-Zero_Hessian_E|Explaining Near-Zero Hessian Eigenvalues Through Approximate Symmetries in Neural Networks]] · [link](https://arxiv.org/abs/2607.07845) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_A_law_of_robustness_for_two-la|A law of robustness for two-layer neural networks with arbitrary weights]] · [link](https://arxiv.org/abs/2607.07778) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Concretized_Proposition_Prompt|Concretized Proposition Prompting Resolves Composition-Knowledge Dichotomy in Large Language Models]] · [link](https://arxiv.org/abs/2607.08018) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_When_Does_Continual_Learning_R|When Does Continual Learning Require Learning]] · [link](https://arxiv.org/abs/2607.07847) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-05_radar_GPT-55_Codex_reasoning-token_c|GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance]] · [link](https://github.com/openai/codex/issues/30364) · 📅 Sat, 04 Jul 2026 21:51:09 +0000
 - [[2026-07-04_radar_Verifiable_Knowledge_Expansion|Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis]] · [link](https://arxiv.org/abs/2607.01773) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_X-LogSMask_Expand_Transformer_|X-LogSMask: Expand Transformer for Graph-Structured Data]] · [link](https://arxiv.org/abs/2607.01553) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
@@ -50,6 +60,6 @@ updated: '2026-07-06'
 - [[2026-07-01_radar_No_more_Java_refills_for_Intel|No more Java refills for Intel Macs after JDK 27, says Oracle]] · [link](https://www.theregister.com/software/2026/06/30/no-more-java-refills-for-intel-macs-after-jdk-27-says-oracle/5263667) · 📅 Tue, 30 Jun 2026 12:00:00 +0200
 
 ## Liên quan
-- [[Radar — Phát triển Phần mềm và Lập trình Đồ họa (chi tiết)]]
-- [[Radar — Phát triển Phần mềm và Lập trình Đồ họa]]
-- [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết)]]
+- [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn]]
+- [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl (chi tiết)]]
+- [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]]

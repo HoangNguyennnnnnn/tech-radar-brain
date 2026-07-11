@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-06-30'
+updated: '2026-07-11'
 ---
 
 # Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization
@@ -29,6 +29,7 @@ updated: '2026-06-30'
 - [[2026-06-30_radar_Arena_the_AI_leaderboard_every|Arena, the AI leaderboard everyone uses, is now a $100M business]] · [link](https://techcrunch.com/2026/06/29/arena-the-ai-leaderboard-everyone-uses-is-now-a-100m-business/) · 📅 Mon, 29 Jun 2026 17:39:17 +0000
 
 ## Liên quan
+- [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]
 - [[Radar — Chính sách và Quản lý AI (chi tiết)]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]]
 - [[Radar — Chính sách và Quản lý AI]]

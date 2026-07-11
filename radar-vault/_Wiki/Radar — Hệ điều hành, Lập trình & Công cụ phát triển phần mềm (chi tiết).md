@@ -1,22 +1,16 @@
 ---
-source_count: 20
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-detail
 type: note
-updated: '2026-07-06'
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-07-11
+status: draft
+source_count: 31
 ---
 
 # Hệ điều hành, Lập trình & Công cụ phát triển phần mềm — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm]] · 20 nguồn · 🗓 2026-07-06
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm]] · 31 nguồn · 🗓 2026-07-11
 
 ## Tổng hợp đầy đủ
-
-Dưới đây là bản tổng hợp tin công nghệ đã được tích hợp thông tin mới:
 
 # TỔNG HỢP TIN CÔNG NGHỆ
 
@@ -37,14 +31,34 @@ Dưới đây là bản tổng hợp tin công nghệ đã được tích hợp 
 - **Đo lường sự hội tụ ý kiến (BOUNDARY_SYNC)**: Nghiên cứu giới thiệu BOUNDARY_SYNC để đo lường Hệ số khuếch đại liên kết (CAF). Thử nghiệm trên GPT-4o cho thấy giao tiếp bằng văn bản gây ra sự đồng nhất hóa mạnh mẽ (CAF = 0.803), trong khi giao tiếp bằng hình ảnh cũng có tác động tương tự. Quy mô nhóm lớn (K=5) thúc đẩy sự đồng nhất, trong khi nhóm nhỏ (K=3) có xu hướng tạo ra sự đa dạng hóa ý kiến.
 - **Hiệu chuẩn độ tự tin (C3RL & CAS)**: Thuật toán C3RL tích hợp phần thưởng độ chính xác, hiệu chuẩn và tham chiếu tập dữ liệu để giúp LLM thể hiện độ tự tin khớp với độ chính xác thực tế, giảm thiểu ảo tưởng (hallucination). Chiến lược CAS sau đó sử dụng mức độ tự tin này để phân bổ tài nguyên tính toán động trong quá trình suy luận (test-time scaling), giúp tiết kiệm ngân sách tính toán.
 - **Phục hồi danh mục dữ liệu huấn luyện (WARP)**: Khung WARP cho phép khôi phục tỷ lệ phân bổ các nguồn dữ liệu huấn luyện (domain mixture weights) của một mô hình đã tinh chỉnh (fine-tuned) trực tiếp từ trọng số được công bố của nó, thông qua việc nội suy giữa mô hình gốc và mô hình tinh chỉnh để tạo ra các điểm kiểm soát giả lập.
+- **Chưng cất mô hình dưới 1B**: Nghiên cứu chứng minh việc chưng cất từ giáo viên có khả năng lý luận (DeepSeek-R1:8B) sang học sinh Qwen3-0.6B giúp khôi phục 58% khoảng cách chất lượng tóm tắt so với mô hình gốc, chạy chỉ mất 0,8 giây/bài viết so với 39 giây của mô hình lớn. Nghiên cứu chỉ ra sự cải thiện này đến từ bản chất lý luận của mô hình giáo viên chứ không chỉ do quy mô.
+- **Entropy trong chuỗi suy nghĩ của VLM**: Nghiên cứu hành vi entropy câu trả lời trên các mẫu đối nghịch POPE cho thấy entropy của chuỗi suy nghĩ (chain entropy) là chỉ dấu dự báo độ chính xác đáng tin cậy hơn entropy của token câu trả lời thông thường. Qwen3-VL-8B-Thinking bị sụp đổ entropy câu trả lời hoàn toàn (AUROC = 0,492) trong khi GLM-4.1V-9B-Thinking thì không (0,716).
+- **Hồi quy biểu thức DeepPySR**: Khác với các mô hình hộp đen như SHAP hay LIME, DeepPySR tìm ra các phương trình toán học "hộp kính" có thể giải thích trực tiếp. Khung này tích hợp cơ chế cắt tỉa biến động, tiêu chí lựa chọn Pareto loại bỏ đánh đổi giữa độ chính xác và độ phức tạp, vượt trội hơn PySR trên các benchmark vật lý Feynman và y sinh.
 - **Các nghiên cứu lý thuyết và kiến trúc khác**: 
     - Cuốn sách "From Approximation to Emergence: A Theory of Deep Learning" cung cấp một bản đồ lý thuyết toán học toàn diện về học sâu hiện đại, từ tối ưu hóa, tổng quát hóa đến các cơ chế hiện đại như scaling laws, in-context learning và sự trỗi dậy (emergence).
     - Nghiên cứu X-LogSMask giới thiệu mặt nạ cấu trúc logarithmic giúp nhúng trực tiếp cấu trúc liên kết đồ thị vào attention logits của Graph Transformers, đạt hiệu năng vượt trội trên 13/20 bài kiểm thử.
     - Nghiên cứu về đầu phân kỳ lồi neural nhận biết vai trò (role-aware neural convex divergence head) hỗ trợ học biểu diễn bất đối xứng cho các quan hệ có hướng (như phân cấp bản thể luận, liên kết trích dẫn).
     - Khung SemHash-LLM kết hợp băm chiếu ngữ nghĩa, MinHash trọng số chú ý và phân xử bằng LLM để tối ưu hóa việc loại bỏ tài liệu trùng lặp quy mô lớn với chi phí xác thực dưới 1%.
     - Nghiên cứu về FCA (Formal Concept Analysis) kết hợp SLM tăng cường truy xuất để xây dựng và mở rộng bản thể luận một cách có thể kiểm chứng.
+    - **ConOrd**: Khung học tương phản cho hồi quy thứ tự (ordinal regression) ứng dụng trong ước tính tuổi khuôn mặt và đánh giá chất lượng hình ảnh/video.
+    - **MetaNCA**: Khung tự tổ chức trọng số mạng thần kinh nhân tạo (MLP, CNN, ResNet) thông qua các quy luật cục bộ được học bởi Weight Transformer mà không cần lan truyền ngược (backpropagation).
+    - **Định luật về tính bền vững (Law of robustness)**: Chứng minh giả thuyết của Bubeck, Li và Nagaraj về hằng số Lipschitz tối thiểu đối với mạng thần kinh hai lớp có trọng số tùy ý (bao gồm mạng ReLU) khi khớp dữ liệu nhiễu.
+    - **VectorizationLLM**: Trợ lý AI dựa trên LLM mã nguồn mở của Google kết hợp RAG để hướng dẫn sinh viên học lập trình vector hóa và phân tích Fourier trong MATLAB tại NYIT.
+    - **Học liên tục (Continual Learning)**: Nghiên cứu phân rã sự thay đổi của thế giới theo không gian (tên miền mới) và thời gian (trôi lệch dữ liệu), so sánh các phương pháp từ prompt-based, SFT, học tăng cường (GRPO) đến nén ngữ cảnh.
+    - **Neurosymbolic Reasoning**: Tích hợp lập trình tập câu trả lời (ASP) với mô hình dựa trên năng lượng (Energy Based Models) cho phép tối ưu hóa liên tục trong không gian ẩn mà vẫn tuân thủ các ràng buộc logic cứng.
 
-## Nguồn (20)
+## Nguồn (31)
+- [[2026-07-11_radar_GPT-56_Sol_Ultra_produces_proo|GPT-5.6 Sol Ultra produces proof of the Cycle Double Cover Conjecture [pdf]]] · [link](https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf) · 📅 Fri, 10 Jul 2026 18:29:19 +0000
+- [[2026-07-11_radar_Different_Teachers_Different_C|Different Teachers, Different Capabilities: Sub-1B On-Device Distillation for Structured Text Enrichment]] · [link](https://arxiv.org/abs/2607.08268) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_When_Thinking_Hurts_Epistemic_|When Thinking Hurts: Epistemic Signals in the Reasoning Chains of Visual Language Models]] · [link](https://arxiv.org/abs/2607.08059) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_VectorizationLLM_Smart_Vectori|VectorizationLLM: Smart Vectorization Based AI Assistant]] · [link](https://arxiv.org/abs/2607.07846) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Answer_Set_Programming_Energis|Answer Set Programming Energised! End-to-End Neurosymbolic Reasoning and Learning with ASP and Energy Based Models]] · [link](https://arxiv.org/abs/2607.08136) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Architecture_Generalization_wi|Architecture Generalization with MetaNCA]] · [link](https://arxiv.org/abs/2607.07743) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_DeepPySR_--_A_Symbolic_Regress|DeepPySR -- A Symbolic Regression Framework with Dynamic Pruning, Pareto Selection, and Hierarchical Composition for Real-World Scientific Discovery]] · [link](https://arxiv.org/abs/2607.08150) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Explaining_Near-Zero_Hessian_E|Explaining Near-Zero Hessian Eigenvalues Through Approximate Symmetries in Neural Networks]] · [link](https://arxiv.org/abs/2607.07845) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_A_law_of_robustness_for_two-la|A law of robustness for two-layer neural networks with arbitrary weights]] · [link](https://arxiv.org/abs/2607.07778) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Concretized_Proposition_Prompt|Concretized Proposition Prompting Resolves Composition-Knowledge Dichotomy in Large Language Models]] · [link](https://arxiv.org/abs/2607.08018) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_When_Does_Continual_Learning_R|When Does Continual Learning Require Learning]] · [link](https://arxiv.org/abs/2607.07847) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-05_radar_GPT-55_Codex_reasoning-token_c|GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance]] · [link](https://github.com/openai/codex/issues/30364) · 📅 Sat, 04 Jul 2026 21:51:09 +0000
 - [[2026-07-04_radar_Verifiable_Knowledge_Expansion|Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis]] · [link](https://arxiv.org/abs/2607.01773) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_X-LogSMask_Expand_Transformer_|X-LogSMask: Expand Transformer for Graph-Structured Data]] · [link](https://arxiv.org/abs/2607.01553) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
@@ -65,6 +79,3 @@ Dưới đây là bản tổng hợp tin công nghệ đã được tích hợp 
 - [[2026-07-01_radar_Former_Microsoft_engineer_shri|Former Microsoft engineer shrinks Notepad down to size]] · [link](https://www.theregister.com/os-platforms/2026/06/30/former-microsoft-engineer-shrinks-notepad-down-to-size/5264319) · 📅 Tue, 30 Jun 2026 14:14:00 +0200
 - [[2026-07-01_radar_Raspberry_Pi_OS_gets_a_new_ker|Raspberry Pi OS gets a new kernel but apparently not a new version number]] · [link](https://www.theregister.com/os-platforms/2026/06/30/raspberry-pi-os-gets-a-new-kernel-but-apparently-not-a-new-version-number/5263609) · 📅 Tue, 30 Jun 2026 12:45:00 +0200
 - [[2026-07-01_radar_No_more_Java_refills_for_Intel|No more Java refills for Intel Macs after JDK 27, says Oracle]] · [link](https://www.theregister.com/software/2026/06/30/no-more-java-refills-for-intel-macs-after-jdk-27-says-oracle/5263667) · 📅 Tue, 30 Jun 2026 12:00:00 +0200
-
-## Liên quan
-- [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]

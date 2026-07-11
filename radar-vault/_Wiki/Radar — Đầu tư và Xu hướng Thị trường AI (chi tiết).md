@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-06'
+updated: '2026-07-11'
 ---
 
 # Đầu tư và Xu hướng Thị trường AI — Chi tiết
@@ -28,4 +28,5 @@ Về câu hỏi liệu có bong bóng hạ tầng AI hay không, Chang Xu nhận
 - [[2026-06-24_radar_How_to_invest_when_everything_|How to invest when everything is moving too fast]] · [link](https://techcrunch.com/2026/06/23/how-to-invest-when-everything-is-moving-too-fast/) · 📅 Wed, 24 Jun 2026 06:26:11 +0000
 
 ## Liên quan
+- [[Radar — Thị trường IPO và Xu hướng Đầu tư Công nghệ]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]

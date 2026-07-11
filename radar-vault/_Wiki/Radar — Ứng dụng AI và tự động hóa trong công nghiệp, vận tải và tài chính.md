@@ -1,5 +1,5 @@
 ---
-source_count: 8
+source_count: 13
 status: draft
 tags:
 - type/radar
@@ -7,26 +7,31 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-09'
+updated: '2026-07-11'
 ---
 
 # Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính
 
-> 📄 Thông tin · 8 nguồn · 🗓 🆕 Mới 2026-07-08
+> 📄 Thông tin · 13 nguồn · 🗓 🔄 Cập nhật 2026-07-10
 
 ## Điểm chính
 
-- Hơn 100 xe địa hình tự hành (ATV) của Forterra (Mỹ) đã được triển khai thực chiến tại chiến trường Ukraine trong 9 tháng qua.
-- Startup Bidbus gọi vốn thành công 15 triệu USD Series A cho nền tảng đấu giá xe đã qua sử dụng trực tuyến dành cho các đại lý.
-- NVIDIA giới thiệu CPU Vera giúp tăng tốc độ xử lý của các nhà máy AI (AI Factory) đối với các tác vụ đa bước của hệ thống tác tử.
-- Đề xuất QuantFlow kết hợp mô hình Mamba và học liên kết (Federated Learning) để dự báo chuỗi thời gian bảo mật thông tin.
-- Ứng dụng thuật toán phân cụm K-Means++ để phát hiện các hành vi thao túng thị trường chứng khoán (spoofing, insider trading) từ 1 triệu giao dịch.
+- Dự báo chi phí hạ tầng AI năm 2026 đạt 1,5 nghìn tỷ USD; ngành công nghiệp cần tạo ra 3 nghìn tỷ USD doanh thu để bù đắp.
+- Nvidia đối mặt với áp lực thị trường khi cổ phiếu giảm 15% từ đỉnh; Micron (bộ nhớ DRAM) trở thành điểm nóng đầu tư mới.
+- Startup AI Gradium (Pháp) gọi vốn 100 triệu USD, Nvidia tham gia đầu tư.
+- Startup Lyzr dùng chính AI agent của mình để gọi vốn 100 triệu USD thành công.
+- Temasek (Singapore) dự kiến tăng tỷ trọng đầu tư vào AI từ 6% lên 15% vào năm 2031.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính (chi tiết)|Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính — chi tiết]]
 
-## Nguồn (8)
+## Nguồn (13)
+- [[2026-07-10_radar_An_AI_agent_startup_just_let_i|An AI agent startup just let its agent run its $100M fundraise]] · [link](https://techcrunch.com/2026/07/09/an-ai-agent-startup-just-let-its-agent-run-its-100-million-fundraise/) · 📅 Thu, 09 Jul 2026 22:08:58 +0000
+- [[2026-07-10_radar_Can_AI_answer_the_3_trillion_q|Can AI answer the $3 trillion question?]] · [link](https://techcrunch.com/2026/07/09/can-ai-answer-the-3-trillion-question/) · 📅 Thu, 09 Jul 2026 21:47:50 +0000
+- [[2026-07-10_radar_Paris-based_AI_voice_startup_G|Paris-based AI voice startup Gradium raises $100M seed, backed by Nvidia]] · [link](https://techcrunch.com/2026/07/09/paris-based-ai-voice-startup-gradium-raises-100m-seed-backed-by-nvidia/) · 📅 Thu, 09 Jul 2026 18:34:35 +0000
+- [[2026-07-10_radar_Nvidia_is_a_victim_of_the_comp|Nvidia is a victim of the compute marketplace it created]] · [link](https://techcrunch.com/2026/07/09/nvidia-is-a-victim-of-the-compute-marketplace-it-created/) · 📅 Thu, 09 Jul 2026 17:06:11 +0000
+- [[2026-07-10_radar_Singaporean_sovereign_wealth_f|Singaporean sovereign wealth fund Temasek thinks AI is going to pay off]] · [link](https://www.theregister.com/ai-and-ml/2026/07/09/singaporean-sovereign-wealth-fund-temasek-thinks-ai-is-going-to-pay-off/5268953) · 📅 Thu, 09 Jul 2026 06:20:09 +0200
 - [[2026-07-08_radar_NVIDIA_Vera_CPU_Boosts_AI_Fact|NVIDIA Vera CPU Boosts AI Factory Throughput to Accelerate Agentic Workloads]] · [link](https://developer.nvidia.com/blog/nvidia-vera-cpu-boosts-ai-factory-throughput-to-accelerate-agentic-workloads/feed/) · 📅 2026-07-07T15:10:23Z
 - [[2026-07-08_radar_This_startup_pits_dealerships_|This startup pits dealerships against each other to bid on your used car]] · [link](https://techcrunch.com/2026/07/07/this-startup-is-pitting-dealerships-against-each-other-to-bid-on-your-used-car/) · 📅 Tue, 07 Jul 2026 14:00:00 +0000
 - [[2026-07-08_radar_The_first_American_autonomous_|The first American autonomous ground vehicles are fighting in Ukraine]] · [link](https://techcrunch.com/2026/07/07/the-first-american-autonomous-ground-vehicles-are-fighting-in-ukraine/) · 📅 Tue, 07 Jul 2026 09:00:00 +0000
@@ -37,8 +42,8 @@ updated: '2026-07-09'
 - [[2026-07-08_radar_Anticipatory_Reinforcement_Lea|Anticipatory Reinforcement Learning for Trajectory Tracking]] · [link](https://arxiv.org/abs/2607.03132) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]]
-- [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]
-- [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết)]]
-- [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]
+- [[Radar — Thị trường IPO và Xu hướng Đầu tư Công nghệ]]
+- [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]
+- [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật]]
+- [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-07'
+updated: '2026-07-10'
 ---
 
 # Nghiên cứu khoa học và giải mã mô hình ngôn ngữ lớn (LLM)
@@ -30,6 +30,7 @@ updated: '2026-07-07'
 - [[2026-07-05_radar_GPT-55_Codex_reasoning-token_c|GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance]] · [link](https://github.com/openai/codex/issues/30364) · 📅 Sat, 04 Jul 2026 21:51:09 +0000
 
 ## Liên quan
+- [[Radar — Nghiên cứu và Ứng dụng AI]]
 - [[Radar — AI trong Khảo cổ học và Khám phá Khoa học]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]]

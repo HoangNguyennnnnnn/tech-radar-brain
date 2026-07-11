@@ -1,18 +1,16 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-08
+updated: 2026-07-11
 status: draft
-source_count: 16
+source_count: 23
 ---
 
 # Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]] · 16 nguồn · 🗓 2026-07-08
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]] · 23 nguồn · 🗓 2026-07-11
 
 ## Tổng hợp đầy đủ
-
-# BẢN CẬP NHẬT
 
 Ứng dụng AI trong y khoa đang chuyển dịch mạnh mẽ hướng tới sự chính xác, khả năng giải thích, tính thích ứng cục bộ, tiếp cận đa phương thức và tăng cường độ tin cậy cho các quyết định lâm sàng:
 
@@ -21,10 +19,15 @@ source_count: 16
     *   Mô hình **DA-SAM3** (Dual-Adaptive SAM3) giải quyết bài toán phân vùng ảnh y tế bằng cách sử dụng một bộ định tuyến chuyên gia động (Dynamic Expert Router) kết hợp với thiết kế chuyên gia phân rã tham số (DPE), giúp giảm tải hơn 80% chi phí bộ nhớ của kiến trúc MoE (Mixture of Experts) thông thường mà vẫn giữ nguyên độ chính xác.
     *   Nghiên cứu **GRCD** (Grounded Region Change Detection) hỗ trợ các bác sĩ X-quang so sánh các cặp ảnh chụp ngực trước và sau của bệnh nhân để theo dõi tiến trình bệnh lý bằng cách mã hóa sự thay đổi theo từng vùng giải phẫu cụ thể.
     *   Nghiên cứu ở **bài 52** đề xuất một khung kỹ thuật chất lượng giúp phân loại rủi ro đăng ký ảnh CT-MRI thành ba mức Xanh/Vàng/Đỏ để đảm bảo an toàn trong xạ trị và phẫu thuật.
+    *   Khung **AR-ERIS**: Khung phân tách tham chiếu nội soi open-vocabulary dựa trên tập dữ liệu ReferEndoscopy giúp cải thiện khả năng tổng quát hóa trên cả dữ liệu nội soi mô phỏng và thực tế.
 
 *   **Kiểm chứng mô hình và xử lý dữ liệu lâm sàng:**
     *   **Kiểm chứng mô hình không nhãn:** Một nghiên cứu mới giải quyết thách thức thiếu nhãn thực tế trong ảnh chụp CT phổi bằng cách sử dụng các bản sao kỹ thuật số tổng hợp (synthetic digital twins). Nghiên cứu phát hiện ra rằng năng lực mô hình dựa trên các đặc điểm của nốt phổi ghép (donor-driven) sẽ bảo toàn khi chuyển từ môi trường tổng hợp sang thực tế, trong khi năng lực dựa trên giải phẫu xung quanh (host-driven) thì không. Phát hiện này cho phép dự đoán khả năng chuyển đổi mô hình (transferability) hoàn toàn không cần nhãn thực tế.
     *   **Khung CISM trong môi trường ICU:** Chứng minh rằng sự thiếu hụt dữ liệu đo lường (missingness) không đơn thuần là lỗi kỹ thuật mà là một tín hiệu lâm sàng quan trọng phản ánh quyết định của bác sĩ. Việc tích hợp luồng dữ liệu thiếu này vào spectrogram giúp đạt chỉ số AUROC dự đoán tử vong nội viện cao nhất (0.7225) trên cơ sở dữ liệu MIMIC-IV.
+    *   **Đánh giá lâm sàng tâm thần (MentalHospital):** Hệ thống giả lập quy trình S.O.A.P (Subjective, Objective, Assessment, Plan) sử dụng dữ liệu từ 1.193 ca bệnh hồ sơ sức khỏe điện tử (EHR) thuộc 76 rối loạn tâm thần. Công cụ đánh giá chuyên gia **MentalEval** đạt độ tương đồng 0,944 với bác sĩ, nhưng kết quả benchmark cho thấy LLM mạnh nhất vẫn kém các bác sĩ lâm sàng tới 37,28 điểm phần trăm về năng lực chuyên môn thực tế.
+    *   **Dinh dưỡng và Y tế số (OmniFood-Bench):** Được xây dựng từ tập dữ liệu MM-Food-100K để đánh giá các VLM (như gpt-5.1, gemini-3-flash). Nghiên cứu chỉ ra dù các mô hình nhận diện tên món ăn rất tốt, chúng lại thất bại thảm hại trong việc ước tính khối lượng và thường xuyên đưa ra các lời khuyên y tế sai lệch, nguy hiểm cho các bệnh lý đặc thù.
+    *   **Kiểm toán nghiên cứu Polyp đại tràng:** Cuộc kiểm toán 27 bài báo (2015-2026) vạch trần 3 lỗi hệ thống: hầu hết bỏ qua khoảng cách Hausdorff (chỉ số lâm sàng quan trọng để phát hiện polyp nhỏ/phẳng); tồn tại 5 giao thức chia dữ liệu huấn luyện/kiểm tra không tương thích trên cùng tập dữ liệu Kvasir-SEG và CVC-ClinicDB; và 26/27 bài không thực hiện kiểm định ý nghĩa thống kê cho các tuyên bố hiệu năng.
+    *   **An toàn sức khỏe tâm thần (Alignment Plausibility):** Khái niệm đề xuất quản lý an toàn LLM ở 3 cấp độ tương tự như y khoa truyền thống: quy chuẩn giá trị lâm sàng, huấn luyện nhúng giá trị, và giám sát lâm sàng liên tục để tránh hiện tượng xói mòn ranh giới và gây phụ thuộc ở người bệnh.
 
 *   **Hỗ trợ quyết định lâm sàng và sàng lọc tại vùng nghèo tài nguyên:**
     *   Khung prompt **MANANA** được phát triển để hỗ trợ các bác sĩ lâm sàng tuyến đầu tại Uganda quản lý và điều trị bệnh động kinh ở trẻ em. MANANA chuyển đổi các lỗi kê đơn ghi nhận được thành các ký ức prompt có thể kiểm toán, giúp hệ thống thích ứng với thói quen kê đơn của địa phương từ các ghi chú bệnh án phi cấu trúc. Khi kết hợp với cơ chế trung bình hóa prompt Bayes, hệ thống không chỉ cải thiện độ chính xác kê đơn thêm 4-8% mà còn tự động đưa ra tín hiệu chuyển tuyến (deferral signal) cho các trường hợp có độ bất định cao để bác sĩ chuyên khoa thần kinh xử lý.
@@ -32,8 +35,16 @@ source_count: 16
 
 *   **Dự đoán và theo dõi bệnh lý chuyên sâu:**
     *   Các mô hình học máy giải thích được (**SVR, Elastic Net, Random Forest, XGBoost**) đã được huấn luyện thành công trên dữ liệu của 28 người tham gia để dự đoán mức độ nghiêm trọng của bệnh Parkinson (thang MDS-UPDRS Part III) từ các đặc trưng hình ảnh QSM MRI và fMRI, đạt tỷ lệ dự đoán chính xác trong phạm vi sai số +/-5 điểm lên tới 75%.
+    *   **Phát hiện tự kỷ (ASD):** Nghiên cứu trên tập dữ liệu SSBD cho thấy mô hình GRU và LSTM đạt độ chính xác lần lượt 98,75% và 97,5% trong việc phát hiện hành vi tự kích thích ở trẻ tự kỷ khi lấy mẫu ở khoảng cách 15 khung hình.
 
-## Nguồn (16)
+## Nguồn (23)
+- [[2026-07-11_radar_MentalHospital_A_Virtual_Envir|MentalHospital: A Virtual Environment for Evaluating Psychiatric Clinical Encounters]] · [link](https://arxiv.org/abs/2607.08257) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_OmniFood-Bench_Evaluating_VLMs|OmniFood-Bench: Evaluating VLMs for Nutrient Reasoning and Personalized Health Advice]] · [link](https://arxiv.org/abs/2607.08423) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Attention-Based_Segmentation_o|Attention-Based Segmentation of WMHs and Differentiation of Vascular vs. Demyelinating Lesions]] · [link](https://arxiv.org/abs/2607.08171) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Attribute_Retrieving_for_Open-|Attribute Retrieving for Open-Vocabulary Endoscopic Compositional Referring Segmentation]] · [link](https://arxiv.org/abs/2607.08397) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Metrics_or_Mirage_An_Audit_of_|Metrics or Mirage? An Audit of Evaluation Inconsistencies in Colonoscopy Polyp Segmentation Benchmarks]] · [link](https://arxiv.org/abs/2607.08203) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Alignment_Plausibility_A_New_S|Alignment Plausibility: A New Standard for Assuring AI in Healthcare]] · [link](https://arxiv.org/abs/2607.07766) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+- [[2026-07-11_radar_Evaluating_the_Effect_of_Frame|Evaluating the Effect of Frame Rate in Sequence-Based Classification of Autism-Related Self-Stimulatory Hand Idiosyncrasies]] · [link](https://arxiv.org/abs/2607.07957) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-08_radar_GRCD_Grounded_Region_Change_De|GRCD: Grounded Region Change Detection for Multi-Finding Chest X-Ray Pairs]] · [link](https://arxiv.org/abs/2607.02719) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 - [[2026-07-08_radar_Explainable_AI_for_Screening_A|Explainable AI for Screening Abuse-Related Trauma in Bangladeshi Children: A Training-Free Multimodal Framework Evaluated on Noise-Aware Synthetic Data]] · [link](https://arxiv.org/abs/2607.04010) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 - [[2026-07-08_radar_Dual-Adaptive_SAM3_Hierarchica|Dual-Adaptive SAM3: Hierarchical Routing over Low-Rank Expert Layers for Parameter-Efficient Medical Image Segmentation]] · [link](https://arxiv.org/abs/2607.02571) · 📅 Tue, 07 Jul 2026 00:00:00 -0400

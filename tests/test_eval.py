@@ -102,8 +102,37 @@ def test_compare_full_shape_and_a2_flat_under_noise(tmp_path: Path, monkeypatch)
     vault = _mk_vault(tmp_path)
     golden = [{"question": "graph rag", "gold_notes": ["Note A"], "type": "single-hop"}]
     c = ev.compare_full(vault, golden, ks=(1, 3))
-    assert set(c) >= {"recall_by_k", "latency", "corpus", "redundancy", "noise"}
+    assert set(c) >= {"recall_by_k", "latency", "corpus", "cost", "redundancy", "noise"}
     assert c["corpus"]["raw_notes"] == 1
     assert c["noise"]["a2_clean"] == c["noise"]["a2_noisy"]                   # A2 phẳng
+    # cost: A1 quét nhiều chunk hơn A2 quét trang → nhiều phép/câu hơn (hoặc bằng)
+    assert c["cost"]["a1_query_ops"] >= c["cost"]["a2_query_ops"]
+    assert c["cost"]["dim"] == 2                                             # embed mock 2 chiều
     text = ev.report_full(vault, golden, ks=(1, 3))
     assert "Recall@k theo k" in text and "Stress-test nhiễu" in text
+    assert "Chi phí (cost)" in text and "Quy mô (scale)" in text
+
+
+def test_compare_full_reuses_prebuilt_index(tmp_path: Path, monkeypatch):
+    """Truyền idx sẵn → compare_full KHÔNG gọi build_naive_index lại (tiết kiệm embed)."""
+    import secondbrain.embeddings as emb  # noqa: PLC0415
+    monkeypatch.setattr(emb, "embed", lambda ts: [[1.0, 0.0] for _ in ts])
+    vault = _mk_vault(tmp_path)
+    idx = ev.build_naive_index(vault)
+    monkeypatch.setattr(
+        ev, "build_naive_index", lambda *a, **k: (_ for _ in ()).throw(AssertionError("rebuilt!"))
+    )
+    c = ev.compare_full(vault, [{"question": "q", "gold_notes": ["Note A"]}], ks=(1,), idx=idx)
+    assert c["cost"]["a1_query_ops"] == len(idx.chunks)
+
+
+def test_scale_probe_grows_with_factor(tmp_path: Path, monkeypatch):
+    """scale_probe: ×N → số chunk (và RAM) nở tuyến tính theo factor."""
+    import secondbrain.embeddings as emb  # noqa: PLC0415
+    monkeypatch.setattr(emb, "embed", lambda ts: [[1.0, 0.0] for _ in ts])
+    monkeypatch.setattr(emb, "cosine", lambda a, b: 1.0)
+    vault = _mk_vault(tmp_path)
+    idx = ev.build_naive_index(vault)
+    sc = ev.scale_probe([{"question": "q"}], idx, factors=(1, 2, 4))
+    ns = [r["n_chunks"] for r in sc["rows"]]
+    assert ns[1] == 2 * ns[0] and ns[2] == 4 * ns[0]                          # tuyến tính

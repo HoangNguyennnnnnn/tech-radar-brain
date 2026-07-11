@@ -778,6 +778,10 @@ class WikiMetrics:
     median_latency_ms: float | None = None
     broken_links: int = 0
     contradictions: int = 0
+    # Chi phí nhập liệu ↔ hiệu quả (input cost vs effect)
+    raw_notes: int = 0                  # số nguồn raw người đã thả vào 00_Inbox
+    sources_total: int = 0             # tổng nguồn được biên dịch vào các trang
+    avg_sources_per_page: float = 0.0  # đòn bẩy: mỗi trang gói bao nhiêu nguồn
 
     def to_text(self) -> str:
         def pct(x): return f"{x * 100:.1f}%"
@@ -816,6 +820,11 @@ def measure(vault: str | Path) -> WikiMetrics:
     m.broken_links = len(rep.broken_links)
     m.contradictions = len(rep.contradictions)
 
+    # Chi phí nhập liệu: số nguồn raw người thả vào ↔ đòn bẩy biên dịch (nguồn/trang).
+    m.raw_notes = len(all_notes_outside_wiki(vault))
+    m.sources_total = sum(len(p.meta.get("sources") or []) for p in pages)
+    m.avg_sources_per_page = m.sources_total / len(pages)
+
     # Self-test retrieval: query mỗi trang bằng ~10 từ trong body → trang đó có trong top-5?
     import time as _t
 
@@ -851,6 +860,7 @@ def measure_report(vault: str | Path) -> str:
     ok_lat = "✅" if (m.median_latency_ms or 9999) < 1000 else "⚠️"
     ok_broken = "✅" if m.broken_links == 0 else "⚠️"
     sizes = " · ".join(f"{k}: {v}" for k, v in sorted(m.by_type.items()))
+    pages_per_raw = (m.pages / m.raw_notes) if m.raw_notes else 0
     return f"""# Báo cáo đo lường hiệu quả — LLM-Wiki
 
 > Sinh tự động: `sb wiki measure --report` · {today} · **0 LLM** (deterministic, tái lập được).
@@ -866,6 +876,21 @@ def measure_report(vault: str | Path) -> str:
 | Search latency (median) | {lat} | < 1000 ms | {ok_lat} |
 | Tỷ lệ orphan (cô lập) | {pct(m.orphan_rate)} | thấp | — |
 | Broken links / mâu thuẫn | {m.broken_links} / {m.contradictions} | 0 | {ok_broken} |
+
+## Chi phí nhập liệu ↔ Hiệu quả (入力コストと効果のバランス)
+| Chỉ số | Giá trị | Ý nghĩa |
+|---|---|---|
+| Nguồn raw đã thả (00_Inbox) | {m.raw_notes} | công sức NHẬP của người (trả 1 lần) |
+| Trang wiki hiệu lực | {m.pages} | đơn vị tri thức tái dùng được |
+| Trang / nguồn raw | {pages_per_raw:.1f}× | >1 = tổng hợp + liên kết SINH THÊM trang |
+| Nguồn trích dẫn / trang | {m.avg_sources_per_page:.1f} | mật độ truy nguồn (MOC ít nguồn là bt) |
+| Tái sử dụng (trang có link) | {pct(m.reuse_rate)} | hiệu quả: % trang không cô lập |
+
+> **Cân bằng:** người thả **{m.raw_notes} nguồn** (chi phí nhập, trả 1 lần) → nhận **{m.pages}
+> trang** liên kết chặt (**{pct(m.reuse_rate)}** tái dùng). Tỷ lệ {pages_per_raw:.1f}× cho thấy
+> biên dịch không chỉ nén mà còn TỔNG HỢP thêm (trang concept/MOC nối các nguồn rời). So sánh cỗ
+> máy A1 (tra-cứu-lại) vs A2 (biên-dịch) trên chi phí máy + quy mô: `docs/eval/report.md`
+> (`sb eval qa --full`).
 
 ## Cách đo
 - **Tái sử dụng**: % trang có ≥1 `[[wikilink]]` nối tới/từ trang wiki khác (không cô lập).

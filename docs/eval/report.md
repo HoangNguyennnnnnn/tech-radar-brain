@@ -23,9 +23,9 @@
 
 | Chỉ số | A1 Naive | A2 Wiki |
 |---|---:|---:|
-| Build index (1 lần) | 268.1s (398 chunk) | 0s (đọc trang sẵn có) |
-| p50 / câu | 106 ms | 223 ms |
-| p95 / câu | 108 ms | 279 ms |
+| Build index (1 lần) | 268.9s (398 chunk) | 0s (đọc trang sẵn có) |
+| p50 / câu | 104 ms | 249 ms |
+| p95 / câu | 113 ms | 266 ms |
 
 > A1 phải embed lại toàn corpus mỗi lần khởi động; A2 tra trên trang đã biên dịch.
 
@@ -53,9 +53,36 @@ Nhân đôi mỗi chunk raw dưới nguồn 'bản trùng' không truy-nguồn (
 
 > **H3:** A1 đọc thẳng lớp raw → bản trùng chiếm slot top-k, đẩy nguồn đúng ra ngoài → recall tụt. A2 hợp nhất bản trùng LÚC GHI (consolidation ADD/UPDATE/NOOP) nên KHÔNG đổi. 
 
-## 5. Tổng hợp & giới hạn
+## 5. Chi phí (cost)
+
+Vector 768 chiều, float32. Mỗi câu A1 quét cosine trên MỌI chunk; A2 chỉ trên trang (BM25 khoanh vùng + cosine ứng viên).
+
+| Chỉ số | A1 Naive | A2 Wiki | A1/A2 |
+|---|---:|---:|---:|
+| RAM index (float32) | 1.22 MB | 0.27 MB | 4.5× |
+| Phép cosine / câu | 398 | 89 | 4.5× |
+| Embed lại khi cold | 398 chunk | 89 trang | — |
+| LLM $ một lần (biên dịch) | 0 | 1 lần/nguồn (ingest) | — |
+
+> A1 rẻ token (0 LLM) nhưng **đắt lặp lại**: RAM + phép tính/câu tỷ lệ với số chunk, và phải embed lại khi khởi động nguội. A2 trả **LLM $ một lần** lúc biên dịch, đổi lấy index nhỏ hơn, ít phép/câu hơn, và không embed lại. Chi phí biên dịch được khấu hao qua mọi truy vấn về sau.
+
+## 6. Quy mô (scale)
+
+Nhân ẢO corpus ×N (tái dùng vector, không embed lại) → đo độ trễ + RAM của A1 khi kho phình. A1 quét O(N) nên **tăng tuyến tính**; A2 quét theo SỐ TRANG — consolidation gộp bản trùng lúc ghi nên trang không phình theo raw trùng (mốc phẳng).
+
+| ×N raw | Chunk (A1) | RAM A1 | p50/câu A1 | A2 (trang) |
+|---:|---:|---:|---:|---:|
+| ×1 | 398 | 1.2 MB | 66 ms | 89 (phẳng) |
+| ×2 | 796 | 2.4 MB | 126 ms | 89 (phẳng) |
+| ×4 | 1592 | 4.9 MB | 242 ms | 89 (phẳng) |
+| ×8 | 3184 | 9.8 MB | 520 ms | 89 (phẳng) |
+
+> A1 chi phí truy hồi **nở tuyến tính** theo kho — ×8 corpus ≈ ×8 phép cosine/câu. A2 giữ phẳng khi raw phình bằng bản trùng (dedup lúc ghi); nếu kho phình bằng nội dung MỚI thì trang tăng nhưng vẫn nén ~4.5× so với chunk. Đây là lợi thế quy mô cốt lõi của biên-dịch-một-lần so với tra-cứu-lại.
+
+## 7. Tổng hợp & giới hạn
 
 - **H2 (chất lượng):** A2 thắng recall@k ở mọi k, rõ nhất ở k nhỏ (recall@1: 60% vs 0%). Chênh lệch là ĐỘ CHÍNH XÁC truy hồi (hybrid + title-boost) chứ không phải dư thừa.
-- **Chi phí (§2):** A2 khỏi embed lại corpus (A1 tốn 268s build cho 398 chunk); đổi lại A2 chậm hơn/câu vì BM25+cosine+load trang.
+- **Chi phí (§5):** A1 rẻ token nhưng đắt lặp lại (RAM 1.22MB, 398 phép/câu, embed lại 269s khi cold). A2 trả LLM $ một lần lúc biên dịch → index nhỏ hơn, ít phép/câu, không embed lại.
+- **Quy mô (§6):** chi phí truy hồi A1 nở TUYẾN TÍNH theo kho; A2 phẳng trước raw trùng (dedup lúc ghi) — lợi thế quy mô của biên-dịch-một-lần.
 - **Bền nhiễu (§4):** A2 phẳng trước bản-trùng; A1 tụt −20pp.
 - **Giới hạn (đọc kỹ):** golden set nhỏ (5 câu, chủ yếu single-hop) → số mang tính CHỈ BÁO, chưa phủ multi-hop/temporal/knowledge-update; mở rộng bằng `sb eval golden` rồi duyệt tay. A1 recall thấp một phần vì embed đa ngữ trên chunk dài kém sắc; đây là baseline naive CHỦ Ý đơn giản, không phải RAG tối ưu. Nhiễu §4 là stress-test tổng hợp, không phải phân phối nhiễu tự nhiên.

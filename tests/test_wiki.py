@@ -15,6 +15,21 @@ def _page(vault: Path, name: str, body: str, **meta) -> None:
     (wd / f"{name}.md").write_text(f"---\n{front}\n---\n# {name}\n\n{body}\n", encoding="utf-8")
 
 
+def test_measure_input_cost_fields(tmp_path: Path):
+    """measure() đo chi phí nhập liệu: raw_notes, sources_total, đòn bẩy nguồn/trang."""
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True)
+    for i in range(3):
+        (inbox / f"raw{i}.md").write_text("---\ntags: []\n---\n# r\n\nx\n", encoding="utf-8")
+    wiki.write_page(tmp_path, "P1", "a", sources=["s1", "s2"], page_type="concept")
+    wiki.write_page(tmp_path, "P2", "b", sources=["s3"], page_type="concept")
+    m = wiki.measure(tmp_path)
+    assert m.raw_notes == 3
+    assert m.sources_total == 3                       # 2 + 1
+    assert m.avg_sources_per_page == 1.5              # 3 nguồn / 2 trang
+    assert "Chi phí nhập liệu" in wiki.measure_report(tmp_path)
+
+
 def test_log_event_and_recent(tmp_path: Path):
     wiki.log_event(tmp_path, "ingest", "Knowledge Graph", "→ created")
     wiki.log_event(tmp_path, "query", "what is rag")

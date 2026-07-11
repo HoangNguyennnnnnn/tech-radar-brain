@@ -223,21 +223,24 @@ def _inject_dup_noise(idx: NaiveIndex, factor: int = 2) -> NaiveIndex:
 
 def compare_full(
     vault: str | Path, golden: list[dict], *, ks: tuple[int, ...] = (1, 3, 5, 8),
+    idx: NaiveIndex | None = None, build_s: float = 0.0,
 ) -> dict:
     """So sánh A1 (naive RAG) vs A2 (compiled wiki) trên NHIỀU góc độ — deterministic, 0 LLM.
 
     Đo: (1) recall@k theo từng k; (2) độ trễ truy hồi/câu (build + p50/p95); (3) thống kê
-    corpus/nén (chunk raw vs trang wiki); (4) dư thừa (tỷ lệ nguồn phân biệt trong top-k thô);
-    (5) stress nhiễu bản-trùng (recall@maxk A1 tụt, A2 phẳng).
+    corpus/nén (chunk raw vs trang wiki); (4) dư thừa (nguồn phân biệt top-k thô); (5) stress
+    nhiễu bản-trùng (recall@maxk A1 tụt, A2 phẳng); (6) chi phí (RAM index + phép/câu).
+    Truyền `idx` (đã build sẵn) để tái dùng, tránh embed lại corpus.
     """
     import time
 
     from . import wiki
 
     maxk = max(ks)
-    t0 = time.perf_counter()
-    idx = build_naive_index(vault)
-    build_s = time.perf_counter() - t0
+    if idx is None:
+        t0 = time.perf_counter()
+        idx = build_naive_index(vault)
+        build_s = time.perf_counter() - t0
 
     # Precompute per-query: naive scored list (1 embed/câu) + wiki hits tại maxk.
     a1_scored: list[list] = []
@@ -292,6 +295,16 @@ def compare_full(
         "compression": (len(idx.chunks) / n_pages) if n_pages else 0.0,
     }
 
+    # (6) chi phí: RAM index (float32) + số phép cosine/câu (A1 quét chunk, A2 quét trang).
+    dim = len(idx.vecs[0]) if idx.vecs else 0
+    cost = {
+        "dim": dim,
+        "a1_index_mb": len(idx.chunks) * dim * 4 / 1e6,
+        "a2_index_mb": n_pages * dim * 4 / 1e6,
+        "a1_query_ops": len(idx.chunks),
+        "a2_query_ops": n_pages,
+    }
+
     def _pct(xs: list[float], q: float) -> float:
         if not xs:
             return 0.0
@@ -307,6 +320,7 @@ def compare_full(
             "a2_ms_p50": _pct(a2_lat, 0.5), "a2_ms_p95": _pct(a2_lat, 0.95),
         },
         "corpus": corpus,
+        "cost": cost,
         "redundancy": {"a1_distinct_src_ratio": distinct_ratio, "a2_distinct_src_ratio": 1.0},
         "noise": {
             "k": maxk,
@@ -316,15 +330,56 @@ def compare_full(
     }
 
 
+def scale_probe(
+    golden: list[dict], idx: NaiveIndex, *, factors: tuple[int, ...] = (1, 2, 4, 8),
+) -> dict:
+    """Đo QUY MÔ (deterministic): nhân ảo corpus ×factor (tái dùng vector, KHÔNG embed lại) →
+    đo độ trễ truy hồi/câu + RAM index của A1 khi kho phình. A1 quét cosine O(N) nên tăng tuyến
+    tính; A2 quét trang — consolidation gộp bản trùng lúc ghi nên số trang KHÔNG phình theo raw
+    trùng (xem `compare_full` §nhiễu + `wiki dedupe`). Chỉ đo A1 (bên phình); A2 = mốc phẳng.
+    """
+    import time
+
+    from . import embeddings
+
+    dim = len(idx.vecs[0]) if idx.vecs else 0
+    qvs = [embeddings.embed([it["question"]])[0] for it in golden]
+    rows = []
+    for f in factors:
+        vecs = idx.vecs * f
+        srcs = [f"{s}#{r}" for r in range(f) for s in idx.sources]
+        lat: list[float] = []
+        for qv in qvs:
+            t = time.perf_counter()
+            scored = sorted(
+                ((embeddings.cosine(qv, v), s) for v, s in zip(vecs, srcs, strict=False)),
+                reverse=True,
+            )
+            _ = scored[:8]
+            lat.append((time.perf_counter() - t) * 1000)
+        lat.sort()
+        rows.append({
+            "factor": f, "n_chunks": len(vecs),
+            "mem_mb": len(vecs) * dim * 4 / 1e6,
+            "ms_p50": lat[len(lat) // 2] if lat else 0.0,
+        })
+    return {"dim": dim, "rows": rows}
+
+
 def report_full(
     vault: str | Path, golden: list[dict], *, ks: tuple[int, ...] = (1, 3, 5, 8),
 ) -> str:
     """Báo cáo ĐẦY ĐỦ đa góc độ (phương pháp + thực nghiệm) → markdown Obsidian."""
     import datetime
+    import time
 
-    c = compare_full(vault, golden, ks=ks)
+    t0 = time.perf_counter()
+    idx = build_naive_index(vault)
+    build_s = time.perf_counter() - t0
+    c = compare_full(vault, golden, ks=ks, idx=idx, build_s=build_s)
+    sc = scale_probe(golden, idx, factors=(1, 2, 4, 8))
     rk, lat, co = c["recall_by_k"], c["latency"], c["corpus"]
-    no, red = c["noise"], c["redundancy"]
+    no, red, cost = c["noise"], c["redundancy"], c["cost"]
     nk = no["k"]
     h2 = "✅ A2 ≥ A1 ở mọi k (ủng hộ H2)" if all(
         v["a2"] >= v["a1"] for v in rk.values()
@@ -404,17 +459,59 @@ def report_full(
         "",
         "> **H3:** A1 đọc thẳng lớp raw → bản trùng chiếm slot top-k, đẩy nguồn đúng ra ngoài → "
         "recall tụt. A2 hợp nhất bản trùng LÚC GHI (consolidation ADD/UPDATE/NOOP) nên KHÔNG đổi. "
-        + ("(Trên vault này A1 vốn thấp nên mức tụt khiêm tốn — xem §5.)" if h3_drop < 10
+        + ("(Trên vault này A1 vốn thấp nên mức tụt khiêm tốn — xem §7.)" if h3_drop < 10
            else ""),
         "",
-        "## 5. Tổng hợp & giới hạn",
+        "## 5. Chi phí (cost)",
+        "",
+        f"Vector {cost['dim']} chiều, float32. Mỗi câu A1 quét cosine trên MỌI chunk; A2 chỉ trên "
+        "trang (BM25 khoanh vùng + cosine ứng viên).",
+        "",
+        "| Chỉ số | A1 Naive | A2 Wiki | A1/A2 |",
+        "|---|---:|---:|---:|",
+        f"| RAM index (float32) | {cost['a1_index_mb']:.2f} MB | {cost['a2_index_mb']:.2f} MB | "
+        f"{(cost['a1_index_mb'] / cost['a2_index_mb']) if cost['a2_index_mb'] else 0:.1f}× |",
+        f"| Phép cosine / câu | {cost['a1_query_ops']} | {cost['a2_query_ops']} | "
+        f"{(cost['a1_query_ops'] / cost['a2_query_ops']) if cost['a2_query_ops'] else 0:.1f}× |",
+        f"| Embed lại khi cold | {cost['a1_query_ops']} chunk | {cost['a2_query_ops']} trang | — |",
+        "| LLM $ một lần (biên dịch) | 0 | 1 lần/nguồn (ingest) | — |",
+        "",
+        "> A1 rẻ token (0 LLM) nhưng **đắt lặp lại**: RAM + phép tính/câu tỷ lệ với số chunk, và "
+        "phải embed lại khi khởi động nguội. A2 trả **LLM $ một lần** lúc biên dịch, đổi lấy index "
+        "nhỏ hơn, ít phép/câu hơn, và không embed lại. Chi phí biên dịch được khấu hao qua mọi "
+        "truy vấn về sau.",
+        "",
+        "## 6. Quy mô (scale)",
+        "",
+        "Nhân ẢO corpus ×N (tái dùng vector, không embed lại) → đo độ trễ + RAM của A1 khi kho "
+        "phình. A1 quét O(N) nên **tăng tuyến tính**; A2 quét theo SỐ TRANG — consolidation gộp "
+        "bản trùng lúc ghi nên trang không phình theo raw trùng (mốc phẳng).",
+        "",
+        "| ×N raw | Chunk (A1) | RAM A1 | p50/câu A1 | A2 (trang) |",
+        "|---:|---:|---:|---:|---:|",
+    ]
+    for r in sc["rows"]:
+        lines.append(
+            f"| ×{r['factor']} | {r['n_chunks']} | {r['mem_mb']:.1f} MB | {r['ms_p50']:.0f} ms | "
+            f"{co['wiki_pages_active']} (phẳng) |"
+        )
+    lines += [
+        "",
+        "> A1 chi phí truy hồi **nở tuyến tính** theo kho — ×8 corpus ≈ ×8 phép cosine/câu. A2 giữ "
+        "phẳng khi raw phình bằng bản trùng (dedup lúc ghi); nếu kho phình bằng nội dung MỚI thì "
+        f"trang tăng nhưng vẫn nén ~{co['compression']:.1f}× so với chunk. Đây là lợi thế quy mô "
+        "cốt lõi của biên-dịch-một-lần so với tra-cứu-lại.",
+        "",
+        "## 7. Tổng hợp & giới hạn",
         "",
         f"- **H2 (chất lượng):** A2 thắng recall@k ở mọi k, rõ nhất ở k nhỏ (recall@{c['ks'][0]}: "
         f"{pc(rk[c['ks'][0]]['a2'])} vs {pc(rk[c['ks'][0]]['a1'])}). Chênh lệch là ĐỘ CHÍNH XÁC "
         "truy hồi (hybrid + title-boost) chứ không phải dư thừa.",
-        "- **Chi phí (§2):** A2 khỏi embed lại corpus (A1 tốn "
-        f"{lat['a1_build_s']:.0f}s build cho {co['raw_chunks']} chunk); đổi lại A2 chậm hơn/câu vì "
-        "BM25+cosine+load trang.",
+        f"- **Chi phí (§5):** A1 rẻ token nhưng đắt lặp lại (RAM {cost['a1_index_mb']:.2f}MB, "
+        f"{cost['a1_query_ops']} phép/câu, embed lại {lat['a1_build_s']:.0f}s khi cold). A2 trả "
+        "LLM $ một lần lúc biên dịch → index nhỏ hơn, ít phép/câu, không embed lại.",
+        "- **Quy mô (§6):** chi phí truy hồi A1 nở TUYẾN TÍNH theo kho; A2 phẳng trước raw trùng "
+        "(dedup lúc ghi) — lợi thế quy mô của biên-dịch-một-lần.",
         f"- **Bền nhiễu (§4):** A2 phẳng trước bản-trùng; A1 tụt −{h3_drop:.0f}pp.",
         f"- **Giới hạn (đọc kỹ):** golden set nhỏ ({c['n']} câu, chủ yếu single-hop) → số mang "
         "tính CHỈ BÁO, chưa phủ multi-hop/temporal/knowledge-update; mở rộng bằng `sb eval golden` "

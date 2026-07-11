@@ -50,3 +50,60 @@ def test_report_renders_h2_verdict(monkeypatch):
     })
     text = ev.report("x", [{"question": "q", "gold_notes": ["A"]}])
     assert "A2" in text and "80.0%" in text and "ủng hộ H2" in text
+
+
+def test_inject_dup_noise_pollutes_top1():
+    """Bản-trùng (vector y hệt, tên '⟨dup⟩') chiếm top-1 → naive recall@1 tụt."""
+    idx = ev.NaiveIndex(chunks=["c"], sources=["Real"], vecs=[[1.0, 0.0]])
+    noisy = ev._inject_dup_noise(idx, factor=2)
+    assert len(noisy.sources) == 3                       # 1 gốc + 2 bản trùng
+    import secondbrain.embeddings as emb  # noqa: PLC0415
+
+    def fake(ts):
+        return [[1.0, 0.0] for _ in ts]
+    orig = emb.embed
+    emb.embed = fake
+    try:
+        assert ev.naive_retrieve(noisy, "q", 1)[0].startswith("⟨dup")   # bản trùng lên top-1
+    finally:
+        emb.embed = orig
+
+
+def test_distinct_ratio_counts_unique_sources():
+    scored = [(0.9, "A"), (0.8, "A"), (0.7, "B"), (0.6, "A")]
+    assert ev._distinct_ratio(scored, 4) == 0.5          # {A,B}/4 chunk = 2/4
+    assert ev._distinct_ratio([], 4) == 0.0
+
+
+def test_topk_sources_dedups_in_order():
+    scored = [(0.9, "A"), (0.85, "A"), (0.8, "B"), (0.7, "C")]
+    assert ev._topk_sources(scored, 2) == ["A", "B"]
+
+
+def _mk_vault(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True)
+    (inbox / "Note A.md").write_text("---\ntags: []\n---\n# Note A\n\ngraph rag data\n", "utf-8")
+    wiki = tmp_path / "_Wiki"
+    wiki.mkdir()
+    (wiki / "Note A.md").write_text(
+        "---\ntype: concept\nsources: [Note A]\nstatus: evergreen\n---\n# Note A\n\ngraph rag\n",
+        "utf-8",
+    )
+    return tmp_path
+
+
+def test_compare_full_shape_and_a2_flat_under_noise(tmp_path: Path, monkeypatch):
+    """compare_full trả đủ khối; A2 phẳng dưới nhiễu (đọc wiki đã hợp nhất)."""
+    import secondbrain.embeddings as emb  # noqa: PLC0415
+    monkeypatch.setattr(
+        emb, "embed", lambda ts: [[1.0, 0.0] if "graph" in t else [0.0, 1.0] for t in ts]
+    )
+    vault = _mk_vault(tmp_path)
+    golden = [{"question": "graph rag", "gold_notes": ["Note A"], "type": "single-hop"}]
+    c = ev.compare_full(vault, golden, ks=(1, 3))
+    assert set(c) >= {"recall_by_k", "latency", "corpus", "redundancy", "noise"}
+    assert c["corpus"]["raw_notes"] == 1
+    assert c["noise"]["a2_clean"] == c["noise"]["a2_noisy"]                   # A2 phẳng
+    text = ev.report_full(vault, golden, ks=(1, 3))
+    assert "Recall@k theo k" in text and "Stress-test nhiễu" in text

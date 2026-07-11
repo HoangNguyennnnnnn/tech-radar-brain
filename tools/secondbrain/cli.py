@@ -36,6 +36,9 @@ def eval_qa_cmd(
     golden: str = typer.Option("docs/eval/golden_qa.jsonl", "--golden", help="Golden set JSONL"),
     k: int = typer.Option(8, "--k", help="Top-k retrieval"),
     report_out: str = typer.Option("docs/eval/report.md", "--out", help="File báo cáo"),
+    full: bool = typer.Option(
+        False, "--full", help="Đa góc độ: recall@k×k + độ trễ + nén + nhiễu (deterministic)"
+    ),
 ) -> None:
     """So recall@k A1 (naive RAG) vs A2 (compiled wiki) trên golden set → báo cáo (H2, 0 LLM)."""
     from . import eval as ev
@@ -45,8 +48,9 @@ def eval_qa_cmd(
     if not gold:
         console.print(f"[yellow]Golden trống/thiếu ({golden}). `sb eval golden` để sinh nháp.[/]")
         return
-    with console.status("Đang eval (A1 naive vs A2 wiki)..."):
-        text = ev.report(vault, gold, k=k)
+    label = "A1/A2 đa góc độ (recall@k, độ trễ, nén, nhiễu)" if full else "A1 naive vs A2 wiki"
+    with console.status(f"Đang eval ({label})..."):
+        text = ev.report_full(vault, gold) if full else ev.report(vault, gold, k=k)
     console.print(text)
     p = Path(report_out)
     p.parent.mkdir(parents=True, exist_ok=True)

@@ -120,8 +120,3 @@ def save_note(note: Note, path: str | Path = None) -> None:
 
     # Cập nhật path của note nếu đã move
     note.path = path
-
-
-def delete_note(path: str | Path) -> None:
-    """Xoá file note."""
-    Path(path).unlink(missing_ok=True)

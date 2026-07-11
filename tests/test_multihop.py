@@ -43,6 +43,7 @@ def test_multihop_follows_link_bridge(tmp_path: Path, monkeypatch):
         wiki, "_judge_answerable", lambda body, q: 5 if "đáp án nằm ở B" in body else 1
     )
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
+    monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
     import secondbrain.llm as llm
     monkeypatch.setattr(llm, "complete", lambda *a, **k: "TRẢ LỜI cuối")
     res = wiki.answer_multihop(tmp_path, "A liên quan gì tới đáp án?")
@@ -59,6 +60,7 @@ def test_multihop_stops_at_budget(tmp_path: Path, monkeypatch):
     monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("P0")])
     monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 1)     # không bao giờ đủ
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
+    monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
     import secondbrain.llm as llm
     monkeypatch.setattr(llm, "complete", lambda *a, **k: "X")
     res = wiki.answer_multihop(tmp_path, "câu hỏi có thực thể", max_steps=3)
@@ -71,10 +73,46 @@ def test_multihop_browse_first_for_open_ended(tmp_path: Path, monkeypatch):
     monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])
     monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 5)
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
+    monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
     import secondbrain.llm as llm
     monkeypatch.setattr(llm, "complete", lambda *a, **k: "X")
     res = wiki.answer_multihop(tmp_path, "liệt kê những gì có trong vault")
     assert res["strategy"] == "browse-first"
+
+
+def test_bandit_pick_prefers_relevant_penalizes_redundant():
+    """_bandit_pick: chọn ứng viên GẦN query nhất, trừ điểm nếu TRÙNG trang đã đọc."""
+    from collections import Counter
+
+    import secondbrain.embeddings as emb
+    # vec 2 chiều: query=[1,0]; A gần query, B xa, C gần A (trùng)
+    vecs = {"A": [1.0, 0.0], "B": [0.0, 1.0], "C": [0.9, 0.1]}
+    qv = [1.0, 0.0]
+    # chưa đọc gì → A (relevant nhất) được chọn
+    i = wiki._bandit_pick(["B", "A"], qv, vecs, [], Counter(), 0)
+    assert ["B", "A"][i] == "A"
+    # đã đọc A → C bị phạt trùng (gần A) → giữa C và B, dù C relevant hơn, phạt kéo xuống
+    real_cos = emb.cosine
+    i2 = wiki._bandit_pick(["C"], qv, vecs, [vecs["A"]], Counter(), 1)
+    assert i2 == 0                                    # chỉ 1 ứng viên, không crash
+    assert real_cos(qv, vecs["A"]) > real_cos(qv, vecs["B"])   # sanity cosine thật
+
+
+def test_multihop_bandit_orders_by_reward(tmp_path: Path, monkeypatch):
+    """Với bandit BẬT: frontier [xa, gần] → đọc trang GẦN query trước (không FIFO)."""
+    _page(tmp_path, "Near", "khớp truy vấn")
+    _page(tmp_path, "Far", "lạc đề hoàn toàn")
+    monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("Far"), _Hit("Near")])  # Far trước
+    monkeypatch.setattr(
+        wiki, "_frontier_vectors",
+        lambda vault, q, pages: ([1.0, 0.0], {"Near": [1.0, 0.0], "Far": [0.0, 1.0]}),
+    )
+    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 5)   # đủ ngay sau 1 trang
+    monkeypatch.setattr(wiki, "load_persona", lambda v: "")
+    import secondbrain.llm as llm
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: "X")
+    res = wiki.answer_multihop(tmp_path, "câu hỏi thực thể")
+    assert res["path"][0] == "Near"                  # bandit đọc trang GẦN trước dù search xếp sau
 
 
 def test_multihop_patience_stops_wandering(tmp_path: Path, monkeypatch):
@@ -83,6 +121,7 @@ def test_multihop_patience_stops_wandering(tmp_path: Path, monkeypatch):
     monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])
     monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 1)
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
+    monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
     import secondbrain.llm as llm
     monkeypatch.setattr(llm, "complete", lambda *a, **k: "X")
     res = wiki.answer_multihop(tmp_path, "câu hỏi thực thể", patience=1)

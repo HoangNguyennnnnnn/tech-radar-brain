@@ -13,7 +13,7 @@
 | 4 | Tự-sửa-lỗi nội dung (fact/mâu thuẫn) cần LLM, opt-in/đắt | 🟠 vừa | Error Book structural 0-LLM chạy nền; Layer-2 thủ công |
 | 5 | Chi phí biên dịch LLM + wiki có thể LỖI THỜI so với raw | 🟠 vừa | hash-ledger bỏ nguồn chưa đổi; review_by/archive |
 | 6 | Quy mô: search O(N trang), index.md phẳng, chưa sharding | 🟠 vừa | ổn ở quy mô vừa (89 trang); chưa hierarchical |
-| 7 | Multi-hop tốn 1 LLM/bước (sufficiency); thiếu LLM → mù | 🟡 thấp | patience/budget chặn; degrade trả path |
+| 7 | Multi-hop tốn 1 LLM/bước (sufficiency); thiếu LLM → mù | 🟡 thấp | patience/budget chặn; **bandit chọn trang relevance×diversity+UCB → tiêu budget khôn (arXiv 2510.18633)**; degrade trả path |
 | 8 | Provenance: LLM compile/answer, không GUARANTEE grounded | 🟠 vừa | WiCER verify + trích [[nguồn]] + cờ unverified |
 | 9 | Hạ tầng: MCP từng fragile; single-user, không khoá ghi | 🟡 thấp | đã fix JSON-RPC; log.md union khi merge |
 | 10 | Bảo mật: `is_sensitive_note` là heuristic từ khoá/path | 🟠 vừa | thư mục `secret/` + task=privacy (Ollama local) |
@@ -42,6 +42,7 @@
 
 ### 7. Multi-hop phụ thuộc LLM
 - `answer_multihop` gọi LLM chấm "đủ chưa" MỖI bước → chi phí/độ trễ tăng theo số hop. `_judge_answerable` trả 5 khi không parse được → **có thể dừng sớm sai**. Không có LLM → traverse mù (đi theo link tới hết budget). Đã chặn bằng Tmax=15/patience=3.
+- **Cải thiện (arXiv 2510.18633):** chọn trang frontier theo **bandit** — reward `relevance·(1−max_sim_đã_đọc) + C·√(log/evidence)` (khai thác + phạt trùng + UCB khám phá), 0 LLM (cosine). Tiêu budget khôn hơn FIFO: đọc trang GẦN query trước, tránh trang TRÙNG → phủ nhiều mặt hơn trong cùng Tmax. *Vẫn cần LLM cho sufficiency + tổng hợp cuối.*
 
 ### 8. Provenance / hallucination
 - LLM vừa **biên dịch** vừa **trả lời** → dù có WiCER (probe→pin fact) + bắt buộc trích `[[nguồn]]` + cờ `⚠️ CHƯA KIỂM CHỨNG`, **không có bảo đảm cứng** mọi câu đều grounded. Trang `status=draft/unverified` vẫn vào retrieval (chỉ gắn cờ).

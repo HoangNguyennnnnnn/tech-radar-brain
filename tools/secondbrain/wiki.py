@@ -2174,6 +2174,50 @@ def wiki_read(vault: str | Path, paths: list[str]) -> list[dict]:
     return out
 
 
+# Bandit budget allocation cho frontier (arXiv 2510.18633): chọn trang tiếp theo cân bằng
+# KHAI THÁC (relevance) vs KHÁM PHÁ (UCB) + PHẠT TRÙNG (diversity) → tiêu budget Tmax khôn hơn
+# FIFO. Reward = relevance·(1−max_sim_đã_đọc) + C·√(log(steps)/evidence). 0 LLM (cosine sẵn).
+_UCB_C = 0.15
+
+
+def _frontier_vectors(
+    vault: str | Path, question: str, pages: list[Note],
+) -> tuple[list[float] | None, dict[str, list[float]]]:
+    """(query_vec, {title→vec}) để chấm điểm frontier; lỗi/thiếu embedding → (None, {}) ⇒ FIFO."""
+    try:
+        from . import embeddings
+
+        qv = embeddings.embed([question])[0]
+        vecs = _page_vectors(vault, pages)
+        return qv, {p.title: v for p, v in zip(pages, vecs, strict=False)}
+    except Exception:  # noqa: BLE001 — không có embedding → rơi về FIFO (không sập)
+        return None, {}
+
+
+def _bandit_pick(
+    frontier: list[str], qv: list[float], vec_by_title: dict[str, list[float]],
+    visited_vecs: list[list[float]], link_count: Counter, steps: int,
+) -> int:
+    """Chỉ số ứng viên có REWARD cao nhất: relevance·(1−trùng) + C·UCB(khám phá)."""
+    import math
+
+    from . import embeddings
+
+    best_i, best_s = 0, -1e18
+    for i, t in enumerate(frontier):
+        v = vec_by_title.get(t)
+        if v is None:
+            s = 0.0
+        else:
+            rel = embeddings.cosine(qv, v)
+            red = max((embeddings.cosine(v, vv) for vv in visited_vecs), default=0.0)
+            explore = _UCB_C * math.sqrt(math.log(steps + 2) / (1 + link_count.get(t, 0)))
+            s = rel * (1.0 - red) + explore
+        if s > best_s:
+            best_s, best_i = s, i
+    return best_i
+
+
 def answer_multihop(
     vault: str | Path, question: str, *, max_steps: int = 15, patience: int = 3,
     k: int = 5, suff_threshold: int = 4, mode: str = "auto",
@@ -2181,9 +2225,10 @@ def answer_multihop(
     """Compositional retrieval (LLM-Wiki SOTA): search→read→đi theo [[link]]→sufficiency→replan.
 
     Chọn CHIẾN LƯỢC: search-first (câu có thực thể) vs browse-first (câu mở → đọc index trước).
-    Mỗi bước đọc 1 trang, gộp bằng chứng, thêm [[link]] RA vào frontier (bridge A→B→đáp án),
-    rồi LLM chấm ĐỦ CHƯA (sufficiency). Dừng khi: đủ / hết budget `max_steps` (Tmax) / `patience`
-    bước liên tiếp không thêm link mới. Cuối: tổng hợp theo mẫu báo cáo. Trả path traversal.
+    Mỗi bước chọn trang frontier theo BANDIT (arXiv 2510.18633): relevance·(1−trùng)+UCB khám
+    phá → tiêu budget khôn hơn FIFO (giảm đọc trùng, phủ rộng hơn); thiếu embedding → FIFO. Đọc
+    trang → gộp bằng chứng → thêm [[link]] RA (bridge A→B→đáp án) → LLM chấm ĐỦ CHƯA. Dừng khi:
+    đủ / hết budget `max_steps` (Tmax) / `patience` bước không thêm link mới. Trả path traversal.
     """
     pages_by_title = {
         p.title: p for p in iter_wiki_pages(vault)
@@ -2208,10 +2253,15 @@ def answer_multihop(
         if h.title not in frontier:
             frontier.append(h.title)
 
+    qv, vec_by_title = _frontier_vectors(vault, question, list(pages_by_title.values()))
+    visited_vecs: list[list[float]] = []
+    link_count: Counter = Counter()
     stall = steps = 0
     sufficient = False
     while frontier and steps < max_steps and stall < patience:
-        canon = _canon(frontier.pop(0))
+        idx = _bandit_pick(frontier, qv, vec_by_title, visited_vecs, link_count, steps) \
+            if qv is not None else 0
+        canon = _canon(frontier.pop(idx))
         if not canon or canon in visited or canon not in pages_by_title:
             continue
         visited.add(canon)
@@ -2219,10 +2269,16 @@ def answer_multihop(
         p = pages_by_title[canon]
         evidence.append((canon, p.body))
         path.append(canon)
+        cv = vec_by_title.get(canon)
+        if cv is not None:
+            visited_vecs.append(cv)
         added = 0                                  # đi theo [[link]] RA → hop tiếp
         for lk in p.wikilinks:
             c = _canon(lk)
-            if c and c not in visited and c not in frontier:
+            if not c:
+                continue
+            link_count[c] += 1                     # bằng chứng (UCB): trang được nhiều trang trỏ
+            if c not in visited and c not in frontier:
                 frontier.append(c)
                 added += 1
         combined = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)

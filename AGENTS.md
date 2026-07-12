@@ -58,11 +58,3 @@ This project is indexed by GitNexus as **tech-radar-brain** (8613 symbols, 9773 
 ## Ghi vault
 - Kiến thức mới đáng tra lại → hỏi "Lưu vào vault không?" rồi `save_learning` / `wiki_ingest`.
 - LLM CHỈ ghi `_Wiki/`. KHÔNG sửa/xoá nguồn raw (`00_Inbox/`) khi chưa hỏi.
-
-<!-- open-knowledge:begin -->
-## Open Knowledge (POC — editor, chưa đăng ký MCP)
-
-- OpenKnowledge (v0.28+, cần Node ≥ 24) làm **EDITOR** WYSIWYG + Graph/Backlinks cho CẢ 2 vault (sidebar hiện 2 thư mục `vault/` + `radar-vault/` — chọn thư mục = switch). Scope: `.ok/config.yml` (`content.dir: .`) + `.okignore` (chỉ hiện 2 vault; giấu `00_Inbox/` raw ~2.5k file + `_Wiki/_meta/`).
-- Chạy: `powershell -File scripts/openknowledge.ps1 start` → mở **http://localhost:3001**. Dừng: `... stop`. Server CRDT tự cấp cổng — không cần nhớ.
-- **MCP của OpenKnowledge CHƯA đăng ký** — đọc/tra vault vẫn qua MCP `secondbrain`/`tech-radar` như quy tắc §7. SKILL.md nó tự cài (bảo agent dùng MCP chưa có) đã gỡ; muốn bật lại: `open-knowledge init` không kèm `--no-mcp` rồi `repair-skills`.
-<!-- open-knowledge:end -->

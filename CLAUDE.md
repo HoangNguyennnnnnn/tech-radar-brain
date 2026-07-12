@@ -112,14 +112,6 @@ MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_in
 1. **Tra wiki TRƯỚC khi search web.** User hỏi kiến thức → gọi `wiki_query` / `read_brain` trước. Có thì trả lời dựa trên wiki, nói rõ `(Từ wiki: <tên trang>)`. Chỉ search web khi wiki thiếu/cũ.
 2. **Hỏi lưu kiến thức mới.** Sau khi giải thích concept có giá trị tham khảo lại → hỏi *"Lưu vào vault không?"* → nếu đồng ý gọi `save_learning` (tự gắn `[[wikilink]]`). Cân nhắc `wiki_ingest` để tổng hợp vào trang concept. KHÔNG hỏi lưu với thao tác file / chit-chat.
 
-<!-- open-knowledge:begin -->
-## Open Knowledge (POC — editor, chưa đăng ký MCP)
-
-- OpenKnowledge (v0.28+, cần Node ≥ 24) làm **EDITOR** WYSIWYG + Graph/Backlinks cho CẢ 2 vault (sidebar hiện 2 thư mục `vault/` + `radar-vault/` — chọn thư mục = switch). Scope: `.ok/config.yml` (`content.dir: .`) + `.okignore` (chỉ hiện 2 vault; giấu `00_Inbox/` raw ~2.5k file + `_Wiki/_meta/`).
-- Chạy: `powershell -File scripts/openknowledge.ps1 start` → mở **http://localhost:3001**. Dừng: `... stop`. Server CRDT tự cấp cổng — không cần nhớ.
-- **MCP của OpenKnowledge CHƯA đăng ký** — đọc/tra vault vẫn qua MCP `secondbrain`/`tech-radar` như quy tắc §7. SKILL.md nó tự cài (bảo agent dùng MCP chưa có) đã gỡ; muốn bật lại: `open-knowledge init` không kèm `--no-mcp` rồi `repair-skills`.
-<!-- open-knowledge:end -->
-
 <!-- gitnexus:start -->
 # GitNexus — Code Intelligence
 

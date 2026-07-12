@@ -1,11 +1,17 @@
 ---
-type: concept
-tags: [type/concept, domain/pkm]
-aliases: [Obsidian]
-sources: ["[[Obsidian_software|Wikipedia: Obsidian (software)]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- Obsidian
 source_count: 1
+sources:
+- '[[Obsidian_software|Wikipedia: Obsidian (software)]]'
+status: review
+summary: Ứng dụng PKM cá nhân chạy trên file Markdown, miễn phí cá nhân, mạnh về wiki-link
+  + graph view.
+tags:
+- type/concept
+- domain/pkm
+type: concept
+updated: 2026-06-22
 ---
 
 # Obsidian (software)

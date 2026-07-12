@@ -1,6 +1,12 @@
 ---
+aliases:
+- LLM Wiki
+- LLM-Wiki
+- Karpathy LLM Wiki
 source_count: 0
 status: draft
+summary: 'Pattern (Karpathy): LLM biên dịch kiến thức MỘT LẦN vào wiki markdown liên
+  kết chéo rồi giữ cập nhật, thay vì RAG tra-cứu-lại mỗi query.'
 tags:
 - type/concept
 - domain/ai

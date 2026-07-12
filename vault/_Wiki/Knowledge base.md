@@ -1,11 +1,18 @@
 ---
-type: concept
-tags: [type/concept, domain/ai]
-aliases: [KB, Cơ sở tri thức]
-sources: ["[[Knowledge_base|Wikipedia: Knowledge base]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- KB
+- Cơ sở tri thức
 source_count: 1
+sources:
+- '[[Knowledge_base|Wikipedia: Knowledge base]]'
+status: review
+summary: Tập câu viết bằng ngôn ngữ biểu diễn tri thức với giao diện tell/ask + suy
+  luận — khác CSDL thường.
+tags:
+- type/concept
+- domain/ai
+type: concept
+updated: 2026-06-22
 ---
 
 # Knowledge base

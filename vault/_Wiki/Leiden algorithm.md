@@ -6,6 +6,8 @@ source_count: 1
 sources:
 - '[[Leiden_algorithm|Wikipedia: Leiden algorithm]]'
 status: review
+summary: Thuật toán community detection tối ưu modularity, cải tiến Louvain (sửa lỗi
+  cụm kết nối kém).
 tags:
 - type/concept
 - domain/ml

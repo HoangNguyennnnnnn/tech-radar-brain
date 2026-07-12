@@ -1,9 +1,15 @@
 ---
+aliases:
+- PKM
+- Personal Knowledge Management
+- Quản lý tri thức cá nhân
 source_count: 2
 sources:
 - '[[Personal_knowledge_management|Wikipedia: PKM]]'
 - '[[Zettelkasten|Wikipedia: Zettelkasten]]'
 status: review
+summary: 'Quy trình cá nhân thu thập–phân loại–lưu–tìm–chia sẻ kiến thức (bottom-up);
+  kỹ thuật kinh điển: Zettelkasten.'
 tags:
 - domain/pkm
 - type/concept

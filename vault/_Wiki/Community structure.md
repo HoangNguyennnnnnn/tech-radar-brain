@@ -1,11 +1,18 @@
 ---
-type: concept
-tags: [type/concept, domain/ml]
-aliases: [Community detection, Phân cụm cộng đồng]
-sources: ["[[Community_structure|Wikipedia: Community structure]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- Community detection
+- Phân cụm cộng đồng
 source_count: 1
+sources:
+- '[[Community_structure|Wikipedia: Community structure]]'
+status: review
+summary: 'Hiện tượng node trong mạng phức hợp gom thành cụm: dày liên kết bên trong,
+  thưa giữa các cụm.'
+tags:
+- type/concept
+- domain/ml
+type: concept
+updated: 2026-06-22
 ---
 
 # Community structure

@@ -1,8 +1,12 @@
 ---
+aliases:
+- Mem0
 source_count: 1
 sources:
 - '[[2026-06-21_250419413_Mem0_Building_Production-Ready|Mem0 (arXiv 2504.19413)]]'
 status: review
+summary: 'Kiến trúc bộ nhớ dài hạn cho AI agent: trích xuất → hợp nhất → truy hồi
+  thông tin nổi bật qua nhiều phiên (arXiv 2504.19413).'
 tags:
 - type/concept
 type: concept

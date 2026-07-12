@@ -1,8 +1,14 @@
 ---
+aliases:
+- Hermes
+- AI Hermes
+- Nous Research
 source_count: 1
 sources:
 - '[[2026-06-21_httpsrawgithubusercontentcomnousresearch|Hermes Agent README (GitHub)]]'
 status: review
+summary: Hệ sinh thái mô hình + công cụ AI mã nguồn mở, không kiểm duyệt của Nous
+  Research.
 tags:
 - type/entity
 type: entity

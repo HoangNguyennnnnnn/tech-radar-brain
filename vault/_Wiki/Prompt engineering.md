@@ -6,6 +6,8 @@ source_count: 1
 sources:
 - '[[Prompt_engineering|Wikipedia: Prompt engineering]]'
 status: review
+summary: Cấu trúc đầu vào ngôn ngữ tự nhiên để model GenAI cho ra đầu ra mong muốn;
+  họ hàng với context engineering.
 tags:
 - type/concept
 - domain/ai

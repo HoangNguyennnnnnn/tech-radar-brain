@@ -1,4 +1,8 @@
 ---
+aliases:
+- GraphRAG
+- Graph RAG
+- RAG đồ thị
 source_count: 7
 sources:
 - '[[Retrieval_augmented_generation]]'
@@ -9,6 +13,8 @@ sources:
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 - 00_Inbox/2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
 status: draft
+summary: RAG truy hồi trên knowledge graph thay vì chunk văn bản rời — đi theo quan
+  hệ thực thể.
 tags:
 - domain/knowledge-graph
 - type/concept

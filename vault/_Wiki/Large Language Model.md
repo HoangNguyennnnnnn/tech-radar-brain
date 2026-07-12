@@ -1,11 +1,18 @@
 ---
-type: concept
-tags: [type/concept, domain/ai]
-aliases: [LLM, Mô hình ngôn ngữ lớn]
-sources: ["[[Large_language_model|Wikipedia: Large language model]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- LLM
+- Mô hình ngôn ngữ lớn
 source_count: 1
+sources:
+- '[[Large_language_model|Wikipedia: Large language model]]'
+status: review
+summary: Mạng nơ-ron huấn luyện trên khối văn bản khổng lồ cho NLP, đặc biệt là sinh
+  ngôn ngữ; nền của chatbot hiện đại.
+tags:
+- type/concept
+- domain/ai
+type: concept
+updated: 2026-06-22
 ---
 
 # Large Language Model

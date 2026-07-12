@@ -1,8 +1,13 @@
 ---
+aliases:
+- Hermes Agent
+- Hermes tự cải thiện
 source_count: 1
 sources:
 - '[[2026-06-21_httpsrawgithubusercontentcomnousresearch|Hermes Agent README (GitHub)]]'
 status: review
+summary: AI agent tự cải thiện mã nguồn mở của Nous Research với vòng lặp tự học khép
+  kín chạy nền.
 tags:
 - type/entity
 type: entity

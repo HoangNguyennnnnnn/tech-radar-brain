@@ -1,8 +1,13 @@
 ---
+aliases:
+- Hermes 3
+- Hermes-3
 source_count: 1
 sources:
 - '[[2026-06-21_httpsrawgithubusercontentcomnousresearch|Hermes Agent README (GitHub)]]'
 status: review
+summary: Dòng LLM tổng quát của Nous Research, fine-tune trên Llama 3.1 (8B/70B/405B),
+  ít kiểm duyệt.
 tags:
 - type/entity
 type: entity

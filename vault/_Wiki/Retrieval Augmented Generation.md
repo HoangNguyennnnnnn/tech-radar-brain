@@ -1,8 +1,14 @@
 ---
+aliases:
+- RAG
+- Retrieval Augmented Generation
+- Sinh tăng cường truy hồi
 source_count: 1
 sources:
 - '[[Retrieval_augmented_generation|Wikipedia: RAG]]'
 status: review
+summary: Cho LLM truy xuất + chèn thông tin từ nguồn ngoài trước khi trả lời, thay
+  vì chỉ dựa tri thức đã huấn luyện.
 tags:
 - domain/ai
 - type/concept

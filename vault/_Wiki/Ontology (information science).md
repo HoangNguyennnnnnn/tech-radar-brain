@@ -1,11 +1,18 @@
 ---
-type: concept
-tags: [type/concept, domain/knowledge]
-aliases: [Ontology, Bản thể luận]
-sources: ["[[Ontology_information_science|Wikipedia: Ontology (information science)]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- Ontology
+- Bản thể luận
 source_count: 1
+sources:
+- '[[Ontology_information_science|Wikipedia: Ontology (information science)]]'
+status: review
+summary: Biểu diễn hình thức các lớp, thuộc tính, quan hệ giữa khái niệm trong một
+  miền — bộ từ vựng + quan hệ.
+tags:
+- type/concept
+- domain/knowledge
+type: concept
+updated: 2026-06-22
 ---
 
 # Ontology (information science)

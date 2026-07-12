@@ -6,6 +6,8 @@ source_count: 1
 sources:
 - '[[Cosine_similarity|Wikipedia: Cosine similarity]]'
 status: review
+summary: Đo độ giống nhau giữa hai vector bằng cosin của góc (tích vô hướng / tích
+  độ dài), chỉ phụ thuộc hướng, giá trị [−1, 1].
 tags:
 - type/concept
 - domain/ml

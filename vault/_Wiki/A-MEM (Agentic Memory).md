@@ -1,8 +1,14 @@
 ---
+aliases:
+- A-MEM
+- Agentic Memory
+- Bộ nhớ tác tử
 source_count: 1
 sources:
 - '[[2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A|A-MEM (arXiv 2502.12110)]]'
 status: review
+summary: Hệ thống bộ nhớ tự quản cho LLM agent, tổ chức ký ức thành mạng note liên
+  kết kiểu Zettelkasten (arXiv 2502.12110).
 tags:
 - type/concept
 type: concept

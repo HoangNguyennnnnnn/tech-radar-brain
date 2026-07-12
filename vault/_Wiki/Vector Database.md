@@ -1,8 +1,14 @@
 ---
+aliases:
+- Vector DB
+- Vector Database
+- Cơ sở dữ liệu vector
 source_count: 1
 sources:
 - '[[Vector_database|Wikipedia: Vector database]]'
 status: review
+summary: CSDL lưu embedding (vector) + tìm bằng approximate nearest neighbor (ANN)
+  để lấy bản ghi gần nghĩa.
 tags:
 - domain/ai
 - type/concept

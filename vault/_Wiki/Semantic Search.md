@@ -1,9 +1,14 @@
 ---
+aliases:
+- Semantic Search
+- Tìm kiếm ngữ nghĩa
 source_count: 2
 sources:
 - '[[Semantic_search|Wikipedia: Semantic search]]'
 - '[[Information_retrieval|Wikipedia: IR]]'
 status: review
+summary: Tìm kiếm theo nghĩa (hiểu ý định + ngữ cảnh) thay vì khớp từ khoá — dùng
+  vector embedding.
 tags:
 - domain/ai
 - type/concept

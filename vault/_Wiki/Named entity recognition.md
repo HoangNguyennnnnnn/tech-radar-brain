@@ -1,11 +1,18 @@
 ---
-type: concept
-tags: [type/concept, domain/ai]
-aliases: [NER, Nhận dạng thực thể]
-sources: ["[[Named_entity_recognition|Wikipedia: Named-entity recognition]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- NER
+- Nhận dạng thực thể
 source_count: 1
+sources:
+- '[[Named_entity_recognition|Wikipedia: Named-entity recognition]]'
+status: review
+summary: 'Subtask của information extraction: định vị + phân loại thực thể (người/tổ
+  chức/địa điểm...) trong văn bản.'
+tags:
+- type/concept
+- domain/ai
+type: concept
+updated: 2026-06-22
 ---
 
 # Named entity recognition

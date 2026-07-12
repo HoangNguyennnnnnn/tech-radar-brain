@@ -1,11 +1,17 @@
 ---
-type: concept
-tags: [type/concept, domain/ai]
-aliases: [Transformer]
-sources: ["[[Transformer_deep_learning|Wikipedia: Transformer (deep learning)]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- Transformer
 source_count: 1
+sources:
+- '[[Transformer_deep_learning|Wikipedia: Transformer (deep learning)]]'
+status: review
+summary: Họ kiến trúc mạng nơ-ron dựa trên multi-head attention — nền của LLM hiện
+  đại.
+tags:
+- type/concept
+- domain/ai
+type: concept
+updated: 2026-06-22
 ---
 
 # Transformer (deep learning)

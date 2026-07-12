@@ -1,7 +1,13 @@
 ---
+aliases:
+- Persona
+- Hồ sơ chủ nhân
+- Owner persona
 source_count: 0
 sources: []
 status: draft
+summary: Hồ sơ tổng hợp mối quan tâm/cách nghĩ/dự án của chủ nhân, tiêm vào câu trả
+  lời để AI 'trở thành' chủ nhân.
 tags:
 - type/concept
 type: concept

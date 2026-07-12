@@ -1,10 +1,16 @@
 ---
+aliases:
+- KG
+- Knowledge Graph
+- Đồ thị tri thức
 source_count: 3
 sources:
 - '[[Knowledge_graph|Wikipedia: Knowledge graph]]'
 - '[[Graph_database|Wikipedia: Graph database]]'
 - '[[Neo4j|Wikipedia: Neo4j]]'
 status: review
+summary: Knowledge base dùng mô hình đồ thị (node = thực thể, edge = quan hệ) để biểu
+  diễn tri thức liên kết.
 tags:
 - domain/ai
 - type/concept

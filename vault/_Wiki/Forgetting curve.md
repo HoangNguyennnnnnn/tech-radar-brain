@@ -1,11 +1,17 @@
 ---
-type: concept
-tags: [type/concept, domain/pkm]
-aliases: [Đường cong quên lãng]
-sources: ["[[Forgetting_curve|Wikipedia: Forgetting curve]]"]
-updated: 2026-06-22
-status: review
+aliases:
+- Đường cong quên lãng
 source_count: 1
+sources:
+- '[[Forgetting_curve|Wikipedia: Forgetting curve]]'
+status: review
+summary: Mô hình trí nhớ suy giảm theo thời gian khi không ôn lại — nền tảng của spaced
+  repetition.
+tags:
+- type/concept
+- domain/pkm
+type: concept
+updated: 2026-06-22
 ---
 
 # Forgetting curve

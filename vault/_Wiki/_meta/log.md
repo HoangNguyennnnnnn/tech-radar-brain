@@ -729,6 +729,8 @@ orphan=2 broken=10 stale=0
 ## [2026-07-11] lint | 89 trang
 orphan=2 broken=1 stale=0
 
+## [2026-07-11] query | LLM-Wiki compiled knowledge pattern retrieval as reasoning wiki compiler
+
 ## [2026-07-12] dream | 15 weak-tie · 0 nguồn quên · 7 thiếu nguồn
 
 ## [2026-07-12] lint | 89 trang
@@ -736,3 +738,12 @@ orphan=2 broken=10 stale=0
 
 ## [2026-07-12] persona | _Persona.md
 → cập nhật từ 89 trang + 1 note
+
+## [2026-07-12] query | what is A-MEM
+
+## [2026-07-12] query | A-MEM là gì và liên quan gì tới Mem0?
+
+## [2026-07-12] query | A-MEM là gì và liên quan gì tới Mem0?
+
+## [2026-07-12] lint | 89 trang
+orphan=2 broken=0 stale=0

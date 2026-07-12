@@ -6,6 +6,8 @@ source_count: 1
 sources:
 - '[[Spaced_repetition|Wikipedia: Spaced repetition]]'
 status: review
+summary: 'Kỹ thuật học dùng flashcard: thẻ khó hiện dày, thẻ dễ hiện thưa dần — khai
+  thác spacing effect.'
 tags:
 - type/concept
 - domain/pkm

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 31
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Hệ điều hành, Lập trình & Công cụ phát triển phần mềm — Chi tiết
@@ -79,3 +83,6 @@ source_count: 31
 - [[2026-07-01_radar_Former_Microsoft_engineer_shri|Former Microsoft engineer shrinks Notepad down to size]] · [link](https://www.theregister.com/os-platforms/2026/06/30/former-microsoft-engineer-shrinks-notepad-down-to-size/5264319) · 📅 Tue, 30 Jun 2026 14:14:00 +0200
 - [[2026-07-01_radar_Raspberry_Pi_OS_gets_a_new_ker|Raspberry Pi OS gets a new kernel but apparently not a new version number]] · [link](https://www.theregister.com/os-platforms/2026/06/30/raspberry-pi-os-gets-a-new-kernel-but-apparently-not-a-new-version-number/5263609) · 📅 Tue, 30 Jun 2026 12:45:00 +0200
 - [[2026-07-01_radar_No_more_Java_refills_for_Intel|No more Java refills for Intel Macs after JDK 27, says Oracle]] · [link](https://www.theregister.com/software/2026/06/30/no-more-java-refills-for-intel-macs-after-jdk-27-says-oracle/5263667) · 📅 Tue, 30 Jun 2026 12:00:00 +0200
+
+## Liên quan
+- [[Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở]]

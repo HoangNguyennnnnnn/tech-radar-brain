@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D/4D — Chi tiết
@@ -39,3 +43,6 @@ source_count: 11
 - [[2026-07-11_radar_TVTA_Trajectory-Aware_Viseme-G|TVTA: Trajectory-Aware Viseme-Guided Temporal Aggregation for Event-Based Lip Reading]] · [link](https://arxiv.org/abs/2607.08236) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_DreamCharacter-1_From_3D_Gener|DreamCharacter-1: From 3D Generative Foundation Models to Product-Ready Character Generation]] · [link](https://arxiv.org/abs/2607.07817) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_LDFE_Laplacian_Decoupled_Featu|LDFE: Laplacian Decoupled Feature Enhancement Block for Dual-Stream CNN-based RGB-IR Object Detection]] · [link](https://arxiv.org/abs/2607.08076) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức]]

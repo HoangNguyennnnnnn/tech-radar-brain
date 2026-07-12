@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp — Chi tiết
@@ -18,3 +22,7 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-07-11_radar_Hugging_Faces_CEO_on_why_compa|Hugging Face’s CEO on why companies are done renting their AI]] · [link](https://techcrunch.com/2026/07/10/hugging-faces-ceo-on-why-companies-are-done-renting-their-ai/) · 📅 Fri, 10 Jul 2026 14:00:00 +0000
+
+## Liên quan
+- [[Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng]]
+- [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ]]

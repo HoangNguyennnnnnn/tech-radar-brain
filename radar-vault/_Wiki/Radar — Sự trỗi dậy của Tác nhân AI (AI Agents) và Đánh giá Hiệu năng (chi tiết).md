@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-02
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng — Chi tiết
@@ -31,3 +35,6 @@ source_count: 10
 - [[2026-07-02_radar_Ask_the_World_Before_Acting_Bu|Ask the World Before Acting: Budgeted Environment Probing for World-Model Calibration]] · [link](https://arxiv.org/abs/2606.31422) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 - [[2026-07-02_radar_ReGRPO_Reflection-Augmented_Po|ReGRPO: Reflection-Augmented Policy Optimization for Tool-Using Agents]] · [link](https://arxiv.org/abs/2606.31392) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 - [[2026-07-02_radar_Embodied_CAD_Solver-Grounded_L|Embodied CAD: Solver-Grounded LLM Agents for Parametric B-Rep Assembly Modeling]] · [link](https://arxiv.org/abs/2606.31252) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-07'
+updated: '2026-07-12'
 ---
 
 # Khủng hoảng An ninh mạng: Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng
@@ -36,6 +36,7 @@ updated: '2026-07-07'
 - [[2026-06-26_radar_Hacked_Klue_says_criminals_are|Hacked Klue says criminals are deleting stolen customer data, but now other hackers are making threats]] · [link](https://techcrunch.com/2026/06/25/hacked-klue-says-criminals-are-deleting-stolen-customer-data-but-now-other-hackers-are-making-threats/) · 📅 Thu, 25 Jun 2026 16:40:15 +0000
 
 ## Liên quan
+- [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết)]]
 - [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin]]

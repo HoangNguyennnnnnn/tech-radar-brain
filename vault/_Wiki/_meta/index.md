@@ -1,6 +1,6 @@
 ---
 type: moc
-updated: 2026-07-11
+updated: 2026-07-12
 ---
 
 # Index — Catalog wiki
@@ -18,7 +18,7 @@ updated: 2026-07-11
 - [[Knowledge base]] — Trong khoa học máy tính, knowledge base (KB) = tập các "câu" viết bằng ngôn ngữ biểu diễn  · coverage: low (1 nguồn)
 - [[Knowledge Graph]] — [[Knowledge base]] dùng mô hình dữ liệu đồ thị (node = thực thể: đối tượng/sự kiện/khái · coverage: medium (3 nguồn)
 - [[Large Language Model]] — Large Language Model (LLM) là mạng nơ-ron huấn luyện trên khối lượng văn bản khổng lồ cho  · coverage: low (1 nguồn)
-- [[Leiden algorithm]] — Leiden algorithm (Traag et al., ĐH Leiden) là thuật toán community detection, cải tiến của · coverage: low (1 nguồn)
+- [[Leiden algorithm]] — Leiden algorithm (Traag et al., ĐH Leiden) là thuật toán [[Community structure|community d · coverage: low (1 nguồn)
 - [[LLM Wiki Pattern by Andrej Karpathy]] — Nguồn: [[2026-06-20_llm-wiki_GitHub]], 00_Inbox/2026-06-20_gist_LLM_Wiki_2.md · coverage: unsourced
 - [[Mem0]] — Mem0 (arXiv 2504.19413) là kiến trúc bộ nhớ dài hạn cho AI agent, tập trung · coverage: low (1 nguồn)
 - [[Named entity recognition]] — Named entity recognition (NER) — còn gọi entity extraction — là subtask của information · coverage: low (1 nguồn)
@@ -35,7 +35,7 @@ updated: 2026-07-11
 ## Entities
 
 - [[AI Hermes (Nous Research)]] — AI Hermes là hệ sinh thái mô hình + công cụ mã nguồn mở của Nous Research — sứ mệnh đưa · coverage: low (1 nguồn)
-- [[Hermes 3 (LLM)]] — Hermes 3 là dòng LLM tổng quát của [[AI Hermes (Nous Research)]], fine-tune trên Llama · coverage: low (1 nguồn)
+- [[Hermes 3 (LLM)]] — Hermes 3 là dòng [[Large Language Model|LLM]] tổng quát của [[AI Hermes (Nous Research)]], · coverage: low (1 nguồn)
 - [[Hermes Agent]] — Hermes Agent là AI agent tự cải thiện (self-improving) mã nguồn mở của · coverage: low (1 nguồn)
 
 ## Hướng dẫn
@@ -67,7 +67,7 @@ updated: 2026-07-11
 
 - [[Bản đồ — Hướng dẫn sử dụng]] — MOC: điểm vào để học cách dùng "bộ não thứ hai". Bắt đầu từ trên xuống.
 - [[Bản đồ — Kiến trúc kỹ thuật]] — MOC kỹ thuật: giải thích toàn bộ tool ở mức module/hàm. Dành cho người muốn hiểu sâu
-- [[Bản đồ — Quản lý tri thức]] — MOC: bản đồ về cách *tổ chức & truy hồi tri thức cá nhân*, và vì sao dự án chọn LLM-Wiki.
+- [[Bản đồ — Quản lý tri thức]] — MOC: bản đồ về cách *tổ chức & truy hồi tri thức cá nhân*, và vì sao dự án chọn [[Large La
 - [[Bản đồ — RAG và Truy hồi]] — MOC (Map of Content): trang điều hướng gom mọi trang về *truy hồi tăng cường sinh* và
 
 ## Note
@@ -82,7 +82,7 @@ updated: 2026-07-11
 - [[Corrective RAG]] — Corrective RAG thêm một lớp đánh giá chất lượng sau khi retrieve: · coverage: low (1 nguồn)
 - [[Credit Assignment in Generative AI]] — Credit Assignment in Generative AI (Ghi nhận đóng góp trong AI Tạo sinh) là vấn đề pháp lý · coverage: low (1 nguồn)
 - [[Expert Systems]] — Expert Systems (Hệ Chuyên Gia) là một nhánh của Trí tuệ Nhân tạo được thiết kế để mô phỏng · coverage: low (1 nguồn)
-- [[FLARE]] — FLARE sử dụng cơ chế lặp có điều kiện: LLM sinh ra câu tiếp theo, nếu có token có xác suất · coverage: low (1 nguồn)
+- [[FLARE]] — FLARE sử dụng cơ chế lặp có điều kiện: [[Large Language Model|LLM]] sinh ra câu tiếp theo, · coverage: low (1 nguồn)
 - [[Genetic and Evolutionary Algorithms]] — Evolutionary Algorithms (EAs - Thuật toán Tiến hóa) và Genetic Algorithms (GAs - Thuật toá · coverage: low (1 nguồn)
 - [[Hilbert Kernel Interpolator]] — Hilbert Kernel Interpolator là một công cụ ước lượng nội suy hoàn toàn không tham số (para · coverage: low (1 nguồn)
 - [[Learning Layers (LLM Wiki)]] — Learning Layers (Lớp Học tập/Mastery Systems) là một khái niệm nâng cao giúp biến hệ thống · coverage: unsourced
@@ -98,7 +98,7 @@ updated: 2026-07-11
 - [[Non-neural network AI]] — Non-neural network AI (Trí tuệ nhân tạo không dùng mạng nơ-ron) bao gồm các thuật toán và  · coverage: low (1 nguồn)
 - [[OpenHermes (Dataset)]] — OpenHermes (Tiêu biểu là phiên bản OpenHermes 2.5) là một tập dữ liệu (dataset) và chuỗi m · coverage: low (1 nguồn)
 - [[Probabilistic Models]] — Probabilistic Models (Mô hình Xác suất) là một nền tảng cốt lõi trong Trí tuệ Nhân tạo và  · coverage: low (1 nguồn)
-- [[Self-RAG]] — Self-RAG huấn luyện LLM tạo ra các special reflection tokens để tự điều khiển quá trình re · coverage: medium (2 nguồn)
+- [[Self-RAG]] — Self-RAG huấn luyện [[Large Language Model|LLM]] tạo ra các special reflection tokens để t · coverage: medium (2 nguồn)
 - [[Statistically Consistent Interpolation]] — Statistically Consistent Interpolation (SCI) (Nội suy Nhất quán về mặt Thống kê) là một kh · coverage: low (1 nguồn)
 - [[Symbolic AI]] — Symbolic AI (Trí tuệ Nhân tạo Ký hiệu), thường được gọi là GOFAI (Good Old-Fashioned AI),  · coverage: low (1 nguồn)
 - [[Synthetic Data]] — Synthetic Data (Dữ liệu tổng hợp) là dữ liệu được tạo ra một cách nhân tạo nhằm mô phỏng s · coverage: low (1 nguồn)

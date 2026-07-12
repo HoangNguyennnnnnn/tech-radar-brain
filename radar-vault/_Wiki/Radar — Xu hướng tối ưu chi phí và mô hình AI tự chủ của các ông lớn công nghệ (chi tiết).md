@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-11'
+updated: '2026-07-12'
 ---
 
 # Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ — Chi tiết
@@ -47,4 +47,5 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-07-08_radar_Hugging_Face_Models_on_Foundry|Hugging Face Models on Foundry Managed Compute]] · [link](https://huggingface.co/blog/microsoft/foundry-managed-compute) · 📅 Tue, 07 Jul 2026 15:20:06 GMT
 
 ## Liên quan
+- [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]]
 - [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp]]

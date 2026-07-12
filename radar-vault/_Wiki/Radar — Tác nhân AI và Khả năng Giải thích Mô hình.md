@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-05'
+updated: '2026-07-12'
 ---
 
 # Tác nhân AI và Khả năng Giải thích Mô hình
@@ -40,6 +40,7 @@ updated: '2026-07-05'
 - [[2026-06-24_radar_Cycle-Consistent_Neural_Explan|Cycle-Consistent Neural Explanation of Formal Verification Certificates]] · [link](https://arxiv.org/abs/2606.24414) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu AI- Tác nhân Thông minh (Agents) & Đánh giá Đa phương thức]]
 - [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn (chi tiết)]]
 - [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI (chi tiết)]]
 - [[Radar — Mô hình Đa phương tiện và Thị giác Máy tính (chi tiết)]]

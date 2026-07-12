@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-06-27'
+updated: '2026-07-12'
 ---
 
 # Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-06-27'
 - [[2026-06-24_radar_Geometry-Instructed_Video_Edit|Geometry-Instructed Video Editing]] · [link](https://arxiv.org/abs/2606.24225) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]

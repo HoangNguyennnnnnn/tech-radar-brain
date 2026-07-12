@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 17
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh/Video — Chi tiết
@@ -43,3 +47,6 @@ Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật
 - [[2026-06-24_radar_DivRL_Disentangled_Self-Simila|DivRL: Disentangled Self-Similarity Rewards for Diverse Subject-Driven Generation]] · [link](https://arxiv.org/abs/2606.23950) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_DramaDirector_Geometry-Guided_|DramaDirector: Geometry-Guided Short Drama Generation]] · [link](https://arxiv.org/abs/2606.24107) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_EPEdit_Redefining_Image_Editin|EPEdit: Redefining Image Editing with Generative AI and User-Centric Design]] · [link](https://arxiv.org/abs/2606.24057) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]

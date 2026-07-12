@@ -3,13 +3,11 @@ aliases:
 - GraphRAG
 - Graph RAG
 - RAG đồ thị
-source_count: 7
+source_count: 5
 sources:
 - '[[Retrieval_augmented_generation]]'
 - '[[Knowledge_graph]]'
 - '[[PageRank]]'
-- https://alphaxiv.org/abs/2506.05690
-- https://alphaxiv.org/abs/2502.01113
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 - 00_Inbox/2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
 status: draft
@@ -19,7 +17,7 @@ tags:
 - domain/knowledge-graph
 - type/concept
 type: concept
-updated: '2026-06-22'
+updated: '2026-07-12'
 ---
 
 # GraphRAG
@@ -74,3 +72,7 @@ wiki markdown liên kết tay + index.md là đủ, và rẻ hơn nhiều. Graph
 **GFM-RAG** (arXiv 2502.01113): Graph Foundation Model chuyên dụng cho graph retrieval, có thể generalize qua nhiều domain khác nhau.
 
 Chuỗi tiến hoá: [[Retrieval Augmented Generation]] → [[Modular RAG]] → GraphRAG → [[Agentic RAG]] (Graph-Based [[Agentic RAG]]). Xem [[Bản đồ — Các biến thể RAG SOTA]].
+
+## Nguồn gốc
+- Paper gốc: <https://alphaxiv.org/abs/2506.05690>
+- Paper gốc: <https://alphaxiv.org/abs/2502.01113>

@@ -1,13 +1,12 @@
 ---
-source_count: 2
+source_count: 1
 sources:
-- https://alphaxiv.org/abs/2501.09136
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 status: draft
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-12'
 ---
 
 # Agentic RAG
@@ -35,3 +34,6 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây th
 - [[AI Hermes (Nous Research)]]
 - [[AutoGPT]]
 - [[Hermes Agent]]
+
+## Nguồn gốc
+- Paper gốc: <https://alphaxiv.org/abs/2501.09136>

@@ -1,13 +1,12 @@
 ---
-source_count: 2
+source_count: 1
 sources:
-- https://alphaxiv.org/abs/2407.21059
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 status: draft
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-12'
 ---
 
 # Modular RAG
@@ -36,3 +35,6 @@ Modular RAG là bước trung gian quan trọng giữa Advanced RAG (chỉ thêm
 ## Nguồn
 - [[Retrieval Augmented Generation]] — nền tảng
 - arXiv 2407.21059
+
+## Nguồn gốc
+- Paper gốc: <https://alphaxiv.org/abs/2407.21059>

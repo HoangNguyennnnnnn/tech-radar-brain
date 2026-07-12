@@ -1,12 +1,12 @@
 ---
 source_count: 1
 sources:
-- https://alphaxiv.org/abs/2501.09136
+- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 status: draft
 tags:
 - type/note
 type: note
-updated: '2026-06-22'
+updated: '2026-07-12'
 ---
 
 # Corrective RAG (CRAG)
@@ -22,3 +22,6 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 
 ## Nguồn
 - arXiv 2501.09136
+
+## Nguồn gốc
+- Paper gốc: <https://alphaxiv.org/abs/2501.09136>

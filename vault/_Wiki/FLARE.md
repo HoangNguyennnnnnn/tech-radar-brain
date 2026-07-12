@@ -1,12 +1,12 @@
 ---
 source_count: 1
 sources:
-- https://alphaxiv.org/abs/2407.21059
+- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 status: draft
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-12'
 ---
 
 # FLARE (Forward-Looking Active Retrieval)
@@ -20,3 +20,6 @@ Thuộc **Looping Pattern** trong [[Modular RAG]]. Liên quan: [[Self-RAG]], [[C
 
 ## Liên quan
 - [[Retrieval Augmented Generation]]
+
+## Nguồn gốc
+- Paper gốc: <https://alphaxiv.org/abs/2407.21059>

@@ -13,8 +13,8 @@ updated: 2026-07-12
 - [[Community structure]] — Trong mạng phức hợp, community structure là khi các node gom được thành cụm: dày liên kết · coverage: low (1 nguồn)
 - [[Cosine similarity]] — Cosine similarity đo độ giống nhau giữa hai vector khác 0 bằng cosin của góc giữa chúng: · coverage: low (1 nguồn)
 - [[Forgetting curve]] — Forgetting curve (đường cong quên lãng) mô tả trí nhớ suy giảm theo thời gian khi không ôn · coverage: low (1 nguồn)
-- [[GraphRAG]] — GraphRAG = [[Retrieval_augmented_generation|RAG]] nhưng truy hồi trên một · coverage: high (7 nguồn)
-- [[Hồ sơ chủ nhân (persona)]] — AI cần chủ động dùng tool (wiki_update, wiki_supersede) để sửa ngay thông tin sai hoặc bổ  · coverage: unsourced
+- [[GraphRAG]] — GraphRAG = [[Retrieval_augmented_generation|RAG]] nhưng truy hồi trên một · coverage: high (5 nguồn)
+- [[Hồ sơ chủ nhân (persona)]] — Hồ sơ chủ nhân (persona) là bản tổng hợp *mối quan tâm, cách nghĩ, lĩnh vực và dự án* của  · coverage: unsourced
 - [[Knowledge base]] — Trong khoa học máy tính, knowledge base (KB) = tập các "câu" viết bằng ngôn ngữ biểu diễn  · coverage: low (1 nguồn)
 - [[Knowledge Graph]] — [[Knowledge base]] dùng mô hình dữ liệu đồ thị (node = thực thể: đối tượng/sự kiện/khái · coverage: medium (3 nguồn)
 - [[Large Language Model]] — Large Language Model (LLM) là mạng nơ-ron huấn luyện trên khối lượng văn bản khổng lồ cho  · coverage: low (1 nguồn)
@@ -72,7 +72,7 @@ updated: 2026-07-12
 
 ## Note
 
-- [[Agentic RAG]] — Agentic RAG (arXiv 2501.09136, Aditi Singh et al.) là paradigm SOTA nhất hiện tại, nhúng a · coverage: medium (2 nguồn)
+- [[Agentic RAG]] — Agentic RAG (arXiv 2501.09136, Aditi Singh et al.) là paradigm SOTA nhất hiện tại, nhúng a · coverage: low (1 nguồn)
 - [[Applications of Network-free AI]] — Bằng cách sử dụng [[Hilbert Kernel Interpolator]], nghiên cứu về [[Network-free AI]] đã ch · coverage: low (1 nguồn)
 - [[AutoGPT]] — AutoGPT (bởi Significant-Gravitas) là một trong những nền tảng AI Agent tự trị (Autonomous · coverage: low (1 nguồn)
 - [[Awesome LLM Knowledge Bases]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md` · coverage: low (1 nguồn)
@@ -91,14 +91,14 @@ updated: 2026-07-12
 - [[Machine Learning]] — Machine Learning (Học máy) là một nhánh của Trí tuệ nhân tạo (AI) liên quan đến việc phát  · coverage: low (1 nguồn)
 - [[MediaCrawler (NanmiCoder)]] — Công cụ thu thập dữ liệu mạng xã hội đa nền tảng (Python). Điểm hay nhất: không reverse-en · coverage: unsourced
 - [[Model Predictive Control]] — Model Predictive Control (MPC) (Điều khiển Dự báo Mô hình) là một chiến lược điều khiển ti · coverage: low (1 nguồn)
-- [[Modular RAG]] — Modular RAG (arXiv 2407.21059, Yunfan Gao et al.) phá vỡ pipeline tuyến tính cứng nhắc của · coverage: medium (2 nguồn)
+- [[Modular RAG]] — Modular RAG (arXiv 2407.21059, Yunfan Gao et al.) phá vỡ pipeline tuyến tính cứng nhắc của · coverage: low (1 nguồn)
 - [[Nadaraya-Watson Estimator]] — Nadaraya-Watson Estimator (Bộ ước lượng Nadaraya-Watson) là một phương pháp hồi quy phi th · coverage: low (1 nguồn)
 - [[Network-free AI]] — Network-free AI (AI không dùng mạng nơ-ron đa tham số) là một hướng đi mới được đề xuất tr · coverage: low (1 nguồn)
 - [[Nightly Dreaming (LLM Wiki)]] — Nightly Dreaming (Ngủ mơ hàng đêm) là một cơ chế tự động hóa bậc cao trong kiến trúc [[LLM · coverage: low (1 nguồn)
 - [[Non-neural network AI]] — Non-neural network AI (Trí tuệ nhân tạo không dùng mạng nơ-ron) bao gồm các thuật toán và  · coverage: low (1 nguồn)
 - [[OpenHermes (Dataset)]] — OpenHermes (Tiêu biểu là phiên bản OpenHermes 2.5) là một tập dữ liệu (dataset) và chuỗi m · coverage: low (1 nguồn)
 - [[Probabilistic Models]] — Probabilistic Models (Mô hình Xác suất) là một nền tảng cốt lõi trong Trí tuệ Nhân tạo và  · coverage: low (1 nguồn)
-- [[Self-RAG]] — Self-RAG huấn luyện [[Large Language Model|LLM]] tạo ra các special reflection tokens để t · coverage: medium (2 nguồn)
+- [[Self-RAG]] — Self-RAG huấn luyện [[Large Language Model|LLM]] tạo ra các special reflection tokens để t · coverage: low (1 nguồn)
 - [[Statistically Consistent Interpolation]] — Statistically Consistent Interpolation (SCI) (Nội suy Nhất quán về mặt Thống kê) là một kh · coverage: low (1 nguồn)
 - [[Symbolic AI]] — Symbolic AI (Trí tuệ Nhân tạo Ký hiệu), thường được gọi là GOFAI (Good Old-Fashioned AI),  · coverage: low (1 nguồn)
 - [[Synthetic Data]] — Synthetic Data (Dữ liệu tổng hợp) là dữ liệu được tạo ra một cách nhân tạo nhằm mô phỏng s · coverage: low (1 nguồn)

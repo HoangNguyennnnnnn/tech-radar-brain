@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 29
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Nghiên cứu và Phát triển AI (Kỹ thuật) — Chi tiết
@@ -66,3 +70,6 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-06-27_radar_CascadeFormer_Depth-Tapered_Tr|CascadeFormer: Depth-Tapered Transformers Motivated by Gradient Fan-in Asymmetry]] · [link](https://arxiv.org/abs/2606.26538) · 📅 Fri, 26 Jun 2026 00:00:00 -0400
 - [[2026-06-27_radar_Clinical_Harness_for_Governabl|Clinical Harness for Governable Medical AI Skill Ecosystems]] · [link](https://arxiv.org/abs/2606.26494) · 📅 Fri, 26 Jun 2026 00:00:00 -0400
 - [[2026-06-27_radar_What_We_are_Missing_in_Multimo|What We are Missing in Multimodal LLM Evaluation?]] · [link](https://arxiv.org/abs/2606.26348) · 📅 Fri, 26 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Thị trường IPO và Xu hướng Đầu tư Công nghệ — Chi tiết
@@ -24,3 +28,6 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-07-02_radar_Bending_Spoons_defies_SaaS_slu|Bending Spoons defies SaaS slump, surges 40% on first day of trading]] · [link](https://techcrunch.com/2026/07/01/bending-spoons-defies-saas-slump-surges-40-on-first-day-of-trading/) · 📅 Wed, 01 Jul 2026 22:47:04 +0000
 - [[2026-07-02_radar_After_18B_IPO_Bending_Spoons_f|After $18B IPO, Bending Spoons founder says success comes from minimizing luck]] · [link](https://techcrunch.com/2026/07/01/after-18b-ipo-bending-spoons-founder-says-success-comes-from-minimizing-luck/) · 📅 Wed, 01 Jul 2026 22:28:35 +0000
 - [[2026-07-02_radar_Ashton_Kutcher_leaving_Sound_V|Ashton Kutcher leaving Sound Ventures to launch new VC firm with Morgan Beller]] · [link](https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-vc-firm-with-morgan-beller/) · 📅 Wed, 01 Jul 2026 18:47:22 +0000
+
+## Liên quan
+- [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]]

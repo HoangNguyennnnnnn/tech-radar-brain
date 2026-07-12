@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-03
-status: draft
 source_count: 25
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Hạ tầng, Phần cứng và Năng lượng — Chi tiết
@@ -85,3 +89,6 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 - [[2026-06-27_radar_Robotaxis_drive_miles_just_to_|Robotaxis drive miles just to get cleaned and charged; this new startup wants to fix that]] · [link](https://techcrunch.com/2026/06/26/this-silicon-valley-startup-has-raised-10m-to-build-pitstops-to-clean-and-charge-robotaxis/) · 📅 Fri, 26 Jun 2026 13:00:00 +0000
 - [[2026-06-27_radar_ZTE_presents_full-stack_intell|ZTE presents full-stack intelligent energy storage solutions at the Smarter E Europe 2026, powering Europe's energy transition]] · [link](https://www.theregister.com/ai-and-ml/2026/06/26/zte-presents-full-stack-intelligent-energy-storage-solutions-at-the-smarter-e-europe-2026-powering-europes-energy-transition/5263063) · 📅 Fri, 26 Jun 2026 13:56:10 +0200
 - [[2026-06-27_radar_Engineer_accused_of_insider_tr|Engineer accused of insider trading tied to Microsoft's reboot of Three Mile Island nuclear plant]] · [link](https://www.theregister.com/systems/2026/06/26/engineer-accused-of-insider-trading-tied-to-microsofts-reboot-of-three-mile-island-nuclear-plant/5262452) · 📅 Fri, 26 Jun 2026 12:44:00 +0200
+
+## Liên quan
+- [[Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng]]

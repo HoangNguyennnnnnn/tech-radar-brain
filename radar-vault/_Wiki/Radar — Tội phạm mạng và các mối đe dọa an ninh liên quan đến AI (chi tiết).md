@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI — Chi tiết
@@ -20,3 +24,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-07-11_radar_How_the_terrorist_group_Boko_H|How the terrorist group Boko Haram uses frontier AI]] · [link](https://casp.ac/reports/ai-enabled-terrorism) · 📅 Fri, 10 Jul 2026 18:49:26 +0000
 - [[2026-07-11_radar_Florida_ransomware_negotiator_|Florida ransomware negotiator convicted for helping ransomware gang extort US companies]] · [link](https://techcrunch.com/2026/07/10/florida-ransomware-negotiator-convicted-for-helping-ransomware-gang-extort-us-companies/) · 📅 Fri, 10 Jul 2026 14:11:03 +0000
+
+## Liên quan
+- [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ]]

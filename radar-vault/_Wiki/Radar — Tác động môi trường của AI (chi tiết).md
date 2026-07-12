@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-03
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Tác động môi trường của AI — Chi tiết
@@ -19,3 +23,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-07-03_radar_A_warning_sign_about_AIs_real_|A warning sign about AI’s real cost, courtesy of Google and Amazon]] · [link](https://techcrunch.com/2026/07/02/a-warning-sign-about-ais-real-cost-courtesy-of-google-and-amazon/) · 📅 Thu, 02 Jul 2026 19:14:46 +0000
+
+## Liên quan
+- [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]]

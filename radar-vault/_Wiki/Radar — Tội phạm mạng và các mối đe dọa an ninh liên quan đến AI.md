@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-11'
+updated: '2026-07-12'
 ---
 
 # Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI
@@ -30,6 +30,7 @@ updated: '2026-07-11'
 - [[2026-07-11_radar_Florida_ransomware_negotiator_|Florida ransomware negotiator convicted for helping ransomware gang extort US companies]] · [link](https://techcrunch.com/2026/07/10/florida-ransomware-negotiator-convicted-for-helping-ransomware-gang-extort-us-companies/) · 📅 Fri, 10 Jul 2026 14:11:03 +0000
 
 ## Liên quan
+- [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ]]
 - [[Radar — Tác động môi trường của AI]]
 - [[Radar — Tối ưu hóa Mạng 6G bằng Trí tuệ Nhân tạo]]
 - [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin]]

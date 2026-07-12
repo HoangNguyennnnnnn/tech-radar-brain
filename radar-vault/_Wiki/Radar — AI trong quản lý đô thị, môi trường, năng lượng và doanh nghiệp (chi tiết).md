@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp — Chi tiết
@@ -35,3 +39,6 @@ source_count: 9
 - [[2026-07-11_radar_Formal_Mechanisms_for_Market_S|Formal Mechanisms for Market Stability in Self-Interested Agent Societies: A Marketplace Simulation Study]] · [link](https://arxiv.org/abs/2607.08652) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_CommuniWaveA_Machine_Learning_|CommuniWave:A Machine Learning Model for Quantifying the Degree of Temporary Informal Behavior in Urban Communities]] · [link](https://arxiv.org/abs/2607.08554) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_Context_Graphs_for_Proactive_E|Context Graphs for Proactive Enterprise Agents]] · [link](https://arxiv.org/abs/2607.07721) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông]]

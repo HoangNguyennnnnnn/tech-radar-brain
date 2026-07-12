@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-10
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Meta: AI Chip, Mô hình và Tranh cãi dữ liệu — Chi tiết
@@ -19,3 +23,6 @@ Meta đang đẩy mạnh tự chủ hạ tầng với dòng chip MTIA (hợp tá
 - [[2026-07-10_radar_Instagram_users_Heres_how_to_s|Instagram users: Here’s how to stop Meta’s AI from using your photos]] · [link](https://techcrunch.com/2026/07/09/how-to-stop-metas-ai-image-generator-from-using-your-instagram-photos/) · 📅 Thu, 09 Jul 2026 17:56:47 +0000
 - [[2026-07-10_radar_Metas_new_AI_chips_will_begin_|Meta’s new AI chips will begin production in September]] · [link](https://techcrunch.com/2026/07/09/metas-new-ai-chips-will-begin-production-in-september/) · 📅 Thu, 09 Jul 2026 17:17:37 +0000
 - [[2026-07-10_radar_Muse_Spark_11|Muse Spark 1.1]] · [link](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) · 📅 Thu, 09 Jul 2026 14:10:22 +0000
+
+## Liên quan
+- [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]

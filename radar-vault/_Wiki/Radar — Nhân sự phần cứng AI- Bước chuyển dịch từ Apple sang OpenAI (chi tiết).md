@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-12'
 ---
 
 # Nhân sự phần cứng AI: Bước chuyển dịch từ Apple sang OpenAI — Chi tiết
@@ -37,3 +41,6 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 - [[2026-07-11_radar_Apple_sues_OpenAI_accuses_ex-e|Apple sues OpenAI, accuses ex-employees of stealing trade secrets]] · [link](https://9to5mac.com/2026/07/10/apple-sues-openai-trade-secret-theft/) · 📅 Fri, 10 Jul 2026 20:47:09 +0000
 - [[2026-07-11_radar_Filing_College_app_Fizz_accuse|Filing: College app Fizz accuses VC of sharing confidential startup information with rival Sidechat]] · [link](https://techcrunch.com/2026/07/10/filing-college-app-fizz-accuses-vc-of-sharing-confidential-startup-information-with-rival-sidechat/) · 📅 Fri, 10 Jul 2026 17:42:36 +0000
 - [[2026-06-28_radar_Apple_Vision_Pro_exec_is_repor|Apple Vision Pro exec is reportedly leaving for OpenAI]] · [link](https://techcrunch.com/2026/06/27/apple-vision-pro-exec-is-reportedly-leaving-for-openai/) · 📅 Sat, 27 Jun 2026 16:45:09 +0000
+
+## Liên quan
+- [[Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng]]

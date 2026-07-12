@@ -1,0 +1,189 @@
+"""Wizard cài đặt 1 lệnh (`sb setup`) — giết rào cản non-tech.
+
+Hỏi vài câu (chọn AI, dán key) rồi TỰ: ghi .env, tải model embedding, tự cấu hình MCP cho
+client phát hiện được (MERGE, không đè server khác), tạo shortcut desktop chạy Control Panel.
+Hàm THUẦN (env/mcp/shortcut) tách riêng để test; run_wizard chỉ điều phối + prompt.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import shutil
+from pathlib import Path
+
+
+def _repo() -> Path:
+    return Path(__file__).resolve().parent.parent.parent
+
+
+# ── .env (merge, không clobber key có sẵn) ────────────────────────────────────
+
+def env_updates(provider: str, api_key: str = "") -> dict[str, str]:
+    """Khoá .env theo lựa chọn AI. gemini→key+model; ollama→model local; skip→rỗng (chỉ search)."""
+    if provider == "gemini":
+        return {"GEMINI_API_KEY": api_key, "SB_LLM_MODEL": "gemini/gemini-3.5-flash"}
+    if provider == "ollama":
+        return {"SB_LLM_MODEL": "ollama/qwen3"}
+    return {}
+
+
+def merge_env(existing: str, updates: dict[str, str]) -> str:
+    """Cập nhật/thêm khoá, GIỮ nội dung .env cũ (không xoá key khác của user)."""
+    lines = [ln for ln in (existing or "").splitlines()]
+    seen = set()
+    out: list[str] = []
+    for ln in lines:
+        k = ln.split("=", 1)[0].strip() if "=" in ln else None
+        if k in updates:
+            out.append(f"{k}={updates[k]}")
+            seen.add(k)
+        else:
+            out.append(ln)
+    for k, v in updates.items():
+        if k not in seen:
+            out.append(f"{k}={v}")
+    return "\n".join(out).strip() + ("\n" if out else "")
+
+
+def write_env(path: str | Path, provider: str, api_key: str = "") -> None:
+    p = Path(path)
+    existing = p.read_text(encoding="utf-8") if p.exists() else ""
+    p.write_text(merge_env(existing, env_updates(provider, api_key)), encoding="utf-8")
+
+
+# ── MCP config (merge, không đè server khác) ──────────────────────────────────
+
+def find_uv() -> str:
+    """Đường dẫn uv.exe (MCP config cần path đầy đủ trên Windows). '' nếu không thấy."""
+    return shutil.which("uv") or ""
+
+
+def mcp_snippet(uv_path: str, repo: str | Path) -> dict:
+    return {"command": uv_path, "args": ["run", "--directory", str(repo), "sb-mcp"]}
+
+
+def merge_mcp_config(existing: dict | None, snippet: dict) -> dict:
+    """Thêm khoá 'secondbrain' vào mcpServers, GIỮ nguyên mọi server có sẵn."""
+    cfg = dict(existing or {})
+    servers = dict(cfg.get("mcpServers") or {})
+    servers["secondbrain"] = snippet
+    cfg["mcpServers"] = servers
+    return cfg
+
+
+def client_config_paths(home: str | Path | None = None) -> list[tuple[str, Path]]:
+    """(tên client, file config) cho các AI client phổ biến trên máy này."""
+    home = Path(home) if home else Path.home()
+    appdata = Path(os.environ.get("APPDATA") or (home / "AppData" / "Roaming"))
+    repo = _repo()
+    return [
+        ("Claude Desktop", appdata / "Claude" / "claude_desktop_config.json"),
+        ("Cursor (dự án)", repo / ".cursor" / "mcp.json"),
+        ("Claude Code (dự án)", repo / ".mcp.json"),
+    ]
+
+
+def write_mcp_config(path: str | Path, snippet: dict) -> None:
+    """Đọc-merge-ghi (backup file cũ .bak). Tạo mới nếu chưa có."""
+    p = Path(path)
+    existing = {}
+    if p.exists():
+        try:
+            existing = json.loads(p.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            existing = {}
+        p.with_suffix(p.suffix + ".bak").write_text(
+            json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(
+        json.dumps(merge_mcp_config(existing, snippet), ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+
+# ── Desktop shortcut (Windows) ────────────────────────────────────────────────
+
+def shortcut_ps(desktop: str | Path, uv_path: str, repo: str | Path) -> str:
+    """Sinh lệnh PowerShell tạo shortcut '🧠 Bộ Não' → chạy `sb app` (Control Panel)."""
+    lnk = str(Path(desktop) / "🧠 Bộ Não.lnk")
+    repo = str(repo)
+    return (
+        f"$s=(New-Object -ComObject WScript.Shell).CreateShortcut('{lnk}');"
+        f"$s.TargetPath='{uv_path}';$s.Arguments='run --directory \"{repo}\" sb app';"
+        f"$s.WorkingDirectory='{repo}';$s.IconLocation='shell32.dll,13';$s.Save()"
+    )
+
+
+def create_shortcut(desktop: str | Path, uv_path: str, repo: str | Path) -> bool:
+    import subprocess
+
+    try:
+        r = subprocess.run(
+            ["powershell", "-NoProfile", "-Command", shortcut_ps(desktop, uv_path, repo)],
+            capture_output=True, text=True, timeout=30,
+        )
+        return r.returncode == 0
+    except Exception:  # noqa: BLE001
+        return False
+
+
+# ── Wizard điều phối ──────────────────────────────────────────────────────────
+
+def run_wizard() -> None:
+    import typer
+    from rich.console import Console
+
+    c = Console()
+    repo = _repo()
+    c.print("\n[bold]🧠 Cài đặt Bộ Não Thứ Hai[/] — trả lời vài câu, mình lo phần còn lại.\n")
+
+    # 1. Chọn AI
+    c.print("[bold]1/4 · Chọn AI trả lời câu hỏi:[/]")
+    c.print("  [1] Gemini (miễn phí, khuyên dùng)   [2] Ollama (chạy máy, offline)   "
+            "[3] Bỏ qua (chỉ tìm kiếm)")
+    choice = typer.prompt("Chọn 1/2/3", default="1").strip()
+    provider = {"1": "gemini", "2": "ollama", "3": "skip"}.get(choice, "gemini")
+    api_key = ""
+    if provider == "gemini":
+        if typer.confirm("Mở trang lấy API key miễn phí trong trình duyệt?", default=True):
+            import webbrowser
+
+            webbrowser.open("https://aistudio.google.com/app/apikey")
+        api_key = typer.prompt("Dán API key (Enter để bỏ qua)", default="", show_default=False)
+    write_env(repo / ".env", provider, api_key)
+    c.print(f"[green]✓ Đã ghi cấu hình AI ({provider}).[/]\n")
+
+    # 2. Model embedding (tìm kiếm ngữ nghĩa)
+    c.print("[bold]2/4 · Tải model tìm kiếm (1 lần, ~400MB):[/]")
+    if typer.confirm("Tải ngay?", default=True):
+        import subprocess
+
+        subprocess.run(
+            ["uv", "run", "python", "scripts/fetch_embed_model.py"], cwd=str(repo), check=False
+        )
+        c.print("[green]✓ Xong model.[/]\n")
+
+    # 3. Tự cấu hình MCP (để nói chuyện với AI client)
+    c.print("[bold]3/4 · Kết nối với app AI (Claude/Cursor…) — tùy chọn:[/]")
+    uv_path = find_uv()
+    if uv_path:
+        snippet = mcp_snippet(uv_path, repo)
+        for name, path in client_config_paths():
+            if typer.confirm(f"Cấu hình cho {name}?", default=path.exists()):
+                write_mcp_config(path, snippet)
+                c.print(f"  [green]✓ {name}[/]")
+    else:
+        c.print("  [yellow]Không tìm thấy uv — bỏ qua MCP.[/]")
+    c.print("")
+
+    # 4. Shortcut desktop
+    c.print("[bold]4/4 · Tạo shortcut trên desktop:[/]")
+    desktop = Path.home() / "Desktop"
+    if uv_path and desktop.is_dir() and typer.confirm("Tạo shortcut '🧠 Bộ Não'?", default=True):
+        ok = create_shortcut(desktop, uv_path, repo)
+        c.print("[green]✓ Đã tạo shortcut.[/]" if ok else "[yellow]Không tạo được shortcut.[/]")
+
+    c.print("\n[bold green]✅ Xong![/] Bấm shortcut [bold]🧠 Bộ Não[/] trên desktop để bắt đầu, "
+            "hoặc chạy [bold]uv run sb app[/].\n")

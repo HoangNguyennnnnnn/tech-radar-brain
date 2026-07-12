@@ -1,4 +1,4 @@
-# Sao lưu vault: commit snapshot + push lên git remote (Windows).
+﻿# Sao lưu vault: commit snapshot + push lên git remote (Windows).
 #   powershell -File scripts/backup.ps1 [-NoPush] [-Message "..."]
 # - Git là nguồn sự thật; script chỉ tiện tay chạy định kỳ (Task Scheduler / cron).
 # - KHÔNG commit .env/API key (đã có .gitignore); xem docs/backup-sync.md + SECURITY_POLICY.md.

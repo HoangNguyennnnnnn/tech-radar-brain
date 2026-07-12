@@ -55,57 +55,53 @@ flowchart LR
 
 ---
 
-## 4. Cách dùng ĐƠN GIẢN NHẤT
+## 4. Cài đặt (chỉ làm 1 LẦN)
 
-### 🟢 Cách dễ nhất: chỉ cần NÓI CHUYỆN với AI
+1. Tải mã nguồn về máy (nút **Code → Download ZIP** trên GitHub, giải nén).
+2. Vào thư mục vừa giải nén, **double-click** `scripts\install.ps1`.
+   *(Nếu Windows chặn: chuột phải `install.ps1` → **Run with PowerShell**.)*
+3. Làm theo wizard: chọn AI (Gemini **miễn phí** hay bỏ qua), dán key nếu có. Nó tự cài mọi thứ + tạo shortcut **🧠 Bộ Não** trên desktop.
 
-Bạn dùng **Claude** hoặc **Antigravity** (đã kết nối sẵn với bộ não). Cứ nói tự nhiên:
+> Chỉ đúng 1 việc tay này. Xong là dùng được mãi.
 
-| Bạn muốn | Chỉ cần gõ cho AI |
+---
+
+## 5. Cách dùng ĐƠN GIẢN NHẤT — Control Panel
+
+**Double-click shortcut 🧠 Bộ Não** trên desktop → mở ra bảng điều khiển trong trình duyệt với **3 nút**:
+
+| Nút | Làm gì |
 |---|---|
-| Hỏi kiến thức đã có | *"Trong bộ não của tôi, A-MEM là gì?"* |
-| Xem gần đây có gì mới | *"Gần đây công nghệ AI có gì mới?"* |
-| Thêm 1 bài báo/link vào não | *"Lưu link này vào vault: <dán link>"* |
-| Lưu điều vừa học | *"Lưu kiến thức này vào bộ não giúp tôi"* |
+| **➕ Thêm nguồn** | Dán link, hoặc **kéo-thả file** (pdf/word/excel/ppt) → AI tự đọc & viết vào bộ não |
+| **💬 Hỏi** | Gõ câu hỏi → trả lời kèm 📎 nguồn. Tick "câu khó" cho câu đa-bước |
+| **📚 Xem** | Danh sách trang bộ não đã học + nút **💾 Sao lưu** |
 
-AI sẽ **tự tra bộ não trước**, trả lời kèm *"(Từ wiki: tên trang)"*. Bạn không cần nhớ lệnh gì.
+Không gõ lệnh, không terminal. Dưới cùng luôn hiện: *số trang · sức khoẻ · lần sao lưu gần nhất*.
 
-### 🟡 Muốn ĐỌC bằng mắt: mở Obsidian
+### Muốn nói chuyện thẳng với AI (tùy chọn)
+Wizard đã tự kết nối bộ não với **Claude Desktop / Cursor**. Cứ nói tự nhiên: *"Lưu link này vào vault…"*, *"Trong bộ não, A-MEM là gì?"* → AI tự tra + trả lời kèm nguồn.
 
-1. Cài **Obsidian** (miễn phí) → mở thư mục `vault/`.
-2. Xem các trang trong `_Wiki/`, bấm vào link `[[...]]` để nhảy trang.
-3. Bật **Graph view** (biểu tượng vòng tròn) để thấy bản đồ kiến thức nối nhau.
-
-> Xem [plugin-setup.md](plugin-setup.md) để cài vài plugin cho đẹp (không bắt buộc).
-
-### 🟠 Nếu muốn gõ lệnh (tùy chọn) — chỉ cần nhớ 3 lệnh
-
-```bash
-uv run sb wiki ask "câu hỏi của bạn"     # Hỏi, AI trả lời theo mẫu báo cáo + trích nguồn
-uv run sb capture url <link>             # Thả 1 link vào Inbox
-uv run sb wiki ingest <tên-nguồn>        # Bảo AI biến nguồn đó thành trang wiki
-```
+### Muốn xem bản đồ kiến thức đẹp (tùy chọn)
+Cài **Obsidian** (miễn phí) → mở thư mục `vault/` → bật **Graph view** thấy các trang nối nhau. Xem [plugin-setup.md](plugin-setup.md).
 
 ---
 
-## 5. Giữ an toàn & sao lưu (làm 1 lần)
+## 6. An toàn & sao lưu
 
-- **Sao lưu:** chạy `powershell -File scripts/backup.ps1` cuối ngày → tự lưu lên git.
-  Chi tiết: [backup-sync.md](backup-sync.md).
-- **Bí mật:** đừng thả mật khẩu/API key vào vault. Ghi chú nhạy cảm để trong thư mục
-  `secret/` — AI sẽ không gửi lên mạng. Xem [SECURITY_POLICY.md](SECURITY_POLICY.md).
+- **Sao lưu:** bấm nút **💾 Sao lưu** trong Control Panel (hoặc để máy tự sao lưu mỗi đêm). Chi tiết: [backup-sync.md](backup-sync.md).
+- **Bí mật:** đừng thả mật khẩu/API key vào bộ não. Ghi chú nhạy cảm để thư mục `secret/` — AI không gửi lên mạng. Xem [SECURITY_POLICY.md](SECURITY_POLICY.md).
 
 ---
 
-## 6. Gặp trục trặc?
+## 7. Gặp trục trặc?
 
 | Triệu chứng | Cách xử lý |
 |---|---|
-| AI không tự tra bộ não | Khởi động lại Claude/Antigravity (kết nối MCP cần load lại) |
-| Không thấy trang mới trong Obsidian | Bấm nút refresh, hoặc chạy `uv run sb wiki index` |
-| Muốn kiểm tra wiki có lỗi gì | `uv run sb wiki lint` (báo link hỏng, trang cô lập…) |
+| Bấm shortcut không mở gì | Đợi 5–10 giây (lần đầu tải model chậm), hoặc mở lại `http://127.0.0.1:8765` |
+| Hỏi mà không có câu trả lời | Chưa cấu hình AI → chạy lại wizard (`install.ps1`) chọn Gemini free |
+| AI (Claude/Cursor) không tra được | Khởi động lại app đó (kết nối MCP cần load lại) |
 
 ---
 
-> **Tóm lại:** thả nguồn → AI viết wiki → bạn hỏi. Chỉ cần **nói chuyện với AI** là dùng
-> được; Obsidian để đọc; lệnh terminal chỉ khi muốn. Kiến thức càng dùng càng "lãi". 🎯
+> **Tóm lại:** cài 1 lần (`install.ps1`) → mỗi ngày bấm shortcut **🧠 Bộ Não** → 3 nút:
+> Thêm / Hỏi / Xem. Không terminal, không lệnh. Kiến thức càng dùng càng "lãi". 🎯

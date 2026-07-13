@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-07
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-13'
 ---
 
 # Khủng hoảng An ninh mạng: Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng — Chi tiết
@@ -32,3 +36,6 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
 - [[2026-06-26_radar_Ex-Huntress_analyst_claims_com|Ex-Huntress analyst claims company insider fed info to a ransomware crim. Social media drama ensues]] · [link](https://www.theregister.com/cyber-crime/2026/06/25/ex-huntress-analyst-claims-company-insider-fed-info-to-a-ransomware-crim-social-media-drama-ensues/5262538) · 📅 Thu, 25 Jun 2026 22:36:22 +0200
 - [[2026-06-26_radar_Polymarket_says_hackers_stole_|Polymarket says hackers stole users’ funds]] · [link](https://techcrunch.com/2026/06/25/polymarket-says-hackers-stole-users-funds/) · 📅 Thu, 25 Jun 2026 19:58:46 +0000
 - [[2026-06-26_radar_Hacked_Klue_says_criminals_are|Hacked Klue says criminals are deleting stolen customer data, but now other hackers are making threats]] · [link](https://techcrunch.com/2026/06/25/hacked-klue-says-criminals-are-deleting-stolen-customer-data-but-now-other-hackers-are-making-threats/) · 📅 Thu, 25 Jun 2026 16:40:15 +0000
+
+## Liên quan
+- [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ]]

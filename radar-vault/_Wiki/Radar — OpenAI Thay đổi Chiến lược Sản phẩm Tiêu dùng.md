@@ -7,18 +7,18 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-13'
 ---
 
 # OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng
 
-> 📄 Thông tin · 2 nguồn · 🗓 🆕 Mới 2026-07-12
+> 📄 Thông tin · 2 nguồn · 🗓 🔄 Cập nhật 2026-07-13
 
 ## Điểm chính
 
-- OpenAI tuyển dụng Quản lý Sản phẩm (PM) chuyên trách mảng gia đình, người chăm sóc và người cao tuổi khi tệp người dùng ChatGPT già hóa.
-- Khai tử dự án trình duyệt AI ChatGPT Atlas chưa đầy 1 năm sau khi ra mắt do các lỗ hổng bảo mật và thay đổi định hướng sản phẩm.
-- Chuyển dịch tính năng duyệt web sang nền tảng máy tính để bàn mới mang tên ChatGPT Work.
+- OpenAI chính thức khai tử dự án trình duyệt AI ChatGPT Atlas chưa đầy một năm sau khi ra mắt do các lỗ hổng bảo mật nghiêm trọng (như tấn công prompt injection).
+- Hãng chuyển dịch trọng tâm sang nền tảng máy tính "ChatGPT Work", tích hợp ChatGPT, Codex và các tính năng duyệt web của Atlas vào một hệ điều hành hỗ trợ công việc văn phòng.
+- OpenAI đang tuyển dụng Giám đốc Sản phẩm chuyên trách mảng gia đình, người chăm sóc và người cao tuổi khi tệp người dùng ChatGPT trên 35 tuổi tăng mạnh lên 31%.
 
 ## Chi tiết
 
@@ -29,6 +29,6 @@ updated: '2026-07-12'
 - [[2026-07-12_radar_OpenAIs_Atlas_browser_doesnt_m|OpenAI's Atlas browser doesn't make it to its first birthday]] · [link](https://www.theregister.com/ai-and-ml/2026/07/10/openais-atlas-browser-doesnt-make-it-to-its-first-birthday/5269818) · 📅 Fri, 10 Jul 2026 16:59:00 +0200
 
 ## Liên quan
-- [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết)]]
-- [[Radar — Hạ tầng, Phần cứng và Năng lượng (chi tiết)]]
-- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết)]]
+- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]
+- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
+- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-12
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-13'
 ---
 
 # Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI — Chi tiết
@@ -21,3 +25,6 @@ source_count: 3
 - [[2026-07-12_radar_AI_customers_are_coming_around|AI customers are coming around to the idea that small is beautiful]] · [link](https://www.theregister.com/ai-and-ml/2026/07/11/ai-customers-are-coming-around-to-the-idea-that-small-is-beautiful/5268070) · 📅 Sat, 11 Jul 2026 16:11:00 +0200
 - [[2026-07-11_radar_Hugging_Faces_CEO_on_why_compa|Hugging Face’s CEO on why companies are done renting their AI]] · [link](https://techcrunch.com/2026/07/10/hugging-faces-ceo-on-why-companies-are-done-renting-their-ai/) · 📅 Fri, 10 Jul 2026 14:00:00 +0000
 - [[2026-07-11_radar_Different_Teachers_Different_C|Different Teachers, Different Capabilities: Sub-1B On-Device Distillation for Structured Text Enrichment]] · [link](https://arxiv.org/abs/2607.08268) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)]]

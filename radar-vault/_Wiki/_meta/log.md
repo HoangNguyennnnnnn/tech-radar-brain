@@ -1211,3 +1211,39 @@
 
 ## [2026-07-12] evolve | Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ
 → nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông (chi tiết), Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết)
+
+## [2026-07-13] radar | 11 note
+→ mode=llm · 7 cập nhật · 0 archived
+
+## [2026-07-13] evolve | Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ
+→ nối Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết), Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống, Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết)
+
+## [2026-07-13] evolve | Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)
+→ nối Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI, Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-13] evolve | Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu
+→ nối Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp, Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp (chi tiết), Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng (chi tiết)
+
+## [2026-07-13] evolve | Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ
+→ nối Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu (chi tiết), Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng (chi tiết), Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng (chi tiết)
+
+## [2026-07-13] evolve | Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta
+→ nối Radar — Meta- AI Chip, Mô hình và Tranh cãi dữ liệu, Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude), Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web (chi tiết)
+
+## [2026-07-13] evolve | Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn
+→ nối Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI (chi tiết), Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ, Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính (chi tiết)
+
+## [2026-07-13] evolve | Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI
+
+## [2026-07-13] evolve | Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình
+→ nối Radar — Trải nghiệm Người dùng & Dự án Độc đáo, Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất
+
+## [2026-07-13] evolve | Radar — Nghiên cứu Khoa học và Kỹ thuật AI mới
+→ nối Radar — Nghiên cứu AI- Tác nhân Thông minh (Agents) & Đánh giá Đa phương thức, Radar — Nghiên cứu AI- Tác nhân Thông minh (Agents) & Đánh giá Đa phương thức (chi tiết), Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới
+
+## [2026-07-13] evolve | Radar — Thiết kế thương hiệu và định hướng hình ảnh
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Trải nghiệm Người dùng & Dự án Độc đáo (chi tiết), Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết)
+
+## [2026-07-13] evolve | Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ
+→ nối Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ, Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)

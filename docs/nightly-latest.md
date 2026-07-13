@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-07-12
+# Nightly Dreaming — 2026-07-13
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -36,13 +36,12 @@ Lint wiki: 89 trang
   Orphan (không inbound link): 2
     - Hồ sơ chủ nhân (persona)
     - MediaCrawler (NanmiCoder)
-  Broken link [[...]]: 10
+  Broken link [[...]]: 9
     - AutoGPT → [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut]]
     - GraphRAG → [[PageRank]]
     - Knowledge Graph → [[Graph_database]]
     - Knowledge Graph → [[Neo4j]]
     - LLM Wiki Pattern by Andrej Karpathy → [[2026-06-20_llm-wiki_GitHub]]
-    - MediaCrawler (NanmiCoder) → [[Tech Radar]]
     - MediaCrawler (NanmiCoder) → 
 [[2026-06-25_GitHub_-_NanmiCoderMediaCrawler_小红书笔记_评论]]
     - Personal Knowledge Management → [[Zettelkasten]]
@@ -78,47 +77,26 @@ Lint wiki: 89 trang
     - Hilbert Kernel Interpolator
     - LLM Wiki App (lucasastorian)
     - LLM Wiki App (nashsu)
-  Nguồn không truy được (URL chưa capture → provenance đáng ngờ): 8
-    - Agentic RAG → https://alphaxiv.org/abs/2501.09136
-    - Corrective RAG → https://alphaxiv.org/abs/2501.09136
-    - FLARE → https://alphaxiv.org/abs/2407.21059
-    - GraphRAG → https://alphaxiv.org/abs/2506.05690
-    - GraphRAG → https://alphaxiv.org/abs/2502.01113
-    - Modular RAG → https://alphaxiv.org/abs/2407.21059
+  Nguồn không truy được (URL chưa capture → provenance đáng ngờ): 1
     - OpenHermes (Dataset) → 
 https://huggingface.co/datasets/teknium/OpenHermes-2.5
-    - Self-RAG → https://alphaxiv.org/abs/2407.21059
   Sensitive note (bị loại khỏi retrieval/persona): 0
-  Entity/concept thiếu aliases/summary (nền auto-link đa ngữ): 25
-    - A-MEM (Agentic Memory)
-    - AI Hermes (Nous Research)
-    - Community structure
-    - Cosine similarity
-    - Forgetting curve
-    - GraphRAG
-    - Hermes 3 (LLM)
-    - Hermes Agent
-    - Hồ sơ chủ nhân (persona)
-    - Knowledge Graph
-    - Knowledge base
-    - LLM Wiki Pattern by Andrej Karpathy
-    - Large Language Model
-    - Leiden algorithm
-    - Mem0
+  Entity/concept thiếu aliases/summary (nền auto-link đa ngữ): 0
   review_by quá hạn (đề xuất archive — temporal hygiene): 0
 ✓ Layer-1: reindex + đóng 0 lỗi.
-Error Book: 43 lỗi mở / 43 tổng (+43 mới) · 3 luật đang inject.
+Error Book: 10 lỗi mở / 10 tổng (+10 mới) · 2 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-07-12 · 43 lỗi mở / 43 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-07-13 · 10 lỗi mở / 10 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |
 |---|---:|---|
-| dangling_link | 10 | AutoGPT → 
+| dangling_link | 9 | AutoGPT → 
 [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_ |
-| incomplete_page | 25 | thiếu aliases/summary |
-| malformed_ref | 8 | Agentic RAG → https://alphaxiv.org/abs/2501.09136 |
+| incomplete_page | 0 | — |
+| malformed_ref | 1 | OpenHermes (Dataset) → 
+https://huggingface.co/datasets/tekni |
 | unseen_overwrite | 0 | — |
 | index_inconsistency | 0 | — |
 | unsupported_fact | 0 | — |
@@ -129,7 +107,5 @@ Error Book: 43 lỗi mở / 43 tổng (+43 mới) · 3 luật đang inject.
 
 - Chỉ [] tới trang ĐÃ CÓ trong danh sách, hoặc entity bạn đang tạo trong CÙNG 
 lần này. Không link tới trang không tồn tại.
-- Mỗi trang PHẢI đủ: type + summary 1 dòng; entity/concept phải có aliases đa 
-ngữ.
 - Trích nguồn đúng dạng [] hoặc URL đầy đủ ĐÃ capture; không để ref rỗng/sai.
 

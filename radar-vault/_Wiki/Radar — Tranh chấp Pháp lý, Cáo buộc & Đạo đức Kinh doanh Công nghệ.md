@@ -7,18 +7,18 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-13'
 ---
 
 # Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ
 
-> ⚠️ Vấn đề · 4 nguồn · 🗓 🆕 Mới 2026-07-12
+> ⚠️ Vấn đề · 4 nguồn · 🗓 🔄 Cập nhật 2026-07-13
 
 ## Điểm chính
 
-- Apple đệ đơn kiện OpenAI và các cựu nhân viên (bao gồm Tang Tan - Giám đốc Phần cứng OpenAI) vì hành vi đánh cắp bí mật thương mại một cách có hệ thống.
-- Ứng dụng Fizz cáo buộc nhà đầu tư Jerry Lu (quỹ Maveron) lợi dụng danh nghĩa tìm hiểu đầu tư để tuồn thông tin bảo mật cho đối thủ Sidechat.
-- Startup mua sắm Phia (do con gái Bill Gates đồng sáng lập) bị cáo buộc thực hiện hành vi "nhồi nhét cookie" (cookie stuffing) để nhận hoa hồng bất chính và bị đình chỉ khỏi Impact.com.
+- Apple nộp đơn kiện OpenAI cáo buộc các cựu nhân viên (như Tang Tan và Chang Liu) đánh cắp bí mật thương mại phần cứng cho OpenAI.
+- Vụ kiện giữa hai ứng dụng mạng xã hội sinh viên Fizz và Sidechat leo thang khi Fizz cáo buộc nhà đầu tư Jerry Lu (quỹ Maveron) tiết lộ thông tin mật cho đối thủ.
+- Startup mua sắm Phia (đồng sáng lập bởi Phoebe Gates) bị cáo buộc gian lận "cookie stuffing" để nhận hoa hồng bất chính và bị đình chỉ trên Impact.com.
 
 ## Chi tiết
 
@@ -31,6 +31,6 @@ updated: '2026-07-12'
 - [[2026-07-11_radar_Filing_College_app_Fizz_accuse|Filing: College app Fizz accuses VC of sharing confidential startup information with rival Sidechat]] · [link](https://techcrunch.com/2026/07/10/filing-college-app-fizz-accuses-vc-of-sharing-confidential-startup-information-with-rival-sidechat/) · 📅 Fri, 10 Jul 2026 17:42:36 +0000
 
 ## Liên quan
-- [[Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết)]]
-- [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết)]]
-- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]
+- [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết)]]
+- [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]
+- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết)]]

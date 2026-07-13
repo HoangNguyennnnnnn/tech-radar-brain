@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-13'
 ---
 
 # AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp
@@ -38,6 +38,7 @@ updated: '2026-07-12'
 - [[2026-07-11_radar_Context_Graphs_for_Proactive_E|Context Graphs for Proactive Enterprise Agents]] · [link](https://arxiv.org/abs/2607.07721) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]]
 - [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết)]]

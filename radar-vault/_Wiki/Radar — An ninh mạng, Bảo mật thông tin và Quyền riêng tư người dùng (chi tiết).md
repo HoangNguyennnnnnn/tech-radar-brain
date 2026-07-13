@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-09
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-13'
 ---
 
 # An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng — Chi tiết
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-07-09_radar_Googles_deepfake_detector_syst|Google’s deepfake detector system used to debunk McConnell hoax pic]] · [link](https://techcrunch.com/2026/07/08/googles-deepfake-detector-system-used-to-debunk-mcconnell-hoax-pic/) · 📅 Wed, 08 Jul 2026 20:37:03 +0000
 - [[2026-07-09_radar_Meta_wants_its_AI_glasses_to_s|Meta wants its AI glasses to seem less creepy. Its AI strategy says otherwise.]] · [link](https://techcrunch.com/2026/07/08/meta-wants-its-ai-glasses-to-seem-less-creepy-its-ai-strategy-says-otherwise/) · 📅 Wed, 08 Jul 2026 17:11:18 +0000
 - [[2026-07-09_radar_Another_massive_data_breach_ex|Another massive data breach exposed millions of driver’s license numbers]] · [link](https://techcrunch.com/2026/07/08/another-massive-data-breach-exposed-millions-of-drivers-license-numbers/) · 📅 Wed, 08 Jul 2026 16:14:49 +0000
+
+## Liên quan
+- [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ]]

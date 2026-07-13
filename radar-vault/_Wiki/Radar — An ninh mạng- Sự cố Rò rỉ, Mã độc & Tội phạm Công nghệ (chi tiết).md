@@ -1,22 +1,26 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-12
+updated: 2026-07-13
 status: draft
 source_count: 6
 ---
 
 # An ninh mạng: Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ]] · 6 nguồn · 🗓 2026-07-12
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ]] · 6 nguồn · 🗓 2026-07-13
 
 ## Tổng hợp đầy đủ
 
-- **Sự cố của CISA**: Sau khi nhà báo Brian Krebs cảnh báo về việc một nhân viên nhà thầu của CISA vô tình để lộ mật khẩu và thông tin đăng nhập hệ thống chính phủ Mỹ trên kho lưu trữ GitHub công khai, CISA thừa nhận họ không có sẵn kịch bản ứng phó (playbook) cho tình huống này và phải vừa xây dựng quy trình vừa xử lý sự cố, gây chậm trễ trong phản ứng.
-- **Mã độc GigaWiper**: Microsoft Threat Intelligence phát hiện dòng mã độc mới GigaWiper viết bằng ngôn ngữ Golang. Đây là một công cụ phá hoại nguy hiểm khi tích hợp cả khả năng mã hóa tống tiền lẫn các lệnh xóa sạch dữ liệu ở cấp độ đĩa cứng vật lý (ghi đè nội dung thô, xóa siêu dữ liệu phân vùng và buộc khởi động lại hệ thống ngay lập tức).
-- **Chuyên gia bảo mật biến thành tội phạm**: Angelo Martino (Florida) bị kết án hơn 5 năm tù và bị tịch thu hơn 10 triệu USD tài sản (bao gồm thuyền đánh cá hạng sang và xe bán đồ ăn) sau khi cấu kết với hai chuyên gia bảo mật khác để triển khai mã độc tống tiền BlackCat vào các công ty Mỹ trong năm 2023, chiếm đoạt và chia chác hàng triệu USD.
-- **Rò rỉ dữ liệu tại Miinto và NHS**: Nền tảng thời trang Đan Mạch Miinto xác nhận bị xâm nhập hệ thống quản lý đơn hàng, làm lộ tên, email, địa chỉ, số điện thoại và phương thức thanh toán của khách hàng. Trong khi đó, NHS Forth Valley (Scotland) đang điều tra một nhân viên chuyển bảng dữ liệu chứa thông tin của 150 sản phụ từ hệ thống nội bộ sang email cá nhân.
-- **Boko Haram sử dụng AI**: Báo cáo mới tiết lộ tổ chức khủng bố Boko Haram đang khai thác các mô hình AI tiên tiến (frontier AI) cho các hoạt động của mình, dấy lên mối lo ngại sâu sắc về an toàn AI.
+Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và mới theo đúng các yêu cầu của bạn:
+
+*   **Sự cố rò rỉ và phản ứng của CISA**: Trong một báo cáo hậu sự cố, Cơ quan An ninh mạng và Cơ sở hạ tầng Mỹ (CISA) thừa nhận họ không có sẵn kịch bản ứng phó (playbook) khi xảy ra sự cố bảo mật vào tháng 5. Sự việc bắt nguồn từ việc một nhân viên nhà thầu của CISA vô tình tải/để lộ các khóa, mật khẩu và thông tin đăng nhập nhạy cảm của hệ thống chính phủ Mỹ trên kho lưu trữ GitHub công khai. CISA chỉ biết đến sự việc sau khi nhà báo Brian Krebs cảnh báo, dẫn đến việc họ phải vừa xử lý sự cố vừa xây dựng quy trình ứng phó trong thời gian thực, gây chậm trễ trong phản ứng.
+*   **Mã độc hủy diệt GigaWiper**: Microsoft Threat Intelligence phát hiện một loại mã độc backdoor mới chạy trên Windows có tên là GigaWiper, được viết bằng ngôn ngữ Golang. Đây là một công cụ phá hoại nguy hiểm kết hợp cả khả năng mã hóa tống tiền (ransomware) lẫn các tính năng xóa sạch dữ liệu (wiper) ở cấp độ đĩa cứng vật lý (ghi đè nội dung đĩa thô, xóa siêu dữ liệu phân vùng và buộc khởi động lại hệ thống ngay lập tức), khiến dữ liệu bị phá hủy hoàn toàn và không thể giải mã.
+*   **Chuyên gia bảo mật thông đồng với tin tặc**: Angelo Martino (Florida) – một chuyên gia đàm phán mã độc tống tiền làm việc cho một công ty an ninh mạng Mỹ – bị kết án hơn 5 năm tù. Martino cùng hai đồng phạm khác là Kevin Martin và Ryan Goldberg (cũng là các chuyên gia bảo mật) đã thông đồng với nhóm tin tặc BlackCat để triển khai ransomware tấn công các doanh nghiệp Mỹ vào năm 2023, sau đó rửa tiền và chia chác số tiền tống tiền thu được (khoảng 1,2 triệu USD trong một vụ thành công). Chính phủ đã tịch thu hơn 10 triệu USD tài sản và tiền mã hóa từ Martino (bao gồm thuyền đánh cá hạng sang và xe bán đồ ăn).
+*   **Các vụ rò rỉ dữ liệu doanh nghiệp và y tế**: 
+    *   *Nền tảng thương mại điện tử thời trang Miinto (Đan Mạch)* xác nhận một bên thứ ba trái phép đã truy cập vào hệ thống quản lý đơn hàng nội bộ, làm lộ tên, email, địa chỉ vật lý, số điện thoại và phương thức thanh toán của khách hàng (cụ thể là loại thẻ sử dụng, không bao gồm số thẻ hay mã xác thực).
+    *   *NHS Forth Valley (Scotland)* đang điều tra sự cố một nhân viên tự ý chuyển bảng tính chứa dữ liệu nhạy cảm của khoảng 150 sản phụ từ hệ thống thai sản nội bộ sang email cá nhân để phục vụ mục đích phân tích.
+*   **Boko Haram sử dụng AI**: Một báo cáo mới từ CASP cảnh báo về việc tổ chức khủng bố Boko Haram đang bắt đầu khai thác và ứng dụng các công nghệ/mô hình AI tiên tiến (frontier AI) để hỗ trợ các hoạt động cực đoan của mình, dấy lên mối lo ngại sâu sắc về an toàn AI.
 
 ## Nguồn (6)
 - [[2026-07-12_radar_US_cybersecurity_agency_CISA_h|US cybersecurity agency CISA had to build its incident playbook during the incident, agency reveals]] · [link](https://techcrunch.com/2026/07/10/us-cyber-agency-cisa-had-to-build-its-incident-playbook-during-the-incident-agency-reveals/) · 📅 Sat, 11 Jul 2026 01:01:28 +0000

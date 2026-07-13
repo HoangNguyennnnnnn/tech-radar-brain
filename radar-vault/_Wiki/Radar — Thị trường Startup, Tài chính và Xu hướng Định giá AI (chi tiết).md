@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-13'
 ---
 
 # Thị trường Startup, Tài chính và Xu hướng Định giá AI — Chi tiết
@@ -28,3 +32,6 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 - [[2026-07-06_radar_Almost_90_new_unicorns_have_be|Almost 90 new unicorns have been minted so far this year — here they are]] · [link](https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/) · 📅 Sun, 05 Jul 2026 12:47:39 +0000
 - [[2026-07-05_radar_What_is_Mistral_AI_Everything_|What is Mistral AI? Everything to know about the OpenAI competitor]] · [link](https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/) · 📅 Sat, 04 Jul 2026 15:51:32 +0000
 - [[2026-07-05_radar_AI_bills_are_baffling_the_C-su|AI bills are baffling the C-suite after shift to usage-based pricing]] · [link](https://www.theregister.com/ai-and-ml/2026/07/03/ai-bills-are-baffling-the-c-suite-after-shift-to-usage-based-pricing/5266383) · 📅 Fri, 03 Jul 2026 12:35:00 +0200
+
+## Liên quan
+- [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]]

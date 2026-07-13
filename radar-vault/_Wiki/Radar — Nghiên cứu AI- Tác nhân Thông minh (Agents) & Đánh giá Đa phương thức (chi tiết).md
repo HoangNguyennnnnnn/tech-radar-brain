@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-12
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-13'
 ---
 
 # Nghiên cứu AI: Tác nhân Thông minh (Agents) & Đánh giá Đa phương thức — Chi tiết
@@ -26,3 +30,6 @@ source_count: 6
 - [[2026-07-11_radar_Cognitive-structured_Multimoda|Cognitive-structured Multimodal Agent for Multimodal Understanding, Generation, and Editing]] · [link](https://arxiv.org/abs/2607.08497) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_OmniFood-Bench_Evaluating_VLMs|OmniFood-Bench: Evaluating VLMs for Nutrient Reasoning and Personalized Health Advice]] · [link](https://arxiv.org/abs/2607.08423) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_SolarChain-Eval_A_Physics-Cons|SolarChain-Eval: A Physics-Constrained Benchmark for Trustworthy Economic Agents in Decentralized Energy Markets]] · [link](https://arxiv.org/abs/2607.08681) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Nghiên cứu Khoa học và Kỹ thuật AI mới]]

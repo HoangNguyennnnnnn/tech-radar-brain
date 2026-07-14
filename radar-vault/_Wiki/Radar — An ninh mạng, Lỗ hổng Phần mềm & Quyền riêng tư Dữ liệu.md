@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-10'
+updated: '2026-07-14'
 ---
 
 # An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
@@ -62,6 +62,7 @@ updated: '2026-07-10'
 - [[2026-06-24_radar_PHANTOM_A_Large-Scale_Dataset_|PHANTOM: A Large-Scale Dataset of Multimodal Adversarial Attacks for Vision-Language Models]] · [link](https://arxiv.org/abs/2606.24388) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]
 - [[Radar — Thiết bị Phần cứng AI Thế hệ mới]]
 - [[Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng]]

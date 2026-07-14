@@ -19,9 +19,10 @@ updated: 2026-07-13
 - [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn]] — 21 nguồn · 1 ngày trước · *nghiên cứu*
 - [[Radar — Hạ tầng, Phần cứng và Năng lượng]] — 25 nguồn · 4 ngày trước · *nghiên cứu*
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]] — 24 nguồn · 4 ngày trước · *vấn đề*
-- [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng]] — 18 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng]] — 18 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]] — 17 nguồn · 1 ngày trước · *vấn đề*
 - [[Radar — Mô hình Đa phương tiện và Thị giác Máy tính]] — 18 nguồn · 2 ngày trước · *nghiên cứu*
+- [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới]] — 15 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Nghiên cứu Khoa học và Kỹ thuật AI mới]] — 15 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI]] — 15 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]] — 15 nguồn · 2 ngày trước · *nghiên cứu*
@@ -32,38 +33,43 @@ updated: 2026-07-13
 - [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]] — 16 nguồn · 5 ngày trước · *thông tin*
 - [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị]] — 21 nguồn · 9 ngày trước · *nghiên cứu*
 - [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]] — 17 nguồn · 6 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]] — 11 nguồn · mới hôm nay · *vấn đề*
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]] — 12 nguồn · 2 ngày trước · *xu hướng*
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]] — 12 nguồn · 2 ngày trước · *nghiên cứu*
+- [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian]] — 10 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D]] — 11 nguồn · 2 ngày trước · *nghiên cứu*
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình]] — 10 nguồn · 1 ngày trước · *nghiên cứu*
-- [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp]] — 9 nguồn · 1 ngày trước · *nghiên cứu*
+- [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp]] — 9 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng]] — 10 nguồn · 3 ngày trước · *nghiên cứu*
 - [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)]] — 8 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]] — 8 nguồn · mới hôm nay · *vấn đề*
 - [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng]] — 8 nguồn · 1 ngày trước · *vấn đề*
 - [[Radar — Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp]] — 9 nguồn · 3 ngày trước · *vấn đề*
 - [[Radar — Thiết bị Phần cứng AI Thế hệ mới]] — 9 nguồn · 3 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]] — 11 nguồn · 6 ngày trước · *vấn đề*
 - [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L]] — 10 nguồn · 5 ngày trước · *nghiên cứu*
 - [[Radar — Tin tức sự kiện & Thiết kế]] — 10 nguồn · 5 ngày trước · *vấn đề*
+- [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ]] — 7 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]] — 7 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Nghiên cứu AI- Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery]] — 7 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]] — 7 nguồn · mới hôm nay · *vấn đề*
 - [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình]] — 7 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT]] — 7 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]] — 9 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]] — 8 nguồn · 3 ngày trước · *vấn đề*
-- [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ]] — 7 nguồn · 2 ngày trước · *xu hướng*
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]] — 7 nguồn · 2 ngày trước · *xu hướng*
 - [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)]] — 7 nguồn · 2 ngày trước · *nghiên cứu*
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)]] — 8 nguồn · 4 ngày trước · *nghiên cứu*
 - [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ]] — 6 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — Nghiên cứu AI- Tác nhân Thông minh (Agents) & Đánh giá Đa phương thức]] — 6 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Tin tức hệ sinh thái Microsoft và Apple (Windows 10, Bản quyền, Excel, Lập trình]] — 6 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasus]] — 9 nguồn · 6 ngày trước · *vấn đề*
 - [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent]] — 14 nguồn · 13 ngày trước · *nghiên cứu*
 - [[Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu]] — 6 nguồn · 1 ngày trước · *nghiên cứu*
-- [[Radar — Nghiên cứu AI- Tác nhân Thông minh (Agents) & Đánh giá Đa phương thức]] — 6 nguồn · 1 ngày trước · *nghiên cứu*
 - [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông]] — 6 nguồn · 1 ngày trước · *nghiên cứu*
 - [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)]] — 7 nguồn · 4 ngày trước · *nghiên cứu*
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]] — 7 nguồn · 4 ngày trước · *xu hướng*
 - [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ]] — 7 nguồn · 4 ngày trước · *vấn đề*
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]] — 7 nguồn · 4 ngày trước · *xu hướng*
 - [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống]] — 7 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới]] — 15 nguồn · 15 ngày trước · *nghiên cứu*
 - [[Radar — Tin tức khác]] — 8 nguồn · 6 ngày trước · *vấn đề*
 - [[Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật]] — 5 nguồn · 1 ngày trước · *xu hướng*
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]] — 5 nguồn · 1 ngày trước · *nghiên cứu*
@@ -72,18 +78,22 @@ updated: 2026-07-13
 - [[Radar — Học máy và Học tăng cường trong Bài toán Tối ưu]] — 5 nguồn · 2 ngày trước · *nghiên cứu*
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp]] — 5 nguồn · 2 ngày trước · *xu hướng*
 - [[Radar — Chính sách và Quản lý AI]] — 6 nguồn · 5 ngày trước · *vấn đề*
+- [[Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng]] — 4 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El]] — 4 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]] — 4 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Meta- AI Chip, Mô hình và Tranh cãi dữ liệu]] — 4 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn]] — 4 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &]] — 4 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI]] — 4 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ]] — 4 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — Trải nghiệm Người dùng & Dự án Độc đáo]] — 4 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]] — 4 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]] — 6 nguồn · 6 ngày trước · *xu hướng*
-- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]] — 7 nguồn · 9 ngày trước · *thông tin*
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology]] — 7 nguồn · 9 ngày trước · *nghiên cứu*
 - [[Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở]] — 4 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức]] — 4 nguồn · 1 ngày trước · *nghiên cứu*
-- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]] — 4 nguồn · 1 ngày trước · *vấn đề*
 - [[Radar — Thị trường IPO và Xu hướng Đầu tư Công nghệ]] — 4 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]] — 4 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Trải nghiệm Người dùng & Dự án Độc đáo]] — 4 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]] — 4 nguồn · 1 ngày trước · *nghiên cứu*
 - [[Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống]] — 6 nguồn · 7 ngày trước · *nghiên cứu*
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần]] — 6 nguồn · 7 ngày trước · *nghiên cứu*
@@ -91,13 +101,13 @@ updated: 2026-07-13
 - [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp]] — 8 nguồn · 12 ngày trước · *thông tin*
 - [[Radar — Lịch sử máy tính, hệ điều hành cổ điển và tranh chấp bản quyền]] — 5 nguồn · 6 ngày trước · *thông tin*
 - [[Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng]] — 4 nguồn · 3 ngày trước · *vấn đề*
-- [[Radar — Meta- AI Chip, Mô hình và Tranh cãi dữ liệu]] — 4 nguồn · 3 ngày trước · *thông tin*
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật]] — 4 nguồn · 3 ngày trước · *nghiên cứu*
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông]] — 4 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t]] — 3 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]] — 3 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]] — 3 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V]] — 7 nguồn · 13 ngày trước · *nghiên cứu*
 - [[Radar — Nghiên cứu Tối ưu hóa Kiến trúc Transformer & Học máy (Transformer Optimization]] — 7 nguồn · 13 ngày trước · *nghiên cứu*
-- [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]] — 3 nguồn · 1 ngày trước · *xu hướng*
 - [[Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường]] — 4 nguồn · 6 ngày trước · *xu hướng*
 - [[Radar — Hệ sinh thái AI tại Pháp và những cảnh báo về bong bóng đầu tư]] — 4 nguồn · 6 ngày trước · *xu hướng*
 - [[Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n]] — 3 nguồn · 2 ngày trước · *thông tin*
@@ -106,12 +116,13 @@ updated: 2026-07-13
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]] — 3 nguồn · 3 ngày trước · *nghiên cứu*
 - [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á]] — 4 nguồn · 8 ngày trước · *thông tin*
 - [[Radar — AI trong Sáng tạo, Bản quyền và Kinh tế]] — 5 nguồn · 13 ngày trước · *xu hướng*
+- [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp]] — 2 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu]] — 4 nguồn · 10 ngày trước · *vấn đề*
 - [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]] — 2 nguồn · mới hôm nay · *thông tin*
 - [[Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng]] — 2 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng]] — 3 nguồn · 6 ngày trước · *vấn đề*
 - [[Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn]] — 3 nguồn · 6 ngày trước · *nghiên cứu*
-- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]] — 2 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI]] — 2 nguồn · 1 ngày trước · *vấn đề*
 - [[Radar — Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức]] — 4 nguồn · 11 ngày trước · *nghiên cứu*
 - [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization]] — 2 nguồn · 2 ngày trước · *thông tin*
@@ -124,11 +135,14 @@ updated: 2026-07-13
 - [[Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics)]] — 3 nguồn · 11 ngày trước · *xu hướng*
 - [[Radar — AI trong Khảo cổ học và Khám phá Khoa học]] — 2 nguồn · 6 ngày trước · *nghiên cứu*
 - [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent]] — 2 nguồn · 6 ngày trước · *xu hướng*
-- [[Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El]] — 2 nguồn · 7 ngày trước · *thông tin*
 - [[Radar — Phát triển Phần mềm và Lập trình Đồ họa]] — 2 nguồn · 7 ngày trước · *thông tin*
 - [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI]] — 2 nguồn · 7 ngày trước · *vấn đề*
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp]] — 2 nguồn · 8 ngày trước · *nghiên cứu*
+- [[Radar — Giao thức HTTP chính thức bổ sung phương thức QUERY]] — 1 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Sự cố phần cứng Philips Hue Bridge Pro bị -gạch-]] — 1 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Thiết kế thương hiệu và định hướng hình ảnh]] — 1 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]] — 1 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Tận dụng GPU cũ (-E-Waste-) cho phòng thí nghiệm cá nhân]] — 1 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute]] — 2 nguồn · 11 ngày trước · *xu hướng*
 - [[Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI]] — 2 nguồn · 11 ngày trước · *xu hướng*
 - [[Radar — Thị trường Việc làm Công nghệ (Hacker News)]] — 2 nguồn · 11 ngày trước · *thông tin*
@@ -157,11 +171,13 @@ updated: 2026-07-13
 - [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin]] — *vấn đề*
 - [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ]] — *vấn đề*
 - [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ]] — *xu hướng*
+- [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp]] — *xu hướng*
 - [[Radar — Bản quyền âm nhạc thời đại AI (AI Music Copyright & Monetization)]] — *vấn đề*
 - [[Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu]] — *vấn đề*
 - [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]] — *vấn đề*
 - [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web]] — *vấn đề*
 - [[Radar — Chính sách và Quản lý AI]] — *vấn đề*
+- [[Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng]] — *vấn đề*
 - [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng]] — *vấn đề*
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]] — *xu hướng*
 - [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]] — *vấn đề*
@@ -181,6 +197,7 @@ updated: 2026-07-13
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]] — *xu hướng*
 - [[Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI]] — *xu hướng*
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính]] — *xu hướng*
+- [[Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI]] — *xu hướng*
 - [[Radar — Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp]] — *vấn đề*
 - [[Radar — Sự cố Rò rỉ Dữ liệu của KDDI Nhật Bản]] — *vấn đề*
 - [[Radar — Thuế nhập khẩu mới của EU và rào cản đối với linh kiện giá rẻ]] — *vấn đề*
@@ -189,6 +206,7 @@ updated: 2026-07-13
 - [[Radar — Tin tức sự kiện & Thiết kế]] — *vấn đề*
 - [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI]] — *vấn đề*
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ]] — *vấn đề*
+- [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]] — *xu hướng*
 - [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]] — *xu hướng*
 - [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]] — *xu hướng*
 - [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]] — *vấn đề*
@@ -207,28 +225,28 @@ updated: 2026-07-13
 
 ## 🔤 Từ khoá nổi bật (21 ngày · định lượng, 0 LLM)
 
-- **AI** · 288×
-- **Learning** · 273×
-- **Models** · 259×
-- **Agents** · 124×
-- **Language** · 115×
-- **Model** · 113×
-- **LLM** · 110×
-- **Reasoning** · 110×
-- **Data** · 108×
-- **Generation** · 106×
-- **Image** · 93×
-- **Framework** · 92×
-- **Detection** · 84×
-- **Agentic** · 79×
-- **Neural** · 78×
-- **Diffusion** · 75×
-- **Video** · 74×
-- **Multimodal** · 72×
-- **Visual** · 70×
-- **Language Models** · 67×
-- **Large** · 66×
-- **Memory** · 65×
-- **Efficient** · 63×
-- **Foundation** · 62×
-- **Reinforcement** · 61×
+- **AI** · 295×
+- **Learning** · 293×
+- **Models** · 276×
+- **Agents** · 127×
+- **LLM** · 121×
+- **Language** · 119×
+- **Model** · 118×
+- **Reasoning** · 117×
+- **Generation** · 112×
+- **Data** · 106×
+- **Framework** · 98×
+- **Image** · 98×
+- **Detection** · 90×
+- **Agentic** · 84×
+- **Diffusion** · 80×
+- **Neural** · 80×
+- **Multimodal** · 78×
+- **Video** · 75×
+- **Visual** · 73×
+- **Large** · 72×
+- **Language Models** · 72×
+- **Efficient** · 68×
+- **Memory** · 66×
+- **Reinforcement** · 66×
+- **Reinforcement Learning** · 66×

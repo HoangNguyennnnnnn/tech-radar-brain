@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-13'
+updated: '2026-07-14'
 ---
 
 # Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)
@@ -37,6 +37,7 @@ updated: '2026-07-13'
 - [[2026-07-11_radar_Hugging_Faces_CEO_on_why_compa|Hugging Face’s CEO on why companies are done renting their AI]] · [link](https://techcrunch.com/2026/07/10/hugging-faces-ceo-on-why-companies-are-done-renting-their-ai/) · 📅 Fri, 10 Jul 2026 14:00:00 +0000
 
 ## Liên quan
+- [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI (chi tiết)]]
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]]

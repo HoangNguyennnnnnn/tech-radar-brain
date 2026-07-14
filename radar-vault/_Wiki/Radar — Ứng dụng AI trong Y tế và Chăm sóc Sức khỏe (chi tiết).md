@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-11
-status: draft
 source_count: 23
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-14'
 ---
 
 # Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe — Chi tiết
@@ -61,3 +65,6 @@ source_count: 23
 - [[2026-06-28_radar_TAVR-VLM_Risk-Conditioned_Caus|TAVR-VLM: Risk-Conditioned Causal Grounding for Hallucination-Resistant Report Generation]] · [link](https://arxiv.org/abs/2606.26874) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Reducing_Redundancy_in_Whole-S|Reducing Redundancy in Whole-Slide Image Patching for Scalable Indexing and Retrieval]] · [link](https://arxiv.org/abs/2606.26157) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Language-Based_Digital_Twins_f|Language-Based Digital Twins for Elderly Cognitive Assistance]] · [link](https://arxiv.org/abs/2606.27334) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT]]

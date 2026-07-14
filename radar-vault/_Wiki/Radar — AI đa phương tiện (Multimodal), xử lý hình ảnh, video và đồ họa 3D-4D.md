@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-11'
+updated: '2026-07-14'
 ---
 
 # AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D/4D
@@ -40,6 +40,7 @@ updated: '2026-07-11'
 - [[2026-07-11_radar_LDFE_Laplacian_Decoupled_Featu|LDFE: Laplacian Decoupled Feature Enhancement Block for Dual-Stream CNN-based RGB-IR Object Detection]] · [link](https://arxiv.org/abs/2607.08076) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian]]
 - [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]
 - [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết)]]
 - [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D]]

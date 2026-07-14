@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-10
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-14'
 ---
 
 # Thiết bị Phần cứng AI Thế hệ mới — Chi tiết
@@ -39,3 +43,6 @@ source_count: 9
 - [[2026-07-10_radar_ChatGPT_Work|ChatGPT Work]] · [link](https://openai.com/index/chatgpt-for-your-most-ambitious-work/) · 📅 Thu, 09 Jul 2026 17:03:53 +0000
 - [[2026-07-05_radar_Amazon_Leo_constellation_nears|Amazon Leo constellation nears 400 satellites as broadband launch looms]] · [link](https://www.theregister.com/networks/2026/07/03/amazon-leo-constellation-nears-400-satellites-as-broadband-launch-looms/5266588) · 📅 Fri, 03 Jul 2026 18:06:00 +0200
 - [[2026-07-02_radar_SpaceX_has_an_AI_device_protot|SpaceX has an AI device prototype, and it sure sounds phone-ish]] · [link](https://techcrunch.com/2026/07/01/spacex-has-an-ai-device-prototype-and-it-sure-sounds-phone-ish/) · 📅 Wed, 01 Jul 2026 18:54:18 +0000
+
+## Liên quan
+- [[Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El]]

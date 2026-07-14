@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-14'
 ---
 
 # An ninh mạng: Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ — Chi tiết
@@ -29,3 +33,6 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 - [[2026-07-11_radar_Florida_ransomware_negotiator_|Florida ransomware negotiator convicted for helping ransomware gang extort US companies]] · [link](https://techcrunch.com/2026/07/10/florida-ransomware-negotiator-convicted-for-helping-ransomware-gang-extort-us-companies/) · 📅 Fri, 10 Jul 2026 14:11:03 +0000
 - [[2026-07-12_radar_Fashion_mart_Miinto_unzips_bre|Fashion mart Miinto unzips breach details, warns shoppers to watch for phisherfolk]] · [link](https://www.theregister.com/security/2026/07/10/miinto-fesses-up-to-breach-says-customers-open-to-phishing/5269891) · 📅 Fri, 10 Jul 2026 14:10:41 +0200
 - [[2026-07-12_radar_Scot_NHS_Trust_probes_email_st|Scot NHS Trust probes email stuffup involving maternity patients' data]] · [link](https://www.theregister.com/security/2026/07/10/scot-nhs-trust-probes-email-stuffup-involving-maternity-patients-data/5269749) · 📅 Fri, 10 Jul 2026 11:17:54 +0200
+
+## Liên quan
+- [[Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng]]

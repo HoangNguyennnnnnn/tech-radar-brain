@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-14'
 ---
 
 # Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn
@@ -51,6 +51,7 @@ updated: '2026-07-12'
 - [[2026-06-24_radar_Fast_and_Slow_Variational_Cont|Fast and Slow Variational Continual Learning]] · [link](https://arxiv.org/abs/2606.24007) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Sự cố phần cứng Philips Hue Bridge Pro bị -gạch-]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]
 - [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm]]
 - [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI (chi tiết)]]

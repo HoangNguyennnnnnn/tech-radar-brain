@@ -1247,3 +1247,54 @@
 
 ## [2026-07-13] evolve | Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ
 → nối Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ, Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)
+
+## [2026-07-14] radar | 16 note
+→ mode=llm · 2 cập nhật · 0 archived
+
+## [2026-07-14] evolve | Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI
+→ nối Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ, Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ (chi tiết), Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết)
+
+## [2026-07-14] evolve | Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI
+→ nối Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết), Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết), Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI
+
+## [2026-07-14] evolve | Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp
+→ nối Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM), Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token, Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính
+
+## [2026-07-14] evolve | Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng
+→ nối Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ (chi tiết), Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu, Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng
+
+## [2026-07-14] evolve | Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El
+→ nối Radar — Thiết bị Phần cứng AI Thế hệ mới (chi tiết), Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết), Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật
+
+## [2026-07-14] evolve | Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t
+→ nối Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization, Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI (chi tiết), Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết)
+
+## [2026-07-14] evolve | Radar — Tin tức hệ sinh thái Microsoft và Apple (Windows 10, Bản quyền, Excel, Lập trình
+→ nối Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ (chi tiết), Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ, Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ (chi tiết)
+
+## [2026-07-14] evolve | Radar — Sự cố phần cứng Philips Hue Bridge Pro bị -gạch-
+→ nối Radar — Nghiên cứu Tối ưu hóa Kiến trúc Transformer & Học máy (Transformer Optimization, Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin (chi tiết), Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn
+
+## [2026-07-14] evolve | Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &
+→ nối Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới, Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L, Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)
+
+## [2026-07-14] evolve | Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết), Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp (chi tiết)
+
+## [2026-07-14] evolve | Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian
+→ nối Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính, Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D, Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật
+
+## [2026-07-14] evolve | Radar — Nghiên cứu AI- Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery
+→ nối Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết), Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI), Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu (chi tiết)
+
+## [2026-07-14] evolve | Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết), Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết), Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn (chi tiết)
+
+## [2026-07-14] evolve | Radar — Tận dụng GPU cũ (-E-Waste-) cho phòng thí nghiệm cá nhân
+→ nối Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM, Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM (chi tiết), Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết)
+
+## [2026-07-14] evolve | Radar — Giao thức HTTP chính thức bổ sung phương thức QUERY
+→ nối Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu (chi tiết), Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web (chi tiết), Radar — Lịch sử phần cứng & Hạ tầng Internet (Hardware History & Internet Infrastructure (chi tiết)
+
+## [2026-07-14] evolve | Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ
+→ nối Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI, Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu (chi tiết), Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ (chi tiết)

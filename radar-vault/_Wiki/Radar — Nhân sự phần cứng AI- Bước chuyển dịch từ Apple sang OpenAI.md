@@ -1,5 +1,5 @@
 ---
-source_count: 4
+source_count: 7
 status: draft
 tags:
 - type/radar
@@ -7,33 +7,34 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-13'
+updated: '2026-07-14'
 ---
 
 # Nhân sự phần cứng AI: Bước chuyển dịch từ Apple sang OpenAI
 
-> ⚠️ Vấn đề · 4 nguồn · 🗓 🔄 Cập nhật 2026-07-11
+> ⚠️ Vấn đề · 7 nguồn · 🗓 🔄 Cập nhật 2026-07-13
 
 ## Điểm chính
 
-- Apple đệ đơn kiện OpenAI lên Tòa án Liên bang Bắc California cáo buộc đánh cắp bí mật thương mại và vi phạm hợp đồng.
-- Các cựu nhân viên Apple, bao gồm Tang Tan (nguyên VP Thiết kế Sản phẩm iPhone/Apple Watch, hiện là Chief Hardware Officer của OpenAI) và Chang Liu, bị cáo buộc chuyển giao thông tin mật cho OpenAI.
-- Vụ kiện diễn ra trong bối cảnh OpenAI được đồn đoán đang phát triển thiết bị phần cứng AI (có thể là smartphone dựa trên AI agent) cạnh tranh trực tiếp với iPhone.
-- Ứng dụng mạng xã hội sinh viên Fizz cáo buộc nhà đầu tư Jerry Lu (quỹ Maveron) chia sẻ thông tin mật của Fizz cho đối thủ cạnh tranh Sidechat dưới danh nghĩa tìm hiểu đầu tư.
+- Apple chính thức đệ đơn kiện OpenAI cáo buộc đánh cắp bí mật thương mại một cách có hệ thống để xây dựng mảng kinh doanh phần cứng mới.
+- Cựu kỹ sư điện hệ thống của Apple, Chang Liu, bị cáo buộc khai thác lỗi xác thực zero-day để tải hàng loạt tài liệu mật trước khi sang làm việc tại OpenAI.
+- Đơn kiện dài 41 trang mô tả hành vi sai trái này được "bình thường hóa và làm gương bởi ban lãnh đạo" OpenAI.
+- Các cáo buộc bao gồm việc lôi kéo nhân sự Apple, yêu cầu ứng viên mang "linh kiện thực tế" của Apple đến buổi phỏng vấn để trình chiếu.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết)|Nhân sự phần cứng AI: Bước chuyển dịch từ Apple sang OpenAI — chi tiết]]
 
-## Nguồn (4)
+## Nguồn (7)
+- [[2026-07-13_radar_Apple_says_former_employee_exp|Apple says former employee exploited ‘rare’ bug to download confidential files after leaving for OpenAI]] · [link](https://techcrunch.com/2026/07/13/apple-says-former-employee-exploited-rare-bug-to-download-confidential-files-after-leaving-for-openai/) · 📅 Mon, 13 Jul 2026 20:00:17 +0000
+- [[2026-07-13_radar_The_wildest_allegations_in_App|The wildest allegations in Apple’s trade secrets lawsuit against OpenAI]] · [link](https://techcrunch.com/2026/07/13/the-wildest-allegations-in-apples-trade-secrets-lawsuit-against-openai/) · 📅 Mon, 13 Jul 2026 18:22:10 +0000
+- [[2026-07-13_radar_Apple_accuses_OpenAI_of_steali|Apple accuses OpenAI of stealing its core tech secrets]] · [link](https://www.theregister.com/legal/2026/07/13/apple-accuses-openai-of-stealing-its-core-tech-secrets/5270256) · 📅 Mon, 13 Jul 2026 09:31:00 +0200
 - [[2026-07-11_radar_Apple_sues_OpenAI_over_alleged|Apple sues OpenAI over alleged trade secret theft]] · [link](https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/) · 📅 Fri, 10 Jul 2026 21:00:29 +0000
 - [[2026-07-11_radar_Apple_sues_OpenAI_accuses_ex-e|Apple sues OpenAI, accuses ex-employees of stealing trade secrets]] · [link](https://9to5mac.com/2026/07/10/apple-sues-openai-trade-secret-theft/) · 📅 Fri, 10 Jul 2026 20:47:09 +0000
 - [[2026-07-11_radar_Filing_College_app_Fizz_accuse|Filing: College app Fizz accuses VC of sharing confidential startup information with rival Sidechat]] · [link](https://techcrunch.com/2026/07/10/filing-college-app-fizz-accuses-vc-of-sharing-confidential-startup-information-with-rival-sidechat/) · 📅 Fri, 10 Jul 2026 17:42:36 +0000
 - [[2026-06-28_radar_Apple_Vision_Pro_exec_is_repor|Apple Vision Pro exec is reportedly leaving for OpenAI]] · [link](https://techcrunch.com/2026/06/27/apple-vision-pro-exec-is-reportedly-leaving-for-openai/) · 📅 Sat, 27 Jun 2026 16:45:09 +0000
 
 ## Liên quan
-- [[Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng]]
+- [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết)]]
+- [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ (chi tiết)]]
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ]]
-- [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati (chi tiết)]]
-- [[Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n]]
-- [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]

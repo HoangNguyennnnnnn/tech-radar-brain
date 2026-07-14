@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-11'
+updated: '2026-07-14'
 ---
 
 # Công nghệ Tái tạo 3D/4D, Đồ họa Máy tính và Thị giác Máy tính
@@ -54,6 +54,7 @@ updated: '2026-07-11'
 - [[2026-07-02_radar_Thinking_Before_Retrieving_Rob|Thinking Before Retrieving: Robust Zero-Shot Composed Image Retrieval via Strategic Planning and Self-Criticism]] · [link](https://arxiv.org/abs/2606.31222) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian]]
 - [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D]]
 - [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin (chi tiết)]]
 - [[Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường (chi tiết)]]

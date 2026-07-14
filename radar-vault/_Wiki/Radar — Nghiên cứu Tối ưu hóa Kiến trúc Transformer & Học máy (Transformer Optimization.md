@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-30'
+updated: '2026-07-14'
 ---
 
 # Nghiên cứu Tối ưu hóa Kiến trúc Transformer & Học máy (Transformer Optimization 
@@ -36,6 +36,7 @@ updated: '2026-06-30'
 - [[2026-06-30_radar_Layerwise_Progressive_Freezing|Layerwise Progressive Freezing: A Training Scaffold for Depth-Scalable Binary Networks]] · [link](https://arxiv.org/abs/2606.27759) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Sự cố phần cứng Philips Hue Bridge Pro bị -gạch-]]
 - [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)]]
 - [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)]]

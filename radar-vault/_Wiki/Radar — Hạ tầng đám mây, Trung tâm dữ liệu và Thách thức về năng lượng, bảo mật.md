@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-14'
 ---
 
 # Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật
@@ -34,6 +34,7 @@ updated: '2026-07-12'
 - [[2026-07-05_radar_Databricks_unifies_OLTP_and_OL|Databricks unifies OLTP and OLAP, depending on what counts as a copy]] · [link](https://www.theregister.com/databases/2026/07/03/databricks-unifies-oltp-and-olap-depending-on-what-counts-as-a-copy/5265733) · 📅 Fri, 03 Jul 2026 10:30:00 +0200
 
 ## Liên quan
+- [[Radar — Hạ tầng trung tâm dữ liệu- Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El]]
 - [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]]
 - [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA (chi tiết)]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp]]

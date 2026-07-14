@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-13'
+updated: '2026-07-14'
 ---
 
 # Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ
@@ -31,6 +31,7 @@ updated: '2026-07-13'
 - [[2026-07-11_radar_Filing_College_app_Fizz_accuse|Filing: College app Fizz accuses VC of sharing confidential startup information with rival Sidechat]] · [link](https://techcrunch.com/2026/07/10/filing-college-app-fizz-accuses-vc-of-sharing-confidential-startup-information-with-rival-sidechat/) · 📅 Fri, 10 Jul 2026 17:42:36 +0000
 
 ## Liên quan
+- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]
 - [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết)]]

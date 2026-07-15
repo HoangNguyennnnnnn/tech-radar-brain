@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-15'
 ---
 
 # Tác động môi trường của AI
@@ -28,6 +28,7 @@ updated: '2026-07-12'
 - [[2026-07-03_radar_A_warning_sign_about_AIs_real_|A warning sign about AI’s real cost, courtesy of Google and Amazon]] · [link](https://techcrunch.com/2026/07/02/a-warning-sign-about-ais-real-cost-courtesy-of-google-and-amazon/) · 📅 Thu, 02 Jul 2026 19:14:46 +0000
 
 ## Liên quan
+- [[Radar — Hạ tầng công nghệ AI và tác động đến môi trường, kinh tế]]
 - [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]]
 - [[Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI]]
 - [[Radar — Thiết bị Phần cứng AI Thế hệ mới]]

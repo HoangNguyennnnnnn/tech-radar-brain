@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-14'
+updated: '2026-07-15'
 ---
 
 # Nghiên cứu AI: Học máy Lý thuyết & Thuật toán Tối ưu — Chi tiết
@@ -32,6 +32,7 @@ updated: '2026-07-14'
 - [[2026-07-11_radar_MobiDiff_Semantic-Aware_Multi-|MobiDiff: Semantic-Aware Multi-Channel Discrete Diffusion for Human Mobility Data Generation]] · [link](https://arxiv.org/abs/2607.08357) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu khoa học và các tiến bộ kỹ thuật trong công nghệ AI]]
 - [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]]
 - [[Radar — Nghiên cứu AI- Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery]]
 - [[Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức]]

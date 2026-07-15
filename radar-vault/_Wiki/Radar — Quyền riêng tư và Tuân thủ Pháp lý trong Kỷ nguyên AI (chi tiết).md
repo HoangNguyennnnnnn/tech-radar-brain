@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-12'
+updated: '2026-07-15'
 ---
 
 # Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI — Chi tiết
@@ -24,6 +24,7 @@ updated: '2026-07-12'
 - [[2026-07-02_radar_ComplianceGate_Classifier-Gate|ComplianceGate: Classifier-Gated Multi-Tier LLM Routing for Inference in Regulated Industries]] · [link](https://arxiv.org/abs/2606.31163) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Chính sách công nghệ, đời sống số và kỹ thuật hệ thống]]
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ]]
 - [[Radar — Hệ sinh thái AI tại Pháp và những cảnh báo về bong bóng đầu tư]]
 - [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI]]

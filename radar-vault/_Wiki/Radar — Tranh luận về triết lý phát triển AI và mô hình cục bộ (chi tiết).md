@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-15'
 ---
 
 # Tranh luận về triết lý phát triển AI và mô hình cục bộ — Chi tiết
@@ -20,3 +24,6 @@ Mặc dù câu trả lời thông thường là không, Hotz và những ngườ
 
 ## Nguồn (1)
 - [[2026-07-13_radar_Should_AI_help_you_get_away_wi|Should AI help you get away with killing your spouse?]] · [link](https://techcrunch.com/2026/07/13/should-ai-help-you-get-away-with-killing-your-spouse/) · 📅 Mon, 13 Jul 2026 16:31:23 +0000
+
+## Liên quan
+- [[Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới]]

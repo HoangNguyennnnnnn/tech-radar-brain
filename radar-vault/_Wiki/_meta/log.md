@@ -1298,3 +1298,36 @@
 
 ## [2026-07-14] evolve | Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ
 → nối Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI, Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu (chi tiết), Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ (chi tiết)
+
+## [2026-07-15] radar | 10 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-15] evolve | Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI
+→ nối Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết), Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI, Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết)
+
+## [2026-07-15] evolve | Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn
+→ nối Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ, Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết), Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng (chi tiết)
+
+## [2026-07-15] evolve | Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng
+→ nối Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI (chi tiết), Radar — Đầu tư và Xu hướng Thị trường AI (chi tiết), Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính
+
+## [2026-07-15] evolve | Radar — Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI
+→ nối Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng, Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ, Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
+
+## [2026-07-15] evolve | Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới
+→ nối Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ (chi tiết), Radar — Nghiên cứu và Ứng dụng AI (chi tiết), Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ
+
+## [2026-07-15] evolve | Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng
+→ nối Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati (chi tiết), Radar — Ứng dụng AI thực tế, Giải trí và Đời sống (chi tiết), Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông
+
+## [2026-07-15] evolve | Radar — Tranh chấp bản quyền và pháp lý trong đào tạo AI
+→ nối Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI (chi tiết), Radar — AI trong Sáng tạo, Bản quyền và Kinh tế, Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)
+
+## [2026-07-15] evolve | Radar — Hạ tầng công nghệ AI và tác động đến môi trường, kinh tế
+→ nối Radar — Tác động môi trường của AI (chi tiết), Radar — Tác động môi trường của AI, Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp
+
+## [2026-07-15] evolve | Radar — Nghiên cứu khoa học và các tiến bộ kỹ thuật trong công nghệ AI
+→ nối Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết), Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết), Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu (chi tiết)
+
+## [2026-07-15] evolve | Radar — Chính sách công nghệ, đời sống số và kỹ thuật hệ thống
+→ nối Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta, Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết), Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta (chi tiết)

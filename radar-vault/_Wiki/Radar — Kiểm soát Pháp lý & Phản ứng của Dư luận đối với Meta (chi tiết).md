@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-15'
 ---
 
 # Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta — Chi tiết
@@ -24,3 +28,6 @@ source_count: 4
 - [[2026-07-11_radar_Meta_removes_controversial_AI_|Meta removes controversial AI feature on Instagram after backlash]] · [link](https://techcrunch.com/2026/07/10/meta-removes-controversial-ai-feature-on-instagram-after-backlash/) · 📅 Fri, 10 Jul 2026 23:55:07 +0000
 - [[2026-07-11_radar_EU_threatens_Meta_with_fines_o|EU threatens Meta with fines over addictive features on Facebook and Instagram]] · [link](https://techcrunch.com/2026/07/10/eu-threatens-meta-with-fines-over-addictive-features-on-facebook-and-instagram/) · 📅 Fri, 10 Jul 2026 14:19:40 +0000
 - [[2026-07-12_radar_EU_puts_addictive_design_of_Fa|EU puts 'addictive' design of Facebook, Instagram under the DSA microscope]] · [link](https://www.theregister.com/personal-tech/2026/07/10/eu-puts-addictive-design-of-facebook-instagram-under-the-dsa-microscope/5269975) · 📅 Fri, 10 Jul 2026 14:59:00 +0200
+
+## Liên quan
+- [[Radar — Chính sách công nghệ, đời sống số và kỹ thuật hệ thống]]

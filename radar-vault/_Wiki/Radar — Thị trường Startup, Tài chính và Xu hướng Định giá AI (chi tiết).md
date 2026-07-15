@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-14'
+updated: '2026-07-15'
 ---
 
 # Thị trường Startup, Tài chính và Xu hướng Định giá AI — Chi tiết
@@ -34,5 +34,6 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 - [[2026-07-05_radar_AI_bills_are_baffling_the_C-su|AI bills are baffling the C-suite after shift to usage-based pricing]] · [link](https://www.theregister.com/ai-and-ml/2026/07/03/ai-bills-are-baffling-the-c-suite-after-shift-to-usage-based-pricing/5266383) · 📅 Fri, 03 Jul 2026 12:35:00 +0200
 
 ## Liên quan
+- [[Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng]]
 - [[Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t]]
 - [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]]

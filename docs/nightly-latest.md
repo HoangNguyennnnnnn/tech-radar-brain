@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-07-14
+# Nightly Dreaming — 2026-07-15
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -39,8 +39,8 @@ Lint wiki: 89 trang
   Broken link [[...]]: 9
     - AutoGPT → [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut]]
     - GraphRAG → [[PageRank]]
-    - Knowledge Graph → [[Graph_database]]
     - Knowledge Graph → [[Neo4j]]
+    - Knowledge Graph → [[Graph_database]]
     - LLM Wiki Pattern by Andrej Karpathy → [[2026-06-20_llm-wiki_GitHub]]
     - MediaCrawler (NanmiCoder) → 
 [[2026-06-25_GitHub_-_NanmiCoderMediaCrawler_小红书笔记_评论]]
@@ -87,7 +87,7 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
 Error Book: 10 lỗi mở / 10 tổng (+10 mới) · 2 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-07-14 · 10 lỗi mở / 10 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-07-15 · 10 lỗi mở / 10 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |

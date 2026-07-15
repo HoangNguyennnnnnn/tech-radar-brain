@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-09
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-15'
 ---
 
 # Ứng dụng AI thực tế, Giải trí và Đời sống — Chi tiết
@@ -30,3 +34,6 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-07-03_radar_Meta_quietly_launches_vibe-cod|Meta quietly launches vibe-coded gaming app Pocket]] · [link](https://techcrunch.com/2026/07/02/meta-quietly-launches-vibe-coded-gaming-app-pocket/) · 📅 Thu, 02 Jul 2026 18:44:02 +0000
 - [[2026-07-03_radar_Yep_were_using_OpenClaw_to_dat|Yep, we’re using OpenClaw to date now]] · [link](https://techcrunch.com/2026/07/02/yep-were-using-openclaw-to-date-now/) · 📅 Thu, 02 Jul 2026 12:00:00 +0000
 - [[2026-07-03_radar_AI_Native_Games_A_Survey_and_R|AI Native Games: A Survey and Roadmap]] · [link](https://arxiv.org/abs/2607.00527) · 📅 Thu, 02 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng]]

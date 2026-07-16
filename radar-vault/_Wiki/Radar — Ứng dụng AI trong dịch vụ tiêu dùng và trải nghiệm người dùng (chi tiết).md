@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-14
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-16'
 ---
 
 # Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng — Chi tiết
@@ -22,3 +26,6 @@ source_count: 3
 - [[2026-07-14_radar_Apple_opens_its_new_Siri_AI_to|Apple opens its new Siri AI to everyone with the iOS 27 public beta]] · [link](https://techcrunch.com/2026/07/14/apple-opens-its-new-siri-ai-to-everyone-with-the-ios-27-public-beta/) · 📅 Tue, 14 Jul 2026 19:42:27 +0000
 - [[2026-07-14_radar_The_founder_of_Hinge_raised_18|The founder of Hinge raised $18M to build a new AI dating service, Overtone]] · [link](https://techcrunch.com/2026/07/14/the-founder-of-hinge-raised-18m-to-build-a-new-ai-dating-service-overtone/) · 📅 Tue, 14 Jul 2026 19:39:39 +0000
 - [[2026-07-14_radar_Spotify_expands_its_AI_push_wi|Spotify expands its AI push with a ChatGPT-like music assistant]] · [link](https://techcrunch.com/2026/07/14/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant/) · 📅 Tue, 14 Jul 2026 14:06:47 +0000
+
+## Liên quan
+- [[Radar — Chiến lược AI của Apple tại thị trường Trung Quốc]]

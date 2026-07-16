@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-03
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-16'
 ---
 
 # Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu — Chi tiết
@@ -24,3 +28,6 @@ source_count: 4
 - [[2026-07-03_radar_Virginia_bans_sale_of_geolocat|Virginia bans sale of geolocation data]] · [link](https://www.hunton.com/privacy-and-cybersecurity-law-blog/virginia-bans-sale-of-geolocation-data) · 📅 Thu, 02 Jul 2026 21:03:45 +0000
 - [[2026-07-03_radar_Since_Linux_69_LUKS_suspend_st|Since Linux 6.9, LUKS suspend stopped wiping disk-encryption keys from memory]] · [link](https://mathstodon.xyz/@iblech/116769502749142438) · 📅 Thu, 02 Jul 2026 15:25:16 +0000
 - [[2026-07-03_radar_US_government_says_it_got_hack|US government says it got hacked — again]] · [link](https://techcrunch.com/2026/07/02/us-government-says-it-got-hacked-again/) · 📅 Thu, 02 Jul 2026 14:22:36 +0000
+
+## Liên quan
+- [[Radar — Hoạt động của các Big Tech và Tranh chấp pháp lý]]

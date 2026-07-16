@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-14'
+updated: '2026-07-16'
 ---
 
 # Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI
@@ -30,6 +30,9 @@ updated: '2026-07-14'
 - [[2026-07-11_radar_Different_Teachers_Different_C|Different Teachers, Different Capabilities: Sub-1B On-Device Distillation for Structured Text Enrichment]] · [link](https://arxiv.org/abs/2607.08268) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ]]
+- [[Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t]]
+- [[Radar — Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp]]
 - [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]]
 - [[Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI]]
 - [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-04'
+updated: '2026-07-16'
 ---
 
 # Kỷ nguyên AI Agent: Sự chuyển dịch từ Chatbot sang Tác tử tự trị
@@ -51,6 +51,7 @@ updated: '2026-07-04'
 - [[2026-06-26_radar_Recovery_has_to_keep_up_with_A|Recovery has to keep up with AI]] · [link](https://www.theregister.com/ai-and-ml/2026/06/25/recovery-has-to-keep-up-with-ai/5260452) · 📅 Thu, 25 Jun 2026 17:00:00 +0200
 
 ## Liên quan
+- [[Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết)]]

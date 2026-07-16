@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-14'
+updated: '2026-07-16'
 ---
 
 # Ứng dụng AI và Khoa học: Y tế, Vật lý, Thiên văn, Game và IoT
@@ -36,6 +36,7 @@ updated: '2026-07-14'
 - [[2026-07-13_radar_Application_of_machine_learnin|Application of machine learning to monster level prediction in tabletop RPG game design]] · [link](https://arxiv.org/abs/2607.09196) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Y tế và Chăm sóc sức khỏe công nghệ cao]]
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết)]]

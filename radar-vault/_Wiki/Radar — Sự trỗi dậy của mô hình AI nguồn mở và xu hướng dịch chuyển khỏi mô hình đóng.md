@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-15'
+updated: '2026-07-16'
 ---
 
 # Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng
@@ -32,6 +32,7 @@ updated: '2026-07-15'
 - [[2026-07-14_radar_The_real_AI_race_may_no_longer|The real AI race may no longer be at the frontier]] · [link](https://techcrunch.com/2026/07/14/the-real-ai-race-may-no-longer-be-at-the-frontier-open-models-hugging-face/) · 📅 Tue, 14 Jul 2026 14:24:53 +0000
 
 ## Liên quan
+- [[Radar — Chính sách công nghệ, Đầu tư bán dẫn và Quy định quốc tế]]
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]
 - [[Radar — Đầu tư và Xu hướng Thị trường AI (chi tiết)]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI (chi tiết)]]

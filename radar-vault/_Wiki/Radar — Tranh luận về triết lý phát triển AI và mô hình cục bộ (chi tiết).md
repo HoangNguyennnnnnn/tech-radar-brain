@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-15'
+updated: '2026-07-16'
 ---
 
 # Tranh luận về triết lý phát triển AI và mô hình cục bộ — Chi tiết
@@ -26,4 +26,5 @@ Mặc dù câu trả lời thông thường là không, Hotz và những ngườ
 - [[2026-07-13_radar_Should_AI_help_you_get_away_wi|Should AI help you get away with killing your spouse?]] · [link](https://techcrunch.com/2026/07/13/should-ai-help-you-get-away-with-killing-your-spouse/) · 📅 Mon, 13 Jul 2026 16:31:23 +0000
 
 ## Liên quan
+- [[Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn mở]]
 - [[Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới]]

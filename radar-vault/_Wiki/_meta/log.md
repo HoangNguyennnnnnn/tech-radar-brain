@@ -1331,3 +1331,42 @@
 
 ## [2026-07-15] evolve | Radar — Chính sách công nghệ, đời sống số và kỹ thuật hệ thống
 → nối Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta, Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết), Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta (chi tiết)
+
+## [2026-07-16] radar | 12 note
+→ mode=llm · 1 cập nhật · 0 archived
+
+## [2026-07-16] evolve | Radar — Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp
+→ nối Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI, Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết), Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp
+
+## [2026-07-16] evolve | Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t
+→ nối Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI, Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết), Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ (chi tiết)
+
+## [2026-07-16] evolve | Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ
+→ nối Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI, Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t, Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI (chi tiết)
+
+## [2026-07-16] evolve | Radar — Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI
+→ nối Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ (chi tiết), Radar — Tin tức sự kiện & Thiết kế, Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu (chi tiết)
+
+## [2026-07-16] evolve | Radar — Chiến lược AI của Apple tại thị trường Trung Quốc
+→ nối Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng (chi tiết)
+
+## [2026-07-16] evolve | Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC
+→ nối Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết), Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp (chi tiết), Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ (chi tiết)
+
+## [2026-07-16] evolve | Radar — Y tế và Chăm sóc sức khỏe công nghệ cao
+→ nối Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT, Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết), Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn (chi tiết)
+
+## [2026-07-16] evolve | Radar — Chính sách công nghệ, Đầu tư bán dẫn và Quy định quốc tế
+→ nối Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính, Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu, Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng
+
+## [2026-07-16] evolve | Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet
+→ nối Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp, Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết), Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị
+
+## [2026-07-16] evolve | Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn mở
+→ nối Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ (chi tiết), Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-16] evolve | Radar — Hoạt động của các Big Tech và Tranh chấp pháp lý
+→ nối Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ (chi tiết), Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết), Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu (chi tiết)
+
+## [2026-07-16] evolve | Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)
+→ nối Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI, Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết), Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu

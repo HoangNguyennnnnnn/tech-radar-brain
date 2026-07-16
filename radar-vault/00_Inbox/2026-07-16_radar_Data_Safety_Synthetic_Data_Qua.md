@@ -1,0 +1,15 @@
+---
+created: 2026-07-16
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.12165
+published: "Wed, 15 Jul 2026 00:00:00 -0400"
+---
+
+# Data Safety: Synthetic Data Quality Analysis Using CIFAKE Dataset
+
+> Nguồn: https://arxiv.org/abs/2607.12165 · 📅 Wed, 15 Jul 2026 00:00:00 -0400
+
+arXiv:2607.12165v1 Announce Type: new 
+Abstract: Recently, the societal implementation of high-performance image classification models has expanded rapidly. While these models require vast amounts of training data to improve performance, securing sufficient real images is often impractical. As a means to compensate for this shortage, the use of synthetic data is becoming widespread. However, synthetic images are not necessarily equivalent to real images for training purposes. This study systematically analyzes the differences between two types of synthetic images created by different generation methods and real images from three perspectives: high-dimensional feature space, low-level statistics in color space, and the model training process. Furthermore, it experimentally verifies how synthetic data should be utilized by considering realistic data mixing scenarios. This enables the proposal of an evaluation and application strategy for performing preliminary assessments on synthetic images of unknown quality and safely incorporating them into training. This research aims to contribute to enhancing the reliability and safety of image classification models utilizing synthetic images.

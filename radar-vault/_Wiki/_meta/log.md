@@ -1370,3 +1370,33 @@
 
 ## [2026-07-16] evolve | Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)
 → nối Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI, Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết), Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu
+
+## [2026-07-17] radar | 9 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-17] evolve | Radar — An ninh mạng & Sự cố bảo mật doanh nghiệp
+→ nối Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng, Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng (chi tiết), Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng
+
+## [2026-07-17] evolve | Radar — Thách thức triển khai AI trong doanh nghiệp- Chi phí, Bảo mật & Độ tin cậy
+→ nối Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp (chi tiết), Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp, Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)
+
+## [2026-07-17] evolve | Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent
+→ nối Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ (chi tiết), Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-17] evolve | Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung
+→ nối Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati (chi tiết), Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng (chi tiết), Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)
+
+## [2026-07-17] evolve | Radar — Đầu tư, Nhân sự & Xu hướng thị trường Công nghệ-AI
+→ nối Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ, Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp (chi tiết), Radar — Đầu tư và Xu hướng Thị trường AI (chi tiết)
+
+## [2026-07-17] evolve | Radar — Pháp lý, Độc quyền & Chủ quyền số
+→ nối Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web (chi tiết), Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết), Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)
+
+## [2026-07-17] evolve | Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI
+→ nối Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning), Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết), Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức (chi tiết)
+
+## [2026-07-17] evolve | Radar — Rủi ro hạ tầng, Phần cứng & Hệ điều hành
+→ nối Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ, Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng (chi tiết), Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng (chi tiết)
+
+## [2026-07-17] evolve | Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở, Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)

@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-13'
+updated: '2026-07-17'
 ---
 
 # Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ
@@ -37,6 +37,7 @@ updated: '2026-07-13'
 - [[2026-06-24_radar_How_to_invest_when_everything_|How to invest when everything is moving too fast]] · [link](https://techcrunch.com/2026/06/23/how-to-invest-when-everything-is-moving-too-fast/) · 📅 Wed, 24 Jun 2026 06:26:11 +0000
 
 ## Liên quan
+- [[Radar — Đầu tư, Nhân sự & Xu hướng thị trường Công nghệ-AI]]
 - [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính]]

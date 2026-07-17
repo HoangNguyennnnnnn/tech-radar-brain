@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-15'
+updated: '2026-07-17'
 ---
 
 # An ninh mạng: Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ
@@ -35,6 +35,7 @@ updated: '2026-07-15'
 - [[2026-07-12_radar_Scot_NHS_Trust_probes_email_st|Scot NHS Trust probes email stuffup involving maternity patients' data]] · [link](https://www.theregister.com/security/2026/07/10/scot-nhs-trust-probes-email-stuffup-involving-maternity-patients-data/5269749) · 📅 Fri, 10 Jul 2026 11:17:54 +0200
 
 ## Liên quan
+- [[Radar — Rủi ro hạ tầng, Phần cứng & Hệ điều hành]]
 - [[Radar — Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI]]
 - [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng (chi tiết)]]
 - [[Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng (chi tiết)]]

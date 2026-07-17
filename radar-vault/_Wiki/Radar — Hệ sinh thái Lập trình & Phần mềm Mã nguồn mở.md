@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-17'
 ---
 
 # Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở
@@ -32,6 +32,7 @@ updated: '2026-07-12'
 - [[2026-07-12_radar_Red_Hat_offers_RHEL_support_fo|Red Hat offers RHEL support ‘forever’ for those who need to lock in to legacy tech]] · [link](https://www.theregister.com/os-platforms/2026/07/10/red-hat-offers-rhel-support-forever-for-those-who-need-to-lock-in-to-legacy-tech/5269640) · 📅 Fri, 10 Jul 2026 06:46:49 +0200
 
 ## Liên quan
+- [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng]]
 - [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết)]]

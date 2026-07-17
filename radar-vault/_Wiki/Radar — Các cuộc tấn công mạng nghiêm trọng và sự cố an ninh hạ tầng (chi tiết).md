@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-17'
 ---
 
 # Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng — Chi tiết
@@ -27,3 +31,7 @@ Ngoài ra, Progress Software đã phải gửi cảnh báo khẩn cấp yêu c�
 - [[2026-07-13_radar_EU_and_UK_officially_blame_Rus|EU and UK officially blame Russian spies for cyberattack on Poland's power grid]] · [link](https://www.theregister.com/security/2026/07/13/uk-eu-officially-pin-poland-energy-cyberattack-on-russia/5270458) · 📅 Mon, 13 Jul 2026 17:39:52 +0200
 - [[2026-07-13_radar_World_Cup_grudge_attackers_may|World Cup grudge attackers may have scored Argentine FA access via year-old infostealer infection]] · [link](https://www.theregister.com/security/2026/07/13/world-cup-grudge-attackers-may-have-scored-argentine-fa-access-via-year-old-infostealer-infection/5270302) · 📅 Mon, 13 Jul 2026 14:02:00 +0200
 - [[2026-07-13_radar_Progress_orders_emergency_Shar|Progress orders emergency ShareFile server shutdown over mystery security threat]] · [link](https://www.theregister.com/security/2026/07/13/progress-orders-emergency-sharefile-server-shutdown-over-mystery-security-threat/5270281) · 📅 Mon, 13 Jul 2026 12:31:00 +0200
+
+## Liên quan
+- [[Radar — Rủi ro hạ tầng, Phần cứng & Hệ điều hành]]
+- [[Radar — An ninh mạng & Sự cố bảo mật doanh nghiệp]]

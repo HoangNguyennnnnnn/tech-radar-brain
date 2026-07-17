@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-14'
+updated: '2026-07-17'
 ---
 
 # Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng
@@ -32,6 +32,7 @@ updated: '2026-07-14'
 - [[2026-07-13_radar_Progress_orders_emergency_Shar|Progress orders emergency ShareFile server shutdown over mystery security threat]] · [link](https://www.theregister.com/security/2026/07/13/progress-orders-emergency-sharefile-server-shutdown-over-mystery-security-threat/5270281) · 📅 Mon, 13 Jul 2026 12:31:00 +0200
 
 ## Liên quan
+- [[Radar — An ninh mạng & Sự cố bảo mật doanh nghiệp]]
 - [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]
 - [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ (chi tiết)]]

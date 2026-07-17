@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-16'
+updated: '2026-07-17'
 ---
 
 # Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp — Chi tiết
@@ -29,5 +29,6 @@ Trong khi đó, chương trình podcast "The Kettle" của The Register thảo l
 - [[2026-07-13_radar_Sticker_shock_has_execs_rethin|Sticker shock has execs rethinking this whole AI thing]] · [link](https://www.theregister.com/ai-and-ml/2026/07/13/sticker-shock-has-execs-rethinking-this-whole-ai-thing-1/5270073) · 📅 Mon, 13 Jul 2026 16:16:00 +0200
 
 ## Liên quan
+- [[Radar — Thách thức triển khai AI trong doanh nghiệp- Chi phí, Bảo mật & Độ tin cậy]]
 - [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC]]
 - [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn]]

@@ -1,0 +1,15 @@
+---
+created: 2026-07-17
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.14581
+published: "Fri, 17 Jul 2026 00:00:00 -0400"
+---
+
+# Multi-LLM Collaborative MRI Report Generation for Visual Instruction Tuning in Brain Oncology
+
+> Nguồn: https://arxiv.org/abs/2607.14581 · 📅 Fri, 17 Jul 2026 00:00:00 -0400
+
+arXiv:2607.14581v1 Announce Type: new 
+Abstract: Recent advances in large language models (LLMs) and their extension to vision-language models (VLMs) have made it easier to combine text and images for tasks such as report generation. Existing VLMs in medicine typically focus on 2D images (chest X-rays), and their extension to 3D imaging has been difficult because of the lack of paired 3D imaging-text data. Thus, we introduce a new method for creating a 3D image-text dataset for brain oncology using 3D MRI scans of glioma and meningioma cases. We use a cooperative system in which several LLMs work together to generate and check reports, ensuring that they are accurate and clear. By leveraging the new 3D MRI-text dataset, we further build a VLM that converts MRI scans into tokens and aligns them with text instructions. Our VLM performed better in report generation and visual question answering tasks than other 2D and 3D methods. Our method not only improves the quality of reports but also helps with better diagnosis and treatment in brain oncology.

@@ -1400,3 +1400,39 @@
 
 ## [2026-07-17] evolve | Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng
 → nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở, Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)
+
+## [2026-07-18] radar | 11 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-18] evolve | Radar — Đầu tư mạo hiểm, Định giá doanh nghiệp và Sự kiện khởi nghiệp
+→ nối Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute (chi tiết), Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI, Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute
+
+## [2026-07-18] evolve | Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc
+→ nối Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI, Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ, Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ (chi tiết)
+
+## [2026-07-18] evolve | Radar — Sự cố hạ tầng đám mây và Khủng hoảng chuỗi cung ứng bán dẫn
+→ nối Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute (chi tiết), Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC, Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)
+
+## [2026-07-18] evolve | Radar — Robot thông minh và Công nghệ xe tự hành
+→ nối Radar — Xe tự hành và Mô phỏng Giao thông thông minh, Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics), Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics) (chi tiết)
+
+## [2026-07-18] evolve | Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh
+→ nối Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM), Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết), Radar — Nghiên cứu khoa học và các tiến bộ kỹ thuật trong công nghệ AI
+
+## [2026-07-18] evolve | Radar — Phát triển Tác nhân AI (AI Agents) và Hệ thống tự trị
+→ nối Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI), Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết), Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn (chi tiết)
+
+## [2026-07-18] evolve | Radar — Ứng dụng AI trong Y tế và Chăm sóc sức khỏe
+→ nối Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn, Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần
+
+## [2026-07-18] evolve | Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính
+→ nối Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V, Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu, Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V (chi tiết)
+
+## [2026-07-18] evolve | Radar — Ứng dụng AI trong Nông nghiệp và Nhận diện sinh học
+→ nối Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology, Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức (chi tiết)
+
+## [2026-07-18] evolve | Radar — An ninh mạng và Tội phạm công nghệ
+→ nối Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng (chi tiết), Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI, Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng
+
+## [2026-07-18] evolve | Radar — Kỷ niệm và Phát triển cộng đồng lập trình
+→ nối Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng (chi tiết), Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)

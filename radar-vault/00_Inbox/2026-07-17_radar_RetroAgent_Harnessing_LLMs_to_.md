@@ -1,0 +1,15 @@
+---
+created: 2026-07-17
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.14512
+published: "Fri, 17 Jul 2026 00:00:00 -0400"
+---
+
+# RetroAgent: Harnessing LLMs to Search Over Structured Memory for Agentic Retrosynthesis Planning
+
+> Nguồn: https://arxiv.org/abs/2607.14512 · 📅 Fri, 17 Jul 2026 00:00:00 -0400
+
+arXiv:2607.14512v1 Announce Type: new 
+Abstract: Multi-step retrosynthesis planning seeks to decompose a target molecule into commercially available building blocks through a sequence of feasible reactions. The vast combinatorial search space makes this task challenging even for expert chemists. Traditional methods combine tree search with offline-trained value networks that score candidates in isolation, without reasoning about complete multi-step routes. Recent work leverages Large Language Models (LLMs) for this task, but relies on simple interfaces that limit exploration of the full search space. We introduce RetroAgent, an LLM agent that bridges symbolic search and neural reasoning through a harness with structured memory. Through memory and chemistry tools, the agent observes the full search state, including explored routes, available alternatives, and properties of intermediates, enabling informed decisions grounded in both global progress and domain knowledge. Experiments on in-distribution and out-of-distribution benchmarks demonstrate that RetroAgent delivers strong performance and generalization.

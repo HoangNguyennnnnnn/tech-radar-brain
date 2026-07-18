@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-07-17'
+updated: '2026-07-18'
 ---
 
 # Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token — Chi tiết
@@ -30,6 +30,7 @@ updated: '2026-07-17'
 - [[2026-06-25_radar_Database_vendors_pitch_themsel|Database vendors pitch themselves as the cure for runaway AI costs]] · [link](https://www.theregister.com/ai-and-ml/2026/06/24/database-vendors-pitch-themselves-as-the-cure-for-runaway-ai-costs/5260126) · 📅 Wed, 24 Jun 2026 12:15:00 +0200
 
 ## Liên quan
+- [[Radar — Sự cố hạ tầng đám mây và Khủng hoảng chuỗi cung ứng bán dẫn]]
 - [[Radar — Thách thức triển khai AI trong doanh nghiệp- Chi phí, Bảo mật & Độ tin cậy]]
 - [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC]]
 - [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn]]

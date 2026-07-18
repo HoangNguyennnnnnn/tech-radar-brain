@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-15'
+updated: '2026-07-18'
 ---
 
 # Nghiên cứu khoa học và các tiến bộ kỹ thuật trong công nghệ AI
@@ -43,6 +43,7 @@ updated: '2026-07-15'
 - [[2026-07-14_radar_EMBRACE_A_Multi-task_Framework|EMBRACE: A Multi-task Framework for Comprehensive Quality Assessment in Cleavage-stage Embryo]] · [link](https://arxiv.org/abs/2607.10093) · 📅 Tue, 14 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh]]
 - [[Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu (chi tiết)]]
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)]]
 - [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)]]

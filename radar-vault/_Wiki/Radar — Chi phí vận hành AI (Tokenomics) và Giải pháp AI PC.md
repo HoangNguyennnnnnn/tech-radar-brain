@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-16'
+updated: '2026-07-18'
 ---
 
 # Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC
@@ -29,6 +29,7 @@ updated: '2026-07-16'
 - [[2026-07-16_radar_Cost-Governed_RAG_Unified_Per-|Cost-Governed RAG: Unified Per-Tenant Cost Attribution Across Retrieval and Generation in Multi-Tenant LLM Systems]] · [link](https://arxiv.org/abs/2607.12188) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Sự cố hạ tầng đám mây và Khủng hoảng chuỗi cung ứng bán dẫn]]
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ (chi tiết)]]
 - [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp (chi tiết)]]
 - [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)]]

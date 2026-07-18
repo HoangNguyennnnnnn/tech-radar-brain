@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-17'
+updated: '2026-07-18'
 ---
 
 # Nghiên cứu AI: Thị giác Máy tính & Xử lý Đa phương thức — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-07-17'
 - [[2026-07-11_radar_Multimodal_3D_LUT_Generation_v|Multimodal 3D LUT Generation via StatLUT with Statistical Features for Photorealistic Style Transfer]] · [link](https://arxiv.org/abs/2607.08227) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Nông nghiệp và Nhận diện sinh học]]
 - [[Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI]]

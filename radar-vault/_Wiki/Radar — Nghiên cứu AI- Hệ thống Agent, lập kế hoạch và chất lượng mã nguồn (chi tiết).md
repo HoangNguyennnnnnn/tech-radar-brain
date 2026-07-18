@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-18'
 ---
 
 # Nghiên cứu AI: Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn — Chi tiết
@@ -29,3 +33,6 @@ Trong lĩnh vực y tế, bộ benchmark LongMedBench được xây dựng từ 
 - [[2026-07-13_radar_GATS_Graph-Augmented_Tree_Sear|GATS: Graph-Augmented Tree Search with Layered World Models for Efficient Agent Planning]] · [link](https://arxiv.org/abs/2607.08894) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 - [[2026-07-13_radar_The_Patchwork_Problem_in_LLM-G|The Patchwork Problem in LLM-Generated Code]] · [link](https://arxiv.org/abs/2607.08981) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 - [[2026-07-13_radar_LongMedBench_Benchmarking_Medi|LongMedBench: Benchmarking Medical Agents for Long-Horizon Clinical Decision-Making]] · [link](https://arxiv.org/abs/2607.09322) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Phát triển Tác nhân AI (AI Agents) và Hệ thống tự trị]]

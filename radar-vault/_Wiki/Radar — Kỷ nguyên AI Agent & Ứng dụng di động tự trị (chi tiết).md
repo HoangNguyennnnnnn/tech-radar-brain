@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-07-16'
+updated: '2026-07-18'
 ---
 
 # Kỷ nguyên AI Agent & Ứng dụng di động tự trị — Chi tiết
@@ -80,4 +80,5 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
 - [[2026-07-01_radar_Crypto_exchange_OKX_wants_AI_a|Crypto exchange OKX wants AI agents to hire and pay each other]] · [link](https://techcrunch.com/2026/06/30/crypto-exchange-okx-wants-ai-agents-to-hire-and-pay-each-other/) · 📅 Tue, 30 Jun 2026 09:00:00 +0000
 
 ## Liên quan
+- [[Radar — Phát triển Tác nhân AI (AI Agents) và Hệ thống tự trị]]
 - [[Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet]]

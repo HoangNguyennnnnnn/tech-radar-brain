@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-02'
+updated: '2026-07-18'
 ---
 
 # Xe tự hành & Robot học (Autonomous Vehicles & Robotics)
@@ -30,6 +30,7 @@ updated: '2026-07-02'
 - [[2026-06-30_radar_SceneBot_Contact-Prompted_Gene|SceneBot: Contact-Prompted General Humanoid Whole Body Tracking with Scene-Interaction]] · [link](https://arxiv.org/abs/2606.27581) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Robot thông minh và Công nghệ xe tự hành]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]
 - [[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA]]
 - [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models) (chi tiết)]]

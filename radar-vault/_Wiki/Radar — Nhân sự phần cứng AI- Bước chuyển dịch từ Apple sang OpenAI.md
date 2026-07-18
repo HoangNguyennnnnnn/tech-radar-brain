@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-15'
+updated: '2026-07-18'
 ---
 
 # Nhân sự phần cứng AI: Bước chuyển dịch từ Apple sang OpenAI
@@ -35,6 +35,7 @@ updated: '2026-07-15'
 - [[2026-06-28_radar_Apple_Vision_Pro_exec_is_repor|Apple Vision Pro exec is reportedly leaving for OpenAI]] · [link](https://techcrunch.com/2026/06/27/apple-vision-pro-exec-is-reportedly-leaving-for-openai/) · 📅 Sat, 27 Jun 2026 16:45:09 +0000
 
 ## Liên quan
+- [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc]]
 - [[Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI]]
 - [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết)]]
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ (chi tiết)]]

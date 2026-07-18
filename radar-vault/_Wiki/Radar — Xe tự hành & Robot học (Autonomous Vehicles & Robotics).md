@@ -1,4 +1,8 @@
 ---
+aliases:
+- Xe tự hành
+- Robot học (Autonomous Vehicles
+- Robotics)
 source_count: 3
 status: draft
 tags:
@@ -16,8 +20,8 @@ updated: '2026-07-18'
 
 ## Điểm chính
 
-- Waymo và Uber âm thầm chấm dứt quan hệ đối tác dịch vụ xe tự hành tại Phoenix, Arizona sau gần 3 năm hợp tác.
-- Startup bàn tay robot Proception đạt thỏa thuận dàn xếp vụ kiện bí mật thương mại với Tesla và gọi vốn thành công 11 triệu USD vòng Seed.
+- Waymo và Uber âm thầm chấm dứt quan hệ đối tác dịch vụ [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh|xe tự hành]] tại Phoenix, Arizona sau gần 3 năm hợp tác.
+- Startup bàn tay robot Proception đạt [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] dàn xếp vụ kiện bí mật thương mại với Tesla và gọi vốn thành công 11 triệu USD vòng Seed.
 - Nghiên cứu "SceneBot" giới thiệu khung theo dõi chuyển động toàn thân cho robot dạng người (humanoid) bằng cách kết hợp học tăng cường với nhãn tiếp xúc môi trường.
 
 ## Chi tiết

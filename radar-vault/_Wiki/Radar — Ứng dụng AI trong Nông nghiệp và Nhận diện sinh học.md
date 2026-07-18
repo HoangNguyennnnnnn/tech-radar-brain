@@ -1,4 +1,7 @@
 ---
+aliases:
+- Ứng dụng AI trong Nông nghiệp
+- Nhận diện sinh học
 source_count: 2
 status: draft
 tags:

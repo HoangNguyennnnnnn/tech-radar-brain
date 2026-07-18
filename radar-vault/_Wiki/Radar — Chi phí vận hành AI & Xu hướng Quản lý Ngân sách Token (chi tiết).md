@@ -16,7 +16,7 @@ updated: '2026-07-18'
 
 ## Tổng hợp đầy đủ
 
-- **Khoảng cách sẵn sàng AI (AI Readiness Gap)**: Báo cáo của Spacelift chỉ ra các doanh nghiệp đang vội vã áp dụng AI tạo mã nguồn hạ tầng mà không có khung quản trị an toàn. Hậu quả là 37% phải làm lại mã nguồn do AI tạo ra, 36% gặp lỗi cấu hình bảo mật trên môi trường production, và 33% gặp sự cố do các hệ thống agent tự trị gây ra.
+- **Khoảng cách sẵn sàng AI (AI Readiness Gap)**: Báo cáo của Spacelift chỉ ra các doanh nghiệp đang vội vã áp dụng AI tạo mã nguồn hạ tầng mà không có khung quản trị an toàn. Hậu quả là 37% phải làm lại mã nguồn do AI tạo ra, 36% gặp lỗi cấu hình bảo mật trên môi trường production, và 33% gặp sự cố do các [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] tự trị gây ra.
 - **Accenture siết chặt chi tiêu AI**: Sau khi khuyến khích nhân viên dùng AI, Accenture đối mặt với chi phí không thể kiểm soát. Justice Kwak (Trưởng chiến lược Agentic AI của Accenture) thừa nhận chi tiêu AI đang trở nên khó dự đoán và ban lãnh đạo đang đặt câu hỏi về giá trị thực tế thu lại.
 - **Tranh cãi về "Loop Engineering"**: Xu hướng chuyển từ viết prompt sang thiết kế vòng lặp tự động cho agent (được thúc đẩy bởi các nhân vật như Peter Steinberger của OpenAI) bị chỉ trích bởi Ed Zitron. Ông cho rằng đây thực chất là cách để các công ty AI như OpenAI gia tăng lượng tiêu thụ token có tính phí.
 - **Gartner chỉ trích các nhà cung cấp AI**: Nitish Tyagi từ Gartner nhận định không có mối liên hệ trực tiếp nào giữa việc tăng tiêu thụ token và tăng năng suất. Các nhà cung cấp AI đang thiếu các tính năng tối ưu hóa chi phí tích hợp, đẩy gánh nặng tài chính về phía khách hàng.

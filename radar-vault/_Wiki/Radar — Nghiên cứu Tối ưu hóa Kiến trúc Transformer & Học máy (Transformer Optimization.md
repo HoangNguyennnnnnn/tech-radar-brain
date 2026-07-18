@@ -1,4 +1,6 @@
 ---
+aliases:
+- Học máy (Transformer Optimization
 source_count: 7
 status: draft
 tags:

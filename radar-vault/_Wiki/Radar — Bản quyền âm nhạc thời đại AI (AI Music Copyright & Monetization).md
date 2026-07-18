@@ -1,4 +1,6 @@
 ---
+aliases:
+- Monetization)
 source_count: 1
 status: draft
 tags:

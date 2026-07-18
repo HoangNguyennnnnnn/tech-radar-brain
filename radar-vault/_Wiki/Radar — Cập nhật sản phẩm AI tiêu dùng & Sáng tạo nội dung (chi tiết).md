@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-17
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-17
 ---
 
 # Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung — Chi tiết
@@ -14,8 +18,8 @@ source_count: 6
 
 - **Google Vids & Gemini Notebook**: Google nâng cấp Google Vids vượt ra ngoài công cụ thuyết trình văn phòng, tích hợp mô hình đa phương thức Gemini Omni để tạo video từ văn bản/hình ảnh và hỗ trợ avatar kỹ thuật số cá nhân hóa (được đóng dấu watermark ẩn). Đồng thời, NotebookLM chính thức được đổi tên thành Gemini Notebook, hỗ trợ chạy mã trực tiếp trong ghi chú để phân tích dữ liệu phức tạp (áp dụng trước cho người dùng trả phí gói Google AI Ultra và Workspace).
 - **Google AI Mode liên kết ứng dụng**: Người dùng tại Mỹ hiện có thể kết nối tài khoản Instacart, Canva hoặc YouTube Music trực tiếp trong AI Mode để thực hiện các tác vụ như tự động thêm nguyên liệu nấu ăn vào giỏ hàng hoặc tạo danh sách phát nhạc.
-- **Roblox Build**: Tính năng mới cho phép người dùng thiết kế trò chơi trực tiếp trên điện thoại bằng AI thông qua các câu lệnh đơn giản (ví dụ: tạo game phiêu lưu trong rừng). Tuy nhiên, tính năng này vấp phải lo ngại từ giới phát triển (52% chuyên gia trong khảo sát GDC đánh giá tiêu cực về AI tạo sinh) vì lo ngại tràn ngập game kém chất lượng.
-- **X chống đánh cắp nội dung**: Nền tảng X sử dụng phiên bản Grok AI mới để quét và phát hiện các bài đăng hoặc video sao chép trái phép. Nếu phát hiện sao chép (kể cả khi đã thêm watermark hoặc chỉnh sửa để qua mặt hệ thống), doanh thu từ lượt hiển thị quảng cáo sẽ được chuyển trực tiếp về cho người đăng gốc. X đã phát hiện 1,5 triệu bài đăng bị đánh cắp trong chu kỳ gần nhất.
+- **Roblox Build**: Tính năng mới cho phép người dùng thiết kế trò chơi trực tiếp trên điện thoại bằng AI thông qua các câu lệnh đơn giản (ví dụ: tạo game phiêu lưu trong rừng). Tuy nhiên, tính năng này vấp phải lo ngại từ giới phát triển (52% chuyên gia trong khảo sát GDC đánh giá tiêu cực về [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh|AI tạo sinh]]) vì lo ngại tràn ngập game kém chất lượng.
+- **X chống đánh cắp nội dung**: Nền tảng X sử dụng phiên bản Grok AI mới để quét và phát hiện các bài đăng hoặc video sao chép trái phép. Nếu phát hiện sao chép (kể cả khi đã thêm watermark hoặc chỉnh sửa để qua mặt [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|hệ thống)]], doanh thu từ lượt hiển thị quảng cáo sẽ được chuyển trực tiếp về cho người đăng gốc. X đã phát hiện 1,5 triệu bài đăng bị đánh cắp trong chu kỳ gần nhất.
 
 ---
 

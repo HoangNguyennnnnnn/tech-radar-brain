@@ -1,4 +1,7 @@
 ---
+aliases:
+- đời sống số
+- kỹ thuật hệ thống
 source_count: 15
 status: draft
 tags:

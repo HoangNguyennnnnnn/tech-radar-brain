@@ -1,4 +1,7 @@
 ---
+aliases:
+- Các cuộc tấn công mạng nghiêm trọng
+- sự cố an ninh hạ tầng
 source_count: 4
 status: draft
 tags:
@@ -17,7 +20,7 @@ updated: '2026-07-17'
 ## Điểm chính
 
 - Công ty dệt may ZEGO của Đức nộp đơn xin phá sản sau khi một cuộc tấn công mạng vào tháng 3/2026 làm tê liệt hoạt động sản xuất suốt 6 tuần.
-- EU và Vương quốc Anh chính thức cáo buộc Cơ quan An ninh Liên bang Nga (FSB) đứng sau cuộc tấn công mạng vào lưới điện Ba Lan cuối năm 2025 bằng mã độc DynoWiper.
+- EU và Vương quốc Anh chính thức cáo buộc Cơ quan An ninh Liên bang Nga (FSB) đứng sau cuộc tấn công mạng vào lưới điện Ba Lan cuối năm 2025 bằng [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] DynoWiper.
 - Vụ rò rỉ hệ thống của Hiệp hội Bóng đá Argentina (AFA) được liên kết với một mã độc đánh cắp thông tin (infostealer) đã lây nhiễm trên thiết bị của nhà phát triển từ một năm trước.
 - Progress Software ra lệnh khẩn cấp yêu cầu khách hàng tắt máy chủ ShareFile Storage Zone Controllers do phát hiện mối đe dọa an ninh nghiêm trọng từ bên ngoài.
 

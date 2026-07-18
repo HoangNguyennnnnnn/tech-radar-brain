@@ -1,4 +1,7 @@
 ---
+aliases:
+- Công nghệ Tái tạo 3D-4D
+- Đồ họa Máy tính
 source_count: 26
 status: draft
 tags:
@@ -16,7 +19,7 @@ updated: '2026-07-14'
 
 ## Điểm chính
 
-- Nghiên cứu chỉ ra các đánh giá 3D Gaussian Splatting (3DGS) tiêu chuẩn hiện nay chủ yếu đo lường khả năng nội suy gần quỹ đạo thay vì khả năng tổng quát hóa không gian.
+- Nghiên cứu chỉ ra các đánh giá 3D [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian|Gaussian Splatting]] (3DGS) tiêu chuẩn hiện nay chủ yếu đo lường khả năng nội suy gần quỹ đạo thay vì khả năng tổng quát hóa không gian.
 - Khung CamoNAS ứng dụng tìm kiếm kiến trúc thần kinh (NAS) đa độ phân giải, nhận diện tần số để tối ưu hóa việc phát hiện vật thể ngụy trang (COD).
 - Hệ thống MIBE cung cấp bộ tiêu chuẩn và công cụ đánh giá chất lượng tạo ảnh cá nhân hóa chứa nhiều đối tượng tương tác phức tạp.
 - Mô-đun chuyên gia thích ứng không gian - thời gian giúp nâng cao khả năng khai thác đặc trưng chi tiết trong bài toán định danh lại người qua video (Video Re-ID).

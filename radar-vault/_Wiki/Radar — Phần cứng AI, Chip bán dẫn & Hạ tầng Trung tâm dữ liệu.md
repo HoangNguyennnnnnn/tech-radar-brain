@@ -1,4 +1,7 @@
 ---
+aliases:
+- Phần cứng AI
+- Chip bán dẫn
 source_count: 12
 status: draft
 tags:
@@ -16,8 +19,8 @@ updated: '2026-07-16'
 
 ## Điểm chính
 
-- Apple ký thỏa thuận nhiều năm trị giá hơn $30 tỷ với Broadcom để thiết kế và sản xuất hơn 15 tỷ chip kết nối không dây tại Mỹ.
-- SambaNova công bố benchmark dòng chip tăng tốc SN50, kết hợp GPU Nvidia H200 để đạt tốc độ xử lý suy luận vượt trội (lên tới 763 tokens/giây).
+- Apple ký [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] nhiều năm trị giá hơn $30 tỷ với Broadcom để thiết kế và sản xuất hơn 15 tỷ chip kết nối không dây tại Mỹ.
+- SambaNova công bố benchmark dòng chip tăng tốc SN50, kết hợp GPU [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|Nvidia]] H200 để đạt tốc độ xử lý suy luận vượt trội (lên tới 763 tokens/giây).
 - Startup QuantumDiamonds nhận €76 triệu tài trợ không pha loãng từ chính phủ Đức và €15 triệu vốn cổ phần để xây dựng nhà máy thiết bị kiểm thử chip tại Munich.
 - Lượng PC xuất xưởng toàn cầu giảm 5% trong Q2 2026 do cuộc khủng hoảng thiếu hụt chip nhớ phục vụ cho AI.
 

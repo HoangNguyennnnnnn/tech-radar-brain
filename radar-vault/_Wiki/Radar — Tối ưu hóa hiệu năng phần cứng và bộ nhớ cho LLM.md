@@ -1,4 +1,7 @@
 ---
+aliases:
+- Tối ưu hóa hiệu năng phần cứng
+- bộ nhớ cho LLM
 source_count: 5
 status: draft
 tags:
@@ -17,7 +20,7 @@ updated: '2026-07-14'
 ## Điểm chính
 
 - Giải quyết điểm nghẽn bộ nhớ băng thông cao (HBM) trong huấn luyện LLM dựa trên JAX bằng phương pháp đẩy bớt dữ liệu sang bộ nhớ máy chủ (Host Offloading).
-- Kỹ thuật hợp nhất nhân (Kernel Fusion) trong NVIDIA CUDA giúp tối ưu hóa lưu lượng bộ nhớ và giảm thiểu chi phí khởi chạy nhân đồ họa.
+- Kỹ thuật hợp nhất nhân (Kernel Fusion) trong [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] CUDA giúp tối ưu hóa lưu lượng bộ nhớ và giảm thiểu chi phí khởi chạy nhân đồ họa.
 - Phương pháp đồng thiết kế mô hình AI (AI Model Co-Design) thân thiện với phần cứng để cân bằng giữa độ chính xác, thông lượng và tính tương tác.
 - Giải thích nguồn gốc của các trị riêng Hessian gần bằng 0 thông qua các đối xứng xấp xỉ trong mạng thần kinh.
 

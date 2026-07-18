@@ -1,4 +1,6 @@
 ---
+aliases:
+- Tin tức sự kiện
 source_count: 10
 status: draft
 tags:
@@ -18,7 +20,7 @@ updated: '2026-07-16'
 
 - Lỗi hệ thống kiểm duyệt AI của Discord khóa nhầm hơn 8.000 tài khoản người dùng do nhận diện sai các hình ảnh vô hại như bàn cờ, bảng tính, kết cấu game.
 - Tin tặc ủng hộ người Kurd tấn công thay đổi giao diện (deface) hai trang web thử nghiệm công nghệ AI của Lục quân Mỹ (U.S. Army).
-- Startup Savi Security gọi vốn 7 triệu USD để phát triển ứng dụng di động chống các vụ lừa đảo bắt cóc tống tiền bằng giọng nói AI giả mạo.
+- Startup Savi Security gọi vốn 7 triệu USD để phát triển ứng dụng di động chống các vụ [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng|lừa đảo]] bắt cóc tống tiền bằng giọng nói AI giả mạo.
 - Các vụ rò rỉ dữ liệu nhạy cảm tại Cơ quan An sinh Xã hội Mỹ (SSA) diễn ra sau đợt cắt giảm nhân sự diện rộng của bộ phận DOGE do Elon Musk dẫn đầu.
 - Thử nghiệm trên 14 mô hình tạo ảnh AI phổ biến cho thấy tất cả đều dễ dàng vượt qua rào cản bảo vệ để tạo ra các hình ảnh vi phạm bản quyền thương hiệu và người nổi tiếng.
 

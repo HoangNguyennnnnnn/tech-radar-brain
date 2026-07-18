@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-09
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-09
 ---
 
 # Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu — Chi tiết
@@ -13,8 +17,8 @@ source_count: 15
 ## Tổng hợp đầy đủ
 
 - **Thách thức lưu trữ của AI**: Nicolas Frapard từ Western Digital chỉ ra rằng sự phát triển của các hệ thống AI Agent tự vận hành và mô hình suy luận đa bước đang tạo ra lượng dữ liệu khổng lồ theo cấp số nhân. Các trung tâm dữ liệu AI hiện nay không chỉ là hệ thống tính toán mà thực chất là các hệ thống lưu trữ khổng lồ, biến lớp lưu trữ thành chiến trường cạnh tranh công nghệ mới bên cạnh chip xử lý.
-- **Giao thức Media Over QUIC (MoQ)**: Đây là giao thức truyền tải đa phương tiện mới chạy trên nền QUIC (HTTP/3), lấp đầy khoảng trống giữa WebRTC (độ trễ cực thấp nhưng khó mở rộng quy mô lớn như Google Meet) và DASH (truyền tải video giải trí chất lượng cao nhưng độ trễ lớn). MoQ hứa hẹn khả năng truyền tải video thời gian thực với khả năng mở rộng quy mô cực lớn.
-- **Hệ sinh thái Nvidia Nemotron & Presto**: Nvidia giới thiệu các sản phẩm dữ liệu mở Nemotron-CC (tối ưu hóa tập dữ liệu Common Crawl bằng dữ liệu tổng hợp) và Nemotron-CC-MATH để giải quyết bài toán thiếu hụt dữ liệu huấn luyện cho Agent. Đồng thời, hãng tối ưu hóa công cụ truy vấn SQL phân tán Presto trên hệ thống GPU GB200 NVL72 để giảm độ trễ cho các tác vụ phân tích dữ liệu của con người và Agent. LangChain cũng ra mắt cấu hình Deep Agents Harness cho Nemotron 3 Ultra để cân bằng giữa độ chính xác và chi phí thông qua tinh chỉnh (fine-tuning).
+- **Giao thức Media Over QUIC (MoQ)**: Đây là giao thức truyền tải đa phương tiện mới chạy trên nền QUIC (HTTP/3), lấp đầy khoảng trống giữa WebRTC (độ trễ cực thấp nhưng khó mở rộng quy mô lớn như Google Meet) và DASH (truyền tải video [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống|giải trí]] chất lượng cao nhưng độ trễ lớn). MoQ hứa hẹn khả năng truyền tải video thời gian thực với khả năng mở rộng quy mô cực lớn.
+- **Hệ sinh thái [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|Nvidia]] Nemotron & Presto**: Nvidia giới thiệu các sản phẩm dữ liệu mở Nemotron-CC (tối ưu hóa tập dữ liệu Common Crawl bằng dữ liệu tổng hợp) và Nemotron-CC-MATH để giải quyết bài toán thiếu hụt dữ liệu huấn luyện cho Agent. Đồng thời, hãng tối ưu hóa công cụ truy vấn SQL phân tán Presto trên hệ thống GPU GB200 NVL72 để giảm độ trễ cho các tác vụ phân tích dữ liệu của con người và Agent. LangChain cũng ra mắt cấu hình Deep Agents Harness cho Nemotron 3 Ultra để cân bằng giữa độ chính xác và chi phí thông qua tinh chỉnh (fine-tuning).
 - **Các đột phá thuật toán nổi bật**:
   - *EISAM (Extragradient-Inspired Sharpness-Aware Minimization)*: Trình tối ưu hóa mới giúp thắt chặt biên tổng quát hóa bằng cách dẫn dắt các tham số mô hình hướng tới các điểm cực tiểu phẳng hơn (flatter minima), giảm thiểu tình trạng quá khớp (overfitting) so với SGD hay Adam.
   - *FourTune*: Khung làm việc hỗ trợ huấn luyện sau đào tạo (post-training) hiệu quả cho các mô hình khuếch tán lớn (như FLUX.1-dev 12B) dựa trên kiến trúc W4A4G4 (4-bit hoàn toàn), giúp giảm 2.25 lần dung lượng bộ nhớ và tăng 2.27 lần hiệu suất truyền tải.
@@ -24,7 +28,7 @@ source_count: 15
   - *SCISE*: Khung phân cụm đồ thị không giám sát quy mô lớn giúp bảo toàn tính toàn vẹn cấu trúc thông qua lấy mẫu nhận diện cộng đồng và tối ưu hóa entropy cấu trúc.
   - *PRPC*: Khung suy luận lũy tiến kết hợp sửa lỗi nguyên mẫu cho bài toán học không mẫu kết hợp (CZSL), ứng dụng học tăng cường dựa trên mục tiêu GRPO để tăng tính nhất quán logic.
   - *UAV Fog Tracking*: Khung đánh giá liên kết giữa tạo sương mù nhân tạo dựa trên độ sâu, khôi phục hình ảnh và phát hiện/theo dõi thiết bị bay không người lái (UAV) tầm xa.
-  - *Battery Management RL*: Hệ thống điều khiển tối ưu hóa đa mục tiêu dựa trên học tăng cường sâu đa tác vụ (Multi-Agent DRL) để quản lý pin lưu trữ tại các trang trại bò sữa ở Ireland, giúp tăng lợi nhuận kinh doanh chênh lệch giá điện lên tới 18%.
+  - *Battery Management RL*: Hệ thống điều khiển tối ưu hóa đa mục tiêu dựa trên học tăng cường sâu đa tác vụ (Multi-Agent DRL) để quản lý pin lưu trữ tại các trang trại bò sữa ở Ireland, giúp tăng lợi nhuận [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] chênh lệch giá điện lên tới 18%.
 
 ## Nguồn (15)
 - [[2026-07-09_radar_Data_for_Agents|Data for Agents]] · [link](https://huggingface.co/blog/nvidia/open-data-for-agents) · 📅 Wed, 08 Jul 2026 17:16:05 GMT

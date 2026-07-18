@@ -1,4 +1,7 @@
 ---
+aliases:
+- Công nghệ Lái xe Tự động
+- Hệ thống VLA
 source_count: 9
 status: draft
 tags:
@@ -16,7 +19,7 @@ updated: '2026-07-09'
 
 ## Điểm chính
 
-- Cơ quan An toàn Giao thông Cao tốc Quốc gia Mỹ (NHTSA) yêu cầu các hãng xe tự hành dừng ngay việc cản trở lực lượng cứu hộ và cảnh sát.
+- Cơ quan An toàn [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|Giao thông]] Cao tốc Quốc gia Mỹ (NHTSA) yêu cầu các hãng xe tự hành dừng ngay việc cản trở lực lượng cứu hộ và cảnh sát.
 - Xe tự hành Waymo tự động dừng xe và gọi cảnh sát bắt giữ hai thiếu niên 15 tuổi bắn súng nước Orbeez và uống rượu trong xe.
 - Startup giao hàng bằng drone Manna Aero đầu tư xây dựng nhà máy sản xuất và vận hành quy mô lớn tại Tulsa, Oklahoma, tạo ra 1.000 việc làm.
 

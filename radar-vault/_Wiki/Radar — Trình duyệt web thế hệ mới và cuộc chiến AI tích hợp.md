@@ -1,4 +1,7 @@
 ---
+aliases:
+- Trình duyệt web thế hệ mới
+- cuộc chiến AI tích hợp
 source_count: 1
 status: draft
 tags:

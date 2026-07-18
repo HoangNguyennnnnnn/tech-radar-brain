@@ -1,4 +1,8 @@
 ---
+aliases:
+- Kỹ thuật Huấn luyện
+- Chưng cất
+- Tối ưu hóa Mô hình Lớn
 source_count: 21
 status: draft
 tags:
@@ -16,7 +20,7 @@ updated: '2026-07-14'
 
 ## Điểm chính
 
-- Nghiên cứu DeadPool giới thiệu cơ chế huấn luyện LLM có khả năng phục hồi lỗi thông qua kỹ thuật hot-swapping (thay thế nóng các nút lỗi mà không dừng hệ thống) và sao lưu trong bộ nhớ (in-memory checkpointing) không tốn tài nguyên.
+- Nghiên cứu DeadPool giới thiệu cơ chế huấn luyện LLM có khả năng phục hồi lỗi thông qua kỹ thuật hot-swapping (thay thế nóng các nút lỗi mà không dừng [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|hệ thống)]] và sao lưu trong bộ nhớ (in-memory checkpointing) không tốn tài nguyên.
 - Đề xuất "Luật mở rộng quy mô ba thành phần" (three-term scaling law) giúp tối ưu hóa kích thước mô hình, số bước huấn luyện và kích thước batch một cách chính xác hơn với ít lượt chạy thử nghiệm hơn.
 - Phương pháp NightVision cho phép suy luận các thông số kiến trúc ẩn (chiều ẩn, độ sâu, số lượng tham số) của LLM thương mại chỉ thông qua truy cập API hộp đen bị hạn chế.
 - Khung WARP giúp khôi phục tỷ lệ phân bổ dữ liệu huấn luyện của mô hình tinh chỉnh trực tiếp từ trọng số được công bố của nó.

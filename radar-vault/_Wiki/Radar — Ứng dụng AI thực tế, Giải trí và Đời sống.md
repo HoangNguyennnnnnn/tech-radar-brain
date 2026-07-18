@@ -1,4 +1,7 @@
 ---
+aliases:
+- Ứng dụng AI thực tế
+- Giải trí
 source_count: 7
 status: draft
 tags:

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-13
 ---
 
 # Tận dụng GPU cũ ("E-Waste") cho phòng thí nghiệm cá nhân — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Một dự án kéo dài gần một năm đã tiến hành đánh giá chi tiết hiệu năng của 15 dòng GPU doanh nghiệp NVIDIA đã bị ngừng hỗ trợ hoặc thanh lý (thường bị coi là rác thải điện tử - "E-Waste") để xem liệu chúng có thể đáp ứng các tác vụ tính toán hiện đại hay không.
+Một dự án kéo dài gần một năm đã tiến hành đánh giá chi tiết hiệu năng của 15 dòng GPU doanh nghiệp [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] đã bị ngừng hỗ trợ hoặc thanh lý (thường bị coi là rác thải điện tử - "E-Waste") để xem liệu chúng có thể đáp ứng các tác vụ tính toán hiện đại hay không.
 
 Các dòng card như Tesla K80 (24GB GDDR5), P100 (16GB) và V100 (16GB) hiện có mức giá cực kỳ rẻ trên thị trường tự do. Bằng cách thiết kế bộ tản nhiệt phù hợp, người dùng có thể lắp đặt mật độ cao các card này (ví dụ: 3 GPU và 1 card mạng 10GB vào một thùng máy ATX tiêu chuẩn).
 

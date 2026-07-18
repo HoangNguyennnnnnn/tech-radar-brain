@@ -1,4 +1,6 @@
 ---
+aliases:
+- Tội phạm công nghệ
 source_count: 1
 status: draft
 tags:
@@ -16,7 +18,7 @@ updated: '2026-07-18'
 
 ## Điểm chính
 
-- FBI bắt giữ Zyaire Wilkins (21 tuổi, Florida) vì cáo buộc phát tán mã độc qua các tựa game giả mạo trên nền tảng Steam.
+- FBI bắt giữ Zyaire Wilkins (21 tuổi, Florida) vì cáo buộc phát tán [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] qua các tựa game giả mạo trên nền tảng Steam.
 - Mã độc được thiết kế để đánh cắp mật khẩu và rút sạch ví tiền mã hóa của nạn nhân.
 - Ước tính có khoảng 8.000 nạn nhân bị lây nhiễm và ít nhất 220.000 USD tiền mã hóa bị chiếm đoạt.
 

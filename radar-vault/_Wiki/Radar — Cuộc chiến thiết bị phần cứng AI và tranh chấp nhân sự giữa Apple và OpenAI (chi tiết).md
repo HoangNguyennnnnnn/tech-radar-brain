@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-14
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-14
 ---
 
 # Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI — Chi tiết
@@ -12,9 +16,9 @@ source_count: 2
 
 ## Tổng hợp đầy đủ
 
-- **Thiết bị phần cứng của OpenAI**: Theo báo cáo từ Bloomberg, OpenAI đang phát triển một thiết bị loa thông minh di động không màn hình, hoạt động như một thực thể vật lý của ChatGPT trong gia đình. Thiết bị này được thiết kế để có "tính cách", khả năng chủ động học hỏi về chủ sở hữu theo thời gian và tích hợp các yếu tố cơ học tự chuyển động. Đội ngũ phát triển có sự tham gia của nhiều cựu kỹ sư phần cứng kỳ cựu từ Apple.
+- **[[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati|Thiết bị phần cứng]] của OpenAI**: Theo báo cáo từ Bloomberg, OpenAI đang phát triển một thiết bị loa thông minh di động không màn hình, hoạt động như một thực thể vật lý của ChatGPT trong gia đình. Thiết bị này được thiết kế để có "tính cách", khả năng chủ động học hỏi về chủ sở hữu theo thời gian và tích hợp các yếu tố cơ học tự chuyển động. Đội ngũ phát triển có sự tham gia của nhiều cựu kỹ sư phần cứng kỳ cựu từ Apple.
 - **Vụ kiện của Apple**: Apple đã nộp đơn kiện dài 41 trang lên Tòa án Quận phía Bắc California, cáo buộc OpenAI lôi kéo các nhân sự chủ chốt (như Tang Tan - cựu Phó chủ tịch thiết kế sản phẩm iPhone/Apple Watch, hiện là Giám đốc Phần cứng của OpenAI) để thu thập thông tin mật và tài sản trí tuệ một cách có hệ thống.
-- **Phản hồi từ OpenAI**: OpenAI lần đầu tiên đưa ra tuyên bố chính thức bác bỏ các cáo buộc của Apple, cho rằng khiếu nại này thiếu căn cứ. Công ty nhấn mạnh họ tin tưởng vào sự cạnh tranh công bằng, quyền tự do lựa chọn nơi làm việc của nhân viên và không có hứng thú với bí mật thương mại của các công ty khác.
+- **Phản hồi từ OpenAI**: OpenAI lần đầu tiên đưa ra tuyên bố chính thức bác bỏ các cáo buộc của Apple, cho rằng khiếu nại này thiếu căn cứ. Công ty nhấn mạnh họ tin tưởng vào sự cạnh tranh [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|công bằng]], quyền tự do lựa chọn nơi làm việc của nhân viên và không có hứng thú với bí mật thương mại của các công ty khác.
 
 ---
 

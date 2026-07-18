@@ -17,11 +17,11 @@ updated: '2026-07-08'
 ## Tổng hợp đầy đủ
 
 - **SEMQ (Symbolic Embedding Multi-Quantization)**: Đề xuất bởi Andrés Mac Allister (CEO của The SEMQ Group), phương pháp này thay thế các vector thô bằng các biểu diễn tượng trưng để giảm dung lượng lưu trữ và bộ nhớ của mô hình AI mà không làm giảm độ chính xác như các phương pháp lượng tử hóa truyền thống (FP32 xuống FP16, INT8, v.v.).
-- **HyphaeDB (arXiv:2606.28781v1)**: Giới thiệu một cơ sở hạ tầng bộ nhớ gốc cho tác nhân AI (agent-first memory). Hệ thống này tái diễn giải cấu trúc đồ thị HNSW (vốn dùng để tối ưu hóa tìm kiếm vector) thành một mạng lưới giao tiếp cho hệ thống đa tác nhân, cho phép kiến thức tự lan truyền giữa các tác nhân thông qua giao thức gossip.
+- **HyphaeDB (arXiv:2606.28781v1)**: Giới thiệu một cơ sở hạ tầng bộ nhớ gốc cho [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] (agent-first memory). Hệ thống này tái diễn giải cấu trúc đồ thị HNSW (vốn dùng để tối ưu hóa tìm kiếm vector) thành một mạng lưới giao tiếp cho hệ thống đa tác nhân, cho phép kiến thức tự lan truyền giữa các tác nhân thông qua giao thức gossip.
 - **CLSR (arXiv:2606.29354v1)**: Phương pháp Communicative Language Symbolism Routing cho phép các tác nhân LLM tự phát minh, tiến hóa và chia sẻ các khung ngôn ngữ ký hiệu (LSF) nhỏ gọn trong quá trình suy luận. Phương pháp này giúp giảm lượng token tạo ra từ 3 đến 6 lần so với phương pháp Chain-of-Thought (CoT) truyền thống mà vẫn giữ nguyên độ chính xác.
 - **Meshtryoshka (arXiv:2606.28622v1)**: Khung kết xuất lưới vi phân (mesh differentiable rendering) mới sử dụng các vỏ lưới lồng nhau (như búp bê Matryoshka) trích xuất từ hàm khoảng cách ký hiệu (SDF), cho phép tái tạo hình ảnh 3D của các cảnh quy mô lớn, không giới hạn.
 - **BREIT & dFNO-bar (arXiv:2606.28787v1)**: Khung mô-đun tái tạo hình ảnh đột quỵ não 3D bằng kỹ thuật chụp ảnh điện trở kháng đa tần số (MF-EIT). Nghiên cứu đề xuất dFNO-bar tích hợp toán tử mạng Fourier (FNO) vào thuật toán D-bar để cải thiện chỉ số SSIM của não bộ trong các môi trường nhiễu.
-- **Các nghiên cứu thuật toán khác**:
+- **Các [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl|nghiên cứu thuật toán]] khác**:
   - *Memory-Augmented LSTM Autoencoder (arXiv:2606.28377v1)*: Khung hợp nhất tính năng không giám sát cho cảm biến IMU, đạt độ chính xác nhận diện hoạt động 96.6% (DaLiAc) và 98.4% (PAMAP2).
   - *Mechanistic Personality Analysis (arXiv:2606.28770v1)*: Can thiệp trực tiếp vào các tính năng ẩn của LLM bằng bộ tự mã hóa thưa (SAE) để điều chỉnh tính cách (OCEAN) mà không cần tinh chỉnh (fine-tuning).
   - *ERRL cho Stackelberg Games (arXiv:2606.28671v1)*: Học tăng cường điều chỉnh entropy cho các trò chơi vi phân Stackelberg tuyến tính-bậc hai trong mô hình khuếch tán chuyển chế độ Markov.
@@ -33,7 +33,7 @@ updated: '2026-07-08'
   - *ReGuide (arXiv:2606.28939v1)*: Khung tự cải thiện cho các chính sách khuếch tán sao chép hành vi bằng cách tái sử dụng các quỹ đạo hiệu chỉnh làm dữ liệu phục hồi on-policy.
   - *CLOSER-VLN (arXiv:2606.28397v1)*: Khung lập luận tự xác minh vòng lặp kín cho điều hướng ngôn ngữ-thị giác trên không (aerial VLN) không cần huấn luyện lại chính sách.
   - *Cognition-Emotion-Personality Evacuation Framework (arXiv:2606.29212v1)*: Mô hình mô phỏng sơ tán tích hợp các cơ chế nhận thức, cảm xúc (sợ hãi/hoảng loạn), xã hội và tính cách (OCEAN) để tái hiện hành vi đám đông thực tế.
-  - *NVIDIA Omniverse NuRec (Tối ưu hóa)*: Tối ưu hóa đường ống tái tạo thần kinh 3D từ dữ liệu camera và lidar bằng công cụ NVIDIA Nsight Developer Tools.
+  - *[[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] Omniverse NuRec (Tối ưu hóa)*: Tối ưu hóa đường ống tái tạo thần kinh 3D từ dữ liệu camera và lidar bằng công cụ NVIDIA Nsight Developer Tools.
 
 ---
 

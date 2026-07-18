@@ -16,7 +16,7 @@ updated: '2026-07-11'
 
 ## Tổng hợp đầy đủ
 
-Các nghiên cứu mới trong lĩnh vực thị giác máy tính và xử lý đa phương thức tập trung vào việc tối ưu hóa hiệu suất, độ chính xác và tính đa dạng dữ liệu:
+Các nghiên cứu mới trong lĩnh vực thị giác máy tính và [[Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức|xử lý đa phương thức]] tập trung vào việc tối ưu hóa hiệu suất, độ chính xác và tính đa dạng dữ liệu:
 
 - **Mô hình đếm đối tượng ABACUS [[arXiv:2606.23835v1]]:** ABACUS xử lý đồng thời các tác vụ đếm đối tượng, đếm đám đông, đếm theo biểu thức tham chiếu và tạo ảnh tuân thủ số lượng. Mô hình tích hợp ba cải tiến: thu phóng thích ứng theo mật độ bằng bản đồ đối tượng; chính sách đếm ranh giới thông qua GRPO để loại bỏ lỗi cắt biên; và chiến lược GRPO nhất quán chu kỳ (cycle-consistent) giúp nhánh hiểu tự phê bình kết quả nhánh tạo. ABACUS đạt kết quả vượt trội trên 7 bộ dữ liệu chuẩn.
 
@@ -40,7 +40,7 @@ Các nghiên cứu mới trong lĩnh vực thị giác máy tính và xử lý �
 
 - **Thích ứng VLM cho ảnh UAV (DroneFINE):** Các phương pháp PEFT thông thường thất bại trên ảnh UAV do tiền giả định thị giác của VLM tập trung vào tiền cảnh/cảnh tự nhiên, ngược lại với đặc điểm "nhìn từ trên cao, hậu cảnh chiếm ưu thế, vật thể nhỏ" của UAV. DroneFINE giải quyết bằng mô-đun HyperAdapter tự thích ứng cấu trúc và thuật toán SemanticGate sử dụng từ vựng hậu cảnh để chủ động triệt tiêu các phản hồi từ vùng không liên quan.
 
-- **Tìm kiếm video thông minh với VideoSearch-R1:** Khung tác nhân này tương tác nhiều lượt với công cụ tìm kiếm video. Thay vì viết lại truy vấn dạng văn bản thô, VideoSearch-R1 sử dụng cơ chế Soft Query Refinement (SQR) để tinh chỉnh các token truy vấn trong không gian ẩn liên tục, được huấn luyện bằng thuật toán GRPO dựa trên phần thưởng của tác vụ hạ nguồn.
+- **Tìm kiếm video thông minh với VideoSearch-R1:** Khung tác nhân này tương tác nhiều lượt với công cụ tìm kiếm video. Thay vì viết lại truy vấn dạng văn bản thô, VideoSearch-R1 sử dụng cơ chế Soft [[Radar — Giao thức HTTP chính thức bổ sung phương thức QUERY|Query]] Refinement (SQR) để tinh chỉnh các token truy vấn trong không gian ẩn liên tục, được huấn luyện bằng thuật toán GRPO dựa trên phần thưởng của tác vụ hạ nguồn.
 
 - **PixelEyes tách biệt suy luận và nhận thức:** Để tránh các quỹ đạo suy luận dài dòng và lặp lại do định vị sai mục tiêu, PixelEyes phân tách vai trò: bộ suy luận quyết định cần tìm gì, và một công cụ phân đoạn tham chiếu chuyên biệt (Mask-guided Visual Search) sẽ trả lời chính xác vị trí bằng mặt nạ (mask). Hệ thống sử dụng thuật toán tìm kiếm theo chiều rộng (BFS) trên các vùng ngữ nghĩa để loại bỏ các vòng lặp thừa.
 
@@ -50,7 +50,7 @@ Các nghiên cứu mới trong lĩnh vực thị giác máy tính và xử lý �
 
 - **Dự đoán chuyển động với Gated Affect Fusion [[Tin 38]]:** Nghiên cứu ứng dụng biểu cảm khuôn mặt để dự đoán chuyển động của con người thông qua bộ biến đổi Gated Affect Transformer (GAT).
 
-- **Định vị hành động với OnPoint [[Tin 40]]:** Khung chưng cất đa cấp từ ngoại tuyến sang trực tuyến giúp định vị hành động theo thời gian trong video luồng (streaming) chỉ với một nhãn điểm thời gian cho mỗi thực thể.
+- **Định vị hành động với OnPoint [[Tin 40]]:** Khung [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn|chưng cất]] đa cấp từ ngoại tuyến sang trực tuyến giúp định vị hành động theo thời gian trong video luồng (streaming) chỉ với một nhãn điểm thời gian cho mỗi thực thể.
 
 - **Thích ứng mô hình khuếch tán với RetailSMV [[Tin 53]]:** Nghiên cứu so sánh việc thích ứng mô hình khuếch tán video nền tảng (Cosmos3-Nano) bằng góc nhìn thứ nhất (egocentric) so với góc nhìn thứ ba (exocentric) trong môi trường bán lẻ, cho thấy góc nhìn thứ ba mang lại hiệu quả thích ứng vượt trội hoặc tương đương dù sử dụng ít dữ liệu hơn.
 

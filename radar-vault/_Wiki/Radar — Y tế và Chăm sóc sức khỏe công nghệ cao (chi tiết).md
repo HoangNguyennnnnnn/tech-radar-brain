@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-16
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-16
 ---
 
 # Y tế và Chăm sóc sức khỏe công nghệ cao — Chi tiết
@@ -12,7 +16,7 @@ source_count: 3
 
 ## Tổng hợp đầy đủ
 
-- **Sự tăng trưởng của Neko Health**: Startup Thụy Điển Neko Health đã huy động được 700 triệu USD trong vòng gọi vốn Series C do Lightspeed Venture Partners và O.G. Venture Partners dẫn đầu, nâng tổng giá trị sau vòng Series B trị giá 260 triệu USD vào tháng 1 năm 2025. Công nghệ quét cơ thể độc quyền của hãng kết hợp với xét nghiệm máu và dữ liệu Apple Health cung cấp cho các bác sĩ lâm sàng cái nhìn toàn diện về sức khỏe bệnh nhân. Hiện tại, hơn 100.000 người đã thực hiện quét và 350.000 người đang trong danh sách chờ. Startup đang chuẩn bị mở phòng khám đầu tiên tại New York, Mỹ.
+- **Sự tăng trưởng của Neko Health**: Startup Thụy Điển Neko Health đã huy động được 700 triệu USD trong vòng gọi vốn Series C do Lightspeed Venture Partners và O.G. Venture Partners dẫn đầu, nâng tổng giá trị sau vòng Series B trị giá 260 triệu USD vào tháng 1 năm 2025. Công nghệ quét cơ thể [[Radar — Pháp lý, Độc quyền & Chủ quyền số|độc quyền]] của hãng kết hợp với xét nghiệm máu và dữ liệu Apple Health cung cấp cho các bác sĩ lâm sàng cái nhìn toàn diện về sức khỏe bệnh nhân. Hiện tại, hơn 100.000 người đã thực hiện quét và 350.000 người đang trong danh sách chờ. Startup đang chuẩn bị mở phòng khám đầu tiên tại New York, Mỹ.
 - **Khung học máy COJEPA cho MRI não**: Nghiên cứu giới thiệu COJEPA, một khung học tự giám sát cho ảnh chụp MRI cấu trúc não 3D. Mô hình được huấn luyện không cần nhãn trên dữ liệu từ hai đoàn hệ (HCP-YA và AABC, gồm 2.286 đối tượng từ 22 đến 90 tuổi). COJEPA đạt hiệu suất vượt trội trong việc truy xuất cặp song sinh cùng trứng, phân vùng khối u não và dự báo tuổi bằng phương pháp hồi quy, chứng minh khả năng tạo ra các biểu diễn hình ảnh vừa có tính phân biệt toàn cục vừa có cấu trúc cục bộ.
 - **Cảnh báo rò rỉ dữ liệu trong bệnh học**: Nghiên cứu "Auditing Data Leakage in Whole-Slide Image Multimodal Benchmarks" đã kiểm tra các mô hình thị giác-ngôn ngữ (VLM) trong bệnh học kỹ thuật số. Kết quả cho thấy các tuyên bố về hiệu suất "zero-shot" ấn tượng trên các bộ dữ liệu VQA (Visual Question Answering) thực chất bị ảnh hưởng nặng nề bởi rò rỉ dữ liệu ở cấp độ bệnh nhân (các lát cắt từ cùng một ca bệnh xuất hiện ở cả tập huấn luyện và tập kiểm thử) và cấp độ tổ chức (chia sẻ chung chữ ký máy quét và lô nhuộm màu). Nghiên cứu ghi nhận tỷ lệ trùng lặp từ 92,3% đến 100% trên các bộ dữ liệu có nguồn gốc từ TCGA, đồng nghĩa với việc các mô hình chỉ đang thực hiện truy xuất lân cận gần nhất thay vì thực sự suy luận đa phương thức.
 

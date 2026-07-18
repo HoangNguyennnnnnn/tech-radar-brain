@@ -1,4 +1,6 @@
 ---
+aliases:
+- Hoạt động của các Big Tech
 source_count: 4
 status: draft
 tags:

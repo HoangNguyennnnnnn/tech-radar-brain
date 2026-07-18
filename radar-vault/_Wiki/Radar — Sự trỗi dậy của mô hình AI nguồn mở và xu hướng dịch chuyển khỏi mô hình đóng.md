@@ -1,4 +1,7 @@
 ---
+aliases:
+- Sự trỗi dậy của mô hình AI nguồn mở
+- xu hướng dịch chuyển khỏi mô hình đóng
 source_count: 4
 status: draft
 tags:
@@ -18,7 +21,7 @@ updated: '2026-07-16'
 
 - PrismML ra mắt Bonsai 27B, mô hình lớp 27 tỷ tham số đầu tiên có thể chạy trực tiếp trên điện thoại (như iPhone 17 Pro) nhờ công nghệ nén trọng số 1-bit và ternary.
 - Startup AI Trung Quốc DeepSeek đang đàm phán huy động 1,5 tỷ USD ở mức định giá 71 tỷ USD, chuẩn bị cho kế hoạch IPO vào năm 2027 (hoặc cuối năm 2026).
-- Startup Reflection AI ký hợp đồng hạ tầng tính toán trị giá 1 tỷ USD với Nebius (châu Âu) để tiếp cận chip Nvidia mới nhất phục vụ phát triển mô hình mở.
+- Startup Reflection AI ký hợp đồng hạ tầng tính toán trị giá 1 tỷ USD với Nebius (châu Âu) để tiếp cận chip [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|Nvidia]] mới nhất phục vụ phát triển mô hình mở.
 - Các mô hình nguồn mở/mở trọng số (open-weight), đặc biệt là từ Trung Quốc, đang chiếm lĩnh thị trường khi chiếm 41% lượt tải xuống trên Hugging Face và dẫn đầu trên OpenRouter.
 
 ## Chi tiết

@@ -16,7 +16,7 @@ updated: '2026-07-14'
 
 ## Tổng hợp đầy đủ
 
-AI đang thay đổi cách vận hành doanh nghiệp và thói quen người dùng. Notion Mail bị khai tử vì AI agent đã thay thế hoàn toàn việc con người tự đọc email. Tuy nhiên, việc tích hợp AI cũng mang lại rủi ro bảo mật, điển hình là lỗ hổng trong Amazon Q cho phép thực thi mã độc từ các kho lưu trữ Git. Tại Ấn Độ, OpenAI đang đẩy mạnh hiện diện với nhân sự cấp cao mới. ZTE tập trung vào các thiết bị đầu cuối thông minh như router AI và điện thoại gaming, đồng thời phát triển "AIR Core" để chuyển đổi mạng viễn thông từ "đường ống kết nối" sang "dịch vụ thông minh".
+AI đang thay đổi cách vận hành doanh nghiệp và thói quen người dùng. Notion Mail bị khai tử vì AI agent đã thay thế hoàn toàn việc con người tự đọc email. Tuy nhiên, việc tích hợp AI cũng mang lại rủi ro bảo mật, điển hình là lỗ hổng trong Amazon Q cho phép thực thi [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] từ các kho lưu trữ Git. Tại Ấn Độ, OpenAI đang đẩy mạnh hiện diện với nhân sự cấp cao mới. ZTE tập trung vào các thiết bị đầu cuối thông minh như router AI và điện thoại gaming, đồng thời phát triển "AIR Core" để chuyển đổi mạng viễn thông từ "đường ống kết nối" sang "dịch vụ thông minh".
 
 ## Nguồn (8)
 - [[2026-06-27_radar_Even_the_Secret_Service_wont_u|Even the Secret Service won't use company-issued phones]] · [link](https://www.theregister.com/security/2026/06/26/even-the-secret-service-wont-use-company-issued-phones/5263356) · 📅 Fri, 26 Jun 2026 23:50:47 +0200

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Xử lý Đa phương thức
 source_count: 4
 status: draft
 tags:

@@ -1,4 +1,9 @@
 ---
+aliases:
+- Hạ tầng đám mây
+- Đầu tư tỷ đô tại Ấn Độ
+- Neoclouds
+- Siết chặt quản lý tại Châu
 source_count: 5
 status: draft
 tags:
@@ -16,7 +21,7 @@ updated: '2026-06-26'
 
 ## Điểm chính
 
-- Amazon cam kết đầu tư thêm 13 tỷ USD vào Ấn Độ để mở rộng hạ tầng đám mây AWS tại Mumbai và Hyderabad, nâng tổng mức đầu tư cam kết lên 48 tỷ USD đến năm 2030.
+- Amazon cam kết đầu tư thêm 13 tỷ USD vào Ấn Độ để mở rộng [[Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật|hạ tầng đám mây]] AWS tại Mumbai và Hyderabad, nâng tổng mức đầu tư cam kết lên 48 tỷ USD đến năm 2030.
 - Ủy ban Châu Âu (EC) đưa ra phán quyết sơ bộ xác định AWS và Microsoft Azure là các "gatekeeper" (đơn vị kiểm soát cổng vào) theo Đạo luật Thị trường Kỹ thuật số (DMA).
 - Startup Netris gọi vốn thành công 15 triệu USD vòng Series A từ a16z nhằm cung cấp giải pháp tự động hóa vận hành mạng cho các trung tâm dữ liệu AI (neoclouds).
 

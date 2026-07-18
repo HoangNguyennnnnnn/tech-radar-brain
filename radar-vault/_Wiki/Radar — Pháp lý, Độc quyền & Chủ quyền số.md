@@ -1,4 +1,7 @@
 ---
+aliases:
+- Độc quyền
+- Chủ quyền số
 source_count: 3
 status: draft
 tags:

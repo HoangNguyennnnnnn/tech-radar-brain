@@ -1,4 +1,8 @@
 ---
+aliases:
+- Nghiên cứu tối ưu hóa thuật toán
+- Đánh giá mô hình
+- Khoa học máy tính
 source_count: 14
 status: draft
 tags:

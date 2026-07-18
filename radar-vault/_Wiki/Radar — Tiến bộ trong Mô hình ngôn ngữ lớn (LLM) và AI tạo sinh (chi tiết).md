@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-17
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-17
 ---
 
 # Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh — Chi tiết
@@ -12,8 +16,8 @@ source_count: 12
 
 ## Tổng hợp đầy đủ
 
-- **Kimi K3 phá vỡ giới hạn tham số**: Lab AI Trung Quốc Moonshot AI công bố mô hình Kimi K3 với 2,8 nghìn tỷ tham số, dự kiến mở trọng số (open weights) trước ngày 27/07/2026. Kimi K3 đạt điểm Elo 1547 trong đánh giá công việc tri thức dài hạn của Artificial Analysis, vượt qua Claude Opus 4.8 max và GPT-5.5 high, chỉ đứng sau Claude Fable 5. Chi phí cho mỗi tác vụ của K3 là 0,94 USD, sử dụng ít hơn 21% token đầu ra so với phiên bản K2.6 tiền nhiệm.
-- **Hợp tác NVIDIA x Hugging Face**: Hai bên giới thiệu thư viện mã nguồn mở NVIDIA NeMo Automodel, cho phép huấn luyện và tinh chỉnh phân tán các mô hình khuếch tán (như FLUX.1-dev, Wan 2.1, HunyuanVideo) trực tiếp từ Hugging Face Hub mà không cần chuyển đổi checkpoint, tối ưu hóa hiệu năng từ một đến hàng trăm GPU.
+- **Kimi K3 phá vỡ giới hạn tham số**: Lab AI Trung Quốc Moonshot AI công bố mô hình Kimi K3 với 2,8 nghìn tỷ tham số, dự kiến mở trọng số (open weights) trước ngày 27/07/2026. Kimi K3 đạt điểm Elo 1547 trong đánh giá công việc tri thức dài hạn của Artificial Analysis, vượt qua Claude Opus 4.8 max và GPT-5.5 high, chỉ đứng sau Claude [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Fable 5]]. Chi phí cho mỗi tác vụ của K3 là 0,94 USD, sử dụng ít hơn 21% token đầu ra so với phiên bản K2.6 tiền nhiệm.
+- **Hợp tác [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] x Hugging Face**: Hai bên giới thiệu thư viện mã nguồn mở NVIDIA NeMo Automodel, cho phép huấn luyện và tinh chỉnh phân tán các mô hình khuếch tán (như FLUX.1-dev, Wan 2.1, HunyuanVideo) trực tiếp từ Hugging Face Hub mà không cần chuyển đổi checkpoint, [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|tối ưu hóa hiệu năng]] từ một đến hàng trăm GPU.
 - **Tăng tốc DMLLM với Seer**: Khung công việc Seer tận dụng phát hiện sự thay đổi độ thưa kích hoạt MLP ở bước khử nhiễu đầu tiên để cắt bỏ các token đệm [EOS] dư thừa. Seer giúp tăng tốc độ xử lý lên tới 31 lần mà không cần huấn luyện lại, đồng thời giữ nguyên hoặc cải thiện độ chính xác trên các tác vụ thị giác phức tạp (như DocVQA).
 - **Liên kết LLM với dữ liệu huấn luyện**: Nghiên cứu về Phân phối từ tiếp theo thực nghiệm (ENTD) chứng minh rằng phân phối đầu ra của LLM khớp gần như hoàn hảo với ENTD của dữ liệu huấn luyện đối với phần lớn đầu vào. Sự trùng khớp này tăng lên theo quy mô mô hình và tài nguyên tính toán, mở ra hướng đi mới cho "diễn giải học máy tập trung vào dữ liệu" (data-centric mechanistic interpretability).
 - **Các nghiên cứu kiến trúc và kỹ thuật khác**:
@@ -22,7 +26,7 @@ source_count: 12
   - *Uni-AdaVD*: Khung xóa bỏ khái niệm không mong muốn (concept erasure) trong các mô hình tạo hình ảnh/video (U-Net, DiT, autoregressive) ở thời điểm suy luận mà không cần cập nhật trọng số gốc.
   - *CI-Diff*: Phương pháp tạo khái niệm hiếm (rare concept generation) bằng cách sử dụng suy luận phản thực tế để tách biệt các thuộc tính bất thường khỏi định kiến kiến thức thông thường của mô hình khuếch tán.
   - *KeyFrame-Compass*: Bộ tiêu chuẩn đánh giá đầu tiên dành cho việc tạo video dựa trên khung hình khóa (keyframe-conditioned video generation), chỉ ra sự đánh đổi giữa độ trung thực của khung hình khóa và độ tự nhiên của video được tạo ra.
-  - *Muse*: Nghiên cứu họ thuật toán tối ưu hóa kiểu Muon, khám phá hình học biểu diễn của các khối tham số trước khi trực giao hóa.
+  - *Muse*: Nghiên cứu họ [[Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu|thuật toán tối ưu]] hóa kiểu Muon, khám phá hình học biểu diễn của các khối tham số trước khi trực giao hóa.
   - *Cân bằng cá nhân hóa LLM*: Phân tích lý thuyết trò chơi về việc người dùng lựa chọn giữa tinh chỉnh giám sát (SFT) đắt đỏ và học trong ngữ cảnh (ICL) gọn nhẹ dưới áp lực nghẽn tài nguyên hệ thống.
   - *Tuyên bố về AI mã nguồn mở*: CTO Raffi Krikorian nhấn mạnh tầm quan trọng của AI mã nguồn mở thông qua các ví dụ thực tế toàn cầu (phát thanh viên Māori, PwC, Hội Chữ thập đỏ, nông dân Đông Phi, liên minh công Thụy Sĩ) và kêu gọi thúc đẩy tính tương thích và cạnh tranh lành mạnh.
 

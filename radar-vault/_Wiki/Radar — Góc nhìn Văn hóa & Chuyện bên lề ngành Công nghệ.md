@@ -1,4 +1,7 @@
 ---
+aliases:
+- Góc nhìn Văn hóa
+- Chuyện bên lề ngành Công nghệ
 source_count: 2
 status: draft
 tags:
@@ -17,7 +20,7 @@ updated: '2026-07-13'
 ## Điểm chính
 
 - Chuyện hài hước về các buổi thuyết trình AI liên phòng ban được tổ chức tại quán bia để giảm bớt sự tẻ nhạt.
-- Kỷ niệm cứu nguy sự cố mất điện phòng điều khiển cảnh sát trong trận bóng đá derby kinh điển của một nhân viên hỗ trợ kỹ thuật (On Call).
+- [[Radar — Kỷ niệm và Phát triển cộng đồng lập trình|Kỷ niệm]] cứu nguy sự cố mất điện phòng điều khiển cảnh sát trong trận bóng đá derby kinh điển của một nhân viên hỗ trợ kỹ thuật (On Call).
 
 ## Chi tiết
 

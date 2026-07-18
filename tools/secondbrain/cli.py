@@ -378,11 +378,34 @@ def radar_notes(
     tag = {"llm": "AI tổng hợp", "raw": "note thô (chưa có key/quota)"}[res["mode"]]
     extra = (
         f" · {res['updated']} cập nhật · {res['archived']} archived · {res['linked']} link"
+        f" · {res.get('wikilinks', 0)} wikilink từ-khoá"
         if res["mode"] == "llm" else ""
     )
     console.print(f"[green]✓ {res['notes']} topic note[/] ({tag}){extra}")
     for t in res["titles"][:15]:
         console.print(f"  • {t}")
+
+
+@radar_app.command("autolink")
+def radar_autolink(
+    apply: bool = typer.Option(False, "--apply", help="Ghi link vào file (mặc định DRY-RUN diff)"),
+) -> None:
+    """Nối [[wikilink]] TỪ KHOÁ giữa trang radar (kiểu Wikipedia): alias 0-LLM + cascade T0/T1.
+
+    Alias luôn được bổ sung cho trang thiếu (metadata, an toàn); link chỉ ghi khi --apply.
+    """
+    from . import radar, wikilink
+
+    vault = get_settings().vault_path
+    filled = radar.backfill_aliases(vault)
+    res = wikilink.run(vault, apply=apply, review=False)   # vault bot: gray bỏ, không spam review
+    console.print(
+        f"[green]✓ {filled} trang bổ sung alias[/] · {res['links']} link"
+        f"{' (đã ghi)' if apply else ' (DRY-RUN — thêm --apply để ghi)'}"
+        f" / {res['files_changed']} trang · {res['gray']} gray (bỏ qua)"
+    )
+    if not apply and res["diff"]:
+        console.print(res["diff"][:3000])
 
 
 @radar_app.command("terms")

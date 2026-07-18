@@ -1,4 +1,8 @@
 ---
+aliases:
+- Lịch sử phần cứng
+- Hạ tầng Internet (Hardware History
+- Internet Infrastructure
 source_count: 2
 status: draft
 tags:

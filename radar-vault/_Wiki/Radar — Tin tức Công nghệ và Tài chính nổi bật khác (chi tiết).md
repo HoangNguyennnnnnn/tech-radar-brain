@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-07
-status: draft
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-07
 ---
 
 # Tin tức Công nghệ và Tài chính nổi bật khác — Chi tiết
@@ -20,7 +24,7 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
 - **Tính năng khôi phục của Windows 11**: Tính năng khôi phục theo thời điểm mới được truy cập qua menu Troubleshoot trong Windows Recovery Environment. Hệ thống tự động tạo điểm khôi phục mỗi 24 giờ (lưu trữ tối đa 72 giờ hoặc tự xóa khi dung lượng trống dưới 20 GB) bằng Volume Shadow Copy Service (VSS), áp dụng mặc định cho các thiết bị không thuộc quản lý doanh nghiệp có ổ cứng từ 200 GB trở lên.
 - **Reddit dùng AI chống spam**: Để đối phó với làn sóng nội dung rác và tài khoản bot bùng nổ do sự phổ biến của các mô hình ngôn ngữ lớn (LLM), Reddit đã tự phát triển các công cụ dựa trên LLM để phát hiện các hành vi giả mạo tinh vi. Hệ thống mới giúp Reddit chặn khoảng 23 triệu lượt xem spam và phát hiện 25.000 bài đăng/bình luận rác mỗi ngày, giảm 20% tỷ lệ tiếp xúc với spam của người dùng trong quý 1/2026.
 - **Apple khôi phục thanh toán thẻ tại Ấn Độ**: Sau hơn 4 năm tạm dừng kể từ tháng 5/2022 do các thay đổi trong khung pháp lý về thanh toán định kỳ của Ấn Độ, Apple đã bắt đầu khôi phục tùy chọn thanh toán bằng thẻ tín dụng và thẻ ghi nợ Visa/Mastercard cho người dùng tại quốc gia này để mua ứng dụng trên App Store hoặc đăng ký iCloud+ và Apple Music.
-- **Tùy chỉnh giọng nói Siri trên iOS 27**: Trong bản thử nghiệm iOS 27 beta 3 dành cho nhà phát triển, Apple đã kích hoạt tính năng tùy chỉnh tốc độ nói (Pace) và độ biểu cảm (Expressivity) của trợ lý ảo Siri. Đây là một phần trong nỗ lực tái cấu trúc Siri xoay quanh AI tạo sinh để mang lại trải nghiệm tự nhiên hơn, tương tự như các tính năng tùy biến giọng nói mà OpenAI đã áp dụng cho ChatGPT từ cuối năm 2025.
+- **Tùy chỉnh giọng nói Siri trên iOS 27**: Trong bản thử nghiệm iOS 27 beta 3 dành cho nhà phát triển, Apple đã kích hoạt tính năng tùy chỉnh tốc độ nói (Pace) và độ biểu cảm (Expressivity) của trợ lý ảo Siri. Đây là một phần trong nỗ lực tái cấu trúc Siri xoay quanh [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh|AI tạo sinh]] để mang lại trải nghiệm tự nhiên hơn, tương tự như các tính năng tùy biến giọng nói mà OpenAI đã áp dụng cho ChatGPT từ cuối năm 2025.
 - **Chiến dịch quảng cáo của Google**: Google ra mắt một video quảng cáo hài hước giả định các nhà lập quốc Hoa Kỳ sử dụng bộ công cụ Google Workspace và trợ lý AI Gemini để cùng soạn thảo Bản Tuyên ngôn Độc lập vào năm 1776.
 - **Treo thưởng trích xuất dữ liệu Google Books**: Trang web lưu trữ Anna's Archive công bố mức tiền thưởng trị giá 200.000 USD cho bất kỳ ai tìm ra phương pháp khả thi để trích xuất toàn bộ kho sách quét khổng lồ của Google Books (vốn hiện chỉ hiển thị các đoạn trích nhỏ khi tìm kiếm) hoặc các bộ sưu tập sách hiếm tương tự của các công ty AI.
 - **Các dự án cộng đồng và công nghệ khác**: 
@@ -29,7 +33,7 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
   - Giới thiệu phương pháp xây dựng Mô hình Giao dịch Nền tảng (Transaction Foundation Model) để khai thác dữ liệu giao dịch tài chính dạng bảng thay vì các bộ quy tắc thủ công cứng nhắc.
   - Giải pháp DAQIRI hỗ trợ AI thời gian thực cho các hệ thống thu thập dữ liệu tốc độ cao (high-speed data acquisition).
   - Dự án mã nguồn mở Fable hỗ trợ chuyển đổi tự nhiên (native port) tựa game chiến thuật cổ điển Command & Conquer Generals: Zero Hour lên macOS, iPhone và iPad với hệ thống điều khiển cảm ứng hoàn chỉnh.
-  - TechCrunch cập nhật bảng thuật ngữ AI chi tiết giải thích các khái niệm cốt lõi như AGI (Trí tuệ nhân tạo tổng quát) và AI Agent (Tác nhân AI).
+  - TechCrunch cập nhật bảng thuật ngữ AI chi tiết giải thích các khái niệm cốt lõi như AGI (Trí tuệ nhân tạo tổng quát) và AI Agent ([[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|Tác nhân AI]]).
   - Một bài viết trên Substack gây chú ý khi tác giả cho rằng việc không được phép sử dụng ChatGPT trong buổi thuyết trình kỹ thuật (chalk talk) là một hành vi phân biệt đối xử.
 
 ## Nguồn (16)

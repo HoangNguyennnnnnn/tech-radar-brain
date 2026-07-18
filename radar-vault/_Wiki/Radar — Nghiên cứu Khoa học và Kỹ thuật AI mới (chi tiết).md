@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-13
 ---
 
 # Nghiên cứu Khoa học và Kỹ thuật AI mới — Chi tiết
@@ -12,14 +16,14 @@ source_count: 15
 
 ## Tổng hợp đầy đủ
 
-- **Chưng cất mô hình nhỏ chạy trên thiết bị (On-Device Distillation)**: Nghiên cứu (arXiv:2607.08268v1) thực hiện chưng cất mô hình suy luận DeepSeek-R1 8B thành mô hình học sinh Qwen3-0.6B phục vụ tác vụ làm giàu văn bản cấu trúc. Kết quả cho thấy mô hình học sinh chỉ mất 0,8 giây để xử lý một bài báo (so với 39 giây của mô hình giáo viên) nhưng khôi phục được tới 58% khoảng cách chất lượng tóm tắt và vượt trội hơn các phương pháp few-shot hay giải mã ràng buộc truyền thống.
+- **[[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn|Chưng cất]] mô hình nhỏ chạy trên thiết bị (On-Device Distillation)**: Nghiên cứu (arXiv:2607.08268v1) thực hiện chưng cất mô hình suy luận DeepSeek-R1 8B thành mô hình học sinh Qwen3-0.6B phục vụ tác vụ làm giàu văn bản cấu trúc. Kết quả cho thấy mô hình học sinh chỉ mất 0,8 giây để xử lý một bài báo (so với 39 giây của mô hình giáo viên) nhưng khôi phục được tới 58% khoảng cách chất lượng tóm tắt và vượt trội hơn các phương pháp few-shot hay giải mã ràng buộc truyền thống.
 - **Đánh giá LLM trong y tế và dinh dưỡng**:
   * *Nghiên cứu "MentalHospital" (arXiv:2607.08257v1)* xây dựng môi trường ảo đánh giá các cuộc hội thoại lâm sàng tâm thần của LLM dựa trên quy trình S.O.A.P và 1.193 ca bệnh thực tế từ bệnh án điện tử (EHR). Đi kèm là bộ đánh giá "MentalEval" đạt độ tương đồng 0,944 QWK với chuyên gia y tế. Thử nghiệm cho thấy các LLM mạnh nhất hiện tại vẫn kém các bác sĩ lâm sàng thực tế tới 37,28 điểm phần trăm về năng lực chuyên môn khách quan.
   * *Nghiên cứu "OmniFood-Bench" (arXiv:2607.08423v1)* đánh giá các mô hình thị giác-ngôn ngữ (VLM) trong việc nhận diện dinh dưỡng và đưa ra lời khuyên sức khỏe. Kết quả chỉ ra "khoảng cách vật lý - ngữ nghĩa" lớn: dù các mô hình gọi tên món ăn rất tốt nhưng lại thất bại thảm hại trong việc ước tính khối lượng thực phẩm và thường xuyên đưa ra các lời khuyên sai lệch, nguy hiểm cho các bệnh nhân có bệnh lý đặc thù.
 - **Đo lường độ tin cậy của mô hình suy luận (Thinking VLMs)**: Nghiên cứu (arXiv:2607.08059v1) phân tích hành vi entropy của các mô hình thị giác-ngôn ngữ có chế độ suy nghĩ (thinking-mode VLMs) như Qwen3-VL-8B-Thinking, GLM-4.1V-9B-Thinking và InternVL3-8B. Kết quả cho thấy entropy của chuỗi suy nghĩ (thinking chain entropy) là một chỉ báo đáng tin cậy hơn nhiều để dự đoán độ chính xác của câu trả lời so với việc chỉ đo entropy của token đáp án cuối cùng.
 - **Tối ưu hóa phần cứng và bộ nhớ khi huấn luyện AI**:
   * *Nghiên cứu về Host Offloading trong JAX (bài 24)* giải quyết tình trạng nghẽn bộ nhớ băng thông cao (HBM) trên GPU bằng cách chuyển bớt trọng số mô hình, gradient và trạng thái tối ưu hóa sang bộ nhớ máy chủ (host memory) trước khi năng lực tính toán của GPU được khai thác hết.
-  * *Kỹ thuật Kernel Fusion trong NVIDIA CUDA (bài 29)* giúp gộp nhiều nhân tính toán lại với nhau để giảm lưu lượng truy cập bộ nhớ thiết bị và cắt giảm chi phí khởi chạy nhân (kernel launch overhead).
+  * *Kỹ thuật Kernel Fusion trong [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] CUDA (bài 29)* giúp gộp nhiều nhân tính toán lại với nhau để giảm lưu lượng truy cập bộ nhớ thiết bị và cắt giảm chi phí khởi chạy nhân (kernel launch overhead).
   * *Nghiên cứu AI Model Co-Design (bài 30)* tập trung vào việc thiết kế các mô hình LLM thân thiện với phần cứng để tối ưu hóa đồng thời cả ba yếu tố: độ chính xác, thông lượng (throughput) và tính tương tác (interactivity).
 - **Duy trì tính cách dài hạn cho Agent (AutoPersonas)**: Nghiên cứu "AutoPersonas" (arXiv:2607.08252v1) giải quyết lỗi "tự khóa" (self-locking) - hiện tượng các agent hoạt động dài hạn bị lặp lại các hành vi quen thuộc, né tránh quyết định và làm suy giảm các mối quan hệ xã hội do mô hình bị hội tụ vào các kênh hành vi có xác suất cao. AutoPersonas tách biệt môi trường, quan sát và trạng thái nhân vật thông qua vòng lặp OSO đa mốc thời gian để cho phép nhân vật tiến hóa mở một cách tự nhiên.
 - **Các nghiên cứu kỹ thuật nổi bật khác**:

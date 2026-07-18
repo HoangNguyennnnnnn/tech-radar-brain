@@ -20,13 +20,13 @@ updated: '2026-07-18'
 
 - **Vụ kiện Apple vs OpenAI**: 
   * Apple đã chính thức đệ đơn kiện OpenAI lên Tòa án Liên bang Quận Bắc California, cáo buộc hành vi đánh cắp bí mật công nghệ (bí mật thương mại) và vi phạm hợp đồng. 
-  * Đơn kiện chỉ đích danh Tang Tan (cựu Phó Chủ tịch thiết kế sản phẩm iPhone/Apple Watch của Apple, hiện là Giám đốc Phần cứng của OpenAI) và Chang Liu. Apple cáo buộc các cựu nhân viên này đã chuyển giao thông tin mật về công nghệ, quy trình và sản phẩm chưa công bố cho OpenAI.
+  * Đơn kiện chỉ đích danh Tang Tan (cựu Phó Chủ tịch thiết kế sản phẩm iPhone/Apple Watch của Apple, hiện là Giám đốc Phần cứng của OpenAI) và Chang Liu. Apple cáo buộc các cựu nhân viên này đã chuyển [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] tin mật về công nghệ, quy trình và sản phẩm chưa công bố cho OpenAI.
   * Cụ thể, Apple cáo buộc Tan đã sử dụng các mật danh dự án bảo mật của Apple trong quá trình tuyển dụng của OpenAI, yêu cầu ứng viên mang linh kiện phần cứng Apple đến phỏng vấn và hướng dẫn nhân viên sắp nghỉ việc cách né tránh quy trình bảo mật của Apple.
-  * Vụ việc diễn ra trong bối cảnh OpenAI được cho là đang phát triển thiết bị phần cứng AI riêng (thông qua việc thâu tóm/hợp tác với startup "io" của Jony Ive được OpenAI mua lại với giá 6,5 tỷ USD), đe dọa trực tiếp đến mảng kinh doanh cốt lõi của Apple.
+  * Vụ việc diễn ra trong bối cảnh OpenAI được cho là đang phát triển [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati|thiết bị phần cứng]] AI riêng (thông qua việc thâu tóm/hợp tác với startup "io" của Jony Ive được OpenAI mua lại với giá 6,5 tỷ USD), đe dọa trực tiếp đến mảng [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] cốt lõi của Apple.
 
 - **Tranh chấp Fizz vs Sidechat**: 
   * Trong vụ kiện cạnh tranh không lành mạnh kéo dài từ năm 2023 giữa hai ứng dụng mạng xã hội ẩn danh dành cho sinh viên là Fizz và Sidechat, Fizz đã nộp hồ sơ mới cáo buộc nhà đầu tư Jerry Lu thuộc quỹ Maveron đã tiếp cận Fizz dưới danh nghĩa tìm hiểu đầu tư, nhưng sau đó lại chia sẻ thông tin kinh doanh bảo mật và nội bộ của Fizz cho đối thủ trực tiếp là Sidechat. 
-  * Vụ việc tiếp tục làm dấy lên lo ngại về đạo đức của các quỹ đầu tư mạo hiểm trong việc bảo mật thông tin của các startup gọi vốn.
+  * Vụ việc tiếp tục làm dấy lên lo ngại về đạo đức của các quỹ [[Radar — Đầu tư mạo hiểm, Định giá doanh nghiệp và Sự kiện khởi nghiệp|đầu tư mạo hiểm]] trong việc bảo mật thông tin của các startup gọi vốn.
 
 - **Bê bối của Phia**: 
   * Startup mua sắm Phia (do Phoebe Gates - con gái Bill Gates và Sophia Kianni đồng sáng lập vào năm 2025, đã huy động được hơn 40 triệu USD từ nhiều nhà đầu tư nổi tiếng) bị Bloomberg cáo buộc thực hiện hành vi "nhồi nhét cookie" (cookie stuffing). 

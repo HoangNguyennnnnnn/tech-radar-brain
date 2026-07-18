@@ -16,7 +16,7 @@ updated: '2026-06-25'
 
 ## Tổng hợp đầy đủ
 
-Nhà mạng viễn thông Nhật Bản KDDI đã chính thức thừa nhận một sự cố bảo mật nghiêm trọng liên quan đến hệ thống dịch vụ email do hãng quản lý cho chính mình và các ISP đối tác. Vụ việc có thể đã làm rò rỉ thông tin của tối đa 14,2 triệu tài khoản người dùng.
+Nhà mạng viễn thông Nhật Bản [[Radar — Sự cố Rò rỉ Dữ liệu của KDDI Nhật Bản|KDDI]] đã chính thức thừa nhận một sự cố bảo mật nghiêm trọng liên quan đến hệ thống dịch vụ email do hãng quản lý cho chính mình và các ISP đối tác. Vụ việc có thể đã làm rò rỉ thông tin của tối đa 14,2 triệu tài khoản người dùng.
 
 Theo báo cáo của KDDI, hệ thống phát hiện truy cập trái phép vào ngày 17/6. Kết quả điều tra cho thấy kẻ tấn công đã khai thác một lỗ hổng bảo mật trong phần mềm của bên thứ ba tích hợp trên hệ thống email. KDDI không công bố chi tiết về lỗ hổng này cũng như lý do tại sao phần mềm chưa được vá lỗi vẫn được vận hành. Dù vậy, hãng đã kịp thời ngăn chặn đợt tấn công ngay trong ngày phát hiện và tiến hành tăng cường các biện pháp phòng thủ.
 

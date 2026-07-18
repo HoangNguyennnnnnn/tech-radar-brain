@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-16
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-16
 ---
 
 # Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống) — Chi tiết
@@ -12,10 +16,10 @@ source_count: 15
 
 ## Tổng hợp đầy đủ
 
-- **Đột phá từ NVIDIA**:
+- **Đột phá từ [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]]**:
   - *DeepStream 9.1 Skills*: Giải quyết hạn chế của hệ thống giám sát 2D bằng cách cung cấp khả năng theo dõi đối tượng 3D liên tục khi di chuyển giữa các góc nhìn của nhiều camera khác nhau mà không cần cấu hình thủ công phức tạp.
   - *CUDA 13.3*: Bổ sung tập lệnh PTX cho phép thực hiện phép nhân không nhớ (carryless multiplication) trực tiếp trên GPU, một tính năng vốn chỉ có trên CPU x86 suốt 15 năm qua, giúp tăng tốc đáng kể các thuật toán mã hóa xác thực, mã sửa lỗi và chứng minh tri thức không (zero-knowledge proofs).
-  - *OpenUSD*: Cung cấp khung làm việc mở rộng giúp các nhà phát triển xây dựng nhanh các runtime USD nhẹ hơn cho AI vật lý, tích hợp dữ liệu CAD và mô phỏng.
+  - *OpenUSD*: Cung cấp khung làm việc mở rộng giúp các nhà phát triển xây dựng nhanh các runtime USD nhẹ hơn cho [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)|AI vật lý]], tích hợp dữ liệu CAD và mô phỏng.
 - **Firefox chạy trong WebAssembly**: Một dự án thử nghiệm độc đáo đã biên dịch thành công toàn bộ trình duyệt Firefox (bao gồm công cụ Gecko, các thành phần giao diện và công cụ JS Spidermonkey) sang WebAssembly để chạy trực tiếp trên một thẻ `<canvas>` của trình duyệt khác. Dự án sử dụng giao thức WISP để truyền dữ liệu TCP qua websockets và tiêu tốn hơn 25.000 USD chi phí token (Opus/Fable) cho việc nghiên cứu JIT và gỡ lỗi.
 - **Bộ giải mã misa77**: Một codec nén dữ liệu mới được tối ưu hóa để giảm thiểu các nhánh rẽ và tận dụng tối đa khả năng xử lý ngoài thứ tự (out-of-order) của các nhân CPU x86-64 hiện đại. Kết quả thử nghiệm trên tập dữ liệu Silesia cho thấy misa77 đạt tốc độ giải nén từ 4.274 đến 5.219 MB/s, nhanh gấp đôi so với mức 2.505 MB/s của LZ4, dù tốc độ nén chậm hơn nhiều.
 - **Khai tử Debian 32-bit**: Phiên bản Debian 12.15 đánh dấu điểm dừng cuối cùng của nhánh hỗ trợ thông thường cho Debian 12 trước khi chuyển giao cho đội ngũ LTS (hỗ trợ đến năm 2028). Đây cũng là dấu mốc kết thúc hỗ trợ chính thức cho kiến trúc x86 32-bit. Kể từ Debian 13 (Trixie), người dùng bắt buộc phải sử dụng CPU 64-bit hoặc tự biên dịch nhân hệ điều hành riêng nếu muốn chạy trên phần cứng 32-bit cũ.
@@ -24,7 +28,7 @@ source_count: 15
 - **Thương vụ M&A của Whatnot**: Ứng dụng mua sắm livestream Whatnot đã mua lại Shaped, một công ty chuyên về hệ thống tìm kiếm và đề xuất thời gian thực. Thương vụ này giúp giải quyết bài toán đề xuất đặc thù của thương mại điện tử trực tiếp, nơi lượng hàng tồn kho, các phiên đấu giá và nhu cầu của người mua thay đổi liên tục theo từng giây.
 - **Các nghiên cứu học thuật nổi bật**:
   - *Mechanistic World Models* (arXiv:2607.12474v1): Đề xuất một mô hình thiết kế AI mới đặt các cơ chế giải thích được làm trung tâm của biểu diễn và tính toán, hướng tới việc giúp AI tự động khám phá các quy luật khoa học thay vì chỉ dừng lại ở việc dự báo kết quả dựa trên dữ liệu.
-  - *Internet of Agentic Things (IoAT)* (arXiv:2607.12662v1): Khung kiến trúc tích hợp tác nhân AI, IoT, hệ thống vật lý không gian mạng và bản sao số (digital twins) thành một hệ thống điều phối vòng lặp kín, ứng dụng thử nghiệm trong quản lý tòa nhà thông minh.
+  - *Internet of Agentic Things (IoAT)* (arXiv:2607.12662v1): Khung kiến trúc tích hợp [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]], IoT, hệ thống vật lý không gian mạng và bản sao số (digital twins) thành một hệ thống điều phối vòng lặp kín, ứng dụng thử nghiệm trong quản lý tòa nhà thông minh.
   - *Machine Unlearning (GSUO)* (arXiv:2607.11975v1): Khung tối ưu hóa giúp mô hình AI "quên" đi các dữ liệu nhạy cảm một cách chính xác bằng cách sử dụng các tín hiệu dẫn đường mịn, tránh tình trạng quên quá mức làm hỏng hiệu năng mô hình hoặc quên chưa đủ gây rò rỉ thông tin.
   - *ReDiTT* (arXiv:2607.12391v1): Mô hình khuếch tán điều kiện tăng cường truy xuất trong không gian ẩn, giúp cải thiện độ chính xác và tính đa dạng của các dự báo chuỗi thời gian không đồng bộ trong dài hạn.
   - *Dự báo danh mục đầu tư NAVIS* (arXiv:2607.12067v1): Mô hình học máy đồ thị thời gian đạt điểm số NDCG thử nghiệm vượt trội (0.9127) trong việc dự báo tỷ trọng danh mục đầu tư của các quỹ lớn dựa trên dữ liệu biểu mẫu SEC Form 13F.

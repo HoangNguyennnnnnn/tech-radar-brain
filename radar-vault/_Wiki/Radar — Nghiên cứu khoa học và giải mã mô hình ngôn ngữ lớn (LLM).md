@@ -1,4 +1,6 @@
 ---
+aliases:
+- giải mã mô hình ngôn ngữ lớn (LLM)
 source_count: 3
 status: draft
 tags:

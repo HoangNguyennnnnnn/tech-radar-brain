@@ -16,7 +16,7 @@ updated: '2026-07-12'
 
 ## Tổng hợp đầy đủ
 
-- **Cognitive-structured Multimodal Agent**: Các mô hình đa phương tiện hợp nhất hiện nay thường nạp lại toàn bộ lịch sử hình ảnh vào cửa sổ ngữ cảnh, gây bùng nổ token. Mô hình 8B đề xuất sử dụng Công cụ Trừu tượng hóa Nhận thức và Truy xuất Ký ức để gọi lại các phân đoạn hình ảnh liên quan. Thử nghiệm trên hội thoại 20 lượt đạt độ chính xác truy xuất 91,4%, vượt qua các mô hình 32B và giảm gần một nửa thời gian suy luận (từ 23,1 giây xuống 12,7 giây).
+- **Cognitive-structured Multimodal Agent**: Các [[Radar — Mô hình Đa phương tiện và Thị giác Máy tính|mô hình đa phương tiện]] hợp nhất hiện nay thường nạp lại toàn bộ lịch sử hình ảnh vào cửa sổ ngữ cảnh, gây bùng nổ token. Mô hình 8B đề xuất sử dụng Công cụ Trừu tượng hóa Nhận thức và Truy xuất Ký ức để gọi lại các phân đoạn hình ảnh liên quan. Thử nghiệm trên hội thoại 20 lượt đạt độ chính xác truy xuất 91,4%, vượt qua các mô hình 32B và giảm gần một nửa thời gian suy luận (từ 23,1 giây xuống 12,7 giây).
 - **SkelGen4D**: Khác với các phương pháp tối ưu hóa SDS hay hoạt ảnh dựa trên video, SkelGen4D đi theo hướng điều khiển bằng khung xương chuẩn công nghiệp. Nó tự động khôi phục các khung xương giả (pseudo-skeletons) nhất quán theo thời gian từ mesh hoạt ảnh thông qua khớp vi phân, sau đó tạo chuỗi chuyển động bằng Motion-GRPO để đảm bảo tính vật lý và tính liên tục.
 - **LightCrafter**: Thay vì dịch trực tiếp video đầu vào sang video đích (dễ mất tính nhất quán), LightCrafter kết xuất một bản proxy PBR của video đầu vào dưới ánh sáng mục tiêu, sau đó dùng mô hình khuếch tán dịch bản proxy này thành video cuối cùng. Phương pháp này giúp giữ tính nhất quán thời gian dài và kiểm soát ánh sáng chi tiết hơn.
 - **Các nghiên cứu đa phương tiện khác**:

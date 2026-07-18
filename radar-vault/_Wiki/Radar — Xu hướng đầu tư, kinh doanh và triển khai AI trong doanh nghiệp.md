@@ -1,4 +1,8 @@
 ---
+aliases:
+- Xu hướng đầu tư
+- kinh doanh
+- triển khai AI trong doanh nghiệp
 source_count: 4
 status: draft
 tags:

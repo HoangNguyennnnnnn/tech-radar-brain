@@ -16,7 +16,7 @@ updated: '2026-07-18'
 
 ## Tổng hợp đầy đủ
 
-Mảng nghiên cứu về các hệ thống Agent tự trị đang chuyển dịch mạnh mẽ từ việc thực hiện các tác vụ đơn lẻ sang khả năng lập kế hoạch dài hạn, độ tin cậy trong môi trường sản xuất và tính nhất quán của sản phẩm đầu ra.
+Mảng nghiên cứu về các [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống Agent]] tự trị đang chuyển dịch mạnh mẽ từ việc thực hiện các tác vụ đơn lẻ sang khả năng lập kế hoạch dài hạn, độ tin cậy trong môi trường sản xuất và tính nhất quán của sản phẩm đầu ra.
 
 Một khảo sát thực tế của The Register và NeuBird AI trên 696 chuyên gia vận hành hệ thống (SRE) cho thấy rào cản lớn nhất đối với việc áp dụng AI trong vận hành (AIOps) là sự thiếu tin tưởng vào khả năng tự sửa lỗi của AI. Để giải quyết, NeuBird AI phát triển Production Ops Agent giúp liên kết liên tục các chỉ số, nhật ký, dấu vết hệ thống để tìm ra nguyên nhân gốc rễ thay vì chỉ tóm tắt cảnh báo một cách thụ động.
 

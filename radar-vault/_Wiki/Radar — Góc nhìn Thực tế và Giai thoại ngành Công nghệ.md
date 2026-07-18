@@ -1,4 +1,7 @@
 ---
+aliases:
+- Góc nhìn Thực tế
+- Giai thoại ngành Công nghệ
 source_count: 2
 status: draft
 tags:
@@ -17,7 +20,7 @@ updated: '2026-07-13'
 ## Điểm chính
 
 - Chuyên mục BOFH chia sẻ câu chuyện hài hước về các buổi thuyết trình ý tưởng AI liên phòng ban tẻ nhạt được tổ chức tại quán bia và cách các nhân viên kỹ thuật đối phó.
-- Chuyên mục "On Call" kể lại kỷ niệm cứu nguy hạ tầng mạng của một kỹ thuật viên tại một câu lạc bộ bóng đá nổi tiếng châu Âu trong trận derby căng thẳng.
+- Chuyên mục "On Call" kể lại [[Radar — Kỷ niệm và Phát triển cộng đồng lập trình|kỷ niệm]] cứu nguy hạ tầng mạng của một kỹ thuật viên tại một câu lạc bộ bóng đá nổi tiếng châu Âu trong trận derby căng thẳng.
 
 ## Chi tiết
 

@@ -1,4 +1,9 @@
 ---
+aliases:
+- Nghiên cứu Thuật toán
+- Biểu diễn Tri thức
+- Ứng dụng Kỹ thuật (Algorithms
+- Knowl
 source_count: 15
 status: draft
 tags:

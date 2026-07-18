@@ -1,4 +1,8 @@
 ---
+aliases:
+- NVIDIA thống trị phần cứng
+- tối ưu hóa hiệu năng AI
+- NVIDIA
 source_count: 15
 status: draft
 tags:

@@ -17,7 +17,7 @@ updated: '2026-07-06'
 ## Điểm chính
 
 - Tạp chí khoa học danh tiếng *Nature* công bố bài phản biện của TS. Henry Legg chỉ ra các lỗi Python cơ bản trong tuyên bố đột phá máy tính lượng tử Majorana của Microsoft.
-- Giới thiệu Ariadne, bộ tạo lộ trình giải mã (decoder-only route generator) giúp tối ưu hóa việc lập kế hoạch tổng hợp hóa học hữu cơ (retrosynthesis).
+- Giới thiệu Ariadne, bộ tạo lộ trình giải mã (decoder-only route generator) giúp tối ưu hóa việc [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] tổng hợp hóa học hữu cơ (retrosynthesis).
 - Nghiên cứu tinh chỉnh mô hình TrOCR cho tác vụ nhận dạng văn bản viết tay (HTR) trên các bản thảo trung cổ thế kỷ 13.
 - Đề xuất RetiSEM, khung mô hình hóa phương trình cấu trúc ràng buộc miền để khôi phục biểu đồ nhân quả từ dữ liệu y sinh phân mảnh.
 - Ra mắt ATRIA, hệ thống báo cáo điện tâm đồ (ECG) đa tác nhân mô phỏng quy trình làm việc lặp đi lặp lại của bác sĩ lâm sàng.

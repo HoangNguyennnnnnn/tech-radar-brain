@@ -1,4 +1,8 @@
 ---
+aliases:
+- Đánh giá năng lực
+- độ tin cậy
+- các lỗ hổng của LLM-Agent
 source_count: 14
 status: draft
 tags:

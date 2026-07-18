@@ -1,4 +1,7 @@
 ---
+aliases:
+- Thị trường IPO
+- Xu hướng Đầu tư Công nghệ
 source_count: 4
 status: draft
 tags:

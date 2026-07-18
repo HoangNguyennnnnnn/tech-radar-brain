@@ -1,4 +1,6 @@
 ---
+aliases:
+- Xu hướng thị trường Công nghệ-AI
 source_count: 7
 status: draft
 tags:
@@ -17,7 +19,7 @@ updated: '2026-07-17'
 ## Điểm chính
 
 - Founders Fund tuyển dụng cựu Giám đốc Chính sách Sản phẩm của OpenAI, Ryan Beiermeister, làm đối tác (partner).
-- Tập đoàn dầu khí BP đóng cửa quỹ đầu tư mạo hiểm BP Ventures sau 20 năm hoạt động và bán danh mục đầu tư cho Verdane.
+- Tập đoàn dầu khí BP đóng cửa quỹ [[Radar — Đầu tư mạo hiểm, Định giá doanh nghiệp và Sự kiện khởi nghiệp|đầu tư mạo hiểm]] BP Ventures sau 20 năm hoạt động và bán danh mục đầu tư cho Verdane.
 - Công ty khởi nghiệp du lịch ứng dụng AI Fora đạt trạng thái kỳ lân (unicorn) sau khi gọi vốn thành công 60 triệu USD.
 - Elorian, startup về AI thị giác do cựu nghiên cứu viên DeepMind thành lập, gọi vốn 55 triệu USD ở mức định giá 300 triệu USD khi chưa có sản phẩm.
 - Đầu tư mạo hiểm vào công nghệ khí hậu (climate tech) đạt 26,1 tỷ USD trong nửa đầu năm 2026, tăng 55% nhờ nhu cầu xây dựng trung tâm dữ liệu AI phát thải thấp.

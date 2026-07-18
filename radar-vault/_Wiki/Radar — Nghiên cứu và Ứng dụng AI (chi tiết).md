@@ -16,7 +16,7 @@ updated: '2026-07-15'
 
 ## Tổng hợp đầy đủ
 
-Các nghiên cứu mới tập trung vào việc đưa AI vào các tác vụ chuyên sâu (kế toán, dự báo môi trường, phân tích tài chính) và giải quyết các vấn đề về độ tin cậy. Các mô hình như GLM 5.2 cho thấy tiềm năng thay thế các tác vụ hành chính lặp lại. Đồng thời, giới nghiên cứu cũng bắt đầu cảnh báo về rủi ro thao túng thị trường của các tác nhân AI (RL agents) và nhu cầu cấp thiết về việc xây dựng các "môi trường dữ liệu an toàn" cho AI tự hành.
+Các nghiên cứu mới tập trung vào việc đưa AI vào các tác vụ chuyên sâu (kế toán, dự báo môi trường, phân tích tài chính) và giải quyết các vấn đề về độ tin cậy. Các mô hình như GLM 5.2 cho thấy tiềm năng thay thế các tác vụ hành chính lặp lại. Đồng thời, giới nghiên cứu cũng bắt đầu cảnh báo về rủi ro thao túng thị trường của các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] (RL agents) và nhu cầu cấp thiết về việc xây dựng các "môi trường dữ liệu an toàn" cho AI tự hành.
 
 ## Nguồn (15)
 - [[2026-07-10_radar_Synthetic_Data_Generation_for_|Synthetic Data Generation for Financial AI Research with NVIDIA NeMo]] · [link](https://developer.nvidia.com/blog/synthetic-data-generation-for-financial-ai-research-with-nvidia-nemo/feed/) · 📅 2026-07-09T19:40:54Z

@@ -1,4 +1,9 @@
 ---
+aliases:
+- Nghiên cứu An toàn
+- Công bằng
+- Xác thực AI (AI Safety
+- Fairn
 source_count: 6
 status: draft
 tags:

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-06-26
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-06-26
 ---
 
 # Hạ tầng đám mây: Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu — Chi tiết
@@ -14,7 +18,7 @@ source_count: 5
 
 - **Đại chiến hạ tầng tại Ấn Độ**: Sau cuộc gặp giữa CEO Amazon Andy Jassy và Thủ tướng Narendra Modi, Amazon công bố khoản đầu tư 13 tỷ USD tập trung vào hạ tầng AI và đám mây AWS. Khoản tiền này nằm trong kế hoạch chi tiêu vốn (capex) dự kiến đạt 200 tỷ USD của Amazon trong năm 2026 nhằm đáp ứng nhu cầu bùng nổ về dịch vụ AI. Các đối thủ như Microsoft cũng đã cam kết chi 17,5 tỷ USD (đến năm 2029) và Google chi 15 tỷ USD để xây dựng trung tâm dữ liệu tại quốc gia này.
 - **Áp lực pháp lý tại EU**: EC nhận định AWS và Azure sở hữu lượng người dùng khổng lồ, tạo ra hiệu ứng khóa chặt (lock-in) và chi phí chuyển đổi cao đối với các doanh nghiệp trong khối. Nếu phán quyết "gatekeeper" chính thức được áp dụng, hai gã khổng lồ này sẽ phải tuân thủ các nghĩa vụ nghiêm ngặt về khả năng tương thích ngược, chia sẻ dữ liệu và cạnh tranh lành mạnh, nếu không sẽ đối mặt với mức phạt lên tới 10% doanh thu toàn cầu. Microsoft đã bày tỏ lo ngại rằng việc bỏ qua sức mạnh đang lên của Google Cloud và Gemini sẽ làm lệch hướng thị trường một cách có hại.
-- **Giải pháp cho Neoclouds và Nhà máy AI**: Sự bùng nổ AI thúc đẩy sự ra đời của các nhà cung cấp đám mây chuyên dụng mới (neoclouds). Netris giải quyết bài toán cấu hình mạng phức tạp bằng phần mềm tự động hóa chạy trên các switch mạng, giúp rút ngắn thời gian đưa trung tâm dữ liệu vào hoạt động từ vài tháng xuống còn vài phút, tránh lãng phí tài nguyên GPU đắt đỏ khi nằm chờ cấu hình. Ngoài ra, việc thiết kế các Hệ thống Lưu trữ Năng lượng Bằng Pin (BESS) chuyên dụng cho các nhà máy AI cũng trở thành yếu tố cốt lõi để đảm bảo hiệu suất ổn định trước nhu cầu điện năng biến động liên tục.
+- **Giải pháp cho [[Radar — Hạ tầng đám mây- Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu|Neoclouds]] và Nhà máy AI**: Sự bùng nổ AI thúc đẩy sự ra đời của các nhà cung cấp đám mây chuyên dụng mới (neoclouds). Netris giải quyết bài toán cấu hình mạng phức tạp bằng phần mềm tự động hóa chạy trên các switch mạng, giúp rút ngắn thời gian đưa trung tâm dữ liệu vào hoạt động từ vài tháng xuống còn vài phút, tránh lãng phí tài nguyên GPU đắt đỏ khi nằm chờ cấu hình. Ngoài ra, việc thiết kế các Hệ thống Lưu trữ Năng lượng Bằng Pin (BESS) chuyên dụng cho các nhà máy AI cũng trở thành yếu tố cốt lõi để đảm bảo hiệu suất ổn định trước nhu cầu điện năng biến động liên tục.
 
 ---
 

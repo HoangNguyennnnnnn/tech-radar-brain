@@ -1,4 +1,7 @@
 ---
+aliases:
+- Robot nhân hình
+- làn sóng đổ vốn từ thị trường tài chính
 source_count: 1
 status: draft
 tags:
@@ -18,7 +21,7 @@ updated: '2026-07-09'
 
 - Agility Robotics lên kế hoạch IPO thông qua sáp nhập với công ty SPAC Churchill Capital Corp XI, định giá công ty ở mức 2,5 tỷ USD và dự kiến huy động hơn 620 triệu USD.
 - Thị trường robot nhân hình đang thu hút dòng vốn khổng lồ: AI2 Robotics huy động 735 triệu USD (định giá 3 tỷ USD), Apptronik gọi vốn 935 triệu USD (định giá 5,5 tỷ USD), và Figure AI gọi vốn 1 tỷ USD (định giá 39 tỷ USD).
-- CEO Agility Robotics, Peggy Johnson, đưa ra góc nhìn thực tế khi không hứa hẹn sẽ sớm đưa robot nhân hình vào các hộ gia đình, thay vào đó tập trung vào nhà kho và nhà máy.
+- CEO Agility Robotics, Peggy Johnson, đưa ra [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ|góc nhìn thực tế]] khi không hứa hẹn sẽ sớm đưa robot nhân hình vào các hộ gia đình, thay vào đó tập trung vào nhà kho và nhà máy.
 
 ## Chi tiết
 

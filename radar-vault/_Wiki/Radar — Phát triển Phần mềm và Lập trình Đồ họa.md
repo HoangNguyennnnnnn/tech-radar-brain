@@ -1,4 +1,7 @@
 ---
+aliases:
+- Phát triển Phần mềm
+- Lập trình Đồ họa
 source_count: 2
 status: draft
 tags:

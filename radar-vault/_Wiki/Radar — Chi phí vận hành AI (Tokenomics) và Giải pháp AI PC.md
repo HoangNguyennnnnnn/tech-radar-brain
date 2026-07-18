@@ -1,4 +1,8 @@
 ---
+aliases:
+- Chi phí vận hành AI (Tokenomics)
+- Giải pháp AI PC
+- AI PC
 source_count: 2
 status: draft
 tags:

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Chăm sóc sức khỏe
 source_count: 5
 status: draft
 tags:
@@ -19,7 +21,7 @@ updated: '2026-07-18'
 - LLM-T1D kết hợp học tăng cường và LLM để kiểm soát bơm insulin tự động cho bệnh nhân tiểu đường Type 1, giải thích quyết định bằng ngôn ngữ tự nhiên.
 - Khung MonteRET hỗ trợ tạo báo cáo kết quả chụp cắt lớp vi tính (CT) ngực tự động với độ chính xác lâm sàng cao.
 - Thuật toán AG-SCL cải thiện độ chính xác trong chẩn đoán rối loạn nhịp tim qua điện tâm đồ (ECG) đối với các trường hợp hiếm gặp.
-- Ứng dụng học tăng cường sâu (DRL) để tự động hóa việc lập kế hoạch niềng răng thẩm mỹ 3D.
+- Ứng dụng học tăng cường sâu (DRL) để tự động hóa việc [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] niềng răng thẩm mỹ 3D.
 
 ## Chi tiết
 

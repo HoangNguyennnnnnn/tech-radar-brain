@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-14
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-07-14
 ---
 
 # Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới — Chi tiết
@@ -12,7 +16,7 @@ source_count: 2
 
 ## Tổng hợp đầy đủ
 
-- **Mô hình quản lý đề xuất**: Demis Hassabis đã công bố một bài viết chi tiết trên X đề xuất khung pháp lý mới cho AI. Theo đó, một "Cơ quan Tiêu chuẩn" độc lập sẽ thay thế quy trình đánh giá ad-hoc hiện tại của chính phủ Mỹ (vốn bị chỉ trích là thiếu chuyên môn kỹ thuật và thiếu minh bạch khi đánh giá mô hình Mythos của Anthropic hay Sol của OpenAI). Quy trình này ban đầu sẽ là tự nguyện (đánh giá trước 30 ngày), sau đó sẽ được luật hóa thành bắt buộc để các mô hình được phép triển khai tại thị trường Mỹ.
+- **Mô hình quản lý đề xuất**: Demis Hassabis đã công bố một bài viết chi tiết trên X đề xuất khung pháp lý mới cho AI. Theo đó, một "Cơ quan Tiêu chuẩn" độc lập sẽ thay thế quy trình đánh giá ad-hoc hiện tại của chính phủ Mỹ (vốn bị chỉ trích là thiếu chuyên môn kỹ thuật và thiếu minh bạch khi [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|đánh giá mô hình]] Mythos của Anthropic hay Sol của OpenAI). Quy trình này ban đầu sẽ là tự nguyện (đánh giá trước 30 ngày), sau đó sẽ được luật hóa thành bắt buộc để các mô hình được phép triển khai tại thị trường Mỹ.
 - **Cảnh báo về AGI**: Người đứng đầu DeepMind nhấn mạnh tầm quan trọng của việc xác định các tiêu chuẩn quốc tế để phân loại mức độ an toàn và rủi ro của AI. Ông tin rằng việc giảm thiểu rủi ro kỹ thuật là thách thức có thể giải quyết tập thể, nhưng cộng đồng công nghệ và xã hội hiện chưa dành đủ thời gian và không gian cần thiết để thực hiện bước đi quan trọng này, đặc biệt là khi thời điểm đạt tới AGI đang cận kề.
 
 ---

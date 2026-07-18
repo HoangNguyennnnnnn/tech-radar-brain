@@ -1,4 +1,8 @@
 ---
+aliases:
+- AI đa phương tiện (Multimodal)
+- xử lý hình ảnh
+- đồ họa 3D-4D
 source_count: 11
 status: draft
 tags:

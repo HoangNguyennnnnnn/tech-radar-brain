@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-13
 ---
 
 # Giao thức HTTP chính thức bổ sung phương thức QUERY — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Sau quá trình phát triển kéo dài từ năm 2021, IETF đã chính thức ban hành RFC 10008, bổ sung phương thức QUERY vào danh sách các phương thức HTTP quen thuộc như GET, POST, PUT, PATCH.
+Sau quá trình phát triển kéo dài từ năm 2021, IETF đã chính thức ban hành RFC 10008, bổ sung phương thức [[Radar — Giao thức HTTP chính thức bổ sung phương thức QUERY|QUERY]] vào danh sách các phương thức HTTP quen thuộc như GET, POST, PUT, PATCH.
 
 Trước đây, các nhà phát triển thường sử dụng phương thức GET cho các thao tác truy vấn dữ liệu vì tính chất an toàn và đồng nhất của nó. Tuy nhiên, GET gặp giới hạn lớn khi dữ liệu truy vấn quá lớn hoặc quá phức tạp để đưa vào chuỗi URI. Để lách luật, các nhà phát triển buộc phải chuyển sang dùng POST. Nhưng POST không được coi là đồng nhất, khiến các cổng trung gian (gateways) và proxy ngược (reverse proxies) không thể tự động thử lại khi yêu cầu thất bại hoặc lưu bộ nhớ đệm một cách an toàn vì lo ngại ảnh hưởng đến trạng thái máy chủ (ví dụ: trùng lặp giao dịch thanh toán).
 

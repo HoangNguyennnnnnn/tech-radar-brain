@@ -1,4 +1,7 @@
 ---
+aliases:
+- Chi phí vận hành AI
+- Xu hướng Quản lý Ngân sách Token
 source_count: 5
 status: draft
 tags:

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Phát triển AI (Kỹ thuật)
 source_count: 29
 status: draft
 tags:

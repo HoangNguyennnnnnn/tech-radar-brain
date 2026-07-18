@@ -1,4 +1,8 @@
 ---
+aliases:
+- Hạ tầng công nghệ AI
+- tác động đến môi trường
+- kinh tế
 source_count: 3
 status: draft
 tags:
@@ -17,8 +21,8 @@ updated: '2026-07-15'
 ## Điểm chính
 
 - New York trở thành bang đầu tiên của Mỹ tạm dừng cấp phép xây dựng các trung tâm dữ liệu lớn (quy mô từ 50 MW trở lên) trong thời gian tối đa một năm.
-- Thống đốc Kathy Hochul ký sắc lệnh tạm dừng để đánh giá tác động môi trường, lo ngại các trung tâm dữ liệu AI làm tăng hóa đơn tiền điện, cạn kiệt tài nguyên nước và gây ô nhiễm tiếng ồn.
-- Cơn sốt phần cứng AI khiến khách hàng cắt giảm ngân sách mua máy chủ mainframe truyền thống của IBM để tích trữ máy chủ, bộ nhớ và thiết bị lưu trữ AI.
+- Thống đốc Kathy Hochul ký sắc lệnh tạm dừng để đánh giá [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu|tác động môi trường]], lo ngại các trung tâm dữ liệu AI làm tăng hóa đơn tiền điện, cạn kiệt tài nguyên nước và gây ô nhiễm tiếng ồn.
+- Cơn sốt [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu|phần cứng AI]] khiến khách hàng cắt giảm ngân sách mua máy chủ mainframe truyền thống của IBM để tích trữ máy chủ, bộ nhớ và thiết bị lưu trữ AI.
 - Doanh thu mảng hạ tầng của IBM giảm 7% trong quý 2, khiến giá cổ phiếu của tập đoàn này sụt giảm nghiêm trọng hơn 25%.
 
 ## Chi tiết

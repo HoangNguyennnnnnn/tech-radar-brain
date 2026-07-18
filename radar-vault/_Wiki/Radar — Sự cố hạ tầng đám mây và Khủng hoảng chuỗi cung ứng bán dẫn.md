@@ -1,4 +1,7 @@
 ---
+aliases:
+- Sự cố hạ tầng đám mây
+- Khủng hoảng chuỗi cung ứng bán dẫn
 source_count: 3
 status: draft
 tags:

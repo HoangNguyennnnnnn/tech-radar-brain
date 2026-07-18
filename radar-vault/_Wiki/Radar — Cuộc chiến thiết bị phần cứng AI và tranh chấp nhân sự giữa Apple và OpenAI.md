@@ -1,4 +1,7 @@
 ---
+aliases:
+- Cuộc chiến thiết bị phần cứng AI
+- tranh chấp nhân sự giữa Apple
 source_count: 2
 status: draft
 tags:
@@ -16,7 +19,7 @@ updated: '2026-07-15'
 
 ## Điểm chính
 
-- OpenAI đang phát triển thiết bị phần cứng đầu tiên là một chiếc loa thông minh không màn hình, có khả năng tự chuyển động cơ học.
+- OpenAI đang phát triển [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati|thiết bị phần cứng]] đầu tiên là một chiếc loa thông minh không màn hình, có khả năng tự chuyển động cơ học.
 - Thiết bị được định vị nội bộ là "người bạn đồng hành AI giống con người", tích hợp sâu với ChatGPT và có khả năng truy cập dữ liệu cá nhân như email.
 - Dự án được phát triển với sự tham gia của nhiều cựu kỹ sư Apple, bao gồm Tang Tan - cựu Giám đốc Thiết kế Sản phẩm của iPhone và Apple Watch.
 - Apple đã đệ đơn kiện OpenAI cáo buộc công ty này phối hợp đánh cắp bí mật thương mại và sở hữu trí tuệ thông qua các cựu nhân sự Apple.

@@ -1,4 +1,8 @@
 ---
+aliases:
+- Sự cố Rò rỉ
+- Mã độc
+- Tội phạm Công nghệ
 source_count: 6
 status: draft
 tags:
@@ -18,7 +22,7 @@ updated: '2026-07-17'
 
 - Cơ quan an ninh mạng Mỹ CISA thừa nhận phải tự xây dựng quy trình ứng phó sự cố ngay trong lúc xảy ra vụ rò rỉ thông tin đăng nhập hệ thống do nhà thầu tải lên GitHub.
 - Mã độc "GigaWiper" (viết bằng Golang) được phát hiện tích hợp cả tính năng mã hóa tống tiền lẫn nhiều công cụ xóa sạch dữ liệu ổ đĩa cứng vật lý không thể khôi phục.
-- Một chuyên gia đàm phán mã độc tại Florida bị kết án hơn 5 năm tù vì thông đồng với tin tặc triển khai ransomware BlackCat để tống tiền các công ty Mỹ.
+- Một chuyên gia đàm phán mã độc tại Florida bị kết án hơn 5 năm tù vì thông đồng với tin tặc triển khai [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng|ransomware]] BlackCat để tống tiền các công ty Mỹ.
 - Nền tảng thời trang Miinto (Đan Mạch) và Dịch vụ Y tế Quốc gia Scotland (NHS Forth Valley) xác nhận các sự cố rò rỉ dữ liệu khách hàng và bệnh nhân nhạy cảm.
 - Báo cáo mới cảnh báo về việc nhóm khủng bố Boko Haram đang khai thác các mô hình AI tiên tiến (frontier AI) cho các hoạt động của mình.
 

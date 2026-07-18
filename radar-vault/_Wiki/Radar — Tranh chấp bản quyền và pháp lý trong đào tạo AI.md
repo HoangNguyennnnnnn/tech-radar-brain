@@ -1,4 +1,6 @@
 ---
+aliases:
+- pháp lý trong đào tạo AI
 source_count: 1
 status: draft
 tags:

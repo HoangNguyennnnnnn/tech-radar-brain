@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-09
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-09
 ---
 
 # Công nghệ Lái xe Tự động và Hệ thống VLA — Chi tiết
@@ -12,7 +16,7 @@ source_count: 9
 
 ## Tổng hợp đầy đủ
 
-**Công nghệ Lái xe tự động & Mô hình hóa quỹ đạo**
+**[[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA|Công nghệ Lái xe tự động]] & Mô hình hóa quỹ đạo**
 *   **Mô hình VLA trong lái xe tự động**: Các mô hình Hành động - Ngôn ngữ - Thị giác (VLA) đang chuyển đổi mô hình lái xe tự động bằng cách kết hợp tri thức thế giới và khả năng tuân thủ hướng dẫn ngôn ngữ của các mô hình ngôn ngữ lớn (VLM).
 *   **Hạn chế hiện tại**: Các mô hình VLA hiện tại thường thiếu trí tuệ không gian định hướng lái xe do phụ thuộc quá nhiều vào token hình ảnh phối cảnh và tiền nghiệm ngôn ngữ.
 *   **Giải pháp DriveStack-VLA [[arXiv:2606.24051v1]]**: 
@@ -21,7 +25,7 @@ source_count: 9
     *   Tích hợp một mô-đun tự phê bình dựa trên đầu (head-based self-critique) để xếp hạng các quỹ đạo được lấy mẫu và tinh chỉnh quỹ đạo tốt nhất nhằm thu hẹp khoảng cách trong việc lựa chọn quỹ đạo đa phương thức.
     *   *Hiệu suất*: Đạt 91,6 PDMS trên NAVSIMv1, 91,0 EPDMS trên NAVSIMv2 và điểm lái xe 79,49 (tỷ lệ thành công 56,36%) trên Bench2Drive.
 *   **Giải pháp kiểm định quỹ đạo DriveVer**: Đề xuất DriveVer, một bộ xác thực thời gian thử nghiệm (Test-Time Verifier) siêu nhẹ chỉ với 34 triệu tham số cho các mô hình lái xe tự hành đầu-cuối (end-to-end). DriveVer kết hợp quỹ đạo ứng viên với hình ảnh đa góc nhìn và đặc tính động học của xe để chấm điểm an toàn và tinh chỉnh hình học quỹ đạo, giúp cải thiện đáng kể độ an toàn mà không tốn chi phí huấn luyện lại mô hình gốc.
-*   **Chỉ thị quản lý từ NHTSA**: Cơ quan quản lý liên bang Mỹ đã gửi thư yêu cầu các nhà phát triển xe tự hành (được cho là nhắm vào các đơn vị vận hành robotaxi như Waymo) phải trình bày giải pháp khắc phục trước cuối tháng. NHTSA ghi nhận nhiều trường hợp xe tự hành đi vào hiện trường khẩn cấp, chặn đường xe cứu thương/cứu hỏa, hoặc không nhận diện được đèn nháy, pháo sáng, khói và rào chắn giao thông.
+*   **Chỉ thị quản lý từ NHTSA**: Cơ quan quản lý liên bang Mỹ đã gửi thư yêu cầu các nhà phát triển xe tự hành (được cho là nhắm vào các đơn vị vận hành robotaxi như Waymo) phải trình bày giải pháp khắc phục trước cuối tháng. NHTSA ghi nhận nhiều trường hợp xe tự hành đi vào hiện trường khẩn cấp, chặn đường xe cứu thương/cứu hỏa, hoặc không nhận diện được đèn nháy, pháo sáng, khói và rào chắn [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]].
 *   **Sự cố thực tế của Waymo**: Tại San Mateo, hai thiếu niên 15 tuổi đã bị cảnh sát vây bắt sau khi chiếc robotaxi Waymo mà họ đang đi tự động dừng hoạt động và chia sẻ định vị GPS cho cơ quan chức năng. Hệ thống camera giám sát khoang lái của Waymo đã phát hiện hành vi uống rượu và bắn súng đồ chơi Orbeez ra ngoài cửa sổ của nhóm thiếu niên này.
 
 **Thị trường Xe điện & Hàng không tự hành**

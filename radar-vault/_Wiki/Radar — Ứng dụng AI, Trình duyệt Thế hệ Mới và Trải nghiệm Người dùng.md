@@ -1,4 +1,6 @@
 ---
+aliases:
+- Trình duyệt Thế hệ Mới
 source_count: 6
 status: draft
 tags:

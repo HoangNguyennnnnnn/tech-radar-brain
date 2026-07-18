@@ -1,4 +1,8 @@
 ---
+aliases:
+- Các tiến bộ kỹ thuật
+- tối ưu hóa hệ thống
+- thuật toán AI mới
 source_count: 15
 status: draft
 tags:

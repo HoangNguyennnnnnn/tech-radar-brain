@@ -1,4 +1,7 @@
 ---
+aliases:
+- Chiến lược -AI Factory
+- tại MWC Shanghai 2026
 source_count: 3
 status: draft
 tags:

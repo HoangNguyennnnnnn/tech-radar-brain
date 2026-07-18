@@ -16,7 +16,7 @@ updated: '2026-07-18'
 
 ## Tổng hợp đầy đủ
 
-- **NVIDIA NeMo AutoModel tối ưu hóa MoE**: Thư viện nguồn mở này chạy trên nền HuggingFace Transformers v5, bổ sung các tối ưu hóa như Expert Parallelism và nhân TransformerEngine, giúp giảm 29-32% bộ nhớ GPU khi tinh chỉnh các mô hình MoE mà không cần thay đổi API hiện tại.
+- **[[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] NeMo AutoModel tối ưu hóa MoE**: Thư viện nguồn mở này chạy trên nền HuggingFace Transformers v5, bổ sung các tối ưu hóa như Expert Parallelism và nhân TransformerEngine, giúp giảm 29-32% bộ nhớ GPU khi tinh chỉnh các mô hình MoE mà không cần thay đổi API hiện tại.
 - **PointVG-R và suy luận hình học (Bài 44)**: PointVG-R giải quyết điểm yếu của các mô hình trong việc diễn giải các mối quan hệ không gian từ cử chỉ chỉ tay. Nghiên cứu xây dựng tập dữ liệu EgoPoint-CoT cung cấp cả chuỗi suy luận thị giác (visual CoT) kết hợp học tăng cường để tối ưu hóa quá trình học.
 - **Đánh giá Sparse Autoencoders (Bài 45)**: Khung đánh giá mới sử dụng thuật toán FBMP để ánh xạ các latent của SAE với các khái niệm do con người chú thích, đồng thời đề xuất TAPAScore để kiểm tra xem các khái niệm này có phản hồi chọn lọc khi bị can thiệp thuộc tính hình ảnh hay không.
 - **XConv giảm bộ nhớ huấn luyện (Bài 49)**: XConv tận dụng cấu trúc đại số của gradient trọng số tích chập để lưu trữ các hình chiếu nén của kích hoạt thay vì toàn bộ tensor, giúp giải quyết bài toán tiêu tốn bộ nhớ khi huấn luyện mạng CNN quy mô lớn mà không cần thay đổi kiến trúc.

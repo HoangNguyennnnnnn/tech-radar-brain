@@ -332,6 +332,8 @@ cùng mảng gộp 1 chủ đề, 1 tin có thể ở >1 chủ đề). Mỗi ch�
 ### <Tên chủ đề ngắn, cụ thể>
 BÀI: <số thứ tự các tin thuộc chủ đề, vd 2, 5, 9>
 LOẠI: <thông tin|xu hướng|vấn đề|nghiên cứu>
+TỪ KHOÁ: <3–6 tên riêng/công nghệ NGẮN nổi bật trong chủ đề, cách nhau dấu phẩy — vd: OpenAI, \
+Claude Code, AI Agent, GhostApproval. Dùng làm alias nối wiki-link giữa các trang>
 ĐIỂM CHÍNH:
 - <3–6 gạch đầu dòng CÔ ĐỌNG NHẤT: ý cốt lõi, số liệu, tên công ty/sản phẩm — đủ để nắm tin ngay \
 mà chưa cần đọc thêm>
@@ -348,7 +350,8 @@ liệu/tên riêng, KHÔNG đưa ý tưởng hay lời khuyên kinh doanh.
 _KINDS = {"thông tin", "xu hướng", "vấn đề", "nghiên cứu"}
 _EMPTY = {"", "—", "-", "–", "none", "n/a", "không", "không có"}
 _CLUSTER_LABELS = {
-    "BÀI": "articles", "LOẠI": "kind", "ĐIỂM CHÍNH": "points", "CHI TIẾT": "detail",
+    "BÀI": "articles", "LOẠI": "kind", "TỪ KHOÁ": "keywords",
+    "ĐIỂM CHÍNH": "points", "CHI TIẾT": "detail",
 }
 _PROSE_KEYS = ("points", "detail")
 # Hậu tố tên trang chi tiết: 'Radar — X' (tóm tắt) ↔ 'Radar — X (chi tiết)' (bản đầy đủ).
@@ -383,6 +386,10 @@ def _parse_clusters(text: str, n_articles: int) -> list[dict]:
         for key in _PROSE_KEYS:
             val = raw.get(key, "").strip()
             cluster[key] = "" if val.lower() in _EMPTY else val
+        kws = [k.strip() for k in re.split(r"[,;·]", raw.get("keywords", "")) if k.strip()]
+        cluster["keywords"] = [
+            k for k in dict.fromkeys(kws) if 3 <= len(k) <= 40 and k.lower() not in _EMPTY
+        ][:8]
         out.append(cluster)
     return out
 
@@ -439,21 +446,39 @@ def _merged_cites(fp: Path, srcs: list[dict]) -> tuple[list[str], str]:
     return cites, action
 
 
+def _merge_aliases(fp: Path, new: list[str]) -> list[str]:
+    """Alias mới GỘP với alias cũ trong file (note bị rewrite mỗi update → không mất từ khoá)."""
+    old: list[str] = []
+    if fp.exists():
+        import frontmatter
+
+        try:
+            a = frontmatter.load(fp).get("aliases") or []
+            old = [str(x) for x in (a if isinstance(a, list) else [a])]
+        except Exception:  # noqa: BLE001 — frontmatter hỏng → coi như chưa có alias
+            old = []
+    return list(dict.fromkeys([*old, *new]))[:10]
+
+
 def _upsert_summary_note(
     wdir: Path, stem: str, detail_stem: str | None, c: dict, srcs: list[dict], today: str,
 ) -> str:
     """Note TÓM TẮT: chắt lọc ý chính nhất (LOẠI + Điểm chính), link sang bản chi tiết + nguồn.
 
     KHÔNG có mục ý tưởng/chiến lược — đúng yêu cầu "chỉ thông tin". Trả 'add'|'update'.
+    `keywords` của chủ đề → frontmatter `aliases` (CHỈ note tóm tắt, tránh nhập nhằng với bản
+    chi tiết) — nền cho cascade auto-wikilink nối từ khoá giữa các trang (kiểu Wikipedia).
     """
     fp = wdir / f"{stem}.md"
     kind = c["kind"]
     cites, action = _merged_cites(fp, srcs)
+    aliases = _merge_aliases(fp, c.get("keywords") or [])
     badge = _KIND_BADGE.get(kind, "📄 Thông tin")
     note = "🔄 Cập nhật" if action == "update" else "🆕 Mới"
     lines = [
         "---", "type: note",
         f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}, radar-summary]",
+        *([f"aliases: {json.dumps(aliases, ensure_ascii=False)}"] if aliases else []),
         f"updated: {today}", "status: draft", f"source_count: {len(cites)}", "---", "",
         f"# {c['title']}", "",
         f"> {badge} · {len(cites)} nguồn · 🗓 {note} {today}",
@@ -715,6 +740,89 @@ def _summary_topic_texts(wdir: Path) -> tuple[list[tuple[str, str, int, str]], l
     return metas, texts
 
 
+def _brandish(tok: str) -> bool:
+    """Token dạng TÊN RIÊNG Latin: OpenAI/NVIDIA/GPT-5/GhostApproval — không vơ từ tiếng
+    Việt không dấu viết hoa ('Thay', 'Trang'…)."""
+    import re
+
+    return bool(re.fullmatch(r"[A-Z][A-Za-z0-9.-]*", tok)) and (
+        tok.isupper() or any(ch.isdigit() for ch in tok)
+        or bool(re.search(r"[a-z][A-Z]|\.[A-Za-z]", tok))
+    )
+
+
+def _title_aliases(title: str) -> list[str]:
+    """Alias 0-LLM từ tiêu đề chủ đề: cụm tách theo dấu câu + tên riêng Latin (OpenAI, NVIDIA…).
+
+    Fallback cho trang CŨ chưa có TỪ KHOÁ từ LLM.
+    """
+    import re
+
+    base = title.removeprefix("Radar — ").strip()
+    parts = [p.strip(" .") for p in re.split(r"\s*[&,;:–—-]\s+|\s+và\s+", base)]
+
+    ents, run = [], []
+    for tok in re.split(r"\s+", base):
+        if _brandish(tok):
+            run.append(tok)
+        else:
+            if run:
+                ents.append(" ".join(run))
+            run = []
+    if run:
+        ents.append(" ".join(run))
+    out = [a for a in dict.fromkeys([*parts, *ents]) if 4 <= len(a) <= 40 and a != base]
+    return out[:8]
+
+
+def backfill_aliases(vault: str | Path) -> int:
+    """Bổ sung `aliases` 0-LLM cho note tóm tắt CHƯA có — nền cascade auto-wikilink.
+
+    Chủ đề tái xuất sẽ được LLM cấp TỪ KHOÁ xịn hơn (gộp thêm qua _merge_aliases); hàm này
+    chỉ phủ trang cũ/nguội chưa từng có alias. Hai van chống link rác: bỏ alias PHỔ THÔNG
+    (xuất hiện ở >25% thân trang — 'mô hình', 'học máy'… là từ vựng chung, không phải tên
+    riêng) và alias bị ≥3 trang tranh nhau (từ-loại-chủ-đề như 'An ninh mạng' → nhập nhằng
+    vô vọng, chỉ spam gray). Idempotent; trả số trang đã bổ sung.
+    """
+    from collections import Counter
+
+    import frontmatter
+
+    from . import wiki
+
+    entries: list[tuple[Path, object, list[str]]] = []
+    bodies: list[str] = []
+    for fp in sorted(wiki.wiki_dir(vault).glob("*.md")):
+        try:
+            post = frontmatter.load(fp)
+        except Exception:  # noqa: BLE001 — frontmatter hỏng → bỏ qua trang đó
+            continue
+        bodies.append(post.content.lower())
+        tags = [str(t) for t in (post.get("tags") or [])]
+        if "radar-summary" in tags and not post.get("aliases"):
+            entries.append((fp, post, _title_aliases(fp.stem)))
+    # 2 mức ngưỡng: tên riêng Latin (NVIDIA, AI Chip…) rộng tay 25%; cụm tiếng Việt thuần
+    # ngặt ~8% — QC thực tế cho thấy 'chi phí'/'thiết kế' lọt cap 25% mà vẫn là từ vựng chung.
+    df_cap_brand = max(3, len(bodies) // 4)
+    df_cap_plain = max(3, len(bodies) // 12)
+    claimed = Counter(a.lower() for _, _, cands in entries for a in dict.fromkeys(cands))
+    n = 0
+    for fp, post, cands in entries:
+        keep = []
+        for a in cands:
+            if claimed[a.lower()] >= 3:
+                continue
+            cap = df_cap_brand if any(_brandish(t) for t in a.split()) else df_cap_plain
+            if sum(1 for b in bodies if a.lower() in b) <= cap:
+                keep.append(a)
+        if not keep:
+            continue
+        post["aliases"] = keep
+        fp.write_text(frontmatter.dumps(post), encoding="utf-8")
+        n += 1
+    return n
+
+
 def _existing_summary_index(wdir: Path) -> list[tuple[str, list[float]]]:
     """[(title, vector)] cho mọi chủ đề đã có → khớp chủ đề tái xuất về ĐÚNG note (chống trùng)."""
     from . import embeddings
@@ -868,7 +976,16 @@ def synthesize_notes(
                 linked += len(wiki.evolve_neighbors(vault, t))
             except Exception:  # noqa: BLE001 — không có model/offline → không nối, không sập
                 break
+    wikilinks = 0
+    if link and mode == "llm":                # từ khoá → [[link]] kiểu Wikipedia (0 LLM)
+        try:
+            from . import wikilink
+
+            backfill_aliases(vault)           # trang cũ chưa có alias → suy từ tiêu đề
+            wikilinks = wikilink.run(vault, apply=True, review=False)["links"]
+        except Exception as e:  # noqa: BLE001 — thiếu dep/model → bỏ qua, không chặn notes
+            logger.warning(f"radar autolink bỏ qua ({e})")
     return {
         "notes": len(created), "mode": mode, "updated": updated, "archived": archived,
-        "linked": linked, "titles": created,
+        "linked": linked, "wikilinks": wikilinks, "titles": created,
     }

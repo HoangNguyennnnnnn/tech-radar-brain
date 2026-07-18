@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-13
 ---
 
 # Nghiên cứu AI: Thị giác máy tính, Gaussian Splatting và định vị không gian — Chi tiết
@@ -16,7 +20,7 @@ Lĩnh vực thị giác máy tính chứng kiến nhiều đột phá trong vi�
 
 Mô hình Evita giải quyết thách thức đồng bộ hóa giữa lưới cường độ dày đặc của khung hình RGB và các xung động học thưa thớt của luồng sự kiện (event streams) bằng cách nhúng các mô-đun đồng học (co-learning) trực tiếp vào từng lớp mã hóa, giúp cải thiện khả năng nhận thức trong môi trường ánh sáng yếu hoặc bị suy giảm chất lượng.
 
-Trong lĩnh vực thực tế ảo (VR) và tái tạo 3D, AnythingReality kết hợp định vị dựa trên ORB-SLAM3 với tái tạo Gaussian Splatting trực tuyến từ dữ liệu thực tế có nhiều nhiễu, đạt tỷ lệ nhận diện vật thể bằng mô hình VLM lên tới 88%. Để giải quyết hạn chế về góc nhìn của camera stereo trên các thiết bị di động hoặc robot, StereoSplat+ sử dụng một cơ chế suy luận lũy tiến được hỗ trợ bởi mô hình khuếch tán (diffusion) để tự động tạo và tinh chỉnh các góc nhìn mới từ một cặp ảnh stereo ban đầu.
+Trong lĩnh vực thực tế ảo (VR) và tái tạo 3D, AnythingReality kết hợp định vị dựa trên ORB-SLAM3 với tái tạo [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian|Gaussian Splatting]] trực tuyến từ dữ liệu thực tế có nhiều nhiễu, đạt tỷ lệ nhận diện vật thể bằng mô hình VLM lên tới 88%. Để giải quyết hạn chế về góc nhìn của camera stereo trên các thiết bị di động hoặc robot, StereoSplat+ sử dụng một cơ chế suy luận lũy tiến được hỗ trợ bởi mô hình khuếch tán (diffusion) để tự động tạo và tinh chỉnh các góc nhìn mới từ một cặp ảnh stereo ban đầu.
 
 Về mặt lý thuyết nhận thức thị giác, nghiên cứu về tính cục bộ chỉ ra rằng các mô hình thị giác máy tính hiện tại (thường xử lý toàn bộ ảnh trong một bước tính toán) dễ bị thất bại khi độ phức tạp của tác vụ tăng lên do lạm dụng các "lối tắt" toàn cục. Ngược lại, việc bắt chước cơ chế nhìn của con người (quét cục bộ tuần tự) thông qua các chính sách thị giác tuần hoàn giúp mô hình đạt khả năng tổng quát hóa mạnh mẽ hơn.
 

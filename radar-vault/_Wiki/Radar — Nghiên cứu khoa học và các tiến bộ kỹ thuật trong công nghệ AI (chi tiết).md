@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-14
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-14
 ---
 
 # Nghiên cứu khoa học và các tiến bộ kỹ thuật trong công nghệ AI — Chi tiết
@@ -13,19 +17,19 @@ source_count: 15
 ## Tổng hợp đầy đủ
 
 - **Nghiên cứu ngôn ngữ của Anthropic (Bài 8)**: Các nhà nghiên cứu đã xác định được 4 trục chính giải thích 15% sự khác biệt trong cách Claude phản hồi qua các ngôn ngữ: Kính trọng vs. Thận trọng; Ấm áp vs. Khắt khe; Chi tiết vs. Ngắn gọn; và Thẳng thắn vs. Thực thi. Anthropic làm rõ trong phần chú thích rằng các dự đoán từ ngữ mang tính thống kê của mô hình không phản ánh việc mô hình thực sự hiểu hay tự thân sở hữu các giá trị đó.
-- **Thử thách NVIDIA Nemotron (Bài 12)**: Cuộc thi đã thu hút hơn 5.000 thành viên tích cực thuộc 4.000 đội trên Kaggle cùng nghiên cứu cách cải thiện độ chính xác suy luận khi chia sẻ chung một mô hình mở, hạ tầng và các ràng buộc đánh giá.
+- **Thử thách [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] Nemotron (Bài 12)**: Cuộc thi đã thu hút hơn 5.000 thành viên tích cực thuộc 4.000 đội trên Kaggle cùng nghiên cứu cách cải thiện độ chính xác suy luận khi chia sẻ chung một mô hình mở, hạ tầng và các ràng buộc đánh giá.
 - **Các bài báo khoa học nổi bật (arXiv)**:
     - *GRASP (Bài 44)*: Khung học máy tăng cường (RL) giúp các tác nhân (agents) điều phối linh hoạt các công cụ tìm kiếm ngữ nghĩa, từ khóa và đọc đoạn văn trong suy luận đa bước.
-    - *YOLO26 trong nông nghiệp (Bài 45)*: Nghiên cứu đánh giá hiệu năng của kiến trúc YOLO26 (suy luận không cần NMS) trên thiết bị biên (Raspberry Pi 5) để phát hiện cá chết trong nuôi trồng thủy sản.
+    - *YOLO26 trong nông nghiệp (Bài 45)*: Nghiên cứu [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng|đánh giá hiệu năng]] của kiến trúc YOLO26 (suy luận không cần NMS) trên thiết bị biên (Raspberry Pi 5) để phát hiện cá chết trong nuôi trồng thủy sản.
     - *FlashTrie (Bài 47)*: Tối ưu hóa tìm kiếm chùm tia ràng buộc (constrained beam search) trên GPU, giảm độ trễ tìm kiếm trie xuống dưới 3 ms cho thư viện 800 triệu từ khóa.
     - *AgentAbstain (Bài 48)*: Khung đánh giá đầu tiên về khả năng tự nhận biết khi nào "không nên hành động" của các tác nhân LLM dưới các điều kiện mơ hồ hoặc lỗi công cụ. Gemini 3.1 Pro đạt điểm cao nhất nhưng cũng chỉ đạt 59.5% độ chính xác.
     - *CloakDiff (Bài 49)*: Khung bảo vệ quyền riêng tư có thể đảo ngược, chống lại các cuộc tấn công truy vấn dựa trên văn bản của các Mô hình Ngôn ngữ - Thị giác (VLM) bằng cách nhúng ảnh gốc không hao hụt qua mạng khả nghịch.
     - *WiCAT (Bài 51)*: Mô hình đa chủ thể đầu tiên cho hình ảnh canxi diện rộng của não bộ, hỗ trợ giải mã hành vi zero-shot trên các chủ thể chưa từng thấy trước đó.
-    - *ABot-AgentOS (Bài 53)*: Hệ điều hành dành cho robot cung cấp lớp tác nhân suy luận, lập kế hoạch, bộ nhớ đa phương thức trọn đời (Universal Multi-modal Graph Memory) và cơ chế tự tiến hóa dựa trên lỗi.
+    - *ABot-AgentOS (Bài 53)*: Hệ điều hành dành cho robot cung cấp lớp tác nhân suy luận, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]], bộ nhớ đa phương thức trọn đời (Universal Multi-modal Graph Memory) và cơ chế tự tiến hóa dựa trên lỗi.
     - *PhenoEmbed (Bài 54)*: Mô hình nhúng tự giám sát phân tích động lực học theo mùa của tán cây rừng từ chuỗi thời gian ảnh đa phổ UAV.
     - *SMETA-ZSL (Bài 56)*: Khung phân loại mối đe dọa an ninh mạng zero-shot giúp chuyển đổi các báo cáo CTI phi cấu trúc thành các nguyên mẫu ngữ nghĩa.
     - *EMBRACE (Bài 57)*: Khung học sâu đa nhiệm hỗ trợ đánh giá chất lượng phôi giai đoạn phân cắt trong thụ tinh nhân tạo (IVF).
-    - *Nghiên cứu truyền tin Agent (Bài 58)*: Khảo sát ảnh hưởng của định dạng thông điệp (JSON, NL, triples, v.v.) qua nhiều bước truyền tin (multi-hop) giữa các tác nhân AI, chỉ ra rằng định dạng JSON giúp chống sai lệch thông tin tốt nhất ở các tác nhân yếu.
+    - *Nghiên cứu truyền tin Agent (Bài 58)*: Khảo sát ảnh hưởng của định dạng thông điệp (JSON, NL, triples, v.v.) qua nhiều bước truyền tin (multi-hop) giữa các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]], chỉ ra rằng định dạng JSON giúp chống sai lệch thông tin tốt nhất ở các tác nhân yếu.
     - *Định tuyến đa phương thức trong y tế (Bài 60)*: Khung định tuyến tường minh giúp giải thích, kiểm toán và tăng độ bền vững cho các dự đoán lâm sàng từ dữ liệu bệnh án điện tử (EHR) đa phương thức.
 
 ---

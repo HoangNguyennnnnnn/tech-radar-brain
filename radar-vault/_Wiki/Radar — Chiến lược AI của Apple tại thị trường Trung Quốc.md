@@ -17,7 +17,7 @@ updated: '2026-07-16'
 ## Điểm chính
 
 - Apple Intelligence chính thức được Cơ quan Quản lý Không gian mạng Trung Quốc (CAC) phê duyệt để phát hành tại thị trường này.
-- Apple đạt thỏa thuận tích hợp mô hình AI Qwen của Alibaba vào các hệ điều hành iOS, iPadOS, macOS và visionOS tại Trung Quốc.
+- Apple đạt [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] tích hợp mô hình AI Qwen của Alibaba vào các hệ điều hành iOS, iPadOS, macOS và visionOS tại Trung Quốc.
 - Thỏa thuận này giúp Apple giải quyết sự chậm trễ trong việc triển khai các tính năng AI tại thị trường tỷ dân, sau khi các cuộc đàm phán trước đó với Baidu, DeepSeek và ByteDance gặp trở ngại.
 
 ## Chi tiết

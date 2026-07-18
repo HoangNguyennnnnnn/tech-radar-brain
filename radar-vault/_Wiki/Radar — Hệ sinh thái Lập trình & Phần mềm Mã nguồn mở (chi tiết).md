@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-12
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-12
 ---
 
 # Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở — Chi tiết
@@ -15,7 +19,7 @@ source_count: 4
 - **Hệ sinh thái Ant**: Tác giả giới thiệu Ant trên Hacker News như một giải pháp thay thế e2e cho các stack JavaScript hiện tại. Ant bao gồm một runtime riêng, trình quản lý gói, registry ants.land, nền tảng triển khai ứng dụng và Ant Desktop (tương tự Electron) nhằm tạo ra một nền tảng đồng nhất nhưng vẫn tương thích với hệ sinh thái JS rộng lớn.
 - **Học lập trình qua thực hành**: Dự án cung cấp hơn 80 khóa học xây dựng hệ thống từ đầu (như Redis, Git, nhân hệ điều hành, trình duyệt 3D, blockchain) bằng 9 ngôn ngữ lập trình khác nhau, giúp lập trình viên nắm vững kiến trúc hệ thống thay vì chỉ học lý thuyết.
 - **Linux Mint và Wayland**: Trưởng nhóm phát triển Clement Lefebvre cho biết phiên bản Cinnamon 6.8 (dự kiến ra mắt cùng Linux Mint 24 vào cuối năm 2026) sẽ loại bỏ nhãn "thử nghiệm" cho Wayland, biến nó thành giao thức được hỗ trợ chính thức, song song với việc duy trì X11. Đội ngũ đang giải quyết các thách thức về kiểm soát kích thước cửa sổ và hỗ trợ trình bảo vệ màn hình trên Wayland.
-- **Hỗ trợ RHEL trọn đời**: Red Hat cung cấp gói "The Long-Life Add-On" cho phép khách hàng nhận các bản vá bảo mật và sửa lỗi khẩn cấp cho các phiên bản RHEL cũ mà không có ngày kết thúc định trước, giúp các doanh nghiệp đồng bộ hóa vòng đời phần mềm với các thiết bị phần cứng dài hạn hoặc quy định pháp lý phức tạp mà không bị ép buộc nâng cấp.
+- **Hỗ trợ RHEL trọn đời**: Red Hat cung cấp gói "The Long-Life Add-On" cho phép khách hàng nhận các bản vá bảo mật và sửa lỗi khẩn cấp cho các phiên bản RHEL cũ mà không có ngày kết thúc định trước, giúp các doanh nghiệp đồng bộ hóa vòng đời phần mềm với các [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati|thiết bị phần cứng]] dài hạn hoặc quy định pháp lý phức tạp mà không bị ép buộc nâng cấp.
 
 ## Nguồn (4)
 - [[2026-07-12_radar_Show_HN_Ant_A_JavaScript_runti|Show HN: Ant – A JavaScript runtime and ecosystem]] · [link](https://antjs.org) · 📅 Sat, 11 Jul 2026 20:07:18 +0000

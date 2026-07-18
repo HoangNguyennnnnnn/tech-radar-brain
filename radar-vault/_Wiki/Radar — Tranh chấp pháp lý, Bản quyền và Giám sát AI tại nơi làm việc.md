@@ -1,4 +1,6 @@
 ---
+aliases:
+- Giám sát AI tại nơi làm việc
 source_count: 3
 status: draft
 tags:
@@ -17,7 +19,7 @@ updated: '2026-07-18'
 ## Điểm chính
 
 - Apple đệ đơn kiện OpenAI vi phạm bí mật thương mại, cáo buộc hơn 400 cựu nhân viên Apple hiện đang làm việc tại OpenAI.
-- Patreon hợp tác với Cloudflare để chặn triệt để các bot AI tự ý thu thập dữ liệu (scraping) của nhà sáng tạo nội dung.
+- Patreon hợp tác với Cloudflare để chặn triệt để các bot AI tự ý thu thập dữ liệu (scraping) của nhà [[Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung|sáng tạo nội dung]].
 - Các điều dưỡng tại Kaiser Permanente phản đối việc sử dụng AI để giám sát hiệu suất làm việc, đánh giá sự đồng cảm và thời gian gọi điện.
 
 ## Chi tiết

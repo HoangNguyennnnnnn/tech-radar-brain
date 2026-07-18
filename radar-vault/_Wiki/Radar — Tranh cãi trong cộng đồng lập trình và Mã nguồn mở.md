@@ -1,4 +1,6 @@
 ---
+aliases:
+- Tranh cãi trong cộng đồng lập trình
 source_count: 3
 status: draft
 tags:

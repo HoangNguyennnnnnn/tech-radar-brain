@@ -1,4 +1,7 @@
 ---
+aliases:
+- Nghiên cứu học thuật
+- Kỹ thuật tối ưu hóa AI
 source_count: 10
 status: draft
 tags:
@@ -17,7 +20,7 @@ updated: '2026-07-17'
 ## Điểm chính
 
 - Phát triển mô hình học máy cổ điển (AITextDetector) có khả năng phát hiện văn bản do LLM tạo ra với độ chính xác 85%.
-- Mô hình DharmaOCR chuyên biệt hóa cho tiếng Bồ Đào Nha (Brazil) vượt qua các mô hình OCR đa ngôn ngữ lớn hơn nhờ kỹ thuật tối ưu hóa Direct Preference Optimization (DPO).
+- Mô hình DharmaOCR chuyên biệt hóa cho tiếng Bồ Đào Nha (Brazil) vượt qua các mô hình OCR đa ngôn ngữ lớn hơn nhờ [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI|kỹ thuật tối ưu hóa]] Direct Preference Optimization (DPO).
 - Giới thiệu OvisOCR2, mô hình phân tích tài liệu nội dung đầu-cuối (end-to-end) quy mô 0.8B đạt điểm số kỷ lục 96,58 trên OmniDocBench.
 - Nghiên cứu đề xuất phương pháp Weight Feedback (WF-Act-PC) giúp loại bỏ bước lan truyền ngược (backpropagation) truyền thống trong mạng thần kinh sâu.
 - Hệ thống OriginBlame (ob) giúp truy vết nguồn gốc dữ liệu huấn luyện AI ở cấp độ bản ghi và token để phục vụ yêu cầu xóa dữ liệu (unlearning).

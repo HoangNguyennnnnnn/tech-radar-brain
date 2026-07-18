@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-17
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-17
 ---
 
 # Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính — Chi tiết
@@ -16,7 +20,7 @@ source_count: 14
 - **Nén video thế hệ mới với DCVC-Mamba**: DCVC-MB là khung nén video thần kinh dành cho mã hóa B-frame, tích hợp chiến lược khung IBP, mô hình kết hợp không-thời gian dựa trên State Space Models (Mamba) để dự đoán hai chiều và cơ chế bỏ qua latents nhạy cảm với entropy. DCVC-MB giúp giảm BD-rate trung bình tới 8,98% so với các codec thần kinh trước đó và cải thiện tới 30,45% so với chuẩn truyền thống VTM-19.0-LDP.
 - **Hệ thống chấm điểm luận WrAFT**: WrAFT sử dụng thiết kế mô-đun chia tác vụ đánh giá viết thành chấm điểm, phản hồi bề mặt và phản hồi sâu. WrAFT thử nghiệm các LLM lớn (LLaMA-3.3, GPT-4o, Claude 3.7) trên tập dữ liệu 480 bài luận TOEFL Independent Writing, đạt hệ số tương quan QWK là 0.84 và sai số RMSE là 0.44 so với điểm số chính thức của giám khảo.
 - **Khả năng tư duy chiến lược của VLM**: Benchmark SportD sử dụng 478 tình huống quyết định bóng (sút hoặc chuyền) từ FIFA World Cup 2022 để đánh giá các mô hình thị giác-ngôn ngữ lớn. Kết quả cho thấy mô hình tốt nhất chỉ chọn đúng hành động tối ưu trong 31,4% trường hợp (so với 38,9% của cầu thủ chuyên nghiệp) và có xu hướng chọn các phương án an toàn, ít biến động và ít đột phá hơn thực tế.
-- **Các nghiên cứu thuật toán nổi bật khác**:
+- **Các [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl|nghiên cứu thuật toán]] nổi bật khác**:
   - *C3R*: Lớp kiểm soát drop-in giúp chứng nhận hạn mức nhiễm bẩn tên miền chéo trong truy xuất đa miền mà không cần nhãn thời gian truy vấn.
   - *LDMR*: Khung giải quyết chu kỳ tự suy thoái và quên kiến thức cũ trong phát hiện vật thể 3D tăng dần (incremental 3D object detection).
   - *Contrastive Policy Optimization (CPO)*: Phương pháp định hình lợi thế nhận biết tính đúng đắn (correctness-aware advantage shaping) trong học tăng cường với phần thưởng có thể kiểm chứng (RLVR).

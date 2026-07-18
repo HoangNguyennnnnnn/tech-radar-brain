@@ -438,3 +438,64 @@ def test_topic_dupes_finds_near_duplicates(tmp_path: Path, monkeypatch):
     assert len(dupes) == 1
     assert dupes[0]["keep"] == "Radar — AI trong Y tế A"   # 5 nguồn > 2 → giữ
     assert dupes[0]["drop"] == "Radar — AI trong Y tế B"
+
+
+_LLM_CLUSTERS_KW = """### Kỷ nguyên AI Agent
+BÀI: 1
+LOẠI: xu hướng
+TỪ KHOÁ: AI Agent, Prime Intellect, Claude Code, x
+ĐIỂM CHÍNH:
+- Prime Intellect gọi vốn cho hạ tầng AI Agent.
+CHI TIẾT: —
+"""
+
+
+def test_parse_clusters_extracts_keywords():
+    """TỪ KHOÁ → cluster['keywords'] (tách phẩy, bỏ quá ngắn, dedup) — nền alias wiki-link."""
+    c = radar._parse_clusters(_LLM_CLUSTERS_KW, 1)[0]
+    assert c["keywords"] == ["AI Agent", "Prime Intellect", "Claude Code"]   # 'x' quá ngắn → bỏ
+
+
+def test_summary_note_writes_and_merges_aliases(tmp_path: Path):
+    """keywords → frontmatter aliases; update sau GỘP alias cũ (note bị rewrite mỗi lần)."""
+    import frontmatter
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+    c1 = {"title": "Chủ đề X", "kind": "thông tin", "points": "- a", "keywords": ["OpenAI"]}
+    radar._upsert_summary_note(wdir, "Radar — Chủ đề X", None, c1, [], "2026-07-18")
+    c2 = {**c1, "keywords": ["GPT-5"]}
+    radar._upsert_summary_note(wdir, "Radar — Chủ đề X", None, c2, [], "2026-07-19")
+    post = frontmatter.load(wdir / "Radar — Chủ đề X.md")
+    assert post["aliases"] == ["OpenAI", "GPT-5"]              # union, không mất alias cũ
+
+
+def test_title_aliases_brands_not_vietnamese_caps():
+    """Tên riêng Latin được nhặt; từ Việt không dấu viết hoa ('Thay') KHÔNG bị vơ vào."""
+    a = radar._title_aliases("Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng")
+    assert "OpenAI" in a and all("Thay" not in x for x in a)
+    b = radar._title_aliases("Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị")
+    assert "Kỷ nguyên AI Agent" in b and "Ứng dụng di động tự trị" in b
+
+
+def test_backfill_aliases_drops_generic_terms(tmp_path: Path):
+    """Cụm tiếng Việt PHỔ THÔNG (df cao) bị loại; tên riêng Latin giữ — chống link rác."""
+    import frontmatter
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+
+    def _note(name: str, body: str, tags: str = "[type/radar, radar-summary]") -> None:
+        (wdir / f"{name}.md").write_text(
+            f"---\ntype: note\ntags: {tags}\nupdated: 2026-07-01\nstatus: draft\n---\n"
+            f"# {name}\n\n{body}\n", encoding="utf-8",
+        )
+
+    # 'chi phí' xuất hiện ở MỌI body (generic); 'NVIDIA' chỉ 1 body (tên riêng, hiếm).
+    _note("Radar — Chi phí, NVIDIA tăng tốc", "bàn về chi phí và NVIDIA.")
+    for i in range(5):
+        _note(f"Radar — Chủ đề {i}", f"nói về chi phí vận hành số {i}.",
+              tags="[type/radar, radar-detail]")
+    assert radar.backfill_aliases(tmp_path) == 1
+    post = frontmatter.load(wdir / "Radar — Chi phí, NVIDIA tăng tốc.md")
+    aliases = post["aliases"]
+    assert "NVIDIA" in aliases                                 # tên riêng → giữ
+    assert "Chi phí" not in aliases                            # df 6/6 body → từ vựng chung, loại

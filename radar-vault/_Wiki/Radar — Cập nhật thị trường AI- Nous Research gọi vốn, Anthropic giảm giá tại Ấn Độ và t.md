@@ -1,4 +1,8 @@
 ---
+aliases:
+- Cập nhật thị trường AI
+- Nous Research gọi vốn
+- Anthropic giảm giá tại Ấn Độ
 source_count: 3
 status: draft
 tags:

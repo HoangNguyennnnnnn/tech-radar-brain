@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-07
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-07-07
 ---
 
 # Gián điệp chính trị bằng phần mềm độc hại Pegasus — Chi tiết
@@ -27,7 +31,7 @@ Dưới đây là bản cập nhật thông tin công nghệ đã được tích
 *   **Lỗ hổng thiếu MFA tại ngân hàng**: Ghi nhận trường hợp thực tế một nạn nhân 84 tuổi bị đánh cắp 30.000 USD từ tài khoản ngân hàng do tổ chức tài chính không bắt buộc sử dụng MFA/2FA. Tin tặc thậm chí đã xâm nhập tài khoản Gmail của nạn nhân để thiết lập bộ lọc thư rác nhằm ẩn mọi cảnh báo giao dịch từ ngân hàng.
 *   **Điện toán bảo mật bị lung lay**: Nhà nghiên cứu Muhammad Usama Sardar (TU Dresden) sử dụng công cụ ProVerif chứng minh giao thức "attested TLS" – cơ chế chứng thực từ xa (remote attestation) dùng trong Intel TDX, AMD và hạ tầng Google Cloud – tồn tại lỗi kiến trúc cơ bản, đe dọa trực tiếp đến chủ quyền dữ liệu của Châu Âu.
 *   **Triệt phá mạng botnet NetNut**: Google Cloud, FBI, Lumen và Shadowserver đã phối hợp làm suy yếu nghiêm trọng mạng proxy dân cư NetNut. Mạng này kiểm soát ít nhất 2 triệu thiết bị (chủ yếu là phần cứng phát trực tuyến TV nhỏ) thông qua việc phân phối bộ công cụ SDK dưới danh nghĩa kiếm tiền từ băng thông nhàn rỗi.
-*   **Sự cố rò rỉ dữ liệu tại AdaptHealth**: Công ty thiết bị y tế AdaptHealth báo cáo lên SEC về việc bị tấn công qua phương thức social engineering nhắm vào một nhà thầu phụ bên thứ ba. Tin tặc đã truy cập vào môi trường đám mây của công ty từ ngày 15/6, lấy đi dữ liệu cá nhân (PII), thông tin sức khỏe (PHI) và tệp mật khẩu thanh toán bảo hiểm của bệnh nhân.
+*   **[[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|Sự cố rò rỉ]] dữ liệu tại AdaptHealth**: Công ty thiết bị y tế AdaptHealth báo cáo lên SEC về việc bị tấn công qua phương thức social engineering nhắm vào một nhà thầu phụ bên thứ ba. Tin tặc đã truy cập vào môi trường đám mây của công ty từ ngày 15/6, lấy đi dữ liệu cá nhân (PII), thông tin sức khỏe (PHI) và tệp mật khẩu thanh toán bảo hiểm của bệnh nhân.
 *   **Rò rỉ dữ liệu trên Claude Code**: Lỗi #74066 trên GitHub của `claude-code` (phiên bản 2.1.199 trên macOS) ghi nhận hiện tượng rò rỉ bộ nhớ đệm/phiên làm việc. Một tài khoản Enterprise ZDR bất ngờ nhận được phản hồi từ AI liên quan đến việc xây dựng đền thờ trong game Minecraft – một tác vụ thuộc về tài khoản khác, dấy lên lo ngại về tính bảo mật của dữ liệu nhạy cảm.
 *   **Phương thức tấn công NightVision**: Nghiên cứu giới thiệu phương thức tấn công hộp đen NightVision, cho phép ước tính các thông số kiến trúc của LLM (chiều ẩn, độ sâu, số lượng tham số) chỉ bằng cách truy cập API hạn chế (đo lường thời gian phản hồi ký tự đầu tiên TTFT và phân tích phổ xác suất log của các token đầu ra).
 

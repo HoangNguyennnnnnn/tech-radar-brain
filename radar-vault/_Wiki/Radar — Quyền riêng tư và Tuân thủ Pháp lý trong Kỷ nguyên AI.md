@@ -1,4 +1,6 @@
 ---
+aliases:
+- Tuân thủ Pháp lý trong Kỷ nguyên AI
 source_count: 2
 status: draft
 tags:
@@ -17,7 +19,7 @@ updated: '2026-07-02'
 ## Điểm chính
 
 - Venice AI đạt trạng thái kỳ lân (unicorn) sau khi gọi vốn thành công 65 triệu USD vòng Series A.
-- Venice AI cung cấp quyền truy cập vào hơn 200 mô hình AI mã nguồn mở "không kiểm duyệt", mã hóa dữ liệu phía máy khách (client-side) và không lưu trữ dữ liệu người dùng.
+- Venice AI cung cấp quyền truy cập vào hơn 200 mô hình AI mã nguồn mở "không kiểm duyệt", mã hóa dữ liệu phía máy khách (client-side) và không [[Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu|lưu trữ dữ liệu]] người dùng.
 - Nền tảng này đạt doanh thu định kỳ hàng năm (annualized run-rate) hơn 70 triệu USD, phục vụ hơn 3 triệu người dùng hoạt động.
 - Nghiên cứu giới thiệu ComplianceGate, kiến trúc định tuyến LLM đa tầng sử dụng bộ phân loại để đảm bảo tuân thủ quyền riêng tư dữ liệu (PII) và tối ưu chi phí.
 - ComplianceGate giúp giảm 39% độ trễ trung vị và tiết kiệm 33-52% chi phí vận hành bằng cách chuyển hướng các truy vấn chứa PII về các máy chủ nội địa trước khi xử lý LLM.

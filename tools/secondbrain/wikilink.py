@@ -261,10 +261,14 @@ def _review_path(vault: str | Path) -> Path:
     return wiki.meta_dir(vault) / "link-review.md"
 
 
-def run(vault: str | Path, target: str | Path | None = None, *, apply: bool = False) -> dict:
+def run(
+    vault: str | Path, target: str | Path | None = None, *,
+    apply: bool = False, review: bool = True,
+) -> dict:
     """Chạy cascade trên 1 note (hoặc CẢ _Wiki nếu target=None). DRY-RUN mặc định (chỉ diff).
 
     apply=True → ghi link vào file + append gray vào link-review.md. Idempotent (link sẵn bị mask).
+    review=False → bỏ ghi link-review.md (vault bot như radar: hàng nghìn gray không ai duyệt).
     """
     import difflib
 
@@ -305,7 +309,7 @@ def run(vault: str | Path, target: str | Path | None = None, *, apply: bool = Fa
             post.content = res.new_text
             fp.write_text(frontmatter.dumps(post), encoding="utf-8")
 
-    if gray:
+    if gray and review:
         _append_review(vault, gray, apply=apply)
     if apply and changed_files:
         wiki.log_event(vault, "link", f"{total_links} link / {changed_files} trang",

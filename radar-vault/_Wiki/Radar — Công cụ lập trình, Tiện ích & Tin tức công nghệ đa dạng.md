@@ -1,4 +1,7 @@
 ---
+aliases:
+- Tiện ích
+- Tin tức công nghệ đa dạng
 source_count: 8
 status: draft
 tags:
@@ -16,7 +19,7 @@ updated: '2026-07-17'
 
 ## Điểm chính
 
-- Nền tảng bản tin Beehiiv ra mắt tính năng thảo luận nhóm "Community" và trợ lý AI Copilot cho người sáng tạo nội dung.
+- Nền tảng bản tin Beehiiv ra mắt tính năng thảo luận nhóm "Community" và trợ lý AI Copilot cho người [[Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung|sáng tạo nội dung]].
 - Microsoft mở mã nguồn ứng dụng chat cổ điển Microsoft Comic Chat (ra mắt năm 1996) trên GitHub.
 - Tiện ích miễn phí "Neverclick" giúp người dùng điều khiển Windows hoàn toàn bằng phím tắt mà không cần chuột.
 - DoorDash thử nghiệm công cụ dòng lệnh DoorDash CLI (`dd-cli`) cho phép lập trình viên đặt đồ ăn thông qua AI agent.

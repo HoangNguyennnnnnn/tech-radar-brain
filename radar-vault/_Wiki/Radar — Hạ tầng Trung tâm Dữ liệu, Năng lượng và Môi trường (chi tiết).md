@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-07
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-07-07
 ---
 
 # Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường — Chi tiết
@@ -16,7 +20,7 @@ source_count: 4
 
 - **Lò phản ứng hạt nhân in 3D cho trung tâm dữ liệu**: Nhằm giải quyết nhu cầu năng lượng khổng lồ từ AI và điện toán đám mây, startup Ampera (Mỹ) đã công bố mô hình/nguyên mẫu lò phản ứng vi mô (microreactor) đầu tiên tại Florida. Thiết bị sở hữu lõi phản ứng và bình áp suất được chế tạo hoàn toàn bằng công nghệ in 3D từ vật liệu silicon carbide. Ampera đang phát triển lò phản ứng hạt nhân thể rắn hoạt động ở trạng thái dưới hạn (subcritical / dưới mức tới hạn), sử dụng nhiên liệu là các hạt TRISO chứa thorium-232 (dựa trên thorium), giúp loại bỏ hoàn toàn nguy cơ xảy ra phản ứng dây chuyền tự phát mất kiểm soát. Dự án hướng tới mục tiêu cung cấp nguồn điện sạch, có thể sản xuất hàng loạt tại nhà máy cho các trung tâm dữ liệu, quốc phòng và các khu vực ngoài lưới điện.
 - **EU nhượng bộ trước các tập đoàn công nghệ**: Dự thảo ban đầu của Ủy ban Châu Âu (EC) công bố vào tháng 3 đề xuất thang điểm từ A đến G để đánh giá hiệu quả sử dụng năng lượng và nước của các trung tâm dữ liệu. Ban đầu, EC yêu cầu các cơ sở chỉ được bù đắp khí thải bằng chứng chỉ năng lượng sạch tại chính khu vực đặt trung tâm dữ liệu. Tuy nhiên, sau các đợt vận động hành lang mạnh mẽ từ các nhà vận hành và tập đoàn công nghệ lớn, dự thảo đã được sửa đổi, cho phép các cơ sở mua chứng chỉ từ các dự án năng lượng tái tạo ở bất kỳ quốc gia thành viên EU nào khác nhằm giảm chi phí vận hành.
-- **Trung tâm dữ liệu nổi của Samsung**: Bộ phận đóng tàu Samsung Heavy Industries đặt mục tiêu vận hành trung tâm dữ liệu nổi (Floating Datacenter - FDC) đầu tiên vào quý 2 năm 2028. Samsung đã ký biên bản ghi nhớ (MoU) với Capital Clean Energy Carriers và Lloyd's Register để phát triển dự án này. Thiết kế FDC của Samsung sẽ sử dụng nước biển để làm mát trực tiếp và hỗ trợ công suất tính toán khoảng 50 MW. Trong khi đó, liên minh đối thủ từ Nhật Bản (Mitsui OSK Lines và Hitachi) lại chọn phương án cải tạo các tàu hiện có để đưa vào vận hành từ năm 2027.
+- **Trung tâm dữ liệu nổi của Samsung**: Bộ phận đóng tàu Samsung Heavy Industries đặt mục tiêu vận hành trung tâm dữ liệu nổi (Floating Datacenter - FDC) đầu tiên vào quý 2 năm 2028. Samsung đã ký biên bản ghi nhớ (MoU) với Capital Clean Energy Carriers và Lloyd's Register để phát triển dự án này. Thiết kế FDC của Samsung sẽ sử dụng nước biển để [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent|làm mát]] trực tiếp và hỗ trợ công suất tính toán khoảng 50 MW. Trong khi đó, liên minh đối thủ từ Nhật Bản (Mitsui OSK Lines và Hitachi) lại chọn phương án cải tạo các tàu hiện có để đưa vào vận hành từ năm 2027.
 - **Ứng dụng lượng tử và AI trong năng lượng hợp hạch**: Năng lượng hợp hạch (fusion energy) hứa hẹn là nguồn thay thế sạch cho hóa thạch nhưng gặp thách thức lớn về nguồn cung nhiên liệu tritium (một đồng vị phóng xạ cực kỳ quý hiếm của hydro). Các nhà nghiên cứu tại ORNL, Cleveland Clinic và IBM đề xuất sử dụng các bộ xử lý lượng tử (QPU) của IBM kết hợp với AI để tính toán năng lượng trạng thái cơ bản của các cụm phân tử muối nóng chảy FLiBe (fluorine, lithium, beryllium). Muối nóng chảy này đóng vai trò là môi trường nhân giống tritium, giúp tìm ra phương pháp tối ưu để sản xuất hàng loạt nhiên liệu này cho các lò phản ứng hợp hạch.
 
 ## Nguồn (4)

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Rủi ro hạ tầng
 source_count: 6
 status: draft
 tags:
@@ -18,7 +20,7 @@ updated: '2026-07-17'
 
 - Các nhà hoạt động môi trường thuộc nhóm Extinction Rebellion tấn công dự án xây dựng trung tâm dữ liệu 78 MW của Microsoft tại Amsterdam bằng hỗn hợp axit.
 - Kế hoạch mở rộng nhà máy bán dẫn trị giá 265 tỷ USD của TSMC tại Mỹ bị hoài nghi về tính khả thi thực tế, dẫn chứng từ các dự án bị trì hoãn của Intel.
-- Mã độc "ClickLock Stealer" tấn công người dùng macOS bằng kỹ thuật lừa đảo dụ dỗ dán lệnh trực tiếp vào Terminal.
+- [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|Mã độc]] "ClickLock Stealer" tấn công người dùng macOS bằng kỹ thuật [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng|lừa đảo]] dụ dỗ dán lệnh trực tiếp vào Terminal.
 - Khoảng 16,9% thiết bị Windows được giám sát vẫn đang chạy Windows 10, đối mặt với rủi ro bảo mật lớn khi thời hạn hỗ trợ kết thúc.
 - Sự cố CloudFront của AWS gây ra lỗi 5xx trên diện rộng đối với các khách hàng sử dụng tính năng VPC Origins.
 

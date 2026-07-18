@@ -23,8 +23,8 @@ updated: '2026-07-17'
 - Khung Agentic-LTPO ứng dụng AI tác nhân để tối ưu hóa cấu hình lớp vật lý trong mạng viễn thông (Cell-free MIMO), cải thiện hiệu suất dài hạn thêm 57,2%.
 - Giới thiệu Causal Reinforcement Learning (Học tăng cường nhân quả) - sự giao thoa giữa suy luận nhân quả và học tăng cường.
 - Thuật toán ASALT giải quyết bài toán chuyển giao chính sách trong học tăng cường đa tác nhân (MARL) khi không khớp số chiều không gian trạng thái.
-- Ứng dụng thuật toán Bayesian Contextual Bandits (BCB) giúp [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới|tối ưu hóa hệ thống]] phân loại hàng hóa thời gian thực tại kho thương mại điện tử, tăng 2,03% hiệu quả thu hoạch phần thưởng.
-- Tổng quan về Khám phá và Suy luận Nhân quả Liên bang (Federated [[Radar — Nghiên cứu AI- Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery|Causal Discovery]] and Inference) bảo vệ quyền riêng tư dữ liệu.
+- Ứng dụng thuật toán Bayesian Contextual Bandits (BCB) giúp tối ưu hóa hệ thống phân loại hàng hóa thời gian thực tại kho thương mại điện tử, tăng 2,03% hiệu quả thu hoạch phần thưởng.
+- Tổng quan về Khám phá và Suy luận Nhân quả Liên bang (Federated Causal Discovery and Inference) bảo vệ quyền riêng tư dữ liệu.
 - EMAgnet giới thiệu phương pháp điều hòa chính sách tự thích ứng cho thuật toán Policy Gradient trong các trò chơi tự đấu (self-play) quy mô lớn.
 
 ## Chi tiết

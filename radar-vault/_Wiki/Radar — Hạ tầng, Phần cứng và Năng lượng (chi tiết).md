@@ -21,9 +21,9 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 ### 1. Hạ tầng, Phần cứng và Năng lượng cho AI
 * **Xu hướng tự chủ phần cứng**: Ngành công nghiệp đang chuyển dịch mạnh mẽ sang việc tự chủ phần cứng. OpenAI đã công bố kế hoạch phát triển chip suy luận "Jalapeño" hợp tác với Broadcom.
 * **Hạ tầng năng lượng**: 
-  * Nhu cầu năng lượng khổng lồ cho AI thúc đẩy các dự án lớn, tiêu biểu là việc Microsoft mua điện từ nhà máy hạt nhân Three Mile Island, dẫn đến [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng|các vụ bê bối tài chính]] liên quan đến giao dịch nội gián.
+  * Nhu cầu năng lượng khổng lồ cho AI thúc đẩy các dự án lớn, tiêu biểu là việc Microsoft mua điện từ nhà máy hạt nhân Three Mile Island, dẫn đến các vụ bê bối tài chính liên quan đến giao dịch nội gián.
   * ZTE đang tích hợp hạ tầng năng lượng với hạ tầng số để hỗ trợ các trung tâm dữ liệu AI.
-* **[[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính|Vận tải]] thông minh**: Startup Aseon Labs đang giải quyết vấn đề "dặm chết" (deadhead miles) của robotaxi bằng các trạm sạc/vệ sinh tự động.
+* **Vận tải thông minh**: Startup Aseon Labs đang giải quyết vấn đề "dặm chết" (deadhead miles) của robotaxi bằng các trạm sạc/vệ sinh tự động.
 
 ### 2. Kiến trúc Mô hình và Tối ưu hóa Hiệu năng
 * **Kiến trúc PRISM**: Giới thiệu kiến trúc mô hình ngôn ngữ tạo ra các dự đoán thông qua một hỗn hợp thưa, không âm của các nguyên mẫu (prototypes) liên kết với các nhóm dữ liệu huấn luyện cụ thể. PRISM đạt độ chính xác tương đương các mô hình dày đặc (dense) truyền thống nhưng cho phép truy vết nguồn gốc dữ liệu huấn luyện nhanh hơn gấp 500 lần và can thiệp loại bỏ hành vi không mong muốn mà không cần tinh chỉnh (fine-tuning).
@@ -42,7 +42,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 * **Giao thức EPC đo lường sự thiên vị**: Khi các AI agent sử dụng phản hồi từ các mô hình đánh giá (evaluator) để tự điều chỉnh hành vi trong một vòng lặp kín, sự thiên vị của bộ đánh giá sẽ lan truyền vào chiến lược của agent. Giao thức EPC (Evaluator Preference Coupling) giúp chuẩn hóa quy trình đo lường hiện tượng này, đi kèm bộ dữ liệu tham chiếu Snapshot v1.0 trên các mô hình GPT-4o, Qwen, DeepSeek.
 * **Đánh giá tư duy vật lý của LLM**: Thử nghiệm Claude Opus 4.7, GPT-5.5 và Gemini 3.1 Pro qua quy trình chẩn đoán 4 giai đoạn trong ba thế giới vật lý song song (gồm cơ học Aristoteles và thế giới phản thực tế $F=mv$). Kết quả cho thấy các mô hình hiểu hướng thay đổi (định tính) nhưng thường xuyên tính toán sai tỷ lệ (lỗi định lượng) do xu hướng tự động quay lại áp dụng các công thức vật lý tiêu chuẩn của thế giới thực.
 * **Đánh giá khả năng dạy học của AI qua DigitalCoach**: Bộ dữ liệu DigitalCoach gồm 72 phiên hướng dẫn (22.752 lượt hội thoại, 28,1 giờ ghi màn hình) trên 5 ứng dụng phần mềm. Đánh giá cho thấy các mô hình AI hiện tại có xu hướng đưa ra chỉ dẫn trực tiếp thay vì giải thích, chẩn đoán lỗi hay kiểm tra kiến thức như con người, đồng thời gặp khó khăn trong việc liên kết ngôn ngữ với ngữ cảnh hình ảnh trên màn hình.
-* **Epistemic AI Literacy (Tin 20)**: Khung [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent|đánh giá năng lực]] nhận thức của học sinh khi lập trình cùng AI, chỉ ra 78,8% tương tác hiện tại thiếu tính chủ động nhận thức sâu.
+* **Epistemic AI Literacy (Tin 20)**: Khung đánh giá năng lực nhận thức của học sinh khi lập trình cùng AI, chỉ ra 78,8% tương tác hiện tại thiếu tính chủ động nhận thức sâu.
 * **Định danh LLM (Tin 50)**: Nghiên cứu về hiện tượng phụ thuộc chế độ (regime-dependence) trong việc định hình tính cách (persona) của LLM.
 
 ### 4. Bảo mật và Độ tin cậy của AI
@@ -55,7 +55,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 * **AdaBoosting Text Prompts (Tin 21)**: Phương pháp TPB cải thiện độ chính xác của mô hình thị giác-ngôn ngữ (VLM) bằng cách tập trung vào các mẫu bị phân loại sai.
 * **Multi-Hypothesis TTA (Tin 22)**: Giảm thiểu hiện tượng thiếu đặc tả (underspecification) trong thích ứng thời gian kiểm thử (TTA) bằng cách khám phá đồng thời nhiều quỹ đạo thích ứng.
 * **Tự động hóa phân loại hóa học (Tin 23)**: Hệ thống đa tác nhân LLM tự động viết và xác thực các quy tắc phân loại phản ứng hóa học trên 665.901 bằng sáng chế Mỹ.
-* **Bayesian Uncertainty cho RAG (Tin 46)**: Sử dụng mạng Bayes để lan truyền tín hiệu bất định qua các giai đoạn [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]], đánh giá và tạo lập trong hệ thống Agentic RAG.
+* **Bayesian Uncertainty cho RAG (Tin 46)**: Sử dụng mạng Bayes để lan truyền tín hiệu bất định qua các giai đoạn lập kế hoạch, đánh giá và tạo lập trong hệ thống Agentic RAG.
 
 ### 6. Y tế, Robot và Công nghệ Mô phỏng
 * **Kiến trúc AEGIS trong chẩn đoán hình ảnh tuyến vú**: AEGIS là kiến trúc dự đoán nhúng chung (JEPA) sử dụng mô hình Vision Transformer được huấn luyện trên 71.103 nghiên cứu lâm sàng từ 14 cơ sở. Mô hình đạt AUC 0,949 cho việc sàng lọc ung thư vú (độ nhạy 93%, độ đặc hiệu 75%) và AUC 0,953 cho phân loại mật độ vú nhị phân, thể hiện khả năng chuyển đổi quần thể tốt khi thử nghiệm zero-shot trên tập dữ liệu VinDr-Mammo của Việt Nam.

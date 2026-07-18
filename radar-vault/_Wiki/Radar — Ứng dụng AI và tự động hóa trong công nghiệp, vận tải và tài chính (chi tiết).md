@@ -28,7 +28,7 @@ Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật
 *   **Sàn đấu giá xe:** Startup Bidbus (Los Angeles) huy động thành công 15 triệu USD trong vòng Series A do Ibex Investors dẫn đầu. Bidbus tạo ra sàn đấu giá kỹ thuật số giúp các đại lý ô tô cạnh tranh trực tiếp, mang lại mức giá cao hơn từ 2.000 đến 3.000 USD cho người bán so với các dịch vụ truyền thống như Carvana.
 *   **Dòng vốn đầu tư:** Thị trường AI đang chuyển dịch từ cơn sốt GPU sang sự thiếu hụt về bộ nhớ (DRAM), giúp các công ty như Micron hưởng lợi. Các nhà đầu tư lớn như Temasek đang đặt cược dài hạn vào AI với kế hoạch rót thêm hàng chục tỷ USD.
 
-**Hạ tầng kỹ thuật và [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl|Nghiên cứu thuật toán]]**
+**Hạ tầng kỹ thuật và Nghiên cứu thuật toán**
 *   **Phần cứng:** [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] ra mắt dòng CPU Vera chuyên biệt cho các "nhà máy AI" (AI Factory), tập trung xử lý các tác vụ trung gian giữa các bước suy luận của GPU (gọi công cụ, thực thi mã, truy xuất dữ liệu).
 *   **Tối ưu hóa sản xuất:** 
     *   Thuật toán SWRL (bài 40) ứng dụng học tăng cường dựa trên cửa sổ trượt để tối ưu hóa lịch trình lắp ráp và phân phối đa sản phẩm tại các nhà máy thiết bị gia dụng.

@@ -16,7 +16,7 @@ updated: '2026-07-13'
 
 ## Điểm chính
 
-- OpenAI chính thức khai tử dự án trình duyệt AI ChatGPT Atlas chưa đầy một năm sau khi ra mắt do [[Radar — Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI|các lỗ hổng bảo mật nghiêm trọng]] (như tấn công prompt injection).
+- OpenAI chính thức khai tử dự án trình duyệt AI ChatGPT Atlas chưa đầy một năm sau khi ra mắt do các lỗ hổng bảo mật nghiêm trọng (như tấn công prompt injection).
 - Hãng chuyển dịch trọng tâm sang nền tảng máy tính "ChatGPT Work", tích hợp ChatGPT, Codex và các tính năng duyệt web của Atlas vào một hệ điều hành hỗ trợ công việc văn phòng.
 - OpenAI đang tuyển dụng Giám đốc Sản phẩm chuyên trách mảng gia đình, người chăm sóc và người cao tuổi khi tệp người dùng ChatGPT trên 35 tuổi tăng mạnh lên 31%.
 

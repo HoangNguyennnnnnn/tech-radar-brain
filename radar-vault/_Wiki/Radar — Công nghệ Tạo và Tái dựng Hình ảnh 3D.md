@@ -20,9 +20,9 @@ updated: '2026-07-11'
 ## Điểm chính
 
 - Giới thiệu 3DCarGen, khung công nghệ tạo mô hình xe hơi 3D từ một ảnh duy nhất bằng cách tổng hợp các góc nhìn đa hướng nhất quán.
-- 3DCarGen kết hợp mô hình khuếch tán đa hướng (multi-view diffusion) và kỹ thuật [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian|Gaussian Splatting]] 3D để tối ưu hóa hình học và màu sắc của lưới (mesh).
+- 3DCarGen kết hợp mô hình khuếch tán đa hướng (multi-view diffusion) và kỹ thuật Gaussian Splatting 3D để tối ưu hóa hình học và màu sắc của lưới (mesh).
 - Khảo sát sự tiến hóa của công nghệ hoàn thiện cảnh quan y tế 3D (3D Medical Scene Completion) trong giai đoạn 2016–2026.
-- Xu hướng dịch chuyển công nghệ từ mô hình voxel truyền thống (như SSCNet) sang các mô hình khuếch tán tạo sinh kết hợp Gaussian Splatting thời gian thực.
+- Xu hướng dịch chuyển công nghệ từ mô hình voxel truyền thống (như SSCNet) sang các mô hình khuếch tán tạo sinh kết hợp [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian|Gaussian Splatting]] thời gian thực.
 
 ## Chi tiết
 

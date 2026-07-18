@@ -1,13 +1,9 @@
 ---
-source_count: 3
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
 updated: 2026-07-17
+status: draft
+source_count: 3
 ---
 
 # Pháp lý, Độc quyền & Chủ quyền số — Chi tiết
@@ -18,7 +14,7 @@ updated: 2026-07-17
 
 - **Phán quyết của EU đối với Google**: Ủy ban Châu Âu (EC) đã công bố hai quyết định đặc tả kỹ thuật yêu cầu Google: (1) chia sẻ dữ liệu tìm kiếm với các công cụ tìm kiếm đối thủ để cân bằng thị trường; (2) cho phép các trợ lý AI của bên thứ ba (không phải Gemini) có quyền truy cập sâu vào hệ điều hành Android, bao gồm cả việc kích hoạt bằng giọng nói và tích hợp hệ thống.
 - **Airbus bảo vệ chủ quyền dữ liệu**: Airbus đang thực hiện kế hoạch chuyển dịch 900 ứng dụng nhạy cảm (bắt đầu với 70 ứng dụng đầu tiên bao gồm ERP, CRM, quản lý sản xuất và vòng đời sản phẩm) từ AWS sang Scaleway - một nhà cung cấp đám mây của Pháp. Mục tiêu là đảm bảo dữ liệu nhạy cảm liên quan đến quốc phòng và công nghiệp hoàn toàn nằm dưới sự kiểm soát của Châu Âu. Airbus vẫn sẽ tiếp tục sử dụng AWS cho các nền tảng phân tích dữ liệu hàng không không nhạy cảm như Skywise.
-- **Sự cố tên miền t.me của Telegram**: Tên miền rút gọn t.me của Telegram đã bị nhà đăng ký tên miền .ME (Domain.Me) tạm khóa sau khi Văn phòng Kiểm soát Tài sản Nước ngoài của Mỹ (OFAC) đưa dịch vụ First VPN Service (1VPNS) vào danh sách trừng phạt vì hỗ trợ các nhóm [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng|ransomware]]. Do cơ sở hạ tầng của 1VPNS có liên kết với một kênh Telegram sử dụng t.me, tên miền này đã bị đình chỉ cho đến khi Telegram xác nhận gỡ bỏ hoàn toàn các liên kết liên quan.
+- **Sự cố tên miền t.me của Telegram**: Tên miền rút gọn t.me của Telegram đã bị nhà đăng ký tên miền .ME (Domain.Me) tạm khóa sau khi Văn phòng Kiểm soát Tài sản Nước ngoài của Mỹ (OFAC) đưa dịch vụ First VPN Service (1VPNS) vào danh sách trừng phạt vì hỗ trợ các nhóm ransomware. Do cơ sở hạ tầng của 1VPNS có liên kết với một kênh Telegram sử dụng t.me, tên miền này đã bị đình chỉ cho đến khi Telegram xác nhận gỡ bỏ hoàn toàn các liên kết liên quan.
 
 ---
 

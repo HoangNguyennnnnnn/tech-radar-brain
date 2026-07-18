@@ -28,7 +28,7 @@ AI đang thâm nhập sâu vào các nghiên cứu y sinh và hỗ trợ lâm s�
 
 - **Dự đoán Epitope với SurfBind (arXiv:2606.23830v1):** SurfBind là khung học máy tập trung vào bề mặt phân tử 3D để dự đoán epitope (quyết định kháng nguyên). Bằng cách tích hợp các tín hiệu hình học và hóa lý thông qua kiến trúc Transformer và cơ chế chú ý chéo (cross-attention), SurfBind đạt hiệu suất vượt trội trên các bộ dữ liệu SAbDab và DB5.5, giúp hiểu rõ hơn cơ chế tương tác protein-protein.
 
-- **Dự đoán [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần|sức khỏe tâm thần]] (arXiv:2606.24047v1):** Nghiên cứu đề xuất mô hình dự đoán lai kết hợp chiến lược lựa chọn đặc trưng ensemble (ANOVA và thông tin tương hỗ) cùng hồi quy logistic được tối ưu hóa bằng thuật toán bầy đàn Harris Hawks (HHO). Áp dụng trên dữ liệu của 3.005 nữ lao động tình dục, mô hình đạt độ chính xác 95,78%, xác định chấn thương tâm lý, bạo lực từ khách hàng và các yếu tố nghề nghiệp là những nguyên nhân chính gây trầm cảm.
+- **Dự đoán sức khỏe tâm thần (arXiv:2606.24047v1):** Nghiên cứu đề xuất mô hình dự đoán lai kết hợp chiến lược lựa chọn đặc trưng ensemble (ANOVA và thông tin tương hỗ) cùng hồi quy logistic được tối ưu hóa bằng thuật toán bầy đàn Harris Hawks (HHO). Áp dụng trên dữ liệu của 3.005 nữ lao động tình dục, mô hình đạt độ chính xác 95,78%, xác định chấn thương tâm lý, bạo lực từ khách hàng và các yếu tố nghề nghiệp là những nguyên nhân chính gây trầm cảm.
 
 ---
 

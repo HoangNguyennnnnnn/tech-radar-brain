@@ -1,13 +1,9 @@
 ---
-source_count: 6
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
 updated: 2026-07-13
+status: draft
+source_count: 6
 ---
 
 # Tin tức hệ sinh thái Microsoft và Apple (Windows 10, Bản quyền, Excel, Lập trình — Chi tiết
@@ -18,11 +14,11 @@ updated: 2026-07-13
 
 Hệ sinh thái của hai gã khổng lồ công nghệ Microsoft và Apple ghi nhận nhiều cập nhật đáng chú ý về cả pháp lý, phần mềm lẫn cộng đồng.
 
-Về mặt pháp lý, Microsoft đã thất bại tại Tòa án Phúc thẩm Vương quốc Anh trong vụ kiện nhằm ngăn chặn thị trường thứ cấp bán lại các giấy phép Office và Windows on-premises cũ. Lập luận của Microsoft cho rằng các biểu tượng và tệp trợ giúp của Office là tác phẩm [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp|sáng tạo]] được bảo hộ bản quyền đã bị tòa án bác bỏ. Phán quyết này bảo vệ thị trường bán lại giấy phép tại châu Âu và có thể khiến Microsoft phải bồi thường hàng tỷ USD thiệt hại.
+Về mặt pháp lý, Microsoft đã thất bại tại Tòa án Phúc thẩm Vương quốc Anh trong vụ kiện nhằm ngăn chặn thị trường thứ cấp bán lại các giấy phép Office và Windows on-premises cũ. Lập luận của Microsoft cho rằng các biểu tượng và tệp trợ giúp của Office là tác phẩm sáng tạo được bảo hộ bản quyền đã bị tòa án bác bỏ. Phán quyết này bảo vệ thị trường bán lại giấy phép tại châu Âu và có thể khiến Microsoft phải bồi thường hàng tỷ USD thiệt hại.
 
 Song song đó, Microsoft đang gửi email thông báo cho người dùng Windows 10 về việc kéo dài thời gian hỗ trợ bảo mật có phí (ESU) cho người dùng cá nhân đến ngày 12/10/2027, trong bối cảnh tốc độ tăng trưởng của Windows 11 đang chững lại do yêu cầu phần cứng khắt khe. Một sự cố hài hước liên quan đến hệ điều hành này cũng được ghi nhận tại Derby khi một biển hiệu kỹ thuật số ngoài trời bị treo ở màn hình yêu cầu sao lưu tài khoản Microsoft sau khi tự động cập nhật.
 
-Trong lĩnh vực cộng đồng, giải vô địch [[Radar — Tin tức hệ sinh thái Microsoft và Apple (Windows 10, Bản quyền, Excel, Lập trình|Excel]] thế giới (MEWC) đã tổ chức trận đấu Landmark Battle độc đáo ngoài trời. Nhà vô địch Diarmuid Early đã lội ngược dòng đánh bại Andrew Ngai với cách biệt sát sao 40 điểm khi thi đấu dưới thời tiết ngoài trời tại New York bằng máy tính Asus ExpertBook Ultra.
+Trong lĩnh vực cộng đồng, giải vô địch Excel thế giới (MEWC) đã tổ chức trận đấu Landmark Battle độc đáo ngoài trời. Nhà vô địch Diarmuid Early đã lội ngược dòng đánh bại Andrew Ngai với cách biệt sát sao 40 điểm khi thi đấu dưới thời tiết ngoài trời tại New York bằng máy tính Asus ExpertBook Ultra.
 
 Về phía Apple, các nhà phát triển đã thử nghiệm API nhận dạng giọng nói mới SpeechAnalyzer trên iOS/macOS 26. Kết quả cho thấy API này đạt tỷ lệ lỗi từ (WER) chỉ 2,12% trên tập dữ liệu sạch LibriSpeech, vượt qua mô hình Whisper Small của OpenAI (~3,74% WER) và chạy nhanh hơn gấp 3 lần hoàn toàn trên thiết bị (thử nghiệm trên chip M2 Pro). Ngoài ra, một hướng dẫn kỹ thuật cho thấy các nhà phát triển hoàn toàn có thể xây dựng và phát hành ứng dụng iOS/macOS tự động (headless) thông qua các công cụ dòng lệnh tích hợp sẵn trong Xcode (như xcodebuild, notarytool) kết hợp với các công cụ AI như Claude Code mà không cần mở giao diện đồ họa Xcode.app.
 

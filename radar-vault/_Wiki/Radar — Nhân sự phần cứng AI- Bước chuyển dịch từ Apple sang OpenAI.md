@@ -19,7 +19,7 @@ updated: '2026-07-18'
 
 ## Điểm chính
 
-- Apple chính thức đệ đơn kiện OpenAI cáo buộc đánh cắp bí mật thương mại một cách có hệ thống để xây dựng mảng [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] phần cứng mới.
+- Apple chính thức đệ đơn kiện OpenAI cáo buộc đánh cắp bí mật thương mại một cách có hệ thống để xây dựng mảng kinh doanh phần cứng mới.
 - Cựu kỹ sư điện hệ thống của Apple, Chang Liu, bị cáo buộc khai thác lỗi xác thực zero-day để tải hàng loạt tài liệu mật trước khi sang làm việc tại OpenAI.
 - Đơn kiện dài 41 trang mô tả hành vi sai trái này được "bình thường hóa và làm gương bởi ban lãnh đạo" OpenAI.
 - Các cáo buộc bao gồm việc lôi kéo nhân sự Apple, yêu cầu ứng viên mang "linh kiện thực tế" của Apple đến buổi phỏng vấn để trình chiếu.

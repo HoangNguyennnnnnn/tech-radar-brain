@@ -23,7 +23,7 @@ updated: '2026-07-11'
 - OpenAI hợp tác với Broadcom phát triển chip xử lý suy luận tùy chỉnh đầu tiên mang tên "Jalapeño".
 - Micron ghi nhận doanh thu tăng gấp 4 lần lên 41,45 tỷ USD nhờ cơn sốt chip nhớ AI (RAMageddon).
 - Qualcomm chính thức gia nhập thị trường trung tâm dữ liệu với nền tảng tính toán Dragonfly và CPU C1000.
-- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] giới thiệu thiết kế tản nhiệt chất lỏng 100% cho thế hệ Rubin, cho phép chạy chất lỏng [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent|làm mát]] lên tới 45°C.
+- NVIDIA giới thiệu thiết kế tản nhiệt chất lỏng 100% cho thế hệ Rubin, cho phép chạy chất lỏng làm mát lên tới 45°C.
 - Cổ phiếu Cerebras giảm gần 20% sau báo cáo tài chính do dự báo biên lợi nhuận gộp giảm vì phải thuê lại thiết bị.
 - Kiến trúc lưu trữ di sản (legacy storage) đang trở thành nút thắt cổ chai gây ra tình trạng "đói GPU" (GPU starvation).
 

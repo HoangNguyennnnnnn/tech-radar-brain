@@ -195,7 +195,7 @@ def run_wizard() -> None:
     c.print(f"[green]✓ Đã ghi cấu hình AI ({provider}).[/]\n")
 
     # 2. Model embedding (tìm kiếm ngữ nghĩa)
-    c.print("[bold]2/5 · Tải model tìm kiếm (1 lần, ~400MB):[/]")
+    c.print("[bold]2/5 · Tải model tìm kiếm (1 lần, ~1.1GB — đa ngữ Việt/Anh/Nhật):[/]")
     if typer.confirm("Tải ngay?", default=True):
         import subprocess
 

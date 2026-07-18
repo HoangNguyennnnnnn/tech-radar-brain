@@ -24,7 +24,7 @@ updated: '2026-07-16'
 - CISA cảnh báo khẩn cấp về 3 lỗ hổng SharePoint đang bị khai thác tích cực trong thực tế (CVE-2026-32201, CVE-2026-45659, CVE-2026-56164).
 - Microsoft phải tạm dừng cập nhật Patch Tuesday cho một số dòng máy Dell dùng chip Intel do lỗi gây sập nguồn đột ngột, quá nhiệt và hao pin.
 - Hacker tấn công Suno (trình tạo nhạc AI), đánh cắp dữ liệu khách hàng và tiết lộ mã nguồn chứng minh Suno đã thu thập trái phép dữ liệu từ YouTube Music, Deezer và các nền tảng khác.
-- Mỹ truy tố 3 công dân Nga vận hành các dịch vụ lưu trữ web "chống đạn" (Media Land, ML.Cloud) tiếp tay cho các nhóm [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng|ransomware]] chiếm đoạt 62 triệu USD.
+- Mỹ truy tố 3 công dân Nga vận hành các dịch vụ lưu trữ web "chống đạn" (Media Land, ML.Cloud) tiếp tay cho các nhóm ransomware chiếm đoạt 62 triệu USD.
 - Hacker "Nightmare Eclipse" công bố lỗ hổng zero-day "LegacyHive" tấn công dịch vụ hồ sơ người dùng Windows (profsvc).
 
 ## Chi tiết

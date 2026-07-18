@@ -166,8 +166,15 @@ class LinkPassResult:
 
 def link_pass(
     text: str, index: AliasIndex, *, self_title: str = "", max_links: int = MAX_LINKS_PER_NOTE,
+    gate: float | None = None,
 ) -> LinkPassResult:
-    """T0 + T1 trên 1 note. Trả text mới (chưa ghi) + danh sách link + case nhập nhằng (gray)."""
+    """T0 + T1 trên 1 note. Trả text mới (chưa ghi) + danh sách link + case nhập nhằng (gray).
+
+    ``gate``: cổng ngữ nghĩa BẮT BUỘC cho MỌI link (kể cả candidate duy nhất) — cosine
+    (ngữ cảnh quanh mention ↔ profile trang đích) phải ≥ gate, không đạt/offline → KHÔNG link.
+    Cần cho vault mà alias là cụm đa nghĩa (radar: 'tiện ích', 'giao thông'…) — T0 khớp chuỗi
+    thuần sẽ link bừa vào ngữ cảnh không liên quan.
+    """
     text = _nfc(text)
     if not index.alias_pages:
         return LinkPassResult(text)
@@ -205,15 +212,19 @@ def link_pass(
         cands = [t for t in titles if t != self_title]
         if not cands:
             continue
+        ctx = text[max(0, start - 120):end + 120]
         if len(cands) == 1:
             target = cands[0]
         else:                                  # T1: nhập nhằng → margin rule
-            ctx = text[max(0, start - 120):end + 120]
             decision, target = _disambiguate(ctx, cands, index.profiles)
             if decision == "gray":
                 result.ambiguous.append({"mention": mention, "candidates": cands, "context": ctx})
                 continue
             if decision == "skip" or not target:
+                continue
+        if gate is not None:                   # cổng ngữ nghĩa: mọi link phải khớp ngữ cảnh
+            sc = _ctx_score(ctx, target, index.profiles)
+            if sc is None or sc < gate:
                 continue
         if target in linked_targets:           # first-occurrence per target
             continue
@@ -227,6 +238,18 @@ def link_pass(
     result.new_text = text
     result.changed = bool(edits)
     return result
+
+
+def _ctx_score(context: str, target: str, profiles: dict[str, str]) -> float | None:
+    """Cosine (ngữ cảnh ↔ profile trang đích) cho cổng gate. None = offline/không chấm được."""
+    from . import embeddings
+
+    try:
+        ctx_vec = embeddings.embed([context])[0]
+        prof_vec = embeddings.embed([profiles.get(target, target)])[0]
+        return embeddings.cosine(ctx_vec, prof_vec)
+    except Exception:  # noqa: BLE001 — không chấm được thì để caller quyết (gate → bỏ link)
+        return None
 
 
 def _disambiguate(
@@ -263,12 +286,13 @@ def _review_path(vault: str | Path) -> Path:
 
 def run(
     vault: str | Path, target: str | Path | None = None, *,
-    apply: bool = False, review: bool = True,
+    apply: bool = False, review: bool = True, gate: float | None = None,
 ) -> dict:
     """Chạy cascade trên 1 note (hoặc CẢ _Wiki nếu target=None). DRY-RUN mặc định (chỉ diff).
 
     apply=True → ghi link vào file + append gray vào link-review.md. Idempotent (link sẵn bị mask).
     review=False → bỏ ghi link-review.md (vault bot như radar: hàng nghìn gray không ai duyệt).
+    gate → cổng ngữ nghĩa bắt buộc mọi link (xem link_pass).
     """
     import difflib
 
@@ -292,7 +316,7 @@ def run(
         if not fp.exists():
             continue
         note = wiki.load_note(fp)
-        res = link_pass(note.body, index, self_title=note.title)
+        res = link_pass(note.body, index, self_title=note.title, gate=gate)
         for amb in res.ambiguous:
             gray.append({**amb, "note": fp.name})
         if not res.changed:

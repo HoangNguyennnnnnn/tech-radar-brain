@@ -1,13 +1,9 @@
 ---
-source_count: 1
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
 updated: 2026-07-13
+status: draft
+source_count: 1
 ---
 
 # Thiết kế thương hiệu và định hướng hình ảnh — Chi tiết
@@ -18,7 +14,7 @@ updated: 2026-07-13
 
 # KẾT QUẢ (bản đã tích hợp = giữ hết cũ + thêm mới)
 
-- **Khoảng cách giữa chiến lược thương hiệu và [[Radar — Thiết kế thương hiệu và định hướng hình ảnh|định hướng hình ảnh]]:** 
+- **Khoảng cách giữa chiến lược thương hiệu và định hướng hình ảnh:** 
   - Khi một dự án thiết kế thương hiệu thất bại, nguyên nhân thường xuất hiện từ rất lâu trước khi logo được vẽ ra. Đó là do sự mơ hồ trong việc định nghĩa các tính từ chiến lược như "hiện đại", "đáng tin cậy", "cao cấp" hay "đột phá".
   - Trong giai đoạn "tiền ý tưởng" (pre-concept), nhà thiết kế thường nhận được các thông tin đầu vào rất rộng như bản tóm tắt (brief), thảo luận với các bên liên quan, tài liệu tham khảo đối thủ hoặc moodboard. Họ thường được kỳ vọng sẽ tạo ra các khái niệm hình ảnh "phù hợp" nhưng lại thiếu đi các tiêu chí đánh giá rõ ràng.
   - Việc làm rõ ngôn ngữ và bối cảnh, định nghĩa rõ ràng các thuật ngữ chiến lược trước khi bắt tay vào thiết kế visual trong giai đoạn này là bắt buộc để định hướng chính xác cho các quyết định thiết kế sau đó. Nếu không làm rõ các tính từ mô tả thương hiệu, thiết kế rất dễ đi sai hướng.

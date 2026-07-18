@@ -1,13 +1,9 @@
 ---
-source_count: 10
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-detail
 type: note
+tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
 updated: 2026-07-17
+status: draft
+source_count: 10
 ---
 
 # Phát triển Tác nhân AI (AI Agents) và Hệ thống tự trị — Chi tiết
@@ -18,7 +14,7 @@ updated: 2026-07-17
 
 - **Hermes Agent trên Vertu Alphafold**: Hãng điện thoại xa xỉ Vertu trang bị tác nhân Hermes Agent (xây dựng trên dự án mã nguồn mở Hermes) cho dòng máy Alphafold giá 6.880 USD. Tác nhân này được thiết kế riêng cho các CEO để phân tích tài liệu, bảng tính, hợp đồng, lên kế hoạch công tác và tự động chuyển giao yêu cầu cho trợ lý con người khi cần thiết thông qua các quy trình làm việc nhiều bước.
 - **RxBrain - Nhận thức hiện thân**: RxBrain là mô hình nền tảng nhận thức hiện thân (embodied cognition) biểu diễn các kế hoạch dưới dạng một chuỗi lập trình duy nhất, nơi ngôn ngữ (cung cấp cấu trúc trừu tượng, ràng buộc) và trí tưởng tượng thị giác (dự đoán trạng thái thế giới vật lý tiếp theo) bổ trợ lẫn nhau. Dự án cũng giới thiệu RxBrain-Bench để đánh giá khả năng này.
-- **ToolAnchor giải quyết quán tính hành vi**: Khi các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] được bổ sung công cụ mới, chúng thường có xu hướng lặp lại thói quen cũ (quán tính hành vi). ToolAnchor giải quyết vấn đề này bằng cách chèn các ngữ cảnh phản thực tế tại các điểm quyết định quan trọng để kích hoạt khả năng tiềm ẩn của tác nhân, giúp cải thiện hiệu suất trên các tác vụ GAIA, BrowseComp và VDR-Bench.
+- **ToolAnchor giải quyết quán tính hành vi**: Khi các tác nhân AI được bổ sung công cụ mới, chúng thường có xu hướng lặp lại thói quen cũ (quán tính hành vi). ToolAnchor giải quyết vấn đề này bằng cách chèn các ngữ cảnh phản thực tế tại các điểm quyết định quan trọng để kích hoạt khả năng tiềm ẩn của tác nhân, giúp cải thiện hiệu suất trên các tác vụ GAIA, BrowseComp và VDR-Bench.
 - **Lỗ hổng trong Code World Models (CWM)**: Nghiên cứu chỉ ra rằng các mô hình thế giới bằng mã nguồn do LLM tổng hợp có thể đạt độ chính xác chuyển trạng thái 100% trên tập mẫu, nhưng vẫn thất bại khi vận hành thực tế (lên kế hoạch). Chỉ cần dưới 1% quy luật bị bỏ sót hoặc sai lệch (thường là các động lực cốt lõi) cũng đủ khiến hệ thống thất bại hoàn toàn. Lỗi này không thể khắc phục đơn thuần bằng cách thêm dữ liệu huấn luyện.
 - **Các nghiên cứu tác nhân khác**:
   - *MemoHarness*: Khung tối ưu hóa lớp điều khiển bên ngoài (harness) của tác nhân LLM bằng cách tự học hỏi từ các lần thực thi trước đó và lưu trữ vào ngân hàng kinh nghiệm.

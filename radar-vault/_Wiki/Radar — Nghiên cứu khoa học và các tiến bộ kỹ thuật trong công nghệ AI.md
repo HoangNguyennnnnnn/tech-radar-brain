@@ -19,8 +19,8 @@ updated: '2026-07-18'
 ## Điểm chính
 
 - Anthropic công bố nghiên cứu lập bản đồ cách mô hình Claude thể hiện các "giá trị" khác nhau tùy thuộc vào ngôn ngữ sử dụng (như tiếng Hindi hay tiếng Ả Rập).
-- Thử thách [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] Nemotron trên Kaggle thu hút hơn 5.000 người tham gia để tìm kiếm các [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI|kỹ thuật tối ưu hóa]] độ chính xác suy luận của AI từ cùng một mô hình mở.
-- Các nghiên cứu mới giới thiệu các khung tối ưu hóa hiệu năng AI bao gồm: GRASP (Agentic RAG), FlashTrie (tăng tốc GPU cho tìm kiếm), và ABot-AgentOS (hệ điều hành robot).
+- Thử thách NVIDIA Nemotron trên Kaggle thu hút hơn 5.000 người tham gia để tìm kiếm các kỹ thuật tối ưu hóa độ chính xác suy luận của AI từ cùng một mô hình mở.
+- Các nghiên cứu mới giới thiệu các khung [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|tối ưu hóa hiệu năng AI]] bao gồm: GRASP (Agentic RAG), FlashTrie (tăng tốc GPU cho tìm kiếm), và ABot-AgentOS (hệ điều hành robot).
 - Các giải pháp bảo vệ quyền riêng tư và an toàn thông tin mới được đề xuất như CloakDiff (chống quét ảnh của VLM) và AgentAbstain (đánh giá khả năng tự dừng hoạt động của AI Agent).
 
 ## Chi tiết

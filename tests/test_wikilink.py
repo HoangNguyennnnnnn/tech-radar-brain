@@ -95,3 +95,43 @@ def test_run_dryrun_then_apply(tmp_path: Path):
     assert "[[GraphRAG]]" not in body_before                # DRY-RUN không ghi
     wikilink.run(tmp_path, "Ghi chú", apply=True)
     assert "[[GraphRAG]]" in (tmp_path / "_Wiki" / "Ghi chú.md").read_text(encoding="utf-8")
+
+
+def test_gate_blocks_low_context_score(tmp_path: Path, monkeypatch):
+    """gate: alias khớp chuỗi NHƯNG ngữ cảnh lệch (cosine thấp) → KHÔNG link (chống link bừa
+    kiểu 'tiện ích' trong bài toán Markov → trang Công cụ lập trình)."""
+    _page(tmp_path, "GraphRAG", summary="Đồ thị RAG")
+    idx = wikilink.build_alias_index(tmp_path)
+    monkeypatch.setattr(wikilink, "_ctx_score", lambda ctx, tgt, prof: 0.15)
+    res = wikilink.link_pass("Tôi đang học GraphRAG hôm nay.", idx, gate=0.45)
+    assert "[[" not in res.new_text and not res.linked
+
+
+def test_gate_allows_high_context_score(tmp_path: Path, monkeypatch):
+    _page(tmp_path, "GraphRAG", summary="Đồ thị RAG")
+    idx = wikilink.build_alias_index(tmp_path)
+    monkeypatch.setattr(wikilink, "_ctx_score", lambda ctx, tgt, prof: 0.80)
+    res = wikilink.link_pass("Tôi đang học GraphRAG hôm nay.", idx, gate=0.45)
+    assert "[[GraphRAG]]" in res.new_text
+
+
+def test_gate_offline_means_no_link(tmp_path: Path, monkeypatch):
+    """Không chấm được điểm (offline/mất model) → precision-first: KHÔNG link, không đoán mò."""
+    _page(tmp_path, "GraphRAG", summary="Đồ thị RAG")
+    idx = wikilink.build_alias_index(tmp_path)
+    monkeypatch.setattr(wikilink, "_ctx_score", lambda ctx, tgt, prof: None)
+    res = wikilink.link_pass("Tôi đang học GraphRAG hôm nay.", idx, gate=0.45)
+    assert "[[" not in res.new_text
+
+
+def test_no_gate_keeps_t0_behaviour(tmp_path: Path, monkeypatch):
+    """gate=None (mặc định, vault cá nhân) → T0 vẫn auto-link như cũ, không gọi chấm điểm."""
+    _page(tmp_path, "GraphRAG", summary="Đồ thị RAG")
+    idx = wikilink.build_alias_index(tmp_path)
+
+    def boom(*a):
+        raise AssertionError("không được gọi _ctx_score khi gate=None")
+
+    monkeypatch.setattr(wikilink, "_ctx_score", boom)
+    res = wikilink.link_pass("Tôi đang học GraphRAG hôm nay.", idx)
+    assert "[[GraphRAG]]" in res.new_text

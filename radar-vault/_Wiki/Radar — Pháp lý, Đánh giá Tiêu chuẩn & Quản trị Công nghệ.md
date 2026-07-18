@@ -21,7 +21,7 @@ updated: '2026-07-14'
 
 - Hệ điều hành Windows 11 tròn 5 tuổi, để lại nhiều bài học cho Microsoft về việc áp đặt giao diện người dùng và yêu cầu phần cứng khắt khe.
 - Cảnh sát London (Metropolitan Police) triển khai camera nhận dạng khuôn mặt trực tiếp (LFR) tại West End và Soho bất chấp sự phản đối của các nhóm dân quyền.
-- Cơ quan Quản lý Cạnh tranh và Thị trường Anh (CMA) công bố hàng loạt khiếu nại của các đối thủ (như Google, Mozilla) cáo buộc Microsoft [[Radar — Pháp lý, Độc quyền & Chủ quyền số|độc quyền]] hệ sinh thái phần mềm.
+- Cơ quan Quản lý Cạnh tranh và Thị trường Anh (CMA) công bố hàng loạt khiếu nại của các đối thủ (như Google, Mozilla) cáo buộc Microsoft độc quyền hệ sinh thái phần mềm.
 - Nghiên cứu chỉ ra các bài kiểm tra (benchmark) pháp lý AI hiện tại không phản ánh đúng thực tế do sử dụng dữ liệu đầu vào đã được các chuyên gia chuẩn hóa.
 - Một ki-ốt McDonald's tại Anh gặp sự cố hiển thị màn hình BIOS với ngày hệ thống bị lùi về năm 2009.
 - Lần đầu tiên xây dựng mạng lưới đồng xuất hiện thuật toán quy mô lớn dựa trên toàn văn các bài báo khoa học NLP để đánh giá tầm ảnh hưởng học thuật.

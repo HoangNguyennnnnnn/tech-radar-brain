@@ -6,16 +6,24 @@ Dùng cho auto-link (Phase 2). `fastembed` import lười để base install g�
 from __future__ import annotations
 
 import math
+import os
 from functools import lru_cache
+from pathlib import Path
 
 from .config import get_settings
+
+# Cache model GHIM vào repo (.fastembed_cache/, đã gitignore) — KHÔNG để fastembed rơi về
+# %TEMP%: Windows dọn temp xoá model.onnx → cả tầng ngữ nghĩa (T1/dedupe/evolve/cosine)
+# degrade ÂM THẦM vì mọi caller đều except-pass. FASTEMBED_CACHE_PATH đặt trước vẫn thắng.
+_CACHE_DIR = Path(__file__).resolve().parent.parent.parent / ".fastembed_cache"
 
 
 @lru_cache
 def _model(name: str):
     from fastembed import TextEmbedding  # lazy import — cần `uv sync --extra ai`
 
-    return TextEmbedding(model_name=name)
+    cache = os.environ.get("FASTEMBED_CACHE_PATH") or str(_CACHE_DIR)
+    return TextEmbedding(model_name=name, cache_dir=cache)
 
 
 def embed(texts: list[str], *, model: str | None = None) -> list[list[float]]:

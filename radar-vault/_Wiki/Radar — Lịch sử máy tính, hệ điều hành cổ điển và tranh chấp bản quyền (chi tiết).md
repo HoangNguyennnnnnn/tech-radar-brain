@@ -1,13 +1,9 @@
 ---
-source_count: 5
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
 updated: 2026-07-07
+status: draft
+source_count: 5
 ---
 
 # Lịch sử máy tính, hệ điều hành cổ điển và tranh chấp bản quyền — Chi tiết
@@ -18,7 +14,7 @@ updated: 2026-07-07
 
 - **Tưởng niệm David Potter**: David Potter, nhà tiên phong sinh ra tại Nam Phi của ngành công nghiệp công nghệ Anh, đã qua đời vào ngày 28/6 ở tuổi 82. Ông là người sáng lập Psion, công ty nổi tiếng với các dòng máy tính bỏ túi mang tính biểu tượng từ thập niên 1980 đến 2000, đồng thời là nhà cung cấp phần mềm cho các dòng máy tính sơ khai của Sinclair như ZX80, ZX81 và ZX Spectrum.
 - **Công bố mã nguồn hệ điều hành bảo mật cổ KSOS**: Lần đầu tiên, mã nguồn của hệ điều hành KSOS (Kernelized Secure Operating System) phát triển từ cuối thập niên 1970 và 1980 dưới sự tài trợ của Bộ Quốc phòng Mỹ đã được công bố công khai trong kho lưu trữ của Hiệp hội Di sản Unix (TUHS). KSOS được thiết kế để chạy trên các máy tính mini lớn, tương thích với Unix nhưng được viết bằng ngôn ngữ Modula an toàn kiểu dữ liệu (type-safe) thay vì C, cho phép xác minh chính thức (formal verification) để đạt độ bảo mật cực cao.
-- **Vụ kiện UNIX kéo dài hai thập kỷ**: Vụ tranh chấp pháp lý cổ xưa về quyền sở hữu UNIX và Linux giữa IBM và Xinuos (công ty mua lại phần mềm của SCO) đã quay trở lại tòa án với một phiên điều trần vào ngày 22/6. Vụ kiện bắt nguồn từ năm 2003 khi SCO kiện IBM vi phạm [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] liên quan đến dự án "Project Monterey" nhằm tạo ra một phiên bản UNIX thống nhất cho chip x86, trước khi IBM từ bỏ dự án để tập trung vào Linux.
+- **Vụ kiện UNIX kéo dài hai thập kỷ**: Vụ tranh chấp pháp lý cổ xưa về quyền sở hữu UNIX và Linux giữa IBM và Xinuos (công ty mua lại phần mềm của SCO) đã quay trở lại tòa án với một phiên điều trần vào ngày 22/6. Vụ kiện bắt nguồn từ năm 2003 khi SCO kiện IBM vi phạm thỏa thuận liên quan đến dự án "Project Monterey" nhằm tạo ra một phiên bản UNIX thống nhất cho chip x86, trước khi IBM từ bỏ dự án để tập trung vào Linux.
 - **Tiến bộ của trình giả lập DEC Alpha**: Bản fork mới của trình giả lập es40 (AXPBox) dành cho kiến trúc DEC Alpha đã bổ sung nhiều tính năng quan trọng, bao gồm tăng tốc độ xử lý thông qua trình biên dịch JIT, hỗ trợ đồ họa S3 từ MAME và hỗ trợ ARC. Nhờ đó, trình giả lập này hiện có thể chạy mượt mà hệ điều hành Windows 2000 và OpenVMS phiên bản đồ họa mà không cần thông qua cơ chế X11 tunneling.
 
 ---

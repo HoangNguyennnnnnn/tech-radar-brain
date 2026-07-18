@@ -1437,5 +1437,5 @@
 ## [2026-07-18] evolve | Radar — Kỷ niệm và Phát triển cộng đồng lập trình
 → nối Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng (chi tiết), Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết), Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)
 
-## [2026-07-18] link | 421 link / 237 trang
-→ cascade T0/T1 · 132 gray
+## [2026-07-18] link | 138 link / 116 trang
+→ cascade T0/T1 · 12 gray

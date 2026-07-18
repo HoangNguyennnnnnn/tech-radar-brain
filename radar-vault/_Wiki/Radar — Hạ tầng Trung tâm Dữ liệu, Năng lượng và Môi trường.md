@@ -17,7 +17,7 @@ updated: '2026-07-07'
 ## Điểm chính
 
 - Startup Ampera (Mỹ) ra mắt mô hình lò phản ứng hạt nhân vi mô in 3D đầu tiên sử dụng lõi silicon carbide và nhiên liệu thorium nhằm cung cấp năng lượng sạch cho các trung tâm dữ liệu.
-- Samsung Heavy Industries đặt mục tiêu vận hành trung tâm dữ liệu nổi (FDC) công suất 50 MW đầu tiên vào quý 2 năm 2028, sử dụng nước biển để [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent|làm mát]].
+- Samsung Heavy Industries đặt mục tiêu vận hành trung tâm dữ liệu nổi (FDC) công suất 50 MW đầu tiên vào quý 2 năm 2028, sử dụng nước biển để làm mát.
 - Nghiên cứu từ Phòng thí nghiệm Quốc gia Oak Ridge (ORNL), Cleveland Clinic và IBM đề xuất sử dụng máy tính lượng tử (QPU) và AI để giải quyết bài toán sản xuất hàng loạt nhiên liệu tritium cho phản ứng hạt nhân hợp hạch.
 
 ## Chi tiết

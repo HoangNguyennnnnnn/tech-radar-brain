@@ -20,7 +20,7 @@ updated: '2026-07-06'
 ## Điểm chính
 
 - Cloudflare đặt hạn chót đến ngày 15/09/2026 để tự động chặn các trình thu thập dữ liệu (crawler) "hỗn hợp" trên các trang web có quảng cáo.
-- Chính sách mới buộc các công ty AI phải tách biệt rõ ràng crawler dùng cho tìm kiếm truyền thống và crawler dùng để huấn luyện AI/[[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]].
+- Chính sách mới buộc các công ty AI phải tách biệt rõ ràng crawler dùng cho tìm kiếm truyền thống và crawler dùng để huấn luyện AI/tác nhân AI.
 - Thay đổi này sẽ áp dụng mặc định cho khách hàng mới, các trang web mới của khách hàng hiện tại và toàn bộ người dùng gói miễn phí của Cloudflare.
 - Cloudflare ngầm chỉ trích Google vì việc gộp chung quyền thu thập dữ liệu tìm kiếm và huấn luyện AI, khiến chủ sở hữu web khó từ chối AI mà không mất lưu lượng tìm kiếm.
 

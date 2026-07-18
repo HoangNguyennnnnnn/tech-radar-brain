@@ -22,7 +22,7 @@ updated: '2026-07-10'
 
 - Broadcom (thông qua các đơn vị CA và VMware) kiện hãng bảo hiểm Allstate vì từ chối kiểm toán bản quyền phần mềm sau khi Allstate quyết định ngừng gia hạn hợp đồng.
 - Lỗi hệ thống trên Windows 11 khiến tệp nhật ký tạm thời `CapabilityAccessManager.db-wal` tự động phình to lên tới 500 GB, làm cạn kiệt dung lượng ổ cứng.
-- Sự cố sập mạng kéo dài 12 giờ của nhà mạng Telstra (Úc) do lỗi phần mềm máy chủ thời gian, làm gián đoạn cuộc gọi khẩn cấp Triple Zero và hệ thống [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] công cộng.
+- Sự cố sập mạng kéo dài 12 giờ của nhà mạng Telstra (Úc) do lỗi phần mềm máy chủ thời gian, làm gián đoạn cuộc gọi khẩn cấp Triple Zero và hệ thống giao thông công cộng.
 - Chuỗi siêu thị Asda (Anh) tiêu tốn £1.22 tỷ cho dự án "Project Future" nhằm tách biệt hệ thống CNTT và chuyển đổi ERP khỏi tập đoàn mẹ Walmart.
 - Cơ quan quản lý Ofcom phạt Virgin Media £28 triệu vì cố tình cản trở, kéo dài thời gian và ngắt cuộc gọi của khách hàng muốn hủy dịch vụ.
 - Tranh cãi quanh khoản đầu tư £330 triệu của NHS Anh vào nền tảng dữ liệu của Palantir khi dữ liệu thực tế cho thấy số ca phẫu thuật giảm ở nhiều bệnh viện sau khi triển khai.

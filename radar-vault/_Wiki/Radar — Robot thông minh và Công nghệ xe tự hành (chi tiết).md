@@ -1,13 +1,9 @@
 ---
-source_count: 4
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-detail
 type: note
+tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
 updated: 2026-07-17
+status: draft
+source_count: 4
 ---
 
 # Robot thông minh và Công nghệ xe tự hành — Chi tiết
@@ -16,8 +12,8 @@ updated: 2026-07-17
 
 ## Tổng hợp đầy đủ
 
-- **Agility Robotics đối đầu Tesla**: Agility Robotics đã khai trương cơ sở huấn luyện [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính|robot nhân hình]] rộng 60.000 foot vuông tại Fremont, California, nằm ngay gần nhà máy sản xuất robot Optimus của Tesla. Khác với Tesla, robot Digit của Agility đã được thương mại hóa và mang lại doanh thu thực tế thông qua các hợp đồng trị giá 300 triệu USD với các khách hàng lớn như Amazon, GXO, Schaeffler và Toyota. Digit đã thực hiện di chuyển hơn 100.000 thùng hàng tại cơ sở logistics của GXO.
-- **Zoox thu hồi phần mềm do khói**: Zoox (thuộc sở hữu của Amazon) đã phát hành bản cập nhật phần mềm cho toàn bộ đội xe 105 chiếc sau khi một robotaxi của hãng gặp khó khăn trong việc điều hướng qua hiện trường vụ cháy đầy khói vào tháng 6. Sự cố không gây thương vong nhưng đã khiến Cục An toàn [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|Giao thông]] Đường cao tốc Quốc gia Mỹ (NHTSA) gửi thư cảnh báo các công ty xe tự hành không được cản trở lực lượng cứu hộ khẩn cấp.
+- **Agility Robotics đối đầu Tesla**: Agility Robotics đã khai trương cơ sở huấn luyện robot nhân hình rộng 60.000 foot vuông tại Fremont, California, nằm ngay gần nhà máy sản xuất robot Optimus của Tesla. Khác với Tesla, robot Digit của Agility đã được thương mại hóa và mang lại doanh thu thực tế thông qua các hợp đồng trị giá 300 triệu USD với các khách hàng lớn như Amazon, GXO, Schaeffler và Toyota. Digit đã thực hiện di chuyển hơn 100.000 thùng hàng tại cơ sở logistics của GXO.
+- **Zoox thu hồi phần mềm do khói**: Zoox (thuộc sở hữu của Amazon) đã phát hành bản cập nhật phần mềm cho toàn bộ đội xe 105 chiếc sau khi một robotaxi của hãng gặp khó khăn trong việc điều hướng qua hiện trường vụ cháy đầy khói vào tháng 6. Sự cố không gây thương vong nhưng đã khiến Cục An toàn Giao thông Đường cao tốc Quốc gia Mỹ (NHTSA) gửi thư cảnh báo các công ty xe tự hành không được cản trở lực lượng cứu hộ khẩn cấp.
 - **Hệ thống WorkDrive cho xe tự hành**: Nghiên cứu giới thiệu WorkDrive, một khung công việc xây dựng lập luận nhân quả dựa trên nhận thức thực tế (Chain-of-Causation) dành cho các mô hình thị giác-ngôn ngữ (VLM) của xe tự hành khi di chuyển qua các công trường xây dựng (nơi các vạch kẻ đường và biển báo thông thường bị thay đổi). Phương pháp này giúp giảm sai số dịch chuyển quỹ đạo (ADE) xuống 9% trên bộ dữ liệu ROADWork.
 - **Phát hiện làn đường 3D cho xe đua**: Nghiên cứu giới thiệu bộ dữ liệu mới gồm hơn 250.000 hình ảnh từ xe Lexus LC 500 chạy trên đường đua khép kín để giải quyết bài toán phát hiện làn đường 3D ở tốc độ cao. Bằng cách tích hợp dữ liệu đo lường quán tính (odometry) và dự đoán đồng thời từ nhiều camera, phương pháp này cho phép xử lý khung hình ở tốc độ gần 300Hz, cải thiện điểm F1 lên hơn 0.9 và giảm sai số tuyệt đối trung bình (MAE) gần xe hơn 30%.
 

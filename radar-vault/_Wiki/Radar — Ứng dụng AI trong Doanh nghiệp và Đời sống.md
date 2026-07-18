@@ -20,7 +20,7 @@ updated: '2026-07-13'
 
 - Notion đóng cửa dịch vụ Notion Mail do người dùng chuyển sang dùng AI đại diện (agent) để quản lý hộp thư thay vì mở ứng dụng.
 - OpenAI bổ nhiệm lãnh đạo mới tại Ấn Độ để mở rộng thị trường.
-- Lỗ hổng bảo mật trong Amazon Q cho phép kẻ tấn công thực thi [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] qua các tệp cấu hình Git.
+- Lỗ hổng bảo mật trong Amazon Q cho phép kẻ tấn công thực thi mã độc qua các tệp cấu hình Git.
 - ZTE ra mắt router AI Wi-Fi 7 và chiến lược "AI+Gaming" với dòng nubia Neo 5.
 - Báo cáo cho thấy nhân viên Mật vụ Mỹ sử dụng điện thoại cá nhân không bảo mật cho công việc do thiết bị chính phủ thiếu tính năng.
 

@@ -24,7 +24,7 @@ updated: '2026-07-16'
 - Giới thiệu bộ giải mã "misa77" có tốc độ giải nén nhanh gấp đôi LZ4 trên kiến trúc x86-64 nhờ tối ưu hóa rẽ nhánh, dù tốc độ nén chậm hơn.
 - Debian 12.15 chính thức ra mắt, đánh dấu sự kết thúc hỗ trợ chính thức cho kiến trúc x86 32-bit của hệ điều hành này.
 - Airbnb triển khai hệ thống "Proximity Features" giúp cá nhân hóa đề xuất cho người dùng mới hoặc chưa đăng nhập bằng cách gom cụm địa lý qua IP mà không vi phạm quyền riêng tư.
-- Các nghiên cứu học thuật đề xuất nhiều mô hình mới: "Mechanistic World Models" hướng tới [[Radar — AI trong Khảo cổ học và Khám phá Khoa học|khám phá khoa học]] tự trị; "Internet of Agentic Things" (IoAT) tối ưu hóa IoT vòng lặp kín; và "ReDiTT" dự báo chuỗi thời gian không đồng bộ.
+- Các nghiên cứu học thuật đề xuất nhiều mô hình mới: "Mechanistic World Models" hướng tới khám phá khoa học tự trị; "Internet of Agentic Things" (IoAT) tối ưu hóa IoT vòng lặp kín; và "ReDiTT" dự báo chuỗi thời gian không đồng bộ.
 
 ## Chi tiết
 

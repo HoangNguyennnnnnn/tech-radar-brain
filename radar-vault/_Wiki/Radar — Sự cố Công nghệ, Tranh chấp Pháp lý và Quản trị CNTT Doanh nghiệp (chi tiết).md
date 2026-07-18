@@ -1,13 +1,9 @@
 ---
-source_count: 9
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-detail
 type: note
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
 updated: 2026-07-09
+status: draft
+source_count: 9
 ---
 
 # Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp — Chi tiết
@@ -19,10 +15,10 @@ updated: 2026-07-09
 - **Vụ kiện Broadcom - Allstate**: CA và VMware (hai công ty con của Broadcom) đã đệ đơn kiện Allstate Insurance. Allstate cáo buộc Broadcom tiến hành 4 cuộc kiểm toán dồn dập mang tính chất "trả đũa" sau khi hãng bảo hiểm này thông báo không có ý định gia hạn hợp đồng sử dụng phần mềm của CA và VMware.
 - **Lỗi phình dung lượng Windows 11**: Microsoft phát hành bản vá thử nghiệm KB5095093 để khắc phục lỗi liên quan đến tệp `CapabilityAccessManager.db-wal` (tệp nhật ký ghi trước của trình quản lý quyền truy cập ứng dụng). Tệp này thông thường chỉ nặng vài megabyte nhưng do lỗi đã tự động tăng kích thước lên tới hàng trăm gigabyte (có trường hợp đạt 500 GB), được ẩn dưới dạng tệp hệ thống khiến người dùng khó phát hiện.
 - **Sự cố mạng Telstra tại Úc**: Lỗi phần mềm tại các máy chủ đồng bộ thời gian ở trung tâm dữ liệu Sydney và Melbourne đã gây ra sự cố mất kết nối diện rộng. Sự cố khiến các cuộc gọi đến đầu số khẩn cấp Triple Zero không thể kết nối, buộc Telstra phải thực hiện 395 cuộc kiểm tra phúc lợi khẩn cấp cho những người cố gắng liên lạc cứu hộ.
-- **Dự án Project Future của Asda**: Sau khi được Bellis Finco mua lại từ Walmart vào năm 2021, Asda phải thực hiện lộ trình tách rời hệ thống [[Radar — Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp|CNTT]] dùng chung với Walmart sang hệ thống ERP SAP độc lập dưới dạng SaaS. Báo cáo tài chính năm 2025 xác nhận tổng chi phí tiền mặt lũy kế cho dự án này đã chạm mốc £1.224 tỷ, dấy lên nhiều câu hỏi về việc vượt ngân sách và chậm trễ tiến độ.
+- **Dự án Project Future của Asda**: Sau khi được Bellis Finco mua lại từ Walmart vào năm 2021, Asda phải thực hiện lộ trình tách rời hệ thống CNTT dùng chung với Walmart sang hệ thống ERP SAP độc lập dưới dạng SaaS. Báo cáo tài chính năm 2025 xác nhận tổng chi phí tiền mặt lũy kế cho dự án này đã chạm mốc £1.224 tỷ, dấy lên nhiều câu hỏi về việc vượt ngân sách và chậm trễ tiến độ.
 - **Án phạt của Virgin Media**: Ofcom áp mức phạt kỷ lục £28 triệu (đã giảm 30% do công ty hợp tác khắc phục) sau khi phát hiện Virgin Media áp dụng các chính sách hoa hồng khuyến khích nhân viên cố tình cản trở khách hàng hủy hợp đồng bằng cách cúp máy giữa chừng, chuyển máy lòng vòng hoặc bắt khách hàng chờ vô thời hạn.
 - **Tranh cãi Palantir tại NHS**: Tổ chức vận động Foxglove đã gửi thư yêu cầu Bộ trưởng Y tế Anh làm rõ các số liệu thống kê được sử dụng để biện hộ cho hợp đồng £330 triệu ký với Palantir. Yêu cầu tự do thông tin (FOI) tiết lộ gần 1/3 số bệnh viện thuộc NHS sử dụng nền tảng dữ liệu FDP của Palantir thực tế lại thực hiện ít ca phẫu thuật hơn so với trước khi hệ thống đi vào hoạt động.
-- **[[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp|Xu hướng mã nguồn mở]] tại Đức**: Bang Mecklenburg-Vorpommern hợp tác với bang Schleswig-Holstein để chuyển đổi hệ thống làm việc của công chức sang Nextcloud (thay thế Microsoft SharePoint) và OpenProject nhằm hướng tới chủ quyền kỹ thuật số, dự kiến mở rộng quy mô lên hơn 50.000 nhân viên công vụ.
+- **Xu hướng mã nguồn mở tại Đức**: Bang Mecklenburg-Vorpommern hợp tác với bang Schleswig-Holstein để chuyển đổi hệ thống làm việc của công chức sang Nextcloud (thay thế Microsoft SharePoint) và OpenProject nhằm hướng tới chủ quyền kỹ thuật số, dự kiến mở rộng quy mô lên hơn 50.000 nhân viên công vụ.
 
 ## Nguồn (9)
 - [[2026-07-09_radar_Allstate_Insurance_quits_Broad|Allstate Insurance quits Broadcom, alleges vengeful license audit on the way out]] · [link](https://www.theregister.com/virtualization/2026/07/08/allstate-insurance-quits-broadcom-alleges-vengeful-license-audit-on-the-way-out/5268155) · 📅 Wed, 08 Jul 2026 19:28:49 +0200

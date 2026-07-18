@@ -358,6 +358,12 @@ _CLUSTER_LABELS = {
 _PROSE_KEYS = ("points", "detail")
 # Hậu tố tên trang chi tiết: 'Radar — X' (tóm tắt) ↔ 'Radar — X (chi tiết)' (bản đầy đủ).
 _DETAIL_SUFFIX = " (chi tiết)"
+# Cổng ngữ nghĩa cho auto-wikilink radar: cosine(ngữ cảnh ↔ tiêu đề trang đích) phải ≥ mức
+# này mới link — alias radar là cụm ĐA NGHĨA ('tiện ích', 'giao thông'…) nên khớp chuỗi thuần
+# link bừa; không đạt/offline → KHÔNG link (precision-first). Hiệu chỉnh 2026-07-18 trên
+# phân bố thật 530 ứng viên (median 0.44, p75 0.52): 0.50 giữ ~31% link sạch, cắt dải
+# lẫn-lộn 0.40–0.50 (vd 'sách ML→trang NVIDIA' 0.25, 'SpaceX→trang ANM' 0.20 đều chết).
+_LINK_GATE = 0.50
 
 
 def _parse_clusters(text: str, n_articles: int) -> list[dict]:
@@ -984,7 +990,9 @@ def synthesize_notes(
             from . import wikilink
 
             backfill_aliases(vault)           # trang cũ chưa có alias → suy từ tiêu đề
-            wikilinks = wikilink.run(vault, apply=True, review=False)["links"]
+            wikilinks = wikilink.run(
+                vault, apply=True, review=False, gate=_LINK_GATE,
+            )["links"]
         except Exception as e:  # noqa: BLE001 — thiếu dep/model → bỏ qua, không chặn notes
             logger.warning(f"radar autolink bỏ qua ({e})")
     return {

@@ -16,7 +16,7 @@ updated: 2026-07-02
 
 ## Tổng hợp đầy đủ
 
-- Nghiên cứu thực hiện một cuộc khảo sát toàn diện và xây dựng bộ benchmark đối chứng cho bài toán tối ưu hóa chung dạng sóng OFDM và cấu hình RIS (Joint OFDM-RIS) trong mạng 6G – một bài toán quy hoạch phi tuyến tính số nguyên hỗn hợp (MINLP) cực kỳ phức tạp nhằm tối đa hóa tốc độ truyền dẫn, hiệu suất năng lượng và đảm bảo tính [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|công bằng]].
+- Nghiên cứu thực hiện một cuộc khảo sát toàn diện và xây dựng bộ benchmark đối chứng cho bài toán tối ưu hóa chung dạng sóng OFDM và cấu hình RIS (Joint OFDM-RIS) trong mạng 6G – một bài toán quy hoạch phi tuyến tính số nguyên hỗn hợp (MINLP) cực kỳ phức tạp nhằm tối đa hóa tốc độ truyền dẫn, hiệu suất năng lượng và đảm bảo tính công bằng.
 - Qua việc phân tích 78 công trình nghiên cứu xuất bản từ năm 2021 đến 2026, nhóm tác giả phân loại các giải pháp thành 4 paradigm chính:
   - **Paradigm I:** Nới lỏng lồi dựa trên mô hình (model-based convex relaxation).
   - **Paradigm II:** Tìm kiếm heuristic và metaheuristic.

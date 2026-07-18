@@ -20,7 +20,7 @@ updated: '2026-07-15'
 
 - Apple chính thức phát hành bản thử nghiệm công khai (public beta) của iOS 27, đưa trợ lý Siri tích hợp AI thế hệ mới đến với hàng triệu người dùng toàn cầu.
 - Người sáng lập Hinge, Justin McLeod, huy động được 18 triệu USD để xây dựng Overtone - một dịch vụ hẹn hò tập trung vào âm thanh và giọng nói được hỗ trợ bởi AI.
-- Spotify ra mắt tính năng trợ lý [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông|âm nhạc]] tương tác giống ChatGPT (bản beta) cho người dùng Premium tại Mỹ, Ireland và Thụy Điển.
+- Spotify ra mắt tính năng trợ lý âm nhạc tương tác giống ChatGPT (bản beta) cho người dùng Premium tại Mỹ, Ireland và Thụy Điển.
 
 ## Chi tiết
 

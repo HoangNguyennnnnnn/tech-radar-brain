@@ -22,7 +22,7 @@ updated: '2026-07-01'
 - EquiLibre Technologies, startup do nhóm cựu nghiên cứu viên DeepMind thành lập, đạt định giá 500 triệu USD nhờ ứng dụng AI chơi poker vào giao dịch chứng khoán.
 - Google ra mắt Nano Banana 2 Lite, mô hình tạo ảnh Gemini siêu nhanh (4 giây/ảnh) với chi phí cực rẻ chỉ 0,034 USD cho 1.000 ảnh.
 - Meta công bố Brain2Qwerty (B2Q v2), hệ thống giao diện não - máy tính (BCI) không xâm lấn đạt độ chính xác dịch từ tín hiệu não sang văn bản trung bình 61%.
-- AWS thành lập tổ chức kỹ sư triển khai thực địa (FDE) quy mô 1 tỷ USD để hỗ trợ các doanh nghiệp tích hợp trực tiếp các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]].
+- AWS thành lập tổ chức kỹ sư triển khai thực địa (FDE) quy mô 1 tỷ USD để hỗ trợ các doanh nghiệp tích hợp trực tiếp các tác nhân AI.
 - Proton nâng cấp chatbot bảo mật Lumo lên phiên bản 2.0, bổ sung khả năng nhận diện/tạo ảnh và chế độ "suy nghĩ" (thinking mode).
 
 ## Chi tiết

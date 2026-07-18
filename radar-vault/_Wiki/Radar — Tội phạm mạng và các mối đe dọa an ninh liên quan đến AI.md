@@ -19,8 +19,8 @@ updated: '2026-07-18'
 
 ## Điểm chính
 
-- Angelo Martino, một chuyên gia đàm phán [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] tống tiền ([[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng|ransomware]]) tại Mỹ, bị kết án hơn 5 năm tù vì thông đồng với tin tặc tấn công các công ty Mỹ.
-- Martino cùng hai đồng phạm (Kevin Martin và Ryan Goldberg) đã triển khai mã độc tống tiền BlackCat trong suốt năm 2023, chiếm đoạt hàng triệu USD.
+- Angelo Martino, một chuyên gia đàm phán mã độc tống tiền (ransomware) tại Mỹ, bị kết án hơn 5 năm tù vì thông đồng với tin tặc tấn công các công ty Mỹ.
+- Martino cùng hai đồng phạm (Kevin Martin và Ryan Goldberg) đã triển khai [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] tống tiền BlackCat trong suốt năm 2023, chiếm đoạt hàng triệu USD.
 - Chính phủ Mỹ đã tịch thu hơn 10 triệu USD tài sản mã hóa và hiện vật (bao gồm xe bán đồ ăn và thuyền đánh cá hạng sang) từ Martino.
 - Báo cáo mới từ CASP cảnh báo về cách thức nhóm khủng bố Boko Haram đang khai thác các mô hình AI tiên tiến (frontier AI).
 

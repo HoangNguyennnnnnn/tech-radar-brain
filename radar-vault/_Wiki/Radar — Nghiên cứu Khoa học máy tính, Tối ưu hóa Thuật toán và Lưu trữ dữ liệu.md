@@ -22,8 +22,8 @@ updated: '2026-07-18'
 
 - Western Digital nhận định lưu trữ dữ liệu (data storage) đang trở thành rào cản lớn nhất của AI thay vì năng lực tính toán (compute).
 - Giao thức Media Over QUIC (MoQ) nổi lên như giải pháp trung gian tối ưu giữa WebRTC và DASH cho truyền tải video thời gian thực quy mô lớn.
-- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|Nvidia]] thúc đẩy hệ sinh thái dữ liệu mở và dữ liệu tổng hợp (synthetic data) thông qua dòng mô hình Nemotron và tối ưu hóa Presto trên kiến trúc GB200 NVL72.
-- Các [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl|nghiên cứu thuật toán]] mới giúp tối ưu hóa hiệu năng AI: EISAM cải thiện khả năng tổng quát hóa, FourTune nén mô hình khuếch tán xuống 4-bit, NegROI tối ưu phân tách hình ảnh 3D, và KOAL hỗ trợ chẩn đoán ung thư tuyến tiền liệt.
+- Nvidia thúc đẩy hệ sinh thái dữ liệu mở và dữ liệu tổng hợp (synthetic data) thông qua dòng mô hình Nemotron và tối ưu hóa Presto trên kiến trúc GB200 NVL72.
+- Các nghiên cứu thuật toán mới giúp [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|tối ưu hóa hiệu năng AI]]: EISAM cải thiện khả năng tổng quát hóa, FourTune nén mô hình khuếch tán xuống 4-bit, NegROI tối ưu phân tách hình ảnh 3D, và KOAL hỗ trợ chẩn đoán ung thư tuyến tiền liệt.
 
 ## Chi tiết
 

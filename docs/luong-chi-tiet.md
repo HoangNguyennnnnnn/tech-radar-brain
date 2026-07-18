@@ -167,7 +167,7 @@ flowchart LR
 
 - **Vault riêng** `radar-vault/` (vòng đời khác vault cá nhân).
 - **Hàm:** `radar.crawl` (0 LLM, `_is_relevant` lọc AI/IT) → `radar.enrich` → `radar.synthesize_notes` (Gemini `task=cheap`, gom ≤60 tin/lô) → 2 lớp note; chủ đề tái xuất khớp cosine → tích hợp union zero-loss (không mất fact).
-- **Wikilink từ khoá (0 LLM):** LLM trả `TỪ KHOÁ` mỗi chủ đề → frontmatter `aliases` note tóm tắt (merge giữ cũ vì note bị rewrite); trang cũ chưa có → `backfill_aliases` suy từ tiêu đề (tên riêng Latin `_brandish` + cụm tách dấu câu, df-filter 2 mức: tên riêng 25% / cụm Việt thuần ~8% chống từ-vựng-chung) → `wikilink.run(apply=True, review=False)` nối mention → trang chủ đề ("NVIDIA" → trang NVIDIA), gray bỏ không spam review.
+- **Wikilink từ khoá (0 LLM):** LLM trả `TỪ KHOÁ` mỗi chủ đề → frontmatter `aliases` note tóm tắt (merge giữ cũ vì note bị rewrite); trang cũ chưa có → `backfill_aliases` suy từ tiêu đề (tên riêng Latin `_brandish` + cụm tách dấu câu, df-filter 2 mức: tên riêng 25% / cụm Việt thuần ~8% chống từ-vựng-chung) → `wikilink.run(apply=True, review=False, gate=_LINK_GATE)` nối mention → trang chủ đề ("NVIDIA" → trang NVIDIA). **`gate` = cổng ngữ nghĩa BẮT BUỘC:** alias radar là cụm đa nghĩa ("tiện ích", "giao thông"…) nên MỌI link phải đạt cosine (ngữ cảnh quanh mention ↔ tiêu đề trang đích); không đạt hoặc offline/mất model → KHÔNG link (precision-first, không đoán mò). Gray bỏ, không spam review.
 - CLI: `sb radar crawl|enrich|notes|terms|dedupe|autolink`.
 
 ---

@@ -21,7 +21,7 @@ updated: '2026-07-03'
 - Bang Virginia (Mỹ) ban hành lệnh cấm bán dữ liệu định vị địa lý của người dùng.
 - Bộ An ninh Nội địa Mỹ (DHS) điều tra vụ rò rỉ dữ liệu nghiêm trọng trên mạng lưới chia sẻ thông tin tình báo HSIN xảy ra vào cuối tháng 5 và đầu tháng 6.
 - Lỗi bảo mật trên Linux từ phiên bản 6.9 khiến tính năng LUKS suspend ngừng xóa khóa mã hóa đĩa khỏi bộ nhớ RAM.
-- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] giới thiệu giải pháp Confidential Computing (CC) bảo vệ dữ liệu AI trong quá trình suy luận mà không làm giảm hiệu năng.
+- NVIDIA giới thiệu giải pháp Confidential Computing (CC) bảo vệ dữ liệu AI trong quá trình suy luận mà không làm giảm hiệu năng.
 
 ## Chi tiết
 

@@ -20,9 +20,9 @@ updated: '2026-07-18'
 ## Điểm chính
 
 - Together AI gọi vốn thành công 800 triệu USD vòng Series C, nâng định giá lên 8,3 tỷ USD.
-- Vòng gọi vốn của Together AI do Aramco Ventures dẫn đầu, có sự tham gia của [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|Nvidia]], Vista Equity Partners, General Catalyst, v.v.
+- Vòng gọi vốn của Together AI do Aramco Ventures dẫn đầu, có sự tham gia của Nvidia, Vista Equity Partners, General Catalyst, v.v.
 - Together AI đạt doanh thu đặt trước (annual bookings) hơn 1,15 tỷ USD trong quý gần nhất nhờ xu hướng chuyển sang mô hình mã nguồn mở.
-- Meta đang lên kế hoạch xây dựng mảng [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] hạ tầng đám mây để bán quyền truy cập vào năng lực tính toán AI (compute) và các mô hình của mình.
+- Meta đang lên kế hoạch xây dựng mảng kinh doanh hạ tầng đám mây để bán quyền truy cập vào năng lực tính toán AI (compute) và các mô hình của mình.
 - Xu hướng bán sỉ compute dư thừa từ các trung tâm dữ liệu lớn đang gia tăng, tương tự như [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] trước đó của SpaceX (qua xAI) với Anthropic.
 
 ## Chi tiết

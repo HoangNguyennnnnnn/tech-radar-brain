@@ -19,8 +19,8 @@ updated: '2026-07-18'
 
 ## Điểm chính
 
-- Humble Robotics bước ra khỏi giai đoạn thử nghiệm với khoản đầu tư 24 triệu USD để phát triển xe tải điện tự hành không cabin phục vụ [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính|vận tải]] hàng hóa.
-- RosettaSim ứng dụng cơ chế chú ý (attention) và sự nhất quán phân phối của LLM để mô phỏng dòng [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] dài hạn ổn định.
+- Humble Robotics bước ra khỏi giai đoạn thử nghiệm với khoản đầu tư 24 triệu USD để phát triển xe tải điện tự hành không cabin phục vụ vận tải hàng hóa.
+- RosettaSim ứng dụng cơ chế chú ý (attention) và sự nhất quán phân phối của LLM để mô phỏng dòng giao thông dài hạn ổn định.
 - TrafficAlign giới thiệu khung tự động căn chỉnh LLM với phân phối giao thông thực tế dựa trên video lái xe thực tế.
 - Các kịch bản giao thông do TrafficAlign tạo ra giúp phát hiện nhiều hơn 10,8% số vụ va chạm trên các mô hình lái xe tự động so với các phương pháp trước đây.
 

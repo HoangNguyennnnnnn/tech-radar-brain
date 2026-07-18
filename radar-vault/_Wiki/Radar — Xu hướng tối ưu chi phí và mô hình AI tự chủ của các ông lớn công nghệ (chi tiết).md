@@ -25,7 +25,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   Anthropic cũng đang chuyển dịch khách hàng doanh nghiệp từ hình thức trả phí theo đầu người sang tính phí theo lượng sử dụng thực tế.
 
 *   **Chiến lược tự chủ và hỗ trợ hệ sinh thái của Microsoft:**
-    *   Microsoft đã triển khai chiến lược tự chủ bằng cách sử dụng các mô hình MAI (mô hình nội bộ do hãng tự phát triển) để xử lý một tỷ lệ phần trăm nhất định các yêu cầu của người dùng trên [[Radar — Tin tức hệ sinh thái Microsoft và Apple (Windows 10, Bản quyền, Excel, Lập trình|Excel]] và Word, thay vì phụ thuộc hoàn toàn vào các đối tác bên thứ ba như OpenAI hay Anthropic.
+    *   Microsoft đã triển khai chiến lược tự chủ bằng cách sử dụng các mô hình MAI (mô hình nội bộ do hãng tự phát triển) để xử lý một tỷ lệ phần trăm nhất định các yêu cầu của người dùng trên Excel và Word, thay vì phụ thuộc hoàn toàn vào các đối tác bên thứ ba như OpenAI hay Anthropic.
     *   Trước đó, tại hội nghị Build, Microsoft cũng đã công bố 7 mô hình MAI mới, bao gồm cả tác tử lập trình và trình tạo ảnh.
     *   Để hỗ trợ hệ sinh thái này, Microsoft đã giới thiệu nền tảng Microsoft Foundry và dịch vụ Foundry Managed Compute. Đây là giải pháp cho phép các doanh nghiệp triển khai các mô hình trọng số mở (open-weight) từ Hugging Face chỉ bằng một cú nhấp chuột trên Azure, đi kèm các tiêu chuẩn bảo mật, quản trị và thanh toán đồng nhất của doanh nghiệp.
 

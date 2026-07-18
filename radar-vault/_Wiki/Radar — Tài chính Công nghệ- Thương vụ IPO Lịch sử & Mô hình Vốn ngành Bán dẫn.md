@@ -22,7 +22,7 @@ updated: '2026-07-13'
 
 - SK Hynix huy động thành công 26,5 tỷ USD trong đợt IPO tại Mỹ trên sàn Nasdaq, trở thành thương vụ IPO của doanh nghiệp nước ngoài lớn nhất lịch sử tài chính Mỹ.
 - Startup máy tính lượng tử Oratomic gọi vốn thành công 300 triệu USD vòng Series A để phát triển máy tính lượng tử thương mại chỉ cần 20.000 qubit nhờ công nghệ sửa lỗi bằng laser.
-- Mô hình tài chính tuần hoàn (circular financing) giữa [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|Nvidia]] và các nhà cung cấp đám mây chuyên dụng ([[Radar — Hạ tầng đám mây- Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu|Neoclouds]]) như CoreWeave và Nebius đang thu hút sự chú ý lớn khi các bên gánh khoản nợ khổng lồ để gom GPU.
+- Mô hình tài chính tuần hoàn (circular financing) giữa Nvidia và các nhà cung cấp đám mây chuyên dụng (Neoclouds) như CoreWeave và Nebius đang thu hút sự chú ý lớn khi các bên gánh khoản nợ khổng lồ để gom GPU.
 - Quỹ đầu tư Yosemite của Reed Jobs (con trai Steve Jobs) mở rộng quy mô lên 17 nhân sự, tập trung mạnh mẽ vào việc ứng dụng AI trong công nghệ sinh học và tìm kiếm phương pháp chữa trị ung thư.
 
 ## Chi tiết

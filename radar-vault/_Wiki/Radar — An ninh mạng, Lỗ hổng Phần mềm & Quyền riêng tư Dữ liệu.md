@@ -22,7 +22,7 @@ updated: '2026-07-15'
 - 25% nội dung dài trên mạng xã hội (đặc biệt là LinkedIn) được xác định là do AI tạo ra.
 - EU thất bại trong việc ngăn chặn "Chat Control" (quét tin nhắn cá nhân để tìm nội dung lạm dụng trẻ em).
 - Microsoft sửa lỗi zero-day "RoguePlanet" trong Defender; ngừng hỗ trợ OWA Light.
-- Accenture xác nhận [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|sự cố rò rỉ]] dữ liệu (35GB); Capita bị chính phủ Anh phạt 10 triệu bảng vì dự án lương hưu thất bại.
+- Accenture xác nhận sự cố rò rỉ dữ liệu (35GB); Capita bị chính phủ Anh phạt 10 triệu bảng vì dự án lương hưu thất bại.
 - Postgres được viết lại bằng Rust, đạt 100% kiểm thử tương thích.
 - Không có giây nhuận (leap second) vào cuối năm 2026.
 

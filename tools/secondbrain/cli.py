@@ -398,7 +398,8 @@ def radar_autolink(
 
     vault = get_settings().vault_path
     filled = radar.backfill_aliases(vault)
-    res = wikilink.run(vault, apply=apply, review=False)   # vault bot: gray bỏ, không spam review
+    # vault bot: gray bỏ (không spam review) + CỔNG ngữ nghĩa bắt buộc (alias đa nghĩa)
+    res = wikilink.run(vault, apply=apply, review=False, gate=radar._LINK_GATE)
     console.print(
         f"[green]✓ {filled} trang bổ sung alias[/] · {res['links']} link"
         f"{' (đã ghi)' if apply else ' (DRY-RUN — thêm --apply để ghi)'}"

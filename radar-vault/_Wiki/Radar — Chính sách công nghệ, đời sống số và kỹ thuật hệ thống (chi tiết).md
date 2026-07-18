@@ -1,13 +1,9 @@
 ---
-source_count: 15
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
 updated: 2026-07-14
+status: draft
+source_count: 15
 ---
 
 # Chính sách công nghệ, đời sống số và kỹ thuật hệ thống — Chi tiết
@@ -27,7 +23,7 @@ updated: 2026-07-14
 - **Các tin tức khác**:
     - *Đo độ trễ Linux (Bài 18)*: Thử nghiệm đo độ trễ đầu vào trên Linux giữa X11 và Wayland bằng thiết bị cảm biến ánh sáng tự chế kết nối USB.
     - *Thay đổi từ ngữ của Claude (Bài 36)*: Hướng dẫn sử dụng script MessageDisplay hook để thay thế các từ ngữ lặp đi lặp lại gây khó chịu của Claude (như "load-bearing", "honest take") bằng các từ vui nhộn khác.
-    - *NASA đổi tên lửa phóng (Bài 31)*: NASA chuyển nhiệm vụ SunRISE sang tên lửa Falcon Heavy của SpaceX sau khi tên lửa Vulcan Centaur của ULA bị đình chỉ phóng do [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|sự cố rò rỉ]] vòi phun động cơ đẩy.
+    - *NASA đổi tên lửa phóng (Bài 31)*: NASA chuyển nhiệm vụ SunRISE sang tên lửa Falcon Heavy của SpaceX sau khi tên lửa Vulcan Centaur của ULA bị đình chỉ phóng do sự cố rò rỉ vòi phun động cơ đẩy.
     - *Thử nghiệm của ISRO (Bài 39)*: Ấn Độ thử nghiệm thành công hệ thống định vị phao nổi và cơ chế tách dù cho mô-đun phi hành đoàn Gaganyaan, dù chưa công bố ngày phóng chính thức.
     - *Sự cố của Capita (Bài 40)*: Cổ phiếu Capita giảm 9% do sự cố triển khai hợp đồng lương hưu công chức Anh (CSPS) khiến nhiều thành viên không được trả lương, làm dấy lên tranh luận về việc chính phủ tự vận hành thay vì thuê ngoài.
     - *Thư viện mã nguồn mở*: Giới thiệu SupplyNetPy (Bài 52) - thư viện Python mô phỏng chuỗi cung ứng; và nghiên cứu mô hình Markov chain cho panel dữ liệu (Bài 59).

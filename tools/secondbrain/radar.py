@@ -350,7 +350,9 @@ liệu/tên riêng, KHÔNG đưa ý tưởng hay lời khuyên kinh doanh.
 _KINDS = {"thông tin", "xu hướng", "vấn đề", "nghiên cứu"}
 _EMPTY = {"", "—", "-", "–", "none", "n/a", "không", "không có"}
 _CLUSTER_LABELS = {
-    "BÀI": "articles", "LOẠI": "kind", "TỪ KHOÁ": "keywords",
+    "BÀI": "articles", "LOẠI": "kind",
+    # cả 2 chính tả — LLM hay tự "chuẩn hoá" KHOÁ → KHÓA dù prompt viết KHOÁ
+    "TỪ KHOÁ": "keywords", "TỪ KHÓA": "keywords",
     "ĐIỂM CHÍNH": "points", "CHI TIẾT": "detail",
 }
 _PROSE_KEYS = ("points", "detail")

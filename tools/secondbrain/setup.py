@@ -231,8 +231,9 @@ def run_wizard() -> None:
                     else "  [yellow]Cài không xong (thiếu winget?) — cài tay sau cũng được.[/]")
     if app_installed("obsidian") and typer.confirm("Mở bộ não trong Obsidian ngay?", default=True):
         try:
+            # AttributeError: os.startfile chỉ có trên Windows — nơi khác rơi về hướng dẫn tay
             os.startfile(obsidian_uri(repo / "vault"))  # noqa: S606 — mở app local theo URI
-        except OSError:
+        except (OSError, AttributeError):
             c.print("  [yellow]Chưa mở được — mở Obsidian rồi chọn thư mục vault/ là xong.[/]")
     c.print("")
 

@@ -456,6 +456,13 @@ def test_parse_clusters_extracts_keywords():
     assert c["keywords"] == ["AI Agent", "Prime Intellect", "Claude Code"]   # 'x' quá ngắn → bỏ
 
 
+def test_parse_clusters_accepts_khoa_spelling_variant():
+    """LLM hay tự đổi 'TỪ KHOÁ' → 'TỪ KHÓA' (chính tả khác) — parser phải nhận cả hai."""
+    text = _LLM_CLUSTERS_KW.replace("TỪ KHOÁ:", "TỪ KHÓA:")
+    c = radar._parse_clusters(text, 1)[0]
+    assert c["keywords"] == ["AI Agent", "Prime Intellect", "Claude Code"]
+
+
 def test_summary_note_writes_and_merges_aliases(tmp_path: Path):
     """keywords → frontmatter aliases; update sau GỘP alias cũ (note bị rewrite mỗi lần)."""
     import frontmatter

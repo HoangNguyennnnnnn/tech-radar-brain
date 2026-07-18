@@ -94,16 +94,18 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 > Antigravity): *"tổng hợp bài này vào não"*, *"tra trong não xem có gì về X"*. Agent tự đọc/viết
 > `_Wiki/`, bạn mở Obsidian xem graph + đọc trang.
 
-**MCP tools:** `read_brain` · `reflect_to_brain` · `save_learning` · `wiki_ingest` ·
-`wiki_query` · `wiki_save` · `wiki_lint` · `capture_from_url` · `list_notes`.
+**MCP tools (15):** `read_brain` · `reflect_to_brain` · `save_learning` · `list_notes` ·
+`wiki_ingest` · `wiki_query` · `wiki_ask` · `wiki_read` · `wiki_save` · `wiki_update` ·
+`wiki_supersede` · `wiki_lint` · `wiki_dream` · `capture_from_url` · `capture_file`.
 
 ---
 
 ## Hiệu quả & chi phí
 
-- **Search:** benchmark 146 trang thật → recall@1/@5 **100%**, latency **79ms** (embedding cache).
+- **Search:** vault thật 89 trang → recall@5 **100%** (self-test), latency **~172ms**; golden set paraphrase: recall@8 **90%**.
+- **Eval A/B:** compiled wiki **80%** vs naive RAG **20%** @k=8; nhiễu bản trùng → wiki miễn nhiễm ([eval/report.md](docs/eval/report.md)).
 - **Token:** chỉ `ingest` tốn LLM; ledger bỏ qua nguồn không đổi; embedding local $0.
-- Chi tiết: `uv run python scripts/bench_wiki_scale.py`.
+- Chi tiết: `sb wiki measure --report` · `uv run python scripts/bench_wiki_scale.py`.
 
 ## Tài liệu
 - 👉 **[docs/huong-dan-tong-quan.md](docs/huong-dan-tong-quan.md)** — **bắt đầu từ đây** nếu bạn mới: giải thích toàn bộ ứng dụng từ số 0 (làm gì, phương pháp, thiết kế hệ thống, cách dùng, thuật ngữ).
@@ -115,6 +117,6 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 
 ## Phát triển
 ```bash
-uv run pytest && uv run ruff check .    # 67 test xanh
+uv run pytest && uv run ruff check .    # 254 test xanh
 ```
 Stack: Python 3.11 · uv · Typer/Rich · python-frontmatter · litellm · fastembed · pytest/ruff.

@@ -60,15 +60,29 @@ flowchart LR
 1. Tải mã nguồn về máy (nút **Code → Download ZIP** trên GitHub, giải nén).
 2. Vào thư mục vừa giải nén, **double-click `CAI-DAT.bat`** (nằm ngay gốc thư mục).
    *(Đừng bấm file `.ps1` — Windows sẽ mở nó bằng Notepad chứ không chạy.)*
-3. Làm theo wizard: chọn AI (Gemini **miễn phí** hay bỏ qua), dán key nếu có. Nó tự cài mọi thứ + tạo shortcut **🧠 Bộ Não** trên desktop.
+3. Làm theo wizard: chọn AI (Gemini **miễn phí** hay bỏ qua), dán key nếu có. Nó tự cài mọi thứ — kể cả **Obsidian** (xem bản đồ kiến thức) và **Claude Desktop** (chat với bộ não) nếu bạn gật đầu — + tạo shortcut **🧠 Bộ Não**.
 
 > Chỉ đúng 1 việc tay này. Xong là dùng được mãi.
 
 ---
 
-## 5. Cách dùng ĐƠN GIẢN NHẤT — Control Panel
+## 5. Cách dùng — 2 app quen thuộc, wizard đã cài sẵn
 
-**Double-click shortcut 🧠 Bộ Não** trên desktop → mở ra bảng điều khiển trong trình duyệt với **3 nút**:
+### 💬 Nói chuyện với AI — Claude Desktop (cách chính)
+Wizard đã cài + kết nối **Claude Desktop** với bộ não. Mở Claude lên, nói chuyện bình thường:
+
+- *"Lưu link này vào bộ não: https://…"* → AI tự đọc & viết thành trang wiki
+- *"Trong bộ não có gì về A-MEM?"* → trả lời kèm 📎 nguồn từng ý
+- *"Tổng hợp tin AI tuần này"* → bản tin theo mẫu, trích nguồn
+
+Không cần nhớ lệnh gì — AI tự biết lúc nào tra bộ não, lúc nào lưu.
+
+### 🗺️ Xem bản đồ kiến thức — Obsidian
+Wizard đã cài **Obsidian** + mở sẵn bộ não. Bật **Graph view** (góc trái) → thấy mọi trang
+kiến thức nối nhau thành mạng; bấm chấm nào đọc trang đó. Xem thêm [plugin-setup.md](plugin-setup.md).
+
+### 🧠 Không muốn cài gì thêm? — Control Panel (dự phòng)
+Double-click shortcut **🧠 Bộ Não** → bảng điều khiển trong trình duyệt, **3 nút**:
 
 | Nút | Làm gì |
 |---|---|
@@ -76,13 +90,7 @@ flowchart LR
 | **💬 Hỏi** | Gõ câu hỏi → trả lời kèm 📎 nguồn. Tick "câu khó" cho câu đa-bước |
 | **📚 Xem** | Danh sách trang bộ não đã học + nút **💾 Sao lưu** |
 
-Không gõ lệnh, không terminal. Dưới cùng luôn hiện: *số trang · sức khoẻ · lần sao lưu gần nhất*.
-
-### Muốn nói chuyện thẳng với AI (tùy chọn)
-Wizard đã tự kết nối bộ não với **Claude Desktop / Cursor**. Cứ nói tự nhiên: *"Lưu link này vào vault…"*, *"Trong bộ não, A-MEM là gì?"* → AI tự tra + trả lời kèm nguồn.
-
-### Muốn xem bản đồ kiến thức đẹp (tùy chọn)
-Cài **Obsidian** (miễn phí) → mở thư mục `vault/` → bật **Graph view** thấy các trang nối nhau. Xem [plugin-setup.md](plugin-setup.md).
+Cả 3 cách đọc/ghi CÙNG một bộ não — dùng cách nào cũng được, đổi qua lại thoải mái.
 
 ---
 
@@ -104,5 +112,6 @@ Cài **Obsidian** (miễn phí) → mở thư mục `vault/` → bật **Graph v
 
 ---
 
-> **Tóm lại:** cài 1 lần (double-click `CAI-DAT.bat`) → mỗi ngày bấm shortcut **🧠 Bộ Não** → 3 nút:
-> Thêm / Hỏi / Xem. Không terminal, không lệnh. Kiến thức càng dùng càng "lãi". 🎯
+> **Tóm lại:** cài 1 lần (double-click `CAI-DAT.bat`) → mỗi ngày **chat với Claude Desktop**
+> ("trong bộ não có gì về X?") hoặc mở **Obsidian** xem bản đồ; không thích cài app thì bấm
+> shortcut **🧠 Bộ Não** dùng 3 nút. Không terminal, không lệnh. Kiến thức càng dùng càng "lãi". 🎯

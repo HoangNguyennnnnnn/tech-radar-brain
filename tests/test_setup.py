@@ -65,3 +65,24 @@ def test_client_config_paths_lists_known(tmp_path: Path):
     paths = setup.client_config_paths(home=tmp_path)
     names = {n for n, _ in paths}
     assert "Claude Desktop" in names and any("mcp" in str(p).lower() for _, p in paths)
+
+
+def test_app_installed_detects_exe(tmp_path: Path):
+    """Dò exe dưới %LOCALAPPDATA% (mock) — có file → True, không → False."""
+    assert setup.app_installed("obsidian", local_appdata=tmp_path) is False
+    exe = tmp_path / "Obsidian" / "Obsidian.exe"
+    exe.parent.mkdir(parents=True)
+    exe.write_bytes(b"")
+    assert setup.app_installed("obsidian", local_appdata=tmp_path) is True
+    assert setup.app_installed("claude", local_appdata=tmp_path) is False
+
+
+def test_obsidian_uri_encodes_path():
+    uri = setup.obsidian_uri(Path("C:/Users/x y/Second Brain/vault"))
+    assert uri.startswith("obsidian://open?path=")
+    assert " " not in uri and "%20" in uri            # space phải được encode
+
+
+def test_apps_registry_has_winget_ids():
+    for app, (wid, rels) in setup._APPS.items():
+        assert "." in wid and rels, app               # winget id dạng Nhà.Tên + ≥1 đường dò

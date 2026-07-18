@@ -103,6 +103,45 @@ def write_mcp_config(path: str | Path, snippet: dict) -> None:
     )
 
 
+# ── App dùng hằng ngày: Obsidian (xem) + Claude Desktop (chat) ────────────────
+
+_APPS: dict[str, tuple[str, list[str]]] = {
+    # app → (winget id, đường dẫn exe khả dĩ TƯƠNG ĐỐI so với %LOCALAPPDATA%)
+    "obsidian": ("Obsidian.Obsidian",
+                 ["Obsidian/Obsidian.exe", "Programs/obsidian/Obsidian.exe"]),
+    "claude": ("Anthropic.Claude",
+               ["AnthropicClaude/claude.exe", "Programs/Claude/Claude.exe"]),
+}
+
+
+def app_installed(app: str, local_appdata: str | Path | None = None) -> bool:
+    """App đã cài chưa (dò exe dưới %LOCALAPPDATA% — Electron per-user install)."""
+    base = Path(local_appdata or os.environ.get("LOCALAPPDATA", ""))
+    return any((base / rel).exists() for rel in _APPS[app][1])
+
+
+def obsidian_uri(vault: str | Path) -> str:
+    """URI obsidian://open — mở + ĐĂNG KÝ vault vào Obsidian (lần đầu)."""
+    from urllib.parse import quote
+
+    return "obsidian://open?path=" + quote(str(Path(vault).resolve()), safe="")
+
+
+def winget_install(app: str) -> bool:
+    """Cài app qua winget (best-effort, không văng exception)."""
+    import subprocess
+
+    try:
+        r = subprocess.run(
+            ["winget", "install", "-e", "--id", _APPS[app][0],
+             "--accept-package-agreements", "--accept-source-agreements"],
+            timeout=600,
+        )
+        return r.returncode == 0
+    except Exception:  # noqa: BLE001
+        return False
+
+
 # ── Desktop shortcut (Windows) ────────────────────────────────────────────────
 
 def shortcut_ps(desktop: str | Path, uv_path: str, repo: str | Path) -> str:
@@ -140,7 +179,7 @@ def run_wizard() -> None:
     c.print("\n[bold]🧠 Cài đặt Bộ Não Thứ Hai[/] — trả lời vài câu, mình lo phần còn lại.\n")
 
     # 1. Chọn AI
-    c.print("[bold]1/4 · Chọn AI trả lời câu hỏi:[/]")
+    c.print("[bold]1/5 · Chọn AI trả lời câu hỏi:[/]")
     c.print("  [1] Gemini (miễn phí, khuyên dùng)   [2] Ollama (chạy máy, offline)   "
             "[3] Bỏ qua (chỉ tìm kiếm)")
     choice = typer.prompt("Chọn 1/2/3", default="1").strip()
@@ -156,7 +195,7 @@ def run_wizard() -> None:
     c.print(f"[green]✓ Đã ghi cấu hình AI ({provider}).[/]\n")
 
     # 2. Model embedding (tìm kiếm ngữ nghĩa)
-    c.print("[bold]2/4 · Tải model tìm kiếm (1 lần, ~400MB):[/]")
+    c.print("[bold]2/5 · Tải model tìm kiếm (1 lần, ~400MB):[/]")
     if typer.confirm("Tải ngay?", default=True):
         import subprocess
 
@@ -166,7 +205,7 @@ def run_wizard() -> None:
         c.print("[green]✓ Xong model.[/]\n")
 
     # 3. Tự cấu hình MCP (để nói chuyện với AI client)
-    c.print("[bold]3/4 · Kết nối với app AI (Claude/Cursor…) — tùy chọn:[/]")
+    c.print("[bold]3/5 · Kết nối với app AI (Claude/Cursor…):[/]")
     uv_path = find_uv()
     if uv_path:
         snippet = mcp_snippet(uv_path, repo)
@@ -178,12 +217,33 @@ def run_wizard() -> None:
         c.print("  [yellow]Không tìm thấy uv — bỏ qua MCP.[/]")
     c.print("")
 
-    # 4. Shortcut desktop
-    c.print("[bold]4/4 · Tạo shortcut trên desktop:[/]")
+    # 4. App dùng hằng ngày: Obsidian (bản đồ kiến thức) + Claude Desktop (chat với bộ não)
+    c.print("[bold]4/5 · Cài app dùng hằng ngày (khuyên dùng):[/]")
+    for app, label in (
+        ("obsidian", "Obsidian — xem bản đồ kiến thức"),
+        ("claude", "Claude Desktop — chat với bộ não"),
+    ):
+        if app_installed(app):
+            c.print(f"  [green]✓ {label}: đã có sẵn.[/]")
+        elif typer.confirm(f"Cài {label}?", default=True):
+            ok = winget_install(app)
+            c.print(f"  [green]✓ Đã cài {label}.[/]" if ok
+                    else "  [yellow]Cài không xong (thiếu winget?) — cài tay sau cũng được.[/]")
+    if app_installed("obsidian") and typer.confirm("Mở bộ não trong Obsidian ngay?", default=True):
+        try:
+            os.startfile(obsidian_uri(repo / "vault"))  # noqa: S606 — mở app local theo URI
+        except OSError:
+            c.print("  [yellow]Chưa mở được — mở Obsidian rồi chọn thư mục vault/ là xong.[/]")
+    c.print("")
+
+    # 5. Shortcut desktop (Control Panel — phương án không-cài-gì-thêm)
+    c.print("[bold]5/5 · Tạo shortcut trên desktop:[/]")
     desktop = Path.home() / "Desktop"
     if uv_path and desktop.is_dir() and typer.confirm("Tạo shortcut '🧠 Bộ Não'?", default=True):
         ok = create_shortcut(desktop, uv_path, repo)
         c.print("[green]✓ Đã tạo shortcut.[/]" if ok else "[yellow]Không tạo được shortcut.[/]")
 
-    c.print("\n[bold green]✅ Xong![/] Bấm shortcut [bold]🧠 Bộ Não[/] trên desktop để bắt đầu, "
-            "hoặc chạy [bold]uv run sb app[/].\n")
+    c.print("\n[bold green]✅ Xong![/] Hằng ngày: [bold]chat với Claude Desktop[/] "
+            "(nói 'trong bộ não có gì về X?') · xem bản đồ bằng [bold]Obsidian[/] · "
+            "hoặc bấm shortcut [bold]🧠 Bộ Não[/] (3 nút, không cần app nào).\n"
+            "[dim]Claude Desktop cần khởi động lại 1 lần để nhận kết nối bộ não.[/]\n")

@@ -145,27 +145,46 @@ def winget_install(app: str) -> bool:
 # ── Desktop shortcut (Windows) ────────────────────────────────────────────────
 
 def shortcut_ps(desktop: str | Path, uv_path: str, repo: str | Path) -> str:
-    """Sinh lệnh PowerShell tạo shortcut '🧠 Bộ Não' → chạy `sb app` (Control Panel)."""
-    lnk = str(Path(desktop) / "🧠 Bộ Não.lnk")
+    """Sinh lệnh PowerShell tạo shortcut '🧠 Bộ Não' → chạy `sb app` (Control Panel).
+
+    COM WScript.Shell KHÔNG lưu được tên file ngoài ANSI (emoji/'ộ' → '?' → Save() fail)
+    → tạo tên tạm ASCII rồi Rename-Item sang tên Unicode (rename filesystem thì OK).
+    """
+    tmp = str(Path(desktop) / "_bonao_tmp.lnk")
+    final_dir = str(Path(desktop))
     repo = str(repo)
     return (
-        f"$s=(New-Object -ComObject WScript.Shell).CreateShortcut('{lnk}');"
+        f"$s=(New-Object -ComObject WScript.Shell).CreateShortcut('{tmp}');"
         f"$s.TargetPath='{uv_path}';$s.Arguments='run --directory \"{repo}\" sb app';"
-        f"$s.WorkingDirectory='{repo}';$s.IconLocation='shell32.dll,13';$s.Save()"
+        f"$s.WorkingDirectory='{repo}';$s.IconLocation='shell32.dll,13';$s.Save();"
+        f"Remove-Item -LiteralPath '{final_dir}\\🧠 Bộ Não.lnk' -ErrorAction SilentlyContinue;"
+        f"Rename-Item -LiteralPath '{tmp}' -NewName '🧠 Bộ Não.lnk'"
     )
 
 
 def create_shortcut(desktop: str | Path, uv_path: str, repo: str | Path) -> bool:
+    """Chạy PS qua FILE .ps1 UTF-8 BOM — KHÔNG qua -Command: PowerShell 5.1 nghiền emoji/
+    tiếng Việt trong tham số dòng lệnh thành '?' → tên file chứa ký tự cấm → Save() fail."""
     import subprocess
+    import tempfile
 
+    ps_file = None
     try:
+        with tempfile.NamedTemporaryFile(
+            "w", suffix=".ps1", delete=False, encoding="utf-8-sig",
+        ) as f:
+            f.write(shortcut_ps(desktop, uv_path, repo) + "\n")
+            ps_file = f.name
         r = subprocess.run(
-            ["powershell", "-NoProfile", "-Command", shortcut_ps(desktop, uv_path, repo)],
+            ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", ps_file],
             capture_output=True, text=True, timeout=30,
         )
         return r.returncode == 0
     except Exception:  # noqa: BLE001
         return False
+    finally:
+        if ps_file:
+            Path(ps_file).unlink(missing_ok=True)
 
 
 # ── Wizard điều phối ──────────────────────────────────────────────────────────

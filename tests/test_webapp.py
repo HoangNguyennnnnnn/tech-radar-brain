@@ -85,3 +85,56 @@ def test_add_rejects_unknown_file_type(tmp_path: Path):
 def test_add_requires_url_or_file(tmp_path: Path):
     body, code = webapp._do_add(tmp_path, {})
     assert code == 400
+
+
+def test_panel_alive_detects_running_panel(tmp_path: Path):
+    """Bấm shortcut lần 2: probe /status nhận ra panel ĐANG chạy (cổng ephemeral)."""
+    import threading
+    from http.server import ThreadingHTTPServer
+
+    webapp._Handler.vault = tmp_path
+    (tmp_path / "_Wiki").mkdir(parents=True, exist_ok=True)
+    httpd = ThreadingHTTPServer(("127.0.0.1", 0), webapp._Handler)
+    port = httpd.server_address[1]
+    t = threading.Thread(target=httpd.serve_forever, daemon=True)
+    t.start()
+    try:
+        assert webapp._panel_alive(port) is True
+    finally:
+        httpd.shutdown()
+
+
+def test_panel_alive_false_on_free_port(tmp_path: Path):
+    """Cổng trống (không ai listen) → False, không văng exception."""
+    import socket
+
+    s = socket.socket()
+    s.bind(("127.0.0.1", 0))
+    free_port = s.getsockname()[1]
+    s.close()                                 # nhả ra → chắc chắn không ai listen
+    assert webapp._panel_alive(free_port) is False
+
+
+def test_panel_alive_false_on_foreign_app(tmp_path: Path):
+    """App KHÁC trả 200 trên / nhưng thiếu marker 'Bộ Não' → False (không nhận vơ)."""
+    import threading
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+    class _Foreign(BaseHTTPRequestHandler):
+        def do_GET(self):
+            body = b"<html>some other local app</html>"
+            self.send_response(200)
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, *a):
+            pass
+
+    httpd = ThreadingHTTPServer(("127.0.0.1", 0), _Foreign)
+    port = httpd.server_address[1]
+    threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    try:
+        assert webapp._panel_alive(port) is False
+    finally:
+        httpd.shutdown()

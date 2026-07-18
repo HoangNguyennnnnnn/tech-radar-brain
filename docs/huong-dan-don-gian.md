@@ -58,8 +58,8 @@ flowchart LR
 ## 4. Cài đặt (chỉ làm 1 LẦN)
 
 1. Tải mã nguồn về máy (nút **Code → Download ZIP** trên GitHub, giải nén).
-2. Vào thư mục vừa giải nén, **double-click** `scripts\install.ps1`.
-   *(Nếu Windows chặn: chuột phải `install.ps1` → **Run with PowerShell**.)*
+2. Vào thư mục vừa giải nén, **double-click `CAI-DAT.bat`** (nằm ngay gốc thư mục).
+   *(Đừng bấm file `.ps1` — Windows sẽ mở nó bằng Notepad chứ không chạy.)*
 3. Làm theo wizard: chọn AI (Gemini **miễn phí** hay bỏ qua), dán key nếu có. Nó tự cài mọi thứ + tạo shortcut **🧠 Bộ Não** trên desktop.
 
 > Chỉ đúng 1 việc tay này. Xong là dùng được mãi.
@@ -98,10 +98,11 @@ Cài **Obsidian** (miễn phí) → mở thư mục `vault/` → bật **Graph v
 | Triệu chứng | Cách xử lý |
 |---|---|
 | Bấm shortcut không mở gì | Đợi 5–10 giây (lần đầu tải model chậm), hoặc mở lại `http://127.0.0.1:8765` |
-| Hỏi mà không có câu trả lời | Chưa cấu hình AI → chạy lại wizard (`install.ps1`) chọn Gemini free |
+| Lỡ bấm shortcut 2 lần | Không sao — nó tự nhận ra đang chạy, chỉ mở lại trang |
+| Hỏi mà không có câu trả lời | Chưa cấu hình AI → chạy lại `CAI-DAT.bat` chọn Gemini free |
 | AI (Claude/Cursor) không tra được | Khởi động lại app đó (kết nối MCP cần load lại) |
 
 ---
 
-> **Tóm lại:** cài 1 lần (`install.ps1`) → mỗi ngày bấm shortcut **🧠 Bộ Não** → 3 nút:
+> **Tóm lại:** cài 1 lần (double-click `CAI-DAT.bat`) → mỗi ngày bấm shortcut **🧠 Bộ Não** → 3 nút:
 > Thêm / Hỏi / Xem. Không terminal, không lệnh. Kiến thức càng dùng càng "lãi". 🎯

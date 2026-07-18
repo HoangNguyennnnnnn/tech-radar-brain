@@ -41,7 +41,7 @@ Stack: Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (inge
 
 ```bash
 uv sync --extra ai                   # base + litellm + fastembed
-uv run sb setup                      # WIZARD non-tech (1 lệnh): chọn AI + dán key → tự ghi .env, tải model, MERGE MCP config (không đè server khác), tạo shortcut desktop. Bootstrap: scripts/install.ps1 (tự cài uv → sync → setup)
+uv run sb setup                      # WIZARD non-tech (1 lệnh): chọn AI + dán key → tự ghi .env, tải model, MERGE MCP config (không đè server khác), tạo shortcut desktop. Bootstrap: CAI-DAT.bat (double-click, gọi scripts/install.ps1: tự cài uv → sync → setup)
 uv run sb app                        # CONTROL PANEL web (mặt tiền non-tech) tại 127.0.0.1:8765 — 3 nút Thêm nguồn/Hỏi/Xem, bọc engine qua HTTP (stdlib ThreadingHTTPServer, HTML inline, job ingest nền). --port/--no-open
 uv run sb init --create              # PARA + _Atomic + _Wiki
 uv run sb validate                   # kiểm YAML note raw (bỏ qua _Wiki)

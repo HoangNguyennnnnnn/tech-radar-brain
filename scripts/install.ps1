@@ -1,5 +1,6 @@
 ﻿# Cài đặt Bộ Não Thứ Hai — 1 việc tay DUY NHẤT cho người non-tech.
-#   Double-click file này, HOẶC: powershell -ExecutionPolicy Bypass -File scripts/install.ps1
+#   Cách chạy DỄ NHẤT: double-click CAI-DAT.bat ở gốc repo (Windows mở .ps1 bằng Notepad
+#   khi double-click nên KHÔNG double-click file này). Tay: powershell -ExecutionPolicy Bypass -File scripts/install.ps1
 # Tự: đảm bảo uv → cài thư viện (uv sync --extra ai) → vào wizard (sb setup).
 $ErrorActionPreference = "Stop"
 Set-Location (Split-Path $PSScriptRoot -Parent)   # về gốc repo

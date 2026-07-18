@@ -1,6 +1,6 @@
 # Second Brain — LLM-Wiki
 
-> 🟢 **Người mới / không rành kỹ thuật?** Cài 1 lần: double-click `scripts\install.ps1` → wizard → bấm shortcut **🧠 Bộ Não** → Control Panel 3 nút (Thêm/Hỏi/Xem), KHÔNG cần terminal. Chi tiết: [**Hướng dẫn dễ hiểu nhất**](docs/huong-dan-don-gian.md) (5 phút).
+> 🟢 **Người mới / không rành kỹ thuật?** Cài 1 lần: double-click **`CAI-DAT.bat`** → wizard → bấm shortcut **🧠 Bộ Não** → Control Panel 3 nút (Thêm/Hỏi/Xem), KHÔNG cần terminal. Chi tiết: [**Hướng dẫn dễ hiểu nhất**](docs/huong-dan-don-gian.md) (5 phút).
 > · 🔧 Hiểu sâu [**luồng chi tiết từng pipeline**](docs/luong-chi-tiet.md) (sơ đồ + code).
 > · ⚠️ Biết trước [**điểm yếu & giới hạn**](docs/diem-yeu-va-gioi-han.md) (trung thực, không tô hồng).
 

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import base64
 import json
+import os
 import threading
 import uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -251,11 +252,53 @@ class _Handler(BaseHTTPRequestHandler):
         return self._send({"error": "not found"}, 404)
 
 
+def _panel_alive(port: int) -> bool:
+    """Control Panel ĐÃ chạy sẵn ở port này? Probe GET / (HTML tĩnh, tức thời — KHÔNG dùng
+    /status vì nó chạy measure, máy lạnh có thể quá timeout) + marker phân biệt app khác."""
+    import urllib.request
+
+    try:
+        with urllib.request.urlopen(f"http://127.0.0.1:{port}/", timeout=2) as r:
+            return r.status == 200 and "Bộ Não" in r.read(4096).decode("utf-8", "ignore")
+    except OSError:
+        return False
+
+
+class _Server(ThreadingHTTPServer):
+    # Windows: SO_REUSEADDR cho phép bind ĐÈ cổng đang dùng (khác Unix) → lần chạy 2
+    # chiếm ngầm cổng và treo thay vì báo lỗi. Tắt trên Windows để bind fail rõ ràng;
+    # Unix giữ True (tránh kẹt TIME_WAIT khi restart).
+    allow_reuse_address = os.name != "nt"
+
+
 def serve(vault: str | Path, *, port: int = 8765, open_browser: bool = True) -> None:
-    """Khởi động Control Panel tại http://127.0.0.1:<port> (chỉ localhost)."""
+    """Khởi động Control Panel tại http://127.0.0.1:<port> (chỉ localhost).
+
+    Người non-tech hay bấm shortcut lần 2 khi app đang chạy → không văng traceback:
+    đã chạy sẵn thì chỉ mở lại trình duyệt; app KHÁC chiếm cổng thì nhắc đổi --port.
+    """
     _Handler.vault = Path(vault)
-    httpd = ThreadingHTTPServer(("127.0.0.1", port), _Handler)
     url = f"http://127.0.0.1:{port}"
+
+    def _reopen() -> None:
+        print(f"🧠 Bộ Não ĐÃ chạy sẵn: {url} — mở lại trình duyệt.")
+        if open_browser:
+            import webbrowser
+
+            webbrowser.open(url)
+
+    if _panel_alive(port):          # bấm shortcut lần 2 — probe TRƯỚC khi bind
+        _reopen()
+        return
+    try:
+        httpd = _Server(("127.0.0.1", port), _Handler)
+    except OSError:
+        if _panel_alive(port):      # race: panel vừa lên giữa probe và bind
+            _reopen()
+            return
+        raise SystemExit(
+            f"⚠ Cổng {port} đang bị chương trình khác dùng — thử: sb app --port {port + 1}"
+        ) from None
     if open_browser:
         import webbrowser
 

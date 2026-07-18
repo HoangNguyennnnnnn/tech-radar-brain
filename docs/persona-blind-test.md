@@ -1,6 +1,10 @@
 # Persona blind test — "AI của tôi" có giống tôi không?
 
-> Cách chấm: với MỖI cặp, đọc cả A và B rồi ghi lại bản nào **giống cách bạn nghĩ/quyết định hơn**.
+> **Trạng thái (2026-07-18): BỎ QUA theo quyết định chủ nhân** — không chấm. Tài liệu giữ lại
+> làm hồ sơ: 10 cặp đã sinh sẵn, muốn chấm lúc nào cũng được. Việc bỏ qua KHÔNG ảnh hưởng
+> vận hành (persona vẫn được tiêm vào mọi câu trả lời), chỉ thiếu con số "giống tôi ≥7/10".
+
+> Cách chấm (nếu đổi ý): với MỖI cặp, đọc cả A và B rồi ghi lại bản nào **giống cách bạn nghĩ/quyết định hơn**.
 > Đừng kéo xuống cuối file trước khi chấm xong (có đáp án).
 
 ## Câu 1: Tôi nên chọn kiến trúc A-MEM hay Mem0 để làm nền tảng quản lý bộ nhớ dài hạn cho AI Agent của mình?

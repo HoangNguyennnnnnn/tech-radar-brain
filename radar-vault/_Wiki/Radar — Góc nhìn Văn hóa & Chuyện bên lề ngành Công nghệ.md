@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-13'
 ---
 
 # Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ
@@ -28,6 +28,7 @@ updated: '2026-07-12'
 - [[2026-07-12_radar_Datacenter_MacGyver_saved_the_|Datacenter MacGyver saved the biggest football match of the year]] · [link](https://www.theregister.com/on-prem/2026/07/10/datacenter-macgyver-saved-the-biggest-football-match-of-the-year/5268920) · 📅 Fri, 10 Jul 2026 08:30:00 +0200
 
 ## Liên quan
+- [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]

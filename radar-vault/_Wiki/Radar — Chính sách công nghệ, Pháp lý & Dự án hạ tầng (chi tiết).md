@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-06
-status: draft
 source_count: 18
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-13'
 ---
 
 # Chính sách công nghệ, Pháp lý & Dự án hạ tầng — Chi tiết
@@ -51,3 +55,6 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
 - [[2026-07-01_radar_UK_regulator_wants_Apple_and_G|UK regulator wants Apple and Google to let devs steer clear of app store fees]] · [link](https://www.theregister.com/applications/2026/06/30/uk-regulator-wants-apple-and-google-to-let-devs-steer-clear-of-app-store-fees/5264370) · 📅 Tue, 30 Jun 2026 15:52:09 +0200
 - [[2026-07-01_radar_HS2s_latest_reset_ditches_auto|HS2's latest reset ditches autonomous train tech to get project back on track]] · [link](https://www.theregister.com/offbeat/2026/06/30/hs2s-latest-reset-ditches-autonomous-train-tech-to-get-project-back-on-track/5264000) · 📅 Tue, 30 Jun 2026 11:15:00 +0200
 - [[2026-07-01_radar_Atlas_shrugs_New_UK_asylum_see|Atlas shrugs: New UK asylum seeker IT system failed to help case workers learn from appeals]] · [link](https://www.theregister.com/public-sector/2026/06/30/atlas-shrugs-new-uk-asylum-seeker-it-system-failed-to-help-case-workers-learn-from-appeals/5263557) · 📅 Tue, 30 Jun 2026 10:30:00 +0200
+
+## Liên quan
+- [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]]

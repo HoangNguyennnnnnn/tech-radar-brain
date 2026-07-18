@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-12
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-13'
 ---
 
 # Trải nghiệm Người dùng & Dự án Độc đáo — Chi tiết
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-07-12_radar_Slothful_summer_app_lets_you_s|Slothful summer app lets you scroll simply by tilting your head]] · [link](https://www.theregister.com/personal-tech/2026/07/10/slothful-summer-app-lets-you-scroll-simply-by-tilting-your-head/5270096) · 📅 Fri, 10 Jul 2026 22:32:53 +0200
 - [[2026-07-12_radar_LisaFPGA_brings_Apples_magnifi|LisaFPGA brings Apple's magnificent misfire back in programmable logic]] · [link](https://www.theregister.com/personal-tech/2026/07/10/lisafpga-brings-apples-magnificent-misfire-back-in-programmable-logic/5269951) · 📅 Fri, 10 Jul 2026 19:12:00 +0200
 - [[2026-07-11_radar_From_Kickoff_To_First_Concept_|From Kickoff To First Concept: How To Turn Brand Strategy Into Visual Direction]] · [link](https://smashingmagazine.com/2026/07/how-turn-brand-strategy-into-visual-direction/) · 📅 Fri, 10 Jul 2026 13:00:00 GMT
+
+## Liên quan
+- [[Radar — Thiết kế thương hiệu và định hướng hình ảnh]]

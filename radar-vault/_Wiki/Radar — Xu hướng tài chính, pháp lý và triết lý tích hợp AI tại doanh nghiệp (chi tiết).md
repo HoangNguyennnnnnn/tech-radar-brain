@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-11'
+updated: '2026-07-14'
 ---
 
 # Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp — Chi tiết
@@ -31,5 +31,6 @@ updated: '2026-07-11'
 - [[2026-07-05_radar_AI_bills_are_baffling_the_C-su|AI bills are baffling the C-suite after shift to usage-based pricing]] · [link](https://www.theregister.com/ai-and-ml/2026/07/03/ai-bills-are-baffling-the-c-suite-after-shift-to-usage-based-pricing/5266383) · 📅 Fri, 03 Jul 2026 12:35:00 +0200
 
 ## Liên quan
+- [[Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t]]
 - [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]]
 - [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]]

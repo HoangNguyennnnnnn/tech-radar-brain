@@ -7,19 +7,20 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-17'
 ---
 
 # An ninh mạng: Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ
 
-> ⚠️ Vấn đề · 6 nguồn · 🗓 🆕 Mới 2026-07-12
+> ⚠️ Vấn đề · 6 nguồn · 🗓 🔄 Cập nhật 2026-07-13
 
 ## Điểm chính
 
-- Cơ quan An ninh mạng Mỹ (CISA) thừa nhận phải tự xây dựng quy trình ứng phó sự cố ngay trong lúc xảy ra vụ rò rỉ khóa truy cập hệ thống chính phủ vào tháng 5.
-- Phát hiện mã độc GigaWiper viết bằng Golang kết hợp cả tính năng mã hóa tống tiền (ransomware) và xóa sạch dữ liệu (wiper).
-- Chuyên gia đàm phán ransomware tại Mỹ bị kết án hơn 5 năm tù vì thông đồng với tin tặc BlackCat để tống tiền các doanh nghiệp.
-- Tổ chức khủng bố Boko Haram bị phát hiện đang sử dụng các mô hình AI biên giới (frontier AI).
+- Cơ quan an ninh mạng Mỹ CISA thừa nhận phải tự xây dựng quy trình ứng phó sự cố ngay trong lúc xảy ra vụ rò rỉ thông tin đăng nhập hệ thống do nhà thầu tải lên GitHub.
+- Mã độc "GigaWiper" (viết bằng Golang) được phát hiện tích hợp cả tính năng mã hóa tống tiền lẫn nhiều công cụ xóa sạch dữ liệu ổ đĩa cứng vật lý không thể khôi phục.
+- Một chuyên gia đàm phán mã độc tại Florida bị kết án hơn 5 năm tù vì thông đồng với tin tặc triển khai ransomware BlackCat để tống tiền các công ty Mỹ.
+- Nền tảng thời trang Miinto (Đan Mạch) và Dịch vụ Y tế Quốc gia Scotland (NHS Forth Valley) xác nhận các sự cố rò rỉ dữ liệu khách hàng và bệnh nhân nhạy cảm.
+- Báo cáo mới cảnh báo về việc nhóm khủng bố Boko Haram đang khai thác các mô hình AI tiên tiến (frontier AI) cho các hoạt động của mình.
 
 ## Chi tiết
 
@@ -34,6 +35,8 @@ updated: '2026-07-12'
 - [[2026-07-12_radar_Scot_NHS_Trust_probes_email_st|Scot NHS Trust probes email stuffup involving maternity patients' data]] · [link](https://www.theregister.com/security/2026/07/10/scot-nhs-trust-probes-email-stuffup-involving-maternity-patients-data/5269749) · 📅 Fri, 10 Jul 2026 11:17:54 +0200
 
 ## Liên quan
-- [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng]]
-- [[Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI (chi tiết)]]
-- [[Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI]]
+- [[Radar — Rủi ro hạ tầng, Phần cứng & Hệ điều hành]]
+- [[Radar — Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI]]
+- [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng (chi tiết)]]
+- [[Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng (chi tiết)]]
+- [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu (chi tiết)]]

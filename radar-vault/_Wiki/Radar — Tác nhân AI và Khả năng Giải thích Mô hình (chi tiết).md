@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-05
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-15'
 ---
 
 # Tác nhân AI và Khả năng Giải thích Mô hình — Chi tiết
@@ -47,3 +51,7 @@ Các nghiên cứu mới đang định hình lại cách thiết kế, kiểm so
 - [[2026-06-24_radar_Can_Language_Model_Agents_be_H|Can Language Model Agents be Helpful Circuit Explainers in Mechanistic Interpretability?]] · [link](https://arxiv.org/abs/2606.24026) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Critique_of_Agent_Model|Critique of Agent Model]] · [link](https://arxiv.org/abs/2606.23991) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 - [[2026-06-24_radar_Cycle-Consistent_Neural_Explan|Cycle-Consistent Neural Explanation of Formal Verification Certificates]] · [link](https://arxiv.org/abs/2606.24414) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Nghiên cứu khoa học và các tiến bộ kỹ thuật trong công nghệ AI]]
+- [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn]]

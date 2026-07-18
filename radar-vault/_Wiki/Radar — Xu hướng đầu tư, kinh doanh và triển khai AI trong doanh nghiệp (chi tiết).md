@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-09'
+updated: '2026-07-17'
 ---
 
 # Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp — Chi tiết
@@ -30,5 +30,6 @@ updated: '2026-07-09'
 - [[2026-07-03_radar_Microsoft_launches_its_own_AI_|Microsoft launches its own AI deployment company with $2.5 billion commitment]] · [link](https://techcrunch.com/2026/07/02/microsoft-launches-its-own-ai-deployment-company-with-2-5-billion-commitment/) · 📅 Thu, 02 Jul 2026 13:53:00 +0000
 
 ## Liên quan
+- [[Radar — Đầu tư, Nhân sự & Xu hướng thị trường Công nghệ-AI]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp]]

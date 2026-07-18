@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-12'
+updated: '2026-07-15'
 ---
 
 # Nghiên cứu và Ứng dụng AI — Chi tiết
@@ -36,5 +36,6 @@ Các nghiên cứu mới tập trung vào việc đưa AI vào các tác vụ ch
 - [[2026-07-10_radar_A_Good_Initialization_is_All_Y|A Good Initialization is All You Need for Faithful Visual Attribution]] · [link](https://arxiv.org/abs/2607.06726) · 📅 Thu, 09 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới]]
 - [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]

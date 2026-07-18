@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-13'
 ---
 
 # Nghiên cứu AI: Tác nhân Thông minh (Agents) & Đánh giá Đa phương thức
@@ -34,6 +34,7 @@ updated: '2026-07-12'
 - [[2026-07-11_radar_SolarChain-Eval_A_Physics-Cons|SolarChain-Eval: A Physics-Constrained Benchmark for Trustworthy Economic Agents in Decentralized Energy Markets]] · [link](https://arxiv.org/abs/2607.08681) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu Khoa học và Kỹ thuật AI mới]]
 - [[Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu]]
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-06
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-15'
 ---
 
 # Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI — Chi tiết
@@ -18,3 +22,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-07-05_radar_Midjourney_wants_Hollywood_stu|Midjourney wants Hollywood studios to reveal the details of their AI usage]] · [link](https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/) · 📅 Sat, 04 Jul 2026 18:00:05 +0000
 - [[2026-07-05_radar_Google_Books_or_similar_all_bo|Google Books (or similar) all book scans – $200k bounty (2025)]] · [link](https://software.annas-archive.gl/AnnaArchivist/annas-archive/-/work_items/234) · 📅 Sat, 04 Jul 2026 16:51:26 +0000
+
+## Liên quan
+- [[Radar — Tranh chấp bản quyền và pháp lý trong đào tạo AI]]

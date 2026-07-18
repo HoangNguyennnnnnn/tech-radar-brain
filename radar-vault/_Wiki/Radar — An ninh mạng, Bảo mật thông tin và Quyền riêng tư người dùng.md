@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-10'
+updated: '2026-07-17'
 ---
 
 # An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng
@@ -32,6 +32,7 @@ updated: '2026-07-10'
 - [[2026-07-09_radar_Another_massive_data_breach_ex|Another massive data breach exposed millions of driver’s license numbers]] · [link](https://techcrunch.com/2026/07/08/another-massive-data-breach-exposed-millions-of-drivers-license-numbers/) · 📅 Wed, 08 Jul 2026 16:14:49 +0000
 
 ## Liên quan
+- [[Radar — An ninh mạng & Sự cố bảo mật doanh nghiệp]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu (chi tiết)]]
 - [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin (chi tiết)]]

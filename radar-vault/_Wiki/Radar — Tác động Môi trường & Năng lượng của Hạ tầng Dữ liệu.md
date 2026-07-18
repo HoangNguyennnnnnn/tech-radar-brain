@@ -4,21 +4,21 @@ status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-13'
 ---
 
 # Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu
 
-> 📈 Xu hướng · 3 nguồn · 🗓 🆕 Mới 2026-07-12
+> ⚠️ Vấn đề · 3 nguồn · 🗓 🔄 Cập nhật 2026-07-13
 
 ## Điểm chính
 
-- Các trung tâm dữ liệu tại Ireland tiêu thụ tới 23% tổng lượng điện quốc gia trong năm 2025, vượt qua cả lượng điện tiêu thụ của hộ gia đình thành thị.
-- Khí thải nhà kính của Microsoft tăng 25% trong một năm (đạt 20 triệu tấn CO2e năm 2025) do làn sóng xây dựng trung tâm dữ liệu phục vụ AI.
-- Các nhóm môi trường yêu cầu Ủy ban Truyền thông Liên bang Mỹ (FCC) tạm dừng phê duyệt các trung tâm dữ liệu quỹ đạo (vũ trụ) để đánh giá tác động môi trường.
+- Lượng điện tiêu thụ của các trung tâm dữ liệu tại Ireland tăng 10% trong năm 2025, chiếm tới 23% tổng lượng điện quốc gia, vượt qua cả mức tiêu thụ của toàn bộ hộ gia đình thành thị.
+- Khí thải nhà kính của Microsoft tăng 25% trong một năm (từ 13 triệu tấn CO2 năm 2020 lên 20 triệu tấn năm 2025) do làn sóng xây dựng trung tâm dữ liệu phục vụ AI.
+- Các tổ chức môi trường yêu cầu Ủy ban Truyền thông Liên bang Mỹ (FCC) tạm dừng cấp phép cho các dự án "trung tâm dữ liệu quỹ đạo" (với đề xuất hơn 1 triệu vệ tinh) để đánh giá tác động môi trường.
 
 ## Chi tiết
 
@@ -30,6 +30,6 @@ updated: '2026-07-12'
 - [[2026-07-12_radar_AI-driven_datacenter_builds_dr|AI-driven datacenter builds drive Microsoft's emissions up a quarter in one year]] · [link](https://www.theregister.com/on-prem/2026/07/10/ai-driven-datacenter-builds-drive-microsofts-emissions-up-a-quarter-in-one-year/5269924) · 📅 Fri, 10 Jul 2026 16:01:00 +0200
 
 ## Liên quan
-- [[Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật]]
-- [[Radar — Tác động môi trường của AI (chi tiết)]]
-- [[Radar — Tác động môi trường của AI]]
+- [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng (chi tiết)]]
+- [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp (chi tiết)]]
+- [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp]]

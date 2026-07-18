@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-12
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-13'
 ---
 
 # Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ — Chi tiết
@@ -18,3 +22,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-07-12_radar_BOFH_Cross-department_AI_pitch|BOFH: Cross-department AI pitches are easier to swallow with a pint in hand]] · [link](https://www.theregister.com/bofh/2026/07/10/bofh-cross-department-ai-pitches-are-easier-to-swallow-with-a-pint-in-hand/5269079) · 📅 Fri, 10 Jul 2026 10:30:00 +0200
 - [[2026-07-12_radar_Datacenter_MacGyver_saved_the_|Datacenter MacGyver saved the biggest football match of the year]] · [link](https://www.theregister.com/on-prem/2026/07/10/datacenter-macgyver-saved-the-biggest-football-match-of-the-year/5268920) · 📅 Fri, 10 Jul 2026 08:30:00 +0200
+
+## Liên quan
+- [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]]

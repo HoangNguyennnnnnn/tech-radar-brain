@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-06
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-16'
 ---
 
 # Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn — Chi tiết
@@ -46,3 +50,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 - [[2026-07-04_radar_Actual_causality_in_fault_tree|Actual causality in fault trees]] · [link](https://arxiv.org/abs/2607.01840) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_UniWind_Toward_Unified_Day-Ahe|UniWind: Toward Unified Day-Ahead Wind Power Forecasting via Physics-Informed State Routing]] · [link](https://arxiv.org/abs/2607.01670) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 - [[2026-07-04_radar_Itextsuperscript2RiMA_Spectral|I\textsuperscript{2}RiMA: Spectral Riemannian Representation with Temporal Attention for Mental Stress Detection based on EEG Signals]] · [link](https://arxiv.org/abs/2607.01279) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Y tế và Chăm sóc sức khỏe công nghệ cao]]
+- [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT]]

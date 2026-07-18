@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-09'
+updated: '2026-07-18'
 ---
 
 # Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute — Chi tiết
@@ -24,4 +24,6 @@ updated: '2026-07-09'
 - [[2026-07-02_radar_Meta_like_SpaceX_looks_to_turn|Meta, like SpaceX, looks to turn excess AI compute into cash]] · [link](https://techcrunch.com/2026/07/01/meta-like-spacex-looks-to-turn-excess-ai-compute-into-cash/) · 📅 Wed, 01 Jul 2026 13:43:07 +0000
 
 ## Liên quan
+- [[Radar — Sự cố hạ tầng đám mây và Khủng hoảng chuỗi cung ứng bán dẫn]]
+- [[Radar — Đầu tư mạo hiểm, Định giá doanh nghiệp và Sự kiện khởi nghiệp]]
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]

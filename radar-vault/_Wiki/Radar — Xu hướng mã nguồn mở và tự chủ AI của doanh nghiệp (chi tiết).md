@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-12'
+updated: '2026-07-16'
 ---
 
 # Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp — Chi tiết
@@ -24,5 +24,10 @@ updated: '2026-07-12'
 - [[2026-07-11_radar_Hugging_Faces_CEO_on_why_compa|Hugging Face’s CEO on why companies are done renting their AI]] · [link](https://techcrunch.com/2026/07/10/hugging-faces-ceo-on-why-companies-are-done-renting-their-ai/) · 📅 Fri, 10 Jul 2026 14:00:00 +0000
 
 ## Liên quan
+- [[Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn mở]]
+- [[Radar — Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp]]
+- [[Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI]]
+- [[Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI]]
+- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]
 - [[Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng]]
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ]]

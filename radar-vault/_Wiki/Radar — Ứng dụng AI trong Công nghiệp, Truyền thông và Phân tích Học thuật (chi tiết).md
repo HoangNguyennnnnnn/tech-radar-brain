@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-12'
+updated: '2026-07-16'
 ---
 
 # Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật — Chi tiết
@@ -35,6 +35,10 @@ AI đang chứng minh giá trị thực tiễn trong các bài toán công nghi�
 - [[2026-06-24_radar_Exploring_Academic_Influence_o|Exploring Academic Influence of Algorithms by Co-occurrence Network Based on Full-text of Academic Papers]] · [link](https://arxiv.org/abs/2606.24099) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Chiến lược AI của Apple tại thị trường Trung Quốc]]
+- [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn]]
+- [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]]
+- [[Radar — Thiết kế thương hiệu và định hướng hình ảnh]]
 - [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]]
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]]
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]]

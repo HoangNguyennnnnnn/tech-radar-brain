@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-12
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-14'
 ---
 
 # Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM — Chi tiết
@@ -26,3 +30,6 @@ Dưới đây là bản cập nhật tích hợp đầy đủ thông tin cũ và
 - [[2026-07-11_radar_AI_Model_Co-Design_Hardware-Fr|AI Model Co-Design: Hardware-Friendly LLM Design]] · [link](https://developer.nvidia.com/blog/ai-model-co-design-hardware-friendly-llm-design/feed/) · 📅 2026-07-10T16:36:19Z
 - [[2026-07-11_radar_Explaining_Near-Zero_Hessian_E|Explaining Near-Zero Hessian Eigenvalues Through Approximate Symmetries in Neural Networks]] · [link](https://arxiv.org/abs/2607.07845) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_Jet-Long_Efficient_Long-Contex|Jet-Long: Efficient Long-Context Extension with Dynamic Bifocal RoPE]] · [link](https://arxiv.org/abs/2607.07740) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Tận dụng GPU cũ (-E-Waste-) cho phòng thí nghiệm cá nhân]]

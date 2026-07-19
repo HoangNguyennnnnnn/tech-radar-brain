@@ -10,7 +10,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-18'
+updated: '2026-07-19'
 ---
 
 # Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)
@@ -20,9 +20,9 @@ updated: '2026-07-18'
 ## Điểm chính
 
 - Google DeepMind tích hợp trực tiếp tính năng "computer use" (sử dụng máy tính) vào mô hình Gemini 3.5 Flash thông qua Gemini API.
-- Nghiên cứu đề xuất khung học sâu tăng cường (RL) cho các tác nhân sử dụng máy tính (CUA) với cơ chế tự đánh giá bằng mô hình thị giác-ngôn ngữ (VLM).
+- Nghiên cứu đề xuất khung học sâu tăng cường (RL) cho các tác nhân sử dụng máy tính (CUA) với cơ chế tự đánh giá bằng mô hình thị giác-ngôn ngữ ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]]).
 - Giới thiệu SAFARI, khung chẩn đoán lỗi cho các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] hoạt động trong chu kỳ dài (long-horizon), giúp vượt qua giới hạn cửa sổ ngữ cảnh.
-- Dự án OpenThoughts-Agent (OT-Agent) công bố quy trình xử lý dữ liệu mở và tập dữ liệu 100K ví dụ để huấn luyện các mô hình tác nhân AI.
+- Dự án OpenThoughts-Agent (OT-Agent) công bố quy trình xử lý dữ liệu mở và tập dữ liệu 100K ví dụ để huấn luyện các mô hình [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]].
 
 ## Chi tiết
 
@@ -35,6 +35,8 @@ updated: '2026-07-18'
 - [[2026-06-25_radar_OpenThoughts-Agent_Data_Recipe|OpenThoughts-Agent: Data Recipes for Agentic Models]] · [link](https://arxiv.org/abs/2606.24855) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG]]
+- [[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM]]
 - [[Radar — Phát triển Tác nhân AI (AI Agents) và Hệ thống tự trị]]
 - [[Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung]]
 - [[Radar — Nghiên cứu AI- Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery]]

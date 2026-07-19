@@ -9,7 +9,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-14'
+updated: '2026-07-19'
 ---
 
 # Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L
@@ -41,6 +41,7 @@ updated: '2026-07-14'
 - [[2026-07-08_radar_Variable_Bit-width_Quantizatio|Variable Bit-width Quantization: Learning Per-Group Precision for "Bigger-but-Smaller" Language Models]] · [link](https://arxiv.org/abs/2607.02893) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM]]
 - [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &]]
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến (chi tiết)]]
 - [[Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy]]

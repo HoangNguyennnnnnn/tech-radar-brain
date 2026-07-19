@@ -42,7 +42,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   **NVIDIA Isaac GR00T**: Bộ công cụ hỗ trợ các nhà phát triển xây dựng quy trình làm việc lặp đi lặp lại để phát triển các kỹ năng chuyên biệt cho robot nhân hình (humanoid robots).
 *   **An ninh mạng và quản trị dữ liệu**:
     *   **Mối đe dọa zero-day**: Các lỗ hổng zero-day vẫn là mối đe dọa thường trực đối với các hệ thống lớn, bao gồm cả Microsoft Defender.
-    *   **Sự cố rò rỉ dữ liệu**: Ngoài các sự cố đã nêu, Accenture cũng ghi nhận tình trạng rò rỉ dữ liệu.
+    *   **[[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|Sự cố rò rỉ]] dữ liệu**: Ngoài các sự cố đã nêu, Accenture cũng ghi nhận tình trạng rò rỉ dữ liệu.
     *   **Quản trị dữ liệu y tế**: Chính phủ Anh yêu cầu NHS xem xét thay thế Palantir do lo ngại về quyền riêng tư.
 *   **Xu hướng công nghệ và nội dung số**:
     *   **Nội dung AI (slop)**: Môi trường số đang đối mặt với sự tràn lan của nội dung AI kém chất lượng trên các nền tảng chuyên nghiệp.

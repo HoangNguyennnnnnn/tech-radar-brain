@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-19'
 ---
 
 # Nghiên cứu AI: Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery — Chi tiết
@@ -34,3 +38,6 @@ Cuối cùng, nghiên cứu về khám phá nhân quả Bayes chỉ ra một ng�
 - [[2026-07-13_radar_How_Does_Bayesian_Causal_Disco|How Does Bayesian Causal Discovery Fail? Characterising Structural Consequences in Linear Gaussian Networks under Latent Confounding]] · [link](https://arxiv.org/abs/2607.09449) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 - [[2026-07-13_radar_Minimal_Decision_Dynamics_and_|Minimal Decision Dynamics and Contextual Probability: A Quantum Tug-of-War Model]] · [link](https://arxiv.org/abs/2601.10034) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 - [[2026-07-13_radar_Adaptive_Bayes_exactly_tracks_|Adaptive Bayes exactly tracks information over intrinsic time]] · [link](https://arxiv.org/abs/2607.08789) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích]]

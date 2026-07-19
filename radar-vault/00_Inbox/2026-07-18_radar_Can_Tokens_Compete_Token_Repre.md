@@ -1,0 +1,15 @@
+---
+created: 2026-07-18
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.14474
+published: "Sat, 18 Jul 2026 00:00:00 -0400"
+---
+
+# Can Tokens Compete? Token Representations against Supervised CNN Backbones for BirdCLEF+ 2026
+
+> Nguồn: https://arxiv.org/abs/2607.14474 · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+
+arXiv:2607.14474v1 Announce Type: cross 
+Abstract: This paper details the DS@GT ARC team's approach to BirdCLEF+ 2026, multi-label detection of animal vocalizations in soundscapes from the Pantanal wetlands. The 2026 edition adds about an hour of labeled soundscapes, shifting the task toward supervised pipelines fit to the labeled set. First, we build a competitive supervised baseline that ensembles a frozen Perch v2 backbone, a trained HGNetV2-B0 sound-event-detection network, and a non-bird prototypical head, reaching a private leaderboard score of 0.936 at rank 1894 within a 90-minute CPU budget. Second, we ask whether token-based representations can compete, contrasting codec representations from neural audio codecs against semantic representations from foundational embeddings. We compare two bioacoustic specialist models against four token-based encoders trained on AudioSet. The repository for this work can be found at https://github.com/dsgt-arc/birdclef-2026.

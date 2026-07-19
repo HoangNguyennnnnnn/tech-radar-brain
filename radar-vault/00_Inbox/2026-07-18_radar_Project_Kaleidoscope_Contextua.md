@@ -1,0 +1,15 @@
+---
+created: 2026-07-18
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.14673
+published: "Sat, 18 Jul 2026 00:00:00 -0400"
+---
+
+# Project Kaleidoscope: Contextual, Human-Aligned Evaluation for Real-World AI Applications
+
+> Nguồn: https://arxiv.org/abs/2607.14673 · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+
+arXiv:2607.14673v1 Announce Type: new 
+Abstract: Evaluations (Evals) are a deployment bottleneck for real-world AI applications: public benchmarks rarely match a team's users, context, or policies, and human review is often tedious to scale. Motivated by our work with AI applications in the public sector, this project addresses recurring evaluation challenges encountered when applications must satisfy local policy and governance requirements. We present Kaleidoscope, an integrated workflow for contextual functional evaluation that links persona-based test generation, contextualized rubrics, and human review for reliability-gated automated scoring. Generated test cases are scored against application-specific rubrics; human annotations provide reviewable labels; and LLM judges automate scoring only when their agreement with those labels meets a configured threshold. Kaleidoscope is therefore a practical, inspectable, iterative workflow for product teams. We report early evidence from a three-week pilot across four organizational use cases and custom-rubric judge experiments on 108 annotated Q\&A pairs spanning four domains and 14 evaluation dimensions. The results highlight useful features for end-to-end reliable, automated scoring.

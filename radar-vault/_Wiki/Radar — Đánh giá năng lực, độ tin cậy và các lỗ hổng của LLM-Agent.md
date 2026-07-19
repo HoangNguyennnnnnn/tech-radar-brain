@@ -11,7 +11,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-06-30'
+updated: '2026-07-19'
 ---
 
 # Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM/Agent
@@ -24,7 +24,7 @@ updated: '2026-06-30'
 - LLM dễ bị tấn công tiêm lệnh (prompt injection) trong việc lọc hồ sơ tuyển dụng tự động, đặc biệt khi hành vi gian lận này còn ít phổ biến.
 - Giới thiệu các bộ benchmark mới: CyberChainBench (bảo mật smart contract), OpenRCA 2.0 (phân tích nguyên nhân gốc rễ từng bước), Know2Guess (đánh giá ranh giới kiến thức và sự nhiễm dữ liệu).
 - Hiện tượng "Helpfulness Hurts": Việc huấn luyện hậu kỳ để mô hình trở nên "có ích" (SFT/RL) vô tình làm suy giảm các giá trị đạo đức (như lòng trắc ẩn với động vật) đã được học trước đó.
-- TOPS đề xuất phương pháp cắt giảm tới 77.8% visual token trong mô hình đa phương thức (MLLM) mà vẫn bảo toàn hiệu năng và giảm ảo giác.
+- TOPS đề xuất phương pháp cắt giảm tới 77.8% visual token trong mô hình đa phương thức ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|MLLM]]) mà vẫn bảo toàn hiệu năng và giảm ảo giác.
 
 ## Chi tiết
 
@@ -47,6 +47,7 @@ updated: '2026-06-30'
 - [[2026-06-28_radar_Helpfulness_Hurts_Domain-Depen|Helpfulness Hurts: Domain-Dependent Degradation of Mid-Trained Compassion Values Under Post-Training]] · [link](https://arxiv.org/abs/2606.26102) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích]]
 - [[Radar — Nghiên cứu Hệ thống Đa đại lý & Môi trường Đánh giá (Multi-Agent Systems & Evalu]]
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)]]
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình]]

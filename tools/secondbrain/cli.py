@@ -153,17 +153,6 @@ def setup_cmd() -> None:
     setup.run_wizard()
 
 
-@app.command(name="app")
-def app_cmd(
-    port: int = typer.Option(8765, "--port", help="Cổng web (mặc định 8765)"),
-    no_open: bool = typer.Option(False, "--no-open", help="Không tự mở trình duyệt"),
-) -> None:
-    """Mở CONTROL PANEL web (mặt tiền non-tech): 3 nút Thêm nguồn / Hỏi / Xem tại localhost."""
-    from . import webapp
-
-    webapp.serve(get_settings().vault_path, port=port, open_browser=not no_open)
-
-
 @app.command()
 def validate() -> None:
     """Kiểm tra YAML frontmatter của mọi note trong vault."""

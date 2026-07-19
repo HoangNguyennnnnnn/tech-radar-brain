@@ -144,25 +144,26 @@ def winget_install(app: str) -> bool:
 
 # ── Desktop shortcut (Windows) ────────────────────────────────────────────────
 
-def shortcut_ps(desktop: str | Path, uv_path: str, repo: str | Path) -> str:
-    """Sinh lệnh PowerShell tạo shortcut '🧠 Bộ Não' → chạy `sb app` (Control Panel).
+def shortcut_ps(desktop: str | Path, repo: str | Path) -> str:
+    """Sinh lệnh PowerShell tạo shortcut '🧠 Bộ Não' → MỞ VAULT TRONG OBSIDIAN (mặt tiền
+    duy nhất; bản web Control Panel đã gỡ 2026-07-19 theo quyết định chủ nhân).
 
     COM WScript.Shell KHÔNG lưu được tên file ngoài ANSI (emoji/'ộ' → '?' → Save() fail)
     → tạo tên tạm ASCII rồi Rename-Item sang tên Unicode (rename filesystem thì OK).
     """
     tmp = str(Path(desktop) / "_bonao_tmp.lnk")
     final_dir = str(Path(desktop))
-    repo = str(repo)
+    uri = obsidian_uri(Path(repo) / "vault")
     return (
         f"$s=(New-Object -ComObject WScript.Shell).CreateShortcut('{tmp}');"
-        f"$s.TargetPath='{uv_path}';$s.Arguments='run --directory \"{repo}\" sb app';"
-        f"$s.WorkingDirectory='{repo}';$s.IconLocation='shell32.dll,13';$s.Save();"
+        f"$s.TargetPath='C:\\Windows\\explorer.exe';$s.Arguments='{uri}';"
+        f"$s.IconLocation='shell32.dll,13';$s.Save();"
         f"Remove-Item -LiteralPath '{final_dir}\\🧠 Bộ Não.lnk' -ErrorAction SilentlyContinue;"
         f"Rename-Item -LiteralPath '{tmp}' -NewName '🧠 Bộ Não.lnk'"
     )
 
 
-def create_shortcut(desktop: str | Path, uv_path: str, repo: str | Path) -> bool:
+def create_shortcut(desktop: str | Path, repo: str | Path) -> bool:
     """Chạy PS qua FILE .ps1 UTF-8 BOM — KHÔNG qua -Command: PowerShell 5.1 nghiền emoji/
     tiếng Việt trong tham số dòng lệnh thành '?' → tên file chứa ký tự cấm → Save() fail."""
     import subprocess
@@ -173,7 +174,7 @@ def create_shortcut(desktop: str | Path, uv_path: str, repo: str | Path) -> bool
         with tempfile.NamedTemporaryFile(
             "w", suffix=".ps1", delete=False, encoding="utf-8-sig",
         ) as f:
-            f.write(shortcut_ps(desktop, uv_path, repo) + "\n")
+            f.write(shortcut_ps(desktop, repo) + "\n")
             ps_file = f.name
         r = subprocess.run(
             ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", ps_file],
@@ -256,14 +257,14 @@ def run_wizard() -> None:
             c.print("  [yellow]Chưa mở được — mở Obsidian rồi chọn thư mục vault/ là xong.[/]")
     c.print("")
 
-    # 5. Shortcut desktop (Control Panel — phương án không-cài-gì-thêm)
-    c.print("[bold]5/5 · Tạo shortcut trên desktop:[/]")
+    # 5. Shortcut desktop → mở vault trong Obsidian (mặt tiền duy nhất)
+    c.print("[bold]5/5 · Tạo shortcut trên desktop (mở Obsidian):[/]")
     desktop = Path.home() / "Desktop"
-    if uv_path and desktop.is_dir() and typer.confirm("Tạo shortcut '🧠 Bộ Não'?", default=True):
-        ok = create_shortcut(desktop, uv_path, repo)
+    if desktop.is_dir() and typer.confirm("Tạo shortcut '🧠 Bộ Não'?", default=True):
+        ok = create_shortcut(desktop, repo)
         c.print("[green]✓ Đã tạo shortcut.[/]" if ok else "[yellow]Không tạo được shortcut.[/]")
 
     c.print("\n[bold green]✅ Xong![/] Hằng ngày: [bold]chat với Claude Desktop[/] "
-            "(nói 'trong bộ não có gì về X?') · xem bản đồ bằng [bold]Obsidian[/] · "
-            "hoặc bấm shortcut [bold]🧠 Bộ Não[/] (3 nút, không cần app nào).\n"
+            "(nói 'trong bộ não có gì về X?') · bấm [bold]🧠 Bộ Não[/] để mở "
+            "bản đồ kiến thức trong [bold]Obsidian[/].\n"
             "[dim]Claude Desktop cần khởi động lại 1 lần để nhận kết nối bộ não.[/]\n")

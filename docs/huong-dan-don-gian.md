@@ -78,25 +78,17 @@ Wizard đã cài + kết nối **Claude Desktop** với bộ não. Mở Claude l
 Không cần nhớ lệnh gì — AI tự biết lúc nào tra bộ não, lúc nào lưu.
 
 ### 🗺️ Xem bản đồ kiến thức — Obsidian
-Wizard đã cài **Obsidian** + mở sẵn bộ não. Bật **Graph view** (góc trái) → thấy mọi trang
-kiến thức nối nhau thành mạng; bấm chấm nào đọc trang đó. Xem thêm [plugin-setup.md](plugin-setup.md).
+Double-click shortcut **🧠 Bộ Não** trên desktop (hoặc mở Obsidian) → bộ não mở ra.
+Bật **Graph view** (góc trái) → thấy mọi trang kiến thức nối nhau thành mạng; bấm chấm nào
+đọc trang đó. Xem thêm [plugin-setup.md](plugin-setup.md).
 
-### 🧠 Không muốn cài gì thêm? — Control Panel (dự phòng)
-Double-click shortcut **🧠 Bộ Não** → bảng điều khiển trong trình duyệt, **3 nút**:
-
-| Nút | Làm gì |
-|---|---|
-| **➕ Thêm nguồn** | Dán link, hoặc **kéo-thả file** (pdf/word/excel/ppt) → AI tự đọc & viết vào bộ não |
-| **💬 Hỏi** | Gõ câu hỏi → trả lời kèm 📎 nguồn. Tick "câu khó" cho câu đa-bước |
-| **📚 Xem** | Danh sách trang bộ não đã học + nút **💾 Sao lưu** |
-
-Cả 3 cách đọc/ghi CÙNG một bộ não — dùng cách nào cũng được, đổi qua lại thoải mái.
+Cả 2 cách đọc/ghi CÙNG một bộ não — chat để thêm/hỏi, Obsidian để xem/sửa.
 
 ---
 
 ## 6. An toàn & sao lưu
 
-- **Sao lưu:** bấm nút **💾 Sao lưu** trong Control Panel (hoặc để máy tự sao lưu mỗi đêm). Chi tiết: [backup-sync.md](backup-sync.md).
+- **Sao lưu:** máy tự sao lưu mỗi đêm (git); muốn sao lưu ngay thì nhờ AI: *"sao lưu bộ não đi"*. Chi tiết: [backup-sync.md](backup-sync.md).
 - **Bí mật:** đừng thả mật khẩu/API key vào bộ não. Ghi chú nhạy cảm để thư mục `secret/` — AI không gửi lên mạng. Xem [SECURITY_POLICY.md](SECURITY_POLICY.md).
 
 ---
@@ -105,13 +97,12 @@ Cả 3 cách đọc/ghi CÙNG một bộ não — dùng cách nào cũng đượ
 
 | Triệu chứng | Cách xử lý |
 |---|---|
-| Bấm shortcut không mở gì | Đợi 5–10 giây (lần đầu tải model chậm), hoặc mở lại `http://127.0.0.1:8765` |
-| Lỡ bấm shortcut 2 lần | Không sao — nó tự nhận ra đang chạy, chỉ mở lại trang |
+| Bấm shortcut 🧠 không mở gì | Cài Obsidian chưa? Chạy lại `CAI-DAT.bat` → wizard tự cài + mở vault |
 | Hỏi mà không có câu trả lời | Chưa cấu hình AI → chạy lại `CAI-DAT.bat` chọn Gemini free |
 | AI (Claude/Cursor) không tra được | Khởi động lại app đó (kết nối MCP cần load lại) |
 
 ---
 
-> **Tóm lại:** cài 1 lần (double-click `CAI-DAT.bat`) → mỗi ngày **chat với Claude Desktop**
-> ("trong bộ não có gì về X?") hoặc mở **Obsidian** xem bản đồ; không thích cài app thì bấm
-> shortcut **🧠 Bộ Não** dùng 3 nút. Không terminal, không lệnh. Kiến thức càng dùng càng "lãi". 🎯
+> **Tóm lại:** cài 1 lần (double-click `CAI-DAT.bat`) → mỗi ngày **chat với AI**
+> ("trong bộ não có gì về X?") + bấm **🧠 Bộ Não** mở bản đồ trong **Obsidian**.
+> Không terminal, không lệnh. Kiến thức càng dùng càng "lãi". 🎯

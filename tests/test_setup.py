@@ -56,9 +56,13 @@ def test_mcp_snippet_shape():
     assert s["command"] == "C:/uv.exe" and s["args"][-1] == "sb-mcp"
 
 
-def test_shortcut_ps_contains_app_command():
-    ps = setup.shortcut_ps("C:/Desktop", "C:/uv.exe", "C:/repo")
-    assert "sb app" in ps and "WScript.Shell" in ps and "Bộ Não" in ps
+def test_shortcut_ps_opens_obsidian():
+    """Shortcut 🧠 mở vault trong Obsidian (bản web đã gỡ); tạo tên tạm ASCII rồi rename
+    Unicode (COM không lưu được tên ngoài ANSI)."""
+    ps = setup.shortcut_ps("C:/Desktop", "C:/repo")
+    assert "obsidian://open" in ps and "WScript.Shell" in ps
+    assert "_bonao_tmp.lnk" in ps and "Rename-Item" in ps and "Bộ Não" in ps
+    assert "sb app" not in ps
 
 
 def test_client_config_paths_lists_known(tmp_path: Path):

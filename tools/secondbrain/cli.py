@@ -85,12 +85,13 @@ def eval_bench_cmd(
     n: int = typer.Option(200, "--n", help="Số câu hỏi mỗi bộ"),
     k: int = typer.Option(5, "--k", help="Cutoff recall@k"),
     out: str = typer.Option("docs/eval/bench-public.md", "--out", help="File báo cáo"),
+    sets: str = typer.Option("", "--sets", help="Bộ chạy: hotpot,xquad-vi,jsquad-ja (rỗng=tất cả)"),
 ) -> None:
-    """Benchmark CÔNG KHAI (HotpotQA đa-hop + XQuAD-vi) — ablation 5 arm retrieval, 0 LLM."""
+    """Benchmark CÔNG KHAI (HotpotQA + XQuAD-vi + JSQuAD-ja) — ablation 5 arm retrieval, 0 LLM."""
     from . import eval as ev
 
     with console.status(f"Benchmark công khai ({n} câu/bộ, tải + embed lô đầu hơi lâu)..."):
-        text = ev.report_bench(n=n, k=k, out=out)
+        text = ev.report_bench(n=n, k=k, out=out, sets=sets)
     console.print(text)
     console.print(f"[green]✓ Báo cáo → {out}[/]")
 

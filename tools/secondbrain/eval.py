@@ -807,6 +807,36 @@ def _load_xquad_vi(n: int):
     return queries, golds, corpus
 
 
+def _load_jsquad_ja(n: int):
+    """JSQuAD tiếng Nhật (JGLUE, mirror sbintuitions — TyDiQA-GoldP KHÔNG có ja):
+    gold = đoạn Wikipedia chứa đáp án (dedup hash như XQuAD). Bỏ câu is_impossible;
+    title lấy từ row vì context JA không có dấu cách để cắt 8-từ."""
+    import hashlib
+
+    rows = [
+        r for r in _fetch_rows("sbintuitions/JSQuAD", "default", "validation", n * 2)
+        if not r.get("is_impossible")
+    ][:n]
+    corpus: dict[str, tuple[str, str]] = {}
+    queries: list[str] = []
+    golds: list[list[str]] = []
+    for row in rows:
+        ctx = row["context"].strip()
+        cid = hashlib.sha1(ctx.encode("utf-8")).hexdigest()[:12]
+        corpus.setdefault(cid, (str(row.get("title", "")).strip(), ctx))
+        queries.append(row["question"])
+        golds.append([cid])
+    return queries, golds, corpus
+
+
+# key CLI --sets → (nhãn báo cáo, loader). Thứ tự = thứ tự xuất hiện trong báo cáo.
+_BENCH_SETS = {
+    "hotpot": ("HotpotQA (EN, đa-hop)", _load_hotpot),
+    "xquad-vi": ("XQuAD-vi (Tiếng Việt)", _load_xquad_vi),
+    "jsquad-ja": ("JSQuAD-ja (Tiếng Nhật)", _load_jsquad_ja),
+}
+
+
 def _bm25_scores(docs_toks: list[list[str]], q_terms: list[str]) -> list[float]:
     """BM25 y hệt tham số prod (wiki.search): k1=1.5, b=0.75, cùng tokenizer _tok."""
     import math
@@ -835,19 +865,21 @@ def _rank_of(scores: list[float]) -> dict[int, int]:
     return {i: r for r, i in enumerate(order)}
 
 
-def bench_public(*, n: int = 200, k: int = 5) -> dict:
+def bench_public(*, n: int = 200, k: int = 5, sets: str = "") -> dict:
     """Chạy 5 arm retrieval trên benchmark công khai → metric cụ thể từng arm.
 
     Arms: dense (cosine) · bm25 · hybrid-prod (0.5/0.5 min-max + 0.2 title — công thức
     wiki.search hiện hành) · rrf (fusion theo HẠNG, k=60) · rrf+title (RRF 3 danh sách).
     Metrics: hit@1 · recall@k (tỷ lệ gold trong top-k) · MRR@10. 0 LLM, tái lập được.
+    `sets`: chọn bộ chạy (vd "tydiqa-ja" để A/B embedder không tốn lại cả EN+VI).
     """
     from . import embeddings, wiki
 
-    datasets = {
-        "HotpotQA (EN, đa-hop)": _load_hotpot(n),
-        "XQuAD-vi (Tiếng Việt)": _load_xquad_vi(n),
-    }
+    keys = [s.strip() for s in sets.split(",") if s.strip()] or list(_BENCH_SETS)
+    bad = [x for x in keys if x not in _BENCH_SETS]
+    if bad:
+        raise ValueError(f"Bộ không biết: {bad} — chọn trong {list(_BENCH_SETS)}")
+    datasets = {_BENCH_SETS[x][0]: _BENCH_SETS[x][1](n) for x in _BENCH_SETS if x in keys}
     results: dict[str, dict[str, dict[str, float]]] = {}
     meta: dict[str, dict] = {}
     for ds_name, (queries, golds, corpus) in datasets.items():
@@ -909,10 +941,10 @@ def bench_public(*, n: int = 200, k: int = 5) -> dict:
 
 
 def report_bench(*, n: int = 200, k: int = 5,
-                 out: str | Path = "docs/eval/bench-public.md") -> str:
+                 out: str | Path = "docs/eval/bench-public.md", sets: str = "") -> str:
     import datetime
 
-    res = bench_public(n=n, k=k)
+    res = bench_public(n=n, k=k, sets=sets)
     lines = [
         "# Benchmark CÔNG KHAI — stack retrieval trên dữ liệu thật (0 LLM)", "",
         f"> `sb eval bench` · {datetime.date.today()} · ablation 5 arm · "

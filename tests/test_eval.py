@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import pytest
 from secondbrain import eval as ev
 
 
@@ -194,3 +195,26 @@ def test_bench_loaders_parse_mocked_rows(monkeypatch):
     q2, g2, corpus2 = ev._load_xquad_vi(2)
     assert len(corpus2) == 1                       # 2 câu cùng đoạn → dedup còn 1 doc
     assert g2[0] == g2[1]                          # cùng gold id
+
+
+def test_bench_loader_jsquad_ja(monkeypatch):
+    """JSQuAD: bỏ is_impossible, dedup cùng đoạn, title lấy từ row (JA không dấu cách)."""
+    rows = [
+        {"id": "a-1", "title": "富士山", "question": "富士山の高さは？",
+         "context": "富士山は日本一高い山である。標高3776メートル。", "is_impossible": False},
+        {"id": "a-2", "title": "富士山", "question": "どこにある？",
+         "context": "富士山は日本一高い山である。標高3776メートル。", "is_impossible": False},
+        {"id": "a-3", "title": "東京", "question": "?", "context": "東京は首都。",
+         "is_impossible": True},
+    ]
+    monkeypatch.setattr(ev, "_fetch_rows", lambda ds, cfg, split, n: rows)
+    q, g, corpus = ev._load_jsquad_ja(10)
+    assert len(q) == 2 and len(corpus) == 1        # bỏ is_impossible + dedup cùng đoạn
+    assert g[0] == g[1]
+    assert next(iter(corpus.values()))[0] == "富士山"
+
+
+def test_bench_public_rejects_unknown_set():
+    """--sets sai tên phải fail NGAY (trước khi tải data/embed) với danh sách hợp lệ."""
+    with pytest.raises(ValueError, match="jsquad-ja"):
+        ev.bench_public(n=1, sets="hotpot,tieng-phap")

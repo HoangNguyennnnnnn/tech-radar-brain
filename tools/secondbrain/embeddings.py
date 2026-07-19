@@ -18,10 +18,36 @@ from .config import get_settings
 _CACHE_DIR = Path(__file__).resolve().parent.parent.parent / ".fastembed_cache"
 
 
+# Model NGOÀI registry fastembed → tự đăng ký custom trước khi load (SB_EMBEDDING_MODEL).
+# Qwen3-0.6B uint8: MTEB đa ngữ ~64 (mạnh nhất <1GB, 2026), ONNX đã pool+norm sẵn trong file.
+_CUSTOM_MODELS: dict[str, dict] = {
+    "electroglyph/Qwen3-Embedding-0.6B-onnx-uint8": {
+        "dim": 1024, "model_file": "dynamic_uint8.onnx", "size_gb": 0.65,
+    },
+}
+
+
+def _register_custom(name: str) -> None:
+    from fastembed import TextEmbedding
+    from fastembed.common.model_description import ModelSource, PoolingType
+
+    spec = _CUSTOM_MODELS[name]
+    try:
+        TextEmbedding.add_custom_model(
+            model=name, pooling=PoolingType.DISABLED, normalization=False,
+            sources=ModelSource(hf=name), dim=spec["dim"],
+            model_file=spec["model_file"], size_in_gb=spec["size_gb"],
+        )
+    except ValueError:
+        pass  # đã đăng ký trong process này — idempotent
+
+
 @lru_cache
 def _model(name: str):
     from fastembed import TextEmbedding  # lazy import — cần `uv sync --extra ai`
 
+    if name in _CUSTOM_MODELS:
+        _register_custom(name)
     cache = os.environ.get("FASTEMBED_CACHE_PATH") or str(_CACHE_DIR)
     return TextEmbedding(model_name=name, cache_dir=cache)
 

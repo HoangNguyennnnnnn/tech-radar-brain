@@ -333,6 +333,45 @@ def find_duplicates(vault: str | Path, *, threshold: float = 0.92) -> list[dict]
     return out
 
 
+def _assoc_graph(pages: list) -> dict[str, set[str]]:
+    """Đồ thị [[link]] 2 CHIỀU giữa các trang (liên tưởng không hướng; alias resolve được).
+
+    KHÁC `_link_graph` (dreaming, định nghĩa phía dưới — trả target THÔ kể cả note raw):
+    bản này chỉ giữ cạnh wiki↔wiki đã resolve — đặt tên riêng kẻo bị shadow (đã dính thật).
+    """
+    titles = {p.title for p in pages}
+    amap = _alias_map(pages)
+    adj: dict[str, set[str]] = {p.title: set() for p in pages}
+    for p in pages:
+        for m in re.findall(r"\[\[([^\]]+)\]\]", p.body):
+            t = m.split("|")[0].strip()
+            target = t if t in titles else amap.get(_norm_name(t), "")
+            if target and target != p.title and target in adj:
+                adj[p.title].add(target)
+                adj[target].add(p.title)
+    return adj
+
+
+def _ppr(adj: dict[str, set[str]], seeds: dict[str, float], *,
+         alpha: float = 0.15, iters: int = 20) -> dict[str, float]:
+    """Personalized PageRank (power iteration) — trí nhớ LIÊN TƯỞNG kiểu HippoRAG-2 trên
+    đồ thị [[link]] wiki ĐÃ có sẵn (không cần build graph mới). 0 LLM, O(iters·cạnh)."""
+    total = sum(seeds.values()) or 1.0
+    pref = {t: v / total for t, v in seeds.items()}
+    rank = dict(pref)
+    for _ in range(iters):
+        nxt = {t: alpha * pref.get(t, 0.0) for t in adj}
+        for t, out in adj.items():
+            if not out:
+                continue
+            share = (1 - alpha) * rank.get(t, 0.0) / len(out)
+            for u in out:
+                if u in nxt:                 # phòng thủ: cạnh trỏ ra ngoài đồ thị → bỏ
+                    nxt[u] += share
+        rank = nxt
+    return rank
+
+
 def search(
     vault: str | Path,
     query: str,
@@ -341,13 +380,17 @@ def search(
     use_vector: bool = True,
     title_weight: float = 0.20,
     recency_weight: float = 0.10,
+    graph_boost: bool = True,
+    graph_weight: float = 0.15,
 ) -> list[SearchHit]:
     """Hybrid BM25 + cosine trên trang wiki, + thưởng KHỚP-TIÊU-ĐỀ và prior RECENCY nhẹ.
 
     Điểm = relevance (0.5·cosine + 0.5·BM25, chuẩn hoá [0,1])
            + `title_weight`·(tỷ lệ từ query có trong tiêu đề)   ← tìm đúng "trang tên nó"
            + `recency_weight`·recency([0,1], decay nửa đời 180d) ← ưu tiên mới, NHẸ.
-    Trang có 0 khớp chữ (bm25=cos=0) bị loại → recency KHÔNG bao giờ kéo trang lạc đề lên.
+    `graph_boost`: + `graph_weight`·PPR([[link]]) từ seed top-8 — trí nhớ LIÊN TƯỞNG kiểu
+    HippoRAG-2: trang được các hit đầu TRỎ TỚI nổi lên (vd trang Bản đồ link thẳng tới đích).
+    Trang có 0 khớp chữ (bm25=cos=0) bị loại → recency/graph KHÔNG kéo trang lạc đề lên.
     Loại trang archived/superseded (temporal hygiene). Fallback BM25-only nếu embedding lỗi."""
     pages = [p for p in iter_wiki_pages(vault) if _is_active(p)]
     if not pages:
@@ -398,8 +441,20 @@ def search(
     today = datetime.date.today()
     rec = [_recency_score(_page_age_days(p, today)) for p in pages]
 
+    base = [
+        0.5 * cn[i] + 0.5 * bn[i] + title_weight * title_bonus[i] + recency_weight * rec[i]
+        for i in range(n)
+    ]
+    if graph_boost:
+        order = sorted(range(n), key=base.__getitem__, reverse=True)
+        seeds = {pages[i].title: base[i] for i in order[:8] if bm25[i] > 0 or cos[i] > 0}
+        if seeds:
+            pr = _ppr(_assoc_graph(pages), seeds)
+            prn = _norm([pr.get(p.title, 0.0) for p in pages])
+            base = [base[i] + graph_weight * prn[i] for i in range(n)]
+
     def _final(i: int) -> float:
-        return 0.5 * cn[i] + 0.5 * bn[i] + title_weight * title_bonus[i] + recency_weight * rec[i]
+        return base[i]
 
     ranked = sorted(range(n), key=_final, reverse=True)[:k]
     hits: list[SearchHit] = []

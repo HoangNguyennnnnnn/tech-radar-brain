@@ -856,14 +856,18 @@ def bench_public(*, n: int = 200, k: int = 5) -> dict:
         texts = [f"{corpus[i][0]} {corpus[i][1]}" for i in ids]
         docs_toks = [wiki._tok(t) for t in texts]
         title_toks = [set(wiki._tok(t)) for t in titles]
+        import os as _os
+
+        # Lô nhỏ chống nổ RAM (gặp THẬT 2 lần: lô 128 → numpy MemoryError; model 0.6B
+        # còn nổ ONNX 'bad allocation' ở lô 16). SB_BENCH_EMBED_BATCH chỉnh theo máy/model.
+        eb = max(1, int(_os.environ.get("SB_BENCH_EMBED_BATCH", "16")))
         doc_vecs: list[list[float]] = []
-        # lô 16: doc dài ~512 token, lô lớn nổ RAM (128 lô = 384MB float64 → MemoryError
-        # trên máy RAM hạn chế — đã gặp thật). Query ngắn → lô 64 an toàn.
-        for s in range(0, len(texts), 16):
-            doc_vecs += embeddings.embed(texts[s:s + 16])
+        for s in range(0, len(texts), eb):
+            doc_vecs += embeddings.embed(texts[s:s + eb])
         q_vecs: list[list[float]] = []
-        for s in range(0, len(queries), 64):
-            q_vecs += embeddings.embed(queries[s:s + 64])
+        qb = max(eb * 4, 16)
+        for s in range(0, len(queries), qb):
+            q_vecs += embeddings.embed(queries[s:s + qb])
 
         arms = {a: {"hit1": 0.0, "recall": 0.0, "mrr": 0.0} for a in
                 ("dense", "bm25", "hybrid-prod", "rrf", "rrf+title")}

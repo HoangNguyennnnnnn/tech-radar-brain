@@ -841,3 +841,37 @@ def test_find_duplicates_offline_returns_empty(tmp_path: Path, monkeypatch):
 
     monkeypatch.setattr(emb, "embed_cached", boom)
     assert wiki.find_duplicates(tmp_path) == []
+
+
+def test_assoc_graph_resolves_and_filters(tmp_path: Path):
+    """Đồ thị liên tưởng: cạnh wiki↔wiki 2 chiều, resolve alias, BỎ link tới note raw."""
+    _page(tmp_path, "Knowledge Graph", "Nói về [[Ontology]] và [[2026-01-01_raw_note|nguồn]].")
+    _page(tmp_path, "Ontology", "Khái niệm nền.")
+    from secondbrain.wiki import _assoc_graph, _is_active, iter_wiki_pages
+    pages = [p for p in iter_wiki_pages(tmp_path) if _is_active(p)]
+    adj = _assoc_graph(pages)
+    assert "Ontology" in adj["Knowledge Graph"]          # cạnh xuôi
+    assert "Knowledge Graph" in adj["Ontology"]          # 2 chiều
+    assert all(u in adj for out in adj.values() for u in out)   # KHÔNG cạnh trỏ ra ngoài
+
+
+def test_ppr_mass_flows_to_linked(tmp_path: Path):
+    from secondbrain.wiki import _ppr
+    adj = {"A": {"B"}, "B": {"A"}, "C": set()}
+    pr = _ppr(adj, {"A": 1.0})
+    assert pr["B"] > pr.get("C", 0.0)                    # hàng xóm của seed > trang cô lập
+
+
+def test_search_graph_boost_lifts_linked_page(tmp_path: Path, monkeypatch):
+    """Trang bản đồ khớp mạnh + LINK tới trang đích khớp yếu → boost kéo đích lên top."""
+    _page(tmp_path, "Bản đồ RAG", "Tổng quan retrieval. Xem [[Trang Sâu]]. " + "retrieval " * 30)
+    _page(tmp_path, "Trang Sâu", "chi tiết kỹ thuật riêng biệt retrieval")
+    _page(tmp_path, "Trang Lạc", "chủ đề khác hẳn nhưng nhắc retrieval một lần")
+    import secondbrain.embeddings as emb
+    monkeypatch.setattr(emb, "embed", lambda ts, **k: [[1.0, 0.0] for _ in ts])
+    from secondbrain import wiki
+    off = wiki.search(tmp_path, "retrieval tổng quan", k=3, graph_boost=False)
+    on = wiki.search(tmp_path, "retrieval tổng quan", k=3, graph_boost=True)
+    rank_off = [h.title for h in off].index("Trang Sâu")
+    rank_on = [h.title for h in on].index("Trang Sâu")
+    assert rank_on <= rank_off                           # PPR không được làm TỤT trang có link

@@ -157,3 +157,40 @@ def test_scale_probe_grows_with_factor(tmp_path: Path, monkeypatch):
     sc = ev.scale_probe([{"question": "q"}], idx, factors=(1, 2, 4))
     ns = [r["n_chunks"] for r in sc["rows"]]
     assert ns[1] == 2 * ns[0] and ns[2] == 4 * ns[0]                          # tuyến tính
+
+
+def test_bench_bm25_prefers_term_match():
+    """BM25 harness (cùng tham số prod): doc chứa từ khoá phải điểm cao hơn doc không chứa."""
+    docs = [["ai", "agent", "tự", "trị"], ["nấu", "ăn", "món", "việt"], ["ai", "model"]]
+    scores = ev._bm25_scores(docs, ["ai", "agent"])
+    assert scores[0] > scores[2] > scores[1] == 0.0
+
+
+def test_bench_rank_of_orders_desc():
+    r = ev._rank_of([0.1, 0.9, 0.5])
+    assert r[1] == 0 and r[2] == 1 and r[0] == 2
+
+
+def test_bench_loaders_parse_mocked_rows(monkeypatch):
+    """Loader HotpotQA/XQuAD: parse đúng gold + pool corpus dedup (mock fetch, offline)."""
+    hotpot_rows = [{
+        "question": "Ai sáng lập X?",
+        "supporting_facts": {"title": ["A", "B", "A"]},
+        "context": {"title": ["A", "B", "C"],
+                    "sentences": [["A1.", "A2."], ["B1."], ["C1."]]},
+    }]
+    xquad_rows = [
+        {"question": "Thủ đô VN?", "context": "Hà Nội là thủ đô của Việt Nam."},
+        {"question": "Sông nào dài?", "context": "Hà Nội là thủ đô của Việt Nam."},
+    ]
+
+    def fake_fetch(ds, cfg, split, n):
+        return hotpot_rows if "hotpot" in ds else xquad_rows
+
+    monkeypatch.setattr(ev, "_fetch_rows", fake_fetch)
+    q, g, corpus = ev._load_hotpot(1)
+    assert g == [["A", "B"]] and set(corpus) == {"A", "B", "C"}
+    assert corpus["A"][1] == "A1. A2."
+    q2, g2, corpus2 = ev._load_xquad_vi(2)
+    assert len(corpus2) == 1                       # 2 câu cùng đoạn → dedup còn 1 doc
+    assert g2[0] == g2[1]                          # cùng gold id

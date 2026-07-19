@@ -732,3 +732,200 @@ def generate_golden(vault: str | Path, *, n: int = 20) -> list[dict]:
             "answer": obj.get("answer", ""), "type": "single-hop", "status": "draft",
         })
     return out
+
+
+# ── Benchmark CÔNG KHAI (HotpotQA EN đa-hop + XQuAD tiếng Việt) — 0 LLM ────────
+# "Test lớn hơn, cụ thể hơn": đo stack retrieval trên bộ dữ liệu THẬT nghìn-doc
+# thay vì golden set 5 câu, kèm ABLATION 5 arm để trả lời "cải tiến được không?".
+
+_DS_API = ("https://datasets-server.huggingface.co/rows?dataset={ds}"
+           "&config={cfg}&split={split}&offset={off}&limit={lim}")
+
+
+def _fetch_rows(ds: str, cfg: str, split: str, n: int) -> list[dict]:
+    """Tải n rows qua HF datasets-server (phân trang ≤100/call), cache đĩa .bench_wiki/."""
+    import urllib.parse
+    import urllib.request
+
+    cache = Path(".bench_wiki")
+    cache.mkdir(exist_ok=True)
+    fp = cache / f"rows_{ds.replace('/', '-')}_{cfg}_{split}_{n}.json"
+    if fp.exists():
+        return json.loads(fp.read_text(encoding="utf-8"))
+    rows: list[dict] = []
+    off = 0
+    while len(rows) < n:
+        lim = min(100, n - len(rows))
+        url = _DS_API.format(
+            ds=urllib.parse.quote(ds, safe=""), cfg=cfg, split=split, off=off, lim=lim,
+        )
+        req = urllib.request.Request(url, headers={"User-Agent": "SB-bench/1.0"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            batch = json.loads(r.read().decode("utf-8")).get("rows", [])
+        if not batch:
+            break
+        rows += [b["row"] for b in batch]
+        off += lim
+    fp.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+    return rows
+
+
+def _load_hotpot(n: int):
+    """HotpotQA distractor (EN, ĐA-HOP thật): gold = 2 đoạn supporting/câu; corpus gộp
+    toàn bộ đoạn (supporting + distractor) của n câu → pool nghìn-doc khó thật."""
+    rows = _fetch_rows("hotpotqa/hotpot_qa", "distractor", "validation", n)
+    corpus: dict[str, tuple[str, str]] = {}
+    queries: list[str] = []
+    golds: list[list[str]] = []
+    for row in rows:
+        queries.append(row["question"])
+        golds.append(list(dict.fromkeys(row["supporting_facts"]["title"])))
+        for title, sents in zip(
+            row["context"]["title"], row["context"]["sentences"], strict=False,
+        ):
+            corpus.setdefault(title, (title, " ".join(sents)))
+    return queries, golds, corpus
+
+
+def _load_xquad_vi(n: int):
+    """XQuAD tiếng Việt (fallback MLQA vi.vi): gold = đoạn văn chứa đáp án."""
+    import hashlib
+
+    try:
+        rows = _fetch_rows("google/xquad", "xquad.vi", "validation", n)
+    except Exception:  # noqa: BLE001 — datasets-server thiếu config → fallback
+        rows = _fetch_rows("facebook/mlqa", "mlqa.vi.vi", "validation", n)
+    corpus: dict[str, tuple[str, str]] = {}
+    queries: list[str] = []
+    golds: list[list[str]] = []
+    for row in rows:
+        ctx = row["context"].strip()
+        cid = hashlib.sha1(ctx.encode("utf-8")).hexdigest()[:12]
+        corpus.setdefault(cid, (" ".join(ctx.split()[:8]), ctx))
+        queries.append(row["question"])
+        golds.append([cid])
+    return queries, golds, corpus
+
+
+def _bm25_scores(docs_toks: list[list[str]], q_terms: list[str]) -> list[float]:
+    """BM25 y hệt tham số prod (wiki.search): k1=1.5, b=0.75, cùng tokenizer _tok."""
+    import math
+    from collections import Counter
+
+    n = len(docs_toks)
+    avgdl = sum(len(d) for d in docs_toks) / n or 1.0
+    df: Counter = Counter()
+    for d in docs_toks:
+        df.update(set(d))
+    idf = {t: math.log((n - c + 0.5) / (c + 0.5) + 1) for t, c in df.items()}
+    k1, b = 1.5, 0.75
+    out = []
+    for d in docs_toks:
+        tf = Counter(d)
+        out.append(sum(
+            idf.get(t, 0.0) * (tf[t] * (k1 + 1)) / (tf[t] + k1 * (1 - b + b * len(d) / avgdl))
+            for t in q_terms
+        ))
+    return out
+
+
+def _rank_of(scores: list[float]) -> dict[int, int]:
+    """doc_idx → hạng (0 = tốt nhất)."""
+    order = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)
+    return {i: r for r, i in enumerate(order)}
+
+
+def bench_public(*, n: int = 200, k: int = 5) -> dict:
+    """Chạy 5 arm retrieval trên benchmark công khai → metric cụ thể từng arm.
+
+    Arms: dense (cosine) · bm25 · hybrid-prod (0.5/0.5 min-max + 0.2 title — công thức
+    wiki.search hiện hành) · rrf (fusion theo HẠNG, k=60) · rrf+title (RRF 3 danh sách).
+    Metrics: hit@1 · recall@k (tỷ lệ gold trong top-k) · MRR@10. 0 LLM, tái lập được.
+    """
+    from . import embeddings, wiki
+
+    datasets = {
+        "HotpotQA (EN, đa-hop)": _load_hotpot(n),
+        "XQuAD-vi (Tiếng Việt)": _load_xquad_vi(n),
+    }
+    results: dict[str, dict[str, dict[str, float]]] = {}
+    meta: dict[str, dict] = {}
+    for ds_name, (queries, golds, corpus) in datasets.items():
+        ids = list(corpus)
+        titles = [corpus[i][0] for i in ids]
+        texts = [f"{corpus[i][0]} {corpus[i][1]}" for i in ids]
+        docs_toks = [wiki._tok(t) for t in texts]
+        title_toks = [set(wiki._tok(t)) for t in titles]
+        doc_vecs: list[list[float]] = []
+        # lô 16: doc dài ~512 token, lô lớn nổ RAM (128 lô = 384MB float64 → MemoryError
+        # trên máy RAM hạn chế — đã gặp thật). Query ngắn → lô 64 an toàn.
+        for s in range(0, len(texts), 16):
+            doc_vecs += embeddings.embed(texts[s:s + 16])
+        q_vecs: list[list[float]] = []
+        for s in range(0, len(queries), 64):
+            q_vecs += embeddings.embed(queries[s:s + 64])
+
+        arms = {a: {"hit1": 0.0, "recall": 0.0, "mrr": 0.0} for a in
+                ("dense", "bm25", "hybrid-prod", "rrf", "rrf+title")}
+        for qi in range(len(queries)):
+            gold = set(golds[qi])
+            q_terms = wiki._tok(queries[qi])
+            q_set = set(q_terms)
+            cos = [embeddings.cosine(v, q_vecs[qi]) for v in doc_vecs]
+            bm = _bm25_scores(docs_toks, q_terms)
+            tb = [len(q_set & tt) / len(q_set) if q_set else 0.0 for tt in title_toks]
+
+            def _norm(xs: list[float]) -> list[float]:
+                lo, hi = min(xs), max(xs)
+                return [(x - lo) / (hi - lo) if hi > lo else 0.0 for x in xs]
+
+            cn, bn = _norm(cos), _norm(bm)
+            r_cos, r_bm, r_tb = _rank_of(cos), _rank_of(bm), _rank_of(tb)
+            score_by_arm = {
+                "dense": cos,
+                "bm25": bm,
+                "hybrid-prod": [0.5 * cn[i] + 0.5 * bn[i] + 0.2 * tb[i]
+                                for i in range(len(ids))],
+                "rrf": [1 / (60 + r_cos[i]) + 1 / (60 + r_bm[i]) for i in range(len(ids))],
+                "rrf+title": [1 / (60 + r_cos[i]) + 1 / (60 + r_bm[i])
+                              + (1 / (60 + r_tb[i]) if tb[i] > 0 else 0.0)
+                              for i in range(len(ids))],
+            }
+            for arm, scores in score_by_arm.items():
+                top = sorted(range(len(ids)), key=lambda i: scores[i], reverse=True)[:10]
+                top_ids = [ids[i] for i in top]
+                arms[arm]["hit1"] += 1.0 if top_ids[0] in gold else 0.0
+                arms[arm]["recall"] += len(gold & set(top_ids[:k])) / len(gold)
+                rank = next((r for r, d in enumerate(top_ids) if d in gold), None)
+                arms[arm]["mrr"] += 1 / (rank + 1) if rank is not None else 0.0
+        nq = len(queries)
+        results[ds_name] = {a: {m: v / nq for m, v in s.items()} for a, s in arms.items()}
+        meta[ds_name] = {"queries": nq, "docs": len(ids)}
+    return {"results": results, "meta": meta, "k": k}
+
+
+def report_bench(*, n: int = 200, k: int = 5,
+                 out: str | Path = "docs/eval/bench-public.md") -> str:
+    import datetime
+
+    res = bench_public(n=n, k=k)
+    lines = [
+        "# Benchmark CÔNG KHAI — stack retrieval trên dữ liệu thật (0 LLM)", "",
+        f"> `sb eval bench` · {datetime.date.today()} · ablation 5 arm · "
+        "cùng tokenizer/BM25/embedding với prod (`wiki.search`).", "",
+    ]
+    for ds, arms in res["results"].items():
+        m = res["meta"][ds]
+        lines += [f"## {ds} — {m['queries']} câu hỏi · {m['docs']} documents", "",
+                  f"| Arm | hit@1 | recall@{res['k']} | MRR@10 |", "|---|---:|---:|---:|"]
+        best = max(arms, key=lambda a: arms[a]["recall"])
+        for arm, s in arms.items():
+            mark = " ★" if arm == best else ""
+            lines.append(f"| {arm}{mark} | {s['hit1']:.1%} | {s['recall']:.1%} "
+                         f"| {s['mrr']:.3f} |")
+        lines.append("")
+    text = "\n".join(lines)
+    outp = Path(out)
+    outp.parent.mkdir(parents=True, exist_ok=True)
+    outp.write_text(text, encoding="utf-8")
+    return text

@@ -1,0 +1,15 @@
+---
+created: 2026-07-18
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.14957
+published: "Sat, 18 Jul 2026 00:00:00 -0400"
+---
+
+# Contextualized Early Detection of Online Firestorms: A Sequential LLM-Based Approach
+
+> Nguồn: https://arxiv.org/abs/2607.14957 · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+
+arXiv:2607.14957v1 Announce Type: new 
+Abstract: Online firestorms are rapid collective escalations of highly negative user-generated content and may cause substantial reputational and economic damage. Existing detectors usually work with volume signals, sentiment scores, or predefined linguistic features. Such signals are useful, but they capture contextual meaning shifts in evolving discussion threads only indirectly. This paper proposes an LLM-based detection system with two operating modes. The first mode classifies complete Reddit threads retrospectively by combining local chunk-level assessments into a thread-level judgment. The second mode processes threads sequentially and issues early warnings when a sliding window exceeds calibrated thresholds. In this mode, the language model estimates three firestorm indicators: negativity share, escalation level, and contributor count. On a balanced Reddit dataset, the global mode achieves strong classification performance, while the early warning mode reaches high recall and detects escalating threads after only a small number of comments and distinct contributors. The results indicate that LLMs can be used not only for static judgment tasks, but also as repeated estimators in context-aware monitoring of social media discourse.

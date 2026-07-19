@@ -20,7 +20,7 @@ updated: '2026-07-18'
 ## Điểm chính
 
 - Moonshot AI ra mắt Kimi K3, mô hình lớp 3T (2,8 nghìn tỷ tham số) đầu tiên công bố trọng số mở, cạnh tranh với Claude và GPT.
-- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] và Hugging Face hợp tác ra mắt thư viện mã nguồn mở NVIDIA NeMo Automodel giúp tinh chỉnh các mô hình khuếch tán hình ảnh/video ở quy mô lớn.
+- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] và Hugging Face hợp tác ra mắt thư viện mã nguồn mở [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] NeMo Automodel giúp tinh chỉnh các mô hình khuếch tán hình ảnh/video ở quy mô lớn.
 - Nghiên cứu Seer giúp tăng tốc độ xử lý của các mô hình khuếch tán đa phương thức (DMLLM) lên tới 31 lần nhờ cắt bỏ phần tính toán dư thừa.
 - Nghiên cứu chỉ ra mối liên hệ chặt chẽ giữa phân phối đầu ra của LLM và phân phối từ tiếp theo thực nghiệm (ENTD) trong dữ liệu huấn luyện.
 

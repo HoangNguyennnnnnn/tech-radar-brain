@@ -1439,3 +1439,39 @@
 
 ## [2026-07-18] link | 138 link / 116 trang
 → cascade T0/T1 · 12 gray
+
+## [2026-07-19] radar | 10 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-19] evolve | Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ
+→ nối Radar — Chính sách và Quản lý AI, Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng (chi tiết), Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI
+
+## [2026-07-19] evolve | Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM
+→ nối Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI), Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM (chi tiết), Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới
+
+## [2026-07-19] evolve | Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM
+→ nối Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning), Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM), Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L
+
+## [2026-07-19] evolve | Radar — An toàn AI, Vượt rào và Khả năng Giải thích
+→ nối Radar — Nghiên cứu AI- Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery (chi tiết), Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới, Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent
+
+## [2026-07-19] evolve | Radar — AI trong Khoa học, Y tế và Sinh học
+→ nối Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology, Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết)
+
+## [2026-07-19] evolve | Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG
+→ nối Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI), Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết), Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến (chi tiết)
+
+## [2026-07-19] evolve | Radar — AI trong Công nghiệp, Giao thông và Đô thị
+→ nối Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính (chi tiết), Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)
+
+## [2026-07-19] evolve | Radar — Thị trường Xe điện tại Mỹ
+→ nối Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết), Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization
+
+## [2026-07-19] evolve | Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống
+→ nối Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình, Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-19] evolve | Radar — Tài chính, Đầu tư và Tác động Xã hội của AI
+→ nối Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI, Radar — AI trong Sáng tạo, Bản quyền và Kinh tế (chi tiết), Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết)
+
+## [2026-07-19] link | 43 link / 38 trang
+→ cascade T0/T1 · 22 gray

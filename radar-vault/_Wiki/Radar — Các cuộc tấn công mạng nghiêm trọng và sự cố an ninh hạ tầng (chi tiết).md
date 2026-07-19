@@ -20,7 +20,7 @@ An ninh mạng đang trở thành mối đe dọa sinh tồn trực tiếp đố
 
 Ở cấp độ quốc gia, chính phủ Anh và EU đã chính thức quy trách nhiệm cho phân ban Centre 16 thuộc FSB của Nga về cuộc tấn công mạng vào lưới điện Ba Lan vào tháng 12/2025. Kẻ tấn công đã cố gắng triển khai [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] hủy diệt DynoWiper nhằm cắt đứt liên lạc giữa các thiết bị năng lượng tái tạo và nhà vận hành phân phối điện, đe dọa làm mất điện của nửa triệu người dân giữa mùa đông.
 
-Trong lĩnh vực thể thao, công ty an ninh mạng Hudson Rock phát hiện vụ tấn công vào Hiệp hội Bóng đá Argentina (AFA) bởi nhóm "All Egyptian Cyber Warriors" bắt nguồn từ việc một thiết bị của lập trình viên AFA bị nhiễm mã độc infostealer từ tháng 9/2025. Kẻ tấn công đã giữ thông tin đăng nhập này gần một năm trước khi sử dụng để chiếm quyền kiểm soát quản trị hệ thống của AFA nhằm trả đũa trận thua của Ai Cập tại World Cup.
+Trong lĩnh vực thể thao, công ty an ninh mạng Hudson Rock phát hiện vụ tấn công vào Hiệp hội Bóng đá Argentina (AFA) bởi nhóm "All Egyptian Cyber Warriors" bắt nguồn từ việc một thiết bị của lập trình viên AFA bị nhiễm [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] infostealer từ tháng 9/2025. Kẻ tấn công đã giữ thông tin đăng nhập này gần một năm trước khi sử dụng để chiếm quyền kiểm soát quản trị hệ thống của AFA nhằm trả đũa trận thua của Ai Cập tại World Cup.
 
 Ngoài ra, Progress Software đã phải gửi cảnh báo khẩn cấp yêu cầu khách hàng chạy ShareFile Storage Zone Controllers trên máy chủ Windows tự vận hành (on-premises) lập tức tắt máy chủ thủ công để bảo vệ dữ liệu trước một mối đe dọa nghiêm trọng chưa có bản vá.
 

@@ -2,6 +2,7 @@
 
 > Hướng dẫn cho AI agent. Quy ước: diễn giải tiếng Việt, thuật ngữ + định danh code giữ tiếng Anh.
 > **Hợp đồng bảo trì wiki chi tiết: [`vault/_Wiki/_meta/_SCHEMA.md`](vault/_Wiki/_meta/_SCHEMA.md) — đọc trước khi đụng `_Wiki/`.**
+> **Giải thích từng luồng/phương pháp đến bản chất + "hơn SOTA ở đâu": [`docs/KIEN-TRUC-PHUONG-PHAP.md`](docs/KIEN-TRUC-PHUONG-PHAP.md).**
 
 ## 1. Dự án là gì
 

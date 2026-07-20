@@ -20,7 +20,11 @@ VALID_CONFIDENCE = {"low", "medium", "high"}
 VALID_IMPORTANCE = {"low", "medium", "high", "critical"}  # Phase 9A optional field
 
 # Thư mục không coi là "note nội dung" (raw/PARA). _Wiki có lint schema riêng (wiki.py).
-IGNORED_DIRS = {"_Templates", "_Meta", "_Wiki", ".obsidian", ".trash"}
+# Loại cả thư mục CONFIG ẩn (.agents=AGENTS.md cho Codex/GitNexus, .claude=settings, .smart-env=
+# cache plugin) — chúng KHÔNG phải note, validate không nên đòi frontmatter schema ở đó.
+IGNORED_DIRS = {
+    "_Templates", "_Meta", "_Wiki", ".obsidian", ".trash", ".agents", ".claude", ".smart-env",
+}
 
 _WIKILINK_RE = re.compile(r"\[\[([^\]|#]+)")
 

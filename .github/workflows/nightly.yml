@@ -47,12 +47,15 @@ jobs:
           uv run sb radar notes --limit 60
           uv run sb wiki index
 
-      - name: Vault cá nhân — bảo trì 0-LLM (dreaming + lint + Error Book + index)
+      - name: Vault cá nhân — bảo trì 0-LLM (validate + dreaming + lint + Error Book + index)
         env:
           SB_VAULT_PATH: vault
         run: |
           # 1 file CUỐN (overwrite mỗi đêm) thay vì tích file theo ngày → không phình repo.
           uv run sb wiki dream --out docs/nightly-latest.md
+          # validate: phát hiện note thiếu field bắt buộc (type/created/tags/status/confidence) —
+          # note người thả tay dễ thiếu; bắt sớm thay vì đợi rà tay định kỳ.
+          uv run sb validate >> docs/nightly-latest.md || true
           uv run sb wiki lint >> docs/nightly-latest.md || true
           # Error Book (evolvability SOTA): discover lỗi + Layer-1 tự sửa (rebuild index) mỗi đêm.
           uv run sb wiki errorbook --fix >> docs/nightly-latest.md || true

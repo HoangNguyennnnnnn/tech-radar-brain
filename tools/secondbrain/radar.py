@@ -1012,10 +1012,12 @@ def synthesize_notes(
                 c = {**c,
                      "points": _relink_inline_sources(c.get("points"), batch=batch),
                      "detail": _relink_inline_sources(c.get("detail"), batch=batch)}
-                stem = wiki.safe_title(f"Radar — {c['title']}")
+                # canonical_title: ngăn case-collision (LLM tạo 'Radar — X' rồi 'Radar — x')
+                stem = wiki.canonical_title(vault, wiki.safe_title(f"Radar — {c['title']}"))
                 srcs = [batch[i - 1] for i in c["articles"]]
                 detail_stem = (
-                    wiki.safe_title(f"Radar — {c['title']}{_DETAIL_SUFFIX}")
+                    wiki.canonical_title(
+                        vault, wiki.safe_title(f"Radar — {c['title']}{_DETAIL_SUFFIX}"))
                     if c.get("detail") else None
                 )
                 if _upsert_summary_note(wdir, stem, detail_stem, c, srcs, today) == "update":

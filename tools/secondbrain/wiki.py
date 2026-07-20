@@ -1039,6 +1039,24 @@ def _strip_leading_frontmatter(text: str) -> str:
     return text[m.end():].lstrip() if m else text
 
 
+def canonical_title(vault: str | Path, title: str) -> str:
+    """NGĂN case-collision tại nguồn: nếu đã có trang `_Wiki` cùng tên KHÁC hoa/thường, trả về
+    case CANONICAL (bản cũ) thay vì tạo tên lệch.
+
+    Vì sao: Windows case-insensitive → 'X' và 'x' là CÙNG file vật lý, nhưng git (case-sensitive)
+    thấy 2 entry → dirty ping-pong (đã dính bug thật ở radar-vault: 'Sức khỏe' ↔ 'sức khỏe').
+    LLM tạo trang lệch case giữa các lần → guard này khiến lần sau tái dùng đúng bản đầu.
+    """
+    wd = wiki_dir(vault)
+    if not wd.exists():
+        return title
+    low = title.casefold()
+    for p in wd.glob("*.md"):
+        if p.stem.casefold() == low:
+            return p.stem                    # đã có bản cùng tên → dùng case cũ (canonical)
+    return title
+
+
 def write_page(
     vault: str | Path,
     title: str,
@@ -1054,7 +1072,7 @@ def write_page(
 
     KHÔNG gọi LLM. Trả {page, action}. ``aliases`` (chuẩn Obsidian) → khớp link viết tắt/đồng nghĩa.
     """
-    title = safe_title(title)
+    title = canonical_title(vault, safe_title(title))   # ngăn case-collision (tái dùng bản cũ)
     page_file = wiki_dir(vault) / f"{title}.md"
     action = "updated" if page_file.exists() else "created"
     meta = {

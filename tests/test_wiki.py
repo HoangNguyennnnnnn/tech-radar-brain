@@ -856,6 +856,24 @@ def test_search_reranker_optin_reorders_top(tmp_path: Path, monkeypatch):
     assert hits[0].title == "Python (ngôn ngữ)"       # không bật env → không rerank
 
 
+def test_write_page_prevents_case_collision(tmp_path: Path):
+    """LLM tạo 'Sức khỏe' rồi 'sức khỏe' → guard tái dùng bản cũ, KHÔNG sinh file lệch case."""
+    r1 = wiki.write_page(tmp_path, "Sức khỏe", "body 1", page_type="note")
+    assert r1["action"] == "created" and r1["title"] == "Sức khỏe"
+    r2 = wiki.write_page(tmp_path, "sức khỏe", "body 2 cập nhật", page_type="note")
+    assert r2["action"] == "updated"                 # cập nhật bản cũ, không tạo mới
+    assert r2["title"] == "Sức khỏe"                 # dùng case CANONICAL cũ
+    files = list((tmp_path / "_Wiki").glob("*ức khỏe.md"))
+    assert len(files) == 1                            # chỉ 1 file vật lý, không collision
+
+
+def test_canonical_title_returns_existing_case(tmp_path: Path):
+    _page(tmp_path, "GraphRAG", "body")
+    assert wiki.canonical_title(tmp_path, "graphrag") == "GraphRAG"   # khác case → bản cũ
+    assert wiki.canonical_title(tmp_path, "GraphRAG") == "GraphRAG"   # đúng case → nguyên
+    assert wiki.canonical_title(tmp_path, "Mới toanh") == "Mới toanh"  # chưa có → giữ nguyên
+
+
 def test_find_duplicates_skips_designed_detail_pair(tmp_path: Path, monkeypatch):
     """Cặp 2 lớp radar 'X' ↔ 'X (chi tiết)' là THIẾT KẾ (tóm tắt ↔ kho) — không đề xuất gộp."""
     _page(tmp_path, "Radar — AI Y tế", "Điểm chính về AI y tế.")

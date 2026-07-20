@@ -9,7 +9,7 @@
 |---|---|---|---|
 | 1 | Golden set quá nhỏ (5 câu) → số eval chỉ CHỈ BÁO | 🔴 cao | mở rộng `sb eval golden` rồi duyệt tay |
 | 2 | Baseline A1 (naive RAG) CỐ Ý yếu → gap 80% vs 20% bị thổi | 🔴 cao | nói rõ trong report §5; cần thêm A0/A3 |
-| 3 | Chất lượng truy hồi phụ thuộc 1 embed model, KHÔNG reranker | 🟠 vừa | hybrid BM25+cosine + title-boost bù phần nào |
+| 3 | Chất lượng truy hồi phụ thuộc 1 embed model (mpnet) | 🟡 thấp | hybrid BM25+cosine + title-boost + PPR; **reranker cross-encoder opt-in `SB_RERANKER=1`** (HotpotQA 81→91 hit@1, docs/eval/bench-rerank-hotpot.md); embedder Qwen3 opt-in |
 | 4 | Tự-sửa-lỗi nội dung (fact/mâu thuẫn) cần LLM, opt-in/đắt | 🟠 vừa | Error Book structural 0-LLM chạy nền; Layer-2 thủ công |
 | 5 | Chi phí biên dịch LLM + wiki có thể LỖI THỜI so với raw | 🟠 vừa | hash-ledger bỏ nguồn chưa đổi; review_by/archive |
 | 6 | Quy mô: search O(N trang), index.md phẳng, chưa sharding | 🟠 vừa | ổn ở quy mô vừa (89 trang); chưa hierarchical |

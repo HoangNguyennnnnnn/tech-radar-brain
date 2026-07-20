@@ -1511,3 +1511,15 @@
 
 ## [2026-07-20] link | 39 link / 32 trang
 → cascade T0/T1 · 28 gray
+
+## [2026-07-20] lint | 421 trang
+orphan=0 broken=17 stale=0
+
+## [2026-07-20] lint | 421 trang
+orphan=0 broken=1 stale=0
+
+## [2026-07-20] lint | 421 trang
+orphan=0 broken=1 stale=0
+
+## [2026-07-20] lint | 421 trang
+orphan=0 broken=0 stale=0

@@ -19,7 +19,7 @@ updated: 2026-07-09
 **[[Radar — Công nghệ Lái xe Tự động và Hệ thống VLA|Công nghệ Lái xe tự động]] & Mô hình hóa quỹ đạo**
 *   **Mô hình VLA trong lái xe tự động**: Các mô hình Hành động - Ngôn ngữ - Thị giác (VLA) đang chuyển đổi mô hình lái xe tự động bằng cách kết hợp tri thức thế giới và khả năng tuân thủ hướng dẫn ngôn ngữ của các mô hình ngôn ngữ lớn (VLM).
 *   **Hạn chế hiện tại**: Các mô hình VLA hiện tại thường thiếu trí tuệ không gian định hướng lái xe do phụ thuộc quá nhiều vào token hình ảnh phối cảnh và tiền nghiệm ngôn ngữ.
-*   **Giải pháp DriveStack-VLA [[arXiv:2606.24051v1]]**: 
+*   **Giải pháp DriveStack-VLA [[2026-06-24_radar_DriveStack-VLA_Render-Teacher_|arXiv:2606.24051]]**: 
     *   Đưa biểu diễn Bird-Eye-View (BEV) vào bộ giải mã LLM thông qua kết nối kiểu DeepStack.
     *   Đề xuất cơ chế Render-Teacher Alignment để căn chỉnh tiêu điểm cảm nhận của hình ảnh thực tế với hình ảnh raster hóa.
     *   Tích hợp một mô-đun tự phê bình dựa trên đầu (head-based self-critique) để xếp hạng các quỹ đạo được lấy mẫu và tinh chỉnh quỹ đạo tốt nhất nhằm thu hẹp khoảng cách trong việc lựa chọn quỹ đạo đa phương thức.

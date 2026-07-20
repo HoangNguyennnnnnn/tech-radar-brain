@@ -13,7 +13,7 @@ updated: 2026-07-09
 ## Cách hoạt động
 - **Đêm:** GitHub Action (`nightly.yml`) chạy `sb radar crawl` (RSS, 0 LLM) → `sb radar enrich`
   (bù nội dung tin ngắn) → `sb radar notes` (Gemini gom chủ đề 2 lớp) → commit.
-- Tin thô vào `00_Inbox/` (truy nguồn `[[raw]]`). **Sản phẩm** là các cặp trang
+- Tin thô vào `00_Inbox/` (mỗi ý trong trang chi tiết truy nguồn về note raw gốc bằng wiki-link). **Sản phẩm** là các cặp trang
   **`Radar — <chủ đề>`** (Điểm chính) ↔ **`Radar — <chủ đề> (chi tiết)`** (kho tích luỹ),
   cùng **[[Bảng tin nổi cộm]]** (decay theo tuổi tin).
 

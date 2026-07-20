@@ -460,6 +460,19 @@ def radar_dedupe(
     )
 
 
+@radar_app.command("relink")
+def radar_relink(
+    apply: bool = typer.Option(False, "--apply", help="Ghi thay đổi (mặc định DRY-RUN)"),
+) -> None:
+    """Dọn link LLM tự bịa ([[Tin N]]/[[arXiv:ID]]) trong trang radar → [[raw-slug]] (0 LLM)."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    res = radar.relink_pages(vault, apply=apply)
+    verb = "đã sửa" if apply else "sẽ sửa (DRY-RUN, thêm --apply để ghi)"
+    console.print(f"[green]{verb}: {res['links']} link / {res['pages']} trang.[/]")
+
+
 @radar_app.command("feeds")
 def radar_feeds() -> None:
     """In danh sách feed RSS mặc định."""

@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import random
 import re
 import time
@@ -416,6 +417,70 @@ def _cite(r: dict) -> str:
     if r.get("published"):
         cite += f" · 📅 {r['published']}"
     return cite
+
+
+# LLM khi gom tin hay TỰ BỊA link tham chiếu trong body: [[Tin 28]] / [[Bài 5]] (số thứ tự
+# trong digest) hoặc [[arXiv:2606.24051v1]] (ID thấy trong tin). Đó KHÔNG phải trang wiki nào →
+# lint báo broken, và mỗi nightly regenerate lại tái tạo. Chuẩn hoá NGAY khi sinh về [[raw-slug]]
+# THẬT (truy nguyên được) — root-cause fix thay vì vá tay từng nightly.
+_REF_NUM_RE = re.compile(r"\[\[\s*(?:Tin|Bài)\s+(\d+)\s*\]\]", re.IGNORECASE)
+_REF_ARXIV_RE = re.compile(r"\[\[\s*ar[Xx]iv:\s*(\d{4}\.\d{4,5})(?:v\d+)?\s*\]\]")
+
+
+def _relink_inline_sources(
+    text: str, *, batch: list[dict] | None = None, arxiv_pool: list[dict] | None = None,
+) -> str:
+    """Sửa link nội-dòng LLM tự bịa → [[raw-slug]] thật (0 LLM, deterministic).
+
+    ``batch`` (sinh mới): [[Tin N]] map theo SỐ THỨ TỰ digest → file note raw. ``batch=None``
+    (backfill trang cũ): mất ngữ cảnh số → BỎ [[..]] (giữ chữ 'nguồn', hết dangling).
+    ``arxiv_pool`` (mặc định = batch): [[arXiv:ID]] map bằng tìm ID trong title/summary/source/file
+    của record. Không map được → bỏ link (giữ 'arXiv:ID' dạng chữ). An toàn: chỉ đụng 2 mẫu này.
+    """
+    if not text or "[[" not in text:
+        return text
+    pool = arxiv_pool if arxiv_pool is not None else (batch or [])
+
+    def _num(m: re.Match) -> str:
+        n = int(m.group(1))
+        if batch and 1 <= n <= len(batch):
+            return f"[[{batch[n - 1]['file']}|nguồn]]"
+        return "nguồn"
+
+    def _arx(m: re.Match) -> str:
+        aid = m.group(1)
+        for r in pool:
+            hay = f"{r.get('file', '')} {r.get('title', '')} {r.get('summary', '')} " \
+                  f"{r.get('source', '')}"
+            if aid in hay:
+                return f"[[{r['file']}|arXiv:{aid}]]"
+        return f"arXiv:{aid}"
+
+    return _REF_ARXIV_RE.sub(_arx, _REF_NUM_RE.sub(_num, text))
+
+
+def relink_pages(vault: str | Path, *, apply: bool = False) -> dict:
+    """Backfill 0 LLM: dọn link [[Tin N]]/[[arXiv:ID]] còn sót trong MỌI trang radar → [[raw-slug]]
+    (arXiv map toàn kho) hoặc bỏ link. Trả {pages, links, applied}. DRY-RUN nếu apply=False.
+    """
+    from . import wiki
+
+    pool = _recent_radar_records(vault, 0)          # toàn bộ raw để map arXiv
+    pages = links = 0
+    for f in sorted(wiki.wiki_dir(vault).glob("Radar — *.md")):
+        text = f.read_text(encoding="utf-8")
+        n_ref = len(_REF_NUM_RE.findall(text)) + len(_REF_ARXIV_RE.findall(text))
+        if not n_ref:
+            continue
+        new = _relink_inline_sources(text, batch=None, arxiv_pool=pool)
+        if new != text:
+            pages += 1
+            links += n_ref
+            if apply:
+                tmp = f.with_suffix(".md.tmp")
+                tmp.write_text(new, encoding="utf-8")
+                os.replace(tmp, f)                   # ghi-tạm-rồi-thay: không mất file nếu đứt
+    return {"pages": pages, "links": links, "applied": apply}
 
 
 def _render_raw_note(rec: dict, today: str) -> str:
@@ -943,6 +1008,10 @@ def synthesize_notes(
                 canon = _match_existing_topic(c["title"], c.get("points"), existing_index)
                 if canon:                        # tái xuất → gắn về note cũ (không tạo trùng)
                     c = {**c, "title": canon}
+                # Chuẩn hoá link LLM tự bịa ([[Tin N]]/[[arXiv:ID]]) → [[raw-slug]] NGAY khi sinh
+                c = {**c,
+                     "points": _relink_inline_sources(c.get("points"), batch=batch),
+                     "detail": _relink_inline_sources(c.get("detail"), batch=batch)}
                 stem = wiki.safe_title(f"Radar — {c['title']}")
                 srcs = [batch[i - 1] for i in c["articles"]]
                 detail_stem = (
@@ -960,6 +1029,7 @@ def synthesize_notes(
     if mode == "llm":                         # có phân tích → decay + bảng nổi cộm
         archived = _archive_cold_topics(vault, today, archive_days=archive_days)
         _build_trending_topics(vault, today, decay_days=decay_days)
+        relink_pages(vault, apply=True)       # dọn link bịa còn sót ở trang KHÔNG regenerate lô này
     elif not analyze:                         # --no-analyze: chủ ý lấy note thô 1 tin/file
         for r in recs:
             stem = wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}")

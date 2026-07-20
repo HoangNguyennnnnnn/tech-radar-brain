@@ -370,6 +370,58 @@ def test_radar_records_sorted_by_published(tmp_path: Path, monkeypatch):
     assert recs[0]["title"] == "Mới" and recs[-1]["title"] == "Cũ"  # mới nhất lên đầu
 
 
+def test_relink_inline_maps_num_and_arxiv_with_batch():
+    """Sinh mới: [[Tin N]] → file theo số digest; [[arXiv:ID]] → file chứa ID; ngoài phạm vi bỏ."""
+    batch = [
+        {"file": "2026-06-24_radar_ABACUS", "title": "ABACUS unified model",
+         "summary": "arXiv:2606.23835v1 ...", "source": "http://a"},
+        {"file": "2026-06-24_radar_DriveStack", "title": "DriveStack-VLA",
+         "summary": "no id here", "source": "http://b"},
+    ]
+    txt = "Bài A [[Tin 1]] và [[Bài 2]]; xem [[arXiv:2606.23835v1]]; lạc [[Tin 9]]."
+    out = radar._relink_inline_sources(txt, batch=batch)
+    assert "[[2026-06-24_radar_ABACUS|nguồn]]" in out          # Tin 1 → file 1
+    assert "[[2026-06-24_radar_DriveStack|nguồn]]" in out      # Bài 2 → file 2
+    assert "[[2026-06-24_radar_ABACUS|arXiv:2606.23835]]" in out  # arXiv khớp summary file 1
+    assert "[[Tin 9]]" not in out and "nguồn" in out           # ngoài phạm vi → bỏ link
+    assert "[[" in out and "[[Tin" not in out                  # không còn ref bịa
+
+
+def test_relink_backfill_drops_unmapped_num_keeps_arxiv():
+    """Backfill (batch=None): số mất ngữ cảnh → bỏ link; arXiv vẫn map qua pool toàn kho."""
+    pool = [{"file": "2026-07-03_radar_Foo", "title": "Foo", "summary": "id arXiv:2607.00001",
+             "source": ""}]
+    txt = "Ref [[Tin 5]] và [[arXiv:2607.00001]] và [[arXiv:9999.99999]]."
+    out = radar._relink_inline_sources(txt, batch=None, arxiv_pool=pool)
+    assert "[[Tin 5]]" not in out                              # số → bỏ link
+    assert "[[2026-07-03_radar_Foo|arXiv:2607.00001]]" in out  # arXiv map được
+    assert "arXiv:9999.99999" in out and "[[arXiv:9999" not in out  # không map → chữ thường
+
+
+def test_relink_pages_backfill_counts_and_writes(tmp_path: Path):
+    """relink_pages quét trang radar, sửa link bịa, đếm đúng; apply=False không ghi."""
+    from secondbrain import wiki
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True)
+    (inbox / "2026-07-03_radar_Foo.md").write_text(
+        '---\ntype: note\nsource: http://x\npublished: "2026-07-03"\n---\n'
+        "# Foo\n\narXiv:2607.00001\n",
+        encoding="utf-8")
+    wd = wiki.wiki_dir(tmp_path)
+    wd.mkdir(parents=True, exist_ok=True)
+    page = wd / "Radar — Test (chi tiết).md"
+    page.write_text("---\ntype: note\n---\n# Test\n\nÝ A [[Tin 3]], ID [[arXiv:2607.00001]].\n",
+                    encoding="utf-8")
+    dry = radar.relink_pages(tmp_path, apply=False)
+    assert dry["pages"] == 1 and dry["links"] == 2 and dry["applied"] is False
+    assert "[[Tin 3]]" in page.read_text(encoding="utf-8")     # DRY-RUN: chưa ghi
+    radar.relink_pages(tmp_path, apply=True)
+    body = page.read_text(encoding="utf-8")
+    assert "[[Tin 3]]" not in body                             # đã bỏ link số
+    assert "[[2026-07-03_radar_Foo|arXiv:2607.00001]]" in body  # arXiv map raw
+
+
 def _fake_vec(text: str) -> list[float]:
     """Vector 3D giả (0 gọi model) cho test khớp/gộp chủ đề — theo từ khoá."""
     t = text.lower()

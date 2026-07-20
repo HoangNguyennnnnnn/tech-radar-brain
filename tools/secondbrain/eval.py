@@ -837,8 +837,9 @@ _BENCH_SETS = {
 }
 
 
-def _bm25_scores(docs_toks: list[list[str]], q_terms: list[str]) -> list[float]:
-    """BM25 y hệt tham số prod (wiki.search): k1=1.5, b=0.75, cùng tokenizer _tok."""
+def _bm25_prep(docs_toks: list[list[str]]) -> dict:
+    """Tiền xử lý BM25 MỘT LẦN/corpus (tf, idf, độ dài) — trước đây Counter() lại toàn bộ
+    corpus cho MỖI query (200 query × 2000 doc = nghẽn CPU chính của bench)."""
     import math
     from collections import Counter
 
@@ -848,15 +849,23 @@ def _bm25_scores(docs_toks: list[list[str]], q_terms: list[str]) -> list[float]:
     for d in docs_toks:
         df.update(set(d))
     idf = {t: math.log((n - c + 0.5) / (c + 0.5) + 1) for t, c in df.items()}
+    return {"idf": idf, "tfs": [Counter(d) for d in docs_toks],
+            "lens": [len(d) for d in docs_toks], "avgdl": avgdl}
+
+
+def _bm25_scores(docs_toks: list[list[str]], q_terms: list[str], prep: dict | None = None,
+                 ) -> list[float]:
+    """BM25 y hệt tham số prod (wiki.search): k1=1.5, b=0.75, cùng tokenizer _tok."""
+    p = prep or _bm25_prep(docs_toks)
+    idf, avgdl = p["idf"], p["avgdl"]
     k1, b = 1.5, 0.75
-    out = []
-    for d in docs_toks:
-        tf = Counter(d)
-        out.append(sum(
-            idf.get(t, 0.0) * (tf[t] * (k1 + 1)) / (tf[t] + k1 * (1 - b + b * len(d) / avgdl))
+    return [
+        sum(
+            idf.get(t, 0.0) * (tf[t] * (k1 + 1)) / (tf[t] + k1 * (1 - b + b * dl / avgdl))
             for t in q_terms
-        ))
-    return out
+        )
+        for tf, dl in zip(p["tfs"], p["lens"], strict=False)
+    ]
 
 
 def _rank_of(scores: list[float]) -> dict[int, int]:
@@ -901,14 +910,27 @@ def bench_public(*, n: int = 200, k: int = 5, sets: str = "") -> dict:
         for s in range(0, len(queries), qb):
             q_vecs += embeddings.embed(queries[s:s + qb])
 
-        arms = {a: {"hit1": 0.0, "recall": 0.0, "mrr": 0.0} for a in
-                ("dense", "bm25", "hybrid-prod", "rrf", "rrf+title")}
+        # SB_BENCH_RERANK=1 → thêm arm thứ 6: hybrid rồi CE re-score cửa sổ top-20
+        # (cùng cơ chế wiki.search khi bật SB_RERANKER) — đo trước khi tin reranker.
+        rr_on = bool(_os.environ.get("SB_BENCH_RERANK"))
+        arm_names = ["dense", "bm25", "hybrid-prod", "rrf", "rrf+title"] + (
+            ["hybrid+rerank"] if rr_on else [])
+        arms = {a: {"hit1": 0.0, "recall": 0.0, "mrr": 0.0} for a in arm_names}
+        # Cosine numpy matmul (chuẩn hoá 1 lần) + BM25 tiền-xử-lý: trước đây 2 vòng
+        # Python thuần này chiếm ~80% thời gian bench (~25 phút cho 3 bộ).
+        import numpy as _np
+
+        dmat = _np.asarray(doc_vecs, dtype=_np.float32)
+        dmat /= _np.linalg.norm(dmat, axis=1, keepdims=True) + 1e-12
+        qmat = _np.asarray(q_vecs, dtype=_np.float32)
+        qmat /= _np.linalg.norm(qmat, axis=1, keepdims=True) + 1e-12
+        prep = _bm25_prep(docs_toks)
         for qi in range(len(queries)):
             gold = set(golds[qi])
             q_terms = wiki._tok(queries[qi])
             q_set = set(q_terms)
-            cos = [embeddings.cosine(v, q_vecs[qi]) for v in doc_vecs]
-            bm = _bm25_scores(docs_toks, q_terms)
+            cos = (dmat @ qmat[qi]).tolist()
+            bm = _bm25_scores(docs_toks, q_terms, prep)
             tb = [len(q_set & tt) / len(q_set) if q_set else 0.0 for tt in title_toks]
 
             def _norm(xs: list[float]) -> list[float]:
@@ -927,6 +949,14 @@ def bench_public(*, n: int = 200, k: int = 5, sets: str = "") -> dict:
                               + (1 / (60 + r_tb[i]) if tb[i] > 0 else 0.0)
                               for i in range(len(ids))],
             }
+            if rr_on:
+                hy = score_by_arm["hybrid-prod"]
+                top20 = sorted(range(len(ids)), key=hy.__getitem__, reverse=True)[:20]
+                cen = _norm(embeddings.rerank(queries[qi], [texts[i][:1200] for i in top20]))
+                sc, m = list(hy), max(hy)
+                for r, i in enumerate(top20):
+                    sc[i] = m + 1.0 + cen[r]      # cửa sổ top-20 chiếm đầu, xếp theo CE
+                score_by_arm["hybrid+rerank"] = sc
             for arm, scores in score_by_arm.items():
                 top = sorted(range(len(ids)), key=lambda i: scores[i], reverse=True)[:10]
                 top_ids = [ids[i] for i in top]
@@ -945,9 +975,10 @@ def report_bench(*, n: int = 200, k: int = 5,
     import datetime
 
     res = bench_public(n=n, k=k, sets=sets)
+    n_arms = len(next(iter(res["results"].values()))) if res["results"] else 5
     lines = [
         "# Benchmark CÔNG KHAI — stack retrieval trên dữ liệu thật (0 LLM)", "",
-        f"> `sb eval bench` · {datetime.date.today()} · ablation 5 arm · "
+        f"> `sb eval bench` · {datetime.date.today()} · ablation {n_arms} arm · "
         "cùng tokenizer/BM25/embedding với prod (`wiki.search`).", "",
     ]
     for ds, arms in res["results"].items():

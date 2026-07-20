@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import datetime
 import math
+import os
 import re
 from collections import Counter
 from dataclasses import dataclass, field
@@ -319,6 +320,12 @@ def find_duplicates(vault: str | Path, *, threshold: float = 0.92) -> list[dict]
     out: list[dict] = []
     for i in range(len(pages)):
         for j in range(i + 1, len(pages)):
+            # Cặp THIẾT KẾ 2 lớp radar 'X' ↔ 'X (chi tiết)': cùng chủ đề là CHỦ ĐÍCH
+            # (tóm tắt ↔ kho đầy đủ) — không phải bản trùng, đừng đề xuất gộp.
+            ti = pages[i].title.removesuffix(" (chi tiết)")
+            tj = pages[j].title.removesuffix(" (chi tiết)")
+            if ti == tj and pages[i].title != pages[j].title:
+                continue
             s = embeddings.cosine(vecs[i], vecs[j])
             if s < threshold:
                 continue
@@ -418,11 +425,16 @@ def search(
     cos = [0.0] * n
     if use_vector:
         try:
+            import numpy as np
+
             from . import embeddings
 
             page_vecs = _page_vectors(vault, pages)          # cache đĩa, chỉ embed trang mới
             qv = embeddings.embed([query])[0]                 # chỉ embed query mỗi lần hỏi
-            cos = [embeddings.cosine(v, qv) for v in page_vecs]
+            pm = np.asarray(page_vecs, dtype=np.float32)     # matmul thay vòng Python thuần
+            pm /= np.linalg.norm(pm, axis=1, keepdims=True) + 1e-12
+            qa = np.asarray(qv, dtype=np.float32)
+            cos = (pm @ (qa / (np.linalg.norm(qa) + 1e-12))).tolist()
         except Exception:  # noqa: BLE001 — offline / no model → BM25-only
             cos = [0.0] * n
 
@@ -452,6 +464,25 @@ def search(
             pr = _ppr(_assoc_graph(pages), seeds)
             prn = _norm([pr.get(p.title, 0.0) for p in pages])
             base = [base[i] + graph_weight * prn[i] for i in range(n)]
+
+    # Reranker cross-encoder OPT-IN (SB_RERANKER=1 hoặc =tên model): re-score top-20
+    # hybrid bằng CE rồi xếp lại TRONG cửa sổ đó — trả giá chỉ lúc query (~giây CPU).
+    # Guard 0-khớp-chữ giữ nguyên; offline/thiếu model CE → giữ nguyên thứ tự hybrid.
+    if os.environ.get("SB_RERANKER"):
+        order = sorted(range(n), key=base.__getitem__, reverse=True)
+        top = [i for i in order[:20] if bm25[i] > 0 or cos[i] > 0]
+        if top:
+            try:
+                from . import embeddings
+
+                ce = embeddings.rerank(
+                    query, [f"{pages[i].title}\n{pages[i].body[:1200]}" for i in top]
+                )
+                cen, hi = _norm(ce), max(base)
+                for r, i in enumerate(top):
+                    base[i] = hi + 1.0 + cen[r]   # cửa sổ top-20 chiếm đầu, xếp theo CE
+            except Exception:  # noqa: BLE001
+                pass
 
     def _final(i: int) -> float:
         return base[i]

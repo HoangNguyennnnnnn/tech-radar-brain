@@ -829,6 +829,44 @@ def test_find_duplicates_flags_near_dupe_keeps_canonical(tmp_path: Path, monkeyp
     assert dupes[0]["drop"] == "GraphRAG (bản nháp)"
 
 
+def test_search_reranker_optin_reorders_top(tmp_path: Path, monkeypatch):
+    """SB_RERANKER bật → CE re-score cửa sổ top-20: trang CE chấm cao lên đầu."""
+    _page(tmp_path, "Python (ngôn ngữ)", "python python python lập trình code thư viện.")
+    _page(tmp_path, "Trăn Python", "python là loài trăn lớn sống ở châu Á.")
+
+    import secondbrain.embeddings as emb
+
+    monkeypatch.setattr(emb, "embed", lambda ts, **kw: (_ for _ in ()).throw(RuntimeError()))
+    monkeypatch.setenv("SB_RERANKER", "1")
+    monkeypatch.setattr(
+        emb, "rerank", lambda q, docs, **kw: [1.0 if "trăn" in d else 0.0 for d in docs]
+    )
+    hits = wiki.search(tmp_path, "python", k=2)
+    assert hits[0].title == "Trăn Python"             # CE quyết định trong cửa sổ
+
+    monkeypatch.setattr(
+        emb, "rerank", lambda q, docs, **kw: (_ for _ in ()).throw(RuntimeError("no CE"))
+    )
+    hits = wiki.search(tmp_path, "python", k=2)
+    assert hits[0].title == "Python (ngôn ngữ)"       # CE lỗi → giữ thứ tự hybrid (bm25)
+
+    monkeypatch.delenv("SB_RERANKER")
+    monkeypatch.setattr(emb, "rerank", lambda q, docs, **kw: [0.0, 1.0])
+    hits = wiki.search(tmp_path, "python", k=2)
+    assert hits[0].title == "Python (ngôn ngữ)"       # không bật env → không rerank
+
+
+def test_find_duplicates_skips_designed_detail_pair(tmp_path: Path, monkeypatch):
+    """Cặp 2 lớp radar 'X' ↔ 'X (chi tiết)' là THIẾT KẾ (tóm tắt ↔ kho) — không đề xuất gộp."""
+    _page(tmp_path, "Radar — AI Y tế", "Điểm chính về AI y tế.")
+    _page(tmp_path, "Radar — AI Y tế (chi tiết)", "Kho tích luỹ đầy đủ về AI y tế.")
+
+    import secondbrain.embeddings as emb
+
+    monkeypatch.setattr(emb, "embed_cached", lambda ts, p: [[1.0, 0.0] for _ in ts])
+    assert wiki.find_duplicates(tmp_path, threshold=0.92) == []   # vector y hệt vẫn bỏ qua
+
+
 def test_find_duplicates_offline_returns_empty(tmp_path: Path, monkeypatch):
     # Offline / thiếu model embedding → không đề xuất bừa, trả rỗng thay vì sập.
     _page(tmp_path, "A", "Nội dung A.")

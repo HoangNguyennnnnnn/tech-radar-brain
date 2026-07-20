@@ -58,6 +58,30 @@ def embed(texts: list[str], *, model: str | None = None) -> list[list[float]]:
     return [v.tolist() for v in vectors]
 
 
+# Reranker cross-encoder OPT-IN (SB_RERANKER): đọc CẢ query lẫn doc trong 1 lượt →
+# chính xác hơn bi-encoder, nhưng phải chấm từng cặp → chỉ dùng re-score top-N nhỏ.
+# MiniLM-L-6 22M: nhanh trên CPU; đa ngữ kém → đo bench trước khi tin (bench-rerank).
+_RERANK_DEFAULT = "Xenova/ms-marco-MiniLM-L-6-v2"
+
+
+@lru_cache
+def _reranker(name: str):
+    from fastembed.rerank.cross_encoder import TextCrossEncoder  # lazy — cần --extra ai
+
+    cache = os.environ.get("FASTEMBED_CACHE_PATH") or str(_CACHE_DIR)
+    return TextCrossEncoder(model_name=name, cache_dir=cache)
+
+
+def rerank(query: str, docs: list[str], *, model: str | None = None) -> list[float]:
+    """Điểm cross-encoder query↔doc (cao = liên quan hơn; thang tuỳ model, chỉ so trong lô)."""
+    if not docs:
+        return []
+    name = model or os.environ.get("SB_RERANKER") or _RERANK_DEFAULT
+    if name in ("1", "true", "on"):
+        name = _RERANK_DEFAULT
+    return [float(s) for s in _reranker(name).rerank(query, list(docs))]
+
+
 def embed_cached(texts: list[str], cache_path) -> list[list[float]]:
     """Embed với cache đĩa theo hash nội dung — chỉ embed text MỚI/ĐỔI.
 

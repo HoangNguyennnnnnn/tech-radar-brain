@@ -117,6 +117,6 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 
 ## Phát triển
 ```bash
-uv run pytest && uv run ruff check .    # 257 test xanh
+uv run pytest && uv run ruff check .    # 260 test xanh
 ```
 Stack: Python 3.11 · uv · Typer/Rich · python-frontmatter · litellm · fastembed · pytest/ruff.

@@ -379,51 +379,37 @@ class MCPServer:
             return MCPResponse(error={"code": -32603, "message": str(e)}, id=request.id)
 
     def _dispatch(self, name: str, args: dict) -> Any:
-        """Trả về kết quả dict, hoặc None nếu tool không tồn tại."""
-        if name == "read_brain":
-            return self.read_brain(args.get("query"))
-        if name == "reflect_to_brain":
-            return self.reflect_to_brain(args.get("content"), args.get("note_path"))
-        if name == "save_learning":
-            return self.save_learning(
-                question=args.get("question", ""),
-                answer=args.get("answer", ""),
-                tags=args.get("tags"),
-                title=args.get("title"),
-            )
-        if name == "list_notes":
-            return self.list_notes(args.get("folder", "00_Inbox"))
-        if name == "wiki_ingest":
-            return self.wiki_ingest(args.get("source"), args.get("title"))
-        if name == "wiki_query":
-            return self.wiki_query(args.get("question"), args.get("k", 8))
-        if name == "wiki_ask":
-            return self.wiki_ask(args.get("question"), args.get("mode", "auto"), args.get("k", 8))
-        if name == "wiki_read":
-            return self.wiki_read(args.get("paths") or [])
-        if name == "wiki_save":
-            return self.wiki_save(
-                args.get("title"), args.get("body"), args.get("sources"), args.get("aliases")
-            )
-        if name == "wiki_update":
-            return self.wiki_update(
-                args.get("title"), args.get("new_info"),
-                args.get("sources"), args.get("contradicts"),
-            )
-        if name == "wiki_supersede":
-            return self.wiki_supersede(
-                args.get("title"), args.get("old_claim"),
-                args.get("new_claim"), args.get("sources"),
-            )
-        if name == "wiki_lint":
-            return self.wiki_lint()
-        if name == "wiki_dream":
-            return self.wiki_dream(args.get("threshold", 0.55))
-        if name == "capture_from_url":
-            return self.capture_from_url(args.get("url"))
-        if name == "capture_file":
-            return self.capture_file(args.get("path"))
-        return None
+        """Route tool → method. Trả None nếu `name` không có trong bảng (⇒ 'tool not found').
+
+        Dispatch TABLE thay 15 nhánh if — mỗi handler nhận `args` (dict) và tự bóc tham số.
+        Thêm tool mới = thêm 1 dòng; giữ nguyên semantics None-⇒-not-found ở caller (§tools/call).
+        """
+        handlers = {
+            "read_brain": lambda a: self.read_brain(a.get("query")),
+            "reflect_to_brain": lambda a: self.reflect_to_brain(
+                a.get("content"), a.get("note_path")),
+            "save_learning": lambda a: self.save_learning(
+                question=a.get("question", ""), answer=a.get("answer", ""),
+                tags=a.get("tags"), title=a.get("title")),
+            "list_notes": lambda a: self.list_notes(a.get("folder", "00_Inbox")),
+            "wiki_ingest": lambda a: self.wiki_ingest(a.get("source"), a.get("title")),
+            "wiki_query": lambda a: self.wiki_query(a.get("question"), a.get("k", 8)),
+            "wiki_ask": lambda a: self.wiki_ask(
+                a.get("question"), a.get("mode", "auto"), a.get("k", 8)),
+            "wiki_read": lambda a: self.wiki_read(a.get("paths") or []),
+            "wiki_save": lambda a: self.wiki_save(
+                a.get("title"), a.get("body"), a.get("sources"), a.get("aliases")),
+            "wiki_update": lambda a: self.wiki_update(
+                a.get("title"), a.get("new_info"), a.get("sources"), a.get("contradicts")),
+            "wiki_supersede": lambda a: self.wiki_supersede(
+                a.get("title"), a.get("old_claim"), a.get("new_claim"), a.get("sources")),
+            "wiki_lint": lambda a: self.wiki_lint(),
+            "wiki_dream": lambda a: self.wiki_dream(a.get("threshold", 0.55)),
+            "capture_from_url": lambda a: self.capture_from_url(a.get("url")),
+            "capture_file": lambda a: self.capture_file(a.get("path")),
+        }
+        handler = handlers.get(name)
+        return handler(args) if handler else None
 
     # ── search / write ────────────────────────────────────────────────────────
     def read_brain(self, query: str, depth: int = 1) -> dict:

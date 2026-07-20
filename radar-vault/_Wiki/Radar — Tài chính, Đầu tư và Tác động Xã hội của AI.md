@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-19'
+updated: '2026-07-20'
 ---
 
 # Tài chính, Đầu tư và Tác động Xã hội của AI
@@ -25,7 +25,7 @@ updated: '2026-07-19'
 ## Điểm chính
 
 - Đồng sáng lập Index Ventures, Neil Rimer, dự báo sẽ có một làn sóng tái phân phối dòng tiền tích lũy từ AI (tự nguyện hoặc bắt buộc).
-- Dự án ArtSplit sử dụng một "provotype" định lượng đóng góp của AI và con người trong [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp|sáng tạo]] nghệ thuật để thảo luận về quyền sở hữu tác phẩm.
+- Dự án [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí|ArtSplit]] sử dụng một "provotype" định lượng đóng góp của AI và con người trong [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp|sáng tạo]] nghệ thuật để thảo luận về quyền sở hữu tác phẩm.
 - Chỉ số GRAIL giúp đo lường và phân biệt các hành vi phân cực cá nhân của người dùng trên mạng xã hội qua mô hình Generalized Additive Model.
 - Hệ thống LLM tuần tự giúp phát hiện sớm và đưa ra cảnh báo về các "cơn bão dư luận" (online firestorms) tiêu cực trên Reddit.
 - Mô hình XGBoost đạt F1-score 0.84 trong việc phân loại cảm xúc thị trường Bitcoin bằng cách kết hợp dữ liệu on-chain và Twitter.
@@ -43,6 +43,7 @@ updated: '2026-07-19'
 - [[2026-07-18_radar_Decoding_Market_Emotion_from_B|Decoding Market Emotion from Blockchain Activity: A Data-Driven Sentiment Classifier]] · [link](https://arxiv.org/abs/2607.15258) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí]]
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết)]]
 - [[Radar — AI trong Sáng tạo, Bản quyền và Kinh tế (chi tiết)]]
 - [[Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-19
+updated: '2026-07-20'
 ---
 
 # Tác nhân AI và Hệ thống Tìm kiếm/RAG — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-07-19
 - [[2026-07-18_radar_SearchOS-V1_Towards_Robust_Ope|SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration]] · [link](https://arxiv.org/abs/2607.15257) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_SmartRAG_Native_Graph-Based_RA|SmartRAG: Native Graph-Based RAG for Mobile Device]] · [link](https://arxiv.org/abs/2607.14661) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Eta_Given_Delta_Defining_LLM_T|Eta Given Delta: Defining LLM Tool Efficiency With Marginal Tool Utility]] · [link](https://arxiv.org/abs/2607.14108) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]]

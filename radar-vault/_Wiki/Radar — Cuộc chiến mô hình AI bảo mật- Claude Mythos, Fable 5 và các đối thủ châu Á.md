@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-05'
+updated: '2026-07-20'
 ---
 
 # Cuộc chiến mô hình AI bảo mật: Claude Mythos, Fable 5 và các đối thủ châu Á
@@ -37,6 +37,7 @@ updated: '2026-07-05'
 - [[2026-06-28_radar_Trump_Admin_releases_Anthropic|Trump Admin releases Anthropic Mythos to be used by more than 100 US companies, agencies]] · [link](https://techcrunch.com/2026/06/26/trump-admin-releases-anthropic-mythos-to-be-used-by-more-than-100-us-companies-agencies/) · 📅 Sat, 27 Jun 2026 01:01:37 +0000
 
 ## Liên quan
+- [[Radar — Địa chính trị, Quản trị và An toàn AI Toàn cầu]]
 - [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Chính sách và Quản lý AI]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]]

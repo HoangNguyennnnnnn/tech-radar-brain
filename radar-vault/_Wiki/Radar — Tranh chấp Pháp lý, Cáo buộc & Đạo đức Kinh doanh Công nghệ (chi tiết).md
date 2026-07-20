@@ -20,7 +20,7 @@ updated: '2026-07-18'
 
 - **Vụ kiện Apple vs OpenAI**: 
   * Apple đã chính thức đệ đơn kiện OpenAI lên Tòa án Liên bang Quận Bắc California, cáo buộc hành vi đánh cắp bí mật công nghệ (bí mật thương mại) và vi phạm hợp đồng. 
-  * Đơn kiện chỉ đích danh Tang Tan (cựu Phó Chủ tịch thiết kế sản phẩm iPhone/Apple Watch của Apple, hiện là Giám đốc Phần cứng của OpenAI) và Chang Liu. Apple cáo buộc các cựu nhân viên này đã chuyển giao thông tin mật về công nghệ, quy trình và sản phẩm chưa công bố cho OpenAI.
+  * Đơn kiện chỉ đích danh Tang Tan (cựu Phó Chủ tịch thiết kế sản phẩm iPhone/[[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]] Watch của Apple, hiện là Giám đốc Phần cứng của OpenAI) và Chang Liu. Apple cáo buộc các cựu nhân viên này đã chuyển giao thông tin mật về công nghệ, quy trình và sản phẩm chưa công bố cho OpenAI.
   * Cụ thể, Apple cáo buộc Tan đã sử dụng các mật danh dự án bảo mật của Apple trong quá trình tuyển dụng của OpenAI, yêu cầu ứng viên mang linh kiện phần cứng Apple đến phỏng vấn và hướng dẫn nhân viên sắp nghỉ việc cách né tránh quy trình bảo mật của Apple.
   * Vụ việc diễn ra trong bối cảnh OpenAI được cho là đang phát triển thiết bị phần cứng AI riêng (thông qua việc thâu tóm/hợp tác với startup "io" của Jony Ive được OpenAI mua lại với giá 6,5 tỷ USD), đe dọa trực tiếp đến mảng kinh doanh cốt lõi của Apple.
 

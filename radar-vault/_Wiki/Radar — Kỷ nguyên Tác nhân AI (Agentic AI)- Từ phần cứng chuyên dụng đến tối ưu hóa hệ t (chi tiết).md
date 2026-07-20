@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-07-16
+updated: '2026-07-20'
 ---
 
 # Kỷ nguyên Tác nhân AI (Agentic AI): Từ phần cứng chuyên dụng đến tối ưu hóa hệ t — Chi tiết
@@ -35,3 +35,6 @@ updated: 2026-07-16
 - [[2026-07-16_radar_Critic_Experience_Bank_Self-Ev|Critic Experience Bank: Self-Evolving Step-Level Confidence Estimation for LLM Agents]] · [link](https://arxiv.org/abs/2607.12397) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
 - [[2026-07-16_radar_Who_Grades_the_Grader_Co-Evolv|Who Grades the Grader? Co-Evolving Evaluation Metrics and Skills for Self-Improving LLM Agents]] · [link](https://arxiv.org/abs/2607.12790) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
 - [[2026-07-16_radar_Rethinking_the_Evaluation_of_H|Rethinking the Evaluation of Harness Evolution for Agents]] · [link](https://arxiv.org/abs/2607.12227) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng]]

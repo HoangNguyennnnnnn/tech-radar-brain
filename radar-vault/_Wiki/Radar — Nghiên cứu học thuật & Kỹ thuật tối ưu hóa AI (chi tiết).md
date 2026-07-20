@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-17
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-20'
 ---
 
 # Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI — Chi tiết
@@ -40,3 +44,6 @@ source_count: 10
 - [[2026-07-17_radar_CASA-SDF_Curriculum-Aware_Spat|CASA-SDF: Curriculum-Aware Spatial Adaptation with Curvature-Guided Density for Neural Implicit Surface Reconstruction]] · [link](https://arxiv.org/abs/2607.13492) · 📅 Thu, 16 Jul 2026 00:00:00 -0400
 - [[2026-07-17_radar_CAVA_Canonical_Action_Verifica|CAVA: Canonical Action Verification and Attestation for Runtime Governance of Agentic AI Systems]] · [link](https://arxiv.org/abs/2607.13716) · 📅 Thu, 16 Jul 2026 00:00:00 -0400
 - [[2026-07-17_radar_Explaining_Reinforcement_Learn|Explaining Reinforcement Learning Agents via Inductive Logic Programming]] · [link](https://arxiv.org/abs/2607.13655) · 📅 Thu, 16 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM]]

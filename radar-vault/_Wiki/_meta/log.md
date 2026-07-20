@@ -1475,3 +1475,39 @@
 
 ## [2026-07-19] link | 43 link / 38 trang
 → cascade T0/T1 · 22 gray
+
+## [2026-07-20] radar | 10 note
+→ mode=llm · 2 cập nhật · 0 archived
+
+## [2026-07-20] evolve | Radar — Địa chính trị, Quản trị và An toàn AI Toàn cầu
+→ nối Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ (chi tiết), Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á, Radar — Chính sách và Quản lý AI
+
+## [2026-07-20] evolve | Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí
+→ nối Radar — Tài chính, Đầu tư và Tác động Xã hội của AI, Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính, Radar — AI trong Sáng tạo, Bản quyền và Kinh tế (chi tiết)
+
+## [2026-07-20] evolve | Radar — Tâm lý học nhận thức và Hành vi con người khi dùng AI
+→ nối Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở, Radar — Tác nhân AI và Khả năng Giải thích Mô hình, Radar — Giới hạn Đo lường và Đạo đức trong AI Nhận diện Cảm xúc (chi tiết)
+
+## [2026-07-20] evolve | Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc
+→ nối Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI, Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI (chi tiết), Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)
+
+## [2026-07-20] evolve | Radar — Xe tự hành và Công nghệ Giao thông thông minh
+→ nối Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics), Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics) (chi tiết), Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết)
+
+## [2026-07-20] evolve | Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)
+→ nối Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn, Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống, Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG (chi tiết)
+
+## [2026-07-20] evolve | Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM
+→ nối Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI (chi tiết), Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết), Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết)
+
+## [2026-07-20] evolve | Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ, Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t
+
+## [2026-07-20] evolve | Radar — AI trong Khoa học, Y tế và Đời sống
+→ nối Radar — AI trong Khoa học, Y tế và Sinh học, Radar — AI trong Khoa học, Y tế và Sinh học (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết)
+
+## [2026-07-20] evolve | Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng
+→ nối Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống (chi tiết), Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-20] link | 39 link / 32 trang
+→ cascade T0/T1 · 28 gray

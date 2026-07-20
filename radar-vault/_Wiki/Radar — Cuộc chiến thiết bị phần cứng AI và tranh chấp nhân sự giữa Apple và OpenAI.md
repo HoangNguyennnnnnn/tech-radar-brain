@@ -10,7 +10,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-15'
+updated: '2026-07-20'
 ---
 
 # Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI
@@ -34,6 +34,7 @@ updated: '2026-07-15'
 - [[2026-07-14_radar_OpenAI_pushes_back_on_Apple_tr|OpenAI pushes back on Apple trade secret lawsuit]] · [link](https://techcrunch.com/2026/07/14/openai-pushes-back-on-apple-trade-secret-lawsuit/) · 📅 Tue, 14 Jul 2026 22:07:42 +0000
 
 ## Liên quan
+- [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc]]
 - [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết)]]
 - [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]
 - [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết)]]

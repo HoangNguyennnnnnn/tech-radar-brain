@@ -18,7 +18,7 @@ updated: '2026-07-15'
 
 Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và mới theo đúng yêu cầu:
 
-**1. Cuộc chiến nhân sự, phần cứng AI và pháp lý giữa Apple và OpenAI**
+**1. Cuộc chiến nhân sự, phần cứng AI và pháp lý giữa [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]] và OpenAI**
 *   **Sự dịch chuyển nhân sự cấp cao:** 
     *   Theo báo cáo từ Mark Gurman của Bloomberg, Paul Meade – người từng chịu trách nhiệm cho kính thực tế ảo Vision Pro đắt đỏ và dự án kính thông minh AI giá rẻ hơn của Apple – đã đầu quân cho OpenAI. 
     *   Sự ra đi này được cho là hệ quả từ việc John Ternus chuẩn bị lên nắm quyền CEO Apple và tiến hành cải tổ sâu rộng đội ngũ kỹ thuật phần cứng, khiến một số phó chủ tịch cảm thấy vị thế của mình bị ảnh hưởng. 

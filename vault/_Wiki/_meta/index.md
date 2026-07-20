@@ -1,6 +1,6 @@
 ---
 type: moc
-updated: 2026-07-19
+updated: 2026-07-20
 ---
 
 # Index — Catalog wiki

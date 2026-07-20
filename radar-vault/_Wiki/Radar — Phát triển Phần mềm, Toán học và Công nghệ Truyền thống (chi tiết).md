@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-19
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-20'
 ---
 
 # Phát triển Phần mềm, Toán học và Công nghệ Truyền thống — Chi tiết
@@ -36,3 +40,6 @@ source_count: 10
 - [[2026-07-18_radar_CrimeNER_Demo_Named-Entity_Rec|CrimeNER Demo: Named-Entity Recognition in the Crime Domain]] · [link](https://arxiv.org/abs/2607.14800) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Spectral_Concentration_and_Rec|Spectral Concentration and Recovery in Sparse High-Dimensional Random Geometric Graphs]] · [link](https://arxiv.org/abs/2607.14304) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Generalized_Neural_Distributio|Generalized Neural Distributional Regression]] · [link](https://arxiv.org/abs/2607.14122) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng]]

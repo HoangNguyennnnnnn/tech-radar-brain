@@ -10,7 +10,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-17'
+updated: '2026-07-20'
 ---
 
 # Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ
@@ -34,6 +34,7 @@ updated: '2026-07-17'
 - [[2026-07-16_radar_Running_Gemma_4_26B_at_5_token|Running Gemma 4 26B at 5 tokens/sec on a 13-year-old Xeon with no GPU]] · [link](https://www.neomindlabs.com/2026/06/08/running-gemma-4-26b-at-5-tokens-sec-on-a-13-year-old-xeon-with-no-gpu/) · 📅 Wed, 15 Jul 2026 15:34:05 +0000
 
 ## Liên quan
+- [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI]]
 - [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent]]
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI (chi tiết)]]
 - [[Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t]]

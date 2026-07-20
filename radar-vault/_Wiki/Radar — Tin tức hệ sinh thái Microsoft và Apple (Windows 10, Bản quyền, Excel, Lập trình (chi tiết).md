@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-13
 ---
 
 # Tin tức hệ sinh thái Microsoft và Apple (Windows 10, Bản quyền, Excel, Lập trình — Chi tiết
@@ -12,7 +16,7 @@ source_count: 6
 
 ## Tổng hợp đầy đủ
 
-Hệ sinh thái của hai gã khổng lồ công nghệ Microsoft và Apple ghi nhận nhiều cập nhật đáng chú ý về cả pháp lý, phần mềm lẫn cộng đồng.
+Hệ sinh thái của hai gã khổng lồ công nghệ Microsoft và [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]] ghi nhận nhiều cập nhật đáng chú ý về cả pháp lý, phần mềm lẫn cộng đồng.
 
 Về mặt pháp lý, Microsoft đã thất bại tại Tòa án Phúc thẩm Vương quốc Anh trong vụ kiện nhằm ngăn chặn thị trường thứ cấp bán lại các giấy phép Office và Windows on-premises cũ. Lập luận của Microsoft cho rằng các biểu tượng và tệp trợ giúp của Office là tác phẩm sáng tạo được bảo hộ bản quyền đã bị tòa án bác bỏ. Phán quyết này bảo vệ thị trường bán lại giấy phép tại châu Âu và có thể khiến Microsoft phải bồi thường hàng tỷ USD thiệt hại.
 

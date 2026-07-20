@@ -1,15 +1,16 @@
 ---
 type: schema
-updated: 2026-06-19
+updated: 2026-07-20
 ---
 
 # _SCHEMA — Hợp đồng bảo trì LLM-Wiki
 
-> Đây là tài liệu cấu hình cho LLM agent khi làm việc với **lớp wiki** (`vault/_Wiki/`).
+> Cấu hình cho LLM agent khi làm việc với **lớp wiki** (`vault/_Wiki/`).
 > Triết lý: thay vì RAG tra-cứu-lại-mỗi-query, LLM **biên dịch kiến thức MỘT LẦN** vào một
 > wiki markdown liên kết chéo, rồi **giữ nó luôn cập nhật**. Wiki là artifact tích lũy —
 > cross-reference đã có sẵn, mâu thuẫn đã được gắn cờ, synthesis đã phản ánh mọi nguồn đã đọc.
-> Tham khảo: Karpathy "LLM Wiki" pattern; Vannevar Bush "Memex" (1945).
+> Tham khảo: Karpathy "LLM Wiki"; Vannevar Bush "Memex" (1945).
+> **Giải thích từng cơ chế đến bản chất: [`docs/KIEN-TRUC-PHUONG-PHAP.md`](../../../docs/KIEN-TRUC-PHUONG-PHAP.md).**
 
 ## 1. Ba lớp
 
@@ -17,85 +18,96 @@ updated: 2026-06-19
 |---|---|---|---|
 | **Raw sources** | `vault/00_Inbox/` (thả mọi nguồn vào 1 chỗ) | Chỉ con người (curate). LLM **chỉ đọc, KHÔNG sửa** | Bất biến — nguồn sự thật |
 | **Wiki** | `vault/_Wiki/` | **LLM sở hữu hoàn toàn** — tạo/sửa/liên kết | Artifact tích lũy, biên dịch lại từ nguồn |
-| **Schema** | File này + `CLAUDE.md` | Con người + LLM cùng tiến hoá | Cấu hình workflow |
+| **Meta/Schema** | `_Wiki/_meta/` (index/log/persona/error_book) + `CLAUDE.md` | Con người + LLM cùng tiến hoá | Cấu hình workflow |
 
 Con người: tìm nguồn, hỏi câu đúng, định hướng. LLM: tóm tắt, liên kết chéo, sắp xếp, ghi sổ.
 
 ## 2. Loại trang trong `_Wiki/`
 
-| Loại | Frontmatter `type` | Mục đích | Ví dụ |
-|---|---|---|---|
-| **Concept** | `concept` | Một khái niệm, tổng hợp từ ≥1 nguồn | `GraphRAG.md` |
-| **Entity** | `entity` | Người / dự án / tổ chức / sản phẩm | `entities/Neo4j.md` |
-| **Source summary** | `source` | Tóm tắt 1 nguồn raw cụ thể | `sources/RAG_paper_2020.md` |
-| **MOC / Overview** | `moc` | Bản đồ nội dung, gom theo chủ đề | `index.md` (catalog) |
+**Layout PHẲNG**: mọi trang nằm trực tiếp trong `_Wiki/*.md` (không subfolder). `_meta/` chứa
+index/log/persona/schema/error_book; `archive/` (tạo khi cần) chứa trang đã archive.
 
-### Frontmatter chuẩn cho trang wiki
+| `type` | Mục đích | Vào orphan/dream? | Ví dụ |
+|---|---|:--:|---|
+| `concept` | Khái niệm tổng hợp từ ≥1 nguồn | ✅ | `GraphRAG.md` |
+| `entity` | Người / dự án / tổ chức / sản phẩm | ✅ | `Neo4j.md` |
+| `note` | Trang thông tin/tổng hợp (radar, save_learning) — nhẹ hơn concept | ✅ | `Agentic RAG.md` |
+| `guide` | Hướng dẫn / tài liệu vận hành (nav) | ❌ (trong `_NAV_TYPES`) | `Hướng dẫn — …` |
+| `moc` | Bản đồ nội dung (Map of Content) | ❌ (trong `_NAV_TYPES`) | `index.md`, `Bản đồ — …` |
+| `persona` | Hồ sơ chủ nhân (`_meta/_Persona.md`) | — | `_Persona.md` |
+| `schema` / `decision` | File này / trang quyết định | — | `_SCHEMA.md` |
+
+> `_NAV_TYPES = {moc, guide}` → loại khỏi orphan/weak-tie/coverage (đúng: trang nav không phải
+> tri thức từ nguồn). Trang `note` tích luỹ đủ chín có thể nâng thành `concept`.
+
+### Frontmatter chuẩn (entity/concept/note)
 ```yaml
 ---
-type: concept            # concept | entity | source | moc | schema | decision
+type: concept            # concept | entity | note | guide | moc | persona | schema | decision
 tags: [domain/...]       # namespace như CLAUDE.md
-aliases: [Đồ thị tri thức, ナレッジグラフ, Knowledge Graph]  # ĐỦ 3 NGỮ (VN/JP/EN) — xem §2.4
-summary: "Một dòng tóm tắt trang."   # BẮT BUỘC entity/concept — nuôi auto-link T1 + index.md
-sources: ["[[Knowledge_graph]]", "[[PageRank]]"]   # raw notes đã tổng hợp
-updated: 2026-06-19      # ngày sửa gần nhất
+aliases: [Đồ thị tri thức, ナレッジグラフ, Knowledge Graph, KG]   # ĐỦ 3 NGỮ (VN/JP/EN) — §2.4
+summary: "Một dòng tóm tắt trang."     # BẮT BUỘC entity/concept — nuôi auto-link T1 + index.md
+sources: ["[[Knowledge_graph|Wikipedia: Knowledge graph]]"]   # raw notes đã tổng hợp
+updated: 2026-07-20      # ngày sửa gần nhất
 status: draft            # draft | review | evergreen | unverified | superseded
-source_count: 3          # số nguồn đã tích hợp (Dataview đếm được)
+source_count: 3          # số nguồn đã tích hợp
 review_by: 2026-12-01    # (tùy chọn) quá hạn → lint đề xuất archive (temporal hygiene)
-superseded_by: ""        # (tùy chọn) đường dẫn trang thay thế nếu status=superseded
+superseded_by: ""        # (tùy chọn) trang thay thế nếu status=superseded
 ---
 ```
+> `status` thực tế đang dùng: `draft` (mới/đang hoàn thiện), `review` (chờ duyệt), `evergreen`
+> (đã chốt). `unverified`/`superseded` hợp lệ khi cần.
 
 ### 2.4. Aliases đa ngữ & `summary` (nền cho auto-wikilink)
-- **`aliases` khai đủ 3 biến thể VN / JP / EN** cho trang entity/concept → đây là cách RẺ NHẤT
-  đa-ngữ-hoá matching (T0 Aho-Corasick khớp alias, không cần model). Vd trang "Knowledge Graph"
-  khai `aliases: [Đồ thị tri thức, ナレッジグラフ, Knowledge Graph, KG]`. Link `[[Đồ thị tri thức]]`
-  hay `[[KG]]` đều resolve đúng (đã hỗ trợ alias/acronym trong `resolve_link_target`).
-- **`summary` bắt buộc** cho entity/concept: T1 linking dùng nó làm *profile embedding*, `index.md`
+- **`aliases` khai đủ VN / JP / EN** cho entity/concept → cách RẺ NHẤT đa-ngữ-hoá matching
+  (T0 Aho-Corasick khớp alias, 0 model). `[[Đồ thị tri thức]]` hay `[[KG]]` đều resolve đúng.
+- **`summary` bắt buộc** cho entity/concept: T1 linking dùng làm *profile embedding*, `index.md`
   dùng làm dòng catalog. `sb wiki lint` cảnh báo trang thiếu `aliases`/`summary`.
 
 ## 3. Quy ước liên kết
 
-- Trỏ tới **trang wiki khác**: `[[GraphRAG]]` — tên trang ngôn ngữ tự nhiên, có dấu cách.
+- Trỏ **trang wiki khác**: `[[GraphRAG]]` — tên trang ngôn ngữ tự nhiên, có dấu cách.
 - Trích **nguồn raw**: `[[Knowledge_graph|Wikipedia: Knowledge graph]]` (slug | nhãn đọc được).
-- Trang wiki **không trùng tên** với note raw (raw dùng slug `Knowledge_graph`, wiki dùng `Knowledge Graph` hoặc tên synthesis như `GraphRAG`).
+- Trang wiki **KHÔNG trùng tên** note raw (raw slug `Knowledge_graph`; wiki `Knowledge Graph`).
+- Ưu tiên link **2 chiều**; chỉ `[[link]]` tới trang ĐÃ CÓ hoặc entity tạo trong cùng lần ingest
+  (luật Error Book `dangling_link`).
 
 ## 4. Workflow
 
-### 4.1. INGEST (nạp 1 nguồn → tích hợp vào wiki)
-1. Đọc nguồn raw (KHÔNG sửa nó).
-2. Thảo luận takeaway với người dùng.
-3. Viết/cập nhật **trang concept** liên quan trong `_Wiki/` — tổng hợp, không chép.
-4. Cập nhật/ tạo **trang entity** được nhắc tới.
-5. Gắn cờ nếu nguồn mới **mâu thuẫn** với claim cũ (ghi `> ⚠️ Mâu thuẫn: ...`).
-6. Cập nhật `index.md` (thêm/sửa dòng catalog).
-7. Append `log.md`: `## [YYYY-MM-DD] ingest | <tên nguồn>` + 1 dòng tóm tắt + trang đã đụng.
+### 4.1. INGEST (`sb wiki ingest`, tự động — LLM `task=compile`)
+1. Đọc nguồn raw (KHÔNG sửa). Ledger hash bỏ qua nguồn chưa đổi (idempotent).
+2. **Phân rã 1 nguồn → 1 hoặc NHIỀU trang** liên kết chéo (concept chính + entity con). TÍCH HỢP,
+   không chép. `--verify` (WiCER): probe→pin fact mất→recompile, chống mất fact.
+3. Gắn cờ `> ⚠️ Mâu thuẫn:` nếu trái claim cũ (KHÔNG ghi đè im lặng).
+4. Cập nhật `index.md`; append `log.md`: `## [YYYY-MM-DD] ingest | <nguồn>`.
+5. Error Book nhét luật (lỗi lặp trước) vào compile prompt → LLM ngừng lặp lỗi.
 
-### 4.2. QUERY (hỏi-đáp dựa trên wiki)
-1. Đọc `index.md` **trước** để tìm trang liên quan (không cần embedding ở quy mô vừa).
-2. Drill vào các trang đó, đọc, tổng hợp câu trả lời **kèm trích nguồn** (`[[...]]`).
-3. Nếu câu trả lời có giá trị tham khảo lại → **lưu thành trang wiki mới** (đừng để trôi vào chat).
-4. Append `log.md`: `## [date] query | <câu hỏi>`.
+### 4.2. QUERY (`sb wiki query`/`ask`, `--multihop` cho câu đa-hop)
+1. Đọc `index.md` trước → hybrid search (BM25+cosine+title+recency+PPR) → trang liên quan.
+2. Tổng hợp câu trả lời **kèm trích nguồn** `[[...]]` theo mẫu báo cáo phù hợp.
+3. Câu trả lời có giá trị → **lưu thành trang wiki** (`wiki_save`, đừng để trôi vào chat).
+4. Câu đa-hop: compositional retrieval (traverse `[[link]]` + bandit + sufficiency).
 
-### 4.3. LINT (kiểm tra sức khoẻ wiki, định kỳ)
-Rà tìm và đề xuất:
-- **Mâu thuẫn** giữa các trang.
-- **Claim cũ** mà nguồn mới đã thay thế (stale).
-- **Trang orphan** — không có inbound link.
-- **Khái niệm thiếu trang** — được nhắc nhiều nhưng chưa có trang riêng.
-- **Thiếu cross-reference** — 2 trang liên quan chưa link nhau.
-- **Khoảng trống dữ liệu** — chỗ nên tìm thêm nguồn / web search.
-Append `log.md`: `## [date] lint | <số vấn đề tìm thấy>`.
-
-> Hiện có sẵn để tái dùng cho lint: `insight_agent.py` (orphan/contradiction/gap detect),
-> `sb contradictions --detect`, `sb insight`. Lint = gói các thứ này theo lăng kính wiki.
+### 4.3. LINT (`sb wiki lint` + `sb wiki errorbook`, định kỳ, 0 LLM)
+Rà + đề xuất: mâu thuẫn · orphan · broken link · stale · thiếu cross-ref · thiếu aliases/summary
+· `review_by` quá hạn · write-back chưa review. Error Book giữ sổ 7 loại lỗi bền + biến lỗi lặp
+thành luật. `--fix` = Layer-1 an toàn (rebuild index).
 
 ## 5. index.md & log.md
 
-- **index.md** — *content-oriented*. Catalog mọi trang, gom theo category, mỗi dòng: link + tóm tắt 1 dòng + metadata. Cập nhật mỗi ingest. Đọc đầu tiên khi query.
-- **log.md** — *chronological*, append-only. Prefix nhất quán `## [YYYY-MM-DD] <op> | <title>` để parse bằng `grep "^## \[" log.md | tail -5`.
+- **index.md** — *content-oriented*. Catalog mọi trang, mỗi dòng: `- [[Trang]] — tóm tắt`. Cập
+  nhật mỗi ingest (`sb wiki index` sinh lại). Đọc đầu tiên khi query.
+- **log.md** — *chronological*, append-only. Prefix `## [YYYY-MM-DD] <op> | <title>`.
 
-## 6. Quan hệ với GraphRAG/Neo4j cũ
+## 6. Bối cảnh lịch sử (GraphRAG/Neo4j — ĐÃ GỠ)
 
-Ở quy mô vừa (~vài trăm trang), `index.md` + wiki liên kết là ĐỦ — **không bắt buộc** Neo4j/embedding.
-Giữ GraphRAG/`sb ask`/`build_graph` như **tooling tùy chọn khi scale lớn** (search nâng cao), không phải đường chính.
+Dự án từng có tầng GraphRAG/Neo4j/embedding-RAG (Phase 0–20), **đã gỡ ở pivot 2026-06-20**. Ở
+quy mô vừa (~vài trăm trang), `index.md` + wiki liên kết + hybrid search là **đủ** — 0 Neo4j,
+0 vector DB. Xem `git log` nếu cần bối cảnh cũ; **đừng** khôi phục các lệnh `sb ask`/`build_graph`.
+
+## 7. Cơ chế đang chạy (chi tiết ở docs/KIEN-TRUC-PHUONG-PHAP.md)
+
+WiCER (chống mất fact) · Error Book (tự-tiến-hoá, constraint injection) · hybrid search (BM25 +
+cosine + title-boost + recency + PPR liên tưởng) · reranker cross-encoder opt-in (`SB_RERANKER`)
+· cascade auto-wikilink (T0 Aho-Corasick / T1 margin / semantic gate) · multi-hop bandit ·
+memory evolution (add/update/supersede) · multi-AI routing (compile/cheap/privacy).

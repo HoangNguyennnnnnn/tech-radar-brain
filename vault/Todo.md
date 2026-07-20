@@ -1,3 +1,11 @@
+---
+type: note
+created: 2026-06-22
+tags: [type/note]
+status: draft
+confidence: low
+---
+
 # Todo List của hệ thống Second Brain
 
 ## Đang chờ xử lý (Pending)

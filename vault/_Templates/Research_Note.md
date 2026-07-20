@@ -1,4 +1,5 @@
 ---
+type: investigation
 created: <% tp.date.now("YYYY-MM-DD") %>
 tags: [domain/research, type/investigation]
 status: draft

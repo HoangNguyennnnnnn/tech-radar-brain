@@ -1,4 +1,5 @@
 ---
+type: rss-capture
 created: 2026-06-23
 tags: [type/rss-capture, radar]
 status: draft

@@ -1,4 +1,5 @@
 ---
+type: learning
 created: <% tp.date.now("YYYY-MM-DD") %>
 tags: [domain/, type/learning]
 status: draft

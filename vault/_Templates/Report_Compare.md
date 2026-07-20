@@ -1,4 +1,5 @@
 ---
+type: report
 created: <% tp.date.now("YYYY-MM-DD") %>
 tags: [type/report, report/compare]
 status: draft

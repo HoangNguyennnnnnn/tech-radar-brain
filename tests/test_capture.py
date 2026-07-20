@@ -57,7 +57,8 @@ def test_capture_from_url_saves_note(tmp_path: Path):
     assert (tmp_path / result.saved_path).exists()
     content = (tmp_path / result.saved_path).read_text(encoding="utf-8")
     assert "source: https://example.com/rag" in content
-    assert "type/web-capture" in content
+    assert "type/web-capture" in content            # tag facet giữ nguyên (Obsidian nav + mcp)
+    assert "type: web-capture" in content           # field type THỐNG NHẤT (trích từ tag type/)
 
 
 def test_capture_from_url_no_save(tmp_path: Path):

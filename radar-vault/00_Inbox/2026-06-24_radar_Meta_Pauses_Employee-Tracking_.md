@@ -1,4 +1,5 @@
 ---
+type: rss-capture
 confidence: low
 created: 2026-06-24
 published: Wed, 24 Jun 2026 00:28:41 +0000

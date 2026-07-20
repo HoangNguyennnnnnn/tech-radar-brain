@@ -1,4 +1,5 @@
 ---
+type: meeting
 created: <% tp.date.now("YYYY-MM-DD") %>
 tags: [type/meeting]
 status: draft

@@ -176,11 +176,18 @@ def _build_note(
     tags: list[str],
     extra_meta: dict | None = None,
 ) -> str:
-    """Tạo markdown note với frontmatter chuẩn schema."""
+    """Tạo markdown note với frontmatter chuẩn schema.
+
+    Field `type:` (chuẩn thống nhất toàn hệ — xem `_SCHEMA.md` §2) trích từ tag `type/<kind>`
+    đầu tiên; GIỮ tags facet (Obsidian nav + mcp đọc `type/learning`). Note capture dùng
+    `type: <capture-kind>` (web-capture/rss-capture/meeting…), khác enum wiki nhưng CÙNG field.
+    """
     today = date.today().isoformat()
     tag_str = ", ".join(tags)
+    note_type = next((t.split("/", 1)[1] for t in tags if t.startswith("type/")), "note")
     lines = [
         "---",
+        f"type: {note_type}",
         f"created: {today}",
         f"tags: [{tag_str}]",
         "status: draft",

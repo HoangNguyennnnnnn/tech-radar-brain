@@ -1,4 +1,5 @@
 ---
+type: rss-capture
 confidence: low
 created: 2026-06-23
 published: Mon, 22 Jun 2026 20:53:11 +0000
@@ -55,7 +56,8 @@ On Friday, Claude Code creator Boris Cherny made an appearance at Meta’s @Scal
  
  
  
- Russell Brandom has been covering the tech industry since 2012, with a focus on platform policy and emerging technologies. He previously worked at The Verge and Rest of World, and has written for Wired, The Awl and MIT’s Technology Review.
+ Russell Brandom has been covering the tech industry since 2012, with a focus on platform policy and emerging technologies. He previously worked at The Verge and Rest of World, and has written for Wired, The Awl and MIT’s Technology Review.
+
  He can be reached at russell.brandom@techcrunch.com or on Signal at 412-401-5489. 
  
  View Bio 

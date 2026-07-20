@@ -27,6 +27,13 @@ Con người: tìm nguồn, hỏi câu đúng, định hướng. LLM: tóm tắt
 **Layout PHẲNG**: mọi trang nằm trực tiếp trong `_Wiki/*.md` (không subfolder). `_meta/` chứa
 index/log/persona/schema/error_book; `archive/` (tạo khi cần) chứa trang đã archive.
 
+> **Quy ước `type:` THỐNG NHẤT toàn hệ**: MỌI note (raw `00_Inbox`, template `_Templates`, trang
+> `_Wiki`) đều khai field `type:` ở dòng đầu frontmatter + GIỮ `tags` (facet Obsidian nav; mcp đọc
+> `type/learning`). Giá trị khác theo lớp: **wiki** dùng enum bảng dưới (concept/entity/note/guide/
+> moc); **raw/template** dùng *capture-kind* (web-capture · rss-capture · meeting · decision ·
+> file-capture · learning · report · daily · investigation · architecture…). `_build_note` tự trích
+> `type:` từ tag `type/<kind>` đầu tiên → raw + template + wiki đồng nhất một FIELD.
+
 | `type` | Mục đích | Vào orphan/dream? | Ví dụ |
 |---|---|:--:|---|
 | `concept` | Khái niệm tổng hợp từ ≥1 nguồn | ✅ | `GraphRAG.md` |

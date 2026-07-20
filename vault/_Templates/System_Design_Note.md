@@ -1,4 +1,5 @@
 ---
+type: architecture
 created: <% tp.date.now("YYYY-MM-DD") %>
 tags: [domain/system-design, type/architecture]
 status: draft

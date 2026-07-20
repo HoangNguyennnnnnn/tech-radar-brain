@@ -465,4 +465,4 @@ Vì sao hệ thống trông như vậy:
 
 *Tài liệu liên quan: [README.md](../README.md) · [CLAUDE.md](../CLAUDE.md) (cho AI agent) ·
 [_SCHEMA.md](../vault/_Wiki/_meta/_SCHEMA.md) (hợp đồng bảo trì wiki) ·
-[workflow.md](workflow.md) · [measurement-report.md](measurement-report.md).*
+[luong-chi-tiet.md](luong-chi-tiet.md) · [measurement-report.md](measurement-report.md).*

@@ -7,3 +7,21 @@
 {"question": "Self-RAG quyết định khi nào retrieve bằng cơ chế nào?", "gold_notes": ["Self-RAG"], "type": "single-hop", "status": "draft"}
 {"question": "LLM Wiki pattern của Karpathy coi Obsidian là gì?", "gold_notes": ["LLM Wiki Pattern by Andrej Karpathy"], "type": "single-hop", "status": "draft"}
 {"question": "Giá cổ phiếu Anthropic ngày mai là bao nhiêu?", "gold_notes": [], "type": "abstention", "status": "draft"}
+{"question": "Hermes 3 được fine-tune trên dòng mô hình nào?", "gold_notes": ["Hermes 3 (LLM)"], "answer": "Llama 3.1", "type": "single-hop", "status": "draft"}
+{"question": "Hệ thống tìm kiếm ngữ nghĩa hiện đại sử dụng công nghệ gì để biến từ/câu/tài liệu thành vector số?", "gold_notes": ["Semantic Search"], "answer": "vector embedding", "type": "single-hop", "status": "draft"}
+{"question": "Công cụ `wiki_lint` đi kèm với Wiki Compiler App của atomicstrata có chức năng gì?", "gold_notes": ["Wiki Compiler App (atomicstrata)"], "answer": "Dọn dọn link hỏng.", "type": "single-hop", "status": "draft"}
+{"question": "AutoGPT được phát triển bởi ai?", "gold_notes": ["AutoGPT"], "answer": "Significant-Gravitas", "type": "single-hop", "status": "draft"}
+{"question": "Nguyên lý nào được áp dụng trong bước Lựa chọn (Selection) của Genetic Algorithms (GA) và Evolutionary Algorithms (EA)?", "gold_notes": ["Genetic and Evolutionary Algorithms"], "answer": "Nguyên lý kẻ mạnh nhất sống sót.", "type": "single-hop", "status": "draft"}
+{"question": "Thành phần nào của hệ chuyên gia được mô tả là 'bộ não' của hệ thống và chứa các sự kiện, quy tắc cùng kinh nghiệm thực tế?", "gold_notes": ["Expert Systems"], "answer": "Cơ sở tri thức (Knowledge base)", "type": "single-hop", "status": "draft"}
+{"question": "LLM Wiki App (lucasastorian) là bản cài đặt mã nguồn mở của mô hình nào?", "gold_notes": ["LLM Wiki App (lucasastorian)"], "answer": "LLM Wiki Pattern by Andrej Karpathy", "type": "single-hop", "status": "draft"}
+{"question": "Vấn đề pháp lý-đạo đức then chốt của Credit Assignment trong AI Tạo sinh là gì?", "gold_notes": ["Credit Assignment in Generative AI"], "answer": "Làm thế nào để xác định rằng đầu ra của một hệ thống AI tạo sinh được lấy từ nguồn dữ liệu huấn luyện nào, và nên trả công (hoặc ghi công) cho ai.", "type": "single-hop", "status": "draft"}
+{"question": "Hồ sơ chủ nhân (persona) là gì?", "gold_notes": ["Hồ sơ chủ nhân (persona)"], "answer": "Là bản tổng hợp mối quan tâm, cách nghĩ, lĩnh vực và dự án của chủ nhân, được chắt lọc từ chính vault (trang wiki + note thô) rồi tiêm vào mọi câu trả lời.", "type": "single-hop", "status": "draft"}
+{"question": "Transformer là họ kiến trúc mạng nơ-ron dựa trên cơ chế nào?", "gold_notes": ["Transformer (deep learning)"], "answer": "multi-head attention", "type": "single-hop", "status": "draft"}
+{"question": "Theo trang wiki, Hệ chuyên gia (Expert Systems) mô phỏng khả năng ra quyết định của đối tượng nào?", "gold_notes": ["Non-neural network AI"], "answer": "Chuyên gia", "type": "single-hop", "status": "draft"}
+{"question": "Mem0 là kiến trúc bộ nhớ gì cho AI agent?", "gold_notes": ["Mem0"], "answer": "Bộ nhớ dài hạn", "type": "single-hop", "status": "draft"}
+{"question": "Giá trị của Cosine similarity nằm trong khoảng nào?", "gold_notes": ["Cosine similarity"], "answer": "[−1, 1]", "type": "single-hop", "status": "draft"}
+{"question": "Cơ chế 'Nightly Dreaming' trong LLM Wiki được kích hoạt bằng lệnh nào?", "gold_notes": ["Nightly Dreaming (LLM Wiki)"], "answer": "/wiki-dream", "type": "single-hop", "status": "draft"}
+{"question": "Hermes Agent là AI agent tự cải thiện mã nguồn mở của tổ chức nào?", "gold_notes": ["Hermes Agent"], "answer": "AI Hermes (Nous Research)", "type": "single-hop", "status": "draft"}
+{"question": "So với RAG cơ bản, Corrective RAG và Self-RAG mỗi loại thêm cơ chế đánh giá/tự-phản-tư nào?", "gold_notes": ["Corrective RAG", "Self-RAG"], "type": "multi-hop", "status": "draft"}
+{"question": "A-MEM và Mem0 tiếp cận việc lưu và cập nhật bộ nhớ agent khác nhau ra sao?", "gold_notes": ["A-MEM (Agentic Memory)", "Mem0"], "type": "multi-hop", "status": "draft"}
+{"question": "Agentic RAG và Modular RAG khác nhau ở điểm cốt lõi nào về kiến trúc?", "gold_notes": ["Agentic RAG", "Modular RAG"], "type": "multi-hop", "status": "draft"}

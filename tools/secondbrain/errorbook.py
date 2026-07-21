@@ -195,9 +195,11 @@ def autofix(vault: str | Path) -> dict:
 
 
 _FACT_CHECK_PROMPT = (
-    "Kiểm tra TRANG WIKI có claim nào KHÔNG có trong NGUỒN không (bịa/suy diễn quá đà). "
-    "Liệt kê tối đa 3 claim vô căn cứ — mỗi dòng 1 claim NGẮN, bắt đầu '- '. Nếu mọi claim đều "
-    "có căn cứ trong nguồn, trả DUY NHẤT 'OK'.\n\n# NGUỒN\n{src}\n\n# TRANG WIKI\n{page}"
+    "Đối chiếu TRANG WIKI với NGUỒN. CHỈ liệt kê claim bạn CHẮC CHẮN không có trong nguồn — "
+    "số liệu/tên/ngày/quan hệ BỊA rõ ràng. BỎ QUA diễn giải, tóm tắt, hay claim chỉ khác CÁCH "
+    "NÓI; NGHI NGỜ (kể cả do nguồn có thể chưa đầy đủ) thì coi là CÓ căn cứ. Tối đa 3 claim, mỗi "
+    "dòng '- '. Nếu mọi claim đều có căn cứ (hoặc không chắc), trả DUY NHẤT 'OK'."
+    "\n\n# NGUỒN\n{src}\n\n# TRANG WIKI\n{page}"
 )
 
 
@@ -211,7 +213,7 @@ def _sources_text(vault: str | Path, page) -> str:
         slug = str(s).split("|")[0].strip("[] ")
         n = raws.get(slug)
         if n:
-            out.append(n.body[:1500])
+            out.append(n.body[:4000])   # nới (cũ 1500): claim ở CUỐI nguồn hay bị cờ oan
     return "\n\n".join(out)
 
 
@@ -233,8 +235,9 @@ def verify_facts_llm(vault: str | Path, *, limit: int = 10) -> dict:
             continue
         checked += 1
         try:
+            # Cửa sổ rộng (cũ 3000/2000) chống dương-tính-giả do CẮT nguồn — Gemini flash 1M ctx.
             out = llm.complete(
-                _FACT_CHECK_PROMPT.format(src=src_txt[:3000], page=p.body[:2000]), task="cheap",
+                _FACT_CHECK_PROMPT.format(src=src_txt[:12000], page=p.body[:4000]), task="cheap",
             ).strip()
         except Exception:  # noqa: BLE001 — LLM lỗi → bỏ qua trang này
             continue

@@ -44,6 +44,20 @@ def test_naive_retrieve_ranks_by_chunk_cosine(tmp_path: Path, monkeypatch):
     assert got[0] == "Note A"                          # chunk gần query nhất → note nguồn lên đầu
 
 
+def test_naive_retrieve_hybrid_uses_bm25(monkeypatch):
+    """A1-hybrid: BM25 phải ĐỔI thứ hạng so cosine thuần (note chứa từ khoá được kéo lên)."""
+    idx = ev.NaiveIndex(
+        chunks=["alpha alpha alpha", "beta beta beta", "gamma zebra gamma"],
+        sources=["A", "B", "C"],
+        vecs=[[1.0, 0.0], [0.7, 0.71], [0.0, 1.0]],
+    )
+    import secondbrain.embeddings as emb
+    monkeypatch.setattr(emb, "embed", lambda ts: [[1.0, 0.0] for _ in ts])   # query gần A
+    assert ev.naive_retrieve(idx, "zebra", 3) == ["A", "B", "C"]              # cosine: C cuối
+    hyb = ev.naive_retrieve_hybrid(idx, "zebra", 3)
+    assert hyb.index("C") < hyb.index("B")            # BM25 'zebra' kéo C VƯỢT B (cosine: C cuối)
+
+
 def test_report_renders_h2_verdict(monkeypatch):
     monkeypatch.setattr(ev, "eval_qa", lambda v, g, k=8: {
         "n": 2, "k": k, "a1_recall": 0.50, "a2_recall": 0.80,

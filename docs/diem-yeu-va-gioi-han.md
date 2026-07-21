@@ -8,7 +8,7 @@
 | # | Điểm yếu | Mức | Giảm thiểu hiện có |
 |---|---|---|---|
 | 1 | Golden set nhỏ → số eval là CHỈ BÁO | 🟡 vừa | ✅ mở rộng 5→**23 câu** (15 single-hop sinh + 3 multi-hop verify tay + abstention; gold_notes đều tồn tại) → A2 **95.7%** vs A1 34.8% recall@8, multi-hop 100% (report.md). Vẫn nên phủ thêm temporal/knowledge-update |
-| 2 | Baseline A1 (naive RAG) CỐ Ý yếu → gap 80% vs 20% bị thổi | 🔴 cao | nói rõ trong report §5; cần thêm A0/A3 |
+| 2 | Baseline A1 (naive RAG) cosine-thuần có thể là strawman | 🟡 vừa | ✅ thêm **A1-hybrid** (chunk raw + CÙNG hybrid BM25+cosine như A2): đo được A1-hybrid **34.8% = A1** (hybrid KHÔNG cứu naive) vs A2 95.7% → gap là do PARADIGM, không phải thuật toán retrieval. So ngoài (LightRAG/HippoRAG) = non-goal (ethos 0 hạ tầng nặng) |
 | 3 | Chất lượng truy hồi phụ thuộc 1 embed model | 🟡 thấp | mặc định **EmbeddingGemma-300M** (đa ngữ tốt nhất đã đo — dense EN 74.5→91.0, JA 51.5→75.5 hit@1, docs/eval/bench-embeddinggemma.md); hybrid BM25+cosine + title-boost + PPR; **reranker cross-encoder opt-in `SB_RERANKER=1`** (HotpotQA 81→91, bench-rerank-hotpot.md); mpnet/Qwen3 opt-in |
 | 4 | Tự-sửa-lỗi nội dung (fact/mâu thuẫn) cần LLM, opt-in/đắt | 🟠 vừa | Error Book structural 0-LLM chạy nền (0 lỗi mở); Layer-2 fact-check opt-in — ✅ đã giảm dương-tính-giả (nới cửa sổ đối chiếu + prompt bảo thủ) sau khi chạy thử |
 | 5 | Chi phí biên dịch LLM + wiki có thể LỖI THỜI so với raw | 🟠 vừa | hash-ledger bỏ nguồn chưa đổi; review_by/archive |
@@ -24,7 +24,7 @@
 
 ### 1–2. Đo lường còn yếu (nghiêm trọng nhất)
 - **Golden set mở rộng 5→23 câu** (2026-07-21): 15 single-hop (LLM sinh, gold=trang nguồn, đúng-theo-cấu-trúc) + 3 multi-hop (verify tay: Corrective↔Self-RAG, A-MEM↔Mem0, Agentic↔Modular RAG) + abstention. Eval lại: A2 **95.7%** vs A1 34.8% recall@8; single-hop 100%, **multi-hop 100%**. Mẫu lớn hơn ⇒ số vững hơn, nhưng single-hop vẫn hơi "self-test" (hỏi trang bằng chữ của nó); còn thiếu temporal/knowledge-update.
-- **A1 là strawman CHỦ Ý**: chunk dài + embed đa ngữ + KHÔNG rerank → một RAG tinh chỉnh tốt sẽ thu hẹp khoảng cách. Gap thật với SOTA RAG (LightRAG/HippoRAG) chưa đo. Bài SOTA (arXiv 2605.25480) chỉ hơn baseline mạnh **+2…+8 F1**, không phải ×4.
+- **A1 cosine-thuần từng bị nghi là strawman** (thiếu hybrid/rerank). ✅ Đã thêm **A1-hybrid** (chunk raw + CÙNG công thức 0.5 cosine + 0.5 BM25 như A2): kết quả **A1-hybrid = 34.8% = A1** — hybrid KHÔNG cứu được naive, trong khi A2 = 95.7%. ⇒ khoảng cách A1→A2 **không phải** artifact của thuật toán retrieval mà là lợi ích RIÊNG của paradigm compiled-wiki. *Caveat còn lại:* gold_notes là TÊN TRANG wiki (đơn vị của paradigm A2) → có phần thiên vị A2 theo cấu trúc; và so với SOTA RAG NGOÀI (LightRAG/HippoRAG) vẫn chưa đo — đây là **non-goal** có chủ đích (ethos: 0 hạ tầng nặng, markdown-first). Bài SOTA (arXiv 2605.25480) chỉ hơn baseline mạnh **+2…+8 F1**, nên đừng đọc "×3" như hơn-SOTA tuyệt đối.
 - **Recall@5 self-test = 100%** (measurement-report) là **LẠC QUAN**: query trang bằng CHÍNH chữ của nó → gần như luôn trúng. Trên câu hỏi thật lộn xộn sẽ thấp hơn (~70–80%). *Chính report đã tự cảnh báo điều này.*
 
 ### 3. Truy hồi phụ thuộc 1 embed model

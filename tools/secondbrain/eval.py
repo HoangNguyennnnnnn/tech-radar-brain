@@ -68,6 +68,43 @@ def naive_retrieve(idx: NaiveIndex, query: str, k: int = 8) -> list[str]:
     return out
 
 
+def naive_retrieve_hybrid(idx: NaiveIndex, query: str, k: int = 8,
+                          *, chunk_toks=None, prep=None) -> list[str]:
+    """Arm A1-hybrid: chunk raw + HYBRID (0.5 cosine + 0.5 BM25) — baseline CÔNG BẰNG hơn A1.
+
+    Dùng CÙNG thuật toán hybrid như A2 (wiki), chỉ khác: truy trên CHUNK RAW thay vì TRANG
+    COMPILED → tách lợi ích 'paradigm compiled-wiki' khỏi lợi ích 'retrieval hybrid'. Trả lời
+    trung thực câu #2 (A1 cosine-thuần là strawman) mà KHÔNG cần hạ tầng ngoài (LightRAG/HippoRAG).
+    """
+    import numpy as np
+
+    from . import embeddings, wiki
+
+    if not idx.chunks:
+        return []
+    if chunk_toks is None:
+        chunk_toks = [wiki._tok(c) for c in idx.chunks]
+    if prep is None:
+        prep = _bm25_prep(chunk_toks)
+    qv = np.asarray(embeddings.embed([query])[0], dtype=np.float32)
+    dm = np.asarray(idx.vecs, dtype=np.float32)
+    dm /= np.linalg.norm(dm, axis=1, keepdims=True) + 1e-12
+    cos = (dm @ (qv / (np.linalg.norm(qv) + 1e-12))).tolist()
+    bm = _bm25_scores(chunk_toks, wiki._tok(query), prep)
+
+    def _nm(xs: list[float]) -> list[float]:
+        lo, hi = min(xs), max(xs)
+        return [(x - lo) / (hi - lo) if hi > lo else 0.0 for x in xs]
+
+    cn, bn = _nm(cos), _nm(bm)
+    best: dict[str, float] = {}
+    for i, src in enumerate(idx.sources):
+        sc = 0.5 * cn[i] + 0.5 * bn[i]
+        if sc > best.get(src, -1.0):
+            best[src] = sc
+    return sorted(best, key=lambda s: best[s], reverse=True)[:k]
+
+
 def _wiki_hit_sources(vault: str | Path, query: str, k: int = 8) -> list[str]:
     """Arm A2: hybrid search _Wiki → trang → gộp `sources:` (note raw) + chính tên trang."""
     from . import wiki
@@ -107,24 +144,31 @@ class ArmScore:
 
 
 def eval_qa(vault: str | Path, golden: list[dict], *, k: int = 8) -> dict:
-    """Chạy A1 (naive) + A2 (wiki) trên golden set → recall@k trung bình + theo loại câu."""
+    """Chạy A1 (naive cosine) + A1-hybrid (naive + BM25) + A2 (wiki) → recall@k + theo loại câu."""
+    from . import wiki
+
     idx = build_naive_index(vault)
-    a1_sum = a2_sum = 0.0
+    chunk_toks = [wiki._tok(c) for c in idx.chunks]         # BM25 prep 1 lần cho A1-hybrid
+    prep = _bm25_prep(chunk_toks) if chunk_toks else None
+    a1_sum = a1h_sum = a2_sum = 0.0
     by_type: dict[str, list[float]] = {}
     rows = []
     for item in golden:
         q = item["question"]
         gold = item.get("gold_notes", [])
         r1 = recall_at_k(naive_retrieve(idx, q, k), gold)
+        r1h = recall_at_k(
+            naive_retrieve_hybrid(idx, q, k, chunk_toks=chunk_toks, prep=prep), gold)
         r2 = recall_at_k(_wiki_hit_sources(vault, q, k), gold)
         a1_sum += r1
+        a1h_sum += r1h
         a2_sum += r2
         by_type.setdefault(item.get("type", "?"), []).append(r2)
-        rows.append({"question": q, "type": item.get("type", "?"), "a1": r1, "a2": r2})
+        rows.append({"question": q, "type": item.get("type", "?"), "a1": r1, "a1h": r1h, "a2": r2})
     n = len(golden) or 1
     return {
         "n": len(golden), "k": k,
-        "a1_recall": a1_sum / n, "a2_recall": a2_sum / n,
+        "a1_recall": a1_sum / n, "a1h_recall": a1h_sum / n, "a2_recall": a2_sum / n,
         "by_type": {t: sum(v) / len(v) for t, v in by_type.items()},
         "rows": rows,
     }
@@ -158,8 +202,14 @@ def report(vault: str | Path, golden: list[dict], *, k: int = 8) -> str:
         "## Recall@k (gold_notes)",
         "| Arm | Cấu hình | Recall@k |",
         "|---|---|---|",
-        f"| A1 | Naive RAG (chunk raw + embed) | {r['a1_recall'] * 100:.1f}% |",
+        f"| A1 | Naive RAG (chunk raw + cosine thuần) | {r['a1_recall'] * 100:.1f}% |",
+        f"| A1-hybrid | Naive RAG + BM25 (baseline CÔNG BẰNG) "
+        f"| {r.get('a1h_recall', 0) * 100:.1f}% |",
         f"| A2 | Compiled wiki (hybrid + sources) | {r['a2_recall'] * 100:.1f}% |",
+        "",
+        "> A1-hybrid dùng CÙNG thuật toán hybrid với A2, chỉ khác truy trên chunk raw thay vì "
+        "trang compiled → A2 vượt A1-hybrid = lợi ích RIÊNG của paradigm LLM-Wiki (đã tách khỏi "
+        "retrieval). A1→A1-hybrid = lợi ích của hybrid retrieval.",
         "",
         f"**H2:** {verdict}",
         "",

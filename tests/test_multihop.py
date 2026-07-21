@@ -40,7 +40,7 @@ def test_multihop_follows_link_bridge(tmp_path: Path, monkeypatch):
     monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])   # search chỉ thấy A
     # đủ chỉ khi evidence có B (2 trang) → step1 (chỉ A) chưa đủ, step2 (A+B) đủ
     monkeypatch.setattr(
-        wiki, "_judge_answerable", lambda body, q: 5 if "đáp án nằm ở B" in body else 1
+        wiki, "_judge_answerable", lambda body, q, **k: 5 if "đáp án nằm ở B" in body else 1
     )
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
     monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
@@ -58,7 +58,7 @@ def test_multihop_stops_at_budget(tmp_path: Path, monkeypatch):
         nxt = f"P{i + 1}" if i < 5 else "P0"
         _page(tmp_path, f"P{i}", f"nội dung [[{nxt}]]")
     monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("P0")])
-    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 1)     # không bao giờ đủ
+    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q, **k: 1)     # không bao giờ đủ
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
     monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
     import secondbrain.llm as llm
@@ -71,7 +71,7 @@ def test_multihop_browse_first_for_open_ended(tmp_path: Path, monkeypatch):
     """Câu MỞ ('liệt kê') → browse-first."""
     _page(tmp_path, "A", "nội dung")
     monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])
-    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 5)
+    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q, **k: 5)
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
     monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
     import secondbrain.llm as llm
@@ -111,7 +111,7 @@ def test_multihop_bandit_reranks_followed_links(tmp_path: Path, monkeypatch):
             [1.0, 0.0], {"A": [0.5, 0.5], "Near": [1.0, 0.0], "Far": [0.0, 1.0]},
         ),
     )
-    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 1)   # không đủ → traverse
+    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q, **k: 1)   # không đủ → traverse
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
     import secondbrain.llm as llm
     monkeypatch.setattr(llm, "complete", lambda *a, **k: "X")
@@ -123,7 +123,7 @@ def test_multihop_patience_stops_wandering(tmp_path: Path, monkeypatch):
     """Trang không có link mới + chưa đủ → patience đếm → dừng."""
     _page(tmp_path, "A", "cụt, không link")            # đọc A: 0 link mới
     monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])
-    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q: 1)
+    monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q, **k: 1)
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
     monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
     import secondbrain.llm as llm

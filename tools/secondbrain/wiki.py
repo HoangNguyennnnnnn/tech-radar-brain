@@ -94,8 +94,32 @@ def load_persona(vault: str | Path) -> str:
     return load_note(p).body.strip()
 
 
+# Secret/PII precision-first: chỉ khớp định dạng NHẬN DIỆN CHẮC (private key, token nhà cung cấp,
+# hoặc gán `key: <giá-trị-dài-không-cách>`) → err an-toàn (loại note khỏi cloud) mà ít oan cho prose
+# chỉ NHẮC "api key". Note vẫn đọc/ingest được local; chỉ chặn gửi LLM cloud.
+_SECRET_PATTERNS = [
+    re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),                 # khối private key
+    re.compile(r"\bAIza[0-9A-Za-z_\-]{35}\b"),                          # Google API key
+    re.compile(r"\bsk-[A-Za-z0-9]{20,}\b"),                             # OpenAI-style
+    re.compile(r"\bgh[posru]_[A-Za-z0-9]{30,}\b"),                      # GitHub token
+    re.compile(r"\bAKIA[0-9A-Z]{16}\b"),                               # AWS access key
+    re.compile(r"\bxox[baprs]-[A-Za-z0-9\-]{10,}\b"),                  # Slack token
+    re.compile(r"(?i)\b(api[_-]?key|secret|password|passwd|token)\b\s*[:=]\s*"
+               r"['\"]?[A-Za-z0-9/+_\-]{12,}"),                         # gán key: <giá-trị-dài>
+]
+
+
+def _has_secret_content(text: str) -> bool:
+    """True nếu text chứa secret/khoá NHẬN DIỆN CHẮC (precision-first, xem `_SECRET_PATTERNS`)."""
+    return any(p.search(text) for p in _SECRET_PATTERNS)
+
+
 def is_sensitive_note(note: Note) -> bool:
-    """True nếu note phải bị loại khỏi context agent/cloud LLM theo privacy guardrail."""
+    """True nếu note phải bị loại khỏi context agent/cloud LLM theo privacy guardrail.
+
+    Ba tầng: (1) đường dẫn (`secret/`…), (2) frontmatter (tags/classification), (3) QUÉT NỘI DUNG
+    tìm secret/khoá (bắt cả note nhạy cảm QUÊN gắn nhãn → chống lọt lên cloud LLM).
+    """
     markers = {
         "classification/confidential", "confidential", "sensitive", "secret",
         "_sensitive", "secrets",
@@ -110,7 +134,9 @@ def is_sensitive_note(note: Note) -> bool:
             vals.extend(str(x).strip().lower() for x in v)
         elif v:
             vals.append(str(v).strip().lower())
-    return any(v in markers or v.startswith("classification/confidential") for v in vals)
+    if any(v in markers or v.startswith("classification/confidential") for v in vals):
+        return True
+    return _has_secret_content(note.body)
 
 
 _PERSONA_PROMPT = """Bạn đang xây "HỒ SƠ CHỦ NHÂN" để một AI trợ lý nói/nghĩ/quyết định ĐÚNG CHẤT \
@@ -1191,7 +1217,10 @@ def _probe_question(src: Note) -> str:
     return llm.complete(p, task="cheap").strip().splitlines()[0][:200]
 
 
-def _judge_answerable(page_body: str, question: str) -> int:
+def _judge_answerable(page_body: str, question: str, *, on_parse_fail: int = 5) -> int:
+    """Chấm 1–5 mức ĐỦ-thông-tin. `on_parse_fail`: điểm khi LLM trả rác (không có chữ số).
+    Mặc định 5 hợp WiCER (khỏi lặp re-synth vô ích); multihop truyền 1 để KHÔNG dừng traverse
+    sớm khi câu trả lời LLM bị hỏng (patience/budget vẫn chặn lặp vô hạn)."""
     from . import llm
 
     p = (
@@ -1200,7 +1229,7 @@ def _judge_answerable(page_body: str, question: str) -> int:
         f"# Câu hỏi\n{question}\n\n# Trang wiki\n{page_body[:3000]}"
     )
     m = re.search(r"[1-5]", llm.complete(p, task="cheap"))
-    return int(m.group()) if m else 5          # không parse được → coi như đạt (khỏi lặp vô ích)
+    return int(m.group()) if m else on_parse_fail
 
 
 def _diagnose_lost(src: Note, page_body: str, question: str) -> list[str]:
@@ -2437,7 +2466,8 @@ def answer_multihop(
     def _enough(evidence: list[tuple[str, str]]) -> bool:
         combined = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
         try:
-            return _judge_answerable(combined, question) >= suff_threshold
+            # on_parse_fail=1: LLM trả rác → coi CHƯA đủ, cứ traverse (đừng dừng sớm sai)
+            return _judge_answerable(combined, question, on_parse_fail=1) >= suff_threshold
         except Exception:  # noqa: BLE001 — LLM lỗi/thiếu → coi CHƯA đủ, cứ traverse (không sập)
             return False
 

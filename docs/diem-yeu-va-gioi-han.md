@@ -13,10 +13,10 @@
 | 4 | Tự-sửa-lỗi nội dung (fact/mâu thuẫn) cần LLM, opt-in/đắt | 🟠 vừa | Error Book structural 0-LLM chạy nền; Layer-2 thủ công |
 | 5 | Chi phí biên dịch LLM + wiki có thể LỖI THỜI so với raw | 🟠 vừa | hash-ledger bỏ nguồn chưa đổi; review_by/archive |
 | 6 | Quy mô: search O(N trang), index.md phẳng, chưa sharding | 🟠 vừa | ổn ở quy mô vừa (89 trang); chưa hierarchical |
-| 7 | Multi-hop tốn 1 LLM/bước (sufficiency); thiếu LLM → mù | 🟡 thấp | patience/budget chặn; **bandit chọn trang relevance×diversity+UCB → tiêu budget khôn (arXiv 2510.18633)**; degrade trả path |
+| 7 | Multi-hop tốn 1 LLM/bước (sufficiency); thiếu LLM → mù | 🟡 thấp | patience/budget chặn; **bandit chọn trang relevance×diversity+UCB (arXiv 2510.18633)**; ✅ đã vá stop-early: LLM trả rác → coi CHƯA đủ (on_parse_fail=1), không dừng traverse sớm |
 | 8 | Provenance: LLM compile/answer, không GUARANTEE grounded | 🟠 vừa | WiCER verify + trích [[nguồn]] + cờ unverified |
 | 9 | Hạ tầng: MCP từng fragile; single-user, không khoá ghi | 🟡 thấp | đã fix JSON-RPC; log.md union khi merge |
-| 10 | Bảo mật: `is_sensitive_note` là heuristic từ khoá/path | 🟠 vừa | thư mục `secret/` + task=privacy (Ollama local) |
+| 10 | Bảo mật: `is_sensitive_note` là heuristic từ khoá/path | 🟡 thấp | thư mục `secret/` + task=privacy (Ollama local); ✅ đã thêm **quét nội dung** (private key/API token/`key: <giá-trị>`, precision-first — 0 oan trên 89 trang vault) → bắt cả note QUÊN gắn nhãn |
 
 ---
 
@@ -32,7 +32,7 @@
 
 ### 4. Error Book: mạnh cấu trúc, yếu nội dung
 - 5/7 loại lỗi (dangling/incomplete/malformed/index/…) phát hiện **0 LLM** — tốt, chạy nền mỗi đêm. Nhưng **unsupported_fact + cross_page_contradiction** (lỗi NGỮ NGHĨA) cần LLM (`--verify-facts`), **tốn token → mặc định TẮT**. Nên "self-correction" tự động chủ yếu là vệ sinh link/format, chưa bắt bịa fact.
-- Bằng chứng: vault thật còn **34 lỗi mở** (dangling/incomplete/malformed) sau autofix — tức wiki có nợ vệ sinh thật, và constraint injection chỉ giảm lỗi TƯƠNG LAI, không sửa lỗi CŨ.
+- Trạng thái vệ sinh CẤU TRÚC hiện đã sạch (2026-07-21): Error Book **0 lỗi mở / 42 tổng**, broken-link 0, stale 0, mâu thuẫn 0; 8 "thiếu cross-ref" đã autolink. Nợ còn lại là NGỮ NGHĨA: `unsupported_fact`/`cross_page_contradiction` cần LLM (`--verify-facts`), mặc định TẮT → self-correction tự động chủ yếu vệ sinh link/format, chưa bắt bịa fact. (38 trang draft LLM tự viết vẫn chờ người duyệt — hàng đợi review, không phải lỗi.)
 
 ### 5. Chi phí biên dịch + độ tươi
 - `ingest` cần LLM ($). Hash-ledger bỏ nguồn KHÔNG đổi, nhưng nếu nguồn đổi nhiều → tốn lại. Wiki là bản "đã nấu" → có thể **lỗi thời** so với raw nếu không re-ingest; `review_by`/archive giảm nhưng không tự phát hiện fact cũ.
@@ -41,7 +41,7 @@
 - `search` quét cosine trên MỌI trang active (O(N)); `index.md` là danh sách PHẲNG. Ở 89 trang thì nhanh (p50 ~220ms), nhưng **chục nghìn trang** → index cồng kềnh, chọn trang kém (đúng giới hạn bài SOTA nêu). **Chưa có** sharding/hierarchical index. Eval `scale_probe` cho thấy A1 nở tuyến tính; A2 phẳng khi raw TRÙNG, nhưng nội dung MỚI vẫn tăng số trang.
 
 ### 7. Multi-hop phụ thuộc LLM
-- `answer_multihop` gọi LLM chấm "đủ chưa" MỖI bước → chi phí/độ trễ tăng theo số hop. `_judge_answerable` trả 5 khi không parse được → **có thể dừng sớm sai**. Không có LLM → traverse mù (đi theo link tới hết budget). Đã chặn bằng Tmax=15/patience=3.
+- `answer_multihop` gọi LLM chấm "đủ chưa" MỖI bước → chi phí/độ trễ tăng theo số hop. ✅ Đã vá: `_judge_answerable(..., on_parse_fail=1)` khi multihop → LLM trả rác coi là CHƯA đủ (không dừng sớm sai); WiCER vẫn giữ mặc định 5 (khỏi lặp re-synth). Không có LLM → traverse mù tới hết budget. Chặn bằng Tmax=15/patience=3.
 - **Cải thiện (arXiv 2510.18633):** chọn trang frontier theo **bandit** — reward `relevance·(1−max_sim_đã_đọc) + C·√(log/evidence)` (khai thác + phạt trùng + UCB khám phá), 0 LLM (cosine). Tiêu budget khôn hơn FIFO: đọc trang GẦN query trước, tránh trang TRÙNG → phủ nhiều mặt hơn trong cùng Tmax. *Vẫn cần LLM cho sufficiency + tổng hợp cuối.*
 
 ### 8. Provenance / hallucination
@@ -51,7 +51,7 @@
 - MCP từng timeout (đã fix JSON-RPC binary readline + protocolVersion). **Single-user**: không khoá ghi → 2 agent sửa cùng trang có thể đua; `log.md` từng **conflict khi git merge** (đã xử lý bằng union). "Agent-native" multi-hop **phụ thuộc client chịu traverse** — client thụ động sẽ không đi nhiều hop.
 
 ### 10. Bảo mật
-- `is_sensitive_note` dựa **từ khoá + path** (`secret/`, `confidential`…). Note nhạy cảm **gắn nhãn sai** vẫn có thể lọt lên cloud LLM. Không quét nội dung (PII/secret detection).
+- `is_sensitive_note` dùng 3 tầng: (1) path (`secret/`…), (2) frontmatter, (3) ✅ **quét nội dung** (`_has_secret_content`: private key block, API token nhà cung cấp — Google/OpenAI/GitHub/AWS/Slack, hoặc gán `password|api_key|token: <giá-trị ≥12 ký tự>`). Precision-first: 0 oan trên 89 trang vault thật, bắt được note QUÊN gắn nhãn. *Chưa phủ:* PII mềm (số ĐT/CMND/thẻ) vì dễ oan — vẫn dựa nhãn tay cho loại đó.
 
 ---
 
@@ -62,4 +62,4 @@
 - **Đa AI**: route task→model (Claude compile / Gemini cheap / Ollama privacy), không khoá 1 nhà.
 - **Người vẫn nắm quyền**: dry-run + approval gate; raw bất biến (fallback được).
 
-> **Kết:** hệ mạnh ở *kiến trúc & chi phí*, yếu ở *bằng chứng định lượng (golden nhỏ)* và *kiểm chứng nội dung tự động (fact-check đắt)*. Ưu tiên vá: (1) mở rộng golden set + thêm baseline mạnh; (2) bật Layer-2 fact-check định kỳ; (3) reranker nhẹ cho retrieval.
+> **Kết:** hệ mạnh ở *kiến trúc & chi phí*, yếu còn lại ở *bằng chứng định lượng (golden nhỏ)* và *kiểm chứng nội dung tự động (fact-check đắt)*. Đã vá vòng 2026-07-21: embedder EmbeddingGemma (đa ngữ tốt nhất đã đo) · reranker CE opt-in · multihop stop-early · quét secret nội dung · vệ sinh cấu trúc (0 lỗi mở). **Ưu tiên còn lại (cần người/LLM):** (1) mở rộng golden set + thêm baseline RAG mạnh (đo gap thật); (2) bật Layer-2 fact-check định kỳ để bắt bịa fact.

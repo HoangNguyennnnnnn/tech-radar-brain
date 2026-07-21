@@ -51,7 +51,7 @@ updated: '2026-07-21'
 - [[Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng]]
 - [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]
-- [[Radar — Thị trường IPO và Xu hướng Đầu tư Công nghệ]]
+- [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật]]
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp]]

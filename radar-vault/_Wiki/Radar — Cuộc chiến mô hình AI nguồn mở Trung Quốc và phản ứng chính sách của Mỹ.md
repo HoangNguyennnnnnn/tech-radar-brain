@@ -41,5 +41,5 @@ updated: '2026-07-21'
 
 ## Liên quan
 - [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
-- [[Radar — Địa chính trị, Quản trị và An toàn AI Toàn cầu]]
+- [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
 - [[Radar — Chính sách và Quản lý AI]]

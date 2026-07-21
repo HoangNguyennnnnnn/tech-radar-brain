@@ -38,7 +38,7 @@ updated: '2026-07-08'
 - [[Radar — Thiết bị Phần cứng AI Thế hệ mới]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]
-- [[Radar — Thị trường IPO và Xu hướng Đầu tư Công nghệ]]
+- [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]]
 - [[Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n (chi tiết)]]
 - [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết)]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]

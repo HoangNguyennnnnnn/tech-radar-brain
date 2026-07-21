@@ -42,7 +42,7 @@ AI đang thâm nhập sâu vào các nghiên cứu y sinh và hỗ trợ lâm s�
 
 ## Liên quan
 - [[Radar — AI trong Khoa học, Y tế và Đời sống]]
-- [[Radar — AI trong Khoa học, Y tế và Sinh học]]
+- [[Radar — AI trong Khoa học, Y tế và Đời sống]]
 - [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT]]
 - [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]]

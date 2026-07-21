@@ -53,4 +53,4 @@ updated: '2026-07-21'
 ## Liên quan
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology (chi tiết)]]
-- [[Radar — AI trong Khoa học, Y tế và Sinh học (chi tiết)]]
+- [[Radar — AI trong Khoa học, Y tế và Đời sống (chi tiết)]]

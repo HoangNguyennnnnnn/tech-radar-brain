@@ -41,7 +41,7 @@ updated: '2026-07-21'
 
 ## Liên quan
 - [[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)]]
-- [[Radar — AI trong Khoa học, Y tế và Sinh học]]
+- [[Radar — AI trong Khoa học, Y tế và Đời sống]]
 - [[Radar — Ứng dụng AI trong Nông nghiệp và Nhận diện sinh học]]
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật]]

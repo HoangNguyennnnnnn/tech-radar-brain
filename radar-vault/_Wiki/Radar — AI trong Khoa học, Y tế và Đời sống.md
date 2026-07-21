@@ -6,6 +6,9 @@ aliases:
 - RTS Smoother
 - LLPR
 - BirdCLEF+ 2026
+- BrainPilot
+- Single-Cell Biology
+- Active Learning
 source_count: 8
 status: draft
 tags:
@@ -23,11 +26,15 @@ updated: '2026-07-20'
 
 ## Điểm chính
 
-- Mô hình [[Radar — AI trong Khoa học, Y tế và Sinh học|scVision]] chuyển đổi transcriptome của tế bào đơn thành hình ảnh liên tục, mở ra phương pháp phân tích sinh học tế bào bằng thị giác máy tính.
+- Mô hình [[Radar — AI trong Khoa học, Y tế và Đời sống|scVision]] chuyển đổi transcriptome của tế bào đơn thành hình ảnh liên tục, mở ra phương pháp phân tích sinh học tế bào bằng thị giác máy tính.
 - Sử dụng Stable Diffusion 2.1 tạo ảnh CT ngực COVID-19 tổng hợp giúp giảm thiểu và phát hiện định kiến chủng tộc trong các bộ phân loại bệnh.
 - DynaBase rút gọn mô hình DynaMix phức tạp xuống dạng 2 tham số cực kỳ đơn giản nhưng vẫn tái cấu trúc chính xác các hệ động lực hỗn loạn.
 - Thuật toán LLPR giúp các mô hình trường lực học máy (MLFF) đạt độ chính xác tối đa với số lượng nhãn dữ liệu cực kỳ ít.
 - Đội ngũ DS@GT ARC chia sẻ giải pháp kết hợp Perch v2 và HGNetV2-B0 đạt thứ hạng cao tại cuộc thi phát hiện tiếng kêu động vật BirdCLEF+ 2026.
+- [[Radar — AI trong Khoa học, Y tế và Đời sống|scVision]] chuyển đổi transcriptome của tế bào thành hình ảnh liên tục, biến việc biểu diễn sinh học đơn bào thành một bài toán thị giác máy tính.
+- BrainPilot là hệ thống đa tác nhân mã nguồn mở giúp tăng tốc nghiên cứu não bộ thông qua cơ sở tri thức và kiểm toán Graph of Trace.
+- Ảnh y tế tổng hợp từ Stable Diffusion 2.1 giúp giảm thiểu thiên vị nhân khẩu học trong huấn luyện và phát hiện thiên vị trong đánh giá bộ phân loại bệnh.
+- Phương pháp LLPR giúp tối ưu hóa việc chọn mẫu huấn luyện cho các trường lực học máy (MLFFs), đạt độ chính xác cao với ít nhãn dữ liệu hơn.
 
 ## Chi tiết
 
@@ -45,5 +52,5 @@ updated: '2026-07-20'
 
 ## Liên quan
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần (chi tiết)]]
-- [[Radar — AI trong Khoa học, Y tế và Sinh học (chi tiết)]]
-- [[Radar — AI trong Khoa học, Y tế và Sinh học]]
+- [[Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology]]
+- [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn (chi tiết)]]

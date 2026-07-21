@@ -52,6 +52,6 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 - [[2026-07-04_radar_Itextsuperscript2RiMA_Spectral|I\textsuperscript{2}RiMA: Spectral Riemannian Representation with Temporal Attention for Mental Stress Detection based on EEG Signals]] · [link](https://arxiv.org/abs/2607.01279) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — AI trong Khoa học, Y tế và Sinh học]]
+- [[Radar — AI trong Khoa học, Y tế và Đời sống]]
 - [[Radar — Y tế và Chăm sóc sức khỏe công nghệ cao]]
 - [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT]]

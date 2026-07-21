@@ -30,5 +30,5 @@ Về câu hỏi liệu có bong bóng hạ tầng AI hay không, Chang Xu nhận
 ## Liên quan
 - [[Radar — Đầu tư, Nhân sự & Xu hướng thị trường Công nghệ-AI]]
 - [[Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng]]
-- [[Radar — Thị trường IPO và Xu hướng Đầu tư Công nghệ]]
+- [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]

@@ -102,8 +102,8 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 
 ## Hiệu quả & chi phí
 
-- **Search:** vault thật 89 trang → recall@5 **100%** (self-test), latency **~172ms**; golden set paraphrase: recall@8 **90%**.
-- **Eval A/B:** compiled wiki **80%** vs naive RAG **20%** @k=8; nhiễu bản trùng → wiki miễn nhiễm ([eval/report.md](docs/eval/report.md)).
+- **Search:** vault thật ~89 trang → recall@5 **100%** self-test (lạc quan), latency **~172ms**; **golden 23 câu → A2 recall@8 95.7%** (multi-hop 100%).
+- **Eval A/B:** compiled wiki **95.7%** vs naive RAG **34.8%** @k=8 — naive + hybrid + reranker vẫn ≤34.8% → gap là *paradigm* (bench công khai HotpotQA/XQuAD/JSQuAD ở [eval/](docs/eval/); [report.md](docs/eval/report.md)).
 - **Token:** chỉ `ingest` tốn LLM; ledger bỏ qua nguồn không đổi; embedding local $0.
 - Chi tiết: `sb wiki measure --report` · `uv run python scripts/bench_wiki_scale.py`.
 

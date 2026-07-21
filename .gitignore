@@ -76,6 +76,11 @@ vault/00_Inbox/*.md
 # scratch của agent (Antigravity) trong vault
 vault/.agents/
 .aider*
+# scaffold rỗng của các AI-tool khác + thư mục report cục bộ (không phải code dự án)
+.codex/
+.opencode/
+.pi/
+reports/
 
 # ── Obsidian plugin bên thứ 3 (JS build sẵn + khoá) — KHÔNG version ──
 vault/.obsidian/plugins/obsidian-local-rest-api/

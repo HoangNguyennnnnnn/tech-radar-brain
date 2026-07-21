@@ -397,9 +397,9 @@ trang), `wiki_save` (lưu trang mới), `wiki_lint` (khám sức khoẻ), `save_
 
 > ⚠️ **Giữ đầu lạnh với con số 100%.** Nó đo trên Wikipedia cực sạch. Trên ghi chú họp lộn xộn,
 > transcript đầy từ đệm, code snippet → recall thực có thể rơi xuống **70–80%**. Khi đó: bật
-> `ingest --verify` (WiCER) để giữ fact lúc nạp, chạy `lint` để tìm lỗ hổng, và nếu vault đa ngữ
-> (Việt/Nhật/Anh) thì đổi `SB_EMBEDDING_MODEL` sang model đa ngữ **fastembed hỗ trợ** — drop-in:
-> `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` (BAAI/bge-m3 không có trong fastembed).
+> `ingest --verify` (WiCER) để giữ fact lúc nạp, chạy `lint` để tìm lỗ hổng. Embedder mặc định
+> **EmbeddingGemma-300M** đã đa ngữ (Việt/Nhật/Anh) và là encoder tốt nhất đã đo (docs/eval/bench-embeddinggemma.md)
+> → không cần đổi; muốn nhanh hơn ~20% thì đặt `SB_EMBEDDING_MODEL` sang mpnet.
 > Cache embedding tự nhận diện model → đổi model là tự re-embed, không cần xoá tay.
 
 Tự đo trên máy bạn: `uv run sb wiki measure --report` → sinh `docs/measurement-report.md`.

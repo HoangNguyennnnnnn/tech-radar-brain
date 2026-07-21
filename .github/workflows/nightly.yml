@@ -24,11 +24,11 @@ jobs:
       - name: Setup uv
         uses: astral-sh/setup-uv@v5
 
-      - name: Cache fastembed model
+      - name: Cache embedding model (.fastembed_cache — nơi embeddings.py GHIM, gồm EmbeddingGemma ~200MB)
         uses: actions/cache@v4
         with:
-          path: ~/.cache/fastembed
-          key: fastembed-radar
+          path: .fastembed_cache
+          key: embed-gemma-v1
 
       - run: uv sync --extra ai
 

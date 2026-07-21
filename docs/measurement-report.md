@@ -38,9 +38,8 @@
 > ⚠️ **Recall@5 là self-test trên nội dung-trang-sạch → con số LẠC QUAN.** Nó query trang bằng
 > chính chữ của trang nên gần như luôn cao. Trên dữ liệu thật lộn xộn (ghi chú họp, transcript
 > đầy từ đệm, code) recall thực sẽ thấp hơn (~70–80%). Hai van để vá: `ingest --verify` (WiCER)
-> giữ fact lúc nạp, và `wiki lint` tìm lỗ hổng. Vault đa ngữ (Việt/Nhật/Anh): đổi
-> `SB_EMBEDDING_MODEL=sentence-transformers/paraphrase-multilingual-mpnet-base-v2` (drop-in)
-> để recall không tụt vì model chỉ-tiếng-Anh.
+> giữ fact lúc nạp, và `wiki lint` tìm lỗ hổng. Embedder mặc định EmbeddingGemma-300M đã đa ngữ
+> (Việt/Nhật/Anh) — không cần đổi; nếu cần nhanh hơn ~20% đổi `SB_EMBEDDING_MODEL` sang mpnet.
 
 ## Chi phí token
 Đo lường + search + lint = **0 token**. Chỉ `ingest` gọi LLM; ledger bỏ qua nguồn chưa đổi.

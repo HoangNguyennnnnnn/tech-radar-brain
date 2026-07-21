@@ -9,7 +9,7 @@
 |---|---|---|---|
 | 1 | Golden set quá nhỏ (5 câu) → số eval chỉ CHỈ BÁO | 🔴 cao | mở rộng `sb eval golden` rồi duyệt tay |
 | 2 | Baseline A1 (naive RAG) CỐ Ý yếu → gap 80% vs 20% bị thổi | 🔴 cao | nói rõ trong report §5; cần thêm A0/A3 |
-| 3 | Chất lượng truy hồi phụ thuộc 1 embed model (mpnet) | 🟡 thấp | hybrid BM25+cosine + title-boost + PPR; **reranker cross-encoder opt-in `SB_RERANKER=1`** (HotpotQA 81→91 hit@1, docs/eval/bench-rerank-hotpot.md); embedder Qwen3 opt-in |
+| 3 | Chất lượng truy hồi phụ thuộc 1 embed model | 🟡 thấp | mặc định **EmbeddingGemma-300M** (đa ngữ tốt nhất đã đo — dense EN 74.5→91.0, JA 51.5→75.5 hit@1, docs/eval/bench-embeddinggemma.md); hybrid BM25+cosine + title-boost + PPR; **reranker cross-encoder opt-in `SB_RERANKER=1`** (HotpotQA 81→91, bench-rerank-hotpot.md); mpnet/Qwen3 opt-in |
 | 4 | Tự-sửa-lỗi nội dung (fact/mâu thuẫn) cần LLM, opt-in/đắt | 🟠 vừa | Error Book structural 0-LLM chạy nền; Layer-2 thủ công |
 | 5 | Chi phí biên dịch LLM + wiki có thể LỖI THỜI so với raw | 🟠 vừa | hash-ledger bỏ nguồn chưa đổi; review_by/archive |
 | 6 | Quy mô: search O(N trang), index.md phẳng, chưa sharding | 🟠 vừa | ổn ở quy mô vừa (89 trang); chưa hierarchical |
@@ -27,8 +27,8 @@
 - **A1 là strawman CHỦ Ý**: chunk dài + embed đa ngữ + KHÔNG rerank → một RAG tinh chỉnh tốt sẽ thu hẹp khoảng cách. Gap thật với SOTA RAG (LightRAG/HippoRAG) chưa đo. Bài SOTA (arXiv 2605.25480) chỉ hơn baseline mạnh **+2…+8 F1**, không phải ×4.
 - **Recall@5 self-test = 100%** (measurement-report) là **LẠC QUAN**: query trang bằng CHÍNH chữ của nó → gần như luôn trúng. Trên câu hỏi thật lộn xộn sẽ thấp hơn (~70–80%). *Chính report đã tự cảnh báo điều này.*
 
-### 3. Truy hồi phụ thuộc 1 embed model, không reranker
-- Chỉ `paraphrase-multilingual-mpnet-base-v2`, mean-pooling (có cảnh báo fastembed), **không cross-encoder rerank** → xếp hạng thô. Title-boost + BM25 bù phần "trang tên nó", nhưng câu diễn giải/đa nghĩa dễ trượt.
+### 3. Truy hồi phụ thuộc 1 embed model
+- Mặc định `EmbeddingGemma-300M` (int8 ONNX, đa ngữ tốt nhất đã đo). Reranker cross-encoder **opt-in** (`SB_RERANKER=1`) chứ không bật mặc định (CPU +2–4s/câu) → xếp hạng chủ yếu dựa hybrid. Title-boost + BM25 bù phần "trang tên nó", nhưng câu diễn giải/đa nghĩa dễ trượt. mpnet/Qwen3 vẫn opt-in được.
 
 ### 4. Error Book: mạnh cấu trúc, yếu nội dung
 - 5/7 loại lỗi (dangling/incomplete/malformed/index/…) phát hiện **0 LLM** — tốt, chạy nền mỗi đêm. Nhưng **unsupported_fact + cross_page_contradiction** (lỗi NGỮ NGHĨA) cần LLM (`--verify-facts`), **tốn token → mặc định TẮT**. Nên "self-correction" tự động chủ yếu là vệ sinh link/format, chưa bắt bịa fact.

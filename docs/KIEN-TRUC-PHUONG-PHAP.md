@@ -117,8 +117,8 @@ base = 0.5·cosine_norm + 0.5·BM25_norm         # ngữ nghĩa + từ khoá
 Chi tiết bản chất:
 - **BM25** k1=1.5, b=0.75; tokenizer lọc **stopword tiếng Việt** + giữ Unicode (dấu VN, CJK) →
   chính xác cho query tiếng Việt, và **bigram CJK** cho tiếng Nhật (không dấu cách).
-- **cosine** qua fastembed (mpnet đa ngữ 768 chiều), tính bằng **numpy matmul chuẩn hoá 1 lần**
-  (§13) → nhanh 35× so với vòng Python.
+- **cosine** qua EmbeddingGemma-300M (onnxruntime, đa ngữ 768 chiều — §embedder), tính bằng
+  **numpy matmul chuẩn hoá 1 lần** (§13) → nhanh 35× so với vòng Python.
 - **Guard 0-khớp-chữ**: trang có BM25=cosine=0 bị loại → recency/PPR/title **không** kéo trang lạc
   đề lên. Đây là chốt precision quan trọng.
 - Loại trang `archived`/`superseded` (temporal hygiene). Offline/lỗi embedding → **fallback
@@ -317,9 +317,10 @@ Không khoá 1 model. Route theo việc:
   xoá `model.onnx` → cả tầng ngữ nghĩa **degrade âm thầm** vì mọi caller đều except-pass).
 - **`embed_cached`**: cache vector theo hash nội dung (khoá gồm cả tên model → đổi model tự miss,
   không tái dùng vector sai chiều) → chỉ embed text mới/đổi, tránh O(n²).
-- **Registry model tuỳ biến**: `SB_EMBEDDING_MODEL=electroglyph/Qwen3-Embedding-0.6B-onnx-uint8` tự
-  đăng ký fastembed. A/B thật (`docs/eval/bench-qwen3.md`): Qwen3 vá dense (Hotpot 69.8→83.0 hit@1)
-  nhưng **CPU chậm 3.5×** + cần RAM thoáng → giữ mpnet mặc định, Qwen3 opt-in.
+- **Embedder mặc định EmbeddingGemma-300M** (int8 ONNX, chạy thẳng onnxruntime): A/B thật
+  (`docs/eval/bench-embeddinggemma.md`) thắng rõ mpnet+Qwen3 cả EN lẫn JA (dense EN 74.5→91.0,
+  JA 51.5→75.5 hit@1), chỉ chậm ~20% lúc embed 1-lần. Opt-in đổi qua `SB_EMBEDDING_MODEL`: mpnet
+  (nhanh hơn ~20%) · Qwen3-0.6B (đa-hop EN mạnh nhưng CPU 3.5× chậm, `bench-qwen3.md`).
 
 ### Hơn hiện tại ở đâu
 - **Phòng lỗi im lặng**: bug "cache bị Windows xoá → ngữ nghĩa chết mà không ai biết" là loại lỗi

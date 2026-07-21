@@ -51,10 +51,12 @@ class Settings(BaseSettings):
         "gemini/gemini-3.1-flash-lite,gemini/gemini-2.5-flash,gemini/gemini-2.5-flash-lite"
     )
 
-    # Embedding (fastembed). Vault ĐA NGỮ (Việt/Nhật/Anh) → default ĐA NGỮ (không cần prefix).
-    # Lưu ý: BAAI/bge-m3 KHÔNG có trong fastembed; e5-large có nhưng cần prefix query:/passage:.
-    # (Trước default bge-small-en CHỈ tiếng Anh → cosine VN/JP kém; đổi đa ngữ để khớp vault.)
-    embedding_model: str = "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"
+    # Embedding đa ngữ (Việt/Nhật/Anh). MẶC ĐỊNH EmbeddingGemma-300M (int8 ONNX, onnxruntime thẳng
+    # — xem embeddings._gemma_embed): A/B thắng rõ mpnet+Qwen3 cả EN lẫn JA, dense+hybrid (dense EN
+    # 74.5→91.0, JA 51.5→75.5 hit@1) chỉ chậm ~20% embed 1-lần — docs/eval/bench-embeddinggemma.md.
+    # Đổi qua SB_EMBEDDING_MODEL: mpnet (…mpnet-base-v2, nhanh hơn ~20% chất kém hơn) · Qwen3
+    # (electroglyph/Qwen3-Embedding-0.6B-onnx-uint8, đa-hop EN mạnh nhưng CPU 3.5× chậm).
+    embedding_model: str = "onnx-community/embeddinggemma-300m-ONNX"
 
     # Ngưỡng auto-link + search (cosine embedding, local)
     cosine_threshold: float = 0.75       # link "yếu" (cùng domain)

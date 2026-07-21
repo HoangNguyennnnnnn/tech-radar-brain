@@ -1,7 +1,7 @@
 """
 scripts/fetch_embed_model.py
-Tải model embedding RUNTIME đang dùng (multilingual mpnet — khớp Settings.embedding_model,
-fastembed map sang repo HF xenova/) chịu lỗi mạng: resume + retry nhiều lần từng file.
+Tải model embedding RUNTIME đang dùng (EmbeddingGemma-300M int8 — khớp Settings.embedding_model;
+onnxruntime chạy thẳng file ONNX) chịu lỗi mạng: resume + retry nhiều lần từng file.
 Đặt vào .fastembed_cache/ (cố định trong repo — KHÔNG %TEMP%: Windows dọn temp là mất
 model → tầng ngữ nghĩa degrade âm thầm; embeddings.py cũng ghim cache này).
 
@@ -32,18 +32,15 @@ CACHE.mkdir(exist_ok=True)
 os.environ["FASTEMBED_CACHE_PATH"] = str(CACHE)
 os.environ["HF_HUB_ENABLE_HF_TRANSFER"] = "0"   # tắt hf_transfer (hay lỗi trên mạng chập chờn)
 
-# Repo HF mà fastembed dùng cho sentence-transformers/paraphrase-multilingual-mpnet-base-v2
-# (model đa ngữ VN/JP/EN của Settings.embedding_model — trước đây script tải nhầm bge-small-EN
-# nên runtime lại tự tải model khác vào %TEMP% rồi bị dọn mất).
-REPO = "xenova/paraphrase-multilingual-mpnet-base-v2"
+# Repo ONNX cộng đồng của EmbeddingGemma-300M (default Settings.embedding_model). tokenizer.json
+# đủ cho `tokenizers` (BOS đã bake sẵn); model_quantized.onnx + .onnx_data = trọng số int8 ~200MB.
+REPO = "onnx-community/embeddinggemma-300m-ONNX"
 FILES = [
-    "config.json",
     "tokenizer.json",
-    "tokenizer_config.json",
-    "special_tokens_map.json",
-    "onnx/model.onnx",        # file lớn ~1.1GB — thủ phạm hay bị cắt
+    "onnx/model_quantized.onnx",
+    "onnx/model_quantized.onnx_data",   # trọng số int8 ~200MB — thủ phạm hay bị cắt
 ]
-MAX_RETRY = 40   # file 1.1GB + mạng bị cắt liên tục → cần NHIỀU lần resume
+MAX_RETRY = 40   # mạng bị cắt liên tục → cần NHIỀU lần resume
 
 
 def main() -> None:

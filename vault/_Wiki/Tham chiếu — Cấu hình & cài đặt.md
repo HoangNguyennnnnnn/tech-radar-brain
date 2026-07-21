@@ -2,7 +2,7 @@
 type: guide
 tags: [type/guide, domain/dev]
 status: evergreen
-updated: 2026-06-21
+updated: 2026-07-21
 source_count: 0
 sources: []
 ---
@@ -24,10 +24,10 @@ uv run sb init --create  # tạo PARA + _Atomic + _Wiki
 |---|---|
 | `SB_LLM_MODEL` | Model cho ingest/ask. `antigravity` = để agent lo; hoặc model litellm (`ollama/...`, `gpt-...`) |
 | `SB_LLM_FALLBACK` | Model dự phòng khi model chính lỗi (xịn → rẻ) |
-| `SB_EMBEDDING_MODEL` | Mặc định `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` (đa ngữ: Việt/Anh/Nhật) |
+| `SB_EMBEDDING_MODEL` | Mặc định `onnx-community/embeddinggemma-300m-ONNX` (EmbeddingGemma-300M, đa ngữ Việt/Anh/Nhật, chạy thẳng onnxruntime) |
 | `SB_VAULT_PATH` | Đường dẫn vault (mặc định `./vault`) |
 
-> ⚠️ `bge-m3` **không** được fastembed hỗ trợ → dùng `paraphrase-multilingual-mpnet-base-v2`.
+> ⚠️ Đổi qua `SB_EMBEDDING_MODEL`: mpnet (`…mpnet-base-v2`, nhanh hơn ~20% chất kém hơn) · Qwen3 (`electroglyph/Qwen3-Embedding-0.6B-onnx-uint8`, đa-hop EN mạnh nhưng CPU 3.5× chậm).
 > ⛔ KHÔNG commit `.env` / API key (đã gitignore).
 
 ## Chế độ chạy

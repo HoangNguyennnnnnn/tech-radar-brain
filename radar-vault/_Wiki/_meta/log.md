@@ -1523,3 +1523,33 @@ orphan=0 broken=1 stale=0
 
 ## [2026-07-20] lint | 421 trang
 orphan=0 broken=0 stale=0
+
+## [2026-07-21] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-21] evolve | Radar — Lỗ hổng WordPress nghiêm trọng bị khai thác hàng loạt bằng AI
+→ nối Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu, Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng, Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng (chi tiết)
+
+## [2026-07-21] evolve | Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ
+→ nối Radar — Chính sách và Quản lý AI, Radar — Địa chính trị, Quản trị và An toàn AI Toàn cầu, Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ
+
+## [2026-07-21] evolve | Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face
+→ nối Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents), Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG (chi tiết), Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị
+
+## [2026-07-21] evolve | Radar — Các vụ tấn công mạng gây thiệt hại lớn tại Mỹ, Romania và rò rỉ dữ liệu Paidwork
+→ nối Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng, Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng (chi tiết), Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng (chi tiết)
+
+## [2026-07-21] evolve | Radar — Thay đổi nhân sự và chính sách quản lý công nghệ của các chính phủ
+→ nối Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới (chi tiết), Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization, Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới
+
+## [2026-07-21] evolve | Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường
+→ nối Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu, Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n, Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI
+
+## [2026-07-21] evolve | Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn
+→ nối Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính, Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng, Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp (chi tiết)
+
+## [2026-07-21] evolve | Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)
+→ nối Radar — AI trong Khoa học, Y tế và Sinh học (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology
+
+## [2026-07-21] link | 74 link / 63 trang
+→ cascade T0/T1 · 43 gray

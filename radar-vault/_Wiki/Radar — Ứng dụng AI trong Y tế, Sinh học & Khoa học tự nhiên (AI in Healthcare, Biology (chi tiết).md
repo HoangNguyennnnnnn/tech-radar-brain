@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-18'
+updated: '2026-07-21'
 ---
 
 # Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology  — Chi tiết
@@ -36,5 +36,6 @@ updated: '2026-07-18'
 - [[2026-06-30_radar_Explainable_AI_for_Biodiversit|Explainable AI for Biodiversity Monitoring and Ecological Image Analysis]] · [link](https://arxiv.org/abs/2606.27667) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)]]
 - [[Radar — Ứng dụng AI trong Nông nghiệp và Nhận diện sinh học]]
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]]

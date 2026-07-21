@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-20'
+updated: '2026-07-21'
 ---
 
 # Địa chính trị, Quản trị và An toàn AI Toàn cầu
@@ -27,7 +27,7 @@ updated: '2026-07-20'
 - [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ|Moonshot AI]] ra mắt mô hình mã nguồn mở Kimi K3, đạt hiệu suất tiệm cận các mô hình thương mại hàng đầu như Claude Fable 5 và GPT-5.6 Sol.
 - Sự trỗi dậy của AI Trung Quốc khiến Phố Wall lo ngại, dẫn đến việc bán tháo cổ phiếu chip bán dẫn (như Nvidia) và làm sụt giảm chỉ số Nasdaq khoảng 1%.
 - Cựu đặc sứ AI của chính quyền Trump, David Sacks, chỉ trích Mỹ đang tự kìm hãm sự phát triển công nghệ trong nước bằng các quy định phức tạp.
-- Nhà đồng sáng lập [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI|Index Ventures]], Neil Rimer, dự báo sẽ có một làn sóng tái phân bổ dòng tiền khổng lồ tích lũy từ AI, dù là tự nguyện hay bắt buộc.
+- Nhà đồng sáng lập [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI|Index Ventures]], [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI|Neil Rimer]], dự báo sẽ có một làn sóng tái phân bổ dòng tiền khổng lồ tích lũy từ AI, dù là tự nguyện hay bắt buộc.
 
 ## Chi tiết
 
@@ -39,6 +39,7 @@ updated: '2026-07-20'
 - [[2026-07-18_radar_Neil_Rimer_thinks_the_AI_money|Neil Rimer thinks the AI money is coming back out]] · [link](https://techcrunch.com/2026/07/17/neil-rimer-thinks-the-ai-money-is-coming-back-out/) · 📅 Sat, 18 Jul 2026 04:47:25 +0000
 
 ## Liên quan
+- [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ]]
 - [[Radar — Chính sách và Quản lý AI]]
 - [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á]]
 - [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ (chi tiết)]]

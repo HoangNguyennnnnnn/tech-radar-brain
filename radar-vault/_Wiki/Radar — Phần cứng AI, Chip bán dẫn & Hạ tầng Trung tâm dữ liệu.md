@@ -10,7 +10,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-16'
+updated: '2026-07-21'
 ---
 
 # Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu
@@ -43,6 +43,7 @@ updated: '2026-07-16'
 - [[2026-07-01_radar_South_Koreas_hot_new_sensation|South Korea’s hot new sensation is 3S+1F – a quadrillion-Won AI plan, not a band]] · [link](https://www.theregister.com/ai-and-ml/2026/06/30/south-koreas-hot-new-sensation-is-3s1f-a-quadrillion-won-ai-plan-not-a-band/5264175) · 📅 Tue, 30 Jun 2026 07:06:32 +0200
 
 ## Liên quan
+- [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường]]
 - [[Radar — Chính sách công nghệ, Đầu tư bán dẫn và Quy định quốc tế]]
 - [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]
 - [[Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute (chi tiết)]]

@@ -16,7 +16,7 @@ updated: '2026-07-15'
 
 ## Điểm chính
 
-- Báo cáo phát triển bền vững của Google và Amazon cho thấy lượng khí thải carbon tăng mạnh do nhu cầu năng lượng của AI.
+- Báo cáo phát triển bền vững của [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường|Google]] và Amazon cho thấy lượng khí thải carbon tăng mạnh do nhu cầu năng lượng của AI.
 - Lượng phát thải carbon của Google tăng 25% so với năm trước; Amazon tăng 16%.
 - Cả hai gã khổng lồ công nghệ đều thừa nhận AI làm trầm trọng thêm mục tiêu đạt mức phát thải ròng bằng không (net-zero).
 

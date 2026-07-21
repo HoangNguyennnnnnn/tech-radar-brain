@@ -16,7 +16,7 @@ updated: '2026-07-15'
 
 ## Tổng hợp đầy đủ
 
-- **Sự gia tăng phát thải ngoài tầm kiểm soát**: Báo cáo phát triển bền vững mới nhất của Google và Amazon xác nhận việc theo đuổi công nghệ AI đang tiêu tốn lượng điện và nước khổng lồ. Lượng khí thải carbon của Google tăng vọt 25% và Amazon tăng 16% so với năm ngoái, đe dọa trực tiếp đến cam kết trung hòa carbon trong những năm tới.
+- **Sự gia tăng phát thải ngoài tầm kiểm soát**: Báo cáo phát triển bền vững mới nhất của [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường|Google]] và Amazon xác nhận việc theo đuổi công nghệ AI đang tiêu tốn lượng điện và nước khổng lồ. Lượng khí thải carbon của Google tăng vọt 25% và Amazon tăng 16% so với năm ngoái, đe dọa trực tiếp đến cam kết trung hòa carbon trong những năm tới.
 - **Nỗ lực xoa dịu dư luận**: Dù không trực tiếp đổ lỗi hoàn toàn cho AI, cả hai công ty đều thừa nhận mức tiêu thụ năng lượng tăng mạnh tỷ lệ thuận với sự bùng nổ của AI. Họ cố gắng xoa dịu bằng cách sử dụng chỉ số "cường độ carbon" (carbon intensity) và dành nhiều trang trong báo cáo để quảng bá cách AI có thể giúp ích cho môi trường, nhưng số liệu thực tế cho thấy họ sẽ phải thực hiện những điều chỉnh [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] tốn kém để đạt mục tiêu net-zero.
 
 ---

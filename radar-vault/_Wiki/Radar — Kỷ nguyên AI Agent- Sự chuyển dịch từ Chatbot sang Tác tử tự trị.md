@@ -9,7 +9,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-16'
+updated: '2026-07-21'
 ---
 
 # Kỷ nguyên AI Agent: Sự chuyển dịch từ Chatbot sang Tác tử tự trị
@@ -18,7 +18,7 @@ updated: '2026-07-16'
 
 ## Điểm chính
 
-- **AI Agent**: Công cụ sử dụng công nghệ AI để thay mặt người dùng thực hiện một chuỗi tác vụ phức tạp, vượt ra ngoài các chatbot thông thường.
+- **[[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]]**: Công cụ sử dụng công nghệ AI để thay mặt người dùng thực hiện một chuỗi tác vụ phức tạp, vượt ra ngoài các chatbot thông thường.
 - **InfoDelphi**: Khung làm việc đa tác nhân giải quyết bất đối xứng thông tin, giảm tương quan lỗi giữa các tác nhân và cải thiện độ chính xác dự báo lên 4–8% trên PolyGym.
 - **Agent4cs**: Hệ thống đa tác nhân giúp tóm tắt các kho mã nguồn phân cấp lớn, tăng độ bao phủ từ khóa lên tới 38% so với các phương pháp prompt truyền thống.
 - **BOUNDARY_SYNC**: Giao thức đo lường sự hội tụ biểu diễn (coupling) giữa các tác nhân LLM khi giao tiếp, phát hiện ra rằng giao tiếp bằng văn bản và hình ảnh gây ra sự đồng nhất hóa (homogenization).
@@ -53,6 +53,7 @@ updated: '2026-07-16'
 - [[2026-06-26_radar_Recovery_has_to_keep_up_with_A|Recovery has to keep up with AI]] · [link](https://www.theregister.com/ai-and-ml/2026/06/25/recovery-has-to-keep-up-with-ai/5260452) · 📅 Thu, 25 Jun 2026 17:00:00 +0200
 
 ## Liên quan
+- [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face]]
 - [[Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]

@@ -9,7 +9,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-20'
+updated: '2026-07-21'
 ---
 
 # Chính sách và Quản lý AI
@@ -19,7 +19,7 @@ updated: '2026-07-20'
 ## Điểm chính
 
 - Chính phủ Mỹ siết chặt kiểm soát các mô hình AI tiên tiến ([[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Claude Mythos]] 5, [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|GPT-5.6]]) thông qua lệnh hạn chế xuất khẩu và yêu cầu đánh giá trước khi phát hành.
-- Anthropic và OpenAI buộc phải giới hạn quyền truy cập mô hình cho các "đối tác tin cậy" thay vì phát hành rộng rãi.
+- [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]] và OpenAI buộc phải giới hạn quyền truy cập mô hình cho các "đối tác tin cậy" thay vì phát hành rộng rãi.
 - Google đề xuất mô hình quản lý "trung đạo" (FARO) để cân bằng giữa đổi mới và giám sát.
 - Ý điều tra Microsoft về việc tự động nâng cấp gói cước Microsoft 365 kèm AI mà không thông báo rõ ràng.
 
@@ -36,6 +36,7 @@ updated: '2026-07-20'
 - [[2026-06-27_radar_Italy_probes_AI-fueled_price_h|Italy probes AI-fueled price hikes in Microsoft 365]] · [link](https://www.theregister.com/saas/2026/06/26/italy-probes-ai-fueled-price-hikes-in-microsoft-365/5262986) · 📅 Fri, 26 Jun 2026 13:25:00 +0200
 
 ## Liên quan
+- [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ]]
 - [[Radar — Địa chính trị, Quản trị và An toàn AI Toàn cầu]]
 - [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]]

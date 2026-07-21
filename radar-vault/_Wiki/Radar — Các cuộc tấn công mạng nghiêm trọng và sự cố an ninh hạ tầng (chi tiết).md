@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-07-17'
+updated: '2026-07-21'
 ---
 
 # Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng — Chi tiết
@@ -33,5 +33,6 @@ Ngoài ra, Progress Software đã phải gửi cảnh báo khẩn cấp yêu c�
 - [[2026-07-13_radar_Progress_orders_emergency_Shar|Progress orders emergency ShareFile server shutdown over mystery security threat]] · [link](https://www.theregister.com/security/2026/07/13/progress-orders-emergency-sharefile-server-shutdown-over-mystery-security-threat/5270281) · 📅 Mon, 13 Jul 2026 12:31:00 +0200
 
 ## Liên quan
+- [[Radar — Các vụ tấn công mạng gây thiệt hại lớn tại Mỹ, Romania và rò rỉ dữ liệu Paidwork]]
 - [[Radar — Rủi ro hạ tầng, Phần cứng & Hệ điều hành]]
 - [[Radar — An ninh mạng & Sự cố bảo mật doanh nghiệp]]

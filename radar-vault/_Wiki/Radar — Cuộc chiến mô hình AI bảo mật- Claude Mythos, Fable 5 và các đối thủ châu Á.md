@@ -21,7 +21,7 @@ updated: '2026-07-20'
 
 ## Điểm chính
 
-- Chính quyền Trump nới lỏng lệnh cấm, cho phép hơn 100 cơ quan chính phủ và công ty Mỹ (bao gồm cả nhân viên không phải công dân Mỹ) tiếp cận mô hình bảo mật Claude Mythos 5 của Anthropic.
+- Chính quyền Trump nới lỏng lệnh cấm, cho phép hơn 100 cơ quan chính phủ và công ty Mỹ (bao gồm cả nhân viên không phải công dân Mỹ) tiếp cận mô hình bảo mật Claude Mythos 5 của [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]].
 - Các công ty công nghệ châu Á nhanh chóng tung ra các mô hình đối trọng: 360 (Trung Quốc) ra mắt Tulongfeng, Sakana AI (Nhật Bản) ra mắt Fugu nhằm né tránh kiểm soát xuất khẩu của Mỹ.
 - Liên minh Athena (gồm Chainguard, Cisco, Cloudflare, JPMorganChase, PwC...) được thành lập để dùng AI ngăn chặn các cuộc tấn công vào phần mềm nguồn mở.
 - Các mô hình tiên tiến như Mythos và GPT-5.5-Cyber đang tìm ra vô số lỗ hổng bảo mật chưa từng được biết đến, dự báo một giai đoạn bận rộn cho giới bảo mật.

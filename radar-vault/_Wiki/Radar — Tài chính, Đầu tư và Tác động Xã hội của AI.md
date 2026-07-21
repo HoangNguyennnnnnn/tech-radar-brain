@@ -24,7 +24,7 @@ updated: '2026-07-20'
 
 ## Điểm chính
 
-- Đồng sáng lập Index Ventures, Neil Rimer, dự báo sẽ có một làn sóng tái phân phối dòng tiền tích lũy từ AI (tự nguyện hoặc bắt buộc).
+- Đồng sáng lập Index Ventures, [[Radar — Địa chính trị, Quản trị và An toàn AI Toàn cầu|Neil Rimer]], dự báo sẽ có một làn sóng tái phân phối dòng tiền tích lũy từ AI (tự nguyện hoặc bắt buộc).
 - Dự án [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí|ArtSplit]] sử dụng một "provotype" định lượng đóng góp của AI và con người trong [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp|sáng tạo]] nghệ thuật để thảo luận về quyền sở hữu tác phẩm.
 - Chỉ số GRAIL giúp đo lường và phân biệt các hành vi phân cực cá nhân của người dùng trên mạng xã hội qua mô hình Generalized Additive Model.
 - Hệ thống LLM tuần tự giúp phát hiện sớm và đưa ra cảnh báo về các "cơn bão dư luận" (online firestorms) tiêu cực trên Reddit.

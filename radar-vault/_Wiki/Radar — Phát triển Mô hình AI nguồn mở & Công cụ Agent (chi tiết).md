@@ -24,7 +24,7 @@ updated: 2026-07-17
 - **Các nghiên cứu đánh giá Agent**:
   - Nghiên cứu *Set-shifting* (arXiv:2607.13396) đánh giá khả năng thích ứng của LLM agent khi độ tin cậy của các công cụ thay đổi ngầm trong phiên làm việc.
   - Benchmark *STOCKTAKE* (arXiv:2607.13618) đo lường khoảng cách giữa nhận thức và hành động của các agent (như Claude Sonnet 5, GPT-5.4, DeepSeek-V4-Pro, Grok 4.5) trong chuỗi cung ứng 26 tuần.
-  - Hạ tầng *AgentCompass* (arXiv:2607.13705) cung cấp khung đánh giá mã nguồn mở, thống nhất cho các năng lực của AI agent.
+  - Hạ tầng *AgentCompass* ([[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)|arXiv]]:2607.13705) cung cấp khung đánh giá mã nguồn mở, thống nhất cho các năng lực của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI agent]].
 
 ---
 

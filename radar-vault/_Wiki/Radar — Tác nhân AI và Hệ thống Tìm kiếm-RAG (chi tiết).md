@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-20'
+updated: '2026-07-21'
 ---
 
 # Tác nhân AI và Hệ thống Tìm kiếm/RAG — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-07-20'
 - [[2026-07-18_radar_Eta_Given_Delta_Defining_LLM_T|Eta Given Delta: Defining LLM Tool Efficiency With Marginal Tool Utility]] · [link](https://arxiv.org/abs/2607.14108) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]]

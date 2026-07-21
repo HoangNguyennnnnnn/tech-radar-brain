@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-05
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-07-05
 ---
 
 # Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật — Chi tiết
@@ -15,7 +19,7 @@ source_count: 5
 - **Lỗ hổng của Điện toán bảo mật:** Nhà nghiên cứu Muhammad Usama Sardar (TU Dresden) đã sử dụng công cụ ProVerif để xác minh giao thức "attested TLS" - cơ chế cốt lõi của Điện toán bảo mật được Intel (TDX), AMD và Google Cloud quảng bá. Kết quả cho thấy giao thức này có lỗi kiến trúc cơ bản khiến nó không thể chứng minh được tính tin cậy tuyệt đối của chip. Ngoài ra, các công cụ quản lý chạy dưới hệ điều hành trên chip Intel và AMD nằm ngoài phạm vi đánh giá của các khung chủ quyền châu Âu như SecNumCloud.
 - **Vận động hành lang môi trường tại EU:** Ủy ban Châu Âu đã sửa đổi dự thảo quy định xếp hạng môi trường (từ A đến G) cho các trung tâm dữ liệu. Thay vì bắt buộc đầu tư vào các dự án năng lượng sạch trong cùng khu vực như dự thảo tháng 3, quy định mới cho phép các trung tâm dữ liệu mua chứng chỉ năng lượng tái tạo từ bất kỳ quốc gia thành viên EU nào khác để giảm chi phí vận hành.
 - **Giải pháp LTAP của Databricks:** Nhằm giải quyết thách thức hợp nhất OLTP (đọc ghi dòng nhỏ, thường xuyên) và OLAP (đọc ghi cột lớn, theo lô) phục vụ cho các tác vụ của tác tử AI, Databricks giới thiệu LTAP. Giải pháp này hoạt động dựa trên công cụ tính toán mới Reyden và Lakebase (PostgreSQL không máy chủ trên lưu trữ đối tượng mở), giúp hợp nhất dữ liệu trực tiếp tại lớp lưu trữ của data lakehouse mà không cần sao chép dữ liệu (zero copies).
-- **Sự cố rò rỉ dữ liệu tại AdaptHealth:** AdaptHealth báo cáo lên SEC về một vụ tấn công mạng xảy ra vào ngày 15/6/2026. Kẻ tấn công đã sử dụng kỹ thuật xã hội nhắm vào một nhà thầu phụ bên thứ ba để xâm nhập vào môi trường đám mây của AdaptHealth, đánh cắp dữ liệu bệnh nhân nhạy cảm (PII, thông tin sức khỏe) và một tệp mật khẩu liên quan đến thanh toán bảo hiểm. Số an sinh xã hội và chi tiết thanh toán không bị ảnh hưởng.
+- **Sự cố rò rỉ dữ liệu tại AdaptHealth:** AdaptHealth báo cáo lên SEC về một vụ [[Radar — Các vụ tấn công mạng gây thiệt hại lớn tại Mỹ, Romania và rò rỉ dữ liệu Paidwork|tấn công mạng]] xảy ra vào ngày 15/6/2026. Kẻ tấn công đã sử dụng kỹ thuật xã hội nhắm vào một nhà thầu phụ bên thứ ba để xâm nhập vào môi trường đám mây của AdaptHealth, đánh cắp dữ liệu bệnh nhân nhạy cảm (PII, thông tin sức khỏe) và một tệp mật khẩu liên quan đến thanh toán bảo hiểm. Số an sinh xã hội và chi tiết thanh toán không bị ảnh hưởng.
 - **Lò phản ứng hạt nhân in 3D của Ampera:** Startup Ampera ra mắt nguyên mẫu lò phản ứng hạt nhân vi mô đầu tiên có lõi và bình áp suất bằng silicon carbide in 3D hoàn toàn. Lò phản ứng hoạt động dưới dạng lò phản ứng thorium cận tới hạn (subcritical), thể rắn (solid-state), sử dụng hạt nhiên liệu TRISO chứa thorium-232, hướng tới việc cung cấp năng lượng sạch, mass-produced cho các trung tâm dữ liệu và ứng dụng quốc phòng.
 
 ---

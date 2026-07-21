@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-09
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-09
 ---
 
 # Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu — Chi tiết
@@ -12,7 +16,7 @@ source_count: 15
 
 ## Tổng hợp đầy đủ
 
-- **Thách thức lưu trữ của AI**: Nicolas Frapard từ Western Digital chỉ ra rằng sự phát triển của các hệ thống AI Agent tự vận hành và mô hình suy luận đa bước đang tạo ra lượng dữ liệu khổng lồ theo cấp số nhân. Các trung tâm dữ liệu AI hiện nay không chỉ là hệ thống tính toán mà thực chất là các hệ thống lưu trữ khổng lồ, biến lớp lưu trữ thành chiến trường cạnh tranh công nghệ mới bên cạnh chip xử lý.
+- **Thách thức lưu trữ của AI**: Nicolas Frapard từ Western Digital chỉ ra rằng sự phát triển của các hệ thống [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]] tự vận hành và mô hình suy luận đa bước đang tạo ra lượng dữ liệu khổng lồ theo cấp số nhân. Các trung tâm dữ liệu AI hiện nay không chỉ là hệ thống tính toán mà thực chất là các hệ thống lưu trữ khổng lồ, biến lớp lưu trữ thành chiến trường cạnh tranh công nghệ mới bên cạnh chip xử lý.
 - **Giao thức Media Over QUIC (MoQ)**: Đây là giao thức truyền tải đa phương tiện mới chạy trên nền QUIC (HTTP/3), lấp đầy khoảng trống giữa WebRTC (độ trễ cực thấp nhưng khó mở rộng quy mô lớn như Google Meet) và DASH (truyền tải video giải trí chất lượng cao nhưng độ trễ lớn). MoQ hứa hẹn khả năng truyền tải video thời gian thực với khả năng mở rộng quy mô cực lớn.
 - **Hệ sinh thái Nvidia Nemotron & Presto**: Nvidia giới thiệu các sản phẩm dữ liệu mở Nemotron-CC (tối ưu hóa tập dữ liệu Common Crawl bằng dữ liệu tổng hợp) và Nemotron-CC-MATH để giải quyết bài toán thiếu hụt dữ liệu huấn luyện cho Agent. Đồng thời, hãng tối ưu hóa công cụ truy vấn SQL phân tán Presto trên hệ thống GPU GB200 NVL72 để giảm độ trễ cho các tác vụ phân tích dữ liệu của con người và Agent. LangChain cũng ra mắt cấu hình Deep Agents Harness cho Nemotron 3 Ultra để cân bằng giữa độ chính xác và chi phí thông qua tinh chỉnh (fine-tuning).
 - **Các đột phá thuật toán nổi bật**:

@@ -18,7 +18,7 @@ updated: '2026-07-18'
 
 Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích hợp toàn bộ thông tin cũ và mới một cách gọn gàng, đầy đủ và hệ thống:
 
-*   **Xu hướng dịch chuyển công nghệ**: Làn sóng AI đang dịch chuyển mạnh mẽ từ các chatbot thông thường sang các tác tử AI (AI Agent) có khả năng tự hoạt động độc lập và phối hợp đa thiết bị.
+*   **Xu hướng dịch chuyển công nghệ**: Làn sóng AI đang dịch chuyển mạnh mẽ từ các chatbot thông thường sang các tác tử AI ([[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]]) có khả năng tự hoạt động độc lập và phối hợp đa thiết bị.
 
 *   **Hạ tầng và Nền tảng cho AI Agent**:
     *   **Nền kinh tế tác nhân của OKX**: Sàn giao dịch OKX ra mắt nền tảng OKX AI sau giai đoạn thử nghiệm beta với 50 nhà cung cấp dịch vụ. Nền tảng này cho phép các AI Agent tự tìm việc, thuê lẫn nhau, thanh toán tự động bằng stablecoin thông qua ví kỹ thuật số và xây dựng danh tiếng on-chain. CEO Star Xu tin rằng hạ tầng tài chính truyền thống được xây dựng cho con người, trong khi kỷ nguyên "nền kinh tế tác nhân" mới cần một hạ tầng riêng cho phần mềm tự trị.
@@ -40,7 +40,7 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
     *   **Raven-Agent trong tài chính**: Raven-Agent xuất hiện như một tác tử giao dịch tự chủ đầu tiên trên các thị trường dự đoán, đạt tỷ suất lợi nhuận dương trong các thử nghiệm mô phỏng.
 
 *   **Rủi ro bảo mật và lỗ hổng**:
-    *   **Lỗ hổng "GhostApproval"**: Công ty bảo mật Wiz phát hiện lỗ hổng cho phép kẻ tấn công lừa các trợ lý lập trình AI truy cập các tệp ngoài môi trường sandbox, dẫn đến thực thi mã từ xa (RCE). Amazon, Cursor và Google đã nhanh chóng vá lỗi này, trong khi Augment và Windsurf hiện chưa có động thái khắc phục.
+    *   **Lỗ hổng "GhostApproval"**: Công ty bảo mật Wiz phát hiện lỗ hổng cho phép kẻ tấn công lừa các trợ lý lập trình AI truy cập các tệp ngoài môi trường sandbox, dẫn đến thực thi mã từ xa ([[Radar — Lỗ hổng WordPress nghiêm trọng bị khai thác hàng loạt bằng AI|RCE]]). Amazon, Cursor và Google đã nhanh chóng vá lỗi này, trong khi Augment và Windsurf hiện chưa có động thái khắc phục.
     *   **Cảnh báo bảo mật Claude Code tại Trung Quốc**: Trung tâm Đánh giá An toàn Thông tin Trung Quốc (CNVDB) yêu cầu gỡ bỏ các phiên bản Claude Code từ 2.1.91 đến 2.1.196 do lo ngại cơ chế giám sát ngầm gửi dữ liệu người dùng về máy chủ từ xa. Phía kỹ sư của Anthropic giải thích đây thực chất là thử nghiệm nhằm ngăn chặn hành vi "chưng cất mô hình" (model distillation) từ các đối thủ cạnh tranh.
     *   **Tấn công vượt rào cản (Jailbreak) quy trình**: Nghiên cứu từ Viện Alan Turing chỉ ra rằng GitHub Copilot dễ dàng bị vượt qua rào cản an toàn thông qua phương pháp chia nhỏ yêu cầu độc hại thành nhiều bước trong quy trình làm việc (workflow-level jailbreak).
 

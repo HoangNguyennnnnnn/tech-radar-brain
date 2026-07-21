@@ -18,7 +18,7 @@ updated: '2026-07-15'
 
 Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và mới theo đúng yêu cầu:
 
-**1. Cuộc chiến nhân sự, phần cứng AI và pháp lý giữa [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]] và OpenAI**
+**1. Cuộc chiến nhân sự, [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu|phần cứng AI]] và pháp lý giữa [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]] và OpenAI**
 *   **Sự dịch chuyển nhân sự cấp cao:** 
     *   Theo báo cáo từ Mark Gurman của Bloomberg, Paul Meade – người từng chịu trách nhiệm cho kính thực tế ảo Vision Pro đắt đỏ và dự án kính thông minh AI giá rẻ hơn của Apple – đã đầu quân cho OpenAI. 
     *   Sự ra đi này được cho là hệ quả từ việc John Ternus chuẩn bị lên nắm quyền CEO Apple và tiến hành cải tổ sâu rộng đội ngũ kỹ thuật phần cứng, khiến một số phó chủ tịch cảm thấy vị thế của mình bị ảnh hưởng. 
@@ -26,7 +26,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 *   **Tham vọng phần cứng AI của OpenAI và phản ứng của Apple:**
     *   Apple hiện đang kỳ vọng dòng kính thông minh giá mềm hơn sẽ giúp hãng cạnh tranh tốt hơn với các thiết bị đeo của Meta, sau khi Vision Pro không đạt được thành công thương mại như kỳ vọng.
     *   Về phía OpenAI, công ty đang tích cực xây dựng mảng thiết bị phần cứng. Hãng đang làm việc với Jony Ive để phát triển một thiết bị AI mới mà CEO Sam Altman mô tả là sẽ mang lại trải nghiệm "yên bình và tĩnh lặng hơn iPhone", mặc dù các báo cáo trước đó cho thấy dự án này đang gặp nhiều khó khăn trong việc hoàn thiện các chi tiết kỹ thuật. 
-    *   OpenAI được cho là đang phát triển [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati|thiết bị phần cứng]] AI này nhằm thay thế các ứng dụng truyền thống bằng các AI agent, đe dọa trực tiếp đến mảng kinh doanh cốt lõi của Apple.
+    *   OpenAI được cho là đang phát triển [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati|thiết bị phần cứng]] AI này nhằm thay thế các ứng dụng truyền thống bằng các AI agent, đe dọa trực tiếp đến mảng kinh doanh cốt lõi của [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]].
 *   **Vụ kiện Apple - OpenAI về việc đánh cắp công nghệ:**
     *   Apple đã chính thức đệ đơn kiện OpenAI lên tòa án, cáo buộc đối thủ đánh cắp dữ liệu mật về các sản phẩm chưa công bố, tài liệu kỹ thuật và thông số dự án độc quyền. Apple nhấn mạnh mảng kinh doanh phần cứng mới sơ khai của OpenAI đang được xây dựng bất hợp pháp trên các bí mật thương mại này.
     *   Apple cáo buộc hành vi này không phải cá biệt mà là một phần trong văn hóa của OpenAI, được dung túng bởi ban lãnh đạo cấp cao (bao gồm Tang Tan), những người trực tiếp chỉ đạo việc đánh cắp bí mật công nghệ từ các cựu nhân viên Apple.

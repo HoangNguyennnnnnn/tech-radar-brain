@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-20'
+updated: '2026-07-21'
 ---
 
 # AI trong Khoa học, Y tế và Sinh học — Chi tiết
@@ -35,4 +35,5 @@ updated: '2026-07-20'
 - [[2026-07-18_radar_Can_Tokens_Compete_Token_Repre|Can Tokens Compete? Token Representations against Supervised CNN Backbones for BirdCLEF+ 2026]] · [link](https://arxiv.org/abs/2607.14474) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)]]
 - [[Radar — AI trong Khoa học, Y tế và Đời sống]]

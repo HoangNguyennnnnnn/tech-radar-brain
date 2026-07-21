@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-03'
+updated: '2026-07-21'
 ---
 
 # Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp — Chi tiết
@@ -37,4 +37,5 @@ updated: '2026-07-03'
 - [[2026-07-01_radar_Where_theres_a_will_AI_still_h|Where there's a will, AI still has work to do]] · [link](https://www.theregister.com/ai-and-ml/2026/06/30/where-theres-a-will-ai-still-has-work-to-do/5264033) · 📅 Tue, 30 Jun 2026 13:30:00 +0200
 
 ## Liên quan
+- [[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn]]
 - [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống]]

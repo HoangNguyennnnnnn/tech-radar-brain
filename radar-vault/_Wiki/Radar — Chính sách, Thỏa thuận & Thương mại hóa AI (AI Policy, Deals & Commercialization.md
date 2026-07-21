@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-19'
+updated: '2026-07-21'
 ---
 
 # Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization
@@ -23,7 +23,7 @@ updated: '2026-07-19'
 
 - Thống đốc bang California Gavin Newsom ký thỏa thuận với Anthropic cho phép các cơ quan chính quyền bang sử dụng mô hình Claude với mức giá giảm một nửa.
 - Nền tảng bảng xếp hạng AI nổi tiếng "Arena" đạt doanh thu hàng năm (ARR) 100 triệu USD chỉ sau 8 tháng ra mắt dịch vụ thương mại AI Evaluations.
-- Thỏa thuận của Anthropic diễn ra trong bối cảnh các doanh nghiệp đang chật vật quản lý chi phí đăng ký AI và xung đột hợp đồng trước đó giữa Anthropic với Bộ Quốc phòng Mỹ.
+- Thỏa thuận của Anthropic diễn ra trong bối cảnh các doanh nghiệp đang chật vật quản lý chi phí đăng ký AI và xung đột hợp đồng trước đó giữa [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]] với Bộ Quốc phòng Mỹ.
 
 ## Chi tiết
 
@@ -34,6 +34,7 @@ updated: '2026-07-19'
 - [[2026-06-30_radar_Arena_the_AI_leaderboard_every|Arena, the AI leaderboard everyone uses, is now a $100M business]] · [link](https://techcrunch.com/2026/06/29/arena-the-ai-leaderboard-everyone-uses-is-now-a-100m-business/) · 📅 Mon, 29 Jun 2026 17:39:17 +0000
 
 ## Liên quan
+- [[Radar — Thay đổi nhân sự và chính sách quản lý công nghệ của các chính phủ]]
 - [[Radar — Thị trường Xe điện tại Mỹ]]
 - [[Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI]]

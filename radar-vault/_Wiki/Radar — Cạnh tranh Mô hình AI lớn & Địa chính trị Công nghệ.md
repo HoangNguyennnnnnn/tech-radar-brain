@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-19'
+updated: '2026-07-21'
 ---
 
 # Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ
@@ -38,6 +38,7 @@ updated: '2026-07-19'
 - [[2026-07-18_radar_Fable_5_vs_GPT-56_Sol_on_an_NP|Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?]] · [link](https://charlesazam.com/blog/fable-5-gpt-5-6-sol-goal/) · 📅 Sat, 18 Jul 2026 11:00:29 +0000
 
 ## Liên quan
+- [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ]]
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]]
 - [[Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng (chi tiết)]]
 - [[Radar — Chính sách và Quản lý AI]]

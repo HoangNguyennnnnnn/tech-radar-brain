@@ -19,7 +19,7 @@ updated: '2026-07-16'
 
 ## Điểm chính
 
-- CEO Hugging Face, Clem Delangue, nhận định các doanh nghiệp đang dịch chuyển mạnh mẽ từ việc "thuê" API AI đóng sang tự chủ bằng AI mã nguồn mở.
+- CEO [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|Hugging Face]], Clem Delangue, nhận định các doanh nghiệp đang dịch chuyển mạnh mẽ từ việc "thuê" API AI đóng sang tự chủ bằng AI mã nguồn mở.
 - Khoảng một nửa số doanh nghiệp trong danh sách Fortune 500 hiện đang sử dụng các mô hình và tập dữ liệu mở từ Hugging Face.
 - Chi phí vận hành tăng cao khi mở rộng quy mô (scale) là nguyên nhân chính đẩy các doanh nghiệp rời bỏ các API độc quyền.
 - Delangue bày tỏ lo ngại về kịch bản một nhóm nhỏ các tập đoàn công nghệ lớn kiểm soát toàn bộ hạ tầng AI toàn cầu.

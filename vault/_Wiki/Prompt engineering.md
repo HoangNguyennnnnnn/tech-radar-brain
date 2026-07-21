@@ -12,7 +12,7 @@ tags:
 - type/concept
 - domain/ai
 type: concept
-updated: 2026-06-22
+updated: '2026-07-21'
 ---
 
 # Prompt engineering
@@ -23,7 +23,7 @@ instruction, metadata, tool/API, token).
 
 ## Vai trò trong dự án
 Mọi lời gọi [[Large Language Model|LLM]] ở đây đi qua **prompt cố định** (ingest, [[Tool — Truy hồi (Search, Query, Ask)|ask]]).
-Coverage gate, WiCER probe, persona... đều là context/prompt engineering để LLM **bám nguồn, không
+Coverage gate, WiCER probe, [[Hồ sơ chủ nhân (persona)|persona]]... đều là context/prompt engineering để LLM **bám nguồn, không
 bịa** (xem [[Tool — Lint & Hygiene]]).
 
 ## Liên quan

@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/note
 type: note
-updated: '2026-07-12'
+updated: '2026-07-21'
 ---
 
 # Modular RAG
@@ -30,7 +30,7 @@ updated: '2026-07-12'
 ## Vị trí trong hệ sinh thái RAG
 Modular RAG là bước trung gian quan trọng giữa Advanced RAG (chỉ thêm pre/post processing) và [[Agentic RAG]] (nhúng autonomous agents). Nó mở đường cho kiến trúc linh hoạt, tái cấu hình theo từng use case.
 
-Đối lập với pattern **[[Large Language Model|LLM]]-Wiki** (dự án này dùng): Modular RAG vẫn tra-cứu-lại mỗi query; LLM-Wiki biên dịch kiến thức MỘT LẦN.
+Đối lập với pattern **[[Large Language Model|LLM]]-Wiki** (dự án này dùng): Modular RAG vẫn tra-cứu-lại mỗi query; [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] biên dịch kiến thức MỘT LẦN.
 
 ## Nguồn
 - [[Retrieval Augmented Generation]] — nền tảng

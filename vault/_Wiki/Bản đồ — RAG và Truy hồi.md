@@ -7,7 +7,7 @@ tags:
 - domain/ai
 - type/moc
 type: moc
-updated: '2026-06-21'
+updated: '2026-07-21'
 ---
 
 # Bản đồ — RAG và Truy hồi
@@ -27,7 +27,7 @@ updated: '2026-06-21'
 - [[Knowledge Graph]] — biểu diễn quan hệ thực thể, cho phép đi theo cạnh (traversal).
 
 ## Nền tảng mô hình
-- [[Large Language Model]] — bộ sinh/tổng hợp; "trình biên dịch" của LLM-Wiki.
+- [[Large Language Model]] — bộ sinh/tổng hợp; "trình biên dịch" của [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]].
 - [[Transformer (deep learning)]] — kiến trúc nền của cả LLM lẫn model embedding.
 - [[Prompt engineering]] — cấu trúc đầu vào để LLM bám nguồn, không bịa.
 

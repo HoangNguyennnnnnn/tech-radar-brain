@@ -6,7 +6,7 @@ tags:
 - type/guide
 - domain/pkm
 type: guide
-updated: 2026-06-21
+updated: '2026-07-21'
 ---
 
 # Hướng dẫn — Sử dụng hằng ngày
@@ -47,4 +47,4 @@ Khi nguồn mới **mâu thuẫn** hoặc **sửa** cái cũ:
 ## Mẹo
 - ✅ Luôn **tra wiki trước**, chỉ search web khi wiki thiếu/cũ.
 - ✅ Trang `⚠️ Chưa kiểm chứng` / `unsourced` chỉ để **tham khảo**, đừng tin tuyệt đối.
-- ✅ Mỗi nguồn nên chạm **nhiều trang** (đúng LLM-Wiki), đừng nhồi 1 trang khổng lồ.
+- ✅ Mỗi nguồn nên chạm **nhiều trang** (đúng [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]), đừng nhồi 1 trang khổng lồ.

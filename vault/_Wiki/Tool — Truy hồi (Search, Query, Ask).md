@@ -6,7 +6,7 @@ tags:
 - type/guide
 - domain/dev
 type: guide
-updated: 2026-06-21
+updated: '2026-07-21'
 ---
 
 # Tool — Truy hồi (Search, Query, Ask)
@@ -32,7 +32,7 @@ fallback: model lỗi/offline → BM25-only (không sập)
 4. `full_body=True` → nạp cả thân trang (1500 ký tự) + nhãn `coverage`/`status` mỗi trang.
 
 ## 3. Ask (`answer`) — truy hồi + LLM tổng hợp
-- **Persona**: tiêm `_meta/_Persona.md` → giọng "AI của [Tên]".
+- **[[Hồ sơ chủ nhân (persona)|Persona]]**: tiêm `_meta/_Persona.md` → giọng "AI của [Tên]".
 - **Coverage gate**: prompt dặn *trang `unsourced`/`⚠️CHƯA KIỂM CHỨNG` CHỈ tham khảo, không làm
   căn cứ chắc chắn* → chống tin trang lửng (xem [[Tool — Lint & Hygiene]]).
 - Trả lời **kèm trích nguồn** (tên trang). Thiếu thông tin → nói rõ, KHÔNG bịa.

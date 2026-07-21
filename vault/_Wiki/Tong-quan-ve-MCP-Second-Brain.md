@@ -8,7 +8,7 @@ tags:
 - secondbrain
 - wiki
 type: note
-updated: '2026-06-20'
+updated: '2026-07-21'
 ---
 
 # Tong-quan-ve-MCP-Second-Brain
@@ -19,7 +19,7 @@ Hệ thống MCP secondbrain của tôi có những công cụ gì và phân bi�
 
 ## Kiến thức
 
-MCP secondbrain là hệ thống quản lý tri thức cá nhân (giống như một Wiki thu nhỏ). Các công cụ chính bao gồm:
+MCP secondbrain là hệ thống [[Personal Knowledge Management|quản lý tri thức cá nhân]] (giống như một Wiki thu nhỏ). Các công cụ chính bao gồm:
 - Đọc/Ghi cơ bản: `read_brain` (tìm thông tin), `reflect_to_brain` (lưu file nháp thuần túy).
 - Xây dựng Wiki: `wiki_save` (lưu nhanh một bài viết vào wiki), `wiki_ingest` (đọc 1 file nháp lộn xộn và biến thành trang wiki bài bản).
 - Hỏi-Đáp Q&A: `save_learning` (đóng gói câu hỏi và câu trả lời thành kiến thức lưu trữ, có gắn tag tự động).

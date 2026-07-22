@@ -20,7 +20,7 @@ Sau quá trình phát triển kéo dài từ năm 2021, IETF đã chính thức 
 
 Trước đây, các nhà phát triển thường sử dụng phương thức GET cho các thao tác truy vấn dữ liệu vì tính chất an toàn và đồng nhất của nó. Tuy nhiên, GET gặp giới hạn lớn khi dữ liệu truy vấn quá lớn hoặc quá phức tạp để đưa vào chuỗi URI. Để lách luật, các nhà phát triển buộc phải chuyển sang dùng POST. Nhưng POST không được coi là đồng nhất, khiến các cổng trung gian (gateways) và proxy ngược (reverse proxies) không thể tự động thử lại khi yêu cầu thất bại hoặc lưu bộ nhớ đệm một cách an toàn vì lo ngại ảnh hưởng đến trạng thái máy chủ (ví dụ: trùng lặp giao dịch thanh toán).
 
-Phương thức QUERY mới giải quyết triệt để vấn đề này bằng cách cho phép gửi một yêu cầu truy vấn có chứa phần thân (body) nhưng vẫn đảm bảo tính chất an toàn và đồng nhất. Nhờ đó, các hệ thống trung gian như CDN, proxy và trình duyệt có thể lưu bộ nhớ đệm các phản hồi truy vấn phức tạp, mang lại bước nhảy vọt về hiệu năng cho các ứng dụng web hiện đại.
+Phương thức [[Radar — Giao thức HTTP chính thức bổ sung phương thức QUERY|QUERY]] mới giải quyết triệt để vấn đề này bằng cách cho phép gửi một yêu cầu truy vấn có chứa phần thân (body) nhưng vẫn đảm bảo tính chất an toàn và đồng nhất. Nhờ đó, các hệ thống trung gian như CDN, proxy và trình duyệt có thể lưu bộ nhớ đệm các phản hồi truy vấn phức tạp, mang lại bước nhảy vọt về hiệu năng cho các ứng dụng web hiện đại.
 
 ---
 

@@ -23,7 +23,7 @@ updated: '2026-07-18'
 - Nghiên cứu chỉ ra việc chuyển dữ liệu sang background worker trong lập trình Web đôi khi làm chậm ứng dụng hơn là xử lý trực tiếp trên main thread.
 - Đề xuất mô hình DCVC-Mamba (DCVC-MB) sử dụng State Space Models giúp giảm tỷ lệ BD-rate tới 30,45% trong nén video B-frame.
 - Giới thiệu WrAFT, hệ thống tự động đánh giá và phản hồi bài viết luận tiếng Anh đạt độ tương đồng cao với điểm số chính thức của TOEFL.
-- Đánh giá khả năng hoạch định chiến lược vật lý của các mô hình thị giác-ngôn ngữ (VLM) thông qua benchmark bóng đá SportD.
+- Đánh giá khả năng hoạch định chiến lược vật lý của các mô hình thị giác-ngôn ngữ ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]]) thông qua benchmark bóng đá SportD.
 
 ## Chi tiết
 

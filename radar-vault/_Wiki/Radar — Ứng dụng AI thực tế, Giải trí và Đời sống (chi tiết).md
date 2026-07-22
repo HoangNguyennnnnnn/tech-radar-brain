@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-15'
+updated: '2026-07-22'
 ---
 
 # Ứng dụng AI thực tế, Giải trí và Đời sống — Chi tiết
@@ -36,4 +36,5 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-07-03_radar_AI_Native_Games_A_Survey_and_R|AI Native Games: A Survey and Roadmap]] · [link](https://arxiv.org/abs/2607.00527) · 📅 Thu, 02 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nền tảng cộng tác & Ứng dụng AI cho người dùng]]
 - [[Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng]]

@@ -20,7 +20,7 @@ updated: '2026-07-19'
 ## Điểm chính
 
 - [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] giới thiệu thư viện NeMo AutoModel giúp tăng tốc độ tinh chỉnh (fine-tuning) các mô hình Mixture-of-Experts (MoE) lên 3,4 - 3,7 lần.
-- Đề xuất PointVG-R, mô hình ngôn ngữ lớn đa phương thức (MLLM) tích hợp suy luận hình học cho tác vụ định vị điểm chỉ tay.
+- Đề xuất PointVG-R, mô hình ngôn ngữ lớn đa phương thức ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|MLLM]]) tích hợp suy luận hình học cho tác vụ định vị điểm chỉ tay.
 - Xây dựng khung đánh giá độ diễn giải của Sparse Autoencoders (SAEs) thông qua các tập dữ liệu tổng hợp synCUB và synCOCO.
 - Đề xuất XConv, giải pháp thay thế cho các lớp tích chập 2D/3D giúp giảm bộ nhớ kích hoạt (activation memory) từ 2 lần trở lên khi huấn luyện CNN.
 - Đánh giá 12 mô hình VLM nguồn mở trên bộ dữ liệu Metric VQA, phát hiện các mô hình lớn vẫn chưa biết cách tận dụng hình học không gian toàn cục.

@@ -33,7 +33,7 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
   - Giới thiệu phương pháp xây dựng Mô hình Giao dịch Nền tảng (Transaction Foundation Model) để khai thác dữ liệu giao dịch tài chính dạng bảng thay vì các bộ quy tắc thủ công cứng nhắc.
   - Giải pháp DAQIRI hỗ trợ AI thời gian thực cho các hệ thống thu thập dữ liệu tốc độ cao (high-speed data acquisition).
   - Dự án mã nguồn mở Fable hỗ trợ chuyển đổi tự nhiên (native port) tựa game chiến thuật cổ điển Command & Conquer Generals: Zero Hour lên macOS, iPhone và iPad với hệ thống điều khiển cảm ứng hoàn chỉnh.
-  - TechCrunch cập nhật bảng thuật ngữ AI chi tiết giải thích các khái niệm cốt lõi như AGI (Trí tuệ nhân tạo tổng quát) và AI Agent ([[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|Tác nhân AI]]).
+  - TechCrunch cập nhật bảng thuật ngữ AI chi tiết giải thích các khái niệm cốt lõi như AGI (Trí tuệ nhân tạo tổng quát) và [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]] ([[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|Tác nhân AI]]).
   - Một bài viết trên Substack gây chú ý khi tác giả cho rằng việc không được phép sử dụng ChatGPT trong buổi thuyết trình kỹ thuật (chalk talk) là một hành vi phân biệt đối xử.
 
 ## Nguồn (16)

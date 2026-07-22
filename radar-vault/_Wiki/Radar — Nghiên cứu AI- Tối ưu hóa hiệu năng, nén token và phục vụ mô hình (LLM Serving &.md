@@ -22,7 +22,7 @@ updated: '2026-07-14'
 
 - Đề xuất phương pháp lượng tử hóa đối xứng có dấu (Signed Symmetric Quantization) giúp giảm lỗi lượng tử hóa ở mức độ chính xác ít bit (few-bit) mà không bị giảm hiệu năng như lượng tử hóa bất đối xứng.
 - Khung phục vụ BlockServe giới thiệu cơ chế lập lịch theo khối (block-grained scheduling) giúp tăng hiệu năng phục vụ các mô hình dLLM (Diffusion LLM) từ 1,9 đến 10,6 lần.
-- Phương pháp MOSAIC tự động chuyển đổi các kiến trúc VLM đồng nhất thành các kiến trúc không đồng nhất tối ưu hóa theo phần cứng.
+- Phương pháp MOSAIC tự động chuyển đổi các kiến trúc [[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]] đồng nhất thành các kiến trúc không đồng nhất tối ưu hóa theo phần cứng.
 - Khung GeoTrace giúp nén token video cho các mô hình Video LLM, giảm tới 12,99 lần TFLOPs trong khi vẫn giữ lại 99,1% hiệu năng gốc chỉ với 10% token visual.
 
 ## Chi tiết

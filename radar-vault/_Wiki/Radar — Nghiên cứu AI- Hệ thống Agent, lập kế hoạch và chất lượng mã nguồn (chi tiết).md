@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-18'
+updated: '2026-07-22'
 ---
 
 # Nghiên cứu AI: Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn — Chi tiết
@@ -35,4 +35,5 @@ Trong lĩnh vực y tế, bộ benchmark LongMedBench được xây dựng từ 
 - [[2026-07-13_radar_LongMedBench_Benchmarking_Medi|LongMedBench: Benchmarking Medical Agents for Long-Horizon Clinical Decision-Making]] · [link](https://arxiv.org/abs/2607.09322) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
 - [[Radar — Phát triển Tác nhân AI (AI Agents) và Hệ thống tự trị]]

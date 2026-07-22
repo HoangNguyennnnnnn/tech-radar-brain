@@ -20,10 +20,10 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
 
 *   **Xu hướng dịch chuyển công nghệ**: Làn sóng AI đang dịch chuyển mạnh mẽ từ các chatbot thông thường sang các tác tử AI ([[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]]) có khả năng tự hoạt động độc lập và phối hợp đa thiết bị.
 
-*   **Hạ tầng và Nền tảng cho AI Agent**:
+*   **Hạ tầng và Nền tảng cho [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]]**:
     *   **Nền kinh tế tác nhân của OKX**: Sàn giao dịch OKX ra mắt nền tảng OKX AI sau giai đoạn thử nghiệm beta với 50 nhà cung cấp dịch vụ. Nền tảng này cho phép các AI Agent tự tìm việc, thuê lẫn nhau, thanh toán tự động bằng stablecoin thông qua ví kỹ thuật số và xây dựng danh tiếng on-chain. CEO Star Xu tin rằng hạ tầng tài chính truyền thống được xây dựng cho con người, trong khi kỷ nguyên "nền kinh tế tác nhân" mới cần một hạ tầng riêng cho phần mềm tự trị.
     *   **Figma thâu tóm Bud**: Figma đã thâu tóm Bud (startup được Y Combinator hậu thuẫn) nhằm đưa lớp mã hóa và tác tử AI đến gần hơn với khung vẽ (canvas) thiết kế của mình. Thương vụ này buộc dịch vụ cũ của Bud phải đóng cửa trước ngày 18/7.
-    *   **Hạ tầng tự huấn luyện Prime Intellect**: Startup Prime Intellect huy động thành công 130 triệu USD từ các nhà đầu tư lớn (Radical Ventures, Nvidia, Intel, Dell) nhằm hỗ trợ doanh nghiệp tự huấn luyện hệ thống agentic bằng phương pháp học tăng cường (reinforcement learning) mà không bị phụ thuộc vào các phòng thí nghiệm AI lớn.
+    *   **Hạ tầng tự huấn luyện Prime Intellect**: Startup Prime Intellect huy động thành công 130 triệu USD từ các nhà đầu tư lớn (Radical Ventures, Nvidia, Intel, Dell) nhằm hỗ trợ doanh nghiệp tự huấn luyện hệ thống agentic bằng phương pháp [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)|học tăng cường (reinforcement learning)]] mà không bị phụ thuộc vào các phòng thí nghiệm AI lớn.
     *   **Nền tảng Entire**: Thomas Dohmke (cựu CEO GitHub) thành lập Entire, thực hiện tái cấu trúc Git theo hướng phi tập trung nhằm giải quyết tình trạng quá tải hạ tầng do các AI Agent tạo mã tự động gây ra trên GitHub.
 
 *   **Các bước tiến từ các nhà phát triển và Startup**:

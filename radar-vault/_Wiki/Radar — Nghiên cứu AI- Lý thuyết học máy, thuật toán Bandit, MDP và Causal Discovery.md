@@ -23,7 +23,7 @@ updated: '2026-07-14'
 - Đề xuất các thuật toán Contextual Bandit tận dụng phần thưởng thay thế (surrogate rewards) để tối ưu hóa việc định tuyến LLM (LLM Routing).
 - Thuật toán TOFU-POV giải quyết bài toán Stochastic Linear Bandit trong điều kiện hành động chỉ được quan sát một phần (Partially Observed Actions).
 - Nghiên cứu về hàm mất mát InfoNCE trong học tương phản chứng minh sai số tổng quát hóa ổn định khi số lượng mẫu âm (negative samples) tăng lên.
-- Khung GUMDPs nhận biết rủi ro (Risk-Aware GUMDPs) đề xuất giải pháp lập kế hoạch trực tuyến dựa trên tìm kiếm cây Monte Carlo (MCTS).
+- Khung GUMDPs nhận biết rủi ro (Risk-Aware GUMDPs) đề xuất giải pháp [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] trực tuyến dựa trên tìm kiếm cây Monte Carlo (MCTS).
 - Phân tích hành vi thất bại của phương pháp khám phá nhân quả Bayes (Bayesian causal discovery) dưới tác động của các yếu tố gây nhiễu ẩn (latent confounding).
 
 ## Chi tiết

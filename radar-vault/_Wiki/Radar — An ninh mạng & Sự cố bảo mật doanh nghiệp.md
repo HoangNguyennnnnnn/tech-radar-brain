@@ -19,8 +19,8 @@ updated: '2026-07-17'
 ## Điểm chính
 
 - Coca-Cola tạm dừng sản xuất tại công ty con sữa Fairlife (Mỹ) do bị tấn công mã độc tống tiền (ransomware).
-- Hai hacker trẻ tuổi người Anh thuộc nhóm Scattered Spider bị kết án 5,5 năm tù vì tấn công mạng vào Transport for London (TfL).
-- Hãng hàng không Qantas (Úc) bị rò rỉ thông tin của 5,7 triệu khách hàng do một vụ lừa đảo hỗ trợ kỹ thuật (social engineering).
+- Hai hacker trẻ tuổi người Anh thuộc nhóm Scattered Spider bị kết án 5,5 năm tù vì [[Radar — Các vụ tấn công mạng gây thiệt hại lớn tại Mỹ, Romania và rò rỉ dữ liệu Paidwork|tấn công mạng]] vào Transport for London (TfL).
+- Hãng hàng không Qantas (Úc) bị rò rỉ thông tin của 5,7 triệu khách hàng do một vụ [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng|lừa đảo]] hỗ trợ kỹ thuật (social engineering).
 - Một công ty luật bị cảnh báo lỗ hổng nghiêm trọng khi sử dụng chung một mật khẩu quản trị (master password) cho toàn bộ nhân viên.
 
 ## Chi tiết

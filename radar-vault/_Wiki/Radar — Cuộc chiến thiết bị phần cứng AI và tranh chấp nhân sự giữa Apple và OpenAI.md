@@ -23,7 +23,7 @@ updated: '2026-07-20'
 - Thiết bị được định vị nội bộ là "người bạn đồng hành AI giống con người", tích hợp sâu với ChatGPT và có khả năng truy cập dữ liệu cá nhân như email.
 - Dự án được phát triển với sự tham gia của nhiều cựu kỹ sư Apple, bao gồm Tang Tan - cựu Giám đốc Thiết kế Sản phẩm của iPhone và Apple Watch.
 - Apple đã đệ đơn kiện OpenAI cáo buộc công ty này phối hợp đánh cắp bí mật thương mại và sở hữu trí tuệ thông qua các cựu nhân sự Apple.
-- OpenAI chính thức lên tiếng phủ nhận cáo buộc của Apple, khẳng định vụ kiện hoàn toàn không có cơ sở.
+- OpenAI chính thức lên tiếng phủ nhận cáo buộc của [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]], khẳng định vụ kiện hoàn toàn không có cơ sở.
 
 ## Chi tiết
 

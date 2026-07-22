@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-19'
+updated: '2026-07-22'
 ---
 
 # Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật — Chi tiết
@@ -24,7 +24,7 @@ AI đang chứng minh giá trị thực tiễn trong các bài toán công nghi�
 
 - **Nhận dạng điều chế tiết kiệm năng lượng với EMRFormer (arXiv:2606.24075v1):** Nhận dạng điều chế tự động (AMR) bằng học sâu truyền thống tiêu tốn nhiều năng lượng, khó triển khai trên các nền tảng hạn chế tài nguyên. EMRFormer là kiến trúc mạng thần kinh spiking (SNN) đầu-cuối áp dụng Transformer thúc đẩy bằng xung (spike-driven) phù hợp với phần cứng neuromorphic. Bằng cách tích hợp mạng CNN phân tách xung (SSCNN) vào SpikeFormer, mô hình trích xuất hiệu quả các đặc trưng thời gian đa quy mô từ dạng sóng IQ thô. Thử nghiệm trên chip neuromorphic KA200 cho thấy mô hình giảm mức tiêu thụ năng lượng lý thuyết hơn 90% trong khi vẫn duy trì hiệu suất cao trong môi trường tỷ lệ tín hiệu trên nhiễu (SNR) thấp.
 
-- **Mạng lưới đồng xuất hiện thuật toán trong NLP (arXiv:2606.24099v1):** Nghiên cứu xây dựng mạng lưới đồng xuất hiện thuật toán quy mô lớn dựa trên toàn văn các bài báo khoa học NLP trong khoảng hai thập kỷ. Bằng cách sử dụng các mô hình học sâu để trích xuất thực thể thuật toán, nghiên cứu phân tích các đặc tính cấu trúc mạng và áp dụng nhiều phép đo trung tâm để đánh giá tầm ảnh hưởng của nhóm thuật toán theo thời gian. Kết quả cho thấy khi tầm ảnh hưởng của một thuật toán suy giảm, nó thường mất vị trí cốt lõi trong mạng lưới trước, sau đó là các liên kết yếu dần với các thuật toán khác.
+- **Mạng lưới đồng xuất hiện thuật toán trong NLP ([[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)|arXiv]]:2606.24099v1):** Nghiên cứu xây dựng mạng lưới đồng xuất hiện thuật toán quy mô lớn dựa trên toàn văn các bài báo khoa học NLP trong khoảng hai thập kỷ. Bằng cách sử dụng các mô hình học sâu để trích xuất thực thể thuật toán, nghiên cứu phân tích các đặc tính cấu trúc mạng và áp dụng nhiều phép đo trung tâm để đánh giá tầm ảnh hưởng của nhóm thuật toán theo thời gian. Kết quả cho thấy khi tầm ảnh hưởng của một thuật toán suy giảm, nó thường mất vị trí cốt lõi trong mạng lưới trước, sau đó là các liên kết yếu dần với các thuật toán khác.
 
 ---
 
@@ -35,6 +35,7 @@ AI đang chứng minh giá trị thực tiễn trong các bài toán công nghi�
 - [[2026-06-24_radar_Exploring_Academic_Influence_o|Exploring Academic Influence of Algorithms by Co-occurrence Network Based on Full-text of Academic Papers]] · [link](https://arxiv.org/abs/2606.24099) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — AI trong Công nghiệp, Y tế & Khoa học]]
 - [[Radar — AI trong Công nghiệp, Giao thông và Đô thị]]
 - [[Radar — Chiến lược AI của Apple tại thị trường Trung Quốc]]
 - [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn]]

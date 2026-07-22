@@ -19,7 +19,7 @@ updated: '2026-07-08'
 Dưới đây là bản cập nhật note tổng hợp tin công nghệ đã được tích hợp đầy đủ thông tin mới và tối ưu theo yêu cầu:
 
 - **Sự chuyển dịch hành vi người dùng và xu hướng thiết kế**:
-    * Nghiên cứu "The Shift to Agentic AI: Evidence from Codex" của OpenAI chỉ ra số lượng người dùng hoạt động sử dụng AI Agent đã tăng hơn 5 lần trong nửa đầu năm 2026, đặc biệt là nhóm người dùng không phải lập trình viên. Người dùng có xu hướng giao các tác vụ chạy ngầm dài hạn thay vì chỉ nhập prompt một lần.
+    * Nghiên cứu "The Shift to [[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent|Agentic AI]]: Evidence from Codex" của OpenAI chỉ ra số lượng người dùng hoạt động sử dụng AI Agent đã tăng hơn 5 lần trong nửa đầu năm 2026, đặc biệt là nhóm người dùng không phải lập trình viên. Người dùng có xu hướng giao các tác vụ chạy ngầm dài hạn thay vì chỉ nhập prompt một lần.
     * Khái niệm [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]] đang dịch chuyển từ các chatbot đơn giản sang các [[Radar — Phát triển Tác nhân AI (AI Agents) và Hệ thống tự trị|hệ thống tự trị]] phức tạp có khả năng [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi. Tuy nhiên, điều này đi kèm với các thách thức lớn về quản lý quyền hạn, bộ nhớ dài hạn và sự đồng nhất hành vi.
     * Triết lý thiết kế "Quiet AI": Trái ngược với các sản phẩm "AI-first" thường phá vỡ thói quen người dùng bằng các giao diện chat phức tạp, "Quiet AI" là những công cụ ẩn mình dưới nền. Chúng tự động hóa các tác vụ lặp đi lặp lại, gây ức chế cao mà không đòi hỏi sự chú ý liên tục. Ví dụ điển hình là việc tích hợp mượt mà của Claude trong các ứng dụng văn phòng của Microsoft (Excel, PowerPoint, Word) hoặc ý tưởng về "folder instructions" (chỉ dẫn thư mục) cho các hành động AI. Người dùng thực sự cần các tính năng giải quyết vấn đề có tần suất cao, mức độ nghiêm trọng lớn một cách tự nhiên nhất.
 
@@ -29,7 +29,7 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ đã đ�
     * Nghiên cứu **BOUNDARY_SYNC** phát hiện ra rằng khi các tác nhân LLM giao tiếp với nhau, đầu ra của chúng có xu hướng bị đồng nhất hóa (homogenization) do ngữ cảnh prompt thay vì cập nhật trạng thái tích lũy.
     * Để giải quyết vấn đề đồng nhất hóa, **InfoDelphi** đề xuất cơ chế "bất đối xứng thông tin có chủ đích" (partitioning evidence), chia thông tin thành phần công khai và phần riêng tư cho từng tác nhân, giúp giảm tương quan lỗi và tăng hiệu quả thảo luận nhóm.
 
-- **Các ứng dụng chuyên biệt của AI Agent**:
+- **Các ứng dụng chuyên biệt của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]]**:
     * **Agent4cs** sử dụng cấu trúc đa tác nhân (Summarization, Keyword-extraction, QA) để tóm tắt các kho mã nguồn phân cấp lớn theo hướng từ dưới lên.
     * **EO-Agents** tận dụng Đồ thị Tri thức của NASA để tạo ra 160 giả thuyết khoa học có cấu trúc trong các lĩnh vực như băng hà học, sinh thái học nguồn nước.
     * **OPINE-World** cho phép tác nhân tự tổng hợp mô hình thế giới dưới dạng mã nguồn thông qua CEGIS và tương tác trực tuyến, đạt hiệu suất hành động 78.4% so với con người trên ARC-AGI-3.

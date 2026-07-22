@@ -11,7 +11,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-15'
+updated: '2026-07-22'
 ---
 
 # Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn
@@ -36,6 +36,7 @@ updated: '2026-07-15'
 - [[2026-07-14_radar_Anthropics_extravagant_tokeniz|Anthropic's extravagant tokenizer complicates AI pricing]] · [link](https://www.theregister.com/ai-and-ml/2026/07/14/anthropics-extravagant-tokenizer-complicates-ai-pricing/5270792) · 📅 Tue, 14 Jul 2026 08:28:00 +0200
 
 ## Liên quan
+- [[Radar — Sự cố bảo mật AI & An ninh mạng]]
 - [[Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng (chi tiết)]]
 - [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)]]
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]]

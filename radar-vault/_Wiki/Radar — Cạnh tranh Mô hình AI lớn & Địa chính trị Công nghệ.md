@@ -18,7 +18,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-21'
+updated: '2026-07-22'
 ---
 
 # Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ
@@ -48,6 +48,7 @@ updated: '2026-07-21'
 - [[2026-07-18_radar_Neil_Rimer_thinks_the_AI_money|Neil Rimer thinks the AI money is coming back out]] · [link](https://techcrunch.com/2026/07/17/neil-rimer-thinks-the-ai-money-is-coming-back-out/) · 📅 Sat, 18 Jul 2026 04:47:25 +0000
 
 ## Liên quan
+- [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
 - [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ]]
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]]
 - [[Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng (chi tiết)]]

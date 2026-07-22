@@ -1,24 +1,24 @@
-# Nightly Dreaming — 2026-07-21
+# Nightly Dreaming — 2026-07-22
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
 
 Liên kết yếu (giống nhau nhưng CHƯA nối) — 15:
-    - [[Wiki Compiler App (ussumant)]] ↔ [[Wiki Compiler App (zhangpelf)]]  (sim 0.768)
-    - [[Awesome LLM Knowledge Bases]] ↔ [[LLM Wiki App (nashsu)]]  (sim 0.759)
-    - [[LLM Wiki App (nashsu)]] ↔ [[Wiki Compiler]]  (sim 0.747)
-    - [[Awesome LLM Knowledge Bases]] ↔ [[LLM Wiki App (lucasastorian)]]  (sim 0.734)
-    - [[LLM Wiki App (nashsu)]] ↔ [[Learning Layers (LLM Wiki)]]  (sim 0.717)
-    - [[Wiki Compiler App (atomicstrata)]] ↔ [[Wiki Compiler App (zhangpelf)]]  (sim 0.712)
-    - [[LLM Wiki App (nashsu)]] ↔ [[Wiki Compiler App (ussumant)]]  (sim 0.686)
-    - [[Wiki Compiler App (atomicstrata)]] ↔ [[Wiki Compiler App (ussumant)]]  (sim 0.683)
-    - [[LLM Wiki App (lucasastorian)]] ↔ [[Wiki Compiler App (ussumant)]]  (sim 0.674)
-    - [[LLM Wiki App (lucasastorian)]] ↔ [[Wiki Compiler]]  (sim 0.663)
-    - [[LLM Wiki App (lucasastorian)]] ↔ [[Wiki Compiler App (zhangpelf)]]  (sim 0.658)
-    - [[LLM Wiki App (nashsu)]] ↔ [[Wiki Compiler App (zhangpelf)]]  (sim 0.654)
-    - [[LLM Wiki App (lucasastorian)]] ↔ [[Two-Vault Model (LLM Wiki)]]  (sim 0.652)
-    - [[LLM Wiki App (nashsu)]] ↔ [[Personal Knowledge Management]]  (sim 0.645)
-    - [[LLM Wiki App (nashsu)]] ↔ [[Obsidian (software)]]  (sim 0.639)
+    - [[Awesome LLM Knowledge Bases]] ↔ [[LLM Wiki App (lucasastorian)]]  (sim 0.729)
+    - [[Awesome LLM Knowledge Bases]] ↔ [[LLM Wiki App (nashsu)]]  (sim 0.729)
+    - [[Hermes Agent]] ↔ [[OpenHermes (Dataset)]]  (sim 0.721)
+    - [[LLM Wiki App (lucasastorian)]] ↔ [[Learning Layers (LLM Wiki)]]  (sim 0.721)
+    - [[LLM Wiki App (lucasastorian)]] ↔ [[Wiki Compiler]]  (sim 0.713)
+    - [[Nightly Dreaming (LLM Wiki)]] ↔ [[Wiki Compiler Implementations (Insight)]]  (sim 0.71)
+    - [[LLM Wiki App (nashsu)]] ↔ [[Wiki Compiler]]  (sim 0.709)
+    - [[Learning Layers (LLM Wiki)]] ↔ [[Wiki Compiler Implementations (Insight)]]  (sim 0.708)
+    - [[Retrieval Augmented Generation]] ↔ [[Self-RAG]]  (sim 0.703)
+    - [[LLM Wiki App (lucasastorian)]] ↔ [[Nightly Dreaming (LLM Wiki)]]  (sim 0.701)
+    - [[Wiki Compiler App (atomicstrata)]] ↔ [[Wiki Compiler App (zhangpelf)]]  (sim 0.698)
+    - [[LLM Wiki App (nashsu)]] ↔ [[Nightly Dreaming (LLM Wiki)]]  (sim 0.697)
+    - [[Corrective RAG]] ↔ [[GraphRAG]]  (sim 0.694)
+    - [[Wiki Compiler App (ussumant)]] ↔ [[Wiki Compiler App (zhangpelf)]]  (sim 0.693)
+    - [[LLM Wiki App (nashsu)]] ↔ [[Wiki Compiler App (zhangpelf)]]  (sim 0.692)
 
 Nguồn bị bỏ quên (raw chưa ingest) — 0:
 
@@ -34,8 +34,7 @@ Trang thiếu nguồn (coverage thấp) — 7:
 ✓ 1 note hợp lệ.
 Lint wiki: 89 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
-  Orphan (không inbound link): 2
-    - Hồ sơ chủ nhân (persona)
+  Orphan (không inbound link): 1
     - MediaCrawler (NanmiCoder)
   Broken link [[...]]: 9
     - AutoGPT → [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut]]
@@ -88,7 +87,7 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
 Error Book: 10 lỗi mở / 10 tổng (+10 mới) · 2 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-07-21 · 10 lỗi mở / 10 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-07-22 · 10 lỗi mở / 10 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |

@@ -1553,3 +1553,36 @@ orphan=0 broken=0 stale=0
 
 ## [2026-07-21] link | 74 link / 63 trang
 → cascade T0/T1 · 43 gray
+
+## [2026-07-22] radar | 9 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-22] evolve | Radar — Sự cố bảo mật AI & An ninh mạng
+→ nối Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn, Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu, Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face
+
+## [2026-07-22] evolve | Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI
+→ nối Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ (chi tiết), Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ, Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ (chi tiết)
+
+## [2026-07-22] evolve | Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent
+→ nối Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết), Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI, Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)
+
+## [2026-07-22] evolve | Radar — Nền tảng cộng tác & Ứng dụng AI cho người dùng
+→ nối Radar — Ứng dụng AI thực tế, Giải trí và Đời sống (chi tiết), Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng, Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI (chi tiết)
+
+## [2026-07-22] evolve | Radar — Nghiên cứu & Khung phát triển AI Agent
+→ nối Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn (chi tiết), Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết), Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent
+
+## [2026-07-22] evolve | Radar — Nghiên cứu Tối ưu hóa, Căn chỉnh & Đánh giá LLM
+→ nối Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới, Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving & (chi tiết), Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM (chi tiết)
+
+## [2026-07-22] evolve | Radar — AI Đa phương tiện & Thị giác Máy tính
+→ nối Radar — Nghiên cứu Khoa học và Kỹ thuật AI mới, Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D, Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức
+
+## [2026-07-22] evolve | Radar — AI trong Công nghiệp, Y tế & Khoa học
+→ nối Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính, Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật
+
+## [2026-07-22] evolve | Radar — Pháp lý & Bản quyền số
+→ nối Radar — Pháp lý, Độc quyền & Chủ quyền số (chi tiết), Radar — Pháp lý, Độc quyền & Chủ quyền số, Radar — Tranh chấp bản quyền và pháp lý trong đào tạo AI (chi tiết)
+
+## [2026-07-22] link | 126 link / 108 trang
+→ cascade T0/T1 · 30 gray

@@ -29,7 +29,7 @@ updated: '2026-07-20'
 - Phim tài liệu "The Java Story" tiết lộ ngôn ngữ Java từng suýt bị Sun Microsystems khai tử vào năm 1994 trước khi được cứu sống nhờ một bản sửa lỗi khẩn cấp trong 3 ngày.
 - Màn hình LG bị phát hiện tự động cài đặt phần mềm quảng cáo McAfee thông qua Windows Update mà không cần sự đồng ý của người dùng.
 - Dự án NextBSD được hồi sinh nhằm mục đích đưa các thành phần mã nguồn mở Darwin của Apple lên hệ điều hành FreeBSD.
-- Các giải pháp bảo mật mới như T5-CSBoost (chống giả mạo văn bản AI) và Random Logit Scaling (chống tấn công hộp đen vào mạng nơ-ron) được đề xuất.
+- Các giải pháp bảo mật mới như T5-CSBoost (chống giả mạo văn bản AI) và [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống|Random Logit Scaling]] (chống tấn công hộp đen vào mạng nơ-ron) được đề xuất.
 
 ## Chi tiết
 

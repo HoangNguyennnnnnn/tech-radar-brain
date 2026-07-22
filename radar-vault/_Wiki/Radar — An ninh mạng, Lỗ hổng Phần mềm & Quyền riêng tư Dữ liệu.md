@@ -10,7 +10,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-21'
+updated: '2026-07-22'
 ---
 
 # An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
@@ -65,6 +65,7 @@ updated: '2026-07-21'
 - [[2026-06-24_radar_PHANTOM_A_Large-Scale_Dataset_|PHANTOM: A Large-Scale Dataset of Multimodal Adversarial Attacks for Vision-Language Models]] · [link](https://arxiv.org/abs/2606.24388) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Sự cố bảo mật AI & An ninh mạng]]
 - [[Radar — Lỗ hổng WordPress nghiêm trọng bị khai thác hàng loạt bằng AI]]
 - [[Radar — Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI]]
 - [[Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng]]

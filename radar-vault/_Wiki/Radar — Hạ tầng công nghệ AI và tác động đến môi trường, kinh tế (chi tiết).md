@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-14
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-07-14
 ---
 
 # Hạ tầng công nghệ AI và tác động đến môi trường, kinh tế — Chi tiết
@@ -13,7 +17,7 @@ source_count: 3
 ## Tổng hợp đầy đủ
 
 - **Lệnh tạm dừng của bang New York**: Thống đốc Kathy Hochul đã ký sắc lệnh tạm dừng các đơn xin cấp phép môi trường chưa hoàn thành đối với các trung tâm dữ liệu siêu quy mô (hyperscale) tiêu thụ từ 50 MW điện trở lên (đủ cung cấp cho khoảng 20.000 - 30,000 GPU hiện đại). Quyết định này được đưa ra trong bối cảnh người dân lo ngại về việc các nhà phát triển sử dụng máy phát điện di động gây ô nhiễm không khí trong lúc chờ đấu nối lưới điện, cũng như các tác động tiêu cực đến hóa đơn tiện ích của người dân. Lệnh cấm sẽ được dỡ bỏ sau khi bang hoàn thành quy trình đánh giá môi trường mới (dự kiến mất 1 năm).
-- **Tác động đến IBM**: IBM đã phải công bố kết quả kinh doanh sơ bộ quý 2/2026 kèm thư giải trình của CEO Arvind Krishna sau khi cổ phiếu bốc hơi hơn 1/4 giá trị. Doanh số dòng máy chủ mainframe Z - vốn là mảng có biên lợi nhuận cao nhất của IBM - bị ảnh hưởng nặng nề do khách hàng dồn ngân sách capex vào việc mua gom máy chủ và bộ nhớ AI trước lo ngại tăng giá và khan hiếm nguồn cung phần cứng AI.
+- **Tác động đến IBM**: IBM đã phải công bố kết quả kinh doanh sơ bộ quý 2/2026 kèm thư giải trình của CEO Arvind Krishna sau khi cổ phiếu bốc hơi hơn 1/4 giá trị. Doanh số dòng máy chủ mainframe Z - vốn là mảng có biên lợi nhuận cao nhất của IBM - bị ảnh hưởng nặng nề do khách hàng dồn ngân sách capex vào việc mua gom máy chủ và bộ nhớ AI trước lo ngại tăng giá và khan hiếm nguồn cung [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu|phần cứng AI]].
 
 ---
 

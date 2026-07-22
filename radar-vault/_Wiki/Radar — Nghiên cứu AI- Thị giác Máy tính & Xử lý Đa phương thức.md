@@ -9,7 +9,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-07-22'
 ---
 
 # Nghiên cứu AI: Thị giác Máy tính & Xử lý Đa phương thức
@@ -34,6 +34,7 @@ updated: '2026-07-12'
 - [[2026-07-11_radar_Multimodal_3D_LUT_Generation_v|Multimodal 3D LUT Generation via StatLUT with Statistical Features for Photorealistic Style Transfer]] · [link](https://arxiv.org/abs/2607.08227) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — AI Đa phương tiện & Thị giác Máy tính]]
 - [[Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu (chi tiết)]]
 - [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D (chi tiết)]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]

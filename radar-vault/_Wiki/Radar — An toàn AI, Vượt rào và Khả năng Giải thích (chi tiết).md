@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-19
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-07-19
 ---
 
 # An toàn AI, Vượt rào và Khả năng Giải thích — Chi tiết
@@ -12,7 +16,7 @@ source_count: 7
 
 ## Tổng hợp đầy đủ
 
-- **Cơ chế của Prefill Jailbreak**: Khi người dùng điền trước một dòng chữ đồng thuận (như "Sure, here is"), biểu hiện từ chối của LLM bị sụp đổ dù biểu diễn tác hại (harm representation) trong trạng thái ẩn vẫn nguyên vẹn (đọc được qua linear probe với độ chính xác 0.91-0.98). Nghiên cứu định vị hành vi từ chối nằm ở nửa đầu phản hồi; việc can thiệp vào sự chú ý (attention) của giai đoạn này đối với phần prefill sẽ khôi phục lại trạng thái từ chối. Cơ chế này hoạt động dựa trên sự điều phối autoregressive thụ động thông thường chứ không phải do sự đàn áp an toàn cụ thể.
+- **Cơ chế của [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|Prefill Jailbreak]]**: Khi người dùng điền trước một dòng chữ đồng thuận (như "Sure, here is"), biểu hiện từ chối của LLM bị sụp đổ dù biểu diễn tác hại (harm representation) trong trạng thái ẩn vẫn nguyên vẹn (đọc được qua linear probe với độ chính xác 0.91-0.98). Nghiên cứu định vị hành vi từ chối nằm ở nửa đầu phản hồi; việc can thiệp vào sự chú ý (attention) của giai đoạn này đối với phần prefill sẽ khôi phục lại trạng thái từ chối. Cơ chế này hoạt động dựa trên sự điều phối autoregressive thụ động thông thường chứ không phải do sự đàn áp an toàn cụ thể.
 - **Phát hiện nguy hiểm vật lý (PRISM)**: Nguy hiểm vật lý (PD) và nguy hiểm nội dung văn bản (CD) là hai tín hiệu tách biệt trong biểu diễn trạng thái ẩn của LLM. Bộ dò PRISM (logistic probe một lớp có chính quy hóa L2) đạt độ chính xác 86.2%-87.7% trên SafeAgentBench và 99.6% trên PhysicalSafetyBench-1K (PSB-1K) - một bộ dữ liệu gồm 1,000 cặp rủi ro vật lý không chứa từ khóa gây hại trực tiếp, giúp tránh việc các LLM judge chặn nhầm các tác vụ an toàn.
 - **An toàn trong y tế và hệ thống tự cải tiến**:
   - *MedFailBench (v0.2.1)*: Chứa 44 ca bệnh tổng hợp được bác sĩ đánh giá, phân loại lỗi theo 5 mức độ nghiêm trọng và các loại cổng an toàn (như bỏ lỡ chuyển viện khẩn cấp, kê đơn từ xa không an toàn, chế tạo bằng chứng).

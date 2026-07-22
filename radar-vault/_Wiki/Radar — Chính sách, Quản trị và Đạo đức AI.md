@@ -20,7 +20,7 @@ updated: '2026-07-03'
 
 - CEO OpenAI Sam Altman đề xuất quyên góp 5% cổ phần công ty cho một quỹ tài sản chủ quyền của Mỹ để cải thiện quan hệ chính trị.
 - Nghiên cứu cảnh báo rủi ro khi triển khai các mô hình ngôn ngữ lớn (LLM) dịch thuật trong các bối cảnh khẩn cấp như hệ thống nhắn tin cứu hộ 911.
-- Đề xuất khung lý thuyết "Bounded Morality" (Đạo đức giới hạn) để phân tích các giới hạn tính toán của các vấn đề đạo đức đối với các tác nhân AI có tài nguyên hữu hạn.
+- Đề xuất khung lý thuyết "Bounded Morality" (Đạo đức giới hạn) để phân tích các giới hạn tính toán của các vấn đề đạo đức đối với các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] có tài nguyên hữu hạn.
 
 ## Chi tiết
 

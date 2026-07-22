@@ -21,7 +21,7 @@ updated: '2026-07-15'
 
 - Khái niệm "trần rác" (slop ceiling) giới hạn nội dung do AI tạo ra chỉ chiếm 1-3% lượng stream trên các nền tảng dù chiếm tới 44% lượng tải lên.
 - Tranh chấp bản quyền [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông|âm nhạc]] AI: Việc sao chép lời bài hát không phép có nguy cơ vi phạm bản quyền cao, trong khi giả giọng ca sĩ bằng AI chủ yếu vi phạm quyền hình ảnh/danh tiếng cấp bang thay vì luật ghi âm liên bang.
-- Chỉ số Kinh tế Nguồn mở về Ứng dụng AI cho thấy các ngành tài chính, khoa học máy tính và nghệ thuật có tỷ lệ áp dụng AI cao nhất.
+- Chỉ số [[Radar — Hạ tầng công nghệ AI và tác động đến môi trường, kinh tế|Kinh tế]] Nguồn mở về Ứng dụng AI cho thấy các ngành tài chính, khoa học máy tính và nghệ thuật có tỷ lệ áp dụng AI cao nhất.
 - Khuyến nghị viết lách: Để tác động đến lập luận của LLM (như về phúc lợi động vật), người viết nên khẳng định lập trường rõ ràng thay vì mô tả trung lập.
 
 ## Chi tiết

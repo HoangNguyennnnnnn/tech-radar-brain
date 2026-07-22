@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-13
 ---
 
 # Ứng dụng AI và Khoa học: Y tế, Vật lý, Thiên văn, Game và IoT — Chi tiết
@@ -22,7 +26,7 @@ Về mặt tính toán lượng tử, các tác giả giới thiệu một kiế
 
 Trong an ninh công nghiệp, khung Neuro-Agentic Control giải quyết vấn đề ảo giác của LLM khi điều khiển các hệ thống vật lý không gian mạng (CPS). Bằng cách kết hợp một LLM lập kế hoạch (Gemini 2.5 Flash-Lite) với một mô hình nền tảng chuỗi thời gian (TimesFM) đóng vai trò "lính gác" để mô phỏng trước tác động của hành động can thiệp, hệ thống đã ngăn chặn thành công 33,3% số vụ tấn công thử nghiệm trên tập dữ liệu xử lý nước SWaT mà không thực hiện bất kỳ hành động lỗi vật lý nào.
 
-Các ứng dụng khác bao gồm: thuật toán ATR giúp tối ưu hóa việc xây dựng dữ liệu huấn luyện thế năng tương tác nguyên tử (uMLIPs) bằng cách định tuyến thông minh giữa nhiều mô hình giáo viên và loại bỏ các cấu trúc không đáng tin cậy; nghiên cứu tích hợp LLM và mạng tích chập đồ thị (GCN) để phân loại ảnh bán giám sát bằng cách dùng VLM tạo mô tả văn bản và LLM tính điểm tương đồng để lọc nhiễu đồ thị; và ứng dụng học máy (mô hình hồi quy thứ tự dạng cây) để tự động dự đoán và cân bằng cấp độ quái vật trong thiết kế trò chơi nhập vai tabletop (TTRPG) như Pathfinder 2E.
+Các ứng dụng khác bao gồm: thuật toán ATR giúp tối ưu hóa việc xây dựng dữ liệu huấn luyện thế năng tương tác nguyên tử (uMLIPs) bằng cách định tuyến thông minh giữa nhiều mô hình giáo viên và loại bỏ các cấu trúc không đáng tin cậy; nghiên cứu tích hợp LLM và mạng tích chập đồ thị (GCN) để phân loại ảnh bán giám sát bằng cách dùng [[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]] tạo mô tả văn bản và LLM tính điểm tương đồng để lọc nhiễu đồ thị; và ứng dụng học máy (mô hình hồi quy thứ tự dạng cây) để tự động dự đoán và cân bằng cấp độ quái vật trong thiết kế trò chơi nhập vai tabletop (TTRPG) như Pathfinder 2E.
 
 ---
 

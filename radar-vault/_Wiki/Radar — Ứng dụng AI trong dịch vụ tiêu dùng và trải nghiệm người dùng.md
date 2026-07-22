@@ -9,7 +9,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-15'
+updated: '2026-07-22'
 ---
 
 # Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng
@@ -32,6 +32,7 @@ updated: '2026-07-15'
 - [[2026-07-14_radar_Spotify_expands_its_AI_push_wi|Spotify expands its AI push with a ChatGPT-like music assistant]] · [link](https://techcrunch.com/2026/07/14/spotify-expands-its-ai-push-with-a-chatgpt-like-music-assistant/) · 📅 Tue, 14 Jul 2026 14:06:47 +0000
 
 ## Liên quan
+- [[Radar — Nền tảng cộng tác & Ứng dụng AI cho người dùng]]
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông]]
 - [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống (chi tiết)]]
 - [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati (chi tiết)]]

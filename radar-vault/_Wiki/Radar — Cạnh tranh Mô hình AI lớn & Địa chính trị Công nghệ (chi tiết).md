@@ -8,7 +8,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-20'
+updated: '2026-07-22'
 ---
 
 # Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ — Chi tiết
@@ -30,6 +30,7 @@ updated: '2026-07-20'
 - [[2026-07-18_radar_Fable_5_vs_GPT-56_Sol_on_an_NP|Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?]] · [link](https://charlesazam.com/blog/fable-5-gpt-5-6-sol-goal/) · 📅 Sat, 18 Jul 2026 11:00:29 +0000
 
 ## Liên quan
+- [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
 - [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
 
 ---

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-17
+updated: '2026-07-22'
 ---
 
 # Pháp lý, Độc quyền & Chủ quyền số — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-07-17
 - [[2026-07-17_radar_EU_forces_Google_to_share_its_|EU forces Google to share its toys with the other AI and search kids]] · [link](https://www.theregister.com/software/2026/07/16/eu-forces-google-to-share-its-toys-with-the-other-ai-and-search-kids/5273819) · 📅 Thu, 16 Jul 2026 18:48:41 +0200
 - [[2026-07-17_radar_Airbus_migrating_70_critical_a|Airbus migrating 70 critical apps from AWS to France's Scaleway amid digital sovereignty push]] · [link](https://www.theregister.com/paas-and-iaas/2026/07/16/airbus-migrating-70-critical-apps-from-aws-to-frances-scaleway-amid-digital-sovereignty-push/5272373) · 📅 Thu, 16 Jul 2026 15:49:17 +0200
 - [[2026-07-17_radar_Telegram_shortlinks_knocked_of|Telegram shortlinks knocked offline over sanctioned VPN connection]] · [link](https://www.theregister.com/security/2026/07/16/telegram-shortlinks-knocked-offline-over-sanctioned-vpn-connection/5271964) · 📅 Thu, 16 Jul 2026 12:07:00 +0200
+
+## Liên quan
+- [[Radar — Pháp lý & Bản quyền số]]

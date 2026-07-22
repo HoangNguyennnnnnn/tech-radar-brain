@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-22'
 ---
 
 # Nghiên cứu AI: Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving & — Chi tiết
@@ -12,7 +16,7 @@ source_count: 4
 
 ## Tổng hợp đầy đủ
 
-Các nghiên cứu mới tập trung giải quyết bài toán hiệu năng tính toán và tài nguyên khi triển khai các mô hình ngôn ngữ lớn (LLM) và mô hình đa phương tiện (VLM).
+Các nghiên cứu mới tập trung giải quyết bài toán hiệu năng tính toán và tài nguyên khi triển khai các mô hình ngôn ngữ lớn (LLM) và mô hình đa phương tiện ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]]).
 
 Nghiên cứu về lượng tử hóa giới thiệu phương pháp "Signed Symmetric Quantization" (Lượng tử hóa đối xứng có dấu). Thông thường, lượng tử hóa đối xứng bỏ phí một giá trị biểu diễn âm trong bảng chữ cái số nguyên có dấu, dẫn đến lỗi cắt xén (clipping error) ở các bit thấp (như 4-bit). Bằng cách sử dụng quy tắc chọn dấu thông minh (signed absmax), phương pháp này giữ nguyên hiệu năng xử lý nhanh của định dạng đối xứng (nhanh hơn tới 2,45 lần so với bất đối xứng trên CPU AMD EPYC "Turin") nhưng giảm thiểu đáng kể lỗi lượng tử hóa.
 
@@ -29,3 +33,6 @@ Cuối cùng, GeoTrace giải quyết bài toán quá tải token trong Video LL
 - [[2026-07-13_radar_MOSAIC_Adaptive_Inter-layer_Co|MOSAIC: Adaptive Inter-layer Composition for Efficient Heterogeneous Vision-Language Models]] · [link](https://arxiv.org/abs/2607.09029) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 - [[2026-07-13_radar_BlockServe_Block-Grained_Conti|BlockServe: Block-Grained Continuous Batching for High-Throughput Diffusion LLM Serving]] · [link](https://arxiv.org/abs/2607.08930) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 - [[2026-07-13_radar_Signed_Symmetric_Quantization_|Signed Symmetric Quantization for Few-Bit Integers]] · [link](https://arxiv.org/abs/2607.08779) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Nghiên cứu Tối ưu hóa, Căn chỉnh & Đánh giá LLM]]

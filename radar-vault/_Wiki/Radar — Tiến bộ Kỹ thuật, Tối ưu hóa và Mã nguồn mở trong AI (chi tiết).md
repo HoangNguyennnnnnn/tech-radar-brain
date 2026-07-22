@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-20
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-20
 ---
 
 # Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI — Chi tiết
@@ -22,10 +26,10 @@ source_count: 10
   - **GPT-5.6**: Đạt được bước tiến lớn trong toán học khi giải quyết một khoảng cách học thuật kéo dài 30 năm trong lĩnh vực tối ưu hóa lồi (convex optimization) thông qua một câu lệnh prompt (CDC proof).
   - **Claude Fable 5**: Thể hiện sức mạnh vượt trội trong bài kiểm tra giải quyết bài toán tối ưu hóa thiết kế mạng lưới sợi quang (KIRO) - một bài toán NP-khó. Fable 5 tạo ra giải pháp tốt nhất và có tính nhất quán cực cao. Nghiên cứu cũng chỉ ra chế độ `/goal` của mô hình không phải là một công tắc vạn năng mà chỉ thay đổi vòng lặp kiểm soát và đường dẫn tìm kiếm.
 - **Giải pháp phần cứng và kiến trúc mới**:
-  - **SmartRAG**: Khung RAG chạy hoàn toàn trên thiết bị di động. Bằng cách kết hợp bộ nhận diện thực thể EvoNER và đồ thị tri thức MRGraph, SmartRAG giúp một mô hình ngôn ngữ nhỏ (SLM) 1.7B đã lượng tử hóa đạt hiệu suất lập luận đa bước (multi-hop) tương đương các mô hình lớn gấp 18 lần.
+  - **SmartRAG**: Khung RAG chạy hoàn toàn trên thiết bị di động. Bằng cách kết hợp bộ nhận diện thực thể [[Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG|EvoNER]] và đồ thị tri thức MRGraph, SmartRAG giúp một mô hình ngôn ngữ nhỏ (SLM) 1.7B đã lượng tử hóa đạt hiệu suất lập luận đa bước (multi-hop) tương đương các mô hình lớn gấp 18 lần.
   - **Hierarchical Global Attention (HGA)**: Giải pháp kết hợp lan truyền ngược theo phân đoạn và lưu trữ KV phân tầng. HGA cho phép tinh chỉnh mô hình Qwen3-8B với ngữ cảnh lên tới 16.384 token trên card đồ họa Quadro RTX 5000 16GB VRAM (vốn thường bị lỗi tràn bộ nhớ ở mức 4.096 token), đồng thời hỗ trợ chạy suy luận lên tới 131.072 token.
   - **CoEvoT**: Khung lập luận đồ thị kết hợp giữa viết lại token văn bản sang đồ thị và hướng dẫn lập luận đồ thị sang văn bản trong một vòng lặp khép kín, giúp cải thiện hiệu suất lập luận của LLM trên dữ liệu đồ thị.
-  - **Perception-RFT**: Khung đào tạo áp dụng thuật toán GRPO cho tác vụ hỏi đáp tài liệu đa phương thức, bỏ qua các token lập luận trung gian để căn chỉnh trực tiếp các đặc trưng hình ảnh với đầu ra cấu trúc, giúp giảm hơn 60% chiều dài token suy luận.
+  - **Perception-RFT**: Khung đào tạo áp dụng thuật toán [[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM|GRPO]] cho tác vụ hỏi đáp tài liệu đa phương thức, bỏ qua các token lập luận trung gian để căn chỉnh trực tiếp các đặc trưng hình ảnh với đầu ra cấu trúc, giúp giảm hơn 60% chiều dài token suy luận.
 
 ---
 

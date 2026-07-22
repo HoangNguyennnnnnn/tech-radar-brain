@@ -34,7 +34,8 @@ Step "radar notes"       { & $uv run --extra ai sb radar notes }
 Step "radar prune-links" { & $uv run --extra ai sb radar prune-links --apply }
 
 # 2) TỰ XÂY khái niệm: concept nổi trong radar mà CHƯA có trang → vault cá nhân (full) + stub radar
-Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 10 }
+# --autolink: quét-nối toàn vault CHẬM nhiều phút — chạy đêm không ai chờ nên bật ở đây
+Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 10 --autolink }
 
 # 3) Dreaming trên vault cá nhân (weak-tie + nguồn quên)
 $env:SB_VAULT_PATH = $vault

@@ -36,6 +36,8 @@ def _pages(res_pages: list[dict]) -> list[dict]:
 def handle(req: dict) -> dict[str, Any]:
     cmd = req.get("cmd")
     vault = req.get("vault")
+    if cmd == "ping":                      # health-check/warm-up cho worker thường trực
+        return {"ok": True}
     from . import wiki
 
     if cmd == "ask":
@@ -141,6 +143,44 @@ def handle(req: dict) -> dict[str, Any]:
     return {"error": f"unknown cmd: {cmd}"}
 
 
+def _handle_safe(req: dict) -> dict[str, Any]:
+    try:
+        return handle(req)
+    except Exception as e:  # noqa: BLE001 — mọi lỗi engine → JSON để Node hiện, kèm trace ngắn
+        return {"error": str(e), "trace": traceback.format_exc()[-1000:]}
+
+
+def serve() -> None:
+    """WORKER THƯỜNG TRỰC (tăng tốc web): loop đọc từng DÒNG JSON từ stdin → in 1 DÒNG JSON.
+
+    Vì sao: mỗi request web mà spawn Python mới thì trả giá uv-resolve + import litellm +
+    load model embedding (~10-15s) MỖI LẦN — user hỏi 1 câu chờ rất lâu. Giữ 1 tiến trình
+    sống (như mcp_server) → chỉ trả giá 1 lần lúc khởi động; các call sau chỉ tốn việc thật.
+    Đọc BINARY readline (không iterator text — pipe Windows read-ahead làm kẹt dòng đầu).
+    Mỗi request có 'id' → echo lại trong response để Node khớp promise.
+    """
+    stdin = sys.stdin.buffer
+    stdout = sys.stdout.buffer
+    while True:
+        raw = stdin.readline()
+        if not raw:                        # EOF → Node đóng worker
+            break
+        line = raw.decode("utf-8", errors="replace").strip()
+        if not line:
+            continue
+        try:
+            req = json.loads(line)
+        except Exception as e:  # noqa: BLE001 — dòng hỏng → báo lỗi, giữ loop sống
+            out: dict[str, Any] = {"error": f"bad json: {e}"}
+            req = {}
+        else:
+            out = _handle_safe(req)
+        if isinstance(req, dict) and "id" in req:
+            out["id"] = req["id"]
+        stdout.write((json.dumps(out, ensure_ascii=False) + "\n").encode("utf-8"))
+        stdout.flush()
+
+
 def main() -> None:
     # Ép UTF-8 cho stdio (Windows mặc định cp1252 → tiếng Việt trong JSON gây UnicodeEncodeError
     # khi chạy tay; Node đã truyền PYTHONUTF8 nhưng reconfigure cho chắc mọi đường gọi).
@@ -149,18 +189,17 @@ def main() -> None:
             stream.reconfigure(encoding="utf-8", errors="replace")
         except Exception:  # noqa: BLE001 — stream không hỗ trợ reconfigure → bỏ qua
             pass
-    # Đọc stdin BINARY rồi decode utf-8 (không tin cp1252 mặc định Windows → tránh mojibake tên file
-    # + lỗi surrogate khi ghi note; đúng mọi đường gọi kể cả chạy tay không PYTHONUTF8).
+    if "--serve" in sys.argv:              # chế độ worker thường trực (web dùng)
+        serve()
+        return
+    # One-shot (tương thích cũ / chạy tay): đọc TOÀN BỘ stdin → 1 JSON.
     raw = sys.stdin.buffer.read().decode("utf-8", errors="replace")
     try:
         req = json.loads(raw)
     except Exception as e:  # noqa: BLE001 — input hỏng → trả lỗi JSON, không sập
         sys.stdout.write(json.dumps({"error": f"bad json: {e}"}))
         return
-    try:
-        out = handle(req)
-    except Exception as e:  # noqa: BLE001 — mọi lỗi engine → JSON để Node hiện, kèm trace ngắn
-        out = {"error": str(e), "trace": traceback.format_exc()[-1000:]}
+    out = _handle_safe(req)
     sys.stdout.write(json.dumps(out, ensure_ascii=False))
     sys.stdout.flush()
 

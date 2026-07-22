@@ -397,7 +397,11 @@ def _parse_clusters(text: str, n_articles: int) -> list[dict]:
         if not raw.get("points") and not raw.get("detail") and not arts:
             continue
         kind = next((k for k in _KINDS if k in raw.get("kind", "").lower()), "thông tin")
-        cluster = {"title": title[:80], "articles": arts, "kind": kind}
+        # Cắt title dài theo RANH GIỚI TỪ (không title[:80] thô — từng đẻ tên cụt kiểu
+        # '…mô hình ngôn ngữ lớn (L' thành tên file vĩnh viễn). Ngoặc mở không đóng → bỏ luôn.
+        if len(title) > 80:
+            title = title[:80].rsplit(" ", 1)[0].rstrip(" ,;:-–(").strip()
+        cluster = {"title": title, "articles": arts, "kind": kind}
         for key in _PROSE_KEYS:
             val = raw.get(key, "").strip()
             cluster[key] = "" if val.lower() in _EMPTY else val
@@ -788,7 +792,11 @@ def _build_trending_topics(
     )
 
 
-_TOPIC_MATCH_THRESHOLD = 0.82   # ≥ ngưỡng → coi là CÙNG chủ đề (khớp về note cũ, không tạo trùng)
+# ≥ ngưỡng → coi là CÙNG chủ đề (khớp về note cũ, không tạo trùng). NÂNG 0.82→0.86 (2026-07-23):
+# QC thấy cluster tin OpenAI bị hút vào chủ đề 'Thiết bị Phần cứng AI' (cosine ~0.83, cùng "vùng
+# công nghệ" nhưng KHÁC chủ đề) → Điểm chính lạc đề. 0.86 ngặt hơn: thà thêm 1 chủ đề mới còn hơn
+# trộn sai (dedupe/merge dọn trùng sau được, chứ trộn sai thì fact lạc vĩnh viễn trong note cũ).
+_TOPIC_MATCH_THRESHOLD = 0.86
 
 
 def _summary_topic_texts(wdir: Path) -> tuple[list[tuple[str, str, int, str]], list[str]]:

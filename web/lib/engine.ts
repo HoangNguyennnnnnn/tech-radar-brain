@@ -1,73 +1,109 @@
-import { spawn } from "node:child_process";
+import { spawn, type ChildProcessWithoutNullStreams } from "node:child_process";
+import readline from "node:readline";
 import { REPO_ROOT, UV_PATH, WEB_LLM_MODEL } from "./config";
 
-// stdout của bridge = ĐÚNG 1 dòng JSON; log engine đi stderr. Vẫn phòng thủ: nếu có dòng lạ lọt
-// vào stdout (progress bar…), lấy dòng CUỐI parse được thành JSON.
-function extractJson(text: string): unknown {
-  const trimmed = text.trim();
-  try {
-    return JSON.parse(trimmed);
-  } catch {
-    const lines = trimmed.split(/\r?\n/).filter(Boolean);
-    for (let i = lines.length - 1; i >= 0; i--) {
-      try {
-        return JSON.parse(lines[i]);
-      } catch {
-        /* thử dòng trước */
-      }
-    }
-    throw new Error(`Bridge trả JSON không hợp lệ: ${trimmed.slice(0, 300)}`);
-  }
+/** WORKER PYTHON THƯỜNG TRỰC.
+ *
+ * Trước đây mỗi request spawn Python MỚI → trả giá uv-resolve + import litellm + load model
+ * embedding (~10–15s) MỖI LẦN — hỏi 1 câu chờ rất lâu. Giờ giữ 1 tiến trình `web_bridge --serve`
+ * sống (JSON line qua stdin/stdout, khớp theo id): trả giá khởi động đúng 1 lần, các call sau
+ * chỉ tốn việc thật (search ~0.2s, ask = thời gian LLM).
+ * Lưu trên globalThis để sống sót HMR của Next dev + dùng chung giữa các route bundle.
+ */
+
+interface Pending {
+  resolve: (v: Record<string, unknown>) => void;
+  reject: (e: Error) => void;
+  timer: NodeJS.Timeout;
 }
 
-/** Spawn cầu nối Python (`secondbrain.web_bridge`), gửi payload JSON qua stdin, nhận JSON. */
+interface Worker {
+  child: ChildProcessWithoutNullStreams;
+  pending: Map<number, Pending>;
+  nextId: number;
+}
+
+const G = globalThis as unknown as { __sbWorker?: Worker | null };
+
+function spawnWorker(): Worker {
+  const child = spawn(
+    UV_PATH,
+    ["run", "--extra", "ai", "--extra", "pdf", "--directory", REPO_ROOT,
+     "python", "-m", "secondbrain.web_bridge", "--serve"],
+    {
+      cwd: REPO_ROOT,
+      env: {
+        ...process.env,
+        SB_LLM_MODEL: WEB_LLM_MODEL,     // override 'antigravity' trong .env (chỉ chạy trong IDE)
+        SB_LLM_COMPILE: WEB_LLM_MODEL,
+        SB_LLM_CHEAP: WEB_LLM_MODEL,
+        PYTHONIOENCODING: "utf-8",
+        PYTHONUTF8: "1",
+      },
+    },
+  );
+  const w: Worker = { child, pending: new Map(), nextId: 1 };
+
+  const rl = readline.createInterface({ input: child.stdout });
+  rl.on("line", (line) => {
+    let msg: any;
+    try {
+      msg = JSON.parse(line);
+    } catch {
+      return; // dòng lạ (progress bar…) → bỏ
+    }
+    const p = w.pending.get(msg?.id);
+    if (p) {
+      w.pending.delete(msg.id);
+      clearTimeout(p.timer);
+      delete msg.id;
+      p.resolve(msg);
+    }
+  });
+  child.stderr.on("data", () => {}); // log engine → nuốt (đã có log riêng phía Python)
+
+  const die = (why: string) => {
+    for (const [, p] of w.pending) {
+      clearTimeout(p.timer);
+      p.reject(new Error(`Engine worker ${why}.`));
+    }
+    w.pending.clear();
+    if (G.__sbWorker === w) G.__sbWorker = null; // lần gọi sau tự respawn
+  };
+  child.on("exit", (code) => die(`thoát (mã ${code})`));
+  child.on("error", (e) => die(`không chạy được: ${e.message}`));
+  return w;
+}
+
+function getWorker(): Worker {
+  if (!G.__sbWorker || G.__sbWorker.child.exitCode !== null) G.__sbWorker = spawnWorker();
+  return G.__sbWorker;
+}
+
+/** Gửi 1 request tới worker thường trực; timeout → giết worker (call treo) để respawn sạch. */
 export function runBridge(
   payload: Record<string, unknown>,
   timeoutMs = 90_000,
 ): Promise<Record<string, unknown>> {
+  const w = getWorker();
+  const id = w.nextId++;
   return new Promise((resolve, reject) => {
-    const args = [
-      "run", "--extra", "ai", "--extra", "pdf", "--directory", REPO_ROOT,
-      "python", "-m", "secondbrain.web_bridge",
-    ];
-    const child = spawn(UV_PATH, args, {
-      cwd: REPO_ROOT,
-      env: {
-        ...process.env,
-        SB_LLM_MODEL: WEB_LLM_MODEL,     // override 'antigravity' trong .env cho câu hỏi cần LLM
-        SB_LLM_COMPILE: WEB_LLM_MODEL,
-        PYTHONIOENCODING: "utf-8",
-        PYTHONUTF8: "1",
-      },
-    });
-
-    let out = "";
-    let err = "";
     const timer = setTimeout(() => {
-      child.kill();
-      reject(new Error("Cầu nối engine quá thời gian (timeout)."));
-    }, timeoutMs);
-
-    child.stdout.on("data", (d) => (out += d.toString("utf-8")));
-    child.stderr.on("data", (d) => (err += d.toString("utf-8")));
-    child.on("error", (e) => {
-      clearTimeout(timer);
-      reject(new Error(`Không chạy được uv/python: ${e.message}. Kiểm tra SB_UV_PATH.`));
-    });
-    child.on("close", (code) => {
-      clearTimeout(timer);
-      if (!out.trim()) {
-        reject(new Error(`Cầu nối không trả gì (mã ${code}). ${err.slice(-400)}`));
-        return;
-      }
+      w.pending.delete(id);
+      reject(new Error("Engine quá thời gian (timeout) — thử lại."));
       try {
-        resolve(extractJson(out) as Record<string, unknown>);
-      } catch (e) {
-        reject(e as Error);
+        w.child.kill(); // worker có thể kẹt (LLM treo) → giết để lần sau spawn mới
+      } catch {
+        /* ignore */
       }
-    });
-
-    child.stdin.write(JSON.stringify(payload));
-    child.stdin.end();
+    }, timeoutMs);
+    w.pending.set(id, { resolve, reject, timer });
+    try {
+      w.child.stdin.write(JSON.stringify({ id, ...payload }) + "\n");
+    } catch (e) {
+      clearTimeout(timer);
+      w.pending.delete(id);
+      reject(e as Error);
+    }
   });
 }

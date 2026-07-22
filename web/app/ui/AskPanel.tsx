@@ -24,8 +24,23 @@ export function AskPanel({ vault }: { vault: VaultKey }) {
     setLoading(true);
     setErr("");
     setRes(null);
+    const question = q.trim();
+    // 2 PHA: search (~1s) hiện NGUỒN NGAY trong khi Gemini viết câu trả lời (~15-25s) —
+    // hết cảm giác "đơ" khi chờ LLM.
+    api
+      .search(vault, question)
+      .then((s) => {
+        if (s?.results?.length) {
+          setRes((prev: any) =>
+            prev?.answerHtml
+              ? prev
+              : { pages: s.results.map((r: any) => ({ title: r.title, snippet: r.snippet })),
+                  preliminary: true },
+          );
+        }
+      })
+      .catch(() => {});
     try {
-      const question = q.trim();
       const r = await api.ask(vault, question);
       if (r.error) setErr(r.error);
       else {
@@ -117,6 +132,10 @@ export function AskPanel({ vault }: { vault: VaultKey }) {
                 </span>
               )}
               <div className="prose" dangerouslySetInnerHTML={{ __html: res.answerHtml }} />
+            </div>
+          ) : res.preliminary ? (
+            <div className="notice">
+              <span className="spinner" /> {t("ask.loading")}
             </div>
           ) : (
             <div className="notice">

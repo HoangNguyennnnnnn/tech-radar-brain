@@ -526,6 +526,9 @@ def radar_prune_links(
 def radar_concepts(
     cap: int = typer.Option(10, "--cap", help="Số concept tối đa mỗi lần"),
     apply: bool = typer.Option(False, "--apply", help="Ghi trang (mặc định DRY-RUN preview)"),
+    autolink: bool = typer.Option(
+        False, "--autolink",
+        help="Quét-nối toàn vault sau khi tạo (CHẬM nhiều phút — nightly dùng; tương tác bỏ qua)"),
 ) -> None:
     """TỰ XÂY trang khái niệm: concept tái xuất trong radar mà CHƯA có trang → LLM tự tra (tin radar
     + kiến thức) → trang đầy đủ ở vault CÁ NHÂN + stub trỏ ở radar → autolink. Có rồi thì bỏ qua."""
@@ -533,7 +536,8 @@ def radar_concepts(
 
     base = get_settings().vault_path.resolve().parent    # repo root (vault & radar-vault sibling)
     radar_v, personal_v = base / "radar-vault", base / "vault"
-    rep = concepts.grow_concepts(radar_v, personal_v, cap=cap, dry_run=not apply)
+    rep = concepts.grow_concepts(radar_v, personal_v, cap=cap, dry_run=not apply,
+                                 autolink=autolink)
     if rep.get("error"):
         console.print(f"[red]{rep['error']}[/]")
         return

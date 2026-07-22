@@ -100,9 +100,15 @@ def _radar_stub_body(title: str, full_body: str, personal_vault: str | Path) -> 
 
 def grow_concepts(
     radar_vault: str | Path, personal_vault: str | Path, *, cap: int = 10, dry_run: bool = True,
+    autolink: bool = False,
 ) -> dict:
     """DRY-RUN mặc định. Chủ đề radar → LLM đề xuất + viết ≤`cap` concept CHƯA có → trang đầy đủ ở
-    vault cá nhân + stub ở radar → autolink 2 kho. Trả thống kê + danh sách trang tạo."""
+    vault cá nhân + stub ở radar. Trả thống kê + danh sách trang tạo.
+
+    ``autolink=False`` mặc định: quét-nối TOÀN vault (441+ trang, cosine gate từng chỗ nhắc) mất
+    NHIỀU phút CPU — từng làm lệnh tương tác timeout 6m40 (trang đã tạo xong, chỉ treo ở autolink).
+    Nightly bật ``autolink=True`` (không ai chờ); CLI tương tác để nightly nối sau.
+    """
     from . import wiki
 
     topics = _radar_topics(radar_vault)
@@ -141,10 +147,11 @@ def grow_concepts(
         rep["created"].append(title)
         existing.add(title.lower())
 
-    if rep["created"]:                              # nối mọi lần nhắc → trang concept/stub vừa tạo
+    if rep["created"] and autolink:                 # nối mọi lần nhắc → trang concept/stub vừa tạo
         try:
             wikilink.run(radar_vault, apply=True, review=False, gate=0.50)
             wikilink.run(personal_vault, apply=True, review=False)
         except Exception as e:  # noqa: BLE001 — autolink lỗi không hủy trang đã tạo
             logger.warning(f"autolink sau grow-concepts lỗi: {e}")
+    rep["autolinked"] = bool(rep["created"] and autolink)
     return rep

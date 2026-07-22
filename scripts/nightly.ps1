@@ -1,0 +1,43 @@
+# Pipeline chạy ĐÊM cho Bộ Não (headless, gọi từ Task Scheduler).
+# Luồng: crawl tin mới → gom chủ đề → dọn link sai → TỰ XÂY trang khái niệm (concept chưa có →
+# LLM tự tra → vault cá nhân + stub radar) → dreaming. Trang mới = draft (chờ bạn duyệt).
+#
+# Chạy tay thử: powershell -NoProfile -ExecutionPolicy Bypass -File scripts\nightly.ps1
+$ErrorActionPreference = "Continue"
+
+$repo  = Split-Path -Parent $PSScriptRoot
+$radar = Join-Path $repo "radar-vault"
+$vault = Join-Path $repo "vault"
+$log   = Join-Path $repo "scripts\nightly.log"
+
+# Model: .env để 'antigravity' (chỉ chạy trong IDE) → chạy nền phải chỉ định gemini (cần GEMINI_API_KEY trong .env).
+if (-not $env:SB_LLM_CHEAP)   { $env:SB_LLM_CHEAP   = "gemini/gemini-2.5-flash" }
+if (-not $env:SB_LLM_COMPILE) { $env:SB_LLM_COMPILE = "gemini/gemini-2.5-flash" }
+$env:PYTHONUTF8 = "1"
+
+$uv = (Get-Command uv -ErrorAction SilentlyContinue).Source
+if (-not $uv) { $uv = "C:\Users\admin\AppData\Local\Programs\Python\Python310\Scripts\uv.exe" }
+
+function Step($desc, [scriptblock]$cmd) {
+  "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') | >>> $desc" | Tee-Object -FilePath $log -Append
+  try { & $cmd 2>&1 | Tee-Object -FilePath $log -Append }
+  catch { "  LỖI: $_" | Tee-Object -FilePath $log -Append }
+}
+
+Set-Location $repo
+"$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') | ===== NIGHTLY BẮT ĐẦU =====" | Tee-Object -FilePath $log -Append
+
+# 1) Radar: hút tin → gom chủ đề → dọn link sai (df-filter đã chống tái diễn ở tầng autolink)
+$env:SB_VAULT_PATH = $radar
+Step "radar crawl"       { & $uv run --extra ai sb radar crawl --days 7 --enrich }
+Step "radar notes"       { & $uv run --extra ai sb radar notes }
+Step "radar prune-links" { & $uv run --extra ai sb radar prune-links --apply }
+
+# 2) TỰ XÂY khái niệm: concept nổi trong radar mà CHƯA có trang → vault cá nhân (full) + stub radar
+Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 10 }
+
+# 3) Dreaming trên vault cá nhân (weak-tie + nguồn quên)
+$env:SB_VAULT_PATH = $vault
+Step "wiki dream"        { & $uv run --extra ai sb wiki dream }
+
+"$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') | ===== NIGHTLY XONG =====`n" | Tee-Object -FilePath $log -Append

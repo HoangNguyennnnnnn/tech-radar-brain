@@ -82,15 +82,34 @@ def build_alias_index(vault: str | Path, *, blocklist: set[str] | None = None) -
     from . import wiki
 
     blocklist = blocklist or _load_blocklist(vault)
+    pages = [
+        p for p in wiki.iter_wiki_pages(vault)
+        if str(p.meta.get("type")) not in wiki._NAV_TYPES   # moc/guide: bỏ (nối mọi thứ → nhiễu)
+    ]
+    # Van chống alias PHỔ THÔNG (chống-tái-diễn): 1 trang tin lẻ hay đặt từ khoá chung ('AI Agent',
+    # 'NVIDIA', 'An ninh mạng') làm alias → cascade nối MỌI lần nhắc về đúng trang đó (sai). Bỏ khỏi
+    # automaton alias nào (KHÔNG phải tiêu đề) xuất hiện ở > df_cap thân trang. TIÊU ĐỀ luôn giữ nên
+    # trang concept ở vault cá nhân (nối bằng chính tên nó) KHÔNG bị ảnh hưởng.
+    bodies = [p.body.lower() for p in pages]
+    df_cap = max(6, len(bodies) // 10)
+    _df_cache: dict[str, int] = {}
+
+    def _df(term: str) -> int:
+        v = _df_cache.get(term)
+        if v is None:
+            v = sum(1 for b in bodies if term in b)
+            _df_cache[term] = v
+        return v
+
     alias_pages: dict[str, list[str]] = {}
     profiles: dict[str, str] = {}
-    for p in wiki.iter_wiki_pages(vault):
-        if str(p.meta.get("type")) in wiki._NAV_TYPES:      # moc/guide: bỏ (nối mọi thứ → nhiễu)
-            continue
+    for p in pages:
         profiles[p.title] = f"{p.title}\n{p.meta.get('summary', '')}"
         for name in [p.title, *_aliases_of(p)]:
             key = _norm(name).strip()
             if not key or _too_short(key) or key in blocklist:
+                continue
+            if name != p.title and _df(name.lower()) > df_cap:   # alias chung (không phải tên) → bỏ
                 continue
             alias_pages.setdefault(key, [])
             if p.title not in alias_pages[key]:

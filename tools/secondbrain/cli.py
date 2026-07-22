@@ -502,6 +502,54 @@ def radar_relink(
     console.print(f"[green]{verb}: {res['links']} link / {res['pages']} trang.[/]")
 
 
+@radar_app.command("prune-links")
+def radar_prune_links(
+    min_df: int = typer.Option(4, "--min-df", help="Alias ở ≥ df thân trang = 'chung' → gỡ"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi thay đổi (mặc định DRY-RUN)"),
+) -> None:
+    """Dọn link SAI do alias PHỔ THÔNG: gỡ alias chung khỏi frontmatter + unlink
+    [[Radar — X|từ-chung]] → chữ thường (giữ Nguồn/Chi tiết/Liên quan). 0 LLM."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    rep = radar.prune_generic_links(vault, min_df=min_df, apply=apply)
+    verb = "ĐÃ" if apply else "SẼ (DRY-RUN, thêm --apply để ghi)"
+    console.print(
+        f"[green]{verb} gỡ {rep['links_unlinked']} link sai + {rep['aliases_removed']} alias chung "
+        f"/ {rep['pages_changed']} trang[/] (chung: {rep['generic_aliases']}, df≥{rep['min_df']})"
+    )
+    for ex in rep["examples"]:
+        console.print(f"  [dim]{ex}[/]")
+
+
+@radar_app.command("concepts")
+def radar_concepts(
+    cap: int = typer.Option(10, "--cap", help="Số concept tối đa mỗi lần"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi trang (mặc định DRY-RUN preview)"),
+) -> None:
+    """TỰ XÂY trang khái niệm: concept tái xuất trong radar mà CHƯA có trang → LLM tự tra (tin radar
+    + kiến thức) → trang đầy đủ ở vault CÁ NHÂN + stub trỏ ở radar → autolink. Có rồi thì bỏ qua."""
+    from . import concepts
+
+    base = get_settings().vault_path.resolve().parent    # repo root (vault & radar-vault sibling)
+    radar_v, personal_v = base / "radar-vault", base / "vault"
+    rep = concepts.grow_concepts(radar_v, personal_v, cap=cap, dry_run=not apply)
+    if rep.get("error"):
+        console.print(f"[red]{rep['error']}[/]")
+        return
+    if not apply:
+        console.print(
+            f"[yellow]DRY-RUN[/]: {rep['topics']} chủ đề radar · {rep['existing']} trang đã có. "
+            f"Thêm [b]--apply[/] để LLM tự xây ≤{rep['cap']} concept CHƯA có."
+        )
+        return
+    created = rep.get("created", [])
+    console.print(
+        f"[green]Đã xây {len(created)} trang concept[/] (cá nhân + stub radar): "
+        + (", ".join(created[:15]) or "(không có concept mới)")
+    )
+
+
 @radar_app.command("feeds")
 def radar_feeds() -> None:
     """In danh sách feed RSS mặc định."""

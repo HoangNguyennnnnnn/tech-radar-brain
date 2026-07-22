@@ -47,24 +47,28 @@ def _parse_pub(s: str) -> datetime | None:
         dt = dt.replace(tzinfo=UTC)
     return dt.astimezone(UTC)
 
-# Feed RSS/Atom MIỄN PHÍ — CHỈ AI/IT (đã bỏ nguồn khoa học rộng như MIT Tech Review để tránh tin
-# vật lý/sinh học/khí hậu/vũ trụ). Tin lệch chủ đề còn sót (HN/TechCrunch) bị _is_relevant() lọc.
-# Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL mỗi dòng) cho crawl().
+# Feed RSS/Atom MIỄN PHÍ — ưu tiên CÔNG NGHỆ MỚI / REPO HAY / PAPER HAY (bớt tin tức báo chí).
+# Đã BỎ nguồn media-news (TechCrunch/VentureBeat/The Register/Smashing) để radar nghiêng về: dự án
+# GitHub trending, sản phẩm Show HN, paper arXiv, blog release kỹ thuật của hãng. Tin lệch chủ đề
+# còn sót bị _is_relevant() lọc. Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL/dòng).
 DEFAULT_FEEDS: list[str] = [
-    # --- Tổng hợp IT & Hạ tầng ---
-    "https://hnrss.org/frontpage?points=100",           # Hacker News (≥100 điểm; lọc lại AI/IT)
-    "https://www.theregister.com/headlines.atom",       # The Register (Enterprise IT)
-    # --- AI & Cập nhật xu hướng ---
-    "https://techcrunch.com/feed/",                     # TechCrunch (startup công nghệ)
-    "https://venturebeat.com/category/ai/feed/",        # VentureBeat — AI
-    "https://huggingface.co/blog/feed.xml",             # Hugging Face blog (AI)
-    # --- Học thuật (AI/ML/Computer Vision) ---
-    "http://export.arxiv.org/rss/cs.AI",                # arXiv cs.AI (nghiên cứu)
-    "http://export.arxiv.org/rss/cs.LG",                # arXiv cs.LG (machine learning)
-    "http://export.arxiv.org/rss/cs.CV",                # arXiv cs.CV (computer vision)
-    # --- Lập trình Web & Engineering ---
-    "https://www.smashingmagazine.com/feed",            # Smashing Mag (web/frontend)
-    "https://developer.nvidia.com/blog/feed/",          # NVIDIA Blog (GPU/CUDA/hardware)
+    # --- REPO HAY: GitHub Trending (dự án nổi bật trong ngày, RSS cộng đồng) ---
+    "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",         # trending mọi ngôn ngữ
+    "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml",      # trending Python
+    "https://mshibanami.github.io/GitHubTrendingRSS/daily/rust.xml",        # trending Rust
+    "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml",  # trending TypeScript
+    # --- CÔNG NGHỆ MỚI: sản phẩm/tool người ta vừa build ---
+    "https://hnrss.org/show?points=50",                 # Show HN (≥50đ) — dự án/tool mới ra mắt
+    "https://hnrss.org/frontpage?points=100",           # Hacker News top (≥100đ; lọc lại AI/IT)
+    # --- PAPER HAY: arXiv (nghiên cứu mới) ---
+    "http://export.arxiv.org/rss/cs.AI",                # AI
+    "http://export.arxiv.org/rss/cs.LG",                # machine learning
+    "http://export.arxiv.org/rss/cs.CL",                # NLP / ngôn ngữ (LLM)
+    "http://export.arxiv.org/rss/cs.CV",                # computer vision
+    "http://export.arxiv.org/rss/cs.SE",                # software engineering
+    # --- Model/phần cứng mới: blog kỹ thuật của hãng (ít PR) ---
+    "https://huggingface.co/blog/feed.xml",             # Hugging Face — model/release mới
+    "https://developer.nvidia.com/blog/feed/",          # NVIDIA — GPU/CUDA/kỹ thuật
 ]
 
 # Lọc chủ đề: CHỈ giữ tin AI / IT (phần mềm, hạ tầng, bảo mật, phần cứng máy tính). Khớp theo
@@ -896,6 +900,72 @@ def backfill_aliases(vault: str | Path) -> int:
         fp.write_text(frontmatter.dumps(post), encoding="utf-8")
         n += 1
     return n
+
+
+def prune_generic_links(vault: str | Path, *, min_df: int = 4, apply: bool = False) -> dict:
+    """DỌN link SAI do alias PHỔ THÔNG (0 LLM). DRY-RUN mặc định.
+
+    Gốc bệnh: 1 trang tin lẻ nhận từ khoá CHUNG ('AI Agent', 'NVIDIA', 'An ninh mạng') làm alias →
+    cascade autolink nối MỌI lần nhắc từ đó về đúng trang tin lẻ (bấm 'AI Agent' ra 1 tin lạc).
+    Hàm này: (1) gỡ alias xuất hiện ở ≥`min_df` thân trang khỏi frontmatter, (2) unlink
+    ``[[Radar — X|từ-chung]]`` → chữ thường (giữ link Nguồn/Chi tiết/Liên quan). Trả thống kê.
+    """
+    import re as _re
+
+    import frontmatter
+
+    from . import wiki
+
+    wdir = wiki.wiki_dir(vault)
+    posts: list[tuple[Path, object]] = []
+    bodies: list[str] = []
+    for fp in sorted(wdir.glob("*.md")):
+        if fp.stem.startswith("_") or fp.stem.endswith(_DETAIL_SUFFIX):
+            continue
+        try:
+            post = frontmatter.load(fp)
+        except Exception:  # noqa: BLE001 — frontmatter hỏng → bỏ trang đó
+            continue
+        posts.append((fp, post))
+        bodies.append(post.content.lower())
+
+    alias_terms = {str(a).strip() for _, post in posts for a in (post.get("aliases") or [])}
+    df = {t: sum(1 for b in bodies if t.lower() in b) for t in alias_terms if t}
+    generic = {t.lower() for t, d in df.items() if d >= min_df}
+
+    link_pat = _re.compile(r"\[\[(Radar — [^\]|]+?)(?:\|([^\]]+))?\]\]")
+    rep = {"min_df": min_df, "generic_aliases": len(generic), "pages_changed": 0,
+           "aliases_removed": 0, "links_unlinked": 0, "examples": [], "applied": apply}
+
+    def _unlink(m):
+        target, label = m.group(1), (m.group(2) or m.group(1))
+        if target.endswith(_DETAIL_SUFFIX):            # link sang bản chi tiết → giữ
+            return m.group(0)
+        if label.strip().lower() in generic:
+            rep["links_unlinked"] += 1
+            if len(rep["examples"]) < 12:
+                rep["examples"].append(f"[[{target[:34]}|{label}]] → {label}")
+            return label
+        return m.group(0)
+
+    for fp, post in posts:
+        new_body = link_pat.sub(_unlink, post.content)
+        aliases = list(post.get("aliases") or [])
+        kept = [a for a in aliases if str(a).strip().lower() not in generic]
+        removed = len(aliases) - len(kept)
+
+        if removed or new_body != post.content:
+            rep["pages_changed"] += 1
+            rep["aliases_removed"] += removed
+            if apply:
+                if removed:
+                    post["aliases"] = kept
+                post.content = new_body
+                fp.write_text(frontmatter.dumps(post), encoding="utf-8")
+
+    if apply:
+        wiki.rebuild_index(vault)
+    return rep
 
 
 def _existing_summary_index(wdir: Path) -> list[tuple[str, list[float]]]:

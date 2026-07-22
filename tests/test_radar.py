@@ -599,6 +599,35 @@ def test_merge_topics_unions_zero_loss_and_redirects(tmp_path: Path):
     assert res["sources_added"] == 1 and res["points_added"] == 1
 
 
+def test_merge_topics_invariant_no_dangling_refs(tmp_path: Path):
+    """CHỐNG TÁI PHÁT (cả LỚP lỗi): sau merge KHÔNG còn [[drop]] treo — kiểm bằng BẤT BIẾN
+    (dangling_after==0) + lint().broken_links==[], KHÔNG string-match (test cũ string-match nên
+    vault gãy vẫn xanh; chỉ lint trên dữ liệu thật mới lộ). Fail trên code redirect-trước-ghi."""
+    from secondbrain import wiki
+    wdir = tmp_path / "_Wiki"
+    inbox = tmp_path / "00_Inbox"
+    wdir.mkdir(parents=True)
+    inbox.mkdir(parents=True)
+    for slug in ("2026-07-01_radar_a", "2026-07-01_radar_b"):   # nguồn raw → cite không treo
+        (inbox / f"{slug}.md").write_text(
+            f"---\ntype: note\nstatus: draft\n---\n# {slug}\nnội dung\n", encoding="utf-8")
+    keep = _mk_topic(wdir, "Alpha", "- a1", "Thân Alpha.", [_src("2026-07-01_radar_a", "A")])
+    dt = "Beta"
+    drop = _mk_topic(                            # self-link CẢ 2 lớp trong body (bẫy ordering-bug)
+        wdir, dt, "- b1",
+        f"Thân Beta, dẫn [[Radar — {dt}|x]] và [[Radar — {dt} (chi tiết)|y]].",
+        [_src("2026-07-01_radar_b", "B")])
+    (wdir / "Radar — Mục lục.md").write_text(    # trang ngoài trỏ drop (cả tóm tắt + chi tiết)
+        "---\ntype: note\ntags: [type/radar]\nstatus: draft\nupdated: 2026-07-10\n---\n"
+        f"# Mục lục\n\n## Liên quan\n- [[{drop}]]\n- [[{drop} (chi tiết)]]\n", encoding="utf-8")
+
+    res = radar.merge_topics(tmp_path, keep, drop, apply=True)
+
+    assert res["dangling_after"] == 0                      # tự-kiểm hậu điều kiện của merge
+    assert radar._count_topic_refs(wdir, drop) == 0        # 0 tham chiếu [[drop]] còn sót
+    assert wiki.lint(tmp_path).broken_links == []          # BẤT BIẾN THẬT: vault 0 link gãy
+
+
 def test_merge_topics_dry_run_writes_nothing(tmp_path: Path):
     """DRY-RUN (mặc định): đếm blast radius nhưng KHÔNG ghi/xoá gì."""
     wdir = tmp_path / "_Wiki"

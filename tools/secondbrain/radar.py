@@ -1032,16 +1032,21 @@ def _read_aliases(fp: Path) -> list[str]:
         return []
 
 
+def _topic_ref_pat(stem: str) -> re.Pattern:
+    """Regex khớp [[stem]] / [[stem|…]] / [[stem (chi tiết)…]]. MỘT NGUỒN SỰ THẬT dùng chung cho
+    redirect VÀ kiểm-dangling → bộ đếm không bao giờ lệch bộ sửa.
+
+    Lookahead (?=]]|\\||\\ \\(chi tiết\\)) chặn over-match tiêu đề DÀI hơn (vd 'Radar — AI' KHÔNG
+    nuốt 'Radar — AI trong Y tế'); cùng tiền tố stem phủ cả trang tóm tắt lẫn '(chi tiết)'.
+    """
+    return re.compile(r"\[\[" + re.escape(stem) + r"(?=\]\]|\||\ \(chi tiết\))")
+
+
 def _redirect_links(
     wdir: Path, drop_stem: str, keep_stem: str, *, skip: set[str], apply: bool
 ) -> int:
-    """Đổi [[drop_stem]] / [[drop_stem|…]] / [[drop_stem (chi tiết)…]] → keep_stem khắp _Wiki.
-
-    Lookahead (?=]]|\\||\\ \\(chi tiết\\)) chặn over-match tiêu đề DÀI hơn (vd 'Radar — AI' KHÔNG
-    nuốt 'Radar — AI trong Y tế'); cùng 1 phép thay đúng cho cả trang tóm tắt lẫn '(chi tiết)'
-    vì hai bên chia CHUNG tiền tố stem.
-    """
-    pat = re.compile(r"\[\[" + re.escape(drop_stem) + r"(?=\]\]|\||\ \(chi tiết\))")
+    """Đổi mọi tham chiếu [[drop_stem…]] → keep_stem khắp _Wiki (trả số link đã đổi)."""
+    pat = _topic_ref_pat(drop_stem)
     repl = "[[" + keep_stem
     count = 0
     for f in wdir.glob("*.md"):
@@ -1054,6 +1059,13 @@ def _redirect_links(
             if apply:
                 f.write_text(new, encoding="utf-8")
     return count
+
+
+def _count_topic_refs(wdir: Path, stem: str) -> int:
+    """Đếm [[stem…]] còn sót trong _Wiki (glob non-recursive → BỎ _meta/log.md = audit '← [[drop]]',
+    KHÔNG phải link gãy). Sau merge, bất biến = 0; >0 ⇒ redirect sót ⇒ BÁO HIỆU bug."""
+    pat = _topic_ref_pat(stem)
+    return sum(len(pat.findall(f.read_text(encoding="utf-8"))) for f in wdir.glob("*.md"))
 
 
 def _build_summary(
@@ -1183,6 +1195,16 @@ def merge_topics(
     # chứa [[drop|…]] tự-trỏ) → keep. drop đã xoá nên khỏi skip; nếu redirect trước bước 4 thì
     # link tự-trỏ trong body drop lọt vào keep sẽ TRỎ trang đã xoá (broken). (root-cause fix.)
     report["links_redirected"] = _redirect_links(wdir, drop_stem, keep_stem, skip=set(), apply=True)
+    # BẤT BIẾN hậu điều kiện: sau merge KHÔNG còn tham chiếu [[drop]] nào (drop đã xoá). Tự kiểm
+    # → nếu >0 (ordering-bug tái phát / dạng link regex chưa phủ) thì BÁO ĐỘNG NGAY, không ship
+    # âm thầm vault gãy. Đây là lưới an toàn cho CẢ LỚP lỗi 'thao tác cấu trúc để lại link treo'.
+    report["dangling_after"] = _count_topic_refs(wdir, drop_stem)
+    if report["dangling_after"]:
+        logger.warning(
+            "radar merge: %d tham chiếu [[%s]] CÒN SÓT sau redirect — vault có link treo, "
+            "chạy `sb wiki lint` + `sb radar relink --apply` để dọn (redirect có lỗ hổng).",
+            report["dangling_after"], drop_stem,
+        )
     wiki.rebuild_index(vault)
     wiki.log_event(vault, "radar", "merge", f"[[{keep_stem}]] ← [[{drop_stem}]]")
     return report

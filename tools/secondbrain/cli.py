@@ -482,6 +482,11 @@ def radar_merge(
         f"+{res['points_added']} điểm · +{res['sources_added']} nguồn · "
         f"{res['links_redirected']} link redirect · xoá {res['files_deleted']} file."
     )
+    if res.get("dangling_after"):          # bất biến vỡ → link treo còn sót, cảnh báo ĐỎ
+        console.print(
+            f"[red]⚠ {res['dangling_after']} link [[{res['drop']}]] CÒN SÓT (vault gãy) → "
+            "`sb wiki lint` rồi `sb radar relink --apply`.[/]"
+        )
 
 
 @radar_app.command("relink")

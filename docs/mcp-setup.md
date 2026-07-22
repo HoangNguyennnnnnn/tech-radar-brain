@@ -87,8 +87,9 @@ claude mcp list      # kiểm tra
 - Trong agent, hỏi: *"liệt kê các MCP tool đang có"* → phải thấy `read_brain`, `wiki_ingest`…
 - Hoặc thử thẳng: *"dùng read_brain tra giúp 'Semantic Search'"*.
 
-**9 tool:** `read_brain` · `reflect_to_brain` · `save_learning` · `list_notes` ·
-`wiki_ingest` · `wiki_query` · `wiki_save` · `wiki_lint` · `capture_from_url`.
+**15 tool:** `read_brain` · `reflect_to_brain` · `save_learning` · `list_notes` ·
+`wiki_ingest` · `wiki_query` · `wiki_ask` · `wiki_read` · `wiki_save` · `wiki_update` ·
+`wiki_supersede` · `wiki_lint` · `wiki_dream` · `capture_from_url` · `capture_file`.
 
 ---
 

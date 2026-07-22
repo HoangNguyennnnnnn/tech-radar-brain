@@ -178,7 +178,7 @@ Second_Brain/
 │   └── mcp_server.py               # cầu nối cho AI agent (Claude Code/Antigravity)
 │
 ├── docs/                       ← tài liệu (file bạn đang đọc nằm đây)
-├── tests/                      ← 64 test tự động
+├── tests/                      ← 271 test tự động
 └── .env                        ← token LLM của bạn (KHÔNG commit)
 ```
 

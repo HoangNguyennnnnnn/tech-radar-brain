@@ -47,7 +47,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-07-08_radar_Hugging_Face_Models_on_Foundry|Hugging Face Models on Foundry Managed Compute]] · [link](https://huggingface.co/blog/microsoft/foundry-managed-compute) · 📅 Tue, 07 Jul 2026 15:20:06 GMT
 
 ## Liên quan
-- [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC]]
+- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]]
 - [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]]
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]]
 - [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp]]

@@ -26,7 +26,7 @@ updated: '2026-07-16'
 ## Liên quan
 - [[Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn mở]]
 - [[Radar — Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp]]
-- [[Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI]]
+- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]
 - [[Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI]]
 - [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]
 - [[Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng]]

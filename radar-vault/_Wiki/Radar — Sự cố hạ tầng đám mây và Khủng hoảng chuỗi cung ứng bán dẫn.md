@@ -33,5 +33,5 @@ updated: '2026-07-18'
 
 ## Liên quan
 - [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)]]
-- [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC]]
+- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]]
 - [[Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute (chi tiết)]]

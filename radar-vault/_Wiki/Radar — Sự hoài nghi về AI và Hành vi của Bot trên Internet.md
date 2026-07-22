@@ -36,4 +36,4 @@ updated: '2026-07-16'
 ## Liên quan
 - [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết)]]
-- [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]]
+- [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]]

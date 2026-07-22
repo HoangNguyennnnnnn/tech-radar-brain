@@ -1586,3 +1586,18 @@ orphan=0 broken=0 stale=0
 
 ## [2026-07-22] link | 126 link / 108 trang
 → cascade T0/T1 · 30 gray
+
+## [2026-07-22] radar | merge
+[[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]] ← [[Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI]]
+
+## [2026-07-22] radar | merge
+[[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]] ← [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]]
+
+## [2026-07-22] radar | merge
+[[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]] ← [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC]]
+
+## [2026-07-22] radar | merge
+[[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]] ← [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]]
+
+## [2026-07-22] lint | 441 trang
+orphan=0 broken=0 stale=0

@@ -28,5 +28,5 @@ updated: '2026-07-12'
 - [[2026-06-24_radar_Geometry-Instructed_Video_Edit|Geometry-Instructed Video Editing]] · [link](https://arxiv.org/abs/2606.24225) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]]
+- [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]

@@ -5,7 +5,7 @@ updated: 2026-07-22
 
 # Index — Catalog wiki
 
-> 449 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 441 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Maps
 
@@ -62,10 +62,8 @@ updated: 2026-07-22
 - [[Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu] · coverage: medium (4 nguồn)
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]] — ⚠️ Vấn đề · 7 nguồn · 🗓 🆕 Mới 2026-07-20 · coverage: high (7 nguồn)
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents) (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agen · coverage: high (7 nguồn)
-- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]] — ⚠️ Vấn đề · 5 nguồn · 🗓 🆕 Mới 2026-06-25 · coverage: high (5 nguồn)
-- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách · coverage: high (5 nguồn)
-- [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC]] — 📈 Xu hướng · 2 nguồn · 🗓 🆕 Mới 2026-07-16 · coverage: medium (2 nguồn)
-- [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI · coverage: medium (2 nguồn)
+- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]] — ⚠️ Vấn đề · 7 nguồn · 🗓 🔄 Cập nhật 2026-07-22 · coverage: high (7 nguồn)
+- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách · coverage: high (7 nguồn)
 - [[Radar — Chiến lược AI của Apple tại thị trường Trung Quốc]] — 📄 Thông tin · 1 nguồn · 🗓 🆕 Mới 2026-07-16 · coverage: low (1 nguồn)
 - [[Radar — Chiến lược AI của Apple tại thị trường Trung Quốc (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chiến lược AI của Apple tại thị trường Trung Quố · coverage: low (1 nguồn)
 - [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web]] — ⚠️ Vấn đề · 1 nguồn · 🗓 🆕 Mới 2026-07-02 · coverage: low (1 nguồn)
@@ -86,8 +84,6 @@ updated: 2026-07-22
 - [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fa · coverage: medium (4 nguồn)
 - [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ]] — 📈 Xu hướng · 4 nguồn · 🗓 🆕 Mới 2026-07-21 · coverage: medium (4 nguồn)
 - [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phả · coverage: medium (4 nguồn)
-- [[Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI]] — 📄 Thông tin · 2 nguồn · 🗓 🆕 Mới 2026-07-14 · coverage: medium (2 nguồn)
-- [[Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp n · coverage: medium (2 nguồn)
 - [[Radar — Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp]] — 📈 Xu hướng · 5 nguồn · 🗓 🆕 Mới 2026-07-16 · coverage: high (5 nguồn)
 - [[Radar — Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Cuộc chiến triển khai AI doanh nghiệp (Enterpris · coverage: high (5 nguồn)
 - [[Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng]] — ⚠️ Vấn đề · 4 nguồn · 🗓 🆕 Mới 2026-07-13 · coverage: medium (4 nguồn)
@@ -140,10 +136,8 @@ updated: 2026-07-22
 - [[Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasus (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasu · coverage: high (9 nguồn)
 - [[Radar — Giới hạn Đo lường và Đạo đức trong AI Nhận diện Cảm xúc]] — ⚠️ Vấn đề · 1 nguồn · 🗓 🆕 Mới 2026-07-02 · coverage: low (1 nguồn)
 - [[Radar — Giới hạn Đo lường và Đạo đức trong AI Nhận diện Cảm xúc (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Giới hạn Đo lường và Đạo đức trong AI Nhận diện  · coverage: low (1 nguồn)
-- [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]] — 📄 Thông tin · 2 nguồn · 🗓 🆕 Mới 2026-07-13 · coverage: medium (2 nguồn)
+- [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]] — 📄 Thông tin · 2 nguồn · 🗓 🔄 Cập nhật 2026-07-22 · coverage: medium (2 nguồn)
 - [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]] · coverage: medium (2 nguồn)
-- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]] — 📄 Thông tin · 2 nguồn · 🗓 🆕 Mới 2026-07-12 · coverage: medium (2 nguồn)
-- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ · coverage: medium (2 nguồn)
 - [[Radar — Hoạt động của các Big Tech và Tranh chấp pháp lý]] — 📄 Thông tin · 4 nguồn · 🗓 🆕 Mới 2026-07-16 · coverage: medium (4 nguồn)
 - [[Radar — Hoạt động của các Big Tech và Tranh chấp pháp lý (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hoạt động của các Big Tech và Tranh chấp pháp lý · coverage: medium (4 nguồn)
 - [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent]] — 📈 Xu hướng · 2 nguồn · 🗓 🆕 Mới 2026-06-30 · coverage: medium (2 nguồn)
@@ -256,8 +250,8 @@ updated: 2026-07-22
 - [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]] · 29 ng · coverage: high (29 nguồn)
 - [[Radar — Nghiên cứu và Ứng dụng AI]] — 🔬 Nghiên cứu · 15 nguồn · 🗓 🆕 Mới 2026-07-10 · coverage: high (15 nguồn)
 - [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nghiên cứu và Ứng dụng AI]] · 15 nguồn · 🗓 2026- · coverage: high (15 nguồn)
-- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]] — ⚠️ Vấn đề · 7 nguồn · 🗓 🔄 Cập nhật 2026-07-13 · coverage: high (7 nguồn)
-- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple  · coverage: high (7 nguồn)
+- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]] — ⚠️ Vấn đề · 9 nguồn · 🗓 🔄 Cập nhật 2026-07-22 · coverage: high (9 nguồn)
+- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple  · coverage: high (9 nguồn)
 - [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI]] — 📄 Thông tin · 15 nguồn · 🗓 🆕 Mới 2026-06-26 · coverage: high (15 nguồn)
 - [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu nă · coverage: high (15 nguồn)
 - [[Radar — Nền tảng cộng tác & Ứng dụng AI cho người dùng]] — 📈 Xu hướng · 5 nguồn · 🗓 🆕 Mới 2026-07-22 · coverage: high (5 nguồn)
@@ -359,8 +353,6 @@ updated: 2026-07-22
 - [[Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn mở (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn  · coverage: medium (3 nguồn)
 - [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]] — 📈 Xu hướng · 1 nguồn · 🗓 🆕 Mới 2026-07-13 · coverage: low (1 nguồn)
 - [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tranh luận về triết lý phát triển AI và mô hình  · coverage: low (1 nguồn)
-- [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]] — 📈 Xu hướng · 1 nguồn · 🗓 🆕 Mới 2026-07-07 · coverage: low (1 nguồn)
-- [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích · coverage: low (1 nguồn)
 - [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở]] — 🔬 Nghiên cứu · 2 nguồn · 🗓 🆕 Mới 2026-07-02 · coverage: medium (2 nguồn)
 - [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không · coverage: medium (2 nguồn)
 - [[Radar — Trải nghiệm Người dùng & Dự án Độc đáo]] — 📄 Thông tin · 4 nguồn · 🗓 🆕 Mới 2026-07-12 · coverage: medium (4 nguồn)
@@ -459,5 +451,5 @@ updated: 2026-07-22
 - [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn · coverage: high (7 nguồn)
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]] — 📄 Thông tin · 13 nguồn · 🗓 🔄 Cập nhật 2026-07-10 · coverage: high (13 nguồn)
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vậ · coverage: high (13 nguồn)
-- [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]] — 📈 Xu hướng · 6 nguồn · 🗓 🆕 Mới 2026-07-06 · coverage: high (6 nguồn)
+- [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]] — 📈 Xu hướng · 6 nguồn · 🗓 🔄 Cập nhật 2026-07-22 · coverage: high (6 nguồn)
 - [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng (chi tiết)]] — 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghi · coverage: high (6 nguồn)

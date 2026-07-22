@@ -1,18 +1,14 @@
 ---
-source_count: 6
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-detail
 type: note
-updated: 2026-07-06
+tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
+updated: 2026-07-22
+status: draft
+source_count: 6
 ---
 
 # Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]] · 6 nguồn · 🗓 2026-07-06
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]] · 6 nguồn · 🗓 2026-07-22
 
 ## Tổng hợp đầy đủ
 
@@ -22,6 +18,10 @@ updated: 2026-07-06
 - **Triết lý thiết kế "Quiet AI"**: Trái ngược với các sản phẩm cố gắng dán nhãn "AI-first" nhưng phá vỡ thói quen người dùng, xu hướng "Quiet AI" tập trung vào các tính năng ẩn, hoạt động lặng lẽ ở nền để tự động hóa các tác vụ lặp đi lặp lại (ví dụ như tích hợp Claude trực tiếp trong Microsoft Excel, Word). Ý tưởng về việc thiết lập hướng dẫn thư mục (folder instructions) cho các hành động AI cũng là một ví dụ tiêu biểu cho việc tích hợp không gây gián đoạn.
 - **Tranh cãi về việc cấm AI**: Một bài viết bày tỏ quan điểm bức xúc trên Substack khi tác giả không được phép sử dụng gợi ý (prompting) ChatGPT trong buổi thuyết trình chuyên môn (chalk talk), coi đây là một hình thức phân biệt đối xử đối với người dùng công nghệ hỗ trợ tư duy.
 - **Thuật ngữ AI**: TechCrunch cập nhật bảng thuật ngữ AI phổ biến bao gồm các khái niệm như AGI (Trí tuệ nhân tạo tổng quát - được định nghĩa khác nhau bởi OpenAI và Google DeepMind) và [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]] ([[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|Tác nhân AI]] thực hiện chuỗi nhiệm vụ thay thế con người).
+- **Sự chuyển dịch của cuộc chiến trình duyệt**: Trong năm 2026, cuộc cạnh tranh giữa các trình duyệt web không còn đơn thuần là giành giật thị phần tìm kiếm mà chuyển sang việc tích hợp AI để biến trình duyệt thành một trợ lý chủ động thực hiện các tác vụ cho người dùng. Google Chrome và Apple Safari vẫn thống trị nhờ tích hợp sâu AI tạo sinh vào tìm kiếm, nhưng các đối thủ mới đang trỗi dậy mạnh mẽ.
+- **Trình duyệt Comet của Perplexity**: Startup Perplexity đã gia nhập thị trường với trình duyệt AI mang tên Comet. Trình duyệt này hoạt động như một công cụ tìm kiếm dựa trên chatbot, có khả năng tóm tắt email, duyệt trang web và tự động thực hiện các tác vụ như gửi lời mời lịch. Hiện tại, Comet chỉ giới hạn cho những người dùng đăng ký gói dịch vụ Max trị giá 200 USD/tháng của Perplexity.
+- **Các phân khúc trình duyệt mới**: Thị trường hiện chia thành ba nhóm trình duyệt thay thế chính: (1) Trình duyệt tích hợp AI (như Comet); (2) Trình duyệt mã nguồn mở đề cao tính tùy biến và quyền riêng tư; (3) Trình duyệt "mindful" (trình duyệt chánh niệm) được thiết kế để giảm thiểu xao nhãng và nâng cao sức khỏe tinh thần cho người dùng khi lướt web.
+---
 
 ## Nguồn (6)
 - [[2026-07-06_radar_New_AI_tutor_achieves_071-130_|New AI tutor achieves 0.71-1.30 SD effect size in Dartmouth course [pdf]]] · [link](https://intextbooks.science.uu.nl/workshop2026/files/itb26_s1s2.pdf) · 📅 Sun, 05 Jul 2026 18:47:43 +0000

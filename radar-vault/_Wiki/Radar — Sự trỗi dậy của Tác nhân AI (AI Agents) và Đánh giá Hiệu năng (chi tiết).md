@@ -39,4 +39,4 @@ updated: '2026-07-22'
 ## Liên quan
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
 - [[Radar — Chiến lược AI của Apple tại thị trường Trung Quốc]]
-- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]]
+- [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]]

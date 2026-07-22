@@ -30,5 +30,5 @@ Trong khi đó, chương trình podcast "The Kettle" của The Register thảo l
 
 ## Liên quan
 - [[Radar — Thách thức triển khai AI trong doanh nghiệp- Chi phí, Bảo mật & Độ tin cậy]]
-- [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC]]
+- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]]
 - [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn]]

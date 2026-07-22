@@ -176,12 +176,12 @@ updated: 2026-07-22
 - [[Radar — Hạ tầng công nghệ AI và tác động đến môi trường, kinh tế]] — 3 nguồn · 7 ngày trước · *vấn đề*
 - [[Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng]] — 3 nguồn · 7 ngày trước · *thông tin*
 - [[Radar — Lịch sử máy tính, hệ điều hành cổ điển và tranh chấp bản quyền]] — 5 nguồn · 15 ngày trước · *thông tin*
-- [[Radar — Cuộc chiến thiết bị phần cứng AI và tranh chấp nhân sự giữa Apple và OpenAI]] — 2 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]] — 2 nguồn · 2 ngày trước · *thông tin*
 - [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở]] — 2 nguồn · 2 ngày trước · *nghiên cứu*
 - [[Radar — Tâm lý học nhận thức và Hành vi con người khi dùng AI]] — 2 nguồn · 2 ngày trước · *nghiên cứu*
 - [[Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t]] — 3 nguồn · 8 ngày trước · *thông tin*
 - [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]] — 3 nguồn · 9 ngày trước · *vấn đề*
-- [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC]] — 2 nguồn · 4 ngày trước · *xu hướng*
+- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]] — 2 nguồn · 4 ngày trước · *xu hướng*
 - [[Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute]] — 2 nguồn · 4 ngày trước · *xu hướng*
 - [[Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI]] — 2 nguồn · 4 ngày trước · *vấn đề*
 - [[Radar — Ứng dụng AI trong Nông nghiệp và Nhận diện sinh học]] — 2 nguồn · 4 ngày trước · *nghiên cứu*
@@ -191,7 +191,7 @@ updated: 2026-07-22
 - [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp]] — 2 nguồn · 8 ngày trước · *xu hướng*
 - [[Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu]] — 4 nguồn · 19 ngày trước · *vấn đề*
 - [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]] — 2 nguồn · 9 ngày trước · *thông tin*
-- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]] — 2 nguồn · 9 ngày trước · *thông tin*
+- [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]] — 2 nguồn · 9 ngày trước · *thông tin*
 - [[Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng]] — 2 nguồn · 9 ngày trước · *thông tin*
 - [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng]] — 3 nguồn · 15 ngày trước · *vấn đề*
 - [[Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn]] — 3 nguồn · 15 ngày trước · *nghiên cứu*
@@ -209,7 +209,7 @@ updated: 2026-07-22
 - [[Radar — Chiến lược AI của Apple tại thị trường Trung Quốc]] — 1 nguồn · 6 ngày trước · *thông tin*
 - [[Radar — Phát triển Phần mềm và Lập trình Đồ họa]] — 2 nguồn · 16 ngày trước · *thông tin*
 - [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI]] — 2 nguồn · 16 ngày trước · *vấn đề*
-- [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]] — 1 nguồn · 6 ngày trước · *xu hướng*
+- [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]] — 1 nguồn · 6 ngày trước · *xu hướng*
 - [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp]] — 1 nguồn · 6 ngày trước · *xu hướng*
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp]] — 2 nguồn · 17 ngày trước · *nghiên cứu*
 - [[Radar — Tranh chấp bản quyền và pháp lý trong đào tạo AI]] — 1 nguồn · 7 ngày trước · *vấn đề*
@@ -245,7 +245,7 @@ updated: 2026-07-22
 - [[Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu]] — *vấn đề*
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]] — *vấn đề*
 - [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]] — *vấn đề*
-- [[Radar — Chi phí vận hành AI (Tokenomics) và Giải pháp AI PC]] — *xu hướng*
+- [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token]] — *xu hướng*
 - [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web]] — *vấn đề*
 - [[Radar — Chính sách và Quản lý AI]] — *vấn đề*
 - [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ]] — *xu hướng*
@@ -302,7 +302,7 @@ updated: 2026-07-22
 - [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc]] — *vấn đề*
 - [[Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn mở]] — *vấn đề*
 - [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]] — *xu hướng*
-- [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]] — *xu hướng*
+- [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]] — *xu hướng*
 - [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]] — *xu hướng*
 - [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI]] — *xu hướng*
 - [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]] — *vấn đề*

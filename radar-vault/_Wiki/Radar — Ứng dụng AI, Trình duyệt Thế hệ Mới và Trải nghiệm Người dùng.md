@@ -1,20 +1,15 @@
 ---
-aliases:
-- Trình duyệt Thế hệ Mới
-source_count: 6
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 type: note
-updated: '2026-07-07'
+tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
+aliases: ["Trình duyệt Thế hệ Mới", "Trình duyệt web thế hệ mới", "cuộc chiến AI tích hợp"]
+updated: 2026-07-22
+status: draft
+source_count: 6
 ---
 
 # Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng
 
-> 📈 Xu hướng · 6 nguồn · 🗓 🆕 Mới 2026-07-06
+> 📈 Xu hướng · 6 nguồn · 🗓 🔄 Cập nhật 2026-07-22
 
 ## Điểm chính
 
@@ -23,6 +18,9 @@ updated: '2026-07-07'
 - Perplexity ra mắt trình duyệt Comet tích hợp chatbot với mức phí 200 USD/tháng cho gói Max.
 - Quảng cáo mới của Google mô phỏng việc các nhà sáng lập nước Mỹ soạn thảo Tuyên ngôn Độc lập năm 1776 bằng Google Workspace và Gemini.
 - Xu hướng "Quiet AI" (AI thầm lặng) được đánh giá cao hơn các công cụ "AI-first" ồn ào nhờ khả năng tích hợp mượt mà vào quy trình làm việc sẵn có.
+- Cuộc chiến trình duyệt chuyển dịch từ tìm kiếm thông thường sang việc tích hợp AI làm trợ lý hành động thay cho người dùng.
+- Perplexity ra mắt trình duyệt AI "Comet", hoạt động như một công cụ tìm kiếm dạng chatbot, hiện giới hạn cho người dùng gói Max trị giá 200 USD/tháng.
+- Các trình duyệt mới tập trung vào ba nhóm chính: trình duyệt tích hợp AI, trình duyệt mã nguồn mở bảo vệ quyền riêng tư, và trình duyệt "mindful" tối ưu hóa trải nghiệm tinh thần của người dùng.
 
 ## Chi tiết
 
@@ -37,7 +35,9 @@ updated: '2026-07-07'
 - [[2026-07-04_radar_Users_Dont_Need_More_Tools_The|Users Don’t Need More Tools: They Need Seamless Integrations]] · [link](https://smashingmagazine.com/2026/07/users-dont-need-more-tools-need-seamless-integrations/) · 📅 Fri, 03 Jul 2026 13:00:00 GMT
 
 ## Liên quan
-- [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]
+- [[Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet]]
+- [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)]]
+- [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết)]]

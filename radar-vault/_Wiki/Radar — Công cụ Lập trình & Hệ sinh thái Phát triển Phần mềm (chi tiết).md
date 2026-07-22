@@ -54,7 +54,7 @@ updated: '2026-07-18'
 ## Liên quan
 - [[Radar — Kỷ niệm và Phát triển cộng đồng lập trình]]
 - [[Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở]]
-- [[Radar — Trình duyệt web thế hệ mới và cuộc chiến AI tích hợp]]
+- [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]

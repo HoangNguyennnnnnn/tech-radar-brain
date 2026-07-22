@@ -41,7 +41,7 @@ AI đang chứng minh giá trị thực tiễn trong các bài toán công nghi�
 - [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn]]
 - [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]]
 - [[Radar — Thiết kế thương hiệu và định hướng hình ảnh]]
-- [[Radar — Góc nhìn Văn hóa & Chuyện bên lề ngành Công nghệ]]
+- [[Radar — Góc nhìn Thực tế và Giai thoại ngành Công nghệ]]
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]]
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]]
 - [[Radar — Thị trường Việc làm Công nghệ (Hacker News)]]

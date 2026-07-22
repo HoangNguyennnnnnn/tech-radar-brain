@@ -9,7 +9,7 @@ tags:
 - type/concept
 - project/algorithms
 type: concept
-updated: 2026-07-22
+updated: '2026-07-23'
 ---
 
 # Thuật toán — Cascade Auto-Wikilink & df-filter
@@ -23,16 +23,16 @@ Hệ **tự nối wikilink** (ngoặc đôi kiểu `Tên trang`) giữa các tra
 - **Boundary `\p{L}`** (Unicode): Latin cạnh CJK/kana VẪN nối ('GPTは'), nhưng 'GPTX' thì không; full-width ＧＰＴ↔GPT gập 1:1; CJK không dấu-cách → **longest-match**; first-occurrence.
 - **1 ứng viên** → auto-link ngay.
 
-**T1 — margin-rule.** ≥2 trang cùng nhận 1 alias (nhập nhằng) → so **cosine ngữ-cảnh** (câu quanh chỗ nhắc) với **profile** (tiêu đề+summary) từng trang. Cách biệt đủ lớn → link trang thắng; không → **gray** (ghi vào `link-review.md` chờ người duyệt, KHÔNG spam).
+**T1 — margin-rule.** ≥2 trang cùng nhận 1 alias (nhập nhằng) → so **[[Cosine similarity|cosine]] ngữ-cảnh** (câu quanh chỗ nhắc) với **profile** (tiêu đề+summary) từng trang. Cách biệt đủ lớn → link trang thắng; không → **gray** (ghi vào `link-review.md` chờ người duyệt, KHÔNG spam).
 
 **Cổng ngữ nghĩa (gate).** Tuỳ chọn bắt buộc mọi link phải đạt cosine ngữ-cảnh↔trang ≥ gate → chống alias đa nghĩa (vd 'radar'). `--semantic`.
 
 ## df-filter (van chống-tái-diễn) ⭐
 
-**Vấn đề gốc:** trong radar, một trang TIN LẺ hay đặt từ khoá CHUNG ('[[AI Agent]]', 'NVIDIA', 'An ninh mạng') làm `alias`. T0 thấy từ đó ở MỌI trang → nối hết về đúng trang tin lẻ → bấm 'AI Agent' ra 1 tin lạc.
+**Vấn đề gốc:** trong radar, một trang TIN LẺ hay đặt từ khoá CHUNG ('[[AI Agent]]', '[[NVIDIA]]', 'An ninh mạng') làm `alias`. T0 thấy từ đó ở MỌI trang → nối hết về đúng trang tin lẻ → bấm '[[AI Agent]]' ra 1 tin lạc.
 
 **Fix:** khi xây automaton, **bỏ alias nào (KHÔNG phải tiêu đề) xuất hiện ở > df_cap thân trang** (df = document frequency). `df_cap = max(6, n_trang // 10)`.
-- **Tiêu đề LUÔN được giữ** (một trang tên "[[GraphRAG]]" thì mọi lần nhắc "GraphRAG" vẫn nối về nó) → vault cá nhân (nối bằng chính tên concept) **0 hồi quy**.
+- **Tiêu đề LUÔN được giữ** (một trang tên "[[GraphRAG]]" thì mọi lần nhắc "[[GraphRAG]]" vẫn nối về nó) → vault cá nhân (nối bằng chính tên concept) **0 hồi quy**.
 - Chỉ **alias-từ-khoá chung** bị loại → hết nối sai về trang tin lẻ.
 
 Bổ trợ: `radar.backfill_aliases` cũng có df-cap 2 mức (brand 25% / plain 8%) khi SUY alias từ tiêu đề. Còn `prune_generic_links` ([[Thuật toán — Prune Generic Links]]) dọn dữ liệu ĐÃ lỡ nối sai.

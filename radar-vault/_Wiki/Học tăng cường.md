@@ -1,7 +1,5 @@
 ---
-aliases:
-- Reinforcement Learning
-- RL
+aliases: []
 source_count: 0
 sources: []
 status: draft

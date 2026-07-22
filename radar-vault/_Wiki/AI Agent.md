@@ -1,7 +1,5 @@
 ---
-aliases:
-- Tác nhân AI
-- Agentic AI
+aliases: []
 source_count: 0
 sources: []
 status: draft

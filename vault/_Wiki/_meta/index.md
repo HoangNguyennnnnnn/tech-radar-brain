@@ -5,14 +5,16 @@ updated: 2026-07-23
 
 # Index — Catalog wiki
 
-> 108 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 112 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
 - [[A-MEM (Agentic Memory)]] — A-MEM (Agentic Memory, arXiv 2502.12110, NeurIPS 2025) là hệ thống bộ nhớ tự quản cho · coverage: low (1 nguồn)
 - [[AI Agent]] — AI Agent (Tác nhân AI) là một thực thể phần mềm tự trị được thiết kế để nhận thức môi trườ · coverage: unsourced
+- [[An toàn AI]] — An toàn AI (AI Safety) là một lĩnh vực nghiên cứu và thực hành quan trọng nhằm đảm bảo các · coverage: unsourced
 - [[Community structure]] — Trong mạng phức hợp, community structure là khi các node gom được thành cụm: dày liên kết · coverage: low (1 nguồn)
 - [[Cosine similarity]] — Cosine similarity đo độ giống nhau giữa hai vector khác 0 bằng cosin của góc giữa chúng: · coverage: low (1 nguồn)
+- [[Công nghệ Tạo sinh]] — Công nghệ Tạo sinh (Generative AI) là một nhánh của trí tuệ nhân tạo tập trung vào việc tạ · coverage: unsourced
 - [[Enterprise AI]] — Enterprise AI (AI doanh nghiệp) đề cập đến việc triển khai và ứng dụng các công nghệ trí t · coverage: unsourced
 - [[Forgetting curve]] — Forgetting curve (đường cong quên lãng) mô tả trí nhớ suy giảm theo thời gian khi không ôn · coverage: low (1 nguồn)
 - [[Gaussian Splatting]] — Gaussian Splatting là một kỹ thuật tái tạo 3D mới nổi, cho phép tạo ra các mô hình 3D chất · coverage: unsourced
@@ -20,17 +22,18 @@ updated: 2026-07-23
 - [[Hugging Face]] — Hugging Face là một công ty AI của Mỹ nổi tiếng với nền tảng mã nguồn mở cung cấp các công · coverage: unsourced
 - [[Học tăng cường]] — Học tăng cường (Reinforcement Learning - RL) là một nhánh của học máy, nơi một tác nhân (a · coverage: unsourced
 - [[Hồ sơ chủ nhân (persona)]] — Hồ sơ chủ nhân (persona) là bản tổng hợp *mối quan tâm, cách nghĩ, lĩnh vực và dự án* của  · coverage: unsourced
+- [[Kiến trúc Transformer]] — Kiến trúc [[Transformer (deep learning)|Transformer]] là một kiến trúc mạng nơ-ron được gi · coverage: unsourced
 - [[Knowledge base]] — Trong khoa học máy tính, knowledge base (KB) = tập các "câu" viết bằng ngôn ngữ biểu diễn  · coverage: low (1 nguồn)
 - [[Knowledge Graph]] — [[Knowledge base]] dùng mô hình dữ liệu đồ thị (node = thực thể: đối tượng/sự kiện/khái · coverage: medium (3 nguồn)
 - [[Large Language Model]] — Large Language Model (LLM) là mạng nơ-ron huấn luyện trên khối lượng văn bản khổng lồ cho  · coverage: low (1 nguồn)
-- [[Leiden algorithm]] — Leiden algorithm (Traag et al., ĐH Leiden) là thuật toán [[Community structure|community d · coverage: low (1 nguồn)
+- [[Leiden algorithm]] — Leiden algorithm (Traag et al., ĐH Leiden) là [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|t · coverage: low (1 nguồn)
 - [[LLM Serving]] — LLM Serving (Phục vụ [[Large Language Model|Mô hình Ngôn ngữ Lớn]]) là quá trình triển kha · coverage: unsourced
 - [[LLM Wiki Pattern by Andrej Karpathy]] — Nguồn: [[2026-06-20_llm-wiki_GitHub]], 00_Inbox/2026-06-20_gist_LLM_Wiki_2.md · coverage: unsourced
 - [[Mem0]] — Mem0 (arXiv 2504.19413) là kiến trúc bộ nhớ dài hạn cho [[AI Agent]], tập trung · coverage: low (1 nguồn)
 - [[Multimodal AI]] — Multimodal AI (AI Đa phương tiện) là một lĩnh vực của trí tuệ nhân tạo tập trung vào việc  · coverage: unsourced
 - [[Named entity recognition]] — Named entity recognition (NER) — còn gọi entity extraction — là subtask của information · coverage: low (1 nguồn)
 - [[NVIDIA]] — NVIDIA là một công ty công nghệ đa quốc gia nổi tiếng với việc thiết kế và sản xuất các bộ · coverage: unsourced
-- [[Nén mô hình ngôn ngữ lớn]] — Nén mô hình ngôn ngữ lớn (Large Language Model Compression) là tập hợp các kỹ thuật nhằm g · coverage: unsourced
+- [[Nén mô hình ngôn ngữ lớn]] — Nén [[Large Language Model|mô hình ngôn ngữ lớn]] (Large Language Model Compression) là tậ · coverage: unsourced
 - [[Obsidian (software)]] — Obsidian là ứng dụng [[Personal Knowledge Management|knowledge base]] cá nhân chạy trên fi · coverage: low (1 nguồn)
 - [[Ontology (information science)]] — Trong khoa học thông tin, ontology = biểu diễn + đặt tên hình thức + định nghĩa các lớp, t · coverage: low (1 nguồn)
 - [[Personal Knowledge Management]] — PKM là quy trình một người thu thập – phân loại – lưu – tìm – chia sẻ kiến thức phục vụ · coverage: medium (2 nguồn)
@@ -45,9 +48,10 @@ updated: 2026-07-23
 - [[Thuật toán — Hybrid Search]] — Hybrid Search là hàm xếp hạng trang wiki của project, trộn tín hiệu lexical ([[Thuật toán  · coverage: unsourced
 - [[Thuật toán — Prune Generic Links]] — Công cụ dọn dữ liệu (0 LLM) sửa hậu quả của alias PHỔ THÔNG trong radar: link kiểu `Radar  · coverage: unsourced
 - [[Thuật toán — Radar Concept Auto-Builder]] — Tự xây trang khái niệm cho concept nổi trong radar mà CHƯA có trang. Nguyên tắc: *"không b · coverage: unsourced
+- [[Thị giác Máy tính]] — Thị giác Máy tính (Computer Vision) là một lĩnh vực của trí tuệ nhân tạo cho phép máy tính · coverage: unsourced
 - [[Transformer (deep learning)]] — Transformer là họ kiến trúc mạng nơ-ron dựa trên multi-head attention. Văn bản → token · coverage: low (1 nguồn)
 - [[Tấn công mạng sử dụng AI]] — Tấn công mạng sử dụng AI (AI-powered Cyberattacks) là các cuộc tấn công mạng mà trong đó k · coverage: unsourced
-- [[Vector Database]] — Cơ sở dữ liệu lưu embedding (vector) của dữ liệu trong không gian vector, dùng thuật toán · coverage: low (1 nguồn)
+- [[Vector Database]] — Cơ sở dữ liệu lưu embedding (vector) của dữ liệu trong không gian vector, dùng [[Bản đồ —  · coverage: low (1 nguồn)
 - [[World-Action Models]] — World-Action Models (Mô hình Thế giới-Hành động) là một loại mô hình AI được thiết kế để h · coverage: unsourced
 
 ## Entities
@@ -99,10 +103,10 @@ updated: 2026-07-23
 - [[Bản đồ — Các biến thể RAG SOTA]] — MOC: điều hướng toàn bộ các biến thể RAG từ cơ bản đến tiên tiến nhất. · coverage: low (1 nguồn)
 - [[Collective Animal Behavior Modeling]] — Collective Animal Behavior Modeling (Mô hình hóa Hành vi Tập thể Động vật) là lĩnh vực liê · coverage: low (1 nguồn)
 - [[Corrective RAG]] — Corrective RAG thêm một lớp đánh giá chất lượng sau khi retrieve: · coverage: low (1 nguồn)
-- [[Credit Assignment in Generative AI]] — Credit Assignment in Generative AI (Ghi nhận đóng góp trong AI Tạo sinh) là vấn đề pháp lý · coverage: low (1 nguồn)
+- [[Credit Assignment in Generative AI]] — Credit Assignment in [[Công nghệ Tạo sinh|Generative AI]] (Ghi nhận đóng góp trong AI Tạo  · coverage: low (1 nguồn)
 - [[Expert Systems]] — Expert Systems (Hệ Chuyên Gia) là một nhánh của Trí tuệ Nhân tạo được thiết kế để mô phỏng · coverage: low (1 nguồn)
 - [[FLARE]] — FLARE sử dụng cơ chế lặp có điều kiện: [[Large Language Model|LLM]] sinh ra câu tiếp theo, · coverage: low (1 nguồn)
-- [[Genetic and Evolutionary Algorithms]] — Evolutionary Algorithms (EAs - Thuật toán Tiến hóa) và Genetic Algorithms (GAs - Thuật toá · coverage: low (1 nguồn)
+- [[Genetic and Evolutionary Algorithms]] — Evolutionary [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Algorithms]] (EAs - Thuật toán Tiế · coverage: low (1 nguồn)
 - [[Hilbert Kernel Interpolator]] — Hilbert Kernel Interpolator là một công cụ ước lượng nội suy hoàn toàn không tham số (para · coverage: low (1 nguồn)
 - [[Learning Layers (LLM Wiki)]] — Learning Layers (Lớp Học tập/Mastery Systems) là một khái niệm nâng cao giúp biến hệ thống · coverage: unsourced
 - [[LLM Wiki App (lucasastorian)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc.md` · coverage: low (1 nguồn)
@@ -114,7 +118,7 @@ updated: 2026-07-23
 - [[Nadaraya-Watson Estimator]] — Nadaraya-Watson Estimator (Bộ ước lượng Nadaraya-Watson) là một phương pháp hồi quy phi th · coverage: low (1 nguồn)
 - [[Network-free AI]] — Network-free AI (AI không dùng mạng nơ-ron đa tham số) là một hướng đi mới được đề xuất tr · coverage: low (1 nguồn)
 - [[Nightly Dreaming (LLM Wiki)]] — Nightly Dreaming (Ngủ mơ hàng đêm) là một cơ chế tự động hóa bậc cao trong kiến trúc [[LLM · coverage: low (1 nguồn)
-- [[Non-neural network AI]] — Non-neural network AI (Trí tuệ nhân tạo không dùng mạng nơ-ron) bao gồm các thuật toán và  · coverage: low (1 nguồn)
+- [[Non-neural network AI]] — Non-neural network AI (Trí tuệ nhân tạo không dùng mạng nơ-ron) bao gồm các [[Bản đồ — Thu · coverage: low (1 nguồn)
 - [[OpenHermes (Dataset)]] — OpenHermes (Tiêu biểu là phiên bản OpenHermes 2.5) là một tập dữ liệu (dataset) và chuỗi m · coverage: low (1 nguồn)
 - [[Probabilistic Models]] — Probabilistic Models (Mô hình Xác suất) là một nền tảng cốt lõi trong Trí tuệ Nhân tạo và  · coverage: low (1 nguồn)
 - [[Self-RAG]] — Self-RAG huấn luyện [[Large Language Model|LLM]] tạo ra các special reflection tokens để t · coverage: low (1 nguồn)
@@ -122,7 +126,7 @@ updated: 2026-07-23
 - [[Symbolic AI]] — Symbolic AI (Trí tuệ Nhân tạo Ký hiệu), thường được gọi là GOFAI (Good Old-Fashioned AI),  · coverage: low (1 nguồn)
 - [[Synthetic Data]] — Synthetic Data (Dữ liệu tổng hợp) là dữ liệu được tạo ra một cách nhân tạo nhằm mô phỏng s · coverage: low (1 nguồn)
 - [[Tong-quan-ve-MCP-Second-Brain]] — Hệ thống MCP secondbrain của tôi có những công cụ gì và phân biệt chúng như thế nào? · coverage: unsourced
-- [[Traditional Machine Learning]] — Traditional Machine Learning (Học máy truyền thống hay học máy cổ điển) bao gồm các thuật  · coverage: low (1 nguồn)
+- [[Traditional Machine Learning]] — Traditional Machine Learning (Học máy truyền thống hay học máy cổ điển) bao gồm các [[Bản  · coverage: low (1 nguồn)
 - [[Two-Vault Model (LLM Wiki)]] — Two-Vault Model (Mô hình Hai Hầm chứa) hay còn gọi là Separation of Concerns, là một giải  · coverage: unsourced
 - [[Wiki Compiler]] — Wiki Compiler (Trình biên dịch Wiki) là một cách gọi khác, mang tính kỹ thuật và thực thi  · coverage: medium (3 nguồn)
 - [[Wiki Compiler App (atomicstrata)]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T.md` · coverage: low (1 nguồn)

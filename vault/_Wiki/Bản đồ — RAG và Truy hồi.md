@@ -32,7 +32,7 @@ updated: '2026-07-21'
 - [[Prompt engineering]] — cấu trúc đầu vào để LLM bám nguồn, không bịa.
 
 ## Đối lập trong dự án này
-> RAG tra-cứu-lại **mỗi query**; pattern **LLM-Wiki** (dự án dùng) biên dịch kiến thức **một lần**
+> RAG tra-cứu-lại **mỗi query**; pattern **[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]** (dự án dùng) biên dịch kiến thức **một lần**
 > vào wiki rồi giữ cập nhật. Xem [[Bản đồ — Quản lý tri thức]].
 
 ## Cập nhật [2026-06-21]

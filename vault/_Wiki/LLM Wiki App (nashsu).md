@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-22'
+updated: '2026-07-23'
 ---
 
 # LLM Wiki App (nashsu)
@@ -28,13 +28,13 @@ Thay vì chỉ là một bản thiết kế trừu tượng dùng CLI, dự án 
 ## Tính năng Nổi bật (Key Features)
 - **[[Knowledge Graph]] & [[Community structure|Community Detection]]**: 
   - Mô hình đánh giá độ liên quan 4 tín hiệu (Direct link, Source overlap, Adamic-Adar, Type affinity).
-  - Sử dụng thuật toán **Louvain** để tự động gộp cụm các mảng kiến thức.
+  - Sử dụng [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] **Louvain** để tự động gộp cụm các mảng kiến thức.
 - **Graph Insights**: Tự động phân tích biểu đồ để tìm ra các "Surprising Connections" (liên kết bất ngờ) và "Knowledge Gaps" (các điểm mù kiến thức, trang mồ côi).
 - **Deep Research**: 
   - Tích hợp tìm kiếm web (Tavily, SerpApi, SearXNG). Khi phát hiện lỗ hổng kiến thức, LLM có thể tự động tạo query, tìm kiếm, tổng hợp và nạp (ingest) lại kết quả vào wiki.
 - **Vector [[Semantic Search]]**: Hỗ trợ [[Semantic Search|tìm kiếm theo ngữ nghĩa]] thông qua [[Vector Database|LanceDB]] (tùy chọn) bên cạnh tìm kiếm từ khóa truyền thống (Tokenized search).
 - **API & MCP Server**: Tích hợp sẵn Local HTTP API và MCP Server (cổng 19828) cho phép các AI Agents khác (như Claude Code) tương tác trực tiếp với wiki.
-- **Multimodal & Multi-format**: Hỗ trợ bóc tách hình ảnh từ PDF, parse DOCX, PPTX, Excel, và có cả **Chrome Web Clipper** để lưu thẳng trang web vào wiki.
+- **[[Multimodal AI|Multimodal]] & Multi-format**: Hỗ trợ bóc tách hình ảnh từ PDF, parse DOCX, PPTX, Excel, và có cả **Chrome Web Clipper** để lưu thẳng trang web vào wiki.
 
 ## Liên quan
 - [[Wiki Compiler Implementations (Insight)]]

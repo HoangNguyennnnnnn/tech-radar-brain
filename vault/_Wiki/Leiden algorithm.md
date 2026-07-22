@@ -12,12 +12,12 @@ tags:
 - type/concept
 - domain/ml
 type: concept
-updated: 2026-06-22
+updated: '2026-07-23'
 ---
 
 # Leiden algorithm
 
-**Leiden algorithm** (Traag et al., ĐH Leiden) là thuật toán **[[Community structure|community detection]]**, cải tiến của
+**Leiden algorithm** (Traag et al., ĐH Leiden) là [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] **[[Community structure|community detection]]**, cải tiến của
 **Louvain**: cùng tối ưu **modularity** để tách cộng đồng, nhưng sửa hai lỗi của Louvain — cụm "kết
 nối kém" (poorly connected) và giới hạn độ phân giải (resolution limit).
 

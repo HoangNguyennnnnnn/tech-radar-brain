@@ -1,7 +1,5 @@
 ---
-aliases:
-- AI Đa phương tiện
-- Multimodal
+aliases: []
 source_count: 0
 sources: []
 status: draft

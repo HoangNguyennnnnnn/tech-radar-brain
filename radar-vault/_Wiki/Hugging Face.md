@@ -1,6 +1,5 @@
 ---
-aliases:
-- HF
+aliases: []
 source_count: 0
 sources: []
 status: draft

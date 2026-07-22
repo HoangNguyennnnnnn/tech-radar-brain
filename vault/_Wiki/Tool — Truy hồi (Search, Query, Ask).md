@@ -44,4 +44,4 @@ fallback: model lỗi/offline → BM25-only (không sập)
 
 ## Dùng
 - Agent: `read_brain` / `wiki_query`.
-- CLI: `sb wiki query` (tìm) · `sb wiki ask` (LLM trả lời) · `sb wiki search` (BM25+cosine).
+- CLI: `sb wiki query` (tìm) · `sb wiki ask` (LLM trả lời) · `sb wiki search` ([[Thuật toán — BM25|BM25]]+[[Cosine similarity|cosine]]).

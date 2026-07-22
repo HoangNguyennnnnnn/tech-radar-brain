@@ -16,7 +16,7 @@ updated: 2026-06-20
 
 ## Hai trường phái truy hồi
 - **RAG** — tra-cứu-lại tài liệu **mỗi query**. Cụm kỹ thuật: xem [[Bản đồ — RAG và Truy hồi]].
-- **LLM-Wiki** — LLM biên dịch kiến thức **một lần** vào wiki liên kết chéo rồi giữ cập nhật;
+- **[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]** — LLM biên dịch kiến thức **một lần** vào wiki liên kết chéo rồi giữ cập nhật;
   cross-reference có sẵn, mâu thuẫn đã gắn cờ. Đây là triết lý của chính dự án này.
 
 ## Đi sâu LLM-Wiki

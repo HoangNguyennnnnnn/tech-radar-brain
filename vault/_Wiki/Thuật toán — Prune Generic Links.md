@@ -13,7 +13,7 @@ updated: 2026-07-22
 
 # Thuật toán — Prune Generic Links
 
-Công cụ **dọn dữ liệu** (0 LLM) sửa hậu quả của alias PHỔ THÔNG trong radar: link kiểu `Radar — X | từ-chung` (dạng wikilink có nhãn) trỏ về sai trang tin lẻ. File `tools/secondbrain/radar.py` → `prune_generic_links()`. Đi cùng van **[[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]]** ([[Thuật toán — Cascade Auto-Wikilink & df-filter]]) — df-filter *chặn tái diễn*, prune *dọn cái đã lỡ*.
+Công cụ **dọn dữ liệu** (0 LLM) sửa hậu quả của alias PHỔ THÔNG trong radar: link kiểu `Radar — X | từ-chung` (dạng wikilink có nhãn) trỏ về sai trang tin lẻ. File `tools/secondbrain/radar.py` → `prune_generic_links()`. Đi cùng van **[[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]]** ([[Thuật toán — Cascade Auto-Wikilink & df-filter]]) — [[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]] *chặn tái diễn*, prune *dọn cái đã lỡ*.
 
 ## Cách chạy
 1. Thu mọi `aliases` của trang topic radar; tính **df** (số thân trang nhắc tới) cho từng alias.

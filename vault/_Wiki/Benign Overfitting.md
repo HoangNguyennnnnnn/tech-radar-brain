@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Benign Overfitting
@@ -28,7 +28,7 @@ Khái niệm SCI do Devroye et al. đưa ra chính thức hóa điều kiện to
 ## Các yếu tố quyết định
 - **Số chiều cao (High dimensionality):** Overfitting thường lành tính khi số tham số vượt xa số mẫu [1][9].
 - **Cấu trúc dữ liệu:** Phân bố phổ riêng (eigenvalue spectrum) của ma trận hiệp phương sai dữ liệu đóng vai trò then chốt [3][7].
-- **Implicit bias (Thiên lệch ngầm):** Thuật toán huấn luyện (ví dụ: gradient descent) tự nhiên ưu tiên các nghiệm có tính tổng quát cao hơn [1][10].
+- **Implicit bias (Thiên lệch ngầm):** [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] huấn luyện (ví dụ: gradient descent) tự nhiên ưu tiên các nghiệm có tính tổng quát cao hơn [1][10].
 
 ---
 **Nguồn tham khảo:**

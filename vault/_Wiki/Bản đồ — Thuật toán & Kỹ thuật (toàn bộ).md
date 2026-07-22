@@ -23,12 +23,12 @@ updated: 2026-07-22
 
 | Thuật toán | Bản chất | File/hàm | Cách dùng |
 |---|---|---|---|
-| **Hybrid Search** | Điểm = 0.5·cosine + 0.5·[[Thuật toán — BM25|BM25]] (chuẩn hoá [0,1]) + thưởng tiêu đề + prior recency + [[Thuật toán — Graph Boost (PPR)|graph boost]]. Trang 0 khớp chữ bị loại. Xem [[Thuật toán — Hybrid Search]] | `search()` | `sb wiki search "..."` |
-| **BM25** | Xếp hạng lexical: `idf·tf(k1+1)/(tf+k1(1−b+b·dl/avgdl))`, k1=1.5, b=0.75. Bắt khớp từ chính xác | `search()` | (trong hybrid) |
+| **[[Thuật toán — Hybrid Search|Hybrid Search]]** | Điểm = 0.5·[[Cosine similarity|cosine]] + 0.5·[[Thuật toán — BM25|BM25]] (chuẩn hoá [0,1]) + thưởng tiêu đề + prior recency + [[Thuật toán — Graph Boost (PPR)|graph boost]]. Trang 0 khớp chữ bị loại. Xem [[Thuật toán — Hybrid Search]] | `search()` | `sb wiki search "..."` |
+| **[[Thuật toán — BM25|BM25]]** | Xếp hạng lexical: `idf·tf(k1+1)/(tf+k1(1−b+b·dl/avgdl))`, k1=1.5, b=0.75. Bắt khớp từ chính xác | `search()` | (trong hybrid) |
 | **[[Cosine similarity]]** | Đo ngữ nghĩa: góc giữa 2 vector embedding, chuẩn hoá rồi matmul (numpy). Xem [[Cosine similarity]] | `search()`, `linking` | (trong hybrid) |
 | **Title-match bonus** | +0.20·(tỷ lệ từ query có trong tiêu đề) → tìm đúng "trang tên nó" | `search()` | tự động |
 | **Recency prior** | +0.10·recency (decay nửa đời 180 ngày) → trang mới nhỉnh, KHÔNG lấn relevance | `search()` | tự động |
-| **Graph boost (PPR)** | +0.15·Personalized PageRank trên đồ thị wikilink từ seed top-8 (kiểu HippoRAG-2): trang được các hit đầu TRỎ tới nổi lên. Trí nhớ liên tưởng | `search(graph_boost=)` | mặc định bật |
+| **[[Thuật toán — Graph Boost (PPR)|Graph boost]] (PPR)** | +0.15·Personalized PageRank trên đồ thị wikilink từ seed top-8 (kiểu HippoRAG-2): trang được các hit đầu TRỎ tới nổi lên. Trí nhớ liên tưởng | `search(graph_boost=)` | mặc định bật |
 | **Cross-encoder Reranker** | Re-score cửa sổ top-20 bằng CE MiniLM query↔trang. Hotpot 81→91 hit@1. Opt-in (CPU +2–4s, thiên tiếng Anh) | `search` | `SB_RERANKER=1` |
 | **RRF fusion** | Reciprocal Rank Fusion: gộp bảng xếp hạng bằng `Σ 1/(k+rank)`. Arm so sánh trong bench | `eval.py` | `sb eval bench` |
 | **Index-first query** | Đọc `index.md` (summary) tìm trang TRƯỚC, rồi hybrid → gộp; `full_body` nhét thân trang cho LLM | `query_context()` | `sb wiki query` |
@@ -57,7 +57,7 @@ updated: 2026-07-22
 | **T0 — Aho-Corasick** | Từ-điển alias (title+aliases đa ngữ) khớp O(n) toàn văn; mask code/frontmatter/link giữ-offset; boundary `\p{L}` (Latin cạnh CJK/kana vẫn nối 'GPTは'); full-width ＧＰＴ↔GPT; CJK longest-match. 1 candidate → auto-link | `build_alias_index()`, `run()` | `sb wiki link` |
 | **T1 — margin-rule** | ≥2 ứng viên → so cosine ngữ-cảnh vs profile mỗi trang; cách biệt đủ → link, không → **gray** (chờ duyệt ở `link-review.md`) | `run()` | tự động |
 | **Cổng ngữ nghĩa (gate)** | BẮT BUỘC mọi link: cosine ngữ-cảnh↔trang ≥ gate mới nối (chống alias đa nghĩa) | `run(gate=)` | `--semantic` |
-| **[[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]]** ⭐MỚI | Alias **KHÔNG-phải-tiêu-đề** xuất hiện ở > df_cap thân trang (từ chung '[[AI Agent]]'/'NVIDIA') → LOẠI khỏi automaton (không nối về 1 trang tin lẻ). **Tiêu đề luôn giữ** → vault cá nhân 0 hồi quy. Xem [[Thuật toán — Cascade Auto-Wikilink & df-filter]] | `build_alias_index()` | tự động |
+| **[[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]]** ⭐MỚI | Alias **KHÔNG-phải-tiêu-đề** xuất hiện ở > df_cap thân trang (từ chung '[[AI Agent]]'/'[[NVIDIA]]') → LOẠI khỏi automaton (không nối về 1 trang tin lẻ). **Tiêu đề luôn giữ** → vault cá nhân 0 hồi quy. Xem [[Thuật toán — Cascade Auto-Wikilink & df-filter]] | `build_alias_index()` | tự động |
 | **backfill_aliases** | Suy alias 0-LLM từ tiêu đề trang cũ; df-cap 2 mức (brand 25% / plain 8%) chống từ-vựng-chung; bỏ alias bị ≥3 trang tranh | `radar.backfill_aliases()` | tự chạy trong `radar notes` |
 
 ## 5. Tech-Radar — `radar.py`

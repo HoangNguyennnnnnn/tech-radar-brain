@@ -6,12 +6,12 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Traditional Machine Learning
 
-**Traditional Machine Learning** (Học máy truyền thống hay học máy cổ điển) bao gồm các thuật toán và mô hình học các mẫu từ dữ liệu để đưa ra dự đoán hoặc quyết định mà không cần lập trình rõ ràng cho từng tác vụ [1][2]. Khác với Deep Learning (sử dụng mạng nơ-ron nhiều lớp để tự động trích xuất đặc trưng), Traditional [[Machine Learning]] đòi hỏi sự can thiệp của con người (chuyên gia) trong bước **trích xuất đặc trưng (Feature Engineering)** [3][4][5].
+**Traditional Machine Learning** (Học máy truyền thống hay học máy cổ điển) bao gồm các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] và mô hình học các mẫu từ dữ liệu để đưa ra dự đoán hoặc quyết định mà không cần lập trình rõ ràng cho từng tác vụ [1][2]. Khác với Deep Learning (sử dụng mạng nơ-ron nhiều lớp để tự động trích xuất đặc trưng), Traditional [[Machine Learning]] đòi hỏi sự can thiệp của con người (chuyên gia) trong bước **trích xuất đặc trưng (Feature Engineering)** [3][4][5].
 
 ## Đặc điểm chính
 * **Feature Engineering:** Sự thành công của mô hình phụ thuộc lớn vào việc con người tiền xử lý và biến đổi dữ liệu thô thành các đặc trưng có ý nghĩa [3][1].

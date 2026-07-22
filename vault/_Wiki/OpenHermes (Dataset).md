@@ -18,4 +18,4 @@ Trước khi OpenHermes xuất hiện, cộng đồng AI tin rằng chỉ có d�
 
 Tập dữ liệu này chủ yếu chứa các cuộc hội thoại, câu hỏi và câu trả lời do chính các mô hình AI mạnh hơn (như GPT-4) sinh ra. Khi dùng tập dữ liệu này để huấn luyện (fine-tune) các mô hình nhỏ gọn mã nguồn mở, hiệu năng của chúng tăng vọt, sánh ngang với các mô hình độc quyền đắt tiền.
 
-Thành công của OpenHermes tạo tiền đề vững chắc để Nous Research tiếp tục phát triển thế hệ [[Hermes 3 (LLM)]] sau này.
+Thành công của OpenHermes tạo tiền đề vững chắc để [[AI Hermes (Nous Research)|Nous Research]] tiếp tục phát triển thế hệ [[Hermes 3 (LLM)]] sau này.

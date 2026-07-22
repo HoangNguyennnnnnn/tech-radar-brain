@@ -14,7 +14,7 @@ updated: '2026-07-23'
 
 # LLM Serving
 
-LLM Serving (Phục vụ [[Large Language Model|Mô hình Ngôn ngữ Lớn]]) là quá trình triển khai và quản lý các mô hình ngôn ngữ lớn (LLM) để chúng có thể nhận yêu cầu đầu vào và tạo ra phản hồi (inference) một cách hiệu quả và đáng tin cậy. Quá trình này bao gồm tối ưu hóa hiệu suất, quản lý tài nguyên phần cứng, cân bằng tải và đảm bảo khả năng mở rộng để đáp ứng nhu cầu sử dụng thực tế.
+LLM Serving (Phục vụ [[Large Language Model|Mô hình Ngôn ngữ Lớn]]) là quá trình triển khai và quản lý các [[Large Language Model|mô hình ngôn ngữ lớn]] (LLM) để chúng có thể nhận yêu cầu đầu vào và tạo ra phản hồi (inference) một cách hiệu quả và đáng tin cậy. Quá trình này bao gồm tối ưu hóa hiệu suất, quản lý tài nguyên phần cứng, cân bằng tải và đảm bảo khả năng mở rộng để đáp ứng nhu cầu sử dụng thực tế.
 
 -   **Tối ưu hóa hiệu suất:** Giảm độ trễ (latency) và tăng thông lượng (throughput) khi xử lý các yêu cầu inference, đảm bảo phản hồi nhanh chóng cho người dùng.
 -   **Quản lý tài nguyên:** Phân bổ và sử dụng hiệu quả các tài nguyên tính toán như GPU, bộ nhớ, đặc biệt quan trọng với các LLM lớn đòi hỏi nhiều tài nguyên.

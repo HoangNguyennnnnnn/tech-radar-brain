@@ -1,14 +1,14 @@
 ---
-type: concept
-tags:
-- type/concept
-- project/algorithms
 aliases:
 - BM25
 - Okapi BM25
-updated: 2026-07-22
-status: draft
 source_count: 0
+status: draft
+tags:
+- type/concept
+- project/algorithms
+type: concept
+updated: '2026-07-23'
 ---
 
 # Thuật toán — BM25
@@ -26,7 +26,7 @@ idf(t)     = log( (N − df(t) + 0.5) / (df(t) + 0.5) + 1 )
 - `idf` hạ điểm từ phổ biến, nâng từ hiếm-mà-đúng.
 
 ## Vì sao cần (dù đã có embedding)
-Cosine/embedding "mù" tên riêng, mã, viết tắt lạ (chưa từng thấy khi train). BM25 **khớp chữ chính xác** → bắt đúng "arXiv 2502.12110", "EmbeddingGemma", tên hàm. Trộn 50/50 với cosine trong hybrid để bù nhau.
+[[Cosine similarity|Cosine]]/embedding "mù" tên riêng, mã, viết tắt lạ (chưa từng thấy khi train). BM25 **khớp chữ chính xác** → bắt đúng "arXiv 2502.12110", "EmbeddingGemma", tên hàm. Trộn 50/50 với [[Cosine similarity|cosine]] trong hybrid để bù nhau.
 
 ## Trong project
 - Tokenizer lọc **stopword Việt+Anh** + tách **bigram CJK** (tiếng Nhật không dấu-cách) → BM25 chạy đúng cho query đa ngữ.

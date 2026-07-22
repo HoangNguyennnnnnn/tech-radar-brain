@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Probabilistic Models
@@ -24,11 +24,11 @@ Trong thế giới thực (như chẩn đoán y tế, dự báo tài chính, xe 
 * **Mô hình Đồ thị Xác suất (Probabilistic Graphical Models - PGMs):** Một lớp mô hình rộng kết hợp lý thuyết đồ thị và xác suất để xử lý các miền dữ liệu phức tạp, nhiều chiều [4][1].
 * **Quá trình Gaussian (Gaussian Processes):** Cung cấp các dự đoán kèm theo khoảng tin cậy, rất hữu ích cho các bài toán hồi quy [4][9].
 * **Mô hình Markov Ẩn (Hidden Markov Models - HMMs):** Được sử dụng rộng rãi cho phân tích dữ liệu chuỗi (tuần tự), như nhận dạng giọng nói hoặc dự báo chuỗi thời gian [2].
-* **Phương pháp Monte Carlo:** Thuật toán tính toán sử dụng lấy mẫu ngẫu nhiên để ước tính kết quả trong các môi trường quá phức tạp để tính toán trực tiếp [4][8].
+* **Phương pháp Monte Carlo:** [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] tính toán sử dụng lấy mẫu ngẫu nhiên để ước tính kết quả trong các môi trường quá phức tạp để tính toán trực tiếp [4][8].
 
 ## Tầm quan trọng trong AI Hiện đại
 * **Độ tin cậy và Sự tin tưởng:** Trong các hệ thống rủi ro cao, việc biết mức độ tự tin (confidence level) của dự đoán AI là yếu tố sống còn cho sự an toàn và ra quyết định [4][1][8].
-* **AI Tạo sinh (Generative AI):** Nhiều mô hình tạo sinh (ví dụ: Variational Autoencoders) dựa trên việc học phân phối xác suất cơ bản của dữ liệu để sinh ra các mẫu mới, chân thực [10].
+* **[[Công nghệ Tạo sinh|AI Tạo sinh]] ([[Công nghệ Tạo sinh|Generative AI]]):** Nhiều mô hình tạo sinh (ví dụ: Variational Autoencoders) dựa trên việc học phân phối xác suất cơ bản của dữ liệu để sinh ra các mẫu mới, chân thực [10].
 * **Sự mạnh mẽ (Robustness):** Bằng cách kết hợp tri thức nền (prior knowledge) và tính toán nhiễu, các mô hình này thường hoạt động bền bỉ hơn các hệ thống thuần tất định trong môi trường khó đoán [4][1].
 
 Mặc dù rất mạnh mẽ, mô hình xác suất có thể tốn kém tài nguyên tính toán và đòi hỏi chuyên môn cao để thiết kế [4][1]. Xu hướng hiện nay là kết hợp sức mạnh nguyên lý của phương pháp xác suất với khả năng mở rộng của Deep Learning để tạo ra hệ thống AI ưu việt hơn [4][8].

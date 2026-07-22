@@ -26,7 +26,7 @@ updated: 2026-06-21
 | `sb wiki lint` | Sức khoẻ wiki: orphan/broken/mâu thuẫn/nguồn không truy được |
 | `sb wiki index` | Sinh lại `index.md` |
 | `sb wiki measure --report` | Tỷ lệ tái dùng + recall + latency |
-| `sb link <note>` | Gợi ý note liên quan (cosine, 0 LLM) |
+| `sb link <note>` | Gợi ý note liên quan ([[Cosine similarity|cosine]], 0 LLM) |
 
 > Cài LLM cục bộ để chạy ingest/ask không cần agent: đặt `SB_LLM_MODEL` (Ollama/API) trong `.env`.
 > `--extra pdf` để đọc PDF; `--extra ai` để có LLM + embedding.

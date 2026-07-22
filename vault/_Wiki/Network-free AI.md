@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-22'
+updated: '2026-07-23'
 ---
 
 # Network-free AI
@@ -17,7 +17,7 @@ updated: '2026-06-22'
 
 ## Động lực
 AI đương đại dựa trên hai trụ cột: (i) các tập dữ liệu khổng lồ và (ii) mạng nơ-ron hàng tỷ tham số. Tuy nhiên, ANNs tạo ra một "nút thắt cổ chai" về mặt minh bạch, vì mối quan hệ giữa dữ liệu huấn luyện và đầu ra của mạng bị che khuất qua các tầng phi tuyến phức tạp. Điều này gây khó khăn về:
-- **Pháp lý và đạo đức:** Vấn đề bản quyền và [[Credit Assignment in Generative AI]] khi AI tạo sinh sử dụng dữ liệu của người khác.
+- **Pháp lý và đạo đức:** Vấn đề bản quyền và [[Credit Assignment in Generative AI]] khi [[Công nghệ Tạo sinh|AI tạo sinh]] sử dụng dữ liệu của người khác.
 - **Khoa học và y học:** Các lĩnh vực cần giải thích được vì sao AI đưa ra quyết định.
 - **Tái lập kết quả:** Các yếu tố ngẫu nhiên trong huấn luyện khiến kết quả khó tái lập giữa các lần chạy.
 

@@ -1,6 +1,5 @@
 ---
-aliases:
-- AI doanh nghiệp
+aliases: []
 source_count: 0
 sources: []
 status: draft

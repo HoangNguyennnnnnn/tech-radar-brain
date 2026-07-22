@@ -22,7 +22,7 @@ Sau khi viết/cập nhật 1 trang, có thể tồn tại các trang **rất gi
 1. Lấy vector các trang (cache `_page_vectors`), tính [[Cosine similarity|cosine]] giữa trang vừa ghi và các trang khác.
 2. Bỏ qua trang đã nối và trang `moc`/`guide`.
 3. Top-k trang [[Cosine similarity|cosine]] ≥ threshold → **thêm link 2 chiều** (mục `## Liên quan` ở cả hai phía).
-- 0 [[Large Language Model|LLM]] (chỉ cosine). Offline/no-model → trả `[]`.
+- 0 [[Large Language Model|LLM]] (chỉ [[Cosine similarity|cosine]]). Offline/no-model → trả `[]`.
 
 ## Hiệu ứng
 Graph **tự dày lên** mỗi lần ingest mà không cần con người — backlinks + đồ thị [[Obsidian (software)|Obsidian]] phong phú dần.

@@ -6,12 +6,12 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Genetic and Evolutionary Algorithms
 
-**Evolutionary Algorithms (EAs - Thuật toán Tiến hóa)** và **Genetic Algorithms (GAs - Thuật toán Di truyền)** là các kỹ thuật tối ưu hóa lấy cảm hứng từ tự nhiên, được sử dụng rộng rãi trong AI để giải quyết các bài toán phức tạp mà các phương pháp truyền thống dựa trên đạo hàm (gradient-based) không hiệu quả [1][2][3].
+**Evolutionary [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Algorithms]] (EAs - Thuật toán Tiến hóa)** và **Genetic Algorithms (GAs - Thuật toán Di truyền)** là các kỹ thuật tối ưu hóa lấy cảm hứng từ tự nhiên, được sử dụng rộng rãi trong AI để giải quyết các bài toán phức tạp mà các phương pháp truyền thống dựa trên đạo hàm (gradient-based) không hiệu quả [1][2][3].
 
 ## Mối quan hệ giữa EA và GA
 * **EAs** là một "họ" rộng lớn các thuật toán tối ưu hóa dựa trên quần thể, lấy cảm hứng từ các nguyên lý tiến hóa sinh học như chọn lọc tự nhiên, sinh sản và đột biến [2][4][5].

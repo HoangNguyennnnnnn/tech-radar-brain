@@ -11,7 +11,7 @@ summary: AI agent tự cải thiện mã nguồn mở của Nous Research với 
 tags:
 - type/entity
 type: entity
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Hermes Agent
@@ -25,7 +25,7 @@ khép kín** chạy nền lâu dài.
   tự cải thiện khi dùng.
 - **Bộ nhớ bền:** **FTS5 session search** + tóm tắt LLM cho recall xuyên phiên; agent-curated
   memory + nudge định kỳ; mô hình hoá người dùng (Honcho dialectic).
-- **Model-agnostic:** dùng bất kỳ model (Nous Portal, OpenRouter 200+, NVIDIA NIM…), đổi bằng
+- **Model-agnostic:** dùng bất kỳ model (Nous Portal, OpenRouter 200+, [[NVIDIA]] NIM…), đổi bằng
   `hermes model`, không lock-in.
 - **Đa nền tảng:** Telegram/Discord/Slack/WhatsApp/Signal/CLI qua 1 gateway; chạy
   local/Docker/SSH/Modal/Daytona ($5 VPS hoặc serverless).

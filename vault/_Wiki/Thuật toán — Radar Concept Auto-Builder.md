@@ -27,7 +27,7 @@ Tự **xây trang khái niệm** cho concept nổi trong radar mà CHƯA có tra
 Concept **đã có trang** → bỏ qua (autolink title-match tự nối). Trang mới **draft** → chờ duyệt, không để LLM bịa trôi vào bộ nhớ thật.
 
 ## Ăn khớp với df-filter
-[[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]] chặn nối '[[AI Agent]]' về trang TIN lẻ; khi 'AI Agent' đã có **trang concept riêng** (title), autolink nối về đúng nó → hai cơ chế bổ trợ nhau.
+[[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]] chặn nối '[[AI Agent]]' về trang TIN lẻ; khi '[[AI Agent]]' đã có **trang concept riêng** (title), autolink nối về đúng nó → hai cơ chế bổ trợ nhau.
 
 ## Cách dùng
 ```bash

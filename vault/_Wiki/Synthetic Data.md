@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Synthetic Data
@@ -18,4 +18,4 @@ Dữ liệu tổng hợp thường được ứng dụng để huấn luyện c�
 - Cần tạo ra một lượng lớn dữ liệu cho một kịch bản nhất định chưa từng xảy ra.
 - Tối ưu chi phí so với việc thu thập dữ liệu thật, hoặc để tránh các rủi ro về quyền riêng tư/bảo mật thông tin.
 
-Bằng cách sử dụng dữ liệu tổng hợp, người nghiên cứu có thể mô phỏng lại các kịch bản thực tiễn và tối ưu hóa các thuật toán mà không cần phải thực hiện quá trình thu thập dữ liệu diện rộng tốn kém.
+Bằng cách sử dụng dữ liệu tổng hợp, người nghiên cứu có thể mô phỏng lại các kịch bản thực tiễn và tối ưu hóa các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] mà không cần phải thực hiện quá trình thu thập dữ liệu diện rộng tốn kém.

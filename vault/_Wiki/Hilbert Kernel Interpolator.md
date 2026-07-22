@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Hilbert Kernel Interpolator
@@ -36,7 +36,7 @@ $$\mathbb{E}[(\hat{f}(x) - f(x))^2] \sim \frac{\sigma^2(x)}{\ln(n)}$$
 Đặc biệt, tốc độ này **không phụ thuộc vào số chiều $d$** — một đặc tính rất hiếm, giúp vượt qua **Lời nguyền đa chiều (Curse of Dimensionality)**.
 
 ### Số bậc tự do hiệu quả
-Dù sử dụng toàn bộ $n$ điểm dữ liệu, số điểm đóng góp hiệu quả chỉ xấp xỉ $\ln(n)$. Như vậy nó hoạt động giống như một thuật toán K-Nearest Neighbors với **trọng số thích ứng** — số lượng lân cận tự động điều chỉnh theo từng vị trí dự đoán.
+Dù sử dụng toàn bộ $n$ điểm dữ liệu, số điểm đóng góp hiệu quả chỉ xấp xỉ $\ln(n)$. Như vậy nó hoạt động giống như một [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] K-Nearest Neighbors với **trọng số thích ứng** — số lượng lân cận tự động điều chỉnh theo từng vị trí dự đoán.
 
 ### Phân bố trọng số
 Trọng số tuân theo phân bố lũy thừa với đuôi $w^{-2}$, một đặc tính phổ quát được chứng minh bằng mô phỏng số.

@@ -12,13 +12,13 @@ tags:
 - type/concept
 - domain/ml
 type: concept
-updated: 2026-06-22
+updated: '2026-07-23'
 ---
 
 # Community structure
 
 Trong mạng phức hợp, **community structure** là khi các node gom được thành **cụm**: dày liên kết
-bên trong, thưa giữa các cụm (cho phép cụm chồng lấn). **Community detection** = thuật toán tìm các
+bên trong, thưa giữa các cụm (cho phép cụm chồng lấn). **Community detection** = [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] tìm các
 cụm đó dựa trên nguyên tắc: hai node cùng cộng đồng thì dễ có cạnh hơn.
 
 ## Vai trò trong dự án

@@ -32,7 +32,7 @@ Các công cụ giúp chuyển đổi web, PDF, tài liệu thành định dạn
 
 ### 3. IDE & Viewers (Trình xem và chỉnh sửa)
 Nơi con người tương tác với wiki:
-- **[[Obsidian (software)|Obsidian]]:** Tiêu chuẩn vàng cho markdown local, hỗ trợ graph view. Kèm các plugin như Obsidian Copilot, Smart Connections, Dataview.
+- **[[Obsidian (software)|Obsidian]]:** Tiêu chuẩn vàng cho markdown local, hỗ trợ graph view. Kèm các plugin như [[Obsidian (software)|Obsidian]] Copilot, Smart Connections, Dataview.
 - **Các lựa chọn khác:** Logseq, Notion, Foam/Dendron (VS Code), SiYuan.
 
 ### 4. LLM Agents & Frameworks (Đại diện AI)

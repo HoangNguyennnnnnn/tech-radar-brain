@@ -6,12 +6,12 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Credit Assignment in Generative AI
 
-**Credit Assignment in Generative AI** (Ghi nhận đóng góp trong AI Tạo sinh) là vấn đề pháp lý-đạo đức then chốt: **làm thế nào để xác định rằng đầu ra của một hệ thống AI tạo sinh (đoạn văn, hình ảnh, âm nhạc…) được lấy từ nguồn dữ liệu huấn luyện nào, và nên trả công (hoặc ghi công) cho ai?** [1][2][3]
+**Credit Assignment in [[Công nghệ Tạo sinh|Generative AI]]** (Ghi nhận đóng góp trong [[Công nghệ Tạo sinh|AI Tạo sinh]]) là vấn đề pháp lý-đạo đức then chốt: **làm thế nào để xác định rằng đầu ra của một hệ thống AI tạo sinh (đoạn văn, hình ảnh, âm nhạc…) được lấy từ nguồn dữ liệu huấn luyện nào, và nên trả công (hoặc ghi công) cho ai?** [1][2][3]
 
 ## Vấn đề cốt lõi
 Khi mạng nơ-ron (ANN) huấn luyện trên hàng tỷ đoạn văn, mối quan hệ giữa dữ liệu gốc và đầu ra bị che khuất qua các tầng phi tuyến phức tạp. Điều này tạo ra [4][5]:

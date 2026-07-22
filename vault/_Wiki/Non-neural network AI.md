@@ -6,11 +6,11 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Non-neural network AI
-**Non-neural network AI** (Trí tuệ nhân tạo không dùng mạng nơ-ron) bao gồm các thuật toán và kỹ thuật phân tích, dự đoán, và giải quyết vấn đề mà không sử dụng cấu trúc mạng nơ-ron. 
+**Non-neural network AI** (Trí tuệ nhân tạo không dùng mạng nơ-ron) bao gồm các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] và kỹ thuật phân tích, dự đoán, và giải quyết vấn đề mà không sử dụng cấu trúc mạng nơ-ron. 
 
 ## Các phương pháp chính:
 - **[[Traditional Machine Learning]] Algorithms**: Cây quyết định (Decision Trees), Rừng ngẫu nhiên (Random Forests), Máy học vector hỗ trợ (Support Vector Machines). Dựa trên phân tích thống kê và mô hình toán học.

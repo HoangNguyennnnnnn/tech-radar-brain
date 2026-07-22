@@ -5,7 +5,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-22'
+updated: '2026-07-23'
 ---
 
 # Wiki Compiler Implementations (Insight)
@@ -16,7 +16,7 @@ Dựa trên ý tưởng gốc về [[LLM Wiki Pattern by Andrej Karpathy]] và k
 
 1. **[[LLM Wiki App (nashsu)]] - Hướng tới Người dùng Cuối (GUI & Khám phá)**
    - **Đặc trưng:** Là ứng dụng Desktop hoàn chỉnh với giao diện 3 cột.
-   - **Thế mạnh:** Tích hợp [[Knowledge Graph]] với thuật toán Louvain để gộp cụm, hỗ trợ *Deep Research* kết hợp công cụ tìm kiếm web, và *Vector [[Semantic Search]]* bằng LanceDB.
+   - **Thế mạnh:** Tích hợp [[Knowledge Graph]] với [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] Louvain để gộp cụm, hỗ trợ *Deep Research* kết hợp công cụ tìm kiếm web, và *Vector [[Semantic Search]]* bằng LanceDB.
    - **Phù hợp cho:** Người dùng phổ thông cần một giao diện trực quan và khả năng mở rộng tìm kiếm tri thức tự động.
 
 2. **[[LLM Wiki App (lucasastorian)]] - Hướng tới Tự trị (Autonomous Maintenance)**

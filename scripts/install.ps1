@@ -11,9 +11,14 @@ Write-Host "----------------------------------------`n"
 # 1. Đảm bảo uv (trình chạy Python nhẹ)
 if (-not (Get-Command uv -ErrorAction SilentlyContinue)) {
     Write-Host "→ Cài uv..." -ForegroundColor Yellow
+    # Thử winget; fallback script astral khi winget VẮNG (throw) HOẶC CÀI LỖI ($LASTEXITCODE≠0).
+    # (native exit ≠ 0 KHÔNG throw trong PowerShell → phải kiểm $LASTEXITCODE, không chỉ try/catch.)
+    $uvInstalled = $false
     try {
         winget install --id astral-sh.uv -e --accept-package-agreements --accept-source-agreements
-    } catch {
+        if ($LASTEXITCODE -eq 0) { $uvInstalled = $true }
+    } catch {}
+    if (-not $uvInstalled) {
         Invoke-RestMethod https://astral.sh/uv/install.ps1 | Invoke-Expression
     }
     # Nạp lại PATH để thấy uv vừa cài trong phiên hiện tại

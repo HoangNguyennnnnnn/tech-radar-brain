@@ -45,7 +45,6 @@ MAX_RETRY = 40   # mạng bị cắt liên tục → cần NHIỀU lần resume
 
 def main() -> None:
     from huggingface_hub import hf_hub_download
-    from huggingface_hub.utils import HfHubHTTPError
 
     print(f"Tải {REPO} → {CACHE}")
     for fname in FILES:
@@ -60,7 +59,7 @@ def main() -> None:
                 size = Path(p).stat().st_size
                 print(f"  ✓ {fname}  ({size/1e6:.1f} MB)")
                 break
-            except (HfHubHTTPError, OSError, Exception) as e:  # noqa: BLE001
+            except Exception as e:  # noqa: BLE001 — mọi lỗi mạng/IO → resume ở lần sau
                 wait = min(2 ** attempt, 30)
                 print(f"  … {fname} lần {attempt}/{MAX_RETRY} lỗi {type(e).__name__}; chờ {wait}s")
                 if attempt == MAX_RETRY:

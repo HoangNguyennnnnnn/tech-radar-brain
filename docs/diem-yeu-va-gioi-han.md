@@ -16,7 +16,7 @@
 | 7 | Multi-hop tốn 1 LLM/bước (sufficiency); thiếu LLM → mù | 🟡 thấp | patience/budget chặn; **bandit chọn trang relevance×diversity+UCB (arXiv 2510.18633)**; ✅ đã vá stop-early: LLM trả rác → coi CHƯA đủ (on_parse_fail=1), không dừng traverse sớm |
 | 8 | Provenance: LLM compile/answer, không GUARANTEE grounded | 🟠 vừa | WiCER verify + trích [[nguồn]] + cờ unverified |
 | 9 | Hạ tầng: MCP từng fragile; single-user, không khoá ghi | 🟡 thấp | đã fix JSON-RPC; log.md union khi merge |
-| 10 | Bảo mật: `is_sensitive_note` là heuristic từ khoá/path | 🟡 thấp | thư mục `secret/` + task=privacy (Ollama local); ✅ đã thêm **quét nội dung** (private key/API token/`key: <giá-trị>`, precision-first — 0 oan trên 89 trang vault) → bắt cả note QUÊN gắn nhãn |
+| 10 | Bảo mật: `is_sensitive_note` là heuristic từ khoá/path | 🟡 thấp | thư mục `secret/` + task=privacy (Ollama local); ✅ **quét nội dung** (private key/API token/`key: <giá-trị>`) + ✅ **PII số thẻ** (Luhn+tiền tố+hình-dạng, 0 oan trên 89+4283 note) → bắt cả note QUÊN gắn nhãn. Còn PII mềm ĐT/CMND (không checksum → dễ oan) |
 
 ---
 
@@ -52,7 +52,8 @@
 - MCP từng timeout (đã fix JSON-RPC binary readline + protocolVersion). **Single-user**: không khoá ghi → 2 agent sửa cùng trang có thể đua; `log.md` từng **conflict khi git merge** (đã xử lý bằng union). "Agent-native" multi-hop **phụ thuộc client chịu traverse** — client thụ động sẽ không đi nhiều hop.
 
 ### 10. Bảo mật
-- `is_sensitive_note` dùng 3 tầng: (1) path (`secret/`…), (2) frontmatter, (3) ✅ **quét nội dung** (`_has_secret_content`: private key block, API token nhà cung cấp — Google/OpenAI/GitHub/AWS/Slack, hoặc gán `password|api_key|token: <giá-trị ≥12 ký tự>`). Precision-first: 0 oan trên 89 trang vault thật, bắt được note QUÊN gắn nhãn. *Chưa phủ:* PII mềm (số ĐT/CMND/thẻ) vì dễ oan — vẫn dựa nhãn tay cho loại đó.
+- `is_sensitive_note` dùng 3 tầng: (1) path (`secret/`…), (2) frontmatter, (3) ✅ **quét nội dung** (`_has_secret_content`: private key block, API token nhà cung cấp — Google/OpenAI/GitHub/AWS/Slack, hoặc gán `password|api_key|token: <giá-trị ≥12 ký tự>`). Precision-first: 0 oan trên 89 trang vault thật, bắt được note QUÊN gắn nhãn.
+- ✅ **2026-07-22: thêm PII số thẻ** (`_has_card_number`): CHỈ báo khi (a) hình dạng thẻ THẬT — 13–19 chữ số liền hoặc nhóm 4-4-4-4, (b) khớp tiền tố Visa/MC/Amex/Discover/JCB/UnionPay, (c) qua **Luhn checksum**, (d) không dính chữ/định-danh (biên `\w`/`.`). Precision-first, **0 oan đo trên vault chính (89) + radar-vault (4283 note)** — đã loại 2 ca oan thật lúc phát triển (DOI Nature trong URL, mảng số 3-số/nhóm). *Chưa phủ:* PII mềm số ĐT/CMND vì dễ oan (không có checksum như thẻ) — vẫn dựa nhãn tay.
 
 ---
 

@@ -109,9 +109,43 @@ _SECRET_PATTERNS = [
 ]
 
 
+# PII số thẻ tín dụng/ghi nợ (khoảng trống đã ghi ở diem-yeu §10). Ứng viên = 13–19 chữ số nhóm
+# tùy chọn bằng cách/gạch; CHỈ báo khi khớp TIỀN TỐ thẻ thật + qua Luhn checksum → gần 0 oan (số
+# ngẫu nhiên qua cả prefix lẫn Luhn cực hiếm; hash/ID trong vault thường có chữ nên không lọt).
+# CHỈ nhận 2 hình dạng thẻ THẬT: 13–19 chữ số LIỀN, hoặc nhóm 4-4-4-4 (space/gạch). KHÔNG nhận
+# dãy số cách-nhau tùy ý (mảng dữ liệu 3-số/nhóm) — đó là nguồn oan trên KB lớn. biên (?<![\w.])
+# chặn dãy DÍNH chữ/định-danh (DOI 'd41586-023-…', ID trong URL). → 0 oan đo trên vault + radar.
+_CARD_CANDIDATE = re.compile(
+    r"(?<![\w.])(?:\d{13,19}|\d{4}[ -]\d{4}[ -]\d{4}[ -]\d{4})(?![\w.])"
+)
+# tiền tố thẻ thật: Visa/Mastercard/Amex/Discover/JCB/UnionPay
+_CARD_PREFIX = re.compile(r"(?:4|5[1-5]|3[47]|6011|65|35\d\d|62)")
+
+
+def _luhn_ok(num: str) -> bool:
+    """Luhn checksum (mod-10) — chuẩn xác thực số thẻ. `num` = chuỗi CHỈ chữ số."""
+    total, alt = 0, False
+    for ch in reversed(num):
+        d = ord(ch) - 48
+        if alt:
+            d = d * 2 - 9 if d * 2 > 9 else d * 2
+        total += d
+        alt = not alt
+    return total % 10 == 0
+
+
+def _has_card_number(text: str) -> bool:
+    """True nếu text chứa số thẻ HỢP LỆ (tiền tố thẻ thật + Luhn) — precision-first, ít oan."""
+    for m in _CARD_CANDIDATE.finditer(text):
+        digits = m.group().replace(" ", "").replace("-", "")
+        if 13 <= len(digits) <= 19 and _CARD_PREFIX.match(digits) and _luhn_ok(digits):
+            return True
+    return False
+
+
 def _has_secret_content(text: str) -> bool:
-    """True nếu text chứa secret/khoá NHẬN DIỆN CHẮC (precision-first, xem `_SECRET_PATTERNS`)."""
-    return any(p.search(text) for p in _SECRET_PATTERNS)
+    """text chứa secret/khoá/PII-thẻ NHẬN DIỆN CHẮC (precision-first, xem `_SECRET_PATTERNS`)."""
+    return any(p.search(text) for p in _SECRET_PATTERNS) or _has_card_number(text)
 
 
 def is_sensitive_note(note: Note) -> bool:

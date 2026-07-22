@@ -26,7 +26,7 @@ Mã nguồn mở thu thập thông tin công khai từ 7 nền tảng TQ: Xiaoho
 - Tài khoản: đăng nhập QR/điện thoại, cache phiên; bản Pro có multi-account pool + IP proxy pool.
 - Lưu trữ: CSV / JSON / JSONL / Excel / SQLite / MySQL.
 - **WebUI (FastAPI, cổng 8080)**: cấu hình tham số, log thời gian thực, xem trước dữ liệu — không cần CLI.
-- Bản Pro: tích hợp **AI Agent** (OpenClaw/Claude Code/Cursor) để tự động điều phối crawl.
+- Bản Pro: tích hợp **[[AI Agent]]** (OpenClaw/Claude Code/Cursor) để tự động điều phối crawl.
 
 ## Tech stack
 Python 3.11+ · **uv** (khuyến nghị) · **Playwright** · Node.js ≥16 (ký cho Douyin/Zhihu) · **FastAPI + Uvicorn** (WebUI) · async.
@@ -44,7 +44,7 @@ Lấy phần crawl-engineering **hợp pháp + chạy được trên GitHub Acti
 - **Retry + backoff** trong `capture._fetch_url`: thử lại lỗi TẠM (timeout/5xx/429) có lùi dần + jitter; KHÔNG retry lỗi vĩnh viễn (403/404) — bền bỉ hơn, đỡ phiền server.
 - **Tải feed song song** (`radar.crawl --concurrency 5`): mỗi feed 1 domain → nhanh mà vẫn lịch sự; feed lỗi không chặn feed khác.
 - **Giãn cách lịch sự khi enrich** (`radar.enrich --sleep 0.5`): nghỉ ngẫu nhiên giữa các lần fetch (đúng tinh thần `CRAWLER_MAX_SLEEP_SEC=2`, `MAX_CONCURRENCY_NUM=1` của họ) → giảm bị rate-limit/chặn.
-- **Word-cloud bản chữ → phân tích ĐỊNH LƯỢNG** (`radar.term_trends` / `sb radar terms`): học từ tính năng phân tích DUY NHẤT của họ (comment word cloud / 词云). Đếm tần suất từ khoá + cụm-2-từ trong tiêu đề tin → thấy nhanh thuật ngữ/sản phẩm đang nổi (vd Reasoning, Agents, multimodal), nhúng vào 'Bảng tin nổi cộm' để bổ trợ tổng hợp ĐỊNH TÍNH của [[Large Language Model|LLM]]. **Lưu ý**: MediaCrawler chỉ là công cụ THU THẬP — phần phân tích của họ rất mỏng; hệ mình đã làm nhiều hơn (LLM 2 lớp, decay, hybrid search, dreaming).
+- **Word-cloud bản chữ → phân tích ĐỊNH LƯỢNG** (`radar.term_trends` / `sb radar terms`): học từ tính năng phân tích DUY NHẤT của họ (comment word cloud / 词云). Đếm tần suất từ khoá + cụm-2-từ trong tiêu đề tin → thấy nhanh thuật ngữ/sản phẩm đang nổi (vd Reasoning, Agents, multimodal), nhúng vào 'Bảng tin nổi cộm' để bổ trợ tổng hợp ĐỊNH TÍNH của [[Large Language Model|LLM]]. **Lưu ý**: MediaCrawler chỉ là công cụ THU THẬP — phần phân tích của họ rất mỏng; hệ mình đã làm nhiều hơn (LLM 2 lớp, decay, [[Thuật toán — Hybrid Search|hybrid search]], dreaming).
 
 Chưa làm (cân nhắc sau): headless Playwright fallback cho trang 403/JS nặng (thêm `--extra browser` + bước `playwright install` trong Action — nặng CI, hiệu quả không chắc với anti-bot); WebUI dashboard; agent tự chọn từ khoá crawl bù khoảng trống.
 

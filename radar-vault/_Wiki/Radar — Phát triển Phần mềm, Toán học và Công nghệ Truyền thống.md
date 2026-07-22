@@ -1,6 +1,5 @@
 ---
 aliases:
-- Java
 - NextBSD
 - LG Monitors
 - ITGPT

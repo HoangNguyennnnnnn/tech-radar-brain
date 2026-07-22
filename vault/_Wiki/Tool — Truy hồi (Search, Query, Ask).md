@@ -23,7 +23,7 @@ cosine (nghĩa)  : _page_vectors() (cache .embcache.json, chỉ embed trang mớ
 chuẩn hoá min-max từng vế → trộn 0.5/0.5 → top-k
 fallback: model lỗi/offline → BM25-only (không sập)
 ```
-> Vì sao đủ: ở quy mô vừa (vài trăm–nghìn trang), BM25+[[Cosine similarity|cosine]] cho recall tốt mà **0 Neo4j, 0 vector DB**.
+> Vì sao đủ: ở quy mô vừa (vài trăm–nghìn trang), [[Thuật toán — BM25|BM25]]+[[Cosine similarity|cosine]] cho recall tốt mà **0 Neo4j, 0 [[Vector Database|vector DB]]**.
 
 ## 2. Query (`query_context`) — index-first
 1. Đọc `index.md`, khớp từ khoá với dòng catalog (mỗi dòng "- wikilink — summary") → ưu tiên.

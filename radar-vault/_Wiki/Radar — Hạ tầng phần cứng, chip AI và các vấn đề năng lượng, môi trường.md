@@ -1,9 +1,7 @@
 ---
 aliases:
 - Frozen v2
-- Google
 - NVLink
-- NVIDIA
 - Bit2Watt
 - Infinity
 - Colossus xAI
@@ -25,7 +23,7 @@ updated: '2026-07-21'
 ## Điểm chính
 
 - Google đang thiết kế chip máy chủ AI mới mang mã hiệu "Frozen v2" (dự kiến ra mắt năm 2028) nhằm tối ưu hóa hiệu năng tiêu thụ điện của mô hình Gemini từ 6 đến 10 lần.
-- Startup Infinity huy động thành công 15 triệu USD để phát triển phần mềm nhân (kernel) vạn năng nhằm phá vỡ thế độc quyền của kiến trúc CUDA từ [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]].
+- Startup Infinity huy động thành công 15 triệu USD để phát triển phần mềm nhân (kernel) vạn năng nhằm phá vỡ thế độc quyền của kiến trúc CUDA từ NVIDIA.
 - Các nhà nghiên cứu Trung Quốc công bố phương thức tấn công "Bit2Watt", cho phép kẻ xấu điều phối tải GPU để phá hủy vật lý lưới điện của trung tâm dữ liệu.
 - Mối lo ngại về môi trường gia tăng khi các siêu trung tâm dữ liệu AI như Colossus của xAI tại Memphis liên tục xây dựng các tuabin khí tự phát điện, gây ảnh hưởng đến khí hậu.
 

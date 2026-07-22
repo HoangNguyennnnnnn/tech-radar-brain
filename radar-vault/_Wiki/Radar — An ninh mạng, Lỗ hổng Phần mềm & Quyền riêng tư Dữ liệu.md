@@ -1,7 +1,5 @@
 ---
-aliases:
-- Lỗ hổng Phần mềm
-- Quyền riêng tư Dữ liệu
+aliases: []
 source_count: 32
 status: draft
 tags:

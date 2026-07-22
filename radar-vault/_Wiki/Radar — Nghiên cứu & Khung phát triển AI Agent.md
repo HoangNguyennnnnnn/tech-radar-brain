@@ -23,7 +23,7 @@ updated: '2026-07-22'
 
 ## Điểm chính
 
-- Giới thiệu agrepl, khung CLI mã nguồn mở viết bằng Go giúp tái hiện chính xác (deterministic replay) các phiên chạy của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]] thông qua proxy MITM.
+- Giới thiệu agrepl, khung CLI mã nguồn mở viết bằng Go giúp tái hiện chính xác (deterministic replay) các phiên chạy của AI Agent thông qua proxy MITM.
 - PhysAgent cải thiện chất lượng video vật lý thông qua cơ chế phản hồi, kiểm định và sửa lỗi chương trình mô phỏng.
 - AgentBrew đề xuất phương pháp chưng cất tri thức (knowledge brewing) từ mô hình giáo viên mạnh sang bộ nhớ ngoài của agent học sinh yếu mà không cần cập nhật trọng số.
 - JIT-Memory giúp robot tự hành chủ động phát hiện và xử lý các mối nguy hiểm động mà không làm gián đoạn tiến trình công việc.

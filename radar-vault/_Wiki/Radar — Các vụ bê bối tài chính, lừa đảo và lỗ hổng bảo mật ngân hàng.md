@@ -1,8 +1,5 @@
 ---
-aliases:
-- Các vụ bê bối tài chính
-- lừa đảo
-- lỗ hổng bảo mật ngân hàng
+aliases: []
 source_count: 3
 status: draft
 tags:
@@ -21,7 +18,7 @@ updated: '2026-07-07'
 ## Điểm chính
 
 - EY Australia sa thải hai nhân viên vì tự ý truy cập trái phép thông tin tài khoản ngân hàng của Thủ tướng Úc Anthony Albanese tại Commonwealth Bank.
-- Lỗ hổng bảo mật tại các ngân hàng không bắt buộc xác thực đa yếu tố (MFA) tạo điều kiện cho [[Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI|tội phạm mạng]] chiếm đoạt hàng chục nghìn USD thông qua thao túng tài khoản Gmail và bộ lọc thư rác.
+- Lỗ hổng bảo mật tại các ngân hàng không bắt buộc xác thực đa yếu tố (MFA) tạo điều kiện cho tội phạm mạng chiếm đoạt hàng chục nghìn USD thông qua thao túng tài khoản Gmail và bộ lọc thư rác.
 - Nghiên cứu từ Đại học TU Dresden chỉ ra giao thức xác thực từ xa (remote attestation) - xương sống của công nghệ điện toán bảo mật (confidential computing) - có lỗi kiến trúc nghiêm trọng làm mất đi tính năng bảo vệ chủ quyền dữ liệu.
 
 ## Chi tiết

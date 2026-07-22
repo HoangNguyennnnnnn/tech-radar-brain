@@ -1,7 +1,5 @@
 ---
-aliases:
-- Công nghệ Lái xe Tự động
-- Hệ thống VLA
+aliases: []
 source_count: 9
 status: draft
 tags:

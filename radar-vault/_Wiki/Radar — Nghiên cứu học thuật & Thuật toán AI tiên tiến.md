@@ -1,7 +1,5 @@
 ---
-aliases:
-- Nghiên cứu học thuật
-- Thuật toán AI tiên tiến
+aliases: []
 source_count: 15
 status: draft
 tags:
@@ -20,7 +18,7 @@ updated: '2026-07-11'
 ## Điểm chính
 
 - Phương pháp SEMQ đề xuất tách biệt ngữ nghĩa khỏi cách biểu diễn vector để giảm dung lượng lưu trữ của mô hình AI mà không cần lượng tử hóa truyền thống.
-- Nghiên cứu HyphaeDB giới thiệu cơ sở hạ tầng bộ nhớ gốc cho [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]], biến cấu trúc đồ thị HNSW thành mạng lưới giao tiếp đa tác nhân.
+- Nghiên cứu HyphaeDB giới thiệu cơ sở hạ tầng bộ nhớ gốc cho tác nhân AI, biến cấu trúc đồ thị HNSW thành mạng lưới giao tiếp đa tác nhân.
 - Thuật toán CLSR cho phép các tác nhân LLM tự phát triển ngôn ngữ ký hiệu tượng trưng riêng, giảm lượng token tiêu thụ từ 3 đến 6 lần so với Chain-of-Thought thông thường.
 - Các nghiên cứu nổi bật khác bao gồm: Meshtryoshka (dựng hình 3D cảnh quy mô lớn), BREIT (tái tạo hình ảnh đột quỵ não 3D), và dFNO-bar.
 

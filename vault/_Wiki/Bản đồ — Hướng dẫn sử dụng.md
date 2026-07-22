@@ -1,7 +1,9 @@
 ---
-type: moc
-tags: [type/moc, domain/pkm]
 status: evergreen
+tags:
+- type/moc
+- domain/pkm
+type: moc
 updated: 2026-06-21
 ---
 
@@ -15,7 +17,7 @@ updated: 2026-06-21
 - [[Hướng dẫn — Lệnh & MCP tools]] — tra cứu lệnh `sb` + MCP tools.
 
 ## Nền tảng & kiến trúc
-- [[Tong-quan-ve-MCP-Second-Brain]] — cách AI agent nối vào não qua MCP.
+- [[Tong-quan-ve-MCP-Second-Brain]] — cách [[AI Agent]] nối vào não qua MCP.
 - [[Bản đồ — Kiến trúc kỹ thuật]] — bản thiết kế tổng thể (toàn bộ tool).
 - [[Nightly Dreaming (LLM Wiki)]] — cơ chế tự khám phá liên kết.
 

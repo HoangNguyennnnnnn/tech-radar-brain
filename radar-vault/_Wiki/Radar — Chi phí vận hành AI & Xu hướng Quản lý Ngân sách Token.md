@@ -1,10 +1,17 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["Chi phí vận hành AI", "Xu hướng Quản lý Ngân sách Token", "Chi phí vận hành AI (Tokenomics)", "Giải pháp AI PC", "AI PC"]
-updated: 2026-07-22
-status: draft
+aliases:
+- Chi phí vận hành AI (Tokenomics)
+- Giải pháp AI PC
+- AI PC
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-07-22
 ---
 
 # Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Tối ưu hóa Hệ thống
-- Học tăng cường (Reinforcement Learning)
+aliases: []
 source_count: 7
 status: draft
 tags:

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Xu hướng tài chính
-- triết lý tích hợp AI tại doanh nghiệp
+aliases: []
 source_count: 5
 status: draft
 tags:
@@ -19,7 +17,7 @@ updated: '2026-07-17'
 
 ## Điểm chính
 
-- Khảo sát của KPMG cho thấy 29% lãnh đạo doanh nghiệp gặp khó khăn trong việc kiểm soát [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token|chi phí vận hành AI]] do các hãng chuyển sang mô hình tính phí theo mức sử dụng (usage-based pricing).
+- Khảo sát của KPMG cho thấy 29% lãnh đạo doanh nghiệp gặp khó khăn trong việc kiểm soát chi phí vận hành AI do các hãng chuyển sang mô hình tính phí theo mức sử dụng (usage-based pricing).
 - Gần một nửa số tổ chức được khảo sát đã phải tạm hoãn hoặc điều chỉnh lộ trình triển khai AI khi chi phí vượt quá giá trị mang lại.
 - Startup AI Pháp Mistral AI đạt mức tăng trưởng doanh thu vượt bậc với doanh thu định kỳ hàng năm (ARR) vượt 400 triệu USD và đang đàm phán gọi vốn 3,5 tỷ USD ở mức định giá 23,15 tỷ USD.
 - Midjourney yêu cầu tòa án buộc các hãng phim Hollywood (Disney, Universal, Warner Bros.) tiết lộ cách họ sử dụng AI nội bộ để phục vụ cho lập luận "sử dụng hợp lý" (fair use) trong vụ kiện bản quyền.

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Hạ tầng đám mây
-- Thách thức về năng lượng
+aliases: []
 source_count: 5
 status: draft
 tags:

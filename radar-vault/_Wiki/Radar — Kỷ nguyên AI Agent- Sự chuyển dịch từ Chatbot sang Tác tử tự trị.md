@@ -1,6 +1,5 @@
 ---
-aliases:
-- Kỷ nguyên AI Agent
+aliases: []
 source_count: 21
 status: draft
 tags:
@@ -18,7 +17,7 @@ updated: '2026-07-21'
 
 ## Điểm chính
 
-- **[[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]]**: Công cụ sử dụng công nghệ AI để thay mặt người dùng thực hiện một chuỗi tác vụ phức tạp, vượt ra ngoài các chatbot thông thường.
+- **[[AI Agent]]**: Công cụ sử dụng công nghệ AI để thay mặt người dùng thực hiện một chuỗi tác vụ phức tạp, vượt ra ngoài các chatbot thông thường.
 - **InfoDelphi**: Khung làm việc đa tác nhân giải quyết bất đối xứng thông tin, giảm tương quan lỗi giữa các tác nhân và cải thiện độ chính xác dự báo lên 4–8% trên PolyGym.
 - **Agent4cs**: Hệ thống đa tác nhân giúp tóm tắt các kho mã nguồn phân cấp lớn, tăng độ bao phủ từ khóa lên tới 38% so với các phương pháp prompt truyền thống.
 - **BOUNDARY_SYNC**: Giao thức đo lường sự hội tụ biểu diễn (coupling) giữa các tác nhân LLM khi giao tiếp, phát hiện ra rằng giao tiếp bằng văn bản và hình ảnh gây ra sự đồng nhất hóa (homogenization).

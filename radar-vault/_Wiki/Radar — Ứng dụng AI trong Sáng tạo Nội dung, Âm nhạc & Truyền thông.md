@@ -1,7 +1,5 @@
 ---
-aliases:
-- Ứng dụng AI trong Sáng tạo Nội dung
-- Âm nhạc
+aliases: []
 source_count: 4
 status: draft
 tags:
@@ -19,7 +17,7 @@ updated: '2026-07-15'
 
 ## Điểm chính
 
-- Facebook ra mắt ứng dụng AI đồng hành độc lập dành cho nhà [[Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung|sáng tạo nội dung]], phát triển từ công cụ Creator Studio.
+- Facebook ra mắt ứng dụng AI đồng hành độc lập dành cho nhà sáng tạo nội dung, phát triển từ công cụ Creator Studio.
 - Nền tảng nhạc số Deezer ra mắt tính năng "Remix Lab" cho phép người hâm mộ remix nhạc có bản quyền và trả tiền bản quyền cho nghệ sĩ gốc.
 - Chính phủ Anh đề xuất dự thảo luật yêu cầu các nền tảng mạng xã hội ưu tiên hiển thị các nguồn tin tức "đáng tin cậy" (như BBC, ITV) trước thuật toán AI.
 - Giới thiệu GIVE, khung chỉnh sửa video dựa trên hướng dẫn hình học (geometry-instructed video editing) giúp duy trì tính nhất quán của bóng và phản chiếu.

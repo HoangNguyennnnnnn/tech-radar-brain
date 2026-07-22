@@ -1,7 +1,5 @@
 ---
-aliases:
-- Bảo mật thông tin
-- Quyền riêng tư người dùng
+aliases: []
 source_count: 4
 status: draft
 tags:

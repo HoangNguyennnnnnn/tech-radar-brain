@@ -1,11 +1,19 @@
 ---
 type: moc
-updated: 2026-07-22
+updated: 2026-07-23
 ---
 
 # Index — Catalog wiki
 
-> 441 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 446 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+
+## Concepts
+
+- [[AI Agent]] — AI Agent (Tác nhân AI) là một thực thể phần mềm tự trị được thiết kế để nhận thức môi trườ · coverage: unsourced
+- [[Gaussian Splatting]] — Gaussian Splatting là một kỹ thuật tái tạo 3D mới nổi, cho phép tạo ra các mô hình 3D chất · coverage: unsourced
+- [[Hugging Face]] — Hugging Face là một công ty AI của Mỹ nổi tiếng với nền tảng mã nguồn mở cung cấp các công · coverage: unsourced
+- [[LLM Serving]] — LLM Serving (Phục vụ Mô hình Ngôn ngữ Lớn) là quá trình triển khai và quản lý các mô hình  · coverage: unsourced
+- [[Ransomware]] — Ransomware là một loại phần mềm độc hại (malware) mã hóa dữ liệu trên máy tính hoặc hệ thố · coverage: unsourced
 
 ## Maps
 

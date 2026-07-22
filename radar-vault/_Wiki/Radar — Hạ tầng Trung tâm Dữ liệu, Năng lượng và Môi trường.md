@@ -1,6 +1,5 @@
 ---
-aliases:
-- Hạ tầng Trung tâm Dữ liệu
+aliases: []
 source_count: 4
 status: draft
 tags:

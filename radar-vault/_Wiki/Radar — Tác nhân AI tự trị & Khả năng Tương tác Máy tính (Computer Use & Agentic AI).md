@@ -1,7 +1,5 @@
 ---
-aliases:
-- Tác nhân AI tự trị
-- Agentic AI)
+aliases: []
 source_count: 4
 status: draft
 tags:
@@ -20,9 +18,9 @@ updated: '2026-07-19'
 ## Điểm chính
 
 - Google DeepMind tích hợp trực tiếp tính năng "computer use" (sử dụng máy tính) vào mô hình Gemini 3.5 Flash thông qua Gemini API.
-- Nghiên cứu đề xuất khung học sâu tăng cường (RL) cho các tác nhân sử dụng máy tính (CUA) với cơ chế tự đánh giá bằng mô hình thị giác-ngôn ngữ ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]]).
-- Giới thiệu SAFARI, khung chẩn đoán lỗi cho các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] hoạt động trong chu kỳ dài (long-horizon), giúp vượt qua giới hạn cửa sổ ngữ cảnh.
-- Dự án OpenThoughts-Agent (OT-Agent) công bố quy trình xử lý dữ liệu mở và tập dữ liệu 100K ví dụ để huấn luyện các mô hình [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]].
+- Nghiên cứu đề xuất khung học sâu tăng cường (RL) cho các tác nhân sử dụng máy tính (CUA) với cơ chế tự đánh giá bằng mô hình thị giác-ngôn ngữ (VLM).
+- Giới thiệu SAFARI, khung chẩn đoán lỗi cho các tác nhân AI hoạt động trong chu kỳ dài (long-horizon), giúp vượt qua giới hạn cửa sổ ngữ cảnh.
+- Dự án OpenThoughts-Agent (OT-Agent) công bố quy trình xử lý dữ liệu mở và tập dữ liệu 100K ví dụ để huấn luyện các mô hình tác nhân AI.
 
 ## Chi tiết
 

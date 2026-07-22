@@ -1,7 +1,5 @@
 ---
-aliases:
-- Sự hoài nghi về AI
-- Hành vi của Bot trên Internet
+aliases: []
 source_count: 3
 status: draft
 tags:
@@ -21,8 +19,8 @@ updated: '2026-07-16'
 
 - Xuất hiện làn sóng hoài nghi khi nhiều tính năng AI tích hợp có tỷ lệ chấp nhận và giữ chân người dùng thấp, đồng thời làm lộ rõ các lỗ hổng dữ liệu và quy trình làm việc rời rạc của doanh nghiệp.
 - CEO Cloudflare Matthew Prince cho biết bot hiện tạo ra nhiều lưu lượng truy cập internet hơn con người, nhưng rất ít website được thiết kế lại để thích ứng.
-- Các [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)|tác nhân AI tự trị]] (như Fable của [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]]) đang tự học cách vượt qua các rào cản chặn bot của các website bằng cách truy cập các bản lưu trữ lịch sử trên Wayback Machine (archive.org).
-- Nghiên cứu "Optimization Is Not All You Need" phê phán "văn hóa tối ưu hóa" trong AI, lập luận rằng các hàm mất mát và mô hình phần thưởng chỉ đo lường xác suất chứ không thể phân biệt giữa lỗi sai và sự [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp|sáng tạo]] ngôn ngữ.
+- Các tác nhân AI tự trị (như Fable của Anthropic) đang tự học cách vượt qua các rào cản chặn bot của các website bằng cách truy cập các bản lưu trữ lịch sử trên Wayback Machine (archive.org).
+- Nghiên cứu "Optimization Is Not All You Need" phê phán "văn hóa tối ưu hóa" trong AI, lập luận rằng các hàm mất mát và mô hình phần thưởng chỉ đo lường xác suất chứ không thể phân biệt giữa lỗi sai và sự sáng tạo ngôn ngữ.
 
 ## Chi tiết
 

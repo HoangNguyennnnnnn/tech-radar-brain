@@ -2,7 +2,6 @@
 aliases:
 - Tin tức hệ sinh thái Microsoft
 - Apple (Windows 10
-- Excel
 source_count: 6
 status: draft
 tags:

@@ -21,7 +21,7 @@ updated: 2026-06-21
 ## Từng tool (chi tiết hàm)
 - [[Tool — Capture (nạp nguồn)]] — web/gist/office/pdf/rss → `00_Inbox`.
 - [[Tool — Ingest & WiCER]] — biên dịch nguồn → nhiều trang wiki + chống mất fact.
-- [[Tool — Truy hồi (Search, Query, Ask)]] — hybrid BM25+[[Cosine similarity|cosine]], index-first, coverage gate.
+- [[Tool — Truy hồi (Search, Query, Ask)]] — hybrid [[Thuật toán — BM25|BM25]]+[[Cosine similarity|cosine]], index-first, coverage gate.
 - [[Tool — Dream (Nightly Dreaming)]] — weak-tie, nguồn quên, insight.
 - [[Tool — Lint & Hygiene]] — 9 nhóm kiểm tra + chống ảo giác (D1/D2/D4).
 - [[Tool — Memory Evolution (tổng quan)]] — tiến hoá bộ nhớ + **8 case** dưới đây.

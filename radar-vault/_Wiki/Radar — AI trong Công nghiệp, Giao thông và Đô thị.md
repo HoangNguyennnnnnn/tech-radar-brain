@@ -6,7 +6,6 @@ aliases:
 - BadWAM
 - Pinterest
 - Atari Pong
-- World Models
 source_count: 7
 status: draft
 tags:

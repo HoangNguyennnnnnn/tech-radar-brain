@@ -1,7 +1,5 @@
 ---
-aliases:
-- Lịch sử máy tính
-- hệ điều hành cổ điển
+aliases: []
 source_count: 5
 status: draft
 tags:

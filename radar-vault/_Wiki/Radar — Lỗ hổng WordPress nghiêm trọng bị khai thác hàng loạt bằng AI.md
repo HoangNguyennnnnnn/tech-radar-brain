@@ -1,11 +1,8 @@
 ---
 aliases:
-- WordPress
 - CVE-2026-63030
 - CVE-2026-60137
-- GPT-5.6 Sol Ultra
 - wp2shell
-- RCE
 source_count: 3
 status: draft
 tags:

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Biến động Nhân sự
-- Doanh nghiệp Công nghệ
+aliases: []
 source_count: 7
 status: draft
 tags:
@@ -20,7 +18,7 @@ updated: '2026-07-17'
 ## Điểm chính
 
 - Cựu CEO Infosys, Vishal Sikka, thành lập startup Hang Ten Systems, gọi vốn thành công 32 triệu USD vòng Seed để thay thế dịch vụ IT truyền thống bằng AI.
-- Các nhà nghiên cứu AI hàng đầu của Google (Jonas Adler, Alexander Pritzel, John Jumper) tiếp tục dứt áo ra đi sang các đối thủ [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]] và OpenAI.
+- Các nhà nghiên cứu AI hàng đầu của Google (Jonas Adler, Alexander Pritzel, John Jumper) tiếp tục dứt áo ra đi sang các đối thủ Anthropic và OpenAI.
 - Agility Robotics lên kế hoạch IPO thông qua sáp nhập SPAC với Churchill Capital Corp XI, định giá công ty ở mức 2,5 tỷ USD.
 - Báo cáo của SignalFire chỉ ra kỹ sư phần mềm là nhóm ngành có khả năng phục hồi tuyển dụng tốt nhất năm 2025, trái ngược với lo ngại AI sẽ xóa sổ công việc này.
 - Các phòng thí nghiệm AI lớn (AI labs) đang có xu hướng tuyển dụng thêm các nhà triết học (philosophers).

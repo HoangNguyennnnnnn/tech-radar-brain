@@ -1,0 +1,21 @@
+---
+aliases:
+- Tác nhân AI
+- Agentic AI
+source_count: 0
+sources: []
+status: draft
+tags:
+- type/concept
+- concept-stub
+type: concept
+updated: '2026-07-23'
+---
+
+# AI Agent
+
+AI Agent (Tác nhân AI) là một thực thể phần mềm tự trị được thiết kế để nhận thức môi trường của nó, đưa ra quyết định và thực hiện các hành động nhằm đạt được các mục tiêu cụ thể, thường không cần sự can thiệp trực tiếp của con người. Khác với các chatbot truyền thống, AI Agent sở hữu khả năng lập kế hoạch, ghi nhớ, sử dụng công cụ và tự điều chỉnh.
+
+> 📖 Trang đầy đủ trong **bộ não cá nhân**: [AI Agent](obsidian://open?vault=vault&file=_Wiki/AI%20Agent.md)
+
+*(Stub tự-sinh — khái niệm nổi trong tin radar, nối tới bộ não chính.)*

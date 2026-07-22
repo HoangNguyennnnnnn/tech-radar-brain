@@ -4,7 +4,6 @@ aliases:
 - NVIDIA Vera CPU
 - NVIDIA Rubin
 - DeepSeek-V3
-- Agentic AI
 source_count: 3
 status: draft
 tags:

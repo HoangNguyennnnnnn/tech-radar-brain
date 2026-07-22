@@ -22,7 +22,7 @@ Tìm kiếm **theo nghĩa** thay vì khớp từ khoá (lexical). Hiểu *ý đ�
 cảnh của từ trong tài liệu để trả kết quả liên quan hơn. Hệ hiện đại dùng **vector embedding**
 (qua [[Vector Database]]) — biến từ/câu/tài liệu thành vector số, so khớp theo nghĩa.
 
-Trong dự án này, search wiki là **hybrid**: BM25 (lexical) + [[Cosine similarity|cosine]] (semantic) gộp lại — bắt
+Trong dự án này, search wiki là **hybrid**: [[Thuật toán — BM25|BM25]] (lexical) + [[Cosine similarity|cosine]] (semantic) gộp lại — bắt
 được cả khớp từ khoá lẫn gần nghĩa. Là nền cho `sb wiki query` / [[Retrieval Augmented Generation]].
 
 ## Nguồn

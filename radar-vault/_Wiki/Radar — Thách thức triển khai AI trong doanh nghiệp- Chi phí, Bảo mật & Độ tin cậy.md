@@ -1,6 +1,5 @@
 ---
-aliases:
-- Độ tin cậy
+aliases: []
 source_count: 6
 status: draft
 tags:

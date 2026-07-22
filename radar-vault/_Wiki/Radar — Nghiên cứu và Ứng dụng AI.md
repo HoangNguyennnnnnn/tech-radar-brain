@@ -18,7 +18,7 @@ updated: '2026-07-10'
 
 - GLM 5.2 đạt độ chính xác gần bằng kế toán viên con người trong việc xử lý thuế VAT với chi phí cực thấp.
 - Anthropic ra mắt tính năng "Reflect" để theo dõi thói quen sử dụng AI của người dùng.
-- Nghiên cứu mới về "Agentic Data Environments" nhằm tăng cường an toàn cho các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] tự hành.
+- Nghiên cứu mới về "Agentic Data Environments" nhằm tăng cường an toàn cho các tác nhân AI tự hành.
 - Các mô hình AI mới hỗ trợ phân đoạn cây (Point-M2AE), phát hiện thay đổi trong ảnh vệ tinh (ASFR-Net) và dự báo mật độ nhiên liệu trong phòng chống cháy rừng.
 - Nghiên cứu về khả năng thao túng giá của AI trong thị trường tài chính.
 

@@ -1,6 +1,5 @@
 ---
-aliases:
-- Quản lý AI
+aliases: []
 source_count: 6
 status: draft
 tags:
@@ -18,8 +17,8 @@ updated: '2026-07-21'
 
 ## Điểm chính
 
-- Chính phủ Mỹ siết chặt kiểm soát các mô hình AI tiên tiến ([[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Claude Mythos]] 5, [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|GPT-5.6]]) thông qua lệnh hạn chế xuất khẩu và yêu cầu đánh giá trước khi phát hành.
-- [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]] và OpenAI buộc phải giới hạn quyền truy cập mô hình cho các "đối tác tin cậy" thay vì phát hành rộng rãi.
+- Chính phủ Mỹ siết chặt kiểm soát các mô hình AI tiên tiến (Claude Mythos 5, GPT-5.6) thông qua lệnh hạn chế xuất khẩu và yêu cầu đánh giá trước khi phát hành.
+- Anthropic và OpenAI buộc phải giới hạn quyền truy cập mô hình cho các "đối tác tin cậy" thay vì phát hành rộng rãi.
 - Google đề xuất mô hình quản lý "trung đạo" (FARO) để cân bằng giữa đổi mới và giám sát.
 - Ý điều tra Microsoft về việc tự động nâng cấp gói cước Microsoft 365 kèm AI mà không thông báo rõ ràng.
 

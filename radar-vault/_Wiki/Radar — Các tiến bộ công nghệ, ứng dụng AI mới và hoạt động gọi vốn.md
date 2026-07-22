@@ -2,8 +2,6 @@
 aliases:
 - Colossal Biosciences
 - Model Context Protocol
-- Natural
-- Nativ
 - Project Indigo
 - Scaleway
 source_count: 8

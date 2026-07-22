@@ -1,6 +1,5 @@
 ---
-aliases:
-- Dịch vụ tích hợp
+aliases: []
 source_count: 5
 status: draft
 tags:
@@ -18,7 +17,7 @@ updated: '2026-07-16'
 
 ## Điểm chính
 
-- Microsoft đào tạo đội ngũ bán hàng hạ thấp uy tín của OpenAI, Google và [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]] nhằm quảng bá hệ thống AI "đầu-cuối" tự phát triển có chi phí tối ưu hơn.
+- Microsoft đào tạo đội ngũ bán hàng hạ thấp uy tín của OpenAI, Google và Anthropic nhằm quảng bá hệ thống AI "đầu-cuối" tự phát triển có chi phí tối ưu hơn.
 - Khảo sát của VentureBeat trên 101 doanh nghiệp cho thấy Anthropic Claude dẫn đầu thị phần nền tảng điều phối tác nhân (agent orchestration) với 40%, vượt trội so với Microsoft (18%) và OpenAI (13%).
 - Khoảng cách lớn giữa kỳ vọng và thực tế: 71% doanh nghiệp thừa nhận chỉ có tối đa 25% "tác nhân" đã triển khai là quy trình tự động đa bước thực thụ, phần lớn vẫn là vỏ bọc chatbot (chatbot wrappers).
 - Nền tảng Agentforce của Salesforce gặp khó khăn trong việc thuyết phục khách hàng do dữ liệu doanh nghiệp chưa được chuẩn bị tốt và sản phẩm chưa hoàn thiện.

@@ -1,6 +1,5 @@
 ---
 aliases:
-- Y tế
 - Thiên văn
 source_count: 7
 status: draft

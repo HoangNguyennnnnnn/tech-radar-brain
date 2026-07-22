@@ -1,7 +1,5 @@
 ---
-aliases:
-- Tác nhân Thông minh (Agents)
-- Đánh giá Đa phương thức
+aliases: []
 source_count: 6
 status: draft
 tags:
@@ -20,8 +18,8 @@ updated: '2026-07-13'
 ## Điểm chính
 
 - Giới thiệu MentalHospital - môi trường ảo đánh giá toàn diện năng lực lâm sàng tâm thần của LLM dựa trên 1.193 ca bệnh án điện tử thực tế.
-- AutoPersonas - công cụ vòng lặp đa quy mô thời gian giúp ngăn chặn hiện tượng "tự khóa" (self-locking) và suy thoái hành vi của các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] dài hạn.
-- Nghiên cứu tín hiệu nhận thức (epistemic signals) trong chuỗi suy nghĩ (reasoning chains) của các mô hình ngôn ngữ thị giác ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]]).
+- AutoPersonas - công cụ vòng lặp đa quy mô thời gian giúp ngăn chặn hiện tượng "tự khóa" (self-locking) và suy thoái hành vi của các tác nhân AI dài hạn.
+- Nghiên cứu tín hiệu nhận thức (epistemic signals) trong chuỗi suy nghĩ (reasoning chains) của các mô hình ngôn ngữ thị giác (VLM).
 - OmniFood-Bench - bộ thử nghiệm đánh giá VLM về khả năng suy luận dinh dưỡng và đưa ra lời khuyên sức khỏe an toàn.
 
 ## Chi tiết

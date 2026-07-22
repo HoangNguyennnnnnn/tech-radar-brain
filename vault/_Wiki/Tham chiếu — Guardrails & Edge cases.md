@@ -25,7 +25,7 @@ updated: 2026-06-21
 |---|---|
 | **Windows cp1252** crash khi in tiếng Việt | MCP/CLI ép UTF-8; script đặt `PYTHONIOENCODING=utf-8` |
 | **Tên file Windows** bất hợp lệ | `safe_title()` thay `<>:"/\|?*` → `-`, chặn tên reserved (CON, PRN, NUL…) |
-| **Embedding model thiếu/offline** | Mọi nơi dùng embed bọc `try/except` → degrade BM25-only / `[]`, không sập |
+| **Embedding model thiếu/offline** | Mọi nơi dùng embed bọc `try/except` → degrade [[Thuật toán — BM25|BM25]]-only / `[]`, không sập |
 | **MCP notification** (không có `id`) | Trả `None` (không phải lỗi) — trước đây sập làm "tools/list: EOF" |
 | **Frontmatter LLM tự thêm** | `_strip_leading_frontmatter()` gỡ `---...---` thừa |
 | **Ingest lại nguồn không đổi** | Ledger hash → `skipped` (tiết kiệm token) |

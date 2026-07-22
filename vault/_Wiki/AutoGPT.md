@@ -11,7 +11,7 @@ updated: '2026-06-21'
 
 # AutoGPT (Platform)
 
-**AutoGPT** (bởi Significant-Gravitas) là một trong những nền tảng AI Agent tự trị (Autonomous Agent) nổi tiếng nhất thế giới. Từ một dự án mã nguồn mở chạy bằng dòng lệnh vào đầu năm 2023, nó đã tiến hóa thành một **Nền tảng xây dựng Agent (AutoGPT Platform)** hoàn chỉnh với giao diện trực quan (UI).
+**AutoGPT** (bởi Significant-Gravitas) là một trong những nền tảng [[AI Agent]] tự trị (Autonomous Agent) nổi tiếng nhất thế giới. Từ một dự án mã nguồn mở chạy bằng dòng lệnh vào đầu năm 2023, nó đã tiến hóa thành một **Nền tảng xây dựng Agent (AutoGPT Platform)** hoàn chỉnh với giao diện trực quan (UI).
 
 ## Các thành phần chính của AutoGPT 2026
 1. **AutoGPT Frontend (Agent Builder):** Một giao diện kéo thả (low-code/no-code) cho phép bạn thiết kế các luồng tự động hóa (workflows) bằng cách nối các khối block lại với nhau (ví dụ: khối đọc Reddit -> khối tạo Video -> khối đăng bài).

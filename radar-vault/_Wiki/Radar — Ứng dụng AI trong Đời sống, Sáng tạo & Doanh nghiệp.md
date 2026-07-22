@@ -1,7 +1,5 @@
 ---
-aliases:
-- Ứng dụng AI trong Đời sống
-- Sáng tạo
+aliases: []
 source_count: 8
 status: draft
 tags:

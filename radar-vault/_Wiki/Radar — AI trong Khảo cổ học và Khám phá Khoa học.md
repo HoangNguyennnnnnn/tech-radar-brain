@@ -1,7 +1,5 @@
 ---
-aliases:
-- AI trong Khảo cổ học
-- Khám phá Khoa học
+aliases: []
 source_count: 2
 status: draft
 tags:

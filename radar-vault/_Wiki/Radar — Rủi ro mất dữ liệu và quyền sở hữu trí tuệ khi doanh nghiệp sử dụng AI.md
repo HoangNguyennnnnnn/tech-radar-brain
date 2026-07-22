@@ -1,6 +1,5 @@
 ---
-aliases:
-- Rủi ro mất dữ liệu
+aliases: []
 source_count: 4
 status: draft
 tags:
@@ -18,8 +17,8 @@ updated: '2026-07-19'
 
 ## Điểm chính
 
-- CEO Microsoft Satya Nadella cảnh báo các doanh nghiệp đang phải "trả tiền hai lần" khi sử dụng các mô hình AI độc quyền: một lần bằng tiền mặt và một lần bằng dữ liệu [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] nhạy cảm.
-- Hiện tượng "nghịch lý thông tin đảo ngược" khiến các nhà phát triển mô hình AI (như OpenAI, [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]]) ngày càng hiểu rõ về khách hàng doanh nghiệp, trong khi khách hàng không biết AI học được gì từ họ.
+- CEO Microsoft Satya Nadella cảnh báo các doanh nghiệp đang phải "trả tiền hai lần" khi sử dụng các mô hình AI độc quyền: một lần bằng tiền mặt và một lần bằng dữ liệu kinh doanh nhạy cảm.
+- Hiện tượng "nghịch lý thông tin đảo ngược" khiến các nhà phát triển mô hình AI (như OpenAI, Anthropic) ngày càng hiểu rõ về khách hàng doanh nghiệp, trong khi khách hàng không biết AI học được gì từ họ.
 - Ứng dụng Samsung Health gây tranh cãi khi yêu cầu người dùng đồng ý cho phép sử dụng dữ liệu để huấn luyện AI, nếu không sẽ đối mặt với nguy cơ bị xóa dữ liệu.
 - Xu hướng chuyển dịch sang hạ tầng AI riêng tư (Private Cloud) để bảo vệ dữ liệu cốt lõi thay vì phụ thuộc hoàn toàn vào đám mây công cộng.
 

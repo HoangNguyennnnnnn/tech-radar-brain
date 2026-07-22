@@ -1,7 +1,5 @@
 ---
-aliases:
-- đột phá kỹ thuật mới (AI
-- Hệ thống)
+aliases: []
 source_count: 15
 status: draft
 tags:
@@ -19,7 +17,7 @@ updated: '2026-07-16'
 
 ## Điểm chính
 
-- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] giới thiệu các công cụ mới: DeepStream 9.1 hỗ trợ theo dõi 3D đa camera và tập lệnh PTX nhân carryless multiplication trong CUDA 13.3 giúp tăng tốc mật mã học trên GPU.
+- NVIDIA giới thiệu các công cụ mới: DeepStream 9.1 hỗ trợ theo dõi 3D đa camera và tập lệnh PTX nhân carryless multiplication trong CUDA 13.3 giúp tăng tốc mật mã học trên GPU.
 - Dự án thử nghiệm biên dịch thành công toàn bộ trình duyệt Firefox chạy trực tiếp trong WebAssembly (WASM) hiển thị lên thẻ canvas, tiêu tốn hơn 25.000 USD chi phí token để gỡ lỗi.
 - Giới thiệu bộ giải mã "misa77" có tốc độ giải nén nhanh gấp đôi LZ4 trên kiến trúc x86-64 nhờ tối ưu hóa rẽ nhánh, dù tốc độ nén chậm hơn.
 - Debian 12.15 chính thức ra mắt, đánh dấu sự kết thúc hỗ trợ chính thức cho kiến trúc x86 32-bit của hệ điều hành này.

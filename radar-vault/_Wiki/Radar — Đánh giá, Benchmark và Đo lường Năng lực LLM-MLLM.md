@@ -5,9 +5,6 @@ aliases:
 - Project Kaleidoscope
 - Just Keep Prompting
 - ChronoQG
-- MLLM
-- VLM
-- IRT
 - CFM-Bench
 - Kaleidoscope
 source_count: 9

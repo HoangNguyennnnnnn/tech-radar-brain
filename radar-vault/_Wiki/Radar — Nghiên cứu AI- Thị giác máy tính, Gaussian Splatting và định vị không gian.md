@@ -1,7 +1,5 @@
 ---
-aliases:
-- Gaussian Splatting
-- định vị không gian
+aliases: []
 source_count: 10
 status: draft
 tags:

@@ -15,7 +15,7 @@ updated: '2026-06-21'
 
 # Mem0
 
-**Mem0** (arXiv 2504.19413) là kiến trúc **bộ nhớ dài hạn** cho AI agent, tập trung
+**Mem0** (arXiv 2504.19413) là kiến trúc **bộ nhớ dài hạn** cho [[AI Agent]], tập trung
 **trích xuất → hợp nhất → truy hồi** thông tin nổi bật qua nhiều phiên hội thoại.
 
 ## Cơ chế

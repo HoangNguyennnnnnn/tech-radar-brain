@@ -1,8 +1,5 @@
 ---
-aliases:
-- Đầu tư mạo hiểm
-- Định giá doanh nghiệp
-- Sự kiện khởi nghiệp
+aliases: []
 source_count: 5
 status: draft
 tags:

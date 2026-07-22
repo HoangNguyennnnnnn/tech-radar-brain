@@ -1,6 +1,5 @@
 ---
-aliases:
-- Quyền riêng tư dữ liệu
+aliases: []
 source_count: 4
 status: draft
 tags:

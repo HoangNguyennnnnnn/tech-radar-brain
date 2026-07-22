@@ -34,7 +34,7 @@ Công việc nhàm chán nhất của việc giữ một kho kiến thức khôn
 Dựa trên triết lý này, cộng đồng đã phát triển các ứng dụng và kho công cụ để tự động hóa hoàn toàn quy trình:
 - [[LLM Wiki App (nashsu)]]: Ứng dụng Desktop đa nền tảng với giao diện đồ họa 3 cột, Graph View, Vector Search và Chrome Clipper. Nhấn mạnh vào 2-step Ingest và Insights.
 - [[LLM Wiki App (lucasastorian)]]: Phiên bản open-source tập trung mạnh vào **sự duy trì tự động (autonomous maintenance)** qua "Claude Routine" định kỳ và MCP.
-- [[Awesome LLM Knowledge Bases]]: Danh sách tổng hợp tất cả các hệ sinh thái công cụ hỗ trợ xây dựng PKM với LLM (từ trình Parser, Compiler đến RAG và Viewer).
+- [[Awesome LLM Knowledge Bases]]: Danh sách tổng hợp tất cả các hệ sinh thái công cụ hỗ trợ xây dựng [[Personal Knowledge Management|PKM]] với LLM (từ trình Parser, Compiler đến RAG và Viewer).
 - **[[Wiki Compiler]]**: Các trình biên dịch biến tài liệu thô thành Wiki được liên kết chặt chẽ (VD: [[Wiki Compiler App (ussumant)]], [[Wiki Compiler App (atomicstrata)]], [[Wiki Compiler App (zhangpelf)]]). Đặc biệt có cơ chế [[Nightly Dreaming (LLM Wiki)]] tự động sinh tri thức.
 
 ## Liên quan

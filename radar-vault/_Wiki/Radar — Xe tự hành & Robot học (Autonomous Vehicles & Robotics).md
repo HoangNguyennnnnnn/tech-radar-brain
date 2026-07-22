@@ -1,8 +1,5 @@
 ---
-aliases:
-- Xe tự hành
-- Robot học (Autonomous Vehicles
-- Robotics)
+aliases: []
 source_count: 3
 status: draft
 tags:

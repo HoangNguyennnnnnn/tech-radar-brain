@@ -1,7 +1,5 @@
 ---
-aliases:
-- Kiểm soát Pháp lý
-- Phản ứng của Dư luận đối với Meta
+aliases: []
 source_count: 4
 status: draft
 tags:
@@ -21,7 +19,7 @@ updated: '2026-07-15'
 
 - Liên minh Châu Âu (EU) đe dọa phạt Meta vi phạm Đạo luật Dịch vụ Kỹ thuật số (DSA) do các tính năng thiết kế gây nghiện như cuộn vô hạn, tự động phát và thông báo đẩy trên Facebook/Instagram.
 - Meta buộc phải gỡ bỏ tính năng AI "Muse Image" trên Instagram cho phép người dùng chỉnh sửa ảnh từ tài khoản công khai của người khác sau khi vấp phải làn sóng phản đối dữ dội.
-- Cơ quan An toàn Giao thông Đường cao tốc Quốc gia Mỹ (NHTSA) ra chỉ thị nghiêm khắc yêu cầu các xe tự lái ([[Radar — Xe tự hành và Công nghệ Giao thông thông minh|robotaxi]]) không được cản trở lực lượng cứu hộ và cảnh sát.
+- Cơ quan An toàn Giao thông Đường cao tốc Quốc gia Mỹ (NHTSA) ra chỉ thị nghiêm khắc yêu cầu các xe tự lái (robotaxi) không được cản trở lực lượng cứu hộ và cảnh sát.
 - Mối quan hệ đối tác robotaxi giữa Uber và Waymo tại Phoenix chính thức chấm dứt, báo hiệu sự gia tăng căng thẳng cạnh tranh giữa hai bên.
 
 ## Chi tiết

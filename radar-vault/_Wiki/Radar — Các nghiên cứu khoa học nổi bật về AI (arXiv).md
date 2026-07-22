@@ -1,6 +1,5 @@
 ---
 aliases:
-- arXiv
 - SciForge
 - AlphaFold2
 - DiTango

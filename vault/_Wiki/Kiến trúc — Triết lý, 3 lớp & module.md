@@ -45,7 +45,7 @@ updated: 2026-06-21
 | `office.py` | Trích text Office/PDF (xem [[Tool — Capture (nạp nguồn)]]) |
 | `wiki.py` ★ | Lõi: ingest/query/lint/dream/memory-evolution |
 | `cli.py` | Giao diện `sb ...` (Typer/Rich) |
-| `mcp_server.py` | Cầu nối AI agent — 13 MCP tools (xem [[Kiến trúc — Hai chế độ chạy]]) |
+| `mcp_server.py` | Cầu nối [[AI Agent]] — 13 MCP tools (xem [[Kiến trúc — Hai chế độ chạy]]) |
 
 > Quy ước code: dep nặng **import lười** (trong hàm) để base nhẹ; mọi LLM qua `llm.complete()`;
 > embedding qua `embeddings.embed()`; đọc note qua `vault_io`. Pipeline idempotent.

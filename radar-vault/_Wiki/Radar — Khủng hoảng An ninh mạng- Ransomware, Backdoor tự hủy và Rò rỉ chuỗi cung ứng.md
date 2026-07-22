@@ -1,9 +1,5 @@
 ---
-aliases:
-- Khủng hoảng An ninh mạng
-- Ransomware
-- Backdoor tự hủy
-- Rò rỉ chuỗi cung ứng
+aliases: []
 source_count: 8
 status: draft
 tags:
@@ -21,7 +17,7 @@ updated: '2026-07-18'
 
 ## Điểm chính
 
-- Sysdig phát hiện vụ tấn công [[Radar — Các vụ tấn công mạng gây thiệt hại lớn tại Mỹ, Romania và rò rỉ dữ liệu Paidwork|ransomware]] vận hành bằng AI đầu tiên ("JadePuffer"), khai thác lỗ hổng trong công cụ Langflow, dù vẫn cần con người thiết lập ban đầu.
+- Sysdig phát hiện vụ tấn công ransomware vận hành bằng AI đầu tiên ("JadePuffer"), khai thác lỗ hổng trong công cụ Langflow, dù vẫn cần con người thiết lập ban đầu.
 - Cơ quan tình báo Canada (CSE) thừa nhận đã thực hiện các cuộc tấn công mạng được nhà nước cấp phép để triệt phá các băng nhóm ransomware, buôn bán fentanyl và cực đoan.
 - Học viện Kinh thánh Moody (MBI) bị nhóm tống tiền ShinyHunters rò rỉ dữ liệu của hơn 2,3 triệu tài khoản sau khi từ chối trả tiền chuộc.
 - Công ty thiết bị y tế AdaptHealth bị tấn công thông qua kỹ thuật thao túng tâm lý (social engineering) nhắm vào nhà thầu phụ, làm lộ dữ liệu bệnh nhân và mật khẩu thanh toán bảo hiểm.

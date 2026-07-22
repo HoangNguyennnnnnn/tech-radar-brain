@@ -1,8 +1,5 @@
 ---
 aliases:
-- Uber
-- Waymo
-- Robotaxi
 - Honda Prologue
 - InCarEmo
 - teLLMe
@@ -26,7 +23,7 @@ updated: '2026-07-20'
 - Uber và Waymo đối đầu trực diện tại Washington D.C. về dự luật robotaxi; Uber phản đối dự luật và vận động cho mô hình mạng lưới "lai" bắt buộc có tài xế người.
 - Thị trường xe điện (EV) tại Mỹ chứng kiến sự rút lui của nhiều dòng xe, tiêu biểu là việc [[Radar — Thị trường Xe điện tại Mỹ|Honda Prologue]] bị khai tử do chấm dứt hỗ trợ thuế 7.500 USD và chi phí cao.
 - Bộ dữ liệu InCarEmo được công bố nhằm hỗ trợ nhận diện cảm xúc, trạng thái mệt mỏi và mất tập trung của tài xế thông qua video, âm thanh và văn bản hội thoại.
-- Hệ thống [[Radar — AI trong Công nghiệp, Giao thông và Đô thị|teLLMe]] ứng dụng LLM và thuật toán nhân quả để phân tích dữ liệu video hành trình, giúp các cơ quan quản lý [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] giải mã nguyên nhân ùn tắc.
+- Hệ thống [[Radar — AI trong Công nghiệp, Giao thông và Đô thị|teLLMe]] ứng dụng LLM và thuật toán nhân quả để phân tích dữ liệu video hành trình, giúp các cơ quan quản lý giao thông giải mã nguyên nhân ùn tắc.
 
 ## Chi tiết
 

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Công cụ mã nguồn mở
-- Ứng dụng năng suất
+aliases: []
 source_count: 7
 status: draft
 tags:

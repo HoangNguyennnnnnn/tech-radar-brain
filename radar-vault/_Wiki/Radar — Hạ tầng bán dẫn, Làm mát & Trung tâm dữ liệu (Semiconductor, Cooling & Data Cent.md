@@ -1,10 +1,5 @@
 ---
-aliases:
-- Hạ tầng bán dẫn
-- Làm mát
-- Trung tâm dữ liệu (Semiconductor
-- Cooling
-- Data Cent
+aliases: []
 source_count: 2
 status: draft
 tags:

@@ -23,7 +23,7 @@ updated: 2026-06-20
 - [[LLM Wiki Pattern by Andrej Karpathy]] — pattern gốc.
 - [[Wiki Compiler]] — cơ chế biên dịch lõi (ingest/query/lint).
 - [[Bản đồ — Kiến trúc kỹ thuật]] — kiến trúc thực tế của dự án (toàn bộ tool, mức hàm/file).
-- [[Tong-quan-ve-MCP-Second-Brain]] — cách MCP nối AI agent với "bộ não".
+- [[Tong-quan-ve-MCP-Second-Brain]] — cách MCP nối [[AI Agent]] với "bộ não".
 
 ## Kỹ thuật bổ trợ (dùng cục bộ trong vault, 0 hạ tầng)
 - [[Semantic Search]] · [[Vector Database]] · [[Cosine similarity]] — nền search + auto-link.

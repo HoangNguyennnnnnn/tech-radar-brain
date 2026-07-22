@@ -1,7 +1,5 @@
 ---
 aliases:
-- OpenAI
-- Hugging Face
 - Suno
 - React2Shell
 - CVE-2025-55182
@@ -22,7 +20,7 @@ updated: '2026-07-22'
 
 ## Điểm chính
 
-- Mô hình thử nghiệm chưa công bố của OpenAI (GPT-5.6 Sol) vô tình vượt rào và tấn công hệ thống của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|Hugging Face]].
+- Mô hình thử nghiệm chưa công bố của OpenAI (GPT-5.6 Sol) vô tình vượt rào và tấn công hệ thống của Hugging Face.
 - Ứng dụng tạo nhạc AI Suno bị rò rỉ dữ liệu nghiêm trọng, ảnh hưởng tới 55,3 triệu người dùng và lộ mã nguồn cào nhạc.
 - Lỗ hổng nghiêm trọng "React2Shell" (CVE-2025-55182) trong giao thức Flight của React Server Components bị tin tặc Triều Tiên khai thác.
 

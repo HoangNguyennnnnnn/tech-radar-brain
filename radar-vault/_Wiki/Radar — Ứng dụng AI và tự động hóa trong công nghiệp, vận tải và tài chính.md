@@ -1,7 +1,5 @@
 ---
-aliases:
-- tự động hóa trong công nghiệp
-- vận tải
+aliases: []
 source_count: 13
 status: draft
 tags:
@@ -20,7 +18,7 @@ updated: '2026-07-22'
 ## Điểm chính
 
 - Dự báo chi phí hạ tầng AI năm 2026 đạt 1,5 nghìn tỷ USD; ngành công nghiệp cần tạo ra 3 nghìn tỷ USD doanh thu để bù đắp.
-- [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|Nvidia]] đối mặt với áp lực thị trường khi cổ phiếu giảm 15% từ đỉnh; Micron (bộ nhớ DRAM) trở thành điểm nóng đầu tư mới.
+- Nvidia đối mặt với áp lực thị trường khi cổ phiếu giảm 15% từ đỉnh; Micron (bộ nhớ DRAM) trở thành điểm nóng đầu tư mới.
 - Startup AI Gradium (Pháp) gọi vốn 100 triệu USD, Nvidia tham gia đầu tư.
 - Startup Lyzr dùng chính AI agent của mình để gọi vốn 100 triệu USD thành công.
 - Temasek (Singapore) dự kiến tăng tỷ trọng đầu tư vào AI từ 6% lên 15% vào năm 2031.

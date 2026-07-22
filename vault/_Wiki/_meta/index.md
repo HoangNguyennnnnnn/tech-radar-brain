@@ -1,34 +1,45 @@
 ---
 type: moc
-updated: 2026-07-22
+updated: 2026-07-23
 ---
 
 # Index — Catalog wiki
 
-> 89 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 101 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
 - [[A-MEM (Agentic Memory)]] — A-MEM (Agentic Memory, arXiv 2502.12110, NeurIPS 2025) là hệ thống bộ nhớ tự quản cho · coverage: low (1 nguồn)
+- [[AI Agent]] — AI Agent (Tác nhân AI) là một thực thể phần mềm tự trị được thiết kế để nhận thức môi trườ · coverage: unsourced
 - [[Community structure]] — Trong mạng phức hợp, community structure là khi các node gom được thành cụm: dày liên kết · coverage: low (1 nguồn)
 - [[Cosine similarity]] — Cosine similarity đo độ giống nhau giữa hai vector khác 0 bằng cosin của góc giữa chúng: · coverage: low (1 nguồn)
 - [[Forgetting curve]] — Forgetting curve (đường cong quên lãng) mô tả trí nhớ suy giảm theo thời gian khi không ôn · coverage: low (1 nguồn)
+- [[Gaussian Splatting]] — Gaussian Splatting là một kỹ thuật tái tạo 3D mới nổi, cho phép tạo ra các mô hình 3D chất · coverage: unsourced
 - [[GraphRAG]] — GraphRAG = [[Retrieval_augmented_generation|RAG]] nhưng truy hồi trên một · coverage: high (5 nguồn)
+- [[Hugging Face]] — Hugging Face là một công ty AI của Mỹ nổi tiếng với nền tảng mã nguồn mở cung cấp các công · coverage: unsourced
 - [[Hồ sơ chủ nhân (persona)]] — Hồ sơ chủ nhân (persona) là bản tổng hợp *mối quan tâm, cách nghĩ, lĩnh vực và dự án* của  · coverage: unsourced
 - [[Knowledge base]] — Trong khoa học máy tính, knowledge base (KB) = tập các "câu" viết bằng ngôn ngữ biểu diễn  · coverage: low (1 nguồn)
 - [[Knowledge Graph]] — [[Knowledge base]] dùng mô hình dữ liệu đồ thị (node = thực thể: đối tượng/sự kiện/khái · coverage: medium (3 nguồn)
 - [[Large Language Model]] — Large Language Model (LLM) là mạng nơ-ron huấn luyện trên khối lượng văn bản khổng lồ cho  · coverage: low (1 nguồn)
 - [[Leiden algorithm]] — Leiden algorithm (Traag et al., ĐH Leiden) là thuật toán [[Community structure|community d · coverage: low (1 nguồn)
+- [[LLM Serving]] — LLM Serving (Phục vụ [[Large Language Model|Mô hình Ngôn ngữ Lớn]]) là quá trình triển kha · coverage: unsourced
 - [[LLM Wiki Pattern by Andrej Karpathy]] — Nguồn: [[2026-06-20_llm-wiki_GitHub]], 00_Inbox/2026-06-20_gist_LLM_Wiki_2.md · coverage: unsourced
-- [[Mem0]] — Mem0 (arXiv 2504.19413) là kiến trúc bộ nhớ dài hạn cho AI agent, tập trung · coverage: low (1 nguồn)
+- [[Mem0]] — Mem0 (arXiv 2504.19413) là kiến trúc bộ nhớ dài hạn cho [[AI Agent]], tập trung · coverage: low (1 nguồn)
 - [[Named entity recognition]] — Named entity recognition (NER) — còn gọi entity extraction — là subtask của information · coverage: low (1 nguồn)
 - [[Obsidian (software)]] — Obsidian là ứng dụng [[Personal Knowledge Management|knowledge base]] cá nhân chạy trên fi · coverage: low (1 nguồn)
 - [[Ontology (information science)]] — Trong khoa học thông tin, ontology = biểu diễn + đặt tên hình thức + định nghĩa các lớp, t · coverage: low (1 nguồn)
 - [[Personal Knowledge Management]] — PKM là quy trình một người thu thập – phân loại – lưu – tìm – chia sẻ kiến thức phục vụ · coverage: medium (2 nguồn)
 - [[Prompt engineering]] — Prompt engineering là việc cấu trúc đầu vào ngôn ngữ tự nhiên để model GenAI cho ra đầu ra · coverage: low (1 nguồn)
+- [[Ransomware]] — Ransomware là một loại phần mềm độc hại (malware) mã hóa dữ liệu trên máy tính hoặc hệ thố · coverage: unsourced
 - [[Retrieval Augmented Generation]] — RAG cho phép một [[Large_language_model|Large Language Model]] truy xuất và chèn thông tin · coverage: low (1 nguồn)
 - [[Semantic Search]] — Tìm kiếm theo nghĩa thay vì khớp từ khoá (lexical). Hiểu *ý định* của người hỏi và ngữ · coverage: medium (2 nguồn)
 - [[Spaced repetition]] — Spaced repetition (lặp lại ngắt quãng) là kỹ thuật học dựa trên bằng chứng, thường dùng · coverage: low (1 nguồn)
+- [[Thuật toán — BM25]] — BM25 (Okapi BM25) là hàm xếp hạng lexical kinh điển của information retrieval: chấm điểm 1 · coverage: unsourced
+- [[Thuật toán — Cascade Auto-Wikilink & df-filter]] — Hệ tự nối wikilink (ngoặc đôi kiểu `Tên trang`) giữa các trang kiểu Wikipedia, 0 LLM, prec · coverage: unsourced
+- [[Thuật toán — Graph Boost (PPR)]] — Graph Boost là prior liên tưởng trong [[Thuật toán — Hybrid Search]]: dùng Personalized Pa · coverage: unsourced
+- [[Thuật toán — Hybrid Search]] — Hybrid Search là hàm xếp hạng trang wiki của project, trộn tín hiệu lexical ([[Thuật toán  · coverage: unsourced
+- [[Thuật toán — Prune Generic Links]] — Công cụ dọn dữ liệu (0 LLM) sửa hậu quả của alias PHỔ THÔNG trong radar: link kiểu `Radar  · coverage: unsourced
+- [[Thuật toán — Radar Concept Auto-Builder]] — Tự xây trang khái niệm cho concept nổi trong radar mà CHƯA có trang. Nguyên tắc: *"không b · coverage: unsourced
 - [[Transformer (deep learning)]] — Transformer là họ kiến trúc mạng nơ-ron dựa trên multi-head attention. Văn bản → token · coverage: low (1 nguồn)
 - [[Vector Database]] — Cơ sở dữ liệu lưu embedding (vector) của dữ liệu trong không gian vector, dùng thuật toán · coverage: low (1 nguồn)
 
@@ -36,7 +47,7 @@ updated: 2026-07-22
 
 - [[AI Hermes (Nous Research)]] — AI Hermes là hệ sinh thái mô hình + công cụ mã nguồn mở của Nous Research — sứ mệnh đưa · coverage: low (1 nguồn)
 - [[Hermes 3 (LLM)]] — Hermes 3 là dòng [[Large Language Model|LLM]] tổng quát của [[AI Hermes (Nous Research)]], · coverage: low (1 nguồn)
-- [[Hermes Agent]] — Hermes Agent là AI agent tự cải thiện (self-improving) mã nguồn mở của · coverage: low (1 nguồn)
+- [[Hermes Agent]] — Hermes Agent là [[AI Agent]] tự cải thiện (self-improving) mã nguồn mở của · coverage: low (1 nguồn)
 
 ## Hướng dẫn
 
@@ -69,12 +80,13 @@ updated: 2026-07-22
 - [[Bản đồ — Kiến trúc kỹ thuật]] — MOC kỹ thuật: giải thích toàn bộ tool ở mức module/hàm. Dành cho người muốn hiểu sâu
 - [[Bản đồ — Quản lý tri thức]] — MOC: bản đồ về cách *tổ chức & truy hồi tri thức cá nhân*, và vì sao dự án chọn [[Large La
 - [[Bản đồ — RAG và Truy hồi]] — MOC (Map of Content): trang điều hướng gom mọi trang về *truy hồi tăng cường sinh* và
+- [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]] — MOC liệt kê MỌI thuật toán/kỹ thuật trong project — bản chất (1–2 câu) · file/hàm · cách d
 
 ## Note
 
 - [[Agentic RAG]] — Agentic RAG (arXiv 2501.09136, Aditi Singh et al.) là paradigm SOTA nhất hiện tại, nhúng a · coverage: low (1 nguồn)
 - [[Applications of Network-free AI]] — Bằng cách sử dụng [[Hilbert Kernel Interpolator]], nghiên cứu về [[Network-free AI]] đã ch · coverage: low (1 nguồn)
-- [[AutoGPT]] — AutoGPT (bởi Significant-Gravitas) là một trong những nền tảng AI Agent tự trị (Autonomous · coverage: low (1 nguồn)
+- [[AutoGPT]] — AutoGPT (bởi Significant-Gravitas) là một trong những nền tảng [[AI Agent]] tự trị (Autono · coverage: low (1 nguồn)
 - [[Awesome LLM Knowledge Bases]] — Nguồn: `00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md` · coverage: low (1 nguồn)
 - [[Benign Overfitting]] — Benign Overfitting (Overfitting lành tính) là một hiện tượng đáng ngạc nhiên trong học máy · coverage: low (1 nguồn)
 - [[Bản đồ — Các biến thể RAG SOTA]] — MOC: điều hướng toàn bộ các biến thể RAG từ cơ bản đến tiên tiến nhất. · coverage: low (1 nguồn)

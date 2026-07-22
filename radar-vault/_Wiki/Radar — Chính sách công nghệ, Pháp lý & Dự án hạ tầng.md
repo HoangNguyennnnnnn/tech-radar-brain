@@ -1,6 +1,5 @@
 ---
-aliases:
-- Dự án hạ tầng
+aliases: []
 source_count: 18
 status: draft
 tags:

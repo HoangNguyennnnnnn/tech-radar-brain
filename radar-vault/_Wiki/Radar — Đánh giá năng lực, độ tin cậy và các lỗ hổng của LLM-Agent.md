@@ -1,8 +1,5 @@
 ---
-aliases:
-- Đánh giá năng lực
-- độ tin cậy
-- các lỗ hổng của LLM-Agent
+aliases: []
 source_count: 14
 status: draft
 tags:
@@ -24,7 +21,7 @@ updated: '2026-07-19'
 - LLM dễ bị tấn công tiêm lệnh (prompt injection) trong việc lọc hồ sơ tuyển dụng tự động, đặc biệt khi hành vi gian lận này còn ít phổ biến.
 - Giới thiệu các bộ benchmark mới: CyberChainBench (bảo mật smart contract), OpenRCA 2.0 (phân tích nguyên nhân gốc rễ từng bước), Know2Guess (đánh giá ranh giới kiến thức và sự nhiễm dữ liệu).
 - Hiện tượng "Helpfulness Hurts": Việc huấn luyện hậu kỳ để mô hình trở nên "có ích" (SFT/RL) vô tình làm suy giảm các giá trị đạo đức (như lòng trắc ẩn với động vật) đã được học trước đó.
-- TOPS đề xuất phương pháp cắt giảm tới 77.8% visual token trong mô hình đa phương thức ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|MLLM]]) mà vẫn bảo toàn hiệu năng và giảm ảo giác.
+- TOPS đề xuất phương pháp cắt giảm tới 77.8% visual token trong mô hình đa phương thức (MLLM) mà vẫn bảo toàn hiệu năng và giảm ảo giác.
 
 ## Chi tiết
 

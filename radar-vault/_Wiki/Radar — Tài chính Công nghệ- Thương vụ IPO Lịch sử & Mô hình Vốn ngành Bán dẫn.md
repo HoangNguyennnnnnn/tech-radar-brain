@@ -1,8 +1,5 @@
 ---
 aliases:
-- Tài chính Công nghệ
-- Thương vụ IPO Lịch sử
-- Mô hình Vốn ngành Bán dẫn
 - Thị trường IPO
 - Xu hướng Đầu tư Công nghệ
 source_count: 7

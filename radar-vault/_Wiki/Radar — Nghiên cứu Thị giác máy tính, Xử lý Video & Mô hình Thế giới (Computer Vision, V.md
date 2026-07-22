@@ -1,8 +1,5 @@
 ---
-aliases:
-- Nghiên cứu Thị giác máy tính
-- Xử lý Video
-- Mô hình Thế giới (Computer Vision
+aliases: []
 source_count: 7
 status: draft
 tags:
@@ -23,7 +20,7 @@ updated: '2026-07-18'
 - Đề xuất phương pháp "SIFT" (Self-Imagination Fine-Tuning) giúp cải thiện tính chân thực vật lý và khả năng kiểm soát chuyển động trong các mô hình khuếch tán video.
 - Nghiên cứu về sai số tích lũy (rollout error) trong các Mô hình Thế giới Đồ thị (GWMs) và đề xuất giải pháp "Error-Aware GWM" giúp ngăn chặn sự phân kỳ trong lập kế hoạch dài hạn.
 - Giới thiệu "MemoBench", bộ benchmark chẩn đoán khả năng duy trì nhất quán bộ nhớ của các mô hình video trong môi trường thay đổi động.
-- Phát triển "Structured-Li-GS", khung [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian|Gaussian Splatting]] 3D cấu trúc tích hợp dữ liệu LiDAR giúp tái tạo không gian 3D chất lượng cao với số lượng phần tử Gaussian ít hơn.
+- Phát triển "Structured-Li-GS", khung Gaussian Splatting 3D cấu trúc tích hợp dữ liệu LiDAR giúp tái tạo không gian 3D chất lượng cao với số lượng phần tử Gaussian ít hơn.
 - Đề xuất "TEP-SAM" giúp tối ưu hóa mô hình Segment Anything (SAM) cho tác vụ phát hiện và phân đoạn mục tiêu hồng ngoại siêu nhỏ trong chuỗi video nhiều khung hình.
 
 ## Chi tiết

@@ -3,7 +3,6 @@ aliases:
 - Current AI
 - Ollama
 - Bun in Rust
-- GPT-5.6
 - Claude Fable 5
 - SmartRAG
 - HGA
@@ -29,7 +28,7 @@ updated: '2026-07-20'
 - Claude Code phiên bản v2.1.181 trở đi tích hợp Bun được viết lại bằng Rust, giúp tăng tốc độ khởi động thêm 10% trên Linux.
 - OpenAI âm thầm cập nhật siêu dữ liệu trên GitHub, giảm kích thước ngữ cảnh (context size) của mô hình Codex từ 372k xuống còn 272k token.
 - GPT-5.6 giải quyết thành công bài toán tối ưu hóa lồi đã bế tắc 30 năm qua chỉ bằng một câu lệnh prompt, trong khi Claude Fable 5 thể hiện sức mạnh vượt trội trên bài toán NP-khó.
-- Các giải pháp kỹ thuật mới như [[Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG|SmartRAG]] (RAG trên thiết bị di động) và HGA (tinh chỉnh ngữ cảnh dài với VRAM hạn chế) giúp tối ưu hóa [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token|chi phí vận hành AI]].
+- Các giải pháp kỹ thuật mới như [[Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG|SmartRAG]] (RAG trên thiết bị di động) và HGA (tinh chỉnh ngữ cảnh dài với VRAM hạn chế) giúp tối ưu hóa chi phí vận hành AI.
 
 ## Chi tiết
 

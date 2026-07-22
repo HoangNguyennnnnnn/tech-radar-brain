@@ -1601,3 +1601,20 @@ orphan=0 broken=0 stale=0
 
 ## [2026-07-22] lint | 441 trang
 orphan=0 broken=0 stale=0
+
+## [2026-07-22] query | gần đây có công nghệ gì mới
+
+## [2026-07-22] query | các công nghệ mới nhất, thuật toán AI mới, kiến trúc phần cứng mới, đột phá khoa
+
+## [2026-07-22] query | các công nghệ công nghệ thông tin (CNTT), phát triển phần mềm, lập trình, đám mâ
+
+## [2026-07-22] query | công nghệ độc đáo, sáng tạo, dự án thú vị, mới lạ, đồ họa 3D, 4D, thiết bị công 
+
+## [2026-07-22] query | các tin tức và công nghệ mới cập nhật trong ngày 22/07/2026 hoặc 2026-07-22
+
+## [2026-07-22] query | liệt kê các công nghệ, thuật toán, mô hình, phần cứng mới được ghi nhận ĐÚNG vào
+
+## [2026-07-22] query | kiến trúc hệ thống Tech Radar vault hoạt động như thế nào, quy trình ingest, lưu
+
+## [2026-07-23] link | 14 link / 14 trang
+→ cascade T0/T1 · 4 gray

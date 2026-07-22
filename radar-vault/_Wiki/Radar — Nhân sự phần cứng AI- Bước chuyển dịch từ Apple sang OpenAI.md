@@ -1,10 +1,16 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["Nhân sự phần cứng AI", "Bước chuyển dịch từ Apple sang OpenAI", "Cuộc chiến thiết bị phần cứng AI", "tranh chấp nhân sự giữa Apple"]
-updated: 2026-07-22
-status: draft
+aliases:
+- Cuộc chiến thiết bị phần cứng AI
+- tranh chấp nhân sự giữa Apple
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-07-22
 ---
 
 # Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI
@@ -13,15 +19,15 @@ source_count: 9
 
 ## Điểm chính
 
-- Apple chính thức đệ đơn kiện OpenAI cáo buộc đánh cắp bí mật thương mại một cách có hệ thống để xây dựng mảng [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] phần cứng mới.
-- Cựu kỹ sư điện hệ thống của [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]], Chang Liu, bị cáo buộc khai thác lỗi xác thực zero-day để tải hàng loạt tài liệu mật trước khi sang làm việc tại OpenAI.
+- Apple chính thức đệ đơn kiện OpenAI cáo buộc đánh cắp bí mật thương mại một cách có hệ thống để xây dựng mảng kinh doanh phần cứng mới.
+- Cựu kỹ sư điện hệ thống của Apple, Chang Liu, bị cáo buộc khai thác lỗi xác thực zero-day để tải hàng loạt tài liệu mật trước khi sang làm việc tại OpenAI.
 - Đơn kiện dài 41 trang mô tả hành vi sai trái này được "bình thường hóa và làm gương bởi ban lãnh đạo" OpenAI.
-- Các cáo buộc bao gồm việc lôi kéo nhân sự [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]], yêu cầu ứng viên mang "linh kiện thực tế" của [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]] đến buổi phỏng vấn để trình chiếu.
-- OpenAI đang phát triển [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati|thiết bị phần cứng]] đầu tiên là một chiếc loa thông minh không màn hình, có khả năng tự chuyển động cơ học.
+- Các cáo buộc bao gồm việc lôi kéo nhân sự Apple, yêu cầu ứng viên mang "linh kiện thực tế" của Apple đến buổi phỏng vấn để trình chiếu.
+- OpenAI đang phát triển thiết bị phần cứng đầu tiên là một chiếc loa thông minh không màn hình, có khả năng tự chuyển động cơ học.
 - Thiết bị được định vị nội bộ là "người bạn đồng hành AI giống con người", tích hợp sâu với ChatGPT và có khả năng truy cập dữ liệu cá nhân như email.
 - Dự án được phát triển với sự tham gia của nhiều cựu kỹ sư Apple, bao gồm Tang Tan - cựu Giám đốc Thiết kế Sản phẩm của iPhone và Apple Watch.
 - Apple đã đệ đơn kiện OpenAI cáo buộc công ty này phối hợp đánh cắp bí mật thương mại và sở hữu trí tuệ thông qua các cựu nhân sự Apple.
-- OpenAI chính thức lên tiếng phủ nhận cáo buộc của [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc|Apple]], khẳng định vụ kiện hoàn toàn không có cơ sở.
+- OpenAI chính thức lên tiếng phủ nhận cáo buộc của Apple, khẳng định vụ kiện hoàn toàn không có cơ sở.
 
 ## Chi tiết
 

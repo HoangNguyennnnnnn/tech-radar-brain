@@ -1,7 +1,5 @@
 ---
-aliases:
-- Ứng dụng AI trong Y tế
-- Chăm sóc Sức khỏe
+aliases: []
 source_count: 23
 status: draft
 tags:

@@ -38,7 +38,7 @@ tín hiệu ra ngoài. [[Knowledge Graph]] nối sẵn các thực thể liên q
 
 Khi một câu hỏi chạm nhiều node, cần biết node nào quan trọng hơn để ưu tiên.
 [[PageRank]] giải đúng bài này: "đếm số lượng và chất lượng link tới một node để ước lượng
-tầm quan trọng". GraphRAG mượn ý tưởng đó (personalized PageRank trên subgraph quanh câu hỏi)
+tầm quan trọng". GraphRAG mượn ý tưởng đó ([[Thuật toán — Graph Boost (PPR)|personalized PageRank]] trên subgraph quanh câu hỏi)
 để rerank ngữ cảnh trước khi đưa cho [[Large Language Model|LLM]].
 
 ## Kiến trúc hoạt động (4 bước)

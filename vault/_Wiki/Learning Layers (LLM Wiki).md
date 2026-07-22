@@ -22,6 +22,6 @@ Trong kiến trúc Second Brain, Lớp Học tập hoạt động bằng cách s
    Vào ban đêm (kết hợp với cơ chế [[Nightly Dreaming (LLM Wiki)]]), AI sẽ lướt qua các trang Wiki quan trọng và tự động bóc tách thành các cặp câu hỏi-đáp ngắn gọn (Flashcards).
 
 2. **[[Spaced repetition|Spaced Repetition]] ([[Spaced repetition|Lặp lại ngắt quãng]]):**
-   Thay vì để người dùng tự do tra cứu, hệ thống sẽ chủ động gửi một vài câu đố (quizzes) hoặc flashcard qua giao diện chat mỗi ngày. Thuật toán Spaced Repetition (như Anki) sẽ đo lường xem bạn nhớ câu nào, quên câu nào để quyết định tần suất xuất hiện lại của chúng trong tương lai.
+   Thay vì để người dùng tự do tra cứu, hệ thống sẽ chủ động gửi một vài câu đố (quizzes) hoặc flashcard qua giao diện chat mỗi ngày. Thuật toán [[Spaced repetition]] (như Anki) sẽ đo lường xem bạn nhớ câu nào, quên câu nào để quyết định tần suất xuất hiện lại của chúng trong tương lai.
 
 Bằng cách này, hệ thống không chỉ "giữ" kiến thức hộ bạn, mà còn ép bạn phải "tiêu hóa" kiến thức đó một cách khoa học nhất.

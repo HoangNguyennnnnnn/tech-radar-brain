@@ -48,7 +48,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 
 ---
 
-> 🔗 Gộp từ chủ đề gần-trùng «Radar — [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn|Thị trường IPO]] và Xu hướng Đầu tư Công nghệ» (dedupe  (chi tiết))
+> 🔗 Gộp từ chủ đề gần-trùng «Radar — [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn|Thị trường IPO]] và [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn|Xu hướng Đầu tư Công nghệ]]» (dedupe  (chi tiết))
 
 # Thị trường IPO và Xu hướng Đầu tư Công nghệ — Chi tiết
 

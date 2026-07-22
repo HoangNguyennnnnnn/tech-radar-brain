@@ -1,6 +1,5 @@
 ---
-aliases:
-- Đạo đức Kinh doanh Công nghệ
+aliases: []
 source_count: 4
 status: draft
 tags:

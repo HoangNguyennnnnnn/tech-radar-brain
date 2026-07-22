@@ -1,6 +1,5 @@
 ---
 aliases:
-- Y tế
 - Chăm sóc sức khỏe công nghệ cao
 source_count: 3
 status: draft

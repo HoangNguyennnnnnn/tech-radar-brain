@@ -2,10 +2,6 @@
 aliases:
 - Craneware
 - ANCPI Romania
-- Paidwork
-- Tấn công mạng
-- Rò rỉ dữ liệu
-- Ransomware
 source_count: 3
 status: draft
 tags:

@@ -29,7 +29,7 @@ updated: '2026-07-22'
 - Med-OPD cải thiện mô hình thị giác-ngôn ngữ y tế (Med-VLM) thông qua chưng cất chính sách trực tuyến có nhận thức bằng chứng (Evidence-Aware On-Policy Distillation).
 - ICEF đề xuất khung NeRF mới giúp chỉnh sửa biểu cảm khuôn mặt 3D ít ảnh (few-shot) mà không làm biến đổi đặc trưng danh tính.
 - CoBind giải quyết lỗi bỏ sót vật thể hoặc sai lệch thuộc tính trong mô hình tạo ảnh từ văn bản (Text-to-Image) mà không cần huấn luyện lại.
-- CrossInf giải quyết lỗ hổng bảo mật trong việc quên thông tin chéo phương thức (cross-modal unlearning) của mô hình [[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]].
+- CrossInf giải quyết lỗ hổng bảo mật trong việc quên thông tin chéo phương thức (cross-modal unlearning) của mô hình VLM.
 - Các nghiên cứu khác bao gồm ColGraphRAG (truy xuất hình ảnh liên kết đồ thị), CRISP (cắt tỉa token hình ảnh trước LLM để tăng tốc độ suy luận), và OmniStyle-INR (chuyển đổi phong cách đa phương thức sử dụng biểu diễn thần kinh ẩn).
 
 ## Chi tiết

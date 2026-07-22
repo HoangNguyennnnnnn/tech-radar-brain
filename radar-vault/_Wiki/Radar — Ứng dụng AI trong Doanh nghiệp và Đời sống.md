@@ -1,6 +1,5 @@
 ---
-aliases:
-- Ứng dụng AI trong Doanh nghiệp
+aliases: []
 source_count: 8
 status: draft
 tags:

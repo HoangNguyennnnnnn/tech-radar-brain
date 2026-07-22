@@ -1,6 +1,5 @@
 ---
 aliases:
-- Hạ tầng đám mây
 - Đầu tư tỷ đô tại Ấn Độ
 - Neoclouds
 - Siết chặt quản lý tại Châu

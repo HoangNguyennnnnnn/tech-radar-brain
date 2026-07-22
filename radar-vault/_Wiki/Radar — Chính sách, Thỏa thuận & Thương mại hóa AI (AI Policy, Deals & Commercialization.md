@@ -1,9 +1,5 @@
 ---
-aliases:
-- Thỏa thuận
-- Thương mại hóa AI (AI Policy
-- Deals
-- Commercialization
+aliases: []
 source_count: 2
 status: draft
 tags:
@@ -23,7 +19,7 @@ updated: '2026-07-21'
 
 - Thống đốc bang California Gavin Newsom ký thỏa thuận với Anthropic cho phép các cơ quan chính quyền bang sử dụng mô hình Claude với mức giá giảm một nửa.
 - Nền tảng bảng xếp hạng AI nổi tiếng "Arena" đạt doanh thu hàng năm (ARR) 100 triệu USD chỉ sau 8 tháng ra mắt dịch vụ thương mại AI Evaluations.
-- Thỏa thuận của Anthropic diễn ra trong bối cảnh các doanh nghiệp đang chật vật quản lý chi phí đăng ký AI và xung đột hợp đồng trước đó giữa [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]] với Bộ Quốc phòng Mỹ.
+- Thỏa thuận của Anthropic diễn ra trong bối cảnh các doanh nghiệp đang chật vật quản lý chi phí đăng ký AI và xung đột hợp đồng trước đó giữa Anthropic với Bộ Quốc phòng Mỹ.
 
 ## Chi tiết
 

@@ -1,6 +1,5 @@
 ---
-aliases:
-- Ứng dụng AI trong dịch vụ tiêu dùng
+aliases: []
 source_count: 3
 status: draft
 tags:

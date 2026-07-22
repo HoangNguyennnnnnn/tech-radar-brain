@@ -22,7 +22,7 @@ tích vô hướng chia cho tích độ dài. Không phụ thuộc độ lớn v
 trong [−1, 1]: cùng hướng = +1, vuông góc = 0, ngược hướng = −1 (với thành phần không âm thì [0, 1]).
 
 ## Vai trò trong dự án
-Đây là **lõi của mọi liên kết tự động** ở đây (0 [[Large Language Model|LLM]]): [[Semantic Search]] trộn cosine với BM25;
+Đây là **lõi của mọi liên kết tự động** ở đây (0 [[Large Language Model|LLM]]): [[Semantic Search]] trộn cosine với [[Thuật toán — BM25|BM25]];
 `evolve_neighbors` và [[Tool — Dream (Nightly Dreaming)]] dùng cosine giữa vector các trang để tìm
 trang **giống nhau mà chưa nối** (weak-tie). Vector lấy từ embedding ([[Vector Database]]).
 

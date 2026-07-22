@@ -89,7 +89,12 @@ export default function App() {
 
   useEffect(() => {
     setTheme((document.documentElement.getAttribute("data-theme") as "light" | "dark") || "light");
+    // Màn hẹp (drawer overlay) → mặc định ĐÓNG để không che nội dung; mở lại bằng nút ☰ "Ghi chú".
+    if (typeof window !== "undefined" && window.innerWidth <= 640) setSideOpen(false);
   }, []);
+  const closeSideOnNarrow = () => {
+    if (typeof window !== "undefined" && window.innerWidth <= 640) setSideOpen(false);
+  };
   const toggleTheme = () => {
     const th = theme === "dark" ? "light" : "dark";
     setTheme(th);
@@ -126,11 +131,13 @@ export default function App() {
     setOpenTitle(title);
     setTrail([title]);
     setView("note");
+    closeSideOnNarrow();
   };
   const followLink = (title: string) => {
     setOpenTitle(title);
     setTrail((tr) => [...tr, title]);
     setView("note");
+    closeSideOnNarrow();
   };
   const gotoCrumb = (i: number) => {
     setTrail((tr) => tr.slice(0, i + 1));
@@ -215,11 +222,17 @@ export default function App() {
           {t("side.pages", { shown: shown.length, total: pages.length })}
         </div>
       </aside>
+      <div className="ob-backdrop" onClick={() => setSideOpen(false)} />
 
       <div className="ob-main">
         <header className="ob-top">
-          <button className="iconbtn" onClick={() => setSideOpen((s) => !s)} title={t("top.toggleSide")}>
+          <button
+            className="iconbtn ob-toggle"
+            onClick={() => setSideOpen((s) => !s)}
+            title={t("top.toggleSide")}
+          >
             <Icon.browse />
+            <span className="ob-toggle-lbl">{t("side.notes")}</span>
           </button>
           <div className="spacer" />
           <div className="langsw">

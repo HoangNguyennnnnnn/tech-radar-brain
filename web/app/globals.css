@@ -248,7 +248,7 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .ob-vaultsw { display: flex; margin: 0 12px 10px; }
 .ob-vaultsw button { flex: 1; }
 .ob-nav { display: flex; flex-direction: column; gap: 2px; padding: 0 8px 6px; }
-.ob-nav button { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: transparent; border: 0; color: var(--muted); font: inherit; font-size: 13.5px; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
+.ob-nav button { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: transparent; border: 0; color: color-mix(in srgb, var(--ink) 72%, transparent); font: inherit; font-size: 13.5px; padding: 8px 10px; border-radius: 8px; cursor: pointer; }
 .ob-nav button:hover { background: var(--panel-2); color: var(--ink); }
 .ob-nav button.active { background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; }
 .ob-nav .ico { width: 17px; height: 17px; flex: none; }
@@ -307,10 +307,23 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
   .ob-note-layout { grid-template-columns: 1fr; }
   .rightpane { border-left: 0; border-top: 1px solid var(--line); position: static; max-height: none; }
 }
+.ob-backdrop { display: none; }
 @media (max-width: 640px) {
   .ob { grid-template-columns: 1fr; }
-  .ob-side { position: fixed; z-index: 30; width: 264px; box-shadow: var(--shadow); }
-  .ob.side-collapsed .ob-side { display: none; }
+  .ob-side {
+    position: fixed; left: 0; top: 0; z-index: 40; width: min(86vw, 300px);
+    box-shadow: var(--shadow); transition: transform 0.18s ease;
+  }
+  .ob.side-collapsed .ob-side { transform: translateX(-100%); }   /* trượt ra, KHÔNG display:none → có animation */
+  .ob:not(.side-collapsed) .ob-backdrop {
+    display: block; position: fixed; inset: 0; z-index: 35; background: rgba(0, 0, 0, 0.42);
+  }
+}
+/* nhãn "Ghi chú" cạnh nút ☰ — chỉ hiện ở màn hẹp để người dùng biết mở danh sách note */
+.ob-toggle-lbl { display: none; }
+@media (max-width: 640px) {
+  .ob-toggle { width: auto; padding: 0 12px; gap: 6px; grid-auto-flow: column; font-weight: 600; }
+  .ob-toggle-lbl { display: inline; font-size: 13px; }
 }
 
 /* ============ Responsive (legacy tab shell) ============ */

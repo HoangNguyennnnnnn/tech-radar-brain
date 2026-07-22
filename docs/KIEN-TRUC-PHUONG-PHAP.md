@@ -215,7 +215,7 @@ lại trong cửa sổ đó. Bật bằng `SB_RERANKER=1`, mặc định TẮT; 
 
 ### Hơn hiện tại ở đâu
 - **Precision-first có kiểm soát chi phí**: đa số link giải quyết ở T0 (miễn phí); chỉ mention nhập
-  nhằng mới tốn cosine; LLM/GLiNER (T2) là opt-in. Khác các auto-linker string-match thuần (nối bừa
+  nhằng mới tốn cosine; T2 (LLM/GLiNER) là hướng mở rộng chưa hiện thực. Khác các auto-linker string-match thuần (nối bừa
   alias đa nghĩa) — ở đây **gate ngữ nghĩa chặn** ("radar" → trang nào?).
 - **Đa ngữ thật đến ký tự**: xử lý đúng ranh giới Latin↔kana↔CJK, full-width, katakana — chỗ hầu hết
   tokenizer Latin-centric sai.

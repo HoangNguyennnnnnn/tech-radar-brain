@@ -22,6 +22,8 @@ logger = logging.getLogger("secondbrain.office")
 _W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"      # Word
 _A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"            # DrawingML (PPTX text)
 _S = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"        # Excel
+_R_ID = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"  # <sheet r:id>
+_PKG_REL = "{http://schemas.openxmlformats.org/package/2006/relationships}"        # .rels file
 
 SUPPORTED = {".docx", ".xlsx", ".pptx", ".pdf"}
 
@@ -129,6 +131,39 @@ def _sheet_names(z: zipfile.ZipFile) -> list[str]:
     return [s.get("name", "") for s in root.iter(f"{_S}sheet")]
 
 
+def _workbook_rels(z: zipfile.ZipFile) -> dict[str, str]:
+    """r:id → tên file worksheet (từ xl/_rels/workbook.xml.rels). Thiếu → {}."""
+    try:
+        root = ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))
+    except KeyError:
+        return {}
+    out: dict[str, str] = {}
+    for rel in root.iter(f"{_PKG_REL}Relationship"):
+        rid, target = rel.get("Id", ""), rel.get("Target", "")
+        if rid and target:
+            out[rid] = target.rsplit("/", 1)[-1]      # 'worksheets/sheet3.xml' → 'sheet3.xml'
+    return out
+
+
+def _sheets_in_order(z: zipfile.ZipFile) -> list[tuple[str, str]]:
+    """[(tên sheet, đường dẫn worksheet)] theo ĐÚNG thứ tự tab (workbook.xml + rels).
+
+    Ánh xạ tên→file qua r:id — KHÔNG giả định sheet1.xml là tab đầu (SAI khi sheet bị đổi
+    thứ tự/xoá → tên lệch nội dung). Thiếu rels/r:id → [] để caller fallback ghép theo số file.
+    """
+    try:
+        root = ET.fromstring(z.read("xl/workbook.xml"))
+    except KeyError:
+        return []
+    rels = _workbook_rels(z)
+    out: list[tuple[str, str]] = []
+    for s in root.iter(f"{_S}sheet"):
+        fn = rels.get(s.get(_R_ID, ""))
+        if fn:
+            out.append((s.get("name", ""), f"xl/worksheets/{fn}"))
+    return out
+
+
 def _cell_value(cell: ET.Element, shared: list[str]) -> str:
     t = cell.get("t", "")
     if t == "s":                                   # shared string: <v> là index
@@ -177,15 +212,22 @@ def _xlsx(path: Path) -> str:
     with zipfile.ZipFile(path) as z:
         names = set(z.namelist())
         shared = _shared_strings(z) if "xl/sharedStrings.xml" in names else []
-        labels = _sheet_names(z)
-        sheet_files = sorted(
-            (n for n in names if re.fullmatch(r"xl/worksheets/sheet\d+\.xml", n)),
-            key=lambda n: int(re.search(r"(\d+)", n).group(1)),
-        )
+        sheets = _sheets_in_order(z)          # (tên, file) theo tab order, ánh xạ đúng qua r:id
+        if not sheets:                        # rels/r:id thiếu → ghép theo SỐ file (bản cũ)
+            labels = _sheet_names(z)
+            files = sorted(
+                (n for n in names if re.fullmatch(r"xl/worksheets/sheet\d+\.xml", n)),
+                key=lambda n: int(re.search(r"(\d+)", n).group(1)),
+            )
+            sheets = [
+                (labels[i] if i < len(labels) else f"Sheet{i + 1}", f)
+                for i, f in enumerate(files)
+            ]
         out: list[str] = []
-        for i, sf in enumerate(sheet_files):
-            label = labels[i] if i < len(labels) else f"Sheet{i + 1}"
+        for i, (label, sf) in enumerate(sheets):
+            if sf not in names:
+                continue
             table = _sheet_to_md(z.read(sf), shared)
             if table:
-                out.append(f"## {label}\n\n{table}")
+                out.append(f"## {label or f'Sheet{i + 1}'}\n\n{table}")
     return "\n\n".join(out)

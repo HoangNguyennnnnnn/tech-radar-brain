@@ -86,6 +86,42 @@ def test_xlsx_renders_markdown_table_with_shared_strings(tmp_path):
     assert "| An | 17 |" in text                   # numeric cell giữ nguyên
 
 
+def test_xlsx_sheet_name_matches_content_via_rels(tmp_path):
+    # Sheet đổi thứ tự: tab order [First, Second] nhưng r:id trỏ First→sheet2.xml, Second→sheet1.xml
+    # (KHÔNG theo số file). Bản cũ ghép tên theo số file → gắn tên NHẦM sang nội dung sheet khác.
+    _R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    _PKG = "http://schemas.openxmlformats.org/package/2006/relationships"
+    shared = f'<sst xmlns="{_S_NS}"><si><t>FirstData</t></si><si><t>SecondData</t></si></sst>'
+    workbook = (
+        f'<workbook xmlns="{_S_NS}" xmlns:r="{_R}"><sheets>'
+        '<sheet name="First" sheetId="1" r:id="rId1"/>'
+        '<sheet name="Second" sheetId="2" r:id="rId2"/>'
+        "</sheets></workbook>"
+    )
+    rels = (
+        f'<Relationships xmlns="{_PKG}">'
+        '<Relationship Id="rId1" Target="worksheets/sheet2.xml"/>'
+        '<Relationship Id="rId2" Target="worksheets/sheet1.xml"/>'
+        "</Relationships>"
+    )
+
+    def _ws(idx: int) -> str:                  # worksheet 1 ô = shared-string index idx
+        return (f'<worksheet xmlns="{_S_NS}"><sheetData>'
+                f'<row r="1"><c r="A1" t="s"><v>{idx}</v></c></row></sheetData></worksheet>')
+
+    path = _zip(tmp_path / "reorder.xlsx", {
+        "xl/sharedStrings.xml": shared,
+        "xl/workbook.xml": workbook,
+        "xl/_rels/workbook.xml.rels": rels,
+        "xl/worksheets/sheet1.xml": _ws(1),    # SecondData
+        "xl/worksheets/sheet2.xml": _ws(0),    # FirstData
+    })
+    text = office.extract_text(path)
+    assert "## First\n\n| FirstData |" in text      # tên sheet khớp ĐÚNG nội dung của nó
+    assert "## Second\n\n| SecondData |" in text
+    assert text.index("## First") < text.index("## Second")   # giữ đúng thứ tự tab
+
+
 def test_unsupported_extension_raises(tmp_path):
     with pytest.raises(ValueError, match="không hỗ trợ"):
         office.extract_text(tmp_path / "x.rtf")

@@ -1,0 +1,169 @@
+"""Cầu nối JSON cho Web Control Panel (`web/`).
+
+Đọc MỘT object JSON `{cmd, ...}` từ stdin → gọi engine ở mức HÀM (như `mcp_server.py` bọc cho
+MCP) → in MỘT object JSON ra stdout. Node (Next.js API route) spawn tiến trình này qua
+`uv run --extra ai --directory <repo> python -m secondbrain.web_bridge` → khỏi phải parse bảng
+Rich của CLI, khỏi giữ tiến trình dài hạn.
+
+Các lệnh cần engine (LLM/embedding) đi qua đây; việc chỉ-đọc-file (list/đọc trang, radar, status)
+Node tự làm bằng fs cho nhanh. Model cho `ask` lấy từ env `SB_LLM_MODEL` (Node truyền gemini vào,
+vì `.env` để `antigravity` chỉ chạy trong IDE) — `load_dotenv(override=False)` nên env này thắng.
+"""
+
+from __future__ import annotations
+
+import json
+import sys
+import traceback
+from pathlib import Path
+from typing import Any
+
+
+def _pages(res_pages: list[dict]) -> list[dict]:
+    """Rút gọn page dict của engine về đúng thứ UI cần (title/snippet/coverage/status/path)."""
+    out = []
+    for p in res_pages or []:
+        out.append({
+            "title": p.get("title"),
+            "snippet": (p.get("snippet") or "")[:500],
+            "coverage": p.get("coverage"),
+            "status": p.get("status"),
+            "path": p.get("path"),
+        })
+    return out
+
+
+def handle(req: dict) -> dict[str, Any]:
+    cmd = req.get("cmd")
+    vault = req.get("vault")
+    from . import wiki
+
+    if cmd == "ask":
+        r = wiki.answer(vault, req.get("question", ""), k=req.get("k", 8),
+                        mode=req.get("mode", "auto"))
+        return {
+            "answer": r.get("answer"),
+            "mode": r.get("mode"),
+            "found": r.get("found", False),
+            "error": r.get("error"),
+            "pages": _pages(r.get("pages", [])),
+        }
+
+    if cmd == "search":
+        hits = wiki.search(vault, req.get("query", ""), k=req.get("k", 8))
+        return {"results": [
+            {"title": getattr(h, "title", None), "score": round(getattr(h, "score", 0.0), 3),
+             "snippet": getattr(h, "snippet", "")}
+            for h in hits
+        ]}
+
+    if cmd == "query":
+        r = wiki.query_context(vault, req.get("question", ""), k=req.get("k", 8))
+        return {"found": r.get("found", False), "pages": _pages(r.get("pages", []))}
+
+    if cmd == "capture_url":
+        # capture.* nhận vault là Path (làm `vault / _INBOX`), KHÔNG wrap str như wiki.* → phải
+        # Path(vault) ở đây kẻo TypeError str/str.
+        from . import capture
+        res = capture.capture_from_url(req.get("url", ""), Path(vault), save=True)
+        # saved_path là Path → str() cho JSON (json.dumps không serialize Path).
+        return {"title": res.title, "saved_path": str(res.saved_path) if res.saved_path else None}
+
+    if cmd == "capture_file":
+        # Office/PDF (.docx/.xlsx/.pptx/.pdf) — engine trích text. .pdf cần `--extra pdf` (Node có).
+        from . import capture
+        res = capture.capture_from_file(req.get("path", ""), Path(vault), save=True)
+        return {"title": res.title, "saved_path": str(res.saved_path) if res.saved_path else None}
+
+    if cmd == "capture_text":
+        # File văn bản (.md/.txt/.csv/.json…) — office KHÔNG trích được nên Node đọc text sẵn, ta
+        # chỉ bọc thành note đúng schema qua helper capture (giữ 1 nguồn định dạng note duy nhất).
+        from datetime import date
+
+        from . import capture
+        title = (req.get("title") or "Tài liệu tải lên").strip()
+        filename = req.get("filename", "upload.txt")
+        text = (req.get("text") or "").strip() or "_(file rỗng)_"
+        body = f"> Nguồn (file): {filename}\n\n{text}"
+        content = capture._build_note(
+            title, body, source=f"file:{filename}", tags=["type/file-capture", "type/text"]
+        )
+        fname = f"{date.today().isoformat()}_{capture._slugify(title)}.md"
+        saved = capture._save(content, fname, Path(vault))
+        return {"title": title, "saved_path": str(saved)}
+
+    if cmd == "ingest":
+        return wiki.ingest(vault, req.get("source", ""), page_title=req.get("title") or None)
+
+    if cmd == "save_body":
+        # SỬA/TẠO note từ web editor (user chủ động bấm 'Cập nhật wiki' — không phải LLM tự ghi).
+        # Trang CÓ SẴN: giữ nguyên frontmatter, chỉ thay body + updated. CHƯA có: tạo mới qua
+        # write_page (type=note, draft). Chỉ cho ghi trong _Wiki (chặn traversal), cấm 00_Inbox.
+        import datetime as _dt
+
+        import frontmatter
+
+        from . import wiki
+
+        title = wiki.safe_title(str(req.get("title") or "").strip())
+        body = str(req.get("body") or "")
+        if not title:
+            return {"error": "title required"}
+        wdir = wiki.wiki_dir(vault)
+        fp = (wdir / f"{title}.md").resolve()
+        if wdir.resolve() not in fp.parents:
+            return {"error": "path ngoài _Wiki"}
+        if fp.exists():
+            post = frontmatter.load(fp)
+            post.content = body
+            post["updated"] = _dt.date.today().isoformat()
+            fp.write_text(frontmatter.dumps(post), encoding="utf-8")
+            wiki.rebuild_index(vault)
+            action = "updated"
+        else:
+            res = wiki.write_page(vault, title, body, page_type="note",
+                                  tags=["type/note", "web-edit"])
+            action = res["action"]
+        wiki.log_event(vault, "edit", title, "(web editor)")
+        return {"title": title, "action": action}
+
+    if cmd == "lint":
+        rep = wiki.lint(vault)
+        return {
+            "total_pages": rep.total_pages,
+            "orphans": len(rep.orphans),
+            "broken_links": len(rep.broken_links),
+            "stale": len(rep.stale),
+            "missing_frontmatter": len(rep.missing_frontmatter),
+            "contradictions": len(rep.contradictions),
+        }
+
+    return {"error": f"unknown cmd: {cmd}"}
+
+
+def main() -> None:
+    # Ép UTF-8 cho stdio (Windows mặc định cp1252 → tiếng Việt trong JSON gây UnicodeEncodeError
+    # khi chạy tay; Node đã truyền PYTHONUTF8 nhưng reconfigure cho chắc mọi đường gọi).
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:  # noqa: BLE001 — stream không hỗ trợ reconfigure → bỏ qua
+            pass
+    # Đọc stdin BINARY rồi decode utf-8 (không tin cp1252 mặc định Windows → tránh mojibake tên file
+    # + lỗi surrogate khi ghi note; đúng mọi đường gọi kể cả chạy tay không PYTHONUTF8).
+    raw = sys.stdin.buffer.read().decode("utf-8", errors="replace")
+    try:
+        req = json.loads(raw)
+    except Exception as e:  # noqa: BLE001 — input hỏng → trả lỗi JSON, không sập
+        sys.stdout.write(json.dumps({"error": f"bad json: {e}"}))
+        return
+    try:
+        out = handle(req)
+    except Exception as e:  # noqa: BLE001 — mọi lỗi engine → JSON để Node hiện, kèm trace ngắn
+        out = {"error": str(e), "trace": traceback.format_exc()[-1000:]}
+    sys.stdout.write(json.dumps(out, ensure_ascii=False))
+    sys.stdout.flush()
+
+
+if __name__ == "__main__":
+    main()

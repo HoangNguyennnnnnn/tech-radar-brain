@@ -1,0 +1,10 @@
+# Next.js / Node — KHÔNG commit (nặng, tái tạo bằng `npm install`)
+/node_modules
+/.next
+/out
+/build
+next-env.d.ts
+*.tsbuildinfo
+
+# Cấu hình cục bộ theo máy (đường dẫn uv/repo, model)
+.env.local

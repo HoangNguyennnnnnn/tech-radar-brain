@@ -1,0 +1,294 @@
+"use client";
+import { useEffect, useState } from "react";
+import { api, type VaultKey } from "@/lib/api";
+import { LANGS } from "@/lib/i18n";
+import { Icon } from "./ui/icons";
+import { useLang } from "./ui/LangProvider";
+import { Reader, type Heading } from "./ui/Reader";
+import { RightPane } from "./ui/RightPane";
+import { GraphView } from "./ui/GraphView";
+import { AskPanel } from "./ui/AskPanel";
+import { AddPanel } from "./ui/AddPanel";
+import { ToolsPanel } from "./ui/ToolsPanel";
+import { StatusPanel } from "./ui/StatusPanel";
+import { QuickSwitcher } from "./ui/QuickSwitcher";
+
+type View = "home" | "note" | "graph" | "capture" | "tools" | "status";
+
+const NAV: { key: View; icon: keyof typeof Icon }[] = [
+  { key: "home", icon: "browse" },
+  { key: "graph", icon: "radar" },
+  { key: "capture", icon: "ask" },
+  { key: "tools", icon: "tools" },
+  { key: "status", icon: "status" },
+];
+
+function HomeView({
+  vault,
+  pages,
+  onOpen,
+  onView,
+}: {
+  vault: VaultKey;
+  pages: any[];
+  onOpen: (t: string) => void;
+  onView: (v: View) => void;
+}) {
+  const { t } = useLang();
+  const recent = [...pages]
+    .sort((a, b) => (b.updated || "").localeCompare(a.updated || ""))
+    .slice(0, 12);
+  return (
+    <div className="ob-home">
+      <div className="ob-hero">
+        <h1>🧠 Second Brain</h1>
+        <p>
+          {t("home.desc", {
+            kind: vault === "radar" ? t("home.kindRadar") : t("home.kindPersonal"),
+            count: pages.length,
+          })}
+        </p>
+        <div className="row">
+          <button className="btn btn-primary" onClick={() => onView("capture")}>
+            {t("home.ask")}
+          </button>
+          <button className="btn" onClick={() => onView("graph")}>
+            {t("home.graph")}
+          </button>
+          <button className="btn" onClick={() => onView("capture")}>
+            {t("home.add")}
+          </button>
+        </div>
+      </div>
+      <div className="ob-home-sec">
+        <div className="muted small ob-label">{t("home.recent")}</div>
+        <div className="grid">
+          {recent.map((p) => (
+            <button key={p.title} className="item" onClick={() => onOpen(p.title)}>
+              <div className="t">{p.title}</div>
+              {p.summary && <div className="s">{p.summary}</div>}
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function App() {
+  const { t, lang, setLang } = useLang();
+  const [vault, setVault] = useState<VaultKey>("personal");
+  const [view, setView] = useState<View>("home");
+  const [openTitle, setOpenTitle] = useState("");
+  const [trail, setTrail] = useState<string[]>([]);
+  const [outline, setOutline] = useState<Heading[]>([]);
+  const [pages, setPages] = useState<any[]>([]);
+  const [filter, setFilter] = useState("");
+  const [theme, setTheme] = useState<"light" | "dark">("light");
+  const [sideOpen, setSideOpen] = useState(true);
+
+  useEffect(() => {
+    setTheme((document.documentElement.getAttribute("data-theme") as "light" | "dark") || "light");
+  }, []);
+  const toggleTheme = () => {
+    const th = theme === "dark" ? "light" : "dark";
+    setTheme(th);
+    document.documentElement.setAttribute("data-theme", th);
+    try {
+      localStorage.setItem("sb-theme", th);
+    } catch {
+      /* ignore */
+    }
+  };
+
+  const reloadPages = async () => {
+    const r = await api.pages(vault);
+    setPages(r.pages || []);
+  };
+  useEffect(() => {
+    let alive = true;
+    (async () => {
+      const r = await api.pages(vault);
+      if (alive) setPages(r.pages || []);
+    })();
+    return () => {
+      alive = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [vault]);
+
+  const newNote = () => {
+    const name = window.prompt(t("side.newNotePrompt"));
+    if (name?.trim()) openNote(name.trim());
+  };
+
+  const openNote = (title: string) => {
+    setOpenTitle(title);
+    setTrail([title]);
+    setView("note");
+  };
+  const followLink = (title: string) => {
+    setOpenTitle(title);
+    setTrail((tr) => [...tr, title]);
+    setView("note");
+  };
+  const gotoCrumb = (i: number) => {
+    setTrail((tr) => tr.slice(0, i + 1));
+    setOpenTitle(trail[i]);
+  };
+  const goHome = () => {
+    setView("home");
+    setOpenTitle("");
+  };
+  const switchVault = (v: VaultKey) => {
+    setVault(v);
+    setView("home");
+    setOpenTitle("");
+    setFilter("");
+  };
+
+  const q = filter.toLowerCase();
+  const shown = pages.filter(
+    (p) => !q || p.title.toLowerCase().includes(q) || (p.summary || "").toLowerCase().includes(q),
+  );
+  const obVault = vault === "radar" ? "radar-vault" : "vault";
+
+  return (
+    <div className={`ob${sideOpen ? "" : " side-collapsed"}`}>
+      <aside className="ob-side">
+        <div className="ob-brand">
+          <span className="logo">🧠</span>
+          <b>Second Brain</b>
+        </div>
+        <div className="vaultsw ob-vaultsw">
+          <button className={vault === "personal" ? "on" : ""} onClick={() => switchVault("personal")}>
+            {t("vault.personal")}
+          </button>
+          <button className={vault === "radar" ? "on" : ""} onClick={() => switchVault("radar")}>
+            {t("vault.radar")}
+          </button>
+        </div>
+        <nav className="ob-nav">
+          {NAV.map((n) => {
+            const I = Icon[n.icon];
+            return (
+              <button
+                key={n.key}
+                className={view === n.key ? "active" : ""}
+                onClick={() => setView(n.key)}
+              >
+                <I className="ico" />
+                <span>{t(`nav.${n.key}`)}</span>
+              </button>
+            );
+          })}
+        </nav>
+        <div className="ob-search">
+          <input
+            type="text"
+            placeholder={t("side.search")}
+            value={filter}
+            onChange={(e) => setFilter(e.target.value)}
+          />
+          <button className="ob-newnote" onClick={newNote}>
+            {t("side.newNote")}
+          </button>
+        </div>
+        <div className="ob-notelist">
+          {shown.map((p) => (
+            <button
+              key={p.title}
+              className={`ob-note${openTitle === p.title && view === "note" ? " on" : ""}`}
+              onClick={() => openNote(p.title)}
+              title={p.summary || p.title}
+            >
+              {p.title}
+            </button>
+          ))}
+          {shown.length === 0 && (
+            <div className="muted small" style={{ padding: "8px 12px" }}>
+              {t("side.empty")}
+            </div>
+          )}
+        </div>
+        <div className="ob-sidefoot">
+          {t("side.pages", { shown: shown.length, total: pages.length })}
+        </div>
+      </aside>
+
+      <div className="ob-main">
+        <header className="ob-top">
+          <button className="iconbtn" onClick={() => setSideOpen((s) => !s)} title={t("top.toggleSide")}>
+            <Icon.browse />
+          </button>
+          <div className="spacer" />
+          <div className="langsw">
+            {LANGS.map((l) => (
+              <button
+                key={l.code}
+                className={lang === l.code ? "on" : ""}
+                onClick={() => setLang(l.code)}
+              >
+                {l.label}
+              </button>
+            ))}
+          </div>
+          <a className="iconbtn" href={`obsidian://open?vault=${encodeURIComponent(obVault)}`} title={t("top.obsidian")}>
+            <Icon.obsidian />
+          </a>
+          <button className="iconbtn" onClick={toggleTheme} title={t("top.theme")}>
+            {theme === "dark" ? <Icon.sun /> : <Icon.moon />}
+          </button>
+        </header>
+
+        <main className="ob-content">
+          {view === "note" && openTitle ? (
+            <div className="ob-note-layout">
+              <Reader
+                vault={vault}
+                title={openTitle}
+                trail={trail}
+                onNavigate={followLink}
+                onCrumb={gotoCrumb}
+                onHome={goHome}
+                onOutline={setOutline}
+                onSaved={reloadPages}
+              />
+              <RightPane vault={vault} title={openTitle} outline={outline} onOpen={followLink} />
+            </div>
+          ) : view === "graph" ? (
+            <GraphView vault={vault} onOpen={openNote} />
+          ) : view === "capture" ? (
+            <div className="ob-panel">
+              <div className="panel-head">
+                <h2>{t("nav.capture")}</h2>
+              </div>
+              <AskPanel vault={vault} />
+              <div className="or" style={{ margin: "26px 0 18px" }}>
+                {t("home.add")}
+              </div>
+              <AddPanel vault={vault} />
+            </div>
+          ) : view === "tools" ? (
+            <div className="ob-panel">
+              <div className="panel-head">
+                <h2>{t("nav.tools")}</h2>
+              </div>
+              <ToolsPanel />
+            </div>
+          ) : view === "status" ? (
+            <div className="ob-panel">
+              <div className="panel-head">
+                <h2>{t("nav.status")}</h2>
+              </div>
+              <StatusPanel vault={vault} />
+            </div>
+          ) : (
+            <HomeView vault={vault} pages={pages} onOpen={openNote} onView={setView} />
+          )}
+        </main>
+      </div>
+      <QuickSwitcher pages={pages} onOpen={openNote} />
+    </div>
+  );
+}

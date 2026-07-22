@@ -1,0 +1,23 @@
+{
+  "name": "second-brain-panel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Control Panel web cục bộ cho Bộ Não Thứ Hai (LLM-Wiki) — mặt tiền gọi engine Python + đọc/ghi vault Obsidian.",
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 8765",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 8765"
+  },
+  "dependencies": {
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "marked": "^14.1.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "@types/node": "^22.10.7",
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3"
+  }
+}

@@ -455,8 +455,32 @@ def radar_dedupe(
         tbl.add_row(str(d["score"]), d["keep"], d["drop"])
     console.print(tbl)
     console.print(
-        f"[dim]{len(dupes)} cặp nghi trùng. Duyệt rồi gộp tay trong Obsidian "
-        "(hoặc nhờ AI gộp union detail + nguồn).[/]"
+        f"[dim]{len(dupes)} cặp nghi trùng. Gộp: `sb radar merge \"<GIỮ>\" \"<GỘP>\"` "
+        "(zero-loss, 0 LLM) — duyệt cặp trước, bỏ cặp liên-quan-nhưng-khác.[/]"
+    )
+
+
+@radar_app.command("merge")
+def radar_merge(
+    keep: str = typer.Argument(..., help="Chủ đề GIỮ (có/không tiền tố 'Radar — ')"),
+    drop: str = typer.Argument(..., help="Chủ đề GỘP VÀO keep rồi xoá"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi thay đổi (mặc định DRY-RUN)"),
+) -> None:
+    """GỘP 2 chủ đề radar trùng nghĩa (zero-loss, 0 LLM): union Điểm chính+nguồn+chi tiết,
+    redirect [[link]] khắp _Wiki, xoá bản trùng, reindex. DRY-RUN mặc định (nửa APPLY của dedupe).
+    """
+    from . import radar
+
+    vault = get_settings().vault_path
+    res = radar.merge_topics(vault, keep, drop, apply=apply)
+    if "error" in res:
+        console.print(f"[red]✗ {res['error']}[/]")
+        raise typer.Exit(code=1)
+    verb = "ĐÃ gộp" if apply else "SẼ gộp (DRY-RUN, thêm --apply để ghi)"
+    console.print(
+        f"[green]{verb}:[/] [[{res['keep']}]] ← [[{res['drop']}]] · "
+        f"+{res['points_added']} điểm · +{res['sources_added']} nguồn · "
+        f"{res['links_redirected']} link redirect · xoá {res['files_deleted']} file."
     )
 
 

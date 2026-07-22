@@ -964,6 +964,230 @@ def topic_dupes(vault: str | Path, *, threshold: float = 0.85) -> list[dict]:
     return out
 
 
+# ── Gộp chủ đề trùng nghĩa (nửa còn thiếu của `dedupe`: DETECT → APPLY) ─────────
+# `topic_dupes` chỉ PHÁT HIỆN; đây là bước GỘP: deterministic, zero-loss, 0 LLM. Union Điểm
+# chính + nguồn + chi tiết (cả 2 lớp summary+detail), redirect [[link]] khắp vault, xoá bản
+# trùng. Trùng near-dup còn lại nhẹ (nightly `radar notes` chat-lọc lại). Đối xứng recipe tay
+# của commit 266ec15 nhưng có TEST + 1 lệnh → an toàn lặp lại mỗi vòng dedup.
+_CITE_KEY_RE = re.compile(r"^- \[\[([^\]|]+)")
+
+
+def _stemify(name: str) -> str:
+    """Chấp nhận tên chủ đề có/không tiền tố 'Radar — ' → stem file chuẩn."""
+    name = name.strip()
+    return name if name.startswith("Radar — ") else f"Radar — {name}"
+
+
+def _section_after(text: str, prefix: str) -> list[str]:
+    """Dòng non-empty dưới heading BẮT ĐẦU bằng `prefix` (## …) tới '## ' kế. [] nếu không có.
+
+    Khớp theo prefix (không exact) để bắt cả '## Nguồn (5)' lẫn '## Điểm chính'.
+    """
+    out, grab = [], False
+    for ln in text.splitlines():
+        if not grab and ln.strip().startswith(prefix):
+            grab = True
+            continue
+        if grab and ln.startswith("## "):
+            break
+        if grab and ln.strip():
+            out.append(ln.rstrip())
+    return out
+
+
+def _union_lines(base: list[str], extra: list[str]) -> list[str]:
+    """base + dòng trong extra CHƯA có (dedup nguyên văn, giữ thứ tự) → zero-loss."""
+    seen = set(base)
+    out = list(base)
+    for ln in extra:
+        if ln not in seen:
+            seen.add(ln)
+            out.append(ln)
+    return out
+
+
+def _union_cites(base: list[str], extra: list[str]) -> list[str]:
+    """Union cite theo raw-slug ([[slug|…]]); dòng không parse được → dedup nguyên văn."""
+    def key(ln: str) -> str:
+        m = _CITE_KEY_RE.match(ln)
+        return m.group(1) if m else ln
+    seen = {key(ln) for ln in base}
+    out = list(base)
+    for ln in extra:
+        k = key(ln)
+        if k not in seen:
+            seen.add(k)
+            out.append(ln)
+    return out
+
+
+def _read_aliases(fp: Path) -> list[str]:
+    if not fp.exists():
+        return []
+    import frontmatter
+    try:
+        a = frontmatter.load(fp).get("aliases") or []
+        return [str(x) for x in (a if isinstance(a, list) else [a])]
+    except Exception:  # noqa: BLE001 — frontmatter hỏng → coi như chưa có alias
+        return []
+
+
+def _redirect_links(
+    wdir: Path, drop_stem: str, keep_stem: str, *, skip: set[str], apply: bool
+) -> int:
+    """Đổi [[drop_stem]] / [[drop_stem|…]] / [[drop_stem (chi tiết)…]] → keep_stem khắp _Wiki.
+
+    Lookahead (?=]]|\\||\\ \\(chi tiết\\)) chặn over-match tiêu đề DÀI hơn (vd 'Radar — AI' KHÔNG
+    nuốt 'Radar — AI trong Y tế'); cùng 1 phép thay đúng cho cả trang tóm tắt lẫn '(chi tiết)'
+    vì hai bên chia CHUNG tiền tố stem.
+    """
+    pat = re.compile(r"\[\[" + re.escape(drop_stem) + r"(?=\]\]|\||\ \(chi tiết\))")
+    repl = "[[" + keep_stem
+    count = 0
+    for f in wdir.glob("*.md"):
+        if f.stem in skip:
+            continue
+        txt = f.read_text(encoding="utf-8")
+        new, n = pat.subn(repl, txt)
+        if n:
+            count += n
+            if apply:
+                f.write_text(new, encoding="utf-8")
+    return count
+
+
+def _build_summary(
+    *, title: str, kind: str, detail_stem: str | None, points: list[str],
+    cites: list[str], rel: list[str], aliases: list[str], today: str,
+) -> str:
+    """Dựng lại note TÓM TẮT (khớp layout `_upsert_summary_note`) với các section ĐÃ union."""
+    badge = _KIND_BADGE.get(kind, "📄 Thông tin")
+    lines = [
+        "---", "type: note",
+        f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}, radar-summary]",
+        *([f"aliases: {json.dumps(aliases, ensure_ascii=False)}"] if aliases else []),
+        f"updated: {today}", "status: draft", f"source_count: {len(cites)}", "---", "",
+        f"# {title}", "",
+        f"> {badge} · {len(cites)} nguồn · 🗓 🔄 Cập nhật {today}",
+        "", "## Điểm chính", "", *(points or ["_(chưa tổng hợp — xem nguồn bên dưới)_"]),
+    ]
+    if detail_stem:
+        lines += ["", "## Chi tiết", "",
+                  f"📖 Đọc bản đầy đủ: [[{detail_stem}|{title} — chi tiết]]"]
+    lines += ["", f"## Nguồn ({len(cites)})", *cites]
+    if rel:
+        lines += ["", "## Liên quan", *rel]
+    return "\n".join(lines) + "\n"
+
+
+def _build_detail(
+    *, title: str, kind: str, summary_stem: str, body: str, cites: list[str], today: str,
+) -> str:
+    """Dựng lại note CHI TIẾT (khớp layout `_write_detail_note`) với body+nguồn đã union."""
+    lines = [
+        "---", "type: note",
+        f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}, radar-detail]",
+        f"updated: {today}", "status: draft", f"source_count: {len(cites)}", "---", "",
+        f"# {title} — Chi tiết", "",
+        f"> 📋 Bản chi tiết · tóm tắt nhanh: [[{summary_stem}]] · {len(cites)} nguồn · 🗓 {today}",
+        "", "## Tổng hợp đầy đủ", "", body,
+        "", f"## Nguồn ({len(cites)})", *cites,
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def merge_topics(
+    vault: str | Path, keep: str, drop: str, *, apply: bool = False,
+) -> dict:
+    """GỘP chủ đề `drop` vào `keep` (zero-loss, 0 LLM). Bổ trợ `topic_dupes` (detect→apply).
+
+    Union Điểm chính + nguồn + chi tiết ở CẢ hai lớp (tóm tắt + '(chi tiết)') vào trang keep,
+    redirect mọi [[link]] trỏ drop → keep khắp _Wiki, rồi xoá 2 file của drop. `apply=False`
+    (mặc định) = DRY-RUN chỉ đếm. Trả report để kiểm chứng zero-loss.
+    """
+    import frontmatter
+
+    from . import wiki
+
+    wdir = wiki.wiki_dir(vault)
+    keep_stem, drop_stem = _stemify(keep), _stemify(drop)
+    if keep_stem == drop_stem:
+        return {"error": "keep và drop trùng nhau"}
+    keep_fp, drop_fp = wdir / f"{keep_stem}.md", wdir / f"{drop_stem}.md"
+    if not keep_fp.exists():
+        return {"error": f"không thấy trang giữ: {keep_stem}"}
+    if not drop_fp.exists():
+        return {"error": f"không thấy trang gộp: {drop_stem}"}
+
+    today = date.today().isoformat()
+    keep_txt, drop_txt = keep_fp.read_text("utf-8"), drop_fp.read_text("utf-8")
+    keep_post = frontmatter.load(keep_fp)
+    title = str(keep_post.get("title") or keep_stem.replace("Radar — ", "", 1))
+    kind = _kind_from_post(keep_post)
+
+    # 1) Union các section của TÓM TẮT.
+    keep_pts = _section_after(keep_txt, "## Điểm chính")
+    merged_pts = _union_lines(keep_pts, _section_after(drop_txt, "## Điểm chính"))
+    keep_cites = _section_after(keep_txt, "## Nguồn")
+    merged_cites = _union_cites(keep_cites, _section_after(drop_txt, "## Nguồn"))
+    # Liên quan: union, BỎ mọi link tự trỏ keep/drop (khỏi self-loop sau khi gộp).
+    def _no_self(lines: list[str]) -> list[str]:
+        return [ln for ln in lines if keep_stem not in ln and drop_stem not in ln]
+    merged_rel = _union_lines(
+        _no_self(_section_after(keep_txt, "## Liên quan")),
+        _no_self(_section_after(drop_txt, "## Liên quan")),
+    )
+    aliases = list(dict.fromkeys([*_read_aliases(keep_fp), *_read_aliases(drop_fp)]))[:10]
+
+    # 2) Union lớp CHI TIẾT (nếu có).
+    keep_det_fp = wdir / f"{keep_stem}{_DETAIL_SUFFIX}.md"
+    drop_det_fp = wdir / f"{drop_stem}{_DETAIL_SUFFIX}.md"
+    detail_stem = f"{keep_stem}{_DETAIL_SUFFIX}" if (
+        keep_det_fp.exists() or drop_det_fp.exists()) else None
+    det_body = ""
+    det_cites: list[str] = []
+    if detail_stem:
+        keep_det = keep_det_fp.read_text("utf-8") if keep_det_fp.exists() else ""
+        drop_det = drop_det_fp.read_text("utf-8") if drop_det_fp.exists() else ""
+        keep_body_lines = _section_after(keep_det, "## Tổng hợp đầy đủ")
+        merged_body = _union_lines(keep_body_lines, _section_after(drop_det, "## Tổng hợp đầy đủ"))
+        det_body = "\n".join(merged_body) or "_(mở nguồn bên dưới để đọc)_"
+        det_cites = _union_cites(
+            _section_after(keep_det, "## Nguồn"), _section_after(drop_det, "## Nguồn"))
+
+    # 3) Report; DRY-RUN → ước lượng redirect (bỏ 2 file drop sắp xoá) rồi trả sớm, KHÔNG ghi.
+    report = {
+        "keep": keep_stem, "drop": drop_stem,
+        "points_added": len(merged_pts) - len(keep_pts),
+        "sources_added": len(merged_cites) - len(keep_cites),
+        "files_deleted": 1 + int(drop_det_fp.exists()),
+        "applied": apply,
+    }
+    if not apply:
+        skip = {drop_stem, f"{drop_stem}{_DETAIL_SUFFIX}"}
+        report["links_redirected"] = _redirect_links(
+            wdir, drop_stem, keep_stem, skip=skip, apply=False)
+        return report
+
+    # 4) Ghi keep (tóm tắt + chi tiết) rồi xoá drop.
+    keep_fp.write_text(_build_summary(
+        title=title, kind=kind, detail_stem=detail_stem, points=merged_pts,
+        cites=merged_cites, rel=merged_rel, aliases=aliases, today=today), "utf-8")
+    if detail_stem:
+        keep_det_fp.write_text(_build_detail(
+            title=title, kind=kind, summary_stem=keep_stem, body=det_body,
+            cites=det_cites, today=today), "utf-8")
+    drop_fp.unlink(missing_ok=True)
+    drop_det_fp.unlink(missing_ok=True)
+    # 5) Redirect SAU KHI ghi+xoá: quét MỌI file còn lại — kể cả keep vừa HÚT body drop (có thể
+    # chứa [[drop|…]] tự-trỏ) → keep. drop đã xoá nên khỏi skip; nếu redirect trước bước 4 thì
+    # link tự-trỏ trong body drop lọt vào keep sẽ TRỎ trang đã xoá (broken). (root-cause fix.)
+    report["links_redirected"] = _redirect_links(wdir, drop_stem, keep_stem, skip=set(), apply=True)
+    wiki.rebuild_index(vault)
+    wiki.log_event(vault, "radar", "merge", f"[[{keep_stem}]] ← [[{drop_stem}]]")
+    return report
+
+
 def synthesize_notes(
     vault: str | Path, *, limit: int = 40, analyze: bool = True, link: bool = True,
     decay_days: int = 21, archive_days: int = 60, batch_size: int = 60,

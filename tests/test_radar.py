@@ -542,6 +542,85 @@ def test_summary_note_writes_and_merges_aliases(tmp_path: Path):
     assert post["aliases"] == ["OpenAI", "GPT-5"]              # union, không mất alias cũ
 
 
+def _mk_topic(
+    wdir: Path, title: str, points: str, detail: str, srcs: list[dict], kind: str = "thông tin",
+) -> str:
+    """Dựng 1 chủ đề radar THẬT (tóm tắt + chi tiết) qua chính writer sản xuất."""
+    stem = f"Radar — {title}"
+    detail_stem = f"{stem} (chi tiết)"
+    c = {"title": title, "kind": kind, "points": points, "detail": detail}
+    radar._upsert_summary_note(wdir, stem, detail_stem, c, srcs, "2026-07-10")
+    radar._write_detail_note(wdir, detail_stem, stem, c, srcs, "2026-07-10")
+    return stem
+
+
+def _src(slug: str, title: str) -> dict:
+    return {"file": slug, "title": title, "source": f"http://ex/{slug}", "published": "2026-07-01"}
+
+
+def test_merge_topics_unions_zero_loss_and_redirects(tmp_path: Path):
+    """GỘP chủ đề: union Điểm chính + nguồn + chi tiết (0 mất) + redirect [[link]] + xoá drop."""
+    import frontmatter
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+    keep = _mk_topic(
+        wdir, "AI trong Y tế", "- điểm A\n- điểm chung", "Chi tiết A dài.",
+        [_src("2026-07-01_radar_a", "Bài A"), _src("2026-07-01_radar_shared", "Bài chung")])
+    drop_title = "Y tế ứng dụng AI"
+    # Body chi tiết của DROP có [[link]] TỰ TRỎ chính nó — sau khi hút vào keep phải được
+    # redirect sang keep, KHÔNG để trỏ trang đã xoá (từng gây 1 broken link thật).
+    drop = _mk_topic(
+        wdir, drop_title, "- điểm chung\n- điểm C",
+        f"Chi tiết C dài, xem [[Radar — {drop_title}|ứng dụng]].",
+        [_src("2026-07-01_radar_shared", "Bài chung"), _src("2026-07-01_radar_c", "Bài C")])
+    # Trang trỏ tới DROP (cả bản tóm tắt lẫn chi tiết) + 1 topic DÀI HƠN để test biên (không nuốt).
+    (wdir / "Radar — Tổng quan.md").write_text(
+        "---\ntype: note\ntags: [type/radar, radar-summary]\nstatus: draft\nupdated: 2026-07-10\n"
+        f"---\n# Tổng quan\n\n## Liên quan\n- [[{drop}]]\n- [[{drop} (chi tiết)|đọc]]\n"
+        f"- [[{drop} mở rộng]]\n", encoding="utf-8")   # 'mở rộng' = topic khác, KHÔNG được đổi
+
+    res = radar.merge_topics(tmp_path, keep, drop, apply=True)
+
+    ktxt = (wdir / f"{keep}.md").read_text(encoding="utf-8")
+    assert "- điểm A" in ktxt and "- điểm chung" in ktxt and "- điểm C" in ktxt   # union bullet
+    assert ktxt.count("- điểm chung") == 1                                        # không nhân đôi
+    assert "2026-07-01_radar_c" in ktxt and "2026-07-01_radar_a" in ktxt          # union nguồn
+    assert frontmatter.load(wdir / f"{keep}.md")["source_count"] == 3             # a + shared + c
+    kdet = (wdir / f"{keep} (chi tiết).md").read_text(encoding="utf-8")
+    assert "Chi tiết A dài." in kdet and "Chi tiết C dài" in kdet                 # union chi tiết
+    assert f"[[{drop}" not in kdet                    # link tự-trỏ trong body drop → redirect keep
+    assert f"[[{keep}|ứng dụng]]" in kdet             # đã trỏ về keep (không broken)
+    assert not (wdir / f"{drop}.md").exists()                                     # xoá bản trùng
+    assert not (wdir / f"{drop} (chi tiết).md").exists()
+    tq = (wdir / "Radar — Tổng quan.md").read_text(encoding="utf-8")
+    assert f"[[{keep}]]" in tq and f"[[{keep} (chi tiết)|đọc]]" in tq             # redirect
+    assert f"[[{drop}]]" not in tq
+    assert f"[[{drop} mở rộng]]" in tq          # biên: tiêu đề DÀI hơn KHÔNG bị redirect nuốt
+    assert res["sources_added"] == 1 and res["points_added"] == 1
+
+
+def test_merge_topics_dry_run_writes_nothing(tmp_path: Path):
+    """DRY-RUN (mặc định): đếm blast radius nhưng KHÔNG ghi/xoá gì."""
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+    keep = _mk_topic(wdir, "Chủ đề K", "- k1", "det K", [_src("2026-07-01_radar_k", "K")])
+    drop = _mk_topic(wdir, "Chủ đề D", "- d1", "det D", [_src("2026-07-01_radar_d", "D")])
+    res = radar.merge_topics(tmp_path, keep, drop, apply=False)
+    assert res["applied"] is False
+    assert res["sources_added"] == 1 and res["files_deleted"] == 2   # đếm đúng
+    assert (wdir / f"{drop}.md").exists()                            # nhưng KHÔNG xoá
+    assert "- d1" not in (wdir / f"{keep}.md").read_text(encoding="utf-8")   # KHÔNG ghi
+
+
+def test_merge_topics_guards_bad_input(tmp_path: Path):
+    """keep==drop hoặc trang không tồn tại → error, không sập."""
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+    _mk_topic(wdir, "Chỉ mình", "- x", "d", [_src("2026-07-01_radar_x", "X")])
+    assert "error" in radar.merge_topics(tmp_path, "Radar — Chỉ mình", "Radar — Chỉ mình")
+    assert "error" in radar.merge_topics(tmp_path, "Radar — Chỉ mình", "Radar — Vắng mặt")
+
+
 def test_title_aliases_brands_not_vietnamese_caps():
     """Tên riêng Latin được nhặt; từ Việt không dấu viết hoa ('Thay') KHÔNG bị vơ vào."""
     a = radar._title_aliases("Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng")

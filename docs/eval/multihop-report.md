@@ -1,23 +1,23 @@
 # A/B Multi-hop — Bandit budget allocation vs FIFO
 
-> `sb eval multihop` · 2026-07-19 · 4 câu có gold · 0 LLM (traverse THUẦN, không sufficiency) · arXiv 2510.18633.
+> `sb eval multihop` · 2026-07-22 · 22 câu có gold · 0 LLM (traverse THUẦN, không sufficiency) · arXiv 2510.18633.
 
 ## 1. Recall@budget (gold PAGE gặp trong N bước đầu)
 | budget | FIFO | Bandit | Δ |
 |---:|---:|---:|---:|
-| 1 | 75% | 75% | +0pp |
-| 3 | 100% | 100% | +0pp |
+| 1 | 89% | 89% | +0pp |
+| 3 | 98% | 98% | +0pp |
 | 5 | 100% | 100% | +0pp |
 | 8 | 100% | 100% | +0pp |
 
 ## 2. Chất lượng traversal (thấp = tốt cho rank/trùng)
 | Chỉ số | FIFO | Bandit | Ý nghĩa |
 |---|---:|---:|---|
-| Hạng gold gặp đầu tiên | 1.2 | 1.2 | tới trang đúng ở bước thứ mấy (thấp hơn = nhanh hơn) |
+| Hạng gold gặp đầu tiên | 1.0 | 1.0 | tới trang đúng ở bước thứ mấy (thấp hơn = nhanh hơn) |
 | Tỷ lệ gặp gold | 100% | 100% | có tới được gold |
-| Độ TRÙNG trang đọc | 0.575 | 0.570 | cosine cặp TB (thấp = đọc trang đa dạng, ÍT phí budget cho trùng) |
+| Độ TRÙNG trang đọc | 0.598 | 0.597 | cosine cặp TB (thấp = đọc trang đa dạng, ÍT phí budget cho trùng) |
 
 ## 3. Kết luận
-- **Recall bằng nhau**: golden set 4 câu chủ yếu single-hop → gold thường là hit search hạng 1, cả 2 arm đọc nó ngay bước 1. Bandit KHÔNG hại recall.
-- **Bandit đọc ĐA DẠNG hơn**: độ trùng 0.570 < FIFO 0.575 (-0.005) → phạt-trùng hoạt động, ít phí budget cho trang gần-giống (đúng lợi ích α-nDCG của bài gốc).
+- **Recall bằng nhau**: golden set 22 câu chủ yếu single-hop → gold thường là hit search hạng 1, cả 2 arm đọc nó ngay bước 1. Bandit KHÔNG hại recall.
+- Độ trùng ~ bằng nhau trên set này.
 - **Nhận định:** lợi ích bandit rõ nhất ở câu ĐA-HOP / khi gold KHÔNG phải hit hạng 1 (tiêu budget đúng chỗ). Set này single-hop nên chênh lệch khiêm tốn — cần golden đa-hop để đo đầy đủ (giới hạn đã ghi ở docs/diem-yeu-va-gioi-han.md §1).

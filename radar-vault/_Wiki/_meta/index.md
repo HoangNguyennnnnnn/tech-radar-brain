@@ -5,15 +5,22 @@ updated: 2026-07-23
 
 # Index — Catalog wiki
 
-> 446 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 453 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
 - [[AI Agent]] — AI Agent (Tác nhân AI) là một thực thể phần mềm tự trị được thiết kế để nhận thức môi trườ · coverage: unsourced
+- [[Enterprise AI]] — Enterprise AI (AI doanh nghiệp) đề cập đến việc triển khai và ứng dụng các công nghệ trí t · coverage: unsourced
 - [[Gaussian Splatting]] — Gaussian Splatting là một kỹ thuật tái tạo 3D mới nổi, cho phép tạo ra các mô hình 3D chất · coverage: unsourced
 - [[Hugging Face]] — Hugging Face là một công ty AI của Mỹ nổi tiếng với nền tảng mã nguồn mở cung cấp các công · coverage: unsourced
+- [[Học tăng cường]] — Học tăng cường (Reinforcement Learning - RL) là một nhánh của học máy, nơi một tác nhân (a · coverage: unsourced
 - [[LLM Serving]] — LLM Serving (Phục vụ Mô hình Ngôn ngữ Lớn) là quá trình triển khai và quản lý các mô hình  · coverage: unsourced
+- [[Multimodal AI]] — Multimodal AI (AI Đa phương tiện) là một lĩnh vực của trí tuệ nhân tạo tập trung vào việc  · coverage: unsourced
+- [[NVIDIA]] — NVIDIA là một công ty công nghệ đa quốc gia nổi tiếng với việc thiết kế và sản xuất các bộ · coverage: unsourced
+- [[Nén mô hình ngôn ngữ lớn]] — Nén mô hình ngôn ngữ lớn (Large Language Model Compression) là tập hợp các kỹ thuật nhằm g · coverage: unsourced
 - [[Ransomware]] — Ransomware là một loại phần mềm độc hại (malware) mã hóa dữ liệu trên máy tính hoặc hệ thố · coverage: unsourced
+- [[Tấn công mạng sử dụng AI]] — Tấn công mạng sử dụng AI (AI-powered Cyberattacks) là các cuộc tấn công mạng mà trong đó k · coverage: unsourced
+- [[World-Action Models]] — World-Action Models (Mô hình Thế giới-Hành động) là một loại mô hình AI được thiết kế để h · coverage: unsourced
 
 ## Maps
 

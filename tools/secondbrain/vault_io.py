@@ -41,7 +41,6 @@ class Note:
 
     @property
     def tags(self) -> list[str]:
-        
         t = self.meta.get("tags") or []
         return [str(x) for x in t] if isinstance(t, (list, tuple)) else [str(t)]
 

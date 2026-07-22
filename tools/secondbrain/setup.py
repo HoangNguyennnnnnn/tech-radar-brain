@@ -1,8 +1,8 @@
 """Wizard cài đặt 1 lệnh (`sb setup`) — giết rào cản non-tech.
 
 Hỏi vài câu (chọn AI, dán key) rồi TỰ: ghi .env, tải model embedding, tự cấu hình MCP cho
-client phát hiện được (MERGE, không đè server khác), tạo shortcut desktop chạy Control Panel.
-Hàm THUẦN (env/mcp/shortcut) tách riêng để test; run_wizard chỉ điều phối + prompt.
+client phát hiện được (MERGE, không đè server khác), cài Obsidian/Claude Desktop, tạo shortcut
+desktop mở vault trong Obsidian. Hàm THUẦN (env/mcp/shortcut) tách riêng để test.
 """
 
 from __future__ import annotations

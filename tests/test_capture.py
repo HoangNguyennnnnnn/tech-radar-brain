@@ -50,7 +50,7 @@ def test_slugify_fallback_empty():
 def test_capture_from_url_saves_note(tmp_path: Path):
     html = "<html><head><title>RAG Guide</title></head><body><p>RAG is great</p></body></html>"
     with patch("secondbrain.capture._fetch_url", return_value=html):
-        result = capture_from_url("https://example.com/rag", tmp_path, save=True, noise_gate=False)
+        result = capture_from_url("https://example.com/rag", tmp_path, save=True)
 
     assert result.title == "RAG Guide"
     assert result.saved_path is not None
@@ -64,7 +64,7 @@ def test_capture_from_url_saves_note(tmp_path: Path):
 def test_capture_from_url_no_save(tmp_path: Path):
     html = "<html><head><title>T</title></head><body><p>body</p></body></html>"
     with patch("secondbrain.capture._fetch_url", return_value=html):
-        result = capture_from_url("https://x.com", tmp_path, save=False, noise_gate=False)
+        result = capture_from_url("https://x.com", tmp_path, save=False)
     assert result.saved_path is None
 
 
@@ -72,8 +72,8 @@ def test_capture_no_silent_overwrite(tmp_path: Path):
     # Hai capture cùng title/ngày KHÔNG được đè nhau → file thứ 2 có hậu tố _2.
     html = "<html><head><title>Same</title></head><body><p>v1</p></body></html>"
     with patch("secondbrain.capture._fetch_url", return_value=html):
-        r1 = capture_from_url("https://a.com", tmp_path, save=True, noise_gate=False)
-        r2 = capture_from_url("https://b.com", tmp_path, save=True, noise_gate=False)
+        r1 = capture_from_url("https://a.com", tmp_path, save=True)
+        r2 = capture_from_url("https://b.com", tmp_path, save=True)
     assert r1.saved_path != r2.saved_path
     assert (tmp_path / r1.saved_path).exists() and (tmp_path / r2.saved_path).exists()
 

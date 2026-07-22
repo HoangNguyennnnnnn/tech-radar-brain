@@ -1,16 +1,13 @@
-"""Phase 17 — Passive Capture Pipeline (Natural Information Collection).
+"""Passive Capture — thu nguồn raw vào 00_Inbox/ thay vì bắt user viết note thủ công.
 
-Thu thập tự nhiên từ digital footprint thay vì bắt user viết note thủ công:
-  - capture_from_url(url)         : fetch web page → strip HTML → note
+  - capture_from_url(url)         : fetch web page → strip HTML → note (gist: raw + comment API)
   - capture_from_commit(message)  : git commit message → Decision note
   - capture_from_rss(feeds)       : RSS/Atom feed → note mỗi item
-  - capture_from_transcript(text) : meeting transcript → causal extract → Meeting note
-  - capture_from_file(path)       : .docx/.xlsx/.pptx → trích text (stdlib) → note
+  - capture_from_transcript(text) : meeting transcript → Meeting note
+  - capture_from_file(path)       : .docx/.xlsx/.pptx/.pdf → trích text → note
 
 Core Python: dùng stdlib (urllib + html.parser + xml.etree), không dep nặng.
-Differentiator: chạy Noise Gate (Phase 12) trước khi save khi SB_NOISE_FILTER_ENABLED.
-
-Guardrail: capture luôn lưu vào 00_Inbox/ (capture-first), xử lý batch sau.
+Guardrail: capture luôn lưu vào 00_Inbox/ (capture-first, immutable), ingest/xử lý sau.
 """
 
 from __future__ import annotations
@@ -205,11 +202,6 @@ def _build_note(
     return "\n".join(lines)
 
 
-def _apply_noise_gate(title: str, body: str) -> str:
-    """Noise gate đã gỡ ở pivot LLM-Wiki — giữ chữ ký hàm cho tương thích, trả body nguyên."""
-    return body
-
-
 def _unique_path(path: Path) -> Path:
     """Tránh ghi đè im lặng: nếu trùng tên → thêm hậu tố _2, _3… (giữ nguồn raw an toàn)."""
     if not path.exists():
@@ -259,7 +251,6 @@ def capture_from_url(
     url: str,
     vault: Path,
     save: bool = True,
-    noise_gate: bool = True,
 ) -> CaptureResult:
     """Fetch web page → strip HTML → note 00_Inbox. GitHub gist: dùng raw + comment API."""
     m = _GIST_RE.search(url)
@@ -270,11 +261,7 @@ def capture_from_url(
     title, text = _strip_html(html)
     title = title or url
 
-    body = text                       # KHÔNG cắt — lớp raw giữ đủ nội dung nguồn
-    if noise_gate:
-        body = _apply_noise_gate(title, body)
-
-    body = f"> Nguồn: {url}\n\n{body}"
+    body = f"> Nguồn: {url}\n\n{text}"   # KHÔNG cắt — lớp raw giữ đủ nội dung nguồn
     content = _build_note(title, body, source=url, tags=["type/web-capture"])
 
     saved = None

@@ -1,9 +1,10 @@
-"""Phase 2 — Gợi ý liên kết giữa các note qua cosine similarity (fastembed).
+"""Gợi ý liên kết giữa các note qua cosine similarity (embedding local).
 
 Link "mạnh" (strong): cosine ≥ SB_STRONG_LINK_THRESHOLD — cùng concept.
 Link "yếu"  (weak)  : cosine ≥ SB_COSINE_THRESHOLD      — cùng domain.
 
-MVP: embed-on-demand (không cache). Với vault lớn hơn, thêm JSON cache sau.
+Vector cache theo hash nội dung (`embeddings.embed_cached`, file .linkcache.json riêng) → chỉ
+embed note mới/đổi, không quét lại toàn vault mỗi lần.
 """
 
 from __future__ import annotations

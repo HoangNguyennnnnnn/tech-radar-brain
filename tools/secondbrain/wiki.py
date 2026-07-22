@@ -2160,8 +2160,6 @@ KHÔNG bịa.
 {src}
 """
 
-_ANSWER_TEMPLATE = _TEMPLATE_QA          # tương thích ngược: mẫu mặc định
-
 _REPORT_TEMPLATES: dict[str, str] = {
     "qa": _TEMPLATE_QA,
     "news": _TEMPLATE_NEWS,

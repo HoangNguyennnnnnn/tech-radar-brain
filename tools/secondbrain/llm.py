@@ -1,19 +1,12 @@
 """Adapter LLM dùng chung — bọc litellm để toàn bộ tooling gọi LLM qua một cửa.
 
-Architecture (Phase 6–8):
-  1. PRIMARY: Antigravity IDE (SB_LLM_MODEL=antigravity)
-     - When called via MCP from Antigravity, use IDE's LLM (no explicit call needed)
-     - Antigravity manages authentication & model selection
+Multi-AI routing theo TASK (xem `config.Settings.model_for`): mỗi `complete(prompt, task=...)`
+chọn model hợp việc — compile (suy luận nặng) · cheap (batch rẻ) · privacy (local) · default.
+Đổi provider chỉ bằng biến `.env` (SB_LLM_*), không sửa code; `litellm` import lười cho base gọn.
 
-  2. FALLBACK: Local Ollama (SB_LLM_FALLBACK=ollama/mistral)
-     - When running standalone from CLI, skip "antigravity", go straight to Ollama
-     - No API keys needed, runs locally
-
-Đổi provider chỉ bằng `SB_LLM_MODEL` trong .env, không sửa code.
-`litellm` được import lười (chỉ khi gọi) để base install gọn nhẹ.
-
-Chống-quota: nếu model chính lỗi (quota/auth/network), tự thử lần lượt các model
-trong `SB_LLM_FALLBACK` (vd "ollama/llama3.2") để pipeline không sập khi cloud 429.
+Chống-quota: model chính lỗi (quota/auth/network) → tự thử lần lượt các model trong
+`SB_LLM_FALLBACK` để pipeline không sập khi cloud 429. `antigravity` (chạy trong Antigravity IDE)
+bị bỏ qua khi standalone → rơi thẳng xuống fallback.
 """
 
 from __future__ import annotations

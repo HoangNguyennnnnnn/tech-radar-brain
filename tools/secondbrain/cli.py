@@ -29,6 +29,7 @@ app.add_typer(capture_app, name="capture")
 app.add_typer(wiki_app, name="wiki")
 app.add_typer(radar_app, name="radar")
 app.add_typer(eval_app, name="eval")
+console = Console()
 
 
 @eval_app.command("qa")
@@ -136,7 +137,6 @@ def eval_noise_cmd(
     console.print(
         f"[green]✓ {res['paraphrased']} trùng + {res['distractors']} distractor → {res['out']}[/]"
     )
-console = Console()
 
 # LLM-Wiki tối giản: 1 chỗ thả nguồn raw + bộ não wiki + templates tùy chọn.
 PARA_DIRS = ["00_Inbox", "_Wiki", "_Templates"]

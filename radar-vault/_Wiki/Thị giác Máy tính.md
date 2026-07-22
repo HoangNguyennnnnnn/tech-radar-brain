@@ -1,7 +1,5 @@
 ---
-aliases:
-- Computer Vision
-- CV
+aliases: []
 source_count: 0
 sources: []
 status: draft

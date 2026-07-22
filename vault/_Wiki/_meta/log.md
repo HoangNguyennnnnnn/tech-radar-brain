@@ -852,3 +852,21 @@ orphan=8 broken=0 stale=0
 
 ## [2026-07-23] link | 34 link / 23 trang
 → cascade T0/T1 · 0 gray
+
+## [2026-07-23] link | 8 link / 6 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-23] link | 3 link / 2 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-23] link | 2 link / 1 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-23] lint | 113 trang
+orphan=8 broken=1 stale=0
+
+## [2026-07-23] lint | 113 trang
+orphan=8 broken=1 stale=0
+
+## [2026-07-23] lint | 113 trang
+orphan=8 broken=0 stale=0

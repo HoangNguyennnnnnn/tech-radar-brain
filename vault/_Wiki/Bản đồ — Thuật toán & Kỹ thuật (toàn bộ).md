@@ -28,7 +28,7 @@ updated: 2026-07-22
 | **[[Cosine similarity]]** | Đo ngữ nghĩa: góc giữa 2 vector embedding, chuẩn hoá rồi matmul (numpy). Xem [[Cosine similarity]] | `search()`, `linking` | (trong hybrid) |
 | **Title-match bonus** | +0.20·(tỷ lệ từ query có trong tiêu đề) → tìm đúng "trang tên nó" | `search()` | tự động |
 | **Recency prior** | +0.10·recency (decay nửa đời 180 ngày) → trang mới nhỉnh, KHÔNG lấn relevance | `search()` | tự động |
-| **[[Thuật toán — Graph Boost (PPR)|Graph boost]] (PPR)** | +0.15·Personalized PageRank trên đồ thị wikilink từ seed top-8 (kiểu HippoRAG-2): trang được các hit đầu TRỎ tới nổi lên. Trí nhớ liên tưởng | `search(graph_boost=)` | mặc định bật |
+| **[[Thuật toán — Graph Boost (PPR)|Graph boost]] ([[Thuật toán — Graph Boost (PPR)|PPR]])** | +0.15·[[Thuật toán — Graph Boost (PPR)|Personalized PageRank]] trên đồ thị wikilink từ seed top-8 (kiểu [[Thuật toán — Graph Boost (PPR)|HippoRAG]]-2): trang được các hit đầu TRỎ tới nổi lên. Trí nhớ liên tưởng | `search(graph_boost=)` | mặc định bật |
 | **Cross-encoder Reranker** | Re-score cửa sổ top-20 bằng CE MiniLM query↔trang. Hotpot 81→91 hit@1. Opt-in (CPU +2–4s, thiên tiếng Anh) | `search` | `SB_RERANKER=1` |
 | **RRF fusion** | Reciprocal Rank Fusion: gộp bảng xếp hạng bằng `Σ 1/(k+rank)`. Arm so sánh trong bench | `eval.py` | `sb eval bench` |
 | **Index-first query** | Đọc `index.md` (summary) tìm trang TRƯỚC, rồi hybrid → gộp; `full_body` nhét thân trang cho LLM | `query_context()` | `sb wiki query` |
@@ -55,8 +55,8 @@ updated: 2026-07-22
 | Thuật toán | Bản chất | File/hàm | Cách dùng |
 |---|---|---|---|
 | **T0 — Aho-Corasick** | Từ-điển alias (title+aliases đa ngữ) khớp O(n) toàn văn; mask code/frontmatter/link giữ-offset; boundary `\p{L}` (Latin cạnh CJK/kana vẫn nối 'GPTは'); full-width ＧＰＴ↔GPT; CJK longest-match. 1 candidate → auto-link | `build_alias_index()`, `run()` | `sb wiki link` |
-| **T1 — margin-rule** | ≥2 ứng viên → so cosine ngữ-cảnh vs profile mỗi trang; cách biệt đủ → link, không → **gray** (chờ duyệt ở `link-review.md`) | `run()` | tự động |
-| **Cổng ngữ nghĩa (gate)** | BẮT BUỘC mọi link: cosine ngữ-cảnh↔trang ≥ gate mới nối (chống alias đa nghĩa) | `run(gate=)` | `--semantic` |
+| **T1 — margin-rule** | ≥2 ứng viên → so [[Cosine similarity|cosine]] ngữ-cảnh vs profile mỗi trang; cách biệt đủ → link, không → **gray** (chờ duyệt ở `link-review.md`) | `run()` | tự động |
+| **Cổng ngữ nghĩa (gate)** | BẮT BUỘC mọi link: [[Cosine similarity|cosine]] ngữ-cảnh↔trang ≥ gate mới nối (chống alias đa nghĩa) | `run(gate=)` | `--semantic` |
 | **[[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]]** ⭐MỚI | Alias **KHÔNG-phải-tiêu-đề** xuất hiện ở > df_cap thân trang (từ chung '[[AI Agent]]'/'[[NVIDIA]]') → LOẠI khỏi automaton (không nối về 1 trang tin lẻ). **Tiêu đề luôn giữ** → vault cá nhân 0 hồi quy. Xem [[Thuật toán — Cascade Auto-Wikilink & df-filter]] | `build_alias_index()` | tự động |
 | **backfill_aliases** | Suy alias 0-LLM từ tiêu đề trang cũ; df-cap 2 mức (brand 25% / plain 8%) chống từ-vựng-chung; bỏ alias bị ≥3 trang tranh | `radar.backfill_aliases()` | tự chạy trong `radar notes` |
 
@@ -66,8 +66,9 @@ updated: 2026-07-22
 |---|---|---|---|
 | **Crawl + dedup** | Hút RSS/Atom song song (retry-backoff); dedup theo **ledger link 'đã thấy'** (giữ 5000 gần nhất theo RECENCY, không bảng chữ cái); lọc `--days`; `_is_relevant` chỉ giữ AI/IT | `crawl()` | `sb radar crawl --days 7` |
 | **2-lớp note** | Mỗi chủ đề: note TÓM TẮT (Điểm chính) ↔ note CHI TIẾT (kho tích luỹ). Gemini gom theo lô ≤60 tin | `radar notes` | `sb radar notes` |
-| **Khớp chủ đề ổn định** | Chủ đề tái xuất → cosine khớp về note CŨ (chống phình/trùng), định danh ổn định | `_match_existing_topic()` | tự động |
-| **Tích hợp zero-loss** | Cập nhật CHI TIẾT: LLM hợp nhất mới vào cũ + **guard union** (không mất fact) thay vì ghi đè | `_upsert_detail` | tự động |
+| **Khớp chủ đề ổn định** | Chủ đề tái xuất → [[Cosine similarity|cosine]] khớp về note CŨ (chống phình/trùng), định danh ổn định | `_match_existing_topic()` | tự động |
+| **Tích hợp zero-loss** | Cập nhật CHI TIẾT: LLM hợp nhất mới vào cũ + **guard union** (không mất fact) thay vì ghi đè | `_integrate_detail` | tự động |
+| **Tách/lưu trữ khi phình** ⭐MỚI | Note chi tiết vượt 16k ký tự → dồn phần CŨ sang trang '… — lưu trữ (chi tiết)' (archived, zero-loss), giữ phần mới. Xem [[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)\|Vòng đời tri thức]] §5 | `_roll_detail_archive()` | tự động |
 | **Term trends** | Word-cloud bản chữ (0 LLM): thuật ngữ/cụm-2-từ nổi bật trong tiêu đề | `radar terms` | `sb radar terms` |
 | **Dedupe** | Tìm chủ đề TRÙNG NGHĨA (cosine ≥0.85, 0 LLM) → đề xuất gộp (dry-run) | `radar dedupe` | `sb radar dedupe` |
 | **Merge zero-loss** | Gộp 2 chủ đề trùng: union Điểm chính+nguồn+chi tiết + **redirect wikilink khắp vault** (ghi keep+xoá drop XONG mới redirect → self-link không gãy) | `merge_topics()` | `sb radar merge "A" "B" --apply` |
@@ -126,6 +127,7 @@ updated: 2026-07-22
 | **Upload mọi định dạng** | office/pdf → `capture_file`; text (.md/.txt/.csv…) → `capture_text` | tab Thêm nguồn |
 
 ## Liên quan
+- [[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)]] — bộ não curate ra sao (trùng/nhiễu/cũ/cập nhật/tách)
 - [[Bản đồ — Kiến trúc kỹ thuật]] · [[Bản đồ — RAG và Truy hồi]] · [[Bản đồ — Quản lý tri thức]]
 - [[Tool — Truy hồi (Search, Query, Ask)]] · [[Tool — Memory Evolution (tổng quan)]] · [[Tool — Ingest & WiCER]]
 - [[Hướng dẫn — Lệnh & MCP tools]]

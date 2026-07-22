@@ -13,7 +13,7 @@ updated: '2026-07-23'
 
 # Nén mô hình ngôn ngữ lớn
 
-Nén [[Large Language Model|mô hình ngôn ngữ lớn]] ([[Large Language Model]] Compression) là tập hợp các kỹ thuật nhằm giảm kích thước và yêu cầu tính toán của các mô hình ngôn ngữ lớn (LLM) mà vẫn duy trì hiệu suất hoặc chỉ giảm thiểu một cách chấp nhận được.
+Nén [[Large Language Model|mô hình ngôn ngữ lớn]] ([[Large Language Model]] Compression) là tập hợp các kỹ thuật nhằm giảm kích thước và yêu cầu tính toán của các [[Large Language Model|mô hình ngôn ngữ lớn]] (LLM) mà vẫn duy trì hiệu suất hoặc chỉ giảm thiểu một cách chấp nhận được.
 
 *   Mục tiêu chính là làm cho LLM trở nên hiệu quả hơn, cho phép triển khai trên các thiết bị có tài nguyên hạn chế (ví dụ: thiết bị biên) hoặc giảm chi phí vận hành trên đám mây.
 *   Các kỹ thuật phổ biến bao gồm lượng tử hóa (quantization), cắt tỉa (pruning), chưng cất tri thức (knowledge distillation) và tối ưu hóa kiến trúc.

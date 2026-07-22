@@ -1,7 +1,6 @@
 ---
 aliases:
 - Generative AI
-- AI Tạo sinh
 source_count: 0
 sources: []
 status: draft

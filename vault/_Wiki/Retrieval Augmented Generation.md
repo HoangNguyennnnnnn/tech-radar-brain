@@ -27,7 +27,7 @@ Khâu "retrieval" thường dựa trên [[Vector Database]] + [[Semantic Search]
 không phải khớp từ khoá). Khi câu hỏi cần nối nhiều tài liệu (multi-hop), RAG vector thuần
 yếu — đó là lý do [[GraphRAG]] thêm tầng [[Knowledge Graph]] để đi theo quan hệ thực thể.
 
-> Đối lập với pattern **[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]** (dự án này dùng): RAG tra-cứu-lại mỗi query; LLM-Wiki biên
+> Đối lập với pattern **[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]** (dự án này dùng): RAG tra-cứu-lại mỗi query; [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] biên
 > dịch kiến thức MỘT LẦN vào wiki rồi giữ cập nhật.
 
 ## Nguồn

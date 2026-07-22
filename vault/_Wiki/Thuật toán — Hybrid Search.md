@@ -30,12 +30,12 @@ relevance = 0.5 · cosine_norm + 0.5 · bm25_norm     (mỗi cái chuẩn hoá [
 - Loại trang `archived`/`superseded` (temporal hygiene). Fallback **[[Thuật toán — BM25|BM25]]-only** nếu embedding lỗi/offline.
 
 ## Vì sao trộn (không chỉ 1)
-- **BM25** giỏi khớp từ CHÍNH XÁC (tên riêng, mã, thuật ngữ) nhưng "mù" từ đồng nghĩa.
-- **Cosine** giỏi NGHĨA (câu hỏi diễn giải khác từ) nhưng dễ kéo trang "chung chung gần nghĩa".
+- **[[Thuật toán — BM25|BM25]]** giỏi khớp từ CHÍNH XÁC (tên riêng, mã, thuật ngữ) nhưng "mù" từ đồng nghĩa.
+- **[[Cosine similarity|Cosine]]** giỏi NGHĨA (câu hỏi diễn giải khác từ) nhưng dễ kéo trang "chung chung gần nghĩa".
 - Trộn 50/50 → bù điểm yếu của nhau. Thưởng **tiêu đề** giải bài "tìm đúng trang tên nó"; **recency** ưu tiên mới NHẸ (không lấn nghĩa); **[[Thuật toán — Graph Boost (PPR)|graph boost]]** ([[Thuật toán — Graph Boost (PPR)|PPR]] kiểu [[Thuật toán — Graph Boost (PPR)|HippoRAG]]-2) kéo trang mà các hit đầu TRỎ tới lên — trí nhớ liên tưởng.
 
 ## Tính nhanh
-Điểm dùng **numpy matmul** (không vòng Python) + BM25 chuẩn bị 1 lần → nhanh ~35× phần tính điểm, parity với bản cũ. `_page_vectors` cache đĩa toàn bộ trang → chỉ embed query mỗi lần hỏi.
+Điểm dùng **numpy matmul** (không vòng Python) + [[Thuật toán — BM25|BM25]] chuẩn bị 1 lần → nhanh ~35× phần tính điểm, parity với bản cũ. `_page_vectors` cache đĩa toàn bộ trang → chỉ embed query mỗi lần hỏi.
 
 ## Cách dùng
 ```bash

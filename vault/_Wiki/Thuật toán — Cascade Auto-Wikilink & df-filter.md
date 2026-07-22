@@ -25,7 +25,7 @@ Hệ **tự nối wikilink** (ngoặc đôi kiểu `Tên trang`) giữa các tra
 
 **T1 — margin-rule.** ≥2 trang cùng nhận 1 alias (nhập nhằng) → so **[[Cosine similarity|cosine]] ngữ-cảnh** (câu quanh chỗ nhắc) với **profile** (tiêu đề+summary) từng trang. Cách biệt đủ lớn → link trang thắng; không → **gray** (ghi vào `link-review.md` chờ người duyệt, KHÔNG spam).
 
-**Cổng ngữ nghĩa (gate).** Tuỳ chọn bắt buộc mọi link phải đạt cosine ngữ-cảnh↔trang ≥ gate → chống alias đa nghĩa (vd 'radar'). `--semantic`.
+**Cổng ngữ nghĩa (gate).** Tuỳ chọn bắt buộc mọi link phải đạt [[Cosine similarity|cosine]] ngữ-cảnh↔trang ≥ gate → chống alias đa nghĩa (vd 'radar'). `--semantic`.
 
 ## df-filter (van chống-tái-diễn) ⭐
 

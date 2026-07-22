@@ -2,7 +2,7 @@
 source_count: 1
 sources:
 - https://huggingface.co/datasets/teknium/OpenHermes-2.5
-status: draft
+status: review
 tags:
 - type/note
 type: note

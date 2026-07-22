@@ -4,7 +4,7 @@ sources:
 - 00_Inbox/2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud.md
 - 00_Inbox/2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T.md
 - 00_Inbox/2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub.md
-status: draft
+status: review
 tags:
 - type/note
 type: note

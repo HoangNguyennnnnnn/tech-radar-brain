@@ -2,7 +2,7 @@
 source_count: 1
 sources:
 - 00_Inbox/2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud.md
-status: draft
+status: review
 tags:
 - type/note
 type: note

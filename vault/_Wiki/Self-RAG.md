@@ -2,7 +2,7 @@
 source_count: 1
 sources:
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-status: draft
+status: review
 tags:
 - type/note
 type: note

@@ -1,7 +1,7 @@
 ---
 source_count: 0
 sources: []
-status: draft
+status: review
 tags:
 - type/note
 type: note

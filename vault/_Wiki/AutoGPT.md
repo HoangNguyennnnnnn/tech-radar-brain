@@ -2,7 +2,7 @@
 source_count: 1
 sources:
 - '[[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut]]'
-status: draft
+status: review
 tags:
 - type/note
 type: note

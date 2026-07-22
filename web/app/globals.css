@@ -257,7 +257,7 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .ob-newnote { width: 100%; margin-top: 6px; background: transparent; border: 1px dashed var(--line-strong); border-radius: 8px; color: var(--muted); font: inherit; font-size: 12.5px; padding: 6px; cursor: pointer; }
 .ob-newnote:hover { color: var(--accent-ink); border-color: var(--accent); }
 .ob-notelist { flex: 1; overflow-y: auto; padding: 2px 8px 8px; display: flex; flex-direction: column; gap: 1px; }
-.ob-note { text-align: left; background: transparent; border: 0; color: var(--muted); font: inherit; font-size: 13px; padding: 6px 10px; border-radius: 6px; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ob-note { text-align: left; background: transparent; border: 0; color: color-mix(in srgb, var(--ink) 80%, transparent); font: inherit; font-size: 13px; padding: 6px 10px; border-radius: 6px; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ob-note:hover { background: var(--panel-2); color: var(--ink); }
 .ob-note.on { background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; }
 .ob-sidefoot { padding: 8px 14px; border-top: 1px solid var(--line); font-size: 11px; color: var(--faint); font-family: var(--mono); }
@@ -277,6 +277,7 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .rp-sec { margin-bottom: 22px; }
 .rp-head { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--faint); font-weight: 700; margin-bottom: 9px; display: flex; align-items: center; gap: 6px; }
 .rp-head .cnt { background: var(--accent-soft); color: var(--accent-ink); border-radius: 10px; padding: 0 6px; font-size: 10px; }
+.rp-hint { color: var(--faint); font-weight: 400; text-transform: none; letter-spacing: 0; }
 .rp-list { display: flex; flex-direction: column; gap: 5px; }
 .rp-item { text-align: left; background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; cursor: pointer; font: inherit; }
 .rp-item:hover { border-color: var(--accent); }

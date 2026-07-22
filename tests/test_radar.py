@@ -484,6 +484,55 @@ def test_integrate_detail_keeps_good_llm_merge(monkeypatch):
     assert radar._integrate_detail("- Fact A\n- Fact B", "- Fact mới C", "2026-07-02") == good
 
 
+def test_roll_detail_archive_splits_large_zero_loss(tmp_path: Path):
+    """Detail vượt ngưỡng → phần CŨ dồn sang '… — lưu trữ (chi tiết)', bản chính gọn; 0 mất chữ."""
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+    detail_stem = "Radar — Chủ đề nóng (chi tiết)"
+    body = "\n\n".join(f"- Fact số {i} nội dung đủ dài để chiếm chỗ." for i in range(700))
+    assert len(body) > radar._DETAIL_MAX_CHARS
+    kept, arch_stem = radar._roll_detail_archive(wdir, detail_stem, body, "2026-07-23")
+    assert arch_stem == "Radar — Chủ đề nóng — lưu trữ (chi tiết)"
+    assert len(kept) < len(body)                              # bản chính đã gọn lại
+    arch = (wdir / f"{arch_stem}.md").read_text(encoding="utf-8")
+    assert "status: archived" in arch                         # rời retrieval như mọi archived
+    joined = kept + "\n" + arch                               # ZERO-LOSS: fact còn ở (chính ∪ kho)
+    for i in range(600):
+        assert f"Fact số {i} " in joined
+
+
+def test_roll_detail_archive_noop_when_small(tmp_path: Path):
+    """Dưới ngưỡng + chưa có kho → trả nguyên body, KHÔNG tạo trang lưu trữ."""
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+    body = "- một dòng ngắn\n\n- dòng nữa"
+    kept, arch_stem = radar._roll_detail_archive(wdir, "Radar — X (chi tiết)", body, "2026-07-23")
+    assert kept == body and arch_stem is None
+    assert not list(wdir.glob("*lưu trữ*"))
+
+
+def test_roll_detail_archive_keeps_intact_without_boundary(tmp_path: Path):
+    """Trên ngưỡng nhưng 1 khối liền (0 ranh giới đoạn) → giữ nguyên, KHÔNG cắt giữa câu."""
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+    body = "x" * (radar._DETAIL_MAX_CHARS + 500)
+    kept, arch_stem = radar._roll_detail_archive(wdir, "Radar — Z (chi tiết)", body, "2026-07-23")
+    assert kept == body and arch_stem is None
+
+
+def test_roll_detail_archive_accumulates_across_rolls(tmp_path: Path):
+    """Dồn lần 2 → NỐI vào kho cũ (không đè) → giữ cả nội dung dồn lần 1."""
+    wdir = tmp_path / "_Wiki"
+    wdir.mkdir(parents=True)
+    detail_stem = "Radar — Y (chi tiết)"
+    body1 = "\n\n".join(f"- lần một fact {i} dài dài dài dài dài dài." for i in range(600))
+    radar._roll_detail_archive(wdir, detail_stem, body1, "2026-07-20")
+    body2 = "\n\n".join(f"- lần hai fact {i} dài dài dài dài dài dài." for i in range(600))
+    radar._roll_detail_archive(wdir, detail_stem, body2, "2026-07-23")
+    arch = (wdir / "Radar — Y — lưu trữ (chi tiết).md").read_text(encoding="utf-8")
+    assert "lần một fact 0 " in arch and "lần hai fact 0 " in arch   # cả 2 đợt dồn còn nguyên
+
+
 def test_topic_dupes_finds_near_duplicates(tmp_path: Path, monkeypatch):
     # 2 note gần trùng nghĩa → 1 cặp đề xuất gộp; note nhiều nguồn hơn được GIỮ.
     wdir = tmp_path / "_Wiki"

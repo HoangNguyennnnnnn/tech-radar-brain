@@ -17,16 +17,28 @@ export function RightPane({
 }) {
   const { t } = useLang();
   const [backlinks, setBacklinks] = useState<any[]>([]);
+  const [related, setRelated] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     let alive = true;
     setLoading(true);
+    setRelated([]);
     (async () => {
       const r = await api.backlinks(vault, title);
-      if (alive) {
-        setBacklinks(r.backlinks || []);
-        setLoading(false);
+      if (!alive) return;
+      const bl = r.backlinks || [];
+      setBacklinks(bl);
+      setLoading(false);
+      // Pane phải LUÔN có danh sách: 0 backlink (trang mới/mồ côi) → gợi ý trang gần nghĩa.
+      if (bl.length === 0) {
+        const s = await api.search(vault, title).catch(() => null);
+        if (!alive || !s) return;
+        const hits = (s.results || [])
+          .filter((h: any) => (h.title || "") !== title)
+          .slice(0, 6)
+          .map((h: any) => ({ title: h.title, summary: h.snippet || "" }));
+        setRelated(hits);
       }
     })();
     return () => {
@@ -45,9 +57,7 @@ export function RightPane({
           <div className="muted small">
             <span className="spinner" /> …
           </div>
-        ) : backlinks.length === 0 ? (
-          <div className="muted small">{t("right.noBacklinks")}</div>
-        ) : (
+        ) : backlinks.length > 0 ? (
           <div className="rp-list">
             {backlinks.map((b) => (
               <button key={b.title} className="rp-item" onClick={() => onOpen(b.title)}>
@@ -56,8 +66,26 @@ export function RightPane({
               </button>
             ))}
           </div>
+        ) : (
+          <div className="muted small">{t("right.noBacklinks")}</div>
         )}
       </div>
+
+      {backlinks.length === 0 && related.length > 0 && (
+        <div className="rp-sec">
+          <div className="rp-head">
+            {t("right.related")} <span className="rp-hint">· {t("right.relatedHint")}</span>
+          </div>
+          <div className="rp-list">
+            {related.map((b) => (
+              <button key={b.title} className="rp-item" onClick={() => onOpen(b.title)}>
+                <div className="rp-t">{b.title}</div>
+                {b.summary && <div className="rp-s">{b.summary}</div>}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       {outline.length > 0 && (
         <div className="rp-sec">

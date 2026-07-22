@@ -629,11 +629,63 @@ def _integrate_detail(old: str, new: str, today: str) -> str:
     return merged
 
 
+# Detail = kho tích luỹ → có thể phình theo thời gian. Vượt ngưỡng → dồn phần CŨ (đầu) sang trang
+# lưu trữ (zero-loss). Chọn 16k ký tự: đủ rộng cho chủ đề nóng nhiều tháng, vẫn mở nhanh trong
+# Obsidian. SOTA "khi nào tách": note nên atomic/đọc-được — summary luôn atomic, detail cắt đuôi cũ.
+_DETAIL_MAX_CHARS = 16000
+
+
+def _roll_detail_archive(
+    wdir: Path, detail_stem: str, body: str, today: str,
+) -> tuple[str, str | None]:
+    """Detail quá dài → TÁCH phần cũ (đầu) sang '… — lưu trữ (chi tiết)', giữ phần mới (cuối).
+
+    Zero-loss: KHÔNG xoá gì — chỉ DI CHUYỂN phần cũ + để lại link cấu trúc. Trang lưu trữ
+    ``status: archived`` + đuôi ``(chi tiết)`` → rời retrieval/khớp-chủ-đề/bảng nổi cộm/autolink
+    (như mọi archived). Không có ranh giới đoạn an toàn → trả nguyên body (không cắt giữa câu).
+    Trả ``(body_để_ghi, archive_stem|None)`` — archive_stem luôn trả nếu kho đã có (giữ link).
+    """
+    base = (
+        detail_stem[: -len(_DETAIL_SUFFIX)] if detail_stem.endswith(_DETAIL_SUFFIX) else detail_stem
+    )
+    arch_stem = f"{base} — lưu trữ{_DETAIL_SUFFIX}"
+    fp = wdir / f"{arch_stem}.md"
+    exists = fp.exists()
+    keep_link = arch_stem if exists else None
+    if len(body) <= _DETAIL_MAX_CHARS:
+        return body, keep_link
+    keep = int(_DETAIL_MAX_CHARS * 0.6)          # giữ ~60% ĐUÔI (tin mới nhất) ở bản chính
+    cut = len(body) - keep
+    nl = body.find("\n\n", cut)                  # ranh giới đoạn gần nhất SAU điểm cắt
+    if nl == -1 or nl < 200 or nl > len(body) - 300:
+        return body, keep_link                   # không có ranh giới an toàn → giữ nguyên
+    old_part, recent = body[:nl].strip(), body[nl:].strip()
+    if not old_part or not recent:
+        return body, keep_link
+    prior = (
+        _extract_section(fp.read_text(encoding="utf-8"), "## Tổng hợp đầy đủ (lưu trữ)")
+        if exists else ""
+    )
+    merged = f"{prior}\n\n{old_part}".strip() if prior else old_part
+    title = base.replace("Radar — ", "")
+    lines = [
+        "---", "type: note",
+        "tags: [type/radar, domain/tech, radar-detail, radar-archive]",
+        f"updated: {today}", "status: archived", "---", "",
+        f"# {title} — Chi tiết (lưu trữ)", "",
+        f"> 📦 Kho phần CŨ của [[{detail_stem}|bản chi tiết]] — dồn khi trang dài (giữ đủ, 0 mất).",
+        "", "## Tổng hợp đầy đủ (lưu trữ)", "", merged, "",
+    ]
+    fp.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return recent, arch_stem
+
+
 def _write_detail_note(
     wdir: Path, detail_stem: str, summary_stem: str, c: dict, srcs: list[dict], today: str,
 ) -> None:
     """Note CHI TIẾT = KHO TÍCH LUỸ: khi cập nhật, TÍCH HỢP mới vào cũ (không ghi đè) → không mất
-    thông tin. Vẫn chỉ thông tin, link về tóm tắt, gộp nguồn cũ như tóm tắt.
+    thông tin. Vẫn chỉ thông tin, link về tóm tắt, gộp nguồn cũ như tóm tắt. Quá dài → dồn phần cũ
+    sang trang lưu trữ ([[_roll_detail_archive]]) để bản chính gọn (zero-loss).
     """
     fp = wdir / f"{detail_stem}.md"
     kind = c["kind"]
@@ -643,12 +695,14 @@ def _write_detail_note(
     if action == "update":                       # đã có bản cũ → TÍCH HỢP thay vì ghi đè
         old_detail = _extract_section(fp.read_text(encoding="utf-8"), "## Tổng hợp đầy đủ")
         body = _integrate_detail(old_detail, new_detail, today)
+    body, arch_stem = _roll_detail_archive(wdir, detail_stem, body, today)
     lines = [
         "---", "type: note",
         f"tags: [type/radar, domain/tech, radar-kind/{kind.replace(' ', '-')}, radar-detail]",
         f"updated: {today}", "status: draft", f"source_count: {len(cites)}", "---", "",
         f"# {c['title']} — Chi tiết", "",
         f"> 📋 Bản chi tiết · tóm tắt nhanh: [[{summary_stem}]] · {len(cites)} nguồn · 🗓 {today}",
+        *([f"> 📦 Phần cũ dồn vào [[{arch_stem}|kho lưu trữ]] cho gọn."] if arch_stem else []),
         "", "## Tổng hợp đầy đủ", "", body,
         "", f"## Nguồn ({len(cites)})", *cites,
     ]

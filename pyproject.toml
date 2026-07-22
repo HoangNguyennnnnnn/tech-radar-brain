@@ -18,7 +18,13 @@ dependencies = [
 [project.optional-dependencies]
 ai = [
     "litellm>=1.40",
-    "fastembed>=0.3",
+    # Embedder MẶC ĐỊNH (EmbeddingGemma) chạy onnxruntime THẲNG → 3 gói sau là dep TRỰC TIẾP của
+    # embeddings.py (không chỉ mượn fastembed kéo). Khai báo tường minh để đường mặc định KHÔNG vỡ
+    # âm thầm nếu fastembed (vốn opt-in cho mpnet/Qwen3 + reranker) đổi cây phụ thuộc.
+    "onnxruntime>=1.17",    # ort.InferenceSession — chạy model_quantized.onnx
+    "tokenizers>=0.15",     # Tokenizer.from_file (BOS bake sẵn trong tokenizer.json)
+    "huggingface-hub>=0.23",  # snapshot_download / hf_hub_download tải model
+    "fastembed>=0.3",       # opt-in: mpnet/Qwen3 (SB_EMBEDDING_MODEL) + reranker cross-encoder
     "pyahocorasick>=2.0",   # T0 auto-wikilink: từ-điển alias O(n), CJK không cần tách từ
     "regex>=2024.0",        # boundary check Unicode \p{L}\p{N} (re chuẩn không hỗ trợ)
 ]

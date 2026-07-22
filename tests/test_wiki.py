@@ -642,6 +642,14 @@ def test_merge_page_appends_without_overwrite(tmp_path: Path):
     assert "## Cập nhật" in page and "s1" in page and "s2" in page   # hợp nhất sources
 
 
+def test_merge_page_keeps_new_subheading(tmp_path: Path):
+    # merge_page CHỈ bỏ H1 lặp tiêu đề — KHÔNG được nuốt '## subheading' của nội dung mới.
+    wiki.write_page(tmp_path, "P", "gốc.", page_type="concept")
+    wiki.merge_page(tmp_path, "P", "## Chi tiết\n\nnội dung con.")
+    page = (tmp_path / "_Wiki" / "P.md").read_text(encoding="utf-8")
+    assert "## Chi tiết" in page and "nội dung con." in page   # subheading GIỮ (bản cũ nuốt mất)
+
+
 def test_merge_page_flags_contradiction(tmp_path: Path):
     # Thông tin mới TRÁI claim cũ → callout ⚠️ Mâu thuẫn → lint bắt được, người duyệt.
     wiki.write_page(tmp_path, "X", "Ra mắt 2024.", page_type="concept")

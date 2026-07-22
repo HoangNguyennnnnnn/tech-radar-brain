@@ -1596,8 +1596,8 @@ def merge_page(
     existing = load_note(page_file)
     today = datetime.date.today().isoformat()
     addition = _strip_leading_frontmatter(new_body).strip()
-    if addition.startswith("#"):                      # bỏ H1 lặp tiêu đề
-        addition = re.sub(r"^#.*\n+", "", addition, count=1)
+    if addition.startswith("#"):                      # bỏ H1 lặp tiêu đề (CHỈ H1, giữ ##…)
+        addition = re.sub(r"^#(?!#).*\n+", "", addition, count=1)
     merged_sources = list(dict.fromkeys((existing.meta.get("sources") or []) + (sources or [])))
     meta = dict(existing.meta)
     meta.update(sources=merged_sources, source_count=len(merged_sources), updated=today)

@@ -138,6 +138,19 @@ def test_parse_feed_invalid_xml_returns_empty():
     assert _parse_feed("not xml at all <<<") == []
 
 
+def test_parse_feed_atom_prefers_alternate_link(tmp_path):
+    # Atom entry NHIỀU <link>: phải lấy rel="alternate" (trang bài), KHÔNG để pdf/self ĐÈ lên.
+    xml = """<?xml version="1.0"?>
+    <feed xmlns="http://www.w3.org/2005/Atom">
+      <entry><title>Paper</title>
+        <link href="https://arxiv.org/abs/2607.1" rel="alternate"/>
+        <link href="https://arxiv.org/pdf/2607.1" rel="related" title="pdf"/>
+        <summary>abc</summary></entry>
+    </feed>"""
+    items = _parse_feed(xml)
+    assert items[0]["link"] == "https://arxiv.org/abs/2607.1"
+
+
 # ── capture_from_rss ──────────────────────────────────────────────────────────
 
 def test_capture_from_rss_saves_items(tmp_path: Path):

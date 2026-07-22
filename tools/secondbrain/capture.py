@@ -360,7 +360,12 @@ def _parse_feed(xml_text: str) -> list[dict]:
                 if cname == "title":
                     entry["title"] = (child.text or "").strip()
                 elif cname == "link":
-                    entry["link"] = (child.text or child.get("href", "") or "").strip()
+                    href = (child.text or child.get("href", "") or "").strip()
+                    rel = (child.get("rel") or "").strip().lower()
+                    # Atom cho phép NHIỀU <link>/entry: ưu tiên rel='alternate'/không-rel (trang
+                    # bài); đừng để rel='self'/'related'(pdf)/'enclosure' ĐÈ link tốt đã lấy.
+                    if href and (not entry["link"] or rel in ("", "alternate")):
+                        entry["link"] = href
                 elif cname in ("description", "summary", "content", "encoded"):
                     txt = (child.text or "").strip()
                     if len(txt) > len(entry["summary"]):   # giữ bản DÀI nhất (encoded > teaser)

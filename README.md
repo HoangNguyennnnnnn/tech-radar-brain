@@ -61,7 +61,7 @@ cp .env.example .env               # rồi sửa SB_LLM_MODEL:
 | Lựa chọn | Chi phí | Ghi chú |
 |---|---|---|
 | `ollama/qwen3` | **miễn phí**, offline | cần cài [Ollama](https://ollama.com) + `ollama serve` |
-| `gemini/gemini-2.0-flash` | rẻ (cần `GEMINI_API_KEY`) | nhanh, đủ tốt cho synthesis |
+| `gemini/gemini-3.5-flash` | rẻ (cần `GEMINI_API_KEY`) | nhanh, đủ tốt cho synthesis |
 | `antigravity` | 0đ thêm | khi chạy trong Antigravity IDE qua MCP |
 
 > Search / lint / index / link / capture **không cần LLM** — chạy được ngay, $0.

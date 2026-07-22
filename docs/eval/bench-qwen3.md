@@ -36,3 +36,7 @@
 > So mpnet (bench-public.md): Qwen3 vá dense JA 51.5→66.5 hit@1 nhưng hybrid HOÀ
 > (90.5 vs 91.0, MRR 0.934 = 0.934) — BM25 bigram CJK đã gánh tiếng Nhật ở tầng fusion,
 > nên kết luận "giữ mpnet mặc định" KHÔNG đổi. Lợi thế thật của Qwen3 chỉ còn đa-hop EN.
+
+> **CẬP NHẬT 2026-07-21 (kết luận trên đã bị vượt):** mpnet sau đó bị **EmbeddingGemma-300M**
+> thay làm MẶC ĐỊNH — thắng cả mpnet lẫn Qwen3 ở EN+JA, dense+hybrid (`docs/eval/bench-embeddinggemma.md`).
+> mpnet/Qwen3 nay đều opt-in qua `SB_EMBEDDING_MODEL`. Trang này giữ lại làm bối cảnh 2026-07-19.

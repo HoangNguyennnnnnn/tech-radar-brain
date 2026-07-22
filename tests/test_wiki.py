@@ -15,6 +15,28 @@ def _page(vault: Path, name: str, body: str, **meta) -> None:
     (wd / f"{name}.md").write_text(f"---\n{front}\n---\n# {name}\n\n{body}\n", encoding="utf-8")
 
 
+def test_page_vectors_no_thrash_across_page_filters(tmp_path: Path, monkeypatch):
+    # Bug thrash: search cache MỌI trang (gồm moc); evolve/dedupe loại moc → chung
+    # .embcache.json, prune ĐÈ nhau → re-embed trang nav mỗi vòng. Fix: cache full set ổn định.
+    from secondbrain import embeddings
+    _page(tmp_path, "Map", "map body", type="moc")
+    _page(tmp_path, "A", "concept a body")
+    calls = {"n": 0}
+
+    def _fake(texts, **k):
+        calls["n"] += 1
+        return [[float(len(t)), 1.0] for t in texts]      # vector giả ổn định theo text
+
+    monkeypatch.setattr(embeddings, "embed", _fake)
+    wiki._page_vectors(tmp_path, wiki.iter_wiki_pages(tmp_path))       # cache đầy {Map, A}
+    _page(tmp_path, "B", "concept b body")                            # thêm trang mới → 1 miss
+    non_nav = [p for p in wiki.iter_wiki_pages(tmp_path) if str(p.meta.get("type")) != "moc"]
+    wiki._page_vectors(tmp_path, non_nav)                             # caller loại Map (như evolve)
+    n_after = calls["n"]
+    wiki._page_vectors(tmp_path, wiki.iter_wiki_pages(tmp_path))      # full lại
+    assert calls["n"] == n_after     # Map KHÔNG bị prune → 0 embed thêm (bản cũ re-embed → FAIL)
+
+
 def test_measure_input_cost_fields(tmp_path: Path):
     """measure() đo chi phí nhập liệu: raw_notes, sources_total, đòn bẩy nguồn/trang."""
     inbox = tmp_path / "00_Inbox"

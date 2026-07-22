@@ -313,10 +313,25 @@ def embcache_path(vault: str | Path):
 
 
 def _page_vectors(vault: str | Path, pages: list[Note]) -> list[list[float]]:
-    """Vector embedding cho trang wiki — cache hash nội dung (chỉ embed trang mới/đổi)."""
+    """Vector embedding cho `pages` — cache hash nội dung (chỉ embed trang mới/đổi).
+
+    Cache theo TOÀN BỘ iter_wiki_pages (tập ỔN ĐỊNH) rồi LỌC ra `pages`, KHÔNG cache đúng tập
+    con của caller. Vì embed_cached prune cache về đúng tập text mỗi lần có miss, mà các caller
+    lọc khác nhau (search gồm moc/guide; evolve/dedupe/dream/weak-tie loại chúng) → nếu mỗi caller
+    cache tập con riêng thì prune ĐÈ nhau → re-embed 26/89 trang nav mỗi vòng ingest→search
+    (thrash). Cache full set = ổn định (giống lý do linking.py tách file cache riêng).
+    """
     from . import embeddings
 
-    return embeddings.embed_cached([_emb_text(p) for p in pages], embcache_path(vault))
+    allp = iter_wiki_pages(vault)
+    vecs = embeddings.embed_cached([_emb_text(p) for p in allp], embcache_path(vault))
+    by_path = {str(p.path): v for p, v in zip(allp, vecs, strict=False)}
+    # p.path luôn thuộc iter_wiki_pages (mọi caller lọc từ đó); thiếu → embed lẻ (phòng thủ).
+    missing = [p for p in pages if str(p.path) not in by_path]
+    if missing:
+        for p, v in zip(missing, embeddings.embed([_emb_text(p) for p in missing]), strict=False):
+            by_path[str(p.path)] = v
+    return [by_path[str(p.path)] for p in pages]
 
 
 def find_duplicates(vault: str | Path, *, threshold: float = 0.92) -> list[dict]:

@@ -102,22 +102,24 @@ def _seen_path(vault: str | Path) -> Path:
     return Path(vault) / "_Wiki" / "_meta" / ".radar_seen.json"
 
 
-def _load_seen(vault: str | Path) -> set[str]:
+def _load_seen(vault: str | Path) -> dict[str, None]:
+    """Ledger link đã thấy — dict GIỮ THỨ TỰ chèn (recency) để prune đúng '5000 gần nhất'."""
     p = _seen_path(vault)
     if not p.exists():
-        return set()
+        return {}
     try:
-        return set(json.loads(p.read_text(encoding="utf-8")))
+        return dict.fromkeys(json.loads(p.read_text(encoding="utf-8")))
     except Exception as e:  # noqa: BLE001 — ledger hỏng → coi như rỗng, không sập
         logger.warning(f"radar seen ledger lỗi: {e}")
-        return set()
+        return {}
 
 
-def _save_seen(vault: str | Path, seen: set[str]) -> None:
+def _save_seen(vault: str | Path, seen: dict[str, None]) -> None:
     p = _seen_path(vault)
     p.parent.mkdir(parents=True, exist_ok=True)
-    # giữ tối đa 5000 link gần nhất → ledger không phình vô hạn
-    p.write_text(json.dumps(sorted(seen)[-5000:], ensure_ascii=False), encoding="utf-8")
+    # Giữ 5000 link THÊM GẦN ĐÂY NHẤT (theo thứ tự chèn dict), KHÔNG theo bảng chữ cái: link mới
+    # có alphabet thấp (vd 'a...') từng bị sorted()[-5000:] prune oan → re-crawl thành note trùng.
+    p.write_text(json.dumps(list(seen)[-5000:], ensure_ascii=False), encoding="utf-8")
 
 
 def load_feeds(feeds_file: str | Path | None) -> list[str]:
@@ -182,7 +184,7 @@ def crawl(
     from . import capture
 
     feeds = feeds if feeds is not None else list(DEFAULT_FEEDS)
-    seen = _load_seen(vault) if dedup else set()
+    seen: dict[str, None] = _load_seen(vault) if dedup else {}
     cutoff = datetime.now(UTC) - timedelta(days=days) if days and days > 0 else None
     rep = RadarReport(feeds=len(feeds))
     for _url, xml_text in _fetch_feeds(feeds, concurrency):   # tải feed song song, xử lý tuần tự
@@ -224,7 +226,7 @@ def crawl(
             )
             fname = f"{date.today().isoformat()}_radar_{capture._slugify(item['title'], 30)}.md"
             capture._save(content, fname, Path(vault))
-            seen.add(key)
+            seen[key] = None
             rep.new_items += 1
             rep.titles.append(item["title"])
             kept += 1

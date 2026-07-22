@@ -40,6 +40,20 @@ def test_radar_crawl_dedup_skips_seen(tmp_path: Path, monkeypatch):
     assert len(list((tmp_path / "00_Inbox").glob("*_radar_*.md"))) == 2   # không nạp lại
 
 
+def test_seen_ledger_prunes_by_recency_not_alphabet(tmp_path: Path):
+    # BUG cũ: sorted(seen)[-5000:] giữ 5000 alphabet-CAO, không phải 5000 gần nhất → link mới
+    # alphabet-thấp ('a...') bị prune oan → re-crawl thành note trùng. Fix: giữ theo thứ tự chèn.
+    seen: dict[str, None] = {}
+    for i in range(4999):
+        seen[f"z-old-{i}"] = None            # CŨ, alphabet cao — chèn trước
+    for i in range(200):
+        seen[f"a-new-{i}"] = None            # MỚI, alphabet thấp — chèn sau (gần đây)
+    radar._save_seen(tmp_path, seen)
+    kept = radar._load_seen(tmp_path)
+    assert len(kept) == 5000
+    assert all(f"a-new-{i}" in kept for i in range(200))   # link mới GIỮ (recency), 0 prune oan
+
+
 def test_radar_feed_failure_isolated(tmp_path: Path, monkeypatch):
     def boom(url, timeout=15):
         if "bad" in url:

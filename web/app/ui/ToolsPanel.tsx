@@ -57,13 +57,33 @@ export function ToolsPanel() {
       </div>
 
       {result && (
-        <div
-          className={`notice ${result.ok ? "ok" : "err"}`}
-          style={{ marginTop: 16, whiteSpace: "pre-wrap", fontFamily: "var(--mono)", fontSize: 12 }}
-        >
-          {(result.ok ? "✓ " : "⚠️ ") + (result.label || "")}
-          {"\n"}
-          {result.output || result.error || ""}
+        <div className="notice" style={{ marginTop: 16 }}>
+          <div className={result.ok ? "" : "muted"} style={{ marginBottom: result.items?.length ? 10 : 0 }}>
+            {(result.ok ? "✓ " : "⚠️ ") + (result.label || "")}
+            {result.count != null ? ` — ${result.count} ${t("tools.newItems")}` : ""}
+            {result.links != null ? ` — ${result.links} link` : ""}
+            {result.error ? " — " + result.error : ""}
+            {result.output ? (
+              <div style={{ whiteSpace: "pre-wrap", fontFamily: "var(--mono)", fontSize: 12, marginTop: 6 }}>
+                {result.output}
+              </div>
+            ) : null}
+          </div>
+
+          {Array.isArray(result.items) && result.items.length > 0 && (
+            <div className="crawl-list">
+              {result.items.map((it: any, i: number) => (
+                <div key={i} className="crawl-item">
+                  <span className="crawl-t">{it.title}</span>
+                  {it.url && (
+                    <a className="crawl-link" href={it.url} target="_blank" rel="noreferrer">
+                      {t("tools.readDetail")} →
+                    </a>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
         </div>
       )}
 

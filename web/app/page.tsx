@@ -281,7 +281,7 @@ export default function App() {
               <div className="panel-head">
                 <h2>{t("nav.status")}</h2>
               </div>
-              <StatusPanel vault={vault} />
+              <StatusPanel vault={vault} onOpen={openNote} />
             </div>
           ) : (
             <HomeView vault={vault} pages={pages} onOpen={openNote} onView={setView} />

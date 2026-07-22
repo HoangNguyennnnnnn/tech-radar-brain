@@ -59,6 +59,13 @@ const vi: Dict = {
   "editor.hint": "Ctrl/⌘+S để lưu · markdown + [[wikilink]]",
   "editor.create": "Tạo trang này", "side.newNote": "+ Note mới",
   "side.newNotePrompt": "Tên note mới:",
+  "tools.newItems": "tin mới", "tools.readDetail": "đọc chi tiết",
+  "status.autolink": "Nối lại (autolink)", "status.autolinking": "Đang nối…",
+  "status.orphanList": "Trang mồ côi (chưa trang nào trỏ tới — bấm mở):",
+  "status.brokenList": "Link gãy (trỏ tới trang không tồn tại):",
+  "status.staleList": "Trang cũ lâu chưa cập nhật:",
+  "status.orphanHelp": "Mồ côi = chưa trang nào link TỚI nó. Cách sửa: bấm 'Nối lại' (tự gắn [[link]] mọi lần nhắc tên/alias), hoặc mở trang khác thêm [[Tên trang]] thủ công. Trang khái niệm rất mới thường mồ côi tới khi có nội dung nhắc tới — không sao.",
+  "status.linkResult": "Đã nối {n} link.",
 };
 
 const en: Dict = {
@@ -111,6 +118,13 @@ const en: Dict = {
   "editor.hint": "Ctrl/⌘+S to save · markdown + [[wikilink]]",
   "editor.create": "Create this page", "side.newNote": "+ New note",
   "side.newNotePrompt": "New note title:",
+  "tools.newItems": "new items", "tools.readDetail": "read more",
+  "status.autolink": "Re-link (autolink)", "status.autolinking": "Linking…",
+  "status.orphanList": "Orphan pages (nothing links here — click to open):",
+  "status.brokenList": "Broken links (pointing to non-existent pages):",
+  "status.staleList": "Stale pages (not updated in a while):",
+  "status.orphanHelp": "Orphan = no page links TO it. Fix: click 'Re-link' (auto-adds [[links]] wherever the name/alias is mentioned), or open another page and add [[Title]] manually. Brand-new concept pages are usually orphans until something references them — that's fine.",
+  "status.linkResult": "Added {n} links.",
 };
 
 const ja: Dict = {
@@ -163,6 +177,13 @@ const ja: Dict = {
   "editor.hint": "Ctrl/⌘+S で保存 · markdown + [[wikilink]]",
   "editor.create": "このページを作成", "side.newNote": "+ 新規ノート",
   "side.newNotePrompt": "新規ノートのタイトル:",
+  "tools.newItems": "件の新着", "tools.readDetail": "詳細を読む",
+  "status.autolink": "再リンク（autolink）", "status.autolinking": "リンク中…",
+  "status.orphanList": "孤立ページ（どこからもリンクされていない — クリックで開く）:",
+  "status.brokenList": "リンク切れ（存在しないページを指す）:",
+  "status.staleList": "更新が古いページ:",
+  "status.orphanHelp": "孤立 = そのページへのリンクが無い状態。修正: 「再リンク」を押す（名前/エイリアスの言及に自動で [[link]] を付与）か、他ページに [[タイトル]] を手動で追加。新規のコンセプトページは、参照されるまで孤立が普通です — 問題ありません。",
+  "status.linkResult": "{n} 件のリンクを追加しました。",
 };
 
 export const dicts: Record<Lang, Dict> = { vi, en, ja };

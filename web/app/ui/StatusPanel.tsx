@@ -4,24 +4,52 @@ import { api, type VaultKey } from "@/lib/api";
 import { Icon } from "./icons";
 import { useLang } from "./LangProvider";
 
-export function StatusPanel({ vault }: { vault: VaultKey }) {
+export function StatusPanel({
+  vault,
+  onOpen,
+}: {
+  vault: VaultKey;
+  onOpen?: (t: string) => void;
+}) {
   const { t } = useLang();
   const [s, setS] = useState<any>(null);
   const [lint, setLint] = useState<any>(null);
   const [linting, setLinting] = useState(false);
+  const [relinking, setRelinking] = useState(false);
+  const [msg, setMsg] = useState("");
 
   useEffect(() => {
     setLint(null);
     setS(null);
+    setMsg("");
     (async () => setS(await api.status(vault)))();
   }, [vault]);
 
   const runLint = async () => {
     setLinting(true);
+    setMsg("");
     const r = await api.status(vault, true);
     setS(r);
     setLint(r.lint || null);
     setLinting(false);
+  };
+
+  const relink = async () => {
+    setRelinking(true);
+    setMsg("");
+    try {
+      const r = await fetch("/api/tools", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ action: "autolink", vault }),
+      }).then((x) => x.json());
+      setMsg(r.error ? "⚠️ " + r.error : t("status.linkResult", { n: r.links ?? 0 }));
+      await runLint(); // cập nhật lại orphan sau khi nối
+    } catch (e: any) {
+      setMsg("⚠️ " + (e.message || String(e)));
+    } finally {
+      setRelinking(false);
+    }
   };
 
   if (!s)
@@ -30,6 +58,24 @@ export function StatusPanel({ vault }: { vault: VaultKey }) {
         <span className="spinner" /> {t("common.loading")}
       </div>
     );
+
+  const list = (titleKey: string, items?: string[]) =>
+    Array.isArray(items) && items.length > 0 ? (
+      <div className="lint-sec">
+        <div className="lint-head">{t(titleKey)}</div>
+        <div className="lint-list">
+          {items.map((it) => {
+            // broken có dạng "Trang → [[target]]" → tách phần tên trang để mở.
+            const name = it.split(" → ")[0];
+            return (
+              <button key={it} className="lint-item" onClick={() => onOpen?.(name)}>
+                {it}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    ) : null;
 
   return (
     <>
@@ -56,7 +102,7 @@ export function StatusPanel({ vault }: { vault: VaultKey }) {
             <Icon.obsidian width={15} height={15} /> {t("status.openObsidian")}
           </a>
         )}
-        <button className="btn" onClick={runLint} disabled={linting}>
+        <button className="btn" onClick={runLint} disabled={linting || relinking}>
           {linting ? (
             <>
               <span className="spinner" /> {t("status.linting")}
@@ -65,37 +111,56 @@ export function StatusPanel({ vault }: { vault: VaultKey }) {
             t("status.lint")
           )}
         </button>
+        <button className="btn btn-primary" onClick={relink} disabled={relinking || linting}>
+          {relinking ? (
+            <>
+              <span className="spinner" /> {t("status.autolinking")}
+            </>
+          ) : (
+            t("status.autolink")
+          )}
+        </button>
       </div>
 
-      {s.lintError && (
-        <div className="notice err" style={{ marginTop: 16 }}>
-          ⚠️ {s.lintError}
-        </div>
-      )}
+      {msg && <div className="notice ok" style={{ marginTop: 14 }}>{msg}</div>}
+      {s.lintError && <div className="notice err" style={{ marginTop: 16 }}>⚠️ {s.lintError}</div>}
 
       {lint && (
-        <div className="stats" style={{ marginTop: 16 }}>
-          <div className="stat">
-            <div className="n" style={{ color: lint.broken_links ? "var(--bad)" : "var(--good)" }}>
-              {lint.broken_links}
+        <>
+          <div className="stats" style={{ marginTop: 16 }}>
+            <div className="stat">
+              <div className="n" style={{ color: lint.broken_links ? "var(--bad)" : "var(--good)" }}>
+                {lint.broken_links}
+              </div>
+              <div className="l">{t("status.broken")}</div>
             </div>
-            <div className="l">{t("status.broken")}</div>
-          </div>
-          <div className="stat">
-            <div className="n">{lint.orphans}</div>
-            <div className="l">{t("status.orphan")}</div>
-          </div>
-          <div className="stat">
-            <div className="n">{lint.stale}</div>
-            <div className="l">{t("status.stale")}</div>
-          </div>
-          <div className="stat">
-            <div className="n" style={{ color: lint.contradictions ? "var(--warn)" : undefined }}>
-              {lint.contradictions ?? 0}
+            <div className="stat">
+              <div className="n" style={{ color: lint.orphans ? "var(--warn)" : "var(--good)" }}>
+                {lint.orphans}
+              </div>
+              <div className="l">{t("status.orphan")}</div>
             </div>
-            <div className="l">{t("status.contradiction")}</div>
+            <div className="stat">
+              <div className="n">{lint.stale}</div>
+              <div className="l">{t("status.stale")}</div>
+            </div>
+            <div className="stat">
+              <div className="n" style={{ color: lint.contradictions ? "var(--warn)" : undefined }}>
+                {lint.contradictions ?? 0}
+              </div>
+              <div className="l">{t("status.contradiction")}</div>
+            </div>
           </div>
-        </div>
+
+          {lint.orphans > 0 && (
+            <p className="muted small" style={{ marginTop: 14, lineHeight: 1.6 }}>
+              {t("status.orphanHelp")}
+            </p>
+          )}
+          {list("status.brokenList", lint.broken_list)}
+          {list("status.orphanList", lint.orphan_list)}
+          {list("status.staleList", lint.stale_list)}
+        </>
       )}
     </>
   );

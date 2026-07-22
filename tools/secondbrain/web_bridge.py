@@ -19,6 +19,30 @@ from pathlib import Path
 from typing import Any
 
 
+def _recent_inbox_items(vault: str, limit: int = 25) -> list[dict]:
+    """Đọc N note thô MỚI NHẤT trong 00_Inbox → [{title, url}] cho UI hiện + link 'đọc chi tiết'."""
+    import re as _re
+    from pathlib import Path
+
+    import frontmatter
+    inbox = Path(vault) / "00_Inbox"
+    files = sorted(inbox.glob("*radar*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
+    out: list[dict] = []
+    for f in files[: max(limit, 1)]:
+        try:
+            post = frontmatter.load(f)
+        except Exception:  # noqa: BLE001 — file hỏng → bỏ
+            continue
+        m = _re.search(r"(?m)^#\s+(.+)$", post.content)          # H1 = tiêu đề bài thật
+        title = (m.group(1).strip() if m else f.stem)
+        url = str(post.get("source") or "")
+        if not url:                                              # fallback: URL đầu trong body
+            um = _re.search(r"https?://\S+", post.content)
+            url = um.group(0) if um else ""
+        out.append({"title": title[:120], "url": url})
+    return out
+
+
 def _pages(res_pages: list[dict]) -> list[dict]:
     """Rút gọn page dict của engine về đúng thứ UI cần (title/snippet/coverage/status/path)."""
     out = []
@@ -138,7 +162,24 @@ def handle(req: dict) -> dict[str, Any]:
             "stale": len(rep.stale),
             "missing_frontmatter": len(rep.missing_frontmatter),
             "contradictions": len(rep.contradictions),
+            # + DANH SÁCH tên cụ thể (để UI hiện file nào, bấm mở) — cắt 60 tránh phình.
+            "orphan_list": list(rep.orphans)[:60],
+            "stale_list": list(rep.stale)[:60],
+            "broken_list": list(rep.broken_links)[:60],
         }
+
+    if cmd == "autolink":
+        # Nối [[wikilink]] cho mọi lần nhắc tên/alias trang chưa link → DE-ORPHAN (0 LLM).
+        from . import wikilink
+        res = wikilink.run(vault, apply=True, review=False)
+        return {"links": res.get("links", 0)}
+
+    if cmd == "crawl":
+        # Crawl tin + TRẢ VỀ danh sách item kèm link (user muốn 'đường dẫn tới chi tiết').
+        from . import radar
+        r = radar.crawl(vault, days=req.get("days", 7), enrich=req.get("enrich", False))
+        return {"new_items": r.new_items, "off_topic": r.off_topic,
+                "items": _recent_inbox_items(vault, r.new_items or 25)}
 
     return {"error": f"unknown cmd: {cmd}"}
 

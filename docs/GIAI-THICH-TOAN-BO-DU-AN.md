@@ -84,6 +84,14 @@ ingest**; query-time gần như **0 LLM** (chỉ tìm trên tri thức đã chư
 - `radar-vault/` → MCP server **`tech-radar`** = tin công nghệ/AI.
 - Phân biệt bằng `SB_VAULT_PATH`. Cùng một engine phục vụ cả hai.
 
+### 2.2b. File hệ thống trong `_meta/` (KHÔNG phải trang tri thức)
+`_Wiki/_meta/` chứa file hệ thống (lọc khỏi graph). Bảng đầy đủ + "sửa tay được không" ở
+[`_SCHEMA.md` §5](../vault/_Wiki/_meta/_SCHEMA.md). Tóm tắt: `index.md`/`log.md`/`_Persona.md`/
+`_SCHEMA.md` (theo dõi git) · **`.radar_seen.json`** = ledger chống-lặp crawl (list URL đã nạp, trần
+**5000 gần nhất** theo thứ tự chèn — máy tự ghi, **đừng sửa tay**; theo dõi git nên đổi mỗi crawl →
+đôi khi xung đột merge, xử lý bằng lấy bản mới/union, **vô hại**) · `.error_book.jsonl`/`.embcache.json`/
+`.linkcache.json` = sổ lỗi + cache (gitignore, tái tạo được).
+
 ### 2.3. Bốn mặt tiền (cùng đọc/ghi 1 vault)
 1. **CLI** `uv run sb …` (power-user).
 2. **Web Control Panel** (Next.js, `localhost:8765`) — mặt tiền chính cho non-tech.

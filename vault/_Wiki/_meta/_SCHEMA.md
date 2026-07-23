@@ -1,6 +1,6 @@
 ---
 type: schema
-updated: 2026-07-20
+updated: 2026-07-23
 ---
 
 # _SCHEMA — Hợp đồng bảo trì LLM-Wiki
@@ -100,11 +100,29 @@ Rà + đề xuất: mâu thuẫn · orphan · broken link · stale · thiếu cr
 · `review_by` quá hạn · write-back chưa review. Error Book giữ sổ 7 loại lỗi bền + biến lỗi lặp
 thành luật. `--fix` = Layer-1 an toàn (rebuild index).
 
-## 5. index.md & log.md
+## 5. Các file trong `_meta/` (hệ thống — phần lớn KHÔNG sửa tay)
 
-- **index.md** — *content-oriented*. Catalog mọi trang, mỗi dòng: `- [[Trang]] — tóm tắt`. Cập
-  nhật mỗi ingest (`sb wiki index` sinh lại). Đọc đầu tiên khi query.
-- **log.md** — *chronological*, append-only. Prefix `## [YYYY-MM-DD] <op> | <title>`.
+`_meta/` chứa file **hệ thống** (không phải trang tri thức) — đã lọc khỏi graph view. Ba loại:
+tài liệu (người + LLM đọc/sửa), **trạng thái do máy tự ghi** (đừng sửa tay), và **cache** (tái
+tạo được, gitignore).
+
+| File | Là gì | Ai ghi | Git | Sửa tay? |
+|---|---|---|:--:|---|
+| `index.md` | Catalog mọi trang: `- [[Trang]] — tóm tắt`. **Đọc đầu tiên khi query.** | LLM (`sb wiki index`, mỗi ingest) | ✅ theo dõi | Không — **sinh lại được** |
+| `log.md` | Nhật ký *append-only*: `## [YYYY-MM-DD] <op> \| <title>` | mọi lệnh (ingest/query/lint/save) | ✅ theo dõi | Không |
+| `_Persona.md` | Hồ sơ chủ nhân → tiêm vào mọi câu trả lời | `sb wiki persona` (LLM) | ✅ theo dõi | Được (rồi để `status: evergreen`) |
+| `_SCHEMA.md` | **File này** — hợp đồng bảo trì wiki | người + LLM co-evolve | ✅ theo dõi | Được |
+| `.radar_seen.json` | **Ledger chống-lặp crawl**: list URL ĐÃ nạp, giữ **5000 GẦN NHẤT** (theo thứ tự chèn, KHÔNG alphabet — kẻo prune oan link mới) → mỗi tin nạp đúng 1 lần | `radar crawl` (máy) | ✅ theo dõi | **KHÔNG** — xoá = re-crawl thành note trùng |
+| `.error_book.jsonl` | Sổ lỗi bền 7 loại (evolvability, constraint injection) | `sb wiki errorbook` (máy) | ❌ gitignore | Không |
+| `.embcache.json` | Cache vector embedding (tăng tốc search/link) | search/link (máy) | ❌ gitignore | Không |
+| `.linkcache.json` | Cache auto-link (chỉ vault cá nhân) | linking (máy) | ❌ gitignore | Không |
+
+> **Về `.radar_seen.json` — KHÔNG phải lỗi, chỉ là file trạng thái máy ghi:** nó JSON hợp lệ, bị
+> **chặn trần 5000 dòng** (không phình vô hạn). Vì được **theo dõi trong git và ghi lại mỗi lần
+> crawl**, nó **đổi liên tục** và có thể **xung đột khi merge/pull** (nightly ghi ↔ `backup.ps1`
+> pull). Cách xử lý: lấy bản mới hơn (`git checkout --theirs`) hoặc union — ledger chỉ cần chứa các
+> URL đã thấy, thừa vài dòng **vô hại**. Muốn hết xung đột hẳn: **gitignore** nó (đánh đổi: máy mới
+> clone sẽ crawl lại 1 lượt, nhưng khớp-chủ-đề sẽ gộp về note cũ nên không sinh trùng lâu dài).
 
 ## 6. Bối cảnh lịch sử (GraphRAG/Neo4j — ĐÃ GỠ)
 
@@ -115,6 +133,7 @@ quy mô vừa (~vài trăm trang), `index.md` + wiki liên kết + hybrid search
 ## 7. Cơ chế đang chạy (chi tiết ở docs/KIEN-TRUC-PHUONG-PHAP.md)
 
 WiCER (chống mất fact) · Error Book (tự-tiến-hoá, constraint injection) · hybrid search (BM25 +
-cosine + title-boost + recency + PPR liên tưởng) · reranker cross-encoder opt-in (`SB_RERANKER`)
-· cascade auto-wikilink (T0 Aho-Corasick / T1 margin / semantic gate) · multi-hop bandit ·
+cosine + title-boost + recency + PPR liên tưởng) · reranker cross-encoder opt-in (`SB_RERANKER`
+hoặc toggle web 🎯 "Chính xác cao") · cascade auto-wikilink (T0 Aho-Corasick / T1 margin / semantic
+gate) · multi-hop bandit (CLI `--multihop` / MCP `wiki_read` / toggle web 🔎 "Đa bước") ·
 memory evolution (add/update/supersede) · multi-AI routing (compile/cheap/privacy).

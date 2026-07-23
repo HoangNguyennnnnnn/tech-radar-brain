@@ -32,7 +32,7 @@ _TEMPLATE_FILE = {
 # Nhãn mặc định khi note KHÔNG có tiêu đề → dùng đặt tên file (Notes/YYYY-MM-DD <nhãn>).
 _KIND_SLUG = {
     "basic": "Ghi chú", "idea": "Ý tưởng", "task": "Việc",
-    "meeting": "Họp", "study": "Học", "research": "Nghiên cứu",
+    "meeting": "Họp", "study": "Học", "research": "Nghiên cứu", "plan": "Kế hoạch",
 }
 
 
@@ -232,6 +232,36 @@ def handle(req: dict) -> dict[str, Any]:
             return {"error": "path không hợp lệ"}
         fp.parent.mkdir(parents=True, exist_ok=True)
         fp.write_text(body, encoding="utf-8")
+        return {"ok": True, "rel": rel}
+
+    if cmd == "append_note":    # GOM phát hiện/ý hay khi chat vào 1 note theo NGÀY
+        import datetime as _dt
+
+        kind = str(req.get("template") or "research")
+        block = str(req.get("block") or "").strip()
+        if not block:
+            return {"error": "block rỗng"}
+        vroot = Path(vault)
+        today = _dt.date.today().isoformat()
+        if kind == "daily":
+            rel = f"Daily/{today}.md"
+        else:                    # note GOM ỔN ĐỊNH theo ngày → mọi phát hiện cùng ngày dồn 1 chỗ
+            rel = f"Notes/{today} {_KIND_SLUG.get(kind, 'Ghi chú')}.md"
+        fp = (vroot / rel).resolve()
+        if vroot.resolve() not in fp.parents or fp.parent.name not in _RAW_DIRS:
+            return {"error": "path không hợp lệ"}
+        fp.parent.mkdir(parents=True, exist_ok=True)
+        if not fp.exists():      # chưa có → khởi tạo từ mẫu (nếu có) rồi mới nối
+            tname = _TEMPLATE_FILE.get(kind)
+            tmpl = vroot / "_Templates" / f"{tname}.md" if tname else None
+            if tmpl and tmpl.exists():
+                head = _sub_template(tmpl.read_text(encoding="utf-8"), "")
+            else:
+                label = _KIND_SLUG.get(kind, "")
+                head = f"---\ntype: note\ndate: {today}\n---\n\n# {today} {label}\n"
+            fp.write_text(head, encoding="utf-8")
+        with fp.open("a", encoding="utf-8") as f:
+            f.write("\n\n" + block + "\n")
         return {"ok": True, "rel": rel}
 
     if cmd == "lint":

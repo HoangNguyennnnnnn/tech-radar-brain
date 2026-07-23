@@ -14,6 +14,7 @@ import { StatusPanel } from "./ui/StatusPanel";
 import { QuickSwitcher } from "./ui/QuickSwitcher";
 import { Modal } from "./ui/Modal";
 import { QuickAdd } from "./ui/QuickAdd";
+import { PeekPanel } from "./ui/PeekPanel";
 
 type View = "home" | "note" | "graph" | "capture" | "tools" | "status";
 
@@ -94,6 +95,7 @@ export default function App() {
   const [addOpen, setAddOpen] = useState(false);
   const [addStart, setAddStart] = useState<{ view?: "menu" | "add"; template?: string } | undefined>();
   const [createMenu, setCreateMenu] = useState(false);
+  const [peekTitle, setPeekTitle] = useState("");
 
   const openCreate = (template: string) => {
     setAddStart({ template });
@@ -336,7 +338,7 @@ export default function App() {
             <GraphView vault={vault} onOpen={openNote} />
           ) : view === "capture" ? (
             <div className="ob-panel ob-panel-chat">
-              <ChatPanel vault={vault} />
+              <ChatPanel vault={vault} onPeek={setPeekTitle} />
             </div>
           ) : view === "tools" ? (
             <div className="ob-panel">
@@ -361,6 +363,18 @@ export default function App() {
       <Modal open={addOpen} onClose={() => setAddOpen(false)} title={t("quick.title")} wide>
         <QuickAdd vault={vault} start={addStart} onClose={() => setAddOpen(false)} />
       </Modal>
+      {peekTitle && (
+        <PeekPanel
+          vault={vault}
+          title={peekTitle}
+          onClose={() => setPeekTitle("")}
+          onNavigate={setPeekTitle}
+          onOpenFull={(tt) => {
+            setPeekTitle("");
+            openNote(tt);
+          }}
+        />
+      )}
     </div>
   );
 }

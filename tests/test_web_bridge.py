@@ -41,6 +41,18 @@ def test_save_raw_writes_in_notes_dir(tmp_path: Path):
     assert (tmp_path / "Notes" / "a.md").read_text(encoding="utf-8") == "hello"
 
 
+def test_append_note_collects_into_stable_day_note(tmp_path: Path):
+    a = web_bridge.handle(
+        {"cmd": "append_note", "vault": str(tmp_path), "template": "research", "block": "## A\nx"},
+    )
+    b = web_bridge.handle(
+        {"cmd": "append_note", "vault": str(tmp_path), "template": "research", "block": "## B\ny"},
+    )
+    assert a["rel"] == b["rel"] and a["rel"].startswith("Notes/")   # GOM cùng 1 note theo ngày
+    txt = (tmp_path / a["rel"]).read_text(encoding="utf-8")
+    assert "## A" in txt and "## B" in txt                          # cả 2 phát hiện còn nguyên
+
+
 def test_save_raw_blocks_traversal_and_non_raw_dirs(tmp_path: Path):
     # ra NGOÀI vault → chặn
     bad = web_bridge.handle(

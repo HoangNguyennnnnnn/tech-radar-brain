@@ -17,6 +17,13 @@ export async function POST(req: NextRequest) {
       );
       return NextResponse.json(res);
     }
+    if (body.action === "append") {
+      const res = await runBridge(
+        { cmd: "append_note", vault: v.dir, template: body.template || "research", block: body.block },
+        30_000,
+      );
+      return NextResponse.json(res);
+    }
     const res = await runBridge(
       { cmd: "new_note", vault: v.dir, template: body.template || "daily", title: body.title || "" },
       30_000,

@@ -53,14 +53,55 @@ function buildHistory(th: Thread): string {
   return parts.join("\n\n");
 }
 
-export function ChatPanel({ vault }: { vault: VaultKey }) {
+// Chế độ chat theo NGỮ CẢNH việc — định hình đầu ra (backend có template riêng mỗi mode).
+const CHAT_MODES = [
+  { key: "chat", icon: "💬", labelKey: "mode.chat" },
+  { key: "study", icon: "📚", labelKey: "mode.study" },
+  { key: "research", icon: "🔬", labelKey: "mode.research" },
+  { key: "plan", icon: "🗺️", labelKey: "mode.plan" },
+] as const;
+// Nút 💾 Lưu phát hiện → gom vào note theo ngày (đích tuỳ loại).
+const SAVE_TARGETS = [
+  { key: "research", icon: "🔬", labelKey: "note.research" },
+  { key: "study", icon: "📚", labelKey: "note.study" },
+  { key: "basic", icon: "📝", labelKey: "note.basic" },
+  { key: "daily", icon: "📅", labelKey: "note.daily" },
+] as const;
+
+export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: string) => void }) {
   const { t } = useLang();
   const [threads, setThreads] = useState<Thread[]>([]);
   const [activeId, setActiveId] = useState<string>("");
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
   const [deep, setDeep] = useState(false);
+  const [chatMode, setChatMode] = useState<string>("chat");
+  const [saveFor, setSaveFor] = useState<number | null>(null); // index tin đang mở menu Lưu
+  const [savedFor, setSavedFor] = useState<string>(""); // "idx:target" vừa lưu
   const endRef = useRef<HTMLDivElement>(null);
+
+  // Bấm [[link]] trong bong bóng chat → peek trang (không rời hội thoại).
+  const onMsgClick = (e: React.MouseEvent) => {
+    const a = (e.target as HTMLElement).closest("a");
+    if (!a || !onPeek) return;
+    const href = a.getAttribute("href") || "";
+    if (href.startsWith("wiki:")) {
+      e.preventDefault();
+      onPeek(decodeURIComponent(href.slice(5)));
+    }
+  };
+
+  const saveInsight = async (m: Msg, i: number, target: string) => {
+    const q = i > 0 && active?.messages[i - 1]?.role === "user" ? active.messages[i - 1].content : "";
+    const time = new Date().toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
+    const block = `## [${time}] ${q}\n${m.content}`;
+    setSaveFor(null);
+    const r = await api.append(vault, target, block).catch(() => null);
+    if (r?.ok) {
+      setSavedFor(`${i}:${target}`);
+      setTimeout(() => setSavedFor(""), 2500);
+    }
+  };
 
   // nạp thread theo vault (đổi vault → đổi kho hội thoại)
   useEffect(() => {
@@ -152,7 +193,7 @@ export function ChatPanel({ vault }: { vault: VaultKey }) {
       })
       .catch(() => {});
     try {
-      const r = await api.chat(vault, question, history, deep);
+      const r = await api.chat(vault, question, history, { mode: chatMode, deep });
       if (r.error) patchLast({ pending: false, error: r.error });
       else
         patchLast({
@@ -253,7 +294,7 @@ export function ChatPanel({ vault }: { vault: VaultKey }) {
             </div>
           </div>
         ) : (
-          <div className="chat-msgs">
+          <div className="chat-msgs" onClick={onMsgClick}>
             {active.messages.map((m, i) => (
               <div key={i} className={`msg ${m.role}`}>
                 <div className="msg-role">{m.role === "user" ? t("chat.you") : t("chat.ai")}</div>
@@ -275,14 +316,37 @@ export function ChatPanel({ vault }: { vault: VaultKey }) {
                         {t("ask.sources")} ({m.pages.length})
                       </summary>
                       {m.pages.map((p) => (
-                        <div key={p.title} className="msg-src-item">
+                        <button
+                          key={p.title}
+                          className="msg-src-item"
+                          onClick={() => onPeek?.(p.title)}
+                        >
                           <b>{p.title}</b>
                           {p.snippet && <div className="muted small">{p.snippet}</div>}
-                        </div>
+                        </button>
                       ))}
                     </details>
                   )}
                 </div>
+                {m.role === "assistant" && m.content && !m.pending && (
+                  <div className="msg-actions">
+                    <button className="msg-save" onClick={() => setSaveFor(saveFor === i ? null : i)}>
+                      💾 {t("chat.save")}
+                    </button>
+                    {saveFor === i && (
+                      <div className="save-menu">
+                        {SAVE_TARGETS.map((s) => (
+                          <button key={s.key} onClick={() => saveInsight(m, i, s.key)}>
+                            {s.icon} {t(s.labelKey)}
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                    {savedFor.startsWith(`${i}:`) && (
+                      <span className="msg-saved">✓ {t("chat.savedTo")}</span>
+                    )}
+                  </div>
+                )}
               </div>
             ))}
             <div ref={endRef} />
@@ -291,10 +355,21 @@ export function ChatPanel({ vault }: { vault: VaultKey }) {
       </div>
 
       <div className="chat-input">
+        <div className="chat-modes">
+          {CHAT_MODES.map((mo) => (
+            <button
+              key={mo.key}
+              className={`chat-modepill${chatMode === mo.key ? " on" : ""}`}
+              onClick={() => setChatMode(mo.key)}
+            >
+              {mo.icon} {t(mo.labelKey)}
+            </button>
+          ))}
+        </div>
         <textarea
           rows={2}
           value={input}
-          placeholder={t("chat.placeholder")}
+          placeholder={t(`chat.ph.${chatMode}`)}
           onChange={(e) => setInput(e.target.value)}
           onKeyDown={(e) => {
             if (e.key === "Enter" && !e.shiftKey) {

@@ -21,14 +21,22 @@ export const api = {
   search: (vault: VaultKey, q: string) =>
     jget(`/api/search?vault=${vault}&q=${encodeURIComponent(q)}`),
   ask: (vault: VaultKey, question: string) => jpost(`/api/ask`, { vault, question }),
-  // Chat: mặc định model NHANH (task=cheap Gemini) + history cửa sổ trượt (client tự cắt) → rẻ +
-  // nhanh; `deep`=true dùng model mạnh (task=compile) khi cần câu trả lời sâu.
-  chat: (vault: VaultKey, question: string, history: string, deep = false) =>
+  // Chat: model NHANH (cheap) + history cửa sổ trượt; `mode` định hình đầu ra theo việc
+  // (chat/study/research/plan); `deep`=true dùng model mạnh (compile) cho câu cần suy luận sâu.
+  chat: (
+    vault: VaultKey,
+    question: string,
+    history: string,
+    opts?: { mode?: string; deep?: boolean },
+  ) =>
     jpost(`/api/ask`, {
       vault, question, history,
-      task: deep ? "compile" : "cheap",
-      mode: deep ? "qa" : "chat", // nhanh = mẫu chat súc tích; sâu = mẫu qa đầy đủ
+      task: opts?.deep ? "compile" : "cheap",
+      mode: opts?.mode || "chat",
     }),
+  // GOM phát hiện/ý hay khi chat vào 1 note theo ngày (research/study/basic/daily).
+  append: (vault: VaultKey, template: string, block: string) =>
+    jpost(`/api/note`, { action: "append", vault, template, block }),
   // Nén hồi quy (recursive summarization): gộp lượt cũ vào 1 tóm tắt bền → trí nhớ hội thoại tầng 2.
   summarize: (old: string, turns: string) => jpost(`/api/summarize`, { old, turns }),
   // Tạo note thô từ mẫu (Daily/Họp/Học/Nghiên cứu) + lưu note đã sửa (vùng Daily/Notes).

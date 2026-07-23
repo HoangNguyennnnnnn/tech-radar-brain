@@ -2224,9 +2224,56 @@ mục "Độ tin cậy", KHÔNG lặp lại câu hỏi — trả lời thẳng.
 {src}
 """
 
+# Chế độ chat theo NGỮ CẢNH việc (học/nghiên cứu/kế hoạch) — vẫn súc tích, vẫn trích [[nguồn]],
+# nhưng ĐỊNH HÌNH đầu ra cho đúng việc → hỗ trợ ghi chú/lập kế hoạch khi học & nghiên cứu.
+_TEMPLATE_STUDY = """Bạn là GIA SƯ của người dùng. Trả lời bằng TIẾNG VIỆT, dễ hiểu, dựa CHỈ trên \
+wiki dưới đây (KHÔNG bịa; thiếu thì nói thẳng). Trình bày gọn:
+- Giải thích cốt lõi (2–4 câu, thêm ví dụ nếu giúp hiểu).
+- **Nên học tiếp:** 1–2 khái niệm liên quan (nhắc [[Tên trang]] nếu có).
+- **Tự kiểm:** 1 câu hỏi ngắn để người học tự trả lời.
+KHÔNG viết tiêu đề ##, KHÔNG lặp lại câu hỏi.
+
+# Câu hỏi
+{question}
+
+# Trang wiki liên quan
+{src}
+"""
+
+_TEMPLATE_RESEARCH = """Bạn là TRỢ LÝ NGHIÊN CỨU. Trả lời bằng TIẾNG VIỆT, dựa CHỈ trên wiki dưới \
+đây (KHÔNG bịa). Trình bày:
+- **Phát hiện chính:** 2–4 gạch đầu dòng, mỗi ý gắn trích [[nguồn]].
+- **Khoảng trống:** wiki CHƯA trả lời được gì (nếu phủ hết: "không").
+- **Hỏi tiếp:** 1–2 câu hỏi đáng đào tiếp.
+KHÔNG viết tiêu đề ## thừa, KHÔNG lặp lại câu hỏi.
+
+# Câu hỏi
+{question}
+
+# Trang wiki liên quan
+{src}
+"""
+
+_TEMPLATE_PLAN = """Bạn là TRỢ LÝ LẬP KẾ HOẠCH. Dựa trên wiki dưới đây + câu hỏi, đưa KẾ HOẠCH \
+bằng TIẾNG VIỆT (KHÔNG bịa; dùng ý wiki thì trích [[nguồn]]):
+- **Mục tiêu:** 1 câu.
+- **Các bước:** danh sách đánh số, mỗi bước CỤ THỂ & khả thi.
+- **Chuẩn bị / rủi ro:** vài gạch đầu dòng ngắn.
+KHÔNG lặp lại câu hỏi.
+
+# Câu hỏi
+{question}
+
+# Trang wiki liên quan
+{src}
+"""
+
 _REPORT_TEMPLATES: dict[str, str] = {
     "qa": _TEMPLATE_QA,
     "chat": _TEMPLATE_CHAT,
+    "study": _TEMPLATE_STUDY,
+    "research": _TEMPLATE_RESEARCH,
+    "plan": _TEMPLATE_PLAN,
     "news": _TEMPLATE_NEWS,
     "deepdive": _TEMPLATE_DEEPDIVE,
     "daily": _TEMPLATE_DAILY,

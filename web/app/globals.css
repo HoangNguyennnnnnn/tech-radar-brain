@@ -399,6 +399,28 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
   .quick-grid { grid-template-columns: 1fr; }
 }
 
+/* ============ Chat: chế độ + lưu phát hiện + peek ============ */
+.chat-modes { display: flex; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; }
+.chat-modepill { background: var(--panel-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px; font: inherit; font-size: 12.5px; color: var(--muted); cursor: pointer; }
+.chat-modepill.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.msg-actions { position: relative; margin-top: 3px; display: flex; align-items: center; gap: 8px; }
+.msg.user .msg-actions { display: none; }
+.msg-save { background: transparent; border: 0; color: var(--faint); font: inherit; font-size: 11.5px; cursor: pointer; padding: 2px 5px; border-radius: 6px; }
+.msg-save:hover { color: var(--accent-ink); background: var(--accent-soft); }
+.msg-saved { color: var(--good); font-size: 11.5px; }
+.save-menu { position: absolute; top: 100%; left: 0; z-index: 20; margin-top: 3px; background: var(--panel); border: 1px solid var(--line-strong); border-radius: 9px; box-shadow: var(--shadow); padding: 4px; display: flex; flex-direction: column; gap: 1px; min-width: 158px; }
+.save-menu button { display: flex; align-items: center; gap: 8px; text-align: left; background: transparent; border: 0; font: inherit; font-size: 12.5px; color: var(--ink); padding: 7px 9px; border-radius: 6px; cursor: pointer; }
+.save-menu button:hover { background: var(--accent-soft); color: var(--accent-ink); }
+.msg-src-item { display: block; width: 100%; text-align: left; background: transparent; border: 0; border-top: 1px solid var(--line); cursor: pointer; font: inherit; padding: 6px 0; }
+.msg-src-item:hover b { color: var(--accent-ink); text-decoration: underline; }
+.peek-backdrop { position: fixed; inset: 0; z-index: 55; background: rgba(0, 0, 0, 0.35); }
+.peek { position: fixed; top: 0; right: 0; z-index: 56; height: 100vh; width: min(460px, 92vw); background: var(--panel); border-left: 1px solid var(--line-strong); box-shadow: var(--shadow); display: flex; flex-direction: column; animation: peek-in 0.16s ease; }
+@keyframes peek-in { from { transform: translateX(24px); opacity: 0.5; } to { transform: none; opacity: 1; } }
+.peek-head { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.peek-title { flex: 1; font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.peek-body { flex: 1; overflow-y: auto; padding: 16px 18px 40px; }
+.btn.small { padding: 4px 10px; font-size: 12px; }
+
 /* ============ Responsive (legacy tab shell) ============ */
 @media (max-width: 780px) {
   .app { grid-template-columns: 1fr; }

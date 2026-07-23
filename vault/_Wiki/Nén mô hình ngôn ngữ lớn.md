@@ -8,7 +8,7 @@ tags:
 - type/concept
 - auto-concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Nén mô hình ngôn ngữ lớn
@@ -21,6 +21,17 @@ Nén [[Large Language Model|mô hình ngôn ngữ lớn]] ([[Large Language Mode
 *   Các nghiên cứu gần đây liên tục tìm kiếm các phương pháp tối ưu hóa, nén token và phục vụ mô hình ([[LLM Serving]]) hiệu quả hơn, cho thấy đây là một lĩnh vực nghiên cứu kỹ thuật sôi động.
 
 ## Liên quan
+- [[Augmentation (LLM)]]
+- [[Huấn luyện tiền liên tục (Continual Pre-training)]]
+- [[Encoder-decoder compressor]]
+- [[Nén soft-token]]
+- [[Nén ngữ cảnh end-to-end]]
+- [[LCLM (Latent Context Language Models)]]
+- [[LLMLingua]]
+- [[Generalization Gap]]
+- [[Amortized Compression]]
+- [[KV Cache]]
+- [[Structured Knowledge Compilation]]
 - [[Self-verification (LLM)]]
 - [[Generation-time correction (LLM)]]
 - [[KV Cache Sharing and Disaggregation]]

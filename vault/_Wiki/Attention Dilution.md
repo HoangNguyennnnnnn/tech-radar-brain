@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Attention Dilution
@@ -23,6 +23,7 @@ Hiện tượng này đặc biệt liên quan đến các phương pháp như [[
 **Liên quan:** [[Full-context KV cache inference]], [[LLM Wiki Pattern by Andrej Karpathy]], [[Large Language Model]], [[Retrieval Augmented Generation]], [[RepLiQA]], [[Lost in the Middle Problem]].
 
 ## Liên quan
+- [[Context Bottleneck]]
 - [[Hallucination (LLM)]]
 - [[Information Loss (Compilation)]]
 - [[LLM Serving]]

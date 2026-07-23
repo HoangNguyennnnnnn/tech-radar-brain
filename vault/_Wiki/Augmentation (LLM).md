@@ -1,12 +1,13 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - '[[2026-07-23_230911495_ChainOfVerification|2026-07-23 230911495 ChainOfVerification]]'
+- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
 status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Augmentation (LLM)
@@ -23,6 +24,26 @@ updated: '2026-07-23'
 [[Augmentation (LLM)|Augmentation]] khác với [[Training-time correction (LLM)|sửa lỗi trong quá trình huấn luyện]] và [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]] ở chỗ nó không cố gắng thay đổi cách mô hình học hoặc suy luận nội tại, mà thay vào đó cung cấp cho mô hình các "công cụ" bên ngoài để thực hiện nhiệm vụ tốt hơn. Mặc dù [[Chain-of-Verification (CoVe)]] là một phương pháp [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]] dựa trên khả năng tự suy luận của LLM, nó có thể được coi là một dạng "tăng cường nội tại" hoặc có thể được kết hợp với các công cụ tăng cường bên ngoài để đạt hiệu quả cao hơn.
 
 ## Liên quan
+- [[LLM Wiki Pattern by Andrej Karpathy]]
+- [[Nén mô hình ngôn ngữ lớn]]
+- [[LLMLingua]]
+- [[Cache-Augmented Generation (CAG)]]
 - [[LLM Serving]]
 - [[LM vs LM]]
 - [[Self-verification (LLM)]]
+
+## Cập nhật [2026-07-24]
+
+[[Adapter (LCLM)]] là một thành phần kiến trúc trong [[LCLM (Latent Context Language Models)]]. Nó đóng vai trò cầu nối giữa encoder và decoder.
+
+**Chức năng:**
+Sau khi [[Pooling method (LCLM)]] tổng hợp các hidden state thành [[Latent token]], [[Adapter (LCLM)]] có nhiệm vụ chiếu (project) các embedding của các [[Latent token]] này sang không gian chiều embedding của decoder. Điều này đảm bảo rằng các [[Latent token]] có định dạng tương thích để được decoder tiêu thụ một cách hiệu quả.
+
+**Tầm quan trọng:**
+[[Adapter (LCLM)]] là cần thiết để tích hợp liền mạch đầu ra của encoder với đầu vào của decoder, cho phép hai thành phần này hoạt động cùng nhau trong kiến trúc [[Encoder-decoder compressor]] của LCLM.
+
+**Liên kết:**
+*   [[LCLM (Latent Context Language Models)]]
+*   [[Latent token]]
+*   [[Pooling method (LCLM)]]
+*   [[Encoder-decoder compressor]]

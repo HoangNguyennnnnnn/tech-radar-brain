@@ -43,6 +43,7 @@ Dựa trên ý tưởng gốc về [[LLM Wiki Pattern by Andrej Karpathy]] và k
 Dù chia sẻ chung lý thuyết lõi từ Andrej Karpathy, các phiên bản đã tiến hóa theo các hướng riêng: **nashsu** (UX/UI), **lucasastorian** (Tự động hóa ngầm), **zhangpelf** (Học thuật), **atomicstrata** (Kiểm toán), và **ussumant** (Mã nguồn). Việc lựa chọn phiên bản phụ thuộc vào tính chất dữ liệu (văn bản thường, sách nghiên cứu hay code) và nhu cầu kiểm soát của người sử dụng.
 
 ## Liên quan
+- [[Online WiCER]]
 - [[Information Loss (Compilation)]]
 - [[Compilation Gap]]
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]

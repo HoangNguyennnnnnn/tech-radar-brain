@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Compilation Gap
@@ -29,6 +29,7 @@ Vấn đề này trở nên rõ rệt khi cố gắng triển khai [[Full-contex
 **Liên quan:** [[WiCER]], [[LLM Wiki Pattern by Andrej Karpathy]], [[Full-context KV cache inference]], [[Information Loss (Compilation)]], [[Attention Dilution]], [[Fact Pinning]], [[Knowledge base]], [[Large Language Model]].
 
 ## Liên quan
+- [[Generalization Gap]]
 - [[Structured Knowledge Compilation]]
 - [[Lost in the Middle Problem]]
 - [[Wiki Compiler App (zhangpelf)]]

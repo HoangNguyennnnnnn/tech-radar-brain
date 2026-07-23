@@ -21,3 +21,6 @@ AI Agent (Tác nhân AI) là một thực thể phần mềm tự trị được
 -   **Sử dụng công cụ (Tool Use):** Có thể tích hợp và sử dụng các công cụ bên ngoài (API, phần mềm, cơ sở dữ liệu) để mở rộng khả năng và tương tác với thế giới thực.
 -   **Bộ nhớ (Memory):** Duy trì trạng thái và thông tin từ các tương tác trước đó, cho phép học hỏi và cải thiện hiệu suất theo thời gian.
 -   **Liên hệ tin tức:** Các tin tức gần đây nhấn mạnh sự chuyển dịch từ chatbot sang tác nhân tự trị, các vấn đề bảo mật và quản trị liên quan đến AI Agent, cũng như các nghiên cứu về khung phát triển và ứng dụng di động tự trị, cho thấy đây là một lĩnh vực phát triển nhanh chóng và đầy tiềm năng.
+
+## Liên quan
+- [[A-MEM (Agentic Memory)]]

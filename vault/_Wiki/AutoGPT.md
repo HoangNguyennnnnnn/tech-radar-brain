@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # AutoGPT (Platform)
@@ -34,5 +34,6 @@ Nếu cần chạy các "dây chuyền" sản xuất nội dung khối lượng 
 - [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut|Bản thu thập gốc từ Github (AutoGPT)]]
 
 ## Liên quan
+- [[BloombergGPT]]
 - [[Symbolic AI]]
 - [[Agentic RAG]]

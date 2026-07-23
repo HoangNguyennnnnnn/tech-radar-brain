@@ -13,7 +13,7 @@ tags:
 - domain/ai
 - type/concept
 type: concept
-updated: '2026-06-22'
+updated: '2026-07-23'
 ---
 
 # Semantic Search
@@ -28,3 +28,6 @@ Trong dự án này, search wiki là **hybrid**: [[Thuật toán — BM25|BM25]]
 ## Nguồn
 - [[Semantic_search|Wikipedia: Semantic search]]
 - [[Information_retrieval|Wikipedia: Information retrieval]]
+
+## Liên quan
+- [[Thuật toán — Reranker (Cross-Encoder)]]

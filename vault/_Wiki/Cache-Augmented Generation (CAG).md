@@ -1,12 +1,13 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Cache-Augmented Generation (CAG)
@@ -28,9 +29,35 @@ Mặc dù CAG giải quyết vấn đề lỗi truy xuất, nó vẫn kế thừ
 **Liên quan:** [[LLM Wiki Pattern by Andrej Karpathy]], [[Full-context KV cache inference]], [[KV Cache]], [[Retrieval Augmented Generation]], [[Lost in the Middle Problem]], [[Attention Dilution]], [[Information Loss (Compilation)]], [[Large Language Model]].
 
 ## Liên quan
+- [[Nén KV Cache]]
+- [[Generation-time correction (LLM)]]
+- [[Augmentation (LLM)]]
+- [[Structured Knowledge Compilation]]
+- [[GraphRAG]]
 - [[Multi-hop Question Answering (QA)]]
 - [[Chain-of-Verification (CoVe)]]
 - [[Modular RAG]]
 - [[Nén mô hình ngôn ngữ lớn]]
 - [[KV Cache Sharing and Disaggregation]]
 - [[KV Cache Optimization]]
+
+## Cập nhật [2026-07-23]
+
+[[Cache-Augmented Generation (CAG)]] là một phương pháp được Chan et al. giới thiệu vào năm 2025, nhằm cải thiện hiệu suất của [[Large Language Model|LLM]] bằng cách điền trước [[KV Cache]] của mô hình với tri thức đã biên dịch. Nó được đề cập trong ngữ cảnh của [[Streaming Knowledge Compilation]] như một phương pháp liên quan đến các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]].
+
+**Đặc điểm chính:**
+*   **Điền trước [[KV Cache]]:** Giống như các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]], [[Cache-Augmented Generation (CAG)]] tập trung vào việc tải tri thức liên quan vào [[KV Cache]] của [[Large Language Model|LLM]] trước khi quá trình tạo sinh bắt đầu.
+*   **Tăng tốc độ suy luận:** Mục tiêu chính là loại bỏ độ trễ truy xuất (retrieval latency) thường gặp trong các hệ thống [[Retrieval Augmented Generation|RAG]] bằng cách làm cho tri thức có sẵn ngay lập tức trong bộ nhớ của mô hình.
+*   **Suy luận có căn cứ:** Bằng cách cung cấp ngữ cảnh tri thức phong phú trực tiếp vào [[KV Cache]], [[Cache-Augmented Generation (CAG)]] giúp [[Large Language Model|LLM]] tạo ra các câu trả lời chính xác và có căn cứ hơn.
+
+**So sánh với [[Retrieval Augmented Generation|RAG]]:**
+[[Cache-Augmented Generation (CAG)]] và các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] được xem là một giải pháp thay thế cho [[Retrieval Augmented Generation|RAG]].
+*   **RAG:** Truy xuất tài liệu tại thời điểm truy vấn, gây ra độ trễ.
+*   **CAG/LLM Wiki:** Biên dịch corpus thành tri thức và điền trước [[KV Cache]], đổi chi phí biên dịch lấy tốc độ suy luận nhanh hơn.
+
+**Liên quan đến [[Streaming Knowledge Compilation]]:**
+[[Cache-Augmented Generation (CAG)]] được liệt kê trong phần "Related Work" (Công việc liên quan) của nghiên cứu về [[Streaming Knowledge Compilation]] và [[Online WiCER]].
+*   **Nền tảng cho [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]]:** [[Cache-Augmented Generation (CAG)]] là một trong những công trình đặt nền móng cho ý tưởng về các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] biên dịch tri thức.
+*   **Giả định corpus tĩnh:** Tuy nhiên, giống như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] truyền thống, [[Cache-Augmented Generation (CAG)]] cũng ngụ ý giả định một corpus tĩnh. [[Streaming Knowledge Compilation]] và [[Online WiCER]] mở rộng khái niệm này để giải quyết vấn đề các corpus thông tin thay đổi liên tục, nơi việc duy trì tính cập nhật của [[KV Cache]] là một thách thức lớn.
+
+[[Cache-Augmented Generation (CAG)]] là một bước tiến quan trọng trong việc tối ưu hóa hiệu suất của [[Large Language Model|LLM]] bằng cách quản lý tri thức trong bộ nhớ, và [[Streaming Knowledge Compilation]] tiếp tục phát triển ý tưởng này để giải quyết các thách thức của dữ liệu động.

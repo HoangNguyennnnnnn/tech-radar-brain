@@ -5,7 +5,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Two-Vault Model (LLM Wiki)
@@ -32,4 +32,5 @@ Kiến trúc Second Brain tách biệt vật lý kho tri thức thành hai "Vaul
 Thông qua mô hình này, hệ thống sẽ bảo vệ được sự sáng tạo của con người, đồng thời vẫn tận dụng được tốc độ biên dịch khối lượng kiến thức khổng lồ của AI.
 
 ## Liên quan
+- [[KV Cache]]
 - [[Hermes 3 (LLM)]]

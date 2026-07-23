@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # KV Cache Sharing and Disaggregation
@@ -28,6 +28,10 @@ Các kỹ thuật này nhằm mục đích cải thiện hiệu quả sử dụn
 **Liên quan:** [[KV Cache]], [[KV Cache Optimization]], [[Large Language Model]], [[LLM Serving]].
 
 ## Liên quan
+- [[Attention Matching (KV Cache Compression)]]
+- [[Cartridges (KV Cache Compression)]]
+- [[KVzip]]
+- [[Nén KV Cache]]
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
 - [[Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)]]
 - [[Nén mô hình ngôn ngữ lớn]]

@@ -11,7 +11,7 @@ tags:
 - type/concept
 - domain/ai
 type: concept
-updated: '2026-06-21'
+updated: '2026-07-24'
 ---
 
 # LLM Wiki Pattern by Andrej Karpathy
@@ -38,5 +38,7 @@ Dựa trên triết lý này, cộng đồng đã phát triển các ứng dụn
 - **[[Wiki Compiler]]**: Các trình biên dịch biến tài liệu thô thành Wiki được liên kết chặt chẽ (VD: [[Wiki Compiler App (ussumant)]], [[Wiki Compiler App (atomicstrata)]], [[Wiki Compiler App (zhangpelf)]]). Đặc biệt có cơ chế [[Nightly Dreaming (LLM Wiki)]] tự động sinh tri thức.
 
 ## Liên quan
+- [[Augmentation (LLM)]]
+- [[LLM-as-Judge Evaluation]]
 - [[Self-RAG]]
 - [[AI Hermes (Nous Research)]]

@@ -1,12 +1,13 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # KV Cache
@@ -27,6 +28,31 @@ Việc quản lý [[KV Cache]] hiệu quả là rất quan trọng cho suy luậ
 **Liên quan:** [[Transformer (deep learning)]], [[Large Language Model]], [[Full-context KV cache inference]], [[Cache-Augmented Generation (CAG)]], [[KV Cache Optimization]], [[KV Cache Sharing and Disaggregation]], [[LLM Serving]].
 
 ## Liên quan
+- [[SnapKV]]
+- [[Two-Vault Model (LLM Wiki)]]
+- [[Nén mô hình ngôn ngữ lớn]]
+- [[Long-Term Memory (AI)]]
 - [[Knowledge base]]
 - [[Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)]]
 - [[Kiến trúc Transformer]]
+
+## Cập nhật [2026-07-23]
+
+[[KV Cache]] (Key-Value Cache) là một cơ chế tối ưu hóa quan trọng trong kiến trúc [[Kiến trúc Transformer|Transformer]] của [[Large Language Model|LLM]]. Nó lưu trữ các cặp khóa (key) và giá trị (value) của các token đã được xử lý trước đó trong quá trình tạo sinh văn bản.
+
+**Cách thức hoạt động:**
+Trong một [[Kiến trúc Transformer|Transformer]], mỗi token đầu vào được chuyển đổi thành các vector query (Q), key (K) và value (V). Trong quá trình tạo sinh văn bản (inference), khi mô hình tạo ra token tiếp theo, nó cần tính toán sự chú ý (attention) giữa token hiện tại và tất cả các token đã được tạo ra trước đó.
+*   Thay vì tính toán lại các vector K và V cho tất cả các token trước đó ở mỗi bước tạo sinh, [[KV Cache]] lưu trữ chúng.
+*   Ở mỗi bước, chỉ cần tính toán K và V cho token mới nhất và thêm chúng vào cache.
+*   Sau đó, mô hình sử dụng Q của token hiện tại để truy vấn K và V từ toàn bộ [[KV Cache]] (bao gồm cả các token cũ và token mới nhất) để tính toán sự chú ý.
+
+**Lợi ích:**
+*   **Tăng tốc độ suy luận:** Giảm đáng kể số lượng phép tính cần thiết ở mỗi bước tạo sinh, đặc biệt là đối với các chuỗi dài, vì không cần tính toán lại K và V cho các token đã qua.
+*   **Giảm chi phí tính toán:** Tiết kiệm tài nguyên tính toán bằng cách tránh các phép tính dư thừa.
+
+**Liên quan đến [[Streaming Knowledge Compilation]] và [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]]:**
+*   **Điền trước [[KV Cache]] (Pre-filling KV Cache):** Các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]], bao gồm [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] và [[Online WiCER]], sử dụng khái niệm "pre-filling the KV cache with compiled knowledge" (điền trước [[KV Cache]] bằng tri thức đã biên dịch).
+*   **Suy luận nhanh, có căn cứ:** Bằng cách điền trước [[KV Cache]] với các thông tin liên quan từ wiki, [[Large Language Model|LLM]] có thể thực hiện suy luận nhanh chóng và có căn cứ mà không cần độ trễ truy xuất như trong [[Retrieval Augmented Generation|RAG]]. Tri thức đã biên dịch trở thành một phần của ngữ cảnh "in-context" của mô hình.
+*   **Ngân sách token:** Việc điền trước [[KV Cache]] phải tuân thủ một "fixed token budget" (ngân sách token cố định), điều này là một thách thức chính trong [[Streaming Knowledge Compilation]] khi phải quyết định thông tin nào là quan trọng nhất để đưa vào.
+
+[[KV Cache]] là một công nghệ nền tảng cho phép các [[Large Language Model|LLM]] hoạt động hiệu quả, và việc tận dụng nó để lưu trữ tri thức đã biên dịch là một chiến lược quan trọng trong việc phát triển các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] hiệu suất cao.

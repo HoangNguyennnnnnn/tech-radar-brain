@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Generation-time correction (LLM)
@@ -26,6 +26,12 @@ updated: '2026-07-23'
 [[Generation-time correction (LLM)|Sửa lỗi trong quá trình tạo sinh]] khác với [[Training-time correction (LLM)|sửa lỗi trong quá trình huấn luyện]] ở chỗ nó không thay đổi trọng số của mô hình cơ sở mà thay vào đó thêm các bước xử lý logic hoặc suy luận sau khi mô hình đã tạo ra một phần hoặc toàn bộ phản hồi. Nó cũng khác với [[Augmentation (LLM)|sử dụng công cụ hỗ trợ]] ở chỗ nó chủ yếu dựa vào khả năng suy luận của chính [[Large Language Model]] (hoặc nhiều LLM) thay vì các công cụ bên ngoài.
 
 ## Liên quan
+- [[Llama 3.1 8B]]
+- [[Test-Time Training (TTT)]]
+- [[Test-Time Adaptation (TTA)]]
+- [[Cache-Augmented Generation (CAG)]]
+- [[LLM-as-Judge Evaluation]]
+- [[LLM-as-judge confound]]
 - [[Chain-of-Thought]]
 - [[Retrieval Augmented Generation]]
 - [[Nén mô hình ngôn ngữ lớn]]

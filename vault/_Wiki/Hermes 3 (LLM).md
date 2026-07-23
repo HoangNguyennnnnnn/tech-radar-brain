@@ -11,7 +11,7 @@ summary: Dòng LLM tổng quát của Nous Research, fine-tune trên Llama 3.1 (
 tags:
 - type/entity
 type: entity
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Hermes 3 (LLM)
@@ -26,5 +26,6 @@ updated: '2026-06-21'
 Xem hệ sinh thái: [[Hermes Agent]] · [[OpenHermes (Dataset)]].
 
 ## Liên quan
+- [[Llama 3.1 8B]]
 - [[Two-Vault Model (LLM Wiki)]]
 - [[LLM Wiki App (lucasastorian)]]

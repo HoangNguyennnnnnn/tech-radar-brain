@@ -5,11 +5,12 @@ aliases:
 - Aho-Corasick autolink
 source_count: 0
 status: evergreen
+summary: 'Tự nối wikilink giữa trang (0 LLM, precision-first): T0 Aho-Corasick khớp
+  alias → T1 margin-rule cosine khi nhập nhằng; df-filter bỏ alias quá chung.'
 tags:
 - type/concept
 - project/algorithms
 type: concept
-summary: "Tự nối wikilink giữa trang (0 LLM, precision-first): T0 Aho-Corasick khớp alias → T1 margin-rule cosine khi nhập nhằng; df-filter bỏ alias quá chung."
 updated: '2026-07-23'
 ---
 
@@ -96,5 +97,6 @@ Chất lượng đồ thị `wikilink` do cascade tạo **chính là đầu vào
 - **df / idf** trực giác chung với [[Thuật toán — BM25]] (Spärck Jones).
 
 ## Liên quan
+- [[Thuật toán — Reranker (Cross-Encoder)]]
 - [[Thuật toán — Prune Generic Links]] · [[Thuật toán — Graph Boost (PPR)]] · [[Cosine similarity]] · [[Named entity recognition]]
 - [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]]

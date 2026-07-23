@@ -22,5 +22,6 @@ updated: '2026-07-23'
 - **Idempotent Sync (Biên dịch lũy đẳng):** Hệ thống có bộ đệm băm (Hash engine) để chỉ xử lý các file bị thay đổi, giúp quá trình biên dịch lại không bị nhân đôi dữ liệu.
 
 ## Liên quan
+- [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
 - [[Information Loss (Compilation)]]
 - [[Compilation Gap]]

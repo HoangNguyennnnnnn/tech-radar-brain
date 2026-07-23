@@ -31,6 +31,7 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây th
 - arXiv 2501.09136 (334 likes trên alphaXiv)
 
 ## Liên quan
+- [[A-MEM (Agentic Memory)]]
 - [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
 - [[AI Hermes (Nous Research)]]
 - [[AutoGPT]]

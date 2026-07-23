@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Benign Overfitting
@@ -42,3 +42,6 @@ Khái niệm SCI do Devroye et al. đưa ra chính thức hóa điều kiện to
 - [8] [arXiv:2106.03354](https://arxiv.org/html/2106.03354v3)
 - [9] [eScholarship](https://escholarship.org/)
 - [10] [JMLR](https://jmlr.org/)
+
+## Liên quan
+- [[Generalization Gap]]

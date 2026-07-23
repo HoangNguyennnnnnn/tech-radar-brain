@@ -26,6 +26,7 @@ Không giống như BERT truyền thống, nơi các embedding token riêng lẻ
 **Liên quan:** [[Retrieval Augmented Generation]], [[Semantic Search]], [[Cosine similarity]], [[Transformer (deep learning)]], [[Large Language Model]].
 
 ## Liên quan
+- [[FinBERT]]
 - [[Kiến trúc Transformer]]
 - [[Structured Knowledge Compilation]]
 - [[Thuật toán — Embeddings (EmbeddingGemma)]]

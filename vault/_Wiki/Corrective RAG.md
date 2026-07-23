@@ -27,4 +27,6 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 - Paper gốc: <https://alphaxiv.org/abs/2501.09136>
 
 ## Liên quan
+- [[GraphRAG]]
+- [[Retrieval Augmented Generation]]
 - [[Modular RAG]]

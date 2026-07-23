@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-20'
+updated: '2026-07-23'
 ---
 
 # Nightly Dreaming (LLM Wiki)
@@ -23,3 +23,6 @@ Khi kích hoạt lệnh `/wiki-dream`, Agent sẽ đi vào trạng thái "trầm
 3. **Sinh ra Tri thức mới (Insight Generation):** Dựa trên sự va chạm ý tưởng (Serendipity) từ bước 2, AI tự động kết tinh và viết ra các trang `Insight.md` mới chứa những góc nhìn độc đáo mà trước đó con người chưa từng nghĩ tới.
 
 Cơ chế này biến hệ thống [[Personal Knowledge Management]] từ một công cụ "ghi nhớ thụ động" thành một người cộng sự thực thụ có khả năng tự sản sinh ra tri thức.
+
+## Liên quan
+- [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]

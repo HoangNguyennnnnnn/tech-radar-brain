@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Full-context KV cache inference
@@ -26,6 +26,7 @@ updated: '2026-07-23'
 **Liên quan:** [[LLM Wiki Pattern by Andrej Karpathy]], [[Cache-Augmented Generation (CAG)]], [[KV Cache]], [[Retrieval Augmented Generation]], [[Attention Dilution]], [[Information Loss (Compilation)]], [[Compilation Gap]], [[WiCER]], [[Lost in the Middle Problem]], [[Policygenius (Corpus)]], [[RepLiQA]], [[Large Language Model]], [[Prompt engineering]].
 
 ## Liên quan
+- [[Nén KV Cache]]
 - [[LLM Wiki App (lucasastorian)]]
 - [[Wiki Compiler]]
 - [[KV Cache Sharing and Disaggregation]]

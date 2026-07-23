@@ -4,11 +4,12 @@ aliases:
 - Okapi BM25
 source_count: 0
 status: evergreen
+summary: 'Hàm xếp hạng lexical kinh điển: đếm từ khoá có bù (idf từ hiếm + bão hoà
+  tf + phạt độ dài); nửa ''từ khoá'' của Hybrid Search.'
 tags:
 - type/concept
 - project/algorithms
 type: concept
-summary: "Hàm xếp hạng lexical kinh điển: đếm từ khoá có bù (idf từ hiếm + bão hoà tf + phạt độ dài); nửa 'từ khoá' của Hybrid Search."
 updated: '2026-07-23'
 ---
 
@@ -100,4 +101,5 @@ nhưng mù tên riêng/mã) — hai cái bù đúng điểm yếu của nhau. Xe
 - Nền lý thuyết: mô hình xác suất truy hồi (Probabilistic Relevance Model) + ý tưởng **idf** của Spärck Jones (1972).
 
 ## Liên quan
+- [[Thuật toán — Reranker (Cross-Encoder)]]
 - [[Thuật toán — Hybrid Search]] · [[Cosine similarity]] · [[Semantic Search]] · [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]]

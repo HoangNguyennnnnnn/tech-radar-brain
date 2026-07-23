@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # LM vs LM
@@ -30,6 +30,8 @@ Nghiên cứu của Cohen et al. (2023) chỉ ra rằng việc sử dụng sự 
 Cả hai phương pháp đều thể hiện tiềm năng lớn trong việc nâng cao độ tin cậy của [[Large Language Model]] bằng cách khai thác khả năng tự kiểm tra và suy luận của chúng.
 
 ## Liên quan
+- [[Qwen3-4B-Instruct-2507]]
+- [[LLM-as-judge confound]]
 - [[Chain-of-Thought]]
 - [[LLM Serving]]
 - [[LLM-as-Judge Evaluation]]

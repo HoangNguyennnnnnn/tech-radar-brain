@@ -11,7 +11,7 @@ tags:
 - type/concept
 - domain/pkm
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Forgetting curve
@@ -25,6 +25,7 @@ Là động cơ của [[Spaced repetition]] và [[Learning Layers (LLM Wiki)]]: 
 sắp quên để "san phẳng" đường cong này — kiến thức vào được vỏ não, không chỉ nằm trong vault.
 
 ## Liên quan
+- [[Catastrophic Forgetting]]
 - [[Pattern Separation (Memory)]]
 - [[Hippocampal Memory Indexing Theory]]
 - [[Spaced repetition]] · [[Learning Layers (LLM Wiki)]]

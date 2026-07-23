@@ -149,6 +149,22 @@ WiCER dựa trên một **paper có thật**, đã tải về `00_Inbox` và ing
 > lineage là CoVe — **cả hai đều SAI**: paper CÓ THẬT trên arXiv (trong dòng thời gian của môi trường này), đã
 > ingest, và cảm hứng thật là CEGAR. Đã sửa sau khi đọc paper gốc.
 
+## 8b. Hướng kế thừa & phương pháp thay thế (đã ingest)
+
+Không hướng nào "hơn tuyệt đối" — WiCER mạnh ở **training-free, rẻ (~$1–2/lần), 0 đổi kiến trúc model**. Ba hướng
+đánh đổi tính đơn giản đó để mạnh hơn ở chiều khác (đã tải paper + ingest):
+
+| Hướng | Ý tưởng cốt lõi | Hơn WiCER ở | Đánh đổi |
+|---|---|---|---|
+| [[Online WiCER]] (Streaming Knowledge Compilation) | Ghim **chủ động** theo [[Materiality Signal (ϕt)\|materiality signal ϕt]] TRƯỚC khi query lỗi; incremental compile + full recompile định kỳ; regret bound O(√(T·log K)) | **corpus cập nhật liên tục** (news/wiki/y tế) | phức tạp hơn, cần scorer dự đoán |
+| [[Latent Context Compilation]] | Nén context thành **buffer tokens (latent)** qua LoRA tạm (bỏ sau compile) | nén **16–32×** (WiCER ~50%), không cần probe | cần GPU train LoRA mỗi corpus (không training-free) |
+| [[LCLM (Latent Context Language Models)\|LCLM]] | Train hẳn encoder 0.6B + decoder 4B chuyên nén context | TTFT nhanh **5–8×**, tương thích vLLM/SGLang | là *general* compression, KHÔNG phải knowledge-compilation; phải train model |
+
+> **Liên quan TRỰC TIẾP dự án:** [[Online WiCER]] giải đúng **điểm yếu corpus-tĩnh của WiCER** — mà dự án lại CÓ
+> corpus streaming ([[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)|radar-vault crawl tin hằng ngày]]).
+> **Materiality-scored pinning** (ghim chủ động fact quan trọng thay vì recompile mù) là hướng nâng cấp tự nhiên cho
+> radar. Đây là ví dụ "bộ não tự học SOTA mới về chính mình" — 4 paper WiCER-family đã nằm trong vault, liên kết chéo.
+
 ## 9. Trả về & cách dùng
 
 - Trả: `{action, page (trang chính), pages[] (mọi trang + decision/auto_linked), source, verify?}`;

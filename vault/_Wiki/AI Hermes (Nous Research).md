@@ -12,7 +12,7 @@ summary: Hệ sinh thái mô hình + công cụ AI mã nguồn mở, không ki�
 tags:
 - type/entity
 type: entity
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # AI Hermes (Nous Research)
@@ -28,6 +28,8 @@ AI tiên tiến tới cộng đồng mở, không kiểm duyệt.
 3. [[Hermes Agent]] — agent tự trị tự cải thiện (2/2026).
 
 ## Liên quan
+- [[A-MEM (Agentic Memory)]]
+- [[Llama 3.1 8B]]
 - [[Applications of Network-free AI]]
 - [[Network-free AI]]
 - [[Symbolic AI]]

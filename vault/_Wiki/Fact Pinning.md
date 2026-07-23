@@ -23,3 +23,7 @@ Mục tiêu chính của [[Fact Pinning]] là khắc phục [[Information Loss (
 Nghiên cứu về [[WiCER]] đã chứng minh rằng "chẩn đoán có mục tiêu" (targeted diagnosis) kết hợp với [[Fact Pinning]] là yếu tố chính thúc đẩy lợi ích về chất lượng (+0.95 điểm trên thang điểm 1-5 so với biên dịch mù quáng), chứ không phải chỉ là "ghim chung chung" (generic pinning) (+0.16 điểm). Điều này nhấn mạnh tầm quan trọng của việc xác định chính xác thông tin nào cần được bảo toàn.
 
 **Liên quan:** [[WiCER]], [[Compilation Gap]], [[Information Loss (Compilation)]], [[Full-context KV cache inference]], [[Large Language Model]], [[LLM-as-Judge Evaluation]].
+
+## Liên quan
+- [[State-aware Marginal Regret Scorer]]
+- [[Online WiCER]]

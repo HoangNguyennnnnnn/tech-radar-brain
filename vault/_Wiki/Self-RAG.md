@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-12'
+updated: '2026-07-24'
 ---
 
 # Self-RAG
@@ -28,6 +28,9 @@ Thuộc **Looping Pattern** trong [[Modular RAG]]. Liên quan: [[FLARE]], [[Corr
 - arXiv 2407.21059 ([[Modular RAG]] survey)
 
 ## Liên quan
+- [[Self-aligned optimization strategy]]
+- [[GraphRAG]]
+- [[Retrieval Augmented Generation]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 
 ## Nguồn gốc

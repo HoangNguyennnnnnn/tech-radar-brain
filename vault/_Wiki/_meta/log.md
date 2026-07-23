@@ -1104,3 +1104,201 @@ orphan=7 broken=0 stale=0
 
 ## [2026-07-23] lint | 170 trang
 orphan=7 broken=0 stale=0
+
+## [2026-07-23] update | Structured Knowledge Compilation
+→ merged (2 nguồn)
+
+## [2026-07-23] update | Policygenius (Corpus)
+→ merged (2 nguồn)
+
+## [2026-07-23] update | A-MEM (Agentic Memory)
+→ merged (2 nguồn)
+
+## [2026-07-23] update | Thuật toán — Reranker (Cross-Encoder)
+→ merged (1 nguồn)
+
+## [2026-07-23] update | WiCER (Wiki-memory Compile, Evaluate, Refine)
+→ merged (2 nguồn)
+
+## [2026-07-23] update | CEGAR (Counterexample-Guided Abstraction Refinement)
+→ merged (2 nguồn)
+
+## [2026-07-23] update | Retrieval Augmented Generation
+→ merged (2 nguồn)
+
+## [2026-07-23] update | KV Cache
+→ merged (2 nguồn)
+
+## [2026-07-23] update | LLM-as-Judge Evaluation
+→ merged (2 nguồn)
+
+## [2026-07-23] update | GraphRAG
+→ merged (6 nguồn)
+
+## [2026-07-23] update | Cache-Augmented Generation (CAG)
+→ merged (2 nguồn)
+
+## [2026-07-23] evolve | Structured Knowledge Compilation
+→ nối Awesome LLM Knowledge Bases, Knowledge base, Nén mô hình ngôn ngữ lớn
+
+## [2026-07-23] evolve | Online WiCER
+→ nối Fact Pinning, Wiki Compiler Implementations (Insight), Wiki Compiler
+
+## [2026-07-23] evolve | Abnormal Stock Volatility
+→ nối Abnormal Edit Ratio (AER)
+
+## [2026-07-23] evolve | Abnormal Edit Ratio (AER)
+→ nối Realized Volatility
+
+## [2026-07-23] evolve | LLM-as-judge confound
+→ nối LM vs LM, Hallucination (LLM), Generation-time correction (LLM)
+
+## [2026-07-23] evolve | Regret Analysis (Online WiCER)
+→ nối State-aware Marginal Regret Scorer, WiCER (Wiki-memory Compile, Evaluate, Refine), Retrieval Augmented Generation
+
+## [2026-07-23] evolve | State-aware Marginal Regret Scorer
+→ nối Fact Pinning, WiCER (Wiki-memory Compile, Evaluate, Refine)
+
+## [2026-07-23] evolve | Llama 3.1 8B
+→ nối Hermes 3 (LLM), AI Hermes (Nous Research), LLM Serving
+
+## [2026-07-23] evolve | Realized Volatility
+→ nối Regret Analysis (Online WiCER)
+
+## [2026-07-23] evolve | A-MEM (Agentic Memory)
+→ nối AI Agent, Agentic RAG, AI Hermes (Nous Research)
+
+## [2026-07-23] evolve | GARCH models
+→ nối HAR model
+
+## [2026-07-23] evolve | Thuật toán — Reranker (Cross-Encoder)
+→ nối Semantic Search, Thuật toán — Cascade Auto-Wikilink & df-filter, Thuật toán — BM25
+
+## [2026-07-23] evolve | FinBERT
+→ nối Sentence-BERT
+
+## [2026-07-23] evolve | BloombergGPT
+→ nối AutoGPT
+
+## [2026-07-23] evolve | WiCER (Wiki-memory Compile, Evaluate, Refine)
+→ nối Wiki Compiler App (zhangpelf), LLM Wiki App (lucasastorian), Nightly Dreaming (LLM Wiki)
+
+## [2026-07-23] evolve | Retrieval Augmented Generation
+→ nối Self-RAG, Corrective RAG, LLM Serving
+
+## [2026-07-23] evolve | KV Cache
+→ nối Long-Term Memory (AI), Nén mô hình ngôn ngữ lớn, Two-Vault Model (LLM Wiki)
+
+## [2026-07-23] evolve | LLM-as-Judge Evaluation
+→ nối Generation-time correction (LLM), Wiki Compiler, LLM Wiki Pattern by Andrej Karpathy
+
+## [2026-07-23] evolve | GraphRAG
+→ nối Corrective RAG, Self-RAG, Cache-Augmented Generation (CAG)
+
+## [2026-07-23] evolve | Cache-Augmented Generation (CAG)
+→ nối Structured Knowledge Compilation, Augmentation (LLM), Generation-time correction (LLM)
+
+## [2026-07-23] ingest | 2026-07-23_260609877_OnlineWiCER-Streaming
+→ 26 trang: [[Structured Knowledge Compilation]], [[Online WiCER]], [[Materiality Signal (ϕt)]], [[Abnormal Stock Volatility]], [[Abnormal Edit Ratio (AER)]], [[Policygenius (Corpus)]], [[LLM-as-judge confound]], [[Regret Analysis (Online WiCER)]], [[State-aware Marginal Regret Scorer]], [[Llama 3.1 8B]], [[Realized Volatility]], [[A-MEM (Agentic Memory)]], [[GARCH models]], [[HAR model]], [[Black-Scholes model]], [[HAR model]], [[Thuật toán — Reranker (Cross-Encoder)]], [[FinBERT]], [[BloombergGPT]], [[WiCER (Wiki-memory Compile, Evaluate, Refine)]], [[CEGAR (Counterexample-Guided Abstraction Refinement)]], [[Retrieval Augmented Generation]], [[KV Cache]], [[LLM-as-Judge Evaluation]], [[GraphRAG]], [[Cache-Augmented Generation (CAG)]]
+
+## [2026-07-24] update | Llama 3.1 8B
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Latent Context Compilation
+→ nối Structured Knowledge Compilation, KV Cache Optimization, Lost in the Middle Problem
+
+## [2026-07-24] evolve | Self-aligned optimization strategy
+→ nối Context Bottleneck, KV Cache Optimization, Self-RAG
+
+## [2026-07-24] evolve | Context Bottleneck
+→ nối KV Cache Optimization, Context Reconstruction Task, Attention Dilution
+
+## [2026-07-24] evolve | Amortized Compression
+→ nối Nén mô hình ngôn ngữ lớn, Training-time correction (LLM), KV Cache Optimization
+
+## [2026-07-24] evolve | Test-Time Adaptation (TTA)
+→ nối Test-Time Training (TTT), Training-time correction (LLM), Generation-time correction (LLM)
+
+## [2026-07-24] evolve | Test-Time Training (TTT)
+→ nối Training-time correction (LLM), Generation-time correction (LLM)
+
+## [2026-07-24] evolve | LoRA (Low-Rank Adaptation)
+→ nối Training-time correction (LLM), LLMLingua, LLM Serving
+
+## [2026-07-24] evolve | Context Reconstruction Task
+→ nối Amortized Compression, Structured Knowledge Compilation, KV Cache Optimization
+
+## [2026-07-24] evolve | Generalization Gap
+→ nối Compilation Gap, Nén mô hình ngôn ngữ lớn, Benign Overfitting
+
+## [2026-07-24] evolve | Catastrophic Forgetting
+→ nối Forgetting curve, LLM-as-judge confound, Context Bottleneck
+
+## [2026-07-24] evolve | LLMLingua
+→ nối Nén mô hình ngôn ngữ lớn, LLM Serving, Training-time correction (LLM)
+
+## [2026-07-24] evolve | Llama 3.1 8B
+→ nối LLM-as-Judge Evaluation, Generation-time correction (LLM), LLMLingua
+
+## [2026-07-24] ingest | 2026-07-23_260221221_LatentContextCompilation
+→ 14 trang: [[Latent Context Compilation]], [[Buffer Tokens]], [[Self-aligned optimization strategy]], [[Context Bottleneck]], [[Amortized Compression]], [[Test-Time Adaptation (TTA)]], [[Test-Time Training (TTT)]], [[LoRA (Low-Rank Adaptation)]], [[Context Reconstruction Task]], [[Generalization Gap]], [[Catastrophic Forgetting]], [[Data Portability]], [[LLMLingua]], [[Llama 3.1 8B]]
+
+## [2026-07-24] update | Augmentation (LLM)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | LCLM (Latent Context Language Models)
+→ nối Nén mô hình ngôn ngữ lớn, LLMLingua, Amortized Compression
+
+## [2026-07-24] evolve | Nén ngữ cảnh end-to-end
+→ nối KV Cache Optimization, Nén mô hình ngôn ngữ lớn, LLMLingua
+
+## [2026-07-24] evolve | Nén KV Cache
+→ nối KV Cache Sharing and Disaggregation, Cache-Augmented Generation (CAG), Full-context KV cache inference
+
+## [2026-07-24] evolve | Nén soft-token
+→ nối Nén mô hình ngôn ngữ lớn, LLMLingua, Amortized Compression
+
+## [2026-07-24] evolve | Nén hard-token
+→ nối Latent token
+
+## [2026-07-24] evolve | Encoder-decoder compressor
+→ nối Nén mô hình ngôn ngữ lớn, Amortized Compression, LLMLingua
+
+## [2026-07-24] evolve | Latent token
+→ nối Huấn luyện tiền liên tục (Continual Pre-training), Context Reconstruction Task, Amortized Compression
+
+## [2026-07-24] evolve | SnapKV
+→ nối KVzip, KV Cache Optimization, KV Cache
+
+## [2026-07-24] evolve | KVzip
+→ nối Cartridges (KV Cache Compression), KV Cache Optimization, KV Cache Sharing and Disaggregation
+
+## [2026-07-24] evolve | Cartridges (KV Cache Compression)
+→ nối KV Cache Optimization, Attention Matching (KV Cache Compression), KV Cache Sharing and Disaggregation
+
+## [2026-07-24] evolve | Attention Matching (KV Cache Compression)
+→ nối KV Cache Optimization, KVzip, KV Cache Sharing and Disaggregation
+
+## [2026-07-24] evolve | Qwen3-4B-Instruct-2507
+→ nối Huấn luyện tiền liên tục (Continual Pre-training), Kiến trúc tìm kiếm (Architecture Search), LM vs LM
+
+## [2026-07-24] evolve | Kiến trúc tìm kiếm (Architecture Search)
+→ nối Pooling method (LCLM), Latent token, Kiến trúc Transformer
+
+## [2026-07-24] evolve | Huấn luyện tiền liên tục (Continual Pre-training)
+→ nối Training-time correction (LLM), Pooling method (LCLM), Nén mô hình ngôn ngữ lớn
+
+## [2026-07-24] evolve | Pooling method (LCLM)
+→ nối Qwen3-4B-Instruct-2507, LLMLingua, Nén soft-token
+
+## [2026-07-24] evolve | Augmentation (LLM)
+→ nối LLMLingua, Nén mô hình ngôn ngữ lớn, LLM Wiki Pattern by Andrej Karpathy
+
+## [2026-07-24] ingest | 2026-07-23_260609659_LCLM-ContextCompression
+→ 16 trang: [[LCLM (Latent Context Language Models)]], [[Nén ngữ cảnh end-to-end]], [[Nén KV Cache]], [[Nén soft-token]], [[Nén hard-token]], [[Encoder-decoder compressor]], [[Latent token]], [[SnapKV]], [[KVzip]], [[Cartridges (KV Cache Compression)]], [[Attention Matching (KV Cache Compression)]], [[Qwen3-4B-Instruct-2507]], [[Kiến trúc tìm kiếm (Architecture Search)]], [[Huấn luyện tiền liên tục (Continual Pre-training)]], [[Pooling method (LCLM)]], [[Augmentation (LLM)]]
+
+## [2026-07-24] lint | 212 trang
+orphan=6 broken=0 stale=0
+
+## [2026-07-24] lint | 212 trang
+orphan=6 broken=0 stale=0

@@ -3,13 +3,14 @@ aliases:
 - GraphRAG
 - Graph RAG
 - RAG đồ thị
-source_count: 5
+source_count: 6
 sources:
 - '[[Retrieval_augmented_generation]]'
 - '[[Knowledge_graph]]'
 - '[[PageRank]]'
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 - 00_Inbox/2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
+- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 status: draft
 summary: RAG truy hồi trên knowledge graph thay vì chunk văn bản rời — đi theo quan
   hệ thực thể.
@@ -78,6 +79,9 @@ Chuỗi tiến hoá: [[Retrieval Augmented Generation]] → [[Modular RAG]] → 
 - Paper gốc: <https://alphaxiv.org/abs/2502.01113>
 
 ## Liên quan
+- [[Cache-Augmented Generation (CAG)]]
+- [[Self-RAG]]
+- [[Corrective RAG]]
 - [[Query Decomposition (RAG)]]
 - [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
 - [[Knowledge Integration (AI)]]
@@ -89,3 +93,19 @@ Chuỗi tiến hoá: [[Retrieval Augmented Generation]] → [[Modular RAG]] → 
 - [[Retrieval Encoders]]
 - [[Open Information Extraction (OpenIE)]]
 - [[Personalized PageRank (PPR)]]
+
+## Cập nhật [2026-07-23]
+
+[[GraphRAG]] là một phương pháp [[Retrieval Augmented Generation|RAG]] sử dụng [[Knowledge Graph]] (đồ thị tri thức) để cấu trúc và truy xuất thông tin. Nó được đề cập trong ngữ cảnh của [[Streaming Knowledge Compilation]] như một trong những phương pháp biên dịch tri thức liên quan.
+
+**Đặc điểm chính:**
+*   **Cấu trúc [[Knowledge Graph]]:** Thay vì truy xuất từ các tài liệu thô, [[GraphRAG]] xây dựng một [[Knowledge Graph]] từ corpus. [[Knowledge Graph]] tổ chức thông tin dưới dạng các thực thể (entities) và mối quan hệ (relationships) giữa chúng.
+*   **Truy xuất dựa trên đồ thị:** Khi có truy vấn, hệ thống sử dụng [[Knowledge Graph]] để tìm kiếm các thực thể và mối quan hệ liên quan, sau đó trích xuất các đoạn văn bản hoặc thông tin có cấu trúc từ đồ thị.
+*   **Cải thiện ngữ cảnh:** Cấu trúc đồ thị giúp cung cấp ngữ cảnh phong phú và có cấu trúc hơn cho [[Large Language Model|LLM]], có khả năng cải thiện chất lượng và độ chính xác của câu trả lời.
+
+**Liên quan đến [[Streaming Knowledge Compilation]]:**
+[[GraphRAG]] được liệt kê trong phần "Related Work" (Công việc liên quan) của nghiên cứu về [[Streaming Knowledge Compilation]] và [[Online WiCER]].
+*   **Biên dịch tri thức:** Giống như [[Online WiCER]], [[GraphRAG]] là một phương pháp biên dịch tri thức. Tuy nhiên, [[GraphRAG]] tập trung vào việc xây dựng và sử dụng [[Knowledge Graph]], trong khi [[Online WiCER]] tập trung vào việc quản lý tri thức trong môi trường streaming và chủ động ghim thông tin quan trọng vào [[KV Cache]].
+*   **Giả định corpus tĩnh:** Các phương pháp như [[GraphRAG]], [[RAPTOR (RAG)]] và [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] truyền thống đều giả định một corpus tĩnh. [[Streaming Knowledge Compilation]] và [[Online WiCER]] mở rộng các khái niệm này để giải quyết vấn đề corpus thay đổi liên tục.
+
+[[GraphRAG]] là một hướng nghiên cứu quan trọng trong việc tận dụng cấu trúc tri thức để nâng cao hiệu suất của [[Retrieval Augmented Generation|RAG]], nhưng nó không trực tiếp giải quyết thách thức của các corpus thông tin động mà [[Streaming Knowledge Compilation]] nhắm đến.

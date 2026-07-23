@@ -24,6 +24,7 @@ updated: '2026-07-23'
 Mục tiêu cuối cùng của việc phát triển [[Long-Term Memory (AI)]] là cho phép các hệ thống AI duy trì một kho kiến thức khổng lồ, liên tục cập nhật, làm nền tảng cho khả năng suy luận và ra quyết định của chúng, tương tự như con người.
 
 ## Liên quan
+- [[KV Cache]]
 - [[Multimodal AI]]
 - [[A-MEM (Agentic Memory)]]
 - [[Mem0]]

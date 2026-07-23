@@ -30,5 +30,6 @@ Bản thân Second Brain là một dạng KB markdown nhẹ (xem [[Personal Know
 - [[Knowledge_base|Wikipedia: Knowledge base]]
 
 ## Liên quan
+- [[Structured Knowledge Compilation]]
 - [[Hippocampus (HippoRAG)]]
 - [[KV Cache]]

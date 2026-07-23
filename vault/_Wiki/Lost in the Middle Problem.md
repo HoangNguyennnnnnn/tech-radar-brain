@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Lost in the Middle Problem
@@ -26,6 +26,7 @@ Vấn đề này đặc biệt liên quan đến các phương pháp như [[Cach
 **Liên quan:** [[Cache-Augmented Generation (CAG)]], [[Full-context KV cache inference]], [[Large Language Model]], [[Attention Dilution]].
 
 ## Liên quan
+- [[Latent Context Compilation]]
 - [[Hallucination (LLM)]]
 - [[Compilation Gap]]
 - [[KV Cache Sharing and Disaggregation]]

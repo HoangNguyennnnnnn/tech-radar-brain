@@ -10,11 +10,11 @@
 > [`docs/huong-dan-tong-quan.md`](huong-dan-tong-quan.md). Hợp đồng bảo trì wiki →
 > [`vault/_Wiki/_meta/_SCHEMA.md`](../vault/_Wiki/_meta/_SCHEMA.md).
 >
-> **Ghi chú về nguồn:** phần lớn nguồn là công trình có thật (Karpathy, Bush 1945, BM25, PageRank,
-> Aho–Corasick, Mem0, A-MEM, HippoRAG, MemoRAG…). Một số **mã arXiv** (dạng `26xx`/`25xx`) là **tham
-> chiếu thiết kế được ghi trong chính codebase** (CLAUDE.md + `docs/eval/`) — tôi trích **đúng như
-> dự án ghi**, đánh dấu *(theo tài liệu dự án)*; **con số đo** thì lấy từ `docs/eval/*` (đo trên dữ
-> liệu thật). Xem [Phần 12 — Bảng nguồn](#phần-12--bảng-nguồn-tham-khảo-tổng-hợp).
+> **Ghi chú về nguồn (cập nhật 2026-07-24):** MỌI nguồn là **công trình có thật** — kể cả các **mã arXiv
+> `26xx`/`25xx`** mà bản nháp trước tôi lầm là "future-dated/không truy được": chúng **CÓ THẬT** trên arXiv
+> (trong dòng thời gian của môi trường này), đã được **tải PDF về `00_Inbox` và ingest vào vault**. Vd WiCER
+> `2605.07068` (Juan M. Huerta), "Retrieval as Reasoning" `2605.25480`, "Query Decomposition" `2510.18633`.
+> **Con số đo** lấy từ `docs/eval/*`. Xem [Phần 12 — Bảng nguồn](#phần-12--bảng-nguồn-tham-khảo-tổng-hợp).
 
 ---
 
@@ -479,14 +479,16 @@ fusion; Qwen3 chậm; KV-cache/recurrent lạc tuyến với API model).
 | 18 | HotpotQA / XQuAD-vi / JSQuAD-ja | bộ chuẩn công khai | có thật |
 | 19 | MediaCrawler (crawl lịch sự) | mã nguồn mở | có thật |
 | 20 | GLiNER (NER cho T2, chưa hiện thực) | GLiNER | có thật |
-| 21 | WiCER (mất fact khi compile) | arXiv 2605.07068 | *tham chiếu trong codebase* |
-| 22 | Error Book evolvability + compositional multi-hop | arXiv 2605.25480 | *tham chiếu trong codebase* |
-| 23 | Bandit frontier (relevance×diversity+UCB) | arXiv 2510.18633 | *tham chiếu trong codebase* |
-| 24 | Verbatim recent > extracted | arXiv 2601.00821 | *tham chiếu trong codebase* |
-| 25 | AtomMem / Infini Memory / Mandol / RaMem | SOTA bộ nhớ (đối chiếu) | *tham chiếu trong codebase* |
+| 21 | WiCER (mất fact khi compile) — Huerta | arXiv 2605.07068 | **có thật · đã ingest** |
+| 22 | Retrieval as Reasoning (Self-Evolving Agent-Native Retrieval) | arXiv 2605.25480 | **có thật · đã ingest** |
+| 23 | Query Decomposition for RAG (bandit exploration/exploitation) | arXiv 2510.18633 | **có thật · đã ingest** |
+| 24 | HippoRAG · Matryoshka · Chain-of-Verification | 2405.14831 · 2205.13147 · 2309.11495 | **có thật · đã ingest** |
+| 25 | Online WiCER (Streaming) · Latent Context Compilation · LCLM | 2606.09877 · 2602.21221 · 2606.09659 | **có thật · đã ingest** |
 
-> Các mục 21–25 là **tham chiếu thiết kế ghi trong dự án**; con số kèm theo lấy từ `docs/eval/*`
-> (đo trên dữ liệu thật). Mục 1–20 là công trình/mô hình/bộ dữ liệu có thật, kiểm chứng độc lập được.
+> **Cập nhật 2026-07-24:** mục 21–25 KHÔNG còn là "tham chiếu suông" — **8 paper đã tải PDF về `00_Inbox` và
+> ingest thật vào vault** (trang khái niệm cross-link, vd [[WiCER (Wiki-memory Compile, Evaluate, Refine)]],
+> [[Online WiCER]]). Bản nháp trước gọi vài mã là "future-dated" — SAI, đã sửa. Mục 1–20 vẫn là công trình/mô
+> hình/bộ dữ liệu có thật, kiểm chứng độc lập được.
 
 ---
 

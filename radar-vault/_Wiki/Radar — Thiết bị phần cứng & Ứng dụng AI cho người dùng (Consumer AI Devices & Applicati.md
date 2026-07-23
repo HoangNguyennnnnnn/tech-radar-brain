@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Thiết bị phần cứng
+- Applicati
 source_count: 2
 status: draft
 tags:

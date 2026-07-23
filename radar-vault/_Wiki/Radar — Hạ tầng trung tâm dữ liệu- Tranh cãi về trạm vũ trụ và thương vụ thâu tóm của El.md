@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Tranh cãi về trạm vũ trụ
+- thương vụ thâu tóm của El
 source_count: 4
 status: draft
 tags:

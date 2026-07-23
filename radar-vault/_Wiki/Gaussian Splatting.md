@@ -13,7 +13,7 @@ updated: '2026-07-23'
 
 # Gaussian Splatting
 
-Gaussian Splatting là một kỹ thuật tái tạo 3D mới nổi, cho phép tạo ra các mô hình 3D chất lượng cao và render theo thời gian thực từ một tập hợp các hình ảnh 2D. Kỹ thuật này biểu diễn cảnh 3D dưới dạng một tập hợp các "Gaussian" 3D (các hình elip có mật độ xác suất), mỗi Gaussian có vị trí, kích thước, hướng và màu sắc riêng, mang lại khả năng hiển thị nhanh chóng và chân thực.
+[[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian|Gaussian Splatting]] là một kỹ thuật tái tạo 3D mới nổi, cho phép tạo ra các mô hình 3D chất lượng cao và render theo thời gian thực từ một tập hợp các hình ảnh 2D. Kỹ thuật này biểu diễn cảnh 3D dưới dạng một tập hợp các "Gaussian" 3D (các hình elip có mật độ xác suất), mỗi Gaussian có vị trí, kích thước, hướng và màu sắc riêng, mang lại khả năng hiển thị nhanh chóng và chân thực.
 
 > 📖 Trang đầy đủ trong **bộ não cá nhân**: [Gaussian Splatting](obsidian://open?vault=vault&file=_Wiki/Gaussian%20Splatting.md)
 

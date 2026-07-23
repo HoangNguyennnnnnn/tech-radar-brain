@@ -1,0 +1,47 @@
+---
+aliases:
+- Rust
+- SQLx
+- Topcoat
+- Dioxus
+- Pumpkin
+- Kata Containers
+source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-07-23'
+---
+
+# Lập trình Hệ thống & Web bằng Ngôn ngữ Rust
+
+> 📄 Thông tin · 6 nguồn · 🗓 🆕 Mới 2026-07-23
+
+## Điểm chính
+
+- Rust tiếp tục khẳng định vị thế trong phát triển web và hệ thống nhờ tính an toàn và hiệu năng cao.
+- Topcoat là framework full-stack mới cho Rust, ưu tiên kết xuất phía máy chủ (SSR) và phản hồi phía máy khách mà không cần boilerplate API.
+- Dioxus hỗ trợ xây dựng ứng dụng đa nền tảng (web, desktop, mobile) từ một cơ sở mã nguồn duy nhất bằng Rust, tích hợp hot-reloading cực nhanh.
+- SQLx cung cấp bộ công cụ SQL thuần Rust, bất đồng bộ, kiểm tra truy vấn tại thời điểm biên dịch (compile-time checked).
+- Pumpkin là dự án máy chủ game Minecraft hiệu năng cao được viết hoàn toàn bằng Rust.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết)|Lập trình Hệ thống & Web bằng Ngôn ngữ Rust — chi tiết]]
+
+## Nguồn (6)
+- [[2026-07-23_radar_transact-rssqlx|transact-rs/sqlx]] · [link](https://github.com/transact-rs/sqlx)
+- [[2026-07-23_radar_tokio-rstopcoat|tokio-rs/topcoat]] · [link](https://github.com/tokio-rs/topcoat)
+- [[2026-07-23_radar_rustdeskrustdesk-server|rustdesk/rustdesk-server]] · [link](https://github.com/rustdesk/rustdesk-server)
+- [[2026-07-23_radar_kata-containerskata-containers|kata-containers/kata-containers]] · [link](https://github.com/kata-containers/kata-containers)
+- [[2026-07-23_radar_Pumpkin-MCPumpkin|Pumpkin-MC/Pumpkin]] · [link](https://github.com/Pumpkin-MC/Pumpkin)
+- [[2026-07-23_radar_DioxusLabsdioxus|DioxusLabs/dioxus]] · [link](https://github.com/DioxusLabs/dioxus)
+
+## Liên quan
+- [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI]]
+- [[Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở (chi tiết)]]
+- [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)]]

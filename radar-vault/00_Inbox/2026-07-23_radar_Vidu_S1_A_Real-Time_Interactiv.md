@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-07-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.03118
+published: "Wed, 22 Jul 2026 00:00:00 -0400"
+---
+
+# Vidu S1: A Real-Time Interactive Video Generation Model
+
+> Nguồn: https://arxiv.org/abs/2607.03118 · 📅 Wed, 22 Jul 2026 00:00:00 -0400
+
+arXiv:2607.03118v2 Announce Type: replace 
+Abstract: We introduce Vidu S1, a real-time interactive video generation model supporting voice control of digital characters. Users can control video generation content at any moment through voice instructions. Vidu S1 supports infinite-length real-time video generation without blurring, drift, or visual distortion. Built with TurboDiffusion and TurboServe, Vidu S1 outputs 540p real-time videos at up to 42 FPS on regular consumer GPUs. Users can upload custom images of real people, anime, and pets, and choose different voice tones for personalized experiences. Experiments show that Vidu S1 achieves the best performance across all test metrics while fully meeting real-time inference requirements. A playable online demo is available at https://vidu.com/vidu-stream.

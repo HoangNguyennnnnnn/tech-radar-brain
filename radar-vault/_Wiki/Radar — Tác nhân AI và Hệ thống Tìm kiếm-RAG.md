@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-19'
+updated: '2026-07-23'
 ---
 
 # Tác nhân AI và Hệ thống Tìm kiếm/RAG
@@ -25,7 +25,7 @@ updated: '2026-07-19'
 - Hướng dẫn thiết lập máy Mac phụ để chạy Claude Code an toàn, giảm thiểu rủi ro bảo mật khi cấp quyền kiểm soát máy tính trực tiếp.
 - SearchOS-V1 giới thiệu khung đa tác nhân quản lý tiến trình tìm kiếm thông tin miền mở thông qua chia sẻ trạng thái rõ ràng (SOCM).
 - [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|SmartRAG]] cho phép chạy hệ thống RAG đồ thị hoàn toàn trên thiết bị di động với mô hình LLM 1.7B đã lượng tử hóa.
-- Đề xuất các chỉ số định lượng mới: hiệu suất công cụ (tool efficiency) và tiện ích công cụ biên (marginal tool utility) để đánh giá trực tiếp LLM agent.
+- Đề xuất các chỉ số định lượng mới: hiệu suất công cụ (tool efficiency) và [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] công cụ biên (marginal tool utility) để đánh giá trực tiếp LLM agent.
 
 ## Chi tiết
 
@@ -38,6 +38,7 @@ updated: '2026-07-19'
 - [[2026-07-18_radar_Eta_Given_Delta_Defining_LLM_T|Eta Given Delta: Defining LLM Tool Efficiency With Marginal Tool Utility]] · [link](https://arxiv.org/abs/2607.14108) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tài liệu, Giáo trình & Học tập Công nghệ]]
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến (chi tiết)]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]

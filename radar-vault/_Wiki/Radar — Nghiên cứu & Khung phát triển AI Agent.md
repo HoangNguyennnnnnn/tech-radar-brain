@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-22'
+updated: '2026-07-23'
 ---
 
 # Nghiên cứu & Khung phát triển AI Agent
@@ -42,6 +42,8 @@ updated: '2026-07-22'
 - [[2026-07-21_radar_Nonuniformity_Principle_in_Hum|Nonuniformity Principle in Human-AI Coworking]] · [link](https://arxiv.org/abs/2607.16530) · 📅 Tue, 21 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết)]]
 - [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn (chi tiết)]]

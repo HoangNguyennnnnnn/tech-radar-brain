@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Công nghệ Tái tạo 3D-4D
+- Đồ họa Máy tính
 source_count: 26
 status: draft
 tags:

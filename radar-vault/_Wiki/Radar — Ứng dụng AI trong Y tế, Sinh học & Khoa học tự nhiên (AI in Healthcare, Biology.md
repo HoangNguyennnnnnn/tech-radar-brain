@@ -1,5 +1,8 @@
 ---
-aliases: []
+aliases:
+- Sinh học
+- Khoa học tự nhiên (AI in Healthcare
+- Biology
 source_count: 7
 status: draft
 tags:

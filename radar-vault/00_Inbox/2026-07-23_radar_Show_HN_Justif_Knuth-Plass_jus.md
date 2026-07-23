@@ -1,15 +1,36 @@
 ---
-type: rss-capture
-created: 2026-07-23
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-07-23
+published: Fri, 17 Jul 2026 12:47:20 +0000
 source: https://justif.lyall.co/
-published: "Fri, 17 Jul 2026 12:47:20 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Show HN: Justif – Knuth-Plass justification and microtypography for the web
 
 > Nguồn: https://justif.lyall.co/ · 📅 Fri, 17 Jul 2026 12:47:20 +0000
 
-Justif is a drop-in JavaScript library that progressively enhances web pages to TeX-level text justification. Installation is a single
+Browser 
+ 
+ 
+ justif 
+ 
+ 
+ 
+ ❧ 
+ Click Tap & hold anywhere to reveal the browser rendering 
+ 
+ text sample typeface width 
+ 
+ features hyphenation protrusion expansion 
+ tracking match last-line spacing min. last-line width hang punctuation 
+ 
+ compare text-wrap: pretty blur (squint test) margin rulers uneven spaces 
+ display appearance 
+ 
+ lines browser justif 
+ spacing browser justif

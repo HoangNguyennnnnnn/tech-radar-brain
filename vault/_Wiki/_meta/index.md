@@ -33,7 +33,7 @@ updated: 2026-07-23
 - [[Multimodal AI]] — Multimodal AI (AI Đa phương tiện) là một lĩnh vực của trí tuệ nhân tạo tập trung vào việc  · coverage: unsourced
 - [[Named entity recognition]] — Named entity recognition (NER) — còn gọi entity extraction — là subtask của information · coverage: low (1 nguồn)
 - [[NVIDIA]] — NVIDIA là một công ty công nghệ đa quốc gia nổi tiếng với việc thiết kế và sản xuất các bộ · coverage: unsourced
-- [[Nén mô hình ngôn ngữ lớn]] — Nén [[Large Language Model|mô hình ngôn ngữ lớn]] (Large Language Model Compression) là tậ · coverage: unsourced
+- [[Nén mô hình ngôn ngữ lớn]] — Nén [[Large Language Model|mô hình ngôn ngữ lớn]] ([[Large Language Model]] Compression) l · coverage: unsourced
 - [[Obsidian (software)]] — Obsidian là ứng dụng [[Personal Knowledge Management|knowledge base]] cá nhân chạy trên fi · coverage: low (1 nguồn)
 - [[Ontology (information science)]] — Trong khoa học thông tin, ontology = biểu diễn + đặt tên hình thức + định nghĩa các lớp, t · coverage: low (1 nguồn)
 - [[Personal Knowledge Management]] — PKM là quy trình một người thu thập – phân loại – lưu – tìm – chia sẻ kiến thức phục vụ · coverage: medium (2 nguồn)
@@ -103,7 +103,7 @@ updated: 2026-07-23
 - [[Bản đồ — Các biến thể RAG SOTA]] — MOC: điều hướng toàn bộ các biến thể RAG từ cơ bản đến tiên tiến nhất. · coverage: low (1 nguồn)
 - [[Collective Animal Behavior Modeling]] — Collective Animal Behavior Modeling (Mô hình hóa Hành vi Tập thể Động vật) là lĩnh vực liê · coverage: low (1 nguồn)
 - [[Corrective RAG]] — Corrective RAG thêm một lớp đánh giá chất lượng sau khi retrieve: · coverage: low (1 nguồn)
-- [[Credit Assignment in Generative AI]] — Credit Assignment in [[Công nghệ Tạo sinh|Generative AI]] (Ghi nhận đóng góp trong AI Tạo  · coverage: low (1 nguồn)
+- [[Credit Assignment in Generative AI]] — Credit Assignment in [[Công nghệ Tạo sinh|Generative AI]] (Ghi nhận đóng góp trong [[Công  · coverage: low (1 nguồn)
 - [[Expert Systems]] — Expert Systems (Hệ Chuyên Gia) là một nhánh của Trí tuệ Nhân tạo được thiết kế để mô phỏng · coverage: low (1 nguồn)
 - [[FLARE]] — FLARE sử dụng cơ chế lặp có điều kiện: [[Large Language Model|LLM]] sinh ra câu tiếp theo, · coverage: low (1 nguồn)
 - [[Genetic and Evolutionary Algorithms]] — Evolutionary [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Algorithms]] (EAs - Thuật toán Tiế · coverage: low (1 nguồn)

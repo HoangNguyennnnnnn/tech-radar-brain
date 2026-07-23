@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Học máy Lý thuyết
+- Thuật toán Tối ưu
 source_count: 6
 status: draft
 tags:
@@ -20,7 +22,7 @@ updated: '2026-07-12'
 - ConOrd - khung học tập tương phản tổng quát cho bài toán hồi quy thứ tự (ordinal regression).
 - Tích hợp lập trình tập câu trả lời (Answer Set Programming - ASP) với mô hình dựa trên năng lượng (EBM) cho học máy hướng ký hiệu (neurosymbolic).
 - MetaNCA - khung tự tổ chức trọng số của mạng thần kinh nhân tạo thông qua các quy tắc cập nhật cục bộ mà không cần lan truyền ngược (backpropagation).
-- DeepPySR - khung hồi quy ký hiệu (Symbolic Regression) giải quyết các thách thức về dữ liệu đa chiều và mất cân bằng trong khám phá khoa học.
+- DeepPySR - khung hồi quy ký hiệu (Symbolic Regression) giải quyết các thách thức về dữ liệu đa chiều và mất cân bằng trong [[Radar — AI trong Khảo cổ học và Khám phá Khoa học|khám phá khoa học]].
 
 ## Chi tiết
 

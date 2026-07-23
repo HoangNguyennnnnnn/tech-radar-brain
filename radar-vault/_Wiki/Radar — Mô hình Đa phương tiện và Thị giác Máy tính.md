@@ -1,5 +1,6 @@
 ---
-aliases: []
+aliases:
+- Mô hình Đa phương tiện
 source_count: 18
 status: draft
 tags:

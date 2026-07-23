@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Trí tuệ Bầy đàn
+- Đời sống Nhân tạo trong Không gian Mở
 source_count: 2
 status: draft
 tags:

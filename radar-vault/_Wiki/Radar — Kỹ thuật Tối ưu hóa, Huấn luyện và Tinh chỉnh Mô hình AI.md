@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Kỹ thuật Tối ưu hóa
+- Tinh chỉnh Mô hình AI
 source_count: 33
 status: draft
 tags:
@@ -8,7 +10,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-07'
+updated: '2026-07-23'
 ---
 
 # Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI
@@ -62,6 +64,7 @@ updated: '2026-07-07'
 - [[2026-07-02_radar_ISMSelf-Improving_Strategy_Mem|ISM:Self-Improving Strategy Memory for Continual Mathematical Reasoning]] · [link](https://arxiv.org/abs/2606.31191) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]
 - [[Radar — Lịch sử máy tính, hệ điều hành cổ điển và tranh chấp bản quyền]]
 - [[Radar — Đánh giá, Thử nghiệm Đỏ và Tính An toàn của Mô hình Lớn]]
 - [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn (chi tiết)]]

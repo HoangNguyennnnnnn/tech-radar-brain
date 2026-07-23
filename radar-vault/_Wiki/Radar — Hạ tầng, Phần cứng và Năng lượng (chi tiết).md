@@ -23,7 +23,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 * **Hạ tầng năng lượng**: 
   * Nhu cầu năng lượng khổng lồ cho AI thúc đẩy các dự án lớn, tiêu biểu là việc Microsoft mua điện từ nhà máy hạt nhân Three Mile Island, dẫn đến các vụ bê bối tài chính liên quan đến giao dịch nội gián.
   * ZTE đang tích hợp hạ tầng năng lượng với hạ tầng số để hỗ trợ các trung tâm dữ liệu AI.
-* **Vận tải thông minh**: Startup Aseon Labs đang giải quyết vấn đề "dặm chết" (deadhead miles) của [[Radar — Xe tự hành và Công nghệ Giao thông thông minh|robotaxi]] bằng các trạm sạc/vệ sinh tự động.
+* **[[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính|Vận tải]] thông minh**: Startup Aseon Labs đang giải quyết vấn đề "dặm chết" (deadhead miles) của [[Radar — Xe tự hành và Công nghệ Giao thông thông minh|robotaxi]] bằng các trạm sạc/vệ sinh tự động.
 
 ### 2. Kiến trúc Mô hình và Tối ưu hóa Hiệu năng
 * **Kiến trúc PRISM**: Giới thiệu kiến trúc mô hình ngôn ngữ tạo ra các dự đoán thông qua một hỗn hợp thưa, không âm của các nguyên mẫu (prototypes) liên kết với các nhóm dữ liệu huấn luyện cụ thể. PRISM đạt độ chính xác tương đương các mô hình dày đặc (dense) truyền thống nhưng cho phép truy vết nguồn gốc dữ liệu huấn luyện nhanh hơn gấp 500 lần và can thiệp loại bỏ hành vi không mong muốn mà không cần tinh chỉnh (fine-tuning).

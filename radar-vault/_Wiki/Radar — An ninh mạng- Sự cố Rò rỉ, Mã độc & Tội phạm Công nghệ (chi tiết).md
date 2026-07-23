@@ -24,7 +24,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 *   **Các vụ rò rỉ dữ liệu doanh nghiệp và y tế**: 
     *   *Nền tảng thương mại điện tử thời trang Miinto (Đan Mạch)* xác nhận một bên thứ ba trái phép đã truy cập vào hệ thống quản lý đơn hàng nội bộ, làm lộ tên, email, địa chỉ vật lý, số điện thoại và phương thức thanh toán của khách hàng (cụ thể là loại thẻ sử dụng, không bao gồm số thẻ hay mã xác thực).
     *   *NHS Forth Valley (Scotland)* đang điều tra sự cố một nhân viên tự ý chuyển bảng tính chứa dữ liệu nhạy cảm của khoảng 150 sản phụ từ hệ thống thai sản nội bộ sang email cá nhân để phục vụ mục đích phân tích.
-*   **Boko Haram sử dụng AI**: Một báo cáo mới từ CASP cảnh báo về việc tổ chức khủng bố Boko Haram đang bắt đầu khai thác và ứng dụng các công nghệ/mô hình AI tiên tiến (frontier AI) để hỗ trợ các hoạt động cực đoan của mình, dấy lên mối lo ngại sâu sắc về an toàn AI.
+*   **Boko Haram sử dụng AI**: Một báo cáo mới từ CASP cảnh báo về việc tổ chức khủng bố Boko Haram đang bắt đầu khai thác và ứng dụng các công nghệ/mô hình AI tiên tiến (frontier AI) để hỗ trợ các hoạt động cực đoan của mình, dấy lên mối lo ngại sâu sắc về [[An toàn AI]].
 
 ## Nguồn (6)
 - [[2026-07-12_radar_US_cybersecurity_agency_CISA_h|US cybersecurity agency CISA had to build its incident playbook during the incident, agency reveals]] · [link](https://techcrunch.com/2026/07/10/us-cyber-agency-cisa-had-to-build-its-incident-playbook-during-the-incident-agency-reveals/) · 📅 Sat, 11 Jul 2026 01:01:28 +0000

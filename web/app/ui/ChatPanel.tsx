@@ -53,6 +53,26 @@ function buildHistory(th: Thread): string {
   return parts.join("\n\n");
 }
 
+// Gộp tin nhắn thành TURN (câu hỏi + câu trả lời) → câu hỏi dính (sticky) khi cuộn qua câu trả lời dài.
+type Turn = { q?: Msg; a?: Msg; ai: number };
+function toTurns(msgs: Msg[]): Turn[] {
+  const turns: Turn[] = [];
+  msgs.forEach((m, i) => {
+    if (m.role === "user") {
+      turns.push({ q: m, ai: -1 });
+    } else {
+      const last = turns[turns.length - 1];
+      if (last && !last.a) {
+        last.a = m;
+        last.ai = i;
+      } else {
+        turns.push({ a: m, ai: i });
+      }
+    }
+  });
+  return turns;
+}
+
 // Chế độ chat theo NGỮ CẢNH việc — định hình đầu ra (backend có template riêng mỗi mode).
 const CHAT_MODES = [
   { key: "chat", icon: "💬", labelKey: "mode.chat" },
@@ -78,7 +98,23 @@ export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: str
   const [chatMode, setChatMode] = useState<string>("chat");
   const [saveFor, setSaveFor] = useState<number | null>(null); // index tin đang mở menu Lưu
   const [savedFor, setSavedFor] = useState<string>(""); // "idx:target" vừa lưu
+  const [copiedFor, setCopiedFor] = useState<number>(-1);
+  const [atBottom, setAtBottom] = useState(true);
   const endRef = useRef<HTMLDivElement>(null);
+  const bodyRef = useRef<HTMLDivElement>(null);
+
+  const copyMsg = (text: string, ai: number) => {
+    navigator.clipboard?.writeText(text).then(() => {
+      setCopiedFor(ai);
+      setTimeout(() => setCopiedFor(-1), 1800);
+    });
+  };
+  const onBodyScroll = () => {
+    const el = bodyRef.current;
+    if (!el) return;
+    setAtBottom(el.scrollHeight - el.scrollTop - el.clientHeight < 80);
+  };
+  const scrollToBottom = () => endRef.current?.scrollIntoView({ behavior: "smooth" });
 
   // Bấm [[link]] trong bong bóng chat → peek trang (không rời hội thoại).
   const onMsgClick = (e: React.MouseEvent) => {
@@ -280,7 +316,7 @@ export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: str
       </aside>
 
       <div className="chat-main">
-      <div className="chat-body">
+      <div className="chat-body" ref={bodyRef} onScroll={onBodyScroll}>
         {!active || active.messages.length === 0 ? (
           <div className="chat-empty">
             <div className="chat-empty-title">💬 {t("chat.emptyTitle")}</div>
@@ -294,62 +330,76 @@ export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: str
             </div>
           </div>
         ) : (
-          <div className="chat-msgs" onClick={onMsgClick}>
-            {active.messages.map((m, i) => (
-              <div key={i} className={`msg ${m.role}`}>
-                <div className="msg-role">{m.role === "user" ? t("chat.you") : t("chat.ai")}</div>
-                <div className="msg-bubble">
-                  {m.pending && !m.html ? (
-                    <span className="muted small">
-                      <span className="spinner" /> {t("chat.thinking")}
-                    </span>
-                  ) : m.error ? (
-                    <span className="msg-err">⚠️ {m.error}</span>
-                  ) : m.html ? (
-                    <div className="prose" dangerouslySetInnerHTML={{ __html: m.html }} />
-                  ) : (
-                    <span>{m.content}</span>
-                  )}
-                  {m.pages && m.pages.length > 0 && (
-                    <details className="msg-src">
-                      <summary>
-                        {t("ask.sources")} ({m.pages.length})
-                      </summary>
-                      {m.pages.map((p) => (
-                        <button
-                          key={p.title}
-                          className="msg-src-item"
-                          onClick={() => onPeek?.(p.title)}
-                        >
-                          <b>{p.title}</b>
-                          {p.snippet && <div className="muted small">{p.snippet}</div>}
-                        </button>
-                      ))}
-                    </details>
-                  )}
-                </div>
-                {m.role === "assistant" && m.content && !m.pending && (
-                  <div className="msg-actions">
-                    <button className="msg-save" onClick={() => setSaveFor(saveFor === i ? null : i)}>
-                      💾 {t("chat.save")}
-                    </button>
-                    {saveFor === i && (
-                      <div className="save-menu">
-                        {SAVE_TARGETS.map((s) => (
-                          <button key={s.key} onClick={() => saveInsight(m, i, s.key)}>
-                            {s.icon} {t(s.labelKey)}
+          <div className="chat-turns" onClick={onMsgClick}>
+            {toTurns(active.messages).map((turn, ti) => (
+              <div key={ti} className="turn">
+                {turn.q && (
+                  <div className="turn-q">
+                    <span className="turn-q-ic">🙋</span>
+                    <span className="turn-q-text">{turn.q.content}</span>
+                  </div>
+                )}
+                {turn.a && (
+                  <div className="turn-a">
+                    {turn.a.pending && !turn.a.html ? (
+                      <span className="muted small">
+                        <span className="spinner" /> {t("chat.thinking")}
+                      </span>
+                    ) : turn.a.error ? (
+                      <span className="msg-err">⚠️ {turn.a.error}</span>
+                    ) : turn.a.html ? (
+                      <div className="prose" dangerouslySetInnerHTML={{ __html: turn.a.html }} />
+                    ) : (
+                      <span>{turn.a.content}</span>
+                    )}
+                    {turn.a.pages && turn.a.pages.length > 0 && (
+                      <details className="msg-src">
+                        <summary>
+                          {t("ask.sources")} ({turn.a.pages.length})
+                        </summary>
+                        {turn.a.pages.map((p) => (
+                          <button key={p.title} className="msg-src-item" onClick={() => onPeek?.(p.title)}>
+                            <b>{p.title}</b>
+                            {p.snippet && <div className="muted small">{p.snippet}</div>}
                           </button>
                         ))}
-                      </div>
+                      </details>
                     )}
-                    {savedFor.startsWith(`${i}:`) && (
-                      <span className="msg-saved">✓ {t("chat.savedTo")}</span>
+                    {turn.a.content && !turn.a.pending && (
+                      <div className="msg-actions">
+                        <button className="msg-save" onClick={() => copyMsg(turn.a!.content, turn.ai)}>
+                          {copiedFor === turn.ai ? `✓ ${t("chat.copied")}` : `📋 ${t("chat.copy")}`}
+                        </button>
+                        <button
+                          className="msg-save"
+                          onClick={() => setSaveFor(saveFor === turn.ai ? null : turn.ai)}
+                        >
+                          💾 {t("chat.save")}
+                        </button>
+                        {saveFor === turn.ai && (
+                          <div className="save-menu">
+                            {SAVE_TARGETS.map((s) => (
+                              <button key={s.key} onClick={() => saveInsight(turn.a!, turn.ai, s.key)}>
+                                {s.icon} {t(s.labelKey)}
+                              </button>
+                            ))}
+                          </div>
+                        )}
+                        {savedFor.startsWith(`${turn.ai}:`) && (
+                          <span className="msg-saved">✓ {t("chat.savedTo")}</span>
+                        )}
+                      </div>
                     )}
                   </div>
                 )}
               </div>
             ))}
             <div ref={endRef} />
+            {!atBottom && (
+              <button className="chat-scrolldown" onClick={scrollToBottom} title={t("chat.scrollDown")}>
+                ↓
+              </button>
+            )}
           </div>
         )}
       </div>

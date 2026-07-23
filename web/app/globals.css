@@ -351,7 +351,20 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .chat-litem:hover .x { opacity: 0.5; }
 .chat-litem .x:hover { opacity: 1; color: var(--bad); }
 .chat-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
-.chat-body { flex: 1; overflow-y: auto; padding: 16px; }
+.chat-body { flex: 1; overflow-y: auto; padding: 0; position: relative; }
+/* Layout TURN: câu hỏi DÍNH (sticky) khi cuộn qua câu trả lời dài + trả lời full-width dễ đọc */
+.chat-turns { display: flex; flex-direction: column; }
+.turn { border-bottom: 1px solid var(--line); }
+.turn:last-child { border-bottom: 0; }
+.turn-q { position: sticky; top: 0; z-index: 3; display: flex; gap: 9px; align-items: baseline; padding: 11px 18px; background: color-mix(in srgb, var(--panel) 92%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+.turn-q-ic { flex: none; }
+.turn-q-text { font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.4; }
+.turn-a { padding: 14px 18px 12px; }
+.turn-a > .prose { font-size: 14px; }
+.turn-a > .prose > :first-child { margin-top: 0; }
+.turn-a .msg-src, .turn-a .msg-actions { margin-left: 0; }
+.chat-scrolldown { position: sticky; bottom: 14px; align-self: flex-end; margin: 0 14px -6px; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: #fff; border: 0; box-shadow: var(--shadow); cursor: pointer; font-size: 15px; z-index: 5; }
+.chat-empty { padding: 24px; }
 .chat-empty { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 6px; }
 .chat-empty-title { font-size: 17px; font-weight: 600; }
 .chat-msgs { display: flex; flex-direction: column; gap: 15px; }

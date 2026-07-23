@@ -1,5 +1,6 @@
 ---
-aliases: []
+aliases:
+- Tội phạm công nghệ
 source_count: 1
 status: draft
 tags:

@@ -1,5 +1,8 @@
 ---
-aliases: []
+aliases:
+- Các vụ bê bối tài chính
+- lừa đảo
+- lỗ hổng bảo mật ngân hàng
 source_count: 3
 status: draft
 tags:

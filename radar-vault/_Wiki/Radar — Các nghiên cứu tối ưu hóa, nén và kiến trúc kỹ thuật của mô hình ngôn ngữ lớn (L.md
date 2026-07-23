@@ -1,5 +1,6 @@
 ---
-aliases: []
+aliases:
+- Các nghiên cứu tối ưu hóa
 source_count: 10
 status: draft
 tags:

@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Tác động Môi trường
+- Năng lượng của Hạ tầng Dữ liệu
 source_count: 3
 status: draft
 tags:

@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Ứng dụng AI trong dịch vụ tiêu dùng
+- trải nghiệm người dùng
 source_count: 3
 status: draft
 tags:

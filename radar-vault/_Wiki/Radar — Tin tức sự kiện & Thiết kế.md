@@ -1,5 +1,6 @@
 ---
-aliases: []
+aliases:
+- Tin tức sự kiện
 source_count: 10
 status: draft
 tags:

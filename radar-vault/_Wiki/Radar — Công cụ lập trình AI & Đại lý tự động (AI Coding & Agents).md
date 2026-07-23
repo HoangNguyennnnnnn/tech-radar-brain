@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Công cụ lập trình AI
+- Đại lý tự động (AI Coding
 source_count: 7
 status: draft
 tags:
@@ -8,7 +10,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-09'
+updated: '2026-07-23'
 ---
 
 # Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)
@@ -35,6 +37,7 @@ updated: '2026-07-09'
 - [[2026-06-30_radar_How_to_Govern_Autonomous_Agent|How to Govern Autonomous Agents in Enterprise AI Factories]] · [link](https://developer.nvidia.com/blog/how-to-govern-autonomous-agents-in-enterprise-ai-factories/feed/) · 📅 2026-06-29T15:50:28Z
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết)]]
 - [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-22'
+updated: '2026-07-23'
 ---
 
 # Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)
@@ -24,7 +24,7 @@ updated: '2026-07-22'
 ## Điểm chính
 
 - PromptArmor cảnh báo việc tích hợp AI Agent với các dịch vụ bên thứ ba (Gmail, Slack) qua các cổng kết nối (connectors) làm tăng mạnh rủi ro rò rỉ dữ liệu riêng tư.
-- NVIDIA ra mắt "NVIDIA-Verified Agent Skills" nhằm cung cấp cơ chế quản trị năng lực và tăng tính minh bạch cho các tác nhân AI tự trị.
+- NVIDIA ra mắt "NVIDIA-Verified Agent Skills" nhằm cung cấp cơ chế quản trị năng lực và tăng tính minh bạch cho các [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)|tác nhân AI tự trị]].
 - Hệ thống Antahkarana áp dụng cơ chế "[[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|Falsifiable Release Gates]]" để kiểm soát an toàn cho các vòng lặp tự cải tiến của tác nhân AI.
 - Phương pháp [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|PRISM]] sử dụng đầu dò trạng thái ẩn (hidden-state probe) để phát hiện các mối nguy hiểm vật lý (Physical Danger) vượt ra ngoài kiểm duyệt văn bản thông thường.
 - [[Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG|SearchOS]] và [[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM|NexForge]] giới thiệu các giải pháp tối ưu hóa hiệu suất cộng tác đa tác nhân và tự động tổng hợp dữ liệu huấn luyện tác nhân từ yêu cầu thực tế.
@@ -43,6 +43,7 @@ updated: '2026-07-22'
 - [[2026-07-18_radar_SearchOS-V1_Towards_Robust_Ope|SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration]] · [link](https://arxiv.org/abs/2607.15257) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]
 - [[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent]]
 - [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face]]
 - [[Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG (chi tiết)]]

@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Thuế nhập khẩu mới của EU
+- rào cản đối với linh kiện giá rẻ
 source_count: 1
 status: draft
 tags:

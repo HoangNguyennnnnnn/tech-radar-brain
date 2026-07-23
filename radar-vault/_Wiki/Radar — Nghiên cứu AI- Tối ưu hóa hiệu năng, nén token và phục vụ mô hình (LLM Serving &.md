@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- nén token
+- phục vụ mô hình (LLM Serving &
 source_count: 4
 status: draft
 tags:
@@ -8,7 +10,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-14'
+updated: '2026-07-23'
 ---
 
 # Nghiên cứu AI: Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &
@@ -33,6 +35,7 @@ updated: '2026-07-14'
 - [[2026-07-13_radar_Signed_Symmetric_Quantization_|Signed Symmetric Quantization for Few-Bit Integers]] · [link](https://arxiv.org/abs/2607.08779) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)]]
 - [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới]]

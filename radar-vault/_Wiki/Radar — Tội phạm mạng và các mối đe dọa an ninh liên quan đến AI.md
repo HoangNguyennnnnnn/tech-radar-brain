@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Tội phạm mạng
+- các mối đe dọa an ninh liên quan đến AI
 source_count: 2
 status: draft
 tags:

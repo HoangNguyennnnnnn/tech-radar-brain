@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Kỷ nguyên AI Agent
+- Ứng dụng di động tự trị
 source_count: 24
 status: draft
 tags:

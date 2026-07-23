@@ -21,7 +21,7 @@ updated: '2026-07-19'
   - *LongStraw*: Giải quyết khoảng cách giữa chiều dài ngữ cảnh suy luận và huấn luyện RL sau khi huấn luyện (post-training). Bằng cách đánh giá prompt không dùng autograd và phát lại từng nhánh phản hồi ngắn, LongStraw chạy thành công GRPO ở mức 2.1 triệu vị trí trên 8 GPU H20 cho Qwen3.6-27B và GLM-5.2.
   - *HGA*: Giúp vượt qua giới hạn bộ nhớ VRAM của cơ chế attention dày đặc. Trên GPU Quadro RTX 5000 16GB, HGA giúp Qwen3-8B đạt chiều dài huấn luyện 16,384 token (so với mức tối đa 2,048 token của phương pháp thông thường) và có thể suy luận tới 131,072 token.
 - **Khả năng tự nhận thức của mô hình nhỏ (IFT)**: Nghiên cứu chứng minh các mô hình nhỏ (từ 2B trở lên) có thể tự phát hiện các vector khái niệm được tiêm vào residual stream của chúng. Phương pháp IFT (huấn luyện trên các ví dụ định vị câu được xây dựng từ chính các lượt truyền thẳng bị nhiễu loạn của mô hình) giúp tăng độ chính xác định vị câu của Llama-1B từ 9.6% lên 60.6%.
-- **Các kỹ thuật tối ưu hóa khác**:
+- **Các [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI|kỹ thuật tối ưu hóa]] khác**:
   - *Perception-RFT*: Áp dụng [[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM|GRPO]] cho tác vụ hỏi đáp tài liệu đa phương thức, bỏ qua các token suy luận trung gian để căn chỉnh trực tiếp tính năng hình ảnh với đầu ra cấu trúc, giảm hơn 60% token suy luận.
   - *DynaBase*: Rút gọn mô hình DynaMix thành dạng tối giản chỉ có 2 tham số để tái tạo hệ động lực zero-shot, đạt hiệu suất cạnh tranh với các mô hình nền tảng lớn nhưng tải tham số cực nhỏ.
   - *CoEvoT*: Cập nhật trạng thái minh chứng token đồ thị thông qua một mạng điều kiện nhẹ dựa trên suy nghĩ văn bản trung gian, giúp cải thiện suy luận trên các đồ thị có sự dịch chuyển phân phối.

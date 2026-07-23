@@ -1,5 +1,8 @@
 ---
-aliases: []
+aliases:
+- Cạnh tranh thị trường LLM
+- Tác động lao động
+- Giám sát từ Chính phủ
 source_count: 5
 status: draft
 tags:

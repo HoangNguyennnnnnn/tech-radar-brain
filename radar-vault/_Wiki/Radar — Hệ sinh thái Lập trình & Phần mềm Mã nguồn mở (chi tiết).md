@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-12
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-23'
 ---
 
 # Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở — Chi tiết
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-07-12_radar_Show_HN_Learn_by_rebuilding_Re|Show HN: Learn by rebuilding Redis, Git, a database from scratch]] · [link](https://shipthatcode.com) · 📅 Sat, 11 Jul 2026 13:40:27 +0000
 - [[2026-07-12_radar_Cinnamon_68_will_support_Wayla|Cinnamon 6.8 will support Wayland – if you want it]] · [link](https://www.theregister.com/os-platforms/2026/07/10/cinnamon-68-will-support-wayland-if-you-want-it/5269354) · 📅 Fri, 10 Jul 2026 12:00:00 +0200
 - [[2026-07-12_radar_Red_Hat_offers_RHEL_support_fo|Red Hat offers RHEL support ‘forever’ for those who need to lock in to legacy tech]] · [link](https://www.theregister.com/os-platforms/2026/07/10/red-hat-offers-rhel-support-forever-for-those-who-need-to-lock-in-to-legacy-tech/5269640) · 📅 Fri, 10 Jul 2026 06:46:49 +0200
+
+## Liên quan
+- [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]

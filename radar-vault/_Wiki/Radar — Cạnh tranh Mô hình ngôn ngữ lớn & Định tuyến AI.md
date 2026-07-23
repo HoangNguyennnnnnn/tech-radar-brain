@@ -21,7 +21,7 @@ updated: '2026-07-22'
 
 ## Điểm chính
 
-- Mô hình Kimi K3 của Moonshot AI đạt hiệu năng cạnh tranh với Fable 5, mở ra xu hướng định tuyến mô hình (Routing) giúp giảm 50 lần chi phí.
+- Mô hình Kimi K3 của Moonshot AI đạt hiệu năng cạnh tranh với [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Fable 5]], mở ra xu hướng định tuyến mô hình (Routing) giúp giảm 50 lần chi phí.
 - Mỹ đe dọa trừng phạt các mô hình AI nguồn mở của Trung Quốc (như Kimi K3) vì cáo buộc đánh cắp sở hữu trí tuệ.
 - Google ra mắt loạt mô hình Gemini mới (3.6 Flash, 3.5 Flash-Lite, 3.5 Flash Cyber) tối ưu cho AI Agent, nhưng chưa có bản Pro.
 - poolside ra mắt Laguna S 2.1 (118B MoE) tối ưu cho tác vụ lập trình dài hạn.

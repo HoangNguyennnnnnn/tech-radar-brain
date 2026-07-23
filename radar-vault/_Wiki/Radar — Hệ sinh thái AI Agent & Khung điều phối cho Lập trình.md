@@ -1,0 +1,52 @@
+---
+aliases:
+- Claude Code
+- Codex
+- Orca
+- jcode
+- rtk
+- code-review-graph
+source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-07-23'
+---
+
+# Hệ sinh thái AI Agent & Khung điều phối cho Lập trình
+
+> 📈 Xu hướng · 12 nguồn · 🗓 🆕 Mới 2026-07-23
+
+## Điểm chính
+
+- Sự bùng nổ của các "harness" (khung điều phối) tối ưu cho AI Agent lập trình như jcode, Orca, và Pi.
+- Các giải pháp giảm thiểu tiêu thụ token LLM từ 60-90% như rtk (CLI proxy) và code-review-graph (bản đồ cấu trúc code).
+- Sự xuất hiện của các kỹ năng (skills) chuyên biệt như book-to-skill (chuyển PDF sách kỹ thuật thành kỹ năng cho Claude Code) và i-have-adhd (tối ưu hóa đầu ra ngắn gọn).
+- Các tài liệu hướng dẫn thực tế như claude-howto giúp lập trình viên làm chủ Claude Code nhanh chóng.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình (chi tiết)|Hệ sinh thái AI Agent & Khung điều phối cho Lập trình — chi tiết]]
+
+## Nguồn (12)
+- [[2026-07-23_radar_virgiliojr94book-to-skill|virgiliojr94/book-to-skill]] · [link](https://github.com/virgiliojr94/book-to-skill)
+- [[2026-07-23_radar_tirth8205code-review-graph|tirth8205/code-review-graph]] · [link](https://github.com/tirth8205/code-review-graph)
+- [[2026-07-23_radar_rtk-airtk|rtk-ai/rtk]] · [link](https://github.com/rtk-ai/rtk)
+- [[2026-07-23_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
+- [[2026-07-23_radar_microsoftSkillOpt|microsoft/SkillOpt]] · [link](https://github.com/microsoft/SkillOpt)
+- [[2026-07-23_radar_luongnv89claude-howto|luongnv89/claude-howto]] · [link](https://github.com/luongnv89/claude-howto)
+- [[2026-07-23_radar_earendil-workspi|earendil-works/pi]] · [link](https://github.com/earendil-works/pi)
+- [[2026-07-23_radar_agegrpi-web|agegr/pi-web]] · [link](https://github.com/agegr/pi-web)
+- [[2026-07-23_radar_ayghrii-have-adhd|ayghri/i-have-adhd]] · [link](https://github.com/ayghri/i-have-adhd)
+- [[2026-07-23_radar_JCodesMoreai-website-cloner-te|JCodesMore/ai-website-cloner-template]] · [link](https://github.com/JCodesMore/ai-website-cloner-template)
+- [[2026-07-23_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
+- [[2026-07-23_radar_1jehuangjcode|1jehuang/jcode]] · [link](https://github.com/1jehuang/jcode)
+
+## Liên quan
+- [[Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t]]
+- [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
+- [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]

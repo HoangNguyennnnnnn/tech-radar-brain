@@ -1619,5 +1619,32 @@ orphan=0 broken=0 stale=0
 ## [2026-07-23] link | 14 link / 14 trang
 → cascade T0/T1 · 4 gray
 
-## [2026-07-23] lint | 457 trang
-orphan=14 broken=0 stale=0
+## [2026-07-23] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-23] evolve | Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình
+→ nối Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents), Radar — Nghiên cứu & Khung phát triển AI Agent, Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t
+
+## [2026-07-23] evolve | Radar — Giao thức MCP & Bảo mật cho AI Agent
+→ nối Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents), Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents) (chi tiết), Radar — Nghiên cứu & Khung phát triển AI Agent
+
+## [2026-07-23] evolve | Radar — Tối ưu hóa Hiệu năng LLM & Tokenization
+→ nối Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving & (chi tiết), Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &, Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM
+
+## [2026-07-23] evolve | Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu
+→ nối Radar — Nghiên cứu Khoa học và Kỹ thuật AI mới, Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh, Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến
+
+## [2026-07-23] evolve | Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust
+→ nối Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết), Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở (chi tiết), Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI
+
+## [2026-07-23] evolve | Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo
+→ nối Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet (chi tiết), Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết), Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết)
+
+## [2026-07-23] evolve | Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất, Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng (chi tiết), Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng
+
+## [2026-07-23] evolve | Radar — Tài liệu, Giáo trình & Học tập Công nghệ
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết), Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG
+
+## [2026-07-23] link | 61 link / 54 trang
+→ cascade T0/T1 · 18 gray

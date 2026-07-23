@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Các lỗ hổng bảo mật nghiêm trọng
+- các cuộc tấn công mạng sử dụng AI
 source_count: 13
 status: draft
 tags:

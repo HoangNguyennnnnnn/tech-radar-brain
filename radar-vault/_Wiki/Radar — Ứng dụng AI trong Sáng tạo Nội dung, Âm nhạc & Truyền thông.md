@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Ứng dụng AI trong Sáng tạo Nội dung
+- Âm nhạc
 source_count: 4
 status: draft
 tags:

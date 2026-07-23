@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Tiện ích
+- Tin tức công nghệ đa dạng
 source_count: 8
 status: draft
 tags:
@@ -8,7 +10,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-17'
+updated: '2026-07-23'
 ---
 
 # Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng
@@ -39,6 +41,7 @@ updated: '2026-07-17'
 - [[2026-07-17_radar_How_Our_Rust-to-Zig_Rewrite_Is|How Our Rust-to-Zig Rewrite Is Going]] · [link](https://rtfeldman.com/rust-to-zig) · 📅 Thu, 16 Jul 2026 11:39:27 +0000
 
 ## Liên quan
+- [[Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở]]
 - [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)]]
 - [[Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]

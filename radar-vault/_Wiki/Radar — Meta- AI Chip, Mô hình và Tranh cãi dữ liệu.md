@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- AI Chip
+- Tranh cãi dữ liệu
 source_count: 4
 status: draft
 tags:

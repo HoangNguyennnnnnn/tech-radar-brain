@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Tiến bộ trong Mô hình ngôn ngữ lớn (LLM)
+- AI tạo sinh
 source_count: 12
 status: draft
 tags:
@@ -8,7 +10,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-18'
+updated: '2026-07-23'
 ---
 
 # Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh
@@ -41,6 +43,7 @@ updated: '2026-07-18'
 - [[2026-07-17_radar_Tracing_LLM_Behavior_to_the_Tr|Tracing LLM Behavior to the Training Data with Empirical Next-Token Distributions]] · [link](https://arxiv.org/abs/2607.14306) · 📅 Fri, 17 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu]]
 - [[Radar — Nghiên cứu khoa học và các tiến bộ kỹ thuật trong công nghệ AI]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)]]

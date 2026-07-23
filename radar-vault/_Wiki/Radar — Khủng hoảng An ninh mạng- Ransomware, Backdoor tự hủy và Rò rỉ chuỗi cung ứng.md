@@ -1,5 +1,9 @@
 ---
-aliases: []
+aliases:
+- Khủng hoảng An ninh mạng
+- Ransomware
+- Backdoor tự hủy
+- Rò rỉ chuỗi cung ứng
 source_count: 8
 status: draft
 tags:

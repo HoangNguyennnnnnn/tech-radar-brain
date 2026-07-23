@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-18'
+updated: '2026-07-23'
 ---
 
 # Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng — Chi tiết
@@ -36,5 +36,6 @@ updated: '2026-07-18'
 - [[2026-07-17_radar_How_Our_Rust-to-Zig_Rewrite_Is|How Our Rust-to-Zig Rewrite Is Going]] · [link](https://rtfeldman.com/rust-to-zig) · 📅 Thu, 16 Jul 2026 11:39:27 +0000
 
 ## Liên quan
+- [[Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở]]
 - [[Radar — Kỷ niệm và Phát triển cộng đồng lập trình]]
 - [[Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung]]

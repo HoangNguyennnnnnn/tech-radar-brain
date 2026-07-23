@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Thiết kế thương hiệu
+- định hướng hình ảnh
 source_count: 1
 status: draft
 tags:

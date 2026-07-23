@@ -21,7 +21,7 @@ updated: '2026-06-30'
 
 - Nghiên cứu về ảnh hưởng của tính cách (personality prompting) đối với hiệu suất làm việc nhóm của các đại lý LLM đa phương thức.
 - Giới thiệu "SidConArena", môi trường benchmark mới đánh giá các đại lý LLM trong các trò chơi thương lượng không khép kín, có tổng tích cực (positive-sum bargaining).
-- Kết quả thực nghiệm cho thấy các mô hình tiên tiến vẫn gặp khó khăn trong việc định giá tài nguyên, đàm phán thụ động và lập kế hoạch đầu tư dài hạn.
+- Kết quả thực nghiệm cho thấy các mô hình tiên tiến vẫn gặp khó khăn trong việc định giá tài nguyên, đàm phán thụ động và [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] đầu tư dài hạn.
 
 ## Chi tiết
 

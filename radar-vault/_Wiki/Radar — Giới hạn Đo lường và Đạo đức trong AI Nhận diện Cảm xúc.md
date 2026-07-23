@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Giới hạn Đo lường
+- Đạo đức trong AI Nhận diện Cảm xúc
 source_count: 1
 status: draft
 tags:

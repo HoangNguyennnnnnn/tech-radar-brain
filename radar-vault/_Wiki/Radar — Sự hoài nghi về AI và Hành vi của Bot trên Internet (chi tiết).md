@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-07-16
+updated: '2026-07-23'
 ---
 
 # Sự hoài nghi về AI và Hành vi của Bot trên Internet — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-07-16
 - [[2026-07-16_radar_No_People_Dont_Want_More_AI_In|No, People Don’t Want More AI In Their Life]] · [link](https://smashingmagazine.com/2026/07/people-dont-want-more-ai/) · 📅 Wed, 15 Jul 2026 10:00:00 GMT
 - [[2026-07-16_radar_The_Star_Wars_cantina_scene_sh|The Star Wars cantina scene shows we need a new hope for the agentic web]] · [link](https://www.theregister.com/columnists/2026/07/15/the-star-wars-cantina-scene-shows-we-need-a-new-hope-for-the-agentic-web/5270946) · 📅 Wed, 15 Jul 2026 09:29:00 +0200
 - [[2026-07-16_radar_Optimization_Is_Not_All_You_Ne|Optimization Is Not All You Need]] · [link](https://arxiv.org/abs/2607.11977) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo]]

@@ -896,3 +896,9 @@ orphan=9 broken=0 stale=0
 
 ## [2026-07-23] lint | 115 trang
 orphan=9 broken=0 stale=0
+
+## [2026-07-23] link | 8 link / 2 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-23] lint | 115 trang
+orphan=9 broken=0 stale=0

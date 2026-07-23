@@ -19,8 +19,8 @@ updated: 2026-07-23
 > tách lớp. Trang này trả lời đúng 5 câu đó — kèm hàm code + đối chiếu SOTA. Đọc kèm
 > [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]].
 
-Khung tham chiếu SOTA: **Mem0** (ADD / UPDATE / DELETE / NOOP — với mỗi fact mới, LLM soi top-k memory
-giống nhất rồi chọn thao tác) và **A-MEM** (Zettelkasten tự tiến hoá: tạo note atomic → tự nối → tiến
+Khung tham chiếu SOTA: **[[Mem0]]** (ADD / UPDATE / DELETE / NOOP — với mỗi fact mới, LLM soi top-k memory
+giống nhất rồi chọn thao tác) và **[[A-MEM (Agentic Memory)|A-MEM]]** (Zettelkasten tự tiến hoá: tạo note atomic → tự nối → tiến
 hoá note hàng xóm khi có tin mới). Bộ não làm đúng tinh thần này nhưng **cho radar thì 0-LLM ở phần
 quyết định** (cosine) để rẻ + tất định.
 
@@ -44,9 +44,9 @@ Ba tầng chống trùng:
 - **Chốt vào (crawl):** `_is_relevant()` chỉ giữ tin AI/IT, bỏ vật lý/khí hậu/chính trị/thể thao. Tin
   không liên quan không bao giờ vào kho.
 - **Chốt link:** [[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]] + [[Thuật toán — Prune Generic Links|prune generic links]] —
-  từ chung ('AI Agent', 'NVIDIA') xuất hiện ở > df_cap trang bị loại khỏi automaton → không nối bừa
+  từ chung ('[[AI Agent]]', '[[NVIDIA]]') xuất hiện ở > df_cap trang bị loại khỏi automaton → không nối bừa
   về 1 tin lẻ (bấm khái niệm không ra 1 tin lạc).
-- **Chốt ra (truy hồi):** hybrid search có **van precision** (trang 0 khớp chữ bị loại thẳng) +
+- **Chốt ra (truy hồi):** [[Thuật toán — Hybrid Search|hybrid search]] có **van precision** (trang 0 khớp chữ bị loại thẳng) +
   `deprioritize_noise` đẩy trang meta (cáo phó/sự kiện/tuyển dụng) xuống cuối.
 
 → Kiểm chứng định lượng: eval **H3 noise stress** — nhồi bản-trùng nhiễu, RAG ngây thơ (A1) tụt −20pp
@@ -107,7 +107,7 @@ giữ atomic để đọc, detail là collector, phần quá cũ trôi sang arch
 | Câu hỏi | Câu trả lời ngắn | Hàm chính |
 |---|---|---|
 | 2 tin gần giống? | Khớp cosine → **gộp/cập nhật**, không nhân bản | `_match_existing_topic`, `merge_topics` |
-| Nhiều nhiễu? | **Lọc 3 chốt** (vào/link/ra) → nhiễu không kéo tụt | `_is_relevant`, df-filter, `deprioritize_noise` |
+| Nhiều nhiễu? | **Lọc 3 chốt** (vào/link/ra) → nhiễu không kéo tụt | `_is_relevant`, [[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]], `deprioritize_noise` |
 | Tin cũ? | **Decay → rơi bảng → archive**; sai thì supersede | `_build_trending_topics`, `_archive_cold_topics` |
 | Cập nhật hay mới? | Khớp → cập nhật (zero-loss); không → mới | `_integrate_detail`, `resolve_action` |
 | 1 lĩnh vực quá nhiều? | Tách **chủ đề → lớp → thời gian** (archive 16k) | `_match_existing_topic`, `_roll_detail_archive` |

@@ -24,29 +24,34 @@ updated: 2026-07-23
 | Thư mục | Chứa gì | Ai sửa |
 |---|---|---|
 | `00_Inbox/` | Nguồn thô: web/commit/rss/họp/file + tin Radar crawl | người thả vào; **LLM chỉ đọc** |
-| `_Templates/` | 4 mẫu: Họp · Học tập · Nghiên cứu · Daily | người dùng khi tạo note mới |
+| `_Templates/` | 7 mẫu: Ghi nhanh · Hôm nay · Ý tưởng · Việc · Họp · Học · Nghiên cứu | người dùng khi tạo note mới |
+| `Daily/` `Notes/` | Note thô tạo từ web (Daily=1/ngày; Notes=còn lại) | người (web chỉ ghi ở đây) |
 | `_Wiki/` | Trang concept/entity + `index.md` + `log.md` (kiến thức đã biên dịch) | **LLM sở hữu** |
 | PARA (`10_Projects`…) | Note theo dự án/lĩnh vực (tuỳ chọn) | người |
 
 **Đặt tên:** note thô theo ngày `YYYY-MM-DD_<loại>_<tựa-ngắn>` (crawl tự theo quy tắc này); trang wiki
-đặt **tên ngôn ngữ tự nhiên** ("Kiến trúc Transformer"), KHÔNG trùng slug note thô.
+đặt **tên ngôn ngữ tự nhiên** ("[[Kiến trúc Transformer]]"), KHÔNG trùng slug note thô.
 
 ## 2. Bốn mẫu — dùng khi nào
 
 | Mẫu | Khi nào | Điểm nhấn |
 |---|---|---|
+| **Ghi chú nhanh (Basic)** | Cần ghi 1 ý tức thì | Tối giản — 1 tiêu đề + chỗ viết tự do |
 | **Ghi chú hàng ngày (Daily)** | Mỗi ngày, mở đầu tiên | Bắt MỌI thứ vào "Ghi nhanh" trước, sắp xếp sau |
+| **Ý tưởng (Idea)** | Loé ra 1 ý | Ý + vì sao + bước tiếp; `status: seed` ấp tiếp |
+| **Việc cần làm (Task)** | Gom việc | Checklist `- [ ]` + bối cảnh |
 | **Họp (Meeting)** | Trước/trong cuộc họp | Quyết định + Action item (@người, hạn) |
 | **Học tập (Study)** | Đọc bài/xem khoá | Tóm tắt **bằng lời của mình** + 1 câu rút gọn |
 | **Nghiên cứu (Research)** | Đào 1 câu hỏi qua nhiều nguồn | Bảng nguồn×độ-tin + mâu thuẫn/khoảng trống |
 
-> Obsidian: cài core plugin **Templates**, trỏ thư mục `_Templates`, gán phím tắt chèn. Placeholder
+> [[Obsidian (software)|Obsidian]]: cài core plugin **Templates**, trỏ thư mục `_Templates`, gán phím tắt chèn. Placeholder
 > `{{date}}` `{{time}}` `{{title}}` tự điền.
 >
-> **Tạo ngay trên web** (không cần Obsidian): bấm **＋ Thêm** ở thanh trên → chọn *Ghi chú hôm nay /
-> Họp / Học tập / Nghiên cứu* → note sinh từ mẫu (Daily → `Daily/YYYY-MM-DD.md`, còn lại → `Notes/`),
-> sửa + **Lưu note** ngay trong modal hoặc mở tiếp trong Obsidian. Cùng nút đó có **Thêm nguồn**
-> (file/link). Web chỉ ghi trong `Daily/` + `Notes/` (không đụng `_Wiki`/`00_Inbox`).
+> **Tạo ngay trên web** (không cần Obsidian): bấm **＋ Tạo mới** ở **sidebar trái** (hoặc **＋ Thêm** ở
+> thanh trên) → chọn 1 trong 7 loại (*Ghi chú nhanh · Hôm nay · Ý tưởng · Việc · Họp · Học · Nghiên
+> cứu*) → note sinh từ mẫu (Daily → `Daily/YYYY-MM-DD.md`, còn lại → `Notes/…`, KHÔNG đè nhau), sửa +
+> **Lưu** ngay trong modal hoặc mở tiếp trong Obsidian. Cùng chỗ có **Thêm nguồn** (file/link). Web chỉ
+> ghi trong `Daily/` + `Notes/` (không đụng `_Wiki`/`00_Inbox`).
 
 ## 3. Vòng đời: từ note thô → bộ não (biên dịch 1 lần, tra lại mãi)
 

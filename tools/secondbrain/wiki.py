@@ -464,6 +464,7 @@ def search(
     recency_weight: float = 0.10,
     graph_boost: bool = True,
     graph_weight: float = 0.15,
+    rerank: bool = False,
 ) -> list[SearchHit]:
     """Hybrid BM25 + cosine trên trang wiki, + thưởng KHỚP-TIÊU-ĐỀ và prior RECENCY nhẹ.
 
@@ -540,10 +541,10 @@ def search(
             prn = _norm([pr.get(p.title, 0.0) for p in pages])
             base = [base[i] + graph_weight * prn[i] for i in range(n)]
 
-    # Reranker cross-encoder OPT-IN (SB_RERANKER=1 hoặc =tên model): re-score top-20
-    # hybrid bằng CE rồi xếp lại TRONG cửa sổ đó — trả giá chỉ lúc query (~giây CPU).
-    # Guard 0-khớp-chữ giữ nguyên; offline/thiếu model CE → giữ nguyên thứ tự hybrid.
-    if os.environ.get("SB_RERANKER"):
+    # Reranker cross-encoder OPT-IN (tham số `rerank=True` từ web UI, hoặc env SB_RERANKER=1/=tên
+    # model): re-score top-20 hybrid bằng CE rồi xếp lại TRONG cửa sổ đó — trả giá chỉ lúc query
+    # (~giây CPU). Guard 0-khớp-chữ giữ nguyên; offline/thiếu model CE → giữ nguyên thứ tự hybrid.
+    if rerank or os.environ.get("SB_RERANKER"):
         order = sorted(range(n), key=base.__getitem__, reverse=True)
         top = [i for i in order[:20] if bm25[i] > 0 or cos[i] > 0]
         if top:
@@ -1918,6 +1919,7 @@ def autolink(
 def query_context(
     vault: str | Path, question: str, k: int = 8, *, full_body: bool = False,
     graph_hops: int = 1, neighbor_budget: int = 4, exclude_sensitive: bool = True,
+    rerank: bool = False,
 ) -> dict:
     """Index-first: đọc index.md tìm trang theo summary, RỒI hybrid search → gộp.
 
@@ -1959,7 +1961,7 @@ def query_context(
     scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
     index_matches: list[str] = [t for *_, t in scored]
     # 2. Hybrid search trên nội dung trang.
-    hits = search(vault, question, k=k)
+    hits = search(vault, question, k=k, rerank=rerank)
     hit_titles = [h.title for h in hits if h.title in page_by_title]
     # Gộp: trang index khớp mà search bỏ sót → thêm vào đầu.
     direct = (index_matches + [t for t in hit_titles if t not in index_matches])[:k]
@@ -2379,7 +2381,7 @@ def summarize_dialogue(old_summary: str, new_turns: str, *, task: str = "cheap")
 
 def answer(
     vault: str | Path, question: str, k: int = 8, *, mode: str = "auto",
-    task: str = "compile", history: str = "",
+    task: str = "compile", history: str = "", rerank: bool = False,
 ) -> dict:
     """Khép vòng query: truy hồi (index-first) → LLM tổng hợp theo MẪU BÁO CÁO phù hợp.
 
@@ -2399,7 +2401,7 @@ def answer(
 
     history = (history or "").strip()
     retrieval_q = f"{history[-300:]}\n{question}" if history else question
-    res = query_context(vault, retrieval_q, k=k, full_body=True)
+    res = query_context(vault, retrieval_q, k=k, full_body=True, rerank=rerank)
     pages = res["pages"]
     activity = _recent_activity_block(vault) if mode in ("daily", "news") else ""
     if not pages and not activity:
@@ -2532,7 +2534,7 @@ def _bandit_pick(
 
 def _traverse(
     vault: str | Path, question: str, *, max_steps: int = 15, patience: int = 3,
-    k: int = 5, use_bandit: bool = True, stop_fn=None,
+    k: int = 5, use_bandit: bool = True, stop_fn=None, rerank: bool = False,
 ) -> tuple[list[tuple[str, str]], list[str], int, bool, str]:
     """Đi frontier theo [[link]] (bandit/FIFO) — 0 LLM (trừ `stop_fn`). Dừng: budget `max_steps`
     (Tmax) / `patience` bước không thêm link / `stop_fn(evidence)`→True. Trả
@@ -2557,7 +2559,7 @@ def _traverse(
         if ip.exists():
             evidence.append(("index", ip.read_text("utf-8")[:1500]))
     seed_rank: dict[str, int] = {}
-    for h in search(vault, question, k=k):        # seed frontier (search-first hoặc sau index)
+    for h in search(vault, question, k=k, rerank=rerank):  # seed frontier (search-first/sau index)
         if h.title not in frontier:
             frontier.append(h.title)
         seed_rank.setdefault(h.title, len(seed_rank))   # giữ thứ hạng search (title-boost)
@@ -2606,7 +2608,8 @@ def _traverse(
 
 def answer_multihop(
     vault: str | Path, question: str, *, max_steps: int = 15, patience: int = 3,
-    k: int = 5, suff_threshold: int = 4, mode: str = "auto",
+    k: int = 5, suff_threshold: int = 4, mode: str = "auto", history: str = "",
+    rerank: bool = False,
 ) -> dict:
     """Compositional retrieval (LLM-Wiki SOTA): search→read→đi theo [[link]]→sufficiency→replan.
 
@@ -2615,7 +2618,12 @@ def answer_multihop(
     phá → tiêu budget khôn hơn FIFO (giảm đọc trùng, phủ rộng hơn); thiếu embedding → FIFO. Đọc
     trang → gộp bằng chứng → thêm [[link]] RA (bridge A→B→đáp án) → LLM chấm ĐỦ CHƯA. Dừng khi:
     đủ / hết budget `max_steps` (Tmax) / `patience` bước không thêm link mới. Trả path traversal.
+
+    ``history`` (chat đa lượt): ghép ngữ cảnh vào câu SEED để traverse hiểu câu tiếp nối ('nó',
+    'so sánh chúng'); sufficiency vẫn chấm theo `question` gốc. ``rerank``: bật CE ở seed frontier.
     """
+    history = (history or "").strip()
+    seed_q = f"{history[-300:]}\n{question}" if history else question
     def _enough(evidence: list[tuple[str, str]]) -> bool:
         combined = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
         try:
@@ -2625,8 +2633,8 @@ def answer_multihop(
             return False
 
     evidence, path, steps, sufficient, strategy = _traverse(
-        vault, question, max_steps=max_steps, patience=patience, k=k,
-        use_bandit=True, stop_fn=_enough,
+        vault, seed_q, max_steps=max_steps, patience=patience, k=k,
+        use_bandit=True, stop_fn=_enough, rerank=rerank,
     )
     page_out = [{"title": t} for t, _ in evidence if t != "index"]
     if not page_out:

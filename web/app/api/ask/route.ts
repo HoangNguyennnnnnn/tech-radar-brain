@@ -13,16 +13,19 @@ export async function POST(req: NextRequest) {
   if (!question) return NextResponse.json({ error: "Thiếu câu hỏi" }, { status: 400 });
   // Chat: task='cheap' (Gemini Flash nhanh) + history (cửa sổ trượt) + k nhỏ hơn → giảm độ trễ.
   const fast = body.task === "cheap";
+  const multihop = !!body.multihop;   // 🔎 Đa bước (compositional retrieval, đi theo [[link]])
+  const rerank = !!body.rerank;       // 🎯 Chính xác cao (cross-encoder re-rank top-20)
   try {
     const res = await runBridge(
       {
         cmd: "ask", vault: v.dir, question,
         mode: body.mode || "auto",
-        k: fast ? 5 : 8,
+        k: fast && !multihop ? 5 : 8,
         task: body.task || "compile",
         history: typeof body.history === "string" ? body.history : "",
+        multihop, rerank,
       },
-      120_000,
+      multihop ? 180_000 : 120_000,   // đa bước traverse nhiều trang → nới timeout
     );
     const answerHtml = res.answer ? renderMarkdown(String(res.answer)) : "";
     return NextResponse.json({ ...res, answerHtml });

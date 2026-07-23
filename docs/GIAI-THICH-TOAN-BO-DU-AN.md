@@ -24,13 +24,13 @@ Kết quả rà soát toàn diện tại thời điểm viết:
 
 | Hạng mục | Kết quả |
 |---|---|
-| **Unit/integration test** (`uv run pytest`) | **300 passed** (~11.6s) |
+| **Unit/integration test** (`uv run pytest`) | **302 passed** (~13s) |
 | **Lint code** (`uv run ruff check .`) | All checks passed |
 | **Typecheck web** (`npx tsc --noEmit`) | exit 0 |
 | **Sức khoẻ wiki — vault cá nhân** (`sb wiki lint`) | **broken link = 0**; orphan 9, thiếu-alias 23 *(cảnh báo tư vấn)* |
 | **Sức khoẻ wiki — radar-vault** | **broken link = 0**; orphan 13 |
 | **Git** | `master` đồng bộ `origin/master`, cây sạch |
-| **Quy mô** | 18 module engine · 15 API route web · 9 MCP tool · 19 file test |
+| **Quy mô** | 18 module engine · 15 API route web · 15 MCP tool · 19 file test |
 
 **Kết luận hoàn thành:** vòng lõi **capture → ingest → wiki → truy hồi/trả lời → bảo trì** đã
 xong, có kiểm chứng bằng số; mặt tiền **web Control Panel** + **wizard cài đặt 1 lệnh** + **nightly
@@ -328,6 +328,16 @@ mode → template riêng trong `wiki.py`). **Lưu phát hiện**: nút 💾 dồ
 (`Notes/YYYY-MM-DD Nghiên cứu.md` — `append_note` collector). **UI hội thoại dài**: câu hỏi gần nhất
 **dính (sticky)** khi cuộn, trả lời full-width, nút copy + scroll-to-bottom.
 
+**Hai chế độ nâng cao OPT-IN (toggle ở ô nhập, mặc định TẮT — bật khi cần, chấp nhận chậm hơn):**
+| Toggle | Bật gì | Khi nào dùng | Nguồn |
+|---|---|---|---|
+| 🔎 **Đa bước** | `answer_multihop` — compositional retrieval: search→read→đi theo `[[link]]`→sufficiency→replan (dùng model mạnh `compile`, có `history` để hiểu câu tiếp nối) | Câu **bắc cầu** A→B→đáp án; câu cần tổng hợp nhiều trang | LLM-Wiki SOTA *(arXiv 2605.25480)* + bandit *(2510.18633)* |
+| 🎯 **Chính xác cao** | `rerank=True` — cross-encoder re-score cửa sổ top-20 (thread qua `answer`→`query_context`→`search`, và qua `_traverse` khi kết hợp Đa bước) | Câu **tiếng Anh** cần độ chính xác cao (VI/JA đã bão hoà) | CE MS MARCO — HotpotQA 81→91% hit@1 |
+> Hai toggle **kết hợp được** (đa bước + rerank ở seed frontier). Cả hai có **thoái-lui an toàn**:
+> thiếu model/offline → giữ nguyên thứ tự hybrid / rơi FIFO, không sập. Đây là hiện thực đúng yêu
+> cầu "chế độ tốt thì cho người dùng option bật ở web UI" — mặc định TẮT để không cộng độ trễ cho
+> mọi câu, bật một chạm khi câu hỏi thực sự cần.
+
 ---
 
 ## Phần 5 — MCP (đa-client) & multi-AI
@@ -376,7 +386,7 @@ mode → template riêng trong `wiki.py`). **Lưu phát hiện**: nút 💾 dồ
 
 ---
 
-## Phần 8 — Kiểm thử (300 test) — bản đồ
+## Phần 8 — Kiểm thử (302 test) — bản đồ
 
 19 file test phủ mọi module: `test_embeddings` (định tuyến Gemma onnxruntime vs fastembed) ·
 `test_privacy_judge` (quét secret/PII Luhn) · `test_wiki` (81 ca: ingest/search/multihop/chat/
@@ -475,7 +485,9 @@ fusion; Qwen3 chậm; KV-cache/recurrent lạc tuyến với API model).
 ## Phần 13 — Việc còn mở (đã cân nhắc, không chặn hoàn thành)
 
 Đều là **tuỳ chọn nâng cao**, có thoái-lui an toàn khi tắt:
-- **Reranker** mặc định TẮT (chậm CPU + thiên EN) — bật `SB_RERANKER=1` khi cần đa-hop EN.
+- **Reranker** + **Đa bước (multihop)** — nay **đã có toggle web** (🎯 Chính xác cao · 🔎 Đa bước,
+  [Phần 4.4](#44-chatpaneltsx--trò-chuyện-có-trí-nhớ)); vẫn mặc định TẮT để không cộng độ trễ cho
+  mọi câu. Env `SB_RERANKER=1` vẫn bật toàn cục cho CLI/MCP.
 - **T2 auto-wikilink** (LLM/GLiNER) — hướng mở rộng, chưa hiện thực (T0/T1 đã đủ precision).
 - **Turn-retrieval** (embed từng lượt chat) + **streaming token** — nâng cấp hội thoại rất dài.
 - **Cảnh báo tư vấn (không phải lỗi):** vault còn 9 orphan + 23 trang thiếu-alias; radar 13 orphan.

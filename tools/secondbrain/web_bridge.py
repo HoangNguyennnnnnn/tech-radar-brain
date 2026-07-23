@@ -94,15 +94,24 @@ def handle(req: dict) -> dict[str, Any]:
     from . import wiki
 
     if cmd == "ask":
-        r = wiki.answer(vault, req.get("question", ""), k=req.get("k", 8),
-                        mode=req.get("mode", "auto"),
-                        task=req.get("task", "compile"),
-                        history=req.get("history", ""))
+        q = req.get("question", "")
+        rerank = bool(req.get("rerank"))
+        if req.get("multihop"):        # 🔎 Đa bước: compositional retrieval (đi theo [[link]])
+            r = wiki.answer_multihop(vault, q, k=req.get("k", 5),
+                                     mode=req.get("mode", "auto"),
+                                     history=req.get("history", ""), rerank=rerank)
+        else:
+            r = wiki.answer(vault, q, k=req.get("k", 8),
+                            mode=req.get("mode", "auto"),
+                            task=req.get("task", "compile"),
+                            history=req.get("history", ""), rerank=rerank)
         return {
             "answer": r.get("answer"),
             "mode": r.get("mode"),
             "found": r.get("found", False),
             "error": r.get("error"),
+            "steps": r.get("steps"),          # multihop: số bước traverse (None nếu single-shot)
+            "strategy": r.get("strategy"),    # multihop: search-first | browse-first
             "pages": _pages(r.get("pages", [])),
         }
 

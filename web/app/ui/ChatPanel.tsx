@@ -94,7 +94,8 @@ export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: str
   const [activeId, setActiveId] = useState<string>("");
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
-  const [deep, setDeep] = useState(false);
+  const [multihop, setMultihop] = useState(false); // 🔎 Đa bước (compositional retrieval)
+  const [precise, setPrecise] = useState(false);   // 🎯 Chính xác cao (cross-encoder rerank)
   const [chatMode, setChatMode] = useState<string>("chat");
   const [saveFor, setSaveFor] = useState<number | null>(null); // index tin đang mở menu Lưu
   const [savedFor, setSavedFor] = useState<string>(""); // "idx:target" vừa lưu
@@ -229,7 +230,7 @@ export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: str
       })
       .catch(() => {});
     try {
-      const r = await api.chat(vault, question, history, { mode: chatMode, deep });
+      const r = await api.chat(vault, question, history, { mode: chatMode, multihop, rerank: precise });
       if (r.error) patchLast({ pending: false, error: r.error });
       else
         patchLast({
@@ -429,9 +430,13 @@ export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: str
           }}
         />
         <div className="chat-input-row">
-          <label className="chat-deep" title={t("chat.deepHint")}>
-            <input type="checkbox" checked={deep} onChange={(e) => setDeep(e.target.checked)} />
-            {t("chat.deep")}
+          <label className="chat-deep" title={t("chat.multihopHint")}>
+            <input type="checkbox" checked={multihop} onChange={(e) => setMultihop(e.target.checked)} />
+            🔎 {t("chat.multihop")}
+          </label>
+          <label className="chat-deep" title={t("chat.preciseHint")}>
+            <input type="checkbox" checked={precise} onChange={(e) => setPrecise(e.target.checked)} />
+            🎯 {t("chat.precise")}
           </label>
           <span className="muted small chat-memhint" title={t("chat.memHintFull")}>
             🧠 {t("chat.memHint")}

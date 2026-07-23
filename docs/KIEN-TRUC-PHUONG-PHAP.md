@@ -178,6 +178,9 @@ Câu đa-hop (A→B→đáp án) cần **đi qua nhiều trang**, không phải 
   **phạt TRỪ NHẸ** (W=0.25). Đây là điều chỉnh vượt bài gốc, có số hậu thuẫn.
 - **Thoái lui an toàn**: thiếu embedding → rơi về FIFO; LLM lỗi ở sufficiency → cứ traverse tiếp,
   không sập.
+- **Đã lên web**: bật bằng **toggle 🔎 "Đa bước"** ở tab Trò chuyện (`answer_multihop` nhận thêm
+  `history` → hiểu câu tiếp nối trong hội thoại; trả `steps`/`strategy` cho UI). Trước đây chỉ
+  `sb wiki ask --multihop` / MCP `wiki_read`.
 
 ---
 
@@ -187,7 +190,9 @@ Câu đa-hop (A→B→đáp án) cần **đi qua nhiều trang**, không phải 
 Bi-encoder (cosine) embed query và doc **riêng lẻ** rồi so — nhanh nhưng bỏ sót liên quan gián tiếp.
 Cross-encoder (`Xenova/ms-marco-MiniLM-L-6-v2`, 22M) đọc **CẢ query lẫn doc trong một lượt** → chính
 xác hơn hẳn, nhưng phải chấm từng cặp nên chỉ dùng **re-score cửa sổ top-20** của hybrid rồi xếp
-lại trong cửa sổ đó. Bật bằng `SB_RERANKER=1`, mặc định TẮT; lỗi/offline → giữ nguyên thứ tự hybrid.
+lại trong cửa sổ đó. Bật bằng env `SB_RERANKER=1` (toàn cục, CLI/MCP) **hoặc** tham số `rerank=True`
+truyền từ web — **toggle 🎯 "Chính xác cao"** ở tab Trò chuyện (thread `search`→`query_context`→
+`answer` và cả `_traverse` khi kèm Đa bước). Mặc định TẮT; lỗi/offline → giữ nguyên thứ tự hybrid.
 
 ### Hơn hiện tại ở đâu & số đo
 - **Đòn bẩy chất lượng lớn nhất còn lại** cho đa-hop tiếng Anh (`docs/eval/bench-rerank-hotpot.md`):

@@ -53,6 +53,42 @@ def test_append_note_collects_into_stable_day_note(tmp_path: Path):
     assert "## A" in txt and "## B" in txt                          # cả 2 phát hiện còn nguyên
 
 
+def test_ask_routes_multihop_and_forwards_rerank(tmp_path: Path, monkeypatch):
+    # Toggle 🔎 Đa bước → answer_multihop (kèm steps/strategy ra response); 🎯 Chính xác cao →
+    # rerank được chuyển xuống engine. Không multihop → answer thường. Cả hai forward rerank.
+    from secondbrain import wiki
+    seen: dict = {}
+
+    def fake_single(v, q, **k):
+        seen.clear()
+        seen["which"] = "single"
+        seen.update(k)
+        return {"answer": "s", "pages": [], "found": True}
+
+    def fake_multi(v, q, **k):
+        seen.clear()
+        seen["which"] = "multi"
+        seen.update(k)
+        return {"answer": "m", "pages": [], "found": True, "steps": 3,
+                "strategy": "search-first"}
+
+    monkeypatch.setattr(wiki, "answer", fake_single)
+    monkeypatch.setattr(wiki, "answer_multihop", fake_multi)
+
+    r = web_bridge.handle(
+        {"cmd": "ask", "vault": str(tmp_path), "question": "x",
+         "multihop": True, "rerank": True},
+    )
+    assert seen["which"] == "multi" and seen["rerank"] is True     # đa bước + forward rerank
+    assert r["steps"] == 3 and r["strategy"] == "search-first"     # meta traverse lộ ra UI
+
+    r2 = web_bridge.handle(
+        {"cmd": "ask", "vault": str(tmp_path), "question": "x", "rerank": True},
+    )
+    assert seen["which"] == "single" and seen["rerank"] is True    # single-shot vẫn forward rerank
+    assert r2.get("steps") is None                                 # single-shot không có steps
+
+
 def test_save_raw_blocks_traversal_and_non_raw_dirs(tmp_path: Path):
     # ra NGOÀI vault → chặn
     bad = web_bridge.handle(

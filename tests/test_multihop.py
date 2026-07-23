@@ -37,7 +37,7 @@ def test_multihop_follows_link_bridge(tmp_path: Path, monkeypatch):
     """Bridge A→B: search chỉ ra A; A [[link]] B; đủ khi có cả A và B."""
     _page(tmp_path, "A", "khái niệm A trỏ [[B]]")
     _page(tmp_path, "B", "đáp án nằm ở B")
-    monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])   # search chỉ thấy A
+    monkeypatch.setattr(wiki, "search", lambda v, q, k=5, **_: [_Hit("A")])   # search chỉ thấy A
     # đủ chỉ khi evidence có B (2 trang) → step1 (chỉ A) chưa đủ, step2 (A+B) đủ
     monkeypatch.setattr(
         wiki, "_judge_answerable", lambda body, q, **k: 5 if "đáp án nằm ở B" in body else 1
@@ -57,7 +57,7 @@ def test_multihop_stops_at_budget(tmp_path: Path, monkeypatch):
     for i in range(6):
         nxt = f"P{i + 1}" if i < 5 else "P0"
         _page(tmp_path, f"P{i}", f"nội dung [[{nxt}]]")
-    monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("P0")])
+    monkeypatch.setattr(wiki, "search", lambda v, q, k=5, **_: [_Hit("P0")])
     monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q, **k: 1)     # không bao giờ đủ
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
     monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
@@ -70,7 +70,7 @@ def test_multihop_stops_at_budget(tmp_path: Path, monkeypatch):
 def test_multihop_browse_first_for_open_ended(tmp_path: Path, monkeypatch):
     """Câu MỞ ('liệt kê') → browse-first."""
     _page(tmp_path, "A", "nội dung")
-    monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])
+    monkeypatch.setattr(wiki, "search", lambda v, q, k=5, **_: [_Hit("A")])
     monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q, **k: 5)
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
     monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)
@@ -104,7 +104,7 @@ def test_multihop_bandit_reranks_followed_links(tmp_path: Path, monkeypatch):
     _page(tmp_path, "A", "seed trỏ [[Far]] và [[Near]]")
     _page(tmp_path, "Near", "khớp truy vấn")
     _page(tmp_path, "Far", "lạc đề hoàn toàn")
-    monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])   # chỉ A là seed
+    monkeypatch.setattr(wiki, "search", lambda v, q, k=5, **_: [_Hit("A")])   # chỉ A là seed
     monkeypatch.setattr(
         wiki, "_frontier_vectors",
         lambda vault, q, pages: (
@@ -122,7 +122,7 @@ def test_multihop_bandit_reranks_followed_links(tmp_path: Path, monkeypatch):
 def test_multihop_patience_stops_wandering(tmp_path: Path, monkeypatch):
     """Trang không có link mới + chưa đủ → patience đếm → dừng."""
     _page(tmp_path, "A", "cụt, không link")            # đọc A: 0 link mới
-    monkeypatch.setattr(wiki, "search", lambda v, q, k=5: [_Hit("A")])
+    monkeypatch.setattr(wiki, "search", lambda v, q, k=5, **_: [_Hit("A")])
     monkeypatch.setattr(wiki, "_judge_answerable", lambda body, q, **k: 1)
     monkeypatch.setattr(wiki, "load_persona", lambda v: "")
     monkeypatch.setattr(wiki, "_frontier_vectors", lambda *a: (None, {}))   # FIFO (bỏ bandit)

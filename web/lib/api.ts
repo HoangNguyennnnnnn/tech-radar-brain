@@ -22,17 +22,22 @@ export const api = {
     jget(`/api/search?vault=${vault}&q=${encodeURIComponent(q)}`),
   ask: (vault: VaultKey, question: string) => jpost(`/api/ask`, { vault, question }),
   // Chat: model NHANH (cheap) + history cửa sổ trượt; `mode` định hình đầu ra theo việc
-  // (chat/study/research/plan); `deep`=true dùng model mạnh (compile) cho câu cần suy luận sâu.
+  // (chat/study/research/plan). Hai chế độ nâng cao OPT-IN (chậm hơn, kỹ hơn):
+  //  · `multihop`=🔎 Đa bước — compositional retrieval, đi theo [[link]] qua nhiều trang (dùng
+  //     model mạnh compile ở backend); tốt cho câu bắc cầu A→B→đáp án.
+  //  · `rerank`=🎯 Chính xác cao — cross-encoder re-rank top-20 (chính xác hơn, +2–4s CPU).
   chat: (
     vault: VaultKey,
     question: string,
     history: string,
-    opts?: { mode?: string; deep?: boolean },
+    opts?: { mode?: string; multihop?: boolean; rerank?: boolean },
   ) =>
     jpost(`/api/ask`, {
       vault, question, history,
-      task: opts?.deep ? "compile" : "cheap",
+      task: "cheap",                       // multihop tự dùng compile ở backend
       mode: opts?.mode || "chat",
+      multihop: !!opts?.multihop,
+      rerank: !!opts?.rerank,
     }),
   // GOM phát hiện/ý hay khi chat vào 1 note theo ngày (research/study/basic/daily).
   append: (vault: VaultKey, template: string, block: string) =>

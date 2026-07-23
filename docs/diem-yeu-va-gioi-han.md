@@ -28,7 +28,7 @@
 - **Recall@5 self-test = 100%** (measurement-report) là **LẠC QUAN**: query trang bằng CHÍNH chữ của nó → gần như luôn trúng. Trên câu hỏi thật lộn xộn sẽ thấp hơn (~70–80%). *Chính report đã tự cảnh báo điều này.*
 
 ### 3. Truy hồi phụ thuộc 1 embed model
-- Mặc định `EmbeddingGemma-300M` (int8 ONNX, đa ngữ tốt nhất đã đo). Reranker cross-encoder **opt-in** (`SB_RERANKER=1`) chứ không bật mặc định (CPU +2–4s/câu) → xếp hạng chủ yếu dựa hybrid. Title-boost + BM25 bù phần "trang tên nó", nhưng câu diễn giải/đa nghĩa dễ trượt. mpnet/Qwen3 vẫn opt-in được.
+- Mặc định `EmbeddingGemma-300M` (int8 ONNX, đa ngữ tốt nhất đã đo). Reranker cross-encoder **opt-in** (`SB_RERANKER=1` toàn cục, **hoặc toggle 🎯 "Chính xác cao"** trên web cho từng câu) chứ không bật mặc định (CPU +2–4s/câu) → xếp hạng chủ yếu dựa hybrid. Title-boost + BM25 bù phần "trang tên nó", nhưng câu diễn giải/đa nghĩa dễ trượt. mpnet/Qwen3 vẫn opt-in được.
 
 ### 4. Error Book: mạnh cấu trúc, yếu nội dung
 - 5/7 loại lỗi (dangling/incomplete/malformed/index/…) phát hiện **0 LLM** — tốt, chạy nền mỗi đêm. Nhưng **unsupported_fact + cross_page_contradiction** (lỗi NGỮ NGHĨA) cần LLM (`--verify-facts`), **tốn token → mặc định TẮT**. Nên "self-correction" tự động chủ yếu là vệ sinh link/format, chưa bắt bịa fact.
@@ -49,7 +49,7 @@
 - LLM vừa **biên dịch** vừa **trả lời** → dù có WiCER (probe→pin fact) + bắt buộc trích `[[nguồn]]` + cờ `⚠️ CHƯA KIỂM CHỨNG`, **không có bảo đảm cứng** mọi câu đều grounded. Trang `status=draft/unverified` vẫn vào retrieval (chỉ gắn cờ).
 
 ### 9. Hạ tầng & vận hành
-- MCP từng timeout (đã fix JSON-RPC binary readline + protocolVersion). **Single-user**: không khoá ghi → 2 agent sửa cùng trang có thể đua; `log.md` từng **conflict khi git merge** (đã xử lý bằng union). "Agent-native" multi-hop **phụ thuộc client chịu traverse** — client thụ động sẽ không đi nhiều hop.
+- MCP từng timeout (đã fix JSON-RPC binary readline + protocolVersion). **Single-user**: không khoá ghi → 2 agent sửa cùng trang có thể đua; `log.md` từng **conflict khi git merge** (đã xử lý bằng union). "Agent-native" multi-hop **phụ thuộc client chịu traverse** — client thụ động sẽ không đi nhiều hop. ✅ Giảm nhẹ trên **web**: toggle 🔎 "Đa bước" chạy `answer_multihop` **server-side** (traverse thay client) → client web không cần tự đi hop.
 
 ### 10. Bảo mật
 - `is_sensitive_note` dùng 3 tầng: (1) path (`secret/`…), (2) frontmatter, (3) ✅ **quét nội dung** (`_has_secret_content`: private key block, API token nhà cung cấp — Google/OpenAI/GitHub/AWS/Slack, hoặc gán `password|api_key|token: <giá-trị ≥12 ký tự>`). Precision-first: 0 oan trên 89 trang vault thật, bắt được note QUÊN gắn nhãn.

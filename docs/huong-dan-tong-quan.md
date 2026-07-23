@@ -177,8 +177,9 @@ Second_Brain/
 │   ├── cli.py                      # giao diện dòng lệnh `sb`
 │   └── mcp_server.py               # cầu nối cho AI agent (Claude Code/Antigravity)
 │
+├── web/                        ← Control Panel web cục bộ (Next.js) — localhost:8765
 ├── docs/                       ← tài liệu (file bạn đang đọc nằm đây)
-├── tests/                      ← 282 test tự động
+├── tests/                      ← 302 test tự động
 └── .env                        ← token LLM của bạn (KHÔNG commit)
 ```
 

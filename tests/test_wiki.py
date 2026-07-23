@@ -150,6 +150,26 @@ def test_search_recency_does_not_override_relevance(tmp_path: Path):
     assert hits[0].title == "GraphRAG chi tiết"
 
 
+def test_search_rerank_param_invokes_cross_encoder(tmp_path: Path, monkeypatch):
+    # rerank=True (toggle 'Chính xác cao' từ web) BẬT cross-encoder kể cả khi env SB_RERANKER chưa
+    # set; mặc định rerank=False → KHÔNG gọi CE (giữ opt-in, không cộng độ trễ cho mọi câu).
+    monkeypatch.delenv("SB_RERANKER", raising=False)
+    _page(tmp_path, "GraphRAG", "GraphRAG kết hợp knowledge graph và retrieval generation.")
+    _page(tmp_path, "PageRank", "PageRank xếp hạng trang theo liên kết cho tìm kiếm.")
+    import secondbrain.embeddings as emb
+    calls = {"n": 0}
+
+    def fake_rerank(query, docs):
+        calls["n"] += 1
+        return list(range(len(docs), 0, -1))     # điểm giảm dần → CE xếp lại trong cửa sổ top-20
+
+    monkeypatch.setattr(emb, "rerank", fake_rerank)
+    wiki.search(tmp_path, "knowledge graph retrieval", k=5, use_vector=False)
+    assert calls["n"] == 0                        # mặc định → KHÔNG rerank
+    wiki.search(tmp_path, "knowledge graph retrieval", k=5, use_vector=False, rerank=True)
+    assert calls["n"] == 1                        # rerank=True → gọi CE đúng 1 lần
+
+
 def test_deprioritize_noise_pushes_meta_last():
     # Báo cáo phải dẫn bằng TOOLS/AI/công nghệ; cáo phó/sự kiện/tuyển dụng bị đẩy xuống cuối.
     pages = [

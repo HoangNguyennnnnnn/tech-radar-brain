@@ -107,7 +107,7 @@ flowchart TD
 - **Bandit budget (arXiv 2510.18633):** `_bandit_pick` chọn trang frontier reward cao nhất = `relevance − 0.25·max_sim_đã_đọc + 0.1·UCB`. **Seed từ search giữ title-boost** (kiểm chứng eval: nếu để cosine-thuần → đọc trang gần-nghĩa trước trang-đúng-tên, rank tệ hơn). Thiếu embedding → FIFO (không sập).
 - **Dừng:** đủ (`_judge_answerable`≥4) / hết `max_steps=15` (Tmax) / `patience=3` bước không thêm link.
 - **A/B đo được:** bandit ≥ FIFO (recall bằng, rank bằng, **trùng thấp hơn**) — xem [eval/multihop-report.md](eval/multihop-report.md).
-- CLI: `sb wiki ask "<hỏi>" --multihop`. MCP: tool `wiki_read` cho agent tự traverse.
+- CLI: `sb wiki ask "<hỏi>" --multihop`. MCP: tool `wiki_read` cho agent tự traverse. **Web:** toggle 🔎 "Đa bước" ở tab Trò chuyện (server-side, kèm `history`).
 
 ---
 

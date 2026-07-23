@@ -2,7 +2,7 @@
 
 > 🟢 **Người mới / không rành kỹ thuật?** Cài 1 lần: double-click **`CAI-DAT.bat`** → wizard tự cài + kết nối **Obsidian** (bản đồ kiến thức) & **Claude Desktop** (chat với bộ não). Hằng ngày: chat với AI ("trong bộ não có gì về X?") hoặc bấm shortcut **🧠 Bộ Não** mở bản đồ kiến thức trong Obsidian. KHÔNG cần terminal. Chi tiết: [**Hướng dẫn dễ hiểu nhất**](docs/huong-dan-don-gian.md) (5 phút).
 > · 🤖 Dùng trên **nhiều AI** (Antigravity/Claude/Claude Code/Cursor…): [**Cách dùng đa-client**](docs/cach-su-dung-da-client.md).
-> · 🖥️ **Giao diện web cục bộ** (Next.js): [`web/`](web/) — `cd web && npm install && npm run dev` → localhost:8765, 4 nút (Hỏi / Thêm nguồn / Duyệt / Radar).
+> · 🖥️ **Giao diện web cục bộ** (Next.js): [`web/`](web/) — `cd web && npm install && npm run dev` → localhost:8765. Tab **Trò chuyện** có trí nhớ 3 tầng + 4 chế độ (Trò chuyện/Học/Nghiên cứu/Kế hoạch) + 2 toggle nâng cao **🔎 Đa bước** (multihop) & **🎯 Chính xác cao** (rerank); tạo note 7 loại + thêm nguồn + duyệt + graph + radar.
 > · 🔧 Hiểu sâu [**luồng chi tiết từng pipeline**](docs/luong-chi-tiet.md) (sơ đồ + code).
 > · ⚠️ Biết trước [**điểm yếu & giới hạn**](docs/diem-yeu-va-gioi-han.md) (trung thực, không tô hồng).
 
@@ -120,6 +120,6 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 
 ## Phát triển
 ```bash
-uv run pytest && uv run ruff check .    # 282 test xanh
+uv run pytest && uv run ruff check .    # 302 test xanh
 ```
 Stack: Python 3.11 · uv · Typer/Rich · python-frontmatter · litellm · fastembed · pytest/ruff.

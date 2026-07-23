@@ -86,14 +86,36 @@ export default function App() {
   const [filter, setFilter] = useState("");
   const [theme, setTheme] = useState<"light" | "dark">("light");
   const [sideOpen, setSideOpen] = useState(true);
+  const [sideW, setSideW] = useState(264);
 
   useEffect(() => {
     setTheme((document.documentElement.getAttribute("data-theme") as "light" | "dark") || "light");
     // Màn hẹp (drawer overlay) → mặc định ĐÓNG để không che nội dung; mở lại bằng nút ☰ "Ghi chú".
     if (typeof window !== "undefined" && window.innerWidth <= 640) setSideOpen(false);
+    const saved = Number(localStorage.getItem("sb-sidew"));
+    if (saved >= 200 && saved <= 520) setSideW(saved);
   }, []);
   const closeSideOnNarrow = () => {
     if (typeof window !== "undefined" && window.innerWidth <= 640) setSideOpen(false);
+  };
+  const startResize = (e: React.MouseEvent) => {
+    e.preventDefault();
+    let w = sideW;
+    const move = (ev: MouseEvent) => {
+      w = Math.min(520, Math.max(200, ev.clientX)); // clientX = rộng sidebar (mép trái = 0)
+      setSideW(w);
+    };
+    const up = () => {
+      document.removeEventListener("mousemove", move);
+      document.removeEventListener("mouseup", up);
+      try {
+        localStorage.setItem("sb-sidew", String(Math.round(w)));
+      } catch {
+        /* ignore */
+      }
+    };
+    document.addEventListener("mousemove", move);
+    document.addEventListener("mouseup", up);
   };
   const toggleTheme = () => {
     const th = theme === "dark" ? "light" : "dark";
@@ -161,7 +183,10 @@ export default function App() {
   const obVault = vault === "radar" ? "radar-vault" : "vault";
 
   return (
-    <div className={`ob${sideOpen ? "" : " side-collapsed"}`}>
+    <div
+      className={`ob${sideOpen ? "" : " side-collapsed"}`}
+      style={{ "--side-w": `${sideW}px` } as React.CSSProperties}
+    >
       <aside className="ob-side">
         <div className="ob-brand">
           <span className="logo">🧠</span>
@@ -221,6 +246,7 @@ export default function App() {
         <div className="ob-sidefoot">
           {t("side.pages", { shown: shown.length, total: pages.length })}
         </div>
+        <div className="ob-resize" onMouseDown={startResize} title={t("side.resize")} />
       </aside>
       <div className="ob-backdrop" onClick={() => setSideOpen(false)} />
 

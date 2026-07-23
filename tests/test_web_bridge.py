@@ -26,6 +26,13 @@ def test_new_note_uses_template_and_substitutes_date(tmp_path: Path):
     assert today in r["body"] and "{{date}}" not in r["body"]   # placeholder đã thay
 
 
+def test_new_note_basic_does_not_overwrite(tmp_path: Path):
+    a = web_bridge.handle({"cmd": "new_note", "vault": str(tmp_path), "template": "basic"})
+    b = web_bridge.handle({"cmd": "new_note", "vault": str(tmp_path), "template": "basic"})
+    assert a["rel"] != b["rel"] and " (2)" in b["rel"]   # note thứ 2 KHÔNG đè note thứ 1
+    assert (tmp_path / a["rel"]).exists() and (tmp_path / b["rel"]).exists()
+
+
 def test_save_raw_writes_in_notes_dir(tmp_path: Path):
     r = web_bridge.handle(
         {"cmd": "save_raw", "vault": str(tmp_path), "rel": "Notes/a.md", "body": "hello"},

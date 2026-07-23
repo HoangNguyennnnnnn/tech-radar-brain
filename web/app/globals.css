@@ -257,8 +257,15 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .ob-nav .ico { width: 17px; height: 17px; flex: none; }
 .ob-search { padding: 6px 12px 8px; border-top: 1px solid var(--line); }
 .ob-search input { width: 100%; font-size: 13px; padding: 7px 11px; border-radius: 8px; }
-.ob-newnote { width: 100%; margin-top: 6px; background: transparent; border: 1px dashed var(--line-strong); border-radius: 8px; color: var(--muted); font: inherit; font-size: 12.5px; padding: 6px; cursor: pointer; }
-.ob-newnote:hover { color: var(--accent-ink); border-color: var(--accent); }
+.ob-newnote { width: 100%; margin-top: 6px; background: var(--accent-soft); border: 0; border-radius: 8px; color: var(--accent-ink); font: inherit; font-size: 13px; font-weight: 600; padding: 8px; cursor: pointer; }
+.ob-newnote:hover { filter: brightness(0.97); }
+.ob-create { position: relative; }
+.menu-backdrop { position: fixed; inset: 0; z-index: 45; }
+.ob-createmenu { position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 46; background: var(--panel); border: 1px solid var(--line-strong); border-radius: 10px; box-shadow: var(--shadow); padding: 5px; display: flex; flex-direction: column; gap: 1px; }
+.ob-createmenu button { display: flex; align-items: center; gap: 9px; width: 100%; text-align: left; background: transparent; border: 0; font: inherit; font-size: 13px; color: var(--ink); padding: 8px 10px; border-radius: 7px; cursor: pointer; }
+.ob-createmenu button:hover { background: var(--accent-soft); color: var(--accent-ink); }
+.ob-createmenu button .ic { font-size: 15px; width: 20px; text-align: center; }
+.ob-createmenu button.src { border-top: 1px solid var(--line); margin-top: 3px; padding-top: 9px; }
 .ob-notelist { flex: 1; overflow-y: auto; padding: 2px 8px 8px; display: flex; flex-direction: column; gap: 1px; }
 .ob-note { text-align: left; background: transparent; border: 0; color: color-mix(in srgb, var(--ink) 80%, transparent); font: inherit; font-size: 13px; padding: 6px 10px; border-radius: 6px; cursor: pointer; white-space: normal; overflow-wrap: anywhere; line-height: 1.32; }
 .ob-note:hover { background: var(--panel-2); color: var(--ink); }

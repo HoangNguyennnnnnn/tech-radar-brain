@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { api, type VaultKey } from "@/lib/api";
 import { LANGS } from "@/lib/i18n";
+import { NOTE_TYPES } from "@/lib/noteTypes";
 import { Icon } from "./ui/icons";
 import { useLang } from "./ui/LangProvider";
 import { Reader, type Heading } from "./ui/Reader";
@@ -91,6 +92,23 @@ export default function App() {
   const [sideOpen, setSideOpen] = useState(true);
   const [sideW, setSideW] = useState(264);
   const [addOpen, setAddOpen] = useState(false);
+  const [addStart, setAddStart] = useState<{ view?: "menu" | "add"; template?: string } | undefined>();
+  const [createMenu, setCreateMenu] = useState(false);
+
+  const openCreate = (template: string) => {
+    setAddStart({ template });
+    setAddOpen(true);
+    setCreateMenu(false);
+  };
+  const openSource = () => {
+    setAddStart({ view: "add" });
+    setAddOpen(true);
+    setCreateMenu(false);
+  };
+  const openAddMenu = () => {
+    setAddStart({ view: "menu" });
+    setAddOpen(true);
+  };
 
   useEffect(() => {
     setTheme((document.documentElement.getAttribute("data-theme") as "light" | "dark") || "light");
@@ -147,11 +165,6 @@ export default function App() {
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [vault]);
-
-  const newNote = () => {
-    const name = window.prompt(t("side.newNotePrompt"));
-    if (name?.trim()) openNote(name.trim());
-  };
 
   const openNote = (title: string) => {
     setOpenTitle(title);
@@ -226,9 +239,26 @@ export default function App() {
             value={filter}
             onChange={(e) => setFilter(e.target.value)}
           />
-          <button className="ob-newnote" onClick={newNote}>
-            {t("side.newNote")}
-          </button>
+          <div className="ob-create">
+            <button className="ob-newnote" onClick={() => setCreateMenu((o) => !o)}>
+              ＋ {t("create.new")}
+            </button>
+            {createMenu && (
+              <>
+                <div className="menu-backdrop" onClick={() => setCreateMenu(false)} />
+                <div className="ob-createmenu">
+                  {NOTE_TYPES.map((nt) => (
+                    <button key={nt.key} onClick={() => openCreate(nt.key)}>
+                      <span className="ic">{nt.icon}</span> {t(nt.labelKey)}
+                    </button>
+                  ))}
+                  <button className="src" onClick={openSource}>
+                    <span className="ic">🔗</span> {t("quick.source")}
+                  </button>
+                </div>
+              </>
+            )}
+          </div>
         </div>
         <div className="ob-notelist">
           {shown.map((p) => (
@@ -264,7 +294,7 @@ export default function App() {
             <Icon.browse />
             <span className="ob-toggle-lbl">{t("side.notes")}</span>
           </button>
-          <button className="btn btn-primary ob-add" onClick={() => setAddOpen(true)} title={t("quick.title")}>
+          <button className="btn btn-primary ob-add" onClick={openAddMenu} title={t("quick.title")}>
             ＋ {t("quick.button")}
           </button>
           <div className="spacer" />
@@ -323,13 +353,13 @@ export default function App() {
               <StatusPanel vault={vault} onOpen={openNote} />
             </div>
           ) : (
-            <HomeView vault={vault} pages={pages} onOpen={openNote} onView={setView} onAdd={() => setAddOpen(true)} />
+            <HomeView vault={vault} pages={pages} onOpen={openNote} onView={setView} onAdd={openAddMenu} />
           )}
         </main>
       </div>
       <QuickSwitcher pages={pages} onOpen={openNote} />
       <Modal open={addOpen} onClose={() => setAddOpen(false)} title={t("quick.title")} wide>
-        <QuickAdd vault={vault} onClose={() => setAddOpen(false)} />
+        <QuickAdd vault={vault} start={addStart} onClose={() => setAddOpen(false)} />
       </Modal>
     </div>
   );

@@ -21,10 +21,18 @@ from typing import Any
 # Note thô người dùng TỰ tạo/sửa trên web → CHỈ 2 thư mục này (an toàn, không đụng _Wiki/00_Inbox).
 _RAW_DIRS = {"Daily", "Notes"}
 _TEMPLATE_FILE = {
+    "basic": "Ghi chú nhanh (Basic)",
     "daily": "Ghi chú hàng ngày (Daily)",
+    "idea": "Ý tưởng (Idea)",
+    "task": "Việc cần làm (Task)",
     "meeting": "Họp (Meeting)",
     "study": "Học tập (Study)",
     "research": "Nghiên cứu (Research)",
+}
+# Nhãn mặc định khi note KHÔNG có tiêu đề → dùng đặt tên file (Notes/YYYY-MM-DD <nhãn>).
+_KIND_SLUG = {
+    "basic": "Ghi chú", "idea": "Ý tưởng", "task": "Việc",
+    "meeting": "Họp", "study": "Học", "research": "Nghiên cứu",
 }
 
 
@@ -192,11 +200,18 @@ def handle(req: dict) -> dict[str, Any]:
         fallback = "---\ntype: note\n---\n\n# {{title}}\n"
         text = tmpl.read_text(encoding="utf-8") if tmpl.exists() else fallback
         today = _dt.date.today().isoformat()
-        if kind == "daily":
+        if kind == "daily":                      # daily = 1 note/ngày → mở lại note hôm nay
             rel, disp = f"Daily/{today}.md", today
-        else:
-            slug = _re.sub(r'[\\/:*?"<>|]', "-", (title or kind))[:60].strip() or kind
-            rel, disp = f"Notes/{today} {slug}.md", f"{today} {slug}"
+        else:                                    # còn lại: KHÔNG đè — tên trùng thì thêm (2),(3)…
+            slug = _re.sub(r'[\\/:*?"<>|]', "-", (title or _KIND_SLUG.get(kind, "Ghi chú")))
+            slug = slug[:60].strip() or "note"
+            base = f"{today} {slug}"
+            rel = f"Notes/{base}.md"
+            n = 2
+            while (vroot / rel).exists():
+                rel = f"Notes/{base} ({n}).md"
+                n += 1
+            disp = rel[len("Notes/"):-3]
         fp = (vroot / rel).resolve()
         if vroot.resolve() not in fp.parents or fp.parent.name not in _RAW_DIRS:
             return {"error": "path không hợp lệ"}

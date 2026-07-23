@@ -1,19 +1,20 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api, type VaultKey } from "@/lib/api";
+import { NEEDS_TITLE, NOTE_TYPES } from "@/lib/noteTypes";
 import { useLang } from "./LangProvider";
 import { AddPanel } from "./AddPanel";
 
-const TEMPLATES = [
-  { key: "daily", icon: "📅", labelKey: "quick.daily" },
-  { key: "meeting", icon: "🗣️", labelKey: "quick.meeting" },
-  { key: "study", icon: "📚", labelKey: "quick.study" },
-  { key: "research", icon: "🔬", labelKey: "quick.research" },
-];
-
-export function QuickAdd({ vault }: { vault: VaultKey; onClose?: () => void }) {
+export function QuickAdd({
+  vault,
+  start,
+}: {
+  vault: VaultKey;
+  start?: { view?: "menu" | "add"; template?: string };
+  onClose?: () => void;
+}) {
   const { t } = useLang();
-  const [view, setView] = useState<"menu" | "add" | "note">("menu");
+  const [view, setView] = useState<"menu" | "add" | "note">(start?.view || "menu");
   const [note, setNote] = useState<{ rel: string; title: string; body: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const [saved, setSaved] = useState(false);
@@ -23,8 +24,9 @@ export function QuickAdd({ vault }: { vault: VaultKey; onClose?: () => void }) {
     setBusy(true);
     setErr("");
     try {
-      const title =
-        template === "daily" ? "" : (window.prompt(t("quick.titlePrompt")) || "").trim();
+      const title = NEEDS_TITLE.has(template)
+        ? (window.prompt(t("quick.titlePrompt")) || "").trim()
+        : "";
       const r = await api.newNote(vault, template, title);
       if (r.error) {
         setErr(r.error);
@@ -55,6 +57,12 @@ export function QuickAdd({ vault }: { vault: VaultKey; onClose?: () => void }) {
       setBusy(false);
     }
   };
+
+  // Mở từ sidebar với 1 loại cụ thể → tạo NGAY loại đó (bỏ bước chọn menu).
+  useEffect(() => {
+    if (start?.template) createFrom(start.template);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const obVault = vault === "radar" ? "radar-vault" : "vault";
 
@@ -121,7 +129,7 @@ export function QuickAdd({ vault }: { vault: VaultKey; onClose?: () => void }) {
       </p>
       {err && <div className="notice err">⚠️ {err}</div>}
       <div className="quick-grid">
-        {TEMPLATES.map((tm) => (
+        {NOTE_TYPES.map((tm) => (
           <button
             key={tm.key}
             className="quick-card"

@@ -64,7 +64,10 @@ Daily/Họp/Học/Nghiên cứu  →  ý đáng giữ  →  wiki ingest / save_l
 - **Chắt lọc:** cuối ngày lướt "Ghi nhanh" — ý nào tra-cứu-lại-sau thì đẩy vào bộ não.
 - **Biên dịch:** `sb wiki ingest <note>` (hoặc MCP `wiki_ingest`, hoặc nút **Thêm nguồn** trên web) →
   LLM tổng hợp vào trang concept, **không chép**, gắn cờ ⚠️ nếu mâu thuẫn claim cũ.
-- **Dùng:** hỏi qua **tab Trò chuyện** (chat có trí nhớ) hoặc `sb wiki ask` — trả lời kèm trích dẫn nguồn dạng wikilink.
+- **Dùng:** hỏi qua **tab Trò chuyện** — có **chế độ** theo việc (💬 Trò chuyện · 📚 Học · 🔬 Nghiên
+  cứu · 🗺️ Kế hoạch) định hình câu trả lời; **bấm liên kết wiki** trong câu trả lời để **xem nhanh**
+  trang bên phải (peek, không rời chat); nút **💾 Lưu** dồn phát hiện hay vào note gom theo ngày
+  (`Notes/YYYY-MM-DD Nghiên cứu.md`…). Hoặc `sb wiki ask` ở CLI.
 
 ## 4. Vận hành Daily Note (thói quen 2 phút)
 

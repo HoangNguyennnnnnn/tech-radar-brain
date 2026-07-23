@@ -902,3 +902,13 @@ orphan=9 broken=0 stale=0
 
 ## [2026-07-23] lint | 115 trang
 orphan=9 broken=0 stale=0
+
+## [2026-07-23] query | giải thích toàn bộ hệ thống second brain
+
+## [2026-07-23] query | A-MEM l� g�?
+
+## [2026-07-23] lint | 115 trang
+orphan=9 broken=1 stale=0
+
+## [2026-07-23] lint | 115 trang
+orphan=9 broken=0 stale=0

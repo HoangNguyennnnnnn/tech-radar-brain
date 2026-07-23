@@ -144,10 +144,11 @@ a { color: var(--accent-ink); }
 .card.pad { padding: 18px; }
 
 /* ============ Form controls ============ */
-textarea, input[type="text"], input[type="url"] {
+textarea, input[type="text"], input[type="url"], select {
   width: 100%; font: inherit; color: var(--ink); background: var(--panel-2);
   border: 1px solid var(--line-strong); border-radius: 10px; padding: 12px 14px; resize: vertical;
 }
+select { cursor: pointer; resize: none; }
 textarea:focus, input:focus { outline: 2px solid color-mix(in srgb, var(--accent) 55%, transparent); outline-offset: 1px; border-color: var(--accent); }
 textarea::placeholder, input::placeholder { color: var(--faint); }
 
@@ -312,6 +313,7 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .ob-hero p { color: var(--muted); font-size: 15px; max-width: 62ch; margin: 0 0 18px; line-height: 1.6; }
 .ob-home-sec { margin-top: 30px; }
 .ob-label { letter-spacing: 0.06em; margin-bottom: 12px; }
+.ob-radar-update { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
 
 @media (max-width: 900px) {
   .ob-note-layout { grid-template-columns: 1fr; }

@@ -165,6 +165,26 @@ def handle(req: dict) -> dict[str, Any]:
     if cmd == "ingest":
         return wiki.ingest(vault, req.get("source", ""), page_title=req.get("title") or None)
 
+    if cmd == "inbox_list":
+        # Liệt kê note thô có sẵn trong 00_Inbox (mới nhất trước) để UI 'Ingest thử' chọn nguồn
+        # đã capture mà nạp lại — không cần capture mới. Trả path THẬT để /api/ingest dùng luôn.
+        import re as _re
+
+        import frontmatter
+        inbox = Path(vault) / "00_Inbox"
+        limit = int(req.get("limit") or 40)
+        files = sorted(inbox.glob("*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
+        out: list[dict] = []
+        for f in files[: max(limit, 1)]:
+            try:
+                post = frontmatter.load(f)
+                m = _re.search(r"(?m)^#\s+(.+)$", post.content)
+                title = (m.group(1).strip() if m else f.stem)[:120]
+            except Exception:  # noqa: BLE001 — file hỏng → dùng tên file
+                title = f.stem[:120]
+            out.append({"title": title, "name": f.name, "path": str(f)})
+        return {"items": out}
+
     if cmd == "save_body":
         # SỬA/TẠO note từ web editor (user chủ động bấm 'Cập nhật wiki' — không phải LLM tự ghi).
         # Trang CÓ SẴN: giữ nguyên frontmatter, chỉ thay body + updated. CHƯA có: tạo mới qua
@@ -300,6 +320,16 @@ def handle(req: dict) -> dict[str, Any]:
         r = radar.crawl(vault, days=req.get("days", 7), enrich=req.get("enrich", False))
         return {"new_items": r.new_items, "off_topic": r.off_topic,
                 "items": _recent_inbox_items(vault, r.new_items or 25)}
+
+    if cmd == "radar_notes":
+        # BƯỚC BIẾN RAW → TRANG: LLM (Gemini, task=cheap) GOM tin thô gần đây thành trang chủ đề
+        # 2 lớp (tóm tắt ↔ chi tiết). Đây là mảnh còn thiếu khiến 00_Inbox phình mà ít trang wiki:
+        # nút 'Crawl' chỉ hút raw, phải chạy notes mới sinh/ cập nhật trang.
+        from . import radar
+        r = radar.synthesize_notes(vault, limit=int(req.get("limit") or 40))
+        return {"notes": r.get("notes", 0), "updated": r.get("updated", 0),
+                "archived": r.get("archived", 0), "linked": r.get("linked", 0),
+                "titles": (r.get("titles") or [])[:20], "error": r.get("error")}
 
     return {"error": f"unknown cmd: {cmd}"}
 

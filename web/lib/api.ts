@@ -18,6 +18,13 @@ export const api = {
   page: (vault: VaultKey, title: string) =>
     jget(`/api/page?vault=${vault}&title=${encodeURIComponent(title)}`),
   radar: () => jget(`/api/radar`),
+  // CẬP NHẬT RADAR: crawl (hút tin mới) + notes (LLM gom tin thô → trang chủ đề). Bước notes là
+  // mảnh biến raw → trang wiki. notesOnly=true → chỉ gom lại tin đã có, không hút mới.
+  radarUpdate: (opts?: { notesOnly?: boolean }) =>
+    jpost<{
+      ok?: boolean; newItems?: number; notes?: number; updated?: number;
+      archived?: number; titles?: string[]; error?: string;
+    }>(`/api/radar`, { notesOnly: !!opts?.notesOnly }),
   search: (vault: VaultKey, q: string) =>
     jget(`/api/search?vault=${vault}&q=${encodeURIComponent(q)}`),
   ask: (vault: VaultKey, question: string) => jpost(`/api/ask`, { vault, question }),
@@ -58,6 +65,11 @@ export const api = {
     return r.json();
   },
   ingest: (vault: VaultKey, source: string) => jpost(`/api/ingest`, { vault, source }),
+  // Nguồn thô có sẵn trong 00_Inbox → cho "Ingest thử" chọn nạp lại (không cần capture mới).
+  inbox: (vault: VaultKey) =>
+    jget<{ items?: { title: string; name: string; path: string }[]; error?: string }>(
+      `/api/inbox?vault=${vault}`,
+    ),
   status: (vault: VaultKey, lint?: boolean) =>
     jget(`/api/status?vault=${vault}${lint ? "&lint=1" : ""}`),
   save: (vault: VaultKey, title: string, body: string) =>

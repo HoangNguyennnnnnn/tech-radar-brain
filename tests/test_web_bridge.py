@@ -33,6 +33,52 @@ def test_new_note_basic_does_not_overwrite(tmp_path: Path):
     assert (tmp_path / a["rel"]).exists() and (tmp_path / b["rel"]).exists()
 
 
+def test_inbox_list_returns_recent_raw_sources_newest_first(tmp_path: Path):
+    import os
+    import time
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    old = inbox / "2026-01-01_old.md"
+    old.write_text("---\nsource: http://x\n---\n# Nguồn cũ\n\nnội dung", encoding="utf-8")
+    new = inbox / "2026-07-24_new.md"
+    new.write_text("---\n---\n# Nguồn mới\n\nnội dung", encoding="utf-8")
+    # ép mtime để 'new' mới hơn 'old' bất kể thứ tự ghi
+    now = time.time()
+    os.utime(old, (now - 100, now - 100))
+    os.utime(new, (now, now))
+
+    r = web_bridge.handle({"cmd": "inbox_list", "vault": str(tmp_path)})
+    items = r["items"]
+    assert [it["title"] for it in items] == ["Nguồn mới", "Nguồn cũ"]   # mới nhất trước
+    assert items[0]["path"].endswith("2026-07-24_new.md")               # path THẬT để /ingest dùng
+    assert items[0]["name"] == "2026-07-24_new.md"
+
+
+def test_inbox_list_empty_when_no_inbox(tmp_path: Path):
+    r = web_bridge.handle({"cmd": "inbox_list", "vault": str(tmp_path)})
+    assert r["items"] == []
+
+
+def test_radar_notes_digests_inbox_into_topic_pages(tmp_path: Path, monkeypatch):
+    """Nút 'Cập nhật radar' bước 2: bridge gọi radar.synthesize_notes → shape kết quả cho UI."""
+    from secondbrain import radar
+
+    called = {}
+
+    def fake_synth(vault, *, limit=40, **_):
+        called["vault"] = str(vault)
+        called["limit"] = limit
+        return {"notes": 3, "updated": 5, "archived": 1, "linked": 12,
+                "titles": ["Radar — A", "Radar — B", "Radar — C"], "mode": "cluster"}
+
+    monkeypatch.setattr(radar, "synthesize_notes", fake_synth)
+    r = web_bridge.handle({"cmd": "radar_notes", "vault": str(tmp_path), "limit": 40})
+    assert called["limit"] == 40 and called["vault"] == str(tmp_path)
+    assert r["notes"] == 3 and r["updated"] == 5 and r["archived"] == 1
+    assert r["titles"] == ["Radar — A", "Radar — B", "Radar — C"]
+
+
 def test_save_raw_writes_in_notes_dir(tmp_path: Path):
     r = web_bridge.handle(
         {"cmd": "save_raw", "vault": str(tmp_path), "rel": "Notes/a.md", "body": "hello"},

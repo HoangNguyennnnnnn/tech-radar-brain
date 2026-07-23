@@ -15,6 +15,7 @@ import { QuickSwitcher } from "./ui/QuickSwitcher";
 import { Modal } from "./ui/Modal";
 import { QuickAdd } from "./ui/QuickAdd";
 import { PeekPanel } from "./ui/PeekPanel";
+import { RadarUpdate } from "./ui/RadarUpdate";
 
 type View = "home" | "note" | "graph" | "capture" | "tools" | "status";
 
@@ -32,12 +33,14 @@ function HomeView({
   onOpen,
   onView,
   onAdd,
+  onReload,
 }: {
   vault: VaultKey;
   pages: any[];
   onOpen: (t: string) => void;
   onView: (v: View) => void;
   onAdd: () => void;
+  onReload: () => void;
 }) {
   const { t } = useLang();
   const recent = [...pages]
@@ -64,6 +67,11 @@ function HomeView({
             {t("home.add")}
           </button>
         </div>
+        {vault === "radar" && (
+          <div className="ob-radar-update">
+            <RadarUpdate onDone={onReload} />
+          </div>
+        )}
       </div>
       <div className="ob-home-sec">
         <div className="muted small ob-label">{t("home.recent")}</div>
@@ -355,7 +363,7 @@ export default function App() {
               <StatusPanel vault={vault} onOpen={openNote} />
             </div>
           ) : (
-            <HomeView vault={vault} pages={pages} onOpen={openNote} onView={setView} onAdd={openAddMenu} />
+            <HomeView vault={vault} pages={pages} onOpen={openNote} onView={setView} onAdd={openAddMenu} onReload={reloadPages} />
           )}
         </main>
       </div>

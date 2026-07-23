@@ -37,7 +37,7 @@ updated: '2026-07-24'
 
 ## Cập nhật [2026-07-24]
 
-[[Llama 3.1 8B]] là một phiên bản của dòng [[Large Language Model|LLM]] Llama do Meta phát triển, cụ thể là phiên bản 8 tỷ tham số. Trong ngữ cảnh của bài báo "Latent Context Compilation", phiên bản Llama-3.1-8B-Instruct đã được sử dụng làm mô hình cơ sở để thực hiện các thử nghiệm và đánh giá framework [[Latent Context Compilation]].
+[[Llama 3.1 8B]] là một phiên bản của dòng [[Large Language Model|LLM]] Llama do Meta phát triển, cụ thể là phiên bản 8 tỷ tham số. Trong ngữ cảnh của bài báo "[[Latent Context Compilation]]", phiên bản Llama-3.1-8B-Instruct đã được sử dụng làm mô hình cơ sở để thực hiện các thử nghiệm và đánh giá framework [[Latent Context Compilation]].
 
 **Vai trò trong nghiên cứu:**
 *   **Mô hình thử nghiệm**: [[Llama 3.1 8B]] được chọn để kiểm tra hiệu quả của [[Latent Context Compilation]] trên một loạt các benchmark đa dạng.

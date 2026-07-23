@@ -17,7 +17,7 @@ updated: '2026-07-23'
 Thay vì chỉ cung cấp câu hỏi và mong đợi câu trả lời trực tiếp, CoT hướng dẫn mô hình "tư duy từng bước" thông qua các ví dụ trong prompt (few-shot prompting) hoặc bằng cách thêm các cụm từ như "Let's think step by step" (zero-shot CoT). Điều này khiến mô hình giải thích quá trình suy luận của nó, chia nhỏ vấn đề phức tạp thành các bước nhỏ hơn và dễ quản lý hơn.
 
 **Lợi ích:**
-*   **Cải thiện khả năng suy luận:** Đặc biệt hiệu quả trong các tác vụ suy luận phức tạp như toán học, logic, và các câu hỏi đa bước.
+*   **Cải thiện khả năng suy luận:** Đặc biệt hiệu quả trong các tác vụ suy luận phức tạp như toán học, logic, và các câu hỏi [[Thuật toán — Multi-hop & Bandit|đa bước]].
 *   **Tính minh bạch:** Cho phép người dùng hiểu được cách mô hình đi đến câu trả lời, giúp gỡ lỗi và đánh giá tốt hơn.
 *   **Giảm lỗi:** Bằng cách suy nghĩ từng bước, mô hình có thể tự phát hiện và sửa chữa lỗi trong quá trình suy luận.
 

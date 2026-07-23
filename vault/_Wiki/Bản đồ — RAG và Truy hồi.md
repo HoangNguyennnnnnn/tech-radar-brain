@@ -24,7 +24,7 @@ updated: '2026-07-21'
 - [[Vector Database]] — lưu & tìm vector embedding theo độ gần.
 - [[Semantic Search]] — tìm theo *nghĩa*, không khớp từ khoá.
 - [[Cosine similarity]] — phép đo "gần nghĩa" thực tế dùng trong search + auto-link.
-- [[Knowledge Graph]] — biểu diễn quan hệ thực thể, cho phép đi theo cạnh (traversal).
+- [[Knowledge Graph]] — biểu diễn quan hệ thực thể, cho phép đi theo cạnh ([[Thuật toán — Multi-hop & Bandit|traversal]]).
 
 ## Nền tảng mô hình
 - [[Large Language Model]] — bộ sinh/tổng hợp; "trình biên dịch" của [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]].

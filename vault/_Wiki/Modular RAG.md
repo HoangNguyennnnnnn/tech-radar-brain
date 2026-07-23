@@ -19,7 +19,7 @@ updated: '2026-07-23'
 |---|---|---|
 | L1 | **Module** | Các giai đoạn cốt lõi: Indexing, Pre-retrieval, Retrieval, Post-retrieval, Generation, Orchestration |
 | L2 | **Sub-module** | Các chức năng con trong mỗi module |
-| L3 | **Operator** | Các hàm thực thi cụ thể (HyDE, reranker, compressor...) |
+| L3 | **Operator** | Các hàm thực thi cụ thể (HyDE, [[Thuật toán — Reranker (Cross-Encoder)|reranker]], compressor...) |
 
 ## 6 Flow Patterns
 - **Linear**: Tuần tự, đơn giản nhất. Phù hợp QA cơ bản.
@@ -45,7 +45,7 @@ Modular RAG là bước trung gian quan trọng giữa Advanced RAG (chỉ thêm
 [[Matryoshka Representations]] là các biểu diễn linh hoạt, đa dung lượng (multi-fidelity) được tạo ra thông qua kỹ thuật [[Matryoshka Representation Learning (MRL)]]. Chúng được thiết kế để chứa đựng thông tin ở nhiều mức độ chi tiết khác nhau trong cùng một vector embedding duy nhất.
 
 **Đặc điểm:**
-*   **Cấu trúc lồng nhau (Nested Structure):** Tương tự như búp bê Matryoshka, các m-chiều đầu tiên của một [[Matryoshka Representations]] là một vector chiều thấp giàu thông tin. Điều đáng chú ý là vector này có độ chính xác tương đương với một biểu diễn m-chiều được huấn luyện độc lập, nhưng không tốn thêm chi phí huấn luyện.
+*   **Cấu trúc lồng nhau (Nested Structure):** Tương tự như búp bê [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]], các m-chiều đầu tiên của một [[Matryoshka Representations]] là một vector chiều thấp giàu thông tin. Điều đáng chú ý là vector này có độ chính xác tương đương với một biểu diễn m-chiều được huấn luyện độc lập, nhưng không tốn thêm chi phí huấn luyện.
 *   **[[Coarse-to-fine representations]]:** Lượng thông tin trong biểu diễn tăng lên theo số chiều được sử dụng, tạo ra một biểu diễn từ thô đến tinh. Điều này có nghĩa là các chiều đầu tiên cung cấp thông tin tổng quát, trong khi việc bổ sung thêm chiều sẽ cung cấp các chi tiết tinh tế hơn.
 *   **Đa dung lượng (Multi-fidelity):** [[Matryoshka Representations]] cung cấp sự linh hoạt và đa dung lượng mong muốn, cho phép hệ thống lựa chọn số chiều phù hợp nhất dựa trên các ràng buộc về tài nguyên và yêu cầu độ chính xác của tác vụ.
 

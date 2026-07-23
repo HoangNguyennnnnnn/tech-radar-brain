@@ -21,7 +21,7 @@ Trong quá trình tối ưu hóa, mô hình được huấn luyện để có th
 
 **Tầm quan trọng:**
 *   **Bảo toàn thông tin**: Đảm bảo rằng các chi tiết tinh tế (fine-grained details) và ngữ nghĩa toàn cầu (global semantics) của ngữ cảnh được bảo toàn trong quá trình nén.
-*   **Độ chính xác cao**: Là một yếu tố then chốt giúp [[Latent Context Compilation]] đạt được hiệu suất vượt trội trên các tác vụ QA và tóm tắt cụ thể theo ngữ cảnh, nơi việc duy trì thông tin chi tiết là rất quan trọng.
+*   **Độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]]**: Là một yếu tố then chốt giúp [[Latent Context Compilation]] đạt được hiệu suất vượt trội trên các tác vụ QA và tóm tắt cụ thể theo ngữ cảnh, nơi việc duy trì thông tin chi tiết là rất quan trọng.
 *   **Một phần của [[Self-aligned optimization strategy]]**: Cùng với việc điều chỉnh bằng các truy vấn ngẫu nhiên không liên quan đến ngữ cảnh, nhiệm vụ này giúp tối ưu hóa quá trình biên dịch mà không cần dữ liệu tổng hợp, đồng thời ngăn ngừa "manifold collapse".
 
 ## Liên quan

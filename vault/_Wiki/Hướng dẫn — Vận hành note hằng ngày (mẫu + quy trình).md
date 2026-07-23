@@ -47,7 +47,7 @@ updated: 2026-07-23
 > [[Obsidian (software)|Obsidian]]: cài core plugin **Templates**, trỏ thư mục `_Templates`, gán phím tắt chèn. Placeholder
 > `{{date}}` `{{time}}` `{{title}}` tự điền.
 >
-> **Tạo ngay trên web** (không cần Obsidian): bấm **＋ Tạo mới** ở **sidebar trái** (hoặc **＋ Thêm** ở
+> **Tạo ngay trên web** (không cần [[Obsidian (software)|Obsidian]]): bấm **＋ Tạo mới** ở **sidebar trái** (hoặc **＋ Thêm** ở
 > thanh trên) → chọn 1 trong 7 loại (*Ghi chú nhanh · Hôm nay · Ý tưởng · Việc · Họp · Học · Nghiên
 > cứu*) → note sinh từ mẫu (Daily → `Daily/YYYY-MM-DD.md`, còn lại → `Notes/…`, KHÔNG đè nhau), sửa +
 > **Lưu** ngay trong modal hoặc mở tiếp trong Obsidian. Cùng chỗ có **Thêm nguồn** (file/link). Web chỉ

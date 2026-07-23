@@ -19,7 +19,7 @@ updated: '2026-07-23'
 
 # Thuật toán — Graph Boost (PPR)
 
-**Graph Boost** là prior **liên tưởng** trong [[Thuật toán — Hybrid Search]]: dùng **Personalized PageRank (PPR)**
+**Graph Boost** là prior **liên tưởng** trong [[Thuật toán — Hybrid Search]]: dùng **[[Personalized PageRank (PPR)]]**
 trên đồ thị `wikilink` **sẵn có** để kéo lên những trang mà kết quả top **trỏ tới**. Ý tưởng theo **HippoRAG**
 (mô phỏng trí nhớ liên tưởng của hippocampus). File: `wiki.py` → `_ppr()`, `search(graph_boost=True, graph_weight=0.15)`.
 
@@ -66,9 +66,9 @@ PPR "thổi" lên — dù cấu trúc link có trỏ tới nó. Đây là cùng 
 
 ## 6. Vì sao tái dùng đồ thị `wikilink` SẴN CÓ (không xây KG riêng)
 
-GraphRAG/Neo4j xây một **knowledge graph riêng** (trích entity/quan hệ bằng LLM) → nặng, tốn, cần hạ tầng DB.
+[[GraphRAG]]/Neo4j xây một **[[Knowledge Graph]] riêng** (trích entity/quan hệ bằng LLM) → nặng, tốn, cần hạ tầng DB.
 Ở đây đồ thị **đã tồn tại**: chính là các `wikilink` giữa trang wiki (do ingest + [[Thuật toán — Cascade Auto-Wikilink & df-filter|auto-link]] tạo).
-→ PPR chạy **0 LLM, 0 vector DB, tức thời** ở quy mô cá nhân. Chất lượng đồ thị link càng tốt → graph boost càng
+→ PPR chạy **0 LLM, 0 [[Vector Database|vector DB]], tức thời** ở quy mô cá nhân. Chất lượng đồ thị link càng tốt → graph boost càng
 chính xác → auto-link và graph boost **cộng hưởng**.
 
 ## 7. Vì sao hữu ích (loại câu nào)
@@ -101,7 +101,7 @@ thụt lùi** khi bật (80.0% = 80.0%) → thêm tín hiệu mà không hại; 
 [[HippoRAG]] là một framework [[Retrieval Augmented Generation|RAG]] mới, được lấy cảm hứng từ lý thuyết lập chỉ mục bộ nhớ vùng hải mã (hippocampal indexing theory) của bộ nhớ dài hạn ở người. Mục tiêu của nó là cho phép các [[Large Language Model|LLM]] tích hợp kiến thức sâu hơn và hiệu quả hơn từ các trải nghiệm mới, giải quyết vấn đề [[Knowledge Integration (AI)]] và [[Multi-hop Question Answering (QA)]] mà các phương pháp RAG hiện tại còn gặp khó khăn.
 
 **Nguồn cảm hứng:**
-[[HippoRAG]] mô phỏng cách bộ não động vật có vú lưu trữ lượng lớn kiến thức và liên tục tích hợp thông tin mới mà không gặp phải Catastrophic Forgetting. Cụ thể, nó dựa trên [[Hippocampal Memory Indexing Theory]], tái tạo vai trò của Neocortex, Hippocampus và Parahippocampal Regions (PHR) trong bộ nhớ con người.
+[[HippoRAG]] mô phỏng cách bộ não động vật có vú lưu trữ lượng lớn kiến thức và liên tục tích hợp thông tin mới mà không gặp phải [[Catastrophic Forgetting]]. Cụ thể, nó dựa trên [[Hippocampal Memory Indexing Theory]], tái tạo vai trò của Neocortex, Hippocampus và Parahippocampal Regions (PHR) trong bộ nhớ con người.
 
 **Kiến trúc và Hoạt động:**
 [[HippoRAG]] phối hợp một cách hiệp đồng giữa [[Large Language Model|LLM]], [[Knowledge Graph|Knowledge Graph (KG)]] và thuật toán [[Personalized PageRank (PPR)]].
@@ -112,7 +112,7 @@ thụt lùi** khi bật (80.0% = 80.0%) → thêm tín hiệu mà không hại; 
 2.  **Online Retrieval (Giai đoạn truy xuất trực tuyến)**: Mô phỏng quá trình truy xuất bộ nhớ ở người.
     *   [[Large Language Model|LLM]] (Neocortex) trích xuất các thực thể được đặt tên (named entities) nổi bật từ truy vấn.
     *   Các thực thể này được liên kết với các nút trong [[Knowledge Graph|KG]] (Hippocampus) dựa trên độ tương đồng được xác định bởi [[Retrieval Encoders]] (PHR), tạo thành các "query nodes" (tín hiệu một phần).
-    *   Thuật toán [[Personalized PageRank (PPR)]] được chạy trên [[Knowledge Graph|KG]], sử dụng các query nodes làm "hạt giống" (seeds), để khám phá các đường dẫn trong [[Knowledge Graph|KG]] và xác định các biểu đồ con (subgraphs) liên quan. Quá trình này thực hiện suy luận đa bước (multi-hop reasoning) trong một bước truy xuất duy nhất, mô phỏng [[Pattern Completion (Memory)]].
+    *   Thuật toán [[Personalized PageRank (PPR)]] được chạy trên [[Knowledge Graph|KG]], sử dụng các query nodes làm "hạt giống" (seeds), để khám phá các đường dẫn trong [[Knowledge Graph|KG]] và xác định các biểu đồ con (subgraphs) liên quan. Quá trình này thực hiện suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] (multi-hop reasoning) trong một bước truy xuất duy nhất, mô phỏng [[Pattern Completion (Memory)]].
 
 **Ưu điểm và Hiệu suất:**
 *   **Hiệu quả vượt trội:** [[HippoRAG]] thực hiện truy xuất đa bước (multi-hop retrieval) trong một bước duy nhất, nhanh hơn 6-13 lần và rẻ hơn 10-20 lần so với các phương pháp truy xuất lặp lại như [[IRCoT (Iterative Retrieval with Chain-of-Thought)]].

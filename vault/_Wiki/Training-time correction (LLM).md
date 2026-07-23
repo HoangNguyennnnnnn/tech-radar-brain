@@ -14,7 +14,7 @@ updated: '2026-07-24'
 [[Training-time correction (LLM)|Sửa lỗi trong quá trình huấn luyện]] là một nhóm các phương pháp nhằm cải thiện khả năng tạo sinh của [[Large Language Model]] (LLM) bằng cách điều chỉnh hoặc huấn luyện lại mô hình để giảm thiểu [[Hallucination (LLM)|hallucination]] và các lỗi khác. Mục tiêu là làm cho các thế hệ "raw left-to-right" của mô hình (encoder-decoder hoặc decoder-only) chính xác hơn ngay từ đầu.
 
 **Các kỹ thuật phổ biến:**
-*   **[[Học tăng cường]] (Reinforcement Learning - RL):** Sử dụng phản hồi từ một phần thưởng (reward model) để tinh chỉnh mô hình. Mô hình được khuyến khích tạo ra các phản hồi chính xác và bị phạt khi tạo ra [[Hallucination (LLM)|hallucination]]. Ví dụ: Roit et al. (2023), Wu et al. (2023).
+*   **[[Học tăng cường]] ([[Học tăng cường|Reinforcement Learning]] - RL):** Sử dụng phản hồi từ một phần thưởng (reward model) để tinh chỉnh mô hình. Mô hình được khuyến khích tạo ra các phản hồi chính xác và bị phạt khi tạo ra [[Hallucination (LLM)|hallucination]]. Ví dụ: Roit et al. (2023), Wu et al. (2023).
 *   **Contrastive Learning:** Huấn luyện mô hình để phân biệt giữa các thế hệ đúng và sai, hoặc giữa các thông tin thực tế và không thực tế. Điều này giúp mô hình học cách tránh tạo ra các [[Hallucination (LLM)|hallucination]]. Ví dụ: Chern et al. (2023b), Sun et al. (2023b).
 *   **Điều chỉnh trọng số mô hình (Weight Adjustment):** Các phương pháp khác tập trung vào việc điều chỉnh trực tiếp các trọng số của mô hình để giảm xác suất tạo ra các thế hệ bị ảo giác. Ví dụ: Li et al. (2023).
 

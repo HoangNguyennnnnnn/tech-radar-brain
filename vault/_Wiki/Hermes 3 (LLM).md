@@ -20,7 +20,7 @@ updated: '2026-07-23'
 3.1** (8B/70B/405B); nổi tiếng roleplay + tư duy logic, ít kiểm duyệt.
 
 > [!info] Đã có thế hệ mới
-> **Hermes 4** (8/2025) là thế hệ MỚI HƠN: thêm hybrid reasoning (`<think>`), bản 4.3 train qua
+> **[[AI Hermes (Nous Research)|Hermes]] 4** (8/2025) là thế hệ MỚI HƠN: thêm hybrid reasoning (`<think>`), bản 4.3 train qua
 > mạng phi tập trung Psyche. Hermes 3 vẫn dùng được nhưng không còn là bản mạnh nhất.
 
 Xem hệ sinh thái: [[Hermes Agent]] · [[OpenHermes (Dataset)]].

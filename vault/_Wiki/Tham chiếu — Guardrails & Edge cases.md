@@ -17,7 +17,7 @@ updated: 2026-06-21
 - ⛔ AI **chỉ ghi vào `_Wiki/`**. KHÔNG sửa/xoá `00_Inbox` (nguồn thô = dữ liệu thật) khi chưa hỏi.
 - ⛔ KHÔNG commit `.env` / API key.
 - ⚠️ Note nhạy cảm không gửi lên cloud [[Large Language Model|LLM]] — nghi ngờ thì hỏi.
-- 🔒 `reflect_to_brain` chặn path traversal (chỉ ghi trong vault).
+- 🔒 `reflect_to_brain` chặn path [[Thuật toán — Multi-hop & Bandit|traversal]] (chỉ ghi trong vault).
 - ✅ Trước khi báo "done": `pytest && ruff check`.
 
 ## Edge cases đã xử lý
@@ -25,7 +25,7 @@ updated: 2026-06-21
 |---|---|
 | **Windows cp1252** crash khi in tiếng Việt | MCP/CLI ép UTF-8; script đặt `PYTHONIOENCODING=utf-8` |
 | **Tên file Windows** bất hợp lệ | `safe_title()` thay `<>:"/\|?*` → `-`, chặn tên reserved (CON, PRN, NUL…) |
-| **Embedding model thiếu/offline** | Mọi nơi dùng embed bọc `try/except` → degrade [[Thuật toán — BM25|BM25]]-only / `[]`, không sập |
+| **[[Thuật toán — Embeddings (EmbeddingGemma)|Embedding model]] thiếu/offline** | Mọi nơi dùng embed bọc `try/except` → degrade [[Thuật toán — BM25|BM25]]-only / `[]`, không sập |
 | **MCP notification** (không có `id`) | Trả `None` (không phải lỗi) — trước đây sập làm "tools/list: EOF" |
 | **Frontmatter LLM tự thêm** | `_strip_leading_frontmatter()` gỡ `---...---` thừa |
 | **Ingest lại nguồn không đổi** | Ledger hash → `skipped` (tiết kiệm token) |

@@ -78,7 +78,7 @@ khi chính `ingest` chạy (lúc luật được inject).
 
 - Chỉ bắt **lỗi cấu trúc phát hiện được bằng lint** + fact-check hạn chế; không bắt lỗi ngữ nghĩa tinh vi.
 - **Nguồn (paper THẬT — đã ingest):** ý tưởng *evolvability / self-correcting agent memory* đến từ
-  **"Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via LLM-Wiki"**, arXiv **2605.25480** — paper CÓ
+  **"Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]"**, arXiv **2605.25480** — paper CÓ
   THẬT, đã tải về `00_Inbox` và ingest. Mô tả trên bám **mã nguồn thật** (`_RULES`, `discover`, `open_constraints`,
   `verify_close`) + paper đó. Cơ chế *constraint injection* / *học từ lỗi* là kỹ thuật có thật (xem
   [[Tool — Ingest & WiCER|WiCER §8]]). *(Bản nháp trước gọi mã này "future-dated không truy được" — SAI, đã sửa.)*

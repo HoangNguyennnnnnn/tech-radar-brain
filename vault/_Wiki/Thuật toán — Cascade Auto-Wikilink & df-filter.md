@@ -16,7 +16,7 @@ updated: '2026-07-23'
 
 # Thuật toán — Cascade Auto-Wikilink & df-filter
 
-Hệ **tự nối wikilink** (ngoặc vuông kép bọc tên trang, kiểu Obsidian) giữa các trang kiểu Wikipedia — **0 LLM, precision-first** (thà bỏ sót
+Hệ **tự nối wikilink** (ngoặc vuông kép bọc tên trang, kiểu [[Obsidian (software)|Obsidian]]) giữa các trang kiểu Wikipedia — **0 LLM, precision-first** (thà bỏ sót
 còn hơn nối sai). File `wikilink.py`. Chạy qua `sb wiki link` (vault cá nhân) và `sb radar autolink` (radar).
 Trang này giải thích **bậc thang "rẻ trước, đắt sau"** và **van df-filter** đến bản chất.
 
@@ -42,7 +42,7 @@ cùng lúc, không dò từng tên một (đó là điểm mạnh của Aho-Cora
 
 ## 3. Tầng T1 — margin-rule (chỉ khi nhập nhằng, có toán)
 
-So **cosine giữa ngữ cảnh quanh chỗ nhắc** và **profile** (tiêu đề + summary) từng ứng viên → áp luật:
+So **[[Cosine similarity|cosine]] giữa ngữ cảnh quanh chỗ nhắc** và **profile** (tiêu đề + summary) từng ứng viên → áp luật:
 
 ```
 top1 = cosine cao nhất, top2 = cao nhì
@@ -62,7 +62,7 @@ Ngưỡng 0.50 hiệu chỉnh trên 530 ứng viên thật (median 0.44, p75 0.5
 
 ## 5. df-filter — van chống-tái-diễn ⭐ (có toán)
 
-**Vấn đề gốc:** trong radar, một trang TIN LẺ hay lấy từ khoá CHUNG ('AI Agent', 'NVIDIA', 'An ninh mạng') làm
+**Vấn đề gốc:** trong radar, một trang TIN LẺ hay lấy từ khoá CHUNG ('[[AI Agent]]', '[[NVIDIA]]', 'An ninh mạng') làm
 `alias`. T0 thấy từ đó ở MỌI trang → nối hết về đúng trang tin lẻ đó → bấm "AI Agent" ra một tin lạc.
 
 **Fix (khi xây automaton):** bỏ alias nào **(không phải tiêu đề)** xuất hiện ở **> df_cap** thân trang.
@@ -72,7 +72,7 @@ df_cap = max(6, số_trang // 10)     ← alias xuất hiện ở > df_cap trang
 ```
 - **`df` = document frequency** = số trang chứa alias đó (như df của [[Thuật toán — BM25|BM25]], cùng trực giác
   "từ nhan nhản thì vô dụng để phân biệt").
-- **Tiêu đề LUÔN được giữ:** một trang tên "GraphRAG" thì mọi lần nhắc "GraphRAG" vẫn nối về nó → **vault cá nhân
+- **Tiêu đề LUÔN được giữ:** một trang tên "[[GraphRAG]]" thì mọi lần nhắc "GraphRAG" vẫn nối về nó → **vault cá nhân
   (nối bằng chính tên concept) 0 hồi quy**. Chỉ **alias-từ-khoá chung** bị loại.
 - **Ví dụ:** vault 100 trang → df_cap = max(6, 10) = 10. Alias "AI Agent" xuất hiện ở 40 trang (40 > 10) → **loại
   khỏi automaton** → không còn nối bừa. Alias "Retrieval-Augmented Generation" ở 3 trang (≤10) → **giữ**.

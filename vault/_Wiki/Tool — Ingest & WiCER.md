@@ -93,7 +93,7 @@ chế mà Error Book dùng để chống lỗi lặp (xem §6).
 
 ## 4. Ví dụ chạy (minh hoạ)
 
-Nguồn: một bài về "EmbeddingGemma" có câu *"int8 cắt vector 768→256 (Matryoshka) gần như không mất chất, chỉ chậm ~20% lúc embed"*.
+Nguồn: một bài về "[[Thuật toán — Embeddings (EmbeddingGemma)|EmbeddingGemma]]" có câu *"int8 cắt vector 768→256 (Matryoshka) gần như không mất chất, chỉ chậm ~20% lúc embed"*.
 
 1. Vòng 1 nén ra trang, nhưng LLM rút gọn thành "Gemma nhanh và đa ngữ" — **rơi con số 20% và cơ chế Matryoshka**.
 2. `probe` = *"EmbeddingGemma đánh đổi tốc độ bao nhiêu để đạt chất lượng, bằng cách nào?"*
@@ -157,7 +157,7 @@ Không hướng nào "hơn tuyệt đối" — WiCER mạnh ở **training-free,
 | Hướng | Ý tưởng cốt lõi | Hơn WiCER ở | Đánh đổi |
 |---|---|---|---|
 | [[Online WiCER]] (Streaming Knowledge Compilation) | Ghim **chủ động** theo [[Materiality Signal (ϕt)\|materiality signal ϕt]] TRƯỚC khi query lỗi; incremental compile + full recompile định kỳ; regret bound O(√(T·log K)) | **corpus cập nhật liên tục** (news/wiki/y tế) | phức tạp hơn, cần scorer dự đoán |
-| [[Latent Context Compilation]] | Nén context thành **buffer tokens (latent)** qua LoRA tạm (bỏ sau compile) | nén **16–32×** (WiCER ~50%), không cần probe | cần GPU train LoRA mỗi corpus (không training-free) |
+| [[Latent Context Compilation]] | Nén context thành **[[Buffer Tokens]] (latent)** qua LoRA tạm (bỏ sau compile) | nén **16–32×** (WiCER ~50%), không cần probe | cần GPU train LoRA mỗi corpus (không training-free) |
 | [[LCLM (Latent Context Language Models)\|LCLM]] | Train hẳn encoder 0.6B + decoder 4B chuyên nén context | TTFT nhanh **5–8×**, tương thích vLLM/SGLang | là *general* compression, KHÔNG phải knowledge-compilation; phải train model |
 
 > **Liên quan TRỰC TIẾP dự án:** [[Online WiCER]] giải đúng **điểm yếu corpus-tĩnh của WiCER** — mà dự án lại CÓ

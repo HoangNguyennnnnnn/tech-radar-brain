@@ -4,11 +4,12 @@ aliases:
 - Tìm kiếm lai
 source_count: 0
 status: evergreen
+summary: 'Hàm xếp hạng trang wiki: trộn BM25 (từ khoá) + cosine (nghĩa) rồi cộng prior
+  title/recency/PPR; có van precision loại trang 0-khớp-chữ.'
 tags:
 - type/concept
 - project/algorithms
 type: concept
-summary: "Hàm xếp hạng trang wiki: trộn BM25 (từ khoá) + cosine (nghĩa) rồi cộng prior title/recency/PPR; có van precision loại trang 0-khớp-chữ."
 updated: 2026-07-23
 ---
 
@@ -43,7 +44,7 @@ relevance = 0.5 · cosine′ + 0.5 · bm25′     (mỗi tín hiệu chuẩn ho�
 
 - **relevance là trục chính** (tổng trọng số 1.0: 0.5+0.5). Ba prior còn lại (0.20 / 0.10 / 0.15) là **gia vị**:
   nhỏ hơn hẳn để KHÔNG lật ngược một trang thực sự liên quan.
-- **title_bonus** giải bài "tìm đúng trang MANG TÊN khái niệm" — tín hiệu mà cosine thuần hay bỏ lỡ.
+- **title_bonus** giải bài "tìm đúng trang MANG TÊN khái niệm" — tín hiệu mà [[Cosine similarity|cosine]] thuần hay bỏ lỡ.
 - **recency** ưu tiên trang mới **nhẹ** (0.10) → chỉ phá thế hoà giữa hai trang ngang nhau, không đè nghĩa.
 - **graph_ppr** kéo trang mà các kết quả đầu **trỏ tới** (trí nhớ liên tưởng) — xem [[Thuật toán — Graph Boost (PPR)]].
 
@@ -64,7 +65,7 @@ x′ = (x − min) / (max − min)
 1. **Van 0-khớp-chữ:** trang có `bm25 = cosine = 0` (không trùng một chữ nào theo cả hai cách) bị **loại thẳng**.
    → title/recency/PPR **không được phép** tự kéo một trang lạc đề lên. Đây là chốt precision quan trọng nhất.
 2. **Loại trang chết:** bỏ trang `archived` / `superseded` (temporal hygiene) khỏi kết quả.
-3. **Không sập:** embedding lỗi/offline → cosine=0 hết → hybrid **rơi về BM25-only**, vẫn trả kết quả.
+3. **Không sập:** embedding lỗi/offline → cosine=0 hết → hybrid **rơi về [[Thuật toán — BM25|BM25]]-only**, vẫn trả kết quả.
 
 ## 5. Ví dụ ghép điểm (trang "Kiến trúc Transformer", query "kiến trúc transformer là gì")
 
@@ -94,7 +95,7 @@ của nó (dù có) không cứu nổi vì trọng số nhỏ.
 - **Đã cân nhắc RRF** (Reciprocal Rank Fusion — trộn theo *thứ hạng* thay vì *điểm*): đo trên HotpotQA + XQuAD-vi
   thì **công thức cộng-điểm này THẮNG RRF** (Hotpot 77% vs 74% recall@5) → giữ nguyên. Quyết định bằng số, không theo mốt.
 - Điểm yếu còn lại nằm ở **dense/cosine** (bm25 thường mạnh hơn) → đã thử nâng bằng model embedding tốt hơn
-  (EmbeddingGemma), xem [[Cosine similarity]].
+  ([[Thuật toán — Embeddings (EmbeddingGemma)|EmbeddingGemma]]), xem [[Cosine similarity]].
 
 ## 8. Nguồn (THẬT)
 

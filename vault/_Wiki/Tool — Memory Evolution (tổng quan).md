@@ -1,15 +1,18 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
-status: evergreen
 aliases:
 - Memory Evolution
 - Tiến hoá trí nhớ
 - add/update/supersede
-summary: "Cập nhật trí nhớ như bộ não thật: ADD/UPDATE/NOOP + supersede (giữ lịch sử) + tự nối láng giềng + lan toả — theo Mem0 & A-MEM, không ghi đè mù."
-updated: 2026-07-23
 source_count: 0
 sources: []
+status: evergreen
+summary: 'Cập nhật trí nhớ như bộ não thật: ADD/UPDATE/NOOP + supersede (giữ lịch
+  sử) + tự nối láng giềng + lan toả — theo Mem0 & A-MEM, không ghi đè mù.'
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: 2026-07-23
 ---
 
 # Tool — Memory Evolution (tổng quan)
@@ -26,7 +29,7 @@ ai biết). Memory Evolution là tầng logic quyết định *"nên ADD, UPDATE
 
 ## 2. Bốn hành động cơ bản (kiểu Mem0)
 
-Mem0 định nghĩa bộ nhớ LLM tiến hoá qua 4 thao tác — dự án ánh xạ như sau:
+[[Mem0]] định nghĩa bộ nhớ LLM tiến hoá qua 4 thao tác — dự án ánh xạ như sau:
 
 | Thao tác | Khi nào | Hàm |
 |---|---|---|
@@ -42,13 +45,13 @@ title trùng (sau safe_title)   → "noop" nếu body mới ⊂ trang cũ; ngư�
 title gần trùng (difflib ≥ 0.9) → "update" trỏ trang đó (tránh tách đôi một khái niệm vì lệch chữ)
 còn lại                        → "add"
 ```
-- **`difflib ≥ 0.9`** bắt các biến thể tên ("GraphRAG" vs "Graph RAG") → gộp về một trang thay vì tạo trùng.
+- **`difflib ≥ 0.9`** bắt các biến thể tên ("[[GraphRAG]]" vs "Graph RAG") → gộp về một trang thay vì tạo trùng.
 - **NOOP khi body ⊂ trang cũ:** re-ingest một nguồn không đổi sẽ không ghi gì → *idempotent* (bổ trợ cho ledger hash).
 
 ## 4. Tự nối láng giềng + lan toả (kiểu A-MEM)
 
-- **`evolve_neighbors` (Case 7):** sau khi ghi một trang, tìm các trang **giống nghĩa** (cosine cao) mà **chưa nối**
-  → tự thêm liên kết wikilink 2 chiều. Đồ thị tự **dày lên** theo thời gian — đúng tinh thần **A-MEM** (agentic memory tiến
+- **`evolve_neighbors` (Case 7):** sau khi ghi một trang, tìm các trang **giống nghĩa** ([[Cosine similarity|cosine]] cao) mà **chưa nối**
+  → tự thêm liên kết wikilink 2 chiều. Đồ thị tự **dày lên** theo thời gian — đúng tinh thần **[[A-MEM (Agentic Memory)|A-MEM]]** (agentic memory tiến
   hoá kiểu Zettelkasten: ký ức mới tự tạo liên kết tới ký ức cũ liên quan).
 - **Lan toả (`pages_referencing`, Case 8):** đổi một trang → trả về **danh sách trang trỏ tới nó** (`review_neighbors`)
   để rà lại → "cập nhật một chỗ, nhắc kiểm các chỗ liên đới" (giống củng cố trí nhớ lan toả).

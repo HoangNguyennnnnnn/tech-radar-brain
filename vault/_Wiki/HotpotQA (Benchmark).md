@@ -11,7 +11,7 @@ updated: '2026-07-23'
 
 # HotpotQA (Benchmark)
 
-[[HotpotQA (Benchmark)]] là một bộ dữ liệu Question Answering được thiết kế để kiểm tra khả năng suy luận đa bước (multi-hop reasoning) và giải thích (explainability) của các mô hình.
+[[HotpotQA (Benchmark)]] là một bộ dữ liệu Question Answering được thiết kế để kiểm tra khả năng suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] (multi-hop reasoning) và giải thích (explainability) của các mô hình.
 
 **Đặc điểm:**
 *   Mặc dù cũng là một benchmark [[Multi-hop Question Answering (QA)]], [[HotpotQA (Benchmark)]] thường được coi là "ít thách thức hơn" so với các bộ dữ liệu như [[MuSiQue (Benchmark)]] và [[2WikiMultiHopQA (Benchmark)]].

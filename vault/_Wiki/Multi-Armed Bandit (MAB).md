@@ -11,7 +11,7 @@ updated: '2026-07-23'
 
 # Multi-Armed Bandit (MAB)
 
-**Multi-Armed Bandit (MAB)** là một khuôn khổ (framework) trong [[Học tăng cường]] (Reinforcement Learning) và lý thuyết ra quyết định, được sử dụng để giải quyết [[Exploitation-Exploration Dilemma]]. Nó giả định có nhiều lựa chọn cố định (gọi là "arms" - cánh tay), mỗi lựa chọn có một phân phối phần thưởng không xác định. Người ra quyết định quan sát các "arm" một cách lặp đi lặp lại, cố gắng tối đa hóa tổng phần thưởng theo thời gian.
+**Multi-Armed Bandit (MAB)** là một khuôn khổ (framework) trong [[Học tăng cường]] ([[Học tăng cường|Reinforcement Learning]]) và lý thuyết ra quyết định, được sử dụng để giải quyết [[Exploitation-Exploration Dilemma]]. Nó giả định có nhiều lựa chọn cố định (gọi là "arms" - cánh tay), mỗi lựa chọn có một phân phối phần thưởng không xác định. Người ra quyết định quan sát các "arm" một cách lặp đi lặp lại, cố gắng tối đa hóa tổng phần thưởng theo thời gian.
 
 **Các thành phần chính:**
 *   **Arms**: Các lựa chọn có sẵn để người ra quyết định chọn. Mỗi arm có một phân phối phần thưởng riêng biệt và ban đầu không xác định.

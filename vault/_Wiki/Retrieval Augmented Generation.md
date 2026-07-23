@@ -52,7 +52,7 @@ yếu — đó là lý do [[GraphRAG]] thêm tầng [[Knowledge Graph]] để đ
 [[Retrieval Augmented Generation]] (RAG) là một kiến trúc [[Large Language Model|LLM]] kết hợp khả năng tạo sinh của mô hình ngôn ngữ với khả năng truy xuất thông tin từ một kho tri thức bên ngoài. Mục tiêu là cung cấp cho [[Large Language Model|LLM]] thông tin cập nhật, chính xác và có căn cứ, giảm thiểu [[Hallucination (LLM)|hallucination]] và cải thiện chất lượng câu trả lời.
 
 **Cách thức hoạt động:**
-1.  **Truy vấn (Query):** Khi nhận được một truy vấn, hệ thống RAG sử dụng một mô hình truy xuất (retriever) để tìm kiếm các tài liệu hoặc đoạn văn bản liên quan từ một kho tri thức (knowledge base) lớn.
+1.  **Truy vấn (Query):** Khi nhận được một truy vấn, hệ thống RAG sử dụng một mô hình truy xuất (retriever) để tìm kiếm các tài liệu hoặc đoạn văn bản liên quan từ một kho tri thức ([[Knowledge base]]) lớn.
 2.  **Truy xuất (Retrieval):** Mô hình truy xuất thường sử dụng các kỹ thuật như [[Semantic Search]] hoặc [[Thuật toán — BM25]] để tìm các tài liệu có liên quan nhất.
 3.  **Tạo sinh có điều kiện (Conditional Generation):** Các tài liệu được truy xuất sau đó được đưa vào [[Large Language Model|LLM]] cùng với truy vấn ban đầu. [[Large Language Model|LLM]] sử dụng ngữ cảnh này để tạo ra câu trả lời.
 

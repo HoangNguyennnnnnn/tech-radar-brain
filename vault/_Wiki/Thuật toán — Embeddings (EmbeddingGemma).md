@@ -27,7 +27,7 @@ kỹ thuật quan trọng (dễ sai).
 ## 1. Vector "ý nghĩa" là gì
 
 Một model đọc câu và trả **dãy 768 số**: đặt câu vào một điểm trên "bản đồ nghĩa" khổng lồ. **Gần nghĩa ⇒ gần
-nhau** (cosine cao). Nhờ vậy "mô hình chú ý" và "attention mechanism" nằm cạnh nhau dù khác mặt chữ — điều mà
+nhau** ([[Cosine similarity|cosine]] cao). Nhờ vậy "mô hình chú ý" và "attention mechanism" nằm cạnh nhau dù khác mặt chữ — điều mà
 [[Thuật toán — BM25|BM25]] (khớp chữ) không làm được.
 
 ## 2. Cách EmbeddingGemma tạo vector câu (3 bước bên trong)
@@ -71,14 +71,14 @@ nhưng **CPU 3.5× chậm** — `bench-qwen3.md`). Cache-key gồm tên model �
 
 ## 7. Giới hạn
 
-- Vector là "nén" ý nghĩa → mất chi tiết tinh vi; tên riêng/mã chưa từng thấy khi train vẫn mù → phải trộn BM25.
+- Vector là "nén" ý nghĩa → mất chi tiết tinh vi; tên riêng/mã chưa từng thấy khi train vẫn mù → phải trộn [[Thuật toán — BM25|BM25]].
 - Chất lượng phụ thuộc model + ngôn ngữ; câu quá dài bị mean-pool làm loãng.
 
 ## 8. Nguồn (THẬT)
 
 - **EmbeddingGemma** — Google, họ Gemma (`onnx-community/embeddinggemma-300m-ONNX`).
 - **Matryoshka Representation Learning** — Kusupati et al., arXiv **2205.13147** (2022).
-- **Sentence embeddings / mean-pooling** — Reimers & Gurevych, *"Sentence-BERT"* (arXiv 1908.10084, 2019).
+- **Sentence embeddings / mean-pooling** — Reimers & Gurevych, *"[[Sentence-BERT]]"* (arXiv 1908.10084, 2019).
 
 ## Liên quan
 - [[Sentence-BERT]]

@@ -24,8 +24,8 @@ Một LCLM bao gồm:
 *   **Decoder:** Tiêu thụ các [[Latent token]] này như một ngữ cảnh tiềm ẩn (latent context).
 
 **Đào tạo và Phát triển:**
-*   **Kiến trúc tìm kiếm (Architecture Search):** Các nhà nghiên cứu đã thực hiện một quá trình tìm kiếm kiến trúc quy mô lớn để xác định các lựa chọn thiết kế tối ưu cho các mô hình nén encoder-decoder.
-*   **Huấn luyện tiền liên tục (Continual Pre-training):** Một họ các mô hình LCLM (encoder 0.6B, decoder 4B) đã được huấn luyện tiền liên tục trên hơn 350 tỷ token, với các tỷ lệ nén 1:4, 1:8 và 1:16. Decoder được sử dụng là [[Qwen3-4B-Instruct-2507]].
+*   **[[Kiến trúc tìm kiếm (Architecture Search)]]:** Các nhà nghiên cứu đã thực hiện một quá trình tìm kiếm kiến trúc quy mô lớn để xác định các lựa chọn thiết kế tối ưu cho các mô hình nén encoder-decoder.
+*   **[[Huấn luyện tiền liên tục (Continual Pre-training)]]:** Một họ các mô hình LCLM (encoder 0.6B, decoder 4B) đã được huấn luyện tiền liên tục trên hơn 350 tỷ token, với các tỷ lệ nén 1:4, 1:8 và 1:16. Decoder được sử dụng là [[Qwen3-4B-Instruct-2507]].
 
 **Ưu điểm:**
 *   **Hiệu suất cao:** Đạt được chất lượng nén cao trong khi vẫn nhanh và tiết kiệm bộ nhớ.

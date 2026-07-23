@@ -22,7 +22,7 @@ updated: '2026-07-23'
 *   Thay vì sử dụng các biểu diễn vector dày đặc (dense vector representations) có thể dẫn đến sự pha loãng thông tin, [[HippoRAG]] sử dụng [[Large Language Model|LLM]] (đóng vai trò [[Neocortex (HippoRAG)]]) để trích xuất các tín hiệu nổi bật từ các đoạn văn bản dưới dạng các cụm danh từ rời rạc thông qua [[Open Information Extraction (OpenIE)]].
 *   Việc sử dụng các cụm danh từ rời rạc này cho phép phân tách mẫu (pattern separation) chi tiết hơn, đảm bảo rằng các đơn vị kiến thức khác biệt được biểu diễn một cách độc đáo trong [[Knowledge Graph|Knowledge Graph (KG)]] (chỉ mục vùng hải mã nhân tạo).
 
-Khả năng phân tách mẫu hiệu quả là rất quan trọng để xây dựng một hệ thống bộ nhớ có thể xử lý lượng lớn thông tin mới mà không bị nhầm lẫn hoặc Catastrophic Forgetting.
+Khả năng phân tách mẫu hiệu quả là rất quan trọng để xây dựng một hệ thống bộ nhớ có thể xử lý lượng lớn thông tin mới mà không bị nhầm lẫn hoặc [[Catastrophic Forgetting]].
 
 ## Liên quan
 - [[Forgetting curve]]

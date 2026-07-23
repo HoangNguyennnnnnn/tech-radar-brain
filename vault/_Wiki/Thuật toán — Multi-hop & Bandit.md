@@ -61,7 +61,7 @@ UCB  = √( log(steps+2) / (1 + số_wikilink_trỏ_tới_trang) )   ← KHÁM P
 ```
 
 - **rel (khai thác):** trang càng hợp câu hỏi càng đáng đọc. `seed_boost` giữ thứ hạng của tìm kiếm (đã có
-  title-boost/BM25) để bandit không bỏ qua trang-đúng-tên chỉ vì cosine trung bình.
+  title-boost/[[Thuật toán — BM25|BM25]]) để bandit không bỏ qua trang-đúng-tên chỉ vì [[Cosine similarity|cosine]] trung bình.
 - **red (đa dạng):** trừ điểm nếu trang **trùng nội dung** trang đã đọc → tránh phí budget đọc lại.
 - **UCB (khám phá):** thưởng nhẹ cho trang **chưa được nhiều link trỏ tới** — công thức *Upper Confidence Bound*
   của bài toán multi-armed bandit: "thử cái ít dữ liệu, biết đâu tốt".
@@ -73,7 +73,7 @@ Cửa **Y**: đúng 0.60, trùng 0.10 → 0.60 − 0.025 = **0.575** → **chọ
 
 ## 4. Bài học tinh chỉnh (vượt bài gốc)
 
-Bài gốc phạt trùng kiểu **NHÂN** (`rel·(1−red)`). Trên wiki, hai trang liên quan (vd GraphRAG ↔ Knowledge Graph)
+Bài gốc phạt trùng kiểu **NHÂN** (`rel·(1−red)`). Trên wiki, hai trang liên quan (vd [[GraphRAG]] ↔ [[Knowledge Graph]])
 có cosine cao **nhưng CẢ HAI đều đúng** → phạt nhân quá mạnh làm **mất gold −25pp recall**. → đổi sang **phạt TRỪ
 NHẸ** (hệ số `W=0.25`): relevance vẫn chiếm ưu thế, đa dạng chỉ *nudge*. Đây là điều chỉnh **có số hậu thuẫn**
 (`docs/eval/multihop-report.md`: bandit ≥ FIFO, độ trùng đọc thấp hơn 0.572 < 0.582).
@@ -94,7 +94,7 @@ trả `steps`/`strategy`). Trước đây chỉ có ở CLI `sb wiki ask --multi
   Problem"* (2002): nền của công thức UCB (khai thác ↔ khám phá).
 - **PageRank/relevance** cho `rel` xem [[Thuật toán — Graph Boost (PPR)]].
 - **Paper THẬT (đã ingest):** `arXiv 2510.18633` = *"Query Decomposition for RAG: Balancing Exploration-Exploitation"*
-  (bandit frontier) và `2605.25480` = *"Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via LLM-Wiki"*
+  (bandit frontier) và `2605.25480` = *"Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]"*
   (compositional multi-hop) — **cả hai CÓ THẬT trên arXiv**, đã tải về `00_Inbox` và ingest. Trang bám **mã nguồn
   thật** (`_traverse`, `_bandit_pick`) + UCB1 + hai paper trên. *(Bản nháp trước gọi chúng "future-dated" — SAI.)*
 

@@ -7,7 +7,8 @@ source_count: 1
 sources:
 - '[[Cosine_similarity|Wikipedia: Cosine similarity]]'
 status: evergreen
-summary: Đo độ giống nhau giữa hai vector bằng cosin của góc (tích vô hướng / tích độ dài), chỉ phụ thuộc hướng, giá trị [−1, 1]; lõi mọi so-nghĩa trong dự án.
+summary: Đo độ giống nhau giữa hai vector bằng cosin của góc (tích vô hướng / tích
+  độ dài), chỉ phụ thuộc hướng, giá trị [−1, 1]; lõi mọi so-nghĩa trong dự án.
 tags:
 - type/concept
 - domain/ml
@@ -23,7 +24,7 @@ việc "so nghĩa"** trong dự án (0 LLM): tìm kiếm, nối link, tìm trang
 
 ## 1. Trực giác: hướng, không phải độ lớn
 
-Coi mỗi [[Vector Database|vector]] (toạ độ ý nghĩa của một câu) là một **mũi tên** từ gốc. Cosine hỏi:
+Coi mỗi [[Vector Database|vector]] ([[Thuật toán — Embeddings (EmbeddingGemma)|toạ độ ý nghĩa]] của một câu) là một **mũi tên** từ gốc. Cosine hỏi:
 **"hai mũi tên chỉ cùng một hướng tới đâu?"** — bỏ qua độ DÀI, chỉ quan tâm HƯỚNG.
 - Cùng hướng → **+1** (cùng ý).
 - Vuông góc → **0** (không liên quan).
@@ -68,8 +69,8 @@ theo cosine hay theo khoảng cách là **tương đương** (chỉ khác thang)
 
 ## 7. Giới hạn
 
-- Cosine chỉ **tốt ngang chất lượng vector**: nếu embedding kém (mù tên riêng/mã), cosine cũng mù theo → cần trộn BM25.
-- Đo **hướng tổng thể**, có thể bỏ qua khác biệt tinh vi mà cross-encoder bắt được → xem [[Thuật toán — Reranker (Cross-Encoder)]].
+- Cosine chỉ **tốt ngang chất lượng vector**: nếu embedding kém (mù tên riêng/mã), cosine cũng mù theo → cần trộn [[Thuật toán — BM25|BM25]].
+- Đo **hướng tổng thể**, có thể bỏ qua khác biệt tinh vi mà [[Thuật toán — Reranker (Cross-Encoder)|cross-encoder]] bắt được → xem [[Thuật toán — Reranker (Cross-Encoder)]].
 
 ## Nguồn
 - [[Cosine_similarity|Wikipedia: Cosine similarity]]

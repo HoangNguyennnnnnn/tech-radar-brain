@@ -22,7 +22,7 @@ Mục tiêu chính của [[LM vs LM]] là tận dụng sự không nhất quán 
 **Hiệu quả:**
 Nghiên cứu của Cohen et al. (2023) chỉ ra rằng việc sử dụng sự không nhất quán để phát hiện [[Hallucination (LLM)|hallucination]] trong các tác vụ trả lời câu hỏi (QA tasks) có thể vượt trội hơn so với việc chỉ dựa vào điểm tin cậy (confidence scores) của mô hình.
 
-**So sánh với Chain-of-Verification (CoVe):**
+**So sánh với [[Chain-of-Verification (CoVe)]]:**
 [[LM vs LM]] và [[Chain-of-Verification (CoVe)]] đều sử dụng cách tiếp cận dựa trên sự tự nhất quán (self-consistency) để giảm thiểu [[Hallucination (LLM)|hallucination]]. Tuy nhiên, có một điểm khác biệt chính:
 *   **[[LM vs LM]]:** Sử dụng một thiết lập đa tác nhân (multi-agent) hoặc đa LLM, nơi hai mô hình tương tác và tranh luận với nhau.
 *   **[[Chain-of-Verification (CoVe)]]:** Sử dụng một cách tiếp cận tự nhất quán nhưng không có khái niệm tranh luận đa tác nhân. Thay vào đó, một LLM duy nhất tự lập kế hoạch các câu hỏi xác minh, tự trả lời chúng một cách độc lập, và sau đó tự sửa đổi phản hồi của mình.

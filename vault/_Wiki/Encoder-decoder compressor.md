@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Encoder-decoder compressor
 
-[[Encoder-decoder compressor]] là một kiến trúc mô hình được sử dụng để nén ngữ cảnh dài. Trong kiến trúc này, một encoder ánh xạ một chuỗi token đầu vào dài thành một chuỗi embedding tiềm ẩn (latent embeddings) ngắn hơn, sau đó được một decoder tiêu thụ.
+[[Encoder-decoder compressor]] là một kiến trúc mô hình được sử dụng để nén ngữ cảnh dài. Trong kiến trúc này, một encoder ánh xạ một chuỗi token đầu vào dài thành một chuỗi embedding tiềm ẩn (latent [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]) ngắn hơn, sau đó được một decoder tiêu thụ.
 
 **Cấu trúc hoạt động:**
 *   **Encoder:** Nhận một chuỗi token đầu vào và xử lý nó để tạo ra một chuỗi [[Latent token]] đại diện cho thông tin nén.

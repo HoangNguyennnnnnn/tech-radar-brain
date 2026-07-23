@@ -26,7 +26,7 @@ bi-encoder ↔ cross-encoder** — chỗ nhiều người nhầm.
 
 ## 1. Hai kiểu chấm độ liên quan
 
-| | Bi-encoder (dùng ở vòng đầu, cosine) | Cross-encoder (reranker) |
+| | Bi-encoder (dùng ở vòng đầu, [[Cosine similarity|cosine]]) | Cross-encoder (reranker) |
 |---|---|---|
 | Cách làm | Embed **câu hỏi và trang RIÊNG LẺ** thành 2 vector, rồi so [[Cosine similarity\|cosine]] | Ghép **[câu hỏi + trang] thành MỘT chuỗi**, đưa qua model một lượt, xuất 1 điểm liên quan |
 | Nhanh? | **Rất nhanh** — vector trang tính sẵn 1 lần, mỗi query chỉ 1 phép nhân | **Chậm** — phải chạy model cho **từng cặp** (query, trang) |
@@ -46,14 +46,14 @@ của IR hiện đại): (1) [[Thuật toán — Hybrid Search|hybrid]] nhanh l�
 ## 3. Cách gắn trong dự án
 
 - Bật bằng **env `SB_RERANKER=1`** (toàn cục, CLI/MCP) **hoặc** tham số `rerank=True` truyền từ web — **toggle
-  🎯 "Chính xác cao"** ở tab Trò chuyện. Thread qua `search → query_context → answer`, và cả `_traverse` khi kèm Đa bước.
+  🎯 "Chính xác cao"** ở tab Trò chuyện. Thread qua `search → query_context → answer`, và cả `_traverse` khi kèm [[Thuật toán — Multi-hop & Bandit|Đa bước]].
 - Model: `Xenova/ms-marco-MiniLM-L-6-v2` (~22M tham số, huấn luyện trên **MS MARCO**).
 - **Van 0-khớp-chữ giữ nguyên**; **offline/thiếu model CE → giữ nguyên thứ tự hybrid** (không sập).
 
 ## 4. Số đo (vì sao đáng)
 
 Trên **HotpotQA** (đa-hop, tiếng Anh): hybrid **81 → 91% hit@1**, **77 → 83.2% recall@5**, MRR 0.884 → 0.944
-(`docs/eval/bench-rerank-hotpot.md`) — chạm đẳng SOTA **trên CPU, 0 GPU, 0 vector DB**.
+(`docs/eval/bench-rerank-hotpot.md`) — chạm đẳng SOTA **trên CPU, 0 GPU, 0 [[Vector Database|vector DB]]**.
 
 ## 5. Vì sao MẶC ĐỊNH TẮT (đánh đổi trung thực)
 

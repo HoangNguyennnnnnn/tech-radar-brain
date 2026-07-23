@@ -29,7 +29,7 @@ updated: 2026-07-22
 | **Title-match bonus** | +0.20·(tỷ lệ từ query có trong tiêu đề) → tìm đúng "trang tên nó" | `search()` | tự động |
 | **Recency prior** | +0.10·recency (decay nửa đời 180 ngày) → trang mới nhỉnh, KHÔNG lấn relevance | `search()` | tự động |
 | **[[Thuật toán — Graph Boost (PPR)|Graph boost]] ([[Thuật toán — Graph Boost (PPR)|PPR]])** | +0.15·[[Thuật toán — Graph Boost (PPR)|Personalized PageRank]] trên đồ thị wikilink từ seed top-8 (kiểu [[Thuật toán — Graph Boost (PPR)|HippoRAG]]-2): trang được các hit đầu TRỎ tới nổi lên. Trí nhớ liên tưởng | `search(graph_boost=)` | mặc định bật |
-| **Cross-encoder Reranker** | Re-score cửa sổ top-20 bằng CE MiniLM query↔trang. Hotpot 81→91 hit@1. Opt-in (CPU +2–4s, thiên tiếng Anh) | `search` | `SB_RERANKER=1` |
+| **[[Thuật toán — Reranker (Cross-Encoder)|Cross-encoder]] Reranker** | Re-score cửa sổ top-20 bằng CE MiniLM query↔trang. Hotpot 81→91 hit@1. Opt-in (CPU +2–4s, thiên tiếng Anh) | `search` | `SB_RERANKER=1` |
 | **RRF fusion** | Reciprocal Rank Fusion: gộp bảng xếp hạng bằng `Σ 1/(k+rank)`. Arm so sánh trong bench | `eval.py` | `sb eval bench` |
 | **Index-first query** | Đọc `index.md` (summary) tìm trang TRƯỚC, rồi hybrid → gộp; `full_body` nhét thân trang cho LLM | `query_context()` | `sb wiki query` |
 | **Stopword-filter tokenizer** | Lọc stopword Việt+Anh + tách bigram CJK (tiếng Nhật) → query tiếng Việt/Nhật chính xác | `_tok()` | tự động |
@@ -39,13 +39,13 @@ updated: 2026-07-22
 | Thuật toán | Bản chất | File/hàm | Cách dùng |
 |---|---|---|---|
 | **Compositional multi-hop** | search → read full trang → ĐI THEO wikilink RA → kiểm "đủ chưa" (sufficiency) → replan. Tmax=15, patience=3. Browse-first (câu mở) vs search-first (có thực thể) | `answer_multihop()`, `wiki_read()` | `sb wiki ask --multihop` |
-| **Bandit frontier** | Chọn trang kế tiếp theo `relevance·(1−trùng)+UCB` (khám phá) thay FIFO → tiêu budget khôn hơn, giảm đọc trùng (arXiv 2510.18633) | `answer_multihop` | tự động khi `--multihop` |
+| **[[Thuật toán — Multi-hop & Bandit|Bandit frontier]]** | Chọn trang kế tiếp theo `relevance·(1−trùng)+UCB` (khám phá) thay FIFO → tiêu budget khôn hơn, giảm đọc trùng (arXiv 2510.18633) | `answer_multihop` | tự động khi `--multihop` |
 
 ## 3. Embedding — `embeddings.py`
 
 | Thuật toán | Bản chất | File/hàm | Cách dùng |
 |---|---|---|---|
-| **EmbeddingGemma-300M int8** (mặc định) | Chạy THẲNG onnxruntime (không qua fastembed): tokenize → last_hidden → **mean-pool → 2 Dense Matryoshka → normalize** = `sentence_embedding`. Cache model GHIM repo (`.fastembed_cache/`, KHÔNG %TEMP%) | `_gemma()` | tự động |
+| **[[Thuật toán — Embeddings (EmbeddingGemma)|EmbeddingGemma]]-300M int8** (mặc định) | Chạy THẲNG onnxruntime (không qua fastembed): tokenize → last_hidden → **mean-pool → 2 Dense Matryoshka → normalize** = `sentence_embedding`. Cache model GHIM repo (`.fastembed_cache/`, KHÔNG %TEMP%) | `_gemma()` | tự động |
 | **Matryoshka-256** | Cắt vector 768→256 chiều gần như không mất chất → nhẹ 3× | `_gemma()` | tự động |
 | **embed_cached** | Cache đĩa theo key gồm **tên model** → đổi model tự re-embed, không lẫn vector khác chiều | `embed_cached()` | tự động |
 | **mpnet / Qwen3** (opt-in) | mpnet đa ngữ (nhanh ~20%, chất kém hơn) · Qwen3-0.6B (đa-hop EN mạnh, CPU 3.5× chậm) | routing | `SB_EMBEDDING_MODEL=...` |
@@ -70,7 +70,7 @@ updated: 2026-07-22
 | **Tích hợp zero-loss** | Cập nhật CHI TIẾT: LLM hợp nhất mới vào cũ + **guard union** (không mất fact) thay vì ghi đè | `_integrate_detail` | tự động |
 | **Tách/lưu trữ khi phình** ⭐MỚI | Note chi tiết vượt 16k ký tự → dồn phần CŨ sang trang '… — lưu trữ (chi tiết)' (archived, zero-loss), giữ phần mới. Xem [[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)\|Vòng đời tri thức]] §5 | `_roll_detail_archive()` | tự động |
 | **Term trends** | Word-cloud bản chữ (0 LLM): thuật ngữ/cụm-2-từ nổi bật trong tiêu đề | `radar terms` | `sb radar terms` |
-| **Dedupe** | Tìm chủ đề TRÙNG NGHĨA (cosine ≥0.85, 0 LLM) → đề xuất gộp (dry-run) | `radar dedupe` | `sb radar dedupe` |
+| **Dedupe** | Tìm chủ đề TRÙNG NGHĨA ([[Cosine similarity|cosine]] ≥0.85, 0 LLM) → đề xuất gộp (dry-run) | `radar dedupe` | `sb radar dedupe` |
 | **Merge zero-loss** | Gộp 2 chủ đề trùng: union Điểm chính+nguồn+chi tiết + **redirect wikilink khắp vault** (ghi keep+xoá drop XONG mới redirect → self-link không gãy) | `merge_topics()` | `sb radar merge "A" "B" --apply` |
 | **Relink** | Dọn link LLM tự bịa (dạng `Tin N` / `arXiv:ID`) → `raw-slug` thật (0 LLM) | `relink_pages()` | `sb radar relink` |
 | **[[Thuật toán — Prune Generic Links|Prune generic links]]** ⭐MỚI | Gỡ link SAI do alias PHỔ THÔNG: unlink link nhãn-từ-chung + xoá alias df≥min_df (giữ Nguồn/Chi tiết/Liên quan). Xem [[Thuật toán — Prune Generic Links]] | `prune_generic_links()` | `sb radar prune-links --apply` |

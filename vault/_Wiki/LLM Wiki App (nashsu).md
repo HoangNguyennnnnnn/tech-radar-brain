@@ -19,7 +19,7 @@ updated: '2026-07-23'
 Thay vì chỉ là một bản thiết kế trừu tượng dùng CLI, dự án này đã phát triển thành một ứng dụng hoàn chỉnh với giao diện 3 cột và nhiều tính năng mở rộng:
 
 1. **Thêm `purpose.md`**: Ngoài `schema.md` (quy tắc cấu trúc), ứng dụng thêm `purpose.md` để định nghĩa mục tiêu, câu hỏi trọng tâm và phạm vi nghiên cứu của wiki.
-2. **Two-Step Chain-of-Thought Ingest**: Quá trình nạp dữ liệu (Ingest) được chia làm 2 bước rõ ràng để tăng chất lượng:
+2. **Two-Step [[Chain-of-Thought]] Ingest**: Quá trình nạp dữ liệu (Ingest) được chia làm 2 bước rõ ràng để tăng chất lượng:
    - *Bước 1 (Phân tích)*: Đọc nguồn, trích xuất entities, concepts, và phát hiện mâu thuẫn.
    - *Bước 2 (Tạo)*: Viết các file wiki, cập nhật `index.md`, `log.md`.
    - Có cơ chế cache SHA256 để bỏ qua các file không thay đổi.

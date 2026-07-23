@@ -11,7 +11,7 @@ updated: '2026-07-23'
 
 # Personalized PageRank (PPR)
 
-[[Personalized PageRank (PPR)]] là một thuật toán được sử dụng trong [[HippoRAG]] để thực hiện truy xuất thông tin trực tuyến (online retrieval) và suy luận đa bước (multi-hop reasoning) trên [[Knowledge Graph|Knowledge Graph (KG)]]. Đây là một biến thể của thuật toán [[PageRank]] truyền thống.
+[[Personalized PageRank (PPR)]] là một thuật toán được sử dụng trong [[HippoRAG]] để thực hiện truy xuất thông tin trực tuyến (online retrieval) và suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] (multi-hop reasoning) trên [[Knowledge Graph|Knowledge Graph (KG)]]. Đây là một biến thể của thuật toán [[PageRank]] truyền thống.
 
 **Cách hoạt động:**
 Không giống như [[PageRank]] chuẩn phân phối xác suất trên toàn bộ đồ thị, [[Personalized PageRank (PPR)]] chỉ phân phối xác suất thông qua một tập hợp các nút nguồn (source nodes) do người dùng định nghĩa, còn gọi là "hạt giống" (seeds). Điều này cho phép thuật toán ưu tiên các nút và đường dẫn liên quan đến các hạt giống cụ thể.

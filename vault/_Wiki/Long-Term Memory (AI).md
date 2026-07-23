@@ -14,7 +14,7 @@ updated: '2026-07-23'
 [[Long-Term Memory (AI)]] là một khái niệm trong lĩnh vực AI nhằm mô phỏng khả năng của bộ não con người trong việc lưu trữ một lượng lớn kiến thức về thế giới và liên tục tích hợp thông tin mới mà không làm mất đi những thông tin đã có.
 
 **Thách thức trong AI:**
-*   Các [[Large Language Model|LLM]] hiện tại, mặc dù có khả năng ấn tượng, vẫn gặp khó khăn trong việc tích hợp hiệu quả một lượng lớn kinh nghiệm mới sau giai đoạn tiền huấn luyện (pre-training) mà không gặp phải Catastrophic Forgetting.
+*   Các [[Large Language Model|LLM]] hiện tại, mặc dù có khả năng ấn tượng, vẫn gặp khó khăn trong việc tích hợp hiệu quả một lượng lớn kinh nghiệm mới sau giai đoạn tiền huấn luyện (pre-training) mà không gặp phải [[Catastrophic Forgetting]].
 *   [[Retrieval Augmented Generation|RAG]] đã trở thành giải pháp thực tế cho [[Long-Term Memory (AI)]] trong [[Large Language Model|LLM]], cho phép người dùng cung cấp kiến thức mới cho một mô hình tĩnh. Tuy nhiên, các phương pháp RAG hiện tại vẫn còn hạn chế trong việc tích hợp kiến thức sâu rộng qua nhiều đoạn văn bản.
 
 **HippoRAG và Long-Term Memory:**

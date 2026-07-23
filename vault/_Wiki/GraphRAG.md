@@ -50,7 +50,7 @@ tầm quan trọng". GraphRAG mượn ý tưởng đó ([[Thuật toán — Grap
 3. **Phân cụm & tóm tắt ([[Community structure|community detection]], vd [[Leiden algorithm]]):** gom
    thực thể liên quan thành cụm rồi viết báo cáo tóm tắt — trả lời câu hỏi **vĩ mô/global** mà top-k bỏ sót.
 4. **Truy hồi hybrid:** trộn [[Semantic Search|tìm vector ngữ nghĩa]] với **duyệt cạnh đồ thị**
-   (traversal), thay vì chỉ [[Vector Database|vector top-k]] thuần.
+   ([[Thuật toán — Multi-hop & Bandit|traversal]]), thay vì chỉ [[Vector Database|vector top-k]] thuần.
 
 > Framework: Microsoft GraphRAG, LlamaIndex, LangChain · Graph DB: Neo4j, FalkorDB.
 
@@ -96,7 +96,7 @@ Chuỗi tiến hoá: [[Retrieval Augmented Generation]] → [[Modular RAG]] → 
 
 ## Cập nhật [2026-07-23]
 
-[[GraphRAG]] là một phương pháp [[Retrieval Augmented Generation|RAG]] sử dụng [[Knowledge Graph]] (đồ thị tri thức) để cấu trúc và truy xuất thông tin. Nó được đề cập trong ngữ cảnh của [[Streaming Knowledge Compilation]] như một trong những phương pháp biên dịch tri thức liên quan.
+[[GraphRAG]] là một phương pháp [[Retrieval Augmented Generation|RAG]] sử dụng [[Knowledge Graph]] ([[Knowledge Graph|đồ thị tri thức]]) để cấu trúc và truy xuất thông tin. Nó được đề cập trong ngữ cảnh của [[Streaming Knowledge Compilation]] như một trong những phương pháp biên dịch tri thức liên quan.
 
 **Đặc điểm chính:**
 *   **Cấu trúc [[Knowledge Graph]]:** Thay vì truy xuất từ các tài liệu thô, [[GraphRAG]] xây dựng một [[Knowledge Graph]] từ corpus. [[Knowledge Graph]] tổ chức thông tin dưới dạng các thực thể (entities) và mối quan hệ (relationships) giữa chúng.

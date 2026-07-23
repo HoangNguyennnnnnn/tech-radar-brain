@@ -23,7 +23,7 @@ updated: '2026-07-23'
 *   **Inconsistencies in training data:** Dữ liệu huấn luyện khổng lồ có thể chứa các thông tin mâu thuẫn hoặc lỗi thời, dẫn đến việc mô hình học được các thông tin không chính xác.
 
 **Tác động:**
-[[Hallucination (LLM)|Hallucination]] làm giảm độ tin cậy của [[Large Language Model]], đặc biệt trong các ứng dụng yêu cầu độ chính xác cao như trả lời câu hỏi, tóm tắt tài liệu, hoặc tạo nội dung thông tin.
+[[Hallucination (LLM)|Hallucination]] làm giảm độ tin cậy của [[Large Language Model]], đặc biệt trong các ứng dụng yêu cầu độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] như trả lời câu hỏi, tóm tắt tài liệu, hoặc tạo nội dung thông tin.
 
 **Các phương pháp giảm thiểu:**
 Các phương pháp giảm thiểu [[Hallucination (LLM)|hallucination]] có thể được chia thành ba loại chính:

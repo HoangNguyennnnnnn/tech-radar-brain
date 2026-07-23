@@ -22,20 +22,20 @@ updated: '2026-07-23'
 
 | Nhóm SOTA | Ví dụ | Vì sao KHÔNG dùng ở đây |
 |---|---|---|
-| **Nén KV-cache** | SeKV, FreqDepthKV, IndexMem, Meta-Soft, End-to-End Compression | Tác động vào **KV cache nội bộ lúc inference** → cần kiểm soát engine/trọng số model. Ta gọi **API đóng** (Gemini/Claude), không chạm được. (Chỉ hưởng gián tiếp qua **prompt caching** của nhà cung cấp.) |
+| **Nén KV-cache** | SeKV, FreqDepthKV, IndexMem, Meta-Soft, End-to-End Compression | Tác động vào **[[KV Cache]] nội bộ lúc inference** → cần kiểm soát engine/trọng số model. Ta gọi **API đóng** (Gemini/Claude), không chạm được. (Chỉ hưởng gián tiếp qua **prompt caching** của nhà cung cấp.) |
 | **Kiến trúc Recurrent/Associative** | Associative Recurrent Memory, SSM | Đổi **kiến trúc model + phải train**. Ta không train model. |
 
 > Nói thẳng: đây là kỹ thuật cho ai **tự host/tự train** model. Với app RAG trên API, chúng lạc tuyến.
 
 ## Chọn Nhóm 3 — Bộ nhớ dài hạn (external memory) — và ta ĐÃ có sẵn phần lớn
 
-Bộ nhớ ngoài, model đóng băng — đúng tầng của LLM-Wiki. Đối chiếu:
+Bộ nhớ ngoài, model đóng băng — đúng tầng của [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]. Đối chiếu:
 
 | Paper SOTA | Ý tưởng | Đã có trong hệ thống |
 |---|---|---|
 | **AtomMem** | Phân rã thành *atomic facts* | `_Atomic/` + phân rã đa-trang khi ingest (Karpathy) |
 | **Infini Memory** | *Topic document* cập-nhật-được theo thời gian | Radar 2-lớp + tích hợp zero-loss + decay ([[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)|Vòng đời tri thức]]) |
-| **Mandol** | Hợp nhất *vector + graph* | [[Thuật toán — Hybrid Search]] (cosine) + [[Thuật toán — Graph Boost (PPR)|graph PPR]] |
+| **Mandol** | Hợp nhất *vector + graph* | [[Thuật toán — Hybrid Search]] ([[Cosine similarity|cosine]]) + [[Thuật toán — Graph Boost (PPR)|graph PPR]] |
 | **MemoRAG** | *Bộ nhớ toàn cục* sinh nháp DẪN retrieval | `index.md` (bản đồ toàn cục) + index-first retrieval |
 | **RaMem** | *Contextual reinstatement* — khôi phục ký ức theo ngữ cảnh hiện tại | Retrieval hybrid mỗi lượt hỏi |
 

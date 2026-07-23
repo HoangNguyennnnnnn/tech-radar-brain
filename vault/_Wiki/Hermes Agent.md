@@ -35,7 +35,7 @@ khép kín** chạy nền lâu dài.
 ## Liên hệ Second Brain
 Minh chứng SOTA cho hướng [[Nightly Dreaming (LLM Wiki)]] + [[Wiki Compiler]]: "skill từ kinh
 nghiệm" ≈ playbook, **FTS5 memory** ≈ tầng tìm kiếm nhanh (hướng mở rộng khi vault lớn). So với [[Mem0]] /
-[[A-MEM (Agentic Memory)]] (bộ nhớ), Hermes là **runtime agent** đầy đủ. Nhẹ hơn nhiều so với
+[[A-MEM (Agentic Memory)]] (bộ nhớ), [[AI Hermes (Nous Research)|Hermes]] là **runtime agent** đầy đủ. Nhẹ hơn nhiều so với
 [[AutoGPT]] (cần Docker, UI) — thiết kế CLI/script, chạy serverless gần như $0.
 
 ## Cài đặt (chính thức)

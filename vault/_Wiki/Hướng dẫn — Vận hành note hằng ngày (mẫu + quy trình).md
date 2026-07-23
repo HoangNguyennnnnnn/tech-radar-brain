@@ -42,6 +42,11 @@ updated: 2026-07-23
 
 > Obsidian: cài core plugin **Templates**, trỏ thư mục `_Templates`, gán phím tắt chèn. Placeholder
 > `{{date}}` `{{time}}` `{{title}}` tự điền.
+>
+> **Tạo ngay trên web** (không cần Obsidian): bấm **＋ Thêm** ở thanh trên → chọn *Ghi chú hôm nay /
+> Họp / Học tập / Nghiên cứu* → note sinh từ mẫu (Daily → `Daily/YYYY-MM-DD.md`, còn lại → `Notes/`),
+> sửa + **Lưu note** ngay trong modal hoặc mở tiếp trong Obsidian. Cùng nút đó có **Thêm nguồn**
+> (file/link). Web chỉ ghi trong `Daily/` + `Notes/` (không đụng `_Wiki`/`00_Inbox`).
 
 ## 3. Vòng đời: từ note thô → bộ não (biên dịch 1 lần, tra lại mãi)
 

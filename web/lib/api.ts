@@ -31,6 +31,11 @@ export const api = {
     }),
   // Nén hồi quy (recursive summarization): gộp lượt cũ vào 1 tóm tắt bền → trí nhớ hội thoại tầng 2.
   summarize: (old: string, turns: string) => jpost(`/api/summarize`, { old, turns }),
+  // Tạo note thô từ mẫu (Daily/Họp/Học/Nghiên cứu) + lưu note đã sửa (vùng Daily/Notes).
+  newNote: (vault: VaultKey, template: string, title = "") =>
+    jpost(`/api/note`, { vault, template, title }),
+  saveRaw: (vault: VaultKey, rel: string, body: string) =>
+    jpost(`/api/note`, { action: "save", vault, rel, body }),
   capture: (vault: VaultKey, url: string) => jpost(`/api/capture`, { vault, url }),
   upload: async (vault: VaultKey, file: File) => {
     const fd = new FormData();

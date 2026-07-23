@@ -1,0 +1,47 @@
+"""Test cầu nối web: tạo/sửa note thô từ mẫu (Daily/Notes) + GUARD chống ghi ra ngoài."""
+
+from __future__ import annotations
+
+import datetime
+from pathlib import Path
+
+from secondbrain import web_bridge
+
+
+def test_new_note_creates_daily_and_is_idempotent(tmp_path: Path):
+    r = web_bridge.handle({"cmd": "new_note", "vault": str(tmp_path), "template": "daily"})
+    assert r["rel"].startswith("Daily/") and r["created"]
+    assert (tmp_path / r["rel"]).exists()
+    r2 = web_bridge.handle({"cmd": "new_note", "vault": str(tmp_path), "template": "daily"})
+    assert r2["created"] is False                       # gọi lại KHÔNG tạo/đè (idempotent)
+
+
+def test_new_note_uses_template_and_substitutes_date(tmp_path: Path):
+    tdir = tmp_path / "_Templates"
+    tdir.mkdir()
+    tmpl = tdir / "Ghi chú hàng ngày (Daily).md"
+    tmpl.write_text("# {{date}}\n\n## Tập trung", encoding="utf-8")
+    r = web_bridge.handle({"cmd": "new_note", "vault": str(tmp_path), "template": "daily"})
+    today = datetime.date.today().isoformat()
+    assert today in r["body"] and "{{date}}" not in r["body"]   # placeholder đã thay
+
+
+def test_save_raw_writes_in_notes_dir(tmp_path: Path):
+    r = web_bridge.handle(
+        {"cmd": "save_raw", "vault": str(tmp_path), "rel": "Notes/a.md", "body": "hello"},
+    )
+    assert r.get("ok")
+    assert (tmp_path / "Notes" / "a.md").read_text(encoding="utf-8") == "hello"
+
+
+def test_save_raw_blocks_traversal_and_non_raw_dirs(tmp_path: Path):
+    # ra NGOÀI vault → chặn
+    bad = web_bridge.handle(
+        {"cmd": "save_raw", "vault": str(tmp_path), "rel": "../evil.md", "body": "x"},
+    )
+    assert "error" in bad and not (tmp_path.parent / "evil.md").exists()
+    # _Wiki (do LLM sở hữu) cũng KHÔNG cho ghi qua đường này — chỉ Daily/Notes
+    bad2 = web_bridge.handle(
+        {"cmd": "save_raw", "vault": str(tmp_path), "rel": "_Wiki/x.md", "body": "y"},
+    )
+    assert "error" in bad2 and not (tmp_path / "_Wiki" / "x.md").exists()

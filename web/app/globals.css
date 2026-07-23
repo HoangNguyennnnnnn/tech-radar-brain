@@ -330,16 +330,20 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
   .ob-toggle-lbl { display: inline; font-size: 13px; }
 }
 
-/* ============ Chat (hội thoại có trí nhớ) ============ */
-.chat { display: flex; flex-direction: column; height: min(72vh, 660px); border: 1px solid var(--line); border-radius: 14px; background: var(--panel); overflow: hidden; }
-.chat-threads { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-bottom: 1px solid var(--line); }
-.chat-new { flex: none; background: var(--accent-soft); color: var(--accent-ink); border: 0; border-radius: 8px; padding: 6px 11px; font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; white-space: nowrap; }
-.chat-tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
-.chat-tab { display: inline-flex; align-items: center; gap: 7px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel-2); font: inherit; font-size: 12.5px; color: var(--muted); cursor: pointer; white-space: nowrap; max-width: 190px; }
-.chat-tab.on { border-color: var(--accent); color: var(--accent-ink); background: var(--accent-soft); }
-.chat-tab .lbl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.chat-tab .x { opacity: 0.45; font-size: 11px; }
-.chat-tab .x:hover { opacity: 1; color: var(--bad); }
+/* ============ Chat (hội thoại có trí nhớ) — phiên = CỘT TRÁI ============ */
+.ob-panel-chat { padding: 0; max-width: none; }
+.chat { display: flex; flex-direction: row; height: calc(100vh - 118px); border: 1px solid var(--line); border-radius: 14px; background: var(--panel); overflow: hidden; }
+.chat-side { flex: none; width: 194px; display: flex; flex-direction: column; border-right: 1px solid var(--line); background: var(--panel-2); }
+.chat-new { margin: 10px; background: var(--accent-soft); color: var(--accent-ink); border: 0; border-radius: 9px; padding: 8px 11px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.chat-list { flex: 1; overflow-y: auto; padding: 0 8px 8px; display: flex; flex-direction: column; gap: 2px; }
+.chat-litem { display: flex; align-items: center; gap: 6px; text-align: left; padding: 8px 9px; border-radius: 8px; border: 0; background: transparent; font: inherit; font-size: 12.5px; color: var(--muted); cursor: pointer; }
+.chat-litem:hover { background: var(--panel); color: var(--ink); }
+.chat-litem.on { background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; }
+.chat-litem .lbl { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chat-litem .x { opacity: 0; font-size: 11px; flex: none; }
+.chat-litem:hover .x { opacity: 0.5; }
+.chat-litem .x:hover { opacity: 1; color: var(--bad); }
+.chat-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .chat-body { flex: 1; overflow-y: auto; padding: 16px; }
 .chat-empty { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 6px; }
 .chat-empty-title { font-size: 17px; font-weight: 600; }
@@ -364,6 +368,29 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .chat-deep { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; color: var(--muted); cursor: pointer; }
 .chat-memhint { margin-left: auto; }
 .chat-input-row .btn { flex: none; }
+
+/* ============ Modal + QuickAdd ============ */
+.ob-add { flex: none; padding: 0 12px; height: 34px; font-size: 13px; }
+.modal-backdrop { position: fixed; inset: 0; z-index: 60; background: rgba(0, 0, 0, 0.45); display: flex; align-items: flex-start; justify-content: center; padding: 7vh 16px 16px; overflow-y: auto; }
+.modal { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); width: 100%; max-width: 440px; }
+.modal.wide { max-width: 640px; }
+.modal-head { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.modal-head h3 { margin: 0; font-size: 16px; }
+.modal-x { background: transparent; border: 0; font-size: 15px; color: var(--muted); cursor: pointer; border-radius: 8px; width: 30px; height: 30px; }
+.modal-x:hover { background: var(--panel-2); color: var(--ink); }
+.modal-body { padding: 18px; }
+.quick-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 4px; }
+.quick-card { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel-2); cursor: pointer; font: inherit; font-size: 13px; color: var(--ink); }
+.quick-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+.quick-card .ic { font-size: 26px; }
+.quick-card.src { grid-column: 1 / -1; flex-direction: row; justify-content: center; }
+.quick-card.src .ic { font-size: 20px; }
+.link-back { background: transparent; border: 0; color: var(--accent-ink); cursor: pointer; font: inherit; font-size: 13px; padding: 0 0 8px; }
+.quick-textarea { width: 100%; min-height: 320px; resize: vertical; font-family: var(--mono); font-size: 13px; line-height: 1.5; padding: 12px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--panel-2); color: var(--ink); }
+@media (max-width: 640px) {
+  .chat-side { width: 132px; }
+  .quick-grid { grid-template-columns: 1fr; }
+}
 
 /* ============ Responsive (legacy tab shell) ============ */
 @media (max-width: 780px) {

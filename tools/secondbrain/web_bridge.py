@@ -18,6 +18,27 @@ import traceback
 from pathlib import Path
 from typing import Any
 
+# Note thô người dùng TỰ tạo/sửa trên web → CHỈ 2 thư mục này (an toàn, không đụng _Wiki/00_Inbox).
+_RAW_DIRS = {"Daily", "Notes"}
+_TEMPLATE_FILE = {
+    "daily": "Ghi chú hàng ngày (Daily)",
+    "meeting": "Họp (Meeting)",
+    "study": "Học tập (Study)",
+    "research": "Nghiên cứu (Research)",
+}
+
+
+def _sub_template(text: str, title: str) -> str:
+    """Thay placeholder Obsidian {{date}}/{{time}}/{{title}} khi tạo note từ mẫu."""
+    import datetime as _dt
+
+    now = _dt.datetime.now()
+    return (
+        text.replace("{{date}}", now.date().isoformat())
+        .replace("{{time}}", now.strftime("%H:%M"))
+        .replace("{{title}}", title or "")
+    )
+
 
 def _recent_inbox_items(vault: str, limit: int = 25) -> list[dict]:
     """Đọc N note thô MỚI NHẤT trong 00_Inbox → [{title, url}] cho UI hiện + link 'đọc chi tiết'."""
@@ -158,6 +179,45 @@ def handle(req: dict) -> dict[str, Any]:
             action = res["action"]
         wiki.log_event(vault, "edit", title, "(web editor)")
         return {"title": title, "action": action}
+
+    if cmd == "new_note":       # user chủ động tạo note thô từ MẪU (Daily/Notes — vùng an toàn)
+        import datetime as _dt
+        import re as _re
+
+        kind = str(req.get("template") or "daily")
+        title = str(req.get("title") or "").strip()
+        vroot = Path(vault)
+        tmpl_name = _TEMPLATE_FILE.get(kind, _TEMPLATE_FILE["daily"])
+        tmpl = vroot / "_Templates" / f"{tmpl_name}.md"
+        fallback = "---\ntype: note\n---\n\n# {{title}}\n"
+        text = tmpl.read_text(encoding="utf-8") if tmpl.exists() else fallback
+        today = _dt.date.today().isoformat()
+        if kind == "daily":
+            rel, disp = f"Daily/{today}.md", today
+        else:
+            slug = _re.sub(r'[\\/:*?"<>|]', "-", (title or kind))[:60].strip() or kind
+            rel, disp = f"Notes/{today} {slug}.md", f"{today} {slug}"
+        fp = (vroot / rel).resolve()
+        if vroot.resolve() not in fp.parents or fp.parent.name not in _RAW_DIRS:
+            return {"error": "path không hợp lệ"}
+        created = not fp.exists()
+        if created:
+            fp.parent.mkdir(parents=True, exist_ok=True)
+            fp.write_text(_sub_template(text, title or disp), encoding="utf-8")
+        return {"rel": rel, "title": disp, "created": created,
+                "body": fp.read_text(encoding="utf-8")}
+
+    if cmd == "save_raw":       # lưu note thô đã sửa trên web — CHỈ trong Daily/Notes
+        rel = str(req.get("rel") or "")
+        body = str(req.get("body") or "")
+        vroot = Path(vault)
+        fp = (vroot / rel).resolve()
+        if (vroot.resolve() not in fp.parents or fp.parent.name not in _RAW_DIRS
+                or fp.suffix != ".md"):
+            return {"error": "path không hợp lệ"}
+        fp.parent.mkdir(parents=True, exist_ok=True)
+        fp.write_text(body, encoding="utf-8")
+        return {"ok": True, "rel": rel}
 
     if cmd == "lint":
         rep = wiki.lint(vault)

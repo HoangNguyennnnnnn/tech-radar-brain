@@ -8,10 +8,11 @@ import { Reader, type Heading } from "./ui/Reader";
 import { RightPane } from "./ui/RightPane";
 import { GraphView } from "./ui/GraphView";
 import { ChatPanel } from "./ui/ChatPanel";
-import { AddPanel } from "./ui/AddPanel";
 import { ToolsPanel } from "./ui/ToolsPanel";
 import { StatusPanel } from "./ui/StatusPanel";
 import { QuickSwitcher } from "./ui/QuickSwitcher";
+import { Modal } from "./ui/Modal";
+import { QuickAdd } from "./ui/QuickAdd";
 
 type View = "home" | "note" | "graph" | "capture" | "tools" | "status";
 
@@ -28,11 +29,13 @@ function HomeView({
   pages,
   onOpen,
   onView,
+  onAdd,
 }: {
   vault: VaultKey;
   pages: any[];
   onOpen: (t: string) => void;
   onView: (v: View) => void;
+  onAdd: () => void;
 }) {
   const { t } = useLang();
   const recent = [...pages]
@@ -55,7 +58,7 @@ function HomeView({
           <button className="btn" onClick={() => onView("graph")}>
             {t("home.graph")}
           </button>
-          <button className="btn" onClick={() => onView("capture")}>
+          <button className="btn" onClick={onAdd}>
             {t("home.add")}
           </button>
         </div>
@@ -87,6 +90,7 @@ export default function App() {
   const [theme, setTheme] = useState<"light" | "dark">("light");
   const [sideOpen, setSideOpen] = useState(true);
   const [sideW, setSideW] = useState(264);
+  const [addOpen, setAddOpen] = useState(false);
 
   useEffect(() => {
     setTheme((document.documentElement.getAttribute("data-theme") as "light" | "dark") || "light");
@@ -260,6 +264,9 @@ export default function App() {
             <Icon.browse />
             <span className="ob-toggle-lbl">{t("side.notes")}</span>
           </button>
+          <button className="btn btn-primary ob-add" onClick={() => setAddOpen(true)} title={t("quick.title")}>
+            ＋ {t("quick.button")}
+          </button>
           <div className="spacer" />
           <div className="langsw">
             {LANGS.map((l) => (
@@ -298,12 +305,8 @@ export default function App() {
           ) : view === "graph" ? (
             <GraphView vault={vault} onOpen={openNote} />
           ) : view === "capture" ? (
-            <div className="ob-panel">
+            <div className="ob-panel ob-panel-chat">
               <ChatPanel vault={vault} />
-              <div className="or" style={{ margin: "26px 0 18px" }}>
-                {t("home.add")}
-              </div>
-              <AddPanel vault={vault} />
             </div>
           ) : view === "tools" ? (
             <div className="ob-panel">
@@ -320,11 +323,14 @@ export default function App() {
               <StatusPanel vault={vault} onOpen={openNote} />
             </div>
           ) : (
-            <HomeView vault={vault} pages={pages} onOpen={openNote} onView={setView} />
+            <HomeView vault={vault} pages={pages} onOpen={openNote} onView={setView} onAdd={() => setAddOpen(true)} />
           )}
         </main>
       </div>
       <QuickSwitcher pages={pages} onOpen={openNote} />
+      <Modal open={addOpen} onClose={() => setAddOpen(false)} title={t("quick.title")} wide>
+        <QuickAdd vault={vault} onClose={() => setAddOpen(false)} />
+      </Modal>
     </div>
   );
 }

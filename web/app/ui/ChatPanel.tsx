@@ -206,15 +206,15 @@ export function ChatPanel({ vault }: { vault: VaultKey }) {
 
   return (
     <div className="chat">
-      <div className="chat-threads">
+      <aside className="chat-side">
         <button className="chat-new" onClick={newChat}>
           ＋ {t("chat.new")}
         </button>
-        <div className="chat-tabs">
+        <div className="chat-list">
           {threads.map((th) => (
             <button
               key={th.id}
-              className={`chat-tab${th.id === activeId ? " on" : ""}`}
+              className={`chat-litem${th.id === activeId ? " on" : ""}`}
               onClick={() => setActiveId(th.id)}
               title={th.title || t("chat.untitled")}
             >
@@ -230,9 +230,15 @@ export function ChatPanel({ vault }: { vault: VaultKey }) {
               </span>
             </button>
           ))}
+          {threads.length === 0 && (
+            <div className="muted small" style={{ padding: "10px 8px" }}>
+              {t("chat.noThreads")}
+            </div>
+          )}
         </div>
-      </div>
+      </aside>
 
+      <div className="chat-main">
       <div className="chat-body">
         {!active || active.messages.length === 0 ? (
           <div className="chat-empty">
@@ -310,6 +316,7 @@ export function ChatPanel({ vault }: { vault: VaultKey }) {
             {busy ? <span className="spinner" /> : t("chat.send")}
           </button>
         </div>
+      </div>
       </div>
     </div>
   );

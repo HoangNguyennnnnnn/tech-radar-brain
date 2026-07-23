@@ -870,3 +870,26 @@ orphan=8 broken=1 stale=0
 
 ## [2026-07-23] lint | 113 trang
 orphan=8 broken=0 stale=0
+
+## [2026-07-23] query | giải thích cho tôi toàn bộ hệ thống secondbrain
+
+## [2026-07-23] query | giải thích cho tôi toàn bộ hệ thống secondbrain
+
+## [2026-07-23] query | SecondBrainシステム全体について説明してください。
+
+## [2026-07-23] lint | 114 trang
+orphan=8 broken=0 stale=0
+
+## [2026-07-23] query | A-MEM l� g�?
+
+## [2026-07-23] query | A-MEM l� g�?
+
+## [2026-07-23] query | B?n: A-MEM l� g�?
+AI: A-MEM l� b? nh? t�c t? t? ti?n ho� ki?u Zettelkasten.
+So s
+
+## [2026-07-23] lint | 115 trang
+orphan=9 broken=0 stale=0
+
+## [2026-07-23] query | T�m t?t c�c lu?t tru?c:
+- D� h?i A-MEM l� g�; A-MEM = b? nh? t�c t? t? ti?n ho� 

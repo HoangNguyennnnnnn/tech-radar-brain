@@ -5,7 +5,7 @@ updated: 2026-07-23
 
 # Index — Catalog wiki
 
-> 113 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
+> 115 trang. Đọc file này TRƯỚC khi query để tìm trang liên quan.
 
 ## Concepts
 
@@ -23,6 +23,7 @@ updated: 2026-07-23
 - [[Học tăng cường]] — Học tăng cường (Reinforcement Learning - RL) là một nhánh của học máy, nơi một tác nhân (a · coverage: unsourced
 - [[Hồ sơ chủ nhân (persona)]] — Hồ sơ chủ nhân (persona) là bản tổng hợp *mối quan tâm, cách nghĩ, lĩnh vực và dự án* của  · coverage: unsourced
 - [[Kiến trúc Transformer]] — Kiến trúc [[Transformer (deep learning)|Transformer]] là một kiến trúc mạng nơ-ron được gi · coverage: unsourced
+- [[Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)]] — Câu hỏi: giữ nhiều đoạn hội thoại + nhớ ngữ cảnh mà vẫn rẻ token + nhanh — chọn hướng SOTA · coverage: unsourced
 - [[Knowledge base]] — Trong khoa học máy tính, knowledge base (KB) = tập các "câu" viết bằng ngôn ngữ biểu diễn  · coverage: low (1 nguồn)
 - [[Knowledge Graph]] — [[Knowledge base]] dùng mô hình dữ liệu đồ thị (node = thực thể: đối tượng/sự kiện/khái · coverage: medium (3 nguồn)
 - [[Large Language Model]] — Large Language Model (LLM) là mạng nơ-ron huấn luyện trên khối lượng văn bản khổng lồ cho  · coverage: low (1 nguồn)
@@ -93,6 +94,7 @@ updated: 2026-07-23
 - [[Bản đồ — RAG và Truy hồi]] — MOC (Map of Content): trang điều hướng gom mọi trang về *truy hồi tăng cường sinh* và
 - [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]] — MOC liệt kê MỌI thuật toán/kỹ thuật trong project — bản chất (1–2 câu) · file/hàm · cách d
 - [[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)]] — Bộ não KHÔNG chỉ nhét thông tin vào. Nó curate: gặp tin gần trùng thì gộp, gặp nhiễu thì l
+- [[Hướng dẫn — Vận hành note hằng ngày (mẫu + quy trình)]] — Cách ghi note mỗi ngày rồi để nó chảy vào "bộ não thứ hai" — không để kiến thức trôi mất.
 
 ## Note
 

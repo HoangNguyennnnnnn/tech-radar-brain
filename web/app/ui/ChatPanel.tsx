@@ -1,0 +1,316 @@
+"use client";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { api, type VaultKey } from "@/lib/api";
+import { useLang } from "./LangProvider";
+
+type Msg = {
+  role: "user" | "assistant";
+  content: string; // markdown thô (dùng dựng history — token nhẹ)
+  html?: string; // đã render (hiển thị)
+  pages?: { title: string; snippet?: string }[];
+  error?: string;
+  pending?: boolean;
+  ts: number;
+};
+// summary/summIdx = trí nhớ tầng 2 (nén hồi quy): summary = tóm tắt bền các lượt CŨ,
+// summIdx = số tin đã gộp vào summary (phần sau summIdx còn giữ VERBATIM = tầng 1).
+type Thread = { id: string; title: string; messages: Msg[]; ts: number; summary?: string; summIdx?: number };
+
+const WINDOW = 6; // giữ VERBATIM 6 tin gần nhất (~3 lượt); cũ hơn → nén vào summary (KHÔNG quên)
+const MAX_HIST_CHARS = 1500; // trần ký tự phần verbatim → token bounded
+
+function storeKey(v: VaultKey) {
+  return `sb-chats-${v}`;
+}
+function load(v: VaultKey): Thread[] {
+  try {
+    return JSON.parse(localStorage.getItem(storeKey(v)) || "[]");
+  } catch {
+    return [];
+  }
+}
+function save(v: VaultKey, threads: Thread[]) {
+  try {
+    localStorage.setItem(storeKey(v), JSON.stringify(threads.slice(0, 40)));
+  } catch {
+    /* ignore */
+  }
+}
+function completed(msgs: Msg[]): Msg[] {
+  return msgs.filter((m) => m.content && !m.pending);
+}
+// Trí nhớ 2 tầng: [tóm tắt nén các lượt CŨ] + [vài lượt gần nhất VERBATIM]. Bounded token nhưng
+// KHÔNG quên (khác cửa sổ trượt cứng). SOTA: recursive summarization (arXiv 2308.15022) +
+// verbatim-recent (arXiv 2601.00821). Retrieval vault lo trí nhớ dài hạn (tầng 3).
+function buildHistory(th: Thread): string {
+  const done = completed(th.messages);
+  const recent = done.slice(th.summIdx || 0).slice(-WINDOW);
+  let verb = recent.map((m) => `${m.role === "user" ? "Bạn" : "AI"}: ${m.content}`).join("\n");
+  if (verb.length > MAX_HIST_CHARS) verb = "…" + verb.slice(verb.length - MAX_HIST_CHARS);
+  const parts: string[] = [];
+  if (th.summary?.trim()) parts.push(`Tóm tắt các lượt trước:\n${th.summary.trim()}`);
+  if (verb) parts.push(`Vài lượt gần nhất:\n${verb}`);
+  return parts.join("\n\n");
+}
+
+export function ChatPanel({ vault }: { vault: VaultKey }) {
+  const { t } = useLang();
+  const [threads, setThreads] = useState<Thread[]>([]);
+  const [activeId, setActiveId] = useState<string>("");
+  const [input, setInput] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [deep, setDeep] = useState(false);
+  const endRef = useRef<HTMLDivElement>(null);
+
+  // nạp thread theo vault (đổi vault → đổi kho hội thoại)
+  useEffect(() => {
+    const ts = load(vault);
+    setThreads(ts);
+    setActiveId(ts[0]?.id || "");
+  }, [vault]);
+
+  const active = useMemo(
+    () => threads.find((x) => x.id === activeId) || null,
+    [threads, activeId],
+  );
+
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
+  }, [active?.messages.length, busy]);
+
+  const persist = (next: Thread[]) => {
+    setThreads(next);
+    save(vault, next);
+  };
+  const patchActive = (fn: (t: Thread) => Thread) => {
+    setThreads((prev) => {
+      const next = prev.map((x) => (x.id === activeId ? fn(x) : x));
+      save(vault, next);
+      return next;
+    });
+  };
+  const newChat = () => {
+    const id = `c${Date.now()}`;
+    persist([{ id, title: "", messages: [], ts: Date.now() }, ...threads]);
+    setActiveId(id);
+    setInput("");
+  };
+  const delThread = (id: string) => {
+    const next = threads.filter((x) => x.id !== id);
+    persist(next);
+    if (id === activeId) setActiveId(next[0]?.id || "");
+  };
+
+  const send = async () => {
+    const question = input.trim();
+    if (!question || busy) return;
+    setInput("");
+
+    // đảm bảo có thread active
+    let tid = activeId;
+    let base = threads;
+    if (!active) {
+      tid = `c${Date.now()}`;
+      base = [{ id: tid, title: "", messages: [], ts: Date.now() }, ...threads];
+      setActiveId(tid);
+    }
+    const cur = base.find((x) => x.id === tid)!;
+    const history = buildHistory(cur); // NGỮ CẢNH (tóm tắt + verbatim) trước KHI thêm câu mới
+    const userMsg: Msg = { role: "user", content: question, ts: Date.now() };
+    const pending: Msg = { role: "assistant", content: "", pending: true, ts: Date.now() + 1 };
+    const withUser = base.map((x) =>
+      x.id === tid
+        ? { ...x, title: x.title || question.slice(0, 44), messages: [...x.messages, userMsg, pending] }
+        : x,
+    );
+    persist(withUser);
+    setBusy(true);
+
+    const patchLast = (patch: Partial<Msg>) =>
+      setThreads((prev) => {
+        const next = prev.map((x) => {
+          if (x.id !== tid) return x;
+          const ms = [...x.messages];
+          for (let i = ms.length - 1; i >= 0; i--) {
+            if (ms[i].role === "assistant") {
+              ms[i] = { ...ms[i], ...patch };
+              break;
+            }
+          }
+          return { ...x, messages: ms };
+        });
+        save(vault, next);
+        return next;
+      });
+
+    // 2 PHA: nguồn trước (~1s) trong lúc LLM viết → hết cảm giác đơ
+    api
+      .search(vault, question)
+      .then((s) => {
+        if (s?.results?.length)
+          patchLast({ pages: s.results.map((r: any) => ({ title: r.title, snippet: r.snippet })) });
+      })
+      .catch(() => {});
+    try {
+      const r = await api.chat(vault, question, history, deep);
+      if (r.error) patchLast({ pending: false, error: r.error });
+      else
+        patchLast({
+          pending: false,
+          content: r.answer || "",
+          html: r.answerHtml || "",
+          pages: r.pages?.length ? r.pages : undefined,
+        });
+    } catch (e: any) {
+      patchLast({ pending: false, error: e?.message || String(e) });
+    } finally {
+      setBusy(false);
+      maybeSummarize(tid); // lượt cũ tràn cửa sổ → nén hồi quy vào summary (async, không chặn UI)
+    }
+  };
+
+  // Tầng 2: khi > WINDOW tin chưa nén, GỘP phần cũ (giữ WINDOW gần nhất verbatim) vào summary bền.
+  const maybeSummarize = (tid: string) => {
+    setThreads((prev) => {
+      const th = prev.find((x) => x.id === tid);
+      if (!th) return prev;
+      const done = completed(th.messages);
+      const start = th.summIdx || 0;
+      if (done.length - start <= WINDOW) return prev; // chưa tràn → khỏi nén
+      const foldEnd = done.length - WINDOW; // gộp [start, foldEnd); giữ WINDOW cuối verbatim
+      const turns = done
+        .slice(start, foldEnd)
+        .map((m) => `${m.role === "user" ? "Bạn" : "AI"}: ${m.content}`)
+        .join("\n");
+      api
+        .summarize(th.summary || "", turns)
+        .then((r: any) => {
+          if (!r?.summary) return;
+          setThreads((cur) => {
+            const next = cur.map((x) =>
+              x.id === tid ? { ...x, summary: r.summary, summIdx: foldEnd } : x,
+            );
+            save(vault, next);
+            return next;
+          });
+        })
+        .catch(() => {});
+      return prev; // chưa đổi ngay (chờ tóm tắt xong)
+    });
+  };
+
+  const examples =
+    vault === "radar"
+      ? [t("chat.ex.radar1"), t("chat.ex.radar2")]
+      : [t("chat.ex.p1"), t("chat.ex.p2")];
+
+  return (
+    <div className="chat">
+      <div className="chat-threads">
+        <button className="chat-new" onClick={newChat}>
+          ＋ {t("chat.new")}
+        </button>
+        <div className="chat-tabs">
+          {threads.map((th) => (
+            <button
+              key={th.id}
+              className={`chat-tab${th.id === activeId ? " on" : ""}`}
+              onClick={() => setActiveId(th.id)}
+              title={th.title || t("chat.untitled")}
+            >
+              <span className="lbl">{th.title || t("chat.untitled")}</span>
+              <span
+                className="x"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  delThread(th.id);
+                }}
+              >
+                ✕
+              </span>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="chat-body">
+        {!active || active.messages.length === 0 ? (
+          <div className="chat-empty">
+            <div className="chat-empty-title">💬 {t("chat.emptyTitle")}</div>
+            <div className="muted small">{t("chat.emptyHint")}</div>
+            <div className="row" style={{ marginTop: 14, justifyContent: "center", flexWrap: "wrap" }}>
+              {examples.map((ex) => (
+                <button key={ex} className="pill" style={{ cursor: "pointer" }} onClick={() => setInput(ex)}>
+                  {ex}
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <div className="chat-msgs">
+            {active.messages.map((m, i) => (
+              <div key={i} className={`msg ${m.role}`}>
+                <div className="msg-role">{m.role === "user" ? t("chat.you") : t("chat.ai")}</div>
+                <div className="msg-bubble">
+                  {m.pending && !m.html ? (
+                    <span className="muted small">
+                      <span className="spinner" /> {t("chat.thinking")}
+                    </span>
+                  ) : m.error ? (
+                    <span className="msg-err">⚠️ {m.error}</span>
+                  ) : m.html ? (
+                    <div className="prose" dangerouslySetInnerHTML={{ __html: m.html }} />
+                  ) : (
+                    <span>{m.content}</span>
+                  )}
+                  {m.pages && m.pages.length > 0 && (
+                    <details className="msg-src">
+                      <summary>
+                        {t("ask.sources")} ({m.pages.length})
+                      </summary>
+                      {m.pages.map((p) => (
+                        <div key={p.title} className="msg-src-item">
+                          <b>{p.title}</b>
+                          {p.snippet && <div className="muted small">{p.snippet}</div>}
+                        </div>
+                      ))}
+                    </details>
+                  )}
+                </div>
+              </div>
+            ))}
+            <div ref={endRef} />
+          </div>
+        )}
+      </div>
+
+      <div className="chat-input">
+        <textarea
+          rows={2}
+          value={input}
+          placeholder={t("chat.placeholder")}
+          onChange={(e) => setInput(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" && !e.shiftKey) {
+              e.preventDefault();
+              send();
+            }
+          }}
+        />
+        <div className="chat-input-row">
+          <label className="chat-deep" title={t("chat.deepHint")}>
+            <input type="checkbox" checked={deep} onChange={(e) => setDeep(e.target.checked)} />
+            {t("chat.deep")}
+          </label>
+          <span className="muted small chat-memhint" title={t("chat.memHintFull")}>
+            🧠 {t("chat.memHint")}
+            {active?.summary ? " ✓" : ""}
+          </span>
+          <button className="btn btn-primary" onClick={send} disabled={busy || !input.trim()}>
+            {busy ? <span className="spinner" /> : t("chat.send")}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -21,6 +21,16 @@ export const api = {
   search: (vault: VaultKey, q: string) =>
     jget(`/api/search?vault=${vault}&q=${encodeURIComponent(q)}`),
   ask: (vault: VaultKey, question: string) => jpost(`/api/ask`, { vault, question }),
+  // Chat: mặc định model NHANH (task=cheap Gemini) + history cửa sổ trượt (client tự cắt) → rẻ +
+  // nhanh; `deep`=true dùng model mạnh (task=compile) khi cần câu trả lời sâu.
+  chat: (vault: VaultKey, question: string, history: string, deep = false) =>
+    jpost(`/api/ask`, {
+      vault, question, history,
+      task: deep ? "compile" : "cheap",
+      mode: deep ? "qa" : "chat", // nhanh = mẫu chat súc tích; sâu = mẫu qa đầy đủ
+    }),
+  // Nén hồi quy (recursive summarization): gộp lượt cũ vào 1 tóm tắt bền → trí nhớ hội thoại tầng 2.
+  summarize: (old: string, turns: string) => jpost(`/api/summarize`, { old, turns }),
   capture: (vault: VaultKey, url: string) => jpost(`/api/capture`, { vault, url }),
   upload: async (vault: VaultKey, file: File) => {
     const fd = new FormData();

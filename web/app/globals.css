@@ -330,6 +330,41 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
   .ob-toggle-lbl { display: inline; font-size: 13px; }
 }
 
+/* ============ Chat (hội thoại có trí nhớ) ============ */
+.chat { display: flex; flex-direction: column; height: min(72vh, 660px); border: 1px solid var(--line); border-radius: 14px; background: var(--panel); overflow: hidden; }
+.chat-threads { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.chat-new { flex: none; background: var(--accent-soft); color: var(--accent-ink); border: 0; border-radius: 8px; padding: 6px 11px; font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.chat-tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+.chat-tab { display: inline-flex; align-items: center; gap: 7px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel-2); font: inherit; font-size: 12.5px; color: var(--muted); cursor: pointer; white-space: nowrap; max-width: 190px; }
+.chat-tab.on { border-color: var(--accent); color: var(--accent-ink); background: var(--accent-soft); }
+.chat-tab .lbl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chat-tab .x { opacity: 0.45; font-size: 11px; }
+.chat-tab .x:hover { opacity: 1; color: var(--bad); }
+.chat-body { flex: 1; overflow-y: auto; padding: 16px; }
+.chat-empty { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 6px; }
+.chat-empty-title { font-size: 17px; font-weight: 600; }
+.chat-msgs { display: flex; flex-direction: column; gap: 15px; }
+.msg { display: flex; flex-direction: column; gap: 3px; max-width: 88%; }
+.msg.user { align-self: flex-end; align-items: flex-end; }
+.msg.assistant { align-self: flex-start; }
+.msg-role { font-size: 11px; color: var(--faint); padding: 0 4px; }
+.msg-bubble { padding: 10px 14px; border-radius: 13px; background: var(--panel-2); border: 1px solid var(--line); font-size: 14px; }
+.msg.user .msg-bubble { background: var(--accent-soft); border-color: transparent; color: var(--accent-ink); border-bottom-right-radius: 4px; }
+.msg.assistant .msg-bubble { border-bottom-left-radius: 4px; }
+.msg-bubble .prose { font-size: 14px; }
+.msg-bubble .prose :first-child { margin-top: 0; }
+.msg-bubble .prose :last-child { margin-bottom: 0; }
+.msg-err { color: var(--bad); }
+.msg-src { margin-top: 9px; font-size: 12px; }
+.msg-src summary { cursor: pointer; color: var(--faint); }
+.msg-src-item { padding: 6px 0; border-top: 1px solid var(--line); }
+.chat-input { border-top: 1px solid var(--line); padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 9px; background: var(--panel); }
+.chat-input textarea { width: 100%; resize: none; font: inherit; font-size: 14px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--panel-2); color: var(--ink); }
+.chat-input-row { display: flex; align-items: center; gap: 12px; }
+.chat-deep { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; color: var(--muted); cursor: pointer; }
+.chat-memhint { margin-left: auto; }
+.chat-input-row .btn { flex: none; }
+
 /* ============ Responsive (legacy tab shell) ============ */
 @media (max-width: 780px) {
   .app { grid-template-columns: 1fr; }

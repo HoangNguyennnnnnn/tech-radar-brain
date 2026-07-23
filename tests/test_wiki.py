@@ -190,6 +190,39 @@ def test_answer_uses_mode_specific_template(tmp_path: Path, monkeypatch):
     assert "Góc nhìn & đánh đổi" in captured["p"]
 
 
+def test_answer_chat_mode_injects_history_and_routes_fast(tmp_path: Path, monkeypatch):
+    # Chat: mẫu 'chat' SÚC TÍCH + history (bối cảnh) nhồi prompt + task='cheap' route model nhanh.
+    _page(tmp_path, "A-MEM", "A-MEM là bộ nhớ tác tử tự tiến hoá kiểu Zettelkasten.")
+    import secondbrain.llm as llm
+    cap = {}
+
+    def fake(prompt, **kwargs):
+        cap["p"] = prompt
+        cap["task"] = kwargs.get("task")
+        return "ngắn gọn"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.answer(tmp_path, "A-MEM là gì?", mode="chat", task="cheap",
+                      history="Bạn: chào\nAI: chào bạn, hỏi gì nào")
+    assert res["mode"] == "chat" and cap["task"] == "cheap"     # route model nhanh
+    assert "Hội thoại trước" in cap["p"] and "chào bạn" in cap["p"]  # history vào prompt
+    assert "NGẮN GỌN" in cap["p"]                               # đúng mẫu chat súc tích
+
+
+def test_summarize_dialogue_folds_and_falls_back(monkeypatch):
+    # Nén hồi quy: gộp lượt mới vào tóm tắt; lượt rỗng giữ cũ; LLM lỗi → giữ tóm tắt cũ (0 mất).
+    import secondbrain.llm as llm
+    monkeypatch.setattr(llm, "complete", lambda p, **k: "- tóm tắt gộp")
+    assert wiki.summarize_dialogue("- cũ", "Bạn: X\nAI: Y") == "- tóm tắt gộp"
+    assert wiki.summarize_dialogue("- cũ", "   ") == "- cũ"      # rỗng → không gọi LLM
+
+    def boom(*a, **k):
+        raise RuntimeError("503")
+
+    monkeypatch.setattr(llm, "complete", boom)
+    assert wiki.summarize_dialogue("- giữ cũ", "Bạn: Z") == "- giữ cũ"
+
+
 def test_answer_daily_injects_recent_activity(tmp_path: Path, monkeypatch):
     # Mẫu 'daily' bổ sung khối hoạt động gần đây (log.md + trang mới) vào ngữ cảnh.
     _page(tmp_path, "Dự án X", "Ghi chú dự án.")

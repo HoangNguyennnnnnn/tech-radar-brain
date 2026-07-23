@@ -7,7 +7,7 @@ import { useLang } from "./ui/LangProvider";
 import { Reader, type Heading } from "./ui/Reader";
 import { RightPane } from "./ui/RightPane";
 import { GraphView } from "./ui/GraphView";
-import { AskPanel } from "./ui/AskPanel";
+import { ChatPanel } from "./ui/ChatPanel";
 import { AddPanel } from "./ui/AddPanel";
 import { ToolsPanel } from "./ui/ToolsPanel";
 import { StatusPanel } from "./ui/StatusPanel";
@@ -299,10 +299,7 @@ export default function App() {
             <GraphView vault={vault} onOpen={openNote} />
           ) : view === "capture" ? (
             <div className="ob-panel">
-              <div className="panel-head">
-                <h2>{t("nav.capture")}</h2>
-              </div>
-              <AskPanel vault={vault} />
+              <ChatPanel vault={vault} />
               <div className="or" style={{ margin: "26px 0 18px" }}>
                 {t("home.add")}
               </div>

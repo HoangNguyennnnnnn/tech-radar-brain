@@ -66,7 +66,9 @@ def handle(req: dict) -> dict[str, Any]:
 
     if cmd == "ask":
         r = wiki.answer(vault, req.get("question", ""), k=req.get("k", 8),
-                        mode=req.get("mode", "auto"))
+                        mode=req.get("mode", "auto"),
+                        task=req.get("task", "compile"),
+                        history=req.get("history", ""))
         return {
             "answer": r.get("answer"),
             "mode": r.get("mode"),
@@ -74,6 +76,10 @@ def handle(req: dict) -> dict[str, Any]:
             "error": r.get("error"),
             "pages": _pages(r.get("pages", [])),
         }
+
+    if cmd == "summarize":  # nén hồi quy lượt cũ → 1 tóm tắt bền (trí nhớ hội thoại tầng 2)
+        s = wiki.summarize_dialogue(req.get("old", ""), req.get("turns", ""))
+        return {"summary": s}
 
     if cmd == "search":
         hits = wiki.search(vault, req.get("query", ""), k=req.get("k", 8))

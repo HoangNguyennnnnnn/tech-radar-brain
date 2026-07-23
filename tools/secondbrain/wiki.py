@@ -2209,8 +2209,24 @@ KHÔNG bịa.
 {src}
 """
 
+# chat — hội thoại NGẮN GỌN (không phải báo cáo). Ít token OUTPUT → nhanh + rẻ hơn hẳn mẫu
+# qa/deepdive (vốn sinh cả bài 5–6k ký tự). Vẫn trích nguồn [[…]], KHÔNG bịa. Cho tab Trò chuyện.
+_TEMPLATE_CHAT = """Bạn là trợ lý của "bộ não thứ hai" của người dùng. Trả lời bằng TIẾNG VIỆT, \
+NGẮN GỌN như đang trò chuyện (tối đa ~5 câu, hoặc vài gạch đầu dòng nếu phải liệt kê). Dựa CHỈ \
+trên các trang wiki dưới đây — KHÔNG bịa; wiki chưa đủ thì nói thẳng "wiki chưa có phần này". Khi \
+dùng ý của trang nào thì nhắc tên nó dạng [[Tên trang]] ngay chỗ đó. KHÔNG viết tiêu đề ##, KHÔNG \
+mục "Độ tin cậy", KHÔNG lặp lại câu hỏi — trả lời thẳng.
+
+# Câu hỏi
+{question}
+
+# Trang wiki liên quan
+{src}
+"""
+
 _REPORT_TEMPLATES: dict[str, str] = {
     "qa": _TEMPLATE_QA,
+    "chat": _TEMPLATE_CHAT,
     "news": _TEMPLATE_NEWS,
     "deepdive": _TEMPLATE_DEEPDIVE,
     "daily": _TEMPLATE_DAILY,
@@ -2283,19 +2299,60 @@ def _recent_activity_block(vault: str | Path, *, log_n: int = 15, pages_n: int =
     return "\n".join(lines)
 
 
-def answer(vault: str | Path, question: str, k: int = 8, *, mode: str = "auto") -> dict:
+_DIALOGUE_SUMMARY_PROMPT = """Bạn giữ TRÍ NHỚ CÔ ĐỌNG của một hội thoại. Cập nhật bản tóm tắt: gộp \
+thông tin 'lượt mới' vào 'tóm tắt cũ', GIỮ mọi dữ kiện/ý định/chủ đề quan trọng để hiểu câu hỏi kế \
+tiếp. Viết TIẾNG VIỆT, ≤6 gạch đầu dòng, không lan man, không lặp.
+
+# Tóm tắt cũ
+{old}
+
+# Lượt hội thoại mới (gộp vào)
+{turns}
+
+# Tóm tắt cập nhật (≤6 gạch đầu dòng):"""
+
+
+def summarize_dialogue(old_summary: str, new_turns: str, *, task: str = "cheap") -> str:
+    """Nén hồi quy (recursive summarization, SOTA arXiv 2308.15022): gộp lượt CŨ tràn khỏi cửa sổ
+    verbatim vào 1 tóm tắt BỀN → hội thoại dài vẫn 'nhớ' mà token BOUNDED (khác cửa sổ trượt cứng
+    vốn QUÊN hẳn phần cũ). Rẻ: model nhanh, output ngắn. Lỗi → giữ tóm tắt cũ (0 mất)."""
+    new_turns = (new_turns or "").strip()
+    if not new_turns:
+        return (old_summary or "").strip()
+    from . import llm
+
+    try:
+        return llm.complete(
+            _DIALOGUE_SUMMARY_PROMPT.format(old=(old_summary or "(chưa có)"), turns=new_turns),
+            task=task,
+        ).strip()
+    except Exception:  # noqa: BLE001 — LLM lỗi → giữ tóm tắt cũ, không chặn chat
+        return (old_summary or "").strip()
+
+
+def answer(
+    vault: str | Path, question: str, k: int = 8, *, mode: str = "auto",
+    task: str = "compile", history: str = "",
+) -> dict:
     """Khép vòng query: truy hồi (index-first) → LLM tổng hợp theo MẪU BÁO CÁO phù hợp.
 
     `mode`: 'auto' (đoán từ câu hỏi) | qa | news | deepdive | daily | compare | decision.
     Mọi mẫu: kết luận TRƯỚC → chi tiết (trích nguồn [[...]] từng ý) → độ tin & khoảng trống.
     daily/news được BỔ SUNG khối 'hoạt động gần đây' (log.md + trang mới). Tiêm persona.
     LLM lỗi/không cấu hình → trả pages (kèm `mode` đã chọn).
+
+    CHAT (SOTA sliding-window, arXiv 2308.15022): ``history`` = vài lượt gần nhất (client cắt cửa
+    sổ → token bounded) giúp hiểu câu tiếp nối ('nó', 'so sánh chúng'); ``task='cheap'`` route sang
+    model NHANH (Gemini Flash) thay Claude nặng → giảm mạnh độ trễ + chi phí. Retrieval dùng cả
+    history (cắt 300 ký tự) để câu hỏi ngắn vẫn tìm đúng trang.
     """
     if mode == "auto":
         mode = detect_mode(question)
     template = _REPORT_TEMPLATES.get(mode, _TEMPLATE_QA)
 
-    res = query_context(vault, question, k=k, full_body=True)
+    history = (history or "").strip()
+    retrieval_q = f"{history[-300:]}\n{question}" if history else question
+    res = query_context(vault, retrieval_q, k=k, full_body=True)
     pages = res["pages"]
     activity = _recent_activity_block(vault) if mode in ("daily", "news") else ""
     if not pages and not activity:
@@ -2316,10 +2373,12 @@ def answer(vault: str | Path, question: str, k: int = 8, *, mode: str = "auto") 
         src = f"{activity}\n\n{src}" if src else activity
     prompt = (
         (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
+        + (f"# Hội thoại trước (bối cảnh, tham chiếu khi câu hỏi tiếp nối)\n{history}\n\n"
+           if history else "")
         + template.format(question=question, src=src)
     )
     try:
-        ans = llm.complete(prompt, task="compile").strip()
+        ans = llm.complete(prompt, task=task).strip()
     except Exception as e:  # noqa: BLE001 — không có LLM → fallback trả pages
         return {"answer": None, "pages": pages, "found": True, "error": str(e), "mode": mode}
     return {"answer": ans, "pages": pages, "found": True, "mode": mode}

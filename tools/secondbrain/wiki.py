@@ -1101,11 +1101,32 @@ def safe_title(title: str) -> str:
 
     Thay ký tự cấm Windows (`< > : " / \\ | ? *`) bằng '-', gộp khoảng trắng, bỏ đuôi
     './space'. Giữ Unicode (tiếng Việt) — NTFS + Obsidian chấp nhận. Idempotent.
+
+    LLM đôi khi BỌC tên trang trong `[[...]]` (sai format `=== PAGE: X ===`) → nếu không bóc,
+    file sẽ tên `[[X]].md` và mọi link tới nó thành `[[[[X]]]]` (treo). Bóc lặp phòng bọc kép,
+    và lấy phần slug nếu là dạng `[[slug|nhãn]]`.
     """
-    t = re.sub(r"\s+", " ", _ILLEGAL_FS.sub("-", title or "")).strip().rstrip(". ")
+    t = (title or "").strip()
+    was_wikilink = False
+    while t.startswith("[[") and t.endswith("]]"):
+        t = t[2:-2].strip()
+        was_wikilink = True
+    if was_wikilink:
+        t = t.split("|", 1)[0].strip()            # CHỈ [[slug|nhãn]] → giữ slug
+    t = re.sub(r"\s+", " ", _ILLEGAL_FS.sub("-", t)).strip().rstrip(". ")
     if _WIN_RESERVED.match(t):
         t = f"_{t}"
     return t or "untitled"
+
+
+def _normalize_wikilinks(body: str) -> str:
+    """Gộp ngoặc vuông kép LỒNG do LLM tự bọc thừa: `[[[[X]]]]` → `[[X]]`. Idempotent."""
+    prev = None
+    while prev != body:
+        prev = body
+        body = body.replace("[[[[", "[[").replace("]]]]", "]]")
+        body = body.replace("[[[", "[[").replace("]]]", "]]")
+    return body
 
 
 def _strip_leading_frontmatter(text: str) -> str:
@@ -1234,11 +1255,11 @@ def _parse_pages(raw: str, fallback_title: str) -> list[tuple[str, str]]:
     pages: list[tuple[str, str]] = []
     for i in range(1, len(parts), 2):
         title = safe_title(parts[i].strip())
-        body = _strip_leading_frontmatter(parts[i + 1].strip())
+        body = _normalize_wikilinks(_strip_leading_frontmatter(parts[i + 1].strip()))
         if title and body:
             pages.append((title, body))
     if not pages and raw:
-        pages = [(safe_title(fallback_title), raw)]
+        pages = [(safe_title(fallback_title), _normalize_wikilinks(raw))]
     return pages
 
 

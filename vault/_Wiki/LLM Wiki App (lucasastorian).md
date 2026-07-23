@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # LLM Wiki App (lucasastorian)
@@ -38,5 +38,6 @@ updated: '2026-06-21'
 So với bản [[LLM Wiki App (nashsu)]] tập trung vào Desktop UI với [[Retrieval Augmented Generation|RAG]]/[[Vector Database|Vector search]] tích hợp, bản của **lucasastorian** tập trung mạnh vào **sự tự trị của Agent** (đặc biệt là Claude qua MCP) và việc lên lịch chạy định kỳ (Routine) để wiki thực sự "tự xây dựng" (builds itself) trong lúc bạn ngủ.
 
 ## Liên quan
+- [[Full-context KV cache inference]]
 - [[Hermes 3 (LLM)]]
 - [[AI Hermes (Nous Research)]]

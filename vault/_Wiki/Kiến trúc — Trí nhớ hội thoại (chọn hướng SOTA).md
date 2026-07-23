@@ -9,7 +9,7 @@ tags:
 - type/concept
 - project/algorithms
 type: concept
-updated: 2026-07-23
+updated: '2026-07-23'
 ---
 
 # Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)
@@ -72,5 +72,8 @@ Gửi lên LLM mỗi lượt = **[tóm tắt tầng 2] + [verbatim tầng 1] + [
 - **Streaming token:** hiện câu trả lời dần → cảm giác tức thì (cần đổi giao thức bridge sang chunk).
 
 ## Liên quan
+- [[KV Cache Sharing and Disaggregation]]
+- [[KV Cache Optimization]]
+- [[KV Cache]]
 - [[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)]] · [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]]
 - [[Thuật toán — Hybrid Search]] · [[Thuật toán — Graph Boost (PPR)]]

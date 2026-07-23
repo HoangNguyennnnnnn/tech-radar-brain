@@ -13,7 +13,7 @@ tags:
 - domain/ai
 - type/concept
 type: concept
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # Retrieval Augmented Generation
@@ -34,4 +34,10 @@ yếu — đó là lý do [[GraphRAG]] thêm tầng [[Knowledge Graph]] để đ
 - [[Retrieval_augmented_generation|Wikipedia: Retrieval-augmented generation]]
 
 ## Liên quan
+- [[Neocortex (HippoRAG)]]
+- [[Retrieval Encoders]]
+- [[Generation-time correction (LLM)]]
+- [[Adaptive Retrieval (MRL)]]
+- [[LLM-as-Judge Evaluation]]
+- [[RepLiQA]]
 - [[FLARE]]

@@ -19,3 +19,12 @@ Nén [[Large Language Model|mô hình ngôn ngữ lớn]] ([[Large Language Mode
 *   Các kỹ thuật phổ biến bao gồm lượng tử hóa (quantization), cắt tỉa (pruning), chưng cất tri thức (knowledge distillation) và tối ưu hóa kiến trúc.
 *   Việc nén mô hình là rất quan trọng để giải quyết bài toán chi phí và hiệu quả thực tế của [[Enterprise AI|AI doanh nghiệp]], cũng như để mở rộng khả năng tiếp cận LLM.
 *   Các nghiên cứu gần đây liên tục tìm kiếm các phương pháp tối ưu hóa, nén token và phục vụ mô hình ([[LLM Serving]]) hiệu quả hơn, cho thấy đây là một lĩnh vực nghiên cứu kỹ thuật sôi động.
+
+## Liên quan
+- [[Self-verification (LLM)]]
+- [[Generation-time correction (LLM)]]
+- [[KV Cache Sharing and Disaggregation]]
+- [[KV Cache Optimization]]
+- [[LLM-as-Judge Evaluation]]
+- [[Attention Dilution]]
+- [[Cache-Augmented Generation (CAG)]]

@@ -170,6 +170,22 @@ def test_search_rerank_param_invokes_cross_encoder(tmp_path: Path, monkeypatch):
     assert calls["n"] == 1                        # rerank=True → gọi CE đúng 1 lần
 
 
+def test_safe_title_strips_llm_bracket_wrapping():
+    # LLM bọc tên trang trong [[...]] (sai format) → phải bóc, tránh file '[[X]].md' + link treo.
+    assert wiki.safe_title("[[Attention dilution]]") == "Attention dilution"
+    assert wiki.safe_title("[[[[CEGAR]]]]") == "CEGAR"            # bọc kép
+    assert wiki.safe_title("[[slug|Nhãn đọc]]") == "slug"         # [[slug|nhãn]] → giữ slug
+    assert wiki.safe_title("Transformer") == "Transformer"        # tên thường idempotent
+
+
+def test_parse_pages_normalizes_nested_brackets():
+    raw = "=== PAGE: [[KV cache]] ===\nBody nhắc [[[[RadixAttention]]]] nhé."
+    pages = wiki._parse_pages(raw, "fallback")
+    assert pages[0][0] == "KV cache"                              # title bóc ngoặc thừa
+    body = pages[0][1]
+    assert "[[[[" not in body and "[[RadixAttention]]" in body   # body gộp về [[..]]
+
+
 def test_deprioritize_noise_pushes_meta_last():
     # Báo cáo phải dẫn bằng TOOLS/AI/công nghệ; cáo phó/sự kiện/tuyển dụng bị đẩy xuống cuối.
     pages = [

@@ -20,3 +20,7 @@ Kiến trúc [[Transformer (deep learning)|Transformer]] là một kiến trúc 
 - **Khả năng mở rộng:** Kiến trúc này cho phép xây dựng các mô hình với hàng tỷ tham số, dẫn đến sự ra đời của các LLM mạnh mẽ như GPT-3, BERT, và các biến thể khác.
 - **Ứng dụng rộng rãi:** Ban đầu được thiết kế cho NLP, Transformer đã được mở rộng thành công sang các lĩnh vực khác như [[Thị giác Máy tính|thị giác máy tính]] (Vision Transformers) và xử lý đa phương tiện.
 - **Nghiên cứu và tối ưu hóa:** Các nghiên cứu liên tục tập trung vào tối ưu hóa kiến trúc Transformer, cải thiện hiệu quả tính toán, giảm chi phí và mở rộng khả năng ứng dụng của nó trong nhiều bài toán AI phức tạp.
+
+## Liên quan
+- [[Sentence-BERT]]
+- [[KV Cache]]

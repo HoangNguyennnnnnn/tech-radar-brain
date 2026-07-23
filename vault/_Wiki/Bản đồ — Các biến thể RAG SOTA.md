@@ -37,3 +37,7 @@ updated: '2026-07-23'
 
 ## Đối lập trong dự án
 > RAG tra-cứu-lại **mỗi query**; pattern **[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]** (dự án dùng) biên dịch kiến thức **một lần** rồi giữ cập nhật. Xem [[Bản đồ — Quản lý tri thức]].
+
+## Liên quan
+- [[Query Decomposition (RAG)]]
+- [[IRCoT (Iterative Retrieval with Chain-of-Thought)]]

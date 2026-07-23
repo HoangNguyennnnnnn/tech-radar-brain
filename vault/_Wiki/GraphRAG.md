@@ -17,7 +17,7 @@ tags:
 - domain/knowledge-graph
 - type/concept
 type: concept
-updated: '2026-07-12'
+updated: '2026-07-23'
 ---
 
 # GraphRAG
@@ -76,3 +76,16 @@ Chuỗi tiến hoá: [[Retrieval Augmented Generation]] → [[Modular RAG]] → 
 ## Nguồn gốc
 - Paper gốc: <https://alphaxiv.org/abs/2506.05690>
 - Paper gốc: <https://alphaxiv.org/abs/2502.01113>
+
+## Liên quan
+- [[Query Decomposition (RAG)]]
+- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Knowledge Integration (AI)]]
+- [[HotpotQA (Benchmark)]]
+- [[2WikiMultiHopQA (Benchmark)]]
+- [[IRCoT (Iterative Retrieval with Chain-of-Thought)]]
+- [[Multi-hop Question Answering (QA)]]
+- [[Hippocampus (HippoRAG)]]
+- [[Retrieval Encoders]]
+- [[Open Information Extraction (OpenIE)]]
+- [[Personalized PageRank (PPR)]]

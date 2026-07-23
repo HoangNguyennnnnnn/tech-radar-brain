@@ -933,3 +933,174 @@ orphan=9 broken=0 stale=0
 
 ## [2026-07-23] lint | 115 trang
 orphan=9 broken=0 stale=0
+
+## [2026-07-23] evolve | WiCER (Wiki-memory Compile, Evaluate, Refine)
+→ nối Wiki Compiler, Wiki Compiler Implementations (Insight), Learning Layers (LLM Wiki)
+
+## [2026-07-23] evolve | Compilation Gap
+→ nối Wiki Compiler, Wiki Compiler Implementations (Insight), Wiki Compiler App (zhangpelf)
+
+## [2026-07-23] evolve | Full-context KV cache inference
+→ nối KV Cache Sharing and Disaggregation, Wiki Compiler, LLM Wiki App (lucasastorian)
+
+## [2026-07-23] evolve | Cache-Augmented Generation (CAG)
+→ nối KV Cache Optimization, KV Cache Sharing and Disaggregation, Nén mô hình ngôn ngữ lớn
+
+## [2026-07-23] evolve | Attention Dilution
+→ nối Nén mô hình ngôn ngữ lớn, LLM Serving, Information Loss (Compilation)
+
+## [2026-07-23] evolve | Information Loss (Compilation)
+→ nối Wiki Compiler Implementations (Insight), Wiki Compiler, Wiki Compiler App (zhangpelf)
+
+## [2026-07-23] evolve | RepLiQA
+→ nối Structured Knowledge Compilation, Retrieval Augmented Generation
+
+## [2026-07-23] evolve | LLM-as-Judge Evaluation
+→ nối LLM Serving, Retrieval Augmented Generation, Nén mô hình ngôn ngữ lớn
+
+## [2026-07-23] evolve | Lost in the Middle Problem
+→ nối KV Cache Optimization, KV Cache Sharing and Disaggregation, Compilation Gap
+
+## [2026-07-23] evolve | KV Cache
+→ nối Kiến trúc Transformer, Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA), Knowledge base
+
+## [2026-07-23] evolve | KV Cache Optimization
+→ nối Nén mô hình ngôn ngữ lớn, Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA), WiCER (Wiki-memory Compile, Evaluate, Refine)
+
+## [2026-07-23] evolve | KV Cache Sharing and Disaggregation
+→ nối Nén mô hình ngôn ngữ lớn, Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA), WiCER (Wiki-memory Compile, Evaluate, Refine)
+
+## [2026-07-23] evolve | Structured Knowledge Compilation
+→ nối Compilation Gap, Wiki Compiler, KV Cache Optimization
+
+## [2026-07-23] evolve | Sentence-BERT
+→ nối Thuật toán — Embeddings (EmbeddingGemma), Structured Knowledge Compilation, Kiến trúc Transformer
+
+## [2026-07-23] ingest | 2026-07-23_260507068_WiCER
+→ 17 trang: [[WiCER (Wiki-memory Compile, Evaluate, Refine)]], [[Compilation Gap]], [[Full-context KV cache inference]], [[CEGAR (Counterexample-Guided Abstraction Refinement)]], [[Cache-Augmented Generation (CAG)]], [[Attention Dilution]], [[Information Loss (Compilation)]], [[Fact Pinning]], [[RepLiQA]], [[LLM-as-Judge Evaluation]], [[Lost in the Middle Problem]], [[KV Cache]], [[KV Cache Optimization]], [[KV Cache Sharing and Disaggregation]], [[Structured Knowledge Compilation]], [[Policygenius (Corpus)]], [[Sentence-BERT]]
+
+## [2026-07-23] update | Modular RAG
+→ merged (2 nguồn)
+
+## [2026-07-23] evolve | Modular RAG
+→ nối Corrective RAG, Structured Knowledge Compilation, Cache-Augmented Generation (CAG)
+
+## [2026-07-23] evolve | Adaptive Classification (MRL)
+→ nối Adaptive Retrieval (MRL)
+
+## [2026-07-23] evolve | Adaptive Retrieval (MRL)
+→ nối Retrieval Augmented Generation, Modular RAG
+
+## [2026-07-23] ingest | 2026-07-23_220513147_Matryoshka
+→ 6 trang: [[Matryoshka Representation Learning (MRL)]], [[Modular RAG]], [[Adaptive Deployment (MRL)]], [[Adaptive Classification (MRL)]], [[Adaptive Retrieval (MRL)]], [[Coarse-to-fine representations]]
+
+## [2026-07-23] update | Tool — Error Book (tự sửa lỗi)
+→ merged (1 nguồn)
+
+## [2026-07-23] evolve | Chain-of-Verification (CoVe)
+→ nối Cache-Augmented Generation (CAG)
+
+## [2026-07-23] evolve | Hallucination (LLM)
+→ nối Attention Dilution, LLM Serving, Lost in the Middle Problem
+
+## [2026-07-23] evolve | Training-time correction (LLM)
+→ nối LM vs LM, Self-verification (LLM), LLM Serving
+
+## [2026-07-23] evolve | Generation-time correction (LLM)
+→ nối LLM Serving, Nén mô hình ngôn ngữ lớn, Retrieval Augmented Generation
+
+## [2026-07-23] evolve | Augmentation (LLM)
+→ nối Self-verification (LLM), LM vs LM, LLM Serving
+
+## [2026-07-23] evolve | LM vs LM
+→ nối Self-verification (LLM), LLM-as-Judge Evaluation, LLM Serving
+
+## [2026-07-23] evolve | Chain-of-Thought
+→ nối LLM Serving, LM vs LM, Generation-time correction (LLM)
+
+## [2026-07-23] evolve | Self-verification (LLM)
+→ nối LLM Serving, LLM-as-Judge Evaluation, Nén mô hình ngôn ngữ lớn
+
+## [2026-07-23] ingest | 2026-07-23_230911495_ChainOfVerification
+→ 9 trang: [[Chain-of-Verification (CoVe)]], [[Hallucination (LLM)]], [[Tool — Error Book (tự sửa lỗi)]], [[Training-time correction (LLM)]], [[Generation-time correction (LLM)]], [[Augmentation (LLM)]], [[LM vs LM]], [[Chain-of-Thought]], [[Self-verification (LLM)]]
+
+## [2026-07-23] update | Thuật toán — Graph Boost (PPR)
+→ merged (1 nguồn)
+
+## [2026-07-23] evolve | Thuật toán — Graph Boost (PPR)
+→ nối Thuật toán — Prune Generic Links
+
+## [2026-07-23] evolve | Hippocampal Memory Indexing Theory
+→ nối A-MEM (Agentic Memory), Mem0, Forgetting curve
+
+## [2026-07-23] evolve | Personalized PageRank (PPR)
+→ nối GraphRAG, Open Information Extraction (OpenIE), 2WikiMultiHopQA (Benchmark)
+
+## [2026-07-23] evolve | Open Information Extraction (OpenIE)
+→ nối Retrieval Encoders, GraphRAG, Named entity recognition
+
+## [2026-07-23] evolve | Retrieval Encoders
+→ nối Hippocampus (HippoRAG), Retrieval Augmented Generation, GraphRAG
+
+## [2026-07-23] evolve | Neocortex (HippoRAG)
+→ nối A-MEM (Agentic Memory), Retrieval Augmented Generation, Mem0
+
+## [2026-07-23] evolve | Hippocampus (HippoRAG)
+→ nối GraphRAG, Knowledge base, Mem0
+
+## [2026-07-23] evolve | Pattern Separation (Memory)
+→ nối Pattern Completion (Memory), Mem0, Forgetting curve
+
+## [2026-07-23] evolve | Pattern Completion (Memory)
+→ nối Neocortex (HippoRAG), Mem0, A-MEM (Agentic Memory)
+
+## [2026-07-23] evolve | Multi-hop Question Answering (QA)
+→ nối GraphRAG, Cache-Augmented Generation (CAG), Multimodal AI
+
+## [2026-07-23] evolve | IRCoT (Iterative Retrieval with Chain-of-Thought)
+→ nối Bản đồ — Các biến thể RAG SOTA, GraphRAG, Knowledge Integration (AI)
+
+## [2026-07-23] evolve | MuSiQue (Benchmark)
+→ nối RepLiQA
+
+## [2026-07-23] evolve | 2WikiMultiHopQA (Benchmark)
+→ nối GraphRAG, RepLiQA, Wiki Compiler
+
+## [2026-07-23] evolve | HotpotQA (Benchmark)
+→ nối RepLiQA, GraphRAG
+
+## [2026-07-23] evolve | Long-Term Memory (AI)
+→ nối Mem0, A-MEM (Agentic Memory), Multimodal AI
+
+## [2026-07-23] evolve | Knowledge Integration (AI)
+→ nối GraphRAG, Multimodal AI, Structured Knowledge Compilation
+
+## [2026-07-23] ingest | 2026-07-23_240514831_HippoRAG
+→ 17 trang: [[Thuật toán — Graph Boost (PPR)]], [[Hippocampal Memory Indexing Theory]], [[Personalized PageRank (PPR)]], [[Open Information Extraction (OpenIE)]], [[Retrieval Encoders]], [[Neocortex (HippoRAG)]], [[Hippocampus (HippoRAG)]], [[Parahippocampal Regions (HippoRAG)]], [[Pattern Separation (Memory)]], [[Pattern Completion (Memory)]], [[Multi-hop Question Answering (QA)]], [[IRCoT (Iterative Retrieval with Chain-of-Thought)]], [[MuSiQue (Benchmark)]], [[2WikiMultiHopQA (Benchmark)]], [[HotpotQA (Benchmark)]], [[Long-Term Memory (AI)]], [[Knowledge Integration (AI)]]
+
+## [2026-07-23] evolve | Query Decomposition for RAG- Balancing Exploration-Exploitation
+→ nối Modular RAG, GraphRAG, Agentic RAG
+
+## [2026-07-23] evolve | Query Decomposition (RAG)
+→ nối GraphRAG, Modular RAG, Bản đồ — Các biến thể RAG SOTA
+
+## [2026-07-23] evolve | Multi-Armed Bandit (MAB)
+→ nối Thuật toán — Multi-hop & Bandit
+
+## [2026-07-23] evolve | Thompson Sampling
+→ nối Thuật toán — Multi-hop & Bandit
+
+## [2026-07-23] ingest | 2026-07-23_251018633_QueryDecomp-Bandit
+→ 5 trang: [[Query Decomposition for RAG- Balancing Exploration-Exploitation]], [[Query Decomposition (RAG)]], [[Exploitation-Exploration Dilemma]], [[Multi-Armed Bandit (MAB)]], [[Thompson Sampling]]
+
+## [2026-07-23] lint | 170 trang
+orphan=7 broken=32 stale=0
+
+## [2026-07-23] lint | 170 trang
+orphan=7 broken=32 stale=0
+
+## [2026-07-23] lint | 170 trang
+orphan=7 broken=0 stale=0
+
+## [2026-07-23] lint | 170 trang
+orphan=7 broken=0 stale=0

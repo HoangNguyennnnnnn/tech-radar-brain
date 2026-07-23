@@ -8,7 +8,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-20'
+updated: '2026-07-23'
 ---
 
 # Wiki Compiler
@@ -30,3 +30,11 @@ Cộng đồng đã phát triển nhiều công cụ Compiler chuyên biệt:
 
 ## Ưu điểm so với RAG
 Giống như mã nguồn đã được biên dịch thành file thực thi chạy rất nhanh, kiến thức đã được LLM "biên dịch" thành Wiki sẽ giúp việc tìm kiếm bằng [[Semantic Search]] hoặc trích xuất biểu đồ [[Knowledge Graph]] trở nên chính xác, ít tốn kém token và cung cấp bức tranh toàn cảnh (bird's-eye view) rõ ràng hơn hẳn.
+
+## Liên quan
+- [[2WikiMultiHopQA (Benchmark)]]
+- [[Structured Knowledge Compilation]]
+- [[Information Loss (Compilation)]]
+- [[Full-context KV cache inference]]
+- [[Compilation Gap]]
+- [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]

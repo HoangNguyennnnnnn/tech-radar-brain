@@ -25,3 +25,6 @@ Trong kiến trúc Second Brain, Lớp Học tập hoạt động bằng cách s
    Thay vì để người dùng tự do tra cứu, hệ thống sẽ chủ động gửi một vài câu đố (quizzes) hoặc flashcard qua giao diện chat mỗi ngày. [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] [[Spaced repetition]] (như Anki) sẽ đo lường xem bạn nhớ câu nào, quên câu nào để quyết định tần suất xuất hiện lại của chúng trong tương lai.
 
 Bằng cách này, hệ thống không chỉ "giữ" kiến thức hộ bạn, mà còn ép bạn phải "tiêu hóa" kiến thức đó một cách khoa học nhất.
+
+## Liên quan
+- [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]

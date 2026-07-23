@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-12'
+updated: '2026-07-23'
 ---
 
 # Agentic RAG
@@ -31,6 +31,7 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây th
 - arXiv 2501.09136 (334 likes trên alphaXiv)
 
 ## Liên quan
+- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
 - [[AI Hermes (Nous Research)]]
 - [[AutoGPT]]
 - [[Hermes Agent]]

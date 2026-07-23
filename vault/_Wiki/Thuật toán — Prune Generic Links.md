@@ -8,7 +8,7 @@ tags:
 - type/concept
 - project/algorithms
 type: concept
-updated: 2026-07-22
+updated: '2026-07-23'
 ---
 
 # Thuật toán — Prune Generic Links
@@ -34,4 +34,5 @@ sb radar prune-links --min-df 4 --apply
 ```
 
 ## Liên quan
+- [[Thuật toán — Graph Boost (PPR)]]
 - [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]] · [[Thuật toán — Cascade Auto-Wikilink & df-filter]]

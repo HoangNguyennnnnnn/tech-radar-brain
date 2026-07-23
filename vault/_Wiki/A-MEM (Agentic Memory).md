@@ -12,7 +12,7 @@ summary: Hệ thống bộ nhớ tự quản cho LLM agent, tổ chức ký ức
 tags:
 - type/concept
 type: concept
-updated: '2026-06-21'
+updated: '2026-07-23'
 ---
 
 # A-MEM (Agentic Memory)
@@ -32,3 +32,9 @@ updated: '2026-06-21'
 note Zettelkasten ↔ trang wiki nối bằng wikilink; "cập nhật ngược note cũ" ↔ `evolve_neighbors`
 + `merge_page`/`supersede_claim`. So với [[Mem0]] (thiên extract→update fact), A-MEM thiên
 **tổ chức mạng + tiến hoá liên kết**.
+
+## Liên quan
+- [[Long-Term Memory (AI)]]
+- [[Pattern Completion (Memory)]]
+- [[Neocortex (HippoRAG)]]
+- [[Hippocampal Memory Indexing Theory]]

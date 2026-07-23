@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-20'
+updated: '2026-07-23'
 ---
 
 # Wiki Compiler App (zhangpelf)
@@ -20,3 +20,7 @@ updated: '2026-06-20'
 - **Cơ chế Weaver (Map-Reduce):** Không biên dịch ngẫu nhiên, hệ thống sử dụng quy trình Map-Reduce để thực hiện các bài đánh giá học thuật chéo giữa các văn bản cụ thể. Mọi câu văn sinh ra đều bị ép buộc phải có trích dẫn cấp độ câu (LSC - sentence-level citation).
 - **[[Nightly Dreaming (LLM Wiki)|Nightly Dreaming]]:** Một chức năng vô cùng thú vị mô phỏng giấc ngủ của con người. Vào ban đêm, Agent tự động chạy lệnh `/wiki-dream` để tìm kiếm sự kết nối giữa các mảng kiến thức tưởng chừng không liên quan (weak-tie discovery) và tự động sinh ra các trang "Insight" mới.
 - **Idempotent Sync (Biên dịch lũy đẳng):** Hệ thống có bộ đệm băm (Hash engine) để chỉ xử lý các file bị thay đổi, giúp quá trình biên dịch lại không bị nhân đôi dữ liệu.
+
+## Liên quan
+- [[Information Loss (Compilation)]]
+- [[Compilation Gap]]

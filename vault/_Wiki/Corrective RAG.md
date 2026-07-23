@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-12'
+updated: '2026-07-23'
 ---
 
 # Corrective RAG (CRAG)
@@ -25,3 +25,6 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 
 ## Nguồn gốc
 - Paper gốc: <https://alphaxiv.org/abs/2501.09136>
+
+## Liên quan
+- [[Modular RAG]]

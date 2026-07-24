@@ -1717,3 +1717,6 @@ orphan=13 broken=0 stale=0
 
 ## [2026-07-24] evolve | Radar — Công nghệ Độc đáo và Giáo dục
 → nối Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở, Radar — Giải pháp AI chuyên biệt và Ứng dụng (chi tiết), Radar — Ứng dụng AI thực tế & Công cụ sáng tạo (chi tiết)
+
+## [2026-07-24] link | 23 link / 17 trang
+→ cascade T0/T1 · 24 gray

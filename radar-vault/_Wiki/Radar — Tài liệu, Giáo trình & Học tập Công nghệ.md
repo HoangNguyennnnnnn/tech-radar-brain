@@ -28,7 +28,7 @@ updated: '2026-07-23'
 - DevOps Exercises tổng hợp hơn 2600 câu hỏi và bài tập thực hành chuẩn bị cho các buổi phỏng vấn DevOps và SRE.
 - HN Hall of Fame giúp người dùng duyệt qua hơn 3100 liên kết huyền thoại và các bài viết kinh điển nhất lịch sử Hacker News.
 - Expo tiếp tục là framework mã nguồn mở hàng đầu để phát triển ứng dụng native đa nền tảng (Android, iOS, Web) bằng React.
-- LikeC4 giới thiệu ngôn ngữ mô hình hóa kiến trúc phần mềm dưới dạng mã nguồn (Architecture-as-code) để tự động tạo sơ đồ trực quan.
+- LikeC4 giới thiệu ngôn ngữ mô hình hóa [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|kiến trúc phần mềm]] dưới dạng mã nguồn (Architecture-as-code) để tự động tạo sơ đồ trực quan.
 
 ## Chi tiết
 

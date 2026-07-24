@@ -36,7 +36,7 @@ Model không xuất thẳng "vector câu" ở lớp cuối. Phải đi qua:
 1. **Mean-pool:** trung bình các vector token → 1 vector câu thô.
 2. **2 lớp Dense Matryoshka:** biến đổi tuyến tính đã được "nướng" (baked) để vector 768 chiều có tính chất
    Matryoshka (§4).
-3. **Normalize:** chuẩn hoá về độ dài 1 → cosine = tích vô hướng (nhanh).
+3. **Normalize:** chuẩn hoá về độ dài 1 → [[Cosine similarity|cosine]] = tích vô hướng (nhanh).
 
 > **Bẫy kỹ thuật (dự án đã tránh):** chạy qua thư viện `fastembed` sẽ lấy nhầm `last_hidden_state` (lớp ẩn cuối),
 > KHÔNG phải `sentence_embedding` đã qua 3 bước trên. Nên dự án chạy **thẳng `onnxruntime`** để lấy đúng

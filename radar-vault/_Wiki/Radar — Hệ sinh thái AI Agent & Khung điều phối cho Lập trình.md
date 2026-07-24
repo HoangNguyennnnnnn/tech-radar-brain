@@ -26,7 +26,7 @@ updated: '2026-07-24'
 - Sự bùng nổ của các "harness" (khung điều phối) tối ưu cho AI Agent lập trình như [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình|jcode]], Orca, và Pi.
 - Các giải pháp giảm thiểu tiêu thụ token LLM từ 60-90% như rtk (CLI proxy) và code-review-graph (bản đồ cấu trúc code).
 - Sự xuất hiện của các kỹ năng (skills) chuyên biệt như book-to-skill (chuyển PDF sách kỹ thuật thành kỹ năng cho Claude Code) và i-have-adhd (tối ưu hóa đầu ra ngắn gọn).
-- Các tài liệu hướng dẫn thực tế như claude-howto giúp lập trình viên làm chủ Claude Code nhanh chóng.
+- Các tài liệu hướng dẫn thực tế như claude-howto giúp lập trình viên làm chủ [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình|Claude Code]] nhanh chóng.
 
 ## Chi tiết
 
@@ -47,6 +47,7 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_1jehuangjcode|1jehuang/jcode]] · [link](https://github.com/1jehuang/jcode)
 
 ## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
 - [[Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t]]
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]]

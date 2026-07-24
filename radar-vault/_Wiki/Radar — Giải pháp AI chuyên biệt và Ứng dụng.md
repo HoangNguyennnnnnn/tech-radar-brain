@@ -1,0 +1,43 @@
+---
+aliases:
+- AI Giáo dục
+- AI SEO
+- AI Giao dịch
+- AI Database
+source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-07-24'
+---
+
+# Giải pháp AI chuyên biệt và Ứng dụng
+
+> 📄 Thông tin · 4 nguồn · 🗓 🆕 Mới 2026-07-24
+
+## Điểm chính
+
+- AI đang được tích hợp vào các lĩnh vực chuyên biệt để tạo ra các giải pháp độc đáo.
+- **OpenMAIC** cung cấp trải nghiệm học tập tương tác đa tác nhân, hỗ trợ xuất video và chỉnh sửa nội dung bằng AI.
+- **OpenSEO** là một công cụ SEO mã nguồn mở, tích hợp AI Agent để tự động hóa các quy trình SEO.
+- **dbx** là một client cơ sở dữ liệu đa năng với trợ lý AI tích hợp, giúp tạo truy vấn SQL và tương tác với dữ liệu.
+- **VeighNa** (vnpy) là một framework giao dịch định lượng dựa trên Python, bổ sung module AI-Powered để phát triển chiến lược học máy đa yếu tố.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Giải pháp AI chuyên biệt và Ứng dụng (chi tiết)|Giải pháp AI chuyên biệt và Ứng dụng — chi tiết]]
+
+## Nguồn (4)
+- [[2026-07-24_radar_THU-MAICOpenMAIC|THU-MAIC/OpenMAIC]] · [link](https://github.com/THU-MAIC/OpenMAIC)
+- [[2026-07-24_radar_every-appopen-seo|every-app/open-seo]] · [link](https://github.com/every-app/open-seo)
+- [[2026-07-24_radar_t8y2dbx|t8y2/dbx]] · [link](https://github.com/t8y2/dbx)
+- [[2026-07-24_radar_vnpyvnpy|vnpy/vnpy]] · [link](https://github.com/vnpy/vnpy)
+
+## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
+- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)]]

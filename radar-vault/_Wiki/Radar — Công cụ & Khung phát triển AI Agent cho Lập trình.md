@@ -49,6 +49,7 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_1jehuangjcode|1jehuang/jcode]] · [link](https://github.com/1jehuang/jcode)
 
 ## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình (chi tiết)]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

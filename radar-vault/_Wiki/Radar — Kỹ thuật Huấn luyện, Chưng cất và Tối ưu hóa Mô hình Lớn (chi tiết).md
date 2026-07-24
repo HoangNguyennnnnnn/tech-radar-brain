@@ -58,7 +58,7 @@ Các [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh M�
 
 - **Sách lý thuyết học sâu:** Cuốn sách "From Approximation to Emergence: A Theory of Deep Learning" phát triển một hệ thống lý thuyết thống nhất, tập trung vào chứng minh toán học cho học sâu hiện đại, đi từ nền tảng cổ điển (xấp xỉ, tối ưu hóa, tổng quát hóa) đến các cơ chế đương đại (quá tham số hóa, mô hình tạo sinh, transformer, học trong ngữ cảnh, luật mở rộng quy mô, sự trỗi dậy - emergence).
 
-- **Hướng dẫn chạy LLM cục bộ:** Hướng dẫn của jamesob về việc tự chạy các LLM SOTA cục bộ. Chi phí dao động từ 2.000 USD (chạy được Qwen và STT tốt) đến 40.000 USD (chạy được mô hình gần tương đương Claude Opus). Cấu hình phần cứng đề xuất gồm CPU EPYC thế hệ trước + RAM DDR4 cũ (5,6k USD), 4 card đồ họa RTX PRO 6000 (384GB VRAM), bộ chuyển mạch PCIe từ c-payne.com để các GPU giao tiếp peer-to-peer, chạy trong các container Docker.
+- **Hướng dẫn chạy [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|LLM cục bộ]]:** Hướng dẫn của jamesob về việc tự chạy các LLM SOTA cục bộ. Chi phí dao động từ 2.000 USD (chạy được Qwen và STT tốt) đến 40.000 USD (chạy được mô hình gần tương đương Claude Opus). Cấu hình phần cứng đề xuất gồm CPU EPYC thế hệ trước + RAM DDR4 cũ (5,6k USD), 4 card đồ họa RTX PRO 6000 (384GB VRAM), bộ chuyển mạch PCIe từ c-payne.com để các GPU giao tiếp peer-to-peer, chạy trong các container Docker.
 
 ## Nguồn (21)
 - [[2026-07-04_radar_Jamesobs_guide_to_running_SOTA|Jamesob's guide to running SOTA LLMs locally]] · [link](https://github.com/jamesob/local-llm) · 📅 Fri, 03 Jul 2026 15:03:43 +0000

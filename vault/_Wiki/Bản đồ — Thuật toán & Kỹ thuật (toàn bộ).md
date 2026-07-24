@@ -29,7 +29,7 @@ updated: 2026-07-22
 | **Title-match bonus** | +0.20·(tỷ lệ từ query có trong tiêu đề) → tìm đúng "trang tên nó" | `search()` | tự động |
 | **Recency prior** | +0.10·recency (decay nửa đời 180 ngày) → trang mới nhỉnh, KHÔNG lấn relevance | `search()` | tự động |
 | **[[Thuật toán — Graph Boost (PPR)|Graph boost]] ([[Thuật toán — Graph Boost (PPR)|PPR]])** | +0.15·[[Thuật toán — Graph Boost (PPR)|Personalized PageRank]] trên đồ thị wikilink từ seed top-8 (kiểu [[Thuật toán — Graph Boost (PPR)|HippoRAG]]-2): trang được các hit đầu TRỎ tới nổi lên. Trí nhớ liên tưởng | `search(graph_boost=)` | mặc định bật |
-| **[[Thuật toán — Reranker (Cross-Encoder)|Cross-encoder]] Reranker** | Re-score cửa sổ top-20 bằng CE MiniLM query↔trang. Hotpot 81→91 hit@1. Opt-in (CPU +2–4s, thiên tiếng Anh) | `search` | `SB_RERANKER=1` |
+| **[[Thuật toán — Reranker (Cross-Encoder)|Cross-encoder]] [[Thuật toán — Reranker (Cross-Encoder)|Reranker]]** | Re-score cửa sổ top-20 bằng CE MiniLM query↔trang. Hotpot 81→91 hit@1. Opt-in (CPU +2–4s, thiên tiếng Anh) | `search` | `SB_RERANKER=1` |
 | **RRF fusion** | Reciprocal Rank Fusion: gộp bảng xếp hạng bằng `Σ 1/(k+rank)`. Arm so sánh trong bench | `eval.py` | `sb eval bench` |
 | **Index-first query** | Đọc `index.md` (summary) tìm trang TRƯỚC, rồi hybrid → gộp; `full_body` nhét thân trang cho LLM | `query_context()` | `sb wiki query` |
 | **Stopword-filter tokenizer** | Lọc stopword Việt+Anh + tách bigram CJK (tiếng Nhật) → query tiếng Việt/Nhật chính xác | `_tok()` | tự động |
@@ -45,8 +45,8 @@ updated: 2026-07-22
 
 | Thuật toán | Bản chất | File/hàm | Cách dùng |
 |---|---|---|---|
-| **[[Thuật toán — Embeddings (EmbeddingGemma)|EmbeddingGemma]]-300M int8** (mặc định) | Chạy THẲNG onnxruntime (không qua fastembed): tokenize → last_hidden → **mean-pool → 2 Dense Matryoshka → normalize** = `sentence_embedding`. Cache model GHIM repo (`.fastembed_cache/`, KHÔNG %TEMP%) | `_gemma()` | tự động |
-| **Matryoshka-256** | Cắt vector 768→256 chiều gần như không mất chất → nhẹ 3× | `_gemma()` | tự động |
+| **[[Thuật toán — Embeddings (EmbeddingGemma)|EmbeddingGemma]]-300M int8** (mặc định) | Chạy THẲNG onnxruntime (không qua fastembed): tokenize → last_hidden → **mean-pool → 2 Dense [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]] → normalize** = `sentence_embedding`. Cache model GHIM repo (`.fastembed_cache/`, KHÔNG %TEMP%) | `_gemma()` | tự động |
+| **[[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]]-256** | Cắt vector 768→256 chiều gần như không mất chất → nhẹ 3× | `_gemma()` | tự động |
 | **embed_cached** | Cache đĩa theo key gồm **tên model** → đổi model tự re-embed, không lẫn vector khác chiều | `embed_cached()` | tự động |
 | **mpnet / Qwen3** (opt-in) | mpnet đa ngữ (nhanh ~20%, chất kém hơn) · Qwen3-0.6B (đa-hop EN mạnh, CPU 3.5× chậm) | routing | `SB_EMBEDDING_MODEL=...` |
 
@@ -101,7 +101,7 @@ updated: 2026-07-22
 |---|---|---|---|
 | **is_sensitive_note** | Quét NỘI DUNG secret (precision-first) → note nhạy cảm không lên cloud LLM | `_has_secret_content` | tự động |
 | **PII số thẻ** ⭐MỚI | Luhn checksum + tiền-tố (4/5x/3x/6011…) + hình-dạng → bắt số thẻ, 0 oan (DOI/mảng số không dính) | `_has_card_number` | tự động |
-| **Path-traversal guard** | Chặn ghi ra ngoài vault (`../../`); web app resolve trong `_Wiki` | `reflect_to_brain`, `vault.readPage` | tự động |
+| **Path-[[Thuật toán — Multi-hop & Bandit|traversal]] guard** | Chặn ghi ra ngoài vault (`../../`); web app resolve trong `_Wiki` | `reflect_to_brain`, `vault.readPage` | tự động |
 
 ## 9. Nightly / Automation
 

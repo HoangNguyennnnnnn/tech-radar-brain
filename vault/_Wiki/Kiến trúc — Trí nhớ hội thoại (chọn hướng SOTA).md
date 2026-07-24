@@ -51,7 +51,7 @@ Cửa sổ trượt cứng ("chỉ giữ N tin cuối") là cách **yếu nhất
    bền** (`summarize_dialogue`, SOTA *recursive summarization* arXiv 2308.15022). Chạy **async** (model
    rẻ, output ngắn) sau mỗi lượt → không chặn UI. **Token bounded mà KHÔNG quên.**
 3. **Tầng 3 — Vault = trí nhớ dài hạn xuyên phiên**: câu trả lời giá trị → lưu vào wiki
-   (`save_learning`/`ingest`) → phiên sau **truy hồi lại như mọi kiến thức** (đúng tinh thần LLM-Wiki:
+   (`save_learning`/`ingest`) → phiên sau **truy hồi lại như mọi kiến thức** (đúng tinh thần [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]:
    biên dịch 1 lần, tra lại mãi — ≈ MemoRAG global-memory-guided RAG). Không cần vector-DB log chat riêng.
 
 Gửi lên LLM mỗi lượt = **[tóm tắt tầng 2] + [verbatim tầng 1] + [trang vault truy hồi]** — nhỏ, bounded.

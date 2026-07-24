@@ -1,0 +1,102 @@
+---
+type: rss-capture
+created: 2026-07-24
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://github.com/stablyai/orca
+---
+
+# stablyai/orca
+
+> Nguồn: https://github.com/stablyai/orca
+
+Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop, mobile and VPS. 
+ Orca 
+ 
+ 中文 · 日本語 · 한국어 · Español · Français · Português 
+ The AI Orchestrator for 100x builders. 
+ Run Codex, ClaudeCode, OpenCode or Pi side-by-side — each in its own worktree, tracked in one place. 
+ Download Orca 
+ 
+ Features 
+ Mobile Companion 
+ Monitor and steer your agents from your phone — get notified when an agent finishes and send follow-ups from anywhere. 
+ iOS App Store · TestFlight · Android APK 0.0.32 · Docs → 
+ 
+ Parallel Worktrees 
+ Fan one prompt across five agents, each in its own isolated git worktree — compare the results and merge the winner. 
+ Docs → 
+ 
+ Terminal Splits 
+ Ghostty-class terminals with WebGL rendering, infinite splits, and scrollback that survives restarts. 
+ Docs → 
+ 
+ Design Mode 
+ Click any UI element in a real Chromium window to send its HTML, CSS, and a cropped screenshot straight into your agent's prompt. 
+ Docs → 
+ 
+ GitHub & Linear, Native 
+ Browse PRs, issues, and project boards in-app — open a worktree from any task and review without a context switch. 
+ Docs → 
+ 
+ SSH Worktrees 
+ Run agents on a beefy remote box with full file editing, git, and terminals — auto-reconnect and port forwarding included. 
+ Docs → 
+ 
+ Annotate AI Diffs 
+ Drop comments on any diff line and ship them back to the agent — review, edit, and commit without leaving Orca. 
+ Docs → 
+ 
+ Drag Files to Agents 
+ VS Code's editor with autosave everywhere — drag files or images straight into an agent prompt. 
+ Docs → 
+ 
+ Orca CLI 
+ Agents drive Orca too — script every workflow with orca worktree create , snapshot , click , and fill . 
+ Docs → 
+ 
+ Also in the box: 
+ Quick open — Search across worktrees, files, agents, commands, and repo context without leaving your flow. 
+ Account switcher & usage tracking — See Claude and Codex usage and rate-limit resets, and hot-swap accounts without re-logging in. 
+ Rich repo previews — Preview Markdown, images, PDFs, and repo docs in the workspace. 
+ Computer Use — Let agents operate desktop apps and visible UI when a workflow needs real interaction. 
+ Notifications and unread state — Know when an agent finishes or needs attention, then mark threads unread to come back later. 
+ And many, many more — we ship daily, so this list is perpetually behind. The changelog is the real feature list. 
+ Supported Agents 
+ Works with any CLI agent — if it runs in a terminal, it runs in Orca. 
+ Claude Code Codex Grok Cursor GitHub Copilot OpenCode MiMo Code Amp OpenClaude Antigravity Pi oh-my-pi Hermes Agent Devin Goose Auggie Autohand Code Charm Cline Codebuff Command Code Continue Droid Kilocode Kimi Kiro Mistral Vibe Qwen Code Rovo Dev + any CLI agent 
+ Install 
+ Desktop — macOS, Windows, Linux 
+ Download from onOrca.dev 
+ Or grab a build directly: macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds 
+ Running orca serve on a headless Linux server? See the headless Linux server guide . 
+ Or via a package manager: 
+ # macOS (Homebrew)
+brew install --cask stablyai/orca/orca
+
+# Arch Linux (AUR) — or stably-orca-git to build from source
+yay -S stably-orca-bin Mobile Companion — iOS, Android 
+ Pair with your desktop app to monitor and steer your agents from your phone. 
+ iOS: Download on the App Store or join TestFlight 
+ Android: Download APK 0.0.32 
+ Community & Support 
+ Discord: Join the community on Discord . 
+ 
+ Twitter / X: Follow @orca_build for updates and announcements. 
+ 
+ WeChat: All other groups are full, now we're on group 5. 
+ 
+ Feedback & Ideas: We ship fast. Missing something? Request a new feature . 
+ 
+ Privacy: See the privacy & telemetry docs for what anonymous usage data Orca collects and how to opt out. 
+ 
+ Show Support: Star this repo to follow along with our daily ships. 
+ 
+ Developing 
+ Want to contribute or run locally? See our CONTRIBUTING.md guide. 
+ 
+ Signed Builds 
+ Windows code signing sponored/provided by SignPath.io , certificate by SignPath Foundation . 
+ License 
+ Orca is free and open source under the MIT License .

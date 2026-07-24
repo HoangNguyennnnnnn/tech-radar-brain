@@ -115,7 +115,7 @@ thụt lùi** khi bật (80.0% = 80.0%) → thêm tín hiệu mà không hại; 
     *   Thuật toán [[Personalized PageRank (PPR)]] được chạy trên [[Knowledge Graph|KG]], sử dụng các query nodes làm "hạt giống" (seeds), để khám phá các đường dẫn trong [[Knowledge Graph|KG]] và xác định các biểu đồ con (subgraphs) liên quan. Quá trình này thực hiện suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] (multi-hop reasoning) trong một bước truy xuất duy nhất, mô phỏng [[Pattern Completion (Memory)]].
 
 **Ưu điểm và Hiệu suất:**
-*   **Hiệu quả vượt trội:** [[HippoRAG]] thực hiện truy xuất đa bước (multi-hop retrieval) trong một bước duy nhất, nhanh hơn 6-13 lần và rẻ hơn 10-20 lần so với các phương pháp truy xuất lặp lại như [[IRCoT (Iterative Retrieval with Chain-of-Thought)]].
+*   **Hiệu quả vượt trội:** [[HippoRAG]] thực hiện truy xuất [[Thuật toán — Multi-hop & Bandit|đa bước]] (multi-hop retrieval) trong một bước duy nhất, nhanh hơn 6-13 lần và rẻ hơn 10-20 lần so với các phương pháp truy xuất lặp lại như [[IRCoT (Iterative Retrieval with Chain-of-Thought)]].
 *   **Cải thiện hiệu suất:** Vượt trội hơn các phương pháp RAG hiện có tới 20% trên các benchmark [[Multi-hop Question Answering (QA)]] như [[MuSiQue (Benchmark)]] và [[2WikiMultiHopQA (Benchmark)]].
 *   **Khả năng tích hợp:** Có thể kết hợp với [[IRCoT (Iterative Retrieval with Chain-of-Thought)]] để mang lại những cải tiến đáng kể hơn nữa, thậm chí trên các dataset ít thách thức hơn như [[HotpotQA (Benchmark)]].
 *   **Giải quyết các kịch bản mới:** Có khả năng xử lý các loại kịch bản "path-finding multi-hop QA" mà các phương pháp hiện có không thể đạt được.

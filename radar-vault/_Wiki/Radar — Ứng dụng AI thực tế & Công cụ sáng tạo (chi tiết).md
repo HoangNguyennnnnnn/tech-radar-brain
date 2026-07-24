@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-07-24
+updated: '2026-07-24'
 ---
 
 # Ứng dụng AI thực tế & Công cụ sáng tạo — Chi tiết
@@ -25,3 +25,6 @@ updated: 2026-07-24
 - [[2026-07-23_radar_jamiepinevoicebox|jamiepine/voicebox]] · [link](https://github.com/jamiepine/voicebox)
 - [[2026-07-23_radar_dreamhunter2333cloudflare_temp|dreamhunter2333/cloudflare_temp_email]] · [link](https://github.com/dreamhunter2333/cloudflare_temp_email)
 - [[2026-07-23_radar_ZSeven-Wopenpencil|ZSeven-W/openpencil]] · [link](https://github.com/ZSeven-W/openpencil)
+
+## Liên quan
+- [[Radar — Công nghệ Độc đáo và Giáo dục]]

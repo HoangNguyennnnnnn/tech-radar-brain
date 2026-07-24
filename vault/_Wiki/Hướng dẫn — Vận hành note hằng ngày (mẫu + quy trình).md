@@ -50,7 +50,7 @@ updated: 2026-07-23
 > **Tạo ngay trên web** (không cần [[Obsidian (software)|Obsidian]]): bấm **＋ Tạo mới** ở **sidebar trái** (hoặc **＋ Thêm** ở
 > thanh trên) → chọn 1 trong 7 loại (*Ghi chú nhanh · Hôm nay · Ý tưởng · Việc · Họp · Học · Nghiên
 > cứu*) → note sinh từ mẫu (Daily → `Daily/YYYY-MM-DD.md`, còn lại → `Notes/…`, KHÔNG đè nhau), sửa +
-> **Lưu** ngay trong modal hoặc mở tiếp trong Obsidian. Cùng chỗ có **Thêm nguồn** (file/link). Web chỉ
+> **Lưu** ngay trong modal hoặc mở tiếp trong [[Obsidian (software)|Obsidian]]. Cùng chỗ có **Thêm nguồn** (file/link). Web chỉ
 > ghi trong `Daily/` + `Notes/` (không đụng `_Wiki`/`00_Inbox`).
 
 ## 3. Vòng đời: từ note thô → bộ não (biên dịch 1 lần, tra lại mãi)

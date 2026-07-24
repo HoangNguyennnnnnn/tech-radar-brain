@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Latent token
 
-Trong ngữ cảnh của [[Latent Context Language Models (LCLMs)]] và [[Nén soft-token]], [[latent token]] là các nhúng liên tục (continuous embeddings) đại diện cho các khối token đầu vào thô đã được nén. Chúng còn được gọi là "soft token".
+Trong ngữ cảnh của [[Latent Context Language Models (LCLMs)]] và [[Nén soft-token]], [[latent token]] là các nhúng liên tục (continuous [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]) đại diện cho các khối token đầu vào thô đã được nén. Chúng còn được gọi là "soft token".
 
 **Vai trò:**
 *   **Đại diện nén:** Các [[latent token]] đóng vai trò là một dạng đại diện cô đọng của ngữ cảnh đầu vào dài.

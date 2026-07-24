@@ -30,7 +30,7 @@ Ba tầng chống trùng:
 
 | Tình huống | Cơ chế | Hàm | Ngưỡng |
 |---|---|---|---|
-| Chủ đề **tái xuất** (cùng chuyện, tin mới) | Khớp về note CŨ (cosine) → **cập nhật** thay vì tạo trang mới | `_match_existing_topic()` | cosine ≥ **0.86** |
+| Chủ đề **tái xuất** (cùng chuyện, tin mới) | Khớp về note CŨ ([[Cosine similarity|cosine]]) → **cập nhật** thay vì tạo trang mới | `_match_existing_topic()` | [[Cosine similarity|cosine]] ≥ **0.86** |
 | 2 trang **đã lỡ tạo** trùng nghĩa | Phát hiện cặp trùng (dry-run) → đề xuất gộp | `topic_dupes()` | cosine ≥ **0.85** |
 | Gộp thật | Union Điểm chính + nguồn + chi tiết (cả 2 lớp) + **redirect wikilink** khắp vault + xoá bản trùng | `merge_topics()` | — |
 
@@ -80,7 +80,7 @@ Quy tắc 1 dòng: **khớp được chủ đề cũ → cập nhật CHÍNH nó
      Không bao giờ ghi đè mất fact.
 3. **Không khớp** → tạo chủ đề mới (2 lớp).
 
-→ Giống **Update Phase của Mem0** + **memory evolution của [[A-MEM (Agentic Memory)|A-MEM]]**, nhưng phần "có mất fact không" được
+→ Giống **Update Phase của [[Mem0]]** + **memory evolution của [[A-MEM (Agentic Memory)|A-MEM]]**, nhưng phần "có mất fact không" được
 chốt bằng guard độ-dài (WiCER-lite) thay vì tin LLM tuyệt đối. Nhánh cá nhân: `wiki_update` (bổ sung
 section có ngày, không đè) vs `wiki_save` (ADD) — bộ điều phối `resolve_action()` chọn giúp.
 

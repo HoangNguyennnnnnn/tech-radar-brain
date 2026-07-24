@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Encoder-decoder compressor
 
-[[Encoder-decoder compressor]] là một kiến trúc mô hình được sử dụng để ánh xạ một chuỗi token dài thành một chuỗi nhúng tiềm ẩn (latent embeddings) ngắn hơn, sau đó được tiêu thụ bởi một bộ giải mã. Đây là một phương pháp tiếp cận chính trong [[Nén ngữ cảnh end-to-end]].
+[[Encoder-decoder compressor]] là một kiến trúc mô hình được sử dụng để ánh xạ một chuỗi token dài thành một chuỗi nhúng tiềm ẩn (latent [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]) ngắn hơn, sau đó được tiêu thụ bởi một bộ giải mã. Đây là một phương pháp tiếp cận chính trong [[Nén ngữ cảnh end-to-end]].
 
 **Cơ chế:**
 *   **Encoder:** Nhận một chuỗi token đầu vào dài và xử lý nó để trích xuất thông tin cốt lõi.

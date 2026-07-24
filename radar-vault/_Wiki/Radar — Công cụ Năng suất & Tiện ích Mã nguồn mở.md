@@ -27,7 +27,7 @@ updated: '2026-07-24'
 - RuView biến tín hiệu sóng WiFi thông thường thành hệ thống giám sát không gian, theo dõi nhịp tim, nhịp thở và phát hiện té ngã mà không cần camera.
 - OmniGet là ứng dụng desktop đa nền tảng giúp tải xuống, sắp xếp và học tập từ các phương tiện truyền thông (hỗ trợ hơn 1800 trang web).
 - Kudu cung cấp trình dọn dẹp hệ thống và quét bảo mật mã nguồn mở, hoàn toàn miễn phí và không chứa quảng cáo hay telemetry cho Windows, macOS, Linux.
-- Openship là nền tảng triển khai tự lưu trữ (self-hosted deployment) tích hợp sẵn CI/CD giúp tự động phát hiện và đóng gói ứng dụng thành container.
+- Openship là nền tảng triển khai tự lưu trữ ([[Radar — Nền tảng và Công cụ Tự host (Self-hosted)|self-hosted]] deployment) tích hợp sẵn CI/CD giúp tự động phát hiện và đóng gói ứng dụng thành container.
 - [[Radar — Nền tảng cộng tác & Ứng dụng AI cho người dùng|Buzz]] tạo ra không gian làm việc chung giữa con người và AI Agent dựa trên giao thức Nostr relay.
 
 ## Chi tiết
@@ -50,6 +50,7 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_Show_HN_Bento_-_An_entire_Powe|Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)]] · [link](https://bento.page/slides/) · 📅 Wed, 22 Jul 2026 15:19:23 +0000
 
 ## Liên quan
+- [[Radar — Công nghệ Độc đáo và Giáo dục]]
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng]]
 - [[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo]]
 - [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng]]

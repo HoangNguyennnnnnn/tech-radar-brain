@@ -1,0 +1,44 @@
+---
+aliases:
+- LLM cục bộ
+- Rapid-MLX
+- RTK
+- OmniRoute
+- Apple Silicon
+source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-07-24'
+---
+
+# Tối ưu hóa và Hiệu suất LLM cục bộ
+
+> 📄 Thông tin · 4 nguồn · 🗓 🆕 Mới 2026-07-24
+
+## Điểm chính
+
+- Các công cụ mới giúp tối ưu hóa việc chạy và sử dụng các mô hình ngôn ngữ lớn (LLM) trên phần cứng cục bộ, đặc biệt là Apple Silicon.
+- **RTK** giảm đáng kể lượng token tiêu thụ bằng cách nén và lọc đầu ra lệnh shell trước khi đưa vào LLM.
+- **Rapid-MLX** cung cấp hiệu suất vượt trội cho LLM trên Apple Silicon, nhanh hơn Ollama và hỗ trợ gọi công cụ 100%.
+- **llmfit** giúp người dùng chọn mô hình LLM phù hợp nhất với cấu hình phần cứng của họ, bao gồm cả tính năng benchmark.
+- **OmniRoute** là một AI Gateway miễn phí, tổng hợp các gói miễn phí từ nhiều nhà cung cấp và áp dụng nén token để tiết kiệm chi phí.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ (chi tiết)|Tối ưu hóa và Hiệu suất LLM cục bộ — chi tiết]]
+
+## Nguồn (4)
+- [[2026-07-24_radar_rtk-airtk|rtk-ai/rtk]] · [link](https://github.com/rtk-ai/rtk)
+- [[2026-07-24_radar_AlexsJonesllmfit|AlexsJones/llmfit]] · [link](https://github.com/AlexsJones/llmfit)
+- [[2026-07-24_radar_raullenchaiRapid-MLX|raullenchai/Rapid-MLX]] · [link](https://github.com/raullenchai/Rapid-MLX)
+- [[2026-07-24_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
+
+## Liên quan
+- [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization (chi tiết)]]
+- [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]
+- [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ (chi tiết)]]

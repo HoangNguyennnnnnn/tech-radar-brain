@@ -18,7 +18,7 @@ Trong hệ thống này, [[AI Agent]] có khả năng "lướt qua" một ngữ 
 
 **Lợi ích:**
 *   **Hiệu quả:** Tăng cường đáng kể hiệu suất của mô hình trên các tác vụ "needle-in-the-haystack" đầy thách thức, nơi thông tin quan trọng bị ẩn trong một lượng lớn dữ liệu.
-*   **Quản lý ngữ cảnh:** Cung cấp một phương pháp hiệu quả để quản lý và truy cập thông tin trong các ngữ cảnh rất dài, đặc biệt hữu ích cho [[long-horizon agents]].
+*   **Quản lý ngữ cảnh:** Cung cấp một phương pháp hiệu quả để quản lý và truy cập thông tin trong các ngữ cảnh rất dài, đặc biệt hữu ích cho long-horizon agents.
 
 Hệ thống này tận dụng khả năng nén chất lượng cao và bảo toàn hiệu suất của LCLMs để mở rộng khả năng của [[AI Agent]] trong việc tương tác với và lý luận trên các ngữ cảnh phức tạp và rộng lớn.
 

@@ -17,7 +17,7 @@ updated: '2026-07-24'
 LongBench cung cấp một bộ các tác vụ đa dạng để kiểm tra khả năng của mô hình trong việc xử lý và lý luận trên các ngữ cảnh đầu vào dài.
 
 **Sử dụng trong LCLM:**
-[[Latent Context Language Models (LCLMs)]] đã được đánh giá trên [[LongBench (Benchmark)]] để chứng minh khả năng nén hiệu quả và duy trì độ chính xác cao của chúng trên các ngữ cảnh dài.
+[[Latent Context Language Models (LCLMs)]] đã được đánh giá trên [[LongBench (Benchmark)]] để chứng minh khả năng nén hiệu quả và duy trì độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] của chúng trên các ngữ cảnh dài.
 
 ## Liên quan
 - [[Kiến trúc tìm kiếm (Architecture Search)]]

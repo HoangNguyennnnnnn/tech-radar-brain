@@ -40,6 +40,7 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_DioxusLabsdioxus|DioxusLabs/dioxus]] · [link](https://github.com/DioxusLabs/dioxus)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ]]
 - [[Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở (chi tiết)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]

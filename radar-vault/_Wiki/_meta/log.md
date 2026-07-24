@@ -1696,3 +1696,24 @@ orphan=13 broken=0 stale=0
 
 ## [2026-07-24] link | 23 link / 20 trang
 → cascade T0/T1 · 18 gray
+
+## [2026-07-24] radar | 6 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-24] evolve | Radar — Nền tảng và Công cụ Phát triển AI Agent
+→ nối Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — Công cụ & Khung phát triển AI Agent cho Lập trình, Radar — Nghiên cứu & Khung phát triển AI Agent
+
+## [2026-07-24] evolve | Radar — Tối ưu hóa và Hiệu suất LLM cục bộ
+→ nối Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ (chi tiết), Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM, Radar — Tối ưu hóa Hiệu năng LLM & Tokenization (chi tiết)
+
+## [2026-07-24] evolve | Radar — Giải pháp AI chuyên biệt và Ứng dụng
+→ nối Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Nền tảng và Công cụ Phát triển AI Agent
+
+## [2026-07-24] evolve | Radar — Nền tảng và Công cụ Tự host (Self-hosted)
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất, Radar — Khung phát triển Web & Ứng dụng di động nguồn mở (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-24] evolve | Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ
+→ nối Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust, Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết), Radar — Khung phát triển Web & Ứng dụng di động nguồn mở
+
+## [2026-07-24] evolve | Radar — Công nghệ Độc đáo và Giáo dục
+→ nối Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở, Radar — Giải pháp AI chuyên biệt và Ứng dụng (chi tiết), Radar — Ứng dụng AI thực tế & Công cụ sáng tạo (chi tiết)

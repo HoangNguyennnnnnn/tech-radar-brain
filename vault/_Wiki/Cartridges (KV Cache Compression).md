@@ -19,7 +19,7 @@ Phương pháp này tạo ra một cache nén được tối ưu hóa cho một 
 **Hạn chế:**
 *   **Chi phí huấn luyện cao:** Việc chưng cất một cache chất lượng ICL (In-Context Learning) bằng [[Cartridges (KV Cache Compression)]] đòi hỏi chi phí huấn luyện đáng kể, ví dụ, khoảng 30 phút trên một node 8xH100 cho một mô hình 8B. Chi phí này phát sinh cho mỗi corpus, làm giảm tính khả thi khi áp dụng cho nhiều tập dữ liệu khác nhau.
 
-Nghiên cứu về [[Latent Context Language Models (LCLMs)]] đã chỉ ra rằng các phương pháp như Cartridges, mặc dù có tiềm năng, nhưng gặp phải rào cản về chi phí huấn luyện và khả năng mở rộng, đặc biệt khi so sánh với các giải pháp [[Nén soft-token]] được huấn luyện [[end-to-end context compression]] ở quy mô lớn.
+Nghiên cứu về [[Latent Context Language Models (LCLMs)]] đã chỉ ra rằng các phương pháp như Cartridges, mặc dù có tiềm năng, nhưng gặp phải rào cản về chi phí huấn luyện và khả năng mở rộng, đặc biệt khi so sánh với các giải pháp [[Nén soft-token]] được huấn luyện end-to-end context compression ở quy mô lớn.
 
 ## Liên quan
 - [[Amortized Compression]]

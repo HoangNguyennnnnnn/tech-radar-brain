@@ -45,13 +45,13 @@ title trùng (sau safe_title)   → "noop" nếu body mới ⊂ trang cũ; ngư�
 title gần trùng (difflib ≥ 0.9) → "update" trỏ trang đó (tránh tách đôi một khái niệm vì lệch chữ)
 còn lại                        → "add"
 ```
-- **`difflib ≥ 0.9`** bắt các biến thể tên ("[[GraphRAG]]" vs "Graph RAG") → gộp về một trang thay vì tạo trùng.
+- **`difflib ≥ 0.9`** bắt các biến thể tên ("[[GraphRAG]]" vs "[[GraphRAG|Graph RAG]]") → gộp về một trang thay vì tạo trùng.
 - **NOOP khi body ⊂ trang cũ:** re-ingest một nguồn không đổi sẽ không ghi gì → *idempotent* (bổ trợ cho ledger hash).
 
 ## 4. Tự nối láng giềng + lan toả (kiểu A-MEM)
 
 - **`evolve_neighbors` (Case 7):** sau khi ghi một trang, tìm các trang **giống nghĩa** ([[Cosine similarity|cosine]] cao) mà **chưa nối**
-  → tự thêm liên kết wikilink 2 chiều. Đồ thị tự **dày lên** theo thời gian — đúng tinh thần **[[A-MEM (Agentic Memory)|A-MEM]]** (agentic memory tiến
+  → tự thêm liên kết wikilink 2 chiều. Đồ thị tự **dày lên** theo thời gian — đúng tinh thần **[[A-MEM (Agentic Memory)|A-MEM]]** ([[A-MEM (Agentic Memory)|agentic memory]] tiến
   hoá kiểu Zettelkasten: ký ức mới tự tạo liên kết tới ký ức cũ liên quan).
 - **Lan toả (`pages_referencing`, Case 8):** đổi một trang → trả về **danh sách trang trỏ tới nó** (`review_neighbors`)
   để rà lại → "cập nhật một chỗ, nhắc kiểm các chỗ liên đới" (giống củng cố trí nhớ lan toả).
@@ -77,8 +77,8 @@ Case 2/5/6 **không bao giờ ghi đè mù**: MERGE luôn **giữ fact cũ** (ap
 
 ## 7. Nguồn (THẬT)
 
-- **Mem0** — hệ memory cho LLM agent với thao tác ADD/UPDATE/DELETE/NOOP (xem [[Mem0]]).
-- **A-MEM (Agentic Memory)** — ký ức tự tiến hoá + tự tạo liên kết kiểu Zettelkasten (xem [[A-MEM (Agentic Memory)]]).
+- **[[Mem0]]** — hệ memory cho LLM agent với thao tác ADD/UPDATE/DELETE/NOOP (xem [[Mem0]]).
+- **[[A-MEM (Agentic Memory)]]** — ký ức tự tiến hoá + tự tạo liên kết kiểu Zettelkasten (xem [[A-MEM (Agentic Memory)]]).
 - Liên hệ [[Forgetting curve]] / [[Spaced repetition]]: giữ-và-củng-cố thay vì ghi đè.
 
 ## 8. MCP tools liên quan

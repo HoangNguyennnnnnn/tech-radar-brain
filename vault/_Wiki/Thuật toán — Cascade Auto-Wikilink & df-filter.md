@@ -50,20 +50,20 @@ NẾU top1 ≥ 0.82 (TAU_AUTO) VÀ (top1 − top2) ≥ 0.03 (DELTA)  → LINK tr
 NGƯỢC LẠI NẾU top1 ≥ 0.60 (TAU_FLOOR)                       → GRAY (ghi link-review.md, chờ duyệt)
 NGƯỢC LẠI                                                   → BỎ (giữ chữ thường)
 ```
-- **`DELTA=0.03` (margin) vì sao cần:** điểm cosine hay dồn vào dải hẹp; hai ứng viên xấp xỉ nhau thì nối cái nào
+- **`DELTA=0.03` (margin) vì sao cần:** điểm [[Cosine similarity|cosine]] hay dồn vào dải hẹp; hai ứng viên xấp xỉ nhau thì nối cái nào
   cũng dễ sai → đòi **ứng viên số 1 bỏ xa số 2** mới dám tự nối.
 - **Gray, không spam:** ca ngờ ngợ (0.60–0.82) không tự nối cũng không vứt — ghi vào `link-review.md` để người xem.
 
 ## 4. Cổng ngữ nghĩa (gate) — bắt buộc cho radar
 
-Tuỳ chọn `--semantic` / dùng cho radar: **mọi link phải đạt cosine(ngữ cảnh ↔ trang) ≥ gate (≈0.50)** mới nối,
+Tuỳ chọn `--semantic` / dùng cho radar: **mọi link phải đạt [[Cosine similarity|cosine]](ngữ cảnh ↔ trang) ≥ gate (≈0.50)** mới nối,
 kể cả ca 1-ứng-viên. Chống alias đa nghĩa ('radar' → trang nào?). Offline/không chấm được → **không nối**.
 Ngưỡng 0.50 hiệu chỉnh trên 530 ứng viên thật (median 0.44, p75 0.52).
 
 ## 5. df-filter — van chống-tái-diễn ⭐ (có toán)
 
 **Vấn đề gốc:** trong radar, một trang TIN LẺ hay lấy từ khoá CHUNG ('[[AI Agent]]', '[[NVIDIA]]', 'An ninh mạng') làm
-`alias`. T0 thấy từ đó ở MỌI trang → nối hết về đúng trang tin lẻ đó → bấm "AI Agent" ra một tin lạc.
+`alias`. T0 thấy từ đó ở MỌI trang → nối hết về đúng trang tin lẻ đó → bấm "[[AI Agent]]" ra một tin lạc.
 
 **Fix (khi xây automaton):** bỏ alias nào **(không phải tiêu đề)** xuất hiện ở **> df_cap** thân trang.
 
@@ -72,9 +72,9 @@ df_cap = max(6, số_trang // 10)     ← alias xuất hiện ở > df_cap trang
 ```
 - **`df` = document frequency** = số trang chứa alias đó (như df của [[Thuật toán — BM25|BM25]], cùng trực giác
   "từ nhan nhản thì vô dụng để phân biệt").
-- **Tiêu đề LUÔN được giữ:** một trang tên "[[GraphRAG]]" thì mọi lần nhắc "GraphRAG" vẫn nối về nó → **vault cá nhân
+- **Tiêu đề LUÔN được giữ:** một trang tên "[[GraphRAG]]" thì mọi lần nhắc "[[GraphRAG]]" vẫn nối về nó → **vault cá nhân
   (nối bằng chính tên concept) 0 hồi quy**. Chỉ **alias-từ-khoá chung** bị loại.
-- **Ví dụ:** vault 100 trang → df_cap = max(6, 10) = 10. Alias "AI Agent" xuất hiện ở 40 trang (40 > 10) → **loại
+- **Ví dụ:** vault 100 trang → df_cap = max(6, 10) = 10. Alias "[[AI Agent]]" xuất hiện ở 40 trang (40 > 10) → **loại
   khỏi automaton** → không còn nối bừa. Alias "Retrieval-Augmented Generation" ở 3 trang (≤10) → **giữ**.
 
 Bổ trợ: `radar.backfill_aliases` có df-cap 2 mức (brand 25% / plain 8%) khi SUY alias từ tiêu đề; `prune_generic_links`

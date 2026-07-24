@@ -74,7 +74,7 @@ Cửa **Y**: đúng 0.60, trùng 0.10 → 0.60 − 0.025 = **0.575** → **chọ
 ## 4. Bài học tinh chỉnh (vượt bài gốc)
 
 Bài gốc phạt trùng kiểu **NHÂN** (`rel·(1−red)`). Trên wiki, hai trang liên quan (vd [[GraphRAG]] ↔ [[Knowledge Graph]])
-có cosine cao **nhưng CẢ HAI đều đúng** → phạt nhân quá mạnh làm **mất gold −25pp recall**. → đổi sang **phạt TRỪ
+có [[Cosine similarity|cosine]] cao **nhưng CẢ HAI đều đúng** → phạt nhân quá mạnh làm **mất gold −25pp recall**. → đổi sang **phạt TRỪ
 NHẸ** (hệ số `W=0.25`): relevance vẫn chiếm ưu thế, đa dạng chỉ *nudge*. Đây là điều chỉnh **có số hậu thuẫn**
 (`docs/eval/multihop-report.md`: bandit ≥ FIFO, độ trùng đọc thấp hơn 0.572 < 0.582).
 

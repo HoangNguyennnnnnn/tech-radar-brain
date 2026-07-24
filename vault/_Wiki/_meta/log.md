@@ -1387,3 +1387,15 @@ orphan=6 broken=10 stale=0
 
 ## [2026-07-24] ingest | 2026-07-23_260609659_LCLM-ContextCompression
 → 22 trang: [[Latent Context Language Models (LCLMs)]], [[Nén ngữ cảnh end-to-end]], [[Nén soft-token]], [[Nén hard-token]], [[Architecture Search (LCLM)]], [[Agentic System with Latent Context]], [[Encoder-decoder compressor]], [[Nén KV Cache]], [[Latent token]], [[RULER (Benchmark)]], [[LongBench (Benchmark)]], [[Long-Context Language Model Inference]], [[Pooling method (LCLM)]], [[Nén mô hình ngôn ngữ lớn]], [[Kiến trúc tìm kiếm (Architecture Search)]], [[KV Cache]], [[Qwen3-4B-Instruct-2507]], [[vLLM]], [[SGLang]], [[SnapKV]], [[Cartridges (KV Cache Compression)]], [[KVzip]] · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] link | 34 link / 21 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-24] link | 9 link / 7 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-24] lint | 220 trang
+orphan=6 broken=5 stale=0
+
+## [2026-07-24] fix-links | 4 trang
+gỡ 5 link gãy

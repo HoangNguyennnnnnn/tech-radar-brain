@@ -14,7 +14,7 @@ updated: '2026-07-24'
 [[KV Cache Sharing and Disaggregation]] là các hệ thống và kỹ thuật cho phép chia sẻ, kết hợp và phân phối [[KV Cache]] trên nhiều yêu cầu (requests) và máy móc (machines) để tối ưu hóa việc sử dụng tài nguyên và hiệu suất trong môi trường phục vụ [[Large Language Model]] ([[LLM Serving]]).
 
 **Mục tiêu:**
-Các kỹ thuật này nhằm mục đích cải thiện hiệu quả sử dụng bộ nhớ, giảm độ trễ và tăng thông lượng (throughput) cho các hệ thống phục vụ LLM, đặc biệt khi xử lý nhiều yêu cầu đồng thời hoặc các yêu cầu có ngữ cảnh tương tự.
+Các kỹ thuật này nhằm mục đích cải thiện hiệu quả sử dụng bộ nhớ, giảm độ trễ và tăng thông lượng (throughput) cho các hệ thống [[LLM Serving|phục vụ LLM]], đặc biệt khi xử lý nhiều yêu cầu đồng thời hoặc các yêu cầu có ngữ cảnh tương tự.
 
 **Các phương pháp nổi bật:**
 *   **RadixAttention (Zheng et al. [2024b]):** Cho phép tái sử dụng [[KV Cache]] nhận biết tiền tố (prefix-aware reuse), nghĩa là các yêu cầu có cùng tiền tố (ví dụ: cùng một prompt ban đầu) có thể chia sẻ phần [[KV Cache]] chung đã được tính toán.

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-24
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-07-24'
 ---
 
 # Tối ưu hóa LLM & Triển khai mô hình cục bộ — Chi tiết
@@ -22,3 +26,6 @@ source_count: 5
 - [[2026-07-23_radar_NVIDIAModel-Optimizer|NVIDIA/Model-Optimizer]] · [link](https://github.com/NVIDIA/Model-Optimizer)
 - [[2026-07-23_radar_AlexsJonesllmfit|AlexsJones/llmfit]] · [link](https://github.com/AlexsJones/llmfit)
 - [[2026-07-24_radar_Show_HN_Echo_Fable-level_resul|Show HN: Echo – Fable-level results at 1/3 the cost using open-weight models]] · [link](https://news.ycombinator.com/item?id=49026810) · 📅 Thu, 23 Jul 2026 19:26:01 +0000
+
+## Liên quan
+- [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]

@@ -14,7 +14,7 @@ updated: '2026-07-24'
 [[LCLM (Latent Context Language Models)]] là một họ các bộ nén (compressor) theo kiến trúc [[Encoder-decoder compressor]] được huấn luyện end-to-end ở quy mô lớn, nhằm giải quyết nút thắt cổ chai về bộ nhớ và độ trễ trong suy luận [[Large Language Model]] (LLM) với ngữ cảnh dài. LCLMs cải thiện đường Pareto frontier về hiệu suất tác vụ tổng quát, tốc độ nén và mức sử dụng bộ nhớ cao nhất.
 
 **Mục tiêu và Vấn đề giải quyết:**
-Các [[Large Language Model]] hiện đại thường gặp khó khăn khi xử lý ngữ cảnh dài do sự phát triển của [[KV Cache]], dẫn đến hạn chế về bộ nhớ và độ trễ. Các phương pháp [[Nén KV Cache]] hiện có thường làm giảm chất lượng mô hình hoặc yêu cầu thời gian và tài nguyên tính toán đáng kể, đồng thời không tương thích với các công cụ suy luận sản xuất hiện đại như vLLM hay SGLang. [[LCLM (Latent Context Language Models)]] được phát triển để khắc phục những hạn chế này.
+Các [[Large Language Model]] hiện đại thường gặp khó khăn khi xử lý ngữ cảnh dài do sự phát triển của [[KV Cache]], dẫn đến hạn chế về bộ nhớ và độ trễ. Các phương pháp [[Nén KV Cache]] hiện có thường làm giảm chất lượng mô hình hoặc yêu cầu thời gian và tài nguyên tính toán đáng kể, đồng thời không tương thích với các công cụ suy luận sản xuất hiện đại như [[vLLM]] hay [[SGLang]]. [[LCLM (Latent Context Language Models)]] được phát triển để khắc phục những hạn chế này.
 
 **Kiến trúc:**
 Một LCLM bao gồm:
@@ -49,8 +49,8 @@ Một LCLM bao gồm:
 *   [[Pooling method (LCLM)]]
 *   [[Adapter (LCLM)]]
 *   [[Qwen3-4B-Instruct-2507]]
-*   RULER (Benchmark)
-*   LongBench (Benchmark)
+*   [[RULER (Benchmark)]]
+*   [[LongBench (Benchmark)]]
 *   [[NVIDIA]] (H200)
 *   [[Hugging Face]]
 

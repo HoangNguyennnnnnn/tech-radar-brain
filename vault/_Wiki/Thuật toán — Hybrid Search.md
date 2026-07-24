@@ -65,20 +65,20 @@ x′ = (x − min) / (max − min)
 1. **Van 0-khớp-chữ:** trang có `bm25 = cosine = 0` (không trùng một chữ nào theo cả hai cách) bị **loại thẳng**.
    → title/recency/PPR **không được phép** tự kéo một trang lạc đề lên. Đây là chốt precision quan trọng nhất.
 2. **Loại trang chết:** bỏ trang `archived` / `superseded` (temporal hygiene) khỏi kết quả.
-3. **Không sập:** embedding lỗi/offline → cosine=0 hết → hybrid **rơi về [[Thuật toán — BM25|BM25]]-only**, vẫn trả kết quả.
+3. **Không sập:** embedding lỗi/offline → [[Cosine similarity|cosine]]=0 hết → hybrid **rơi về [[Thuật toán — BM25|BM25]]-only**, vẫn trả kết quả.
 
 ## 5. Ví dụ ghép điểm (trang "Kiến trúc Transformer", query "kiến trúc transformer là gì")
 
 | Tín hiệu | Thô → chuẩn hoá | ×trọng số | Góp |
 |---|---|---|---|
-| cosine | cao → 0.94 | ×0.5 | 0.47 |
-| bm25 | cao → 1.00 | ×0.5 | 0.50 |
+| [[Cosine similarity|cosine]] | cao → 0.94 | ×0.5 | 0.47 |
+| [[Thuật toán — BM25|bm25]] | cao → 1.00 | ×0.5 | 0.50 |
 | title_bonus | 2/2 từ khớp tiêu đề → 1.00 | ×0.20 | 0.20 |
 | recency | trang cũ 1 năm → 0.63 | ×0.10 | 0.06 |
 | PPR | được 1 trang "Bản đồ" trỏ tới → 0.8 | ×0.15 | 0.12 |
 | | | **Σ** | **≈ 1.35** |
 
-Một trang chỉ "hơi liên quan" (cosine 0.3, bm25 0.1, không trùng tên) sẽ ra ~0.2 → xếp dưới hẳn. Recency/PPR
+Một trang chỉ "hơi liên quan" (cosine 0.3, [[Thuật toán — BM25|bm25]] 0.1, không trùng tên) sẽ ra ~0.2 → xếp dưới hẳn. Recency/PPR
 của nó (dù có) không cứu nổi vì trọng số nhỏ.
 
 ## 6. Tính nhanh (35×)

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-24
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-07-24'
 ---
 
 # Khung phát triển Web & Ứng dụng di động nguồn mở — Chi tiết
@@ -21,3 +25,6 @@ source_count: 5
 - [[2026-07-23_radar_expoexpo|expo/expo]] · [link](https://github.com/expo/expo)
 - [[2026-07-23_radar_facebookastryx|facebook/astryx]] · [link](https://github.com/facebook/astryx)
 - [[2026-07-23_radar_DioxusLabsdioxus|DioxusLabs/dioxus]] · [link](https://github.com/DioxusLabs/dioxus)
+
+## Liên quan
+- [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)]]

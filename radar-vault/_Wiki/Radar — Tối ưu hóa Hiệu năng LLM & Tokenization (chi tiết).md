@@ -34,4 +34,5 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_Make_Long-Running_NVIDIA_Tenso|Make Long-Running NVIDIA TensorRT Engine Builds Observable and Cancelable in Python or C++]] · [link](https://developer.nvidia.com/blog/make-long-running-nvidia-tensorrt-engine-builds-observable-and-cancelable-in-python-or-c/) · 📅 2026-07-22T16:35:19Z
 
 ## Liên quan
+- [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ]]

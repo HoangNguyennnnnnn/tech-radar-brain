@@ -31,6 +31,20 @@ export async function POST(req: NextRequest) {
     }
   }
 
+  // Gỡ link gãy (0 LLM) → chạy trên vault đang xem; trả số trang + link đã gỡ.
+  if (action === "fix-links") {
+    const dir = vault === "radar" ? VAULTS.radar.dir : VAULTS.personal.dir;
+    try {
+      const r = await runBridge({ cmd: "fix_links", vault: dir, apply: true }, 120_000);
+      return NextResponse.json({
+        ok: !r.error, pages: r.pages ?? 0, unlinked: r.unlinked ?? 0,
+        targets: r.targets ?? [], error: r.error,
+      });
+    } catch (e) {
+      return NextResponse.json({ ok: false, error: (e as Error).message });
+    }
+  }
+
   // Nối lại (autolink) → de-orphan trang concept mới; chạy trên vault đang xem.
   if (action === "autolink") {
     const dir = vault === "radar" ? VAULTS.radar.dir : VAULTS.personal.dir;

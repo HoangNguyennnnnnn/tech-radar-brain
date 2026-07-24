@@ -17,6 +17,9 @@ const vi: Dict = {
   "side.resize": "Kéo để giãn/thu cột",
   "top.theme": "Giao diện sáng/tối",
   "model.auto": "Tự động", "model.title": "Chọn model AI (Claude cần khoá Anthropic; đổi ngôn ngữ → AI trả lời theo)",
+  "sync.title": "Đồng bộ: lưu (commit) + đẩy lên (push) — không cần terminal",
+  "sync.done": "✓ Đã lưu & đẩy lên", "sync.nochange": "✓ Không có gì mới để lưu",
+  "sync.conflict": "⚠️ Kéo về bị vướng — nhờ mình xử lý", "sync.fail": "⚠️ Đồng bộ lỗi",
   "home.desc": "Kho {kind} — {count} trang. Chọn trang bên trái, xem Đồ thị liên kết, hoặc Hỏi.",
   "home.kindPersonal": "kiến thức cá nhân", "home.kindRadar": "tin công nghệ (Radar)",
   "home.ask": "Hỏi bộ não", "home.graph": "Xem đồ thị", "home.add": "Thêm nguồn",
@@ -78,7 +81,7 @@ const vi: Dict = {
   "add.ingested": "✓ Đã tổng hợp vào wiki. Xem ở danh sách trang bên trái.",
   "nav.ingest": "Nạp wiki",
   "ingest.intro": "Mỗi nguồn thô trong Inbox → LLM tổng hợp thành 1 TRANG WIKI liên kết chéo. Nguồn thô GIỮ NGUYÊN (bất biến) trong 00_Inbox — nạp wiki chỉ TẠO THÊM trang, không xoá gì.",
-  "ingest.autoVerify": "Tự động kiểm chứng KHÔNG mất thông tin (WiCER: dò nguồn → ghim fact bị sót → biên dịch lại). Vì vậy nạp hơi chậm nhưng chắc.",
+  "ingest.autoVerify": "Nạp NHANH (~10–30 giây/nguồn). Nguồn thô GIỮ NGUYÊN trong Inbox nên không mất gì — thấy trang thiếu ý thì bấm 'Nạp lại'. (Muốn kỹ tối đa: chạy CLI sb wiki ingest --verify.)",
   "ingest.stats": "{done}/{n} đã nạp",
   "ingest.hideDone": "Ẩn đã nạp",
   "ingest.all": "Nạp tất cả ({n})",
@@ -115,6 +118,8 @@ const vi: Dict = {
   "status.staleList": "Trang cũ lâu chưa cập nhật:",
   "status.orphanHelp": "Mồ côi = chưa trang nào link TỚI nó. Cách sửa: bấm 'Nối lại' (tự gắn [[link]] mọi lần nhắc tên/alias), hoặc mở trang khác thêm [[Tên trang]] thủ công. Trang khái niệm rất mới thường mồ côi tới khi có nội dung nhắc tới — không sao.",
   "status.linkResult": "Đã nối {n} link.",
+  "status.fixLinks": "Sửa link gãy", "status.fixingLinks": "Đang sửa…",
+  "status.fixLinksResult": "Đã gỡ {n} link gãy (trỏ tới trang không tồn tại → chữ thường).",
 };
 
 const en: Dict = {
@@ -124,6 +129,9 @@ const en: Dict = {
   "side.search": "Search pages…", "side.pages": "{shown}/{total} pages", "side.empty": "No pages.",
   "top.toggleSide": "Toggle sidebar", "top.obsidian": "Open in Obsidian", "top.theme": "Light/dark theme", "side.notes": "Notes",
   "model.auto": "Auto", "model.title": "Pick the AI model (Claude needs an Anthropic key; switching language makes the AI answer in it)",
+  "sync.title": "Sync: commit + push — no terminal needed",
+  "sync.done": "✓ Committed & pushed", "sync.nochange": "✓ Nothing new to save",
+  "sync.conflict": "⚠️ Pull hit a conflict — ask me to resolve", "sync.fail": "⚠️ Sync failed",
   "side.resize": "Drag to resize",
   "home.desc": "Your {kind} vault — {count} pages. Pick a page on the left, explore the Graph, or Ask.",
   "home.kindPersonal": "personal knowledge", "home.kindRadar": "tech news (Radar)",
@@ -186,7 +194,7 @@ const en: Dict = {
   "add.ingested": "✓ Compiled into the wiki. See it in the page list on the left.",
   "nav.ingest": "Compile",
   "ingest.intro": "Each raw source in the Inbox → the LLM compiles it into a cross-linked WIKI PAGE. The raw source stays UNTOUCHED (immutable) in 00_Inbox — compiling only ADDS a page, deletes nothing.",
-  "ingest.autoVerify": "Auto no-information-loss check (WiCER: probe source → pin missed facts → recompile). Slightly slower but safe.",
+  "ingest.autoVerify": "FAST compile (~10–30s/source). The raw source stays UNTOUCHED in the Inbox, so nothing is lost — if a page misses something, click 'Recompile'. (For max thoroughness: CLI sb wiki ingest --verify.)",
   "ingest.stats": "{done}/{n} compiled",
   "ingest.hideDone": "Hide compiled",
   "ingest.all": "Compile all ({n})",
@@ -223,6 +231,8 @@ const en: Dict = {
   "status.staleList": "Stale pages (not updated in a while):",
   "status.orphanHelp": "Orphan = no page links TO it. Fix: click 'Re-link' (auto-adds [[links]] wherever the name/alias is mentioned), or open another page and add [[Title]] manually. Brand-new concept pages are usually orphans until something references them — that's fine.",
   "status.linkResult": "Added {n} links.",
+  "status.fixLinks": "Fix broken links", "status.fixingLinks": "Fixing…",
+  "status.fixLinksResult": "Removed {n} broken links (pointing to non-existent pages → plain text).",
 };
 
 const ja: Dict = {
@@ -232,6 +242,9 @@ const ja: Dict = {
   "side.search": "ページを検索…", "side.pages": "{shown}/{total} ページ", "side.empty": "ページがありません。",
   "top.toggleSide": "サイドバー切替", "top.obsidian": "Obsidianで開く", "top.theme": "ライト/ダークテーマ", "side.notes": "ノート",
   "model.auto": "自動", "model.title": "AIモデルを選択（ClaudeはAnthropicキーが必要／言語を切り替えるとAIもその言語で回答）",
+  "sync.title": "同期：コミット＋プッシュ（ターミナル不要）",
+  "sync.done": "✓ コミット＆プッシュ完了", "sync.nochange": "✓ 保存する変更はありません",
+  "sync.conflict": "⚠️ プルで競合 — 対応を依頼してください", "sync.fail": "⚠️ 同期に失敗",
   "side.resize": "ドラッグで幅調整",
   "home.desc": "{kind}の保管庫 — {count} ページ。左のページを選ぶか、グラフを見るか、質問してください。",
   "home.kindPersonal": "個人ナレッジ", "home.kindRadar": "技術ニュース（レーダー）",
@@ -294,7 +307,7 @@ const ja: Dict = {
   "add.ingested": "✓ Wikiに要約しました。左のページ一覧で確認できます。",
   "nav.ingest": "Wiki化",
   "ingest.intro": "受信箱の各生ソース → LLMが相互リンクされたWIKIページに要約します。生ソースは 00_Inbox にそのまま（不変）残ります — Wiki化はページを追加するだけで、何も削除しません。",
-  "ingest.autoVerify": "情報を失わない自動チェック（WiCER：ソースを調べ→漏れた事実をピン留め→再要約）。少し遅いですが確実です。",
+  "ingest.autoVerify": "高速要約（1ソース約10〜30秒）。生ソースは受信箱にそのまま残るので何も失われません — ページに漏れがあれば「再要約」を。（最大限の精度: CLI sb wiki ingest --verify）",
   "ingest.stats": "{done}/{n} 要約済み",
   "ingest.hideDone": "要約済みを隠す",
   "ingest.all": "すべて要約 ({n})",
@@ -331,6 +344,8 @@ const ja: Dict = {
   "status.staleList": "更新が古いページ:",
   "status.orphanHelp": "孤立 = そのページへのリンクが無い状態。修正: 「再リンク」を押す（名前/エイリアスの言及に自動で [[link]] を付与）か、他ページに [[タイトル]] を手動で追加。新規のコンセプトページは、参照されるまで孤立が普通です — 問題ありません。",
   "status.linkResult": "{n} 件のリンクを追加しました。",
+  "status.fixLinks": "リンク切れを修正", "status.fixingLinks": "修正中…",
+  "status.fixLinksResult": "リンク切れ {n} 件を解除しました（存在しないページ → 通常テキスト）。",
 };
 
 export const dicts: Record<Lang, Dict> = { vi, en, ja };

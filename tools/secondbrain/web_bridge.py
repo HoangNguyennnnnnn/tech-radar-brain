@@ -332,6 +332,11 @@ def handle(req: dict) -> dict[str, Any]:
         res = wikilink.run(vault, apply=True, review=False)
         return {"links": res.get("links", 0)}
 
+    if cmd == "fix_links":
+        # Gỡ link GÃY (trỏ trang không tồn tại) → chữ thường (0 LLM). apply mặc định True cho web.
+        r = wiki.unlink_broken_links(vault, apply=bool(req.get("apply", True)))
+        return {"pages": r["pages"], "unlinked": r["unlinked"], "targets": r["targets"][:30]}
+
     if cmd == "crawl":
         # Crawl tin + TRẢ VỀ danh sách item kèm link (user muốn 'đường dẫn tới chi tiết').
         from . import radar

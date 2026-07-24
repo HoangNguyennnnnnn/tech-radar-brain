@@ -16,6 +16,7 @@ export function StatusPanel({
   const [lint, setLint] = useState<any>(null);
   const [linting, setLinting] = useState(false);
   const [relinking, setRelinking] = useState(false);
+  const [fixing, setFixing] = useState(false);
   const [msg, setMsg] = useState("");
 
   useEffect(() => {
@@ -49,6 +50,20 @@ export function StatusPanel({
       setMsg("⚠️ " + (e.message || String(e)));
     } finally {
       setRelinking(false);
+    }
+  };
+
+  const fixLinks = async () => {
+    setFixing(true);
+    setMsg("");
+    try {
+      const r = await api.fixLinks(vault);
+      setMsg(r.error ? "⚠️ " + r.error : t("status.fixLinksResult", { n: r.unlinked ?? 0 }));
+      await runLint(); // cập nhật lại số link gãy
+    } catch (e: any) {
+      setMsg("⚠️ " + (e.message || String(e)));
+    } finally {
+      setFixing(false);
     }
   };
 
@@ -120,6 +135,17 @@ export function StatusPanel({
             t("status.autolink")
           )}
         </button>
+        {lint && lint.broken_links > 0 && (
+          <button className="btn" onClick={fixLinks} disabled={fixing || linting || relinking}>
+            {fixing ? (
+              <>
+                <span className="spinner" /> {t("status.fixingLinks")}
+              </>
+            ) : (
+              t("status.fixLinks")
+            )}
+          </button>
+        )}
       </div>
 
       {msg && <div className="notice ok" style={{ marginTop: 14 }}>{msg}</div>}

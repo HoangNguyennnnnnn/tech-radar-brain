@@ -764,6 +764,23 @@ def wiki_lint(
     wiki.log_event(vault, "lint", f"{rep.total_pages} trang", detail)
 
 
+@wiki_app.command("fix-links")
+def wiki_fix_links(
+    apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định dry-run)"),
+) -> None:
+    """Gỡ link GÃY (trỏ trang không tồn tại) → chữ thường (0 LLM). Root-cause 'vẫn bị link gãy'."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    r = wiki.unlink_broken_links(vault, apply=apply)
+    tag = "[green]ĐÃ SỬA[/]" if apply else "[yellow]DRY-RUN[/]"
+    console.print(f"{tag}: {r['unlinked']} link gãy / {r['pages']} trang")
+    for t in r["targets"][:20]:
+        console.print(f"  · [[{t}]]")
+    if not apply and r["unlinked"]:
+        console.print("[dim]→ thêm --apply để ghi[/]")
+
+
 @wiki_app.command("errorbook")
 def wiki_errorbook(
     fix: bool = typer.Option(False, "--fix", help="Layer-1 tự sửa (rebuild index) + đóng lỗi hết"),

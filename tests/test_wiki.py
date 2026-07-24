@@ -206,6 +206,29 @@ def test_apply_lang_vietnamese_is_noop():
         assert p == "giữ nguyên bằng TIẾNG VIỆT" and sys is None
 
 
+def test_unlink_broken_links_removes_dangling_keeps_valid(tmp_path):
+    # Vault 2 trang: A trỏ [[B]] (tồn tại, GIỮ) + [[Trang ma]] và [[Trang ma|nhãn]] (không có → GỠ).
+    wdir = wiki.wiki_dir(tmp_path)
+    wdir.mkdir(parents=True, exist_ok=True)
+    (wdir / "B.md").write_text(
+        "---\ntype: concept\nupdated: '2026-07-24'\n---\n# B\n\nnội dung B.", encoding="utf-8"
+    )
+    (wdir / "A.md").write_text(
+        "---\ntype: concept\nupdated: '2026-07-24'\n---\n# A\n\nXem [[B]], [[Trang ma]] và "
+        "[[Trang ma|cái này]].",
+        encoding="utf-8",
+    )
+    dry = wiki.unlink_broken_links(tmp_path, apply=False)
+    assert dry["unlinked"] >= 1 and "Trang ma" in dry["targets"]
+    assert (wdir / "A.md").read_text(encoding="utf-8").count("[[Trang ma")  # dry-run KHÔNG ghi
+
+    wiki.unlink_broken_links(tmp_path, apply=True)
+    body = (wdir / "A.md").read_text(encoding="utf-8")
+    assert "[[Trang ma]]" not in body and "[[Trang ma|" not in body  # dangling → gỡ
+    assert "Trang ma" in body and "cái này" in body                  # giữ chữ (nhãn)
+    assert "[[B]]" in body                                            # link hợp lệ GIỮ NGUYÊN
+
+
 def test_deprioritize_noise_pushes_meta_last():
     # Báo cáo phải dẫn bằng TOOLS/AI/công nghệ; cáo phó/sự kiện/tuyển dụng bị đẩy xuống cuối.
     pages = [

@@ -804,6 +804,52 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     return rep
 
 
+def unlink_broken_links(vault: str | Path, *, apply: bool = False) -> dict:
+    """Gỡ [[wikilink]] TRỎ TỚI trang KHÔNG tồn tại (dangling) → chữ thường (0 LLM).
+
+    Root-cause 'vẫn bị link gãy': ingest/LLM hay tạo [[Khái niệm tiếng Anh]] chưa có trang. Hàm này
+    dùng CHÍNH broken-list của ``lint`` (đã loại link nguồn raw + alias hợp lệ → an toàn, chỉ chạm
+    link thật sự gãy): [[t]] → t, [[t|nhãn]] → nhãn. Dry-run mặc định; ``apply`` mới ghi + reindex.
+    """
+    import frontmatter
+
+    rep = lint(vault)
+    per_page: dict[str, set[str]] = {}
+    for entry in rep.broken_links:                 # "Page → [[target]]"
+        page, sep, tgt = entry.partition(" → [[")
+        if not sep:
+            continue
+        per_page.setdefault(page.strip(), set()).add(tgt.rstrip("]").strip())
+
+    wdir = wiki_dir(vault)
+    changed_pages = 0
+    unlinked = 0
+    for page, targets in per_page.items():
+        fp = wdir / f"{page}.md"
+        if not fp.exists():
+            continue
+        post = frontmatter.load(fp)
+        body = new = post.content
+        for tgt in targets:
+            esc = re.escape(tgt)
+            new2 = re.sub(rf"\[\[{esc}\|([^\]]+)\]\]", r"\1", new)   # [[t|nhãn]] → nhãn
+            new2 = new2.replace(f"[[{tgt}]]", tgt)                    # [[t]] → t
+            if new2 != new:
+                unlinked += 1
+            new = new2
+        if new != body:
+            changed_pages += 1
+            if apply:
+                post.content = new
+                fp.write_text(frontmatter.dumps(post), encoding="utf-8")
+
+    if apply and changed_pages:
+        rebuild_index(vault)
+        log_event(vault, "fix-links", f"{changed_pages} trang", f"gỡ {unlinked} link gãy")
+    return {"pages": changed_pages, "unlinked": unlinked,
+            "targets": sorted({t for s in per_page.values() for t in s})}
+
+
 # ── Nightly Dreaming (SOTA: weak-tie discovery, 0 LLM) ────────────────────────
 
 def coverage_label(source_count: int | None) -> str:

@@ -37,9 +37,10 @@ Step "radar prune-links" { & $uv run --extra ai sb radar prune-links --apply }
 # --autolink: quét-nối toàn vault CHẬM nhiều phút — chạy đêm không ai chờ nên bật ở đây
 Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 10 --autolink }
 
-# 3) Dreaming trên vault cá nhân (weak-tie + nguồn quên)
+# 3) Dreaming trên vault cá nhân (weak-tie + nguồn quên) + DỌN link gãy (ingest hay đẻ dangling)
 $env:SB_VAULT_PATH = $vault
 Step "wiki dream"        { & $uv run --extra ai sb wiki dream }
+Step "wiki fix-links"    { & $uv run --extra ai sb wiki fix-links --apply }
 
 # 4) TỰ ĐỒNG BỘ GIT (opt-in): đặt SB_NIGHTLY_GIT=1 để job đêm tự commit+rebase+push nội dung
 # sinh ra → sáng ra máy khác chỉ việc `git pull` (fast-forward, KHÔNG conflict, nhờ .gitattributes

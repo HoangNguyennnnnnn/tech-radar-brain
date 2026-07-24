@@ -66,9 +66,10 @@ export const api = {
     const r = await fetch(`/api/upload`, { method: "POST", body: fd });
     return r.json();
   },
-  // verify=true → WiCER: dò nguồn, ghim fact bị sót, biên dịch lại → KHÔNG mất thông tin (chậm hơn).
-  // Panel "Nạp wiki" luôn bật verify (auto) để không mất thông tin khi đổi raw → wiki.
-  ingest: (vault: VaultKey, source: string, verify = true) =>
+  // Nạp NHANH (verify off): 1 lượt LLM → ~10–30s. verify=true (WiCER dò-ghim-biên-dịch-lại) tốn
+  // 2–4 lượt → trên free-tier Gemini (5 req/phút) bị rate-limit → "nạp mãi". Mặc định OFF cho nhanh;
+  // nguồn thô GIỮ NGUYÊN trong Inbox nên không mất gì — thiếu ý thì nạp lại. Muốn kỹ: CLI --verify.
+  ingest: (vault: VaultKey, source: string, verify = false) =>
     jpost(`/api/ingest`, { vault, source, verify }),
   // Nguồn thô trong 00_Inbox (+ cờ `ingested` = đã nạp chưa) → panel "Nạp wiki".
   inbox: (vault: VaultKey) =>
@@ -83,4 +84,14 @@ export const api = {
   graph: (vault: VaultKey) => jget(`/api/graph?vault=${vault}`),
   backlinks: (vault: VaultKey, title: string) =>
     jget(`/api/backlinks?vault=${vault}&title=${encodeURIComponent(title)}`),
+  // Commit + push từ web (add → commit → pull --rebase --autostash → push). Không cần terminal.
+  sync: () =>
+    jpost<{ ok?: boolean; committed?: boolean; pushed?: boolean; error?: string; detail?: string }>(
+      `/api/sync`, {},
+    ),
+  // Gỡ link GÃY (trỏ tới trang không tồn tại) → chữ thường (0 LLM).
+  fixLinks: (vault: VaultKey) =>
+    jpost<{ pages?: number; unlinked?: number; targets?: string[]; error?: string }>(
+      `/api/tools`, { action: "fix-links", vault },
+    ),
 };

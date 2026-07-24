@@ -17,6 +17,7 @@ import { QuickAdd } from "./ui/QuickAdd";
 import { PeekPanel } from "./ui/PeekPanel";
 import { RadarUpdate } from "./ui/RadarUpdate";
 import { IngestPanel } from "./ui/IngestPanel";
+import { SyncButton } from "./ui/SyncButton";
 import { MODELS } from "@/lib/models";
 
 type View = "home" | "note" | "graph" | "capture" | "ingest" | "tools" | "status";
@@ -351,6 +352,7 @@ export default function App() {
               </button>
             ))}
           </div>
+          <SyncButton />
           <a className="iconbtn" href={`obsidian://open?vault=${encodeURIComponent(obVault)}`} title={t("top.obsidian")}>
             <Icon.obsidian />
           </a>

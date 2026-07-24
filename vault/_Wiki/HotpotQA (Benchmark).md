@@ -10,7 +10,7 @@ updated: '2026-07-24'
 ---
 
 # HotpotQA (Benchmark)
-Type: Dataset / Multi-hop Question Answering Benchmark
+Type: Dataset / [[Thuật toán — Multi-hop & Bandit|Multi-hop]] Question Answering Benchmark
 Aliases: HotpotQA Dataset
 
 **HotpotQA (Benchmark)** là một tập dữ liệu phục vụ trả lời câu hỏi đa chặng đa dạng và có khả năng giải thích, được công bố vào năm 2018 (các trang 2369-2380). Tập dữ liệu bao gồm 9.221 phân đoạn văn bản và 82.157 nút duy nhất. Các mô hình kết hợp như ColBERTv2 cùng với [[IRCoT (Iterative Retrieval with Chain-of-Thought)]] và [[Hippocampus (HippoRAG)]] đạt hiệu suất ấn tượng trên HotpotQA với chỉ số R@2 là 67.9 và R@5 là 82.0.

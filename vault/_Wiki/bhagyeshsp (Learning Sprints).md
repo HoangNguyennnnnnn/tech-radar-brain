@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - Type: Workflow / Agent Learning Sprint
 - Aliases: `bhagyeshsp learning sprints`, `Progress.md tracking`
-- Summary: Các đợt chạy nước rút học tập 15-30 phút nơi AI agent cập nhật tệp progress.md và thiết lập mục tiêu cho phiên làm việc tiếp theo.
+- Summary: Các đợt chạy nước rút học tập 15-30 phút nơi [[AI Agent]] cập nhật tệp progress.md và thiết lập mục tiêu cho phiên làm việc tiếp theo.
 
 ## Liên quan
 - [[AutoGPT Platform]]

@@ -23,7 +23,7 @@ Trong bài báo gốc của Vaswani et al., tổng kích thước vector của m
 Chi phí tính toán của cơ chế attention tăng theo bậc toàn phương $\mathcal{O}(N^2)$ đối với độ dài chuỗi $N$. Để tăng tốc quá trình này, [[FlashAttention]] đã được phát minh bởi Tri Dao et al. vào năm 2022. Hơn nữa, việc lựa chọn kích thước head $64$, $128$ hoặc $256$ giúp các kỹ sư AI căn chỉnh hoàn hảo với các nhân Tensor Cores trên GPU — ví dụ như một nhóm $32$ luồng (warp) thực hiện đồng bộ (lockstep) cho phép một head $64$ chiều chia hết gọn gàng qua các warp.
 
 ### Các Biến Thể Attention Nâng Cao
-* **Grouped-Query Attention (GQA)**: Giúp giảm dung lượng [[KV Cache]] bằng cách nhóm nhiều query head chia sẻ chung một số lượng nhỏ key/value head.
+* **[[Grouped-Query Attention]] (GQA)**: Giúp giảm dung lượng [[KV Cache]] bằng cách nhóm nhiều query head chia sẻ chung một số lượng nhỏ key/value head.
 * **Rotary Positional Encoding (RoPE)**: Được đề xuất bởi Su et al. vào năm 2021 để khắc phục các giới hạn về vị trí. Kết hợp với các kỹ thuật [[RoPE Scaling]], mô hình vốn được huấn luyện trên chuỗi $4,000$ token có thể mở rộng khả năng đọc tới $128,000$ token.
 
 | Mô hình | Tổng Query Heads | Shared K/V Heads | Kỹ thuật áp dụng |

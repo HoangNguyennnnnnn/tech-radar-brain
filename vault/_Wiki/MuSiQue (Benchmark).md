@@ -41,7 +41,7 @@ Type: Bài viết blog / Technical Blog Post
 Summary: Bài viết blog kỹ thuật mang tựa đề "How Long Does That Response Take… For Real?" xuất bản tháng 5 năm 2026.
 
 
-> **Type**: Tập dữ liệu đánh giá Vấn đáp Đa chặng (Multi-hop QA Dataset)  
+> **Type**: Tập dữ liệu đánh giá Vấn đáp Đa chặng ([[Thuật toán — Multi-hop & Bandit|Multi-hop]] QA Dataset)  
 > **Summary**: Tập dữ liệu benchmark phức tạp gồm hàng nghìn đoạn văn bản và câu hỏi đa chặng được tổng hợp qua việc kết hợp các câu hỏi đơn chặng.  
 > **Aliases**: MuSiQue dataset, MuSiQue.
 

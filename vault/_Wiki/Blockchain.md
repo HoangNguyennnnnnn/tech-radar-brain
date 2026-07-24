@@ -31,11 +31,11 @@ updated: '2026-07-24'
 
 ## Mật mã học cơ bản
 - **Public Key & Private Key**: Cặp khóa bất đối xứng dùng để ký và xác minh giao dịch
-- **Seed Phrase** (12/24 từ): Chuỗi từ khôi phục ví, phải bảo mật tuyệt đối
+- **[[Seed Phrase]]** (12/24 từ): Chuỗi từ khôi phục ví, phải bảo mật tuyệt đối
 
 ## Kiến trúc phân lớp
-- **Layer 1 (L1)**: Blockchain nền tảng (ví dụ: Ethereum, Bitcoin)
-- **Layer 2 (L2)**: Giải pháp mở rộng chạy trên L1 (ví dụ: Arbitrum, Optimism, Base)
+- **[[Layer 1]] (L1)**: Blockchain nền tảng (ví dụ: Ethereum, Bitcoin)
+- **[[Layer 2]] (L2)**: Giải pháp mở rộng chạy trên L1 (ví dụ: Arbitrum, Optimism, Base)
 
 ## Xem thêm
 - [[Cryptocurrency]]

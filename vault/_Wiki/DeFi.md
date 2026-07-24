@@ -42,10 +42,10 @@ updated: '2026-07-24'
 
 
 type: Concept
-summary: Tài chính phi tập trung dựa trên blockchain.
+summary: Tài chính phi tập trung dựa trên [[Blockchain]].
 
 DeFi (Tài chính phi tập trung) là một hệ sinh thái các ứng dụng tài chính được xây dựng trên [[Blockchain]], loại bỏ sự phụ thuộc vào các trung gian tài chính truyền thống. Các thành phần chính của DeFi bao gồm:
-* **Sàn giao dịch phi tập trung (DEX):** Cho phép giao dịch tài sản tiền mã hóa trực tiếp giữa người dùng. Uniswap là một ví dụ nổi bật.
+* **Sàn giao dịch phi tập trung (DEX):** Cho phép giao dịch tài sản [[Cryptocurrency|tiền mã hóa]] trực tiếp giữa người dùng. Uniswap là một ví dụ nổi bật.
 * **Cho vay (Lending):** Cho phép người dùng cho vay hoặc vay tài sản tiền mã hóa. Aave là một nền tảng Lending phổ biến.
 * **Stablecoin:** Các loại tiền mã hóa có giá trị ổn định, thường neo theo tiền pháp định. USDT, USDC, và DAI là các ví dụ về Stablecoin.
 

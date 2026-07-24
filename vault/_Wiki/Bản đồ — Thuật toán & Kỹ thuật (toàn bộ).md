@@ -38,7 +38,7 @@ updated: 2026-07-22
 
 | Thuật toán | Bản chất | File/hàm | Cách dùng |
 |---|---|---|---|
-| **Compositional multi-hop** | search → read full trang → ĐI THEO wikilink RA → kiểm "đủ chưa" (sufficiency) → replan. Tmax=15, patience=3. Browse-first (câu mở) vs search-first (có thực thể) | `answer_multihop()`, `wiki_read()` | `sb wiki ask --multihop` |
+| **Compositional [[Thuật toán — Multi-hop & Bandit|multi-hop]]** | search → read full trang → ĐI THEO wikilink RA → kiểm "đủ chưa" (sufficiency) → replan. Tmax=15, patience=3. Browse-first (câu mở) vs search-first (có thực thể) | `answer_multihop()`, `wiki_read()` | `sb wiki ask --multihop` |
 | **[[Thuật toán — Multi-hop & Bandit|Bandit frontier]]** | Chọn trang kế tiếp theo `relevance·(1−trùng)+UCB` (khám phá) thay FIFO → tiêu budget khôn hơn, giảm đọc trùng (arXiv 2510.18633) | `answer_multihop` | tự động khi `--multihop` |
 
 ## 3. Embedding — `embeddings.py`

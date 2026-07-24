@@ -13,7 +13,7 @@ updated: '2026-07-24'
 # Schema CLAUDE
 
 Type: concept
-Aliases: [CLAUDE.md Schema, Tệp cấu hình LLM Wiki]
+Aliases: [[[CLAUDE]].md Schema, Tệp cấu hình LLM Wiki]
 Summary: Tệp quy tắc chuẩn hóa định hình hành vi của LLM agent, quy định cấu trúc trang, YAML frontmatter và quy trình xử lý.
 
 **Schema CLAUDE.md** là thành phần quan trọng nhất giúp chuyển đổi một LLM thông thường thành một trợ lý quản lý tri thức có kỷ luật trong [[LLM Wiki Pattern by Andrej Karpathy]]. File này định nghĩa rõ:

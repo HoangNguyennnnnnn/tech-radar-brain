@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # HyDE (RAG)
 
-- Type: Hierarchical Multi-Agent Multimodal RAG
+- Type: Hierarchical Multi-Agent [[Multimodal RAG]]
 - Aliases: HM-RAG
 
 ## Tổng quan

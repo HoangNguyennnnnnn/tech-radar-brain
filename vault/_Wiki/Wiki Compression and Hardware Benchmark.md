@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # Wiki Compression and Hardware Benchmark
 
 - Type: Hardware & Compression Performance
-- Summary: Đánh giá hiệu suất nén wiki (light, moderate, aggressive) và các cấu hình phần cứng như Apple M4 Pro, NVIDIA RTX 4090 và AWS Inferentia2.
+- Summary: Đánh giá hiệu suất nén wiki (light, moderate, aggressive) và các cấu hình phần cứng như Apple M4 Pro, [[NVIDIA]] RTX 4090 và AWS Inferentia2.
 - Aliases: Wiki Compression, Hardware Benchmark, Apple M4 Pro, NVIDIA RTX 4090
 
 ## Liên quan

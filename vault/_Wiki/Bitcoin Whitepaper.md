@@ -13,9 +13,9 @@ updated: '2026-07-24'
 # Bitcoin Whitepaper
 
 type: Document
-summary: Tài liệu giới thiệu về Bitcoin và công nghệ blockchain.
+summary: Tài liệu giới thiệu về Bitcoin và công nghệ [[Blockchain]].
 
-Bitcoin Whitepaper được xuất bản vào năm 2008, giới thiệu về [[Blockchain]] và [[Cryptocurrency]]. Tài liệu này đã đặt nền móng cho sự phát triển của tiền mã hóa và các ứng dụng phi tập trung.
+Bitcoin Whitepaper được xuất bản vào năm 2008, giới thiệu về [[Blockchain]] và [[Cryptocurrency]]. Tài liệu này đã đặt nền móng cho sự phát triển của [[Cryptocurrency|tiền mã hóa]] và các ứng dụng phi tập trung.
 
 ## Liên quan
 - [[Lộ trình học tập Crypto & Blockchain]]

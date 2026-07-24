@@ -60,7 +60,7 @@ Kiến trúc này biến tri thức cá nhân hoặc đội ngũ từ trạng th
 
 Kiến trúc ba lớp LLM Wiki là cấu trúc nền tảng của khuôn mẫu [[LLM Wiki Pattern by Andrej Karpathy]], được thiết kế để quản lý và tổ chức tri thức một cách có hệ thống. Kiến trúc này bao gồm ba lớp riêng biệt nhưng có mối liên hệ chặt chẽ với nhau:
 1.  **[[Raw sources|Nguồn thô]]**: Lớp chứa các tài liệu gốc, không thay đổi.
-2.  **[[Wiki layer (LLM Wiki)|Lớp wiki]]**: Lớp chứa các tệp markdown được tạo bởi [[Large Language Model|LLM]], là trung tâm của cơ sở tri thức.
+2.  **[[Wiki layer (LLM Wiki)|Lớp wiki]]**: Lớp chứa các tệp markdown được tạo bởi [[Large Language Model|LLM]], là trung tâm của [[Knowledge base|cơ sở tri thức]].
 3.  **[[Schema (LLM Wiki)|Schema]]**: Lớp cấu hình định nghĩa cấu trúc và quy trình làm việc cho [[Large Language Model|LLM]].
 
 Sự phân tách thành ba lớp này giúp đảm bảo tính toàn vẹn của dữ liệu gốc, cung cấp một không gian linh hoạt cho [[Large Language Model|LLM]] để tổng hợp và trình bày tri thức, đồng thời thiết lập các quy tắc rõ ràng cho hoạt động của hệ thống.

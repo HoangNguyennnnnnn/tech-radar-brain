@@ -17,7 +17,7 @@ updated: '2026-07-24'
 - **Summary**: Hướng dẫn chi tiết do Dylan Boudro biên soạn dựa trên bài đăng viral của Andrej Karpathy vào tháng 4 năm 2026 về việc sử dụng LLM để xây dựng [[Personal Knowledge Management|hệ thống tri thức cá nhân]].
 
 ## Bối cảnh và Tác động
-Vào tháng 4 năm 2026, Andrej Karpathy đã đăng bài trên X về việc tận dụng các [[Large Language Model|LLM]] để xây dựng cơ sở tri thức cá nhân. Bài đăng này nhanh chóng đạt hiện tượng mạng với hơn 16 triệu lượt xem, tiếp theo là một GitHub Gist thu hút hơn 5.000 sao chỉ trong vài ngày. Theo quan sát thực tế từ Karpathy's wiki, một [[Wiki Index|wiki]] tập trung vào một chủ đề nghiên cứu đơn lẻ có thể phát triển quy mô lên tới khoảng 100 bài viết và 400.000 từ. Hướng dẫn xây dựng hệ thống này do Dylan Boudro chấp bút nhằm cụ thể hóa các bước triển khai kỹ thuật cho cộng đồng.
+Vào tháng 4 năm 2026, Andrej Karpathy đã đăng bài trên X về việc tận dụng các [[Large Language Model|LLM]] để xây dựng [[Knowledge base|cơ sở tri thức]] cá nhân. Bài đăng này nhanh chóng đạt hiện tượng mạng với hơn 16 triệu lượt xem, tiếp theo là một GitHub Gist thu hút hơn 5.000 sao chỉ trong vài ngày. Theo quan sát thực tế từ Karpathy's wiki, một [[Wiki Index|wiki]] tập trung vào một chủ đề nghiên cứu đơn lẻ có thể phát triển quy mô lên tới khoảng 100 bài viết và 400.000 từ. Hướng dẫn xây dựng hệ thống này do Dylan Boudro chấp bút nhằm cụ thể hóa các bước triển khai kỹ thuật cho cộng đồng.
 
 ## Cấu trúc Thư mục và Các Thành phần Cốt lõi
 [[LLM Wiki Pattern by Andrej Karpathy]] định nghĩa một cấu trúc thư mục rõ ràng và cố định nhằm tối ưu hóa khả năng tự động hóa của [[CLAUDE]]:
@@ -36,7 +36,7 @@ Mô hình [[LLM Wiki]] tự định vị như một giải pháp thay thế có 
 | :--- | :--- | :--- |
 | **Trạng thái lưu trữ** | Có trạng thái (Stateful markdown files) | Không có trạng thái / Truy xuất động |
 | **Quy mô tối ưu (Sweet spot)** | Dưới khoảng 100 - 200 tài liệu nguồn | Phù hợp với cơ sở dữ liệu lớn (hàng triệu doc) |
-| **Công cụ tìm kiếm kết hợp** | [[QMD]] (BM25 + vector search + LLM re-ranking) | Vector Database truyền thống |
+| **Công cụ tìm kiếm kết hợp** | [[QMD]] ([[Thuật toán — BM25|BM25]] + vector search + LLM re-ranking) | [[Vector Database]] truyền thống |
 
 Minimum Viable Stack (Ngăn xếp tối thiểu khả thi) để vận hành bao gồm: [[CLAUDE]] (hoặc bất kỳ [[AI Agent|LLM agent]] nào khác) kết hợp cùng cấu trúc thư mục tiêu chuẩn bao gồm `raw/`, `wiki/`, và file lược đồ [[CLAUDE.md]].
 

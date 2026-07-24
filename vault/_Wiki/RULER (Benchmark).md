@@ -13,7 +13,7 @@ updated: '2026-07-24'
 # RULER (Benchmark)
 
 Type: Benchmark Đánh giá / Tập dữ liệu
-Summary: RepLiQA là tập dữ liệu chuẩn hóa gồm 17 miền, 1.360 tài liệu và 6.800 câu hỏi được dùng để kiểm định [[Long-Context Language Model Inference|Long-Context]] và các giải pháp RAG.
+Summary: [[RepLiQA]] là tập dữ liệu chuẩn hóa gồm 17 miền, 1.360 tài liệu và 6.800 câu hỏi được dùng để kiểm định [[Long-Context Language Model Inference|Long-Context]] và các giải pháp RAG.
 Aliases: RepLiQA Benchmark, RepLiQA Dataset
 
 ## Cấu trúc Dữ liệu và Phân bố Miền
@@ -24,7 +24,7 @@ RepLiQA (Benchmark) bao gồm 17 miền chủ đề với tổng cộng 1.360 t�
 ## So sánh Hiệu năng Giữa Full-Context và RAG
 Trên tập Policygenius với 67K token, suy luận [[Full-context KV cache inference]] vượt trội hơn [[Retrieval-Augmented Generation|RAG]] với điểm số chất lượng 4.38 so với 4.08 trên thang điểm 5. 
 
-| Chỉ số / Biến thể Model | Full-Context KV Cache | RAG (all-MiniLM-L6-v2) | WiCER / Biên dịch Wiki |
+| Chỉ số / Biến thể Model | Full-Context [[KV Cache]] | RAG (all-MiniLM-L6-v2) | WiCER / Biên dịch Wiki |
 | :--- | :--- | :--- | :--- |
 | **Điểm chất lượng trung bình** | **4.38** (Policygenius) / 3.47 (17 chủ đề) | 4.08 (Policygenius) / **3.64** (17 chủ đề) | 3.24 (sau 1-2 vòng lặp) |
 | **Thời gian TTFT (Warm query)** | **0.857 s - 0.86 s** (nhanh hơn 7.3 lần) | 4.83 s – 6.28 s | ~0.38 s (Wiki-light) |

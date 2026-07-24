@@ -15,8 +15,8 @@ updated: '2026-07-24'
 
 # Hermes Agent
 
-- Type: Công cụ / Trợ lý AI (AI Agent)
-- Aliases: Hermes, Hermes Agent, Nous Hermes Agent
+- Type: Công cụ / Trợ lý AI ([[AI Agent]])
+- Aliases: [[AI Hermes (Nous Research)|Hermes]], Hermes Agent, Nous Hermes Agent
 - Summary: Trợ lý AI mã nguồn mở do [[AI Hermes (Nous Research)]] phát triển, hỗ trợ hàng trăm mô hình, tích hợp nền tảng nhắn tin và hệ thống công cụ phong phú.
 
 ## Tổng quan và Kiến trúc Hệ thống

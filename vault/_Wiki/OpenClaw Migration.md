@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # OpenClaw Migration
 
 - Type: Quy trình Kỹ thuật / Di chuyển Dữ liệu
-- Aliases: OpenClaw Migration, Di chuyển OpenClaw sang Hermes, `openclaw-migration` skill
+- Aliases: OpenClaw Migration, Di chuyển OpenClaw sang [[AI Hermes (Nous Research)|Hermes]], `openclaw-migration` skill
 - Summary: Cơ chế và lệnh di chuyển tự động dữ liệu, cấu hình, kỹ năng và khóa API từ môi trường OpenClaw sang [[Hermes Agent]].
 
 ## Quy trình Phát hiện và Di chuyển Tự động

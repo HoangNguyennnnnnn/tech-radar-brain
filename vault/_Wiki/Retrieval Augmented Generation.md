@@ -26,7 +26,7 @@ updated: '2026-07-24'
 RAG cho phép LLM truy xuất và chèn thông tin mới từ nguồn ngoài trước khi trả lời, thay vì chỉ dựa vào tri thức đã huấn luyện. Bằng cách tham chiếu một tập tài liệu được chỉ định, LLM có thể sử dụng được dữ liệu **cập nhật** hoặc **riêng tư** (dữ liệu nội bộ công ty) mà model chưa từng thấy trong quá trình huấn luyện, giúp giải quyết triệt để vấn đề hallucination và knowledge cutoff.
 
 > [!warning] So sánh với [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]
-> Đối lập với pattern **[[Bản đồ — Quản lý tri thức]]** (dự án này dùng): RAG tra-cứu-lại mỗi query; hệ thống LLM-Wiki biên dịch kiến thức MỘT LẦN vào wiki rồi giữ cập nhật.
+> Đối lập với pattern **[[Bản đồ — Quản lý tri thức]]** (dự án này dùng): RAG tra-cứu-lại mỗi query; hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] biên dịch kiến thức MỘT LẦN vào wiki rồi giữ cập nhật.
 
 ## Nguyên lý hoạt động (Pipeline chuẩn)
 
@@ -127,7 +127,7 @@ and O(√TlogK) guarantee apply to any domain where knowledge gaps can be
 predicted from streaming signals.
 1 Introduction
 The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
-alternative to retrieval-augmented generation (RAG) [Lewis et al., 2020]: rather than retrieving
+alternative to [[Retrieval-Augmented Generation]] (RAG) [Lewis et al., 2020]: rather than retrieving
 documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
 cache, enabling fast, grounded inference without retrieval latency. The WiCER algorithm [Huerta,
 2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
@@ -139,7 +139,7 @@ arXiv:2606.09877v1  [cs.LG]  3 Jun 2026
 This framework implicitly assumes astaticunderlying corpus. In practice, this assumption fails
 across a wide range of high-value domains. Consider a financial analyst wiki compiled on a Friday
 evening for a portfolio of 50 stocks: by Monday morning, a DOJ antitrust investigation may have been
-announced, an earnings surprise reported, or a CEO departed. Consider a medical knowledge base for
+announced, an earnings surprise reported, or a CEO departed. Consider a medical [[Knowledge base]] for
 clinical decision support: a drug recall, trial result, or updated dosing guideline may arrive overnight.
 Consider a Wikipedia-backed QA system: the pages for major AI companies or geopolitical events
 may receive hundreds of edits in a single day around a breaking development. In each case, the
@@ -150,12 +150,12 @@ failures. Amateriality signal ϕt(k, n)∈[
 
 ## 2. Kiến trúc hoạt động của GraphRAG
 1. **Trích xuất Thực thể & Quan hệ ([[Entity-Relation Extraction]]):** LLM trích xuất các Node và Edge từ tài liệu.
-2. **Xây dựng Đồ thị tri thức:** Lưu trữ cấu trúc đồ thị (dùng [[NetworkX]] hoặc cơ sở dữ liệu như [[Neo4j]]).
+2. **Xây dựng [[Knowledge Graph|Đồ thị tri thức]]:** Lưu trữ cấu trúc đồ thị (dùng [[NetworkX]] hoặc cơ sở dữ liệu như [[Neo4j]]).
 3. **Phân cụm và Tóm tắt ([[Community structure|Community Detection]]):** Gom cụm các thực thể liên quan và viết báo cáo tóm tắt giúp trả lời câu hỏi vĩ mô ([[Global Queries]]).
 4. **Truy vấn Kết hợp (Hybrid Retrieval):** Kết hợp tìm kiếm vector ngữ nghĩa và duyệt đồ thị.
 
 ## Links
-- https://alphaxiv.org/abs/2407.21059 (Modular RAG)
+- https://alphaxiv.org/abs/2407.21059 ([[Modular RAG]])
 - https://alphaxiv.org/abs/2501.09136 ([[Agentic RAG]])
 - https://alphaxiv.org/abs/2506.05690 ([[GraphRAG|Graph RAG]])
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])

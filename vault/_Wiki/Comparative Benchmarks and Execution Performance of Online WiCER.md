@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - **Type:** Đánh giá Hiệu năng phần cứng & So sánh Mô hình
 - **Summary:** Phân tích chi tiết về độ trễ, thông lượng xử lý dòng tin tức, và các biến thể siêu tham số khi triển khai [[Online WiCER framework]] trên phần cứng Apple M4.
-- **Aliases:** Comparative Benchmarks Online WiCER, Execution Performance WiCER, [[Scorers, Baselines, and Inference Benchmarks]]
+- **Aliases:** Comparative Benchmarks [[Online WiCER]], Execution Performance WiCER, [[Scorers, Baselines, and Inference Benchmarks]]
 
 ## Các Đường dẫn Suy luận và Hiệu năng Phần cứng
 Hệ thống hỗ trợ nhiều đường dẫn suy luận khác nhau chạy trên phần cứng [[Apple M4]] với 24GB bộ nhớ hợp nhất sử dụng mô hình [[Llama 3.1 8B]] lượng tử hóa 4-bit qua MLX. Dòng cấp dữ liệu Finnhub S&P 500 có trạng thái ổn định khoảng $120$ bài báo/giờ và đạt đỉnh khoảng $500$ bài báo/giờ trong mùa công bố báo cáo tài chính. 
@@ -33,7 +33,7 @@ Các thực nghiệm đánh giá ảnh hưởng của các siêu tham số và m
 - **Backbone Gemma 3 12B:** Với chiều ẩn $3840$-d đạt AUROC $0.631$, điểm F1 $0.177$.
 - **[[Llama 3.1 8B]]:** Với chiều ẩn $4096$-d đạt AUROC $0.716$ (và đầu phân loại chuyên biệt đạt AUROC $0.728$, độ thu hồi (recall) $0.583$).
 - **Zero-shot scorer:** Đạt AUROC $0.541$, F1 $0.157$, độ thu hồi $55.6\%$, và độ chính xác (precision) $9.2\%$.
-- **Majority-class baseline:** Đạt độ chính xác cao nhất $0.928$ bằng cách dự đoán tất cả là âm (all-negative).
+- **Majority-class baseline:** Đạt độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] nhất $0.928$ bằng cách dự đoán tất cả là âm (all-negative).
 
 Ảnh hưởng của các cửa sổ biến động giá (volatility windows): cửa sổ dài mang lại AUROC $0.890$ (ở mức 10 ngày) và $0.903$ (ở mức 20 ngày), trong khi cửa sổ 5 ngày tối đa hóa điểm F1 ở mức $0.230$. Về tham số suy giảm $\lambda$ (decay parameter $\lambda$):
 - Khi $\lambda = 0.00$ (không suy giảm): tỷ lệ giữ lại tài liệu trọng yếu là $30.6\%$, độ chính xác hàng đợi là $0.110$.

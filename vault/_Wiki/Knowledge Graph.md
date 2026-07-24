@@ -21,7 +21,7 @@ updated: '2026-07-24'
 # Knowledge Graph
 
 - **Type**: Khái niệm Nền tảng Tri thức
-- **Summary**: Đồ thị tri thức là cơ sở tri thức sử dụng mô hình dữ liệu cấu trúc đồ thị để lưu trữ và biểu diễn các thực thể liên kết cùng ngữ nghĩa của chúng.
+- **Summary**: Đồ thị tri thức là [[Knowledge base|cơ sở tri thức]] sử dụng mô hình dữ liệu cấu trúc đồ thị để lưu trữ và biểu diễn các thực thể liên kết cùng ngữ nghĩa của chúng.
 
 ## Định nghĩa và Cấu trúc
 

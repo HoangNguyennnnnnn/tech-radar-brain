@@ -13,7 +13,7 @@ updated: '2026-07-24'
 # AutoGPT System Requirements
 
 Type: System Specification | Summary: Yêu cầu phần cứng, hệ điều hành và công cụ phần mềm tối thiểu để triển khai và vận hành hệ thống [[AutoGPT]].
-Aliases: AutoGPT Hardware Requirements, Cấu hình AutoGPT
+Aliases: [[AutoGPT]] Hardware Requirements, Cấu hình AutoGPT
 
 Để vận hành [[AutoGPT]], hệ thống phần cứng và phần mềm cần đáp ứng các tiêu chuẩn kỹ thuật cụ thể nhằm đảm bảo hiệu suất hoạt động ổn định của [[AutoGPT Platform]] và [[AutoGPT Server]].
 

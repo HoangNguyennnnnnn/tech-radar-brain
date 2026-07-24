@@ -79,11 +79,11 @@ artifact and serve it to LLMs via KV cache inference—promises context access
 at sub-second latency with zero retrieval failure. Realizing this requires solving
 thecompilation gap: LLM-compilation distilling raw documents into a wiki with-
 out catastrophically discarding critical facts. We characterize this gap across 17
-RepLiQA domains (6,800 questions): we observe that full-context KV cache infer-
+[[RepLiQA]] domains (6,800 questions): we observe that full-context KV cache infer-
 ence outperforms RAG on curated knowledge (4.38 vs. 4.08/5, 7.3× faster TTFT)
-but degrades below RAG at scale due to attention dilution, and blind compilation
+but degrades below RAG at scale due to [[Attention Dilution]], and blind compilation
 fails entirely (2.14–2.32 vs. 3.46, 53–60% catastrophic failure rate). To address the
-compilation gap, we proposeWiCER(Wiki-memory Compile, Evaluate, Refine),
+[[Compilation Gap]], we proposeWiCER(Wiki-memory Compile, Evaluate, Refine),
 an iterative algorithm inspired by counterexample-guided abstraction refinement
 (CEGAR) that closes this gap. WiCER evaluates compiled wikis against diagnostic
 probes, identifies dropped facts, and forces their preservation in subsequent compi-
@@ -103,7 +103,7 @@ the retriever fails.
 A fundamentally different approach is gaining interest: rather than retrieving fragments at query
 time,compiledomain knowledge into a persistent artifact and let the model reason over the full
 collection. Karpathy’sLLM Wikipattern Karpathy [2026] articulates this vision—a three-layer
-architecture of raw sources, compiled wiki, and structured schemas, where “knowledge is compiled
+architecture of [[Raw sources]], compiled wiki, and structured schemas, where “knowledge is compiled
 once and then kept current, not re-derived on every query.” Chanet al.formalize the same intuition
 asCache-Augmented Generation(CAG) Chan et al. [2025]: preload all knowledge into the context
 and cache the resulting KV states.
@@ -120,7 +120,7 @@ RAG baseline.The alternative embeds queries and retrieves the top- k most releva
 chunks, constructing a focused prompt with only the retrieved passages Lewis et al. [2020], Karpukhin
 et al. [2020]. This dramatically reduces per-query token consumption but risks missing relevant
 information when retrieval fails.
-Compilation gap.Full-context KV cache inference delivers on the LLM Wiki approach when
+Compilation gap.[[Full-context KV cache inference]] delivers on the LLM Wiki approach when
 knowledge is pre-compiled: e.g., using the 30 curated articles of the Policygenius corpus (67K tokens,
 70% of the 96K context window), it outperforms RAG (4.38 vs. 4.08/5) with 7.3× faster TTFT
 (Section 4). But the approach breaks at scale: on 80 raw RepLiQA documents Montero et al. [2024]
@@ -293,10 +293,10 @@ LCLM 0.6B-4B (Ours)
 No Compression
 LCLM 0.6B-4B (Ours)
 [[SnapKV]]
-SnapKV (Query-Aware)
+[[SnapKV]] (Query-Aware)
 SnapKV (Self-Study)
 Expected Attention
-KVzip
+[[KVzip]]
 FastKVzip
 Attention Matching (fast)
 Attention Matching

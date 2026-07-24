@@ -13,7 +13,7 @@ updated: '2026-07-24'
 # AutoGPT (GitHub Stats and Installation)
 
 Type: Repository Analysis | Summary: Thống kê kho lưu trữ GitHub, phân bố ngôn ngữ lập trình, tập lệnh cài đặt và công cụ dòng lệnh CLI của [[AutoGPT]].
-Aliases: Significant-Gravitas/AutoGPT, [[AutoGPT]] GitHub
+Aliases: Significant-Gravitas/[[AutoGPT]], [[AutoGPT]] GitHub
 
 Kho lưu trữ mã nguồn mở [[AutoGPT]] trên GitHub (phát triển bởi Significant-Gravitas) đạt được mức độ quan tâm lớn từ cộng đồng lập trình viên toàn cầu.
 

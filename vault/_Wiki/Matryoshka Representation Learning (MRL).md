@@ -12,8 +12,8 @@ updated: '2026-07-24'
 # Matryoshka Representation Learning (MRL)
 
 - **Type:** Kỹ thuật Biểu diễn Vector & Nén Không gian Đặc trưng (Vector Embedding Compression Technique)
-- **Aliases:** MRL, Matryoshka Representations, MRL-AC, MRL-E
-- **Tóm tắt:** [[Matryoshka Representation Learning]] (MRL) cho phép học các biểu diễn vector đa tỉ lệ (multi-scale embeddings) lồng nhau, giúp giảm kích thước embedding tới $14\times$ trên [[ImageNet Benchmark and Datasets|ImageNet-1K]] mà không làm giảm độ chính xác.
+- **Aliases:** MRL, [[Matryoshka Representations]], MRL-AC, MRL-E
+- **Tóm tắt:** [[Matryoshka Representation Learning]] (MRL) cho phép học các biểu diễn vector đa tỉ lệ (multi-scale [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]) lồng nhau, giúp giảm kích thước embedding tới $14\times$ trên [[ImageNet Benchmark and Datasets|ImageNet-1K]] mà không làm giảm độ chính xác.
 
 ## Kiến trúc và Phương pháp Tối ưu hóa
 
@@ -32,7 +32,7 @@ Các biến thể huấn luyện của MRL bao gồm:
 
 ## Cấu hình Thực nghiệm và Hiệu năng Hứng chịu
 
-Các mô hình sử dụng ResNet50 trên [[ImageNet Benchmark and Datasets|ImageNet-1K]] (khoảng $1.3\text{M}$ mẫu huấn luyện, $50\text{K}$ mẫu truy vấn qua $1000$ lớp) được huấn luyện với tốc độ học $0.475$ dùng lịch trình cyclic, kích thước batch $256$ mỗi GPU, hệ số momentum $0.9$, bộ tối ưu hóa SGD cùng weight decay $1e-4$. Các thực nghiệm tìm kiếm lân cận gần nhất gần đúng (Approximate Nearest Neighbor Search) qua [[Approximate Nearest Neighbor]] sử dụng chỉ mục HNSW (với tham số $M = 32$) chạy trên CPU Intel Xeon $2.20\text{GHz}$ $24$ nhân, trong khi tìm kiếm chính xác thực hiện trên $2\times$ GPU NVIDIA A100-SXM4 ($40\text{GB}$ RAM mỗi card) với [[FlashAttention|CUDA 11.0]].
+Các mô hình sử dụng ResNet50 trên [[ImageNet Benchmark and Datasets|ImageNet-1K]] (khoảng $1.3\text{M}$ mẫu huấn luyện, $50\text{K}$ mẫu truy vấn qua $1000$ lớp) được huấn luyện với tốc độ học $0.475$ dùng lịch trình cyclic, kích thước batch $256$ mỗi GPU, hệ số momentum $0.9$, bộ tối ưu hóa SGD cùng weight decay $1e-4$. Các thực nghiệm tìm kiếm lân cận gần nhất gần đúng ([[Approximate Nearest Neighbor]] Search) qua [[Approximate Nearest Neighbor]] sử dụng chỉ mục HNSW (với tham số $M = 32$) chạy trên CPU Intel Xeon $2.20\text{GHz}$ $24$ nhân, trong khi tìm kiếm chính xác thực hiện trên $2\times$ GPU [[NVIDIA]] A100-SXM4 ($40\text{GB}$ RAM mỗi card) với [[FlashAttention|CUDA 11.0]].
 
 Độ phức tạp tính toán thời gian tìm kiếm được phân định rõ giữa tìm kiếm chính xác và tìm kiếm qua HNSW:
 - **Tìm kiếm chính xác (Exact Search):** $\mathcal{O}(dkN)$
@@ -44,7 +44,7 @@ Bảng so sánh hiệu năng của các mô hình MRL tại các kích thước 
 
 | Mô hình | Kích thước Biểu diễn ($d$) | Top-1 Accuracy (%) | Độ đo / Ghi chú |
 | :--- | :--- | :--- | :--- |
-| ALIGN (Gốc) | 12 | 11.90% | Cosine similarity: $0.27$ |
+| ALIGN (Gốc) | 12 | 11.90% | [[Cosine similarity]]: $0.27$ |
 | ALIGN-MRL | 12 | 43.57% | Cosine similarity: $0.49$ |
 | JFT-ViT | 12 | 27.07% | - |
 | JFT-ViT-MRL | 12 | 53.61% | - |

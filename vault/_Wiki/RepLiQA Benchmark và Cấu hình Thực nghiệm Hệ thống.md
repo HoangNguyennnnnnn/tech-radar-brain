@@ -12,8 +12,8 @@ updated: '2026-07-24'
 # RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống
 
 - Type: Benchmark / Experimental Setup
-- Aliases: RepLiQA Benchmark, Thông số thực nghiệm RepLiQA
-- Summary: Chi tiết về tập dữ liệu RepLiQA, cấu hình phần cứng chạy mô hình Llama 3.1 8B và các thông số đánh giá thực nghiệm.
+- Aliases: [[RepLiQA]] Benchmark, Thông số thực nghiệm RepLiQA
+- Summary: Chi tiết về tập dữ liệu RepLiQA, cấu hình phần cứng chạy mô hình [[Llama 3.1 8B]] và các thông số đánh giá thực nghiệm.
 
 ## Liên quan
 - [[RULER (Benchmark)]]

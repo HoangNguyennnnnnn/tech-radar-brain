@@ -27,7 +27,7 @@ Type: Khái niệm / Kiến trúc hệ thống
 Summary: Mô hình xây dựng hệ thống tri thức cá nhân dựa trên [[Large Language Model]] và cấu trúc thư mục markdown liên kết chặt chẽ.
 Aliases: LLM Wiki, Karpathy LLM-Wiki, [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
 
-LLM Wiki là một pattern tiên tiến dùng để xây dựng các cơ sở tri thức cá nhân ([[Personal Knowledge Management]]) thông qua sự hỗ trợ đắc lực của các mô hình ngôn ngữ lớn ([[Large Language Model]]). Mô hình này được quy hoạch chặt chẽ nhằm tối ưu hóa khả năng truy xuất, tổng hợp và lưu trữ thông tin dài hạn mà không phụ thuộc hoàn toàn vào các hệ thống vector database phức tạp ở quy mô vừa phải.
+LLM Wiki là một pattern tiên tiến dùng để xây dựng các [[Knowledge base|cơ sở tri thức]] cá nhân ([[Personal Knowledge Management]]) thông qua sự hỗ trợ đắc lực của các mô hình ngôn ngữ lớn ([[Large Language Model]]). Mô hình này được quy hoạch chặt chẽ nhằm tối ưu hóa khả năng truy xuất, tổng hợp và lưu trữ thông tin dài hạn mà không phụ thuộc hoàn toàn vào các hệ thống [[Vector Database]] phức tạp ở quy mô vừa phải.
 
 ## Kiến trúc Ba Lớp (Three-Layer Architecture)
 
@@ -45,7 +45,7 @@ Hệ thống quản lý thông qua hai tệp đặc biệt đóng vai trò đi�
 - **[[Wiki Index]] (`index.md`):** Hoạt động cực kỳ hiệu quả ở quy mô vừa phải — khoảng 100 nguồn tài liệu và hàng trăm trang wiki — mà không cần đến cơ sở hạ tầng RAG dựa trên embedding phức tạp (index.md file).
 - **[[Wiki Log]] (`log.md`):** Đóng vai trò là bản ghi chép theo thứ tự thời gian (append-only chronological record) ghi lại mọi hoạt động nạp liệu, truy vấn và các đợt kiểm tra vệ sinh hệ thống (log.md file).
 
-Để hỗ trợ thu thập và tìm kiếm dữ liệu, hệ thống tích hợp các công cụ mạnh mẽ như [[Obsidian Web Clipper]] — tiện ích mở rộng trình duyệt chuyên dùng để chuyển đổi các bài báo web sang định dạng markdown ([[Obsidian Web Clipper]]) — kết hợp cùng [[qmd]], một công cụ tìm kiếm cục bộ dành cho các tệp markdown hỗ trợ tìm kiếm kết hợp hybrid BM25/vector cùng khả năng tái xếp hạng bằng LLM ([[qmd]]).
+Để hỗ trợ thu thập và tìm kiếm dữ liệu, hệ thống tích hợp các công cụ mạnh mẽ như [[Obsidian Web Clipper]] — tiện ích mở rộng trình duyệt chuyên dùng để chuyển đổi các bài báo web sang định dạng markdown ([[Obsidian Web Clipper]]) — kết hợp cùng [[qmd]], một công cụ tìm kiếm cục bộ dành cho các tệp markdown hỗ trợ tìm kiếm kết hợp hybrid [[Thuật toán — BM25|BM25]]/vector cùng khả năng tái xếp hạng bằng LLM ([[qmd]]).
 
 ## Liên quan
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]

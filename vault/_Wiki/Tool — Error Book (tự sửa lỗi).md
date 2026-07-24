@@ -59,7 +59,7 @@ buộc vào prompt thay vì sửa hậu kỳ.
 | `incomplete_page` | thiếu frontmatter/aliases/summary | mỗi trang đủ type + summary; entity/concept có aliases đa ngữ |
 | `malformed_ref` | trích nguồn sai định dạng / không truy được | trích `\[\[slug\|Nhãn\]\]` hoặc URL đã capture |
 | `unseen_overwrite` | sửa trang KHÔNG liên quan nguồn đang nạp | chỉ tạo/sửa trang liên quan trực tiếp tới nguồn |
-| `index_inconsistency` | `index.md` lệch file thực | *(sửa bằng code — Layer 1, không cần luật)* |
+| `index_inconsistency` | `index.md` lệch file thực | *(sửa bằng code — [[Layer 1]], không cần luật)* |
 | `unsupported_fact` | claim không có trong nguồn (bịa) | chỉ ghi fact CÓ trong nguồn; không suy diễn |
 | `cross_page_contradiction` | trang liên quan mâu thuẫn mà không gắn cờ | gắn `> ⚠️ Mâu thuẫn:` thay vì ghi đè im lặng |
 
@@ -71,7 +71,7 @@ khi chính `ingest` chạy (lúc luật được inject).
 
 - **Layer 1 (`autofix`, 0 LLM, AN TOÀN):** `rebuild_index` (sửa `index_inconsistency`) rồi `verify_close`.
   **KHÔNG tự xoá dangling link** — một link treo có thể là *forward-link cố ý* (đánh dấu trang sẽ viết) → để người xử lý.
-- **Layer 2 (fact-check LLM, opt-in):** đối chiếu trang với nguồn, chỉ báo claim **chắc chắn bịa** (nghi ngờ thì
+- **[[Layer 2]] (fact-check LLM, opt-in):** đối chiếu trang với nguồn, chỉ báo claim **chắc chắn bịa** (nghi ngờ thì
   coi là có căn cứ — precision-first, tránh báo oan).
 
 ## 6. Giới hạn & nguồn

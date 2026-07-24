@@ -26,8 +26,8 @@ updated: '2026-07-24'
 # GraphRAG
 
 - **Type**: Framework / Kỹ thuật Truy xuất Tri thức
-- **Summary**: Phương pháp kết hợp giữa Đồ thị tri thức và [[RAG truyền thống]] để nâng cao khả năng xử lý truy vấn phức tạp và [[Global Queries]].
-- **Aliases**: Graph-based Retrieval-Augmented Generation, Đồ thị RAG
+- **Summary**: Phương pháp kết hợp giữa [[Knowledge Graph|Đồ thị tri thức]] và [[RAG truyền thống]] để nâng cao khả năng xử lý truy vấn phức tạp và [[Global Queries]].
+- **Aliases**: Graph-based [[Retrieval-Augmented Generation]], Đồ thị RAG
 
 ## Nguyên lý hoạt động và Cấu trúc
 
@@ -35,7 +35,7 @@ GraphRAG là sự kết hợp chặt chẽ giữa [[Knowledge Graph]] (Đồ th�
 
 Để khắc phục, GraphRAG vận dụng [[Large Language Model]] để đọc qua tài liệu, thực hiện [[Entity-Relation Extraction]] nhằm trích xuất cấu trúc thông tin dưới dạng các Thực thể (Nodes) và Mối quan hệ (Edges). Các thành phần này sau đó được kết nối lại thành một mạng lưới tri thức toàn diện. 
 
-| Phương pháp | Cơ chế lưu trữ cốt lõi | Khả năng xử lý Multi-hop & Global |
+| Phương pháp | Cơ chế lưu trữ cốt lõi | Khả năng xử lý [[Thuật toán — Multi-hop & Bandit|Multi-hop]] & Global |
 | :--- | :--- | :--- |
 | [[RAG truyền thống]] | Văn bản phẳng, [[Vector Database]] | Thấp (Dễ gặp hiện tượng [[Lost in the Middle Problem]]) |
 | GraphRAG | Đồ thị tri thức ([[NetworkX]], [[Neo4j]]) | Cao (Tối ưu cho cả truy vấn cục bộ và vĩ mô) |

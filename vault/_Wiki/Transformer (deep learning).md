@@ -17,7 +17,7 @@ type: concept
 updated: '2026-07-24'
 ---
 
-**Transformer** là họ kiến trúc mạng nơ-ron dựa trên cơ chế multi-head attention (self-attention), được giới thiệu lần đầu vào năm 2017 bởi Vaswani et al. trong bài báo đột phá *"Attention Is All You Need"*. Kiến trúc này giải quyết triệt để các hạn chế của mạng Recurrent Neural Networks (RNN/LSTM/GRU) như:
+**Transformer** là họ kiến trúc mạng nơ-ron dựa trên cơ chế multi-head attention (self-attention), được giới thiệu lần đầu vào năm 2017 bởi Vaswani et al. trong bài báo đột phá *"[[Attention Is All You Need]]"*. Kiến trúc này giải quyết triệt để các hạn chế của mạng Recurrent Neural Networks (RNN/LSTM/GRU) như:
 1. **Sequential bottleneck:** Không thể song song hóa huấn luyện vì chuỗi độ dài $N$ đòi hỏi đúng $N$ bước tuần tự, bị ràng buộc bởi độ dài chuỗi thay vì kích thước phần cứng. Huấn luyện RNN phải lan truyền ngược (backpropagating) qua từng bước, nhân với cùng một trọng số dẫn đến triệt tiêu hoặc bùng nổ gradient (long-range decay).
 
 Trong [[Kiến trúc Transformer]], văn bản được chuyển đổi thành các **token**, sau đó mỗi token được ánh xạ thành một vector thông qua bảng tra cứu word embedding. Tại mỗi lớp, mỗi token được đặt vào ngữ cảnh với các token khác (unmasked) trong context window thông qua cơ chế self-attention song song bằng phép nhân ma trận trên mọi cặp token đồng thời — giúp khuếch đại token quan trọng và giảm token kém quan trọng, đồng thời không để thông tin bị suy giảm theo thời gian chuỗi. 
@@ -86,7 +86,7 @@ There are a couple of places where BPE falters. Here’s three of them:
  Token spelling: “How many r’s are there in strawberry?” This is hard for a model because it could have broken out “straw” and “berry” into two different tokens, say token 2516 and 426. There would be no way for the model to know the spelling of token 426.
 
 The model handles this by generating a unique positional vector for each index and merging it with the word vector . 
- Positional Vector: A 512-length vector is generated specifically for Position 1 . We used sine and cosine waves in 2017 since they would fluctuate strictly between -1 and 1 and would not overpower the actual meaning of words.
+ Positional Vector: A 512-length vector is generated specifically for Position 1 . We used sine and [[Cosine similarity|cosine]] waves in 2017 since they would fluctuate strictly between -1 and 1 and would not overpower the actual meaning of words.
 
 Step 1: “sat”’s Query dot-producted with every Key, then divided by √d k . 
  We then divide by √d k . This refers to the key dimension (e.g. if the Key is [0.1, -0.5, 0.9, 0.2], the dimension is 4, and the sqrt of that is 2). 
@@ -113,7 +113,7 @@ The FFN blows each token’s vector up 4x, bends it, and squashes it back. No to
 tokens = ["The", "cat", "sat", "on", "the", "mat"]
 d_k = 4
 np.random.seed(0)
-E = np.random.randn(len(tokens), d_k) # pretend embeddings
+E = np.random.randn(len(tokens), d_k) # pretend [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]
 Wq, Wk, Wv = (np.random.randn(d_k, d_k) for _ in range(3))
 Q, K, V = E @ Wq, E @ Wk, E @ Wv
 
@@ -136,7 +136,7 @@ The MoE router scores all 8 experts and wakes only the top 2, while the rest of 
 
 - **Type**: Concept
 - **Summary**: Transformer là họ kiến trúc mạng thần kinh nhân tạo trong học sâu dựa trên cơ chế multi-head attention và mã hóa thông tin vị trí.
-- **Aliases**: Transformer architecture, Mạng Transformer, Transformer (deep learning)
+- **Aliases**: [[Kiến trúc Transformer|Transformer architecture]], Mạng Transformer, Transformer (deep learning)
 
 ## Tổng quan và Nguyên lý cốt lõi
 Mô hình Transformer (deep learning) thuộc họ kiến trúc mạng thần kinh nhân tạo (artificial neural network architectures) trong học sâu (deep learning). Các kiến trúc Transformer được xây dựng dựa trên cơ chế multi-head attention, đóng vai trò nền tảng cho xử lý ngôn ngữ tự nhiên hiện đại và các [[Large Language Model]].

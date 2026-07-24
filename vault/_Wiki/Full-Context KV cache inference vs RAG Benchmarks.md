@@ -12,8 +12,8 @@ updated: '2026-07-24'
 # Full-Context KV cache inference vs RAG Benchmarks
 
 - Type: Benchmark / Performance Comparison
-- Summary: So sánh hiệu năng, tốc độ TTFT, throughput và chất lượng trả lời giữa Full-context KV cache inference và RAG truyền thống.
-- Aliases: Full-context KV cache inference, Full-Context vs RAG, RepLiQA Benchmark
+- Summary: So sánh hiệu năng, tốc độ TTFT, throughput và chất lượng trả lời giữa [[Full-context KV cache inference]] và [[RAG truyền thống]].
+- Aliases: Full-context KV cache inference, Full-Context vs RAG, [[RepLiQA]] Benchmark
 
 ## Liên quan
 - Full-Context KV cache inference vs RAG Benchmarks
@@ -25,5 +25,5 @@ updated: '2026-07-24'
 ## Cập nhật [2026-07-24]
 
 - Type: Benchmark / Comparative Analysis
-- Aliases: Full-context KV cache vs RAG, So sánh Full-context và RAG
+- Aliases: Full-context [[KV Cache]] vs RAG, So sánh Full-context và RAG
 - Summary: Phân tích hiệu năng so sánh giữa phương pháp suy luận KV cache toàn bộ ngữ cảnh (Full-context KV cache inference) và [[Retrieval-Augmented Generation]] trên các tập dữ liệu chuẩn.

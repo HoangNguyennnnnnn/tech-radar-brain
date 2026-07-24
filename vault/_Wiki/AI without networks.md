@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # AI without networks
 
 Type: Research Framework / Mathematical Model
-Summary: Một khung công tác Hilbert tạo sinh không dùng mạng nơ-ron (network-free AI) ứng dụng vào hành vi động vật tập thể, điều khiển lý thuyết và toán học.
+Summary: Một khung công tác Hilbert tạo sinh không dùng mạng nơ-ron ([[Network-free AI]]) ứng dụng vào hành vi động vật tập thể, điều khiển lý thuyết và toán học.
 
 - Aliases: Network-free AI, Generative Hilbert Framework, Hilbert Generative Framework, Non-neural network artificial intelligence.
 

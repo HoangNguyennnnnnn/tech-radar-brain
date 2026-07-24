@@ -21,4 +21,4 @@ PageRank là một thuật toán cốt lõi được sử dụng bởi Google Se
 
 ## Giả định cơ bản và Cơ chế hoạt động
 
-Nền tảng triết lý và giả định cơ bản của PageRank là những trang web quan trọng hơn thường có xu hướng nhận được nhiều liên kết hơn từ các trang web khác trên không gian mạng. Quá trình tính toán này có thể được tích hợp vào các hệ thống tìm kiếm hiện đại, [[Thuật toán — Graph Boost (PPR)|Thuật toán — Graph Boost (PPR)]], [[Personalized PageRank (PPR)]], cũng như các mô hình đồ thị tri thức như [[GraphRAG]] hoặc [[Microsoft GraphRAG]] nhằm tối ưu hóa hiệu suất truy hồi thông tin.
+Nền tảng triết lý và giả định cơ bản của PageRank là những trang web quan trọng hơn thường có xu hướng nhận được nhiều liên kết hơn từ các trang web khác trên không gian mạng. Quá trình tính toán này có thể được tích hợp vào các hệ thống tìm kiếm hiện đại, [[Thuật toán — Graph Boost (PPR)|Thuật toán — Graph Boost (PPR)]], [[Personalized PageRank (PPR)]], cũng như các mô hình [[Knowledge Graph|đồ thị tri thức]] như [[GraphRAG]] hoặc [[Microsoft GraphRAG]] nhằm tối ưu hóa hiệu suất truy hồi thông tin.

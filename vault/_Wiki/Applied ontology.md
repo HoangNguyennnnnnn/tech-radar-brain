@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Applied ontology
 
-Type: Lĩnh vực nghiên cứu chuyên sâu | Summary: Ngành nghiên cứu hiện thực hóa các ontology như những biểu diễn cấu trúc của danh mục, thuộc tính và quan hệ.
+Type: Lĩnh vực nghiên cứu chuyên sâu | Summary: Ngành nghiên cứu hiện thực hóa các [[Ontology (information science)|ontology]] như những biểu diễn cấu trúc của danh mục, thuộc tính và quan hệ.
 
 ## Tổng quan về Applied Ontology
 Applied ontology là lĩnh vực nghiên cứu chuyên sâu về các ontology được hình dung như là các biểu diễn cấu trúc của danh mục, thuộc tính, và quan hệ trong các miền diễn ngôn cụ thể (domains of discourse). Lĩnh vực này đóng vai trò cầu nối quan trọng giữa lý thuyết biểu diễn tri thức trừu tượng và các ứng dụng thực tế trong quản lý dữ liệu lớn, [[Enterprise AI]], và hệ thống [[Ontology (information science)]].

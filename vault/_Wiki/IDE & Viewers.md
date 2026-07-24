@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # IDE & Viewers
 
 - **Type**: Tool Category
-- **Summary**: Các trình soạn thảo mã nguồn và công cụ dòng lệnh tích hợp tác nhân AI (Agentic AI).
+- **Summary**: Các trình soạn thảo mã nguồn và công cụ dòng lệnh tích hợp [[AI Agent|tác nhân AI]] (Agentic AI).
 - **Aliases**: AI Code Editors, AI Coding Agents.
 
 ## Liên quan

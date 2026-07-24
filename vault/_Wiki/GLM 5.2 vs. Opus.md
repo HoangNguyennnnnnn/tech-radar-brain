@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # GLM 5.2 vs. Opus
 
 - **Type**: Bài viết so sánh công nghệ | **Summary**: Phân tích đánh giá so sánh giữa GLM 5.2 vs. Opus trên nguồn [[Tech Stack Ups]] cùng dữ liệu thảo luận từ cộng đồng Hacker News.
-- **Aliases**: Tech Stack Ups GLM 5.2 vs Opus, Hacker News 48626866
+- **Aliases**: [[Tech Stack Ups]] GLM 5.2 vs Opus, Hacker News 48626866
 
 ## Tổng quan nguồn và Thảo luận Cộng đồng
 

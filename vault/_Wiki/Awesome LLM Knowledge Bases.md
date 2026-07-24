@@ -33,7 +33,7 @@ Các công cụ giúp chuyển đổi web, PDF, tài liệu thành định dạn
 
 ### 3. IDE & Viewers (Trình xem và chỉnh sửa)
 Nơi con người tương tác với wiki:
-- **[[Obsidian (software)|Obsidian]]:** Tiêu chuẩn vàng cho markdown local, hỗ trợ graph view. Kèm các plugin như [[Obsidian (software)|Obsidian]] Copilot, Smart Connections, Dataview.
+- **[[Obsidian (software)|Obsidian]]:** Tiêu chuẩn vàng cho markdown local, hỗ trợ graph view. Kèm các plugin như [[Obsidian (software)|Obsidian]] Copilot, Smart Connections, [[Dataview]].
 - **Các lựa chọn khác:** Logseq, Notion, Foam/Dendron (VS Code), SiYuan.
 
 ### 4. LLM Agents & Frameworks (Đại diện AI)
@@ -45,7 +45,7 @@ Các công cụ CLI/Agent thực hiện việc thao tác với wiki:
 Nếu wiki quá lớn, các công cụ [[Retrieval Augmented Generation|RAG]] hỗ trợ: [[LlamaIndex]], [[LangChain]], Haystack, RAGFlow, và các [[Vector Database|Vector DB]] như Chroma, Qdrant, Milvus.
 
 ### 6. Khác
-- **Visualization:** Marp (Slide), Mermaid (Sơ đồ), Markmap, Excalidraw.
+- **Visualization:** [[Marp]] (Slide), Mermaid (Sơ đồ), Markmap, Excalidraw.
 - **Fine-tuning:** Distilabel, Unsloth, Axolotl (Dùng dữ liệu wiki để fine-tune mô hình cá nhân).
 
 Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghép (building blocks) phù hợp khi bạn muốn tự xây dựng một hệ thống LLM Wiki cho riêng mình, thay vì dùng một giải pháp đóng gói sẵn.
@@ -76,5 +76,5 @@ Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghé
 
 
 - **Type**: Repository / Resource List
-- **Summary**: Danh sách tổng hợp các công cụ và tài nguyên để xây dựng kho tri thức cá nhân (PKM) được hỗ trợ bởi LLM.
+- **Summary**: Danh sách tổng hợp các công cụ và tài nguyên để xây dựng kho tri thức cá nhân ([[Personal Knowledge Management|PKM]]) được hỗ trợ bởi LLM.
 - **Aliases**: awesome-llm-knowledge-bases, SingggggYee repo.

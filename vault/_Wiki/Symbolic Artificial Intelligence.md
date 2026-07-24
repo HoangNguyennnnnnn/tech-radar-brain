@@ -14,7 +14,7 @@ updated: '2026-07-24'
 
 - Type: AI Paradigm / Methodology
 - Summary: Trí tuệ nhân tạo biểu tượng dựa trên biểu diễn tri thức và suy luận logic để giải quyết bài toán.
-- Aliases: Symbolic AI, Symbolical analysis, Trí tuệ nhân tạo biểu tượng.
+- Aliases: [[Symbolic AI]], Symbolical analysis, Trí tuệ nhân tạo biểu tượng.
 
 ## Liên quan
 - [[Applied ontology]]

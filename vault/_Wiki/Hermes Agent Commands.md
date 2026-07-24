@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - **Type:** Command Reference
 - **Summary:** Danh sách các lệnh điều khiển và cấu hình cho [[Hermes Agent]] trên các giao diện tương tác.
-- **Aliases:** Lệnh Hermes Agent, Hermes CLI Commands
+- **Aliases:** Lệnh [[Hermes Agent]], [[AI Hermes (Nous Research)|Hermes]] CLI Commands
 
 Hệ thống lệnh của [[Hermes Agent]] được thiết kế để nhất quán giữa giao diện dòng lệnh (CLI) và các nền tảng nhắn tin. Để bắt đầu sử dụng cổng tin nhắn, người dùng thực hiện chuỗi lệnh `hermes gateway setup` và `hermes gateway start`. Trong quá trình vận hành, lệnh `hermes portal info` rất hữu ích để kiểm tra cấu hình Tool Gateway.
 

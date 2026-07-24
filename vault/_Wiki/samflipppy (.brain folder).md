@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - Type: Agent Memory Architecture / Project Management
 - Aliases: `.brain folder`, `samflipppy brain system`
-- Summary: Thư mục .brain đặt tại gốc dự án cung cấp bộ nhớ bền vững cho các AI agent qua các phiên làm việc.
+- Summary: Thư mục .brain đặt tại gốc dự án cung cấp bộ nhớ bền vững cho các [[AI Agent]] qua các phiên làm việc.
 
 ## Liên quan
 - [[A-MEM (Agentic Memory)]]

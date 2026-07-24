@@ -14,7 +14,7 @@ updated: '2026-07-24'
 
 - Type: Statistical Model / AI Method
 - Summary: Các mô hình xác suất sử dụng kỹ thuật xác suất và thống kê để suy luận trong điều kiện bất định.
-- Aliases: Probabilistic Models, Mô hình xác suất.
+- Aliases: [[Probabilistic Models]], Mô hình xác suất.
 
 ## Liên quan
 - [[Non-neural Network AI and Alternative Approaches]]

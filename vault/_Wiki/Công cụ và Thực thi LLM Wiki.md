@@ -16,23 +16,23 @@ Summary: Tổng hợp công cụ, phần mở rộng và quy trình triển khai
 Aliases: LLM Wiki Tools and Workflows, Thực thi LLM Wiki, Tooling Ecosystem for LLM Wiki
 
 ## Phần mềm Giao diện và Công cụ Tìm kiếm
-Để hiển thị và tương tác với cơ sở tri thức [[LLM Wiki Pattern by Andrej Karpathy]], các công cụ sau được áp dụng:
+Để hiển thị và tương tác với [[Knowledge base|cơ sở tri thức]] [[LLM Wiki Pattern by Andrej Karpathy]], các công cụ sau được áp dụng:
 - **[[Obsidian (software)|Obsidian]]**: Được sử dụng như một giao diện người dùng (UI) để đọc và duyệt theo thời gian thực các cập nhật Markdown do LLM agent thực hiện.
-  - Trong phần cài đặt của Obsidian dưới mục *Files and links*, người dùng có thể cấu hình đường dẫn *Attachment folder path* chỉ định đến một thư mục cục bộ như `raw/assets/`.
+  - Trong phần cài đặt của [[Obsidian (software)|Obsidian]] dưới mục *Files and links*, người dùng có thể cấu hình đường dẫn *Attachment folder path* chỉ định đến một thư mục cục bộ như `raw/assets/`.
   - Người dùng có thể gán phím tắt (hotkey) như `Ctrl+Shift+D` cho tính năng *Download attachments for current file*.
-  - Tiện ích mở rộng trình duyệt *Obsidian Web Clipper* giúp chuyển đổi các bài báo web thành định dạng Markdown.
-- **[[QMD (Local Search Engine)|qmd]]**: Công cụ tìm kiếm cục bộ cho các file Markdown, kết hợp tìm kiếm lai (hybrid BM25) và vector search cùng khả năng re-ranking bằng LLM trên thiết bị.
+  - Tiện ích mở rộng trình duyệt *[[Obsidian Web Clipper]]* giúp chuyển đổi các bài báo web thành định dạng Markdown.
+- **[[QMD (Local Search Engine)|qmd]]**: Công cụ tìm kiếm cục bộ cho các file Markdown, kết hợp [[Thuật toán — Hybrid Search|tìm kiếm lai]] (hybrid [[Thuật toán — BM25|BM25]]) và vector search cùng khả năng re-ranking bằng LLM trên thiết bị.
 - **[[Awesome LLM Knowledge Bases|llmbase]]**: Ngày 2026-04-04, Hosuke đã xây dựng kho lưu trữ mã nguồn mở `llmbase` với giao diện web React và cơ chế chuỗi mô hình dự phòng (model fallback chains).
 
 ## Truy vấn, Hiển thị và Báo cáo (Visualization)
 Về mặt xuất dữ liệu và báo cáo ([[Visualization & Output]]):
-- **Marp**: Định dạng bài trình bày dựa trên Markdown, truy cập được thông qua plugin Obsidian để định dạng câu trả lời truy vấn thành slide và tạo bài thuyết trình từ nội dung wiki.
+- **[[Marp]]**: Định dạng bài trình bày dựa trên Markdown, truy cập được thông qua plugin Obsidian để định dạng câu trả lời truy vấn thành slide và tạo bài thuyết trình từ nội dung wiki.
 - **Matplotlib**: Được ứng dụng trong khung LLM Wiki để tạo biểu đồ làm đầu ra cho các truy vấn dữ liệu.
-- **Dataview & Bases**: Plugin Dataview thực thi các truy vấn trên YAML frontmatter để tạo bảng và danh sách động. Ngày 2026-04-04, ppeirce khuyến nghị nên dùng plugin chính chủ Bases thay vì plugin Dataview.
+- **[[Dataview]] & Bases**: Plugin Dataview thực thi các truy vấn trên YAML frontmatter để tạo bảng và danh sách động. Ngày 2026-04-04, ppeirce khuyến nghị nên dùng plugin chính chủ Bases thay vì plugin Dataview.
 
 ## Quy trình Thực thi từ Cộng đồng (Community Workflows)
 Vào ngày 2026-04-04, nhiều người dùng trong cộng đồng [[Personal Knowledge Management]] đã chia sẻ các thực hành:
-- **samflipppy**: Mô tả việc sử dụng một thư mục `.brain` cục bộ chứa các file Markdown như `index.md` để duy trì trạng thái liên tục (persistent state) giữa các phiên làm việc của AI agent.
+- **samflipppy**: Mô tả việc sử dụng một thư mục `.brain` cục bộ chứa các file Markdown như `index.md` để duy trì trạng thái liên tục (persistent state) giữa các phiên làm việc của [[AI Agent]].
 - **bhagyeshsp**: Mô tả việc duy trì một thư mục học tập cá nhân với các thư mục con theo chủ đề và file `progress.md` phục vụ các phiên học tập ngắn từ 15 đến 30 phút (learning sprints).
 - **logancautrell**: Thiết lập quy trình quản lý tri thức kết hợp giữa trình biên soạn Zed code và Obsidian.
 

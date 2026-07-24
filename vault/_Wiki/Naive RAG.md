@@ -40,7 +40,7 @@ Sự phát triển từ Naive RAG đã dẫn đến các thế hệ [[Advanced R
 
 
 - Type: Concept / RAG Paradigm
-- Aliases: Naive RAG, RAG truyền thống
+- Aliases: Naive RAG, [[RAG truyền thống]]
 
 ## Tổng quan
 Naive RAG là mô hình [[Retrieval Augmented Generation]] cơ bản nhất, đi theo một pipeline tuyến tính gồm ba bước: Lập chỉ mục (Index), Truy hồi (Retrieve), và Sinh văn bản (Generate). Trong giai đoạn sinh, mô hình sử dụng công thức $y = \text{LLM}([D_q, q])$, trong đó $D_q$ biểu diễn các phân đoạn top-k (chunks) dựa trên độ đo [[Cosine similarity]].

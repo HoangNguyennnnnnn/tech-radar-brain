@@ -16,7 +16,7 @@ updated: '2026-07-24'
 
 > Câu hỏi: giữ nhiều đoạn hội thoại + nhớ ngữ cảnh mà vẫn **rẻ token + nhanh** — chọn hướng SOTA nào?
 > Trang này ghi lại **quyết định kiến trúc** (2026-07-23) + vì sao. Bối cảnh: hệ thống chạy trên
-> **API model** (Gemini/Claude qua litellm) — KHÔNG tự train, KHÔNG kiểm soát nội bộ model.
+> **API model** (Gemini/[[CLAUDE]] qua litellm) — KHÔNG tự train, KHÔNG kiểm soát nội bộ model.
 
 ## Loại ngay 2 nhóm KHÔNG hợp hệ thống
 

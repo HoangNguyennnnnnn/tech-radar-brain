@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 # Modular RAG
 
-**Modular RAG** (arXiv 2407.21059, Yunfan Gao et al.) là thế hệ thứ ba của [[Retrieval Augmented Generation]], đại diện cho một kiến trúc linh hoạt, có thể tái cấu hình giống như các khối LEGO. Nó phá vỡ pipeline tuyến tính cứng nhắc của RAG truyền thống bằng cách phân rã hệ thống thành các module độc lập có thể sắp xếp lại một cách linh hoạt để phù hợp với các tác vụ và yêu cầu cụ thể.
+**Modular RAG** (arXiv 2407.21059, Yunfan Gao et al.) là thế hệ thứ ba của [[Retrieval Augmented Generation]], đại diện cho một kiến trúc linh hoạt, có thể tái cấu hình giống như các khối LEGO. Nó phá vỡ pipeline tuyến tính cứng nhắc của [[RAG truyền thống]] bằng cách phân rã hệ thống thành các module độc lập có thể sắp xếp lại một cách linh hoạt để phù hợp với các tác vụ và yêu cầu cụ thể.
 
 ## Ba thế hệ RAG
 
@@ -34,7 +34,7 @@ Sự phát triển của RAG được chia thành ba thế hệ chính:
 |---|---|---|---|
 | L1 | **Module** (M) | Các khối chức năng lớn, các giai đoạn cốt lõi trong hệ thống. | Indexing, Pre-retrieval, Retrieval, Post-retrieval, Generation, Orchestration, Đánh giá |
 | L2 | **Sub-module** | Các chức năng con chuyên biệt trong mỗi module. | Query Rewriting, HyDE, Re-ranking, Query Expansion, [[Chunk Compression (RAG)]], Query Decomposition |
-| L3 | **Operator** | Các hàm thực thi, thuật toán hoặc thao tác cơ bản cụ thể. | [[Cosine similarity]] cho truy xuất, LLMLingua cho nén chunk, [[Thuật toán — Reranker (Cross-Encoder)|reranker]], compressor... |
+| L3 | **Operator** | Các hàm thực thi, thuật toán hoặc thao tác cơ bản cụ thể. | [[Cosine similarity]] cho truy xuất, [[LLMLingua]] cho nén chunk, [[Thuật toán — Reranker (Cross-Encoder)|reranker]], compressor... |
 
 ---
 
@@ -53,14 +53,14 @@ Sự phát triển của RAG được chia thành ba thế hệ chính:
 
 Kiến trúc Modular RAG cho phép tích hợp và xây dựng các giải pháp RAG tiên tiến:
 
-- **Self-RAG**: Huấn luyện LLM tạo các reflection tokens: `[Retrieve]`, `[IsREL]`, `[IsSUP]`, `[IsUSE]`. Ưu điểm là không thực hiện truy xuất khi không cần thiết, nhưng nhược điểm là yêu cầu fine-tuning.
-- **FLARE (Forward-Looking Active Retrieval)**: Thực hiện lặp có điều kiện: sinh câu → nếu xuất hiện token có xác suất thấp → kích hoạt truy xuất (trigger retrieval) → sinh lại (regenerate).
+- **[[Self-RAG]]**: Huấn luyện LLM tạo các reflection tokens: `[Retrieve]`, `[IsREL]`, `[IsSUP]`, `[IsUSE]`. Ưu điểm là không thực hiện truy xuất khi không cần thiết, nhưng nhược điểm là yêu cầu fine-tuning.
+- **[[FLARE]] (Forward-Looking Active Retrieval)**: Thực hiện lặp có điều kiện: sinh câu → nếu xuất hiện token có xác suất thấp → kích hoạt truy xuất (trigger retrieval) → sinh lại (regenerate).
 - **[[Corrective RAG]] (CRAG)**: Đánh giá chất lượng sau khi truy xuất: nếu điểm số (score) cao → sử dụng; thấp → tìm kiếm trên web; mơ hồ → kết hợp cả hai nguồn.
-- **[[GraphRAG|Graph RAG]]**: Tích hợp [[Knowledge Graph]] để khai thác kết nối thực thể (Node Connectivity), tri thức phân cấp (Hierarchical Knowledge), và suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] (Multi-hop Reasoning). [[GFM-RAG]] sử dụng Graph Foundation Model cho phép graph retrieval có khả năng generalize qua nhiều domain khác nhau.
+- **[[GraphRAG|Graph RAG]]**: Tích hợp [[Knowledge Graph]] để khai thác kết nối thực thể (Node Connectivity), tri thức phân cấp (Hierarchical Knowledge), và suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] ([[Thuật toán — Multi-hop & Bandit|Multi-hop]] Reasoning). [[GFM-RAG]] sử dụng Graph Foundation Model cho phép graph retrieval có khả năng generalize qua nhiều domain khác nhau.
 - **[[Agentic RAG]]**: Nhúng các autonomous AI agents vào pipeline RAG. Phân loại theo [[Agentic RAG Taxonomy]] bao gồm: Single-Agent Router, Multi-Agent, Hierarchical, Corrective Agentic, và Graph-Based Agentic, hoạt động dựa trên 4 design patterns chính: Reflection, Planning, Tool Use, và Multi-Agent Collaboration.
 - **[[A-RAG]] (2026)**: Sử dụng các giao diện truy xuất phân cấp (hierarchical retrieval interfaces), tận dụng khả năng reasoning của các [[Frontier LLMs]].
 - **[[Multimodal RAG]] (MRAG)**: Xử lý đồng thời văn bản, hình ảnh và video.
-- **HM-RAG**: Hierarchical Multi-Agent Multimodal RAG — sự hội tụ của nhiều xu hướng SOTA.
+- **HM-RAG**: Hierarchical Multi-Agent [[Multimodal RAG]] — sự hội tụ của nhiều xu hướng SOTA.
 
 ### Hướng nghiên cứu nổi bật:
 - **[[RAG-RL]]**: Áp dụng Curriculum learning để huấn luyện đồng thời cả retriever lẫn generator.
@@ -81,15 +81,15 @@ Modular RAG là bước trung gian quan trọng giữa [[Advanced RAG]] (chỉ t
 - [[Retrieval Augmented Generation]] — nền tảng
 - Paper gốc: [arXiv 2407.21059](https://alphaxiv.org/abs/2407.21059) (Modular RAG)
 - [arXiv 2501.09136](https://alphaxiv.org/abs/2501.09136) ([[Agentic RAG]])
-- [arXiv 2506.05690](https://alphaxiv.org/abs/2506.05690) (Graph RAG)
-- [arXiv 2502.01113](https://alphaxiv.org/abs/2502.01113) (GFM-RAG)
+- [arXiv 2506.05690](https://alphaxiv.org/abs/2506.05690) ([[GraphRAG|Graph RAG]])
+- [arXiv 2502.01113](https://alphaxiv.org/abs/2502.01113) ([[GFM-RAG]])
 - [arXiv 2602.03442](https://alphaxiv.org/abs/2602.03442) ([[A-RAG]])
 - [arXiv 2504.08748](https://alphaxiv.org/abs/2504.08748) (MRAG)
 - [arXiv 2504.12330](https://alphaxiv.org/abs/2504.12330) (HM-RAG)
-- [arXiv 2503.12759](https://alphaxiv.org/abs/2503.12759) (RAG-RL)
-- [arXiv 2601.02993](https://alphaxiv.org/abs/2601.02993) (Stable-RAG)
+- [arXiv 2503.12759](https://alphaxiv.org/abs/2503.12759) ([[RAG-RL]])
+- [arXiv 2601.02993](https://alphaxiv.org/abs/2601.02993) ([[Stable-RAG]])
 - [arXiv 2505.03275](https://alphaxiv.org/abs/2505.03275) ([[RAG-MCP]])
-- [arXiv 2604.18509](https://alphaxiv.org/abs/2604.18509) (MASS-RAG)
+- [arXiv 2604.18509](https://alphaxiv.org/abs/2604.18509) ([[MASS-RAG]])
 
 ---
 
@@ -117,7 +117,7 @@ stream task are unknown. In this context, rigid fixed-capacity representations
 can be either over or under-accommodating to the task at hand. This leads us
 to ask: can we design a flexible representation that can adapt to multiple down-
 stream tasks with varying computational resources? Our main contribution is
-Matryoshka Representation Learning(MRL) which encodes information at
+[[Matryoshka Representation Learning]](MRL) which encodes information at
 different granularities and allows a single embedding to adapt to the computational
 constraints of downstream tasks. MRL minimally modifies existing representation
 learning pipelines and imposes no additional cost during inference and deployment.
@@ -160,10 +160,10 @@ We introduce
  Matryoshka Representation Learning(MRL) to induce flexibility in the learned
 representation. MRL learns representations of varying capacities within the same high-dimensional
 vector through explicit optimization of O(log(d)) lower-dimensional vectors in a nested fashion,
-hence the name Matryoshka. MRL can be adapted to any existing representation pipeline and
-is easily extended to many standard tasks in computer vision and natural language processing.
+hence the name [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]]. MRL can be adapted to any existing representation pipeline and
+is easily extended to many standard tasks in [[Thị giác Máy tính|computer vision]] and natural language processing.
 Figure 1 illustrates the core idea of Matryoshka Representation Learning(MRL) and the adaptive
-deployment settings of the learned Matryoshka Representations.
+deployment settings of the learned [[Matryoshka Representations]].
 Adaptive Retrieval
 ShortlistingRe-ranking
 Adaptive Classification

@@ -76,8 +76,8 @@ Corrective RAG là một ví dụ về [[Modular RAG]] với mẫu luồng [[Mod
 
 
 - **Type:** Automation / Process
-- **Summary:** Quy trình tự động hóa hàng đêm giúp tổng hợp các nguồn tài liệu thô thành cơ sở tri thức vĩnh viễn.
-- **Aliases:** Claude Routine, Claude Code Routines, Nightly Routine
+- **Summary:** Quy trình tự động hóa hàng đêm giúp tổng hợp các nguồn tài liệu thô thành [[Knowledge base|cơ sở tri thức]] vĩnh viễn.
+- **Aliases:** [[CLAUDE]] Routine, [[Claude Code]] Routines, Nightly Routine
 
 
 - Type: RAG Verification Mechanism

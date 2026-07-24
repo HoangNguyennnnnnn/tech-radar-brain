@@ -13,13 +13,13 @@ updated: '2026-07-24'
 # AutoGPT Platform
 
 Type: Framework & Tooling | Summary: Nền tảng xây dựng và quản lý các agent tự trị thông qua giao diện low-code, [[Forge]], và các tiêu chuẩn tương thích [[AI Agent]].
-Aliases: AutoGPT Core Platform, AutoGPT Platform
+Aliases: [[AutoGPT]] Core Platform, AutoGPT Platform
 
 AutoGPT Platform là hệ thống cốt lõi cung cấp môi trường phát triển và thực thi cho các [[AI Agent]], tích hợp chặt chẽ với [[Forge]] và [[AutoGPT System Requirements]].
 
 ## Kiến trúc và Giao diện Xây dựng Agent
 
-AutoGPT Platform cung cấp **Agent Builder**, một giao diện low-code cho phép người dùng thiết kế và cấu hình AI agent một cách trực quan. Trong hệ thống **Workflow Management**, người dùng xây dựng các agent bằng cách kết nối các khối (blocks), trong đó mỗi khối thực hiện một hành động đơn lẻ (single action). 
+AutoGPT Platform cung cấp **Agent Builder**, một giao diện low-code cho phép người dùng thiết kế và cấu hình [[AI Agent]] một cách trực quan. Trong hệ thống **Workflow Management**, người dùng xây dựng các agent bằng cách kết nối các khối (blocks), trong đó mỗi khối thực hiện một hành động đơn lẻ (single action). 
 
 Để duy trì hoạt động liên tục, **AutoGPT Server** cho phép các agent được kích hoạt tự động bởi các nguồn bên ngoài (external sources) và vận hành xuyên suốt. Các ví dụ điển hình về ứng dụng agent bao gồm:
 - Agent tự động nhận diện các chủ đề đang thịnh hành trên Reddit để tạo ra các video ngắn.

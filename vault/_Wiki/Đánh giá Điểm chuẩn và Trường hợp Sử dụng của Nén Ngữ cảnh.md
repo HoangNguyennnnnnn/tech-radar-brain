@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh
 
 - Type: Đánh giá Benchmark & Ứng dụng (Evaluation Benchmarks & Use Cases)
-- Summary: Kết quả kiểm tra trên các benchmark CoQA, GPQA cùng các ứng dụng thực tế cho agent cá nhân hóa và cơ sở tri thức doanh nghiệp.
+- Summary: Kết quả kiểm tra trên các benchmark CoQA, GPQA cùng các ứng dụng thực tế cho agent cá nhân hóa và [[Knowledge base|cơ sở tri thức]] doanh nghiệp.
 - Aliases: Benchmark Evaluation and Use Cases of Context Compilation
 
 ## Liên quan

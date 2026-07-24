@@ -16,7 +16,7 @@ Theo [[Bản đồ — Các biến thể RAG SOTA]], Agentic RAG là một nhán
 
 ## Mục tiêu
 *   **Tự chủ và linh hoạt:** Các tác nhân có thể tự đưa ra quyết định về khi nào, cái gì và làm thế nào để truy xuất, xử lý thông tin.
-*   **Giải quyết tác vụ phức tạp:** Xử lý các truy vấn [[2WikiMultiHopQA (Benchmark)|đa bước]] (multi-hop), yêu cầu lập kế hoạch và sử dụng nhiều công cụ.
+*   **Giải quyết tác vụ phức tạp:** Xử lý các truy vấn [[2WikiMultiHopQA (Benchmark)|đa bước]] ([[Thuật toán — Multi-hop & Bandit|multi-hop]]), yêu cầu lập kế hoạch và sử dụng nhiều công cụ.
 *   **Cải thiện hiệu suất:** Tối ưu hóa quy trình RAG bằng cách điều chỉnh động các bước dựa trên ngữ cảnh và mục tiêu.
 
 ## Bốn Design Patterns (Mẫu thiết kế) chính
@@ -37,7 +37,7 @@ Chi tiết phân loại có thể tham khảo tại [[Agentic RAG Taxonomy]]. D�
 | **Graph-Based Agentic RAG** | Kết hợp [[GraphRAG]] với agent reasoning | Knowledge-intensive domains |
 
 ## Lưu ý thực tiễn
-Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây thêm coordination complexity, latency, và computational cost. Với các tác vụ truy xuất dữ liệu đơn giản (simple fact retrieval), [[Advanced RAG]] đủ tốt với overhead thấp hơn nhiều.
+Agentic RAG KHÔNG nên thay thế hoàn toàn [[RAG truyền thống]]. Nó gây thêm coordination complexity, latency, và computational cost. Với các tác vụ truy xuất dữ liệu đơn giản (simple fact retrieval), [[Advanced RAG]] đủ tốt với overhead thấp hơn nhiều.
 
 ## Nguồn gốc
 - Paper gốc: <https://alphaxiv.org/abs/2501.09136> (334 likes trên alphaXiv)
@@ -62,9 +62,9 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây th
 ## Bổ sung định lượng từ nguồn
 
 ## Links
-- https://alphaxiv.org/abs/2407.21059 (Modular RAG)
+- https://alphaxiv.org/abs/2407.21059 ([[Modular RAG]])
 - https://alphaxiv.org/abs/2501.09136 (Agentic RAG)
-- https://alphaxiv.org/abs/2506.05690 (Graph RAG)
+- https://alphaxiv.org/abs/2506.05690 ([[GraphRAG|Graph RAG]])
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
 - https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
@@ -75,7 +75,7 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây th
 - https://alphaxiv.org/abs/2604.18509 ([[MASS-RAG]])
 
 
-- Type: AI Agent RAG Paradigm
+- Type: [[AI Agent]] RAG Paradigm
 - Aliases: Agentic RAG, [[Agentic RAG Taxonomy]]
 
 ## Tổng quan

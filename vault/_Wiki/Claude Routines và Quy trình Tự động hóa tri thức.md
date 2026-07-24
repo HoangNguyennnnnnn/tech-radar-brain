@@ -13,8 +13,8 @@ updated: '2026-07-24'
 # Claude Routines và Quy trình Tự động hóa tri thức
 
 - **Type:** Automation / Nightly Routine System
-- **Summary:** Cơ chế tự động hóa định kỳ vận hành bởi [[CLAUDE]] và [[Claude Code]] nhằm tổng hợp, đồng bộ hóa nguồn dữ liệu và duy trì sự ổn định của cơ sở tri thức LLM Wiki.
-- **Aliases:** Claude Routine, Claude Code Routines, Nightly Claude Routine
+- **Summary:** Cơ chế tự động hóa định kỳ vận hành bởi [[CLAUDE]] và [[Claude Code]] nhằm tổng hợp, đồng bộ hóa nguồn dữ liệu và duy trì sự ổn định của [[Knowledge base|cơ sở tri thức]] LLM Wiki.
+- **Aliases:** [[CLAUDE]] Routine, [[Claude Code]] Routines, Nightly Claude Routine
 
 ## Luồng Vận hành Tự động và Nền tảng Đám mây
 Để duy trì tính sống động và cấu trúc chặt chẽ của kho tri thức cá nhân theo triết lý [[Nightly Dreaming (LLM Wiki)]], hệ thống vận hành các tiến trình tự động hóa chuyên sâu:

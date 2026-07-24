@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM
 
 Type: Conceptual Overview
-Summary: Tổng hợp các phương pháp bổ trợ như RAG, Chain-of-Thought và lịch sử bối cảnh kỹ thuật liên quan đến huấn luyện và giảm ảo giác trong mô hình ngôn ngữ.
+Summary: Tổng hợp các phương pháp bổ trợ như RAG, [[Chain-of-Thought]] và lịch sử bối cảnh kỹ thuật liên quan đến huấn luyện và giảm ảo giác trong mô hình ngôn ngữ.
 Aliases: LLM Foundations, Hallucination Mitigation Techniques.
 
 ## Liên quan

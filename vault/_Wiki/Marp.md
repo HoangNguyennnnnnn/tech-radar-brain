@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - Type: Presentation Plugin / Markdown Tool
 - Aliases: `Marp Markdown Slides`, `Marp plugin`
-- Summary: Định dạng slide thuyết trình dựa trên markdown được hỗ trợ bởi plugin Obsidian để tạo bài thuyết trình.
+- Summary: Định dạng slide thuyết trình dựa trên markdown được hỗ trợ bởi plugin [[Obsidian (software)|Obsidian]] để tạo bài thuyết trình.
 
 ## Liên quan
 - [[Obsidian (software)]]

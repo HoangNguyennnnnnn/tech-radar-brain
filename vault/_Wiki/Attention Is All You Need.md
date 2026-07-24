@@ -15,7 +15,7 @@ updated: '2026-07-24'
 # Attention Is All You Need
 
 - **Type**: Bài báo khoa học nền tảng / Kiến trúc học sâu (Deep Learning Architecture)
-- **Summary**: Bài báo giới thiệu kiến trúc Transformer hoàn toàn dựa trên cơ chế tự chú ý (self-attention), loại bỏ hoàn toàn mạng nơ-ron hồi quy (RNN) và mạng tích chập (CNN), trở thành nền tảng cốt lõi cho đa số các mô hình ngôn ngữ lớn (LLM) và mô hình tạo sinh hiện đại.
+- **Summary**: Bài báo giới thiệu [[Kiến trúc Transformer]] hoàn toàn dựa trên cơ chế tự chú ý (self-attention), loại bỏ hoàn toàn mạng nơ-ron hồi quy (RNN) và mạng tích chập (CNN), trở thành nền tảng cốt lõi cho đa số các mô hình ngôn ngữ lớn (LLM) và mô hình tạo sinh hiện đại.
 - **Authors**: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin (8 nhà nghiên cứu thuộc Google Brain / Google Research).
 - **Publication**: Xuất bản tại hội nghị NeurIPS vào năm 2017.
 
@@ -47,7 +47,7 @@ $$\text{head}_i = \text{Attention}(Q W_i^Q, K W_i^K, V W_i^V)$$
 Mỗi head cho phép mô hình tập trung vào các khía cạnh ngữ cảnh và quan hệ cú pháp/ngữ nghĩa khác nhau trong chuỗi.
 
 ### 3. Tăng cường Kiến trúc
-- **Positional Encoding**: Do không sử dụng vòng lặp hồi quy, thứ tự của chuỗi được bổ sung bằng các hàm lượng giác sóng sine/cosine có tần số khác nhau cộng trực tiếp vào embedding đầu vào.
+- **Positional Encoding**: Do không sử dụng vòng lặp hồi quy, thứ tự của chuỗi được bổ sung bằng các hàm lượng giác sóng sine/[[Cosine similarity|cosine]] có tần số khác nhau cộng trực tiếp vào embedding đầu vào.
 - **Residual Connections & Normalization (Add & Norm)**: Sử dụng đường truyền tắt residual $x + \text{SubLayer}(x)$ kết hợp Layer Normalization giúp huấn luyện mạng sâu hàng trăm lớp ổn định.
 - **Feed-Forward Network (FFN)**: Mỗi token đi qua mạng lan truyền tiến biến đổi qua không gian rộng gấp 4 lần ($d_{\text{ff}} = 4 \times d_{\text{model}}$) rồi nén lại, hoạt động như bộ nhớ lưu trữ tri thức thực tế.
 

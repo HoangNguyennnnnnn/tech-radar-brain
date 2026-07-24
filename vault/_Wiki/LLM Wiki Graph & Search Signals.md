@@ -18,7 +18,7 @@ updated: '2026-07-24'
 
 ## Trọng số Liên kết và Tín hiệu Đồ thị
 
-LLM Wiki Graph & Search Signals định nghĩa hệ thống đánh trọng số đồ thị tri thức dựa trên các liên kết thực tế giữa các [[Knowledge base|trang wiki]]. Cụ thể, các liên kết trực tiếp giữa các trang thông qua [[Wiki layer (LLM Wiki)|wikilinks]] có trọng số cơ sở là 3.0 (`weight of 3.0`). Các trang chia sẻ chung một nguồn gốc thô thông qua trường frontmatter sources ([[Raw sources]]) nhận được trọng số liên kết là 4.0 (`weight of 4.0`). 
+LLM Wiki Graph & Search Signals định nghĩa hệ thống đánh trọng số [[Knowledge Graph|đồ thị tri thức]] dựa trên các liên kết thực tế giữa các [[Knowledge base|trang wiki]]. Cụ thể, các liên kết trực tiếp giữa các trang thông qua [[Wiki layer (LLM Wiki)|wikilinks]] có trọng số cơ sở là 3.0 (`weight of 3.0`). Các trang chia sẻ chung một nguồn gốc thô thông qua trường frontmatter sources ([[Raw sources]]) nhận được trọng số liên kết là 4.0 (`weight of 4.0`). 
 
 Đối với phương pháp Adamic-Adar signal, các trang chia sẻ láng giềng chung được điều chỉnh trọng số dựa trên bậc của láng giềng với giá trị là 1.5 (`weight of 1.5`). Thêm vào đó, Type affinity signal cung cấp điểm thưởng cho các trang có cùng kiểu loại ([[Learning Layers (LLM Wiki)|page type]]) với giá trị là 1.0 (`weight of 1.0`).
 

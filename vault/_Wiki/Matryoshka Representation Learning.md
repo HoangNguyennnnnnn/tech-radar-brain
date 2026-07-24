@@ -78,5 +78,5 @@ MRL có khả năng thích ứng mượt mà trên nhiều quy mô dữ liệu, 
 
 
 - Type: Kỹ thuật Học biểu diễn (Representation Learning Technique) / Tối ưu hóa Vector Embedding
-- Summary: Phương pháp học biểu diễn Matryoshka (Matryoshka Representation Learning - MRL) tối ưu hóa các không gian embedding ở nhiều kích thước lồng nhau (nested dimensions), cho phép giảm kích thước vector đến 14 lần mà vẫn giữ nguyên độ chính xác, tối ưu hóa tốc độ tìm kiếm láng giềng gần nhất và phân loại thích ứng.
-- Aliases: MRL, Matryoshka Representations, Học biểu diễn Matryoshka.
+- Summary: Phương pháp học biểu diễn [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]] (Matryoshka Representation Learning - MRL) tối ưu hóa các không gian embedding ở nhiều kích thước lồng nhau (nested dimensions), cho phép giảm kích thước vector đến 14 lần mà vẫn giữ nguyên độ chính xác, tối ưu hóa tốc độ tìm kiếm láng giềng gần nhất và phân loại thích ứng.
+- Aliases: MRL, [[Matryoshka Representations]], Học biểu diễn Matryoshka.

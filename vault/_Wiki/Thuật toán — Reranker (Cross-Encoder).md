@@ -110,7 +110,7 @@ entity k at time t and acts as a surrogate for query relevance, permitting proac
 pinning before queries arrive; we prove an O(√TlogK) regret bound where the
 prediction-error term ε=E[|ϕ t − ˆϕt|] is the only domain-specific quantity. We
 instantiate the framework in two domains:finance, where ϕt is abnormal stock
-volatility predicted by a frozen Llama 3.1 8B classification head (AUROC = 0.728
+volatility predicted by a frozen [[Llama 3.1 8B]] classification head (AUROC = 0.728
 on 76K articles, strict temporal split; 1.49× higher realized forward volatility for
 predicted-material articles); andWikipedia, where ϕt is the Abnormal Edit Ratio
 (AER), a cross-sectionally normalized edit velocity—demonstrating that the same
@@ -177,7 +177,7 @@ applies to any bounded materiality signal (§5).
 5. A formalization ofpredictive CEGAR, extending the reactive CEGAR paradigm to proac-
 tive, prediction-driven refinement, applicable to any domain where knowledge gaps can be
 predicted from streaming signals (§4.7).
-6. Afinance instantiation: abnormal stock volatility as ϕt, scored by a frozen Llama 3.1 8B
+6. Afinance instantiation: [[Abnormal Stock Volatility]] as ϕt, scored by a frozen Llama 3.1 8B
 classification head (AUROC = 0.728, strict temporal split, 1.49× [[Realized Volatility]] ratio for
 predicted-material articles); cumulative regret over 173 matched pairs converges to−20.0
 (mean−0.12/step) (§6.1).
@@ -205,7 +205,7 @@ financial data. Recent work explores LLMs for stock prediction [Lopez-Lira and T
 ## Links
 - https://alphaxiv.org/abs/2407.21059 ([[Modular RAG]])
 - https://alphaxiv.org/abs/2501.09136 ([[Agentic RAG]])
-- https://alphaxiv.org/abs/2506.05690 (Graph RAG)
+- https://alphaxiv.org/abs/2506.05690 ([[GraphRAG|Graph RAG]])
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
 - https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)

@@ -54,5 +54,5 @@ Xem thêm các công cụ tương tự tại [[Wiki Compiler Implementations (In
 
 
 Type: Repository / Tool
-Summary: Tổng quan về kho lưu trữ mã nguồn zhangpelf/wiki-compiler thuộc hệ sinh thái Wiki Compiler.
+Summary: Tổng quan về kho lưu trữ mã nguồn zhangpelf/wiki-compiler thuộc hệ sinh thái [[Wiki Compiler]].
 Aliases: zhangpelf/wiki-compiler, zhangpelf wiki-compiler, zhangpelf-wiki-compiler

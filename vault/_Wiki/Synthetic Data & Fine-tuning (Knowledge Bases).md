@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - **Type**: Technical Process
 - **Summary**: Các công cụ hỗ trợ tạo dữ liệu huấn luyện và tinh chỉnh mô hình ngôn ngữ cho các kho tri thức chuyên biệt.
-- **Aliases**: LLM Fine-tuning tools, Synthetic Data Generation.
+- **Aliases**: LLM Fine-tuning tools, [[Synthetic Data]] Generation.
 
 ## Liên quan
 - [[Knowledge Graph]]

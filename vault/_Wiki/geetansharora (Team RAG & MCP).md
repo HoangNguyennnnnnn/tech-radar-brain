@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - Type: Enterprise Practice / Knowledge Sharing
 - Aliases: `geetansharora knowledge sharing`, `Team RAG and MCP server`
-- Summary: Giải pháp chia sẻ cơ sở tri thức cho đội ngũ thông qua việc triển khai hệ thống RAG và máy chủ MCP.
+- Summary: Giải pháp chia sẻ [[Knowledge base|cơ sở tri thức]] cho đội ngũ thông qua việc triển khai hệ thống RAG và máy chủ MCP.
 
 ## Liên quan
 - [[Knowledge Integration (AI)]]

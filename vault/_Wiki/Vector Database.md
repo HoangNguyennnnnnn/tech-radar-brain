@@ -22,7 +22,7 @@ Type: Công nghệ lưu trữ dữ liệu
 Summary: Hệ thống quản lý cơ sở dữ liệu chuyên dụng để lưu trữ, lập chỉ mục và truy xuất các embedding trong không gian vector đa chiều.
 
 ## Phương pháp và Thuật toán Truy xuất
-Vector Database (còn được gọi là cơ sở dữ liệu vector) là hệ thống chuyên dụng đóng vai trò lưu trữ và truy xuất các embedding dữ liệu trong không gian vector. Để thực hiện các phép tìm kiếm ngữ nghĩa hiệu quả trên tập dữ liệu lớn, các hệ thống Vector database thường triển khai các thuật toán [[Approximate Nearest Neighbor]] nhằm tối ưu hóa tốc độ tìm kiếm thay vì duyệt toàn bộ không gian (exhaustive search). 
+Vector Database (còn được gọi là cơ sở dữ liệu vector) là hệ thống chuyên dụng đóng vai trò lưu trữ và truy xuất các embedding dữ liệu trong không gian vector. Để thực hiện các phép [[Semantic Search|tìm kiếm ngữ nghĩa]] hiệu quả trên tập dữ liệu lớn, các hệ thống Vector database thường triển khai các thuật toán [[Approximate Nearest Neighbor]] nhằm tối ưu hóa tốc độ tìm kiếm thay vì duyệt toàn bộ không gian (exhaustive search). 
 
 Trong hệ sinh thái kỹ thuật hiện đại, các công cụ này phối hợp chặt chẽ với Vector Database, Vector Database, Vector Database, [[Embedding Cache]], và các cấu trúc [[Index (wiki-index.md)]] để duy trì hiệu năng cao cho các tác vụ [[Semantic Search]], [[Similarity Search]], và [[Multi-modal Search]].
 
@@ -33,7 +33,7 @@ Các trường hợp sử dụng cốt lõi của Vector Database bao gồm:
 - [[Multi-modal Search]] (tìm kiếm đa phương thức)
 - Hệ thống gợi ý (recommendation engines)
 - Nhận diện đối tượng (object detection)
-- [[Retrieval-Augmented Generation]] (tạo sinh tăng cường truy hồi)
+- [[Retrieval-Augmented Generation]] (tạo [[Retrieval Augmented Generation|sinh tăng cường truy hồi]])
 
 | Trường hợp sử dụng | Mô tả chức năng | Công nghệ liên quan |
 | :--- | :--- | :--- |

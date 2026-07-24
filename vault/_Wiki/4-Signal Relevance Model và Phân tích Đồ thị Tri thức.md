@@ -12,7 +12,7 @@ updated: '2026-07-24'
 
 # 4-Signal Relevance Model và Phân tích Đồ thị Tri thức
 
-Type: Algorithm / Knowledge Graph
+Type: Algorithm / [[Knowledge Graph]]
 Summary: Mô hình tính toán độ liên quan 4 tín hiệu và thuật toán phân cụm Louvain dùng trong LLM Wiki để quản lý cấu trúc mạng lưới tri thức.
 
 ## Mô hình Liên quan 4 Tín hiệu

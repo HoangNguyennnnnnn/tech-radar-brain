@@ -20,7 +20,7 @@ updated: '2026-07-24'
 
 # Streaming Knowledge Compilation
 
-**Streaming Knowledge Compilation** là một khung phương pháp luận giải quyết bài toán biên dịch tri thức từ một luồng tài liệu liên tục thay đổi vào các [[KV Cache]] được điền sẵn (pre-filled KV caches) của LLM nhằm tối ưu hóa hiệu năng suy luận mà không gặp phải độ trễ truy xuất như RAG truyền thống.
+**Streaming Knowledge Compilation** là một khung phương pháp luận giải quyết bài toán biên dịch tri thức từ một luồng tài liệu liên tục thay đổi vào các [[KV Cache]] được điền sẵn (pre-filled KV caches) của LLM nhằm tối ưu hóa hiệu năng suy luận mà không gặp phải độ trễ truy xuất như [[RAG truyền thống]].
 
 Khung làm việc này giải quyết hạn chế của các phương pháp như [[GraphRAG]], RAPTOR, hoặc WiCER truyền thống vốn giả định một corpus tĩnh (static corpus) — một giả định thường thất bại trong các môi trường thông tin biến động liên tục.
 
@@ -30,7 +30,7 @@ Cho một luồng tài liệu (document stream), một ngân sách token cố đ
 ## Tín hiệu Materiality (Informational Importance)
 Trọng tâm của phương pháp là một tín hiệu materiality:
 $$\phi_t(k, n) \in [0, 1]$$
-Tín hiệu này đánh giá tầm quan trọng thông tin của tài liệu $n$ đối với thực thể $k$ tại thời điểm $t$. Nó đóng vai trò là một đại diện (surrogate) cho độ liên quan của truy vấn, cho phép chủ động ghim (proactive pinning) thông tin vào KV cache trước khi truy vấn thực tế đến.
+Tín hiệu này đánh giá tầm quan trọng thông tin của tài liệu $n$ đối với thực thể $k$ tại thời điểm $t$. Nó đóng vai trò là một đại diện (surrogate) cho độ liên quan của truy vấn, cho phép chủ động ghim (proactive pinning) thông tin vào [[KV Cache]] trước khi truy vấn thực tế đến.
 
 ### Giới hạn hối tiếc (Regret Bound)
 Hệ thống đạt được giới hạn hối tiếc lý thuyết:

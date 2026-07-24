@@ -20,7 +20,7 @@ Hệ thống [[LLM Wiki]] cung cấp khả năng cấu hình linh hoạt cửa s
 - **Wiki Pages:** $60\%$ dung lượng ngữ cảnh 38, 50.
 - **Chat History:** $20\%$ dung lượng ngữ cảnh 38, 50.
 - **System Prompts:** $15\%$ dung lượng ngữ cảnh 38, 50.
-- **Wiki Index:** $5\%$ dung lượng ngữ cảnh 38, 50.
+- **[[Wiki Index]]:** $5\%$ dung lượng ngữ cảnh 38, 50.
 
 Độ sâu lịch sử mặc định cho các phiên trò chuyện (Chat history) là $10$ thông điệp, đồng thời giới hạn mặc định cho số lượng tin nhắn được gửi dưới dạng ngữ cảnh cũng được ấn định là $10$ 40, 41. Việc kích hoạt Vector Search đã cải thiện đáng kể độ hồi tưởng tổng thể (Recall) của pipeline truy xuất từ $58.2\%$ lên $71.4\%$ 39.
 
@@ -34,7 +34,7 @@ Trong quá trình sinh nội dung, tính năng hiển thị suy nghĩ dòng ch�
 \[ \text{npx skills add https://github.com/nashsu/llm\_wiki\_skill.git --skill llm\_wiki\_skill} \]
 67
 
-Để đảm bảo tính tương thích đa nền tảng trên hơn 22 tệp mã nguồn, hệ thống áp dụng một hàm chuẩn hóa đường dẫn thống nhất gọi là `normalizePath` 51, cùng với khả năng tương thích hoàn toàn với hệ thống kho lưu trữ ghi chú [[Obsidian]] để các thư mục wiki được sinh ra có thể hoạt động như một vault Obsidian chuẩn mực 9.
+Để đảm bảo tính tương thích đa nền tảng trên hơn 22 tệp mã nguồn, hệ thống áp dụng một hàm chuẩn hóa đường dẫn thống nhất gọi là `normalizePath` 51, cùng với khả năng tương thích hoàn toàn với hệ thống kho lưu trữ ghi chú [[Obsidian]] để các thư mục wiki được sinh ra có thể hoạt động như một vault [[Obsidian (software)|Obsidian]] chuẩn mực 9.
 
 ## Liên quan
 - [[Prompt engineering]]

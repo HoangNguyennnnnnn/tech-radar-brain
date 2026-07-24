@@ -61,4 +61,4 @@ Nguồn Wikipedia bổ sung: Knowledge base là kho lưu trữ thông tin có c�
 
 
 type: concept
-summary: A knowledge base is a formal collection of sentences or complex structured data with interfaces for queries and updates, originating historically from expert systems.
+summary: A knowledge base is a formal collection of sentences or complex structured data with interfaces for queries and updates, originating historically from [[Expert Systems]].

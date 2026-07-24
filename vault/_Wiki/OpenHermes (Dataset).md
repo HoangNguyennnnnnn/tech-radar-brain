@@ -42,7 +42,7 @@ Object Detection là một tác vụ trong lĩnh vực [[Thị giác Máy tính]
 
 - **Type**: Dataset / Cơ sở dữ liệu huấn luyện LLM
 - **Summary**: OpenHermes (Dataset) (bao gồm OpenHermes-2.5) là tập dữ liệu instruction-tuning và chat quy mô lớn chứa khoảng 1 triệu mẫu, được công bố vào năm 2023 bởi Teknium trên [[Hugging Face]].
-- **Aliases**: OpenHermes-2.5, Open Hermes 2.5 dataset
+- **Aliases**: OpenHermes-2.5, Open [[AI Hermes (Nous Research)|Hermes]] 2.5 dataset
 
 
 Type: Dataset

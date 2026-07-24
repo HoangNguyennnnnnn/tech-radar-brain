@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA
 
 - Type: Benchmark / Khảo sát SOTA
-- Summary: Tổng hợp các phương pháp nén ngữ cảnh kinh điển, trích xuất văn bản, KV cache và kết quả benchmark so sánh với [[Latent Context Compilation]].
+- Summary: Tổng hợp các phương pháp nén ngữ cảnh kinh điển, trích xuất văn bản, [[KV Cache]] và kết quả benchmark so sánh với [[Latent Context Compilation]].
 - Aliases: Context Compression Benchmark, Extractive Pruning Survey
 
 ## Liên quan

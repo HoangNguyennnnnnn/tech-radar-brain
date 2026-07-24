@@ -22,7 +22,7 @@ Quá trình tìm kiếm kiến trúc (architecture search) chỉ ra rằng cấu
 
 Cấu hình chi tiết của các giai đoạn huấn luyện (Stages 0–3) tuân thủ các thông số sau:
 - **Tốc độ học tối đa (Peak LR)**: Encoder ở Stage 1 là $6.0\times 10^{-5}$, Stage 2 là $6.0\times 10^{-5}$, Stage 3 là $3.0\times 10^{-5}$. Adapter ở Stage 0 là $1.0\times 10^{-3}$, Stage 1 là $6.0\times 10^{-5}$, Stage 2 là $6.0\times 10^{-5}$, Stage 3 là $3.0\times 10^{-5}$. LLM ở Stage 2 là $1.0\times 10^{-5}$ và Stage 3 là $3.0\times 10^{-5}$.
-- **Lịch trình LR**: Sử dụng 5% bước làm ấm (warmup steps) với suy giảm cosine đến $1.0\times 10^{-6}$. Bộ tối ưu hóa là AdamW với $\beta_1 = 0.9$ và $\beta_2 = 0.95$.
+- **Lịch trình LR**: Sử dụng 5% bước làm ấm (warmup steps) với suy giảm [[Cosine similarity|cosine]] đến $1.0\times 10^{-6}$. Bộ tối ưu hóa là AdamW với $\beta_1 = 0.9$ và $\beta_2 = 0.95$.
 - **Quy mô Batch và Trình tự**: Kích thước batch toàn cục (global batch size) của LLM là $4$ triệu token với chiều dài chuỗi đặt ở $16384$ token.
 
 ## Hiệu năng và Kết quả Đánh giá Benchmark
@@ -32,10 +32,10 @@ Các đo lường về bộ nhớ GPU đỉnh và thời gian sinh token đầu 
 | :--- | :---: | :---: | :--- |
 | **Qwen 4B Instruct** (Baseline) | $1\times$ | $4\text{k}$ | RULER: $94.41$ |
 | **LCLM 0.6B-4B (Mean)** | $16\times$ | $4\text{k}$ | RULER: $75.06$ |
-| **KVzip** | $8\times$ | $4\text{k}$ | RULER: $90.27$ |
+| **[[KVzip]]** | $8\times$ | $4\text{k}$ | RULER: $90.27$ |
 | **AM-Fast** | $8\times$ | $4\text{k}$ | RULER: $89.63$ |
 | **LCLM 0.6B-4B (Concat)** | $4\times$ | $8\text{k}$ | RULER: $91.50$ |
-| **SnapKV-QA** | $16\times$ | $16\text{k}$ | RULER: $61.96$ |
+| **[[SnapKV]]-QA** | $16\times$ | $16\text{k}$ | RULER: $61.96$ |
 | **LCLM 0.6B-4B (Mean)** | $16\times$ | LongBench (en16) | LongBench En: $39.08$ |
 
 Bên cạnh đó, mô hình tích hợp [[LCLM agent]] phân đoạn đầu vào thành các khối cố định $512$ token để nén và cung cấp công cụ `EXPAND(i)` cho phép mô hình truy xuất lại văn bản gốc của đoạn, giúp cải thiện đáng kể hiệu suất trên các tác vụ tìm kiếm kim đáy trong cỏ (Needle-in-a-Haystack) của [[RULER (Benchmark)]].

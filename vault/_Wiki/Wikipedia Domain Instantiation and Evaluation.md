@@ -21,7 +21,7 @@ Miền Wikipedia thu thập siêu dữ liệu bản sửa đổi cho 25 thực t
 Trong thực nghiệm này, hiện tượng thiên vị lựa chọn thực thể (entity selection bias) đã xuất hiện do việc lựa chọn trước 25 bài báo có tốc độ chỉnh sửa cao. Các chiến lược truy hồi và biên dịch trong môi trường này bao gồm:
 - **No Wiki:** Đạt điểm QA thấp nhất ở mức $3.80$.
 - **FIFO và Oracle:** Đạt điểm QA tối đa ở mức $4.74 \pm 0.60$ với mẫu $N = 232$.
-- **Online WiCER:** Đạt điểm QA tổng hợp là $4.57 \pm 0.74$ với mẫu $N = 119$.
+- **[[Online WiCER]]:** Đạt điểm QA tổng hợp là $4.57 \pm 0.74$ với mẫu $N = 119$.
 
 ## Kết quả Hối hận và So sánh Hiệu năng
 Khác với miền tài chính mang lại mức hối hận âm, việc sử dụng điểm số AER trong môi trường Wikipedia tạo ra hối hận dương là $+16.0$ tổng cộng và $+0.13$ mỗi bước so với mô hình Oracle. Bối cảnh ngữ cảnh phong phú liên tục cải thiện điểm số, so sánh giữa No Wiki (đạt $3.80$) và Oracle (đạt $4.74$). 

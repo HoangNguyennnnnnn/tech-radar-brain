@@ -32,7 +32,7 @@ Claude Code đóng vai trò môi trường thực thi chính cho [[LLM Wiki Comp
 ## Quản lý Tự động hóa và Đồng bộ Bên ngoài
 Chế độ áp dụng plugin được quản lý bằng cách chỉnh sửa trường `mode` trong tệp cấu hình `.wiki-compiler.json` (được tạo bởi lệnh `/wiki-init`, sử dụng schema phiên bản 2) 38, 53, 75. 
 
-Để đồng bộ nội dung bên ngoài như X bookmarks, hệ thống sử dụng **Field Theory CLI** — một công cụ mang giấy phép MIT yêu cầu Node.js phiên bản 20 trở lên và trình duyệt Chrome cho lần đồng bộ cookie đầu tiên 21, 22, 28, 29, 30. Tác vụ tự động đồng bộ nền chạy định kỳ hàng ngày vào lúc 03:00 giờ địa phương 23. Trên hệ điều hành macOS, tính năng này ghi cấu hình `launchd` vào `~/Library/LaunchAgents/dev.llm-wiki-compiler.x-sync.plist` 24. Người dùng có thể hủy lịch trình thông qua lệnh `/fetch-bookmarks schedule x --uninstall` hoặc dùng công cụ `launchctl unload` 26, 27.
+Để đồng bộ nội dung bên ngoài như X bookmarks, hệ thống sử dụng **[[Field Theory CLI]]** — một công cụ mang giấy phép MIT yêu cầu Node.js phiên bản 20 trở lên và trình duyệt Chrome cho lần đồng bộ cookie đầu tiên 21, 22, 28, 29, 30. Tác vụ tự động đồng bộ nền chạy định kỳ hàng ngày vào lúc 03:00 giờ địa phương 23. Trên hệ điều hành macOS, tính năng này ghi cấu hình `launchd` vào `~/Library/LaunchAgents/dev.llm-wiki-compiler.x-sync.plist` 24. Người dùng có thể hủy lịch trình thông qua lệnh `/fetch-bookmarks schedule x --uninstall` hoặc dùng công cụ `launchctl unload` 26, 27.
 
 ## Liên quan
 - [[Tài liệu Tích hợp Obsidian, CLI và Công cụ AI 2026]]

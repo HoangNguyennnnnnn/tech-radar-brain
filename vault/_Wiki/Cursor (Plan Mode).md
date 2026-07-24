@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - Type: AI Code Editor / Development Tool
 - Aliases: `Cursor Plan mode`, `Cursor IDE`
-- Summary: Chế độ Plan Mode trong Cursor được nhận định có nét tương đồng với các hệ thống quản lý tri thức và lập kế hoạch AI agent.
+- Summary: Chế độ Plan Mode trong Cursor được nhận định có nét tương đồng với các hệ thống quản lý tri thức và lập kế hoạch [[AI Agent]].
 
 ## Liên quan
 - [[Công cụ và Thực thi LLM Wiki]]

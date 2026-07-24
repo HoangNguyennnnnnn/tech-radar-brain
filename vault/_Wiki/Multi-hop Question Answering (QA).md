@@ -16,7 +16,7 @@ Multi-hop Question Answering (QA) là một loại tác vụ Question Answering 
 
 **Thách thức:**
 *   Các hệ thống [[Retrieval Augmented Generation|RAG]] hiện tại thường gặp khó khăn với Multi-hop Question Answering (QA) vì chúng có xu hướng mã hóa các đoạn văn bản một cách độc lập. Điều này khiến việc kết nối thông tin giữa các nguồn khác nhau trở nên kém hiệu quả.
-*   Để giải quyết các tác vụ như vậy, các hệ thống RAG truyền thống thường phải sử dụng nhiều bước truy xuất và tạo sinh [[Large Language Model|LLM]] lặp đi lặp lại (ví dụ: [[IRCoT (Iterative Retrieval with Chain-of-Thought)]]) để ghép nối các đoạn văn bản rời rạc. Tuy nhiên, ngay cả khi được thực hiện hoàn hảo, phương pháp này vẫn thường không đủ cho nhiều kịch bản [[Knowledge Integration (AI)]] phức tạp, đặc biệt là các câu hỏi "path-finding multi-hop questions" yêu cầu tìm kiếm đường dẫn trong mạng lưới kiến thức.
+*   Để giải quyết các tác vụ như vậy, các hệ thống [[RAG truyền thống]] thường phải sử dụng nhiều bước truy xuất và tạo sinh [[Large Language Model|LLM]] lặp đi lặp lại (ví dụ: [[IRCoT (Iterative Retrieval with Chain-of-Thought)]]) để ghép nối các đoạn văn bản rời rạc. Tuy nhiên, ngay cả khi được thực hiện hoàn hảo, phương pháp này vẫn thường không đủ cho nhiều kịch bản [[Knowledge Integration (AI)]] phức tạp, đặc biệt là các câu hỏi "path-finding [[Thuật toán — Multi-hop & Bandit|multi-hop]] questions" yêu cầu tìm kiếm đường dẫn trong mạng lưới kiến thức.
 
 **Giải pháp của [[Thuật toán — Graph Boost (PPR)|HippoRAG]]:**
 HippoRAG được thiết kế đặc biệt để giải quyết các thách thức của Multi-hop Question Answering (QA) bằng cách:

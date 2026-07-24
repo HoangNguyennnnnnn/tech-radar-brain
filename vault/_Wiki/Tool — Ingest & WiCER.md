@@ -109,7 +109,7 @@ Nguồn: một bài về "[[Thuật toán — Embeddings (EmbeddingGemma)|Embedd
 - **`max_iter = 2`**: đo cho thấy phần lớn fact được cứu ở vòng 1; vòng 2 vét nốt; quá 2 thì lợi ích giảm dần
   mà token tăng tuyến tính → chốt 2.
 - **`on_parse_fail = 5` trong judge**: nếu LLM trả rác (không có chữ số), coi như **đã đủ** (5) → *dừng*.
-  Chủ ý: WiCER thà **bỏ lỡ một lần vá** còn hơn **lặp vô hạn** khi judge hỏng. (Ngược lại, multi-hop truyền
+  Chủ ý: WiCER thà **bỏ lỡ một lần vá** còn hơn **lặp vô hạn** khi judge hỏng. (Ngược lại, [[Thuật toán — Multi-hop & Bandit|multi-hop]] truyền
   `on_parse_fail=1` để KHÔNG dừng traverse sớm — cùng hàm, hai chế độ, xem [[Tool — Truy hồi (Search, Query, Ask)]].)
 - **`_diagnose_lost` trả rỗng → dừng**: nếu không chỉ ra được fact nào thiếu thì lặp thêm cũng vô nghĩa.
 - **Chỉ probe MỘT fact/lần**: rẻ và nhắm trúng "fact nổi bật dễ bị bỏ"; không cố phủ mọi fact (sẽ đắt). Đây là

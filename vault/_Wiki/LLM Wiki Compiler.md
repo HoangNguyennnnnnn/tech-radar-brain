@@ -14,7 +14,7 @@ updated: '2026-07-24'
 
 - Type: Software Tool / Context Compression System
 - Summary: Công cụ biên dịch tài liệu thô thành wiki chủ đề giúp tiết kiệm khoảng 90% chi phí ngữ cảnh ngữ token, tích hợp hai lớp tài liệu Global và Local.
-- Aliases: Wiki Compiler, ussumant/llm-wiki-compiler GitHub repository, LLM Wiki Compiler v2.1
+- Aliases: [[Wiki Compiler]], ussumant/[[LLM Wiki Pattern by Andrej Karpathy|llm-wiki]]-compiler GitHub repository, LLM Wiki Compiler v2.1
 
 ## Phương pháp Biên dịch và Giảm thiểu Ngữ cảnh
 LLM Wiki Compiler giảm thiểu chi phí ngữ cảnh khoảng 90% bằng cách chuyển đổi các tệp tri thức thô hoặc mã nguồn thành hệ thống wiki theo chủ đề 2. Thay vì phải đọc từ 13 tệp thô trở lên (~3.200 dòng) cho mỗi phiên làm việc, hệ thống chỉ yêu cầu đọc `INDEX` cùng 2 bài viết chủ đề (~330 dòng) 6. 
@@ -33,7 +33,7 @@ Hiệu quả nén chi tiết được tổng hợp qua bảng benchmark sau:
 ## Cấu trúc Tài liệu và Hai lớp Quản lý
 Hệ thống hỗ trợ hai lớp tài liệu gồm [[Global wiki]] và Local wiki 9. Vị trí mặc định của [[Global wiki]] là thư mục `~/Knowledge` 10. Người dùng có thể thay đổi đường dẫn này bằng cách thiết lập biến môi trường `LLM_WIKI_GLOBAL_DIR` trỏ tới các thư mục như `$HOME/CompanyKnowledge` 11.
 
-Đầu ra của wiki bao gồm các tệp markdown thuần túy sử dụng liên kết hai chiều theo phong cách [[Obsidian]] (`wikilinks`) 46. Trong lần chạy biên dịch đầu tiên, tệp `schema.md` được tự động tạo ra trong thư mục đầu ra nhằm định nghĩa cấu trúc cơ sở tri thức 35, 51. Các thành phần `Summary` và `Sources` là bắt buộc trong mảng `article_sections` và không thể bị loại bỏ 54.
+Đầu ra của wiki bao gồm các tệp markdown thuần túy sử dụng liên kết hai chiều theo phong cách [[Obsidian]] (`wikilinks`) 46. Trong lần chạy biên dịch đầu tiên, tệp `schema.md` được tự động tạo ra trong thư mục đầu ra nhằm định nghĩa cấu trúc [[Knowledge base|cơ sở tri thức]] 35, 51. Các thành phần `Summary` và `Sources` là bắt buộc trong mảng `article_sections` và không thể bị loại bỏ 54.
 
 ## Phân loại Mức độ Phủ sóng và Kiểm soát Thời gian
 Hệ thống đánh giá độ tin cậy dựa trên số lượng nguồn trích dẫn:

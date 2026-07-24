@@ -11,6 +11,6 @@ updated: '2026-07-24'
 
 # Bases plugin
 
-- Type: Obsidian Plugin / Note Management Tool
+- Type: [[Obsidian (software)|Obsidian]] Plugin / Note Management Tool
 - Aliases: `Obsidian Bases plugin`, `Bases note manager`
-- Summary: Plugin chính thức Bases được đánh giá là giải pháp thay thế ưu việt hơn Dataview trong việc quản lý ghi chú tại Obsidian.
+- Summary: Plugin chính thức Bases được đánh giá là giải pháp thay thế ưu việt hơn [[Dataview]] trong việc quản lý ghi chú tại Obsidian.

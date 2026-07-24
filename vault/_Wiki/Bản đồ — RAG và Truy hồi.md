@@ -19,7 +19,7 @@ updated: '2026-07-24'
 
 ## Cốt lõi
 - [[Retrieval Augmented Generation]] — [[Large Language Model|LLM]] truy xuất nguồn ngoài trước khi trả lời; nền của cả cụm.
-- [[GraphRAG]] — thêm tầng [[Knowledge Graph]] để trả lời câu hỏi multi-hop mà RAG vector thuần còn yếu.
+- [[GraphRAG]] — thêm tầng [[Knowledge Graph]] để trả lời câu hỏi [[Thuật toán — Multi-hop & Bandit|multi-hop]] mà RAG vector thuần còn yếu.
 
 ## Khâu "retrieval" dựa trên
 - [[Vector Database]] — lưu & tìm vector embedding theo độ gần.
@@ -41,5 +41,5 @@ Cập nhật 2026-06-21: Thêm bản đồ chuyên sâu về các biến thể R
 
 
 - **Type**: Map / Technical Architecture
-- **Summary**: Tổng quan hệ sinh thái các framework và cơ sở dữ liệu hỗ trợ kỹ thuật Retrieval-Augmented Generation.
+- **Summary**: Tổng quan hệ sinh thái các framework và cơ sở dữ liệu hỗ trợ kỹ thuật [[Retrieval-Augmented Generation]].
 - **Aliases**: RAG Ecosystem, Retrieval Frameworks.

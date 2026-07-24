@@ -40,5 +40,5 @@ A-RAG đại diện cho một bước tiến quan trọng hướng tới việc 
 - [[Knowledge base]]
 
 
-- Type: Advanced RAG System (2026)
+- Type: [[Advanced RAG]] System (2026)
 - Aliases: A-RAG

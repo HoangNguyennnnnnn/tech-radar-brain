@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # In praise of memcached blog post
 
 Type: Bài viết blog / Blog Post
-Summary: Bài viết blog "In praise of memcached" xuất bản ngày 2 tháng 6 năm 2026 bàn về hệ thống caching [[Memcached]].
+Summary: Bài viết blog "In praise of [[Memcached]]" xuất bản ngày 2 tháng 6 năm 2026 bàn về hệ thống caching [[Memcached]].
 
 ## Liên quan
 - [[KV Cache Sharing and Disaggregation]]

@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - **Type**: Framework Category
 - **Summary**: Các khung làm việc để điều phối và xây dựng hệ thống đa tác nhân (Multi-agent systems).
-- **Aliases**: Agentic Frameworks, AI Agent Orchestration.
+- **Aliases**: Agentic Frameworks, [[AI Agent]] Orchestration.
 
 ## Liên quan
 - [[Prompt engineering]]

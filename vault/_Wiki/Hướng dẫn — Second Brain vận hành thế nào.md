@@ -49,7 +49,7 @@ Bộ não **không chỉ thêm trang**, mà **tiến hoá** như trí nhớ th�
 - **Lint** (`wiki lint`): orphan / broken link / mâu thuẫn / nguồn không truy được / coverage.
 
 ## Vào não bằng cách nào?
-- **[[AI Agent]]** (Antigravity, Claude…) qua **MCP** — xem [[Tong-quan-ve-MCP-Second-Brain]].
+- **[[AI Agent]]** (Antigravity, [[CLAUDE]]…) qua **MCP** — xem [[Tong-quan-ve-MCP-Second-Brain]].
 - **Dòng lệnh** `sb ...` — xem [[Hướng dẫn — Lệnh & MCP tools]].
 
 → Bắt đầu dùng: [[Hướng dẫn — Sử dụng hằng ngày]].

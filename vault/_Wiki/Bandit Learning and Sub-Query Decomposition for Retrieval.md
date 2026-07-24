@@ -25,7 +25,7 @@ Chính sách phần thưởng nhận biết tính đa dạng dựa trên giới 
 \[
 r(a_t, n)
 \]
-trong đó công thức này kết hợp đồng thời độ liên quan, tính mới dựa trên độ tương tự cô-sin (cosine similarity novelty), và một số hạng giới hạn cận trên tin cậy (upper confidence bound term).
+trong đó công thức này kết hợp đồng thời độ liên quan, tính mới dựa trên độ tương tự cô-sin ([[Cosine similarity]] novelty), và một số hạng giới hạn cận trên tin cậy (upper confidence bound term).
 
 Các siêu tham số được lựa chọn cho khung huấn luyện bao gồm số lượng quan sát tối thiểu $n = 4$, ngưỡng thông tin $\tau = 0.77$, và hệ số kế thừa $\lambda = 0.91$. Riêng đối với chính sách phần thưởng lõm đa dạng (diversity concave reward policy), các siêu tham số được thiết lập lần lượt là $a = 5$ và $b = 15$.
 

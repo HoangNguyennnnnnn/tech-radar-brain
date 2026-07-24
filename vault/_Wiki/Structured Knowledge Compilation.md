@@ -65,7 +65,7 @@ Khái niệm cốt lõi là sử dụng một [[Materiality Signal (ϕt)]] để
 *   **Minimizing Cumulative Regret:** Mục tiêu tối ưu hóa so với một oracle có khả năng nhìn trước hoàn hảo.
 
 **Thuật toán liên quan:**
-[[Online WiCER]] là một thuật toán cụ thể triển khai khuôn khổ Streaming Knowledge Compilation.
+[[Online WiCER]] là một thuật toán cụ thể triển khai khuôn khổ [[Streaming Knowledge Compilation]].
 
 **Ứng dụng:**
 Khuôn khổ này đã được minh họa trong hai lĩnh vực:

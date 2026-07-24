@@ -13,10 +13,10 @@ updated: '2026-07-24'
 # qmd
 
 Type: Công cụ tìm kiếm / Tìm kiếm Cục bộ
-Summary: Công cụ tìm kiếm cục bộ cho tệp markdown với BM25, tìm kiếm vector và LLM re-ranking.
+Summary: Công cụ tìm kiếm cục bộ cho tệp markdown với [[Thuật toán — BM25|BM25]], tìm kiếm vector và LLM re-ranking.
 Aliases: qmd search engine, qmd
 
-qmd là một công cụ tìm kiếm cục bộ (local search engine) được thiết kế tối ưu cho các tệp markdown (qmd). Khác với các hệ thống tìm kiếm truyền thống, qmd kết hợp đồng thời kỹ thuật tìm kiếm hỗn hợp giữa [[Thuật toán — BM25]] và vector search, kết hợp cùng cơ chế [[Re-ranking (RAG)]] bằng LLM nhằm mang lại độ chính xác cao nhất khi truy xuất thông tin từ [[Wiki layer (LLM Wiki)]] trong hệ thống [[LLM Wiki Pattern by Andrej Karpathy]].
+qmd là một công cụ tìm kiếm cục bộ (local search engine) được thiết kế tối ưu cho các tệp markdown (qmd). Khác với các hệ thống tìm kiếm truyền thống, qmd kết hợp đồng thời kỹ thuật tìm kiếm hỗn hợp giữa [[Thuật toán — BM25]] và vector search, kết hợp cùng cơ chế [[Re-ranking (RAG)]] bằng LLM nhằm mang lại độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] nhất khi truy xuất thông tin từ [[Wiki layer (LLM Wiki)]] trong hệ thống [[LLM Wiki Pattern by Andrej Karpathy]].
 
 ## Liên quan
 - [[Semantic Search]]

@@ -11,17 +11,17 @@ updated: '2026-07-24'
 
 # Hippocampus (HippoRAG)
 
-- Type: Mô hình trí nhớ dài hạn sinh học / Kiến trúc RAG đồ thị tri thức
+- Type: Mô hình trí nhớ dài hạn sinh học / Kiến trúc [[GraphRAG|RAG đồ thị]] tri thức
 - Summary: Hippocampus (HippoRAG) (hoặc HippoRAG) là phương pháp truy hồi tăng cường thế hệ mới lấy cảm hứng từ cấu trúc bộ nhớ dài hạn của con người, tích hợp các thành phần mô phỏng vùng [[Neocortex (HippoRAG)]] và vùng đệm vỏ não để tối ưu hóa truy vấn đa chặng ([[Multi-hop Question Answering (QA)]]).
 - Aliases: HippoRAG, Hippocampal Graph RAG
 
 ## Cơ chế Sinh học và Nguyên lý Hoạt động
 Hệ thống trí nhớ con người được cấu thành từ ba thành phần chính, chịu trách nhiệm thực hiện hai tiến trình cốt lõi là phân tách mẫu (pattern separation) và hoàn thiện mẫu (pattern completion). Trong đó, tiểu vùng CA3 sub-region thực thi một mạng lưới nơ-ron kết nối dày đặc, đóng vai trò cốt lõi cho các hệ thống bộ nhớ phụ thuộc ngữ cảnh. Hippocampus (HippoRAG) mô phỏng trực tiếp nguyên lý này bằng cách kết hợp một mạng lưới các mối liên kết (web of associations) trong chỉ mục hải mã và thuật toán tìm kiếm đồ thị để xác định mức độ liên quan và truy hồi văn bản. 
 
-Phương pháp này sử dụng toàn bộ các thành phần có sẵn (off-the-shelf) mà không cần huấn luyện thêm bất kỳ trọng số nào. Khi tích hợp kiến thức mới, Hippocampus (HippoRAG) có thể cập nhật liên tục bằng cách đơn giản là thêm các cạnh mới vào đồ thị tri thức của nó. Quá trình lập chỉ mục (indexing process) tạo ra một ma trận $P$ có kích thước $|N| cụm \times |P|$ văn bản, biểu diễn tần suất xuất hiện của mỗi cụm danh từ (noun phrase) trong từng đoạn văn bản.
+Phương pháp này sử dụng toàn bộ các thành phần có sẵn (off-the-shelf) mà không cần huấn luyện thêm bất kỳ trọng số nào. Khi tích hợp kiến thức mới, Hippocampus (HippoRAG) có thể cập nhật liên tục bằng cách đơn giản là thêm các cạnh mới vào [[Knowledge Graph|đồ thị tri thức]] của nó. Quá trình lập chỉ mục (indexing process) tạo ra một ma trận $P$ có kích thước $|N| cụm \times |P|$ văn bản, biểu diễn tần suất xuất hiện của mỗi cụm danh từ (noun phrase) trong từng đoạn văn bản.
 
 ## Thuật toán Truy hồi và Tối ưu hóa Đồ thị
-Để mô phỏng quá trình tìm kiếm đồ thị hiệu quả trong truy hồi trực tuyến (online retrieval), Hippocampus (HippoRAG) tận dụng Personalized PageRank algorithm (PPR). Thuật toán PPR này được chạy trên hệ thống phần cứng gồm hai bộ vi xử lý AMD EPYC 7513 32-Core. Hệ số giảm chấn (damping factor) của PPR được thiết lập cố định ở mức $0.5$.
+Để mô phỏng quá trình tìm kiếm đồ thị hiệu quả trong truy hồi trực tuyến (online retrieval), Hippocampus (HippoRAG) tận dụng Personalized [[PageRank]] algorithm (PPR). Thuật toán PPR này được chạy trên hệ thống phần cứng gồm hai bộ vi xử lý AMD EPYC 7513 32-Core. Hệ số giảm chấn (damping factor) của PPR được thiết lập cố định ở mức $0.5$.
 
 Bên cạnh đó, các siêu tham số cấu hình chính trong quá trình vận hành bao gồm ngưỡng đồng nghĩa $\tau$ (synonymy threshold) được đặt ở mức $0.8$, và LLM mặc định sử dụng là GPT-3.5-turbo-1106 với nhiệt độ (temperature) bằng $0$.
 
@@ -40,7 +40,7 @@ Về mặt chi phí và tốc độ truy hồi trực tuyến, phương pháp tr
 
 ## Phân tích Lỗi và Nền tảng Tham chiếu
 Trong quá trình phân tích 100 trường hợp lỗi của Hippocampus (HippoRAG) trên tập dữ liệu MuSiQue:
-- Các giới hạn về Nhận dạng Thực thể Có tên (NER limitations) chiếm **48%** tổng số lỗi.
+- Các giới hạn về [[Named entity recognition|Nhận dạng Thực thể]] Có tên (NER limitations) chiếm **48%** tổng số lỗi.
 - Trích xuất thông tin mở (OpenIE) không chính xác hoặc bị thiếu chiếm **28%** số lỗi.
 - Thuật toán Personalized PageRank algorithm (PPR) đóng góp **24%** số lỗi còn lại.
 

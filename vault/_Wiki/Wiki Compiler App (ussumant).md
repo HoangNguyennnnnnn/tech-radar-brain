@@ -22,11 +22,11 @@ Dự án của **ussumant** là một bản cài đặt của mô hình [[Wiki C
 - **Tiết kiệm 90% Token:** Bằng cách biến hàng nghìn dòng code và log thành một vài trang Wiki cô đọng, [[Large Language Model|LLM]] chỉ cần đọc `INDEX.md` và các trang tóm tắt, giúp giảm đáng kể chi phí token mỗi lần khởi động phiên chat mới.
 - **Coverage Indicators (Chỉ báo mức độ bao phủ):** Mỗi phần trong Wiki đều được AI gắn thẻ độ tin cậy (ví dụ: `[coverage: high -- 15 sources]`). Tính năng này giúp người đọc biết được đoạn nào có thể tin tưởng hoàn toàn vào Wiki, đoạn nào thiếu thông tin và cần phải quay lại đọc file mã nguồn gốc.
 - **Graph Visualization:** Tích hợp tính năng vẽ [[Knowledge Graph]] trực tiếp trên trình duyệt bằng giao diện Canvas để khám phá các kết nối.
-- **Auto-Sync Bookmarks:** Cung cấp công cụ lấy tự động (fetch) các bài lưu từ mạng xã hội X (Twitter) hay Readwise để biến chúng thành tài nguyên thô (raw sources).
+- **Auto-Sync Bookmarks:** Cung cấp công cụ lấy tự động (fetch) các bài lưu từ mạng xã hội X (Twitter) hay Readwise để biến chúng thành tài nguyên thô ([[Raw sources]]).
 
 ## Cập nhật [2026-07-24]
 
-Wiki Compiler App (ussumant) (còn gọi là `llm-wiki-compiler`) là một plugin tương thích với Claude Code và Codex, được thiết kế để biên dịch các tệp markdown tản mạn hoặc toàn bộ mã nguồn (`codebase`) thành một hệ thống Wiki dựa trên chủ đề theo [[LLM Wiki Pattern by Andrej Karpathy]].
+Wiki Compiler App (ussumant) (còn gọi là `llm-wiki-compiler`) là một plugin tương thích với [[Claude Code]] và Codex, được thiết kế để biên dịch các tệp markdown tản mạn hoặc toàn bộ mã nguồn (`codebase`) thành một hệ thống Wiki dựa trên chủ đề theo [[LLM Wiki Pattern by Andrej Karpathy]].
 
 == Tổng quan về tính năng
 Công cụ này giúp giảm đáng kể chi phí ngữ cảnh (context cost) — khoảng 90% — bằng cách cho phép [[AI Agent]] đọc Wiki đã tổng hợp thay vì phải quét hàng trăm tệp thô trong mỗi phiên làm việc. Kiến trúc này dựa trên nguyên lý tri thức tích lũy thay vì phân mảnh.
@@ -41,7 +41,7 @@ Các thành phần và lệnh chính trong workflow:
 
 == Global và Local Wikis
 Plugin hỗ trợ hai lớp lưu trữ:
-- **Global wiki**: Thường nằm tại `~/Knowledge`, dùng cho các liên kết chéo toàn cục, ý tưởng, nghiên cứu, sách báo và các pattern tái sử dụng.
+- **[[Global wiki]]**: Thường nằm tại `~/Knowledge`, dùng cho các liên kết chéo toàn cục, ý tưởng, nghiên cứu, sách báo và các pattern tái sử dụng.
 - **Local wiki**: Nằm tại thư mục hiện tại của repository chứa tệp `.wiki-compiler.json`, dùng cho kiến trúc đặc thù của dự án, quyết định thiết kế và tài liệu vận hành.
 
 == Codebase Mode (v2.0+)

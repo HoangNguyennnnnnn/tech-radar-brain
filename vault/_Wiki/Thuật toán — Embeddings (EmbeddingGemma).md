@@ -77,7 +77,7 @@ nhưng **CPU 3.5× chậm** — `bench-qwen3.md`). Cache-key gồm tên model �
 ## 8. Nguồn (THẬT)
 
 - **EmbeddingGemma** — Google, họ Gemma (`onnx-community/embeddinggemma-300m-ONNX`).
-- **Matryoshka Representation Learning** — Kusupati et al., arXiv **2205.13147** (2022).
+- **[[Matryoshka Representation Learning]]** — Kusupati et al., arXiv **2205.13147** (2022).
 - **Sentence embeddings / mean-pooling** — Reimers & Gurevych, *"[[Sentence-BERT]]"* (arXiv 1908.10084, 2019).
 
 ## Liên quan

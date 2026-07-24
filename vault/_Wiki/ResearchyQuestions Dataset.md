@@ -23,7 +23,7 @@ Phiên bản ResearchyQuestions cuối cùng được sử dụng cho các mục
 
 ## Hiệu năng Đánh giá
 
-Khi áp dụng các chiến lược truy hồi dựa trên học tập băng-địt (như đã nêu trong [[Bandit Learning and Sub-Query Decomposition for Retrieval]]), cả hai chính sách chỉ khai thác (exploitation-only) và chỉ khám phá (exploration-only) đều đạt mức độ chính xác (precision) là $0.14$ trên tập ResearchyQuestions Dataset. Không gian siêu tham số của phương pháp tiếp cận học tăng cường top-$k = 5$ trên tập dữ liệu này cũng được tối ưu hóa thông qua các thuật toán tối ưu hóa Bayes để tìm ra cấu hình tốt nhất cho các mục tiêu đánh giá.
+Khi áp dụng các chiến lược truy hồi dựa trên học tập băng-địt (như đã nêu trong [[Bandit Learning and Sub-Query Decomposition for Retrieval]]), cả hai chính sách chỉ khai thác (exploitation-only) và chỉ khám phá (exploration-only) đều đạt mức độ chính xác (precision) là $0.14$ trên tập ResearchyQuestions Dataset. Không gian siêu tham số của phương pháp tiếp cận [[Học tăng cường]] top-$k = 5$ trên tập dữ liệu này cũng được tối ưu hóa thông qua các thuật toán tối ưu hóa Bayes để tìm ra cấu hình tốt nhất cho các mục tiêu đánh giá.
 
 ## Liên quan
 - [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan]]

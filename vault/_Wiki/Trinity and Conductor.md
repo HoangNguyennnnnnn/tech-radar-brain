@@ -16,7 +16,7 @@ updated: '2026-07-24'
 - **Summary**: Bộ đôi phương pháp nghiên cứu cốt lõi từ ICLR 2026 bao gồm mô hình điều phối viên LLM tiến hóa (Trinity) và phương pháp học chiến lược điều phối ngôn ngữ tự nhiên (The Conductor).
 - **Aliases**: Trinity, The Conductor, Trinity Sakana AI
 
-Trinity and Conductor là nền tảng nghiên cứu đột phá trong lĩnh vực tác nhân AI và điều phối học tập được trình bày tại hội nghị ICLR 2026, đóng vai trò là nền tảng kỹ thuật trọng tâm cho các hệ thống như [[Sakana Fugu]].
+Trinity and Conductor là nền tảng nghiên cứu đột phá trong lĩnh vực [[AI Agent|tác nhân AI]] và điều phối học tập được trình bày tại hội nghị ICLR 2026, đóng vai trò là nền tảng kỹ thuật trọng tâm cho các hệ thống như [[Sakana Fugu]].
 
 ### Các Thành phần Cốt lõi
 * **Trinity**: Còn gọi là *Trinity Sakana AI*, đây là mô hình điều phối viên LLM tiến hóa (evolved LLM coordinator) được thiết kế nhằm tối ưu hóa sự tương tác và phân rã công việc giữa các mô hình thành phần.

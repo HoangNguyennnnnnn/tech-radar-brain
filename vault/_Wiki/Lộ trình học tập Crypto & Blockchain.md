@@ -13,7 +13,7 @@ updated: '2026-07-24'
 # Lộ trình học tập Crypto & Blockchain
 
 - Type: Domain Overview / Learning Roadmap
-- Summary: Tổng quan về hệ sinh thái tiền mã hóa và công nghệ chuỗi khối, bao gồm các mốc lịch sử, phân loại ví, mạng lưới, tiêu chuẩn token và bảo mật.
+- Summary: Tổng quan về hệ sinh thái [[Cryptocurrency|tiền mã hóa]] và [[Blockchain|công nghệ chuỗi khối]], bao gồm các mốc lịch sử, phân loại ví, mạng lưới, tiêu chuẩn token và bảo mật.
 - Aliases: Cryptocurrency and Blockchain Roadmap, Lộ trình học tập Crypto & Blockchain
 
 ## Tổng quan và Nền tảng Kỹ thuật
@@ -37,8 +37,8 @@ Bên cạnh đó, các [[Ví tiền mã hóa]] sử dụng [[Seed Phrase]] bao g
 ## Mạng lưới, Layer và Phát triển Ứng dụng
 
 Hệ sinh thái [[Blockchain]] phân tầng rõ rệt từ lớp nền tảng đến các giải pháp mở rộng:
-- **Layer 1:** Ethereum là nền tảng hợp đồng thông minh hàng đầu.
-- **Layer 2:** Arbitrum, Optimism, và Base đóng vai trò mở rộng quy mô, tăng tốc độ và giảm phí giao dịch.
-- **Môi trường Testnet:** Sepolia và Devnet là các môi trường thử nghiệm nơi người dùng có thể nhận coin faucet miễn phí để kiểm thử ứng dụng.
+- **[[Layer 1]]:** Ethereum là nền tảng hợp đồng thông minh hàng đầu.
+- **[[Layer 2]]:** Arbitrum, Optimism, và Base đóng vai trò mở rộng quy mô, tăng tốc độ và giảm phí giao dịch.
+- **Môi trường [[Testnet]]:** Sepolia và Devnet là các môi trường thử nghiệm nơi người dùng có thể nhận coin faucet miễn phí để kiểm thử ứng dụng.
 
 Để bảo vệ tài khoản và giao dịch trên các nền tảng Web3, người dùng bắt buộc phải áp dụng [[Xác thực 2 lớp]] thông qua các công ứng dụng phổ biến như [[Google Authenticator]].

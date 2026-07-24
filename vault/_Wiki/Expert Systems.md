@@ -77,7 +77,7 @@ Expert Systems được ứng dụng rộng rãi trong các lĩnh vực đòi h�
 
 
 - **Type**: Historical AI / System Architecture
-- **Summary**: Hệ chuyên gia là các hệ thống dựa trên tri thức tiên phong sử dụng thuật ngữ cơ sở tri thức trong lĩnh vực trí tuệ nhân tạo biểu tượng.
+- **Summary**: Hệ chuyên gia là các hệ thống dựa trên tri thức tiên phong sử dụng thuật ngữ [[Knowledge base|cơ sở tri thức]] trong lĩnh vực trí tuệ nhân tạo biểu tượng.
 
 
 type: concept

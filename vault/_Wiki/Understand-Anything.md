@@ -13,8 +13,8 @@ updated: '2026-07-24'
 # Understand-Anything
 
 Type: Công cụ / Mã nguồn mở
-Summary: Công cụ mã nguồn mở phân tích mã nguồn thành đồ thị tri thức tương tác, hỗ trợ đa agent và tương thích với nhiều trợ lý AI dòng lệnh.
-Aliases: [Understand-Anything, Egonex-AI/Understand-Anything, understand-anything.com]
+Summary: Công cụ mã nguồn mở phân tích mã nguồn thành [[Knowledge Graph|đồ thị tri thức]] tương tác, hỗ trợ đa agent và tương thích với nhiều trợ lý AI dòng lệnh.
+Aliases: [Understand-Anything, [[Egonex]]-AI/Understand-Anything, understand-anything.com]
 
 ## Tổng quan và Thông số Dự án
 Understand-Anything (do Lum1104 khởi tạo ban đầu, hiện thuộc sở hữu và phát hành bởi Yuxiang Lin cùng Infinite Universe, Inc. dưới [[MIT License]]) là một kho lưu trữ mã nguồn mở nổi bật trên GitHub (`Egonex-AI/Understand-Anything`) đạt 64.4k stars, 5.3k forks, 205 watching, 601 commits, và 7 releases (phiên bản mới nhất là `v2.7.3` ra mắt ngày 19 tháng 5 năm 2026). Công cụ này biến mã nguồn thành đồ thị tri thức tương tác tại `understand-anything.com`. 
@@ -30,7 +30,7 @@ Công cụ tự động nhóm mã nguồn thành năm tầng kiến trúc tiêu 
 
 ## Tích hợp Môi trường và Trợ lý AI
 Understand-Anything tích hợp sâu rộng với hệ sinh thái trợ lý lập trình hiện đại như [[Claude Code]], Codex, [[Cursor (Plan Mode)]], Copilot, và Gemini CLI. Người dùng có thể cài đặt thông qua các phương thức sau:
-- **Claude Code:** Cài đặt nguyên bản bằng lệnh `/plugin marketplace add Egonex-AI/Understand-Anything` hoặc `/plugin install understand-anything`.
+- **[[Claude Code]]:** Cài đặt nguyên bản bằng lệnh `/plugin marketplace add Egonex-AI/Understand-Anything` hoặc `/plugin install understand-anything`.
 - **macOS / Linux:** Sử dụng lệnh `curl` để thực thi tập lệnh `install.sh` từ nhánh chính của GitHub.
 - **Windows:** Sử dụng lệnh `iwr` để thực thi tập lệnh `install.ps1`.
 Trình cài đặt sẽ nhân bản kho lưu trữ vào thư mục `~/.understand-anything/repo` và tạo các liên kết mềm (symlinks) phù hợp.

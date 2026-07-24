@@ -23,4 +23,4 @@ Spaced repetition là một kỹ thuật học tập dựa trên bằng chứng 
 Phương pháp này tận dụng hiệu quả tâm lý học gọi là [[spacing effect]] (hiệu ứng khoảng cách). Trong quá trình ôn tập, các thẻ ghi nhớ mới được giới thiệu hoặc các thẻ có độ khó cao hơn sẽ được hiển thị với tần suất thường xuyên hơn. Ngược lại, những thẻ cũ hơn và ít khó hơn sẽ được giảm tần suất xuất hiện. Việc phân bổ thời gian thông minh này đã được chứng minh là làm tăng đáng kể tốc độ học tập (rate of learning).
 
 ## Liên kết hệ thống
-- Spaced repetition có mối liên hệ mật thiết với các mô hình ghi nhớ dài hạn như Spaced repetition, [[Spacing effect]] và các hệ thống quản lý tri thức cá nhân ([[Personal Knowledge Management]]).
+- Spaced repetition có mối liên hệ mật thiết với các mô hình ghi nhớ dài hạn như Spaced repetition, [[Spacing effect]] và các hệ thống [[Personal Knowledge Management|quản lý tri thức cá nhân]] ([[Personal Knowledge Management]]).

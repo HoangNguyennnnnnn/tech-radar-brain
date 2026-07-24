@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # Tài liệu Tham khảo và Hệ sinh thái SOTA liên quan
 
 - Type: Tài liệu Tham khảo & Tổng quan Hệ sinh thái (Related Work & Ecosystem)
-- Summary: Danh mục các công trình nghiên cứu, mô hình và thư viện mã nguồn mở liên quan đến nén ngữ cảnh, xử lý văn bản dài và kiến trúc Transformer từ năm 2016 đến 2026.
+- Summary: Danh mục các công trình nghiên cứu, mô hình và thư viện mã nguồn mở liên quan đến nén ngữ cảnh, xử lý văn bản dài và [[Kiến trúc Transformer]] từ năm 2016 đến 2026.
 - Aliases: Related works LCLM, SOTA context compression ecosystem
 
 ## Liên quan

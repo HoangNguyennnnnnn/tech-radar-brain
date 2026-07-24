@@ -10,7 +10,7 @@ updated: '2026-07-24'
 ---
 
 # 2WikiMultiHopQA (Benchmark)
-Type: Dataset / Multi-hop Question Answering Benchmark
+Type: Dataset / [[Thuật toán — Multi-hop & Bandit|Multi-hop]] Question Answering Benchmark
 Aliases: 2WikiMultiHopQA Dataset
 
 **2WikiMultiHopQA (Benchmark)** là một tập dữ liệu benchmark phổ biến cho các tác vụ trả lời câu hỏi đa chặng. Tập dữ liệu này chứa 6.119 phân đoạn văn bản và 42.694 nút duy nhất. Khi thực hiện đánh giá, số bước suy luận tối đa được cấu hình là 2 cho cả 2WikiMultiHopQA và [[HotpotQA (Benchmark)]].

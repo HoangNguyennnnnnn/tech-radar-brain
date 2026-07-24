@@ -15,7 +15,7 @@ type: architecture
 summary: Cơ chế tự động hóa, kiểm tra chất lượng và các biến thể mã nguồn mở của hệ thống LLM Wiki.
 
 ## Tự động hóa Tác vụ và Kiểm tra Sức khỏe Hệ thống
-Trong mô hình LLM-Wiki (Karpathy), [[LLM Agent]] đóng vai trò chủ đạo trong việc xây dựng các chi tiết chuyên sâu thông qua sự cộng tác tương tác với người dùng. Người dùng không trực tiếp viết hay duy trì wiki, mà [[Large Language Model|LLM]] sẽ thực hiện các chỉnh sửa dựa trên ngữ cảnh hội thoại. Để đảm bảo độ bền vững của cấu trúc, [[Large Language Model|LLM]] thực hiện các đợt kiểm tra sức khỏe định kỳ (*health-check*) nhằm phát hiện và xử lý:
+Trong mô hình [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy), [[LLM Agent]] đóng vai trò chủ đạo trong việc xây dựng các chi tiết chuyên sâu thông qua sự cộng tác tương tác với người dùng. Người dùng không trực tiếp viết hay duy trì wiki, mà [[Large Language Model|LLM]] sẽ thực hiện các chỉnh sửa dựa trên ngữ cảnh hội thoại. Để đảm bảo độ bền vững của cấu trúc, [[Large Language Model|LLM]] thực hiện các đợt kiểm tra sức khỏe định kỳ (*health-check*) nhằm phát hiện và xử lý:
 - Các mâu thuẫn thông tin ([[Case 5 — Mâu thuẫn (thông tin trái nhau)]]).
 - Các tuyên bố đã cũ hoặc lỗi thời ([[Case 6 — Supersede (claim cũ sai)]]).
 - Các trang mồ côi (*orphan pages*), trang còn thiếu, thiếu liên kết chéo hoặc các khoảng trống dữ liệu (*data gaps*).
@@ -29,8 +29,8 @@ Sự phát triển của hệ thống ghi nhận sự đóng góp từ cộng đ
 - Các cơ chế dự phòng như chuỗi chuyển đổi mô hình (model fallback chains) tỏ ra cực kỳ hữu ích khi mô hình [[Large Language Model|LLM]] chính gặp sự cố quá thời gian (*timeout*) giữa chừng trong quá trình biên dịch. Cơ chế này phối hợp nhịp nhàng với các tác nhân tự động chạy ngầm (*autonomous worker*) để đảm bảo quá trình nạp liệu diễn ra liên tục.
 
 Về mặt công cụ truy xuất và bổ trợ:
-- [[Dataview]]: Plugin của Obsidian cho phép thực hiện các truy vấn dựa trên trường frontmatter của trang. Tuy nhiên, plugin [[Bases plugin]] (first-party) cũng được đánh giá là một lựa chọn tối ưu cho việc truy vấn dữ liệu.
-- [[qmd]]: Công cụ tìm kiếm cục bộ dành cho tệp markdown hỗ trợ tìm kiếm lai ghép kết hợp [[Thuật toán — BM25]] và vector search đi kèm khả năng tái xếp hạng bằng [[Large Language Model|LLM]] hoàn toàn chạy trên thiết bị (*on-device*).
+- [[Dataview]]: Plugin của [[Obsidian (software)|Obsidian]] cho phép thực hiện các truy vấn dựa trên trường frontmatter của trang. Tuy nhiên, plugin [[Bases plugin]] (first-party) cũng được đánh giá là một lựa chọn tối ưu cho việc truy vấn dữ liệu.
+- [[qmd]]: Công cụ tìm kiếm cục bộ dành cho tệp markdown hỗ trợ [[Thuật toán — Hybrid Search|tìm kiếm lai]] ghép kết hợp [[Thuật toán — BM25]] và vector search đi kèm khả năng tái xếp hạng bằng [[Large Language Model|LLM]] hoàn toàn chạy trên thiết bị (*on-device*).
 
 Một số thách thức kỹ thuật thực tế cũng được ghi nhận, chẳng hạn như việc các [[Large Language Model|LLM]] không thể đọc nguyên bản các tệp markdown chứa hình ảnh nội dòng trong một lần duyệt duy nhất (*one pass*). Đồng thời, trong một số cấu hình sử dụng Genkit schema enforcement, hệ thống phải chuyển đổi từ việc ép buộc cấu trúc sang phân tích cú pháp JSON thủ công do Gemini liên tục gặp lỗi khi xuất dữ liệu có cấu trúc.
 

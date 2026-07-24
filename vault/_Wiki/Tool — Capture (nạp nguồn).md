@@ -19,4 +19,4 @@ updated: '2026-07-24'
 
 - Type: Ingestion Tool / Browser Extension
 - Aliases: `Obsidian Web Clipper`, `Source collection tool`
-- Summary: Tiện ích mở rộng trình duyệt Obsidian Web Clipper chuyển đổi bài viết web thành markdown để thu thập nguồn.
+- Summary: Tiện ích mở rộng trình duyệt [[Obsidian Web Clipper]] chuyển đổi bài viết web thành markdown để thu thập nguồn.

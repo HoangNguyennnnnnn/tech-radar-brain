@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 Type: Evaluation Framework
 Summary: Phương pháp kiểm tra tính nhất quán đầu ra giữa hai mô hình ngôn ngữ lớn để phát hiện ảo giác.
-Aliases: LM vs LM, Cohen et al. (2023).
+Aliases: [[LM vs LM]], Cohen et al. (2023).
 
 ## Liên quan
 - [[LLM-as-Judge Evaluation and Kripke Structure M]]

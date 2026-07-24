@@ -18,7 +18,7 @@ updated: '2026-07-24'
 
 ## Cơ chế và Các Phương pháp Phi Mạng Neural
 
-Các hệ thống trí tuệ nhân tạo không dựa trên mạng neural ([[AI without networks]]) cung cấp các cách tiếp cận hiệu quả và chính xác cao cho việc phân tích dữ liệu mà không đòi hỏi hạ tầng tính toán khổng lồ. Bài viết được công bố vào ngày 11.01.2024 với thời gian đọc ước tính khoảng 15 phút đã phác thảo các nền tảng kỹ thuật này.
+Các hệ thống trí tuệ nhân tạo không dựa trên mạng neural ([[AI without networks]]) cung cấp các cách tiếp cận hiệu quả và [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] cho việc phân tích dữ liệu mà không đòi hỏi hạ tầng tính toán khổng lồ. Bài viết được công bố vào ngày 11.01.2024 với thời gian đọc ước tính khoảng 15 phút đã phác thảo các nền tảng kỹ thuật này.
 
 Bên cạnh các mô hình Neural networks vốn mang tính toán thâm dụng (computationally intensive), đòi hỏi lượng dữ liệu cùng năng lực xử lý lớn và dễ gặp hiện tượng [[Benign Overfitting]] hay chuyên biệt hóa quá mức vào dữ liệu huấn luyện, các tiếp cận thay thế sử dụng các phương pháp thống kê, luật tường minh hoặc logic toán học:
 

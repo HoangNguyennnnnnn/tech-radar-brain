@@ -45,5 +45,5 @@ Multimodal RAG là một lĩnh vực nghiên cứu đang phát triển nhanh ch�
 - [[Retrieval Augmented Generation]]
 
 
-- Type: Multimodal AI RAG
+- Type: [[Multimodal AI]] RAG
 - Aliases: Multimodal RAG, [[Multi-modal Search]]

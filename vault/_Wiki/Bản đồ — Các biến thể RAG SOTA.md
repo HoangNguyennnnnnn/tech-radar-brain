@@ -22,7 +22,7 @@ Sự tiến hóa của các hệ thống tăng cường truy hồi bắt đầu 
 \[ y = \mathrm{LLM}([D_q, q]) \]
 trong đó $D_q$ đại diện cho các top-$k$ chunk dựa trên [[Cosine similarity]] với truy vấn $q$.
 
-Để khắc phục các giới hạn tuyến tính, [[Advanced RAG]] tối ưu hóa khâu truy hồi thông qua việc bổ sung các bước tiền xử lý và hậu xử lý như [[Query Rewriting (RAG)]] và [[Re-ranking (RAG)]]. Trong đó, Query Rewriting kết hợp một mô hình ngôn ngữ nhỏ như T5-large với học tăng cường ([[Học tăng cường]]). Đồng thời, quá trình hậu xử lý áp dụng [[Chunk Compression (RAG)]] sử dụng [[LLMLingua]] để loại bỏ các token dư thừa.
+Để khắc phục các giới hạn tuyến tính, [[Advanced RAG]] tối ưu hóa khâu truy hồi thông qua việc bổ sung các bước tiền xử lý và hậu xử lý như [[Query Rewriting (RAG)]] và [[Re-ranking (RAG)]]. Trong đó, Query Rewriting kết hợp một mô hình ngôn ngữ nhỏ như T5-large với [[Học tăng cường]] ([[Học tăng cường]]). Đồng thời, quá trình hậu xử lý áp dụng [[Chunk Compression (RAG)]] sử dụng [[LLMLingua]] để loại bỏ các token dư thừa.
 
 Nền tảng linh hoạt hơn xuất hiện ở [[Modular RAG]], được nghiên cứu chi tiết tại [AlphaXiv](https://alphaxiv.org/abs/2407.21059) [[Modular RAG link]]. Kiến trúc này sử dụng các module linh hoạt, có thể cấu hình lại theo mô hình 3 tầng gồm Module, Sub-module và Operator. Các mô hình [[Modular RAG Flow Patterns]] sở hữu 6 mẫu dòng chảy bao gồm Linear, Conditional, Branching, Looping và Tuning.
 
@@ -33,27 +33,27 @@ Các hệ thống hiện đại chuyển dịch sang các cơ chế thích ứng
 - **[[FLARE]]**: Viết tắt của Forward-Looking Active Retrieval, sử dụng các vòng lặp điều kiện để kích hoạt truy hồi dựa trên xác suất token.
 - **[[Corrective RAG]]**: Đánh giá các điểm số chất lượng sau truy hồi để quyết định sử dụng kết quả, tìm kiếm trên web, hoặc kết hợp các nguồn dữ liệu lại với nhau.
 
-Bên cạnh đó, các hệ thống đồ thị như [[GraphRAG]] tích hợp các [[Knowledge Graph]] để cung cấp khả năng Node Connectivity, Hierarchical Knowledge và Multi-hop Reasoning (nghiên cứu tại [AlphaXiv](https://alphaxiv.org/abs/2506.05690) Graph RAG link). Để tổng quát hóa việc truy hồi đồ thị qua nhiều miền, [[GFM-RAG]] sử dụng một Graph Foundation Model ([AlphaXiv](https://alphaxiv.org/abs/2502.01113) GFM-RAG link).
+Bên cạnh đó, các hệ thống đồ thị như [[GraphRAG]] tích hợp các [[Knowledge Graph]] để cung cấp khả năng Node Connectivity, Hierarchical Knowledge và [[Thuật toán — Multi-hop & Bandit|Multi-hop]] Reasoning (nghiên cứu tại [AlphaXiv](https://alphaxiv.org/abs/2506.05690) [[GraphRAG|Graph RAG]] link). Để tổng quát hóa việc truy hồi đồ thị qua nhiều miền, [[GFM-RAG]] sử dụng một Graph Foundation Model ([AlphaXiv](https://alphaxiv.org/abs/2502.01113) [[GFM-RAG]] link).
 
 ## Agentic RAG và Các Mô Hình Tiên Tiến Thế Hệ Mới
 
-[[Agentic RAG]] nhúng các [[AI Agent]] tự trị vào chuỗi xử lý RAG thông qua 4 mẫu thiết kế cốt lõi: Reflection, Planning, Tool Use và Multi-Agent Collaboration (nghiên cứu tại [AlphaXiv](https://alphaxiv.org/abs/2501.09136) Agentic RAG link). 
+[[Agentic RAG]] nhúng các [[AI Agent]] tự trị vào chuỗi xử lý RAG thông qua 4 mẫu thiết kế cốt lõi: Reflection, Planning, Tool Use và Multi-Agent Collaboration (nghiên cứu tại [AlphaXiv](https://alphaxiv.org/abs/2501.09136) [[Agentic RAG]] link). 
 
-Đến năm 2026, [[A-RAG]] ra mắt, tận dụng các giao diện truy hồi phân cấp kết hợp với khả năng suy luận của [[Frontier LLMs]] ([AlphaXiv](https://alphaxiv.org/abs/2602.03442) A-RAG link). Đối với dữ liệu đa dạng, [[Multimodal RAG]] cho phép xử lý đồng thời văn bản, hình ảnh và video. Sự hội tụ của các xu hướng này tạo nên [[HM-RAG]] (Hierarchical Multi-Agent Multimodal RAG), được giới thiệu tại [AlphaXiv](https://alphaxiv.org/abs/2504.12330) HM-RAG link.
+Đến năm 2026, [[A-RAG]] ra mắt, tận dụng các giao diện truy hồi phân cấp kết hợp với khả năng suy luận của [[Frontier LLMs]] ([AlphaXiv](https://alphaxiv.org/abs/2602.03442) [[A-RAG]] link). Đối với dữ liệu đa dạng, [[Multimodal RAG]] cho phép xử lý đồng thời văn bản, hình ảnh và video. Sự hội tụ của các xu hướng này tạo nên [[HM-RAG]] (Hierarchical Multi-Agent [[Multimodal RAG]]), được giới thiệu tại [AlphaXiv](https://alphaxiv.org/abs/2504.12330) HM-RAG link.
 
 | Biến thể RAG | Đặc điểm Cốt lõi | Nguồn Tài liệu / Liên kết |
 | :--- | :--- | :--- |
 | **[[Modular RAG]]** | Cấu trúc 3 tầng, 6 mẫu dòng chảy linh hoạt | [AlphaXiv 2407.21059](https://alphaxiv.org/abs/2407.21059) |
 | **[[Agentic RAG]]** | 4 mẫu thiết kế agent tự trị | [AlphaXiv 2501.09136](https://alphaxiv.org/abs/2501.09136) |
-| **[[GraphRAG]]** | Đồ thị tri thức, đa chặng (multi-hop) | [AlphaXiv 2506.05690](https://alphaxiv.org/abs/2506.05690) |
+| **[[GraphRAG]]** | [[Knowledge Graph|Đồ thị tri thức]], đa chặng (multi-hop) | [AlphaXiv 2506.05690](https://alphaxiv.org/abs/2506.05690) |
 | **[[GFM-RAG]]** | Mô hình nền tảng đồ thị (Graph Foundation Model) | [AlphaXiv 2502.01113](https://alphaxiv.org/abs/2502.01113) |
 | **[[A-RAG]]** | Truy hồi phân cấp kết hợp frontier LLM (2026) | [AlphaXiv 2602.03442](https://alphaxiv.org/abs/2602.03442) |
 | **MRAG** | Hệ thống truy hồi tiên tiến | [AlphaXiv 2504.08748](https://alphaxiv.org/abs/2504.08748) |
 | **HM-RAG** | Đa tác nhân phân cấp và đa phương thức | [AlphaXiv 2504.12330](https://alphaxiv.org/abs/2504.12330) |
-| **RAG-RL** | Tăng cường học tập trong RAG | [AlphaXiv 2503.12759](https://alphaxiv.org/abs/2503.12759) |
+| **[[RAG-RL]]** | Tăng cường học tập trong RAG | [AlphaXiv 2503.12759](https://alphaxiv.org/abs/2503.12759) |
 | **[[Stable-RAG]]** | Ổn định hóa hệ thống tăng cường truy hồi | [AlphaXiv 2601.02993](https://alphaxiv.org/abs/2601.02993) |
-| **RAG-MCP** | Giao thức ngữ cảnh mô hình cho RAG | [AlphaXiv 2505.03275](https://alphaxiv.org/abs/2505.03275) |
-| **MASS-RAG** | Kiến trúc RAG quy mô lớn | [AlphaXiv 2604.18509](https://alphaxiv.org/abs/2604.18509) |
+| **[[RAG-MCP]]** | Giao thức ngữ cảnh mô hình cho RAG | [AlphaXiv 2505.03275](https://alphaxiv.org/abs/2505.03275) |
+| **[[MASS-RAG]]** | Kiến trúc RAG quy mô lớn | [AlphaXiv 2604.18509](https://alphaxiv.org/abs/2604.18509) |
 
 ## Liên quan
 - [[Bandit Learning and Sub-Query Decomposition for Retrieval]]

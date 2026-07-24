@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính
 
 - Type: Tài liệu tham khảo / Danh mục nghiên cứu (References / Literature Review)
-- Summary: Danh sách các công trình nghiên cứu hàn lâm và bài báo khoa học liên quan đến mô hình ngôn ngữ lớn, thị giác máy tính và các phương pháp tạo sinh tiên tiến xuất bản tại các hội nghị lớn như ICLR, NeurIPS, CVPR, ICCV.
+- Summary: Danh sách các công trình nghiên cứu hàn lâm và bài báo khoa học liên quan đến mô hình ngôn ngữ lớn, [[Thị giác Máy tính]] và các phương pháp tạo sinh tiên tiến xuất bản tại các hội nghị lớn như ICLR, NeurIPS, CVPR, ICCV.
 
 ## Liên quan
 - [[NeuCLIR Dataset]]

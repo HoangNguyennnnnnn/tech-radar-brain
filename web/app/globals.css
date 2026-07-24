@@ -99,6 +99,15 @@ a { color: var(--accent-ink); }
 .langsw button { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 12px; padding: 3px 9px; border-radius: 999px; cursor: pointer; }
 .langsw button.on { background: var(--accent); color: #fff; font-weight: 600; }
 
+/* Chọn model AI ở topbar — select gọn, cùng tông với langsw */
+.modelsw {
+  width: auto; font-size: 12.5px; padding: 5px 26px 5px 11px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--panel-2); color: var(--ink); cursor: pointer;
+  max-width: 190px;
+}
+.modelsw:focus { outline: 2px solid color-mix(in srgb, var(--accent) 45%, transparent); border-color: var(--accent); }
+@media (max-width: 720px) { .modelsw { max-width: 128px; } }
+
 /* Danh sách lint (orphan/broken/stale) — bấm mở trang */
 .lint-sec { margin-top: 18px; }
 .lint-head { font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
@@ -212,16 +221,19 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .item .score { font-family: var(--mono); font-size: 11px; color: var(--accent-ink); }
 
 /* Panel "Nạp wiki": mỗi nguồn thô 1 hàng + nút nạp bên phải. */
+.ingest-toolbar { align-items: center; gap: 10px; margin: 16px 4px 8px; flex-wrap: wrap; }
+.ingest-filter { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); cursor: pointer; }
+.ingest-filter input { width: 15px; height: 15px; accent-color: var(--accent); cursor: pointer; }
 .ingest-item {
   display: flex; align-items: center; gap: 12px; background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
 }
+.ingest-item.is-done { opacity: 0.72; }
 .ingest-item-main { flex: 1; min-width: 0; }
 .ingest-item-main .t { font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ingest-item .btn, .ingest-done { flex: none; }
 .ingest-done { padding: 6px 10px; font-size: 12.5px; border-radius: 8px; cursor: pointer; border: 0; }
-.ingest-verify { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 14px; cursor: pointer; font-weight: 500; }
-.ingest-verify input { width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; }
+.pill.status-ok { color: var(--good); border-color: color-mix(in srgb, var(--good) 40%, var(--line)); }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
 

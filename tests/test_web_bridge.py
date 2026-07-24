@@ -53,6 +53,29 @@ def test_inbox_list_returns_recent_raw_sources_newest_first(tmp_path: Path):
     assert [it["title"] for it in items] == ["Nguồn mới", "Nguồn cũ"]   # mới nhất trước
     assert items[0]["path"].endswith("2026-07-24_new.md")               # path THẬT để /ingest dùng
     assert items[0]["name"] == "2026-07-24_new.md"
+    assert all(it["ingested"] is False for it in items)                 # chưa có ledger → chưa nạp
+
+
+def test_inbox_list_marks_ingested_from_ledger(tmp_path: Path):
+    import json as _json
+
+    from secondbrain import wiki
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    done = inbox / "2026-07-24_done.md"
+    done.write_text("# Đã nạp\n\nx", encoding="utf-8")
+    todo = inbox / "2026-07-24_todo.md"
+    todo.write_text("# Chưa nạp\n\ny", encoding="utf-8")
+    # ledger ghi path 'done' (như ingest thật) → inbox_list đánh dấu ingested=True cho đúng file
+    ledger = wiki._ingest_ledger(tmp_path)
+    ledger.parent.mkdir(parents=True, exist_ok=True)
+    ledger.write_text(_json.dumps({str(done): "hash123"}), encoding="utf-8")
+
+    r = web_bridge.handle({"cmd": "inbox_list", "vault": str(tmp_path)})
+    by_name = {it["name"]: it for it in r["items"]}
+    assert by_name["2026-07-24_done.md"]["ingested"] is True
+    assert by_name["2026-07-24_todo.md"]["ingested"] is False
 
 
 def test_inbox_list_empty_when_no_inbox(tmp_path: Path):
@@ -77,6 +100,39 @@ def test_radar_notes_digests_inbox_into_topic_pages(tmp_path: Path, monkeypatch)
     assert called["limit"] == 40 and called["vault"] == str(tmp_path)
     assert r["notes"] == 3 and r["updated"] == 5 and r["archived"] == 1
     assert r["titles"] == ["Radar — A", "Radar — B", "Radar — C"]
+
+
+def test_ask_forwards_model_and_lang(tmp_path: Path, monkeypatch):
+    """User chọn model + đổi ngôn ngữ ở web → bridge chuyển tiếp đúng vào wiki.answer."""
+    from secondbrain import wiki
+
+    captured: dict = {}
+
+    def fake_answer(vault, q, **kw):
+        captured.update(kw)
+        return {"answer": "hi", "pages": [], "found": True, "mode": "qa"}
+
+    monkeypatch.setattr(wiki, "answer", fake_answer)
+    web_bridge.handle({"cmd": "ask", "vault": str(tmp_path), "question": "x",
+                       "model": "anthropic/claude-haiku-4-5", "lang": "en"})
+    assert captured["model"] == "anthropic/claude-haiku-4-5"
+    assert captured["lang"] == "en"
+
+
+def test_ask_multihop_forwards_model_and_lang(tmp_path: Path, monkeypatch):
+    from secondbrain import wiki
+
+    captured: dict = {}
+
+    def fake_mh(vault, q, **kw):
+        captured.update(kw)
+        return {"answer": "hi", "pages": [], "found": True}
+
+    monkeypatch.setattr(wiki, "answer_multihop", fake_mh)
+    web_bridge.handle({"cmd": "ask", "vault": str(tmp_path), "question": "x",
+                       "multihop": True, "model": "gemini/gemini-2.5-pro", "lang": "ja"})
+    assert captured["model"] == "gemini/gemini-2.5-pro"
+    assert captured["lang"] == "ja"
 
 
 def test_save_raw_writes_in_notes_dir(tmp_path: Path):

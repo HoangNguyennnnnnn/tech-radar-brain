@@ -37,7 +37,7 @@ export const api = {
     vault: VaultKey,
     question: string,
     history: string,
-    opts?: { mode?: string; multihop?: boolean; rerank?: boolean },
+    opts?: { mode?: string; multihop?: boolean; rerank?: boolean; model?: string; lang?: string },
   ) =>
     jpost(`/api/ask`, {
       vault, question, history,
@@ -45,6 +45,8 @@ export const api = {
       mode: opts?.mode || "chat",
       multihop: !!opts?.multihop,
       rerank: !!opts?.rerank,
+      model: opts?.model || "",            // user chọn model (rỗng = routing mặc định)
+      lang: opts?.lang || "",              // vi/en/ja → LLM trả lời đúng thứ tiếng
     }),
   // GOM phát hiện/ý hay khi chat vào 1 note theo ngày (research/study/basic/daily).
   append: (vault: VaultKey, template: string, block: string) =>
@@ -65,13 +67,15 @@ export const api = {
     return r.json();
   },
   // verify=true → WiCER: dò nguồn, ghim fact bị sót, biên dịch lại → KHÔNG mất thông tin (chậm hơn).
-  ingest: (vault: VaultKey, source: string, verify = false) =>
+  // Panel "Nạp wiki" luôn bật verify (auto) để không mất thông tin khi đổi raw → wiki.
+  ingest: (vault: VaultKey, source: string, verify = true) =>
     jpost(`/api/ingest`, { vault, source, verify }),
-  // Nguồn thô có sẵn trong 00_Inbox → cho panel "Nạp wiki" chọn nạp lại (không cần capture mới).
+  // Nguồn thô trong 00_Inbox (+ cờ `ingested` = đã nạp chưa) → panel "Nạp wiki".
   inbox: (vault: VaultKey) =>
-    jget<{ items?: { title: string; name: string; path: string }[]; error?: string }>(
-      `/api/inbox?vault=${vault}`,
-    ),
+    jget<{
+      items?: { title: string; name: string; path: string; ingested?: boolean }[];
+      error?: string;
+    }>(`/api/inbox?vault=${vault}`),
   status: (vault: VaultKey, lint?: boolean) =>
     jget(`/api/status?vault=${vault}${lint ? "&lint=1" : ""}`),
   save: (vault: VaultKey, title: string, body: string) =>

@@ -17,6 +17,7 @@ import { QuickAdd } from "./ui/QuickAdd";
 import { PeekPanel } from "./ui/PeekPanel";
 import { RadarUpdate } from "./ui/RadarUpdate";
 import { IngestPanel } from "./ui/IngestPanel";
+import { MODELS } from "@/lib/models";
 
 type View = "home" | "note" | "graph" | "capture" | "ingest" | "tools" | "status";
 
@@ -106,6 +107,7 @@ export default function App() {
   const [addStart, setAddStart] = useState<{ view?: "menu" | "add"; template?: string } | undefined>();
   const [createMenu, setCreateMenu] = useState(false);
   const [peekTitle, setPeekTitle] = useState("");
+  const [model, setModel] = useState(""); // model LLM user chọn (rỗng = tự động theo task)
 
   const openCreate = (template: string) => {
     setAddStart({ template });
@@ -128,7 +130,17 @@ export default function App() {
     if (typeof window !== "undefined" && window.innerWidth <= 640) setSideOpen(false);
     const saved = Number(localStorage.getItem("sb-sidew"));
     if (saved >= 200 && saved <= 520) setSideW(saved);
+    const m = localStorage.getItem("sb-model");
+    if (m && MODELS.some((x) => x.id === m)) setModel(m);
   }, []);
+  const pickModel = (m: string) => {
+    setModel(m);
+    try {
+      localStorage.setItem("sb-model", m);
+    } catch {
+      /* ignore */
+    }
+  };
   const closeSideOnNarrow = () => {
     if (typeof window !== "undefined" && window.innerWidth <= 640) setSideOpen(false);
   };
@@ -310,6 +322,24 @@ export default function App() {
             ＋ {t("quick.button")}
           </button>
           <div className="spacer" />
+          <select
+            className="modelsw"
+            value={model}
+            onChange={(e) => pickModel(e.target.value)}
+            title={t("model.title")}
+          >
+            <option value="">{t("model.auto")}</option>
+            <optgroup label="Gemini">
+              {MODELS.filter((m) => m.group === "gemini").map((m) => (
+                <option key={m.id} value={m.id}>{m.label}</option>
+              ))}
+            </optgroup>
+            <optgroup label="Claude">
+              {MODELS.filter((m) => m.group === "claude").map((m) => (
+                <option key={m.id} value={m.id}>{m.label}</option>
+              ))}
+            </optgroup>
+          </select>
           <div className="langsw">
             {LANGS.map((l) => (
               <button
@@ -348,7 +378,7 @@ export default function App() {
             <GraphView vault={vault} onOpen={openNote} />
           ) : view === "capture" ? (
             <div className="ob-panel ob-panel-chat">
-              <ChatPanel vault={vault} onPeek={setPeekTitle} />
+              <ChatPanel vault={vault} onPeek={setPeekTitle} model={model} />
             </div>
           ) : view === "ingest" ? (
             <div className="ob-panel">

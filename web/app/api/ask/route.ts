@@ -15,6 +15,8 @@ export async function POST(req: NextRequest) {
   const fast = body.task === "cheap";
   const multihop = !!body.multihop;   // 🔎 Đa bước (compositional retrieval, đi theo [[link]])
   const rerank = !!body.rerank;       // 🎯 Chính xác cao (cross-encoder re-rank top-20)
+  const model = typeof body.model === "string" ? body.model : "";  // model user chọn (rỗng=mặc định)
+  const lang = typeof body.lang === "string" ? body.lang : "";     // vi/en/ja → trả lời đúng thứ tiếng
   try {
     const res = await runBridge(
       {
@@ -23,7 +25,7 @@ export async function POST(req: NextRequest) {
         k: fast && !multihop ? 5 : 8,
         task: body.task || "compile",
         history: typeof body.history === "string" ? body.history : "",
-        multihop, rerank,
+        multihop, rerank, model, lang,
       },
       multihop ? 180_000 : 120_000,   // đa bước traverse nhiều trang → nới timeout
     );

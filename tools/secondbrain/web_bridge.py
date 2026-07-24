@@ -96,15 +96,19 @@ def handle(req: dict) -> dict[str, Any]:
     if cmd == "ask":
         q = req.get("question", "")
         rerank = bool(req.get("rerank"))
+        model = req.get("model") or ""     # user chọn model ở web (rỗng → routing mặc định)
+        lang = req.get("lang") or ""       # ngôn ngữ giao diện (vi/en/ja) → LLM trả lời đúng tiếng
         if req.get("multihop"):        # 🔎 Đa bước: compositional retrieval (đi theo [[link]])
             r = wiki.answer_multihop(vault, q, k=req.get("k", 5),
                                      mode=req.get("mode", "auto"),
-                                     history=req.get("history", ""), rerank=rerank)
+                                     history=req.get("history", ""), rerank=rerank,
+                                     model=model, lang=lang)
         else:
             r = wiki.answer(vault, q, k=req.get("k", 8),
                             mode=req.get("mode", "auto"),
                             task=req.get("task", "compile"),
-                            history=req.get("history", ""), rerank=rerank)
+                            history=req.get("history", ""), rerank=rerank,
+                            model=model, lang=lang)
         return {
             "answer": r.get("answer"),
             "mode": r.get("mode"),
@@ -170,13 +174,22 @@ def handle(req: dict) -> dict[str, Any]:
                            verify=bool(req.get("verify")))
 
     if cmd == "inbox_list":
-        # Liệt kê note thô có sẵn trong 00_Inbox (mới nhất trước) để UI 'Ingest thử' chọn nguồn
-        # đã capture mà nạp lại — không cần capture mới. Trả path THẬT để /api/ingest dùng luôn.
+        # Liệt kê note thô trong 00_Inbox (mới nhất trước) cho panel "Nạp wiki". Trả path THẬT +
+        # cờ `ingested` (đã từng ingest chưa — theo .ingest_ledger) để UI đánh dấu "Đã nạp" + lọc.
+        import json as _json
         import re as _re
 
         import frontmatter
         inbox = Path(vault) / "00_Inbox"
         limit = int(req.get("limit") or 40)
+        # Ledger = {path_nguồn: hash} các nguồn ĐÃ ingest → resolve so khớp path (chống lệch dấu /).
+        seen: set = set()
+        ledger_file = wiki._ingest_ledger(vault)
+        if ledger_file.exists():
+            try:
+                seen = {Path(k).resolve() for k in _json.loads(ledger_file.read_text("utf-8"))}
+            except Exception:  # noqa: BLE001 — ledger hỏng → coi như chưa nạp gì
+                seen = set()
         files = sorted(inbox.glob("*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
         out: list[dict] = []
         for f in files[: max(limit, 1)]:
@@ -186,7 +199,8 @@ def handle(req: dict) -> dict[str, Any]:
                 title = (m.group(1).strip() if m else f.stem)[:120]
             except Exception:  # noqa: BLE001 — file hỏng → dùng tên file
                 title = f.stem[:120]
-            out.append({"title": title, "name": f.name, "path": str(f)})
+            out.append({"title": title, "name": f.name, "path": str(f),
+                        "ingested": f.resolve() in seen})
         return {"items": out}
 
     if cmd == "save_body":

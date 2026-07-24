@@ -186,6 +186,26 @@ def test_parse_pages_normalizes_nested_brackets():
     assert "[[[[" not in body and "[[RadixAttention]]" in body   # body gộp về [[..]]
 
 
+def test_apply_lang_english_overrides_hardcoded_vietnamese():
+    # Đổi ngôn ngữ EN: chỉ thị 'TIẾNG VIỆT' trong template bị thay + system ép English.
+    p, sys = wiki._apply_lang("Dựa wiki, trả lời bằng TIẾNG VIỆT theo mẫu.", "en")
+    assert "TIẾNG VIỆT" not in p and "English" in p
+    assert sys is not None and "English" in sys
+
+
+def test_apply_lang_japanese_sets_system_directive():
+    p, sys = wiki._apply_lang("trả lời bằng TIẾNG VIỆT.", "ja")
+    assert "日本語" in p
+    assert sys is not None and "日本語" in sys
+
+
+def test_apply_lang_vietnamese_is_noop():
+    # vi / rỗng → giữ nguyên tiếng Việt, không system directive.
+    for lang in ("vi", "", "VN"):
+        p, sys = wiki._apply_lang("giữ nguyên bằng TIẾNG VIỆT", lang)
+        assert p == "giữ nguyên bằng TIẾNG VIỆT" and sys is None
+
+
 def test_deprioritize_noise_pushes_meta_last():
     # Báo cáo phải dẫn bằng TOOLS/AI/công nghệ; cáo phó/sự kiện/tuyển dụng bị đẩy xuống cuối.
     pages = [

@@ -88,8 +88,16 @@ const SAVE_TARGETS = [
   { key: "daily", icon: "📅", labelKey: "note.daily" },
 ] as const;
 
-export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: string) => void }) {
-  const { t } = useLang();
+export function ChatPanel({
+  vault,
+  onPeek,
+  model = "",
+}: {
+  vault: VaultKey;
+  onPeek?: (t: string) => void;
+  model?: string;
+}) {
+  const { t, lang } = useLang();
   const [threads, setThreads] = useState<Thread[]>([]);
   const [activeId, setActiveId] = useState<string>("");
   const [input, setInput] = useState("");
@@ -230,7 +238,9 @@ export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: str
       })
       .catch(() => {});
     try {
-      const r = await api.chat(vault, question, history, { mode: chatMode, multihop, rerank: precise });
+      const r = await api.chat(vault, question, history, {
+        mode: chatMode, multihop, rerank: precise, model, lang,
+      });
       if (r.error) patchLast({ pending: false, error: r.error });
       else
         patchLast({

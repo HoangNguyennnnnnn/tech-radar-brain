@@ -2400,9 +2400,32 @@ def summarize_dialogue(old_summary: str, new_turns: str, *, task: str = "cheap")
         return (old_summary or "").strip()
 
 
+_LANG_DISPLAY = {"en": ("English", "English"), "ja": ("日本語", "Japanese")}
+
+
+def _apply_lang(prompt: str, lang: str) -> tuple[str, str | None]:
+    """Ép câu trả lời theo NGÔN NGỮ giao diện (khi user đổi VI/EN/JA trên web).
+
+    Template hard-code 'TIẾNG VIỆT' → thay bằng tên ngôn ngữ đích + kèm system directive ưu tiên
+    cao (ghi đè mọi chỉ thị ngôn ngữ trong prompt). Giữ nguyên [[wikilink]] + tên riêng + mã.
+    lang rỗng/'vi' → giữ tiếng Việt (không đổi gì).
+    """
+    lang = (lang or "").lower().strip()
+    if lang in ("", "vi", "vn", "vietnamese"):
+        return prompt, None
+    disp, eng = _LANG_DISPLAY.get(lang, (lang, lang))
+    p = prompt.replace("TIẾNG VIỆT", disp).replace("tiếng Việt", disp)
+    sys = (
+        f"Write the ENTIRE answer in {eng} ({disp}). This OVERRIDES any language instruction in "
+        f"the message. Keep [[wikilink]] targets, proper nouns and code identifiers unchanged."
+    )
+    return p, sys
+
+
 def answer(
     vault: str | Path, question: str, k: int = 8, *, mode: str = "auto",
     task: str = "compile", history: str = "", rerank: bool = False,
+    model: str = "", lang: str = "",
 ) -> dict:
     """Khép vòng query: truy hồi (index-first) → LLM tổng hợp theo MẪU BÁO CÁO phù hợp.
 
@@ -2447,8 +2470,9 @@ def answer(
            if history else "")
         + template.format(question=question, src=src)
     )
+    prompt, sys = _apply_lang(prompt, lang)
     try:
-        ans = llm.complete(prompt, task=task).strip()
+        ans = llm.complete(prompt, task=task, model=(model or None), system=sys).strip()
     except Exception as e:  # noqa: BLE001 — không có LLM → fallback trả pages
         return {"answer": None, "pages": pages, "found": True, "error": str(e), "mode": mode}
     return {"answer": ans, "pages": pages, "found": True, "mode": mode}
@@ -2630,7 +2654,7 @@ def _traverse(
 def answer_multihop(
     vault: str | Path, question: str, *, max_steps: int = 15, patience: int = 3,
     k: int = 5, suff_threshold: int = 4, mode: str = "auto", history: str = "",
-    rerank: bool = False,
+    rerank: bool = False, model: str = "", lang: str = "",
 ) -> dict:
     """Compositional retrieval (LLM-Wiki SOTA): search→read→đi theo [[link]]→sufficiency→replan.
 
@@ -2671,10 +2695,11 @@ def answer_multihop(
         (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
         + template.format(question=question, src=src)
     )
+    prompt, sys = _apply_lang(prompt, lang)
     try:
         from . import llm
 
-        ans = llm.complete(prompt, task="compile").strip()
+        ans = llm.complete(prompt, task="compile", model=(model or None), system=sys).strip()
     except Exception as e:  # noqa: BLE001 — không LLM → trả path + pages đã traverse
         return {"answer": None, "pages": page_out, "found": True, "path": path,
                 "steps": steps, "strategy": strategy, "error": str(e)}

@@ -1,0 +1,118 @@
+{
+"Modular RAG": [
+"MRL tối ưu hóa các vector biểu diễn bằng cách huấn luyện các vector có kích thước thấp hơn (nested dimensions) theo phương pháp lồng nhau (nested fashion) với số lượng $O(\\log(d))$.",
+"MRL sử dụng hàm mất mát (loss function) tổng hợp từ các vector có kích thước khác nhau trong tập hợp $M$ (ví dụ: $M = \\{8, 16, \\dots, 2048\\}$) để học các biểu diễn từ thô đến tinh (coarse-to-fine).",
+"MRL cho phép triển khai thích ứng (adaptive deployment) bằng cách sử dụng các phần đầu của vector biểu diễn (ví dụ: $m$ chiều đầu tiên) để thực hiện các tác vụ như phân loại hoặc truy xuất với chi phí tính toán linh hoạt mà không cần huấn luyện lại.",
+"MRL tối ưu hóa các vector biểu diễn bằng cách thực hiện học đa quy mô (multi-scale) thông qua việc tối ưu hóa các vector có kích thước thấp hơn (nested dimensions) theo cấu trúc lồng nhau (nested fashion).",
+"MRL sử dụng tập hợp các kích thước biểu diễn $M$ (với $|M| \\le \\lfloor \\log(d) \\rfloor$) và tối ưu hóa hàm mất mát (loss function) cho từng kích thước $m \\in M$ bằng cách sử dụng các bộ phân loại tuyến tính riêng biệt.",
+"MRL có thể áp dụng kỹ thuật chia sẻ trọng số (weight-tying) giữa các bộ phân loại tuyến tính (biến thể MRL-E) để giảm chi phí bộ nhớ trong quá trình huấn luyện."
+],
+"AI Hermes (Nous Research)": [
+"Hermes Agent hỗ trợ 6 nền tảng back-end cho terminal bao gồm: local, Docker, SSH, Singularity, Modal và Daytona.",
+"Nền tảng Modal và Daytona cung cấp khả năng duy trì serverless (serverless persistence), cho phép môi trường của tác nhân ngủ đông khi nhàn rỗi và tự động kích hoạt khi có yêu cầu.",
+"Hermes Agent có thể chạy trên nhiều hạ tầng khác nhau như VPS 5 USD, cụm GPU hoặc các hạ tầng serverless.",
+"Hermes Agent sử dụng công cụ `uv` của Astral để quản lý môi trường Python.",
+"`uv` là một trình quản lý gói được viết bằng ngôn ngữ Rust.",
+"Trình cài đặt của Hermes Agent tự động xử lý việc cài đặt `uv` cùng với Python 3.11 và các thành phần khác.",
+"Hermes Agent sử dụng công cụ quản lý gói **uv** của Astral để quản lý môi trường Python.",
+"Công cụ **uv** được Hermes Agent sử dụng là một tệp nhị phân Rust.",
+"Việc sử dụng **uv** giúp Hermes Agent quản lý môi trường Python một cách cô lập và tự động trong quá trình cài đặt."
+],
+"Retrieval Augmented Generation": [
+"Trong lĩnh vực tài chính, tín hiệu materiality ($\\phi_t$) được định nghĩa là sự biến động bất thường của cổ phiếu (abnormal stock volatility).",
+"Tín hiệu này được dự đoán bởi một classification head (đầu phân loại) được đóng băng (frozen) của mô hình Llama 3.1 8B.",
+"Tín hiệu materiality ($\\phi_t$) đóng vai trò là đại diện (surrogate) cho mức độ liên quan của truy vấn, cho phép thực hiện việc ghim tài liệu chủ động (proactive pinning) trước khi truy vấn xuất hiện.",
+"Trong lĩnh vực Wikipedia, tín hiệu materiality (ϕt) được định nghĩa là Abnormal Edit Ratio (AER), một chỉ số đo lường tốc độ chỉnh sửa đã được chuẩn hóa theo mặt cắt ngang.",
+"Tín hiệu materiality (ϕt) đóng vai trò là đại diện (surrogate) cho mức độ liên quan của truy vấn, cho phép hệ thống thực hiện việc ghim (pinning) thông tin một cách chủ động trước khi truy vấn thực tế xuất hiện.",
+"Tín hiệu materiality (ϕt) có giá trị nằm trong khoảng [0, 1] và được sử dụng để chấm điểm tầm quan trọng về mặt thông tin của tài liệu n đối với thực thể k tại thời điểm t.",
+"Tín hiệu materiality ($\\phi_t$) được định nghĩa là một giá trị trong khoảng $[0, 1]$ dùng để chấm điểm tầm quan trọng của tài liệu $n$ đối với thực thể $k$ tại thời điểm $t$.",
+"Trong lĩnh vực Wikipedia, tín hiệu materiality ($\\phi_t$) được xác định là Abnormal Edit Ratio (AER), một chỉ số đo lường tốc độ chỉnh sửa được chuẩn hóa theo mặt cắt ngang.",
+"Tín hiệu materiality đóng vai trò là đại diện (surrogate) cho mức độ liên quan của truy vấn, cho phép hệ thống thực hiện việc ghim (pinning) thông tin chủ động trước khi truy vấn thực sự xuất hiện."
+],
+"Agentic RAG": [
+"Bốn loại reflection tokens mà LLM trong Self-RAG được huấn luyện để tạo ra là [Retrieve], [IsREL], [IsSUP] và [IsUSE].",
+"Bốn loại reflection tokens mà LLM trong Self-RAG được huấn luyện để tạo ra là [Retrieve], [IsREL], [IsSUP], và [IsUSE].",
+"Ưu điểm của Self-RAG là khả năng không thực hiện truy xuất (retrieve) khi không cần thiết.",
+"Nhược điểm của Self-RAG là yêu cầu phải thực hiện quá trình fine-tuning (tinh chỉnh mô hình)."
+],
+"KV Cache": [
+"WiCER là một thuật toán lặp lại (iterative algorithm) lấy cảm hứng từ CEGAR (counterexample-guided abstraction refinement) để giải quyết khoảng cách biên dịch (compilation gap).",
+"Thuật toán WiCER thực hiện việc đánh giá các wiki đã biên dịch dựa trên các câu hỏi thăm dò (diagnostic probes) để xác định các sự kiện bị mất và buộc phải bảo toàn chúng trong các lần biên dịch tiếp theo.",
+"Việc thực hiện từ một đến hai lần lặp lại (iterations) giúp khôi phục được 80% chất lượng đã mất so với biên dịch mù (blind compilation).",
+"WiCER là một thuật toán lặp lại (iterative) lấy cảm hứng từ CEGAR (Counterexample-Guided Abstraction Refinement) để thu hẹp khoảng cách biên dịch.",
+"WiCER hoạt động bằng cách đánh giá các wiki đã biên dịch dựa trên các câu hỏi thăm dò (diagnostic probes), xác định các dữ kiện bị bỏ sót và ép buộc bảo tồn chúng trong các lần biên dịch tiếp theo.",
+"WiCER đạt được khả năng phục hồi 80% chất lượng bị mất sau một đến hai vòng lặp so với biên dịch mù (blind compilation).",
+"WiCER là một thuật toán lặp lấy cảm hứng từ CEGAR (Counterexample-Guided Abstraction Refinement) để đóng khoảng cách biên dịch.",
+"WiCER đánh giá các wiki đã biên dịch dựa trên các thăm dò chẩn đoán (diagnostic probes), xác định các sự kiện bị bỏ sót và buộc phải bảo toàn chúng trong các lần biên dịch tiếp theo.",
+"WiCER phục hồi 80% chất lượng bị mất sau một đến hai vòng lặp so với biên dịch mù (blind compilation)."
+],
+"Vector Database": [
+"GraphRAG sử dụng LLM để trích xuất thông tin từ tài liệu dưới dạng các Thực thể (Nodes).",
+"GraphRAG sử dụng LLM để trích xuất thông tin từ tài liệu dưới dạng các Mối quan hệ (Edges)."
+],
+"A-MEM (Agentic Memory)": [
+"Tín hiệu \"materiality\" (độ quan trọng) trong lĩnh vực tài chính được định nghĩa là abnormal stock volatility (độ biến động cổ phiếu bất thường), cụ thể là tỷ lệ biến động thực tế so với trung bình thị trường trong 5 ngày tiếp theo.",
+"Tín hiệu này được dự đoán bởi một classification head (đầu phân loại) nhẹ gắn trên mô hình Llama 3.1 8B đã được đóng băng (frozen backbone).",
+"Mục đích của việc sử dụng tín hiệu này là để ưu tiên đưa các tin tức có khả năng gây biến động giá mạnh vào wiki (proactive pinning) thay vì chờ đợi truy vấn từ người dùng.",
+"Tín hiệu \"materiality\" (độ quan trọng) trong lĩnh vực tài chính được định nghĩa là abnormal stock volatility (độ biến động cổ phiếu bất thường), cụ thể là tỷ lệ biến động thực tế so với trung bình thị trường trong 5 ngày giao dịch tiếp theo.",
+"Tín hiệu này được dự đoán bởi một \"classification head\" (đầu phân loại) nhẹ gắn trên mô hình Llama 3.1 8B đã đóng băng (frozen backbone).",
+"Mục đích của việc sử dụng tín hiệu này là để xác định các sự kiện (tin tức) quan trọng cần được ưu tiên đưa vào wiki (pinning) một cách chủ động trước khi có truy vấn từ người dùng.",
+"Trong lĩnh vực tài chính, tín hiệu \"materiality\" (độ quan trọng) được sử dụng là chỉ số biến động giá bất thường (abnormal stock volatility), được định nghĩa là biến động thực tế trong 5 ngày tới vượt quá 2 lần mức trung bình của thị trường.",
+"Tín hiệu này được dự đoán bởi một \"classification head\" (đầu phân loại) nhẹ gắn trên mô hình Llama 3.1 8B đã được đóng băng (frozen backbone).",
+"Việc sử dụng tín hiệu biến động bất thường giúp hệ thống Online WiCER thực hiện việc \"pinning\" (ghim) các sự kiện quan trọng vào wiki một cách chủ động trước khi các truy vấn (query) thực tế xuất hiện.",
+"Tín hiệu \"materiality\" trong lĩnh vực tài chính được định nghĩa là độ lệch của biến động giá thực tế (abnormal realized volatility) so với mức trung bình của thị trường trong 5 ngày giao dịch tiếp theo.",
+"Tín hiệu này được tính toán bằng tỷ lệ biến động bất thường (Abnormal Volatility Ratio - AVR) và được dự đoán bởi một \"classification head\" (đầu phân loại) gắn trên mô hình Llama 3.1 8B đã đóng băng (frozen).",
+"Mục đích của việc sử dụng tín hiệu này là để ưu tiên đưa các sự kiện (tin tức) có khả năng gây biến động giá mạnh vào wiki nhằm tối ưu hóa việc quản lý tri thức trong điều kiện ngân sách token hạn chế."
+],
+"Thuật toán — Reranker (Cross-Encoder)": [
+"Giá trị AUROC của mô hình classification head (Llama 3.1 8B) là 0.728.",
+"Mô hình này được huấn luyện trên tập dữ liệu gồm 76.000 bài báo.",
+"Việc đánh giá mô hình sử dụng phương pháp phân tách dữ liệu theo thời gian nghiêm ngặt (strict temporal split).",
+"Việc đánh giá mô hình được thực hiện dựa trên phương pháp phân tách thời gian nghiêm ngặt (strict temporal split).",
+"Giá trị AUROC của mô hình classification head (dựa trên Llama 3.1 8B) là 0.728.",
+"Mô hình classification head được huấn luyện trên 76.000 bài báo tài chính.",
+"Việc dự đoán độ biến động bất thường (abnormal volatility) đạt tỷ lệ 1.49× realized forward volatility cho các bài báo được dự đoán là quan trọng (predicted-material)."
+],
+"LLM Wiki App (nashsu)": [
+"Tín hiệu \"Source overlap\" (trang chia sẻ cùng nguồn thô qua frontmatter sources[]) có trọng số cao nhất là x4.0.",
+"Tín hiệu \"Direct link\" (các trang liên kết qua [[wikilinks]]) có trọng số là x3.0.",
+"Tín hiệu \"Adamic-Adar\" (các trang chia sẻ hàng xóm chung) có trọng số là x1.5 và \"Type affinity\" (cùng loại trang) có trọng số là x1.0.",
+"Trong mô hình \"4-Signal Knowledge Graph\", tín hiệu \"Source overlap\" (các trang chia sẻ cùng nguồn tài liệu thô) có trọng số cao nhất là x4.0.",
+"Các tín hiệu khác trong mô hình bao gồm: Direct link (x3.0), Adamic-Adar (x1.5) và Type affinity (x1.0).",
+"Tín hiệu \"Source overlap\" (các trang chia sẻ cùng nguồn thô) có trọng số cao nhất là x4.0.",
+"Tín hiệu \"Direct link\" (các trang liên kết qua [[wikilinks]]) có trọng số x3.0.",
+"Tín hiệu \"Adamic-Adar\" (các trang chia sẻ láng giềng chung) có trọng số x1.5 và \"Type affinity\" (cùng loại trang) có trọng số x1.0.",
+"Tín hiệu \"Source overlap\" (trang chia sẻ cùng nguồn thô) có trọng số cao nhất là x4.0 trong mô hình 4-Signal Knowledge Graph.",
+"Tín hiệu \"Direct link\" (trang liên kết qua [[wikilinks]]) có trọng số x3.0.",
+"Tín hiệu \"Adamic-Adar\" (trang chia sẻ láng giềng chung) có trọng số x1.5 và \"Type affinity\" (cùng loại trang) có trọng số x1.0."
+],
+"Large Language Model": [
+"GraphRAG là sự kết hợp giữa Đồ thị tri thức (Knowledge Graphs) và RAG truyền thống (Retrieval-Augmented Generation)."
+],
+"Obsidian (software)": [
+"Tệp tin đóng vai trò là schema quan trọng nhất để định nghĩa cấu trúc và quy trình vận hành cho hệ thống LLM Wiki là `CLAUDE.md`.",
+"`CLAUDE.md` xác định cấu trúc wiki, quy ước đặt tên, các mẫu trang (page templates) và quy trình vận hành (workflows) cho hệ thống.",
+"Tệp tin này được đặt tên là `CLAUDE.md` vì Andrej Karpathy sử dụng Claude Code làm tác nhân (agent) chính để quản lý hệ thống.",
+"Tệp tin `CLAUDE.md` đóng vai trò là schema quan trọng nhất, định nghĩa cấu trúc, quy trình vận hành, các quy ước đặt tên và mẫu trang cho hệ thống LLM Wiki.",
+"Hệ thống LLM Wiki vận hành dựa trên ba quy trình cốt lõi: ingest (xử lý nguồn mới), query (truy vấn kiến thức) và lint (kiểm tra sức khỏe hệ thống).",
+"Kiến trúc của LLM Wiki bao gồm ba lớp chính: `raw/` (chứa các nguồn dữ liệu bất biến), `wiki/` (chứa các trang markdown do LLM tạo ra) và `CLAUDE.md` (tệp cấu hình schema).",
+"Tệp tin đóng vai trò là \"schema\" quan trọng nhất trong hệ thống là `CLAUDE.md`.",
+"Tệp tin này định nghĩa cấu trúc của wiki, các quy ước đặt tên, mẫu trang (page templates) và các quy trình vận hành (workflows) cho LLM.",
+"Tệp tin được đặt tên là `CLAUDE.md` vì Andrej Karpathy sử dụng Claude Code làm tác nhân (agent) chính, nhưng khái niệm này áp dụng cho bất kỳ LLM agent nào có quyền truy cập tệp.",
+"Tệp tin này định nghĩa cấu trúc của wiki, các quy ước đặt tên, mẫu trang (page templates) và quy trình vận hành (workflows) cho hệ thống.",
+"Việc đặt tên là `CLAUDE.md` xuất phát từ việc Andrej Karpathy sử dụng Claude Code làm tác nhân (agent) chính, nhưng khái niệm này áp dụng cho bất kỳ LLM agent nào có quyền truy cập tệp."
+],
+"LLM Wiki Pattern by Andrej Karpathy": [
+"Tệp tin đóng vai trò là \"schema\" (cấu trúc) trong kiến trúc LLM Wiki thường được đặt tên là `CLAUDE.md` (cho Claude Code) hoặc `AGENTS.md` (cho Codex).",
+"Tệp tin này chứa các quy ước về cấu trúc wiki, các mẫu trang (templates) và các quy trình làm việc (workflows) mà LLM cần tuân thủ khi thực hiện các thao tác như nạp dữ liệu (ingest), trả lời câu hỏi hoặc bảo trì wiki.",
+"Đây là tệp cấu hình then chốt giúp biến LLM từ một chatbot thông thường thành một \"thủ thư\" kỷ luật, đồng thời là nơi người dùng và LLM cùng phát triển (co-evolve) các quy tắc vận hành theo thời gian.",
+"Tệp tin đóng vai trò là \"schema\" (cấu trúc) để định nghĩa các quy ước, mẫu trang và quy trình làm việc là `CLAUDE.md` (cho Claude Code) hoặc `AGENTS.md` (cho Codex).",
+"Tệp schema này là tệp cấu hình quan trọng nhất, giúp biến LLM từ một chatbot thông thường thành một người duy trì wiki có kỷ luật.",
+"Người dùng và LLM sẽ cùng nhau phát triển (co-evolve) tệp schema này theo thời gian khi họ tìm ra những phương pháp hiệu quả cho lĩnh vực của mình.",
+"Tệp tin cấu hình quan trọng nhất được gọi là \"Schema\" (ví dụ: CLAUDE.md cho Claude Code hoặc AGENTS.md cho Codex).",
+"Tệp tin này định nghĩa cấu trúc của wiki, các quy ước đặt tên, mẫu trang và quy trình làm việc (workflows) mà LLM phải tuân theo.",
+"Đây là tệp tin giúp biến LLM từ một chatbot thông thường thành một \"thủ thư\" hoặc người duy trì tri thức có kỷ luật.",
+"Tệp tin cấu hình quan trọng nhất được gọi là \"Schema\" (ví dụ: `CLAUDE.md` cho Claude Code hoặc `AGENTS.md` cho Codex).",
+"Tệp tin này đóng vai trò định nghĩa cấu trúc wiki, các quy ước, mẫu trang và quy trình làm việc cho LLM."
+]
+}

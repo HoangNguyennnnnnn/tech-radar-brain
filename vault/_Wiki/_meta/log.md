@@ -2178,3 +2178,135 @@ orphan=5 broken=0 stale=0
 
 ## [2026-07-24] consolidate | Spaced repetition
 → 1456→1156 ký tự, 1 trang (tách 0)
+
+## [2026-07-24] consolidate | GraphRAG
+→ 6993→5816 ký tự, 3 trang (tách 2, raw 7, verify 0 vòng pin 0)
+
+## [2026-07-24] consolidate | Modular RAG
+→ 3239→6290 ký tự, 2 trang (tách 1, raw 2, verify 2 vòng pin 6)
+
+## [2026-07-24] consolidate | AI Hermes (Nous Research)
+→ 984→978 ký tự, 1 trang (tách 0, raw 3, verify 1 vòng pin 3)
+
+## [2026-07-24] consolidate | Retrieval Augmented Generation
+→ 5865→4659 ký tự, 1 trang (tách 0, raw 4, verify 2 vòng pin 3)
+
+## [2026-07-24] consolidate | Agentic RAG
+→ 3131→3012 ký tự, 1 trang (tách 0, raw 1, verify 2 vòng pin 4)
+
+## [2026-07-24] consolidate | KV Cache
+→ 4984→4587 ký tự, 1 trang (tách 0, raw 3, verify 2 vòng pin 5)
+
+## [2026-07-24] consolidate | Vector Database
+→ 3146→2567 ký tự, 1 trang (tách 0, raw 2, verify 2 vòng pin 2)
+
+## [2026-07-24] consolidate | A-MEM (Agentic Memory)
+→ 2545→1984 ký tự, 1 trang (tách 0, raw 2, verify 2 vòng pin 6)
+
+## [2026-07-24] consolidate | Semantic Search
+→ 2876→2731 ký tự, 1 trang (tách 0, raw 4, verify 0 vòng pin 0)
+
+## [2026-07-24] consolidate | Knowledge Graph
+→ 3112→3567 ký tự, 1 trang (tách 0, raw 4, verify 0 vòng pin 0)
+
+## [2026-07-24] consolidate | Thuật toán — Reranker (Cross-Encoder)
+→ 3565→3565 ký tự, 1 trang (tách 0, raw 2, verify 2 vòng pin 4)
+
+## [2026-07-24] consolidate | LLM Wiki App (nashsu)
+→ 5090→7678 ký tự, 1 trang (tách 0, raw 2, verify 2 vòng pin 5)
+
+## [2026-07-24] consolidate | KV Cache
+→ 4587→4587 ký tự, 1 trang (tách 0, raw 3, verify 2 vòng pin 9)
+
+## [2026-07-24] consolidate | Self-RAG
+→ 2554→2174 ký tự, 1 trang (tách 0, raw 1, verify 0 vòng pin 0)
+
+## [2026-07-24] consolidate | Thuật toán — Reranker (Cross-Encoder)
+→ 3565→3950 ký tự, 1 trang (tách 0, raw 2, verify 1 vòng pin 3)
+
+## [2026-07-24] consolidate | A-MEM (Agentic Memory)
+→ 1984→3209 ký tự, 1 trang (tách 0, raw 2, verify 2 vòng pin 12)
+
+## [2026-07-24] consolidate | Large Language Model
+→ 3504→3601 ký tự, 1 trang (tách 0, raw 2, verify 1 vòng pin 1)
+
+## [2026-07-24] consolidate | Transformer (deep learning)
+→ 2845→4396 ký tự, 1 trang (tách 0, raw 2, verify 0 vòng pin 0)
+
+## [2026-07-24] consolidate | AI Hermes (Nous Research)
+→ 978→953 ký tự, 1 trang (tách 0, raw 3, verify 2 vòng pin 9)
+
+## [2026-07-24] consolidate | Obsidian (software)
+→ 1985→2246 ký tự, 1 trang (tách 0, raw 2, verify 2 vòng pin 6)
+
+## [2026-07-24] consolidate | Spaced repetition
+→ 1156→1156 ký tự, 1 trang (tách 0, raw 1, verify 0 vòng pin 0)
+
+## [2026-07-24] consolidate | GraphRAG
+→ 5816→5684 ký tự, 1 trang (tách 0, raw 7, verify 0 vòng pin 0)
+
+## [2026-07-24] consolidate | LLM Wiki Pattern by Andrej Karpathy
+→ 6723→7535 ký tự, 1 trang (tách 0, raw 6, verify 2 vòng pin 6)
+
+## [2026-07-24] consolidate | Retrieval Augmented Generation
+→ 4659→4669 ký tự, 1 trang (tách 0, raw 4, verify 2 vòng pin 9)
+
+## [2026-07-24] consolidate | LLM Wiki Pattern by Andrej Karpathy
+→ 7535→7687 ký tự, 1 trang (tách 0, raw 6, verify 2 vòng pin 11)
+
+## [2026-07-24] consolidate | Obsidian (software)
+→ 2246→2216 ký tự, 1 trang (tách 0, raw 2, verify 2 vòng pin 11)
+
+## [2026-07-24] consolidate | Transformer (deep learning)
+→ 4396→4842 ký tự, 1 trang (tách 0, raw 2, verify 0 vòng pin 0)
+
+## [2026-07-24] consolidate | LLM Wiki App (nashsu)
+→ 7678→7369 ký tự, 1 trang (tách 0, raw 2, verify 2 vòng pin 11)
+
+## [2026-07-24] consolidate | Self-RAG
+→ 2174→2268 ký tự, 1 trang (tách 0, raw 1, verify 0 vòng pin 0)
+
+## [2026-07-24] consolidate | Agentic RAG
+→ 3012→3037 ký tự, 1 trang (tách 0, raw 1, verify 0 vòng pin 4)
+
+## [2026-07-24] update | AI Hermes (Nous Research)
+→ merged (3 nguồn)
+
+## [2026-07-24] update | KV Cache
+→ merged (3 nguồn)
+
+## [2026-07-24] update | A-MEM (Agentic Memory)
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Thuật toán — Reranker (Cross-Encoder)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | GraphRAG
+→ merged (10 nguồn)
+
+## [2026-07-24] update | Modular RAG
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Retrieval Augmented Generation
+→ merged (5 nguồn)
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (6 nguồn)
+
+## [2026-07-24] update | Obsidian (software)
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Transformer (deep learning)
+→ merged (3 nguồn)
+
+## [2026-07-24] update | LLM Wiki App (nashsu)
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Self-RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Agentic RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] lint | 309 trang
+orphan=7 broken=0 stale=0

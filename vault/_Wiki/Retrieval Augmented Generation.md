@@ -20,84 +20,144 @@ type: concept
 updated: '2026-07-24'
 ---
 
-# Retrieval Augmented Generation
+**Retrieval Augmented Generation (RAG)** (đề xuất năm 2020 bởi Lewis et al., Facebook AI Research) là một kiến trúc kết hợp khả năng tạo sinh của mô hình ngôn ngữ (parametric memory - pre-trained LLM) với khả năng truy xuất thông tin từ một kho tri thức bên ngoài (non-parametric memory - external knowledge retrieval). 
 
-**Retrieval Augmented Generation (RAG)** (đề xuất năm 2020 bởi Lewis et al., Facebook AI Research) là một kiến trúc kết hợp khả năng tạo sinh của [[Large Language Model|mô hình ngôn ngữ]] (parametric memory - pre-trained LLM) với khả năng truy xuất thông tin từ một kho tri thức bên ngoài (non-parametric memory - external knowledge retrieval). 
-
-RAG cho phép [[Large Language Model|LLM]] truy xuất và chèn thông tin mới từ nguồn ngoài trước khi trả lời, thay vì chỉ dựa vào tri thức đã huấn luyện. Bằng cách tham chiếu một tập tài liệu được chỉ định, LLM có thể sử dụng được dữ liệu **cập nhật** hoặc **riêng tư** (dữ liệu nội bộ công ty) mà model chưa từng thấy trong quá trình huấn luyện, giúp giải quyết triệt để vấn đề hallucination và knowledge cutoff.
+RAG cho phép LLM truy xuất và chèn thông tin mới từ nguồn ngoài trước khi trả lời, thay vì chỉ dựa vào tri thức đã huấn luyện. Bằng cách tham chiếu một tập tài liệu được chỉ định, LLM có thể sử dụng được dữ liệu **cập nhật** hoặc **riêng tư** (dữ liệu nội bộ công ty) mà model chưa từng thấy trong quá trình huấn luyện, giúp giải quyết triệt để vấn đề hallucination và knowledge cutoff.
 
 > [!warning] So sánh với LLM-Wiki
-> Đối lập với pattern **[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]** (dự án này dùng): RAG tra-cứu-lại mỗi query; [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] biên dịch kiến thức MỘT LẦN vào wiki rồi giữ cập nhật.
+> Đối lập với pattern **[[Bản đồ — Quản lý tri thức]]** (dự án này dùng): RAG tra-cứu-lại mỗi query; hệ thống LLM-Wiki biên dịch kiến thức MỘT LẦN vào wiki rồi giữ cập nhật.
 
 ## Nguyên lý hoạt động (Pipeline chuẩn)
 
 Một pipeline RAG tiêu chuẩn hoạt động qua 3 bước chính:
 
 1. **Truy vấn (Query):** Người dùng đưa ra một truy vấn.
-2. **Truy xuất (Retrieval):** Một bộ truy xuất (retriever - dense/sparse) tìm kiếm các tài liệu hoặc đoạn văn (chunks) liên quan nhất từ một [[Knowledge base|cơ sở tri thức]] bên ngoài (như [[Vector Database]], [[Knowledge Graph]], hoặc các tài liệu văn bản thông thường). Quá trình này thường dựa trên [[Semantic Search]] (tìm theo nghĩa, không phải khớp từ khoá) hoặc các thuật toán truyền thống như [[Thuật toán — BM25]].
-3. **Tạo sinh có điều kiện (Conditional Generation):** Các tài liệu được truy xuất (retrieved documents) cùng với truy vấn ban đầu được đưa vào ngữ cảnh (context) của [[Large Language Model|LLM]]. LLM (generator) sử dụng thông tin này để tạo ra câu trả lời (answer) chính xác và có căn cứ.
+2. **Truy xuất (Retrieval):** Một bộ truy xuất (retriever - dense/sparse) tìm kiếm các tài liệu hoặc đoạn văn (chunks) liên quan nhất từ một cơ sở tri thức bên ngoài (như [[Embedding Cache]], [[GraphRAG]], hoặc các tài liệu văn bản thông thường). Quá trình này thường dựa trên [[Cosine similarity]] hoặc các thuật toán truyền thống khác.
+3. **Tạo sinh có điều kiện (Conditional Generation):** Các tài liệu được truy xuất (retrieved documents) cùng với truy vấn ban đầu được đưa vào ngữ cảnh (context) của LLM để tạo ra câu trả lời chính xác và có căn cứ.
 
 ## Ưu điểm và Hạn chế
 
 ### Ưu điểm
-* **Cập nhật tri thức:** Cho phép [[Large Language Model|LLM]] truy cập thông tin mới nhất mà không cần huấn luyện lại toàn bộ mô hình.
-* **Giảm [[Hallucination (LLM)|hallucination]]:** Cung cấp căn cứ thực tế cho câu trả lời, giảm khả năng tạo ra thông tin sai lệch.
+* **Cập nhật tri thức:** Cho phép LLM truy cập thông tin mới nhất mà không cần huấn luyện lại toàn bộ mô hình.
+* **Giảm hallucination:** Cung cấp căn cứ thực tế cho câu trả lời, giảm khả năng tạo ra thông tin sai lệch.
 * **Tính minh bạch và có thể kiểm chứng:** Câu trả lời có thể được truy ngược về các nguồn tài liệu đã được truy xuất, tăng cường khả năng giải thích (explainability).
-* **Xử lý thông tin chuyên biệt:** Cho phép LLM hoạt động hiệu quả trong các lĩnh vực chuyên môn sâu hoặc dữ liệu nội bộ của tổ chức ([[Enterprise AI]] và [[Personal Knowledge Management]]).
+* **Xử lý thông tin chuyên biệt:** Cho phép LLM hoạt động hiệu quả trong các lĩnh vực chuyên môn sâu hoặc dữ liệu nội bộ của tổ chức ([[Enterprise AI]]).
 
 ### Hạn chế
 * **Độ trễ truy xuất (Retrieval Latency):** Việc truy xuất tài liệu tại thời điểm truy vấn có thể gây ra độ trễ, ảnh hưởng đến tốc độ suy luận và [[LLM Serving]].
 * **Nhiễu truy xuất (Retrieval Noise):** Bộ truy xuất có thể lấy ra các tài liệu không liên quan hoặc chứa thông tin nhiễu, làm giảm chất lượng câu trả lời.
-* **Hạn chế với câu hỏi phức tạp:** RAG vector thuần thường gặp khó khăn với các [[Multi-hop Question Answering (QA)|câu hỏi đa bước]] hoặc [[Global Queries]] (câu hỏi vĩ mô) cần liên kết nhiều thực thể cách xa nhau.
+* **Hạn chế với câu hỏi phức tạp:** RAG vector thuần thường gặp khó khăn với các câu hỏi đa bước hoặc câu hỏi vĩ mô cần liên kết nhiều thực thể cách xa nhau.
 
 ## Sự phát triển và các Biến thể nâng cao
 
-RAG đã tiến hóa qua nhiều thế hệ kiến trúc:
-* **[[Naive RAG]]**: Pipeline cơ bản (Retrieve -> Read).
-* **[[Advanced RAG]]**: Bổ sung các kỹ thuật tối ưu hóa trước và sau truy xuất (như [[Query Decomposition (RAG)]], [[Chunk Compression (RAG)]], và [[Thuật toán — Reranker (Cross-Encoder)|Reranker]]).
-* **[[Modular RAG]]**: Chia nhỏ RAG thành các module có thể tùy chỉnh và tái cấu trúc linh hoạt.
+RAG đã tiến hóa qua nhiều thế hệ kiến trúc được tổng hợp chi tiết tại [[Bản đồ — Các biến thể RAG SOTA]]:
+* **Naive RAG**: Pipeline cơ bản (Retrieve -> Read).
+* **[[Advanced RAG]]**: Bổ sung các kỹ thuật tối ưu hóa trước và sau truy xuất (như [[Chunk Compression (RAG)]] và Re-ranking).
+* **Modular RAG**: Chia nhỏ RAG thành các module có thể tùy chỉnh và tái cấu trúc linh hoạt.
 
-Các biến thể chuyên biệt tiêu biểu:
-* **[[GraphRAG]]**: Kết hợp [[Knowledge Graph|Đồ thị tri thức]] để đi theo quan hệ thực thể, giúp giải quyết các câu hỏi phức tạp và tổng hợp thông tin vĩ mô.
+Các biến thể chuyên biệt tiêu biểu bao gồm:
+* **[[GraphRAG]]**: Kết hợp đồ thị tri thức để đi theo quan hệ thực thể, giúp giải quyết các câu hỏi phức tạp và tổng hợp thông tin vĩ mô.
 * **[[Agentic RAG]]**: Sử dụng [[AI Agent]] để lập kế hoạch truy xuất và tạo sinh thông tin một cách chủ động.
 * **[[Corrective RAG]]**: Tích hợp cơ chế tự sửa lỗi hoặc xác minh thông tin.
-* **[[Self-RAG]]**: Mô hình tự đánh giá và cải thiện quá trình truy xuất và tạo sinh thông qua [[Reflection Tokens (Self-RAG)]].
+* **[[Self-RAG]]**: Mô hình tự đánh giá và cải thiện quá trình truy xuất và tạo sinh thông tin thông qua các reflection tokens.
 * **[[FLARE]]**: Truy xuất chủ động khi mô hình nhận thấy sự thiếu hụt tri thức trong quá trình tạo sinh.
-* **[[Multimodal RAG]]**: Mở rộng khả năng truy xuất và tạo sinh trên nhiều loại dữ liệu (hình ảnh, âm thanh, v.v.).
 
 ## So sánh với Streaming Knowledge Compilation
 
-[[Streaming Knowledge Compilation]] và các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] (như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] và [[Online WiCER]]) được giới thiệu như một giải pháp thay thế hấp dẫn cho RAG. 
+[[Streaming Knowledge Compilation]] và các hệ thống LLM wiki (như [[Online WiCER]]) được giới thiệu như một giải pháp thay thế hấp dẫn cho RAG. 
 
-Thay vì truy xuất tài liệu tại thời điểm truy vấn, các hệ thống này biên dịch một corpus thành một wiki có cấu trúc và điền trước [[KV Cache]] của [[Large Language Model|LLM]]. Điều này cho phép suy luận nhanh, có căn cứ mà không gặp độ trễ truy xuất, đổi lại là chi phí biên dịch ban đầu. Mặc dù RAG là một kỹ thuật mạnh mẽ, các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] cung cấp một hướng tiếp cận tối ưu hơn về mặt độ trễ trong các môi trường thông tin thay đổi liên tục.
+Thay vì truy xuất tài liệu tại thời điểm truy vấn, các hệ thống này biên dịch một corpus thành một wiki có cấu trúc và điền trước KV cache của LLM. Điều này cho phép suy luận nhanh, có căn cứ mà không gặp độ trễ truy xuất, đổi lại là chi phí biên dịch ban đầu. Mặc dù RAG là một kỹ thuật mạnh mẽ, các hệ thống LLM wiki cung cấp một hướng tiếp cận tối ưu hơn về mặt độ trễ trong các môi trường thông tin thay đổi liên tục.
 
 ## Nguồn
 - Wikipedia: Retrieval-augmented generation
+- arXiv:2606.09877 (OnlineWiCER-Streaming)
 
 ## Liên quan
-* [[Information retrieval]]
 * [[A-MEM (Agentic Memory)]]
-* [[vLLM]]
-* [[LLMLingua]]
-* [[Named entity recognition]]
-* [[Long-Context Language Model Inference]]
 * [[Chunk Compression (RAG)]]
-* [[Reflection Tokens (Self-RAG)]]
-* [[Re-ranking (RAG)]]
-* [[Agentic System with Latent Context]]
-* [[Self-verification (LLM)]]
-* [[Entity-Relation Extraction]]
-* [[Hybrid Retrieval (GraphRAG)]]
-* [[LLM Serving]]
 * [[Corrective RAG]]
 * [[Self-RAG]]
-* [[Regret Analysis (Online WiCER)]]
-* [[Neocortex (HippoRAG)]]
-* [[Retrieval Encoders]]
-* [[Generation-time correction (LLM)]]
-* [[Adaptive Retrieval (MRL)]]
-* [[LLM-as-Judge Evaluation]]
-* [[RepLiQA]]
 * [[FLARE]]
-* [[Prompt engineering]]
+* [[Entity-Relation Extraction]]
+* [[LLM Serving]]
 * [[Context Bottleneck]]
+* [[Adaptive Retrieval (MRL)]]
+
+## Cập nhật [2026-07-24]
+
+Streaming Knowledge Compilation: Proactive
+Materiality-Scored Pinning for Time-Evolving LLM
+Wikis
+Juan M. Huerta
+Zinnia Tech Solutions
+600 Steamboat Road
+Greenwich, CT 06830, USA
+juan.huerta@zinnia.com
+Abstract
+LLM wiki systems compile knowledge into pre-filled KV caches for efficient infer-
+ence, but assume a static corpus—an assumption that fails whenever the underlying
+information landscape evolves continuously. We formalizeStreaming Knowledge
+Compilation: given a document stream, a fixed token budget, and future queries un-
+known at ingestion time, maintain a compiled wiki that minimizes cumulative regret
+against an offline oracle with perfect foresight. The enabling insight is amateriality
+signal ϕt(k, n)∈[0,1] that scores the informational importance of document n for
+entity k at time t and acts as a surrogate for query relevance, permitting proactive
+pinning before queries arrive; we prove an O(√TlogK) regret bound where the
+prediction-error term ε=E[|ϕ t − ˆϕt|] is the only domain-specific quantity. We
+instantiate the framework in two domains:finance, where ϕt is abnormal stock
+volatility predicted by a frozen Llama 3.1 8B classification head (AUROC = 0.728
+on 76K articles, strict temporal split; 1.49× higher realized forward volatility for
+predicted-material articles); andWikipedia, where ϕt is the Abnormal Edit Ratio
+(AER), a cross-sectionally normalized edit velocity—demonstrating that the same
+algorithm generalizes to non-financial streaming corpora under a different signal.
+End-to-end QA evaluation on 173 matched pairs (finance) and 119 matched pairs
+(Wikipedia) reveals a pervasive LLM-as-judge confound on post-training facts, es-
+tablishing that regret analysis—not absolute QA scores—is the reliable evaluation
+metric for compiled knowledge systems. Finance cumulative regret converges to
+−20.0 (−0.12/step); Wikipedia regret is +16.0 (+0.13/step), with positive sign
+confirming that Wikipedia edit content is genuinely post-training—richer context
+consistently improves scores (No Wiki 3.80 vs. Oracle 4.74)—eliminating the
+confound present in the finance evaluation. The predictive CEGAR formalization
+and O(√TlogK) guarantee apply to any domain where knowledge gaps can be
+predicted from streaming signals.
+1 Introduction
+The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
+alternative to retrieval-augmented generation (RAG) [Lewis et al., 2020]: rather than retrieving
+documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
+cache, enabling fast, grounded inference without retrieval latency. The WiCER algorithm [Huerta,
+2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
+counterexample-guided abstraction refinement (CEGAR) [Clarke et al., 2000]: compile a wiki,
+evaluate it against probe questions, diagnose missing facts,pinthem, and recompile.
+Preprint.
+arXiv:2606.09877v1  [cs.LG]  3 Jun 2026
+
+This framework implicitly assumes astaticunderlying corpus. In practice, this assumption fails
+across a wide range of high-value domains. Consider a financial analyst wiki compiled on a Friday
+evening for a portfolio of 50 stocks: by Monday morning, a DOJ antitrust investigation may have been
+announced, an earnings surprise reported, or a CEO departed. Consider a medical knowledge base for
+clinical decision support: a drug recall, trial result, or updated dosing guideline may arrive overnight.
+Consider a Wikipedia-backed QA system: the pages for major AI companies or geopolitical events
+may receive hundreds of edits in a single day around a breaking development. In each case, the
+wiki is stale before it is ever queried, and the fundamental challenge is not merelyupdatingit—it is
+decidingwhichof the hundreds of daily documents warrant incorporation within a fixed token budget.
+Our key insight is that the CEGAR “counterexample” need not be discovered reactively through QA
+failures. Amateriality signal ϕt(k, n)∈[
+
+## 2. Kiến trúc hoạt động của GraphRAG
+1. **Trích xuất Thực thể & Quan hệ (Entity-Relation Extraction):** LLM trích xuất các Node và Edge từ tài liệu.
+2. **Xây dựng Đồ thị tri thức:** Lưu trữ cấu trúc đồ thị (dùng NetworkX hoặc cơ sở dữ liệu như Neo4j).
+3. **Phân cụm và Tóm tắt (Community Detection):** Gom cụm các thực thể liên quan và viết báo cáo tóm tắt giúp trả lời câu hỏi vĩ mô (Global Queries).
+4. **Truy vấn Kết hợp (Hybrid Retrieval):** Kết hợp tìm kiếm vector ngữ nghĩa và duyệt đồ thị.
+
+## Links
+- https://alphaxiv.org/abs/2407.21059 (Modular RAG)
+- https://alphaxiv.org/abs/2501.09136 (Agentic RAG)
+- https://alphaxiv.org/abs/2506.05690 (Graph RAG)
+- https://alphaxiv.org/abs/2502.01113 (GFM-RAG)
+- https://alphaxiv.org/abs/2602.03442 (A-RAG)
+- https://alphaxiv.org/abs/2504.08748 (MRAG)
+- https://alphaxiv.org/abs/2504.12330 (HM-RAG)
+- https://alphaxiv.org/abs/2503.12759 (RAG-RL)
+- https://alphaxiv.org/abs/2601.02993 (Stable-RAG)
+- https://alphaxiv.org/abs/2505.03275 (RAG-MCP)
+- https://alphaxiv.org/abs/2604.18509 (MASS-RAG)

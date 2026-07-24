@@ -62,3 +62,21 @@ def test_ingest_two_phase_extract_then_compile(tmp_path: Path, monkeypatch):
     # Fact list bền
     saved = facts.load_source_facts(tmp_path, wiki._ledger_key(tmp_path, src))
     assert saved and "1.72" in saved[0]["fact"]
+
+
+def test_coverage_flags_missing_number_and_formula():
+    fx = [
+        {"fact": "iMF đạt FID 1.72 trên ImageNet 256.", "category": "metric"},
+        {"fact": "Mô hình học trường vận tốc trung bình $V_\theta$.", "category": "method"},
+        {"fact": "Kiến trúc dùng transformer chuẩn.", "category": "claim"},
+    ]
+    pages = "iMF là mô hình dùng transformer chuẩn. Học trường vận tốc $V_\theta$."  # THIẾU 1.72
+    covered, missing = facts.coverage(fx, pages)
+    assert covered == 2 and len(missing) == 1
+    assert "1.72" in missing[0]["fact"]                    # đúng fact metric bị rụng
+
+
+def test_coverage_all_present_when_numbers_and_words_in_pages():
+    fx = [{"fact": "FID 1.72 đạt được với 256 bước.", "category": "metric"}]
+    covered, missing = facts.coverage(fx, "Kết quả: FID 1.72 sau 256 bước lấy mẫu.")
+    assert covered == 1 and missing == []

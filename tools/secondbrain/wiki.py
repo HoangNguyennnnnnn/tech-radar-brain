@@ -2096,9 +2096,20 @@ def ingest(
     src_link = f"[[{src.title}|{src.title.replace('_', ' ')}]]"
     written = _write_pages_evolving(vault, pages, src_link, replace=force)
     mark_source_ingested(vault, src.path, h)  # frontmatter + ledger → MCP/web/CLI đồng bộ
+    # Coverage guard (0-LLM, anti-loss): fact (số/công thức/nội dung) KHÔNG vào được trang → PIN
+    # để lần recompile sau bù vào → tự lành, KHÔNG mất thông tin âm thầm. Bổ trợ WiCER (probe 1
+    # fact/vòng) bằng QUÉT TOÀN BỘ fact list.
+    cov: dict | None = None
+    if extracted:
+        n_cov, missing = facts_mod.coverage(extracted, "\n".join(b for _, b in pages))
+        cov = {"total": len(extracted), "covered": n_cov, "missing": len(missing)}
+        if missing:
+            add_fact_pins(vault, pin_key, [str(m.get("fact", "")) for m in missing])
     detail = f"→ {len(written)} trang: " + ", ".join(f"[[{w['title']}]]" for w in written)
     if extracted:
         detail += f" · 2-phase {len(extracted)} facts"
+    if cov and cov["missing"]:
+        detail += f" · ⚠️ {cov['missing']} fact chưa phủ → đã pin (recompile để bù)"
     if vinfo:
         detail += f" · verify {vinfo['iters']} vòng, pin {len(vinfo['pinned'])} fact"
     log_event(vault, "ingest", src.title, detail)
@@ -2108,6 +2119,8 @@ def ingest(
         "source": src.title, "pages": written,
         "two_phase": bool(extracted), "n_facts": len(extracted),
     }
+    if cov:
+        out["coverage"] = cov
     if vinfo:
         out["verify"] = vinfo
     return out

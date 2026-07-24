@@ -196,6 +196,45 @@ def compile_prompt_from_facts(
     )
 
 
+_METRIC_NUM = re.compile(r"\d+(?:[.,]\d+)?")
+_FORMULA = re.compile(r"\$[^$\n]+\$")
+
+
+def _metric_nums(text: str) -> set[str]:
+    """Số kiểu 'metric/benchmark' (thứ HAY bị rụng khi tóm tắt): thập phân HOẶC ≥2 chữ số.
+
+    Bỏ số 1 chữ số (nhiễu: 'bước 1', '3 tầng'); giữ '1.72', '91', '256' — đúng loại eval/FID.
+    """
+    return {m for m in _METRIC_NUM.findall(text) if "." in m or "," in m or len(m) >= 2}
+
+
+def coverage(
+    facts: list[dict[str, Any]], pages_text: str, *, min_word_overlap: float = 0.5,
+) -> tuple[int, list[dict[str, Any]]]:
+    """0-LLM anti-loss guard: fact nào KHÔNG vào được trang wiki đã biên dịch → coi là MẤT.
+
+    Ưu tiên tín hiệu HAY-RỤNG nhất: SỐ benchmark + CÔNG THỨC $…$. Một fact bị coi MISSING khi:
+      · có số-metric / công thức mà pages KHÔNG chứa (mất định lượng — nghiêm trọng), HOẶC
+      · fact thuần chữ mà <``min_word_overlap`` từ-có-nghĩa của nó xuất hiện trong pages.
+    Thiên GIỮ (ít báo oan): chỉ chốt MISSING khi bằng chứng rõ. Trả (số_covered, list_missing).
+    """
+    ptext = re.sub(r"\s+", " ", (pages_text or "")).lower()
+    pnums = _metric_nums(pages_text or "")
+    pmath = set(_FORMULA.findall(pages_text or ""))
+    missing: list[dict[str, Any]] = []
+    for f in facts:
+        ft = str(f.get("fact", ""))
+        if not ft.strip():
+            continue
+        if (_metric_nums(ft) - pnums) or (set(_FORMULA.findall(ft)) - pmath):
+            missing.append(f)                              # số/công thức mới KHÔNG có trong trang
+            continue
+        words = {w for w in re.findall(r"\w+", ft.lower()) if len(w) >= 4}
+        if words and sum(1 for w in words if w in ptext) / len(words) < min_word_overlap:
+            missing.append(f)                              # fact chữ gần như biến mất khỏi trang
+    return len(facts) - len(missing), missing
+
+
 def save_source_facts(vault: Path, key: str, facts: list[dict[str, Any]]) -> Path:
     """Lưu fact list bền để WiCER / audit (`_Wiki/_meta/.source_facts/`)."""
     d = vault / "_Wiki" / "_meta" / ".source_facts"

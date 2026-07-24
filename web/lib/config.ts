@@ -23,3 +23,9 @@ export const UV_PATH =
 // Model LLM cho nút "Hỏi" — .env repo để 'antigravity' (chỉ chạy trong IDE) nên web override sang
 // gemini. Cần GEMINI_API_KEY trong .env repo. Đổi qua SB_WEB_LLM_MODEL.
 export const WEB_LLM_MODEL = process.env.SB_WEB_LLM_MODEL || "gemini/gemini-2.5-flash";
+
+// Model cho việc RẺ/BATCH (chat "Tự động" + radar gom tin): dùng bản RPD CAO — Gemini 3.1 Flash
+// Lite = 500 request/ngày (vs 20 của 2.5 Flash). Nút thắt free-tier là SỐ REQUEST/ngày chứ không
+// phải token (TPM 250K hiếm khi cạn) → dùng model RPD cao để hết lỗi 'too many requests', nhất là
+// radar. Đổi qua SB_WEB_CHEAP_MODEL. (Compile/đa-bước vẫn dùng WEB_LLM_MODEL cho chất lượng.)
+export const WEB_CHEAP_MODEL = process.env.SB_WEB_CHEAP_MODEL || "gemini/gemini-3.1-flash-lite";

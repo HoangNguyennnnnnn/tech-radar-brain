@@ -11,7 +11,8 @@ $vault = Join-Path $repo "vault"
 $log   = Join-Path $repo "scripts\nightly.log"
 
 # Model: .env để 'antigravity' (chỉ chạy trong IDE) → chạy nền phải chỉ định gemini (cần GEMINI_API_KEY trong .env).
-if (-not $env:SB_LLM_CHEAP)   { $env:SB_LLM_CHEAP   = "gemini/gemini-2.5-flash" }
+# CHEAP (radar gom tin) = bản RPD CAO 3.1 Flash Lite (500 req/ngày) → job đêm không đụng trần 20/ngày.
+if (-not $env:SB_LLM_CHEAP)   { $env:SB_LLM_CHEAP   = "gemini/gemini-3.1-flash-lite" }
 if (-not $env:SB_LLM_COMPILE) { $env:SB_LLM_COMPILE = "gemini/gemini-2.5-flash" }
 $env:PYTHONUTF8 = "1"
 

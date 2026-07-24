@@ -1,6 +1,6 @@
 import { spawn, type ChildProcessWithoutNullStreams } from "node:child_process";
 import readline from "node:readline";
-import { REPO_ROOT, UV_PATH, WEB_LLM_MODEL } from "./config";
+import { REPO_ROOT, UV_PATH, WEB_CHEAP_MODEL, WEB_LLM_MODEL } from "./config";
 
 /** WORKER PYTHON THƯỜNG TRỰC.
  *
@@ -35,8 +35,8 @@ function spawnWorker(): Worker {
       env: {
         ...process.env,
         SB_LLM_MODEL: WEB_LLM_MODEL,     // override 'antigravity' trong .env (chỉ chạy trong IDE)
-        SB_LLM_COMPILE: WEB_LLM_MODEL,
-        SB_LLM_CHEAP: WEB_LLM_MODEL,
+        SB_LLM_COMPILE: WEB_LLM_MODEL,   // suy luận nặng (đa-bước/ingest) — chất lượng
+        SB_LLM_CHEAP: WEB_CHEAP_MODEL,   // chat auto + radar gom tin — RPD cao, hết 'too many requests'
         PYTHONIOENCODING: "utf-8",
         PYTHONUTF8: "1",
       },

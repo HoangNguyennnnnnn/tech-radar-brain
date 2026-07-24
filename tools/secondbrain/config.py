@@ -43,12 +43,14 @@ class Settings(BaseSettings):
     llm_cheap: str = ""
     llm_privacy: str = ""
 
-    # Fallback chain khi model chính lỗi quota/auth (csv litellm model ids) — thử lần lượt.
-    # XẾP TỪ MODEL XỊN → GIẢM DẦN: chạy bản tốt nhất trước, hết quota/lỗi thì tụt xuống bản nhẹ hơn.
-    #   3.5-flash (chính) → 3.1-flash-lite (500 req/ngày, "ngựa thồ" hiếm cạn) → 2.5-flash →
-    #   2.5-flash-lite (đáy, quota rộng nhất). Thêm "ollama/qwen3" nếu muốn chạy local khi offline.
+    # Fallback chain khi model chính lỗi quota/auth/429 (csv litellm model ids) — thử lần lượt.
+    # XẾP THEO RPD (request/ngày) CAO TRƯỚC: nút thắt free-tier là SỐ REQUEST chứ không phải token
+    # → dẫn bằng 2 bản Flash-Lite 500 req/ngày (3.1 & 3.5) rồi mới tới các bản 20 req/ngày.
+    #   3.1-flash-lite (500/ngày) → 3.5-flash-lite (500) → 2.5-flash-lite → 2.5-flash (20).
+    # Thêm "ollama/qwen3" nếu muốn chạy local khi offline. (tenacity bật retry-backoff cho 429 tạm.)
     llm_fallback: str = (
-        "gemini/gemini-3.1-flash-lite,gemini/gemini-2.5-flash,gemini/gemini-2.5-flash-lite"
+        "gemini/gemini-3.1-flash-lite,gemini/gemini-3.5-flash-lite,"
+        "gemini/gemini-2.5-flash-lite,gemini/gemini-2.5-flash"
     )
 
     # Embedding đa ngữ (Việt/Nhật/Anh). MẶC ĐỊNH EmbeddingGemma-300M (int8 ONNX, onnxruntime thẳng

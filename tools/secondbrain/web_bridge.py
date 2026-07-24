@@ -163,7 +163,11 @@ def handle(req: dict) -> dict[str, Any]:
         return {"title": title, "saved_path": str(saved)}
 
     if cmd == "ingest":
-        return wiki.ingest(vault, req.get("source", ""), page_title=req.get("title") or None)
+        # verify=True → WiCER: sau khi tổng hợp, DÒ lại nguồn xem fact nào bị bỏ sót → GHIM vào →
+        # biên dịch lại (≤2 vòng). Chống MẤT THÔNG TIN khi đổi raw → wiki (tốn thêm token).
+        return wiki.ingest(vault, req.get("source", ""),
+                           page_title=req.get("title") or None,
+                           verify=bool(req.get("verify")))
 
     if cmd == "inbox_list":
         # Liệt kê note thô có sẵn trong 00_Inbox (mới nhất trước) để UI 'Ingest thử' chọn nguồn

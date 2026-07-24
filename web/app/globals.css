@@ -211,6 +211,18 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .item .score { font-family: var(--mono); font-size: 11px; color: var(--accent-ink); }
 
+/* Panel "Nạp wiki": mỗi nguồn thô 1 hàng + nút nạp bên phải. */
+.ingest-item {
+  display: flex; align-items: center; gap: 12px; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+}
+.ingest-item-main { flex: 1; min-width: 0; }
+.ingest-item-main .t { font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ingest-item .btn, .ingest-done { flex: none; }
+.ingest-done { padding: 6px 10px; font-size: 12.5px; border-radius: 8px; cursor: pointer; border: 0; }
+.ingest-verify { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 14px; cursor: pointer; font-weight: 500; }
+.ingest-verify input { width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; }
+
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
 
 /* ============ Status stat cards ============ */
@@ -354,14 +366,20 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .chat-litem .x:hover { opacity: 1; color: var(--bad); }
 .chat-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .chat-body { flex: 1; overflow-y: auto; padding: 0; position: relative; }
-/* Layout TURN: câu hỏi DÍNH (sticky) khi cuộn qua câu trả lời dài + trả lời full-width dễ đọc */
-.chat-turns { display: flex; flex-direction: column; }
-.turn { border-bottom: 1px solid var(--line); }
+/* Layout TURN: câu hỏi DÍNH (sticky) khi cuộn qua câu trả lời dài + trả lời full-width dễ đọc.
+   Câu hỏi = khối gạch-accent bên trái (không icon) → mắt phân biệt ngay "đây là câu mình hỏi".
+   Câu trả lời thụt vào cùng lề với gạch → đọc mạch lạc như 1 luồng. */
+.chat-turns { display: flex; flex-direction: column; gap: 4px; padding: 6px 0 10px; }
+.turn { border-bottom: 1px solid var(--line); padding-bottom: 6px; }
 .turn:last-child { border-bottom: 0; }
-.turn-q { position: sticky; top: 0; z-index: 3; display: flex; gap: 9px; align-items: baseline; padding: 11px 18px; background: color-mix(in srgb, var(--panel) 92%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
-.turn-q-ic { flex: none; }
-.turn-q-text { font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.4; }
-.turn-a { padding: 14px 18px 12px; }
+.turn-q {
+  position: sticky; top: 0; z-index: 3; padding: 11px 18px 11px 15px; margin: 4px 12px 2px;
+  border-left: 3px solid var(--accent); border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 9%, var(--panel));
+  backdrop-filter: blur(6px);
+}
+.turn-q-text { font-size: 14.5px; font-weight: 650; color: var(--ink); line-height: 1.45; white-space: pre-wrap; }
+.turn-a { padding: 12px 20px 12px 21px; }
 .turn-a > .prose { font-size: 14px; }
 .turn-a > .prose > :first-child { margin-top: 0; }
 .turn-a .msg-src, .turn-a .msg-actions { margin-left: 0; }

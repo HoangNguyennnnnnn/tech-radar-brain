@@ -1,35 +1,17 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { api, type VaultKey } from "@/lib/api";
 import { useLang } from "./LangProvider";
-
-type InboxItem = { title: string; name: string; path: string };
 
 export function AddPanel({ vault }: { vault: VaultKey }) {
   const { t } = useLang();
   const [url, setUrl] = useState("");
-  const [busy, setBusy] = useState<"" | "capture" | "upload" | "ingest" | "try">("");
+  const [busy, setBusy] = useState<"" | "capture" | "upload" | "ingest">("");
   const [saved, setSaved] = useState<any>(null);
   const [ingested, setIngested] = useState<any>(null);
   const [err, setErr] = useState("");
   const [drag, setDrag] = useState(false);
   const fileInput = useRef<HTMLInputElement>(null);
-
-  // "Ingest thử": nguồn thô có sẵn trong 00_Inbox → nạp lại 1 nguồn mà không cần capture mới.
-  const [inbox, setInbox] = useState<InboxItem[]>([]);
-  const [pick, setPick] = useState("");
-  const [tried, setTried] = useState<any>(null);
-
-  const loadInbox = async () => {
-    const r = await api.inbox(vault);
-    const items = r.items || [];
-    setInbox(items);
-    setPick((p) => (items.some((i) => i.path === p) ? p : items[0]?.path || ""));
-  };
-  useEffect(() => {
-    loadInbox();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [vault]);
 
   const reset = () => {
     setErr("");
@@ -75,22 +57,6 @@ export function AddPanel({ vault }: { vault: VaultKey }) {
       const r = await api.ingest(vault, saved.saved_path);
       if (r.error) setErr(r.error);
       else setIngested(r);
-    } catch (e: any) {
-      setErr(e.message || String(e));
-    } finally {
-      setBusy("");
-    }
-  };
-
-  const doTryIngest = async () => {
-    if (!pick || busy) return;
-    setBusy("try");
-    setErr("");
-    setTried(null);
-    try {
-      const r = await api.ingest(vault, pick);
-      if (r.error) setErr(r.error);
-      else setTried(r);
     } catch (e: any) {
       setErr(e.message || String(e));
     } finally {
@@ -172,54 +138,6 @@ export function AddPanel({ vault }: { vault: VaultKey }) {
         <p className="muted small" style={{ marginTop: 12 }}>
           {t("add.note")}
         </p>
-      </div>
-
-      <div className="card pad" style={{ marginTop: 16 }}>
-        <label className="muted small">🧪 {t("add.tryLabel")}</label>
-        <div className="row" style={{ marginTop: 8 }}>
-          <select
-            className="grow"
-            value={pick}
-            onChange={(e) => {
-              setPick(e.target.value);
-              setTried(null);
-            }}
-            disabled={!!busy || inbox.length === 0}
-          >
-            {inbox.length === 0 && <option value="">{t("add.tryEmpty")}</option>}
-            {inbox.map((it) => (
-              <option key={it.path} value={it.path}>
-                {it.title}
-              </option>
-            ))}
-          </select>
-          <button className="btn" onClick={loadInbox} disabled={!!busy} title={t("add.tryRefresh")}>
-            ↻
-          </button>
-          <button className="btn btn-primary" onClick={doTryIngest} disabled={!!busy || !pick}>
-            {busy === "try" ? (
-              <>
-                <span className="spinner" /> {t("add.ingesting")}
-              </>
-            ) : (
-              t("add.tryIngest")
-            )}
-          </button>
-        </div>
-        <p className="muted small" style={{ marginTop: 10 }}>
-          {t("add.tryHint")}
-        </p>
-        {tried && (
-          <div className="notice ok" style={{ marginTop: 12 }}>
-            {t("add.ingested")}
-            {tried.title ? (
-              <>
-                {" "}
-                <b>{tried.title}</b>
-              </>
-            ) : null}
-          </div>
-        )}
       </div>
 
       {err && (

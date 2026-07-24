@@ -64,8 +64,10 @@ export const api = {
     const r = await fetch(`/api/upload`, { method: "POST", body: fd });
     return r.json();
   },
-  ingest: (vault: VaultKey, source: string) => jpost(`/api/ingest`, { vault, source }),
-  // Nguồn thô có sẵn trong 00_Inbox → cho "Ingest thử" chọn nạp lại (không cần capture mới).
+  // verify=true → WiCER: dò nguồn, ghim fact bị sót, biên dịch lại → KHÔNG mất thông tin (chậm hơn).
+  ingest: (vault: VaultKey, source: string, verify = false) =>
+    jpost(`/api/ingest`, { vault, source, verify }),
+  // Nguồn thô có sẵn trong 00_Inbox → cho panel "Nạp wiki" chọn nạp lại (không cần capture mới).
   inbox: (vault: VaultKey) =>
     jget<{ items?: { title: string; name: string; path: string }[]; error?: string }>(
       `/api/inbox?vault=${vault}`,

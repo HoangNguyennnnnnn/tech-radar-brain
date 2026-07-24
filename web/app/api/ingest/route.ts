@@ -12,9 +12,11 @@ export async function POST(req: NextRequest) {
   const source = (body.source || "").trim();
   if (!source) return NextResponse.json({ error: "Thiếu 'source'" }, { status: 400 });
   try {
+    // verify=true (WiCER dò-ghim-biên-dịch-lại) chống mất fact → tốn thêm 1–2 vòng LLM → timeout rộng hơn.
+    const verify = !!body.verify;
     const res = await runBridge(
-      { cmd: "ingest", vault: v.dir, source, title: body.title || null },
-      180_000,
+      { cmd: "ingest", vault: v.dir, source, title: body.title || null, verify },
+      verify ? 300_000 : 180_000,
     );
     return NextResponse.json(res);
   } catch (e) {

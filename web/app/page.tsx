@@ -16,13 +16,15 @@ import { Modal } from "./ui/Modal";
 import { QuickAdd } from "./ui/QuickAdd";
 import { PeekPanel } from "./ui/PeekPanel";
 import { RadarUpdate } from "./ui/RadarUpdate";
+import { IngestPanel } from "./ui/IngestPanel";
 
-type View = "home" | "note" | "graph" | "capture" | "tools" | "status";
+type View = "home" | "note" | "graph" | "capture" | "ingest" | "tools" | "status";
 
 const NAV: { key: View; icon: keyof typeof Icon }[] = [
   { key: "home", icon: "browse" },
-  { key: "graph", icon: "radar" },
   { key: "capture", icon: "ask" },
+  { key: "ingest", icon: "ingest" },
+  { key: "graph", icon: "radar" },
   { key: "tools", icon: "tools" },
   { key: "status", icon: "status" },
 ];
@@ -347,6 +349,13 @@ export default function App() {
           ) : view === "capture" ? (
             <div className="ob-panel ob-panel-chat">
               <ChatPanel vault={vault} onPeek={setPeekTitle} />
+            </div>
+          ) : view === "ingest" ? (
+            <div className="ob-panel">
+              <div className="panel-head">
+                <h2>{t("nav.ingest")}</h2>
+              </div>
+              <IngestPanel vault={vault} onOpen={openNote} />
             </div>
           ) : view === "tools" ? (
             <div className="ob-panel">

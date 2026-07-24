@@ -336,7 +336,6 @@ export function ChatPanel({ vault, onPeek }: { vault: VaultKey; onPeek?: (t: str
               <div key={ti} className="turn">
                 {turn.q && (
                   <div className="turn-q">
-                    <span className="turn-q-ic">🙋</span>
                     <span className="turn-q-text">{turn.q.content}</span>
                   </div>
                 )}

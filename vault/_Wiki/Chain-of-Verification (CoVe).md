@@ -11,7 +11,7 @@ updated: '2026-07-23'
 
 # Chain-of-Verification (CoVe)
 
-[[Chain-of-Verification (CoVe)]] là một phương pháp được phát triển bởi Meta AI và ETH Zürich nhằm giảm thiểu [[Hallucination (LLM)|hallucination]] (ảo giác) trong các [[Large Language Model]] (LLM). Phương pháp này khuyến khích mô hình tự suy xét và điều chỉnh các phản hồi của mình để sửa chữa lỗi.
+Chain-of-Verification (CoVe) là một phương pháp được phát triển bởi Meta AI và ETH Zürich nhằm giảm thiểu [[Hallucination (LLM)|hallucination]] (ảo giác) trong các [[Large Language Model]] (LLM). Phương pháp này khuyến khích mô hình tự suy xét và điều chỉnh các phản hồi của mình để sửa chữa lỗi.
 
 **Vấn đề Hallucination:**
 [[Hallucination (LLM)|Hallucination]] là hiện tượng [[Large Language Model]] tạo ra thông tin thực tế nghe có vẻ hợp lý nhưng lại không chính xác. Đây là một vấn đề chưa được giải quyết triệt để, đặc biệt là với các sự kiện ít được biết đến (tail distribution facts) hoặc trong các tác vụ tạo văn bản dài (longform text generation) do vấn đề [[Exposure Bias]].
@@ -37,7 +37,7 @@ Các thử nghiệm cho thấy CoVe làm giảm đáng kể [[Hallucination (LLM
 **Liên quan đến các công trình khác:**
 CoVe thuộc nhóm các phương pháp [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]] và [[Self-verification (LLM)|tự xác minh]] cho [[Large Language Model]]. Nó có liên quan đến các kỹ thuật như [[Chain-of-Thought]] (CoT) và self-critique nhưng tập trung vào việc lập kế hoạch và thực hiện các bước xác minh cụ thể. Mặc dù CoVe sử dụng cách tiếp cận tự nhất quán tương tự như [[LM vs LM]], nó không sử dụng khái niệm tranh luận đa tác nhân (multi-LLM).
 
-[[Chain-of-Verification (CoVe)]] là một bước tiến quan trọng trong việc nâng cao độ tin cậy và giảm thiểu [[Hallucination (LLM)|hallucination]] của [[Large Language Model]] thông qua khả năng tự suy luận và kiểm tra.
+Chain-of-Verification (CoVe) là một bước tiến quan trọng trong việc nâng cao độ tin cậy và giảm thiểu [[Hallucination (LLM)|hallucination]] của [[Large Language Model]] thông qua khả năng tự suy luận và kiểm tra.
 
 ## Liên quan
 - [[Cache-Augmented Generation (CAG)]]

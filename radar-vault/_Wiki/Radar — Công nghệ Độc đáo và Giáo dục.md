@@ -3,7 +3,6 @@ aliases:
 - Motion Capture
 - WiFi Sensing
 - Apollo 11
-- DevOps
 - AI Engineering
 source_count: 6
 status: draft

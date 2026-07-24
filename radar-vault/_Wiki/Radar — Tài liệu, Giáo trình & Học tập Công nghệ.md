@@ -3,7 +3,6 @@ aliases:
 - AI Engineering
 - DevOps Exercises
 - Apollo-11
-- Expo
 - LikeC4
 - HN Hall of Fame
 source_count: 7

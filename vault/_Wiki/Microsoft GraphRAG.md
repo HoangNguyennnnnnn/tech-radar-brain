@@ -11,11 +11,12 @@ updated: '2026-07-24'
 
 # Microsoft GraphRAG
 
-[[Microsoft GraphRAG]] là một framework cụ thể được phát triển bởi Microsoft để triển khai kiến trúc [[GraphRAG]]. Nó cung cấp các công cụ và quy trình để kết hợp [[Đồ thị tri thức (Knowledge Graphs)]] với [[Retrieval Augmented Generation]] nhằm cải thiện khả năng truy xuất và tổng hợp thông tin của [[Large Language Model]] (LLM).
+Microsoft GraphRAG là một framework cụ thể được phát triển bởi Microsoft để triển khai kiến trúc [[GraphRAG]]. Nó cung cấp các công cụ và quy trình để kết hợp [[Knowledge Graph|Đồ thị tri thức]] (Knowledge Graphs) với [[Retrieval Augmented Generation]] nhằm cải thiện khả năng truy xuất và tổng hợp thông tin của [[Large Language Model]] (LLM).
 
 Framework này được khuyến nghị sử dụng trong các ứng dụng [[GraphRAG]] để xây dựng các hệ thống có khả năng xử lý các [[Global Queries]] và [[Multi-hop Question Answering (QA)|câu hỏi đa bước]] một cách hiệu quả.
 
 ## Liên quan
+- [[Knowledge base]]
 - [[Corrective RAG]]
 - [[Modular RAG]]
 - [[Agentic RAG]]

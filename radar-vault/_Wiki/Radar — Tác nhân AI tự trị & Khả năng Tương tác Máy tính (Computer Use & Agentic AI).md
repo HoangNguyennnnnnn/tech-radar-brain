@@ -1,7 +1,5 @@
 ---
-aliases:
-- Tác nhân AI tự trị
-- Agentic AI)
+aliases: []
 source_count: 4
 status: draft
 tags:

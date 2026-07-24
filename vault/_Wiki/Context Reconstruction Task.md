@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Context Reconstruction Task
 
-[[Context Reconstruction Task]] là một nhiệm vụ huấn luyện quan trọng trong [[Self-aligned optimization strategy]] của framework [[Latent Context Compilation]].
+Context Reconstruction Task là một nhiệm vụ huấn luyện quan trọng trong [[Self-aligned optimization strategy]] của framework [[Latent Context Compilation]].
 
 **Mục tiêu:**
 Nhiệm vụ này nhằm đảm bảo rằng các [[Buffer Tokens]] được tạo ra từ quá trình biên dịch ngữ cảnh dài vẫn giữ được độ trung thực cao (high fidelity) đối với ngữ cảnh gốc.

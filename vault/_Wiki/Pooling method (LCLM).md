@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Pooling method (LCLM)
 
-[[Pooling method (LCLM)]] là một thành phần kiến trúc quan trọng trong [[Latent Context Language Models (LCLMs)]]. Nó chịu trách nhiệm tổng hợp các trạng thái ẩn từ encoder thành các [[latent token]] (soft token) đại diện cho ngữ cảnh đã nén.
+Pooling method (LCLM) là một thành phần kiến trúc quan trọng trong [[Latent Context Language Models (LCLMs)]]. Nó chịu trách nhiệm tổng hợp các trạng thái ẩn từ encoder thành các [[latent token]] (soft token) đại diện cho ngữ cảnh đã nén.
 
 **Cơ chế:**
 *   **Đầu vào:** Nhận các trạng thái ẩn cuối cùng (final hidden states) `h(i)` cho mỗi token đầu vào trong một cửa sổ encoder `wi`.
@@ -19,7 +19,7 @@ updated: '2026-07-24'
 *   **Mục đích:** Giảm số lượng token từ `|wi|` xuống `Mi = ⌈|wi|/N⌉`, trong đó `N` là tỷ lệ nén.
 
 **Vai trò trong LCLM:**
-[[Pooling method (LCLM)]] là một phần không thể thiếu của kiến trúc [[encoder-decoder compressor]] của LCLM, cho phép encoder ánh xạ các khối token đầu vào thành một chuỗi nhúng liên tục ngắn hơn, hiệu quả hơn để bộ giải mã tiêu thụ. Việc lựa chọn và thiết kế phương pháp pooling tối ưu là một phần của quá trình [[Architecture Search (LCLM)]].
+Pooling method (LCLM) là một phần không thể thiếu của kiến trúc [[encoder-decoder compressor]] của LCLM, cho phép encoder ánh xạ các khối token đầu vào thành một chuỗi nhúng liên tục ngắn hơn, hiệu quả hơn để bộ giải mã tiêu thụ. Việc lựa chọn và thiết kế phương pháp pooling tối ưu là một phần của quá trình [[Architecture Search (LCLM)]].
 
 ## Liên quan
 - [[Long-Context Language Model Inference]]

@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Test-Time Adaptation (TTA)
 
-[[Test-Time Adaptation (TTA)]] là một phương pháp điều chỉnh mô hình tại thời điểm kiểm tra để giảm thiểu sự dịch chuyển phân phối (distribution shifts), chủ yếu nhằm cải thiện độ chính xác dự đoán thay vì giảm chiều dữ liệu (dimensionality reduction).
+Test-Time Adaptation (TTA) là một phương pháp điều chỉnh mô hình tại thời điểm kiểm tra để giảm thiểu sự dịch chuyển phân phối (distribution shifts), chủ yếu nhằm cải thiện độ chính xác dự đoán thay vì giảm chiều dữ liệu (dimensionality reduction).
 
 **Mục tiêu:**
 *   Cải thiện độ bền dự đoán (prediction robustness).

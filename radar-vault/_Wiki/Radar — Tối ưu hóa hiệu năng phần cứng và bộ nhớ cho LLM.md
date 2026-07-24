@@ -1,7 +1,5 @@
 ---
-aliases:
-- Tối ưu hóa hiệu năng phần cứng
-- bộ nhớ cho LLM
+aliases: []
 source_count: 5
 status: draft
 tags:

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Hệ sinh thái Lập trình
-- Phần mềm Mã nguồn mở
+aliases: []
 source_count: 4
 status: draft
 tags:

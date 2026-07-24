@@ -1,7 +1,5 @@
 ---
-aliases:
-- Tiện ích
-- Tin tức công nghệ đa dạng
+aliases: []
 source_count: 8
 status: draft
 tags:

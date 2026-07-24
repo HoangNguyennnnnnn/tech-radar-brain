@@ -1,6 +1,5 @@
 ---
 aliases:
-- Self-hosted
 - Openship
 - ConvertX
 - Instatic

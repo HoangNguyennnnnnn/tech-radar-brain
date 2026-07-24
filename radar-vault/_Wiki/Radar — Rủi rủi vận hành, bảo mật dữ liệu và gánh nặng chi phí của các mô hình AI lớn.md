@@ -1,8 +1,5 @@
 ---
-aliases:
-- Rủi rủi vận hành
-- bảo mật dữ liệu
-- gánh nặng chi phí của các mô hình AI lớn
+aliases: []
 source_count: 4
 status: draft
 tags:

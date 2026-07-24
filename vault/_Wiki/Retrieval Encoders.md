@@ -1,30 +1,42 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+- '[[Vector_database|Vector database]]'
 status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Retrieval Encoders
 
-[[Retrieval Encoders]] là các thành phần trong [[HippoRAG]] đóng vai trò tương tự như [[Parahippocampal Regions (HippoRAG)]] trong bộ não con người. Chúng là các bộ mã hóa dày đặc (dense encoders) có sẵn, được tinh chỉnh cho mục đích truy xuất.
+Retrieval Encoders là các thành phần trong [[HippoRAG]] đóng vai trò tương tự như [[Parahippocampal Regions (HippoRAG)]] trong bộ não con người. Chúng là các bộ mã hóa dày đặc (dense encoders) có sẵn, được tinh chỉnh cho mục đích truy xuất.
 
-**Chức năng trong HippoRAG:**
+**Chức năng trong [[Thuật toán — Graph Boost (PPR)|HippoRAG]]:**
 1.  **Trong giai đoạn lập chỉ mục ngoại tuyến (Offline Indexing):**
-    *   [[Retrieval Encoders]] được sử dụng để tạo ra các cạnh bổ sung giữa các cụm danh từ tương tự nhưng không hoàn toàn giống nhau trong [[Knowledge Graph|Knowledge Graph (KG)]].
+    *   Retrieval Encoders được sử dụng để tạo ra các cạnh bổ sung giữa các cụm danh từ tương tự nhưng không hoàn toàn giống nhau trong [[Knowledge Graph|Knowledge Graph (KG)]].
     *   Điều này giúp phát hiện từ đồng nghĩa và tăng cường khả năng liên kết thông tin, hỗ trợ chức năng [[Pattern Completion (Memory)]] sau này.
 2.  **Trong giai đoạn truy xuất trực tuyến (Online Retrieval):**
     *   Khi một truy vấn được đưa ra, [[Large Language Model|LLM]] (đóng vai trò [[Neocortex (HippoRAG)]]) trích xuất các thực thể được đặt tên (query named entities).
-    *   [[Retrieval Encoders]] sau đó được sử dụng để liên kết các thực thể này với các nút hiện có trong [[Knowledge Graph|KG]] dựa trên độ tương đồng. Các nút được chọn này trở thành "query nodes" (nút truy vấn), đóng vai trò là tín hiệu một phần để khởi tạo thuật toán [[Personalized PageRank (PPR)]].
+    *   Retrieval Encoders sau đó được sử dụng để liên kết các thực thể này với các nút hiện có trong [[Knowledge Graph|KG]] dựa trên độ tương đồng. Các nút được chọn này trở thành "query nodes" (nút truy vấn), đóng vai trò là tín hiệu một phần để khởi tạo thuật toán [[Personalized PageRank (PPR)]].
 
-Tóm lại, [[Retrieval Encoders]] là cầu nối quan trọng giữa các thành phần của [[HippoRAG]], đảm bảo rằng các thông tin liên quan được kết nối trong [[Knowledge Graph|KG]] và các truy vấn có thể được ánh xạ hiệu quả tới các điểm khởi đầu trong đồ thị để truy xuất.
+Tóm lại, Retrieval Encoders là cầu nối quan trọng giữa các thành phần của [[HippoRAG]], đảm bảo rằng các thông tin liên quan được kết nối trong [[Knowledge Graph|KG]] và các truy vấn có thể được ánh xạ hiệu quả tới các điểm khởi đầu trong đồ thị để truy xuất.
 
 ## Liên quan
+- [[Query Rewriting (RAG)]]
+- [[HyDE (RAG)]]
+- [[Hybrid Retrieval (GraphRAG)]]
 - [[GraphRAG]]
 - [[Retrieval Augmented Generation]]
 - [[Hippocampus (HippoRAG)]]
 - [[Open Information Extraction (OpenIE)]]
+
+## Cập nhật [2026-07-24]
+
+Recommendations Engines (Hệ thống gợi ý) là các hệ thống phần mềm được thiết kế để gợi ý các mục (sản phẩm, nội dung, dịch vụ, v.v.) cho người dùng dựa trên sở thích, hành vi trong quá khứ hoặc sự tương tác của họ.
+
+Các Recommendations Engines có thể sử dụng [[Vector Database]] để tìm kiếm các mục tương tự với những gì người dùng đã tương tác hoặc để xác định các người dùng có sở thích tương tự. Bằng cách biểu diễn các mục và người dùng dưới dạng vector embedding, hệ thống có thể nhanh chóng tính toán độ tương đồng và đưa ra các gợi ý phù hợp.
+
+[[Vector Database]]

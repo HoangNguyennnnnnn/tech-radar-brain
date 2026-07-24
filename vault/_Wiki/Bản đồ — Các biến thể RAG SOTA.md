@@ -28,10 +28,10 @@ updated: '2026-07-24'
 ## Hướng nghiên cứu mới (2026)
 - **RAG-RL** (arXiv 2503.12759) — Curriculum learning train cả retriever lẫn generator.
 - **Stable-RAG** (arXiv 2601.02993) — Giải quyết hallucination do thứ tự documents.
-- **RAG-MCP** (arXiv 2505.03275) — Giải quyết prompt bloat khi chọn từ hàng ngàn MCP tools.
+- **[[RAG-MCP]]** (arXiv 2505.03275) — Giải quyết [[Prompt Bloat]] khi chọn từ hàng ngàn MCP tools.
 - **MASS-RAG** (arXiv 2604.18509) — Multi-agent synthesis xử lý context nhiễu.
 - **HM-RAG** (arXiv 2504.12330) — Hierarchical Multi-Agent [[Multimodal AI|Multimodal]] RAG.
-- **A-RAG** (arXiv 2602.03442) — Hierarchical retrieval interfaces với frontier LLMs.
+- **A-RAG** (arXiv 2602.03442) — Hierarchical retrieval interfaces với [[Frontier LLMs]].
 - **MRAG** (arXiv 2504.08748) — [[Multimodal AI|Multimodal]] RAG (text+image+video).
 - **GFM-RAG** (arXiv 2502.01113) — Graph Foundation Model generalize qua nhiều domain.
 

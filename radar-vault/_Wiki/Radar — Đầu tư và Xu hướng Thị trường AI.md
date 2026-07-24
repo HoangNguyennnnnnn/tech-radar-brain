@@ -1,6 +1,5 @@
 ---
-aliases:
-- Xu hướng Thị trường AI
+aliases: []
 source_count: 1
 status: draft
 tags:

@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Encoder-decoder compressor
 
-[[Encoder-decoder compressor]] là một kiến trúc mô hình được sử dụng để ánh xạ một chuỗi token dài thành một chuỗi nhúng tiềm ẩn (latent [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]) ngắn hơn, sau đó được tiêu thụ bởi một bộ giải mã. Đây là một phương pháp tiếp cận chính trong [[Nén ngữ cảnh end-to-end]].
+Encoder-decoder compressor là một kiến trúc mô hình được sử dụng để ánh xạ một chuỗi token dài thành một chuỗi nhúng tiềm ẩn (latent [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]) ngắn hơn, sau đó được tiêu thụ bởi một bộ giải mã. Đây là một phương pháp tiếp cận chính trong [[Nén ngữ cảnh end-to-end]].
 
 **Cơ chế:**
 *   **Encoder:** Nhận một chuỗi token đầu vào dài và xử lý nó để trích xuất thông tin cốt lõi.
@@ -26,9 +26,10 @@ updated: '2026-07-24'
 *   **Mở rộng ngữ cảnh:** Có khả năng mở rộng đáng kể độ dài ngữ cảnh mà bộ giải mã có thể xử lý.
 
 **Thách thức:**
-Các phương pháp [[encoder-decoder compressor]] trước đây thường gặp phải vấn đề làm giảm chất lượng mô hình đáng kể hoặc yêu cầu huấn luyện chuyên biệt theo miền. [[Latent Context Language Models (LCLMs)]] đã được phát triển để khắc phục những hạn thức này, thu hẹp khoảng cách về độ chính xác-hiệu quả.
+Các phương pháp encoder-decoder compressor trước đây thường gặp phải vấn đề làm giảm chất lượng mô hình đáng kể hoặc yêu cầu huấn luyện chuyên biệt theo miền. [[Latent Context Language Models (LCLMs)]] đã được phát triển để khắc phục những hạn thức này, thu hẹp khoảng cách về độ chính xác-hiệu quả.
 
 ## Liên quan
+- [[Transformer (deep learning)]]
 - [[KV Cache]]
 - [[KVzip]]
 - [[Pooling method (LCLM)]]

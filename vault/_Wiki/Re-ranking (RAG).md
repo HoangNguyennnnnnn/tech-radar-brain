@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Re-ranking (RAG)
 
-[[Re-ranking (RAG)]] là một kỹ thuật hậu xử lý (post-retrieval) quan trọng trong [[Advanced RAG]] nhằm cải thiện chất lượng của các tài liệu được truy xuất trước khi chúng được đưa vào [[Large Language Model]] (LLM) để tạo sinh.
+Re-ranking (RAG) là một kỹ thuật hậu xử lý (post-retrieval) quan trọng trong [[Advanced RAG]] nhằm cải thiện chất lượng của các tài liệu được truy xuất trước khi chúng được đưa vào [[Large Language Model]] (LLM) để tạo sinh.
 
 **Mục đích:**
 *   Sắp xếp lại thứ tự các kết quả truy xuất ban đầu để ưu tiên các tài liệu có liên quan cao nhất đến truy vấn.
@@ -26,7 +26,7 @@ Sau khi bước truy xuất ban đầu (ví dụ, dựa trên [[Cosine similarit
 *   Giảm thiểu tác động của "retrieval noise" (nhiễu truy xuất).
 *   Giúp LLM tạo ra câu trả lời chất lượng cao hơn và ít bị [[Hallucination (LLM)]] hơn.
 
-[[Re-ranking (RAG)]] là một bước thiết yếu để tinh chỉnh kết quả từ các bộ truy xuất ban đầu, đặc biệt khi các bộ truy xuất đó có thể trả về nhiều tài liệu không hoàn toàn phù hợp.
+Re-ranking (RAG) là một bước thiết yếu để tinh chỉnh kết quả từ các bộ truy xuất ban đầu, đặc biệt khi các bộ truy xuất đó có thể trả về nhiều tài liệu không hoàn toàn phù hợp.
 
 ## Liên quan
 - [[FLARE]]

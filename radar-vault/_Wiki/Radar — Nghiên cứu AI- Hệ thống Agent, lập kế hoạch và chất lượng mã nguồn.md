@@ -1,8 +1,5 @@
 ---
-aliases:
-- Hệ thống Agent
-- lập kế hoạch
-- chất lượng mã nguồn
+aliases: []
 source_count: 4
 status: draft
 tags:

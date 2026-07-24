@@ -1,7 +1,5 @@
 ---
-aliases:
-- Robot thông minh
-- Công nghệ xe tự hành
+aliases: []
 source_count: 4
 status: draft
 tags:

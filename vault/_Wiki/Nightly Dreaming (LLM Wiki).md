@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Nightly Dreaming (LLM Wiki)
@@ -25,4 +25,5 @@ Khi kích hoạt lệnh `/wiki-dream`, Agent sẽ đi vào trạng thái "trầm
 Cơ chế này biến hệ thống [[Personal Knowledge Management]] từ một công cụ "ghi nhớ thụ động" thành một người cộng sự thực thụ có khả năng tự sản sinh ra tri thức.
 
 ## Liên quan
+- [[LLM Wiki App (nashsu)]]
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]

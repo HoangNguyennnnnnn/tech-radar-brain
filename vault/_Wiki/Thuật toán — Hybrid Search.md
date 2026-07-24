@@ -63,7 +63,7 @@ x′ = (x − min) / (max − min)
 ## 4. Ba van an toàn (chỗ quyết định precision)
 
 1. **Van 0-khớp-chữ:** trang có `bm25 = cosine = 0` (không trùng một chữ nào theo cả hai cách) bị **loại thẳng**.
-   → title/recency/PPR **không được phép** tự kéo một trang lạc đề lên. Đây là chốt precision quan trọng nhất.
+   → title/recency/[[Thuật toán — Graph Boost (PPR)|PPR]] **không được phép** tự kéo một trang lạc đề lên. Đây là chốt precision quan trọng nhất.
 2. **Loại trang chết:** bỏ trang `archived` / `superseded` (temporal hygiene) khỏi kết quả.
 3. **Không sập:** embedding lỗi/offline → [[Cosine similarity|cosine]]=0 hết → hybrid **rơi về [[Thuật toán — BM25|BM25]]-only**, vẫn trả kết quả.
 
@@ -78,13 +78,13 @@ x′ = (x − min) / (max − min)
 | PPR | được 1 trang "Bản đồ" trỏ tới → 0.8 | ×0.15 | 0.12 |
 | | | **Σ** | **≈ 1.35** |
 
-Một trang chỉ "hơi liên quan" (cosine 0.3, [[Thuật toán — BM25|bm25]] 0.1, không trùng tên) sẽ ra ~0.2 → xếp dưới hẳn. Recency/PPR
+Một trang chỉ "hơi liên quan" ([[Cosine similarity|cosine]] 0.3, [[Thuật toán — BM25|bm25]] 0.1, không trùng tên) sẽ ra ~0.2 → xếp dưới hẳn. Recency/PPR
 của nó (dù có) không cứu nổi vì trọng số nhỏ.
 
 ## 6. Tính nhanh (35×)
 
-- Điểm cosine tính bằng **numpy matmul** một lần cho toàn corpus (thay vòng Python từng trang).
-- BM25 chuẩn bị thống kê (idf, avgdl) **một lần/corpus** (`_bm25_prep`) thay vì đếm lại mỗi query.
+- Điểm [[Cosine similarity|cosine]] tính bằng **numpy matmul** một lần cho toàn corpus (thay vòng Python từng trang).
+- [[Thuật toán — BM25|BM25]] chuẩn bị thống kê (idf, avgdl) **một lần/corpus** (`_bm25_prep`) thay vì đếm lại mỗi query.
 - `_page_vectors` cache vector mọi trang trên đĩa → mỗi câu hỏi **chỉ embed đúng query**.
 → đo được: phần tính điểm nhanh ~**35×**, kết quả **y hệt** bản cũ (parity).
 
@@ -94,13 +94,13 @@ của nó (dù có) không cứu nổi vì trọng số nhỏ.
   ưu cho corpus rất khác.
 - **Đã cân nhắc RRF** (Reciprocal Rank Fusion — trộn theo *thứ hạng* thay vì *điểm*): đo trên HotpotQA + XQuAD-vi
   thì **công thức cộng-điểm này THẮNG RRF** (Hotpot 77% vs 74% recall@5) → giữ nguyên. Quyết định bằng số, không theo mốt.
-- Điểm yếu còn lại nằm ở **dense/cosine** (bm25 thường mạnh hơn) → đã thử nâng bằng model embedding tốt hơn
+- Điểm yếu còn lại nằm ở **dense/[[Cosine similarity|cosine]]** ([[Thuật toán — BM25|bm25]] thường mạnh hơn) → đã thử nâng bằng model embedding tốt hơn
   ([[Thuật toán — Embeddings (EmbeddingGemma)|EmbeddingGemma]]), xem [[Cosine similarity]].
 
 ## 8. Nguồn (THẬT)
 
 - Ý tưởng **dense + sparse fusion**: dòng nghiên cứu hybrid retrieval (vd *"Complementing Lexical Retrieval with
-  Semantic Residual Embedding"*, và các hệ BM25+dense của ColBERT/DPR-era).
+  Semantic Residual Embedding"*, và các hệ [[Thuật toán — BM25|BM25]]+dense của ColBERT/DPR-era).
 - **RRF** (baseline so sánh): Cormack, Clarke & Büttcher, *"Reciprocal Rank Fusion outperforms Condorcet…"* (2009).
 
 ## Liên quan

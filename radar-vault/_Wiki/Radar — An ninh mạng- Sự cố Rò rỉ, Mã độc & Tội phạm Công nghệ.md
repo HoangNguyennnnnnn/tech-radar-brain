@@ -1,8 +1,5 @@
 ---
-aliases:
-- Sự cố Rò rỉ
-- Mã độc
-- Tội phạm Công nghệ
+aliases: []
 source_count: 6
 status: draft
 tags:

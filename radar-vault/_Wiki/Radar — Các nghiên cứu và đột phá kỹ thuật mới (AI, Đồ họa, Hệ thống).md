@@ -1,7 +1,5 @@
 ---
-aliases:
-- đột phá kỹ thuật mới (AI
-- Hệ thống)
+aliases: []
 source_count: 15
 status: draft
 tags:

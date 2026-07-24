@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Test-Time Training (TTT)
 
-[[Test-Time Training (TTT)]] là một phương pháp sử dụng huấn luyện tại thời điểm kiểm tra (test-time training) đặc biệt để lưu trữ ngữ cảnh, với mục tiêu "ghi nhớ" ngữ cảnh vào các tham số mô hình để có thể loại bỏ văn bản gốc.
+Test-Time Training (TTT) là một phương pháp sử dụng huấn luyện tại thời điểm kiểm tra (test-time training) đặc biệt để lưu trữ ngữ cảnh, với mục tiêu "ghi nhớ" ngữ cảnh vào các tham số mô hình để có thể loại bỏ văn bản gốc.
 
 **Mục tiêu:**
 *   "Nội hóa" thông tin ngữ cảnh vào các tham số mô hình.
@@ -29,7 +29,7 @@ updated: '2026-07-24'
 *   **Phụ thuộc vào dữ liệu tổng hợp**: Thường yêu cầu các cặp QA tổng hợp để huấn luyện, điều này có thể tốn kém và gây sai lệch.
 
 **So sánh với [[Latent Context Compilation]]:**
-[[Latent Context Compilation]] khắc phục các hạn chế của [[Test-Time Training (TTT)]] bằng cách tạo ra các [[Buffer Tokens]] không trạng thái và di động, tránh việc sửa đổi trọng số mô hình vĩnh viễn và ngăn ngừa [[Catastrophic Forgetting]] thông qua [[Self-aligned optimization strategy]].
+[[Latent Context Compilation]] khắc phục các hạn chế của Test-Time Training (TTT) bằng cách tạo ra các [[Buffer Tokens]] không trạng thái và di động, tránh việc sửa đổi trọng số mô hình vĩnh viễn và ngăn ngừa [[Catastrophic Forgetting]] thông qua [[Self-aligned optimization strategy]].
 
 ## Liên quan
 - [[Generation-time correction (LLM)]]

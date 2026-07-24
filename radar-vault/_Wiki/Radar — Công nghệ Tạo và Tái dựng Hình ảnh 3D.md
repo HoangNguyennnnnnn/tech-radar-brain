@@ -1,7 +1,5 @@
 ---
-aliases:
-- Công nghệ Tạo
-- Tái dựng Hình ảnh 3D
+aliases: []
 source_count: 2
 status: draft
 tags:

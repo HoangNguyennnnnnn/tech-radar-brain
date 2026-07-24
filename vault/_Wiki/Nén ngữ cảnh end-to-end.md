@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Nén ngữ cảnh end-to-end
 
-[[Nén ngữ cảnh end-to-end]] là một phương pháp tiếp cận tổng quát nhằm giảm kích thước của ngữ cảnh đầu vào cho [[Large Language Model]]s. Mục tiêu chính là giải quyết các nút thắt cổ chai về bộ nhớ và độ trễ phát sinh từ sự phát triển của [[KV Cache]] trong [[Long-Context Language Model Inference]].
+Nén ngữ cảnh end-to-end là một phương pháp tiếp cận tổng quát nhằm giảm kích thước của ngữ cảnh đầu vào cho [[Large Language Model]]s. Mục tiêu chính là giải quyết các nút thắt cổ chai về bộ nhớ và độ trễ phát sinh từ sự phát triển của [[KV Cache]] trong [[Long-Context Language Model Inference]].
 
 **Các loại phương pháp nén ngữ cảnh:**
 1.  **[[Nén hard-token]]**: Các phương pháp này giảm độ dài ngữ cảnh bằng cách chọn hoặc tóm tắt các token thực tế từ chuỗi đầu vào. Nguồn cho thấy chúng thường có hiệu suất kém hơn so với các phương pháp khác.
@@ -27,9 +27,10 @@ updated: '2026-07-24'
 *   Duy trì chất lượng mô hình sau khi nén.
 *   Tránh việc huấn luyện chuyên biệt theo miền để đảm bảo tính tổng quát.
 
-[[Nén ngữ cảnh end-to-end]] là một lĩnh vực quan trọng trong việc cải thiện hiệu quả và khả năng của [[Large Language Model]]s khi xử lý các ngữ cảnh dài, giúp giải quyết vấn đề [[Context Bottleneck]] và [[Lost in the Middle Problem]].
+Nén ngữ cảnh end-to-end là một lĩnh vực quan trọng trong việc cải thiện hiệu quả và khả năng của [[Large Language Model]]s khi xử lý các ngữ cảnh dài, giúp giải quyết vấn đề [[Context Bottleneck]] và [[Lost in the Middle Problem]].
 
 ## Liên quan
+- [[Embedding Cache]]
 - [[KV Cache Sharing and Disaggregation]]
 - [[KVzip]]
 - [[Amortized Compression]]

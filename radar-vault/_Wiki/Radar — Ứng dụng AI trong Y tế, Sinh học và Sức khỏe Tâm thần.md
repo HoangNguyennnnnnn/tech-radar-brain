@@ -1,7 +1,5 @@
 ---
-aliases:
-- Sinh học
-- Sức khỏe Tâm thần
+aliases: []
 source_count: 6
 status: draft
 tags:
@@ -24,7 +22,7 @@ updated: '2026-07-18'
 - ReXTrust (phương pháp hộp trắng) đạt AUC cao nhất (lên tới 93,0) trong việc phát hiện ảo giác của mô hình thị giác - ngôn ngữ (VLM) trong nội soi tiêu hóa.
 - RaDaR là mô hình ngôn ngữ lập luận chuyên biệt (32B) giúp tăng độ chính xác chẩn đoán bệnh hiếm gặp của bác sĩ thêm 21,44%.
 - SurfBind ứng dụng Transformer để dự đoán epitope dựa trên bề mặt phân tử 3D, cải thiện khả năng nhận diện kháng nguyên - kháng thể.
-- Mô hình lai kết hợp [[Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu|thuật toán tối ưu]] hóa bầy đàn Harris Hawks giúp dự đoán chính xác 95,78% nguy cơ trầm cảm ở nữ lao động tình dục.
+- Mô hình lai kết hợp thuật toán tối ưu hóa bầy đàn Harris Hawks giúp dự đoán chính xác 95,78% nguy cơ trầm cảm ở nữ lao động tình dục.
 
 ## Chi tiết
 

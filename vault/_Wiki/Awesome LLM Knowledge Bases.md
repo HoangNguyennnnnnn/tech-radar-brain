@@ -41,7 +41,7 @@ Các công cụ CLI/Agent thực hiện việc thao tác với wiki:
 - Các framework orchestrator: CrewAI, AutoGen, Pydantic AI.
 
 ### 5. RAG & Search (Truy xuất)
-Nếu wiki quá lớn, các công cụ [[Retrieval Augmented Generation|RAG]] hỗ trợ: LlamaIndex, LangChain, Haystack, RAGFlow, và các [[Vector Database|Vector DB]] như Chroma, Qdrant, Milvus.
+Nếu wiki quá lớn, các công cụ [[Retrieval Augmented Generation|RAG]] hỗ trợ: [[LlamaIndex]], [[LangChain]], Haystack, RAGFlow, và các [[Vector Database|Vector DB]] như Chroma, Qdrant, Milvus.
 
 ### 6. Khác
 - **Visualization:** Marp (Slide), Mermaid (Sơ đồ), Markmap, Excalidraw.
@@ -50,6 +50,17 @@ Nếu wiki quá lớn, các công cụ [[Retrieval Augmented Generation|RAG]] h�
 Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghép (building blocks) phù hợp khi bạn muốn tự xây dựng một hệ thống LLM Wiki cho riêng mình, thay vì dùng một giải pháp đóng gói sẵn.
 
 ## Liên quan
+- [[Personal Knowledge Management]]
+- [[AI Hermes (Nous Research)]]
+- [[log.md]]
+- [[index.md]]
+- [[Open Knowledge Format (OKF)]]
+- [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
+- [[Synthetic Data & Fine-tuning (Knowledge Bases)]]
+- [[LLM Agents & Frameworks]]
+- [[Wiki Compiler]]
+- [[Wiki Compiler App (zhangpelf)]]
+- [[LLM Wiki App (nashsu)]]
 - [[LlamaIndex]]
 - [[Structured Knowledge Compilation]]
 - [[Knowledge Graph]]

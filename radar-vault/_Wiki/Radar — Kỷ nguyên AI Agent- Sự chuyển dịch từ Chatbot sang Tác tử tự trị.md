@@ -1,6 +1,5 @@
 ---
-aliases:
-- Kỷ nguyên AI Agent
+aliases: []
 source_count: 21
 status: draft
 tags:

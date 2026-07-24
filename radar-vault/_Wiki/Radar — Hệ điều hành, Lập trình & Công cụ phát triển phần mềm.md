@@ -1,6 +1,5 @@
 ---
-aliases:
-- Công cụ phát triển phần mềm
+aliases: []
 source_count: 31
 status: draft
 tags:

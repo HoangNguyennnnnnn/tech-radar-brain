@@ -1,6 +1,5 @@
 ---
 aliases:
-- DBX
 - SQLx
 - Openship
 - LikeC4

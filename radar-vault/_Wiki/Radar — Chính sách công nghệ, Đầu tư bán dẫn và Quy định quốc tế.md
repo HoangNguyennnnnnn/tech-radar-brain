@@ -1,8 +1,5 @@
 ---
-aliases:
-- Chính sách công nghệ
-- Đầu tư bán dẫn
-- Quy định quốc tế
+aliases: []
 source_count: 4
 status: draft
 tags:

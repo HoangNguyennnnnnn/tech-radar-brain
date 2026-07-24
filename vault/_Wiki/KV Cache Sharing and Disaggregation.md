@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # KV Cache Sharing and Disaggregation
 
-[[KV Cache Sharing and Disaggregation]] là các hệ thống và kỹ thuật cho phép chia sẻ, kết hợp và phân phối [[KV Cache]] trên nhiều yêu cầu (requests) và máy móc (machines) để tối ưu hóa việc sử dụng tài nguyên và hiệu suất trong môi trường phục vụ [[Large Language Model]] ([[LLM Serving]]).
+KV Cache Sharing and Disaggregation là các hệ thống và kỹ thuật cho phép chia sẻ, kết hợp và phân phối [[KV Cache]] trên nhiều yêu cầu (requests) và máy móc (machines) để tối ưu hóa việc sử dụng tài nguyên và hiệu suất trong môi trường phục vụ [[Large Language Model]] ([[LLM Serving]]).
 
 **Mục tiêu:**
 Các kỹ thuật này nhằm mục đích cải thiện hiệu quả sử dụng bộ nhớ, giảm độ trễ và tăng thông lượng (throughput) cho các hệ thống [[LLM Serving|phục vụ LLM]], đặc biệt khi xử lý nhiều yêu cầu đồng thời hoặc các yêu cầu có ngữ cảnh tương tự.
@@ -28,6 +28,7 @@ Các kỹ thuật này nhằm mục đích cải thiện hiệu quả sử dụn
 **Liên quan:** [[KV Cache]], [[KV Cache Optimization]], [[Large Language Model]], [[LLM Serving]].
 
 ## Liên quan
+- [[Memcached]]
 - [[Embedding Cache]]
 - [[SnapKV]]
 - [[vLLM]]

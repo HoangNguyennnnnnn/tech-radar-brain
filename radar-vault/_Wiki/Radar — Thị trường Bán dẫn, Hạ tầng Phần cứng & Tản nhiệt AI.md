@@ -1,8 +1,5 @@
 ---
-aliases:
-- Thị trường Bán dẫn
-- Hạ tầng Phần cứng
-- Tản nhiệt AI
+aliases: []
 source_count: 7
 status: draft
 tags:

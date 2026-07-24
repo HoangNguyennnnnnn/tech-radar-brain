@@ -1,10 +1,13 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
+source_count: 1
+sources:
+- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
 status: evergreen
-updated: 2026-06-21
-source_count: 0
-sources: []
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: '2026-07-24'
 ---
 
 # Tool — Lint & Hygiene
@@ -41,3 +44,15 @@ Trang `moc`/`guide` bị **loại** khỏi orphan / weak-tie / coverage → tài
 ## Dùng
 - Agent: `wiki_lint` (trả đủ 9 nhóm).
 - CLI: `sb wiki lint` · `sb wiki measure --report`.
+
+## Cập nhật [2026-07-24]
+
+**Tool — Lint & Hygiene** (bao gồm các công cụ thuộc nhóm **[[Knowledge base]] Linting**) là tập hợp các giải pháp tự động kiểm tra tính nhất quán, phát hiện liên kết hỏng, tìm kiếm trang mồ côi (orphan pages), kiểm tra thuật ngữ không đồng nhất và xác định các lỗ hổng bao phủ (coverage gaps) trong các [[Knowledge base|cơ sở tri thức]] định dạng Markdown.
+
+Các công cụ tiêu biểu trong danh mục này bao gồm:
+- **`kb-lint`**: Công cụ linter chuyên dụng cho các markdown [[Knowledge base]] theo mô hình wiki.
+- **`Markdownlint`** & **`Obsidian Linter`**: Các trình kiểm tra phong cách và định dạng, giúp ép buộc quy chuẩn trình bày đồng bộ trên toàn bộ vault.
+- **`markdown-link-check`**: Quét và kiểm tra toàn bộ các siêu liên kết trong tệp Markdown nhằm phát hiện liên kết chết.
+- **`Vale`**: Trợ lý kiểm tra văn phong (prose linter) mang phong cách kiểm tra mã nguồn vào văn bản tự nhiên, hỗ trợ thiết lập quy tắc tùy chỉnh.
+
+Việc duy trì vệ sinh dữ liệu thông qua các công cụ này giúp đảm bảo hệ thống [[LLM Wiki Pattern by Andrej Karpathy]] luôn sạch sẽ, tối ưu hóa hiệu suất cho [[AI Agent]] và các thuật toán tìm kiếm.

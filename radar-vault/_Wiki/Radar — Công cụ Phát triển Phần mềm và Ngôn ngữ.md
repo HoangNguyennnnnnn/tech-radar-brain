@@ -1,6 +1,5 @@
 ---
 aliases:
-- Rust
 - Dioxus
 - Oxc
 - Verus

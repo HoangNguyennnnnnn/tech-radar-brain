@@ -1,9 +1,10 @@
 ---
 aliases:
 - Obsidian
-source_count: 1
+source_count: 2
 sources:
 - '[[Obsidian_software|Wikipedia: Obsidian (software)]]'
+- 00_Inbox\Obsidian_software.md
 status: review
 summary: Ứng dụng PKM cá nhân chạy trên file Markdown, miễn phí cá nhân, mạnh về wiki-link
   + graph view.
@@ -11,7 +12,7 @@ tags:
 - type/concept
 - domain/pkm
 type: concept
-updated: 2026-06-22
+updated: '2026-07-24'
 ---
 
 # Obsidian (software)
@@ -27,7 +28,12 @@ frontmatter YAML, callout, **Graph View** native đều khớp cách wiki ghi (x
 Vì là Markdown thuần, AI ghi file là Obsidian thấy ngay — không cần DB hay đồng bộ riêng.
 
 ## Liên quan
+- [[Tong-quan-ve-MCP-Second-Brain]]
 - [[Personal Knowledge Management]] · [[Knowledge Graph]]
 
 ## Nguồn
-- [[Obsidian_software|Wikipedia: Obsidian (software)]]
+- Wikipedia: Obsidian (software)
+
+## Cập nhật [2026-07-24]
+
+Nguồn Wikipedia bổ sung: Obsidian là ứng dụng ghi chú dựa trên Markdown, hoạt động hoàn toàn local (offline-first). Tính năng chính: wikilinks, graph view, plugins hệ sinh thái, canvas, Dataview. Vault = thư mục chứa file .md thông thường. Không lock-in dữ liệu. Community plugins: 1000+. Được sử dụng rộng rãi cho [[Personal Knowledge Management|PKM]] và [[Zettelkasten]].

@@ -2,7 +2,6 @@
 aliases:
 - OpenShell
 - Corsair
-- Buzz
 - AstrBot
 - AI Agent Sandbox
 source_count: 4

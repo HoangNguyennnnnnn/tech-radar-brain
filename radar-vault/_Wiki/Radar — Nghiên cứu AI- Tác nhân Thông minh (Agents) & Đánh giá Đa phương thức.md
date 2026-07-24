@@ -1,7 +1,5 @@
 ---
-aliases:
-- Tác nhân Thông minh (Agents)
-- Đánh giá Đa phương thức
+aliases: []
 source_count: 6
 status: draft
 tags:

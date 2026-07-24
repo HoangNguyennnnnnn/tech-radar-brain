@@ -15,7 +15,7 @@ updated: '2026-07-24'
 
 1.  **Linear (Tuyến tính):**
     *   **Mô tả:** Các module được thực thi theo một trình tự cố định, từng bước một.
-    *   **Ví dụ:** Index → Retrieve → Re-rank → Generate. Đây là luồng cơ bản nhất, tương tự như [[Naive RAG]] nhưng với khả năng tùy chỉnh các module ở mỗi bước.
+    *   **Ví dụ:** Index → Retrieve → [[Thuật toán — Reranker (Cross-Encoder)|Re-rank]] → Generate. Đây là luồng cơ bản nhất, tương tự như [[Naive RAG]] nhưng với khả năng tùy chỉnh các module ở mỗi bước.
 
 2.  **Conditional (Có điều kiện):**
     *   **Mô tả:** Luồng thực thi phụ thuộc vào một điều kiện hoặc kết quả của một module trước đó.
@@ -40,6 +40,7 @@ updated: '2026-07-24'
 Các flow pattern này cung cấp sự linh hoạt cần thiết để xây dựng các hệ thống [[Retrieval Augmented Generation]] phức tạp và hiệu quả, cho phép các nhà phát triển tùy chỉnh quy trình RAG để phù hợp với các yêu cầu cụ thể của ứng dụng.
 
 ## Liên quan
+- [[Knowledge Graph]]
 - [[GraphRAG]]
 - [[Query Decomposition (RAG)]]
 - [[Agentic RAG Taxonomy]]

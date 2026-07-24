@@ -9,7 +9,7 @@ tags:
 - type/concept
 - auto-concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Công nghệ Tạo sinh
@@ -21,3 +21,6 @@ Công nghệ Tạo sinh (Generative AI) là một nhánh của trí tuệ nhân 
 - **Thách thức về đạo đức và pháp lý:** Sự phát triển của Generative AI đặt ra các vấn đề quan trọng về bản quyền nội dung, thông tin sai lệch (deepfake), và đạo đức trong việc sử dụng các sản phẩm do AI tạo ra.
 - **Xu hướng phát triển:** Đây là một trong những lĩnh vực AI phát triển nhanh nhất, với các tiến bộ liên tục trong khả năng tạo ra nội dung đa phương tiện chất lượng cao và ngày càng chân thực.
 - **Tác động kinh tế:** Generative AI có tiềm năng cách mạng hóa nhiều ngành công nghiệp, từ giải trí, quảng cáo đến y tế và giáo dục, bằng cách tự động hóa và tăng cường quy trình sáng tạo.
+
+## Liên quan
+- [[Genetic and Evolutionary Algorithms]]

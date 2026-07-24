@@ -8,7 +8,7 @@ tags:
 - secondbrain
 - wiki
 type: note
-updated: '2026-07-21'
+updated: '2026-07-24'
 ---
 
 # Tong-quan-ve-MCP-Second-Brain
@@ -24,3 +24,7 @@ MCP secondbrain là hệ thống [[Personal Knowledge Management|quản lý tri 
 - Xây dựng Wiki: `wiki_save` (lưu nhanh một bài viết vào wiki), `wiki_ingest` (đọc 1 file nháp lộn xộn và biến thành trang wiki bài bản).
 - Hỏi-Đáp Q&A: `save_learning` (đóng gói câu hỏi và câu trả lời thành kiến thức lưu trữ, có gắn tag tự động).
 - Công cụ phụ: `capture_from_url` (đọc và lưu bài viết từ link web), `wiki_lint` (kiểm tra lỗi định dạng và link).
+
+## Liên quan
+- [[Obsidian (software)]]
+- [[LLM Wiki Pattern by Andrej Karpathy]]

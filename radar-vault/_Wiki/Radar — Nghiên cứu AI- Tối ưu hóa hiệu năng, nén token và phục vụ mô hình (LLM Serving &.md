@@ -1,7 +1,5 @@
 ---
-aliases:
-- nén token
-- phục vụ mô hình (LLM Serving &
+aliases: []
 source_count: 4
 status: draft
 tags:

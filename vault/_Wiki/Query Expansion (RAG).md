@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Query Expansion (RAG)
 
-[[Query Expansion (RAG)]] là một kỹ thuật tiền xử lý (pre-retrieval) trong [[Advanced RAG]] nhằm mở rộng truy vấn ban đầu của người dùng để tăng khả năng tìm thấy các tài liệu liên quan.
+Query Expansion (RAG) là một kỹ thuật tiền xử lý (pre-retrieval) trong [[Advanced RAG]] nhằm mở rộng truy vấn ban đầu của người dùng để tăng khả năng tìm thấy các tài liệu liên quan.
 
 **Mục đích:**
 *   Khắc phục vấn đề từ vựng không khớp (vocabulary mismatch) giữa truy vấn và tài liệu.
@@ -25,11 +25,12 @@ Truy vấn ban đầu được mở rộng bằng cách thêm vào các từ kh�
 *   **Phân tích ngữ cảnh**: Dựa trên ngữ cảnh của cuộc trò chuyện hoặc các truy vấn trước đó để thêm thông tin liên quan.
 
 **Ví dụ:**
-Nếu truy vấn là "tác động của biến đổi khí hậu", [[Query Expansion (RAG)]] có thể mở rộng thành "tác động của biến đổi khí hậu", "hậu quả của nóng lên toàn cầu", "ảnh hưởng của thay đổi khí hậu đến môi trường".
+Nếu truy vấn là "tác động của biến đổi khí hậu", Query Expansion (RAG) có thể mở rộng thành "tác động của biến đổi khí hậu", "hậu quả của nóng lên toàn cầu", "ảnh hưởng của thay đổi khí hậu đến môi trường".
 
-Bằng cách mở rộng truy vấn, hệ thống [[Retrieval Augmented Generation]] có cơ hội cao hơn để khớp với các tài liệu có liên quan trong cơ sở tri thức, ngay cả khi chúng không sử dụng chính xác các từ ngữ trong truy vấn gốc.
+Bằng cách mở rộng truy vấn, hệ thống [[Retrieval Augmented Generation]] có cơ hội cao hơn để khớp với các tài liệu có liên quan trong [[Knowledge base|cơ sở tri thức]], ngay cả khi chúng không sử dụng chính xác các từ ngữ trong truy vấn gốc.
 
 ## Liên quan
+- [[Knowledge Graph]]
 - [[Self-RAG]]
 - [[RAG-MCP]]
 - [[Modular RAG]]

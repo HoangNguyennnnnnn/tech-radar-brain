@@ -8,7 +8,7 @@ tags:
 - type/concept
 - auto-concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Enterprise AI
@@ -19,3 +19,7 @@ Enterprise AI (AI doanh nghiệp) đề cập đến việc triển khai và ứ
 *   Các ứng dụng bao gồm tự động hóa quy trình, phân tích dữ liệu lớn, hỗ trợ ra quyết định, cá nhân hóa trải nghiệm khách hàng và tối ưu hóa chuỗi cung ứng.
 *   Việc triển khai Enterprise AI thường đối mặt với các thách thức về chi phí, hiệu quả thực tế, quản lý dữ liệu và yêu cầu về kỹ năng chuyên môn.
 *   Thị trường đang chứng kiến một "cuộc chiến" giữa các nhà cung cấp để tích hợp và cung cấp các dịch vụ Enterprise AI toàn diện, nhấn mạnh tầm quan trọng của các giải pháp tùy chỉnh và hiệu quả.
+
+## Liên quan
+- [[Genetic and Evolutionary Algorithms]]
+- [[Expert Systems]]

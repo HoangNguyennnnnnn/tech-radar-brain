@@ -1,6 +1,5 @@
 ---
-aliases:
-- Quản lý AI
+aliases: []
 source_count: 6
 status: draft
 tags:

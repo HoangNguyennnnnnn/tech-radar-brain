@@ -1,10 +1,7 @@
 ---
 aliases:
-- Claude Code
-- Codex
 - Orca
 - SkillOpt
-- rtk
 - jcode
 - code-review-graph
 source_count: 12

@@ -38,6 +38,8 @@ powershell -File scripts\schedule-nightly.ps1
 ```
 
 ## Liên quan
+- [[LLM Wiki Pattern by Andrej Karpathy]]
+- [[AutoGPT]]
 - [[Agentic RAG]]
 - [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]] · [[Thuật toán — Cascade Auto-Wikilink & df-filter]]
 - [[Nightly Dreaming (LLM Wiki)]] · [[Two-Vault Model (LLM Wiki)]]

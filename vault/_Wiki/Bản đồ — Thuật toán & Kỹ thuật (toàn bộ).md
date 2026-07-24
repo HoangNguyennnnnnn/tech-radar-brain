@@ -16,7 +16,7 @@ updated: 2026-07-22
 
 > MOC liệt kê **MỌI thuật toán/kỹ thuật** trong project — bản chất (1–2 câu) · file/hàm · cách dùng.
 > Đọc kèm [[Bản đồ — Kiến trúc kỹ thuật]] (module) và [[Hướng dẫn — Lệnh & MCP tools]] (lệnh).
-> Nguyên tắc chung: **0 Neo4j, 0 [[Vector Database|vector DB]]** — markdown + [[Thuật toán — Hybrid Search|hybrid search]] đủ ở quy mô vừa; mọi
+> Nguyên tắc chung: **0 [[Neo4j]], 0 [[Vector Database|vector DB]]** — markdown + [[Thuật toán — Hybrid Search|hybrid search]] đủ ở quy mô vừa; mọi
 > pipeline **idempotent**; dep nặng import lười; mọi LLM qua `llm.complete(task=...)`.
 
 ## 1. Truy hồi (Retrieval) — `wiki.py`

@@ -1,6 +1,5 @@
 ---
-aliases:
-- Phân tích An toàn
+aliases: []
 source_count: 12
 status: draft
 tags:

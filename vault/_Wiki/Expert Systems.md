@@ -1,12 +1,14 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
+- '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
+  Breaking Away fr]]'
 status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-22'
+updated: '2026-07-24'
 ---
 
 # Expert Systems
@@ -48,3 +50,21 @@ Hệ chuyên gia được dùng phổ biến trong:
 - [9] [EBSCO](https://www.ebsco.com/)
 - [12] [TechVidvan](https://techvidvan.com/)
 - [20] [Analytics Vidhya](https://www.analyticsvidhya.com/)
+
+## Liên quan
+- [[AI Agent]]
+- [[Enterprise AI]]
+- [[Machine Learning]]
+- [[Probabilistic Models]]
+
+## Cập nhật [2026-07-24]
+
+Expert Systems (Hệ chuyên gia) là các chương trình máy tính thuộc lĩnh vực [[Non-neural network artificial intelligence]] được thiết kế để mô phỏng khả năng ra quyết định và giải quyết vấn đề của một chuyên gia con người trong một lĩnh vực chuyên biệt.
+
+== Đặc điểm và Cơ chế hoạt động ==
+* Sử dụng hệ thống các quy luật dạng "nếu - thì" (if-then rules) do con người xây dựng để xác định cách máy tính phản hồi các đầu vào khác nhau.
+* Dựa trên lập luận dựa trên luật (rule-based reasoning) và kỹ thuật biểu diễn tri thức (Knowledge Representation) để cung cấp các giải pháp chính xác và có thể giải thích được cho các bài toán phức tạp.
+* Không sử dụng [[Kiến trúc Transformer]] hay mạng nơ-ron nhân tạo.
+
+== Ứng dụng ==
+Expert Systems được ứng dụng rộng rãi trong các lĩnh vực đòi hỏi độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] và chuyên môn sâu như y tế, tài chính, và kỹ thuật.

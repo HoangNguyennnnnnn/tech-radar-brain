@@ -1,7 +1,5 @@
 ---
-aliases:
-- AI trong Pháp luật
-- Quản trị Doanh nghiệp
+aliases: []
 source_count: 2
 status: draft
 tags:

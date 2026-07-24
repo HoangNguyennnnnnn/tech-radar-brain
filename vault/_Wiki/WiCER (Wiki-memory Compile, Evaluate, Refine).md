@@ -12,7 +12,7 @@ updated: '2026-07-23'
 
 # WiCER (Wiki-memory Compile, Evaluate, Refine)
 
-[[WiCER (Wiki-memory Compile, Evaluate, Refine)]] là một thuật toán lặp lại được thiết kế để giải quyết "[[Compilation Gap]]" trong các hệ thống [[LLM Wiki Pattern by Andrej Karpathy]]. Mục tiêu của nó là biên dịch và cung cấp tri thức miền (domain knowledge) vào một tạo phẩm bền vững (persistent artifact) để phục vụ [[Large Language Model]] thông qua suy luận [[KV Cache]], đảm bảo truy cập ngữ cảnh với độ trễ dưới giây và không có lỗi truy xuất.
+WiCER (Wiki-memory Compile, Evaluate, Refine) là một thuật toán lặp lại được thiết kế để giải quyết "[[Compilation Gap]]" trong các hệ thống [[LLM Wiki Pattern by Andrej Karpathy]]. Mục tiêu của nó là biên dịch và cung cấp tri thức miền (domain knowledge) vào một tạo phẩm bền vững (persistent artifact) để phục vụ [[Large Language Model]] thông qua suy luận [[KV Cache]], đảm bảo truy cập ngữ cảnh với độ trễ dưới giây và không có lỗi truy xuất.
 
 **Vấn đề giải quyết:**
 Nghiên cứu chỉ ra rằng mặc dù [[Full-context KV cache inference]] vượt trội hơn [[Retrieval Augmented Generation]] trên tri thức được tuyển chọn, nhưng nó suy giảm chất lượng ở quy mô lớn do [[Attention Dilution]]. Hơn nữa, biên dịch mù quáng (blind compilation) các tài liệu thô thất bại hoàn toàn do [[Information Loss (Compilation)]] thảm khốc. [[WiCER]] ra đời để khắc phục những hạn chế này.
@@ -55,7 +55,7 @@ Lấy cảm hứng từ [[CEGAR (Counterexample-Guided Abstraction Refinement)]]
 
 ## Cập nhật [2026-07-23]
 
-[[WiCER (Wiki-memory Compile, Evaluate, Refine)]] là một thuật toán được giới thiệu bởi Huerta (2026) để biên dịch tri thức vào một wiki có cấu trúc, sau đó điền trước [[KV Cache]] của [[Large Language Model|LLM]] để suy luận nhanh và có căn cứ mà không có độ trễ truy xuất. Nó được lấy cảm hứng từ vòng lặp tinh chỉnh trừu tượng có hướng dẫn bằng ví dụ phản bác ([[CEGAR (Counterexample-Guided Abstraction Refinement)]]).
+WiCER (Wiki-memory Compile, Evaluate, Refine) là một thuật toán được giới thiệu bởi Huerta (2026) để biên dịch tri thức vào một wiki có cấu trúc, sau đó điền trước [[KV Cache]] của [[Large Language Model|LLM]] để suy luận nhanh và có căn cứ mà không có độ trễ truy xuất. Nó được lấy cảm hứng từ vòng lặp tinh chỉnh trừu tượng có hướng dẫn bằng ví dụ phản bác ([[CEGAR (Counterexample-Guided Abstraction Refinement)]]).
 
 **Vòng lặp WiCER truyền thống:**
 1.  **Compile (Biên dịch):** Biên dịch một corpus thành một wiki có cấu trúc.
@@ -66,11 +66,11 @@ Lấy cảm hứng từ [[CEGAR (Counterexample-Guided Abstraction Refinement)]]
     *   Biên dịch lại wiki.
 
 **Giả định chính:**
-Khung [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] truyền thống ngụ ý giả định một corpus cơ bản là **tĩnh**. Điều này có nghĩa là thông tin trong corpus không thay đổi đáng kể theo thời gian.
+Khung WiCER (Wiki-memory Compile, Evaluate, Refine) truyền thống ngụ ý giả định một corpus cơ bản là **tĩnh**. Điều này có nghĩa là thông tin trong corpus không thay đổi đáng kể theo thời gian.
 
 **Mối quan hệ với [[Streaming Knowledge Compilation]] và [[Online WiCER]]:**
-*   **Hạn chế của giả định tĩnh:** Nghiên cứu về [[Streaming Knowledge Compilation]] chỉ ra rằng giả định corpus tĩnh của [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] thất bại trong nhiều miền giá trị cao, nơi thông tin liên tục phát triển (ví dụ: tài chính, y tế, Wikipedia).
-*   **Mở rộng sang [[Online WiCER]]:** [[Online WiCER]] là một sự mở rộng của [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] được thiết kế để hoạt động trên một luồng tài liệu liên tục. Nó chuyển đổi vòng lặp tinh chỉnh của [[WiCER]] từ chẩn đoán phản ứng sang bảo trì tri thức chủ động, dựa trên dự đoán, bằng cách sử dụng [[Materiality Signal (ϕt)]].
-*   **Biên dịch lại định kỳ:** Trong [[Online WiCER]], việc biên dịch lại [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] hoàn chỉnh vẫn được thực hiện định kỳ (mỗi Tr bước) để đảm bảo tính toàn vẹn và tối ưu hóa của wiki.
+*   **Hạn chế của giả định tĩnh:** Nghiên cứu về [[Streaming Knowledge Compilation]] chỉ ra rằng giả định corpus tĩnh của WiCER (Wiki-memory Compile, Evaluate, Refine) thất bại trong nhiều miền giá trị cao, nơi thông tin liên tục phát triển (ví dụ: tài chính, y tế, Wikipedia).
+*   **Mở rộng sang [[Online WiCER]]:** [[Online WiCER]] là một sự mở rộng của WiCER (Wiki-memory Compile, Evaluate, Refine) được thiết kế để hoạt động trên một luồng tài liệu liên tục. Nó chuyển đổi vòng lặp tinh chỉnh của [[WiCER]] từ chẩn đoán phản ứng sang bảo trì tri thức chủ động, dựa trên dự đoán, bằng cách sử dụng [[Materiality Signal (ϕt)]].
+*   **Biên dịch lại định kỳ:** Trong [[Online WiCER]], việc biên dịch lại WiCER (Wiki-memory Compile, Evaluate, Refine) hoàn chỉnh vẫn được thực hiện định kỳ (mỗi Tr bước) để đảm bảo tính toàn vẹn và tối ưu hóa của wiki.
 
-[[WiCER (Wiki-memory Compile, Evaluate, Refine)]] là một bước tiến quan trọng trong việc biên dịch tri thức cho [[Large Language Model|LLM]], và [[Streaming Knowledge Compilation]] cùng [[Online WiCER]] tiếp tục phát triển ý tưởng này để giải quyết các thách thức của thế giới thực với dữ liệu động.
+WiCER (Wiki-memory Compile, Evaluate, Refine) là một bước tiến quan trọng trong việc biên dịch tri thức cho [[Large Language Model|LLM]], và [[Streaming Knowledge Compilation]] cùng [[Online WiCER]] tiếp tục phát triển ý tưởng này để giải quyết các thách thức của thế giới thực với dữ liệu động.

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Biến động Nhân sự
-- Doanh nghiệp Công nghệ
+aliases: []
 source_count: 7
 status: draft
 tags:

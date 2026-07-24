@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # HyDE (RAG)
 
-[[HM-RAG]] (Hierarchical Multi-Agent Multimodal RAG) là một biến thể tiên tiến của [[Retrieval Augmented Generation]] (RAG) được đề xuất vào năm 2025, đại diện cho sự hội tụ của nhiều xu hướng SOTA (State-of-the-Art) trong RAG. Nó kết hợp các yếu tố của truy xuất phân cấp, hệ thống đa tác nhân và khả năng xử lý đa phương thức.
+HM-RAG (Hierarchical Multi-Agent [[Multimodal AI|Multimodal]] RAG) là một biến thể tiên tiến của [[Retrieval Augmented Generation]] (RAG) được đề xuất vào năm 2025, đại diện cho sự hội tụ của nhiều xu hướng SOTA (State-of-the-Art) trong RAG. Nó kết hợp các yếu tố của truy xuất phân cấp, hệ thống đa tác nhân và khả năng xử lý đa phương thức.
 
 **Mục tiêu:**
 *   Giải quyết các truy vấn phức tạp đòi hỏi sự hiểu biết sâu sắc từ nhiều loại dữ liệu (văn bản, hình ảnh, video).
@@ -21,12 +21,13 @@ updated: '2026-07-24'
 **Các thành phần chính:**
 1.  **Hierarchical (Phân cấp):** Tương tự như [[A-RAG]], HM-RAG sử dụng các giao diện truy xuất và các tác nhân được tổ chức theo cấp bậc. Các tác nhân cấp cao có thể lập kế hoạch chiến lược, trong khi các tác nhân cấp thấp hơn thực hiện các tác vụ truy xuất và xử lý dữ liệu cụ thể.
 2.  **Multi-Agent (Đa tác nhân):** Hệ thống bao gồm nhiều [[AI Agent]] chuyên biệt, mỗi tác nhân có thể chịu trách nhiệm cho một phần của quy trình RAG hoặc một loại dữ liệu cụ thể. Các tác nhân này có thể cộng tác với nhau để giải quyết các vấn đề phức tạp. Điều này liên quan đến [[Agentic RAG Taxonomy]].
-3.  **Multimodal (Đa phương thức):** HM-RAG có khả năng xử lý và tích hợp thông tin từ nhiều phương thức khác nhau như văn bản, hình ảnh và video, tương tự như [[Multimodal RAG]]. Điều này cho phép hệ thống hiểu và phản hồi các truy vấn đa phương thức.
+3.  **[[Multimodal AI|Multimodal]] (Đa phương thức):** HM-RAG có khả năng xử lý và tích hợp thông tin từ nhiều phương thức khác nhau như văn bản, hình ảnh và video, tương tự như [[Multimodal RAG]]. Điều này cho phép hệ thống hiểu và phản hồi các truy vấn đa phương thức.
 
 **Ý nghĩa:**
-[[HM-RAG]] đại diện cho một kiến trúc RAG rất phức tạp và mạnh mẽ, có khả năng giải quyết các thách thức mà các biến thể RAG đơn lẻ không thể xử lý hiệu quả. Nó là một hướng nghiên cứu đầy hứa hẹn cho tương lai của [[Retrieval Augmented Generation]] trong các môi trường dữ liệu phong phú và phức tạp.
+HM-RAG đại diện cho một kiến trúc RAG rất phức tạp và mạnh mẽ, có khả năng giải quyết các thách thức mà các biến thể RAG đơn lẻ không thể xử lý hiệu quả. Nó là một hướng nghiên cứu đầy hứa hẹn cho tương lai của [[Retrieval Augmented Generation]] trong các môi trường dữ liệu phong phú và phức tạp.
 
 ## Liên quan
+- [[Retrieval Encoders]]
 - [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
 - [[Hybrid Retrieval (GraphRAG)]]
 - [[Query Rewriting (RAG)]]

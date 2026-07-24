@@ -33,9 +33,11 @@ updated: '2026-07-24'
     *   **Mô tả:** Các tác nhân tương tác với [[Knowledge Graph]] để truy xuất, suy luận và cập nhật thông tin.
     *   **Chức năng:** Tận dụng cấu trúc đồ thị để thực hiện [[Multi-hop Question Answering (QA)]] hoặc khám phá các mối quan hệ phức tạp. Có thể kết hợp với [[GraphRAG]].
 
-Ngoài ra, [[Agentic RAG]] còn được đặc trưng bởi bốn design patterns (mẫu thiết kế) chính: [[Reflection]], [[Planning]], [[Tool Use]], và [[Multi-Agent Collaboration]].
+Ngoài ra, [[Agentic RAG]] còn được đặc trưng bởi bốn design patterns (mẫu thiết kế) chính: Reflection, Planning, Tool Use, và Multi-Agent Collaboration.
 
 ## Liên quan
+- [[AutoGPT]]
+- [[A-MEM (Agentic Memory)]]
 - [[Self-RAG]]
 - [[Modular RAG]]
 - [[Query Decomposition (RAG)]]

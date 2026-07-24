@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Lost in the Middle Problem
 
-[[Lost in the Middle Problem]] là một hiện tượng được Liu et al. [2024a] mô tả, trong đó các [[Large Language Model]] gặp khó khăn trong việc truy xuất thông tin quan trọng khi nó nằm ở giữa một ngữ cảnh dài. Mô hình có xu hướng chú ý nhiều hơn đến thông tin ở đầu hoặc cuối ngữ cảnh, bỏ qua các chi tiết quan trọng ở giữa.
+Lost in the Middle Problem là một hiện tượng được Liu et al. [2024a] mô tả, trong đó các [[Large Language Model]] gặp khó khăn trong việc truy xuất thông tin quan trọng khi nó nằm ở giữa một ngữ cảnh dài. Mô hình có xu hướng chú ý nhiều hơn đến thông tin ở đầu hoặc cuối ngữ cảnh, bỏ qua các chi tiết quan trọng ở giữa.
 
 **Bối cảnh:**
 Vấn đề này đặc biệt liên quan đến các phương pháp như [[Cache-Augmented Generation (CAG)]] và [[Full-context KV cache inference]], nơi toàn bộ tri thức được tải vào ngữ cảnh của LLM. Mặc dù việc tải toàn bộ ngữ cảnh giúp loại bỏ lỗi truy xuất, nhưng nếu thông tin cần thiết bị "lạc giữa" một ngữ cảnh quá dài, mô hình vẫn có thể không sử dụng được nó một cách hiệu quả.
@@ -21,7 +21,7 @@ Vấn đề này đặc biệt liên quan đến các phương pháp như [[Cach
 *   Làm suy yếu hiệu quả của việc mở rộng cửa sổ ngữ cảnh, vì việc tăng độ dài ngữ cảnh không nhất thiết dẫn đến việc sử dụng thông tin tốt hơn.
 
 **Mối quan hệ với các vấn đề khác:**
-[[Lost in the Middle Problem]] có thể kết hợp với [[Attention Dilution]] để làm giảm chất lượng phản hồi của LLM trong các ngữ cảnh dài, ngay cả khi không có [[Information Loss (Compilation)]] ban đầu.
+Lost in the Middle Problem có thể kết hợp với [[Attention Dilution]] để làm giảm chất lượng phản hồi của LLM trong các ngữ cảnh dài, ngay cả khi không có [[Information Loss (Compilation)]] ban đầu.
 
 **Liên quan:** [[Cache-Augmented Generation (CAG)]], [[Full-context KV cache inference]], [[Large Language Model]], [[Attention Dilution]].
 

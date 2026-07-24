@@ -12,7 +12,7 @@ updated: '2026-07-23'
 
 # CEGAR (Counterexample-Guided Abstraction Refinement)
 
-[[CEGAR (Counterexample-Guided Abstraction Refinement)]] là một kỹ thuật lặp lại được sử dụng rộng rãi trong kiểm chứng hình thức (formal verification) và tổng hợp chương trình (program synthesis). Nguyên lý cơ bản của CEGAR là tinh chỉnh một mô hình trừu tượng (abstract model) mỗi khi một "phản ví dụ giả" (spurious counterexample) được tìm thấy, cho thấy sự thiếu chính xác của mô hình.
+CEGAR (Counterexample-Guided Abstraction Refinement) là một kỹ thuật lặp lại được sử dụng rộng rãi trong kiểm chứng hình thức (formal verification) và tổng hợp chương trình (program synthesis). Nguyên lý cơ bản của CEGAR là tinh chỉnh một mô hình trừu tượng (abstract model) mỗi khi một "phản ví dụ giả" (spurious counterexample) được tìm thấy, cho thấy sự thiếu chính xác của mô hình.
 
 **Cơ chế hoạt động:**
 1.  **Trừu tượng hóa (Abstraction):** Bắt đầu với một mô hình đơn giản hóa (trừu tượng) của hệ thống.
@@ -30,7 +30,7 @@ Thuật toán [[WiCER]] được lấy cảm hứng trực tiếp từ CEGAR. Tr
 
 ## Cập nhật [2026-07-23]
 
-[[CEGAR (Counterexample-Guided Abstraction Refinement)]] là một kỹ thuật kiểm chứng hình thức (formal verification) được sử dụng để kiểm tra tính đúng đắn của các hệ thống phần mềm và phần cứng. Nó hoạt động thông qua một vòng lặp lặp đi lặp lại giữa trừu tượng hóa (abstraction), kiểm tra (checking) và tinh chỉnh (refinement).
+CEGAR (Counterexample-Guided Abstraction Refinement) là một kỹ thuật kiểm chứng hình thức (formal verification) được sử dụng để kiểm tra tính đúng đắn của các hệ thống phần mềm và phần cứng. Nó hoạt động thông qua một vòng lặp lặp đi lặp lại giữa trừu tượng hóa (abstraction), kiểm tra (checking) và tinh chỉnh (refinement).
 
 **Vòng lặp CEGAR:**
 1.  **Abstraction (Trừu tượng hóa):** Tạo một mô hình trừu tượng của hệ thống, đơn giản hóa các chi tiết không cần thiết để việc kiểm tra trở nên khả thi.
@@ -45,7 +45,7 @@ Thuật toán [[WiCER]] được lấy cảm hứng trực tiếp từ CEGAR. Tr
 Vòng lặp này tiếp tục cho đến khi thuộc tính được chứng minh là đúng hoặc một lỗi thực sự được tìm thấy.
 
 **Liên quan đến [[Streaming Knowledge Compilation]] và [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]:**
-*   **Cảm hứng cho [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]:** Thuật toán [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] được lấy cảm hứng từ vòng lặp [[CEGAR (Counterexample-Guided Abstraction Refinement)]]. Trong [[WiCER]], việc biên dịch wiki là bước trừu tượng hóa, đánh giá bằng câu hỏi là bước kiểm tra, và chẩn đoán các sự kiện thiếu (missing facts) từ các lỗi QA (counterexample) là bước tinh chỉnh.
-*   **Mở rộng sang [[Predictive CEGAR]]:** [[Streaming Knowledge Compilation]] và [[Online WiCER]] mở rộng mô hình [[CEGAR (Counterexample-Guided Abstraction Refinement)]] phản ứng này thành [[Predictive CEGAR]]. Thay vì chờ đợi các "counterexample" (lỗi QA) để chẩn đoán các khoảng trống tri thức, [[Predictive CEGAR]] sử dụng [[Materiality Signal (ϕt)]] để dự đoán và chủ động ghim thông tin quan trọng, chuyển từ chẩn đoán phản ứng sang tinh chỉnh chủ động, dựa trên dự đoán.
+*   **Cảm hứng cho [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]:** Thuật toán [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] được lấy cảm hứng từ vòng lặp CEGAR (Counterexample-Guided Abstraction Refinement). Trong [[WiCER]], việc biên dịch wiki là bước trừu tượng hóa, đánh giá bằng câu hỏi là bước kiểm tra, và chẩn đoán các sự kiện thiếu (missing facts) từ các lỗi QA (counterexample) là bước tinh chỉnh.
+*   **Mở rộng sang [[Predictive CEGAR]]:** [[Streaming Knowledge Compilation]] và [[Online WiCER]] mở rộng mô hình CEGAR (Counterexample-Guided Abstraction Refinement) phản ứng này thành [[Predictive CEGAR]]. Thay vì chờ đợi các "counterexample" (lỗi QA) để chẩn đoán các khoảng trống tri thức, [[Predictive CEGAR]] sử dụng [[Materiality Signal (ϕt)]] để dự đoán và chủ động ghim thông tin quan trọng, chuyển từ chẩn đoán phản ứng sang tinh chỉnh chủ động, dựa trên dự đoán.
 
-[[CEGAR (Counterexample-Guided Abstraction Refinement)]] cung cấp một khuôn khổ mạnh mẽ cho việc kiểm chứng và tinh chỉnh, và các nguyên tắc của nó đã được áp dụng sáng tạo để giải quyết các thách thức trong việc quản lý tri thức cho [[Large Language Model|LLM]] trong các môi trường động.
+CEGAR (Counterexample-Guided Abstraction Refinement) cung cấp một khuôn khổ mạnh mẽ cho việc kiểm chứng và tinh chỉnh, và các nguyên tắc của nó đã được áp dụng sáng tạo để giải quyết các thách thức trong việc quản lý tri thức cho [[Large Language Model|LLM]] trong các môi trường động.

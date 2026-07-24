@@ -1,6 +1,5 @@
 ---
-aliases:
-- Kỷ nguyên Tác nhân AI (Agentic AI)
+aliases: []
 source_count: 7
 status: draft
 tags:

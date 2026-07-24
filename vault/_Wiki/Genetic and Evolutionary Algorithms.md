@@ -1,12 +1,14 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
+- '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
+  Breaking Away fr]]'
 status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Genetic and Evolutionary Algorithms
@@ -45,3 +47,18 @@ Cả GA và EA hoạt động trên một **quần thể** các giải pháp d�
 - [6] [Wikipedia](https://en.wikipedia.org/wiki/Genetic_algorithm)
 - [11] [Alignment Forum](https://www.alignmentforum.org/)
 - [14] [Solver.com](https://www.solver.com/)
+
+## Cập nhật [2026-07-24]
+
+Genetic and Evolutionary Algorithms (Thuật toán di truyền và tiến hóa) là các thuật toán tối ưu hóa lấy cảm hứng từ quá trình chọn lọc tự nhiên và tiến hóa sinh học trong [[Non-neural network artificial intelligence]].
+
+== Cơ chế hoạt động ==
+* Sử dụng các kỹ thuật như đột biến (mutation), lai ghép (crossover), và lựa chọn (selection) để phát triển một tập hợp các giải pháp (population) qua nhiều thế hệ.
+* Cải thiện nghiệm một cách lặp đi lặp lại thông qua các cơ chế di truyền thay vì dựa vào trọng số của Artificial Intelligence dạng mạng nơ-ron.
+
+== Ứng dụng ==
+Các thuật toán này được ứng dụng để giải quyết các bài toán phức tạp như tối ưu hóa lịch trình, thiết kế hệ thống hiệu quả, hoặc tìm kiếm quy luật trong các tập dữ liệu lớn mà không phụ thuộc vào [[Machine Learning]] truyền thống.
+
+## Liên quan
+- [[Enterprise AI]]
+- [[Công nghệ Tạo sinh]]

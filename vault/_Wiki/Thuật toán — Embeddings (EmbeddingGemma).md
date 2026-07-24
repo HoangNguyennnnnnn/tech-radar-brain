@@ -14,7 +14,7 @@ tags:
 - type/concept
 - project/algorithms
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Thuật toán — Embeddings (EmbeddingGemma)
@@ -81,6 +81,7 @@ nhưng **CPU 3.5× chậm** — `bench-qwen3.md`). Cache-key gồm tên model �
 - **Sentence embeddings / mean-pooling** — Reimers & Gurevych, *"[[Sentence-BERT]]"* (arXiv 1908.10084, 2019).
 
 ## Liên quan
+- [[Embedding Cache]]
 - [[Sentence-BERT]]
 - [[Transformer (deep learning)]]
 - [[Nén mô hình ngôn ngữ lớn]]

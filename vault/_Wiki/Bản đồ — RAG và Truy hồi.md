@@ -37,4 +37,4 @@ updated: '2026-07-21'
 
 ## Cập nhật [2026-06-21]
 
-Cập nhật 2026-06-21: Thêm bản đồ chuyên sâu về các biến thể RAG SOTA tại [[Bản đồ — Các biến thể RAG SOTA]], bao gồm: [[Modular RAG]], [[Self-RAG]], [[FLARE]], [[Corrective RAG]], [[Agentic RAG]], và các hướng nghiên cứu mới (RAG-RL, Stable-RAG, RAG-MCP, MASS-RAG, HM-RAG, A-RAG, MRAG, GFM-RAG).
+Cập nhật 2026-06-21: Thêm bản đồ chuyên sâu về các biến thể RAG SOTA tại [[Bản đồ — Các biến thể RAG SOTA]], bao gồm: [[Modular RAG]], [[Self-RAG]], [[FLARE]], [[Corrective RAG]], [[Agentic RAG]], và các hướng nghiên cứu mới (RAG-RL, Stable-RAG, [[RAG-MCP]], MASS-RAG, HM-RAG, A-RAG, MRAG, GFM-RAG).

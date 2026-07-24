@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-21'
+updated: '2026-07-24'
 ---
 
 # Model Predictive Control
@@ -38,3 +38,6 @@ Trong bài nghiên cứu [[Network-free AI]], nhóm tác giả đã đi xa hơn 
 - [7] [NCCR Automation](https://nccr-automation.ch/)
 - [8] [University of Waterloo](https://uwaterloo.ca/)
 - [9] [arXiv:2106.03354](https://arxiv.org/html/2106.03354v3)
+
+## Liên quan
+- [[Probabilistic Models]]

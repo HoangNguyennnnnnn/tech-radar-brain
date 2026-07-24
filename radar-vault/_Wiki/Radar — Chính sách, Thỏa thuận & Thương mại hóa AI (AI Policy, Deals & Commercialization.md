@@ -1,9 +1,5 @@
 ---
-aliases:
-- Thỏa thuận
-- Thương mại hóa AI (AI Policy
-- Deals
-- Commercialization
+aliases: []
 source_count: 2
 status: draft
 tags:

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Nghiên cứu học thuật
-- Kỹ thuật tối ưu hóa AI
+aliases: []
 source_count: 10
 status: draft
 tags:

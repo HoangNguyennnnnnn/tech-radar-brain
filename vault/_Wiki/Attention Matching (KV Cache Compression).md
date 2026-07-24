@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Attention Matching (KV Cache Compression)
 
-[[Attention Matching (KV Cache Compression)]] là một phương pháp được đề cập trong bối cảnh các kỹ thuật [[Nén KV Cache]]. Nó là một trong những phương pháp được so sánh với [[LCLM (Latent Context Language Models)]] về hiệu suất nén và tốc độ.
+Attention Matching (KV Cache Compression) là một phương pháp được đề cập trong bối cảnh các kỹ thuật [[Nén KV Cache]]. Nó là một trong những phương pháp được so sánh với [[LCLM (Latent Context Language Models)]] về hiệu suất nén và tốc độ.
 
 **Liên kết:**
 *   [[Nén KV Cache]]

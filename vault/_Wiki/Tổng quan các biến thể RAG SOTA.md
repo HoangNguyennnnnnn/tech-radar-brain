@@ -23,7 +23,7 @@ Từ [[Modular RAG]] đã phân nhánh ra nhiều hướng chuyên biệt, giả
 *   [[Self-RAG]]: Huấn luyện [[Large Language Model]] (LLM) tự quyết định khi nào cần truy xuất và đánh giá chất lượng thông tin.
 *   [[FLARE]]: Kỹ thuật truy xuất chủ động, lặp lại có điều kiện dựa trên xác suất token.
 *   [[Corrective RAG]] (CRAG): Đánh giá chất lượng thông tin sau truy xuất và điều chỉnh chiến lược.
-*   [[GraphRAG]]: Tích hợp [[Knowledge Graph]] để cải thiện khả năng suy luận đa bước và cấu trúc tri thức.
+*   [[GraphRAG]]: Tích hợp [[Knowledge Graph]] để cải thiện khả năng suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] và cấu trúc tri thức.
 *   [[Agentic RAG]]: Nhúng các [[AI Agent]] tự chủ vào quy trình RAG để thực hiện các tác vụ phức tạp.
 *   [[A-RAG]]: Giao diện truy xuất phân cấp, tận dụng khả năng suy luận của các [[Frontier LLMs]].
 *   [[Multimodal RAG]] (MRAG): Xử lý đồng thời nhiều loại dữ liệu như văn bản, hình ảnh, video.

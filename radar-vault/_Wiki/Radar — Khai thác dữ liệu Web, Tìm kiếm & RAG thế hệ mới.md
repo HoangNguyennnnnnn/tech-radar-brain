@@ -24,7 +24,7 @@ updated: '2026-07-24'
 - `Crawl4AI` phát hành phiên bản v0.9.2 và chuẩn bị ra mắt Cloud API (Closed Beta) giúp chuyển đổi web thành Markdown sạch thân thiện với LLM.
 - `LightRAG` (EMNLP 2025) tích hợp các tính năng mới như RagAnything, hỗ trợ phân tích nội dung đa phương tiện qua MinerU/Docling và 4 chiến lược phân mảnh văn bản.
 - `Open Deep Research` của LangChain đạt vị trí thứ 6 trên bảng xếp hạng Deep Research Bench với điểm số 0.4344, hỗ trợ GPT-5 và nhiều công cụ tìm kiếm.
-- `wigolo` cung cấp giải pháp tìm kiếm, thu thập và nghiên cứu web cục bộ (local-first) cho AI agent qua giao thức [[Radar — Giao thức MCP & Bảo mật cho AI Agent|MCP]] mà không cần khóa API hay đám mây.
+- `wigolo` cung cấp giải pháp tìm kiếm, thu thập và nghiên cứu web cục bộ (local-first) cho AI agent qua giao thức MCP mà không cần khóa API hay đám mây.
 
 ## Chi tiết
 

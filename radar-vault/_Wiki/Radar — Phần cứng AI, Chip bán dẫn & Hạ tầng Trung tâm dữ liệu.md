@@ -1,7 +1,5 @@
 ---
-aliases:
-- Phần cứng AI
-- Chip bán dẫn
+aliases: []
 source_count: 12
 status: draft
 tags:

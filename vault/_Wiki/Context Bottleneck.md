@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Context Bottleneck
 
-[[Context Bottleneck]] là một thách thức lớn trong việc triển khai các [[Large Language Model|LLM]] với ngữ cảnh dài một cách hiệu quả và có thể mở rộng.
+Context Bottleneck là một thách thức lớn trong việc triển khai các [[Large Language Model|LLM]] với ngữ cảnh dài một cách hiệu quả và có thể mở rộng.
 
 **Nguyên nhân:**
 *   **Chi phí quadratic của Attention**: Cơ chế attention trong [[Kiến trúc Transformer]] có chi phí tính toán tăng theo bình phương độ dài ngữ cảnh, khiến việc xử lý các ngữ cảnh rất dài trở nên cực kỳ tốn kém.
@@ -22,9 +22,10 @@ updated: '2026-07-24'
 *   **Hạn chế khả năng mở rộng**: Khó khăn trong việc mở rộng quy mô hệ thống để xử lý lượng lớn yêu cầu với ngữ cảnh dài.
 
 **Giải pháp của [[Latent Context Compilation]]:**
-[[Latent Context Compilation]] đề xuất một giải pháp bằng cách chắt lọc các ngữ cảnh dài thành các [[Buffer Tokens]] nhỏ gọn, không trạng thái và có thể di động. Điều này giúp giảm đáng kể độ dài đầu vào thực tế mà mô hình cần xử lý, từ đó giảm chi phí tính toán và bộ nhớ liên quan đến [[KV Cache]], khắc phục [[Context Bottleneck]].
+[[Latent Context Compilation]] đề xuất một giải pháp bằng cách chắt lọc các ngữ cảnh dài thành các [[Buffer Tokens]] nhỏ gọn, không trạng thái và có thể di động. Điều này giúp giảm đáng kể độ dài đầu vào thực tế mà mô hình cần xử lý, từ đó giảm chi phí tính toán và bộ nhớ liên quan đến [[KV Cache]], khắc phục Context Bottleneck.
 
 ## Liên quan
+- [[Transformer (deep learning)]]
 - [[KVzip]]
 - [[Long-Context Language Model Inference]]
 - [[Nén KV Cache]]

@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Traditional Machine Learning
@@ -51,3 +51,6 @@ Kết hợp nhiều mô hình "yếu" lại với nhau để tạo ra một mô 
 - [6] [Cow-shed](https://cow-shed.com/)
 - [7] [Machine Learning Mastery](https://machinelearningmastery.com/)
 - [12] [Analytics Vidhya](https://www.analyticsvidhya.com/)
+
+## Liên quan
+- [[Traditional Database]]

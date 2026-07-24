@@ -11,7 +11,7 @@ updated: '2026-07-23'
 
 # Online WiCER
 
-[[Online WiCER]] là một thuật toán được thiết kế để triển khai khuôn khổ [[Streaming Knowledge Compilation]], mở rộng [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] sang môi trường dữ liệu streaming. Nó chuyển đổi vòng lặp tinh chỉnh của [[WiCER]] từ chẩn đoán phản ứng sang bảo trì tri thức chủ động, dựa trên dự đoán.
+Online WiCER là một thuật toán được thiết kế để triển khai khuôn khổ [[Streaming Knowledge Compilation]], mở rộng [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] sang môi trường dữ liệu streaming. Nó chuyển đổi vòng lặp tinh chỉnh của [[WiCER]] từ chẩn đoán phản ứng sang bảo trì tri thức chủ động, dựa trên dự đoán.
 
 **Mục tiêu:**
 Duy trì một wiki đã biên dịch (compiled wiki) trong một ngân sách token cố định, giảm thiểu "cumulative regret" (tổn thất tích lũy) so với một oracle có khả năng nhìn trước hoàn hảo, bằng cách sử dụng một [[Materiality Signal (ϕt)]] để ghim (pin) chủ động các thông tin quan trọng.
@@ -29,12 +29,12 @@ Duy trì một wiki đã biên dịch (compiled wiki) trong một ngân sách to
 *   **[[Predictive CEGAR]] formalization:** Mở rộng mô hình [[CEGAR (Counterexample-Guided Abstraction Refinement)]] phản ứng sang tinh chỉnh chủ động, dựa trên dự đoán.
 
 **Mối quan hệ với các khái niệm khác:**
-*   **[[WiCER (Wiki-memory Compile, Evaluate, Refine)]]:** [[Online WiCER]] là một phiên bản mở rộng của [[WiCER]] cho môi trường streaming.
-*   **[[Retrieval Augmented Generation|RAG]] và [[Cache-Augmented Generation (CAG)]]:** [[Online WiCER]] và các hệ thống wiki LLM khác cung cấp một giải pháp thay thế cho [[RAG]] bằng cách biên dịch tri thức vào [[KV Cache]] để suy luận nhanh hơn mà không có độ trễ truy xuất.
-*   **[[GraphRAG]] và [[RAPTOR (RAG)]]:** Các phương pháp biên dịch tri thức khác, nhưng [[Online WiCER]] tập trung vào môi trường streaming.
+*   **[[WiCER (Wiki-memory Compile, Evaluate, Refine)]]:** Online WiCER là một phiên bản mở rộng của [[WiCER]] cho môi trường streaming.
+*   **[[Retrieval Augmented Generation|RAG]] và [[Cache-Augmented Generation (CAG)]]:** Online WiCER và các hệ thống wiki LLM khác cung cấp một giải pháp thay thế cho [[RAG]] bằng cách biên dịch tri thức vào [[KV Cache]] để suy luận nhanh hơn mà không có độ trễ truy xuất.
+*   **[[GraphRAG]] và [[RAPTOR (RAG)]]:** Các phương pháp biên dịch tri thức khác, nhưng Online WiCER tập trung vào môi trường streaming.
 
 **Ứng dụng thực tế:**
-[[Online WiCER]] đã được minh họa thành công trong lĩnh vực tài chính (sử dụng [[Abnormal Stock Volatility]] làm tín hiệu) và Wikipedia (sử dụng [[Abnormal Edit Ratio (AER)]] làm tín hiệu), chứng minh khả năng tổng quát hóa của nó.
+Online WiCER đã được minh họa thành công trong lĩnh vực tài chính (sử dụng [[Abnormal Stock Volatility]] làm tín hiệu) và Wikipedia (sử dụng [[Abnormal Edit Ratio (AER)]] làm tín hiệu), chứng minh khả năng tổng quát hóa của nó.
 
 ## Liên quan
 - [[Wiki Compiler]]

@@ -11,7 +11,7 @@ updated: '2026-07-23'
 
 # Information Loss (Compilation)
 
-[[Information Loss (Compilation)]] là sự mất mát các sự kiện, chi tiết hoặc thông tin quan trọng trong quá trình biên dịch (compilation) tài liệu thô thành một định dạng cô đọng hơn, chẳng hạn như một wiki cấu trúc hoặc một [[Knowledge base]].
+Information Loss (Compilation) là sự mất mát các sự kiện, chi tiết hoặc thông tin quan trọng trong quá trình biên dịch (compilation) tài liệu thô thành một định dạng cô đọng hơn, chẳng hạn như một wiki cấu trúc hoặc một [[Knowledge base]].
 
 **Nguyên nhân và Bối cảnh:**
 Đây là một vấn đề nghiêm trọng trong việc triển khai [[LLM Wiki Pattern by Andrej Karpathy]], đặc biệt khi sử dụng "biên dịch mù quáng" (blind compilation). Các trình biên dịch [[Large Language Model]] có xu hướng nén thông tin quá mức (over-compress), thường là 2-3 lần so với mục tiêu, dẫn đến việc loại bỏ các sự kiện quan trọng mà không có cơ chế kiểm soát.
@@ -22,7 +22,7 @@ updated: '2026-07-23'
 *   **Tạo ra [[Compilation Gap]]**: Đây là một trong những nguyên nhân chính tạo ra khoảng cách giữa hiệu suất mong đợi và hiệu suất thực tế của các hệ thống LLM Wiki.
 
 **Giải pháp:**
-[[WiCER]] được thiết kế để giải quyết vấn đề [[Information Loss (Compilation)]]. Thuật toán này đánh giá wiki đã biên dịch, chẩn đoán các sự kiện bị mất và sử dụng cơ chế "[[Fact Pinning]]" để buộc chúng phải được bảo toàn trong các lần biên dịch tiếp theo, từ đó tinh chỉnh và cải thiện chất lượng của wiki.
+[[WiCER]] được thiết kế để giải quyết vấn đề Information Loss (Compilation). Thuật toán này đánh giá wiki đã biên dịch, chẩn đoán các sự kiện bị mất và sử dụng cơ chế "[[Fact Pinning]]" để buộc chúng phải được bảo toàn trong các lần biên dịch tiếp theo, từ đó tinh chỉnh và cải thiện chất lượng của wiki.
 
 **Liên quan:** [[Compilation Gap]], [[WiCER]], [[LLM Wiki Pattern by Andrej Karpathy]], [[Full-context KV cache inference]], [[Fact Pinning]], [[Large Language Model]], [[Knowledge base]].
 

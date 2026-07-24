@@ -1,7 +1,5 @@
 ---
-aliases:
-- Quản trị rủi ro
-- Bảo mật thông tin
+aliases: []
 source_count: 5
 status: draft
 tags:

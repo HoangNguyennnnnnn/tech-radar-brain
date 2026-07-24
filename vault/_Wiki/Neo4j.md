@@ -1,7 +1,8 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
+- 00_Inbox\Neo4j.md
 status: draft
 tags:
 - type/concept
@@ -11,7 +12,7 @@ updated: '2026-07-24'
 
 # Neo4j
 
-[[Neo4j]] là một [[Cơ sở dữ liệu Đồ thị]] (Graph Database) hàng đầu, được thiết kế để lưu trữ, quản lý và truy vấn dữ liệu dưới dạng đồ thị. Dữ liệu trong Neo4j được biểu diễn dưới dạng các [[Thực thể (Nodes)]] và [[Mối quan hệ (Edges)]] giữa chúng, cho phép mô hình hóa các mối liên kết phức tạp một cách tự nhiên và hiệu quả.
+Neo4j là một Cơ sở dữ liệu Đồ thị ([[Graph database]]) hàng đầu, được thiết kế để lưu trữ, quản lý và truy vấn dữ liệu dưới dạng đồ thị. Dữ liệu trong Neo4j được biểu diễn dưới dạng các Thực thể (Nodes) và Mối quan hệ (Edges) giữa chúng, cho phép mô hình hóa các mối liên kết phức tạp một cách tự nhiên và hiệu quả.
 
 **Đặc điểm nổi bật:**
 *   **Ngôn ngữ truy vấn Cypher**: Một ngôn ngữ khai báo trực quan, được tối ưu hóa cho việc duyệt và phân tích đồ thị.
@@ -24,9 +25,15 @@ updated: '2026-07-24'
 *   **Phát hiện gian lận**: Phân tích các mối quan hệ phức tạp để nhận diện các mẫu gian lận.
 *   **Hệ thống khuyến nghị**: Xây dựng các mạng lưới sở thích và mối quan hệ giữa người dùng và sản phẩm.
 
-[[Neo4j]] là một công cụ mạnh mẽ cho bất kỳ ứng dụng nào cần quản lý và phân tích các mối quan hệ dữ liệu phức tạp.
+Neo4j là một công cụ mạnh mẽ cho bất kỳ ứng dụng nào cần quản lý và phân tích các mối quan hệ dữ liệu phức tạp.
 
 ## Liên quan
+- [[Graph database]]
+- [[Traditional Database]]
 - [[Vector Database]]
 - [[Knowledge base]]
 - [[FalkorDB]]
+
+## Cập nhật [2026-07-24]
+
+Nguồn Wikipedia bổ sung: Neo4j là hệ quản trị cơ sở dữ liệu đồ thị (graph DBMS) hàng đầu, sử dụng mô hình property graph. Ngôn ngữ truy vấn: Cypher. ACID compliant. Lưu trữ native graph (index-free adjacency). Use cases: fraud detection, recommendation engines, knowledge graphs, network analysis. Được dùng phổ biến với [[GraphRAG]] và [[LangChain]].

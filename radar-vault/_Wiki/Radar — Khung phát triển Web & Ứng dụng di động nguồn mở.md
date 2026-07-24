@@ -2,7 +2,6 @@
 aliases:
 - Dioxus
 - Topcoat
-- Expo
 - FastAPI
 - Astryx
 source_count: 5

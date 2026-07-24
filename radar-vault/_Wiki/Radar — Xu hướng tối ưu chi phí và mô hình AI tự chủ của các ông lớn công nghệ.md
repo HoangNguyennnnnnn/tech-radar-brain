@@ -1,6 +1,5 @@
 ---
-aliases:
-- Xu hướng tối ưu chi phí
+aliases: []
 source_count: 7
 status: draft
 tags:

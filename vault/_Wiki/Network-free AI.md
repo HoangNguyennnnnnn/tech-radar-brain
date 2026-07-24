@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Network-free AI
@@ -41,3 +41,7 @@ Xem chi tiết tại [[Applications of Network-free AI]]:
 ## Hàm ý cho tương lai
 - **Giải pháp cho [[Credit Assignment in Generative AI]]:** Trọng số $w_i(x)$ cho phép tính toán mức độ đóng góp của từng điểm dữ liệu vào kết quả sinh ra, từ đó giải quyết bài toán bản quyền.
 - **Tăng tốc tính toán:** Có thể GPU song song hóa và batch xử lý như Deep Learning.
+
+## Liên quan
+- [[AI without networks]]
+- [[Non-neural network artificial intelligence]]

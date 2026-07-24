@@ -1,7 +1,5 @@
 ---
-aliases:
-- Kiểm soát Pháp lý
-- Phản ứng của Dư luận đối với Meta
+aliases: []
 source_count: 4
 status: draft
 tags:

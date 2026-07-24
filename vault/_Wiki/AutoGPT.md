@@ -1,12 +1,14 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - '[[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut]]'
+- '[[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut|2026-06-20 GitHub - Significant-GravitasAutoGPT
+  Aut]]'
 status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # AutoGPT (Platform)
@@ -16,7 +18,7 @@ updated: '2026-07-23'
 ## Các thành phần chính của AutoGPT 2026
 1. **AutoGPT Frontend (Agent Builder):** Một giao diện kéo thả (low-code/no-code) cho phép bạn thiết kế các luồng tự động hóa (workflows) bằng cách nối các khối block lại với nhau (ví dụ: khối đọc Reddit -> khối tạo Video -> khối đăng bài).
 2. **AutoGPT Server:** Trái tim của nền tảng, nơi chạy ngầm các agents bạn vừa thiết kế. Nó cho phép các agents chạy liên tục 24/7 và có thể được kích hoạt từ bên ngoài.
-3. **Forge & agbenchmark:** Công cụ cho các lập trình viên để tự build các custom agent và chấm điểm (benchmark) sức mạnh của chúng theo chuẩn Agent Protocol.
+3. **[[Forge]] & agbenchmark:** Công cụ cho các lập trình viên để tự build các custom agent và chấm điểm (benchmark) sức mạnh của chúng theo chuẩn Agent Protocol.
 
 ## So sánh: AutoGPT vs. Second Brain
 AutoGPT và hệ thống của chúng ta đều hướng tới tự động hóa, nhưng đi theo 2 trường phái hoàn toàn khác biệt:
@@ -34,6 +36,27 @@ Nếu cần chạy các "dây chuyền" sản xuất nội dung khối lượng 
 - [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut|Bản thu thập gốc từ Github (AutoGPT)]]
 
 ## Liên quan
+- [[Thuật toán — Radar Concept Auto-Builder]]
+- [[Agentic System with Latent Context]]
+- [[Agentic RAG Taxonomy]]
 - [[BloombergGPT]]
 - [[Symbolic AI]]
 - [[Agentic RAG]]
+
+## Cập nhật [2026-07-24]
+
+AutoGPT là nền tảng mã nguồn mở do Significant-Gravitas phát triển, hướng đến mục tiêu cung cấp các công cụ dễ tiếp cận để xây dựng, triển khai và quản lý các [[AI Agent]] hoạt động liên tục nhằm tự động hóa các quy trình làm việc phức tạp. Nền tảng này kết hợp cả hai phiên bản: [[AutoGPT Classic]] và nền tảng thế hệ mới `autogui_platform`.
+
+### Các Thành Phần Chính của Nền tảng
+- **AutoGPT Frontend**: Giao diện trực quan, low-code cho phép người dùng tương tác, thiết kế và cấu hình agent thông qua [[LLM Agents & Frameworks]]. Bao gồm *Agent Builder* (giao diện kéo thả block hành động), *Workflow Management*, và *Monitoring and Analytics* để theo dõi hiệu suất.
+- **AutoGPT Server**: Trái tim vận hành của hệ thống, bao gồm mã nguồn cốt lõi, hạ tầng có khả năng mở rộng, và *Marketplace* chứa các agent được cấu hình sẵn.
+- **Công cụ Hỗ trợ ([[Forge]] & Agbenchmark)**: Cung cấp [[Forge]] (bộ công cụ giảm thiểu mã lặp khi phát triển agent) và agbenchmark (khung đánh giá hiệu suất tự động, khách quan cho các agent hỗ trợ *Agent Protocol*).
+
+### Yêu Cầu Hệ Thống & Cài Đặt
+Nền tảng yêu cầu phần cứng tối thiểu 4+ nhân CPU, RAM 8GB (khuyên dùng 16GB), và chạy trên các hệ điều hành Linux, macOS hoặc Windows với WSL2. Quá trình thiết lập yêu cầu Docker Engine, Docker Compose, Git, Node.js và npm. Người dùng có thể cài đặt nhanh chóng thông qua script tự động một dòng lệnh trên macOS/Linux hoặc PowerShell trên Windows.
+
+### Giấy Phép Phần Mềm
+- **Polyform Shield License**: Áp dụng cho toàn bộ mã nguồn và nội dung nằm trong thư mục `autogui_platform` (nền tảng xây dựng agent đang phát triển).
+- **MIT License**: Áp dụng cho các phần còn lại của kho lưu trữ, bao gồm[[AutoGPT Classic]], *[[Forge]]*, và *agbenchmark*.
+
+Xem thêm: [[Hermes Agent]], [[LLM Serving]], [[LangChain]], [[LlamaIndex]].

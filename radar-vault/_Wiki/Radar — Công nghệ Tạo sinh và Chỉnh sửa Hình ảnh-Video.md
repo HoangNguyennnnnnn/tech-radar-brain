@@ -1,7 +1,5 @@
 ---
-aliases:
-- Công nghệ Tạo sinh
-- Chỉnh sửa Hình ảnh-Video
+aliases: []
 source_count: 17
 status: draft
 tags:

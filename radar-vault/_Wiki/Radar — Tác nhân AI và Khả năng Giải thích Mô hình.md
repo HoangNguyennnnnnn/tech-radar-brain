@@ -1,7 +1,5 @@
 ---
-aliases:
-- Tác nhân AI
-- Khả năng Giải thích Mô hình
+aliases: []
 source_count: 10
 status: draft
 tags:

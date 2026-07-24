@@ -1618,3 +1618,470 @@ gỡ 5 link gãy
 
 ## [2026-07-24] ingest | Zettelkasten
 → 1 trang: [[Zettelkasten]]
+
+## [2026-07-24] update | Vector Database
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Semantic Search
+→ merged (4 nguồn)
+
+## [2026-07-24] update | Retrieval Encoders
+→ merged (2 nguồn)
+
+## [2026-07-24] update | OpenHermes (Dataset)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Vector Database
+→ nối FalkorDB, Thuật toán — BM25
+
+## [2026-07-24] evolve | Approximate Nearest Neighbor
+→ nối Cosine similarity
+
+## [2026-07-24] evolve | Semantic Search
+→ nối Multi-modal Search
+
+## [2026-07-24] evolve | Multi-modal Search
+→ nối Hybrid Retrieval (GraphRAG), Multi-hop Question Answering (QA), Global Queries
+
+## [2026-07-24] evolve | Retrieval Encoders
+→ nối Hybrid Retrieval (GraphRAG), HyDE (RAG), Query Rewriting (RAG)
+
+## [2026-07-24] evolve | OpenHermes (Dataset)
+→ nối Hermes Agent, Hugging Face
+
+## [2026-07-24] evolve | Traditional Database
+→ nối Traditional Machine Learning, Knowledge base, Neo4j
+
+## [2026-07-24] ingest | Vector_database
+→ 7 trang: [[Vector Database]], [[Approximate Nearest Neighbor]], [[Semantic Search]], [[Multi-modal Search]], [[Retrieval Encoders]], [[OpenHermes (Dataset)]], [[Traditional Database]]
+
+## [2026-07-24] update | Spaced repetition
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Spacing effect
+→ nối Forgetting curve
+
+## [2026-07-24] ingest | Spaced_repetition
+→ 2 trang: [[Spaced repetition]], [[Spacing effect]]
+
+## [2026-07-24] ingest | 2026-06-23_Desktop_apps_Deno_Docs
+→ 1 trang: [[Deno Desktop]]
+
+## [2026-07-24] ingest | 2026-06-22_radar_Investors_get_real-time_view_o
+→ 2 trang: [[Thị trường Trái phiếu Vương quốc Anh (UK Bond Market)]], [[FCA (Financial Conduct Authority)]]
+
+## [2026-07-24] evolve | GLM 5.2 vs. Opus
+→ nối LM vs LM, LLM Wiki Pattern by Andrej Karpathy, LLM Wiki App (nashsu)
+
+## [2026-07-24] ingest | 2026-06-22_radar_GLM_52_vs_Opus
+→ 1 trang: [[GLM 5.2 vs. Opus]]
+
+## [2026-07-24] ingest | 2026-06-22_radar_Codex_logging_bug_may_write_TB
+→ 1 trang: [[Codex Logging Bug (GitHub Issue 28224)]]
+
+## [2026-07-24] update | Hermes Agent
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Hermes Agent
+→ nối LangChain, Agentic System with Latent Context, Frontier LLMs
+
+## [2026-07-24] ingest | 2026-06-21_httpsrawgithubusercontentcomnousresearch
+→ 1 trang: [[Hermes Agent]]
+
+## [2026-07-24] update | LLM Wiki App (nashsu)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Probabilistic Models
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki App (nashsu)
+→ nối Awesome LLM Knowledge Bases, Wiki Compiler, Nightly Dreaming (LLM Wiki)
+
+## [2026-07-24] evolve | Probabilistic Models
+→ nối Model Predictive Control, World-Action Models, Expert Systems
+
+## [2026-07-24] ingest | 2026-06-21_httpsrawgithubusercontentcomnashsullm_wi
+→ 2 trang: [[LLM Wiki App (nashsu)]], [[Probabilistic Models]]
+
+## [2026-07-24] update | Expert Systems
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Genetic and Evolutionary Algorithms
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Non-neural network artificial intelligence
+→ nối Non-neural network AI, Network-free AI, Applications of Network-free AI
+
+## [2026-07-24] evolve | Expert Systems
+→ nối Machine Learning, Enterprise AI, AI Agent
+
+## [2026-07-24] evolve | Genetic and Evolutionary Algorithms
+→ nối Công nghệ Tạo sinh, Enterprise AI
+
+## [2026-07-24] ingest | 2026-06-21_Artificial_Intelligence_Breaking_Away_fr
+→ 3 trang: [[Non-neural network artificial intelligence]], [[Expert Systems]], [[Genetic and Evolutionary Algorithms]]
+
+## [2026-07-24] evolve | AI without networks
+→ nối Network-free AI, Non-neural network artificial intelligence, Applications of Network-free AI
+
+## [2026-07-24] ingest | 2026-06-21_AI_without_networks
+→ 1 trang: [[AI without networks]]
+
+## [2026-07-24] update | Mem0
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Mem0
+→ nối Long-Context Language Model Inference, Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA), LangChain
+
+## [2026-07-24] ingest | 2026-06-21_250419413_Mem0_Building_Production-Ready
+→ 1 trang: [[Mem0]]
+
+## [2026-07-24] update | A-MEM (Agentic Memory)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | A-MEM (Agentic Memory)
+→ nối Agentic System with Latent Context, Agentic RAG Taxonomy, Long-Context Language Model Inference
+
+## [2026-07-24] ingest | 2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A
+→ 1 trang: [[A-MEM (Agentic Memory)]]
+
+## [2026-07-24] update | Case 4 — NOOP (tránh trùng lặp)
+→ merged (1 nguồn)
+
+## [2026-07-24] ingest | 2026-06-21
+→ 1 trang: [[Case 4 — NOOP (tránh trùng lặp)]]
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (1 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối LlamaIndex, Tong-quan-ve-MCP-Second-Brain, Knowledge Integration (AI)
+
+## [2026-07-24] ingest | 2026-06-20_llm-wiki_GitHub
+→ 1 trang: [[LLM Wiki Pattern by Andrej Karpathy]]
+
+## [2026-07-24] update | Wiki Compiler App (zhangpelf)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Wiki Compiler App (zhangpelf)
+→ nối Learning Layers (LLM Wiki), Two-Vault Model (LLM Wiki), Awesome LLM Knowledge Bases
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub
+→ 1 trang: [[Wiki Compiler App (zhangpelf)]]
+
+## [2026-07-24] update | Wiki Compiler App (ussumant)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Wiki Compiler App (ussumant)
+→ nối LLM Wiki App (nashsu), LLM Wiki App (lucasastorian), Wiki Compiler App (atomicstrata)
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud
+→ 1 trang: [[Wiki Compiler App (ussumant)]]
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Tool — Capture (nạp nguồn)
+→ merged (1 nguồn)
+
+## [2026-07-24] update | Wiki Compiler
+→ merged (4 nguồn)
+
+## [2026-07-24] update | Tool — Lint & Hygiene
+→ merged (1 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối vLLM, LangChain, Self-verification (LLM)
+
+## [2026-07-24] evolve | Wiki Compiler
+→ nối LLM Wiki App (lucasastorian), Awesome LLM Knowledge Bases, LLM Agents & Frameworks
+
+## [2026-07-24] evolve | IDE & Viewers
+→ nối Visualization & Output, Wiki Compiler Implementations (Insight), LLM Wiki App (nashsu)
+
+## [2026-07-24] evolve | LLM Agents & Frameworks
+→ nối LangChain, Awesome LLM Knowledge Bases, LlamaIndex
+
+## [2026-07-24] evolve | Synthetic Data & Fine-tuning (Knowledge Bases)
+→ nối Synthetic Data, Awesome LLM Knowledge Bases, Structured Knowledge Compilation
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg
+→ 8 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[Tool — Capture (nạp nguồn)]], [[Wiki Compiler]], [[Tool — Lint & Hygiene]], [[IDE & Viewers]], [[LLM Agents & Frameworks]], [[Visualization & Output]], [[Synthetic Data & Fine-tuning (Knowledge Bases)]]
+
+## [2026-07-24] update | AutoGPT
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Amortized Compression
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | AutoGPT
+→ nối Agentic RAG Taxonomy, Agentic System with Latent Context, Thuật toán — Radar Concept Auto-Builder
+
+## [2026-07-24] evolve | Amortized Compression
+→ nối Chunk Compression (RAG), Long-Context Language Model Inference, Attention Dilution
+
+## [2026-07-24] evolve | Forge
+→ nối LangChain, Hermes Agent, Prompt engineering
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut
+→ 3 trang: [[AutoGPT]], [[Amortized Compression]], [[Forge]]
+
+## [2026-07-24] update | LLM Wiki App (nashsu)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki App (nashsu)
+→ nối Learning Layers (LLM Wiki), LlamaIndex, Compilation Gap
+
+## [2026-07-24] evolve | Purpose.md — Linh hồn của Wiki
+→ nối LLM Wiki App (lucasastorian), Learning Layers (LLM Wiki), Wiki Compiler Implementations (Insight)
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr
+→ 2 trang: [[LLM Wiki App (nashsu)]], [[Purpose.md — Linh hồn của Wiki]]
+
+## [2026-07-24] evolve | 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
+→ nối LLM Wiki App (nashsu), Awesome LLM Knowledge Bases, Learning Layers (LLM Wiki)
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc
+→ 1 trang: [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_Egonex-AIUnderstand-Anything_Gr
+→ 2 trang: [[Understand-Anything]], [[Egonex]]
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Open Knowledge Format (OKF)
+→ nối Wiki Compiler Implementations (Insight), Compilation Gap, Awesome LLM Knowledge Bases
+
+## [2026-07-24] evolve | atomicstrata-llm-wiki-compiler
+→ nối Wiki Compiler App (atomicstrata), Wiki Compiler, LLM Wiki App (lucasastorian)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối Frontier LLMs, Long-Term Memory (AI), LLM Serving
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T
+→ 3 trang: [[Open Knowledge Format (OKF)]], [[atomicstrata-llm-wiki-compiler]], [[LLM Wiki Pattern by Andrej Karpathy]]
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_affaan-mECC_The_agent_harness_p
+→ 1 trang: [[ECC (Agent Harness Performance Optimization System)]]
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (4 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối Thuật toán — Radar Concept Auto-Builder, LM vs LM, Long-Context Language Model Inference
+
+## [2026-07-24] evolve | index.md
+→ nối atomicstrata-llm-wiki-compiler, Awesome LLM Knowledge Bases, Wiki Compiler
+
+## [2026-07-24] evolve | log.md
+→ nối LLM Wiki App (lucasastorian), Awesome LLM Knowledge Bases, 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
+
+## [2026-07-24] ingest | 2026-06-20_gist_LLM_Wiki_2
+→ 3 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[index.md]], [[log.md]]
+
+## [2026-07-24] save | Blockchain
+→ [[Blockchain]] (created)
+
+## [2026-07-24] evolve | Blockchain
+→ nối Ransomware, Transformer (deep learning)
+
+## [2026-07-24] save | Cryptocurrency
+→ [[Cryptocurrency]] (created)
+
+## [2026-07-24] save | DeFi
+→ [[DeFi]] (created)
+
+## [2026-07-24] update | GraphRAG
+→ merged (10 nguồn)
+
+## [2026-07-24] evolve | GraphRAG
+→ nối RAG-MCP, Reflection Tokens (Self-RAG), Neocortex (HippoRAG)
+
+## [2026-07-24] query | LLM Wiki Pattern Karpathy
+
+## [2026-07-24] save | Orca (ADE)
+→ [[Orca (ADE)]] (created)
+
+## [2026-07-24] evolve | Orca (ADE)
+→ nối Forge
+
+## [2026-07-24] save | Memcached
+→ [[Memcached]] (created)
+
+## [2026-07-24] evolve | Memcached
+→ nối KV Cache Sharing and Disaggregation, Nén KV Cache, KV Cache Optimization
+
+## [2026-07-24] update | Transformer (deep learning)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Transformer (deep learning)
+→ nối Machine Learning, Non-neural network artificial intelligence, Encoder-decoder compressor
+
+## [2026-07-24] save | Sakana Fugu
+→ [[Sakana Fugu]] (created)
+
+## [2026-07-24] evolve | Sakana Fugu
+→ nối LangChain
+
+## [2026-07-24] save | MediaCrawler
+→ [[MediaCrawler]] (created)
+
+## [2026-07-24] evolve | MediaCrawler
+→ nối MediaCrawler (NanmiCoder)
+
+## [2026-07-24] update | AI Hermes (Nous Research)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | AI Hermes (Nous Research)
+→ nối Hugging Face, LLM Agents & Frameworks, Awesome LLM Knowledge Bases
+
+## [2026-07-24] update | Transformer (deep learning)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Transformer (deep learning)
+→ nối Multimodal AI, Non-neural network AI, Context Bottleneck
+
+## [2026-07-24] update | Semantic Search
+→ merged (5 nguồn)
+
+## [2026-07-24] update | Retrieval Augmented Generation
+→ merged (5 nguồn)
+
+## [2026-07-24] evolve | Retrieval Augmented Generation
+→ nối LLMLingua, vLLM, A-MEM (Agentic Memory)
+
+## [2026-07-24] update | Prompt engineering
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Prompt engineering
+→ nối Long-Context Language Model Inference, Agentic System with Latent Context, Frontier LLMs
+
+## [2026-07-24] update | Personal Knowledge Management
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Personal Knowledge Management
+→ nối Awesome LLM Knowledge Bases, Two-Vault Model (LLM Wiki), LLM Wiki App (lucasastorian)
+
+## [2026-07-24] update | Ontology (information science)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Ontology (information science)
+→ nối Entity-Relation Extraction, Knowledge Integration (AI), Community Detection (GraphRAG)
+
+## [2026-07-24] update | Obsidian (software)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Obsidian (software)
+→ nối Tong-quan-ve-MCP-Second-Brain
+
+## [2026-07-24] update | Neo4j
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Named entity recognition
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Named entity recognition
+→ nối Knowledge Integration (AI), Community Detection (GraphRAG), LLMLingua
+
+## [2026-07-24] update | Leiden algorithm
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Large Language Model
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Large Language Model
+→ nối LLM Agents & Frameworks, index.md, Multimodal AI
+
+## [2026-07-24] update | Knowledge Graph
+→ merged (5 nguồn)
+
+## [2026-07-24] evolve | Knowledge Graph
+→ nối Modular RAG Flow Patterns, Corrective RAG, Query Expansion (RAG)
+
+## [2026-07-24] update | Knowledge base
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Knowledge base
+→ nối Knowledge Integration (AI), Community Detection (GraphRAG), Microsoft GraphRAG
+
+## [2026-07-24] evolve | Information retrieval
+→ nối IRCoT (Iterative Retrieval with Chain-of-Thought), Retrieval Augmented Generation, Thuật toán — BM25
+
+## [2026-07-24] evolve | Graph database
+→ nối Neo4j, Knowledge Graph, FalkorDB
+
+## [2026-07-24] update | Forgetting curve
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Forgetting curve
+→ nối Long-Term Memory (AI), Pattern Completion (Memory)
+
+## [2026-07-24] update | Cosine similarity
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Cosine similarity
+→ nối Embedding Cache
+
+## [2026-07-24] update | Community structure
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Community structure
+→ nối Entity-Relation Extraction, FalkorDB, Structured Knowledge Compilation
+
+## [2026-07-24] update | Spaced repetition
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Vector Database
+→ merged (4 nguồn)
+
+## [2026-07-24] evolve | Vector Database
+→ nối Information retrieval, Graph database
+
+## [2026-07-24] update | Zettelkasten
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Embedding Cache
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Embedding Cache
+→ nối Cache-Augmented Generation (CAG), Thuật toán — Embeddings (EmbeddingGemma), Nén ngữ cảnh end-to-end
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (5 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối A-MEM (Agentic Memory), Hallucination (LLM), LLMLingua
+
+## [2026-07-24] update | GraphRAG
+→ merged (10 nguồn)
+
+## [2026-07-24] evolve | GraphRAG
+→ nối Graph database, Information retrieval, SGLang
+
+## [2026-07-24] fix-links | 54 trang
+gỡ 133 link gãy
+
+## [2026-07-24] lint | 280 trang
+orphan=5 broken=0 stale=0
+
+## [2026-07-24] lint | 280 trang
+orphan=5 broken=0 stale=0
+
+## [2026-07-24] lint | 280 trang
+orphan=5 broken=0 stale=0
+
+## [2026-07-24] link | 168 link / 94 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-24] link | 37 link / 26 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-24] link | 16 link / 11 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-24] link | 4 link / 3 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-24] fix-links | 174 trang
+gỡ 197 link gãy/self

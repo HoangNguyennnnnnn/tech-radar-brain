@@ -25,5 +25,5 @@ updated: 2026-06-21
 - [[Bản đồ — Kiến trúc kỹ thuật]] — giải thích **toàn bộ tool**: kiến trúc, từng tool, 8 case, tham chiếu.
 
 ## Lý thuyết SOTA đứng sau Memory Evolution
-- [[A-MEM (Agentic Memory)]] — mạng note Zettelkasten + cập nhật ngược.
+- [[A-MEM (Agentic Memory)]] — mạng note [[Zettelkasten]] + cập nhật ngược.
 - [[Mem0]] — quyết định ADD/UPDATE/DELETE/NOOP cho bộ nhớ.

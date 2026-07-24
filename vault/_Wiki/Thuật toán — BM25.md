@@ -10,12 +10,12 @@ tags:
 - type/concept
 - project/algorithms
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Thuật toán — BM25
 
-**BM25** (Okapi BM25) là hàm xếp hạng **lexical** (khớp mặt chữ) kinh điển của information retrieval.
+**BM25** (Okapi BM25) là hàm xếp hạng **lexical** (khớp mặt chữ) kinh điển của [[Information retrieval]].
 Trong dự án nó là nửa "từ khoá" của [[Thuật toán — Hybrid Search]] (`wiki.py` → `search()`), trộn 50/50
 với [[Cosine similarity|cosine]]. Trang này giải thích **từng thành phần vì sao có mặt** — không chỉ chép công thức.
 
@@ -101,5 +101,7 @@ nhưng mù tên riêng/mã) — hai cái bù đúng điểm yếu của nhau. Xe
 - Nền lý thuyết: mô hình xác suất truy hồi (Probabilistic Relevance Model) + ý tưởng **idf** của Spärck Jones (1972).
 
 ## Liên quan
+- [[Information retrieval]]
+- [[Vector Database]]
 - [[Thuật toán — Reranker (Cross-Encoder)]]
 - [[Thuật toán — Hybrid Search]] · [[Cosine similarity]] · [[Semantic Search]] · [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]]

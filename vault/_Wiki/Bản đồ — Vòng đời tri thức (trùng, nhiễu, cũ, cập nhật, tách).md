@@ -20,7 +20,7 @@ updated: 2026-07-23
 > [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]].
 
 Khung tham chiếu SOTA: **[[Mem0]]** (ADD / UPDATE / DELETE / NOOP — với mỗi fact mới, LLM soi top-k memory
-giống nhất rồi chọn thao tác) và **[[A-MEM (Agentic Memory)|A-MEM]]** (Zettelkasten tự tiến hoá: tạo note atomic → tự nối → tiến
+giống nhất rồi chọn thao tác) và **[[A-MEM (Agentic Memory)|A-MEM]]** ([[Zettelkasten]] tự tiến hoá: tạo note atomic → tự nối → tiến
 hoá note hàng xóm khi có tin mới). Bộ não làm đúng tinh thần này nhưng **cho radar thì 0-LLM ở phần
 quyết định** ([[Cosine similarity|cosine]]) để rẻ + tất định.
 
@@ -31,11 +31,11 @@ Ba tầng chống trùng:
 | Tình huống | Cơ chế | Hàm | Ngưỡng |
 |---|---|---|---|
 | Chủ đề **tái xuất** (cùng chuyện, tin mới) | Khớp về note CŨ ([[Cosine similarity|cosine]]) → **cập nhật** thay vì tạo trang mới | `_match_existing_topic()` | [[Cosine similarity|cosine]] ≥ **0.86** |
-| 2 trang **đã lỡ tạo** trùng nghĩa | Phát hiện cặp trùng (dry-run) → đề xuất gộp | `topic_dupes()` | cosine ≥ **0.85** |
+| 2 trang **đã lỡ tạo** trùng nghĩa | Phát hiện cặp trùng (dry-run) → đề xuất gộp | `topic_dupes()` | [[Cosine similarity|cosine]] ≥ **0.85** |
 | Gộp thật | Union Điểm chính + nguồn + chi tiết (cả 2 lớp) + **redirect wikilink** khắp vault + xoá bản trùng | `merge_topics()` | — |
 
-→ Đây chính là **UPDATE/NOOP** của [[Mem0]], làm bằng cosine (0 LLM) nên rẻ. "Gần giống" ở mức chủ đề →
-1 trang; chỉ khi cosine dưới ngưỡng mới coi là chủ đề mới. Trang cá nhân dùng nhánh LLM:
+→ Đây chính là **UPDATE/NOOP** của [[Mem0]], làm bằng [[Cosine similarity|cosine]] (0 LLM) nên rẻ. "Gần giống" ở mức chủ đề →
+1 trang; chỉ khi [[Cosine similarity|cosine]] dưới ngưỡng mới coi là chủ đề mới. Trang cá nhân dùng nhánh LLM:
 `resolve_action()` (ADD/UPDATE/NOOP) + `evolve_neighbors()` (tự nối 2 chiều) — xem
 [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]] §6.
 
@@ -72,7 +72,7 @@ với **sai** (supersede): cũ vẫn đúng lịch sử → làm mờ; sai → t
 
 Quy tắc 1 dòng: **khớp được chủ đề cũ → cập nhật CHÍNH nó; không khớp → mới**.
 
-1. Cluster tin mới → `_match_existing_topic()` (cosine ≥ 0.86).
+1. Cluster tin mới → `_match_existing_topic()` ([[Cosine similarity|cosine]] ≥ 0.86).
 2. **Khớp** → cập nhật:
    - **Note tóm tắt** (Điểm chính): LLM chắt lọc lại gọn — luôn atomic, đọc nhanh.
    - **Note chi tiết** (kho tích luỹ): `_integrate_detail()` — LLM **tích hợp** mới vào cũ với **guard

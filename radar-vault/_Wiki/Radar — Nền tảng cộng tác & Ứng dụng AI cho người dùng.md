@@ -1,7 +1,6 @@
 ---
 aliases:
 - Jack Dorsey
-- Buzz
 - StoryKit
 - Apple Upgrade
 - Klarna

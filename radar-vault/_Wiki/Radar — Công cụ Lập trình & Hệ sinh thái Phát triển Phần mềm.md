@@ -1,6 +1,5 @@
 ---
-aliases:
-- Hệ sinh thái Phát triển Phần mềm
+aliases: []
 source_count: 17
 status: draft
 tags:

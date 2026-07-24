@@ -1,6 +1,5 @@
 ---
 aliases:
-- Rust
 - SQLx
 - Topcoat
 - Dioxus

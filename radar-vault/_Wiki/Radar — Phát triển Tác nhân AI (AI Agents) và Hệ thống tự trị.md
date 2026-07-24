@@ -22,7 +22,7 @@ updated: '2026-07-18'
 - Vertu ra mắt điện thoại gập Alphafold giá 6.880 USD tích hợp tác nhân Hermes Agent hỗ trợ tự động hóa công việc cho giới điều hành.
 - Nghiên cứu RxBrain giới thiệu mô hình nền tảng nhận thức hiện thân kết hợp ngôn ngữ và khả năng tưởng tượng thị giác.
 - Khung công việc ToolAnchor giúp các tác nhân AI vượt qua quán tính hành vi để tích hợp và sử dụng hiệu quả các công cụ mới.
-- Nghiên cứu chỉ ra lỗ hổng "verified-vs-correct" trong các mô hình thế giới bằng mã nguồn (CWM) do LLM tổng hợp, khiến hệ thống [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] thất bại dù đạt độ chính xác 100% trên mẫu thử.
+- Nghiên cứu chỉ ra lỗ hổng "verified-vs-correct" trong các mô hình thế giới bằng mã nguồn (CWM) do LLM tổng hợp, khiến hệ thống lập kế hoạch thất bại dù đạt độ chính xác 100% trên mẫu thử.
 
 ## Chi tiết
 

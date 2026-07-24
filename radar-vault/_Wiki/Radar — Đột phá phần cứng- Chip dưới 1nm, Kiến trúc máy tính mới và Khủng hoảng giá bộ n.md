@@ -1,9 +1,5 @@
 ---
-aliases:
-- Đột phá phần cứng
-- Chip dưới 1nm
-- Kiến trúc máy tính mới
-- Khủng hoảng giá bộ n
+aliases: []
 source_count: 3
 status: draft
 tags:

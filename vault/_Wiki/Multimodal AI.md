@@ -22,6 +22,8 @@ Multimodal AI (AI Đa phương tiện) là một lĩnh vực của trí tuệ nh
 *   Các nghiên cứu gần đây liên tục đẩy mạnh giới hạn của Multimodal AI trong xử lý hình ảnh, video, đồ họa 3D-4D và các tác nhân thông minh, mở ra nhiều khả năng mới cho tương tác người-máy.
 
 ## Liên quan
+- [[Large Language Model]]
+- [[Transformer (deep learning)]]
 - [[Vector Database]]
 - [[Knowledge Integration (AI)]]
 - [[Long-Term Memory (AI)]]

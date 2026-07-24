@@ -32,6 +32,8 @@ Kiến trúc Second Brain tách biệt vật lý kho tri thức thành hai "Vaul
 Thông qua mô hình này, hệ thống sẽ bảo vệ được sự sáng tạo của con người, đồng thời vẫn tận dụng được tốc độ biên dịch khối lượng kiến thức khổng lồ của AI.
 
 ## Liên quan
+- [[Personal Knowledge Management]]
+- [[Wiki Compiler App (zhangpelf)]]
 - [[Large Language Model]]
 - [[KV Cache]]
 - [[Hermes 3 (LLM)]]

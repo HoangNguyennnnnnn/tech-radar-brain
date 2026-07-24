@@ -48,7 +48,7 @@ Nén [[Large Language Model|mô hình ngôn ngữ lớn]] ([[Large Language Mode
 
 ## Cập nhật [2026-07-24]
 
-[[Nén mô hình ngôn ngữ lớn]] là một lĩnh vực nghiên cứu và phát triển nhằm giảm kích thước, yêu cầu bộ nhớ và chi phí tính toán của [[Large Language Model]]s trong quá trình huấn luyện và suy luận. Mục tiêu là làm cho các mô hình này hiệu quả hơn và dễ triển khai hơn, đặc biệt là trong các ứng dụng yêu cầu xử lý ngữ cảnh dài.
+Nén mô hình ngôn ngữ lớn là một lĩnh vực nghiên cứu và phát triển nhằm giảm kích thước, yêu cầu bộ nhớ và chi phí tính toán của [[Large Language Model]]s trong quá trình huấn luyện và suy luận. Mục tiêu là làm cho các mô hình này hiệu quả hơn và dễ triển khai hơn, đặc biệt là trong các ứng dụng yêu cầu xử lý ngữ cảnh dài.
 
 **Các phương pháp chính:**
 *   **[[Nén ngữ cảnh end-to-end]]**: Tập trung vào việc giảm kích thước của ngữ cảnh đầu vào trước khi nó được xử lý bởi mô hình chính. Các phương pháp này bao gồm:

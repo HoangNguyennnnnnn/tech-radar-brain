@@ -1,7 +1,5 @@
 ---
-aliases:
-- Xu hướng Phát triển
-- Ứng dụng Mô hình AI (LLM)
+aliases: []
 source_count: 8
 status: draft
 tags:

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Trải nghiệm Người dùng
-- Dự án Độc đáo
+aliases: []
 source_count: 4
 status: draft
 tags:

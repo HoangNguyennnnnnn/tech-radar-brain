@@ -2,9 +2,10 @@
 aliases:
 - Leiden
 - Thuật toán Leiden
-source_count: 1
+source_count: 2
 sources:
 - '[[Leiden_algorithm|Wikipedia: Leiden algorithm]]'
+- 00_Inbox\Leiden_algorithm.md
 status: review
 summary: Thuật toán community detection tối ưu modularity, cải tiến Louvain (sửa lỗi
   cụm kết nối kém).
@@ -26,7 +27,11 @@ Hiện thực bước phân cụm của [[GraphRAG]]: tìm [[Community structure
 chính là thuật toán Microsoft [[GraphRAG]] dùng chia cộng đồng trước khi tóm tắt theo cụm.
 
 ## Nguồn
-- [[Leiden_algorithm|Wikipedia: Leiden algorithm]]
+- Wikipedia: Leiden algorithm
 
 ## Liên quan
 - [[Community Detection (GraphRAG)]]
+
+## Cập nhật [2026-07-24]
+
+Nguồn Wikipedia bổ sung: Leiden algorithm (Traag et al., 2019) là cải tiến của Louvain algorithm cho [[Community structure|community detection]]. Sửa lỗi badly-connected communities của Louvain bằng thêm bước refinement. Đảm bảo mọi community đều well-connected. Tối ưu hóa modularity. Nhanh hơn Louvain trên nhiều trường hợp. Được dùng rộng rãi trong [[GraphRAG]] (Microsoft).

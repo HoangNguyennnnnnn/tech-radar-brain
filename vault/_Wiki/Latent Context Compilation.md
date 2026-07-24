@@ -11,10 +11,10 @@ updated: '2026-07-24'
 
 # Latent Context Compilation
 
-[[Latent Context Compilation]] là một framework mới đề xuất bởi Zeju Li, Yizhou Zhou, và Qiang Xu, nhằm giải quyết vấn đề [[Context Bottleneck]] trong việc triển khai các [[Large Language Model|LLM]] với ngữ cảnh dài một cách hiệu quả. Framework này chuyển đổi quá trình xử lý ngữ cảnh từ "adaptation" sang "compilation".
+Latent Context Compilation là một framework mới đề xuất bởi Zeju Li, Yizhou Zhou, và Qiang Xu, nhằm giải quyết vấn đề [[Context Bottleneck]] trong việc triển khai các [[Large Language Model|LLM]] với ngữ cảnh dài một cách hiệu quả. Framework này chuyển đổi quá trình xử lý ngữ cảnh từ "adaptation" sang "compilation".
 
 **Cơ chế hoạt động:**
-[[Latent Context Compilation]] sử dụng một module [[LoRA (Low-Rank Adaptation)|LoRA]] dùng một lần (disposable) làm "compiler". Module này chắt lọc các ngữ cảnh dài thành các [[Buffer Tokens]] nhỏ gọn. Các [[Buffer Tokens]] này là các "memory artifacts" không trạng thái (stateless) và có thể di động (portable), tương thích plug-and-play với các mô hình nền tảng đã đóng băng (frozen base models).
+Latent Context Compilation sử dụng một module [[LoRA (Low-Rank Adaptation)|LoRA]] dùng một lần (disposable) làm "compiler". Module này chắt lọc các ngữ cảnh dài thành các [[Buffer Tokens]] nhỏ gọn. Các [[Buffer Tokens]] này là các "memory artifacts" không trạng thái (stateless) và có thể di động (portable), tương thích plug-and-play với các mô hình nền tảng đã đóng băng (frozen base models).
 
 **Chiến lược tối ưu hóa:**
 Điểm cốt lõi là việc giới thiệu một [[Self-aligned optimization strategy]] loại bỏ nhu cầu về các cặp QA tổng hợp (synthetic context-relevant QA pairs). Bằng cách điều chỉnh nhiệm vụ [[Context Reconstruction Task]] với các truy vấn ngẫu nhiên không liên quan đến ngữ cảnh (context-agnostic random queries), framework buộc các token đã nén phải nằm trong "instruction-following manifold" hiện có của mô hình.
@@ -33,7 +33,7 @@ updated: '2026-07-24'
 *   **[[Test-Time Training (TTT)]]**: Cố gắng "ghi nhớ" nội dung ngữ cảnh vào các tham số mô hình, nhưng tạo ra "architectural friction" do biến [[Large Language Model|LLM]] thành một thực thể có trạng thái (stateful entity), làm phức tạp việc phục vụ đồng thời và tối ưu hóa [[KV Cache]]. Ngoài ra, nó có nguy cơ gây ra [[Catastrophic Forgetting]].
 
 **Thực nghiệm:**
-Các thử nghiệm với [[Llama 3.1 8B]] cho thấy [[Latent Context Compilation]] vượt trội đáng kể so với các baseline trên các tác vụ QA và tóm tắt cụ thể theo ngữ cảnh, đồng thời duy trì hiệu suất tương đương với mô hình cơ sở gốc trên các benchmark suy luận chung.
+Các thử nghiệm với [[Llama 3.1 8B]] cho thấy Latent Context Compilation vượt trội đáng kể so với các baseline trên các tác vụ QA và tóm tắt cụ thể theo ngữ cảnh, đồng thời duy trì hiệu suất tương đương với mô hình cơ sở gốc trên các benchmark suy luận chung.
 
 ## Liên quan
 - [[Lost in the Middle Problem]]

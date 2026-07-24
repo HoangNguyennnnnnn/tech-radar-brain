@@ -1,7 +1,5 @@
 ---
-aliases:
-- tự động hóa trong công nghiệp
-- vận tải
+aliases: []
 source_count: 13
 status: draft
 tags:

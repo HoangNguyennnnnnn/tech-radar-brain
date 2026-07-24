@@ -1,0 +1,41 @@
+---
+aliases:
+- crypto
+- tiền mã hóa
+- tiền điện tử
+source_count: 1
+sources:
+- 00_Inbox\2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien.md
+status: draft
+tags:
+- type/note
+type: note
+updated: '2026-07-24'
+---
+
+# Cryptocurrency
+
+**Cryptocurrency** (Tiền mã hóa) là một dạng tiền tệ kỹ thuật số sử dụng mật mã học để bảo mật giao dịch, vận hành trên nền tảng [[Blockchain]].
+
+## Phân loại
+- **Coin**: Có [[Blockchain]] riêng (ví dụ: Bitcoin — BTC, Ethereum — ETH)
+- **Token**: Chạy trên [[Blockchain]] khác (ví dụ: USDT, LINK chạy trên Ethereum)
+
+## Các loại Ví (Wallets)
+| Loại | Ví dụ | Đặc điểm |
+|------|-------|----------|
+| Ví nóng (Hot wallet) | Metamask, Phantom | Kết nối internet, tiện dụng |
+| Ví lạnh (Cold wallet) | Ledger, Trezor | Offline, bảo mật cao |
+| Ví sàn (Exchange) | Binance | Custodial, thuận tiện nhưng rủi ro sàn |
+
+## Nguyên tắc an toàn
+1. **DYOR** (Do Your Own Research): Luôn tự nghiên cứu kỹ lưỡng
+2. Tránh xa dự án hứa hẹn lãi suất cố định siêu cao
+3. Sử dụng xác thực 2 lớp (2FA) qua ứng dụng (Google Authenticator), không dùng SMS
+4. Kiểm tra kỹ địa chỉ ví trước khi giao dịch (đối chiếu 4 ký tự đầu/cuối)
+5. **KHÔNG BAO GIỜ chia sẻ Private Key hoặc Seed Phrase**
+
+## Xem thêm
+- [[Blockchain]]
+- [[DeFi]]
+- Stablecoin

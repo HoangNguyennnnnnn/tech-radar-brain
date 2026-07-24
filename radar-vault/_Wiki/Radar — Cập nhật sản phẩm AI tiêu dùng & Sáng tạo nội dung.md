@@ -1,7 +1,6 @@
 ---
 aliases:
 - Cập nhật sản phẩm AI tiêu dùng
-- Sáng tạo nội dung
 source_count: 6
 status: draft
 tags:

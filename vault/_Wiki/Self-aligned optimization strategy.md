@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Self-aligned optimization strategy
 
-[[Self-aligned optimization strategy]] là một chiến lược tối ưu hóa cốt lõi được giới thiệu trong framework [[Latent Context Compilation]]. Mục tiêu của nó là chắt lọc ngữ cảnh dài thành [[Buffer Tokens]] một cách hiệu quả và chính xác mà không cần dựa vào dữ liệu QA tổng hợp (synthetic context-relevant QA pairs) đắt đỏ và có thể gây sai lệch.
+Self-aligned optimization strategy là một chiến lược tối ưu hóa cốt lõi được giới thiệu trong framework [[Latent Context Compilation]]. Mục tiêu của nó là chắt lọc ngữ cảnh dài thành [[Buffer Tokens]] một cách hiệu quả và chính xác mà không cần dựa vào dữ liệu QA tổng hợp (synthetic context-relevant QA pairs) đắt đỏ và có thể gây sai lệch.
 
 **Cơ chế:**
 Chiến lược này kết hợp hai thành phần chính:

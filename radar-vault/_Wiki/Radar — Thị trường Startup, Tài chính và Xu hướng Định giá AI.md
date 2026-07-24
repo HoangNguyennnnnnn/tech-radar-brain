@@ -1,7 +1,5 @@
 ---
-aliases:
-- Thị trường Startup
-- Xu hướng Định giá AI
+aliases: []
 source_count: 4
 status: draft
 tags:

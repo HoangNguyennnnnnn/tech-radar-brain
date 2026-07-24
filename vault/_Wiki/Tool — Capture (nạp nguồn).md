@@ -1,10 +1,13 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
+source_count: 1
+sources:
+- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
 status: evergreen
-updated: 2026-06-21
-source_count: 0
-sources: []
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: '2026-07-24'
 ---
 
 # Tool — Capture (nạp nguồn)
@@ -43,3 +46,14 @@ sources: []
 - CLI: `sb capture url|file|commit|rss|meeting <...>`.
 
 Sau khi capture → [[Tool — Ingest & WiCER]] để tổng hợp vào wiki.
+
+## Cập nhật [2026-07-24]
+
+Bước **Capture / Ingest** trong [[LLM Wiki Pattern by Andrej Karpathy]] đóng vai trò là cửa ngõ đầu vào, chuyên chịu trách nhiệm thu thập và chuyển đổi các nguồn dữ liệu đa dạng (trang web, tệp PDF, tài liệu văn phòng, sách điện tử) thành định dạng Markdown sạch để chuẩn bị cho quá trình biên dịch tri thức.
+
+Các công cụ phổ biến hỗ trợ quá trình này bao gồm:
+- **Trình duyệt & Tiện ích trích xuất web**: [[Obsidian (software)|Obsidian]] Web Clipper, *Markdownload*, *Trafilatura*, *Firecrawl*, và *Crawl4AI* (tập trung cào dữ liệu web và chuyển đổi trực tiếp thành Markdown tối ưu cho LLM).
+- **Công cụ xử lý tài liệu & OCR**: *Docling* (của IBM, phân tích PDF, DOCX, PPTX, HTML có trích xuất bảng và hình ảnh), *Marker* (chuyển đổi PDF, EPUB, MOBI có độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]]), *Pandoc* (chuyển đổi định dạng đa năng), *Unstructured*, *pdf2md*, *MarkItDown* (công cụ Python của Microsoft hỗ trợ đa định dạng từ PDF, audio đến hình ảnh), *Zerox* (OCR PDF zero-shot dùng mô hình thị giác), và *MinerU*.
+- **API chuyển đổi nội dung**: *Jina Reader* (chuyển đổi bất kỳ URL nào thành Markdown thân thiện với LLM qua `r.jina.ai`, xử lý tốt trang render bằng JavaScript).
+
+Dữ liệu sau khi capture sẽ được đưa vào các bước tiếp theo trong chu trình quản lý tri thức như [[Wiki Compiler]] hoặc các hệ thống lưu trữ như [[Obsidian (software)]].

@@ -3,12 +3,13 @@ aliases:
 - RAG
 - Retrieval Augmented Generation
 - Sinh tăng cường truy hồi
-source_count: 4
+source_count: 5
 sources:
 - '[[Retrieval_augmented_generation|Wikipedia: RAG]]'
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 - '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
 - '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+- 00_Inbox\Retrieval_augmented_generation.md
 status: review
 summary: Cho LLM truy xuất + chèn thông tin từ nguồn ngoài trước khi trả lời, thay
   vì chỉ dựa tri thức đã huấn luyện.
@@ -34,9 +35,13 @@ yếu — đó là lý do [[GraphRAG]] thêm tầng [[Knowledge Graph]] để đ
 > dịch kiến thức MỘT LẦN vào wiki rồi giữ cập nhật.
 
 ## Nguồn
-- [[Retrieval_augmented_generation|Wikipedia: Retrieval-augmented generation]]
+- Wikipedia: Retrieval-augmented generation
 
 ## Liên quan
+- [[Information retrieval]]
+- [[A-MEM (Agentic Memory)]]
+- [[vLLM]]
+- [[LLMLingua]]
 - [[Named entity recognition]]
 - [[Long-Context Language Model Inference]]
 - [[Chunk Compression (RAG)]]
@@ -60,7 +65,7 @@ yếu — đó là lý do [[GraphRAG]] thêm tầng [[Knowledge Graph]] để đ
 
 ## Cập nhật [2026-07-23]
 
-[[Retrieval Augmented Generation]] (RAG) là một kiến trúc [[Large Language Model|LLM]] kết hợp khả năng tạo sinh của mô hình ngôn ngữ với khả năng truy xuất thông tin từ một kho tri thức bên ngoài. Mục tiêu là cung cấp cho [[Large Language Model|LLM]] thông tin cập nhật, chính xác và có căn cứ, giảm thiểu [[Hallucination (LLM)|hallucination]] và cải thiện chất lượng câu trả lời.
+Retrieval Augmented Generation (RAG) là một kiến trúc [[Large Language Model|LLM]] kết hợp khả năng tạo sinh của mô hình ngôn ngữ với khả năng truy xuất thông tin từ một kho tri thức bên ngoài. Mục tiêu là cung cấp cho [[Large Language Model|LLM]] thông tin cập nhật, chính xác và có căn cứ, giảm thiểu [[Hallucination (LLM)|hallucination]] và cải thiện chất lượng câu trả lời.
 
 **Cách thức hoạt động:**
 1.  **Truy vấn (Query):** Khi nhận được một truy vấn, hệ thống RAG sử dụng một mô hình truy xuất (retriever) để tìm kiếm các tài liệu hoặc đoạn văn bản liên quan từ một kho tri thức ([[Knowledge base]]) lớn.
@@ -77,13 +82,13 @@ yếu — đó là lý do [[GraphRAG]] thêm tầng [[Knowledge Graph]] để đ
 *   **Nhiễu truy xuất (Retrieval Noise):** Mô hình truy xuất có thể không luôn tìm được tài liệu phù hợp nhất hoặc có thể truy xuất các tài liệu không liên quan, làm giảm chất lượng câu trả lời.
 
 **So sánh với [[Streaming Knowledge Compilation]] và [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]]:**
-[[Streaming Knowledge Compilation]] và các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] (như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] và [[Online WiCER]]) được giới thiệu như một giải pháp thay thế hấp dẫn cho [[Retrieval Augmented Generation|RAG]]. Thay vì truy xuất tài liệu tại thời điểm truy vấn, chúng biên dịch một corpus thành một wiki có cấu trúc và điền trước [[KV Cache]] của [[Large Language Model|LLM]]. Điều này cho phép suy luận nhanh, có căn cứ mà không có độ trễ truy xuất, đổi lại là chi phí biên dịch.
+[[Streaming Knowledge Compilation]] và các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] (như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] và [[Online WiCER]]) được giới thiệu như một giải pháp thay thế hấp dẫn cho RAG. Thay vì truy xuất tài liệu tại thời điểm truy vấn, chúng biên dịch một corpus thành một wiki có cấu trúc và điền trước [[KV Cache]] của [[Large Language Model|LLM]]. Điều này cho phép suy luận nhanh, có căn cứ mà không có độ trễ truy xuất, đổi lại là chi phí biên dịch.
 
-Mặc dù [[Retrieval Augmented Generation|RAG]] là một kỹ thuật mạnh mẽ, các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] cung cấp một cách tiếp cận khác để giải quyết các vấn đề về tri thức và độ trễ, đặc biệt trong các môi trường thông tin thay đổi liên tục.
+Mặc dù RAG là một kỹ thuật mạnh mẽ, các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] cung cấp một cách tiếp cận khác để giải quyết các vấn đề về tri thức và độ trễ, đặc biệt trong các môi trường thông tin thay đổi liên tục.
 
 ## Cập nhật [2026-07-24]
 
-[[Retrieval Augmented Generation]] (RAG) là một kỹ thuật trong [[Large Language Model]] (LLM) cho phép mô hình truy xuất thông tin từ một [[Knowledge base]] bên ngoài để bổ sung cho quá trình tạo sinh văn bản. Mục tiêu là giảm thiểu [[Hallucination (LLM)]] và cung cấp thông tin chính xác, cập nhật hơn.
+Retrieval Augmented Generation (RAG) là một kỹ thuật trong [[Large Language Model]] (LLM) cho phép mô hình truy xuất thông tin từ một [[Knowledge base]] bên ngoài để bổ sung cho quá trình tạo sinh văn bản. Mục tiêu là giảm thiểu [[Hallucination (LLM)]] và cung cấp thông tin chính xác, cập nhật hơn.
 
 **Cách hoạt động cơ bản:**
 1.  **Truy xuất (Retrieval)**: Khi nhận được một truy vấn, hệ thống tìm kiếm các tài liệu hoặc đoạn văn bản liên quan từ một kho dữ liệu (thường là [[Vector Database]]) bằng cách sử dụng [[Semantic Search]] hoặc các thuật toán như [[Thuật toán — BM25]].
@@ -95,8 +100,8 @@ Mặc dù [[Retrieval Augmented Generation|RAG]] là một kỹ thuật mạnh m
 *   Tăng cường khả năng giải thích (explainability) bằng cách chỉ ra nguồn thông tin.
 
 **Hạn chế và các biến thể nâng cao:**
-[[Retrieval Augmented Generation|RAG truyền thống]] thường gặp khó khăn với các câu hỏi phức tạp, đặc biệt là [[Multi-hop Question Answering (QA)|câu hỏi đa bước]] hoặc [[Global Queries]] (câu hỏi vĩ mô) cần liên kết nhiều thực thể cách xa nhau. Để khắc phục những hạn chế này, nhiều biến thể RAG tiên tiến đã ra đời:
-*   **[[GraphRAG]]**: Kết hợp [[Đồ thị tri thức (Knowledge Graphs)]] để hiểu sâu hơn về mối quan hệ giữa các thực thể, giúp xử lý các câu hỏi phức tạp và tổng hợp thông tin ở cấp độ vĩ mô.
+RAG truyền thống thường gặp khó khăn với các câu hỏi phức tạp, đặc biệt là [[Multi-hop Question Answering (QA)|câu hỏi đa bước]] hoặc [[Global Queries]] (câu hỏi vĩ mô) cần liên kết nhiều thực thể cách xa nhau. Để khắc phục những hạn chế này, nhiều biến thể RAG tiên tiến đã ra đời:
+*   **[[GraphRAG]]**: Kết hợp [[Knowledge Graph|Đồ thị tri thức]] (Knowledge Graphs) để hiểu sâu hơn về mối quan hệ giữa các thực thể, giúp xử lý các câu hỏi phức tạp và tổng hợp thông tin ở cấp độ vĩ mô.
 *   **[[Agentic RAG]]**: Sử dụng [[AI Agent]] để lập kế hoạch truy xuất và tạo sinh thông tin một cách thông minh hơn.
 *   **[[Corrective RAG]]**: Tích hợp cơ chế tự sửa lỗi hoặc xác minh thông tin.
 *   **[[Self-RAG]]**: Mô hình tự đánh giá và cải thiện quá trình truy xuất và tạo sinh.
@@ -105,7 +110,7 @@ Mặc dù [[Retrieval Augmented Generation|RAG]] là một kỹ thuật mạnh m
 **Các công nghệ liên quan:**
 *   [[Prompt engineering]]
 *   [[Vector Database]]
-*   [[Reranker (Cross-Encoder)]]
+*   [[Thuật toán — Reranker (Cross-Encoder)|Reranker]] ([[Thuật toán — Reranker (Cross-Encoder)|Cross-Encoder]])
 *   [[Query Decomposition (RAG)]]
 *   [[Context Bottleneck]] (RAG giúp giảm bớt nhưng vẫn có thể gặp phải)
 
@@ -113,11 +118,11 @@ RAG là một trong những kỹ thuật cốt lõi để xây dựng các ứng
 
 ## Cập nhật [2026-07-24]
 
-[[Retrieval Augmented Generation]] (RAG) là một kỹ thuật trong [[Large Language Model]] (LLM) nhằm cải thiện độ chính xác và giảm [[Hallucination (LLM)]] bằng cách cho phép mô hình truy xuất thông tin từ một cơ sở tri thức bên ngoài trước khi tạo ra câu trả lời. Thay vì chỉ dựa vào tri thức đã được mã hóa trong quá trình huấn luyện, LLM có thể "tra cứu" thông tin theo thời gian thực.
+Retrieval Augmented Generation (RAG) là một kỹ thuật trong [[Large Language Model]] (LLM) nhằm cải thiện độ chính xác và giảm [[Hallucination (LLM)]] bằng cách cho phép mô hình truy xuất thông tin từ một [[Knowledge base|cơ sở tri thức]] bên ngoài trước khi tạo ra câu trả lời. Thay vì chỉ dựa vào tri thức đã được mã hóa trong quá trình huấn luyện, LLM có thể "tra cứu" thông tin theo thời gian thực.
 
 **Nguyên lý hoạt động cơ bản:**
 1.  **Truy vấn (Query):** Người dùng đưa ra một truy vấn.
-2.  **Truy xuất (Retrieval):** Một bộ truy xuất (retriever) tìm kiếm các tài liệu hoặc đoạn văn (chunks) liên quan nhất từ một cơ sở tri thức (knowledge base) bên ngoài (ví dụ: [[Vector Database]], [[Knowledge Graph]], hoặc các tài liệu văn bản thông thường). Quá trình này thường sử dụng [[Semantic Search]] hoặc các thuật toán như [[Thuật toán — BM25]].
+2.  **Truy xuất (Retrieval):** Một bộ truy xuất (retriever) tìm kiếm các tài liệu hoặc đoạn văn (chunks) liên quan nhất từ một [[Knowledge base|cơ sở tri thức]] ([[Knowledge base]]) bên ngoài (ví dụ: [[Vector Database]], [[Knowledge Graph]], hoặc các tài liệu văn bản thông thường). Quá trình này thường sử dụng [[Semantic Search]] hoặc các thuật toán như [[Thuật toán — BM25]].
 3.  **Tạo sinh (Generation):** Các tài liệu được truy xuất, cùng với truy vấn ban đầu, được đưa vào LLM. LLM sau đó sử dụng thông tin này để tạo ra câu trả lời.
 
 **Lợi ích chính:**
@@ -130,3 +135,7 @@ RAG là một trong những kỹ thuật cốt lõi để xây dựng các ứng
 RAG đã phát triển qua nhiều thế hệ, từ [[Naive RAG]] đơn giản đến [[Advanced RAG]] với các kỹ thuật tối ưu hóa truy xuất, và đỉnh cao là [[Modular RAG]] với kiến trúc linh hoạt. Các biến thể chuyên biệt như [[Self-RAG]], [[FLARE]], [[Corrective RAG]], [[GraphRAG]], [[Agentic RAG]], và [[Multimodal RAG]] tiếp tục mở rộng khả năng và ứng dụng của RAG.
 
 RAG là một trong những kỹ thuật quan trọng nhất để đưa [[Large Language Model]] vào các ứng dụng thực tế, đặc biệt là trong [[Enterprise AI]] và các hệ thống [[Personal Knowledge Management]].
+
+## Cập nhật [2026-07-24]
+
+Nguồn Wikipedia bổ sung: RAG (Lewis et al., 2020, Facebook AI Research) kết hợp parametric memory (pre-trained LLM) với non-parametric memory (external knowledge retrieval). Pipeline chuẩn: query → retriever (dense/sparse) → retrieved documents → generator (LLM) → answer. Giải quyết vấn đề hallucination và knowledge cutoff.

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Bài toán chi phí
-- hiệu quả thực tế của AI doanh nghiệp
+aliases: []
 source_count: 2
 status: draft
 tags:

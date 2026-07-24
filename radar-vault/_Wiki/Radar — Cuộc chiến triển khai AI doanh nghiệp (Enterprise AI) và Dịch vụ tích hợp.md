@@ -1,6 +1,5 @@
 ---
-aliases:
-- Dịch vụ tích hợp
+aliases: []
 source_count: 5
 status: draft
 tags:

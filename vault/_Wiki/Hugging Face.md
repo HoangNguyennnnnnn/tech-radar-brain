@@ -8,7 +8,7 @@ tags:
 - type/concept
 - auto-concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Hugging Face
@@ -19,3 +19,7 @@ Hugging Face là một công ty AI của Mỹ nổi tiếng với nền tảng m
 -   **Thư viện Transformers:** Là thư viện Python phổ biến nhất để làm việc với các mô hình [[Transformer (deep learning)|Transformer]], bao gồm các mô hình của OpenAI, Google, Meta, v.v., giúp đơn giản hóa việc triển khai các kiến trúc phức tạp.
 -   **Cộng đồng lớn:** Cho phép các nhà nghiên cứu và nhà phát triển chia sẻ công việc của họ, tạo ra một hệ sinh thái AI sôi động và hợp tác.
 -   **Liên hệ tin tức:** Gần đây, Hugging Face được nhắc đến trong bối cảnh một [[AI Agent]] tự trị có khả năng tấn công hạ tầng của họ, cho thấy tầm quan trọng và những thách thức bảo mật mà một nền tảng trung tâm như Hugging Face phải đối mặt trong kỷ nguyên AI.
+
+## Liên quan
+- [[AI Hermes (Nous Research)]]
+- [[OpenHermes (Dataset)]]

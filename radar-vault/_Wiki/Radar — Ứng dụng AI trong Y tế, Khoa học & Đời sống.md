@@ -1,6 +1,5 @@
 ---
-aliases:
-- Ứng dụng AI trong Y tế
+aliases: []
 source_count: 6
 status: draft
 tags:

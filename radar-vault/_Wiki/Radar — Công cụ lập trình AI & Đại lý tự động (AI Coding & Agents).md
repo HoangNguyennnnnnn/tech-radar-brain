@@ -1,7 +1,5 @@
 ---
-aliases:
-- Công cụ lập trình AI
-- Đại lý tự động (AI Coding
+aliases: []
 source_count: 7
 status: draft
 tags:

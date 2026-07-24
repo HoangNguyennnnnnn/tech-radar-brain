@@ -1,6 +1,5 @@
 ---
-aliases:
-- Khai thác Dữ liệu trong Kỷ nguyên AI
+aliases: []
 source_count: 2
 status: draft
 tags:

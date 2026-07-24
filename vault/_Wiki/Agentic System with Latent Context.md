@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Agentic System with Latent Context
 
-[[Agentic System with Latent Context]] là một ứng dụng của [[Latent Context Language Models (LCLMs)]] trong đó một [[AI Agent]] sử dụng các ngữ cảnh dài đã được nén.
+Agentic System with Latent Context là một ứng dụng của [[Latent Context Language Models (LCLMs)]] trong đó một [[AI Agent]] sử dụng các ngữ cảnh dài đã được nén.
 
 **Cơ chế hoạt động:**
 Trong hệ thống này, [[AI Agent]] có khả năng "lướt qua" một ngữ cảnh dài đã nén (được biểu diễn bởi các [[latent token]]) và sau đó mở rộng một cách thích ứng các phân đoạn liên quan theo yêu cầu. Điều này cho phép agent xử lý hiệu quả các tác vụ dài hạn (long-horizon tasks) mà không bị quá tải bởi độ dài ngữ cảnh thô.
@@ -23,6 +23,10 @@ Trong hệ thống này, [[AI Agent]] có khả năng "lướt qua" một ngữ 
 Hệ thống này tận dụng khả năng nén chất lượng cao và bảo toàn hiệu suất của LCLMs để mở rộng khả năng của [[AI Agent]] trong việc tương tác với và lý luận trên các ngữ cảnh phức tạp và rộng lớn.
 
 ## Liên quan
+- [[Prompt engineering]]
+- [[AutoGPT]]
+- [[A-MEM (Agentic Memory)]]
+- [[Hermes Agent]]
 - [[Agentic RAG]]
 - [[LangChain]]
 - [[Retrieval Augmented Generation]]

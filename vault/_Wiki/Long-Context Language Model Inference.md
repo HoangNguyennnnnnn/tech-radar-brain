@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Long-Context Language Model Inference
 
-[[Long-Context Language Model Inference]] là quá trình chạy các [[Large Language Model]] với các ngữ cảnh đầu vào rất dài. Khả năng này rất quan trọng để thực hiện các tác vụ như phân tích tài liệu dài, tham gia vào các cuộc hội thoại nhiều lượt, và thực hiện các tác vụ long-horizon agents.
+Long-Context Language Model Inference là quá trình chạy các [[Large Language Model]] với các ngữ cảnh đầu vào rất dài. Khả năng này rất quan trọng để thực hiện các tác vụ như phân tích tài liệu dài, tham gia vào các cuộc hội thoại nhiều lượt, và thực hiện các tác vụ long-horizon agents.
 
 **Thách thức:**
 *   **Nút thắt cổ chai bộ nhớ:** Đây là thách thức chính, do [[KV Cache]] tăng kích thước theo độ dài ngữ cảnh, dẫn đến hạn chế về bộ nhớ và độ trễ.
@@ -26,6 +26,11 @@ updated: '2026-07-24'
 Các giải pháp này nhằm mục đích cải thiện hiệu quả và khả năng của [[Large Language Model]]s trong việc xử lý các ngữ cảnh dài, vượt qua các hạn chế của [[Full-context KV cache inference]].
 
 ## Liên quan
+- [[Prompt engineering]]
+- [[LLM Wiki Pattern by Andrej Karpathy]]
+- [[Amortized Compression]]
+- [[A-MEM (Agentic Memory)]]
+- [[Mem0]]
 - [[Retrieval Augmented Generation]]
 - [[Prompt Bloat]]
 - [[Frontier LLMs]]

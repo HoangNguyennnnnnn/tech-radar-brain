@@ -1,7 +1,5 @@
 ---
-aliases:
-- Robot nhân hình
-- làn sóng đổ vốn từ thị trường tài chính
+aliases: []
 source_count: 1
 status: draft
 tags:

@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Nén soft-token
 
-[[Nén soft-token]] là một danh mục các phương pháp [[Nén ngữ cảnh end-to-end]] trong đó các token đầu vào thô được mã hóa thành một chuỗi nhúng liên tục ngắn hơn (thường được gọi là "soft token" hoặc [[latent token]]). Chuỗi nhúng này sau đó được cung cấp cho bộ giải mã [[Large Language Model]] thay cho ngữ cảnh gốc.
+Nén soft-token là một danh mục các phương pháp [[Nén ngữ cảnh end-to-end]] trong đó các token đầu vào thô được mã hóa thành một chuỗi nhúng liên tục ngắn hơn (thường được gọi là "soft token" hoặc [[latent token]]). Chuỗi nhúng này sau đó được cung cấp cho bộ giải mã [[Large Language Model]] thay cho ngữ cảnh gốc.
 
 **Cơ chế hoạt động:**
 Các phương pháp này thường sử dụng kiến trúc [[encoder-decoder compressor]]. Encoder xử lý chuỗi đầu vào dài, và một [[Pooling method (LCLM)]] tổng hợp thông tin thành các nhúng tiềm ẩn (latent [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]). Các nhúng này sau đó được truyền đến bộ giải mã.

@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # KV Cache Optimization
 
-[[KV Cache Optimization]] là tập hợp các kỹ thuật và phương pháp nhằm cải thiện hiệu suất, hiệu quả bộ nhớ và tốc độ của [[KV Cache]] trong quá trình suy luận của [[Large Language Model]], đặc biệt là với các ngữ cảnh dài.
+KV Cache Optimization là tập hợp các kỹ thuật và phương pháp nhằm cải thiện hiệu suất, hiệu quả bộ nhớ và tốc độ của [[KV Cache]] trong quá trình suy luận của [[Large Language Model]], đặc biệt là với các ngữ cảnh dài.
 
 **Tầm quan trọng:**
 Quản lý [[KV Cache]] hiệu quả là rất quan trọng để triển khai các hệ thống như [[Full-context KV cache inference]] một cách thực tế và có thể mở rộng, vì [[KV Cache]] có thể tiêu tốn một lượng lớn bộ nhớ, đặc biệt với các mô hình lớn và ngữ cảnh dài.
@@ -25,6 +25,7 @@ Quản lý [[KV Cache]] hiệu quả là rất quan trọng để triển khai c
 **Liên quan:** [[KV Cache]], [[Large Language Model]], [[Full-context KV cache inference]], [[KV Cache Sharing and Disaggregation]], [[LLM Serving]], [[Transformer (deep learning)]].
 
 ## Liên quan
+- [[Memcached]]
 - [[Embedding Cache]]
 - [[SGLang]]
 - [[vLLM]]

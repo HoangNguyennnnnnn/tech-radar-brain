@@ -1,6 +1,5 @@
 ---
-aliases:
-- AI trong quản lý đô thị
+aliases: []
 source_count: 9
 status: draft
 tags:

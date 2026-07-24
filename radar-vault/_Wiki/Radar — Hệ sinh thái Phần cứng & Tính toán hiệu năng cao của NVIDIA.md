@@ -4,7 +4,6 @@ aliases:
 - Isaac GR00T
 - GB200 NVL72
 - NVSHMEM
-- Nemotron 3 Ultra
 source_count: 5
 status: draft
 tags:
@@ -26,7 +25,7 @@ updated: '2026-07-24'
 - Khung phát triển `NVIDIA Isaac GR00T` hỗ trợ xây dựng các chính sách cho robot dạng người (humanoid robot) từ đầu đến cuối (end-to-end).
 - Công cụ truy vấn SQL phân tán `Presto` được tăng tốc bằng GPU trên hệ thống NVIDIA GB200 NVL72 mang lại độ trễ cực thấp cho các tác vụ phân tích.
 - Sử dụng `NVIDIA NVSHMEM` giúp loại bỏ CPU khỏi đường truyền thông tin quan trọng trong mô phỏng động lực học phân tử quy mô lớn (GROMACS).
-- Tối ưu hóa hiệu năng [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] bằng cách tạo hồ sơ LangChain Deep Agents Harness cho mô hình `NVIDIA Nemotron 3 Ultra`.
+- Tối ưu hóa hiệu năng hệ thống agent bằng cách tạo hồ sơ LangChain Deep Agents Harness cho mô hình `NVIDIA Nemotron 3 Ultra`.
 
 ## Chi tiết
 

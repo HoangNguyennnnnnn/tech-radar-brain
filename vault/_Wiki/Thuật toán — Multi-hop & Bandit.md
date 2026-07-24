@@ -92,7 +92,7 @@ trả `steps`/`strategy`). Trước đây chỉ có ở CLI `sb wiki ask --multi
 
 - **Multi-armed bandit / UCB1** — Auer, Cesa-Bianchi, Fischer, *"Finite-time Analysis of the Multiarmed Bandit
   Problem"* (2002): nền của công thức UCB (khai thác ↔ khám phá).
-- **PageRank/relevance** cho `rel` xem [[Thuật toán — Graph Boost (PPR)]].
+- **[[PageRank]]/relevance** cho `rel` xem [[Thuật toán — Graph Boost (PPR)]].
 - **Paper THẬT (đã ingest):** `arXiv 2510.18633` = *"Query Decomposition for RAG: Balancing Exploration-Exploitation"*
   (bandit frontier) và `2605.25480` = *"Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]"*
   (compositional multi-hop) — **cả hai CÓ THẬT trên arXiv**, đã tải về `00_Inbox` và ingest. Trang bám **mã nguồn

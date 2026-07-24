@@ -25,6 +25,8 @@ updated: '2026-07-24'
 - Hiệu quả ngay cả khi không có dữ liệu thực (có thể kết hợp với [[Synthetic Data]]).
 
 ## Liên quan
+- [[Transformer (deep learning)]]
+- [[Non-neural network artificial intelligence]]
 - [[Large Language Model]]
 - [[Applications of Network-free AI]]
 - [[Network-free AI]]

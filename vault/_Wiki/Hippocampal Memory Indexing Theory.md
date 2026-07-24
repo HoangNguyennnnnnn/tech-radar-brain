@@ -11,7 +11,7 @@ updated: '2026-07-23'
 
 # Hippocampal Memory Indexing Theory
 
-[[Hippocampal Memory Indexing Theory]] là một lý thuyết đã được thiết lập về [[Long-Term Memory (AI)|bộ nhớ dài hạn]] ở người, được Teyler và Discenna đề xuất [75]. Lý thuyết này mô tả các thành phần và mạch điện liên quan đến bộ nhớ dài hạn của con người, tập trung vào hai mục tiêu chính: [[Pattern Separation (Memory)]] và [[Pattern Completion (Memory)]].
+Hippocampal Memory Indexing Theory là một lý thuyết đã được thiết lập về [[Long-Term Memory (AI)|bộ nhớ dài hạn]] ở người, được Teyler và Discenna đề xuất [75]. Lý thuyết này mô tả các thành phần và mạch điện liên quan đến bộ nhớ dài hạn của con người, tập trung vào hai mục tiêu chính: [[Pattern Separation (Memory)]] và [[Pattern Completion (Memory)]].
 
 **Các thành phần chính:**
 1.  **Neocortex**: Xử lý và lưu trữ các biểu diễn bộ nhớ thực tế từ các kích thích cảm nhận.

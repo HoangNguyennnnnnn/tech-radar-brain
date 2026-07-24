@@ -1,7 +1,5 @@
 ---
-aliases:
-- Sự trỗi dậy của Tác nhân AI (AI Agents)
-- Đánh giá Hiệu năng
+aliases: []
 source_count: 10
 status: draft
 tags:
@@ -22,7 +20,7 @@ updated: '2026-07-10'
 - Google ra mắt Gemini Spark (beta) trên macOS cho người dùng đăng ký gói Google AI Ultra tại Mỹ, hỗ trợ kết nối Google Tasks, Keep và quản lý tệp tin cục bộ.
 - Giới thiệu PPT-Eval, bộ benchmark gồm 120 tác vụ PowerPoint trên 12 tệp tin; mô hình mạnh nhất Claude-4.5-Opus chỉ đạt tỷ lệ thành công 45%.
 - Hệ thống HASTE tổ chức kiến thức đa tác nhân theo 3 tầng giúp đạt tỷ lệ giành huy chương 77,3% trên MLE-Bench Lite và giảm 52% số lần lặp tinh chỉnh.
-- Khung quản trị AgentBound cung cấp khả năng giám sát hành vi có thể xác thực (verifiable) cho các [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)|tác nhân AI tự trị]] thông qua chữ ký số và hợp đồng hành vi.
+- Khung quản trị AgentBound cung cấp khả năng giám sát hành vi có thể xác thực (verifiable) cho các tác nhân AI tự trị thông qua chữ ký số và hợp đồng hành vi.
 - Nghiên cứu ReGRPO tối ưu hóa chính sách sửa lỗi dựa trên phản hồi (reflection) cho các tác nhân sử dụng công cụ hình ảnh-ngôn ngữ (VLMs).
 - Embodied CAD giới thiệu tác nhân LLM liên kết với bộ giải hình học (solver-grounded) để dựng hình lắp ráp cơ khí chính xác theo chuẩn công nghiệp.
 

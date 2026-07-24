@@ -3,9 +3,10 @@ aliases:
 - Cosine
 - Độ tương đồng cosine
 - cosine similarity
-source_count: 1
+source_count: 2
 sources:
 - '[[Cosine_similarity|Wikipedia: Cosine similarity]]'
+- 00_Inbox\Cosine_similarity.md
 status: evergreen
 summary: Đo độ giống nhau giữa hai vector bằng cosin của góc (tích vô hướng / tích
   độ dài), chỉ phụ thuộc hướng, giá trị [−1, 1]; lõi mọi so-nghĩa trong dự án.
@@ -13,7 +14,7 @@ tags:
 - type/concept
 - domain/ml
 type: concept
-updated: 2026-07-23
+updated: '2026-07-24'
 ---
 
 # Cosine similarity
@@ -73,7 +74,13 @@ theo cosine hay theo khoảng cách là **tương đương** (chỉ khác thang)
 - Đo **hướng tổng thể**, có thể bỏ qua khác biệt tinh vi mà [[Thuật toán — Reranker (Cross-Encoder)|cross-encoder]] bắt được → xem [[Thuật toán — Reranker (Cross-Encoder)]].
 
 ## Nguồn
-- [[Cosine_similarity|Wikipedia: Cosine similarity]]
+- Wikipedia: Cosine similarity
 
 ## Liên quan
+- [[Embedding Cache]]
+- [[Approximate Nearest Neighbor]]
 - [[Vector Database]] · [[Semantic Search]] · [[Thuật toán — Hybrid Search]] · [[Transformer (deep learning)]]
+
+## Cập nhật [2026-07-24]
+
+Nguồn Wikipedia bổ sung: Cosine similarity đo độ giống nhau giữa hai vector bằng cosin góc giữa chúng: cos(θ) = (A·B)/(||A|| × ||B||). Giá trị [-1, 1], thường [0, 1] cho TF-IDF. Không phụ thuộc độ dài vector (chỉ hướng). Ứng dụng: text similarity, document clustering, recommendation systems, embedding similarity trong RAG.

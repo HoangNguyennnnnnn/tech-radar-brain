@@ -1,8 +1,5 @@
 ---
-aliases:
-- Kỹ thuật Huấn luyện
-- Chưng cất
-- Tối ưu hóa Mô hình Lớn
+aliases: []
 source_count: 21
 status: draft
 tags:

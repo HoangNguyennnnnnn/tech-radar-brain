@@ -28,6 +28,7 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 - Paper gốc: <https://alphaxiv.org/abs/2501.09136>
 
 ## Liên quan
+- [[Knowledge Graph]]
 - [[Microsoft GraphRAG]]
 - [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
 - [[Query Decomposition (RAG)]]
@@ -42,7 +43,7 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 
 ## Cập nhật [2026-07-24]
 
-[[Corrective RAG]] (CRAG) là một biến thể của [[Retrieval Augmented Generation]] (RAG) tập trung vào việc đánh giá chất lượng của các tài liệu được truy xuất và điều chỉnh chiến lược truy xuất dựa trên đánh giá đó.
+Corrective RAG (CRAG) là một biến thể của [[Retrieval Augmented Generation]] (RAG) tập trung vào việc đánh giá chất lượng của các tài liệu được truy xuất và điều chỉnh chiến lược truy xuất dựa trên đánh giá đó.
 
 **Mục tiêu:**
 *   **Đánh giá chất lượng truy xuất:** Tự động đánh giá mức độ hữu ích và liên quan của các đoạn văn (chunks) được truy xuất.
@@ -50,7 +51,7 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 *   **Cải thiện độ tin cậy:** Đảm bảo rằng [[Large Language Model]] (LLM) chỉ sử dụng thông tin chất lượng cao để tạo sinh câu trả lời.
 
 **Cách thức hoạt động:**
-[[Corrective RAG]] hoạt động theo một quy trình có điều kiện sau khi truy xuất ban đầu:
+Corrective RAG hoạt động theo một quy trình có điều kiện sau khi truy xuất ban đầu:
 1.  **Truy xuất ban đầu:** Hệ thống thực hiện truy xuất các đoạn văn liên quan đến truy vấn.
 2.  **Đánh giá chất lượng:** Một module đánh giá sẽ gán một "score" (điểm số) cho chất lượng của các đoạn văn được truy xuất. Điểm số này có thể dựa trên độ liên quan, độ tin cậy, hoặc tính đầy đủ của thông tin.
 3.  **Điều chỉnh chiến lược dựa trên điểm số:**
@@ -63,4 +64,4 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 *   **Giảm Hallucination:** Bằng cách loại bỏ hoặc bổ sung thông tin kém chất lượng, CRAG giúp giảm [[Hallucination (LLM)]].
 *   **Tăng cường độ tin cậy:** Đảm bảo rằng LLM luôn có được thông tin tốt nhất có thể.
 
-[[Corrective RAG]] là một ví dụ về [[Modular RAG]] với mẫu luồng [[Modular RAG Flow Patterns#Conditional (Có điều kiện)]], nơi luồng thực thi phụ thuộc vào kết quả đánh giá chất lượng.
+Corrective RAG là một ví dụ về [[Modular RAG]] với mẫu luồng [[Modular RAG Flow Patterns#Conditional (Có điều kiện)]], nơi luồng thực thi phụ thuộc vào kết quả đánh giá chất lượng.

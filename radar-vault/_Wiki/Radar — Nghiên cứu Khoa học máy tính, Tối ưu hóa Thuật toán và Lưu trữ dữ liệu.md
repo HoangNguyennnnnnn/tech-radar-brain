@@ -1,8 +1,5 @@
 ---
-aliases:
-- Nghiên cứu Khoa học máy tính
-- Tối ưu hóa Thuật toán
-- Lưu trữ dữ liệu
+aliases: []
 source_count: 15
 status: draft
 tags:

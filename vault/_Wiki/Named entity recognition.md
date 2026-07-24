@@ -2,9 +2,10 @@
 aliases:
 - NER
 - Nhận dạng thực thể
-source_count: 1
+source_count: 2
 sources:
 - '[[Named_entity_recognition|Wikipedia: Named-entity recognition]]'
+- 00_Inbox\Named_entity_recognition.md
 status: review
 summary: 'Subtask của information extraction: định vị + phân loại thực thể (người/tổ
   chức/địa điểm...) trong văn bản.'
@@ -27,9 +28,16 @@ Là **bước trích xuất node** khi dựng [[Knowledge Graph]] / [[GraphRAG]]
 Thực thể thường được gắn vào khung [[Ontology (information science)|ontology]] để nhất quán.
 
 ## Nguồn
-- [[Named_entity_recognition|Wikipedia: Named-entity recognition]]
+- Wikipedia: Named-entity recognition
 
 ## Liên quan
+- [[LLMLingua]]
+- [[Community Detection (GraphRAG)]]
+- [[Knowledge Integration (AI)]]
 - [[Retrieval Augmented Generation]]
 - [[Entity-Relation Extraction]]
 - [[Open Information Extraction (OpenIE)]]
+
+## Cập nhật [2026-07-24]
+
+Nguồn Wikipedia bổ sung: Named-entity recognition (NER) là subtask của information extraction, nhận diện và phân loại named entities trong văn bản thành các category: person, organization, location, time, quantity... Phương pháp: rule-based, CRF, BiLSTM-CRF, Transformer-based (BERT NER). Đánh giá: F1-score trên CoNLL-2003.

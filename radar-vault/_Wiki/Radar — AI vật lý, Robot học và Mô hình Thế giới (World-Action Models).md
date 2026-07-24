@@ -1,8 +1,5 @@
 ---
-aliases:
-- AI vật lý
-- Robot học
-- Mô hình Thế giới (World-Action Models)
+aliases: []
 source_count: 7
 status: draft
 tags:

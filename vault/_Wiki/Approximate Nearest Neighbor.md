@@ -1,0 +1,21 @@
+---
+source_count: 1
+sources:
+- '[[Vector_database|Vector database]]'
+status: draft
+tags:
+- type/concept
+type: concept
+updated: '2026-07-24'
+---
+
+# Approximate Nearest Neighbor
+
+Approximate Nearest Neighbor (ANN) là một loại thuật toán được sử dụng để tìm kiếm các điểm dữ liệu gần nhất với một điểm truy vấn trong không gian đa chiều. Thay vì đảm bảo tìm thấy điểm gần nhất *chính xác*, các thuật toán ANN tìm kiếm một điểm *gần đúng* để tăng tốc độ và hiệu quả tính toán, đặc biệt với các tập dữ liệu lớn.
+
+Các thuật toán ANN là thành phần cốt lõi được các [[Vector Database]] triển khai để thực hiện [[Similarity Search]] và [[Semantic Search]], cho phép truy xuất các bản ghi có ngữ nghĩa tương tự một cách nhanh chóng.
+
+[[Vector Database]]
+
+## Liên quan
+- [[Cosine similarity]]

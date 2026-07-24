@@ -1,6 +1,5 @@
 ---
-aliases:
-- các tiến bộ kỹ thuật trong công nghệ AI
+aliases: []
 source_count: 15
 status: draft
 tags:

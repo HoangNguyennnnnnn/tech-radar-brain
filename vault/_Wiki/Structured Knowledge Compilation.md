@@ -12,7 +12,7 @@ updated: '2026-07-24'
 
 # Structured Knowledge Compilation
 
-[[Structured Knowledge Compilation]] là một phương pháp tổ chức tài liệu thành các biểu diễn trung gian phong phú hơn (richer intermediate representations) trước khi truy xuất hoặc tạo sinh bởi [[Large Language Model]]. Mục tiêu là tạo ra một cấu trúc tri thức có tổ chức, dễ truy cập và hiệu quả hơn.
+Structured Knowledge Compilation là một phương pháp tổ chức tài liệu thành các biểu diễn trung gian phong phú hơn (richer intermediate representations) trước khi truy xuất hoặc tạo sinh bởi [[Large Language Model]]. Mục tiêu là tạo ra một cấu trúc tri thức có tổ chức, dễ truy cập và hiệu quả hơn.
 
 **Các phương pháp tiêu biểu:**
 *   **RAPTOR (Sarthi et al. [2024]):** Đệ quy nhóm (recursively clusters) và tóm tắt các đoạn tài liệu thành một cấu trúc cây, cho phép truy xuất thông tin ở nhiều cấp độ trừu tượng khác nhau.
@@ -20,13 +20,15 @@ updated: '2026-07-24'
 *   **Tóm tắt phân cấp cổ điển (Classical hierarchical summarization) (Chang et al. [2023]):** Xây dựng các bản tóm tắt từ dưới lên (bottom-up) với độ chi tiết tăng dần.
 
 **Điểm khác biệt của WiCER:**
-Các phương pháp [[Structured Knowledge Compilation]] truyền thống thường tạo ra các biên dịch tĩnh (static compilations); một khi cấu trúc (cây, đồ thị, hệ thống phân cấp tóm tắt) được xây dựng, nó sẽ cố định. [[WiCER]] khác biệt ở hai khía cạnh chính:
+Các phương pháp Structured Knowledge Compilation truyền thống thường tạo ra các biên dịch tĩnh (static compilations); một khi cấu trúc (cây, đồ thị, hệ thống phân cấp tóm tắt) được xây dựng, nó sẽ cố định. [[WiCER]] khác biệt ở hai khía cạnh chính:
 1.  **Mục tiêu tạo phẩm:** [[WiCER]] nhắm mục tiêu đến một tạo phẩm wiki phẳng (flat wiki artifact) được tối ưu hóa đặc biệt cho việc phục vụ [[KV Cache]], thay vì một chỉ mục truy xuất.
 2.  **Cơ chế phản hồi lặp lại:** [[WiCER]] đóng vòng lặp bằng cách đánh giá tạo phẩm đã biên dịch dựa trên các thăm dò chẩn đoán (diagnostic probes) và tinh chỉnh nó một cách lặp lại thông qua [[Fact Pinning]]. Đây là một cơ chế phản hồi vắng mặt trong hầu hết các quy trình biên dịch tĩnh.
 
 **Liên quan:** [[WiCER]], [[GraphRAG]], [[Knowledge Graph]], [[KV Cache]], [[Large Language Model]], [[Retrieval Augmented Generation]].
 
 ## Liên quan
+- [[Community structure]]
+- [[Synthetic Data & Fine-tuning (Knowledge Bases)]]
 - [[Context Reconstruction Task]]
 - [[Latent Context Compilation]]
 - [[Cache-Augmented Generation (CAG)]]
@@ -43,7 +45,7 @@ Các phương pháp [[Structured Knowledge Compilation]] truyền thống thư�
 
 ## Cập nhật [2026-07-23]
 
-[[Streaming Knowledge Compilation]] là một khuôn khổ được định nghĩa để giải quyết vấn đề các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] truyền thống giả định một corpus tĩnh, điều này không đúng trong các miền thông tin thay đổi liên tục. Mục tiêu là duy trì một wiki đã được biên dịch (compiled wiki) với ngân sách token cố định, đối mặt với các truy vấn trong tương lai không biết trước, nhằm giảm thiểu "cumulative regret" (tổn thất tích lũy) so với một oracle có khả năng nhìn trước hoàn hảo.
+Streaming Knowledge Compilation là một khuôn khổ được định nghĩa để giải quyết vấn đề các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] truyền thống giả định một corpus tĩnh, điều này không đúng trong các miền thông tin thay đổi liên tục. Mục tiêu là duy trì một wiki đã được biên dịch (compiled wiki) với ngân sách token cố định, đối mặt với các truy vấn trong tương lai không biết trước, nhằm giảm thiểu "cumulative regret" (tổn thất tích lũy) so với một oracle có khả năng nhìn trước hoàn hảo.
 
 **Vấn đề:**
 Các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] biên dịch tri thức vào các [[KV Cache]] được điền trước để suy luận hiệu quả, nhưng chúng giả định một corpus tĩnh. Giả định này thất bại khi thông tin cơ bản liên tục phát triển, dẫn đến wiki bị lỗi thời trước khi được truy vấn. Thách thức không chỉ là cập nhật mà còn là quyết định tài liệu nào trong số hàng trăm tài liệu hàng ngày cần được tích hợp trong một ngân sách token cố định.
@@ -59,7 +61,7 @@ Khái niệm cốt lõi là sử dụng một [[Materiality Signal (ϕt)]] để
 *   **Minimizing Cumulative Regret:** Mục tiêu tối ưu hóa so với một oracle có khả năng nhìn trước hoàn hảo.
 
 **Thuật toán liên quan:**
-[[Online WiCER]] là một thuật toán cụ thể triển khai khuôn khổ [[Streaming Knowledge Compilation]].
+[[Online WiCER]] là một thuật toán cụ thể triển khai khuôn khổ Streaming Knowledge Compilation.
 
 **Ứng dụng:**
 Khuôn khổ này đã được minh họa trong hai lĩnh vực:
@@ -69,4 +71,4 @@ Khuôn khổ này đã được minh họa trong hai lĩnh vực:
 **Đánh giá:**
 [[Regret Analysis (Online WiCER)]] được xác định là thước đo đánh giá đáng tin cậy cho các hệ thống tri thức đã biên dịch, đặc biệt khi [[LLM-as-judge confound]] xuất hiện với các sự kiện sau huấn luyện.
 
-[[Streaming Knowledge Compilation]] mở rộng [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] sang môi trường dữ liệu streaming, cung cấp một giải pháp mạnh mẽ cho việc quản lý tri thức trong các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] động.
+Streaming Knowledge Compilation mở rộng [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] sang môi trường dữ liệu streaming, cung cấp một giải pháp mạnh mẽ cho việc quản lý tri thức trong các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] động.

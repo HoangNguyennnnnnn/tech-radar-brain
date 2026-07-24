@@ -11,9 +11,9 @@ updated: '2026-07-24'
 
 # NetworkX
 
-[[NetworkX]] là một thư viện Python mạnh mẽ được sử dụng để tạo, thao tác và nghiên cứu cấu trúc, động lực và chức năng của các mạng lưới phức tạp. Nó cung cấp các công cụ để làm việc với các đồ thị và mạng lưới, bao gồm cả việc tạo ra các [[Thực thể (Nodes)]] và [[Mối quan hệ (Edges)]].
+NetworkX là một thư viện Python mạnh mẽ được sử dụng để tạo, thao tác và nghiên cứu cấu trúc, động lực và chức năng của các mạng lưới phức tạp. Nó cung cấp các công cụ để làm việc với các đồ thị và mạng lưới, bao gồm cả việc tạo ra các Thực thể (Nodes) và Mối quan hệ (Edges).
 
-Trong kiến trúc [[GraphRAG]], [[NetworkX]] có thể được sử dụng trong bước "Xây dựng [[Đồ thị tri thức (Knowledge Graphs)]]" để biểu diễn và lưu trữ cấu trúc đồ thị. Mặc dù các [[Cơ sở dữ liệu Đồ thị]] chuyên dụng như [[Neo4j]] hoặc [[FalkorDB]] thường được dùng cho các ứng dụng quy mô lớn, [[NetworkX]] là một lựa chọn linh hoạt cho việc phát triển và thử nghiệm các mô hình đồ thị.
+Trong kiến trúc [[GraphRAG]], NetworkX có thể được sử dụng trong bước "Xây dựng [[Knowledge Graph|Đồ thị tri thức]] (Knowledge Graphs)" để biểu diễn và lưu trữ cấu trúc đồ thị. Mặc dù các Cơ sở dữ liệu Đồ thị chuyên dụng như [[Neo4j]] hoặc [[FalkorDB]] thường được dùng cho các ứng dụng quy mô lớn, NetworkX là một lựa chọn linh hoạt cho việc phát triển và thử nghiệm các mô hình đồ thị.
 
 ## Liên quan
 - [[Community structure]]

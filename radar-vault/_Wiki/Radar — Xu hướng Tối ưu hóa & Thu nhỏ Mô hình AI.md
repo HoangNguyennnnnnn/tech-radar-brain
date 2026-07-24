@@ -1,7 +1,5 @@
 ---
-aliases:
-- Xu hướng Tối ưu hóa
-- Thu nhỏ Mô hình AI
+aliases: []
 source_count: 3
 status: draft
 tags:

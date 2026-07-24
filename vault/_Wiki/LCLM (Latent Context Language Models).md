@@ -11,10 +11,10 @@ updated: '2026-07-24'
 
 # LCLM (Latent Context Language Models)
 
-[[LCLM (Latent Context Language Models)]] là một họ các bộ nén (compressor) theo kiến trúc [[Encoder-decoder compressor]] được huấn luyện end-to-end ở quy mô lớn, nhằm giải quyết nút thắt cổ chai về bộ nhớ và độ trễ trong suy luận [[Large Language Model]] (LLM) với ngữ cảnh dài. LCLMs cải thiện đường Pareto frontier về hiệu suất tác vụ tổng quát, tốc độ nén và mức sử dụng bộ nhớ cao nhất.
+LCLM (Latent Context Language Models) là một họ các bộ nén (compressor) theo kiến trúc [[Encoder-decoder compressor]] được huấn luyện end-to-end ở quy mô lớn, nhằm giải quyết nút thắt cổ chai về bộ nhớ và độ trễ trong suy luận [[Large Language Model]] (LLM) với ngữ cảnh dài. LCLMs cải thiện đường Pareto frontier về hiệu suất tác vụ tổng quát, tốc độ nén và mức sử dụng bộ nhớ cao nhất.
 
 **Mục tiêu và Vấn đề giải quyết:**
-Các [[Large Language Model]] hiện đại thường gặp khó khăn khi xử lý ngữ cảnh dài do sự phát triển của [[KV Cache]], dẫn đến hạn chế về bộ nhớ và độ trễ. Các phương pháp [[Nén KV Cache]] hiện có thường làm giảm chất lượng mô hình hoặc yêu cầu thời gian và tài nguyên tính toán đáng kể, đồng thời không tương thích với các công cụ suy luận sản xuất hiện đại như [[vLLM]] hay [[SGLang]]. [[LCLM (Latent Context Language Models)]] được phát triển để khắc phục những hạn chế này.
+Các [[Large Language Model]] hiện đại thường gặp khó khăn khi xử lý ngữ cảnh dài do sự phát triển của [[KV Cache]], dẫn đến hạn chế về bộ nhớ và độ trễ. Các phương pháp [[Nén KV Cache]] hiện có thường làm giảm chất lượng mô hình hoặc yêu cầu thời gian và tài nguyên tính toán đáng kể, đồng thời không tương thích với các công cụ suy luận sản xuất hiện đại như [[vLLM]] hay [[SGLang]]. LCLM (Latent Context Language Models) được phát triển để khắc phục những hạn chế này.
 
 **Kiến trúc:**
 Một LCLM bao gồm:
@@ -34,7 +34,7 @@ Một LCLM bao gồm:
 *   **Nén song song:** Quá trình nén có thể được song song hóa.
 
 **Ứng dụng:**
-[[LCLM (Latent Context Language Models)]] đóng vai trò là xương sống hiệu quả cho các [[AI Agent]] có tầm nhìn dài (long-horizon agents), cho phép agent lướt qua một ngữ cảnh dài đã nén và mở rộng các phân đoạn liên quan theo yêu cầu, đặc biệt hữu ích cho các tác vụ "needle-in-the-haystack".
+LCLM (Latent Context Language Models) đóng vai trò là xương sống hiệu quả cho các [[AI Agent]] có tầm nhìn dài (long-horizon agents), cho phép agent lướt qua một ngữ cảnh dài đã nén và mở rộng các phân đoạn liên quan theo yêu cầu, đặc biệt hữu ích cho các tác vụ "needle-in-the-haystack".
 
 **Liên kết:**
 *   [[Nén ngữ cảnh end-to-end]]

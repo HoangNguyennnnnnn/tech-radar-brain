@@ -1,7 +1,5 @@
 ---
-aliases:
-- Ứng dụng Khoa học
-- Giao thông
+aliases: []
 source_count: 6
 status: draft
 tags:

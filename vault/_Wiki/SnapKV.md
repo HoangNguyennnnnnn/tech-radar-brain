@@ -11,14 +11,14 @@ updated: '2026-07-24'
 
 # SnapKV
 
-[[SnapKV]] là một phương pháp [[Nén KV Cache]] được biết đến, được thiết kế để giảm dấu chân bộ nhớ của [[KV Cache]].
+SnapKV là một phương pháp [[Nén KV Cache]] được biết đến, được thiết kế để giảm dấu chân bộ nhớ của [[KV Cache]].
 
 **Đặc điểm:**
-*   **Prompt-dependent:** [[SnapKV]] là một phương pháp phụ thuộc vào prompt (truy vấn), nghĩa là nó yêu cầu các cặp ngữ cảnh-prompt rõ ràng.
+*   **Prompt-dependent:** SnapKV là một phương pháp phụ thuộc vào prompt (truy vấn), nghĩa là nó yêu cầu các cặp ngữ cảnh-prompt rõ ràng.
 *   **Cache cụ thể cho truy vấn:** Kết quả là tạo ra các cache cụ thể cho từng truy vấn, điều này hạn chế khả năng tái sử dụng cache trong các cuộc hội thoại nhiều lượt.
 
 **Hạn chế so với LCLM:**
-Nghiên cứu về [[Latent Context Language Models (LCLMs)]] đã chỉ ra rằng các phương pháp phụ thuộc vào truy vấn như [[SnapKV]] có những hạn chế đáng kể về khả năng áp dụng trong các tình huống đa lượt. Ngược lại, các phương pháp [[Nén soft-token]] như LCLMs cung cấp một giải pháp tổng quát hơn, không phụ thuộc vào truy vấn và dễ dàng tích hợp hơn với các công cụ suy luận hiện đại.
+Nghiên cứu về [[Latent Context Language Models (LCLMs)]] đã chỉ ra rằng các phương pháp phụ thuộc vào truy vấn như SnapKV có những hạn chế đáng kể về khả năng áp dụng trong các tình huống đa lượt. Ngược lại, các phương pháp [[Nén soft-token]] như LCLMs cung cấp một giải pháp tổng quát hơn, không phụ thuộc vào truy vấn và dễ dàng tích hợp hơn với các công cụ suy luận hiện đại.
 
 ## Liên quan
 - [[Cartridges (KV Cache Compression)]]

@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Latent Context Language Models (LCLMs)
 
-[[Latent Context Language Models (LCLMs)]] là một họ các [[encoder-decoder compressor]] được thiết kế để thực hiện [[Nén ngữ cảnh end-to-end]] ở quy mô lớn. Mục tiêu chính của LCLM là giải quyết nút thắt cổ chai về bộ nhớ trong [[Long-Context Language Model Inference]] do sự phát triển của [[KV Cache]]. LCLMs nén các chuỗi token đầu vào dài thành một chuỗi nhúng liên tục ngắn hơn, gọi là [[latent token]], được tiêu thụ bởi bộ giải mã.
+Latent Context Language Models (LCLMs) là một họ các [[encoder-decoder compressor]] được thiết kế để thực hiện [[Nén ngữ cảnh end-to-end]] ở quy mô lớn. Mục tiêu chính của LCLM là giải quyết nút thắt cổ chai về bộ nhớ trong [[Long-Context Language Model Inference]] do sự phát triển của [[KV Cache]]. LCLMs nén các chuỗi token đầu vào dài thành một chuỗi nhúng liên tục ngắn hơn, gọi là [[latent token]], được tiêu thụ bởi bộ giải mã.
 
 **Đặc điểm và Đóng góp chính:**
 *   **Hiệu suất vượt trội:** LCLMs đạt được khả năng nén chất lượng cao, đồng thời nhanh chóng và tiết kiệm bộ nhớ. Chúng cải thiện đường Pareto trên hiệu suất tác vụ tổng quát, tốc độ nén và mức sử dụng bộ nhớ cao nhất.

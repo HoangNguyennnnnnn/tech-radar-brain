@@ -11,7 +11,7 @@ updated: '2026-07-24'
 
 # Query Rewriting (RAG)
 
-[[Query Rewriting (RAG)]] là một kỹ thuật tiền xử lý (pre-retrieval) trong [[Advanced RAG]] nhằm cải thiện chất lượng của truy vấn trước khi thực hiện quá trình truy xuất. Kỹ thuật này, thường được gọi là RRR (Rewrite-Retrieve-Rerank), sử dụng một [[Large Language Model]] (LLM) nhỏ để viết lại truy vấn ban đầu của người dùng.
+Query Rewriting (RAG) là một kỹ thuật tiền xử lý (pre-retrieval) trong [[Advanced RAG]] nhằm cải thiện chất lượng của truy vấn trước khi thực hiện quá trình truy xuất. Kỹ thuật này, thường được gọi là RRR (Rewrite-Retrieve-Rerank), sử dụng một [[Large Language Model]] (LLM) nhỏ để viết lại truy vấn ban đầu của người dùng.
 
 **Mục đích:**
 *   Làm rõ truy vấn mơ hồ.
@@ -25,9 +25,10 @@ Một mô hình ngôn ngữ nhỏ (ví dụ: T5-large) được huấn luyện �
 **Ví dụ:**
 Nếu truy vấn ban đầu là "AI Karpathy", mô hình có thể viết lại thành "Andrej Karpathy AI research" hoặc "Andrej Karpathy's work on large language models" để cung cấp ngữ cảnh rõ ràng hơn cho bộ truy xuất.
 
-[[Query Rewriting (RAG)]] là một phần quan trọng trong việc tối ưu hóa [[Retrieval Augmented Generation]] và thường được kết hợp với các kỹ thuật khác như [[Query Expansion (RAG)]] và [[Re-ranking (RAG)]].
+Query Rewriting (RAG) là một phần quan trọng trong việc tối ưu hóa [[Retrieval Augmented Generation]] và thường được kết hợp với các kỹ thuật khác như [[Query Expansion (RAG)]] và [[Re-ranking (RAG)]].
 
 ## Liên quan
+- [[Retrieval Encoders]]
 - [[FLARE]]
 - [[Self-RAG]]
 - [[HyDE (RAG)]]

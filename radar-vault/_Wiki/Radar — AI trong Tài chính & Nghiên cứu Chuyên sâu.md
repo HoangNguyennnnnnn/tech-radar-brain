@@ -4,7 +4,6 @@ aliases:
 - QuantMind
 - LightRAG
 - Open Deep Research
-- NVIDIA NeMo
 - K-line
 source_count: 5
 status: draft

@@ -11,13 +11,13 @@ updated: '2026-07-24'
 
 # LoRA (Low-Rank Adaptation)
 
-[[LoRA (Low-Rank Adaptation)]] là một kỹ thuật tinh chỉnh hiệu quả tham số (parameter-efficient fine-tuning) được sử dụng rộng rãi trong các [[Large Language Model|LLM]]. Nó hoạt động bằng cách thêm các ma trận hạng thấp (low-rank matrices) vào các trọng số của mô hình gốc, cho phép tinh chỉnh mô hình với một số lượng tham số có thể huấn luyện được nhỏ hơn đáng kể so với việc tinh chỉnh toàn bộ mô hình.
+LoRA (Low-Rank Adaptation) là một kỹ thuật tinh chỉnh hiệu quả tham số (parameter-efficient fine-tuning) được sử dụng rộng rãi trong các [[Large Language Model|LLM]]. Nó hoạt động bằng cách thêm các ma trận hạng thấp (low-rank matrices) vào các trọng số của mô hình gốc, cho phép tinh chỉnh mô hình với một số lượng tham số có thể huấn luyện được nhỏ hơn đáng kể so với việc tinh chỉnh toàn bộ mô hình.
 
 **Cơ chế hoạt động:**
 Thay vì cập nhật trực tiếp các ma trận trọng số gốc của mô hình, LoRA đóng băng các trọng số này và tiêm vào các cặp ma trận hạng thấp (A và B) vào các lớp Transformer. Khi huấn luyện, chỉ các ma trận A và B này được cập nhật, trong khi các trọng số gốc của mô hình vẫn không thay đổi. Điều này giúp giảm đáng kể số lượng tham số cần huấn luyện, tiết kiệm bộ nhớ và thời gian tính toán.
 
 **Vai trò trong [[Latent Context Compilation]]:**
-Trong framework [[Latent Context Compilation]], [[LoRA (Low-Rank Adaptation)|LoRA]] được sử dụng một cách sáng tạo như một "compiler" dùng một lần (disposable compiler).
+Trong framework [[Latent Context Compilation]], LoRA được sử dụng một cách sáng tạo như một "compiler" dùng một lần (disposable compiler).
 *   Một module LoRA tạm thời được huấn luyện trên ngữ cảnh dài cụ thể cần được nén.
 *   Mục tiêu của việc huấn luyện LoRA này là chắt lọc thông tin từ ngữ cảnh dài thành các [[Buffer Tokens]] nhỏ gọn.
 *   Sau khi quá trình biên dịch hoàn tất và các [[Buffer Tokens]] đã được tạo ra, module LoRA này sẽ bị loại bỏ.

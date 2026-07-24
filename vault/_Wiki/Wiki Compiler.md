@@ -1,9 +1,10 @@
 ---
-source_count: 3
+source_count: 4
 sources:
 - 00_Inbox/2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud.md
 - 00_Inbox/2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T.md
 - 00_Inbox/2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub.md
+- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
 status: review
 tags:
 - type/note
@@ -25,13 +26,19 @@ Thay vì sử dụng các hệ thống [[Retrieval Augmented Generation|RAG]] tr
 ## Các Triển khai Nổi bật (Implementations)
 Cộng đồng đã phát triển nhiều công cụ Compiler chuyên biệt:
 - **[[Wiki Compiler App (ussumant)]]**: Một plugin dành riêng cho Claude Code, hỗ trợ biên dịch cả kho mã nguồn (codebase) thành Wiki. Tiết kiệm đến 90% token ngữ cảnh.
-- **[[Wiki Compiler App (atomicstrata)]]**: Tập trung vào tính minh bạch và độ tin cậy với **Trích dẫn cấp độ đoạn văn (Paragraph-level citations)** và định dạng Open Knowledge Format (OKF).
+- **[[Wiki Compiler App (atomicstrata)]]**: Tập trung vào tính minh bạch và độ tin cậy với **Trích dẫn cấp độ đoạn văn (Paragraph-level citations)** và định dạng [[Open Knowledge Format (OKF)]].
 - **[[Wiki Compiler App (zhangpelf)]]**: Phiên bản "thuần học thuật" với chuẩn thiết kế VK Spec 1.0 và cơ chế [[Nightly Dreaming (LLM Wiki)|Nightly Dreaming]] tự động sinh ra tri thức mới.
 
 ## Ưu điểm so với RAG
 Giống như mã nguồn đã được biên dịch thành file thực thi chạy rất nhanh, kiến thức đã được LLM "biên dịch" thành Wiki sẽ giúp việc tìm kiếm bằng [[Semantic Search]] hoặc trích xuất biểu đồ [[Knowledge Graph]] trở nên chính xác, ít tốn kém token và cung cấp bức tranh toàn cảnh (bird's-eye view) rõ ràng hơn hẳn.
 
 ## Liên quan
+- [[index.md]]
+- [[atomicstrata-llm-wiki-compiler]]
+- [[LLM Agents & Frameworks]]
+- [[Awesome LLM Knowledge Bases]]
+- [[LLM Wiki App (lucasastorian)]]
+- [[LLM Wiki App (nashsu)]]
 - [[GraphRAG]]
 - [[LLM-as-Judge Evaluation]]
 - [[Online WiCER]]
@@ -41,3 +48,15 @@ Giống như mã nguồn đã được biên dịch thành file thực thi chạ
 - [[Full-context KV cache inference]]
 - [[Compilation Gap]]
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
+
+## Cập nhật [2026-07-24]
+
+Wiki Compiler chỉ nhóm các công cụ và tác nhân LLM chịu trách nhiệm tự động hóa việc tổ chức, biên dịch và cấu trúc hóa các mảnh dữ liệu Markdown thô thành một hệ thống wiki mạch lạc, có liên kết chéo (`[[Tên trang]]`).
+
+Trong hệ sinh thái [[LLM Wiki Pattern by Andrej Karpathy]], các giải pháp tiêu biểu bao gồm:
+- **`wiki-compiler`**: Trình biên dịch hướng dẫn bằng LLM chuyên tổ chức các mảnh dữ liệu thành wiki có cấu trúc.
+- **Fabric**: Framework AI tăng cường năng lực con người, tích hợp sẵn các pattern chuyên biệt để trích xuất và tổ chức tri thức.
+- **Khoj / Quivr**: Trợ lý cá nhân hỗ trợ lập chỉ mục tài liệu và xây dựng [[Knowledge base|cơ sở tri thức]] có thể tương tác bằng ngôn ngữ tự nhiên.
+- **[[Mem0]]**: Lớp bộ nhớ (memory layer) cho các ứng dụng AI, giúp duy trì và tổ chức tri thức xuyên suốt các tương tác.
+
+Quá trình biên dịch giúp chuyển đổi các tài liệu rời rạc thành một [[Knowledge base]] thống nhất, hỗ trợ đắc lực cho các tác vụ [[Retrieval Augmented Generation]] và [[Personal Knowledge Management]].

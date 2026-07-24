@@ -1,6 +1,5 @@
 ---
-aliases:
-- Tuân thủ Pháp lý trong Kỷ nguyên AI
+aliases: []
 source_count: 2
 status: draft
 tags:

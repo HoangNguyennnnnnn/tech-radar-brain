@@ -11,15 +11,18 @@ updated: '2026-07-24'
 
 # Community Detection (GraphRAG)
 
-[[Community Detection (GraphRAG)]] là một kỹ thuật được áp dụng trong kiến trúc [[GraphRAG]] để nhận diện và gom cụm các [[Thực thể (Nodes)]] có mối liên hệ chặt chẽ với nhau trong một [[Đồ thị tri thức (Knowledge Graphs)]].
+Community Detection (GraphRAG) là một kỹ thuật được áp dụng trong kiến trúc [[GraphRAG]] để nhận diện và gom cụm các Thực thể (Nodes) có mối liên hệ chặt chẽ với nhau trong một [[Knowledge Graph|Đồ thị tri thức]] (Knowledge Graphs).
 
-**Mục đích trong GraphRAG:**
+**Mục đích trong [[GraphRAG]]:**
 *   **Tóm tắt thông tin**: Bằng cách nhóm các thực thể liên quan, hệ thống có thể tạo ra các báo cáo tóm tắt hoặc cái nhìn tổng quan về một chủ đề cụ thể.
 *   **Trả lời [[Global Queries]]**: Kỹ thuật này đặc biệt hữu ích để giải quyết các câu hỏi vĩ mô hoặc tổng quát, vốn yêu cầu tổng hợp thông tin từ nhiều phần khác nhau của đồ thị. Thay vì duyệt từng thực thể riêng lẻ, hệ thống có thể tập trung vào các cụm cộng đồng để tìm kiếm câu trả lời hiệu quả hơn.
 
 Đây là một bước quan trọng trong quy trình hoạt động của [[GraphRAG]], giúp chuyển đổi dữ liệu đồ thị phức tạp thành thông tin dễ hiểu và có thể truy vấn ở cấp độ cao hơn.
 
 ## Liên quan
+- [[Knowledge base]]
+- [[Named entity recognition]]
+- [[Ontology (information science)]]
 - [[Microsoft GraphRAG]]
 - [[Leiden algorithm]]
 - [[Community structure]]

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Phát triển Mô hình AI nguồn mở
-- Công cụ Agent
+aliases: []
 source_count: 8
 status: draft
 tags:

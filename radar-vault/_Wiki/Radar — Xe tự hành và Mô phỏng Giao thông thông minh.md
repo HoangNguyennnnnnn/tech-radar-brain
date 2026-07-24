@@ -1,7 +1,5 @@
 ---
-aliases:
-- Xe tự hành
-- Mô phỏng Giao thông thông minh
+aliases: []
 source_count: 3
 status: draft
 tags:

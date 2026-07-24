@@ -1720,3 +1720,6 @@ orphan=13 broken=0 stale=0
 
 ## [2026-07-24] link | 23 link / 17 trang
 → cascade T0/T1 · 24 gray
+
+## [2026-07-24] fix-links | 2 trang
+gỡ 2 link gãy/self

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Thử nghiệm Đỏ
-- Tính An toàn của Mô hình Lớn
+aliases: []
 source_count: 3
 status: draft
 tags:

@@ -96,7 +96,7 @@ chế mà Error Book dùng để chống lỗi lặp (xem §6).
 Nguồn: một bài về "[[Thuật toán — Embeddings (EmbeddingGemma)|EmbeddingGemma]]" có câu *"int8 cắt vector 768→256 ([[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]]) gần như không mất chất, chỉ chậm ~20% lúc embed"*.
 
 1. Vòng 1 nén ra trang, nhưng LLM rút gọn thành "Gemma nhanh và đa ngữ" — **rơi con số 20% và cơ chế [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]]**.
-2. `probe` = *"EmbeddingGemma đánh đổi tốc độ bao nhiêu để đạt chất lượng, bằng cách nào?"*
+2. `probe` = *"[[Thuật toán — Embeddings (EmbeddingGemma)|EmbeddingGemma]] đánh đổi tốc độ bao nhiêu để đạt chất lượng, bằng cách nào?"*
 3. `judge(trang, probe)` = **2** (trang không có con số/cơ chế) → < 3 → tiếp.
 4. `diagnose` = `["chậm ~20% khi embed tài liệu", "Matryoshka cắt 768→256 gần như không mất chất"]`.
 5. `pinned` nhận 2 fact đó → **biên dịch lại**; trang mới giữ đúng 2 dữ kiện.

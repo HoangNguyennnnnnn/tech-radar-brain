@@ -1,6 +1,5 @@
 ---
-aliases:
-- Kỹ thuật AI mới
+aliases: []
 source_count: 15
 status: draft
 tags:

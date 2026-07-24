@@ -1,7 +1,5 @@
 ---
-aliases:
-- Hệ thống Gợi ý
-- Giảm thiểu Định kiến trong Học máy
+aliases: []
 source_count: 2
 status: draft
 tags:

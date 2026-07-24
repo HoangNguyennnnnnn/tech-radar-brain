@@ -9,7 +9,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Nghiên cứu Khoa học và Kỹ thuật AI mới
@@ -46,6 +46,7 @@ updated: '2026-07-23'
 - [[2026-07-11_radar_OmniFood-Bench_Evaluating_VLMs|OmniFood-Bench: Evaluating VLMs for Nutrient Reasoning and Personalized Health Advice]] · [link](https://arxiv.org/abs/2607.08423) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới]]
 - [[Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu]]
 - [[Radar — AI Đa phương tiện & Thị giác Máy tính]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới]]

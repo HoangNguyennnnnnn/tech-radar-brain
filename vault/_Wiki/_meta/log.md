@@ -1305,3 +1305,8 @@ orphan=6 broken=0 stale=0
 
 ## [2026-07-24] link | 94 link / 53 trang
 → cascade T0/T1 · 0 gray
+
+## [2026-07-24] dream | 15 weak-tie · 0 nguồn quên · 31 thiếu nguồn
+
+## [2026-07-24] lint | 212 trang
+orphan=6 broken=10 stale=0

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Giao thức MCP & Bảo mật cho AI Agent
@@ -24,9 +24,9 @@ updated: '2026-07-23'
 ## Điểm chính
 
 - Giao thức Model Context Protocol (MCP) trở thành tiêu chuẩn kết nối dữ liệu giữa AI Agent và các công cụ bên ngoài.
-- OpenShell (NVIDIA) cung cấp môi trường thực thi sandbox an toàn cho [[AI Agent]] tự trị bằng chính sách YAML.
+- [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|OpenShell]] (NVIDIA) cung cấp môi trường thực thi sandbox an toàn cho [[AI Agent]] tự trị bằng chính sách YAML.
 - Corsair đóng vai trò là lớp tích hợp hợp nhất, kiểm soát quyền truy cập và yêu cầu phê duyệt từ người dùng trước khi Agent thực hiện hành động nhạy cảm.
-- Các công cụ như DBX (quản lý database) và wigolo (tìm kiếm/cào web cục bộ) tích hợp sẵn MCP để Agent dễ dàng truy vấn dữ liệu trực tiếp.
+- Các công cụ như DBX (quản lý database) và [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới|wigolo]] (tìm kiếm/cào web cục bộ) tích hợp sẵn MCP để Agent dễ dàng truy vấn dữ liệu trực tiếp.
 
 ## Chi tiết
 
@@ -42,6 +42,7 @@ updated: '2026-07-23'
 - [[2026-07-23_radar_AstrBotDevsAstrBot|AstrBotDevs/AstrBot]] · [link](https://github.com/AstrBotDevs/AstrBot)
 
 ## Liên quan
+- [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn]]
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents) (chi tiết)]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]]

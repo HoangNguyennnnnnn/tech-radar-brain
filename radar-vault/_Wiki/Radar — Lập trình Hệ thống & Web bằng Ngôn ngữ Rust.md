@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Lập trình Hệ thống & Web bằng Ngôn ngữ Rust
@@ -27,7 +27,7 @@ updated: '2026-07-23'
 - Topcoat là framework full-stack mới cho Rust, ưu tiên kết xuất phía máy chủ (SSR) và phản hồi phía máy khách mà không cần boilerplate API.
 - Dioxus hỗ trợ xây dựng ứng dụng đa nền tảng (web, desktop, mobile) từ một cơ sở mã nguồn duy nhất bằng Rust, tích hợp hot-reloading cực nhanh.
 - SQLx cung cấp bộ công cụ SQL thuần Rust, bất đồng bộ, kiểm tra truy vấn tại thời điểm biên dịch (compile-time checked).
-- Pumpkin là dự án máy chủ game Minecraft hiệu năng cao được viết hoàn toàn bằng Rust.
+- [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng|Pumpkin]] là dự án máy chủ game Minecraft hiệu năng cao được viết hoàn toàn bằng Rust.
 
 ## Chi tiết
 
@@ -42,6 +42,7 @@ updated: '2026-07-23'
 - [[2026-07-23_radar_DioxusLabsdioxus|DioxusLabs/dioxus]] · [link](https://github.com/DioxusLabs/dioxus)
 
 ## Liên quan
+- [[Radar — Khung phát triển Web & Ứng dụng di động nguồn mở]]
 - [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI]]
 - [[Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở (chi tiết)]]
 - [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)]]

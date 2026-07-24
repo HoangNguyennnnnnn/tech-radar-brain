@@ -1657,3 +1657,42 @@ orphan=13 broken=0 stale=0
 
 ## [2026-07-23] lint | 473 trang
 orphan=13 broken=0 stale=0
+
+## [2026-07-24] radar | 11 note
+→ mode=llm · 1 cập nhật · 0 archived
+
+## [2026-07-24] evolve | Radar — Công cụ & Khung phát triển AI Agent cho Lập trình
+→ nối Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents), Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình (chi tiết)
+
+## [2026-07-24] evolve | Radar — Môi trường thực thi & Tích hợp AI Agent an toàn
+→ nối Radar — Giao thức MCP & Bảo mật cho AI Agent (chi tiết), Radar — Giao thức MCP & Bảo mật cho AI Agent, Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)
+
+## [2026-07-24] evolve | Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ
+→ nối Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM, Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh, Radar — Tối ưu hóa Hiệu năng LLM & Tokenization (chi tiết)
+
+## [2026-07-24] evolve | Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới
+→ nối Radar — Nghiên cứu Khoa học và Kỹ thuật AI mới, Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến, Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới
+
+## [2026-07-24] evolve | Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu
+→ nối Radar — Nghiên cứu và Ứng dụng AI (chi tiết), Radar — Nghiên cứu khoa học và các tiến bộ kỹ thuật trong công nghệ AI, Radar — Tài chính, Đầu tư và Tác động Xã hội của AI
+
+## [2026-07-24] evolve | Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA
+→ nối Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent, Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI (chi tiết), Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI
+
+## [2026-07-24] evolve | Radar — Khung phát triển Web & Ứng dụng di động nguồn mở
+→ nối Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust, Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết), Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở (chi tiết)
+
+## [2026-07-24] evolve | Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng
+→ nối Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở (chi tiết), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng (chi tiết)
+
+## [2026-07-24] evolve | Radar — Ứng dụng AI thực tế & Công cụ sáng tạo
+→ nối Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở, Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents), Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)
+
+## [2026-07-24] evolve | Radar — Giáo trình & Sách học về AI Agent
+→ nối Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết), Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết), Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn (chi tiết)
+
+## [2026-07-24] evolve | Radar — Công cụ tiện ích nguồn mở & An ninh mạng
+→ nối Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất, Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu
+
+## [2026-07-24] link | 23 link / 20 trang
+→ cascade T0/T1 · 18 gray

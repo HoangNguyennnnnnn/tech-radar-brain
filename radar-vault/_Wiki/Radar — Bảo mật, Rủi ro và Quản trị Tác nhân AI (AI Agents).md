@@ -14,7 +14,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)
@@ -43,6 +43,7 @@ updated: '2026-07-23'
 - [[2026-07-18_radar_SearchOS-V1_Towards_Robust_Ope|SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration]] · [link](https://arxiv.org/abs/2607.15257) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]
 - [[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent]]
 - [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face]]

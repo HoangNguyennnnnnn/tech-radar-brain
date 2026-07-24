@@ -24,7 +24,7 @@ updated: '2026-07-23'
 
 - Gigatoken đạt tốc độ mã hóa (tokenization) nhanh gấp ~1000 lần so với HuggingFace Tokenizers nhờ tối ưu hóa đa luồng trên Rust.
 - NVIDIA Model Optimizer (ModelOpt) cung cấp các kỹ thuật tối ưu hóa SOTA như quantization, pruning, và speculative decoding để tăng tốc độ suy luận.
-- Thư viện Outlines đảm bảo cấu trúc đầu ra (JSON, XML, v.v.) của LLM ngay trong quá trình tạo mẫu thay vì sửa lỗi sau khi tạo.
+- Thư viện [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ|Outlines]] đảm bảo cấu trúc đầu ra (JSON, XML, v.v.) của LLM ngay trong quá trình tạo mẫu thay vì sửa lỗi sau khi tạo.
 - llmfit giúp người dùng đo lường và tìm kiếm mô hình LLM phù hợp nhất với cấu hình phần cứng (RAM, CPU, GPU) thực tế của họ.
 
 ## Chi tiết

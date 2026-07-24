@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-23
+updated: '2026-07-24'
 ---
 
 # Công cụ Năng suất & Tiện ích Mã nguồn mở — Chi tiết
@@ -46,3 +46,6 @@ updated: 2026-07-23
 - [[2026-07-23_radar_ZSeven-Wopenpencil|ZSeven-W/openpencil]] · [link](https://github.com/ZSeven-W/openpencil)
 - [[2026-07-23_radar_AdventDevInckudu|AdventDevInc/kudu]] · [link](https://github.com/AdventDevInc/kudu)
 - [[2026-07-23_radar_Show_HN_Bento_-_An_entire_Powe|Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)]] · [link](https://bento.page/slides/) · 📅 Wed, 22 Jul 2026 15:19:23 +0000
+
+## Liên quan
+- [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng]]

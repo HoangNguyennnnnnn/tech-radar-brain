@@ -36,7 +36,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 
 *   **AI Agent, Ứng dụng Y tế và An toàn hệ thống:**
     *   Trong lĩnh vực AI agent, các nghiên cứu tập trung vào việc quản trị hành động thay vì chỉ giám sát suy luận (Institutional Attestation).
-    *   Các công cụ như **NeuraDock Agent** đang mở đường cho việc ứng dụng AI trong y tế và EEG với các quy trình kiểm soát chất lượng nghiêm ngặt.
+    *   Các công cụ như **NeuraDock Agent** đang mở đường cho việc [[Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống|ứng dụng AI trong y tế]] và EEG với các quy trình kiểm soát chất lượng nghiêm ngặt.
     *   Các mối đe dọa chuỗi cung ứng phần mềm như chiến dịch **Miasma** vẫn là thách thức lớn đối với các nhà phát triển.
     *   **Actual causality in fault trees**: Nghiên cứu phân tích cây lỗi hệ thống phức tạp dưới góc độ lý thuyết nhân quả thực tế của Halpern & Pearl để trả lời câu hỏi "tại sao hệ thống bị lỗi?", hỗ trợ chẩn đoán sự cố.
 

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-22'
+updated: '2026-07-24'
 ---
 
 # NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI — Chi tiết
@@ -40,6 +40,7 @@ updated: '2026-07-22'
 - [[2026-06-26_radar_Build_On-Device_AI_Companions_|Build On-Device AI Companions with the NVIDIA ACE Game Agent SDK and Unreal Engine 5 Plugins]] · [link](https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/feed/) · 📅 2026-06-25T18:06:26Z
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA]]
 - [[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent]]
 - [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)]]
 - [[Radar — Tận dụng GPU cũ (-E-Waste-) cho phòng thí nghiệm cá nhân]]

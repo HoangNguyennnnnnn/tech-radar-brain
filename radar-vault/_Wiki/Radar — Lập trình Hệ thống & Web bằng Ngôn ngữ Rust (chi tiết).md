@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-23
+updated: '2026-07-24'
 ---
 
 # Lập trình Hệ thống & Web bằng Ngôn ngữ Rust — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-07-23
 - [[2026-07-23_radar_kata-containerskata-containers|kata-containers/kata-containers]] · [link](https://github.com/kata-containers/kata-containers)
 - [[2026-07-23_radar_Pumpkin-MCPumpkin|Pumpkin-MC/Pumpkin]] · [link](https://github.com/Pumpkin-MC/Pumpkin)
 - [[2026-07-23_radar_DioxusLabsdioxus|DioxusLabs/dioxus]] · [link](https://github.com/DioxusLabs/dioxus)
+
+## Liên quan
+- [[Radar — Khung phát triển Web & Ứng dụng di động nguồn mở]]

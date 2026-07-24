@@ -90,7 +90,7 @@ updated: 2026-07-24
 - [[Materiality Signal (ϕt)]] — [[Materiality Signal (ϕt)]] là một khái niệm cốt lõi trong [[Streaming Knowledge Compilati · coverage: low (1 nguồn)
 - [[Matryoshka Representation Learning (MRL)]] — [[Matryoshka Representation Learning (MRL)]] là một kỹ thuật học biểu diễn (representation · coverage: low (1 nguồn)
 - [[Mem0]] — Mem0 (arXiv 2504.19413) là kiến trúc bộ nhớ dài hạn cho [[AI Agent]], tập trung · coverage: low (1 nguồn)
-- [[Multi-Armed Bandit (MAB)]] — Multi-Armed Bandit (MAB) là một khuôn khổ (framework) trong [[Học tăng cường]] (Reinforcem · coverage: low (1 nguồn)
+- [[Multi-Armed Bandit (MAB)]] — Multi-Armed Bandit (MAB) là một khuôn khổ (framework) trong [[Học tăng cường]] ([[Học tăng · coverage: low (1 nguồn)
 - [[Multi-hop Question Answering (QA)]] — [[Multi-hop Question Answering (QA)]] là một loại tác vụ Question Answering đòi hỏi việc t · coverage: low (1 nguồn)
 - [[Multimodal AI]] — Multimodal AI (AI Đa phương tiện) là một lĩnh vực của trí tuệ nhân tạo tập trung vào việc  · coverage: unsourced
 - [[MuSiQue (Benchmark)]] — [[MuSiQue (Benchmark)]] là một bộ dữ liệu benchmark phổ biến được sử dụng để đánh giá hiệu · coverage: low (1 nguồn)
@@ -135,9 +135,9 @@ updated: 2026-07-24
 - [[Test-Time Training (TTT)]] — [[Test-Time Training (TTT)]] là một phương pháp sử dụng huấn luyện tại thời điểm kiểm tra  · coverage: low (1 nguồn)
 - [[Thompson Sampling]] — Thompson Sampling là một thuật toán [[Multi-Armed Bandit (MAB)]] dựa trên phương pháp Baye · coverage: low (1 nguồn)
 - [[Thuật toán — BM25]] — BM25 (Okapi BM25) là hàm xếp hạng lexical (khớp mặt chữ) kinh điển của information retriev · coverage: unsourced
-- [[Thuật toán — Cascade Auto-Wikilink & df-filter]] — Hệ tự nối wikilink (ngoặc vuông kép bọc tên trang, kiểu Obsidian) giữa các trang kiểu Wiki · coverage: unsourced
+- [[Thuật toán — Cascade Auto-Wikilink & df-filter]] — Hệ tự nối wikilink (ngoặc vuông kép bọc tên trang, kiểu [[Obsidian (software)|Obsidian]])  · coverage: unsourced
 - [[Thuật toán — Embeddings (EmbeddingGemma)]] — Embedding biến một đoạn chữ thành một vector 768 chiều — "toạ độ ý nghĩa" để đo giống nhau · coverage: unsourced
-- [[Thuật toán — Graph Boost (PPR)]] — Graph Boost là prior liên tưởng trong [[Thuật toán — Hybrid Search]]: dùng Personalized Pa · coverage: low (1 nguồn)
+- [[Thuật toán — Graph Boost (PPR)]] — Graph Boost là prior liên tưởng trong [[Thuật toán — Hybrid Search]]: dùng [[Personalized  · coverage: low (1 nguồn)
 - [[Thuật toán — Hybrid Search]] — Hybrid Search là hàm xếp hạng trang wiki của dự án — lõi của `sb wiki search` và của bước  · coverage: unsourced
 - [[Thuật toán — Multi-hop & Bandit]] — Truy hồi đa bước cho câu hỏi bắc cầu (A liên quan gì tới C, mà không trang nào nói thẳng). · coverage: unsourced
 - [[Thuật toán — Prune Generic Links]] — Công cụ dọn dữ liệu (0 LLM) sửa hậu quả của alias PHỔ THÔNG trong radar: link kiểu `Radar  · coverage: unsourced

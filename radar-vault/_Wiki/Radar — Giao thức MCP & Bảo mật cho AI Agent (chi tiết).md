@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-23
+updated: '2026-07-24'
 ---
 
 # Giao thức MCP & Bảo mật cho AI Agent — Chi tiết
@@ -21,7 +21,7 @@ updated: 2026-07-23
 - **DBX (9)**: Trình quản lý cơ sở dữ liệu siêu nhẹ (20 MB, không cần Java/Python/Chromium) hỗ trợ hơn 70 loại database, tích hợp sẵn AI trợ lý và MCP Server để các AI Agent (Claude Code, Cursor, Windsurf) có thể truy vấn trực tiếp.
 - **wigolo (44)**: Công cụ tìm kiếm, cào và nghiên cứu web cục bộ qua MCP cho AI Agent, hoạt động không cần API key hay điện toán đám mây, lưu trữ hoàn toàn tại thư mục cục bộ `~/.wigolo/`.
 - **Crawl4AI (1)**: Công cụ cào và trích xuất dữ liệu web mã nguồn mở, tối ưu cho LLM (chuyển đổi web thành Markdown sạch cho RAG và agent). Phiên bản v0.9.2 sửa lỗi rò rỉ bộ nhớ, v0.9.0 bảo mật máy chủ Docker API theo mặc định, và v0.8.7 vá các lỗ hổng nghiêm trọng (RCE, SSRF, bypass xác thực).
-- **open-seo (26)**: Giải pháp thay thế mã nguồn mở cho Semrush/Ahrefs, hỗ trợ MCP server và Agent Skills để các AI Agent như [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình|Claude Code]] tự động thực hiện các tác vụ SEO (nghiên cứu từ khóa, theo dõi thứ hạng, kiểm tra trang web).
+- **open-seo (26)**: Giải pháp thay thế mã nguồn mở cho Semrush/Ahrefs, hỗ trợ [[Radar — Giao thức MCP & Bảo mật cho AI Agent|MCP]] server và Agent Skills để các AI Agent như [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình|Claude Code]] tự động thực hiện các tác vụ SEO (nghiên cứu từ khóa, theo dõi thứ hạng, kiểm tra trang web).
 - **AstrBot (49)**: Khung phát triển chatbot AI tích hợp nhiều nền tảng nhắn tin (WeChat, Telegram, Slack), hỗ trợ MCP, sandbox an toàn cho việc thực thi code/shell và nén ngữ cảnh tự động.
 
 ---
@@ -34,3 +34,6 @@ updated: 2026-07-23
 - [[2026-07-23_radar_NVIDIAOpenShell|NVIDIA/OpenShell]] · [link](https://github.com/NVIDIA/OpenShell)
 - [[2026-07-23_radar_KnockOutEZwigolo|KnockOutEZ/wigolo]] · [link](https://github.com/KnockOutEZ/wigolo)
 - [[2026-07-23_radar_AstrBotDevsAstrBot|AstrBotDevs/AstrBot]] · [link](https://github.com/AstrBotDevs/AstrBot)
+
+## Liên quan
+- [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn]]

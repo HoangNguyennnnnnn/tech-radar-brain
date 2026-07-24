@@ -11,7 +11,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-22'
+updated: '2026-07-24'
 ---
 
 # Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới
@@ -47,6 +47,7 @@ updated: '2026-07-22'
 - [[2026-06-28_radar_Context_Recycling_for_Long-Hor|Context Recycling for Long-Horizon LLM Inference]] · [link](https://arxiv.org/abs/2606.26105) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới]]
 - [[Radar — Nghiên cứu Tối ưu hóa, Căn chỉnh & Đánh giá LLM]]
 - [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích]]
 - [[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM]]

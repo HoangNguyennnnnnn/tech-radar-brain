@@ -10,7 +10,7 @@ export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url);
   const v = resolveVault(searchParams.get("vault"));
   try {
-    const res = await runBridge({ cmd: "inbox_list", vault: v.dir, limit: 40 }, 30_000);
+    const res = await runBridge({ cmd: "inbox_list", vault: v.dir, limit: 300 }, 30_000);
     return NextResponse.json(res);
   } catch (e) {
     return NextResponse.json({ error: (e as Error).message }, { status: 500 });

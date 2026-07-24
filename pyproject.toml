@@ -18,6 +18,8 @@ dependencies = [
 [project.optional-dependencies]
 ai = [
     "litellm>=1.40",
+    "tenacity>=8.0",        # litellm.completion(num_retries=) cần → thiếu thì retry/Claude-fail báo lỗi khó hiểu
+
     # Embedder MẶC ĐỊNH (EmbeddingGemma) chạy onnxruntime THẲNG → 3 gói sau là dep TRỰC TIẾP của
     # embeddings.py (không chỉ mượn fastembed kéo). Khai báo tường minh để đường mặc định KHÔNG vỡ
     # âm thầm nếu fastembed (vốn opt-in cho mpnet/Qwen3 + reranker) đổi cây phụ thuộc.

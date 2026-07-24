@@ -76,10 +76,13 @@ export const api = {
   // nguồn thô GIỮ NGUYÊN trong Inbox nên không mất gì — thiếu ý thì nạp lại. Muốn kỹ: CLI --verify.
   ingest: (vault: VaultKey, source: string, verify = false) =>
     jpost(`/api/ingest`, { vault, source, verify }),
-  // Nguồn thô trong 00_Inbox (+ cờ `ingested` = đã nạp chưa) → panel "Nạp wiki".
+  // Nguồn thô trong 00_Inbox → panel "Nạp wiki". items=danh sách hiển thị (có cờ `ingested`);
+  // total=TỔNG nguồn (khớp status.inboxCount); pending=số CHƯA nạp (dùng cho nudge Home).
   inbox: (vault: VaultKey) =>
     jget<{
       items?: { title: string; name: string; path: string; ingested?: boolean }[];
+      total?: number;
+      pending?: number;
       error?: string;
     }>(`/api/inbox?vault=${vault}`),
   status: (vault: VaultKey, lint?: boolean) =>

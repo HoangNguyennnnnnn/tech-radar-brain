@@ -174,14 +174,16 @@ def handle(req: dict) -> dict[str, Any]:
                            verify=bool(req.get("verify")))
 
     if cmd == "inbox_list":
-        # Liệt kê note thô trong 00_Inbox (mới nhất trước) cho panel "Nạp wiki". Trả path THẬT +
-        # cờ `ingested` (đã từng ingest chưa — theo .ingest_ledger) để UI đánh dấu "Đã nạp" + lọc.
+        # Liệt kê note thô trong 00_Inbox (mới nhất trước) cho panel "Nạp wiki". Trả:
+        #  · items: danh sách HIỂN THỊ (cắt `limit`, có title + cờ `ingested` theo .ingest_ledger)
+        #  · total: TỔNG số nguồn thô (khớp status.inboxCount = countMd → hết lệch 64 vs 40)
+        #  · pending: số nguồn CHƯA nạp (tính trên TOÀN BỘ, rẻ — chỉ so path, không đọc frontmatter)
         import json as _json
         import re as _re
 
         import frontmatter
         inbox = Path(vault) / "00_Inbox"
-        limit = int(req.get("limit") or 40)
+        limit = int(req.get("limit") or 300)
         # Ledger = {path_nguồn: hash} các nguồn ĐÃ ingest → resolve so khớp path (chống lệch dấu /).
         seen: set = set()
         ledger_file = wiki._ingest_ledger(vault)
@@ -191,17 +193,19 @@ def handle(req: dict) -> dict[str, Any]:
             except Exception:  # noqa: BLE001 — ledger hỏng → coi như chưa nạp gì
                 seen = set()
         files = sorted(inbox.glob("*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
+        done_flags = [f.resolve() in seen for f in files]      # tính 1 lần cho CẢ total lẫn items
+        total = len(files)
+        pending = sum(1 for d in done_flags if not d)
         out: list[dict] = []
-        for f in files[: max(limit, 1)]:
+        for f, done in zip(files[: max(limit, 1)], done_flags, strict=False):
             try:
                 post = frontmatter.load(f)
                 m = _re.search(r"(?m)^#\s+(.+)$", post.content)
                 title = (m.group(1).strip() if m else f.stem)[:120]
             except Exception:  # noqa: BLE001 — file hỏng → dùng tên file
                 title = f.stem[:120]
-            out.append({"title": title, "name": f.name, "path": str(f),
-                        "ingested": f.resolve() in seen})
-        return {"items": out}
+            out.append({"title": title, "name": f.name, "path": str(f), "ingested": done})
+        return {"items": out, "total": total, "pending": pending}
 
     if cmd == "save_body":
         # SỬA/TẠO note từ web editor (user chủ động bấm 'Cập nhật wiki' — không phải LLM tự ghi).

@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { api, type VaultKey } from "@/lib/api";
 import { useLang } from "./LangProvider";
 
@@ -15,11 +15,15 @@ export function IngestPanel({ vault, onOpen }: { vault: VaultKey; onOpen?: (t: s
   const [loading, setLoading] = useState(true);
   const [hideDone, setHideDone] = useState(false);
   const [anyBusy, setAnyBusy] = useState(false);
+  const [total, setTotal] = useState(0);     // TỔNG nguồn thô (server, khớp status.inboxCount)
+  const [pending, setPending] = useState(0); // số CHƯA nạp (server, toàn bộ — kể cả ngoài danh sách hiện)
 
   const load = async () => {
     setLoading(true);
     const r = await api.inbox(vault);
     setInbox(r.items || []);
+    setTotal(r.total ?? (r.items || []).length);
+    setPending(r.pending ?? 0);
     setRows({});
     setLoading(false);
   };
@@ -30,9 +34,9 @@ export function IngestPanel({ vault, onOpen }: { vault: VaultKey; onOpen?: (t: s
 
   // "Đã nạp" = ledger báo ingested HOẶC vừa nạp xong trong phiên này.
   const isDone = (it: InboxItem) => !!it.ingested || rows[it.path]?.state === "ok";
-  const doneCount = useMemo(() => inbox.filter(isDone).length, [inbox, rows]);
   const shown = hideDone ? inbox.filter((it) => !isDone(it)) : inbox;
-  const pending = inbox.filter((it) => !isDone(it));
+  const pendingLoaded = inbox.filter((it) => !isDone(it));   // trong DANH SÁCH hiện (để nút "Nạp tất cả")
+  const doneCount = Math.max(0, total - pending);            // đã nạp trên TOÀN BỘ (server truth)
 
   const ingestOne = async (it: InboxItem) => {
     setRows((r) => ({ ...r, [it.path]: { state: "busy" } }));
@@ -43,6 +47,7 @@ export function IngestPanel({ vault, onOpen }: { vault: VaultKey; onOpen?: (t: s
         return false;
       }
       setRows((r) => ({ ...r, [it.path]: { state: "ok", msg: res.title || it.title } }));
+      if (!it.ingested) setPending((p) => Math.max(0, p - 1)); // cập nhật đếm ngay (khỏi reload)
       return true;
     } catch (e: any) {
       setRows((r) => ({ ...r, [it.path]: { state: "err", msg: e?.message || String(e) } }));
@@ -79,7 +84,7 @@ export function IngestPanel({ vault, onOpen }: { vault: VaultKey; onOpen?: (t: s
 
       <div className="row ingest-toolbar">
         <span className="muted small ob-label">
-          {t("ingest.stats", { done: doneCount, n: inbox.length })}
+          {t("ingest.stats", { done: doneCount, n: total })}
         </span>
         <div style={{ flex: 1 }} />
         <label className="ingest-filter">
@@ -92,11 +97,16 @@ export function IngestPanel({ vault, onOpen }: { vault: VaultKey; onOpen?: (t: s
         <button
           className="btn btn-primary small"
           onClick={ingestAll}
-          disabled={anyBusy || pending.length === 0}
+          disabled={anyBusy || pendingLoaded.length === 0}
         >
-          {anyBusy ? <span className="spinner" /> : "⚡"} {t("ingest.all", { n: pending.length })}
+          {anyBusy ? <span className="spinner" /> : "⚡"} {t("ingest.all", { n: pendingLoaded.length })}
         </button>
       </div>
+      {!loading && inbox.length < total && (
+        <p className="muted small" style={{ margin: "0 4px 8px" }}>
+          {t("ingest.capped", { shown: inbox.length, total })}
+        </p>
+      )}
 
       {loading ? (
         <div className="muted">

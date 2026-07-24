@@ -46,10 +46,11 @@ function HomeView({
   onReload: () => void;
 }) {
   const { t } = useLang();
-  const [inboxCount, setInboxCount] = useState<number | null>(null);
+  // nudge = số nguồn CHƯA nạp (pending) — KHỚP với con số panel "Nạp wiki", không phải tổng inbox.
+  const [pending, setPending] = useState<number | null>(null);
   useEffect(() => {
     let alive = true;
-    api.status(vault).then((s: any) => alive && setInboxCount(s?.inboxCount ?? null));
+    api.inbox(vault).then((r) => alive && setPending(r.pending ?? null));
     return () => {
       alive = false;
     };
@@ -94,9 +95,9 @@ function HomeView({
           <RadarUpdate onDone={onReload} />
         </div>
       ) : (
-        inboxCount != null && inboxCount > 0 && (
+        pending != null && pending > 0 && (
           <button className="home-nudge" onClick={() => onView("ingest")}>
-            📥 {t("home.nudge", { n: inboxCount })}
+            📥 {t("home.nudge", { n: pending })}
           </button>
         )
       )}

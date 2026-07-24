@@ -76,11 +76,24 @@ def test_inbox_list_marks_ingested_from_ledger(tmp_path: Path):
     by_name = {it["name"]: it for it in r["items"]}
     assert by_name["2026-07-24_done.md"]["ingested"] is True
     assert by_name["2026-07-24_todo.md"]["ingested"] is False
+    # total = TỔNG (khớp status.inboxCount) ; pending = số CHƯA nạp → nudge Home dùng con số này
+    assert r["total"] == 2 and r["pending"] == 1
+
+
+def test_inbox_list_total_counts_all_but_items_capped(tmp_path: Path):
+    # total đếm HẾT dù items bị cắt limit → hết lệch 'ngoài báo 64, ấn vào 40'.
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    for i in range(50):
+        (inbox / f"n{i:03d}.md").write_text(f"# N{i}\n\nx", encoding="utf-8")
+    r = web_bridge.handle({"cmd": "inbox_list", "vault": str(tmp_path), "limit": 10})
+    assert r["total"] == 50 and r["pending"] == 50   # đếm toàn bộ
+    assert len(r["items"]) == 10                      # nhưng chỉ HIỂN THỊ 10
 
 
 def test_inbox_list_empty_when_no_inbox(tmp_path: Path):
     r = web_bridge.handle({"cmd": "inbox_list", "vault": str(tmp_path)})
-    assert r["items"] == []
+    assert r["items"] == [] and r["total"] == 0 and r["pending"] == 0
 
 
 def test_radar_notes_digests_inbox_into_topic_pages(tmp_path: Path, monkeypatch):

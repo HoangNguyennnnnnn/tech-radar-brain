@@ -41,4 +41,17 @@ Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 
 $env:SB_VAULT_PATH = $vault
 Step "wiki dream"        { & $uv run --extra ai sb wiki dream }
 
+# 4) TỰ ĐỒNG BỘ GIT (opt-in): đặt SB_NIGHTLY_GIT=1 để job đêm tự commit+rebase+push nội dung
+# sinh ra → sáng ra máy khác chỉ việc `git pull` (fast-forward, KHÔNG conflict, nhờ .gitattributes
+# union log.md + .gitignore index/seen). KHÔNG bật mặc định để không tự đẩy khi bạn chưa muốn.
+if ($env:SB_NIGHTLY_GIT -eq "1") {
+  Step "git auto-sync" {
+    git add -A
+    git diff --cached --quiet
+    if ($LASTEXITCODE -ne 0) { git commit -q -m "nightly: nội dung sinh đêm $(Get-Date -Format 'yyyy-MM-dd')" }
+    git pull --rebase --autostash
+    if ($LASTEXITCODE -eq 0) { git push } else { git rebase --abort; "  ! rebase vướng — bỏ qua push" }
+  }
+}
+
 "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') | ===== NIGHTLY XONG =====`n" | Tee-Object -FilePath $log -Append

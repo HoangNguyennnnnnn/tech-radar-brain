@@ -47,6 +47,13 @@ docs/nightly/            # báo cáo dreaming/lint tự-sinh theo ngày (đã đ
 **/.ingest_ledger.json
 **/.error_book.jsonl
 
+# ── File SINH LẠI ĐƯỢC / state máy → KHÔNG version (nguồn xung đột git lớn nhất) ──
+# index.md: dựng lại bằng `sb wiki index` (ingest/notes cũng tự dựng) — mỗi máy tự sinh.
+# .radar_seen.json: dedup state của crawl, ghi-đè-toàn-file mỗi lần → merge luôn conflict.
+# Bỏ version 2 file này = hết xung đột khi pull thông tin qua đêm về. (log.md dùng merge=union.)
+**/_Wiki/_meta/index.md
+**/_Wiki/_meta/.radar_seen.json
+
 # ── Obsidian: giữ cấu hình chung, BỎ state máy + DỮ LIỆU NHẠY CẢM ────
 vault/.obsidian/workspace*.json
 vault/.obsidian/cache/

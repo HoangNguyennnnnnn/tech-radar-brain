@@ -1,0 +1,12 @@
+# =====================================================================
+#  Second Brain — .gitattributes
+#  Mục tiêu: XOÁ xung đột git khi máy này tạo note còn máy kia (hoặc job
+#  đêm) sinh nội dung. Chiến lược theo LOẠI file:
+#   · log.md  = CHỈ nối thêm dòng  → merge=union (git tự gộp cả 2 phía,
+#     không bao giờ báo conflict). Trùng dòng chấp nhận được với 1 file log.
+#   · index.md / .radar_seen.json = file SINH LẠI ĐƯỢC → đã .gitignore,
+#     mỗi máy tự dựng, không version → hết nguồn xung đột lớn nhất.
+# =====================================================================
+
+# Nhật ký wiki (append-only) — auto-gộp 2 phía khi merge/rebase, 0 conflict.
+**/_Wiki/_meta/log.md merge=union

@@ -1310,3 +1310,5 @@ orphan=6 broken=0 stale=0
 
 ## [2026-07-24] lint | 212 trang
 orphan=6 broken=10 stale=0
+
+## [2026-07-24] query | giải thích toàn bộ hệ thống second brain

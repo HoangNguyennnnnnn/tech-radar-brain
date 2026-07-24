@@ -1,5 +1,5 @@
 import { spawn } from "node:child_process";
-import { REPO_ROOT, UV_PATH, VAULTS, WEB_LLM_MODEL } from "./config";
+import { REPO_ROOT, UV_PATH, VAULTS, WEB_CHEAP_MODEL, WEB_LLM_MODEL } from "./config";
 
 /** Chạy lệnh `sb …` (CLI engine) qua uv → dùng cho các nút 1-bấm trong tab Công cụ. */
 export function runCli(
@@ -16,10 +16,12 @@ export function runCli(
     if (opts.vault) env.SB_VAULT_PATH = VAULTS[opts.vault].dir;
     if (opts.llm) {
       env.SB_LLM_MODEL = WEB_LLM_MODEL;
-      env.SB_LLM_CHEAP = WEB_LLM_MODEL;
+      env.SB_LLM_CHEAP = WEB_CHEAP_MODEL;   // batch (concepts…) → model RPD cao, tránh 429
       env.SB_LLM_COMPILE = WEB_LLM_MODEL;
     }
-    const full = ["run", "--extra", "ai", "--extra", "pdf", "--directory", REPO_ROOT, "sb", ...args];
+    // --no-sync: khỏi ghi đè Scripts/*.exe mỗi lần (MCP server giữ file → uv lỗi). Xem engine.ts.
+    const full = ["run", "--no-sync", "--extra", "ai", "--extra", "pdf",
+                  "--directory", REPO_ROOT, "sb", ...args];
     const child = spawn(UV_PATH, full, { cwd: REPO_ROOT, env });
     let out = "";
     const timer = setTimeout(() => {

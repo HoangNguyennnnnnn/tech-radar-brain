@@ -28,7 +28,10 @@ const G = globalThis as unknown as { __sbWorker?: Worker | null };
 function spawnWorker(): Worker {
   const child = spawn(
     UV_PATH,
-    ["run", "--extra", "ai", "--extra", "pdf", "--directory", REPO_ROOT,
+    // --no-sync: KHÔNG đồng bộ lại deps mỗi lần spawn. Vì sync ghi đè Scripts/*.exe (vd sb-mcp.exe)
+    // → nếu MCP server đang chạy giữ file đó, uv lỗi → worker thoát (mã 2). Env đã cài sẵn lúc setup
+    // (`uv sync --extra ai --extra pdf`) nên chỉ cần chạy thẳng. Cũng khởi động nhanh hơn.
+    ["run", "--no-sync", "--extra", "ai", "--extra", "pdf", "--directory", REPO_ROOT,
      "python", "-m", "secondbrain.web_bridge", "--serve"],
     {
       cwd: REPO_ROOT,

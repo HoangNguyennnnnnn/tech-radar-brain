@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Knowledge Integration (AI)
@@ -26,6 +26,9 @@ updated: '2026-07-23'
 Bằng cách này, [[HippoRAG]] cho phép các [[Large Language Model|LLM]] thực hiện [[Knowledge Integration (AI)]] sâu hơn và hiệu quả hơn, vượt qua những hạn chế của các phương pháp [[Retrieval Augmented Generation|RAG]] truyền thống.
 
 ## Liên quan
+- [[Modular RAG]]
+- [[Agentic RAG]]
+- [[Microsoft GraphRAG]]
 - [[Structured Knowledge Compilation]]
 - [[Multimodal AI]]
 - [[GraphRAG]]

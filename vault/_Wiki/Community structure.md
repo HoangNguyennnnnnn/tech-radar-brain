@@ -12,7 +12,7 @@ tags:
 - type/concept
 - domain/ml
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Community structure
@@ -28,3 +28,7 @@ mà top-k đoạn rời bỏ sót. Thuật toán hay dùng: [[Leiden algorithm]]
 
 ## Nguồn
 - [[Community_structure|Wikipedia: Community structure]]
+
+## Liên quan
+- [[NetworkX]]
+- [[Community Detection (GraphRAG)]]

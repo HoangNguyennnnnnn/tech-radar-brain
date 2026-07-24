@@ -22,6 +22,7 @@ Nén [[Large Language Model|mô hình ngôn ngữ lớn]] ([[Large Language Mode
 *   Các nghiên cứu gần đây liên tục tìm kiếm các phương pháp tối ưu hóa, nén token và phục vụ mô hình ([[LLM Serving]]) hiệu quả hơn, cho thấy đây là một lĩnh vực nghiên cứu kỹ thuật sôi động.
 
 ## Liên quan
+- [[Chunk Compression (RAG)]]
 - [[SGLang]]
 - [[Training-time correction (LLM)]]
 - [[vLLM]]

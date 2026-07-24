@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # 2WikiMultiHopQA (Benchmark)
@@ -21,6 +21,7 @@ updated: '2026-07-23'
 *   [[HippoRAG]] đã thể hiện sự cải thiện hiệu suất vượt trội (lên đến 20 điểm) so với các phương pháp [[Retrieval Augmented Generation|RAG]] hiện tại trên bộ dữ liệu [[2WikiMultiHopQA (Benchmark)]], cho thấy khả năng mạnh mẽ của nó trong việc xử lý các tác vụ [[Multi-hop Question Answering (QA)]] phức tạp.
 
 ## Liên quan
+- [[Knowledge Graph]]
 - [[Wiki Compiler]]
 - [[RepLiQA]]
 - [[GraphRAG]]

@@ -1399,3 +1399,222 @@ orphan=6 broken=5 stale=0
 
 ## [2026-07-24] fix-links | 4 trang
 gỡ 5 link gãy
+
+## [2026-07-24] update | GraphRAG
+→ merged (7 nguồn)
+
+## [2026-07-24] update | Knowledge Graph
+→ merged (4 nguồn)
+
+## [2026-07-24] update | Retrieval Augmented Generation
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Multi-hop Question Answering (QA)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Semantic Search
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Large Language Model
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Vector Database
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | GraphRAG
+→ nối FLARE, MuSiQue (Benchmark), Wiki Compiler
+
+## [2026-07-24] evolve | Entity-Relation Extraction
+→ nối Named entity recognition, Microsoft GraphRAG, Community Detection (GraphRAG)
+
+## [2026-07-24] evolve | Community Detection (GraphRAG)
+→ nối Community structure, Leiden algorithm, Microsoft GraphRAG
+
+## [2026-07-24] evolve | Hybrid Retrieval (GraphRAG)
+→ nối Microsoft GraphRAG, Retrieval Augmented Generation, Corrective RAG
+
+## [2026-07-24] evolve | Global Queries
+→ nối Multi-hop Question Answering (QA), Query Decomposition (RAG), Query Decomposition for RAG- Balancing Exploration-Exploitation
+
+## [2026-07-24] evolve | Microsoft GraphRAG
+→ nối Knowledge Graph, Knowledge Integration (AI), Query Decomposition (RAG)
+
+## [2026-07-24] evolve | FalkorDB
+→ nối Neo4j, Knowledge base, Microsoft GraphRAG
+
+## [2026-07-24] evolve | NetworkX
+→ nối Knowledge base, Microsoft GraphRAG, Community structure
+
+## [2026-07-24] evolve | Knowledge Graph
+→ nối Modular RAG, 2WikiMultiHopQA (Benchmark), Query Decomposition (RAG)
+
+## [2026-07-24] evolve | Retrieval Augmented Generation
+→ nối Entity-Relation Extraction, Self-verification (LLM), Agentic System with Latent Context
+
+## [2026-07-24] evolve | Multi-hop Question Answering (QA)
+→ nối Modular RAG, RepLiQA, Query Decomposition for RAG- Balancing Exploration-Exploitation
+
+## [2026-07-24] evolve | Semantic Search
+→ nối Kiến trúc tìm kiếm (Architecture Search), Thuật toán — Cascade Auto-Wikilink & df-filter
+
+## [2026-07-24] evolve | Neo4j
+→ nối Knowledge base, Vector Database
+
+## [2026-07-24] evolve | LlamaIndex
+→ nối LangChain, Awesome LLM Knowledge Bases, LLM Serving
+
+## [2026-07-24] evolve | LangChain
+→ nối Long-Context Language Model Inference, LongBench (Benchmark), Agentic System with Latent Context
+
+## [2026-07-24] evolve | Large Language Model
+→ nối Learning Layers (LLM Wiki), Two-Vault Model (LLM Wiki), Non-neural network AI
+
+## [2026-07-24] evolve | Vector Database
+→ nối Knowledge base, Knowledge Graph, Multimodal AI
+
+## [2026-07-24] ingest | 2026-05-29_Tim_hieu_ve_GraphRAG_v2
+→ 17 trang: [[GraphRAG]], [[Entity-Relation Extraction]], [[Community Detection (GraphRAG)]], [[Hybrid Retrieval (GraphRAG)]], [[Global Queries]], [[Microsoft GraphRAG]], [[FalkorDB]], [[NetworkX]], [[Knowledge Graph]], [[Retrieval Augmented Generation]], [[Multi-hop Question Answering (QA)]], [[Semantic Search]], [[Neo4j]], [[LlamaIndex]], [[LangChain]], [[Large Language Model]], [[Vector Database]]
+
+## [2026-07-24] evolve | Embedding Cache
+→ nối KV Cache Optimization, KV Cache Sharing and Disaggregation, Nén KV Cache
+
+## [2026-07-24] ingest | Embedding Cache
+→ 1 trang: [[Embedding Cache]]
+
+## [2026-07-24] update | AI Hermes (Nous Research)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Agentic RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | GraphRAG
+→ merged (8 nguồn)
+
+## [2026-07-24] update | Agentic RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Modular RAG
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Thuật toán — Reranker (Cross-Encoder)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Self-RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Modular RAG
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Modular RAG
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Retrieval Augmented Generation
+→ merged (4 nguồn)
+
+## [2026-07-24] update | Self-RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | FLARE
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Corrective RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | GraphRAG
+→ merged (8 nguồn)
+
+## [2026-07-24] update | Agentic RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Tổng quan các biến thể RAG SOTA
+→ nối Bản đồ — Các biến thể RAG SOTA, Agentic RAG Taxonomy, HyDE (RAG)
+
+## [2026-07-24] evolve | AI Hermes (Nous Research)
+→ nối LlamaIndex, LangChain, Frontier LLMs
+
+## [2026-07-24] evolve | Agentic RAG
+→ nối Agentic System with Latent Context, Knowledge Integration (AI), Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)
+
+## [2026-07-24] evolve | Query Rewriting (RAG)
+→ nối Query Decomposition (RAG), Chunk Compression (RAG), Corrective RAG
+
+## [2026-07-24] evolve | HyDE (RAG)
+→ nối Bản đồ — Các biến thể RAG SOTA, GraphRAG, Query Decomposition (RAG)
+
+## [2026-07-24] evolve | Query Expansion (RAG)
+→ nối Re-ranking (RAG), Query Decomposition for RAG- Balancing Exploration-Exploitation, Corrective RAG
+
+## [2026-07-24] evolve | Re-ranking (RAG)
+→ nối Retrieval Augmented Generation, Corrective RAG, Query Decomposition (RAG)
+
+## [2026-07-24] evolve | Chunk Compression (RAG)
+→ nối Small-to-Big Retrieval, Nén mô hình ngôn ngữ lớn, Query Decomposition (RAG)
+
+## [2026-07-24] evolve | Small-to-Big Retrieval
+→ nối Query Rewriting (RAG), Re-ranking (RAG), Self-RAG
+
+## [2026-07-24] evolve | Modular RAG Flow Patterns
+→ nối Bản đồ — Các biến thể RAG SOTA, Agentic RAG Taxonomy, Query Decomposition (RAG)
+
+## [2026-07-24] evolve | Reflection Tokens (Self-RAG)
+→ nối Self-verification (LLM), Retrieval Augmented Generation, Bản đồ — Các biến thể RAG SOTA
+
+## [2026-07-24] evolve | GraphRAG
+→ nối Re-ranking (RAG), Query Expansion (RAG), Query Rewriting (RAG)
+
+## [2026-07-24] evolve | Agentic RAG Taxonomy
+→ nối Bản đồ — Các biến thể RAG SOTA, Query Decomposition (RAG), Modular RAG
+
+## [2026-07-24] evolve | Agentic RAG
+→ nối Microsoft GraphRAG, IRCoT (Iterative Retrieval with Chain-of-Thought), Hybrid Retrieval (GraphRAG)
+
+## [2026-07-24] evolve | Modular RAG
+→ nối Chunk Compression (RAG), Query Expansion (RAG), Knowledge Integration (AI)
+
+## [2026-07-24] evolve | HyDE (RAG)
+→ nối Query Rewriting (RAG), Hybrid Retrieval (GraphRAG), Query Decomposition for RAG- Balancing Exploration-Exploitation
+
+## [2026-07-24] evolve | Thuật toán — Reranker (Cross-Encoder)
+→ nối Re-ranking (RAG), Corrective RAG, Embedding Cache
+
+## [2026-07-24] evolve | Self-RAG
+→ nối Query Rewriting (RAG), Agentic RAG Taxonomy, Chunk Compression (RAG)
+
+## [2026-07-24] evolve | RAG-MCP
+→ nối Chunk Compression (RAG), Query Expansion (RAG), Query Decomposition for RAG- Balancing Exploration-Exploitation
+
+## [2026-07-24] evolve | Modular RAG
+→ nối Microsoft GraphRAG, RAG-MCP, Hybrid Retrieval (GraphRAG)
+
+## [2026-07-24] evolve | Frontier LLMs
+→ nối LLM Serving, Long-Context Language Model Inference, LangChain
+
+## [2026-07-24] evolve | Prompt Bloat
+→ nối Frontier LLMs, LangChain, Long-Context Language Model Inference
+
+## [2026-07-24] evolve | Modular RAG
+→ nối Small-to-Big Retrieval, Reflection Tokens (Self-RAG), Global Queries
+
+## [2026-07-24] evolve | Retrieval Augmented Generation
+→ nối Chunk Compression (RAG), Long-Context Language Model Inference, Named entity recognition
+
+## [2026-07-24] evolve | Self-RAG
+→ nối Query Expansion (RAG), Self-verification (LLM), Entity-Relation Extraction
+
+## [2026-07-24] evolve | FLARE
+→ nối Reflection Tokens (Self-RAG), Re-ranking (RAG), Query Rewriting (RAG)
+
+## [2026-07-24] evolve | Corrective RAG
+→ nối Query Decomposition (RAG), Query Decomposition for RAG- Balancing Exploration-Exploitation, Microsoft GraphRAG
+
+## [2026-07-24] evolve | GraphRAG
+→ nối Chunk Compression (RAG), Small-to-Big Retrieval, Modular RAG Flow Patterns
+
+## [2026-07-24] evolve | Agentic RAG
+→ nối Thuật toán — Radar Concept Auto-Builder, Mem0, FLARE
+
+## [2026-07-24] ingest | 2026-06-21_SOTA_RAG_Variants_Overview
+→ 29 trang: [[Tổng quan các biến thể RAG SOTA]], [[AI Hermes (Nous Research)]], [[Agentic RAG]], [[Query Rewriting (RAG)]], [[HyDE (RAG)]], [[Query Expansion (RAG)]], [[Re-ranking (RAG)]], [[Chunk Compression (RAG)]], [[Small-to-Big Retrieval]], [[Modular RAG Flow Patterns]], [[Reflection Tokens (Self-RAG)]], [[GraphRAG]], [[Agentic RAG Taxonomy]], [[Agentic RAG]], [[Modular RAG]], [[HyDE (RAG)]], [[Thuật toán — Reranker (Cross-Encoder)]], [[Self-RAG]], [[RAG-MCP]], [[Modular RAG]], [[Frontier LLMs]], [[Prompt Bloat]], [[Modular RAG]], [[Retrieval Augmented Generation]], [[Self-RAG]], [[FLARE]], [[Corrective RAG]], [[GraphRAG]], [[Agentic RAG]]
+
+## [2026-07-24] ingest | Zettelkasten
+→ 1 trang: [[Zettelkasten]]

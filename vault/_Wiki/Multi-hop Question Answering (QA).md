@@ -1,12 +1,13 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
 status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Multi-hop Question Answering (QA)
@@ -28,6 +29,37 @@ updated: '2026-07-23'
 Xem thêm: Multi-hop & Bandit
 
 ## Liên quan
+- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[RepLiQA]]
+- [[Modular RAG]]
+- [[Global Queries]]
 - [[Multimodal AI]]
 - [[Cache-Augmented Generation (CAG)]]
 - [[GraphRAG]]
+
+## Cập nhật [2026-07-24]
+
+[[Multi-hop Question Answering (QA)]] là một loại tác vụ [[Hỏi đáp (QA)]] trong đó để trả lời một câu hỏi, hệ thống cần phải tổng hợp thông tin từ nhiều đoạn văn bản hoặc nhiều nguồn dữ liệu khác nhau, thường là thông qua một chuỗi các bước suy luận hoặc liên kết. Thay vì tìm kiếm một câu trả lời trực tiếp trong một đoạn văn bản duy nhất, hệ thống phải "nhảy" qua nhiều thông tin để xây dựng câu trả lời cuối cùng.
+
+**Ví dụ:**
+*   Câu hỏi: "Ai là đạo diễn của bộ phim mà diễn viên chính đã từng đoạt giải Oscar cho phim 'Parasite'?"
+    *   Bước 1: Tìm diễn viên chính của 'Parasite' (Song Kang-ho).
+    *   Bước 2: Tìm các bộ phim khác của Song Kang-ho.
+    *   Bước 3: Tìm đạo diễn của bộ phim đó.
+
+**Thách thức:**
+*   **[[Context Bottleneck]]**: Các [[Large Language Model]] (LLM) có giới hạn về độ dài ngữ cảnh, khiến việc xử lý nhiều đoạn văn bản cùng lúc trở nên khó khăn.
+*   **[[Lost in the Middle Problem]]**: LLM có thể bỏ qua thông tin quan trọng nếu nó nằm ở giữa một ngữ cảnh dài.
+*   **Liên kết thông tin**: Yêu cầu khả năng suy luận và kết nối các mảnh thông tin rời rạc.
+
+**Giải pháp:**
+*   **[[Query Decomposition (RAG)]]**: Chia câu hỏi phức tạp thành các câu hỏi con đơn giản hơn.
+*   **[[Chain-of-Thought]] (CoT)**: Hướng dẫn LLM suy luận từng bước.
+*   **[[IRCoT (Iterative Retrieval with Chain-of-Thought)]]**: Kết hợp truy xuất lặp lại với suy luận CoT.
+*   **[[GraphRAG]]**: Sử dụng [[Đồ thị tri thức (Knowledge Graphs)]] để biểu diễn mối quan hệ giữa các thực thể, giúp dễ dàng duyệt qua các liên kết và tổng hợp thông tin từ nhiều "hop". [[GraphRAG]] đặc biệt hiệu quả trong việc giải quyết các [[Multi-hop Question Answering (QA)]] bằng cách tận dụng cấu trúc đồ thị và [[Hybrid Retrieval (GraphRAG)]].
+*   **[[Agentic RAG]]**: Các [[AI Agent]] có thể lập kế hoạch và thực hiện các bước truy xuất thông tin cần thiết để trả lời câu hỏi đa bước.
+
+**Benchmarks:**
+*   [[HotpotQA (Benchmark)]]
+*   [[MuSiQue (Benchmark)]]
+*   [[2WikiMultiHopQA (Benchmark)]]

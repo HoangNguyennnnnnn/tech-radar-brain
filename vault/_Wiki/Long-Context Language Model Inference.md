@@ -26,6 +26,10 @@ updated: '2026-07-24'
 Các giải pháp này nhằm mục đích cải thiện hiệu quả và khả năng của [[Large Language Model]]s trong việc xử lý các ngữ cảnh dài, vượt qua các hạn chế của [[Full-context KV cache inference]].
 
 ## Liên quan
+- [[Retrieval Augmented Generation]]
+- [[Prompt Bloat]]
+- [[Frontier LLMs]]
+- [[LangChain]]
 - [[SGLang]]
 - [[vLLM]]
 - [[Qwen3-4B-Instruct-2507]]

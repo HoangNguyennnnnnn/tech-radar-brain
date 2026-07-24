@@ -9,7 +9,7 @@ tags:
 - type/concept
 - auto-concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Multimodal AI
@@ -22,6 +22,7 @@ Multimodal AI (AI Đa phương tiện) là một lĩnh vực của trí tuệ nh
 *   Các nghiên cứu gần đây liên tục đẩy mạnh giới hạn của Multimodal AI trong xử lý hình ảnh, video, đồ họa 3D-4D và các tác nhân thông minh, mở ra nhiều khả năng mới cho tương tác người-máy.
 
 ## Liên quan
+- [[Vector Database]]
 - [[Knowledge Integration (AI)]]
 - [[Long-Term Memory (AI)]]
 - [[Multi-hop Question Answering (QA)]]

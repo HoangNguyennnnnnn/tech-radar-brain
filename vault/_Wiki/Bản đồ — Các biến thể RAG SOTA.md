@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Bản đồ — Các biến thể RAG SOTA
@@ -39,5 +39,10 @@ updated: '2026-07-23'
 > RAG tra-cứu-lại **mỗi query**; pattern **[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]** (dự án dùng) biên dịch kiến thức **một lần** rồi giữ cập nhật. Xem [[Bản đồ — Quản lý tri thức]].
 
 ## Liên quan
+- [[Agentic RAG Taxonomy]]
+- [[Reflection Tokens (Self-RAG)]]
+- [[Modular RAG Flow Patterns]]
+- [[HyDE (RAG)]]
+- [[Tổng quan các biến thể RAG SOTA]]
 - [[Query Decomposition (RAG)]]
 - [[IRCoT (Iterative Retrieval with Chain-of-Thought)]]

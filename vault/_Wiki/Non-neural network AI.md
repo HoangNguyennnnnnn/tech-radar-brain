@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Non-neural network AI
@@ -25,6 +25,7 @@ updated: '2026-07-23'
 - Hiệu quả ngay cả khi không có dữ liệu thực (có thể kết hợp với [[Synthetic Data]]).
 
 ## Liên quan
+- [[Large Language Model]]
 - [[Applications of Network-free AI]]
 - [[Network-free AI]]
 - [[AI Hermes (Nous Research)]]

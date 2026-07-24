@@ -31,6 +31,7 @@ updated: '2026-07-24'
 Ngược lại, các phương pháp [[Nén soft-token]] như [[Latent Context Language Models (LCLMs)]] hoàn toàn tương thích với các framework suy luận mã nguồn mở, giải quyết nhiều hạn chế này.
 
 ## Liên quan
+- [[Embedding Cache]]
 - [[Latent token]]
 - [[Context Bottleneck]]
 - [[Amortized Compression]]

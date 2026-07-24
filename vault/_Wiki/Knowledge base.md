@@ -12,7 +12,7 @@ tags:
 - type/concept
 - domain/ai
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Knowledge base
@@ -30,6 +30,10 @@ Bản thân Second Brain là một dạng KB markdown nhẹ (xem [[Personal Know
 - [[Knowledge_base|Wikipedia: Knowledge base]]
 
 ## Liên quan
+- [[Vector Database]]
+- [[Neo4j]]
+- [[NetworkX]]
+- [[FalkorDB]]
 - [[Structured Knowledge Compilation]]
 - [[Hippocampus (HippoRAG)]]
 - [[KV Cache]]

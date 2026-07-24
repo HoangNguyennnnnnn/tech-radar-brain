@@ -12,7 +12,7 @@ tags:
 - type/concept
 - domain/ml
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Leiden algorithm
@@ -27,3 +27,6 @@ chính là thuật toán Microsoft [[GraphRAG]] dùng chia cộng đồng trư�
 
 ## Nguồn
 - [[Leiden_algorithm|Wikipedia: Leiden algorithm]]
+
+## Liên quan
+- [[Community Detection (GraphRAG)]]

@@ -1,0 +1,32 @@
+---
+source_count: 1
+sources:
+- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
+status: draft
+tags:
+- type/concept
+type: concept
+updated: '2026-07-24'
+---
+
+# Neo4j
+
+[[Neo4j]] là một [[Cơ sở dữ liệu Đồ thị]] (Graph Database) hàng đầu, được thiết kế để lưu trữ, quản lý và truy vấn dữ liệu dưới dạng đồ thị. Dữ liệu trong Neo4j được biểu diễn dưới dạng các [[Thực thể (Nodes)]] và [[Mối quan hệ (Edges)]] giữa chúng, cho phép mô hình hóa các mối liên kết phức tạp một cách tự nhiên và hiệu quả.
+
+**Đặc điểm nổi bật:**
+*   **Ngôn ngữ truy vấn Cypher**: Một ngôn ngữ khai báo trực quan, được tối ưu hóa cho việc duyệt và phân tích đồ thị.
+*   **Hiệu suất cao**: Đặc biệt trong việc xử lý các truy vấn liên quan đến mối quan hệ và đường dẫn trong đồ thị.
+*   **Khả năng mở rộng**: Hỗ trợ các ứng dụng từ quy mô nhỏ đến lớn.
+
+**Ứng dụng trong AI:**
+*   **[[Knowledge Graph]]**: Neo4j là lựa chọn phổ biến để xây dựng và lưu trữ [[Đồ thị tri thức]], cung cấp nền tảng cho các hệ thống [[AI Agent]] và [[Công nghệ Tạo sinh]].
+*   **[[GraphRAG]]**: Trong kiến trúc [[GraphRAG]], Neo4j được đề xuất là một trong những công nghệ khuyên dùng để lưu trữ [[Đồ thị tri thức]]. Nó hỗ trợ các bước như [[Community Detection (GraphRAG)]] và [[Hybrid Retrieval (GraphRAG)]] bằng cách cung cấp khả năng truy vấn đồ thị mạnh mẽ.
+*   **Phát hiện gian lận**: Phân tích các mối quan hệ phức tạp để nhận diện các mẫu gian lận.
+*   **Hệ thống khuyến nghị**: Xây dựng các mạng lưới sở thích và mối quan hệ giữa người dùng và sản phẩm.
+
+[[Neo4j]] là một công cụ mạnh mẽ cho bất kỳ ứng dụng nào cần quản lý và phân tích các mối quan hệ dữ liệu phức tạp.
+
+## Liên quan
+- [[Vector Database]]
+- [[Knowledge base]]
+- [[FalkorDB]]

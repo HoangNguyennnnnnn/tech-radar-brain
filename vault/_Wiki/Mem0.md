@@ -10,7 +10,7 @@ summary: 'Kiến trúc bộ nhớ dài hạn cho AI agent: trích xuất → h�
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Mem0
@@ -34,6 +34,7 @@ Khác [[A-MEM (Agentic Memory)]] (mạng Zettelkasten + tiến hoá liên kết)
 **hợp nhất fact + hiệu năng/chi phí**.
 
 ## Liên quan
+- [[Agentic RAG]]
 - [[Long-Term Memory (AI)]]
 - [[Pattern Completion (Memory)]]
 - [[Pattern Separation (Memory)]]

@@ -3,11 +3,12 @@ aliases:
 - KG
 - Knowledge Graph
 - Đồ thị tri thức
-source_count: 3
+source_count: 4
 sources:
 - '[[Knowledge_graph|Wikipedia: Knowledge graph]]'
 - '[[Graph_database|Wikipedia: Graph database]]'
 - '[[Neo4j|Wikipedia: Neo4j]]'
+- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
 status: review
 summary: Knowledge base dùng mô hình đồ thị (node = thực thể, edge = quan hệ) để biểu
   diễn tri thức liên kết.
@@ -15,7 +16,7 @@ tags:
 - domain/ai
 - type/concept
 type: concept
-updated: '2026-06-22'
+updated: '2026-07-24'
 ---
 
 # Knowledge Graph
@@ -38,4 +39,25 @@ chính nó cũng là một dạng knowledge graph nhẹ (note = node, wikilink =
 Cập nhật: Mặc dù dự án đã gỡ bỏ Neo4j/GraphDB cồng kềnh, nhưng ở dưới nền (VaultFS Local), hệ thống vẫn đang sử dụng SQLite để cache vector và index đồ thị siêu nhẹ. Khẳng định: [[Obsidian (software)|Obsidian]] + SQLite là combo chuẩn cho $0 hạ tầng.
 
 ## Liên quan
+- [[Vector Database]]
+- [[Query Decomposition (RAG)]]
+- [[2WikiMultiHopQA (Benchmark)]]
+- [[Modular RAG]]
+- [[Microsoft GraphRAG]]
 - [[Awesome LLM Knowledge Bases]]
+
+## Cập nhật [2026-07-24]
+
+[[Knowledge Graph]] (Đồ thị tri thức) là một cấu trúc dữ liệu biểu diễn thông tin dưới dạng mạng lưới các [[Thực thể (Nodes)]] (ví dụ: người, địa điểm, khái niệm) và [[Mối quan hệ (Edges)]] giữa chúng. Mỗi mối quan hệ thường có một loại cụ thể (ví dụ: "là tác giả của", "làm việc tại").
+
+**Ứng dụng trong AI:**
+[[Knowledge Graph]] đóng vai trò quan trọng trong nhiều hệ thống [[AI Agent]] và [[Công nghệ Tạo sinh]], đặc biệt là trong [[Retrieval Augmented Generation]] (RAG) nâng cao.
+*   **[[GraphRAG]]**: Là một sự kết hợp mạnh mẽ giữa [[Đồ thị tri thức]] và RAG truyền thống. Trong [[GraphRAG]], [[Large Language Model]] (LLM) được sử dụng để thực hiện [[Entity-Relation Extraction]], trích xuất các [[Thực thể (Nodes)]] và [[Mối quan hệ (Edges)]] từ văn bản để xây dựng đồ thị. Sau đó, đồ thị này được sử dụng để hỗ trợ [[Hybrid Retrieval (GraphRAG)]] và [[Community Detection (GraphRAG)]], giúp giải quyết các [[Multi-hop Question Answering (QA)|câu hỏi đa bước]] và [[Global Queries]] mà RAG truyền thống gặp khó khăn.
+*   **[[Knowledge Integration (AI)]]**: Đồ thị tri thức là nền tảng lý tưởng để tích hợp thông tin từ nhiều nguồn khác nhau, tạo ra một cái nhìn toàn diện và có cấu trúc.
+*   **[[Semantic Search]]**: Cải thiện khả năng tìm kiếm bằng cách hiểu ngữ nghĩa và mối quan hệ giữa các khái niệm, không chỉ dựa vào từ khóa.
+
+**Công nghệ liên quan:**
+*   **[[Cơ sở dữ liệu Đồ thị]]**: Các hệ thống như [[Neo4j]] và [[FalkorDB]] được thiết kế để lưu trữ và truy vấn [[Knowledge Graph]] một cách hiệu quả.
+*   **Thư viện**: [[NetworkX]] là một thư viện Python phổ biến để làm việc với đồ thị.
+
+[[Đồ thị tri thức]] giúp các hệ thống AI có khả năng suy luận, giải thích và cung cấp thông tin chính xác hơn bằng cách cung cấp một cấu trúc ngữ cảnh phong phú.

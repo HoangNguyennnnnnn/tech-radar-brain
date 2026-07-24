@@ -12,7 +12,7 @@ tags:
 - type/concept
 - domain/ai
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Named entity recognition
@@ -30,4 +30,6 @@ Thực thể thường được gắn vào khung [[Ontology (information science
 - [[Named_entity_recognition|Wikipedia: Named-entity recognition]]
 
 ## Liên quan
+- [[Retrieval Augmented Generation]]
+- [[Entity-Relation Extraction]]
 - [[Open Information Extraction (OpenIE)]]

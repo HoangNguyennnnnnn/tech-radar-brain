@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Self-verification (LLM)
@@ -34,6 +34,9 @@ Các phương pháp [[Self-verification (LLM)|self-verification]] thường bao 
 [[Self-verification (LLM)|Self-verification]] thường được coi là một phần của nhóm các phương pháp [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]], vì nó diễn ra sau khi mô hình đã bắt đầu tạo ra đầu ra. Nó cũng có mối liên hệ chặt chẽ với [[Chain-of-Thought]] vì cả hai đều liên quan đến việc tạo ra các bước suy luận trung gian.
 
 ## Liên quan
+- [[Self-RAG]]
+- [[Reflection Tokens (Self-RAG)]]
+- [[Retrieval Augmented Generation]]
 - [[Nén mô hình ngôn ngữ lớn]]
 - [[LLM-as-Judge Evaluation]]
 - [[LLM Serving]]

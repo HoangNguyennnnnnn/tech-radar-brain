@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # IRCoT (Iterative Retrieval with Chain-of-Thought)
@@ -26,6 +26,7 @@ updated: '2026-07-23'
 *   Thú vị hơn, [[HippoRAG]] có thể được kết hợp với IRCoT để mang lại những cải tiến đáng kể hơn nữa, cho thấy chúng có thể bổ sung cho nhau.
 
 ## Liên quan
+- [[Agentic RAG]]
 - [[Knowledge Integration (AI)]]
 - [[GraphRAG]]
 - [[Bản đồ — Các biến thể RAG SOTA]]

@@ -23,6 +23,9 @@ Trong hệ thống này, [[AI Agent]] có khả năng "lướt qua" một ngữ 
 Hệ thống này tận dụng khả năng nén chất lượng cao và bảo toàn hiệu suất của LCLMs để mở rộng khả năng của [[AI Agent]] trong việc tương tác với và lý luận trên các ngữ cảnh phức tạp và rộng lớn.
 
 ## Liên quan
+- [[Agentic RAG]]
+- [[LangChain]]
+- [[Retrieval Augmented Generation]]
 - [[Kiến trúc tìm kiếm (Architecture Search)]]
 - [[Pooling method (LCLM)]]
 - [[LCLM (Latent Context Language Models)]]

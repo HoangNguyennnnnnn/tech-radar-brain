@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Query Decomposition (RAG)
@@ -33,6 +33,16 @@ Kết hợp với [[Multi-Armed Bandit (MAB)]] để phân bổ ngân sách truy
 **Liên quan đến:** [[Retrieval Augmented Generation]], [[Query Decomposition for RAG: Balancing Exploration-Exploitation]], [[Multi-hop Question Answering (QA)]], [[Prompt engineering]], [[Large Language Model]].
 
 ## Liên quan
+- [[Corrective RAG]]
+- [[Agentic RAG Taxonomy]]
+- [[Modular RAG Flow Patterns]]
+- [[Chunk Compression (RAG)]]
+- [[Re-ranking (RAG)]]
+- [[HyDE (RAG)]]
+- [[Query Rewriting (RAG)]]
+- [[Knowledge Graph]]
+- [[Microsoft GraphRAG]]
+- [[Global Queries]]
 - [[Bản đồ — Các biến thể RAG SOTA]]
 - [[Modular RAG]]
 - [[GraphRAG]]

@@ -11,7 +11,7 @@ tags:
 - type/concept
 - project/algorithms
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Thuật toán — Cascade Auto-Wikilink & df-filter
@@ -97,6 +97,7 @@ Chất lượng đồ thị `wikilink` do cascade tạo **chính là đầu vào
 - **df / idf** trực giác chung với [[Thuật toán — BM25]] (Spärck Jones).
 
 ## Liên quan
+- [[Semantic Search]]
 - [[Thuật toán — Reranker (Cross-Encoder)]]
 - [[Thuật toán — Prune Generic Links]] · [[Thuật toán — Graph Boost (PPR)]] · [[Cosine similarity]] · [[Named entity recognition]]
 - [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]]

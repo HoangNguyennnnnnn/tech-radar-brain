@@ -21,5 +21,6 @@ updated: '2026-07-24'
 *   [[HippoRAG]] đã cho thấy những cải thiện đáng kể về hiệu suất (khoảng 3 điểm) so với các phương pháp [[Retrieval Augmented Generation|RAG]] hiện tại trên bộ dữ liệu [[MuSiQue (Benchmark)]].
 
 ## Liên quan
+- [[GraphRAG]]
 - [[LongBench (Benchmark)]]
 - [[RepLiQA]]

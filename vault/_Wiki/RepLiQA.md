@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # RepLiQA
@@ -26,6 +26,7 @@ updated: '2026-07-23'
 **Liên quan:** [[WiCER]], [[Compilation Gap]], [[Full-context KV cache inference]], [[Attention Dilution]], [[Information Loss (Compilation)]], [[Policygenius (Corpus)]], [[Large Language Model]].
 
 ## Liên quan
+- [[Multi-hop Question Answering (QA)]]
 - [[HotpotQA (Benchmark)]]
 - [[2WikiMultiHopQA (Benchmark)]]
 - [[MuSiQue (Benchmark)]]

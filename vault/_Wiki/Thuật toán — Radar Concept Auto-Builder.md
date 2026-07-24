@@ -9,7 +9,7 @@ tags:
 - type/concept
 - project/algorithms
 type: concept
-updated: 2026-07-22
+updated: '2026-07-24'
 ---
 
 # Thuật toán — Radar Concept Auto-Builder
@@ -38,5 +38,6 @@ powershell -File scripts\schedule-nightly.ps1
 ```
 
 ## Liên quan
+- [[Agentic RAG]]
 - [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]] · [[Thuật toán — Cascade Auto-Wikilink & df-filter]]
 - [[Nightly Dreaming (LLM Wiki)]] · [[Two-Vault Model (LLM Wiki)]]

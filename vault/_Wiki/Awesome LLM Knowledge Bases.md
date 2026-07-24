@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Awesome LLM Knowledge Bases
@@ -50,5 +50,6 @@ Nếu wiki quá lớn, các công cụ [[Retrieval Augmented Generation|RAG]] h�
 Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghép (building blocks) phù hợp khi bạn muốn tự xây dựng một hệ thống LLM Wiki cho riêng mình, thay vì dùng một giải pháp đóng gói sẵn.
 
 ## Liên quan
+- [[LlamaIndex]]
 - [[Structured Knowledge Compilation]]
 - [[Knowledge Graph]]

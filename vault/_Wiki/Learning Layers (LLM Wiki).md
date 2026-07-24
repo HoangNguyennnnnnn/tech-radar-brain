@@ -5,7 +5,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Learning Layers (LLM Wiki)
@@ -27,4 +27,5 @@ Trong kiến trúc Second Brain, Lớp Học tập hoạt động bằng cách s
 Bằng cách này, hệ thống không chỉ "giữ" kiến thức hộ bạn, mà còn ép bạn phải "tiêu hóa" kiến thức đó một cách khoa học nhất.
 
 ## Liên quan
+- [[Large Language Model]]
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]

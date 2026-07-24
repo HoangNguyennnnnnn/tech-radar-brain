@@ -12,6 +12,7 @@ bị bỏ qua khi standalone → rơi thẳng xuống fallback.
 from __future__ import annotations
 
 import logging
+import os
 
 from .config import get_settings
 
@@ -36,6 +37,34 @@ def _is_quota_exhausted(exc: BaseException) -> bool:
     return any(n in msg for n in needles)
 
 
+def _gemini_keys() -> list[str]:
+    """Các Gemini API key để XOAY VÒNG (gấp đôi quota free-tier): GEMINI_API_KEY [+ _2 …].
+
+    Free-tier tính quota theo KEY/project → 2 key = 2 bucket RPD. complete() thử key kế khi key
+    trước dính quota/429, TRƯỚC khi hạ xuống model fallback yếu hơn. Rỗng → litellm tự đọc env.
+    """
+    out: list[str] = []
+    for var in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3"):
+        v = (os.environ.get(var) or "").strip()
+        if v and v not in out:
+            out.append(v)
+    return out
+
+
+def _attempts(chain: list[str]) -> list[tuple[str, str | None]]:
+    """Làm phẳng [model] → [(model, api_key)]: model ``gemini/`` thử LẦN LƯỢT mọi key (xoay vòng);
+    model khác 1 lần (``None`` → litellm tự đọc key env). Giữ thứ tự: cạn CẢ key của model MẠNH
+    rồi mới hạ cấp fallback → tận dụng tối đa quota trước khi giảm chất lượng."""
+    keys = _gemini_keys()
+    out: list[tuple[str, str | None]] = []
+    for m in chain:
+        if m.startswith("gemini/") and len(keys) > 1:
+            out.extend((m, k) for k in keys)
+        else:
+            out.append((m, None))
+    return out
+
+
 def _model_chain(model_override: str | None, task: str = "default") -> list[str]:
     """Danh sách model để thử lần lượt: [chính theo task] + [fallback...].
 
@@ -53,7 +82,6 @@ def _model_chain(model_override: str | None, task: str = "default") -> list[str]
     # Skip "antigravity" if not running under Antigravity IDE
     # (Antigravity MCP would set a marker env var when calling)
     if primary == "antigravity":
-        import os
         is_under_antigravity = os.getenv("ANTIGRAVITY_MCP_MODE") == "true"
         if not is_under_antigravity:
             # Not under Antigravity → skip antigravity, go straight to fallback
@@ -101,28 +129,27 @@ def complete(
     temp = s.llm_temperature if temperature is None else temperature
 
     chain = _model_chain(model, task=task)
+    attempts = _attempts(chain)              # (model, key) — model gemini xoay vòng đủ key trước
     logger.debug("LLM chain (task=%s): %s", task, " → ".join(chain))
 
     last_exc: Exception | None = None
-    for i, m in enumerate(chain):
+    for idx, (m, key) in enumerate(attempts):
         try:
             logger.info(f"Calling LLM: {m}")
-            # num_retries=0: free-tier mỗi model có RPD riêng — 429/quota → ĐỔI model ngay
-            # (retry cùng gemini-2.5-flash khi RPD=20 đã cạn chỉ đốt thời gian + spam lỗi).
+            # num_retries=0: free-tier mỗi model có RPD riêng — 429/quota → ĐỔI (key rồi model) ngay
+            # (retry cùng bucket đã cạn chỉ đốt thời gian + spam lỗi).
+            kw = {"api_key": key} if key else {}
             resp = litellm.completion(
-                model=m, messages=messages, temperature=temp, num_retries=0,
+                model=m, messages=messages, temperature=temp, num_retries=0, **kw,
             )
             logger.info(f"✓ {m} responded ({len(resp.choices[0].message.content or '')} chars)")
             return resp.choices[0].message.content or ""
-        except Exception as e:  # quota/auth/network — thử model kế tiếp nếu còn
+        except Exception as e:  # quota/auth/network — thử (key kế / model kế) nếu còn
             last_exc = e
-            if i + 1 < len(chain):
+            if idx + 1 < len(attempts):
                 why = "quota ngày/free-tier cạn" if _is_quota_exhausted(e) else type(e).__name__
-                logger.warning(
-                    "Model %s lỗi (%s); thử fallback %s",
-                    m, why, chain[i + 1],
-                )
+                logger.warning("Model %s lỗi (%s); thử %s", m, why, attempts[idx + 1][0])
                 continue
             raise
-    assert last_exc is not None  # không bao giờ tới đây (chain luôn ≥ 1)
+    assert last_exc is not None  # không bao giờ tới đây (attempts luôn ≥ 1)
     raise last_exc

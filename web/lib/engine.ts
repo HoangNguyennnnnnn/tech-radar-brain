@@ -1,6 +1,6 @@
 import { spawn, type ChildProcessWithoutNullStreams } from "node:child_process";
 import readline from "node:readline";
-import { REPO_ROOT, UV_PATH, WEB_CHEAP_MODEL, WEB_LLM_MODEL } from "./config";
+import { REPO_ROOT, UV_PATH, WEB_CHEAP_MODEL, WEB_COMPILE_MODEL, WEB_LLM_MODEL } from "./config";
 
 /** WORKER PYTHON THƯỜNG TRỰC.
  *
@@ -38,14 +38,14 @@ function spawnWorker(): Worker {
       env: {
         ...process.env,
         SB_LLM_MODEL: WEB_LLM_MODEL,     // override 'antigravity' trong .env (chỉ chạy trong IDE)
-        SB_LLM_COMPILE: WEB_LLM_MODEL,   // suy luận nặng (đa-bước/ingest) — Flash-Lite 500 RPD
+        SB_LLM_COMPILE: WEB_COMPILE_MODEL, // ingest/consolidate — Flash ĐẦY ĐỦ (không rụng công thức)
         SB_LLM_CHEAP: WEB_CHEAP_MODEL,   // chat auto + radar — RPD cao, hết 'too many requests'
         // Ép fallback vào worker (đừng phụ thuộc dotenv cũ còn cache / process cha thiếu).
-        // Không gồm gemini-2.5-flash (~20 RPD free — đúng model đã báo 429 "hết token").
+        // Bỏ claude-haiku (tài khoản Anthropic hết credit → mỗi lần fallback phí 1 call + trễ).
         SB_LLM_FALLBACK:
           process.env.SB_LLM_FALLBACK ||
-          "gemini/gemini-3.1-flash-lite,gemini/gemini-3.5-flash-lite," +
-            "gemini/gemini-2.5-flash-lite,anthropic/claude-haiku-4-5-20251001",
+          "gemini/gemini-3.5-flash-lite,gemini/gemini-3.1-flash-lite," +
+            "gemini/gemini-2.5-flash-lite",
         PYTHONIOENCODING: "utf-8",
         PYTHONUTF8: "1",
       },

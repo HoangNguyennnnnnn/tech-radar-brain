@@ -828,6 +828,58 @@ def wiki_gate(
     raise typer.Exit(1)
 
 
+@wiki_app.command("consolidate")
+def wiki_consolidate(
+    title: str = typer.Argument("", help="1 trang cụ thể (bỏ trống = mọi trang bị lặp)"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định DRY-RUN)"),
+    cap: int = typer.Option(0, "--cap", help="Giới hạn số trang gộp (0 = không giới hạn)"),
+    min_blocks: int = typer.Option(
+        2, "--min-blocks", help="Ngưỡng số block '## Cập nhật' coi là lặp"
+    ),
+) -> None:
+    """Gộp trang bị LẶP (nhiều '## Cập nhật') → 1 trang mạch lạc, HOẶC TÁCH nhiều note nhỏ (LLM).
+
+    Dọn di sản trang phình do merge_page append. Trang quá dài/nhiều concept → split === PAGE ===.
+    DRY-RUN mặc định. Model: task=compile (gemini-3.5-flash).
+    """
+    from . import wiki
+
+    vault = get_settings().vault_path
+    if title:
+        if not apply:
+            pf = wiki.wiki_dir(vault) / f"{wiki.safe_title(title)}.md"
+            n = pf.read_text(encoding="utf-8").count("## Cập nhật") if pf.exists() else 0
+            console.print(
+                f"[yellow]DRY-RUN[/]: [[{title}]] có {n} block 'Cập nhật'. [b]--apply[/] để gộp."
+            )
+            return
+        with console.status(f"LLM gộp [[{title}]]..."):
+            r = wiki.consolidate_page(vault, title)
+        if r.get("error"):
+            console.print(f"[red]{r['error']}[/]")
+        else:
+            extra = f" · tách {r['split']} trang con" if r.get("split") else ""
+            console.print(
+                f"[green]✓ Gộp [[{r['title']}]]: {r['old_len']}→{r['new_len']} ký tự{extra}.[/]"
+            )
+        return
+    res = wiki.consolidate(vault, apply=apply, cap=cap, min_blocks=min_blocks)
+    if not apply:
+        console.print(f"[yellow]DRY-RUN[/]: {res['count']} trang bị lặp (≥{min_blocks} block):")
+        for t, n, ln in res["bloated"][:30]:
+            console.print(f"  · [[{t}]] — {n} block · {ln} ký tự")
+        if res["count"]:
+            console.print("[dim]→ thêm --apply để LLM gộp/tách (tốn token; --cap N giới hạn)[/]")
+        return
+    console.print(f"[green]✓ Đã gộp {res['count']} trang" + (
+        f", {len(res['failed'])} lỗi." if res.get("failed") else "."))
+    for r in res["consolidated"][:30]:
+        extra = f" · tách {r.get('split', 0)}" if r.get("split") else ""
+        console.print(f"  · [[{r['title']}]] {r['old_len']}→{r['new_len']}{extra}")
+    for r in (res.get("failed") or [])[:10]:
+        console.print(f"  [red]· [[{r.get('title','?')}]] {r.get('error')}[/]")
+
+
 @wiki_app.command("errorbook")
 def wiki_errorbook(
     fix: bool = typer.Option(False, "--fix", help="Layer-1 tự sửa (rebuild index) + đóng lỗi hết"),

@@ -29,7 +29,7 @@ WIKI_SUBDIR = "_Wiki"
 _NAV_TYPES = {"moc", "guide"}
 # Số ký tự nguồn raw đưa vào prompt ingest. Capture lưu ĐỦ; còn đây bị chặn bởi context
 # window của LLM (không thể vô hạn). 12000 ký tự ≈ 3K token — đủ cho bài/gist dài.
-_SRC_LIMIT = 12000
+_SRC_LIMIT = 48000    # ~12K token: paper dài (eval/bảng nằm CUỐI bài) không bị cắt cụt trước LLM
 _STOP = set(
     "the a an of to in and or is are was were be been being for on at by with as that this "
     "it its from which who whom what when where how why his her their he she they them you "
@@ -1619,6 +1619,9 @@ def _compile_prompt(
         "(người/sản phẩm/kỹ thuật/thuật ngữ).\n"
         "- Diễn giải tiếng Việt, giữ thuật ngữ tiếng Anh; TÍCH HỢP không chép; gắn cờ "
         "'> ⚠️ Mâu thuẫn:' nếu trái claim cũ.\n"
+        "- GIỮ NGUYÊN VĂN thông tin ĐỊNH LƯỢNG: công thức/phương trình (LaTeX $...$ hoặc "
+        "$$...$$), số liệu & kết quả benchmark, bảng đánh giá — chép ĐÚNG số/ký hiệu, KHÔNG "
+        "diễn giải bỏ số hay lược công thức. Đây là phần dễ mất nhất khi tóm tắt.\n"
         "- Nối các trang bằng [[Tên trang]] CHỈ khi đích có trong danh sách ĐÃ CÓ bên dưới "
         "HOẶC là trang bạn tạo cùng lần (các khối === PAGE ===). "
         "KHÔNG bọc tên trang đang viết thành [[link]] (self-link). "
@@ -2012,6 +2015,46 @@ def resolve_action(vault: str | Path, title: str, *, body: str = "") -> dict:
     return {"action": "add", "target": title_s}
 
 
+_WORD_RE = re.compile(r"\w+", re.UNICODE)
+_NUM_RE = re.compile(r"\d[\d.,]*")
+_MATH_RE = re.compile(r"\$[^$\n]+\$")
+
+
+def _content_words(text: str) -> set[str]:
+    return {w.lower() for w in _WORD_RE.findall(text) if len(w) >= 2}
+
+
+def _novel_blocks(existing_body: str, addition: str, *, contain: float = 0.82) -> str:
+    """Giữ CHỈ đoạn MỚI trong ``addition`` so với ``existing_body`` (0-LLM, chống lặp block).
+
+    Đoạn bị coi TRÙNG (bỏ) khi ≥``contain`` từ-có-nghĩa của nó ĐÃ nằm trong trang cũ, HOẶC gần
+    y hệt (norm-text là con của trang cũ). Thiên về GIỮ (zero-loss): đoạn mang SỐ benchmark mới
+    hoặc CÔNG THỨC $…$ mới → luôn giữ (chống mất định lượng — đúng nỗi lo mất eval/công thức).
+    Rỗng trả về ⇒ caller (merge_page) coi như noop, không dán '## Cập nhật' thừa.
+    """
+    ex_words = _content_words(existing_body)
+    ex_nums = set(_NUM_RE.findall(existing_body))
+    ex_math = set(_MATH_RE.findall(existing_body))
+    ex_norm = _norm_text(existing_body)
+    kept: list[str] = []
+    for block in re.split(r"\n\s*\n", addition):
+        b = block.strip()
+        if not b:
+            continue
+        words = _content_words(b)
+        if not words:                                  # thuần ký hiệu/heading → giữ (rẻ, vô hại)
+            kept.append(b)
+            continue
+        if (set(_NUM_RE.findall(b)) - ex_nums) or (set(_MATH_RE.findall(b)) - ex_math):
+            kept.append(b)                             # có số/công thức MỚI → giữ chắc (zero-loss)
+            continue
+        overlap = len(words & ex_words) / len(words)
+        if overlap >= contain or _norm_text(b) in ex_norm:
+            continue                                   # trùng nghĩa (đã có ≥82% từ) → bỏ
+        kept.append(b)
+    return "\n\n".join(kept)
+
+
 def merge_page(
     vault: str | Path,
     title: str,
@@ -2057,6 +2100,11 @@ def merge_page(
         )
         action = "conflict"
     else:
+        # 0-LLM chống lặp: chỉ giữ đoạn THẬT SỰ mới so với trang cũ. Không còn gì mới → noop
+        # (đây là gốc của bệnh 6 block '## Cập nhật' lặp lại cùng 1 khái niệm).
+        addition = _novel_blocks(existing.body, addition)
+        if not addition.strip():
+            return {"page": str(page_file), "action": "noop", "title": title}
         section = f"\n\n## Cập nhật [{today}]\n\n{addition}\n"
         action = "merged"
     # Quét lại toàn thân: gỡ self-link / dangling cũ còn sót từ lần ghi trước.
@@ -2109,6 +2157,102 @@ def supersede_claim(
     return {
         "page": str(page_file), "action": "superseded", "title": title, "found_old": bool(found),
     }
+
+
+def consolidate_page(vault: str | Path, title: str) -> dict:
+    """LLM DỌN 1 trang bị LẶP/PHÌNH → 1 trang mạch lạc, HOẶC TÁCH thành nhiều trang nhỏ liên kết.
+
+    Chống mất mát: dặn giữ mọi fact/số liệu/công thức $…$/bảng/[[link]] + callout ⚠️ Mâu thuẫn +
+    '## Đã thay thế'. TÁCH khi trang quá dài / gộp nhiều khái niệm con → mỗi trang GỌN (đủ nhỏ cho
+    model yếu đọc/truy vấn về sau) + nối [[link]] kiểu LLM-Wiki. Trang chính OVERWRITE (giữ
+    frontmatter gốc); trang con MỚI tạo qua write_page, trang con TRÙNG tên có sẵn → bỏ (link tự
+    resolve, KHÔNG đè). task=compile (gemini-3.5-flash). Dùng dọn di sản merge_page append cũ.
+    """
+    from . import llm
+
+    main_title = safe_title(title)
+    page_file = wiki_dir(vault) / f"{main_title}.md"
+    if not page_file.exists():
+        return {"error": f"không có trang [[{title}]]"}
+    note = load_note(page_file)
+    prompt = (
+        "Trang wiki dưới đây bị LẶP/PHÌNH: nhiều block '## Cập nhật' cùng khái niệm. Hãy DỌN:\n"
+        "- GỘP đoạn trùng nghĩa; bỏ nhắc lại; xoá tiêu đề '## Cập nhật [..]'. GIỮ MỌI fact, số "
+        "liệu benchmark, công thức ($...$), bảng và [[link]] — KHÔNG mất gì.\n"
+        "- NẾU trang quá dài HOẶC gộp NHIỀU khái niệm con → TÁCH: 1 trang chính + các trang con "
+        "(mỗi khái niệm/thực thể đáng có trang riêng), nối bằng [[Tên trang]]. Mỗi trang GỌN.\n"
+        "- GIỮ callout '> [!warning] Mâu thuẫn' và '## Đã thay thế (lịch sử)' nếu có.\n"
+        f"- Trang chính PHẢI giữ đúng tên: {note.title}\n"
+        "TRẢ VỀ mỗi trang MỘT khối (KHÔNG frontmatter, KHÔNG lời dẫn):\n"
+        "=== PAGE: <Tên trang> ===\n<body markdown có [[link]]>\n\n"
+        f"# Trang gốc: {note.title}\n{note.body[:_SRC_LIMIT]}"
+    )
+    try:
+        out = llm.complete(prompt, task="compile")
+    except Exception as e:  # noqa: BLE001 — LLM lỗi → giữ nguyên trang, báo lỗi
+        return {"error": str(e), "title": note.title}
+    pages = _parse_pages(out, note.title)
+    if not pages:
+        return {"error": "LLM trả rỗng", "title": note.title}
+    old_len = len(note.body)
+    today = datetime.date.today().isoformat()
+    batch = {safe_title(t) for t, _ in pages}
+    link_ctx = build_link_sanitize_ctx(vault, extra_titles=batch)
+    # Trang chính = trang khớp tên gốc, không có thì trang đầu (LUÔN overwrite file gốc).
+    main_idx = next((i for i, (t, _) in enumerate(pages) if safe_title(t) == main_title), 0)
+    written: list[str] = []
+    new_len = old_len
+    for i, (t, b) in enumerate(pages):
+        ts = safe_title(t)
+        if i == main_idx:
+            body = sanitize_wikilinks(
+                b, page_title=main_title,
+                allowed=link_ctx.allowed | {main_title}, alias_map=link_ctx.alias_map,
+            )
+            meta = dict(note.meta)
+            meta["updated"] = today
+            save_note(Note(path=page_file, meta=meta, body=body))
+            new_len = len(body)
+            written.append(main_title)
+        elif (wiki_dir(vault) / f"{ts}.md").exists():
+            continue                                   # trang con đã có → link resolve, KHÔNG đè
+        else:
+            write_page(vault, ts, b, sources=note.meta.get("sources") or [],
+                       page_type="concept", link_ctx=link_ctx)
+            written.append(ts)
+    rebuild_index(vault)
+    log_event(vault, "consolidate", note.title,
+              f"→ {old_len}→{new_len} ký tự, {len(written)} trang (tách {len(written) - 1})")
+    return {"title": note.title, "old_len": old_len, "new_len": new_len,
+            "pages": written, "split": len(written) - 1, "action": "consolidated"}
+
+
+def bloated_pages(vault: str | Path, *, min_blocks: int = 2) -> list[tuple[str, int, int]]:
+    """Trang LẶP: có ≥``min_blocks`` block '## Cập nhật' (di sản merge_page append). 0 LLM.
+    Trả [(title, số_block, độ_dài)] sắp theo số block giảm dần."""
+    out = [
+        (p.title, p.body.count("## Cập nhật"), len(p.body))
+        for p in iter_wiki_pages(vault)
+    ]
+    out = [x for x in out if x[1] >= min_blocks]
+    out.sort(key=lambda x: (x[1], x[2]), reverse=True)
+    return out
+
+
+def consolidate(
+    vault: str | Path, *, apply: bool = False, cap: int = 0, min_blocks: int = 2
+) -> dict:
+    """Gộp mọi trang bị LẶP → 1 trang mạch lạc (LLM). DRY-RUN mặc định (chỉ liệt kê)."""
+    bloated = bloated_pages(vault, min_blocks=min_blocks)
+    if cap > 0:
+        bloated = bloated[:cap]
+    if not apply:
+        return {"apply": False, "bloated": bloated, "count": len(bloated)}
+    done, failed = [], []
+    for title, _, _ in bloated:
+        r = consolidate_page(vault, title)
+        (failed if r.get("error") else done).append(r)
+    return {"apply": True, "consolidated": done, "failed": failed, "count": len(done)}
 
 
 def pages_referencing(vault: str | Path, title: str) -> list[str]:

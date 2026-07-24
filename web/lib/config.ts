@@ -28,5 +28,11 @@ export const WEB_LLM_MODEL = process.env.SB_WEB_LLM_MODEL || "gemini/gemini-3.5-
 // Model cho việc RẺ/BATCH (chat "Tự động" + radar gom tin): dùng bản RPD CAO — Gemini 3.1 Flash
 // Lite = 500 request/ngày (vs 20 của 2.5 Flash). Nút thắt free-tier là SỐ REQUEST/ngày chứ không
 // phải token (TPM 250K hiếm khi cạn) → dùng model RPD cao để hết lỗi 'too many requests', nhất là
-// radar. Đổi qua SB_WEB_CHEAP_MODEL. (Compile/đa-bước vẫn dùng WEB_LLM_MODEL cho chất lượng.)
+// radar. Đổi qua SB_WEB_CHEAP_MODEL.
 export const WEB_CHEAP_MODEL = process.env.SB_WEB_CHEAP_MODEL || "gemini/gemini-3.1-flash-lite";
+
+// Model COMPILE (ingest/consolidate — biên dịch nguồn → wiki): dùng bản Flash ĐẦY ĐỦ (không -lite).
+// Ingest hiếm chạy (vài paper) nên chất lượng quan trọng hơn RPD; flash-lite tóm tắt tay to → RỤNG
+// công thức/số liệu benchmark (đúng bệnh "mất thông tin"). gemini-3.5-flash mạnh hơn hẳn flash-lite,
+// vẫn RPD ổn cho việc thưa. Đổi qua SB_WEB_COMPILE_MODEL. (Claude hết credit nên không dùng được.)
+export const WEB_COMPILE_MODEL = process.env.SB_WEB_COMPILE_MODEL || "gemini/gemini-3.5-flash";

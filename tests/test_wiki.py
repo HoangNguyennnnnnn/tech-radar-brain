@@ -1219,3 +1219,75 @@ def test_casefold_collisions_pure():
     assert wiki._casefold_collisions(["Foo", "Bar"]) == []
     assert wiki._casefold_collisions(["Sức khỏe", "sức khỏe"]) == ["Sức khỏe.md ↔ sức khỏe.md"]
     assert wiki._casefold_collisions(["A", "a", "A"]) == ["A.md ↔ a.md"]   # báo 1 lần/cặp
+
+
+def test_novel_blocks_drops_duplicate_keeps_new():
+    existing = "GraphRAG là retrieval trên đồ thị tri thức. Dùng cho multi-hop."
+    add = (
+        "GraphRAG là retrieval trên đồ thị tri thức.\n\n"   # trùng nghĩa → bỏ
+        "Điểm mới: hỗ trợ streaming ingest."                # mới → giữ
+    )
+    out = wiki._novel_blocks(existing, add)
+    assert "streaming ingest" in out                        # đoạn mới GIỮ
+    assert "retrieval trên đồ thị" not in out               # đoạn trùng BỎ
+
+
+def test_novel_blocks_protects_numbers_and_formulas():
+    # Zero-loss định lượng: đoạn mang SỐ mới / CÔNG THỨC mới luôn giữ dù trùng từ ngữ nhiều.
+    existing = "Mô hình đạt độ chính xác cao trên benchmark."
+    assert "91.0" in wiki._novel_blocks(existing, existing[:-1] + ": 91.0 hit@1.")
+    assert "$L" in wiki._novel_blocks("Mô tả loss.", r"Loss $L = \|v-u\|^2$.")
+
+
+def test_merge_page_noop_when_fully_duplicate(tmp_path: Path):
+    # Chống LẶP (gốc bệnh 6 block): merge nội dung ĐÃ có → noop, KHÔNG dán '## Cập nhật' thừa.
+    wiki.write_page(tmp_path, "K", "Khái niệm A. Khái niệm B rất quan trọng.", page_type="concept")
+    res = wiki.merge_page(tmp_path, "K", "Khái niệm A. Khái niệm B rất quan trọng.")
+    assert res["action"] == "noop"
+    assert (tmp_path / "_Wiki" / "K.md").read_text(encoding="utf-8").count("## Cập nhật") == 0
+
+
+def test_bloated_pages_detects_stacked_updates(tmp_path: Path):
+    _page(tmp_path, "Phình",
+          "gốc.\n\n## Cập nhật [2026-07-01]\n\nx\n\n## Cập nhật [2026-07-02]\n\ny\n")
+    _page(tmp_path, "Sạch", "một block thôi.")
+    titles = [t for t, _, _ in wiki.bloated_pages(tmp_path, min_blocks=2)]
+    assert "Phình" in titles and "Sạch" not in titles
+
+
+def test_consolidate_page_rewrites_and_keeps_frontmatter(tmp_path: Path, monkeypatch):
+    _page(tmp_path, "Lặp", "gốc dài dòng.\n\n## Cập nhật [d]\n\nlặp lại gốc dài dòng.\n",
+          sources="[s1]", source_count=1)
+    import secondbrain.llm as llm
+
+    monkeypatch.setattr(llm, "complete", lambda p, **k: "=== PAGE: Lặp ===\nBản gộp gọn.\n")
+    r = wiki.consolidate_page(tmp_path, "Lặp")
+    assert r["action"] == "consolidated" and r["split"] == 0
+    note = wiki.load_note(tmp_path / "_Wiki" / "Lặp.md")
+    assert "Bản gộp gọn" in note.body and note.body.count("## Cập nhật") == 0
+    assert note.meta.get("sources") == ["s1"]              # frontmatter GIỮ
+
+
+def test_consolidate_page_splits_into_linked_notes(tmp_path: Path, monkeypatch):
+    # Phình quá → TÁCH: trang chính overwrite + trang con MỚI, nối [[link]] (đủ nhỏ cho model yếu).
+    _page(tmp_path, "Big", "khối lớn A.\n\n## Cập nhật [d]\n\nkhối lớn B.\n", sources="[s1]")
+    import secondbrain.llm as llm
+
+    out = "=== PAGE: Big ===\nTổng quan. Xem [[Con X]].\n=== PAGE: Con X ===\nChi tiết con X.\n"
+    monkeypatch.setattr(llm, "complete", lambda p, **k: out)
+    r = wiki.consolidate_page(tmp_path, "Big")
+    assert r["split"] == 1 and set(r["pages"]) == {"Big", "Con X"}
+    assert (tmp_path / "_Wiki" / "Con X.md").exists()                    # trang con được tạo
+    assert "[[Con X]]" in wiki.load_note(tmp_path / "_Wiki" / "Big.md").body
+
+
+def test_consolidate_page_split_does_not_overwrite_existing(tmp_path: Path, monkeypatch):
+    # Trang con TRÙNG tên đã có → KHÔNG đè (link tự resolve), tránh clobber trang khác.
+    _page(tmp_path, "Big2", "gốc.\n\n## Cập nhật [d]\n\nlặp.\n")
+    _page(tmp_path, "Đã Có", "NỘI DUNG CŨ QUAN TRỌNG")
+    import secondbrain.llm as llm
+
+    out = "=== PAGE: Big2 ===\nChính [[Đã Có]].\n=== PAGE: Đã Có ===\nbản mới đè bậy\n"
+    monkeypatch.setattr(llm, "complete", lambda p, **k: out)
+    wiki.consolidate_page(tmp_path, "Big2")
+    assert "NỘI DUNG CŨ QUAN TRỌNG" in wiki.load_note(tmp_path / "_Wiki" / "Đã Có.md").body

@@ -659,8 +659,9 @@ class MCPServer:
             "pages": pages,
             "found": bool(pages),
             "instruction": (
-                "Đọc 'body' mỗi trang. Chưa đủ trả lời? ĐI THEO 'links' — gọi lại wiki_read với "
-                "trang liên quan (bridge A→B→đáp án). Trích [[Tên trang]] từng ý khi trả lời."
+                "Đọc 'body' mỗi trang. Chưa đủ? ĐI THEO 'links' (wiki) HOẶC 'source:00_Inbox/...' "
+                "(RAW — Reactive CEGAR / source dig). Gọi lại wiki_read. Trích [[Tên trang]] "
+                "từng ý khi trả lời."
             ),
         }
 

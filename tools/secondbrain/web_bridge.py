@@ -114,8 +114,12 @@ def handle(req: dict) -> dict[str, Any]:
             "mode": r.get("mode"),
             "found": r.get("found", False),
             "error": r.get("error"),
-            "steps": r.get("steps"),          # multihop: số bước traverse (None nếu single-shot)
-            "strategy": r.get("strategy"),    # multihop: search-first | browse-first
+            "steps": r.get("steps"),
+            "strategy": r.get("strategy"),
+            "wiki_score": r.get("wiki_score"),
+            "raw_fallback": r.get("raw_fallback"),
+            "raw_pages": r.get("raw_pages"),
+            "refine": r.get("refine"),
             "pages": _pages(r.get("pages", [])),
         }
 

@@ -638,26 +638,49 @@ def wiki_ask(
         False, "--multihop",
         help="Compositional retrieval: search→read→đi theo [[link]]→sufficiency (multi-hop, SOTA)",
     ),
+    raw_fallback: bool = typer.Option(
+        True, "--raw-fallback/--no-raw-fallback",
+        help="Reactive CEGAR: wiki thiếu → quét RAW + pin/recompile (mặc định bật)",
+    ),
+    refine: bool = typer.Option(
+        True, "--refine/--no-refine",
+        help="Sau raw-fallback: pin fact + merge vào wiki (tắt nếu chỉ muốn trả lời)",
+    ),
 ) -> None:
-    """Khép vòng query: truy hồi + LLM tổng hợp theo MẪU BÁO CÁO phù hợp, kèm trích nguồn (cần LLM).
+    """Khép vòng query: wiki → (thiếu) Hybrid Wiki-RAG raw → pin (Reactive CEGAR).
 
-    Mẫu: auto (đoán) · qa (hỏi–đáp) · news (bản tin) · deepdive (đào sâu) · daily (báo cáo ngày) ·
-    compare (so sánh) · decision (khuyến nghị quyết định).
-    `--multihop`: đi theo [[link]] qua nhiều trang (hợp câu đa-hop; LLM-Wiki SOTA arXiv 2605.25480).
+    Mẫu: auto|qa|news|deepdive|daily|compare|decision. `--multihop`: đi theo [[link]].
     """
     from . import wiki
 
     vault = get_settings().vault_path
-    res = wiki.answer_multihop(vault, question, mode=mode) if multihop \
-        else wiki.answer(vault, question, k=k, mode=mode)
+    if multihop:
+        res = wiki.answer_multihop(
+            vault, question, mode=mode,
+            raw_fallback=raw_fallback, refine=refine,
+        )
+    else:
+        res = wiki.answer(
+            vault, question, k=k, mode=mode,
+            raw_fallback=raw_fallback, refine=refine,
+        )
     if not res["found"]:
-        console.print("[yellow]Wiki chưa có trang liên quan. Ingest thêm nguồn trước.[/]")
+        console.print("[yellow]Wiki/raw chưa có nguồn liên quan. Ingest thêm trước.[/]")
         return
     if multihop:
         console.print(
             f"[dim]multihop: {res.get('strategy')} · {res.get('steps')} bước · "
             f"path: {' → '.join(res.get('path', [])) or '—'}[/]"
         )
+    if res.get("raw_fallback"):
+        raw_n = len(res.get("raw_pages") or [])
+        score = res.get("wiki_score")
+        console.print(f"[cyan]Reactive CEGAR:[/] wiki_score={score} → đào {raw_n} RAW")
+        if res.get("refine", {}).get("pinned"):
+            console.print(
+                f"[dim]refine: pin {len(res['refine']['pinned'])} fact → "
+                f"{', '.join(res['refine'].get('updated') or []) or '—'}[/]"
+            )
     console.print(f"[dim]mẫu: {res.get('mode', mode)}[/]")
     if res.get("answer"):
         console.print(res["answer"])

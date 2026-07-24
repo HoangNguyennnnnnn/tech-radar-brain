@@ -3328,22 +3328,183 @@ def _apply_lang(prompt: str, lang: str) -> tuple[str, str | None]:
     return p, sys
 
 
+# ── Reactive CEGAR / Hybrid Wiki-RAG (WiCER query-driven + LLM-Wiki source dig) ──
+# Wiki nhẹ trả lời trước; thiếu → quét RAW; fact vừa cứu → pin + merge wiki (lần sau khỏi quét).
+
+
+def query_stream_path(vault: str | Path) -> Path:
+    return meta_dir(vault) / ".query_stream.jsonl"
+
+
+def log_query_stream(vault: str | Path, question: str, meta: dict | None = None) -> None:
+    """Ghi Real Query Stream (WiCER): câu hỏi thật = probe miễn phí cho refinement."""
+    import json
+
+    p = query_stream_path(vault)
+    try:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        row = {
+            "ts": datetime.datetime.now().isoformat(timespec="seconds"),
+            "q": (question or "")[:500],
+            **(meta or {}),
+        }
+        with p.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+
+
+def search_raw(
+    vault: str | Path,
+    query: str,
+    k: int = 5,
+    *,
+    prefer_sources: list[str] | None = None,
+    body_limit: int = 6000,
+) -> list[dict]:
+    """Hybrid Wiki-RAG: tìm note RAW (00_Inbox…) theo keyword (+ ưu tiên sources= trang wiki).
+
+    Trả [{title, path, body, score}] — 0 embedding (nhanh, chạy khi wiki thiếu).
+    """
+    hits: list[dict] = []
+    seen: set[str] = set()
+
+    # 1) Ưu tiên raw gắn sources= của trang wiki vừa hit (agent "đào source").
+    for cite in prefer_sources or []:
+        rp = _resolve_source_cite(vault, str(cite))
+        if rp is None:
+            continue
+        key = str(rp.resolve())
+        if key in seen:
+            continue
+        seen.add(key)
+        try:
+            n = load_note(rp)
+        except (OSError, ValueError):
+            continue
+        hits.append({
+            "title": n.title,
+            "path": _ledger_key(vault, rp),
+            "body": n.body[:body_limit],
+            "score": 1.0,
+        })
+
+    # 2) Keyword overlap trên mọi note ngoài _Wiki.
+    q_terms = {t for t in _tok(query) if len(t) > 1}
+    if not q_terms and not hits:
+        return hits
+    scored: list[tuple[float, Note]] = []
+    for n in all_notes_outside_wiki(vault):
+        key = str(n.path.resolve())
+        if key in seen:
+            continue
+        blob = f"{n.title} {n.body[:8000]}".lower()
+        if not q_terms:
+            continue
+        overlap = sum(1 for t in q_terms if t in blob)
+        if overlap:
+            scored.append((overlap / len(q_terms), n))
+    scored.sort(key=lambda x: x[0], reverse=True)
+    for sc, n in scored:
+        if len(hits) >= k:
+            break
+        key = str(n.path.resolve())
+        if key in seen:
+            continue
+        seen.add(key)
+        hits.append({
+            "title": n.title,
+            "path": _ledger_key(vault, n.path),
+            "body": n.body[:body_limit],
+            "score": round(sc, 3),
+        })
+    return hits[:k]
+
+
+def refine_from_counterexample(
+    vault: str | Path,
+    question: str,
+    raw_hits: list[dict],
+    wiki_titles: list[str],
+) -> dict:
+    """Query-driven pin + merge: fact từ RAW (counterexample) → pin bền → bổ sung wiki.
+
+    WiCER Real Query Stream: câu hỏi khó = probe; fact cứu được ghim để lần sau wiki đủ.
+    """
+    if not raw_hits:
+        return {"pinned": [], "updated": [], "action": "noop"}
+    # Bundle raw → diagnose facts missing for this question.
+    raw_body = "\n\n".join(f"# {h['title']}\n{h['body'][:8000]}" for h in raw_hits)
+    src = Note(path=Path("raw-bundle.md"), meta={}, body=raw_body[:_SRC_LIMIT])
+    wiki_body = ""
+    for t in wiki_titles[:5]:
+        pf = wiki_dir(vault) / f"{safe_title(t)}.md"
+        if pf.exists():
+            wiki_body += f"\n\n## {t}\n{load_note(pf).body[:2000]}"
+    try:
+        facts = _diagnose_lost(src, wiki_body or "(wiki trống)", question)
+    except Exception:  # noqa: BLE001
+        facts = []
+    if not facts:
+        # Fallback 0-LLM: lấy đoạn định lượng novel từ raw hit đầu.
+        facts = []
+    targets = [
+        safe_title(t) for t in wiki_titles
+        if (wiki_dir(vault) / f"{safe_title(t)}.md").exists()
+    ]
+    if not targets and wiki_titles:
+        targets = [safe_title(wiki_titles[0])]
+    # Nếu không có trang wiki → không merge (chỉ pin theo câu hỏi).
+    pin_key = targets[0] if targets else f"query:{_norm_name(question)[:40]}"
+    if facts:
+        add_fact_pins(vault, pin_key, facts)
+
+    updated: list[str] = []
+    if targets and (facts or raw_hits):
+        # Merge fact (+ đoạn quant novel) vào trang chính liên quan.
+        bullets = "\n".join(f"- {f}" for f in facts) if facts else ""
+        quant = _extract_quantitative_blocks(raw_hits[0]["body"], limit=4000)
+        addition = "## Cập nhật từ truy vấn (Reactive CEGAR)\n\n"
+        addition += f"> Câu hỏi: {question[:200]}\n\n"
+        if bullets:
+            addition += f"**Fact đã pin:**\n{bullets}\n\n"
+        if quant:
+            addition += quant
+        if facts or quant:
+            try:
+                merge_page(
+                    vault, targets[0], addition,
+                    sources=[f"[[{h['title']}]]" for h in raw_hits[:3]],
+                )
+                updated.append(targets[0])
+            except Exception:  # noqa: BLE001
+                pass
+    log_event(
+        vault, "refine", pin_key,
+        f"query-driven: pin {len(facts)} fact → {', '.join(updated) or '—'}",
+    )
+    return {
+        "action": "refined" if updated or facts else "noop",
+        "pinned": facts,
+        "pin_key": pin_key,
+        "updated": updated,
+        "raw_n": len(raw_hits),
+    }
+
+
 def answer(
     vault: str | Path, question: str, k: int = 8, *, mode: str = "auto",
     task: str = "compile", history: str = "", rerank: bool = False,
     model: str = "", lang: str = "",
+    raw_fallback: bool = True, refine: bool = True, suff_threshold: int = 4,
 ) -> dict:
-    """Khép vòng query: truy hồi (index-first) → LLM tổng hợp theo MẪU BÁO CÁO phù hợp.
+    """Khép vòng query: truy hồi wiki → (thiếu thì) Hybrid Wiki-RAG raw → pin/recompile.
 
-    `mode`: 'auto' (đoán từ câu hỏi) | qa | news | deepdive | daily | compare | decision.
-    Mọi mẫu: kết luận TRƯỚC → chi tiết (trích nguồn [[...]] từng ý) → độ tin & khoảng trống.
-    daily/news được BỔ SUNG khối 'hoạt động gần đây' (log.md + trang mới). Tiêm persona.
-    LLM lỗi/không cấu hình → trả pages (kèm `mode` đã chọn).
-
-    CHAT (SOTA sliding-window, arXiv 2308.15022): ``history`` = vài lượt gần nhất (client cắt cửa
-    sổ → token bounded) giúp hiểu câu tiếp nối ('nó', 'so sánh chúng'); ``task='cheap'`` route sang
-    model NHANH (Gemini Flash) thay Claude nặng → giảm mạnh độ trễ + chi phí. Retrieval dùng cả
-    history (cắt 300 ký tự) để câu hỏi ngắn vẫn tìm đúng trang.
+    Reactive CEGAR / query-driven refinement (WiCER + LLM-Wiki):
+    1) Trả lời từ wiki nhẹ.
+    2) Chấm đủ chưa (`_judge_answerable`); nếu < ``suff_threshold`` và ``raw_fallback``:
+       quét 00_Inbox (+ sources của trang hit) → trả lời lại bằng wiki+raw.
+    3) ``refine=True``: fact từ raw → pin bền + merge vào trang wiki liên quan (lần sau khỏi quét).
     """
     if mode == "auto":
         mode = detect_mode(question)
@@ -3355,7 +3516,17 @@ def answer(
     pages = res["pages"]
     activity = _recent_activity_block(vault) if mode in ("daily", "news") else ""
     if not pages and not activity:
-        return {"answer": None, "pages": [], "found": False, "mode": mode}
+        # Wiki trống → vẫn thử raw nếu bật fallback
+        if raw_fallback:
+            raw_hits = search_raw(vault, question, k=max(k, 5))
+            if raw_hits:
+                pages = []
+            else:
+                log_query_stream(vault, question, {"mode": mode, "found": False})
+                return {"answer": None, "pages": [], "found": False, "mode": mode}
+        else:
+            log_query_stream(vault, question, {"mode": mode, "found": False})
+            return {"answer": None, "pages": [], "found": False, "mode": mode}
 
     from . import llm
 
@@ -3367,9 +3538,50 @@ def answer(
         tag = f" (coverage: {cov}{flag})" if cov else ""
         return f"## {p['title']}{tag}\n{p.get('body') or p['snippet']}"
 
-    src = "\n\n".join(_hdr(p) for p in pages)
+    wiki_src = "\n\n".join(_hdr(p) for p in pages)
     if activity:
-        src = f"{activity}\n\n{src}" if src else activity
+        wiki_src = f"{activity}\n\n{wiki_src}" if wiki_src else activity
+
+    # Chấm wiki đủ chưa (Reactive CEGAR evaluate).
+    wiki_score = 5
+    if raw_fallback and wiki_src.strip():
+        try:
+            wiki_score = _judge_answerable(wiki_src[:8000], question, on_parse_fail=3)
+        except Exception:  # noqa: BLE001
+            wiki_score = 3
+
+    raw_hits: list[dict] = []
+    used_fallback = False
+    if raw_fallback and (wiki_score < suff_threshold or not pages):
+        prefer: list[str] = []
+        for p in pages:
+            prefer.extend(p.get("sources") or [])
+            # query_context pages may not include sources — load from disk
+            pf = wiki_dir(vault) / f"{safe_title(p['title'])}.md"
+            if pf.exists():
+                prefer.extend(load_note(pf).meta.get("sources") or [])
+        raw_hits = search_raw(vault, question, k=max(5, k // 2), prefer_sources=prefer)
+        if raw_hits:
+            used_fallback = True
+
+    src = wiki_src
+    if raw_hits:
+        raw_block = "\n\n".join(
+            f"## RAW: {h['title']}\n{h['body']}" for h in raw_hits
+        )
+        src = (
+            f"{wiki_src}\n\n# Nguồn RAW (fallback — wiki thiếu chi tiết)\n{raw_block}"
+            if wiki_src.strip() else
+            f"# Nguồn RAW\n{raw_block}"
+        )
+        if used_fallback:
+            # Nhắc LLM: ưu tiên fact raw khi wiki nông; vẫn trích [[wiki]] khi có.
+            src = (
+                "> ⚠️ Wiki chưa đủ chi tiết cho câu hỏi — đã bổ sung RAW. "
+                "Ưu tiên số liệu/công thức từ RAW; trích [[trang wiki]] khi dùng claim wiki.\n\n"
+                + src
+            )
+
     prompt = (
         (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
         + (f"# Hội thoại trước (bối cảnh, tham chiếu khi câu hỏi tiếp nối)\n{history}\n\n"
@@ -3380,8 +3592,34 @@ def answer(
     try:
         ans = llm.complete(prompt, task=task, model=(model or None), system=sys).strip()
     except Exception as e:  # noqa: BLE001 — không có LLM → fallback trả pages
-        return {"answer": None, "pages": pages, "found": True, "error": str(e), "mode": mode}
-    return {"answer": ans, "pages": pages, "found": True, "mode": mode}
+        log_query_stream(vault, question, {"mode": mode, "error": str(e)[:120]})
+        return {"answer": None, "pages": pages, "found": True, "error": str(e), "mode": mode,
+                "wiki_score": wiki_score, "raw_fallback": used_fallback,
+                "raw_pages": [{"title": h["title"], "path": h["path"]} for h in raw_hits]}
+
+    refine_info: dict | None = None
+    if refine and used_fallback and raw_hits:
+        try:
+            refine_info = refine_from_counterexample(
+                vault, question, raw_hits,
+                wiki_titles=[p["title"] for p in pages],
+            )
+        except Exception as e:  # noqa: BLE001 — refine lỗi không làm hỏng câu trả lời
+            refine_info = {"error": str(e)[:200]}
+
+    log_query_stream(vault, question, {
+        "mode": mode, "wiki_score": wiki_score, "raw_fallback": used_fallback,
+        "raw_n": len(raw_hits), "pages": [p["title"] for p in pages][:8],
+        "refined": bool(refine_info and refine_info.get("pinned")),
+    })
+    out = {
+        "answer": ans, "pages": pages, "found": True, "mode": mode,
+        "wiki_score": wiki_score, "raw_fallback": used_fallback,
+        "raw_pages": [{"title": h["title"], "path": h["path"]} for h in raw_hits],
+    }
+    if refine_info is not None:
+        out["refine"] = refine_info
+    return out
 
 
 # ── Compositional retrieval (composability) — LLM-Wiki SOTA arXiv 2605.25480 ──
@@ -3401,7 +3639,11 @@ def _is_open_ended(q: str) -> bool:
 
 def wiki_read(vault: str | Path, paths: list[str]) -> list[dict]:
     """Batch-đọc trang (traversal affordance): trả [{title, body, links}] — `links` = wikilink RA
-    đã resolve về trang TỒN TẠI, làm đường đi hop tiếp. `path='index'` → đọc directory index.md."""
+    đã resolve về trang TỒN TẠI, làm đường đi hop tiếp. `path='index'` → đọc directory index.md.
+
+    Reactive CEGAR / LLM-Wiki source dig: path `00_Inbox/...` hoặc slug raw → đọc NGUỒN RAW
+    (agent lội ngược khi wiki tóm tắt chưa đủ).
+    """
     pages = {p.title: p for p in iter_wiki_pages(vault) if _is_active(p)}
     amap = _alias_map(list(pages.values()))
 
@@ -3416,6 +3658,33 @@ def wiki_read(vault: str | Path, paths: list[str]) -> list[dict]:
             if ip.exists():
                 out.append({"title": "index", "body": ip.read_text("utf-8")[:2000], "links": []})
             continue
+        # RAW source archive: 00_Inbox/x, source:slug, hoặc cite [[slug]]
+        raw_path = None
+        pl = str(path).strip()
+        if pl.startswith("source:"):
+            raw_path = _resolve_source_cite(vault, pl[7:].strip())
+        elif "00_Inbox" in pl.replace("\\", "/") or pl.endswith(".md"):
+            raw_path = _resolve_in_vault(vault, pl)
+            if not raw_path.exists():
+                raw_path = _resolve_source_cite(vault, pl)
+        else:
+            # thử như cite raw trước khi wiki
+            cand = _resolve_source_cite(vault, pl)
+            if cand is not None:
+                raw_path = cand
+        if raw_path is not None and Path(raw_path).exists():
+            try:
+                n = load_note(raw_path)
+                out.append({
+                    "title": n.title,
+                    "body": n.body,
+                    "links": [],
+                    "raw": True,
+                    "path": _ledger_key(vault, raw_path),
+                })
+                continue
+            except (OSError, ValueError):
+                pass
         canon = _canon(path)
         if not canon or canon not in pages:
             continue
@@ -3425,7 +3694,14 @@ def wiki_read(vault: str | Path, paths: list[str]) -> list[dict]:
             c = _canon(lk)
             if c and c != canon and c not in links:
                 links.append(c)
-        out.append({"title": canon, "body": p.body, "links": links})
+        # Source dig affordance: đưa path raw từ sources= vào links (prefix source:)
+        for s in p.meta.get("sources") or []:
+            rp = _resolve_source_cite(vault, str(s))
+            if rp is not None:
+                tag = f"source:{_ledger_key(vault, rp)}"
+                if tag not in links:
+                    links.append(tag)
+        out.append({"title": canon, "body": p.body, "links": links, "raw": False})
     return out
 
 
@@ -3561,26 +3837,20 @@ def answer_multihop(
     vault: str | Path, question: str, *, max_steps: int = 15, patience: int = 3,
     k: int = 5, suff_threshold: int = 4, mode: str = "auto", history: str = "",
     rerank: bool = False, model: str = "", lang: str = "",
+    raw_fallback: bool = True, refine: bool = True,
 ) -> dict:
-    """Compositional retrieval (LLM-Wiki SOTA): search→read→đi theo [[link]]→sufficiency→replan.
+    """Compositional retrieval + Reactive CEGAR: traverse wiki → thiếu thì đào RAW → pin.
 
-    Chọn CHIẾN LƯỢC: search-first (câu có thực thể) vs browse-first (câu mở → đọc index trước).
-    Mỗi bước chọn trang frontier theo BANDIT (arXiv 2510.18633): relevance·(1−trùng)+UCB khám
-    phá → tiêu budget khôn hơn FIFO (giảm đọc trùng, phủ rộng hơn); thiếu embedding → FIFO. Đọc
-    trang → gộp bằng chứng → thêm [[link]] RA (bridge A→B→đáp án) → LLM chấm ĐỦ CHƯA. Dừng khi:
-    đủ / hết budget `max_steps` (Tmax) / `patience` bước không thêm link mới. Trả path traversal.
-
-    ``history`` (chat đa lượt): ghép ngữ cảnh vào câu SEED để traverse hiểu câu tiếp nối ('nó',
-    'so sánh chúng'); sufficiency vẫn chấm theo `question` gốc. ``rerank``: bật CE ở seed frontier.
+    Nếu sau traverse ``sufficient=False`` (hoặc chấm lại < threshold): Hybrid Wiki-RAG quét
+    raw / source archives, trả lời lại, rồi ``refine_from_counterexample`` (pin+merge).
     """
     history = (history or "").strip()
     seed_q = f"{history[-300:]}\n{question}" if history else question
     def _enough(evidence: list[tuple[str, str]]) -> bool:
         combined = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
         try:
-            # on_parse_fail=1: LLM trả rác → coi CHƯA đủ, cứ traverse (đừng dừng sớm sai)
             return _judge_answerable(combined, question, on_parse_fail=1) >= suff_threshold
-        except Exception:  # noqa: BLE001 — LLM lỗi/thiếu → coi CHƯA đủ, cứ traverse (không sập)
+        except Exception:  # noqa: BLE001
             return False
 
     evidence, path, steps, sufficient, strategy = _traverse(
@@ -3588,7 +3858,28 @@ def answer_multihop(
         use_bandit=True, stop_fn=_enough, rerank=rerank,
     )
     page_out = [{"title": t} for t, _ in evidence if t != "index"]
-    if not page_out:
+    raw_hits: list[dict] = []
+    used_fallback = False
+
+    # Evaluate lại; thiếu → đào raw (kể cả khi chưa có page wiki).
+    wiki_score = 5 if sufficient else 1
+    if raw_fallback and not sufficient:
+        prefer: list[str] = []
+        for t, _ in evidence:
+            if t == "index":
+                continue
+            pf = wiki_dir(vault) / f"{safe_title(t)}.md"
+            if pf.exists():
+                prefer.extend(load_note(pf).meta.get("sources") or [])
+        raw_hits = search_raw(vault, question, k=max(5, k), prefer_sources=prefer)
+        if raw_hits:
+            used_fallback = True
+            for h in raw_hits:
+                evidence.append((f"RAW:{h['title']}", h["body"]))
+            path = list(path) + [f"raw:{h['title']}" for h in raw_hits]
+
+    if not page_out and not raw_hits:
+        log_query_stream(vault, question, {"multihop": True, "found": False})
         return {"answer": None, "pages": [], "found": False, "path": path,
                 "steps": steps, "strategy": strategy}
 
@@ -3597,6 +3888,11 @@ def answer_multihop(
     template = _REPORT_TEMPLATES.get(mode, _TEMPLATE_QA)
     persona = load_persona(vault)
     src = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
+    if used_fallback:
+        src = (
+            "> ⚠️ Wiki traverse chưa đủ — đã đào RAW (Reactive CEGAR). "
+            "Ưu tiên fact RAW; trích [[wiki]] khi dùng claim wiki.\n\n" + src
+        )
     prompt = (
         (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
         + template.format(question=question, src=src)
@@ -3606,11 +3902,37 @@ def answer_multihop(
         from . import llm
 
         ans = llm.complete(prompt, task="compile", model=(model or None), system=sys).strip()
-    except Exception as e:  # noqa: BLE001 — không LLM → trả path + pages đã traverse
+    except Exception as e:  # noqa: BLE001
+        log_query_stream(vault, question, {"multihop": True, "error": str(e)[:120]})
         return {"answer": None, "pages": page_out, "found": True, "path": path,
-                "steps": steps, "strategy": strategy, "error": str(e)}
-    return {"answer": ans, "pages": page_out, "found": True, "path": path, "steps": steps,
-            "sufficient": sufficient, "strategy": strategy, "mode": mode}
+                "steps": steps, "strategy": strategy, "error": str(e),
+                "raw_fallback": used_fallback}
+
+    refine_info: dict | None = None
+    if refine and used_fallback and raw_hits:
+        try:
+            refine_info = refine_from_counterexample(
+                vault, question, raw_hits,
+                wiki_titles=[p["title"] for p in page_out],
+            )
+        except Exception as e:  # noqa: BLE001
+            refine_info = {"error": str(e)[:200]}
+
+    log_query_stream(vault, question, {
+        "multihop": True, "strategy": strategy, "steps": steps,
+        "sufficient": sufficient, "raw_fallback": used_fallback,
+        "raw_n": len(raw_hits),
+        "refined": bool(refine_info and refine_info.get("pinned")),
+    })
+    out = {
+        "answer": ans, "pages": page_out, "found": True, "path": path, "steps": steps,
+        "sufficient": sufficient or used_fallback, "strategy": strategy, "mode": mode,
+        "wiki_score": wiki_score, "raw_fallback": used_fallback,
+        "raw_pages": [{"title": h["title"], "path": h["path"]} for h in raw_hits],
+    }
+    if refine_info is not None:
+        out["refine"] = refine_info
+    return out
 
 
 def all_notes_outside_wiki(vault: str | Path) -> list[Note]:

@@ -46,6 +46,7 @@ docs/nightly/            # báo cáo dreaming/lint tự-sinh theo ngày (đã đ
 **/.linkcache.json
 **/.ingest_ledger.json
 **/.error_book.jsonl
+**/.query_stream.jsonl
 
 # ── File SINH LẠI ĐƯỢC / state máy → KHÔNG version (nguồn xung đột git lớn nhất) ──
 # index.md: dựng lại bằng `sb wiki index` (ingest/notes cũng tự dựng) — mỗi máy tự sinh.

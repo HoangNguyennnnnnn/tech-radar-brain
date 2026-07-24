@@ -337,7 +337,7 @@ def test_answer_uses_mode_specific_template(tmp_path: Path, monkeypatch):
         return "OK"
 
     monkeypatch.setattr(llm, "complete", fake)
-    res = wiki.answer(tmp_path, "Phân tích sâu GraphRAG", mode="auto")
+    res = wiki.answer(tmp_path, "Phân tích sâu GraphRAG", mode="auto", raw_fallback=False)
     assert res["mode"] == "deepdive"
     assert "BÁO CÁO ĐÀO SÂU" in captured["p"]           # đúng mẫu deepdive
     assert "Góc nhìn & đánh đổi" in captured["p"]
@@ -356,7 +356,7 @@ def test_answer_chat_mode_injects_history_and_routes_fast(tmp_path: Path, monkey
 
     monkeypatch.setattr(llm, "complete", fake)
     res = wiki.answer(tmp_path, "A-MEM là gì?", mode="chat", task="cheap",
-                      history="Bạn: chào\nAI: chào bạn, hỏi gì nào")
+                      history="Bạn: chào\nAI: chào bạn, hỏi gì nào", raw_fallback=False)
     assert res["mode"] == "chat" and cap["task"] == "cheap"     # route model nhanh
     assert "Hội thoại trước" in cap["p"] and "chào bạn" in cap["p"]  # history vào prompt
     assert "NGẮN GỌN" in cap["p"]                               # đúng mẫu chat súc tích
@@ -388,7 +388,7 @@ def test_answer_daily_injects_recent_activity(tmp_path: Path, monkeypatch):
         return "OK"
 
     monkeypatch.setattr(llm, "complete", fake)
-    res = wiki.answer(tmp_path, "Báo cáo công việc hôm nay", mode="daily")
+    res = wiki.answer(tmp_path, "Báo cáo công việc hôm nay", mode="daily", raw_fallback=False)
     assert res["mode"] == "daily"
     assert "BÁO CÁO CÔNG VIỆC" in captured["p"]
     assert "Nhật ký gần đây" in captured["p"] and "Dự án X" in captured["p"]
@@ -596,14 +596,14 @@ def test_answer_synthesize_and_fallback(tmp_path: Path, monkeypatch):
     import secondbrain.llm as llm
 
     monkeypatch.setattr(llm, "complete", lambda p, **k: "RAG nối LLM với nguồn. [[RAG]]")
-    res = wiki.answer(tmp_path, "RAG là gì")
+    res = wiki.answer(tmp_path, "RAG là gì", raw_fallback=False)
     assert res["found"] and "[[RAG]]" in res["answer"]
 
-    def boom(p):
+    def boom(p, **k):
         raise RuntimeError("no llm")
 
     monkeypatch.setattr(llm, "complete", boom)
-    res2 = wiki.answer(tmp_path, "RAG là gì")
+    res2 = wiki.answer(tmp_path, "RAG là gì", raw_fallback=False)
     assert res2["answer"] is None and res2["pages"]   # fallback trả pages
 
 
@@ -694,7 +694,7 @@ def test_answer_feeds_full_page_not_snippet(tmp_path: Path, monkeypatch):
         return "trả lời [[RAG]]"
 
     monkeypatch.setattr(llm, "complete", cap)
-    res = wiki.answer(tmp_path, "RAG")
+    res = wiki.answer(tmp_path, "RAG", raw_fallback=False)
     assert res["found"] and tail in captured["p"]            # full page tới được LLM
 
 
@@ -1433,3 +1433,64 @@ def test_enrich_from_raw_adds_missing_formula(tmp_path: Path):
     assert r["added"] > 0
     body = wiki.load_note(tmp_path / "_Wiki" / "Shallow.md").body
     assert "$F1" in body or "0.911" in body
+
+
+def test_search_raw_prefers_page_sources(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "deep.md").write_text(
+        "---\ntags: []\n---\nChi tiết benchmark F1=0.911 và công thức $E=mc^2$.\n",
+        encoding="utf-8",
+    )
+    (inbox / "noise.md").write_text("---\ntags: []\n---\nother stuff\n", encoding="utf-8")
+    hits = wiki.search_raw(
+        tmp_path, "benchmark F1", k=3, prefer_sources=["[[deep|Deep]]"]
+    )
+    assert hits and hits[0]["title"] == "deep"
+    assert "0.911" in hits[0]["body"]
+
+
+def test_answer_raw_fallback_pins_and_merges(tmp_path: Path, monkeypatch):
+    # Reactive CEGAR: wiki nông → đào RAW → trả lời + pin fact + merge wiki.
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "src.md").write_text(
+        "---\ntags: []\n---\nFact quan trọng: số liệu 42.5 và $F1=0.91$.\n",
+        encoding="utf-8",
+    )
+    _page(
+        tmp_path, "Nông", "Tóm tắt quá ngắn.\n",
+        sources='["[[src]]"]',
+    )
+    import secondbrain.llm as llm
+
+    def fake(p, **k):
+        if "Chấm điểm 1–5" in p:
+            return "2"                                 # wiki chưa đủ
+        if "Fact nào bị thiếu" in p:
+            return "- số liệu 42.5 từ raw\n"
+        return "Trả lời từ RAW: 42.5. [[Nông]]\n"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.answer(tmp_path, "Số liệu quan trọng là gì?", refine=True)
+    assert res["raw_fallback"] is True
+    assert res["wiki_score"] == 2
+    assert any(h["title"] == "src" for h in res.get("raw_pages") or [])
+    assert "42.5" in (res.get("answer") or "")
+    assert res.get("refine", {}).get("pinned")
+    # Pin bền + merge vào trang
+    assert any("42.5" in f for f in wiki.get_fact_pins(tmp_path, "Nông"))
+    body = wiki.load_note(tmp_path / "_Wiki" / "Nông.md").body
+    assert "Reactive CEGAR" in body or "42.5" in body
+
+
+def test_wiki_read_can_open_raw_source(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "paper.md").write_text("---\ntags: []\n---\nNGUYÊN VĂN RAW.\n", encoding="utf-8")
+    _page(tmp_path, "Concept", "tóm tắt.\n", sources='["[[paper]]"]')
+    pages = wiki.wiki_read(tmp_path, ["Concept"])
+    assert pages and pages[0]["title"] == "Concept"
+    assert any(str(lk).startswith("source:") for lk in pages[0]["links"])
+    raws = wiki.wiki_read(tmp_path, ["source:00_Inbox/paper.md"])
+    assert raws and raws[0].get("raw") and "NGUYÊN VĂN RAW" in raws[0]["body"]

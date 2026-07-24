@@ -95,6 +95,68 @@ def load_persona(vault: str | Path) -> str:
     return load_note(p).body.strip()
 
 
+# ── Fact pins bền (WiCER monotonicity-lite) ──────────────────────────────────
+# Paper WiCER: fact đã pin không được mất lại. Ta lưu ở `_meta/.fact_pins.json`
+# theo key = tên trang (consolidate) hoặc ledger path nguồn (ingest) → nhồi lại
+# lần compile/refresh sau.
+
+
+def fact_pins_path(vault: str | Path) -> Path:
+    return meta_dir(vault) / ".fact_pins.json"
+
+
+def load_fact_pins(vault: str | Path) -> dict[str, list[str]]:
+    import json
+
+    p = fact_pins_path(vault)
+    if not p.exists():
+        return {}
+    try:
+        raw = json.loads(p.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return {}
+    if not isinstance(raw, dict):
+        return {}
+    out: dict[str, list[str]] = {}
+    for k, v in raw.items():
+        if isinstance(k, str) and isinstance(v, list):
+            facts = [str(x).strip() for x in v if str(x).strip()]
+            if facts:
+                out[k] = facts[:40]
+    return out
+
+
+def get_fact_pins(vault: str | Path, key: str) -> list[str]:
+    return list(load_fact_pins(vault).get(key, []))
+
+
+def add_fact_pins(vault: str | Path, key: str, facts: list[str], *, cap: int = 40) -> list[str]:
+    """Gộp fact mới vào sổ pin bền (dedupe, giữ thứ tự, tối đa ``cap``). Trả list sau gộp."""
+    import json
+
+    key = (key or "").strip()
+    if not key or not facts:
+        return get_fact_pins(vault, key)
+    book = load_fact_pins(vault)
+    cur = list(book.get(key, []))
+    seen = {f.casefold() for f in cur}
+    for f in facts:
+        f = str(f).strip()
+        if not f or f.casefold() in seen:
+            continue
+        cur.append(f)
+        seen.add(f.casefold())
+    cur = cur[:cap]
+    book[key] = cur
+    p = fact_pins_path(vault)
+    try:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(book, ensure_ascii=False, indent=0), encoding="utf-8")
+    except OSError:
+        pass
+    return cur
+
+
 # Secret/PII precision-first: chỉ khớp định dạng NHẬN DIỆN CHẮC (private key, token nhà cung cấp,
 # hoặc gán `key: <giá-trị-dài-không-cách>`) → err an-toàn (loại note khỏi cloud) mà ít oan cho prose
 # chỉ NHẮC "api key". Note vẫn đọc/ingest được local; chỉ chặn gửi LLM cloud.
@@ -1555,28 +1617,60 @@ def mark_source_ingested(
     return {"path": key, "stamped": stamped, "hash": content_hash}
 
 
+def _resolve_source_cite(vault: str | Path, cite: str) -> Path | None:
+    """Resolve 1 mục `sources=` → file raw nếu có: `[[slug|nhãn]]` / slug / `00_Inbox/x.md`."""
+    m = re.search(r"\[\[([^\]|#]+)", str(cite))
+    slug = (m.group(1) if m else str(cite)).strip()
+    if not slug:
+        return None
+    vault_r = Path(vault).resolve()
+    inbox = vault_r / "00_Inbox"
+    cand = inbox / f"{Path(slug).name}.md"
+    if not cand.exists():
+        alt = vault_r / slug
+        if alt.suffix != ".md":
+            alt = alt.with_suffix(".md") if alt.suffix == "" else alt
+        cand = alt if alt.exists() else inbox / f"{slug}.md"
+    return cand if cand.exists() else None
+
+
+def load_raw_sources(vault: str | Path, sources: list | None) -> list[Note]:
+    """Đọc note raw từ frontmatter `sources=` (bỏ trùng path). Dùng cho consolidate/WiCER."""
+    out: list[Note] = []
+    seen: set[str] = set()
+    for s in sources or []:
+        p = _resolve_source_cite(vault, str(s))
+        if p is None:
+            continue
+        key = str(p.resolve())
+        if key in seen:
+            continue
+        seen.add(key)
+        try:
+            out.append(load_note(p))
+        except (OSError, ValueError):
+            continue
+    return out
+
+
+def _bundle_raw_notes(raws: list[Note], *, budget: int = _SRC_LIMIT) -> Note | None:
+    """Gộp nhiều raw thành 1 Note giả lập để WiCER probe/diagnose (chia đều budget)."""
+    if not raws:
+        return None
+    per = max(800, budget // len(raws))
+    parts = [f"# {n.title}\n{n.body[:per]}" for n in raws]
+    body = "\n\n---\n\n".join(parts)[:budget]
+    return Note(path=raws[0].path, meta={"title": "raw-bundle"}, body=body)
+
+
 def mark_sources_from_cites(vault: str | Path, sources: list[str] | None) -> list[str]:
     """Từ `sources=` của wiki_save/update → đóng dấu raw Inbox khớp slug (luồng MCP Antigravity)."""
     if not sources:
         return []
-    inbox = Path(vault).resolve() / "00_Inbox"
-    if not inbox.is_dir():
-        return []
     marked: list[str] = []
     for s in sources:
-        # "[[slug|nhãn]]" hoặc "slug" hoặc path tương đối.
-        m = re.search(r"\[\[([^\]|#]+)", str(s))
-        slug = (m.group(1) if m else str(s)).strip()
-        if not slug:
-            continue
-        cand = inbox / f"{Path(slug).name}.md"
-        if not cand.exists():
-            # slug có thể đã là tên file không đuôi, hoặc path `00_Inbox/x.md`
-            alt = Path(vault).resolve() / slug
-            if alt.suffix != ".md":
-                alt = alt.with_suffix(".md") if alt.suffix == "" else alt
-            cand = alt if alt.exists() else inbox / f"{slug}.md"
-        if cand.exists() and "00_Inbox" in cand.parts:
+        cand = _resolve_source_cite(vault, str(s))
+        if cand is not None and "00_Inbox" in cand.parts:
             mark_source_ingested(vault, cand)
             marked.append(_ledger_key(vault, cand))
     return marked
@@ -1706,9 +1800,17 @@ def _diagnose_lost(src: Note, page_body: str, question: str) -> list[str]:
 def _synthesize_verified(
     src: Note, existing_titles: list[str], fallback: str, max_iter: int = 2,
     constraints: list[str] | None = None,
+    seed_pins: list[str] | None = None,
 ) -> tuple[list[tuple[str, str]], dict]:
-    """WiCER trên tập đa-trang: probe→chấm (toàn bộ trang)→pin fact mất→tổng hợp lại (≤2 vòng)."""
+    """WiCER trên tập đa-trang: probe→chấm (toàn bộ trang)→pin fact mất→tổng hợp lại (≤2 vòng).
+
+    ``seed_pins``: fact đã pin bền từ lần trước (monotonicity-lite) → nhồi ngay compile đầu.
+    """
     pinned: list[str] = []
+    for f in seed_pins or []:
+        f = str(f).strip()
+        if f and f not in pinned:
+            pinned.append(f)
     pages = _synthesize(src, existing_titles, pinned, fallback, constraints)
     probe = _probe_question(src)
     iters, scores = 0, []
@@ -1803,13 +1905,19 @@ def ingest(
     except Exception:  # noqa: BLE001 — sổ lỗi hỏng/thiếu → bỏ qua, không chặn ingest
         constraints = []
     vinfo: dict | None = None
+    pin_key = _ledger_key(vault, src.path)
     try:
         if verify:
             pages, vinfo = _synthesize_verified(
-                src, existing_titles, fallback, constraints=constraints
+                src, existing_titles, fallback, constraints=constraints,
+                seed_pins=get_fact_pins(vault, pin_key),
             )
+            if vinfo.get("pinned"):
+                add_fact_pins(vault, pin_key, vinfo["pinned"])
         else:
-            pages = _synthesize(src, existing_titles, [], fallback, constraints)
+            # Vẫn nhồi pin bền nếu có (monotonicity) kể cả khi không chạy vòng WiCER mới.
+            seed = get_fact_pins(vault, pin_key)
+            pages = _synthesize(src, existing_titles, seed, fallback, constraints)
     except Exception as e:  # noqa: BLE001
         return {"action": "failed", "error": str(e), "source": src.title}
     if not pages:
@@ -2159,49 +2267,151 @@ def supersede_claim(
     }
 
 
-def consolidate_page(vault: str | Path, title: str) -> dict:
-    """LLM DỌN 1 trang bị LẶP/PHÌNH → 1 trang mạch lạc, HOẶC TÁCH thành nhiều trang nhỏ liên kết.
+def _consolidate_prompt(
+    note: Note,
+    raws: list[Note],
+    pinned: list[str],
+    existing_titles: list[str],
+) -> str:
+    """Prompt gộp/tách/LÀM GIÀU: wiki hiện tại + NGUỒN RAW + fact đã pin (WiCER)."""
+    avail = ", ".join(f"[[{t}]]" for t in sorted(existing_titles)[:80]) or "(chưa có)"
+    pin_block = ""
+    if pinned:
+        pin_block = (
+            "\n# BẮT BUỘC giữ các fact sau (có trong RAW / đã pin bền — đừng bỏ sót):\n"
+            + "\n".join(f"- {f}" for f in pinned) + "\n"
+        )
+    # Ngân sách: trang mỏng (thiếu fact) → ưu tiên RAW; trang phình → cân bằng.
+    wiki_len = len(note.body)
+    raw_len = sum(len(n.body) for n in raws) if raws else 0
+    thin = bool(raws) and raw_len > 0 and (wiki_len / raw_len) < 0.2
+    if thin:
+        raw_budget = int(_SRC_LIMIT * 0.7)
+        wiki_budget = _SRC_LIMIT - raw_budget
+    else:
+        wiki_budget = _SRC_LIMIT // 2
+        raw_budget = _SRC_LIMIT - wiki_budget
+    raw_block = "(không resolve được file raw từ sources= — chỉ dựa trang wiki)"
+    if raws:
+        per = max(800, raw_budget // len(raws))
+        chunks = [f"## RAW: {n.title}\n{n.body[:per]}" for n in raws]
+        raw_block = "\n\n".join(chunks)[:raw_budget]
+    return (
+        "Bạn là người bảo trì wiki theo pattern LLM-Wiki (Karpathy). Trang wiki dưới đây có thể "
+        "bị LẶP ('## Cập nhật') HOẶC bị THIẾU fact so với NGUỒN RAW (nén quá đà). Hãy DỌN + "
+        "LÀM GIÀU — ưu tiên KHÔNG MẤT thông tin từ RAW:\n"
+        "- GỘP đoạn trùng nghĩa; xoá tiêu đề '## Cập nhật [..]'.\n"
+        "- BỔ SUNG từ RAW mọi fact/số liệu benchmark/công thức ($...$/$$...$$)/bảng còn thiếu "
+        "trên wiki — chép ĐÚNG số/ký hiệu, KHÔNG diễn giải bỏ số.\n"
+        "- NẾU trang quá dài HOẶC gộp NHIỀU khái niệm → TÁCH: 1 trang chính + trang con, nối "
+        "[[Tên trang]]. Mỗi trang GỌN (đủ nhỏ cho model yếu). Fact thuộc concept nào → đúng "
+        "trang đó (không vứt fact khi tách).\n"
+        "- GIỮ callout '> [!warning] Mâu thuẫn' và '## Đã thay thế (lịch sử)' nếu có.\n"
+        f"- Trang chính PHẢI giữ đúng tên: {note.title}\n"
+        "- Chỉ [[link]] tới trang ĐÃ CÓ bên dưới HOẶC trang bạn tạo cùng lần (=== PAGE ===).\n"
+        f"\n# Trang ĐÃ CÓ (link grounded):\n{avail}\n"
+        f"{pin_block}"
+        f"\n# NGUỒN RAW (sự thật — đối chiếu / bổ sung):\n{raw_block}\n\n"
+        f"# Trang wiki hiện tại: {note.title}\n{note.body[:wiki_budget]}\n\n"
+        "TRẢ VỀ mỗi trang MỘT khối (KHÔNG frontmatter, KHÔNG lời dẫn):\n"
+        "=== PAGE: <Tên trang> ===\n<body markdown có [[link]]>\n"
+    )
 
-    Chống mất mát: dặn giữ mọi fact/số liệu/công thức $…$/bảng/[[link]] + callout ⚠️ Mâu thuẫn +
-    '## Đã thay thế'. TÁCH khi trang quá dài / gộp nhiều khái niệm con → mỗi trang GỌN (đủ nhỏ cho
-    model yếu đọc/truy vấn về sau) + nối [[link]] kiểu LLM-Wiki. Trang chính OVERWRITE (giữ
-    frontmatter gốc); trang con MỚI tạo qua write_page, trang con TRÙNG tên có sẵn → bỏ (link tự
-    resolve, KHÔNG đè). task=compile (gemini-3.5-flash). Dùng dọn di sản merge_page append cũ.
-    """
+
+def _consolidate_once(
+    note: Note,
+    raws: list[Note],
+    pinned: list[str],
+    existing_titles: list[str],
+) -> list[tuple[str, str]]:
     from . import llm
 
+    return _parse_pages(
+        llm.complete(
+            _consolidate_prompt(note, raws, pinned, existing_titles), task="compile"
+        ),
+        note.title,
+    )
+
+
+def _consolidate_verified(
+    note: Note,
+    raws: list[Note],
+    existing_titles: list[str],
+    *,
+    max_iter: int = 2,
+    seed_pins: list[str] | None = None,
+) -> tuple[list[tuple[str, str]], dict]:
+    """WiCER consolidate: probe RAW → chấm trang → pin fact mất → làm lại (+ seed pin bền)."""
+    pinned: list[str] = []
+    for f in seed_pins or []:
+        f = str(f).strip()
+        if f and f not in pinned:
+            pinned.append(f)
+    pages = _consolidate_once(note, raws, pinned, existing_titles)
+    src = _bundle_raw_notes(raws)
+    if src is None:
+        return pages, {"probe": None, "iters": 0, "pinned": pinned, "scores": [],
+                       "skipped": "no_raw"}
+    probe = _probe_question(src)
+    iters, scores = 0, []
+    for _ in range(max_iter):
+        combined = "\n\n".join(b for _, b in pages)
+        score = _judge_answerable(combined, probe)
+        scores.append(score)
+        if score >= 3:
+            break
+        lost = _diagnose_lost(src, combined, probe)
+        if not lost:
+            break
+        pinned.extend(f for f in lost if f not in pinned)
+        pages = _consolidate_once(note, raws, pinned, existing_titles)
+        iters += 1
+    return pages, {"probe": probe, "iters": iters, "pinned": pinned, "scores": scores}
+
+
+def consolidate_page(
+    vault: str | Path, title: str, *, verify: bool | None = None,
+) -> dict:
+    """LLM DỌN + LÀM GIÀU 1 trang từ RAW → 1 trang mạch lạc, HOẶC TÁCH nhiều trang nhỏ.
+
+    Luôn đối chiếu note RAW trong `sources=` (nếu resolve được). ``verify``:
+    - ``None`` (mặc định): bật WiCER tự động khi có raw
+    - ``True``/``False``: ép bật/tắt
+    WiCER: probe→chấm→pin (kèm sổ pin bền `_meta/.fact_pins.json`)→recompile ≤2 vòng.
+    """
     main_title = safe_title(title)
     page_file = wiki_dir(vault) / f"{main_title}.md"
     if not page_file.exists():
         return {"error": f"không có trang [[{title}]]"}
     note = load_note(page_file)
-    prompt = (
-        "Trang wiki dưới đây bị LẶP/PHÌNH: nhiều block '## Cập nhật' cùng khái niệm. Hãy DỌN:\n"
-        "- GỘP đoạn trùng nghĩa; bỏ nhắc lại; xoá tiêu đề '## Cập nhật [..]'. GIỮ MỌI fact, số "
-        "liệu benchmark, công thức ($...$), bảng và [[link]] — KHÔNG mất gì.\n"
-        "- NẾU trang quá dài HOẶC gộp NHIỀU khái niệm con → TÁCH: 1 trang chính + các trang con "
-        "(mỗi khái niệm/thực thể đáng có trang riêng), nối bằng [[Tên trang]]. Mỗi trang GỌN.\n"
-        "- GIỮ callout '> [!warning] Mâu thuẫn' và '## Đã thay thế (lịch sử)' nếu có.\n"
-        f"- Trang chính PHẢI giữ đúng tên: {note.title}\n"
-        "TRẢ VỀ mỗi trang MỘT khối (KHÔNG frontmatter, KHÔNG lời dẫn):\n"
-        "=== PAGE: <Tên trang> ===\n<body markdown có [[link]]>\n\n"
-        f"# Trang gốc: {note.title}\n{note.body[:_SRC_LIMIT]}"
-    )
+    raws = load_raw_sources(vault, note.meta.get("sources") or [])
+    if verify is None:
+        verify = bool(raws)
+    existing_titles = [p.title for p in iter_wiki_pages(vault)]
+    seed = get_fact_pins(vault, main_title)
+    vinfo: dict | None = None
     try:
-        out = llm.complete(prompt, task="compile")
+        if verify:
+            pages, vinfo = _consolidate_verified(
+                note, raws, existing_titles, seed_pins=seed,
+            )
+            if vinfo.get("pinned"):
+                add_fact_pins(vault, main_title, vinfo["pinned"])
+        else:
+            pages = _consolidate_once(note, raws, seed, existing_titles)
     except Exception as e:  # noqa: BLE001 — LLM lỗi → giữ nguyên trang, báo lỗi
         return {"error": str(e), "title": note.title}
-    pages = _parse_pages(out, note.title)
     if not pages:
         return {"error": "LLM trả rỗng", "title": note.title}
     old_len = len(note.body)
     today = datetime.date.today().isoformat()
     batch = {safe_title(t) for t, _ in pages}
     link_ctx = build_link_sanitize_ctx(vault, extra_titles=batch)
-    # Trang chính = trang khớp tên gốc, không có thì trang đầu (LUÔN overwrite file gốc).
     main_idx = next((i for i, (t, _) in enumerate(pages) if safe_title(t) == main_title), 0)
     written: list[str] = []
     new_len = old_len
+    srcs = note.meta.get("sources") or []
     for i, (t, b) in enumerate(pages):
         ts = safe_title(t)
         if i == main_idx:
@@ -2215,16 +2425,27 @@ def consolidate_page(vault: str | Path, title: str) -> dict:
             new_len = len(body)
             written.append(main_title)
         elif (wiki_dir(vault) / f"{ts}.md").exists():
-            continue                                   # trang con đã có → link resolve, KHÔNG đè
+            continue
         else:
-            write_page(vault, ts, b, sources=note.meta.get("sources") or [],
-                       page_type="concept", link_ctx=link_ctx)
+            write_page(vault, ts, b, sources=srcs, page_type="concept", link_ctx=link_ctx)
             written.append(ts)
     rebuild_index(vault)
-    log_event(vault, "consolidate", note.title,
-              f"→ {old_len}→{new_len} ký tự, {len(written)} trang (tách {len(written) - 1})")
-    return {"title": note.title, "old_len": old_len, "new_len": new_len,
-            "pages": written, "split": len(written) - 1, "action": "consolidated"}
+    vmsg = ""
+    if vinfo and not vinfo.get("skipped"):
+        vmsg = f", verify {vinfo['iters']} vòng pin {len(vinfo['pinned'])}"
+    log_event(
+        vault, "consolidate", note.title,
+        f"→ {old_len}→{new_len} ký tự, {len(written)} trang (tách {len(written) - 1}"
+        f", raw {len(raws)}{vmsg})",
+    )
+    out = {
+        "title": note.title, "old_len": old_len, "new_len": new_len,
+        "pages": written, "split": len(written) - 1, "action": "consolidated",
+        "raw_sources": len(raws), "verify_enabled": verify,
+    }
+    if vinfo is not None:
+        out["verify"] = vinfo
+    return out
 
 
 def bloated_pages(vault: str | Path, *, min_blocks: int = 2) -> list[tuple[str, int, int]]:
@@ -2239,10 +2460,43 @@ def bloated_pages(vault: str | Path, *, min_blocks: int = 2) -> list[tuple[str, 
     return out
 
 
+def thin_pages(
+    vault: str | Path,
+    *,
+    max_ratio: float = 0.15,
+    min_raw: int = 3000,
+) -> list[tuple[str, int, int, float]]:
+    """Trang có raw resolve được nhưng wiki ngắn bất thường vs raw (nghi mất fact). 0 LLM.
+
+    Trả [(title, wiki_chars, raw_chars, ratio)] sắp ratio tăng dần.
+    """
+    out: list[tuple[str, int, int, float]] = []
+    for p in iter_wiki_pages(vault):
+        raws = load_raw_sources(vault, p.meta.get("sources") or [])
+        if not raws:
+            continue
+        raw_len = sum(len(r.body) for r in raws)
+        if raw_len < min_raw:
+            continue
+        ratio = len(p.body) / raw_len
+        if ratio <= max_ratio:
+            out.append((p.title, len(p.body), raw_len, round(ratio, 4)))
+    out.sort(key=lambda x: (x[3], -x[2]))
+    return out
+
+
 def consolidate(
-    vault: str | Path, *, apply: bool = False, cap: int = 0, min_blocks: int = 2
+    vault: str | Path,
+    *,
+    apply: bool = False,
+    cap: int = 0,
+    min_blocks: int = 2,
+    verify: bool | None = None,
 ) -> dict:
-    """Gộp mọi trang bị LẶP → 1 trang mạch lạc (LLM). DRY-RUN mặc định (chỉ liệt kê)."""
+    """Gộp mọi trang bị LẶP → làm giàu từ raw (LLM). DRY-RUN mặc định.
+
+    ``verify=None``: WiCER tự bật từng trang khi có raw (xem ``consolidate_page``).
+    """
     bloated = bloated_pages(vault, min_blocks=min_blocks)
     if cap > 0:
         bloated = bloated[:cap]
@@ -2250,9 +2504,118 @@ def consolidate(
         return {"apply": False, "bloated": bloated, "count": len(bloated)}
     done, failed = [], []
     for title, _, _ in bloated:
-        r = consolidate_page(vault, title)
+        r = consolidate_page(vault, title, verify=verify)
         (failed if r.get("error") else done).append(r)
     return {"apply": True, "consolidated": done, "failed": failed, "count": len(done)}
+
+
+def refresh_from_raw(
+    vault: str | Path,
+    *,
+    apply: bool = False,
+    cap: int = 20,
+    max_ratio: float = 0.15,
+    min_raw: int = 3000,
+    titles: list[str] | None = None,
+    verify: bool | None = None,
+) -> dict:
+    """Làm giàu lại trang wiki từ note RAW (WiCER khi có raw). Chữa nén quá đà.
+
+    ``titles``: danh sách cụ thể; nếu None → lấy ``thin_pages`` theo ratio.
+    """
+    if titles:
+        todo = [(t, 0, 0, 0.0) for t in titles]
+    else:
+        todo = thin_pages(vault, max_ratio=max_ratio, min_raw=min_raw)
+        if cap > 0:
+            todo = todo[:cap]
+    if not apply:
+        return {"apply": False, "thin": todo, "count": len(todo)}
+    done, failed = [], []
+    for title, *_ in todo:
+        r = consolidate_page(vault, title, verify=verify)
+        (failed if r.get("error") else done).append(r)
+    return {"apply": True, "refreshed": done, "failed": failed, "count": len(done)}
+
+
+def _extract_quantitative_blocks(raw_body: str, *, limit: int = 16000) -> str:
+    """Trích đoạn có công thức/bảng/mật độ số cao từ raw (0 LLM) — vá mất fact định lượng."""
+    kept: list[str] = []
+    for block in re.split(r"\n\s*\n", raw_body):
+        b = block.strip()
+        if len(b) < 24:
+            continue
+        has_math = "$" in b or "\\[" in b or "\\begin{" in b
+        has_table = b.count("|") >= 3 and ("---" in b or b.count("\n") >= 2)
+        words = _content_words(b)
+        nums = _NUM_RE.findall(b)
+        dense = len(nums) >= 3 and (len(nums) / max(len(words), 1) >= 0.06)
+        if has_math or has_table or dense:
+            kept.append(b)
+    return "\n\n".join(kept)[:limit]
+
+
+def enrich_from_raw(vault: str | Path, title: str) -> dict:
+    """0-LLM zero-loss: bổ sung công thức/số liệu/bảng từ RAW còn thiếu trên trang wiki.
+
+    Không gọi LLM → chạy được khi hết quota. Dùng ``_novel_blocks`` (qua merge_page).
+    """
+    main_title = safe_title(title)
+    page_file = wiki_dir(vault) / f"{main_title}.md"
+    if not page_file.exists():
+        return {"error": f"không có trang [[{title}]]", "title": title}
+    note = load_note(page_file)
+    raws = load_raw_sources(vault, note.meta.get("sources") or [])
+    if not raws:
+        return {"title": note.title, "action": "noop", "reason": "no_raw",
+                "old_len": len(note.body), "new_len": len(note.body), "added": 0}
+    per = max(2000, 16000 // max(len(raws), 1))
+    addition = "\n\n".join(
+        c for c in (_extract_quantitative_blocks(r.body, limit=per) for r in raws) if c.strip()
+    )
+    if not addition.strip():
+        return {"title": note.title, "action": "noop", "reason": "no_quant",
+                "old_len": len(note.body), "new_len": len(note.body), "added": 0}
+    old_len = len(note.body)
+    res = merge_page(
+        vault, main_title,
+        "## Bổ sung định lượng từ nguồn\n\n" + addition,
+        sources=list(note.meta.get("sources") or []),
+    )
+    new_note = load_note(page_file)
+    return {
+        "title": note.title,
+        "action": res.get("action", "updated"),
+        "old_len": old_len,
+        "new_len": len(new_note.body),
+        "added": max(0, len(new_note.body) - old_len),
+        "raw_sources": len(raws),
+    }
+
+
+def enrich_thin_pages(
+    vault: str | Path,
+    *,
+    titles: list[str] | None = None,
+    max_ratio: float = 0.2,
+    min_raw: int = 2000,
+    cap: int = 30,
+) -> dict:
+    """Chạy ``enrich_from_raw`` hàng loạt (0 LLM) — ưu tiên trang mỏng vs raw."""
+    if titles:
+        todo = titles
+    else:
+        todo = [t for t, *_ in thin_pages(vault, max_ratio=max_ratio, min_raw=min_raw)]
+        if cap > 0:
+            todo = todo[:cap]
+    done, skipped = [], []
+    for t in todo:
+        r = enrich_from_raw(vault, t)
+        if r.get("error") or r.get("action") == "noop" or r.get("added", 0) == 0:
+            skipped.append(r)
+        else:
+            done.append(r)
+    return {"enriched": done, "skipped": skipped, "count": len(done)}
 
 
 def pages_referencing(vault: str | Path, title: str) -> list[str]:

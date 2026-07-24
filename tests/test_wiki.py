@@ -1291,3 +1291,145 @@ def test_consolidate_page_split_does_not_overwrite_existing(tmp_path: Path, monk
     monkeypatch.setattr(llm, "complete", lambda p, **k: out)
     wiki.consolidate_page(tmp_path, "Big2")
     assert "NỘI DUNG CŨ QUAN TRỌNG" in wiki.load_note(tmp_path / "_Wiki" / "Đã Có.md").body
+
+
+def test_load_raw_sources_resolves_wikilink_and_path(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "paper_abc.md").write_text(
+        "---\ntags: []\n---\nFACT SỐ 42 từ raw.\n", encoding="utf-8"
+    )
+    notes = wiki.load_raw_sources(
+        tmp_path, ["[[paper_abc|Paper]]", "00_Inbox/paper_abc.md", "missing_x"]
+    )
+    assert len(notes) == 1                               # dedupe path
+    assert "FACT SỐ 42" in notes[0].body
+
+
+def test_consolidate_page_includes_raw_in_prompt(tmp_path: Path, monkeypatch):
+    # Tách/gộp phải nhìn RAW — không chỉ body wiki (WiCER/Karpathy: chống mất fact).
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "src1.md").write_text(
+        "---\ntags: []\n---\nRAW_UNIQUE_TOKEN benchmark=99.1\n", encoding="utf-8"
+    )
+    _page(
+        tmp_path, "PhìnhRaw",
+        "tóm tắt thiếu.\n\n## Cập nhật [d]\n\nlặp.\n",
+        sources='["[[src1|Src]]"]',
+    )
+    import secondbrain.llm as llm
+
+    seen: list[str] = []
+
+    def fake(p, **k):
+        seen.append(p)
+        return "=== PAGE: PhìnhRaw ===\nGọn có 99.1.\n"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    # Tắt WiCER để chỉ 1 call compile — vẫn phải thấy RAW trong prompt.
+    r = wiki.consolidate_page(tmp_path, "PhìnhRaw", verify=False)
+    assert r["raw_sources"] == 1
+    assert "RAW_UNIQUE_TOKEN" in seen[0]
+    assert "NGUỒN RAW" in seen[0]
+
+
+def test_consolidate_page_verify_pins_lost_raw_fact(tmp_path: Path, monkeypatch):
+    # WiCER: score thấp → pin fact từ RAW → recompile (giống ingest --verify).
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "src2.md").write_text(
+        "---\ntags: []\n---\nCông thức quan trọng: E=mc^2 và số 7.77.\n", encoding="utf-8"
+    )
+    _page(
+        tmp_path, "NeedVerify",
+        "thiếu số.\n\n## Cập nhật [d]\n\nvẫn thiếu.\n",
+        sources='["[[src2]]"]',
+    )
+    import secondbrain.llm as llm
+
+    calls: list[str] = []
+
+    def fake(p, **k):
+        calls.append(p)
+        # probe
+        if "Sinh 1 câu hỏi kiểm tra" in p:
+            return "Số liệu 7.77 là gì?"
+        # judge: lần 1 kém, lần 2 đủ
+        if "Chấm điểm 1–5" in p:
+            return "2" if sum(1 for c in calls if "Chấm điểm" in c) <= 1 else "5"
+        # diagnose
+        if "Fact nào bị thiếu" in p:
+            return "- số liệu 7.77 từ raw\n"
+        # compile: lần sau phải thấy fact đã pin
+        if "BẮT BUỘC giữ" in p:
+            return "=== PAGE: NeedVerify ===\nGiữ số 7.77 sau pin.\n"
+        return "=== PAGE: NeedVerify ===\nBản thiếu số.\n"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    r = wiki.consolidate_page(tmp_path, "NeedVerify", verify=True)
+    assert r["action"] == "consolidated"
+    assert r["verify"]["iters"] >= 1
+    assert any("7.77" in f for f in r["verify"]["pinned"])
+    assert "7.77" in wiki.load_note(tmp_path / "_Wiki" / "NeedVerify.md").body
+    # Pin bền: lần sau vẫn còn trong sổ.
+    assert any("7.77" in f for f in wiki.get_fact_pins(tmp_path, "NeedVerify"))
+
+
+def test_fact_pins_persist_and_seed_consolidate(tmp_path: Path, monkeypatch):
+    wiki.add_fact_pins(tmp_path, "P", ["fact A bền", "fact B"])
+    assert wiki.get_fact_pins(tmp_path, "P") == ["fact A bền", "fact B"]
+    wiki.add_fact_pins(tmp_path, "P", ["fact A bền", "fact C"])  # dedupe A
+    assert wiki.get_fact_pins(tmp_path, "P") == ["fact A bền", "fact B", "fact C"]
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "s.md").write_text("---\ntags: []\n---\nraw body\n", encoding="utf-8")
+    _page(tmp_path, "P", "mỏng.\n", sources='["[[s]]"]')
+    import secondbrain.llm as llm
+
+    seen: list[str] = []
+
+    def fake(p, **k):
+        seen.append(p)
+        if "Sinh 1 câu hỏi" in p:
+            return "probe?"
+        if "Chấm điểm" in p:
+            return "5"
+        return "=== PAGE: P ===\nđã có fact A bền.\n"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    # Auto WiCER vì có raw; seed pin phải vào prompt compile đầu.
+    r = wiki.consolidate_page(tmp_path, "P")  # verify=None → auto
+    assert r["verify_enabled"] is True
+    assert any("fact A bền" in p for p in seen if "BẮT BUỘC giữ" in p)
+
+
+def test_thin_pages_detects_overcompressed(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "big.md").write_text(
+        "---\ntags: []\n---\n" + ("RAWFACT " * 800), encoding="utf-8"
+    )
+    _page(tmp_path, "Thin", "ngắn.\n", sources='["[[big]]"]')
+    _page(tmp_path, "Fat", "x" * 5000, sources='["[[big]]"]')
+    rows = wiki.thin_pages(tmp_path, max_ratio=0.15, min_raw=1000)
+    titles = [t for t, *_ in rows]
+    assert "Thin" in titles and "Fat" not in titles
+
+
+def test_enrich_from_raw_adds_missing_formula(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "paper.md").write_text(
+        "---\ntags: []\n---\n"
+        "Giới thiệu dài dòng không số.\n\n"
+        "Công thức quan trọng: $F1 = 2PR/(P+R)$ đạt 0.911 trên 2Wiki.\n\n"
+        "Kết luận chung chung.\n",
+        encoding="utf-8",
+    )
+    _page(tmp_path, "Shallow", "Tóm tắt nông, thiếu công thức.\n", sources='["[[paper]]"]')
+    r = wiki.enrich_from_raw(tmp_path, "Shallow")
+    assert r["added"] > 0
+    body = wiki.load_note(tmp_path / "_Wiki" / "Shallow.md").body
+    assert "$F1" in body or "0.911" in body

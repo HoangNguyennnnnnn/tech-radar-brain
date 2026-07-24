@@ -836,11 +836,14 @@ def wiki_consolidate(
     min_blocks: int = typer.Option(
         2, "--min-blocks", help="Ngưỡng số block '## Cập nhật' coi là lặp"
     ),
+    verify: bool | None = typer.Option(
+        None, "--verify/--no-verify",
+        help="WiCER vs RAW (mặc định: bật khi resolve được raw)",
+    ),
 ) -> None:
-    """Gộp trang bị LẶP (nhiều '## Cập nhật') → 1 trang mạch lạc, HOẶC TÁCH nhiều note nhỏ (LLM).
+    """Gộp/làm giàu trang từ RAW (+ tách nếu phình). DRY-RUN mặc định.
 
-    Dọn di sản trang phình do merge_page append. Trang quá dài/nhiều concept → split === PAGE ===.
-    DRY-RUN mặc định. Model: task=compile (gemini-3.5-flash).
+    Luôn nhồi note RAW từ sources=. WiCER mặc định ON khi có raw; `--no-verify` để tắt.
     """
     from . import wiki
 
@@ -853,31 +856,119 @@ def wiki_consolidate(
                 f"[yellow]DRY-RUN[/]: [[{title}]] có {n} block 'Cập nhật'. [b]--apply[/] để gộp."
             )
             return
-        with console.status(f"LLM gộp [[{title}]]..."):
-            r = wiki.consolidate_page(vault, title)
+        with console.status(f"LLM gộp/làm giàu [[{title}]]..."):
+            r = wiki.consolidate_page(vault, title, verify=verify)
         if r.get("error"):
             console.print(f"[red]{r['error']}[/]")
         else:
             extra = f" · tách {r['split']} trang con" if r.get("split") else ""
+            raw_n = r.get("raw_sources", 0)
+            extra += f" · raw {raw_n}"
+            if r.get("verify_enabled"):
+                extra += " · WiCER"
+            v = r.get("verify")
+            if v and not v.get("skipped"):
+                extra += f" · {v['iters']} vòng, pin {len(v['pinned'])}"
             console.print(
                 f"[green]✓ Gộp [[{r['title']}]]: {r['old_len']}→{r['new_len']} ký tự{extra}.[/]"
             )
         return
-    res = wiki.consolidate(vault, apply=apply, cap=cap, min_blocks=min_blocks)
+    res = wiki.consolidate(
+        vault, apply=apply, cap=cap, min_blocks=min_blocks, verify=verify
+    )
     if not apply:
         console.print(f"[yellow]DRY-RUN[/]: {res['count']} trang bị lặp (≥{min_blocks} block):")
         for t, n, ln in res["bloated"][:30]:
             console.print(f"  · [[{t}]] — {n} block · {ln} ký tự")
         if res["count"]:
-            console.print("[dim]→ thêm --apply để LLM gộp/tách (tốn token; --cap N giới hạn)[/]")
+            console.print(
+                "[dim]→ --apply để ghi; WiCER tự bật khi có raw (--no-verify để tắt)[/]"
+            )
         return
     console.print(f"[green]✓ Đã gộp {res['count']} trang" + (
         f", {len(res['failed'])} lỗi." if res.get("failed") else "."))
     for r in res["consolidated"][:30]:
         extra = f" · tách {r.get('split', 0)}" if r.get("split") else ""
+        extra += f" · raw {r.get('raw_sources', 0)}"
         console.print(f"  · [[{r['title']}]] {r['old_len']}→{r['new_len']}{extra}")
     for r in (res.get("failed") or [])[:10]:
         console.print(f"  [red]· [[{r.get('title','?')}]] {r.get('error')}[/]")
+
+
+@wiki_app.command("refresh")
+def wiki_refresh(
+    title: str = typer.Argument("", help="1 trang (bỏ trống = trang mỏng vs raw)"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định DRY-RUN)"),
+    cap: int = typer.Option(20, "--cap", help="Giới hạn số trang (0 = không giới hạn)"),
+    max_ratio: float = typer.Option(
+        0.15, "--max-ratio", help="wiki/raw ≤ ngưỡng → coi là mỏng (thiếu fact)"
+    ),
+    min_raw: int = typer.Option(3000, "--min-raw", help="Bỏ qua nếu raw ngắn hơn"),
+    verify: bool | None = typer.Option(
+        None, "--verify/--no-verify",
+        help="WiCER (mặc định: bật khi có raw)",
+    ),
+) -> None:
+    """Làm giàu lại wiki từ note RAW (chữa nén quá đà / thiếu fact). WiCER mặc định ON."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    titles = [title] if title.strip() else None
+    res = wiki.refresh_from_raw(
+        vault, apply=apply, cap=cap, max_ratio=max_ratio, min_raw=min_raw,
+        titles=titles, verify=verify,
+    )
+    if not apply:
+        console.print(
+            f"[yellow]DRY-RUN[/]: {res['count']} trang sẽ làm giàu từ RAW "
+            f"(ratio≤{max_ratio}, raw≥{min_raw}):"
+        )
+        for row in (res.get("thin") or [])[:40]:
+            t, w, rlen, ratio = row[0], row[1], row[2], row[3]
+            console.print(f"  · [[{t}]] wiki={w} raw={rlen} ratio={ratio}")
+        if res["count"]:
+            console.print("[dim]→ thêm --apply để ghi (tốn token; --cap N giới hạn)[/]")
+        return
+    console.print(f"[green]✓ Đã refresh {res['count']} trang" + (
+        f", {len(res['failed'])} lỗi." if res.get("failed") else "."))
+    for r in (res.get("refreshed") or [])[:40]:
+        delta = r["new_len"] - r["old_len"]
+        sign = "+" if delta >= 0 else ""
+        console.print(
+            f"  · [[{r['title']}]] {r['old_len']}→{r['new_len']} ({sign}{delta})"
+            f" raw={r.get('raw_sources', 0)}"
+        )
+    for r in (res.get("failed") or [])[:10]:
+        console.print(f"  [red]· [[{r.get('title','?')}]] {r.get('error')}[/]")
+
+
+@wiki_app.command("enrich")
+def wiki_enrich(
+    title: str = typer.Argument("", help="1 trang (bỏ trống = trang mỏng vs raw)"),
+    cap: int = typer.Option(30, "--cap", help="Giới hạn số trang khi chạy hàng loạt"),
+    max_ratio: float = typer.Option(0.2, "--max-ratio", help="Ngưỡng wiki/raw coi là mỏng"),
+) -> None:
+    """0-LLM: bổ sung công thức/số liệu/bảng từ RAW còn thiếu (zero-loss, không cần quota)."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    if title.strip():
+        r = wiki.enrich_from_raw(vault, title)
+        if r.get("error"):
+            console.print(f"[red]{r['error']}[/]")
+        elif r.get("added", 0) == 0:
+            reason = r.get("reason", "không thêm")
+            console.print(f"[yellow]noop [[{r.get('title', title)}]]: {reason}[/]")
+        else:
+            console.print(
+                f"[green]✓ Enrich [[{r['title']}]]: {r['old_len']}→{r['new_len']} "
+                f"(+{r['added']}) raw={r.get('raw_sources')}[/]"
+            )
+        return
+    res = wiki.enrich_thin_pages(vault, max_ratio=max_ratio, cap=cap)
+    console.print(f"[green]✓ Enrich {res['count']} trang (bỏ qua {len(res['skipped'])}).[/]")
+    for r in res["enriched"][:40]:
+        console.print(f"  · [[{r['title']}]] +{r['added']} ({r['old_len']}→{r['new_len']})")
 
 
 @wiki_app.command("errorbook")

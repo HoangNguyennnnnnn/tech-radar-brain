@@ -33,11 +33,9 @@ export const api = {
   search: (vault: VaultKey, q: string) =>
     jget(`/api/search?vault=${vault}&q=${encodeURIComponent(q)}`),
   ask: (vault: VaultKey, question: string) => jpost(`/api/ask`, { vault, question }),
-  // Chat: model NHANH (cheap) + history cửa sổ trượt; `mode` định hình đầu ra theo việc
-  // (chat/study/research/plan). Hai chế độ nâng cao OPT-IN (chậm hơn, kỹ hơn):
-  //  · `multihop`=🔎 Đa bước — compositional retrieval, đi theo [[link]] qua nhiều trang (dùng
-  //     model mạnh compile ở backend); tốt cho câu bắc cầu A→B→đáp án.
-  //  · `rerank`=🎯 Chính xác cao — cross-encoder re-rank top-20 (chính xác hơn, +2–4s CPU).
+  // Chat quality-max: model COMPILE + history; mặc định bật đa bước + CE re-rank.
+  //  · `multihop`=🔎 Đa bước — compositional retrieval, đi theo [[link]] qua nhiều trang.
+  //  · `rerank`=🎯 Chính xác cao — cross-encoder re-rank top-20 (+2–4s CPU).
   chat: (
     vault: VaultKey,
     question: string,
@@ -46,10 +44,10 @@ export const api = {
   ) =>
     jpost(`/api/ask`, {
       vault, question, history,
-      task: "cheap",                       // multihop tự dùng compile ở backend
+      task: "compile",                     // quality-max: luôn model mạnh
       mode: opts?.mode || "chat",
-      multihop: !!opts?.multihop,
-      rerank: !!opts?.rerank,
+      multihop: opts?.multihop !== false,  // mặc định ON
+      rerank: opts?.rerank !== false,      // mặc định ON
       model: opts?.model || "",            // user chọn model (rỗng = routing mặc định)
       lang: opts?.lang || "",              // vi/en/ja → LLM trả lời đúng thứ tiếng
     }),
@@ -71,10 +69,8 @@ export const api = {
     const r = await fetch(`/api/upload`, { method: "POST", body: fd });
     return r.json();
   },
-  // Nạp NHANH (verify off): 1 lượt LLM → ~10–30s. verify=true (WiCER dò-ghim-biên-dịch-lại) tốn
-  // 2–4 lượt → trên free-tier Gemini (5 req/phút) bị rate-limit → "nạp mãi". Mặc định OFF cho nhanh;
-  // nguồn thô GIỮ NGUYÊN trong Inbox nên không mất gì — thiếu ý thì nạp lại. Muốn kỹ: CLI --verify.
-  ingest: (vault: VaultKey, source: string, verify = false) =>
+  // Nạp kỹ (WiCER ON): dò-ghim-biên-dịch-lại chống mất fact. Tắt: api.ingest(v, src, false).
+  ingest: (vault: VaultKey, source: string, verify = true) =>
     jpost(`/api/ingest`, { vault, source, verify }),
   // Nguồn thô trong 00_Inbox → panel "Nạp wiki". items=danh sách hiển thị (có cờ `ingested`);
   // total=TỔNG nguồn (khớp status.inboxCount); pending=số CHƯA nạp (dùng cho nudge Home).

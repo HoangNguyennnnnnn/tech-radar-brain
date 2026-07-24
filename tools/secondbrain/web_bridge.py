@@ -13,6 +13,7 @@ vì `.env` để `antigravity` chỉ chạy trong IDE) — `load_dotenv(override
 from __future__ import annotations
 
 import json
+import os
 import sys
 import traceback
 from pathlib import Path
@@ -95,20 +96,26 @@ def handle(req: dict) -> dict[str, Any]:
 
     if cmd == "ask":
         q = req.get("question", "")
-        rerank = bool(req.get("rerank"))
+        multihop = True if req.get("multihop") is None else bool(req.get("multihop"))
+        rr = req.get("rerank")
+        rerank = bool(os.environ.get("SB_RERANKER")) if rr is None else bool(rr)
+        raw_fallback = True if req.get("raw_fallback") is None else bool(req.get("raw_fallback"))
+        refine = True if req.get("refine") is None else bool(req.get("refine"))
         model = req.get("model") or ""     # user chọn model ở web (rỗng → routing mặc định)
         lang = req.get("lang") or ""       # ngôn ngữ giao diện (vi/en/ja) → LLM trả lời đúng tiếng
-        if req.get("multihop"):        # 🔎 Đa bước: compositional retrieval (đi theo [[link]])
+        if multihop:        # 🔎 Đa bước: compositional retrieval (đi theo [[link]])
             r = wiki.answer_multihop(vault, q, k=req.get("k", 5),
                                      mode=req.get("mode", "auto"),
                                      history=req.get("history", ""), rerank=rerank,
-                                     model=model, lang=lang)
+                                     model=model, lang=lang,
+                                     raw_fallback=raw_fallback, refine=refine)
         else:
             r = wiki.answer(vault, q, k=req.get("k", 8),
                             mode=req.get("mode", "auto"),
                             task=req.get("task", "compile"),
                             history=req.get("history", ""), rerank=rerank,
-                            model=model, lang=lang)
+                            model=model, lang=lang,
+                            raw_fallback=raw_fallback, refine=refine)
         return {
             "answer": r.get("answer"),
             "mode": r.get("mode"),
@@ -128,7 +135,9 @@ def handle(req: dict) -> dict[str, Any]:
         return {"summary": s}
 
     if cmd == "search":
-        hits = wiki.search(vault, req.get("query", ""), k=req.get("k", 8))
+        rr = req.get("rerank")
+        rerank = bool(os.environ.get("SB_RERANKER")) if rr is None else bool(rr)
+        hits = wiki.search(vault, req.get("query", ""), k=req.get("k", 8), rerank=rerank)
         return {"results": [
             {"title": getattr(h, "title", None), "score": round(getattr(h, "score", 0.0), 3),
              "snippet": getattr(h, "snippet", "")}
@@ -171,11 +180,15 @@ def handle(req: dict) -> dict[str, Any]:
         return {"title": title, "saved_path": str(saved)}
 
     if cmd == "ingest":
-        # verify=True → WiCER: sau khi tổng hợp, DÒ lại nguồn xem fact nào bị bỏ sót → GHIM vào →
-        # biên dịch lại (≤2 vòng). Chống MẤT THÔNG TIN khi đổi raw → wiki (tốn thêm token).
-        return wiki.ingest(vault, req.get("source", ""),
-                           page_title=req.get("title") or None,
-                           verify=bool(req.get("verify")))
+        # Mặc định WiCER ON + 2-phase (extract facts → compile); --one-shot chỉ qua two_phase=false.
+        verify = True if req.get("verify") is None else bool(req.get("verify"))
+        tp = req.get("two_phase")
+        two_phase = None if tp is None else bool(tp)
+        return wiki.ingest(
+            vault, req.get("source", ""),
+            page_title=req.get("title") or None,
+            verify=verify, two_phase=two_phase,
+        )
 
     if cmd == "inbox_list":
         # Liệt kê note thô trong 00_Inbox (mới nhất trước) cho panel "Nạp wiki". Trả:

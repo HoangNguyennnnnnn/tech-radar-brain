@@ -28,7 +28,9 @@
 |---|---|---|
 | **Claude Code** (VSCode) | `.mcp.json` gốc dự án **có sẵn** → Reload Window → Allow | Nhanh nhất |
 | **Cursor** | `.cursor/mcp.json` gốc dự án **có sẵn** → bật trong Settings → MCP | |
-| **Antigravity** | Settings → MCP → Add server → dán khối JSON | Tự đặt `ANTIGRAVITY_MCP_MODE` (LLM do IDE lo) |
+| **Antigravity** | Settings → MCP → Add server → dán khối JSON | `"env": {"SB_MCP_CLIENT": "antigravity"}` |
+| **Cursor** | `.cursor/mcp.json` | `"env": {"SB_MCP_CLIENT": "cursor"}` |
+| **Claude Code** | `.mcp.json` | `"env": {"SB_MCP_CLIENT": "claude-code"}` |
 | **Claude Desktop** | `%APPDATA%\Claude\claude_desktop_config.json` → thêm khoá → mở lại hẳn | |
 | **AI khác** (Windsurf, VS Code Copilot…) | Bất kỳ client hỗ trợ MCP: cùng lệnh `uv run --directory <repo> sb-mcp` | Chuẩn MCP mở |
 

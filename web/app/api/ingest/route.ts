@@ -12,11 +12,12 @@ export async function POST(req: NextRequest) {
   const source = (body.source || "").trim();
   if (!source) return NextResponse.json({ error: "Thiếu 'source'" }, { status: 400 });
   try {
-    // verify=true (WiCER dò-ghim-biên-dịch-lại) chống mất fact → tốn thêm 1–2 vòng LLM → timeout rộng hơn.
-    const verify = !!body.verify;
+    // Mặc định quality-max: WiCER ON + 2-phase (extract facts → compile). Tắt: verify/two_phase=false.
+    const verify = body.verify !== false;
+    const two_phase = body.two_phase !== false;
     const res = await runBridge(
-      { cmd: "ingest", vault: v.dir, source, title: body.title || null, verify },
-      verify ? 300_000 : 180_000,
+      { cmd: "ingest", vault: v.dir, source, title: body.title || null, verify, two_phase },
+      300_000,
     );
     return NextResponse.json(res);
   } catch (e) {

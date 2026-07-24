@@ -20,19 +20,21 @@ export const UV_PATH =
   process.env.SB_UV_PATH ||
   "C:/Users/admin/AppData/Local/Programs/Python/Python310/Scripts/uv.exe";
 
-// Model LLM "nặng" cho web (ingest/đa-bước) — .env để 'antigravity' (chỉ trong IDE) nên web override
-// sang Gemini. Dùng bản Flash-Lite 500 req/ngày (2.5-flash chỉ 20/ngày → hết sạch). Cần
-// GEMINI_API_KEY trong .env. Đổi qua SB_WEB_LLM_MODEL. (User vẫn chọn model mạnh hơn ở picker.)
-export const WEB_LLM_MODEL = process.env.SB_WEB_LLM_MODEL || "gemini/gemini-3.5-flash-lite";
+// Quality-max: Flash ĐẦY ĐỦ (không -lite). Mỗi model = bucket RPD riêng — hết thì FALLBACK.
+export const WEB_LLM_MODEL = process.env.SB_WEB_LLM_MODEL || "gemini/gemini-3.6-flash";
 
-// Model cho việc RẺ/BATCH (chat "Tự động" + radar gom tin): dùng bản RPD CAO — Gemini 3.1 Flash
-// Lite = 500 request/ngày (vs 20 của 2.5 Flash). Nút thắt free-tier là SỐ REQUEST/ngày chứ không
-// phải token (TPM 250K hiếm khi cạn) → dùng model RPD cao để hết lỗi 'too many requests', nhất là
-// radar. Đổi qua SB_WEB_CHEAP_MODEL.
-export const WEB_CHEAP_MODEL = process.env.SB_WEB_CHEAP_MODEL || "gemini/gemini-3.1-flash-lite";
+// Chat "Tự động" + radar/probe: Flash đầy đủ bucket khác (vd 2.5) — chất lượng, không Lite.
+export const WEB_CHEAP_MODEL = process.env.SB_WEB_CHEAP_MODEL || "gemini/gemini-2.5-flash";
 
-// Model COMPILE (ingest/consolidate — biên dịch nguồn → wiki): dùng bản Flash ĐẦY ĐỦ (không -lite).
-// Ingest hiếm chạy (vài paper) nên chất lượng quan trọng hơn RPD; flash-lite tóm tắt tay to → RỤNG
-// công thức/số liệu benchmark (đúng bệnh "mất thông tin"). gemini-3.5-flash mạnh hơn hẳn flash-lite,
-// vẫn RPD ổn cho việc thưa. Đổi qua SB_WEB_COMPILE_MODEL. (Claude hết credit nên không dùng được.)
-export const WEB_COMPILE_MODEL = process.env.SB_WEB_COMPILE_MODEL || "gemini/gemini-3.5-flash";
+// Ingest/consolidate/answer sâu: Flash mới nhất còn quota.
+export const WEB_COMPILE_MODEL = process.env.SB_WEB_COMPILE_MODEL || "gemini/gemini-3.6-flash";
+
+/** Fallback: full Flash còn bucket → Lite (~500) cuối. */
+export const WEB_LLM_FALLBACK =
+  process.env.SB_LLM_FALLBACK ||
+  "gemini/gemini-3.6-flash,gemini/gemini-3-flash-preview,gemini/gemini-2.5-flash," +
+    "gemini/gemini-3.5-flash,gemini/gemini-3.5-flash-lite,gemini/gemini-3.1-flash-lite," +
+    "gemini/gemini-2.5-flash-lite";
+
+/** Cross-encoder re-rank mặc định ON (chất lượng). Tắt: SB_RERANKER=0. */
+export const WEB_RERANKER = process.env.SB_RERANKER ?? "1";

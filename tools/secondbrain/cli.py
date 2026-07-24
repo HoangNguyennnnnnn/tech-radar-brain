@@ -571,17 +571,23 @@ def wiki_ingest(
     folder: str = typer.Option("", "--folder", help="Batch: ingest mọi note raw trong thư mục"),
     force: bool = typer.Option(False, "--force", help="Ingest lại cả nguồn không đổi (bỏ ledger)"),
     verify: bool = typer.Option(
-        False, "--verify",
-        help="WiCER: probe→pin fact bị mất→recompile chống mất fact (tốn thêm token)",
+        True, "--verify/--no-verify",
+        help="WiCER (mặc định ON): probe→pin fact mất→recompile. --no-verify để tắt.",
+    ),
+    two_phase: bool | None = typer.Option(
+        None, "--two-phase/--one-shot",
+        help="2-phase extract-facts→compile (mặc định ON). --one-shot = biên dịch 1 lần từ raw.",
     ),
 ) -> None:
-    """Nguồn raw → LLM tổng hợp → trang wiki + index + log (cần LLM). 1 note hoặc --folder."""
+    """Nguồn raw → (2-phase facts→wiki) + WiCER → trang wiki + index + log."""
     from . import wiki
 
     vault = get_settings().vault_path
     if folder:
         with console.status(f"Batch ingest {folder}..."):
-            res = wiki.ingest_folder(vault, folder, force=force, verify=verify)
+            res = wiki.ingest_folder(
+                vault, folder, force=force, verify=verify, two_phase=two_phase,
+            )
         console.print(f"[green]✓ {res['ingested']} mới, {res['skipped']} bỏ qua "
                       f"(chưa đổi)/{res['total']} note[/]")
         return
@@ -589,7 +595,10 @@ def wiki_ingest(
         console.print("[red]Cần <source> hoặc --folder.[/]")
         raise typer.Exit(1)
     with console.status("Đang tổng hợp vào wiki..."):
-        res = wiki.ingest(vault, source, page_title=title or None, force=force, verify=verify)
+        res = wiki.ingest(
+            vault, source, page_title=title or None, force=force,
+            verify=verify, two_phase=two_phase,
+        )
     if res.get("action") == "skipped":
         console.print("[dim]Bỏ qua: nguồn chưa đổi từ lần ingest trước (--force để ép).[/]")
         return
@@ -602,6 +611,105 @@ def wiki_ingest(
     console.print(f"[green]✓ {len(pages)} trang từ nguồn '{res['source']}'[/]{vmsg}")
     for w in pages:
         console.print(f"   - [[{w['title']}]] ({w['action']})")
+
+
+@wiki_app.command("sync")
+def wiki_sync(
+    verify: bool = typer.Option(
+        True, "--verify/--no-verify",
+        help="WiCER khi compile/ingest (mặc định ON).",
+    ),
+    no_ingest: bool = typer.Option(
+        False, "--no-ingest",
+        help="Chỉ clean + recompile cache; không ingest nguồn thiếu cache.",
+    ),
+) -> None:
+    """Đồng nhất vault: dọn artifact → recompile → ingest thiếu. **KHÔNG sửa 00_Inbox.**"""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    console.print("[dim]sync: chỉ ĐỌC 00_Inbox, ghi _Wiki/ — nguồn raw giữ nguyên[/]")
+    res = wiki.sync_vault(vault, verify=verify, ingest_missing=not no_ingest)
+    c = res["clean"]
+    b = res["recompile"]
+    console.print(
+        f"[green]✓ Dọn {c['cleaned']} trang · recompile {b['ok']}/{b['total']} "
+        f"(skip cache {b.get('skipped', 0)}) · ingest thiếu {len(res['ingested'])}[/]"
+    )
+    if res["facts_dump_remaining"]:
+        console.print(
+            f"[yellow]Còn {res['facts_dump_remaining']} trang ## Facts — chạy lại sync[/]"
+        )
+
+
+@wiki_app.command("recompile")
+def wiki_recompile(
+    source: str = typer.Argument("", help="Nguồn raw (bỏ trống nếu --all)"),
+    all_sources: bool = typer.Option(False, "--all", help="Re-compile mọi nguồn có fact cache"),
+    verify: bool = typer.Option(
+        True, "--verify/--no-verify",
+        help="WiCER khi compile (mặc định ON).",
+    ),
+    re_extract: bool = typer.Option(
+        False, "--re-extract",
+        help="Extract facts lại từ raw (tốn token hơn). Mặc định dùng cache.",
+    ),
+) -> None:
+    """Phase-2 lại từ fact cache → wiki narrative tiếng Việt (không dump ## Facts)."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    if all_sources:
+        def _prog(i: int, total: int, rel: str, res: dict) -> None:
+            mark = "✓" if res.get("action") != "failed" else "✗"
+            console.print(f"[{i}/{total}] {mark} {rel} · {res.get('n_facts', 0)} facts")
+
+        with console.status("Re-compile toàn vault từ fact cache…"):
+            res = wiki.recompile_all(vault, verify=verify, on_progress=_prog)
+        console.print(
+            f"[green]✓ {res['ok']} ok, {res['fail']} fail / {res['total']} nguồn[/]"
+        )
+        return
+    if not source:
+        console.print("[red]Cần <source> hoặc --all.[/]")
+        raise typer.Exit(1)
+    with console.status("Re-compile từ fact cache…"):
+        res = wiki.recompile(
+            vault, source, verify=verify, from_cache=not re_extract, re_extract=re_extract,
+        )
+    if res.get("action") == "failed":
+        console.print(f"[red]Lỗi: {res.get('error')}[/]")
+        raise typer.Exit(1)
+    v = res.get("verify")
+    vmsg = f" · verify {v['iters']}v pin {len(v['pinned'])}" if v else ""
+    console.print(
+        f"[green]✓ {len(res.get('pages', []))} trang · {res.get('n_facts', 0)} facts[/]{vmsg}"
+    )
+
+
+@wiki_app.command("clean")
+def wiki_clean(
+    artifacts: bool = typer.Option(
+        True, "--artifacts/--no-artifacts",
+        help="Gỡ ## Facts / ## Narrative dump trên mọi trang (0 LLM).",
+    ),
+    list_only: bool = typer.Option(False, "--list", help="Chỉ liệt kê trang còn ## Facts"),
+) -> None:
+    """Dọn artifact pipeline cũ trên toàn vault (không gọi LLM)."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    if list_only:
+        bad = wiki.pages_with_facts_dump(vault)
+        console.print(f"{len(bad)} trang còn ## Facts:")
+        for t in bad[:50]:
+            console.print(f"  - [[{t}]]")
+        if len(bad) > 50:
+            console.print(f"  … và {len(bad) - 50} trang nữa")
+        return
+    if artifacts:
+        res = wiki.clean_wiki_artifacts(vault)
+        console.print(f"[green]✓ Dọn {res['cleaned']} trang, {res['skipped']} giữ nguyên[/]")
 
 
 @wiki_app.command("query")
@@ -635,8 +743,8 @@ def wiki_ask(
     ),
     save: str = typer.Option("", "--save", help="Lưu câu trả lời thành trang wiki tên này"),
     multihop: bool = typer.Option(
-        False, "--multihop",
-        help="Compositional retrieval: search→read→đi theo [[link]]→sufficiency (multi-hop, SOTA)",
+        True, "--multihop/--no-multihop",
+        help="Compositional retrieval (mặc định ON): đi theo [[link]]. --no-multihop để tắt.",
     ),
     raw_fallback: bool = typer.Option(
         True, "--raw-fallback/--no-raw-fallback",

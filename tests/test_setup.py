@@ -54,6 +54,16 @@ def test_write_mcp_config_backs_up_and_merges(tmp_path: Path):
 def test_mcp_snippet_shape():
     s = setup.mcp_snippet("C:/uv.exe", "C:/repo")
     assert s["command"] == "C:/uv.exe" and s["args"][-1] == "sb-mcp"
+    s2 = setup.mcp_snippet("C:/uv.exe", "C:/repo", client="cursor")
+    assert s2["env"]["SB_MCP_CLIENT"] == "cursor"
+
+
+def test_client_config_paths_lists_known(tmp_path: Path):
+    paths = setup.client_config_paths(home=tmp_path)
+    names = {n for n, _, _ in paths}
+    assert "Claude Desktop" in names and any("mcp" in str(p).lower() for _, p, _ in paths)
+    clients = {c for _, _, c in paths}
+    assert "cursor" in clients and "claude-code" in clients
 
 
 def test_shortcut_ps_opens_obsidian():
@@ -63,12 +73,6 @@ def test_shortcut_ps_opens_obsidian():
     assert "obsidian://open" in ps and "WScript.Shell" in ps
     assert "_bonao_tmp.lnk" in ps and "Rename-Item" in ps and "Bộ Não" in ps
     assert "sb app" not in ps
-
-
-def test_client_config_paths_lists_known(tmp_path: Path):
-    paths = setup.client_config_paths(home=tmp_path)
-    names = {n for n, _ in paths}
-    assert "Claude Desktop" in names and any("mcp" in str(p).lower() for _, p in paths)
 
 
 def test_app_installed_detects_exe(tmp_path: Path):

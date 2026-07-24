@@ -8,6 +8,7 @@ type Msg = {
   content: string; // markdown thô (dùng dựng history — token nhẹ)
   html?: string; // đã render (hiển thị)
   pages?: { title: string; snippet?: string }[];
+  rawFallback?: boolean;
   error?: string;
   pending?: boolean;
   ts: number;
@@ -102,8 +103,8 @@ export function ChatPanel({
   const [activeId, setActiveId] = useState<string>("");
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
-  const [multihop, setMultihop] = useState(false); // 🔎 Đa bước (compositional retrieval)
-  const [precise, setPrecise] = useState(false);   // 🎯 Chính xác cao (cross-encoder rerank)
+  const [multihop, setMultihop] = useState(true); // 🔎 Đa bước ON (quality-max)
+  const [precise, setPrecise] = useState(true);   // 🎯 CE rerank ON (quality-max)
   const [chatMode, setChatMode] = useState<string>("chat");
   const [saveFor, setSaveFor] = useState<number | null>(null); // index tin đang mở menu Lưu
   const [savedFor, setSavedFor] = useState<string>(""); // "idx:target" vừa lưu
@@ -229,12 +230,36 @@ export function ChatPanel({
         return next;
       });
 
-    // 2 PHA: nguồn trước (~1s) trong lúc LLM viết → hết cảm giác đơ
+    // Preview nguồn (khi đang pending). Search CHẬM hơn ask → chỉ patch nếu vẫn pending.
+    // Dùng history+question để follow-up "cụ thể hơn" không kéo SnapKV/BM25 lạc đề.
+    const previewQ = [history.slice(-200), question].filter(Boolean).join("\n").trim();
     api
-      .search(vault, question)
+      .search(vault, previewQ || question)
       .then((s) => {
-        if (s?.results?.length)
-          patchLast({ pages: s.results.map((r: any) => ({ title: r.title, snippet: r.snippet })) });
+        if (!s?.results?.length) return;
+        setThreads((prev) => {
+          const th = prev.find((x) => x.id === tid);
+          const last = th?.messages[th.messages.length - 1];
+          if (!last || last.role !== "assistant" || !last.pending) return prev;
+          const next = prev.map((x) => {
+            if (x.id !== tid) return x;
+            const ms = [...x.messages];
+            for (let i = ms.length - 1; i >= 0; i--) {
+              if (ms[i].role === "assistant" && ms[i].pending) {
+                ms[i] = {
+                  ...ms[i],
+                  pages: s.results.slice(0, 5).map((r: any) => ({
+                    title: r.title, snippet: r.snippet,
+                  })),
+                };
+                break;
+              }
+            }
+            return { ...x, messages: ms };
+          });
+          save(vault, next);
+          return next;
+        });
       })
       .catch(() => {});
     try {
@@ -242,13 +267,25 @@ export function ChatPanel({
         mode: chatMode, multihop, rerank: precise, model, lang,
       });
       if (r.error) patchLast({ pending: false, error: r.error });
-      else
+      else {
+        const pages = (r.pages?.length ? r.pages : []).map((p: any) => ({
+          title: p.title, snippet: p.snippet,
+        }));
+        for (const rp of r.raw_pages || []) {
+          const label = String(rp.title || "").startsWith("RAW:")
+            ? rp.title
+            : `RAW: ${rp.title}`;
+          if (label && !pages.some((p: any) => p.title === label || p.title === rp.title))
+            pages.push({ title: label, snippet: "" });
+        }
         patchLast({
           pending: false,
           content: r.answer || "",
           html: r.answerHtml || "",
-          pages: r.pages?.length ? r.pages : undefined,
+          pages: pages.length ? pages : undefined,
+          rawFallback: !!r.raw_fallback,
         });
+      }
     } catch (e: any) {
       patchLast({ pending: false, error: e?.message || String(e) });
     } finally {
@@ -366,9 +403,10 @@ export function ChatPanel({
                       <details className="msg-src">
                         <summary>
                           {t("ask.sources")} ({turn.a.pages.length})
+                          {turn.a.rawFallback ? " · RAW" : ""}
                         </summary>
                         {turn.a.pages.map((p) => (
-                          <button key={p.title} className="msg-src-item" onClick={() => onPeek?.(p.title)}>
+                          <button key={p.title} className="msg-src-item" onClick={() => onPeek?.(p.title.replace(/^RAW:\s*/, ""))}>
                             <b>{p.title}</b>
                             {p.snippet && <div className="muted small">{p.snippet}</div>}
                           </button>

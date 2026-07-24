@@ -566,24 +566,22 @@ class MCPServer:
     # ── wiki ────────────────────────────────────────────────────────────────────
     def wiki_ingest(self, source: str, title: str | None = None) -> dict:
         from . import wiki
-        from .config import get_settings
+        from .agent_host import client_label, should_delegate_to_agent
 
         if not source:
             return {"error": "source required"}
-        # Dưới Antigravity, LLM do IDE quản lý → wiki_ingest (gọi litellm) KHÔNG tự tổng hợp được.
-        # Giao việc lại: trả nguyên nội dung nguồn + hướng dẫn để agent tự tổng hợp rồi wiki_save.
-        if get_settings().llm_model == "antigravity":
+        # MCP dưới IDE agent (Cursor / Claude Code / Antigravity…): LLM do host lo → delegate.
+        if should_delegate_to_agent():
             from .vault_io import load_note
 
+            host = client_label()
             src_path = Path(source) if Path(source).is_absolute() else self.vault_path / source
             content = ""
             try:
                 content = load_note(src_path).body
             except Exception as e:  # noqa: BLE001
                 logger.warning(f"wiki_ingest đọc nguồn lỗi: {e}")
-            # Bản đồ trang đã có (title+summary) → agent ĐỐI CHIẾU node để ground link.
             existing = wiki.page_digest(self.vault_path)
-            # Dàn ý nguồn (heading) → khung gợi ý PHÂN RÃ thành nhiều trang.
             outline = [
                 ln.strip() for ln in content.splitlines() if ln.lstrip().startswith("#")
             ][:40]
@@ -591,8 +589,9 @@ class MCPServer:
             min_pages = 3 if (words > 600 or len(outline) >= 3) else (2 if words > 200 else 1)
             return {
                 "action": "delegate_to_agent",
+                "client": host,
                 "message": (
-                    "Antigravity quản lý LLM nên wiki_ingest KHÔNG tự tổng hợp. "
+                    f"{host} quản lý LLM nên wiki_ingest KHÔNG tự gọi API (.env). "
                     "Bạn tự làm theo 4 BƯỚC:\n"
                     "1) PHÂN RÃ: tách nguồn thành NHIỀU trang — mỗi entity/khái niệm "
                     "đáng-tra-cứu-lại = 1 trang RIÊNG (type concept hoặc entity). Dùng "
@@ -615,7 +614,9 @@ class MCPServer:
                 "suggested_min_pages": min_pages,
                 "existing_pages": existing,
             }
-        return wiki.ingest(self.vault_path, source, page_title=title or None)
+        return wiki.ingest(
+            self.vault_path, source, page_title=title or None, verify=True,
+        )
 
     def wiki_query(self, question: str, k: int = 100) -> dict:
         from . import wiki
@@ -846,7 +847,8 @@ def main():
             stream.reconfigure(encoding="utf-8", errors="replace")
         except Exception:  # noqa: BLE001 — stream không hỗ trợ reconfigure → bỏ qua
             pass
-    os.environ["ANTIGRAVITY_MCP_MODE"] = "true"
+    os.environ["SB_MCP_SERVER"] = "1"
+    client = os.environ.get("SB_MCP_CLIENT", "")
     logging.basicConfig(
         level=logging.INFO, format="%(asctime)s [%(name)s] %(levelname)s: %(message)s"
     )
@@ -854,6 +856,8 @@ def main():
 
     vault = get_settings().vault_path
     logger.info("Second Brain MCP Server (LLM-Wiki) starting")
+    if client:
+        logger.info("MCP client: %s (LLM do host agent)", client)
     logger.info(f"Vault: {vault}")
     MCPServer(vault).run()
 

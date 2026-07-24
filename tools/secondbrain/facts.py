@@ -1,0 +1,222 @@
+"""2-phase ingest helpers (WiCER / Online-WiCER style).
+
+Phase 1 — ``extract_facts``: chunk raw → atomic fact sentences + source_ref (task=cheap).
+Phase 2 — ``compile_from_facts``: wiki pages from fact list (task=compile).
+
+Không trần số chunk / số fact / độ dài nguồn — model 1M ctx chịu được; raw Inbox vẫn đủ để fallback.
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+from typing import Any
+
+# Kích thước cửa sổ chunk (chia để extract song song / ổn định) — KHÔNG phải trần cắt mất đuôi.
+CHUNK_CHARS = 8000
+CHUNK_OVERLAP = 400
+
+
+def chunk_text(
+    text: str,
+    *,
+    max_chars: int = CHUNK_CHARS,
+    overlap: int = CHUNK_OVERLAP,
+    max_chunks: int | None = None,
+) -> list[str]:
+    """Chia raw thành đoạn chồng lấn; ``max_chunks=None`` = không trần số đoạn."""
+    text = (text or "").strip()
+    if not text:
+        return []
+    if len(text) <= max_chars:
+        return [text]
+    chunks: list[str] = []
+    start = 0
+    n = len(text)
+    while start < n:
+        if max_chunks is not None and len(chunks) >= max_chunks:
+            break
+        end = min(start + max_chars, n)
+        if end < n:
+            window = text[start:end]
+            cut = max(window.rfind("\n\n"), window.rfind("\n"), window.rfind(". "))
+            if cut >= max_chars // 3:
+                end = start + cut + 1
+        piece = text[start:end].strip()
+        if piece:
+            chunks.append(piece)
+        if end >= n:
+            break
+        start = max(end - overlap, start + 1)
+    return chunks
+
+
+def _parse_facts_json(raw: str) -> list[dict[str, str]]:
+    """Bóc JSON list từ output LLM (chịu fence ```json). Không trần số fact."""
+    s = (raw or "").strip()
+    if not s:
+        return []
+    m = re.search(r"```(?:json)?\s*([\s\S]*?)```", s)
+    if m:
+        s = m.group(1).strip()
+    if not s.startswith("["):
+        i, j = s.find("["), s.rfind("]")
+        if i >= 0 and j > i:
+            s = s[i : j + 1]
+    try:
+        data = json.loads(s)
+    except json.JSONDecodeError:
+        out = []
+        for ln in (raw or "").splitlines():
+            t = ln.strip().lstrip("-*• ").strip()
+            if len(t) > 20:
+                out.append({"entity": "", "fact": t, "category": "claim"})
+        return out
+    if not isinstance(data, list):
+        return []
+    facts: list[dict[str, str]] = []
+    for item in data:
+        if isinstance(item, str) and item.strip():
+            facts.append({"entity": "", "fact": item.strip(), "category": "claim"})
+            continue
+        if not isinstance(item, dict):
+            continue
+        fact = str(item.get("fact") or item.get("text") or "").strip()
+        if not fact:
+            continue
+        facts.append({
+            "entity": str(item.get("entity") or "").strip(),
+            "fact": fact,
+            "category": str(item.get("category") or "claim").strip() or "claim",
+        })
+    return facts
+
+
+def extract_facts_from_chunk(chunk: str, source_ref: str) -> list[dict[str, Any]]:
+    """Phase 1a: LLM trích fact từ 1 chunk (task=cheap) — diễn giải tiếng Việt."""
+    from . import llm
+
+    prompt = (
+        "Trích MỌI fact quan trọng từ đoạn văn (paper/note). Mỗi fact = 1 câu tiếng Việt, "
+        "giữ thuật ngữ/định danh/số liệu/công thức gốc (LaTeX nếu có). "
+        "Công thức trong fact dùng LaTeX inline $...$ (vd $\\theta$, $V_\\theta(z_t)$).\n"
+        "Trả về CHỈ JSON array:\n"
+        '[{"entity":"...","fact":"...","category":"metric|method|claim|result"}]\n\n'
+        f"# Đoạn nguồn\n{chunk}\n"
+    )
+    try:
+        raw = llm.complete(prompt, task="cheap")
+    except Exception:  # noqa: BLE001
+        return []
+    return [{**f, "source_ref": source_ref} for f in _parse_facts_json(raw)]
+
+
+def extract_facts(
+    body: str,
+    *,
+    source_id: str = "src",
+    max_chunks: int | None = None,
+) -> list[dict[str, Any]]:
+    """Phase 1: chunk → extract toàn bộ. Dedup gần đúng; không trần số fact."""
+    chunks = chunk_text(body, max_chunks=max_chunks)
+    if not chunks:
+        return []
+    all_facts: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for i, ch in enumerate(chunks):
+        ref = f"{source_id}#chunk_{i}"
+        for f in extract_facts_from_chunk(ch, ref):
+            key = re.sub(r"\s+", " ", f["fact"].lower())[:160]
+            if key in seen:
+                continue
+            seen.add(key)
+            all_facts.append(f)
+    return all_facts
+
+
+def facts_to_note_body(facts: list[dict[str, Any]]) -> str:
+    """Gói fact list thành 'nguồn' cho WiCER probe/diagnose."""
+    lines = []
+    for i, f in enumerate(facts, 1):
+        ent = f.get("entity") or ""
+        prefix = f"**{ent}**: " if ent else ""
+        ref = f.get("source_ref") or ""
+        lines.append(f"{i}. {prefix}{f.get('fact', '')}  _(src: {ref})_")
+    return "# Extracted facts\n\n" + "\n".join(lines)
+
+
+def format_facts_for_compile(facts: list[dict[str, Any]]) -> str:
+    lines = []
+    for i, f in enumerate(facts, 1):
+        ent = f.get("entity") or "?"
+        ref = f.get("source_ref") or ""
+        lines.append(f"{i}. [{ent}] {f.get('fact', '')}  ^{{ref:{ref}}}")
+    return "\n".join(lines)
+
+
+def compile_prompt_from_facts(
+    facts: list[dict[str, Any]],
+    existing_titles: list[str],
+    pinned: list[str],
+    constraints: list[str] | None = None,
+) -> str:
+    """Phase 2 prompt: biên dịch wiki TỪ toàn bộ fact list."""
+    avail = ", ".join(f"[[{t}]]" for t in sorted(existing_titles)) or "(chưa có trang nào)"
+    pin_block = ""
+    if pinned:
+        pin_block = (
+            "\n# BẮT BUỘC giữ các fact sau (nguồn có, đừng bỏ sót):\n"
+            + "\n".join(f"- {f}" for f in pinned) + "\n"
+        )
+    con_block = ""
+    if constraints:
+        con_block = (
+            "\n# LUẬT TRÁNH LỖI (rút từ lỗi đã gặp — TUÂN THỦ nghiêm):\n"
+            + "\n".join(f"- {c}" for c in constraints) + "\n"
+        )
+    fact_block = format_facts_for_compile(facts)
+    return (
+        "Bạn là người bảo trì wiki theo pattern LLM-Wiki (Karpathy). "
+        "Biên dịch các FACT dưới đây thành 1 HOẶC NHIỀU trang wiki liên kết chéo.\n"
+        "- TÍCH HỢP **MỌI** fact vào narrative tiếng Việt — không bỏ sót số liệu/công thức/tên.\n"
+        "- CẤM tạo header `## Facts`, `## Narrative`, `## Extracted facts` (dump list).\n"
+        "- Chia `##` theo CHỦ ĐỀ (Phương pháp, Kết quả, Liên quan…), không theo pipeline.\n"
+        "- Giữ số liệu/benchmark ĐÚNG; công thức display `\\[...\\]` (hoặc `$$` riêng dòng); "
+        "inline `$...$`. Subscript: `\\theta`, `\\mathrm{JVP}_{sg}`, `u_\\theta` — "
+        "KHÔNG viết dính chữ (tránh JVPsg, uθ, JVP{sg}).\n"
+        "- Bảng markdown cho so sánh số liệu khi có nhiều biến thể model.\n"
+        "- Nối [[Tên trang]] CHỈ khi đích có trong danh sách ĐÃ CÓ hoặc trang bạn tạo cùng lần.\n"
+        "- KHÔNG bịa fact ngoài danh sách; KHÔNG lặp bullet trùng nghĩa.\n"
+        f"\n# Trang ĐÃ CÓ:\n{avail}\n"
+        f"{pin_block}{con_block}"
+        f"\n# FACTS (ràng buộc — tích hợp vào narrative, không dump list):\n{fact_block}\n\n"
+        "TRẢ VỀ đúng format, mỗi trang một khối:\n"
+        "=== PAGE: <Tên trang> ===\n"
+        "<body markdown tiếng Việt + [[link]] + bảng/công thức LaTeX>\n"
+    )
+
+
+def save_source_facts(vault: Path, key: str, facts: list[dict[str, Any]]) -> Path:
+    """Lưu fact list bền để WiCER / audit (`_Wiki/_meta/.source_facts/`)."""
+    d = vault / "_Wiki" / "_meta" / ".source_facts"
+    d.mkdir(parents=True, exist_ok=True)
+    safe = re.sub(r"[^\w.\-]+", "_", key)[:120] or "src"
+    path = d / f"{safe}.json"
+    path.write_text(
+        json.dumps({"key": key, "facts": facts}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    return path
+
+
+def load_source_facts(vault: Path, key: str) -> list[dict[str, Any]]:
+    safe = re.sub(r"[^\w.\-]+", "_", key)[:120] or "src"
+    path = vault / "_Wiki" / "_meta" / ".source_facts" / f"{safe}.json"
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        facts = data.get("facts") if isinstance(data, dict) else data
+        return list(facts) if isinstance(facts, list) else []
+    except (OSError, json.JSONDecodeError, TypeError):
+        return []

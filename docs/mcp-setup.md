@@ -30,11 +30,18 @@ Mọi client đều dùng đoạn này (Windows — dùng **đường dẫn `uv.
   "mcpServers": {
     "secondbrain": {
       "command": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\uv.exe",
-      "args": ["run", "--directory", "c:/Users/admin/Desktop/Intern/Second_Brain", "sb-mcp"]
+      "args": ["run", "--directory", "c:/Users/admin/Desktop/Intern/Second_Brain", "sb-mcp"],
+      "env": { "SB_MCP_CLIENT": "cursor" }
     }
   }
 }
 ```
+
+Giá trị `SB_MCP_CLIENT`: `cursor` · `claude-code` · `claude-desktop` · `antigravity` · `windsurf`.
+
+> Khi có `SB_MCP_CLIENT`, `wiki_ingest` **không** đốt `GEMINI_API_KEY` trong `.env` — agent host
+> (Cursor/Claude/Antigravity) tự tổng hợp bằng subscription của bạn rồi gọi `wiki_save`.
+> CLI `sb wiki ingest` và web panel vẫn dùng `SB_LLM_COMPILE` / API key trong `.env`.
 
 > Tìm đường dẫn `uv.exe` máy bạn: PowerShell → `(Get-Command uv).Source`.
 
@@ -72,8 +79,7 @@ claude mcp list      # kiểm tra
 1. Mở **Settings → MCP** (hoặc Tools/Plugins → MCP servers).
 2. "Add custom server" → dán khối JSON ở mục 1, hoặc trỏ vào file config của Antigravity.
 3. Bật server `secondbrain` → reload.
-   *(Project đã có sẵn chế độ `antigravity`: khi chạy dưới Antigravity, server tự đặt
-   `ANTIGRAVITY_MCP_MODE=true` để LLM do IDE quản lý — không cần token riêng cho ingest.)*
+   *(Thêm `"env": {"SB_MCP_CLIENT": "antigravity"}` — LLM do IDE quản lý, không cần token riêng cho ingest.)*
 
 ### Claude Desktop
 1. Mở `%APPDATA%\Claude\claude_desktop_config.json` (tạo mới nếu chưa có).

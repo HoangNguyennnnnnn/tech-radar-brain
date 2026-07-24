@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { resolveVault } from "@/lib/config";
+import { resolveVault, WEB_RERANKER } from "@/lib/config";
 import { runBridge } from "@/lib/engine";
 import { renderMarkdown } from "@/lib/markdown";
 
@@ -11,10 +11,10 @@ export async function POST(req: NextRequest) {
   const v = resolveVault(body.vault);
   const question = (body.question || "").trim();
   if (!question) return NextResponse.json({ error: "Thiếu câu hỏi" }, { status: 400 });
-  // Chat: task='cheap' (Gemini Flash nhanh) + history (cửa sổ trượt) + k nhỏ hơn → giảm độ trễ.
+  // Quality-max: compile + đa bước + CE rerank mặc định ON (tắt bằng multihop/rerank=false).
   const fast = body.task === "cheap";
-  const multihop = !!body.multihop;   // 🔎 Đa bước (compositional retrieval, đi theo [[link]])
-  const rerank = !!body.rerank;       // 🎯 Chính xác cao (cross-encoder re-rank top-20)
+  const multihop = body.multihop !== false;
+  const rerank = body.rerank !== false && WEB_RERANKER !== "0";
   const model = typeof body.model === "string" ? body.model : "";  // model user chọn (rỗng=mặc định)
   const lang = typeof body.lang === "string" ? body.lang : "";     // vi/en/ja → trả lời đúng thứ tiếng
   try {

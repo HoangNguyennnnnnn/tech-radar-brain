@@ -225,6 +225,7 @@ def test_ask_forwards_model_and_lang(tmp_path: Path, monkeypatch):
 
     monkeypatch.setattr(wiki, "answer", fake_answer)
     web_bridge.handle({"cmd": "ask", "vault": str(tmp_path), "question": "x",
+                       "multihop": False,
                        "model": "anthropic/claude-haiku-4-5", "lang": "en"})
     assert captured["model"] == "anthropic/claude-haiku-4-5"
     assert captured["lang"] == "en"
@@ -309,10 +310,40 @@ def test_ask_routes_multihop_and_forwards_rerank(tmp_path: Path, monkeypatch):
     assert r["steps"] == 3 and r["strategy"] == "search-first"     # meta traverse lộ ra UI
 
     r2 = web_bridge.handle(
-        {"cmd": "ask", "vault": str(tmp_path), "question": "x", "rerank": True},
+        {"cmd": "ask", "vault": str(tmp_path), "question": "x",
+         "multihop": False, "rerank": True},
     )
     assert seen["which"] == "single" and seen["rerank"] is True    # single-shot vẫn forward rerank
     assert r2.get("steps") is None                                 # single-shot không có steps
+
+
+def test_ask_defaults_multihop_and_rerank_from_env(tmp_path: Path, monkeypatch):
+    from secondbrain import wiki
+    seen: dict = {}
+
+    def fake_multi(v, q, **k):
+        seen.clear()
+        seen.update(k)
+        return {"answer": "m", "pages": [], "found": True, "steps": 1, "strategy": "x"}
+
+    monkeypatch.setattr(wiki, "answer_multihop", fake_multi)
+    monkeypatch.setenv("SB_RERANKER", "1")
+    web_bridge.handle({"cmd": "ask", "vault": str(tmp_path), "question": "q"})
+    assert seen.get("rerank") is True
+
+
+def test_ingest_defaults_verify_and_two_phase(tmp_path: Path, monkeypatch):
+    from secondbrain import wiki
+    seen: dict = {}
+
+    def fake_ingest(vault, source, **k):
+        seen.update(k)
+        return {"title": "T", "path": "_Wiki/T.md"}
+
+    monkeypatch.setattr(wiki, "ingest", fake_ingest)
+    web_bridge.handle({"cmd": "ingest", "vault": str(tmp_path), "source": "00_Inbox/x.md"})
+    assert seen.get("verify") is True
+    assert seen.get("two_phase") is None  # None → wiki.ingest default 2-phase ON
 
 
 def test_save_raw_blocks_traversal_and_non_raw_dirs(tmp_path: Path):

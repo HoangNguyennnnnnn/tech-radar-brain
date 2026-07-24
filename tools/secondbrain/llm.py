@@ -14,6 +14,7 @@ from __future__ import annotations
 import logging
 import os
 
+from .agent_host import AGENT_HOSTED_LLM_MODELS, should_delegate_to_agent
 from .config import get_settings
 
 logger = logging.getLogger("secondbrain.llm")
@@ -71,28 +72,17 @@ def _model_chain(model_override: str | None, task: str = "default") -> list[str]
     `task`: default | compile (suy luận nặng) | cheap (batch rẻ) | privacy (local) — route tới
     model phù hợp qua `Settings.model_for` → dùng NHIỀU AI (Claude/Gemini/Ollama) đúng việc.
 
-    Special handling for "antigravity":
-    - When SB_LLM_MODEL=antigravity, skip it if NOT running under Antigravity
-    - Go straight to fallback (local Ollama) for standalone CLI usage
+    Pseudo-model IDE (antigravity, cursor, …): không gọi litellm — host agent hoặc fallback .env.
     """
     s = get_settings()
     primary = model_override or s.model_for(task)
-    chain = []
+    chain: list[str] = []
 
-    # Skip "antigravity" if not running under Antigravity IDE
-    # (Antigravity MCP would set a marker env var when calling)
-    if primary == "antigravity":
-        is_under_antigravity = os.getenv("ANTIGRAVITY_MCP_MODE") == "true"
-        if not is_under_antigravity:
-            # Not under Antigravity → skip antigravity, go straight to fallback
-            logger.info("SB_LLM_MODEL=antigravity but not under Antigravity IDE; using fallback")
-        else:
-            # Under Antigravity → include antigravity in chain
-            chain.append(primary)
-    else:
+    if primary.strip().lower() not in AGENT_HOSTED_LLM_MODELS:
         chain.append(primary)
+    elif not should_delegate_to_agent():
+        logger.info("SB_LLM_MODEL=%s standalone → dùng fallback chain", primary)
 
-    # Add fallbacks
     for m in (s.llm_fallback or "").split(","):
         m = m.strip()
         if m and m not in chain:

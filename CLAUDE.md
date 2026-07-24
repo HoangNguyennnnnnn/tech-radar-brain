@@ -77,6 +77,7 @@ uv run sb wiki alias-index           # xây từ-điển alias (title + aliases 
 uv run sb wiki dedupe --threshold 0.92  # trang wiki TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để DUYỆT (DRY-RUN; kiểm chứng E2: bắt 26/26 bản trùng, 0 oan)
 uv run sb wiki lint                  # orphan/broken/stale/missing-xref/mâu thuẫn/write-back/thiếu-aliases-summary/review_by-quá-hạn
 uv run sb wiki gate [--quiet]        # CỔNG pre-commit (0 LLM): exit 1 nếu _Wiki có [[link]] gãy / case-collision → git hook `.githooks/pre-commit` (bật 1 lần: `git config core.hooksPath .githooks`, wizard tự làm) CHẶN commit rác. Fail-open khi thiếu dep; bỏ qua khẩn: `git commit --no-verify`
+uv run sb wiki consolidate [<trang>] [--apply]  # DỌN trang bị LẶP/PHÌNH (nhiều '## Cập nhật' cùng khái niệm — di sản merge_page append cũ): LLM gộp thành 1 trang mạch lạc, HOẶC TÁCH thành nhiều note nhỏ liên kết (đủ nhỏ cho model yếu) — GIỮ mọi fact/số liệu/công thức/[[link]]. DRY-RUN mặc định. (merge_page nay 0-LLM novel-only → không phình mới; đây dọn bản cũ)
 uv run sb wiki archive <trang>       # chuyển trang vào _Wiki/archive/ + status=archived → LOẠI khỏi retrieval (KHÔNG xoá, giữ lịch sử) — temporal hygiene
 uv run sb wiki measure --report      # tỷ lệ tái sử dụng + recall + latency + CHI PHÍ NHẬP LIỆU↔hiệu quả (raw/trang, nguồn/trang, đòn bẩy) → docs/measurement-report.md
 uv run sb link <note>                # gợi ý note liên quan (cosine, 0 LLM)

@@ -17,7 +17,7 @@ import math
 import os
 import re
 from collections import Counter
-from collections.abc import Iterable
+from collections.abc import Callable, Iterable
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -27,9 +27,17 @@ WIKI_SUBDIR = "_Wiki"
 # Trang ĐIỀU HƯỚNG/meta (bản đồ, hướng dẫn): không phải tri thức từ nguồn → loại khỏi
 # orphan / weak-tie / coverage để không gây nhiễu lint & dream.
 _NAV_TYPES = {"moc", "guide"}
-# Số ký tự nguồn raw đưa vào prompt ingest. Capture lưu ĐỦ; còn đây bị chặn bởi context
-# window của LLM (không thể vô hạn). 12000 ký tự ≈ 3K token — đủ cho bài/gist dài.
-_SRC_LIMIT = 48000    # ~12K token: paper dài (eval/bảng nằm CUỐI bài) không bị cắt cụt trước LLM
+# Không cắt nguồn trong prompt — model compile ~1M ctx. 2-phase vẫn chunk để extract ổn định.
+_SRC_LIMIT: int | None = None  # None = không trần
+
+
+def _clip(text: str, limit: int | None = _SRC_LIMIT) -> str:
+    """Cắt chuỗi nếu có limit; ``None`` → trả nguyên văn."""
+    if limit is None or limit <= 0:
+        return text
+    return text[:limit]
+
+
 _STOP = set(
     "the a an of to in and or is are was were be been being for on at by with as that this "
     "it its from which who whom what when where how why his her their he she they them you "
@@ -1270,8 +1278,9 @@ def measure_report(vault: str | Path) -> str:
 
 > ⚠️ **Recall@5 là self-test trên nội dung-trang-sạch → con số LẠC QUAN.** Nó query trang bằng
 > chính chữ của trang nên gần như luôn cao. Trên dữ liệu thật lộn xộn (ghi chú họp, transcript
-> đầy từ đệm, code) recall thực sẽ thấp hơn (~70–80%). Hai van để vá: `ingest --verify` (WiCER)
-> giữ fact lúc nạp, và `wiki lint` tìm lỗ hổng. Embedder mặc định EmbeddingGemma-300M đã đa ngữ
+> đầy từ đệm, code) recall thực sẽ thấp hơn (~70–80%). Hai van để vá: ingest mặc định WiCER
+> (2-phase extract→compile + probe→pin→recompile; `--no-verify`/`--one-shot` để tắt), và
+> `wiki lint` tìm lỗ hổng. Embedder mặc định EmbeddingGemma-300M đã đa ngữ
 > (Việt/Nhật/Anh) — không cần đổi; nếu cần nhanh hơn ~20% đổi `SB_EMBEDDING_MODEL` sang mpnet.
 
 ## Chi phí token
@@ -1394,6 +1403,67 @@ def _strip_leading_frontmatter(text: str) -> str:
     return text[m.end():].lstrip() if m else text
 
 
+_HDR2 = re.compile(r"^##\s+", re.MULTILINE)
+
+
+def strip_ingest_artifacts(body: str) -> str:
+    """Gỡ artifact pipeline cũ: ``## Facts`` dump tiếng Anh, wrapper ``## Narrative``.
+
+    Dùng sau compile LLM và khi dọn vault hàng loạt (0 LLM).
+    """
+    if not body or "## Facts" not in body and "## Narrative" not in body:
+        return body
+    lines = body.splitlines()
+    out: list[str] = []
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if re.match(r"^##\s+Facts\s*$", line, re.I):
+            i += 1
+            while i < len(lines) and not _HDR2.match(lines[i]):
+                i += 1
+            continue
+        if re.match(r"^##\s+Narrative\s*$", line, re.I):
+            i += 1
+            continue
+        out.append(line)
+        i += 1
+    text = "\n".join(out)
+    # Bỏ khối ## Cập nhật [date] rỗng (chỉ còn heading trước Facts đã gỡ)
+    text = re.sub(
+        r"(?:^## Cập nhật \[[^\]]+\]\s*\n)+(?=\s*$|\Z)",
+        "",
+        text,
+        flags=re.MULTILINE,
+    )
+    return text.strip()
+
+
+def clean_wiki_artifacts(vault: str | Path) -> dict:
+    """Dọn ``## Facts`` / ``## Narrative`` trên mọi trang wiki (0 LLM)."""
+    cleaned, skipped = 0, 0
+    for note in iter_wiki_pages(vault):
+        new_body = strip_ingest_artifacts(sanitize_latex_math(note.body))
+        if new_body == note.body:
+            skipped += 1
+            continue
+        note.body = new_body
+        save_note(note)
+        cleaned += 1
+    if cleaned:
+        rebuild_index(vault)
+        log_event(vault, "clean", "artifacts", f"{cleaned} trang dọn, {skipped} giữ nguyên")
+    return {"cleaned": cleaned, "skipped": skipped}
+
+
+def pages_with_facts_dump(vault: str | Path) -> list[str]:
+    """Liệt kê trang còn ``## Facts`` (cần recompile hoặc clean)."""
+    return [
+        n.title for n in iter_wiki_pages(vault)
+        if re.search(r"^##\s+Facts\s*$", n.body, re.I | re.MULTILINE)
+    ]
+
+
 def canonical_title(vault: str | Path, title: str) -> str:
     """NGĂN case-collision tại nguồn: nếu đã có trang `_Wiki` cùng tên KHÁC hoa/thường, trả về
     case CANONICAL (bản cũ) thay vì tạo tên lệch.
@@ -1410,6 +1480,23 @@ def canonical_title(vault: str | Path, title: str) -> str:
         if p.stem.casefold() == low:
             return p.stem                    # đã có bản cùng tên → dùng case cũ (canonical)
     return title
+
+
+def sanitize_latex_math(body: str) -> str:
+    """Sửa lỗi LaTeX phổ biến do LLM (Obsidian/MathJax không render được)."""
+    if not body or ("$" not in body and "\\[" not in body):
+        return body
+
+    def _fix(seg: str) -> str:
+        seg = re.sub(r"\\mathrm\{JVP\}\{sg\}", r"\\mathrm{JVP}_{sg}", seg)
+        seg = re.sub(r"JVP\{sg\}", r"\\mathrm{JVP}_{sg}", seg)
+        seg = re.sub(r"\\mathrm\{JVP\}_\{sg\}", r"\\mathrm{JVP}_{sg}", seg)
+        seg = re.sub(r"([uv])\\theta\b", r"\1_\\theta", seg)
+        seg = re.sub(r"([uv])_\\_theta", r"\1_\\theta", seg)
+        return seg
+
+    parts = re.split(r"(\$\$[\s\S]*?\$\$|\$[^$\n]+\$|\\\[[\s\S]*?\\\])", body)
+    return "".join(_fix(p) if i % 2 else p for i, p in enumerate(parts))
 
 
 def write_page(
@@ -1434,6 +1521,7 @@ def write_page(
     page_file = wiki_dir(vault) / f"{title}.md"
     action = "updated" if page_file.exists() else "created"
     ctx = link_ctx or build_link_sanitize_ctx(vault, extra_titles=[title])
+    body = strip_ingest_artifacts(sanitize_latex_math(body))
     body = sanitize_wikilinks(
         body, page_title=title, allowed=ctx.allowed | {title}, alias_map=ctx.alias_map,
     )
@@ -1653,13 +1741,17 @@ def load_raw_sources(vault: str | Path, sources: list | None) -> list[Note]:
     return out
 
 
-def _bundle_raw_notes(raws: list[Note], *, budget: int = _SRC_LIMIT) -> Note | None:
-    """Gộp nhiều raw thành 1 Note giả lập để WiCER probe/diagnose (chia đều budget)."""
+def _bundle_raw_notes(raws: list[Note], *, budget: int | None = None) -> Note | None:
+    """Gộp nhiều raw thành 1 Note giả lập. ``budget=None`` → giữ nguyên toàn bộ."""
     if not raws:
         return None
-    per = max(800, budget // len(raws))
-    parts = [f"# {n.title}\n{n.body[:per]}" for n in raws]
-    body = "\n\n---\n\n".join(parts)[:budget]
+    if budget is None:
+        parts = [f"# {n.title}\n{n.body}" for n in raws]
+        body = "\n\n---\n\n".join(parts)
+    else:
+        per = max(800, budget // len(raws))
+        parts = [f"# {n.title}\n{n.body[:per]}" for n in raws]
+        body = "\n\n---\n\n".join(parts)[:budget]
     return Note(path=raws[0].path, meta={"title": "raw-bundle"}, body=body)
 
 
@@ -1713,9 +1805,9 @@ def _compile_prompt(
         "(người/sản phẩm/kỹ thuật/thuật ngữ).\n"
         "- Diễn giải tiếng Việt, giữ thuật ngữ tiếng Anh; TÍCH HỢP không chép; gắn cờ "
         "'> ⚠️ Mâu thuẫn:' nếu trái claim cũ.\n"
-        "- GIỮ NGUYÊN VĂN thông tin ĐỊNH LƯỢNG: công thức/phương trình (LaTeX $...$ hoặc "
-        "$$...$$), số liệu & kết quả benchmark, bảng đánh giá — chép ĐÚNG số/ký hiệu, KHÔNG "
-        "diễn giải bỏ số hay lược công thức. Đây là phần dễ mất nhất khi tóm tắt.\n"
+        "- GIỮ NGUYÊN VĂN thông tin ĐỊNH LƯỢNG: công thức (LaTeX $...$, $$...$$, \\[...\\]), "
+        "số liệu benchmark, bảng — chép ĐÚNG số/ký hiệu, KHÔNG lược công thức.\n"
+        "- CẤM header `## Facts`, `## Narrative` — tích hợp fact vào prose tiếng Việt.\n"
         "- Nối các trang bằng [[Tên trang]] CHỈ khi đích có trong danh sách ĐÃ CÓ bên dưới "
         "HOẶC là trang bạn tạo cùng lần (các khối === PAGE ===). "
         "KHÔNG bọc tên trang đang viết thành [[link]] (self-link). "
@@ -1723,7 +1815,7 @@ def _compile_prompt(
         "nếu chưa có trang — viết chữ thường.\n"
         f"\n# Trang ĐÃ CÓ (chỉ dùng đúng tên này khi link trang cũ):\n{avail}\n"
         f"{pin_block}{con_block}"
-        f"\n# NGUỒN: {src.title}\n{src.body[:_SRC_LIMIT]}\n\n"
+        f"\n# NGUỒN: {src.title}\n{_clip(src.body)}\n\n"
         "TRẢ VỀ đúng format, mỗi trang một khối (KHÔNG frontmatter, KHÔNG thêm gì ngoài khối):\n"
         "=== PAGE: <Tên trang> ===\n<body markdown có [[link]]>\n"
     )
@@ -1736,7 +1828,10 @@ def _parse_pages(raw: str, fallback_title: str) -> list[tuple[str, str]]:
     pages: list[tuple[str, str]] = []
     for i in range(1, len(parts), 2):
         title = safe_title(parts[i].strip())
-        body = _normalize_wikilinks(_strip_leading_frontmatter(parts[i + 1].strip()))
+        raw_body = _strip_leading_frontmatter(parts[i + 1].strip())
+        body = strip_ingest_artifacts(
+            sanitize_latex_math(_normalize_wikilinks(raw_body))
+        )
         if title and body:
             pages.append((title, body))
     if not pages and raw:
@@ -1758,15 +1853,48 @@ def _synthesize(
     )
 
 
+def _synthesize_from_facts(
+    facts: list[dict], existing_titles: list[str], pinned: list[str], fallback: str,
+    constraints: list[str] | None = None,
+) -> list[tuple[str, str]]:
+    """Phase 2: compile wiki từ fact list (context gọn, không nhét raw 48k)."""
+    from . import facts as facts_mod
+    from . import llm
+
+    if not facts:
+        return []
+    return _parse_pages(
+        llm.complete(
+            facts_mod.compile_prompt_from_facts(
+                facts, existing_titles, pinned, constraints
+            ),
+            task="compile",
+        ),
+        fallback,
+    )
+
+
+def _facts_as_src_note(facts: list[dict], title: str = "extracted-facts") -> Note:
+    from . import facts as facts_mod
+
+    return Note(
+        path=Path(f"{title}.md"),
+        meta={},
+        body=facts_mod.facts_to_note_body(facts),
+    )
+
+
 def _probe_question(src: Note) -> str:
     from . import llm
 
     p = (
         "Sinh 1 câu hỏi kiểm tra (probe) NGẮN, nhắm vào MỘT fact quan trọng/cụ thể trong nguồn "
         "(số liệu, tên, quan hệ, kết luận). Trả về DUY NHẤT câu hỏi.\n\n"
-        f"# Nguồn: {src.title}\n{src.body[:_SRC_LIMIT]}"
+        f"# Nguồn: {src.title}\n{_clip(src.body)}"
     )
-    return llm.complete(p, task="cheap").strip().splitlines()[0][:200]
+    out = llm.complete(p, task="cheap").strip()
+    lines = out.splitlines()
+    return (lines[0] if lines else "Nội dung chính của trang là gì?")[:200]
 
 
 def _judge_answerable(page_body: str, question: str, *, on_parse_fail: int = 5) -> int:
@@ -1778,7 +1906,7 @@ def _judge_answerable(page_body: str, question: str, *, on_parse_fail: int = 5) 
     p = (
         "Chấm điểm 1–5: trang wiki dưới đây có ĐỦ thông tin để trả lời câu hỏi không "
         "(1=hoàn toàn không, 5=đầy đủ)? Trả về DUY NHẤT một chữ số.\n\n"
-        f"# Câu hỏi\n{question}\n\n# Trang wiki\n{page_body[:3000]}"
+        f"# Câu hỏi\n{question}\n\n# Trang wiki\n{_clip(page_body)}\n"
     )
     m = re.search(r"[1-5]", llm.complete(p, task="cheap"))
     return int(m.group()) if m else on_parse_fail
@@ -1790,8 +1918,8 @@ def _diagnose_lost(src: Note, page_body: str, question: str) -> list[str]:
     p = (
         "Trang wiki thiếu thông tin để trả lời câu hỏi. Fact nào bị thiếu (có trong nguồn nhưng "
         "vắng ở trang)? Liệt kê tối đa 3 fact, mỗi fact 1 dòng bắt đầu '- '.\n\n"
-        f"# Câu hỏi\n{question}\n\n# Nguồn\n{src.body[:_SRC_LIMIT]}\n\n"
-        f"# Trang wiki\n{page_body[:2000]}"
+        f"# Câu hỏi\n{question}\n\n# Nguồn\n{_clip(src.body)}\n\n"
+        f"# Trang wiki\n{_clip(page_body)}"
     )
     out = llm.complete(p, task="cheap")
     return [ln.strip()[1:].strip() for ln in out.splitlines() if ln.strip().startswith("-")][:3]
@@ -1801,18 +1929,23 @@ def _synthesize_verified(
     src: Note, existing_titles: list[str], fallback: str, max_iter: int = 2,
     constraints: list[str] | None = None,
     seed_pins: list[str] | None = None,
+    facts: list[dict] | None = None,
 ) -> tuple[list[tuple[str, str]], dict]:
-    """WiCER trên tập đa-trang: probe→chấm (toàn bộ trang)→pin fact mất→tổng hợp lại (≤2 vòng).
-
-    ``seed_pins``: fact đã pin bền từ lần trước (monotonicity-lite) → nhồi ngay compile đầu.
-    """
+    """WiCER: probe→chấm→pin→recompile. Có ``facts`` → Phase-2 compile từ fact list."""
     pinned: list[str] = []
     for f in seed_pins or []:
         f = str(f).strip()
         if f and f not in pinned:
             pinned.append(f)
-    pages = _synthesize(src, existing_titles, pinned, fallback, constraints)
-    probe = _probe_question(src)
+    if facts:
+        pages = _synthesize_from_facts(
+            facts, existing_titles, pinned, fallback, constraints
+        )
+        probe_src = _facts_as_src_note(facts, src.title)
+    else:
+        pages = _synthesize(src, existing_titles, pinned, fallback, constraints)
+        probe_src = src
+    probe = _probe_question(probe_src)
     iters, scores = 0, []
     for _ in range(max_iter):
         combined = "\n\n".join(b for _, b in pages)
@@ -1820,21 +1953,31 @@ def _synthesize_verified(
         scores.append(score)
         if score >= 3:
             break
-        lost = _diagnose_lost(src, combined, probe)
+        lost = _diagnose_lost(probe_src, combined, probe)
         if not lost:
             break
         pinned.extend(f for f in lost if f not in pinned)
-        pages = _synthesize(src, existing_titles, pinned, fallback, constraints)
+        if facts:
+            pages = _synthesize_from_facts(
+                facts, existing_titles, pinned, fallback, constraints
+            )
+        else:
+            pages = _synthesize(src, existing_titles, pinned, fallback, constraints)
         iters += 1
-    return pages, {"probe": probe, "iters": iters, "pinned": pinned, "scores": scores}
+    return pages, {
+        "probe": probe, "iters": iters, "pinned": pinned, "scores": scores,
+        "two_phase": bool(facts), "n_facts": len(facts or []),
+    }
 
 
 def _write_pages_evolving(
-    vault: str | Path, pages: list[tuple[str, str]], src_link: str
+    vault: str | Path, pages: list[tuple[str, str]], src_link: str, *,
+    replace: bool = False,
 ) -> list[dict]:
-    """Ghi nhiều trang theo ngữ nghĩa Mem0 + tự nối A-MEM:
+    """Ghi nhiều trang theo ngữ nghĩa Mem0 + tự nối A-MEM.
 
     - Trang CHƯA có → ADD (write_page).
+    - ``replace=True`` (re-ingest/recompile): GHI ĐÈ thân trang, giữ sources đã có.
     - Trang đã có & nguồn này ĐÃ đóng góp (src_link trong sources) → ghi đè lại trang của chính
       nguồn (re-ingest nguồn đã sửa, không nhân đôi).
     - Trang đã có nhưng từ nguồn KHÁC → MERGE (tích luỹ, không mất fact cũ).
@@ -1849,6 +1992,16 @@ def _write_pages_evolving(
         pf = wiki_dir(vault) / f"{target}.md"
         if decision["action"] == "noop":
             res = {"page": str(pf), "action": "noop", "title": target}
+        elif replace and pf.exists():
+            ex = load_note(pf)
+            ex_srcs = list(dict.fromkeys((ex.meta.get("sources") or []) + [src_link]))
+            res = write_page(
+                vault, target, b, sources=ex_srcs,
+                page_type=str(ex.meta.get("type", "concept")),
+                status=str(ex.meta.get("status", "draft")),
+                aliases=ex.meta.get("aliases"),
+                link_ctx=link_ctx,
+            )
         elif decision["action"] == "update" and pf.exists():
             ex = load_note(pf)
             ex_srcs = ex.meta.get("sources") or []
@@ -1873,16 +2026,16 @@ def _write_pages_evolving(
 
 def ingest(
     vault: str | Path, source: str | Path, *,
-    page_title: str | None = None, force: bool = False, verify: bool = False,
+    page_title: str | None = None, force: bool = False, verify: bool = True,
+    two_phase: bool | None = None,
 ) -> dict:
-    """Đọc 1 nguồn raw → LLM phân rã → NHIỀU trang wiki liên kết chéo → index → log.
+    """Đọc 1 nguồn raw → (2-phase: extract facts → compile) → trang wiki + index + log.
 
-    Đúng LLM-Wiki: 1 nguồn có thể tạo trang concept chính + các trang entity/khái niệm con,
-    nối nhau bằng [[link]] (grounded vào trang đã có). Tiết kiệm token: bỏ qua nếu nguồn KHÔNG
-    đổi (frontmatter `wiki_status` + ledger hash). `verify=True` (WiCER, opt-in): chống mất fact.
-    Sau khi nạp: đóng dấu meta trên note (`wiki_status`/`ingested_*`) — không đụng body — để
-    MCP/web/CLI đồng bộ. Trả {action, page (trang chính), pages (mọi trang), source}.
+    ``two_phase``: None/True = luôn extract-facts→compile; False = 1-shot từ raw.
+    ``verify=True`` (mặc định): WiCER probe→pin→recompile. Không trần cắt nguồn.
     """
+    from . import facts as facts_mod
+
     # Resolve như is_source_ingested/mark_source_ingested: chịu abs, vault-relative (00_Inbox/x.md
     # từ web capture) HOẶC repo-relative (vault/00_Inbox/x.md). Trước đây load_note(source) thô →
     # path vault-relative mở theo CWD worker (repo root) → [Errno 2] ngay sau khi capture OK.
@@ -1906,17 +2059,34 @@ def ingest(
         constraints = []
     vinfo: dict | None = None
     pin_key = _ledger_key(vault, src.path)
+
+    # Phase 1: extract facts (chunk). Mặc định luôn 2-phase (không ngưỡng độ dài).
+    use_2p = True if two_phase is None else two_phase
+    extracted: list[dict] = []
+    if use_2p:
+        try:
+            extracted = facts_mod.extract_facts(
+                src.body, source_id=_ledger_key(vault, src.path),
+            )
+            if extracted:
+                facts_mod.save_source_facts(Path(vault), pin_key, extracted)
+        except Exception:  # noqa: BLE001 — extract lỗi → fallback 1-shot
+            extracted = []
+
     try:
+        seed = get_fact_pins(vault, pin_key)
         if verify:
             pages, vinfo = _synthesize_verified(
                 src, existing_titles, fallback, constraints=constraints,
-                seed_pins=get_fact_pins(vault, pin_key),
+                seed_pins=seed, facts=extracted or None,
             )
             if vinfo.get("pinned"):
                 add_fact_pins(vault, pin_key, vinfo["pinned"])
+        elif extracted:
+            pages = _synthesize_from_facts(
+                extracted, existing_titles, seed, fallback, constraints
+            )
         else:
-            # Vẫn nhồi pin bền nếu có (monotonicity) kể cả khi không chạy vòng WiCER mới.
-            seed = get_fact_pins(vault, pin_key)
             pages = _synthesize(src, existing_titles, seed, fallback, constraints)
     except Exception as e:  # noqa: BLE001
         return {"action": "failed", "error": str(e), "source": src.title}
@@ -1924,27 +2094,212 @@ def ingest(
         return {"action": "failed", "error": "LLM không trả trang nào", "source": src.title}
 
     src_link = f"[[{src.title}|{src.title.replace('_', ' ')}]]"
-    written = _write_pages_evolving(vault, pages, src_link)
+    written = _write_pages_evolving(vault, pages, src_link, replace=force)
     mark_source_ingested(vault, src.path, h)  # frontmatter + ledger → MCP/web/CLI đồng bộ
     detail = f"→ {len(written)} trang: " + ", ".join(f"[[{w['title']}]]" for w in written)
+    if extracted:
+        detail += f" · 2-phase {len(extracted)} facts"
     if vinfo:
         detail += f" · verify {vinfo['iters']} vòng, pin {len(vinfo['pinned'])} fact"
     log_event(vault, "ingest", src.title, detail)
     main = written[0]
-    out = {"action": main["action"], "page": main["page"], "title": main["title"],
-           "source": src.title, "pages": written}
+    out = {
+        "action": main["action"], "page": main["page"], "title": main["title"],
+        "source": src.title, "pages": written,
+        "two_phase": bool(extracted), "n_facts": len(extracted),
+    }
     if vinfo:
         out["verify"] = vinfo
     return out
 
 
+def recompile(
+    vault: str | Path,
+    source: str | Path,
+    *,
+    verify: bool = True,
+    from_cache: bool = True,
+    re_extract: bool = False,
+) -> dict:
+    """Re-compile wiki từ fact cache (Phase 2 only) — không extract lại trừ khi ``re_extract``.
+
+    Dùng sau khi sửa prompt compile hoặc dọn vault hàng loạt. Luôn ``replace=True``.
+    """
+    from . import facts as facts_mod
+
+    src_path = _resolve_in_vault(vault, source)
+    if not Path(src_path).exists():
+        return {"action": "failed", "error": f"không thấy nguồn: {source}", "source": str(source)}
+    src = load_note(src_path)
+    fallback = safe_title(src.title.replace("_", " "))
+    pin_key = _ledger_key(vault, src.path)
+
+    extracted: list[dict] = []
+    if from_cache and not re_extract:
+        extracted = facts_mod.load_source_facts(Path(vault), pin_key)
+    if not extracted:
+        try:
+            extracted = facts_mod.extract_facts(
+                src.body, source_id=pin_key,
+            )
+            if extracted:
+                facts_mod.save_source_facts(Path(vault), pin_key, extracted)
+        except Exception as e:  # noqa: BLE001
+            return {"action": "failed", "error": f"extract facts: {e}", "source": src.title}
+    if not extracted:
+        return {"action": "failed", "error": "không có facts (cache trống)", "source": src.title}
+
+    existing_titles = [p.title for p in iter_wiki_pages(vault)]
+    from . import errorbook
+
+    try:
+        constraints = errorbook.open_constraints(vault)
+    except Exception:  # noqa: BLE001
+        constraints = []
+    seed = get_fact_pins(vault, pin_key)
+    try:
+        if verify:
+            pages, vinfo = _synthesize_verified(
+                src, existing_titles, fallback, constraints=constraints,
+                seed_pins=seed, facts=extracted,
+            )
+            if vinfo.get("pinned"):
+                add_fact_pins(vault, pin_key, vinfo["pinned"])
+        else:
+            pages = _synthesize_from_facts(
+                extracted, existing_titles, seed, fallback, constraints,
+            )
+            vinfo = None
+    except Exception as e:  # noqa: BLE001
+        return {"action": "failed", "error": str(e), "source": src.title}
+    if not pages:
+        return {"action": "failed", "error": "LLM không trả trang nào", "source": src.title}
+
+    src_link = f"[[{src.title}|{src.title.replace('_', ' ')}]]"
+    written = _write_pages_evolving(vault, pages, src_link, replace=True)
+    detail = f"recompile → {len(written)} trang · {len(extracted)} facts (cache)"
+    if vinfo:
+        detail += f" · verify {vinfo['iters']}v pin {len(vinfo['pinned'])}"
+    log_event(vault, "recompile", src.title, detail)
+    main = written[0]
+    out: dict = {
+        "action": main["action"], "page": main["page"], "title": main["title"],
+        "source": src.title, "pages": written, "n_facts": len(extracted),
+    }
+    if vinfo:
+        out["verify"] = vinfo
+    return out
+
+
+def recompile_all(
+    vault: str | Path,
+    *,
+    verify: bool = True,
+    from_cache: bool = True,
+    only_with_cache: bool = True,
+    on_progress: Callable[[int, int, str, dict], None] | None = None,
+) -> dict:
+    """Re-compile mọi nguồn có fact cache (hoặc mọi file 00_Inbox).
+
+    ``on_progress``: callback(i, total, rel, res) — in tiến độ (flush) khi batch dài.
+    """
+    vault_p = Path(vault)
+    inbox = sorted((vault_p / "00_Inbox").glob("*.md"))
+    if not inbox:
+        return {"total": 0, "ok": 0, "fail": 0, "skipped": 0, "results": []}
+    ok, fail, skipped = 0, 0, 0
+    results: list[dict] = []
+    todo: list[Path] = []
+    for path in inbox:
+        rel = path.relative_to(vault_p).as_posix()
+        pin_key = _ledger_key(vault, path)
+        if only_with_cache:
+            from . import facts as facts_mod
+
+            if not facts_mod.load_source_facts(vault_p, pin_key):
+                skipped += 1
+                continue
+        todo.append(path)
+    total = len(todo)
+    for i, path in enumerate(todo, 1):
+        rel = path.relative_to(vault_p).as_posix()
+        res = recompile(
+            vault, rel, verify=verify, from_cache=from_cache,
+        )
+        results.append(res)
+        if res.get("action") == "failed":
+            fail += 1
+        else:
+            ok += 1
+        if on_progress:
+            on_progress(i, total, rel, res)
+    log_event(vault, "recompile", "batch", f"{ok} ok, {fail} fail, {skipped} skip / {total}")
+    return {
+        "total": total, "ok": ok, "fail": fail, "skipped": skipped, "results": results,
+    }
+
+
+def sync_vault(
+    vault: str | Path,
+    *,
+    verify: bool = True,
+    ingest_missing: bool = True,
+) -> dict:
+    """Đồng nhất toàn vault: dọn artifact → recompile cache → ingest nguồn thiếu cache.
+
+    **KHÔNG sửa/xoá** file trong ``00_Inbox`` — chỉ ĐỌC raw, ghi ``_Wiki/``.
+    """
+    vault_p = Path(vault)
+    clean = clean_wiki_artifacts(vault_p)
+
+    def _prog(i: int, total: int, rel: str, res: dict) -> None:
+        import sys
+
+        mark = "✓" if res.get("action") != "failed" else "✗"
+        nf = res.get("n_facts", 0)
+        print(f"[{i}/{total}] {mark} {rel} · {nf} facts", flush=True)
+        sys.stdout.flush()
+
+    batch = recompile_all(vault_p, verify=verify, on_progress=_prog)
+    ingested: list[dict] = []
+    if ingest_missing:
+        facts_dir = vault_p / "_Wiki" / "_meta" / ".source_facts"
+        for path in sorted((vault_p / "00_Inbox").glob("*.md")):
+            key = _ledger_key(vault_p, path)
+            safe = re.sub(r"[^\w.\-]+", "_", key)[:120]
+            if (facts_dir / f"{safe}.json").exists():
+                continue
+            rel = path.relative_to(vault_p).as_posix()
+            print(f"[ingest] {rel} (chưa có fact cache)", flush=True)
+            ingested.append(
+                ingest(vault_p, rel, force=True, verify=verify, two_phase=True)
+            )
+    rebuild_index(vault_p)
+    remaining = pages_with_facts_dump(vault_p)
+    log_event(
+        vault_p, "sync", "vault",
+        f"clean {clean['cleaned']} · recompile {batch['ok']}/{batch['total']} · "
+        f"ingest {len(ingested)} mới · facts-dump còn {len(remaining)}",
+    )
+    return {
+        "clean": clean,
+        "recompile": batch,
+        "ingested": ingested,
+        "facts_dump_remaining": len(remaining),
+    }
+
+
 def ingest_folder(
-    vault: str | Path, folder: str, *, force: bool = False, verify: bool = False
+    vault: str | Path, folder: str, *, force: bool = False, verify: bool = True,
+    two_phase: bool | None = None,
 ) -> dict:
     """Batch ingest mọi note raw trong 1 thư mục. Bỏ qua nguồn chưa đổi (tiết kiệm token)."""
     target = (Path(vault) / folder).resolve()
     notes = [n for n in all_notes_outside_wiki(vault) if target in n.path.resolve().parents]
-    results = [ingest(vault, n.path, force=force, verify=verify) for n in notes]
+    results = [
+        ingest(vault, n.path, force=force, verify=verify, two_phase=two_phase)
+        for n in notes
+    ]
     ok = [r for r in results if r.get("action") not in ("failed", "skipped")]
     skipped = [r for r in results if r.get("action") == "skipped"]
     log_event(vault, "ingest", f"batch {folder}", f"{len(ok)} mới, {len(skipped)} bỏ qua")
@@ -2281,21 +2636,11 @@ def _consolidate_prompt(
             "\n# BẮT BUỘC giữ các fact sau (có trong RAW / đã pin bền — đừng bỏ sót):\n"
             + "\n".join(f"- {f}" for f in pinned) + "\n"
         )
-    # Ngân sách: trang mỏng (thiếu fact) → ưu tiên RAW; trang phình → cân bằng.
-    wiki_len = len(note.body)
-    raw_len = sum(len(n.body) for n in raws) if raws else 0
-    thin = bool(raws) and raw_len > 0 and (wiki_len / raw_len) < 0.2
-    if thin:
-        raw_budget = int(_SRC_LIMIT * 0.7)
-        wiki_budget = _SRC_LIMIT - raw_budget
-    else:
-        wiki_budget = _SRC_LIMIT // 2
-        raw_budget = _SRC_LIMIT - wiki_budget
+    # Không cắt — đưa full wiki + full RAW vào prompt (model ~1M ctx).
     raw_block = "(không resolve được file raw từ sources= — chỉ dựa trang wiki)"
     if raws:
-        per = max(800, raw_budget // len(raws))
-        chunks = [f"## RAW: {n.title}\n{n.body[:per]}" for n in raws]
-        raw_block = "\n\n".join(chunks)[:raw_budget]
+        chunks = [f"## RAW: {n.title}\n{n.body}" for n in raws]
+        raw_block = "\n\n".join(chunks)
     return (
         "Bạn là người bảo trì wiki theo pattern LLM-Wiki (Karpathy). Trang wiki dưới đây có thể "
         "bị LẶP ('## Cập nhật') HOẶC bị THIẾU fact so với NGUỒN RAW (nén quá đà). Hãy DỌN + "
@@ -2312,7 +2657,7 @@ def _consolidate_prompt(
         f"\n# Trang ĐÃ CÓ (link grounded):\n{avail}\n"
         f"{pin_block}"
         f"\n# NGUỒN RAW (sự thật — đối chiếu / bổ sung):\n{raw_block}\n\n"
-        f"# Trang wiki hiện tại: {note.title}\n{note.body[:wiki_budget]}\n\n"
+        f"# Trang wiki hiện tại: {note.title}\n{_clip(note.body)}\n\n"
         "TRẢ VỀ mỗi trang MỘT khối (KHÔNG frontmatter, KHÔNG lời dẫn):\n"
         "=== PAGE: <Tên trang> ===\n<body markdown có [[link]]>\n"
     )
@@ -2931,7 +3276,7 @@ def query_context(
             "status": str(note.meta.get("status", "")),
         }
         if full_body:
-            entry["body"] = note.body[:1500]
+            entry["body"] = note.body
         pages.append(entry)
     return {
         "question": question,
@@ -3354,17 +3699,87 @@ def log_query_stream(vault: str | Path, question: str, meta: dict | None = None)
         pass
 
 
+# Câu follow-up muốn ĐÀO SÂU → luôn thử RAW dù judge wiki đã ≥ threshold.
+_DEEPER_MARKERS = (
+    "cụ thể", "chi tiết hơn", "giải thích sâu", "đào sâu", "nói rõ hơn", "thêm số liệu",
+    "more detail", "elaborate", "explain more", "go deeper", "deep dive", "be specific",
+)
+
+
+def _wants_deeper(question: str, history: str = "") -> bool:
+    """True khi user đòi sâu hơn / câu tiếp nối quá ngắn (phụ thuộc history)."""
+    q = (question or "").strip().lower()
+    if any(m in q for m in _DEEPER_MARKERS):
+        return True
+    # Follow-up ngắn ("cụ thể hơn đi", "rồi sao?") — retrieval theo đúng câu này sẽ nhiễu.
+    if history.strip() and len(q) <= 48 and len(q.split()) <= 8:
+        return True
+    return False
+
+
+def _enrich_page_bodies(
+    vault: str | Path, pages: list[dict], *, direct_limit: int | None = None,
+    other_limit: int | None = None,
+) -> list[dict]:
+    """Nạp lại thân trang đầy đủ (không cắt — ``*_limit=None``)."""
+    out: list[dict] = []
+    for p in pages:
+        title = p.get("title") or ""
+        pf = wiki_dir(vault) / f"{safe_title(title)}.md"
+        lim = direct_limit if p.get("retrieval_reason") == "direct" else other_limit
+        if pf.exists():
+            try:
+                body = _clip(load_note(pf).body, lim)
+                meta = load_note(pf).meta
+                p = {
+                    **p,
+                    "body": body,
+                    "sources": list(meta.get("sources") or p.get("sources") or []),
+                }
+            except (OSError, ValueError):
+                pass
+        out.append(p)
+    return out
+
+
+def _cite_pages(
+    pages: list[dict], raw_hits: list[dict] | None = None, *, max_direct: int = 5,
+) -> list[dict]:
+    """NGUỒN UI: chỉ direct hit (+ RAW) — bỏ graph_1hop nhiễu (Cosine/BM25 lạc đề)."""
+    direct = [p for p in pages if p.get("retrieval_reason", "direct") == "direct"]
+    if not direct:
+        direct = list(pages)
+    cite = [
+        {"title": p["title"], "snippet": p.get("snippet", ""), "retrieval_reason": "direct"}
+        for p in direct[:max_direct]
+    ]
+    for h in raw_hits or []:
+        t = h.get("title") or ""
+        if not t:
+            continue
+        label = t if t.startswith("RAW:") else f"RAW: {t}"
+        if any(c["title"] == label or c["title"] == t for c in cite):
+            continue
+        cite.append({
+            "title": label,
+            "snippet": (h.get("body") or "")[:160].replace("\n", " "),
+            "retrieval_reason": "raw",
+            "path": h.get("path"),
+        })
+    return cite
+
+
 def search_raw(
     vault: str | Path,
     query: str,
     k: int = 5,
     *,
     prefer_sources: list[str] | None = None,
-    body_limit: int = 6000,
+    body_limit: int | None = None,
 ) -> list[dict]:
     """Hybrid Wiki-RAG: tìm note RAW (00_Inbox…) theo keyword (+ ưu tiên sources= trang wiki).
 
-    Trả [{title, path, body, score}] — 0 embedding (nhanh, chạy khi wiki thiếu).
+    Trả [{title, path, body, score}] — 0 embedding. ``body_limit=None`` → full body.
     """
     hits: list[dict] = []
     seen: set[str] = set()
@@ -3385,7 +3800,7 @@ def search_raw(
         hits.append({
             "title": n.title,
             "path": _ledger_key(vault, rp),
-            "body": n.body[:body_limit],
+            "body": _clip(n.body, body_limit),
             "score": 1.0,
         })
 
@@ -3398,7 +3813,7 @@ def search_raw(
         key = str(n.path.resolve())
         if key in seen:
             continue
-        blob = f"{n.title} {n.body[:8000]}".lower()
+        blob = f"{n.title} {n.body}".lower()
         if not q_terms:
             continue
         overlap = sum(1 for t in q_terms if t in blob)
@@ -3415,7 +3830,7 @@ def search_raw(
         hits.append({
             "title": n.title,
             "path": _ledger_key(vault, n.path),
-            "body": n.body[:body_limit],
+            "body": _clip(n.body, body_limit),
             "score": round(sc, 3),
         })
     return hits[:k]
@@ -3434,13 +3849,13 @@ def refine_from_counterexample(
     if not raw_hits:
         return {"pinned": [], "updated": [], "action": "noop"}
     # Bundle raw → diagnose facts missing for this question.
-    raw_body = "\n\n".join(f"# {h['title']}\n{h['body'][:8000]}" for h in raw_hits)
-    src = Note(path=Path("raw-bundle.md"), meta={}, body=raw_body[:_SRC_LIMIT])
+    raw_body = "\n\n".join(f"# {h['title']}\n{h['body']}" for h in raw_hits)
+    src = Note(path=Path("raw-bundle.md"), meta={}, body=raw_body)
     wiki_body = ""
-    for t in wiki_titles[:5]:
+    for t in wiki_titles:
         pf = wiki_dir(vault) / f"{safe_title(t)}.md"
         if pf.exists():
-            wiki_body += f"\n\n## {t}\n{load_note(pf).body[:2000]}"
+            wiki_body += f"\n\n## {t}\n{load_note(pf).body}"
     try:
         facts = _diagnose_lost(src, wiki_body or "(wiki trống)", question)
     except Exception:  # noqa: BLE001
@@ -3513,12 +3928,12 @@ def answer(
     history = (history or "").strip()
     retrieval_q = f"{history[-300:]}\n{question}" if history else question
     res = query_context(vault, retrieval_q, k=k, full_body=True, rerank=rerank)
-    pages = res["pages"]
+    pages = _enrich_page_bodies(vault, res["pages"])
     activity = _recent_activity_block(vault) if mode in ("daily", "news") else ""
     if not pages and not activity:
         # Wiki trống → vẫn thử raw nếu bật fallback
         if raw_fallback:
-            raw_hits = search_raw(vault, question, k=max(k, 5))
+            raw_hits = search_raw(vault, retrieval_q, k=max(k, 5))
             if raw_hits:
                 pages = []
             else:
@@ -3536,31 +3951,36 @@ def answer(
         cov = p.get("coverage")
         flag = " ⚠️CHƯA KIỂM CHỨNG" if p.get("status") in ("unverified", "draft") else ""
         tag = f" (coverage: {cov}{flag})" if cov else ""
-        return f"## {p['title']}{tag}\n{p.get('body') or p['snippet']}"
+        reason = p.get("retrieval_reason") or "direct"
+        return f"## {p['title']} [{reason}]{tag}\n{p.get('body') or p['snippet']}"
 
     wiki_src = "\n\n".join(_hdr(p) for p in pages)
     if activity:
         wiki_src = f"{activity}\n\n{wiki_src}" if wiki_src else activity
 
-    # Chấm wiki đủ chưa (Reactive CEGAR evaluate).
+    # Chấm wiki đủ chưa (Reactive CEGAR evaluate). Follow-up "cụ thể hơn" → luôn đào RAW.
+    force_raw = _wants_deeper(question, history)
     wiki_score = 5
-    if raw_fallback and wiki_src.strip():
+    if raw_fallback and wiki_src.strip() and not force_raw:
         try:
-            wiki_score = _judge_answerable(wiki_src[:8000], question, on_parse_fail=3)
+            wiki_score = _judge_answerable(wiki_src, question, on_parse_fail=3)
         except Exception:  # noqa: BLE001
             wiki_score = 3
+    elif force_raw:
+        wiki_score = 2  # ép nhánh raw; vẫn giữ wiki trong context
 
     raw_hits: list[dict] = []
     used_fallback = False
-    if raw_fallback and (wiki_score < suff_threshold or not pages):
+    if raw_fallback and (wiki_score < suff_threshold or not pages or force_raw):
         prefer: list[str] = []
         for p in pages:
             prefer.extend(p.get("sources") or [])
-            # query_context pages may not include sources — load from disk
             pf = wiki_dir(vault) / f"{safe_title(p['title'])}.md"
             if pf.exists():
                 prefer.extend(load_note(pf).meta.get("sources") or [])
-        raw_hits = search_raw(vault, question, k=max(5, k // 2), prefer_sources=prefer)
+        raw_hits = search_raw(
+            vault, retrieval_q, k=max(5, k // 2), prefer_sources=prefer,
+        )
         if raw_hits:
             used_fallback = True
 
@@ -3593,7 +4013,8 @@ def answer(
         ans = llm.complete(prompt, task=task, model=(model or None), system=sys).strip()
     except Exception as e:  # noqa: BLE001 — không có LLM → fallback trả pages
         log_query_stream(vault, question, {"mode": mode, "error": str(e)[:120]})
-        return {"answer": None, "pages": pages, "found": True, "error": str(e), "mode": mode,
+        cite = _cite_pages(pages, raw_hits)
+        return {"answer": None, "pages": cite, "found": True, "error": str(e), "mode": mode,
                 "wiki_score": wiki_score, "raw_fallback": used_fallback,
                 "raw_pages": [{"title": h["title"], "path": h["path"]} for h in raw_hits]}
 
@@ -3602,7 +4023,8 @@ def answer(
         try:
             refine_info = refine_from_counterexample(
                 vault, question, raw_hits,
-                wiki_titles=[p["title"] for p in pages],
+                wiki_titles=[p["title"] for p in pages
+                             if p.get("retrieval_reason", "direct") == "direct"],
             )
         except Exception as e:  # noqa: BLE001 — refine lỗi không làm hỏng câu trả lời
             refine_info = {"error": str(e)[:200]}
@@ -3610,12 +4032,14 @@ def answer(
     log_query_stream(vault, question, {
         "mode": mode, "wiki_score": wiki_score, "raw_fallback": used_fallback,
         "raw_n": len(raw_hits), "pages": [p["title"] for p in pages][:8],
+        "force_raw": force_raw,
         "refined": bool(refine_info and refine_info.get("pinned")),
     })
     out = {
-        "answer": ans, "pages": pages, "found": True, "mode": mode,
+        "answer": ans, "pages": _cite_pages(pages, raw_hits), "found": True, "mode": mode,
         "wiki_score": wiki_score, "raw_fallback": used_fallback,
         "raw_pages": [{"title": h["title"], "path": h["path"]} for h in raw_hits],
+        "force_raw": force_raw,
     }
     if refine_info is not None:
         out["refine"] = refine_info
@@ -3846,8 +4270,12 @@ def answer_multihop(
     """
     history = (history or "").strip()
     seed_q = f"{history[-300:]}\n{question}" if history else question
+    force_raw = _wants_deeper(question, history)
+
     def _enough(evidence: list[tuple[str, str]]) -> bool:
-        combined = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
+        if force_raw:
+            return False  # follow-up đào sâu → không dừng sớm ở wiki
+        combined = "\n\n".join(f"## {t}\n{b}" for t, b in evidence)
         try:
             return _judge_answerable(combined, question, on_parse_fail=1) >= suff_threshold
         except Exception:  # noqa: BLE001
@@ -3857,13 +4285,13 @@ def answer_multihop(
         vault, seed_q, max_steps=max_steps, patience=patience, k=k,
         use_bandit=True, stop_fn=_enough, rerank=rerank,
     )
-    page_out = [{"title": t} for t, _ in evidence if t != "index"]
+    page_out = [{"title": t, "retrieval_reason": "direct"} for t, _ in evidence if t != "index"]
     raw_hits: list[dict] = []
     used_fallback = False
 
-    # Evaluate lại; thiếu → đào raw (kể cả khi chưa có page wiki).
-    wiki_score = 5 if sufficient else 1
-    if raw_fallback and not sufficient:
+    # Evaluate lại; thiếu / force_raw → đào raw (kể cả khi chưa có page wiki).
+    wiki_score = 5 if sufficient and not force_raw else 1
+    if raw_fallback and (not sufficient or force_raw):
         prefer: list[str] = []
         for t, _ in evidence:
             if t == "index":
@@ -3871,7 +4299,7 @@ def answer_multihop(
             pf = wiki_dir(vault) / f"{safe_title(t)}.md"
             if pf.exists():
                 prefer.extend(load_note(pf).meta.get("sources") or [])
-        raw_hits = search_raw(vault, question, k=max(5, k), prefer_sources=prefer)
+        raw_hits = search_raw(vault, seed_q, k=max(5, k), prefer_sources=prefer)
         if raw_hits:
             used_fallback = True
             for h in raw_hits:
@@ -3887,7 +4315,7 @@ def answer_multihop(
         mode = detect_mode(question)
     template = _REPORT_TEMPLATES.get(mode, _TEMPLATE_QA)
     persona = load_persona(vault)
-    src = "\n\n".join(f"## {t}\n{b[:1500]}" for t, b in evidence)
+    src = "\n\n".join(f"## {t}\n{b}" for t, b in evidence)
     if used_fallback:
         src = (
             "> ⚠️ Wiki traverse chưa đủ — đã đào RAW (Reactive CEGAR). "
@@ -3895,6 +4323,7 @@ def answer_multihop(
         )
     prompt = (
         (f"# Hồ sơ chủ nhân\n{persona}\n\n" if persona else "")
+        + (f"# Hội thoại trước\n{history}\n\n" if history else "")
         + template.format(question=question, src=src)
     )
     prompt, sys = _apply_lang(prompt, lang)
@@ -3904,8 +4333,8 @@ def answer_multihop(
         ans = llm.complete(prompt, task="compile", model=(model or None), system=sys).strip()
     except Exception as e:  # noqa: BLE001
         log_query_stream(vault, question, {"multihop": True, "error": str(e)[:120]})
-        return {"answer": None, "pages": page_out, "found": True, "path": path,
-                "steps": steps, "strategy": strategy, "error": str(e),
+        return {"answer": None, "pages": _cite_pages(page_out, raw_hits), "found": True,
+                "path": path, "steps": steps, "strategy": strategy, "error": str(e),
                 "raw_fallback": used_fallback}
 
     refine_info: dict | None = None
@@ -3921,14 +4350,16 @@ def answer_multihop(
     log_query_stream(vault, question, {
         "multihop": True, "strategy": strategy, "steps": steps,
         "sufficient": sufficient, "raw_fallback": used_fallback,
-        "raw_n": len(raw_hits),
+        "raw_n": len(raw_hits), "force_raw": force_raw,
         "refined": bool(refine_info and refine_info.get("pinned")),
     })
     out = {
-        "answer": ans, "pages": page_out, "found": True, "path": path, "steps": steps,
+        "answer": ans, "pages": _cite_pages(page_out, raw_hits), "found": True,
+        "path": path, "steps": steps,
         "sufficient": sufficient or used_fallback, "strategy": strategy, "mode": mode,
         "wiki_score": wiki_score, "raw_fallback": used_fallback,
         "raw_pages": [{"title": h["title"], "path": h["path"]} for h in raw_hits],
+        "force_raw": force_raw,
     }
     if refine_info is not None:
         out["refine"] = refine_info

@@ -1,5 +1,14 @@
 import { spawn } from "node:child_process";
-import { REPO_ROOT, UV_PATH, VAULTS, WEB_CHEAP_MODEL, WEB_COMPILE_MODEL, WEB_LLM_MODEL } from "./config";
+import {
+  REPO_ROOT,
+  UV_PATH,
+  VAULTS,
+  WEB_CHEAP_MODEL,
+  WEB_COMPILE_MODEL,
+  WEB_LLM_FALLBACK,
+  WEB_LLM_MODEL,
+  WEB_RERANKER,
+} from "./config";
 
 /** Chạy lệnh `sb …` (CLI engine) qua uv → dùng cho các nút 1-bấm trong tab Công cụ. */
 export function runCli(
@@ -16,12 +25,10 @@ export function runCli(
     if (opts.vault) env.SB_VAULT_PATH = VAULTS[opts.vault].dir;
     if (opts.llm) {
       env.SB_LLM_MODEL = WEB_LLM_MODEL;
-      env.SB_LLM_CHEAP = WEB_CHEAP_MODEL;   // batch (concepts…) → model RPD cao, tránh 429
+      env.SB_LLM_CHEAP = WEB_CHEAP_MODEL;   // batch (concepts…) → Flash đầy đủ (bucket riêng)
       env.SB_LLM_COMPILE = WEB_COMPILE_MODEL;  // ingest/consolidate → Flash đầy đủ (giữ công thức)
-      env.SB_LLM_FALLBACK =
-        process.env.SB_LLM_FALLBACK ||
-        "gemini/gemini-3.5-flash-lite,gemini/gemini-3.1-flash-lite," +
-          "gemini/gemini-2.5-flash-lite";
+      env.SB_LLM_FALLBACK = WEB_LLM_FALLBACK;
+      env.SB_RERANKER = WEB_RERANKER;
     }
     // --no-sync: khỏi ghi đè Scripts/*.exe mỗi lần (MCP server giữ file → uv lỗi). Xem engine.ts.
     const full = ["run", "--no-sync", "--extra", "ai", "--extra", "pdf",

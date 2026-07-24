@@ -81,8 +81,12 @@ def install_git_hooks(repo: str | Path) -> bool:
         return False
 
 
-def mcp_snippet(uv_path: str, repo: str | Path) -> dict:
-    return {"command": uv_path, "args": ["run", "--directory", str(repo), "sb-mcp"]}
+def mcp_snippet(uv_path: str, repo: str | Path, *, client: str = "") -> dict:
+    """Khối MCP server; ``client`` = cursor | claude-code | claude-desktop | antigravity."""
+    out: dict = {"command": uv_path, "args": ["run", "--directory", str(repo), "sb-mcp"]}
+    if client:
+        out["env"] = {"SB_MCP_CLIENT": client}
+    return out
 
 
 def merge_mcp_config(existing: dict | None, snippet: dict) -> dict:
@@ -94,15 +98,15 @@ def merge_mcp_config(existing: dict | None, snippet: dict) -> dict:
     return cfg
 
 
-def client_config_paths(home: str | Path | None = None) -> list[tuple[str, Path]]:
-    """(tên client, file config) cho các AI client phổ biến trên máy này."""
+def client_config_paths(home: str | Path | None = None) -> list[tuple[str, Path, str]]:
+    """(tên client, file config, SB_MCP_CLIENT) cho các AI client phổ biến."""
     home = Path(home) if home else Path.home()
     appdata = Path(os.environ.get("APPDATA") or (home / "AppData" / "Roaming"))
     repo = _repo()
     return [
-        ("Claude Desktop", appdata / "Claude" / "claude_desktop_config.json"),
-        ("Cursor (dự án)", repo / ".cursor" / "mcp.json"),
-        ("Claude Code (dự án)", repo / ".mcp.json"),
+        ("Claude Desktop", appdata / "Claude" / "claude_desktop_config.json", "claude-desktop"),
+        ("Cursor (dự án)", repo / ".cursor" / "mcp.json", "cursor"),
+        ("Claude Code (dự án)", repo / ".mcp.json", "claude-code"),
     ]
 
 
@@ -250,10 +254,9 @@ def run_wizard() -> None:
     c.print("[bold]3/5 · Kết nối với app AI (Claude/Cursor…):[/]")
     uv_path = find_uv()
     if uv_path:
-        snippet = mcp_snippet(uv_path, repo)
-        for name, path in client_config_paths():
+        for name, path, client in client_config_paths():
             if typer.confirm(f"Cấu hình cho {name}?", default=path.exists()):
-                write_mcp_config(path, snippet)
+                write_mcp_config(path, mcp_snippet(uv_path, repo, client=client))
                 c.print(f"  [green]✓ {name}[/]")
     else:
         c.print("  [yellow]Không tìm thấy uv — bỏ qua MCP.[/]")

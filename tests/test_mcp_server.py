@@ -86,21 +86,34 @@ class TestMCPServer:
         assert not (server.vault_path.parent.parent / "escape.md").exists()
 
     def test_wiki_ingest_delegates_under_antigravity(self, server, monkeypatch):
-        # SB_LLM_MODEL=antigravity → KHÔNG gọi litellm; giao việc + trả nội dung nguồn cho agent.
-        from types import SimpleNamespace
+        # SB_MCP_CLIENT hoặc SB_LLM_MODEL=antigravity trong MCP → delegate, không litellm.
 
         inbox = server.vault_path / "00_Inbox"
         inbox.mkdir(parents=True, exist_ok=True)
         (inbox / "src.md").write_text(
             "---\ntags: []\n---\n# Src\n\nNội dung nguồn cần tổng hợp.", encoding="utf-8"
         )
+        monkeypatch.setenv("SB_MCP_SERVER", "1")
+        monkeypatch.setenv("SB_MCP_CLIENT", "cursor")
+        res = server.wiki_ingest("00_Inbox/src.md")
+        assert res["action"] == "delegate_to_agent"
+        assert res["client"] == "Cursor"
+        assert "wiki_save" in res["message"]
+        assert "Nội dung nguồn cần tổng hợp" in res["source_content"]
+
+    def test_wiki_ingest_legacy_antigravity_model(self, server, monkeypatch):
+        from types import SimpleNamespace
+
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        (inbox / "src.md").write_text("---\n---\n# S\n\nx", encoding="utf-8")
         import secondbrain.config as cfg
 
+        monkeypatch.setenv("SB_MCP_SERVER", "1")
+        monkeypatch.delenv("SB_MCP_CLIENT", raising=False)
         monkeypatch.setattr(cfg, "get_settings", lambda: SimpleNamespace(llm_model="antigravity"))
         res = server.wiki_ingest("00_Inbox/src.md")
         assert res["action"] == "delegate_to_agent"
-        assert "wiki_save" in res["message"]
-        assert "Nội dung nguồn cần tổng hợp" in res["source_content"]
 
     def test_delegate_existing_pages_carry_summary_and_outline(self, server, monkeypatch):
         # ĐỐI CHIẾU node: existing_pages phải kèm summary (không phải tên trơ) + có source_outline.
@@ -121,6 +134,7 @@ class TestMCPServer:
         )
         import secondbrain.config as cfg
 
+        monkeypatch.setenv("SB_MCP_SERVER", "1")
         monkeypatch.setattr(cfg, "get_settings", lambda: SimpleNamespace(llm_model="antigravity"))
         res = server.wiki_ingest("00_Inbox/long.md")
         gr = next(p for p in res["existing_pages"] if p["title"] == "GraphRAG")

@@ -515,11 +515,11 @@ def test_ingest_folder_batch(tmp_path: Path, monkeypatch):
         return "# Trang\n\nTổng hợp."
 
     monkeypatch.setattr(llm, "complete", fake_complete)
-    res = wiki.ingest_folder(tmp_path, "00_Inbox")
+    res = wiki.ingest_folder(tmp_path, "00_Inbox", verify=False, two_phase=False)
     assert res["total"] == 2 and res["ingested"] == 2 and calls["n"] == 2
 
     # Token-saving: chạy lại → nguồn chưa đổi → bỏ qua, KHÔNG gọi LLM thêm.
-    res2 = wiki.ingest_folder(tmp_path, "00_Inbox")
+    res2 = wiki.ingest_folder(tmp_path, "00_Inbox", verify=False, two_phase=False)
     assert res2["ingested"] == 0 and res2["skipped"] == 2 and calls["n"] == 2
 
 
@@ -538,7 +538,7 @@ def test_ingest_splits_into_multiple_linked_pages(tmp_path: Path, monkeypatch):
         "Neo4j là graph database. Dùng trong [[GraphRAG]].\n"
     )
     monkeypatch.setattr(llm, "complete", lambda p, **k: out)
-    res = wiki.ingest(tmp_path, src)
+    res = wiki.ingest(tmp_path, src, verify=False, two_phase=False)
     assert {w["title"] for w in res["pages"]} == {"GraphRAG", "Neo4j"}     # tách 2 trang
     assert "[[Neo4j]]" in wiki.load_note(tmp_path / "_Wiki" / "GraphRAG.md").body
     assert "[[GraphRAG]]" in wiki.load_note(tmp_path / "_Wiki" / "Neo4j.md").body  # 2 chiều
@@ -618,7 +618,7 @@ def test_ingest_strips_double_frontmatter(tmp_path: Path, monkeypatch):
     monkeypatch.setattr(
         llm, "complete", lambda p, **k: "---\ntype: bịa\n---\n# Trang\n\nThân bài đã tổng hợp."
     )
-    res = wiki.ingest(tmp_path, src)
+    res = wiki.ingest(tmp_path, src, verify=False, two_phase=False)
     raw_text = Path(res["page"]).read_text(encoding="utf-8")
     assert raw_text.count("---") == 2          # chỉ 1 khối frontmatter (mở + đóng)
     assert "type: bịa" not in raw_text         # frontmatter LLM bịa đã bị bóc
@@ -646,7 +646,7 @@ def test_ingest_verify_recovers_lost_fact(tmp_path: Path, monkeypatch):
         return "# Việt Nam\n\nQuốc gia Đông Nam Á."        # blind compile (thiếu fact)
 
     monkeypatch.setattr(llm, "complete", fake)
-    res = wiki.ingest(tmp_path, src, verify=True)
+    res = wiki.ingest(tmp_path, src, verify=True, two_phase=False)
     page = Path(res["page"]).read_text(encoding="utf-8")
     assert "Hà Nội" in page                                # fact bị mất đã phục hồi
     assert res["verify"]["iters"] == 1 and res["verify"]["pinned"]
@@ -661,6 +661,47 @@ def test_safe_title_sanitizes_illegal_chars(tmp_path: Path):
     assert wiki.safe_title("trailing...") == "trailing"
     assert wiki.safe_title("CON").startswith("_")     # reserved device name
     assert wiki.safe_title("") == "untitled"
+
+
+def test_strip_ingest_artifacts_removes_facts_dump():
+    body = (
+        "# Test\n\nNội dung gốc.\n\n## Cập nhật [2026-07-24]\n\n"
+        "## Facts\n- [X] English fact one.\n- [Y] English fact two.\n\n"
+        "## Narrative\nTiếng Việt tích hợp.\n"
+    )
+    out = wiki.strip_ingest_artifacts(body)
+    assert "## Facts" not in out
+    assert "## Narrative" not in out
+    assert "English fact" not in out
+    assert "Tiếng Việt tích hợp" in out
+    assert "Nội dung gốc" in out
+
+
+def test_clean_wiki_artifacts(tmp_path: Path):
+    from secondbrain.vault_io import Note, load_note, save_note
+
+    wd = wiki.wiki_dir(tmp_path)
+    wd.mkdir(parents=True, exist_ok=True)
+    pf = wd / "Bad Page.md"
+    save_note(Note(
+        path=pf,
+        meta={"type": "concept", "tags": [], "sources": [], "updated": "2026-07-24",
+              "status": "draft", "source_count": 0},
+        body="# Bad\n\nOK.\n\n## Facts\n- [a] dump.\n",
+    ))
+    res = wiki.clean_wiki_artifacts(tmp_path)
+    assert res["cleaned"] == 1
+    note = load_note(pf)
+    assert "## Facts" not in note.body
+    assert "OK." in note.body
+
+
+def test_sanitize_latex_math_fixes_common_llm_corruption():
+    raw = r"$$V_\theta = u\theta + \mathrm{JVP}{sg}(u\theta)$$"
+    fixed = wiki.sanitize_latex_math(raw)
+    assert r"u_\theta" in fixed
+    assert r"\mathrm{JVP}_{sg}" in fixed
+    assert "u\\theta" not in fixed
 
 
 def test_write_page_sanitizes_title_no_crash(tmp_path: Path):
@@ -1190,7 +1231,7 @@ def test_ingest_resolves_vault_relative_source(tmp_path: Path, monkeypatch):
     import secondbrain.llm as llm
 
     monkeypatch.setattr(llm, "complete", lambda p, **k: "=== PAGE: Trang S ===\nThân trang.\n")
-    res = wiki.ingest(tmp_path, "00_Inbox/s.md")          # vault-relative, KHÔNG có tiền tố vault
+    res = wiki.ingest(tmp_path, "00_Inbox/s.md", verify=False, two_phase=False)
     assert res["action"] != "failed", res                # trước fix: FileNotFoundError → [Errno 2]
     assert any(w["title"] == "Trang S" for w in res["pages"])
 
@@ -1450,6 +1491,26 @@ def test_search_raw_prefers_page_sources(tmp_path: Path):
     assert "0.911" in hits[0]["body"]
 
 
+def test_wants_deeper_and_cite_pages_drop_graph():
+    assert wiki._wants_deeper("cụ thể hơn đi", history="Improved MeanFlow…")
+    assert wiki._wants_deeper("giải thích sâu hơn", "")
+    assert not wiki._wants_deeper("Improved MeanFlow là gì?", "")
+    pages = [
+        {"title": "Improved MeanFlow (iMF)", "snippet": "a", "retrieval_reason": "direct"},
+        {"title": "MeanFlow", "snippet": "b", "retrieval_reason": "direct"},
+        {"title": "Cosine similarity", "snippet": "noise", "retrieval_reason": "graph_1hop"},
+        {"title": "Thuật toán — BM25", "snippet": "noise", "retrieval_reason": "graph_1hop"},
+    ]
+    cite = wiki._cite_pages(
+        pages, [{"title": "paper-imf", "body": "FID 1.72", "path": "00_Inbox/x.md"}],
+    )
+    titles = [c["title"] for c in cite]
+    assert "Improved MeanFlow (iMF)" in titles
+    assert "Cosine similarity" not in titles
+    assert "Thuật toán — BM25" not in titles
+    assert any(t.startswith("RAW:") for t in titles)
+
+
 def test_answer_raw_fallback_pins_and_merges(tmp_path: Path, monkeypatch):
     # Reactive CEGAR: wiki nông → đào RAW → trả lời + pin fact + merge wiki.
     inbox = tmp_path / "00_Inbox"
@@ -1482,6 +1543,39 @@ def test_answer_raw_fallback_pins_and_merges(tmp_path: Path, monkeypatch):
     assert any("42.5" in f for f in wiki.get_fact_pins(tmp_path, "Nông"))
     body = wiki.load_note(tmp_path / "_Wiki" / "Nông.md").body
     assert "Reactive CEGAR" in body or "42.5" in body
+
+
+def test_answer_force_raw_on_deeper_followup(tmp_path: Path, monkeypatch):
+    # Follow-up ngắn → ép RAW dù judge wiki sẽ cho 5.
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "imf.md").write_text(
+        "---\ntags: []\n---\niMF đạt FID 1.72 trên ImageNet 256; CFG là conditioning.\n",
+        encoding="utf-8",
+    )
+    _page(
+        tmp_path, "Improved MeanFlow (iMF)", "Tóm tắt nông về iMF.\n",
+        sources='["[[imf]]"]',
+    )
+    import secondbrain.llm as llm
+
+    def fake(p, **k):
+        if "Chấm điểm 1–5" in p:
+            return "5"  # wiki "đủ" — nhưng force_raw vẫn phải đào
+        if "Fact nào bị thiếu" in p:
+            return "- FID 1.72 ImageNet\n"
+        return "Chi tiết: FID 1.72, CFG linh hoạt. [[Improved MeanFlow (iMF)]]\n"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.answer(
+        tmp_path, "cụ thể hơn đi",
+        history="Bạn: Giải thích Improved MeanFlow\nAI: iMF là…",
+        refine=True,
+    )
+    assert res.get("force_raw") is True
+    assert res["raw_fallback"] is True
+    assert any("imf" in (h.get("title") or "").lower() for h in res.get("raw_pages") or [])
+    assert all(p.get("retrieval_reason") != "graph_1hop" for p in res["pages"])
 
 
 def test_wiki_read_can_open_raw_source(tmp_path: Path):

@@ -1,6 +1,14 @@
 import { spawn, type ChildProcessWithoutNullStreams } from "node:child_process";
 import readline from "node:readline";
-import { REPO_ROOT, UV_PATH, WEB_CHEAP_MODEL, WEB_COMPILE_MODEL, WEB_LLM_MODEL } from "./config";
+import {
+  REPO_ROOT,
+  UV_PATH,
+  WEB_CHEAP_MODEL,
+  WEB_COMPILE_MODEL,
+  WEB_LLM_FALLBACK,
+  WEB_LLM_MODEL,
+  WEB_RERANKER,
+} from "./config";
 
 /** WORKER PYTHON THƯỜNG TRỰC.
  *
@@ -39,13 +47,9 @@ function spawnWorker(): Worker {
         ...process.env,
         SB_LLM_MODEL: WEB_LLM_MODEL,     // override 'antigravity' trong .env (chỉ chạy trong IDE)
         SB_LLM_COMPILE: WEB_COMPILE_MODEL, // ingest/consolidate — Flash ĐẦY ĐỦ (không rụng công thức)
-        SB_LLM_CHEAP: WEB_CHEAP_MODEL,   // chat auto + radar — RPD cao, hết 'too many requests'
-        // Ép fallback vào worker (đừng phụ thuộc dotenv cũ còn cache / process cha thiếu).
-        // Bỏ claude-haiku (tài khoản Anthropic hết credit → mỗi lần fallback phí 1 call + trễ).
-        SB_LLM_FALLBACK:
-          process.env.SB_LLM_FALLBACK ||
-          "gemini/gemini-3.5-flash-lite,gemini/gemini-3.1-flash-lite," +
-            "gemini/gemini-2.5-flash-lite",
+        SB_LLM_CHEAP: WEB_CHEAP_MODEL,   // chat auto + radar — Flash đầy đủ (bucket riêng)
+        SB_LLM_FALLBACK: WEB_LLM_FALLBACK,
+        SB_RERANKER: WEB_RERANKER,       // CE re-rank mặc định ON (quality-max)
         PYTHONIOENCODING: "utf-8",
         PYTHONUTF8: "1",
       },

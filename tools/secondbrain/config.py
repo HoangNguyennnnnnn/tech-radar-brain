@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     #   Gemini : "gemini/gemini-3.5-flash"     (cần GEMINI_API_KEY; bản flash mới/mạnh nhất)
     #   Claude : "anthropic/claude-sonnet-4-5" (cần ANTHROPIC_API_KEY)
     #   Local  : "ollama/qwen3"                (cần Ollama đang chạy)
-    llm_model: str = "gemini/gemini-3.5-flash"       # mặc định (task="default")
+    llm_model: str = "gemini/gemini-3.6-flash"       # mặc định (task="default")
     llm_temperature: float = 0.2
 
     # Multi-AI routing theo TASK (dùng NHIỀU AI thay vì 1 mình) — rỗng => rơi về llm_model.
@@ -44,10 +44,10 @@ class Settings(BaseSettings):
     llm_privacy: str = ""
 
     # Fallback chain khi model chính lỗi quota/auth/429 (csv litellm model ids) — thử lần lượt.
-    # XẾP RPD CAO TRƯỚC; KHÔNG để gemini-2.5-flash (free-tier ~20 RPD — hết là 429 cả ngày).
-    # Claude Haiku cuối chuỗi nếu còn ANTHROPIC_API_KEY (thoát khi Gemini free cạn sạch).
+    # Quality-max: Flash đầy đủ (bucket riêng) trước; Lite (~500 RPD) + Haiku cuối khi cạn.
     llm_fallback: str = (
-        "gemini/gemini-3.1-flash-lite,gemini/gemini-3.5-flash-lite,"
+        "gemini/gemini-3.6-flash,gemini/gemini-3-flash-preview,gemini/gemini-2.5-flash,"
+        "gemini/gemini-3.5-flash,gemini/gemini-3.5-flash-lite,gemini/gemini-3.1-flash-lite,"
         "gemini/gemini-2.5-flash-lite,anthropic/claude-haiku-4-5-20251001"
     )
 

@@ -30,7 +30,7 @@ atomicstrata/llm-wiki-compiler là một công cụ mã nguồn mở (compiler) 
 - `.llmwiki/`: Lưu cấu hình, schema, trạng thái (state.json), các ứng viên chờ duyệt (`candidates/`), lịch sử đánh giá và nhật ký (`log.md`).
 
 ## Liên quan
-- [[index.md]]
+- [[Wiki Index]]
 - [[LLM Wiki App (lucasastorian)]]
 - [[Wiki Compiler]]
 - [[Wiki Compiler App (atomicstrata)]]

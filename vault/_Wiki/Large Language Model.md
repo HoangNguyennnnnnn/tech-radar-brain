@@ -32,7 +32,7 @@ rồi tái dùng — tiết kiệm token, kiến thức compounding.
 
 ## Liên quan
 - [[Multimodal AI]]
-- [[index.md]]
+- [[Wiki Index]]
 - [[LLM Agents & Frameworks]]
 - [[Non-neural network AI]]
 - [[Two-Vault Model (LLM Wiki)]]

@@ -9,7 +9,7 @@ type: concept
 updated: '2026-07-24'
 ---
 
-# Thư mục Wiki (Index)
+# Wiki Index
 
 Trang này hoạt động như danh mục trung tâm (`index.md`) nhằm phân loại và liệt kê toàn bộ các trang tri thức trong [[LLM Wiki Pattern by Andrej Karpathy]], giúp [[AI Agent]] dễ dàng điều hướng và tra cứu thông tin.
 
@@ -21,7 +21,7 @@ Trang này hoạt động như danh mục trung tâm (`index.md`) nhằm phân l
 - [[Obsidian (software)]]: Ứng dụng IDE đóng vai trò giao diện trực quan, kết hợp Graph View và các plugin hỗ trợ quản lý tệp Markdown.
 
 ## Nhật ký hệ thống
-- [[log.md]]: Nhật ký theo thời gian (append-only log) ghi lại lịch sử các thao tác ingest, query và lint của wiki.
+- [[Wiki Log]]: Nhật ký theo thời gian (append-only log) ghi lại lịch sử các thao tác ingest, query và lint của wiki.
 
 ## Liên quan
 - [[Large Language Model]]

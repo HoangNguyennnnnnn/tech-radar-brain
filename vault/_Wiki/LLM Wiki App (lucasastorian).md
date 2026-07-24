@@ -39,7 +39,7 @@ So với bản [[LLM Wiki App (nashsu)]] tập trung vào Desktop UI với [[Ret
 
 ## Liên quan
 - [[Personal Knowledge Management]]
-- [[log.md]]
+- [[Wiki Log]]
 - [[atomicstrata-llm-wiki-compiler]]
 - [[Purpose.md — Linh hồn của Wiki]]
 - [[Wiki Compiler]]

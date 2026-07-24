@@ -61,7 +61,7 @@ tầm quan trọng". GraphRAG mượn ý tưởng đó ([[Thuật toán — Grap
 ## Quan hệ với dự án này (LLM-Wiki pivot)
 
 Bản thân Second Brain đã **gỡ tầng GraphRAG/[[Neo4j]]** (2026-06-20) vì ở quy mô vừa, một
-wiki markdown liên kết tay + [[index.md]] là đủ, và rẻ hơn nhiều. GraphRAG vẫn là hướng
+wiki markdown liên kết tay + [[Wiki Index]] là đủ, và rẻ hơn nhiều. GraphRAG vẫn là hướng
 **scale-up** khi kho lớn và câu hỏi multi-hop sâu — lúc đó cân nhắc dựng lại graph layer.
 
 ## Nguồn

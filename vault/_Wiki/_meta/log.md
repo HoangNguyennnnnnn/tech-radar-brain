@@ -1878,7 +1878,7 @@ gỡ 5 link gãy
 → nối LLM Wiki App (lucasastorian), Awesome LLM Knowledge Bases, 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
 
 ## [2026-07-24] ingest | 2026-06-20_gist_LLM_Wiki_2
-→ 3 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[index.md]], [[log.md]]
+→ 3 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[Wiki Index]], [[Wiki Log]]
 
 ## [2026-07-24] save | Blockchain
 → [[Blockchain]] (created)

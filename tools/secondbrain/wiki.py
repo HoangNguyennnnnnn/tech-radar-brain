@@ -1160,7 +1160,8 @@ def safe_title(title: str) -> str:
 
     LLM đôi khi BỌC tên trang trong `[[...]]` (sai format `=== PAGE: X ===`) → nếu không bóc,
     file sẽ tên `[[X]].md` và mọi link tới nó thành `[[[[X]]]]` (treo). Bóc lặp phòng bọc kép,
-    và lấy phần slug nếu là dạng `[[slug|nhãn]]`.
+    và lấy phần slug nếu là dạng `[[slug|nhãn]]`. Cũng bỏ đuôi ``.md`` (LLM hay đặt tên
+    ``index.md``/``log.md`` → file ``index.md.md``).
     """
     t = (title or "").strip()
     was_wikilink = False
@@ -1169,6 +1170,8 @@ def safe_title(title: str) -> str:
         was_wikilink = True
     if was_wikilink:
         t = t.split("|", 1)[0].strip()            # CHỈ [[slug|nhãn]] → giữ slug
+    while t.lower().endswith(".md"):
+        t = t[:-3].rstrip()
     t = re.sub(r"\s+", " ", _ILLEGAL_FS.sub("-", t)).strip().rstrip(". ")
     if _WIN_RESERVED.match(t):
         t = f"_{t}"

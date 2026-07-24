@@ -35,7 +35,7 @@ Thông qua lớp trừu tượng lưu trữ **VaultFS**, các thao tác của AI
 - [[Tool — Lint & Hygiene]]
 
 ## Liên quan
-- [[log.md]]
+- [[Wiki Log]]
 - [[Learning Layers (LLM Wiki)]]
 - [[Awesome LLM Knowledge Bases]]
 - [[LLM Wiki App (nashsu)]]

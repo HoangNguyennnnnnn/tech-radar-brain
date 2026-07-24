@@ -62,7 +62,7 @@ LLM Wiki App (nashsu) là một ứng dụng máy tính để bàn đa nền t�
 Ứng dụng kế thừa nền tảng cốt lõi từ[[LLM Wiki Pattern by Andrej Karpathy]] gồm 3 lớp ([[Kiến trúc — Triết lý, 3 lớp & module]]), 3 thao tác cốt lõi, cùng cú pháp wikilink và tương thích hoàn toàn với [[Obsidian (software)]]. Ngoài ra, hệ thống tích hợp các cải tiến sau:
 
 - **[[Purpose.md]] (Linh hồn của Wiki):** Khác với Schema (rules & config) định nghĩa quy tắc cấu trúc, `purpose.md` xác định mục tiêu, các câu hỏi trọng tâm, phạm vi nghiên cứu và luận điểm tiến hóa của wiki, được LLM đọc trong mọi lần nạp và truy vấn.
-- **Quy trình nạp tài liệu CoT 2 bước (Two-Step [[Chain-of-Thought]] Ingest):** Chia nhỏ quá trình nạp thành Bước 1 (Phân tích thực thể, tranh luận, mâu thuẫn) và Bước 2 (Tạo file wiki, tóm tắt nguồn với frontmatter `sources[]`, cập nhật [[index.md]] và `overview.md`).
+- **Quy trình nạp tài liệu CoT 2 bước (Two-Step [[Chain-of-Thought]] Ingest):** Chia nhỏ quá trình nạp thành Bước 1 (Phân tích thực thể, tranh luận, mâu thuẫn) và Bước 2 (Tạo file wiki, tóm tắt nguồn với frontmatter `sources[]`, cập nhật [[Wiki Index]] và `overview.md`).
 - **Tối ưu hóa nạp tài liệu:** Hỗ trợ SHA256 incremental cache, hàng đợi nạp tuần tự có khả năng phục hồi sau sự cố, nhập thư mục đệ quy và tự động theo dõi thư mục nguồn.
 - **Mô hình độ liên quan 4 tín hiệu (4-Signal Relevance Model):** Kết hợp liên kết trực tiếp (wikilinks, trọng số 3.0), chồng chéo nguồn (`sources[]`, trọng số 4.0), [[Adamic-Adar]] (1.5) và ái lực loại trang (1.0).
 - **Phát hiện cộng đồng Louvain ([[Leiden algorithm]] / Louvain):** Tự động phát hiện các cụm tri thức độc lập dựa trên cấu trúc liên kết đồ thị, kèm theo chấm điểm độ gắn kết (cohesion scoring).

@@ -77,7 +77,7 @@ Khác với RAG truyền thống — nơi LLM phải tìm kiếm và tổng hợ
 - **Lược đồ (Schema):** Tệp cấu hình hướng dẫn LLM cách cấu trúc wiki, quy ước và quy trình làm việc (ví dụ: file `CLAUDE.md` hoặc `AGENTS.md`).
 
 ## Các thao tác chính (Operations)
-- **Ingest (Nạp dữ liệu):** LLM đọc nguồn mới, thảo luận với người dùng, viết trang tóm tắt, cập nhật [[index.md]], cập nhật các trang thực thể/khái niệm liên quan và ghi log. Một nguồn đơn lẻ có thể ảnh hưởng đến 10-15 trang wiki.
+- **Ingest (Nạp dữ liệu):** LLM đọc nguồn mới, thảo luận với người dùng, viết trang tóm tắt, cập nhật [[Wiki Index]], cập nhật các trang thực thể/khái niệm liên quan và ghi log. Một nguồn đơn lẻ có thể ảnh hưởng đến 10-15 trang wiki.
 - **Query (Truy vấn):** Đặt câu hỏi dựa trên wiki, LLM tìm kiếm các trang liên quan, đọc và tổng hợp câu trả lời kèm trích dẫn. Các câu trả lời có giá trị có thể được lưu ngược lại vào wiki.
 - **Lint (Kiểm tra sức khỏe):** Định kỳ yêu cầu LLM rà soát mâu thuẫn giữa các trang, các tuyên bố lỗi thời, trang mồ côi (orphan pages) hoặc các khoảng trống dữ liệu.
 
@@ -135,8 +135,8 @@ LLM Wiki Pattern by Andrej Karpathy là một phương pháp luận và kiến t
 - **Lint**: Kiểm tra sức khỏe định kỳ của wiki nhằm phát hiện mâu thuẫn, thông tin lỗi thời, trang mồ côi (orphan pages) hoặc thiếu liên kết chéo.
 
 ## Theo dõi và Chỉ mục
-- [[index.md]]: Danh mục nội dung theo chủ đề giúp LLM điều hướng mà không cần cơ sở hạ tầng vector RAG phức tạp ở quy mô vừa.
-- [[log.md]]: Bản ghi nhật ký theo thời gian (append-only) ghi lại các thao tác ingest, query, lint để nắm bắt lịch sử tiến hóa của wiki.
+- [[Wiki Index]]: Danh mục nội dung theo chủ đề giúp LLM điều hướng mà không cần cơ sở hạ tầng vector RAG phức tạp ở quy mô vừa.
+- [[Wiki Log]]: Bản ghi nhật ký theo thời gian (append-only) ghi lại các thao tác ingest, query, lint để nắm bắt lịch sử tiến hóa của wiki.
 
 Xem thêm: [[Tool — Capture (nạp nguồn)]], [[Tool — Truy hồi (Search, Query, Ask)]], [[Tool — Lint & Hygiene]], Memex (Vannevar Bush).
 

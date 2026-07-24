@@ -52,8 +52,8 @@ Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghé
 ## Liên quan
 - [[Personal Knowledge Management]]
 - [[AI Hermes (Nous Research)]]
-- [[log.md]]
-- [[index.md]]
+- [[Wiki Log]]
+- [[Wiki Index]]
 - [[Open Knowledge Format (OKF)]]
 - [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
 - [[Synthetic Data & Fine-tuning (Knowledge Bases)]]

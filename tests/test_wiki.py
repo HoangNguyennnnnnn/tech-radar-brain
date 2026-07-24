@@ -176,6 +176,8 @@ def test_safe_title_strips_llm_bracket_wrapping():
     assert wiki.safe_title("[[[[CEGAR]]]]") == "CEGAR"            # bọc kép
     assert wiki.safe_title("[[slug|Nhãn đọc]]") == "slug"         # [[slug|nhãn]] → giữ slug
     assert wiki.safe_title("Transformer") == "Transformer"        # tên thường idempotent
+    assert wiki.safe_title("index.md") == "index"                 # đuôi .md → khỏi file index.md.md
+    assert wiki.safe_title("log.MD") == "log"
 
 
 def test_parse_pages_normalizes_nested_brackets():

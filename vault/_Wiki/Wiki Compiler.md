@@ -33,7 +33,7 @@ Cộng đồng đã phát triển nhiều công cụ Compiler chuyên biệt:
 Giống như mã nguồn đã được biên dịch thành file thực thi chạy rất nhanh, kiến thức đã được LLM "biên dịch" thành Wiki sẽ giúp việc tìm kiếm bằng [[Semantic Search]] hoặc trích xuất biểu đồ [[Knowledge Graph]] trở nên chính xác, ít tốn kém token và cung cấp bức tranh toàn cảnh (bird's-eye view) rõ ràng hơn hẳn.
 
 ## Liên quan
-- [[index.md]]
+- [[Wiki Index]]
 - [[atomicstrata-llm-wiki-compiler]]
 - [[LLM Agents & Frameworks]]
 - [[Awesome LLM Knowledge Bases]]

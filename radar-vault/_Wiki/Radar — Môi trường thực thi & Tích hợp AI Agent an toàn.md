@@ -21,7 +21,7 @@ updated: '2026-07-24'
 
 ## Điểm chính
 
-- NVIDIA ra mắt `OpenShell`, một môi trường thực thi (runtime) an toàn và riêng tư cho các AI agent tự trị.
+- [[NVIDIA]] ra mắt `OpenShell`, một môi trường thực thi (runtime) an toàn và riêng tư cho các [[AI Agent]] tự trị.
 - `Corsair` đóng vai trò là lớp tích hợp hợp nhất, cho phép kiểm soát quyền hạn và phê duyệt hành động của agent trước khi thực thi.
 - `Buzz` tạo ra không gian làm việc cộng tác giữa người và agent dựa trên giao thức Nostr relay.
 - `AstrBot` là khung phát triển chatbot và agent tích hợp đa nền tảng nhắn tin (WeChat, Telegram, Slack) hỗ trợ sandbox an toàn.

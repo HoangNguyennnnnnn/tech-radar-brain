@@ -22,7 +22,7 @@ updated: '2026-07-21'
 ## Điểm chính
 
 - Startup công nghệ sinh học Colossal Biosciences đàm phán gọi vốn mới với định giá từ 20 đến 30 tỷ USD sau khi bắt đầu ghi nhận doanh thu.
-- Giao thức Model Context Protocol (MCP) chuẩn bị nhận bản cập nhật lớn về quản lý session ID để hỗ trợ các AI Agent vận hành ở quy mô doanh nghiệp lớn.
+- Giao thức Model Context Protocol (MCP) chuẩn bị nhận bản cập nhật lớn về quản lý session ID để hỗ trợ các [[AI Agent]] vận hành ở quy mô doanh nghiệp lớn.
 - Startup Natural huy động 30 triệu USD để xây dựng hệ thống thanh toán tự trị dành riêng cho AI Agent, cạnh tranh trực tiếp với Stripe.
 - Ứng dụng nguồn mở Nativ ra mắt, cho phép người dùng chạy trực tiếp các mô hình AI lớn (Gemma 4, North Mini) trên máy Mac mà không cần đám mây.
 - Tập đoàn hàng không Airbus quyết định chuyển đổi 900 ứng dụng từ AWS sang nhà cung cấp đám mây Pháp Scaleway để bảo vệ chủ quyền dữ liệu.

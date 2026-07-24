@@ -20,7 +20,7 @@ updated: '2026-07-15'
 ## Điểm chính
 
 - Ca sĩ Lorde chỉ trích kính AI của Meta là "không quyến rũ" và cảnh báo về rủi ro quyền riêng tư khi ranh giới thực - ảo bị xóa nhòa.
-- Hơn 20 tổ chức quyền riêng tư và nhà cung cấp dịch vụ (Mozilla, Proton, Tor, EFF) ký thư chung phản đối chính phủ Anh hạn chế hoặc áp đặt xác minh độ tuổi đối với VPN.
+- Hơn 20 tổ chức quyền riêng tư và nhà cung cấp dịch vụ (Mozilla, Proton, Tor, EFF) ký thư chung phản đối chính phủ Anh hạn chế hoặc áp đặt xác minh độ tuổi đối với [[Radar — Pháp lý & Bản quyền số|VPN]].
 - Nghiên cứu của chính phủ Anh trên 300 gia đình xác nhận thanh thiếu niên hạnh phúc và ngủ ngon hơn khi bị cấm hoàn toàn hoặc giới hạn giờ sử dụng mạng xã hội.
 - Các kỹ sư và nhà phát triển độc lập đạt được nhiều tiến bộ kỹ thuật thú vị: chạy Linux trên Sega 32X, viết máy chủ X11 bằng hợp ngữ (Assembly), và tạo BIOS chuẩn cho máy tính RISC-V.
 - Microsoft cập nhật Windows Search loại bỏ nội dung quảng cáo và ưu tiên hiển thị kết quả tìm kiếm cục bộ (local).

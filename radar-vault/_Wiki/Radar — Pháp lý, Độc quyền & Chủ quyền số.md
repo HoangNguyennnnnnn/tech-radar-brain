@@ -18,7 +18,7 @@ updated: '2026-07-22'
 ## Điểm chính
 
 - Liên minh Châu Âu (EU) buộc Google phải chia sẻ dữ liệu tìm kiếm với các đối thủ cạnh tranh và tăng cường khả năng tương thích của các trợ lý AI bên thứ ba trên hệ điều hành Android.
-- Hãng hàng không vũ trụ Airbus di chuyển 70 ứng dụng quan trọng từ AWS sang nhà cung cấp đám mây Scaleway của Pháp nhằm đảm bảo chủ quyền số châu Âu.
+- Hãng hàng không vũ trụ Airbus di chuyển 70 ứng dụng quan trọng từ AWS sang nhà cung cấp đám mây [[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Scaleway]] của Pháp nhằm đảm bảo chủ quyền số châu Âu.
 - Tên miền viết tắt t.me của Telegram bị tạm ngưng hoạt động trong một ngày do liên quan đến dịch vụ [[Radar — Pháp lý & Bản quyền số|VPN]] bị Mỹ trừng phạt.
 
 ## Chi tiết

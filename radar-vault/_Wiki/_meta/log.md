@@ -1726,3 +1726,6 @@ gỡ 2 link gãy/self
 
 ## [2026-07-24] lint | 505 trang
 orphan=13 broken=0 stale=0
+
+## [2026-07-24] link | 354 link / 217 trang
+→ cascade T0/T1 · 9 gray

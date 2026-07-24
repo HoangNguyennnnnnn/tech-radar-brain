@@ -24,7 +24,7 @@ updated: '2026-07-19'
 - **Các nghiên cứu thuật toán khác**:
   - *Memory-Augmented LSTM Autoencoder (arXiv:2606.28377v1)*: Khung hợp nhất tính năng không giám sát cho cảm biến IMU, đạt độ chính xác nhận diện hoạt động 96.6% (DaLiAc) và 98.4% (PAMAP2).
   - *Mechanistic Personality Analysis (arXiv:2606.28770v1)*: Can thiệp trực tiếp vào các tính năng ẩn của LLM bằng bộ tự mã hóa thưa (SAE) để điều chỉnh tính cách (OCEAN) mà không cần tinh chỉnh (fine-tuning).
-  - *ERRL cho Stackelberg Games (arXiv:2606.28671v1)*: Học tăng cường điều chỉnh entropy cho các trò chơi vi phân Stackelberg tuyến tính-bậc hai trong mô hình khuếch tán chuyển chế độ Markov.
+  - *ERRL cho Stackelberg Games (arXiv:2606.28671v1)*: [[Học tăng cường]] điều chỉnh entropy cho các trò chơi vi phân Stackelberg tuyến tính-bậc hai trong mô hình khuếch tán chuyển chế độ Markov.
   - *Athlete Profiling ([[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)|arXiv]]:2606.28570v1)*: Khung tác nhân tự động đánh giá vận động viên sử dụng mô hình ngôn ngữ thị giác (Llama-4-scout) và RAG, tối ưu hóa bằng chiến lược chia nhỏ thời gian "Smart Grid" 3x3 để giảm 88% chi phí tính toán.
   - *HSR Regularization (arXiv:2606.28662v1)*: Phương pháp chuẩn hóa giúp thu hẹp phổ trị riêng Hessian của hàm mất mát, giúp mô hình hội tụ về các cực tiểu phẳng (flat minima) để cải thiện khả năng tổng quát hóa.
   - *KL-DNN (arXiv:2606.28519v1)*: Khung học toán tử quy mô lớn kết hợp DeepONet và khai triển Karhunen-Loeve, giúp giảm thời gian huấn luyện xuống còn 20 phút trên một GPU đơn lẻ cho các mô hình lưu trữ carbon dưới lòng đất (GCS).
@@ -33,7 +33,7 @@ updated: '2026-07-19'
   - *ReGuide (arXiv:2606.28939v1)*: Khung tự cải thiện cho các chính sách khuếch tán sao chép hành vi bằng cách tái sử dụng các quỹ đạo hiệu chỉnh làm dữ liệu phục hồi on-policy.
   - *CLOSER-VLN (arXiv:2606.28397v1)*: Khung lập luận tự xác minh vòng lặp kín cho điều hướng ngôn ngữ-thị giác trên không (aerial VLN) không cần huấn luyện lại chính sách.
   - *Cognition-Emotion-Personality Evacuation Framework (arXiv:2606.29212v1)*: Mô hình mô phỏng sơ tán tích hợp các cơ chế nhận thức, cảm xúc (sợ hãi/hoảng loạn), xã hội và tính cách (OCEAN) để tái hiện hành vi đám đông thực tế.
-  - *NVIDIA Omniverse NuRec (Tối ưu hóa)*: Tối ưu hóa đường ống tái tạo thần kinh 3D từ dữ liệu camera và lidar bằng công cụ [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] Nsight Developer Tools.
+  - *[[NVIDIA]] Omniverse NuRec (Tối ưu hóa)*: Tối ưu hóa đường ống tái tạo thần kinh 3D từ dữ liệu camera và lidar bằng công cụ [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] Nsight Developer Tools.
 
 ---
 

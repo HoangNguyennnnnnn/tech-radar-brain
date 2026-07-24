@@ -17,7 +17,7 @@ updated: '2026-07-24'
 
 ## Điểm chính
 
-- Vercel ghi nhận 6 triệu lượt triển khai (deployment) mỗi ngày, một nửa trong số đó được kích hoạt bởi các AI Agent lập trình.
+- Vercel ghi nhận 6 triệu lượt triển khai (deployment) mỗi ngày, một nửa trong số đó được kích hoạt bởi các [[AI Agent]] lập trình.
 - Dự án mã nguồn mở OfficeCLI cho phép các AI Agent kiểm soát hoàn toàn Word, Excel và PowerPoint chỉ bằng một dòng code mà không cần cài đặt Microsoft Office.
 - Công cụ Claude Code của Anthropic gặp lỗi bảo mật nghiêm trọng (bug #74066), có khả năng rò rỉ phiên làm việc và bộ nhớ đệm giữa các tài khoản doanh nghiệp và cá nhân.
 

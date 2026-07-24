@@ -18,9 +18,9 @@ updated: 2026-07-13
 
 Sự giao thoa giữa AI và các ngành khoa học tự nhiên, y tế, kỹ thuật đang mang lại những công cụ đột phá cho nghiên cứu và vận hành thực tế.
 
-Trong ngành thiên văn học, các nhà khoa học đã lần đầu tiên xác nhận sự hiện diện của erythrulose - một loại đường monosaccharide chứa 4 carbon - trong các đám mây khí và bụi khổng lồ gần trung tâm dải Ngân Hà. Phát hiện này được thực hiện nhờ kính viễn vọng vô tuyến 40m Yebes và 30m IRAM của Tây Ban Nha, gợi ý rằng các thành phần hóa học của sự sống có thể phân bố rộng rãi trong không gian liên sao.
+Trong ngành [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT|thiên văn]] học, các nhà khoa học đã lần đầu tiên xác nhận sự hiện diện của erythrulose - một loại đường monosaccharide chứa 4 carbon - trong các đám mây khí và bụi khổng lồ gần trung tâm dải Ngân Hà. Phát hiện này được thực hiện nhờ kính viễn vọng vô tuyến 40m Yebes và 30m IRAM của Tây Ban Nha, gợi ý rằng các thành phần hóa học của sự sống có thể phân bố rộng rãi trong không gian liên sao.
 
-Trong y tế, nghiên cứu EHR-MPC đề xuất một cách tiếp cận mới trong điều trị nhiễm trùng huyết (sepsis). Thay vì học các chiến lược cố định bằng học tăng cường (RL), EHR-MPC huấn luyện một "bệnh nhân số song sinh" từ dữ liệu bệnh án điện tử (EHR) để dự đoán quỹ đạo lâm sàng dưới các tác động can thiệp khác nhau, sau đó áp dụng điều khiển dự báo mô hình (MPC) để tối ưu hóa phác đồ điều trị theo thời gian thực.
+Trong y tế, nghiên cứu EHR-MPC đề xuất một cách tiếp cận mới trong điều trị nhiễm trùng huyết (sepsis). Thay vì học các chiến lược cố định bằng [[Học tăng cường]] (RL), EHR-MPC huấn luyện một "bệnh nhân số song sinh" từ dữ liệu bệnh án điện tử (EHR) để dự đoán quỹ đạo lâm sàng dưới các tác động can thiệp khác nhau, sau đó áp dụng điều khiển dự báo mô hình (MPC) để tối ưu hóa phác đồ điều trị theo thời gian thực.
 
 Về mặt tính toán lượng tử, các tác giả giới thiệu một kiến trúc QCNN song song mới sử dụng phương pháp phân vùng phân cấp (hierarchical partitioning). Kiến trúc này cho phép mô phỏng và huấn luyện một mô hình QCNN 128-qubit trên các hệ thống máy tính cổ điển thông thường bằng cách chia nhỏ hình ảnh đầu vào thành các trạng thái độc lập và gộp dần chúng lại, tránh được sự bùng nổ tài nguyên phần cứng theo cấp số nhân.
 

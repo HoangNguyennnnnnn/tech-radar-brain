@@ -20,10 +20,10 @@ updated: '2026-07-24'
 
 ## Điểm chính
 
-- Nhiều công cụ mới tập trung vào việc xây dựng, quản lý và tối ưu hóa các AI Agent, đặc biệt trong lĩnh vực lập trình.
+- Nhiều công cụ mới tập trung vào việc xây dựng, quản lý và tối ưu hóa các [[AI Agent]], đặc biệt trong lĩnh vực lập trình.
 - Các nền tảng như Pi, jcode, và Orca cung cấp môi trường tương tác, công cụ và khả năng điều phối nhiều agent song song.
 - Xu hướng phát triển các "kỹ năng" (skills) cho agent, cho phép chúng thực hiện các tác vụ phức tạp và tích hợp với nhiều ứng dụng.
-- Giao thức MCP (Model Context Protocol) nổi lên như một tiêu chuẩn để các agent tương tác với công cụ và dữ liệu.
+- Giao thức MCP ([[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Model Context Protocol]]) nổi lên như một tiêu chuẩn để các agent tương tác với công cụ và dữ liệu.
 - Các công cụ AI hỗ trợ quy trình phát triển phần mềm như đánh giá code, theo dõi code do AI tạo ra, và phát triển dựa trên đặc tả.
 
 ## Chi tiết

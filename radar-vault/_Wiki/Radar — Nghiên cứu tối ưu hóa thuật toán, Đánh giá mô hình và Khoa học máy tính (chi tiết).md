@@ -23,7 +23,7 @@ updated: 2026-07-17
 - **Các nghiên cứu thuật toán nổi bật khác**:
   - *C3R*: Lớp kiểm soát drop-in giúp chứng nhận hạn mức nhiễm bẩn tên miền chéo trong truy xuất đa miền mà không cần nhãn thời gian truy vấn.
   - *LDMR*: Khung giải quyết chu kỳ tự suy thoái và quên kiến thức cũ trong phát hiện vật thể 3D tăng dần (incremental 3D object detection).
-  - *Contrastive Policy Optimization (CPO)*: Phương pháp định hình lợi thế nhận biết tính đúng đắn (correctness-aware advantage shaping) trong học tăng cường với phần thưởng có thể kiểm chứng (RLVR).
+  - *Contrastive Policy Optimization (CPO)*: Phương pháp định hình lợi thế nhận biết tính đúng đắn (correctness-aware advantage shaping) trong [[Học tăng cường]] với phần thưởng có thể kiểm chứng (RLVR).
   - *Tăng tốc thử nghiệm A/B*: Đề xuất giao thức tận dụng sự trùng lặp chính sách (policy overlap) để giảm nhiễu và tăng tốc độ thử nghiệm A/B trực tuyến.
   - *DINOv3 và bản đồ khuôn mặt*: Thử nghiệm cho thấy các đặc trưng tự giám sát đóng băng của DINOv3 có khả năng tự định hình hệ tọa độ khuôn mặt cấp vùng mà không cần huấn luyện chuyên biệt.
   - *Dynamic Manipulation Hypergraphs*: Khung siêu đồ thị động giúp nhận diện hành động phức tạp của con người (HAR) bằng cách mô hình hóa các mối quan hệ đa thực thể (tay, vật thể, công cụ, bề mặt).

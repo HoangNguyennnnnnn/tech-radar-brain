@@ -18,7 +18,7 @@ updated: '2026-07-13'
 ## Điểm chính
 
 - Ra mắt Muse Spark 1.1, mô hình AI chuyên về lập trình, cạnh tranh với OpenAI và Anthropic.
-- Bắt đầu sản xuất chip AI nội bộ (MTIA) vào tháng 9 để giảm phụ thuộc vào Nvidia.
+- Bắt đầu sản xuất chip AI nội bộ (MTIA) vào tháng 9 để giảm phụ thuộc vào [[NVIDIA]].
 - Tính năng "Muse Image" gây tranh cãi vì tự động sử dụng ảnh công khai trên Instagram để tạo ảnh AI mà không thông báo cho người dùng.
 - Người dùng có thể tắt tính năng sử dụng ảnh cá nhân cho AI trong phần cài đặt "Sharing and reuse".
 

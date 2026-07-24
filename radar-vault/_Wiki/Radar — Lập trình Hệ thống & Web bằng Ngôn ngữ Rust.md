@@ -23,9 +23,9 @@ updated: '2026-07-24'
 ## Điểm chính
 
 - Rust tiếp tục khẳng định vị thế trong phát triển web và hệ thống nhờ tính an toàn và hiệu năng cao.
-- Topcoat là framework full-stack mới cho Rust, ưu tiên kết xuất phía máy chủ (SSR) và phản hồi phía máy khách mà không cần boilerplate API.
+- [[Radar — Khung phát triển Web & Ứng dụng di động nguồn mở|Topcoat]] là framework full-stack mới cho Rust, ưu tiên kết xuất phía máy chủ (SSR) và phản hồi phía máy khách mà không cần boilerplate API.
 - Dioxus hỗ trợ xây dựng ứng dụng đa nền tảng (web, desktop, mobile) từ một cơ sở mã nguồn duy nhất bằng Rust, tích hợp hot-reloading cực nhanh.
-- SQLx cung cấp bộ công cụ SQL thuần Rust, [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]], kiểm tra truy vấn tại thời điểm biên dịch (compile-time checked).
+- [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|SQLx]] cung cấp bộ công cụ SQL thuần Rust, [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]], kiểm tra truy vấn tại thời điểm biên dịch (compile-time checked).
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng|Pumpkin]] là dự án máy chủ game Minecraft hiệu năng cao được viết hoàn toàn bằng Rust.
 
 ## Chi tiết

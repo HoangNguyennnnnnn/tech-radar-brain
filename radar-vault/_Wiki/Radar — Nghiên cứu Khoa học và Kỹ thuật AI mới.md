@@ -20,7 +20,7 @@ updated: '2026-07-24'
 - Nghiên cứu chưng cất mô hình dưới 1 tỷ tham số (như Qwen3-0.6B từ DeepSeek-R1 8B) giúp giảm thời gian xử lý văn bản từ 39 giây xuống 0,8 giây mà vẫn giữ được chất lượng tóm tắt.
 - Môi trường ảo "MentalHospital" và bộ đánh giá "MentalEval" được phát triển để mô phỏng và chấm điểm các cuộc hội thoại lâm sàng tâm thần của LLM dựa trên 1.193 ca bệnh thực tế.
 - Nghiên cứu về mô hình thị giác-ngôn ngữ (VLM) chỉ ra rằng entropy của chuỗi suy nghĩ (thinking chain) là chỉ số dự báo độ tin cậy tốt hơn so với entropy của token câu trả lời cuối cùng.
-- Các kỹ thuật tối ưu hóa phần cứng như Host Offloading trong JAX và Kernel Fusion trong NVIDIA CUDA giúp giảm nghẽn băng thông bộ nhớ HBM khi huấn luyện LLM lớn.
+- Các kỹ thuật tối ưu hóa phần cứng như Host Offloading trong JAX và Kernel Fusion trong [[NVIDIA]] CUDA giúp giảm nghẽn băng thông bộ nhớ HBM khi huấn luyện LLM lớn.
 - Hệ thống "AutoPersonas" giải quyết lỗi "tự khóa" (self-locking) trong các agent có tính cách dài hạn bằng cách sử dụng vòng lặp đa mốc thời gian để duy trì sự tiến hóa tính cách mở.
 
 ## Chi tiết

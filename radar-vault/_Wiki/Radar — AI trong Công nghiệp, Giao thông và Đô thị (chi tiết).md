@@ -16,7 +16,7 @@ updated: 2026-07-19
 
 ## Tổng hợp đầy đủ
 
-- **Giải thích tối ưu hóa công nghiệp**: Áp dụng Định lý Hàm ẩn (IFT) để tính toán độ nhạy tham số chính xác từ các điều kiện tối ưu, giúp tăng tốc độ tính toán GradientSHAP hơn 40 lần so với KernelSHAP. Kết hợp với LLM để tạo ra các giải thích bằng ngôn ngữ tự nhiên cho người vận hành máy nghiền áp lực cao (HPGR) có 22 đặc trưng.
+- **Giải thích tối ưu hóa công nghiệp**: Áp dụng Định lý Hàm ẩn (IFT) để tính toán độ nhạy tham số chính xác từ các điều kiện tối ưu, giúp tăng tốc độ tính toán [[Radar — AI trong Công nghiệp, Giao thông và Đô thị|GradientSHAP]] hơn 40 lần so với KernelSHAP. Kết hợp với LLM để tạo ra các giải thích bằng ngôn ngữ tự nhiên cho người vận hành máy nghiền áp lực cao (HPGR) có 22 đặc trưng.
 - **Giám sát tài xế với InCarEmo**: Bộ dữ liệu tích hợp video RGB và hồng ngoại, âm thanh trong cabin và văn bản hội thoại từ các kịch bản mô phỏng hành vi lái xe thực tế. Bộ dữ liệu hỗ trợ ba tác vụ: nhận diện cảm xúc đa phương thức, phát hiện mệt mỏi và giám sát sự xao nhãng, kèm theo một benchmark tiếng Anh phụ trợ.
 - **Phân tích nhân quả [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] ([[Radar — AI trong Công nghiệp, Giao thông và Đô thị|teLLMe]])**: Hệ thống phân tích nhân quả khám phá cho dữ liệu lái xe đô thị từ video dashcam. teLLMe kết hợp thuật toán PC, kiểm tra độ ổn định bootstrap và thư viện DoWhy, sử dụng LLM để chuyển câu hỏi tự nhiên thành truy vấn nhân quả và trả về "Causal Card" giải thích chi tiết.
 - **An toàn cho robot (BadWAM & DiMaS)**:

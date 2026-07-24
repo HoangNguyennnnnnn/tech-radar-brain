@@ -18,7 +18,7 @@ updated: '2026-07-17'
 
 Khi các doanh nghiệp tích hợp sâu AI vào quy trình vận hành, họ bắt đầu nhận ra chi phí thực tế không hề rẻ như quảng cáo ban đầu. Databricks đã phát triển một bộ công cụ đánh giá nội bộ dựa trên các tác vụ kỹ thuật thực tế của nhân viên để đo lường mối quan hệ giữa giá cả và hiệu năng của các mô hình AI. Kết quả cho thấy các mô hình có giá token đắt hơn chưa chắc đã tốn kém hơn nếu chúng hoàn thành công việc hiệu quả hơn trong ít lượt chạy hơn. Ngược lại, các mô hình giá rẻ theo token có thể tốn kém hơn trên mỗi tác vụ do phải thử lại nhiều lần hoặc cần thêm các công cụ hỗ trợ phức tạp.
 
-Nghiên cứu của Databricks cũng chứng minh các mô hình trọng số mở như GLM 5.2 của Z.ai đạt mức năng lực tương đương với Opus 4.8 của Anthropic nhưng với chi phí thấp hơn khoảng 34% cho mỗi tác vụ.
+Nghiên cứu của Databricks cũng chứng minh các mô hình trọng số mở như [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|GLM 5.2]] của Z.ai đạt mức năng lực tương đương với Opus 4.8 của Anthropic nhưng với chi phí thấp hơn khoảng 34% cho mỗi tác vụ.
 
 Trong khi đó, chương trình podcast "The Kettle" của The Register thảo luận về làn sóng phản ứng từ các giám đốc doanh nghiệp khi đối mặt với hóa đơn AI tăng vọt. Việc tính phí dựa trên mức độ sử dụng (usage-based billing) và sự phụ thuộc vào các mô hình lớn đang tạo ra một bong bóng chi phí, buộc các doanh nghiệp phải thực hiện lại các phân tích chi phí - lợi ích nghiêm túc trước khi tiếp tục đầu tư.
 

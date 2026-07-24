@@ -24,9 +24,9 @@ updated: '2026-07-19'
 
 ## Điểm chính
 
-- Khung NexForge giúp tự động tổng hợp dữ liệu huấn luyện tác nhân (agent) chất lượng cao theo phương pháp "yêu cầu trước" (requirement-first).
-- LongStraw cho phép huấn luyện học tăng cường (RL) với ngữ cảnh siêu dài (hơn 2 triệu token) bằng thuật toán GRPO dưới ngân sách GPU cố định.
-- Hierarchical Global Attention (HGA) kết hợp lan truyền ngược phân đoạn giúp tinh chỉnh ngữ cảnh dài (lên tới 16k token) trên GPU VRAM thấp (16GB).
+- Khung [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)|NexForge]] giúp tự động tổng hợp dữ liệu huấn luyện tác nhân (agent) chất lượng cao theo phương pháp "yêu cầu trước" (requirement-first).
+- LongStraw cho phép huấn luyện [[Học tăng cường]] (RL) với ngữ cảnh siêu dài (hơn 2 triệu token) bằng thuật toán GRPO dưới ngân sách GPU cố định.
+- Hierarchical Global Attention ([[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|HGA]]) kết hợp lan truyền ngược phân đoạn giúp tinh chỉnh ngữ cảnh dài (lên tới 16k token) trên GPU VRAM thấp (16GB).
 - Phương pháp Introspection Fine-Tuning (IFT) giúp các LLM nhỏ (như 1B, 2B) tự phát hiện và báo cáo về các nhiễu loạn trong kích hoạt nội bộ của chính chúng.
 - CoEvoT cải thiện suy luận Graph-LLM bằng cách kết hợp viết lại token văn bản-đồ thị và hướng dẫn suy luận đồ thị-văn bản trong vòng lặp kín.
 

@@ -19,7 +19,7 @@ updated: '2026-07-11'
 
 - Đánh giá khả năng tổng quát hóa của các mô hình nền tảng dạng bảng (TabPFN3, TabICL) trong việc dự đoán thuộc tính phân tử sinh học.
 - Phát triển khung hồi quy phân vị quá trình Gaussian thưa (sparse GP) tuần tự giúp tối ưu hóa chi phí tính toán thông qua xấp xỉ Laplace.
-- So sánh hai phương pháp học tăng cường đa tác nhân độc lập (contextual combinatorial bandits và policy gradient) trong việc tối ưu hóa sạc xe điện (EV) phi tập trung.
+- So sánh hai phương pháp [[Học tăng cường]] đa tác nhân độc lập (contextual combinatorial bandits và policy gradient) trong việc tối ưu hóa sạc xe điện (EV) phi tập trung.
 - Khung AETDICE giải quyết bài toán tối ưu hóa các ưu tiên phi tuyến tính trong học tăng cường đa mục tiêu ngoại tuyến (offline MORL).
 - Đề xuất thuật toán B-SlateGLinCB và RS-SlateGLinCB cho bài toán bandit ngữ cảnh dạng slate với phần thưởng tuyến tính tổng quát dưới khả năng thích ứng hạn chế.
 

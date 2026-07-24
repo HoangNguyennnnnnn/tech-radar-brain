@@ -34,7 +34,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   **Tối ưu hóa tổ hợp (CO) trong Trustworthy ML**: Khảo sát hệ thống hóa các tiến bộ tại giao lộ của CO và học máy đáng tin cậy, bao gồm học mô hình có thể giải thích, phân tích độ bền vững, kiểm toán tính công bằng, nén mô hình và bảo vệ quyền riêng tư. Các công thức CO cung cấp các bảo chứng toàn cục và chứng chỉ chính thức vượt trội hơn các phương pháp heuristic dựa trên gradient.
     *   **Dữ liệu tổng hợp DP (Differential Privacy) cho suy luận nhân quả**: Đề xuất các "causal workloads" - tập hợp các truy vấn DP được thiết kế xung quanh các moment trực giao được sử dụng bởi các bộ ước lượng nhân quả doubly robust. Phương pháp này cho phép tái tạo dữ liệu tổng hợp thông qua hiệu chuẩn entropy tối đa (maximum-entropy calibration), hỗ trợ phân tích tác động điều trị trung bình (ATE) mà không tốn thêm ngân sách bảo mật vi phân.
 
-*   **AI Agent, Ứng dụng Y tế và An toàn hệ thống:**
+*   **[[AI Agent]], Ứng dụng Y tế và An toàn hệ thống:**
     *   Trong lĩnh vực AI agent, các nghiên cứu tập trung vào việc quản trị hành động thay vì chỉ giám sát suy luận (Institutional Attestation).
     *   Các công cụ như **NeuraDock Agent** đang mở đường cho việc [[Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống|ứng dụng AI trong y tế]] và EEG với các quy trình kiểm soát chất lượng nghiêm ngặt.
     *   Các mối đe dọa chuỗi cung ứng phần mềm như chiến dịch **Miasma** vẫn là thách thức lớn đối với các nhà phát triển.

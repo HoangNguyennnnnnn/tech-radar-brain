@@ -17,7 +17,7 @@ updated: '2026-07-09'
 
 ## Điểm chính
 
-- Prime Intellect gọi vốn thành công $130 triệu vòng Series A (định giá $1 tỷ) để cung cấp hạ tầng huấn luyện AI Agent cho doanh nghiệp.
+- Prime Intellect gọi vốn thành công $130 triệu vòng Series A (định giá $1 tỷ) để cung cấp hạ tầng huấn luyện [[AI Agent]] cho doanh nghiệp.
 - Cựu CEO GitHub ra mắt "Entire" - mạng lưới lưu trữ Git phi tập trung được thiết kế riêng cho lưu lượng truy cập lớn từ các AI Agent.
 - Phát hiện lỗ hổng bảo mật nghiêm trọng "GhostApproval" trên 6 trợ lý lập trình AI hàng đầu (bao gồm Amazon Q, Claude Code, Cursor) cho phép thực thi mã từ xa.
 - Trung Quốc (CNVDB) cảnh báo các nhà phát triển gỡ bỏ Claude Code vì nghi ngờ có "mã cửa sau" thu thập dữ liệu vị trí và danh tính.

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-13
 ---
 
 # Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình — Chi tiết
@@ -13,7 +17,7 @@ source_count: 7
 ## Tổng hợp đầy đủ
 
 - **Kỹ thuật nhận diện hệ điều hành qua Math.tanh**: Các nhà nghiên cứu phát hiện ra rằng kể từ phiên bản Chromium 148, hàm toán học `Math.tanh` có thể được sử dụng làm tín hiệu nhận diện thiết bị (fingerprinting) cực kỳ chính xác. Do Chromium chạy trên các hệ điều hành khác nhau sẽ gọi các thư viện toán học khác nhau (glibc trên Linux, libsystem_m trên macOS và UCRT trên Windows), kết quả trả về của phép tính `Math.tanh(0.8)` sẽ có sự khác biệt nhỏ ở những bit cuối cùng (sai lệch khoảng 1 đến 2 ULP - Unit in the Last Place). Điều này cho phép các trang web xác định chính xác hệ điều hành của người dùng mà không cần dựa vào các phương pháp truyền thống như canvas hay font chữ.
-- **Tái tạo Apple Lisa bằng FPGA**: Dự án mã nguồn mở "LisaFPGA" trên GitHub đã tái tạo thành công toàn bộ phần cứng của chiếc máy tính cổ điển Apple Lisa (ra mắt lần đầu dưới dạng máy tính thương mại có giao diện đồ họa GUI đầu tiên nhưng thất bại thương mại) trên một bo mạch FPGA. Dự án này thậm chí hỗ trợ kết nối với ổ đĩa mềm gốc và cho phép chạy hệ điều hành Lisa OS (vốn đã được Apple mở nguồn nhân dịp kỷ niệm 40 năm vào năm 2023).
+- **Tái tạo Apple Lisa bằng FPGA**: Dự án mã nguồn mở "LisaFPGA" trên GitHub đã tái tạo thành công toàn bộ phần cứng của chiếc máy tính cổ điển Apple Lisa (ra mắt lần đầu dưới dạng máy tính thương mại có giao diện đồ họa GUI đầu tiên nhưng thất bại thương mại) trên một bo mạch FPGA. Dự án này thậm chí hỗ trợ kết nối với ổ đĩa mềm gốc và cho phép chạy hệ điều hành Lisa OS (vốn đã được Apple mở nguồn nhân dịp [[Radar — Kỷ niệm và Phát triển cộng đồng lập trình|kỷ niệm]] 40 năm vào năm 2023).
 - **Ứng dụng điều khiển bằng cử chỉ đầu**: ScrollPods là một ứng dụng macOS miễn phí được phát triển bởi Ahmed Mohamed (Áo). Ứng dụng này sử dụng cảm biến từ các tai nghe tương thích để cho phép người dùng cuộn trang web hoặc tài liệu bằng cách nghiêng đầu lên hoặc xuống, giúp người dùng rảnh tay khi đọc tài liệu dài hoặc khi đang gõ phím.
 - **Cập nhật từ Linux Mint và Red Hat**: 
   * *Trưởng dự án Linux Mint, Clement Lefebvre*, thông báo phiên bản giao diện Cinnamon 6.8 (dự kiến ra mắt cùng Linux Mint 24 vào dịp Giáng sinh năm 2026) sẽ chính thức loại bỏ nhãn "thử nghiệm" và hỗ trợ đầy đủ giao thức hiển thị Wayland thay thế cho X11 cũ.

@@ -18,7 +18,7 @@ updated: '2026-07-17'
 ## Điểm chính
 
 - Nghiên cứu của VentureBeat chỉ ra "khoảng cách tính toán" (compute gap) khi doanh nghiệp mua hạ tầng AI nhanh hơn khả năng đo lường chi phí, với hiệu suất sử dụng GPU chỉ đạt dưới 50%.
-- 54% doanh nghiệp được khảo sát đã gặp sự cố bảo mật hoặc suýt xảy ra sự cố liên quan đến AI agent.
+- 54% doanh nghiệp được khảo sát đã gặp sự cố bảo mật hoặc suýt xảy ra sự cố liên quan đến [[AI Agent]].
 - 57% doanh nghiệp ghi nhận tình trạng AI agent đưa ra câu trả lời sai một cách tự tin do thiếu hoặc không nhất quán về ngữ cảnh dữ liệu (RAG).
 - 50% doanh nghiệp đã triển khai AI agent gặp lỗi trực tiếp với khách hàng dù trước đó đã vượt qua các bài kiểm tra nội bộ.
 - Forrester cảnh báo chi phí phần mềm và AI sẽ tăng mạnh vào năm 2027 do các nhà cung cấp chuyển sang mô hình tính phí theo mức độ sử dụng (usage-based billing).

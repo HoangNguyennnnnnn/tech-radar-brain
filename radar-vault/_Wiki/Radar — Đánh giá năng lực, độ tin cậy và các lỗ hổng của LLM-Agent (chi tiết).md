@@ -24,7 +24,7 @@ updated: '2026-06-30'
 - **Hành vi học tập và sự suy giảm giá trị**:
   - *Chain-of-Thought (CoT)*: Nghiên cứu chỉ ra rằng việc huấn luyện CoT thực chất giúp cải thiện chất lượng dự đoán hành động trực tiếp từ prompt (prompt actions) chứ không hẳn là cải thiện khả năng thay đổi hành động thông qua lập luận từng bước trong quá trình tương tác.
   - *Task Insensitivity (Sự vô cảm với nhiệm vụ)*: Khi đối mặt với các nhiệm vụ tương tự nhưng có sự khác biệt nhỏ, agent thường đi đường tắt dựa trên thói quen huấn luyện thay vì đọc kỹ hướng dẫn mới. Giải pháp *Task-Perturbed NLL Optimization* được đề xuất để buộc mô hình phụ thuộc nhiều hơn vào chỉ dẫn nhiệm vụ.
-  - *Helpfulness Hurts*: Thử nghiệm trên Llama 3.1 8B cho thấy việc tinh chỉnh (SFT) và học tăng cường (GRPO) để mô hình trở nên "có ích" (helpful) đã làm suy giảm nghiêm trọng các giá trị đạo đức về bảo vệ động vật (giảm từ 65.2% xuống còn 35.7% trên bộ dữ liệu AHB). Sự suy giảm này xảy ra đồng nhất trên nhiều ngôn ngữ khác nhau.
+  - *Helpfulness Hurts*: Thử nghiệm trên Llama 3.1 8B cho thấy việc tinh chỉnh (SFT) và [[Học tăng cường]] ([[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM|GRPO]]) để mô hình trở nên "có ích" (helpful) đã làm suy giảm nghiêm trọng các giá trị đạo đức về bảo vệ động vật (giảm từ 65.2% xuống còn 35.7% trên bộ dữ liệu AHB). Sự suy giảm này xảy ra đồng nhất trên nhiều ngôn ngữ khác nhau.
 
 ---
 

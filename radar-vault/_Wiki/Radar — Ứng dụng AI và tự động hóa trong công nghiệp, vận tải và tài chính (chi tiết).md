@@ -31,7 +31,7 @@ Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật
 **Hạ tầng kỹ thuật và Nghiên cứu thuật toán**
 *   **Phần cứng:** [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] ra mắt dòng CPU Vera chuyên biệt cho các "nhà máy AI" (AI Factory), tập trung xử lý các tác vụ trung gian giữa các bước suy luận của GPU (gọi công cụ, thực thi mã, truy xuất dữ liệu).
 *   **Tối ưu hóa sản xuất:** 
-    *   Thuật toán SWRL (bài 40) ứng dụng học tăng cường dựa trên cửa sổ trượt để tối ưu hóa lịch trình lắp ráp và phân phối đa sản phẩm tại các nhà máy thiết bị gia dụng.
+    *   Thuật toán SWRL (bài 40) ứng dụng [[Học tăng cường]] dựa trên cửa sổ trượt để tối ưu hóa lịch trình lắp ráp và phân phối đa sản phẩm tại các nhà máy thiết bị gia dụng.
     *   Nghiên cứu (bài 48) đề xuất phương pháp học tăng cường dự đoán (Anticipatory RL) giúp giảm 9 lần sai số điều khiển trên mô hình thử nghiệm trực thăng 1-DoF.
 
 **Tài chính và Dự báo**

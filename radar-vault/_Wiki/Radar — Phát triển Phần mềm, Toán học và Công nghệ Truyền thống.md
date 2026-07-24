@@ -23,11 +23,11 @@ updated: '2026-07-19'
 
 ## Điểm chính
 
-- Phim tài liệu "The Java Story" tiết lộ lịch sử suýt bị khai tử của ngôn ngữ Java vào năm 1994 tại Sun Microsystems.
+- Phim tài liệu "The [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng|Java Story]]" tiết lộ lịch sử suýt bị khai tử của ngôn ngữ Java vào năm 1994 tại Sun Microsystems.
 - Màn hình LG tự động cài đặt phần mềm quảng cáo McAfee thông qua Windows Update mà không cần sự đồng ý của người dùng.
 - Dự án NextBSD được hồi sinh nhằm đưa các thành phần mã nguồn mở Darwin của Apple lên hệ điều hành FreeBSD.
 - Khung GNDR tích hợp mạng thần kinh sâu vào các phân phối xác suất cổ điển để định lượng độ bất định chính xác.
-- ITGPT là kiến trúc Transformer mới giúp tự động tạo biểu đồ bước nhảy cho các trò chơi nhịp điệu như DDR và ITG.
+- [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí|ITGPT]] là [[Kiến trúc Transformer]] mới giúp tự động tạo biểu đồ bước nhảy cho các trò chơi nhịp điệu như DDR và ITG.
 
 ## Chi tiết
 

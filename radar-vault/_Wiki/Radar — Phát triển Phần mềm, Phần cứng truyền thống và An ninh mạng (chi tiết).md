@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-20
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-20
 ---
 
 # Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng — Chi tiết
@@ -13,21 +17,21 @@ source_count: 14
 ## Tổng hợp đầy đủ
 
 - **Sáng kiến phần cứng tự chế và sản xuất độc lập**:
-  - **Hệ thống Bowling ESP32**: Một kỹ sư SRE đã mua lại một trung tâm bowling 8 làn bị bỏ hoang và tự thiết kế lại hệ thống tính điểm, phát hiện bóng và điều khiển máy xếp pin bằng các vi điều khiển ESP32 giá rẻ. Dự án chỉ tốn 1.600 USD so với mức giá 80.000 - 120.000 USD của các nhà cung cấp thương mại.
+  - **Hệ thống Bowling [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng|ESP32]]**: Một kỹ sư SRE đã mua lại một trung tâm bowling 8 làn bị bỏ hoang và tự thiết kế lại hệ thống tính điểm, phát hiện bóng và điều khiển máy xếp pin bằng các vi điều khiển ESP32 giá rẻ. Dự án chỉ tốn 1.600 USD so với mức giá 80.000 - 120.000 USD của các nhà cung cấp thương mại.
   - **Jamcorder**: Thiết bị ghi âm piano tự động hoàn toàn đã bán được 2.500 đơn vị. Nhà sáng lập (vốn là kỹ sư phần mềm) chia sẻ rằng việc tự tay lắp ráp 500 sản phẩm đầu tiên trong 4 ngày diễn ra vô cùng suôn sẻ, xóa bỏ định kiến "làm phần cứng rất khó".
 - **Lịch sử công nghệ và Hệ điều hành**:
   - **The Java Story**: Bộ phim tài liệu do Cult.Repo sản xuất kể về nguồn gốc khiêm tốn của Java. Ban đầu là một dự án thất bại cho thiết bị giải mã truyền hình (set-top box), Java suýt bị Sun Microsystems hủy bỏ vào năm 1994 nhưng đã được cứu sống nhờ nỗ lực viết lại mã nguồn của Tim Lindholm và đồng nghiệp chỉ 3 ngày trước một hội nghị lớn.
   - **NextBSD**: Dự án BSD độc đáo từ những năm 2010 đã được hồi sinh bởi Joe Maloney (pkgdemon). Mục tiêu là chuyển cổng một số thành phần của hệ điều hành Darwin (nền tảng Unix của macOS/iOS) sang FreeBSD.
 - **Vấn đề bảo mật và Quyền riêng tư**:
-  - **LG Monitors**: Gamers Nexus phát hiện một số màn hình LG (như UltraGear 34GX900A-B và UltraFine 32UN880-B) tự động cài đặt phần mềm "LG Monitor App Installer" thông qua Windows Update mà không hiển thị hộp thoại xin phép. Phần mềm này liên tục hiển thị quảng cáo đăng ký McAfee có phí trong 31 trên 32 lần khởi động hệ thống.
+  - **LG Monitors**: Gamers Nexus phát hiện một số màn hình LG (như UltraGear 34GX900A-B và UltraFine 32UN880-B) tự động cài đặt phần mềm "LG Monitor App Installer" thông qua Windows Update mà không hiển thị hộp thoại xin phép. Phần mềm này liên tục hiển thị quảng cáo đăng ký [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống|McAfee]] có phí trong 31 trên 32 lần khởi động hệ thống.
   - **Tác động của AI lên Stack Overflow**: Các số liệu thống kê cho thấy sự sụt giảm nghiêm trọng về lưu lượng truy cập và hoạt động đặt câu hỏi trên Stack Overflow kể từ khi các công cụ AI hỗ trợ lập trình xuất hiện.
 - **Các nghiên cứu bảo mật và thuật toán mới**:
   - **T5-CSBoost**: Phương pháp phát hiện văn bản do AI tạo ra (AIGT) bằng cách đưa thêm hàm mất mát triplet dựa trên khoảng cách (margin-based triplet loss) vào các embedding của bộ giải mã T5, giúp tăng khả năng chống chịu các cuộc tấn công thay đổi ký tự hoặc diễn đạt lại lên tới 90%.
   - **Random Logit Scaling (RLS)**: Phương pháp phòng thủ ngẫu nhiên hóa chống lại các cuộc tấn công mẫu đối nghịch hộp đen dựa trên điểm số (score-based black-box adversarial attacks) bằng cách làm nhiễu điểm số đầu ra thông qua việc nhân tỷ lệ logit ngẫu nhiên mà không làm giảm độ chính xác của mô hình gốc.
-  - **AGOPS**: Phương pháp tự động tối ưu hóa các hướng dẫn viết prompt cho từng tác vụ cụ thể bằng cách khai thác thông tin ẩn trong các câu trả lời mẫu.
-  - **GRAIL**: Chỉ số phân cực cá nhân đa yếu tố dựa trên mô hình cộng Generalized Additive Model thích ứng, giúp phân tích hành vi phân cực của người dùng trên mạng xã hội (thử nghiệm trên dữ liệu Twitter về vắc-xin COVID-19).
+  - **[[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM|AGOPS]]**: Phương pháp tự động tối ưu hóa các hướng dẫn viết prompt cho từng tác vụ cụ thể bằng cách khai thác thông tin ẩn trong các câu trả lời mẫu.
+  - **[[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI|GRAIL]]**: Chỉ số phân cực cá nhân đa yếu tố dựa trên mô hình cộng Generalized Additive Model thích ứng, giúp phân tích hành vi phân cực của người dùng trên mạng xã hội (thử nghiệm trên dữ liệu Twitter về vắc-xin COVID-19).
   - **Giải mã cảm xúc thị trường Bitcoin**: Nghiên cứu kết hợp dữ liệu on-chain, dữ liệu tài chính và phân loại cảm xúc trên Twitter bằng mô hình XGBoost và SHAP để giải thích tâm lý thị trường Bitcoin, đạt điểm F1-score trung bình khoảng 0,84.
-  - **Tối ưu hóa điều khiển công nghiệp**: Phương pháp giải thích các khuyến nghị tối ưu hóa quy trình nghiền trục áp lực cao (HPGR) bằng cách kết hợp Định lý Hàm ẩn (IFT), GradientSHAP và LLM để tạo ra các giải thích bằng ngôn ngữ tự nhiên cho người vận hành trong thời gian thực (tăng tốc độ hơn 40 lần so với KernelSHAP).
+  - **Tối ưu hóa điều khiển công nghiệp**: Phương pháp giải thích các khuyến nghị tối ưu hóa quy trình nghiền trục áp lực cao (HPGR) bằng cách kết hợp Định lý Hàm ẩn (IFT), [[Radar — AI trong Công nghiệp, Giao thông và Đô thị|GradientSHAP]] và LLM để tạo ra các giải thích bằng ngôn ngữ tự nhiên cho người vận hành trong thời gian thực (tăng tốc độ hơn 40 lần so với KernelSHAP).
   - **Tối ưu hóa bộ phân loại nhị phân**: Nghiên cứu lý thuyết về sự kết hợp tuyến tính tối ưu của các bộ phân loại nhị phân dựa trên bảng sự thật, đưa ra các công thức phân tích rõ ràng cho các hàm mất mát Exponential và Logistic mà không cần tối ưu hóa lặp.
   - **Phát hiện bão dư luận trực tuyến (Online Firestorms)**: Đề xuất hệ thống phát hiện dựa trên LLM hoạt động theo hai chế độ: phân loại hồi cứu toàn bộ luồng Reddit và đưa ra cảnh báo sớm theo thời gian thực dựa trên các chỉ số về tỷ lệ tiêu cực, mức độ leo thang và số lượng người tham gia đóng góp ý kiến.
 

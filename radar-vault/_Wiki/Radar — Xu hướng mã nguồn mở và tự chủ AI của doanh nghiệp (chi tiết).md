@@ -16,7 +16,7 @@ updated: '2026-07-16'
 
 ## Tổng hợp đầy đủ
 
-- Trong chương trình podcast Equity của TechCrunch, CEO Hugging Face Clem Delangue giải thích lộ trình phổ biến của các doanh nghiệp: ban đầu họ thử nghiệm dịch vụ bằng các API của các mô hình đóng hàng đầu (frontier APIs), nhưng khi triển khai thực tế ở quy mô lớn, chi phí đắt đỏ buộc họ phải chuyển sang tối ưu hóa các mô hình mã nguồn mở. Cuộc chiến giữa mã nguồn mở và mã nguồn đóng càng trở nên nóng hơn sau sự kiện [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]] tạm dừng phát hành mô hình Fable. Việc tự chủ công nghệ thông qua mã nguồn mở giúp doanh nghiệp tránh bị phụ thuộc vào một vài nhà cung cấp lớn và tối ưu hóa chi phí vận hành dài hạn.
+- Trong chương trình podcast Equity của TechCrunch, CEO [[Hugging Face]] Clem Delangue giải thích lộ trình phổ biến của các doanh nghiệp: ban đầu họ thử nghiệm dịch vụ bằng các API của các mô hình đóng hàng đầu (frontier APIs), nhưng khi triển khai thực tế ở quy mô lớn, chi phí đắt đỏ buộc họ phải chuyển sang tối ưu hóa các mô hình mã nguồn mở. Cuộc chiến giữa mã nguồn mở và mã nguồn đóng càng trở nên nóng hơn sau sự kiện [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]] tạm dừng phát hành mô hình Fable. Việc tự chủ công nghệ thông qua mã nguồn mở giúp doanh nghiệp tránh bị phụ thuộc vào một vài nhà cung cấp lớn và tối ưu hóa chi phí vận hành dài hạn.
 
 ---
 

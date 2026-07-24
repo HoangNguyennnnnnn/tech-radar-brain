@@ -16,7 +16,7 @@ updated: 2026-07-13
 
 ## Tổng hợp đầy đủ
 
-Lĩnh vực thị giác máy tính chứng kiến nhiều đột phá trong việc xử lý không gian 3D, kết hợp đa phương thức và cải thiện khả năng tổng quát hóa của mô hình.
+Lĩnh vực [[Thị giác Máy tính]] chứng kiến nhiều đột phá trong việc xử lý không gian 3D, kết hợp đa phương thức và cải thiện khả năng tổng quát hóa của mô hình.
 
 Mô hình Evita giải quyết thách thức đồng bộ hóa giữa lưới cường độ dày đặc của khung hình RGB và các xung động học thưa thớt của luồng sự kiện (event streams) bằng cách nhúng các mô-đun đồng học (co-learning) trực tiếp vào từng lớp mã hóa, giúp cải thiện khả năng nhận thức trong môi trường ánh sáng yếu hoặc bị suy giảm chất lượng.
 

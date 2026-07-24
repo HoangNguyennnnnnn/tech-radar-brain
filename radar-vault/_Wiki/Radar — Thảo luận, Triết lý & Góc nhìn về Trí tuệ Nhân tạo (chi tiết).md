@@ -17,10 +17,10 @@ updated: 2026-07-23
 ## Tổng hợp đầy đủ
 
 - **[[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo|Pelicanmaxxing]] (56)**: Bài viết phân tích bài test không chính thức nổi tiếng của Simon Willison ("Tạo SVG chim bồ nông đi xe đạp") để kiểm tra xem các phòng thí nghiệm AI có đang cố tình tối ưu hóa mô hình cho bài test này hay không. Tác giả đã tạo ra 1.008 SVG trên 7 mô hình hàng đầu với 48 biến thể prompt (kết hợp 8 loài động vật và 6 loại phương tiện) để đánh giá tính khách quan của mô hình.
-- **AI Dev Schism (58)**: Bài viết "On Making" của một lập trình viên thế hệ Gen-X chia sẻ về sự mất mát cảm giác thỏa mãn khi tự tay tạo ra sản phẩm (craftsmanship) do sự can thiệp quá sâu của AI, đồng thời phân tích sự dịch chuyển từ giải quyết vấn đề mức thấp (low-level) sang mức cao (high-level).
+- **[[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo|AI Dev Schism]] (58)**: Bài viết "On Making" của một lập trình viên thế hệ Gen-X chia sẻ về sự mất mát cảm giác thỏa mãn khi tự tay tạo ra sản phẩm (craftsmanship) do sự can thiệp quá sâu của AI, đồng thời phân tích sự dịch chuyển từ giải quyết vấn đề mức thấp (low-level) sang mức cao (high-level).
 - **Take-Home Interview Project Scam (53)**: Bài viết cảnh báo về một hoạt động lừa đảo tuyển dụng tinh vi nhắm vào các lập trình viên Python thông qua các bài tập về nhà (take-home assignment) được gửi qua Google Drive, hứa hẹn mức lương hấp dẫn ($10,000-$15,000/tháng) nhưng thực chất ẩn chứa các rủi ro bảo mật.
 - **Terence Tao & ChatGPT (54)**: Tài liệu ghi lại cuộc trò chuyện chuyên sâu giữa nhà toán học nổi tiếng Terence Tao và ChatGPT về việc tìm kiếm phản ví dụ cho Giả thuyết Jacobian (Jacobian Conjecture), thể hiện cách các nhà khoa học hàng đầu sử dụng AI làm công cụ thảo luận học thuật.
-- **Sách AI Agent của Li Bojie (39)**: Cuốn sách "Deep Understanding of AI Agents: Design Principles and Engineering Practices" được mở nguồn hoàn toàn (gồm cả bản dịch tiếng Việt). Sách gồm 10 chương xoay quanh công thức cốt lõi: Agent = LLM + Context + Tools, đi kèm 92 dự án thực nghiệm thực tế.
+- **Sách [[AI Agent]] của Li Bojie (39)**: Cuốn sách "Deep Understanding of AI Agents: Design Principles and Engineering Practices" được mở nguồn hoàn toàn (gồm cả bản dịch tiếng Việt). Sách gồm 10 chương xoay quanh công thức cốt lõi: Agent = LLM + Context + Tools, đi kèm 92 dự án thực nghiệm thực tế.
 
 ---
 

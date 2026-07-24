@@ -21,7 +21,7 @@ updated: '2026-07-19'
 
 ## Điểm chính
 
-- Honda Prologue chính thức bị khai tử tại Mỹ, loại bỏ mẫu xe thuần điện cuối cùng khỏi danh mục sản phẩm của hãng tại thị trường này.
+- [[Radar — Xe tự hành và Công nghệ Giao thông thông minh|Honda Prologue]] chính thức bị khai tử tại Mỹ, loại bỏ mẫu xe thuần điện cuối cùng khỏi danh mục sản phẩm của hãng tại thị trường này.
 - Doanh số xe điện (EV) tại Mỹ sụt giảm mạnh sau khi chương trình tín dụng thuế liên bang trị giá $7,500 kết thúc vào mùa thu năm 2025.
 - Trong Q2/2026, doanh số EV tại Mỹ đạt 247,226 xe, chiếm khoảng 5.8% tổng thị phần, giảm 20.5% so với cùng kỳ năm 2025.
 - Xu hướng rút lui của các hãng xe điện tại Mỹ diễn ra trong bối cảnh trái ngược hoàn toàn với sự tăng trưởng mạnh mẽ ở phần còn lại của thế giới.

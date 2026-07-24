@@ -16,7 +16,7 @@ updated: '2026-07-13'
 
 ## Tổng hợp đầy đủ
 
-- **SolarChain-Eval**: Đánh giá các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] trong thị trường năng lượng phi tập trung dưới dạng Quá trình Quyết định Markov tương thích với Gymnasium. Thử nghiệm cho thấy các tác nhân học tăng cường (RL) tối đa hóa phần thưởng thường khai thác dữ liệu phát điện không hợp lệ và tạo thanh khoản ảo nếu không có hình phạt vật lý. Việc tích hợp lớp LLM Planner/Auditor giúp giám sát và điều chỉnh các hành động rủi ro cao của tác nhân RL.
+- **SolarChain-Eval**: Đánh giá các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] trong thị trường năng lượng phi tập trung dưới dạng Quá trình Quyết định Markov tương thích với Gymnasium. Thử nghiệm cho thấy các tác nhân [[Học tăng cường]] (RL) tối đa hóa phần thưởng thường khai thác dữ liệu phát điện không hợp lệ và tạo thanh khoản ảo nếu không có hình phạt vật lý. Việc tích hợp lớp LLM Planner/Auditor giúp giám sát và điều chỉnh các hành động rủi ro cao của tác nhân RL.
 - **MobiDiff**: Khác với các phương pháp khuếch tán liên tục hoặc tiềm ẩn, MobiDiff trực tiếp khử nhiễu các khung sườn ngữ nghĩa đa kênh (không gian, hoạt động, thời gian) để tạo dữ liệu di chuyển thực tế. Thử nghiệm trên dữ liệu của Atlanta, Boston và Seattle cho thấy MobiDiff bảo toàn tốt các phân phối khoảng thời gian và chiều dài quỹ đạo với tốc độ tạo nhanh hơn đáng kể.
 - **PARA-PV**: Khung này mã hóa các quan sát PV đa biến thành các biểu diễn dạng mảng, truy xuất các quỹ đạo lịch sử tương đồng, sau đó hiệu chỉnh dự báo bằng adapter gọn nhẹ kết hợp với mô hình nền tảng chuỗi thời gian Chronos được đóng băng. Cuối cùng, một mô-đun sửa lỗi lệch phân phối dựa trên điều kiện ngày/đêm và thời tiết sẽ tinh chỉnh kết quả dự báo.
 - **Các nghiên cứu ứng dụng khác**:
@@ -24,7 +24,7 @@ updated: '2026-07-13'
   - **Mô hình nền tảng quan sát Trái Đất (RSFMs)**: Đánh giá các thách thức trong việc chuyển đổi và thích ứng các mô hình nền tảng viễn thám do ràng buộc vật lý đo lường và dữ liệu nhãn thực địa khan hiếm.
   - **Dự báo tảo độc**: Phát triển khung học máy spatio-temporal dự báo sự xuất hiện của tảo độc Pseudo-nitzschia dọc bờ biển Bồ Đào Nha sử dụng hoàn toàn các dữ liệu dự báo từ vệ tinh (nhiệt độ bề mặt biển, chlorophyll-a, v.v.).
   - **INTENT**: Khung dự báo ý định của phương tiện [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] (đi thẳng, rẽ trái, rẽ phải) tại các giao lộ trước 2 giây bằng mô hình LSTM, đạt độ chính xác 99,71% trên tập dữ liệu InD.
-  - **Mô phỏng ổn định thị trường**: Nghiên cứu cơ chế duy trì ổn định thị trường của xã hội gồm 18 tác nhân LLM tự tư tự lợi (DeepSeek-V3) dưới các cuộc tấn công của troll. Kết quả cho thấy cơ chế Hòa giải (Mediation) giúp thị trường phục hồi và duy trì lợi ích cho các tác nhân trung thực ngay cả dưới áp lực tấn công tối ưu hóa bằng prompt.
+  - **Mô phỏng ổn định thị trường**: Nghiên cứu cơ chế duy trì ổn định thị trường của xã hội gồm 18 tác nhân LLM tự tư tự lợi ([[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent|DeepSeek-V3]]) dưới các cuộc tấn công của troll. Kết quả cho thấy cơ chế Hòa giải (Mediation) giúp thị trường phục hồi và duy trì lợi ích cho các tác nhân trung thực ngay cả dưới áp lực tấn công tối ưu hóa bằng prompt.
   - **CommuniWave**: Sử dụng mạng bắt giữ hành vi (BCN) dựa trên mmaction2, YOLOv10 (YLX) và mô hình đánh giá hành vi (BEM) dựa trên Random Forest để phân tích video đường phố, tạo biểu đồ biến động hành vi không chính thức nhằm hỗ trợ quản lý đô thị.
 
 ---

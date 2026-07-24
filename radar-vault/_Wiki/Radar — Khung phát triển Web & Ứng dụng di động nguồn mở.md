@@ -23,7 +23,7 @@ updated: '2026-07-24'
 
 - `Dioxus` cung cấp khung phát triển ứng dụng đa nền tảng (web, desktop, mobile) bằng Rust với tính năng hot-reloading tức thì.
 - `Topcoat` là một khung phát triển full-stack mô-đun mới cho Rust, ưu tiên sự đơn giản và khả năng phản hồi của client mà không cần boilerplate.
-- Meta giới thiệu `Astryx`, một hệ thống thiết kế (design system) nguồn mở xây dựng trên React và StyleX, được tối ưu hóa cho cả con người và AI agent.
+- Meta giới thiệu `Astryx`, một hệ thống thiết kế (design system) nguồn mở xây dựng trên React và StyleX, được tối ưu hóa cho cả con người và [[AI Agent]].
 - `FastAPI` cập nhật mẫu dự án full-stack hiện đại kết hợp React, SQLModel, PostgreSQL và Docker.
 - `Expo` tiếp tục là nền tảng nguồn mở hàng đầu để phát triển ứng dụng di động universal chạy trên Android, iOS và Web bằng React.
 

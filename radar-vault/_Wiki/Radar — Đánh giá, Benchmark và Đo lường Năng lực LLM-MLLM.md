@@ -27,7 +27,7 @@ updated: '2026-07-20'
 - Nghiên cứu cảnh báo Thuyết Ứng đáp Câu hỏi (IRT) truyền thống có thể đưa ra kết quả xếp hạng sai lệch khi áp dụng cho các bộ dữ liệu đánh giá AI quy mô lớn.
 - Nghiên cứu "Nghịch lý Đơn giản" (Simplicity Paradox) phát hiện ra rằng các kỹ thuật prompt cơ bản thường hoạt động tốt hơn hoặc tương đương các phương pháp lập luận phức tạp.
 - Khung đánh giá "Just Keep Prompting" (JKP) chỉ ra các mô hình hàng đầu như GPT-4o, Gemini 2.5 Pro và Qwen3-VL-30B dễ bị mất ổn định nhận thức khi bị người dùng hỏi dồn dập.
-- Các bộ benchmark chuyên dụng mới được công bố bao gồm CFM-Bench (cho mô hình sóng vô tuyến), MedFailBench (cho an toàn y tế) và Kaleidoscope (cho ứng dụng thực tế).
+- Các bộ benchmark chuyên dụng mới được công bố bao gồm CFM-Bench (cho mô hình sóng vô tuyến), [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|MedFailBench]] (cho an toàn y tế) và Kaleidoscope (cho ứng dụng thực tế).
 - Đánh giá khả năng đọc hiểu trực quan hóa khoa học (SciVis) cho thấy Gemini là mô hình mạnh nhất, vượt qua mức trung bình của con người, trong khi các mô hình mã nguồn mở vẫn tụt hậu.
 
 ## Chi tiết

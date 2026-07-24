@@ -22,7 +22,7 @@ updated: '2026-07-24'
 
 ## Điểm chính
 
-- NVIDIA phát triển `Model-Optimizer` (ModelOpt) giúp nén và tối ưu hóa các mô hình học sâu cho các khung triển khai như [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|TensorRT]]-LLM và vLLM.
+- [[NVIDIA]] phát triển `Model-Optimizer` (ModelOpt) giúp nén và tối ưu hóa các mô hình học sâu cho các khung triển khai như [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|TensorRT]]-LLM và vLLM.
 - Hệ thống `Echo` đạt hiệu năng tương đương mô hình Fable nhưng với chi phí chỉ bằng 1/3 nhờ cơ chế phân bổ tính toán và kết hợp thông minh các mô hình mã nguồn mở (GLM-5.2, Kimi K2.7).
 - `OmniRoute` là cổng AI (AI gateway) miễn phí hỗ trợ hơn 268 nhà cung cấp và 500 mô hình, tích hợp nén token RTK+Caveman giúp tiết kiệm 15-95% token.
 - `Outlines` đảm bảo đầu ra có cấu trúc (JSON, XML, v.v.) trực tiếp từ LLM trong quá trình tạo mà không cần phân tích cú pháp sau đó.

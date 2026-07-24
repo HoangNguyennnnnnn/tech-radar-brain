@@ -25,8 +25,8 @@ updated: '2026-07-20'
 
 - Netflix chi 587 triệu USD tiền mặt để mua lại InterPositive, startup công nghệ AI hậu kỳ do diễn viên kiêm đạo diễn Ben Affleck đồng sáng lập.
 - Đạo diễn Christopher Nolan ví AI như một "con ngựa thành Troy bằng thủy tinh" và hoan nghênh sự hoài nghi cực độ của giới trẻ đối với các video "rác AI" (AI slop).
-- Nghiên cứu về provotype ArtSplit chỉ ra rằng việc định lượng cơ học đóng góp của AI và con người không tương thích với quan niệm của nghệ sĩ về quyền sở hữu nghệ thuật.
-- Mô hình ITGPT dựa trên kiến trúc Transformer được đề xuất để tự động hóa việc tạo biểu đồ vũ đạo (charts) cho các trò chơi nhịp điệu nổi tiếng như DDR và ITG.
+- Nghiên cứu về provotype [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI|ArtSplit]] chỉ ra rằng việc định lượng cơ học đóng góp của AI và con người không tương thích với quan niệm của nghệ sĩ về quyền sở hữu nghệ thuật.
+- Mô hình [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống|ITGPT]] dựa trên [[Kiến trúc Transformer]] được đề xuất để tự động hóa việc tạo biểu đồ vũ đạo (charts) cho các trò chơi nhịp điệu nổi tiếng như DDR và ITG.
 
 ## Chi tiết
 

@@ -26,7 +26,7 @@ updated: '2026-07-20'
 
 ## Điểm chính
 
-- Mô hình scVision chuyển đổi transcriptome của tế bào đơn thành hình ảnh liên tục, mở ra phương pháp phân tích sinh học tế bào bằng thị giác máy tính.
+- Mô hình scVision chuyển đổi transcriptome của tế bào đơn thành hình ảnh liên tục, mở ra phương pháp phân tích sinh học tế bào bằng [[Thị giác Máy tính]].
 - Sử dụng Stable Diffusion 2.1 tạo ảnh CT ngực COVID-19 tổng hợp giúp giảm thiểu và phát hiện định kiến chủng tộc trong các bộ phân loại bệnh.
 - DynaBase rút gọn mô hình DynaMix phức tạp xuống dạng 2 tham số cực kỳ đơn giản nhưng vẫn tái cấu trúc chính xác các hệ động lực hỗn loạn.
 - Thuật toán LLPR giúp các mô hình trường lực học máy (MLFF) đạt độ chính xác tối đa với số lượng nhãn dữ liệu cực kỳ ít.

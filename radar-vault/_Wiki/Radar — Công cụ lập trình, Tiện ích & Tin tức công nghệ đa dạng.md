@@ -20,7 +20,7 @@ updated: '2026-07-23'
 - Nền tảng bản tin Beehiiv ra mắt tính năng thảo luận nhóm "Community" và trợ lý AI Copilot cho người sáng tạo nội dung.
 - Microsoft mở mã nguồn ứng dụng chat cổ điển Microsoft Comic Chat (ra mắt năm 1996) trên GitHub.
 - Tiện ích miễn phí "Neverclick" giúp người dùng điều khiển Windows hoàn toàn bằng phím tắt mà không cần chuột.
-- DoorDash thử nghiệm công cụ dòng lệnh DoorDash CLI (`dd-cli`) cho phép lập trình viên đặt đồ ăn thông qua AI agent.
+- DoorDash thử nghiệm công cụ dòng lệnh DoorDash CLI (`dd-cli`) cho phép lập trình viên đặt đồ ăn thông qua [[AI Agent]].
 - OpenAI bán bóng rổ cao su mang thương hiệu ChatGPT với giá 70 USD phục vụ chiến dịch quảng bá ngoài trời.
 - NASA cập nhật tiến độ sứ mệnh Artemis III, xác nhận cần tới 3 tên lửa từ SpaceX và Blue Origin để hoàn thành nhiệm vụ hạ cánh xuống Mặt Trăng.
 

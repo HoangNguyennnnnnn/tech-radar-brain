@@ -16,7 +16,7 @@ updated: '2026-07-24'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình|jcode]] (52)**: Khung điều phối AI Agent thế hệ mới, tối ưu hóa RAM vượt trội. Khi tắt local embedding, jcode chỉ tiêu thụ 27.8 MB RAM (so với 386.6 MB của Claude Code và 144.4 MB của Pi), giúp tối ưu hóa tối đa cho các quy trình làm việc đa phiên (multi-session).
+- **[[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình|jcode]] (52)**: Khung điều phối [[AI Agent]] thế hệ mới, tối ưu hóa RAM vượt trội. Khi tắt local embedding, jcode chỉ tiêu thụ 27.8 MB RAM (so với 386.6 MB của Claude Code và 144.4 MB của Pi), giúp tối ưu hóa tối đa cho các quy trình làm việc đa phiên (multi-session).
 - **Orca (13)**: Môi trường phát triển AI (ADE) cho phép chạy song song nhiều agent (Codex, ClaudeCode, OpenCode, Pi) trên các nhánh git (worktree) riêng biệt để so sánh kết quả. Orca hỗ trợ điều khiển qua ứng dụng di động (iOS/Android), chia nhỏ terminal WebGL và chế độ thiết kế (Design Mode) để gửi trực tiếp HTML/CSS/ảnh chụp màn hình vào prompt của agent.
 - **rtk (11)**: CLI proxy viết bằng Rust giúp nén và lọc đầu ra của lệnh dev trước khi gửi tới LLM, tiết kiệm 60-90% token (ví dụ: giảm 80% token cho lệnh `ls/tree` và `git status`, giảm 90% cho `cargo test/npm test`).
 - **code-review-graph (6)**: Xây dựng bản đồ cấu trúc code cục bộ bằng Tree-sitter, cung cấp ngữ cảnh chính xác cho AI qua giao thức MCP để giảm lượng token tiêu thụ khi review và thực hiện workflow trên các kho mã nguồn lớn.

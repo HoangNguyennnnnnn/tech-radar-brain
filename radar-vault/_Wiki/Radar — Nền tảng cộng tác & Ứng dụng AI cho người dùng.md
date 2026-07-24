@@ -22,9 +22,9 @@ updated: '2026-07-22'
 
 ## Điểm chính
 
-- Jack Dorsey (Block) ra mắt Buzz, nền tảng chat nhóm mã nguồn mở, phi tập trung cho phép con người và AI Agent làm việc chung.
+- Jack Dorsey (Block) ra mắt Buzz, nền tảng chat nhóm mã nguồn mở, phi tập trung cho phép con người và [[AI Agent]] làm việc chung.
 - Meta thử nghiệm StoryKit, ứng dụng AI tự động sáng tạo truyện kể trước khi đi ngủ cho trẻ em dựa trên ảnh chụp đồ chơi.
-- Xu hướng "ứng dụng giải trí vạn năng" (Universal Entertainment App) trỗi dậy khi Netflix, Spotify dùng AI tích hợp đa định dạng để giữ chân người dùng.
+- Xu hướng "ứng dụng giải trí vạn năng" (Universal Entertainment App) trỗi dậy khi [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí|Netflix]], Spotify dùng AI tích hợp đa định dạng để giữ chân người dùng.
 - Apple hợp tác với Klarna ra mắt chương trình trả góp "Apple Upgrade" để đối phó với việc tăng giá phần cứng do khủng hoảng thiếu chip nhớ ("RAMageddon") bởi cơn sốt AI.
 
 ## Chi tiết

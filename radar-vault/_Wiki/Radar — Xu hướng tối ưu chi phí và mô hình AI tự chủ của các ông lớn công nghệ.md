@@ -20,7 +20,7 @@ updated: '2026-07-15'
 - SpaceXAI ra mắt Grok 4.5, tập trung vào lập trình, tác vụ agentic và công việc văn phòng (đạt vị trí số 1 trên Harvey's Legal Agent Benchmark).
 - OpenAI phát hành mô hình giọng nói GPT-Live-1 và GPT-Live-1 mini hỗ trợ hội thoại song công (full-duplex), cho phép ngắt lời tự nhiên.
 - Chi phí token phân hóa mạnh mẽ: giá các mô hình tương đương GPT-4 giảm 55 lần kể từ năm 2022 (xuống còn $0.40/triệu token), trong khi các mô hình tiên phong mới (GPT-5.5, Gemini Flash 3.5) lại tăng giá.
-- Sự xuất hiện của DeepSeek R1 với mức giá cực rẻ ($0.55 input / $2.19 output) định hình lại toàn bộ mặt bằng giá thị trường.
+- Sự xuất hiện của [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ|DeepSeek R1]] với mức giá cực rẻ ($0.55 input / $2.19 output) định hình lại toàn bộ mặt bằng giá thị trường.
 
 ## Chi tiết
 

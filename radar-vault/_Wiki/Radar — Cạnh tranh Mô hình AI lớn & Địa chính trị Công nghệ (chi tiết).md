@@ -18,7 +18,7 @@ updated: '2026-07-22'
 ## Tổng hợp đầy đủ
 
 - **Sự trỗi dậy của [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ|Kimi K3]]**: Moonshot AI công bố Kimi K3, dù vẫn đi sau Claude Fable 5 và [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ|GPT-5.6 Sol]] nhưng đã vượt qua nhiều mô hình thử nghiệm khác, đạt hiệu suất cấp biên giới (frontier-level). Đánh giá độc lập từ Arena.ai và Vals AI xác nhận năng lực cạnh tranh của Kimi. Sự kiện này trùng với bài phát biểu của Chủ tịch [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ|Tập Cận Bình]] tại Hội nghị AI Thế giới ở Thượng Hải, làm dấy lên lo ngại về vị thế công nghệ của Mỹ.
-- **Phản ứng của thị trường và chính trị**: Phố Wall phản ứng tiêu cực khi chỉ số Nasdaq giảm khoảng 1% vào thứ Sáu do nhà đầu tư bán tháo cổ phiếu chip (như Nvidia). Cựu Giám đốc AI của chính quyền Trump, David Sacks, chỉ trích Mỹ đang tự trói chân mình bằng các tranh cãi chính trị trong khi Trung Quốc tiến nhanh. Bối cảnh này diễn ra sau cuộc chiến thuế quan của Trump và các lo ngại an ninh quốc gia liên quan đến Anthropic.
+- **Phản ứng của thị trường và chính trị**: Phố Wall phản ứng tiêu cực khi chỉ số Nasdaq giảm khoảng 1% vào thứ Sáu do nhà đầu tư bán tháo cổ phiếu chip (như [[NVIDIA]]). Cựu Giám đốc AI của chính quyền Trump, [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ|David Sacks]], chỉ trích Mỹ đang tự trói chân mình bằng các tranh cãi chính trị trong khi Trung Quốc tiến nhanh. Bối cảnh này diễn ra sau cuộc chiến thuế quan của Trump và các lo ngại an ninh quốc gia liên quan đến Anthropic.
 - **Đột phá toán học của GPT-5.6**: GPT-5.6 Sol đã sử dụng một prompt để thu hẹp khoảng cách 30 năm trong lĩnh vực tối ưu hóa lồi, dựa trên công bố chứng minh CDC của OpenAI.
 - **Claude Fable 5 đối đầu GPT-5.6 Sol**: Trong thử nghiệm với bài toán tối ưu hóa NP-hard (bài toán thiết kế mạng cáp sợi quang KIRO từ năm 2018), Claude Fable 5 tỏ ra cực kỳ xuất sắc, tạo ra giải pháp tốt nhất và có tính nhất quán cao. Chế độ `/goal` của các mô hình này không phải là chiếc đũa thần "try harder" mà thay đổi vòng lặp kiểm soát và đường dẫn tìm kiếm, đôi khi mang lại kết quả tốt hơn nhưng đôi khi lại khiến ý tưởng tồi tệ có thêm thời gian phát triển.
 
@@ -35,7 +35,7 @@ updated: '2026-07-22'
 
 ---
 
-> 🔗 Gộp từ chủ đề gần-trùng «Radar — Địa chính trị, Quản trị và An toàn AI Toàn cầu» (dedupe  (chi tiết))
+> 🔗 Gộp từ chủ đề gần-trùng «Radar — Địa chính trị, Quản trị và [[An toàn AI]] Toàn cầu» (dedupe  (chi tiết))
 
 # Địa chính trị, Quản trị và An toàn AI Toàn cầu — Chi tiết
 

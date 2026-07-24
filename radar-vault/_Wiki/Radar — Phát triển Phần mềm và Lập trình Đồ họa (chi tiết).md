@@ -17,7 +17,7 @@ updated: '2026-07-06'
 ## Tổng hợp đầy đủ
 
 - **Nhật ký phát triển ZCode:** Tài liệu ghi lại quá trình xây dựng dự án Gomoku AI (Five-in-a-Row) từ một thư mục trống. Lập trình viên đã thiết kế cấu trúc trò chơi, giao diện người dùng trên trình duyệt, xử lý lượt chơi, phát hiện điều kiện thắng (5 quân liên tiếp) và tích hợp một thuật toán AI heuristic để đưa ra các nước đi chiến thuật đối đầu với người chơi.
-- **Lộ trình lập trình đồ họa:** Tác giả chia sẻ các kiến thức cốt lõi cần thiết để được tuyển dụng trong ngành lập trình đồ họa. Công việc này được mô tả như sự kết hợp của hai vai trò riêng biệt:
+- **Lộ trình [[Radar — Phát triển Phần mềm và Lập trình Đồ họa|lập trình đồ họa]]:** Tác giả chia sẻ các kiến thức cốt lõi cần thiết để được tuyển dụng trong ngành lập trình đồ họa. Công việc này được mô tả như sự kết hợp của hai vai trò riêng biệt:
   - **Phía CPU:** Học các API đồ họa hiện đại "tường minh" như DirectX12, Vulkan, Metal và lập trình engine để hỗ trợ tải tài nguyên.
   - **Phía GPU:** Học toán học về chiếu sáng và đổ bóng hiện đại, các kỹ thuật kết xuất (shadows, ambient occlusion, post-processing) và hiểu rõ cơ chế vận hành phần cứng GPU để tối ưu hóa hiệu năng thời gian thực.
   - Tác giả khuyên người học không nên cố gắng học cả hai phía cùng một lúc mà nên bắt đầu bằng các công cụ đơn giản hơn (như OpenGL, DirectX11 hoặc các engine có sẵn) để tập trung vào một phía trước. Đồng thời, tác giả nhận định công nghệ ML vẫn có vị trí trong hộp công cụ khoa học máy tính (như các kỹ thuật tối ưu hóa và khớp dữ liệu) nhưng làn sóng thổi phồng (hype) hiện tại sẽ sớm hạ nhiệt.

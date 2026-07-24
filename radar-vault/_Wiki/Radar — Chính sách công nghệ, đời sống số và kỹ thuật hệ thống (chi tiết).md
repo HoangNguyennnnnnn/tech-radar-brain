@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-14
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-14
 ---
 
 # Chính sách công nghệ, đời sống số và kỹ thuật hệ thống — Chi tiết
@@ -13,7 +17,7 @@ source_count: 15
 ## Tổng hợp đầy đủ
 
 - **Phản ứng với kính AI (Bài 1)**: Tại lễ hội Mad Cool ở Madrid, ca sĩ Lorde đã công khai chỉ trích kính thông minh Ray-Ban x Meta (vốn được quảng bá bởi các ngôi sao như Kylie Jenner và Jennie). Lorde bày tỏ sự lo ngại khi người dùng không thể phân biệt được ai đó đang đeo kính râm thông thường hay thiết bị ghi hình AI, gọi công nghệ này là một "cơn ác mộng quyền riêng tư".
-- **Tranh đấu bảo vệ VPN tại Anh (Bài 35)**: Liên minh các tổ chức bảo mật đã gửi thư ngỏ tới các bộ trưởng Anh, cảnh báo rằng việc áp đặt xác minh độ tuổi đối với VPN sẽ làm suy yếu an ninh mạng của hàng triệu người dùng (bao gồm nhà báo, doanh nghiệp, nạn nhân bị lạm dụng) mà không giúp bảo vệ trẻ em hiệu quả hơn.
+- **Tranh đấu bảo vệ [[Radar — Pháp lý & Bản quyền số|VPN]] tại Anh (Bài 35)**: Liên minh các tổ chức bảo mật đã gửi thư ngỏ tới các bộ trưởng Anh, cảnh báo rằng việc áp đặt xác minh độ tuổi đối với VPN sẽ làm suy yếu an ninh mạng của hàng triệu người dùng (bao gồm nhà báo, doanh nghiệp, nạn nhân bị lạm dụng) mà không giúp bảo vệ trẻ em hiệu quả hơn.
 - **Nghiên cứu tác động của mạng xã hội (Bài 41)**: Thử nghiệm theo dõi 300 gia đình tại Anh áp dụng 3 phương án: xóa hoàn toàn ứng dụng mạng xã hội, chặn truy cập từ 9 giờ tối đến 7 giờ sáng, hoặc giới hạn 15 phút/ngày. Kết quả cho thấy việc xóa hoàn toàn mang lại hiệu quả cao nhất về giấc ngủ và tương tác gia đình, trong khi giới hạn 15 phút hoàn toàn thất bại do trẻ tìm cách đối phó hoặc chuyển sang thiết bị khác.
 - **Các dự án kỹ thuật độc lập**:
     - *Linux trên Sega 32X (Bài 32)*: Kỹ sư Tây Ban Nha "cakehonolulu" đã chạy thành công hệ điều hành Linux trên phần cứng chơi game từ thập niên 1990 của Sega, vượt qua giới hạn bộ nhớ cực kỳ nhỏ hẹp của CPU Hitachi SH-2.

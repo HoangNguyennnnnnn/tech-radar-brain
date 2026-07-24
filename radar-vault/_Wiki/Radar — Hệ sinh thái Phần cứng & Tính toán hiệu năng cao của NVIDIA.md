@@ -21,7 +21,7 @@ updated: '2026-07-24'
 
 ## Điểm chính
 
-- NVIDIA ra mắt CPU `Vera` giúp tăng tốc hiệu năng xử lý của CPU giữa các bước suy luận của AI Agent trong các nhà máy AI.
+- [[NVIDIA]] ra mắt CPU `Vera` giúp tăng tốc hiệu năng xử lý của CPU giữa các bước suy luận của [[AI Agent]] trong các nhà máy AI.
 - Khung phát triển `NVIDIA Isaac GR00T` hỗ trợ xây dựng các chính sách cho robot dạng người (humanoid robot) từ đầu đến cuối (end-to-end).
 - Công cụ truy vấn SQL phân tán `Presto` được tăng tốc bằng GPU trên hệ thống NVIDIA GB200 NVL72 mang lại độ trễ cực thấp cho các tác vụ phân tích.
 - Sử dụng `NVIDIA NVSHMEM` giúp loại bỏ CPU khỏi đường truyền thông tin quan trọng trong mô phỏng động lực học phân tử quy mô lớn (GROMACS).

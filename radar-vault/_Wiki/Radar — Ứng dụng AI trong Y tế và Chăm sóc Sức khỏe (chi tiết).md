@@ -38,7 +38,7 @@ updated: '2026-07-18'
     *   Hệ thống **ShishuRaksha AI** tại Bangladesh (nơi chỉ có 6 bác sĩ tâm thần nhi khoa trên toàn quốc) hỗ trợ sàng lọc sớm chấn thương tâm lý ở trẻ em bị lạm dụng. Hệ thống kết hợp bốn nguồn dữ liệu: bảng câu hỏi chuẩn hóa, văn bản tự sự bằng tiếng Bengal, đặc trưng tranh vẽ House-Tree-Person (HTP) và biểu cảm khuôn mặt. Do các rào cản đạo đức trong việc thu thập dữ liệu thực tế, mô hình được đánh giá trên bộ dữ liệu tổng hợp mô phỏng nhiễu gồm 500 ca, đạt chỉ số AUC là 0.874, vượt trội so với mức 0.756 của phương pháp chỉ dùng bảng hỏi truyền thống.
 
 *   **Dự đoán và theo dõi bệnh lý chuyên sâu:**
-    *   Các mô hình học máy giải thích được (**SVR, Elastic Net, Random Forest, XGBoost**) đã được huấn luyện thành công trên dữ liệu của 28 người tham gia để dự đoán mức độ nghiêm trọng của bệnh Parkinson (thang MDS-UPDRS Part III) từ các đặc trưng hình ảnh QSM MRI và fMRI, đạt tỷ lệ dự đoán chính xác trong phạm vi sai số +/-5 điểm lên tới 75%.
+    *   Các mô hình học máy giải thích được (**SVR, Elastic Net, Random Forest, [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI|XGBoost]]**) đã được huấn luyện thành công trên dữ liệu của 28 người tham gia để dự đoán mức độ nghiêm trọng của bệnh Parkinson (thang MDS-UPDRS Part III) từ các đặc trưng hình ảnh QSM MRI và fMRI, đạt tỷ lệ dự đoán chính xác trong phạm vi sai số +/-5 điểm lên tới 75%.
     *   **Phát hiện tự kỷ (ASD):** Nghiên cứu trên tập dữ liệu SSBD cho thấy mô hình GRU và LSTM đạt độ chính xác lần lượt 98,75% và 97,5% trong việc phát hiện hành vi tự kích thích ở trẻ tự kỷ khi lấy mẫu ở khoảng cách 15 khung hình.
 
 ## Nguồn (23)

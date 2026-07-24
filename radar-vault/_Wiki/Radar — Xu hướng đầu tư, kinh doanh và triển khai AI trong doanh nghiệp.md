@@ -17,7 +17,7 @@ updated: '2026-07-11'
 
 ## Điểm chính
 
-- Meta thừa nhận tiến độ phát triển AI agent chậm hơn kỳ vọng, dù đã cắt giảm 10% nhân sự (8.000 người) và chuyển 7.000 người sang các nhóm AI.
+- Meta thừa nhận tiến độ phát triển [[AI Agent]] chậm hơn kỳ vọng, dù đã cắt giảm 10% nhân sự (8.000 người) và chuyển 7.000 người sang các nhóm AI.
 - Cơn sốt AI khiến các doanh nghiệp phi công nghệ như chuỗi bánh mì Jersey Mike's đưa thuật ngữ "AI" vào hồ sơ IPO tới 22 lần.
 - Ứng dụng theo dõi truyền hình nổi tiếng TV Time đóng cửa từ ngày 15/7/2026 do chi phí vận hành và định hướng chuyển dịch sang AI của công ty chủ quản Whip Media.
 - Microsoft thành lập Microsoft Frontier Company với cam kết đầu tư 2,5 tỷ USD và 6.000 chuyên gia để thúc đẩy triển khai AI doanh nghiệp.

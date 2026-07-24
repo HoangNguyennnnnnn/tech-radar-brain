@@ -22,7 +22,7 @@ updated: '2026-07-24'
 ## Điểm chính
 
 - NVIDIA GB300 NVL72 lập kỷ lục thế giới về huấn luyện mô hình MoE (DeepSeek-V3 671B) đạt 1.648 TFLOPs mỗi GPU.
-- NVIDIA ra mắt Vera CPU với nhân Olympus tối ưu hóa hiệu năng đơn luồng cho các tác vụ của AI Agent.
+- [[NVIDIA]] ra mắt Vera CPU với nhân Olympus tối ưu hóa hiệu năng đơn luồng cho các tác vụ của [[AI Agent]].
 - Kiến trúc GPU NVIDIA Rubin được thiết kế để cung cấp sức mạnh cho các "nhà máy AI" luôn hoạt động, xử lý quy trình agentic phức tạp.
 
 ## Chi tiết

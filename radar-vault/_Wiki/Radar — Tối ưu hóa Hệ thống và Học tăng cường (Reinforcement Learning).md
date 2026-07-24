@@ -17,7 +17,7 @@ updated: '2026-07-19'
 
 ## Điểm chính
 
-- DigenRL là khung học tăng cường phân rã (disaggregated RL) giúp tăng tốc độ huấn luyện cho các mô hình ngôn ngữ lớn tạo hình ảnh dựa trên khuếch tán.
+- DigenRL là khung [[Học tăng cường]] phân rã (disaggregated RL) giúp tăng tốc độ huấn luyện cho các mô hình ngôn ngữ lớn tạo hình ảnh dựa trên khuếch tán.
 - Khung Agentic-LTPO ứng dụng AI tác nhân để tối ưu hóa cấu hình lớp vật lý trong mạng viễn thông (Cell-free MIMO), cải thiện hiệu suất dài hạn thêm 57,2%.
 - Giới thiệu Causal Reinforcement Learning (Học tăng cường nhân quả) - sự giao thoa giữa suy luận nhân quả và học tăng cường.
 - Thuật toán ASALT giải quyết bài toán chuyển giao chính sách trong học tăng cường đa tác nhân (MARL) khi không khớp số chiều không gian trạng thái.

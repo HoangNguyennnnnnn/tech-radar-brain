@@ -22,12 +22,12 @@ updated: '2026-07-23'
 
 ## Điểm chính
 
-- Giáo trình "AI Engineering from Scratch" cung cấp lộ trình học tập toàn diện gồm 503 bài học giúp tự xây dựng các thuật toán AI từ toán học cơ bản.
-- Kho lưu trữ mã nguồn gốc của máy tính dẫn đường tàu Apollo 11 (AGC) được số hóa và chia sẻ công khai trên GitHub.
+- Giáo trình "[[Radar — Giáo trình & Sách học về AI Agent|AI Engineering from Scratch]]" cung cấp lộ trình học tập toàn diện gồm 503 bài học giúp tự xây dựng các thuật toán AI từ toán học cơ bản.
+- Kho lưu trữ mã nguồn gốc của máy tính dẫn đường tàu [[Radar — Công nghệ Độc đáo và Giáo dục|Apollo 11]] (AGC) được số hóa và chia sẻ công khai trên GitHub.
 - DevOps Exercises tổng hợp hơn 2600 câu hỏi và bài tập thực hành chuẩn bị cho các buổi phỏng vấn DevOps và SRE.
 - HN Hall of Fame giúp người dùng duyệt qua hơn 3100 liên kết huyền thoại và các bài viết kinh điển nhất lịch sử Hacker News.
 - Expo tiếp tục là framework mã nguồn mở hàng đầu để phát triển ứng dụng native đa nền tảng (Android, iOS, Web) bằng React.
-- LikeC4 giới thiệu ngôn ngữ mô hình hóa [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|kiến trúc phần mềm]] dưới dạng mã nguồn (Architecture-as-code) để tự động tạo sơ đồ trực quan.
+- [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|LikeC4]] giới thiệu ngôn ngữ mô hình hóa [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|kiến trúc phần mềm]] dưới dạng mã nguồn (Architecture-as-code) để tự động tạo sơ đồ trực quan.
 
 ## Chi tiết
 

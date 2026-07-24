@@ -23,7 +23,7 @@ updated: '2026-07-24'
 
 - Các công cụ mới giúp tối ưu hóa việc chạy và sử dụng các mô hình ngôn ngữ lớn (LLM) trên phần cứng cục bộ, đặc biệt là Apple Silicon.
 - **RTK** giảm đáng kể lượng token tiêu thụ bằng cách nén và lọc đầu ra lệnh shell trước khi đưa vào LLM.
-- **Rapid-MLX** cung cấp hiệu suất vượt trội cho LLM trên Apple Silicon, nhanh hơn Ollama và hỗ trợ gọi công cụ 100%.
+- **Rapid-MLX** cung cấp hiệu suất vượt trội cho LLM trên Apple Silicon, nhanh hơn [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|Ollama]] và hỗ trợ gọi công cụ 100%.
 - **llmfit** giúp người dùng chọn mô hình LLM phù hợp nhất với cấu hình phần cứng của họ, bao gồm cả tính năng benchmark.
 - **[[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ|OmniRoute]]** là một AI Gateway miễn phí, tổng hợp các gói miễn phí từ nhiều nhà cung cấp và áp dụng nén token để tiết kiệm chi phí.
 

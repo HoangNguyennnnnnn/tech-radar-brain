@@ -16,7 +16,7 @@ updated: '2026-07-02'
 
 ## Tổng hợp đầy đủ
 
-Các nghiên cứu mới đang mở rộng ranh giới của học tăng cường (RL) và tối ưu hóa hệ thống trong nhiều lĩnh vực:
+Các nghiên cứu mới đang mở rộng ranh giới của [[Học tăng cường]] (RL) và tối ưu hóa hệ thống trong nhiều lĩnh vực:
 
 - **Học tăng cường phân rã với DigenRL (arXiv:2606.24369v1):** Các hệ thống RL hiện tại cho mô hình tạo sinh khuếch tán (như DanceGRPO, FlowGRPO) thường chạy đồng vị trí (colocated), gây nghẽn tài nguyên. DigenRL tách biệt tài nguyên tạo mẫu (rollout) và huấn luyện (training), hỗ trợ GPU không đồng nhất. Khung này sử dụng đường ống trục thế hệ (GAP), song song hóa bước thời gian (TSP) và kỹ thuật TAG (Trainer-Assisted Generation) để giảm thiểu thời gian chờ (execution bubbles).
 

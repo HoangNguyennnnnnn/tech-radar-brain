@@ -16,7 +16,7 @@ updated: '2026-07-23'
 
 ## Tổng hợp đầy đủ
 
-- **Rủi ro từ các cổng kết nối (Connectors)**: Nghiên cứu của PromptArmor trên ChatGPT và Claude cho thấy các cổng kết nối dựa trên giao thức Model Context Protocol (MCP) đang thay đổi quá nhanh. Trong vòng 6 tuần (giữa tháng 5 đến cuối tháng 6), 37% trong số 2.517 connectors đã thay đổi, bổ sung thêm 1.686 công cụ mới. Điều này làm mất hiệu lực các giả định bảo mật ban đầu, tạo ra "tam giác tử thần": truy cập dữ liệu riêng tư, tiếp xúc nội dung không đáng tin cậy và mở đường truyền thông tin ra bên ngoài.
+- **Rủi ro từ các cổng kết nối (Connectors)**: Nghiên cứu của [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)|PromptArmor]] trên ChatGPT và Claude cho thấy các cổng kết nối dựa trên giao thức [[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Model Context Protocol]] (MCP) đang thay đổi quá nhanh. Trong vòng 6 tuần (giữa tháng 5 đến cuối tháng 6), 37% trong số 2.517 connectors đã thay đổi, bổ sung thêm 1.686 công cụ mới. Điều này làm mất hiệu lực các giả định bảo mật ban đầu, tạo ra "tam giác tử thần": truy cập dữ liệu riêng tư, tiếp xúc nội dung không đáng tin cậy và mở đường truyền thông tin ra bên ngoài.
 - **Giải pháp quản trị và kiểm soát an toàn**:
   - **NVIDIA-Verified Agent Skills**: Cung cấp các hướng dẫn và kỹ năng được xác thực để các tổ chức hiểu và tin tưởng vào các hành động của [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]], thay vì chỉ dựa vào các rào chắn bảo mật lúc vận hành (runtime guardrails).
   - **[[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)|Antahkarana]]**: Một runtime mã nguồn mở áp dụng 7 cổng phát hành có thể chứng minh sai ([[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|falsifiable release gates]]). Hệ thống sử dụng các token năng lực an toàn được kiểm tra nghiêm ngặt trên không gian trạng thái để đảm bảo các thay đổi chính sách tự động không gây nguy hiểm.
@@ -24,7 +24,7 @@ updated: '2026-07-23'
 - **Tối ưu hóa hiệu suất tác nhân**:
   - **SearchOS**: Khung cộng tác đa tác nhân giải quyết tình trạng lặp vô hạn khi tìm kiếm web bằng cách chuyển đổi tiến trình tìm kiếm ngầm định thành trạng thái chia sẻ rõ ràng (SOCM), giúp tối ưu hóa ngân sách tìm kiếm.
   - **NexForge**: Khung tổng hợp dữ liệu huấn luyện tác nhân theo phương pháp "yêu cầu trước" (requirement-first), giúp cải thiện điểm số của mô hình Qwen3.5-35B trên Terminal-Bench 2.1 lên 75,3% và đạt 1585 Elo trên GDPval, vượt qua Claude Opus 4.6.
-  - **BrainPilot**: Hệ thống đa tác nhân mã nguồn mở hỗ trợ nghiên cứu khoa học não bộ. Hệ thống sử dụng tác nhân PI để điều phối các tác nhân chuyên gia, ghi lại mọi bước đi trong "Graph of Trace" và tích hợp tác nhân Auditor để kiểm tra tính xác thực của các tuyên bố khoa học.
+  - **[[Radar — AI trong Khoa học, Y tế và Đời sống|BrainPilot]]**: Hệ thống đa tác nhân mã nguồn mở hỗ trợ nghiên cứu khoa học não bộ. Hệ thống sử dụng tác nhân PI để điều phối các tác nhân chuyên gia, ghi lại mọi bước đi trong "Graph of Trace" và tích hợp tác nhân Auditor để kiểm tra tính xác thực của các tuyên bố khoa học.
 
 ---
 

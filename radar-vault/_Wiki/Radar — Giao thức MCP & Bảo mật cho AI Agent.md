@@ -21,8 +21,8 @@ updated: '2026-07-24'
 
 ## Điểm chính
 
-- Giao thức Model Context Protocol (MCP) trở thành tiêu chuẩn kết nối dữ liệu giữa AI Agent và các công cụ bên ngoài.
-- [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|OpenShell]] (NVIDIA) cung cấp môi trường thực thi sandbox an toàn cho [[AI Agent]] tự trị bằng chính sách YAML.
+- Giao thức [[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Model Context Protocol]] (MCP) trở thành tiêu chuẩn kết nối dữ liệu giữa [[AI Agent]] và các công cụ bên ngoài.
+- [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|OpenShell]] ([[NVIDIA]]) cung cấp môi trường thực thi sandbox an toàn cho [[AI Agent]] tự trị bằng chính sách YAML.
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|Corsair]] đóng vai trò là lớp tích hợp hợp nhất, kiểm soát quyền truy cập và yêu cầu phê duyệt từ người dùng trước khi Agent thực hiện hành động nhạy cảm.
 - Các công cụ như DBX (quản lý database) và [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới|wigolo]] (tìm kiếm/cào web cục bộ) tích hợp sẵn MCP để Agent dễ dàng truy vấn dữ liệu trực tiếp.
 

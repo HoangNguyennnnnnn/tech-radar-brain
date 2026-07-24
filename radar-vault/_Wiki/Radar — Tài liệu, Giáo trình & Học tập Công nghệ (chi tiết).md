@@ -17,12 +17,12 @@ updated: '2026-07-24'
 ## Tổng hợp đầy đủ
 
 - **[[Radar — Tài liệu, Giáo trình & Học tập Công nghệ|AI Engineering]] from Scratch (7)**: Lộ trình học tập mã nguồn mở gồm 20 giai đoạn, 503 bài học (~320 giờ học) trải dài qua 4 ngôn ngữ lập trình (Python, TypeScript, Rust, Julia). Giáo trình hướng dẫn người học tự tay xây dựng các thuật toán AI từ toán học cơ bản (như Backpropagation, Tokenizer, Attention, Agent loop) trước khi tiếp cận các thư viện như PyTorch.
-- **Apollo-11 Source Code (27)**: Dự án lưu trữ mã nguồn gốc của Máy tính Dẫn đường Apollo 11 (AGC) dành cho Module Chỉ huy (Comanche055) và Module Mặt trăng (Luminary099), được số hóa bởi Virtual AGC và Bảo tàng MIT, cho phép cộng đồng biên dịch và đóng góp sửa lỗi.
+- **[[Radar — Tài liệu, Giáo trình & Học tập Công nghệ|Apollo-11]] Source Code (27)**: Dự án lưu trữ mã nguồn gốc của Máy tính Dẫn đường [[Radar — Công nghệ Độc đáo và Giáo dục|Apollo 11]] (AGC) dành cho Module Chỉ huy (Comanche055) và Module Mặt trăng (Luminary099), được số hóa bởi Virtual AGC và Bảo tàng MIT, cho phép cộng đồng biên dịch và đóng góp sửa lỗi.
 - **DevOps Exercises (25)**: Kho tài liệu khổng lồ chứa 2.624 câu hỏi và bài tập thực hành bao quát nhiều chủ đề công nghệ như Linux, AWS, Kubernetes, Docker, Python, Ansible, Git, CI/CD, và Thiết kế Hệ thống (System Design).
 - **HN Hall of Fame (59)**: Trang web tổng hợp và phân loại các liên kết huyền thoại nhất trên Hacker News, bao gồm 1.169 liên kết trong "Sảnh danh vọng" và 1.994 ứng viên, giúp người đọc dễ dàng tiếp cận các bài luận và công cụ kinh điển (như bài viết "Teach Yourself Programming in Ten Years" hay "Choose Boring Technology").
 - **Expo (28)**: Nền tảng mã nguồn mở phổ biến giúp xây dựng ứng dụng native chạy trên Android, iOS và Web từ một cơ sở mã nguồn React/JavaScript duy nhất, tích hợp sẵn bộ SDK, Router và dịch vụ đám mây EAS.
-- **LikeC4 (24)**: Ngôn ngữ mô hình hóa lấy cảm hứng từ mô hình C4 và Structurizr DSL, cho phép lập trình viên mô tả kiến trúc phần mềm bằng code và tự động tạo ra các sơ đồ kiến trúc trực quan, luôn cập nhật theo mã nguồn thực tế.
-- **Full Stack FastAPI Template (19)**: Bản mẫu dự án full-stack hiện đại sử dụng FastAPI cho backend, React cho frontend, SQLModel, PostgreSQL, Docker, Traefik và tích hợp sẵn quy trình CI/CD qua GitHub Actions.
+- **LikeC4 (24)**: Ngôn ngữ mô hình hóa lấy cảm hứng từ mô hình C4 và Structurizr DSL, cho phép lập trình viên mô tả [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|kiến trúc phần mềm]] bằng code và tự động tạo ra các sơ đồ kiến trúc trực quan, luôn cập nhật theo mã nguồn thực tế.
+- **Full Stack [[Radar — Khung phát triển Web & Ứng dụng di động nguồn mở|FastAPI]] Template (19)**: Bản mẫu dự án full-stack hiện đại sử dụng FastAPI cho backend, React cho frontend, SQLModel, PostgreSQL, Docker, Traefik và tích hợp sẵn quy trình CI/CD qua GitHub Actions.
 
 ## Nguồn (7)
 - [[2026-07-23_radar_rohitg00ai-engineering-from-sc|rohitg00/ai-engineering-from-scratch]] · [link](https://github.com/rohitg00/ai-engineering-from-scratch)

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-17
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-07-17
 ---
 
 # Thách thức triển khai AI trong doanh nghiệp: Chi phí, Bảo mật & Độ tin cậy — Chi tiết
@@ -13,7 +17,7 @@ source_count: 6
 ## Tổng hợp đầy đủ
 
 - **Khoảng cách tính toán (Compute Gap)**: Khảo sát trên 107 doanh nghiệp của VentureBeat Pulse Research cho thấy chi tiêu cho hạ tầng AI đang tăng tốc vượt quá khả năng kiểm soát kinh tế của tổ chức. Chỉ 21% doanh nghiệp chạy AI ở quy mô sản xuất thực tế, trong khi phần lớn GPU của họ chỉ hoạt động ở mức dưới 50% công suất và chưa đến một nửa số doanh nghiệp theo dõi chặt chẽ chi phí tính toán thực tế.
-- **Lỗ hổng bảo mật Agent (Agent Security Gap)**: 54% doanh nghiệp đã trải qua sự cố bảo mật do AI agent gây ra (18% xác nhận sự cố, 36% suýt xảy ra sự cố). Điểm yếu cốt lõi nằm ở việc quản lý danh tính: chỉ 32% cấp danh tính riêng biệt cho từng agent, số còn lại vẫn dùng chung thông tin đăng nhập (credentials).
+- **Lỗ hổng bảo mật Agent (Agent Security Gap)**: 54% doanh nghiệp đã trải qua sự cố bảo mật do [[AI Agent]] gây ra (18% xác nhận sự cố, 36% suýt xảy ra sự cố). Điểm yếu cốt lõi nằm ở việc quản lý danh tính: chỉ 32% cấp danh tính riêng biệt cho từng agent, số còn lại vẫn dùng chung thông tin đăng nhập (credentials).
 - **Lỗ hổng ngữ cảnh (Context Gap)**: Mặc dù RAG (Retrieval-Augmented Generation) là nguồn ngữ cảnh mặc định, 57% doanh nghiệp báo cáo AI agent của họ đưa ra câu trả lời sai nhưng rất tự tin do ngữ cảnh bị thiếu hoặc không nhất quán.
 - **Lỗ hổng đánh giá (Evaluation Gap)**: Khảo sát trên 157 doanh nghiệp cho thấy 50% đã phát hành AI agent gặp lỗi trước mặt khách hàng dù đã đạt các bài kiểm tra nội bộ. Chỉ 5% doanh nghiệp hoàn toàn tin tưởng vào các công cụ đánh giá tự động, nhưng 2/3 vẫn đang hướng tới việc triển khai tự động hóa hoàn toàn không cần con người can thiệp (no human in the loop).
 - **Gia tăng chi phí phần mềm**: Forrester cảnh báo các doanh nghiệp cần chuẩn bị cho các hóa đơn phần mềm lớn hơn vào năm sau khi các nhà cung cấp như Anthropic, OpenAI, GitHub và Microsoft chuyển dịch từ gói thuê bao cố định sang tính phí theo mức độ sử dụng. Chi phí xây dựng trung tâm dữ liệu AI ước tính đạt 2.000 tỷ USD vào năm 2030 theo Bain & Company.

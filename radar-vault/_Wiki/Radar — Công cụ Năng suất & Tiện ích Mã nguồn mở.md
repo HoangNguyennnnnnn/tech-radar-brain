@@ -23,11 +23,11 @@ updated: '2026-07-24'
 ## Điểm chính
 
 - Bento giới thiệu giải pháp tạo slide PowerPoint chỉ trong một file HTML duy nhất, hỗ trợ chỉnh sửa ngoại tuyến và cộng tác thời gian thực thông qua relay mã hóa.
-- RuView biến tín hiệu sóng WiFi thông thường thành hệ thống giám sát không gian, theo dõi nhịp tim, nhịp thở và phát hiện té ngã mà không cần camera.
-- OmniGet là ứng dụng desktop đa nền tảng giúp tải xuống, sắp xếp và học tập từ các phương tiện truyền thông (hỗ trợ hơn 1800 trang web).
+- [[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo|RuView]] biến tín hiệu sóng WiFi thông thường thành hệ thống giám sát không gian, theo dõi nhịp tim, nhịp thở và phát hiện té ngã mà không cần camera.
+- [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng|OmniGet]] là ứng dụng desktop đa nền tảng giúp tải xuống, sắp xếp và học tập từ các phương tiện truyền thông (hỗ trợ hơn 1800 trang web).
 - Kudu cung cấp trình dọn dẹp hệ thống và quét bảo mật mã nguồn mở, hoàn toàn miễn phí và không chứa quảng cáo hay telemetry cho Windows, macOS, Linux.
 - Openship là nền tảng triển khai tự lưu trữ (self-hosted deployment) tích hợp sẵn CI/CD giúp tự động phát hiện và đóng gói ứng dụng thành container.
-- Buzz tạo ra không gian làm việc chung giữa con người và AI Agent dựa trên giao thức Nostr relay.
+- Buzz tạo ra không gian làm việc chung giữa con người và [[AI Agent]] dựa trên giao thức Nostr relay.
 
 ## Chi tiết
 

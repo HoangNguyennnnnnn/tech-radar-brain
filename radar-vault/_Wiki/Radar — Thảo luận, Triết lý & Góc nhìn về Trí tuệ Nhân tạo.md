@@ -26,7 +26,7 @@ updated: '2026-07-23'
 - Sự chia rẽ trong cộng đồng lập trình ("AI dev schism") giữa việc mất đi kỹ năng thủ công, tư duy giải quyết vấn đề cấp thấp và sự gia tăng hiệu suất giải quyết vấn đề cấp cao nhờ AI.
 - Cảnh báo về các hình thức lừa đảo tuyển dụng công nghệ tinh vi thông qua các dự án bài tập về nhà (take-home project) chứa mã độc hoặc bẫy khai thác.
 - Giáo sư toán học Terence Tao chia sẻ lịch sử trò chuyện với ChatGPT thảo luận về phản ví dụ cho Giả thuyết Jacobian.
-- Cuốn sách mã nguồn mở "Deep Understanding of AI Agents" của tác giả Li Bojie cung cấp cái nhìn toàn diện từ nguyên lý đến thực tiễn kỹ thuật của AI Agent.
+- Cuốn sách mã nguồn mở "Deep Understanding of AI Agents" của tác giả Li Bojie cung cấp cái nhìn toàn diện từ nguyên lý đến thực tiễn kỹ thuật của [[AI Agent]].
 
 ## Chi tiết
 

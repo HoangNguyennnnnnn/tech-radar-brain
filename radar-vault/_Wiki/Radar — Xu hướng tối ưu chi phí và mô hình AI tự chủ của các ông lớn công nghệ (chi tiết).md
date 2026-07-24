@@ -27,14 +27,14 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 *   **Chiến lược tự chủ và hỗ trợ hệ sinh thái của Microsoft:**
     *   Microsoft đã triển khai chiến lược tự chủ bằng cách sử dụng các mô hình MAI (mô hình nội bộ do hãng tự phát triển) để xử lý một tỷ lệ phần trăm nhất định các yêu cầu của người dùng trên Excel và Word, thay vì phụ thuộc hoàn toàn vào các đối tác bên thứ ba như OpenAI hay Anthropic.
     *   Trước đó, tại hội nghị Build, Microsoft cũng đã công bố 7 mô hình MAI mới, bao gồm cả tác tử lập trình và trình tạo ảnh.
-    *   Để hỗ trợ hệ sinh thái này, Microsoft đã giới thiệu nền tảng Microsoft Foundry và dịch vụ Foundry Managed Compute. Đây là giải pháp cho phép các doanh nghiệp triển khai các mô hình trọng số mở (open-weight) từ Hugging Face chỉ bằng một cú nhấp chuột trên Azure, đi kèm các tiêu chuẩn bảo mật, quản trị và thanh toán đồng nhất của doanh nghiệp.
+    *   Để hỗ trợ hệ sinh thái này, Microsoft đã giới thiệu nền tảng Microsoft Foundry và dịch vụ Foundry Managed Compute. Đây là giải pháp cho phép các doanh nghiệp triển khai các mô hình trọng số mở (open-weight) từ [[Hugging Face]] chỉ bằng một cú nhấp chuột trên Azure, đi kèm các tiêu chuẩn bảo mật, quản trị và thanh toán đồng nhất của doanh nghiệp.
 
 *   **Các mô hình AI mới ra mắt:**
     *   **Grok 4.5 của SpaceXAI:** Được định vị là mô hình thông minh nhất của hãng, hướng tới công việc văn phòng nghiêm túc (như xây dựng mô hình Excel phức tạp, viết mã nguồn, xử lý tác vụ pháp lý). Elon Musk so sánh Grok 4.5 với dòng mô hình Opus của Anthropic nhưng có tốc độ nhanh hơn, tiết kiệm token hơn và chi phí thấp hơn.
     *   **GPT-Live-1 của OpenAI:** OpenAI giới thiệu GPT-Live-1 và phiên bản mini để thay thế Advanced Voice Mode mặc định trong ChatGPT. Mô hình này có khả năng nghe và nói đồng thời (full-duplex), xử lý ngắt lời tự nhiên, dịch thuật trực tiếp và có thể giữ im lặng để tiếp thu ngữ cảnh trước khi phản hồi. Nó cũng tích hợp khả năng hiển thị thông tin dạng hình ảnh nhờ kết nối với các mô hình văn bản mới nhất như GPT-5.5.
 
 *   **Biến động giá token trên thị trường:** Thị trường AI đang chia làm hai phân khúc rõ rệt:
-    *   *Phân khúc mô hình thông thường:* Giá token giảm sâu nhờ sự cạnh tranh từ DeepSeek R1 (giá chỉ bằng một phần nhỏ so với o1-preview của OpenAI).
+    *   *Phân khúc mô hình thông thường:* Giá token giảm sâu nhờ sự cạnh tranh từ [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ|DeepSeek R1]] (giá chỉ bằng một phần nhỏ so với o1-preview của OpenAI).
     *   *Phân khúc mô hình biên giới (frontier models):* Giá có xu hướng tăng mạnh. Điển hình là GPT-5.5 của OpenAI tăng gấp đôi giá ($5 input / $30 output mỗi triệu token), và Gemini Flash 3.5 của Google cũng đắt hơn từ 3 đến 6 lần so với phiên bản tiền nhiệm.
 
 ## Nguồn (7)

@@ -24,8 +24,8 @@ updated: '2026-07-19'
 ## Điểm chính
 
 - GradientSHAP kết hợp LLM giúp giải thích các đề xuất tối ưu hóa quy trình công nghiệp theo thời gian thực với tốc độ nhanh hơn 40 lần.
-- InCarEmo cung cấp bộ dữ liệu đa phương thức đầu tiên hỗ trợ nhận diện cảm xúc và giám sát trạng thái tài xế trong cabin xe.
-- Khung BadWAM mô phỏng các cuộc tấn công làm lệch hướng hành động của các mô hình World-Action Models (WAMs) trong điều khiển robot.
+- [[Radar — Xe tự hành và Công nghệ Giao thông thông minh|InCarEmo]] cung cấp bộ dữ liệu đa phương thức đầu tiên hỗ trợ nhận diện cảm xúc và giám sát trạng thái tài xế trong cabin xe.
+- Khung BadWAM mô phỏng các cuộc tấn công làm lệch hướng hành động của các mô hình [[World-Action Models]] (WAMs) trong điều khiển robot.
 - Pinterest triển khai hệ thống tối ưu hóa truy xuất nhân quả bằng học sâu giúp giảm 85% lượt kích hoạt mua sắm mà không ảnh hưởng đến trải nghiệm người dùng.
 - Đánh giá các mô hình thế giới trực quan (world models) trong Atari Pong phát hiện nhiều lỗi nghiêm trọng như mất bóng và chuyển động sai.
 

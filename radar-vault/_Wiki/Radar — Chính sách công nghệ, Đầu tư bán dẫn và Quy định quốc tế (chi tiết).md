@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-16
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-16
 ---
 
 # Chính sách công nghệ, Đầu tư bán dẫn và Quy định quốc tế — Chi tiết
@@ -13,7 +17,7 @@ source_count: 4
 ## Tổng hợp đầy đủ
 
 - **Nỗ lực dịch chuyển chuỗi cung ứng của Ấn Độ**: Chính phủ Ấn Độ đã phê duyệt Chương trình Sản xuất Điện thoại Di động trị giá 625 tỷ Rupee (khoảng 6,5 tỷ USD) kéo dài 5 năm, thưởng cho các nhà sản xuất dựa trên doanh số bán hàng và việc tìm nguồn cung ứng linh kiện trong nước. Đồng thời, New Delhi cam kết chi thêm 1,28 nghìn tỷ Rupee (khoảng 13,3 tỷ USD) để hỗ trợ thiết bị, vật liệu, thiết kế và nghiên cứu bán dẫn. Hiện tại, khoảng 25% sản lượng iPhone của Apple đã được lắp ráp tại Ấn Độ thông qua các đối tác như Foxconn và Tata Group.
-- **Hạ tầng AI quốc gia của Hàn Quốc**: Chính phủ Hàn Quốc đã mở thầu dự án "AI cho mọi người" kéo dài đến năm 2031 nhằm xây dựng một chatbot AI cơ bản miễn phí và một tác nhân AI cho các dịch vụ công. Để đảm bảo tính độc lập văn hóa và giảm phụ thuộc vào các nhà cung cấp nước ngoài (đặc biệt sau sự cố Anthropic chặn truy cập mô hình Mythos 5 và Fable 5 đối với người nước ngoài tại Mỹ), Hàn Quốc yêu cầu các nhà thầu phải sử dụng mô hình AI phát triển trong nước. Đổi lại, chính phủ sẽ cung cấp tới 256 GPU Nvidia B200 cho các đơn vị trúng thầu.
+- **Hạ tầng AI quốc gia của Hàn Quốc**: Chính phủ Hàn Quốc đã mở thầu dự án "AI cho mọi người" kéo dài đến năm 2031 nhằm xây dựng một chatbot AI cơ bản miễn phí và một tác nhân AI cho các dịch vụ công. Để đảm bảo tính độc lập văn hóa và giảm phụ thuộc vào các nhà cung cấp nước ngoài (đặc biệt sau sự cố Anthropic chặn truy cập mô hình Mythos 5 và Fable 5 đối với người nước ngoài tại Mỹ), Hàn Quốc yêu cầu các nhà thầu phải sử dụng mô hình AI phát triển trong nước. Đổi lại, chính phủ sẽ cung cấp tới 256 GPU [[NVIDIA]] B200 cho các đơn vị trúng thầu.
 - **Quy định về pin của EU**: Ủy ban Châu Âu đã thông qua một đạo luật sửa đổi, miễn trừ cho các thiết bị đeo (đồng hồ thông minh, thiết bị theo dõi sức khỏe, kính thông minh) khỏi yêu cầu người dùng phải tự thay được pin (có hiệu lực từ năm 2027). Do đặc thù thu nhỏ kích thước và yêu cầu thiết kế công thái học, việc tự tháo pin có thể gây nguy cơ đâm thủng hoặc hỏng hóc. Thay vào đó, các hãng sản xuất chỉ cần đảm bảo pin có thể được thay thế bởi các chuyên gia độc lập.
 - **Tranh cãi ngân sách tại Anh**: Dự án Matrix trị giá 1,15 tỷ bảng Anh nhằm chuyển đổi hệ thống ERP và nhân sự của 17 bộ ngành và 300 cơ quan chính phủ sang phần mềm đám mây Workday đang gặp rủi ro. Bộ Tài chính Anh (HMT) đã trì hoãn việc quyết định chuyển đổi khỏi hệ thống Oracle Fusion hiện tại cho đến tháng 12, dù chính họ là đơn vị cấp vốn cho dự án. PAC cảnh báo hành động này gửi đi một tín hiệu xấu về uy tín và có thể khiến toàn bộ nỗ lực chia sẻ dịch vụ công trở nên bất khả thi.
 

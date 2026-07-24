@@ -1,10 +1,18 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Góc nhìn Thực tế", "Giai thoại ngành Công nghệ", "Góc nhìn Văn hóa", "Chuyện bên lề ngành Công nghệ"]
-updated: 2026-07-22
-status: draft
+aliases:
+- Góc nhìn Thực tế
+- Giai thoại ngành Công nghệ
+- Góc nhìn Văn hóa
+- Chuyện bên lề ngành Công nghệ
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-07-22
 ---
 
 # Góc nhìn Thực tế và Giai thoại ngành Công nghệ
@@ -14,7 +22,7 @@ source_count: 2
 ## Điểm chính
 
 - Chuyên mục BOFH chia sẻ câu chuyện hài hước về các buổi thuyết trình ý tưởng AI liên phòng ban tẻ nhạt được tổ chức tại quán bia và cách các nhân viên kỹ thuật đối phó.
-- Chuyên mục "On Call" kể lại kỷ niệm cứu nguy hạ tầng mạng của một kỹ thuật viên tại một câu lạc bộ bóng đá nổi tiếng châu Âu trong trận derby căng thẳng.
+- Chuyên mục "On Call" kể lại [[Radar — Kỷ niệm và Phát triển cộng đồng lập trình|kỷ niệm]] cứu nguy hạ tầng mạng của một kỹ thuật viên tại một câu lạc bộ bóng đá nổi tiếng châu Âu trong trận derby căng thẳng.
 - Chuyện hài hước về các buổi thuyết trình AI liên phòng ban được tổ chức tại quán bia để giảm bớt sự tẻ nhạt.
 - Kỷ niệm cứu nguy sự cố mất điện phòng điều khiển cảnh sát trong trận bóng đá derby kinh điển của một nhân viên hỗ trợ kỹ thuật (On Call).
 

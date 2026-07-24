@@ -20,7 +20,7 @@ Nhu cầu kiểm soát dữ liệu, quyền riêng tư và hạ tầng đang th�
 
 **Openship** (1) là một nền tảng triển khai tự host với CI/CD tích hợp. Nó cho phép người dùng đẩy code, triển khai container và quản lý hạ tầng từ một ứng dụng desktop, bảng điều khiển web hoặc CLI. Openship được thiết kế để dễ dàng cài đặt và sử dụng, với tùy chọn chạy control plane trên máy cục bộ hoặc CLI trên máy chủ.
 
-**ConvertX** (3) là một công cụ chuyển đổi tệp trực tuyến tự host, hỗ trợ hơn một nghìn định dạng khác nhau. Được viết bằng TypeScript, Bun và Elysia, nó có thể xử lý nhiều tệp cùng lúc, cung cấp bảo vệ bằng mật khẩu và hỗ trợ nhiều tài khoản. ConvertX có thể dễ dàng triển khai qua Docker.
+**[[Radar — Nền tảng và Công cụ Tự host (Self-hosted)|ConvertX]]** (3) là một công cụ chuyển đổi tệp trực tuyến tự host, hỗ trợ hơn một nghìn định dạng khác nhau. Được viết bằng TypeScript, Bun và Elysia, nó có thể xử lý nhiều tệp cùng lúc, cung cấp bảo vệ bằng mật khẩu và hỗ trợ nhiều tài khoản. ConvertX có thể dễ dàng triển khai qua Docker.
 
 **Instatic** (9) là một CMS trực quan hiện đại, tự host, được thiết kế để đơn giản hóa việc xây dựng và quản lý trang web. Toàn bộ hệ thống – trình chỉnh sửa trực quan, công cụ nội dung, quản lý phương tiện, xác thực, biểu mẫu, plugin và trình xuất bản – đều chạy trên một máy chủ Bun duy nhất, được hỗ trợ bởi SQLite hoặc Postgres. Instatic tạo ra HTML ngữ nghĩa thuần túy và CSS nhỏ gọn, không để lại mã máy móc của trình chỉnh sửa trên trang đã xuất bản.
 

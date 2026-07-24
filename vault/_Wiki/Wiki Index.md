@@ -24,6 +24,10 @@ Trang này hoạt động như danh mục trung tâm (`index.md`) nhằm phân l
 - [[Wiki Log]]: Nhật ký theo thời gian (append-only log) ghi lại lịch sử các thao tác ingest, query và lint của wiki.
 
 ## Liên quan
+- [[Log vận hành (wiki-log.md)]]
+- [[Index (wiki-index.md)]]
+- [[Ba thao tác cốt lõi trong LLM Wiki]]
+- [[Kiến trúc ba lớp LLM Wiki]]
 - [[Large Language Model]]
 - [[Wiki Compiler]]
 - [[Awesome LLM Knowledge Bases]]

@@ -55,6 +55,7 @@ Cho phép sinh Wiki trực tiếp từ mã nguồn thay vì chỉ tệp markdown
 Xem thêm các công cụ tương tự tại [[Wiki Compiler]] App (lucasastorian), [[Wiki Compiler]] App (nashsu), và [[Wiki Compiler App (zhangpelf)]].
 
 ## Liên quan
+- [[Claude Code]]
 - [[Wiki Compiler App (atomicstrata)]]
 - [[LLM Wiki App (lucasastorian)]]
 - [[LLM Wiki App (nashsu)]]

@@ -2088,3 +2088,93 @@ gỡ 197 link gãy/self
 
 ## [2026-07-24] lint | 280 trang
 orphan=5 broken=0 stale=0
+
+## [2026-07-24] ingest | 2026-07-24_ImprovedMeanFlow
+→ 3 trang: [[Improved MeanFlow (iMF)]], [[Fastforward Generative Models]], [[MeanFlow]]
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (6 nguồn)
+
+## [2026-07-24] update | Obsidian (software)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối 2WikiMultiHopQA (Benchmark), LCLM (Latent Context Language Models), Generation-time correction (LLM)
+
+## [2026-07-24] evolve | Kiến trúc ba lớp LLM Wiki
+→ nối Learning Layers (LLM Wiki), Ba thao tác cốt lõi trong LLM Wiki, Wiki Index
+
+## [2026-07-24] evolve | Ba thao tác cốt lõi trong LLM Wiki
+→ nối Wiki Index, LLM Wiki App (lucasastorian), Wiki Compiler
+
+## [2026-07-24] evolve | Index (wiki-index.md)
+→ nối Wiki Index, Log vận hành (wiki-log.md), Kiến trúc ba lớp LLM Wiki
+
+## [2026-07-24] evolve | Log vận hành (wiki-log.md)
+→ nối Wiki Log, Wiki Index, LLM Wiki App (lucasastorian)
+
+## [2026-07-24] evolve | Schema CLAUDE
+→ nối LLM Agents & Frameworks, Kiến trúc ba lớp LLM Wiki, Index (wiki-index.md)
+
+## [2026-07-24] evolve | Claude Code
+→ nối LLM Agents & Frameworks, Wiki Compiler App (ussumant), atomicstrata-llm-wiki-compiler
+
+## [2026-07-24] evolve | QMD (Local Search Engine)
+→ nối atomicstrata-llm-wiki-compiler, Multi-modal Search, Semantic Search
+
+## [2026-07-24] ingest | 2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp
+→ 9 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[Kiến trúc ba lớp LLM Wiki]], [[Ba thao tác cốt lõi trong LLM Wiki]], [[Index (wiki-index.md)]], [[Log vận hành (wiki-log.md)]], [[Schema CLAUDE]], [[Claude Code]], [[Obsidian (software)]], [[QMD (Local Search Engine)]]
+
+## [2026-07-24] consolidate | LLM Wiki Pattern by Andrej Karpathy
+→ 12622→6723 ký tự, 1 trang (tách 0)
+
+## [2026-07-24] consolidate | GraphRAG
+→ 12793→6993 ký tự, 3 trang (tách 2)
+
+## [2026-07-24] consolidate | Modular RAG
+→ 9348→3239 ký tự, 4 trang (tách 3)
+
+## [2026-07-24] consolidate | Retrieval Augmented Generation
+→ 9098→5865 ký tự, 1 trang (tách 0)
+
+## [2026-07-24] consolidate | Agentic RAG
+→ 7860→3131 ký tự, 3 trang (tách 2)
+
+## [2026-07-24] consolidate | Vector Database
+→ 4140→3146 ký tự, 1 trang (tách 0)
+
+## [2026-07-24] consolidate | Semantic Search
+→ 4036→2876 ký tự, 2 trang (tách 1)
+
+## [2026-07-24] consolidate | Knowledge Graph
+→ 3658→3112 ký tự, 1 trang (tách 0)
+
+## [2026-07-24] consolidate | Thuật toán — Reranker (Cross-Encoder)
+→ 7822→3565 ký tự, 3 trang (tách 2)
+
+## [2026-07-24] consolidate | LLM Wiki App (nashsu)
+→ 7514→5090 ký tự, 1 trang (tách 0)
+
+## [2026-07-24] consolidate | KV Cache
+→ 6277→4984 ký tự, 1 trang (tách 0)
+
+## [2026-07-24] consolidate | Self-RAG
+→ 5172→2554 ký tự, 2 trang (tách 1)
+
+## [2026-07-24] consolidate | A-MEM (Agentic Memory)
+→ 5005→2545 ký tự, 2 trang (tách 1)
+
+## [2026-07-24] consolidate | Large Language Model
+→ 3700→3504 ký tự, 1 trang (tách 0)
+
+## [2026-07-24] consolidate | Transformer (deep learning)
+→ 2498→2845 ký tự, 4 trang (tách 3)
+
+## [2026-07-24] consolidate | AI Hermes (Nous Research)
+→ 2432→984 ký tự, 2 trang (tách 1)
+
+## [2026-07-24] consolidate | Obsidian (software)
+→ 1906→1985 ký tự, 1 trang (tách 0)
+
+## [2026-07-24] consolidate | Spaced repetition
+→ 1456→1156 ký tự, 1 trang (tách 0)

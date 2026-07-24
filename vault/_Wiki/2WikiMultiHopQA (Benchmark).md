@@ -21,6 +21,7 @@ updated: '2026-07-24'
 *   [[HippoRAG]] đã thể hiện sự cải thiện hiệu suất vượt trội (lên đến 20 điểm) so với các phương pháp [[Retrieval Augmented Generation|RAG]] hiện tại trên bộ dữ liệu 2WikiMultiHopQA (Benchmark), cho thấy khả năng mạnh mẽ của nó trong việc xử lý các tác vụ [[Multi-hop Question Answering (QA)]] phức tạp.
 
 ## Liên quan
+- [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Knowledge Graph]]
 - [[Wiki Compiler]]
 - [[RepLiQA]]

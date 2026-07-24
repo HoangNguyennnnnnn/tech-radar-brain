@@ -26,6 +26,7 @@ Sửa lỗi trong quá trình tạo sinh là một nhóm các phương pháp nh�
 Sửa lỗi trong quá trình tạo sinh khác với [[Training-time correction (LLM)|sửa lỗi trong quá trình huấn luyện]] ở chỗ nó không thay đổi trọng số của mô hình cơ sở mà thay vào đó thêm các bước xử lý logic hoặc suy luận sau khi mô hình đã tạo ra một phần hoặc toàn bộ phản hồi. Nó cũng khác với [[Augmentation (LLM)|sử dụng công cụ hỗ trợ]] ở chỗ nó chủ yếu dựa vào khả năng suy luận của chính [[Large Language Model]] (hoặc nhiều LLM) thay vì các công cụ bên ngoài.
 
 ## Liên quan
+- [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Llama 3.1 8B]]
 - [[Test-Time Training (TTT)]]
 - [[Test-Time Adaptation (TTA)]]

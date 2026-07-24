@@ -19,14 +19,18 @@ updated: '2026-07-24'
 
 # Spaced repetition
 
-**Spaced repetition (lặp lại ngắt quãng)** là kỹ thuật học dựa trên bằng chứng, thường dùng
-flashcard: thẻ mới/khó hiện **dày**, thẻ cũ/dễ hiện **thưa** dần — khai thác **[[Spacing effect]]** để
-tăng tốc độ ghi nhớ.
+**Spaced repetition (lặp lại ngắt quãng)** là kỹ thuật học tập dựa trên bằng chứng, thường được thực hiện với flashcard. Kỹ thuật này khai thác hiện tượng tâm lý [[Spacing effect]] bằng cách hiển thị các flashcard mới hoặc khó thường xuyên hơn (dày hơn), trong khi các flashcard cũ hoặc dễ được hiển thị ít thường xuyên hơn (thưa dần) nhằm tăng tốc độ học tập và ghi nhớ.
+
+## Nguyên lý hoạt động
+- Dựa trên [[Forgetting curve]] (đường quên) của Ebbinghaus.
+- **Nguyên lý cốt lõi:** Ôn lại ngay trước khi quên để tối ưu hóa khả năng lưu trữ thông tin (retention).
+
+## Thuật toán & Công cụ
+- **Thuật toán:** Leitner system (hộp flashcard), SM-2 (SuperMemo), FSRS (Anki).
+- **Công cụ:** Anki, SuperMemo, Mochi, RemNote.
 
 ## Vai trò trong dự án
-Là cơ sở của [[Learning Layers (LLM Wiki)]]: biến wiki từ "kho tra cứu tĩnh" thành "người thầy" —
-sinh flashcard từ trang wiki rồi nhắc theo lịch. Đối ứng với [[Forgetting curve]] (đường quên).
-Vault này đã cắm plugin [[Obsidian (software)|obsidian]]-spaced-repetition.
+Là cơ sở của [[Learning Layers (LLM Wiki)]]: biến wiki từ "kho tra cứu tĩnh" thành "người thầy" — sinh flashcard từ trang wiki rồi nhắc theo lịch. Vault này đã cài đặt plugin [[Obsidian (software)|obsidian]]-spaced-repetition.
 
 ## Liên quan
 - [[Forgetting curve]] — lý do cần lặp lại.
@@ -34,11 +38,3 @@ Vault này đã cắm plugin [[Obsidian (software)|obsidian]]-spaced-repetition.
 
 ## Nguồn
 - Wikipedia: Spaced repetition
-
-## Cập nhật [2026-07-24]
-
-Spaced repetition là một kỹ thuật học tập dựa trên bằng chứng, thường được thực hiện với Flashcards. Kỹ thuật này khai thác [[Spacing effect]] tâm lý bằng cách hiển thị các flashcard mới được giới thiệu và khó hơn thường xuyên hơn, trong khi các flashcard cũ hơn và ít khó hơn được hiển thị ít thường xuyên hơn. Việc sử dụng Spaced repetition đã được chứng minh là làm tăng tốc độ học tập.
-
-## Cập nhật [2026-07-24]
-
-Nguồn Wikipedia bổ sung: Spaced repetition là kỹ thuật học tập lặp lại cách quãng tăng dần, dựa trên [[Forgetting curve]] của Ebbinghaus. Thuật toán: Leitner system (hộp flashcard), SM-2 (SuperMemo), FSRS (Anki). Nguyên lý: ôn lại ngay trước khi quên để tối ưu retention. Công cụ: Anki, SuperMemo, Mochi, RemNote.

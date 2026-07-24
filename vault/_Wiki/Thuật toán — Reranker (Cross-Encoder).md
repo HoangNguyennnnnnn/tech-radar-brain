@@ -19,8 +19,6 @@ type: concept
 updated: '2026-07-24'
 ---
 
-# Thuật toán — Reranker (Cross-Encoder)
-
 **Reranker** là bước **tuỳ chọn** (opt-in) đọc kỹ lại vài kết quả đầu để xếp lại cho chuẩn hơn. File:
 `embeddings.py` → `rerank()`, gắn hook trong `wiki.py` → `search()`. Trang này giải thích **khác biệt cốt lõi
 bi-encoder ↔ cross-encoder** — chỗ nhiều người nhầm.
@@ -80,41 +78,5 @@ Trên **HotpotQA** (đa-hop, tiếng Anh): hybrid **81 → 91% hit@1**, **77 →
 - [[Thuật toán — Embeddings (EmbeddingGemma)]]
 - [[Thuật toán — Hybrid Search]] · [[Cosine similarity]] · [[Thuật toán — Multi-hop & Bandit]] · [[Tool — Truy hồi (Search, Query, Ask)]]
 - [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]]
-
-## Cập nhật [2026-07-23]
-
-RAPTOR (RAG) (Recursive Abstractive Processing for Tree-Organized Retrieval) là một phương pháp xây dựng các bản tóm tắt phân cấp (hierarchical summaries) để cải thiện [[Retrieval Augmented Generation|RAG]]. Nó được đề cập trong ngữ cảnh của [[Streaming Knowledge Compilation]] như một trong những phương pháp biên dịch tri thức liên quan.
-
-**Đặc điểm chính:**
-*   **Tóm tắt phân cấp:** RAPTOR (RAG) xây dựng các bản tóm tắt theo cấu trúc cây, cho phép tổ chức thông tin ở nhiều cấp độ trừu tượng khác nhau. Điều này giúp hệ thống truy xuất thông tin ở mức độ chi tiết phù hợp với truy vấn.
-*   **Xử lý trừu tượng đệ quy:** Quá trình này có thể liên quan đến việc tóm tắt các đoạn văn bản nhỏ hơn thành các bản tóm tắt lớn hơn, sau đó tóm tắt các bản tóm tắt đó, tạo ra một cấu trúc phân cấp.
-*   **Cải thiện [[Retrieval Augmented Generation|RAG]]:** Bằng cách cung cấp một cấu trúc tri thức được tổ chức tốt hơn, RAPTOR (RAG) nhằm mục đích giảm "retrieval noise" (nhiễu truy xuất) và cải thiện chất lượng của các tài liệu được truy xuất, từ đó nâng cao hiệu suất của [[Retrieval Augmented Generation|RAG]].
-
-**Liên quan đến [[Streaming Knowledge Compilation]]:**
-RAPTOR (RAG) được liệt kê trong phần "Related Work" (Công việc liên quan) của nghiên cứu về [[Streaming Knowledge Compilation]] và [[Online WiCER]].
-*   **Biên dịch tri thức:** Giống như [[Online WiCER]], RAPTOR (RAG) là một phương pháp biên dịch tri thức. Tuy nhiên, RAPTOR (RAG) tập trung vào việc xây dựng các bản tóm tắt phân cấp, trong khi [[Online WiCER]] tập trung vào việc quản lý tri thức trong môi trường streaming và chủ động ghim thông tin quan trọng vào [[KV Cache]].
-*   **Giả định corpus tĩnh:** Các phương pháp như RAPTOR (RAG), [[GraphRAG]] và [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] truyền thống đều giả định một corpus tĩnh. [[Streaming Knowledge Compilation]] và [[Online WiCER]] mở rộng các khái niệm này để giải quyết vấn đề corpus thay đổi liên tục.
-
-RAPTOR (RAG) đại diện cho một hướng nghiên cứu trong việc cấu trúc hóa tri thức để tối ưu hóa việc truy xuất và tạo sinh của [[Large Language Model|LLM]], nhưng nó không trực tiếp giải quyết thách thức của các corpus thông tin động mà [[Streaming Knowledge Compilation]] nhắm đến.
-
-## Cập nhật [2026-07-24]
-
-RAG-RL là một hướng nghiên cứu nổi bật trong [[Retrieval Augmented Generation]] (RAG) tập trung vào việc sử dụng [[Học tăng cường]] ([[Học tăng cường|Reinforcement Learning]] - RL) để huấn luyện đồng thời cả bộ truy xuất (retriever) và bộ tạo sinh (generator) của hệ thống RAG.
-
-**Mục tiêu:**
-*   **Tối ưu hóa end-to-end**: Thay vì tối ưu hóa riêng lẻ từng thành phần (truy xuất và tạo sinh), RAG-RL tìm cách tối ưu hóa toàn bộ quy trình RAG như một hệ thống thống nhất.
-*   **Cải thiện sự phối hợp**: Đảm bảo rằng bộ truy xuất cung cấp thông tin tối ưu cho bộ tạo sinh, và bộ tạo sinh sử dụng thông tin đó một cách hiệu quả nhất.
-*   **Học từ phản hồi**: Sử dụng phản hồi từ môi trường (ví dụ: đánh giá chất lượng câu trả lời) để điều chỉnh và cải thiện cả hai thành phần.
-
-**Cách thức hoạt động:**
-Trong RAG-RL, quy trình RAG được coi là một tác vụ tuần tự, nơi bộ truy xuất và bộ tạo sinh là các tác nhân hoặc các phần của một tác nhân lớn hơn.
-1.  **Bộ truy xuất**: Học cách chọn các tài liệu (hoặc đoạn văn) tối ưu dựa trên truy vấn và trạng thái hiện tại.
-2.  **Bộ tạo sinh**: Học cách tạo ra câu trả lời chất lượng cao dựa trên truy vấn và các tài liệu được cung cấp bởi bộ truy xuất.
-3.  **Phần thưởng (Reward)**: Một hàm phần thưởng được thiết kế để đánh giá chất lượng của câu trả lời cuối cùng (ví dụ: độ chính xác, độ liên quan, tính đầy đủ). Phần thưởng này được sử dụng để cập nhật các chính sách của cả bộ truy xuất và bộ tạo sinh thông qua các thuật toán RL.
-
-**Lợi ích:**
-*   Có khả năng đạt được hiệu suất cao hơn so với các phương pháp tối ưu hóa từng phần.
-*   Giúp hệ thống RAG thích nghi tốt hơn với các miền dữ liệu và tác vụ cụ thể.
-*   Giải quyết vấn đề "curriculum learning" (học theo chương trình) để huấn luyện các mô hình phức tạp.
-
-RAG-RL là một hướng đi đầy hứa hẹn để nâng cao khả năng của [[Retrieval Augmented Generation]] bằng cách khai thác sức mạnh của [[Học tăng cường]] để tạo ra các hệ thống thông minh và tự tối ưu hóa hơn.
+- [[RAPTOR (RAG)]]
+- [[RAG-RL]]

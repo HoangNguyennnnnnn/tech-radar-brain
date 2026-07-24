@@ -24,6 +24,8 @@ Các công cụ và framework nổi bật hỗ trợ hệ sinh thái [[LLM Wiki 
 - **Pydantic AI**: Framework phát triển ứng dụng AI hướng cấu trúc, an toàn kiểu dữ liệu xây dựng trên Pydantic.
 
 ## Liên quan
+- [[Claude Code]]
+- [[Schema CLAUDE]]
 - [[Large Language Model]]
 - [[AI Hermes (Nous Research)]]
 - [[LlamaIndex]]

@@ -1,0 +1,39 @@
+---
+source_count: 2
+sources:
+- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
+- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+status: draft
+tags:
+- type/concept
+type: concept
+updated: '2026-07-24'
+---
+
+# Stable-RAG
+
+**Stable-RAG** là một hướng nghiên cứu trong [[Retrieval Augmented Generation]] (RAG) tập trung vào việc giải quyết vấn đề [[Hallucination (LLM)]] (ảo giác) phát sinh từ thứ tự sắp xếp của các tài liệu được truy xuất trong ngữ cảnh.
+
+## Mục tiêu
+*   **Giảm Hallucination**: Đảm bảo [[Large Language Model|LLM]] tạo ra câu trả lời dựa trên thông tin thực tế từ các tài liệu được cung cấp, thay vì tự "bịa đặt" thông tin khi bối cảnh bị xáo trộn.
+*   **Tính ổn định của ngữ cảnh**: Giúp chất lượng câu trả lời ít bị ảnh hưởng bởi thứ tự sắp xếp của các đoạn văn (chunks) trong cửa sổ ngữ cảnh của LLM.
+*   **Độ tin cậy cao hơn**: Tăng cường tính nhất quán và chính xác của thông tin được tạo ra trong các ứng dụng thực tế.
+
+## Vấn đề giải quyết: "[[Lost in the Middle Problem]]"
+Các nghiên cứu chỉ ra rằng LLM thường có xu hướng chú ý nhiều hơn đến thông tin ở đầu và cuối của cửa sổ ngữ cảnh, đồng thời dễ bỏ qua thông tin quan trọng nằm ở giữa. Điều này dẫn đến việc:
+- Gây ra [[Hallucination (LLM)]] nếu thông tin cốt lõi bị "lạc" ở giữa và không được xử lý đúng cách.
+- Thay đổi trọng số chú ý (attention weights) của mô hình chỉ vì thay đổi thứ tự tài liệu đầu vào.
+
+## Cách thức hoạt động
+Stable-RAG phát triển các kỹ thuật nhằm:
+*   **Điều chỉnh cơ chế chú ý (Attention Mechanism)**: Thay đổi cách LLM xử lý thông tin trong cửa sổ ngữ cảnh để giảm thiểu sự nhạy cảm đối với thứ tự tài liệu.
+*   **Tối ưu hóa sắp xếp tài liệu**: Áp dụng các chiến lược [[Re-ranking (RAG)]] tiên tiến để đảm bảo các thông tin quan trọng luôn được đặt ở vị trí tối ưu nhất trong ngữ cảnh.
+*   **Tăng cường tính nhất quán**: Huấn luyện LLM để nhận diện và ưu tiên các thông tin đồng nhất giữa các tài liệu, giảm thiểu tác động của các thông tin mâu thuẫn hoặc nhiễu.
+
+## Liên quan
+- [[Retrieval Augmented Generation]]
+- [[Large Language Model]]
+- [[Hallucination (LLM)]]
+- [[Lost in the Middle Problem]]
+- [[Re-ranking (RAG)]]
+- [[Self-RAG]]

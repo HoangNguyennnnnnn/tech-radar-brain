@@ -55,6 +55,7 @@ LCLM (Latent Context Language Models) đóng vai trò là xương sống hiệu 
 *   [[Hugging Face]]
 
 ## Liên quan
+- [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Long-Context Language Model Inference]]
 - [[LongBench (Benchmark)]]
 - [[RULER (Benchmark)]]

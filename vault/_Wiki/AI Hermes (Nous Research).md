@@ -239,6 +239,6 @@ Auto-converted to Parquet Duplicate
 - [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan]]
 - [[Cài đặt và Triển khai Hermes Agent]]
 - [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
-- [[OpenHermes-2.5 Benchmark and Reasoning Problems]]
+- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
 - [[OpenClaw Migration]]
 - [[Hermes Agent Commands]]

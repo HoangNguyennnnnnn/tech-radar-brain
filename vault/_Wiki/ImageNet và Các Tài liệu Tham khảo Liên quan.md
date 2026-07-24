@@ -21,7 +21,7 @@ summary: Tổng hợp thông tin về tập dữ liệu ImageNet và danh mục 
 - [[Flow Matching và Các Biến Thể Tạo Sinh]]
 - [[Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính]]
 - [[Information retrieval]]
-- [[ImageNet Datasets and Benchmarks]]
+- [[ImageNet Benchmark and Datasets]]
 - [[ImageNet Benchmark and Datasets]]
 - [[Tham số và Kỹ thuật Tối ưu hóa trong iMF]]
 - [[Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác]]

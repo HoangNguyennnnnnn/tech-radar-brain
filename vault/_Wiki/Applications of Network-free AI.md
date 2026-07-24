@@ -49,4 +49,4 @@ Ba ứng dụng này bao phủ từ dữ liệu chuỗi thời gian thực nghi�
 - [[Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert]]
 - [[Hilbert Kernel Estimator và Khung sinh khối Không mạng]]
 - [[AI without networks]]
-- [[Non-neural network artificial intelligence]]
+- [[Non-neural network AI]]

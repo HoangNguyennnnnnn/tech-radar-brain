@@ -36,7 +36,7 @@ Kết quả thử nghiệm từ benchmark chỉ ra các đặc điểm hiệu n�
 - [[Retrieval Augmented Generation]]
 - [[Graph database]]
 - [[Knowledge base]]
-- [[Full-Context KV Cache Inference vs RAG Performance]]
+- [[Full-Context KV cache inference vs RAG Benchmarks]]
 - [[Full-Context KV cache inference vs RAG Benchmarks]]
 - [[MuSiQue (Benchmark)]]
 - [[Agentic RAG]]

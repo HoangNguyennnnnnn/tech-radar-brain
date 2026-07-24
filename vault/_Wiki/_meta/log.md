@@ -4246,3 +4246,27 @@ gỡ 18 link gãy/self
 
 ## [2026-07-24] consolidate | Case 3 — Re-ingest (ghi đè trang của nguồn)
 → 1208→1238 ký tự, 1 trang (tách 0, raw 0)
+
+## [2026-07-24] update | OpenHermes-2.5 Benchmark and Mathematical Word Problems
+→ merged (1 nguồn)
+
+## [2026-07-24] merge | OpenHermes-2.5 Benchmark and Reasoning Problems
+→ gộp vào [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]], redirect 5 link
+
+## [2026-07-24] update | ImageNet Benchmark and Datasets
+→ merged (1 nguồn)
+
+## [2026-07-24] merge | ImageNet Datasets and Benchmarks
+→ gộp vào [[ImageNet Benchmark and Datasets]], redirect 1 link
+
+## [2026-07-24] update | Full-Context KV cache inference vs RAG Benchmarks
+→ merged (1 nguồn)
+
+## [2026-07-24] merge | Full-Context KV Cache Inference vs RAG Performance
+→ gộp vào [[Full-Context KV cache inference vs RAG Benchmarks]], redirect 4 link
+
+## [2026-07-24] update | Non-neural network AI
+→ merged (2 nguồn)
+
+## [2026-07-24] merge | Non-neural network artificial intelligence
+→ gộp vào [[Non-neural network AI]], redirect 8 link

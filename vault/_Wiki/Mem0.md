@@ -28,7 +28,7 @@ Các đánh giá thực nghiệm cho thấy Mem0 đạt được những cải t
 | :--- | :--- |
 | **LLM-as-a-Judge Metric** | Cải thiện tương đối **26%** so với OpenAI |
 | **Graph Memory Enhancement** | Mem0 with graph memory đạt điểm tổng thể cao hơn khoảng **2%** so với cấu hình cơ sở |
-| **Độ trễ p95 Latency** | Thấp hơn **91%** so với phương pháp ngữ cảnh đầy đủ ([[Full-Context KV Cache Inference vs RAG Performance]]) |
+| **Độ trễ p95 Latency** | Thấp hơn **91%** so với phương pháp ngữ cảnh đầy đủ ([[Full-Context KV cache inference vs RAG Benchmarks]]) |
 | **Chi phí Token** | Tiết kiệm hơn **90%** chi phí token so với phương pháp ngữ cảnh đầy đủ |
 
 ## Liên quan

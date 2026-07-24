@@ -51,5 +51,5 @@ Bên cạnh đó, hệ thống hỗ trợ tính năng Lên lịch Cron (Cron Sch
 
 ## Liên quan
 - [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
-- [[OpenHermes-2.5 Benchmark and Reasoning Problems]]
+- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
 - [[AI Agent]]

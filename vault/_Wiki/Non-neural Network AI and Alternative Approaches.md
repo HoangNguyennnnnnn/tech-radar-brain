@@ -12,7 +12,7 @@ updated: '2026-07-24'
 
 # Non-neural Network AI and Alternative Approaches
 
-- **Type**: [[Non-neural network artificial intelligence]] / [[Expert Systems]] / [[Symbolic AI]]
+- **Type**: [[Non-neural network AI]] / [[Expert Systems]] / [[Symbolic AI]]
 - **Summary**: Khảo sát tổng quan về các phương pháp và thuật toán trí tuệ nhân tạo phi mạng neural (xuất bản ngày 11.01.2024, thời gian đọc ước tính 15 phút), tập trung vào tính giải thích được, tài nguyên tính toán thấp và các mô hình thay thế Neural (deep learning).
 - **Aliases**: Non-neural artificial intelligence, Non-neuronal algorithmic rule, [[Non-neural network AI]]
 

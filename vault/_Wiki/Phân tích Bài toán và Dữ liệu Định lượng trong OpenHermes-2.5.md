@@ -30,6 +30,6 @@ Bộ dữ liệu cũng chứa các kịch bản tương tác với nhân vật g
 
 ## Liên quan
 - [[2WikiMultiHopQA (Benchmark)]]
-- [[OpenHermes-2.5 Benchmark and Reasoning Problems]]
+- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
 - [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
 - [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan]]

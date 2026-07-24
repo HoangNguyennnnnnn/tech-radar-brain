@@ -21,4 +21,4 @@ updated: '2026-07-24'
 - [[Large Language Model]]
 - [[AI without networks]]
 - [[Symbolic Artificial Intelligence]]
-- [[Non-neural network artificial intelligence]]
+- [[Non-neural network AI]]

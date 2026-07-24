@@ -22,5 +22,11 @@ Aliases: OpenHermes-2.5 Benchmark, Math and Logic Problems in OpenHermes
 - [[HotpotQA (Benchmark)]]
 - [[Hermes 3 (LLM)]]
 - [[AI Hermes (Nous Research)]]
-- [[OpenHermes-2.5 Benchmark and Reasoning Problems]]
+- OpenHermes-2.5 Benchmark and Mathematical Word Problems
 - [[OpenHermes (Dataset)]]
+
+## Cập nhật [2026-07-24]
+
+- **Type**: Math & Logic Word Problems / Bài toán định lượng trích xuất từ OpenHermes-2.5
+- **Summary**: Tập hợp các bài toán định lượng, đếm học sinh, hình học, tài chính và đố mẹo toán học xuất hiện trong bộ dữ liệu [[OpenHermes (Dataset)]].
+- **Aliases**: OpenHermes Math Word Problems, OpenHermes Logic Problems

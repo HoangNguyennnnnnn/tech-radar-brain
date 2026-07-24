@@ -46,4 +46,4 @@ Xem chi tiết tại [[Applications of Network-free AI]]:
 - [[Non-neural Network AI and Alternative Approaches]]
 - [[A-MEM (Agentic Memory)]]
 - [[AI without networks]]
-- [[Non-neural network artificial intelligence]]
+- [[Non-neural network AI]]

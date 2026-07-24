@@ -65,7 +65,7 @@ Hệ chuyên gia được dùng phổ biến trong:
 - [[Probabilistic Models]]
 
 
-Expert Systems (Hệ chuyên gia) là các chương trình máy tính thuộc lĩnh vực [[Non-neural network artificial intelligence]] được thiết kế để mô phỏng khả năng ra quyết định và giải quyết vấn đề của một chuyên gia con người trong một lĩnh vực chuyên biệt.
+Expert Systems (Hệ chuyên gia) là các chương trình máy tính thuộc lĩnh vực [[Non-neural network AI]] được thiết kế để mô phỏng khả năng ra quyết định và giải quyết vấn đề của một chuyên gia con người trong một lĩnh vực chuyên biệt.
 
 == Đặc điểm và Cơ chế hoạt động ==
 * Sử dụng hệ thống các quy luật dạng "nếu - thì" (if-then rules) do con người xây dựng để xác định cách máy tính phản hồi các đầu vào khác nhau.

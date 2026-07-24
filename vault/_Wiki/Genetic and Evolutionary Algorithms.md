@@ -50,7 +50,7 @@ Cả GA và EA hoạt động trên một **quần thể** các giải pháp d�
 
 ## Cập nhật [2026-07-24]
 
-Genetic and Evolutionary Algorithms (Thuật toán di truyền và tiến hóa) là các thuật toán tối ưu hóa lấy cảm hứng từ quá trình chọn lọc tự nhiên và tiến hóa sinh học trong [[Non-neural network artificial intelligence]].
+Genetic and Evolutionary Algorithms (Thuật toán di truyền và tiến hóa) là các thuật toán tối ưu hóa lấy cảm hứng từ quá trình chọn lọc tự nhiên và tiến hóa sinh học trong [[Non-neural network AI]].
 
 == Cơ chế hoạt động ==
 * Sử dụng các kỹ thuật như đột biến (mutation), lai ghép (crossover), và lựa chọn (selection) để phát triển một tập hợp các giải pháp (population) qua nhiều thế hệ.

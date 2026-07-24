@@ -61,7 +61,7 @@ Mô hình đi qua $N$ khối (blocks) giống hệt nhau và kết thúc bằng 
 - [[Non-neural network AI]]
 - [[Multimodal AI]]
 - [[Encoder-decoder compressor]]
-- [[Non-neural network artificial intelligence]]
+- [[Non-neural network AI]]
 - [[Machine Learning]]
 - [[Blockchain]]
 - [[Large Language Model]]

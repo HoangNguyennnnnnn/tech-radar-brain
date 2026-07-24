@@ -16,7 +16,7 @@ updated: '2026-07-24'
 - **Summary**: Tổng quan về bộ dữ liệu [[OpenHermes (Dataset)]] phiên bản 2.5 với các thông số quy mô, thành phần tập huấn và phân phối dữ liệu huấn luyện mã nguồn mở.
 
 ## Quy mô và Thông số Kỹ thuật
-[[OpenHermes (Dataset)]] (được biết đến qua [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]] và [[OpenHermes-2.5 Benchmark and Reasoning Problems]]) là một bộ dữ liệu quy mô lớn chuyên dùng cho các mô hình [[Large Language Model]]. 
+[[OpenHermes (Dataset)]] (được biết đến qua [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]] và [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]) là một bộ dữ liệu quy mô lớn chuyên dùng cho các mô hình [[Large Language Model]]. 
 
 Theo các số liệu thống kê trên [[Hugging Face]]:
 - Tập huấn luyện mặc định (default subset và train split) chứa chính xác $1.001.551$ hàng (rows), thường được ước tính khoảng $1\text{M}$ mẫu hướng dẫn và trò chuyện chủ yếu được sinh tự động ([[Synthetic Data]]).

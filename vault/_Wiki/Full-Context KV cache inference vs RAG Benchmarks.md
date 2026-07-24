@@ -16,8 +16,14 @@ updated: '2026-07-24'
 - Aliases: Full-context KV cache inference, Full-Context vs RAG, RepLiQA Benchmark
 
 ## Liên quan
-- [[Full-Context KV Cache Inference vs RAG Performance]]
+- Full-Context KV cache inference vs RAG Benchmarks
 - [[HotpotQA (Benchmark)]]
 - [[Streaming Knowledge Compilation]]
 - [[GraphRAG-Bench]]
 - [[KV Cache Optimization]]
+
+## Cập nhật [2026-07-24]
+
+- Type: Benchmark / Comparative Analysis
+- Aliases: Full-context KV cache vs RAG, So sánh Full-context và RAG
+- Summary: Phân tích hiệu năng so sánh giữa phương pháp suy luận KV cache toàn bộ ngữ cảnh (Full-context KV cache inference) và [[Retrieval-Augmented Generation]] trên các tập dữ liệu chuẩn.

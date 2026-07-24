@@ -20,3 +20,7 @@ updated: '2026-07-24'
 - [[ImageNet và Các Tài liệu Tham khảo Liên quan]]
 - [[HotpotQA (Benchmark)]]
 - [[2WikiMultiHopQA (Benchmark)]]
+
+## Cập nhật [2026-07-24]
+
+Tóm tắt một dòng: Tập hợp các bộ dữ liệu chuẩn quy mô lớn như ImageNet-1K, ImageNet-4K, JFT-300M, và ALIGN dùng để huấn luyện và đánh giá các mô hình học biểu diễn và thị giác.

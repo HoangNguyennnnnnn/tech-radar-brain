@@ -135,6 +135,19 @@ def test_ask_multihop_forwards_model_and_lang(tmp_path: Path, monkeypatch):
     assert captured["lang"] == "ja"
 
 
+def test_radar_pause_toggle_writes_marker(tmp_path: Path):
+    """Nút 'Tạm dừng radar' (tiết kiệm token): marker _meta/.radar_paused bật/tắt + đọc."""
+    from secondbrain import wiki
+
+    assert web_bridge.handle({"cmd": "radar_pause", "vault": str(tmp_path)})["paused"] is False
+    on = web_bridge.handle({"cmd": "radar_pause", "vault": str(tmp_path), "set": True})
+    assert on["paused"] is True
+    assert (wiki.meta_dir(tmp_path) / ".radar_paused").exists()   # nightly.ps1 đọc marker này
+    off = web_bridge.handle({"cmd": "radar_pause", "vault": str(tmp_path), "set": False})
+    assert off["paused"] is False
+    assert not (wiki.meta_dir(tmp_path) / ".radar_paused").exists()
+
+
 def test_save_raw_writes_in_notes_dir(tmp_path: Path):
     r = web_bridge.handle(
         {"cmd": "save_raw", "vault": str(tmp_path), "rel": "Notes/a.md", "body": "hello"},

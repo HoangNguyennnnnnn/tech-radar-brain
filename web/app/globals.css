@@ -347,7 +347,37 @@ textarea::placeholder, input::placeholder { color: var(--faint); }
 .ob-hero p { color: var(--muted); font-size: 15px; max-width: 62ch; margin: 0 0 18px; line-height: 1.6; }
 .ob-home-sec { margin-top: 30px; }
 .ob-label { letter-spacing: 0.06em; margin-bottom: 12px; }
-.ob-radar-update { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.ob-radar-update { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.radar-paused { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; color: var(--muted); background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+.radar-paused span { flex: 1; min-width: 0; }
+.link-muted { background: none; border: 0; color: var(--faint); font: inherit; font-size: 13px; cursor: pointer; padding: 4px 6px; border-radius: 6px; }
+.link-muted:hover { color: var(--ink); text-decoration: underline; }
+.link-muted:disabled { opacity: 0.5; cursor: default; }
+
+/* Home = LAUNCHER: 3 thẻ việc-chính to, có mô tả → non-tech nhìn là biết bấm gì. */
+.home-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 6px; }
+.home-action {
+  display: flex; align-items: center; gap: 14px; text-align: left; cursor: pointer;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px;
+  font: inherit; color: inherit; transition: border-color 0.12s, transform 0.06s, background 0.12s;
+}
+.home-action:hover { border-color: var(--accent); transform: translateY(-1px); }
+.home-action.primary { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); background: color-mix(in srgb, var(--accent) 6%, var(--panel)); }
+.home-action .ic { font-size: 26px; flex: none; line-height: 1; }
+.home-action .tx { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.home-action .tx b { font-size: 15.5px; }
+.home-action .tx .d { font-size: 13px; color: var(--muted); line-height: 1.5; }
+.home-nudge {
+  display: block; width: 100%; text-align: left; margin-top: 14px; cursor: pointer; font: inherit;
+  font-size: 14px; font-weight: 500; color: var(--accent-ink);
+  background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line));
+  border-radius: 12px; padding: 13px 16px;
+}
+.home-nudge:hover { filter: brightness(0.98); }
+
+/* Tab "Bảo trì" = gộp Sức khoẻ + Công cụ, phân mục rõ. */
+.care-sec { margin-top: 22px; }
+.care-sec:first-of-type { margin-top: 8px; }
 
 @media (max-width: 900px) {
   .ob-note-layout { grid-template-columns: 1fr; }

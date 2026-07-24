@@ -20,6 +20,28 @@ export async function POST(req: NextRequest) {
   const v = resolveVault("radar");
   const days = Number(body.days) || 7;
   const skipCrawl = !!body.notesOnly; // cho phép chỉ 'gom lại' (không hút tin mới)
+  const action = body.action || "update";
+
+  // TẠM DỪNG / BẬT LẠI / TRẠNG THÁI radar (tiết kiệm token) — không gọi LLM.
+  if (action === "status" || action === "pause" || action === "resume") {
+    try {
+      const payload: Record<string, unknown> = { cmd: "radar_pause", vault: v.dir };
+      if (action !== "status") payload.set = action === "pause";
+      const r = await runBridge(payload, 15_000);
+      return NextResponse.json({ ok: !r.error, paused: !!r.paused, error: r.error });
+    } catch (e) {
+      return NextResponse.json({ ok: false, error: (e as Error).message });
+    }
+  }
+
+  // Cập nhật khi ĐANG TẠM DỪNG → từ chối (khỏi tốn token); UI phải bật lại trước.
+  try {
+    const st = await runBridge({ cmd: "radar_pause", vault: v.dir }, 15_000);
+    if (st.paused) return NextResponse.json({ ok: false, paused: true, error: "paused" });
+  } catch {
+    /* không chặn được thì cứ chạy */
+  }
+
   try {
     let newItems = 0;
     let crawlErr: string | undefined;

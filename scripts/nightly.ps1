@@ -28,14 +28,20 @@ Set-Location $repo
 "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') | ===== NIGHTLY BẮT ĐẦU =====" | Tee-Object -FilePath $log -Append
 
 # 1) Radar: hút tin → gom chủ đề → dọn link sai (df-filter đã chống tái diễn ở tầng autolink)
+# TẠM DỪNG (tiết kiệm token): nếu có marker _meta/.radar_paused → BỎ bước LLM (notes + concepts).
+# Vẫn crawl (0 LLM) để tin về Inbox — bật lại là gom được ngay.
 $env:SB_VAULT_PATH = $radar
+$radarPaused = Test-Path (Join-Path $radar "_Wiki\_meta\.radar_paused")
 Step "radar crawl"       { & $uv run --extra ai sb radar crawl --days 7 --enrich }
-Step "radar notes"       { & $uv run --extra ai sb radar notes }
-Step "radar prune-links" { & $uv run --extra ai sb radar prune-links --apply }
-
-# 2) TỰ XÂY khái niệm: concept nổi trong radar mà CHƯA có trang → vault cá nhân (full) + stub radar
-# --autolink: quét-nối toàn vault CHẬM nhiều phút — chạy đêm không ai chờ nên bật ở đây
-Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 10 --autolink }
+if ($radarPaused) {
+  "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') | radar TẠM DỪNG → bỏ notes + concepts (tiết kiệm token)" | Tee-Object -FilePath $log -Append
+} else {
+  Step "radar notes"       { & $uv run --extra ai sb radar notes }
+  Step "radar prune-links" { & $uv run --extra ai sb radar prune-links --apply }
+  # 2) TỰ XÂY khái niệm: concept nổi trong radar CHƯA có trang → vault cá nhân (full) + stub radar
+  # --autolink: quét-nối toàn vault CHẬM nhiều phút — chạy đêm không ai chờ nên bật ở đây
+  Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 10 --autolink }
+}
 
 # 3) Dreaming trên vault cá nhân (weak-tie + nguồn quên) + DỌN link gãy (ingest hay đẻ dangling)
 $env:SB_VAULT_PATH = $vault

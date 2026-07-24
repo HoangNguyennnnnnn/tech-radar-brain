@@ -1,14 +1,19 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
 import { useLang } from "./LangProvider";
 
-// Nút "Cập nhật radar": crawl (hút tin mới) + notes (LLM gom tin thô → trang chủ đề). Đặt ở
-// Home khi đang xem kho Radar. Bước notes chính là mảnh biến 00_Inbox (raw) thành trang wiki.
+// Radar control: "Cập nhật" (crawl + notes LLM → trang chủ đề) + "Tạm dừng" (tiết kiệm token).
+// Khi tạm dừng: nút cập nhật ẩn, nightly bỏ bước LLM (đọc marker _meta/.radar_paused).
 export function RadarUpdate({ onDone, compact }: { onDone?: () => void; compact?: boolean }) {
   const { t } = useLang();
   const [busy, setBusy] = useState(false);
+  const [paused, setPaused] = useState<boolean | null>(null);
   const [res, setRes] = useState<Awaited<ReturnType<typeof api.radarUpdate>> | null>(null);
+
+  useEffect(() => {
+    api.radarPause().then((r) => setPaused(!!r.paused));
+  }, []);
 
   const run = async () => {
     if (busy) return;
@@ -17,6 +22,7 @@ export function RadarUpdate({ onDone, compact }: { onDone?: () => void; compact?
     try {
       const r = await api.radarUpdate();
       setRes(r);
+      if (r.paused) setPaused(true);
       if (r.ok) onDone?.();
     } catch (e: any) {
       setRes({ ok: false, error: e?.message || String(e) });
@@ -25,18 +31,46 @@ export function RadarUpdate({ onDone, compact }: { onDone?: () => void; compact?
     }
   };
 
+  const togglePause = async () => {
+    if (busy) return;
+    setBusy(true);
+    setRes(null);
+    try {
+      const r = await api.radarPause(!paused);
+      setPaused(!!r.paused);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const btnCls = `btn btn-primary${compact ? " small" : ""}`;
+
   return (
     <>
-      <button className={`btn btn-primary${compact ? " small" : ""}`} onClick={run} disabled={busy}>
-        {busy ? (
-          <>
-            <span className="spinner" /> {t("radar.updating")}
-          </>
-        ) : (
-          <>🔄 {t("radar.update")}</>
-        )}
-      </button>
-      {busy && (
+      {paused ? (
+        <div className="radar-paused">
+          <span>⏸ {t("radar.pausedNote")}</span>
+          <button className={`btn${compact ? " small" : ""}`} onClick={togglePause} disabled={busy}>
+            {busy ? <span className="spinner" /> : <>▶ {t("radar.resume")}</>}
+          </button>
+        </div>
+      ) : (
+        <div className="row" style={{ gap: 10, alignItems: "center" }}>
+          <button className={btnCls} onClick={run} disabled={busy}>
+            {busy ? (
+              <>
+                <span className="spinner" /> {t("radar.updating")}
+              </>
+            ) : (
+              <>🔄 {t("radar.update")}</>
+            )}
+          </button>
+          <button className="link-muted" onClick={togglePause} disabled={busy} title={t("radar.pauseHint")}>
+            ⏸ {t("radar.pause")}
+          </button>
+        </div>
+      )}
+      {busy && !paused && (
         <p className="muted small" style={{ marginTop: 8 }}>
           {t("radar.updatingHint")}
         </p>
@@ -58,7 +92,7 @@ export function RadarUpdate({ onDone, compact }: { onDone?: () => void; compact?
               )}
             </>
           ) : (
-            <>⚠️ {res.error || t("radar.failed")}</>
+            <>⚠️ {res.error === "paused" ? t("radar.pausedNote") : res.error || t("radar.failed")}</>
           )}
         </div>
       )}

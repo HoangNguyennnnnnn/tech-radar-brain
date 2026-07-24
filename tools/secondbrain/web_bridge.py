@@ -354,6 +354,18 @@ def handle(req: dict) -> dict[str, Any]:
                 "archived": r.get("archived", 0), "linked": r.get("linked", 0),
                 "titles": (r.get("titles") or [])[:20], "error": r.get("error")}
 
+    if cmd == "radar_pause":
+        # TẠM DỪNG radar để TIẾT KIỆM TOKEN: marker file _meta/.radar_paused. Có 'set' → ghi/xoá;
+        # luôn trả trạng thái hiện tại. nightly.ps1 + nút Cập nhật đọc marker này để bỏ bước LLM.
+        marker = wiki.meta_dir(vault) / ".radar_paused"
+        if "set" in req:
+            if req.get("set"):
+                marker.parent.mkdir(parents=True, exist_ok=True)
+                marker.write_text("paused\n", encoding="utf-8")
+            elif marker.exists():
+                marker.unlink()
+        return {"paused": marker.exists()}
+
     return {"error": f"unknown cmd: {cmd}"}
 
 

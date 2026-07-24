@@ -23,8 +23,13 @@ export const api = {
   radarUpdate: (opts?: { notesOnly?: boolean }) =>
     jpost<{
       ok?: boolean; newItems?: number; notes?: number; updated?: number;
-      archived?: number; titles?: string[]; error?: string;
+      archived?: number; titles?: string[]; paused?: boolean; error?: string;
     }>(`/api/radar`, { notesOnly: !!opts?.notesOnly }),
+  // Tạm dừng / bật lại / xem trạng thái radar (tiết kiệm token — không gọi LLM).
+  radarPause: (set?: boolean) =>
+    jpost<{ ok?: boolean; paused?: boolean; error?: string }>(`/api/radar`, {
+      action: set === undefined ? "status" : set ? "pause" : "resume",
+    }),
   search: (vault: VaultKey, q: string) =>
     jget(`/api/search?vault=${vault}&q=${encodeURIComponent(q)}`),
   ask: (vault: VaultKey, question: string) => jpost(`/api/ask`, { vault, question }),

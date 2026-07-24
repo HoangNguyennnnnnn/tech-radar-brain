@@ -20,15 +20,14 @@ import { IngestPanel } from "./ui/IngestPanel";
 import { SyncButton } from "./ui/SyncButton";
 import { MODELS } from "@/lib/models";
 
-type View = "home" | "note" | "graph" | "capture" | "ingest" | "tools" | "status";
+type View = "home" | "note" | "graph" | "capture" | "ingest" | "care";
 
 const NAV: { key: View; icon: keyof typeof Icon }[] = [
   { key: "home", icon: "browse" },
   { key: "capture", icon: "ask" },
   { key: "ingest", icon: "ingest" },
   { key: "graph", icon: "radar" },
-  { key: "tools", icon: "tools" },
-  { key: "status", icon: "status" },
+  { key: "care", icon: "status" },
 ];
 
 function HomeView({
@@ -47,9 +46,25 @@ function HomeView({
   onReload: () => void;
 }) {
   const { t } = useLang();
+  const [inboxCount, setInboxCount] = useState<number | null>(null);
+  useEffect(() => {
+    let alive = true;
+    api.status(vault).then((s: any) => alive && setInboxCount(s?.inboxCount ?? null));
+    return () => {
+      alive = false;
+    };
+  }, [vault]);
   const recent = [...pages]
     .sort((a, b) => (b.updated || "").localeCompare(a.updated || ""))
-    .slice(0, 12);
+    .slice(0, 8);
+
+  // 3 việc CHÍNH, mỗi việc 1 thẻ to có mô tả — non-tech nhìn là biết bấm gì.
+  const actions: { icon: string; titleKey: string; descKey: string; go: () => void; primary?: boolean }[] = [
+    { icon: "💬", titleKey: "home.a.ask", descKey: "home.a.askD", go: () => onView("capture"), primary: true },
+    { icon: "➕", titleKey: "home.a.add", descKey: "home.a.addD", go: onAdd },
+    { icon: "📥", titleKey: "home.a.ingest", descKey: "home.a.ingestD", go: () => onView("ingest") },
+  ];
+
   return (
     <div className="ob-home">
       <div className="ob-hero">
@@ -60,34 +75,45 @@ function HomeView({
             count: pages.length,
           })}
         </p>
-        <div className="row">
-          <button className="btn btn-primary" onClick={() => onView("capture")}>
-            {t("home.ask")}
+      </div>
+
+      <div className="home-actions">
+        {actions.map((a) => (
+          <button key={a.titleKey} className={`home-action${a.primary ? " primary" : ""}`} onClick={a.go}>
+            <span className="ic">{a.icon}</span>
+            <span className="tx">
+              <b>{t(a.titleKey)}</b>
+              <span className="d">{t(a.descKey)}</span>
+            </span>
           </button>
-          <button className="btn" onClick={() => onView("graph")}>
-            {t("home.graph")}
-          </button>
-          <button className="btn" onClick={onAdd}>
-            {t("home.add")}
-          </button>
+        ))}
+      </div>
+
+      {vault === "radar" ? (
+        <div className="ob-radar-update">
+          <RadarUpdate onDone={onReload} />
         </div>
-        {vault === "radar" && (
-          <div className="ob-radar-update">
-            <RadarUpdate onDone={onReload} />
+      ) : (
+        inboxCount != null && inboxCount > 0 && (
+          <button className="home-nudge" onClick={() => onView("ingest")}>
+            📥 {t("home.nudge", { n: inboxCount })}
+          </button>
+        )
+      )}
+
+      {recent.length > 0 && (
+        <div className="ob-home-sec">
+          <div className="muted small ob-label">{t("home.recent")}</div>
+          <div className="grid">
+            {recent.map((p) => (
+              <button key={p.title} className="item" onClick={() => onOpen(p.title)}>
+                <div className="t">{p.title}</div>
+                {p.summary && <div className="s">{p.summary}</div>}
+              </button>
+            ))}
           </div>
-        )}
-      </div>
-      <div className="ob-home-sec">
-        <div className="muted small ob-label">{t("home.recent")}</div>
-        <div className="grid">
-          {recent.map((p) => (
-            <button key={p.title} className="item" onClick={() => onOpen(p.title)}>
-              <div className="t">{p.title}</div>
-              {p.summary && <div className="s">{p.summary}</div>}
-            </button>
-          ))}
         </div>
-      </div>
+      )}
     </div>
   );
 }
@@ -389,19 +415,20 @@ export default function App() {
               </div>
               <IngestPanel vault={vault} onOpen={openNote} />
             </div>
-          ) : view === "tools" ? (
+          ) : view === "care" ? (
             <div className="ob-panel">
               <div className="panel-head">
-                <h2>{t("nav.tools")}</h2>
+                <h2>{t("nav.care")}</h2>
+                <p className="muted small">{t("care.desc")}</p>
               </div>
-              <ToolsPanel />
-            </div>
-          ) : view === "status" ? (
-            <div className="ob-panel">
-              <div className="panel-head">
-                <h2>{t("nav.status")}</h2>
+              <div className="care-sec">
+                <div className="muted small ob-label">{t("care.health")}</div>
+                <StatusPanel vault={vault} onOpen={openNote} />
               </div>
-              <StatusPanel vault={vault} onOpen={openNote} />
+              <div className="care-sec">
+                <div className="muted small ob-label">{t("care.tools")}</div>
+                <ToolsPanel />
+              </div>
             </div>
           ) : (
             <HomeView vault={vault} pages={pages} onOpen={openNote} onView={setView} onAdd={openAddMenu} onReload={reloadPages} />

@@ -24,6 +24,7 @@ updated: '2026-07-24'
 Trong khi [[LLMLingua]] là một phương pháp nén chung, [[Latent Context Compilation]] cung cấp một giải pháp biên dịch ngữ cảnh cụ thể cho từng trường hợp (instance-specific compilation) thông qua [[Buffer Tokens]] và [[Self-aligned optimization strategy]], giúp khắc phục [[Generalization Gap]] và bảo toàn tốt hơn các chi tiết tinh tế của ngữ cảnh.
 
 ## Liên quan
+- [[KVzip]]
 - [[Augmentation (LLM)]]
 - [[Pooling method (LCLM)]]
 - [[Encoder-decoder compressor]]

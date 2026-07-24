@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # MuSiQue (Benchmark)
@@ -21,4 +21,5 @@ updated: '2026-07-23'
 *   [[HippoRAG]] đã cho thấy những cải thiện đáng kể về hiệu suất (khoảng 3 điểm) so với các phương pháp [[Retrieval Augmented Generation|RAG]] hiện tại trên bộ dữ liệu [[MuSiQue (Benchmark)]].
 
 ## Liên quan
+- [[LongBench (Benchmark)]]
 - [[RepLiQA]]

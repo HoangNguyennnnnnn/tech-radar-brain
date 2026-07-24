@@ -23,6 +23,7 @@ LLM Serving (Phục vụ [[Large Language Model|Mô hình Ngôn ngữ Lớn]]) l
 -   **Liên hệ tin tức:** Các nghiên cứu gần đây về "Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving)" cho thấy đây là một lĩnh vực kỹ thuật trọng yếu để đưa các LLM từ phòng thí nghiệm ra ứng dụng thực tế một cách hiệu quả về chi phí và hiệu suất.
 
 ## Liên quan
+- [[LongBench (Benchmark)]]
 - [[LLMLingua]]
 - [[LoRA (Low-Rank Adaptation)]]
 - [[Retrieval Augmented Generation]]

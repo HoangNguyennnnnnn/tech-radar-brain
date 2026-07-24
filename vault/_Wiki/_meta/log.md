@@ -1312,3 +1312,78 @@ orphan=6 broken=0 stale=0
 orphan=6 broken=10 stale=0
 
 ## [2026-07-24] query | giải thích toàn bộ hệ thống second brain
+
+## [2026-07-24] update | Nén mô hình ngôn ngữ lớn
+→ merged (1 nguồn)
+
+## [2026-07-24] update | KV Cache
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Latent Context Language Models (LCLMs)
+→ nối LCLM (Latent Context Language Models), Amortized Compression, Context Bottleneck
+
+## [2026-07-24] evolve | Nén ngữ cảnh end-to-end
+→ nối Amortized Compression, KVzip, KV Cache Sharing and Disaggregation
+
+## [2026-07-24] evolve | Nén soft-token
+→ nối Encoder-decoder compressor, Agentic System with Latent Context, Self-aligned optimization strategy
+
+## [2026-07-24] evolve | Nén hard-token
+→ nối Encoder-decoder compressor, Latent token, Cartridges (KV Cache Compression)
+
+## [2026-07-24] evolve | Architecture Search (LCLM)
+→ nối LCLM (Latent Context Language Models), Huấn luyện tiền liên tục (Continual Pre-training), LongBench (Benchmark)
+
+## [2026-07-24] evolve | Agentic System with Latent Context
+→ nối Latent token, Long-Context Language Model Inference, LCLM (Latent Context Language Models)
+
+## [2026-07-24] evolve | Encoder-decoder compressor
+→ nối Latent token, Pooling method (LCLM), KVzip
+
+## [2026-07-24] evolve | Nén KV Cache
+→ nối KV Cache Optimization, Amortized Compression, Context Bottleneck
+
+## [2026-07-24] evolve | Latent token
+→ nối Buffer Tokens, Nén KV Cache, Long-Context Language Model Inference
+
+## [2026-07-24] evolve | RULER (Benchmark)
+→ nối LongBench (Benchmark), LCLM (Latent Context Language Models), LLM-as-Judge Evaluation
+
+## [2026-07-24] evolve | LongBench (Benchmark)
+→ nối LCLM (Latent Context Language Models), LLM Serving, MuSiQue (Benchmark)
+
+## [2026-07-24] evolve | Long-Context Language Model Inference
+→ nối Context Bottleneck, KV Cache Optimization, LCLM (Latent Context Language Models)
+
+## [2026-07-24] evolve | Pooling method (LCLM)
+→ nối Agentic System with Latent Context, Kiến trúc tìm kiếm (Architecture Search), Long-Context Language Model Inference
+
+## [2026-07-24] evolve | Nén mô hình ngôn ngữ lớn
+→ nối KVzip, vLLM, Training-time correction (LLM)
+
+## [2026-07-24] evolve | Kiến trúc tìm kiếm (Architecture Search)
+→ nối Agentic System with Latent Context, Long-Context Language Model Inference, LongBench (Benchmark)
+
+## [2026-07-24] evolve | KV Cache
+→ nối Attention Matching (KV Cache Compression), Encoder-decoder compressor, Nén hard-token
+
+## [2026-07-24] evolve | Qwen3-4B-Instruct-2507
+→ nối Long-Context Language Model Inference, Large Language Model, Llama 3.1 8B
+
+## [2026-07-24] evolve | vLLM
+→ nối KV Cache Optimization, KV Cache Sharing and Disaggregation, Long-Context Language Model Inference
+
+## [2026-07-24] evolve | SGLang
+→ nối KV Cache Optimization, Long-Context Language Model Inference, Nén mô hình ngôn ngữ lớn
+
+## [2026-07-24] evolve | SnapKV
+→ nối KVzip, KV Cache Sharing and Disaggregation, Attention Matching (KV Cache Compression)
+
+## [2026-07-24] evolve | Cartridges (KV Cache Compression)
+→ nối KVzip, SnapKV, Amortized Compression
+
+## [2026-07-24] evolve | KVzip
+→ nối Amortized Compression, Context Bottleneck, LLMLingua
+
+## [2026-07-24] ingest | 2026-07-23_260609659_LCLM-ContextCompression
+→ 22 trang: [[Latent Context Language Models (LCLMs)]], [[Nén ngữ cảnh end-to-end]], [[Nén soft-token]], [[Nén hard-token]], [[Architecture Search (LCLM)]], [[Agentic System with Latent Context]], [[Encoder-decoder compressor]], [[Nén KV Cache]], [[Latent token]], [[RULER (Benchmark)]], [[LongBench (Benchmark)]], [[Long-Context Language Model Inference]], [[Pooling method (LCLM)]], [[Nén mô hình ngôn ngữ lớn]], [[Kiến trúc tìm kiếm (Architecture Search)]], [[KV Cache]], [[Qwen3-4B-Instruct-2507]], [[vLLM]], [[SGLang]], [[SnapKV]], [[Cartridges (KV Cache Compression)]], [[KVzip]] · verify 0 vòng, pin 0 fact

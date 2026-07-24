@@ -11,22 +11,18 @@ updated: '2026-07-24'
 
 # Pooling method (LCLM)
 
-[[Pooling method (LCLM)]] là một toán tử quan trọng trong kiến trúc của [[LCLM (Latent Context Language Models)]]. Nó hoạt động sau khi encoder đã xử lý một cửa sổ token đầu vào.
+[[Pooling method (LCLM)]] là một thành phần kiến trúc quan trọng trong [[Latent Context Language Models (LCLMs)]]. Nó chịu trách nhiệm tổng hợp các trạng thái ẩn từ encoder thành các [[latent token]] (soft token) đại diện cho ngữ cảnh đã nén.
 
-**Chức năng:**
-Nhiệm vụ của [[Pooling method (LCLM)]] là tổng hợp các hidden state cuối cùng của từng token trong một cửa sổ encoder thành một hoặc nhiều [[Latent token]]. Cụ thể, nếu một cửa sổ encoder chứa `W` token đầu vào, toán tử pooling sẽ tổng hợp các hidden state `h(i)1:|wi|` thành `Mi` [[Latent token]] `z(i)1:Mi`, với `Mi` được tính bằng `ceil(|wi| / N)` (trong đó `N` là tỷ lệ nén).
+**Cơ chế:**
+*   **Đầu vào:** Nhận các trạng thái ẩn cuối cùng (final hidden states) `h(i)` cho mỗi token đầu vào trong một cửa sổ encoder `wi`.
+*   **Chức năng:** Tổng hợp các trạng thái ẩn này thành `Mi` [[latent token]] `z(i)`.
+*   **Mục đích:** Giảm số lượng token từ `|wi|` xuống `Mi = ⌈|wi|/N⌉`, trong đó `N` là tỷ lệ nén.
 
-**Tầm quan trọng:**
-[[Pooling method (LCLM)]] là yếu tố then chốt trong việc tạo ra các [[Latent token]] cô đọng, đại diện cho thông tin quan trọng từ một khối ngữ cảnh lớn, từ đó cho phép nén ngữ cảnh hiệu quả.
-
-**Liên kết:**
-*   [[LCLM (Latent Context Language Models)]]
-*   [[Latent token]]
-*   [[Encoder-decoder compressor]]
+**Vai trò trong LCLM:**
+[[Pooling method (LCLM)]] là một phần không thể thiếu của kiến trúc [[encoder-decoder compressor]] của LCLM, cho phép encoder ánh xạ các khối token đầu vào thành một chuỗi nhúng liên tục ngắn hơn, hiệu quả hơn để bộ giải mã tiêu thụ. Việc lựa chọn và thiết kế phương pháp pooling tối ưu là một phần của quá trình [[Architecture Search (LCLM)]].
 
 ## Liên quan
-- [[Nén soft-token]]
-- [[LLMLingua]]
-- [[Qwen3-4B-Instruct-2507]]
-- [[Huấn luyện tiền liên tục (Continual Pre-training)]]
+- [[Long-Context Language Model Inference]]
 - [[Kiến trúc tìm kiếm (Architecture Search)]]
+- [[Agentic System with Latent Context]]
+- [[Encoder-decoder compressor]]

@@ -30,6 +30,11 @@ updated: '2026-07-24'
 [[Latent Context Compilation]] khắc phục [[Generalization Gap]] của [[Amortized Compression]] bằng cách sử dụng một phương pháp biên dịch ngữ cảnh cụ thể cho từng trường hợp (instance-specific compilation) và một [[Self-aligned optimization strategy]] không yêu cầu dữ liệu tổng hợp.
 
 ## Liên quan
+- [[KVzip]]
+- [[Cartridges (KV Cache Compression)]]
+- [[Nén KV Cache]]
+- [[Nén ngữ cảnh end-to-end]]
+- [[Latent Context Language Models (LCLMs)]]
 - [[Latent token]]
 - [[Encoder-decoder compressor]]
 - [[Nén soft-token]]

@@ -11,20 +11,18 @@ updated: '2026-07-24'
 
 # Kiến trúc tìm kiếm (Architecture Search)
 
-[[Kiến trúc tìm kiếm (Architecture Search)]] là một phương pháp luận quan trọng được áp dụng trong quá trình phát triển [[LCLM (Latent Context Language Models)]]. Mục tiêu của nó là xác định các lựa chọn thiết kế tối ưu cho các mô hình nén encoder-decoder.
+[[Kiến trúc tìm kiếm (Architecture Search)]] là một kỹ thuật trong [[Machine Learning]] nhằm tự động tìm kiếm các kiến trúc mạng nơ-ron tối ưu cho một tác vụ cụ thể. Thay vì thiết kế kiến trúc thủ công, quá trình này khám phá một không gian kiến trúc rộng lớn để tìm ra cấu hình hiệu quả nhất.
 
-**Quá trình:**
-Trong bối cảnh LCLM, quá trình này bao gồm việc tiền huấn luyện nhiều biến thể kiến trúc từ đầu (from scratch) trong một môi trường được kiểm soát. Bằng cách đánh giá hiệu suất của các biến thể này, các nhà nghiên cứu có thể đưa ra quyết định sáng suốt về cách thiết kế và huấn luyện các bộ nén encoder-decoder một cách hiệu quả nhất.
+**Ứng dụng trong LCLM:**
+Trong ngữ cảnh của [[Latent Context Language Models (LCLMs)]], một [[Architecture Search (LCLM)]] quy mô lớn đã được thực hiện để xác định các lựa chọn thiết kế tối ưu cho các mô hình [[encoder-decoder compressor]]. Quá trình này bao gồm việc huấn luyện nhiều biến thể từ đầu để tìm ra cách tốt nhất để thiết kế và huấn luyện các bộ nén này, từ đó cải thiện hiệu suất trên các tiêu chí như chất lượng nén, tốc độ và sử dụng bộ nhớ.
 
-**Tầm quan trọng:**
-[[Kiến trúc tìm kiếm (Architecture Search)]] đóng vai trò then chốt trong việc giúp LCLM đạt được hiệu suất cao và nằm trên đường Pareto frontier mới về chất lượng, tốc độ nén và mức sử dụng bộ nhớ.
-
-**Liên kết:**
-*   [[LCLM (Latent Context Language Models)]]
-*   [[Encoder-decoder compressor]]
+**Lợi ích:**
+*   **Tối ưu hóa hiệu suất:** Giúp tìm ra các kiến trúc vượt trội so với thiết kế thủ công.
+*   **Giảm công sức thủ công:** Tự động hóa một phần quan trọng của quá trình thiết kế mô hình.
+*   **Khám phá không gian thiết kế:** Cho phép khám phá các kiến trúc mới và không trực quan.
 
 ## Liên quan
-- [[Kiến trúc Transformer]]
-- [[Latent token]]
+- [[LongBench (Benchmark)]]
+- [[Long-Context Language Model Inference]]
+- [[Agentic System with Latent Context]]
 - [[Pooling method (LCLM)]]
-- [[Qwen3-4B-Instruct-2507]]

@@ -12,7 +12,7 @@ tags:
 - type/concept
 - domain/ai
 type: concept
-updated: 2026-06-22
+updated: '2026-07-24'
 ---
 
 # Large Language Model
@@ -29,6 +29,7 @@ thô **một lần** rồi tổng hợp thành trang wiki (xem [[Tool — Ingest
 rồi tái dùng — tiết kiệm token, kiến thức compounding.
 
 ## Liên quan
+- [[Qwen3-4B-Instruct-2507]]
 - [[Transformer (deep learning)]] — kiến trúc nền của hầu hết LLM.
 - [[Prompt engineering]] — cách "ra lệnh" cho LLM.
 - [[Retrieval Augmented Generation]] · [[GraphRAG]] — bơm ngữ cảnh ngoài vào LLM.

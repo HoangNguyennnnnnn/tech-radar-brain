@@ -21,3 +21,6 @@ updated: '2026-07-24'
 
 **Vai trò trong [[Latent Context Compilation]]:**
 Trong [[Latent Context Compilation]], một module [[LoRA (Low-Rank Adaptation)|LoRA]] tạm thời được sử dụng làm "compiler" để chắt lọc ngữ cảnh dài thành các [[Buffer Tokens]]. Sau khi quá trình biên dịch hoàn tất, module LoRA này sẽ bị loại bỏ, chỉ để lại các [[Buffer Tokens]] làm "bộ nhớ" có thể sử dụng.
+
+## Liên quan
+- [[Latent token]]

@@ -28,6 +28,7 @@ updated: '2026-07-24'
 [[Llama 3.1 8B]] là một ví dụ về cách các [[Large Language Model|LLM]] hiện đại có thể được tận dụng không chỉ để tạo sinh văn bản mà còn để trích xuất các tín hiệu quan trọng, hỗ trợ các tác vụ quản lý tri thức phức tạp như [[Streaming Knowledge Compilation]].
 
 ## Liên quan
+- [[Qwen3-4B-Instruct-2507]]
 - [[LLMLingua]]
 - [[Generation-time correction (LLM)]]
 - [[LLM-as-Judge Evaluation]]

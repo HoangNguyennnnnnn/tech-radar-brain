@@ -18,6 +18,8 @@ updated: '2026-07-24'
 *   [[LCLM (Latent Context Language Models)]]
 
 ## Liên quan
+- [[SnapKV]]
+- [[KV Cache]]
 - [[KV Cache Sharing and Disaggregation]]
 - [[KVzip]]
 - [[KV Cache Optimization]]

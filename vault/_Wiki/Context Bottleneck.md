@@ -25,6 +25,10 @@ updated: '2026-07-24'
 [[Latent Context Compilation]] đề xuất một giải pháp bằng cách chắt lọc các ngữ cảnh dài thành các [[Buffer Tokens]] nhỏ gọn, không trạng thái và có thể di động. Điều này giúp giảm đáng kể độ dài đầu vào thực tế mà mô hình cần xử lý, từ đó giảm chi phí tính toán và bộ nhớ liên quan đến [[KV Cache]], khắc phục [[Context Bottleneck]].
 
 ## Liên quan
+- [[KVzip]]
+- [[Long-Context Language Model Inference]]
+- [[Nén KV Cache]]
+- [[Latent Context Language Models (LCLMs)]]
 - [[Catastrophic Forgetting]]
 - [[Attention Dilution]]
 - [[Context Reconstruction Task]]

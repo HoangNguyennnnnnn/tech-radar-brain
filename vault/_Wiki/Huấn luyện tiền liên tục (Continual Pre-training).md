@@ -25,6 +25,7 @@ Sau khi thực hiện [[Kiến trúc tìm kiếm (Architecture Search)]] để x
 *   [[Large Language Model]]
 
 ## Liên quan
+- [[Architecture Search (LCLM)]]
 - [[Nén mô hình ngôn ngữ lớn]]
 - [[Pooling method (LCLM)]]
 - [[Training-time correction (LLM)]]

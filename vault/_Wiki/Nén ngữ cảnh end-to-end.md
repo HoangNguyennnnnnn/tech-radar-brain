@@ -11,30 +11,25 @@ updated: '2026-07-24'
 
 # Nén ngữ cảnh end-to-end
 
-[[Nén ngữ cảnh end-to-end]] là một thách thức quan trọng trong việc triển khai các hệ thống [[Large Language Model]] (LLM) có tầm nhìn dài (long-horizon). Vấn đề này phát sinh do ngữ cảnh đầu vào, tầm nhìn hoạt động và bộ nhớ có thể tăng lên hàng triệu token, khiến quá trình suy luận bị hạn chế bởi bộ nhớ và độ trễ do sự phát triển của [[KV Cache]].
+[[Nén ngữ cảnh end-to-end]] là một phương pháp tiếp cận tổng quát nhằm giảm kích thước của ngữ cảnh đầu vào cho [[Large Language Model]]s. Mục tiêu chính là giải quyết các nút thắt cổ chai về bộ nhớ và độ trễ phát sinh từ sự phát triển của [[KV Cache]] trong [[Long-Context Language Model Inference]].
 
-**Các phương pháp tiếp cận chính:**
-Các phương pháp nén ngữ cảnh thường được phân loại thành ba nhóm:
-1.  **[[Nén hard-token]]:** Các phương pháp này thường kém hiệu quả hơn so với hai loại còn lại.
-2.  **[[Nén soft-token]]:** Mã hóa các token đầu vào thô thành một chuỗi embedding liên tục ngắn hơn, sau đó được cung cấp cho LLM thay vì ngữ cảnh gốc. [[LCLM (Latent Context Language Models)]] là một ví dụ nổi bật trong nhóm này.
-3.  **[[Nén KV Cache]]:** Giảm dung lượng bộ nhớ của các kích hoạt được lưu trong bộ nhớ cache bằng cách loại bỏ các mục nhập cache.
+**Các loại phương pháp nén ngữ cảnh:**
+1.  **[[Nén hard-token]]**: Các phương pháp này giảm độ dài ngữ cảnh bằng cách chọn hoặc tóm tắt các token thực tế từ chuỗi đầu vào. Nguồn cho thấy chúng thường có hiệu suất kém hơn so với các phương pháp khác.
+2.  **[[Nén soft-token]]**: Các mô hình này mã hóa các token đầu vào thô thành một chuỗi nhúng liên tục ngắn hơn (gọi là [[latent token]] hoặc soft token), sau đó được cung cấp cho bộ giải mã [[Large Language Model]] thay vì ngữ cảnh gốc. [[Latent Context Language Models (LCLMs)]] là một ví dụ nổi bật của phương pháp này.
+3.  **[[Nén KV Cache]]**: Các phương pháp này trực tiếp thao tác với [[KV Cache]] bằng cách loại bỏ các mục nhập cache hoặc huấn luyện một cache nhỏ gọn ngoại tuyến.
+
+**Lợi ích (đặc biệt đối với [[Nén soft-token]]):**
+*   Khả năng nén có thể song song hóa.
+*   Tương thích với các công cụ suy luận [[LLM Serving]] tiêu chuẩn.
+*   Mở rộng khả năng của bộ giải mã vượt xa độ dài ngữ cảnh gốc của nó.
 
 **Thách thức:**
-Ngay cả khi đầu vào nằm trong cửa sổ ngữ cảnh tối đa của mô hình, các mô hình thường gặp khó khăn trong việc sử dụng thông tin đáng tin cậy được phân phối trong các ngữ cảnh dài. Do đó, quản lý ngữ cảnh và bộ nhớ đã trở thành những thách thức mô hình hóa và hệ thống quan trọng.
+*   Duy trì chất lượng mô hình sau khi nén.
+*   Tránh việc huấn luyện chuyên biệt theo miền để đảm bảo tính tổng quát.
 
-**Giải pháp nổi bật:**
-[[LCLM (Latent Context Language Models)]] là một giải pháp tiên tiến thuộc nhóm [[Nén soft-token]], được thiết kế để nén ngữ cảnh hiệu quả mà vẫn duy trì chất lượng mô hình và tương thích với các công cụ suy luận hiện đại.
-
-**Liên kết:**
-*   [[LCLM (Latent Context Language Models)]]
-*   [[Nén soft-token]]
-*   [[Nén KV Cache]]
-*   [[Nén hard-token]]
-*   [[Large Language Model]]
-*   [[KV Cache]]
-*   [[Context Bottleneck]]
+[[Nén ngữ cảnh end-to-end]] là một lĩnh vực quan trọng trong việc cải thiện hiệu quả và khả năng của [[Large Language Model]]s khi xử lý các ngữ cảnh dài, giúp giải quyết vấn đề [[Context Bottleneck]] và [[Lost in the Middle Problem]].
 
 ## Liên quan
-- [[LLMLingua]]
-- [[Nén mô hình ngôn ngữ lớn]]
-- [[KV Cache Optimization]]
+- [[KV Cache Sharing and Disaggregation]]
+- [[KVzip]]
+- [[Amortized Compression]]

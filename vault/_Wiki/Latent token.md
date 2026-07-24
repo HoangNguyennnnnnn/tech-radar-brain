@@ -11,25 +11,19 @@ updated: '2026-07-24'
 
 # Latent token
 
-[[Latent token]] là một chuỗi các embedding liên tục ngắn hơn được tạo ra bởi encoder trong các phương pháp [[Nén soft-token]], đặc biệt là trong kiến trúc [[Encoder-decoder compressor]] như [[LCLM (Latent Context Language Models)]].
+Trong ngữ cảnh của [[Latent Context Language Models (LCLMs)]] và [[Nén soft-token]], [[latent token]] là các nhúng liên tục (continuous embeddings) đại diện cho các khối token đầu vào thô đã được nén. Chúng còn được gọi là "soft token".
 
-**Chức năng:**
-Thay vì cung cấp toàn bộ ngữ cảnh đầu vào gốc cho [[Large Language Model]] (LLM), các [[Latent token]] này được sử dụng làm "ngữ cảnh tiềm ẩn" (latent context) mà decoder tiêu thụ. Chúng đại diện cho một phiên bản nén, cô đọng thông tin từ ngữ cảnh dài ban đầu, giúp giảm đáng kể yêu cầu về bộ nhớ và tính toán.
+**Vai trò:**
+*   **Đại diện nén:** Các [[latent token]] đóng vai trò là một dạng đại diện cô đọng của ngữ cảnh đầu vào dài.
+*   **Đầu vào cho bộ giải mã:** Thay vì cung cấp toàn bộ chuỗi token gốc cho bộ giải mã [[Large Language Model]], một chuỗi ngắn hơn gồm các [[latent token]] được sử dụng làm "ngữ cảnh tiềm ẩn" (latent context). Điều này giúp giảm đáng kể yêu cầu về bộ nhớ và tính toán.
+*   **Tạo bởi Encoder:** Trong kiến trúc [[encoder-decoder compressor]] của LCLM, encoder xử lý các khối token đầu vào và một [[Pooling method (LCLM)]] tổng hợp các trạng thái ẩn thành các [[latent token]] này.
 
-**Quá trình tạo ra:**
-Trong [[LCLM (Latent Context Language Models)]], encoder xử lý các khối token đầu vào. Sau đó, một [[Pooling method (LCLM)]] tổng hợp các hidden state từ các token này thành một hoặc nhiều [[Latent token]]. Các [[Latent token]] này sau đó được một [[Adapter (LCLM)]] chiếu sang không gian embedding của decoder.
-
-**Liên kết:**
-*   [[LCLM (Latent Context Language Models)]]
-*   [[Nén soft-token]]
-*   [[Encoder-decoder compressor]]
-*   [[Pooling method (LCLM)]]
-*   [[Adapter (LCLM)]]
-*   [[Large Language Model]]
+Việc sử dụng [[latent token]] là chìa khóa để đạt được [[Nén ngữ cảnh end-to-end]] hiệu quả mà vẫn bảo toàn chất lượng mô hình.
 
 ## Liên quan
-- [[Kiến trúc tìm kiếm (Architecture Search)]]
-- [[Amortized Compression]]
-- [[Context Reconstruction Task]]
-- [[Huấn luyện tiền liên tục (Continual Pre-training)]]
+- [[Long-Context Language Model Inference]]
+- [[Nén KV Cache]]
+- [[Buffer Tokens]]
+- [[Encoder-decoder compressor]]
+- [[Agentic System with Latent Context]]
 - [[Nén hard-token]]

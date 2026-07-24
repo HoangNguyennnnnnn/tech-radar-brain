@@ -11,36 +11,26 @@ updated: '2026-07-24'
 
 # Nén soft-token
 
-[[Nén soft-token]] là một phương pháp nén ngữ cảnh trong [[Large Language Model]] (LLM) bằng cách mã hóa các token đầu vào thô thành một chuỗi các embedding liên tục ngắn hơn, được gọi là [[Latent token]]. Chuỗi embedding này sau đó được cung cấp cho LLM thay thế cho ngữ cảnh gốc.
+[[Nén soft-token]] là một danh mục các phương pháp [[Nén ngữ cảnh end-to-end]] trong đó các token đầu vào thô được mã hóa thành một chuỗi nhúng liên tục ngắn hơn (thường được gọi là "soft token" hoặc [[latent token]]). Chuỗi nhúng này sau đó được cung cấp cho bộ giải mã [[Large Language Model]] thay cho ngữ cảnh gốc.
+
+**Cơ chế hoạt động:**
+Các phương pháp này thường sử dụng kiến trúc [[encoder-decoder compressor]]. Encoder xử lý chuỗi đầu vào dài, và một [[Pooling method (LCLM)]] tổng hợp thông tin thành các nhúng tiềm ẩn (latent embeddings). Các nhúng này sau đó được truyền đến bộ giải mã.
 
 **Ưu điểm:**
-*   **Song song hóa:** Quá trình nén có thể được thực hiện song song.
-*   **Tương thích:** Được hỗ trợ bởi các công cụ suy luận LLM tiêu chuẩn.
-*   **Mở rộng ngữ cảnh:** Cho phép mở rộng khả năng của decoder vượt xa độ dài ngữ cảnh tự nhiên của nó.
+*   **Song song hóa:** Quá trình nén có thể được thực hiện song song, cải thiện hiệu quả.
+*   **Tương thích:** Hỗ trợ bởi các công cụ suy luận [[LLM Serving]] tiêu chuẩn, không yêu cầu thay đổi kiến trúc phức tạp.
+*   **Mở rộng ngữ cảnh:** Cho phép bộ giải mã xử lý ngữ cảnh dài hơn nhiều so với giới hạn cửa sổ ngữ cảnh tự nhiên của nó.
 
-**Hạn chế trước đây:**
-Các phương pháp [[Nén soft-token]] trước đây thường đối mặt với sự đánh đổi:
-*   Làm giảm đáng kể khả năng của mô hình ngôn ngữ cơ sở.
-*   Phụ thuộc vào huấn luyện theo miền cụ thể để duy trì hiệu quả, khiến chúng không thể chuyển giao giữa các tác vụ.
-*   Chưa được đánh giá trên các benchmark ngữ cảnh dài với các tác vụ đòi hỏi chi tiết tinh vi trong toàn bộ ngữ cảnh, như RULER (Benchmark).
+**Hạn chế (của các phương pháp trước đây):**
+*   **Giảm chất lượng:** Thường làm giảm đáng kể khả năng của mô hình ngôn ngữ cơ sở.
+*   **Phụ thuộc miền:** Yêu cầu huấn luyện chuyên biệt theo miền để duy trì hiệu quả, làm giảm tính tổng quát.
+*   **Tiền xử lý offline:** Nhiều phương pháp dựa vào tiền xử lý offline, không phù hợp cho các ứng dụng thời gian thực.
+*   **Đánh giá hạn chế:** Không phải lúc nào cũng được đánh giá trên các benchmark ngữ cảnh dài, thông tin dày đặc như [[RULER (Benchmark)]], vốn đòi hỏi sự hiểu biết chi tiết.
 
-**Tiến bộ với [[LCLM (Latent Context Language Models)]]:**
-[[LCLM (Latent Context Language Models)]] đã khắc phục những hạn chế này thông qua huấn luyện quy mô lớn, end-to-end. LCLMs chứng minh rằng một bộ nén soft-token trực tuyến duy nhất có thể xử lý mạnh mẽ các đầu vào không đồng nhất tổng quát trong khi vẫn khớp chặt chẽ với hành vi không nén của mô hình.
-
-**So sánh với [[Nén KV Cache]]:**
-Không giống như [[Nén KV Cache]], các phương pháp [[Nén soft-token]] hoàn toàn tương thích với các framework suy luận mã nguồn mở hiện đại như vLLM và SGLang.
-
-**Liên kết:**
-*   [[LCLM (Latent Context Language Models)]]
-*   [[Nén ngữ cảnh end-to-end]]
-*   [[Nén KV Cache]]
-*   [[Latent token]]
-*   [[Encoder-decoder compressor]]
-*   [[Large Language Model]]
-*   RULER (Benchmark)
+**Ví dụ nổi bật:**
+[[Latent Context Language Models (LCLMs)]] là một ví dụ tiên phong trong việc khắc phục những hạn chế này, cung cấp một bộ nén tổng quát, không phụ thuộc tác vụ, có khả năng bảo toàn hiệu suất của mô hình cơ sở.
 
 ## Liên quan
-- [[Pooling method (LCLM)]]
-- [[Amortized Compression]]
-- [[LLMLingua]]
-- [[Nén mô hình ngôn ngữ lớn]]
+- [[Self-aligned optimization strategy]]
+- [[Agentic System with Latent Context]]
+- [[Encoder-decoder compressor]]

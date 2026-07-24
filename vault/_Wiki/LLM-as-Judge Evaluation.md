@@ -28,6 +28,7 @@ Trong nghiên cứu về [[WiCER]], phương pháp [[LLM-as-Judge Evaluation]] �
 **Liên quan:** [[WiCER]], [[Large Language Model]], [[Fact Pinning]].
 
 ## Liên quan
+- [[RULER (Benchmark)]]
 - [[Llama 3.1 8B]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Wiki Compiler]]

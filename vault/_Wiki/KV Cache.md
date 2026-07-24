@@ -1,8 +1,9 @@
 ---
-source_count: 2
+source_count: 3
 sources:
 - '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
+- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
 status: draft
 tags:
 - type/concept
@@ -28,6 +29,9 @@ Việc quản lý [[KV Cache]] hiệu quả là rất quan trọng cho suy luậ
 **Liên quan:** [[Transformer (deep learning)]], [[Large Language Model]], [[Full-context KV cache inference]], [[Cache-Augmented Generation (CAG)]], [[KV Cache Optimization]], [[KV Cache Sharing and Disaggregation]], [[LLM Serving]].
 
 ## Liên quan
+- [[Nén hard-token]]
+- [[Encoder-decoder compressor]]
+- [[Attention Matching (KV Cache Compression)]]
 - [[SnapKV]]
 - [[Two-Vault Model (LLM Wiki)]]
 - [[Nén mô hình ngôn ngữ lớn]]
@@ -56,3 +60,18 @@ Trong một [[Kiến trúc Transformer|Transformer]], mỗi token đầu vào đ
 *   **Ngân sách token:** Việc điền trước [[KV Cache]] phải tuân thủ một "fixed token budget" (ngân sách token cố định), điều này là một thách thức chính trong [[Streaming Knowledge Compilation]] khi phải quyết định thông tin nào là quan trọng nhất để đưa vào.
 
 [[KV Cache]] là một công nghệ nền tảng cho phép các [[Large Language Model|LLM]] hoạt động hiệu quả, và việc tận dụng nó để lưu trữ tri thức đã biên dịch là một chiến lược quan trọng trong việc phát triển các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] hiệu suất cao.
+
+## Cập nhật [2026-07-24]
+
+[[KV Cache]] là một cơ chế bộ nhớ được sử dụng trong các [[Kiến trúc Transformer]] của [[Large Language Model]]s để lưu trữ các cặp khóa (Key) và giá trị (Value) của các token đã được xử lý trước đó. Điều này giúp tránh tính toán lại các phép toán attention cho mỗi token mới trong quá trình tạo sinh, từ đó tăng tốc độ suy luận.
+
+**Vấn đề nút thắt cổ chai:**
+*   **Tăng trưởng tuyến tính:** Kích thước của [[KV Cache]] tăng tuyến tính với độ dài ngữ cảnh. Đối với [[Long-Context Language Model Inference]], khi ngữ cảnh đầu vào và working horizon mở rộng đến hàng triệu token, [[KV Cache]] trở thành một nút thắt cổ chai nghiêm trọng về bộ nhớ và độ trễ.
+*   **Hạn chế triển khai:** Ngay cả khi đầu vào nằm trong cửa sổ ngữ cảnh tối đa của mô hình, việc quản lý [[KV Cache]] vẫn là một thách thức lớn đối với các hệ thống [[LLM Serving]] sản xuất.
+
+**Giải pháp:**
+Để giải quyết vấn đề này, nhiều phương pháp đã được phát triển, bao gồm:
+*   [[Nén KV Cache]]: Các kỹ thuật trực tiếp giảm kích thước của cache bằng cách loại bỏ các mục nhập hoặc nén chúng. Tuy nhiên, các phương pháp này thường có những hạn chế về khả năng tương thích với các công cụ suy luận hiện đại như [[vLLM]] và [[SGLang]].
+*   [[Nén ngữ cảnh end-to-end]]: Các phương pháp như [[Latent Context Language Models (LCLMs)]] nén toàn bộ ngữ cảnh đầu vào thành các [[latent token]] trước khi chúng được đưa vào mô hình, từ đó giảm đáng kể áp lực lên [[KV Cache]] của bộ giải mã.
+
+Việc quản lý và tối ưu hóa [[KV Cache]] là một yếu tố then chốt để đạt được hiệu suất cao và khả năng mở rộng trong các ứng dụng [[Large Language Model]] hiện đại.

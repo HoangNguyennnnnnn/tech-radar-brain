@@ -11,19 +11,23 @@ updated: '2026-07-24'
 
 # KVzip
 
-[[KVzip]] là một phương pháp [[Nén KV Cache]] được thiết kế để giảm dung lượng bộ nhớ của [[KV Cache]].
+[[KVzip]] là một phương pháp [[Nén KV Cache]] được thiết kế để giảm kích thước của [[KV Cache]] trong [[Large Language Model]]s.
+
+**Cơ chế:**
+[[KVzip]] phân bổ ngân sách loại bỏ (eviction budgets) không đồng đều trên các attention head và layer của [[Kiến trúc Transformer]].
 
 **Hạn chế:**
-Một trong những hạn chế chính của [[KVzip]] là nó phân bổ ngân sách loại bỏ (eviction budgets) không đồng đều trên các attention head và layer. Do đó, [[KVzip]] không thể giảm chiều dài chuỗi (sequence-length dimension) của [[KV Cache]]. Thay vào đó, nó che các vị trí bị loại bỏ trong tính toán attention, làm mất đi lợi ích về bộ nhớ và thông lượng của các công cụ paged-attention hiện đại. Điều này khiến nó khó tích hợp với các công cụ suy luận hiện đại như vLLM hoặc SGLang.
+*   **Không giảm chiều dài chuỗi:** Do cách phân bổ ngân sách loại bỏ, [[KVzip]] không thể giảm chiều dài chuỗi của [[KV Cache]]. Thay vào đó, nó che các vị trí bị loại bỏ trong tính toán attention.
+*   **Không tương thích với engine hiện đại:** Hạn chế này khiến [[KVzip]] khó tích hợp với các công cụ suy luận hiện đại như [[vLLM]] hoặc [[SGLang]], vốn giả định một độ dài chuỗi chia sẻ trên toàn bộ cache và tận dụng các tối ưu hóa như PagedAttention để đạt được lợi ích về bộ nhớ và thông lượng.
 
-**Liên kết:**
-*   [[Nén KV Cache]]
-*   [[KV Cache]]
-*   [[LCLM (Latent Context Language Models)]]
+Nghiên cứu về [[Latent Context Language Models (LCLMs)]] đã nhấn mạnh rằng các phương pháp [[Nén soft-token]] như LCLMs cung cấp một giải pháp tương thích hoàn toàn với các framework suy luận mã nguồn mở, khắc phục những hạn chế mà [[KVzip]] và các phương pháp [[Nén KV Cache]] tương tự gặp phải.
 
 ## Liên quan
-- [[Attention Matching (KV Cache Compression)]]
-- [[KV Cache Sharing and Disaggregation]]
-- [[KV Cache Optimization]]
+- [[LLMLingua]]
+- [[Context Bottleneck]]
+- [[Amortized Compression]]
 - [[Cartridges (KV Cache Compression)]]
 - [[SnapKV]]
+- [[Nén mô hình ngôn ngữ lớn]]
+- [[Encoder-decoder compressor]]
+- [[Nén ngữ cảnh end-to-end]]

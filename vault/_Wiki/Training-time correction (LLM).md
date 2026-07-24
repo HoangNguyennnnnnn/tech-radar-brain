@@ -24,6 +24,7 @@ updated: '2026-07-24'
 Mặc dù các phương pháp này có thể cải thiện đáng kể hiệu suất, chúng thường đòi hỏi tài nguyên tính toán lớn và dữ liệu huấn luyện đặc biệt để đạt được hiệu quả tối ưu.
 
 ## Liên quan
+- [[Nén mô hình ngôn ngữ lớn]]
 - [[Huấn luyện tiền liên tục (Continual Pre-training)]]
 - [[LLMLingua]]
 - [[LoRA (Low-Rank Adaptation)]]

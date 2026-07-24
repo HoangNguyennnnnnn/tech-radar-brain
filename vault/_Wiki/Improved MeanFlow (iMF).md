@@ -12,40 +12,81 @@ type: concept
 updated: '2026-07-24'
 ---
 
-# Improved MeanFlow (iMF)
+- **Type**: Mô hình tạo sinh dòng chảy / Fastforward Generative Model
+- **Summary**: Phương pháp Improved MeanFlow (iMF) cải tiến khung làm việc MeanFlow (MF) gốc nhằm giải quyết thách thức về mục tiêu huấn luyện phụ thuộc mạng và cơ chế Classifier-Free Guidance (CFG) cố định scale. iMF đạt 1.72 FID chỉ với 1 bước đánh giá hàm (1-NFE) trên ImageNet 256×256 khi huấn luyện từ đầu không qua chắt lọc (distillation).
+- **Authors**: Zhengyang Geng, Yiyang Lu, Zongze Wu, Eli Shechtman, J. Zico Kolter, Kaiming He (CMU, MIT, Adobe, THU - arXiv:2512.02012v1 [cs.CV], 2025).
+- **Aliases**: iMF, Improved MeanFlow, improved MeanFlow (iMF)
 
-- Type: Mô hình tạo sinh / Phương pháp học dòng chảy (Generative Model / Flow-based Method)
-- Summary: Phương pháp cải tiến MeanFlow (iMF) giúp tối ưu hóa việc tạo sinh hình ảnh chất lượng cao chỉ với một lần đánh giá hàm (1-NFE) trên [[ImageNet Benchmark and Datasets]], đạt 1.72 FID.
-- Aliases: iMF, Improved MeanFlow method, improved MeanFlow (iMF)
+## Nền tảng và Công thức Cốt lõi
 
-## Cơ sở Toán học và Công thức Cốt lõi
-Phương pháp [[Flow Matching]] chuẩn học trường vận tốc di chuyển từ phân phối tiền nghiệm đến phân phối dữ liệu qua lịch trình tuyến tính $z_t = (1-t)x + t e$. Mạng $v_\theta$ được tối ưu thông qua v-loss:
-\[ \mathcal{L} = \mathbb{E}_{t,x,e} \| v_\theta(z_t, t) - (e - x) \|^2 \]
+Phương pháp [[Flow Matching]] (FM) học trường vận tốc di chuyển từ phân phối tiền nghiệm $p_{\text{prior}}$ sang phân phối dữ liệu $p_{\text{data}}$ qua lịch trình tuyến tính:
+$$z_t = (1-t)x + t e, \quad x \sim p_{\text{data}}, \quad e \sim p_{\text{prior}}$$
 
-Khái niệm [[MeanFlow]] định nghĩa trường vận tốc trung bình giữa hai thời điểm $r$ và $t$:
-\[ u(z_t, r, t) = \frac{1}{t-r} \int_r^t v(z_\tau) d\tau \]
-Identity của MeanFlow được biểu diễn qua phương trình:
-\[ u(z_t) = v(z_t) - (t-r) \frac{d}{dt} u(z_t) \]
-Đạo theo thời gian của $u$ được tính bằng tích chập Jacobian-vector JVP:
-\[ \frac{d}{dt} u(z_t) = \partial_z u(z_t) v(z_t) + \partial_t u(z_t) \triangleq \mathrm{JVP}(u; v) \]
+Vận tốc điều kiện $v_c = e - x$. FM tối ưu hóa mạng $v_\theta$ thông qua v-loss:
+$$\mathcal{L}_{\text{FM}} = \mathbb{E}_{t,x,e} \| v_\theta(z_t, t) - (e - x) \|^2$$
 
-Mục tiêu tối ưu hóa gốc của MeanFlow sử dụng hàm mục tiêu:
-\[ \mathbb{E}_{t,r,x,e} \| u_\theta - \mathrm{sg}(u_{\mathrm{tgt}}) \|^2 \]
-với mục tiêu $u_{\mathrm{tgt}} = (e - x) - (t-r) \mathrm{JVP}(u_\theta; e-x)$. 
+Mô hình [[MeanFlow]] (MF) định nghĩa trường vận tốc trung bình $u(z_t, r, t)$ giữa hai thời điểm $r$ và $t$:
+$$u(z_t, r, t) \triangleq \frac{1}{t-r} \int_r^t v(z_\tau) d\tau$$
 
-Để khắc phục hiện tượng mất ổn định và phương sai cao của hàm mất mát MeanFlow gốc, improved MeanFlow (iMF) định nghĩa hàm hợp tái tham số hóa $V_\theta$:
-\[ V_\theta(z_t) \triangleq u_\theta(z_t) + (t-r) \mathrm{JVP}_{\mathrm{sg}}(u_\theta; v_\theta) \]
-trong đó cả $u_\theta$ và $v_\theta$ đều nhận $z_t$ làm đầu vào duy nhất. Điều kiện biên được xác định bởi quan hệ $v(z_t, t) \equiv u(z_t, t, t)$.
+Để tránh việc tích phân phức tạp khi huấn luyện, MF sử dụng đẳng thức MeanFlow Identity:
+$$u(z_t) = v(z_t) - (t-r) \frac{d}{dt} u(z_t)$$
+trong đó đạo hàm theo thời gian $\frac{d}{dt} u(z_t)$ được tính bằng Tích chập Jacobian-Vector (JVP):
+$$\frac{d}{dt} u(z_t) = \partial_z u(z_t) v(z_t) + \partial_t u(z_t) \triangleq \mathrm{JVP}(u; v)$$
 
-## Kiến trúc và Cấu hình Biến thể
-improved MeanFlow (iMF) cung cấp nhiều biến thể kiến trúc từ cơ bản đến siêu lớn (XL), vận hành trên không gian tiềm ẩn của VAE tokenizer (tạo ra latent kích thước $32 \times 32 \times 4$ từ ảnh $256 \times 256 \times 3$). Các mô hình được huấn luyện với kích thước batch 256 hoặc 1024, sử dụng bộ tối ưu hóa Adam (với tham số $\beta_1 = 0.9$, $\beta_2 = 0.95$), learning rate $0.0001$, warmup trong 10 epoch, trọng số suy giảm (weight decay) $0.0$, dropout $0.0$, và hệ số phân rã EMA $\mathrm{decay} = 0.9999$.
+### Hạn chế của MeanFlow (MF) gốc
+1. **Mục tiêu phụ thuộc mạng**: MF gốc thay thế vận tốc lề $v(z_t)$ bằng vận tốc điều kiện $v_c = e - x$ và $u$ bằng dự đoán mạng $u_\theta$, tạo ra mục tiêu huấn luyện:
+   $$u_{\text{tgt}} = (e - x) - (t-r) \mathrm{JVP}(u_\theta; e - x)$$
+   $$\mathcal{L}_{\text{MF}} = \mathbb{E}_{t,r,x,e} \| u_\theta - \mathrm{sg}(u_{\text{tgt}}) \|^2$$
+   Do đầu vào của hàm hợp chứa $e - x$ (không chỉ $z_t$), bài toán không phải là một bài toán hồi quy chuẩn, dẫn đến phương sai rất cao và hàm mất mát không giảm theo thời gian huấn luyện.
+2. **Guidance cố định**: MF gốc cố định hệ số Classifier-Free Guidance (CFG) $\omega$ trước khi huấn luyện, làm mất đi tính linh hoạt khi suy luận.
 
-Các cải tiến kiến trúc như loại bỏ `adaLN-zero` giúp giảm 1/3 kích thước mô hình (từ 133M xuống 89M tham số cho cấu hình Base), đồng thời tích hợp chiến lược điều kiện hóa đa token (in-context conditioning) gồm 8 token cho class và 4 token cho mỗi điều kiện khác. Việc tích hợp các kỹ thuật [[Transformer (deep learning)]] hiện đại như SwiGLU, RMSnorm (Root mean square layer normalization), và RoPE nâng cao đáng kể chất lượng tạo sinh.
+## Các Cải tiến Chính trong Improved MeanFlow (iMF)
 
-## Kết quả Hiệu năng và Benchmark
-Thực nghiệm đánh giá thực hiện trên ImageNet độ phân giải $256 \times 256$ với 50.000 mẫu (`FID-50K`).
+### 1. Re-parameterization: MeanFlow dưới dạng v-loss
+iMF biến đổi đẳng thức MeanFlow Identity thành bài toán dự đoán vận tốc tức thời $v(z_t)$:
+$$v(z_t) = u(z_t) + (t-r) \frac{d}{dt} u(z_t)$$
 
-| Model | Độ sâu (Depth) | Chiều rộng (Width) | Số tham số | Gflops | FID (1-NFE) | Inception Score (IS) |
+Định nghĩa hàm hợp tái tham số $V_\theta$:
+$$V_\theta(z_t) \triangleq u_\theta(z_t) + (t-r) \mathrm{JVP}_{\text{sg}}(u_\theta; v_\theta)$$
+
+Hàm mục tiêu trở thành hồi quy v-loss chuẩn với mục tiêu độc lập mạng $(e - x)$:
+$$\mathcal{L}_{\text{iMF}} = \mathbb{E}_{t,r,x,e} \| V_\theta(z_t) - (e - x) \|^2$$
+
+Để xác định $v_\theta$ làm đầu vào cho JVP:
+- **Biến thể Điều kiện biên (Boundary condition)**: Sử dụng quan hệ $v(z_t, t) \equiv u(z_t, t, t)$, do đó $v_\theta(z_t, t) = u_\theta(z_t, t, t)$ mà không tốn thêm tham số.
+- **Biến thể Auxiliary v-head**: Thêm một head phụ chung bộ nhớ ngoại trừ $L=8$ lớp cuối để dự đoán $v_\theta$, kết hợp loss phụ $\mathcal{L}_{\text{aux}} = \| v_\theta - (e - x) \|^2$. Head này chỉ dùng khi huấn luyện.
+
+### 2. Linh hoạt hóa Classifier-Free Guidance (CFG)
+iMF đưa scale $\omega$ và khoảng thời gian áp dụng CFG $[t_{\min}, t_{\max}]$ vào làm điều kiện đầu vào của mạng: $\Omega = \{\omega, t_{\min}, t_{\max}\}$.
+Vận tốc guidance được tính:
+$$v_{\text{cfg}} = (e - x) + \left(1 - \frac{1}{\omega}\right) \left( u_\theta(z_t \mid t, t, c) - u_\theta(z_t \mid t, t, \emptyset) \right)$$
+- Khi huấn luyện, $\omega$ được lấy mẫu ngẫu nhiên từ phân phối lũy thừa $\omega \sim p(\omega) \propto \omega^{-\beta}$ ($\beta = 1$ hoặc $2$) trên khoảng $[1.0, 8.0]$.
+- Khoảng CFG: $t_{\min} \sim U[0, 0.5]$ và $t_{\max} \sim U[0.5, 1.0]$. Khi $t \notin [t_{\min}, t_{\max}]$, đặt $\omega = 1.0$.
+
+### 3. In-Context Conditioning & Cải tiến Kiến trúc
+- **Loại bỏ `adaLN-zero`**: Thay thế cơ chế cộng embedding của `adaLN-zero` bằng việc nối các token điều kiện theo chiều chuỗi (In-context conditioning).
+- **Phân bổ Token điều kiện**: 8 token cho nhãn lớp $c$, 4 token cho thời gian $(r, t)$, 4 token cho CFG scale $\omega$, và 4 token cho CFG interval.
+- **Tối ưu dung lượng**: Giảm 1/3 số lượng tham số so với baseline `adaLN-zero` (ví dụ iMF-B/2 giảm từ 133M xuống 89M).
+- **Thành phần bổ sung**: Tích hợp SwiGLU, RMSnorm, RoPE (Rotary Position Embedding) giới thiệu từ [[Attention Is All You Need]], zero residual-block initialization ($\gamma = 0$) và khởi tạo trọng số tuyến tính $\mathcal{N}(0, \sigma^2)$ với $\sigma^2 = 0.1 / \text{fan\_in}$.
+
+## Kết quả Thực nghiệm trên ImageNet 256×256
+
+Mô hình hoạt động trên không gian tiềm ẩn VAE tokenizer (tạo ra latent $32 \times 32 \times 4$ từ ảnh $256 \times 256 \times 3$).
+
+### 1. Phân tích Ablation Study (iMF-B/2, 240 epochs)
+| Cấu hình / Cải tiến | FID (1-NFE w/o CFG) | FID (1-NFE w/ CFG) | Số tham số |
+| :--- | :--- | :--- | :--- |
+| **Original MF [12]** | 32.69 | 6.17 | 131M |
+| **iMF $V_\theta$ (boundary condition)** | 29.42 | 5.97 | 131M |
+| **iMF $V_\theta$ (auxiliary head)** | 30.76 | 5.68 | 131M |
+| **+ $\omega$-condition** | 25.15 | 5.52 | 131M |
+| **+ $\Omega$-condition (CFG interval)** | 20.95 | 4.57 | 131M |
+| **In-context conditioning (no adaLN-zero)** | - | 4.09 | 89M |
+| **+ SwiGLU, RMSnorm, RoPE** | - | 3.82 | 89M |
+| **+ Huấn luyện dài hơn (640 epochs)** | - | 3.39 | 89M |
+
+### 2. So sánh Hệ thống với Original MeanFlow (1-NFE)
+| Model | Depth | Width | Tham số | GFLOPs | FID (1-NFE) ↓ | IS ↑ |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **MF-B/2** | 12 | 768 | 131M | 23.1 | 6.17 | 208.0 |
 | **MF-M/2** | 16 | 1024 | 308M | 54.0 | 5.01 | 252.0 |
@@ -54,93 +95,13 @@ Thực nghiệm đánh giá thực hiện trên ImageNet độ phân giải $256
 | **iMF-B/2** | 12 | 768 | 89M | 24.9 | 3.39 | 255.3 |
 | **iMF-M/2** | 24 | 768 | 174M | 49.9 | 2.27 | 257.7 |
 | **iMF-L/2** | 32 | 1024 | 409M | 116.4 | 1.86 | 276.6 |
-| **iMF-XL/2** | 48 | 1024 | 610M | 174.6 | 1.72 | 282.0 |
+| **iMF-XL/2** | 48 | 1024 | 610M | 174.6 | **1.72** | **282.0** |
 
-Phương pháp đạt được 1.72 FID chỉ với một lần đánh giá hàm duy nhất (1-NFE) khi huấn luyện hoàn toàn từ đầu, mang lại cải thiện tương đối 50% so với MeanFlow nguyên bản. Khi nới lỏng NFE lên 2, iMF đạt mức FID là 1.54.
+### 3. So sánh SoTA trên ImageNet 256×256 (Trained from scratch)
+- **1-NFE**: iCT-XL/2 (34.24), Shortcut-XL/2 (10.60), MeanFlow-XL/2 (3.43), TiM-XL/2 (3.26), $\alpha$-Flow-XL/2+ (2.58), **iMF-XL/2 (1.72)**.
+- **2-NFE**: iCT-XL/2 (20.30), IMM-XL/2 (7.77), MeanFlow-XL/2+ (2.20), $\alpha$-Flow-XL/2+ (1.95), **iMF-XL/2 (1.54)**.
 
-## Liên quan
-- [[Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy]]
-- [[ImageNet và Các Tài liệu Tham khảo Liên quan]]
-- [[Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác]]
-
-## Cập nhật [2026-07-24]
-
-## Cập nhật từ truy vấn (Reactive CEGAR)
-
-> Câu hỏi: giải thích improved mean flow là gì ?
-
-**Fact đã pin:**
-- **Cơ chế "Funnel Retrieval"**: Một kỹ thuật cascade nhất quán cho phép tinh chỉnh danh sách ứng viên (shortlist) thông qua việc lặp lại quá trình xếp hạng lại (re-ranking) và lọc (shortlisting) với các biểu diễn có dung lượng tăng dần, giúp đạt độ chính xác tương đương single-shot 2048-dim với hiệu suất tính toán cao hơn 128 lần.
-- **Khả năng phân tích "Hardness" của dữ liệu**: MRL có thể được sử dụng như một phương pháp để phân tích độ khó của việc phân loại giữa các thực thể và xác định các nút thắt thông tin (information bottlenecks) thông qua việc quan sát sự bất đồng (disagreement) giữa các kích thước biểu diễn khác nhau.
-- **Tính chất nội suy (Interpolation behavior)**: Mặc dù MRL chỉ tối ưu hóa cho $O(\log(d))$ kích thước lồng nhau, các biểu diễn ở các kích thước trung gian (không được tối ưu trực tiếp) vẫn thể hiện hành vi nội suy thông tin, cung cấp sự linh hoạt tối đa cho việc triển khai thích ứng.
-
-Improved Mean Flows: On the Challenges of Fastforward Generative Models
-Zhengyang Geng1,2,3,* Yiyang Lu4,2,∗ Zongze Wu3 Eli Shechtman3 J. Zico Kolter1 Kaiming He2
-1CMU 2MIT 3Adobe 4THU
-Abstract
-MeanFlow (MF) has recently been established as a frame-
-work for one-step generative modeling. However, its “fastfor-
-ward” nature introduces key challenges in both the training
-objective and the guidance mechanism. First, the original
-MF’s training target depends not only on the underlying
-ground-truth fields but also on the network itself. To address
-this issue, we recast the objective as a loss on the instanta-
-neous velocity v, re-parameterized by a network that predicts
-the average velocity u. Our reformulation yields a more stan-
-dard regression problem and improves the training stability.
-Second, the original MF fixes the classifier-free guidance
-scale during training, which sacrifices flexibility. We tackle
-this issue by formulating guidance as explicit condition-
-ing variables, thereby retaining flexibility at test time. The
-diverse conditions are processed through in-context condi-
-tioning, which reduces model size and benefits performance.
-Overall, ourimproved MeanFlow(iMF) method, trained en-
-tirely from scratch, achieves1.72FID with a single function
-evaluation (1-NFE) on ImageNet 256×256. iMF substan-
-tially outperforms prior methods of this kind and closes the
-gap with multi-step methods while using no distillation. We
-hope our work will further advance fastforward generative
-modeling as a stand-alone paradigm.
-1. Introduction
-Diffusion models [42, 18, 45] and their flow-based vari-
-ants [30, 31, 1] are highly effective for generative modeling.
-These models can be viewed as solving a differential equa-
-tion (e.g.,an ODE) that maps a prior distribution to the data
-distribution. Because these equations are typically solved
-using multi-step numerical solvers, the generation process
-requires a certain number of function evaluations (NFEs).
-Recently, encouraging progress [46, 43, 11, 32, 10, 61,
-12] has been made toward reducing sampling steps in
-diffusion/flow-based models. Using the concept from physi-
-cal simulation, these models can be thought of asfastforward
-*Equal contribution. Part of this work was done when Z. Geng was
-interning at Adobe and MIT, and when Y . Lu was interning at MIT.
-(a) Original MeanFlow
- (b) Improved MeanFlow
-Figure 1.Conceptual comparison. Original MeanFlow (MF) [ 12]
-predictsaverage velocity u by a network uθ. As the ground-truth
-u is unknown, original MF substitutes u with the network’s own
-prediction. We show that the original MF objective is equivalent
-to a loss on theinstantaneous velocity v (namely, v-loss), but re-
-parameterized by the neural networkuθ (namely, u-pred), as shown
-in(a). This re-parameterization, encompassed within the gray box,
-is determined bythe MeanFlow identity[ 12]. This reformulation
-reveals that the input to the compound function (in the gray box) is
-not only the noisy data (here, z), but also the conditional velocity
-(e−x ), which is not a standard regression problem. In(b), our
-improved objective is conceptually v-loss re-parameterized by u-
-pred, taking only the legitimate inputz.
-approximations to the underlying differential equations. The
-resulting fastforward models are capable of generating in a
-very few or even one step. To achieve this goal, the training
-objectives are formulated as look-ahead mappings that oper-
-ate across large time intervals, and various approximations
-have been proposed to address this challenging problem.
-In this work, we take a deeper look at the recently pro-
-posed MeanFlow (MF) framework [12]. In MF, instead of
-learning theinstantaneous velocityfield (denoted by v) un-
-derlying the ODE, the model learns anaverage velocityfield
-(denoted by u) across time steps. To avoid infeasible inte-
-gration during training, MF reformulates the problem into a
-differential relation between the instantaneous and average
-velocity fields. This relation,
+## Liên kết Khái niệm
+- [[Coarse-to-fine representations]]
+- [[Matryoshka Representation Learning (MRL)]]
+- [[Attention Is All You Need]]

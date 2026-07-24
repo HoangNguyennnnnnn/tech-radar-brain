@@ -145,6 +145,9 @@
 "Improved MeanFlow (iMF)": [
 "**Cơ chế \"Funnel Retrieval\"**: Một kỹ thuật cascade nhất quán cho phép tinh chỉnh danh sách ứng viên (shortlist) thông qua việc lặp lại quá trình xếp hạng lại (re-ranking) và lọc (shortlisting) với các biểu diễn có dung lượng tăng dần, giúp đạt độ chính xác tương đương single-shot 2048-dim với hiệu suất tính toán cao hơn 128 lần.",
 "**Khả năng phân tích \"Hardness\" của dữ liệu**: MRL có thể được sử dụng như một phương pháp để phân tích độ khó của việc phân loại giữa các thực thể và xác định các nút thắt thông tin (information bottlenecks) thông qua việc quan sát sự bất đồng (disagreement) giữa các kích thước biểu diễn khác nhau.",
-"**Tính chất nội suy (Interpolation behavior)**: Mặc dù MRL chỉ tối ưu hóa cho $O(\\log(d))$ kích thước lồng nhau, các biểu diễn ở các kích thước trung gian (không được tối ưu trực tiếp) vẫn thể hiện hành vi nội suy thông tin, cung cấp sự linh hoạt tối đa cho việc triển khai thích ứng."
+"**Tính chất nội suy (Interpolation behavior)**: Mặc dù MRL chỉ tối ưu hóa cho $O(\\log(d))$ kích thước lồng nhau, các biểu diễn ở các kích thước trung gian (không được tối ưu trực tiếp) vẫn thể hiện hành vi nội suy thông tin, cung cấp sự linh hoạt tối đa cho việc triển khai thích ứng.",
+"Kiến trúc transformer được giới thiệu trong bài báo \"Attention Is All You Need\".",
+"Bài báo \"Attention Is All You Need\" được viết bởi Vaswani et al. (tám nhà nghiên cứu của Google).",
+"Bài báo giới thiệu kiến trúc transformer được xuất bản tại NeurIPS vào năm 2017."
 ]
 }

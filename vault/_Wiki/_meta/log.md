@@ -4237,3 +4237,12 @@ query-driven: pin 3 fact → Improved MeanFlow (iMF)
 
 ## [2026-07-24] fix-links | 18 trang
 gỡ 18 link gãy/self
+
+## [2026-07-24] consolidate | Improved MeanFlow (iMF)
+→ 8948→6662 ký tự, 2 trang (tách 1, raw 3, verify 1 vòng pin 6)
+
+## [2026-07-24] consolidate | Case 2 — MERGE (nguồn khác bổ sung)
+→ 1409→2072 ký tự, 1 trang (tách 0, raw 0)
+
+## [2026-07-24] consolidate | Case 3 — Re-ingest (ghi đè trang của nguồn)
+→ 1208→1238 ký tự, 1 trang (tách 0, raw 0)

@@ -852,7 +852,36 @@ def wiki_dedupe(
     console.print(tbl)
     console.print(
         f"[dim]{len(dupes)} cặp nghi trùng — bản trùng chiếm chỗ top-k khi search. "
-        "Duyệt rồi gộp bằng wiki_update (BỔ SUNG vào bản GIỮ) hoặc gộp tay.[/]"
+        "Duyệt rồi gộp: [b]sb wiki merge \"<GIỮ>\" \"<GỘP>\" --apply[/].[/]"
+    )
+
+
+@wiki_app.command("merge")
+def wiki_merge(
+    keep: str = typer.Argument(..., help="Trang GIỮ (đích)"),
+    drop: str = typer.Argument(..., help="Trang GỘP vào keep rồi xoá"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định DRY-RUN)"),
+) -> None:
+    """GỘP 2 trang wiki trùng nghĩa (zero-loss + redirect [[link]], 0 LLM) — nửa APPLY của dedupe.
+
+    Union novel-only drop→keep (không mất fact, không phình), redirect mọi [[drop]]→[[keep]] khắp
+    _Wiki, xoá drop, reindex. DUYỆT cặp trước (bỏ cặp liên-quan-nhưng-khác-scope). DRY-RUN mặc định.
+    """
+    from . import wiki
+
+    vault = get_settings().vault_path
+    r = wiki.merge_pages(vault, keep, drop, apply=apply)
+    if r.get("error"):
+        console.print(f"[red]{r['error']}[/]")
+        return
+    if not apply:
+        console.print(
+            f"[yellow]DRY-RUN[/]: gộp [[{r['drop']}]] → [[{r['keep']}]] "
+            f"({r['refs']} link sẽ redirect). Thêm [b]--apply[/] để ghi."
+        )
+        return
+    console.print(
+        f"[green]✓ Gộp [[{r['drop']}]] → [[{r['keep']}]][/]: redirect {r['redirected']} link."
     )
 
 

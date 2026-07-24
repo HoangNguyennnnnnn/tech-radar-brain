@@ -2415,6 +2415,12 @@ def _acronym(s: str) -> str:
     return "".join(w[0] for w in words) if len(words) >= 2 else ""
 
 
+def _sorted_norm(s: str) -> str:
+    """`_norm_name` + SẮP XẾP từ → khớp bất chấp THỨ TỰ ('Benchmark and Datasets' == 'Datasets
+    and Benchmarks'). Nền cho dedup near-dup do pipeline đặt tên đảo từ khi có tài liệu mới."""
+    return " ".join(sorted(_norm_name(s).split()))
+
+
 def _page_aliases(meta: dict) -> list[str]:
     """Đọc `aliases:`/`alias:` (chuẩn Obsidian) từ frontmatter — list hoặc chuỗi đơn."""
     a = meta.get("aliases", meta.get("alias")) or []
@@ -2467,7 +2473,18 @@ def resolve_link_target(
             return amap[cand]
     norm_to_title = {_norm_name(p.title): p.title for p in pages}
     near = difflib.get_close_matches(_norm_name(name), list(norm_to_title), n=1, cutoff=fuzzy)
-    return norm_to_title[near[0]] if near else None
+    if near:
+        return norm_to_title[near[0]]
+    # (4) Đảo THỨ TỰ từ: 'ImageNet Benchmark and Datasets' ↔ '… Datasets and Benchmarks'.
+    # So trên tập-từ-đã-sort (cutoff cao + ≥3 token) → bắt near-dup pipeline đặt tên đảo, KHÔNG
+    # gộp nhầm khái niệm khác (differ bởi TỪ chứ không phải thứ tự — vd Generation vs Training).
+    qs = _sorted_norm(name)
+    if len(qs.split()) >= 3:
+        sorted_to_title = {_sorted_norm(p.title): p.title for p in pages}
+        near2 = difflib.get_close_matches(qs, list(sorted_to_title), n=1, cutoff=0.9)
+        if near2:
+            return sorted_to_title[near2[0]]
+    return None
 
 
 def resolve_action(vault: str | Path, title: str, *, body: str = "") -> dict:
@@ -2974,6 +2991,47 @@ def enrich_thin_pages(
         else:
             done.append(r)
     return {"enriched": done, "skipped": skipped, "count": len(done)}
+
+
+def merge_pages(vault: str | Path, keep: str, drop: str, *, apply: bool = False) -> dict:
+    """GỘP trang ``drop`` vào ``keep`` (zero-loss + redirect [[link]], 0 LLM). DRY-RUN mặc định.
+
+    Nửa APPLY của ``find_duplicates``: (1) ``merge_page`` union novel-only drop→keep (KHÔNG mất
+    fact, KHÔNG phình vì bỏ đoạn trùng); (2) xoá file drop; (3) redirect ``[[drop]]``/``[[drop|
+    nhãn]]`` → keep khắp _Wiki; (4) sanitize keep (gỡ self-link do redirect) + reindex. Thứ tự
+    ghi-keep→xoá-drop→redirect: self-link trong body hút vào KHÔNG gãy. Kiểm chứng: lint broken==0.
+    """
+    keep_t, drop_t = safe_title(keep), safe_title(drop)
+    wdir = wiki_dir(vault)
+    keep_fp, drop_fp = wdir / f"{keep_t}.md", wdir / f"{drop_t}.md"
+    if keep_t == drop_t:
+        return {"error": "keep và drop trùng nhau"}
+    if not keep_fp.exists():
+        return {"error": f"không thấy trang giữ: {keep_t}"}
+    if not drop_fp.exists():
+        return {"error": f"không thấy trang gộp: {drop_t}"}
+    pat = re.compile(r"\[\[" + re.escape(drop_t) + r"(?=\]\]|\|)")
+    refs = sum(len(pat.findall(f.read_text("utf-8"))) for f in wdir.glob("*.md"))
+    report = {"keep": keep_t, "drop": drop_t, "refs": refs, "apply": apply}
+    if not apply:
+        return report
+    drop_note = load_note(drop_fp)
+    merge_page(vault, keep_t, drop_note.body, sources=list(drop_note.meta.get("sources") or []))
+    drop_fp.unlink()                                   # xoá TRƯỚC redirect (self-link hút OK)
+    redirected = 0
+    for f in wdir.glob("*.md"):
+        new, n = pat.subn("[[" + keep_t, f.read_text("utf-8"))
+        if n:
+            redirected += n
+            f.write_text(new, encoding="utf-8")
+    kn = load_note(keep_fp)                             # gỡ self-link [[keep]] do redirect body
+    ctx = build_link_sanitize_ctx(vault)
+    save_note(Note(path=keep_fp, meta=kn.meta, body=sanitize_wikilinks(
+        kn.body, page_title=keep_t, allowed=ctx.allowed | {keep_t}, alias_map=ctx.alias_map)))
+    rebuild_index(vault)
+    log_event(vault, "merge", drop_t, f"→ gộp vào [[{keep_t}]], redirect {redirected} link")
+    report["redirected"] = redirected
+    return report
 
 
 def pages_referencing(vault: str | Path, title: str) -> list[str]:

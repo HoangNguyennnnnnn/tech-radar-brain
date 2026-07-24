@@ -1588,3 +1588,42 @@ def test_wiki_read_can_open_raw_source(tmp_path: Path):
     assert any(str(lk).startswith("source:") for lk in pages[0]["links"])
     raws = wiki.wiki_read(tmp_path, ["source:00_Inbox/paper.md"])
     assert raws and raws[0].get("raw") and "NGUYÊN VĂN RAW" in raws[0]["body"]
+
+
+def test_resolve_action_catches_word_reorder_dup(tmp_path: Path):
+    # Pipeline đặt tên đảo từ cho CÙNG khái niệm → phải gộp (update), không tách trang trùng.
+    _page(tmp_path, "ImageNet Benchmark and Datasets", "về imagenet")
+    r = wiki.resolve_action(tmp_path, "ImageNet Datasets and Benchmarks", body="nội dung khác")
+    assert r["action"] == "update" and r["target"] == "ImageNet Benchmark and Datasets"
+
+
+def test_resolve_action_wont_merge_distinct_concepts(tmp_path: Path):
+    # False-positive guard: khác TỪ (Generation vs Training), không phải thứ tự → KHÔNG gộp nhầm.
+    _page(tmp_path, "Generation-time correction (LLM)", "sửa lúc sinh")
+    r = wiki.resolve_action(tmp_path, "Training-time correction (LLM)", body="sửa lúc huấn luyện")
+    assert r["action"] == "add"
+
+
+def test_merge_pages_zero_loss_redirect_and_clean(tmp_path: Path):
+    _page(tmp_path, "ImageNet Benchmark and Datasets", "Fact A quan trọng riêng.")
+    _page(tmp_path, "ImageNet Datasets and Benchmarks", "Fact B riêng biệt khác.")
+    _page(tmp_path, "Ref", "Xem [[ImageNet Datasets and Benchmarks]] để biết thêm.")
+    r = wiki.merge_pages(
+        tmp_path, "ImageNet Benchmark and Datasets", "ImageNet Datasets and Benchmarks", apply=True
+    )
+    assert r["redirected"] >= 1
+    assert not (tmp_path / "_Wiki" / "ImageNet Datasets and Benchmarks.md").exists()   # drop xoá
+    keep = wiki.load_note(tmp_path / "_Wiki" / "ImageNet Benchmark and Datasets.md").body
+    assert "Fact A" in keep and "Fact B" in keep                     # zero-loss union
+    ref = wiki.load_note(tmp_path / "_Wiki" / "Ref.md").body
+    assert "[[ImageNet Benchmark and Datasets]]" in ref              # link redirect
+    assert wiki.lint(tmp_path).broken_links == []                    # 0 link gãy sau merge
+
+
+def test_merge_pages_dry_run_counts_only(tmp_path: Path):
+    _page(tmp_path, "Keep", "a")
+    _page(tmp_path, "Drop", "b")
+    _page(tmp_path, "R", "trỏ [[Drop]].")
+    r = wiki.merge_pages(tmp_path, "Keep", "Drop", apply=False)
+    assert r["refs"] == 1 and "redirected" not in r
+    assert (tmp_path / "_Wiki" / "Drop.md").exists()                 # dry-run KHÔNG xoá

@@ -208,6 +208,33 @@ def test_apply_lang_vietnamese_is_noop():
         assert p == "giữ nguyên bằng TIẾNG VIỆT" and sys is None
 
 
+def test_epistemic_status_grades_provenance():
+    # per-page confidence (0-LLM): evergreen/≥2 nguồn=solid; có nguồn/trích=developing; 0=weak.
+    assert wiki.epistemic_status({"status": "evergreen"}, "không nguồn gì") == "solid"
+    assert wiki.epistemic_status({"source_count": 3}, "x") == "solid"
+    assert wiki.epistemic_status({"source_count": 1}, "x") == "developing"
+    assert wiki.epistemic_status({}, "xem [[bm25|BM25]] để rõ") == "developing"   # trích inline
+    assert wiki.epistemic_status({}, "theo https://arxiv.org/abs/1 thì...") == "developing"  # URL
+    assert wiki.epistemic_status({"source_count": 0}, "claim treo không nguồn") == "weak"
+
+
+def test_lint_flags_weak_provenance_concept(tmp_path):
+    wdir = wiki.wiki_dir(tmp_path)
+    wdir.mkdir(parents=True, exist_ok=True)
+    # concept 0 nguồn + không trích inline → weak_support; concept có trích → KHÔNG bị cờ.
+    (wdir / "Treo.md").write_text(
+        "---\ntype: concept\nupdated: '2026-07-24'\nsource_count: 0\n---\n# Treo\n\nClaim.",
+        encoding="utf-8",
+    )
+    (wdir / "Vung.md").write_text(
+        "---\ntype: concept\nupdated: '2026-07-24'\nsource_count: 0\n---\n# Vung\n\n"
+        "Theo [[paper|Paper X]] thì đúng.",
+        encoding="utf-8",
+    )
+    rep = wiki.lint(tmp_path)
+    assert "Treo" in rep.weak_support and "Vung" not in rep.weak_support
+
+
 def test_unlink_broken_links_removes_dangling_keeps_valid(tmp_path):
     # Vault 2 trang: A trỏ [[B]] (tồn tại, GIỮ) + [[Trang ma]] và [[Trang ma|nhãn]] (không có → GỠ).
     wdir = wiki.wiki_dir(tmp_path)

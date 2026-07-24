@@ -658,6 +658,7 @@ class LintReport:
     sensitive_notes: list[str] = field(default_factory=list)  # bị loại khỏi retrieval/persona
     missing_meta: list[str] = field(default_factory=list)  # entity/concept thiếu aliases/summary
     review_overdue: list[str] = field(default_factory=list)  # review_by quá hạn → đề xuất archive
+    weak_support: list[str] = field(default_factory=list)  # provenance yếu (epistemic per-page)
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -675,10 +676,33 @@ class LintReport:
             ("Sensitive note (bị loại khỏi retrieval/persona)", self.sensitive_notes),
             ("Entity/concept thiếu aliases/summary (nền auto-link đa ngữ)", self.missing_meta),
             ("review_by quá hạn (đề xuất archive — temporal hygiene)", self.review_overdue),
+            ("Provenance yếu (epistemic: 0 nguồn + 0 trích inline)", self.weak_support),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
         return "\n".join(out)
+
+
+def epistemic_status(meta: dict, body: str) -> str:
+    """Độ vững PROVENANCE của 1 trang (0-LLM, từ tín hiệu sẵn có) — per-page "confidence".
+
+    Bổ trợ ``coverage_label`` (đếm nguồn) + Error Book ``unsupported_fact`` (LLM, opt-in).
+    Trả:
+      · 'solid'      — evergreen HOẶC ≥2 nguồn (đã củng cố).
+      · 'developing' — có nguồn (≥1) và/hoặc có trích [[nguồn|nhãn]]/URL inline.
+      · 'weak'       — 0 nguồn VÀ không trích nguồn inline → claim treo, cần củng cố.
+    ``has_cite``: [[slug|nhãn]] (link CÓ nhãn = trích nguồn đọc-được) hoặc URL trong thân.
+    """
+    status = str(meta.get("status", "")).lower()
+    if status == "evergreen":
+        return "solid"
+    sc = int(meta.get("source_count") or 0)
+    if sc >= 2:
+        return "solid"
+    has_cite = bool(re.search(r"\[\[[^\]]*\|", body)) or "http" in body
+    if sc >= 1 or has_cite:
+        return "developing"
+    return "weak"
 
 
 def archive_page(vault: str | Path, title: str) -> dict:
@@ -752,6 +776,11 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
             not p.meta.get("aliases") or not str(p.meta.get("summary", "")).strip()
         ):
             rep.missing_meta.append(p.title)
+        # Epistemic (per-page confidence): trang concept/entity provenance YẾU (0 nguồn + không
+        # trích [[nguồn]] inline) → claim treo, đề xuất củng cố. 0 LLM, ít nhiễu (radar/nav bỏ qua).
+        if str(p.meta.get("type")) in ("entity", "concept") and \
+                epistemic_status(p.meta, p.body) == "weak":
+            rep.weak_support.append(p.title)
         # Chỉ tính khi có CỜ mâu thuẫn thật (callout/marker) trên trang TRI THỨC — trang
         # hướng dẫn/bản đồ giải thích marker thì bỏ qua (tránh false-positive).
         if str(p.meta.get("type")) not in _NAV_TYPES and \

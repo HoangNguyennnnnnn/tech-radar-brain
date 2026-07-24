@@ -23,7 +23,6 @@ export function StatusPanel({
   const { t } = useLang();
   const [s, setS] = useState<any>(null);
   const [linting, setLinting] = useState(false);
-  const [relinking, setRelinking] = useState(false);
   const [fixing, setFixing] = useState(false);
 
   useEffect(() => {
@@ -40,30 +39,31 @@ export function StatusPanel({
     setLinting(false);
   };
 
-  const relink = async () => {
-    setRelinking(true);
+  const fixLinks = async () => {
+    // Một nút "Sửa": (1) gỡ link gãy/self → chữ thường, (2) autolink tên trang còn thiếu.
+    setFixing(true);
     setMsg("");
     try {
-      const r = await fetch("/api/tools", {
+      const fixed = await api.fixLinks(vault);
+      if (fixed.error) {
+        setMsg("⚠️ " + fixed.error);
+        return;
+      }
+      const linked = await fetch("/api/tools", {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ action: "autolink", vault }),
       }).then((x) => x.json());
-      setMsg(r.error ? "⚠️ " + r.error : t("status.linkResult", { n: r.links ?? 0 }));
-      await runLint();
-    } catch (e: any) {
-      setMsg("⚠️ " + (e.message || String(e)));
-    } finally {
-      setRelinking(false);
-    }
-  };
-
-  const fixLinks = async () => {
-    setFixing(true);
-    setMsg("");
-    try {
-      const r = await api.fixLinks(vault);
-      setMsg(r.error ? "⚠️ " + r.error : t("status.fixLinksResult", { n: r.unlinked ?? 0 }));
+      if (linked.error) {
+        setMsg("⚠️ " + linked.error);
+        return;
+      }
+      setMsg(
+        t("status.fixAllResult", {
+          unlinked: fixed.unlinked ?? 0,
+          linked: linked.links ?? 0,
+        }),
+      );
       await runLint();
     } catch (e: any) {
       setMsg("⚠️ " + (e.message || String(e)));
@@ -121,7 +121,7 @@ export function StatusPanel({
             <Icon.obsidian width={15} height={15} /> {t("status.openObsidian")}
           </a>
         )}
-        <button className="btn" onClick={runLint} disabled={linting || relinking}>
+        <button className="btn" onClick={runLint} disabled={linting || fixing}>
           {linting ? (
             <>
               <span className="spinner" /> {t("status.linting")}
@@ -130,26 +130,15 @@ export function StatusPanel({
             t("status.lint")
           )}
         </button>
-        <button className="btn btn-primary" onClick={relink} disabled={relinking || linting}>
-          {relinking ? (
+        <button className="btn btn-primary" onClick={fixLinks} disabled={fixing || linting}>
+          {fixing ? (
             <>
-              <span className="spinner" /> {t("status.autolinking")}
+              <span className="spinner" /> {t("status.fixingAll")}
             </>
           ) : (
-            t("status.autolink")
+            t("status.fixAll")
           )}
         </button>
-        {lint && lint.broken_links > 0 && (
-          <button className="btn" onClick={fixLinks} disabled={fixing || linting || relinking}>
-            {fixing ? (
-              <>
-                <span className="spinner" /> {t("status.fixingLinks")}
-              </>
-            ) : (
-              t("status.fixLinks")
-            )}
-          </button>
-        )}
       </div>
 
       {msg && <div className="notice ok" style={{ marginTop: 14 }}>{msg}</div>}

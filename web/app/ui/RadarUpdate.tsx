@@ -12,7 +12,8 @@ export function RadarUpdate({ onDone, compact }: { onDone?: () => void; compact?
   const [res, setRes] = useState<Awaited<ReturnType<typeof api.radarUpdate>> | null>(null);
 
   useEffect(() => {
-    api.radarPause().then((r) => setPaused(!!r.paused));
+    // .catch: worker chết/route cũ → đừng để unhandled rejection; coi như chưa dừng.
+    api.radarPause().then((r) => setPaused(!!r.paused)).catch(() => setPaused(false));
   }, []);
 
   const run = async () => {
@@ -37,7 +38,11 @@ export function RadarUpdate({ onDone, compact }: { onDone?: () => void; compact?
     setRes(null);
     try {
       const r = await api.radarPause(!paused);
-      setPaused(!!r.paused);
+      if (r.error) setRes({ ok: false, error: r.error });
+      else setPaused(!!r.paused);
+    } catch (e: any) {
+      // 1 thông báo gọn thay vì lỗi tùm lum (thường do worker chưa restart sau khi đổi code).
+      setRes({ ok: false, error: (e?.message || String(e)) + " — thử tắt/mở lại web (npm run dev)." });
     } finally {
       setBusy(false);
     }

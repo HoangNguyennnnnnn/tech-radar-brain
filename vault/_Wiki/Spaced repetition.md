@@ -8,33 +8,19 @@ sources:
 - '[[Spaced_repetition|Spaced repetition]]'
 - 00_Inbox\Spaced_repetition.md
 status: review
-summary: 'Kỹ thuật học dùng flashcard: thẻ khó hiện dày, thẻ dễ hiện thưa dần — khai
-  thác spacing effect.'
 tags:
 - type/concept
-- domain/pkm
 type: concept
 updated: '2026-07-24'
 ---
 
 # Spaced repetition
 
-**Spaced repetition (lặp lại ngắt quãng)** là kỹ thuật học tập dựa trên bằng chứng, thường được thực hiện với flashcard. Kỹ thuật này khai thác hiện tượng tâm lý [[Spacing effect]] bằng cách hiển thị các flashcard mới hoặc khó thường xuyên hơn (dày hơn), trong khi các flashcard cũ hoặc dễ được hiển thị ít thường xuyên hơn (thưa dần) nhằm tăng tốc độ học tập và ghi nhớ.
+Type: Kỹ thuật học tập (Learning Technique) | Aliases: Lặp lại ngắt quãng, Spaced repetition, Flashcard learning
+Spaced repetition là một kỹ thuật học tập dựa trên bằng chứng khoa học (evidence-based learning technique), thường được thực hiện thông qua hệ thống thẻ ghi nhớ (flashcards). 
 
-## Nguyên lý hoạt động
-- Dựa trên [[Forgetting curve]] (đường quên) của Ebbinghaus.
-- **Nguyên lý cốt lõi:** Ôn lại ngay trước khi quên để tối ưu hóa khả năng lưu trữ thông tin (retention).
+## Cơ chế hoạt động và Tối ưu hóa
+Phương pháp này tận dụng hiệu quả tâm lý học gọi là [[spacing effect]] (hiệu ứng khoảng cách). Trong quá trình ôn tập, các thẻ ghi nhớ mới được giới thiệu hoặc các thẻ có độ khó cao hơn sẽ được hiển thị với tần suất thường xuyên hơn. Ngược lại, những thẻ cũ hơn và ít khó hơn sẽ được giảm tần suất xuất hiện. Việc phân bổ thời gian thông minh này đã được chứng minh là làm tăng đáng kể tốc độ học tập (rate of learning).
 
-## Thuật toán & Công cụ
-- **Thuật toán:** Leitner system (hộp flashcard), SM-2 (SuperMemo), FSRS (Anki).
-- **Công cụ:** Anki, SuperMemo, Mochi, RemNote.
-
-## Vai trò trong dự án
-Là cơ sở của [[Learning Layers (LLM Wiki)]]: biến wiki từ "kho tra cứu tĩnh" thành "người thầy" — sinh flashcard từ trang wiki rồi nhắc theo lịch. Vault này đã cài đặt plugin [[Obsidian (software)|obsidian]]-spaced-repetition.
-
-## Liên quan
-- [[Forgetting curve]] — lý do cần lặp lại.
-- [[Learning Layers (LLM Wiki)]] · [[Personal Knowledge Management]]
-
-## Nguồn
-- Wikipedia: Spaced repetition
+## Liên kết hệ thống
+- Spaced repetition có mối liên hệ mật thiết với các mô hình ghi nhớ dài hạn như Spaced repetition, [[Spacing effect]] và các hệ thống quản lý tri thức cá nhân ([[Personal Knowledge Management]]).

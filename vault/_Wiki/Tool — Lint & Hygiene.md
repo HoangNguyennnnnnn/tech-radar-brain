@@ -1,7 +1,8 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
+- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
 status: evergreen
 tags:
 - type/guide
@@ -45,7 +46,6 @@ Trang `moc`/`guide` bị **loại** khỏi orphan / weak-tie / coverage → tài
 - Agent: `wiki_lint` (trả đủ 9 nhóm).
 - CLI: `sb wiki lint` · `sb wiki measure --report`.
 
-## Cập nhật [2026-07-24]
 
 **Tool — Lint & Hygiene** (bao gồm các công cụ thuộc nhóm **[[Knowledge base]] Linting**) là tập hợp các giải pháp tự động kiểm tra tính nhất quán, phát hiện liên kết hỏng, tìm kiếm trang mồ côi (orphan pages), kiểm tra thuật ngữ không đồng nhất và xác định các lỗ hổng bao phủ (coverage gaps) trong các [[Knowledge base|cơ sở tri thức]] định dạng Markdown.
 
@@ -56,3 +56,8 @@ Các công cụ tiêu biểu trong danh mục này bao gồm:
 - **`Vale`**: Trợ lý kiểm tra văn phong (prose linter) mang phong cách kiểm tra mã nguồn vào văn bản tự nhiên, hỗ trợ thiết lập quy tắc tùy chỉnh.
 
 Việc duy trì vệ sinh dữ liệu thông qua các công cụ này giúp đảm bảo hệ thống [[LLM Wiki Pattern by Andrej Karpathy]] luôn sạch sẽ, tối ưu hóa hiệu suất cho [[AI Agent]] và các thuật toán tìm kiếm.
+
+
+- Type: Maintenance Tool / Quality Control
+- Aliases: `Lint operation`, `Wiki health-check`, `Kiểm tra lỗi wiki`
+- Summary: Thao tác kiểm tra sức khỏe giúp LLM phát hiện mâu thuẫn, thông tin lỗi thời và trang mồ côi trong wiki.

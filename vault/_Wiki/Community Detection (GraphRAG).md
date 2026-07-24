@@ -20,6 +20,8 @@ Community Detection (GraphRAG) là một kỹ thuật được áp dụng trong 
 Đây là một bước quan trọng trong quy trình hoạt động của [[GraphRAG]], giúp chuyển đổi dữ liệu đồ thị phức tạp thành thông tin dễ hiểu và có thể truy vấn ở cấp độ cao hơn.
 
 ## Liên quan
+- [[Graph database]]
+- [[Louvain Community Detection]]
 - [[Knowledge base]]
 - [[Named entity recognition]]
 - [[Ontology (information science)]]

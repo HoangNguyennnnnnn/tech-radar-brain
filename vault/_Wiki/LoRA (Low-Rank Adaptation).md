@@ -28,6 +28,8 @@ Trong framework [[Latent Context Compilation]], LoRA được sử dụng một 
 *   **Hiệu quả**: Tận dụng tính hiệu quả của LoRA để thực hiện quá trình biên dịch mà không tốn quá nhiều tài nguyên.
 
 ## Liên quan
+- [[Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh]]
+- [[Disposable LoRA module]]
 - [[LLM Serving]]
 - [[LLMLingua]]
 - [[Training-time correction (LLM)]]

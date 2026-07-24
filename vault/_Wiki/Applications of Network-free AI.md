@@ -44,5 +44,9 @@ Bài toán dự đoán vị trí các số 0 trên đường phân giác tới h
 Ba ứng dụng này bao phủ từ dữ liệu chuỗi thời gian thực nghiệm nhiễu loạn (cá), dữ liệu hỗn loạn sinh ra từ mô hình xác định (hệ điều khiển), đến các chuỗi số nguyên tố phức tạp (toán học). Qua đó, [[Network-free AI]] không chỉ là một lý thuyết toán học về [[Statistically Consistent Interpolation]], mà là một công cụ thực tế mạnh mẽ, mang lại giải pháp cho các vấn đề đạo đức và minh bạch như [[Credit Assignment in Generative AI]].
 
 ## Liên quan
+- [[Non-neural Network AI and Alternative Approaches]]
+- [[Ứng dụng Kiểm soát Tối ưu và Dự đoán Riemann Zeta]]
+- [[Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert]]
+- [[Hilbert Kernel Estimator và Khung sinh khối Không mạng]]
 - [[AI without networks]]
 - [[Non-neural network artificial intelligence]]

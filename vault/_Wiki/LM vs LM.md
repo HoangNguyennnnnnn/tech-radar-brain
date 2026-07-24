@@ -30,6 +30,10 @@ LM vs LM và [[Chain-of-Verification (CoVe)]] đều sử dụng cách tiếp c�
 Cả hai phương pháp đều thể hiện tiềm năng lớn trong việc nâng cao độ tin cậy của [[Large Language Model]] bằng cách khai thác khả năng tự kiểm tra và suy luận của chúng.
 
 ## Liên quan
+- [[LLM-as-Judge Evaluation and Kripke Structure M]]
+- [[Tài liệu tham khảo và Nghiên cứu Liên quan đến LLM Hallucination]]
+- [[Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM]]
+- [[arXiv-2309.11495]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[GLM 5.2 vs. Opus]]
 - [[Qwen3-4B-Instruct-2507]]

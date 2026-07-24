@@ -25,6 +25,8 @@ Trong quá trình tối ưu hóa, mô hình được huấn luyện để có th
 *   **Một phần của [[Self-aligned optimization strategy]]**: Cùng với việc điều chỉnh bằng các truy vấn ngẫu nhiên không liên quan đến ngữ cảnh, nhiệm vụ này giúp tối ưu hóa quá trình biên dịch mà không cần dữ liệu tổng hợp, đồng thời ngăn ngừa "manifold collapse".
 
 ## Liên quan
+- [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]
+- [[Manifold Regularization và Context Reconstruction Task]]
 - [[Latent token]]
 - [[KV Cache Optimization]]
 - [[Structured Knowledge Compilation]]

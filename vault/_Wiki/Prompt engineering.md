@@ -2,42 +2,36 @@
 aliases:
 - Kỹ thuật prompt
 - Context engineering
-source_count: 2
+source_count: 3
 sources:
 - '[[Prompt_engineering|Wikipedia: Prompt engineering]]'
 - 00_Inbox\Prompt_engineering.md
+- '[[Prompt_engineering|Prompt engineering]]'
 status: review
-summary: Cấu trúc đầu vào ngôn ngữ tự nhiên để model GenAI cho ra đầu ra mong muốn;
-  họ hàng với context engineering.
 tags:
 - type/concept
-- domain/ai
 type: concept
 updated: '2026-07-24'
 ---
 
 # Prompt engineering
 
-**Prompt engineering** là việc cấu trúc đầu vào ngôn ngữ tự nhiên để model GenAI cho ra đầu ra mong
-muốn. Khái niệm họ hàng: **context engineering** — quản lý ngữ cảnh ngoài prompt (system
-instruction, metadata, tool/API, token).
+- **Type**: Lĩnh vực kỹ thuật phần mềm phụ trợ cho Prompt engineering
+- **Summary**: Context engineering mở rộng từ Prompt engineering để quản lý toàn bộ hệ thống ngữ cảnh, bao gồm system instructions, metadata, API tools và token nhằm tối ưu hóa hiệu năng của [[Large Language Model]].
 
-## Vai trò trong dự án
-Mọi lời gọi [[Large Language Model|LLM]] ở đây đi qua **prompt cố định** (ingest, [[Tool — Truy hồi (Search, Query, Ask)|ask]]).
-Coverage gate, WiCER probe, [[Hồ sơ chủ nhân (persona)|persona]]... đều là context/prompt engineering để LLM **bám nguồn, không
-bịa** (xem [[Tool — Lint & Hygiene]]).
+## Kiến trúc Quản lý Ngữ cảnh
+Trong hệ sinh thái phát triển ứng dụng thông minh hiện đại, Prompt engineering cung cấp phương pháp thiết kế câu lệnh đầu vào, trong khi **Context engineering** đảm nhiệm vai trò quản lý toàn bộ hạ tầng thông tin xung quanh. 
+
+Cụ thể, context engineering quản lý các thành phần trọng yếu sau:
+- **System instructions**: Các chỉ dẫn hệ thống định hình hành vi và tính cách của mô hình ([[Hồ sơ chủ nhân (persona)]]).
+- **Metadata**: Các thông tin bổ trợ cấu trúc tri thức cho hệ thống [[Retrieval-Augmented Generation]].
+- **API tools**: Các công cụ ngoại vi tích hợp cho tác vụ gọi hàm và tự động hóa.
+- **Tokens**: Quản lý hạn mức phân bổ token nhằm tránh hiện tượng tràn bộ đệm hoặc lãng phí chi phí tính toán trong [[Long-Context Language Model Inference]].
 
 ## Liên quan
-- [[Frontier LLMs]]
-- [[Agentic System with Latent Context]]
-- [[Long-Context Language Model Inference]]
-- [[Forge]]
-- [[Large Language Model]]
-- [[Retrieval Augmented Generation]] — một dạng context engineering (bơm tài liệu vào prompt).
-
-## Nguồn
-- Wikipedia: Prompt engineering
-
-## Cập nhật [2026-07-24]
-
-Nguồn Wikipedia bổ sung: Prompt engineering là quá trình thiết kế và tối ưu hóa prompt để điều hướng LLM cho ra kết quả mong muốn. Các kỹ thuật chính: zero-shot, few-shot, [[Chain-of-Thought]] (CoT), tree-of-thought, self-consistency. Prompt engineering cũng bao gồm system prompts, role-playing, và structured output formatting.
+- [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]
+- [[LLM Agents & Frameworks]]
+- [[LLM Agent and Tool Integration in LCLM]]
+- [[Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM]]
+- [[LLM Wiki Context Window & Budget Control]]
+- [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]]

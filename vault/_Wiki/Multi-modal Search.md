@@ -19,6 +19,8 @@ Multi-modal Search thường sử dụng [[Vector Database]] để lưu trữ c�
 [[Multimodal AI]]
 
 ## Liên quan
+- [[Embedding Cache]]
+- [[qmd]]
 - [[QMD (Local Search Engine)]]
 - [[Global Queries]]
 - [[Multi-hop Question Answering (QA)]]

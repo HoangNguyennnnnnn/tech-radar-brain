@@ -24,6 +24,11 @@ updated: '2026-07-24'
 - **Idempotent Sync (Biên dịch lũy đẳng):** Hệ thống có bộ đệm băm (Hash engine) để chỉ xử lý các file bị thay đổi, giúp quá trình biên dịch lại không bị nhân đôi dữ liệu.
 
 ## Liên quan
+- [[zhangpelfwiki-compiler (GitHub Repository)]]
+- [[ussumantllm-wiki-compiler-github-repository]]
+- [[Kiến trúc ba lớp LLM Wiki]]
+- [[LLM Wiki Compiler]]
+- [[atomicstrata-llm-wiki-compiler]]
 - [[Awesome LLM Knowledge Bases]]
 - [[Two-Vault Model (LLM Wiki)]]
 - [[Learning Layers (LLM Wiki)]]
@@ -31,7 +36,6 @@ updated: '2026-07-24'
 - [[Information Loss (Compilation)]]
 - [[Compilation Gap]]
 
-## Cập nhật [2026-07-24]
 
 Wiki Compiler App (zhangpelf) là một mã nguồn mở/công cụ tri thức học thuật cấp cao (Academic-grade Agentic Knowledge Orchestration Engine) phiên bản V3 do **zhangpelf** phát triển trên GitHub (`zhangpelf/wiki-compiler`), nhằm hiện thực hóa triết lý [[LLM Wiki Pattern by Andrej Karpathy]] để chấm dứt tình trạng "chỉ nhớ không đọc" (digital hoarding).
 
@@ -47,3 +51,8 @@ Wiki Compiler App (zhangpelf) là một mã nguồn mở/công cụ tri thức h
 3. **Deep Synthesis (`/wiki-weaver`)**: Gom nhóm các mảnh tri thức thông qua Map-Reduce để phân tích đồng thuận, chia rẽ học thuật và tạo tài liệu nguồn gốc khắt khe.
 
 Xem thêm các công cụ tương tự tại [[Wiki Compiler Implementations (Insight)]], [[Wiki Compiler App (atomicstrata)]], [[Wiki Compiler App (ussumant)]], [[LLM Wiki App (lucasastorian)]], và [[LLM Wiki App (nashsu)]].
+
+
+Type: Repository / Tool
+Summary: Tổng quan về kho lưu trữ mã nguồn zhangpelf/wiki-compiler thuộc hệ sinh thái Wiki Compiler.
+Aliases: zhangpelf/wiki-compiler, zhangpelf wiki-compiler, zhangpelf-wiki-compiler

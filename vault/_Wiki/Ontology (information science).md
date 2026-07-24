@@ -2,39 +2,32 @@
 aliases:
 - Ontology
 - Bản thể luận
-source_count: 2
+source_count: 3
 sources:
 - '[[Ontology_information_science|Wikipedia: Ontology (information science)]]'
 - 00_Inbox\Ontology_information_science.md
+- '[[Ontology_information_science|Ontology information science]]'
 status: review
-summary: Biểu diễn hình thức các lớp, thuộc tính, quan hệ giữa khái niệm trong một
-  miền — bộ từ vựng + quan hệ.
 tags:
 - type/concept
-- domain/knowledge
 type: concept
 updated: '2026-07-24'
 ---
 
 # Ontology (information science)
 
-Trong khoa học thông tin, **ontology** = biểu diễn + đặt tên hình thức + định nghĩa các **lớp, thuộc
-tính, quan hệ** giữa khái niệm/thực thể trong một miền. Nói gọn: bộ **từ vựng + quan hệ** mô tả một
-lĩnh vực và cách chúng liên kết.
+Type: Khái niệm nền tảng | Summary: Biểu diễn hình thức các danh mục, thuộc tính và mối quan hệ giữa các khái niệm trong khoa học thông tin.
 
-## Vai trò trong dự án
-Là **"schema" cho [[Knowledge Graph]]**: ontology định nghĩa loại node/edge nào hợp lệ. [[GraphRAG]]
-trích thực thể bằng [[Named entity recognition|NER]] rồi gắn vào khung ontology để quan hệ nhất quán.
-Trong vault, `_meta/_SCHEMA.md` đóng vai trò một ontology nhẹ (type trang, quan hệ wikilink).
+## Khái niệm và Định nghĩa
+Trong khoa học thông tin, Ontology (information science) (còn gọi là *ontologia* trong một số ngữ cảnh triết học ứng dụng) bao gồm một tập hợp các biểu diễn, tên gọi chính thức (formal naming), và các định nghĩa về danh mục (categories), thuộc tính (properties), cũng như các mối quan hệ (relations) giữa các khái niệm, dữ liệu, hoặc thực thể [[Entity-Relation Extraction]]. 
 
-## Nguồn
-- Wikipedia: Ontology (information science)
+Một Ontology (information science) phản ánh toàn diện các thuộc tính của một lĩnh vực chủ đề cụ thể (subject area) và cách thức chúng liên kết với nhau bằng cách định nghĩa một tập hợp các thuật ngữ cùng các biểu thức quan hệ biểu thị các thực thể trong miền tri thức đó.
 
-## Cập nhật [2026-07-24]
+## Ứng dụng trong Tri thức
+Việc cấu trúc hóa tri thức thông qua Ontology (information science) tạo tiền đề vững chắc cho các hệ thống [[Applied ontology]], giúp chuẩn hóa dữ liệu cho [[Knowledge Base và Hệ Chuyên gia]], [[Graph database]], và các cấu trúc [[Knowledge Graph]] trong hệ sinh thái [[LLM-Wiki Pattern by Andrej Karpathy]].
 
-Nguồn Wikipedia bổ sung: Ontology trong information science là biểu diễn hình thức (formal representation) các khái niệm, thuộc tính, quan hệ trong một domain. Phân loại: upper/foundational ontology, domain ontology, application ontology. Ngôn ngữ: OWL (Web Ontology Language), RDF. Ứng dụng: Semantic Web, knowledge graphs, AI reasoning.
+---
 
 ## Liên quan
-- [[Community Detection (GraphRAG)]]
-- [[Knowledge Integration (AI)]]
-- [[Entity-Relation Extraction]]
+- [[Symbolic Artificial Intelligence]]
+- [[Information retrieval]]

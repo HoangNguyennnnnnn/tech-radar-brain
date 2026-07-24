@@ -6,38 +6,55 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Chain-of-Verification (CoVe)
 
-Chain-of-Verification (CoVe) là một phương pháp được phát triển bởi Meta AI và ETH Zürich nhằm giảm thiểu [[Hallucination (LLM)|hallucination]] (ảo giác) trong các [[Large Language Model]] (LLM). Phương pháp này khuyến khích mô hình tự suy xét và điều chỉnh các phản hồi của mình để sửa chữa lỗi.
+Chain-of-Verification (COVE) | CoVe | [[Self-verification (LLM)]]
 
-**Vấn đề Hallucination:**
-[[Hallucination (LLM)|Hallucination]] là hiện tượng [[Large Language Model]] tạo ra thông tin thực tế nghe có vẻ hợp lý nhưng lại không chính xác. Đây là một vấn đề chưa được giải quyết triệt để, đặc biệt là với các sự kiện ít được biết đến (tail distribution facts) hoặc trong các tác vụ tạo văn bản dài (longform text generation) do vấn đề [[Exposure Bias]].
+- **Type**: Framework / Kỹ thuật giảm [[Hallucination (LLM)]]
+- **Summary**: Chain-of-Verification (CoVe) là phương pháp cải thiện độ chính xác của [[Large Language Model]] thông qua quy trình 4 bước: phác thảo phản hồi, lập kế hoạch câu hỏi kiểm tra, trả lời độc lập và tinh chỉnh phản hồi cuối cùng.
 
-**Phương pháp CoVe:**
-CoVe hoạt động dựa trên giả định rằng một [[Large Language Model]], khi được nhắc nhở phù hợp, có khả năng tự tạo và thực hiện một kế hoạch để kiểm tra công việc của chính nó, sau đó kết hợp phân tích này vào một phản hồi đã được cải thiện. Quá trình CoVe bao gồm bốn bước cốt lõi:
+## Phương pháp và Quy trình Thực thi
 
-1.  **Generate Baseline Response (Tạo phản hồi cơ sở):** [[Large Language Model]] tạo ra một phản hồi ban đầu cho truy vấn của người dùng theo cách thông thường. Phản hồi này có thể chứa các thông tin không chính xác.
-2.  **Plan Verifications (Lập kế hoạch xác minh):** Dựa trên truy vấn ban đầu và phản hồi cơ sở, mô hình được nhắc nhở để tạo ra một danh sách các câu hỏi xác minh. Các câu hỏi này được thiết kế để kiểm tra các tuyên bố thực tế trong phản hồi cơ sở.
-3.  **Execute Verifications (Thực hiện xác minh):** Mô hình lần lượt trả lời từng câu hỏi xác minh một cách độc lập. Việc trả lời độc lập giúp đảm bảo các câu trả lời không bị thiên vị bởi các phản hồi khác hoặc thông tin sai lệch trong phản hồi cơ sở. Sau đó, các câu trả lời này được so sánh với phản hồi gốc để tìm ra sự không nhất quán hoặc lỗi.
-4.  **Generate Final Verified Response (Tạo phản hồi đã xác minh cuối cùng):** Dựa trên những điểm không nhất quán đã được phát hiện (nếu có), mô hình tạo ra một phản hồi đã sửa đổi, tích hợp các kết quả xác minh.
+Phương pháp Chain-of-Verification (COVE) (được công bố trong nghiên cứu `arXiv:2309.11495v2` vào ngày 25/09/2023) hoạt động bằng cách yêu cầu [[Large Language Model]] tự suy xét và tự sửa lỗi phản hồi của chính mình nhằm giảm thiểu hiện tượng ảo giác thông qua 4 bước cốt lõi:
+1. **Bước 1 (Drafting)**: Tạo phản hồi ban đầu dựa trên truy vấn người dùng.
+2. **Bước 2 (Planning verifications)**: Lập kế hoạch kiểm tra bằng cách tạo ra một danh sách các câu hỏi xác thực nhằm tự phân tích các lỗi tiềm ẩn trong phản hồi ban đầu.
+3. **Bước 3 (Executing verifications)**: Thực thi xác thực bằng cách trả lời từng câu hỏi kiểm tra một cách độc lập nhằm phát hiện các điểm mâu thuẫn hoặc sai sót. Các biến thể của bước 3 được nghiên cứu bao gồm phiên bản kết hợp (*joint*), phiên bản 2 bước (*2-step*), và phiên bản tách rời (*factored*).
+4. **Bước 4 (Generating final verified response)**: Tạo phản hồi cuối cùng đã được kiểm chứng bằng cách tích hợp kết quả từ quá trình xác thực.
 
-Mỗi bước này được thực hiện bằng cách nhắc nhở cùng một [[Large Language Model]] theo những cách khác nhau.
+Bên cạnh đó, các tác giả như Agrawal et al. (2023) cũng sử dụng nhiều mẫu (multiple samples) kết hợp phát hiện tính nhất quán bằng các truy vấn trực tiếp và gián tiếp nhằm kiểm tra các tài liệu tham khảo bịa đặt. Tương tự, Cohen et al. (2023) giới thiệu phương pháp [[LM vs LM (Cohen et al.)]] mô phỏng thiết lập tương tác chéo giữa hai LLM, cho thấy việc sử dụng các mâu thuẫn trong các tác vụ hỏi đáp (`QA tasks`) đem lại hiệu quả vượt trội hơn việc sử dụng điểm tin cậy (*confidence scores*) để phát hiện ảo giác.
 
-**Các biến thể của CoVe:**
-Nghiên cứu CoVe cũng khám phá các biến thể trong bước "Execute Verifications":
-*   **Joint approach:** Tạo toàn bộ chuỗi xác minh từ trái sang phải.
-*   **Factored variants:** Tách biệt các bước trong chuỗi xác minh, đặc biệt là về ngữ cảnh được chú ý. Các biến thể này cho thấy hiệu suất tốt hơn vì chúng tránh được việc mô hình lặp lại các [[Hallucination (LLM)|hallucination]] đã có trong ngữ cảnh từ các thế hệ của chính nó.
+## Kết quả Thực nghiệm và Benchmark
 
-**Hiệu quả:**
-Các thử nghiệm cho thấy CoVe làm giảm đáng kể [[Hallucination (LLM)|hallucination]] trên nhiều tác vụ khác nhau, bao gồm các câu hỏi dựa trên danh sách từ Wikidata, MultiSpanQA dạng "closed book" và tạo văn bản dài. Các câu hỏi xác minh độc lập có xu hướng cung cấp thông tin chính xác hơn so với các sự kiện trong câu trả lời dài ban đầu, từ đó cải thiện độ chính xác tổng thể của phản hồi.
+Hiệu quả của Chain-of-Verification (COVE) được đánh giá qua nhiều tập dữ liệu và tác vụ khác nhau:
+- **Wikidata task**: Tập dữ liệu gồm 56 câu hỏi kiểm tra, mỗi câu chứa khoảng 600 thực thể vàng (*gold entities*). Llama 65B CoVe giúp tăng gấp đôi độ chính xác (*precision*) so với baseline few-shot, từ $0.17$ lên $0.36$.
+- **Wiki-Category list task**: Tập dữ liệu gồm 55 câu hỏi kiểm tra, mỗi câu có khoảng 8 câu trả lời.
+- **MultiSpanQA benchmark**: Tập kiểm tra gồm 418 câu hỏi với các câu trả lời ngắn gọn trong phạm vi tối đa 3 token cho mỗi mục. Llama 65B CoVe (factored) đạt điểm F1 là $0.48$, mang lại cải thiện $23\%$ so với baseline few-shot ($0.39$), trong khi Llama 65B Few-shot chỉ đạt độ chính xác $0.40$.
+- **FACTSCORE trong sinh văn bản dài (Longform Generation)**: Điểm FACTSCORE tăng $28\%$ từ $55.9$ lên $71.4$ nhờ phương pháp Chain-of-Verification (CoVe) Factor + Revise.
 
-**Liên quan đến các công trình khác:**
-CoVe thuộc nhóm các phương pháp [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]] và [[Self-verification (LLM)|tự xác minh]] cho [[Large Language Model]]. Nó có liên quan đến các kỹ thuật như [[Chain-of-Thought]] (CoT) và self-critique nhưng tập trung vào việc lập kế hoạch và thực hiện các bước xác minh cụ thể. Mặc dù CoVe sử dụng cách tiếp cận tự nhất quán tương tự như [[LM vs LM]], nó không sử dụng khái niệm tranh luận đa tác nhân (multi-LLM).
+| Mô hình / Biến thể | Tác vụ / Benchmark | Chỉ số đánh giá | Giá trị (Score) |
+| :--- | :--- | :--- | :--- |
+| Llama 65B Few-shot | MultiSpanQA Test | Precision | 0.40 |
+| Llama 65B CoVe (factored) | MultiSpanQA Test | F1 Score | 0.48 |
+| ChatGPT | Longform Generation | FACTSCORE (avg 34.7 facts) | 58.7 |
+| PerplexityAI | Longform Generation | FACTSCORE (avg 40.8 facts) | 61.6 |
+| Llama 65B CoVe (factor+revise) | Longform Generation (Biographies) | FACTSCORE | 71.4 |
+| Llama 2 70B Chat (Clipped to 10 sentences) | Longform Generation | FACTSCORE | 42.7 (tăng từ 41.3) |
 
-Chain-of-Verification (CoVe) là một bước tiến quan trọng trong việc nâng cao độ tin cậy và giảm thiểu [[Hallucination (LLM)|hallucination]] của [[Large Language Model]] thông qua khả năng tự suy luận và kiểm tra.
+Áp dụng phương pháp Llama 65B CoVe (factored) giúp cải thiện FACTSCORE từ $60.8$ lên $63.7$ trong sinh văn bản dài so với phiên bản kết hợp (*joint CoVe*).
+
+## Giới hạn và Quan sát Thực tế
+
+Mặc dù Chain-of-Verification (CoVe) cải thiện mạnh mẽ độ tin cậy của [[Large Language Model]], phương pháp này vẫn tồn tại một số hạn chế:
+- Chain-of-Verification (CoVe) không loại bỏ hoàn toàn hiện tượng ảo giác, nghĩa là mô hình vẫn có thể tạo ra thông tin sai lệch hoặc gây hiểu lầm.
+- Quá trình tạo thêm các bước xác thực giúp tăng tính diễn giải (*interpretability*) nhưng đồng thời làm gia tăng đáng kể chi phí tính toán do phải sinh thêm số lượng lớn token.
+- Theo các ví dụ giai thoại trong Phụ lục phần 9 của nghiên cứu, ChatGPT có xu hướng đồng ý với các sự kiện trong định dạng câu hỏi Có/Không bất kể chúng đúng hay sai.
+
+Nghiên cứu liên quan còn bao gồm các công trình của Sabrina J Mielke (2022) về hiệu chỉnh ngôn ngữ, Long Ouyang (2022) về huấn luyện mô hình theo dõi chỉ dẫn với phản hồi từ con người, Weiwei Sun (2023) về học đối lập giảm ảo giác, và Jason Wei (2022) về [[Chain-of-Thought]] kích thích suy luận.
 
 ## Liên quan
-- [[Cache-Augmented Generation (CAG)]]
+- [[LLM-as-Judge Evaluation]]
+- [[LLM Serving]]
+- [[LLM-as-a-Judge Framework và Các Benchmark Đánh giá]]

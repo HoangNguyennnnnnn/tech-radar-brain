@@ -1,7 +1,8 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox\PageRank.md
+- '[[PageRank|PageRank]]'
 status: draft
 tags:
 - type/concept
@@ -11,4 +12,13 @@ updated: '2026-07-24'
 
 # PageRank
 
-Nguồn Wikipedia bổ sung: PageRank (Larry Page & Sergey Brin, 1998) là thuật toán xếp hạng trang web dựa trên cấu trúc link. Mỗi link incoming = 1 phiếu bầu, trọng số phiếu phụ thuộc PageRank của trang trỏ đến. Công thức: PR(A) = (1-d) + d × Σ(PR(Ti)/C(Ti)). Damping factor d thường = 0.85. Ứng dụng ngoài web: citation analysis, social networks, biological networks.
+Type: thuật toán | Summary: Thuật toán đánh giá độ quan trọng của trang web dựa trên cấu trúc liên kết đồ thị.
+Aliases: PR, Thuật toán PageRank
+
+## Tổng quan và Nguồn gốc
+
+PageRank là một thuật toán cốt lõi được sử dụng bởi Google Search nhằm xếp hạng các trang web trong kết quả tìm kiếm. Tên gọi của thuật toán này bắt nguồn từ cả hai ý nghĩa: thuật ngữ "web page" (trang web) và nhà đồng sáng lập Google — Larry Page. Bản chất của PageRank hoạt động dựa trên phương pháp đếm số lượng và chất lượng các [[Knowledge Graph|đường dẫn liên kết (links)]] trỏ đến một trang, từ đó đưa ra ước tính sơ bộ về tầm quan trọng của trang web đó. 
+
+## Giả định cơ bản và Cơ chế hoạt động
+
+Nền tảng triết lý và giả định cơ bản của PageRank là những trang web quan trọng hơn thường có xu hướng nhận được nhiều liên kết hơn từ các trang web khác trên không gian mạng. Quá trình tính toán này có thể được tích hợp vào các hệ thống tìm kiếm hiện đại, [[Thuật toán — Graph Boost (PPR)|Thuật toán — Graph Boost (PPR)]], [[Personalized PageRank (PPR)]], cũng như các mô hình đồ thị tri thức như [[GraphRAG]] hoặc [[Microsoft GraphRAG]] nhằm tối ưu hóa hiệu suất truy hồi thông tin.

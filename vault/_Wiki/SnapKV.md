@@ -21,6 +21,7 @@ SnapKV là một phương pháp [[Nén KV Cache]] được biết đến, đư�
 Nghiên cứu về [[Latent Context Language Models (LCLMs)]] đã chỉ ra rằng các phương pháp phụ thuộc vào truy vấn như SnapKV có những hạn chế đáng kể về khả năng áp dụng trong các tình huống đa lượt. Ngược lại, các phương pháp [[Nén soft-token]] như LCLMs cung cấp một giải pháp tổng quát hơn, không phụ thuộc vào truy vấn và dễ dàng tích hợp hơn với các công cụ suy luận hiện đại.
 
 ## Liên quan
+- [[Embedding Cache]]
 - [[Cartridges (KV Cache Compression)]]
 - [[Attention Matching (KV Cache Compression)]]
 - [[KV Cache Sharing and Disaggregation]]

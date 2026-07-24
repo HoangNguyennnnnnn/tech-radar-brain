@@ -2,41 +2,30 @@
 aliases:
 - Community detection
 - Phân cụm cộng đồng
-source_count: 2
+source_count: 4
 sources:
 - '[[Community_structure|Wikipedia: Community structure]]'
 - 00_Inbox\Community_structure.md
+- '[[2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc|2026-06-20 GitHub - lucasastorianllmwiki
+  Open Sourc]]'
+- '[[Community_structure|Community structure]]'
 status: review
-summary: 'Hiện tượng node trong mạng phức hợp gom thành cụm: dày liên kết bên trong,
-  thưa giữa các cụm.'
 tags:
 - type/concept
-- domain/ml
 type: concept
 updated: '2026-07-24'
 ---
 
 # Community structure
 
-Trong mạng phức hợp, **community structure** là khi các node gom được thành **cụm**: dày liên kết
-bên trong, thưa giữa các cụm (cho phép cụm chồng lấn). **Community detection** = [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] tìm các
-cụm đó dựa trên nguyên tắc: hai node cùng cộng đồng thì dễ có cạnh hơn.
+- **Type**: [[Knowledge Graph]] / [[Graph database]] concept
+- **Summary**: Khái niệm cấu trúc cộng đồng trong mạng phức tạp, nơi các nút được phân nhóm thành các tập hợp có liên kết nội bộ dày đặc và liên kết thưa thớt giữa các nhóm.
+- **Aliases**: Cấu trúc cộng đồng, Non-overlapping community structure.
 
-## Vai trò trong dự án
-Là **bước 3 của [[GraphRAG]]** (phân cụm + viết báo cáo tóm tắt cụm) → trả lời câu hỏi **vĩ mô/global**
-mà top-k đoạn rời bỏ sót. Thuật toán hay dùng: [[Leiden algorithm]]. Bản thân [[Knowledge Graph]] và
-đồ thị wiki ([[Obsidian (software)|Obsidian]] Graph View) cũng tự nhiên có cấu trúc cộng đồng.
+## Tổng quan về Cấu trúc Cộng đồng
+Trong lĩnh vực Complex networks và [[GraphRAG]], một mạng lưới được định nghĩa là có **cấu trúc cộng đồng** (community structure) nếu các nút của nó có thể được nhóm lại một cách dễ dàng thành các tập hợp có liên kết nội bộ dày đặc (densely connected internally) ^{ref:00_Inbox/Community_structure.md#chunk_0}. 
 
-## Nguồn
-- Wikipedia: Community structure
+Khi xét đến bài toán tìm kiếm cộng đồng không chồng chéo (non-overlapping community finding), mạng lưới sẽ tự nhiên chia thành các nhóm nút với các kết nối bên trong dày đặc và các kết nối thưa thớt hơn ở giữa các nhóm khác nhau ^{ref:00_Inbox/Community_structure.md#chunk_0}. Về mặt xác suất liên kết, các cặp nút có xu hướng kết nối với nhau cao hơn đáng kể nếu chúng cùng là thành viên của một cộng đồng, và ngược lại, ít có khả năng kết nối hơn nếu chúng không chia sẻ chung cộng đồng ^{ref:00_Inbox/Community_structure.md#chunk_0}.
 
-## Liên quan
-- [[Structured Knowledge Compilation]]
-- [[FalkorDB]]
-- [[Entity-Relation Extraction]]
-- [[NetworkX]]
-- [[Community Detection (GraphRAG)]]
-
-## Cập nhật [2026-07-24]
-
-Nguồn Wikipedia bổ sung: Community structure trong mạng phức hợp là khi các node tự nhiên gom thành cụm (clusters) với mật độ kết nối nội bộ cao hơn giữa các cụm. Phát hiện bằng: modularity optimization (Louvain, [[Leiden algorithm|Leiden]]), spectral methods, label propagation, Girvan-Newman. Độ đo: modularity Q ∈ [-0.5, 1]. Ứng dụng: social network analysis, protein interaction networks, [[GraphRAG]] community summarization.
+## Bài toán Tìm kiếm Cộng đồng
+Liên quan chặt chẽ đến việc phân rã toàn cục mạng lưới là bài toán **tìm kiếm cộng đồng** (community search). Mục tiêu cốt lõi của bài toán này là tìm ra một cộng đồng cụ thể mà một đỉnh (vertex) cho trước thuộc về ^{ref:00_Inbox/Community_structure.md#chunk_0}, hỗ trợ tối ưu hóa các hệ thống như [[Leiden algorithm]], [[Louvain Community Detection]], và các thuật toán [[Community Detection (GraphRAG)]].

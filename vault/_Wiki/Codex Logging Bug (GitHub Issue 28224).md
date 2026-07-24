@@ -12,11 +12,15 @@ updated: '2026-07-24'
 
 # Codex Logging Bug (GitHub Issue 28224)
 
-Một sự cố quan trọng liên quan đến công cụ Codex của OpenAI đã được ghi nhận trên GitHub (Issue #28224) và thu hút thảo luận sôi nổi trên Hacker News (id: 48626930 với 114 điểm và 68 bình luận).
+Type: Incident / Bug Report
+Summary: Lỗi ghi nhật ký của Codex khiến hệ thống ghi dữ liệu lên ổ cứng SSD cục bộ với dung lượng lên đến hàng terabyte, được thảo luận sôi nổi trên Hacker News.
 
-## Mô tả sự cố
-Lỗi phát sinh từ cơ chế ghi nhật ký (Logging) của Codex, trong đó hệ thống vô tình ghi lượng dữ liệu khổng lồ lên tới hàng Terabyte (TBs) vào ổ đĩa cục bộ (local SSDs). Vấn đề này gây nguy cơ làm cạn kiệt dung lượng lưu trữ, làm suy giảm tuổi thọ phần cứng của ổ SSD do ghi quá nhiều (excessive write endurance wear) và ảnh hưởng đến hiệu năng hệ thống của người dùng.
+## Sự cố và Báo cáo Kỹ thuật
 
-## Liên kết liên quan
-- Công nghệ liên quan: Codex, [[Large Language Model]]
-- Vấn đề hệ thống: [[Tham chiếu — Guardrails & Edge cases]], [[Tool — Error Book (tự sửa lỗi)]]
+ Codex Logging Bug (GitHub Issue 28224) (aliases: *Codex logging bug*, *GitHub Issue 28224*) là một sự cố phần mềm nghiêm trọng liên quan đến hệ thống ghi log của [[Claude Code]] hoặc các công cụ lập trình tương trợ tương tự. Cụ thể, lỗi này có thể ghi hàng terabytes dữ liệu rác trực tiếp vào các ổ SSD cục bộ, gây nguy cơ cạn kiệt không gian lưu trữ và làm giảm tuổi thọ phần cứng của [[Infrastructure and Hardware Specifications]]. 
+
+Nguồn gốc chính thức của báo cáo sự cố này bắt nguồn từ Codex Logging Bug (GitHub Issue 28224), nơi cộng đồng lập trình viên ghi nhận các triệu chứng tràn dung lượng đĩa do tiến trình ghi log không được kiểm soát.
+
+## Thảo luận Cộng đồng và Số liệu Thống kê
+
+Sự cố nhanh chóng thu hút sự quan tâm lớn từ cộng đồng công nghệ trên Hacker News dưới mục thảo luận mang định danh số **48626930**. Bài đăng nộp lên nền tảng này đã thu hút tổng cộng 114 điểm tương tác (points) và nhận được 68 bình luận (comments) thảo luận sâu về cách khắc phục, giới hạn dung lượng log cũng như các biện pháp phòng ngừa rủi ro tương tự trong [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] hoặc hệ thống [[LLM Wiki Operations & System Tools]].

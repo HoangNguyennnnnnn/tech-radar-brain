@@ -19,6 +19,7 @@ Giống như [[vLLM]], SGLang gặp khó khăn trong việc tích hợp với nh
 Ngược lại, các phương pháp [[Nén soft-token]] như [[Latent Context Language Models (LCLMs)]] được thiết kế để hoàn toàn tương thích với các engine như SGLang, cho phép các [[Large Language Model]] xử lý ngữ cảnh dài một cách hiệu quả mà không ảnh hưởng đến hiệu suất của engine suy luận.
 
 ## Liên quan
+- [[LangChain]]
 - [[GraphRAG]]
 - [[Nén mô hình ngôn ngữ lớn]]
 - [[Long-Context Language Model Inference]]

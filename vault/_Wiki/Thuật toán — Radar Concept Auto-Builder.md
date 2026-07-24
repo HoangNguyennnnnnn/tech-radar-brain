@@ -38,6 +38,7 @@ powershell -File scripts\schedule-nightly.ps1
 ```
 
 ## Liên quan
+- [[Personal Knowledge Management]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[AutoGPT]]
 - [[Agentic RAG]]

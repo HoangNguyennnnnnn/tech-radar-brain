@@ -3,9 +3,11 @@ aliases:
 - crypto
 - tiền mã hóa
 - tiền điện tử
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox\2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien.md
+- '[[2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien|2026-05-29 Lo trinh hoc
+  tap Crypto Blockchain toan dien]]'
 status: draft
 tags:
 - type/note
@@ -39,3 +41,14 @@ updated: '2026-07-24'
 - [[Blockchain]]
 - [[DeFi]]
 - Stablecoin
+
+
+type: Concept
+summary: Tiền mã hóa là một lĩnh vực năng động kết hợp nhiều ngành.
+
+Cryptocurrency (Tiền mã hóa) là một lĩnh vực cực kỳ năng động, kết hợp giữa công nghệ, tài chính, kinh tế học và mật mã học. Lĩnh vực này bao gồm nhiều khái niệm và công nghệ quan trọng như [[Blockchain]], ví tiền mã hóa (ví nóng, ví lạnh, ví sàn), các loại token (stablecoin, NFT), và các nền tảng tài chính phi tập trung (DeFi).
+
+## Liên quan
+- [[Layer 1]]
+- [[NFT]]
+- [[Ví tiền mã hóa]]

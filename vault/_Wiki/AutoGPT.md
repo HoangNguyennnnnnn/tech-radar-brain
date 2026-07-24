@@ -36,6 +36,10 @@ Nếu cần chạy các "dây chuyền" sản xuất nội dung khối lượng 
 - [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut|Bản thu thập gốc từ Github (AutoGPT)]]
 
 ## Liên quan
+- [[Sakana Fugu]]
+- [[Claude Code]]
+- [[A-RAG]]
+- [[AutoGPT Platform]]
 - [[Thuật toán — Radar Concept Auto-Builder]]
 - [[Agentic System with Latent Context]]
 - [[Agentic RAG Taxonomy]]
@@ -43,7 +47,6 @@ Nếu cần chạy các "dây chuyền" sản xuất nội dung khối lượng 
 - [[Symbolic AI]]
 - [[Agentic RAG]]
 
-## Cập nhật [2026-07-24]
 
 AutoGPT là nền tảng mã nguồn mở do Significant-Gravitas phát triển, hướng đến mục tiêu cung cấp các công cụ dễ tiếp cận để xây dựng, triển khai và quản lý các [[AI Agent]] hoạt động liên tục nhằm tự động hóa các quy trình làm việc phức tạp. Nền tảng này kết hợp cả hai phiên bản: [[AutoGPT Classic]] và nền tảng thế hệ mới `autogui_platform`.
 
@@ -60,3 +63,12 @@ Nền tảng yêu cầu phần cứng tối thiểu 4+ nhân CPU, RAM 8GB (khuy�
 - **MIT License**: Áp dụng cho các phần còn lại của kho lưu trữ, bao gồm[[AutoGPT Classic]], *[[Forge]]*, và *agbenchmark*.
 
 Xem thêm: [[Hermes Agent]], [[LLM Serving]], [[LangChain]], [[LlamaIndex]].
+
+
+- **Type:** Project / AI Agent Framework
+- **Summary:** Một dự án mã nguồn mở tiên phong trong việc xây dựng các [[AI Agent]] tự trị, nổi tiếng với cộng đồng đông đảo trên GitHub.
+- **Aliases:** Auto-GPT, Significant-Gravitas/AutoGPT
+
+AutoGPT là một trong những dự án quan trọng nhất trong hệ sinh thái [[AI Agent]], thể hiện qua sức hút cực lớn trên GitHub với 185,000 stars (185k stars), 46,100 forks (46.1k forks) và 1.5k watchers. Dự án duy trì tốc độ phát triển ổn định với 8,719 commits và tổng cộng 108 bản phát hành (releases). Phiên bản mới nhất tính đến nay là `autogpt-platform-beta-v0.6.64`, được phát hành vào ngày 18 tháng 6 năm 2026.
+
+Về mặt kỹ thuật, mã nguồn của dự án chủ yếu được viết bằng ngôn ngữ Python (chiếm 68.9%), kết hợp với TypeScript (chiếm 29.5%) để xây dựng các thành phần giao diện và nền tảng. Về mặt pháp lý, các phần của kho lưu trữ nằm ngoài thư mục `autogpt_platform` được phân phối dưới giấy phép MIT License, cho phép cộng đồng tự do sử dụng và tùy biến. Dự án này đóng vai trò nền tảng cho các khái niệm về [[Agentic RAG]] và các hệ thống [[AI Agent]] tự vận hành.

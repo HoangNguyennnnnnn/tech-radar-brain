@@ -29,5 +29,21 @@ Trong Multimodal RAG, quá trình truy xuất không chỉ tìm kiếm các đo�
 Multimodal RAG là một lĩnh vực nghiên cứu đang phát triển nhanh chóng, tận dụng sự tiến bộ trong [[Multimodal AI]] để tạo ra các hệ thống RAG mạnh mẽ hơn, có khả năng tương tác với thế giới thực một cách toàn diện hơn.
 
 ## Liên quan
+- [[Retrieval-Augmented Generation]]
+- [[MuSiQue (Benchmark)]]
+- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Hybrid Retrieval (GraphRAG)]]
+- [[RAG-RL]]
+- [[RAG truyền thống]]
+- [[Agentic RAG]]
+- [[Corrective RAG]]
+- [[Self-RAG]]
+- [[Advanced RAG]]
+- [[Microsoft GraphRAG]]
+- [[GraphRAG]]
 - [[Modular RAG]]
 - [[Retrieval Augmented Generation]]
+
+
+- Type: Multimodal AI RAG
+- Aliases: Multimodal RAG, [[Multi-modal Search]]

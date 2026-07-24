@@ -26,6 +26,7 @@ Long-Context Language Model Inference là quá trình chạy các [[Large Langua
 Các giải pháp này nhằm mục đích cải thiện hiệu quả và khả năng của [[Large Language Model]]s trong việc xử lý các ngữ cảnh dài, vượt qua các hạn chế của [[Full-context KV cache inference]].
 
 ## Liên quan
+- [[Embedding Cache]]
 - [[Prompt engineering]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Amortized Compression]]

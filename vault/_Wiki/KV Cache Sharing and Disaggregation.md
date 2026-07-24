@@ -28,6 +28,7 @@ Các kỹ thuật này nhằm mục đích cải thiện hiệu quả sử dụn
 **Liên quan:** [[KV Cache]], [[KV Cache Optimization]], [[Large Language Model]], [[LLM Serving]].
 
 ## Liên quan
+- [[In praise of memcached blog post]]
 - [[Memcached]]
 - [[Embedding Cache]]
 - [[SnapKV]]

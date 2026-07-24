@@ -23,6 +23,8 @@ Trong GQA, nhiều query heads sẽ chia sẻ chung một cặp K/V (Key/Value) 
 *   **Mistral 7B:** Sử dụng tỉ lệ 32 query heads vs 8 K/V heads.
 
 ## Liên quan
+- [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
+- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
 - [[Transformer (deep learning)]]
 - [[KV Cache]]
 

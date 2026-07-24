@@ -21,5 +21,6 @@ Hugging Face là một công ty AI của Mỹ nổi tiếng với nền tảng m
 -   **Liên hệ tin tức:** Gần đây, Hugging Face được nhắc đến trong bối cảnh một [[AI Agent]] tự trị có khả năng tấn công hạ tầng của họ, cho thấy tầm quan trọng và những thách thức bảo mật mà một nền tảng trung tâm như Hugging Face phải đối mặt trong kỷ nguyên AI.
 
 ## Liên quan
+- [[Sakana Fugu]]
 - [[AI Hermes (Nous Research)]]
 - [[OpenHermes (Dataset)]]

@@ -10,7 +10,7 @@ type: note
 updated: '2026-07-24'
 ---
 
-**Self-RAG** (Self-Reflective Retrieval-Augmented Generation) là một biến thể chuyên biệt SOTA trong hệ sinh thái [[Bản đồ — Các biến thể RAG SOTA]] (và [[Retrieval Augmented Generation]]), cho phép [[Large Language Model|LLM]] tự chủ hơn trong việc quyết định khi nào cần truy xuất thông tin và cách sử dụng thông tin đó. Thay vì luôn truy xuất một cách thụ động, Self-RAG huấn luyện LLM tạo ra các **special reflection tokens** để tự điều phối và đánh giá toàn bộ quy trình retrieval.
+**Self-RAG** (Self-Reflective [[Retrieval-Augmented Generation]]) là một biến thể chuyên biệt SOTA trong hệ sinh thái [[Bản đồ — Các biến thể RAG SOTA]] (và [[Retrieval Augmented Generation]]), cho phép [[Large Language Model|LLM]] tự chủ hơn trong việc quyết định khi nào cần truy xuất thông tin và cách sử dụng thông tin đó. Thay vì luôn truy xuất một cách thụ động, Self-RAG huấn luyện LLM tạo ra các **special reflection tokens** để tự điều phối và đánh giá toàn bộ quy trình retrieval.
 
 ## Cách thức hoạt động
 Self-RAG huấn luyện LLM để tạo ra các reflection tokens đặc biệt cùng với các token văn bản thông thường:
@@ -33,9 +33,13 @@ Quá trình huấn luyện bao gồm fine-tuning LLM trên một tập dữ li�
 - **Nhược điểm**: Cần phải fine-tuning LLM (không phải là giải pháp plug-and-play dùng ngay với các mô hình API đóng).
 
 ## Vị trí trong kiến trúc
-Thuộc nhóm các biến thể chuyên biệt SOTA, là bước tiến trong các kiến trúc RAG, phối hợp chặt chẽ cùng các kỹ thuật như [[FLARE]], Corrective RAG (CRAG), và [[Graph RAG]].
+Thuộc nhóm các biến thể chuyên biệt SOTA, là bước tiến trong các kiến trúc RAG, phối hợp chặt chẽ cùng các kỹ thuật như [[FLARE]], [[Corrective RAG]] (CRAG), và [[Graph RAG]].
 
 ## Liên quan
+- [[Multimodal RAG]]
+- [[Re-ranking (RAG)]]
+- [[RAG truyền thống]]
+- [[Advanced RAG]]
 - [[FLARE]]
 - [[Corrective RAG]]
 - [[Graph RAG]]
@@ -44,19 +48,29 @@ Thuộc nhóm các biến thể chuyên biệt SOTA, là bước tiến trong c�
 - [[Retrieval Augmented Generation]]
 - [[Bản đồ — Các biến thể RAG SOTA]]
 
-## Cập nhật [2026-07-24]
 
 ## Bổ sung định lượng từ nguồn
 
 ## Links
-- https://alphaxiv.org/abs/2407.21059 (Modular RAG)
-- https://alphaxiv.org/abs/2501.09136 (Agentic RAG)
-- https://alphaxiv.org/abs/2506.05690 (Graph RAG)
-- https://alphaxiv.org/abs/2502.01113 (GFM-RAG)
-- https://alphaxiv.org/abs/2602.03442 (A-RAG)
+- https://alphaxiv.org/abs/2407.21059 ([[Modular RAG]])
+- https://alphaxiv.org/abs/2501.09136 ([[Agentic RAG]])
+- https://alphaxiv.org/abs/2506.05690 ([[GraphRAG|Graph RAG]])
+- https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
+- https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
 - https://alphaxiv.org/abs/2504.12330 (HM-RAG)
-- https://alphaxiv.org/abs/2503.12759 (RAG-RL)
-- https://alphaxiv.org/abs/2601.02993 (Stable-RAG)
-- https://alphaxiv.org/abs/2505.03275 (RAG-MCP)
-- https://alphaxiv.org/abs/2604.18509 (MASS-RAG)
+- https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
+- https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])
+- https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])
+- https://alphaxiv.org/abs/2604.18509 ([[MASS-RAG]])
+
+
+- Type: Model Architecture / Training Paradigm
+- Aliases: Self-RAG, [[Reflection Tokens (Self-RAG)]]
+
+## Tổng quan
+Self-RAG là phương pháp huấn luyện các [[Large Language Model]] tự sinh ra các token phản chiếu ([[Reflection Tokens (Self-RAG)]]) bao gồm Retrieve, IsREL, IsSUP, và IsUSE để kiểm soát chất lượng sinh nội dung và truy hồi thông tin.
+
+Tham khảo thêm: [[FLARE]], [[Corrective RAG]], [[Generation-time correction (LLM)]].
+
+---

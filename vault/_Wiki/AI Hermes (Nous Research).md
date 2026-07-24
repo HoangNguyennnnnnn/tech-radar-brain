@@ -23,7 +23,7 @@ Hệ sinh thái AI Hermes được xây dựng vững chắc dựa trên **3 tr�
 
 1. **Dữ liệu nền tảng**: [[OpenHermes (Dataset)]] — Tập dữ liệu tổng hợp (synthetic dataset) quy mô lớn (ví dụ OpenHermes-2.5 với 1 triệu dòng mẫu) được sử dụng để huấn luyện các mô hình ngôn ngữ đạt hiệu năng vượt trội.
 2. **Dòng mô hình ngôn ngữ**: [[Hermes 3 (LLM)]] — Dòng [[Large Language Model]] tinh chỉnh hiệu năng cao, hỗ trợ khả năng suy luận phức tạp.
-3. **Hệ thống tác nhân tự trị**: [[Hermes Agent]] — Tác nhân AI có khả năng tự học hỏi, tích lũy kỹ năng và vận hành linh hoạt trên nhiều hạ tầng khác nhau.
+3. **Hệ thống tác nhân tự trị**: [[Hermes Agent]] — [[AI Agent|Tác nhân AI]] có khả năng tự học hỏi, tích lũy kỹ năng và vận hành linh hoạt trên nhiều hạ tầng khác nhau.
 
 ## Liên kết hệ sinh thái
 * [[Awesome LLM Knowledge Bases]]
@@ -79,16 +79,16 @@ For more context, see the upstream Astral reports: [astral-sh/uv#13553](https://
 
 ## Links
 - https://alphaxiv.org/abs/2407.21059 (Modular RAG)
-- https://alphaxiv.org/abs/2501.09136 (Agentic RAG)
-- https://alphaxiv.org/abs/2506.05690 (Graph RAG)
-- https://alphaxiv.org/abs/2502.01113 (GFM-RAG)
-- https://alphaxiv.org/abs/2602.03442 (A-RAG)
+- https://alphaxiv.org/abs/2501.09136 ([[Agentic RAG]])
+- https://alphaxiv.org/abs/2506.05690 ([[GraphRAG|Graph RAG]])
+- https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
+- https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
 - https://alphaxiv.org/abs/2504.12330 (HM-RAG)
-- https://alphaxiv.org/abs/2503.12759 (RAG-RL)
-- https://alphaxiv.org/abs/2601.02993 (Stable-RAG)
-- https://alphaxiv.org/abs/2505.03275 (RAG-MCP)
-- https://alphaxiv.org/abs/2604.18509 (MASS-RAG)
+- https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
+- https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])
+- https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])
+- https://alphaxiv.org/abs/2604.18509 ([[MASS-RAG]])
 
 Auto-converted to Parquet Duplicate 
  Subset (1) default · 1M rows 
@@ -234,3 +234,11 @@ Auto-converted to Parquet Duplicate
  {
  "from": "human",
  "value": "A train leaves from Station A at 8:00 AM traveling at 60 miles per hour towards Station B. Another train leaves from Station B at 9:00 AM traveling at 90 miles per hour towards Station A. If the distance between the two stations
+
+## Liên quan
+- [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan]]
+- [[Cài đặt và Triển khai Hermes Agent]]
+- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
+- [[OpenHermes-2.5 Benchmark and Reasoning Problems]]
+- [[OpenClaw Migration]]
+- [[Hermes Agent Commands]]

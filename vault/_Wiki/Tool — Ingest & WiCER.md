@@ -156,7 +156,7 @@ Không hướng nào "hơn tuyệt đối" — WiCER mạnh ở **training-free,
 
 | Hướng | Ý tưởng cốt lõi | Hơn WiCER ở | Đánh đổi |
 |---|---|---|---|
-| [[Online WiCER]] (Streaming Knowledge Compilation) | Ghim **chủ động** theo [[Materiality Signal (ϕt)\|materiality signal ϕt]] TRƯỚC khi query lỗi; incremental compile + full recompile định kỳ; regret bound O(√(T·log K)) | **corpus cập nhật liên tục** (news/wiki/y tế) | phức tạp hơn, cần scorer dự đoán |
+| [[Online WiCER]] ([[Streaming Knowledge Compilation]]) | Ghim **chủ động** theo [[Materiality Signal (ϕt)\|materiality signal ϕt]] TRƯỚC khi query lỗi; incremental compile + full recompile định kỳ; regret bound O(√(T·log K)) | **corpus cập nhật liên tục** (news/wiki/y tế) | phức tạp hơn, cần scorer dự đoán |
 | [[Latent Context Compilation]] | Nén context thành **[[Buffer Tokens]] (latent)** qua LoRA tạm (bỏ sau compile) | nén **16–32×** (WiCER ~50%), không cần probe | cần GPU train LoRA mỗi corpus (không training-free) |
 | [[LCLM (Latent Context Language Models)\|LCLM]] | Train hẳn encoder 0.6B + decoder 4B chuyên nén context | TTFT nhanh **5–8×**, tương thích [[vLLM]]/[[SGLang]] | là *general* compression, KHÔNG phải knowledge-compilation; phải train model |
 

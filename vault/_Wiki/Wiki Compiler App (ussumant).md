@@ -15,7 +15,7 @@ updated: '2026-07-24'
 
 > Nguồn: `00_Inbox/2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud.md`
 
-Dự án của **ussumant** là một bản cài đặt của mô hình [[Wiki Compiler]] và [[LLM Wiki Pattern by Andrej Karpathy]], được thiết kế dưới dạng một **Plugin cho Claude Code** (và tương thích với Codex).
+Dự án của **ussumant** là một bản cài đặt của mô hình [[Wiki Compiler]] và [[LLM Wiki Pattern by Andrej Karpathy]], được thiết kế dưới dạng một **Plugin cho [[Claude Code]]** (và tương thích với Codex).
 
 ## Đặc điểm nổi bật
 - **Codebase Mode:** Không chỉ xử lý các file Markdown hay ghi chú, công cụ này có khả năng quét toàn bộ một kho mã nguồn (Codebase). Nó tự động tìm các file như `README.md`, `ARCHITECTURE.md`, file định nghĩa API, cấu hình Docker... để biên dịch thành một tài liệu kiến trúc tổng thể.
@@ -55,6 +55,8 @@ Cho phép sinh Wiki trực tiếp từ mã nguồn thay vì chỉ tệp markdown
 Xem thêm các công cụ tương tự tại [[Wiki Compiler]] App (lucasastorian), [[Wiki Compiler]] App (nashsu), và [[Wiki Compiler App (zhangpelf)]].
 
 ## Liên quan
+- [[LLM Wiki Compiler]]
+- [[ussumantllm-wiki-compiler-github-repository]]
 - [[Claude Code]]
 - [[Wiki Compiler App (atomicstrata)]]
 - [[LLM Wiki App (lucasastorian)]]

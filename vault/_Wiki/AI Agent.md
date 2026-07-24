@@ -23,5 +23,9 @@ AI Agent (Tác nhân AI) là một thực thể phần mềm tự trị được
 -   **Liên hệ tin tức:** Các tin tức gần đây nhấn mạnh sự chuyển dịch từ chatbot sang tác nhân tự trị, các vấn đề bảo mật và quản trị liên quan đến AI Agent, cũng như các nghiên cứu về khung phát triển và ứng dụng di động tự trị, cho thấy đây là một lĩnh vực phát triển nhanh chóng và đầy tiềm năng.
 
 ## Liên quan
+- [[Hermes Agent]]
+- [[AutoGPT System Requirements]]
+- [[Non-neural network AI]]
+- [[IDE & Viewers]]
 - [[Expert Systems]]
 - [[A-MEM (Agentic Memory)]]

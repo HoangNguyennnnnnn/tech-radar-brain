@@ -18,6 +18,9 @@ Trong kiến trúc [[GraphRAG]], đây là bước đầu tiên và quan trọng
 Quá trình này cho phép hệ thống hiểu sâu hơn về ngữ nghĩa và các liên kết tiềm ẩn trong dữ liệu, vượt qua giới hạn của việc xử lý văn bản phẳng.
 
 ## Liên quan
+- [[Graph database]]
+- [[Knowledge base]]
+- [[Open Information Extraction (OpenIE)]]
 - [[Community structure]]
 - [[Ontology (information science)]]
 - [[Self-RAG]]

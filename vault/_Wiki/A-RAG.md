@@ -12,7 +12,7 @@ updated: '2026-07-24'
 
 # A-RAG
 
-**A-RAG** (Agentic Retrieval Augmented Generation) là một biến thể tiên tiến của [[Agentic RAG]], được đề xuất vào năm 2026, tập trung vào việc sử dụng các giao diện truy xuất phân cấp (hierarchical retrieval interfaces) và tận dụng khả năng suy luận mạnh mẽ của các [[Frontier LLMs]].
+**A-RAG** (Agentic [[Retrieval Augmented Generation]]) là một biến thể tiên tiến của [[Agentic RAG]], được đề xuất vào năm 2026, tập trung vào việc sử dụng các giao diện truy xuất phân cấp (hierarchical retrieval interfaces) và tận dụng khả năng suy luận mạnh mẽ của các [[Frontier LLMs]].
 
 ## Mục tiêu
 *   Cải thiện khả năng truy xuất và suy luận cho các truy vấn phức tạp, đặc biệt là những truy vấn yêu cầu hiểu biết sâu rộng và khả năng tổng hợp thông tin từ nhiều nguồn.
@@ -27,7 +27,18 @@ A-RAG được thiết kế với một kiến trúc phân cấp, nơi các [[AI
 A-RAG đại diện cho một bước tiến quan trọng hướng tới việc xây dựng các hệ thống RAG tự chủ và có khả năng suy luận cao hơn, có thể xử lý các tác vụ [[Multi-hop Question Answering (QA)]] và tổng hợp tri thức phức tạp một cách hiệu quả.
 
 ## Liên quan
+- [[RAG-RL]]
+- [[MASS-RAG]]
+- [[Retrieval-Augmented Generation]]
+- [[FLARE]]
+- [[Hermes Agent]]
+- [[A-MEM (Agentic Memory)]]
+- [[AutoGPT]]
 - [[Agentic RAG]]
 - [[Frontier LLMs]]
 - [[Multi-hop Question Answering (QA)]]
 - [[Knowledge base]]
+
+
+- Type: Advanced RAG System (2026)
+- Aliases: A-RAG

@@ -12,7 +12,7 @@ updated: '2026-07-24'
 
 **Agentic RAG** (arXiv:2501.09136, Aditi Singh et al.) là paradigm SOTA nhất hiện tại, nhúng các **autonomous AI agents** vào pipeline RAG. Thay vì một luồng cố định (rigid pipeline), các tác nhân này có thể tự lập kế hoạch, suy luận, sử dụng công cụ và cộng tác để thực hiện các tác vụ phức tạp.
 
-Theo [[Bản đồ — Các biến thể RAG SOTA]], Agentic RAG là một nhánh tiến hóa trực tiếp từ Modular RAG, nâng cao khả năng tự quyết của hệ thống.
+Theo [[Bản đồ — Các biến thể RAG SOTA]], Agentic RAG là một nhánh tiến hóa trực tiếp từ [[Modular RAG]], nâng cao khả năng tự quyết của hệ thống.
 
 ## Mục tiêu
 *   **Tự chủ và linh hoạt:** Các tác nhân có thể tự đưa ra quyết định về khi nào, cái gì và làm thế nào để truy xuất, xử lý thông tin.
@@ -34,7 +34,7 @@ Chi tiết phân loại có thể tham khảo tại [[Agentic RAG Taxonomy]]. D�
 | **Multi-Agent RAG** | Nhiều agent chuyên biệt chạy song song, tổng hợp kết quả | Multi-domain synthesis |
 | **Hierarchical RAG** | Agent cao cấp điều phối agent cấp thấp (ví dụ: [[A-RAG]]) | Tasks phức tạp, độ tin cậy cao |
 | **Corrective Agentic RAG** | Vòng phản hồi tự sửa lỗi (kết hợp [[Corrective RAG]]) | High-stakes applications |
-| **Graph-Based Agentic RAG** | Kết hợp GraphRAG với agent reasoning | Knowledge-intensive domains |
+| **Graph-Based Agentic RAG** | Kết hợp [[GraphRAG]] với agent reasoning | Knowledge-intensive domains |
 
 ## Lưu ý thực tiễn
 Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây thêm coordination complexity, latency, và computational cost. Với các tác vụ truy xuất dữ liệu đơn giản (simple fact retrieval), [[Advanced RAG]] đủ tốt với overhead thấp hơn nhiều.
@@ -43,6 +43,9 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây th
 - Paper gốc: <https://alphaxiv.org/abs/2501.09136> (334 likes trên alphaXiv)
 
 ## Liên quan
+- [[GraphRAG-Bench]]
+- [[RAG truyền thống]]
+- [[Multimodal RAG]]
 - [[Bản đồ — Các biến thể RAG SOTA]]
 - [[Advanced RAG]]
 - [[A-RAG]]
@@ -55,7 +58,6 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây th
 - [[Agentic System with Latent Context]]
 - [[A-MEM (Agentic Memory)]]
 
-## Cập nhật [2026-07-24]
 
 ## Bổ sung định lượng từ nguồn
 
@@ -63,11 +65,22 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn RAG truyền thống. Nó gây th
 - https://alphaxiv.org/abs/2407.21059 (Modular RAG)
 - https://alphaxiv.org/abs/2501.09136 (Agentic RAG)
 - https://alphaxiv.org/abs/2506.05690 (Graph RAG)
-- https://alphaxiv.org/abs/2502.01113 (GFM-RAG)
-- https://alphaxiv.org/abs/2602.03442 (A-RAG)
+- https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
+- https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
 - https://alphaxiv.org/abs/2504.12330 (HM-RAG)
-- https://alphaxiv.org/abs/2503.12759 (RAG-RL)
-- https://alphaxiv.org/abs/2601.02993 (Stable-RAG)
-- https://alphaxiv.org/abs/2505.03275 (RAG-MCP)
-- https://alphaxiv.org/abs/2604.18509 (MASS-RAG)
+- https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
+- https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])
+- https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])
+- https://alphaxiv.org/abs/2604.18509 ([[MASS-RAG]])
+
+
+- Type: AI Agent RAG Paradigm
+- Aliases: Agentic RAG, [[Agentic RAG Taxonomy]]
+
+## Tổng quan
+Agentic RAG tích hợp các [[AI Agent]] tự trị vào pipeline RAG thông qua 4 mẫu thiết kế (design patterns): Phản chiếu (Reflection), Lập kế hoạch ([[Cursor (Plan Mode)]]), Sử dụng công cụ (Tool Use), và Hợp tác đa tác nhân (Multi-Agent Collaboration).
+
+Liên kết bài báo: `https://alphaxiv.org/abs/2501.09136`. Xem thêm: [[A-RAG]], [[AI Agent]], [[Modular RAG]].
+
+---

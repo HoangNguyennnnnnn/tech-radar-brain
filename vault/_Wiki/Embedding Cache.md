@@ -12,35 +12,15 @@ updated: '2026-07-24'
 
 # Embedding Cache
 
-Embedding Cache là một cơ chế lưu trữ và tái sử dụng các embedding đã được tính toán trước cho các điểm dữ liệu khác nhau (ví dụ: đoạn văn bản, tài liệu, truy vấn). Mục tiêu chính của nó là tránh việc phải tính toán lại embedding mỗi khi chúng cần thiết, từ đó giúp tăng tốc độ truy xuất, giảm chi phí tính toán và cải thiện hiệu quả tổng thể của hệ thống.
+- Type: Concept / Technical Infrastructure
+- Summary: Khái niệm về bộ nhớ đệm embedding (Embedding Cache) dùng để lưu trữ và tái sử dụng các vector embedding đã tính toán nhằm tối ưu hóa hiệu năng, giảm độ trễ và tiết kiệm tài nguyên tính toán trong các hệ thống [[Information retrieval]], [[Vector Database]] và [[Retrieval-Augmented Generation]].
+- Aliases: Bộ đệm embedding, Vector Cache, Embedding Caching.
 
-**Cách hoạt động:**
-Khi một embedding được yêu cầu bởi một [[Large Language Model]] (LLM) hoặc một hệ thống khác, hệ thống sẽ kiểm tra Embedding Cache trước.
-*   Nếu embedding đã có sẵn trong cache (cache hit), nó sẽ được sử dụng trực tiếp, tiết kiệm thời gian và tài nguyên tính toán.
-*   Nếu embedding chưa có trong cache (cache miss), nó sẽ được tính toán bởi một mô hình embedding, sau đó được lưu vào cache và cuối cùng được sử dụng.
+Embedding Cache là một thành phần kỹ thuật quan trọng trong các hệ thống xử lý ngôn ngữ tự nhiên và [[Large Language Model]] hiện đại, đặc biệt là trong các ứng dụng [[Semantic Search]] và [[Retrieval-Augmented Generation]]. Thay vì tính toán lại các vector biểu diễn cho cùng một văn bản, câu truy vấn hoặc đoạn chunk dữ liệu nhiều lần, hệ thống sử dụng Embedding Cache để lưu trữ kết quả của các mô hình sinh embedding (như [[Sentence-BERT]] hoặc các [[Retrieval Encoders]]) vào bộ nhớ tốc độ cao (như [[Redis]] hoặc memcached).
 
-**Tương tự và khác biệt:**
-Embedding Cache có thể được xem là một dạng cache tương tự như [[KV Cache]] được sử dụng trong [[Kiến trúc Transformer]] để lưu trữ các cặp key-value của cơ chế attention. Tuy nhiên, Embedding Cache tập trung vào việc lưu trữ các biểu diễn vector ([[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]) của dữ liệu đầu vào, trong khi [[KV Cache]] lưu trữ các trạng thái nội bộ của mô hình trong quá trình tạo sinh.
-
-**Ứng dụng và lợi ích:**
-Embedding Cache đóng vai trò quan trọng trong việc tối ưu hóa hiệu suất của nhiều hệ thống dựa trên LLM, bao gồm:
-*   **[[Retrieval Augmented Generation]] (RAG):** Giúp tăng tốc độ truy xuất các tài liệu liên quan bằng cách lưu trữ và tái sử dụng embedding của các đoạn văn bản trong kho tri thức.
-*   **[[Semantic Search]]:** Cải thiện tốc độ phản hồi của các truy vấn [[Semantic Search|tìm kiếm ngữ nghĩa]] bằng cách tránh tính toán lại embedding cho các truy vấn hoặc tài liệu thường xuyên được truy cập.
-*   **[[LLM Serving]]:** Giảm tải cho các máy chủ [[LLM Serving|phục vụ LLM]] bằng cách giảm số lượng phép tính embedding cần thiết, đặc biệt khi xử lý lượng lớn truy vấn hoặc dữ liệu.
-*   **Giảm chi phí:** Đặc biệt hữu ích khi sử dụng các mô hình embedding bên ngoài có tính phí theo lượt gọi API.
-
-Embedding Cache thường được triển khai cùng với [[Vector Database]] hoặc các kho lưu trữ trong bộ nhớ để quản lý hiệu quả các embedding đã lưu trữ.
+Trong các kiến trúc phức tạp như [[GraphRAG]], [[Modular RAG]] hay [[Advanced RAG]], việc xử lý khối lượng lớn truy vấn và tài liệu đòi hỏi tài nguyên tính toán đáng kể. Embedding Cache giúp giảm thiểu các phép toán ma trận nặng nhọc, cải thiện tốc độ phản hồi của [[LLM Serving]] và giảm tải cho các [[Vector Database]]. Cơ chế này thường hoạt động song song với Embedding Cache và các kỹ thuật tối ưu hóa [[KV Cache]] nhằm tăng cường hiệu suất tổng thể của hệ thống Artificial Intelligence.
 
 ## Liên quan
-- [[Nén ngữ cảnh end-to-end]]
-- [[Thuật toán — Embeddings (EmbeddingGemma)]]
-- [[Cache-Augmented Generation (CAG)]]
-- [[Cosine similarity]]
-- [[Thuật toán — Reranker (Cross-Encoder)]]
-- [[Nén KV Cache]]
-- [[KV Cache Sharing and Disaggregation]]
-- [[KV Cache Optimization]]
-
-## Cập nhật [2026-07-24]
-
-Nguồn bổ sung: Embedding Cache là cơ chế lưu trữ embedding đã tính toán để tái sử dụng, tránh gọi API embedding nhiều lần. Thường dùng: SQLite, Redis, hoặc in-memory dict. Key = hash của text, value = embedding vector. Giảm chi phí và latency đáng kể trong pipeline RAG.
+- [[Similarity Search]]
+- [[Multi-modal Search]]
+- [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]

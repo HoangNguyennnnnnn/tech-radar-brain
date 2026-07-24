@@ -33,6 +33,10 @@ LCLMs được đánh giá trên các benchmark như [[RULER (Benchmark)]] và [
 Các mô hình LCLM được công khai trên [[Hugging Face]] và mã nguồn có sẵn trên GitHub.
 
 ## Liên quan
+- [[Latent Context Compilation]]
+- [[Huấn luyện và Quy trình Đào tạo LCLM]]
+- [[Qwen3-4B-Instruct-2507]]
+- [[Disposable LoRA module]]
 - [[Context Bottleneck]]
 - [[Amortized Compression]]
 - [[LCLM (Latent Context Language Models)]]

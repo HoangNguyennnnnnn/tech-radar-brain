@@ -20,10 +20,10 @@ IRCoT (Iterative Retrieval with Chain-of-Thought) là một phương pháp truy 
 *   Tên gọi "[[Chain-of-Thought]]" ngụ ý rằng phương pháp này thường kết hợp với kỹ thuật [[Chain-of-Thought]] để hướng dẫn [[Large Language Model|LLM]] suy luận từng bước.
 
 **So sánh với [[Thuật toán — Graph Boost (PPR)|HippoRAG]]:**
-*   IRCoT là một trong những phương pháp [[Retrieval Augmented Generation|RAG]] tiên tiến được sử dụng làm đường cơ sở (baseline) để so sánh với [[HippoRAG]].
-*   Mặc dù IRCoT có thể giải quyết các tác vụ [[Thuật toán — Multi-hop & Bandit|đa bước]], nó thường tốn kém hơn (10-20 lần) và chậm hơn (6-13 lần) so với phương pháp truy xuất một bước của [[HippoRAG]].
-*   [[HippoRAG]] đạt được hiệu suất tương đương hoặc tốt hơn IRCoT trong khi hiệu quả hơn đáng kể.
-*   Thú vị hơn, [[HippoRAG]] có thể được kết hợp với IRCoT để mang lại những cải tiến đáng kể hơn nữa, cho thấy chúng có thể bổ sung cho nhau.
+*   IRCoT là một trong những phương pháp [[Retrieval Augmented Generation|RAG]] tiên tiến được sử dụng làm đường cơ sở (baseline) để so sánh với HippoRAG.
+*   Mặc dù IRCoT có thể giải quyết các tác vụ [[Thuật toán — Multi-hop & Bandit|đa bước]], nó thường tốn kém hơn (10-20 lần) và chậm hơn (6-13 lần) so với phương pháp truy xuất một bước của HippoRAG.
+*   HippoRAG đạt được hiệu suất tương đương hoặc tốt hơn IRCoT trong khi hiệu quả hơn đáng kể.
+*   Thú vị hơn, HippoRAG có thể được kết hợp với IRCoT để mang lại những cải tiến đáng kể hơn nữa, cho thấy chúng có thể bổ sung cho nhau.
 
 ## Liên quan
 - [[Information retrieval]]

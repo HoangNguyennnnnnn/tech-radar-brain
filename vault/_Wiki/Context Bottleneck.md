@@ -25,6 +25,10 @@ Context Bottleneck là một thách thức lớn trong việc triển khai các 
 [[Latent Context Compilation]] đề xuất một giải pháp bằng cách chắt lọc các ngữ cảnh dài thành các [[Buffer Tokens]] nhỏ gọn, không trạng thái và có thể di động. Điều này giúp giảm đáng kể độ dài đầu vào thực tế mà mô hình cần xử lý, từ đó giảm chi phí tính toán và bộ nhớ liên quan đến [[KV Cache]], khắc phục Context Bottleneck.
 
 ## Liên quan
+- [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
+- [[Prompt engineering]]
+- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
+- [[Lịch sử và Tiến hóa của Kiến trúc Transformer]]
 - [[Transformer (deep learning)]]
 - [[KVzip]]
 - [[Long-Context Language Model Inference]]

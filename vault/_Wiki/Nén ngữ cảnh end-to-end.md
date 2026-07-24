@@ -30,6 +30,10 @@ Nén ngữ cảnh end-to-end là một phương pháp tiếp cận tổng quát 
 Nén ngữ cảnh end-to-end là một lĩnh vực quan trọng trong việc cải thiện hiệu quả và khả năng của [[Large Language Model]]s khi xử lý các ngữ cảnh dài, giúp giải quyết vấn đề [[Context Bottleneck]] và [[Lost in the Middle Problem]].
 
 ## Liên quan
+- [[Prompt engineering]]
+- [[Named entity recognition]]
+- [[Chain-of-Verification (CoVe)]]
+- [[Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM]]
 - [[Embedding Cache]]
 - [[KV Cache Sharing and Disaggregation]]
 - [[KVzip]]

@@ -22,6 +22,8 @@ Quá trình này bao gồm việc huấn luyện nhiều biến thể kiến tr�
 [[Kiến trúc tìm kiếm (Architecture Search)]] là một kỹ thuật chung trong [[Machine Learning]], và trong ngữ cảnh của LCLM, nó được áp dụng cụ thể để tối ưu hóa kiến trúc cho nhiệm vụ nén ngữ cảnh.
 
 ## Liên quan
+- [[Semantic Search]]
+- [[Nghiên cứu Kiến trúc và Tối ưu hóa LCLM]]
 - [[LongBench (Benchmark)]]
 - [[Huấn luyện tiền liên tục (Continual Pre-training)]]
 - [[LCLM (Latent Context Language Models)]]

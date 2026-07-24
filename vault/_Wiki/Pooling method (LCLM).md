@@ -22,6 +22,9 @@ Pooling method (LCLM) là một thành phần kiến trúc quan trọng trong [[
 Pooling method (LCLM) là một phần không thể thiếu của kiến trúc [[encoder-decoder compressor]] của LCLM, cho phép encoder ánh xạ các khối token đầu vào thành một chuỗi nhúng liên tục ngắn hơn, hiệu quả hơn để bộ giải mã tiêu thụ. Việc lựa chọn và thiết kế phương pháp pooling tối ưu là một phần của quá trình [[Architecture Search (LCLM)]].
 
 ## Liên quan
+- [[Latent Context Compilation]]
+- [[Nghiên cứu Kiến trúc và Tối ưu hóa LCLM]]
+- [[LCLM (Latent Context Language Models)]]
 - [[Long-Context Language Model Inference]]
 - [[Kiến trúc tìm kiếm (Architecture Search)]]
 - [[Agentic System with Latent Context]]

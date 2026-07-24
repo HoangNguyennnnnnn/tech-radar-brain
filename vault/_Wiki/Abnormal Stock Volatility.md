@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Abnormal Stock Volatility
@@ -30,4 +30,6 @@ Trong bối cảnh tài chính, Abnormal Stock Volatility được sử dụng l
 Abnormal Stock Volatility là một ví dụ điển hình về cách một tín hiệu cụ thể, phù hợp với miền, có thể được sử dụng để thúc đẩy việc quản lý tri thức hiệu quả trong các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] động.
 
 ## Liên quan
+- [[Finance domain instantiation (Online WiCER)]]
+- [[Materiality Signal and Volatility Metrics]]
 - [[Abnormal Edit Ratio (AER)]]

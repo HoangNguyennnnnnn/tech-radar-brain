@@ -12,32 +12,42 @@ updated: '2026-07-24'
 
 # Understand-Anything
 
-Understand-Anything là một plugin và công cụ mã nguồn mở được phát triển bởi [[Egonex]] (tạo ra ban đầu bởi *Lum1104*), hỗ trợ biến bất kỳ mã nguồn, [[Knowledge base|cơ sở tri thức]] hoặc tài liệu nào thành một [[Knowledge Graph]] tương tác. Công cụ này giúp người dùng dễ dàng khám phá, tìm kiếm và đặt câu hỏi về cấu trúc dự án mà không cần phải đọc mã nguồn một cách mù quáng.
+Type: Công cụ / Mã nguồn mở
+Summary: Công cụ mã nguồn mở phân tích mã nguồn thành đồ thị tri thức tương tác, hỗ trợ đa agent và tương thích với nhiều trợ lý AI dòng lệnh.
+Aliases: [Understand-Anything, Egonex-AI/Understand-Anything, understand-anything.com]
 
-## Các tính năng chính
+## Tổng quan và Thông số Dự án
+Understand-Anything (do Lum1104 khởi tạo ban đầu, hiện thuộc sở hữu và phát hành bởi Yuxiang Lin cùng Infinite Universe, Inc. dưới [[MIT License]]) là một kho lưu trữ mã nguồn mở nổi bật trên GitHub (`Egonex-AI/Understand-Anything`) đạt 64.4k stars, 5.3k forks, 205 watching, 601 commits, và 7 releases (phiên bản mới nhất là `v2.7.3` ra mắt ngày 19 tháng 5 năm 2026). Công cụ này biến mã nguồn thành đồ thị tri thức tương tác tại `understand-anything.com`. 
 
-- **Khám phá đồ thị cấu trúc (Structural Graph):** Điều hướng mã nguồn dưới dạng [[Knowledge Graph|đồ thị tri thức]] tương tác với các node đại diện cho file, hàm, class.
-- **Hiểu logic nghiệp vụ (Domain View):** Chuyển đổi góc nhìn sang quy trình kinh doanh thực tế (các domain, luồng và bước thực hiện).
-- **Phân tích [[Knowledge base|cơ sở tri thức]] Karpathy-pattern LLM Wiki:** Sử dụng lệnh `/understand-knowledge` để trỏ tới một wiki dạng Karpathy-pattern (như [[LLM Wiki Pattern by Andrej Karpathy]]) nhằm tạo ra [[Knowledge Graph|đồ thị tri thức]] [[Community structure|phân cụm cộng đồng]] (community clustering). Bộ phân tích xác định cú pháp trích xuất wikilink từ `index.md`, trong khi các [[AI Agent]] khám phá mối quan hệ ẩn, trích xuất entity và đánh giá claim.
-- **Guided Tours:** Tự động tạo hướng dẫn bước đi qua kiến trúc theo thứ tự phụ thuộc.
-- **Fuzzy & [[Semantic Search]]:** Tìm kiếm thông tin qua từ khóa hoặc ý nghĩa ngữ nghĩa (`[[Semantic Search]]`).
-- **Diff Impact Analysis:** Phân tích tác động lan truyền (ripple effects) trước khi commit code.
-- **Persona-Adaptive UI:** Tự động điều chỉnh mức độ chi tiết theo người dùng (junior dev, PM, power user).
-- **Layer Visualization:** Tự động nhóm theo lớp kiến trúc (API, Service, Data, UI, Utility).
+Về thành phần ngôn ngữ lập trình, dự án được phân chia theo tỷ lệ: TypeScript chiếm 71.2%, JavaScript chiếm 15.8%, Python chiếm 9.2%, Astro chiếm 2.2%, PowerShell chiếm 0.6%, và Shell chiếm 0.5%. Các bài kiểm thử cho gói cốt lõi được chạy thông qua lệnh `pnpm --filter @understand-anything/core test`. Đối với các đồ thị vượt quá 10 MB, người dùng cần quản lý bằng git-lfs để tối ưu lưu trữ.
 
-## Các lệnh cốt lõi
+## Kiến trúc Phân tích và Đường ống Đa Agent
+Công cụ được thiết kế để giúp người dùng điều hướng các codebase lớn tới 200,000 dòng lệnh. Quá trình xử lý dựa trên [[Tree-sitter]] để phân tích cú pháp mã nguồn thành cây cú pháp cụ thể (concrete syntax tree), từ đó trích xuất các sự kiện cấu trúc như imports, exports và định nghĩa hàm. 
 
-- `/understand`: Quét dự án qua pipeline đa agent và xây dựng [[Knowledge Graph|đồ thị tri thức]] lưu tại `.understand-anything/knowledge-graph.json`. Hỗ trợ chạy tăng cường (incremental) mặc định và tham số `--language` để bản địa hóa (hỗ trợ `en`, `zh`, `zh-TW`, `ja`, `ko`, `ru`).
-- `/understand-dashboard`: Mở bảng điều khiển web tương tác trực quan.
-- `/understand-chat`: Hỏi đáp về mã nguồn (ví dụ: luồng thanh toán hoạt động thế nào).
-- `/understand-diff`: Phân tích tác động của các thay đổi hiện tại.
-- `/understand-explain`: Đi sâu vào một file hoặc hàm cụ thể.
-- `/understand-onboard`: Tạo hướng dẫn hội nhập cho thành viên mới trong nhóm.
-- `/understand-domain`: Trích xuất tri thức miền nghiệp vụ.
-- `/understand-knowledge`: Phân tích [[LLM Wiki Pattern by Andrej Karpathy]].
+Đường ống hoạt động dựa trên multi-agent pipeline với 5 agent chuyên biệt cho lệnh `/understand`, và mở rộng thành 6 agent khi bổ sung lệnh `/understand-domain` để trích xuất lĩnh vực kinh doanh. Hệ thống trình phân tích tệp (file analyzers) chạy song song với tối đa 5 tiến trình đồng thời (concurrent processes), xử lý các tệp theo lô từ 20 đến 30 tệp. Kết quả phân tích được lưu vào tệp `.understand-anything/knowledge-graph.json`. Thêm vào đó, hệ thống giải thích 12 mẫu lập trình (programming patterns) cụ thể như generics và closures trong ngữ cảnh thực tế của chúng.
 
-## Khả năng tương thích nền tảng
-Understand-Anything hỗ trợ đa nền tảng AI coding và IDE như Claude Code, Cursor, VS Code + GitHub Copilot, Codex, [[Gemini CLI]], [[AI Hermes (Nous Research)|Hermes]], Cline, Kiro, v.v., thông qua cơ chế cài đặt plugin native hoặc script tự động (`install.sh`, `install.ps1`).
+Công cụ tự động nhóm mã nguồn thành năm tầng kiến trúc tiêu chuẩn: API, Service, Data, UI, và Utility, đồng thời tạo ra các chuỗi hướng dẫn tham quan kiến trúc (guided tours) theo thứ tự phụ thuộc.
 
----
-Liên kết liên quan: [[Knowledge Graph]], [[LLM Wiki Pattern by Andrej Karpathy]], [[AI Agent]], [[Semantic Search]]
+## Tích hợp Môi trường và Trợ lý AI
+Understand-Anything tích hợp sâu rộng với hệ sinh thái trợ lý lập trình hiện đại như [[Claude Code]], Codex, [[Cursor (Plan Mode)]], Copilot, và Gemini CLI. Người dùng có thể cài đặt thông qua các phương thức sau:
+- **Claude Code:** Cài đặt nguyên bản bằng lệnh `/plugin marketplace add Egonex-AI/Understand-Anything` hoặc `/plugin install understand-anything`.
+- **macOS / Linux:** Sử dụng lệnh `curl` để thực thi tập lệnh `install.sh` từ nhánh chính của GitHub.
+- **Windows:** Sử dụng lệnh `iwr` để thực thi tập lệnh `install.ps1`.
+Trình cài đặt sẽ nhân bản kho lưu trữ vào thư mục `~/.understand-anything/repo` và tạo các liên kết mềm (symlinks) phù hợp.
+- **VS Code + GitHub Copilot:** Phiên bản 1.108 trở lên tự động nhận diện plugin thông qua tệp `.copilot-plugin/plugin.json`.
+- **Copilot CLI:** Chạy lệnh `copilot plugin install Egonex-AI/Understand-Anything:understand-anything-plugin`.
+- **Kiro IDE:** Liên kết mềm các kỹ năng vào `~/.kiro/skills/` và ghi cấu hình agent vào `~/.kiro/agents/understand.json`.
+- **Nhà cung cấp mô hình cục bộ:** Hỗ trợ Ollama nhằm đảm bảo tính riêng tư và triển khai cho doanh nghiệp.
+
+## Giao diện, Tham số và Các Lệnh Tương tác
+Giao diện người dùng thích ứng theo vai trò (Persona-Adaptive UI) điều chỉnh mức độ chi tiết cho lập trình viên junior, quản lý sản phẩm (PM), và người dùng chuyên nghiệp. Các lệnh điều khiển chính bao gồm:
+- `/understand`: Thực thi quét ban đầu (có thể tiêu tốn lượng lớn token trên các dự án lớn). Các lần chạy sau đó mang tính tăng dần (incremental) theo mặc định, chỉ tái phân tích các tệp thay đổi.
+- `/understand-dashboard`: Mở bảng điều khiển web tương tác trực quan hóa đồ thị codebase được mã hóa màu và có thể tìm kiếm.
+- `/understand-knowledge`: Phân tích các [[LLM Wiki]] để trích xuất wikilinks và danh mục từ các tệp `index.md`.
+
+Tham số `--language` hỗ trợ 6 tùy chọn ngôn ngữ gồm `en`, `zh`, `zh-TW`, `ja`, `ko`, và `ru`, ảnh hưởng trực tiếp đến tóm tắt nút, mô tả, nhãn giao diện, nút bấm, chú thích công cụ (tooltips) và giải thích trong các chuyến tham quan có hướng dẫn. Tùy chọn ngôn ngữ này được lưu trong `.understand-anything/config.json` để tái sử dụng. Tùy chọn cấu hình người dùng cũng được lưu trữ tại `.understand-anything/config.json`.
+
+## Liên quan
+- [[Awesome LLM Knowledge Bases]]
+- [[LLM Wiki Compiler]]
+- [[llmwiki (Compiler và Hệ sinh thái)]]

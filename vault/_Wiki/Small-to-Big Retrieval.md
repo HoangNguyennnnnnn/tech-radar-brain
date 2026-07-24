@@ -26,6 +26,8 @@ Small-to-Big Retrieval là một kỹ thuật hậu xử lý (post-retrieval) tr
 Small-to-Big Retrieval là một chiến lược hiệu quả để cân bằng giữa việc tìm kiếm thông tin chính xác và việc cung cấp ngữ cảnh phong phú cho [[Retrieval Augmented Generation]].
 
 ## Liên quan
+- [[Semantic Search]]
+- [[Information retrieval]]
 - [[GraphRAG]]
 - [[Modular RAG]]
 - [[Self-RAG]]

@@ -29,6 +29,12 @@ Sau khi bước truy xuất ban đầu (ví dụ, dựa trên [[Cosine similarit
 Re-ranking (RAG) là một bước thiết yếu để tinh chỉnh kết quả từ các bộ truy xuất ban đầu, đặc biệt khi các bộ truy xuất đó có thể trả về nhiều tài liệu không hoàn toàn phù hợp.
 
 ## Liên quan
+- [[Retrieval-Augmented Generation]]
+- [[Named entity recognition]]
+- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Self-RAG]]
+- [[Modular RAG]]
+- [[Naive RAG]]
 - [[FLARE]]
 - [[Thuật toán — Reranker (Cross-Encoder)]]
 - [[GraphRAG]]

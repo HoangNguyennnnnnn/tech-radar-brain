@@ -10,20 +10,17 @@ updated: '2026-07-24'
 ---
 
 # 2WikiMultiHopQA (Benchmark)
+Type: Dataset / Multi-hop Question Answering Benchmark
+Aliases: 2WikiMultiHopQA Dataset
 
-2WikiMultiHopQA (Benchmark) là một bộ dữ liệu benchmark phổ biến khác được sử dụng để đánh giá hiệu suất của các hệ thống Question Answering, đặc biệt tập trung vào [[Multi-hop Question Answering (QA)]].
-
-**Đặc điểm:**
-*   Tương tự như [[MuSiQue (Benchmark)]], 2WikiMultiHopQA (Benchmark) đòi hỏi các mô hình phải tổng hợp thông tin từ nhiều đoạn văn bản để trả lời các câu hỏi.
-*   Đây là một trong những benchmark chính mà [[HippoRAG]] được đánh giá.
-
-**Kết quả với [[Thuật toán — Graph Boost (PPR)|HippoRAG]]:**
-*   [[HippoRAG]] đã thể hiện sự cải thiện hiệu suất vượt trội (lên đến 20 điểm) so với các phương pháp [[Retrieval Augmented Generation|RAG]] hiện tại trên bộ dữ liệu 2WikiMultiHopQA (Benchmark), cho thấy khả năng mạnh mẽ của nó trong việc xử lý các tác vụ [[Multi-hop Question Answering (QA)]] phức tạp.
+**2WikiMultiHopQA (Benchmark)** là một tập dữ liệu benchmark phổ biến cho các tác vụ trả lời câu hỏi đa chặng. Tập dữ liệu này chứa 6.119 phân đoạn văn bản và 42.694 nút duy nhất. Khi thực hiện đánh giá, số bước suy luận tối đa được cấu hình là 2 cho cả 2WikiMultiHopQA và [[HotpotQA (Benchmark)]].
 
 ## Liên quan
-- [[LLM Wiki Pattern by Andrej Karpathy]]
-- [[Knowledge Graph]]
-- [[Wiki Compiler]]
-- [[RepLiQA]]
-- [[GraphRAG]]
-- [[Personalized PageRank (PPR)]]
+- [[RULER (Benchmark)]]
+- [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
+- [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan]]
+- [[Financial and Wikipedia Evaluation Datasets]]
+- [[ResearchyQuestions Dataset]]
+- [[Open Information Extraction (OpenIE)]]
+- [[LLM Wiki API & Local Server]]
+- [[Infrastructure and Hardware Specifications]]

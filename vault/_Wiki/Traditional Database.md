@@ -18,6 +18,7 @@ Traditional Database khác biệt với [[Vector Database]] ở chỗ chúng kh�
 [[Vector Database]]
 
 ## Liên quan
+- [[Graph database]]
 - [[Neo4j]]
 - [[Knowledge base]]
 - [[Traditional Machine Learning]]

@@ -29,6 +29,7 @@ Vấn đề này trở nên rõ rệt khi cố gắng triển khai [[Full-contex
 **Liên quan:** [[WiCER]], [[LLM Wiki Pattern by Andrej Karpathy]], [[Full-context KV cache inference]], [[Information Loss (Compilation)]], [[Attention Dilution]], [[Fact Pinning]], [[Knowledge base]], [[Large Language Model]].
 
 ## Liên quan
+- [[Wiki Compression and Hardware Benchmark]]
 - [[Open Knowledge Format (OKF)]]
 - [[LLM Wiki App (nashsu)]]
 - [[Generalization Gap]]

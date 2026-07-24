@@ -1,6 +1,8 @@
 ---
-source_count: 0
-sources: []
+source_count: 1
+sources:
+- '[[2026-06-25_GitHub_-_NanmiCoderMediaCrawler_小红书笔记_评论|2026-06-25 GitHub - NanmiCoderMediaCrawler
+  小红书笔记 评论]]'
 status: review
 tags:
 - type/note
@@ -10,49 +12,37 @@ updated: '2026-07-24'
 
 # MediaCrawler (NanmiCoder)
 
-> Công cụ thu thập dữ liệu mạng xã hội đa nền tảng (Python). Điểm hay nhất: **không reverse-engineer thuật toán ký request** mà chạy chính JS của trang trong một trình duyệt đã đăng nhập để lấy tham số đã ký → ý tưởng đáng mượn cho khâu enrich của Tech Radar.
+- **Type**: Open-Source Repository / Data Crawler Tool
+- **Summary**: [[MediaCrawler]] (tác giả MediaCrawler (NanmiCoder)) là một dự án mã nguồn mở chuyên thu thập dữ liệu mạng xã hội và thương mại điện tử với độ phổ biến cao trên GitHub.
+- **Aliases**: NanmiCoder MediaCrawler, 小红书笔记 评论
 
-## MediaCrawler là gì
-Mã nguồn mở thu thập thông tin công khai từ 7 nền tảng TQ: Xiaohongshu (小红书), Douyin, Kuaishou, Bilibili, Weibo, Baidu Tieba, Zhihu. Mỗi nền tảng hỗ trợ: tìm theo từ khoá, lấy theo post ID, crawl trang creator, lấy comment lồng nhau, cache trạng thái đăng nhập.
+## Thông số Kho lưu trữ và Mã nguồn GitHub
+Kho lưu trữ chính thức của [[MediaCrawler]] ghi nhận các số liệu ấn tượng từ cộng đồng lập trình viên:
+- Sở hữu **52.4k stars** và **10.9k forks** trên GitHub.
+- Có tổng cộng **776 commits** trong lịch sử phát triển.
+- Ghi nhận **223 watchers** theo dõi dự án.
+- Về cấu trúc ngôn ngữ lập trình, kho lưu trữ được viết hoàn toàn bằng **100.0% Python**.
+- Hiện tại, dự án **không có published releases** chính thức nào trên trang phân phối.
 
-## Cách tiếp cận kỹ thuật cốt lõi (phần đáng học)
-- **Không giải mã [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] ký** (vd chữ ký `x-s` của Xiaohongshu). Thay vào đó **giữ một browser context đã đăng nhập** (Playwright) rồi **gọi biểu thức JS ngay trong trang** để trang tự sinh tham số đã ký → request đi qua được mà không phải bẻ khoá mã hoá.
-- **CDP Mode (mặc định)**: nối tới **Chrome thật đang chạy** (≥ v144) qua remote debugging `127.0.0.1:9222`, **tái dùng session + cookie sẵn có** của người dùng → ít bị nhận diện bot hơn so với headless.
-- **Standard Playwright Mode**: tự động hoá trình duyệt do Playwright cài (`playwright install`).
-- Chống nhận diện: dùng Chrome thật (có extension, ngữ cảnh duyệt thật), xác nhận hộp thoại trong 60s, IP proxy pool để phân tán request; bản Pro có breakpoint-resume.
+| Chỉ số GitHub | Giá trị thống kê |
+| :--- | :--- |
+| **Stars** | 52.4k |
+| **Forks** | 10.9k |
+| **Commits** | 776 |
+| **Watchers** | 223 |
+| **Ngôn ngữ chính** | Python (100.0%) |
 
-## Tính năng & kiến trúc
-- Chế độ crawl: theo từ khoá · theo post ID · theo creator · comment lồng nhau.
-- Tài khoản: đăng nhập QR/điện thoại, cache phiên; bản Pro có multi-account pool + IP proxy pool.
-- Lưu trữ: CSV / JSON / JSONL / Excel / SQLite / MySQL.
-- **WebUI (FastAPI, cổng 8080)**: cấu hình tham số, log thời gian thực, xem trước dữ liệu — không cần CLI.
-- Bản Pro: tích hợp **[[AI Agent]]** (OpenClaw/Claude Code/Cursor) để tự động điều phối crawl.
+## Môi trường Thực thi và Cấu hình Kỹ thuật
+Để vận hành MediaCrawler (NanmiCoder) một cách ổn định, hệ thống yêu cầu các thành phần phần mềm và cấu hình môi trường chuẩn xác:
+- Thư viện phụ thuộc trong tệp `requirements.txt` được xây dựng và tương thích dựa trên phiên bản **Python 3.11**.
+- Đối với môi trường thực thi phụ trợ, dự án yêu cầu **Node.js** phiên bản **16.0.0** hoặc cao hơn.
+- Trong trường hợp sử dụng chế độ [[Chrome browser]] CDP (Chrome DevTools Protocol) mode configuration, khuyến nghị sử dụng trình duyệt **Chrome browser** phiên bản **144** hoặc cao hơn.
+- Dịch vụ WebUI API mặc định chạy trên cổng **port 8080**.
 
-## Tech stack
-Python 3.11+ · **uv** (khuyến nghị) · **Playwright** · Node.js ≥16 (ký cho Douyin/Zhihu) · **FastAPI + Uvicorn** (WebUI) · async.
-→ Trùng nhiều lựa chọn với hệ mình (Python 3.11 + uv + async): xác nhận stack mình đi đúng hướng.
-
-## 💡 Điểm hay áp dụng vào hệ thống của mình
-1. **Fetcher qua CDP/Playwright cho khâu enrich** *(giá trị cao nhất)* — `sb radar enrich` đang dùng `urllib` stdlib nên dính **403** ở economist.com, swiftpackageindex, một phần TechCrunch/HF. Mượn CDP mode: thêm fetcher **tuỳ chọn** nối tới Chrome thật của user (`--cdp`, cổng 9222) để lấy nội dung bài mà bot thường bị chặn — **dùng chính phiên đăng nhập hợp pháp của user**, không nhập credential thủ công. Giải đúng bài "Tech Radar vài trang không crawl đủ".
-2. **WebUI bảng điều khiển** — FastAPI nhỏ để xem chủ đề nổi cộm, bấm chạy crawl, xem log thời gian thực; thay cho chạy CLI/Action thuần. Ưu tiên trung bình.
-3. **AI-agent điều phối crawl** — bản Pro để agent tự quyết crawl gì. Mình đã có AI gom note; bước tiếp: agent đọc "khoảng trống" trong bảng nổi cộm → tự chọn từ khoá/nguồn để crawl bù.
-4. **Cache trạng thái phiên** — lưu session trình duyệt để tái dùng (đỡ đăng nhập lại) nếu sau này cần nguồn cần auth.
-5. **Tách Node.js cho phần ký** — kiến trúc gọi Node làm "signer" rời: gợi ý pattern tách phần phụ thuộc nặng/đặc thù khỏi lõi Python.
-
-## ✅ Đã áp dụng vào hệ thống (2026-06-25)
-Lấy phần crawl-engineering **hợp pháp + chạy được trên GitHub Action** (bỏ CDP-nối-Chrome-local vì CI headless, không có phiên đăng nhập của user):
-- **Retry + backoff** trong `capture._fetch_url`: thử lại lỗi TẠM (timeout/5xx/429) có lùi dần + jitter; KHÔNG retry lỗi vĩnh viễn (403/404) — bền bỉ hơn, đỡ phiền server.
-- **Tải feed song song** (`radar.crawl --concurrency 5`): mỗi feed 1 domain → nhanh mà vẫn lịch sự; feed lỗi không chặn feed khác.
-- **Giãn cách lịch sự khi enrich** (`radar.enrich --sleep 0.5`): nghỉ ngẫu nhiên giữa các lần fetch (đúng tinh thần `CRAWLER_MAX_SLEEP_SEC=2`, `MAX_CONCURRENCY_NUM=1` của họ) → giảm bị rate-limit/chặn.
-- **Word-cloud bản chữ → phân tích ĐỊNH LƯỢNG** (`radar.term_trends` / `sb radar terms`): học từ tính năng phân tích DUY NHẤT của họ (comment word cloud / 词云). Đếm tần suất từ khoá + cụm-2-từ trong tiêu đề tin → thấy nhanh thuật ngữ/sản phẩm đang nổi (vd Reasoning, Agents, [[Multimodal AI|multimodal]]), nhúng vào 'Bảng tin nổi cộm' để bổ trợ tổng hợp ĐỊNH TÍNH của [[Large Language Model|LLM]]. **Lưu ý**: [[MediaCrawler]] chỉ là công cụ THU THẬP — phần phân tích của họ rất mỏng; hệ mình đã làm nhiều hơn (LLM 2 lớp, decay, [[Thuật toán — Hybrid Search|hybrid search]], dreaming).
-
-Chưa làm (cân nhắc sau): headless Playwright fallback cho trang 403/JS nặng (thêm `--extra browser` + bước `playwright install` trong Action — nặng CI, hiệu quả không chắc với anti-bot); WebUI dashboard; agent tự chọn từ khoá crawl bù khoảng trống.
-
-## ⚠️ Lưu ý pháp lý
-[[MediaCrawler]] **scrape** nền tảng MXH (rủi ro ToS/pháp lý). Tech Radar cố ý chỉ dùng **RSS công khai ($0, hợp pháp)**. Khi mượn ý tưởng browser-automation: chỉ fetch **trang công khai user có quyền truy cập hợp pháp**, tôn trọng robots/ToS — giữ nguyên lập trường hợp pháp của hệ mình.
-
-## Nguồn
-- [[2026-06-25_GitHub_-_NanmiCoderMediaCrawler_小红书笔记_评论|MediaCrawler — GitHub README]] · [github.com/NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler)
+## Tích hợp Dịch vụ Bên ngoài
+[[MediaCrawler]] hỗ trợ mở rộng khả năng thu thập thông tin thông através các nền tảng dịch vụ bên thứ ba như [[TikHub.io]]. Cụ thể, [[TikHub.io]] cung cấp hơn **900** giao diện dữ liệu có độ ổn định cao, bao phủ trên **14** nền tảng chủ lực cả trong nước lẫn quốc tế. Hệ sinh thái này có thể được kết nối với các công cụ như MediaCrawler (NanmiCoder) hoặc khai thác trong các hệ thống [[Enterprise AI]] và [[Knowledge base]] cá nhân nhằm phục vụ mục đích phân tích dữ liệu lớn.
 
 ## Liên quan
-- [[MediaCrawler]]
+- [[Open-Source LLM Wiki Implementations and Guides]]
+- [[Git Version Control for Wikis]]
+- [[ussumantllm-wiki-compiler-github-repository]]

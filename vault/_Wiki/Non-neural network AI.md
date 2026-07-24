@@ -1,7 +1,9 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
+- '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
+  Breaking Away fr]]'
 status: review
 tags:
 - type/note
@@ -25,9 +27,20 @@ updated: '2026-07-24'
 - Hiệu quả ngay cả khi không có dữ liệu thực (có thể kết hợp với [[Synthetic Data]]).
 
 ## Liên quan
+- [[Symbolic Artificial Intelligence]]
+- [[Tấn công mạng sử dụng AI]]
+- [[AI Agent]]
+- [[Multimodal AI]]
+- [[AI without networks]]
+- [[A-MEM (Agentic Memory)]]
 - [[Transformer (deep learning)]]
 - [[Non-neural network artificial intelligence]]
 - [[Large Language Model]]
 - [[Applications of Network-free AI]]
 - [[Network-free AI]]
 - [[AI Hermes (Nous Research)]]
+
+
+- Type: Concept / Technical Approach
+- Summary: Khảo sát các hệ thống trí tuệ nhân tạo không dựa vào mạng nơ-ron, sử dụng phương pháp thống kê, luật lệ và thuật toán thay thế.
+- Aliases: Non-neural network algorithms, Non-neural intelligence, Non-neural algorithm, Trí tuệ nhân tạo phi mạng nơ-ron.

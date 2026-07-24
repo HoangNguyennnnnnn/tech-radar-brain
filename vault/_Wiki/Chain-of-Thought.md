@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Chain-of-Thought
@@ -27,6 +27,7 @@ Chain-of-Thought là nền tảng cho nhiều kỹ thuật suy luận nâng cao 
 [[Chain-of-Verification (CoVe)]] là một phương pháp liên quan, cũng tập trung vào việc cải thiện độ chính xác thông qua các bước trung gian, nhưng cụ thể hơn là vào việc lập kế hoạch và thực hiện các xác minh thực tế.
 
 ## Liên quan
+- [[LangChain]]
 - [[Generation-time correction (LLM)]]
 - [[LM vs LM]]
 - [[LLM Serving]]

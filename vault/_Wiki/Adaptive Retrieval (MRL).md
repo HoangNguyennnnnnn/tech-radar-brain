@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Adaptive Retrieval (MRL)
@@ -27,6 +27,7 @@ Một triển khai đơn giản của phương pháp này có thể mang lại:
 Adaptive Retrieval (MRL) là một minh chứng rõ ràng về khả năng của [[Adaptive Deployment (MRL)]] trong việc cải thiện hiệu suất và hiệu quả của các hệ thống truy hồi trong các ứng dụng thực tế.
 
 ## Liên quan
+- [[Adaptive Retrieval and Classification]]
 - [[Modular RAG]]
 - [[Retrieval Augmented Generation]]
 - [[Adaptive Classification (MRL)]]

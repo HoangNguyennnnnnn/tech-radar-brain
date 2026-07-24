@@ -24,6 +24,7 @@ Augmentation (tăng cường) trong ngữ cảnh của [[Large Language Model]] 
 Augmentation khác với [[Training-time correction (LLM)|sửa lỗi trong quá trình huấn luyện]] và [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]] ở chỗ nó không cố gắng thay đổi cách mô hình học hoặc suy luận nội tại, mà thay vào đó cung cấp cho mô hình các "công cụ" bên ngoài để thực hiện nhiệm vụ tốt hơn. Mặc dù [[Chain-of-Verification (CoVe)]] là một phương pháp [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]] dựa trên khả năng tự suy luận của LLM, nó có thể được coi là một dạng "tăng cường nội tại" hoặc có thể được kết hợp với các công cụ tăng cường bên ngoài để đạt hiệu quả cao hơn.
 
 ## Liên quan
+- [[Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Nén mô hình ngôn ngữ lớn]]
 - [[LLMLingua]]

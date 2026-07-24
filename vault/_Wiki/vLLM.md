@@ -19,6 +19,7 @@ Nghiên cứu về [[Latent Context Language Models (LCLMs)]] đã chỉ ra rằ
 Ngược lại, các phương pháp [[Nén soft-token]] như [[Latent Context Language Models (LCLMs)]] hoàn toàn tương thích với vLLM, cho phép triển khai hiệu quả các mô hình ngôn ngữ lớn với ngữ cảnh dài.
 
 ## Liên quan
+- [[Embedding Cache]]
 - [[Retrieval Augmented Generation]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Long-Context Language Model Inference]]

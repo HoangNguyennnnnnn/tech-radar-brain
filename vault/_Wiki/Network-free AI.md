@@ -43,5 +43,7 @@ Xem chi tiết tại [[Applications of Network-free AI]]:
 - **Tăng tốc tính toán:** Có thể GPU song song hóa và batch xử lý như Deep Learning.
 
 ## Liên quan
+- [[Non-neural Network AI and Alternative Approaches]]
+- [[A-MEM (Agentic Memory)]]
 - [[AI without networks]]
 - [[Non-neural network artificial intelligence]]

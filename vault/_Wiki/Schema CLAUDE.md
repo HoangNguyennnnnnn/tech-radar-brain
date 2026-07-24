@@ -25,6 +25,9 @@ Summary: Tệp quy tắc chuẩn hóa định hình hành vi của LLM agent, qu
 Tên gọi bắt nguồn từ việc Karpathy sử dụng [[Claude Code]] làm môi trường agent chính, song mô hình này có thể áp dụng trên mọi agent LLM có quyền truy cập tệp.
 
 ## Liên quan
+- [[Claude Routines và Quy trình Tự động hóa tri thức]]
+- [[Schema (LLM Wiki)]]
+- [[CLAUDE]]
 - [[Index (wiki-index.md)]]
 - [[Kiến trúc ba lớp LLM Wiki]]
 - [[LLM Agents & Frameworks]]

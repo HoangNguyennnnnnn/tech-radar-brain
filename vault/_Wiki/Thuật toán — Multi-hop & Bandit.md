@@ -14,7 +14,7 @@ tags:
 - type/concept
 - project/algorithms
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Thuật toán — Multi-hop & Bandit
@@ -99,6 +99,9 @@ trả `steps`/`strategy`). Trước đây chỉ có ở CLI `sb wiki ask --multi
   thật** (`_traverse`, `_bandit_pick`) + UCB1 + hai paper trên. *(Bản nháp trước gọi chúng "future-dated" — SAI.)*
 
 ## Liên quan
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
+- [[HotpotQA (Benchmark)]]
+- [[2WikiMultiHopQA (Benchmark)]]
 - [[Thompson Sampling]]
 - [[Multi-Armed Bandit (MAB)]]
 - [[GraphRAG]]

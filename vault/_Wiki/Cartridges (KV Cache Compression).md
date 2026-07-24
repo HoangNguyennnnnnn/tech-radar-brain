@@ -22,6 +22,7 @@ Phương pháp này tạo ra một cache nén được tối ưu hóa cho một 
 Nghiên cứu về [[Latent Context Language Models (LCLMs)]] đã chỉ ra rằng các phương pháp như Cartridges, mặc dù có tiềm năng, nhưng gặp phải rào cản về chi phí huấn luyện và khả năng mở rộng, đặc biệt khi so sánh với các giải pháp [[Nén soft-token]] được huấn luyện end-to-end context compression ở quy mô lớn.
 
 ## Liên quan
+- [[Embedding Cache]]
 - [[Amortized Compression]]
 - [[SnapKV]]
 - [[KVzip]]

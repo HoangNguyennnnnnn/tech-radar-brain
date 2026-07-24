@@ -31,3 +31,14 @@ Trong RAG-RL, quy trình RAG được coi là một tác vụ tuần tự, nơi 
 *   Giải quyết vấn đề "curriculum learning" (học theo chương trình) để huấn luyện các mô hình phức tạp.
 
 RAG-RL là một hướng đi đầy hứa hẹn để nâng cao khả năng của [[Retrieval Augmented Generation]] bằng cách khai thác sức mạnh của [[Học tăng cường]] để tạo ra các hệ thống thông minh và tự tối ưu hóa hơn.
+
+## Liên quan
+- [[Bản đồ — Các biến thể RAG SOTA]]
+- [[GraphRAG]]
+- [[Retrieval-Augmented Generation]]
+- [[Multimodal RAG]]
+- [[A-RAG]]
+- [[GFM-RAG]]
+- [[Advanced RAG]]
+- [[Các thế hệ phát triển RAG (SOTA)]]
+- [[Corrective RAG]]

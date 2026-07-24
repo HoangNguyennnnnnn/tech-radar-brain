@@ -1,7 +1,9 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox/2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc.md
+- '[[2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc|2026-06-20 GitHub - lucasastorianllmwiki
+  Open Sourc]]'
 status: review
 tags:
 - type/note
@@ -11,42 +13,51 @@ updated: '2026-07-24'
 
 # LLM Wiki App (lucasastorian)
 
-> Nguồn: `00_Inbox/2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc.md`
+- **Type:** Software Implementation / Tool
+- **Summary:** Triển khai mã nguồn mở của [[LLM Wiki Pattern by Andrej Karpathy]] do `lucasastorian/llmwiki` phát triển (giấy phép Apache 2.0), tích hợp giao diện Next.js, hệ thống [[VaultFS]], và công cụ CLI để quản lý tri thức cục bộ.
+- **Aliases:** lucasastorian/llmwiki, llmwiki repository, LLM Wiki web app
 
-**LLM Wiki App (lucasastorian)** là một bản cài đặt mã nguồn mở (open-source implementation) của mô hình [[LLM Wiki Pattern by Andrej Karpathy|LLM Wiki Pattern]] do Andrej Karpathy đề xuất, với trọng tâm đặc biệt vào việc **duy trì tự động (autonomous maintenance)**.
+## Tổng quan Mã nguồn và Thống kê Dự án
+Kho lưu trữ `lucasastorian/llmwiki` là hiện thực hóa phổ biến của [[Hướng dẫn xây dựng LLM Wiki theo Andrej Karpathy]]. Tính đến các số liệu mới nhất, dự án đạt được:
+- **1.2k** stars và **187** forks trên nền tảng GitHub.
+- Tổng cộng **151** commits kể từ khi khởi tạo.
+- Cấu trúc ngôn ngữ lập trình của mã nguồn bao gồm **54.7%** Python và **42.7%** TypeScript.
+- Phiên bản ứng dụng web từ xa miễn phí được cung cấp tại tên miền `llmwiki.app`.
 
-## Đặc điểm nổi bật
-- **Kiến trúc 3 tỷ lệ (Three scales):**
-  - *Cá nhân*: Một Wikipedia cá nhân tự động cập nhật những gì bạn đã đọc.
-  - *Cho AI*: Lớp ngữ cảnh để [[Large Language Model|LLM]] áp dụng các mental models của riêng bạn khi làm việc cùng.
-  - *Cho tổ chức*: Xây dựng lớp kiến thức doanh nghiệp (institutional memory) tự duy trì.
-  
-- **Tự bảo trì (Self-maintaining) qua Claude Routine:**
-  - Ứng dụng khuyến khích thiết lập một "Claude Routine" chạy định kỳ (ví dụ: hàng đêm).
-  - Routine này sẽ quét các file mới, highlight, note từ web clipper và tự động viết trang mới, cập nhật trang cũ, sửa liên kết chéo mà không cần bạn phải ra lệnh thủ công mỗi ngày.
+## Yêu cầu Hệ thống và Môi trường Vận hành
+Để vận hành mã nguồn cục bộ, hệ thống yêu cầu các thành phần phần mềm chuẩn xác:
+- **Python:** Phiên bản `3.11` hoặc cao hơn.
+- **Node.js:** Phiên bản `20` hoặc cao hơn cho các thành phần web/giao diện LLM Wiki App (lucasastorian).
+- **MISTRAL_API_KEY:** Biến môi trường tùy chọn giúp kích hoạt tính năng OCR chất lượng cao, chuyên xử lý bảng biểu và bố cục phức tạp trong các tệp PDF.
+- **LibreOffice:** Thành phần tùy chọn phục vụ việc bóc tách nội dung từ các định dạng tài liệu văn phòng Microsoft Word và PowerPoint.
 
-- **Tích hợp MCP mạnh mẽ:**
-  - Sử dụng giao thức **MCP (Model Context Protocol)** để kết nối trực tiếp với Claude Desktop, Claude Code, hoặc Codex.
-  - Claude tương tác với wiki thông qua các công cụ cụ thể: `guide`, `list_knowledge_bases`, `search`, `read`, `create`, `edit`, `append`, `delete`, `lint`.
+## Kiến trúc Thư mục và [[VaultFS]]
+Khi khởi chạy trong một thư mục nguồn bất kỳ, LLM Wiki App (lucasastorian) chỉ thêm chính xác hai mục dữ liệu nhằm giữ sạch không gian làm việc: thư mục `wiki/` và thư mục ẩn `.llmwiki/`.
+- Thư mục `.llmwiki/` chứa cơ sở dữ liệu tìm kiếm cục bộ bằng SQLite có tên `index.db` kết hợp cùng bộ nhớ cache chứa các artifact đã trích xuất.
+- **[[VaultFS]]** đóng vai trò là tầng trừu tượng hóa lưu trữ (storage abstraction), cho phép các thao tác wiki vận hành mượt mà trên cả hai kiến trúc backend: mô hình `SQLite-plus-filesystem` (cục bộ) hoặc mô hình `Postgres-plus-S3` (quy mô doanh nghiệp).
 
-- **Kiến trúc VaultFS:**
-  - Hỗ trợ cả hai chế độ: *Local* (lưu bằng SQLite + File hệ thống) và *Hosted* (Postgres + S3). MCP server và API đều giao tiếp qua lớp VaultFS chung này, giúp hành vi của Claude không đổi dù chạy ở chế độ nào.
+| Thành phần Backend | Công nghệ Lưu trữ | Đặc điểm Triển khai |
+| :--- | :--- | :--- |
+| **Local Mode** | SQLite + Filesystem (`.llmwiki/index.db`) | Thích hợp cho cá nhân, chạy trực tiếp trên máy trạm qua CLI |
+| **Enterprise Mode** | Postgres + S3 | Phục vụ hệ thống phân tán, lưu trữ lượng lớn dữ liệu đám mây |
 
-- **Chrome Extension (Web Clipper):** Cho phép clip web, PDF, highlight văn bản và để lại comment. Các highlight này được Claude đọc qua MCP và fold vào wiki trong lần Routine tiếp theo.
+## Công cụ Giao tiếp và Tác vụ CLI
+Hệ thống cung cấp giao diện dòng lệnh (CLI) mạnh mẽ để tương tác trực tiếp với không gian nghiên cứu của người dùng:
+- Lệnh khởi tạo workspace và mở ứng dụng web trên `localhost:3000`: 
+  `./llmwiki open ~/research`
+- Lệnh biên tập lại toàn bộ chỉ mục tìm kiếm và cache từ tệp nguồn gốc:
+  `./llmwiki reindex ~/research`
 
-## Sự khác biệt so với các bản khác
-So với bản [[LLM Wiki App (nashsu)]] tập trung vào Desktop UI với [[Retrieval Augmented Generation|RAG]]/[[Vector Database|Vector search]] tích hợp, bản của **lucasastorian** tập trung mạnh vào **sự tự trị của Agent** (đặc biệt là Claude qua MCP) và việc lên lịch chạy định kỳ (Routine) để wiki thực sự "tự xây dựng" (builds itself) trong lúc bạn ngủ.
+[[Claude]] và các agent tương tác thông qua tập hợp các công cụ chuyên dụng bao gồm: `guide`, `list_knowledge_bases`, `search`, `read`, `create`, `edit`, `append`, `delete`, và `lint`. Đặc biệt, công cụ `delete` được thiết lập cơ chế bảo vệ nghiêm ngặt, ngăn chặn người dùng hoặc AI vô tình xóa bỏ hai tệp cốt lõi là `overview.md` và `log.md`. Các thay đổi thực hiện trong mỗi chu kỳ tự động đều được ghi vắn tắt vào tệp `wiki/log.md`.
+
+---
 
 ## Liên quan
-- [[Log vận hành (wiki-log.md)]]
-- [[Ba thao tác cốt lõi trong LLM Wiki]]
-- [[Personal Knowledge Management]]
-- [[Wiki Log]]
-- [[atomicstrata-llm-wiki-compiler]]
-- [[Purpose.md — Linh hồn của Wiki]]
-- [[Wiki Compiler]]
-- [[Wiki Compiler App (ussumant)]]
-- [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
-- [[Full-context KV cache inference]]
-- [[Hermes 3 (LLM)]]
-- [[AI Hermes (Nous Research)]]
+- [[LLM Wiki v2 và Các Mở rộng Nâng cao]]
+- [[LLM Wiki Compiler]]
+- [[ussumantllm-wiki-compiler-github-repository]]
+- [[AutoGPT (GitHub Stats and Installation)]]
+- [[LLM Wiki App (nashsu)]]
+- [[Công cụ và Thực thi LLM Wiki]]
+- [[Open-Source LLM Wiki Implementations and Guides]]
+- [[LLM Wiki API & Local Server]]

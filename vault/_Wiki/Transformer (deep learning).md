@@ -1,11 +1,12 @@
 ---
 aliases:
 - Transformer
-source_count: 3
+source_count: 4
 sources:
 - '[[Transformer_deep_learning|Wikipedia: Transformer (deep learning)]]'
 - 00_Inbox\2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn.md
 - 00_Inbox\Transformer_deep_learning.md
+- '[[Transformer_deep_learning|Transformer deep learning]]'
 status: review
 summary: Họ kiến trúc mạng nơ-ron dựa trên multi-head attention — nền của LLM hiện
   đại.
@@ -19,9 +20,9 @@ updated: '2026-07-24'
 **Transformer** là họ kiến trúc mạng nơ-ron dựa trên cơ chế multi-head attention (self-attention), được giới thiệu lần đầu vào năm 2017 bởi Vaswani et al. trong bài báo đột phá *"Attention Is All You Need"*. Kiến trúc này giải quyết triệt để các hạn chế của mạng Recurrent Neural Networks (RNN/LSTM/GRU) như:
 1. **Sequential bottleneck:** Không thể song song hóa huấn luyện vì chuỗi độ dài $N$ đòi hỏi đúng $N$ bước tuần tự, bị ràng buộc bởi độ dài chuỗi thay vì kích thước phần cứng. Huấn luyện RNN phải lan truyền ngược (backpropagating) qua từng bước, nhân với cùng một trọng số dẫn đến triệt tiêu hoặc bùng nổ gradient (long-range decay).
 
-Trong kiến trúc Transformer, văn bản được chuyển đổi thành các **token**, sau đó mỗi token được ánh xạ thành một vector thông qua bảng tra cứu word embedding. Tại mỗi lớp, mỗi token được đặt vào ngữ cảnh với các token khác (unmasked) trong context window thông qua cơ chế self-attention song song bằng phép nhân ma trận trên mọi cặp token đồng thời — giúp khuếch đại token quan trọng và giảm token kém quan trọng, đồng thời không để thông tin bị suy giảm theo thời gian chuỗi. 
+Trong [[Kiến trúc Transformer]], văn bản được chuyển đổi thành các **token**, sau đó mỗi token được ánh xạ thành một vector thông qua bảng tra cứu word embedding. Tại mỗi lớp, mỗi token được đặt vào ngữ cảnh với các token khác (unmasked) trong context window thông qua cơ chế self-attention song song bằng phép nhân ma trận trên mọi cặp token đồng thời — giúp khuếch đại token quan trọng và giảm token kém quan trọng, đồng thời không để thông tin bị suy giảm theo thời gian chuỗi. 
 
-Vì self-attention có tính chất bất biến với hoán vị (permutation-invariant), transformer chèn thêm **thông tin vị trí** (thông qua *positional encodings* với sóng sine và cosine dao động nghiêm ngặt từ $-1$ đến $1$ để không lấn át ý nghĩa thực sự của từ, hoặc *learned positional embeddings*) ngay sau khi chuyển đổi vector từ và trước các lớp attention, giúp thứ tự token ảnh hưởng đến đầu ra.
+Vì self-attention có tính chất bất biến với hoán vị (permutation-invariant), transformer chèn thêm **thông tin vị trí** (thông qua *positional encodings* với sóng sine và [[Cosine similarity|cosine]] dao động nghiêm ngặt từ $-1$ đến $1$ để không lấn át ý nghĩa thực sự của từ, hoặc *learned positional [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]*) ngay sau khi chuyển đổi vector từ và trước các lớp attention, giúp thứ tự token ảnh hưởng đến đầu ra.
 
 ## Vai trò trong dự án
 Là kiến trúc nền tảng của [[Large Language Model]] (dùng cho ingest/ask) **và** của các model embedding — sinh vector phục vụ cho [[Semantic Search]] + [[Cosine similarity]] (auto-link, search, dream).
@@ -29,7 +30,7 @@ Là kiến trúc nền tảng của [[Large Language Model]] (dùng cho ingest/a
 ## Kiến trúc và Các biến thể chính
 Mô hình đi qua $N$ khối (blocks) giống hệt nhau và kết thúc bằng một **prediction head** (translator ở cuối mô hình chuyển đổi số liệu thành các raw scores gọi là **logits** cho mọi từ). Dựa trên sự phát triển của các nửa kiến trúc, ta có ba nhánh chính:
 
-*   Encoder-only: Ví dụ BERT (Bidirectional Encoder Representations from Transformers, ra mắt 2018 bởi Google), được tích hợp vào backend Google Search năm 2019 để hiểu ngữ cảnh từ đồng thời, dùng tốt cho phân tích cảm xúc hoặc named entity recognition.
+*   Encoder-only: Ví dụ BERT (Bidirectional Encoder Representations from Transformers, ra mắt 2018 bởi Google), được tích hợp vào backend Google Search năm 2019 để hiểu ngữ cảnh từ đồng thời, dùng tốt cho phân tích cảm xúc hoặc [[Named entity recognition]].
 *   Encoder-Decoder: Nguyên bản Vaswani et al. 2017 dùng cho dịch máy (ví dụ dịch *"The cat sat on the mat"* sang *"猫坐在垫子上"*) hoặc tóm tắt văn bản.
 *   Decoder-only: Khởi đầu với GPT-1 bởi Alec Radford, Karthik Narasimhan, Tim Salimans và Ilya Sutskever vào tháng 06/2018; GPT-2 năm 2019 với gấp $10\times$ tham số và dữ liệu giúp chạy zero-shot prompting không cần fine-tuning; GPT-3 năm 2020 scaled gấp $100\times$. Trở nên thống trị vì:
     1. Huấn luyện bằng cách dự đoán token tiếp theo (*predict next token*) không cần gán nhãn, biến toàn bộ dữ liệu internet thành tập huấn luyện.
@@ -41,7 +42,7 @@ Mô hình đi qua $N$ khối (blocks) giống hệt nhau và kết thúc bằng 
 *   **Tokenization (Byte-Pair Encoding - BPE):** Chuyển đổi văn bản thành token thông qua phương pháp BPE (do Philip Gage phát minh năm 1994 cho nén dữ liệu, được Sennrich et al. đưa vào NLP năm 2016 cho dịch máy). Quy trình: bắt đầu từ bộ từ vựng ký tự cơ sở (với GPT-2 chạy trên raw bytes có từ vựng cơ sở chính xác $256$ ký tự) $\rightarrow$ đếm các cặp token liền kề $\rightarrow$ gộp cặp xuất hiện nhiều nhất thành token mới $\rightarrow$ lặp lại đến khi đạt kích thước từ vựng mục tiêu (thường từ $32k$ đến $200k$, ví dụ tokenizer o200k của GPT-4o đẩy lên $200k$ token để giảm chi phí ngôn ngữ không phải tiếng Anh). BPE gặp khó khăn với chính tả token (như đếm chữ 'r' trong "strawberry"), số học (cần tách chữ số thành token riêng) và bất bình đẳng chi phí đa ngôn ngữ.
 
 ## Các kỹ thuật tối ưu hóa hiệu năng
-*   [[Grouped-Query Attention]] (GQA): Tối ưu hóa dung lượng bộ nhớ KV cache.
+*   [[Grouped-Query Attention]] (GQA): Tối ưu hóa dung lượng bộ nhớ [[KV Cache]].
 *   [[FlashAttention]]: Tối ưu hóa tốc độ tính toán trên phần cứng.
 *   [[Mixture of Experts]] (MoE): Tối ưu hóa hiệu quả sử dụng tham số.
 
@@ -49,6 +50,13 @@ Mô hình đi qua $N$ khối (blocks) giống hệt nhau và kết thúc bằng 
 Ứng dụng rộng rãi trong xử lý ngôn ngữ tự nhiên (NLP), [[Thị giác Máy tính|computer vision]] (Vision Transformer - ViT), và học đa phương thức [[Multimodal AI|multimodal]].
 
 ## Liên quan
+- [[Kiến trúc và Lịch sử Tiến hóa Transformer]]
+- [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
+- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
+- [[Lịch sử và Tiến hóa của Kiến trúc Transformer]]
+- [[Traditional Machine Learning]]
+- [[Công nghệ Tạo sinh]]
+- [[Matryoshka Representation Learning]]
 - [[Context Bottleneck]]
 - [[Non-neural network AI]]
 - [[Multimodal AI]]
@@ -63,7 +71,6 @@ Mô hình đi qua $N$ khối (blocks) giống hệt nhau và kết thúc bằng 
 - Wikipedia: Transformer (deep learning)
 - Sidwyn Koh (Path to Staff, 06/2026)
 
-## Cập nhật [2026-07-24]
 
 ## Bổ sung định lượng từ nguồn
 
@@ -116,8 +123,8 @@ scores = np.where(mask == 1, -np.inf, scores)
 weights = np.exp(scores) / np.exp(scores).sum(-1, keepdims=True) # softmax
 output = weights @ V # weighted sum of Values
 
-The modern fix is Grouped-Query Attention (GQA): instead of every head keeping its own Keys and Values, groups of query heads share one K/V head. Llama 2 70B runs 64 query heads against just 8 shared K/V heads; Mistral 7B does 32 against 8. You keep almost all the quality of full multi-head attention with a fraction of the cache - which is why nearly every open model since 2023 ships with it. 
- FlashAttention
+The modern fix is [[Grouped-Query Attention]] (GQA): instead of every head keeping its own Keys and Values, groups of query heads share one K/V head. Llama 2 70B runs 64 query heads against just 8 shared K/V heads; Mistral 7B does 32 against 8. You keep almost all the quality of full multi-head attention with a fraction of the cache - which is why nearly every open model since 2023 ships with it. 
+ [[FlashAttention]]
 
 The MoE router scores all 8 experts and wakes only the top 2, while the rest of the parameters are inactive. 
  When a token vector enters the MoE layer, the router multiplies the token vector by its own weight matrix to score every expert, then routes the token to the top-k highest-scoring experts. Only those experts run; their outputs are summed, weighted by the router’s scores. Not all the experts are activated at the same time - that’s the entire trick. 
@@ -125,3 +132,25 @@ The MoE router scores all 8 experts and wakes only the top 2, while the rest of 
  So when “cat” passes through, maybe expert 3 (which has drifted towards noun-ish, animal-ish patterns during training) and expert 7 fire, while the other six sleep. You get a model with trillions of potential parameters where each token only pays for a fraction of them. 
  The idea dates back to Shazeer et al. in 2017 (yes, the same Noam Shazeer from Attention Is All You Need - and yes this guy just moved to OpenAI this week.), scaled up by Google’s Switch Transformer . Today, Mixtral 8x7B (8 experts, top-2: 47B total parameters, only 13B active per token) and DeepSeek-V3 (256 experts plus 1 shared, top-8: 671B total, 37B active) are leveraging this. 
  One catch worth knowing: routers can collapse, learning to send everything to a couple of favorite experts while the rest atrophy. The fix is a load-balancing loss during training that nudges tokens to spread out evenly.
+
+
+- **Type**: Concept
+- **Summary**: Transformer là họ kiến trúc mạng thần kinh nhân tạo trong học sâu dựa trên cơ chế multi-head attention và mã hóa thông tin vị trí.
+- **Aliases**: Transformer architecture, Mạng Transformer, Transformer (deep learning)
+
+## Tổng quan và Nguyên lý cốt lõi
+Mô hình Transformer (deep learning) thuộc họ kiến trúc mạng thần kinh nhân tạo (artificial neural network architectures) trong học sâu (deep learning). Các kiến trúc Transformer được xây dựng dựa trên cơ chế multi-head attention, đóng vai trò nền tảng cho xử lý ngôn ngữ tự nhiên hiện đại và các [[Large Language Model]].
+
+## Biểu diễn Token và Vector Embedding
+Trong mô hình Transformer (deep learning), văn bản đầu vào được chuyển đổi thành các biểu diễn dạng số gọi là token. 
+Tại giai đoạn đầu, mỗi token được biến đổi thành một vector thông qua thao tác tra cứu (lookup) từ bảng nhúng từ (word embedding table).
+
+## Cơ chế Multi-Head Attention và Quá trình Ngữ cảnh hóa
+Ở từng lớp (layer) của mô hình, mỗi token được ngữ cảnh hóa (contextualized) trong phạm vi của cửa sổ ngữ cảnh (context window) cùng với các token chưa bị che (unmasked tokens) khác thông qua cơ chế parallel multi-head attention.
+
+Cơ chế parallel multi-head attention giúp điều phối tín hiệu thông tin một cách hiệu quả:
+- Cho phép tín hiệu của các key tokens được khuếch đại (amplified).
+- Cho phép các token ít quan trọng hơn (less important tokens) bị giảm bớt (diminished).
+
+## Xử lý Thứ tự Token bằng Thông tin Vị trí
+Bản thân cơ chế self-attention khi đứng độc lập có tính chất hoán vị bất biến (permutation-invariant), nghĩa là không tự nhận biết được thứ tự của các yếu tố đầu vào. Do đó, các mô hình Transformer (deep learning) phải nhúng thêm thông tin vị trí (positional information).

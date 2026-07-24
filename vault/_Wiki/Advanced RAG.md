@@ -29,7 +29,24 @@ Các kỹ thuật này được áp dụng sau khi các tài liệu đã đượ
 *   **[[Small-to-Big Retrieval]]:** Ban đầu truy xuất các chunks nhỏ để xác định sự liên quan, sau đó cung cấp các chunks lớn hơn, đầy đủ ngữ cảnh hơn cho giai đoạn tạo sinh của LLM.
 
 ## Liên quan
+- [[Semantic Search]]
+- [[FLARE]]
+- [[Self-RAG]]
+- [[Multimodal RAG]]
+- [[RAG-RL]]
+- [[Corrective RAG]]
 - [[Retrieval Augmented Generation]]
 - [[Naive RAG]]
 - [[Modular RAG]]
 - [[Agentic RAG]]
+
+
+- Type: Concept / RAG Paradigm
+- Aliases: Advanced RAG, Query Rewriting
+
+## Tổng quan
+Advanced RAG tối ưu hóa quá trình truy hồi bằng cách bổ sung các bước tiền xử lý (pre-processing) và hậu xử lý (post-processing) như viết lại truy vấn (Query Rewriting) và sắp xếp lại kết quả ([[Re-ranking (RAG)]]). Cụ thể, thao tác Query Rewriting trong Advanced RAG sử dụng một mô hình ngôn ngữ nhỏ (như T5-large) kết hợp với học tăng cường ([[Học tăng cường]]). Ngoài ra, [[Chunk compression]] sử dụng [[LLMLingua]] để loại bỏ các token dư thừa trong giai đoạn hậu truy hồi.
+
+Liên kết hữu ích: [[Modular RAG]], [[Nén KV Cache]], [[RAG truyền thống]].
+
+---

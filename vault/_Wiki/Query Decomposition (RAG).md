@@ -33,6 +33,8 @@ Kết hợp với [[Multi-Armed Bandit (MAB)]] để phân bổ ngân sách truy
 **Liên quan đến:** [[Retrieval Augmented Generation]], [[Query Decomposition for RAG: Balancing Exploration-Exploitation]], [[Multi-hop Question Answering (QA)]], [[Prompt engineering]], [[Large Language Model]].
 
 ## Liên quan
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
+- [[MuSiQue (Benchmark)]]
 - [[Corrective RAG]]
 - [[Agentic RAG Taxonomy]]
 - [[Modular RAG Flow Patterns]]

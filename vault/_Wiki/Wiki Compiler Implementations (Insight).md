@@ -35,7 +35,7 @@ Dựa trên ý tưởng gốc về [[LLM Wiki Pattern by Andrej Karpathy]] và k
    - **Phù hợp cho:** Môi trường doanh nghiệp đòi hỏi tính chính xác tuyệt đối và khả năng kiểm toán dữ liệu sinh ra bởi [[Large Language Model|LLM]].
 
 5. **[[Wiki Compiler App (ussumant)]] - Hướng tới Lập trình viên (Codebase Mode)**
-   - **Đặc trưng:** Được thiết kế dưới dạng Plugin cho Claude Code/Codex.
+   - **Đặc trưng:** Được thiết kế dưới dạng Plugin cho [[Claude Code]]/Codex.
    - **Thế mạnh:** Có khả năng đọc toàn bộ kho mã nguồn (Codebase) để biên dịch thành Wiki kiến trúc. Giúp tiết kiệm 90% token context window cho LLM trong các phiên làm việc tiếp theo.
    - **Phù hợp cho:** Lập trình viên (Developers) muốn tự động hóa tài liệu cho các dự án phần mềm lớn.
 
@@ -43,6 +43,12 @@ Dựa trên ý tưởng gốc về [[LLM Wiki Pattern by Andrej Karpathy]] và k
 Dù chia sẻ chung lý thuyết lõi từ Andrej Karpathy, các phiên bản đã tiến hóa theo các hướng riêng: **nashsu** (UX/UI), **lucasastorian** (Tự động hóa ngầm), **zhangpelf** (Học thuật), **atomicstrata** (Kiểm toán), và **ussumant** (Mã nguồn). Việc lựa chọn phiên bản phụ thuộc vào tính chất dữ liệu (văn bản thường, sách nghiên cứu hay code) và nhu cầu kiểm soát của người sử dụng.
 
 ## Liên quan
+- [[Wiki Compression and Hardware Benchmark]]
+- [[Wiki Log]]
+- [[Index (wiki-index.md)]]
+- [[Log vận hành (wiki-log.md)]]
+- [[Personal Knowledge Management]]
+- [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
 - [[Open Knowledge Format (OKF)]]
 - [[Purpose.md — Linh hồn của Wiki]]
 - [[IDE & Viewers]]

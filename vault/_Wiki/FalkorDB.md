@@ -11,14 +11,10 @@ updated: '2026-07-24'
 
 # FalkorDB
 
-FalkorDB là một Cơ sở dữ liệu Đồ thị ([[Graph database]]) được thiết kế để lưu trữ và quản lý dữ liệu dưới dạng đồ thị, bao gồm các Thực thể (Nodes) và Mối quan hệ (Edges).
-
-Trong kiến trúc [[GraphRAG]], FalkorDB được đề xuất là một trong những công nghệ khuyên dùng để xây dựng và lưu trữ [[Knowledge Graph|Đồ thị tri thức]] (Knowledge Graphs). Khả năng xử lý các truy vấn đồ thị hiệu quả của nó giúp hỗ trợ các bước như [[Community Detection (GraphRAG)]] và [[Hybrid Retrieval (GraphRAG)]], vốn là trọng tâm của [[GraphRAG]].
+type: Database
+summary: FalkorDB là một cơ sở dữ liệu đồ thị hiệu năng cao, được thiết kế cho các ứng dụng quy mô lớn.
 
 ## Liên quan
-- [[Community structure]]
-- [[Graph database]]
 - [[Vector Database]]
-- [[Microsoft GraphRAG]]
-- [[Knowledge base]]
-- [[Neo4j]]
+- [[Knowledge Graph]]
+- [[Graph database]]

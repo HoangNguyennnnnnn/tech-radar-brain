@@ -35,9 +35,9 @@ Trong một mô hình Transformer, mỗi token đầu vào được chuyển đ�
 
 Mặc dù mang lại hiệu quả lớn, KV Cache đối mặt với những giới hạn nghiêm trọng khi xử lý ngữ cảnh dài:
 * **Tăng trưởng tuyến tính:** Kích thước của KV Cache tăng tuyến tính với độ dài ngữ cảnh và kích thước batch. Đối với các hệ thống xử lý ngữ cảnh dài, KV Cache trở thành một nút thắt cổ chai cực kỳ nghiêm trọng về dung lượng bộ nhớ GPU và độ trễ truyền tải dữ liệu (I/O).
-* **Hiện tượng Attention Dilution (Pha loãng chú ý):** Khi quy mô tài liệu tăng lên, hiệu năng của cơ chế full-context KV cache bắt đầu suy giảm do hiện tượng [[Attention Dilution]]. 
-  * *Ví dụ thực tế:* Trên tập dữ liệu Policygenius (curated, 30 bài viết, ~67K tokens, chiếm 70% cửa sổ ngữ cảnh 96K), full-context KV cache inference vượt trội RAG (4.38 vs 4.08/5) và đạt tốc độ TTFT (Time to First Token) nhanh hơn 7.3×. Tuy nhiên, khi mở rộng quy mô lên 80 tài liệu RepLiQA thô mỗi chủ đề (55–95K tokens, chiếm 57–99% cửa sổ ngữ cảnh), [[Attention Dilution]] khiến chất lượng của full-context giảm xuống dưới RAG (3.47 vs 3.64).
-* **Compilation Gap (Khoảng cách biên dịch):** Việc biên dịch mù (blind compilation) tài liệu thô thành một wiki tĩnh để giảm tải bộ nhớ thường thất bại thảm hại do LLM compiler nén quá đà (2–3× so với mục tiêu), làm mất các sự kiện quan trọng và chỉ đạt điểm số 2.14–2.32 so với 3.47 của tài liệu thô (tỉ lệ lỗi thảm họa lên tới 53–60%). Để giải quyết vấn đề này, các thuật toán như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] đã được phát triển.
+* **Hiện tượng [[Attention Dilution]] (Pha loãng chú ý):** Khi quy mô tài liệu tăng lên, hiệu năng của cơ chế full-context KV cache bắt đầu suy giảm do hiện tượng [[Attention Dilution]]. 
+  * *Ví dụ thực tế:* Trên tập dữ liệu Policygenius (curated, 30 bài viết, ~67K tokens, chiếm 70% cửa sổ ngữ cảnh 96K), [[Full-context KV cache inference]] vượt trội RAG (4.38 vs 4.08/5) và đạt tốc độ TTFT (Time to First Token) nhanh hơn 7.3×. Tuy nhiên, khi mở rộng quy mô lên 80 tài liệu [[RepLiQA]] thô mỗi chủ đề (55–95K tokens, chiếm 57–99% cửa sổ ngữ cảnh), [[Attention Dilution]] khiến chất lượng của full-context giảm xuống dưới RAG (3.47 vs 3.64).
+* **[[Compilation Gap]] (Khoảng cách biên dịch):** Việc biên dịch mù (blind compilation) tài liệu thô thành một wiki tĩnh để giảm tải bộ nhớ thường thất bại thảm hại do LLM compiler nén quá đà (2–3× so với mục tiêu), làm mất các sự kiện quan trọng và chỉ đạt điểm số 2.14–2.32 so với 3.47 của tài liệu thô (tỉ lệ lỗi thảm họa lên tới 53–60%). Để giải quyết vấn đề này, các thuật toán như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] đã được phát triển.
 
 ---
 
@@ -47,8 +47,8 @@ Mặc dù mang lại hiệu quả lớn, KV Cache đối mặt với những gi�
 
 * **Tối ưu hóa phần cứng và thuật toán prefill:**
   * *MInference (Jiang et al. 2024):* Giải quyết trực tiếp nút thắt cổ chai prefill bằng cách xác định các mẫu attention thưa động (dynamic sparse attention patterns bao gồm: A-shape, Vertical-Slash, Block-Sparse) trong mỗi attention head và chỉ tính toán các mục quan trọng, đạt tốc độ prefill nhanh hơn tới 10× trên ngữ cảnh dài mà không cần tinh chỉnh mô hình.
-* **Nén KV Cache trực tiếp:**
-  * Các phương pháp như [[Attention Matching (KV Cache Compression)]], [[Cartridges (KV Cache Compression)]], hay KVzip thực hiện cắt giảm dung lượng cache bằng cách loại bỏ các mục nhập ít quan trọng. Tuy nhiên, các phương pháp này gặp hạn chế khi tích hợp vào các công cụ suy luận hiện đại (như vLLM hoặc SGLang) do phân bổ ngân sách không đồng đều giữa các attention head và layer, hoặc yêu cầu bước prefill dài gấp 2-3 lần thông thường.
+* **[[Nén KV Cache]] trực tiếp:**
+  * Các phương pháp như [[Attention Matching (KV Cache Compression)]], [[Cartridges (KV Cache Compression)]], hay [[KVzip]] thực hiện cắt giảm dung lượng cache bằng cách loại bỏ các mục nhập ít quan trọng. Tuy nhiên, các phương pháp này gặp hạn chế khi tích hợp vào các công cụ suy luận hiện đại (như [[vLLM]] hoặc [[SGLang]]) do phân bổ ngân sách không đồng đều giữa các attention head và layer, hoặc yêu cầu bước prefill dài gấp 2-3 lần thông thường.
 * **Nén ngữ cảnh đầu vào (Soft-token Compression):**
   * Thay vì can thiệp trực tiếp vào KV Cache, các mô hình [[Encoder-decoder compressor]] như [[Latent Context Language Models (LCLMs)]] nén toàn bộ ngữ cảnh đầu vào thành các latent embedding ngắn hơn trước khi đưa vào decoder, giúp tối ưu hóa toàn diện cả tốc độ prefill lẫn dung lượng KV Cache.
 
@@ -139,7 +139,7 @@ baselines), reducing catastrophic failures by 55% relative (Section 7). Critical
 the real query stream could act as a free, continuously updated probe set: frequently asked questions
 naturally surface the facts users nee
 
-Streaming Knowledge Compilation: Proactive
+[[Streaming Knowledge Compilation]]: Proactive
 Materiality-Scored Pinning for Time-Evolving LLM
 Wikis
 Juan M. Huerta
@@ -159,13 +159,13 @@ entity k at time t and acts as a surrogate for query relevance, permitting proac
 pinning before queries arrive; we prove an O(√TlogK) regret bound where the
 prediction-error term ε=E[|ϕ t − ˆϕt|] is the only domain-specific quantity. We
 instantiate the framework in two domains:finance, where ϕt is abnormal stock
-volatility predicted by a frozen Llama 3.1 8B classification head (AUROC = 0.728
+volatility predicted by a frozen [[Llama 3.1 8B]] classification head (AUROC = 0.728
 on 76K articles, strict temporal split; 1.49× higher realized forward volatility for
 predicted-material articles); andWikipedia, where ϕt is the Abnormal Edit Ratio
 (AER), a cross-sectionally normalized edit velocity—demonstrating that the same
 algorithm generalizes to non-financial streaming corpora under a different signal.
 End-to-end QA evaluation on 173 matched pairs (finance) and 119 matched pairs
-(Wikipedia) reveals a pervasive LLM-as-judge confound on post-training facts, es-
+(Wikipedia) reveals a pervasive [[LLM-as-judge confound]] on post-training facts, es-
 tablishing that regret analysis—not absolute QA scores—is the reliable evaluation
 metric for compiled knowledge systems. Finance cumulative regret converges to
 −20.0 (−0.12/step); Wikipedia regret is +16.0 (+0.13/step), with positive sign
@@ -176,7 +176,7 @@ and O(√TlogK) guarantee apply to any domain where knowledge gaps can be
 predicted from streaming signals.
 1 Introduction
 The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
-alternative to retrieval-augmented generation (RAG) [Lewis et al., 2020]: rather than retrieving
+alternative to [[Retrieval-Augmented Generation]] (RAG) [Lewis et al., 2020]: rather than retrieving
 documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
 cache, enabling fast, grounded inference without retrieval latency. The WiCER algorithm [Huerta,
 2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
@@ -188,7 +188,7 @@ arXiv:2606.09877v1  [cs.LG]  3 Jun 2026
 This framework implicitly assumes astaticunderlying corpus. In practice, this assumption fails
 across a wide range of high-value domains. Consider a financial analyst wiki compiled on a Friday
 evening for a portfolio of 50 stocks: by Monday morning, a DOJ antitrust investigation may have been
-announced, an earnings surprise reported, or a CEO departed. Consider a medical knowledge base for
+announced, an earnings surprise reported, or a CEO departed. Consider a medical [[Knowledge base]] for
 clinical decision support: a drug recall, trial result, or updated dosing guideline may arrive overnight.
 Consider a Wikipedia-backed QA system: the pages for major AI companies or geopolitical events
 may receive hundreds of edits in a single day around a breaking development. In each case, the
@@ -198,7 +198,7 @@ Our key insight is that the CEGAR “counterexample” need not be discovered re
 failures. Amateriality signal ϕt(k, n)∈[0,1] —scoring the informational importance of document n
 for entity k at time t—can serve as a proxy for query relevance, enabling proactive pinning before
 any query exposes a knowledge gap. What this signal is concretely is domain-specific: in finance, it
-is abnormal stock volatility; in Wikipedia, it is abnormal edit velocity. But the algorithm, theory, and
+is [[Abnormal Stock Volatility]]; in Wikipedia, it is abnormal edit velocity. But the algorithm, theory, and
 guarantees are entirely agnostic to this choice. This transforms the WiCER refinement loop from
 reactive diagnosis toproactive, prediction-drivenknowledge maintenance.
 We introduceOnline WiCER, an algorithm that operates on a continuous news stream:
@@ -224,12 +224,12 @@ Tom Goldstein ♥ Sanae Lotfi ■2 Micah Goldblum ♦‡ Pavel Izmailov ♠‡
 ■FAIR at Meta
 ⋆Equal contribution, correspondence toal6843@nyu.edu, smcleish@umd.edu, hc5019@princeton.edu
 ‡Equal advising, correspondence tomicah.g@columbia.edu, pi390@nyu.edu
-Long-context language model inference is bottlenecked by memory, as the KV cache grows with
+[[Long-Context Language Model Inference]] is bottlenecked by memory, as the KV cache grows with
 context length. Recent techniques to compress the KV cache fall short: they either degrade model
 quality substantially or require considerable time and compute to compress a single long prompt.
 Furthermore, many methods require the input to fit within the target model’s context window, and are
 generally incompatible with modern production inference engines. Encoder-decoder compressors,
-which map a long token sequence to a shorter sequence of latent embeddings consumed by a
+which map a long token sequence to a shorter sequence of latent [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]] consumed by a
 decoder, are an appealing alternative in principle. However, existing approaches are not competitive
 with KV cache compression on the accuracy-efficiency frontier. In this work, we revisit encoder-
 decoder compression and close this gap. We first perform an architecture search, pre-training many
@@ -292,7 +292,7 @@ LCLM 0.6B-4B (Ours)
 16×
 No Compression
 LCLM 0.6B-4B (Ours)
-SnapKV
+[[SnapKV]]
 SnapKV (Query-Aware)
 SnapKV (Self-Study)
 Expected Attention

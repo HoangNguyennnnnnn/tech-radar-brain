@@ -11,17 +11,15 @@ updated: '2026-07-24'
 
 # Deno Desktop
 
-Deno Desktop là một công cụ và tính năng tích hợp trong hệ sinh thái Deno (chính thức xuất hiện từ phiên bản v2.9.0), cho phép biến bất kỳ dự án Deno nào — từ một tệp TypeScript đơn lẻ cho đến các ứng dụng web phức tạp — thành một ứng dụng desktop độc lập (self-contained desktop application).
+Type: Tool / Application Runtime
+Summary: Tính năng Deno Desktop (xuất hiện từ phiên bản Deno v2.9.0) giúp chuyển đổi các dự án Deno thành ứng dụng máy tính khép kín (self-contained desktop application), hỗ trợ biên dịch chéo và cập nhật tự động.
 
-== Kiến trúc và Đặc điểm nổi bật ==
-* **Small by default, full Node compatibility**: Sử dụng WebView mặc định của hệ điều hành để tối ưu kích thước binary, đồng thời tận dụng toàn bộ hệ sinh thái `npm` thông qua lớp tương thích Node của Deno. Người phát triển cũng có thể tùy chọn backend Chromium (CEF) được đóng gói sẵn khi cần đảm bảo tính nhất quán về hiển thị trên macOS, Windows và Linux.
-* **Framework auto-detection**: Tự động nhận diện các framework phổ biến như Next.js, Astro, Fresh, Remix, Nuxt, SvelteKit, SolidStart, TanStack Start, hoặc các dự án Vite SSR mà không yêu cầu thay đổi mã nguồn.
-* **In-process bindings**: Giao tiếp giữa backend và UI thông qua các kênh trong tiến trình (in-process channels) thay vì IPC dựa trên socket truyền thống, giúp loại bỏ độ trễ vòng lặp giữa mã Deno và webview.
-* **Cross-compilation**: Cho phép biên dịch chéo cho nhiều nền tảng (macOS, Windows, Linux) từ một máy tính duy nhất.
-* **Built-in binary-diff auto-update**: Tích hợp sẵn cơ chế cập nhật tự động sử dụng tệp manifest `latest.json` và các bản vá `bsdiff`, hỗ trợ tự động khôi phục (rollback) khi khởi động thất bại.
+## Giới thiệu và Khả năng Triển khai
+Deno Desktop là một công cụ mạnh mẽ được tích hợp bắt đầu từ Deno Desktop phiên bản v2.9.0 (và tiếp tục hoàn thiện trong Deno 2.9). Mục đích chính của công cụ này là biến một dự án Deno thông thường thành một ứng dụng máy tính độc lập (self-contained desktop application) mà không cần cấu hình phức tạp bên ngoài. 
 
-== Các thành phần cốt lõi ==
-* **HTTP Serving**: Tích hợp chặt chẽ với `Deno.serve()`, tự động liên kết với địa chỉ mà webview trỏ tới mà không cần chỉ định thủ công cổng hay hostname.
-* **Windows & Bindings**: Quản lý vòng đời cửa sổ qua `Deno.BrowserWindow`, hỗ trợ gọi trực tiếp mã Deno từ webview thông qua `bindings.<name>()`.
-* **Giao diện hệ thống**: Cung cấp các API chuẩn cho menu ứng dụng, menu ngữ cảnh, system tray, macOS dock, các hộp thoại gốc (`prompt()`, `alert()`, `confirm()`), và thông báo hệ điều hành (Web Notification API).
-* **Developer Experience**: Hỗ trợ `--hmr` cho việc thay thế module nóng (Hot Module Replacement), công cụ DevTools hợp nhất cho cả runtime và webview, cùng hệ thống báo cáo lỗi toàn diện.
+Một trong những ưu điểm lớn nhất của Deno Desktop là khả năng hỗ trợ biên dịch chéo (cross-compilation) cho nhiều hệ điều hành phổ biến như macOS, Windows và Linux trực tiếp từ một máy tính duy nhất. Thông tin chi tiết về tài liệu kỹ thuật này được cập nhật lần cuối vào ngày 17 tháng 6, 2026.
+
+## Kiến trúc Giao tiếp và Cơ chế Cập nhật
+Khác với các giải pháp truyền thống sử dụng giao tiếp liên tiến trình dựa trên socket (socket-based IPC), Deno Desktop tối ưu hóa hiệu năng bằng cách sử dụng các kênh nội bộ tiến trình (in-process channels) để trao đổi thông tin giữa backend và giao diện người dùng (UI).
+
+Bên cạnh đó, hệ thống này tích hợp sẵn cơ chế cập nhật tự động dựa trên diff nhị phân (binary-diff auto-update). Cơ chế này hoạt động dựa trên tệp cấu hình `latest.json` manifest kết hợp với các bản vá `bsdiff patches` để giảm thiểu tối đa dung lượng tải xuống khi có phiên bản mới.

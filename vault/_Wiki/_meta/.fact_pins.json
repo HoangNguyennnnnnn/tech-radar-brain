@@ -114,5 +114,37 @@
 "Đây là tệp tin giúp biến LLM từ một chatbot thông thường thành một \"thủ thư\" hoặc người duy trì tri thức có kỷ luật.",
 "Tệp tin cấu hình quan trọng nhất được gọi là \"Schema\" (ví dụ: `CLAUDE.md` cho Claude Code hoặc `AGENTS.md` cho Codex).",
 "Tệp tin này đóng vai trò định nghĩa cấu trúc wiki, các quy ước, mẫu trang và quy trình làm việc cho LLM."
+],
+"00_Inbox/2026-06-20_gist_LLM_Wiki.md": [
+"Vannevar Bush's Memex (1945) was a personal, curated knowledge store with associative trails between documents.",
+"Vannevar Bush's Memex được xuất bản vào năm 1945.",
+"Vannevar Bush's Memex là một kho lưu trữ tri thức cá nhân được tuyển chọn với các đường dẫn liên kết (associative trails) giữa các tài liệu."
+],
+"00_Inbox/2026-06-21.md": [
+"Nguồn sử dụng hàm ngày tháng động `tp.date.now(\"YYYY-MM-DD dddd\")` của Templater trong tiêu đề Daily Note.",
+"Định dạng tiêu đề mặc định là \"YYYY-MM-DD dddd\".",
+"Tiêu đề bao gồm cả ngày tháng và thứ trong tuần.",
+"Nguồn 00_Inbox/2026-06-21.md là một template trống nên không có nội dung để trích xuất.",
+"Cần cung cấp nội dung văn bản cụ thể để hệ thống thực hiện trích xuất fact.",
+"Hệ thống yêu cầu dữ liệu đầu vào để trả về kết quả theo định dạng JSON."
+],
+"00_Inbox/2026-07-23_240514831_HippoRAG.md": [
+"NER limitations account for 48% of the errors in the HippoRAG error analysis on the MuSiQue dataset."
+],
+"00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md": [
+"Unsloth mang lại tốc độ fine-tuning nhanh gấp 2 lần.",
+"Unsloth giúp giảm 60% mức sử dụng bộ nhớ khi thực hiện fine-tuning."
+],
+"00_Inbox/2026-06-21_AI_without_networks.md": [
+"Đấu trường hình tròn nơi các con cá bơi trong thí nghiệm có bán kính $R = 25$ cm.",
+"Đường kính của đấu trường hình tròn này là 50 cm."
+],
+"00_Inbox/2026-07-23_260507068_WiCER.md": [
+"WiCER giảm tỷ lệ lỗi nghiêm trọng (catastrophic failure) 55% so với phương pháp full-context thô."
+],
+"Improved MeanFlow (iMF)": [
+"**Cơ chế \"Funnel Retrieval\"**: Một kỹ thuật cascade nhất quán cho phép tinh chỉnh danh sách ứng viên (shortlist) thông qua việc lặp lại quá trình xếp hạng lại (re-ranking) và lọc (shortlisting) với các biểu diễn có dung lượng tăng dần, giúp đạt độ chính xác tương đương single-shot 2048-dim với hiệu suất tính toán cao hơn 128 lần.",
+"**Khả năng phân tích \"Hardness\" của dữ liệu**: MRL có thể được sử dụng như một phương pháp để phân tích độ khó của việc phân loại giữa các thực thể và xác định các nút thắt thông tin (information bottlenecks) thông qua việc quan sát sự bất đồng (disagreement) giữa các kích thước biểu diễn khác nhau.",
+"**Tính chất nội suy (Interpolation behavior)**: Mặc dù MRL chỉ tối ưu hóa cho $O(\\log(d))$ kích thước lồng nhau, các biểu diễn ở các kích thước trung gian (không được tối ưu trực tiếp) vẫn thể hiện hành vi nội suy thông tin, cung cấp sự linh hoạt tối đa cho việc triển khai thích ứng."
 ]
 }

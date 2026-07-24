@@ -23,6 +23,14 @@ Trong hệ thống này, [[AI Agent]] có khả năng "lướt qua" một ngữ 
 Hệ thống này tận dụng khả năng nén chất lượng cao và bảo toàn hiệu suất của LCLMs để mở rộng khả năng của [[AI Agent]] trong việc tương tác với và lý luận trên các ngữ cảnh phức tạp và rộng lớn.
 
 ## Liên quan
+- [[LLM Agent and Tool Integration in LCLM]]
+- [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]]
+- [[Large Language Model]]
+- [[Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases]]
+- [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]
+- [[Latent Context Compilation]]
+- [[LLM Agents & Frameworks]]
+- [[ECC (Agent Harness Performance Optimization System)]]
 - [[Prompt engineering]]
 - [[AutoGPT]]
 - [[A-MEM (Agentic Memory)]]

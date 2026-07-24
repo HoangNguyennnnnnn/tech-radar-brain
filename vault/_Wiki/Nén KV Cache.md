@@ -31,6 +31,7 @@ Nén KV Cache là một nhóm các phương pháp nhằm giảm dấu chân bộ
 Ngược lại, các phương pháp [[Nén soft-token]] như [[Latent Context Language Models (LCLMs)]] hoàn toàn tương thích với các framework suy luận mã nguồn mở, giải quyết nhiều hạn chế này.
 
 ## Liên quan
+- [[Kỹ thuật Nén KV Cache và Ngữ cảnh]]
 - [[Memcached]]
 - [[Embedding Cache]]
 - [[Latent token]]

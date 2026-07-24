@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # State-aware Marginal Regret Scorer
@@ -32,6 +32,7 @@ Việc sử dụng scorer này với quy tắc lựa chọn tham lam mang lại 
 State-aware Marginal Regret Scorer là chìa khóa để [[Online WiCER]] thực hiện "proactive, prediction-driven knowledge maintenance" (bảo trì tri thức chủ động, dựa trên dự đoán). Nó cho phép hệ thống đưa ra các quyết định thông minh về việc tài liệu nào cần được ưu tiên và tích hợp vào wiki để duy trì tính cập nhật và hiệu quả của nó trong môi trường streaming.
 
 ## Liên quan
+- [[Wikipedia Domain Instantiation and Evaluation]]
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
 - [[Fact Pinning]]
 - [[Regret Analysis (Online WiCER)]]

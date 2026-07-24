@@ -19,13 +19,19 @@ Knowledge Integration (AI) là khả năng của một hệ thống AI để k�
 *   Nhiều tác vụ quan trọng trong thế giới thực, như đánh giá tài liệu khoa học, tóm tắt vụ án pháp lý và chẩn đoán y tế, đòi hỏi khả năng Knowledge Integration (AI) sâu rộng. Các tác vụ [[Multi-hop Question Answering (QA)]] cũng là một ví dụ điển hình.
 
 **Giải pháp của [[Thuật toán — Graph Boost (PPR)|HippoRAG]]:**
-*   [[HippoRAG]] được thiết kế đặc biệt để giải quyết vấn đề Knowledge Integration (AI) bằng cách lấy cảm hứng từ [[Hippocampal Memory Indexing Theory]] của bộ nhớ con người.
+*   HippoRAG được thiết kế đặc biệt để giải quyết vấn đề Knowledge Integration (AI) bằng cách lấy cảm hứng từ [[Hippocampal Memory Indexing Theory]] của bộ nhớ con người.
 *   Nó sử dụng một [[Knowledge Graph|Knowledge Graph (KG)]] làm chỉ mục bộ nhớ dài hạn, nơi các liên kết và hiệp hội giữa các đơn vị kiến thức được lưu trữ.
-*   Thuật toán [[Personalized PageRank (PPR)]] được áp dụng trên [[Knowledge Graph|KG]] để khám phá các đường dẫn và xác định các biểu đồ con liên quan, cho phép [[HippoRAG]] thực hiện suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] và tích hợp thông tin trong một bước truy xuất duy nhất.
+*   Thuật toán [[Personalized PageRank (PPR)]] được áp dụng trên [[Knowledge Graph|KG]] để khám phá các đường dẫn và xác định các biểu đồ con liên quan, cho phép HippoRAG thực hiện suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] và tích hợp thông tin trong một bước truy xuất duy nhất.
 
-Bằng cách này, [[HippoRAG]] cho phép các [[Large Language Model|LLM]] thực hiện Knowledge Integration (AI) sâu hơn và hiệu quả hơn, vượt qua những hạn chế của các phương pháp [[Retrieval Augmented Generation|RAG]] truyền thống.
+Bằng cách này, HippoRAG cho phép các [[Large Language Model|LLM]] thực hiện Knowledge Integration (AI) sâu hơn và hiệu quả hơn, vượt qua những hạn chế của các phương pháp [[Retrieval Augmented Generation|RAG]] truyền thống.
 
 ## Liên quan
+- [[Personal Knowledge Management]]
+- [[Knowledge Base và Hệ Chuyên gia]]
+- [[Information retrieval]]
+- [[Open Information Extraction (OpenIE)]]
+- [[geetansharora (Team RAG & MCP)]]
+- [[Synthetic Data & Fine-tuning (Knowledge Bases)]]
 - [[Knowledge base]]
 - [[Named entity recognition]]
 - [[Ontology (information science)]]

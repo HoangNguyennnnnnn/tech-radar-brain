@@ -30,6 +30,7 @@ MASS-RAG tận dụng kiến trúc đa tác nhân (tương tự như [[Agentic R
 Bằng cách phân chia nhiệm vụ xử lý ngữ cảnh nhiễu cho nhiều tác nhân chuyên biệt, MASS-RAG có thể đạt được khả năng phục hồi và độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] hơn so với các hệ thống RAG truyền thống trong các môi trường dữ liệu thực tế thường xuyên có nhiễu.
 
 ## Liên quan
+- [[A-RAG]]
 - [[Modular RAG]]
 - [[Retrieval Augmented Generation]]
 - [[Agentic RAG Taxonomy]]

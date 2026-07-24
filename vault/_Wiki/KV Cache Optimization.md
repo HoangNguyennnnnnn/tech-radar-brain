@@ -25,6 +25,14 @@ Quản lý [[KV Cache]] hiệu quả là rất quan trọng để triển khai c
 **Liên quan:** [[KV Cache]], [[Large Language Model]], [[Full-context KV cache inference]], [[KV Cache Sharing and Disaggregation]], [[LLM Serving]], [[Transformer (deep learning)]].
 
 ## Liên quan
+- [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
+- [[Full-Context KV Cache Inference vs RAG Performance]]
+- [[Kỹ thuật Nén KV Cache và Ngữ cảnh]]
+- [[Full-Context KV cache inference vs RAG Benchmarks]]
+- [[Chain-of-Verification (CoVe)]]
+- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
+- [[In praise of memcached blog post]]
+- [[Mem0]]
 - [[Memcached]]
 - [[Embedding Cache]]
 - [[SGLang]]

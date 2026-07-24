@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Abnormal Edit Ratio (AER)
@@ -29,5 +29,6 @@ Trong đánh giá QA end-to-end, regret của Wikipedia là +16.0 (+0.13/step), 
 Abnormal Edit Ratio (AER) là một ví dụ về cách một [[Materiality Signal (ϕt)]] có thể được thiết kế riêng cho các đặc điểm độc đáo của một miền dữ liệu cụ thể để hỗ trợ [[Streaming Knowledge Compilation]].
 
 ## Liên quan
+- [[Wikipedia Domain Instantiation and Evaluation]]
 - [[Realized Volatility]]
 - [[Abnormal Stock Volatility]]

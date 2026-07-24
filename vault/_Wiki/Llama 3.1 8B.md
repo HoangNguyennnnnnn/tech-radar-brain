@@ -28,6 +28,9 @@ Llama 3.1 8B là một phiên bản cụ thể của dòng [[Large Language Mode
 Llama 3.1 8B là một ví dụ về cách các [[Large Language Model|LLM]] hiện đại có thể được tận dụng không chỉ để tạo sinh văn bản mà còn để trích xuất các tín hiệu quan trọng, hỗ trợ các tác vụ quản lý tri thức phức tạp như [[Streaming Knowledge Compilation]].
 
 ## Liên quan
+- [[LlamaIndex]]
+- [[Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh]]
+- [[Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh]]
 - [[Qwen3-4B-Instruct-2507]]
 - [[LLMLingua]]
 - [[Generation-time correction (LLM)]]
@@ -36,7 +39,6 @@ Llama 3.1 8B là một ví dụ về cách các [[Large Language Model|LLM]] hi�
 - [[AI Hermes (Nous Research)]]
 - [[Hermes 3 (LLM)]]
 
-## Cập nhật [2026-07-24]
 
 Llama 3.1 8B là một phiên bản của dòng [[Large Language Model|LLM]] Llama do Meta phát triển, cụ thể là phiên bản 8 tỷ tham số. Trong ngữ cảnh của bài báo "[[Latent Context Compilation]]", phiên bản Llama-3.1-8B-Instruct đã được sử dụng làm mô hình cơ sở để thực hiện các thử nghiệm và đánh giá framework [[Latent Context Compilation]].
 
@@ -45,3 +47,7 @@ Llama 3.1 8B là một phiên bản của dòng [[Large Language Model|LLM]] Lla
 *   **Kết quả thực nghiệm**: Các thử nghiệm cho thấy [[Latent Context Compilation]] đã vượt trội đáng kể so với các baseline trên các tác vụ QA và tóm tắt cụ thể theo ngữ cảnh khi sử dụng Llama 3.1 8B. Quan trọng hơn, nó đã chứng minh rằng mô hình vẫn duy trì hiệu suất tương đương với mô hình cơ sở gốc trên các benchmark suy luận chung, cho thấy khả năng ngăn ngừa [[Catastrophic Forgetting]] và bảo toàn các khả năng cơ bản của mô hình.
 
 Việc sử dụng một mô hình phổ biến và mạnh mẽ như Llama 3.1 8B giúp xác nhận tính hiệu quả và khả năng ứng dụng của [[Latent Context Compilation]] trong môi trường thực tế.
+
+
+type: model architecture / LLM backbone
+aliases: Llama 3.1 8B, Llama-3.1-8B

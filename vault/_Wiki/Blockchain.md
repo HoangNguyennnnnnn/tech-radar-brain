@@ -3,9 +3,11 @@ aliases:
 - blockchain
 - chuỗi khối
 - công nghệ chuỗi khối
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox\2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien.md
+- '[[2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien|2026-05-29 Lo trinh hoc
+  tap Crypto Blockchain toan dien]]'
 status: draft
 tags:
 - type/note
@@ -41,5 +43,12 @@ updated: '2026-07-24'
 - Smart Contract
 
 ## Liên quan
+- [[Layer 1]]
 - [[Transformer (deep learning)]]
 - [[Ransomware]]
+
+
+type: Concept
+summary: Công nghệ chuỗi khối là một lĩnh vực năng động kết hợp nhiều ngành.
+
+Blockchain (Công nghệ chuỗi khối) là một lĩnh vực cực kỳ năng động, kết hợp giữa công nghệ, tài chính, kinh tế học và mật mã học. Đây là công nghệ nền tảng cho nhiều ứng dụng trong lĩnh vực [[Cryptocurrency]], bao gồm việc ghi lại các giao dịch một cách minh bạch và an toàn. [[Bitcoin Whitepaper]] là một tài liệu quan trọng đã giới thiệu về công nghệ này vào năm 2008.

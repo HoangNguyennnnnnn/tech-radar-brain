@@ -1,9 +1,10 @@
 ---
 aliases:
 - memcached
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox\2026-06-23_In_praise_of_memcached.md
+- '[[2026-06-23_In_praise_of_memcached|2026-06-23 In praise of memcached]]'
 status: draft
 tags:
 - type/note
@@ -13,30 +14,22 @@ updated: '2026-07-24'
 
 # Memcached
 
-**Memcached** là hệ thống cache phân tán mã nguồn mở, hiệu suất cao, lưu trữ đối tượng trong bộ nhớ (in-memory) — dùng để giảm tải database cho web applications.
+Type: Công nghệ / Hệ thống Cache Phân tán
+Summary: Hệ thống lưu trữ đối tượng bộ nhớ phân tán, hiệu năng cao, mã nguồn mở, được thiết kế để tăng tốc ứng dụng web động thông qua cơ chế phi trạng thái và băm khóa ở phía client.
 
-## So sánh Memcached vs Redis
-| Tiêu chí | Memcached | Redis |
-|---------|----------|-------|
-| Persistence | Không persist (chỉ RAM) | Có persist (RDB/AOF) |
-| Clustering | Client-side hashing | Server-side cluster |
-| Downtime | Client tự bỏ qua node chết | Cần cấu hình failover |
-| Complexity | Đơn giản, stateless | Phức tạp, nhiều data structure |
-| Use case | Pure cache | Cache + database |
+## Tổng quan và Kiến trúc Hệ thống
+Memcached là một hệ thống bộ nhớ đệm đối tượng phân tán (distributed memory object caching system) hoàn toàn miễn phí, mã nguồn mở và đạt hiệu năng cao, với mục đích chính là tăng tốc các ứng dụng web động. Khác với các cơ sở dữ liệu truyền thống, Memcached hoàn toàn không lưu trữ dữ liệu xuống đĩa (does not persist data to disk), từ đó biến nó thành một khối lượng công việc phi trạng thái (stateless workload) điển hình trong các hệ thống hạ tầng [[Infrastructure and Hardware Specifications]].
 
-## Ưu điểm của Memcached
-1. **Downtime dễ xử lý**: Client library bỏ qua connection exception, `get` trả về default value khi server down
-2. **Clustering đơn giản**: Không có clustering built-in — client chọn instance dựa vào key hash, tự loại node chết
-3. **Không persist**: Giải quyết vấn đề người dùng vô tình dùng cache như database (vấn đề phổ biến với Redis)
-4. **Lightweight**: Có thể chạy hàng chục instance với ~64 MB cache size và gần như không overhead
+Nhờ thiết kế tối ưu, người vận hành có thể chạy hàng chục instance của Memcached với kích thước bộ nhớ cache xấp xỉ $64\text{ MB}$ cho mỗi instance mà gần như không phát sinh thêm chi phí phần cứng hay tài nguyên thừa (close to no overhead).
 
-## Lưu ý
-Nhiều vấn đề "database chậm" thực chất là "query chậm" hoặc "thiếu index" — nên tối ưu query trước khi thêm cache.
+## Cơ chế Phân cụm và Xử lý Lỗi Client
+Hệ thống Memcached đạt được tính năng phân cụm (clustering) không phải thông qua tầng server trung tâm phức tạp, mà dựa trên cấu hình ở phía client (client-side configuration) với nhiều URL khác nhau. Trong mô hình này, phía client sẽ chọn instance mục tiêu bằng cách thực hiện băm khóa (hashing the key). 
 
-## Xem thêm
-- [[Embedding Cache]]
+Về mặt khả năng chịu lỗi và độ bền vững của ứng dụng, các thư viện client (client libraries) thông thường được thiết kế để bỏ qua các ngoại lệ kết nối (ignore connection exceptions). Khi server Memcached gặp sự cố hoặc ngừng hoạt động, client sẽ trả về một giá trị mặc định hoặc không trả gì cả (none), giúp ứng dụng không bị sập dây chuyền.
+
+Liên kết hữu ích trong hệ sinh thái quản lý dữ liệu và lưu trữ: [[Redis]], Memcached, [[Traditional Database]], [[Vector Database]].
 
 ## Liên quan
-- [[KV Cache Optimization]]
-- [[Nén KV Cache]]
-- [[KV Cache Sharing and Disaggregation]]
+- [[A-MEM (Agentic Memory)]]
+- [[Mem0]]
+- [[Embedding Cache]]

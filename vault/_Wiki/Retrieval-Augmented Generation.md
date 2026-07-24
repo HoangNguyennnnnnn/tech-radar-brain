@@ -1,5 +1,5 @@
 ---
-source_count: 10
+source_count: 11
 sources:
 - '[[Retrieval_augmented_generation]]'
 - '[[Knowledge_graph]]'
@@ -11,6 +11,7 @@ sources:
 - '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
 - 00_Inbox\2026-05-29_Tim_hieu_ve_GraphRAG.md
 - 00_Inbox\2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
+- '[[Retrieval_augmented_generation|Retrieval augmented generation]]'
 status: draft
 tags:
 - type/concept
@@ -20,20 +21,18 @@ updated: '2026-07-24'
 
 # Retrieval-Augmented Generation
 
-**Retrieval-Augmented Generation (RAG)** là một kỹ thuật cho phép các mô hình ngôn ngữ lớn (LLMs) truy xuất và tích hợp thông tin mới từ các nguồn dữ liệu bên ngoài vào quá trình tạo văn bản. 
+- **Type**: Kỹ thuật mở rộng tri thức cho LLM | **Summary**: Cơ chế truy xuất và tích hợp thông tin từ nguồn dữ liệu bên ngoài giúp mô hình sử dụng dữ liệu cập nhật hoặc đặc thù mà không cần huấn luyện lại.
+- **Aliases**: RAG, Retrieval-Augmented Generation, Retrieval-augmented generation, [[Retrieval & Search Performance Metrics]], [[Augmentation (LLM)]]
 
-## Cơ chế hoạt động
-Với RAG, trước tiên LLM sẽ tham chiếu đến một tập hợp tài liệu được chỉ định, sau đó mới phản hồi các truy vấn của người dùng. Những tài liệu này bổ sung thông tin cho dữ liệu huấn luyện sẵn có của LLM. 
+## Tổng quan và Nguồn gốc
 
-Điều này cho phép LLM:
-- Sử dụng thông tin đặc thù của miền (domain-specific).
-- Cập nhật các thông tin mới nhất không có sẵn trong dữ liệu huấn luyện gốc (ví dụ: cho phép các chatbot truy cập dữ liệu nội bộ của công ty hoặc tạo phản hồi dựa trên các nguồn có thẩm quyền).
+Retrieval-Augmented Generation (RAG) là một kỹ thuật tiên tiến được đề xuất lần đầu tiên vào năm 2020 ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}. Công nghệ này cho phép các [[Large Language Model]] truy xuất và kết hợp các thông tin mới từ các nguồn dữ liệu bên ngoài hệ thống huấn luyện gốc ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}.
 
-## Lịch sử phát triển
-Kỹ thuật này được đề xuất lần đầu tiên vào năm 2020 và kể từ đó đã trở thành một phương pháp được áp dụng rộng rãi trong các hệ thống AI hiện đại.
+## Ứng dụng và Lợi ích
 
-## Các thế hệ phát triển
-Sự phát triển của RAG được chia thành ba thế hệ chính:
-1. **Naive RAG**: Quy trình tuyến tính đơn giản (Index → Retrieve → Generate).
-2. [[Advanced RAG]]: Bổ sung tiền xử lý và hậu xử lý (query rewriting, re-ranking, chunk compression).
-3. **Modular RAG**: Kiến trúc dạng LEGO linh hoạt, có thể tái cấu hình với các module, sub-module và operator, hỗ trợ các flow pattern như Linear, Conditional, Branching, Looping, và Tuning. Từ đây phân nhánh ra [[Agentic RAG]], [[GraphRAG]], và Multimodal RAG.
+Nhờ có cơ chế RAG, các mô hình ngôn ngữ lớn có thể tận dụng dữ liệu theo từng lĩnh vực cụ thể (domain-specific) cũng như các thông tin mới được cập nhật liên tục — những yếu tố vốn không có sẵn trong tập dữ liệu huấn luyện ban đầu ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}. Phương pháp này đóng vai trò quan trọng trong hệ sinh thái của các hệ thống tri thức, kết hợp chặt chẽ với các phương pháp như [[Advanced RAG]], [[Modular RAG]], và các mô hình [[Bản đồ — Các biến thể RAG SOTA]] để tối ưu hóa hiệu suất truy hồi thông tin.
+
+## Liên quan
+- [[Query Expansion (RAG)]]
+- [[Multimodal RAG]]
+- [[Tổng quan các biến thể RAG SOTA]]

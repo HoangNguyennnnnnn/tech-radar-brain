@@ -11,31 +11,35 @@ updated: '2026-07-24'
 
 # Latent Context Compilation
 
-Latent Context Compilation là một framework mới đề xuất bởi Zeju Li, Yizhou Zhou, và Qiang Xu, nhằm giải quyết vấn đề [[Context Bottleneck]] trong việc triển khai các [[Large Language Model|LLM]] với ngữ cảnh dài một cách hiệu quả. Framework này chuyển đổi quá trình xử lý ngữ cảnh từ "adaptation" sang "compilation".
+- **Type**: Core Technical Concept / Compression Framework
+- **Aliases**: LCC, Biên dịch Ngữ cảnh Tiềm ẩn, [[Latent Context Language Models (LCLMs)]]
 
-**Cơ chế hoạt động:**
-Latent Context Compilation sử dụng một module [[LoRA (Low-Rank Adaptation)|LoRA]] dùng một lần (disposable) làm "compiler". Module này chắt lọc các ngữ cảnh dài thành các [[Buffer Tokens]] nhỏ gọn. Các [[Buffer Tokens]] này là các "memory artifacts" không trạng thái (stateless) và có thể di động (portable), tương thích plug-and-play với các mô hình nền tảng đã đóng băng (frozen base models).
+Biên dịch ngữ cảnh tiềm ẩn (**Latent Context Compilation**) là một phương pháp tiên tiến giúp chắt lọc một ngữ cảnh dài $C$ thành một chuỗi token đệm gọn nhẹ $T_{buf}$ (hay còn gọi là các buffer tokens) ngay tại thời điểm suy luận (inference time). Khác với các phương pháp cắt tỉa trích xuất hay nén dựa trên trọng số, kỹ thuật này đạt tỷ lệ nén từ $16\mathrm{x}$ đến $32\mathrm{x}$ nhưng vẫn duy trì độ chính xác và khả năng giữ lại các chi tiết tinh tế cùng năng lực suy luận vượt trội [[2WikiMultiHopQA (Benchmark)]], [[LLMLingua]]. 
 
-**Chiến lược tối ưu hóa:**
-Điểm cốt lõi là việc giới thiệu một [[Self-aligned optimization strategy]] loại bỏ nhu cầu về các cặp QA tổng hợp (synthetic context-relevant QA pairs). Bằng cách điều chỉnh nhiệm vụ [[Context Reconstruction Task]] với các truy vấn ngẫu nhiên không liên quan đến ngữ cảnh (context-agnostic random queries), framework buộc các token đã nén phải nằm trong "instruction-following manifold" hiện có của mô hình.
+Quá trình nén đạt tỷ lệ $16\mathrm{x}$ đồng nghĩa với việc mô hình chỉ giữ lại $6.25\%$ số token ban đầu. Việc này giúp giảm bớt $50\%$ dung lượng bộ nhớ (memory footprint) nhưng vẫn đảm bảo hiệu suất hoạt động ổn định qua các bài kiểm tra thực tế [[Context Bottleneck]], [[KV Cache Optimization]].
 
-**Ưu điểm nổi bật:**
-*   **Giải quyết [[Context Bottleneck]]**: Giảm đáng kể độ dài đầu vào mà không ảnh hưởng đến tính toàn vẹn ngữ nghĩa.
-*   **[[Data Portability]]**: Các [[Buffer Tokens]] là không trạng thái và di động, khắc phục hạn chế về trạng thái (stateful) của [[Test-Time Training (TTT)]].
-*   **Hiệu suất cao**: Bảo toàn các chi tiết tinh tế (fine-grained details) và khả năng suy luận, nơi các phương pháp trước đây thường gặp khó khăn.
-*   **Ngăn ngừa [[Catastrophic Forgetting]]**: Duy trì khả năng suy luận chung của mô hình, không làm suy giảm các khả năng cơ bản khi nén bộ nhớ.
-*   **Không cần dữ liệu tổng hợp**: [[Self-aligned optimization strategy]] loại bỏ nhu cầu về dữ liệu QA tổng hợp đắt đỏ và có thể gây sai lệch.
-*   **Tỷ lệ nén cao**: Đạt tỷ lệ nén 16x - 32x với khả năng duy trì thông tin cao hơn đáng kể so với các phương pháp dựa trên trích xuất và trọng số.
+## Cơ sở Phương pháp và Đóng gói Mô hình
+Nền tảng kiến trúc sử dụng Llama-3.1-8B-Instruct làm mô hình xương sống (backbone) vận hành với độ chính xác chuẩn BFloat16. Cơ chế nén được tích hợp thông qua các module [[Disposable LoRA module]] áp dụng vào các tầng attention, cấu hình với hạng $r = 8$ và hệ số tỉ lệ $\alpha = 16$. 
 
-**So sánh với các phương pháp khác:**
-*   **[[Amortized Compression]]**: Các phương pháp như [[LLMLingua]] hiệu quả nhưng gặp phải [[Generalization Gap]] khi xử lý ngữ cảnh ngoài phân phối (OOD).
-*   **[[Test-Time Adaptation (TTA)]]**: Tập trung vào việc thích ứng mô hình với phân phối dữ liệu kiểm tra để cải thiện độ bền dự đoán, nhưng không giải quyết được vấn đề giảm chiều dữ liệu (dimensionality reduction); ngữ cảnh thô vẫn cần làm đầu vào.
-*   **[[Test-Time Training (TTT)]]**: Cố gắng "ghi nhớ" nội dung ngữ cảnh vào các tham số mô hình, nhưng tạo ra "architectural friction" do biến [[Large Language Model|LLM]] thành một thực thể có trạng thái (stateful entity), làm phức tạp việc phục vụ đồng thời và tối ưu hóa [[KV Cache]]. Ngoài ra, nó có nguy cơ gây ra [[Catastrophic Forgetting]].
+Số lượng token đệm được tính toán động để tuân thủ nghiêm ngặt tỷ lệ nén $16\mathrm{x}$, ký hiệu qua các token giữ chỗ $\langle\mathrm{GIST}\rangle \times k$ với $k = \mathrm{len}(I)//16$. Việc tối ưu hóa mô hình được thực hiện trong 45 epoch sử dụng bộ tối ưu hóa AdamW, tốc độ học $2 \times 10^{-5}$ kèm theo lịch trình suy giảm tuyến tính (linear decay schedule). Các thực nghiệm chuyên sâu được triển khai trên 8 GPU NVIDIA H100 80GB sử dụng thư viện DeepSpeed ZeRO-3 với kích thước batch toàn cục hiệu dụng là 64 [[Infrastructure and Hardware Specifications]], [[Llama 3.1 8B]].
 
-**Thực nghiệm:**
-Các thử nghiệm với [[Llama 3.1 8B]] cho thấy Latent Context Compilation vượt trội đáng kể so với các baseline trên các tác vụ QA và tóm tắt cụ thể theo ngữ cảnh, đồng thời duy trì hiệu suất tương đương với mô hình cơ sở gốc trên các benchmark suy luận chung.
+## So sánh với các Phương pháp Cũ và Các Biến Thể
+Trong hệ sinh thái nén ngữ cảnh và trích xuất, có nhiều phương pháp đã được nghiên cứu trước đó:
+- **LLMLingua** và **Selective Context**: Các chiến lược cắt tỉa trích xuất (extractive pruning strategy) công bố năm 2023.
+- **LLMLingua-2** và **ChunkKV**: Các chiến lược công bố năm 2024, duy trì việc giữ lại $20\%$ token gốc (tương ứng với tỷ lệ nén $5\mathrm{x}$).
+- **ICAE** và **AutoCompressors**: Các mô hình dựa trên mạng tự mã hóa (autoencoder-based model) xuất hiện vào năm 2023.
+- **TENT** (2020) và **TLM** (2025): Các phương pháp thích ứng tại thời điểm kiểm tra (test-time adaptation).
+
+| Phương pháp / Mô hình | Tỷ lệ nén | Điểm chuẩn CoQA | Đặc điểm chính |
+| :--- | :--- | :--- | :--- |
+| **Latent Context Compilation** | $16\mathrm{x}$ đến $32\mathrm{x}$ | $3.29$ | Giữ chi tiết tinh tế, vượt trội mốc cơ sở |
+| **LLMLingua-2 / ChunkKV** | $5\mathrm{x}$ ($20\%$ token) | - | Cắt tỉa trích xuất tiêu chuẩn |
+| **Model chuẩn (Không có LoRA/Regularization)** | $1\mathrm{x}$ | $2.89$ | Hiệu năng cơ sở không nén |
+
+Bên cạnh đó, việc lựa chọn hàm mục tiêu đóng vai trò cốt lõi. Mô hình huấn luyện theo hàm mất mát Kullback-Leibler ($\mathrm{KL}$-trained model) đạt điểm số ấn tượng $4.08$ trên tập dữ liệu câu chuyện giả tưởng (Fictional Story dataset), trong khi biến thể sử dụng sai số bình phương trung bình ($\mathrm{MSE}$ variant) tỏ ra kém hơn hẳn với chỉ $2.87$ điểm. Trên tập dữ liệu [[CoQA dataset]], mô hình nén sử dụng mục tiêu $\mathrm{KL}$ vượt trội nhẹ so với mô hình cơ sở khi đạt $3.29$ điểm so với $2.89$ điểm [[Adaptive Retrieval (MRL)]].
 
 ## Liên quan
-- [[Lost in the Middle Problem]]
-- [[KV Cache Optimization]]
-- [[Structured Knowledge Compilation]]
+- [[LCLM (Latent Context Language Models)]]
+- [[Nén mô hình ngôn ngữ lớn]]
+- [[Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh]]
+- [[Pooling method (LCLM)]]

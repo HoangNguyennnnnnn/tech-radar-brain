@@ -26,6 +26,7 @@ Chiến lược này kết hợp hai thành phần chính:
 Chiến lược này là yếu tố then chốt giúp [[Latent Context Compilation]] vượt qua các hạn chế của [[Amortized Compression]] (về [[Generalization Gap]]) và [[Test-Time Training (TTT)]] (về [[Catastrophic Forgetting]] và sự phụ thuộc vào dữ liệu tổng hợp).
 
 ## Liên quan
+- [[Manifold Regularization và Context Reconstruction Task]]
 - [[Nén soft-token]]
 - [[Self-RAG]]
 - [[KV Cache Optimization]]

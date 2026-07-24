@@ -55,7 +55,7 @@ Trên **HotpotQA** (đa-hop, tiếng Anh): hybrid **81 → 91% hit@1**, **77 →
 (`docs/eval/bench-rerank-hotpot.md`) — chạm đẳng SOTA **trên CPU, 0 GPU, 0 [[Vector Database|vector DB]]**.
 
 ## 5. Giá trị AUROC và Thực nghiệm Tài chính liên quan
-- Giá trị AUROC của mô hình classification head (dựa trên Llama 3.1 8B) là 0.728.
+- Giá trị AUROC của mô hình classification head (dựa trên [[Llama 3.1 8B]]) là 0.728.
 - Mô hình classification head được huấn luyện trên 76.000 bài báo tài chính.
 - Việc dự đoán độ biến động bất thường (abnormal volatility) đạt tỷ lệ 1.49× realized forward volatility cho các bài báo được dự đoán là quan trọng (predicted-material).
 
@@ -90,7 +90,7 @@ Trên **HotpotQA** (đa-hop, tiếng Anh): hybrid **81 → 91% hit@1**, **77 →
 
 ## Bổ sung định lượng từ nguồn
 
-Streaming Knowledge Compilation: Proactive
+[[Streaming Knowledge Compilation]]: Proactive
 Materiality-Scored Pinning for Time-Evolving LLM
 Wikis
 Juan M. Huerta
@@ -116,7 +116,7 @@ predicted-material articles); andWikipedia, where ϕt is the Abnormal Edit Ratio
 (AER), a cross-sectionally normalized edit velocity—demonstrating that the same
 algorithm generalizes to non-financial streaming corpora under a different signal.
 End-to-end QA evaluation on 173 matched pairs (finance) and 119 matched pairs
-(Wikipedia) reveals a pervasive LLM-as-judge confound on post-training facts, es-
+(Wikipedia) reveals a pervasive [[LLM-as-judge confound]] on post-training facts, es-
 tablishing that regret analysis—not absolute QA scores—is the reliable evaluation
 metric for compiled knowledge systems. Finance cumulative regret converges to
 −20.0 (−0.12/step); Wikipedia regret is +16.0 (+0.13/step), with positive sign
@@ -127,7 +127,7 @@ and O(√TlogK) guarantee apply to any domain where knowledge gaps can be
 predicted from streaming signals.
 1 Introduction
 The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
-alternative to retrieval-augmented generation (RAG) [Lewis et al., 2020]: rather than retrieving
+alternative to [[Retrieval-Augmented Generation]] (RAG) [Lewis et al., 2020]: rather than retrieving
 documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
 cache, enabling fast, grounded inference without retrieval latency. The WiCER algorithm [Huerta,
 2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
@@ -139,7 +139,7 @@ arXiv:2606.09877v1  [cs.LG]  3 Jun 2026
 This framework implicitly assumes astaticunderlying corpus. In practice, this assumption fails
 across a wide range of high-value domains. Consider a financial analyst wiki compiled on a Friday
 evening for a portfolio of 50 stocks: by Monday morning, a DOJ antitrust investigation may have been
-announced, an earnings surprise reported, or a CEO departed. Consider a medical knowledge base for
+announced, an earnings surprise reported, or a CEO departed. Consider a medical [[Knowledge base]] for
 clinical decision support: a drug recall, trial result, or updated dosing guideline may arrive overnight.
 Consider a Wikipedia-backed QA system: the pages for major AI companies or geopolitical events
 may receive hundreds of edits in a single day around a breaking development. In each case, the
@@ -149,7 +149,7 @@ Our key insight is that the CEGAR “counterexample” need not be discovered re
 failures. Amateriality signal ϕt(k, n)∈[0,1] —scoring the informational importance of document n
 for entity k at time t—can serve as a proxy for query relevance, enabling proactive pinning before
 any query exposes a knowledge gap. What this signal is concretely is domain-specific: in finance, it
-is abnormal stock volatility; in Wikipedia, it is abnormal edit velocity. But the algorithm, theory, and
+is [[Abnormal Stock Volatility]]; in Wikipedia, it is abnormal edit velocity. But the algorithm, theory, and
 guarantees are entirely agnostic to this choice. This transforms the WiCER refinement loop from
 reactive diagnosis toproactive, prediction-drivenknowledge maintenance.
 We introduceOnline WiCER, an algorithm that operates on a continuous news stream:
@@ -178,39 +178,39 @@ applies to any bounded materiality signal (§5).
 tive, prediction-driven refinement, applicable to any domain where knowledge gaps can be
 predicted from streaming signals (§4.7).
 6. Afinance instantiation: abnormal stock volatility as ϕt, scored by a frozen Llama 3.1 8B
-classification head (AUROC = 0.728, strict temporal split, 1.49× realized volatility ratio for
+classification head (AUROC = 0.728, strict temporal split, 1.49× [[Realized Volatility]] ratio for
 predicted-material articles); cumulative regret over 173 matched pairs converges to−20.0
 (mean−0.12/step) (§6.1).
-7. AWikipedia instantiation: Abnormal Edit Ratio (AER) as ϕt, demonstrating that the
+7. AWikipedia instantiation: [[Abnormal Edit Ratio (AER)]] as ϕt, demonstrating that the
 identical algorithm achieves sub-linear regret on a non-financial, publicly available streaming
 corpus (§6.2).
-8. Amethodological finding: LLM-as-judge evaluation is confounded on post-training facts;
+8. Amethodological finding: [[LLM-as-Judge Evaluation]] is confounded on post-training facts;
 regret analysis on matched pairs is the reliable metric for compiled knowledge systems
 where the backbone’s parametric memory is a confound (§7.1.8).
 2
 
 2 Related Work
 Knowledge compilation and LLM wikis.RAG [Lewis et al., 2020] retrieves relevant documents
-at query time, incurring latency and retrieval noise. Cache-augmented generation (CAG) [Chan
-et al., 2025] and the LLM wiki pattern pre-fill the KV cache with compiled knowledge, trading
+at query time, incurring latency and retrieval noise. [[Cache-Augmented Generation (CAG)]] [Chan
+et al., 2025] and the LLM wiki pattern pre-fill the [[KV Cache]] with compiled knowledge, trading
 compilation cost for inference speed. RAPTOR [Sarthi et al., 2024] builds hierarchical summaries;
-GraphRAG [Edge et al., 2024] constructs knowledge graphs. WiCER [Huerta, 2026] introduces
+[[GraphRAG]] [Edge et al., 2024] constructs knowledge graphs. WiCER [Huerta, 2026] introduces
 iterative refinement via CEGAR-inspired pinning. All assume a static corpus. We extend WiCER to
 the streaming setting.
-Financial NLP and LLM-based prediction.FinBERT [Araci, 2019] adapts BERT [Devlin et al.,
-2019] for financial sentiment; BloombergGPT [Wu et al., 2023] trains a domain-specific LLM on
+Financial NLP and LLM-based prediction.[[FinBERT]] [Araci, 2019] adapts BERT [Devlin et al.,
+2019] for financial sentiment; [[BloombergGPT]] [Wu et al., 2023] trains a domain-specific LLM on
 financial data. Recent work explores LLMs for stock prediction [Lopez-Lira and Tang, 2023, Xie et al.,
 2023] and financial instruction tuning [Zhang et al., 2023, Yang e
 
 ## Links
-- https://alphaxiv.org/abs/2407.21059 (Modular RAG)
-- https://alphaxiv.org/abs/2501.09136 (Agentic RAG)
+- https://alphaxiv.org/abs/2407.21059 ([[Modular RAG]])
+- https://alphaxiv.org/abs/2501.09136 ([[Agentic RAG]])
 - https://alphaxiv.org/abs/2506.05690 (Graph RAG)
-- https://alphaxiv.org/abs/2502.01113 (GFM-RAG)
-- https://alphaxiv.org/abs/2602.03442 (A-RAG)
+- https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
+- https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
 - https://alphaxiv.org/abs/2504.12330 (HM-RAG)
-- https://alphaxiv.org/abs/2503.12759 (RAG-RL)
-- https://alphaxiv.org/abs/2601.02993 (Stable-RAG)
-- https://alphaxiv.org/abs/2505.03275 (RAG-MCP)
-- https://alphaxiv.org/abs/2604.18509 (MASS-RAG)
+- https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
+- https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])
+- https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])
+- https://alphaxiv.org/abs/2604.18509 ([[MASS-RAG]])

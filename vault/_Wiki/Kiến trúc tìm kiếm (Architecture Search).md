@@ -22,6 +22,8 @@ Trong ngữ cảnh của [[Latent Context Language Models (LCLMs)]], một [[Arc
 *   **Khám phá không gian thiết kế:** Cho phép khám phá các kiến trúc mới và không trực quan.
 
 ## Liên quan
+- [[Nghiên cứu Kiến trúc và Tối ưu hóa LCLM]]
+- [[Large Language Model]]
 - [[Semantic Search]]
 - [[LongBench (Benchmark)]]
 - [[Long-Context Language Model Inference]]

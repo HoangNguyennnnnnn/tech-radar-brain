@@ -1,8 +1,10 @@
 ---
-source_count: 2
+source_count: 3
 sources:
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 - '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+- '[[2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc|2026-06-20 GitHub - lucasastorianllmwiki
+  Open Sourc]]'
 status: review
 tags:
 - type/note
@@ -28,6 +30,13 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 - Paper gốc: <https://alphaxiv.org/abs/2501.09136>
 
 ## Liên quan
+- [[RAG Research Links Collection]]
+- [[Retrieval-Augmented Generation]]
+- [[Multimodal RAG]]
+- [[GraphRAG-Bench]]
+- [[Naive RAG]]
+- [[RAG-RL]]
+- [[Advanced RAG]]
 - [[Knowledge Graph]]
 - [[Microsoft GraphRAG]]
 - [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
@@ -41,7 +50,6 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 - [[Retrieval Augmented Generation]]
 - [[Modular RAG]]
 
-## Cập nhật [2026-07-24]
 
 Corrective RAG (CRAG) là một biến thể của [[Retrieval Augmented Generation]] (RAG) tập trung vào việc đánh giá chất lượng của các tài liệu được truy xuất và điều chỉnh chiến lược truy xuất dựa trên đánh giá đó.
 
@@ -65,3 +73,12 @@ Corrective RAG hoạt động theo một quy trình có điều kiện sau khi t
 *   **Tăng cường độ tin cậy:** Đảm bảo rằng LLM luôn có được thông tin tốt nhất có thể.
 
 Corrective RAG là một ví dụ về [[Modular RAG]] với mẫu luồng [[Modular RAG Flow Patterns#Conditional (Có điều kiện)]], nơi luồng thực thi phụ thuộc vào kết quả đánh giá chất lượng.
+
+
+- **Type:** Automation / Process
+- **Summary:** Quy trình tự động hóa hàng đêm giúp tổng hợp các nguồn tài liệu thô thành cơ sở tri thức vĩnh viễn.
+- **Aliases:** Claude Routine, Claude Code Routines, Nightly Routine
+
+
+- Type: RAG Verification Mechanism
+- Aliases: Corrective RAG, CRAG

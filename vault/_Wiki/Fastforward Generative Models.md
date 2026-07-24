@@ -24,3 +24,6 @@ Fastforward Generative Models là một lớp các Diffusion and Flow-based Mode
 - **Shortcut Models & IMM**: Khai thác mối quan hệ giữa các bước thời gian hoặc khớp moment.
 
 Các mô hình này đóng vai trò là một "standalone paradigm" (mô hình độc lập) mạnh mẽ, giảm thiểu sự phụ thuộc vào các bộ giải số học nhiều bước truyền thống.
+
+## Liên quan
+- [[Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác]]

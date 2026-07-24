@@ -28,6 +28,7 @@ Neo4j là một Cơ sở dữ liệu Đồ thị ([[Graph database]]) hàng đ�
 Neo4j là một công cụ mạnh mẽ cho bất kỳ ứng dụng nào cần quản lý và phân tích các mối quan hệ dữ liệu phức tạp.
 
 ## Liên quan
+- [[Neo4j, Inc]]
 - [[Graph database]]
 - [[Traditional Database]]
 - [[Vector Database]]

@@ -106,7 +106,7 @@ giữ atomic để đọc, detail là collector, phần quá cũ trôi sang arch
 
 | Câu hỏi | Câu trả lời ngắn | Hàm chính |
 |---|---|---|
-| 2 tin gần giống? | Khớp cosine → **gộp/cập nhật**, không nhân bản | `_match_existing_topic`, `merge_topics` |
+| 2 tin gần giống? | Khớp [[Cosine similarity|cosine]] → **gộp/cập nhật**, không nhân bản | `_match_existing_topic`, `merge_topics` |
 | Nhiều nhiễu? | **Lọc 3 chốt** (vào/link/ra) → nhiễu không kéo tụt | `_is_relevant`, [[Thuật toán — Cascade Auto-Wikilink & df-filter|df-filter]], `deprioritize_noise` |
 | Tin cũ? | **Decay → rơi bảng → archive**; sai thì supersede | `_build_trending_topics`, `_archive_cold_topics` |
 | Cập nhật hay mới? | Khớp → cập nhật (zero-loss); không → mới | `_integrate_detail`, `resolve_action` |

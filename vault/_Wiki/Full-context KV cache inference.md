@@ -26,6 +26,7 @@ Full-context KV cache inference là một phương pháp triển khai thực t�
 **Liên quan:** [[LLM Wiki Pattern by Andrej Karpathy]], [[Cache-Augmented Generation (CAG)]], [[KV Cache]], [[Retrieval Augmented Generation]], [[Attention Dilution]], [[Information Loss (Compilation)]], [[Compilation Gap]], [[WiCER]], [[Lost in the Middle Problem]], [[Policygenius (Corpus)]], [[RepLiQA]], [[Large Language Model]], [[Prompt engineering]].
 
 ## Liên quan
+- [[Embedding Cache]]
 - [[Nén KV Cache]]
 - [[LLM Wiki App (lucasastorian)]]
 - [[Wiki Compiler]]

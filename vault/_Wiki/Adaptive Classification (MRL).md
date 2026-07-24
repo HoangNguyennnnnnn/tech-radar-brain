@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Adaptive Classification (MRL)
@@ -22,4 +22,5 @@ Trên tập dữ liệu ImageNet-1K, Adaptive Classification (MRL) có thể gi�
 Adaptive Classification (MRL) là một ví dụ điển hình về cách [[Adaptive Deployment (MRL)]] có thể cải thiện hiệu suất của các hệ thống [[Machine Learning]] trong thực tế.
 
 ## Liên quan
+- [[Adaptive Retrieval and Classification]]
 - [[Adaptive Retrieval (MRL)]]

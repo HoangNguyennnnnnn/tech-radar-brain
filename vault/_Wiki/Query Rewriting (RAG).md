@@ -28,6 +28,12 @@ Nếu truy vấn ban đầu là "AI Karpathy", mô hình có thể viết lại 
 Query Rewriting (RAG) là một phần quan trọng trong việc tối ưu hóa [[Retrieval Augmented Generation]] và thường được kết hợp với các kỹ thuật khác như [[Query Expansion (RAG)]] và [[Re-ranking (RAG)]].
 
 ## Liên quan
+- [[Retrieval-Augmented Generation]]
+- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Personalized PageRank (PPR)]]
+- [[Modular RAG]]
+- [[Microsoft GraphRAG]]
+- [[RAG truyền thống]]
 - [[Retrieval Encoders]]
 - [[FLARE]]
 - [[Self-RAG]]

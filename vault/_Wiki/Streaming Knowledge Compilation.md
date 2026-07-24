@@ -20,7 +20,7 @@ updated: '2026-07-24'
 
 # Streaming Knowledge Compilation
 
-**Streaming Knowledge Compilation** là một khung phương pháp luận giải quyết bài toán biên dịch tri thức từ một luồng tài liệu liên tục thay đổi vào các KV cache được điền sẵn (pre-filled KV caches) của LLM nhằm tối ưu hóa hiệu năng suy luận mà không gặp phải độ trễ truy xuất như RAG truyền thống.
+**Streaming Knowledge Compilation** là một khung phương pháp luận giải quyết bài toán biên dịch tri thức từ một luồng tài liệu liên tục thay đổi vào các [[KV Cache]] được điền sẵn (pre-filled KV caches) của LLM nhằm tối ưu hóa hiệu năng suy luận mà không gặp phải độ trễ truy xuất như RAG truyền thống.
 
 Khung làm việc này giải quyết hạn chế của các phương pháp như [[GraphRAG]], RAPTOR, hoặc WiCER truyền thống vốn giả định một corpus tĩnh (static corpus) — một giả định thường thất bại trong các môi trường thông tin biến động liên tục.
 
@@ -40,7 +40,7 @@ Trong đó sai số dự đoán $\epsilon = \mathbb{E}[|\phi_t - \hat{\phi}_t|]$
 ## Các miền thực nghiệm và kết quả benchmark
 
 ### 1. Miền Tài chính (Finance)
-- **Tín hiệu $\phi_t$**: Biến động cổ phiếu bất thường ([[Abnormal Stock Volatility]]) được dự đoán bởi một đầu phân loại đóng băng Llama 3.1 8B.
+- **Tín hiệu $\phi_t$**: Biến động cổ phiếu bất thường ([[Abnormal Stock Volatility]]) được dự đoán bởi một đầu phân loại đóng băng [[Llama 3.1 8B]].
 - **Hiệu năng**: Đạt AUROC = 0.728 trên 76K bài báo (phân tách thời gian nghiêm ngặt). Các bài báo được dự đoán là quan trọng (material) có biến động thực tế phía trước cao hơn 1.49 lần.
 - **Đánh giá QA**: Trên 173 cặp khớp, hối tiếc tích lũy tài chính hội tụ về $-20.0$ ($-0.12$/bước).
 
@@ -53,3 +53,11 @@ Nghiên cứu thiết lập rằng phân tích hối tiếc (regret analysis) �
 
 ## Tài liệu tham khảo
 - *Streaming Knowledge Compilation: Proactive Materiality-Scored Pinning for Time-Evolving LLM Wikis* (arXiv:2606.09877).
+
+## Liên quan
+- [[Online WiCER framework]]
+- [[Knowledge base]]
+- [[Embedding Cache]]
+- [[Full-Context KV cache inference vs RAG Benchmarks]]
+- [[Knowledge Graph]]
+- [[LLM Wiki Pattern by Andrej Karpathy]]

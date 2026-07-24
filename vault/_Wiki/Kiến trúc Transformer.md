@@ -22,6 +22,7 @@ Kiến trúc [[Transformer (deep learning)|Transformer]] là một kiến trúc 
 - **Nghiên cứu và tối ưu hóa:** Các nghiên cứu liên tục tập trung vào tối ưu hóa kiến trúc Transformer, cải thiện hiệu quả tính toán, giảm chi phí và mở rộng khả năng ứng dụng của nó trong nhiều bài toán AI phức tạp.
 
 ## Liên quan
+- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
 - [[Kiến trúc tìm kiếm (Architecture Search)]]
 - [[Sentence-BERT]]
 - [[KV Cache]]

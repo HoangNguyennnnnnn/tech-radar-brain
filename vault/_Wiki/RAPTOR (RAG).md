@@ -25,3 +25,6 @@ RAPTOR (RAG) được liệt kê trong phần "Related Work" (Công việc liên
 *   **Giả định corpus tĩnh:** Các phương pháp như RAPTOR (RAG), [[GraphRAG]] và [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] truyền thống đều giả định một corpus tĩnh. [[Streaming Knowledge Compilation]] và [[Online WiCER]] mở rộng các khái niệm này để giải quyết vấn đề corpus thay đổi liên tục.
 
 RAPTOR (RAG) đại diện cho một hướng nghiên cứu trong việc cấu trúc hóa tri thức để tối ưu hóa việc truy xuất và tạo sinh của [[Large Language Model|LLM]], nhưng nó không trực tiếp giải quyết thách thức của các corpus thông tin động mà [[Streaming Knowledge Compilation]] nhắm đến.
+
+## Liên quan
+- [[Hippocampus (HippoRAG)]]

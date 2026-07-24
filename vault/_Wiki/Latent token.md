@@ -21,6 +21,9 @@ Trong ngữ cảnh của [[Latent Context Language Models (LCLMs)]] và [[Nén s
 Việc sử dụng latent token là chìa khóa để đạt được [[Nén ngữ cảnh end-to-end]] hiệu quả mà vẫn bảo toàn chất lượng mô hình.
 
 ## Liên quan
+- [[LCLM (Latent Context Language Models)]]
+- [[Disposable LoRA module]]
+- [[Latent Context Compilation]]
 - [[Long-Context Language Model Inference]]
 - [[Nén KV Cache]]
 - [[Buffer Tokens]]

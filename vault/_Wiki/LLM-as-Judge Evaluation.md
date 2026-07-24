@@ -28,6 +28,10 @@ Trong nghiên cứu về [[WiCER]], phương pháp LLM-as-Judge Evaluation đư�
 **Liên quan:** [[WiCER]], [[Large Language Model]], [[Fact Pinning]].
 
 ## Liên quan
+- [[Chain-of-Verification (CoVe)]]
+- [[Named entity recognition]]
+- [[LLM-as-a-Judge Framework và Các Benchmark Đánh giá]]
+- [[LM vs LM (Cohen et al.)]]
 - [[RULER (Benchmark)]]
 - [[Llama 3.1 8B]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]

@@ -11,17 +11,13 @@ updated: '2026-07-24'
 
 # Synthetic Data & Fine-tuning (Knowledge Bases)
 
-Nhóm công cụ **[[Synthetic Data]] & Fine-tuning** hỗ trợ quá trình chắt lọc, tổng hợp tri thức từ các [[Knowledge base|cơ sở tri thức]] ([[Knowledge base]]) thành dữ liệu huấn luyện tổng hợp (synthetic datasets) và tinh chỉnh trọng số mô hình ngôn ngữ lớn (fine-tuning).
-
-Các công cụ tiêu biểu bao gồm:
-- **Distilabel**: Framework chuyên dụng cho việc tạo dữ liệu tổng hợp và thu thập phản hồi AI, giúp xây dựng tập huấn luyện từ các nguồn wiki.
-- **Axolotl**: Công cụ tinh chỉnh mô hình gọn nhẹ, hỗ trợ nhiều kiến trúc học tập như LoRA, QLoRA và full fine-tuning.
-- **Unsloth**: Công cụ tăng tốc tinh chỉnh LLM (tốc độ cao hơn gấp đôi, giảm 60% bộ nhớ), hỗ trợ các dòng mô hình Llama, Mistral...
-- **LitGPT**: Triển khai mã nguồn mở dễ tùy biến cho việc huấn luyện trước (pretraining), tinh chỉnh và [[LLM Serving|triển khai LLM]].
-- **MLX**: Framework mảng của Apple dành cho học máy trên chip Apple Silicon, hỗ trợ tinh chỉnh cục bộ hiệu quả.
-- **Argilla**: Nền tảng cộng tác giúp kỹ sư AI và chuyên gia miền xây dựng các tập dữ liệu chất lượng cao.
+- **Type**: Technical Process
+- **Summary**: Các công cụ hỗ trợ tạo dữ liệu huấn luyện và tinh chỉnh mô hình ngôn ngữ cho các kho tri thức chuyên biệt.
+- **Aliases**: LLM Fine-tuning tools, Synthetic Data Generation.
 
 ## Liên quan
-- [[Structured Knowledge Compilation]]
-- [[Awesome LLM Knowledge Bases]]
-- [[Synthetic Data]]
+- [[Knowledge Graph]]
+- [[Knowledge Base và Hệ Chuyên gia]]
+- [[Knowledge Integration (AI)]]
+- [[Công cụ và Thực thi LLM Wiki]]
+- [[LLM Agents & Frameworks]]

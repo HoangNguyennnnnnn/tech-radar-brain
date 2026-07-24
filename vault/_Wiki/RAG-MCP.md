@@ -34,6 +34,7 @@ RAG-MCP tìm cách giải quyết vấn đề này bằng cách:
 RAG-MCP là một hướng nghiên cứu quan trọng để làm cho các hệ thống [[Agentic RAG]] và các hệ thống RAG tích hợp công cụ trở nên thực tế và có khả năng mở rộng hơn trong các ứng dụng phức tạp.
 
 ## Liên quan
+- [[geetansharora (Team RAG & MCP)]]
 - [[GraphRAG]]
 - [[Modular RAG]]
 - [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]

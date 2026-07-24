@@ -1,12 +1,14 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
+- '[[2026-06-23_Sakana_Fugu_Guide_2026_Pricing_API_Bench|2026-06-23 Sakana Fugu Guide
+  2026 Pricing API Bench]]'
 status: review
 tags:
 - type/note
 type: note
-updated: '2026-06-22'
+updated: '2026-07-24'
 ---
 
 # Symbolic AI
@@ -50,4 +52,13 @@ Ngày nay, Symbolic AI đang chứng kiến sự hồi sinh thông qua **Neuro-S
 - [12] [SmythOS](https://smythos.com/)
 
 ## Liên quan
+- [[Enterprise AI]]
+- [[An toàn AI]]
+- [[Multimodal AI]]
+- [[Symbolic Artificial Intelligence]]
 - [[Network-free AI]]
+
+
+* **Type**: Research Organization / AI Lab
+* **Summary**: Phòng thí nghiệm nghiên cứu trí tuệ nhân tạo có trụ sở tại Tokyo, nổi tiếng với các công trình về hợp nhất mô hình (model merging) và điều phối học tập như Trinity và Conductor.
+* **Aliases**: Sakana

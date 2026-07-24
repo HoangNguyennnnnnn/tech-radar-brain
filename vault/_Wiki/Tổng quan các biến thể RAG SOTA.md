@@ -37,6 +37,8 @@ Các hướng nghiên cứu tiếp theo tập trung vào việc khắc phục c�
 *   [[MASS-RAG]]: Tổng hợp đa tác nhân để xử lý ngữ cảnh nhiễu.
 
 ## Liên quan
+- [[Retrieval-Augmented Generation]]
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[HyDE (RAG)]]
 - [[Agentic RAG Taxonomy]]
 - [[Bản đồ — Các biến thể RAG SOTA]]

@@ -9,7 +9,7 @@ tags:
 - type/concept
 - auto-concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Học tăng cường
@@ -20,3 +20,6 @@ Học tăng cường (Reinforcement Learning - RL) là một nhánh của học 
 *   Thường được ứng dụng trong các bài toán yêu cầu lập kế hoạch tuần tự và ra quyết định trong môi trường động, như robot học, trò chơi, hệ thống khuyến nghị và tối ưu hóa quy trình.
 *   Khác với học có giám sát và học không giám sát, RL tập trung vào việc học các chính sách hành động tối ưu trong một chuỗi các trạng thái.
 *   Các nghiên cứu về Học máy và Học tăng cường trong Bài toán Tối ưu cho thấy tiềm năng của RL trong việc giải quyết các vấn đề phức tạp trong nhiều lĩnh vực kỹ thuật và khoa học.
+
+## Liên quan
+- [[Expert Systems]]

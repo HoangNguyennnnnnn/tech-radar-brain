@@ -3,9 +3,11 @@ aliases:
 - DeFi
 - decentralized finance
 - tài chính phi tập trung
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox\2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien.md
+- '[[2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien|2026-05-29 Lo trinh hoc
+  tap Crypto Blockchain toan dien]]'
 status: draft
 tags:
 - type/note
@@ -37,3 +39,17 @@ updated: '2026-07-24'
 - [[Blockchain]]
 - [[Cryptocurrency]]
 - Smart Contract
+
+
+type: Concept
+summary: Tài chính phi tập trung dựa trên blockchain.
+
+DeFi (Tài chính phi tập trung) là một hệ sinh thái các ứng dụng tài chính được xây dựng trên [[Blockchain]], loại bỏ sự phụ thuộc vào các trung gian tài chính truyền thống. Các thành phần chính của DeFi bao gồm:
+* **Sàn giao dịch phi tập trung (DEX):** Cho phép giao dịch tài sản tiền mã hóa trực tiếp giữa người dùng. Uniswap là một ví dụ nổi bật.
+* **Cho vay (Lending):** Cho phép người dùng cho vay hoặc vay tài sản tiền mã hóa. Aave là một nền tảng Lending phổ biến.
+* **Stablecoin:** Các loại tiền mã hóa có giá trị ổn định, thường neo theo tiền pháp định. USDT, USDC, và DAI là các ví dụ về Stablecoin.
+
+DeFi mang lại tiềm năng về sự minh bạch, khả năng tiếp cận và hiệu quả cao hơn trong các dịch vụ tài chính.
+
+## Liên quan
+- [[NFT]]

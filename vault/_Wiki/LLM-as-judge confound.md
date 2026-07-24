@@ -32,6 +32,8 @@ Khi một [[Large Language Model|LLM]] được sử dụng làm trọng tài đ
 Việc nhận diện và giải quyết LLM-as-judge confound là rất quan trọng để đảm bảo tính hợp lệ của các phương pháp đánh giá trong nghiên cứu [[Large Language Model|LLM]] và các hệ thống tri thức.
 
 ## Liên quan
+- [[LLM-as-Judge Evaluation and Kripke Structure M]]
+- [[LLM-as-a-Judge Framework và Các Benchmark Đánh giá]]
 - [[Catastrophic Forgetting]]
 - [[Generation-time correction (LLM)]]
 - [[Hallucination (LLM)]]

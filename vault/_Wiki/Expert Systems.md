@@ -1,9 +1,10 @@
 ---
-source_count: 2
+source_count: 3
 sources:
 - 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
 - '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
   Breaking Away fr]]'
+- '[[Knowledge_base|Knowledge base]]'
 status: review
 tags:
 - type/note
@@ -52,12 +53,17 @@ Hệ chuyên gia được dùng phổ biến trong:
 - [20] [Analytics Vidhya](https://www.analyticsvidhya.com/)
 
 ## Liên quan
+- [[Symbolic Artificial Intelligence]]
+- [[Học tăng cường]]
+- [[Công nghệ Tạo sinh]]
+- [[Multimodal AI]]
+- [[An toàn AI]]
+- [[Thị giác Máy tính]]
 - [[AI Agent]]
 - [[Enterprise AI]]
 - [[Machine Learning]]
 - [[Probabilistic Models]]
 
-## Cập nhật [2026-07-24]
 
 Expert Systems (Hệ chuyên gia) là các chương trình máy tính thuộc lĩnh vực [[Non-neural network artificial intelligence]] được thiết kế để mô phỏng khả năng ra quyết định và giải quyết vấn đề của một chuyên gia con người trong một lĩnh vực chuyên biệt.
 
@@ -68,3 +74,11 @@ Expert Systems (Hệ chuyên gia) là các chương trình máy tính thuộc l�
 
 == Ứng dụng ==
 Expert Systems được ứng dụng rộng rãi trong các lĩnh vực đòi hỏi độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] và chuyên môn sâu như y tế, tài chính, và kỹ thuật.
+
+
+- **Type**: Historical AI / System Architecture
+- **Summary**: Hệ chuyên gia là các hệ thống dựa trên tri thức tiên phong sử dụng thuật ngữ cơ sở tri thức trong lĩnh vực trí tuệ nhân tạo biểu tượng.
+
+
+type: concept
+summary: Expert systems represent the earliest form of knowledge-based systems designed to emulate human expertise.

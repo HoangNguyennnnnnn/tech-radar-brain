@@ -24,6 +24,7 @@ LLMLingua hoạt động bằng cách sử dụng các bộ điều khiển ngâ
 Trong khi LLMLingua là một phương pháp nén chung, [[Latent Context Compilation]] cung cấp một giải pháp biên dịch ngữ cảnh cụ thể cho từng trường hợp (instance-specific compilation) thông qua [[Buffer Tokens]] và [[Self-aligned optimization strategy]], giúp khắc phục [[Generalization Gap]] và bảo toàn tốt hơn các chi tiết tinh tế của ngữ cảnh.
 
 ## Liên quan
+- [[Sakana Fugu]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Named entity recognition]]
 - [[Retrieval Augmented Generation]]

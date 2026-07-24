@@ -21,5 +21,9 @@ Enterprise AI (AI doanh nghiệp) đề cập đến việc triển khai và ứ
 *   Thị trường đang chứng kiến một "cuộc chiến" giữa các nhà cung cấp để tích hợp và cung cấp các dịch vụ Enterprise AI toàn diện, nhấn mạnh tầm quan trọng của các giải pháp tùy chỉnh và hiệu quả.
 
 ## Liên quan
+- [[Neo4j, Inc]]
+- [[Named entity recognition]]
+- [[Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases]]
+- [[Symbolic AI]]
 - [[Genetic and Evolutionary Algorithms]]
 - [[Expert Systems]]

@@ -72,6 +72,8 @@ Gửi lên LLM mỗi lượt = **[tóm tắt tầng 2] + [verbatim tầng 1] + [
 - **Streaming token:** hiện câu trả lời dần → cảm giác tức thì (cần đổi giao thức bridge sang chunk).
 
 ## Liên quan
+- [[A-MEM (Agentic Memory)]]
+- [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[Mem0]]
 - [[Agentic RAG]]
 - [[KV Cache Sharing and Disaggregation]]

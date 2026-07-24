@@ -24,6 +24,8 @@ Non-neural network artificial intelligence đề cập đến các phương phá
 Các phương pháp không dùng mạng nơ-ron cung cấp sự linh hoạt cao hơn khi xử lý các thách thức nằm ngoài dữ liệu huấn luyện thông thường, giảm độ ngẫu nhiên, cải thiện tỷ lệ tín hiệu trên nhiễu (signal-to-noise ratio), và cho phép sử dụng [[Synthetic Data]] để huấn luyện mô hình mà không cần thu thập lượng lớn dữ liệu thực tế.
 
 ## Liên quan
+- [[Probabilistic Models (Non-neural)]]
+- [[Large Language Model]]
 - [[Transformer (deep learning)]]
 - [[AI without networks]]
 - [[Applications of Network-free AI]]

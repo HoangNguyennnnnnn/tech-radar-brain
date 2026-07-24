@@ -11,12 +11,12 @@ updated: '2026-07-24'
 
 # Qwen3-4B-Instruct-2507
 
-Qwen3-4B-Instruct-2507 là một mô hình ngôn ngữ lớn (LLM) với 4 tỷ tham số, được thiết kế cho các tác vụ hướng dẫn (instruct-tuned).
-
-**Sử dụng trong LCLM:**
-Trong nghiên cứu về [[Latent Context Language Models (LCLMs)]], Qwen3-4B-Instruct-2507 đã được sử dụng làm mô hình bộ giải mã (decoder) cơ sở. Các thí nghiệm đã chứng minh rằng LCLMs có thể nén ngữ cảnh hiệu quả trong khi vẫn duy trì độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] khi sử dụng bộ giải mã này, đặc biệt trên các benchmark như [[RULER (Benchmark)]] và [[LongBench (Benchmark)]].
+- Type: Mô hình Cơ sở & Giải mã (Base Decoder Model)
+- Summary: Qwen3-4B-Instruct-2507 đóng vai trò là mô hình giải mã nền tảng (base decoder model) cho các thử nghiệm nén ngữ cảnh và đánh giá hiệu năng hệ thống [[LCLM (Latent Context Language Models)]].
+- Aliases: Qwen3-4B-Instruct-2507, Qwen 4B Instruct
 
 ## Liên quan
-- [[Llama 3.1 8B]]
-- [[Large Language Model]]
-- [[Long-Context Language Model Inference]]
+- [[Experimental Results and Scoring Performance of Context Compression]]
+- [[Nén mô hình ngôn ngữ lớn]]
+- [[Latent Context Language Models (LCLMs)]]
+- [[Encoder-decoder compressor]]

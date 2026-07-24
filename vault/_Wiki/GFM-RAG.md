@@ -20,7 +20,7 @@ updated: '2026-07-24'
 
 # GFM-RAG
 
-**GFM-RAG** (Graph Foundation Model for Graph Retrieval) là một hướng nghiên cứu trong lĩnh vực GraphRAG, tập trung vào việc phát triển các mô hình nền tảng (Foundation Models) có khả năng tổng quát hóa (generalize) việc truy xuất thông tin từ [[Knowledge Graph]] qua nhiều miền (domains) khác nhau mà không cần huấn luyện lại từ đầu.
+**GFM-RAG** (Graph Foundation Model for Graph Retrieval) là một hướng nghiên cứu trong lĩnh vực [[GraphRAG]], tập trung vào việc phát triển các mô hình nền tảng (Foundation Models) có khả năng tổng quát hóa (generalize) việc truy xuất thông tin từ [[Knowledge Graph]] qua nhiều miền (domains) khác nhau mà không cần huấn luyện lại từ đầu.
 
 ## Mục đích
 - **Tổng quát hóa truy xuất đồ thị:** Khắc phục hạn chế của các phương pháp GraphRAG truyền thống thường yêu cầu huấn luyện hoặc tinh chỉnh (fine-tune) riêng cho từng miền dữ liệu cụ thể.
@@ -38,3 +38,14 @@ GFM-RAG hứa hẹn sẽ làm cho công nghệ GraphRAG trở nên dễ tiếp c
 
 ## Nguồn tài liệu
 - Paper gốc (arXiv 2502.01113): <https://alphaxiv.org/abs/2502.01113>
+
+## Liên quan
+- [[Ontology (information science)]]
+- [[RAG-RL]]
+- [[Hybrid Retrieval (GraphRAG)]]
+- [[GraphRAG-Bench]]
+- [[Microsoft GraphRAG]]
+
+
+- Type: Graph Foundation Model / RAG
+- Aliases: GFM-RAG

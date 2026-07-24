@@ -26,5 +26,7 @@ MCP secondbrain là hệ thống [[Personal Knowledge Management|quản lý tri 
 - Công cụ phụ: `capture_from_url` (đọc và lưu bài viết từ link web), `wiki_lint` (kiểm tra lỗi định dạng và link).
 
 ## Liên quan
+- [[Zettelkasten]]
+- [[samflipppy (.brain folder)]]
 - [[Obsidian (software)]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]

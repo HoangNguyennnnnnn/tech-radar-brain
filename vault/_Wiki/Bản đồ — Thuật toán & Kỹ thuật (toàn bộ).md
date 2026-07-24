@@ -114,7 +114,7 @@ updated: 2026-07-22
 
 | Thuật toán | Bản chất | File/hàm | Cách dùng |
 |---|---|---|---|
-| **A1 vs A2** | naive RAG (chunk raw + embed) vs compiled-wiki (hybrid + sources) → recall@k. Kiểm chứng: A2 95.7% vs A1 34.8% | `eval qa` | `sb eval qa --full` |
+| **A1 vs A2** | [[Naive RAG]] (chunk raw + embed) vs compiled-wiki (hybrid + sources) → recall@k. Kiểm chứng: A2 95.7% vs A1 34.8% | `eval qa` | `sb eval qa --full` |
 | **H3 noise stress** | Nhồi bản-trùng deterministic → A1 tụt −20pp, A2 phẳng (chứng minh 余分な情報) | `make_noise` | `sb eval qa --full` |
 | **Public bench** | HotpotQA (đa-hop EN) + XQuAD-vi + JSQuAD-ja, ablation 5 arm fusion | `bench_public` | `sb eval bench --n 200` |
 | **Bandit vs FIFO** | recall@budget của gold PAGE + độ trùng trang đọc | `eval multihop` | `sb eval multihop` |

@@ -16,6 +16,8 @@ NetworkX là một thư viện Python mạnh mẽ được sử dụng để t�
 Trong kiến trúc [[GraphRAG]], NetworkX có thể được sử dụng trong bước "Xây dựng [[Knowledge Graph|Đồ thị tri thức]] (Knowledge Graphs)" để biểu diễn và lưu trữ cấu trúc đồ thị. Mặc dù các Cơ sở dữ liệu Đồ thị chuyên dụng như [[Neo4j]] hoặc [[FalkorDB]] thường được dùng cho các ứng dụng quy mô lớn, NetworkX là một lựa chọn linh hoạt cho việc phát triển và thử nghiệm các mô hình đồ thị.
 
 ## Liên quan
+- [[Graph database]]
+- [[Neo4j, Inc]]
 - [[Community structure]]
 - [[Microsoft GraphRAG]]
 - [[Knowledge base]]

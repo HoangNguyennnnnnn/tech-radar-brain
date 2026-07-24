@@ -32,6 +32,8 @@ Amortized Compression, còn được gọi là General Context Compression, là 
 [[Latent Context Compilation]] khắc phục [[Generalization Gap]] của Amortized Compression bằng cách sử dụng một phương pháp biên dịch ngữ cảnh cụ thể cho từng trường hợp (instance-specific compilation) và một [[Self-aligned optimization strategy]] không yêu cầu dữ liệu tổng hợp.
 
 ## Liên quan
+- [[Các phương pháp Nén Ngữ cảnh và So sánh SOTA]]
+- [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[Attention Dilution]]
 - [[Long-Context Language Model Inference]]
 - [[Chunk Compression (RAG)]]
@@ -51,7 +53,7 @@ Amortized Compression, còn được gọi là General Context Compression, là 
 
 ## Cập nhật [2026-07-24]
 
-AutoGPT Classic đại diện cho phiên bản gốc, dạng stand-alone của dự án [[AutoGPT]], tập trung vào việc cung cấp một [[AI Agent]] tự trị có khả năng thực hiện các chuỗi nhiệm vụ phức tạp dựa trên các mô hình ngôn ngữ lớn như [[Large Language Model]].
+[[AutoGPT]] Classic đại diện cho phiên bản gốc, dạng stand-alone của dự án [[AutoGPT]], tập trung vào việc cung cấp một [[AI Agent]] tự trị có khả năng thực hiện các chuỗi nhiệm vụ phức tạp dựa trên các mô hình ngôn ngữ lớn như [[Large Language Model]].
 
 ### Các Thành phần Cốt lõi
 - **Giao diện dòng lệnh (CLI)**: Cung cấp các lệnh quản lý trực tiếp tại thư mục gốc (`./run`), bao gồm các nhóm lệnh `agent` (tạo, khởi động, dừng agent), `benchmark` (chạy các bài kiểm tra từ agbenchmark), và `setup` (cài đặt tự động các phụ thuộc hệ thống).

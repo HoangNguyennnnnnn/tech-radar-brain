@@ -29,6 +29,13 @@ Encoder-decoder compressor là một kiến trúc mô hình được sử dụng
 Các phương pháp encoder-decoder compressor trước đây thường gặp phải vấn đề làm giảm chất lượng mô hình đáng kể hoặc yêu cầu huấn luyện chuyên biệt theo miền. [[Latent Context Language Models (LCLMs)]] đã được phát triển để khắc phục những hạn thức này, thu hẹp khoảng cách về độ chính xác-hiệu quả.
 
 ## Liên quan
+- [[Kiến trúc Transformer và Biểu diễn Token]]
+- [[Matryoshka Representation Learning (MRL)]]
+- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
+- [[LCLM (Latent Context Language Models)]]
+- [[Latent Context Compilation]]
+- [[Tài liệu Tham khảo và Hệ sinh thái SOTA liên quan]]
+- [[Qwen3-4B-Instruct-2507]]
 - [[Transformer (deep learning)]]
 - [[KV Cache]]
 - [[KVzip]]

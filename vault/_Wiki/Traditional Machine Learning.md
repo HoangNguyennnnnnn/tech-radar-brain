@@ -53,4 +53,5 @@ Kết hợp nhiều mô hình "yếu" lại với nhau để tạo ra một mô 
 - [12] [Analytics Vidhya](https://www.analyticsvidhya.com/)
 
 ## Liên quan
+- [[Transformer (deep learning)]]
 - [[Traditional Database]]

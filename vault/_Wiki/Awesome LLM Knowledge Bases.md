@@ -1,7 +1,8 @@
 ---
-source_count: 1
+source_count: 2
 sources:
 - 00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md
+- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
 status: review
 tags:
 - type/note
@@ -37,7 +38,7 @@ Nơi con người tương tác với wiki:
 
 ### 4. LLM Agents & Frameworks (Đại diện AI)
 Các công cụ CLI/Agent thực hiện việc thao tác với wiki:
-- Claude Code, Cursor, Aider, OpenAI Codex CLI.
+- [[Claude Code]], Cursor, Aider, OpenAI Codex CLI.
 - Các framework orchestrator: CrewAI, AutoGen, Pydantic AI.
 
 ### 5. RAG & Search (Truy xuất)
@@ -50,6 +51,14 @@ Nếu wiki quá lớn, các công cụ [[Retrieval Augmented Generation|RAG]] h�
 Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghép (building blocks) phù hợp khi bạn muốn tự xây dựng một hệ thống LLM Wiki cho riêng mình, thay vì dùng một giải pháp đóng gói sẵn.
 
 ## Liên quan
+- [[Hướng dẫn xây dựng LLM Wiki theo Andrej Karpathy]]
+- [[SingggggYee-awesome-llm-knowledge-bases]]
+- [[Understand-Anything]]
+- [[Nightly Dreaming (LLM Wiki)]]
+- [[Learning Layers (LLM Wiki)]]
+- [[Kiến trúc ba lớp LLM Wiki]]
+- [[LLM Wiki App (lucasastorian)]]
+- [[atomicstrata-llm-wiki-compiler]]
 - [[Personal Knowledge Management]]
 - [[AI Hermes (Nous Research)]]
 - [[Wiki Log]]
@@ -64,3 +73,8 @@ Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghé
 - [[LlamaIndex]]
 - [[Structured Knowledge Compilation]]
 - [[Knowledge Graph]]
+
+
+- **Type**: Repository / Resource List
+- **Summary**: Danh sách tổng hợp các công cụ và tài nguyên để xây dựng kho tri thức cá nhân (PKM) được hỗ trợ bởi LLM.
+- **Aliases**: awesome-llm-knowledge-bases, SingggggYee repo.

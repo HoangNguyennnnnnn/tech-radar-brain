@@ -36,6 +36,9 @@ updated: '2026-07-24'
 Ngoài ra, [[Agentic RAG]] còn được đặc trưng bởi bốn design patterns (mẫu thiết kế) chính: Reflection, Planning, Tool Use, và Multi-Agent Collaboration.
 
 ## Liên quan
+- [[HyDE (RAG)]]
+- [[Naive RAG]]
+- [[Các thế hệ phát triển RAG (SOTA)]]
 - [[AutoGPT]]
 - [[A-MEM (Agentic Memory)]]
 - [[Self-RAG]]

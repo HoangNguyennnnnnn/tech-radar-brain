@@ -34,6 +34,8 @@ Các phương pháp self-verification thường bao gồm việc:
 Self-verification thường được coi là một phần của nhóm các phương pháp [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]], vì nó diễn ra sau khi mô hình đã bắt đầu tạo ra đầu ra. Nó cũng có mối liên hệ chặt chẽ với [[Chain-of-Thought]] vì cả hai đều liên quan đến việc tạo ra các bước suy luận trung gian.
 
 ## Liên quan
+- [[LLM-as-Judge Evaluation and Kripke Structure M]]
+- [[LM vs LM (Cohen et al.)]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Self-RAG]]
 - [[Reflection Tokens (Self-RAG)]]

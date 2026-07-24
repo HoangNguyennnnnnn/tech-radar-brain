@@ -18,6 +18,8 @@ Attention Matching (KV Cache Compression) là một phương pháp được đ�
 *   [[LCLM (Latent Context Language Models)]]
 
 ## Liên quan
+- [[Kỹ thuật Nén KV Cache và Ngữ cảnh]]
+- [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[SnapKV]]
 - [[KV Cache]]
 - [[KV Cache Sharing and Disaggregation]]

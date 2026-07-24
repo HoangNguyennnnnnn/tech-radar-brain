@@ -50,7 +50,7 @@ Nhiều embedder đòi thêm tiền tố khác nhau cho câu-hỏi vs tài-liệ
 
 ## 4. Matryoshka — cắt vector ngắn gần như không mất chất
 
-**Matryoshka Representation Learning:** huấn luyện sao cho **256 chiều ĐẦU** của vector 768 đã mang gần đủ thông
+**[[Matryoshka Representation Learning]]:** huấn luyện sao cho **256 chiều ĐẦU** của vector 768 đã mang gần đủ thông
 tin (như búp bê Nga lồng nhau). → có thể **cắt 768 → 256** để lưu/so nhanh **3×** mà chất lượng gần như không giảm.
 
 ## 5. Cache — hai tầng, và vì sao GHIM vào repo

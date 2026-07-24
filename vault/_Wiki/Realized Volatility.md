@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Realized Volatility
@@ -32,5 +32,6 @@ Realized Volatility là một thước đo biến động "model-free" (không p
 Việc sử dụng Realized Volatility làm nền tảng cho [[Abnormal Stock Volatility]] đảm bảo rằng [[Materiality Signal (ϕt)]] trong miền tài chính được dựa trên một thước đo biến động vững chắc và được chấp nhận rộng rãi, kết nối văn học ước tính tần số cao với ứng dụng quản lý tri thức.
 
 ## Liên quan
+- [[Materiality Signal and Volatility Metrics]]
 - [[Regret Analysis (Online WiCER)]]
 - [[Abnormal Edit Ratio (AER)]]

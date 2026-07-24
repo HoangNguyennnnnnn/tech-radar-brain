@@ -31,6 +31,10 @@ Các phương pháp này thường sử dụng kiến trúc [[encoder-decoder co
 [[Latent Context Language Models (LCLMs)]] là một ví dụ tiên phong trong việc khắc phục những hạn chế này, cung cấp một bộ nén tổng quát, không phụ thuộc tác vụ, có khả năng bảo toàn hiệu suất của mô hình cơ sở.
 
 ## Liên quan
+- [[Latent Context Compilation]]
+- [[LCLM (Latent Context Language Models)]]
+- [[Buffer Tokens]]
+- [[Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM]]
 - [[Self-aligned optimization strategy]]
 - [[Agentic System with Latent Context]]
 - [[Encoder-decoder compressor]]

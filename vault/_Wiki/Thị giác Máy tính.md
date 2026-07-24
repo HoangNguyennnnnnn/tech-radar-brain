@@ -9,7 +9,7 @@ tags:
 - type/concept
 - auto-concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Thị giác Máy tính
@@ -21,3 +21,7 @@ Thị giác Máy tính (Computer Vision) là một lĩnh vực của trí tuệ 
 - **Tiến bộ nhờ học sâu:** Sự phát triển của học sâu, đặc biệt là mạng nơ-ron tích chập (CNN) và gần đây là [[Kiến trúc Transformer|kiến trúc Transformer]], đã cách mạng hóa khả năng của Thị giác Máy tính.
 - **Liên kết với [[Multimodal AI|AI đa phương tiện]]:** Thị giác Máy tính thường được kết hợp với xử lý ngôn ngữ tự nhiên để tạo ra các mô hình đa phương tiện ([[Multimodal AI]]) có khả năng hiểu và tương tác với cả hình ảnh và văn bản.
 - **Nghiên cứu liên tục:** Các nghiên cứu mới liên tục xuất hiện, tập trung vào cải thiện độ chính xác, hiệu quả và khả năng ứng dụng của các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] Thị giác Máy tính trong các môi trường phức tạp.
+
+## Liên quan
+- [[Named entity recognition]]
+- [[Expert Systems]]

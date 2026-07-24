@@ -25,6 +25,8 @@ Huấn luyện tiền liên tục (Continual Pre-training) giúp các [[LCLM (La
 *   [[Large Language Model]]
 
 ## Liên quan
+- [[LCLM Architecture Search and Training Datasets]]
+- [[Huấn luyện và Quy trình Đào tạo LCLM]]
 - [[Architecture Search (LCLM)]]
 - [[Nén mô hình ngôn ngữ lớn]]
 - [[Pooling method (LCLM)]]

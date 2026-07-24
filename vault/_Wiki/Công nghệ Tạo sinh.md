@@ -23,4 +23,6 @@ Công nghệ Tạo sinh (Generative AI) là một nhánh của trí tuệ nhân 
 - **Tác động kinh tế:** Generative AI có tiềm năng cách mạng hóa nhiều ngành công nghiệp, từ giải trí, quảng cáo đến y tế và giáo dục, bằng cách tự động hóa và tăng cường quy trình sáng tạo.
 
 ## Liên quan
+- [[Expert Systems]]
+- [[Transformer (deep learning)]]
 - [[Genetic and Evolutionary Algorithms]]

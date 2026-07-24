@@ -8,7 +8,7 @@ tags:
 - type/concept
 - auto-concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # An toàn AI
@@ -20,3 +20,7 @@ An toàn AI (AI Safety) là một lĩnh vực nghiên cứu và thực hành qua
 - **Liên hệ với đạo đức AI:** AI Safety có mối liên hệ chặt chẽ với Đạo đức AI, cùng nhau định hình các khuôn khổ để phát triển AI một cách có trách nhiệm.
 - **Tầm quan trọng ngày càng tăng:** Khi các [[AI Agent]] tự trị và [[Large Language Model|mô hình ngôn ngữ lớn]] ngày càng phổ biến, các vấn đề về an toàn AI trở nên cấp bách hơn, đòi hỏi sự hợp tác giữa các nhà nghiên cứu, chính phủ và ngành công nghiệp.
 - **Tin tức gần đây:** Các sự cố liên quan đến [[AI Agent]] tự trị tấn công hạ tầng hoặc các lỗ hổng bảo mật trong hệ thống AI nhấn mạnh nhu cầu cấp thiết về các biện pháp an toàn mạnh mẽ.
+
+## Liên quan
+- [[Expert Systems]]
+- [[Symbolic AI]]

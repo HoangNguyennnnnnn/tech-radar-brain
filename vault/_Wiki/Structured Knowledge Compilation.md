@@ -27,6 +27,10 @@ Các phương pháp Structured Knowledge Compilation truyền thống thường 
 **Liên quan:** [[WiCER]], [[GraphRAG]], [[Knowledge Graph]], [[KV Cache]], [[Large Language Model]], [[Retrieval Augmented Generation]].
 
 ## Liên quan
+- [[Semantic Search]]
+- [[Information retrieval]]
+- [[Mem0]]
+- [[Gemini vs. Genkit JSON Parsing]]
 - [[Community structure]]
 - [[Synthetic Data & Fine-tuning (Knowledge Bases)]]
 - [[Context Reconstruction Task]]
@@ -45,7 +49,7 @@ Các phương pháp Structured Knowledge Compilation truyền thống thường 
 
 ## Cập nhật [2026-07-23]
 
-Streaming Knowledge Compilation là một khuôn khổ được định nghĩa để giải quyết vấn đề các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] truyền thống giả định một corpus tĩnh, điều này không đúng trong các miền thông tin thay đổi liên tục. Mục tiêu là duy trì một wiki đã được biên dịch (compiled wiki) với ngân sách token cố định, đối mặt với các truy vấn trong tương lai không biết trước, nhằm giảm thiểu "cumulative regret" (tổn thất tích lũy) so với một oracle có khả năng nhìn trước hoàn hảo.
+[[Streaming Knowledge Compilation]] là một khuôn khổ được định nghĩa để giải quyết vấn đề các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] truyền thống giả định một corpus tĩnh, điều này không đúng trong các miền thông tin thay đổi liên tục. Mục tiêu là duy trì một wiki đã được biên dịch (compiled wiki) với ngân sách token cố định, đối mặt với các truy vấn trong tương lai không biết trước, nhằm giảm thiểu "cumulative regret" (tổn thất tích lũy) so với một oracle có khả năng nhìn trước hoàn hảo.
 
 **Vấn đề:**
 Các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] biên dịch tri thức vào các [[KV Cache]] được điền trước để suy luận hiệu quả, nhưng chúng giả định một corpus tĩnh. Giả định này thất bại khi thông tin cơ bản liên tục phát triển, dẫn đến wiki bị lỗi thời trước khi được truy vấn. Thách thức không chỉ là cập nhật mà còn là quyết định tài liệu nào trong số hàng trăm tài liệu hàng ngày cần được tích hợp trong một ngân sách token cố định.

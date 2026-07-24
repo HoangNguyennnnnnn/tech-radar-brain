@@ -34,6 +34,7 @@ Các phương pháp giảm thiểu hallucination có thể được chia thành 
 [[Chain-of-Verification (CoVe)]] là một ví dụ điển hình của phương pháp [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]] nhằm giải quyết vấn đề hallucination bằng cách khuyến khích mô hình tự kiểm tra và điều chỉnh.
 
 ## Liên quan
+- [[Tài liệu tham khảo và Nghiên cứu Liên quan đến LLM Hallucination]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[LLM-as-judge confound]]
 - [[Lost in the Middle Problem]]

@@ -21,6 +21,14 @@ Sự kết hợp này cho phép [[GraphRAG]] giải quyết các câu hỏi ph�
 Đây là một trong bốn bước chính trong kiến trúc hoạt động của [[GraphRAG]].
 
 ## Liên quan
+- [[Hippocampus (HippoRAG)]]
+- [[Knowledge base]]
+- [[Named entity recognition]]
+- [[Information retrieval]]
+- [[Graph database]]
+- [[Multimodal RAG]]
+- [[GFM-RAG]]
+- [[Community structure]]
 - [[Retrieval Encoders]]
 - [[Multi-modal Search]]
 - [[Modular RAG]]

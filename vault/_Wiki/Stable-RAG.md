@@ -31,6 +31,8 @@ Stable-RAG phát triển các kỹ thuật nhằm:
 *   **Tăng cường tính nhất quán**: Huấn luyện LLM để nhận diện và ưu tiên các thông tin đồng nhất giữa các tài liệu, giảm thiểu tác động của các thông tin mâu thuẫn hoặc nhiễu.
 
 ## Liên quan
+- [[Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM]]
+- [[HyDE (RAG)]]
 - [[Retrieval Augmented Generation]]
 - [[Large Language Model]]
 - [[Hallucination (LLM)]]

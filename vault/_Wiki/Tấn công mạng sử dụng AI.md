@@ -8,7 +8,7 @@ tags:
 - type/concept
 - auto-concept
 type: concept
-updated: '2026-07-23'
+updated: '2026-07-24'
 ---
 
 # Tấn công mạng sử dụng AI
@@ -19,3 +19,6 @@ Tấn công mạng sử dụng AI (AI-powered Cyberattacks) là các cuộc tấ
 *   Các cuộc tấn công này có thể trở nên khó phát hiện và chống lại hơn do khả năng thích ứng, học hỏi và tự động mở rộng quy mô của AI.
 *   Sự phát triển của AI cũng đặt ra thách thức cho an ninh mạng, khi các công cụ AI có thể bị lạm dụng để tạo ra các mối đe dọa mới.
 *   Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI là một chủ đề radar nóng, cho thấy mức độ nghiêm trọng và sự cần thiết phải phát triển các biện pháp phòng thủ AI tương ứng.
+
+## Liên quan
+- [[Non-neural network AI]]

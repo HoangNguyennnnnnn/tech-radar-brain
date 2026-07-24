@@ -12,8 +12,21 @@ updated: '2026-07-24'
 
 # Zettelkasten
 
-Zettelkasten, hay còn gọi là "card file", là một hệ thống quản lý thông tin bao gồm các mục thông tin nhỏ được lưu trữ trên các "Zetteln" (các phiếu hoặc thẻ giấy). Các Zetteln này có thể được liên kết với nhau thông qua các tiêu đề chủ đề (subject headings), số hiệu (numbers) hoặc thẻ (tags). Đây là một phương pháp ghi chú và [[Personal Knowledge Management]] thường được sử dụng trong nghiên cứu, học tập và viết lách.
+Type: Knowledge Management System
+Summary: Hệ thống ghi chép và quản lý tri thức cá nhân sử dụng các thẻ thông tin vật lý hoặc điện tử để phục vụ nghiên cứu và viết lách.
+Aliases: [Zettelkasten, Card File System, Hệ thống thẻ ghi nhớ]
 
-## Cập nhật [2026-07-24]
+Zettelkasten là một hệ thống ghi chép và quản lý tri thức cá nhân (Personal Knowledge Management) được ứng dụng rộng rãi trong nghiên cứu, học tập và viết lách, có mối liên hệ mật thiết với các phương pháp tổ chức hiện đại như [[Personal Knowledge Management]] và Zettelkasten.
 
-Nguồn Wikipedia bổ sung: Zettelkasten (hộp phiếu ghi chú) là phương pháp [[Personal Knowledge Management|PKM]] của Niklas Luhmann. Nguyên tắc: 1 ý = 1 note (atomic), liên kết chéo giữa các note, đánh số thứ tự phân cấp. Luhmann viết 70+ sách và 400+ bài báo với hệ thống 90,000 phiếu. Công cụ số: [[Obsidian (software)|Obsidian]], Logseq, The Archive, Zettlr. Liên quan đến: Evergreen notes (Andy Matuschak).
+## Cấu trúc Thẻ và Lưu trữ Thông tin
+
+Hệ thống này bao gồm một tập hợp các thẻ thông tin nhỏ được lưu trữ trên các dạng vật liệu gọi là Zetteln, các mảnh giấy nhỏ (paper slips), hoặc các thẻ cứng (cards). Mỗi thẻ trong Zettelkasten chứa đựng các ý tưởng hoặc tri thức cô đọng, phục vụ cho việc tổng hợp thông tin dài hạn tương tự các nguyên lý trong [[Long-Term Memory (AI)]] và các cấu trúc [[Knowledge base]].
+
+## Cơ chế Liên kết và Siêu dữ liệu
+
+Các Zetteln, mảnh giấy hay thẻ ghi chú này không tồn tại đơn lẻ mà có thể được liên kết chặt chẽ với nhau thông qua các tiêu đề chủ đề (subject headings) hoặc các siêu dữ liệu (metadata) khác như hệ thống số đánh dấu (numbers) và các thẻ nhãn (tags). Cách tiếp cận này tạo tiền đề cho việc xây dựng mạng lưới tri thức phi tập trung, tương tự cách [[Obsidian (software)]] hoặc các cấu trúc đồ thị trong [[Knowledge Graph]] hoạt động trong hệ sinh thái [[LLM Wiki Pattern by Andrej Karpathy]].
+
+## Liên quan
+- [[Tong-quan-ve-MCP-Second-Brain]]
+- [[Knowledge Base và Hệ Chuyên gia]]
+- [[LLM Wiki và Hệ thống Tri thức Cá nhân]]

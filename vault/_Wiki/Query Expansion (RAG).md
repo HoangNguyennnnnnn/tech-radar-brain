@@ -30,6 +30,7 @@ Nếu truy vấn là "tác động của biến đổi khí hậu", Query Expans
 Bằng cách mở rộng truy vấn, hệ thống [[Retrieval Augmented Generation]] có cơ hội cao hơn để khớp với các tài liệu có liên quan trong [[Knowledge base|cơ sở tri thức]], ngay cả khi chúng không sử dụng chính xác các từ ngữ trong truy vấn gốc.
 
 ## Liên quan
+- [[Retrieval-Augmented Generation]]
 - [[Knowledge Graph]]
 - [[Self-RAG]]
 - [[RAG-MCP]]

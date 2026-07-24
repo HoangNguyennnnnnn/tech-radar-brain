@@ -25,7 +25,7 @@ Thay vì sử dụng các hệ thống [[Retrieval Augmented Generation|RAG]] tr
 
 ## Các Triển khai Nổi bật (Implementations)
 Cộng đồng đã phát triển nhiều công cụ Compiler chuyên biệt:
-- **[[Wiki Compiler App (ussumant)]]**: Một plugin dành riêng cho Claude Code, hỗ trợ biên dịch cả kho mã nguồn (codebase) thành Wiki. Tiết kiệm đến 90% token ngữ cảnh.
+- **[[Wiki Compiler App (ussumant)]]**: Một plugin dành riêng cho [[Claude Code]], hỗ trợ biên dịch cả kho mã nguồn (codebase) thành Wiki. Tiết kiệm đến 90% token ngữ cảnh.
 - **[[Wiki Compiler App (atomicstrata)]]**: Tập trung vào tính minh bạch và độ tin cậy với **Trích dẫn cấp độ đoạn văn (Paragraph-level citations)** và định dạng [[Open Knowledge Format (OKF)]].
 - **[[Wiki Compiler App (zhangpelf)]]**: Phiên bản "thuần học thuật" với chuẩn thiết kế VK Spec 1.0 và cơ chế [[Nightly Dreaming (LLM Wiki)|Nightly Dreaming]] tự động sinh ra tri thức mới.
 
@@ -33,6 +33,11 @@ Cộng đồng đã phát triển nhiều công cụ Compiler chuyên biệt:
 Giống như mã nguồn đã được biên dịch thành file thực thi chạy rất nhanh, kiến thức đã được LLM "biên dịch" thành Wiki sẽ giúp việc tìm kiếm bằng [[Semantic Search]] hoặc trích xuất biểu đồ [[Knowledge Graph]] trở nên chính xác, ít tốn kém token và cung cấp bức tranh toàn cảnh (bird's-eye view) rõ ràng hơn hẳn.
 
 ## Liên quan
+- [[llmwiki (Compiler và Hệ sinh thái)]]
+- [[Ingestion Process (LLM Wiki)]]
+- [[Log vận hành (wiki-log.md)]]
+- [[Kiến trúc ba lớp LLM Wiki]]
+- [[LLM Wiki Compiler]]
 - [[Ba thao tác cốt lõi trong LLM Wiki]]
 - [[Wiki Index]]
 - [[atomicstrata-llm-wiki-compiler]]

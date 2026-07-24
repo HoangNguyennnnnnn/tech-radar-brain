@@ -2310,3 +2310,1930 @@ orphan=5 broken=0 stale=0
 
 ## [2026-07-24] lint | 309 trang
 orphan=7 broken=0 stale=0
+
+## [2026-07-24] link | 253 link / 48 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-24] lint | 309 trang
+orphan=6 broken=0 stale=0
+
+## [2026-07-24] update | Tham chiếu — Cấu hình & cài đặt
+→ quality-max: 2-phase ingest, WiCER mặc định, multi-AI routing, web defaults, 15 MCP tools
+
+## [2026-07-24] ingest | full-reingest (partial)
+→ 15/66 nguồn qua 2-phase+WiCER; 51 còn lại chờ quota Gemini/Anthropic (`.reingest_failed.txt`)
+
+## [2026-07-24] ingest | full-reingest (complete)
+→ 66/66 nguồn qua 2-phase+WiCER (gemini-3.5/3.1-flash-lite); 422 trang wiki
+
+## [2026-07-24] update | Transformer (deep learning)
+→ merged (4 nguồn)
+
+## [2026-07-24] evolve | Transformer (deep learning)
+→ nối Matryoshka Representation Learning, Công nghệ Tạo sinh, Traditional Machine Learning
+
+## [2026-07-24] ingest | Transformer_deep_learning
+→ 1 trang: [[Transformer (deep learning)]] · 2-phase 11 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Lộ trình học tập Crypto & Blockchain
+→ nối Machine Learning
+
+## [2026-07-24] ingest | 2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien
+→ 1 trang: [[Lộ trình học tập Crypto & Blockchain]] · 2-phase 23 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | GraphRAG
+→ merged (11 nguồn)
+
+## [2026-07-24] update | Microsoft GraphRAG
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | GraphRAG
+→ nối Multimodal RAG
+
+## [2026-07-24] evolve | Microsoft GraphRAG
+→ nối GFM-RAG, Retrieval-Augmented Generation, GraphRAG-Bench
+
+## [2026-07-24] ingest | 2026-05-29_Tim_hieu_ve_GraphRAG
+→ 2 trang: [[GraphRAG]], [[Microsoft GraphRAG]] · 2-phase 20 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | GraphRAG
+→ merged (11 nguồn)
+
+## [2026-07-24] ingest | 2026-05-29_Tim_hieu_ve_GraphRAG_v2
+→ 1 trang: [[GraphRAG]] · 2-phase 13 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (7 nguồn)
+
+## [2026-07-24] update | 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối Streaming Knowledge Compilation, Mem0, Thuật toán — Cascade Auto-Wikilink & df-filter
+
+## [2026-07-24] evolve | 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
+→ nối atomicstrata-llm-wiki-compiler, Kiến trúc ba lớp LLM Wiki, Wiki Compiler Implementations (Insight)
+
+## [2026-07-24] ingest | 2026-06-20_gist_LLM_Wiki
+→ 2 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]] · 2-phase 39 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (7 nguồn)
+
+## [2026-07-24] evolve | Công cụ và Thực thi LLM Wiki
+→ nối LLM Agents & Frameworks, IDE & Viewers, atomicstrata-llm-wiki-compiler
+
+## [2026-07-24] ingest | 2026-06-20_gist_LLM_Wiki_2
+→ 2 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[Công cụ và Thực thi LLM Wiki]] · 2-phase 29 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | ECC (Agent Harness Performance Optimization System)
+→ nối Agentic System with Latent Context
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_affaan-mECC_The_agent_harness_p
+→ 1 trang: [[ECC (Agent Harness Performance Optimization System)]] · 2-phase 128 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | atomicstrata-llm-wiki-compiler
+→ nối Awesome LLM Knowledge Bases, Kiến trúc ba lớp LLM Wiki, Wiki Compiler App (zhangpelf)
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T
+→ 1 trang: [[atomicstrata-llm-wiki-compiler]] · 2-phase 28 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Cryptocurrency
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Blockchain
+→ merged (2 nguồn)
+
+## [2026-07-24] update | DeFi
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Cryptocurrency
+→ nối Ví tiền mã hóa, NFT, Layer 1
+
+## [2026-07-24] evolve | Blockchain
+→ nối Layer 1
+
+## [2026-07-24] evolve | Bitcoin Whitepaper
+→ nối Lộ trình học tập Crypto & Blockchain
+
+## [2026-07-24] evolve | DeFi
+→ nối NFT
+
+## [2026-07-24] ingest | 2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien
+→ 11 trang: [[Cryptocurrency]], [[Blockchain]], [[Bitcoin Whitepaper]], [[Seed Phrase]], [[Ví tiền mã hóa]], [[Testnet]], [[DeFi]], [[Layer 1]], [[Layer 2]], [[NFT]], [[Xác thực 2 lớp]] · 2-phase 23 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | GraphRAG
+→ merged (11 nguồn)
+
+## [2026-07-24] ingest | 2026-05-29_Tim_hieu_ve_GraphRAG
+→ 1 trang: [[GraphRAG]] · 2-phase 15 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Knowledge Graph
+→ merged (5 nguồn)
+
+## [2026-07-24] update | Large Language Model
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Microsoft GraphRAG
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | RAG truyền thống
+→ nối Retrieval-Augmented Generation, Retrieval Augmented Generation, Query Rewriting (RAG)
+
+## [2026-07-24] evolve | Knowledge Graph
+→ nối Synthetic Data & Fine-tuning (Knowledge Bases), Streaming Knowledge Compilation
+
+## [2026-07-24] evolve | Large Language Model
+→ nối Kiến trúc ba lớp LLM Wiki, Non-neural network artificial intelligence, Kiến trúc tìm kiếm (Architecture Search)
+
+## [2026-07-24] evolve | Microsoft GraphRAG
+→ nối Multimodal RAG, Query Rewriting (RAG), LlamaIndex
+
+## [2026-07-24] evolve | LlamaIndex
+→ nối LangChain, Index (wiki-index.md), Wiki Index
+
+## [2026-07-24] evolve | LangChain
+→ nối LLM Serving, Chain-of-Thought, SGLang
+
+## [2026-07-24] ingest | 2026-05-29_Tim_hieu_ve_GraphRAG_v2
+→ 9 trang: [[GraphRAG]], [[RAG truyền thống]], [[Knowledge Graph]], [[Large Language Model]], [[Microsoft GraphRAG]], [[LlamaIndex]], [[LangChain]], [[Neo4j]], [[FalkorDB]] · 2-phase 15 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Understand-Anything
+→ nối LLM Agents & Frameworks, atomicstrata-llm-wiki-compiler, ECC (Agent Harness Performance Optimization System)
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_Egonex-AIUnderstand-Anything_Gr
+→ 1 trang: [[Understand-Anything]] · 2-phase 51 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | LLM Wiki App (lucasastorian)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Corrective RAG
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Community structure
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki App (lucasastorian)
+→ nối Kiến trúc ba lớp LLM Wiki, Awesome LLM Knowledge Bases, Learning Layers (LLM Wiki)
+
+## [2026-07-24] evolve | VaultFS
+→ nối Two-Vault Model (LLM Wiki), Kiến trúc ba lớp LLM Wiki, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | Corrective RAG
+→ nối Advanced RAG, RAG-RL, Naive RAG
+
+## [2026-07-24] evolve | Community structure
+→ nối Graph database, Hybrid Retrieval (GraphRAG), Knowledge base
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc
+→ 4 trang: [[LLM Wiki App (lucasastorian)]], [[VaultFS]], [[Corrective RAG]], [[Community structure]] · 2-phase 34 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | LLM Wiki App (nashsu)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki App (nashsu)
+→ nối Kiến trúc ba lớp LLM Wiki, Wiki Index, Ba thao tác cốt lõi trong LLM Wiki
+
+## [2026-07-24] evolve | 4-Signal Relevance Model
+→ nối Louvain Community Detection, Wiki Index, Kiến trúc ba lớp LLM Wiki
+
+## [2026-07-24] evolve | Louvain Community Detection
+→ nối Leiden algorithm, Community Detection (GraphRAG), Community structure
+
+## [2026-07-24] evolve | Purpose.md — Linh hồn của Wiki
+→ nối Index (wiki-index.md), Công cụ và Thực thi LLM Wiki, Log vận hành (wiki-log.md)
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr
+→ 4 trang: [[LLM Wiki App (nashsu)]], [[4-Signal Relevance Model]], [[Louvain Community Detection]], [[Purpose.md — Linh hồn của Wiki]] · 2-phase 75 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | AutoGPT
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | AutoGPT
+→ nối AutoGPT Platform, A-RAG, Claude Code
+
+## [2026-07-24] evolve | AutoGPT Platform
+→ nối LLM Agents & Frameworks, AutoGPT System Requirements, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | AutoGPT System Requirements
+→ nối Forge
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut
+→ 3 trang: [[AutoGPT]], [[AutoGPT Platform]], [[AutoGPT System Requirements]] · 2-phase 32 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (7 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối Purpose.md — Linh hồn của Wiki, 4-Signal Relevance Model, Louvain Community Detection
+
+## [2026-07-24] ingest | 2026-06-20_gist_LLM_Wiki
+→ 2 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[Vannevar Bush's Memex]] · 2-phase 89 facts · verify 2 vòng, pin 3 fact
+
+## [2026-07-24] update | Awesome LLM Knowledge Bases
+→ merged (2 nguồn)
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (7 nguồn)
+
+## [2026-07-24] update | Personal Knowledge Management
+→ merged (4 nguồn)
+
+## [2026-07-24] update | Bản đồ — RAG và Truy hồi
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Awesome LLM Knowledge Bases
+→ nối Kiến trúc ba lớp LLM Wiki, Learning Layers (LLM Wiki), Nightly Dreaming (LLM Wiki)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối LLM Agents & Frameworks, AutoGPT Platform, VaultFS
+
+## [2026-07-24] evolve | Personal Knowledge Management
+→ nối Kiến trúc ba lớp LLM Wiki, Wiki Compiler Implementations (Insight), Thuật toán — Radar Concept Auto-Builder
+
+## [2026-07-24] evolve | IDE & Viewers
+→ nối LLM Agents & Frameworks, AutoGPT Platform, AI Agent
+
+## [2026-07-24] evolve | LLM Agents & Frameworks
+→ nối LangChain, LlamaIndex, Agentic System with Latent Context
+
+## [2026-07-24] evolve | Visualization & Output
+→ nối IDE & Viewers
+
+## [2026-07-24] evolve | Synthetic Data & Fine-tuning (Knowledge Bases)
+→ nối LLM Agents & Frameworks, Công cụ và Thực thi LLM Wiki, Knowledge Integration (AI)
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg
+→ 9 trang: [[Awesome LLM Knowledge Bases]], [[LLM Wiki Pattern by Andrej Karpathy]], [[Personal Knowledge Management]], [[Bản đồ — RAG và Truy hồi]], [[IDE & Viewers]], [[LLM Agents & Frameworks]], [[Visualization & Output]], [[Synthetic Data & Fine-tuning (Knowledge Bases)]], [[Tool — Capture (nạp nguồn)]] · 2-phase 52 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
+→ merged (3 nguồn)
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (7 nguồn)
+
+## [2026-07-24] update | Kiến trúc ba lớp LLM Wiki
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Log vận hành (wiki-log.md)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Tool — Lint & Hygiene
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Tool — Capture (nạp nguồn)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Obsidian (software)
+→ merged (4 nguồn)
+
+## [2026-07-24] update | Vannevar Bush's Memex
+→ merged (2 nguồn)
+
+## [2026-07-24] ingest | full-reingest
+0 ok, 53 fail, 13 skip / 66
+
+## [2026-07-24] evolve | 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
+→ nối LLM Wiki Compiler, ussumantllm-wiki-compiler-github-repository, Wiki Compiler App (atomicstrata)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối LLM Wiki Compiler, ussumantllm-wiki-compiler-github-repository, Global wiki
+
+## [2026-07-24] evolve | ussumantllm-wiki-compiler-github-repository
+→ nối Wiki Compiler App (ussumant), atomicstrata-llm-wiki-compiler, LLM Wiki Pattern by Andrej Karpathy
+
+## [2026-07-24] evolve | LLM Wiki Compiler
+→ nối Công cụ và Thực thi LLM Wiki, Wiki Compiler, atomicstrata-llm-wiki-compiler
+
+## [2026-07-24] evolve | Kiến trúc ba lớp LLM Wiki
+→ nối Two-Vault Model (LLM Wiki), Wiki Compiler, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | Global wiki
+→ nối Wiki Index, Index (wiki-index.md), Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud
+→ 3 trang: [[ussumantllm-wiki-compiler-github-repository]], [[LLM Wiki Compiler]], [[Global wiki]] · 2-phase 84 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Raw sources
+→ nối Công cụ và Thực thi LLM Wiki, Wiki Index, Ba thao tác cốt lõi trong LLM Wiki
+
+## [2026-07-24] evolve | CLAUDE
+→ nối Schema CLAUDE, Claude Code, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | Wiki Index
+→ nối Purpose.md — Linh hồn của Wiki, Công cụ và Thực thi LLM Wiki, LLM Wiki Compiler
+
+## [2026-07-24] evolve | Log vận hành (wiki-log.md)
+→ nối Git Version Control for Wikis, Wiki Compiler Implementations (Insight), Wiki Compiler
+
+## [2026-07-24] evolve | Unix tools
+→ nối Wiki Log, Git Version Control for Wikis, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | qmd
+→ nối QMD (Local Search Engine), LLM Wiki Compiler, Wiki Index
+
+## [2026-07-24] evolve | Obsidian (software)
+→ nối Git Version Control for Wikis
+
+## [2026-07-24] evolve | Marp
+→ nối Visualization & Output, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | Dataview
+→ nối Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | samflipppy (.brain folder)
+→ nối Tong-quan-ve-MCP-Second-Brain, AutoGPT Platform, Mem0
+
+## [2026-07-24] evolve | Gemini vs. Genkit JSON Parsing
+→ nối Structured Knowledge Compilation, GLM 5.2 vs. Opus, LLM Wiki Compiler
+
+## [2026-07-24] evolve | Git Version Control for Wikis
+→ nối LLM Wiki Compiler, Wiki Index, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | SoMaCoSF (SVG & Mermaid Gists)
+→ nối Visualization & Output, Git Version Control for Wikis, AutoGPT Platform
+
+## [2026-07-24] evolve | geetansharora (Team RAG & MCP)
+→ nối RAG-MCP, Công cụ và Thực thi LLM Wiki, Knowledge Integration (AI)
+
+## [2026-07-24] evolve | bhagyeshsp (Learning Sprints)
+→ nối samflipppy (.brain folder), AutoGPT Platform
+
+## [2026-07-24] evolve | Cursor (Plan Mode)
+→ nối IDE & Viewers, AutoGPT Platform, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] ingest | 2026-06-20_gist_LLM_Wiki_2
+→ 24 trang: [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]], [[LLM Wiki Pattern by Andrej Karpathy]], [[Tolkien Gateway]], [[Kiến trúc ba lớp LLM Wiki]], [[Raw sources]], [[CLAUDE]], [[Wiki Index]], [[Log vận hành (wiki-log.md)]], [[Unix tools]], [[Tool — Lint & Hygiene]], [[qmd]], [[Tool — Capture (nạp nguồn)]], [[Obsidian (software)]], [[Marp]], [[Dataview]], [[Bases plugin]], [[Vannevar Bush's Memex]], [[samflipppy (.brain folder)]], [[Gemini vs. Genkit JSON Parsing]], [[Git Version Control for Wikis]], [[SoMaCoSF (SVG & Mermaid Gists)]], [[geetansharora (Team RAG & MCP)]], [[bhagyeshsp (Learning Sprints)]], [[Cursor (Plan Mode)]] · 2-phase 51 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Wiki Compiler App (zhangpelf)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Wiki Compiler App (zhangpelf)
+→ nối LLM Wiki Compiler, Kiến trúc ba lớp LLM Wiki, ussumantllm-wiki-compiler-github-repository
+
+## [2026-07-24] ingest | 2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub
+→ 1 trang: [[Wiki Compiler App (zhangpelf)]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Kiến trúc ba lớp LLM Wiki
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Raw sources
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Index (wiki-index.md)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Wiki Log
+→ merged (2 nguồn)
+
+## [2026-07-24] update | qmd
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Kiến trúc ba lớp LLM Wiki
+→ nối Ingestion Process (LLM Wiki), LLM Wiki Compiler, Nightly Dreaming (LLM Wiki)
+
+## [2026-07-24] evolve | Raw sources
+→ nối Schema (LLM Wiki), LLM Wiki Compiler, Purpose.md — Linh hồn của Wiki
+
+## [2026-07-24] evolve | Wiki layer (LLM Wiki)
+→ nối Learning Layers (LLM Wiki), Wiki Index, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | Schema (LLM Wiki)
+→ nối Schema CLAUDE, CLAUDE, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | Ingestion Process (LLM Wiki)
+→ nối Ba thao tác cốt lõi trong LLM Wiki, Index (wiki-index.md), Wiki Compiler
+
+## [2026-07-24] evolve | Index (wiki-index.md)
+→ nối Wiki layer (LLM Wiki), Wiki Log, Wiki Compiler Implementations (Insight)
+
+## [2026-07-24] evolve | Wiki Log
+→ nối Ba thao tác cốt lõi trong LLM Wiki, Wiki Compiler Implementations (Insight), Git Version Control for Wikis
+
+## [2026-07-24] evolve | qmd
+→ nối Multi-modal Search, Wiki layer (LLM Wiki), Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | Obsidian Web Clipper
+→ nối Marp, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] ingest | 2026-06-20_llm-wiki_GitHub
+→ 10 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[Kiến trúc ba lớp LLM Wiki]], [[Raw sources]], [[Wiki layer (LLM Wiki)]], [[Schema (LLM Wiki)]], [[Ingestion Process (LLM Wiki)]], [[Index (wiki-index.md)]], [[Wiki Log]], [[qmd]], [[Obsidian Web Clipper]] · 2-phase 11 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-21
+→ 1 trang: [[Templater Daily Note Date Function]] · verify 1 vòng, pin 1 fact
+
+## [2026-07-24] update | A-MEM (Agentic Memory)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | A-MEM (Agentic Memory)
+→ nối A-RAG, Non-neural network AI, Network-free AI
+
+## [2026-07-24] ingest | 2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A
+→ 1 trang: [[A-MEM (Agentic Memory)]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Mem0
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Mem0
+→ nối KV Cache Optimization, Structured Knowledge Compilation, Retrieval Augmented Generation
+
+## [2026-07-24] ingest | 2026-06-21_250419413_Mem0_Building_Production-Ready
+→ 1 trang: [[Mem0]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | AI without networks
+→ nối Non-neural network AI, Hilbert Kernel Interpolator, LLM Agents & Frameworks
+
+## [2026-07-24] ingest | 2026-06-21_AI_without_networks
+→ 1 trang: [[AI without networks]] · 2-phase 461 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Non-neural network AI
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Non-neural network AI
+→ nối Multimodal AI, AI Agent, Tấn công mạng sử dụng AI
+
+## [2026-07-24] evolve | Symbolic Artificial Intelligence
+→ nối Symbolic AI, Non-neural network AI, Multimodal AI
+
+## [2026-07-24] evolve | Probabilistic Models (Non-neural)
+→ nối Non-neural network artificial intelligence, Symbolic Artificial Intelligence, AI without networks
+
+## [2026-07-24] ingest | 2026-06-21_Artificial_Intelligence_Breaking_Away_fr
+→ 3 trang: [[Non-neural network AI]], [[Symbolic Artificial Intelligence]], [[Probabilistic Models (Non-neural)]] · 2-phase 29 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | LLM Wiki API & Local Server
+→ nối LLM Wiki Compiler, Công cụ và Thực thi LLM Wiki, Wiki layer (LLM Wiki)
+
+## [2026-07-24] evolve | LLM Wiki Graph & Search Signals
+→ nối 4-Signal Relevance Model, LLM Wiki API & Local Server, Louvain Community Detection
+
+## [2026-07-24] evolve | LLM Wiki Context Window & Budget Control
+→ nối Công cụ và Thực thi LLM Wiki, LLM Wiki Compiler, LLM Wiki API & Local Server
+
+## [2026-07-24] evolve | LLM Wiki Operations & System Tools
+→ nối Công cụ và Thực thi LLM Wiki, LLM Wiki Compiler, Ba thao tác cốt lõi trong LLM Wiki
+
+## [2026-07-24] ingest | 2026-06-21_httpsrawgithubusercontentcomnashsullm_wi
+→ 4 trang: [[LLM Wiki API & Local Server]], [[LLM Wiki Graph & Search Signals]], [[LLM Wiki Context Window & Budget Control]], [[LLM Wiki Operations & System Tools]] · 2-phase 28 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | full-reingest
+0 ok, 46 fail, 20 skip / 66
+
+## [2026-07-24] ingest | 2026-06-21
+→ 1 trang: [[Templater Daily Note Date Function]] · verify 0 vòng, pin 1 fact
+
+## [2026-07-24] evolve | Các thế hệ phát triển RAG (SOTA)
+→ nối Agentic RAG Taxonomy, HyDE (RAG), RAG-RL
+
+## [2026-07-24] ingest | 2026-06-21_SOTA_RAG_Variants_Overview
+→ 1 trang: [[Các thế hệ phát triển RAG (SOTA)]] · 2-phase 14 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-22_radar_Codex_logging_bug_may_write_TB
+→ 1 trang: [[Codex Logging Bug (GitHub Issue 28224)]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Hermes Agent
+→ merged (2 nguồn)
+
+## [2026-07-24] ingest | 2026-06-22_radar_GLM_52_vs_Opus
+→ 1 trang: [[GLM 5.2 vs. Opus]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Hermes Agent
+→ nối LLM Agents & Frameworks, A-RAG, AutoGPT Platform
+
+## [2026-07-24] evolve | Hermes Agent Commands
+→ nối OpenClaw Migration, Hermes 3 (LLM), AI Hermes (Nous Research)
+
+## [2026-07-24] evolve | OpenClaw Migration
+→ nối OpenHermes (Dataset), AI Hermes (Nous Research), Hermes 3 (LLM)
+
+## [2026-07-24] ingest | 2026-06-21_httpsrawgithubusercontentcomnousresearch
+→ 3 trang: [[Hermes Agent]], [[Hermes Agent Commands]], [[OpenClaw Migration]] · 2-phase 44 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-22_radar_Investors_get_real-time_view_o
+→ 1 trang: [[Thị trường Trái phiếu Vương quốc Anh (UK Bond Market)]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-23_Desktop_apps_Deno_Docs
+→ 1 trang: [[Deno Desktop]] · 2-phase 10 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Naive RAG
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Advanced RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Modular RAG
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Self-RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | FLARE
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Corrective RAG
+→ merged (3 nguồn)
+
+## [2026-07-24] update | GraphRAG
+→ merged (11 nguồn)
+
+## [2026-07-24] update | GFM-RAG
+→ merged (10 nguồn)
+
+## [2026-07-24] update | Agentic RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | A-RAG
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Multimodal RAG
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Naive RAG
+→ nối RAG truyền thống, Agentic RAG Taxonomy, Re-ranking (RAG)
+
+## [2026-07-24] evolve | Advanced RAG
+→ nối RAG-RL, Multimodal RAG, Self-RAG
+
+## [2026-07-24] evolve | Modular RAG
+→ nối RAG truyền thống, Re-ranking (RAG), Query Rewriting (RAG)
+
+## [2026-07-24] evolve | Self-RAG
+→ nối RAG truyền thống, Re-ranking (RAG), Multimodal RAG
+
+## [2026-07-24] evolve | FLARE
+→ nối Retrieval-Augmented Generation, Advanced RAG, A-RAG
+
+## [2026-07-24] evolve | Corrective RAG
+→ nối GraphRAG-Bench, Multimodal RAG, Retrieval-Augmented Generation
+
+## [2026-07-24] evolve | GraphRAG
+→ nối Các thế hệ phát triển RAG (SOTA), LLM Wiki Graph & Search Signals, HyDE (RAG)
+
+## [2026-07-24] evolve | Lịch sử và Tiến hóa của Kiến trúc Transformer
+→ nối Transformer (deep learning), Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE), Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM
+
+## [2026-07-24] evolve | Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM
+→ nối Nén soft-token, Nén mô hình ngôn ngữ lớn, Nén ngữ cảnh end-to-end
+
+## [2026-07-24] evolve | GFM-RAG
+→ nối GraphRAG-Bench, Hybrid Retrieval (GraphRAG), RAG-RL
+
+## [2026-07-24] evolve | Agentic RAG
+→ nối Multimodal RAG, RAG truyền thống, GraphRAG-Bench
+
+## [2026-07-24] evolve | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+→ nối Grouped-Query Attention, Kiến trúc Transformer, Transformer (deep learning)
+
+## [2026-07-24] ingest | 2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn
+→ 3 trang: [[Lịch sử và Tiến hóa của Kiến trúc Transformer]], [[Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM]], [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]] · 2-phase 48 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | A-RAG
+→ nối Retrieval-Augmented Generation, MASS-RAG, RAG-RL
+
+## [2026-07-24] evolve | Multimodal RAG
+→ nối RAG truyền thống, RAG-RL, Hybrid Retrieval (GraphRAG)
+
+## [2026-07-24] evolve | HyDE (RAG)
+→ nối Agentic RAG Taxonomy, RAG Research Links Collection, Stable-RAG
+
+## [2026-07-24] evolve | RAG Research Links Collection
+→ nối Các thế hệ phát triển RAG (SOTA), Corrective RAG
+
+## [2026-07-24] ingest | 2026-06-21_SOTA_RAG_Variants_Overview
+→ 13 trang: [[Naive RAG]], [[Advanced RAG]], [[Modular RAG]], [[Self-RAG]], [[FLARE]], [[Corrective RAG]], [[GraphRAG]], [[GFM-RAG]], [[Agentic RAG]], [[A-RAG]], [[Multimodal RAG]], [[HyDE (RAG)]], [[RAG Research Links Collection]] · 2-phase 28 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Orca (ADE)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Orca (ADE)
+→ nối LLM Agents & Frameworks
+
+## [2026-07-24] ingest | 2026-06-23_GitHub_-_stablyaiorca_Orca_is_the_ADE_fo
+→ 1 trang: [[Orca (ADE)]] · 2-phase 13 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | MuSiQue (Benchmark)
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Memcached
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | In praise of memcached blog post
+→ nối KV Cache Optimization, KV Cache Sharing and Disaggregation
+
+## [2026-07-24] evolve | MuSiQue (Benchmark)
+→ nối GraphRAG-Bench, RULER (Benchmark), Microsoft GraphRAG
+
+## [2026-07-24] evolve | Redis
+→ nối Embedding Cache
+
+## [2026-07-24] ingest | 2026-06-23_In_praise_of_memcached
+→ 4 trang: [[In praise of memcached blog post]], [[MuSiQue (Benchmark)]], [[Memcached]], [[Redis]] · 2-phase 7 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-22_radar_Codex_logging_bug_may_write_TB
+→ 1 trang: [[Codex Logging Bug (GitHub Issue 28224)]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Sakana Fugu
+→ merged (2 nguồn)
+
+## [2026-07-24] update | Symbolic AI
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Sakana Fugu
+→ nối LLM Agents & Frameworks, Hugging Face
+
+## [2026-07-24] evolve | Symbolic AI
+→ nối Multimodal AI, An toàn AI, Enterprise AI
+
+## [2026-07-24] ingest | 2026-06-23_Sakana_Fugu_Guide_2026_Pricing_API_Bench
+→ 3 trang: [[Sakana Fugu]], [[Symbolic AI]], [[Trinity and Conductor]] · 2-phase 44 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-22_radar_GLM_52_vs_Opus
+→ 2 trang: [[Tech Stack Ups]], [[GLM 5.2 vs. Opus]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | MediaCrawler
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | TikHub.io
+→ nối MediaCrawler (NanmiCoder)
+
+## [2026-07-24] ingest | 2026-06-25_GitHub_-_NanmiCoderMediaCrawler_小红书笔记_评论
+→ 2 trang: [[MediaCrawler]], [[TikHub.io]] · 2-phase 21 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-22_radar_Investors_get_real-time_view_o
+→ 1 trang: [[Thị trường Trái phiếu Vương quốc Anh (UK Bond Market)]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-23_Desktop_apps_Deno_Docs
+→ 1 trang: [[Deno Desktop]] · 2-phase 6 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | OpenHermes (Dataset)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | OpenHermes (Dataset)
+→ nối Hermes Agent Commands, A-MEM (Agentic Memory)
+
+## [2026-07-24] evolve | OpenHermes-2.5 Benchmark and Reasoning Problems
+→ nối AI Hermes (Nous Research)
+
+## [2026-07-24] ingest | 2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging
+→ 2 trang: [[OpenHermes (Dataset)]], [[OpenHermes-2.5 Benchmark and Reasoning Problems]] · 2-phase 73 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Lịch sử và Tiến hóa của Kiến trúc Transformer
+→ nối Cơ chế Attention và Tối ưu hóa Vector trong Transformer, Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE), Context Bottleneck
+
+## [2026-07-24] evolve | Cơ chế Attention và Tối ưu hóa Vector trong Transformer
+→ nối Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE), Grouped-Query Attention, Transformer (deep learning)
+
+## [2026-07-24] evolve | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+→ nối Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM, Context Bottleneck, KV Cache Optimization
+
+## [2026-07-24] ingest | 2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn
+→ 3 trang: [[Lịch sử và Tiến hóa của Kiến trúc Transformer]], [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]], [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]] · 2-phase 40 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Orca (ADE)
+→ merged (2 nguồn)
+
+## [2026-07-24] ingest | 2026-06-23_GitHub_-_stablyaiorca_Orca_is_the_ADE_fo
+→ 1 trang: [[Orca (ADE)]] · 2-phase 11 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Memcached
+→ merged (2 nguồn)
+
+## [2026-07-24] ingest | 2026-06-23_In_praise_of_memcached
+→ 1 trang: [[Memcached]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Sakana Fugu
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Matryoshka Representation Learning (MRL)
+→ nối Matryoshka Representation Learning, Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE), Cơ chế Attention và Tối ưu hóa Vector trong Transformer
+
+## [2026-07-24] evolve | Sakana Fugu
+→ nối LLMLingua
+
+## [2026-07-24] evolve | Adaptive Retrieval and Classification
+→ nối Adaptive Retrieval (MRL), Adaptive Classification (MRL), Adaptive Deployment (MRL)
+
+## [2026-07-24] ingest | 2026-07-23_220513147_Matryoshka
+→ 3 trang: [[Matryoshka Representation Learning (MRL)]], [[Adaptive Retrieval and Classification]], [[ImageNet Datasets and Benchmarks]] · 2-phase 177 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-23_Sakana_Fugu_Guide_2026_Pricing_API_Bench
+→ 3 trang: [[Sakana Fugu]], [[Symbolic AI]], [[Trinity and Conductor]] · 2-phase 34 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | MediaCrawler
+→ merged (2 nguồn)
+
+## [2026-07-24] ingest | 2026-06-25_GitHub_-_NanmiCoderMediaCrawler_小红书笔记_评论
+→ 1 trang: [[MediaCrawler]] · 2-phase 12 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Chain-of-Verification (CoVe)
+→ nối arXiv-2309.11495, LM vs LM (Cohen et al.), Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM
+
+## [2026-07-24] evolve | arXiv-2309.11495
+→ nối LM vs LM (Cohen et al.), Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM, LM vs LM
+
+## [2026-07-24] evolve | LM vs LM (Cohen et al.)
+→ nối Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM, LLM-as-Judge Evaluation, Self-verification (LLM)
+
+## [2026-07-24] evolve | Đánh giá và Thực nghiệm của CoVe
+→ nối 2WikiMultiHopQA (Benchmark), HotpotQA (Benchmark), arXiv-2309.11495
+
+## [2026-07-24] evolve | Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM
+→ nối LM vs LM, Augmentation (LLM), Stable-RAG
+
+## [2026-07-24] ingest | 2026-07-23_230911495_ChainOfVerification
+→ 6 trang: [[Chain-of-Verification (CoVe)]], [[arXiv-2309.11495]], [[LM vs LM (Cohen et al.)]], [[Đánh giá và Thực nghiệm của CoVe]], [[Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM]], [[Lịch sử Sự kiện- Chiến tranh Mỹ–Mexico (1846–1848)]] · 2-phase 60 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | OpenHermes (Dataset)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | OpenHermes (Dataset)
+→ nối OpenHermes-2.5 Benchmark and Mathematical Word Problems
+
+## [2026-07-24] evolve | OpenHermes-2.5 Benchmark and Mathematical Word Problems
+→ nối OpenHermes-2.5 Benchmark and Reasoning Problems, AI Hermes (Nous Research), Hermes 3 (LLM)
+
+## [2026-07-24] ingest | 2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging
+→ 2 trang: [[OpenHermes (Dataset)]], [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]] · 2-phase 35 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | MuSiQue (Benchmark)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Thuật toán — Graph Boost (PPR)
+→ nối Parahippocampal Regions (HippoRAG), Hippocampus (HippoRAG), Neocortex (HippoRAG)
+
+## [2026-07-24] evolve | Personalized PageRank (PPR)
+→ nối PageRank, Query Rewriting (RAG), Parahippocampal Regions (HippoRAG)
+
+## [2026-07-24] evolve | Open Information Extraction (OpenIE)
+→ nối Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE), Entity-Relation Extraction, Information retrieval
+
+## [2026-07-24] evolve | MuSiQue (Benchmark)
+→ nối 2WikiMultiHopQA (Benchmark), HotpotQA (Benchmark), Đánh giá và Thực nghiệm của CoVe
+
+## [2026-07-24] evolve | 2WikiMultiHopQA (Benchmark)
+→ nối HotpotQA (Benchmark), Thuật toán — Multi-hop & Bandit, LongBench (Benchmark)
+
+## [2026-07-24] evolve | HotpotQA (Benchmark)
+→ nối LongBench (Benchmark), Thuật toán — Multi-hop & Bandit, OpenHermes-2.5 Benchmark and Mathematical Word Problems
+
+## [2026-07-24] ingest | 2026-07-23_240514831_HippoRAG
+→ 7 trang: [[Thuật toán — Graph Boost (PPR)]], [[Hippocampal Memory Indexing Theory]], [[Personalized PageRank (PPR)]], [[Open Information Extraction (OpenIE)]], [[MuSiQue (Benchmark)]], [[2WikiMultiHopQA (Benchmark)]], [[HotpotQA (Benchmark)]] · 2-phase 147 facts · verify 1 vòng, pin 1 fact
+
+## [2026-07-24] evolve | Query Decomposition for RAG- Balancing Exploration-Exploitation
+→ nối Query Rewriting (RAG), Re-ranking (RAG), Multimodal RAG
+
+## [2026-07-24] ingest | 2026-07-23_251018633_QueryDecomp-Bandit
+→ 1 trang: [[Query Decomposition for RAG- Balancing Exploration-Exploitation]] · 2-phase 60 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Matryoshka Representation Learning
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Matryoshka Representation Learning
+→ nối Adaptive Retrieval and Classification, Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE), Machine Learning
+
+## [2026-07-24] evolve | ImageNet Benchmark and Datasets
+→ nối 2WikiMultiHopQA (Benchmark), HotpotQA (Benchmark)
+
+## [2026-07-24] evolve | Retrieval & Search Performance Metrics
+→ nối Similarity Search, Information retrieval, Adaptive Retrieval and Classification
+
+## [2026-07-24] ingest | 2026-07-23_220513147_Matryoshka
+→ 3 trang: [[Matryoshka Representation Learning]], [[ImageNet Benchmark and Datasets]], [[Retrieval & Search Performance Metrics]] · 2-phase 161 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Latent Context Compilation
+→ nối Agentic System with Latent Context, Latent token, LCLM (Latent Context Language Models)
+
+## [2026-07-24] evolve | Buffer Tokens
+→ nối Disposable LoRA module, Nén soft-token, Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM
+
+## [2026-07-24] evolve | Disposable LoRA module
+→ nối LoRA (Low-Rank Adaptation), Latent token, Latent Context Language Models (LCLMs)
+
+## [2026-07-24] evolve | Manifold Regularization và Context Reconstruction Task
+→ nối Context Reconstruction Task, Self-aligned optimization strategy, Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation
+
+## [2026-07-24] evolve | So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA
+→ nối Amortized Compression, Attention Matching (KV Cache Compression), Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)
+
+## [2026-07-24] evolve | Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation
+→ nối Context Reconstruction Task, Agentic System with Latent Context, LCLM (Latent Context Language Models)
+
+## [2026-07-24] evolve | LLM-as-a-Judge Framework và Các Benchmark Đánh giá
+→ nối LLM-as-Judge Evaluation, LM vs LM (Cohen et al.), LLM-as-judge confound
+
+## [2026-07-24] evolve | Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases
+→ nối Agentic System with Latent Context, Enterprise AI, Mem0
+
+## [2026-07-24] ingest | 2026-07-23_260221221_LatentContextCompilation
+→ 8 trang: [[Latent Context Compilation]], [[Buffer Tokens]], [[Disposable LoRA module]], [[Manifold Regularization và Context Reconstruction Task]], [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]], [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]], [[LLM-as-a-Judge Framework và Các Benchmark Đánh giá]], [[Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases]] · 2-phase 87 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Chain-of-Verification (CoVe)
+→ nối KV Cache Optimization, LangChain, Nén ngữ cảnh end-to-end
+
+## [2026-07-24] evolve | Đánh giá và Thực nghiệm của CoVe
+→ nối 2WikiMultiHopQA (Benchmark), HotpotQA (Benchmark), LLM-as-a-Judge Framework và Các Benchmark Đánh giá
+
+## [2026-07-24] evolve | Tài liệu tham khảo và Nghiên cứu Liên quan đến LLM Hallucination
+→ nối Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM, Hallucination (LLM), LM vs LM
+
+## [2026-07-24] ingest | 2026-07-23_230911495_ChainOfVerification
+→ 4 trang: [[Chain-of-Verification (CoVe)]], [[Đánh giá và Thực nghiệm của CoVe]], [[Nhân vật và Sự kiện Lịch sử trong Khảo sát LLM]], [[Tài liệu tham khảo và Nghiên cứu Liên quan đến LLM Hallucination]] · 2-phase 42 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | WiCER (Wiki-memory Compile, Evaluate, Refine)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | WiCER (Wiki-memory Compile, Evaluate, Refine)
+→ nối Kiến trúc ba lớp LLM Wiki, LLM Wiki Compiler, Wiki Compression and Hardware Benchmark
+
+## [2026-07-24] evolve | Full-Context KV cache inference vs RAG Benchmarks
+→ nối KV Cache Optimization, GraphRAG-Bench, Streaming Knowledge Compilation
+
+## [2026-07-24] evolve | Wiki Compression and Hardware Benchmark
+→ nối Wiki Compiler Implementations (Insight), LLM Wiki Compiler, Compilation Gap
+
+## [2026-07-24] evolve | LLM-as-Judge Evaluation and Kripke Structure M
+→ nối LLM-as-a-Judge Framework và Các Benchmark Đánh giá, LLM-as-judge confound, LM vs LM (Cohen et al.)
+
+## [2026-07-24] ingest | 2026-07-23_260507068_WiCER
+→ 4 trang: [[WiCER (Wiki-memory Compile, Evaluate, Refine)]], [[Full-Context KV cache inference vs RAG Benchmarks]], [[Wiki Compression and Hardware Benchmark]], [[LLM-as-Judge Evaluation and Kripke Structure M]] · 2-phase 124 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | MuSiQue (Benchmark)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Hippocampus (HippoRAG)
+→ nối Neocortex (HippoRAG), HyDE (RAG), Hippocampal Memory Indexing Theory
+
+## [2026-07-24] evolve | MuSiQue (Benchmark)
+→ nối LLM-as-a-Judge Framework và Các Benchmark Đánh giá, Multimodal RAG, Query Decomposition (RAG)
+
+## [2026-07-24] evolve | 2WikiMultiHopQA (Benchmark)
+→ nối Infrastructure and Hardware Specifications, LLM Wiki API & Local Server, Open Information Extraction (OpenIE)
+
+## [2026-07-24] evolve | HotpotQA (Benchmark)
+→ nối Open Information Extraction (OpenIE), Infrastructure and Hardware Specifications, Full-Context KV cache inference vs RAG Benchmarks
+
+## [2026-07-24] evolve | Open Information Extraction (OpenIE)
+→ nối Knowledge Integration (AI), Infrastructure and Hardware Specifications, LLM Wiki Graph & Search Signals
+
+## [2026-07-24] evolve | Infrastructure and Hardware Specifications
+→ nối AutoGPT System Requirements, Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation, LLM Wiki API & Local Server
+
+## [2026-07-24] ingest | 2026-07-23_240514831_HippoRAG
+→ 6 trang: [[Hippocampus (HippoRAG)]], [[MuSiQue (Benchmark)]], [[2WikiMultiHopQA (Benchmark)]], [[HotpotQA (Benchmark)]], [[Open Information Extraction (OpenIE)]], [[Infrastructure and Hardware Specifications]] · 2-phase 147 facts · verify 0 vòng, pin 1 fact
+
+## [2026-07-24] evolve | LCLM (Latent Context Language Models)
+→ nối Pooling method (LCLM), Latent token, Nén soft-token
+
+## [2026-07-24] evolve | NeuCLIR Dataset
+→ nối ResearchyQuestions Dataset
+
+## [2026-07-24] evolve | Qwen3-4B-Instruct-2507
+→ nối Encoder-decoder compressor, Latent Context Language Models (LCLMs), Nén mô hình ngôn ngữ lớn
+
+## [2026-07-24] evolve | ResearchyQuestions Dataset
+→ nối 2WikiMultiHopQA (Benchmark), HotpotQA (Benchmark), RepLiQA
+
+## [2026-07-24] evolve | Huấn luyện và Quy trình Đào tạo LCLM
+→ nối Huấn luyện tiền liên tục (Continual Pre-training), Latent Context Language Models (LCLMs), Nghiên cứu Kiến trúc và Tối ưu hóa LCLM
+
+## [2026-07-24] evolve | Bandit Learning and Sub-Query Decomposition for Retrieval
+→ nối Query Decomposition for RAG- Balancing Exploration-Exploitation, Query Decomposition (RAG), Thuật toán — Multi-hop & Bandit
+
+## [2026-07-24] ingest | 2026-07-23_251018633_QueryDecomp-Bandit
+→ 3 trang: [[NeuCLIR Dataset]], [[ResearchyQuestions Dataset]], [[Bandit Learning and Sub-Query Decomposition for Retrieval]] · 2-phase 31 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Kỹ thuật Nén KV Cache và Ngữ cảnh
+→ nối Attention Matching (KV Cache Compression), Nén KV Cache, KV Cache Optimization
+
+## [2026-07-24] evolve | Nghiên cứu Kiến trúc và Tối ưu hóa LCLM
+→ nối Architecture Search (LCLM), Pooling method (LCLM), Kiến trúc tìm kiếm (Architecture Search)
+
+## [2026-07-24] evolve | Tài liệu Tham khảo và Hệ sinh thái SOTA liên quan
+→ nối So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA, Encoder-decoder compressor, Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+
+## [2026-07-24] ingest | 2026-07-23_260609659_LCLM-ContextCompression
+→ 6 trang: [[LCLM (Latent Context Language Models)]], [[Qwen3-4B-Instruct-2507]], [[Huấn luyện và Quy trình Đào tạo LCLM]], [[Kỹ thuật Nén KV Cache và Ngữ cảnh]], [[Nghiên cứu Kiến trúc và Tối ưu hóa LCLM]], [[Tài liệu Tham khảo và Hệ sinh thái SOTA liên quan]] · 2-phase 204 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Latent Context Compilation
+→ nối Latent Context Language Models (LCLMs), Encoder-decoder compressor, Nén soft-token
+
+## [2026-07-24] evolve | Các phương pháp Nén Ngữ cảnh và So sánh SOTA
+→ nối So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA, Amortized Compression, Tài liệu Tham khảo và Hệ sinh thái SOTA liên quan
+
+## [2026-07-24] evolve | Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh
+→ nối Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation, Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh, LoRA (Low-Rank Adaptation)
+
+## [2026-07-24] evolve | Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh
+→ nối LLM-as-a-Judge Framework và Các Benchmark Đánh giá, So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA, Các phương pháp Nén Ngữ cảnh và So sánh SOTA
+
+## [2026-07-24] ingest | 2026-07-23_260221221_LatentContextCompilation
+→ 4 trang: [[Latent Context Compilation]], [[Các phương pháp Nén Ngữ cảnh và So sánh SOTA]], [[Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh]], [[Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh]] · 2-phase 54 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Llama 3.1 8B
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Llama 3.1 8B
+→ nối Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh, Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh, LlamaIndex
+
+## [2026-07-24] evolve | Materiality Signal and Volatility Metrics
+→ nối Abnormal Stock Volatility, Realized Volatility
+
+## [2026-07-24] evolve | Financial and Wikipedia Evaluation Datasets
+→ nối 2WikiMultiHopQA (Benchmark), System Implementation and Additional Benchmarks, HotpotQA (Benchmark)
+
+## [2026-07-24] evolve | Experimental Results and Scoring Performance
+→ nối System Implementation and Additional Benchmarks
+
+## [2026-07-24] evolve | System Implementation and Additional Benchmarks
+→ nối LLM Wiki Graph & Search Signals, Infrastructure and Hardware Specifications
+
+## [2026-07-24] evolve | BatchWiCER and Academic References
+→ nối WiCER (Wiki-memory Compile, Evaluate, Refine)
+
+## [2026-07-24] ingest | 2026-07-23_260609877_OnlineWiCER-Streaming
+→ 8 trang: [[Online WiCER]], [[Llama 3.1 8B]], [[Materiality Signal and Volatility Metrics]], [[Scoring and Regret Optimization Formulas]], [[Financial and Wikipedia Evaluation Datasets]], [[Experimental Results and Scoring Performance]], [[System Implementation and Additional Benchmarks]], [[BatchWiCER and Academic References]] · 2-phase 201 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (7 nguồn)
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối Wiki layer (LLM Wiki), Schema (LLM Wiki), LLM Wiki API & Local Server
+
+## [2026-07-24] evolve | Open-Source LLM Wiki Implementations and Guides
+→ nối Công cụ và Thực thi LLM Wiki, LLM Wiki Compiler, 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
+
+## [2026-07-24] ingest | 2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp
+→ 2 trang: [[LLM Wiki Pattern by Andrej Karpathy]], [[Open-Source LLM Wiki Implementations and Guides]] · 2-phase 40 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | WiCER (Wiki-memory Compile, Evaluate, Refine)
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | WiCER (Wiki-memory Compile, Evaluate, Refine)
+→ nối Two-Vault Model (LLM Wiki), Ba thao tác cốt lõi trong LLM Wiki, Index (wiki-index.md)
+
+## [2026-07-24] evolve | Full-Context KV Cache Inference vs RAG Performance
+→ nối Full-Context KV cache inference vs RAG Benchmarks, KV Cache Optimization, GraphRAG-Bench
+
+## [2026-07-24] evolve | RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống
+→ nối RepLiQA, Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh, Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh
+
+## [2026-07-24] ingest | 2026-07-23_260507068_WiCER
+→ 3 trang: [[WiCER (Wiki-memory Compile, Evaluate, Refine)]], [[Full-Context KV Cache Inference vs RAG Performance]], [[RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống]] · 2-phase 140 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | MeanFlow
+→ nối Tham số và Kỹ thuật Tối ưu hóa trong iMF
+
+## [2026-07-24] evolve | Flow Matching
+→ nối Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác, Tham số và Kỹ thuật Tối ưu hóa trong iMF
+
+## [2026-07-24] evolve | Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác
+→ nối Tham số và Kỹ thuật Tối ưu hóa trong iMF, Fastforward Generative Models, ImageNet và Các Tài liệu Tham khảo Liên quan
+
+## [2026-07-24] evolve | Tham số và Kỹ thuật Tối ưu hóa trong iMF
+→ nối ImageNet và Các Tài liệu Tham khảo Liên quan, Cơ chế Attention và Tối ưu hóa Vector trong Transformer
+
+## [2026-07-24] evolve | ImageNet và Các Tài liệu Tham khảo Liên quan
+→ nối ImageNet Benchmark and Datasets, ImageNet Datasets and Benchmarks, Information retrieval
+
+## [2026-07-24] ingest | 2026-07-24_ImprovedMeanFlow
+→ 6 trang: [[Improved MeanFlow (iMF)]], [[MeanFlow]], [[Flow Matching]], [[Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác]], [[Tham số và Kỹ thuật Tối ưu hóa trong iMF]], [[ImageNet và Các Tài liệu Tham khảo Liên quan]] · 2-phase 88 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Community structure
+→ merged (4 nguồn)
+
+## [2026-07-24] evolve | Community structure
+→ nối Ontology (information science)
+
+## [2026-07-24] ingest | Community_structure
+→ 1 trang: [[Community structure]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Cosine similarity
+→ merged (3 nguồn)
+
+## [2026-07-24] ingest | Cosine_similarity
+→ 1 trang: [[Cosine similarity]] · 2-phase 8 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Embedding Cache
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Embedding Cache
+→ nối Full-context KV cache inference, Streaming Knowledge Compilation, SnapKV
+
+## [2026-07-24] ingest | Embedding Cache
+→ 1 trang: [[Embedding Cache]] · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Forgetting curve
+→ merged (3 nguồn)
+
+## [2026-07-24] ingest | Forgetting_curve
+→ 1 trang: [[Forgetting curve]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Graph database
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Graph database
+→ nối Knowledge base, Community Detection (GraphRAG), Hybrid Retrieval (GraphRAG)
+
+## [2026-07-24] ingest | Graph_database
+→ 1 trang: [[Graph database]] · 2-phase 6 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Information retrieval
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Information retrieval
+→ nối Hybrid Retrieval (GraphRAG), Semantic Search, Knowledge Integration (AI)
+
+## [2026-07-24] ingest | Information_retrieval
+→ 1 trang: [[Information retrieval]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Knowledge base
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Expert Systems
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Knowledge base
+→ nối Streaming Knowledge Compilation, GraphRAG-Bench, Entity-Relation Extraction
+
+## [2026-07-24] evolve | Expert Systems
+→ nối Thị giác Máy tính, An toàn AI, Multimodal AI
+
+## [2026-07-24] ingest | Knowledge_base
+→ 2 trang: [[Knowledge base]], [[Expert Systems]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | LCLM (Latent Context Language Models)
+→ nối Latent Context Compilation, Tài liệu Tham khảo và Hệ sinh thái SOTA liên quan, Encoder-decoder compressor
+
+## [2026-07-24] evolve | Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation
+→ nối Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh, RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống, Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM
+
+## [2026-07-24] update | Knowledge Graph
+→ merged (6 nguồn)
+
+## [2026-07-24] evolve | Experimental Results and Scoring Performance of Context Compression
+→ nối Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh, Qwen3-4B-Instruct-2507, Latent Context Compilation
+
+## [2026-07-24] ingest | 2026-07-23_260609659_LCLM-ContextCompression
+→ 3 trang: [[LCLM (Latent Context Language Models)]], [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]], [[Experimental Results and Scoring Performance of Context Compression]] · 2-phase 181 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | Knowledge_graph
+→ 1 trang: [[Knowledge Graph]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Large Language Model
+→ merged (4 nguồn)
+
+## [2026-07-24] evolve | Large Language Model
+→ nối LLM Wiki Compiler, Huấn luyện và Quy trình Đào tạo LCLM, Probabilistic Models (Non-neural)
+
+## [2026-07-24] ingest | Large_language_model
+→ 1 trang: [[Large Language Model]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Leiden algorithm
+→ merged (3 nguồn)
+
+## [2026-07-24] ingest | Leiden_algorithm
+→ 1 trang: [[Leiden algorithm]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Named entity recognition
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Named entity recognition
+→ nối Hybrid Retrieval (GraphRAG), Re-ranking (RAG), Retrieval-Augmented Generation
+
+## [2026-07-24] ingest | Named_entity_recognition
+→ 1 trang: [[Named entity recognition]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Neo4j, Inc
+→ nối Neo4j, NetworkX, NVIDIA
+
+## [2026-07-24] ingest | Neo4j
+→ 1 trang: [[Neo4j, Inc]] · 2-phase 2 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Obsidian (software)
+→ merged (5 nguồn)
+
+## [2026-07-24] ingest | Obsidian_software
+→ 1 trang: [[Obsidian (software)]] · 2-phase 7 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Ontology (information science)
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Ontology (information science)
+→ nối Information retrieval, GFM-RAG
+
+## [2026-07-24] ingest | Ontology_information_science
+→ 1 trang: [[Ontology (information science)]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | PageRank
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | PageRank
+→ nối Thuật toán — Graph Boost (PPR)
+
+## [2026-07-24] ingest | PageRank
+→ 1 trang: [[PageRank]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Personal Knowledge Management
+→ merged (5 nguồn)
+
+## [2026-07-24] evolve | Personal Knowledge Management
+→ nối Wiki layer (LLM Wiki), Ba thao tác cốt lõi trong LLM Wiki
+
+## [2026-07-24] ingest | Personal_knowledge_management
+→ 1 trang: [[Personal Knowledge Management]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Prompt engineering
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Prompt engineering
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Prompt engineering
+→ nối LLM Serving, Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM, Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh
+
+## [2026-07-24] evolve | Prompt engineering
+→ nối Context Bottleneck, Công cụ và Thực thi LLM Wiki, AutoGPT Platform
+
+## [2026-07-24] ingest | Prompt_engineering
+→ 2 trang: [[Prompt engineering]], [[Prompt engineering]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Retrieval-Augmented Generation
+→ merged (11 nguồn)
+
+## [2026-07-24] evolve | Retrieval-Augmented Generation
+→ nối Query Rewriting (RAG), Re-ranking (RAG), RAG-RL
+
+## [2026-07-24] ingest | Retrieval_augmented_generation
+→ 1 trang: [[Retrieval-Augmented Generation]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Semantic Search
+→ merged (6 nguồn)
+
+## [2026-07-24] evolve | Semantic Search
+→ nối Advanced RAG, Retrieval & Search Performance Metrics, Architecture Search (LCLM)
+
+## [2026-07-24] ingest | Semantic_search
+→ 1 trang: [[Semantic Search]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Spaced repetition
+→ merged (3 nguồn)
+
+## [2026-07-24] ingest | Spaced_repetition
+→ 1 trang: [[Spaced repetition]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Online WiCER framework
+→ nối Regret Analysis (Online WiCER), Online WiCER, BatchWiCER and Compilation Architecture
+
+## [2026-07-24] evolve | Finance domain instantiation (Online WiCER)
+→ nối Abnormal Stock Volatility, Online WiCER framework, Wikipedia Domain Instantiation and Evaluation
+
+## [2026-07-24] evolve | BatchWiCER and Compilation Architecture
+→ nối BatchWiCER and Academic References, WiCER (Wiki-memory Compile, Evaluate, Refine), Wiki Compression and Hardware Benchmark
+
+## [2026-07-24] evolve | Wikipedia Domain Instantiation and Evaluation
+→ nối Regret Analysis (Online WiCER), Online WiCER framework, State-aware Marginal Regret Scorer
+
+## [2026-07-24] evolve | Scorers, Baselines, and Inference Benchmarks
+→ nối Experimental Results and Scoring Performance, Online WiCER framework, Finance domain instantiation (Online WiCER)
+
+## [2026-07-24] update | Vector Database
+→ merged (4 nguồn)
+
+## [2026-07-24] ingest | Vector_database
+→ 1 trang: [[Vector Database]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Literature References and Academic Works on WiCER
+→ nối Online WiCER framework, WiCER (Wiki-memory Compile, Evaluate, Refine), BatchWiCER and Academic References
+
+## [2026-07-24] ingest | 2026-07-23_260609877_OnlineWiCER-Streaming
+→ 6 trang: [[Online WiCER framework]], [[Finance domain instantiation (Online WiCER)]], [[BatchWiCER and Compilation Architecture]], [[Wikipedia Domain Instantiation and Evaluation]], [[Scorers, Baselines, and Inference Benchmarks]], [[Literature References and Academic Works on WiCER]] · 2-phase 150 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Zettelkasten
+→ merged (2 nguồn)
+
+## [2026-07-24] ingest | Zettelkasten
+→ 1 trang: [[Zettelkasten]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | full-reingest
+44 ok, 0 fail, 22 skip / 66
+
+## [2026-07-24] lint | 422 trang
+orphan=11 broken=19 stale=0
+
+## [2026-07-24] evolve | Hướng dẫn xây dựng LLM Wiki theo Andrej Karpathy
+→ nối LLM Wiki App (lucasastorian), Kiến trúc ba lớp LLM Wiki, atomicstrata-llm-wiki-compiler
+
+## [2026-07-24] evolve | Tài liệu đọc thêm về Tích hợp Obsidian và Công cụ CLI 2026
+→ nối Obsidian Web Clipper, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] ingest | 2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp
+→ 2 trang: [[Hướng dẫn xây dựng LLM Wiki theo Andrej Karpathy]], [[Tài liệu đọc thêm về Tích hợp Obsidian và Công cụ CLI 2026]] · 2-phase 29 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | 2026-06-21
+→ 1 trang: [[Templater Daily Note Date Function]] · verify 1 vòng, pin 3 fact
+
+## [2026-07-24] update | Embedding Cache
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Embedding Cache
+→ nối vLLM, Cartridges (KV Cache Compression), Long-Context Language Model Inference
+
+## [2026-07-24] ingest | Embedding Cache
+→ 1 trang: [[Embedding Cache]] · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Improved MeanFlow (iMF)
+→ nối Flow Matching và Các Biến Thể Tạo Sinh
+
+## [2026-07-24] evolve | Flow Matching và Các Biến Thể Tạo Sinh
+→ nối Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác, MeanFlow, Tham số và Kỹ thuật Tối ưu hóa trong iMF
+
+## [2026-07-24] evolve | Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính
+→ nối Tài liệu tham khảo và Nghiên cứu Liên quan đến LLM Hallucination, ImageNet và Các Tài liệu Tham khảo Liên quan, Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM
+
+## [2026-07-24] ingest | 2026-07-24_ImprovedMeanFlow
+→ 3 trang: [[Improved MeanFlow (iMF)]], [[Flow Matching và Các Biến Thể Tạo Sinh]], [[Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính]] · 2-phase 90 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Community structure
+→ merged (4 nguồn)
+
+## [2026-07-24] ingest | Community_structure
+→ 1 trang: [[Community structure]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Cosine similarity
+→ merged (3 nguồn)
+
+## [2026-07-24] ingest | Cosine_similarity
+→ 1 trang: [[Cosine similarity]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | Embedding Cache
+→ 1 trang: [[Embedding Cache]] · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Forgetting curve
+→ merged (3 nguồn)
+
+## [2026-07-24] ingest | Forgetting_curve
+→ 1 trang: [[Forgetting curve]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Graph database
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Graph database
+→ nối Traditional Database, NetworkX, GraphRAG-Bench
+
+## [2026-07-24] ingest | Graph_database
+→ 1 trang: [[Graph database]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Information retrieval
+→ merged (2 nguồn)
+
+## [2026-07-24] evolve | Information retrieval
+→ nối Retrieval Encoders, Structured Knowledge Compilation, Small-to-Big Retrieval
+
+## [2026-07-24] ingest | Information_retrieval
+→ 1 trang: [[Information retrieval]] · 2-phase 5 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Knowledge base
+→ merged (3 nguồn)
+
+## [2026-07-24] update | Expert Systems
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Knowledge base
+→ nối Hybrid Retrieval (GraphRAG), Information retrieval, Naive RAG
+
+## [2026-07-24] evolve | Expert Systems
+→ nối Công nghệ Tạo sinh, Học tăng cường, Symbolic Artificial Intelligence
+
+## [2026-07-24] ingest | Knowledge_base
+→ 2 trang: [[Knowledge base]], [[Expert Systems]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Knowledge Graph
+→ merged (6 nguồn)
+
+## [2026-07-24] ingest | Knowledge_graph
+→ 1 trang: [[Knowledge Graph]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Large Language Model
+→ merged (4 nguồn)
+
+## [2026-07-24] evolve | Large Language Model
+→ nối LLM-as-a-Judge Framework và Các Benchmark Đánh giá, Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính, Agentic System with Latent Context
+
+## [2026-07-24] ingest | Large_language_model
+→ 1 trang: [[Large Language Model]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Leiden algorithm
+→ merged (3 nguồn)
+
+## [2026-07-24] ingest | Leiden_algorithm
+→ 1 trang: [[Leiden algorithm]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Named entity recognition
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Named entity recognition
+→ nối Microsoft GraphRAG, Nén ngữ cảnh end-to-end, LLM-as-Judge Evaluation
+
+## [2026-07-24] ingest | Named_entity_recognition
+→ 1 trang: [[Named entity recognition]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | Neo4j
+→ 1 trang: [[Neo4j, Inc]] · 2-phase 1 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Obsidian (software)
+→ merged (5 nguồn)
+
+## [2026-07-24] ingest | Obsidian_software
+→ 1 trang: [[Obsidian (software)]] · 2-phase 7 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Ontology (information science)
+→ merged (3 nguồn)
+
+## [2026-07-24] ingest | Ontology_information_science
+→ 2 trang: [[Ontology (information science)]], [[Applied ontology]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | PageRank
+→ merged (2 nguồn)
+
+## [2026-07-24] ingest | PageRank
+→ 1 trang: [[PageRank]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Personal Knowledge Management
+→ merged (5 nguồn)
+
+## [2026-07-24] ingest | Personal_knowledge_management
+→ 1 trang: [[Personal Knowledge Management]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Prompt engineering
+→ merged (3 nguồn)
+
+## [2026-07-24] evolve | Prompt engineering
+→ nối LLM Wiki Compiler, Nén ngữ cảnh end-to-end, Schema (LLM Wiki)
+
+## [2026-07-24] ingest | Prompt_engineering
+→ 2 trang: [[Prompt engineering]], [[Prompt engineering]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Retrieval Augmented Generation
+→ merged (6 nguồn)
+
+## [2026-07-24] evolve | Retrieval Augmented Generation
+→ nối GraphRAG-Bench, LlamaIndex, Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM
+
+## [2026-07-24] ingest | Retrieval_augmented_generation
+→ 1 trang: [[Retrieval Augmented Generation]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Semantic Search
+→ merged (6 nguồn)
+
+## [2026-07-24] evolve | Semantic Search
+→ nối Structured Knowledge Compilation, Small-to-Big Retrieval
+
+## [2026-07-24] ingest | Semantic_search
+→ 1 trang: [[Semantic Search]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Spaced repetition
+→ merged (3 nguồn)
+
+## [2026-07-24] ingest | Spaced_repetition
+→ 1 trang: [[Spaced repetition]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | Transformer_deep_learning
+→ 1 trang: [[Transformer (deep learning)]] · 2-phase 4 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Vector Database
+→ merged (4 nguồn)
+
+## [2026-07-24] ingest | Vector_database
+→ 1 trang: [[Vector Database]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] update | Zettelkasten
+→ merged (2 nguồn)
+
+## [2026-07-24] ingest | Zettelkasten
+→ 1 trang: [[Zettelkasten]] · 2-phase 3 facts · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] ingest | batch 00_Inbox
+66 mới, 0 bỏ qua
+
+## [2026-07-24] clean | artifacts
+216 trang dọn, 211 giữ nguyên
+
+## [2026-07-24] evolve | Improved MeanFlow (iMF)
+→ nối Tham số và Kỹ thuật Tối ưu hóa trong iMF, Cấu hình và Siêu tham số Huấn luyện iMF, Flow Matching và Các Biến Thể Tạo Sinh
+
+## [2026-07-24] evolve | Flow Matching và Các Biến Thể Tạo Sinh
+→ nối ImageNet và Các Tài liệu Tham khảo Liên quan, Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính, Cấu hình và Siêu tham số Huấn luyện iMF
+
+## [2026-07-24] evolve | Cấu hình và Siêu tham số Huấn luyện iMF
+→ nối Tham số và Kỹ thuật Tối ưu hóa trong iMF, MeanFlow, ImageNet và Các Tài liệu Tham khảo Liên quan
+
+## [2026-07-24] recompile | 2026-07-24_ImprovedMeanFlow
+recompile → 3 trang · 90 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | 2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien
+recompile → 1 trang · 23 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | GraphRAG
+→ nối Thuật toán — Graph Boost (PPR), Full-Context KV Cache Inference vs RAG Performance, RAG truyền thống
+
+## [2026-07-24] recompile | 2026-05-29_Tim_hieu_ve_GraphRAG
+recompile → 1 trang · 15 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | GraphRAG
+→ nối RAG-RL, Query Decomposition for RAG- Balancing Exploration-Exploitation, Naive RAG
+
+## [2026-07-24] recompile | 2026-05-29_Tim_hieu_ve_GraphRAG_v2
+recompile → 1 trang · 15 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | LLM Wiki và Hệ thống Tri thức Cá nhân
+→ nối Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki, LLM Wiki Pattern by Andrej Karpathy, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki
+→ nối Kiến trúc ba lớp LLM Wiki, LLM Wiki Pattern by Andrej Karpathy, LLM Wiki App (lucasastorian)
+
+## [2026-07-24] recompile | 2026-06-20_gist_LLM_Wiki
+recompile → 2 trang · 89 facts (cache) · verify 0v pin 3
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối Hướng dẫn xây dựng LLM Wiki theo Andrej Karpathy, Open-Source LLM Wiki Implementations and Guides, Wiki Index
+
+## [2026-07-24] evolve | Triển khai Thực tế và Hệ sinh thái LLM Wiki
+→ nối Công cụ và Thực thi LLM Wiki, Open-Source LLM Wiki Implementations and Guides, LLM Wiki API & Local Server
+
+## [2026-07-24] recompile | 2026-06-20_gist_LLM_Wiki_2
+recompile → 2 trang · 51 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | ECC (Agent Harness Performance Optimization System)
+→ nối LLM Agents & Frameworks, AutoGPT Platform, Claude Code
+
+## [2026-07-24] evolve | AgentShield
+→ nối Claude Code, CLAUDE, AutoGPT Platform
+
+## [2026-07-24] recompile | 2026-06-20_GitHub_-_affaan-mECC_The_agent_harness_p
+recompile → 2 trang · 128 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | atomicstrata-llm-wiki-compiler
+→ nối llmwiki (Compiler và Hệ sinh thái), LLM Wiki API & Local Server, Open-Source LLM Wiki Implementations and Guides
+
+## [2026-07-24] evolve | llmwiki (Compiler và Hệ sinh thái)
+→ nối Công cụ và Thực thi LLM Wiki, Wiki Compiler, Triển khai Thực tế và Hệ sinh thái LLM Wiki
+
+## [2026-07-24] recompile | 2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T
+recompile → 2 trang · 28 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Understand-Anything
+→ nối llmwiki (Compiler và Hệ sinh thái), LLM Wiki Compiler, Awesome LLM Knowledge Bases
+
+## [2026-07-24] recompile | 2026-06-20_GitHub_-_Egonex-AIUnderstand-Anything_Gr
+recompile → 1 trang · 51 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | LLM Wiki App (lucasastorian)
+→ nối LLM Wiki API & Local Server, Open-Source LLM Wiki Implementations and Guides, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | Obsidian Web Clipper và Công cụ Nạp nguồn LLM Wiki
+→ nối LLM Wiki Operations & System Tools, Công cụ và Thực thi LLM Wiki, LLM Wiki Compiler
+
+## [2026-07-24] evolve | Claude Routines và Quy trình Tự động hóa tri thức
+→ nối Schema CLAUDE, LLM Wiki và Hệ thống Tri thức Cá nhân, Schema (LLM Wiki)
+
+## [2026-07-24] recompile | 2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc
+recompile → 3 trang · 34 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | LLM Wiki App (nashsu)
+→ nối LLM Wiki App (lucasastorian), Công cụ và Thực thi LLM Wiki, LLM Wiki Compiler
+
+## [2026-07-24] evolve | 4-Signal Relevance Model và Phân tích Đồ thị Tri thức
+→ nối LLM Wiki Graph & Search Signals, LLM Wiki Compiler, LLM Wiki API & Local Server
+
+## [2026-07-24] evolve | Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki
+→ nối LLM Wiki Context Window & Budget Control, Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki, LLM Wiki API & Local Server
+
+## [2026-07-24] recompile | 2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr
+recompile → 3 trang · 75 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | AutoGPT System Requirements
+→ nối AutoGPT (GitHub Stats and Installation), AI Agent, Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation
+
+## [2026-07-24] evolve | AutoGPT Platform
+→ nối AutoGPT (GitHub Stats and Installation), LLM Agents & Frameworks, Claude Code
+
+## [2026-07-24] evolve | AutoGPT (GitHub Stats and Installation)
+→ nối Git Version Control for Wikis, Open-Source LLM Wiki Implementations and Guides, LLM Wiki App (lucasastorian)
+
+## [2026-07-24] recompile | 2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut
+recompile → 3 trang · 32 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | SingggggYee-awesome-llm-knowledge-bases
+→ nối Awesome LLM Knowledge Bases, Open-Source LLM Wiki Implementations and Guides, Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM
+
+## [2026-07-24] evolve | Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM
+→ nối Công cụ và Thực thi LLM Wiki, llmwiki (Compiler và Hệ sinh thái), Triển khai Thực tế và Hệ sinh thái LLM Wiki
+
+## [2026-07-24] recompile | 2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg
+recompile → 2 trang · 52 facts (cache) · verify 1v pin 2
+
+## [2026-07-24] evolve | ussumantllm-wiki-compiler-github-repository
+→ nối llmwiki (Compiler và Hệ sinh thái), Open-Source LLM Wiki Implementations and Guides, LLM Wiki App (lucasastorian)
+
+## [2026-07-24] evolve | LLM Wiki Compiler
+→ nối Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki, Wiki Compiler App (ussumant), LLM Wiki App (lucasastorian)
+
+## [2026-07-24] evolve | Claude Code
+→ nối llmwiki (Compiler và Hệ sinh thái), Git Version Control for Wikis, Open-Source LLM Wiki Implementations and Guides
+
+## [2026-07-24] recompile | 2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud
+recompile → 4 trang · 84 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | zhangpelfwiki-compiler (GitHub Repository)
+→ nối Wiki Compiler App (zhangpelf), ussumantllm-wiki-compiler-github-repository, LLM Wiki API & Local Server
+
+## [2026-07-24] recompile | 2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub
+recompile → 1 trang · 4 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối ussumantllm-wiki-compiler-github-repository, Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki, Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM
+
+## [2026-07-24] evolve | Obsidian Web Clipper
+→ nối LLM Wiki Operations & System Tools, LLM Wiki Compiler, Git Version Control for Wikis
+
+## [2026-07-24] evolve | qmd
+→ nối Query Decomposition for RAG- Balancing Exploration-Exploitation, Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM, Bandit Learning and Sub-Query Decomposition for Retrieval
+
+## [2026-07-24] recompile | 2026-06-20_llm-wiki_GitHub
+recompile → 3 trang · 11 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | A-MEM (Agentic Memory)
+→ nối Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA), samflipppy (.brain folder), Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases
+
+## [2026-07-24] recompile | 2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A
+recompile → 1 trang · 4 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Mem0
+→ nối A-MEM (Agentic Memory), LLM Agents & Frameworks, Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki
+
+## [2026-07-24] recompile | 2026-06-21_250419413_Mem0_Building_Production-Ready
+recompile → 1 trang · 5 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Hilbert Kernel Estimator và Khung sinh khối Không mạng
+→ nối Hilbert Kernel Interpolator, Applications of Network-free AI, AI without networks
+
+## [2026-07-24] evolve | Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert
+→ nối AI without networks, Hilbert Kernel Interpolator, Applications of Network-free AI
+
+## [2026-07-24] evolve | Ứng dụng Kiểm soát Tối ưu và Dự đoán Riemann Zeta
+→ nối Hilbert Kernel Interpolator, Applications of Network-free AI, Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert
+
+## [2026-07-24] recompile | 2026-06-21_AI_without_networks
+recompile → 3 trang · 461 facts (cache) · verify 1v pin 2
+
+## [2026-07-24] evolve | Non-neural Network AI and Alternative Approaches
+→ nối Applications of Network-free AI, Probabilistic Models (Non-neural), Network-free AI
+
+## [2026-07-24] recompile | 2026-06-21_Artificial_Intelligence_Breaking_Away_fr
+recompile → 1 trang · 29 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | LLM Wiki API & Local Server
+→ nối Open-Source LLM Wiki Implementations and Guides, llmwiki (Compiler và Hệ sinh thái), LLM Wiki Pattern by Andrej Karpathy
+
+## [2026-07-24] evolve | LLM Wiki Graph & Search Signals
+→ nối Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki, Open-Source LLM Wiki Implementations and Guides, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] recompile | 2026-06-21_httpsrawgithubusercontentcomnashsullm_wi
+recompile → 2 trang · 28 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Hermes Agent
+→ nối AI Agent, OpenHermes-2.5 Benchmark and Reasoning Problems, OpenHermes-2.5 Benchmark and Mathematical Word Problems
+
+## [2026-07-24] evolve | OpenClaw Migration
+→ nối Cài đặt và Triển khai Hermes Agent
+
+## [2026-07-24] evolve | Cài đặt và Triển khai Hermes Agent
+→ nối Hermes Agent Commands, AI Hermes (Nous Research), Hermes 3 (LLM)
+
+## [2026-07-24] recompile | 2026-06-21_httpsrawgithubusercontentcomnousresearch
+recompile → 3 trang · 44 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Bản đồ — Các biến thể RAG SOTA
+→ nối Các thế hệ phát triển RAG (SOTA), RAG-RL, RAG truyền thống
+
+## [2026-07-24] recompile | 2026-06-21_SOTA_RAG_Variants_Overview
+recompile → 1 trang · 28 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | 2026-06-22_radar_Codex_logging_bug_may_write_TB
+recompile → 1 trang · 5 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | 2026-06-22_radar_GLM_52_vs_Opus
+recompile → 1 trang · 5 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | 2026-06-22_radar_Investors_get_real-time_view_o
+recompile → 1 trang · 4 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | 2026-06-23_Desktop_apps_Deno_Docs
+recompile → 1 trang · 6 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Kiến trúc và Lịch sử Tiến hóa Transformer
+→ nối Lịch sử và Tiến hóa của Kiến trúc Transformer, Transformer (deep learning), Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+
+## [2026-07-24] evolve | Cơ chế Attention và Tối ưu hóa Vector trong Transformer
+→ nối Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM, KV Cache Optimization, Context Bottleneck
+
+## [2026-07-24] evolve | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+→ nối Tham số và Kỹ thuật Tối ưu hóa trong iMF, Encoder-decoder compressor, Nghiên cứu Kiến trúc và Tối ưu hóa LCLM
+
+## [2026-07-24] recompile | 2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn
+recompile → 3 trang · 40 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Orca (ADE)
+→ nối AutoGPT (GitHub Stats and Installation), SingggggYee-awesome-llm-knowledge-bases, AutoGPT Platform
+
+## [2026-07-24] recompile | 2026-06-23_GitHub_-_stablyaiorca_Orca_is_the_ADE_fo
+recompile → 1 trang · 11 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Memcached
+→ nối Embedding Cache, Mem0, A-MEM (Agentic Memory)
+
+## [2026-07-24] recompile | 2026-06-23_In_praise_of_memcached
+recompile → 1 trang · 5 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Sakana Fugu
+→ nối AutoGPT, AutoGPT Platform
+
+## [2026-07-24] evolve | Trinity and Conductor
+→ nối Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính, Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM, Kiến trúc và Lịch sử Tiến hóa Transformer
+
+## [2026-07-24] recompile | 2026-06-23_Sakana_Fugu_Guide_2026_Pricing_API_Bench
+recompile → 2 trang · 34 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | MediaCrawler (NanmiCoder)
+→ nối ussumantllm-wiki-compiler-github-repository, Git Version Control for Wikis, Open-Source LLM Wiki Implementations and Guides
+
+## [2026-07-24] recompile | 2026-06-25_GitHub_-_NanmiCoderMediaCrawler_小红书笔记_评论
+recompile → 1 trang · 12 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan
+→ nối Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5, AI Hermes (Nous Research), 2WikiMultiHopQA (Benchmark)
+
+## [2026-07-24] evolve | Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5
+→ nối OpenHermes-2.5 Benchmark and Mathematical Word Problems, OpenHermes-2.5 Benchmark and Reasoning Problems, 2WikiMultiHopQA (Benchmark)
+
+## [2026-07-24] recompile | 2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging
+recompile → 2 trang · 35 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Matryoshka Representation Learning (MRL)
+→ nối Nén mô hình ngôn ngữ lớn, Encoder-decoder compressor, Latent Context Compilation
+
+## [2026-07-24] recompile | 2026-07-23_220513147_Matryoshka
+recompile → 1 trang · 161 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Chain-of-Verification (CoVe)
+→ nối LLM-as-a-Judge Framework và Các Benchmark Đánh giá, LLM Serving, LLM-as-Judge Evaluation
+
+## [2026-07-24] recompile | 2026-07-23_230911495_ChainOfVerification
+recompile → 2 trang · 42 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Hippocampus (HippoRAG)
+→ nối GraphRAG, RAPTOR (RAG), Hybrid Retrieval (GraphRAG)
+
+## [2026-07-24] evolve | Đánh giá và Phân tích Thực nghiệm của HippoRAG
+→ nối Thuật toán — Graph Boost (PPR), Infrastructure and Hardware Specifications, Parahippocampal Regions (HippoRAG)
+
+## [2026-07-24] recompile | 2026-07-23_240514831_HippoRAG
+recompile → 2 trang · 147 facts (cache) · verify 0v pin 1
+
+## [2026-07-24] evolve | Bandit Learning and Sub-Query Decomposition for Retrieval
+→ nối Bản đồ — Các biến thể RAG SOTA, Tổng quan các biến thể RAG SOTA, GraphRAG
+
+## [2026-07-24] evolve | NeuCLIR Dataset
+→ nối RULER (Benchmark), RepLiQA, Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính
+
+## [2026-07-24] evolve | ResearchyQuestions Dataset
+→ nối ImageNet Benchmark and Datasets, MuSiQue (Benchmark), OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan
+
+## [2026-07-24] recompile | 2026-07-23_251018633_QueryDecomp-Bandit
+recompile → 3 trang · 31 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Latent Context Compilation
+→ nối Pooling method (LCLM), Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh, Nén mô hình ngôn ngữ lớn
+
+## [2026-07-24] evolve | Đánh giá Thực nghiệm và Điều kiện Chính quy hóa LCC
+→ nối Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation, Experimental Results and Scoring Performance of Context Compression, Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh
+
+## [2026-07-24] evolve | Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn
+→ nối Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases, Agentic System with Latent Context, Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh
+
+## [2026-07-24] recompile | 2026-07-23_260221221_LatentContextCompilation
+recompile → 3 trang · 54 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | WiCER (Wiki-memory Compile, Evaluate, Refine)
+→ nối Wikipedia Domain Instantiation and Evaluation, Online WiCER, LLM Wiki Pattern by Andrej Karpathy
+
+## [2026-07-24] evolve | RULER (Benchmark)
+→ nối RepLiQA, RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống, 2WikiMultiHopQA (Benchmark)
+
+## [2026-07-24] evolve | LLM-as-Judge Evaluation and Kripke Structure M
+→ nối LM vs LM, Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki, Self-verification (LLM)
+
+## [2026-07-24] recompile | 2026-07-23_260507068_WiCER
+recompile → 3 trang · 140 facts (cache) · verify 1v pin 1
+
+## [2026-07-24] evolve | LCLM (Latent Context Language Models)
+→ nối Latent Context Compilation, Experimental Results and Scoring Performance of Context Compression, LLM Wiki Compiler
+
+## [2026-07-24] evolve | LCLM Architecture Search and Training Datasets
+→ nối Huấn luyện và Quy trình Đào tạo LCLM, Huấn luyện tiền liên tục (Continual Pre-training), Nghiên cứu Kiến trúc và Tối ưu hóa LCLM
+
+## [2026-07-24] evolve | Cartridges and Context Compression SOTA Methods
+→ nối So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA, Các phương pháp Nén Ngữ cảnh và So sánh SOTA, Tài liệu Tham khảo và Hệ sinh thái SOTA liên quan
+
+## [2026-07-24] evolve | LLM Agent and Tool Integration in LCLM
+→ nối Agentic System with Latent Context, Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki, Nghiên cứu Kiến trúc và Tối ưu hóa LCLM
+
+## [2026-07-24] recompile | 2026-07-23_260609659_LCLM-ContextCompression
+recompile → 4 trang · 181 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Online WiCER framework
+→ nối WiCER (Wiki-memory Compile, Evaluate, Refine), BatchWiCER and Academic References, Streaming Knowledge Compilation
+
+## [2026-07-24] evolve | Finance domain instantiation (Online WiCER)
+→ nối Wikipedia Domain Instantiation and Evaluation, Literature References and Academic Works on WiCER, Online WiCER
+
+## [2026-07-24] evolve | Wikipedia Domain Instantiation and Evaluation
+→ nối Online WiCER, BatchWiCER and Academic References, Abnormal Edit Ratio (AER)
+
+## [2026-07-24] evolve | Comparative Benchmarks and Execution Performance of Online WiCER
+→ nối Online WiCER, Wiki Compression and Hardware Benchmark, Regret Analysis (Online WiCER)
+
+## [2026-07-24] recompile | 2026-07-23_260609877_OnlineWiCER-Streaming
+recompile → 4 trang · 150 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Hướng dẫn xây dựng LLM Wiki theo Andrej Karpathy
+→ nối LLM Wiki và Hệ thống Tri thức Cá nhân, Awesome LLM Knowledge Bases, Công cụ và Thực thi LLM Wiki
+
+## [2026-07-24] evolve | LLM Wiki v2 và Các Mở rộng Nâng cao
+→ nối Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki, Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki, LLM Wiki App (lucasastorian)
+
+## [2026-07-24] evolve | Tài liệu Tích hợp Obsidian, CLI và Công cụ AI 2026
+→ nối Tài liệu đọc thêm về Tích hợp Obsidian và Công cụ CLI 2026, Claude Code, Claude Routines và Quy trình Tự động hóa tri thức
+
+## [2026-07-24] recompile | 2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp
+recompile → 3 trang · 29 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Improved MeanFlow (iMF)
+→ nối Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác, ImageNet và Các Tài liệu Tham khảo Liên quan, Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy
+
+## [2026-07-24] evolve | Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy
+→ nối Flow Matching và Các Biến Thể Tạo Sinh, Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác, ImageNet và Các Tài liệu Tham khảo Liên quan
+
+## [2026-07-24] recompile | 2026-07-24_ImprovedMeanFlow
+recompile → 2 trang · 90 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | Community_structure
+recompile → 1 trang · 4 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | Cosine_similarity
+recompile → 1 trang · 5 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Forgetting curve
+→ nối Hippocampal Memory Indexing Theory
+
+## [2026-07-24] recompile | Forgetting_curve
+recompile → 1 trang · 4 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Graph database
+→ nối FalkorDB, Entity-Relation Extraction, Microsoft GraphRAG
+
+## [2026-07-24] recompile | Graph_database
+recompile → 1 trang · 5 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Information retrieval
+→ nối Bandit Learning and Sub-Query Decomposition for Retrieval, Adaptive Retrieval and Classification
+
+## [2026-07-24] recompile | Information_retrieval
+recompile → 1 trang · 5 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Knowledge Base và Hệ Chuyên gia
+→ nối Knowledge Graph, Synthetic Data & Fine-tuning (Knowledge Bases), Knowledge Integration (AI)
+
+## [2026-07-24] recompile | Knowledge_base
+recompile → 1 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Knowledge Graph
+→ nối FalkorDB, Synthetic Data & Fine-tuning (Knowledge Bases), LLM Wiki Graph & Search Signals
+
+## [2026-07-24] recompile | Knowledge_graph
+recompile → 1 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Large Language Model
+→ nối LLM Agent and Tool Integration in LCLM, Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki, LLM Agents & Frameworks
+
+## [2026-07-24] recompile | Large_language_model
+recompile → 1 trang · 4 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | Leiden_algorithm
+recompile → 1 trang · 4 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Named entity recognition
+→ nối Semantic Search, Thị giác Máy tính, Enterprise AI
+
+## [2026-07-24] recompile | Named_entity_recognition
+recompile → 1 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Neo4j, Inc
+→ nối 4-Signal Relevance Model và Phân tích Đồ thị Tri thức, Enterprise AI
+
+## [2026-07-24] recompile | Neo4j
+recompile → 1 trang · 1 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Obsidian (software)
+→ nối Obsidian Web Clipper, Obsidian Web Clipper và Công cụ Nạp nguồn LLM Wiki, Marp
+
+## [2026-07-24] recompile | Obsidian_software
+recompile → 1 trang · 7 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Ontology (information science)
+→ nối Information retrieval, Symbolic Artificial Intelligence
+
+## [2026-07-24] evolve | Applied ontology
+→ nối Symbolic Artificial Intelligence, Wikipedia Domain Instantiation and Evaluation
+
+## [2026-07-24] recompile | Ontology_information_science
+recompile → 2 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | PageRank
+recompile → 1 trang · 4 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Prompt engineering
+→ nối Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki, LLM Wiki Context Window & Budget Control, Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM
+
+## [2026-07-24] evolve | Prompt engineering
+→ nối LLM Agent and Tool Integration in LCLM, LLM Agents & Frameworks, Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation
+
+## [2026-07-24] recompile | Prompt_engineering
+recompile → 2 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Retrieval-Augmented Generation
+→ nối Tổng quan các biến thể RAG SOTA, Multimodal RAG, Query Expansion (RAG)
+
+## [2026-07-24] recompile | Retrieval_augmented_generation
+recompile → 1 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Semantic Search
+→ nối qmd, LLM Wiki Graph & Search Signals, LLM Agent and Tool Integration in LCLM
+
+## [2026-07-24] recompile | Semantic_search
+recompile → 1 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | Spaced_repetition
+recompile → 1 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Kiến trúc Transformer và Biểu diễn Token
+→ nối Lịch sử và Tiến hóa của Kiến trúc Transformer, Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE), Encoder-decoder compressor
+
+## [2026-07-24] recompile | Transformer_deep_learning
+recompile → 1 trang · 4 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Vector Database
+→ nối Graph database, Knowledge Base và Hệ Chuyên gia, FalkorDB
+
+## [2026-07-24] recompile | Vector_database
+recompile → 1 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] evolve | Zettelkasten
+→ nối LLM Wiki và Hệ thống Tri thức Cá nhân, Knowledge Base và Hệ Chuyên gia, Tong-quan-ve-MCP-Second-Brain
+
+## [2026-07-24] recompile | Zettelkasten
+recompile → 1 trang · 3 facts (cache) · verify 0v pin 0
+
+## [2026-07-24] recompile | batch
+63 ok, 1 fail / 64
+
+## [2026-07-24] ingest | 2026-06-21
+→ 1 trang: [[Templater Daily Note và Quy trình Trích xuất Dữ liệu]] · 2-phase 2 facts · verify 1 vòng, pin 6 fact
+
+## [2026-07-24] evolve | Embedding Cache
+→ nối Cơ chế Attention và Tối ưu hóa Vector trong Transformer, Multi-modal Search, Similarity Search
+
+## [2026-07-24] ingest | Embedding Cache
+→ 1 trang: [[Embedding Cache]] · verify 0 vòng, pin 0 fact
+
+## [2026-07-24] evolve | Personal Knowledge Management
+→ nối Knowledge Graph, Knowledge Integration (AI)
+
+## [2026-07-24] recompile | Personal_knowledge_management
+recompile → 1 trang · 3 facts (cache)
+
+## [2026-07-24] update | Improved MeanFlow (iMF)
+→ merged (4 nguồn)
+
+## [2026-07-24] refine | Improved MeanFlow (iMF)
+query-driven: pin 3 fact → Improved MeanFlow (iMF)
+
+## [2026-07-24] query | 
+
+## [2026-07-24] query | 
+
+## [2026-07-24] fix-links | 18 trang
+gỡ 18 link gãy/self

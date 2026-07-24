@@ -19,12 +19,12 @@ Multi-hop Question Answering (QA) là một loại tác vụ Question Answering 
 *   Để giải quyết các tác vụ như vậy, các hệ thống RAG truyền thống thường phải sử dụng nhiều bước truy xuất và tạo sinh [[Large Language Model|LLM]] lặp đi lặp lại (ví dụ: [[IRCoT (Iterative Retrieval with Chain-of-Thought)]]) để ghép nối các đoạn văn bản rời rạc. Tuy nhiên, ngay cả khi được thực hiện hoàn hảo, phương pháp này vẫn thường không đủ cho nhiều kịch bản [[Knowledge Integration (AI)]] phức tạp, đặc biệt là các câu hỏi "path-finding multi-hop questions" yêu cầu tìm kiếm đường dẫn trong mạng lưới kiến thức.
 
 **Giải pháp của [[Thuật toán — Graph Boost (PPR)|HippoRAG]]:**
-[[HippoRAG]] được thiết kế đặc biệt để giải quyết các thách thức của Multi-hop Question Answering (QA) bằng cách:
+HippoRAG được thiết kế đặc biệt để giải quyết các thách thức của Multi-hop Question Answering (QA) bằng cách:
 *   Sử dụng [[Knowledge Graph|Knowledge Graph (KG)]] làm chỉ mục bộ nhớ dài hạn, cho phép lưu trữ các liên kết và hiệp hội giữa các đơn vị kiến thức.
-*   Áp dụng thuật toán [[Personalized PageRank (PPR)]] để khám phá các đường dẫn trong [[Knowledge Graph|KG]] và thực hiện suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] trong một bước truy xuất duy nhất. Điều này giúp [[HippoRAG]] tích hợp thông tin hiệu quả hơn nhiều.
+*   Áp dụng thuật toán [[Personalized PageRank (PPR)]] để khám phá các đường dẫn trong [[Knowledge Graph|KG]] và thực hiện suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] trong một bước truy xuất duy nhất. Điều này giúp HippoRAG tích hợp thông tin hiệu quả hơn nhiều.
 
 **Đánh giá:**
-[[HippoRAG]] đã chứng minh hiệu suất vượt trội trên các benchmark Multi-hop Question Answering (QA) phổ biến như [[MuSiQue (Benchmark)]], [[2WikiMultiHopQA (Benchmark)]] và [[HotpotQA (Benchmark)]].
+HippoRAG đã chứng minh hiệu suất vượt trội trên các benchmark Multi-hop Question Answering (QA) phổ biến như [[MuSiQue (Benchmark)]], [[2WikiMultiHopQA (Benchmark)]] và [[HotpotQA (Benchmark)]].
 
 Xem thêm: Multi-hop & Bandit
 

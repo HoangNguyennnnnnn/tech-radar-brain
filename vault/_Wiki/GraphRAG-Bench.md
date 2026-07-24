@@ -20,7 +20,7 @@ updated: '2026-07-24'
 
 # GraphRAG-Bench
 
-**GraphRAG-Bench** là hệ thống benchmark đầu tiên được thiết kế để đánh giá toàn diện và xác định các điều kiện cụ thể khi nào GraphRAG thực sự vượt trội hơn so với vanilla RAG (RAG truyền thống).
+**GraphRAG-Bench** là hệ thống benchmark đầu tiên được thiết kế để đánh giá toàn diện và xác định các điều kiện cụ thể khi nào [[GraphRAG]] thực sự vượt trội hơn so với vanilla RAG (RAG truyền thống).
 
 Hệ thống benchmark này được đề xuất trong nghiên cứu năm 2026: *"When to use Graphs in RAG"* (arXiv 2506.05690, tác giả Zhishang Xiang et al.).
 
@@ -31,3 +31,15 @@ Kết quả thử nghiệm từ benchmark chỉ ra các đặc điểm hiệu n�
 
 ## Nguồn tài liệu
 - Paper gốc (arXiv 2506.05690): <https://alphaxiv.org/abs/2506.05690>
+
+## Liên quan
+- [[Retrieval Augmented Generation]]
+- [[Graph database]]
+- [[Knowledge base]]
+- [[Full-Context KV Cache Inference vs RAG Performance]]
+- [[Full-Context KV cache inference vs RAG Benchmarks]]
+- [[MuSiQue (Benchmark)]]
+- [[Agentic RAG]]
+- [[GFM-RAG]]
+- [[Corrective RAG]]
+- [[Microsoft GraphRAG]]

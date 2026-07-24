@@ -12,27 +12,36 @@ updated: '2026-07-24'
 
 # atomicstrata-llm-wiki-compiler
 
-atomicstrata/llm-wiki-compiler là một công cụ mã nguồn mở (compiler) hiện thực hóa [[LLM Wiki Pattern by Andrej Karpathy]], chuyển đổi các tài liệu thô (papers, notes, README, transcripts, PDFs, URL) thành một hệ thống [[Knowledge base]] kiểu wiki bằng Markdown có khả năng truy xuất nguồn gốc (citation-traceable), liên kết chéo và phục vụ cho [[AI Agent]].
+Type: software / repository
+Aliases: `llm-wiki-compiler`, `atomicstrata llm-wiki-compiler`, `atomicstrata/llm-wiki-compiler`
 
-### Các tính năng và kiến trúc chính
-- **Pipeline hai pha**: Trích xuất các concept từ tài liệu thô, sau đó sinh ra các trang được định kiểu gồm: *concept*, *entity*, *comparison* và *overview*.
-- **Truy hồi lai (Hybrid Retrieval)**: Kết hợp tìm kiếm semantic chunk, [[Thuật toán — BM25|BM25]] reranking và mở rộng đồ thị liên kết wikilink (`...`) để tạo gói bằng chứng gọn gàng cho [[AI Agent]] và các truy vấn.
-- **Trình duyệt cục bộ**: Lệnh `llmwiki view` mở giao diện trình duyệt đọc-chỉ-định (read-only UI) tích hợp tìm kiếm, metadata trang, khám phá đồ thị và huy hiệu độ tươi của nguồn.
-- **Chính sách kiểm duyệt (Review Policy)**: Giữ lại các trang tự sinh để kiểm duyệt thủ công khi gặp rủi ro về độ tin cậy, mâu thuẫn, schema hoặc nguồn gốc.
-- **Sửa chữa độ tươi (Freshness Repair)**: Lệnh `llmwiki lint`, `llmwiki next` và `llmwiki refresh --stale` giúp phát hiện và sửa chữa các trang cũ/mồ côi mà không cần biên dịch lại toàn bộ nguồn mới không liên quan.
-- **Hệ thống đánh giá (Eval Harness)**: Cung cấp điểm số sức khỏe, độ phủ/độ chính xác của trích dẫn, thống kê ngữ liệu và delta hồi quy.
-- **Tích hợp MCP (Model Context Protocol) và SDK**: Cung cấp `llmwiki serve` để phơi bày các công cụ ingest, compile, query, lint, eval... cho các [[AI Agent]] hỗ trợ MCP, đồng thời cung cấp TypeScript SDK (`createWiki`).
-- **Hỗ trợ [[Open Knowledge Format (OKF)]]**: Cho phép xuất/nhập gói tri thức di động theo chuẩn Google Cloud.
+Trang này ghi nhận các thông số kỹ thuật, cấu trúc mã nguồn và tiến trình phát triển của atomicstrata-llm-wiki-compiler dựa trên nền tảng [[LLM Wiki Pattern by Andrej Karpathy]] do Andrej Karpathy conceptualized.
 
-### Cấu trúc dự án
-- `sources/`: Lưu các tệp nguồn thô.
-- `wiki/`: Lưu các trang markdown đã biên dịch (`concepts/`, `queries/`, `index.md`).
-- `.llmwiki/`: Lưu cấu hình, schema, trạng thái (state.json), các ứng viên chờ duyệt (`candidates/`), lịch sử đánh giá và nhật ký (`log.md`).
+## Thống kê Kho mã và Thành phần Ngôn ngữ
+Kho mã chính thức ghi nhận tổng cộng 1.6k stars, 156 forks, và 11 watchers. Tính đến phiên bản mới nhất v0.10.0 ra mắt ngày 14 tháng 6 năm 2026 (trong tổng số 9 releases), dự án đã đạt mốc 117 commits. Về cấu trúc ngôn ngữ, kho mã phân bổ với 96.2% TypeScript, 3.1% JavaScript và 0.7% các ngôn ngữ khác.
+
+| Thành phần / Chỉ số | Giá trị chi tiết |
+| :--- | :--- |
+| **Tổng số Stars / Forks / Watchers** | 1.6k stars, 156 forks, 11 watchers |
+| **Số lượng Commits & Releases** | 117 commits, 9 releases (v0.10.0 là mới nhất ngày 14/06/2026) |
+| **Phân bổ Ngôn ngữ** | 96.2% TypeScript, 3.1% JavaScript, 0.7% Khác |
+
+## Kiến trúc Thư mục và Yêu cầu Vận hành
+Một dự án tiêu chuẩn cấu trúc dữ liệu bên trong thư mục `.llmwiki/` bao gồm:
+- `sources/`: Lưu trữ các đầu vào thô.
+- `wiki/`: Lưu trữ các file markdown đã được biên dịch.
+- `.llmwiki/`: Chứa trạng thái nội bộ của trình biên dịch (compiler state).
+
+Yêu cầu tối thiểu để vận hành hệ thống là **Node.js 24** hoặc phiên bản mới hơn. Quá trình phát triển tài liệu cục bộ diễn ra trên cổng `3001` sử dụng Node 24 thông qua lệnh `volta run --node 24 npx mint dev --port 3001`. Thư mục `examples/basic/` cung cấp sẵn một wiki mẫu nhỏ để kiểm tra trực tiếp mà không cần cung cấp API key.
+
+## Quy trình Kiểm tra và Đóng góp Mã nguồn
+Trước khi thực hiện commit bất kỳ thay đổi mã nguồn nào, các nhà phát triển bắt buộc phải chạy đầy đủ các lệnh kiểm tra:
+1. `npx tsc --noEmit`
+2. `npm run build`
+3. `npm test`
+4. `npm run fallow:ci`
 
 ## Liên quan
-- [[QMD (Local Search Engine)]]
-- [[Claude Code]]
-- [[Wiki Index]]
-- [[LLM Wiki App (lucasastorian)]]
-- [[Wiki Compiler]]
-- [[Wiki Compiler App (atomicstrata)]]
+- [[Open-Source LLM Wiki Implementations and Guides]]
+- [[LLM Wiki API & Local Server]]
+- [[llmwiki (Compiler và Hệ sinh thái)]]

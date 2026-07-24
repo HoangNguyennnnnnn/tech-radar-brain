@@ -20,6 +20,8 @@ LongBench cung cấp một bộ các tác vụ đa dạng để kiểm tra khả
 [[Latent Context Language Models (LCLMs)]] đã được đánh giá trên LongBench (Benchmark) để chứng minh khả năng nén hiệu quả và duy trì độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] của chúng trên các ngữ cảnh dài.
 
 ## Liên quan
+- [[HotpotQA (Benchmark)]]
+- [[2WikiMultiHopQA (Benchmark)]]
 - [[LangChain]]
 - [[Kiến trúc tìm kiếm (Architecture Search)]]
 - [[MuSiQue (Benchmark)]]

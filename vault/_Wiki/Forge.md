@@ -22,6 +22,7 @@ Forge là bộ công cụ (toolkit) sẵn sàng sử dụng được cung cấp 
 Xem thêm: [[AutoGPT]], [[AutoGPT Classic]], [[LLM Agents & Frameworks]].
 
 ## Liên quan
+- [[AutoGPT System Requirements]]
 - [[Orca (ADE)]]
 - [[Prompt engineering]]
 - [[Hermes Agent]]

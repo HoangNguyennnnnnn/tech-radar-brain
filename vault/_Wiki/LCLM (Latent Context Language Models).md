@@ -11,57 +11,38 @@ updated: '2026-07-24'
 
 # LCLM (Latent Context Language Models)
 
-LCLM (Latent Context Language Models) là một họ các bộ nén (compressor) theo kiến trúc [[Encoder-decoder compressor]] được huấn luyện end-to-end ở quy mô lớn, nhằm giải quyết nút thắt cổ chai về bộ nhớ và độ trễ trong suy luận [[Large Language Model]] (LLM) với ngữ cảnh dài. LCLMs cải thiện đường Pareto frontier về hiệu suất tác vụ tổng quát, tốc độ nén và mức sử dụng bộ nhớ cao nhất.
+- **Type**: Core Architecture & Compression Framework
+- **Summary**: Mô hình ngôn ngữ ngữ cảnh tiềm ẩn (LCLM (Latent Context Language Models)) sử dụng kiến trúc encoder-decoder (0.6B-encoder, 4B-decoder) để nén văn bản với tỷ lệ cao ($1:4$, $1:8$, $1:16$), giảm đáng kể thời gian sinh token đầu tiên (Time to First Token - TTFT).
+- **Aliases**: LCLM family, Latent Context Language Models, LCLM 0.6B-4B.
 
-**Mục tiêu và Vấn đề giải quyết:**
-Các [[Large Language Model]] hiện đại thường gặp khó khăn khi xử lý ngữ cảnh dài do sự phát triển của [[KV Cache]], dẫn đến hạn chế về bộ nhớ và độ trễ. Các phương pháp [[Nén KV Cache]] hiện có thường làm giảm chất lượng mô hình hoặc yêu cầu thời gian và tài nguyên tính toán đáng kể, đồng thời không tương thích với các công cụ suy luận sản xuất hiện đại như [[vLLM]] hay [[SGLang]]. LCLM (Latent Context Language Models) được phát triển để khắc phục những hạn chế này.
+## Kiến trúc và Phương pháp Nén Ngữ Cảnh Tiềm Ẩn
+Họ mô hình LCLM được huấn luyện tiền liên tục liên tục (continual pre-training) trên hơn $350\mathrm{B}$ token với các tỷ lệ nén $1:4$, $1:8$, và $1:16$ (tương ứng với việc loại bỏ $93.75\%$ token đầu vào ở tỷ lệ $16\times$ và $87.5\%$ ở tỷ lệ $8\times$). Qwen3-0.6B được sử dụng làm kiến trúc nền tảng cho cả encoder và decoder. Trong các thí nghiệm chính, hệ thống sử dụng Qwen3-Embedding-0.6B làm encoder và [[Qwen3-4B-Instruct-2507]] làm decoder.
 
-**Kiến trúc:**
-Một LCLM bao gồm:
-*   **Encoder:** Ánh xạ các khối token đầu vào dài thành một chuỗi [[Latent token]] ngắn hơn.
-*   **Pooling method:** Một toán tử tổng hợp các hidden state từ cửa sổ encoder thành các [[Latent token]].
-*   **Adapter:** Một thành phần để chiếu (project) các embedding từ encoder sang không gian embedding của decoder.
-*   **Decoder:** Tiêu thụ các [[Latent token]] này như một ngữ cảnh tiềm ẩn (latent context).
+Quá trình tìm kiếm kiến trúc (architecture search) chỉ ra rằng cấu hình tối ưu ở quy mô lớn sử dụng cửa sổ encoder $W = 1024$, cơ chế mặt nạ nhân quả (causal masking) thay vì chú ý hai chiều (bidirectional attention) do đạt mất mát tiền huấn luyện thấp hơn, cùng với bộ điều hợp MLP (MLP-only adapter) giúp giảm thiểu khối lượng tính toán nhưng vẫn vượt trội so với adapter dựa trên cơ chế attention. Đối với toán tử gộp (pooling operator), phép gộp trung bình (mean pooling) chiếm ưu thế nhỏ ở tỷ lệ nén $16\times$, trong khi phép nối (concat pooling) duy trì biểu diễn đầy đủ từng token bằng cách ghép các trạng thái ẩn encoder liên tiếp thành vector chiều $N d_{enc}$ và vượt trội hơn một chút ở tỷ lệ nén $4\times$.
 
-**Đào tạo và Phát triển:**
-*   **[[Kiến trúc tìm kiếm (Architecture Search)]]:** Các nhà nghiên cứu đã thực hiện một quá trình tìm kiếm kiến trúc quy mô lớn để xác định các lựa chọn thiết kế tối ưu cho các mô hình nén encoder-decoder.
-*   **[[Huấn luyện tiền liên tục (Continual Pre-training)]]:** Một họ các mô hình LCLM (encoder 0.6B, decoder 4B) đã được huấn luyện tiền liên tục trên hơn 350 tỷ token, với các tỷ lệ nén 1:4, 1:8 và 1:16. Decoder được sử dụng là [[Qwen3-4B-Instruct-2507]].
+Cấu hình chi tiết của các giai đoạn huấn luyện (Stages 0–3) tuân thủ các thông số sau:
+- **Tốc độ học tối đa (Peak LR)**: Encoder ở Stage 1 là $6.0\times 10^{-5}$, Stage 2 là $6.0\times 10^{-5}$, Stage 3 là $3.0\times 10^{-5}$. Adapter ở Stage 0 là $1.0\times 10^{-3}$, Stage 1 là $6.0\times 10^{-5}$, Stage 2 là $6.0\times 10^{-5}$, Stage 3 là $3.0\times 10^{-5}$. LLM ở Stage 2 là $1.0\times 10^{-5}$ và Stage 3 là $3.0\times 10^{-5}$.
+- **Lịch trình LR**: Sử dụng 5% bước làm ấm (warmup steps) với suy giảm cosine đến $1.0\times 10^{-6}$. Bộ tối ưu hóa là AdamW với $\beta_1 = 0.9$ và $\beta_2 = 0.95$.
+- **Quy mô Batch và Trình tự**: Kích thước batch toàn cục (global batch size) của LLM là $4$ triệu token với chiều dài chuỗi đặt ở $16384$ token.
 
-**Ưu điểm:**
-*   **Hiệu suất cao:** Đạt được chất lượng nén cao trong khi vẫn nhanh và tiết kiệm bộ nhớ.
-*   **Tương thích:** Hoàn toàn tương thích với các framework suy luận mã nguồn mở hiện đại.
-*   **Bảo toàn chất lượng:** Có khả năng bảo toàn hiệu suất của decoder trong khi giảm bộ nhớ sử dụng cho ngữ cảnh đầu vào.
-*   **Nén song song:** Quá trình nén có thể được song song hóa.
+## Hiệu năng và Kết quả Đánh giá Benchmark
+Các đo lường về bộ nhớ GPU đỉnh và thời gian sinh token đầu tiên (Time to First Token - TTFT) được thực hiện trên cùng một GPU H200 (giới hạn bộ nhớ $141\mathrm{GB}$) với trung bình qua $30$ lần đo và $20$ bước làm ấm. Mô hình LCLM 0.6B-4B đạt tốc độ TTFT nhanh hơn $8.8\times$ trên benchmark [[RULER (Benchmark)]] ở ngữ cảnh $4\text{k}$, và nhanh hơn $5.2\times$ trên [[LongBench (Benchmark)]] ở ngữ cảnh $64\text{k}$ so với các phương pháp cơ sở.
 
-**Ứng dụng:**
-LCLM (Latent Context Language Models) đóng vai trò là xương sống hiệu quả cho các [[AI Agent]] có tầm nhìn dài (long-horizon agents), cho phép agent lướt qua một ngữ cảnh dài đã nén và mở rộng các phân đoạn liên quan theo yêu cầu, đặc biệt hữu ích cho các tác vụ "needle-in-the-haystack".
+| Biến thể / Phương pháp | Tỷ lệ nén | Ngữ cảnh | Điểm RULER / LongBench tương ứng |
+| :--- | :---: | :---: | :--- |
+| **Qwen 4B Instruct** (Baseline) | $1\times$ | $4\text{k}$ | RULER: $94.41$ |
+| **LCLM 0.6B-4B (Mean)** | $16\times$ | $4\text{k}$ | RULER: $75.06$ |
+| **KVzip** | $8\times$ | $4\text{k}$ | RULER: $90.27$ |
+| **AM-Fast** | $8\times$ | $4\text{k}$ | RULER: $89.63$ |
+| **LCLM 0.6B-4B (Concat)** | $4\times$ | $8\text{k}$ | RULER: $91.50$ |
+| **SnapKV-QA** | $16\times$ | $16\text{k}$ | RULER: $61.96$ |
+| **LCLM 0.6B-4B (Mean)** | $16\times$ | LongBench (en16) | LongBench En: $39.08$ |
 
-**Liên kết:**
-*   [[Nén ngữ cảnh end-to-end]]
-*   [[Nén soft-token]]
-*   [[Nén KV Cache]]
-*   [[Context Bottleneck]]
-*   [[KV Cache]]
-*   [[Latent token]]
-*   [[Encoder-decoder compressor]]
-*   [[Kiến trúc tìm kiếm (Architecture Search)]]
-*   [[Huấn luyện tiền liên tục (Continual Pre-training)]]
-*   [[Pooling method (LCLM)]]
-*   [[Adapter (LCLM)]]
-*   [[Qwen3-4B-Instruct-2507]]
-*   [[RULER (Benchmark)]]
-*   [[LongBench (Benchmark)]]
-*   [[NVIDIA]] (H200)
-*   [[Hugging Face]]
+Bên cạnh đó, mô hình tích hợp [[LCLM agent]] phân đoạn đầu vào thành các khối cố định $512$ token để nén và cung cấp công cụ `EXPAND(i)` cho phép mô hình truy xuất lại văn bản gốc của đoạn, giúp cải thiện đáng kể hiệu suất trên các tác vụ tìm kiếm kim đáy trong cỏ (Needle-in-a-Haystack) của [[RULER (Benchmark)]].
+
+---
 
 ## Liên quan
-- [[LLM Wiki Pattern by Andrej Karpathy]]
-- [[Long-Context Language Model Inference]]
-- [[LongBench (Benchmark)]]
-- [[RULER (Benchmark)]]
-- [[Agentic System with Latent Context]]
-- [[Architecture Search (LCLM)]]
-- [[Latent Context Language Models (LCLMs)]]
-- [[Amortized Compression]]
-- [[LLMLingua]]
-- [[Nén mô hình ngôn ngữ lớn]]
+- [[LLM Wiki Compiler]]
+- [[Experimental Results and Scoring Performance of Context Compression]]
+- [[Latent Context Compilation]]

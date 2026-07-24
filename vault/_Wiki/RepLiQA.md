@@ -26,6 +26,10 @@ RepLiQA được sử dụng làm môi trường thử nghiệm chính để đ�
 **Liên quan:** [[WiCER]], [[Compilation Gap]], [[Full-context KV cache inference]], [[Attention Dilution]], [[Information Loss (Compilation)]], [[Policygenius (Corpus)]], [[Large Language Model]].
 
 ## Liên quan
+- [[RULER (Benchmark)]]
+- [[NeuCLIR Dataset]]
+- [[RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống]]
+- [[ResearchyQuestions Dataset]]
 - [[Multi-hop Question Answering (QA)]]
 - [[HotpotQA (Benchmark)]]
 - [[2WikiMultiHopQA (Benchmark)]]

@@ -17,6 +17,7 @@ import math
 import os
 import re
 from collections import Counter
+from collections.abc import Iterable
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -733,7 +734,11 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
         for t in link_targets:
             # Quy về title chuẩn: trùng tên, hoặc khớp alias/acronym/ký-hiệu của 1 trang.
             canon = t if t in titles else (amap.get(_norm_name(t)) or amap.get(_acronym(t)))
-            if canon in titles and canon != p.title:
+            # Self-link ([[Trang này]] trên chính trang) = hỏng UX → broken để fix-links gỡ.
+            if (canon or t) == p.title or (canon and canon.casefold() == p.title.casefold()):
+                rep.broken_links.append(f"{p.title} → [[{t}]]")
+                broken_by[t] += 1
+            elif canon in titles and canon != p.title:
                 inbound[canon] += 1                  # alias link vẫn tính inbound cho trang đích
             elif t in all_titles:
                 pass                                 # link tới nguồn raw — hợp lệ
@@ -758,9 +763,17 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
             if s.startswith(("http://", "https://")) and s not in captured_urls:
                 rep.untraceable_sources.append(f"{p.title} → {s}")
         # Compounding-hallucination guard: trang LLM tự viết (type=note) chưa người duyệt.
+        # Bỏ topic radar (type=note + draft cố ý, hàng trăm trang) — không phải write-back cá nhân.
         if str(p.meta.get("type")) == "note" and \
                 str(p.meta.get("status", "draft")) not in ("review", "evergreen"):
-            rep.unreviewed_writeback.append(p.title)
+            tags = p.meta.get("tags") or []
+            tag_l = [str(t).lower() for t in (tags if isinstance(tags, list) else [tags])]
+            is_radar = (
+                p.title.startswith(("Radar —", "Radar -", "Bảng tin nổi cộm"))
+                or any("radar" in t for t in tag_l)
+            )
+            if not is_radar:
+                rep.unreviewed_writeback.append(p.title)
         upd = str(p.meta.get("updated", ""))
         try:
             d = datetime.date.fromisoformat(upd[:10])
@@ -805,11 +818,10 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
 
 
 def unlink_broken_links(vault: str | Path, *, apply: bool = False) -> dict:
-    """Gỡ [[wikilink]] TRỎ TỚI trang KHÔNG tồn tại (dangling) → chữ thường (0 LLM).
+    """Gỡ [[wikilink]] gãy: dangling (không có trang) + self-link → chữ thường (0 LLM).
 
-    Root-cause 'vẫn bị link gãy': ingest/LLM hay tạo [[Khái niệm tiếng Anh]] chưa có trang. Hàm này
-    dùng CHÍNH broken-list của ``lint`` (đã loại link nguồn raw + alias hợp lệ → an toàn, chỉ chạm
-    link thật sự gãy): [[t]] → t, [[t|nhãn]] → nhãn. Dry-run mặc định; ``apply`` mới ghi + reindex.
+    Root-cause: ingest/LLM hay tạo [[Khái niệm chưa có]] hoặc bọc [[Tên trang đang viết]].
+    Dùng broken-list của ``lint`` (đã loại link nguồn raw + alias hợp lệ). Dry-run mặc định.
     """
     import frontmatter
 
@@ -820,6 +832,13 @@ def unlink_broken_links(vault: str | Path, *, apply: bool = False) -> dict:
         if not sep:
             continue
         per_page.setdefault(page.strip(), set()).add(tgt.rstrip("]").strip())
+
+    # Self-link đôi khi lint bắt bằng title; bổ sung quét trực tiếp để chắc chắn gỡ hết.
+    for p in iter_wiki_pages(vault):
+        for raw in p.wikilinks:
+            t = raw.split("|")[0].strip().split("#", 1)[0].strip()
+            if t == p.title or t.casefold() == p.title.casefold():
+                per_page.setdefault(p.title, set()).add(t)
 
     wdir = wiki_dir(vault)
     changed_pages = 0
@@ -845,7 +864,7 @@ def unlink_broken_links(vault: str | Path, *, apply: bool = False) -> dict:
 
     if apply and changed_pages:
         rebuild_index(vault)
-        log_event(vault, "fix-links", f"{changed_pages} trang", f"gỡ {unlinked} link gãy")
+        log_event(vault, "fix-links", f"{changed_pages} trang", f"gỡ {unlinked} link gãy/self")
     return {"pages": changed_pages, "unlinked": unlinked,
             "targets": sorted({t for s in per_page.values() for t in s})}
 
@@ -902,21 +921,12 @@ def weak_ties(
 
 
 def forgotten_sources(vault: str | Path, *, limit: int = 30) -> list[str]:
-    """Note raw trong 00_Inbox CHƯA từng ingest (không có trong ledger) → 'bị bỏ quên'."""
-    import json
-
-    seen: set = set()
-    ledger_file = _ingest_ledger(vault)
-    if ledger_file.exists():
-        try:
-            seen = {Path(k).resolve() for k in json.loads(ledger_file.read_text(encoding="utf-8"))}
-        except (ValueError, OSError):
-            seen = set()
+    """Note raw trong 00_Inbox CHƯA từng ingest (frontmatter/ledger) → 'bị bỏ quên'."""
     inbox = (Path(vault) / "00_Inbox").resolve()
     out: list[str] = []
     for n in all_notes_outside_wiki(vault):
         rp = n.path.resolve()
-        if inbox in rp.parents and rp not in seen:
+        if inbox in rp.parents and not is_source_ingested(vault, rp):
             out.append(n.title)
     return sorted(out)[:limit]
 
@@ -1175,6 +1185,71 @@ def _normalize_wikilinks(body: str) -> str:
     return body
 
 
+# [[target]] / [[target|label]] / [[target#heading|label]] — group1=target(+#?), group2=label?
+_SANITIZE_LINK_RE = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
+
+
+@dataclass(frozen=True)
+class LinkSanitizeCtx:
+    """Vũ trụ đích [[link]] hợp lệ khi ghi trang (wiki + raw + batch peers)."""
+
+    allowed: set[str]
+    alias_map: dict[str, str]  # _norm_name / acronym → title
+
+
+def build_link_sanitize_ctx(
+    vault: str | Path, *, extra_titles: Iterable[str] = (),
+) -> LinkSanitizeCtx:
+    """allowed = trang wiki + note raw + tiêu đề batch (peer cùng lần ingest)."""
+    pages = list(iter_wiki_pages(vault))
+    allowed = {p.title for p in pages} | {n.title for n in all_notes_outside_wiki(vault)}
+    for t in extra_titles:
+        if t := safe_title(str(t)):
+            allowed.add(t)
+    return LinkSanitizeCtx(allowed=allowed, alias_map=_alias_map(pages))
+
+
+def sanitize_wikilinks(
+    body: str,
+    *,
+    page_title: str,
+    allowed: set[str],
+    alias_map: dict[str, str] | None = None,
+) -> str:
+    """Gỡ self-link + dangling → chữ thường (0 LLM). Giữ link resolve được tới trang/raw khác.
+
+    Root-cause: LLM hay (1) bọc tên trang đang viết thành ``[[Trang này]]``, (2) ``[[Local SSDs]]``
+    cho cụm từ chung chưa có trang. Web/Obsidian rồi bấm vào trang ma / tự vòng. Idempotent.
+    """
+    amap = alias_map or {}
+    page_cf = (page_title or "").casefold()
+    allowed_cf = {a.casefold(): a for a in allowed}
+
+    def _resolve(raw: str) -> str | None:
+        t = raw.split("#", 1)[0].strip()
+        if not t:
+            return None
+        if t in allowed:
+            return t
+        if (hit := allowed_cf.get(t.casefold())):
+            return hit
+        if (n := _norm_name(t)) and (canon := amap.get(n)) and canon in allowed:
+            return canon
+        if (ac := _acronym(t)) and (canon := amap.get(ac)) and canon in allowed:
+            return canon
+        return None
+
+    def _repl(m: re.Match[str]) -> str:
+        target, label = m.group(1).strip(), m.group(2)
+        display = (label if label is not None else target).strip()
+        canon = _resolve(target)
+        if canon is None or canon.casefold() == page_cf:
+            return display
+        return m.group(0)
+
+    return _SANITIZE_LINK_RE.sub(_repl, _normalize_wikilinks(body))
+
+
 def _strip_leading_frontmatter(text: str) -> str:
     """LLM đôi khi trả kèm khối '---...---' dù bị cấm → bỏ, tránh write_page tạo frontmatter kép."""
     m = re.match(r"^---\s*\n.*?\n---\s*\n?", text, re.DOTALL)
@@ -1209,14 +1284,21 @@ def write_page(
     tags: list[str] | None = None,
     status: str = "draft",
     aliases: list[str] | None = None,
+    link_ctx: LinkSanitizeCtx | None = None,
 ) -> dict:
     """Ghi/cập nhật 1 trang wiki + rebuild index. Dùng chung cho ingest & save_page.
 
     KHÔNG gọi LLM. Trả {page, action}. ``aliases`` (chuẩn Obsidian) → khớp link viết tắt/đồng nghĩa.
+    Mọi body qua ``sanitize_wikilinks``: gỡ self-link + dangling (chỉ giữ link trang/raw thật).
+    ``link_ctx``: truyền từ batch ingest để peer cùng lần vẫn link được trước khi ghi xong.
     """
     title = canonical_title(vault, safe_title(title))   # ngăn case-collision (tái dùng bản cũ)
     page_file = wiki_dir(vault) / f"{title}.md"
     action = "updated" if page_file.exists() else "created"
+    ctx = link_ctx or build_link_sanitize_ctx(vault, extra_titles=[title])
+    body = sanitize_wikilinks(
+        body, page_title=title, allowed=ctx.allowed | {title}, alias_map=ctx.alias_map,
+    )
     meta = {
         "type": page_type,
         "tags": tags or [f"type/{page_type}"],
@@ -1245,6 +1327,183 @@ def _src_hash(src: Note) -> str:
     import hashlib
 
     return hashlib.sha1(src.body.encode("utf-8")).hexdigest()
+
+
+def _ledger_key(vault: str | Path, path: str | Path) -> str:
+    """Key ổn định cho ledger: path tương đối vault, luôn '/' (không phụ thuộc CWD / OS).
+
+    Trước đây `str(src.path)` lúc relative lúc absolute → web (cwd=web/) resolve sai → note
+    ĐÃ nạp hiện 'chưa nạp'. Chuẩn hoá: bỏ tiền tố tên thư mục vault nếu key kiểu repo-relative
+    (`vault/00_Inbox/...` → `00_Inbox/...`), tuyệt đối → relative_to(vault).
+    """
+    vault_r = Path(vault).resolve()
+    raw = str(path).replace("\\", "/")
+    p = Path(raw)
+    if p.is_absolute():
+        try:
+            return p.resolve().relative_to(vault_r).as_posix()
+        except ValueError:
+            return p.as_posix()
+    # Relative: có thể là `00_Inbox/x.md` (đúng) hoặc `vault/00_Inbox/x.md` (repo-relative cũ).
+    parts = list(Path(raw).parts)
+    while parts and parts[0] == vault_r.name:
+        parts = parts[1:]
+    return Path(*parts).as_posix() if parts else Path(".").as_posix()
+
+
+def _load_ledger(vault: str | Path, *, rewrite: bool = True) -> dict[str, str]:
+    """Đọc ledger + gộp key cũ (abs/rel/backslash) về dạng vault-relative posix."""
+    import json
+
+    ledger_file = _ingest_ledger(vault)
+    raw: dict[str, str] = {}
+    if ledger_file.exists():
+        try:
+            raw = json.loads(ledger_file.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            raw = {}
+    out: dict[str, str] = {}
+    for k, h in raw.items():
+        if not isinstance(k, str) or not isinstance(h, str):
+            continue
+        out[_ledger_key(vault, k)] = h
+    # Tự migrate file nếu key cũ lệch → lần sau mọi process (kể cả cwd khác) đọc đúng.
+    if rewrite and out and set(out) != set(raw):
+        _save_ledger(vault, out)
+    return out
+
+
+def _save_ledger(vault: str | Path, ledger: dict[str, str]) -> None:
+    import json
+
+    ledger_file = _ingest_ledger(vault)
+    try:
+        ledger_file.parent.mkdir(parents=True, exist_ok=True)
+        ledger_file.write_text(json.dumps(ledger, ensure_ascii=False, indent=0), encoding="utf-8")
+    except OSError:
+        pass
+
+
+def _resolve_in_vault(vault: str | Path, path: str | Path) -> Path:
+    """Resolve path note trong vault — chịu abs, vault-relative, hoặc cwd-relative `vault/...`.
+
+    Tránh ghép đôi: `vault` + `vault/00_Inbox/x.md` → `vault/vault/00_Inbox/...` (ảo) khiến
+    is_source_ingested luôn False dù ledger/frontmatter đúng.
+    """
+    vault_r = Path(vault).resolve()
+    p = Path(path)
+    if p.is_absolute():
+        return p.resolve()
+    # 1) Đã là path trong vault (00_Inbox/x.md).
+    cand = vault_r / p
+    if cand.exists():
+        return cand.resolve()
+    # 2) Bỏ tiền tố tên thư mục vault (repo-relative / glob từ Path('vault/00_Inbox')).
+    parts = list(p.parts)
+    while parts and parts[0] == vault_r.name:
+        parts = parts[1:]
+    if parts:
+        cand2 = vault_r / Path(*parts)
+        if cand2.exists():
+            return cand2.resolve()
+    # 3) Resolve theo CWD (hiếm).
+    try:
+        resolved = p.resolve()
+        if resolved.exists():
+            return resolved
+    except OSError:
+        pass
+    return cand  # caller xử lý NotFound
+
+
+def is_source_ingested(
+    vault: str | Path, path: str | Path, *, content_hash: str | None = None,
+) -> bool:
+    """Đã nạp? Frontmatter `wiki_status: ingested` (nguồn sự thật, đồng bộ MCP/web) HOẶC ledger.
+
+    Nếu truyền `content_hash`: chỉ coi đã nạp khi hash khớp (nguồn đổi → phải nạp lại).
+    Không truyền hash (UI list): frontmatter/ledger có mặt là đủ.
+    """
+    p = _resolve_in_vault(vault, path)
+    # 1) Frontmatter trên note — nhìn thấy trong Obsidian/MCP, không phụ thuộc CWD.
+    try:
+        note = load_note(p)
+        if str(note.meta.get("wiki_status", "")).lower() == "ingested":
+            if content_hash is None:
+                return True
+            if note.meta.get("ingested_hash") == content_hash:
+                return True
+    except (OSError, ValueError):
+        pass
+    # 2) Ledger (idempotent skip + tương thích bản cũ).
+    key = _ledger_key(vault, p)
+    h = _load_ledger(vault).get(key)
+    if h is None:
+        return False
+    return content_hash is None or h == content_hash
+
+
+def mark_source_ingested(
+    vault: str | Path, path: str | Path, content_hash: str | None = None,
+) -> dict:
+    """Đóng dấu nguồn ĐÃ nạp: frontmatter trên note + ledger (canonical key).
+
+    Chỉ ghi 3 field meta (`wiki_status` / `ingested_at` / `ingested_hash`) — KHÔNG đụng body.
+    Dùng chung CLI / web / MCP → mọi mặt đồng bộ.
+    """
+    import datetime as _dt
+
+    p = _resolve_in_vault(vault, path)
+    if content_hash is None:
+        try:
+            content_hash = _src_hash(load_note(p))
+        except (OSError, ValueError):
+            content_hash = ""
+    # Frontmatter stamp (nguồn sự thật cho UI/MCP).
+    stamped = False
+    try:
+        note = load_note(p)
+        note.meta["wiki_status"] = "ingested"
+        note.meta["ingested_at"] = _dt.date.today().isoformat()
+        if content_hash:
+            note.meta["ingested_hash"] = content_hash
+        save_note(note)
+        stamped = True
+    except (OSError, ValueError):
+        stamped = False
+    # Ledger (skip khi hash chưa đổi).
+    key = _ledger_key(vault, p)
+    ledger = _load_ledger(vault)
+    ledger[key] = content_hash or ledger.get(key, "")
+    _save_ledger(vault, ledger)
+    return {"path": key, "stamped": stamped, "hash": content_hash}
+
+
+def mark_sources_from_cites(vault: str | Path, sources: list[str] | None) -> list[str]:
+    """Từ `sources=` của wiki_save/update → đóng dấu raw Inbox khớp slug (luồng MCP Antigravity)."""
+    if not sources:
+        return []
+    inbox = Path(vault).resolve() / "00_Inbox"
+    if not inbox.is_dir():
+        return []
+    marked: list[str] = []
+    for s in sources:
+        # "[[slug|nhãn]]" hoặc "slug" hoặc path tương đối.
+        m = re.search(r"\[\[([^\]|#]+)", str(s))
+        slug = (m.group(1) if m else str(s)).strip()
+        if not slug:
+            continue
+        cand = inbox / f"{Path(slug).name}.md"
+        if not cand.exists():
+            # slug có thể đã là tên file không đuôi, hoặc path `00_Inbox/x.md`
+            alt = Path(vault).resolve() / slug
+            if alt.suffix != ".md":
+                alt = alt.with_suffix(".md") if alt.suffix == "" else alt
+            cand = alt if alt.exists() else inbox / f"{slug}.md"
+        if cand.exists() and "00_Inbox" in cand.parts:
+            mark_source_ingested(vault, cand)
+            marked.append(_ledger_key(vault, cand))
+    return marked
 
 
 # ── WiCER + phân rã đa-trang: 1 nguồn → NHIỀU trang wiki liên kết (đúng LLM-Wiki) ──
@@ -1284,8 +1543,11 @@ def _compile_prompt(
         "(người/sản phẩm/kỹ thuật/thuật ngữ).\n"
         "- Diễn giải tiếng Việt, giữ thuật ngữ tiếng Anh; TÍCH HỢP không chép; gắn cờ "
         "'> ⚠️ Mâu thuẫn:' nếu trái claim cũ.\n"
-        "- Nối các trang bằng [[Tên trang]] (trang mới lẫn trang ĐÃ CÓ khi liên quan), "
-        "ưu tiên 2 chiều.\n"
+        "- Nối các trang bằng [[Tên trang]] CHỈ khi đích có trong danh sách ĐÃ CÓ bên dưới "
+        "HOẶC là trang bạn tạo cùng lần (các khối === PAGE ===). "
+        "KHÔNG bọc tên trang đang viết thành [[link]] (self-link). "
+        "KHÔNG [[link]] cụm từ chung / phần cứng / hành động (vd 'local SSDs', 'logging') "
+        "nếu chưa có trang — viết chữ thường.\n"
         f"\n# Trang ĐÃ CÓ (chỉ dùng đúng tên này khi link trang cũ):\n{avail}\n"
         f"{pin_block}{con_block}"
         f"\n# NGUỒN: {src.title}\n{src.body[:_SRC_LIMIT]}\n\n"
@@ -1398,6 +1660,8 @@ def _write_pages_evolving(
     Sau khi ghi xong tất cả → evolve_neighbors mỗi trang (graph tự dày lên).
     """
     written: list[dict] = []
+    batch = {safe_title(t) for t, _ in pages}
+    link_ctx = build_link_sanitize_ctx(vault, extra_titles=batch)
     for t, b in pages:
         decision = resolve_action(vault, t, body=b)
         target = decision["target"]
@@ -1412,11 +1676,14 @@ def _write_pages_evolving(
                 res = write_page(
                     vault, target, b, sources=ex_srcs,
                     page_type=str(ex.meta.get("type", "concept")),
+                    link_ctx=link_ctx,
                 )
             else:
-                res = merge_page(vault, target, b, sources=[src_link])
+                res = merge_page(vault, target, b, sources=[src_link], link_ctx=link_ctx)
         else:
-            res = write_page(vault, t, b, sources=[src_link], page_type="concept")
+            res = write_page(
+                vault, t, b, sources=[src_link], page_type="concept", link_ctx=link_ctx,
+            )
         written.append(res)
     for w in written:
         w["auto_linked"] = [] if w["action"] == "noop" else evolve_neighbors(vault, w["title"])
@@ -1431,23 +1698,15 @@ def ingest(
 
     Đúng LLM-Wiki: 1 nguồn có thể tạo trang concept chính + các trang entity/khái niệm con,
     nối nhau bằng [[link]] (grounded vào trang đã có). Tiết kiệm token: bỏ qua nếu nguồn KHÔNG
-    đổi (ledger hash). `verify=True` (WiCER, opt-in): chống mất fact. KHÔNG sửa nguồn raw.
-    Trả {action, page (trang chính), pages (mọi trang), source}.
+    đổi (frontmatter `wiki_status` + ledger hash). `verify=True` (WiCER, opt-in): chống mất fact.
+    Sau khi nạp: đóng dấu meta trên note (`wiki_status`/`ingested_*`) — không đụng body — để
+    MCP/web/CLI đồng bộ. Trả {action, page (trang chính), pages (mọi trang), source}.
     """
-    import json
-
     src = load_note(source)
     fallback = safe_title(page_title or src.title.replace("_", " "))
 
-    ledger_file = _ingest_ledger(vault)
-    ledger: dict[str, str] = {}
-    if ledger_file.exists():
-        try:
-            ledger = json.loads(ledger_file.read_text(encoding="utf-8"))
-        except (ValueError, OSError):
-            ledger = {}
     h = _src_hash(src)
-    if not force and ledger.get(str(src.path)) == h:
+    if not force and is_source_ingested(vault, src.path, content_hash=h):
         return {"action": "skipped", "source": src.title, "pages": []}
 
     existing_titles = [p.title for p in iter_wiki_pages(vault)]
@@ -1473,11 +1732,7 @@ def ingest(
 
     src_link = f"[[{src.title}|{src.title.replace('_', ' ')}]]"
     written = _write_pages_evolving(vault, pages, src_link)
-    ledger[str(src.path)] = h
-    try:
-        ledger_file.write_text(json.dumps(ledger), encoding="utf-8")
-    except OSError:
-        pass
+    mark_source_ingested(vault, src.path, h)  # frontmatter + ledger → MCP/web/CLI đồng bộ
     detail = f"→ {len(written)} trang: " + ", ".join(f"[[{w['title']}]]" for w in written)
     if vinfo:
         detail += f" · verify {vinfo['iters']} vòng, pin {len(vinfo['pinned'])} fact"
@@ -1682,6 +1937,7 @@ def merge_page(
     *,
     sources: list[str] | None = None,
     contradicts: str | None = None,
+    link_ctx: LinkSanitizeCtx | None = None,
 ) -> dict:
     """UPDATE an toàn (A-MEM): KHÔNG ghi đè — append section có ngày + hợp nhất sources.
 
@@ -1694,10 +1950,18 @@ def merge_page(
     title = safe_title(title)
     page_file = wiki_dir(vault) / f"{title}.md"
     if not page_file.exists():
-        return write_page(vault, title, new_body, sources=sources, page_type="concept")
+        return write_page(
+            vault, title, new_body, sources=sources, page_type="concept", link_ctx=link_ctx,
+        )
     existing = load_note(page_file)
     today = datetime.date.today().isoformat()
-    addition = _strip_leading_frontmatter(new_body).strip()
+    ctx = link_ctx or build_link_sanitize_ctx(vault, extra_titles=[title])
+    addition = sanitize_wikilinks(
+        _strip_leading_frontmatter(new_body).strip(),
+        page_title=title,
+        allowed=ctx.allowed | {title},
+        alias_map=ctx.alias_map,
+    )
     if addition.startswith("#"):                      # bỏ H1 lặp tiêu đề (CHỈ H1, giữ ##…)
         addition = re.sub(r"^#(?!#).*\n+", "", addition, count=1)
     merged_sources = list(dict.fromkeys((existing.meta.get("sources") or []) + (sources or [])))
@@ -1713,7 +1977,14 @@ def merge_page(
     else:
         section = f"\n\n## Cập nhật [{today}]\n\n{addition}\n"
         action = "merged"
-    save_note(Note(path=page_file, meta=meta, body=existing.body.rstrip() + section))
+    # Quét lại toàn thân: gỡ self-link / dangling cũ còn sót từ lần ghi trước.
+    body = sanitize_wikilinks(
+        existing.body.rstrip() + section,
+        page_title=title,
+        allowed=ctx.allowed | {title},
+        alias_map=ctx.alias_map,
+    )
+    save_note(Note(path=page_file, meta=meta, body=body))
     rebuild_index(vault)
     log_event(vault, "update", title, f"→ {action} ({len(merged_sources)} nguồn)")
     return {"page": str(page_file), "action": action, "title": title}

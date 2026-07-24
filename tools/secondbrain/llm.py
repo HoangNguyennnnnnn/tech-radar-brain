@@ -18,6 +18,24 @@ from .config import get_settings
 logger = logging.getLogger("secondbrain.llm")
 
 
+def _is_quota_exhausted(exc: BaseException) -> bool:
+    """True khi quota NGÀY/free-tier cạn (retry cùng model vô ích — phải đổi model).
+
+    Phân biệt với 429 RPM tạm: vẫn nhảy fallback (mỗi model free-tier có bucket riêng),
+    nhưng log rõ để khỏi tưởng 'hết token' toàn bộ.
+    """
+    msg = str(exc).lower()
+    needles = (
+        "resource_exhausted",
+        "exceeded your current quota",
+        "free_tier_requests",
+        "generaterequestsperday",
+        "quota exceeded",
+        "quotaexhausted",
+    )
+    return any(n in msg for n in needles)
+
+
 def _model_chain(model_override: str | None, task: str = "default") -> list[str]:
     """Danh sách model để thử lần lượt: [chính theo task] + [fallback...].
 
@@ -89,18 +107,20 @@ def complete(
     for i, m in enumerate(chain):
         try:
             logger.info(f"Calling LLM: {m}")
-            # num_retries: litellm tự thử lại với backoff khi lỗi tạm (429/503 quá tải) → bớt rớt
+            # num_retries=0: free-tier mỗi model có RPD riêng — 429/quota → ĐỔI model ngay
+            # (retry cùng gemini-2.5-flash khi RPD=20 đã cạn chỉ đốt thời gian + spam lỗi).
             resp = litellm.completion(
-                model=m, messages=messages, temperature=temp, num_retries=3,
+                model=m, messages=messages, temperature=temp, num_retries=0,
             )
             logger.info(f"✓ {m} responded ({len(resp.choices[0].message.content or '')} chars)")
             return resp.choices[0].message.content or ""
         except Exception as e:  # quota/auth/network — thử model kế tiếp nếu còn
             last_exc = e
             if i + 1 < len(chain):
+                why = "quota ngày/free-tier cạn" if _is_quota_exhausted(e) else type(e).__name__
                 logger.warning(
                     "Model %s lỗi (%s); thử fallback %s",
-                    m, type(e).__name__, chain[i + 1],
+                    m, why, chain[i + 1],
                 )
                 continue
             raise

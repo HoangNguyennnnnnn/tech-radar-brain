@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { resolveVault } from "@/lib/config";
+import { resolveVault, VAULTS } from "@/lib/config";
 import { readPage } from "@/lib/vault";
 
 export const runtime = "nodejs";
@@ -10,6 +10,10 @@ export async function GET(req: NextRequest) {
   const v = resolveVault(sp.get("vault"));
   const title = sp.get("title") || "";
   if (!title) return NextResponse.json({ error: "Thiếu 'title'" }, { status: 400 });
-  const page = await readPage(v.dir, v.name, title);
+  // Radar stub / thiếu trang → theo sang vault cá nhân (bản đầy đủ), khỏi "bấm vào không có gì".
+  const page = await readPage(v.dir, v.name, title, {
+    personalDir: v.key === "radar" ? VAULTS.personal.dir : undefined,
+    personalName: VAULTS.personal.name,
+  });
   return NextResponse.json(page);
 }

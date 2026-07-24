@@ -541,7 +541,7 @@ class MCPServer:
 
     def list_notes(self, folder: str = "00_Inbox") -> dict:
         try:
-            from . import vault_io
+            from . import vault_io, wiki
 
             folder_path = self.vault_path / folder
             if not folder_path.is_dir():
@@ -552,6 +552,9 @@ class MCPServer:
                     "path": str(note.path.relative_to(self.vault_path)),
                     "tags": note.tags,
                     "status": note.meta.get("status"),
+                    # Đồng bộ với web IngestPanel: frontmatter wiki_status HOẶC ledger.
+                    "ingested": wiki.is_source_ingested(self.vault_path, note.path),
+                    "wiki_status": note.meta.get("wiki_status"),
                 }
                 for note in vault_io.iter_notes(folder_path)
             ]
@@ -680,6 +683,9 @@ class MCPServer:
             )
         # A-MEM: tự nối 2 chiều tới trang giống nhất chưa nối → graph tự dày lên.
         res["auto_linked"] = wiki.evolve_neighbors(self.vault_path, title)
+        # Luồng Antigravity: agent wiki_save thay wiki_ingest → đóng dấu raw Inbox (sources=)
+        # để web/MCP list_notes thấy 'đã nạp' (không chỉ khi gọi wiki.ingest litellm).
+        res["marked_sources"] = wiki.mark_sources_from_cites(self.vault_path, sources)
         # Feedback ground-link: báo [[link]] trỏ trang chưa có + gợi ý tên gần đúng để agent sửa.
         chk = wiki.check_links(self.vault_path, body)
         res["broken_links"] = chk["broken_links"]
@@ -707,6 +713,7 @@ class MCPServer:
             self.vault_path, title, new_info, sources=sources, contradicts=contradicts
         )
         res["auto_linked"] = wiki.evolve_neighbors(self.vault_path, title)
+        res["marked_sources"] = wiki.mark_sources_from_cites(self.vault_path, sources)
         # Propagation: trang trỏ tới title có thể đang nhắc info cũ → agent rà lại.
         res["review_neighbors"] = wiki.pages_referencing(self.vault_path, title)
         return res

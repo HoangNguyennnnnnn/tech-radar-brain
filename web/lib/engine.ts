@@ -38,8 +38,14 @@ function spawnWorker(): Worker {
       env: {
         ...process.env,
         SB_LLM_MODEL: WEB_LLM_MODEL,     // override 'antigravity' trong .env (chỉ chạy trong IDE)
-        SB_LLM_COMPILE: WEB_LLM_MODEL,   // suy luận nặng (đa-bước/ingest) — chất lượng
-        SB_LLM_CHEAP: WEB_CHEAP_MODEL,   // chat auto + radar gom tin — RPD cao, hết 'too many requests'
+        SB_LLM_COMPILE: WEB_LLM_MODEL,   // suy luận nặng (đa-bước/ingest) — Flash-Lite 500 RPD
+        SB_LLM_CHEAP: WEB_CHEAP_MODEL,   // chat auto + radar — RPD cao, hết 'too many requests'
+        // Ép fallback vào worker (đừng phụ thuộc dotenv cũ còn cache / process cha thiếu).
+        // Không gồm gemini-2.5-flash (~20 RPD free — đúng model đã báo 429 "hết token").
+        SB_LLM_FALLBACK:
+          process.env.SB_LLM_FALLBACK ||
+          "gemini/gemini-3.1-flash-lite,gemini/gemini-3.5-flash-lite," +
+            "gemini/gemini-2.5-flash-lite,anthropic/claude-haiku-4-5-20251001",
         PYTHONIOENCODING: "utf-8",
         PYTHONUTF8: "1",
       },

@@ -768,13 +768,13 @@ def wiki_lint(
 def wiki_fix_links(
     apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định dry-run)"),
 ) -> None:
-    """Gỡ link GÃY (trỏ trang không tồn tại) → chữ thường (0 LLM). Root-cause 'vẫn bị link gãy'."""
+    """Gỡ link GÃY (dangling + self-link) → chữ thường (0 LLM). Root-cause trang ma / tự link."""
     from . import wiki
 
     vault = get_settings().vault_path
     r = wiki.unlink_broken_links(vault, apply=apply)
     tag = "[green]ĐÃ SỬA[/]" if apply else "[yellow]DRY-RUN[/]"
-    console.print(f"{tag}: {r['unlinked']} link gãy / {r['pages']} trang")
+    console.print(f"{tag}: {r['unlinked']} link gãy/self / {r['pages']} trang")
     for t in r["targets"][:20]:
         console.print(f"  · [[{t}]]")
     if not apply and r["unlinked"]:

@@ -8,10 +8,16 @@ const TOOLS = [
   { action: "concepts", k: "concept", primary: false },
 ];
 
-export function ToolsPanel() {
+export function ToolsPanel({
+  result,
+  setResult,
+}: {
+  /** Lift lên App để quay lại Bảo trì vẫn còn output lần chạy. */
+  result: any;
+  setResult: (v: any) => void;
+}) {
   const { t } = useLang();
   const [busy, setBusy] = useState("");
-  const [result, setResult] = useState<any>(null);
 
   const run = async (action: string) => {
     setBusy(action);

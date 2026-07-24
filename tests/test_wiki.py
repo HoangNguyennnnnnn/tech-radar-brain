@@ -229,6 +229,51 @@ def test_unlink_broken_links_removes_dangling_keeps_valid(tmp_path):
     assert "[[B]]" in body                                            # link hợp lệ GIỮ NGUYÊN
 
 
+def test_sanitize_wikilinks_strips_self_and_dangling(tmp_path):
+    # Ghi trang: self-link + [[ma]] → chữ thường; [[Peer]] cùng batch / đã có → giữ.
+    wiki.write_page(tmp_path, "Peer", "nội dung peer", page_type="concept")
+    res = wiki.write_page(
+        tmp_path,
+        "Alpha",
+        "[[Alpha]] nói về [[Peer]] và [[Local SSDs]] với [[Alpha|nhãn tự]].",
+        page_type="concept",
+    )
+    body = Path(res["page"]).read_text(encoding="utf-8")
+    assert "[[Alpha]]" not in body and "[[Alpha|" not in body
+    assert "Alpha nói về" in body and "nhãn tự" in body
+    assert "[[Peer]]" in body
+    assert "[[Local SSDs]]" not in body and "Local SSDs" in body
+
+
+def test_sanitize_allows_batch_peers(tmp_path):
+    # Ingest 2 trang cùng lúc: A↔B link nhau dù chưa có trên đĩa trước khi ghi.
+    written = wiki._write_pages_evolving(
+        tmp_path,
+        [
+            ("Page A", "A liên quan [[Page B]]."),
+            ("Page B", "B liên quan [[Page A]] và [[Page B]]."),  # self trên B → gỡ
+        ],
+        "[[src]]",
+    )
+    assert {w["title"] for w in written} >= {"Page A", "Page B"}
+    a = (wiki.wiki_dir(tmp_path) / "Page A.md").read_text(encoding="utf-8")
+    b = (wiki.wiki_dir(tmp_path) / "Page B.md").read_text(encoding="utf-8")
+    assert "[[Page B]]" in a
+    assert "[[Page A]]" in b
+    assert "[[Page B]]" not in b  # self-link đã gỡ
+
+
+def test_lint_flags_self_links(tmp_path):
+    wdir = wiki.wiki_dir(tmp_path)
+    wdir.mkdir(parents=True, exist_ok=True)
+    (wdir / "Me.md").write_text(
+        "---\ntype: concept\nupdated: '2026-07-24'\n---\n# Me\n\n[[Me]] là tôi.",
+        encoding="utf-8",
+    )
+    rep = wiki.lint(tmp_path)
+    assert any("Me → [[Me]]" in x for x in rep.broken_links)
+
+
 def test_deprioritize_noise_pushes_meta_last():
     # Báo cáo phải dẫn bằng TOOLS/AI/công nghệ; cáo phó/sự kiện/tuyển dụng bị đẩy xuống cuối.
     pages = [
@@ -385,6 +430,18 @@ def test_lint_flags_unreviewed_writeback(tmp_path: Path):
     assert "Câu trả lời tự lưu" in rep.unreviewed_writeback
     assert "Khái niệm nguồn" not in rep.unreviewed_writeback   # concept = nạp-từ-nguồn, khác
     assert "Đã duyệt" not in rep.unreviewed_writeback          # đã promote evergreen
+
+
+def test_lint_skips_radar_notes_as_writeback(tmp_path: Path):
+    # Radar topic notes = type=note + draft cố ý (hàng trăm) — không phải write-back cá nhân.
+    wiki.write_page(
+        tmp_path, "Radar — AI Agent", "tin radar",
+        page_type="note", tags=["type/radar", "domain/tech"],
+    )
+    wiki.write_page(tmp_path, "Insight cá nhân", "LLM chat lưu lại", page_type="note")
+    rep = wiki.lint(tmp_path)
+    assert "Radar — AI Agent" not in rep.unreviewed_writeback
+    assert "Insight cá nhân" in rep.unreviewed_writeback
 
 
 def test_lint_missing_xref(tmp_path: Path):
@@ -702,6 +759,26 @@ def test_forgotten_sources_lists_uningested_inbox(tmp_path: Path):
         "---\ntags: []\n---\n# GhiChu\n\nchưa ingest", encoding="utf-8"
     )
     assert "GhiChu" in wiki.forgotten_sources(tmp_path)
+
+
+def test_forgotten_sources_skips_frontmatter_ingested(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    (inbox / "Done.md").write_text(
+        "---\nwiki_status: ingested\n---\n# Done\n\nx", encoding="utf-8"
+    )
+    (inbox / "Todo.md").write_text("---\ntags: []\n---\n# Todo\n\ny", encoding="utf-8")
+    forgotten = wiki.forgotten_sources(tmp_path)
+    assert "Todo" in forgotten and "Done" not in forgotten
+
+
+def test_mark_sources_from_cites_stamps_inbox_slug(tmp_path: Path):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    (inbox / "raw_src.md").write_text("# Raw\n\nbody", encoding="utf-8")
+    marked = wiki.mark_sources_from_cites(tmp_path, ["[[raw_src|Nguồn]]"])
+    assert "00_Inbox/raw_src.md" in marked
+    assert wiki.is_source_ingested(tmp_path, inbox / "raw_src.md")
 
 
 def test_dream_report_flags_low_coverage(tmp_path: Path):

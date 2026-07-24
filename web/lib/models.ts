@@ -10,18 +10,25 @@ export type ModelOpt = { id: string; label: string; group: ModelGroup };
 export const MODELS: ModelOpt[] = [
   { id: "", label: "", group: "auto" }, // "Tự động" — label lấy từ i18n (model.auto)
 
-  // ── Gemini (GEMINI_API_KEY) ──
-  { id: "gemini/gemini-3.6-flash", label: "Gemini 3.6 Flash", group: "gemini" },
-  { id: "gemini/gemini-3.5-flash", label: "Gemini 3.5 Flash", group: "gemini" },
+  // ── Gemini (GEMINI_API_KEY) — Flash-Lite trước (free-tier RPD cao) ──
   { id: "gemini/gemini-3.5-flash-lite", label: "Gemini 3.5 Flash-Lite", group: "gemini" },
   { id: "gemini/gemini-3.1-flash-lite", label: "Gemini 3.1 Flash-Lite", group: "gemini" },
-  { id: "gemini/gemini-3-flash-preview", label: "Gemini 3 Flash", group: "gemini" },
-  { id: "gemini/gemini-2.5-flash", label: "Gemini 2.5 Flash", group: "gemini" },
   { id: "gemini/gemini-2.5-flash-lite", label: "Gemini 2.5 Flash-Lite", group: "gemini" },
-  { id: "gemini/gemini-2.5-pro", label: "Gemini 2.5 Pro", group: "gemini" },
+  { id: "gemini/gemini-3.6-flash", label: "Gemini 3.6 Flash", group: "gemini" },
+  { id: "gemini/gemini-3.5-flash", label: "Gemini 3.5 Flash", group: "gemini" },
+  { id: "gemini/gemini-3-flash-preview", label: "Gemini 3 Flash", group: "gemini" },
+  // Free-tier RPD rất thấp (~20) — dễ 429; để cuối + cảnh báo. Prefer Lite / Auto.
+  { id: "gemini/gemini-2.5-flash", label: "Gemini 2.5 Flash (⚠ ~20 RPD)", group: "gemini" },
+  { id: "gemini/gemini-2.5-pro", label: "Gemini 2.5 Pro (⚠ low RPD)", group: "gemini" },
 
   // ── Claude (ANTHROPIC_API_KEY) ──
   { id: "anthropic/claude-opus-4-8", label: "Claude Opus 4.8", group: "claude" },
   { id: "anthropic/claude-sonnet-5", label: "Claude Sonnet 5", group: "claude" },
   { id: "anthropic/claude-haiku-4-5-20251001", label: "Claude Haiku 4.5", group: "claude" },
 ];
+
+/** Model free-tier dễ 429 — nếu localStorage còn giữ, reset về Auto. */
+export const LOW_RPD_MODELS = new Set([
+  "gemini/gemini-2.5-flash",
+  "gemini/gemini-2.5-pro",
+]);

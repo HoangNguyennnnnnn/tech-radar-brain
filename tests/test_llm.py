@@ -66,9 +66,10 @@ def test_chain_routes_by_task(monkeypatch: pytest.MonkeyPatch):
 
 
 def test_task_falls_back_to_default_model_when_unset(monkeypatch: pytest.MonkeyPatch):
-    # Không đặt SB_LLM_COMPILE → task=compile dùng llm_model (không sập, không rỗng).
+    # SB_LLM_COMPILE rỗng (ghi đè cả .env) → task=compile dùng llm_model.
     monkeypatch.setenv("SB_LLM_MODEL", "gemini/default")
-    monkeypatch.delenv("SB_LLM_COMPILE", raising=False)
+    # "" → model_for rơi về llm_model (đừng delenv: .env vẫn nạp)
+    monkeypatch.setenv("SB_LLM_COMPILE", "")
     monkeypatch.setenv("SB_LLM_FALLBACK", "")
     get_settings.cache_clear()
     assert llm._model_chain(None, task="compile") == ["gemini/default"]
@@ -128,6 +129,34 @@ def test_complete_falls_back_on_primary_error(monkeypatch: pytest.MonkeyPatch):
     assert llm.complete("hi") == "from fallback"
     assert fake.completion.call_count == 2  # type: ignore[attr-defined]
     assert fake.completion.call_args_list[1].kwargs["model"] == "ollama/llama3.2"  # type: ignore[attr-defined]
+    # Free-tier: không retry cùng model (num_retries=0) — nhảy fallback ngay.
+    assert fake.completion.call_args_list[0].kwargs["num_retries"] == 0  # type: ignore[attr-defined]
+
+
+def test_is_quota_exhausted_detects_gemini_daily_cap():
+    assert llm._is_quota_exhausted(
+        RuntimeError('RESOURCE_EXHAUSTED free_tier_requests quotaValue": "20"')
+    )
+    assert llm._is_quota_exhausted(
+        RuntimeError("You exceeded your current quota, please check your plan")
+    )
+    assert not llm._is_quota_exhausted(RuntimeError("connection reset"))
+
+
+def test_complete_jumps_fallback_on_daily_quota_message(monkeypatch: pytest.MonkeyPatch):
+    monkeypatch.setenv("SB_LLM_MODEL", "gemini/gemini-2.5-flash")
+    monkeypatch.setenv("SB_LLM_FALLBACK", "gemini/gemini-2.5-flash-lite")
+    get_settings.cache_clear()
+    fake = _fake_litellm([
+        RuntimeError(
+            'litellm.RateLimitError: geminiException - {"error":{"code":429,'
+            '"status":"RESOURCE_EXHAUSTED","message":"GenerateRequestsPerDay…free_tier_requests"}}'
+        ),
+        _ok_response("lite ok"),
+    ])
+    monkeypatch.setitem(sys.modules, "litellm", fake)
+    assert llm.complete("hi") == "lite ok"
+    assert fake.completion.call_args_list[1].kwargs["model"] == "gemini/gemini-2.5-flash-lite"  # type: ignore[attr-defined]
 
 
 def test_complete_raises_when_chain_exhausted(monkeypatch: pytest.MonkeyPatch):

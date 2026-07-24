@@ -20,9 +20,10 @@ export const UV_PATH =
   process.env.SB_UV_PATH ||
   "C:/Users/admin/AppData/Local/Programs/Python/Python310/Scripts/uv.exe";
 
-// Model LLM cho nút "Hỏi" — .env repo để 'antigravity' (chỉ chạy trong IDE) nên web override sang
-// gemini. Cần GEMINI_API_KEY trong .env repo. Đổi qua SB_WEB_LLM_MODEL.
-export const WEB_LLM_MODEL = process.env.SB_WEB_LLM_MODEL || "gemini/gemini-2.5-flash";
+// Model LLM "nặng" cho web (ingest/đa-bước) — .env để 'antigravity' (chỉ trong IDE) nên web override
+// sang Gemini. Dùng bản Flash-Lite 500 req/ngày (2.5-flash chỉ 20/ngày → hết sạch). Cần
+// GEMINI_API_KEY trong .env. Đổi qua SB_WEB_LLM_MODEL. (User vẫn chọn model mạnh hơn ở picker.)
+export const WEB_LLM_MODEL = process.env.SB_WEB_LLM_MODEL || "gemini/gemini-3.5-flash-lite";
 
 // Model cho việc RẺ/BATCH (chat "Tự động" + radar gom tin): dùng bản RPD CAO — Gemini 3.1 Flash
 // Lite = 500 request/ngày (vs 20 của 2.5 Flash). Nút thắt free-tier là SỐ REQUEST/ngày chứ không

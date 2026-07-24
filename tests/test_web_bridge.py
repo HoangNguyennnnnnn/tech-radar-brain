@@ -80,6 +80,104 @@ def test_inbox_list_marks_ingested_from_ledger(tmp_path: Path):
     assert r["total"] == 2 and r["pending"] == 1
 
 
+def test_inbox_list_marks_ingested_from_frontmatter(tmp_path: Path):
+    # Frontmatter wiki_status = nguồn sự thật (MCP/Obsidian) — không cần ledger.
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    done = inbox / "done.md"
+    done.write_text(
+        "---\nwiki_status: ingested\ningested_at: 2026-07-24\n---\n# Done\n\nx",
+        encoding="utf-8",
+    )
+    todo = inbox / "todo.md"
+    todo.write_text("# Todo\n\ny", encoding="utf-8")
+    r = web_bridge.handle({"cmd": "inbox_list", "vault": str(tmp_path)})
+    by_name = {it["name"]: it for it in r["items"]}
+    assert by_name["done.md"]["ingested"] is True
+    assert by_name["todo.md"]["ingested"] is False
+    assert r["pending"] == 1
+
+
+def test_ledger_key_normalizes_abs_rel_and_repo_prefix(tmp_path: Path):
+    # Key canonical = vault-relative posix — hết lệch abs/rel/CWD (bug web cwd=web/).
+    from secondbrain import wiki
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    f = inbox / "x.md"
+    f.write_text("# X\n\nbody", encoding="utf-8")
+    assert wiki._ledger_key(tmp_path, f) == "00_Inbox/x.md"
+    assert wiki._ledger_key(tmp_path, str(f)) == "00_Inbox/x.md"
+    # Repo-relative kiểu cũ: "<vault_name>/00_Inbox/x.md"
+    assert wiki._ledger_key(tmp_path, f"{tmp_path.name}/00_Inbox/x.md") == "00_Inbox/x.md"
+    assert wiki._ledger_key(tmp_path, r"00_Inbox\x.md") == "00_Inbox/x.md"
+
+
+def test_is_source_ingested_handles_cwd_relative_vault_prefix(tmp_path: Path, monkeypatch):
+    # Glob từ Path('vault/00_Inbox') trả path kiểu vault/00_Inbox/x.md — không được ghép đôi.
+    from secondbrain import wiki
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    f = inbox / "done.md"
+    f.write_text(
+        "---\nwiki_status: ingested\n---\n# Done\n\nx",
+        encoding="utf-8",
+    )
+    # Giả lập cwd = parent của vault, path relative có tiền tố tên vault.
+    monkeypatch.chdir(tmp_path.parent)
+    rel = Path(tmp_path.name) / "00_Inbox" / "done.md"
+    assert rel.exists()
+    assert wiki.is_source_ingested(tmp_path, rel) is True
+    missing = Path(tmp_path.name) / "00_Inbox" / "missing.md"
+    assert wiki.is_source_ingested(tmp_path, missing) is False
+
+
+def test_mark_source_ingested_stamps_note_and_ledger(tmp_path: Path):
+    from secondbrain import wiki
+    from secondbrain.vault_io import load_note
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    f = inbox / "src.md"
+    f.write_text("---\ntags: []\n---\n# Src\n\nhello", encoding="utf-8")
+    h = wiki._src_hash(load_note(f))
+    wiki.mark_source_ingested(tmp_path, f, h)
+    note = load_note(f)
+    assert note.meta.get("wiki_status") == "ingested"
+    assert note.meta.get("ingested_hash") == h
+    assert note.body.strip().startswith("# Src")          # body không đổi
+    assert wiki.is_source_ingested(tmp_path, f, content_hash=h)
+    ledger = wiki._load_ledger(tmp_path, rewrite=False)
+    assert ledger.get("00_Inbox/src.md") == h
+
+
+def test_load_ledger_migrates_mixed_path_keys(tmp_path: Path):
+    import json as _json
+
+    from secondbrain import wiki
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    f = inbox / "a.md"
+    f.write_text("# A\n\nx", encoding="utf-8")
+    ledger = wiki._ingest_ledger(tmp_path)
+    ledger.parent.mkdir(parents=True, exist_ok=True)
+    # Giả lập ledger bẩn: abs + repo-relative cùng 1 file
+    ledger.write_text(
+        _json.dumps({
+            str(f): "h1",
+            f"{tmp_path.name}/00_Inbox/a.md": "h1",
+        }),
+        encoding="utf-8",
+    )
+    loaded = wiki._load_ledger(tmp_path)
+    assert loaded == {"00_Inbox/a.md": "h1"}
+    # rewrite → file trên đĩa cũng sạch
+    on_disk = _json.loads(ledger.read_text(encoding="utf-8"))
+    assert on_disk == {"00_Inbox/a.md": "h1"}
+
+
 def test_inbox_list_total_counts_all_but_items_capped(tmp_path: Path):
     # total đếm HẾT dù items bị cắt limit → hết lệch 'ngoài báo 64, ấn vào 40'.
     inbox = tmp_path / "00_Inbox"

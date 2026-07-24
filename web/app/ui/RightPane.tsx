@@ -25,6 +25,14 @@ export function RightPane({
     setLoading(true);
     setRelated([]);
     (async () => {
+      const p = await api.page(vault, title);
+      if (!alive) return;
+      if (!p.found) {
+        setBacklinks([]);
+        setRelated([]);
+        setLoading(false);
+        return;
+      }
       const r = await api.backlinks(vault, title);
       if (!alive) return;
       const bl = r.backlinks || [];

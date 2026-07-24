@@ -18,6 +18,10 @@ export function runCli(
       env.SB_LLM_MODEL = WEB_LLM_MODEL;
       env.SB_LLM_CHEAP = WEB_CHEAP_MODEL;   // batch (concepts…) → model RPD cao, tránh 429
       env.SB_LLM_COMPILE = WEB_LLM_MODEL;
+      env.SB_LLM_FALLBACK =
+        process.env.SB_LLM_FALLBACK ||
+        "gemini/gemini-3.1-flash-lite,gemini/gemini-3.5-flash-lite," +
+          "gemini/gemini-2.5-flash-lite,anthropic/claude-haiku-4-5-20251001";
     }
     // --no-sync: khỏi ghi đè Scripts/*.exe mỗi lần (MCP server giữ file → uv lỗi). Xem engine.ts.
     const full = ["run", "--no-sync", "--extra", "ai", "--extra", "pdf",

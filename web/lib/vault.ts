@@ -1,6 +1,12 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { renderMarkdown, stripMarkup } from "./markdown";
+import {
+  addTitleAliases,
+  stripWikiTarget,
+  titleFromObsidianWikiUrl,
+  wikiTitleKey,
+} from "./wikilink";
 
 const WIKI = "_Wiki";
 
@@ -22,6 +28,8 @@ export interface PageDetail {
   isRaw?: boolean; // trang nằm ở 00_Inbox (nguồn thô), không phải _Wiki
   sourceUrl?: string; // URL bài gốc (nếu là nguồn web/radar)
   markdown?: string; // body markdown thô (chỉ trang _Wiki) — cho chế độ SỬA
+  /** Đọc từ stub radar → đã nạp bản đầy đủ ở vault cá nhân. */
+  fromStub?: boolean;
 }
 
 function parseFrontmatter(raw: string): { fm: Record<string, string>; body: string } {
@@ -141,24 +149,60 @@ function extractSourceUrl(fm: Record<string, string>, body: string): string | un
   return m2?.[0];
 }
 
+function isConceptStub(fm: Record<string, string>, body: string): boolean {
+  const tags = parseTags(fm.tags);
+  if (tags.some((t) => t.toLowerCase().includes("concept-stub"))) return true;
+  return /obsidian:\/\/open\?vault=vault&file=_Wiki\//i.test(body);
+}
+
+function underDir(parent: string, child: string): boolean {
+  const rel = path.relative(parent, child);
+  return rel === "" || (!rel.startsWith("..") && !path.isAbsolute(rel));
+}
+
 export async function readPage(
   vaultDir: string,
   vaultName: string,
   title: string,
+  opts?: {
+    /** Khi đang ở radar: theo stub → đọc bản đầy đủ ở vault cá nhân. */
+    personalDir?: string;
+    personalName?: string;
+    /** Chặn đệ quy stub↔stub. */
+    _followStub?: boolean;
+  },
 ): Promise<PageDetail> {
   const wikiDir = path.resolve(path.join(vaultDir, WIKI));
-  let safe = title.replace(/[/\\]/g, "").replace(/\.md$/i, "");
+  let safe = stripWikiTarget(title);
   const notFound: PageDetail = {
     title: safe, found: false, html: "", frontmatter: {}, obsidianUrl: "",
   };
+
+  const wikiIndex = await readWiki(vaultDir);
+  const resolveTarget = (target: string): string | null => {
+    const t = stripWikiTarget(target);
+    if (wikiIndex.titles.has(t)) return t;
+    const key = wikiTitleKey(t);
+    return (
+      wikiIndex.alias.get(t.toLowerCase()) ??
+      wikiIndex.alias.get(key) ??
+      wikiIndex.alias.get(t.replace(/ /g, "_").toLowerCase()) ??
+      null
+    );
+  };
+  const renderBody = (body: string) => renderMarkdown(body, resolveTarget);
 
   // Resolve alias/biến-thể như engine: [[Knowledge_graph]] / [[RAG]] → trang thật (Obsidian-style).
   let wikiFile = path.resolve(path.join(wikiDir, safe + ".md"));
   const exists = async (p: string) => fs.access(p).then(() => true, () => false);
   if (!(await exists(wikiFile))) {
-    const { titles, alias } = await readWiki(vaultDir);
-    const norm = safe.replace(/_/g, " ").trim().toLowerCase();
-    const canon = titles.has(safe) ? safe : alias.get(norm) ?? alias.get(safe.toLowerCase());
+    const { titles, alias } = wikiIndex;
+    const key = wikiTitleKey(safe);
+    const canon =
+      (titles.has(safe) ? safe : undefined) ??
+      alias.get(safe.toLowerCase()) ??
+      alias.get(key) ??
+      alias.get(safe.replace(/ /g, "_").toLowerCase());
     if (canon) {
       safe = canon;
       wikiFile = path.resolve(path.join(wikiDir, safe + ".md"));
@@ -166,12 +210,33 @@ export async function readPage(
   }
 
   // 1) Trang wiki (_Wiki) — chống path-traversal.
-  if (wikiFile === wikiDir || wikiFile.startsWith(wikiDir + path.sep)) {
+  if (underDir(wikiDir, wikiFile)) {
     try {
       const raw = await fs.readFile(wikiFile, "utf-8");
       const { fm, body } = parseFrontmatter(raw);
+      // Stub radar (gần như chỉ trỏ Obsidian) → mở bản đầy đủ ở vault cá nhân trong web.
+      if (
+        opts?._followStub !== false &&
+        opts?.personalDir &&
+        isConceptStub(fm, body)
+      ) {
+        let followTitle = safe;
+        const m = body.match(/obsidian:\/\/open\?[^\s)\]]+/i);
+        if (m) {
+          followTitle = titleFromObsidianWikiUrl(m[0]) || safe;
+        }
+        const full = await readPage(
+          opts.personalDir,
+          opts.personalName || "vault",
+          followTitle,
+          { _followStub: false },
+        );
+        if (full.found) {
+          return { ...full, fromStub: true };
+        }
+      }
       return {
-        title: safe, found: true, html: renderMarkdown(body), frontmatter: fm,
+        title: safe, found: true, html: renderBody(body), frontmatter: fm,
         markdown: body,
         obsidianUrl: obsidianOpenUrl(vaultName, `${WIKI}/${safe}.md`),
       };
@@ -189,10 +254,22 @@ export async function readPage(
       .relative(path.resolve(vaultDir), path.resolve(rawFile))
       .replace(/\\/g, "/");
     return {
-      title: safe, found: true, isRaw: true, html: renderMarkdown(body), frontmatter: fm,
+      title: safe, found: true, isRaw: true, html: renderBody(body), frontmatter: fm,
       obsidianUrl: obsidianOpenUrl(vaultName, rel), sourceUrl: extractSourceUrl(fm, body),
     };
   }
+
+  // 3) Radar: trang không có ở radar nhưng có ở vault cá nhân (concept đã xây).
+  if (opts?.personalDir && opts._followStub !== false) {
+    const full = await readPage(
+      opts.personalDir,
+      opts.personalName || "vault",
+      safe,
+      { _followStub: false },
+    );
+    if (full.found) return { ...full, fromStub: true };
+  }
+
   return notFound;
 }
 
@@ -238,7 +315,7 @@ async function readWiki(
     const { fm, body } = parseFrontmatter(raw);
     titles.add(title);
     bodies.set(title, body);
-    alias.set(title.toLowerCase(), title);
+    addTitleAliases(alias, title);
     // aliases block (dòng `- x`) trong frontmatter đầu file
     const fmEnd = raw.indexOf("\n---", 3);
     const fmBlock = fmEnd > 0 ? raw.slice(0, fmEnd) : "";
@@ -246,7 +323,11 @@ async function readWiki(
     if (am) {
       for (const ln of am[1].split("\n")) {
         const a = ln.replace(/^\s*-\s*/, "").trim().replace(/^["']|["']$/g, "");
-        if (a) alias.set(a.toLowerCase(), title);
+        if (!a) continue;
+        // Alias → title trang (không dùng addTitleAliases vì nó map về chính `a`).
+        alias.set(a.toLowerCase(), title);
+        alias.set(wikiTitleKey(a), title);
+        alias.set(a.replace(/ /g, "_").toLowerCase(), title);
       }
     }
   }
@@ -266,8 +347,11 @@ export async function buildGraph(
     let m: RegExpExecArray | null;
     WIKILINK_RE.lastIndex = 0;
     while ((m = WIKILINK_RE.exec(body))) {
-      const t = m[1].trim();
-      const canon = titles.has(t) ? t : alias.get(t.toLowerCase());
+      const t = stripWikiTarget(m[1]);
+      const canon =
+        (titles.has(t) ? t : undefined) ??
+        alias.get(t.toLowerCase()) ??
+        alias.get(wikiTitleKey(t));
       if (canon && canon !== title && !seen.has(canon)) {
         seen.add(canon);
         edges.push({ source: title, target: canon });

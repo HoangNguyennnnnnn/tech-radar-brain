@@ -19,7 +19,7 @@ npm run dev        # → mở http://127.0.0.1:8765
 
 Yêu cầu: **Node 18+**, **uv** (đã có sẵn cho engine Python), và `.env` ở gốc repo có
 `GEMINI_API_KEY` (cho nút "Hỏi" — vì `.env` để `SB_LLM_MODEL=antigravity` chỉ chạy trong IDE, web
-tự override sang `gemini/gemini-2.5-flash`).
+tự override sang Flash-Lite `gemini/gemini-3.5-flash-lite`, fallback Claude Haiku).
 
 ## Kiến trúc (vì sao 2 lớp)
 

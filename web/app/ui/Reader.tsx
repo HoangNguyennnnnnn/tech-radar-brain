@@ -16,18 +16,21 @@ export function Reader({
   trail,
   onNavigate,
   onCrumb,
-  onHome,
+  onBack,
   onOutline,
   onSaved,
+  /** false = quay panel trước (Bảo trì/Nạp/…); true = về Trang chủ. */
+  backToHome = true,
 }: {
   vault: VaultKey;
   title: string;
   trail: string[];
   onNavigate: (t: string) => void;
   onCrumb: (i: number) => void;
-  onHome: () => void;
+  onBack: () => void;
   onOutline: (h: Heading[]) => void;
   onSaved?: () => void;
+  backToHome?: boolean;
 }) {
   const { t } = useLang();
   const [page, setPage] = useState<any>(null);
@@ -121,13 +124,14 @@ export function Reader({
     }
   };
 
-  const canEdit = page && !page.isRaw; // nguồn thô 00_Inbox BẤT BIẾN → không cho sửa
+  const canEdit = page && !page.isRaw && !page.fromStub; // stub→personal: đừng lưu nhầm vào radar
 
   return (
     <div className="reader">
       <div className="crumbs">
-        <button className="back" onClick={onHome}>
-          <Icon.back width={14} height={14} /> {t("reader.home")}
+        <button className="back" onClick={onBack}>
+          <Icon.back width={14} height={14} />{" "}
+          {trail.length > 1 || !backToHome ? t("reader.back") : t("reader.home")}
         </button>
         {trail.map((tt, i) => (
           <span key={`${tt}-${i}`} className="crumb-wrap">
@@ -204,7 +208,12 @@ export function Reader({
           {saveMsg && <div className="notice err" style={{ marginTop: 10 }}>{saveMsg}</div>}
         </div>
       ) : page?.found ? (
-        <div className="prose" ref={bodyRef} dangerouslySetInnerHTML={{ __html: page.html }} />
+        <>
+          {page.fromStub && (
+            <div className="notice" style={{ marginBottom: 12 }}>{t("reader.fromStub")}</div>
+          )}
+          <div className="prose" ref={bodyRef} dangerouslySetInnerHTML={{ __html: page.html }} />
+        </>
       ) : (
         <div>
           <div className="notice" style={{ marginBottom: 12 }}>{t("reader.notfound")}</div>

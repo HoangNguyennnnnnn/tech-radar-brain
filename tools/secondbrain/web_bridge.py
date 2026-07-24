@@ -175,25 +175,18 @@ def handle(req: dict) -> dict[str, Any]:
 
     if cmd == "inbox_list":
         # Liệt kê note thô trong 00_Inbox (mới nhất trước) cho panel "Nạp wiki". Trả:
-        #  · items: danh sách HIỂN THỊ (cắt `limit`, có title + cờ `ingested` theo .ingest_ledger)
+        #  · items: danh sách HIỂN THỊ (cắt `limit`, có title + cờ `ingested`)
         #  · total: TỔNG số nguồn thô (khớp status.inboxCount = countMd → hết lệch 64 vs 40)
-        #  · pending: số nguồn CHƯA nạp (tính trên TOÀN BỘ, rẻ — chỉ so path, không đọc frontmatter)
-        import json as _json
+        #  · pending: số nguồn CHƯA nạp (tính trên TOÀN BỘ — so meta/ledger, không đọc body)
         import re as _re
 
         import frontmatter
         inbox = Path(vault) / "00_Inbox"
         limit = int(req.get("limit") or 300)
-        # Ledger = {path_nguồn: hash} các nguồn ĐÃ ingest → resolve so khớp path (chống lệch dấu /).
-        seen: set = set()
-        ledger_file = wiki._ingest_ledger(vault)
-        if ledger_file.exists():
-            try:
-                seen = {Path(k).resolve() for k in _json.loads(ledger_file.read_text("utf-8"))}
-            except Exception:  # noqa: BLE001 — ledger hỏng → coi như chưa nạp gì
-                seen = set()
-        files = sorted(inbox.glob("*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
-        done_flags = [f.resolve() in seen for f in files]      # tính 1 lần cho CẢ total lẫn items
+        files = sorted(inbox.glob("*.md"), key=lambda p: p.stat().st_mtime, reverse=True) \
+            if inbox.is_dir() else []
+        # frontmatter wiki_status HOẶC ledger key canonical (không phụ thuộc CWD)
+        done_flags = [wiki.is_source_ingested(vault, f) for f in files]
         total = len(files)
         pending = sum(1 for d in done_flags if not d)
         out: list[dict] = []

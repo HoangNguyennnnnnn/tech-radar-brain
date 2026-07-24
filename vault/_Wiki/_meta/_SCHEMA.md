@@ -82,7 +82,10 @@ superseded_by: ""        # (tùy chọn) trang thay thế nếu status=supersede
 ## 4. Workflow
 
 ### 4.1. INGEST (`sb wiki ingest`, tự động — LLM `task=compile`)
-1. Đọc nguồn raw (KHÔNG sửa). Ledger hash bỏ qua nguồn chưa đổi (idempotent).
+1. Đọc nguồn raw. Ledger hash + frontmatter `wiki_status: ingested` bỏ qua nguồn chưa đổi
+   (idempotent). Sau khi nạp thành công: **đóng dấu meta** trên note
+   (`wiki_status` / `ingested_at` / `ingested_hash`) — chỉ 3 field, **không đụng body** — để
+   MCP `list_notes` / web IngestPanel / CLI đồng bộ (tránh lệch path abs/rel theo CWD).
 2. **Phân rã 1 nguồn → 1 hoặc NHIỀU trang** liên kết chéo (concept chính + entity con). TÍCH HỢP,
    không chép. `--verify` (WiCER): probe→pin fact mất→recompile, chống mất fact.
 3. Gắn cờ `> ⚠️ Mâu thuẫn:` nếu trái claim cũ (KHÔNG ghi đè im lặng).

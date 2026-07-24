@@ -1327,6 +1327,22 @@ def merge_topics(
     # chứa [[drop|…]] tự-trỏ) → keep. drop đã xoá nên khỏi skip; nếu redirect trước bước 4 thì
     # link tự-trỏ trong body drop lọt vào keep sẽ TRỎ trang đã xoá (broken). (root-cause fix.)
     report["links_redirected"] = _redirect_links(wdir, drop_stem, keep_stem, skip=set(), apply=True)
+    # 6) Redirect [[drop]]→[[keep]] trên chính trang keep có thể tạo SELF-LINK (body drop từng
+    # tự-trỏ). Gỡ self + dangling còn sót — khớp sanitize của wiki.write_page.
+    ctx = wiki.build_link_sanitize_ctx(vault)
+    for stem in (keep_stem, *( [detail_stem] if detail_stem else [] )):
+        fp = wdir / f"{stem}.md"
+        if not fp.exists():
+            continue
+        post = frontmatter.load(fp)
+        cleaned = wiki.sanitize_wikilinks(
+            post.content, page_title=stem,
+            allowed=ctx.allowed | {keep_stem, *( [detail_stem] if detail_stem else [] )},
+            alias_map=ctx.alias_map,
+        )
+        if cleaned != post.content:
+            post.content = cleaned
+            fp.write_text(frontmatter.dumps(post), encoding="utf-8")
     # BẤT BIẾN hậu điều kiện: sau merge KHÔNG còn tham chiếu [[drop]] nào (drop đã xoá). Tự kiểm
     # → nếu >0 (ordering-bug tái phát / dạng link regex chưa phủ) thì BÁO ĐỘNG NGAY, không ship
     # âm thầm vault gãy. Đây là lưới an toàn cho CẢ LỚP lỗi 'thao tác cấu trúc để lại link treo'.

@@ -71,6 +71,9 @@ export function PeekPanel({
             </div>
           ) : page?.found ? (
             <>
+              {page.fromStub && (
+                <div className="notice" style={{ marginBottom: 10 }}>{t("reader.fromStub")}</div>
+              )}
               <div className="prose" dangerouslySetInnerHTML={{ __html: page.html }} />
               {page.sourceUrl && (
                 <a

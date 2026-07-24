@@ -195,8 +195,9 @@ class TestMCPServer:
         """wiki_read (compositional): trả body + 'links' [[RA]] resolve → traversal affordance."""
         from secondbrain import wiki
 
-        wiki.write_page(server.vault_path, "Alpha", "trỏ [[Beta]] nhé", page_type="concept")
+        # Beta trước: write_page chỉ giữ [[link]] tới trang đã có (chống dangling).
         wiki.write_page(server.vault_path, "Beta", "nội dung Beta", page_type="concept")
+        wiki.write_page(server.vault_path, "Alpha", "trỏ [[Beta]] nhé", page_type="concept")
         res = server.wiki_read(["Alpha"])
         assert res["found"] and res["pages"][0]["title"] == "Alpha"
         assert res["pages"][0]["links"] == ["Beta"]

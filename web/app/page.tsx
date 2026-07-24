@@ -18,7 +18,7 @@ import { PeekPanel } from "./ui/PeekPanel";
 import { RadarUpdate } from "./ui/RadarUpdate";
 import { IngestPanel } from "./ui/IngestPanel";
 import { SyncButton } from "./ui/SyncButton";
-import { MODELS } from "@/lib/models";
+import { LOW_RPD_MODELS, MODELS } from "@/lib/models";
 
 type View = "home" | "note" | "graph" | "capture" | "ingest" | "care";
 
@@ -136,6 +136,12 @@ export default function App() {
   const [createMenu, setCreateMenu] = useState(false);
   const [peekTitle, setPeekTitle] = useState("");
   const [model, setModel] = useState(""); // model LLM user chọn (rỗng = tự động theo task)
+  /** View trước khi mở note (care/ingest/graph…) — Back về đây, không nhảy Home. */
+  const [returnView, setReturnView] = useState<View>("home");
+  /** Kết quả Bảo trì lift lên đây để unmount Reader không mất lint/tools output. */
+  const [careLint, setCareLint] = useState<any>(null);
+  const [careMsg, setCareMsg] = useState("");
+  const [toolsResult, setToolsResult] = useState<any>(null);
 
   const openCreate = (template: string) => {
     setAddStart({ template });
@@ -159,7 +165,16 @@ export default function App() {
     const saved = Number(localStorage.getItem("sb-sidew"));
     if (saved >= 200 && saved <= 520) setSideW(saved);
     const m = localStorage.getItem("sb-model");
-    if (m && MODELS.some((x) => x.id === m)) setModel(m);
+    // Free-tier RPD thấp (vd 2.5-flash ~20/ngày) còn trong localStorage → reset Auto, tránh 429.
+    if (m && LOW_RPD_MODELS.has(m)) {
+      try {
+        localStorage.removeItem("sb-model");
+      } catch {
+        /* ignore */
+      }
+    } else if (m && MODELS.some((x) => x.id === m)) {
+      setModel(m);
+    }
   }, []);
   const pickModel = (m: string) => {
     setModel(m);
@@ -219,6 +234,8 @@ export default function App() {
   }, [vault]);
 
   const openNote = (title: string) => {
+    // Nhớ panel đang đứng (Bảo trì/Nạp/Đồ thị…) — trừ khi đã đang đọc note.
+    if (view !== "note") setReturnView(view);
     setOpenTitle(title);
     setTrail([title]);
     setView("note");
@@ -234,15 +251,30 @@ export default function App() {
     setTrail((tr) => tr.slice(0, i + 1));
     setOpenTitle(trail[i]);
   };
-  const goHome = () => {
-    setView("home");
+  const leaveNote = (dest: View) => {
+    setView(dest);
     setOpenTitle("");
+    setTrail([]);
+  };
+  const goHome = () => leaveNote("home");
+  const goBack = () => {
+    if (trail.length > 1) {
+      const prev = trail[trail.length - 2];
+      setTrail((tr) => tr.slice(0, -1));
+      setOpenTitle(prev);
+    } else {
+      leaveNote(returnView || "home");
+    }
   };
   const switchVault = (v: VaultKey) => {
     setVault(v);
     setView("home");
     setOpenTitle("");
     setFilter("");
+    setReturnView("home");
+    setCareLint(null);
+    setCareMsg("");
+    setToolsResult(null);
   };
 
   const q = filter.toLowerCase();
@@ -397,9 +429,10 @@ export default function App() {
                 trail={trail}
                 onNavigate={followLink}
                 onCrumb={gotoCrumb}
-                onHome={goHome}
+                onBack={goBack}
                 onOutline={setOutline}
                 onSaved={reloadPages}
+                backToHome={returnView === "home"}
               />
               <RightPane vault={vault} title={openTitle} outline={outline} onOpen={followLink} />
             </div>
@@ -424,11 +457,18 @@ export default function App() {
               </div>
               <div className="care-sec">
                 <div className="muted small ob-label">{t("care.health")}</div>
-                <StatusPanel vault={vault} onOpen={openNote} />
+                <StatusPanel
+                  vault={vault}
+                  onOpen={openNote}
+                  lint={careLint}
+                  setLint={setCareLint}
+                  msg={careMsg}
+                  setMsg={setCareMsg}
+                />
               </div>
               <div className="care-sec">
                 <div className="muted small ob-label">{t("care.tools")}</div>
-                <ToolsPanel />
+                <ToolsPanel result={toolsResult} setResult={setToolsResult} />
               </div>
             </div>
           ) : (

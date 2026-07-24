@@ -7,22 +7,27 @@ import { useLang } from "./LangProvider";
 export function StatusPanel({
   vault,
   onOpen,
+  lint,
+  setLint,
+  msg,
+  setMsg,
 }: {
   vault: VaultKey;
   onOpen?: (t: string) => void;
+  /** Lift lên App để quay lại Bảo trì vẫn còn kết quả lint. */
+  lint: any;
+  setLint: (v: any) => void;
+  msg: string;
+  setMsg: (v: string) => void;
 }) {
   const { t } = useLang();
   const [s, setS] = useState<any>(null);
-  const [lint, setLint] = useState<any>(null);
   const [linting, setLinting] = useState(false);
   const [relinking, setRelinking] = useState(false);
   const [fixing, setFixing] = useState(false);
-  const [msg, setMsg] = useState("");
 
   useEffect(() => {
-    setLint(null);
     setS(null);
-    setMsg("");
     (async () => setS(await api.status(vault)))();
   }, [vault]);
 
@@ -45,7 +50,7 @@ export function StatusPanel({
         body: JSON.stringify({ action: "autolink", vault }),
       }).then((x) => x.json());
       setMsg(r.error ? "⚠️ " + r.error : t("status.linkResult", { n: r.links ?? 0 }));
-      await runLint(); // cập nhật lại orphan sau khi nối
+      await runLint();
     } catch (e: any) {
       setMsg("⚠️ " + (e.message || String(e)));
     } finally {
@@ -59,7 +64,7 @@ export function StatusPanel({
     try {
       const r = await api.fixLinks(vault);
       setMsg(r.error ? "⚠️ " + r.error : t("status.fixLinksResult", { n: r.unlinked ?? 0 }));
-      await runLint(); // cập nhật lại số link gãy
+      await runLint();
     } catch (e: any) {
       setMsg("⚠️ " + (e.message || String(e)));
     } finally {
@@ -80,7 +85,6 @@ export function StatusPanel({
         <div className="lint-head">{t(titleKey)}</div>
         <div className="lint-list">
           {items.map((it) => {
-            // broken có dạng "Trang → [[target]]" → tách phần tên trang để mở.
             const name = it.split(" → ")[0];
             return (
               <button key={it} className="lint-item" onClick={() => onOpen?.(name)}>

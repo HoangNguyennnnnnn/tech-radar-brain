@@ -44,13 +44,11 @@ class Settings(BaseSettings):
     llm_privacy: str = ""
 
     # Fallback chain khi model chính lỗi quota/auth/429 (csv litellm model ids) — thử lần lượt.
-    # XẾP THEO RPD (request/ngày) CAO TRƯỚC: nút thắt free-tier là SỐ REQUEST chứ không phải token
-    # → dẫn bằng 2 bản Flash-Lite 500 req/ngày (3.1 & 3.5) rồi mới tới các bản 20 req/ngày.
-    #   3.1-flash-lite (500/ngày) → 3.5-flash-lite (500) → 2.5-flash-lite → 2.5-flash (20).
-    # Thêm "ollama/qwen3" nếu muốn chạy local khi offline. (tenacity bật retry-backoff cho 429 tạm.)
+    # XẾP RPD CAO TRƯỚC; KHÔNG để gemini-2.5-flash (free-tier ~20 RPD — hết là 429 cả ngày).
+    # Claude Haiku cuối chuỗi nếu còn ANTHROPIC_API_KEY (thoát khi Gemini free cạn sạch).
     llm_fallback: str = (
         "gemini/gemini-3.1-flash-lite,gemini/gemini-3.5-flash-lite,"
-        "gemini/gemini-2.5-flash-lite,gemini/gemini-2.5-flash"
+        "gemini/gemini-2.5-flash-lite,anthropic/claude-haiku-4-5-20251001"
     )
 
     # Embedding đa ngữ (Việt/Nhật/Anh). MẶC ĐỊNH EmbeddingGemma-300M (int8 ONNX, onnxruntime thẳng

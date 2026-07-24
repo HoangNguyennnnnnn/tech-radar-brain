@@ -14,7 +14,7 @@ const TEXT = new Set([
   ".md", ".markdown", ".txt", ".text", ".csv", ".tsv", ".json", ".log",
   ".yaml", ".yml", ".rst", ".org", ".html", ".htm", ".xml",
 ]);
-const MAX = 25 * 1024 * 1024; // 25MB
+const MAX = 100 * 1024 * 1024; // 100MB — app cục bộ 1 người dùng; nới để nhận PDF/tài liệu lớn
 
 export async function POST(req: NextRequest) {
   const form = await req.formData().catch(() => null);

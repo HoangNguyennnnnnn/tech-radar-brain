@@ -59,6 +59,28 @@ def find_uv() -> str:
     return shutil.which("uv") or ""
 
 
+def install_git_hooks(repo: str | Path) -> bool:
+    """Bật pre-commit gate (chặn commit có link gãy/case-collision) qua ``core.hooksPath``.
+
+    Hook version-controlled ở ``.githooks/`` nhưng ``core.hooksPath`` là cấu hình LOCAL/clone
+    → phải set 1 lần mỗi máy (wizard làm giúp non-tech). Fail-safe: không phải git repo / thiếu
+    git / thiếu file hook → trả False, KHÔNG raise (cài đặt vẫn tiếp tục).
+    """
+    import subprocess
+
+    repo = Path(repo)
+    if not (repo / ".githooks" / "pre-commit").exists():
+        return False
+    try:
+        r = subprocess.run(
+            ["git", "config", "core.hooksPath", ".githooks"],
+            cwd=str(repo), capture_output=True, text=True, timeout=15,
+        )
+        return r.returncode == 0
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
 def mcp_snippet(uv_path: str, repo: str | Path) -> dict:
     return {"command": uv_path, "args": ["run", "--directory", str(repo), "sb-mcp"]}
 
@@ -263,6 +285,10 @@ def run_wizard() -> None:
     if desktop.is_dir() and typer.confirm("Tạo shortcut '🧠 Bộ Não'?", default=True):
         ok = create_shortcut(desktop, repo)
         c.print("[green]✓ Đã tạo shortcut.[/]" if ok else "[yellow]Không tạo được shortcut.[/]")
+
+    # Bật pre-commit gate (0 LLM): chặn commit có [[link]] gãy / case-collision trong _Wiki.
+    if install_git_hooks(repo):
+        c.print("[green]✓ Đã bật kiểm tra link gãy trước khi commit (git hook).[/]")
 
     c.print("\n[bold green]✅ Xong![/] Hằng ngày: [bold]chat với Claude Desktop[/] "
             "(nói 'trong bộ não có gì về X?') · bấm [bold]🧠 Bộ Não[/] để mở "

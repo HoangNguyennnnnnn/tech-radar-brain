@@ -76,6 +76,7 @@ uv run sb wiki link [<trang>] [--apply]  # CASCADE auto-wikilink: T0 từ-điể
 uv run sb wiki alias-index           # xây từ-điển alias (title + aliases đa ngữ) cho cascade T0 → báo số alias + collision (nhập nhằng)
 uv run sb wiki dedupe --threshold 0.92  # trang wiki TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để DUYỆT (DRY-RUN; kiểm chứng E2: bắt 26/26 bản trùng, 0 oan)
 uv run sb wiki lint                  # orphan/broken/stale/missing-xref/mâu thuẫn/write-back/thiếu-aliases-summary/review_by-quá-hạn
+uv run sb wiki gate [--quiet]        # CỔNG pre-commit (0 LLM): exit 1 nếu _Wiki có [[link]] gãy / case-collision → git hook `.githooks/pre-commit` (bật 1 lần: `git config core.hooksPath .githooks`, wizard tự làm) CHẶN commit rác. Fail-open khi thiếu dep; bỏ qua khẩn: `git commit --no-verify`
 uv run sb wiki archive <trang>       # chuyển trang vào _Wiki/archive/ + status=archived → LOẠI khỏi retrieval (KHÔNG xoá, giữ lịch sử) — temporal hygiene
 uv run sb wiki measure --report      # tỷ lệ tái sử dụng + recall + latency + CHI PHÍ NHẬP LIỆU↔hiệu quả (raw/trang, nguồn/trang, đòn bẩy) → docs/measurement-report.md
 uv run sb link <note>                # gợi ý note liên quan (cosine, 0 LLM)

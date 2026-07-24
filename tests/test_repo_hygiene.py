@@ -38,3 +38,13 @@ def test_regenerable_meta_files_not_tracked():
         cwd=REPO, capture_output=True, text=True,
     )
     assert out.stdout.strip() == "", f"file sinh-lại-được vẫn bị track:\n{out.stdout}"
+
+
+def test_precommit_gate_hook_present_and_wired():
+    # Pre-commit gate (0 LLM): hook version-controlled ở .githooks/ + gọi `wiki gate`.
+    hook = REPO / ".githooks" / "pre-commit"
+    assert hook.exists(), "thiếu .githooks/pre-commit"
+    text = hook.read_text(encoding="utf-8")
+    assert "wiki gate" in text                      # gọi đúng cổng
+    assert "_Wiki/" in text                         # chỉ chạy khi commit đụng _Wiki
+    assert "--no-verify" in text                    # có ghi lối thoát khẩn cho người dùng

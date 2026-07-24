@@ -846,6 +846,50 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     return rep
 
 
+def _casefold_collisions(stems: list[str]) -> list[str]:
+    """Cặp stem trùng nhau khi casefold (khác hoa/thường) → git thấy 2 entry (ping-pong Windows).
+
+    Hàm THUẦN (list vào, list ra) để test được trên fs case-insensitive — nơi KHÔNG tạo nổi 2 file
+    'Foo.md'/'foo.md' cùng lúc. Trả ["Foo.md ↔ foo.md", …]; rỗng nếu không đụng nhau.
+    """
+    seen: dict[str, str] = {}
+    hits: list[str] = []
+    for s in stems:
+        key = s.casefold()
+        if key in seen and seen[key] != s:
+            hits.append(f"{seen[key]}.md ↔ {s}.md")
+        else:
+            seen.setdefault(key, s)
+    return hits
+
+
+def lint_gate(vaults: list[str | Path]) -> dict:
+    """CỔNG pre-commit DETERMINISTIC (0 LLM/embedding): chỉ lỗi CẤU TRÚC phải CHẶN commit —
+    (1) ``[[link]]`` GÃY và (2) case-collision (2 trang khác hoa/thường → git ping-pong Windows).
+
+    Tái dùng ``lint`` cho broken (đã 0-LLM); quét casefold ``_Wiki/*.md`` cho collision. Trả
+    ``{"broken": [...], "collisions": [...], "pages": n}`` — rỗng hết = sạch, hook cho commit qua.
+    Nhẹ (~sub-giây/vault) nên hợp làm git hook. KHÔNG chặn stale/orphan/weak (chỉ khuyến nghị,
+    không phải lỗi cấu trúc). Nhiều vault (personal + radar) → gộp, gắn tiền tố tên vault mỗi mục.
+    """
+    broken: list[str] = []
+    collisions: list[str] = []
+    total = 0
+    for v in vaults:
+        wd = wiki_dir(v)
+        if not wd.exists():
+            continue
+        vname = Path(v).name
+        rep = lint(v)
+        total += rep.total_pages
+        broken.extend(f"{vname}: {e}" for e in rep.broken_links)
+        # canonical_title đã CHẶN ở write; đây là lưới an toàn (checkout case-sensitive / sửa tay).
+        collisions.extend(
+            f"{vname}: {c}" for c in _casefold_collisions([p.stem for p in sorted(wd.glob("*.md"))])
+        )
+    return {"broken": broken, "collisions": collisions, "pages": total}
+
+
 def unlink_broken_links(vault: str | Path, *, apply: bool = False) -> dict:
     """Gỡ [[wikilink]] gãy: dangling (không có trang) + self-link → chữ thường (0 LLM).
 
@@ -1734,7 +1778,13 @@ def ingest(
     Sau khi nạp: đóng dấu meta trên note (`wiki_status`/`ingested_*`) — không đụng body — để
     MCP/web/CLI đồng bộ. Trả {action, page (trang chính), pages (mọi trang), source}.
     """
-    src = load_note(source)
+    # Resolve như is_source_ingested/mark_source_ingested: chịu abs, vault-relative (00_Inbox/x.md
+    # từ web capture) HOẶC repo-relative (vault/00_Inbox/x.md). Trước đây load_note(source) thô →
+    # path vault-relative mở theo CWD worker (repo root) → [Errno 2] ngay sau khi capture OK.
+    src_path = _resolve_in_vault(vault, source)
+    if not Path(src_path).exists():
+        return {"action": "failed", "error": f"không thấy nguồn: {source}", "source": str(source)}
+    src = load_note(src_path)
     fallback = safe_title(page_title or src.title.replace("_", " "))
 
     h = _src_hash(src)

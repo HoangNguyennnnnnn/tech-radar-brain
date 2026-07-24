@@ -90,3 +90,8 @@ def test_obsidian_uri_encodes_path():
 def test_apps_registry_has_winget_ids():
     for app, (wid, rels) in setup._APPS.items():
         assert "." in wid and rels, app               # winget id dạng Nhà.Tên + ≥1 đường dò
+
+
+def test_install_git_hooks_failsafe_without_hook_file(tmp_path: Path):
+    # Fail-safe: thư mục KHÔNG có .githooks/pre-commit → trả False, KHÔNG raise (wizard chạy tiếp).
+    assert setup.install_git_hooks(tmp_path) is False

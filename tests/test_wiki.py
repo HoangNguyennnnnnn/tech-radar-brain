@@ -1179,3 +1179,43 @@ def test_search_graph_boost_lifts_linked_page(tmp_path: Path, monkeypatch):
     rank_off = [h.title for h in off].index("Trang Sâu")
     rank_on = [h.title for h in on].index("Trang Sâu")
     assert rank_on <= rank_off                           # PPR không được làm TỤT trang có link
+
+
+def test_ingest_resolves_vault_relative_source(tmp_path: Path, monkeypatch):
+    # Regression: web capture trả 'saved_path' vault-relative ('00_Inbox/x.md'); ingest xưa gọi
+    # load_note(source) thô → mở theo CWD worker → [Errno 2] ngay sau khi 'Đã lưu nguồn'.
+    raw = tmp_path / "00_Inbox"
+    raw.mkdir(parents=True, exist_ok=True)
+    (raw / "s.md").write_text("---\ntags: []\n---\n# S\n\nNội dung nguồn.", encoding="utf-8")
+    import secondbrain.llm as llm
+
+    monkeypatch.setattr(llm, "complete", lambda p, **k: "=== PAGE: Trang S ===\nThân trang.\n")
+    res = wiki.ingest(tmp_path, "00_Inbox/s.md")          # vault-relative, KHÔNG có tiền tố vault
+    assert res["action"] != "failed", res                # trước fix: FileNotFoundError → [Errno 2]
+    assert any(w["title"] == "Trang S" for w in res["pages"])
+
+
+def test_ingest_missing_source_fails_gracefully(tmp_path: Path):
+    # Nguồn không tồn tại → trả {action: failed} rõ ràng, KHÔNG ném OSError thô cho worker.
+    res = wiki.ingest(tmp_path, "00_Inbox/khong-co.md")
+    assert res["action"] == "failed" and "không thấy nguồn" in res["error"]
+
+
+def test_lint_gate_clean_vault(tmp_path: Path):
+    _page(tmp_path, "A", "Trang A trỏ [[B]].")
+    _page(tmp_path, "B", "Trang B trỏ lại [[A]].")
+    res = wiki.lint_gate([tmp_path])
+    assert res["broken"] == [] and res["collisions"] == [] and res["pages"] == 2
+
+
+def test_lint_gate_flags_broken_link(tmp_path: Path):
+    _page(tmp_path, "A", "Trang A trỏ [[Bóng Ma Không Tồn Tại]].")
+    res = wiki.lint_gate([tmp_path])
+    assert res["broken"] and any("Bóng Ma" in b for b in res["broken"])
+    assert res["broken"][0].startswith(f"{tmp_path.name}: ")   # gắn tiền tố tên vault
+
+
+def test_casefold_collisions_pure():
+    assert wiki._casefold_collisions(["Foo", "Bar"]) == []
+    assert wiki._casefold_collisions(["Sức khỏe", "sức khỏe"]) == ["Sức khỏe.md ↔ sức khỏe.md"]
+    assert wiki._casefold_collisions(["A", "a", "A"]) == ["A.md ↔ a.md"]   # báo 1 lần/cặp

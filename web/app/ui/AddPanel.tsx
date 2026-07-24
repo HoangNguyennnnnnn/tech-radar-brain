@@ -120,7 +120,7 @@ export function AddPanel({ vault }: { vault: VaultKey }) {
           ) : (
             <>
               <b>{t("add.drop")}</b> {t("add.dropClick")}
-              <span className="hint">.pdf · .docx · .xlsx · .pptx · .md · .txt · .csv · .json … (≤ 25MB)</span>
+              <span className="hint">.pdf · .docx · .xlsx · .pptx · .md · .txt · .csv · .json … (≤ 100MB)</span>
             </>
           )}
           <input

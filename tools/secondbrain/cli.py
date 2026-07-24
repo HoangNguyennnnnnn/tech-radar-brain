@@ -781,6 +781,53 @@ def wiki_fix_links(
         console.print("[dim]→ thêm --apply để ghi[/]")
 
 
+@wiki_app.command("gate")
+def wiki_gate(
+    quiet: bool = typer.Option(False, "--quiet", help="Chỉ in khi có lỗi (dùng cho git hook)"),
+) -> None:
+    """CỔNG pre-commit (0 LLM): CHẶN commit nếu _Wiki có [[link]] gãy / case-collision.
+
+    Fail-OPEN: lỗi hạ tầng (thiếu dep, vault lạ…) → cảnh báo + CHO QUA (exit 0), KHÔNG brick git.
+    Fail-CLOSED: vi phạm cấu trúc thật → exit 1 → git chặn commit. Khẩn: git commit --no-verify.
+    Quét cả 2 vault (vault + radar-vault) nếu là repo song-vault.
+    """
+    from . import wiki
+
+    try:
+        base = get_settings().vault_path.resolve().parent  # repo root (vault & radar-vault sibling)
+        vaults = [d for d in (base / "vault", base / "radar-vault") if (d / "_Wiki").exists()]
+        if not vaults:
+            vaults = [get_settings().vault_path]
+        res = wiki.lint_gate(vaults)
+    except Exception as e:  # noqa: BLE001 — fail-open: đừng để hook brick git vì lỗi hạ tầng
+        console.print(f"[yellow]⚠ gate bỏ qua (lỗi hạ tầng): {e}[/]")
+        raise typer.Exit(0) from None
+
+    broken, collisions = res["broken"], res["collisions"]
+    if not broken and not collisions:
+        if not quiet:
+            console.print(
+                f"[green]✓ gate sạch[/]: {res['pages']} trang · 0 link gãy · 0 case-collision."
+            )
+        raise typer.Exit(0)
+
+    console.print("[red]✗ pre-commit gate CHẶN[/] — sửa cấu trúc trước khi commit:")
+    if broken:
+        console.print(f"[red]  {len(broken)} link gãy:[/]")
+        for e in broken[:20]:
+            console.print(f"    · {e}")
+        if len(broken) > 20:
+            console.print(f"    … +{len(broken) - 20} nữa")
+        console.print("  [dim]→ sửa nhanh: uv run sb wiki fix-links --apply[/]")
+    if collisions:
+        console.print(f"[red]  {len(collisions)} case-collision:[/]")
+        for e in collisions[:20]:
+            console.print(f"    · {e}")
+        console.print("  [dim]→ đổi tên 1 trang cho khác hẳn, hoặc git rm --cached bản thừa[/]")
+    console.print("  [dim]Bỏ qua (khẩn cấp): git commit --no-verify[/]")
+    raise typer.Exit(1)
+
+
 @wiki_app.command("errorbook")
 def wiki_errorbook(
     fix: bool = typer.Option(False, "--fix", help="Layer-1 tự sửa (rebuild index) + đóng lỗi hết"),

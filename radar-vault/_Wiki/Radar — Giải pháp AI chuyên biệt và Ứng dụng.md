@@ -22,7 +22,7 @@ updated: '2026-07-24'
 ## Điểm chính
 
 - AI đang được tích hợp vào các lĩnh vực chuyên biệt để tạo ra các giải pháp độc đáo.
-- **OpenMAIC** cung cấp trải nghiệm học tập tương tác đa tác nhân, hỗ trợ xuất video và chỉnh sửa nội dung bằng AI.
+- **[[Radar — Khung phát triển & Kỹ năng cho AI Agent|OpenMAIC]]** cung cấp trải nghiệm học tập tương tác đa tác nhân, hỗ trợ xuất video và chỉnh sửa nội dung bằng AI.
 - **[[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo|OpenSEO]]** là một công cụ SEO mã nguồn mở, tích hợp [[AI Agent]] để tự động hóa các quy trình SEO.
 - **dbx** là một client cơ sở dữ liệu đa năng với trợ lý AI tích hợp, giúp tạo truy vấn SQL và tương tác với dữ liệu.
 - **VeighNa** (vnpy) là một framework giao dịch định lượng dựa trên Python, bổ sung module AI-Powered để phát triển chiến lược học máy đa yếu tố.

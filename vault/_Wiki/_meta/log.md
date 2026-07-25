@@ -4273,3 +4273,8 @@ gỡ 18 link gãy/self
 
 ## [2026-07-24] link | 336 link / 166 trang
 → cascade T0/T1 · 0 gray
+
+## [2026-07-25] dream | 15 weak-tie · 0 nguồn quên · 28 thiếu nguồn
+
+## [2026-07-25] lint | 460 trang
+orphan=7 broken=1 stale=0

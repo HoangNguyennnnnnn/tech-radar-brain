@@ -1,5 +1,6 @@
 ---
-aliases: []
+aliases:
+- OpenAI
 source_count: 2
 status: draft
 tags:

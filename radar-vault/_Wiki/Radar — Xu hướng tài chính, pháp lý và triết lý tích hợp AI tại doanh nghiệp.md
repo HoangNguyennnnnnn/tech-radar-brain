@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Xu hướng tài chính
+- triết lý tích hợp AI tại doanh nghiệp
 source_count: 5
 status: draft
 tags:

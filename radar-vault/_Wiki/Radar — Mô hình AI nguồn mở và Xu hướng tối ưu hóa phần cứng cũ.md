@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Mô hình AI nguồn mở
+- Xu hướng tối ưu hóa phần cứng cũ
 source_count: 3
 status: draft
 tags:

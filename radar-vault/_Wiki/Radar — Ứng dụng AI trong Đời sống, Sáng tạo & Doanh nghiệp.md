@@ -1,5 +1,6 @@
 ---
-aliases: []
+aliases:
+- Ứng dụng AI trong Đời sống
 source_count: 8
 status: draft
 tags:

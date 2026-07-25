@@ -1,5 +1,9 @@
 ---
-aliases: []
+aliases:
+- Cuộc chiến mô hình AI bảo mật
+- Claude Mythos
+- Fable 5
+- các đối thủ châu Á
 source_count: 4
 status: draft
 tags:

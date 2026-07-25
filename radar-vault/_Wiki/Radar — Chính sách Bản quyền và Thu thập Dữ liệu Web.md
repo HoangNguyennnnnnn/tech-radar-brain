@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Chính sách Bản quyền
+- Thu thập Dữ liệu Web
 source_count: 1
 status: draft
 tags:

@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-24'
+updated: '2026-07-25'
 ---
 
 # Công cụ Phát triển Phần mềm và Ngôn ngữ
@@ -24,7 +24,7 @@ updated: '2026-07-24'
 
 - Ngôn ngữ Rust tiếp tục là nền tảng cho nhiều công cụ hiệu suất cao trong phát triển phần mềm.
 - **Dioxus** là framework fullstack cho phép xây dựng ứng dụng web, desktop, mobile từ một codebase duy nhất bằng Rust.
-- **Oxc** cung cấp bộ công cụ JavaScript/TypeScript hiệu suất cao được viết bằng Rust, bao gồm parser, transformer, minifier và linter.
+- **[[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust|Oxc]]** cung cấp bộ công cụ JavaScript/TypeScript hiệu suất cao được viết bằng Rust, bao gồm parser, transformer, minifier và linter.
 - **Verus** là công cụ xác minh code Rust, giúp chứng minh tính đúng đắn của code một cách tĩnh.
 - **Quiche** của Cloudflare là một triển khai của giao thức QUIC và HTTP/3, cũng được viết bằng Rust.
 - **Harper** là một công cụ kiểm tra ngữ pháp ngoại tuyến, riêng tư và nhanh chóng, được xây dựng bằng Rust.
@@ -44,6 +44,7 @@ updated: '2026-07-24'
 - [[2026-07-24_radar_likec4likec4|likec4/likec4]] · [link](https://github.com/likec4/likec4)
 
 ## Liên quan
+- [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust]]
 - [[Radar — Khung phát triển Web & Ứng dụng di động nguồn mở]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]

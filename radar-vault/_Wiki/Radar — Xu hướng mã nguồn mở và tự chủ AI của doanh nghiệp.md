@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Xu hướng mã nguồn mở
+- tự chủ AI của doanh nghiệp
 source_count: 1
 status: draft
 tags:

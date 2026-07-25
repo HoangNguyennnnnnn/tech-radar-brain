@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-24
+updated: '2026-07-25'
 ---
 
 # Công cụ Phát triển Phần mềm và Ngôn ngữ — Chi tiết
@@ -26,7 +26,7 @@ updated: 2026-07-24
 
 **Quiche** (15) của Cloudflare là một triển khai của giao thức truyền tải QUIC và HTTP/3, được viết bằng Rust. Nó cung cấp API cấp thấp để xử lý các gói QUIC và trạng thái kết nối, được sử dụng rộng rãi trong mạng biên của Cloudflare, Android (cho DNS over HTTP/3) và có thể tích hợp vào curl.
 
-Trong lĩnh vực công cụ hỗ trợ, **Harper** (32) của Automattic là một công cụ kiểm tra ngữ pháp tiếng Anh ngoại tuyến, riêng tư và nhanh chóng, được xây dựng bằng Rust. Harper giải quyết các vấn đề về chi phí, quyền riêng tư và hiệu suất của các công cụ kiểm tra ngữ pháp hiện có, có thể lint một tài liệu trong mili giây và tiêu thụ ít bộ nhớ.
+Trong lĩnh vực công cụ hỗ trợ, **Harper** (32) của Automattic là một công cụ kiểm tra ngữ pháp tiếng Anh ngoại tuyến, riêng tư và nhanh chóng, được xây dựng bằng Rust. [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust|Harper]] giải quyết các vấn đề về chi phí, quyền riêng tư và hiệu suất của các công cụ kiểm tra ngữ pháp hiện có, có thể lint một tài liệu trong mili giây và tiêu thụ ít bộ nhớ.
 
 **LikeC4** (33) là một ngôn ngữ mô hình hóa và bộ công cụ để mô tả kiến trúc phần mềm, tạo ra các sơ đồ trực tiếp từ code. Lấy cảm hứng từ C4 Model và Structurizr DSL, LikeC4 cho phép tùy chỉnh ký hiệu, loại phần tử và số lượng cấp độ lồng nhau trong mô hình kiến trúc.
 
@@ -40,3 +40,6 @@ Cuối cùng, **Trippy** (13) là một công cụ chẩn đoán mạng kết h�
 - [[2026-07-24_radar_DioxusLabsdioxus|DioxusLabs/dioxus]] · [link](https://github.com/DioxusLabs/dioxus)
 - [[2026-07-24_radar_Automatticharper|Automattic/harper]] · [link](https://github.com/Automattic/harper)
 - [[2026-07-24_radar_likec4likec4|likec4/likec4]] · [link](https://github.com/likec4/likec4)
+
+## Liên quan
+- [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust]]

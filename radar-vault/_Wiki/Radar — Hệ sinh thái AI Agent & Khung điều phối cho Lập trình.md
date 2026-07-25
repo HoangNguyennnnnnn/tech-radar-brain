@@ -11,7 +11,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-24'
+updated: '2026-07-25'
 ---
 
 # Hệ sinh thái AI Agent & Khung điều phối cho Lập trình
@@ -21,7 +21,7 @@ updated: '2026-07-24'
 ## Điểm chính
 
 - Sự bùng nổ của các "harness" (khung điều phối) tối ưu cho [[AI Agent]] lập trình như [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình|jcode]], Orca, và Pi.
-- Các giải pháp giảm thiểu tiêu thụ token LLM từ 60-90% như rtk (CLI proxy) và [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình|code-review-graph]] (bản đồ cấu trúc code).
+- Các giải pháp giảm thiểu tiêu thụ token LLM từ 60-90% như [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|rtk]] (CLI proxy) và [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình|code-review-graph]] (bản đồ cấu trúc code).
 - Sự xuất hiện của các kỹ năng (skills) chuyên biệt như book-to-skill (chuyển PDF sách kỹ thuật thành kỹ năng cho Claude Code) và i-have-adhd (tối ưu hóa đầu ra ngắn gọn).
 - Các tài liệu hướng dẫn thực tế như claude-howto giúp lập trình viên làm chủ Claude Code nhanh chóng.
 
@@ -44,6 +44,7 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_1jehuangjcode|1jehuang/jcode]] · [link](https://github.com/1jehuang/jcode)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
 - [[Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t]]

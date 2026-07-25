@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Các lỗ hổng bảo mật nghiêm trọng
+- các cuộc tấn công mạng sử dụng AI
 source_count: 13
 status: draft
 tags:
@@ -21,7 +23,7 @@ updated: '2026-07-16'
 - Phát hiện lỗ hổng thực thi mã từ xa (RCE) nghiêm trọng (CVE-2026-50663) trong tựa game kinh điển Age of Empires II, cho phép hacker chiếm quyền điều khiển máy tính qua lời mời chơi game.
 - CISA cảnh báo khẩn cấp về 3 lỗ hổng SharePoint đang bị khai thác tích cực trong thực tế (CVE-2026-32201, CVE-2026-45659, CVE-2026-56164).
 - Microsoft phải tạm dừng cập nhật Patch Tuesday cho một số dòng máy Dell dùng chip Intel do lỗi gây sập nguồn đột ngột, quá nhiệt và hao pin.
-- Hacker tấn công [[Radar — Sự cố bảo mật AI & An ninh mạng|Suno]] (trình tạo nhạc AI), đánh cắp dữ liệu khách hàng và tiết lộ mã nguồn chứng minh Suno đã thu thập trái phép dữ liệu từ YouTube Music, Deezer và các nền tảng khác.
+- Hacker tấn công [[Radar — Sự cố bảo mật AI & An ninh mạng|Suno]] (trình tạo nhạc AI), đánh cắp dữ liệu khách hàng và tiết lộ mã nguồn chứng minh [[Radar — Sự cố bảo mật AI & An ninh mạng|Suno]] đã thu thập trái phép dữ liệu từ YouTube Music, Deezer và các nền tảng khác.
 - Mỹ truy tố 3 công dân Nga vận hành các dịch vụ lưu trữ web "chống đạn" (Media Land, ML.Cloud) tiếp tay cho các nhóm [[Ransomware]] chiếm đoạt 62 triệu USD.
 - Hacker "Nightmare Eclipse" công bố lỗ hổng zero-day "LegacyHive" tấn công dịch vụ hồ sơ người dùng Windows (profsvc).
 

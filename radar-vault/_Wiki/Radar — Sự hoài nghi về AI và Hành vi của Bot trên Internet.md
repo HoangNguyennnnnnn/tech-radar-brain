@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Sự hoài nghi về AI
+- Hành vi của Bot trên Internet
 source_count: 3
 status: draft
 tags:

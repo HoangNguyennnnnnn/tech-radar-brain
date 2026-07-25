@@ -1,5 +1,8 @@
 ---
-aliases: []
+aliases:
+- Tranh chấp Pháp lý
+- Cáo buộc
+- Đạo đức Kinh doanh Công nghệ
 source_count: 4
 status: draft
 tags:

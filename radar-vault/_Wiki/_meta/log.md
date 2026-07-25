@@ -1729,3 +1729,33 @@ orphan=13 broken=0 stale=0
 
 ## [2026-07-24] link | 354 link / 217 trang
 → cascade T0/T1 · 9 gray
+
+## [2026-07-25] radar | 8 note
+→ mode=llm · 1 cập nhật · 0 archived
+
+## [2026-07-25] evolve | Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ
+→ nối Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — Công cụ & Khung phát triển AI Agent cho Lập trình, Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)
+
+## [2026-07-25] evolve | Radar — Khung phát triển & Kỹ năng cho AI Agent
+→ nối Radar — Công cụ & Khung phát triển AI Agent cho Lập trình, Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị
+
+## [2026-07-25] evolve | Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ
+→ nối Radar — Tối ưu hóa và Hiệu suất LLM cục bộ, Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết), Radar — Công cụ & Khung phát triển AI Agent cho Lập trình
+
+## [2026-07-25] evolve | Radar — Nền tảng và Công cụ Tự host (Self-hosted)
+→ nối Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ (chi tiết), Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ, Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng (chi tiết)
+
+## [2026-07-25] evolve | Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust
+→ nối Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ, Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust, Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ (chi tiết)
+
+## [2026-07-25] evolve | Radar — Ứng dụng AI trong Tài chính & Giao dịch định lượng
+→ nối Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu, Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu (chi tiết), Radar — Nghiên cứu và Ứng dụng AI (chi tiết)
+
+## [2026-07-25] evolve | Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông
+→ nối Radar — Ứng dụng AI thực tế & Công cụ sáng tạo, Radar — Ứng dụng AI thực tế & Công cụ sáng tạo (chi tiết), Radar — Công nghệ Độc đáo và Giáo dục
+
+## [2026-07-25] evolve | Radar — Giáo dục công nghệ & Mã nguồn lịch sử
+→ nối Radar — Tài liệu, Giáo trình & Học tập Công nghệ, Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết), Radar — Giáo trình & Sách học về AI Agent (chi tiết)
+
+## [2026-07-25] link | 64 link / 55 trang
+→ cascade T0/T1 · 24 gray

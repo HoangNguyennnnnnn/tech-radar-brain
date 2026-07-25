@@ -27,7 +27,7 @@ updated: '2026-07-24'
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng|OmniGet]] là ứng dụng desktop đa nền tảng giúp tải xuống, sắp xếp và học tập từ các phương tiện truyền thông (hỗ trợ hơn 1800 trang web).
 - Kudu cung cấp trình dọn dẹp hệ thống và quét bảo mật mã nguồn mở, hoàn toàn miễn phí và không chứa quảng cáo hay telemetry cho Windows, macOS, Linux.
 - Openship là nền tảng triển khai tự lưu trữ (self-hosted deployment) tích hợp sẵn CI/CD giúp tự động phát hiện và đóng gói ứng dụng thành container.
-- Buzz tạo ra không gian làm việc chung giữa con người và [[AI Agent]] dựa trên giao thức Nostr relay.
+- [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)|Buzz]] tạo ra không gian làm việc chung giữa con người và [[AI Agent]] dựa trên giao thức Nostr relay.
 
 ## Chi tiết
 

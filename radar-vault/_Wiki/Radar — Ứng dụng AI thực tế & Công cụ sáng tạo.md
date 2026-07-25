@@ -13,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-24'
+updated: '2026-07-25'
 ---
 
 # Ứng dụng AI thực tế & Công cụ sáng tạo
@@ -40,6 +40,7 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_ZSeven-Wopenpencil|ZSeven-W/openpencil]] · [link](https://github.com/ZSeven-W/openpencil)
 
 ## Liên quan
+- [[Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở]]

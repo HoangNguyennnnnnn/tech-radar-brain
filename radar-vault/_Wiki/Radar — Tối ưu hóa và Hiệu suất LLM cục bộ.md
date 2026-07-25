@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-24'
+updated: '2026-07-25'
 ---
 
 # Tối ưu hóa và Hiệu suất LLM cục bộ
@@ -25,7 +25,7 @@ updated: '2026-07-24'
 - **RTK** giảm đáng kể lượng token tiêu thụ bằng cách nén và lọc đầu ra lệnh shell trước khi đưa vào LLM.
 - **Rapid-MLX** cung cấp hiệu suất vượt trội cho LLM trên Apple Silicon, nhanh hơn [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|Ollama]] và hỗ trợ gọi công cụ 100%.
 - **llmfit** giúp người dùng chọn mô hình LLM phù hợp nhất với cấu hình phần cứng của họ, bao gồm cả tính năng benchmark.
-- **[[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ|OmniRoute]]** là một AI Gateway miễn phí, tổng hợp các gói miễn phí từ nhiều nhà cung cấp và áp dụng nén token để tiết kiệm chi phí.
+- **[[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ|OmniRoute]]** là một AI Gateway miễn phí, tổng hợp các gói miễn phí từ nhiều nhà cung cấp và áp dụng [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|nén token]] để tiết kiệm chi phí.
 
 ## Chi tiết
 
@@ -38,6 +38,7 @@ updated: '2026-07-24'
 - [[2026-07-24_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
 
 ## Liên quan
+- [[Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ]]
 - [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization (chi tiết)]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ (chi tiết)]]

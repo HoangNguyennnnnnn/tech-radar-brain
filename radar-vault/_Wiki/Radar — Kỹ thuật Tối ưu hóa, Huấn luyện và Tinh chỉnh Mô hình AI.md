@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Kỹ thuật Tối ưu hóa
+- Tinh chỉnh Mô hình AI
 source_count: 33
 status: draft
 tags:

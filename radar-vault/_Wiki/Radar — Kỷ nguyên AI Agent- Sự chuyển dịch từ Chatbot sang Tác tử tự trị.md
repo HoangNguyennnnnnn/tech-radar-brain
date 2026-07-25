@@ -1,5 +1,6 @@
 ---
-aliases: []
+aliases:
+- Kỷ nguyên AI Agent
 source_count: 21
 status: draft
 tags:
@@ -8,7 +9,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-21'
+updated: '2026-07-25'
 ---
 
 # Kỷ nguyên AI Agent: Sự chuyển dịch từ Chatbot sang Tác tử tự trị
@@ -52,6 +53,7 @@ updated: '2026-07-21'
 - [[2026-06-26_radar_Recovery_has_to_keep_up_with_A|Recovery has to keep up with AI]] · [link](https://www.theregister.com/ai-and-ml/2026/06/25/recovery-has-to-keep-up-with-ai/5260452) · 📅 Thu, 25 Jun 2026 17:00:00 +0200
 
 ## Liên quan
+- [[Radar — Khung phát triển & Kỹ năng cho AI Agent]]
 - [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face]]
 - [[Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]

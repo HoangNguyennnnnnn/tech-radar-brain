@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Đề xuất thành lập cơ quan quản lý
+- tiêu chuẩn an toàn cho AI thế hệ mới
 source_count: 2
 status: draft
 tags:

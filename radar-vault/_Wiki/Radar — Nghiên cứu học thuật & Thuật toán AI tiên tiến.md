@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Nghiên cứu học thuật
+- Thuật toán AI tiên tiến
 source_count: 15
 status: draft
 tags:

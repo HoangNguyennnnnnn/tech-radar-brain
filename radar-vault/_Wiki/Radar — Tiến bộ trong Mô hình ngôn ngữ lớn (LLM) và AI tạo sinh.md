@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Tiến bộ trong Mô hình ngôn ngữ lớn (LLM)
+- AI tạo sinh
 source_count: 12
 status: draft
 tags:

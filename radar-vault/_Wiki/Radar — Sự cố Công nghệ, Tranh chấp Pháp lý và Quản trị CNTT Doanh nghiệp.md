@@ -1,5 +1,9 @@
 ---
-aliases: []
+aliases:
+- Sự cố Công nghệ
+- Tranh chấp Pháp lý
+- Quản trị CNTT Doanh nghiệp
+- CNTT
 source_count: 9
 status: draft
 tags:

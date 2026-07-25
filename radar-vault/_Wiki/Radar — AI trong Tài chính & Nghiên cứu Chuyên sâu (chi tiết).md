@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-07-24
+updated: '2026-07-25'
 ---
 
 # AI trong Tài chính & Nghiên cứu Chuyên sâu — Chi tiết
@@ -30,3 +30,6 @@ Dưới đây là bản cập nhật tích hợp đầy đủ thông tin cũ và
 - [[2026-07-24_radar_Synthetic_Data_Generation_for_|Synthetic Data Generation for Financial AI Research with NVIDIA NeMo]] · [link](https://developer.nvidia.com/blog/synthetic-data-generation-for-financial-ai-research-with-nvidia-nemo/) · 📅 2026-07-23T18:54:20Z
 - [[2026-07-23_radar_langchain-aiopen_deep_research|langchain-ai/open_deep_research]] · [link](https://github.com/langchain-ai/open_deep_research)
 - [[2026-07-23_radar_HKUDSLightRAG|HKUDS/LightRAG]] · [link](https://github.com/HKUDS/LightRAG)
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Tài chính & Giao dịch định lượng]]

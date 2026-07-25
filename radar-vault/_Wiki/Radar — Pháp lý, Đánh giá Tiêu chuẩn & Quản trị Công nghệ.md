@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Đánh giá Tiêu chuẩn
+- Quản trị Công nghệ
 source_count: 7
 status: draft
 tags:

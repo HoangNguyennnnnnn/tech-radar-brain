@@ -12,7 +12,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-24'
+updated: '2026-07-25'
 ---
 
 # Công cụ & Khung phát triển AI Agent cho Lập trình
@@ -46,6 +46,9 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_1jehuangjcode|1jehuang/jcode]] · [link](https://github.com/1jehuang/jcode)
 
 ## Liên quan
+- [[Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ]]
+- [[Radar — Khung phát triển & Kỹ năng cho AI Agent]]
+- [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình (chi tiết)]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]

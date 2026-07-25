@@ -1,5 +1,6 @@
 ---
-aliases: []
+aliases:
+- Học tăng cường trong Bài toán Tối ưu
 source_count: 5
 status: draft
 tags:

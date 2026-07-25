@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-24
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-25'
 ---
 
 # Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng — Chi tiết
@@ -22,3 +26,6 @@ source_count: 6
 - [[2026-07-23_radar_likec4likec4|likec4/likec4]] · [link](https://github.com/likec4/likec4)
 - [[2026-07-23_radar_kata-containerskata-containers|kata-containers/kata-containers]] · [link](https://github.com/kata-containers/kata-containers)
 - [[2026-07-23_radar_rustdeskrustdesk-server|rustdesk/rustdesk-server]] · [link](https://github.com/rustdesk/rustdesk-server)
+
+## Liên quan
+- [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)]]

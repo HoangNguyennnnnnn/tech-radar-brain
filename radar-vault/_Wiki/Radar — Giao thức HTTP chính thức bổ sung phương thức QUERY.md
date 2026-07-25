@@ -1,5 +1,6 @@
 ---
-aliases: []
+aliases:
+- QUERY
 source_count: 1
 status: draft
 tags:

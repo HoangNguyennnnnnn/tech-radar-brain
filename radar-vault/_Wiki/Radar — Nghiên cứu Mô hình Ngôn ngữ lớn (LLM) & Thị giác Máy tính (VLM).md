@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Nghiên cứu Mô hình Ngôn ngữ lớn (LLM)
+- Thị giác Máy tính (VLM)
 source_count: 8
 status: draft
 tags:

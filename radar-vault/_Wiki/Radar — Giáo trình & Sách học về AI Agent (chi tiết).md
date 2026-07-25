@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-24
+updated: '2026-07-25'
 ---
 
 # Giáo trình & Sách học về AI Agent — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-07-24
 ## Nguồn (2)
 - [[2026-07-23_radar_rohitg00ai-engineering-from-sc|rohitg00/ai-engineering-from-scratch]] · [link](https://github.com/rohitg00/ai-engineering-from-scratch)
 - [[2026-07-23_radar_bojieliai-agent-book|bojieli/ai-agent-book]] · [link](https://github.com/bojieli/ai-agent-book)
+
+## Liên quan
+- [[Radar — Giáo dục công nghệ & Mã nguồn lịch sử]]

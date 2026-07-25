@@ -1,5 +1,7 @@
 ---
-aliases: []
+aliases:
+- Tranh luận về triết lý phát triển AI
+- mô hình cục bộ
 source_count: 1
 status: draft
 tags:

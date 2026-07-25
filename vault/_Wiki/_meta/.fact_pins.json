@@ -149,5 +149,15 @@
 "Kiến trúc transformer được giới thiệu trong bài báo \"Attention Is All You Need\".",
 "Bài báo \"Attention Is All You Need\" được viết bởi Vaswani et al. (tám nhà nghiên cứu của Google).",
 "Bài báo giới thiệu kiến trúc transformer được xuất bản tại NeurIPS vào năm 2017."
+],
+"Tool — Memory Evolution (tổng quan)": [
+"Mem0 đạt được 26% cải thiện tương đối trong chỉ số \"LLM-as-a-Judge\" so với OpenAI.",
+"Mem0 với bộ nhớ đồ thị (graph memory) đạt điểm tổng thể cao hơn khoảng 2% so với cấu hình cơ sở.",
+"Mem0 giúp giảm 91% độ trễ p95 và tiết kiệm hơn 90% chi phí token so với phương pháp ngữ cảnh đầy đủ (full-context)."
+],
+"Case 8 — Propagation (lan toả sau update)": [
+"Ingest là quy trình LLM đọc tài liệu thô từ thư mục `raw/`, phân tích nội dung, sau đó tự động tạo hoặc cập nhật các trang wiki (tóm tắt, thực thể, khái niệm) và cập nhật các tệp điều hướng như `index.md` và `log.md`.",
+"Quy trình này thường được thực hiện theo cơ chế \"Two-Step Chain-of-Thought\": Bước 1 (Analysis) LLM phân tích các thực thể, khái niệm và mâu thuẫn; Bước 2 (Generation) LLM dựa trên phân tích đó để tạo/cập nhật các tệp markdown trong thư mục `wiki/`.",
+"Hệ thống sử dụng cơ chế \"SHA256 incremental cache\" để băm nội dung tệp nguồn, giúp tự động bỏ qua các tệp không thay đổi nhằm tiết kiệm token và thời gian, đồng thời hỗ trợ hàng đợi nạp dữ liệu bền vững (persistent ingest queue) để xử lý tuần tự và tự động thử lại khi gặp lỗi."
 ]
 }

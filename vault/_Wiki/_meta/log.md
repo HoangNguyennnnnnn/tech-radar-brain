@@ -4278,3 +4278,14 @@ gỡ 18 link gãy/self
 
 ## [2026-07-25] lint | 460 trang
 orphan=7 broken=1 stale=0
+## [2026-07-25] update | Tool — Memory Evolution (tổng quan)
+→ merged (3 nguồn)
+
+## [2026-07-25] refine | Tool — Memory Evolution (tổng quan)
+query-driven: pin 3 fact → Tool — Memory Evolution (tổng quan)
+
+## [2026-07-25] update | Case 8 — Propagation (lan toả sau update)
+→ merged (3 nguồn)
+
+## [2026-07-25] refine | Case 8 — Propagation (lan toả sau update)
+query-driven: pin 3 fact → Case 8 — Propagation (lan toả sau update)

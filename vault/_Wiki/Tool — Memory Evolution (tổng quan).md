@@ -3,8 +3,11 @@ aliases:
 - Memory Evolution
 - Tiến hoá trí nhớ
 - add/update/supersede
-source_count: 0
-sources: []
+source_count: 3
+sources:
+- '[[2026-06-21_250419413_Mem0_Building_Production-Ready]]'
+- '[[2026-06-20_gist_LLM_Wiki_2]]'
+- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg]]'
 status: evergreen
 summary: 'Cập nhật trí nhớ như bộ não thật: ADD/UPDATE/NOOP + supersede (giữ lịch
   sử) + tự nối láng giềng + lan toả — theo Mem0 & A-MEM, không ghi đè mù.'
@@ -12,7 +15,7 @@ tags:
 - type/guide
 - domain/dev
 type: guide
-updated: 2026-07-23
+updated: '2026-07-25'
 ---
 
 # Tool — Memory Evolution (tổng quan)
@@ -86,3 +89,25 @@ Case 2/5/6 **không bao giờ ghi đè mù**: MERGE luôn **giữ fact cũ** (ap
 
 ## Liên quan
 - [[Tool — Ingest & WiCER]] · [[Tool — Error Book (tự sửa lỗi)]] · [[A-MEM (Agentic Memory)]] · [[Mem0]]
+
+## Cập nhật [2026-07-25]
+
+## Cập nhật từ truy vấn (Reactive CEGAR)
+
+> Câu hỏi: giải thích chi tiết hơn
+
+**Fact đã pin:**
+- Mem0 đạt được 26% cải thiện tương đối trong chỉ số "LLM-as-a-Judge" so với OpenAI.
+- Mem0 với bộ nhớ đồ thị (graph memory) đạt điểm tổng thể cao hơn khoảng 2% so với cấu hình cơ sở.
+- Mem0 giúp giảm 91% độ trễ p95 và tiết kiệm hơn 90% chi phí token so với phương pháp ngữ cảnh đầy đủ (full-context).
+
+arXiv:2504.19413 (cs) 
+ [Submitted on 28 Apr 2025] 
+ Title: Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory 
+ Authors: Prateek Chhikara , Dev Khant , Saket Aryan , Taranjeet Singh , Deshraj Yadav 
+ View a PDF of the paper titled Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory, by Prateek Chhikara and 4 other authors 
+ View PDF HTML (experimental) Abstract: Large Language Models (LLMs) have demonstrated remarkable prowess in generating contextually coherent responses, yet their fixed context windows pose fundamental challenges for maintaining consistency over prolonged multi-session dialogues. We introduce Mem0, a scalable memory-centric architecture that addresses this issue by dynamically extracting, consolidating, and retrieving salient information from ongoing conversations. Building on this foundation, we further propose an enhanced variant that leverages graph-based memory representations to capture complex relational structures among conversational elements. Through comprehensive evaluations on LOCOMO benchmark, we systematically compare our approaches against six baseline categories: (i) established memory-augmented systems, (ii) retrieval-augmented generation (RAG) with varying chunk sizes and k-values, (iii) a full-context approach that processes the entire conversation history, (iv) an open-source memory solution, (v) a proprietary model system, and (vi) a dedicated memory management platform. Empirical results show that our methods consistently outperform all existing memory systems across four question categories: single-hop, temporal, multi-hop, and open-domain. Notably, Mem0 achieves 26% relative improvements in the LLM-as-a-Judge metric over OpenAI, while Mem0 with graph memory achieves around 2% higher overall score than the base configuration. Beyond accuracy gains, we also markedly reduce computational overhead compared to full-context method. In particular, Mem0 attains a 91% lower p95 latency and saves more than 90% token cost, offering a compelling balance between advanced reasoning capabilities and practical deployment constraints. Our findings highlight critical role of structured, persistent memory mechanisms for long-term conversational coherence, paving the way for more reliable and efficient LLM-driven AI agents. Subjects: Computation and Language (cs.CL) ; Artificial Intelligence (cs.AI) Cite as: arXiv:2504.19413 [cs.CL] (or arXiv:2504.19413v1 [cs.CL] for this version) https://doi.org/10.48550/arXiv.2504.19413 Focus to learn more arXiv-issued DOI via DataCite
+
+Submission history 
+ From: Prateek Chhikara [ view email ] 
+ [v1] Mon, 28 Apr 2025 01:46:35 UTC (946 KB)

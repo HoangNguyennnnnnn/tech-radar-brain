@@ -17,7 +17,7 @@ Summary: Công cụ mã nguồn mở phân tích mã nguồn thành [[Knowledge 
 Aliases: [Understand-Anything, [[Egonex]]-AI/Understand-Anything, understand-anything.com]
 
 ## Tổng quan và Thông số Dự án
-Understand-Anything (do Lum1104 khởi tạo ban đầu, hiện thuộc sở hữu và phát hành bởi Yuxiang Lin cùng Infinite Universe, Inc. dưới [[MIT License]]) là một kho lưu trữ mã nguồn mở nổi bật trên GitHub (`Egonex-AI/Understand-Anything`) đạt 64.4k stars, 5.3k forks, 205 watching, 601 commits, và 7 releases (phiên bản mới nhất là `v2.7.3` ra mắt ngày 19 tháng 5 năm 2026). Công cụ này biến mã nguồn thành đồ thị tri thức tương tác tại `understand-anything.com`. 
+Understand-Anything (do Lum1104 khởi tạo ban đầu, hiện thuộc sở hữu và phát hành bởi Yuxiang Lin cùng Infinite Universe, Inc. dưới [[MIT License]]) là một kho lưu trữ mã nguồn mở nổi bật trên GitHub (`Egonex-AI/Understand-Anything`) đạt 64.4k stars, 5.3k forks, 205 watching, 601 commits, và 7 releases (phiên bản mới nhất là `v2.7.3` ra mắt ngày 19 tháng 5 năm 2026). Công cụ này biến mã nguồn thành [[Knowledge Graph|đồ thị tri thức]] tương tác tại `understand-anything.com`. 
 
 Về thành phần ngôn ngữ lập trình, dự án được phân chia theo tỷ lệ: TypeScript chiếm 71.2%, JavaScript chiếm 15.8%, Python chiếm 9.2%, Astro chiếm 2.2%, PowerShell chiếm 0.6%, và Shell chiếm 0.5%. Các bài kiểm thử cho gói cốt lõi được chạy thông qua lệnh `pnpm --filter @understand-anything/core test`. Đối với các đồ thị vượt quá 10 MB, người dùng cần quản lý bằng git-lfs để tối ưu lưu trữ.
 

@@ -20,7 +20,7 @@ updated: '2026-07-24'
 - **Publication**: Xuất bản tại hội nghị NeurIPS vào năm 2017.
 
 ## Các Pinned Fact Bắt buộc
-- Kiến trúc transformer được giới thiệu trong bài báo "Attention Is All You Need".
+- [[Kiến trúc Transformer]] được giới thiệu trong bài báo "Attention Is All You Need".
 - Bài báo "Attention Is All You Need" được viết bởi Vaswani et al. (tám nhà nghiên cứu của Google).
 - Bài báo giới thiệu kiến trúc transformer được xuất bản tại NeurIPS vào năm 2017.
 

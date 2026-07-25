@@ -25,7 +25,7 @@ updated: '2026-07-24'
 
 ## Định nghĩa và Cấu trúc
 
-Knowledge Graph (hoặc *Đồ thị tri thức*, tiếng Anh: *Knowledge graph*) là một cơ sở tri thức sử dụng mô hình dữ liệu hoặc cấu trúc hình học đồ thị để biểu diễn và thao tác trên dữ liệu. Khác với các [[Traditional Database]] truyền thống, các Knowledge Graph thường được sử dụng để lưu trữ các mô tả có liên kết đan xen giữa nhiều loại thực thể khác nhau như đối tượng, sự kiện, tình huống hoặc các khái niệm trừu tượng.
+Knowledge Graph (hoặc *Đồ thị tri thức*, tiếng Anh: *Knowledge graph*) là một [[Knowledge base|cơ sở tri thức]] sử dụng mô hình dữ liệu hoặc cấu trúc hình học đồ thị để biểu diễn và thao tác trên dữ liệu. Khác với các [[Traditional Database]] truyền thống, các Knowledge Graph thường được sử dụng để lưu trữ các mô tả có liên kết đan xen giữa nhiều loại thực thể khác nhau như đối tượng, sự kiện, tình huống hoặc các khái niệm trừu tượng.
 
 Trong hệ thống [[Graph database]] và các phương pháp như [[GraphRAG]] hay [[Microsoft GraphRAG]], cấu trúc đồ thị cho phép hệ thống mã hóa các ngữ nghĩa dạng tự do (free-form semantics) hoặc các mối quan hệ ẩn bên dưới các thực thể, hỗ trợ đắc lực cho [[Entity-Relation Extraction]] và [[Community Detection (GraphRAG)]].
 

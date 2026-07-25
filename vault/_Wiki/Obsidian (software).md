@@ -22,7 +22,7 @@ Type: Software / [[Personal Knowledge Management]] Tool
 Summary: Obsidian (software) là ứng dụng ghi chú và [[Knowledge base|cơ sở tri thức]] cá nhân độc quyền hoạt động dựa trên tệp Markdown, hỗ trợ đa nền tảng từ máy tính đến thiết bị di động.
 
 ## Tổng quan và Triển khai Nền tảng
-Obsidian (software) (còn được biết đến với tên gọi ứng dụng Obsidian (software)) là một ứng dụng ghi chú và cơ sở tri thức cá nhân dạng độc quyền (proprietary). Hệ thống này hoạt động cốt lõi dựa trên các tệp Markdown chuẩn, cho phép người dùng lưu trữ và cấu trúc hóa dữ liệu trực tiếp dưới dạng văn bản thuần túy trong kho lưu trữ [[VaultFS]].
+Obsidian (software) (còn được biết đến với tên gọi ứng dụng Obsidian (software)) là một ứng dụng ghi chú và [[Knowledge base|cơ sở tri thức]] cá nhân dạng độc quyền (proprietary). Hệ thống này hoạt động cốt lõi dựa trên các tệp Markdown chuẩn, cho phép người dùng lưu trữ và cấu trúc hóa dữ liệu trực tiếp dưới dạng văn bản thuần túy trong kho lưu trữ [[VaultFS]].
 
 Về mặt mô hình cấp phép, Obsidian (software) hoàn toàn miễn phí cho cả mục đích sử dụng cá nhân lẫn thương mại. Tuy nhiên, các dịch vụ đám mây tùy chọn, giấy phép thương mại mở rộng và các phiên bản truy cập sớm (early access) là những tính năng có phí.
 

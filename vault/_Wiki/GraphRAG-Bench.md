@@ -26,8 +26,8 @@ Hệ thống benchmark này được đề xuất trong nghiên cứu năm 2026:
 
 ## Kết quả đánh giá thực tế
 Kết quả thử nghiệm từ benchmark chỉ ra các đặc điểm hiệu năng quan trọng:
-- **Fact Retrieval đơn giản:** [[GraphRAG]] thường có hiệu năng kém hơn (underperform) so với RAG truyền thống khi xử lý các truy vấn tìm kiếm sự thật đơn giản, trực tiếp.
-- **Complex Reasoning & Summarization:** GraphRAG chỉ thể hiện ưu thế vượt trội rõ rệt ở các tác vụ suy luận phức tạp (complex reasoning) và tóm tắt ngữ cảnh (contextual summarization) — những tác vụ đòi hỏi khả năng hiểu và liên kết cấu trúc phân cấp của thông tin.
+- **Fact Retrieval đơn giản:** [[GraphRAG]] thường có hiệu năng kém hơn (underperform) so với [[RAG truyền thống]] khi xử lý các truy vấn tìm kiếm sự thật đơn giản, trực tiếp.
+- **Complex Reasoning & Summarization:** [[GraphRAG]] chỉ thể hiện ưu thế vượt trội rõ rệt ở các tác vụ suy luận phức tạp (complex reasoning) và tóm tắt ngữ cảnh (contextual summarization) — những tác vụ đòi hỏi khả năng hiểu và liên kết cấu trúc phân cấp của thông tin.
 
 ## Nguồn tài liệu
 - Paper gốc (arXiv 2506.05690): <https://alphaxiv.org/abs/2506.05690>

@@ -130,7 +130,7 @@ The MoE router scores all 8 experts and wakes only the top 2, while the rest of 
  When a token vector enters the MoE layer, the router multiplies the token vector by its own weight matrix to score every expert, then routes the token to the top-k highest-scoring experts. Only those experts run; their outputs are summed, weighted by the router’s scores. Not all the experts are activated at the same time - that’s the entire trick. 
  The math here: 
  So when “cat” passes through, maybe expert 3 (which has drifted towards noun-ish, animal-ish patterns during training) and expert 7 fire, while the other six sleep. You get a model with trillions of potential parameters where each token only pays for a fraction of them. 
- The idea dates back to Shazeer et al. in 2017 (yes, the same Noam Shazeer from Attention Is All You Need - and yes this guy just moved to OpenAI this week.), scaled up by Google’s Switch Transformer . Today, Mixtral 8x7B (8 experts, top-2: 47B total parameters, only 13B active per token) and DeepSeek-V3 (256 experts plus 1 shared, top-8: 671B total, 37B active) are leveraging this. 
+ The idea dates back to Shazeer et al. in 2017 (yes, the same Noam Shazeer from [[Attention Is All You Need]] - and yes this guy just moved to OpenAI this week.), scaled up by Google’s Switch Transformer . Today, Mixtral 8x7B (8 experts, top-2: 47B total parameters, only 13B active per token) and DeepSeek-V3 (256 experts plus 1 shared, top-8: 671B total, 37B active) are leveraging this. 
  One catch worth knowing: routers can collapse, learning to send everything to a couple of favorite experts while the rest atrophy. The fix is a load-balancing loss during training that nudges tokens to spread out evenly.
 
 
@@ -139,7 +139,7 @@ The MoE router scores all 8 experts and wakes only the top 2, while the rest of 
 - **Aliases**: [[Kiến trúc Transformer|Transformer architecture]], Mạng Transformer, Transformer (deep learning)
 
 ## Tổng quan và Nguyên lý cốt lõi
-Mô hình Transformer (deep learning) thuộc họ kiến trúc mạng thần kinh nhân tạo (artificial neural network architectures) trong học sâu (deep learning). Các kiến trúc Transformer được xây dựng dựa trên cơ chế multi-head attention, đóng vai trò nền tảng cho xử lý ngôn ngữ tự nhiên hiện đại và các [[Large Language Model]].
+Mô hình Transformer (deep learning) thuộc họ kiến trúc mạng thần kinh nhân tạo (artificial neural network architectures) trong học sâu (deep learning). Các [[Kiến trúc Transformer]] được xây dựng dựa trên cơ chế multi-head attention, đóng vai trò nền tảng cho xử lý ngôn ngữ tự nhiên hiện đại và các [[Large Language Model]].
 
 ## Biểu diễn Token và Vector Embedding
 Trong mô hình Transformer (deep learning), văn bản đầu vào được chuyển đổi thành các biểu diễn dạng số gọi là token. 

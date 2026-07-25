@@ -29,7 +29,7 @@ Trong hệ sinh thái kỹ thuật hiện đại, các công cụ này phối h�
 ## Ứng dụng Thực tế trong Hệ thống AI
 Các trường hợp sử dụng cốt lõi của Vector Database bao gồm:
 - [[Similarity Search]] (tìm kiếm độ tương đồng)
-- [[Semantic Search]] (tìm kiếm ngữ nghĩa)
+- [[Semantic Search]] ([[Semantic Search|tìm kiếm ngữ nghĩa]])
 - [[Multi-modal Search]] (tìm kiếm đa phương thức)
 - Hệ thống gợi ý (recommendation engines)
 - Nhận diện đối tượng (object detection)

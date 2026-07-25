@@ -21,7 +21,7 @@ AutoGPT Platform là hệ thống cốt lõi cung cấp môi trường phát tri
 
 AutoGPT Platform cung cấp **Agent Builder**, một giao diện low-code cho phép người dùng thiết kế và cấu hình [[AI Agent]] một cách trực quan. Trong hệ thống **Workflow Management**, người dùng xây dựng các agent bằng cách kết nối các khối (blocks), trong đó mỗi khối thực hiện một hành động đơn lẻ (single action). 
 
-Để duy trì hoạt động liên tục, **AutoGPT Server** cho phép các agent được kích hoạt tự động bởi các nguồn bên ngoài (external sources) và vận hành xuyên suốt. Các ví dụ điển hình về ứng dụng agent bao gồm:
+Để duy trì hoạt động liên tục, **[[AutoGPT]] Server** cho phép các agent được kích hoạt tự động bởi các nguồn bên ngoài (external sources) và vận hành xuyên suốt. Các ví dụ điển hình về ứng dụng agent bao gồm:
 - Agent tự động nhận diện các chủ đề đang thịnh hành trên Reddit để tạo ra các video ngắn.
 - Agent tự động phiên mã các video YouTube nhằm xác định những câu trích dẫn có sức ảnh hưởng lớn và xuất bản chúng lên mạng xã hội.
 

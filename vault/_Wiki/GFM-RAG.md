@@ -34,7 +34,7 @@ GFM-RAG được thiết kế để học các biểu diễn (representations) m
 - Tích hợp các kỹ thuật nền tảng như [[Personalized PageRank (PPR)]] hoặc [[Community Detection (GraphRAG)]] để hiểu sâu cấu trúc và mối quan hệ trong đồ thị.
 
 ## Ý nghĩa
-GFM-RAG hứa hẹn sẽ làm cho công nghệ GraphRAG trở nên dễ tiếp cận, linh hoạt và mạnh mẽ hơn cho các ứng dụng [[Enterprise AI]] và các hệ thống [[Knowledge base]] quy mô lớn, nơi dữ liệu thường được biểu diễn dưới dạng đồ thị phức tạp và cần khả năng truy xuất linh hoạt trên nhiều miền tri thức khác nhau.
+GFM-RAG hứa hẹn sẽ làm cho công nghệ [[GraphRAG]] trở nên dễ tiếp cận, linh hoạt và mạnh mẽ hơn cho các ứng dụng [[Enterprise AI]] và các hệ thống [[Knowledge base]] quy mô lớn, nơi dữ liệu thường được biểu diễn dưới dạng đồ thị phức tạp và cần khả năng truy xuất linh hoạt trên nhiều miền tri thức khác nhau.
 
 ## Nguồn tài liệu
 - Paper gốc (arXiv 2502.01113): <https://alphaxiv.org/abs/2502.01113>

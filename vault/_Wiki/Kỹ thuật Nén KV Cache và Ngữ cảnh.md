@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - Type: Kỹ thuật & Thuật toán Tối ưu hóa Bộ nhớ ([[KV Cache]] & Context Compression Methods)
 - Summary: Tổng hợp các phương pháp nén [[KV Cache]], nén ngữ cảnh như [[KVzip]], [[SnapKV]], [[Attention Matching]], và các giải pháp phần cứng/phần mềm liên quan.
-- Aliases: KV cache compression, [[KVzip]], [[SnapKV]], Attention Matching
+- Aliases: [[KV Cache]] compression, [[KVzip]], [[SnapKV]], Attention Matching
 
 ## Liên quan
 - [[KV Cache Optimization]]

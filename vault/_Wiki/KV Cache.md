@@ -120,11 +120,11 @@ RAG baseline.The alternative embeds queries and retrieves the top- k most releva
 chunks, constructing a focused prompt with only the retrieved passages Lewis et al. [2020], Karpukhin
 et al. [2020]. This dramatically reduces per-query token consumption but risks missing relevant
 information when retrieval fails.
-Compilation gap.[[Full-context KV cache inference]] delivers on the LLM Wiki approach when
+[[Compilation Gap]].[[Full-context KV cache inference]] delivers on the LLM Wiki approach when
 knowledge is pre-compiled: e.g., using the 30 curated articles of the Policygenius corpus (67K tokens,
 70% of the 96K context window), it outperforms RAG (4.38 vs. 4.08/5) with 7.3× faster TTFT
-(Section 4). But the approach breaks at scale: on 80 raw RepLiQA documents Montero et al. [2024]
-per topic (55–95K tokens, filling 57–99% of the window) across 17 domains, attention dilution
+(Section 4). But the approach breaks at scale: on 80 raw [[RepLiQA]] documents Montero et al. [2024]
+per topic (55–95K tokens, filling 57–99% of the window) across 17 domains, [[Attention Dilution]]
 degrades full-context quality below RAG (3.47 vs. 3.64; Section 5). The natural fix—compiling raw
 documents into a structured wiki—fails catastrophically due to information loss at compilation: the
 LLM compiler over-compresses 2–3× beyond targets, discarding critical facts and scoring 2.14–2.32
@@ -294,7 +294,7 @@ No Compression
 LCLM 0.6B-4B (Ours)
 [[SnapKV]]
 [[SnapKV]] (Query-Aware)
-SnapKV (Self-Study)
+[[SnapKV]] (Self-Study)
 Expected Attention
 [[KVzip]]
 FastKVzip

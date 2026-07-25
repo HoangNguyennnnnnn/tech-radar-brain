@@ -26,7 +26,7 @@ Số lượng token đệm được tính toán động để tuân thủ nghiê
 ## So sánh với các Phương pháp Cũ và Các Biến Thể
 Trong hệ sinh thái nén ngữ cảnh và trích xuất, có nhiều phương pháp đã được nghiên cứu trước đó:
 - **[[LLMLingua]]** và **Selective Context**: Các chiến lược cắt tỉa trích xuất (extractive pruning strategy) công bố năm 2023.
-- **LLMLingua-2** và **ChunkKV**: Các chiến lược công bố năm 2024, duy trì việc giữ lại $20\%$ token gốc (tương ứng với tỷ lệ nén $5\mathrm{x}$).
+- **[[LLMLingua]]-2** và **ChunkKV**: Các chiến lược công bố năm 2024, duy trì việc giữ lại $20\%$ token gốc (tương ứng với tỷ lệ nén $5\mathrm{x}$).
 - **ICAE** và **AutoCompressors**: Các mô hình dựa trên mạng tự mã hóa (autoencoder-based model) xuất hiện vào năm 2023.
 - **TENT** (2020) và **TLM** (2025): Các phương pháp thích ứng tại thời điểm kiểm tra (test-time adaptation).
 

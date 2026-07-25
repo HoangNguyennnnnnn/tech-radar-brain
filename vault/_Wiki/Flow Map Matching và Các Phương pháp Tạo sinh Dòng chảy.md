@@ -23,9 +23,9 @@ Quá trình phát triển các mô hình tạo sinh nhanh (fastforward models) c
 - **Shortcut Models**: Xây dựng dựa trên mối quan hệ giữa hai mốc thời gian và điểm trung điểm của chúng.
 - **IMM**: Tận dụng khớp moment (Inductive moment matching) ở các mốc thời gian khác nhau.
 - **Mean-Flow** và **[[improved MeanFlow (iMF)]]**: Định dạng và tham số hóa vận tốc trung bình qua hai thời điểm tùy ý $r$ và $t$.
-- **AlphaFlow**: Phân rã mục tiêu của [[MeanFlow]] và áp dụng lịch trình để nội suy từ [[Flow Matching]] sang MeanFlow.
+- **AlphaFlow**: Phân rã mục tiêu của [[MeanFlow]] và áp dụng lịch trình để nội suy từ [[Flow Matching]] sang [[MeanFlow]].
 - **Decoupled MeanFlow**: Tinh chỉnh các mô hình [[Flow Matching]] đã được huấn luyện sẵn thành MeanFlow bằng cách điều kiện hóa các block cuối trên mốc thời gian thứ hai.
-- **CMT**: Đưa vào quá trình huấn luyện trung gian sử dụng các mục tiêu hồi quy tường minh cố định được cung cấp bởi mô hình Flow Matching tiền huấn luyện trước khi chuyển sang các mô hình fastforward.
+- **CMT**: Đưa vào quá trình huấn luyện trung gian sử dụng các mục tiêu hồi quy tường minh cố định được cung cấp bởi mô hình [[Flow Matching]] tiền huấn luyện trước khi chuyển sang các mô hình fastforward.
 
 Các công trình nghiên cứu nền tảng liên quan bao gồm [[Attention Is All You Need]] của Ashish Vaswani et al. (NeurIPS, 2017), cùng các nghiên cứu SOTA gần đây như Jetformer của Michael Tschannen, André Susano Pinto, và Alexander Kolesnikov (ICLR, 2025), Ddt của Shuai Wang et al. (2025), Transition models của Zidong Wang et al. (2025), Reconstruction vs. generation của Jingfeng Yao et al. (CVPR, 2025), Randomized autoregressive của Qihang Yu et al. (ICCV, 2025), Representation alignment của Sihyun Yu et al. (ICLR, 2025), Root mean square layer normalization của Biao Zhang và Rico Sennrich (NeurIPS, 2019), Alphaflow của Huijie Zhang et al. (2025), Diffusion transformers with representation autoencoders của Boyang Zheng et al. (2025), và Inductive moment matching của Linqi Zhou et al. (ICML, 2025).
 

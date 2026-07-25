@@ -15,7 +15,7 @@ type: concept
 summary: Hệ thống [[Personal Knowledge Management|quản lý tri thức cá nhân]] dựa trên [[Large Language Model]] và cấu trúc [[Obsidian (software)]] markdown tích lũy.
 
 ## Tổng quan và Triết lý Vận hành
-Mô hình [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy) tận dụng khả năng của [[Large Language Model]] để xây dựng và duy trì [[Personal Knowledge Management|các cơ sở tri thức cá nhân]] một cách tự động và liên tục. Khác với phương pháp [[Retrieval-Augmented Generation]] truyền thống vốn dựa trên việc tải lên tệp, truy xuất đoạn văn bản tại thời điểm truy vấn ([[qmd]]) và sinh câu trả lời, LLM-Wiki (Karpathy) chuyển hóa tri thức thành một wiki có cấu trúc gồm các tệp markdown liên kết chéo.
+Mô hình [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy) tận dụng khả năng của [[Large Language Model]] để xây dựng và duy trì [[Personal Knowledge Management|các cơ sở tri thức cá nhân]] một cách tự động và liên tục. Khác với phương pháp [[Retrieval-Augmented Generation]] truyền thống vốn dựa trên việc tải lên tệp, truy xuất đoạn văn bản tại thời điểm truy vấn ([[qmd]]) và sinh câu trả lời, [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy) chuyển hóa tri thức thành một wiki có cấu trúc gồm các tệp markdown liên kết chéo.
 
 Hệ thống này mang tính chất tích lũy bền vững, được ví như sự kế thừa tư tưởng từ [[Vannevar Bush's Memex]] xuất bản vào năm 1945 — một kho lưu trữ tri thức cá nhân được tuyển chọn với các đường dẫn liên kết (associative trails) giữa các tài liệu. Toàn bộ wiki thực chất là một kho lưu trữ [[Git Version Control for Wikis|Git]] chứa các tệp markdown files. Trong hệ sinh thái này, [[Raw sources|các nguồn thô]] đóng vai trò bất biến (immutable), chỉ được [[Large Language Model|LLM]] đọc chứ không bao giờ bị chỉnh sửa trực tiếp. Thay vào đó, [[Large Language Model|LLM]] nắm giữ hoàn toàn [[Wiki layer (LLM Wiki)]], chịu trách nhiệm tự động tạo lập, cập nhật trang và duy trì [[Purpose.md — Linh hồn của Wiki]].
 
@@ -33,7 +33,7 @@ Trong quá trình này, một nguồn thông tin đơn lẻ thường có sức 
 Việc vận hành wiki kết hợp chặt chẽ với các công cụ hiển thị và quản lý tập tin thực tế:
 - [[Obsidian (software)]] cho phép duyệt kết quả wiki theo thời gian thực, trong đó [[Obsidian (software)|Obsidian]]'s graph view là phương pháp trực quan nhất để quan sát hình thù và độ liên kết của wiki.
 - [[Obsidian Web Clipper]] hỗ trợ chuyển đổi các bài báo trên web thành định dạng markdown.
-- Trong cấu hình Obsidian, đường dẫn thư mục đính kèm được cố định thông qua cài đặt *Files and links* (ví dụ: `raw/assets/`), đồng thời tính năng tải tệp đính kèm được gán phím tắt (Ctrl+Shift+D) tại *Hotkeys*.
+- Trong cấu hình [[Obsidian (software)|Obsidian]], đường dẫn thư mục đính kèm được cố định thông qua cài đặt *Files and links* (ví dụ: `raw/assets/`), đồng thời tính năng tải tệp đính kèm được gán phím tắt (Ctrl+Shift+D) tại *Hotkeys*.
 
 Bên cạnh đó, các tệp quản lý cốt lõi gồm có:
 - index.md: Mang tính định hướng nội dung, đóng vai trò là mục lục tổng hợp mọi thành phần trong wiki, được [[Large Language Model|LLM]] cập nhật sau mỗi lần nạp liệu. Cấu trúc này hoạt động hiệu quả ở quy mô vừa phải (khoảng 100 nguồn, hàng trăm trang) và loại bỏ sự phụ thuộc vào hạ tầng RAG dựa trên embedding.

@@ -19,7 +19,7 @@ Type: Software / Tool
 Summary: Ứng dụng desktop đa nền tảng hiện thực hóa [[LLM Wiki Pattern by Andrej Karpathy]], tự động hóa biến đổi tài liệu thành [[Knowledge base|cơ sở tri thức]] liên kết chặt chẽ.
 
 ## Tổng quan và Trạng thái Dự án
-LLM Wiki App (nashsu) (kho mã nguồn GitHub `nashsu/llm_wiki` tại `https://github.com/nashsu/llm_wiki.git`) là một ứng dụng desktop đa nền tảng giúp tự động hóa quá trình chuyển đổi các tài liệu thô thành một hệ thống cơ sở tri thức có tổ chức và liên kết chẽ 1. Dự án này là một hiện thực hóa cụ thể từ [[LLM Wiki Pattern by Andrej Karpathy]] được mô tả trong tài liệu `llm-wiki.md` 8. 
+LLM Wiki App (nashsu) (kho mã nguồn GitHub `nashsu/llm_wiki` tại `https://github.com/nashsu/llm_wiki.git`) là một ứng dụng desktop đa nền tảng giúp tự động hóa quá trình chuyển đổi các tài liệu thô thành một hệ thống [[Knowledge base|cơ sở tri thức]] có tổ chức và liên kết chẽ 1. Dự án này là một hiện thực hóa cụ thể từ [[LLM Wiki Pattern by Andrej Karpathy]] được mô tả trong tài liệu `llm-wiki.md` 8. 
 
 Tính đến thời điểm ghi nhận, kho lưu trữ đã đạt được 12.2k stars, 1.5k forks, 51 watchers, tổng cộng 607 commits, và có 42 bản phát hành 2, 3, 70, 71. Phiên bản mới nhất là `v0.4.25` được phát hành vào ngày 18 tháng 6 năm 2026 72. Về mặt thành phần mã nguồn, TypeScript chiếm tỷ trọng lớn nhất với 81.2%, tiếp theo là Rust chiếm 13.8%, và JavaScript chiếm 4.4% 73, 74, 75. Dự án được cấp phép theo giấy phép GNU General Public License v3.0 68.
 

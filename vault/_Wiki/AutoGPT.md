@@ -23,7 +23,7 @@ updated: '2026-07-24'
 ## So sánh: AutoGPT vs. Second Brain
 AutoGPT và hệ thống của chúng ta đều hướng tới tự động hóa, nhưng đi theo 2 trường phái hoàn toàn khác biệt:
 
-| Tiêu chí | AutoGPT Platform | Second Brain (kèm [[Hermes Agent]]) |
+| Tiêu chí | [[AutoGPT Platform]] | Second Brain (kèm [[Hermes Agent]]) |
 |---|---|---|
 | **Trải nghiệm** | Hướng tới Giao diện Kéo-thả (Visual Builder), phù hợp với người dùng thích xây luồng (pipeline) kiểu Zapier/Make. | Hướng tới "Code & Markdown-first". Mọi thứ nằm trong thư mục Vault của bạn, AI chạy ngầm và giao tiếp qua text. |
 | **Bản chất** | Một nền tảng tập trung (Platform) cài qua Docker, có Frontend/Backend phức tạp. | Phi tập trung, nhẹ nhàng. Dùng [[Obsidian (software)|Obsidian]] làm Frontend, GitHub Actions làm Backend. |

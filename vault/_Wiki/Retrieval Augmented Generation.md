@@ -169,4 +169,4 @@ failures. Amateriality signal ϕt(k, n)∈[
 
 
 - Type: Kỹ thuật / Phương pháp [[Large Language Model]]
-- Summary: Retrieval-augmented generation là kỹ thuật giúp [[Large Language Model]] truy xuất và kết hợp thông tin mới từ các nguồn dữ liệu bên ngoài, mở rộng khả năng tiếp cận thông tin cập nhật.
+- Summary: [[Retrieval-Augmented Generation]] là kỹ thuật giúp [[Large Language Model]] truy xuất và kết hợp thông tin mới từ các nguồn dữ liệu bên ngoài, mở rộng khả năng tiếp cận thông tin cập nhật.

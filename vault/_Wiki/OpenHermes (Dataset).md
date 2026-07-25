@@ -47,4 +47,4 @@ Object Detection là một tác vụ trong lĩnh vực [[Thị giác Máy tính]
 
 Type: Dataset
 Summary: Tập dữ liệu OpenHermes (Dataset) chứa hơn 1 triệu mẫu hướng dẫn và trò chuyện tổng hợp (synthetic), cung cấp nguồn dữ liệu quy mô lớn cho việc huấn luyện [[Large Language Model]].
-Aliases: OpenHermes-2.5 dataset, teknium/OpenHermes-2.5, Open Hermes 2.5 dataset
+Aliases: OpenHermes-2.5 dataset, teknium/OpenHermes-2.5, Open [[AI Hermes (Nous Research)|Hermes]] 2.5 dataset

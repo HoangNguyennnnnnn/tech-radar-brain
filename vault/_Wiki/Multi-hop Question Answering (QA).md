@@ -26,7 +26,7 @@ HippoRAG được thiết kế đặc biệt để giải quyết các thách th
 **Đánh giá:**
 HippoRAG đã chứng minh hiệu suất vượt trội trên các benchmark Multi-hop Question Answering (QA) phổ biến như [[MuSiQue (Benchmark)]], [[2WikiMultiHopQA (Benchmark)]] và [[HotpotQA (Benchmark)]].
 
-Xem thêm: Multi-hop & Bandit
+Xem thêm: [[Thuật toán — Multi-hop & Bandit|Multi-hop]] & Bandit
 
 ## Liên quan
 - [[Multi-modal Search]]

@@ -15,7 +15,7 @@ updated: '2026-07-24'
 - **Type**: Mô hình tạo sinh dòng chảy / Fastforward Generative Model
 - **Summary**: Phương pháp Improved MeanFlow (iMF) cải tiến khung làm việc [[MeanFlow]] (MF) gốc nhằm giải quyết thách thức về mục tiêu huấn luyện phụ thuộc mạng và cơ chế Classifier-Free Guidance (CFG) cố định scale. iMF đạt 1.72 FID chỉ với 1 bước đánh giá hàm (1-NFE) trên ImageNet 256×256 khi huấn luyện từ đầu không qua chắt lọc (distillation).
 - **Authors**: Zhengyang Geng, Yiyang Lu, Zongze Wu, Eli Shechtman, J. Zico Kolter, Kaiming He (CMU, MIT, Adobe, THU - arXiv:2512.02012v1 [cs.CV], 2025).
-- **Aliases**: iMF, Improved MeanFlow, improved MeanFlow (iMF)
+- **Aliases**: iMF, Improved [[MeanFlow]], improved MeanFlow (iMF)
 
 ## Nền tảng và Công thức Cốt lõi
 

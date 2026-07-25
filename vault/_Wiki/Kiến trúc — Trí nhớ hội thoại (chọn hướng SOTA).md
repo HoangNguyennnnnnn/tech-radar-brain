@@ -22,7 +22,7 @@ updated: '2026-07-24'
 
 | Nhóm SOTA | Ví dụ | Vì sao KHÔNG dùng ở đây |
 |---|---|---|
-| **Nén KV-cache** | SeKV, FreqDepthKV, IndexMem, Meta-Soft, End-to-End Compression | Tác động vào **[[KV Cache]] nội bộ lúc inference** → cần kiểm soát engine/trọng số model. Ta gọi **API đóng** (Gemini/Claude), không chạm được. (Chỉ hưởng gián tiếp qua **prompt caching** của nhà cung cấp.) |
+| **Nén KV-cache** | SeKV, FreqDepthKV, IndexMem, Meta-Soft, End-to-End Compression | Tác động vào **[[KV Cache]] nội bộ lúc inference** → cần kiểm soát engine/trọng số model. Ta gọi **API đóng** (Gemini/[[CLAUDE]]), không chạm được. (Chỉ hưởng gián tiếp qua **prompt caching** của nhà cung cấp.) |
 | **Kiến trúc Recurrent/Associative** | Associative Recurrent Memory, SSM | Đổi **kiến trúc model + phải train**. Ta không train model. |
 
 > Nói thẳng: đây là kỹ thuật cho ai **tự host/tự train** model. Với app RAG trên API, chúng lạc tuyến.

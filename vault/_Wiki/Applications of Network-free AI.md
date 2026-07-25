@@ -16,7 +16,7 @@ Bằng cách sử dụng [[Hilbert Kernel Interpolator]], nghiên cứu về [[N
 > Dựa trên nghiên cứu: [AI without networks — arXiv:2106.03354v3](https://arxiv.org/html/2106.03354v3)
 
 ## 1. Sinh thái học Hành vi: Quỹ đạo Đàn cá
-**Lĩnh vực:** [[Collective Animal Behavior Modeling]]
+**Lĩnh vực:** Collective Animal Behavior Modeling
 
 Trong bài toán dự đoán quỹ đạo bơi của đàn cá tetra rummy-nose (đàn 2 con và 5 con):
 - **Dữ liệu:** Các quỹ đạo thực nghiệm được ghi lại.
@@ -45,8 +45,8 @@ Ba ứng dụng này bao phủ từ dữ liệu chuỗi thời gian thực nghi�
 
 ## Liên quan
 - [[Non-neural Network AI and Alternative Approaches]]
-- [[Ứng dụng Kiểm soát Tối ưu và Dự đoán Riemann Zeta]]
-- [[Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert]]
+- Ứng dụng Kiểm soát Tối ưu và Dự đoán Riemann Zeta
+- Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert
 - [[Hilbert Kernel Estimator và Khung sinh khối Không mạng]]
 - [[AI without networks]]
 - [[Non-neural network AI]]

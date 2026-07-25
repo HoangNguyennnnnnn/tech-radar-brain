@@ -42,7 +42,7 @@ Framework này được khuyến nghị sử dụng trong các ứng dụng [[Gr
 
 **Type:** Library / Framework
 **Summary:** Thư viện Python chính thức do Microsoft phát triển nhằm hiện thực hóa phương pháp [[GraphRAG]] thông qua hai pha Indexing và Querying.
-**Aliases:** Microsoft GraphRAG, GraphRAG Python Package, GraphRAG của Microsoft
+**Aliases:** Microsoft GraphRAG, [[GraphRAG]] Python Package, GraphRAG của Microsoft
 
 ## Giới thiệu
 Microsoft GraphRAG là một thư viện thực tế chính thức được viết bằng Python, triển khai kiến trúc [[GraphRAG]]. Hệ thống này được chia thành hai pha chính: **Pha Indexing** (Lập chỉ mục) và **Pha Querying** (Truy vấn).

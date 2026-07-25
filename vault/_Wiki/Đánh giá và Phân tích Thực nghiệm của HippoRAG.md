@@ -16,7 +16,7 @@ updated: '2026-07-24'
 - Aliases: HippoRAG Benchmarks, Experimental Evaluation of HippoRAG
 
 ## Cấu hình Phần cứng và Hiệu năng Lập chỉ mục Offline
-Quá trình lập chỉ mục và truy hồi ngoại tuyến cho các mô hình ColBERTv2 và Contriever sử dụng 4 GPU [[NVIDIA]] RTX A6000 với dung lượng bộ nhớ 48GB. Trong khi đó, quá trình lập chỉ mục sử dụng các biến thể họ mô hình Llama-3.1 đòi hỏi 4 GPU NVIDIA H100 với dung lượng bộ nhớ 80GB. Điển hình, mô hình Llama-3.1-70B-Instruct có khả năng lập chỉ mục 10.000 tài liệu trong khoảng thời gian 4 giờ.
+Quá trình lập chỉ mục và truy hồi ngoại tuyến cho các mô hình ColBERTv2 và Contriever sử dụng 4 GPU [[NVIDIA]] RTX A6000 với dung lượng bộ nhớ 48GB. Trong khi đó, quá trình lập chỉ mục sử dụng các biến thể họ mô hình Llama-3.1 đòi hỏi 4 GPU [[NVIDIA]] H100 với dung lượng bộ nhớ 80GB. Điển hình, mô hình Llama-3.1-70B-Instruct có khả năng lập chỉ mục 10.000 tài liệu trong khoảng thời gian 4 giờ.
 
 ## So sánh Trích xuất Thực thể Mở (OpenIE)
 Trong phần đánh giá nội tại OpenIE trên 239 bộ ba chuẩn (gold triples) được trích xuất từ 20 ví dụ thuộc tập huấn luyện [[MuSiQue (Benchmark)]], các công cụ trích xuất khác nhau tạo ra số lượng node độc lập và điểm số AUC như sau:

@@ -33,7 +33,7 @@ Các thuật toán phi mạng neural phổ biến (`non-neuronal algorithmic rul
 | :--- | :--- | :--- | :--- |
 | **Cây quyết định (Decision Trees)** | Phân tách dữ liệu tuần tự dựa trên các điều kiện thuộc tính. | Tính giải thích cao (`explainable`), dễ trực quan hóa. | Dễ kém ổn định khi dữ liệu biến động nhẹ. |
 | **Máy Vector Hỗ trợ (SVM)** | Tối ưu hóa siêu phẳng phân chia không gian đặc trưng. | Hiệu quả cao với không gian chiều lớn. | Tốn kém bộ nhớ khi kích thước dữ liệu cực lớn. |
-| **Rừng ngẫu nhiên (Random Forests)** | Tập hợp nhiều cây quyết định kết hợp. | Độ chính xác cao, giảm thiểu overfitting so với cây đơn lẻ. | Kém trực quan hơn cây đơn lẻ. |
+| **Rừng ngẫu nhiên (Random Forests)** | Tập hợp nhiều cây quyết định kết hợp. | Độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]], giảm thiểu overfitting so với cây đơn lẻ. | Kém trực quan hơn cây đơn lẻ. |
 
 ## Ứng dụng và So sánh Hiệu năng
 

@@ -75,4 +75,4 @@ Khuôn khổ này đã được minh họa trong hai lĩnh vực:
 **Đánh giá:**
 [[Regret Analysis (Online WiCER)]] được xác định là thước đo đánh giá đáng tin cậy cho các hệ thống tri thức đã biên dịch, đặc biệt khi [[LLM-as-judge confound]] xuất hiện với các sự kiện sau huấn luyện.
 
-Streaming Knowledge Compilation mở rộng [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] sang môi trường dữ liệu streaming, cung cấp một giải pháp mạnh mẽ cho việc quản lý tri thức trong các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] động.
+[[Streaming Knowledge Compilation]] mở rộng [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] sang môi trường dữ liệu streaming, cung cấp một giải pháp mạnh mẽ cho việc quản lý tri thức trong các hệ thống [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki]] động.

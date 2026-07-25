@@ -14,7 +14,7 @@ updated: '2026-07-24'
 
 Type: Benchmark Đánh giá / Tập dữ liệu
 Summary: [[RepLiQA]] là tập dữ liệu chuẩn hóa gồm 17 miền, 1.360 tài liệu và 6.800 câu hỏi được dùng để kiểm định [[Long-Context Language Model Inference|Long-Context]] và các giải pháp RAG.
-Aliases: RepLiQA Benchmark, RepLiQA Dataset
+Aliases: [[RepLiQA]] Benchmark, RepLiQA Dataset
 
 ## Cấu trúc Dữ liệu và Phân bố Miền
 RepLiQA (Benchmark) bao gồm 17 miền chủ đề với tổng cộng 1.360 tài liệu, 6.800 câu hỏi, và khoảng 1.5 triệu token. Mỗi chủ đề chứa 80 tài liệu và 400 cặp câu hỏi - trả lời (QA pairs). Các corpus theo chủ đề dao động từ khoảng 55K token đối với mục *Company Policies* cho đến khoảng 95K token đối với mục *Regional Folklore*, chiếm từ $57\%$ đến $99\%$ dung lượng của cửa sổ ngữ cảnh 96K token. 

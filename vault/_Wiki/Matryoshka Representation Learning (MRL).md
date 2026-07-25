@@ -45,7 +45,7 @@ Bảng so sánh hiệu năng của các mô hình MRL tại các kích thước 
 | Mô hình | Kích thước Biểu diễn ($d$) | Top-1 Accuracy (%) | Độ đo / Ghi chú |
 | :--- | :--- | :--- | :--- |
 | ALIGN (Gốc) | 12 | 11.90% | [[Cosine similarity]]: $0.27$ |
-| ALIGN-MRL | 12 | 43.57% | Cosine similarity: $0.49$ |
+| ALIGN-MRL | 12 | 43.57% | [[Cosine similarity]]: $0.49$ |
 | JFT-ViT | 12 | 27.07% | - |
 | JFT-ViT-MRL | 12 | 53.61% | - |
 | JFT-ViT-MRL-E | 12 | 51.54% | - |

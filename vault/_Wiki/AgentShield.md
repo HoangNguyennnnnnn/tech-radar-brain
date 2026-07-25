@@ -13,7 +13,7 @@ updated: '2026-07-24'
 # AgentShield
 
 - **Type:** Security Tool / Audit Plugin / Build Gate
-- **Summary:** Công cụ bảo mật và quét cấu hình [[Claude Code]], được xây dựng tại Claude Code Hackathon tháng 2/2026, cung cấp 1,282 test, độ bao phủ mã nguồn 98% và 102 quy tắc phân tích tĩnh.
+- **Summary:** Công cụ bảo mật và quét cấu hình [[Claude Code]], được xây dựng tại [[Claude Code]] Hackathon tháng 2/2026, cung cấp 1,282 test, độ bao phủ mã nguồn 98% và 102 quy tắc phân tích tĩnh.
 - **Aliases:** AgentShield, ecc-agentshield.
 
 ## Tổng quan và Khả năng Kỹ thuật

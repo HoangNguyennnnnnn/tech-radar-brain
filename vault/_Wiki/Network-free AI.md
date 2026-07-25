@@ -34,7 +34,7 @@ Phương pháp này loại bỏ hoàn toàn các mạng nơ-ron, thay vào đó 
 
 ## Các kết quả thực nghiệm
 Xem chi tiết tại [[Applications of Network-free AI]]:
-1. **Sinh học:** [[Collective Animal Behavior Modeling]] — dự đoán quỹ đạo cá tetra, vượt trội mô hình ANN.
+1. **Sinh học:** Collective Animal Behavior Modeling — dự đoán quỹ đạo cá tetra, vượt trội mô hình ANN.
 2. **Kỹ thuật:** [[Model Predictive Control]] — ổn định con lắc ngược và hệ hỗn loạn.
 3. **Toán học:** Dự đoán số 0 hàm Riemann Zeta ngang ngừa [[Transformer (deep learning)|Transformer]].
 

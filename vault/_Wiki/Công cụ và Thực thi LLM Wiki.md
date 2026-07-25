@@ -26,9 +26,9 @@ Aliases: LLM Wiki Tools and Workflows, Thực thi LLM Wiki, Tooling Ecosystem fo
 
 ## Truy vấn, Hiển thị và Báo cáo (Visualization)
 Về mặt xuất dữ liệu và báo cáo ([[Visualization & Output]]):
-- **[[Marp]]**: Định dạng bài trình bày dựa trên Markdown, truy cập được thông qua plugin Obsidian để định dạng câu trả lời truy vấn thành slide và tạo bài thuyết trình từ nội dung wiki.
+- **[[Marp]]**: Định dạng bài trình bày dựa trên Markdown, truy cập được thông qua plugin [[Obsidian (software)|Obsidian]] để định dạng câu trả lời truy vấn thành slide và tạo bài thuyết trình từ nội dung wiki.
 - **Matplotlib**: Được ứng dụng trong khung LLM Wiki để tạo biểu đồ làm đầu ra cho các truy vấn dữ liệu.
-- **[[Dataview]] & Bases**: Plugin Dataview thực thi các truy vấn trên YAML frontmatter để tạo bảng và danh sách động. Ngày 2026-04-04, ppeirce khuyến nghị nên dùng plugin chính chủ Bases thay vì plugin Dataview.
+- **[[Dataview]] & Bases**: Plugin [[Dataview]] thực thi các truy vấn trên YAML frontmatter để tạo bảng và danh sách động. Ngày 2026-04-04, ppeirce khuyến nghị nên dùng plugin chính chủ Bases thay vì plugin Dataview.
 
 ## Quy trình Thực thi từ Cộng đồng (Community Workflows)
 Vào ngày 2026-04-04, nhiều người dùng trong cộng đồng [[Personal Knowledge Management]] đã chia sẻ các thực hành:

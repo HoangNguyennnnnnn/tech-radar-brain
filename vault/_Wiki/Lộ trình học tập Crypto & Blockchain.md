@@ -14,7 +14,7 @@ updated: '2026-07-24'
 
 - Type: Domain Overview / Learning Roadmap
 - Summary: Tổng quan về hệ sinh thái [[Cryptocurrency|tiền mã hóa]] và [[Blockchain|công nghệ chuỗi khối]], bao gồm các mốc lịch sử, phân loại ví, mạng lưới, tiêu chuẩn token và bảo mật.
-- Aliases: Cryptocurrency and Blockchain Roadmap, Lộ trình học tập Crypto & Blockchain
+- Aliases: [[Cryptocurrency]] and [[Blockchain]] Roadmap, Lộ trình học tập Crypto & Blockchain
 
 ## Tổng quan và Nền tảng Kỹ thuật
 

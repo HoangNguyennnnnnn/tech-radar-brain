@@ -37,7 +37,7 @@ ECC cung cấp khả năng tương thích với nhiều IDE và công cụ dòng
 
 | Nền tảng / Harness | Agents | Commands / Instructions | Skills | Hook Events / Types |
 | :--- | :--- | :--- | :--- | :--- |
-| **Claude Code** | 67 | 92 commands | 271 | 8 |
+| **[[Claude Code]]** | 67 | 92 commands | 271 | 8 |
 | **OpenCode** | 12 | 35 commands | 37 | 11 (plugin: 20+) |
 | **Cursor IDE** | 48 (`ecc-*.md`) | 34 rules (9 common, 25 language) | - | 15 (16 hook scripts) |
 | **Codex CLI** | - | Ref config v2.0.0 | 10 native skills | 7 auto-merged MCP servers |

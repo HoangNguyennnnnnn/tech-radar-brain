@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # Knowledge Base và Hệ Chuyên gia
 
 * Type: Core Concept / Knowledge Management
-* Summary: Khái niệm nền tảng về [[Knowledge base|cơ sở tri thức]] (Knowledge Base) như một tập hợp các câu lệnh bằng ngôn ngữ biểu diễn tri thức, tích hợp giao diện thêm mới và truy vấn, đồng thời là công nghệ lưu trữ dữ liệu cấu trúc phức tạp cho hệ thống máy tính với [[Expert Systems]] là các hệ thống dựa trên tri thức đầu tiên.
+* Summary: Khái niệm nền tảng về [[Knowledge base|cơ sở tri thức]] ([[Knowledge base]]) như một tập hợp các câu lệnh bằng ngôn ngữ biểu diễn tri thức, tích hợp giao diện thêm mới và truy vấn, đồng thời là công nghệ lưu trữ dữ liệu cấu trúc phức tạp cho hệ thống máy tính với [[Expert Systems]] là các hệ thống dựa trên tri thức đầu tiên.
 
 ## Khái niệm và Định nghĩa Cơ sở Tri thức
 Một **Knowledge Base** (Cơ sở tri thức, hay [[Knowledge base]]) được định nghĩa là một tập hợp các câu được thể hiện thông qua một ngôn ngữ biểu diễn tri thức (knowledge representation language) cụ thể. Hệ thống này đi kèm với các giao diện cốt lõi cho phép người dùng hoặc chương trình thực hiện hai thao tác chính: thêm các câu mới ("telling new sentences") và đặt câu hỏi để nhận phản hồi ("asking questions"). 

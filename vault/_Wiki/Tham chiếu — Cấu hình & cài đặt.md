@@ -30,7 +30,7 @@ uv run sb init --create  # PARA + _Atomic + _Wiki
 | `SB_LLM_CHEAP` | Batch rẻ: extract facts (phase 1), radar, probe |
 | `SB_LLM_PRIVACY` | Note nhạy cảm → model local (`ollama/...`) |
 | `SB_LLM_FALLBACK` | Chuỗi model dự phòng (csv litellm) khi hết quota / 429 |
-| `SB_RERANKER` | `1` = [[Thuật toán — Reranker (Cross-Encoder)|cross-encoder]] re-rank search/ask (mặc định ON, quality-max). Tắt: `0` |
+| `SB_RERANKER` | `1` = [[Thuật toán — Reranker (Cross-Encoder)|cross-encoder]] [[Thuật toán — Reranker (Cross-Encoder)|re-rank]] search/ask (mặc định ON, quality-max). Tắt: `0` |
 | `SB_EMBEDDING_MODEL` | Mặc định `onnx-community/embeddinggemma-300m-ONNX` — xem [[Thuật toán — Embeddings (EmbeddingGemma)]] |
 | `SB_VAULT_PATH` | Đường dẫn vault (mặc định `<repo>/vault`) |
 
@@ -54,7 +54,7 @@ raw → chunk (song song) → extract facts (cheap) → compile từ facts (comp
 ```
 wiki hybrid search → (thiếu / "cụ thể hơn") → quét 00_Inbox RAW → pin fact → merge wiki
 ```
-- **[[Thuật toán — Multi-hop & Bandit|Đa bước]]** (`multihop`): compositional retrieval — đi theo `link` (mặc định ON trên web + CLI).
+- **[[Thuật toán — Multi-hop & Bandit|Đa bước]]** (`multihop`): [[Thuật toán — Multi-hop & Bandit|compositional retrieval]] — đi theo `link` (mặc định ON trên web + CLI).
 - **Chính xác cao** (`rerank` / `SB_RERANKER=1`): CE re-score top-20.
 - **Reactive CEGAR**: `raw_fallback` + `refine` mặc định ON (`sb wiki ask`).
 

@@ -28,7 +28,7 @@ Chi phí tính toán của cơ chế attention tăng theo bậc toàn phương $
 
 | Mô hình | Tổng Query Heads | Shared K/V Heads | Kỹ thuật áp dụng |
 | :--- | :--- | :--- | :--- |
-| **Llama 2 70B** | 64 | 8 | Grouped-Query Attention |
+| **Llama 2 70B** | 64 | 8 | [[Grouped-Query Attention]] |
 | **Mistral 7B** | 32 | 8 | Grouped-Query Attention |
 
 ## Liên quan

@@ -62,7 +62,7 @@ Có thể mở rộng bằng các biến đổi tọa độ $x \to \Phi(x)$ vớ
 | ANNs ([[Transformer (deep learning)|Transformer]]…) | Hàng tỷ | Phụ thuộc kiến trúc | ❌ |
 
 ## Liên quan
-- [[Ứng dụng Kiểm soát Tối ưu và Dự đoán Riemann Zeta]]
-- [[Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert]]
+- Ứng dụng Kiểm soát Tối ưu và Dự đoán Riemann Zeta
+- Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert
 - [[Hilbert Kernel Estimator và Khung sinh khối Không mạng]]
 - [[AI without networks]]

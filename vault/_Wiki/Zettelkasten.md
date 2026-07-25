@@ -16,7 +16,7 @@ Type: Knowledge Management System
 Summary: Hệ thống ghi chép và [[Personal Knowledge Management|quản lý tri thức cá nhân]] sử dụng các thẻ thông tin vật lý hoặc điện tử để phục vụ nghiên cứu và viết lách.
 Aliases: [Zettelkasten, Card File System, Hệ thống thẻ ghi nhớ]
 
-Zettelkasten là một hệ thống ghi chép và quản lý tri thức cá nhân (Personal Knowledge Management) được ứng dụng rộng rãi trong nghiên cứu, học tập và viết lách, có mối liên hệ mật thiết với các phương pháp tổ chức hiện đại như [[Personal Knowledge Management]] và Zettelkasten.
+Zettelkasten là một hệ thống ghi chép và [[Personal Knowledge Management|quản lý tri thức cá nhân]] (Personal Knowledge Management) được ứng dụng rộng rãi trong nghiên cứu, học tập và viết lách, có mối liên hệ mật thiết với các phương pháp tổ chức hiện đại như [[Personal Knowledge Management]] và Zettelkasten.
 
 ## Cấu trúc Thẻ và Lưu trữ Thông tin
 

@@ -31,8 +31,8 @@ Hệ sinh thái hỗ trợ [[Personal Knowledge Management]] bao gồm các côn
 Để tối ưu hóa [[Semantic Search|tìm kiếm ngữ nghĩa]] trong các [[Agentic RAG|hệ thống RAG]] nâng cao, hệ sinh thái tích hợp các giải pháp lưu trữ vector:
 - **Chroma**: Cơ sở dữ liệu embedding mã nguồn mở cung cấp API lưu trữ và truy vấn embedding tài liệu.
 - **Qdrant**: Công cụ tìm kiếm độ tương đồng vector hiệu suất cao hỗ trợ lọc dữ liệu và payload.
-- **Milvus**: Cơ sở dữ liệu vector kiến trúc đám mây (`cloud-native`) thiết kế cho tìm kiếm độ tương đồng quy mô lớn và ứng dụng AI.
-- **txtai**: Cơ sở dữ liệu embedding phục vụ tìm kiếm ngữ nghĩa, điều phối LLM và quy trình mô hình ngôn ngữ.
+- **Milvus**: [[Vector Database|Cơ sở dữ liệu vector]] kiến trúc đám mây (`cloud-native`) thiết kế cho tìm kiếm độ tương đồng quy mô lớn và ứng dụng AI.
+- **txtai**: Cơ sở dữ liệu embedding phục vụ [[Semantic Search|tìm kiếm ngữ nghĩa]], điều phối LLM và quy trình mô hình ngôn ngữ.
 - **Vanna**: Khung RAG sinh mã SQL huấn luyện dựa trên database schemas và tài liệu kỹ thuật.
 - **Marker**: Công cụ chuyển đổi bố cục tài liệu phức tạp, bảng biểu và phương trình sang Markdown với độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]].
 - **Zerox**: Giải pháp OCR không cần huấn luyện trước (`zero-shot OCR`) trích xuất tài liệu sử dụng mô hình thị giác (`vision models`).

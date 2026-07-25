@@ -48,14 +48,14 @@ Bổ trợ: [[Tool — Dream (Nightly Dreaming)]] tìm liên kết yếu trên t
 
 **Fact đã pin:**
 - Ingest là quy trình LLM đọc tài liệu thô từ thư mục `raw/`, phân tích nội dung, sau đó tự động tạo hoặc cập nhật các trang wiki (tóm tắt, thực thể, khái niệm) và cập nhật các tệp điều hướng như `index.md` và `log.md`.
-- Quy trình này thường được thực hiện theo cơ chế "Two-Step Chain-of-Thought": Bước 1 (Analysis) LLM phân tích các thực thể, khái niệm và mâu thuẫn; Bước 2 (Generation) LLM dựa trên phân tích đó để tạo/cập nhật các tệp markdown trong thư mục `wiki/`.
+- Quy trình này thường được thực hiện theo cơ chế "Two-Step [[Chain-of-Thought]]": Bước 1 (Analysis) LLM phân tích các thực thể, khái niệm và mâu thuẫn; Bước 2 (Generation) LLM dựa trên phân tích đó để tạo/cập nhật các tệp markdown trong thư mục `wiki/`.
 - Hệ thống sử dụng cơ chế "SHA256 incremental cache" để băm nội dung tệp nguồn, giúp tự động bỏ qua các tệp không thay đổi nhằm tiết kiệm token và thời gian, đồng thời hỗ trợ hàng đợi nạp dữ liệu bền vững (persistent ingest queue) để xử lý tuần tự và tự động thử lại khi gặp lỗi.
 
 Andrej Karpathy 曾指出： 不要再痛苦地手写笔记！ 现在的研究流应该是： 
  粗暴地搜集资料（ raw/ ）。 
  让 LLM 作为“编译器”，利用 Map-Reduce 范式将其提炼、互联、归档（ wiki/ ）。 
  让它在深夜“沉思”，自动生成跨领域的 Insight 。 
- Wiki Compiler V3 不仅 1:1 实现了这一构想，更确立了个人知识库的自动化工业标准。 
+ [[Wiki Compiler]] V3 不仅 1:1 实现了这一构想，更确立了个人知识库的自动化工业标准。 
  🔥 V3 核心革命性特性
 
 不再仅仅依赖算法推荐！V3 引入了 --files 手动指定模式 。你可以对 Agent 下令：“针对这 5 篇特定文献进行交叉论证。” 

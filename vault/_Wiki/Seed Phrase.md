@@ -15,4 +15,4 @@ updated: '2026-07-24'
 type: Concept
 summary: Cụm từ khôi phục cho [[Ví tiền mã hóa]].
 
-Seed Phrase là một cụm từ gồm 12 hoặc 24 từ, được sử dụng để khôi phục quyền truy cập vào ví tiền mã hóa của bạn. Đây là một yếu tố bảo mật quan trọng, vì vậy cần được bảo quản cẩn thận và không chia sẻ với bất kỳ ai.
+Seed Phrase là một cụm từ gồm 12 hoặc 24 từ, được sử dụng để khôi phục quyền truy cập vào [[Ví tiền mã hóa]] của bạn. Đây là một yếu tố bảo mật quan trọng, vì vậy cần được bảo quản cẩn thận và không chia sẻ với bất kỳ ai.

@@ -15,7 +15,7 @@ updated: '2026-07-24'
 - Aliases: HM-RAG
 
 ## Tổng quan
-HM-RAG (Hierarchical Multi-Agent Multimodal RAG) là hệ thống hội tụ nhiều xu hướng SOTA khác nhau, kết hợp cấu trúc phân cấp, đa tác nhân và đa phương thức.
+HM-RAG (Hierarchical Multi-Agent [[Multimodal RAG]]) là hệ thống hội tụ nhiều xu hướng SOTA khác nhau, kết hợp cấu trúc phân cấp, đa tác nhân và đa phương thức.
 
 Đường dẫn bài báo: `https://alphaxiv.org/abs/2504.12330`. Xem thêm: [[Multimodal RAG]], [[Agentic RAG]], [[A-RAG]].
 

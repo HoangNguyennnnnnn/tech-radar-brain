@@ -157,7 +157,7 @@ or a significant drop in accuracy. By encoding coarse-to-fine-grained representa
 accurate as the independently trained counterparts, we learn with minimal overhead a representation
 that can be deployed adaptively at no additional cost during inference.
 We introduce
- Matryoshka Representation Learning(MRL) to induce flexibility in the learned
+ [[Matryoshka Representation Learning]](MRL) to induce flexibility in the learned
 representation. MRL learns representations of varying capacities within the same high-dimensional
 vector through explicit optimization of O(log(d)) lower-dimensional vectors in a nested fashion,
 hence the name [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]]. MRL can be adapted to any existing representation pipeline and

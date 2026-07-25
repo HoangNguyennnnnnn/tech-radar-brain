@@ -17,8 +17,8 @@ updated: '2026-07-24'
 
 ## Các Phương pháp Nén Ngữ Cảnh và So sánh
 Bên cạnh [[LCLM (Latent Context Language Models)]], nhiều kỹ thuật [[Nén KV Cache]] và nén ngữ cảnh đã ra mắt nhằm tối ưu hóa chi phí tính toán cho các mô hình ngôn ngữ lớn:
-- **Cartridges**: Được giới thiệu bởi Sabri Eyuboglu et al. (2025), phương pháp này chắt lọc một KV cache có kích thước cố định cho mỗi tập ngữ cảnh với chất lượng tương đương In-Context Learning (ICL), chỉ mất khoảng $30$ phút trên một node $8\times\mathrm{H100}$ cho mô hình $8\mathrm{B}$.
-- **[[KVzip]]**: Do Jang-Hyun Kim et al. (2025) đề xuất, đây là phương pháp nén KV cache bất chấp truy vấn (query-agnostic) tích hợp tái tạo ngữ cảnh.
+- **Cartridges**: Được giới thiệu bởi Sabri Eyuboglu et al. (2025), phương pháp này chắt lọc một [[KV Cache]] có kích thước cố định cho mỗi tập ngữ cảnh với chất lượng tương đương In-Context Learning (ICL), chỉ mất khoảng $30$ phút trên một node $8\times\mathrm{H100}$ cho mô hình $8\mathrm{B}$.
+- **[[KVzip]]**: Do Jang-Hyun Kim et al. (2025) đề xuất, đây là phương pháp [[Nén KV Cache]] bất chấp truy vấn (query-agnostic) tích hợp tái tạo ngữ cảnh.
 - **CEPE**: Sử dụng một encoder nhỏ tạo ra biểu diễn dày đặc cho các khối ngữ cảnh dài một cách song song.
 - **[[LLMLingua]]**: Công cụ nén prompt do Huiqiang Jiang et al. (2023) phát triển nhằm tăng tốc suy luận LLM.
 

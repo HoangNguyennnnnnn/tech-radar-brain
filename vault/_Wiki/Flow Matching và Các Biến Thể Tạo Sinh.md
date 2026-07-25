@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 - **Type**: [[Công nghệ Tạo sinh]] / [[Thị giác Máy tính]]
 - **Summary**: Tổng hợp các mô hình dựa trên dòng chảy (Flow-based generative models), bao gồm [[Flow Matching]], [[Consistency Models]], [[improved MeanFlow (iMF)]] và các biến thể quỹ đạo thời gian.
-- **Aliases**: [[Flow Matching]] Variants, Generative Flow Models, Biến thể Flow Matching
+- **Aliases**: [[Flow Matching]] Variants, Generative Flow Models, Biến thể [[Flow Matching]]
 
 ## Phân loại các Phương pháp Mô hình Dòng chảy
 
@@ -21,7 +21,7 @@ Các mô hình sinh dựa trên dòng (Flow) và phương trình vi phân đã p
 
 ## Quan hệ giữa Flow Matching và MeanFlow
 
-[[Flow Matching]] học trường vận tốc kết nối phân phối tiên nghiệm và dữ liệu. Để rút gọn số bước suy luận (NFE), [[MeanFlow]] tham số hóa vận tốc trung bình qua hai mốc thời gian $r$ và $t$. Một số biến thể cải tiến bao gồm AlphaFlow (phân rã mục tiêu [[MeanFlow]] và áp dụng lịch trình nội suy từ Flow Matching sang MeanFlow) và Decoupled MeanFlow (tinh chỉnh các mô hình Flow Matching đã huấn luyện trước thành MeanFlow bằng cách điều kiện hóa các khối cuối vào một mốc thời gian thứ hai). CMT bổ sung giai đoạn huấn luyện trung gian dùng mục tiêu hồi quy tường minh từ mô hình Flow Matching tiền huấn luyện trước khi chuyển sang huấn luyện các mô hình [[Fastforward Generative Models]].
+[[Flow Matching]] học trường vận tốc kết nối phân phối tiên nghiệm và dữ liệu. Để rút gọn số bước suy luận (NFE), [[MeanFlow]] tham số hóa vận tốc trung bình qua hai mốc thời gian $r$ và $t$. Một số biến thể cải tiến bao gồm AlphaFlow (phân rã mục tiêu [[MeanFlow]] và áp dụng lịch trình nội suy từ Flow Matching sang [[MeanFlow]]) và Decoupled MeanFlow (tinh chỉnh các mô hình Flow Matching đã huấn luyện trước thành MeanFlow bằng cách điều kiện hóa các khối cuối vào một mốc thời gian thứ hai). CMT bổ sung giai đoạn huấn luyện trung gian dùng mục tiêu hồi quy tường minh từ mô hình Flow Matching tiền huấn luyện trước khi chuyển sang huấn luyện các mô hình [[Fastforward Generative Models]].
 
 ## Liên quan
 - [[Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy]]

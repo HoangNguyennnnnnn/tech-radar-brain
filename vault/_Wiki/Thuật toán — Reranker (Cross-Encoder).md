@@ -177,7 +177,7 @@ applies to any bounded materiality signal (§5).
 5. A formalization ofpredictive CEGAR, extending the reactive CEGAR paradigm to proac-
 tive, prediction-driven refinement, applicable to any domain where knowledge gaps can be
 predicted from streaming signals (§4.7).
-6. Afinance instantiation: [[Abnormal Stock Volatility]] as ϕt, scored by a frozen Llama 3.1 8B
+6. Afinance instantiation: [[Abnormal Stock Volatility]] as ϕt, scored by a frozen [[Llama 3.1 8B]]
 classification head (AUROC = 0.728, strict temporal split, 1.49× [[Realized Volatility]] ratio for
 predicted-material articles); cumulative regret over 173 matched pairs converges to−20.0
 (mean−0.12/step) (§6.1).

@@ -35,7 +35,7 @@ Bảng dưới đây tổng hợp các lệnh điều khiển chính được h�
 | :--- | :--- |
 | `/new` hoặc `/reset` | Bắt đầu một cuộc trò chuyện mới trong cả giao diện CLI và nhắn tin. |
 | `/model [provider:model]` | Cho phép thay đổi mô hình đang hoạt động. |
-| `/personality [name]` | Đặt một nhân cách (personality) cụ thể cho tác nhân AI. |
+| `/personality [name]` | Đặt một nhân cách (personality) cụ thể cho [[AI Agent|tác nhân AI]]. |
 | `/retry` hoặc `/undo` | Thử lại hoặc hoàn tác lượt tương tác cuối cùng trong cuộc trò chuyện. |
 | `/insights [--days N]` | Kiểm tra mức độ sử dụng hoặc ngữ cảnh trong một số ngày cụ thể. |
 | `/skills` hoặc `/ ` | Duyệt qua các kỹ năng hiện có. |

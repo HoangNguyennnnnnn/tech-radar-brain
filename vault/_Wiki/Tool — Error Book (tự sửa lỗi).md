@@ -69,7 +69,7 @@ khi chính `ingest` chạy (lúc luật được inject).
 
 ## 5. Hai lớp sửa
 
-- **Layer 1 (`autofix`, 0 LLM, AN TOÀN):** `rebuild_index` (sửa `index_inconsistency`) rồi `verify_close`.
+- **[[Layer 1]] (`autofix`, 0 LLM, AN TOÀN):** `rebuild_index` (sửa `index_inconsistency`) rồi `verify_close`.
   **KHÔNG tự xoá dangling link** — một link treo có thể là *forward-link cố ý* (đánh dấu trang sẽ viết) → để người xử lý.
 - **[[Layer 2]] (fact-check LLM, opt-in):** đối chiếu trang với nguồn, chỉ báo claim **chắc chắn bịa** (nghi ngờ thì
   coi là có căn cứ — precision-first, tránh báo oan).

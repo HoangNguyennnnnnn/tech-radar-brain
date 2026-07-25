@@ -4289,3 +4289,9 @@ query-driven: pin 3 fact → Tool — Memory Evolution (tổng quan)
 
 ## [2026-07-25] refine | Case 8 — Propagation (lan toả sau update)
 query-driven: pin 3 fact → Case 8 — Propagation (lan toả sau update)
+
+## [2026-07-25] link | 100 link / 75 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-07-25] fix-links | 4 trang
+gỡ 7 link gãy/self

@@ -14,7 +14,7 @@ updated: '2026-07-24'
 
 Type: Algorithm
 Summary: Mô hình tính toán độ liên quan dựa trên 4 loại tín hiệu để xây dựng và xếp hạng [[Knowledge Graph]] trong LLM Wiki.
-Aliases: Mô hình liên quan 4 tín hiệu, 4-Signal Knowledge Graph Model
+Aliases: Mô hình liên quan 4 tín hiệu, 4-Signal [[Knowledge Graph]] Model
 
 ## Liên quan
 - [[LLM Wiki Graph & Search Signals]]

@@ -45,7 +45,7 @@ Bên cạnh đó, các hệ thống đồ thị như [[GraphRAG]] tích hợp c�
 | :--- | :--- | :--- |
 | **[[Modular RAG]]** | Cấu trúc 3 tầng, 6 mẫu dòng chảy linh hoạt | [AlphaXiv 2407.21059](https://alphaxiv.org/abs/2407.21059) |
 | **[[Agentic RAG]]** | 4 mẫu thiết kế agent tự trị | [AlphaXiv 2501.09136](https://alphaxiv.org/abs/2501.09136) |
-| **[[GraphRAG]]** | [[Knowledge Graph|Đồ thị tri thức]], đa chặng (multi-hop) | [AlphaXiv 2506.05690](https://alphaxiv.org/abs/2506.05690) |
+| **[[GraphRAG]]** | [[Knowledge Graph|Đồ thị tri thức]], đa chặng ([[Thuật toán — Multi-hop & Bandit|multi-hop]]) | [AlphaXiv 2506.05690](https://alphaxiv.org/abs/2506.05690) |
 | **[[GFM-RAG]]** | Mô hình nền tảng đồ thị (Graph Foundation Model) | [AlphaXiv 2502.01113](https://alphaxiv.org/abs/2502.01113) |
 | **[[A-RAG]]** | Truy hồi phân cấp kết hợp frontier LLM (2026) | [AlphaXiv 2602.03442](https://alphaxiv.org/abs/2602.03442) |
 | **MRAG** | Hệ thống truy hồi tiên tiến | [AlphaXiv 2504.08748](https://alphaxiv.org/abs/2504.08748) |

@@ -12,7 +12,7 @@ updated: '2026-07-24'
 # Cài đặt và Triển khai Hermes Agent
 
 - Type: Hướng dẫn Kỹ thuật / Cài đặt
-- Aliases: Cài đặt [[Hermes Agent]], [[AI Hermes (Nous Research)|Hermes]] Installation, Build Hermes Agent
+- Aliases: Cài đặt [[Hermes Agent]], [[AI Hermes (Nous Research)|Hermes]] Installation, Build [[Hermes Agent]]
 - Summary: Hướng dẫn chi tiết quy trình cài đặt trên Windows, Linux, cấu hình kho lưu trữ Git và thiết lập môi trường phát triển Python cho [[Hermes Agent]].
 
 ## Tùy chọn Cài đặt và Môi trường Phân phối

@@ -20,7 +20,7 @@ updated: '2026-07-24'
 Kho lưu trữ mã nguồn ussumantllm-wiki-compiler-github-repository (tác giả ussumant) đạt được 283 stars, 7 watching và 32 forks, với tổng cộng 30 commits 1, 78, 79, 80. Phân bố ngôn ngữ lập trình trong mã nguồn bao gồm HTML chiếm 58.1%, JavaScript chiếm 26.1% và Shell chiếm 15.8% 81, 82, 83. Toàn bộ dự án được phân phối dưới giấy phép mở MIT License 84.
 
 ## Kiến trúc và Phiên bản
-[[LLM Wiki Compiler]] hiện thực hóa Andrej Karpathy's LLM Knowledge Base pattern, cho phép các mô hình ngôn ngữ lớn biên soạn dữ liệu thô thành định dạng wiki markdown hỗ trợ thao tác dòng lệnh (CLI) và trình xem [[Obsidian]] 5. Khác với các hệ thống cũ như Google Code Wiki, công cụ này yêu cầu zero cơ sở hạ tầng vì hoạt động hoàn toàn như một plugin của [[Claude Code]] 25.
+[[LLM Wiki Compiler]] hiện thực hóa Andrej Karpathy's LLM [[Knowledge base]] pattern, cho phép các mô hình ngôn ngữ lớn biên soạn dữ liệu thô thành định dạng wiki markdown hỗ trợ thao tác dòng lệnh (CLI) và trình xem [[Obsidian]] 5. Khác với các hệ thống cũ như Google Code Wiki, công cụ này yêu cầu zero cơ sở hạ tầng vì hoạt động hoàn toàn như một plugin của [[Claude Code]] 25.
 
 Các phiên bản cải tiến chính bao gồm:
 - **Phiên bản v2.0**: Bổ sung [[Codebase Mode]], tính năng tự động nhận diện thông qua lệnh `/wiki-init`, cùng giao diện canvas tương tác trực quan cho biểu đồ tri thức 4, 12.

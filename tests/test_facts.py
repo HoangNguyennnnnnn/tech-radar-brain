@@ -80,3 +80,18 @@ def test_coverage_all_present_when_numbers_and_words_in_pages():
     fx = [{"fact": "FID 1.72 đạt được với 256 bước.", "category": "metric"}]
     covered, missing = facts.coverage(fx, "Kết quả: FID 1.72 sau 256 bước lấy mẫu.")
     assert covered == 1 and missing == []
+
+
+def test_extract_facts_anchors_topic_and_skips_examples(monkeypatch):
+    # Root-fix off-topic: prompt neo CHỦ ĐỀ + dặn BỎ QUA ví dụ minh hoạ (vd Mexican War trong CoVe).
+    seen = {}
+
+    def fake(prompt, **k):
+        seen["p"] = prompt
+        return "[]"
+
+    import secondbrain.llm as llm
+    monkeypatch.setattr(llm, "complete", fake)
+    facts.extract_facts("Nội dung tài liệu. " * 80, source_title="Chain-of-Verification")
+    assert "Chain-of-Verification" in seen["p"]              # neo chủ đề
+    assert "BỎ QUA" in seen["p"] and "minh hoạ" in seen["p"]  # lọc ví dụ off-topic

@@ -92,14 +92,26 @@ def _parse_facts_json(raw: str) -> list[dict[str, str]]:
     return facts
 
 
-def extract_facts_from_chunk(chunk: str, source_ref: str) -> list[dict[str, Any]]:
-    """Phase 1a: LLM trích fact từ 1 chunk (task=cheap) — diễn giải tiếng Việt."""
+def extract_facts_from_chunk(
+    chunk: str, source_ref: str, source_title: str = ""
+) -> list[dict[str, Any]]:
+    """Phase 1a: LLM trích fact từ 1 chunk (task=cheap) — diễn giải tiếng Việt.
+
+    ``source_title`` neo CHỦ ĐỀ để LỌC ví dụ minh hoạ: paper hay dùng sự kiện lịch sử/nhân vật/
+    câu hỏi mẫu để DEMO phương pháp (vd CoVe dùng 'Chiến tranh Mỹ–Mexico' minh hoạ verify) →
+    extractor cũ 'trích MỌI fact' biến chúng thành trang off-topic. Nay BỎ QUA nội dung minh hoạ.
+    """
     from . import llm
 
+    topic = f' về CHỦ ĐỀ "{source_title}"' if source_title else ""
     prompt = (
-        "Trích MỌI fact quan trọng từ đoạn văn (paper/note). Mỗi fact = 1 câu tiếng Việt, "
+        f"Trích fact quan trọng{topic} từ đoạn văn (paper/note). Mỗi fact = 1 câu tiếng Việt, "
         "giữ thuật ngữ/định danh/số liệu/công thức gốc (LaTeX nếu có). "
         "Công thức trong fact dùng LaTeX inline $...$ (vd $\\theta$, $V_\\theta(z_t)$).\n"
+        "BỎ QUA nội dung chỉ để MINH HOẠ, KHÔNG thuộc chủ đề: ví dụ/giai thoại/phép loại suy, "
+        "câu hỏi mẫu, dữ liệu demo (vd sự kiện lịch sử, nhân vật, trận đánh, thành phố dùng LÀM "
+        "VÍ DỤ cho phương pháp/benchmark). Nếu một 'fact' chỉ minh hoạ CÁCH phương pháp hoạt "
+        "động (không phải tri thức của tài liệu) → ĐỪNG trích.\n"
         "Trả về CHỈ JSON array:\n"
         '[{"entity":"...","fact":"...","category":"metric|method|claim|result"}]\n\n'
         f"# Đoạn nguồn\n{chunk}\n"
@@ -115,9 +127,13 @@ def extract_facts(
     body: str,
     *,
     source_id: str = "src",
+    source_title: str = "",
     max_chunks: int | None = None,
 ) -> list[dict[str, Any]]:
-    """Phase 1: chunk → extract toàn bộ. Dedup gần đúng; không trần số fact."""
+    """Phase 1: chunk → extract toàn bộ. Dedup gần đúng; không trần số fact.
+
+    ``source_title`` truyền xuống mỗi chunk → LỌC ví dụ minh hoạ off-topic (xem hàm chunk ở trên).
+    """
     chunks = chunk_text(body, max_chunks=max_chunks)
     if not chunks:
         return []
@@ -125,7 +141,7 @@ def extract_facts(
     seen: set[str] = set()
     for i, ch in enumerate(chunks):
         ref = f"{source_id}#chunk_{i}"
-        for f in extract_facts_from_chunk(ch, ref):
+        for f in extract_facts_from_chunk(ch, ref, source_title):
             key = re.sub(r"\s+", " ", f["fact"].lower())[:160]
             if key in seen:
                 continue

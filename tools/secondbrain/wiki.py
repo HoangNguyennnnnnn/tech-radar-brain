@@ -2067,6 +2067,7 @@ def ingest(
         try:
             extracted = facts_mod.extract_facts(
                 src.body, source_id=_ledger_key(vault, src.path),
+                source_title=src.title.replace("_", " "),
             )
             if extracted:
                 facts_mod.save_source_facts(Path(vault), pin_key, extracted)
@@ -2153,7 +2154,7 @@ def recompile(
     if not extracted:
         try:
             extracted = facts_mod.extract_facts(
-                src.body, source_id=pin_key,
+                src.body, source_id=pin_key, source_title=src.title.replace("_", " "),
             )
             if extracted:
                 facts_mod.save_source_facts(Path(vault), pin_key, extracted)

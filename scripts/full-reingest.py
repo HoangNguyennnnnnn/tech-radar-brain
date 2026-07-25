@@ -87,7 +87,9 @@ def main() -> int:
         out = vault / "_Wiki" / "_meta" / ".reingest_failed.txt"
         out.write_text("\n".join(failed) + "\n", encoding="utf-8")
         print(f"Failed list → {out.relative_to(vault)}")
-    wiki.log_event(vault, "ingest", "full-reingest", f"{ok} ok, {fail} fail, {skip} skip / {len(inbox)}")
+    wiki.log_event(
+        vault, "ingest", "full-reingest", f"{ok} ok, {fail} fail, {skip} skip / {len(inbox)}"
+    )
     return 1 if fail else 0
 
 

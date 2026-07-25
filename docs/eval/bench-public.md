@@ -1,33 +1,33 @@
 # Benchmark CÔNG KHAI — stack retrieval trên dữ liệu thật (0 LLM)
 
-> `sb eval bench` · 2026-07-20 · ablation 5 arm · cùng tokenizer/BM25/embedding với prod (`wiki.search`).
+> `sb eval bench` · 2026-07-26 · ablation 5 arm · cùng tokenizer/BM25/embedding với prod (`wiki.search`).
 
 ## HotpotQA (EN, đa-hop) — 200 câu hỏi · 1991 documents
 
 | Arm | hit@1 | recall@5 | MRR@10 |
 |---|---:|---:|---:|
-| dense | 74.5% | 69.8% | 0.830 |
+| dense ★ | 87.0% | 87.5% | 0.925 |
 | bm25 | 80.0% | 71.0% | 0.862 |
-| hybrid-prod ★ | 81.0% | 77.0% | 0.884 |
-| rrf | 79.5% | 74.0% | 0.864 |
-| rrf+title | 74.5% | 65.8% | 0.814 |
+| hybrid-prod | 86.0% | 81.5% | 0.916 |
+| rrf | 83.0% | 83.8% | 0.896 |
+| rrf+title | 76.5% | 67.5% | 0.834 |
 
 ## XQuAD-vi (Tiếng Việt) — 200 câu hỏi · 35 documents
 
 | Arm | hit@1 | recall@5 | MRR@10 |
 |---|---:|---:|---:|
-| dense | 81.0% | 99.0% | 0.885 |
+| dense | 94.0% | 99.5% | 0.966 |
 | bm25 ★ | 94.5% | 100.0% | 0.968 |
-| hybrid-prod | 95.0% | 100.0% | 0.973 |
-| rrf | 92.5% | 100.0% | 0.959 |
-| rrf+title | 65.0% | 89.5% | 0.761 |
+| hybrid-prod | 96.0% | 100.0% | 0.980 |
+| rrf | 97.0% | 100.0% | 0.985 |
+| rrf+title | 68.0% | 89.5% | 0.780 |
 
 ## JSQuAD-ja (Tiếng Nhật) — 200 câu hỏi · 51 documents
 
 | Arm | hit@1 | recall@5 | MRR@10 |
 |---|---:|---:|---:|
-| dense | 51.5% | 83.5% | 0.638 |
-| bm25 ★ | 89.5% | 97.0% | 0.928 |
-| hybrid-prod | 91.0% | 96.5% | 0.934 |
-| rrf | 76.0% | 95.0% | 0.844 |
-| rrf+title | 50.0% | 90.5% | 0.667 |
+| dense | 75.5% | 95.5% | 0.840 |
+| bm25 | 89.5% | 97.0% | 0.928 |
+| hybrid-prod ★ | 91.5% | 98.0% | 0.941 |
+| rrf | 82.0% | 97.5% | 0.890 |
+| rrf+title | 46.0% | 92.0% | 0.646 |

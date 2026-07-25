@@ -48,7 +48,7 @@ class Settings(BaseSettings):
     llm_fallback: str = (
         "gemini/gemini-3.6-flash,gemini/gemini-3-flash-preview,gemini/gemini-2.5-flash,"
         "gemini/gemini-3.5-flash,gemini/gemini-3.5-flash-lite,gemini/gemini-3.1-flash-lite,"
-        "gemini/gemini-2.5-flash-lite,anthropic/claude-haiku-4-5-20251001"
+        "anthropic/claude-haiku-4-5-20251001"
     )
 
     # Embedding đa ngữ (Việt/Nhật/Anh). MẶC ĐỊNH EmbeddingGemma-300M (int8 ONNX, onnxruntime thẳng

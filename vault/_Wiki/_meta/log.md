@@ -4295,3 +4295,11 @@ query-driven: pin 3 fact → Case 8 — Propagation (lan toả sau update)
 
 ## [2026-07-25] fix-links | 4 trang
 gỡ 7 link gãy/self
+
+## [2026-07-25] lint | 455 trang
+orphan=5 broken=0 stale=0
+
+## [2026-07-25] lint | 455 trang
+orphan=5 broken=0 stale=0
+
+## [2026-07-25] query | LLM-Wiki??????????????????

@@ -1759,3 +1759,5 @@ orphan=13 broken=0 stale=0
 
 ## [2026-07-25] link | 64 link / 55 trang
 → cascade T0/T1 · 24 gray
+
+## [2026-07-25] query | Gemini API 3.6 Flash 3.5 Flash Lite pricing free tier quotas 2026 Google AI Stud

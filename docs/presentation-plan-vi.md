@@ -26,7 +26,7 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 ### Slide 1 — Trang bìa (1 phút)
 **Tiêu đề:** "Liên kết tri thức, tăng tốc tư duy — LLM-Wiki Second Brain"
 
-> **Nguồn ý tưởng:** Dựa trên khái niệm "LLM OS" và phân hệ trí nhớ do Andrej Karpathy đề xuất (Đầu năm 2024 trên X/Twitter) gọi là "LLM-Wiki Pattern".
+> **Nguồn ý tưởng:** Dựa trên khái niệm "LLM-Wiki Pattern" do Andrej Karpathy đề xuất trên Github Gist (Khoảng 3 tháng trước / Tháng 4-5 năm 2026). Link tham khảo: [Gist Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
 
 **【Kịch bản nói】**
 > Xin giới thiệu hệ thống "Second Brain" mà chúng tôi đã xây dựng trong đợt thực tập.

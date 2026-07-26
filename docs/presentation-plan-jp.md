@@ -26,7 +26,7 @@
 ### Slide 1 — 表紙 (1分)
 **タイトル:** 「知識をリンクさせ、思考を加速する — LLM-Wiki セカンドブレイン」
 
-> **アイデアの出典:** Andrej Karpathy 氏が提唱する「LLM OS」と記憶領域の概念（2024年初頭の X/Twitter 発言等）に基づく「LLM-Wiki パターン」。
+> **アイデアの出典:** Andrej Karpathy 氏が Github Gist で提唱した「LLM-Wiki パターン」（約3ヶ月前 / 2026年4-5月頃）。参考リンク: [Gist Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
 
 **【トークスクリプト】**
 > 研修で構築した「セカンドブレイン」システムをご紹介します。

@@ -162,23 +162,19 @@ graph LR
 ---
 
 ### Slide 8 — Bảng giá & Chi phí (1.5 phút)
-**Tiêu đề:** "Không tốn hạ tầng, Không tốn phí duy trì hàng tháng"
+**Tiêu đề:** "Đầu tư một lần — Tra cứu gần như $0"
 
-| Hạng mục | Hệ thống này | RAG Thông thường |
+| Hạng mục | RAG Thông thường (VD: Nhồi 9K token) | LLM-Wiki (Hệ thống này) |
 |---|---|---|
-| Vector DB | **Không cần** (Markdown + cosine) | Pinecone / Weaviate ($$) |
-| Embedding | Local CPU ($0) | OpenAI API v.v. ($$) |
-| LLM (Lúc Biên soạn) | Gemini Flash Free-tier / Hoặc $1.50/1M token | Tương tự |
-| LLM (Lúc Trả lời) | Như trên (hoặc dùng Offline LLM) | Gọi API mỗi lần hỏi |
-| Phí hạ tầng hàng tháng | **$0** | $50–500+ |
-
-**Thực tế sử dụng (Free-tier):** Gemini 3.6 Flash Miễn phí + Đảo 2 API keys → Chạy hàng ngày tốn **$0**.
-**Tham khảo phí (Nếu dùng trả phí):** Gemini 3.6 Flash = $1.50 / $7.50 per MTok · Flash-Lite = $0.30 / $2.50 per MTok.
+| **Chi phí nạp (Ingest)** | Không tốn LLM (Chỉ cắt chunk + nhét DB) | **Tốn 1 lần duy nhất** (Ví dụ ~$1-$2 để biên dịch 1 lượng lớn bằng WiCER) |
+| **Luồng khi tra cứu** | Gọi lại DB → Nhét ~9K token vào LLM mỗi lần hỏi | **0 LLM cho tìm kiếm** (Hybrid Search Local) → LLM chỉ đọc Wiki tóm tắt |
+| **Chi phí mỗi câu hỏi** | **Đắt đỏ & Lặp lại** (Mỗi câu hỏi trả tiền 9K token) | Tiết kiệm **~90% token** (Chỉ tốn phí rất nhỏ cho 1 lần tổng hợp) |
+| **Phí hạ tầng hàng tháng** | Nở tuyến tính ($50–$500+ tiền Vector DB/RAM) | **$0** (Markdown + Local CPU, giữ phẳng dù raw to ra) |
 
 **【Kịch bản nói】**
-> Chi phí vận hành hàng tháng là **$0**.
-> Chúng tôi không sử dụng Vector DB, mọi thứ được hoàn thiện bằng Markdown và tìm kiếm cục bộ.
-> AI dùng để biên soạn cũng đang sử dụng gói Miễn phí, và kể cả khi chuyển sang trả phí thì mức giá sử dụng thông thường cũng chỉ khoảng $2-$5.
+> So với RAG thông thường cứ mỗi lần hỏi lại phải nhồi khoảng 9.000 token vào LLM để đọc lại, chi phí của LLM-Wiki khác biệt hoàn toàn.
+> Với LLM-Wiki, bạn "đầu tư" chi phí LLM một lần duy nhất lúc Ingest (khoảng 1-2 đô cho 1 đợt biên dịch lớn). Khoản này được khấu hao mãi mãi.
+> Nhờ đó, luồng tra cứu trở nên cực nhẹ: bước tìm kiếm dùng hoàn toàn thuật toán Local (0 LLM). Khi trả lời, LLM chỉ đọc lại trang Wiki đã được chắt lọc, giúp tiết kiệm đến 90% chi phí token. Phí hạ tầng (Vector DB) cũng bằng $0.
 
 ---
 

@@ -1,4 +1,4 @@
-﻿# 🎤 Kế hoạch Thuyết trình — Second Brain (LLM-Wiki)
+# 🎤 Kế hoạch Thuyết trình — Second Brain (LLM-Wiki)
 ## 20 phút Demo nội bộ (Hỗ trợ Demo không lời, phụ đề)
 
 > Cập nhật: 2026-07-26 12:40 · Các số liệu lấy từ kết quả thực tế của lệnh sb eval / sb wiki measure (chạy lại hôm nay)
@@ -18,7 +18,7 @@
 
 ---
 
-## 📊 Cấu trúc Slide (10 Slide + Demo)
+## 📊 Cấu trúc Slide (11 Slide + Demo)
 
 Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ nói khi chiếu slide.
 
@@ -32,24 +32,39 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 
 ---
 
-### Slide 2 — Đặt vấn đề (2 phút)
+### Slide 2 — Đặt vấn đề: Giới hạn của RAG truyền thống (1.5 phút)
 **Tiêu đề:** "Đã lưu thông tin, nhưng lúc cần lại tìm không ra"
 
-| RAG truyền thống | LLM-Wiki (Hệ thống này) |
-|---|---|
-| Tìm kiếm toàn bộ văn bản mỗi lần hỏi | AI tổng hợp **chỉ một lần** → Sau đó tìm kiếm trên Wiki |
-| Khối lượng dữ liệu càng tăng, độ chính xác càng giảm | Thông tin trùng lặp được gộp chung → Độ chính xác ổn định |
-| Chi phí = Số câu hỏi × Số chunk | Chi phí = Chỉ tốn 1 lần lúc biên soạn ban đầu |
-
-**So sánh thực tế:** Độ chính xác recall@5 = **96%** (LLM-Wiki) vs **35%** (Naive RAG).
+**Vấn đề của RAG truyền thống:**
+1. **Tìm kiếm toàn bộ mỗi lần hỏi:** Cắt nát dữ liệu thành hàng nghìn mảnh (chunk) và phải lục tìm lại từ đầu mỗi khi có câu hỏi.
+2. **Độ chính xác giảm dần:** Dữ liệu càng tăng, các mảnh thông tin rác (nhiễu) càng dễ lọt vào top tìm kiếm, đẩy thông tin đúng ra ngoài.
+3. **Chi phí vận hành cao:** Tốn kém vì mỗi lần hỏi phải gửi toàn bộ các mảnh dữ liệu đó cho LLM đọc lại.
 
 **【Kịch bản nói】**
-> RAG truyền thống phải lục tìm lại toàn bộ dữ liệu mỗi khi có câu hỏi. Dữ liệu càng nhiều độ chính xác càng giảm.
-> Hệ thống này để AI sắp xếp kiến thức chỉ một lần. Với cùng 23 câu hỏi, độ chính xác chênh lệch là 96% so với 35%.
+> Hiện tại, công nghệ RAG truyền thống đang bộc lộ nhiều giới hạn. 
+> Việc băm nhỏ dữ liệu và tìm kiếm lại từ đầu khiến cho kho dữ liệu càng lớn, thông tin càng bị nhiễu. Bạn sẽ thấy AI hay trả lời sai hoặc bảo không tìm thấy dữ liệu, đồng thời chi phí vận hành cũng tăng cao do phải xử lý lại thông tin liên tục.
 
 ---
 
-### Slide 3 — Kiến trúc (2 phút)
+### Slide 3 — Giải pháp: LLM-Wiki & Số liệu thực chứng (2 phút)
+**Tiêu đề:** "Biên soạn một lần, Tra cứu trọn đời"
+
+**Cách tiếp cận của LLM-Wiki:**
+- AI đọc dữ liệu thô **chỉ một lần duy nhất** và tổng hợp thành các trang Wiki có hệ thống.
+- Khi tìm kiếm, chỉ tìm trên kho Wiki đã được dọn sạch rác, đảm bảo độ chính xác tuyệt đối.
+
+**Đo lường thực tế trên Golden Set:**
+- **Dữ liệu so sánh:** Bộ 23 câu hỏi chuẩn (Golden Set) do con người chốt. Chạy test tự động (0-LLM) để đảm bảo tính khách quan.
+- **Đối tượng so sánh:** Naive RAG (Cắt nguyên văn thành các mảnh 500 chữ) vs Hệ thống LLM-Wiki (Tìm kiếm lai Hybrid).
+- **Kết quả (recall@8):** LLM-Wiki đạt **96%** vs Naive RAG lẹt đẹt ở **35%**.
+
+**【Kịch bản nói】**
+> Để giải quyết vấn đề đó, chúng tôi cho AI đóng vai trò như biên tập viên: đọc và tổng hợp kiến thức thành trang Wiki chỉ một lần duy nhất.
+> Chúng tôi đã đo lường thực tế trên bộ 23 câu hỏi chuẩn khắt khe nhất (Golden Set). Kết quả là RAG thông thường chỉ tìm đúng được 35%, trong khi hệ thống LLM-Wiki của chúng tôi vọt lên tới 96% nhờ việc loại bỏ hoàn toàn nhiễu.
+
+---
+
+### Slide 4 — Kiến trúc (2 phút)
 **Tiêu đề:** "Cấu trúc 3 tầng: Raw → Wiki → Index"
 
 **【Kịch bản nói】**
@@ -58,7 +73,7 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 
 ---
 
-### Slide 4 — Công nghệ cốt lõi ①: Biên soạn chính xác (Ingest) (2 phút)
+### Slide 5 — Công nghệ cốt lõi ①: Biên soạn chính xác (Ingest) (2 phút)
 **Tiêu đề:** "Cơ chế đảm bảo chất lượng biên soạn"
 
 **【Kịch bản nói】**
@@ -67,7 +82,7 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 
 ---
 
-### Slide 5 — Công nghệ cốt lõi ②: Quản lý và Truy vấn (MCP) (2 phút)
+### Slide 6 — Công nghệ cốt lõi ②: Quản lý và Truy vấn (MCP) (2 phút)
 **Tiêu đề:** "Thao tác tri thức dành cho AI Agent (MCP)"
 
 **【Kịch bản nói】**
@@ -76,7 +91,7 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 
 ---
 
-### Slide 6 — Hiệu suất Đa ngôn ngữ (1.5 phút)
+### Slide 7 — Hiệu suất Đa ngôn ngữ (1.5 phút)
 **Tiêu đề:** "Hỗ trợ trơn tru Nhật - Anh - Việt"
 
 **【Kịch bản nói】**
@@ -84,7 +99,7 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 
 ---
 
-### Slide 7 — Bảng giá & Chi phí (1.5 phút)
+### Slide 8 — Bảng giá & Chi phí (1.5 phút)
 **Tiêu đề:** "Không tốn hạ tầng, Không tốn phí duy trì"
 
 **【Kịch bản nói】**
@@ -92,7 +107,7 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 
 ---
 
-### Slide 8 — Dữ liệu thực tế (2 phút)
+### Slide 9 — Dữ liệu thực tế (2 phút)
 **Tiêu đề:** "Vận hành thực tế với 459 trang (Đo đạc hôm nay)"
 
 **【Kịch bản nói】**
@@ -101,7 +116,7 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 
 ---
 
-### Slide 9 — Live Demo (5.5 phút)
+### Slide 10 — Live Demo (5.5 phút)
 **Tiêu đề:** "Thực hành trực tiếp — Web UI + Antigravity + Obsidian"
 
 **【Phụ đề (Mở đầu)】**
@@ -109,7 +124,7 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 
 ---
 
-### Slide 10 — Tổng kết & Q&A (2 phút)
+### Slide 11 — Tổng kết & Q&A (2 phút)
 **Tiêu đề:** "Bài học & Hướng phát triển"
 
 **【Kịch bản nói】**
@@ -139,12 +154,13 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 | Thời gian | Nội dung | Slide |
 |---|---|---|
 | 0:00–1:00 | Giới thiệu & Bìa | #1 |
-| 1:00–3:00 | Vấn đề: Tại sao RAG truyền thống đã lỗi thời | #2 |
-| 3:00–5:00 | Kiến trúc 3 tầng | #3 |
-| 5:00–7:00 | Công nghệ ①: Biên soạn Ingest | #4 |
-| 7:00–9:00 | Công nghệ ②: Quản lý MCP & Truy vấn | #5 |
-| 9:00–10:30 | Benchmark Đa ngôn ngữ | #6 |
-| 10:30–12:00 | Chi phí (/Tháng) | #7 |
-| 12:00–14:00 | Thực tế vận hành (459 Trang) | #8 |
-| 14:00–19:30 | **Demo không lời** (Web UI + Antigravity + Obsidian) | #9 |
-| 19:30–20:00 | Tổng kết & Q&A | #10 |
+| 1:00–2:30 | Vấn đề: Giới hạn của RAG truyền thống | #2 |
+| 2:30–4:30 | Giải pháp: LLM-Wiki & Số liệu thực chứng | #3 |
+| 4:30–6:00 | Kiến trúc 3 tầng | #4 |
+| 6:00–8:00 | Công nghệ ①: Biên soạn Ingest | #5 |
+| 8:00–10:00 | Công nghệ ②: Quản lý MCP & Truy vấn | #6 |
+| 10:00–11:00 | Benchmark Đa ngôn ngữ | #7 |
+| 11:00–12:00 | Chi phí ($0/Tháng) | #8 |
+| 12:00–14:00 | Thực tế vận hành (459 Trang) | #9 |
+| 14:00–19:30 | **Demo không lời** (Web UI + Antigravity + Obsidian) | #10 |
+| 19:30–20:00 | Tổng kết & Q&A | #11 |

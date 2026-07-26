@@ -159,5 +159,53 @@
 "Ingest là quy trình LLM đọc tài liệu thô từ thư mục `raw/`, phân tích nội dung, sau đó tự động tạo hoặc cập nhật các trang wiki (tóm tắt, thực thể, khái niệm) và cập nhật các tệp điều hướng như `index.md` và `log.md`.",
 "Quy trình này thường được thực hiện theo cơ chế \"Two-Step Chain-of-Thought\": Bước 1 (Analysis) LLM phân tích các thực thể, khái niệm và mâu thuẫn; Bước 2 (Generation) LLM dựa trên phân tích đó để tạo/cập nhật các tệp markdown trong thư mục `wiki/`.",
 "Hệ thống sử dụng cơ chế \"SHA256 incremental cache\" để băm nội dung tệp nguồn, giúp tự động bỏ qua các tệp không thay đổi nhằm tiết kiệm token và thời gian, đồng thời hỗ trợ hàng đợi nạp dữ liệu bền vững (persistent ingest queue) để xử lý tuần tự và tự động thử lại khi gặp lỗi."
+],
+"Stable-RAG": [
+"**Khác biệt về bản chất:** RAG là kỹ thuật truy xuất và tái tạo câu trả lời tại thời điểm truy vấn (query-time), trong khi LLM-Wiki là kỹ thuật biên dịch tri thức thành các trang Markdown bền vững tại thời điểm biên dịch (compile-time).",
+"**Khác biệt về quy trình:** RAG hoạt động theo luồng tuyến tính (Index → Retrieve → Generate), còn LLM-Wiki hoạt động theo chu trình (Ingest → Compile → Lint → View → Query → Enhance).",
+"**Khác biệt về hiệu quả ngữ cảnh:** LLM-Wiki giúp giảm chi phí token ngữ cảnh (khoảng 84-90%) bằng cách đọc các bài viết đã tổng hợp thay vì hàng trăm tệp thô như RAG truyền thống."
+],
+"Cache-Augmented Generation (CAG)": [
+"WiCER là một thuật toán lặp lại lấy cảm hứng từ CEGAR (Counterexample-Guided Abstraction Refinement) để đóng \"Compilation Gap\" bằng cách đánh giá wiki qua các diagnostic probes và ép buộc bảo toàn các facts bị mất.",
+"Trong các thử nghiệm trên 17 chủ đề RepLiQA, WiCER giúp phục hồi 80% chất lượng bị mất do biên dịch mù quáng và giảm 55% tỷ lệ lỗi thảm khốc (catastrophic failures).",
+"Một nghiên cứu ablation xác nhận rằng sự cải thiện của WiCER đến từ việc chẩn đoán có mục tiêu (targeted diagnosis, +0.95 điểm) thay vì chỉ ghim thông tin một cách ngẫu nhiên (generic pinning, +0.16 điểm)."
+],
+"Full-context KV cache inference": [
+"RAG hoạt động theo luồng tuyến tính (Index → Retrieve → Generate), trong khi LLM-Wiki hoạt động theo chu trình (Ingest → Compile → Lint → View → Query → Enhance).",
+"LLM-Wiki giúp giảm chi phí token ngữ cảnh khoảng 84-90% so với việc đọc hàng trăm tệp thô như RAG truyền thống.",
+"LLM-as-judge thường bị nhiễu (confound) khi đánh giá các sự kiện post-training, khiến regret analysis trở thành thước đo tin cậy hơn so với điểm QA tuyệt đối."
+],
+"Wikipedia Domain Instantiation and Evaluation": [
+"**Cơ chế hoạt động của Sakana Fugu:** Sakana Fugu sử dụng hệ thống điều phối đa tác nhân (multi-agent orchestration) dựa trên các nghiên cứu ICLR 2026 (Trinity và Conductor) để tự động quyết định việc xử lý tác vụ trực tiếp hoặc chia nhỏ cho các chuyên gia, thay vì sử dụng các quy tắc if-else cứng nhắc.",
+"**Khả năng tự cải thiện (Recursive Orchestration):** Sakana Fugu có khả năng tự đọc kết quả đầu ra của chính nó để đánh giá chiến lược điều phối và thực hiện các bước sửa lỗi (re-do) mà không cần huấn luyện lại.",
+"**Mô hình định giá và gói dịch vụ:** Sakana Fugu cung cấp các gói đăng ký hàng tháng ($20, $100, $200) và mô hình tính phí theo token (pay-as-you-go) với mức giá $5 cho 1 triệu token đầu vào và $30 cho 1 triệu token đầu ra đối với phiên bản Fugu Ultra."
+],
+"Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh": [
+"**Cơ chế hoạt động của CoVe:** Trang wiki hiện tại chưa mô tả 4 bước cụ thể của quy trình Chain-of-Verification (Generate Baseline Response, Plan Verifications, Execute Verifications, Generate Final Verified Response).",
+"**Các biến thể thực thi (Execution Variants):** Trang wiki thiếu thông tin về các biến thể thực thi của bước Execute Verifications như Joint, 2-Step, Factored và Factor+Revise, vốn là các đóng góp quan trọng để giảm thiểu sự lặp lại ảo giác.",
+"**Kết quả thực nghiệm:** Trang wiki thiếu các kết quả định lượng chính từ bài báo (như việc CoVe cải thiện FACTSCORE từ 55.9 lên 71.4 trong tác vụ tạo tiểu sử) và sự so sánh hiệu quả giữa các phương pháp CoVe với các baseline như ChatGPT hay PerplexityAI."
+],
+"Kiến trúc và Lịch sử Tiến hóa Transformer": [
+"Các thành phần cấu trúc quan trọng khác ngoài Attention trong Transformer bao gồm: **Add & Norm** (giúp ổn định gradient và chuẩn hóa vector) và **Feed-Forward Network** (nơi lưu trữ phần lớn tham số của mô hình).",
+"Cơ chế **Grouped-Query Attention (GQA)**: kỹ thuật chia sẻ các đầu Key/Value giữa các đầu Query để giảm đáng kể bộ nhớ KV cache, được sử dụng trong hầu hết các mô hình mở từ năm 2023.",
+"Kỹ thuật **FlashAttention**: phương pháp tối ưu hóa bộ nhớ bằng cách sử dụng \"tiling\" để tính toán các khối nhỏ trong SRAM của GPU, giúp giảm thiểu việc truy xuất dữ liệu chậm từ VRAM.",
+"**Cơ chế Masking (Masking Matrices):** Trong quá trình huấn luyện, các mô hình sử dụng ma trận mặt nạ (mask matrix) để thiết lập các kết nối bất hợp pháp thành $-\\infty$ trong hàm softmax, đảm bảo mô hình chỉ có thể nhìn thấy các từ trong quá khứ và hiện tại, không thể \"nhìn trộm\" tương lai (tính chất tự hồi quy - autoregression).",
+"**Nguyên nhân gây lỗi \"How many r's in strawberry\":** Lỗi này xuất phát từ quá trình tokenization, khi các từ bị chia nhỏ thành các token (ví dụ: \"straw\" và \"berry\") khiến mô hình không thể truy xuất chính xác cách đánh vần của từng token con, dẫn đến việc phải dựa vào suy luận, ghi nhớ hoặc sử dụng công cụ (viết code) để đếm.",
+"**Cơ chế Rotary Positional Encoding (RoPE):** Thay vì cộng trực tiếp các số vị trí vào vector (gây nhiễu ngữ nghĩa), RoPE injects thứ tự bằng cách xoay các vector trong không gian toán học dựa trên chỉ số vị trí, giúp bảo toàn độ dài (ý nghĩa) của vector và hỗ trợ tốt hơn cho các chuỗi có độ dài thay đổi.",
+"**Cơ chế Masking (Masking Matrices):** Trong quá trình huấn luyện, mô hình sử dụng ma trận mặt nạ để thiết lập các kết nối bất hợp pháp thành $-\\infty$ trong hàm softmax, đảm bảo mô hình chỉ có thể nhìn thấy các từ trong quá khứ và hiện tại, ngăn chặn việc \"nhìn trộm\" tương lai (tính chất tự hồi quy).",
+"**Nguyên nhân gây lỗi đếm ký tự (ví dụ: \"strawberry\"):** Lỗi này xuất phát từ quá trình tokenization, khi các từ bị chia nhỏ thành các token con (ví dụ: \"straw\" và \"berry\") khiến mô hình không thể truy xuất chính xác cách đánh vần của từng token, buộc phải dựa vào suy luận, ghi nhớ hoặc sử dụng công cụ (viết code) để đếm.",
+"Bạn có lịch thuyết trình project với giám đốc HBA vào lúc 13h chiều.",
+"Bạn có lịch ăn tối vào lúc 17h30."
+],
+"Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)": [
+"**Lịch trình cá nhân:** Không có bất kỳ nguồn nào đề cập đến lịch trình làm việc hoặc các cuộc hẹn cụ thể của người dùng trong ngày hôm nay.",
+"**Thông tin về các sự kiện thời gian thực:** Các nguồn tài liệu chỉ tập trung vào kiến thức kỹ thuật về LLM, kiến trúc Transformer và phương pháp xây dựng wiki, không chứa dữ liệu về lịch cá nhân hoặc sự kiện thời gian thực.",
+"**Dữ liệu về người dùng:** Không có thông tin nào trong nguồn liên quan đến danh tính, công việc hoặc lịch trình cá nhân của bạn để có thể trả lời câu hỏi \"Hôm nay tôi có lịch gì?\".",
+"**Cơ chế Masking (Masking Matrices):** Trong quá trình huấn luyện, mô hình sử dụng ma trận mặt nạ để thiết lập các kết nối bất hợp pháp thành $-\\infty$ trong hàm softmax, ngăn chặn việc \"nhìn trộm\" các token tương lai (tính chất tự hồi quy).",
+"**Nguyên nhân lỗi đếm ký tự (ví dụ: \"strawberry\"):** Lỗi này xuất phát từ quá trình tokenization, khi các từ bị chia nhỏ thành các token con (ví dụ: \"straw\" và \"berry\") khiến mô hình không thể truy xuất chính xác cách đánh vần của từng token, buộc phải dựa vào suy luận hoặc công cụ bên ngoài.",
+"**Cơ chế Rotary Positional Encoding (RoPE):** Thay vì cộng trực tiếp các số vị trí vào vector (gây nhiễu ngữ nghĩa), RoPE injects thứ tự bằng cách xoay các vector trong không gian toán học dựa trên chỉ số vị trí, giúp bảo toàn độ dài (ý nghĩa) của vector.",
+"Hệ thống LLM Wiki hiện tại không có khả năng truy cập hoặc lưu trữ lịch trình cá nhân, cuộc họp hay các sự kiện thời gian thực của người dùng (được xác nhận bởi Reactive CEGAR).",
+"Các nguồn tài liệu hiện có chỉ tập trung vào kiến thức kỹ thuật (Transformer, LLM, kiến trúc hệ thống) và không chứa dữ liệu về hồ sơ người dùng hay lịch làm việc cá nhân.",
+"Hệ thống được thiết kế như một \"bộ biên dịch tri thức\" (knowledge compiler) thay vì một \"trợ lý cá nhân\" (personal assistant), do đó dữ liệu lịch trình không nằm trong phạm vi thiết kế của schema hiện tại."
 ]
 }

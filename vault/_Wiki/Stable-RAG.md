@@ -1,13 +1,16 @@
 ---
-source_count: 2
+source_count: 5
 sources:
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 - '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+- '[[2026-06-21_SOTA_RAG_Variants_Overview]]'
+- '[[2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud]]'
+- '[[2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T]]'
 status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Stable-RAG
@@ -39,3 +42,27 @@ Stable-RAG phát triển các kỹ thuật nhằm:
 - [[Lost in the Middle Problem]]
 - [[Re-ranking (RAG)]]
 - [[Self-RAG]]
+
+## Cập nhật [2026-07-26]
+
+## Cập nhật từ truy vấn (Reactive CEGAR)
+
+> Câu hỏi: RAGとLLM-Wikiの違いは何ですか？
+
+**Fact đã pin:**
+- **Khác biệt về bản chất:** RAG là kỹ thuật truy xuất và tái tạo câu trả lời tại thời điểm truy vấn (query-time), trong khi LLM-Wiki là kỹ thuật biên dịch tri thức thành các trang Markdown bền vững tại thời điểm biên dịch (compile-time).
+- **Khác biệt về quy trình:** RAG hoạt động theo luồng tuyến tính (Index → Retrieve → Generate), còn LLM-Wiki hoạt động theo chu trình (Ingest → Compile → Lint → View → Query → Enhance).
+- **Khác biệt về hiệu quả ngữ cảnh:** LLM-Wiki giúp giảm chi phí token ngữ cảnh (khoảng 84-90%) bằng cách đọc các bài viết đã tổng hợp thay vì hàng trăm tệp thô như RAG truyền thống.
+
+## Links
+- https://alphaxiv.org/abs/2407.21059 (Modular RAG)
+- https://alphaxiv.org/abs/2501.09136 (Agentic RAG)
+- https://alphaxiv.org/abs/2506.05690 (Graph RAG)
+- https://alphaxiv.org/abs/2502.01113 (GFM-RAG)
+- https://alphaxiv.org/abs/2602.03442 (A-RAG)
+- https://alphaxiv.org/abs/2504.08748 (MRAG)
+- https://alphaxiv.org/abs/2504.12330 (HM-RAG)
+- https://alphaxiv.org/abs/2503.12759 (RAG-RL)
+- https://alphaxiv.org/abs/2601.02993 (Stable-RAG)
+- https://alphaxiv.org/abs/2505.03275 (RAG-MCP)
+- https://alphaxiv.org/abs/2604.18509 (MASS-RAG)

@@ -453,17 +453,7 @@ export function ChatPanel({
       </div>
 
       <div className="chat-input">
-        <div className="chat-modes">
-          {CHAT_MODES.map((mo) => (
-            <button
-              key={mo.key}
-              className={`chat-modepill${chatMode === mo.key ? " on" : ""}`}
-              onClick={() => setChatMode(mo.key)}
-            >
-              {mo.icon} {t(mo.labelKey)}
-            </button>
-          ))}
-        </div>
+        {/* Chế độ chat đã được gỡ bỏ theo yêu cầu, chỉ giữ trao đổi bình thường */}
         <textarea
           rows={2}
           value={input}

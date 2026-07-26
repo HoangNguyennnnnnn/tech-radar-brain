@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Tham số và Kỹ thuật Tối ưu hóa trong iMF
@@ -15,6 +15,7 @@ type: technical-concept
 summary: Chi tiết các tham số cấu hình, hàm toán học và kỹ thuật điều kiện hóa quy mô hướng dẫn (CFG) dùng trong iMF.
 
 ## Liên quan
+- [[Transformer (deep learning)]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
 - [[Cấu hình và Siêu tham số Huấn luyện iMF]]
 - [[Improved MeanFlow (iMF)]]

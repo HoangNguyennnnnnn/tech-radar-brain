@@ -7,7 +7,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM
@@ -17,6 +17,7 @@ updated: '2026-07-24'
 - Aliases: Tokenization & Vector Space, BPE & Positional Encoding
 
 ## Liên quan
+- [[Transformer (deep learning)]]
 - [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
 - [[Buffer Tokens]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]

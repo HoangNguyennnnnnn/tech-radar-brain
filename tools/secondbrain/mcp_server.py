@@ -312,7 +312,11 @@ def _report_scaffold(query: str) -> dict:
         "report_template": skeleton,
         "report_hint": (
             f"Câu hỏi này là dạng BÁO CÁO '{mode}'. HÃY trả lời theo ĐÚNG 'report_template': "
-            "giữ tiêu đề ## và BẢNG, điền từ dữ liệu trên, trích [[nguồn]] từng ô, KHÔNG bịa."
+            "giữ tiêu đề ## và BẢNG, điền từ dữ liệu trên, trích [[nguồn]] từng ô, KHÔNG bịa.\n"
+            f"IMPORTANT: This is a REPORT question (mode={mode}). You MUST format your answer "
+            "EXACTLY following the 'report_template' above: keep ALL ## headings and table "
+            "structures, fill in data from the 'pages'/'context' provided, cite [[sources]] in "
+            "every cell. Do NOT skip the template or answer in plain text."
         ),
     }
 

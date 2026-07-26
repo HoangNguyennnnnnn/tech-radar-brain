@@ -7,7 +7,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # LLM Wiki v2 và Các Mở rộng Nâng cao
@@ -40,6 +40,7 @@ Sự phát triển của phương pháp quản lý tri thức này gắn liền 
 4. Karpathy's LLM Knowledge Bases: Ra mắt vào tháng 4 năm 2026, đánh dấu bước chuyển giao việc quản lý tri thức cho AI trong khi con người đóng vai trò người giám tuyền (curator) thay vì người sáng tác trực tiếp.
 
 ## Liên quan
+- [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[LLM Wiki App (lucasastorian)]]
 - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]
 - [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]]

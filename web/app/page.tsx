@@ -15,15 +15,17 @@ import { QuickSwitcher } from "./ui/QuickSwitcher";
 import { Modal } from "./ui/Modal";
 import { QuickAdd } from "./ui/QuickAdd";
 import { PeekPanel } from "./ui/PeekPanel";
+import { DailyNotePanel } from "./ui/DailyNotePanel";
 import { RadarUpdate } from "./ui/RadarUpdate";
 import { IngestPanel } from "./ui/IngestPanel";
 import { SyncButton } from "./ui/SyncButton";
 import { LOW_RPD_MODELS, MODELS } from "@/lib/models";
 
-type View = "home" | "note" | "graph" | "capture" | "ingest" | "care";
+type View = "home" | "note" | "graph" | "capture" | "ingest" | "care" | "daily";
 
 const NAV: { key: View; icon: keyof typeof Icon }[] = [
   { key: "home", icon: "browse" },
+  { key: "daily", icon: "edit" },
   { key: "capture", icon: "ask" },
   { key: "ingest", icon: "ingest" },
   { key: "graph", icon: "radar" },
@@ -323,26 +325,6 @@ export default function App() {
             value={filter}
             onChange={(e) => setFilter(e.target.value)}
           />
-          <div className="ob-create">
-            <button className="ob-newnote" onClick={() => setCreateMenu((o) => !o)}>
-              ＋ {t("create.new")}
-            </button>
-            {createMenu && (
-              <>
-                <div className="menu-backdrop" onClick={() => setCreateMenu(false)} />
-                <div className="ob-createmenu">
-                  {NOTE_TYPES.map((nt) => (
-                    <button key={nt.key} onClick={() => openCreate(nt.key)}>
-                      <span className="ic">{nt.icon}</span> {t(nt.labelKey)}
-                    </button>
-                  ))}
-                  <button className="src" onClick={openSource}>
-                    <span className="ic">🔗</span> {t("quick.source")}
-                  </button>
-                </div>
-              </>
-            )}
-          </div>
         </div>
         <div className="ob-notelist">
           {shown.map((p) => (
@@ -378,9 +360,7 @@ export default function App() {
             <Icon.browse />
             <span className="ob-toggle-lbl">{t("side.notes")}</span>
           </button>
-          <button className="btn btn-primary ob-add" onClick={openAddMenu} title={t("quick.title")}>
-            ＋ {t("quick.button")}
-          </button>
+
           <div className="spacer" />
           <select
             className="modelsw"
@@ -442,6 +422,8 @@ export default function App() {
             <div className="ob-panel ob-panel-chat">
               <ChatPanel vault={vault} onPeek={setPeekTitle} model={model} />
             </div>
+          ) : view === "daily" ? (
+            <DailyNotePanel vault={vault} onPeek={setPeekTitle} model={model} />
           ) : view === "ingest" ? (
             <div className="ob-panel">
               <div className="panel-head">

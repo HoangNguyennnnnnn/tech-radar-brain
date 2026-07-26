@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Modular RAG Flow Patterns
@@ -40,6 +40,7 @@ updated: '2026-07-24'
 Các flow pattern này cung cấp sự linh hoạt cần thiết để xây dựng các hệ thống [[Retrieval Augmented Generation]] phức tạp và hiệu quả, cho phép các nhà phát triển tùy chỉnh quy trình RAG để phù hợp với các yêu cầu cụ thể của ứng dụng.
 
 ## Liên quan
+- [[NexusFramework]]
 - [[Knowledge Graph]]
 - [[GraphRAG]]
 - [[Query Decomposition (RAG)]]

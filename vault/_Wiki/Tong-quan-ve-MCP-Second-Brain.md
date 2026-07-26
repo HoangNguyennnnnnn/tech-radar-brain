@@ -8,7 +8,7 @@ tags:
 - secondbrain
 - wiki
 type: note
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Tong-quan-ve-MCP-Second-Brain
@@ -26,6 +26,7 @@ MCP secondbrain là hệ thống [[Personal Knowledge Management|quản lý tri 
 - Công cụ phụ: `capture_from_url` (đọc và lưu bài viết từ link web), `wiki_lint` (kiểm tra lỗi định dạng và link).
 
 ## Liên quan
+- [[Antigravity]]
 - [[Zettelkasten]]
 - [[samflipppy (.brain folder)]]
 - [[Obsidian (software)]]

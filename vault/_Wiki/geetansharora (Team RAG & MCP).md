@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # geetansharora (Team RAG & MCP)
@@ -16,6 +16,7 @@ updated: '2026-07-24'
 - Summary: Giải pháp chia sẻ [[Knowledge base|cơ sở tri thức]] cho đội ngũ thông qua việc triển khai hệ thống RAG và máy chủ MCP.
 
 ## Liên quan
+- [[Antigravity]]
 - [[Knowledge Integration (AI)]]
 - [[Công cụ và Thực thi LLM Wiki]]
 - [[RAG-MCP]]

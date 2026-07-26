@@ -4311,3 +4311,182 @@ orphan=5 broken=1 stale=0
 
 ## [2026-07-26] persona | _Persona.md
 → cập nhật từ 150 trang + 3 note
+## [2026-07-26] update | Stable-RAG
+→ merged (5 nguồn)
+
+## [2026-07-26] refine | Stable-RAG
+query-driven: pin 3 fact → Stable-RAG
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] update | Transformer (deep learning)
+→ merged (4 nguồn)
+
+## [2026-07-26] save | Transformer (deep learning)
+→ UPDATE [[Transformer (deep learning)]] (merged)
+
+## [2026-07-26] evolve | Transformer (deep learning)
+→ nối Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM, Tham số và Kỹ thuật Tối ưu hóa trong iMF
+
+## [2026-07-26] update | Attention Is All You Need
+→ merged (4 nguồn)
+
+## [2026-07-26] save | Attention Is All You Need
+→ UPDATE [[Attention Is All You Need]] (merged)
+
+## [2026-07-26] evolve | Attention Is All You Need
+→ nối Kiến trúc Transformer và Biểu diễn Token, Cơ chế Attention và Tối ưu hóa Vector trong Transformer, Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+
+## [2026-07-26] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (7 nguồn)
+
+## [2026-07-26] save | LLM Wiki Pattern by Andrej Karpathy
+→ UPDATE [[LLM Wiki Pattern by Andrej Karpathy]] (merged)
+
+## [2026-07-26] evolve | LLM Wiki Pattern by Andrej Karpathy
+→ nối LLM Wiki v2 và Các Mở rộng Nâng cao, SingggggYee-awesome-llm-knowledge-bases, LlamaIndex
+
+## [2026-07-26] update | Cache-Augmented Generation (CAG)
+→ merged (5 nguồn)
+
+## [2026-07-26] refine | Cache-Augmented Generation (CAG)
+query-driven: pin 3 fact → Cache-Augmented Generation (CAG)
+
+## [2026-07-26] update | Full-context KV cache inference
+→ merged (4 nguồn)
+
+## [2026-07-26] refine | Full-context KV cache inference
+query-driven: pin 3 fact → Full-context KV cache inference
+
+## [2026-07-26] update | Wikipedia Domain Instantiation and Evaluation
+→ merged (4 nguồn)
+
+## [2026-07-26] refine | Wikipedia Domain Instantiation and Evaluation
+query-driven: pin 3 fact → Wikipedia Domain Instantiation and Evaluation
+
+## [2026-07-26] evolve | Antigravity
+→ nối AutoGPT, Wiki Compiler App (atomicstrata)
+
+## [2026-07-26] ingest | 2026-07-26
+→ 1 trang: [[Antigravity]] · 2-phase 2 facts
+
+## [2026-07-26] update | Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh
+→ merged (4 nguồn)
+
+## [2026-07-26] refine | Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh
+query-driven: pin 3 fact → Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh
+
+## [2026-07-26] evolve | Antigravity
+→ nối geetansharora (Team RAG & MCP)
+
+## [2026-07-26] evolve | NexusFramework
+→ nối NetworkX, Modular RAG Flow Patterns, Naive RAG
+
+## [2026-07-26] evolve | DynamicRouter
+→ nối NetworkX, Hybrid Retrieval (GraphRAG)
+
+## [2026-07-26] ingest | 2026-07-26
+→ 3 trang: [[Antigravity]], [[NexusFramework]], [[DynamicRouter]] · 2-phase 3 facts
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] evolve | Antigravity
+→ nối Tong-quan-ve-MCP-Second-Brain, AutoGPT Platform, RAG-MCP
+
+## [2026-07-26] evolve | NexusFramework
+→ nối Hybrid Retrieval (GraphRAG), Microsoft GraphRAG, Vector Database
+
+## [2026-07-26] ingest | 2026-07-26
+→ 2 trang: [[Antigravity]], [[NexusFramework]] · 2-phase 2 facts
+
+## [2026-07-26] query | Hôm nay tôi có lịch gì?
+
+## [2026-07-26] update | Kiến trúc và Lịch sử Tiến hóa Transformer
+→ merged (4 nguồn)
+
+## [2026-07-26] refine | Kiến trúc và Lịch sử Tiến hóa Transformer
+query-driven: pin 3 fact → Kiến trúc và Lịch sử Tiến hóa Transformer
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | lịch trình lịch công việc 2026-07-26
+
+## [2026-07-26] query | 
+
+## [2026-07-26] update | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+→ merged (4 nguồn)
+
+## [2026-07-26] refine | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+query-driven: pin 3 fact → Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+
+## [2026-07-26] query | Hôm nay tôi có lịch gì?
+
+## [2026-07-26] update | Kiến trúc và Lịch sử Tiến hóa Transformer
+→ merged (4 nguồn)
+
+## [2026-07-26] refine | Kiến trúc và Lịch sử Tiến hóa Transformer
+query-driven: pin 3 fact → Kiến trúc và Lịch sử Tiến hóa Transformer
+
+## [2026-07-26] update | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+→ merged (4 nguồn)
+
+## [2026-07-26] refine | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+query-driven: pin 3 fact → Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+
+## [2026-07-26] query | Hôm nay tôi có lịch gì?
+
+## [2026-07-26] refine | Kiến trúc và Lịch sử Tiến hóa Transformer
+query-driven: pin 3 fact → Kiến trúc và Lịch sử Tiến hóa Transformer
+
+## [2026-07-26] query | Hôm nay tôi có lịch gì?
+TL;DR: 提供されたナレッジベース（WikiおよびRAWソース）内には、ユーザーの今日の具体的なスケジュール
+
+## [2026-07-26] update | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+→ merged (7 nguồn)
+
+## [2026-07-26] refine | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+query-driven: pin 3 fact → Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+
+## [2026-07-26] refine | Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+query-driven: pin 3 fact → Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
+
+## [2026-07-26] query | Hôm nay tôi có lịch gì?
+
+## [2026-07-26] update | Kiến trúc và Lịch sử Tiến hóa Transformer
+→ merged (7 nguồn)
+
+## [2026-07-26] refine | Kiến trúc và Lịch sử Tiến hóa Transformer
+query-driven: pin 2 fact → Kiến trúc và Lịch sử Tiến hóa Transformer
+
+## [2026-07-26] ingest | 2026-07-26
+→ 1 trang: [[Lịch trình ngày 2026-07-26]] · 2-phase 2 facts
+
+## [2026-07-26] query | 2026-07-26 予定 schedule
+
+## [2026-07-26] query | LLM Wiki Pattern RAG 違い 利点
+
+## [2026-07-26] lint | 459 trang
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 

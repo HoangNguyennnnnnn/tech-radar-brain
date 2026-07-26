@@ -1791,3 +1791,10 @@ orphan=13 broken=0 stale=0
 
 ## [2026-07-26] link | 38 link / 34 trang
 → cascade T0/T1 · 30 gray
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | 
+
+## [2026-07-26] query | AI 最近 動向 トレンド AI技術

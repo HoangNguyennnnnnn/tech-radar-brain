@@ -7,7 +7,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # AutoGPT Platform
@@ -39,6 +39,7 @@ Mã nguồn của [[AutoGPT]] phân bố dưới các hình thức pháp lý kh�
 ---
 
 ## Liên quan
+- [[Antigravity]]
 - [[Sakana Fugu]]
 - [[Orca (ADE)]]
 - [[Claude Code]]

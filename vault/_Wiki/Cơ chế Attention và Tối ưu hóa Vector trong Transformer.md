@@ -7,7 +7,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Cơ chế Attention và Tối ưu hóa Vector trong Transformer
@@ -32,6 +32,7 @@ Chi phí tính toán của cơ chế attention tăng theo bậc toàn phương $
 | **Mistral 7B** | 32 | 8 | Grouped-Query Attention |
 
 ## Liên quan
+- [[Attention Is All You Need]]
 - [[Embedding Cache]]
 - [[Context Bottleneck]]
 - [[KV Cache Optimization]]

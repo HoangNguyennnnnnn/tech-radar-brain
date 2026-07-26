@@ -18,7 +18,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # LLM Wiki Pattern by Andrej Karpathy
@@ -48,8 +48,40 @@ Hệ thống quản lý thông qua hai tệp đặc biệt đóng vai trò đi�
 Để hỗ trợ thu thập và tìm kiếm dữ liệu, hệ thống tích hợp các công cụ mạnh mẽ như [[Obsidian Web Clipper]] — tiện ích mở rộng trình duyệt chuyên dùng để chuyển đổi các bài báo web sang định dạng markdown ([[Obsidian Web Clipper]]) — kết hợp cùng [[qmd]], một công cụ tìm kiếm cục bộ dành cho các tệp markdown hỗ trợ tìm kiếm kết hợp hybrid [[Thuật toán — BM25|BM25]]/vector cùng khả năng tái xếp hạng bằng LLM ([[qmd]]).
 
 ## Liên quan
+- [[LlamaIndex]]
+- [[SingggggYee-awesome-llm-knowledge-bases]]
+- [[LLM Wiki v2 và Các Mở rộng Nâng cao]]
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
 - [[LLM Wiki API & Local Server]]
 - [[Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM]]
 - [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]]
 - [[ussumantllm-wiki-compiler-github-repository]]
+
+## Cập nhật [2026-07-26]
+
+- **Type**: Mẫu kiến trúc / Thiết kế hệ thống (Architectural Pattern / System Design)
+- **Summary**: Mô hình thiết kế bộ nhớ cho AI Agent được Andrej Karpathy phổ biến vào năm 2026, chuyển dịch từ tư duy tìm kiếm tức thời (Retrieval/RAG truyền thống) sang tư duy biên dịch và duy trì tri thức liên tục (Compilation/Stateful Wiki).
+- **Aliases**: LLM Wiki Pattern, Karpathy Wiki Pattern, Agentic Wiki Memory
+
+## Tổng quan và Triết lý
+Khác với RAG truyền thống hoạt động theo cơ chế **Stateless (Interpreter)** — tìm kiếm các mảnh chunk dữ liệu thô tại thời điểm nhận truy vấn rồi quên ngay, **LLM Wiki Pattern** hoạt động theo cơ chế **Stateful (Compiler)**. Hệ thống dùng AI Agent tự động đọc dữ liệu, tổng hợp, cập nhật và duy trì một bộ kiến thức dạng các trang Markdown được liên kết chặt chẽ (`Link`).
+
+## So sánh với RAG Truyền thống
+| Tiêu chí | Traditional RAG | LLM Wiki Pattern |
+| :--- | :--- | :--- |
+| **Bản chất** | Tìm kiếm (Retrieval/Search) | Biên dịch & Tóm tắt (Compilation/Maintenance) |
+| **Trạng thái** | Stateless (Xóa sạch sau mỗi câu hỏi) | Stateful (Tích lũy & Tiến hóa liên tục) |
+| **Đơn vị dữ liệu** | Đoạn văn bản thô (Raw Chunks) trong Vector DB | Các trang Wiki Markdown đã cấu trúc hóa |
+| **Độ minh bạch** | Thấp (Vector embedding khó kiểm duyệt) | Cao (File Markdown người dùng đọc/sửa trực tiếp) |
+| **Khả năng tổng hợp** | Hạn chế khi cần kết nối nhiều nguồn xa nhau | Rất mạnh nhờ các liên kết thực thể được thiết lập trước |
+
+## Ưu điểm
+- **Compounding Knowledge**: Bộ nhớ agent thông minh hơn theo thời gian khi nạp thêm dữ liệu.
+- **Tiết kiệm Token & Chi phí**: Tránh việc gửi lại vô số chunk thô trùng lặp vào context window.
+- **Dễ kiểm toán (Auditable)**: Dễ dàng mở và chỉnh sửa bằng các công cụ như Obsidian.
+
+## Liên quan
+- [[Large Language Model]]
+- [[LLM Agents & Frameworks]]
+- [[A-MEM (Agentic Memory)]]
+- [[Transformer (deep learning)]]

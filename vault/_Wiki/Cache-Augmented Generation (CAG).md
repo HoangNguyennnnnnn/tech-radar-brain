@@ -1,13 +1,16 @@
 ---
-source_count: 2
+source_count: 5
 sources:
 - '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
+- '[[2026-07-23_260507068_WiCER]]'
+- '[[2026-07-23_260609877_OnlineWiCER-Streaming]]'
+- '[[Retrieval_augmented_generation]]'
 status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Cache-Augmented Generation (CAG)
@@ -62,3 +65,74 @@ Cache-Augmented Generation (CAG) được liệt kê trong phần "Related Work"
 *   **Giả định corpus tĩnh:** Tuy nhiên, giống như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] truyền thống, Cache-Augmented Generation (CAG) cũng ngụ ý giả định một corpus tĩnh. [[Streaming Knowledge Compilation]] và [[Online WiCER]] mở rộng khái niệm này để giải quyết vấn đề các corpus thông tin thay đổi liên tục, nơi việc duy trì tính cập nhật của [[KV Cache]] là một thách thức lớn.
 
 Cache-Augmented Generation (CAG) là một bước tiến quan trọng trong việc tối ưu hóa hiệu suất của [[Large Language Model|LLM]] bằng cách quản lý tri thức trong bộ nhớ, và [[Streaming Knowledge Compilation]] tiếp tục phát triển ý tưởng này để giải quyết các thách thức của dữ liệu động.
+
+## Cập nhật [2026-07-26]
+
+## Cập nhật từ truy vấn (Reactive CEGAR)
+
+> Câu hỏi: cụ thể hơn
+
+**Fact đã pin:**
+- WiCER là một thuật toán lặp lại lấy cảm hứng từ CEGAR (Counterexample-Guided Abstraction Refinement) để đóng "Compilation Gap" bằng cách đánh giá wiki qua các diagnostic probes và ép buộc bảo toàn các facts bị mất.
+- Trong các thử nghiệm trên 17 chủ đề RepLiQA, WiCER giúp phục hồi 80% chất lượng bị mất do biên dịch mù quáng và giảm 55% tỷ lệ lỗi thảm khốc (catastrophic failures).
+- Một nghiên cứu ablation xác nhận rằng sự cải thiện của WiCER đến từ việc chẩn đoán có mục tiêu (targeted diagnosis, +0.95 điểm) thay vì chỉ ghim thông tin một cách ngẫu nhiên (generic pinning, +0.16 điểm).
+
+WiCER: Wiki-memory Compile, Evaluate, Refine
+Iterative Knowledge Compilation for LLM Wiki
+Systems
+Juan M. Huerta
+Zinnia Tech Solutions
+600 Steamboat Road
+Greenwich, CT 06830, USA
+juan.huerta@zinnia.com
+Abstract
+TheLLM Wikipattern—to compile and provide domain knowledge into a persistent
+artifact and serve it to LLMs via KV cache inference—promises context access
+at sub-second latency with zero retrieval failure. Realizing this requires solving
+thecompilation gap: LLM-compilation distilling raw documents into a wiki with-
+out catastrophically discarding critical facts. We characterize this gap across 17
+RepLiQA domains (6,800 questions): we observe that full-context KV cache infer-
+ence outperforms RAG on curated knowledge (4.38 vs. 4.08/5, 7.3× faster TTFT)
+but degrades below RAG at scale due to attention dilution, and blind compilation
+fails entirely (2.14–2.32 vs. 3.46, 53–60% catastrophic failure rate). To address the
+compilation gap, we proposeWiCER(Wiki-memory Compile, Evaluate, Refine),
+an iterative algorithm inspired by counterexample-guided abstraction refinement
+(CEGAR) that closes this gap. WiCER evaluates compiled wikis against diagnostic
+probes, identifies dropped facts, and forces their preservation in subsequent compi-
+lations. One to two iterations recover 80% of lost quality (mean 3.24 vs. 3.47 for
+raw full-context across the 15 topics with baselines), reducing catastrophic failures
+by 55% relative. An ablation across all 17 topics confirms that targeted diagnosis
+(+0.95), not generic pinning (+0.16), drives the gains. All code and benchmarks
+are released for reproducible research.
+1 Introduction
+A growing class of user-facing AI applications—customer support chatbots, domain-specific assistants
+and systems (e.g., legal, insurance, etc.), interactive knowledge bases—must satisfy two competing
+requirements simultaneously: answers must be grounded in authoritative domain knowledge, and
+response latency must be low enough for real-time conversational interaction. Retrieval-augmented
+generation (RAG) Lewis et al. [2020], Gao et al. [2024] addresses grounding by retrieving relevant
+document chunks at query time, but adds retrieval latency and risks missing relevant context when
+the retriever fails.
+A fundamentally different approach is gaining interest: rather than retrieving fragments at query
+time,compiledomain knowledge into a persistent artifact and let the model reason over the full
+collection. Karpathy’sLLM Wikipattern Karpathy [2026] articulates this vision—a three-layer
+architecture of raw sources, compiled wiki, and structured schemas, where “knowledge is compiled
+once and then kept current, not re-derived on every query.” Chanet al.formalize the same intuition
+asCache-Augmented Generation(CAG) Chan et al. [2025]: preload all knowledge into the context
+and cache the resulting KV states.
+Preprint.
+arXiv:2605.07068v1  [cs.CL]  8 May 2026
+
+In this paper, we argue thatfull-context KV cache inference is a practical, deployable im-
+plementation of the LLM Wiki pattern. By loading a curated document collection into a
+model’s context window and persisting the KV cache states (e.g., viallama.cpp’s prompt caching
+(–cache-prompt) ggml-org [2024]), every subsequent query is served against the full knowledge
+base with sub-second latency, while minimizing retrieval failure risk and chunk-boundary information
+loss.
+RAG baseline.The alternative embeds queries and retrieves the top- k most relevant document
+chunks, constructing a focused prompt with only the retrieved passages Lewis et al. [2020], Karpukhin
+et al. [2020]. This dramatically reduces per-query token consumption but risks missing relevant
+information when retrieval fails.
+Compilation gap.Full-context KV cache inference delivers on the LLM Wiki approach when
+knowledge is pre-compiled: e.g., using the 30 curated articles of the Policygenius corpus (67K tokens,
+70% of the 96K context window), it outperforms RAG (4.38 vs. 4.08/5) with 7.3× faster TTFT
+(Section 4).

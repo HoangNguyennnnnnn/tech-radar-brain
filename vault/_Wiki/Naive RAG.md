@@ -8,7 +8,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Naive RAG
@@ -31,6 +31,7 @@ Quy trình của Naive RAG là tuyến tính và đơn giản:
 Sự phát triển từ Naive RAG đã dẫn đến các thế hệ [[Advanced RAG]] và [[Modular RAG]] nhằm khắc phục những hạn chế này.
 
 ## Liên quan
+- [[NexusFramework]]
 - [[GraphRAG]]
 - [[Knowledge base]]
 - [[Re-ranking (RAG)]]

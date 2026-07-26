@@ -14,7 +14,7 @@ tags:
 - type/concept
 - domain/ai
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 **Transformer** là họ kiến trúc mạng nơ-ron dựa trên cơ chế multi-head attention (self-attention), được giới thiệu lần đầu vào năm 2017 bởi Vaswani et al. trong bài báo đột phá *"[[Attention Is All You Need]]"*. Kiến trúc này giải quyết triệt để các hạn chế của mạng Recurrent Neural Networks (RNN/LSTM/GRU) như:
@@ -50,6 +50,8 @@ Mô hình đi qua $N$ khối (blocks) giống hệt nhau và kết thúc bằng 
 Ứng dụng rộng rãi trong xử lý ngôn ngữ tự nhiên (NLP), [[Thị giác Máy tính|computer vision]] (Vision Transformer - ViT), và học đa phương thức [[Multimodal AI|multimodal]].
 
 ## Liên quan
+- [[Tham số và Kỹ thuật Tối ưu hóa trong iMF]]
+- [[Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM]]
 - [[Kiến trúc và Lịch sử Tiến hóa Transformer]]
 - [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
@@ -154,3 +156,26 @@ Cơ chế parallel multi-head attention giúp điều phối tín hiệu thông 
 
 ## Xử lý Thứ tự Token bằng Thông tin Vị trí
 Bản thân cơ chế self-attention khi đứng độc lập có tính chất hoán vị bất biến (permutation-invariant), nghĩa là không tự nhận biết được thứ tự của các yếu tố đầu vào. Do đó, các mô hình Transformer (deep learning) phải nhúng thêm thông tin vị trí (positional information).
+
+## Cập nhật [2026-07-26]
+
+## Các Thành phần cốt lõi
+1. **Self-Attention Mechanism**: Cho phép mô hình gán trọng số chú ý giữa các từ/token trong cùng một chuỗi đầu vào cùng một lúc.
+2. **Scaled Dot-Product Attention**: Công thức tính toán độ liên quan giữa Query ($Q$), Key ($K$), và Value ($V$):
+   $$\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
+3. **Multi-Head Attention**: Chia $Q, K, V$ thành nhiều không gian con (heads) để học các khía cạnh cú pháp và ngữ nghĩa khác nhau song song.
+4. **Positional Encoding**: Thêm thông tin vị trí của các token vào vector embedding để giữ thứ tự chuỗi do mô hình xử lý song song toàn bộ dữ liệu.
+5. **Encoder-Decoder Structure**:
+   - **Encoder**: Mã hóa chuỗi đầu vào thành các biểu diễn ngữ cảnh.
+   - **Decoder**: Sinh ra chuỗi đầu ra một cách tự hồi quy (autoregressively) dựa trên biểu diễn của Encoder và các token đã sinh trước đó.
+
+## Ưu điểm và Tác động
+- **Song song hóa (Parallelization)**: Tăng tốc độ huấn luyện đáng kể so với các mạng tuần tự như RNN/LSTM.
+- **Nền tảng của Generative AI**: Đứng sau hầu hết các mô hình ngôn ngữ lớn (LLM) hiện đại như GPT, Gemini, Llama, cũng như ứng dụng trong thị giác máy tính (Vision Transformer - ViT).
+
+## Liên quan
+- [[Attention Is All You Need]]
+- [[LLM Wiki Pattern by Andrej Karpathy]]
+- [[Large Language Model]]
+- [[Embedding Cache]]
+- [[Machine Learning]]

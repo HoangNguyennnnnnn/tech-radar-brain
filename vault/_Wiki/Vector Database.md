@@ -13,7 +13,7 @@ status: review
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Vector Database
@@ -42,6 +42,7 @@ Các trường hợp sử dụng cốt lõi của Vector Database bao gồm:
 | **[[Multi-modal Search]]** | Truy xuất chéo giữa văn bản, hình ảnh và đa phương thức | [[Multi-modal Search]], Vector database |
 
 ## Liên quan
+- [[NexusFramework]]
 - [[FalkorDB]]
 - [[Knowledge Base và Hệ Chuyên gia]]
 - [[Graph database]]

@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # LlamaIndex
@@ -15,6 +15,7 @@ type: Framework
 summary: LlamaIndex là một framework phổ biến để xây dựng các ứng dụng dựa trên LLM, bao gồm cả các giải pháp RAG.
 
 ## Liên quan
+- [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Retrieval Augmented Generation]]
 - [[Llama 3.1 8B]]
 - [[LLM Agents & Frameworks]]

@@ -9,7 +9,7 @@ export const LANGS: { code: Lang; label: string }[] = [
 type Dict = Record<string, string>;
 
 const vi: Dict = {
-  "nav.home": "Trang chủ", "nav.graph": "Đồ thị", "nav.ask": "Hỏi",
+  "nav.home": "Trang chủ", "nav.graph": "Đồ thị", "nav.ask": "Hỏi", "nav.daily": "Sổ tay",
   "nav.add": "Thêm nguồn", "nav.tools": "Công cụ", "nav.status": "Trạng thái", "nav.care": "Bảo trì",
   "care.desc": "Sức khoẻ kho + công cụ bảo trì (kiểm link, sửa link, crawl tin…).",
   "care.health": "SỨC KHOẺ KHO", "care.tools": "CÔNG CỤ",
@@ -136,7 +136,7 @@ const vi: Dict = {
 };
 
 const en: Dict = {
-  "nav.home": "Home", "nav.graph": "Graph", "nav.ask": "Ask",
+  "nav.home": "Home", "nav.graph": "Graph", "nav.ask": "Ask", "nav.daily": "Daily Note",
   "nav.add": "Add source", "nav.tools": "Tools", "nav.status": "Status", "nav.care": "Maintenance",
   "care.desc": "Vault health + maintenance tools (lint, fix links, crawl news…).",
   "care.health": "VAULT HEALTH", "care.tools": "TOOLS",
@@ -262,7 +262,7 @@ const en: Dict = {
 };
 
 const ja: Dict = {
-  "nav.home": "ホーム", "nav.graph": "グラフ", "nav.ask": "質問",
+  "nav.home": "ホーム", "nav.graph": "グラフ", "nav.ask": "質問", "nav.daily": "デイリー",
   "nav.add": "ソース追加", "nav.tools": "ツール", "nav.status": "ステータス", "nav.care": "メンテナンス",
   "care.desc": "保管庫の健全性＋メンテナンス（lint、リンク修正、ニュース取得…）。",
   "care.health": "保管庫の健全性", "care.tools": "ツール",

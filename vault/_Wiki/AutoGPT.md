@@ -8,7 +8,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # AutoGPT (Platform)
@@ -36,6 +36,7 @@ Nếu cần chạy các "dây chuyền" sản xuất nội dung khối lượng 
 - [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut|Bản thu thập gốc từ Github (AutoGPT)]]
 
 ## Liên quan
+- [[Antigravity]]
 - [[Sakana Fugu]]
 - [[Claude Code]]
 - [[A-RAG]]

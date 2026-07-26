@@ -9,7 +9,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Attention Is All You Need
@@ -61,3 +61,25 @@ Mô hình Transformer nguyên bản dạng Encoder-Decoder được phát triể
 - [[Improved MeanFlow (iMF)]]
 - [[Matryoshka Representation Learning (MRL)]]
 - [[Coarse-to-fine representations]]
+
+## Cập nhật [2026-07-26]
+
+- **Type**: Bài báo khoa học / Công trình nền tảng (Research Paper / Landmark Work)
+- **Summary**: Bài báo khoa học ra đời năm 2017 bởi các tác giả Ashish Vaswani et al. từ Google Brain & Google Research, giới thiệu kiến trúc Transformer và cơ chế Attention thay thế cho mạng học sâu truyền thống.
+- **Aliases**: Attention Is All You Need Paper, Vaswani et al. 2017
+
+## Thông tin chính
+- **Tác giả**: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin.
+- **Hội nghị công bố**: NeurIPS 2017.
+- **Đóng góp quan trọng**:
+  - Đề xuất kiến trúc **Transformer**.
+  - Đề xuất cơ chế **Scaled Dot-Product Attention** và **Multi-Head Attention**.
+  - Chứng minh mô hình không cần đến các lớp tuần tự (RNN) hay chập (CNN) vẫn đạt kết quả SOTA trong dịch máy (Machine Translation).
+
+## Liên quan
+- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
+- [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
+- [[Kiến trúc Transformer và Biểu diễn Token]]
+- [[Transformer (deep learning)]]
+- [[Large Language Model]]
+- [[Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy]]

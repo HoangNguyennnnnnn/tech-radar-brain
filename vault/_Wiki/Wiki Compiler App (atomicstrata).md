@@ -6,7 +6,7 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Wiki Compiler App (atomicstrata)
@@ -23,6 +23,7 @@ Dự án của **atomicstrata** (`atomicmemory`) là một trình [[Wiki Compile
 - **Lint & Eval Harness:** Đi kèm với công cụ `wiki_lint` để dọn dẹp link hỏng, và `wiki_eval` để tự động chấm điểm "sức khỏe" của toàn bộ kho tri thức.
 
 ## Liên quan
+- [[Antigravity]]
 - [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
 - [[atomicstrata-llm-wiki-compiler]]
 - [[Wiki Compiler App (ussumant)]]

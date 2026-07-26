@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # SingggggYee-awesome-llm-knowledge-bases
@@ -31,6 +31,7 @@ Kho lưu trữ `SingggggYee/awesome-llm-knowledge-bases` do tác giả SingggggY
 Nền tảng này tổng hợp các tài nguyên phục vụ việc chuyển đổi dữ liệu thô (`Raw sources`) thành [[Wiki Index|wiki index]] cấu trúc Markdown, đồng bộ hóa tri thức theo tư tưởng [[Zettelkasten]] và [[Vannevar Bush's Memex|Memex]].
 
 ## Liên quan
+- [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Orca (ADE)]]
 - [[Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM]]
 - [[Open-Source LLM Wiki Implementations and Guides]]

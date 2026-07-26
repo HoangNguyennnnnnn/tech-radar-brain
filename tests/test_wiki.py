@@ -359,7 +359,7 @@ def test_answer_chat_mode_injects_history_and_routes_fast(tmp_path: Path, monkey
                       history="Bạn: chào\nAI: chào bạn, hỏi gì nào", raw_fallback=False)
     assert res["mode"] == "chat" and cap["task"] == "cheap"     # route model nhanh
     assert "Hội thoại trước" in cap["p"] and "chào bạn" in cap["p"]  # history vào prompt
-    assert "NGẮN GỌN" in cap["p"]                               # đúng mẫu chat súc tích
+    assert "ĐẦY ĐỦ" in cap["p"]                               # đúng mẫu chat đầy đủ
 
 
 def test_summarize_dialogue_folds_and_falls_back(monkeypatch):

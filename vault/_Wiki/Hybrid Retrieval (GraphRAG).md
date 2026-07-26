@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Hybrid Retrieval (GraphRAG)
@@ -21,6 +21,8 @@ Sự kết hợp này cho phép [[GraphRAG]] giải quyết các câu hỏi ph�
 Đây là một trong bốn bước chính trong kiến trúc hoạt động của [[GraphRAG]].
 
 ## Liên quan
+- [[NexusFramework]]
+- [[DynamicRouter]]
 - [[Hippocampus (HippoRAG)]]
 - [[Knowledge base]]
 - [[Named entity recognition]]

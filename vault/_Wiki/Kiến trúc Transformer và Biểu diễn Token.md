@@ -6,7 +6,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Kiến trúc Transformer và Biểu diễn Token
@@ -27,6 +27,7 @@ Mỗi token riêng lẻ tiếp tục được chuyển hóa thành một vector 
 - [[Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM]]
 
 ## Liên quan
+- [[Attention Is All You Need]]
 - [[Encoder-decoder compressor]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
 - [[Lịch sử và Tiến hóa của Kiến trúc Transformer]]

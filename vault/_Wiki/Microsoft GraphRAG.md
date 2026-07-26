@@ -7,7 +7,7 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Microsoft GraphRAG
@@ -17,6 +17,7 @@ Microsoft GraphRAG là một framework cụ thể được phát triển bởi M
 Framework này được khuyến nghị sử dụng trong các ứng dụng [[GraphRAG]] để xây dựng các hệ thống có khả năng xử lý các [[Global Queries]] và [[Multi-hop Question Answering (QA)|câu hỏi đa bước]] một cách hiệu quả.
 
 ## Liên quan
+- [[NexusFramework]]
 - [[Graph database]]
 - [[Named entity recognition]]
 - [[MuSiQue (Benchmark)]]

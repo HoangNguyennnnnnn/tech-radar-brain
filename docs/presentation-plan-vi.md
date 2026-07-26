@@ -162,19 +162,19 @@ graph LR
 ---
 
 ### Slide 8 — Bảng giá & Chi phí (1.5 phút)
-**Tiêu đề:** "Đầu tư một lần — Tra cứu gần như $0"
+**Tiêu đề:** "Đầu tư Ingest một lần — Tiết kiệm 90% chi phí tra cứu"
 
-| Hạng mục | RAG Thông thường (VD: Nhồi 9K token) | LLM-Wiki (Hệ thống này) |
+| Hạng mục | RAG Thông thường (Tra-cứu-lại) | LLM-Wiki (Biên-dịch-một-lần) |
 |---|---|---|
-| **Chi phí nạp (Ingest)** | Không tốn LLM (Chỉ cắt chunk + nhét DB) | **Tốn 1 lần duy nhất** (Ví dụ ~$1-$2 để biên dịch 1 lượng lớn bằng WiCER) |
-| **Luồng khi tra cứu** | Gọi lại DB → Nhét ~9K token vào LLM mỗi lần hỏi | **0 LLM cho tìm kiếm** (Hybrid Search Local) → LLM chỉ đọc Wiki tóm tắt |
-| **Chi phí mỗi câu hỏi** | **Đắt đỏ & Lặp lại** (Mỗi câu hỏi trả tiền 9K token) | Tiết kiệm **~90% token** (Chỉ tốn phí rất nhỏ cho 1 lần tổng hợp) |
-| **Phí hạ tầng hàng tháng** | Nở tuyến tính ($50–$500+ tiền Vector DB/RAM) | **$0** (Markdown + Local CPU, giữ phẳng dù raw to ra) |
+| **Luồng nạp & Chi phí (Ingest)** | Băm nhỏ + Vector DB<br>*(Không tốn tiền LLM)* | LLM đọc + Nén Wiki 1 lần<br>*(Khá lớn: $2.60 - $13.00 cho 880K token)* |
+| **Luồng khi tra câu hỏi** | Tìm DB → Nhét ~9K token thô vào LLM **mỗi lần** | Tìm bằng Local CPU (0 LLM)<br>→ LLM chỉ đọc ~500 token Wiki tóm tắt |
+| **Chi phí mỗi câu hỏi** | **Đắt đỏ & Lặp lại**<br>*(Trả tiền ~9K token cho mọi câu hỏi)* | **Tiết kiệm ~90% token**<br>*(Khoản đầu tư Ingest được khấu hao mãi mãi)* |
+| **Phí hạ tầng hàng tháng** | Nở tuyến tính ($50–$500+ tiền Vector DB) | **$0** (Dùng Markdown + CPU, giữ phẳng) |
 
 **【Kịch bản nói】**
-> So với RAG thông thường cứ mỗi lần hỏi lại phải nhồi khoảng 9.000 token vào LLM để đọc lại, chi phí của LLM-Wiki khác biệt hoàn toàn.
-> Với LLM-Wiki, bạn "đầu tư" chi phí LLM một lần duy nhất lúc Ingest (khoảng 1-2 đô cho 1 đợt biên dịch lớn). Khoản này được khấu hao mãi mãi.
-> Nhờ đó, luồng tra cứu trở nên cực nhẹ: bước tìm kiếm dùng hoàn toàn thuật toán Local (0 LLM). Khi trả lời, LLM chỉ đọc lại trang Wiki đã được chắt lọc, giúp tiết kiệm đến 90% chi phí token. Phí hạ tầng (Vector DB) cũng bằng $0.
+> RAG thông thường không tốn tiền LLM lúc nạp dữ liệu. Nhưng mỗi lần có người hỏi, hệ thống phải nhét khoảng 9.000 token thô vào LLM để đọc lại, khiến chi phí tra cứu nở ra chóng mặt nếu có nhiều lượt truy vấn.
+> LLM-Wiki thì ngược lại. Hệ thống chấp nhận "đầu tư" một khoản tiền KHÁ LỚN lúc đầu. Thực tế đo lường trong vault, việc bắt LLM biên dịch 880.000 token thô thành hệ thống Wiki tiêu tốn từ 2.6 đến 13 USD. 
+> Đổi lại, luồng tra câu hỏi về sau trở nên cực kỳ nhẹ. Bước tìm kiếm chạy bằng thuật toán nội bộ với giá 0 đồng, và LLM chỉ việc đọc lại 1 trang Wiki ngắn gọn (500 token). Qua đó, hệ thống tiết kiệm đến hơn 90% chi phí token mỗi lần hỏi, đồng thời không tốn 1 đồng nào duy trì máy chủ hàng tháng.
 
 ---
 

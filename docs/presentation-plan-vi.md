@@ -2,13 +2,13 @@
 ## 20 phút Demo nội bộ (Hỗ trợ Demo không lời, phụ đề)
 
 > Cập nhật: 2026-07-26 12:40 · Các số liệu lấy từ kết quả thực tế của lệnh sb eval / sb wiki measure (chạy lại hôm nay)
-> **Định dạng:** Người thuyết trình không nói. Tất cả các slide và thao tác demo sẽ hiển thị **phụ đề tiếng Việt ở góc dưới màn hình**.
+> **Định dạng:** Thuyết trình bằng lời cho phần Slide. Riêng phần Live Demo sẽ không nói mà hiển thị **phụ đề ở góc dưới màn hình**.
 > AI cũng ưu tiên trả lời bằng tiếng Nhật/Việt.
 > **Tham khảo thiết kế slide:** THEME 02 "Xây dựng Second Brain" (Antigravity + Obsidian)
 
 ---
 
-## 🈁 Quy tắc cơ bản cho Demo không lời (Quan trọng)
+## 🈁 Quy tắc cơ bản cho Live Demo không lời (Quan trọng)
 
 1. **Hiển thị phụ đề liên tục** — Cố định câu thuyết minh tương ứng dưới mỗi slide / thao tác.
 2. **Không phát biểu** — Câu chữ trong phụ đề phải ngắn gọn, súc tích để người xem tự đọc hiểu.
@@ -20,12 +20,12 @@
 
 ## 📊 Cấu trúc Slide (10 Slide + Demo)
 
-Trên mỗi slide sẽ có phần **【Phụ đề】** = Dòng chữ xuất hiện dưới đáy màn hình (thay cho lời nói).
+Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ nói khi chiếu slide.
 
 ### Slide 1 — Trang bìa (1 phút)
 **Tiêu đề:** "Liên kết tri thức, tăng tốc tư duy — LLM-Wiki Second Brain"
 
-**【Phụ đề】**
+**【Kịch bản nói】**
 > Xin giới thiệu hệ thống "Second Brain" mà chúng tôi đã xây dựng trong đợt thực tập.
 > Đây là bản thực thi của mô hình LLM-Wiki do Andrej Karpathy đề xuất.
 > AI sẽ biên soạn kiến thức **chỉ một lần duy nhất** và duy trì nó dưới dạng mạng lưới Wiki Markdown.
@@ -43,7 +43,7 @@ Trên mỗi slide sẽ có phần **【Phụ đề】** = Dòng chữ xuất hi�
 
 **So sánh thực tế:** Độ chính xác recall@5 = **96%** (LLM-Wiki) vs **35%** (Naive RAG).
 
-**【Phụ đề】**
+**【Kịch bản nói】**
 > RAG truyền thống phải lục tìm lại toàn bộ dữ liệu mỗi khi có câu hỏi. Dữ liệu càng nhiều độ chính xác càng giảm.
 > Hệ thống này để AI sắp xếp kiến thức chỉ một lần. Với cùng 23 câu hỏi, độ chính xác chênh lệch là 96% so với 35%.
 
@@ -52,7 +52,7 @@ Trên mỗi slide sẽ có phần **【Phụ đề】** = Dòng chữ xuất hi�
 ### Slide 3 — Kiến trúc (2 phút)
 **Tiêu đề:** "Cấu trúc 3 tầng: Raw → Wiki → Index"
 
-**【Phụ đề】**
+**【Kịch bản nói】**
 > Hệ thống có 3 tầng. Bên trái là Dữ liệu thô (Người dùng nạp vào). Ở giữa là Wiki do AI biên soạn (459 trang được liên kết).
 > Bên phải là bộ máy Tìm kiếm, hoàn toàn chạy offline trên máy tính, không tốn chi phí LLM.
 
@@ -61,7 +61,7 @@ Trên mỗi slide sẽ có phần **【Phụ đề】** = Dòng chữ xuất hi�
 ### Slide 4 — Công nghệ cốt lõi ①: Biên soạn chính xác (Ingest) (2 phút)
 **Tiêu đề:** "Cơ chế đảm bảo chất lượng biên soạn"
 
-**【Phụ đề】**
+**【Kịch bản nói】**
 > Khi AI tóm tắt rất hay bỏ quên các con số. Vì vậy chúng tôi chia làm 2 bước "Trích xuất → Biên soạn → Kiểm chứng", tự động nhặt lại các fact bị rớt.
 > Việc ghi đè cũng loại bỏ các ý trùng lặp. Link hỏng được lưu vào "Sổ tay lỗi" để AI tự rút kinh nghiệm.
 
@@ -70,7 +70,7 @@ Trên mỗi slide sẽ có phần **【Phụ đề】** = Dòng chữ xuất hi�
 ### Slide 5 — Công nghệ cốt lõi ②: Quản lý và Truy vấn (MCP) (2 phút)
 **Tiêu đề:** "Thao tác tri thức dành cho AI Agent (MCP)"
 
-**【Phụ đề】**
+**【Kịch bản nói】**
 > Quá trình cập nhật thông tin cực kỳ an toàn. Việc "viết thêm" và "sửa sai" được phân định rõ.
 > Ban đêm, AI sẽ "nằm mơ", tự động kết nối các kiến thức rời rạc. Khi tìm kiếm, AI sẽ đọc và lần theo các đường link như con người.
 
@@ -79,7 +79,7 @@ Trên mỗi slide sẽ có phần **【Phụ đề】** = Dòng chữ xuất hi�
 ### Slide 6 — Hiệu suất Đa ngôn ngữ (1.5 phút)
 **Tiêu đề:** "Hỗ trợ trơn tru Nhật - Anh - Việt"
 
-**【Phụ đề】**
+**【Kịch bản nói】**
 > Độ chính xác hit@1 cho Tiếng Nhật là 92.5%, recall@5 là 98%. Tất cả xử lý offline bằng CPU, không phát sinh chi phí.
 
 ---
@@ -87,7 +87,7 @@ Trên mỗi slide sẽ có phần **【Phụ đề】** = Dòng chữ xuất hi�
 ### Slide 7 — Bảng giá & Chi phí (1.5 phút)
 **Tiêu đề:** "Không tốn hạ tầng, Không tốn phí duy trì"
 
-**【Phụ đề】**
+**【Kịch bản nói】**
 > Chi phí duy trì hàng tháng là . Không dùng Vector DB nặng nề, mọi thứ là file Markdown và code tìm kiếm cục bộ.
 
 ---
@@ -95,7 +95,7 @@ Trên mỗi slide sẽ có phần **【Phụ đề】** = Dòng chữ xuất hi�
 ### Slide 8 — Dữ liệu thực tế (2 phút)
 **Tiêu đề:** "Vận hành thực tế với 459 trang (Đo đạc hôm nay)"
 
-**【Phụ đề】**
+**【Kịch bản nói】**
 > Hiện tại, kho Wiki cá nhân đang có 459 trang, phân rã từ 66 bài báo gốc (gấp 7 lần).
 > 99.3% các trang đều được nối link chéo với nhau. Bot Github tự động thu gom 5700 tin tức mỗi đêm.
 
@@ -112,7 +112,7 @@ Trên mỗi slide sẽ có phần **【Phụ đề】** = Dòng chữ xuất hi�
 ### Slide 10 — Tổng kết & Q&A (2 phút)
 **Tiêu đề:** "Bài học & Hướng phát triển"
 
-**【Phụ đề】**
+**【Kịch bản nói】**
 > Xin tóm tắt lại 3 điểm: Đổi từ "Tìm mỗi lần" sang "Biên soạn một lần" tăng gấp 3 độ chính xác; Không tốn phí máy chủ; Hỗ trợ chung Nhật-Anh-Việt.
 > Sau đây xin mời các câu hỏi.
 

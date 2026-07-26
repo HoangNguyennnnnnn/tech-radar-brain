@@ -20,7 +20,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     // suppressHydrationWarning: script trên tự set data-theme lên <html> TRƯỚC khi React hydrate →
     // React sẽ cảnh báo "attributes didn't match". Cờ này báo React bỏ qua đúng element này (chuẩn).
     <html lang="vi" suppressHydrationWarning>
-      <body>
+      <body suppressHydrationWarning>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
         <LangProvider>{children}</LangProvider>
       </body>

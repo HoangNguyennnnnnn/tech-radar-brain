@@ -3555,13 +3555,23 @@ KHÔNG bịa.
 {src}
 """
 
-# chat — hội thoại NGẮN GỌN (không phải báo cáo). Ít token OUTPUT → nhanh + rẻ hơn hẳn mẫu
-# qa/deepdive (vốn sinh cả bài 5–6k ký tự). Vẫn trích nguồn [[…]], KHÔNG bịa. Cho tab Trò chuyện.
-_TEMPLATE_CHAT = """Bạn là trợ lý của "bộ não thứ hai" của người dùng. Trả lời bằng TIẾNG VIỆT, \
-NGẮN GỌN như đang trò chuyện (tối đa ~5 câu, hoặc vài gạch đầu dòng nếu phải liệt kê). Dựa CHỈ \
-trên các trang wiki dưới đây — KHÔNG bịa; wiki chưa đủ thì nói thẳng "wiki chưa có phần này". Khi \
-dùng ý của trang nào thì nhắc tên nó dạng [[Tên trang]] ngay chỗ đó. KHÔNG viết tiêu đề ##, KHÔNG \
-mục "Độ tin cậy", KHÔNG lặp lại câu hỏi — trả lời thẳng.
+# chat — hội thoại mặc định trên Web UI. Đã ép LLM sinh câu trả lời RẤT DÀI và chi tiết
+# để demo luôn ấn tượng, khắc phục tình trạng model tier thấp trả lời quá ngắn.
+_TEMPLATE_CHAT = """Bạn là chuyên gia phân tích từ "bộ não thứ hai". Trả lời bằng TIẾNG VIỆT \
+với độ dài TỐI ĐA, cực kỳ chi tiết, phân tích sâu mọi ngóc ngách của vấn đề. \
+BẮT BUỘC viết ít nhất 4-5 đoạn văn dài hoặc 10-15 gạch đầu dòng chi tiết. Tuyệt đối KHÔNG trả \
+lời qua loa ngắn gọn. Dựa CHỈ trên các trang wiki dưới đây — KHÔNG bịa. \
+BẮT BUỘC dùng cấu trúc sau (giữ nguyên tiêu đề ##):
+
+**TL;DR:** <2-3 câu tóm tắt toàn diện>
+
+## Phân tích chi tiết
+<Trình bày RẤT DÀI và ĐẦY ĐỦ. Chia thành nhiều khía cạnh nhỏ, phân tích sâu sắc. \
+Với mỗi khía cạnh, phải giải thích rõ ràng và đưa ra bằng chứng từ wiki. \
+Cấm trả lời qua loa vài câu. MỖI ý bắt buộc gắn trích nguồn [[Tên trang]] ngay bên cạnh.>
+
+## Điểm nhấn quan trọng
+<Rút ra 2-3 điểm khác biệt hoặc mấu chốt sâu sắc nhất từ các nguồn>
 
 # Câu hỏi
 {question}
@@ -3725,12 +3735,135 @@ def summarize_dialogue(old_summary: str, new_turns: str, *, task: str = "cheap")
 
 _LANG_DISPLAY = {"en": ("English", "English"), "ja": ("日本語", "Japanese")}
 
+# Tiêu đề template tiếng Việt → dịch sang JA/EN khi user đổi ngôn ngữ.
+# Giữ emoji nguyên, CHỈ thay text. Thứ tự: cụ thể trước (tránh thay 1 phần rồi miss).
+_HEADER_TRANSLATIONS: dict[str, dict[str, str]] = {
+    "ja": {
+        # chat (default)
+        "Phân tích chi tiết": "詳細な分析",
+        "Điểm nhấn quan trọng": "重要なポイント",
+        # qa
+        "Trả lời chi tiết": "詳細な回答",
+        "Nguồn đã dùng": "使用した情報源",
+        "Độ tin cậy & khoảng trống": "信頼性とギャップ",
+        "Chắc chắn": "確実",
+        "Dè chừng": "要注意",
+        "Wiki chưa có": "Wikiに未掲載",
+        # news
+        "Bức tranh chung": "全体像",
+        "Điểm nóng": "注目ニュース",
+        "Xu hướng nổi lên": "新たなトレンド",
+        "Đáng theo dõi": "今後の注目点",
+        # deepdive
+        "Cốt lõi": "要点",
+        "Bối cảnh & vì sao quan trọng": "背景と重要性",
+        "Phân tích theo khía cạnh": "多角的分析",
+        "Góc nhìn & đánh đổi": "視点とトレードオフ",
+        "Kết luận & hàm ý": "結論と示唆",
+        "Khoảng trống & câu hỏi mở": "ギャップと未解決の問い",
+        # daily
+        "Tóm tắt": "概要",
+        "Tiến độ công việc": "作業の進捗",
+        "Vướng mắc & cần hỗ trợ": "課題とサポート要請",
+        "Kế tiếp": "次のステップ",
+        "Quyết định & ghi chú": "決定事項とメモ",
+        # compare
+        "Kết luận": "結論",
+        "Bảng so sánh": "比較表",
+        "Khác biệt then chốt": "主な違い",
+        "Nên chọn khi nào": "使い分けの指針",
+        # decision
+        "Khuyến nghị": "推奨",
+        "Bối cảnh & ràng buộc": "背景と制約",
+        "Ma trận lựa chọn (chấm 1–5 × trọng số → tổng)": "選択マトリクス（1–5点 × 重み → 合計）",
+        "Khuyến nghị & lý do": "推奨と理由",
+        "Rủi ro & điều kiện xem lại": "リスクと見直し条件",
+        # chat/study/research/plan
+        "Nên học tiếp": "次に学ぶべきこと",
+        "Tự kiểm": "セルフチェック",
+        "Phát hiện chính": "主な発見",
+        "Khoảng trống": "ギャップ",
+        "Hỏi tiếp": "追加の問い",
+        "Mục tiêu": "目標",
+        "Các bước": "ステップ",
+        "Chuẩn bị / rủi ro": "準備とリスク",
+        # shared
+        "Nhật ký gần đây (log.md)": "最近のログ (log.md)",
+        "Trang mới cập nhật nhất": "最近更新されたページ",
+    },
+    "en": {
+        "Phân tích chi tiết": "Detailed Analysis",
+        "Điểm nhấn quan trọng": "Key Highlights",
+        "Trả lời chi tiết": "Detailed Answer",
+        "Nguồn đã dùng": "Sources Used",
+        "Độ tin cậy & khoảng trống": "Confidence & Gaps",
+        "Chắc chắn": "Confident",
+        "Dè chừng": "Cautious",
+        "Wiki chưa có": "Not in Wiki",
+        "Bức tranh chung": "Big Picture",
+        "Điểm nóng": "Hot Topics",
+        "Xu hướng nổi lên": "Emerging Trends",
+        "Đáng theo dõi": "Worth Watching",
+        "Cốt lõi": "Key Takeaway",
+        "Bối cảnh & vì sao quan trọng": "Context & Why It Matters",
+        "Phân tích theo khía cạnh": "Multi-faceted Analysis",
+        "Góc nhìn & đánh đổi": "Perspectives & Trade-offs",
+        "Kết luận & hàm ý": "Conclusions & Implications",
+        "Khoảng trống & câu hỏi mở": "Gaps & Open Questions",
+        "Tóm tắt": "Summary",
+        "Tiến độ công việc": "Work Progress",
+        "Vướng mắc & cần hỗ trợ": "Blockers & Support Needed",
+        "Kế tiếp": "Next Steps",
+        "Quyết định & ghi chú": "Decisions & Notes",
+        "Kết luận": "Conclusion",
+        "Bảng so sánh": "Comparison Table",
+        "Khác biệt then chốt": "Key Differences",
+        "Nên chọn khi nào": "When to Choose",
+        "Khuyến nghị": "Recommendation",
+        "Bối cảnh & ràng buộc": "Context & Constraints",
+        "Ma trận lựa chọn (chấm 1–5 × trọng số → tổng)": "Decision Matrix (score 1–5 × weight → total)",
+        "Khuyến nghị & lý do": "Recommendation & Rationale",
+        "Rủi ro & điều kiện xem lại": "Risks & Review Triggers",
+        "Nên học tiếp": "Learn Next",
+        "Tự kiểm": "Self-check",
+        "Phát hiện chính": "Key Findings",
+        "Khoảng trống": "Gaps",
+        "Hỏi tiếp": "Follow-up Questions",
+        "Mục tiêu": "Objective",
+        "Các bước": "Steps",
+        "Chuẩn bị / rủi ro": "Preparation & Risks",
+        "Nhật ký gần đây (log.md)": "Recent Log (log.md)",
+        "Trang mới cập nhật nhất": "Recently Updated Pages",
+    },
+}
+
+# Các cụm tiếng Việt trong instruction/chú thích bên ngoài tiêu đề — dịch luôn cho nhất quán.
+_INSTRUCTION_TRANSLATIONS: dict[str, dict[str, str]] = {
+    "ja": {
+        "KHÔNG bịa": "捏造禁止",
+        "thiếu thì nói rõ": "不足なら明示",
+        "chưa rõ": "不明",
+        "Câu hỏi": "質問",
+        "Trang wiki liên quan": "関連するWikiページ",
+        "wiki chưa có phần này": "この情報はWikiにありません",
+    },
+    "en": {
+        "KHÔNG bịa": "Do NOT fabricate",
+        "thiếu thì nói rõ": "state clearly if missing",
+        "chưa rõ": "unclear",
+        "Câu hỏi": "Question",
+        "Trang wiki liên quan": "Related Wiki Pages",
+        "wiki chưa có phần này": "this is not covered in the wiki",
+    },
+}
+
 
 def _apply_lang(prompt: str, lang: str) -> tuple[str, str | None]:
     """Ép câu trả lời theo NGÔN NGỮ giao diện (khi user đổi VI/EN/JA trên web).
 
     Template hard-code 'TIẾNG VIỆT' → thay bằng tên ngôn ngữ đích + kèm system directive ưu tiên
     cao (ghi đè mọi chỉ thị ngôn ngữ trong prompt). Giữ nguyên [[wikilink]] + tên riêng + mã.
+    Ngoài ra DỊCH tiêu đề ## template + instruction text sang ngôn ngữ đích.
     lang rỗng/'vi' → giữ tiếng Việt (không đổi gì).
     """
     lang = (lang or "").lower().strip()
@@ -3738,9 +3871,20 @@ def _apply_lang(prompt: str, lang: str) -> tuple[str, str | None]:
         return prompt, None
     disp, eng = _LANG_DISPLAY.get(lang, (lang, lang))
     p = prompt.replace("TIẾNG VIỆT", disp).replace("tiếng Việt", disp)
+
+    # Dịch tiêu đề ## và instruction text sang ngôn ngữ đích.
+    headers = _HEADER_TRANSLATIONS.get(lang, {})
+    for vi, translated in headers.items():
+        p = p.replace(vi, translated)
+    instructions = _INSTRUCTION_TRANSLATIONS.get(lang, {})
+    for vi, translated in instructions.items():
+        p = p.replace(vi, translated)
+
     sys = (
         f"Write the ENTIRE answer in {eng} ({disp}). This OVERRIDES any language instruction in "
-        f"the message. Keep [[wikilink]] targets, proper nouns and code identifiers unchanged."
+        f"the message. ALL section headers (## headings), table headers, labels, and explanatory "
+        f"text MUST be in {eng}. Keep [[wikilink]] targets, proper nouns and code identifiers "
+        f"unchanged."
     )
     return p, sys
 
@@ -4045,13 +4189,14 @@ def answer(
     used_fallback = False
     if raw_fallback and (wiki_score < suff_threshold or not pages or force_raw):
         prefer: list[str] = []
-        for p in pages:
-            prefer.extend(p.get("sources") or [])
-            pf = wiki_dir(vault) / f"{safe_title(p['title'])}.md"
-            if pf.exists():
-                prefer.extend(load_note(pf).meta.get("sources") or [])
+        if wiki_score >= 3:
+            for p in pages:
+                prefer.extend(p.get("sources") or [])
+                pf = wiki_dir(vault) / f"{safe_title(p['title'])}.md"
+                if pf.exists():
+                    prefer.extend(load_note(pf).meta.get("sources") or [])
         raw_hits = search_raw(
-            vault, retrieval_q, k=max(5, k // 2), prefer_sources=prefer,
+            vault, question, k=max(5, k // 2), prefer_sources=prefer,
         )
         if raw_hits:
             used_fallback = True

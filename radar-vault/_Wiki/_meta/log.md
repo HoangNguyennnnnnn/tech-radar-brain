@@ -1761,3 +1761,33 @@ orphan=13 broken=0 stale=0
 → cascade T0/T1 · 24 gray
 
 ## [2026-07-25] query | Gemini API 3.6 Flash 3.5 Flash Lite pricing free tier quotas 2026 Google AI Stud
+
+## [2026-07-26] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-26] evolve | Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &
+→ nối Radar — Công cụ & Khung phát triển AI Agent cho Lập trình, Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — Công cụ & Khung phát triển AI Agent cho Lập trình (chi tiết)
+
+## [2026-07-26] evolve | Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser
+→ nối Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết), Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới, Radar — Công cụ & Khung phát triển AI Agent cho Lập trình
+
+## [2026-07-26] evolve | Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &
+→ nối Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng (chi tiết), Radar — Giao thức MCP & Bảo mật cho AI Agent, Radar — Nền tảng và Công cụ Phát triển AI Agent
+
+## [2026-07-26] evolve | Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways
+→ nối Radar — Tối ưu hóa và Hiệu suất LLM cục bộ (chi tiết), Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ, Radar — Tối ưu hóa và Hiệu suất LLM cục bộ
+
+## [2026-07-26] evolve | Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust
+→ nối Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ, Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust, Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust
+
+## [2026-07-26] evolve | Radar — Thư viện và Mô hình AI chuyên biệt cho Tính toán Hiệu năng cao (Specialized AI
+→ nối Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ (chi tiết), Radar — Giải pháp AI chuyên biệt và Ứng dụng (chi tiết), Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)
+
+## [2026-07-26] evolve | Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &
+→ nối Radar — Giáo dục công nghệ & Mã nguồn lịch sử (chi tiết), Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết), Radar — Tài liệu, Giáo trình & Học tập Công nghệ
+
+## [2026-07-26] evolve | Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &
+→ nối Radar — Nền tảng và Công cụ Tự host (Self-hosted) (chi tiết), Radar — Nền tảng và Công cụ Tự host (Self-hosted), Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình
+
+## [2026-07-26] link | 38 link / 34 trang
+→ cascade T0/T1 · 30 gray

@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-07-25
+# Nightly Dreaming — 2026-07-26
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -48,13 +48,11 @@ Trang thiếu nguồn (coverage thấp) — 28:
     - thiếu field bắt buộc: status
     - thiếu field bắt buộc: confidence
 2/3 note lỗi schema.
-Lint wiki: 460 trang
+Lint wiki: 455 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
-  Orphan (không inbound link): 7
+  Orphan (không inbound link): 5
     - Codex Logging Bug (GitHub Issue 28224)
     - Deno Desktop
-    - Lịch sử Sự kiện- Chiến tranh Mỹ–Mexico (1846–1848)
-    - Nhân vật và Sự kiện Lịch sử trong Khảo sát LLM
     - Scoring and Regret Optimization Formulas
     - Templater Daily Note và Quy trình Trích xuất Dữ liệu
     - Tolkien Gateway
@@ -99,7 +97,7 @@ nên [[Matryoshka Representation Learning]]
     - OpenHermes (Dataset) → 
 https://huggingface.co/datasets/teknium/OpenHermes-2.5
   Sensitive note (bị loại khỏi retrieval/persona): 0
-  Entity/concept thiếu aliases/summary (nền auto-link đa ngữ): 373
+  Entity/concept thiếu aliases/summary (nền auto-link đa ngữ): 369
     - 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
     - 2WikiMultiHopQA (Benchmark)
     - 4-Signal Relevance Model và Phân tích Đồ thị Tri thức
@@ -125,17 +123,17 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
     - Multimodal AI
     - Tấn công mạng sử dụng AI
 ✓ Layer-1: reindex + đóng 0 lỗi.
-Error Book: 375 lỗi mở / 375 tổng (+375 mới) · 3 luật đang inject.
+Error Book: 371 lỗi mở / 371 tổng (+371 mới) · 3 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-07-25 · 375 lỗi mở / 375 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-07-26 · 371 lỗi mở / 371 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |
 |---|---:|---|
 | dangling_link | 1 | AutoGPT → 
 [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_ |
-| incomplete_page | 373 | thiếu aliases/summary |
+| incomplete_page | 369 | thiếu aliases/summary |
 | malformed_ref | 1 | OpenHermes (Dataset) → 
 https://huggingface.co/datasets/tekni |
 | unseen_overwrite | 0 | — |

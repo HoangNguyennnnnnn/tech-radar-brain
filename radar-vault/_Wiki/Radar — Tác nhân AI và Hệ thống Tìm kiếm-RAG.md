@@ -22,7 +22,7 @@ updated: '2026-07-23'
 
 ## Điểm chính
 
-- Hướng dẫn thiết lập máy Mac phụ để chạy Claude Code an toàn, giảm thiểu rủi ro bảo mật khi cấp quyền kiểm soát máy tính trực tiếp.
+- Hướng dẫn thiết lập máy Mac phụ để chạy [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Claude Code]] an toàn, giảm thiểu rủi ro bảo mật khi cấp quyền kiểm soát máy tính trực tiếp.
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)|SearchOS]]-V1 giới thiệu khung đa tác nhân quản lý tiến trình tìm kiếm thông tin miền mở thông qua chia sẻ trạng thái rõ ràng (SOCM).
 - [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|SmartRAG]] cho phép chạy hệ thống RAG đồ thị hoàn toàn trên thiết bị di động với mô hình LLM 1.7B đã lượng tử hóa.
 - Đề xuất các chỉ số định lượng mới: hiệu suất công cụ (tool efficiency) và [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] công cụ biên (marginal tool utility) để đánh giá trực tiếp LLM agent.

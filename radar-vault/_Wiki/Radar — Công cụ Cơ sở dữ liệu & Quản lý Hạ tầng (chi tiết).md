@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-25'
+updated: '2026-07-26'
 ---
 
 # Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng — Chi tiết
@@ -16,7 +16,7 @@ updated: '2026-07-25'
 
 ## Tổng hợp đầy đủ
 
-- **Công cụ dữ liệu**: `DBX` không yêu cầu Java JRE hay Python venv, chạy dưới dạng một tệp thực thi duy nhất trên macOS, Windows và Linux. Nó tích hợp AI hỗ trợ viết SQL trực tiếp trong trình soạn thảo và cho phép các AI coding agent (như Cursor, Claude Code) truy vấn cơ sở dữ liệu thông qua giao thức MCP. `SQLx` hỗ trợ PostgreSQL, MySQL, MariaDB và SQLite, sử dụng hoàn toàn mã an toàn (safe code) cho các driver Postgres và MySQL.
+- **Công cụ dữ liệu**: `DBX` không yêu cầu Java JRE hay Python venv, chạy dưới dạng một tệp thực thi duy nhất trên macOS, Windows và Linux. Nó tích hợp AI hỗ trợ viết SQL trực tiếp trong trình soạn thảo và cho phép các AI coding agent (như Cursor, Claude Code) truy vấn cơ sở dữ liệu thông qua giao thức [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]]. `SQLx` hỗ trợ PostgreSQL, MySQL, MariaDB và SQLite, sử dụng hoàn toàn mã an toàn (safe code) cho các driver Postgres và MySQL.
 - **Hạ tầng và Triển khai**: `Openship` cho phép triển khai dự án bằng cách tự động phát hiện stack công nghệ và đóng gói container mà không cần file cấu hình. Người dùng cá nhân có thể dùng ứng dụng desktop để điều khiển server qua SSH. `Kata Containers` hỗ trợ các kiến trúc x86_64, aarch64, ppc64le và s390x. `RustDesk Server` cung cấp các tệp thực thi `hbbs` (ID server) và `hbbr` (relay server) để thiết lập kết nối từ xa an toàn.
 
 ## Nguồn (6)
@@ -28,4 +28,5 @@ updated: '2026-07-25'
 - [[2026-07-23_radar_rustdeskrustdesk-server|rustdesk/rustdesk-server]] · [link](https://github.com/rustdesk/rustdesk-server)
 
 ## Liên quan
+- [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)]]

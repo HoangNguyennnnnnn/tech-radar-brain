@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-25
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-26'
 ---
 
 # Giáo dục công nghệ & Mã nguồn lịch sử — Chi tiết
@@ -20,3 +24,6 @@ source_count: 4
 - [[2026-07-25_radar_rohitg00ai-engineering-from-sc|rohitg00/ai-engineering-from-scratch]] · [link](https://github.com/rohitg00/ai-engineering-from-scratch)
 - [[2026-07-25_radar_chrislgarryApollo-11|chrislgarry/Apollo-11]] · [link](https://github.com/chrislgarry/Apollo-11)
 - [[2026-07-24_radar_rohitg00ai-engineering-from-sc|rohitg00/ai-engineering-from-scratch]] · [link](https://github.com/rohitg00/ai-engineering-from-scratch)
+
+## Liên quan
+- [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &]]

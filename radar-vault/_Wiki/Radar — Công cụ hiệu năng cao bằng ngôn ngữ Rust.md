@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-25'
+updated: '2026-07-26'
 ---
 
 # Công cụ hiệu năng cao bằng ngôn ngữ Rust
@@ -45,6 +45,7 @@ updated: '2026-07-25'
 - [[2026-07-24_radar_oxc-projectoxc|oxc-project/oxc]] · [link](https://github.com/oxc-project/oxc)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust]]
 - [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ (chi tiết)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]
 - [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ]]

@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-25'
+updated: '2026-07-26'
 ---
 
 # Nền tảng và Công cụ Tự host (Self-hosted)
@@ -27,7 +27,7 @@ updated: '2026-07-25'
 - Openship là nền tảng triển khai ứng dụng tự vận hành (self-hosted) tích hợp sẵn CI/CD, hỗ trợ quản lý qua ứng dụng desktop hoặc CLI.
 - ConvertX hỗ trợ chuyển đổi tệp tin trực tuyến tự vận hành với khả năng xử lý hơn 1000 định dạng khác nhau.
 - Instatic tích hợp trình soạn thảo trực quan, công cụ quản lý nội dung và xuất bản vào trong một máy chủ Bun duy nhất chạy SQLite/Postgres.
-- DBX là trình quản lý cơ sở dữ liệu siêu nhẹ (20 MB) hỗ trợ hơn 70 loại database, tích hợp sẵn AI và giao thức MCP.
+- [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|DBX]] là trình quản lý cơ sở dữ liệu siêu nhẹ (20 MB) hỗ trợ hơn 70 loại database, tích hợp sẵn AI và giao thức MCP.
 - Buzz xây dựng không gian làm việc cộng tác giữa người và AI dựa trên giao thức Nostr relay.
 
 ## Chi tiết
@@ -48,6 +48,7 @@ updated: '2026-07-25'
 - [[2026-07-24_radar_jellyfinjellyfin|jellyfin/jellyfin]] · [link](https://github.com/jellyfin/jellyfin)
 
 ## Liên quan
+- [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &]]
 - [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng (chi tiết)]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ (chi tiết)]]

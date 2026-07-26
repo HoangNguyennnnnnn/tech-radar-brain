@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-24'
+updated: '2026-07-26'
 ---
 
 # Giải pháp AI chuyên biệt và Ứng dụng — Chi tiết
@@ -20,7 +20,7 @@ AI đang ngày càng được ứng dụng vào các lĩnh vực chuyên biệt,
 
 Trong giáo dục, **OpenMAIC** (4) (Open Multi-Agent Interactive Classroom) cung cấp trải nghiệm học tập tương tác đa tác nhân chỉ với một cú nhấp chuột. Nền tảng này hỗ trợ xuất video MP4, lưu trữ runtime được hỗ trợ bởi Postgres, chỉnh sửa slide trực tiếp bằng AI, phân tích tài liệu đa định dạng và tích hợp các nhà cung cấp LLM mới như Azure OpenAI, SearXNG, ComfyUI cùng các mô hình như GPT-5.6. Nó cũng hỗ trợ học tập dựa trên dự án (PBL) và có SDK riêng.
 
-Đối với lĩnh vực SEO, **[[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo|OpenSEO]]** (6) là một giải pháp mã nguồn mở thay thế cho Semrush và Ahrefs. Nó được thiết kế như một công cụ SEO tất cả trong một cho người dùng và [[AI Agent]] của họ, có khả năng kết nối với các agent như Claude Code, OpenClaw hoặc Hermes thông qua máy chủ MCP ([[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Model Context Protocol]]). OpenSEO cung cấp các quy trình làm việc SEO chính như nghiên cứu từ khóa, theo dõi thứ hạng, phân tích đối thủ cạnh tranh, backlink và kiểm tra trang web, cho phép người dùng tự host hoặc sử dụng phiên bản được host.
+Đối với lĩnh vực SEO, **[[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo|OpenSEO]]** (6) là một giải pháp mã nguồn mở thay thế cho Semrush và Ahrefs. Nó được thiết kế như một công cụ SEO tất cả trong một cho người dùng và [[AI Agent]] của họ, có khả năng kết nối với các agent như [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Claude Code]], OpenClaw hoặc Hermes thông qua máy chủ [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]] ([[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Model Context Protocol]]). OpenSEO cung cấp các quy trình làm việc SEO chính như nghiên cứu từ khóa, theo dõi thứ hạng, phân tích đối thủ cạnh tranh, backlink và kiểm tra trang web, cho phép người dùng tự host hoặc sử dụng phiên bản được host.
 
 Trong quản lý dữ liệu, **dbx** (17) là một client cơ sở dữ liệu đa nền tảng, nhẹ (20 MB) hỗ trợ hơn 70 loại cơ sở dữ liệu (MySQL, PostgreSQL, SQLite, Redis, MongoDB, v.v.). Điểm nổi bật là trợ lý AI tích hợp, cho phép người dùng highlight bảng, mô tả yêu cầu và nhận lại truy vấn SQL mà không cần sao chép/dán giữa các công cụ. dbx tương thích với Claude, OpenAI hoặc các mô hình cục bộ qua [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|Ollama]] và hỗ trợ giao thức MCP, giúp các AI coding agent truy vấn cơ sở dữ liệu.
 
@@ -33,4 +33,5 @@ Trong tài chính định lượng, **VeighNa** (vnpy) (24) là một framework 
 - [[2026-07-24_radar_vnpyvnpy|vnpy/vnpy]] · [link](https://github.com/vnpy/vnpy)
 
 ## Liên quan
+- [[Radar — Thư viện và Mô hình AI chuyên biệt cho Tính toán Hiệu năng cao (Specialized AI]]
 - [[Radar — Công nghệ Độc đáo và Giáo dục]]

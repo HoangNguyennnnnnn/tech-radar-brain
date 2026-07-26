@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-25
+updated: '2026-07-26'
 ---
 
 # Nền tảng và Công cụ Tự host (Self-hosted) — Chi tiết
@@ -28,7 +28,7 @@ Nhu cầu kiểm soát dữ liệu, quyền riêng tư và hạ tầng đang th�
 
 **Jellyfin** (31) là một hệ thống truyền thông phần mềm miễn phí, mã nguồn mở, cho phép người dùng kiểm soát việc quản lý và stream nội dung đa phương tiện của họ. Đây là một giải pháp thay thế cho các hệ thống độc quyền như Emby và Plex, cung cấp khả năng hỗ trợ đa nền tảng đầy đủ nhờ được port sang nền tảng .NET. Jellyfin không có giấy phép hoặc tính năng cao cấp ẩn, hoàn toàn miễn phí và do cộng đồng phát triển.
 
-**dbx** (17), một client cơ sở dữ liệu đa nền tảng với AI tích hợp, hỗ trợ tùy chọn tự host thông qua Docker, cho phép truy cập nhóm và phiên bản web cho môi trường chỉ trình duyệt. DBX nổi bật với kích thước cực nhẹ (20 MB), không yêu cầu Java hay Python, chạy được trên Desktop, Docker và Web, cho phép các AI agent truy vấn cơ sở dữ liệu trực tiếp qua MCP.
+**dbx** (17), một client cơ sở dữ liệu đa nền tảng với AI tích hợp, hỗ trợ tùy chọn tự host thông qua Docker, cho phép truy cập nhóm và phiên bản web cho môi trường chỉ trình duyệt. DBX nổi bật với kích thước cực nhẹ (20 MB), không yêu cầu Java hay Python, chạy được trên Desktop, Docker và Web, cho phép các AI agent truy vấn cơ sở dữ liệu trực tiếp qua [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]].
 
 **Buzz** biến không gian làm việc thành một Nostr relay, nơi mọi tin nhắn, phản hồi hay sự kiện git đều là các sự kiện được ký số, giúp con người và AI agent cùng hoạt động trong một phòng làm việc chung.
 
@@ -46,3 +46,6 @@ Nhu cầu kiểm soát dữ liệu, quyền riêng tư và hạ tầng đang th�
 - [[2026-07-24_radar_C4illinConvertX|C4illin/ConvertX]] · [link](https://github.com/C4illin/ConvertX)
 - [[2026-07-24_radar_CoreBunchInstatic|CoreBunch/Instatic]] · [link](https://github.com/CoreBunch/Instatic)
 - [[2026-07-24_radar_jellyfinjellyfin|jellyfin/jellyfin]] · [link](https://github.com/jellyfin/jellyfin)
+
+## Liên quan
+- [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &]]

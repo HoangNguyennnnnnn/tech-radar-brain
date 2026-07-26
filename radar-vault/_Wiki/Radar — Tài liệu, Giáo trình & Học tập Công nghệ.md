@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-25'
+updated: '2026-07-26'
 ---
 
 # Tài liệu, Giáo trình & Học tập Công nghệ
@@ -23,7 +23,7 @@ updated: '2026-07-25'
 ## Điểm chính
 
 - Giáo trình "[[Radar — Giáo trình & Sách học về AI Agent|AI Engineering from Scratch]]" cung cấp lộ trình học tập toàn diện gồm 503 bài học giúp tự xây dựng các thuật toán AI từ toán học cơ bản.
-- Kho lưu trữ mã nguồn gốc của máy tính dẫn đường tàu [[Radar — Công nghệ Độc đáo và Giáo dục|Apollo 11]] (AGC) được số hóa và chia sẻ công khai trên GitHub.
+- Kho lưu trữ mã nguồn gốc của máy tính dẫn đường tàu [[Radar — Công nghệ Độc đáo và Giáo dục|Apollo 11]] ([[Radar — Giáo dục công nghệ & Mã nguồn lịch sử|AGC]]) được số hóa và chia sẻ công khai trên GitHub.
 - [[Radar — Giáo dục công nghệ & Mã nguồn lịch sử|DevOps Exercises]] tổng hợp hơn 2600 câu hỏi và bài tập thực hành chuẩn bị cho các buổi phỏng vấn DevOps và SRE.
 - HN Hall of Fame giúp người dùng duyệt qua hơn 3100 liên kết huyền thoại và các bài viết kinh điển nhất lịch sử Hacker News.
 - Expo tiếp tục là framework mã nguồn mở hàng đầu để phát triển ứng dụng native đa nền tảng (Android, iOS, Web) bằng React.
@@ -43,6 +43,7 @@ updated: '2026-07-25'
 - [[2026-07-23_radar_Show_HN_HN_Hall_of_Fame_browse|Show HN: HN Hall of Fame – browse 3,100 legendary Hacker News links]] · [link](https://www.orangecrumbs.com/hall/) · 📅 Wed, 22 Jul 2026 15:30:36 +0000
 
 ## Liên quan
+- [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &]]
 - [[Radar — Giáo dục công nghệ & Mã nguồn lịch sử]]
 - [[Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)]]

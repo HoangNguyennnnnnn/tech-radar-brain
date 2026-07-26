@@ -25,7 +25,7 @@ updated: '2026-07-25'
 
 - Oh-My-Pi (omp.sh) và Pi Agent Harness cung cấp bộ công cụ mã nguồn mở mạnh mẽ cho agent lập trình chạy trên terminal.
 - Jcode tối ưu hóa hiệu năng vượt trội, giảm mức tiêu thụ RAM xuống chỉ còn 27.8 MB cho một phiên hoạt động.
-- RTK hoạt động như một CLI proxy giúp nén đầu ra của terminal, tiết kiệm từ 60% đến 90% lượng token LLM tiêu thụ.
+- [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways|RTK]] hoạt động như một CLI proxy giúp nén đầu ra của terminal, tiết kiệm từ 60% đến 90% lượng token LLM tiêu thụ.
 - Orca đóng vai trò là môi trường phát triển tác vụ (ADE) hỗ trợ chạy song song nhiều agent trên các nhánh git (worktree) khác nhau.
 - Open Code Review của Alibaba và Git-AI hỗ trợ đánh giá mã nguồn tự động và theo dõi lịch sử dòng code do AI tạo ra trực tiếp trong Git.
 

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-24
+updated: '2026-07-26'
 ---
 
 # Tối ưu hóa và Hiệu suất LLM cục bộ — Chi tiết
@@ -31,3 +31,6 @@ Với sự phát triển của các mô hình ngôn ngữ lớn (LLM), nhu cầu
 - [[2026-07-24_radar_AlexsJonesllmfit|AlexsJones/llmfit]] · [link](https://github.com/AlexsJones/llmfit)
 - [[2026-07-24_radar_raullenchaiRapid-MLX|raullenchai/Rapid-MLX]] · [link](https://github.com/raullenchai/Rapid-MLX)
 - [[2026-07-24_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
+
+## Liên quan
+- [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]]

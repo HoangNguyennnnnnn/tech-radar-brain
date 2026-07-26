@@ -26,6 +26,8 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 ### Slide 1 — Trang bìa (1 phút)
 **Tiêu đề:** "Liên kết tri thức, tăng tốc tư duy — LLM-Wiki Second Brain"
 
+> **Nguồn ý tưởng:** Dựa trên khái niệm "LLM OS" và phân hệ trí nhớ do Andrej Karpathy đề xuất (Đầu năm 2024 trên X/Twitter) gọi là "LLM-Wiki Pattern".
+
 **【Kịch bản nói】**
 > Xin giới thiệu hệ thống "Second Brain" mà chúng tôi đã xây dựng trong đợt thực tập.
 > Đây là bản thực thi của mô hình LLM-Wiki do Andrej Karpathy đề xuất.
@@ -36,10 +38,12 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 ### Slide 2 — Đặt vấn đề: Giới hạn của RAG truyền thống (1.5 phút)
 **Tiêu đề:** "Đã lưu thông tin, nhưng lúc cần lại tìm không ra"
 
-**Vấn đề của RAG truyền thống:**
-1. **Tìm kiếm toàn bộ mỗi lần hỏi:** Cắt nát dữ liệu thành hàng nghìn mảnh (chunk) và phải lục tìm lại từ đầu mỗi khi có câu hỏi.
-2. **Độ chính xác giảm dần:** Dữ liệu càng tăng, các mảnh thông tin rác (nhiễu) càng dễ lọt vào top tìm kiếm, đẩy thông tin đúng ra ngoài.
-3. **Chi phí vận hành cao:** Tốn kém vì mỗi lần hỏi phải gửi toàn bộ các mảnh dữ liệu đó cho LLM đọc lại.
+**Vấn đề của RAG truyền thống (Hiển thị dạng bảng):**
+| Vấn đề | Cách RAG truyền thống hoạt động |
+|---|---|
+| **1. Tìm kiếm toàn bộ mỗi lần hỏi** | Cắt nát dữ liệu thành hàng nghìn mảnh (chunk) và phải lục tìm lại từ đầu mỗi khi có câu hỏi. |
+| **2. Độ chính xác giảm dần** | Dữ liệu càng tăng, các mảnh thông tin rác (nhiễu) càng dễ lọt vào top tìm kiếm, đẩy thông tin đúng ra ngoài. |
+| **3. Chi phí vận hành cao** | Tốn kém vì mỗi lần hỏi phải gửi toàn bộ các mảnh dữ liệu đó cho LLM đọc lại. |
 
 **【Kịch bản nói】**
 > Hiện tại, công nghệ RAG truyền thống đang bộc lộ nhiều giới hạn. 
@@ -55,10 +59,13 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 - AI đọc dữ liệu thô **chỉ một lần duy nhất** và biên soạn thành các trang Wiki có hệ thống.
 - Khi tìm kiếm, chỉ tìm trên kho Wiki đã được dọn sạch rác, đảm bảo độ chính xác tuyệt đối.
 
-**Đo lường thực tế trên Golden Set:**
-- **Dữ liệu so sánh:** Bộ 23 câu hỏi kiểm chứng (Golden Set) do con người chốt (Bài test cố định, không dùng LLM để đo lường).
-- **Đối tượng so sánh:** Naive RAG (Cắt nguyên văn thành các mảnh 500 chữ) vs Hệ thống LLM-Wiki (Tìm kiếm lai Hybrid).
-- **Kết quả (recall@8):** LLM-Wiki đạt **96%** vs Naive RAG đạt **35%**.
+**Đo lường thực tế trên Golden Set (Hiển thị dạng bảng):**
+
+| Hạng mục | Chi tiết |
+|---|---|
+| **Dữ liệu so sánh** | Bộ 23 câu hỏi kiểm chứng (Golden Set) do con người chốt (Bài test cố định, không dùng LLM để đo lường). |
+| **Đối tượng so sánh** | Naive RAG (Cắt nguyên văn thành các mảnh 500 chữ) vs Hệ thống LLM-Wiki (Tìm kiếm lai Hybrid). |
+| **Kết quả (recall@8)** | LLM-Wiki đạt **96%** vs Naive RAG đạt **35%**. |
 
 **【Kịch bản nói】**
 > Để giải quyết vấn đề đó, chúng tôi cho AI đóng vai trò như biên tập viên: đọc và tổng hợp kiến thức thành trang Wiki chỉ một lần duy nhất.
@@ -70,13 +77,14 @@ Trên mỗi slide sẽ có phần **【Kịch bản nói】** = Lời bạn sẽ
 ### Slide 4 — Kiến trúc (2 phút)
 **Tiêu đề:** "Cấu trúc 3 tầng: Raw → Wiki → Index"
 
-```
-┌─────────────┐     LLM (1 Lần)   ┌─────────────┐   Hybrid Search    ┌──────┐
-│ 00_Inbox/   │ ───────────────→ │  _Wiki/     │ ─────────────────→ │ Đ.Án │
-│ (Dữ liệu thô)│    ingest         │ (459 Trang) │   BM25 + cosine     │      │
-│  Bất biến   │                   │ Mạng [[link]]│   0 LLM             └──────┘
-└─────────────┘                   └─────────────┘
-   66 Bài gốc                        Khuếch đại 7.0× (459 trang)
+```mermaid
+graph LR
+    A["00_Inbox/<br/>(Dữ liệu thô)<br/>Bất biến・66 bài"] -- "LLM (1 Lần)<br/>ingest" --> B["_Wiki/<br/>(459 Trang)<br/>Mạng [[link]]"]
+    B -- "Hybrid Search<br/>BM25 + cosine<br/>(0 LLM)" --> C["Đ.Án"]
+    
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style B fill:#bbf,stroke:#333,stroke-width:2px
+    style C fill:#bfb,stroke:#333,stroke-width:2px
 ```
 
 **Điểm nhấn (Hiển thị trên màn hình):**

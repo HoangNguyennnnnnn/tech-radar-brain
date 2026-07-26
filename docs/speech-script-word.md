@@ -102,17 +102,17 @@ Những link bị hỏng sẽ được ghi vào "Sổ tay lỗi" để AI tự s
 **🇯🇵 Tiếng Nhật:**
 情報の更新も安全に行われます。「追記」と「上書き」を区別し、矛盾があれば警告を出します。
 夜間には AI が「夢」を見て、関連する知識を自動で繋ぎ合わせます。
-検索時は、人間が Wikipedia を読むように、リンクを辿って知識を深掘りします。
+検索時、特に複数のページからの情報統合（マルチホップ検索）が必要な複雑な質問に対して、AI は一度検索して終わるのではなく、自動で計画を立て、ページ間を「橋渡し」していきます。ページを読み、最適化アルゴリズム（Bandit Exploration）に基づいて [[リンク]] を辿り、各ページの後に「回答に十分な情報が集まったか？」を自己評価し、不足していれば探索を続けます。これはまさに、人間の研究者が Wikipedia を読み込むのと同じアプローチです。
 
 **🗣️ Romaji:**
 Jouhou no koushin mo anzen ni okonawaremasu. "Tsuiki" to "Uwagaki" o kubetsu shi, mujun ga areba keikoku o dashimasu.
 Yakan ni wa AI ga "yume" o mite, kanren suru chishiki o jidou de tsunagiawasemasu.
-Kensakuji wa, ningen ga Wikipedia o yomu you ni, rinku o tadotte chishiki o fukabori shimasu.
+Kensakuji, tokuni fukusuu no peeji kara no jouhou tougou (maruchihoppu kensaku) ga hitsuyou na fukuzatsu na shitsumon ni taishite, AI wa ichido kensaku shite owaru no de wa naku, jidou de keikaku o tate, peejikan o "hashiwashi" shite ikimasu. Peeji o yomi, saitekika arugorizumu (Bandit Exploration) ni motodzuite [[rinku]] o tadori, kaku peeji no ato ni "kaitou ni juubun na jouhou ga atsumatta ka?" o jikohyouka shi, fusoku shite ireba tansaku o tsudzukemasu. Kore wa masani, ningen no kenkyuusha ga Wikipedia o yomikomu no to onaji apuroochi desu.
 
 **🇻🇳 Tiếng Việt:**
 Việc cập nhật thông tin cũng được thực hiện cực kỳ an toàn. Hệ thống phân biệt rõ giữa "viết thêm" và "sửa sai", nếu có thông tin mâu thuẫn sẽ đưa ra cảnh báo.
 Vào ban đêm, AI sẽ "nằm mơ", tự động tìm và kết nối các kiến thức rời rạc lại với nhau.
-Khi tìm kiếm, AI sẽ đọc trang Wiki giống hệt cách chúng ta đọc Wikipedia, lần theo các link để có cái nhìn sâu sắc nhất.
+Khi tìm kiếm, đặc biệt với các câu hỏi phức tạp (Multi-hop), AI sẽ không chỉ đọc 1 trang. Nó tự động đi "bắc cầu" qua các trang thông qua các [[link]] theo thuật toán Bandit, liên tục tự hỏi xem "thông tin đã đủ chưa?" cho đến khi gom đủ căn cứ để trả lời, giống hệt cách một nhà nghiên cứu con người đang đọc Wikipedia.
 
 ---
 
@@ -138,17 +138,17 @@ Mọi thứ đều được chạy offline trên CPU nên không tốn chi phí.
 **🇯🇵 Tiếng Nhật:**
 従来のRAGは、質問があるたびに毎回約9,000トークンの生データをLLMに読ませるため、検索コストが爆発的に膨れ上がります。
 一方、LLM-Wikiでは、取り込み時に88万トークンをWikiに編纂するのに、初期投資として2.6〜13ドル程度かかります。
-しかしその代わり、以降の検索フローはローカルで0円で実行され、LLMは要約済みの1ページを読むだけです。結果として、質問ごとのトークン費用を90%以上削減でき、月額のサーバー維持費も完全にゼロになります。
+しかしその代わり、以降の検索フローは劇的に軽くなります。検索処理はローカルで0円で実行され、LLMは要約済みのWikiページを読むだけです（ページ数に応じて約500〜1500トークン）。結果として、質問ごとのトークン費用を90%以上削減でき、月額のサーバー維持費も完全にゼロになります。
 
 **🗣️ Romaji:**
 Juuraigata no RAG wa, shitsumon ga aru tabi ni maikai yaku 9,000 tookun no nama deeta o LLM ni yomaseru tame, kensaku kosuto ga bakuhatsuteki ni fukureagarimasu.
 Ippou, LLM-Wiki de wa, torikomiji ni 88-man tookun o Wiki ni hensan suru no ni, shoki toushi to shite 2.6 kara 13 doru teido kakarimasu.
-Shikashi sono kawari, ikou no kensaku furoo wa rookaru de 0-en de jikkou sare, LLM wa youyakuzumi no 1-peeji o yomu dake desu. Kekka to shite, shitsumon-goto no tookun hiyou o 90% ijou sakugen deki, getsugaku no saabaa ijihi mo kanzen ni zero ni narimasu.
+Shikashi sono kawari, ikou no kensaku furoo wa gekitekini karuku narimasu. Kensaku shori wa rookaru de 0-en de jikkou sare, LLM wa youyakuzumi no Wiki peeji o yomu dake desu (peejisuu ni oujite yaku 500〜1500 tookun). Kekka to shite, shitsumon-goto no tookun hiyou o 90% ijou sakugen deki, getsugaku no saabaa ijihi mo kanzen ni zero ni narimasu.
 
 **🇻🇳 Tiếng Việt:**
 RAG thông thường không tốn tiền LLM lúc nạp dữ liệu. Nhưng mỗi lần có người hỏi, hệ thống phải nhét khoảng 9.000 token thô vào LLM để đọc lại, khiến chi phí tra cứu nở ra chóng mặt.
 LLM-Wiki thì ngược lại. Hệ thống chấp nhận "đầu tư" một khoản tiền khá lớn lúc đầu. Thực tế bắt LLM biên dịch 880.000 token thô thành hệ thống Wiki tiêu tốn từ 2.6 đến 13 USD.
-Đổi lại, luồng tra câu hỏi về sau trở nên cực kỳ nhẹ. Bước tìm kiếm chạy bằng thuật toán nội bộ với giá 0 đồng, và LLM chỉ việc đọc lại 1 trang Wiki ngắn gọn (500 token). Qua đó, hệ thống tiết kiệm đến hơn 90% chi phí token mỗi lần hỏi, đồng thời không tốn 1 đồng nào duy trì máy chủ hàng tháng.
+Đổi lại, luồng tra câu hỏi về sau trở nên cực kỳ nhẹ. Bước tìm kiếm chạy bằng thuật toán nội bộ với giá 0 đồng, và LLM chỉ việc đọc lại các trang Wiki ngắn gọn đã được tinh lọc (tốn khoảng 500 - 1500 token tùy số lượng trang). Qua đó, hệ thống tiết kiệm đến hơn 90% chi phí token mỗi lần hỏi, đồng thời không tốn 1 đồng nào duy trì máy chủ hàng tháng.
 
 ---
 

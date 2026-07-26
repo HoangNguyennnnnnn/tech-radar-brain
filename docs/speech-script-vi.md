@@ -109,7 +109,7 @@ Những link bị hỏng sẽ được ghi vào "Sổ tay lỗi" để AI tự s
 **【Kịch bản nói】**
 Việc cập nhật thông tin cũng được thực hiện cực kỳ an toàn. Hệ thống phân biệt rõ giữa "viết thêm" và "sửa sai", nếu có thông tin mâu thuẫn sẽ đưa ra cảnh báo.
 Vào ban đêm, AI sẽ "nằm mơ", tự động tìm và kết nối các kiến thức rời rạc lại với nhau.
-Khi tìm kiếm, AI sẽ đọc trang Wiki giống hệt cách chúng ta đọc Wikipedia, lần theo các link để có cái nhìn sâu sắc nhất.
+Khi tìm kiếm, đặc biệt với các câu hỏi phức tạp (Multi-hop), AI sẽ không chỉ đọc 1 trang. Nó tự động đi "bắc cầu" qua các trang thông qua các `[[link]]` theo thuật toán Bandit, liên tục tự hỏi xem "thông tin đã đủ chưa?" cho đến khi gom đủ căn cứ để trả lời, giống hệt cách một nhà nghiên cứu con người đang đọc Wikipedia.
 
 ---
 
@@ -151,7 +151,7 @@ Mọi thứ đều được chạy offline trên CPU nên không tốn chi phí.
 **【Kịch bản nói】**
 RAG thông thường không tốn tiền LLM lúc nạp dữ liệu. Nhưng mỗi lần có người hỏi, hệ thống phải nhét khoảng 9.000 token thô vào LLM để đọc lại, khiến chi phí tra cứu nở ra chóng mặt nếu có nhiều lượt truy vấn.
 LLM-Wiki thì ngược lại. Hệ thống chấp nhận "đầu tư" một khoản tiền KHÁ LỚN lúc đầu. Thực tế đo lường trong vault, việc bắt LLM biên dịch 880.000 token thô thành hệ thống Wiki tiêu tốn từ 2.6 đến 13 USD. 
-Đổi lại, luồng tra câu hỏi về sau trở nên cực kỳ nhẹ. Bước tìm kiếm chạy bằng thuật toán nội bộ với giá 0 đồng, và LLM chỉ việc đọc lại 1 trang Wiki ngắn gọn (500 token). Qua đó, hệ thống tiết kiệm đến hơn 90% chi phí token mỗi lần hỏi, đồng thời không tốn 1 đồng nào duy trì máy chủ hàng tháng.
+Đổi lại, luồng tra câu hỏi về sau trở nên cực kỳ nhẹ. Bước tìm kiếm chạy bằng thuật toán nội bộ với giá 0 đồng, và LLM chỉ việc đọc lại các trang Wiki ngắn gọn đã được tinh lọc (tốn khoảng 500 - 1500 token tùy số lượng trang). Qua đó, hệ thống tiết kiệm đến hơn 90% chi phí token mỗi lần hỏi, đồng thời không tốn 1 đồng nào duy trì máy chủ hàng tháng.
 
 ---
 

@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-26'
+updated: '2026-07-27'
 ---
 
 # Công cụ Phát triển Phần mềm và Ngôn ngữ
@@ -27,7 +27,7 @@ updated: '2026-07-26'
 - **[[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust|Oxc]]** cung cấp bộ công cụ JavaScript/TypeScript hiệu suất cao được viết bằng Rust, bao gồm parser, transformer, minifier và linter.
 - **Verus** là công cụ xác minh code Rust, giúp chứng minh tính đúng đắn của code một cách tĩnh.
 - **[[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust|Quiche]]** của Cloudflare là một triển khai của giao thức QUIC và HTTP/3, cũng được viết bằng Rust.
-- **Harper** là một công cụ kiểm tra ngữ pháp ngoại tuyến, riêng tư và nhanh chóng, được xây dựng bằng Rust.
+- **[[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust|Harper]]** là một công cụ kiểm tra ngữ pháp ngoại tuyến, riêng tư và nhanh chóng, được xây dựng bằng Rust.
 - **LikeC4** là một ngôn ngữ mô hình hóa và công cụ để tạo sơ đồ kiến trúc phần mềm trực tiếp từ code.
 
 ## Chi tiết
@@ -44,6 +44,7 @@ updated: '2026-07-26'
 - [[2026-07-24_radar_likec4likec4|likec4/likec4]] · [link](https://github.com/likec4/likec4)
 
 ## Liên quan
+- [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust]]
 - [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust]]
 - [[Radar — Khung phát triển Web & Ứng dụng di động nguồn mở]]

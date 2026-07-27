@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-26'
+updated: '2026-07-27'
 ---
 
 # Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust
@@ -50,6 +50,7 @@ updated: '2026-07-26'
 - [[2026-07-25_radar_verus-langverus|verus-lang/verus]] · [link](https://github.com/verus-lang/verus)
 
 ## Liên quan
+- [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]
 - [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust]]
 - [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ]]

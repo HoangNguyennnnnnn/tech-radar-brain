@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-07-26
+# Nightly Dreaming — 2026-07-27
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -43,24 +43,28 @@ Trang thiếu nguồn (coverage thấp) — 28:
     - thiếu field bắt buộc: created
     - thiếu field bắt buộc: status
     - thiếu field bắt buộc: confidence
-✗ Notes/2026-07-24 Ghi chú.md
+✗ Daily/2026-07-26.md
     - thiếu field bắt buộc: created
     - thiếu field bắt buộc: status
     - thiếu field bắt buộc: confidence
-2/3 note lỗi schema.
-Lint wiki: 455 trang
+✗ Notes/2026-07-26 Ghi chú.md
+    - thiếu field bắt buộc: created
+    - thiếu field bắt buộc: status
+    - thiếu field bắt buộc: confidence
+3/4 note lỗi schema.
+Lint wiki: 459 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 5
     - Codex Logging Bug (GitHub Issue 28224)
     - Deno Desktop
+    - Lịch trình ngày 2026-07-26
     - Scoring and Regret Optimization Formulas
-    - Templater Daily Note và Quy trình Trích xuất Dữ liệu
     - Tolkien Gateway
   Broken link [[...]]: 1
     - AutoGPT → [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut]]
   Stale (updated cũ): 0
   Thiếu frontmatter type/updated: 0
-  Thiếu cross-ref (nhắc tên, chưa link): 94
+  Thiếu cross-ref (nhắc tên, chưa link): 139
     - 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc nhắc 'Wiki Compiler' →
 nên [[Wiki Compiler]]
     - AI Hermes (Nous Research) nhắc 'NVIDIA' → nên [[NVIDIA]]
@@ -73,6 +77,7 @@ nên [[Matryoshka Representation Learning]]
 [[Matryoshka Representation Learning]]
     - Adaptive Retrieval (MRL) nhắc 'Matryoshka Representation Learning' → nên 
 [[Matryoshka Representation Learning]]
+    - Antigravity nhắc 'Knowledge base' → nên [[Knowledge base]]
     - Architecture Search (LCLM) nhắc 'Encoder-decoder compressor' → nên 
 [[Encoder-decoder compressor]]
     - Attention Is All You Need nhắc 'MeanFlow' → nên [[MeanFlow]]
@@ -80,10 +85,9 @@ nên [[Matryoshka Representation Learning]]
 [[Matryoshka Representation Learning]]
     - Awesome LLM Knowledge Bases nhắc 'IDE & Viewers' → nên [[IDE & Viewers]]
     - Awesome LLM Knowledge Bases nhắc 'Synthetic Data' → nên [[Synthetic Data]]
+    - Bản đồ — Kiến trúc kỹ thuật nhắc 'Antigravity' → nên [[Antigravity]]
     - Bản đồ — Thuật toán & Kỹ thuật (toàn bộ) nhắc 'PageRank' → nên 
 [[PageRank]]
-    - Bản đồ — Thuật toán & Kỹ thuật (toàn bộ) nhắc 'Mem0' → nên [[Mem0]]
-    - Case 1 — ADD (khái niệm mới) nhắc 'GraphRAG' → nên [[GraphRAG]]
   Khái niệm nên có trang riêng: 0
   Write-back chưa review (LLM tự viết, status=draft): 7
     - Blockchain
@@ -97,7 +101,7 @@ nên [[Matryoshka Representation Learning]]
     - OpenHermes (Dataset) → 
 https://huggingface.co/datasets/teknium/OpenHermes-2.5
   Sensitive note (bị loại khỏi retrieval/persona): 0
-  Entity/concept thiếu aliases/summary (nền auto-link đa ngữ): 369
+  Entity/concept thiếu aliases/summary (nền auto-link đa ngữ): 373
     - 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
     - 2WikiMultiHopQA (Benchmark)
     - 4-Signal Relevance Model và Phân tích Đồ thị Tri thức
@@ -123,17 +127,17 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
     - Multimodal AI
     - Tấn công mạng sử dụng AI
 ✓ Layer-1: reindex + đóng 0 lỗi.
-Error Book: 371 lỗi mở / 371 tổng (+371 mới) · 3 luật đang inject.
+Error Book: 375 lỗi mở / 375 tổng (+375 mới) · 3 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-07-26 · 371 lỗi mở / 371 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-07-27 · 375 lỗi mở / 375 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |
 |---|---:|---|
 | dangling_link | 1 | AutoGPT → 
 [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_ |
-| incomplete_page | 369 | thiếu aliases/summary |
+| incomplete_page | 373 | thiếu aliases/summary |
 | malformed_ref | 1 | OpenHermes (Dataset) → 
 https://huggingface.co/datasets/tekni |
 | unseen_overwrite | 0 | — |

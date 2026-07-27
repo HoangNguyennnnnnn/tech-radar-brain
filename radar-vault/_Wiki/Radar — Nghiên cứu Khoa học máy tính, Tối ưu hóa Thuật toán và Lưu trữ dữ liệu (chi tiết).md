@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-07-09
+updated: '2026-07-27'
 ---
 
 # Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu — Chi tiết
@@ -46,3 +46,6 @@ updated: 2026-07-09
 - [[2026-07-09_radar_Progressive_Reasoning_with_Pri|Progressive Reasoning with Primitive Correction for Compositional Zero-Shot Learning]] · [link](https://arxiv.org/abs/2607.05911) · 📅 Wed, 08 Jul 2026 00:00:00 -0400
 - [[2026-07-09_radar_Multi-Agent_Deep_Reinforcement|Multi-Agent Deep Reinforcement Learning for Multi Objective Battery Management in Dairy Farms]] · [link](https://arxiv.org/abs/2607.06489) · 📅 Wed, 08 Jul 2026 00:00:00 -0400
 - [[2026-07-09_radar_Leveraging_Extragradient_for_E|Leveraging Extragradient for Effective Sharpness-Aware Minimization in Deep Learning]] · [link](https://arxiv.org/abs/2607.06151) · 📅 Wed, 08 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]

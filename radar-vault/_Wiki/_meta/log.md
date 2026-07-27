@@ -1798,3 +1798,27 @@ orphan=13 broken=0 stale=0
 ## [2026-07-26] query | 
 
 ## [2026-07-26] query | AI 最近 動向 トレンド AI技術
+
+## [2026-07-27] radar | 6 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-27] evolve | Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent
+→ nối Radar — Công cụ & Khung phát triển AI Agent cho Lập trình, Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &, Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình
+
+## [2026-07-27] evolve | Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)
+→ nối Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết), Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks & (chi tiết)
+
+## [2026-07-27] evolve | Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới
+→ nối Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết), Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến, Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu (chi tiết)
+
+## [2026-07-27] evolve | Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)
+→ nối Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust, Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết), Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ
+
+## [2026-07-27] evolve | Radar — Ứng dụng AI thực tế, An ninh mạng và Sáng tạo nội dung đa phương tiện
+→ nối Radar — Giải pháp AI chuyên biệt và Ứng dụng, Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông (chi tiết), Radar — AI trong Khoa học, Y tế và Đời sống
+
+## [2026-07-27] evolve | Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại
+→ nối Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng (chi tiết), Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng, Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &
+
+## [2026-07-27] link | 30 link / 22 trang
+→ cascade T0/T1 · 41 gray

@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-27'
+updated: '2026-07-28'
 ---
 
 # Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust
@@ -25,7 +25,7 @@ updated: '2026-07-27'
 ## Điểm chính
 
 - Ngôn ngữ Rust tiếp tục thống trị trong việc xây dựng các công cụ lập trình, framework ứng dụng và phần mềm hệ thống nhờ lợi thế tốc độ và an toàn bộ nhớ.
-- Oxc (bài 14) cung cấp bộ công cụ biên dịch JS/TS siêu nhanh bằng Rust, đóng vai trò cốt lõi trong tầm nhìn chuỗi công cụ thống nhất của VoidZero.
+- Oxc (bài 14) cung cấp bộ công cụ biên dịch JS/TS siêu nhanh bằng Rust, đóng vai trò cốt lõi trong tầm nhìn chuỗi công cụ thống nhất của [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|VoidZero]].
 - Tauri (bài 13) và Dioxus (bài 24) là các framework hàng đầu để xây dựng ứng dụng đa nền tảng (Desktop, Mobile, Web) với kích thước file cực nhỏ và hiệu năng cao.
 - Zed (bài 21) khẳng định vị thế là trình soạn thảo mã nguồn hiệu năng cao, hỗ trợ cộng tác nhiều người chơi (multiplayer) viết hoàn toàn bằng Rust.
 - Verus (bài 60) là công cụ kiểm chứng tĩnh giúp chứng minh tính chính xác tuyệt đối của mã nguồn Rust cấp thấp mà không cần runtime check.
@@ -50,6 +50,7 @@ updated: '2026-07-27'
 - [[2026-07-25_radar_verus-langverus|verus-lang/verus]] · [link](https://github.com/verus-lang/verus)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust]]
 - [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]
 - [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust]]

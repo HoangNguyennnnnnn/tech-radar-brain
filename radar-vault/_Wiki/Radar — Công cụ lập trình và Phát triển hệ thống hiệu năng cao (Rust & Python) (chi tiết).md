@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-27
+updated: '2026-07-28'
 ---
 
 # Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python) — Chi tiết
@@ -34,3 +34,6 @@ updated: 2026-07-27
 - [[2026-07-26_radar_tile-aitilelang|tile-ai/tilelang]] · [link](https://github.com/tile-ai/tilelang)
 - [[2026-07-26_radar_tokio-rstopcoat|tokio-rs/topcoat]] · [link](https://github.com/tokio-rs/topcoat)
 - [[2026-07-26_radar_oxc-projectoxc|oxc-project/oxc]] · [link](https://github.com/oxc-project/oxc)
+
+## Liên quan
+- [[Radar — Các công cụ phát triển và tự động hóa hệ thống truyền thống]]

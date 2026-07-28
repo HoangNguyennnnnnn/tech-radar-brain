@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-27'
+updated: '2026-07-28'
 ---
 
 # Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent
@@ -24,11 +24,11 @@ updated: '2026-07-27'
 
 ## Điểm chính
 
-- Sự bùng nổ của các AI Coding Agent ([[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Claude Code]], Codex, Cursor) thúc đẩy nhu cầu tối ưu hóa ngữ cảnh và chi phí token.
+- Sự bùng nổ của các AI Coding Agent ([[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Claude Code]], [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]], [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Cursor]]) thúc đẩy nhu cầu tối ưu hóa ngữ cảnh và chi phí token.
 - **Context Mode** và **RTK** giúp giảm dung lượng dữ liệu rác trong cửa sổ ngữ cảnh (Context Window) lần lượt là 98% và 60-90%.
 - **ECC** và **Superpowers** cung cấp các bộ kỹ năng (skills), bản năng (instincts) và quy trình phát triển phần mềm chuẩn hóa cho agent.
 - **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|Open Code Review]]** (từ Alibaba) và **Free Claude Code** tối ưu hóa chi phí và hiệu năng duyệt code/gọi API thông qua proxy và agent chuyên biệt.
-- Các giao diện như **T3 Code** và công cụ quản lý nhánh như **Worktrunk** hỗ trợ chạy song song nhiều agent hiệu quả.
+- Các giao diện như **T3 Code** và công cụ quản lý nhánh như **[[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|Worktrunk]]** hỗ trợ chạy song song nhiều agent hiệu quả.
 
 ## Chi tiết
 
@@ -50,6 +50,7 @@ updated: '2026-07-27'
 - [[2026-07-26_radar_earendil-workspi|earendil-works/pi]] · [link](https://github.com/earendil-works/pi)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]

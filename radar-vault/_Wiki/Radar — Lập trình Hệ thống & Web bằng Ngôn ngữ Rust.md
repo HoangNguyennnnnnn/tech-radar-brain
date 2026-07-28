@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-26'
+updated: '2026-07-28'
 ---
 
 # Lập trình Hệ thống & Web bằng Ngôn ngữ Rust
@@ -41,6 +41,7 @@ updated: '2026-07-26'
 - [[2026-07-23_radar_DioxusLabsdioxus|DioxusLabs/dioxus]] · [link](https://github.com/DioxusLabs/dioxus)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust]]
 - [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust]]
 - [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ]]

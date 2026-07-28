@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-27'
+updated: '2026-07-28'
 ---
 
 # Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &
@@ -23,7 +23,7 @@ updated: '2026-07-27'
 
 ## Điểm chính
 
-- Xuất hiện hàng loạt framework và giao diện quản lý dành riêng cho các AI coding agent như [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Claude Code]], Cursor, Codex.
+- Xuất hiện hàng loạt framework và giao diện quản lý dành riêng cho các AI coding agent như [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Claude Code]], Cursor, [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]].
 - AI-Driven Dev Framework (bài 1) tự động hóa toàn bộ chu trình phát triển phần mềm (SDLC) từ ý tưởng đến Pull Request.
 - Memanto (bài 32) cung cấp bộ nhớ dài hạn, cục bộ và miễn phí 100% giúp các AI Agent không bị mất ngữ cảnh giữa các phiên làm việc.
 - Orca (bài 58) cho phép chạy song song nhiều AI Agent trên các nhánh Git (worktree) khác nhau để so sánh kết quả.
@@ -44,6 +44,8 @@ updated: '2026-07-27'
 - [[2026-07-25_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
 
 ## Liên quan
+- [[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI]]
+- [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

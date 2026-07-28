@@ -1,0 +1,40 @@
+---
+aliases:
+- Speech to Speech
+- Meetily
+- Whisper
+- Parakeet
+- Ollama
+source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-07-28'
+---
+
+# Trợ lý giọng nói và Biên dịch cuộc họp cục bộ
+
+> 🔬 Nghiên cứu · 2 nguồn · 🗓 🆕 Mới 2026-07-28
+
+## Điểm chính
+
+- Hugging Face phát triển `speech-to-speech`, đường ống tác vụ giọng nói độ trễ thấp (VAD -> STT -> LLM -> TTS) tương thích với WebSocket API của OpenAI Realtime.
+- `Meetily` là trợ lý cuộc họp nguồn mở, bảo mật cao, chạy 100% cục bộ trên macOS và Windows sử dụng Parakeet/Whisper để dịch và Ollama để tóm tắt.
+- Cả hai dự án đều nhấn mạnh xu hướng xử lý giọng nói cục bộ (local-first) để đảm bảo chủ quyền dữ liệu và giảm thiểu độ trễ.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ (chi tiết)|Trợ lý giọng nói và Biên dịch cuộc họp cục bộ — chi tiết]]
+
+## Nguồn (2)
+- [[2026-07-28_radar_Zackriya-Solutionsmeetily|Zackriya-Solutions/meetily]] · [link](https://github.com/Zackriya-Solutions/meetily)
+- [[2026-07-28_radar_huggingfacespeech-to-speech|huggingface/speech-to-speech]] · [link](https://github.com/huggingface/speech-to-speech)
+
+## Liên quan
+- [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]]
+- [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ (chi tiết)]]
+- [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]

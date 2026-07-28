@@ -24,7 +24,7 @@ updated: '2026-07-25'
 
 - `RuView` biến tín hiệu sóng WiFi thông thường thành hệ thống giám sát không gian, phát hiện sự hiện diện và đo nhịp tim/nhịp thở xuyên tường mà không cần camera.
 - `Voicebox` là studio âm thanh AI chạy cục bộ, hỗ trợ nhân bản giọng nói (voice cloning) từ vài giây âm thanh mẫu và chuyển văn bản thành giọng nói (TTS) với 7 công cụ.
-- `OpenPencil` là công cụ thiết kế vector AI-native mã nguồn mở đầu tiên hỗ trợ các nhóm Agent hoạt động đồng thời (Concurrent Agent Teams).
+- `OpenPencil` là công cụ thiết kế vector AI-native mã nguồn mở đầu tiên hỗ trợ các nhóm Agent hoạt động đồng thời (Concurrent [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Agent Teams]]).
 - `OpenSEO` là giải pháp thay thế mã nguồn mở cho Semrush và Ahrefs, tích hợp máy chủ MCP và kỹ năng AI cho các agent như Claude Code.
 - `Cloudflare Temp Email` cung cấp dịch vụ tạo email tên miền tạm thời miễn phí, tích hợp Rust WASM để phân tích thư nhanh và hỗ trợ [[AI Agent]].
 

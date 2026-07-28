@@ -25,7 +25,7 @@ updated: 2026-07-27
 - **Ứng dụng Desktop và Tiện ích hệ thống**:
   - **Tauri (Bài 40)**: Khung phát triển ứng dụng sử dụng Rust cho backend và HTML/JS/CSS cho frontend, giúp tạo ra các file thực thi cực nhỏ và bảo mật.
   - **DBX (Bài 48)**: Trình quản lý DB chỉ 20 MB (không cần Java hay Python), hỗ trợ 70+ cơ sở dữ liệu (MySQL, Postgres, Redis, MongoDB...), tích hợp AI viết SQL trực tiếp và hỗ trợ giao thức [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]] cho các AI Agent truy vấn.
-  - **GitButler (Bài 17)**: Giao diện quản lý Git hiện đại hỗ trợ các nhánh xếp chồng (stacked branches) và làm việc song song, tối ưu cho quy trình làm việc của con người và AI Agent.
+  - **[[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|GitButler]] (Bài 17)**: Giao diện quản lý Git hiện đại hỗ trợ các nhánh xếp chồng (stacked branches) và làm việc song song, tối ưu cho quy trình làm việc của con người và AI Agent.
   - **OmniGet (Bài 41)**: Ứng dụng desktop tải và quản lý tài liệu/media từ hơn 1800 trang web (tích hợp yt-dlp, đọc PDF/EPUB, ghi chú mốc thời gian).
   - **World Monitor (Bài 56)**: Bảng điều khiển thông tin địa chính trị, tin tức toàn cầu thời gian thực sử dụng bản đồ 3D/WebGL, đóng gói bằng Tauri 2.
   - **Superfile (Bài 36)**: Trình quản lý tệp tin giao diện terminal (TUI) hiện đại và đẹp mắt.

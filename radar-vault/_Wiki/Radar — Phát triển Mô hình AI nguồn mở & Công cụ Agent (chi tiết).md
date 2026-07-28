@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-07-17
+updated: '2026-07-28'
 ---
 
 # Phát triển Mô hình AI nguồn mở & Công cụ Agent — Chi tiết
@@ -37,3 +37,6 @@ updated: 2026-07-17
 - [[2026-07-17_radar_Set-shifting_Behavioral_Test_f|Set-shifting Behavioral Test for Harnessed Agents]] · [link](https://arxiv.org/abs/2607.13396) · 📅 Thu, 16 Jul 2026 00:00:00 -0400
 - [[2026-07-17_radar_STOCKTAKE_Measuring_the_Gap_Be|STOCKTAKE: Measuring the Gap Between Perception and Action in LLM Agents with a Fair Oracle]] · [link](https://arxiv.org/abs/2607.13618) · 📅 Thu, 16 Jul 2026 00:00:00 -0400
 - [[2026-07-17_radar_AgentCompass_A_Unified_Evaluat|AgentCompass: A Unified Evaluation Infrastructure for Agent Capabilities]] · [link](https://arxiv.org/abs/2607.13705) · 📅 Thu, 16 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI]]

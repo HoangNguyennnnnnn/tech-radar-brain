@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-26
+updated: '2026-07-28'
 ---
 
 # Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser — Chi tiết
@@ -18,8 +18,8 @@ updated: 2026-07-26
 
 Để hoạt động hiệu quả, các AI Agent cần khả năng "nhìn" và tương tác với thế giới Internet. Nhóm công cụ này giải quyết bài toán [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web|thu thập dữ liệu web]] và tự động hóa trình duyệt một cách đáng tin cậy, vượt qua các hệ thống chống bot hiện đại.
 - **[[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Firecrawl]] (bài 4) & Crawl4AI (bài 28):** Cung cấp API mạnh mẽ để cào và tương tác với web ở quy mô lớn. Đầu ra được tối ưu hóa dưới dạng Markdown sạch giúp tiết kiệm token LLM. Các công cụ này xử lý tốt các trang nặng JavaScript, vượt qua cơ chế chặn bot, xoay vòng proxy và hỗ trợ trích xuất dữ liệu có cấu trúc.
-- **[[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Crawlee]] (bài 10):** Thư viện Node.js/Python giúp xây dựng các trình thu thập dữ liệu (crawler) hoạt động giống con người, tích hợp sẵn các công cụ như Playwright, Puppeteer và Cheerio.
-- **Browser Use (bài 34):** Cho phép AI Agent điều khiển trình duyệt như người thật (click, gõ, điền form) chỉ bằng cách mô tả tác vụ bằng ngôn ngữ tự nhiên.
+- **[[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Crawlee]] (bài 10):** Thư viện Node.js/Python giúp xây dựng các trình thu thập dữ liệu (crawler) hoạt động giống con người, tích hợp sẵn các công cụ như Playwright, [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|Puppeteer]] và Cheerio.
+- **[[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Browser Use]] (bài 34):** Cho phép AI Agent điều khiển trình duyệt như người thật (click, gõ, điền form) chỉ bằng cách mô tả tác vụ bằng ngôn ngữ tự nhiên.
 - **Agent Reach (bài 35):** Giải pháp CLI miễn phí giúp Agent vượt qua các rào cản API trả phí hoặc chặn IP của các nền tảng mạng xã hội lớn (Twitter, Reddit, YouTube, Bilibili, XiaoHongShu) để thu thập thông tin và tóm tắt nội dung.
 - **Ego-lite (bài 50):** Trình duyệt chuyên biệt cho phép người dùng và AI Agent hoạt động song song. Agent có thể thực hiện các tác vụ tự động hóa trong không gian riêng (Spaces) nhưng vẫn thừa hưởng trạng thái đăng nhập thực tế của người dùng mà không gây gián đoạn trải nghiệm duyệt web thông thường.
 
@@ -32,3 +32,6 @@ updated: 2026-07-26
 - [[2026-07-26_radar_browser-usebrowser-use|browser-use/browser-use]] · [link](https://github.com/browser-use/browser-use)
 - [[2026-07-26_radar_PanniantongAgent-Reach|Panniantong/Agent-Reach]] · [link](https://github.com/Panniantong/Agent-Reach)
 - [[2026-07-26_radar_citrolabsego-lite|citrolabs/ego-lite]] · [link](https://github.com/citrolabs/ego-lite)
+
+## Liên quan
+- [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện]]

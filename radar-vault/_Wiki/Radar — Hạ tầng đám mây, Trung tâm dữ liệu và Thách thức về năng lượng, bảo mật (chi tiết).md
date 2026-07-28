@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-07-05
+updated: '2026-07-28'
 ---
 
 # Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-07-05
 - [[2026-07-05_radar_Startup_targets_datacenters_wi|Startup targets datacenters with 3D-printed nuclear reactor module]] · [link](https://www.theregister.com/systems/2026/07/03/startup-targets-datacenters-with-3d-printed-nuclear-reactor-module/5266480) · 📅 Fri, 03 Jul 2026 15:36:00 +0200
 - [[2026-07-05_radar_EU_appears_to_find_datacenter_|EU appears to find datacenter emissions easier to offset than lobbyists]] · [link](https://www.theregister.com/on-prem/2026/07/03/eu-appears-to-find-datacenter-emissions-easier-to-offset-than-lobbyists/5265814) · 📅 Fri, 03 Jul 2026 11:15:00 +0200
 - [[2026-07-05_radar_Databricks_unifies_OLTP_and_OL|Databricks unifies OLTP and OLAP, depending on what counts as a copy]] · [link](https://www.theregister.com/databases/2026/07/03/databricks-unifies-oltp-and-olap-depending-on-what-counts-as-a-copy/5265733) · 📅 Fri, 03 Jul 2026 10:30:00 +0200
+
+## Liên quan
+- [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa]]

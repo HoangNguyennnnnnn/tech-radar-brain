@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-26'
+updated: '2026-07-28'
 ---
 
 # Nền tảng và Công cụ Tự host (Self-hosted) — Chi tiết
@@ -48,4 +48,5 @@ Nhu cầu kiểm soát dữ liệu, quyền riêng tư và hạ tầng đang th�
 - [[2026-07-24_radar_jellyfinjellyfin|jellyfin/jellyfin]] · [link](https://github.com/jellyfin/jellyfin)
 
 ## Liên quan
+- [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &]]

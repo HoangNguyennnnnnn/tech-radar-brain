@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-25'
+updated: '2026-07-28'
 ---
 
 # Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất — Chi tiết
@@ -33,6 +33,7 @@ updated: '2026-07-25'
 - [[2026-06-26_radar_Collabora_releases_CODE_2604_a|Collabora releases CODE 26.04 as rivalry between FOSS cloudy office suites heats up]] · [link](https://www.theregister.com/applications/2026/06/25/collabora-releases-code-2604-as-rivalry-between-foss-cloudy-office-suites-heats-up/5261468) · 📅 Thu, 25 Jun 2026 13:47:00 +0200
 
 ## Liên quan
+- [[Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ]]
 - [[Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]

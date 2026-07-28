@@ -9,7 +9,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-23'
+updated: '2026-07-28'
 ---
 
 # Kỷ nguyên Tác nhân AI (Agentic AI): Từ phần cứng chuyên dụng đến tối ưu hóa hệ t
@@ -38,6 +38,7 @@ updated: '2026-07-23'
 - [[2026-07-16_radar_Rethinking_the_Evaluation_of_H|Rethinking the Evaluation of Harness Evolution for Agents]] · [link](https://arxiv.org/abs/2607.12227) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI]]
 - [[Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ]]

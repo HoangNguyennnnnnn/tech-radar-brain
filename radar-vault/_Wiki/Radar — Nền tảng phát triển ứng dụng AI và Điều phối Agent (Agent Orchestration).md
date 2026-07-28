@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-27'
+updated: '2026-07-28'
 ---
 
 # Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)
@@ -23,7 +23,7 @@ updated: '2026-07-27'
 
 ## Điểm chính
 
-- **Genkit** (phát triển bởi Google/Firebase) cung cấp SDK đa ngôn ngữ (JS/TS, Go, Python) để xây dựng ứng dụng AI full-stack.
+- **[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Genkit]]** (phát triển bởi Google/Firebase) cung cấp SDK đa ngôn ngữ (JS/TS, Go, Python) để xây dựng ứng dụng AI full-stack.
 - **Dify** và **n8n** là các nền tảng mã nguồn mở hàng đầu giúp xây dựng quy trình Agentic và RAG thông qua giao diện kéo thả trực quan.
 - **Goose** (thuộc Linux Foundation) và **OpenWorker** (phát triển từ aisuite của Andrew Ng) là các trợ lý AI chạy trực tiếp trên máy tính cá nhân.
 - **OpenHuman** hướng tới xây dựng một "siêu trí tuệ cá nhân" với bộ nhớ dài hạn cục bộ và khả năng điều phối các nhóm agent.
@@ -43,6 +43,7 @@ updated: '2026-07-27'
 - [[2026-07-26_radar_langgeniusdify|langgenius/dify]] · [link](https://github.com/langgenius/dify)
 
 ## Liên quan
+- [[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình]]
 - [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks & (chi tiết)]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

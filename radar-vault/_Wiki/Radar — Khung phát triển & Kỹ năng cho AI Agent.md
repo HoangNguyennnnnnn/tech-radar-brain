@@ -27,7 +27,7 @@ updated: '2026-07-25'
 - SkillOpt của Microsoft giới thiệu phương pháp tối ưu hóa kỹ năng ngôn ngữ tự nhiên cho agent mà không cần thay đổi trọng số mô hình.
 - Ego-lite thiết kế trình duyệt song song chuyên dụng cho phép người dùng và AI agent chia sẻ phiên đăng nhập và tab làm việc.
 - Thư viện kỹ năng chuyên biệt như Text-to-CAD (thiết kế phần cứng, robot) và OpenSEO (tối ưu hóa tìm kiếm) mở rộng khả năng thực thi của agent qua giao thức MCP.
-- OpenMAIC nâng cấp trải nghiệm lớp học tương tác đa tác nhân (Multi-Agent Classroom) với khả năng chỉnh sửa slide bằng AI và xuất video MP4.
+- OpenMAIC nâng cấp trải nghiệm lớp học tương tác đa tác nhân ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Multi-Agent]] Classroom) với khả năng chỉnh sửa slide bằng AI và xuất video MP4.
 
 ## Chi tiết
 

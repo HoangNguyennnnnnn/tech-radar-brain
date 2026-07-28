@@ -4499,3 +4499,8 @@ query-driven: pin 2 fact → Kiến trúc và Lịch sử Tiến hóa Transforme
 
 ## [2026-07-27] lint | 459 trang
 orphan=5 broken=1 stale=0
+
+## [2026-07-28] dream | 15 weak-tie · 0 nguồn quên · 28 thiếu nguồn
+
+## [2026-07-28] lint | 459 trang
+orphan=5 broken=1 stale=0

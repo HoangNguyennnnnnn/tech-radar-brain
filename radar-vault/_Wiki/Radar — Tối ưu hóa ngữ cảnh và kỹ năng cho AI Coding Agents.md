@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-07-29'
 ---
 
 # Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents
@@ -44,6 +44,7 @@ updated: '2026-07-28'
 - [[2026-07-27_radar_affaan-mECC|affaan-m/ECC]] · [link](https://github.com/affaan-m/ECC)
 
 ## Liên quan
+- [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]

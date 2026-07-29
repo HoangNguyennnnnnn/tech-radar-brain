@@ -26,7 +26,7 @@ updated: '2026-07-28'
 
 - Ngôn ngữ Rust tiếp tục thống trị trong việc xây dựng các công cụ lập trình, framework ứng dụng và phần mềm hệ thống nhờ lợi thế tốc độ và an toàn bộ nhớ.
 - Oxc (bài 14) cung cấp bộ công cụ biên dịch JS/TS siêu nhanh bằng Rust, đóng vai trò cốt lõi trong tầm nhìn chuỗi công cụ thống nhất của [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|VoidZero]].
-- Tauri (bài 13) và Dioxus (bài 24) là các framework hàng đầu để xây dựng ứng dụng đa nền tảng (Desktop, Mobile, Web) với kích thước file cực nhỏ và hiệu năng cao.
+- [[Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại|Tauri]] (bài 13) và Dioxus (bài 24) là các framework hàng đầu để xây dựng ứng dụng đa nền tảng (Desktop, Mobile, Web) với kích thước file cực nhỏ và hiệu năng cao.
 - Zed (bài 21) khẳng định vị thế là trình soạn thảo mã nguồn hiệu năng cao, hỗ trợ cộng tác nhiều người chơi (multiplayer) viết hoàn toàn bằng Rust.
 - Verus (bài 60) là công cụ kiểm chứng tĩnh giúp chứng minh tính chính xác tuyệt đối của mã nguồn Rust cấp thấp mà không cần runtime check.
 

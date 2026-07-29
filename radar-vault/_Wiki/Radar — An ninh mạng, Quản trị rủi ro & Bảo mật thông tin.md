@@ -22,7 +22,7 @@ updated: '2026-07-11'
 - Báo cáo của Cobalt chỉ ra sự thất vọng của các nhóm bảo mật với công cụ kiểm thử xâm nhập tự động (automated pentesting), với 78% gặp lỗi bỏ sót nghiêm trọng (false negatives).
 - CEO của Huntress thừa nhận một chuyên gia săn đe dọa của hãng đã dùng "phán đoán kém" khi tiết lộ thông tin cuộc điều tra của cảnh sát cho tội phạm [[Ransomware]] Devman.
 - Microsoft Teams tích hợp tính năng "bảo vệ" (bouncer) yêu cầu con người phê duyệt thủ công trước khi cho phép các bot tự động tham gia cuộc họp.
-- CEO Cockroach Labs nhận định sự bùng nổ của [[AI Agent]] sẽ dẫn đến tình trạng phình to cơ sở dữ liệu, buộc việc quản trị database phải tự động hóa hoàn toàn.
+- CEO Cockroach Labs nhận định sự bùng nổ của [[AI Agent]] sẽ dẫn đến tình trạng phình to cơ sở dữ liệu, buộc việc quản trị [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp|database]] phải tự động hóa hoàn toàn.
 
 ## Chi tiết
 

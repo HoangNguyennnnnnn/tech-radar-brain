@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-27
+updated: '2026-07-29'
 ---
 
 # Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại — Chi tiết
@@ -56,3 +56,6 @@ updated: 2026-07-27
 - [[2026-07-26_radar_theopencollmgateway|theopenco/llmgateway]] · [link](https://github.com/theopenco/llmgateway)
 - [[2026-07-26_radar_t8y2dbx|t8y2/dbx]] · [link](https://github.com/t8y2/dbx)
 - [[2026-07-26_radar_skypilot-orgskypilot|skypilot-org/skypilot]] · [link](https://github.com/skypilot-org/skypilot)
+
+## Liên quan
+- [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]]

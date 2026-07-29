@@ -9,7 +9,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-20'
+updated: '2026-07-29'
 ---
 
 # Ứng dụng AI trong Doanh nghiệp và Đời sống
@@ -39,6 +39,7 @@ updated: '2026-07-20'
 - [[2026-06-27_radar_ZTE_AIR_Core_unleashes_a_new_e|ZTE AIR Core unleashes a new era of agent services beyond connectivity]] · [link](https://www.theregister.com/networks/2026/06/26/zte-air-core-unleashes-a-new-era-of-agent-services-beyond-connectivity/5262945) · 📅 Fri, 26 Jun 2026 12:51:44 +0200
 
 ## Liên quan
+- [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]]
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ]]
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]

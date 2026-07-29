@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-27'
+updated: '2026-07-29'
 ---
 
 # Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại
@@ -50,6 +50,7 @@ updated: '2026-07-27'
 - [[2026-07-26_radar_skypilot-orgskypilot|skypilot-org/skypilot]] · [link](https://github.com/skypilot-org/skypilot)
 
 ## Liên quan
+- [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]]
 - [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &]]
 - [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng]]
 - [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng (chi tiết)]]

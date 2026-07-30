@@ -25,7 +25,7 @@ updated: 2026-07-14
     - *AgentAbstain (Bài 48)*: Khung đánh giá đầu tiên về khả năng tự nhận biết khi nào "không nên hành động" của các tác nhân LLM dưới các điều kiện mơ hồ hoặc lỗi công cụ. Gemini 3.1 Pro đạt điểm cao nhất nhưng cũng chỉ đạt 59.5% độ chính xác.
     - *CloakDiff (Bài 49)*: Khung bảo vệ quyền riêng tư có thể đảo ngược, chống lại các cuộc tấn công truy vấn dựa trên văn bản của các Mô hình Ngôn ngữ - Thị giác (VLM) bằng cách nhúng ảnh gốc không hao hụt qua mạng khả nghịch.
     - *WiCAT (Bài 51)*: Mô hình đa chủ thể đầu tiên cho hình ảnh canxi diện rộng của não bộ, hỗ trợ giải mã hành vi zero-shot trên các chủ thể chưa từng thấy trước đó.
-    - *ABot-AgentOS (Bài 53)*: Hệ điều hành dành cho robot cung cấp lớp tác nhân suy luận, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]], bộ nhớ đa phương thức trọn đời (Universal Multi-modal Graph Memory) và cơ chế tự tiến hóa dựa trên lỗi.
+    - *ABot-AgentOS (Bài 53)*: Hệ điều hành dành cho robot cung cấp lớp tác nhân suy luận, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]], bộ nhớ đa phương thức trọn đời (Universal Multi-modal Graph [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]]) và cơ chế tự tiến hóa dựa trên lỗi.
     - *PhenoEmbed (Bài 54)*: Mô hình nhúng tự giám sát phân tích động lực học theo mùa của tán cây rừng từ chuỗi thời gian ảnh đa phổ UAV.
     - *SMETA-ZSL (Bài 56)*: Khung phân loại mối đe dọa an ninh mạng zero-shot giúp chuyển đổi các báo cáo CTI phi cấu trúc thành các nguyên mẫu ngữ nghĩa.
     - *EMBRACE (Bài 57)*: Khung học sâu đa nhiệm hỗ trợ đánh giá chất lượng phôi giai đoạn phân cắt trong thụ tinh nhân tạo (IVF).

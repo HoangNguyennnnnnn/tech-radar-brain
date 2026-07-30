@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-07-30
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.25270
+published: "Wed, 29 Jul 2026 00:00:00 -0400"
+---
+
+# Where Steering Signals Come From: Activation Source Selection in Activation Steering
+
+> Nguồn: https://arxiv.org/abs/2607.25270 · 📅 Wed, 29 Jul 2026 00:00:00 -0400
+
+arXiv:2607.25270v1 Announce Type: new 
+Abstract: Activation steering controls language models by adding vectors or features to hidden states at inference time, but the upstream source of these steering signals is often treated as a secondary detail. We study this source choice as activation source selection: the combination of source context and activation readout policy used to collect the hidden states from which a steering signal is built. Holding the downstream intervention fixed, we show across three instruction-tuned models and four steering task families that changing only the source activations substantially changes steering success. We further find that effective steering is not explained simply by whether the desired behavior appears in the source text. Instead, strong signals come from execution-boundary states, where the model is about to produce or continue the target behavior. This pre-/post-realization distinction explains why answer-based sources sometimes work: their useful component aligns with execution-boundary directions rather than target appearance alone. Building on this view, we introduce tail subtraction, which removes shared prompt and continuation semantics from boundary states and yields cleaner, more stable steering signals. Overall, our results suggest that steering depends on representations of what the model is about to do, not merely on what has already appeared.

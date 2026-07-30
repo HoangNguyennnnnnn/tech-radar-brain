@@ -1885,3 +1885,24 @@ orphan=13 broken=0 stale=0
 
 ## [2026-07-29] link | 33 link / 29 trang
 → cascade T0/T1 · 54 gray
+
+## [2026-07-30] radar | 5 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-30] evolve | Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ
+→ nối Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ, Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ
+
+## [2026-07-30] evolve | Radar — Hạ tầng kỹ thuật & Hiệu năng AI
+→ nối Radar — Tối ưu hóa Hiệu năng LLM & Tokenization (chi tiết), Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — Tối ưu hóa Hiệu năng LLM & Tokenization
+
+## [2026-07-30] evolve | Radar — Công cụ phát triển & Quản lý hệ thống
+→ nối Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python) (chi tiết), Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native) (chi tiết), Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)
+
+## [2026-07-30] evolve | Radar — Bảo mật, Mạng & Công cụ tiện ích
+→ nối Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa, Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa (chi tiết), Radar — Công cụ tiện ích nguồn mở & An ninh mạng
+
+## [2026-07-30] evolve | Radar — Giáo dục & Tài nguyên
+→ nối Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết), Radar — Giáo dục công nghệ & Mã nguồn lịch sử (chi tiết), Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &
+
+## [2026-07-30] link | 11 link / 9 trang
+→ cascade T0/T1 · 58 gray

@@ -16,7 +16,7 @@ updated: 2026-07-29
 
 ## Tổng hợp đầy đủ
 
-Các dự án như **AIRI** hay **OpenClaw** hướng tới việc tạo ra các "bản sao" AI hoặc trợ lý ảo có khả năng học hỏi và đồng hành cùng người dùng. **[[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM|FreeLLMAPI]]** giải quyết bài toán chi phí bằng cách gom các gói miễn phí từ nhiều nhà cung cấp vào một endpoint duy nhất. Các công cụ như **Defuddle** hay **Modly** cho thấy sự ứng dụng AI vào các tác vụ cụ thể: làm sạch nội dung web và tạo mô hình 3D từ ảnh, tất cả đều ưu tiên chạy cục bộ trên GPU người dùng.
+Các dự án như **AIRI** hay **OpenClaw** hướng tới việc tạo ra các "bản sao" AI hoặc trợ lý ảo có khả năng học hỏi và đồng hành cùng người dùng. **[[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM|FreeLLMAPI]]** giải quyết [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp|bài toán chi phí]] bằng cách gom các gói miễn phí từ nhiều nhà cung cấp vào một endpoint duy nhất. Các công cụ như **Defuddle** hay **Modly** cho thấy sự ứng dụng AI vào các tác vụ cụ thể: làm sạch nội dung web và tạo mô hình 3D từ ảnh, tất cả đều ưu tiên chạy cục bộ trên GPU người dùng.
 
 ## Nguồn (9)
 - [[2026-07-29_radar_lightningpixelmodly|lightningpixel/modly]] · [link](https://github.com/lightningpixel/modly)

@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-29'
+updated: '2026-07-30'
 ---
 
 # AI Agent & Hệ sinh thái công cụ hỗ trợ
@@ -24,7 +24,7 @@ updated: '2026-07-29'
 
 - Sự bùng nổ của các "harness" (khung điều phối) giúp AI Agent làm việc nhóm, tự học và phối hợp đa tác vụ.
 - Xu hướng sử dụng chuẩn [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]] (Model Context Protocol) để kết nối AI với dữ liệu thực tế và công cụ bên ngoài.
-- Các công cụ chuyên biệt giúp tối ưu hóa chi phí token (như jCodeMunch) và quản trị an toàn (Agent Governance Toolkit).
+- Các công cụ chuyên biệt giúp tối ưu hóa chi phí token (như jCodeMunch) và quản trị an toàn ([[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI|Agent Governance]] Toolkit).
 - Xuất hiện các bộ khung tri thức chuyên sâu (như [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|AI Berkshire]] cho đầu tư, book-to-skill cho tài liệu).
 
 ## Chi tiết
@@ -48,6 +48,7 @@ updated: '2026-07-29'
 - [[2026-07-28_radar_microsoftagent-governance-tool|microsoft/agent-governance-toolkit]] · [link](https://github.com/microsoft/agent-governance-toolkit)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

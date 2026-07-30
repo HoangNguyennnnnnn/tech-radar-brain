@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-25'
+updated: '2026-07-30'
 ---
 
 # Hệ sinh thái Agent lập trình & Công cụ hỗ trợ
@@ -47,6 +47,7 @@ updated: '2026-07-25'
 - [[2026-07-24_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-26'
+updated: '2026-07-30'
 ---
 
 # Tài liệu, Giáo trình & Học tập Công nghệ — Chi tiết
@@ -34,6 +34,7 @@ updated: '2026-07-26'
 - [[2026-07-23_radar_Show_HN_HN_Hall_of_Fame_browse|Show HN: HN Hall of Fame – browse 3,100 legendary Hacker News links]] · [link](https://www.orangecrumbs.com/hall/) · 📅 Wed, 22 Jul 2026 15:30:36 +0000
 
 ## Liên quan
+- [[Radar — Giáo dục & Tài nguyên]]
 - [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &]]
 - [[Radar — Giáo dục công nghệ & Mã nguồn lịch sử]]
 - [[Radar — Giáo trình & Sách học về AI Agent]]

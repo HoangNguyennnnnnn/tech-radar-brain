@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-28
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-07-30'
 ---
 
 # Mạng phi tập trung, Bảo mật và Vượt tường lửa — Chi tiết
@@ -25,3 +29,6 @@ Các giải pháp mạng thế hệ mới tập trung vào khả năng kết n�
 - [[2026-07-28_radar_amnezia-vpnamnezia-client|amnezia-vpn/amnezia-client]] · [link](https://github.com/amnezia-vpn/amnezia-client)
 - [[2026-07-28_radar_permissionlesstechbitchat-andr|permissionlesstech/bitchat-android]] · [link](https://github.com/permissionlesstech/bitchat-android)
 - [[2026-07-27_radar_permissionlesstechbitchat|permissionlesstech/bitchat]] · [link](https://github.com/permissionlesstech/bitchat)
+
+## Liên quan
+- [[Radar — Bảo mật, Mạng & Công cụ tiện ích]]

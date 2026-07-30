@@ -23,7 +23,7 @@ updated: '2026-07-29'
 ## Điểm chính
 
 - Rust đang trở thành ngôn ngữ tiêu chuẩn cho các công cụ hạ tầng nhờ hiệu năng cao và tính an toàn bộ nhớ.
-- Các dự án thay thế công cụ cũ bằng Rust: [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|SWC]] (thay Babel), Rolldown (thay Rollup), Rūsternetes (Kubernetes viết lại bằng Rust).
+- Các dự án thay thế công cụ cũ bằng Rust: [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|SWC]] (thay Babel), Rolldown (thay Rollup), Rūsternetes ([[Radar — Công cụ phát triển & Quản lý hệ thống|Kubernetes]] viết lại bằng Rust).
 - Xu hướng "local-first" và "native" trong các ứng dụng desktop (OpenLogi, Iroh).
 
 ## Chi tiết

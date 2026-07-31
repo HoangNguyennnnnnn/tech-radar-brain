@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-07-31
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.26369
+published: "Thu, 30 Jul 2026 00:00:00 -0400"
+---
+
+# ClockRoPE: Random Fourier Rotations for Temporal Routine Modeling
+
+> Nguồn: https://arxiv.org/abs/2607.26369 · 📅 Thu, 30 Jul 2026 00:00:00 -0400
+
+arXiv:2607.26369v1 Announce Type: new 
+Abstract: Rotary Position Embedding (RoPE) has been widely adopted in transformer-based large language models. However, its log-linear frequency schedule, originally designed to produce long-term attention decay, limits its adoption in domains with more complex distance-correlation patterns, such as temporal periodicity in sequential recommendation. We investigate the expressiveness of general query/key rotations and find that any normalized continuous positive-definite attention modulation function can be approximated by random rotations induced by its own Fourier transform, which we term Random Fourier Rotations. Building on this theory, we propose ClockRoPE for routine modeling in sequential recommendation, where rotation frequencies are derived from periodic attention modulation functions. In online A/B tests, ClockRoPE demonstrates consistent improvements in valued engagement metrics, and has been successfully deployed in production-scale generative retrieval system at a major video-sharing platform.

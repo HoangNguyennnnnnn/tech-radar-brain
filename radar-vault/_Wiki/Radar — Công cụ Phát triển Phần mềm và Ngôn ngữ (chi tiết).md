@@ -18,7 +18,7 @@ updated: '2026-07-25'
 
 [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm|Hệ sinh thái phát triển phần mềm]] tiếp tục chứng kiến sự ra đời của nhiều công cụ và framework mới, với ngôn ngữ Rust đóng vai trò quan trọng trong việc xây dựng các giải pháp hiệu suất cao.
 
-**Dioxus** (19) là một framework ứng dụng fullstack cho phép phát triển ứng dụng web, desktop và mobile từ một codebase duy nhất. Với thiết lập không cần cấu hình, hot-reloading tích hợp và quản lý trạng thái dựa trên tín hiệu, Dioxus tận dụng Rust để cung cấp hiệu suất và độ tin cậy cao, tích hợp sâu với axum cho các khả năng fullstack mạnh mẽ.
+**Dioxus** (19) là một framework ứng dụng fullstack cho phép phát triển ứng dụng web, desktop và mobile từ một codebase duy nhất. Với thiết lập không cần cấu hình, hot-reloading tích hợp và quản lý trạng thái dựa trên tín hiệu, Dioxus tận dụng Rust để cung cấp hiệu suất và độ tin cậy cao, tích hợp sâu với [[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống|axum]] cho các khả năng fullstack mạnh mẽ.
 
 **[[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|Oxc]]** (16) (Oxidation Compiler) là một bộ sưu tập các công cụ JavaScript và TypeScript hiệu suất cao được viết bằng Rust. Nó là một phần trong tầm nhìn của [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|VoidZero]] về một chuỗi công cụ thống nhất, siêu nhanh cho JavaScript. Oxc cung cấp các công cụ như Parser, Transformer, Minifier, Resolver và Oxlint (linter), được sử dụng bởi các dự án lớn như [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|Rolldown]] (bundler của Vite), Nuxt, Shopify và ByteDance.
 

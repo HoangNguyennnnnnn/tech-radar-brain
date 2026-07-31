@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-30'
+updated: '2026-07-31'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
@@ -23,8 +23,8 @@ updated: '2026-07-30'
 
 ## Điểm chính
 
-- Bùng nổ các công cụ quản lý "kỹ năng" (skills) và bộ nhớ (memory) cho AI Agent (OpenSpace, OpenViking, AAS Core).
-- Xu hướng "Agent-first": Các nền tảng như Ruflo, AG Kit, DocsGPT tập trung vào việc điều phối đa tác nhân ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|multi-agent]]) và tự động hóa quy trình.
+- Bùng nổ các công cụ quản lý "kỹ năng" (skills) và bộ nhớ (memory) cho AI Agent ([[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenSpace]], OpenViking, AAS Core).
+- Xu hướng "Agent-first": Các nền tảng như [[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]], AG Kit, DocsGPT tập trung vào việc điều phối đa tác nhân ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|multi-agent]]) và tự động hóa quy trình.
 - Tối ưu hóa chi phí: Các công cụ như jCodeMunch và Tokscale giúp giảm thiểu tiêu thụ token và theo dõi hiệu suất sử dụng AI.
 - Quản trị và an toàn: Microsoft ra mắt bộ công cụ quản trị (Agent Governance Toolkit) để kiểm soát hành vi và bảo mật cho AI tự hành.
 
@@ -50,6 +50,7 @@ updated: '2026-07-30'
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 
 ## Liên quan
+- [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

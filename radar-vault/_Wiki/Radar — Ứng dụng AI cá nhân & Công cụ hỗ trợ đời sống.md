@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-29'
+updated: '2026-07-31'
 ---
 
 # Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống
@@ -21,9 +21,9 @@ updated: '2026-07-29'
 
 ## Điểm chính
 
-- Các ứng dụng AI cá nhân hóa (OpenClaw, AIRI) tập trung vào việc chạy cục bộ trên thiết bị người dùng.
+- Các ứng dụng AI cá nhân hóa ([[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent|OpenClaw]], AIRI) tập trung vào việc chạy cục bộ trên thiết bị người dùng.
 - Công cụ vượt rào kiểm duyệt (MHRV-RS) và proxy AI (FreeLLMAPI) giúp tối ưu hóa chi phí và quyền truy cập.
-- Xu hướng tích hợp AI vào các tác vụ hàng ngày như quản lý email (Inbox Zero) và tạo mô hình 3D (Modly).
+- Xu hướng tích hợp AI vào các tác vụ hàng ngày như quản lý email (Inbox Zero) và tạo mô hình 3D ([[Radar — Công nghệ Tạo hình 3D, Video & Đồ họa|Modly]]).
 
 ## Chi tiết
 
@@ -41,6 +41,7 @@ updated: '2026-07-29'
 - [[2026-07-28_radar_huggingfacespeech-to-speech|huggingface/speech-to-speech]] · [link](https://github.com/huggingface/speech-to-speech)
 
 ## Liên quan
+- [[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết)]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]

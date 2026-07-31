@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-07-27
+updated: '2026-07-31'
 ---
 
 # Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent — Chi tiết
@@ -45,3 +45,6 @@ updated: 2026-07-27
 - [[2026-07-26_radar_rtk-airtk|rtk-ai/rtk]] · [link](https://github.com/rtk-ai/rtk)
 - [[2026-07-26_radar_mattpocockskills|mattpocock/skills]] · [link](https://github.com/mattpocock/skills)
 - [[2026-07-26_radar_earendil-workspi|earendil-works/pi]] · [link](https://github.com/earendil-works/pi)
+
+## Liên quan
+- [[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent]]

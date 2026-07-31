@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-29'
+updated: '2026-07-31'
 ---
 
 # Công cụ Phát triển Phần mềm và Ngôn ngữ
@@ -44,6 +44,7 @@ updated: '2026-07-29'
 - [[2026-07-24_radar_likec4likec4|likec4/likec4]] · [link](https://github.com/likec4/likec4)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống]]
 - [[Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native)]]
 - [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust]]

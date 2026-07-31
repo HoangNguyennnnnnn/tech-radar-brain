@@ -27,7 +27,7 @@ updated: '2026-07-28'
 - AI-Driven Dev Framework (bài 1) tự động hóa toàn bộ chu trình phát triển phần mềm (SDLC) từ ý tưởng đến Pull Request.
 - Memanto (bài 32) cung cấp bộ nhớ dài hạn, cục bộ và miễn phí 100% giúp các AI Agent không bị mất ngữ cảnh giữa các phiên làm việc.
 - Orca (bài 58) cho phép chạy song song nhiều AI Agent trên các nhánh Git (worktree) khác nhau để so sánh kết quả.
-- Các bộ kỹ năng (skills) như của Matt Pocock (bài 45) và danh sách hơn 1000 kỹ năng từ Composio (bài 55) giúp mở rộng khả năng hành động thực tế của Agent.
+- Các bộ kỹ năng (skills) như của Matt Pocock (bài 45) và danh sách hơn 1000 kỹ năng từ [[Radar — Giao thức & Hạ tầng cho AI Agent|Composio]] (bài 55) giúp mở rộng khả năng hành động thực tế của Agent.
 
 ## Chi tiết
 

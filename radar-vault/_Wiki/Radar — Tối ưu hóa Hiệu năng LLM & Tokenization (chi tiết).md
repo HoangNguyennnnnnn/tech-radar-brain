@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-30'
+updated: '2026-07-31'
 ---
 
 # Tối ưu hóa Hiệu năng LLM & Tokenization — Chi tiết
@@ -17,7 +17,7 @@ updated: '2026-07-30'
 ## Tổng hợp đầy đủ
 
 - **[[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|Gigatoken]] (55)**: Thư viện tokenization viết bằng Rust, đạt tốc độ xử lý ở mức GB/s, nhanh hơn khoảng 1000 lần so với các giải pháp hiện tại của HuggingFace hay tiktoken trên cùng phần cứng CPU nhờ tối ưu hóa sâu.
-- **[[NVIDIA]] Model Optimizer (41)**: Thư viện hợp nhất các [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI|kỹ thuật tối ưu hóa]] mô hình tiên tiến (quantization, pruning, Neural Architecture Search, distillation, speculative decoding). Hỗ trợ xuất checkpoint đã tối ưu sang các framework triển khai như [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|TensorRT]]-LLM, vLLM, SGLang.
+- **[[NVIDIA]] Model Optimizer (41)**: Thư viện hợp nhất các [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI|kỹ thuật tối ưu hóa]] mô hình tiên tiến (quantization, pruning, Neural Architecture Search, distillation, speculative decoding). Hỗ trợ xuất checkpoint đã tối ưu sang các framework triển khai như [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|TensorRT]]-LLM, vLLM, [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM|SGLang]].
 - **Outlines (29)**: Thư viện từ .txt giúp kiểm soát đầu ra của LLM theo cấu hình định sẵn (JSON, XML, FHIR, custom schemas) trực tiếp trong quá trình sinh, loại bỏ các lỗi phân tích cú pháp (parsing) sau thế hệ. Được tin dùng bởi NVIDIA, Cohere, HuggingFace.
 - **llmfit (51)**: Công cụ dòng lệnh (TUI/CLI) tự động phát hiện phần cứng máy tính, đánh giá và gợi ý các mô hình LLM có kích thước và mức định lượng (quantization) phù hợp nhất để chạy mượt mà trên RAM, CPU, GPU cục bộ.
 - **[[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ|OmniRoute]] (31)**: Cổng kết nối AI (AI Gateway) miễn phí, tổng hợp các gói miễn phí của 43 nhà cung cấp (hơn 460 mô hình) thành một hạn mức duy nhất (~1.53 tỷ token miễn phí/tháng). Tích hợp công nghệ nén [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|RTK]]+Caveman giúp tiết kiệm 15-95% token.
@@ -34,6 +34,7 @@ updated: '2026-07-30'
 - [[2026-07-23_radar_Make_Long-Running_NVIDIA_Tenso|Make Long-Running NVIDIA TensorRT Engine Builds Observable and Cancelable in Python or C++]] · [link](https://developer.nvidia.com/blog/make-long-running-nvidia-tensorrt-engine-builds-observable-and-cancelable-in-python-or-c/) · 📅 2026-07-22T16:35:19Z
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-24'
+updated: '2026-07-31'
 ---
 
 # Giao thức MCP & Bảo mật cho AI Agent — Chi tiết
@@ -16,7 +16,7 @@ updated: '2026-07-24'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Giao thức MCP & Bảo mật cho AI Agent|OpenShell]] (42)**: Dự án của [[NVIDIA]] cung cấp runtime an toàn, riêng tư cho [[AI Agent]] tự trị. Sử dụng môi trường sandbox (Docker, Podman, MicroVM) và chính sách YAML để ngăn chặn rò rỉ dữ liệu, truy cập file trái phép hoặc hoạt động mạng không kiểm soát.
+- **[[Radar — Giao thức MCP & Bảo mật cho AI Agent|OpenShell]] (42)**: Dự án của [[NVIDIA]] cung cấp runtime an toàn, riêng tư cho [[AI Agent]] tự trị. Sử dụng môi trường [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|sandbox]] (Docker, Podman, MicroVM) và chính sách YAML để ngăn chặn rò rỉ dữ liệu, truy cập file trái phép hoặc hoạt động mạng không kiểm soát.
 - **Corsair (30)**: Lớp tích hợp hợp nhất cho phép Agent kết nối an toàn với các ứng dụng (như Google Drive, Gmail) mà không cần thấy thông tin đăng nhập. Corsair sẽ chặn các hành động nhạy cảm (như gửi email) và gửi yêu cầu phê duyệt đến người dùng trước khi thực thi.
 - **DBX (9)**: Trình quản lý cơ sở dữ liệu siêu nhẹ (20 MB, không cần Java/Python/Chromium) hỗ trợ hơn 70 loại [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp|database]], tích hợp sẵn AI trợ lý và [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]] Server để các AI Agent (Claude Code, Cursor, Windsurf) có thể truy vấn trực tiếp.
 - **wigolo (44)**: Công cụ tìm kiếm, cào và nghiên cứu web cục bộ qua MCP cho AI Agent, hoạt động không cần API key hay điện toán đám mây, lưu trữ hoàn toàn tại thư mục cục bộ `~/.wigolo/`.
@@ -36,4 +36,6 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_AstrBotDevsAstrBot|AstrBotDevs/AstrBot]] · [link](https://github.com/AstrBotDevs/AstrBot)
 
 ## Liên quan
+- [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent]]
+- [[Radar — Giao thức & Hạ tầng cho AI Agent]]
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn]]

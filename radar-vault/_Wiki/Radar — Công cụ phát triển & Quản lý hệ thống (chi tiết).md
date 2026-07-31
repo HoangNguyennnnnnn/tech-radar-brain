@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-30
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-07-31'
 ---
 
 # Công cụ phát triển & Quản lý hệ thống — Chi tiết
@@ -30,3 +34,6 @@ Nhóm này bao gồm các công cụ nền tảng cho lập trình viên. Đáng
 - [[2026-07-28_radar_sirkirbyunifi-mcp|sirkirby/unifi-mcp]] · [link](https://github.com/sirkirby/unifi-mcp)
 - [[2026-07-28_radar_prismaprisma|prisma/prisma]] · [link](https://github.com/prisma/prisma)
 - [[2026-07-28_radar_puppeteerpuppeteer|puppeteer/puppeteer]] · [link](https://github.com/puppeteer/puppeteer)
+
+## Liên quan
+- [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản]]

@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-30'
+updated: '2026-07-31'
 ---
 
 # Tối ưu hóa Hiệu năng LLM & Tokenization
@@ -40,6 +40,7 @@ updated: '2026-07-30'
 - [[2026-07-23_radar_Make_Long-Running_NVIDIA_Tenso|Make Long-Running NVIDIA TensorRT Engine Builds Observable and Cancelable in Python or C++]] · [link](https://developer.nvidia.com/blog/make-long-running-nvidia-tensorrt-engine-builds-observable-and-cancelable-in-python-or-c/) · 📅 2026-07-22T16:35:19Z
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]
 - [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &]]

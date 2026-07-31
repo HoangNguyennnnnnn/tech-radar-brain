@@ -1906,3 +1906,36 @@ orphan=13 broken=0 stale=0
 
 ## [2026-07-30] link | 11 link / 9 trang
 → cascade T0/T1 · 58 gray
+
+## [2026-07-31] radar | 9 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-07-31] evolve | Radar — Giao thức & Hạ tầng cho AI Agent
+→ nối Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ, Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết), Radar — Giao thức MCP & Bảo mật cho AI Agent (chi tiết)
+
+## [2026-07-31] evolve | Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent
+→ nối Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent, Radar — Công cụ & Khung phát triển AI Agent cho Lập trình, Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent (chi tiết)
+
+## [2026-07-31] evolve | Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ, Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ (chi tiết), Radar — Nền tảng và Công cụ Phát triển AI Agent
+
+## [2026-07-31] evolve | Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent
+→ nối Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống, Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ
+
+## [2026-07-31] evolve | Radar — Môi trường Sandbox & Bảo mật cho AI Agent
+→ nối Radar — Môi trường thực thi & Tích hợp AI Agent an toàn (chi tiết), Radar — Giao thức MCP & Bảo mật cho AI Agent (chi tiết), Radar — Nghiên cứu & Khung phát triển AI Agent
+
+## [2026-07-31] evolve | Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM
+→ nối Radar — Hạ tầng kỹ thuật & Hiệu năng AI, Radar — Tối ưu hóa Hiệu năng LLM & Tokenization (chi tiết), Radar — Tối ưu hóa Hiệu năng LLM & Tokenization
+
+## [2026-07-31] evolve | Radar — Công nghệ Tạo hình 3D, Video & Đồ họa
+→ nối Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D, Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết), Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D (chi tiết)
+
+## [2026-07-31] evolve | Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống
+→ nối Radar — Công cụ phát triển & Quản lý hệ thống, Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ, Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python) (chi tiết)
+
+## [2026-07-31] evolve | Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản
+→ nối Radar — Nền tảng & Công cụ quản trị doanh nghiệp, Radar — Công cụ phát triển & Quản lý hệ thống (chi tiết), Radar — Công cụ phát triển & Quản lý hệ thống
+
+## [2026-07-31] link | 36 link / 30 trang
+→ cascade T0/T1 · 62 gray

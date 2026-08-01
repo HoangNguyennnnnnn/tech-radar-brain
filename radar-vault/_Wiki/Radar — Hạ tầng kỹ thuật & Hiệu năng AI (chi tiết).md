@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-30
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-08-01'
 ---
 
 # Hạ tầng kỹ thuật & Hiệu năng AI — Chi tiết
@@ -19,3 +23,6 @@ Các dự án này cho thấy sự chuyển dịch mạnh mẽ sang việc sử 
 - [[2026-07-29_radar_huggingfacecandle|huggingface/candle]] · [link](https://github.com/huggingface/candle)
 - [[2026-07-28_radar_tashfeenahmedfreellmapi|tashfeenahmed/freellmapi]] · [link](https://github.com/tashfeenahmed/freellmapi)
 - [[2026-07-28_radar_rolldownrolldown|rolldown/rolldown]] · [link](https://github.com/rolldown/rolldown)
+
+## Liên quan
+- [[Radar — Hạ tầng dữ liệu & AI Inference]]

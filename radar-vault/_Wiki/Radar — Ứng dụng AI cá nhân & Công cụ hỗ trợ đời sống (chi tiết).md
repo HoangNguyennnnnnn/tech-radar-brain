@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-29
+updated: '2026-08-01'
 ---
 
 # Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống — Chi tiết
@@ -16,7 +16,7 @@ updated: 2026-07-29
 
 ## Tổng hợp đầy đủ
 
-Các dự án như **[[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent|AIRI]]** hay **OpenClaw** hướng tới việc tạo ra các "bản sao" AI hoặc trợ lý ảo có khả năng học hỏi và đồng hành cùng người dùng. **[[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM|FreeLLMAPI]]** giải quyết [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp|bài toán chi phí]] bằng cách gom các gói miễn phí từ nhiều nhà cung cấp vào một endpoint duy nhất. Các công cụ như **Defuddle** hay **Modly** cho thấy sự ứng dụng AI vào các tác vụ cụ thể: làm sạch nội dung web và tạo mô hình 3D từ ảnh, tất cả đều ưu tiên chạy cục bộ trên GPU người dùng.
+Các dự án như **[[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent|AIRI]]** hay **[[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent|OpenClaw]]** hướng tới việc tạo ra các "bản sao" AI hoặc trợ lý ảo có khả năng học hỏi và đồng hành cùng người dùng. **[[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM|FreeLLMAPI]]** giải quyết [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp|bài toán chi phí]] bằng cách gom các gói miễn phí từ nhiều nhà cung cấp vào một endpoint duy nhất. Các công cụ như **Defuddle** hay **Modly** cho thấy sự ứng dụng AI vào các tác vụ cụ thể: làm sạch nội dung web và tạo mô hình 3D từ ảnh, tất cả đều ưu tiên chạy cục bộ trên GPU người dùng.
 
 ## Nguồn (9)
 - [[2026-07-29_radar_lightningpixelmodly|lightningpixel/modly]] · [link](https://github.com/lightningpixel/modly)
@@ -28,3 +28,6 @@ Các dự án như **[[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Ag
 - [[2026-07-28_radar_tashfeenahmedfreellmapi|tashfeenahmed/freellmapi]] · [link](https://github.com/tashfeenahmed/freellmapi)
 - [[2026-07-28_radar_kepanodefuddle|kepano/defuddle]] · [link](https://github.com/kepano/defuddle)
 - [[2026-07-28_radar_huggingfacespeech-to-speech|huggingface/speech-to-speech]] · [link](https://github.com/huggingface/speech-to-speech)
+
+## Liên quan
+- [[Radar — Nội dung & Ứng dụng AI thực tế]]

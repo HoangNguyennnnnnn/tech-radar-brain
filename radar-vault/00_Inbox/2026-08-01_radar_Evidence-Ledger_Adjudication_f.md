@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-08-01
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2607.26512
+published: "Fri, 31 Jul 2026 00:00:00 -0400"
+---
+
+# Evidence-Ledger Adjudication for Claim-Evidence Traceability
+
+> Nguồn: https://arxiv.org/abs/2607.26512 · 📅 Fri, 31 Jul 2026 00:00:00 -0400
+
+arXiv:2607.26512v1 Announce Type: new 
+Abstract: AI agents can draft claims faster than authors can check whether the cited or retrieved evidence supports them. We study evidence-ledger adjudication: a claim-evidence traceability workflow that pairs each claim with an evidence packet, assigns a support relation, and routes unsupported, contradicted, or mixed-evidence claims back to the author. The empirical core is a 2,335-row blind benchmark built from independent external labels in AVeriTeC, CLIMATE-FEVER, and SciFact. Gold relations and source evidence labels are hidden during prediction and joined only for scoring. On this benchmark, the agent evidence-ledger condition achieves 0.676 relation accuracy and 0.601 macro-F1, compared with 0.383 accuracy and 0.303 macro-F1 for the best non-agent baseline. It also routes 1270/1435 claims whose gold labels indicate contradiction, missing evidence, or mixed evidence, while routing 295/900 supported claims. These results show that evidence-ledger adjudication can turn heterogeneous evidence packets into an auditable traceability layer for AI-assisted writing.

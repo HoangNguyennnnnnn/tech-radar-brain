@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-25'
+updated: '2026-08-01'
 ---
 
 # Công cụ Phát triển Phần mềm và Ngôn ngữ — Chi tiết
@@ -42,4 +42,5 @@ Cuối cùng, **Trippy** (13) là một công cụ chẩn đoán mạng kết h�
 - [[2026-07-24_radar_likec4likec4|likec4/likec4]] · [link](https://github.com/likec4/likec4)
 
 ## Liên quan
+- [[Radar — Framework & Công cụ phát triển phần mềm]]
 - [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust]]

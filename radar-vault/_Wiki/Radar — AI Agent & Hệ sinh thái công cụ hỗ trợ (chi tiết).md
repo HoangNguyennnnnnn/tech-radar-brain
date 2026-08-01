@@ -16,7 +16,7 @@ updated: 2026-07-29
 
 ## Tổng hợp đầy đủ
 
-Các dự án này tập trung vào việc biến AI từ một chatbot đơn lẻ thành các "nhân viên" có khả năng thực thi. Các khung điều phối như **[[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]]** hay **AG Kit** cung cấp lớp thực thi (execution layer) giúp các agent tự tổ chức, ghi nhớ và phối hợp. Đặc biệt, chuẩn **MCP** đang trở thành ngôn ngữ chung để các agent truy cập dữ liệu từ UniFi (33), GitHub (55), hay các tài liệu kỹ thuật (34). Vấn đề an toàn và quản trị cũng được chú trọng với **Agent Governance Toolkit** (58), giúp kiểm soát hành vi của agent trong môi trường doanh nghiệp.
+Các dự án này tập trung vào việc biến AI từ một chatbot đơn lẻ thành các "nhân viên" có khả năng thực thi. Các khung điều phối như **[[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]]** hay **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AG Kit]]** cung cấp lớp thực thi (execution layer) giúp các agent tự tổ chức, ghi nhớ và phối hợp. Đặc biệt, chuẩn **MCP** đang trở thành ngôn ngữ chung để các agent truy cập dữ liệu từ UniFi (33), GitHub (55), hay các tài liệu kỹ thuật (34). Vấn đề an toàn và quản trị cũng được chú trọng với **Agent Governance Toolkit** (58), giúp kiểm soát hành vi của agent trong môi trường doanh nghiệp.
 
 ## Nguồn (14)
 - [[2026-07-29_radar_openclawopenclaw|openclaw/openclaw]] · [link](https://github.com/openclaw/openclaw)

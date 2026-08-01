@@ -12,7 +12,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-31'
+updated: '2026-08-01'
 ---
 
 # Hạ tầng kỹ thuật & Hiệu năng AI
@@ -37,6 +37,7 @@ updated: '2026-07-31'
 - [[2026-07-28_radar_rolldownrolldown|rolldown/rolldown]] · [link](https://github.com/rolldown/rolldown)
 
 ## Liên quan
+- [[Radar — Hạ tầng dữ liệu & AI Inference]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM]]
 - [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

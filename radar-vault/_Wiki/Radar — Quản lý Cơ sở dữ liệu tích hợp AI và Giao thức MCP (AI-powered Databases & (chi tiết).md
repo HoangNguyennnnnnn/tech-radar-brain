@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-07-26
+updated: '2026-08-01'
 ---
 
 # Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases & — Chi tiết
@@ -28,3 +28,6 @@ Sự ra đời của giao thức Model Context Protocol ([[Radar — Quản lý 
 - [[2026-07-26_radar_t8y2dbx|t8y2/dbx]] · [link](https://github.com/t8y2/dbx)
 - [[2026-07-26_radar_OtterMindChat2DB|OtterMind/Chat2DB]] · [link](https://github.com/OtterMind/Chat2DB)
 - [[2026-07-25_radar_t8y2dbx|t8y2/dbx]] · [link](https://github.com/t8y2/dbx)
+
+## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]

@@ -24,7 +24,7 @@ updated: '2026-07-22'
 
 ## Điểm chính
 
-- [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Moonshot AI]] (Trung Quốc) ra mắt mô hình mã nguồn mở Kimi K3 đạt hiệu suất tiệm cận các mô hình thương mại hàng đầu của Mỹ.
+- [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Moonshot AI]] (Trung Quốc) ra mắt mô hình mã nguồn mở [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI|Kimi K3]] đạt hiệu suất tiệm cận các mô hình thương mại hàng đầu của Mỹ.
 - GPT-5.6 Sol của OpenAI giải quyết bài toán tối ưu hóa lồi (convex optimization) tồn tại suốt 30 năm chỉ bằng một prompt.
 - [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|Claude Fable 5]] thể hiện sức mạnh vượt trội trên bài toán tối ưu hóa NP-hard (KIRO) so với GPT-5.6 Sol.
 - Sự trỗi dậy của AI Trung Quốc khiến phố Wall lo ngại, kéo chỉ số Nasdaq giảm 1% và gây bán tháo cổ phiếu chip như [[NVIDIA]].

@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-07-28
+updated: '2026-08-02'
 ---
 
 # Trợ lý giọng nói và Biên dịch cuộc họp cục bộ — Chi tiết
@@ -25,3 +25,6 @@ Xu hướng xử lý dữ liệu giọng nói và hội thoại đang chuyển d
 ## Nguồn (2)
 - [[2026-07-28_radar_Zackriya-Solutionsmeetily|Zackriya-Solutions/meetily]] · [link](https://github.com/Zackriya-Solutions/meetily)
 - [[2026-07-28_radar_huggingfacespeech-to-speech|huggingface/speech-to-speech]] · [link](https://github.com/huggingface/speech-to-speech)
+
+## Liên quan
+- [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI]]

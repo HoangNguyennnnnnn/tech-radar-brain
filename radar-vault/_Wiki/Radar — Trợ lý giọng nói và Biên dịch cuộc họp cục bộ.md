@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-08-02'
 ---
 
 # Trợ lý giọng nói và Biên dịch cuộc họp cục bộ
@@ -35,6 +35,7 @@ updated: '2026-07-28'
 - [[2026-07-28_radar_huggingfacespeech-to-speech|huggingface/speech-to-speech]] · [link](https://github.com/huggingface/speech-to-speech)
 
 ## Liên quan
+- [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI]]
 - [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]]
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]

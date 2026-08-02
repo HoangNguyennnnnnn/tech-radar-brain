@@ -12,7 +12,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-24'
+updated: '2026-08-02'
 ---
 
 # Khung phát triển Web & Ứng dụng di động nguồn mở
@@ -39,6 +39,7 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_DioxusLabsdioxus|DioxusLabs/dioxus]] · [link](https://github.com/DioxusLabs/dioxus)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu và Công nghệ Backend Nguồn mở]]
 - [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ]]
 - [[Radar — Hệ sinh thái Lập trình & Phần mềm Mã nguồn mở (chi tiết)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết)]]

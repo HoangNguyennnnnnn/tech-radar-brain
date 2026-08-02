@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-01
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-02'
 ---
 
 # Hạ tầng dữ liệu & AI Inference — Chi tiết
@@ -29,3 +33,6 @@ Hạ tầng AI đang tiến tới sự chuyên biệt hóa cao. `SGLang` (bài 4
 - [[2026-07-31_radar_rustfsrustfs|rustfs/rustfs]] · [link](https://github.com/rustfs/rustfs)
 - [[2026-07-31_radar_sgl-projectsglang|sgl-project/sglang]] · [link](https://github.com/sgl-project/sglang)
 - [[2026-07-31_radar_maderixANE|maderix/ANE]] · [link](https://github.com/maderix/ANE)
+
+## Liên quan
+- [[Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)]]

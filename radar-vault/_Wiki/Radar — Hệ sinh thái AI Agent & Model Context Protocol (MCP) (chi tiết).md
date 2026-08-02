@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-01
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-02'
 ---
 
 # Hệ sinh thái AI Agent & Model Context Protocol (MCP) — Chi tiết
@@ -28,3 +32,6 @@ Hệ sinh thái AI Agent đang chuyển dịch mạnh mẽ sang việc chuẩn h
 - [[2026-07-31_radar_microsoftazure-devops-mcp|microsoft/azure-devops-mcp]] · [link](https://github.com/microsoft/azure-devops-mcp)
 - [[2026-07-31_radar_nolabs-ainono|nolabs-ai/nono]] · [link](https://github.com/nolabs-ai/nono)
 - [[2026-07-31_radar_microsoftflint-chart|microsoft/flint-chart]] · [link](https://github.com/microsoft/flint-chart)
+
+## Liên quan
+- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]

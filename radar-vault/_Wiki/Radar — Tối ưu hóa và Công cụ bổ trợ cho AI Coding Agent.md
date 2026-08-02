@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-31'
+updated: '2026-08-02'
 ---
 
 # Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent
@@ -50,6 +50,7 @@ updated: '2026-07-31'
 - [[2026-07-26_radar_earendil-workspi|earendil-works/pi]] · [link](https://github.com/earendil-works/pi)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình AI và Coding Agents]]
 - [[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent]]
 - [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

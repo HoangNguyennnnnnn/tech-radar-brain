@@ -12,7 +12,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-08-02'
 ---
 
 # Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI
@@ -35,6 +35,7 @@ updated: '2026-07-28'
 - [[2026-07-27_radar_alibabaopen-code-review|alibaba/open-code-review]] · [link](https://github.com/alibaba/open-code-review)
 
 ## Liên quan
+- [[Radar — Tài nguyên API và An toàn Bảo mật]]
 - [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent (chi tiết)]]

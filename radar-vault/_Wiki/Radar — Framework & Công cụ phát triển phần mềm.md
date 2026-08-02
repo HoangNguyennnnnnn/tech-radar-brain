@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-01'
+updated: '2026-08-02'
 ---
 
 # Framework & Công cụ phát triển phần mềm
@@ -50,6 +50,7 @@ updated: '2026-08-01'
 - [[2026-07-31_radar_ant-designant-design|ant-design/ant-design]] · [link](https://github.com/ant-design/ant-design)
 
 ## Liên quan
+- [[Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)]]
 - [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ (chi tiết)]]
 - [[Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native) (chi tiết)]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

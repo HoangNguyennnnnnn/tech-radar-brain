@@ -1957,3 +1957,36 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-01] link | 20 link / 19 trang
 → cascade T0/T1 · 66 gray
+
+## [2026-08-02] radar | 9 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-02] evolve | Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent
+→ nối Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP), Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP) (chi tiết), Radar — Giao thức MCP & Bảo mật cho AI Agent
+
+## [2026-08-02] evolve | Radar — Công cụ Lập trình AI và Coding Agents
+→ nối Radar — Công cụ & Khung phát triển AI Agent cho Lập trình, Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent, Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)
+
+## [2026-08-02] evolve | Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)
+→ nối Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Công cụ & Khung phát triển AI Agent cho Lập trình, Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &
+
+## [2026-08-02] evolve | Radar — Công nghệ Giọng nói, Hình ảnh và Video AI
+→ nối Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ (chi tiết), Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ, Radar — Ứng dụng AI thực tế & Công cụ sáng tạo
+
+## [2026-08-02] evolve | Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes
+→ nối Radar — Công cụ phát triển & Quản lý hệ thống (chi tiết), Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại (chi tiết), Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)
+
+## [2026-08-02] evolve | Radar — Cơ sở dữ liệu và Công nghệ Backend Nguồn mở
+→ nối Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại, Radar — Hạ tầng dữ liệu & AI Inference, Radar — Khung phát triển Web & Ứng dụng di động nguồn mở
+
+## [2026-08-02] evolve | Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)
+→ nối Radar — Framework & Công cụ phát triển phần mềm (chi tiết), Radar — Framework & Công cụ phát triển phần mềm, Radar — Công cụ phát triển & Quản lý hệ thống
+
+## [2026-08-02] evolve | Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)
+→ nối Radar — Hạ tầng dữ liệu & AI Inference, Radar — Hạ tầng dữ liệu & AI Inference (chi tiết), Radar — Hạ tầng kỹ thuật & Hiệu năng AI (chi tiết)
+
+## [2026-08-02] evolve | Radar — Tài nguyên API và An toàn Bảo mật
+→ nối Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI, Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết), Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ
+
+## [2026-08-02] link | 27 link / 24 trang
+→ cascade T0/T1 · 73 gray

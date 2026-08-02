@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-01
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-02'
 ---
 
 # Framework & Công cụ phát triển phần mềm — Chi tiết
@@ -29,3 +33,6 @@ Lĩnh vực phát triển phần mềm ghi nhận sự thống trị của Rust 
 - [[2026-07-31_radar_tokio-rsaxum|tokio-rs/axum]] · [link](https://github.com/tokio-rs/axum)
 - [[2026-07-31_radar_raphamorimrio|raphamorim/rio]] · [link](https://github.com/raphamorim/rio)
 - [[2026-07-31_radar_ant-designant-design|ant-design/ant-design]] · [link](https://github.com/ant-design/ant-design)
+
+## Liên quan
+- [[Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)]]

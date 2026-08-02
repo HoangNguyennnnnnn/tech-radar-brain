@@ -23,7 +23,7 @@ updated: '2026-07-31'
 
 ## Điểm chính
 
-- Bùng nổ các công cụ quản lý "kỹ năng" (skills) và bộ nhớ (memory) cho AI Agent ([[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenSpace]], [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenViking]], AAS Core).
+- Bùng nổ các công cụ quản lý "kỹ năng" (skills) và bộ nhớ (memory) cho AI Agent ([[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenSpace]], [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenViking]], [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AAS Core]]).
 - Xu hướng "Agent-first": Các nền tảng như [[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]], AG Kit, DocsGPT tập trung vào việc điều phối đa tác nhân ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|multi-agent]]) và tự động hóa quy trình.
 - Tối ưu hóa chi phí: Các công cụ như jCodeMunch và [[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Tokscale]] giúp giảm thiểu tiêu thụ token và theo dõi hiệu suất sử dụng AI.
 - Quản trị và an toàn: Microsoft ra mắt bộ công cụ quản trị (Agent Governance Toolkit) để kiểm soát hành vi và bảo mật cho AI tự hành.

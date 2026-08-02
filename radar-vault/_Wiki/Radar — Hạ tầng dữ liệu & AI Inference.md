@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-01'
+updated: '2026-08-02'
 ---
 
 # Hạ tầng dữ liệu & AI Inference
@@ -50,6 +50,8 @@ updated: '2026-08-01'
 - [[2026-07-31_radar_maderixANE|maderix/ANE]] · [link](https://github.com/maderix/ANE)
 
 ## Liên quan
+- [[Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)]]
+- [[Radar — Cơ sở dữ liệu và Công nghệ Backend Nguồn mở]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết)]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI (chi tiết)]]

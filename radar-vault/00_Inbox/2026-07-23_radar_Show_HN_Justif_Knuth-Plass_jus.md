@@ -26,9 +26,8 @@ Browser
  
  text sample typeface width 
  
- features hyphenation protrusion expansion 
+ features hyphenation optical protrusion expansion 
  tracking match last-line spacing min. last-line width hang punctuation 
- 
  compare text-wrap: pretty blur (squint test) margin rulers uneven spaces 
  display appearance 
  

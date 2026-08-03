@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: 2026-08-02
+updated: '2026-08-03'
 ---
 
 # Tài nguyên API và An toàn Bảo mật — Chi tiết
@@ -29,3 +29,6 @@ updated: 2026-08-02
 - [[2026-08-02_radar_trailofbitsskills|trailofbits/skills]] · [link](https://github.com/trailofbits/skills)
 - [[2026-08-02_radar_geo-tpESP32-Bit-Pirate|geo-tp/ESP32-Bit-Pirate]] · [link](https://github.com/geo-tp/ESP32-Bit-Pirate)
 - [[2026-08-02_radar_zhaoxuya520reverse-skill|zhaoxuya520/reverse-skill]] · [link](https://github.com/zhaoxuya520/reverse-skill)
+
+## Liên quan
+- [[Radar — Tài nguyên học tập, Tuyển dụng & API cộng đồng]]

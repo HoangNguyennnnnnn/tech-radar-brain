@@ -30,7 +30,7 @@ updated: '2026-08-02'
 - Appwrite cung cấp giải pháp hạ tầng đám mây tất-cả-trong-một (BaaS) cho ứng dụng web, di động và AI.
 - Strapi và Directus dẫn đầu xu hướng headless CMS tích hợp các lớp tự động hóa bằng AI và giao thức MCP.
 - Hasura GraphQL Engine V3 DDN chính thức đạt trạng thái GA, hỗ trợ kết nối đa nguồn dữ liệu hiệu năng cao.
-- Cube Core đóng vai trò lớp ngữ nghĩa (semantic layer) hợp nhất cho các công cụ BI và AI agent.
+- Cube Core đóng vai trò lớp ngữ nghĩa ([[Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer)|semantic layer]]) hợp nhất cho các công cụ BI và AI agent.
 
 ## Chi tiết
 

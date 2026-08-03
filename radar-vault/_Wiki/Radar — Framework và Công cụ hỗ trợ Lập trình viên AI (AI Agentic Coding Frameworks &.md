@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-02'
+updated: '2026-08-03'
 ---
 
 # Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &
@@ -44,6 +44,7 @@ updated: '2026-08-02'
 - [[2026-07-25_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
 
 ## Liên quan
+- [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer]]
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)]]
 - [[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI]]
 - [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI]]

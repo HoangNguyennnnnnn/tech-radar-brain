@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-28
+updated: '2026-08-03'
 ---
 
 # Quản lý dữ liệu, Metadata và Phân tích cho AI — Chi tiết
@@ -29,3 +29,6 @@ updated: 2026-07-28
 - [[2026-07-27_radar_lance-formatlance|lance-format/lance]] · [link](https://github.com/lance-format/lance)
 - [[2026-07-27_radar_open-metadataOpenMetadata|open-metadata/OpenMetadata]] · [link](https://github.com/open-metadata/OpenMetadata)
 - [[2026-07-27_radar_apachesuperset|apache/superset]] · [link](https://github.com/apache/superset)
+
+## Liên quan
+- [[Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer)]]

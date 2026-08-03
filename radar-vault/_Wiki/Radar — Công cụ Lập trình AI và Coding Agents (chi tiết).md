@@ -22,7 +22,7 @@ updated: 2026-08-02
   - **GitHub Copilot SDK** (bài 34) cho phép các nhà phát triển tích hợp trực tiếp công cụ lập trình của Copilot vào ứng dụng riêng mà không cần tự xây dựng hệ thống điều phối (orchestration). Cộng đồng cũng đóng góp thư viện **Awesome Copilot** (bài 52) chia sẻ các chỉ dẫn, kỹ năng và cấu hình tối ưu.
   - **Cursor Plugins** (bài 10) định hình tiêu chuẩn plugin mới cho IDE Cursor, bao gồm các công cụ như `continual-learning` (cập nhật bộ nhớ agent), `thermos` (đánh giá bảo mật nhánh code) và `PR Review Canvas`.
 - **Theo dõi và quản lý mã nguồn AI**:
-  - **Git AI** (bài 16) giải quyết vấn đề kiểm soát chất lượng bằng cách liên kết từng dòng code do AI tạo ra với thông tin về agent, mô hình và prompt đã sử dụng thông qua lệnh `git ai blame`.
+  - **[[Radar — Công cụ Lập trình AI và Coding Agents|Git AI]]** (bài 16) giải quyết vấn đề kiểm soát chất lượng bằng cách liên kết từng dòng code do AI tạo ra với thông tin về agent, mô hình và prompt đã sử dụng thông qua lệnh `git ai blame`.
   - **Deep Agents** (bài 23) từ LangChain cung cấp một khung vận hành agent lập trình sẵn (dcode) chạy trên terminal, hỗ trợ phân rã tác vụ thành các sub-agent và quản lý bộ nhớ dài hạn.
 
 ---

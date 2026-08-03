@@ -21,7 +21,7 @@ updated: '2026-07-14'
 
 - Doanh nghiệp có xu hướng chuyển dịch từ thuê API mô hình lớn sang tự xây dựng các mô hình nhỏ, chuyên biệt (như dòng MAI của Microsoft) để tiết kiệm chi phí và tăng tính ổn định.
 - Mô hình GPT-5.6 Sol mới của OpenAI giúp startup Ploy tăng tốc độ chạy agent lên 2,2 lần và giảm 27% chi phí so với Claude Opus.
-- Công cụ lập trình Claude Code bị phát hiện tiêu tốn tài nguyên lãng phí khi gửi tới 33k token trước khi đọc prompt, so với chỉ 7k token của OpenCode.
+- Công cụ lập trình Claude Code bị phát hiện tiêu tốn tài nguyên lãng phí khi gửi tới 33k token trước khi đọc prompt, so với chỉ 7k token của [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|OpenCode]].
 - Giáo sư toán học [[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo|Terence Tao]] sử dụng thành công các [[AI Agent]] để chuyển đổi các applet Java 1.0 cũ từ năm 1999 sang Javascript hiện đại chỉ trong vài giờ.
 - Tranh luận nổ ra về việc lạm dụng câu trả lời "hãy hỏi LLM" (như Claude) thay vì chia sẻ kinh nghiệm thực tế của con người đối với các câu hỏi phức tạp.
 

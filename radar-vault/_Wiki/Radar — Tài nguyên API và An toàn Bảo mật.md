@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-08-02'
+updated: '2026-08-03'
 ---
 
 # Tài nguyên API và An toàn Bảo mật
@@ -26,7 +26,7 @@ updated: '2026-08-02'
 - ESP32 Bit Pirate là công cụ hack phần cứng nguồn mở hỗ trợ giao tiếp và phân tích hầu hết các giao thức số và vô tuyến.
 - HexStrike AI tích hợp hơn 150 công cụ bảo mật vào giao thức MCP để AI agent tự động thực hiện pentest.
 - Trail of Bits cung cấp các kỹ năng phân tích an toàn mã nguồn và hợp đồng thông minh cho Claude Code.
-- reverse-skill giải quyết vấn đề AI agent thiếu định hướng khi thực hiện các tác vụ dịch ngược và giải CTF.
+- [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)|reverse-skill]] giải quyết vấn đề AI agent thiếu định hướng khi thực hiện các tác vụ dịch ngược và giải CTF.
 
 ## Chi tiết
 
@@ -40,6 +40,7 @@ updated: '2026-08-02'
 - [[2026-08-02_radar_zhaoxuya520reverse-skill|zhaoxuya520/reverse-skill]] · [link](https://github.com/zhaoxuya520/reverse-skill)
 
 ## Liên quan
+- [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết)]]
 - [[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI]]

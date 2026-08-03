@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-01'
+updated: '2026-08-03'
 ---
 
 # AI Agent & Hệ sinh thái công cụ hỗ trợ
@@ -48,6 +48,7 @@ updated: '2026-08-01'
 - [[2026-07-28_radar_microsoftagent-governance-tool|microsoft/agent-governance-toolkit]] · [link](https://github.com/microsoft/agent-governance-toolkit)
 
 ## Liên quan
+- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]
 - [[Radar — Giao thức & Hạ tầng cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]

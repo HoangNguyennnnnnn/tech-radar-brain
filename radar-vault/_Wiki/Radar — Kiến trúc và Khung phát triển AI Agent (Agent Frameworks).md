@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-02'
+updated: '2026-08-03'
 ---
 
 # Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)
@@ -23,8 +23,8 @@ updated: '2026-08-02'
 
 ## Điểm chính
 
-- Flowise tiếp tục là công cụ kéo-thả trực quan phổ biến để xây dựng AI Agent nhanh chóng.
-- Nous Research giới thiệu Hermes Agent, trợ lý AI tự cải thiện kỹ năng thông qua vòng lặp học tập tích hợp.
+- [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|Flowise]] tiếp tục là công cụ kéo-thả trực quan phổ biến để xây dựng AI Agent nhanh chóng.
+- Nous Research giới thiệu [[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa|Hermes Agent]], trợ lý AI tự cải thiện kỹ năng thông qua vòng lặp học tập tích hợp.
 - CocoIndex cung cấp công cụ đồng bộ và cập nhật ngữ cảnh liên tục (incremental engine) cho các ứng dụng LLM.
 - Chatwoot tích hợp AI Agent "Captain" giúp tự động hóa phản hồi và giảm tải cho nhân viên hỗ trợ khách hàng.
 - Tác giả Bojie Li mở nguồn toàn bộ cuốn sách chuyên sâu về thiết kế và thực hành kỹ thuật AI Agent.
@@ -43,6 +43,8 @@ updated: '2026-08-02'
 - [[2026-08-01_radar_bojieliai-agent-book|bojieli/ai-agent-book]] · [link](https://github.com/bojieli/ai-agent-book)
 
 ## Liên quan
+- [[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa]]
+- [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)]]
 - [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

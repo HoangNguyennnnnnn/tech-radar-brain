@@ -1990,3 +1990,42 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-02] link | 27 link / 24 trang
 → cascade T0/T1 · 73 gray
+
+## [2026-08-03] radar | 11 note
+→ mode=llm · 1 cập nhật · 0 archived
+
+## [2026-08-03] evolve | Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent
+→ nối Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ, Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases & (chi tiết), Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &
+
+## [2026-08-03] evolve | Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer
+→ nối Radar — Công cụ Lập trình AI và Coding Agents, Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &, Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent
+
+## [2026-08-03] evolve | Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)
+→ nối Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) (chi tiết), Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks), Radar — Nền tảng và Công cụ Phát triển AI Agent
+
+## [2026-08-03] evolve | Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa
+→ nối Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks), Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent (chi tiết), Radar — Giải pháp AI chuyên biệt và Ứng dụng
+
+## [2026-08-03] evolve | Radar — Công nghệ xử lý Giọng nói, Âm thanh & Dịch thuật (Speech, Audio & Translation)
+→ nối Radar — Công nghệ Giọng nói, Hình ảnh và Video AI, Radar — Công nghệ Giọng nói, Hình ảnh và Video AI (chi tiết), Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ (chi tiết)
+
+## [2026-08-03] evolve | Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)
+→ nối Radar — Tài nguyên API và An toàn Bảo mật, Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI, Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI (chi tiết)
+
+## [2026-08-03] evolve | Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)
+→ nối Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ (chi tiết), Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết), Radar — Tối ưu hóa và Hiệu suất LLM cục bộ
+
+## [2026-08-03] evolve | Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)
+→ nối Radar — Môi trường thực thi & Tích hợp AI Agent an toàn (chi tiết), Radar — Giao thức MCP & Bảo mật cho AI Agent (chi tiết), Radar — Môi trường Sandbox & Bảo mật cho AI Agent
+
+## [2026-08-03] evolve | Radar — Công cụ & Framework mã nguồn mở cho Web, Desktop & Hệ thống
+→ nối Radar — Framework & Công cụ phát triển phần mềm, Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust (chi tiết), Radar — Công cụ phát triển & Quản lý hệ thống
+
+## [2026-08-03] evolve | Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer)
+→ nối Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến, Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI (chi tiết), Radar — Quản lý dữ liệu, Metadata và Phân tích cho AI (chi tiết)
+
+## [2026-08-03] evolve | Radar — Tài nguyên học tập, Tuyển dụng & API cộng đồng
+→ nối Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &, Radar — Tài nguyên API và An toàn Bảo mật (chi tiết), Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết)
+
+## [2026-08-03] link | 48 link / 41 trang
+→ cascade T0/T1 · 81 gray

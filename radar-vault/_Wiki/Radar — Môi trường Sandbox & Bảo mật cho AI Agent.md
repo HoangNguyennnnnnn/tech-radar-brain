@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-31'
+updated: '2026-08-03'
 ---
 
 # Môi trường Sandbox & Bảo mật cho AI Agent
@@ -36,6 +36,7 @@ updated: '2026-07-31'
 - [[2026-07-31_radar_nolabs-ainono|nolabs-ai/nono]] · [link](https://github.com/nolabs-ai/nono)
 
 ## Liên quan
+- [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]]
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent (chi tiết)]]
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn (chi tiết)]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-06-30
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-06-30
 ---
 
 # Nghiên cứu Tối ưu hóa Kiến trúc Transformer & Học máy (Transformer Optimization  — Chi tiết
@@ -14,7 +18,7 @@ source_count: 7
 
 - **DiScoFormer (Bài 7)**: Nghiên cứu từ Viện Trí tuệ Nhân tạo Allen (Allen Institute for AI) giới thiệu DiScoFormer, một mô hình Transformer duy nhất có khả năng ước lượng đồng thời cả mật độ (density) và điểm số (score) của phân phối dữ liệu từ một tập mẫu hữu hạn, giải quyết bài toán đánh đổi giữa khả năng tổng quát hóa và độ chính xác trong các mô hình tạo sinh dựa trên khuếch tán (diffusion-based models).
 - **WattLayer (Bài 18)**: Đề xuất một mô hình ước lượng năng lượng tiêu thụ khi suy luận của các kiến trúc AI theo từng lớp (layer-wise), không phụ thuộc vào tác vụ cụ thể. Được đánh giá trên tập dữ liệu khổng lồ gồm hơn 100.000 lớp của 295 kiến trúc mạng thần kinh, mô hình đạt sai số trung vị chỉ 19.6%, vượt trội so với các phương pháp hiện hành và có khả năng áp dụng cho các tác vụ mới mà không cần huấn luyện lại từ đầu.
-- **LiteLoRA (Bài 24)**: Nghiên cứu chỉ ra rằng các adapter LoRA đặc thù cho từng tác vụ trong học liên tục (Continual Learning) có sự trùng lặp không gian con rất lớn (dư thừa rank thấp). Nhóm tác giả đề xuất LiteLoRA, một cơ chế cổng tự động học lúc huấn luyện để quyết định xem nên tuyển dụng một adapter mới hay tái sử dụng các biểu diễn rank thấp hiện có, giúp giảm 20-70% số lượng adapter hoạt động mà vẫn giữ nguyên hiệu suất.
+- **LiteLoRA (Bài 24)**: Nghiên cứu chỉ ra rằng các adapter [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|LoRA]] đặc thù cho từng tác vụ trong học liên tục (Continual Learning) có sự trùng lặp không gian con rất lớn (dư thừa rank thấp). Nhóm tác giả đề xuất LiteLoRA, một cơ chế cổng tự động học lúc huấn luyện để quyết định xem nên tuyển dụng một adapter mới hay tái sử dụng các biểu diễn rank thấp hiện có, giúp giảm 20-70% số lượng adapter hoạt động mà vẫn giữ nguyên hiệu suất.
 - **Vision Transformers bất biến O(2) (Bài 27)**: Giới thiệu một họ mô hình Vision Transformer bất biến (equivariant) với các phân nhóm rời rạc bất kỳ của O(2), giúp mã hóa các đối xứng phẳng trong nhận diện hình ảnh, đặc biệt hiệu quả trong các kịch bản khan hiếm dữ liệu huấn luyện.
 - **Context-Ready Transformer (Bài 45)**: Kiến trúc mạng thần kinh hồi quy mới được xây dựng từ khối Transformer D lớp, giúp tiền ngữ cảnh hóa từng token bằng một mạng hiệu chỉnh trước khi đưa vào khối xử lý chính. Mô hình D=5 vượt trội hơn Transformer 12 lớp tiêu chuẩn trong khi tạo ra tốc độ nhanh hơn 1.7 lần trên GPU A100; phiên bản D=1 đạt tốc độ suy luận nhanh hơn 2.6 lần so với Transformer 6 lớp.
 - **Flexformer (Bài 49)**: Đề xuất mô hình Transformer tuyến tính linh hoạt dựa trên các tính năng Fourier ngẫu nhiên, cho phép học các nhân chú ý (attention kernels) trực tiếp từ dữ liệu thay vì sử dụng các nhân cố định, giúp giải quyết hiệu quả các chuỗi dài với độ phức tạp tuyến tính.

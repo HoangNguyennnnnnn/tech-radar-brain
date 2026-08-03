@@ -21,7 +21,7 @@ updated: 2026-08-02
   - **SpacetimeDB** (bài 57) giới thiệu kiến trúc độc đáo: nhà phát triển viết schema và logic bằng Rust, C#, TS hoặc C++, sau đó biên dịch và chạy trực tiếp bên trong DB. Trình khách (client) kết nối thẳng tới DB, loại bỏ hoàn toàn nhu cầu về web server, container hay Kubernetes trung gian.
 - **Hạ tầng Backend và CMS thế hệ mới**:
   - **Appwrite** (bài 2) tích hợp sẵn xác thực (Auth), cơ sở dữ liệu, lưu trữ, hàm đám mây (Functions) và hosting trong một nền tảng duy nhất, hỗ trợ cả bản tự vận hành ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]).
-  - **Strapi** (bài 47) tích hợp lớp Strapi AI để tự động hóa việc mô hình hóa nội dung, dịch thuật và tạo văn bản thay thế cho ảnh (alt text).
+  - **[[Radar — Cơ sở dữ liệu và Công nghệ Backend Nguồn mở|Strapi]]** (bài 47) tích hợp lớp Strapi AI để tự động hóa việc mô hình hóa nội dung, dịch thuật và tạo văn bản thay thế cho ảnh (alt text).
   - **Directus** (bài 49) cung cấp Studio quản lý trực quan và trợ lý AI Assistant hỗ trợ thao tác trực tiếp trên nội dung.
   - **Hasura V3** (bài 50) hỗ trợ kết nối PostgreSQL, MongoDB, ClickHouse, MS SQL Server và cho phép viết logic tùy biến qua các bộ SDK kết nối bằng TypeScript, Python, Go.
   - **Cube Core** (bài 12) là lớp ngữ nghĩa headless, định nghĩa các chỉ số (metrics) và quy tắc truy cập một lần bằng code, sau đó cung cấp qua SQL, REST và GraphQL cho các công cụ BI hoặc AI agent tiêu thụ mà không cần định nghĩa lại.

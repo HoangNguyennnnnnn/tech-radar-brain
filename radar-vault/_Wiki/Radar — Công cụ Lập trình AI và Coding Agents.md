@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-02'
+updated: '2026-08-03'
 ---
 
 # Công cụ Lập trình AI và Coding Agents
@@ -27,7 +27,7 @@ updated: '2026-08-02'
 - GitHub cung cấp Copilot SDK đa ngôn ngữ (Python, TS, Go, .NET, Java, Rust) để nhúng quy trình agent vào ứng dụng.
 - Cursor công bố đặc tả plugin chính thức hỗ trợ các tác vụ tự động hóa, đánh giá mã nguồn và bộ nhớ agent.
 - Git AI giới thiệu tiện ích mở rộng cho Git giúp theo dõi, quy trách nhiệm chi tiết từng dòng code do AI tạo ra.
-- Dự án coding agent nổi tiếng Continue chính thức ngừng duy trì tích cực và phát hành phiên bản 2.0.0 cuối cùng.
+- Dự án coding agent nổi tiếng [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|Continue]] chính thức ngừng duy trì tích cực và phát hành phiên bản 2.0.0 cuối cùng.
 
 ## Chi tiết
 
@@ -43,6 +43,7 @@ updated: '2026-08-02'
 - [[2026-08-01_radar_githubawesome-copilot|github/awesome-copilot]] · [link](https://github.com/github/awesome-copilot)
 
 ## Liên quan
+- [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]

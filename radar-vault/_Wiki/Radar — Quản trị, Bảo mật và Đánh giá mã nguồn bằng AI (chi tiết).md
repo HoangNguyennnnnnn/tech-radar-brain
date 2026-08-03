@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-28
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-08-03'
 ---
 
 # Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI — Chi tiết
@@ -23,3 +27,6 @@ Khi các tác nhân AI được trao quyền tự quyết cao hơn, các rủi r
 - [[2026-07-28_radar_microsoftagent-governance-tool|microsoft/agent-governance-toolkit]] · [link](https://github.com/microsoft/agent-governance-toolkit)
 - [[2026-07-27_radar_usestrixstrix|usestrix/strix]] · [link](https://github.com/usestrix/strix)
 - [[2026-07-27_radar_alibabaopen-code-review|alibaba/open-code-review]] · [link](https://github.com/alibaba/open-code-review)
+
+## Liên quan
+- [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)]]

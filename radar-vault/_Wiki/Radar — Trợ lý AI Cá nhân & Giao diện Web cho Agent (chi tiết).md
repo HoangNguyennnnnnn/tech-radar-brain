@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-31
+updated: '2026-08-03'
 ---
 
 # Trợ lý AI Cá nhân & Giao diện Web cho Agent — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-07-31
 - [[2026-07-29_radar_openclawopenclaw|openclaw/openclaw]] · [link](https://github.com/openclaw/openclaw)
 - [[2026-07-29_radar_nesquenahermes-webui|nesquena/hermes-webui]] · [link](https://github.com/nesquena/hermes-webui)
 - [[2026-07-29_radar_moeru-aiairi|moeru-ai/airi]] · [link](https://github.com/moeru-ai/airi)
+
+## Liên quan
+- [[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa]]

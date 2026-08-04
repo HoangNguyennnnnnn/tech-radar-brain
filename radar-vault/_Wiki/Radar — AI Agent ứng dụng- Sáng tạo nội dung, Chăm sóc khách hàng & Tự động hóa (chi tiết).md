@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-03
+updated: '2026-08-04'
 ---
 
 # AI Agent ứng dụng: Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa — Chi tiết
@@ -20,7 +20,7 @@ updated: 2026-08-03
   - *[[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa|InkOS]]*: Hệ thống AI Agent chuyên biệt cho viết tiểu thuyết dài tập, kịch bản, game tương tác và dịch thuật đa ngôn ngữ. Phiên bản v1.7 hỗ trợ suy diễn cốt truyện đa tuyến (so sánh 2-5 kịch bản tương lai), dịch thuật tài liệu (EPUB, PDF, TXT, MD) giữ nguyên thuật ngữ, và tích hợp sâu với mô hình mã nguồn mở Kimi K2.7 của Moonshot AI.
 - **Quản lý khách hàng & Giao tiếp**:
   - *wacrm*: Bản mẫu CRM tự lưu trữ cho WhatsApp Business API. Hỗ trợ hộp thư chung cho nhiều tư vấn viên, phễu bán hàng Kanban, gửi tin nhắn hàng loạt và trợ lý soạn thảo câu trả lời bằng AI (sử dụng khóa OpenAI/Anthropic của người dùng).
-  - *Chatwoot*: Nền tảng hỗ trợ khách hàng mã nguồn mở tích hợp AI Agent "Captain" giúp tự động trả lời các câu hỏi thường gặp, giảm tải cho nhân viên hỗ trợ trên các kênh Live Chat, Email, Facebook, WhatsApp, Telegram.
+  - *[[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa|Chatwoot]]*: Nền tảng hỗ trợ khách hàng mã nguồn mở tích hợp AI Agent "Captain" giúp tự động trả lời các câu hỏi thường gặp, giảm tải cho nhân viên hỗ trợ trên các kênh Live Chat, Email, Facebook, WhatsApp, Telegram.
 - **Quản lý mạng xã hội**:
   - *Postiz*: Công cụ lập lịch đăng bài mạng xã hội ứng dụng AI, hỗ trợ cộng tác nhóm, phân tích số liệu và tích hợp tự động hóa qua API với N8N, Make.com, Zapier.
 - **Agent cá nhân tự cải tiến**:
@@ -34,3 +34,6 @@ updated: 2026-08-03
 - [[2026-08-03_radar_gitroomhqpostiz-app|gitroomhq/postiz-app]] · [link](https://github.com/gitroomhq/postiz-app)
 - [[2026-08-02_radar_NousResearchhermes-agent|NousResearch/hermes-agent]] · [link](https://github.com/NousResearch/hermes-agent)
 - [[2026-08-02_radar_chatwootchatwoot|chatwoot/chatwoot]] · [link](https://github.com/chatwoot/chatwoot)
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện]]

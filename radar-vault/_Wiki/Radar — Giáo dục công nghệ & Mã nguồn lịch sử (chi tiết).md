@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-30'
+updated: '2026-08-04'
 ---
 
 # Giáo dục công nghệ & Mã nguồn lịch sử — Chi tiết
@@ -26,5 +26,6 @@ updated: '2026-07-30'
 - [[2026-07-24_radar_rohitg00ai-engineering-from-sc|rohitg00/ai-engineering-from-scratch]] · [link](https://github.com/rohitg00/ai-engineering-from-scratch)
 
 ## Liên quan
+- [[Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm]]
 - [[Radar — Giáo dục & Tài nguyên]]
 - [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &]]

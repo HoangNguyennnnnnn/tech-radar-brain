@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-07-18'
+updated: '2026-08-04'
 ---
 
 # Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) — Chi tiết
@@ -34,6 +34,7 @@ updated: '2026-07-18'
 - [[2026-06-25_radar_Understanding_Deep_Representat|Understanding Deep Representation Learning via Layerwise Feature Compression and Discrimination]] · [link](https://arxiv.org/abs/2311.02960) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]
 - [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh]]
 - [[Radar — Trải nghiệm Người dùng & Dự án Độc đáo]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]

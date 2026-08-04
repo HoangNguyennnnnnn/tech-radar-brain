@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-29
+updated: '2026-08-04'
 ---
 
 # AI Agent & Hệ sinh thái công cụ hỗ trợ — Chi tiết
@@ -33,3 +33,6 @@ Các dự án này tập trung vào việc biến AI từ một chatbot đơn l�
 - [[2026-07-28_radar_pbakausimpeccable|pbakaus/impeccable]] · [link](https://github.com/pbakaus/impeccable)
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 - [[2026-07-28_radar_microsoftagent-governance-tool|microsoft/agent-governance-toolkit]] · [link](https://github.com/microsoft/agent-governance-toolkit)
+
+## Liên quan
+- [[Radar — Hệ điều hành và Khung quản lý AI Agent]]

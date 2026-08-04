@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-01
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-04'
 ---
 
 # Nội dung & Ứng dụng AI thực tế — Chi tiết
@@ -29,3 +33,6 @@ Các ứng dụng AI đang đi sâu vào các ngách cụ thể. `MoneyPrinterTu
 - [[2026-07-31_radar_linkwardenlinkwarden|linkwarden/linkwarden]] · [link](https://github.com/linkwarden/linkwarden)
 - [[2026-07-31_radar_refactoringhqtolaria|refactoringhq/tolaria]] · [link](https://github.com/refactoringhq/tolaria)
 - [[2026-07-31_radar_deepfakesfaceswap|deepfakes/faceswap]] · [link](https://github.com/deepfakes/faceswap)
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-03'
+updated: '2026-08-04'
 ---
 
 # Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)
@@ -36,6 +36,7 @@ updated: '2026-08-03'
 - [[2026-08-03_radar_unslothaiunsloth|unslothai/unsloth]] · [link](https://github.com/unslothai/unsloth)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết)]]
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ (chi tiết)]]

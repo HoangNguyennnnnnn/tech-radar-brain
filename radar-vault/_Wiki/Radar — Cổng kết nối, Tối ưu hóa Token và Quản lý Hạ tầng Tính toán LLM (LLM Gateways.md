@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-08-04'
 ---
 
 # Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways
@@ -42,6 +42,7 @@ updated: '2026-07-28'
 - [[2026-07-26_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
 
 ## Liên quan
+- [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]]
 - [[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]
 - [[Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ]]

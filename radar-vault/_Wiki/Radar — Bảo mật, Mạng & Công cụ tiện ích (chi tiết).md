@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-08-02'
+updated: '2026-08-04'
 ---
 
 # Bảo mật, Mạng & Công cụ tiện ích — Chi tiết
@@ -25,4 +25,5 @@ Các dự án này tập trung vào quyền riêng tư và khả năng kết n�
 - [[2026-07-28_radar_permissionlesstechbitchat-andr|permissionlesstech/bitchat-android]] · [link](https://github.com/permissionlesstech/bitchat-android)
 
 ## Liên quan
+- [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án]]
 - [[Radar — Tài nguyên API và An toàn Bảo mật]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-03
+updated: '2026-08-04'
 ---
 
 # Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer — Chi tiết
@@ -39,3 +39,6 @@ updated: 2026-08-03
 - [[2026-08-02_radar_githubcopilot-sdk|github/copilot-sdk]] · [link](https://github.com/github/copilot-sdk)
 - [[2026-08-02_radar_continuedevcontinue|continuedev/continue]] · [link](https://github.com/continuedev/continue)
 - [[2026-08-02_radar_cursorplugins|cursor/plugins]] · [link](https://github.com/cursor/plugins)
+
+## Liên quan
+- [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]]

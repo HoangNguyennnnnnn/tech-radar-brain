@@ -2029,3 +2029,36 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-03] link | 48 link / 41 trang
 → cascade T0/T1 · 81 gray
+
+## [2026-08-04] radar | 9 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-04] evolve | Radar — Công cụ Lập trình và Trợ lý AI cho Terminal
+→ nối Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ, Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết), Radar — Công cụ & Khung phát triển AI Agent cho Lập trình
+
+## [2026-08-04] evolve | Radar — Hệ điều hành và Khung quản lý AI Agent
+→ nối Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ (chi tiết), Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ, Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ
+
+## [2026-08-04] evolve | Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)
+→ nối Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent, Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP), Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP) (chi tiết)
+
+## [2026-08-04] evolve | Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ
+→ nối Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM, Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference), Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)
+
+## [2026-08-04] evolve | Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện
+→ nối Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa (chi tiết), Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông (chi tiết), Radar — Nội dung & Ứng dụng AI thực tế (chi tiết)
+
+## [2026-08-04] evolve | Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust
+→ nối Radar — Công cụ & Framework mã nguồn mở cho Web, Desktop & Hệ thống, Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust, Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)
+
+## [2026-08-04] evolve | Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án
+→ nối Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản, Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết), Radar — Nền tảng & Công cụ quản trị doanh nghiệp
+
+## [2026-08-04] evolve | Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm
+→ nối Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &, Radar — Giáo dục công nghệ & Mã nguồn lịch sử (chi tiết), Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết)
+
+## [2026-08-04] evolve | Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động
+→ nối Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer), Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways, Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết)
+
+## [2026-08-04] link | 35 link / 28 trang
+→ cascade T0/T1 · 98 gray

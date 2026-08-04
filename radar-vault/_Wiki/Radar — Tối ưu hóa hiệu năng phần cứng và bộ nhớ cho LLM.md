@@ -10,7 +10,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-24'
+updated: '2026-08-04'
 ---
 
 # Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM
@@ -36,6 +36,7 @@ updated: '2026-07-24'
 - [[2026-07-11_radar_Jet-Long_Efficient_Long-Contex|Jet-Long: Efficient Long-Context Extension with Dynamic Bifocal RoPE]] · [link](https://arxiv.org/abs/2607.07740) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ]]
 - [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization]]

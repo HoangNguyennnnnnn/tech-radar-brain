@@ -23,7 +23,7 @@ updated: '2026-08-03'
 
 ## Điểm chính
 
-- OpenCode ra mắt dưới dạng tác vụ mã nguồn mở hỗ trợ đa nền tảng (CLI và Desktop Beta) cho nhiều hệ điều hành.
+- [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal|OpenCode]] ra mắt dưới dạng tác vụ mã nguồn mở hỗ trợ đa nền tảng (CLI và Desktop Beta) cho nhiều hệ điều hành.
 - CC Switch đóng vai trò là trình quản lý All-in-One giúp cấu hình và chuyển đổi nhanh giữa các trợ lý code như Claude Code, Codex, OpenCode, Grok Build.
 - GitHub phát hành tiện ích mở rộng `gh-stack` quản lý Stacked PRs và SDK đa ngôn ngữ cho GitHub Copilot Agent.
 - Xuất hiện các giải pháp lưu trữ bộ nhớ dài hạn (agentmemory) và theo dõi nguồn gốc mã nguồn do AI tạo ra (git-ai).

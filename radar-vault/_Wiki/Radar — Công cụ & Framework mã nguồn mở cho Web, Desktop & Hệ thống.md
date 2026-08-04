@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-03'
+updated: '2026-08-04'
 ---
 
 # Công cụ & Framework mã nguồn mở cho Web, Desktop & Hệ thống
@@ -29,7 +29,7 @@ updated: '2026-08-03'
 - Servo, trình duyệt web song song hiệu năng cao viết bằng Rust, mở rộng hỗ trợ sang OpenHarmony và Android.
 - Turso phát triển cơ sở dữ liệu SQL viết bằng Rust tương thích SQLite, thử nghiệm hỗ trợ frontend Postgres.
 - Stalwart cung cấp máy chủ email và cộng tác tất cả trong một bằng Rust, hỗ trợ đầy đủ các giao thức IMAP, JMAP, SMTP.
-- Xuất hiện các công cụ quản lý container trực quan như [[Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes|Podman Desktop]] và Portainer Community Edition.
+- Xuất hiện các công cụ quản lý container trực quan như [[Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes|Podman Desktop]] và [[Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes|Portainer]] Community Edition.
 
 ## Chi tiết
 
@@ -53,6 +53,7 @@ updated: '2026-08-03'
 - [[2026-08-02_radar_fingerprintjsfingerprintjs|fingerprintjs/fingerprintjs]] · [link](https://github.com/fingerprintjs/fingerprintjs)
 
 ## Liên quan
+- [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust (chi tiết)]]
 - [[Radar — Framework & Công cụ phát triển phần mềm]]

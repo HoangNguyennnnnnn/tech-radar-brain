@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-02'
+updated: '2026-08-04'
 ---
 
 # Hệ sinh thái Agent lập trình & Công cụ hỗ trợ
@@ -23,7 +23,7 @@ updated: '2026-08-02'
 
 ## Điểm chính
 
-- Oh-My-Pi (omp.sh) và Pi Agent Harness cung cấp bộ công cụ mã nguồn mở mạnh mẽ cho agent lập trình chạy trên terminal.
+- [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal|Oh-My-Pi]] (omp.sh) và Pi Agent Harness cung cấp bộ công cụ mã nguồn mở mạnh mẽ cho agent lập trình chạy trên terminal.
 - Jcode tối ưu hóa hiệu năng vượt trội, giảm mức tiêu thụ RAM xuống chỉ còn 27.8 MB cho một phiên hoạt động.
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways|RTK]] hoạt động như một CLI [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] giúp nén đầu ra của terminal, tiết kiệm từ 60% đến 90% lượng token LLM tiêu thụ.
 - Orca đóng vai trò là môi trường phát triển tác vụ (ADE) hỗ trợ chạy song song nhiều agent trên các nhánh git (worktree) khác nhau.
@@ -47,6 +47,7 @@ updated: '2026-08-02'
 - [[2026-07-24_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]]
 - [[Radar — Tài nguyên API và An toàn Bảo mật]]
 - [[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]

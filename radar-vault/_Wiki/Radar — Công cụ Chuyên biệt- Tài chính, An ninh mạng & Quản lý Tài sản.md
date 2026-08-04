@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-31'
+updated: '2026-08-04'
 ---
 
 # Công cụ Chuyên biệt: Tài chính, An ninh mạng & Quản lý Tài sản
@@ -50,6 +50,7 @@ updated: '2026-07-31'
 - [[2026-07-29_radar_nautechsystemsnautilus_trader|nautechsystems/nautilus_trader]] · [link](https://github.com/nautechsystems/nautilus_trader)
 
 ## Liên quan
+- [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống (chi tiết)]]
 - [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]]

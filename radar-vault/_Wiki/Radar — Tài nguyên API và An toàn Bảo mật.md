@@ -25,7 +25,7 @@ updated: '2026-08-03'
 - Public APIs cung cấp danh mục lớn các API miễn phí được kiểm duyệt bởi cộng đồng và APILayer.
 - ESP32 Bit Pirate là công cụ hack phần cứng nguồn mở hỗ trợ giao tiếp và phân tích hầu hết các giao thức số và vô tuyến.
 - HexStrike AI tích hợp hơn 150 công cụ bảo mật vào giao thức MCP để AI agent tự động thực hiện pentest.
-- Trail of Bits cung cấp các kỹ năng phân tích an toàn mã nguồn và hợp đồng thông minh cho Claude Code.
+- Trail of Bits cung cấp các kỹ năng [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn|phân tích an toàn]] mã nguồn và hợp đồng thông minh cho Claude Code.
 - [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)|reverse-skill]] giải quyết vấn đề AI agent thiếu định hướng khi thực hiện các tác vụ dịch ngược và giải CTF.
 
 ## Chi tiết

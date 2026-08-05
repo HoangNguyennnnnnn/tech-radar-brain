@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-04
+updated: '2026-08-05'
 ---
 
 # Công cụ Tiện ích, Bảo mật và Quản lý Dự án — Chi tiết
@@ -40,3 +40,6 @@ updated: 2026-08-04
 - [[2026-08-03_radar_gitroomhqpostiz-app|gitroomhq/postiz-app]] · [link](https://github.com/gitroomhq/postiz-app)
 - [[2026-08-03_radar_marktextmarktext|marktext/marktext]] · [link](https://github.com/marktext/marktext)
 - [[2026-08-02_radar_usekaneokaneo|usekaneo/kaneo]] · [link](https://github.com/usekaneo/kaneo)
+
+## Liên quan
+- [[Radar — Bảo mật, OSINT & Công cụ Hacking]]

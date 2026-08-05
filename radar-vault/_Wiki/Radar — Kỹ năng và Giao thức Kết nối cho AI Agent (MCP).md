@@ -24,7 +24,7 @@ updated: '2026-08-04'
 ## Điểm chính
 
 - Sự phát triển mạnh mẽ của Model Context Protocol (MCP) và các gói kỹ năng (skills) giúp AI Agent tương tác trực tiếp với các hệ thống bên ngoài.
-- Open Brain (OB1) xây dựng lớp hạ tầng bộ nhớ dùng chung (vector search và giao thức mở) để mọi công cụ AI (Claude, ChatGPT, Cursor) có chung một ký ức về người dùng.
+- [[Radar — Hạ tầng & Điều phối AI Agent|Open Brain]] (OB1) xây dựng lớp hạ tầng bộ nhớ dùng chung (vector search và giao thức mở) để mọi công cụ AI (Claude, ChatGPT, Cursor) có chung một ký ức về người dùng.
 - agentmemory cung cấp bộ nhớ dài hạn cho các tác tử lập trình, tích hợp cơ chế chấm điểm độ tin cậy, vòng đời dữ liệu và tìm kiếm lai (hybrid search).
 - k-skill mang đến bộ kỹ năng nội địa hóa cho người dùng Hàn Quốc, cho phép AI Agent tự động đặt vé tàu SRT/KTX, tra cứu KakaoTalk, chính phủ điện tử.
 - Trail of Bits và reverse-skill cung cấp các gói kỹ năng chuyên sâu về bảo mật, kiểm thử xâm nhập và kỹ thuật ngược (reverse engineering) cho Claude Code và Cursor.

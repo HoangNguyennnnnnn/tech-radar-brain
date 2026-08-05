@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-31
+updated: '2026-08-05'
 ---
 
 # Công cụ Chuyên biệt: Tài chính, An ninh mạng & Quản lý Tài sản — Chi tiết
@@ -36,3 +36,6 @@ updated: 2026-07-31
 - [[2026-07-30_radar_paperswithbacktestawesome-syst|paperswithbacktest/awesome-systematic-trading]] · [link](https://github.com/paperswithbacktest/awesome-systematic-trading)
 - [[2026-07-29_radar_seerr-teamseerr|seerr-team/seerr]] · [link](https://github.com/seerr-team/seerr)
 - [[2026-07-29_radar_nautechsystemsnautilus_trader|nautechsystems/nautilus_trader]] · [link](https://github.com/nautechsystems/nautilus_trader)
+
+## Liên quan
+- [[Radar — Tích hợp Tài chính, Giao dịch & Dữ liệu thị trường]]

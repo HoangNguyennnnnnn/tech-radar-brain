@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-03'
+updated: '2026-08-05'
 ---
 
 # Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) — Chi tiết
@@ -39,4 +39,5 @@ updated: '2026-08-03'
 - [[2026-08-01_radar_bojieliai-agent-book|bojieli/ai-agent-book]] · [link](https://github.com/bojieli/ai-agent-book)
 
 ## Liên quan
+- [[Radar — Hạ tầng & Điều phối AI Agent]]
 - [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)]]

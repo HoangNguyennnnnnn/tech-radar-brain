@@ -1,0 +1,154 @@
+---
+type: rss-capture
+created: 2026-08-05
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://github.com/meshery/meshery
+---
+
+# meshery/meshery
+
+> Nguồn: https://github.com/meshery/meshery
+
+Meshery, the cloud native manager 
+ 
+ 
+ 
+ 
+ 
+ If you like Meshery, please ★ this repository to show your support! 🤩 
+ MESHERY IS A CLOUD NATIVE COMPUTING FOUNDATION PROJECT 
+ 
+ 
+ A self-service engineering platform, Meshery , is the open source, cloud native manager that enables the design and management of all Kubernetes-based infrastructure and applications (multi-cloud). As an extensible platform, Meshery offers visual and collaborative GitOps, freeing you from the chains of YAML while managing Kubernetes multi-cluster deployments. 
+ 
+ Try Meshery in your browser using the Cloud Native Playground ( teaser video ) 
+ 
+ 
+ 
+ Functionality 
+ Infrastructure Lifecycle Management 
+ Meshery manages the configuration, deployment, and operation of your Cloud services and Kubernetes clusters while supporting hundreds of different types of cloud native infrastructure integrations. Meshery supports 380+ integrations . 
+ 
+ 
+ Find infrastructure configuration patterns in Meshery's catalog of curated design templates filled with configuration best practices. 
+ Multiple Kubernetes Clusters and Multiple Clouds 
+ Meshery provides a single pane of glass to manage multiple Kubernetes clusters across any infrastructure, including various cloud providers. Meshery enables consistent configuration, operation, and observability across your entire Kubernetes landscape. 
+ Dry-run your deployments 
+ Meshery leverages Kubernetes' built-in dry-run capabilities to allow you to simulate deployments without actually applying the changes to your cluster. This enables you to: Validate configurations: Ensure your deployment specifications (e.g., YAML manifests, Helm charts, Meshery Designs) are syntactically correct and will be accepted by the Kubernetes API server. 
+ Identify potential issues: Detect errors in your configurations, such as invalid resource definitions, missing fields, or API version mismatches, before they impact your live environment. 
+ Preview changes: Understand the objects that Kubernetes would create or modify during a real deployment. 
+ Integrate with CI/CD: Incorporate dry-run as a step in your continuous integration and continuous delivery pipelines to automate pre-deployment checks and prevent faulty deployments. 
+ By providing this dry-run functionality, Meshery helps you increase the reliability and stability of your Kubernetes deployments by catching potential problems early in the development and deployment process. 
+ Visually and collaboratively manage your infrastructure 
+ Using a GitOps-centric approach, visually and collaboratively design and manage your infrastructure and microservices. Meshery intelligently infers the manner in which each resource interrelates with each other. Meshery supports a broad variety of built-in relationships between components, which you can use to create your own custom relationships. 
+ Context-Aware Policies For Applications 
+ Leverage built-in relationships to enforce configuration best practices consistently from code to Kubernetes. Configure your infrastructure with confidence without needing to know or write Open Policy Agent's Rego query language. 
+ Workspaces: Your team's Google Drive for cloud native projects 
+ Workspaces let you organize your work and serve as the central point of collaboration for you and your teams and a point of access control to Environments and their resources. 
+ Manage your connections with Environments 
+ Environments make it easier for you to manage, share, and work with a collection of resources as a group, instead of dealing with all your Connections and Credentials on an individual basis. 
+ See changes to your infra before you merge 
+ Get snapshots of your infrastructure directly in your PRs. Preview your deployment, view changes pull request-to-pull request and get infrastructure snapshots within your PRs by connecting Meshery to your GitHub repositories. 
+ Platform Engineering with Meshery's Extension Points 
+ Extend Meshery as your self-service engineering platform by taking advantage of its vast set of extensibility features , including gRPC adapters, hot-loadable React packages and Golang plugins, subscriptions on NATS topics, and consumable and extendable API interfaces via REST and GraphQL. The great number of extension points in Meshery make it ideal as the foundation of your internal developer platform. 
+ Access the Cloud Native Patterns for Kubernetes 
+ Design and manage all of your cloud native infrastructure using the design configurator in Meshery or start from a template using the patterns from the catalog . 
+ Meshery offers robust capabilities for managing multiple tenants within a shared Kubernetes infrastructure. Meshery provides the tools and integrations necessary to create a secure, isolated, and manageable multi-tenant environments, allowing multiple teams or organizations with granular control over their role-based access controls. 
+ Meshery's "multi-player" functionality refers to its collaborative features that enable multiple users to interact with and manage cloud native infrastructure simultaneously. This is primarily facilitated through Meshery extensions. 
+ Performance Management 
+ Meshery offers load generation and performance characterization to help you assess and optimize the performance of your applications and infrastructure. 
+ Create and reuse performance profiles for consistent characterization of the configuration of your infrastructure in context of how it performs. 
+ Manage the performance of your infrastructure and its workloads 
+ Baseline and track your cloud native performance from release to release. 
+ Use performance profiles to track the historical performance of your workloads. 
+ Track your application performance from version to version. 
+ Understand behavioral differences between cloud native network functions. 
+ Compare performance across infrastructure deployments. 
+ Load Generation and Microservice Performance Characterization 
+ Load Generation: Meshery uses the Fortio load generator to drive performance tests, with a pluggable load generator interface for extensibility. 
+ Configurable Performance Profiles: Meshery provides a highly configurable set of load profiles with tunable facets, enabling users to generate TCP, gRPC, and HTTP load. You can customize parameters such as duration, concurrent threads, concurrent generators, and load generator type. 
+ Statistical Analysis: Meshery performs statistical analysis on the results of performance tests, presenting data in the form of histograms with latency buckets. Understand the distribution of response times and identify potential bottlenecks. 
+ Comparison of Test Results: Meshery enables you to compare the difference in request performance (latency and throughput) between independent performance tests. Save your load test configurations as Performance Profiles, making it easy to rerun tests with the same settings and track performance variations over time. 
+ Kubernetes Cluster and Workload Metrics: Meshery connects to one or more Prometheus servers to gather both cluster and application metrics. Meshery also integrates with Grafana, allowing you to import your existing dashboards and visualize performance data. 
+ In an effort to produce infrastructure agnostic tooling, Meshery uses the Cloud Native Performance specification as a common format to capture and measure your infrastructure's performance against a universal cloud native performance index. Meshery participates in advancing cloud native infrastructure adoption through the standardization of APIs. Meshery enables you to measure the value provided by Docker, Kubernetes, or other cloud native infrastructure in the context of the overhead incurred. 
+ Get Started with Meshery 
+ 
+ Using `mesheryctl` 
+ Meshery runs as a set of containers inside or outside of your Kubernetes clusters. 
+ curl -L https://meshery.io/install | bash - Use the quick start guide. 
+ See all supported platforms See the getting started section to quickly deploy Meshery on any of these supported platforms: 
+ Platform Supported? 
+ Docker ✔️ 
+ Docker - Docker App ✔️ 
+ Docker - Docker Extension ✔️ 
+ Kubernetes ✔️ 
+ Kubernetes - AKS ✔️ 
+ Kubernetes - Docker Desktop ✔️ 
+ Kubernetes - EKS ✔️ 
+ Kubernetes - GKE ✔️ 
+ Kubernetes - Helm ✔️ 
+ Kubernetes - kind ✔️ 
+ Kubernetes - Minikube ✔️ 
+ Kubernetes - OpenShift ✔️ 
+ Kubernetes - Rancher ✔️ 
+ Linux ✔️ 
+ Mac ✔️ 
+ Mac - Homebrew ✔️ 
+ Windows ✔️ 
+ Scoop ✔️ 
+ WSL2 ✔️ 
+ Raspberry Pi In Progress 
+ Meshery documentation offers thorough installation guides for your platform of choice. 
+ 
+ 
+ Join the Meshery community 
+ Our projects are community-built and welcome collaboration. 👍 Be sure to see the Contributor Journey Map and Community Handbook for a tour of resources available to you. Jump into community Slack or discussion forum to participate. 
+ 
+ Find your MeshMate 
+ MeshMates are experienced Meshery community members, who will help you learn your way around, discover live projects, and expand your community network. Connect with a MeshMate today! 
+ Learn more about the MeshMates program. 
+ 
+ 
+ 
+ 
+ 
+ ✔️ Join any or all of the weekly meetings on community calendar . 
+ ✔️ Watch community meeting recordings . 
+ ✔️ Fill-in a member form and gain access to community resources. 
+ ✔️ Discuss in the community forum . 
+ ✔️ Explore more in the community handbook . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Not sure where to start? Grab an open issue with the help-wanted label . 
+ 
+ 
+ 
+ Contributing 
+ Please do! We're a warm and welcoming community of open source contributors. Please join. All types of contributions are welcome. Be sure to read the Contributor Guides for a tour of resources available to you and how to get started. 
+ Naming conventions. This repository adheres to the canonical camelCase-wire identifier-naming contract shared across the Meshery ecosystem. See the identifier-naming contributor guide in meshery/schemas for the full reader-friendly directory (26-row naming table with before/after and do/don't examples). Repo-specific mandates live in AGENTS.md § Identifier Naming Conventions . 
+ Cloning this repository (sparse clone recommended) 
+ This repository is large - a full clone is tens of gigabytes and grows over time, mostly from the generated model registry ( models/ , 400+ models) and archived documentation snapshots ( docs/static/v*/ ). Unless you specifically need those, clone sparsely to get a working tree a fraction of the size while keeping the full commit history: 
+ # Blobless partial clone, then check out everything EXCEPT the bulky generated dirs
+git clone --no-checkout --filter=blob:none https://github.com/meshery/meshery.git
+cd meshery
+git sparse-checkout set --no-cone \
+ '/*' \
+ '!/models/*' '/models/meshery-core/' '/models/kubernetes/' \
+ '!/docs/static/v0.8/'
+git checkout master This keeps only the meshery-core and kubernetes models and the latest docs snapshot ( docs/static/v0.9 ). Git fetches any excluded file on demand, so nothing is permanently lost. See the Contributing guide for how to re-include a directory later. 
+ 
+ Stargazers 
+ If you like Meshery, please ★ star this repository to show your support! 🤩 
+ 
+ License 
+ This repository and site are available as open-source under the terms of the Apache 2.0 License . 
+ Software Bill of Materials (SBOM) 
+ Meshery's Software Bill of Materials (SBOM) is available as a build artifact.

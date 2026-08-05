@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-04'
+updated: '2026-08-05'
 ---
 
 # Công cụ Tiện ích, Bảo mật và Quản lý Dự án
@@ -25,9 +25,9 @@ updated: '2026-08-04'
 
 - Sự xuất hiện của các công cụ quản lý, tự động hóa và bảo mật đề cao tính riêng tư, mã nguồn mở và khả năng tự lưu trữ (self-hosting).
 - hackingtool tích hợp lớp AI hướng dẫn bằng tiếng Anh tự nhiên cho hơn 215 công cụ kiểm thử bảo mật thuộc 21 danh mục khác nhau.
-- Wealthfolio là ứng dụng theo dõi tài chính cá nhân ưu tiên lưu trữ cục bộ (local-first), không yêu cầu tài khoản đám mây và hỗ trợ đồng bộ hóa tùy chọn qua Wealthfolio Connect.
+- Wealthfolio là ứng dụng theo dõi tài chính cá nhân ưu tiên lưu trữ cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]), không yêu cầu tài khoản đám mây và hỗ trợ đồng bộ hóa tùy chọn qua Wealthfolio Connect.
 - Kaneo mang đến giải pháp quản lý dự án tối giản, loại bỏ các tính năng rườm rà và thông báo thừa để tối ưu hóa hiệu suất làm việc của đội ngũ.
-- Komodo hỗ trợ xây dựng và triển khai phần mềm không giới hạn số lượng máy chủ, trong khi Prefect điều phối các đường ống dữ liệu (data pipelines) tự động bằng Python.
+- [[Radar — DevOps, Cơ sở dữ liệu & Điều phối quy trình|Komodo]] hỗ trợ xây dựng và triển khai phần mềm không giới hạn số lượng máy chủ, trong khi Prefect điều phối các đường ống dữ liệu (data pipelines) tự động bằng Python.
 
 ## Chi tiết
 
@@ -46,6 +46,8 @@ updated: '2026-08-04'
 - [[2026-08-02_radar_usekaneokaneo|usekaneo/kaneo]] · [link](https://github.com/usekaneo/kaneo)
 
 ## Liên quan
+- [[Radar — Bảo mật, OSINT & Công cụ Hacking]]
+- [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)]]
 - [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết)]]
 - [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản]]

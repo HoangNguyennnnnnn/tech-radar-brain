@@ -23,7 +23,7 @@ updated: '2026-08-03'
 
 ## Điểm chính
 
-- Tencent Cloud ra mắt TencentDB-Agent-Memory, trung tâm quản lý bộ nhớ cấp nhóm cho AI Agent với 4 tài sản bộ nhớ tái sử dụng.
+- Tencent Cloud ra mắt TencentDB-Agent-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], trung tâm quản lý bộ nhớ cấp nhóm cho AI Agent với 4 tài sản bộ nhớ tái sử dụng.
 - ByteDance phát hành [[Radar — Hệ điều hành và Khung quản lý AI Agent|DeerFlow]] 2.0, viết lại hoàn toàn khung vận hành SuperAgent hỗ trợ các tác vụ dài hạn (long-horizon).
 - LangChain giới thiệu [[Radar — Công cụ Lập trình AI và Coding Agents|Deep Agents]], khung vận hành agent tích hợp sẵn (batteries-included) chạy trên nền [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)|LangGraph]].
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)|CocoIndex]] cung cấp công cụ cập nhật ngữ cảnh gia tăng (incremental engine) liên tục cho AI Agent từ nhiều nguồn dữ liệu.

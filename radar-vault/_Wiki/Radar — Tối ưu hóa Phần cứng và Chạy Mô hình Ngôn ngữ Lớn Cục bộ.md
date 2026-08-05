@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-04'
+updated: '2026-08-05'
 ---
 
 # Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ
@@ -26,7 +26,7 @@ updated: '2026-08-04'
 - Các giải pháp đột phá giúp chạy và huấn luyện các mô hình ngôn ngữ lớn (LLM) trên phần cứng tiêu dùng hoặc thiết bị giới hạn bộ nhớ đồ họa (VRAM).
 - AirLLM cho phép chạy mô hình Kimi K3 (2.8T tham số) trên một GPU duy nhất với dưới 4GB VRAM bằng cách truyền tải (stream) từng chuyên gia (expert) của kiến trúc MoE.
 - Unsloth Studio (Beta) hỗ trợ chạy và huấn luyện cục bộ các mô hình văn bản, âm thanh, nhúng và thị giác (Gemma 4, Qwen3.6, DeepSeek-V4) trên Windows, Linux và macOS.
-- DwarfStar (ds4) là công cụ suy luận cục bộ siêu nhỏ gọn, tối ưu hóa riêng cho DeepSeek V4 Flash và Pro trên các nền tảng Metal, CUDA và ROCm.
+- DwarfStar (ds4) là công cụ suy luận cục bộ siêu nhỏ gọn, tối ưu hóa riêng cho [[Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ|DeepSeek V4]] Flash và Pro trên các nền tảng Metal, CUDA và ROCm.
 
 ## Chi tiết
 
@@ -38,6 +38,7 @@ updated: '2026-08-04'
 - [[2026-08-03_radar_unslothaiunsloth|unslothai/unsloth]] · [link](https://github.com/unslothai/unsloth)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)]]
 - [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]

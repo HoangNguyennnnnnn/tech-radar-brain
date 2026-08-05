@@ -14,7 +14,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-30'
+updated: '2026-08-05'
 ---
 
 # Công cụ tiện ích nguồn mở & An ninh mạng
@@ -44,6 +44,7 @@ updated: '2026-07-30'
 - [[2026-07-24_radar_Tell_HN_Namecheap_gave_my_acco|Tell HN: Namecheap gave my account to an unverified third party]] · [link](https://news.ycombinator.com/item?id=49028037) · 📅 Thu, 23 Jul 2026 21:05:29 +0000
 
 ## Liên quan
+- [[Radar — Công cụ Truyền thông, Giải trí & Giả lập]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích]]
 - [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]

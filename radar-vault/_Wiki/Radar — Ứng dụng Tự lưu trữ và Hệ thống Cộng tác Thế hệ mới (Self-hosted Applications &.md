@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-26'
+updated: '2026-08-05'
 ---
 
 # Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &
@@ -51,6 +51,7 @@ updated: '2026-07-26'
 - [[2026-07-26_radar_blockbuzz|block/buzz]] · [link](https://github.com/block/buzz)
 
 ## Liên quan
+- [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted) (chi tiết)]]

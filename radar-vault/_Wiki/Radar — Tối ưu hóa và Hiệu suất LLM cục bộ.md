@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-03'
+updated: '2026-08-05'
 ---
 
 # Tối ưu hóa và Hiệu suất LLM cục bộ
@@ -38,6 +38,7 @@ updated: '2026-08-03'
 - [[2026-07-24_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ]]
 - [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)]]
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]]
 - [[Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ]]

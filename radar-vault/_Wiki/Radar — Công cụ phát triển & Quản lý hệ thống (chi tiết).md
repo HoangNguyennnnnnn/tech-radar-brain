@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-08-02'
+updated: '2026-08-05'
 ---
 
 # Công cụ phát triển & Quản lý hệ thống — Chi tiết
@@ -36,5 +36,6 @@ Nhóm này bao gồm các công cụ nền tảng cho lập trình viên. Đáng
 - [[2026-07-28_radar_puppeteerpuppeteer|puppeteer/puppeteer]] · [link](https://github.com/puppeteer/puppeteer)
 
 ## Liên quan
+- [[Radar — DevOps, Cơ sở dữ liệu & Điều phối quy trình]]
 - [[Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes]]
 - [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản]]

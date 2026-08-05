@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-04'
+updated: '2026-08-05'
 ---
 
 # Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động
@@ -37,6 +37,7 @@ updated: '2026-08-04'
 - [[2026-08-03_radar_ArnasDonwacrm|ArnasDon/wacrm]] · [link](https://github.com/ArnasDon/wacrm)
 
 ## Liên quan
+- [[Radar — Tích hợp Tài chính, Giao dịch & Dữ liệu thị trường]]
 - [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết)]]
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]]
 - [[Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer)]]

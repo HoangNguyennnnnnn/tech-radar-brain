@@ -1,0 +1,40 @@
+---
+aliases:
+- InvokeAI
+- Scientific Agent Skills
+- VideoLingo
+- WhisperX
+source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-08-05'
+---
+
+# Công cụ AI cho Truyền thông & Khoa học
+
+> 📄 Thông tin · 3 nguồn · 🗓 🆕 Mới 2026-08-05
+
+## Điểm chính
+
+- InvokeAI cung cấp công cụ sáng tạo chuyên nghiệp cho các mô hình Stable Diffusion với giao diện WebUI tiên tiến và Unified Canvas.
+- VideoLingo là hệ thống dịch thuật, tạo phụ đề và lồng tiếng video tự động đạt tiêu chuẩn chất lượng của Netflix.
+- Scientific Agent Skills cung cấp thư viện 158 kỹ năng nghiên cứu và kết nối với hơn 100 cơ sở dữ liệu khoa học cho các AI agent.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Công cụ AI cho Truyền thông & Khoa học (chi tiết)|Công cụ AI cho Truyền thông & Khoa học — chi tiết]]
+
+## Nguồn (3)
+- [[2026-08-05_radar_invoke-aiInvokeAI|invoke-ai/InvokeAI]] · [link](https://github.com/invoke-ai/InvokeAI)
+- [[2026-08-05_radar_K-Dense-AIscientific-agent-ski|K-Dense-AI/scientific-agent-skills]] · [link](https://github.com/K-Dense-AI/scientific-agent-skills)
+- [[2026-08-04_radar_HuanshereVideoLingo|Huanshere/VideoLingo]] · [link](https://github.com/Huanshere/VideoLingo)
+
+## Liên quan
+- [[Radar — Nội dung & Ứng dụng AI thực tế]]
+- [[Radar — AI trong Khoa học, Y tế và Đời sống]]
+- [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện]]

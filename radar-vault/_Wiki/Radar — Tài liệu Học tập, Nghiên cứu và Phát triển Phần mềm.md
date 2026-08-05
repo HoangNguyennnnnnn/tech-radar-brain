@@ -12,7 +12,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-04'
+updated: '2026-08-05'
 ---
 
 # Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm
@@ -40,6 +40,7 @@ updated: '2026-08-04'
 - [[2026-08-03_radar_SimplifyJobsSummer2027-Interns|SimplifyJobs/Summer2027-Internships]] · [link](https://github.com/SimplifyJobs/Summer2027-Internships)
 
 ## Liên quan
+- [[Radar — Giáo dục & Hướng dẫn lập trình]]
 - [[Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết)]]
 - [[Radar — Giáo dục công nghệ & Mã nguồn lịch sử (chi tiết)]]
 - [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &]]

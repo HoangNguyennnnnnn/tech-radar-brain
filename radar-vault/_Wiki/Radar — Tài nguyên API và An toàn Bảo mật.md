@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-08-03'
+updated: '2026-08-05'
 ---
 
 # Tài nguyên API và An toàn Bảo mật
@@ -40,6 +40,7 @@ updated: '2026-08-03'
 - [[2026-08-02_radar_zhaoxuya520reverse-skill|zhaoxuya520/reverse-skill]] · [link](https://github.com/zhaoxuya520/reverse-skill)
 
 ## Liên quan
+- [[Radar — Bảo mật, OSINT & Công cụ Hacking]]
 - [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết)]]

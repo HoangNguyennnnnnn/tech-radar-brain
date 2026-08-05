@@ -2062,3 +2062,45 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-04] link | 35 link / 28 trang
 → cascade T0/T1 · 98 gray
+
+## [2026-08-05] radar | 12 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-05] evolve | Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal
+→ nối Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer, Radar — Công cụ Lập trình và Trợ lý AI cho Terminal, Radar — Công cụ Lập trình AI và Coding Agents
+
+## [2026-08-05] evolve | Radar — Hạ tầng & Điều phối AI Agent
+→ nối Radar — Hệ điều hành và Khung quản lý AI Agent, Radar — Hệ điều hành và Khung quản lý AI Agent (chi tiết), Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) (chi tiết)
+
+## [2026-08-05] evolve | Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ
+→ nối Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ, Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ (chi tiết), Radar — Tối ưu hóa và Hiệu suất LLM cục bộ
+
+## [2026-08-05] evolve | Radar — Giám sát & Đánh giá LLM (LLM Observability)
+→ nối Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ, Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết), Radar — Công cụ & Khung phát triển AI Agent cho Lập trình
+
+## [2026-08-05] evolve | Radar — Hệ sinh thái Rust & Lập trình hệ thống
+→ nối Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết), Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust, Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)
+
+## [2026-08-05] evolve | Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)
+→ nối Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án, Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications & (chi tiết), Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &
+
+## [2026-08-05] evolve | Radar — Công cụ AI cho Truyền thông & Khoa học
+→ nối Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện, Radar — AI trong Khoa học, Y tế và Đời sống, Radar — Nội dung & Ứng dụng AI thực tế
+
+## [2026-08-05] evolve | Radar — Tích hợp Tài chính, Giao dịch & Dữ liệu thị trường
+→ nối Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động, Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản (chi tiết), Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản
+
+## [2026-08-05] evolve | Radar — Bảo mật, OSINT & Công cụ Hacking
+→ nối Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án (chi tiết), Radar — Tài nguyên API và An toàn Bảo mật, Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án
+
+## [2026-08-05] evolve | Radar — Giáo dục & Hướng dẫn lập trình
+→ nối Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết), Radar — Giáo dục công nghệ & Mã nguồn lịch sử (chi tiết), Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm
+
+## [2026-08-05] evolve | Radar — Công cụ Truyền thông, Giải trí & Giả lập
+→ nối Radar — Công cụ AI cho Truyền thông & Khoa học (chi tiết), Radar — Công cụ tiện ích nguồn mở & An ninh mạng, Radar — Công cụ phát triển & Quản lý hệ thống
+
+## [2026-08-05] evolve | Radar — DevOps, Cơ sở dữ liệu & Điều phối quy trình
+→ nối Radar — Công cụ phát triển & Quản lý hệ thống (chi tiết), Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại (chi tiết), Radar — Công cụ phát triển & Quản lý hệ thống
+
+## [2026-08-05] link | 32 link / 28 trang
+→ cascade T0/T1 · 110 gray

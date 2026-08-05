@@ -24,7 +24,7 @@ updated: '2026-08-02'
 
 - Hugging Face phát triển `speech-to-speech`, đường ống tác vụ giọng nói độ trễ thấp (VAD -> STT -> LLM -> TTS) tương thích với WebSocket API của OpenAI Realtime.
 - `Meetily` là trợ lý cuộc họp nguồn mở, bảo mật cao, chạy 100% cục bộ trên macOS và Windows sử dụng Parakeet/Whisper để dịch và Ollama để tóm tắt.
-- Cả hai dự án đều nhấn mạnh xu hướng xử lý giọng nói cục bộ (local-first) để đảm bảo chủ quyền dữ liệu và giảm thiểu độ trễ.
+- Cả hai dự án đều nhấn mạnh xu hướng xử lý giọng nói cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) để đảm bảo chủ quyền dữ liệu và giảm thiểu độ trễ.
 
 ## Chi tiết
 

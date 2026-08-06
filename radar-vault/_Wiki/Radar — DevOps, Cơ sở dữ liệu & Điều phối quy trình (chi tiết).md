@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-05
+updated: '2026-08-06'
 ---
 
 # DevOps, Cơ sở dữ liệu & Điều phối quy trình — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-08-05
 - [[2026-08-05_radar_reacherhqcheck-if-email-exists|reacherhq/check-if-email-exists]] · [link](https://github.com/reacherhq/check-if-email-exists)
 - [[2026-08-04_radar_moghtechkomodo|moghtech/komodo]] · [link](https://github.com/moghtech/komodo)
 - [[2026-08-04_radar_PrefectHQprefect|PrefectHQ/prefect]] · [link](https://github.com/PrefectHQ/prefect)
+
+## Liên quan
+- [[Radar — Hạ tầng dữ liệu thời gian thực và Quản lý đám mây]]

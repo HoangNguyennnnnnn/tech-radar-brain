@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-05
+updated: '2026-08-06'
 ---
 
 # Trợ lý lập trình AI & Công cụ phát triển trên Terminal — Chi tiết
@@ -26,7 +26,7 @@ updated: 2026-08-05
   - *DeepSeek-Reasonix* là một agent viết bằng Go, được thiết kế xung quanh tính năng bộ nhớ đệm tiền tố (prefix-cache) của DeepSeek để giữ chi phí token ở mức thấp trong các phiên làm việc kéo dài.
   - *oh-my-pi (omp.sh)* là một agent dòng lệnh mạnh mẽ viết bằng Rust (~55k dòng mã nguồn), tích hợp sẵn 14 thao tác LSP, 28 thao tác DAP và tự động tạo tập lệnh hoàn thành lệnh (shell completions).
   - *CodeWhale* là một khung điều phối agent mã nguồn mở viết bằng Rust, hỗ trợ chuyển đổi mô hình linh hoạt qua lệnh `/model` và chạy tương tác trong giao diện TUI hoặc tích hợp vào CI/CD qua lệnh `codewhale exec`.
-- **gstack**: Bộ công cụ gồm 23 công cụ được định cấu hình sẵn theo thiết lập thực tế của Garry Tan (CEO Y Combinator) để tối ưu hóa quy trình làm việc với Claude Code.
+- **[[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal|gstack]]**: Bộ công cụ gồm 23 công cụ được định cấu hình sẵn theo thiết lập thực tế của Garry Tan (CEO Y Combinator) để tối ưu hóa quy trình làm việc với Claude Code.
 
 ## Nguồn (9)
 - [[2026-08-05_radar_CodebuffAIcodebuff|CodebuffAI/codebuff]] · [link](https://github.com/CodebuffAI/codebuff)
@@ -38,3 +38,6 @@ updated: 2026-08-05
 - [[2026-08-04_radar_garrytangstack|garrytan/gstack]] · [link](https://github.com/garrytan/gstack)
 - [[2026-08-04_radar_can1357oh-my-pi|can1357/oh-my-pi]] · [link](https://github.com/can1357/oh-my-pi)
 - [[2026-08-04_radar_HmbownCodeWhale|Hmbown/CodeWhale]] · [link](https://github.com/Hmbown/CodeWhale)
+
+## Liên quan
+- [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh]]

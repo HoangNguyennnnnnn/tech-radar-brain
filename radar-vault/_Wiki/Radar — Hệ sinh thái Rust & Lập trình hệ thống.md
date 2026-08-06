@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-05'
+updated: '2026-08-06'
 ---
 
 # Hệ sinh thái Rust & Lập trình hệ thống
@@ -24,9 +24,9 @@ updated: '2026-08-05'
 ## Điểm chính
 
 - Rustlings cung cấp các bài tập nhỏ giúp người học làm quen với việc đọc và viết mã nguồn Rust song song với sách hướng dẫn chính thức.
-- Cargo và Clippy là các công cụ cốt lõi của hệ sinh thái Rust để quản lý gói, biên dịch và phân tích tĩnh mã nguồn (với hơn 800 lints).
+- [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust|Cargo]] và Clippy là các công cụ cốt lõi của hệ sinh thái Rust để quản lý gói, biên dịch và phân tích tĩnh mã nguồn (với hơn 800 lints).
 - Wasmtime là trình chạy WebAssembly độc lập, nhẹ, bảo mật và tuân thủ các tiêu chuẩn chung.
-- Các thư viện đồ họa và giao diện như wgpu (API đồ họa thuần Rust), [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust|egui]] (thư viện GUI chế độ tức thời), và forge3d (trình kết xuất 3D WebGPU cho Python) thể hiện sức mạnh xử lý đồ họa của Rust.
+- Các thư viện đồ họa và giao diện như wgpu (API đồ họa thuần Rust), [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust|egui]] (thư viện GUI chế độ tức thời), và [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust|forge3d]] (trình kết xuất 3D WebGPU cho Python) thể hiện sức mạnh xử lý đồ họa của Rust.
 - Turborepo (hệ thống build hiệu năng cao cho JS/TS) và WezTerm (trình giả lập terminal tăng tốc bằng GPU) là các ứng dụng thực tế nổi bật viết bằng Rust.
 - pdf-inspector là thư viện Rust tốc độ cao giúp phân loại và trích xuất văn bản PDF (phát hiện PDF dạng quét vs văn bản) trong dưới 200ms mà không cần OCR.
 
@@ -49,6 +49,7 @@ updated: '2026-08-05'
 - [[2026-08-04_radar_emilkegui|emilk/egui]] · [link](https://github.com/emilk/egui)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết)]]

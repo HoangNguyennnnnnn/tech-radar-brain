@@ -23,7 +23,7 @@ updated: '2026-07-25'
 - **Agent4cs**: Hệ thống đa tác nhân giúp tóm tắt các kho mã nguồn phân cấp lớn, tăng độ bao phủ từ khóa lên tới 38% so với các phương pháp prompt truyền thống.
 - **BOUNDARY_SYNC**: Giao thức đo lường sự hội tụ biểu diễn (coupling) giữa các tác nhân LLM khi giao tiếp, phát hiện ra rằng giao tiếp bằng văn bản và hình ảnh gây ra sự đồng nhất hóa (homogenization).
 - **ATMA**: Lớp phủ nhận biết trạng thái giúp giải quyết lỗi "bộ nhớ ma" (ghost memory) — hiện tượng thông tin cũ và mới bị trộn lẫn trong bộ nhớ dài hạn của tác nhân.
-- **OPINE-World & COMFYCLAW**: Các hệ thống tác nhân tự học mô hình thế giới dạng lập trình trực tuyến (giải 20/25 game ARC-AGI-3) và tự tiến hóa kỹ năng điều khiển quy trình tạo ảnh phức tạp trên ComfyUI.
+- **OPINE-World & COMFYCLAW**: Các hệ thống tác nhân tự học mô hình thế giới dạng lập trình trực tuyến (giải 20/25 game ARC-AGI-3) và tự tiến hóa kỹ năng điều khiển quy trình tạo ảnh phức tạp trên [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh|ComfyUI]].
 
 ## Chi tiết
 

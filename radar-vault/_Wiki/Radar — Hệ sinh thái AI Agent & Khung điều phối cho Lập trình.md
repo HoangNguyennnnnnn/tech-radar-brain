@@ -11,7 +11,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-31'
+updated: '2026-08-06'
 ---
 
 # Hệ sinh thái AI Agent & Khung điều phối cho Lập trình
@@ -44,6 +44,7 @@ updated: '2026-07-31'
 - [[2026-07-23_radar_1jehuangjcode|1jehuang/jcode]] · [link](https://github.com/1jehuang/jcode)
 
 ## Liên quan
+- [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent]]
 - [[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]

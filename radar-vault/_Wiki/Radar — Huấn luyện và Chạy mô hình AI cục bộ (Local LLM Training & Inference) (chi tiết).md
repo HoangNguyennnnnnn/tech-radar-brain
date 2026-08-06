@@ -22,7 +22,7 @@ updated: 2026-08-03
   - Hỗ trợ gọi công cụ (tool calling) và tìm kiếm web.
   - Cho phép LLM thử nghiệm mã nguồn trong môi trường sandbox (tương tự Claude artifacts).
   - Cung cấp endpoint API tương thích với OpenAI/Anthropic để kết nối các mô hình cục bộ vào các công cụ như Claude Code hay Codex.
-  - Hỗ trợ xuất mô hình sang định dạng GGUF hoặc 16-bit safetensors.
+  - Hỗ trợ xuất mô hình sang định dạng [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|GGUF]] hoặc 16-bit safetensors.
 
 ---
 

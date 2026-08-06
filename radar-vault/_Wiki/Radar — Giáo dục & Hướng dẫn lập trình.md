@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-05'
+updated: '2026-08-06'
 ---
 
 # Giáo dục & Hướng dẫn lập trình
@@ -37,6 +37,7 @@ updated: '2026-08-05'
 - [[2026-08-04_radar_ankitectsanki|ankitects/anki]] · [link](https://github.com/ankitects/anki)
 
 ## Liên quan
+- [[Radar — Tài liệu đào tạo và Lộ trình học tập cho Kỹ sư phần mềm]]
 - [[Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm]]
 - [[Radar — Giáo dục công nghệ & Mã nguồn lịch sử (chi tiết)]]
 - [[Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết)]]

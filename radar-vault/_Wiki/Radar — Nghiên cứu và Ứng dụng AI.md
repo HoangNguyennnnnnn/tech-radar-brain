@@ -1,4 +1,6 @@
 ---
+aliases:
+- Ứng dụng AI
 source_count: 15
 status: draft
 tags:

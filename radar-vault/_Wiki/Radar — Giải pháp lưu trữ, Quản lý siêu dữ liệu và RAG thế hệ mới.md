@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-08-06'
 ---
 
 # Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới
@@ -41,6 +41,7 @@ updated: '2026-07-28'
 - [[2026-07-27_radar_RyanCodraiturbovec|RyanCodrai/turbovec]] · [link](https://github.com/RyanCodrai/turbovec)
 
 ## Liên quan
+- [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]]
 - [[Radar — Quản lý dữ liệu, Metadata và Phân tích cho AI]]
 - [[Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu (chi tiết)]]
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]

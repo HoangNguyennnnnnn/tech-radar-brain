@@ -12,7 +12,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-05'
+updated: '2026-08-06'
 ---
 
 # Công cụ & Khung phát triển AI Agent cho Lập trình
@@ -46,6 +46,7 @@ updated: '2026-08-05'
 - [[2026-07-23_radar_1jehuangjcode|1jehuang/jcode]] · [link](https://github.com/1jehuang/jcode)
 
 ## Liên quan
+- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]
 - [[Radar — Giám sát & Đánh giá LLM (LLM Observability)]]
 - [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]]
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)]]

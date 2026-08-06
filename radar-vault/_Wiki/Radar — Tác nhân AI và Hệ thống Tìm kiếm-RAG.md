@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-23'
+updated: '2026-08-06'
 ---
 
 # Tác nhân AI và Hệ thống Tìm kiếm/RAG
@@ -38,6 +38,7 @@ updated: '2026-07-23'
 - [[2026-07-18_radar_Eta_Given_Delta_Defining_LLM_T|Eta Given Delta: Defining LLM Tool Efficiency With Marginal Tool Utility]] · [link](https://arxiv.org/abs/2607.14108) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]]
 - [[Radar — Tài liệu, Giáo trình & Học tập Công nghệ]]
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến (chi tiết)]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)]]

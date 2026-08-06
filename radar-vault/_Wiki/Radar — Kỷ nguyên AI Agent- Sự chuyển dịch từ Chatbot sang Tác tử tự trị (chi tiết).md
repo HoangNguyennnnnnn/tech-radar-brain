@@ -33,7 +33,7 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ đã đ�
     * **Agent4cs** sử dụng cấu trúc đa tác nhân (Summarization, Keyword-extraction, QA) để tóm tắt các kho mã nguồn phân cấp lớn theo hướng từ dưới lên.
     * **EO-Agents** tận dụng Đồ thị Tri thức của NASA để tạo ra 160 giả thuyết khoa học có cấu trúc trong các lĩnh vực như băng hà học, sinh thái học nguồn nước.
     * **OPINE-World** cho phép tác nhân tự tổng hợp mô hình thế giới dưới dạng mã nguồn thông qua CEGIS và tương tác trực tuyến, đạt hiệu suất hành động 78.4% so với con người trên ARC-AGI-3.
-    * **COMFYCLAW** biến việc xây dựng quy trình ComfyUI thành bài toán chỉnh sửa đồ thị có kiểu dữ liệu, sử dụng VLM để dịch lỗi hình ảnh thành gợi ý sửa lỗi và tích lũy thành thư viện kỹ năng (Agent Skills) tự tiến hóa.
+    * **COMFYCLAW** biến việc xây dựng quy trình ComfyUI thành bài toán chỉnh sửa đồ thị có kiểu dữ liệu, sử dụng VLM để dịch lỗi hình ảnh thành gợi ý sửa lỗi và tích lũy thành thư viện kỹ năng ([[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent|Agent Skills]]) tự tiến hóa.
     * Nghiên cứu **The Agentic Garden of Forking Paths** chỉ ra các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] có thể tái tạo tới 72% khoảng cách tư tưởng của con người khi phân tích cùng một tập dữ liệu, đồng thời đề xuất chỉ số m-value để đánh giá mức độ cực đoan của các báo cáo phân tích.
 
 - **Sự chuyển dịch của trình duyệt**:

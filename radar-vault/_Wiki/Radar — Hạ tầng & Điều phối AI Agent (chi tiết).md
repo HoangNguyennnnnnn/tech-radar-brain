@@ -20,7 +20,7 @@ updated: 2026-08-05
 - **[[Radar — Hạ tầng & Điều phối AI Agent|Plano]]**: Di chuyển các mối quan tâm cốt lõi khi triển khai agent (như định tuyến agent, ghi vết, bộ lọc an toàn và tương thích mô hình) ra khỏi mã nguồn ứng dụng chính vào một dataplane thống nhất ngoài tiến trình (out-of-process).
 - **Rig**: Thư viện Rust hỗ trợ hơn 20 nhà cung cấp mô hình và 10 tích hợp kho lưu trữ vector dưới một giao diện thống nhất, hỗ trợ cả môi trường Browser-WASM (wasm32-unknown-unknown).
 - **OpenPencil**: Công cụ thiết kế vector AI-native mã nguồn mở đầu tiên hỗ trợ các đội ngũ Agent chạy đồng thời (Concurrent [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Agent Teams]]) để phân rã các trang phức tạp thành các tác vụ không gian phụ và thực thi song song trực tiếp trên live canvas.
-- **LiveKit Agents**: Khung phát triển chuyên dụng để xây dựng các voice AI agent thời gian thực, hỗ trợ WebRTC, tích hợp điện thoại, phát hiện lượt nói bằng mô hình transformer và tương thích giao thức MCP.
+- **[[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiveKit Agents]]**: Khung phát triển chuyên dụng để xây dựng các voice AI agent thời gian thực, hỗ trợ WebRTC, tích hợp điện thoại, phát hiện lượt nói bằng mô hình transformer và tương thích giao thức MCP.
 - **Quản lý đội ngũ Agent**:
   - *Paperclip* hoạt động như một bảng điều khiển quản lý doanh nghiệp AI tự chủ, cho phép phân bổ mục tiêu, ngân sách, giám sát chi phí và phê duyệt công việc của nhiều agent khác nhau (Claude Code, Cursor, OpenClaw).
   - *Sim* cung cấp không gian làm việc để xây dựng trực quan hoặc bằng mã nguồn, kết nối hơn 1.000 tích hợp và quản lý các tác vụ theo lịch trình.

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-29
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-06'
 ---
 
 # Nền tảng & Công cụ quản trị doanh nghiệp — Chi tiết
@@ -29,3 +33,6 @@ Nhóm này bao gồm các nền tảng hạ tầng cốt lõi. **Macro** nổi b
 - [[2026-07-28_radar_jenkinscijenkins|jenkinsci/jenkins]] · [link](https://github.com/jenkinsci/jenkins)
 - [[2026-07-28_radar_nestjsnest|nestjs/nest]] · [link](https://github.com/nestjs/nest)
 - [[2026-07-28_radar_macro-incmacro|macro-inc/macro]] · [link](https://github.com/macro-inc/macro)
+
+## Liên quan
+- [[Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở]]

@@ -29,7 +29,7 @@ updated: '2026-07-31'
 - Composio cung cấp hơn 1000 bộ công cụ được xác thực sẵn và môi trường [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|sandbox]] cho AI Agent hoạt động.
 - Agentgateway đóng vai trò là [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] thế hệ mới hỗ trợ bảo mật, giám sát và quản trị cho giao tiếp Agent-to-LLM, Agent-to-Tool và Agent-to-Agent.
 - BAML là ngôn ngữ lập trình chuyên biệt cho AI Agent với hệ thống kiểu dữ liệu tĩnh tương tự Rust nhưng biên dịch nhanh hơn Go.
-- Model Context Protocol (MCP) có SDK chính thức bằng Rust (RMCP) hỗ trợ runtime bất đồng bộ tokio và đặc tả MCP 2026-07-28.
+- Model Context Protocol (MCP) có SDK chính thức bằng Rust (RMCP) hỗ trợ runtime bất đồng bộ [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust|tokio]] và đặc tả MCP 2026-07-28.
 
 ## Chi tiết
 

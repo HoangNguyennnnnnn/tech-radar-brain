@@ -55,7 +55,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 * **AdaBoosting Text Prompts (Tin 21)**: Phương pháp TPB cải thiện độ chính xác của mô hình thị giác-ngôn ngữ ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]]) bằng cách tập trung vào các mẫu bị phân loại sai.
 * **Multi-Hypothesis TTA (Tin 22)**: Giảm thiểu hiện tượng thiếu đặc tả (underspecification) trong thích ứng thời gian kiểm thử (TTA) bằng cách khám phá đồng thời nhiều quỹ đạo thích ứng.
 * **Tự động hóa phân loại hóa học (Tin 23)**: Hệ thống đa tác nhân LLM tự động viết và xác thực các quy tắc phân loại phản ứng hóa học trên 665.901 bằng sáng chế Mỹ.
-* **Bayesian Uncertainty cho RAG (Tin 46)**: Sử dụng mạng Bayes để lan truyền tín hiệu bất định qua các giai đoạn [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]], đánh giá và tạo lập trong hệ thống Agentic RAG.
+* **Bayesian Uncertainty cho RAG (Tin 46)**: Sử dụng mạng Bayes để lan truyền tín hiệu bất định qua các giai đoạn [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]], đánh giá và tạo lập trong hệ thống [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Agentic RAG]].
 
 ### 6. Y tế, Robot và Công nghệ Mô phỏng
 * **Kiến trúc AEGIS trong chẩn đoán hình ảnh tuyến vú**: AEGIS là kiến trúc dự đoán nhúng chung (JEPA) sử dụng mô hình Vision Transformer được huấn luyện trên 71.103 nghiên cứu lâm sàng từ 14 cơ sở. Mô hình đạt AUC 0,949 cho việc sàng lọc ung thư vú (độ nhạy 93%, độ đặc hiệu 75%) và AUC 0,953 cho phân loại mật độ vú nhị phân, thể hiện khả năng chuyển đổi quần thể tốt khi thử nghiệm zero-shot trên tập dữ liệu VinDr-Mammo của Việt Nam.

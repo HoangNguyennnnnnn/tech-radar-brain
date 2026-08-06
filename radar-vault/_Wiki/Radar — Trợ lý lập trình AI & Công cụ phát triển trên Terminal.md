@@ -26,8 +26,8 @@ updated: '2026-08-05'
 - Codebuff đạt tỷ lệ giải quyết tác vụ 61% so với 53% của Claude Code trên hệ thống đánh giá gồm 175+ tác vụ thực tế.
 - Happy cung cấp ứng dụng di động và web mã hóa đầu-cuối để điều khiển Claude Code và Codex từ xa.
 - Destructive Command Guard (dcg) giúp chặn các lệnh git và shell nguy hiểm từ các AI agent.
-- Graphify và Code-Graph-RAG sử dụng Tree-sitter để phân tích cú pháp cục bộ và chuyển mã nguồn thành đồ thị tri thức (Knowledge Graph).
-- Các trợ lý dòng lệnh như [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal|DeepSeek-Reasonix]], oh-my-pi (omp.sh), và CodeWhale tối ưu hóa chi phí và quy trình làm việc trực tiếp trên terminal.
+- Graphify và Code-Graph-RAG sử dụng Tree-sitter để phân tích cú pháp cục bộ và chuyển mã nguồn thành đồ thị tri thức ([[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]]).
+- Các trợ lý dòng lệnh như [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal|DeepSeek-Reasonix]], oh-my-pi (omp.sh), và [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal|CodeWhale]] tối ưu hóa chi phí và quy trình làm việc trực tiếp trên terminal.
 
 ## Chi tiết
 

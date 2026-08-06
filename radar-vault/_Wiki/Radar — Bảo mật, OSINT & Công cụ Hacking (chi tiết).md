@@ -17,7 +17,7 @@ updated: 2026-08-05
 ## Tổng hợp đầy đủ
 
 - **[[Radar — Bảo mật, OSINT & Công cụ Hacking|Sherlock]]**: Lưu trữ kết quả tìm kiếm dưới dạng tệp văn bản tương ứng với tên người dùng và hỗ trợ các tùy chọn như sử dụng proxy, xuất file CSV/XLSX.
-- **Hackingtool**: Được thiết kế cho các chuyên gia kiểm thử xâm nhập, đội đỏ/đội xanh và nhà nghiên cứu OSINT hoạt động hợp pháp. Lớp AI của công cụ giúp [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] mục tiêu từng bước, tóm tắt phát hiện và dự thảo báo cáo đánh giá mà không tự động thực thi các lệnh nguy hiểm.
+- **Hackingtool**: Được thiết kế cho các chuyên gia kiểm thử xâm nhập, đội đỏ/đội xanh và nhà nghiên cứu [[Radar — Bảo mật, OSINT & Công cụ Hacking|OSINT]] hoạt động hợp pháp. Lớp AI của công cụ giúp [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] mục tiêu từng bước, tóm tắt phát hiện và dự thảo báo cáo đánh giá mà không tự động thực thi các lệnh nguy hiểm.
 
 ## Nguồn (2)
 - [[2026-08-04_radar_sherlock-projectsherlock|sherlock-project/sherlock]] · [link](https://github.com/sherlock-project/sherlock)

@@ -16,7 +16,7 @@ updated: '2026-08-02'
 
 ## Tổng hợp đầy đủ
 
-Lĩnh vực phát triển phần mềm ghi nhận sự thống trị của Rust trong các framework hạ tầng mạng như `Pingora` (Cloudflare) và `Axum` (Tokio-rs). Ở mảng Frontend, các thư viện như `styled-components` và `Ant Design` tiếp tục là tiêu chuẩn cho React, trong khi `Slint` cung cấp giải pháp GUI nhẹ cho cả nhúng và desktop. Công cụ `mise` nổi lên như một giải pháp thay thế hiệu quả để quản lý phiên bản công cụ và biến môi trường, giúp đồng bộ hóa môi trường làm việc giữa các thành viên trong nhóm.
+Lĩnh vực phát triển phần mềm ghi nhận sự thống trị của Rust trong các framework hạ tầng mạng như `Pingora` (Cloudflare) và `Axum` ([[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust|Tokio]]-rs). Ở mảng Frontend, các thư viện như `styled-components` và `Ant Design` tiếp tục là tiêu chuẩn cho React, trong khi `Slint` cung cấp giải pháp GUI nhẹ cho cả nhúng và desktop. Công cụ `mise` nổi lên như một giải pháp thay thế hiệu quả để quản lý phiên bản công cụ và biến môi trường, giúp đồng bộ hóa môi trường làm việc giữa các thành viên trong nhóm.
 
 ## Nguồn (14)
 - [[2026-08-01_radar_actionscheckout|actions/checkout]] · [link](https://github.com/actions/checkout)

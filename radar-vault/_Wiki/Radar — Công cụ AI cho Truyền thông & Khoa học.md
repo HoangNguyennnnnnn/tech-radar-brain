@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-05'
+updated: '2026-08-06'
 ---
 
 # Công cụ AI cho Truyền thông & Khoa học
@@ -23,7 +23,7 @@ updated: '2026-08-05'
 
 - InvokeAI cung cấp công cụ sáng tạo chuyên nghiệp cho các mô hình Stable Diffusion với giao diện WebUI tiên tiến và Unified Canvas.
 - VideoLingo là hệ thống dịch thuật, tạo phụ đề và lồng tiếng video tự động đạt tiêu chuẩn chất lượng của Netflix.
-- Scientific Agent Skills cung cấp thư viện 158 kỹ năng nghiên cứu và kết nối với hơn 100 cơ sở dữ liệu khoa học cho các AI agent.
+- [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt|Scientific Agent Skills]] cung cấp thư viện 158 kỹ năng nghiên cứu và kết nối với hơn 100 cơ sở dữ liệu khoa học cho các AI agent.
 
 ## Chi tiết
 
@@ -35,6 +35,7 @@ updated: '2026-08-05'
 - [[2026-08-04_radar_HuanshereVideoLingo|Huanshere/VideoLingo]] · [link](https://github.com/Huanshere/VideoLingo)
 
 ## Liên quan
+- [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh]]
 - [[Radar — Nội dung & Ứng dụng AI thực tế]]
 - [[Radar — AI trong Khoa học, Y tế và Đời sống]]
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện]]

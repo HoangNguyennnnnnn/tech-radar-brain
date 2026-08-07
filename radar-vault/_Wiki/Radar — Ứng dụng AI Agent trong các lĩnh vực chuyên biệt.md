@@ -12,7 +12,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-07'
 ---
 
 # Ứng dụng AI Agent trong các lĩnh vực chuyên biệt
@@ -21,7 +21,7 @@ updated: '2026-08-06'
 
 ## Điểm chính
 
-- **DeskcommCRM** là hệ điều hành bán hàng nguồn mở tích hợp AI agent tự động chăm sóc và chốt đơn qua WhatsApp.
+- **[[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-|DeskcommCRM]]** là hệ điều hành bán hàng nguồn mở tích hợp AI agent tự động chăm sóc và chốt đơn qua WhatsApp.
 - **video-use** cho phép chỉnh sửa video tự động (cắt khoảng lặng, chỉnh màu, chèn phụ đề) thông qua việc trò chuyện với Claude Code.
 - **OpenPencil** là công cụ thiết kế vector AI-native đầu tiên hỗ trợ các nhóm AI Agent làm việc đồng thời trên cùng một canvas.
 - **[[Radar — Công cụ AI cho Truyền thông & Khoa học|Scientific Agent Skills]]** cung cấp 158 kỹ năng nghiên cứu khoa học và kết nối với hơn 100 cơ sở dữ liệu sinh-hóa-y học cho AI Agent.
@@ -37,6 +37,7 @@ updated: '2026-08-06'
 - [[2026-08-05_radar_K-Dense-AIscientific-agent-ski|K-Dense-AI/scientific-agent-skills]] · [link](https://github.com/K-Dense-AI/scientific-agent-skills)
 
 ## Liên quan
+- [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng (chi tiết)]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]

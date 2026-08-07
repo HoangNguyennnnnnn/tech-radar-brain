@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-07'
 ---
 
 # Tài liệu đào tạo và Lộ trình học tập cho Kỹ sư phần mềm
@@ -36,6 +36,7 @@ updated: '2026-08-06'
 - [[2026-08-05_radar_donnemartinsystem-design-prime|donnemartin/system-design-primer]] · [link](https://github.com/donnemartin/system-design-primer)
 
 ## Liên quan
+- [[Radar — -Tài liệu học tập & Hướng dẫn-]]
 - [[Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm]]
 - [[Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết)]]
 - [[Radar — Giáo dục & Hướng dẫn lập trình]]

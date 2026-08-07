@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-29'
+updated: '2026-08-07'
 ---
 
 # Công cụ phát triển & Hạ tầng phần mềm (Rust-native)
@@ -44,6 +44,7 @@ updated: '2026-07-29'
 - [[2026-07-28_radar_n0-computeriroh|n0-computer/iroh]] · [link](https://github.com/n0-computer/iroh)
 
 ## Liên quan
+- [[Radar — -Công cụ phát triển & Framework Rust-]]
 - [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ]]
 - [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust (chi tiết)]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]

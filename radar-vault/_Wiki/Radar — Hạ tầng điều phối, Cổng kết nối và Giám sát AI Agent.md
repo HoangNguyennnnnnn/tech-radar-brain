@@ -30,7 +30,7 @@ updated: '2026-08-06'
 - **Plano** cung cấp máy chủ proxy và lớp dữ liệu AI-native giúp định tuyến LLM thông minh, giám sát và thiết lập rào cản bảo vệ (guardrails).
 - **LiveKit Agents** là khung phát triển mã nguồn mở chuyên dụng cho các AI agent giao tiếp bằng giọng nói thời gian thực, hỗ trợ WebRTC và điện thoại.
 - **SkyRL** cung cấp thư viện học tăng cường (RL) full-stack và mô-đun hóa dành cho LLM, hỗ trợ Tinker API.
-- **[[Radar — Giám sát & Đánh giá LLM (LLM Observability)|Opik]]** và **PostHog** cung cấp các giải pháp giám sát, truy vết (tracing) và đánh giá toàn diện cho ứng dụng LLM và AI Agent trong môi trường sản xuất.
+- **[[Radar — Giám sát & Đánh giá LLM (LLM Observability)|Opik]]** và **[[Radar — Giám sát & Đánh giá LLM (LLM Observability)|PostHog]]** cung cấp các giải pháp giám sát, truy vết (tracing) và đánh giá toàn diện cho ứng dụng LLM và AI Agent trong môi trường sản xuất.
 
 ## Chi tiết
 

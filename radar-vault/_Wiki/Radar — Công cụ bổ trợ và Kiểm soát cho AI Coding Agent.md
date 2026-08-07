@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-07'
 ---
 
 # Công cụ bổ trợ và Kiểm soát cho AI Coding Agent
@@ -27,7 +27,7 @@ updated: '2026-08-06'
 - **LeanCTX** giúp giảm 60–90% lượng token tiêu thụ cho AI coding agent bằng cách tối ưu hóa và nén ngữ cảnh cục bộ.
 - **Destructive Command Guard (dcg)** ngăn chặn các lệnh shell và git nguy hiểm từ các AI agent như Claude Code, Codex trước khi thực thi.
 - **Agent Skills** cung cấp 8 lệnh slash chuẩn hóa quy trình phát triển phần mềm (từ lập spec đến ship) cho AI agent.
-- **LoopX** đóng vai trò là nhân trạng thái cục bộ giúp quản lý, duy trì mục tiêu và hạn mức (quota) cho các nhóm agent chạy dài hạn.
+- **[[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|LoopX]]** đóng vai trò là nhân trạng thái cục bộ giúp quản lý, duy trì mục tiêu và hạn mức (quota) cho các nhóm agent chạy dài hạn.
 - **Happy** cung cấp ứng dụng di động và web mã hóa đầu cuối để điều khiển Claude Code và Codex từ xa.
 - **Code Puppy** là một AI code agent mã nguồn mở được phát triển độc lập, hỗ trợ DBOS để khôi phục phiên làm việc khi gặp sự cố.
 
@@ -45,6 +45,7 @@ updated: '2026-08-06'
 - [[2026-08-05_radar_Dicklesworthstonedestructive_c|Dicklesworthstone/destructive_command_guard]] · [link](https://github.com/Dicklesworthstone/destructive_command_guard)
 
 ## Liên quan
+- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent (chi tiết)]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]

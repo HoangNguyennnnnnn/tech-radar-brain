@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-06
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-07'
 ---
 
 # Tài liệu đào tạo và Lộ trình học tập cho Kỹ sư phần mềm — Chi tiết
@@ -22,3 +26,6 @@ source_count: 3
 - [[2026-08-06_radar_iam-veeramallaaws-devops-zero-|iam-veeramalla/aws-devops-zero-to-hero]] · [link](https://github.com/iam-veeramalla/aws-devops-zero-to-hero)
 - [[2026-08-06_radar_didililiai-agents-from-zero|didilili/ai-agents-from-zero]] · [link](https://github.com/didilili/ai-agents-from-zero)
 - [[2026-08-05_radar_donnemartinsystem-design-prime|donnemartin/system-design-primer]] · [link](https://github.com/donnemartin/system-design-primer)
+
+## Liên quan
+- [[Radar — -Tài liệu học tập & Hướng dẫn-]]

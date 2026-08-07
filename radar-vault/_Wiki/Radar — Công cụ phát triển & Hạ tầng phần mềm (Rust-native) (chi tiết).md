@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-08-01'
+updated: '2026-08-07'
 ---
 
 # Công cụ phát triển & Hạ tầng phần mềm (Rust-native) — Chi tiết
@@ -32,5 +32,6 @@ Hệ sinh thái Rust đang chiếm lĩnh mảng công cụ phát triển web và
 - [[2026-07-28_radar_n0-computeriroh|n0-computer/iroh]] · [link](https://github.com/n0-computer/iroh)
 
 ## Liên quan
+- [[Radar — -Công cụ phát triển & Framework Rust-]]
 - [[Radar — Framework & Công cụ phát triển phần mềm]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

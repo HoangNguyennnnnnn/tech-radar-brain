@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-07'
 ---
 
 # Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI
@@ -22,7 +22,7 @@ updated: '2026-08-06'
 
 ## Điểm chính
 
-- **FalkorDB** là cơ sở dữ liệu đồ thị cực nhanh sử dụng ma trận thưa (sparse matrices) và đại số tuyến tính, tối ưu cho GraphRAG.
+- **[[Radar — -Hạ tầng dữ liệu & RAG cho AI-|FalkorDB]]** là cơ sở dữ liệu đồ thị cực nhanh sử dụng ma trận thưa (sparse matrices) và đại số tuyến tính, tối ưu cho GraphRAG.
 - **Code-Graph-RAG** phân tích cú pháp mã nguồn đa ngôn ngữ bằng Tree-sitter và xây dựng đồ thị cấu trúc trong Memgraph để truy vấn bằng tiếng Anh.
 - **Graphify** chuyển đổi toàn bộ mã nguồn, tài liệu, cấu hình và file PDF thành đồ thị tri thức mà không cần đến cơ sở dữ liệu vector.
 - Khóa học **Production Agentic RAG** hướng dẫn xây dựng hệ thống RAG thực tế (arXiv Paper Curator) kết hợp tìm kiếm từ khóa BM25 và vector.
@@ -38,6 +38,7 @@ updated: '2026-08-06'
 - [[2026-08-05_radar_Graphify-Labsgraphify|Graphify-Labs/graphify]] · [link](https://github.com/Graphify-Labs/graphify)
 
 ## Liên quan
+- [[Radar — -Hạ tầng dữ liệu & RAG cho AI-]]
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]
 - [[Radar — Tác nhân AI và Hệ thống Tìm kiếm-RAG]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]

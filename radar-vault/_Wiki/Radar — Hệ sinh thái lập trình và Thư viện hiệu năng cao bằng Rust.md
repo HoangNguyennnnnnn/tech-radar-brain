@@ -26,7 +26,7 @@ updated: '2026-08-06'
 ## Điểm chính
 
 - **Polars** là công cụ truy vấn DataFrame cực nhanh viết bằng Rust, hỗ trợ xử lý dữ liệu lớn hơn RAM và tăng tốc bằng GPU.
-- **Tokio** và **Hyper** cung cấp nền tảng bất đồng bộ và thư viện HTTP hiệu năng cao, làm nền móng cho nhiều ứng dụng Rust lớn.
+- **[[Radar — -Công cụ phát triển & Framework Rust-|Tokio]]** và **Hyper** cung cấp nền tảng bất đồng bộ và thư viện HTTP hiệu năng cao, làm nền móng cho nhiều ứng dụng Rust lớn.
 - **pdf-inspector** (phát triển bởi Firecrawl) giúp phân loại và trích xuất văn bản từ PDF cục bộ dưới 200ms mà không cần OCR.
 - **Wasmtime** là runtime WebAssembly độc lập, an toàn và tuân thủ các tiêu chuẩn, được phát triển bởi Bytecode Alliance.
 - **wgpu** cung cấp API đồ họa thuần Rust, an toàn và đa nền tảng, chạy trên Vulkan, Metal, D3D12 và WebGPU.

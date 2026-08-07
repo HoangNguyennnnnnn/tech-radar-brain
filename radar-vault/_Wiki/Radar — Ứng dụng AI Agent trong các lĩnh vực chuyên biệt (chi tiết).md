@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-06
+updated: '2026-08-07'
 ---
 
 # Ứng dụng AI Agent trong các lĩnh vực chuyên biệt — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-08-06
 - [[2026-08-06_radar_browser-usevideo-use|browser-use/video-use]] · [link](https://github.com/browser-use/video-use)
 - [[2026-08-05_radar_ZSeven-Wopenpencil|ZSeven-W/openpencil]] · [link](https://github.com/ZSeven-W/openpencil)
 - [[2026-08-05_radar_K-Dense-AIscientific-agent-ski|K-Dense-AI/scientific-agent-skills]] · [link](https://github.com/K-Dense-AI/scientific-agent-skills)
+
+## Liên quan
+- [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]

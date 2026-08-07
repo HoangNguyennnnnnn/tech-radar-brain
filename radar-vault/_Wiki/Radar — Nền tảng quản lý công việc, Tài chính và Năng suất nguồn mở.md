@@ -28,7 +28,7 @@ updated: '2026-08-06'
 - **Ever Gauzy** phát triển nền tảng quản lý doanh nghiệp mở (ERP/CRM/HRM) và vừa ra mắt runtime tự trị **Ever Works**.
 - **Karakeep** (trước đây là Hoarder) là ứng dụng lưu trữ bookmark cá nhân tự lưu trữ tích hợp AI tự động gắn thẻ và tìm kiếm toàn văn.
 - **Actual Budget** cung cấp giải pháp quản lý tài chính cá nhân local-first miễn phí 100% hoạt động trên nền tảng NodeJS.
-- **Circle** là giao diện quản lý dự án hiện đại lấy cảm hứng từ Linear, xây dựng bằng Next.js và shadcn/ui.
+- **Circle** là giao diện quản lý dự án hiện đại lấy cảm hứng từ Linear, xây dựng bằng [[Radar — -Công cụ phát triển & Framework Rust-|Next.js]] và shadcn/ui.
 
 ## Chi tiết
 

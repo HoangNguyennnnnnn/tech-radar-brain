@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-06
+updated: '2026-08-07'
 ---
 
 # Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-08-06
 - [[2026-08-05_radar_toeverythingAFFiNE|toeverything/AFFiNE]] · [link](https://github.com/toeverything/AFFiNE)
 - [[2026-08-05_radar_karakeep-appkarakeep|karakeep-app/karakeep]] · [link](https://github.com/karakeep-app/karakeep)
 - [[2026-08-05_radar_actualbudgetactual|actualbudget/actual]] · [link](https://github.com/actualbudget/actual)
+
+## Liên quan
+- [[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &]]

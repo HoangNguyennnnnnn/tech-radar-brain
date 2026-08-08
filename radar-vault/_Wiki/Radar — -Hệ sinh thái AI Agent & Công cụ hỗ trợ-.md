@@ -25,7 +25,7 @@ updated: '2026-08-07'
 
 - Sự bùng nổ của các công cụ quản lý, bảo mật và tối ưu hóa cho AI Agent (Claude Code, Cursor, Codex).
 - Xu hướng "Agentic workflow": tập trung vào khả năng tự vận hành, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi tác vụ phức tạp.
-- Các giải pháp bảo mật ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|ADR]], Destructive Command Guard) nhằm ngăn chặn hành vi nguy hiểm từ AI.
+- Các giải pháp bảo mật ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|ADR]], [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent|Destructive Command Guard]]) nhằm ngăn chặn hành vi nguy hiểm từ AI.
 - Công cụ tối ưu hóa ngữ cảnh ([[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent|LeanCTX]]) giúp giảm 60-90% token tiêu thụ.
 
 ## Chi tiết
@@ -46,6 +46,7 @@ updated: '2026-08-07'
 - [[2026-08-05_radar_Dicklesworthstonedestructive_c|Dicklesworthstone/destructive_command_guard]] · [link](https://github.com/Dicklesworthstone/destructive_command_guard)
 
 ## Liên quan
+- [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-06
+updated: '2026-08-07'
 ---
 
 # Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-08-06
 - [[2026-08-06_radar_NVIDIA-NeMoSpeech|NVIDIA-NeMo/Speech]] · [link](https://github.com/NVIDIA-NeMo/Speech)
 - [[2026-08-06_radar_Comfy-Orgworkflow_templates|Comfy-Org/workflow_templates]] · [link](https://github.com/Comfy-Org/workflow_templates)
 - [[2026-08-05_radar_invoke-aiInvokeAI|invoke-ai/InvokeAI]] · [link](https://github.com/invoke-ai/InvokeAI)
+
+## Liên quan
+- [[Radar — Công nghệ Đa phương tiện, Thị giác máy tính và Tạo nội dung AI (Multimedia]]

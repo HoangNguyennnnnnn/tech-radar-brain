@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-07'
 ---
 
 # Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust
@@ -26,7 +26,7 @@ updated: '2026-08-06'
 ## Điểm chính
 
 - **Polars** là công cụ truy vấn DataFrame cực nhanh viết bằng Rust, hỗ trợ xử lý dữ liệu lớn hơn RAM và tăng tốc bằng GPU.
-- **[[Radar — -Công cụ phát triển & Framework Rust-|Tokio]]** và **Hyper** cung cấp nền tảng bất đồng bộ và thư viện HTTP hiệu năng cao, làm nền móng cho nhiều ứng dụng Rust lớn.
+- **[[Radar — -Công cụ phát triển & Framework Rust-|Tokio]]** và **Hyper** cung cấp nền tảng [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]] và thư viện HTTP hiệu năng cao, làm nền móng cho nhiều ứng dụng Rust lớn.
 - **pdf-inspector** (phát triển bởi Firecrawl) giúp phân loại và trích xuất văn bản từ PDF cục bộ dưới 200ms mà không cần OCR.
 - **Wasmtime** là runtime WebAssembly độc lập, an toàn và tuân thủ các tiêu chuẩn, được phát triển bởi Bytecode Alliance.
 - **wgpu** cung cấp API đồ họa thuần Rust, an toàn và đa nền tảng, chạy trên Vulkan, Metal, D3D12 và WebGPU.
@@ -46,6 +46,7 @@ updated: '2026-08-06'
 - [[2026-08-05_radar_gfx-rswgpu|gfx-rs/wgpu]] · [link](https://github.com/gfx-rs/wgpu)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance]]
 - [[Radar — Hệ sinh thái Rust & Lập trình hệ thống]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

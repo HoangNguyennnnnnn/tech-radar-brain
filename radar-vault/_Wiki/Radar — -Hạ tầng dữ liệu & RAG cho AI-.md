@@ -23,7 +23,7 @@ updated: '2026-08-07'
 
 ## Điểm chính
 
-- Chuyển dịch từ Vector Database sang [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]] (GraphRAG) để tăng độ chính xác.
+- Chuyển dịch từ Vector Database sang [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]] ([[Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance|GraphRAG]]) để tăng độ chính xác.
 - RisingWave cung cấp nền tảng streaming dữ liệu thời gian thực cho AI.
 - Các bộ benchmark (τ-Bench) giúp đánh giá tương tác giữa Agent-Công cụ-Người dùng.
 - Công cụ quan sát (Opik) hỗ trợ debug và [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng|đánh giá hiệu năng]] ứng dụng LLM.
@@ -43,6 +43,7 @@ updated: '2026-08-07'
 - [[2026-08-05_radar_Graphify-Labsgraphify|Graphify-Labs/graphify]] · [link](https://github.com/Graphify-Labs/graphify)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance]]
 - [[Radar — Hạ tầng dữ liệu & AI Inference]]
 - [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]]
 - [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI (chi tiết)]]

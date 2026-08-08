@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-07-24
+updated: '2026-08-07'
 ---
 
 # Công nghệ Độc đáo và Giáo dục — Chi tiết
@@ -35,3 +35,6 @@ Cuối cùng, **[[Radar — Tài liệu, Giáo trình & Học tập Công nghệ
 - [[2026-07-24_radar_rohitg00ai-engineering-from-sc|rohitg00/ai-engineering-from-scratch]] · [link](https://github.com/rohitg00/ai-engineering-from-scratch)
 - [[2026-07-24_radar_ruvnetRuView|ruvnet/RuView]] · [link](https://github.com/ruvnet/RuView)
 - [[2026-07-24_radar_chrislgarryApollo-11|chrislgarry/Apollo-11]] · [link](https://github.com/chrislgarry/Apollo-11)
+
+## Liên quan
+- [[Radar — Tài nguyên Giáo dục Mở (Open Educational Resources)]]

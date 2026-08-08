@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-07
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-07'
 ---
 
 # <Hệ sinh thái AI Agent & Công cụ hỗ trợ> — Chi tiết
@@ -26,3 +30,6 @@ Hệ sinh thái AI Agent đang chuyển dịch từ các mô hình chat đơn th
 - [[2026-08-05_radar_katanemoplano|katanemo/plano]] · [link](https://github.com/katanemo/plano)
 - [[2026-08-05_radar_ZSeven-Wopenpencil|ZSeven-W/openpencil]] · [link](https://github.com/ZSeven-W/openpencil)
 - [[2026-08-05_radar_Dicklesworthstonedestructive_c|Dicklesworthstone/destructive_command_guard]] · [link](https://github.com/Dicklesworthstone/destructive_command_guard)
+
+## Liên quan
+- [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)]]

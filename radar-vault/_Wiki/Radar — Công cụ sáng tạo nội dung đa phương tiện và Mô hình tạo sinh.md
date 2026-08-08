@@ -13,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-07'
 ---
 
 # Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh
@@ -38,6 +38,7 @@ updated: '2026-08-06'
 - [[2026-08-05_radar_invoke-aiInvokeAI|invoke-ai/InvokeAI]] · [link](https://github.com/invoke-ai/InvokeAI)
 
 ## Liên quan
+- [[Radar — Công nghệ Đa phương tiện, Thị giác máy tính và Tạo nội dung AI (Multimedia]]
 - [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Công cụ AI cho Truyền thông & Khoa học]]

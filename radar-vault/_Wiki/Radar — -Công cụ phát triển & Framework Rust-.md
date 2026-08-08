@@ -43,6 +43,7 @@ updated: '2026-08-07'
 - [[2026-08-05_radar_bytecodealliancewasmtime|bytecodealliance/wasmtime]] · [link](https://github.com/bytecodealliance/wasmtime)
 
 ## Liên quan
+- [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits]]
 - [[Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native) (chi tiết)]]
 - [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust (chi tiết)]]
 - [[Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native)]]

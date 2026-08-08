@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-07
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-07'
 ---
 
 # <Hạ tầng dữ liệu & RAG cho AI> — Chi tiết
@@ -23,3 +27,6 @@ Việc truy xuất dữ liệu cho AI đang tiến hóa mạnh mẽ. Thay vì ch
 - [[2026-08-05_radar_jamwithaiproduction-agentic-ra|jamwithai/production-agentic-rag-course]] · [link](https://github.com/jamwithai/production-agentic-rag-course)
 - [[2026-08-05_radar_comet-mlopik|comet-ml/opik]] · [link](https://github.com/comet-ml/opik)
 - [[2026-08-05_radar_Graphify-Labsgraphify|Graphify-Labs/graphify]] · [link](https://github.com/Graphify-Labs/graphify)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance]]

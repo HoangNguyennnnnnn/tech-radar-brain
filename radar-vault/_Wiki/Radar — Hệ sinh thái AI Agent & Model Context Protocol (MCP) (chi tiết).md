@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-04'
+updated: '2026-08-07'
 ---
 
 # Hệ sinh thái AI Agent & Model Context Protocol (MCP) — Chi tiết
@@ -34,5 +34,6 @@ Hệ sinh thái AI Agent đang chuyển dịch mạnh mẽ sang việc chuẩn h
 - [[2026-07-31_radar_microsoftflint-chart|microsoft/flint-chart]] · [link](https://github.com/microsoft/flint-chart)
 
 ## Liên quan
+- [[Radar — Công cụ tích hợp và Giao tiếp cho AI Agent (MCP & Integration Tools)]]
 - [[Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)]]
 - [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]

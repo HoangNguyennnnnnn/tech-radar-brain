@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-26
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-07'
 ---
 
 # Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education & — Chi tiết
@@ -23,3 +27,6 @@ Sự bùng nổ của AI tạo ra khoảng cách lớn giữa việc sử dụng
 - [[2026-07-26_radar_SimplifyJobsSummer2026-Interns|SimplifyJobs/Summer2026-Internships]] · [link](https://github.com/SimplifyJobs/Summer2026-Internships)
 - [[2026-07-26_radar_rohitg00ai-engineering-from-sc|rohitg00/ai-engineering-from-scratch]] · [link](https://github.com/rohitg00/ai-engineering-from-scratch)
 - [[2026-07-26_radar_Lordogdive-into-llms|Lordog/dive-into-llms]] · [link](https://github.com/Lordog/dive-into-llms)
+
+## Liên quan
+- [[Radar — Tài nguyên Giáo dục Mở (Open Educational Resources)]]

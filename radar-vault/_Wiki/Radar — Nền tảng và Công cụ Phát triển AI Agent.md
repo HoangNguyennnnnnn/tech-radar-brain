@@ -11,7 +11,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-03'
+updated: '2026-08-07'
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
@@ -48,6 +48,7 @@ updated: '2026-08-03'
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 
 ## Liên quan
+- [[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)]]
 - [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)]]
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)]]
 - [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]]

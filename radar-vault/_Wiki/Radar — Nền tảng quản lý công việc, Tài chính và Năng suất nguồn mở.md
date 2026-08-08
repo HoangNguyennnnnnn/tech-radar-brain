@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-07'
 ---
 
 # Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở
@@ -43,6 +43,7 @@ updated: '2026-08-06'
 - [[2026-08-05_radar_actualbudgetactual|actualbudget/actual]] · [link](https://github.com/actualbudget/actual)
 
 ## Liên quan
+- [[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &]]
 - [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)]]
 - [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]]
 - [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp (chi tiết)]]

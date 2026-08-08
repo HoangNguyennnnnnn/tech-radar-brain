@@ -21,8 +21,8 @@ updated: '2026-08-06'
 
 ## Điểm chính
 
-- InvokeAI cung cấp công cụ sáng tạo chuyên nghiệp cho các mô hình Stable Diffusion với giao diện WebUI tiên tiến và Unified Canvas.
-- [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện|VideoLingo]] là hệ thống dịch thuật, tạo phụ đề và lồng tiếng video tự động đạt tiêu chuẩn chất lượng của Netflix.
+- InvokeAI cung cấp công cụ sáng tạo chuyên nghiệp cho các mô hình [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh|Stable Diffusion]] với giao diện WebUI tiên tiến và Unified Canvas.
+- [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện|VideoLingo]] là hệ thống dịch thuật, tạo phụ đề và lồng tiếng video tự động đạt tiêu chuẩn chất lượng của [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí|Netflix]].
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt|Scientific Agent Skills]] cung cấp thư viện 158 kỹ năng nghiên cứu và kết nối với hơn 100 cơ sở dữ liệu khoa học cho các AI agent.
 
 ## Chi tiết

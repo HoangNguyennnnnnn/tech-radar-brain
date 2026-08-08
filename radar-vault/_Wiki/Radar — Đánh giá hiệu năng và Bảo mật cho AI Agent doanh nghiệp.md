@@ -22,7 +22,7 @@ updated: '2026-08-06'
 
 ## Điểm chính
 
-- **Uber ADR ([[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|Agentic AI]] Detection and Response)** là hệ thống bảo mật doanh nghiệp đầu tiên dành cho AI Agent được triển khai thực tế tại Uber.
+- **Uber [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)|ADR]] ([[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|Agentic AI]] Detection and Response)** là hệ thống bảo mật doanh nghiệp đầu tiên dành cho AI Agent được triển khai thực tế tại Uber.
 - **$\tau$-Bench ($\tau^3$-bench)** cập nhật phiên bản v1.0.1 sửa đổi các lỗi đánh giá trong lĩnh vực tri thức ngân hàng (banking_knowledge).
 - Hệ thống ADR của Uber bảo vệ các agent nội bộ (như Cursor, Claude Code) và agent hỗ trợ khách hàng thông qua giám sát và phát hiện đe dọa.
 - **ADR-Bench** bao gồm hơn 300 tác vụ, 133 máy chủ MCP và bao phủ toàn bộ 17 kỹ thuật tấn công nhắm vào AI Agent.

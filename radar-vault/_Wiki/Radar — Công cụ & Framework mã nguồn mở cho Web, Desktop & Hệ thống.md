@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-04'
+updated: '2026-08-07'
 ---
 
 # Công cụ & Framework mã nguồn mở cho Web, Desktop & Hệ thống
@@ -53,6 +53,7 @@ updated: '2026-08-04'
 - [[2026-08-02_radar_fingerprintjsfingerprintjs|fingerprintjs/fingerprintjs]] · [link](https://github.com/fingerprintjs/fingerprintjs)
 
 ## Liên quan
+- [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits]]
 - [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust (chi tiết)]]

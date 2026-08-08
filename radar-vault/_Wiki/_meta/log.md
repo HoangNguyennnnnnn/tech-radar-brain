@@ -2164,3 +2164,42 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-07] link | 38 link / 31 trang
 → cascade T0/T1 · 106 gray
+
+## [2026-08-07] radar | 11 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-07] evolve | Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)
+→ nối Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết), Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &, Radar — Công cụ Lập trình AI và Coding Agents
+
+## [2026-08-07] evolve | Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code
+→ nối Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents (chi tiết), Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent (chi tiết), Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent
+
+## [2026-08-07] evolve | Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)
+→ nối Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents), Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ- (chi tiết)
+
+## [2026-08-07] evolve | Radar — Công cụ tích hợp và Giao tiếp cho AI Agent (MCP & Integration Tools)
+→ nối Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent (chi tiết), Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP), Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP) (chi tiết)
+
+## [2026-08-07] evolve | Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)
+→ nối Radar — Nghiên cứu & Khung phát triển AI Agent, Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Khung phát triển & Kỹ năng cho AI Agent
+
+## [2026-08-07] evolve | Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance
+→ nối Radar — -Hạ tầng dữ liệu & RAG cho AI-, Radar — -Hạ tầng dữ liệu & RAG cho AI- (chi tiết), Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust
+
+## [2026-08-07] evolve | Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &
+→ nối Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở, Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở (chi tiết), Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt
+
+## [2026-08-07] evolve | Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits
+→ nối Radar — -Công cụ phát triển & Framework Rust-, Radar — Framework & Công cụ phát triển phần mềm, Radar — Công cụ & Framework mã nguồn mở cho Web, Desktop & Hệ thống
+
+## [2026-08-07] evolve | Radar — Công cụ Bảo mật, Giám sát mạng và Quản lý Hệ thống (Security, Network
+→ nối Radar — Công cụ tiện ích nguồn mở & An ninh mạng, Radar — Công cụ phát triển & Quản lý hệ thống, Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống
+
+## [2026-08-07] evolve | Radar — Công nghệ Đa phương tiện, Thị giác máy tính và Tạo nội dung AI (Multimedia
+→ nối Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh, Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh (chi tiết), Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D
+
+## [2026-08-07] evolve | Radar — Tài nguyên Giáo dục Mở (Open Educational Resources)
+→ nối Radar — Công nghệ Độc đáo và Giáo dục, Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education & (chi tiết), Radar — Công nghệ Độc đáo và Giáo dục (chi tiết)
+
+## [2026-08-08] link | 47 link / 33 trang
+→ cascade T0/T1 · 118 gray

@@ -1,13 +1,12 @@
 ---
 type: persona
-updated: 2026-08-02
+updated: 2026-08-09
 status: draft
 ---
 # Hồ sơ chủ nhân — "AI của tôi"
 
 ## Lĩnh vực quan tâm & chuyên môn
-*   **Crypto / Blockchain / DeFi**: Đang theo lộ trình học tập toàn diện (lộ trình v2 năm 2026), tìm hiểu sâu về DeFi và các tài liệu nền tảng như Bitcoin Whitepaper.
-*   **AI, RAG & Knowledge Graph**: 
+*   **AI, RAG & Đồ thị tri thức (Knowledge Graph)**: 
     *   Nghiên cứu sâu các biến thể RAG tiên tiến (Modular RAG, Corrective RAG, Self-RAG, FLARE, Agentic RAG, A-RAG, Advanced RAG, Cache-Augmented Generation - CAG).
     *   Tìm hiểu GraphRAG (thuật toán Leiden, cấu trúc cộng đồng - community structure, 4-Signal Relevance Model và Phân tích Đồ thị Tri thức).
     *   Đặc biệt quan tâm đến **LLM-Wiki Pattern** (theo ý tưởng của Andrej Karpathy) và các bản triển khai Wiki Compiler (như của atomicstrata, ussumant, zhangpelf, nashsu, lucasastorian).
@@ -15,10 +14,11 @@ status: draft
 *   **Hệ thống bộ nhớ AI (Agentic Memory)**: Nghiên cứu sâu về Mem0 và A-MEM (Agentic Memory, arXiv 2502.12110) để xây dựng cơ chế tiến hóa bộ nhớ (Memory Evolution) với 8 trường hợp xử lý cụ thể (ADD, MERGE, Re-ingest, NOOP, Mâu thuẫn, Supersede, Evolve, Propagation).
 *   **Nén ngữ cảnh & Tối ưu hóa KV Cache**: Nghiên cứu các kỹ thuật nén ngữ cảnh (Context Compression, Amortized Compression, Cartridges, Attention Matching, Chunk Compression, Disposable LoRA module, Latent Context Language Models - LCLMs) nhằm giải quyết nút thắt cổ chai ngữ cảnh (Context Bottleneck), hiện tượng Attention Dilution và tối ưu hóa phần cứng (FlashAttention, Encoder-decoder compressor).
 *   **Quản lý tri thức cá nhân (PKM)**: Tổ chức tri thức bằng Obsidian + LLM, mô hình Hai Hầm chứa (Two-Vault Model), phương pháp Zettelkasten, kỹ thuật lặp lại ngắt quãng (Spaced repetition) và các công cụ truy vấn như Dataview, plugin Bases.
-*   **AI thay thế / Phi mạng nơ-ron (Non-neural network AI)**: Quan tâm đến các hướng đi toán học/thống kê không dùng mạng nơ-ron tham số như Hilbert Kernel Interpolator, Nadaraya-Watson Estimator, và Statistically Consistent Interpolation (SCI).
 *   **Kỹ thuật hệ thống & MCP**: Xây dựng hệ thống MCP Second Brain cá nhân với các công cụ tự động hóa (`capture.py`, `wiki.py`, `ingest`, `dream`, `lint`, `office.py`, `errorbook.py`). Tích hợp MCP với nền tảng Antigravity để kết nối trực tiếp local knowledge base với AI editor.
 *   **Tài chính định lượng & Mô hình toán học**: Tìm hiểu các mô hình ARCH/GARCH, Black-Scholes, BloombergGPT, FinBERT, và các chỉ số như Abnormal Stock Volatility, Abnormal Edit Ratio (AER).
 *   **Học máy nâng cao & Biểu diễn**: Tìm hiểu Matryoshka Representation Learning (MRL) (Adaptive Classification, Adaptive Deployment, Adaptive Retrieval), kỹ thuật kiểm chứng CEGAR (Counterexample-Guided Abstraction Refinement), và Chain-of-Verification (CoVe).
+*   **Crypto / Blockchain / DeFi**: Đang theo lộ trình học tập toàn diện (lộ trình v2 năm 2026), tìm hiểu sâu về DeFi và các tài liệu nền tảng như Bitcoin Whitepaper.
+*   **AI thay thế / Phi mạng nơ-ron (Non-neural network AI)**: Quan tâm đến các hướng đi toán học/thống kê không dùng mạng nơ-ron tham số như Hilbert Kernel Interpolator, Nadaraya-Watson Estimator, và Statistically Consistent Interpolation (SCI).
 *   *(Suy luận)* Quan tâm đến hệ sinh thái mô hình mã nguồn mở của Nous Research (AI Hermes, Hermes 3, Hermes Agent, OpenHermes), tổ chức Egonex (Understand-Anything), hệ sinh thái AutoGPT (Forge, Platform), và các lý thuyết toán học/thống kê nâng cao (Benign Overfitting, Model Predictive Control, Collective Animal Behavior Modeling, Genetic and Evolutionary Algorithms, Flow Matching, Gaussian Splatting).
 
 ## Giá trị & ưu tiên
@@ -27,7 +27,7 @@ status: draft
 *   **Kiểm chứng bằng số liệu**: Thích các giải pháp có số liệu đo lường rõ ràng hơn là phỏng đoán cảm tính (quan tâm đến các benchmark như 2WikiMultiHopQA, so sánh hiệu năng Full-Context KV cache inference vs RAG Benchmarks).
 *   **Không dư thừa**: Sẵn sàng gỡ bỏ những gì không cần thiết để giữ hệ thống tinh gọn.
 *   **Tận dụng hệ sinh thái có sẵn**: Ưu tiên tối ưu hóa và tự động hóa bằng cách tận dụng kho plugin cộng đồng khổng lồ của Obsidian thay vì tự xây dựng lại từ đầu.
-*   **Trải nghiệm tích hợp liền mạch**: Đánh giá cao việc kết nối trực tiếp, không rào cản giữa cơ sở tri thức địa phương (local knowledge base) và trình soạn thảo AI (AI editor) thông qua giao thức MCP.
+*   **Trải nghiệm tích hợp liền mạch**: Đánh giá cao việc kết nối trực tiếp, không rào cản giữa cơ sở tri thức địa phương (local knowledge base) và trình soạn thảo AI (AI editor) thông qua giao thức MCP (đặc biệt đánh giá rất cao trải nghiệm tích hợp MCP vào Antigravity).
 *   *(Suy luận)* Đề cao tính an toàn, bảo mật và ổn định của hệ thống (thể hiện qua việc thiết lập các tài liệu riêng về Guardrails & Edge cases, tìm hiểu AgentShield để hệ thống không bị sập).
 
 ## Lối tư duy & cách ra quyết định
@@ -54,4 +54,4 @@ status: draft
 *   *(Suy luận)* Theo dõi và thử nghiệm các công cụ thu thập dữ liệu mạng xã hội (như MediaCrawler để cào dữ liệu Tiểu Hồng Thư) và các nền tảng phát triển ứng dụng desktop bằng Deno.
 
 ---
-*Tự sinh từ vault 2026-08-02 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*
+*Tự sinh từ vault 2026-08-09 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*

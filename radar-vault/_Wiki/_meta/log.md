@@ -2203,3 +2203,36 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-08] link | 47 link / 33 trang
 → cascade T0/T1 · 118 gray
+
+## [2026-08-08] radar | 9 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-08] evolve | Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới
+→ nối Radar — Công cụ Lập trình AI và Coding Agents, Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks), Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)
+
+## [2026-08-08] evolve | Radar — Hệ sinh thái Plugin, Kỹ năng (Skills) và Giao thức MCP cho AI Agent
+→ nối Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent, Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ
+
+## [2026-08-08] evolve | Radar — Công nghệ Quản lý Ngữ cảnh và Bản đồ Tri thức cho AI (Context Engineering)
+→ nối Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code, Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code (chi tiết), Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent
+
+## [2026-08-08] evolve | Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)
+→ nối Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security), Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security) (chi tiết), Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp
+
+## [2026-08-08] evolve | Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust
+→ nối Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native), Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python) (chi tiết), Radar — Công cụ phát triển & Quản lý hệ thống
+
+## [2026-08-08] evolve | Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở
+→ nối Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits (chi tiết), Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits, Radar — -Công cụ phát triển & Framework Rust-
+
+## [2026-08-08] evolve | Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống
+→ nối Radar — Bảo mật, OSINT & Công cụ Hacking (chi tiết), Radar — Công cụ Bảo mật, Giám sát mạng và Quản lý Hệ thống (Security, Network, Radar — Bảo mật, OSINT & Công cụ Hacking
+
+## [2026-08-08] evolve | Radar — Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở
+→ nối Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &, Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise & (chi tiết), Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở
+
+## [2026-08-08] evolve | Radar — Các dự án Khoa học, Giáo dục và Đồ họa Độc đáo
+→ nối Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm, Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm (chi tiết), Radar — Giáo dục & Hướng dẫn lập trình
+
+## [2026-08-09] link | 40 link / 32 trang
+→ cascade T0/T1 · 133 gray

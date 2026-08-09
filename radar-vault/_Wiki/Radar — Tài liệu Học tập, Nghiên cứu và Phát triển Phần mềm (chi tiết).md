@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-04
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-08-08'
 ---
 
 # Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm — Chi tiết
@@ -28,3 +32,6 @@ source_count: 6
 - [[2026-08-03_radar_karpathyautoresearch|karpathy/autoresearch]] · [link](https://github.com/karpathy/autoresearch)
 - [[2026-08-03_radar_actionsstarter-workflows|actions/starter-workflows]] · [link](https://github.com/actions/starter-workflows)
 - [[2026-08-03_radar_SimplifyJobsSummer2027-Interns|SimplifyJobs/Summer2027-Internships]] · [link](https://github.com/SimplifyJobs/Summer2027-Internships)
+
+## Liên quan
+- [[Radar — Các dự án Khoa học, Giáo dục và Đồ họa Độc đáo]]

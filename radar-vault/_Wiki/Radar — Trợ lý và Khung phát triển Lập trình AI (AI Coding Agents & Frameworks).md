@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-07'
+updated: '2026-08-08'
 ---
 
 # Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)
@@ -23,12 +23,12 @@ updated: '2026-08-07'
 
 ## Điểm chính
 
-- Qwen Code ra mắt trợ lý lập trình AI mã nguồn mở chạy trực tiếp trên terminal, hỗ trợ đa giao thức API và có khả năng tự lặp (self-iterating).
+- [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới|Qwen Code]] ra mắt trợ lý lập trình AI mã nguồn mở chạy trực tiếp trên terminal, hỗ trợ đa giao thức API và có khả năng tự lặp (self-iterating).
 - AionUi cung cấp ứng dụng Cowork mã nguồn mở chạy 24/7, cho phép các AI Agent như Claude Code, Codex hoạt động tự động trên máy tính người dùng.
 - BitFun kết hợp runtime hiệu năng cao viết bằng Rust với ứng dụng desktop để thực hiện các tác vụ lập trình và văn phòng thông qua Mini Apps.
 - Open SWE là khung phát triển mã nguồn mở xây dựng trên LangGraph giúp các tổ chức tự tạo trợ lý lập trình nội bộ tương tự Stripe hay Coinbase.
 - [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent|Code Puppy]] ra đời như một giải pháp thay thế giá rẻ cho Windsurf và Cursor, hỗ trợ thực thi bền bỉ qua DBOS.
-- Agent Skills cung cấp bộ kỹ năng chuẩn hóa cho AI Agent dưới dạng các lệnh slash (/spec, /plan, /build) giúp tự động hóa quy trình phát triển phần mềm.
+- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent|Agent Skills]] cung cấp bộ kỹ năng chuẩn hóa cho AI Agent dưới dạng các lệnh slash (/spec, /plan, /build) giúp tự động hóa quy trình phát triển phần mềm.
 
 ## Chi tiết
 
@@ -43,6 +43,7 @@ updated: '2026-08-07'
 - [[2026-08-06_radar_addyosmaniagent-skills|addyosmani/agent-skills]] · [link](https://github.com/addyosmani/agent-skills)
 
 ## Liên quan
+- [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới]]
 - [[Radar — Công cụ Lập trình AI và Coding Agents]]
 - [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]

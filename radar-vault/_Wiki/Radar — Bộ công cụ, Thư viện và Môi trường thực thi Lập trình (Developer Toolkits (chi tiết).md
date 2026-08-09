@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-07
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-08'
 ---
 
 # Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits — Chi tiết
@@ -30,3 +34,6 @@ source_count: 10
 - [[2026-08-06_radar_pnpmpnpm|pnpm/pnpm]] · [link](https://github.com/pnpm/pnpm)
 - [[2026-08-06_radar_tokio-rstokio|tokio-rs/tokio]] · [link](https://github.com/tokio-rs/tokio)
 - [[2026-08-06_radar_hyperiumhyper|hyperium/hyper]] · [link](https://github.com/hyperium/hyper)
+
+## Liên quan
+- [[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở]]

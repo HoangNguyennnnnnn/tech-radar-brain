@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-07
+updated: '2026-08-08'
 ---
 
 # Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-08-07
 - [[2026-08-07_radar_tirth8205code-review-graph|tirth8205/code-review-graph]] · [link](https://github.com/tirth8205/code-review-graph)
 - [[2026-08-06_radar_yvgudelean-ctx|yvgude/lean-ctx]] · [link](https://github.com/yvgude/lean-ctx)
 - [[2026-08-06_radar_huangruitengloopx|huangruiteng/loopx]] · [link](https://github.com/huangruiteng/loopx)
+
+## Liên quan
+- [[Radar — Công nghệ Quản lý Ngữ cảnh và Bản đồ Tri thức cho AI (Context Engineering)]]

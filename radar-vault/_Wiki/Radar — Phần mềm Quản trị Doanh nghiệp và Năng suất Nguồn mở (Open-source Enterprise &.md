@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-07'
+updated: '2026-08-08'
 ---
 
 # Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &
@@ -45,6 +45,7 @@ updated: '2026-08-07'
 - [[2026-08-05_radar_toeverythingAFFiNE|toeverything/AFFiNE]] · [link](https://github.com/toeverything/AFFiNE)
 
 ## Liên quan
+- [[Radar — Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt]]
 - [[Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở (chi tiết)]]
 - [[Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-07'
+updated: '2026-08-08'
 ---
 
 # Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits
@@ -47,6 +47,7 @@ updated: '2026-08-07'
 - [[2026-08-06_radar_hyperiumhyper|hyperium/hyper]] · [link](https://github.com/hyperium/hyper)
 
 ## Liên quan
+- [[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở]]
 - [[Radar — Công cụ & Framework mã nguồn mở cho Web, Desktop & Hệ thống]]
 - [[Radar — Framework & Công cụ phát triển phần mềm]]
 - [[Radar — -Công cụ phát triển & Framework Rust-]]

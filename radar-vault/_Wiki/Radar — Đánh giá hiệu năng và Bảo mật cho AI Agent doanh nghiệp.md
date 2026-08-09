@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-08'
 ---
 
 # Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp
@@ -22,7 +22,7 @@ updated: '2026-08-06'
 
 ## Điểm chính
 
-- **Uber [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)|ADR]] ([[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|Agentic AI]] Detection and Response)** là hệ thống bảo mật doanh nghiệp đầu tiên dành cho AI Agent được triển khai thực tế tại Uber.
+- **[[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)|Uber]] [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)|ADR]] ([[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|Agentic AI]] Detection and Response)** là hệ thống bảo mật doanh nghiệp đầu tiên dành cho AI Agent được triển khai thực tế tại Uber.
 - **$\tau$-Bench ($\tau^3$-bench)** cập nhật phiên bản v1.0.1 sửa đổi các lỗi đánh giá trong lĩnh vực tri thức ngân hàng (banking_knowledge).
 - Hệ thống ADR của Uber bảo vệ các agent nội bộ (như Cursor, Claude Code) và agent hỗ trợ khách hàng thông qua giám sát và phát hiện đe dọa.
 - **ADR-Bench** bao gồm hơn 300 tác vụ, 133 máy chủ MCP và bao phủ toàn bộ 17 kỹ thuật tấn công nhắm vào AI Agent.
@@ -36,6 +36,7 @@ updated: '2026-08-06'
 - [[2026-08-06_radar_uberADR|uber/ADR]] · [link](https://github.com/uber/ADR)
 
 ## Liên quan
+- [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết)]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents) (chi tiết)]]
 - [[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI (chi tiết)]]

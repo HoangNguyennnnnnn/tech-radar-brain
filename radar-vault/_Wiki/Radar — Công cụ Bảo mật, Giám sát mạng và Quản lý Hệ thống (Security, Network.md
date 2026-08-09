@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-08-07'
+updated: '2026-08-08'
 ---
 
 # Công cụ Bảo mật, Giám sát mạng và Quản lý Hệ thống (Security, Network
@@ -24,7 +24,7 @@ updated: '2026-08-07'
 
 - Kudu cung cấp giải pháp dọn dẹp hệ thống và quét bảo mật mã nguồn mở, không quảng cáo cho Windows, macOS và Linux.
 - Rayhunter là công cụ viết bằng Rust của EFF giúp phát hiện các thiết bị giả lập trạm thu phát sóng di động (IMSI catchers/stingrays).
-- Warpgate hoạt động như một cổng bastion/PAM trong suốt bằng Rust cho SSH, HTTPS, Kubernetes và cơ sở dữ liệu mà không cần phần mềm phía khách.
+- [[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust|Warpgate]] hoạt động như một cổng bastion/PAM trong suốt bằng Rust cho SSH, HTTPS, Kubernetes và cơ sở dữ liệu mà không cần phần mềm phía khách.
 - VulnClaw là công cụ CLI kiểm thử xâm nhập tự động dựa trên AI Agent và chuỗi công cụ MCP để thực hiện từ thu thập thông tin đến khai thác lỗ hổng.
 - Authentik là nhà cung cấp danh tính (IdP) mã nguồn mở hỗ trợ SSO hiện đại cho các giao thức SAML, OAuth2/OIDC, LDAP.
 
@@ -40,6 +40,7 @@ updated: '2026-08-07'
 - [[2026-08-07_radar_goauthentikauthentik|goauthentik/authentik]] · [link](https://github.com/goauthentik/authentik)
 
 ## Liên quan
+- [[Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống]]
 - [[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng]]

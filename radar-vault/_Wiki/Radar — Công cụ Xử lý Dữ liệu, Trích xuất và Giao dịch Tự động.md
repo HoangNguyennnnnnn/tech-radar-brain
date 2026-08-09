@@ -25,7 +25,7 @@ updated: '2026-08-05'
 - Ứng dụng LLM và các API thống nhất để giải quyết các bài toán trích xuất dữ liệu phi cấu trúc và tự động hóa quy trình giao dịch, chăm sóc khách hàng.
 - Unstract sử dụng LLM để trích xuất dữ liệu cấu trúc JSON từ các tài liệu phi cấu trúc (PDF, hình ảnh, bản quét) thông qua các prompt ngôn ngữ tự nhiên.
 - Thư viện CCXT cung cấp API giao dịch thống nhất kết nối với hơn 100 sàn giao dịch tiền mã hóa và thị trường dự đoán, tối ưu cho các AI Agent và lập trình thuật toán.
-- [[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa|wacrm]] cung cấp mẫu CRM tự lưu trữ cho WhatsApp, tích hợp trợ lý phản hồi AI sử dụng dữ liệu từ cơ sở tri thức cục bộ của doanh nghiệp.
+- [[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa|wacrm]] cung cấp mẫu [[Radar — Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở|CRM]] tự lưu trữ cho WhatsApp, tích hợp trợ lý phản hồi AI sử dụng dữ liệu từ cơ sở tri thức cục bộ của doanh nghiệp.
 
 ## Chi tiết
 

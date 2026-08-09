@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-07'
+updated: '2026-08-08'
 ---
 
 # Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)
@@ -23,11 +23,11 @@ updated: '2026-08-07'
 
 ## Điểm chính
 
-- Promptfoo, công cụ đánh giá và kiểm thử bảo mật (red teaming) cho ứng dụng LLM được sử dụng bởi OpenAI và Anthropic, đã chính thức gia nhập OpenAI.
-- AWS phát hành bộ công cụ Agent Toolkit for AWS cung cấp các máy chủ MCP, kỹ năng và plugin chính thức để trợ lý AI xây dựng ứng dụng trên AWS.
+- [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)|Promptfoo]], công cụ đánh giá và kiểm thử bảo mật (red teaming) cho ứng dụng LLM được sử dụng bởi OpenAI và Anthropic, đã chính thức gia nhập OpenAI.
+- AWS phát hành bộ [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent|công cụ Agent]] Toolkit for AWS cung cấp các máy chủ MCP, kỹ năng và plugin chính thức để trợ lý AI xây dựng ứng dụng trên AWS.
 - [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Uber]] triển khai ADR ([[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|Agentic AI]] Detection and Response), hệ thống bảo mật doanh nghiệp giúp giám sát, phát hiện mối đe dọa và đánh giá an toàn cho AI Agent.
 - Cloudflare giới thiệu bản xem trước [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|Cloudflare Computer]], một hệ thống tệp ảo nằm trong Durable Object phục vụ môi trường thực thi của AI Agent.
-- LiteLLM cung cấp cổng kết nối AI Gateway mã nguồn mở hỗ trợ hơn 100 LLM với khả năng cân bằng tải, theo dõi chi phí và độ trễ P95 đạt 8ms ở mức 1k RPS.
+- [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiteLLM]] cung cấp cổng kết nối AI Gateway mã nguồn mở hỗ trợ hơn 100 LLM với khả năng cân bằng tải, theo dõi chi phí và độ trễ P95 đạt 8ms ở mức 1k RPS.
 - Dự án τ-Bench (Tau-Bench) cập nhật phiên bản v1.0.1, chuẩn hóa việc đánh giá tương tác giữa Công cụ - Agent - Người dùng trong các lĩnh vực thực tế như ngân hàng và giọng nói.
 
 ## Chi tiết
@@ -43,6 +43,7 @@ updated: '2026-08-07'
 - [[2026-08-06_radar_BerriAIlitellm|BerriAI/litellm]] · [link](https://github.com/BerriAI/litellm)
 
 ## Liên quan
+- [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ- (chi tiết)]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]

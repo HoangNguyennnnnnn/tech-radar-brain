@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-08'
+updated: '2026-08-09'
 ---
 
 # Các dự án Khoa học, Giáo dục và Đồ họa Độc đáo
@@ -38,6 +38,7 @@ updated: '2026-08-08'
 - [[2026-08-07_radar_TapXWorldChinaTextbook|TapXWorld/ChinaTextbook]] · [link](https://github.com/TapXWorld/ChinaTextbook)
 
 ## Liên quan
+- [[Radar — Các dự án mã nguồn mở độc đáo và Tài liệu Giáo dục (Unique OSS Projects &]]
 - [[Radar — Giáo dục & Hướng dẫn lập trình]]
 - [[Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm (chi tiết)]]
 - [[Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm]]

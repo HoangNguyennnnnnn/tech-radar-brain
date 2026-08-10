@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-08'
+updated: '2026-08-09'
 ---
 
 # Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống
@@ -21,8 +21,8 @@ updated: '2026-08-08'
 
 ## Điểm chính
 
-- Blackbird là công cụ OSINT mạnh mẽ hỗ trợ tìm kiếm tài khoản theo username và email trên hơn 600 nền tảng, tích hợp phân tích hồ sơ bằng AI miễn phí.
-- Legendary OSINT tổng hợp danh sách đồ sộ các công cụ và tài nguyên OSINT phục vụ cho điều tra gian lận, phân tích [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] và tình báo an ninh mạng.
+- [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)|Blackbird]] là công cụ OSINT mạnh mẽ hỗ trợ tìm kiếm tài khoản theo username và email trên hơn 600 nền tảng, tích hợp phân tích hồ sơ bằng AI miễn phí.
+- Legendary OSINT tổng hợp danh sách đồ sộ các công cụ và tài nguyên [[Radar — Bảo mật, OSINT & Công cụ Hacking|OSINT]] phục vụ cho điều tra gian lận, phân tích [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] và tình báo an ninh mạng.
 - Kudu cung cấp giải pháp dọn dẹp hệ thống và quét bảo mật mã nguồn mở, hoàn toàn miễn phí và không chứa quảng cáo hay telemetry cho Windows, macOS, Linux.
 
 ## Chi tiết
@@ -35,6 +35,7 @@ updated: '2026-08-08'
 - [[2026-08-07_radar_AdventDevInckudu|AdventDevInc/kudu]] · [link](https://github.com/AdventDevInc/kudu)
 
 ## Liên quan
+- [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
 - [[Radar — Bảo mật, OSINT & Công cụ Hacking]]
 - [[Radar — Công cụ Bảo mật, Giám sát mạng và Quản lý Hệ thống (Security, Network]]
 - [[Radar — Bảo mật, OSINT & Công cụ Hacking (chi tiết)]]

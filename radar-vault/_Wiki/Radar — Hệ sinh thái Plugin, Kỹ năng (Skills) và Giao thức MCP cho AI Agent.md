@@ -25,7 +25,7 @@ updated: '2026-08-08'
 
 ## Điểm chính
 
-- CopilotKit phát triển bộ SDK xây dựng ứng dụng agentic và Generative UI đa nền tảng, đứng sau giao thức AG-UI được Google, AWS, Microsoft áp dụng.
+- [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &|CopilotKit]] phát triển bộ SDK xây dựng ứng dụng agentic và Generative UI đa nền tảng, đứng sau giao thức AG-UI được Google, AWS, Microsoft áp dụng.
 - Anthropic quản lý thư mục plugin chính thức cho Claude Code, hỗ trợ cả plugin nội bộ và bên thứ ba thông qua cấu trúc chuẩn hóa.
 - Thị trường plugin "Agentic Plugin Marketplace" (wshobson/agents) cung cấp 94 plugin và 203 agent từ một nguồn Markdown duy nhất cho nhiều nền tảng AI.
 - Google và Android phát hành các kho lưu trữ "Agent Skills" chuẩn hóa dưới dạng file Markdown (SKILL.md) để tối ưu hóa hiệu suất của LLM trong các tác vụ chuyên biệt.

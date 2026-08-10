@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-04'
+updated: '2026-08-09'
 ---
 
 # Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust
@@ -45,6 +45,7 @@ updated: '2026-08-04'
 - [[2026-08-02_radar_tursodatabaseturso|tursodatabase/turso]] · [link](https://github.com/tursodatabase/turso)
 
 ## Liên quan
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]
 - [[Radar — Công cụ & Framework mã nguồn mở cho Web, Desktop & Hệ thống]]

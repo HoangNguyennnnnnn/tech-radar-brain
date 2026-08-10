@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-08'
+updated: '2026-08-09'
 ---
 
 # Bảo mật, OSINT & Công cụ Hacking — Chi tiết
@@ -24,4 +24,5 @@ updated: '2026-08-08'
 - [[2026-08-04_radar_Z4nzuhackingtool|Z4nzu/hackingtool]] · [link](https://github.com/Z4nzu/hackingtool)
 
 ## Liên quan
+- [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
 - [[Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống]]

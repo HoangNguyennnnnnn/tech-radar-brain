@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-09'
 ---
 
 # Công cụ AI cho Truyền thông & Khoa học
@@ -35,6 +35,7 @@ updated: '2026-08-06'
 - [[2026-08-04_radar_HuanshereVideoLingo|Huanshere/VideoLingo]] · [link](https://github.com/Huanshere/VideoLingo)
 
 ## Liên quan
+- [[Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics]]
 - [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh]]
 - [[Radar — Nội dung & Ứng dụng AI thực tế]]
 - [[Radar — AI trong Khoa học, Y tế và Đời sống]]

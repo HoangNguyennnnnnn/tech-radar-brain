@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-08'
+updated: '2026-08-09'
 ---
 
 # Phát triển Web, Giao diện và CMS Mã nguồn mở
@@ -44,6 +44,7 @@ updated: '2026-08-08'
 - [[2026-08-06_radar_ln-dev7circle|ln-dev7/circle]] · [link](https://github.com/ln-dev7/circle)
 
 ## Liên quan
+- [[Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS]]
 - [[Radar — -Công cụ phát triển & Framework Rust-]]
 - [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits]]
 - [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits (chi tiết)]]

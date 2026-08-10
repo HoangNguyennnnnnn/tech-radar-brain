@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-07'
+updated: '2026-08-09'
 ---
 
 # Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer — Chi tiết
@@ -41,6 +41,7 @@ updated: '2026-08-07'
 - [[2026-08-02_radar_cursorplugins|cursor/plugins]] · [link](https://github.com/cursor/plugins)
 
 ## Liên quan
+- [[Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics]]
 - [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt]]
 - [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]]

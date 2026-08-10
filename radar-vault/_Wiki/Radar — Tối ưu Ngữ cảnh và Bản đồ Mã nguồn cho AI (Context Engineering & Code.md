@@ -22,7 +22,7 @@ updated: '2026-08-08'
 
 ## Điểm chính
 
-- [[Radar — Công nghệ Quản lý Ngữ cảnh và Bản đồ Tri thức cho AI (Context Engineering)|GitNexus]] xây dựng bản đồ tri thức (knowledge graph) từ kho mã nguồn trực tiếp trên trình duyệt, cung cấp ngữ cảnh kiến trúc sâu cho AI Agent qua MCP.
+- [[Radar — Công nghệ Quản lý Ngữ cảnh và Bản đồ Tri thức cho AI (Context Engineering)|GitNexus]] xây dựng bản đồ tri thức ([[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|knowledge graph]]) từ kho mã nguồn trực tiếp trên trình duyệt, cung cấp ngữ cảnh kiến trúc sâu cho AI Agent qua MCP.
 - code-review-graph sử dụng Tree-sitter để lập bản đồ cấu trúc mã nguồn cục bộ, giúp giảm lượng token tiêu thụ khi AI thực hiện đánh giá mã (code review).
 - [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent|LeanCTX]] hoạt động như một lớp kỹ thuật ngữ cảnh cục bộ bằng Rust, giúp nén và tối ưu hóa dữ liệu gửi đến LLM, giảm 60-90% lượng token sử dụng.
 - LoopX cung cấp nhân trạng thái (state kernel) cục bộ độc lập với runtime của agent, giúp duy trì mục tiêu, hạn ngạch (quota) và nhật ký bằng chứng cho các phiên làm việc dài hạn.

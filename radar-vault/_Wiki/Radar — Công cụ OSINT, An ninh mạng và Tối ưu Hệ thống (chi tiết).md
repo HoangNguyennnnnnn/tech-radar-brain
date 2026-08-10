@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-08
+updated: '2026-08-09'
 ---
 
 # Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-08-08
 - [[2026-08-08_radar_p1ngul1n0blackbird|p1ngul1n0/blackbird]] · [link](https://github.com/p1ngul1n0/blackbird)
 - [[2026-08-08_radar_K2SOsintLegendary_OSINT|K2SOsint/Legendary_OSINT]] · [link](https://github.com/K2SOsint/Legendary_OSINT)
 - [[2026-08-07_radar_AdventDevInckudu|AdventDevInc/kudu]] · [link](https://github.com/AdventDevInc/kudu)
+
+## Liên quan
+- [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]

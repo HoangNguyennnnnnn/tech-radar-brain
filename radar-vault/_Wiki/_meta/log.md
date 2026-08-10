@@ -2236,3 +2236,33 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-09] link | 40 link / 32 trang
 → cascade T0/T1 · 133 gray
+
+## [2026-08-09] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-09] evolve | Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)
+→ nối Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới, Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới (chi tiết), Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)
+
+## [2026-08-09] evolve | Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &
+→ nối Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory) (chi tiết), Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory), Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)
+
+## [2026-08-09] evolve | Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &
+→ nối Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust (chi tiết), Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust, Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust (chi tiết)
+
+## [2026-08-09] evolve | Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)
+→ nối Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống, Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống (chi tiết), Radar — Bảo mật, OSINT & Công cụ Hacking (chi tiết)
+
+## [2026-08-09] evolve | Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific
+→ nối Radar — Nghiên cứu và Ứng dụng AI (chi tiết), Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt (chi tiết), Radar — AI trong Pháp luật và Quản trị Doanh nghiệp
+
+## [2026-08-09] evolve | Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics
+→ nối Radar — Công cụ AI cho Truyền thông & Khoa học, Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh, Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)
+
+## [2026-08-09] evolve | Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS
+→ nối Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở (chi tiết), Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở, Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits (chi tiết)
+
+## [2026-08-09] evolve | Radar — Các dự án mã nguồn mở độc đáo và Tài liệu Giáo dục (Unique OSS Projects &
+→ nối Radar — Các dự án Khoa học, Giáo dục và Đồ họa Độc đáo, Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &, Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm
+
+## [2026-08-10] link | 28 link / 23 trang
+→ cascade T0/T1 · 145 gray

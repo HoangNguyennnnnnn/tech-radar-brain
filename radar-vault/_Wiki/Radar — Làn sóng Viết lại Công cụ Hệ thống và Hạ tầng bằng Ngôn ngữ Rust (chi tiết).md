@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-08
+updated: '2026-08-09'
 ---
 
 # Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust — Chi tiết
@@ -39,3 +39,6 @@ updated: 2026-08-08
 - [[2026-08-07_radar_nubjsnub|nubjs/nub]] · [link](https://github.com/nubjs/nub)
 - [[2026-08-07_radar_EFForgrayhunter|EFForg/rayhunter]] · [link](https://github.com/EFForg/rayhunter)
 - [[2026-08-06_radar_pola-rspolars|pola-rs/polars]] · [link](https://github.com/pola-rs/polars)
+
+## Liên quan
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-04
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-09'
 ---
 
 # Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust — Chi tiết
@@ -32,3 +36,6 @@ source_count: 9
 - [[2026-08-04_radar_rust-langrust-clippy|rust-lang/rust-clippy]] · [link](https://github.com/rust-lang/rust-clippy)
 - [[2026-08-03_radar_servoservo|servo/servo]] · [link](https://github.com/servo/servo)
 - [[2026-08-02_radar_tursodatabaseturso|tursodatabase/turso]] · [link](https://github.com/tursodatabase/turso)
+
+## Liên quan
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]

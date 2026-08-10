@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-07'
+updated: '2026-08-09'
 ---
 
 # Ứng dụng AI Agent trong các lĩnh vực chuyên biệt — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-08-07'
 - [[2026-08-05_radar_K-Dense-AIscientific-agent-ski|K-Dense-AI/scientific-agent-skills]] · [link](https://github.com/K-Dense-AI/scientific-agent-skills)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific]]
 - [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]

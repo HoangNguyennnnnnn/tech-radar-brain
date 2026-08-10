@@ -26,7 +26,7 @@ updated: '2026-08-08'
 - LeanCTX giúp giảm từ 60% đến 90% lượng token tiêu thụ bằng cách nén ngữ cảnh, lưu bộ nhớ cục bộ và ngăn chặn việc đọc lại file trùng lặp.
 - code-review-graph sử dụng Tree-sitter để xây dựng bản đồ cấu trúc mã nguồn gia tăng, giúp AI chỉ đọc những phần thay đổi thực sự cần thiết.
 - [[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code|GitNexus]] hoạt động hoàn toàn trên trình duyệt, chuyển đổi kho lưu trữ Git thành đồ thị tri thức tương tác tích hợp Graph RAG Agent.
-- Semantica cung cấp hạ tầng đồ thị gốc (Graph-Native) đóng vai trò như một lớp xác định (deterministic) bên dưới LLM để quản lý ngữ cảnh và truy vết quyết định của AI.
+- [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &|Semantica]] cung cấp hạ tầng đồ thị gốc (Graph-Native) đóng vai trò như một lớp xác định (deterministic) bên dưới LLM để quản lý ngữ cảnh và truy vết quyết định của AI.
 - Open Mercato định hình khung kỹ nghệ AI (AI-Engineering Foundation Framework) giúp AI agent hiểu rõ cấu trúc dự án và đưa ra quyết định kiến trúc nhất quán.
 
 ## Chi tiết

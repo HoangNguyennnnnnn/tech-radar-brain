@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-08
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-08-09'
 ---
 
 # Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới — Chi tiết
@@ -31,3 +35,6 @@ source_count: 8
 - [[2026-08-07_radar_langchain-aiopen-swe|langchain-ai/open-swe]] · [link](https://github.com/langchain-ai/open-swe)
 - [[2026-08-07_radar_QwenLMqwen-code|QwenLM/qwen-code]] · [link](https://github.com/QwenLM/qwen-code)
 - [[2026-08-07_radar_GCWingBitFun|GCWing/BitFun]] · [link](https://github.com/GCWing/BitFun)
+
+## Liên quan
+- [[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)]]

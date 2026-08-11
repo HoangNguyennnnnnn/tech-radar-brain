@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-09'
+updated: '2026-08-10'
 ---
 
 # Phát triển Web, Giao diện và CMS Mã nguồn mở — Chi tiết
@@ -20,7 +20,7 @@ updated: '2026-08-09'
 - **shadcn-admin**: Bộ giao diện quản trị phản hồi (responsive) và dễ tiếp cận (accessible) được xây dựng bằng Shadcn UI và Vite. Nó đi kèm cấu phần Sidebar tích hợp, tìm kiếm toàn cục, hơn 10 trang mẫu và các thành phần được tùy biến để hỗ trợ tốt hơn cho ngôn ngữ viết từ phải sang trái (RTL).
 - **Element Plus**: Thư viện thành phần UI dành cho Vue 3 sử dụng Composition API và viết hoàn toàn bằng TypeScript. Dự án cung cấp công cụ di chuyển gogocode giúp các nhà phát triển nâng cấp các dự án từ Element UI cũ lên Element Plus một cách thuận tiện.
 - **Zola**: Trình tạo trang tĩnh (SSG) được phát triển bằng Rust nhằm thay thế Hugo và khắc phục những điểm yếu của công cụ template trong Go. Zola tích hợp sẵn mọi thứ: tô sáng cú pháp, biên dịch Sass, xử lý hình ảnh, tìm kiếm không cần máy chủ, và tải lại trực tiếp (live reload).
-- **[[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở|Expo]]**: Nền tảng mã nguồn mở hỗ trợ phát triển ứng dụng di động đa nền tảng. Kho lưu trữ của Expo chứa mã nguồn của Expo SDK, Modules API, Expo CLI, Expo Router và các công cụ hỗ trợ khác, kết hợp chặt chẽ với dịch vụ đám mây EAS (Expo Application Services).
+- **[[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở|Expo]]**: Nền tảng mã nguồn mở hỗ trợ phát triển ứng dụng di động đa nền tảng. Kho lưu trữ của [[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở|Expo]] chứa mã nguồn của Expo SDK, Modules API, Expo CLI, Expo Router và các công cụ hỗ trợ khác, kết hợp chặt chẽ với dịch vụ đám mây EAS (Expo Application Services).
 - **Circle**: Giao diện quản lý dự án hiện đại lấy cảm hứng từ Linear, được xây dựng bằng Next.js, TypeScript, shadcn/ui và Tailwind CSS.
 
 ---
@@ -35,4 +35,5 @@ updated: '2026-08-09'
 - [[2026-08-06_radar_ln-dev7circle|ln-dev7/circle]] · [link](https://github.com/ln-dev7/circle)
 
 ## Liên quan
+- [[Radar — Phát triển Web, Tiện ích & Đa phương tiện]]
 - [[Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS]]

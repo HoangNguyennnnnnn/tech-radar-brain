@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-08-07
+updated: '2026-08-10'
 ---
 
 # Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training) — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-08-07
 - [[2026-08-06_radar_didililiai-agents-from-zero|didilili/ai-agents-from-zero]] · [link](https://github.com/didilili/ai-agents-from-zero)
 - [[2026-08-06_radar_WeaveMindAIweft|WeaveMindAI/weft]] · [link](https://github.com/WeaveMindAI/weft)
 - [[2026-08-06_radar_NovaSky-AISkyRL|NovaSky-AI/SkyRL]] · [link](https://github.com/NovaSky-AI/SkyRL)
+
+## Liên quan
+- [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &]]

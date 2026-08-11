@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-07
+updated: '2026-08-10'
 ---
 
 # <Ứng dụng AI chuyên biệt & Nền tảng quản lý> — Chi tiết
@@ -34,3 +34,6 @@ Các ứng dụng AI đang đi vào chiều sâu của từng ngành nghề. **C
 - [[2026-08-05_radar_kovidgoyalcalibre|kovidgoyal/calibre]] · [link](https://github.com/kovidgoyal/calibre)
 - [[2026-08-05_radar_neondatabaseneon|neondatabase/neon]] · [link](https://github.com/neondatabase/neon)
 - [[2026-08-05_radar_karakeep-appkarakeep|karakeep-app/karakeep]] · [link](https://github.com/karakeep-app/karakeep)
+
+## Liên quan
+- [[Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific]]

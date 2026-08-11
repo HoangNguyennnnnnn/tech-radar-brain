@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-06
+updated: '2026-08-10'
 ---
 
 # Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust — Chi tiết
@@ -34,3 +34,6 @@ updated: 2026-08-06
 - [[2026-08-05_radar_firecrawlpdf-inspector|firecrawl/pdf-inspector]] · [link](https://github.com/firecrawl/pdf-inspector)
 - [[2026-08-05_radar_bytecodealliancewasmtime|bytecodealliance/wasmtime]] · [link](https://github.com/bytecodealliance/wasmtime)
 - [[2026-08-05_radar_gfx-rswgpu|gfx-rs/wgpu]] · [link](https://github.com/gfx-rs/wgpu)
+
+## Liên quan
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]

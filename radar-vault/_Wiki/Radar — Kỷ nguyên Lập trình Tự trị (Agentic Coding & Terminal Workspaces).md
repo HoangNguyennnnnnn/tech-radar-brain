@@ -6,6 +6,8 @@ aliases:
 - InsForge
 - Open Mercato
 - Freebuff
+- Kun
+- SwarmForge
 source_count: 12
 status: draft
 tags:
@@ -14,32 +16,32 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-09'
+updated: '2026-08-10'
 ---
 
 # Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)
 
-> 📈 Xu hướng · 12 nguồn · 🗓 🆕 Mới 2026-08-09
+> 📈 Xu hướng · 12 nguồn · 🗓 🔄 Cập nhật 2026-08-10
 
 ## Điểm chính
 
-- Anthropic chính thức ra mắt Claude Code, công cụ lập trình tự trị hoạt động trực tiếp trên terminal bằng lệnh ngôn ngữ tự nhiên.
-- Claurst xuất hiện như một giải pháp thay thế mã nguồn mở viết bằng Rust, tái hiện hành vi của Claude Code nhưng hỗ trợ kết nối đa nhà cung cấp LLM.
-- Các nền tảng như InsForge và Open Mercato cung cấp hạ tầng backend và quy chuẩn kiến trúc giúp AI Agent tự xây dựng ứng dụng full-stack mà không cần con người can thiệp thủ công.
-- Freebuff mang đến trải nghiệm lập trình Agent miễn phí thông qua mô hình quảng cáo tài trợ, tích hợp nhiều mô hình lớn như DeepSeek V4 và GPT-5.6.
-- Xu hướng chuyển dịch từ các khung chat AI đơn giản sang các không gian làm việc tích hợp sâu (GUI + TUI) như Kun và [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới|SwarmForge]] để quản lý toàn bộ vòng đời phát triển phần mềm.
+- Anthropic ra mắt Claude Code, công cụ lập trình dạng agent chạy trực tiếp trên terminal, hỗ trợ thực hiện các tác vụ lặp đi lặp lại và quản lý git.
+- Claurst xuất hiện dưới dạng một bản tái triển khai mã nguồn mở bằng Rust của Claude Code, hỗ trợ đa nhà cung cấp và tối ưu hiệu năng.
+- InsForge cung cấp nền tảng backend "tất cả trong một" (database, auth, storage, compute, hosting) dành riêng cho các agent lập trình.
+- Kun và Freebuff mang đến không gian làm việc AI agent đa nền tảng (GUI/TUI) giúp tự động hóa quy trình viết mã và nghiên cứu mà không cần cấu hình phức tạp.
+- Các khung điều phối như SwarmForge (dựa trên tmux) và Open Mercato định hình cách thức phối hợp nhiều agent theo các quy chuẩn kiến trúc nghiêm ngặt.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces) (chi tiết)|Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces) — chi tiết]]
 
 ## Nguồn (12)
-- [[2026-08-09_radar_KunAgentKun|KunAgent/Kun]] · [link](https://github.com/KunAgent/Kun)
-- [[2026-08-09_radar_InsForgeInsForge|InsForge/InsForge]] · [link](https://github.com/InsForge/InsForge)
-- [[2026-08-09_radar_JCodesMoreai-website-cloner-te|JCodesMore/ai-website-cloner-template]] · [link](https://github.com/JCodesMore/ai-website-cloner-template)
-- [[2026-08-09_radar_Kuberwastakenclaurst|Kuberwastaken/claurst]] · [link](https://github.com/Kuberwastaken/claurst)
 - [[2026-08-09_radar_msitarzewskiagency-agents|msitarzewski/agency-agents]] · [link](https://github.com/msitarzewski/agency-agents)
+- [[2026-08-09_radar_KunAgentKun|KunAgent/Kun]] · [link](https://github.com/KunAgent/Kun)
+- [[2026-08-09_radar_Kuberwastakenclaurst|Kuberwastaken/claurst]] · [link](https://github.com/Kuberwastaken/claurst)
+- [[2026-08-09_radar_JCodesMoreai-website-cloner-te|JCodesMore/ai-website-cloner-template]] · [link](https://github.com/JCodesMore/ai-website-cloner-template)
 - [[2026-08-08_radar_unclebobswarm-forge|unclebob/swarm-forge]] · [link](https://github.com/unclebob/swarm-forge)
+- [[2026-08-09_radar_InsForgeInsForge|InsForge/InsForge]] · [link](https://github.com/InsForge/InsForge)
 - [[2026-08-08_radar_wshobsonagents|wshobson/agents]] · [link](https://github.com/wshobson/agents)
 - [[2026-08-08_radar_open-mercatoopen-mercato|open-mercato/open-mercato]] · [link](https://github.com/open-mercato/open-mercato)
 - [[2026-08-08_radar_anthropicsclaude-code|anthropics/claude-code]] · [link](https://github.com/anthropics/claude-code)
@@ -48,6 +50,6 @@ updated: '2026-08-09'
 - [[2026-08-08_radar_CodebuffAIfreebuff|CodebuffAI/freebuff]] · [link](https://github.com/CodebuffAI/freebuff)
 
 ## Liên quan
-- [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
-- [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới (chi tiết)]]
-- [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới]]
+- [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)]]
+- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Công cụ Lập trình AI và Coding Agents]]

@@ -2266,3 +2266,30 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-10] link | 28 link / 23 trang
 → cascade T0/T1 · 145 gray
+
+## [2026-08-10] radar | 7 note
+→ mode=llm · 5 cập nhật · 0 archived
+
+## [2026-08-10] evolve | Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)
+→ nối Radar — Công cụ Lập trình AI và Coding Agents, Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)
+
+## [2026-08-10] evolve | Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &
+→ nối Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training) (chi tiết), Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training), Radar — Nghiên cứu & Khung phát triển AI Agent
+
+## [2026-08-10] evolve | Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa
+→ nối Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt (chi tiết), Radar — Giải pháp AI chuyên biệt và Ứng dụng, Radar — Tài chính, Đầu tư và Tác động Xã hội của AI
+
+## [2026-08-10] evolve | Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &
+→ nối Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết), Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust (chi tiết), Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust
+
+## [2026-08-10] evolve | Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)
+→ nối Radar — Bảo mật, OSINT & Công cụ Hacking, Radar — Công cụ tiện ích nguồn mở & An ninh mạng, Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án (chi tiết)
+
+## [2026-08-10] evolve | Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific
+→ nối Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết), Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý- (chi tiết), Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-
+
+## [2026-08-10] evolve | Radar — Phát triển Web, Tiện ích & Đa phương tiện
+→ nối Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở, Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS, Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở (chi tiết)
+
+## [2026-08-11] link | 25 link / 19 trang
+→ cascade T0/T1 · 153 gray

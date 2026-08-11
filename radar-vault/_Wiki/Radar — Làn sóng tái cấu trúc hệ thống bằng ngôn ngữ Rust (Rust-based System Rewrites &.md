@@ -6,7 +6,9 @@ aliases:
 - RustPython
 - uutils coreutils
 - Cloud Hypervisor
-source_count: 7
+- OpenCADStudio
+- rhwp
+source_count: 10
 status: draft
 tags:
 - type/radar
@@ -14,35 +16,37 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-09'
+updated: '2026-08-10'
 ---
 
 # Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &
 
-> 📈 Xu hướng · 7 nguồn · 🗓 🆕 Mới 2026-08-09
+> 📈 Xu hướng · 10 nguồn · 🗓 🔄 Cập nhật 2026-08-10
 
 ## Điểm chính
 
-- Dự án pgrust viết lại hoàn toàn PostgreSQL bằng Rust, tích hợp JIT vectorized executor giúp đạt tốc độ vượt trội hơn cả Postgres gốc và ClickHouse.
-- SurrealDB và LanceDB khẳng định ưu thế của Rust trong việc xây dựng cơ sở dữ liệu thế hệ mới hỗ trợ đa mô hình và tìm kiếm vector đa phương thức cho AI.
-- Bộ công cụ GNU coreutils phiên bản Rust (uutils) chính thức được phân phối mặc định trên Ubuntu từ phiên bản 25.10.
-- Trình thông dịch RustPython mang lại khả năng chạy Python-3 trực tiếp trên môi trường Rust và WebAssembly.
-- [[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust|Cloud Hypervisor]] cung cấp trình giám sát máy ảo (VMM) siêu nhẹ, bảo mật cao dành riêng cho các tác vụ đám mây hiện đại viết bằng Rust.
+- pgrust tái triển khai PostgreSQL bằng Rust, đạt tốc độ xử lý phân tích nhanh hơn cả Postgres nguyên bản và ClickHouse nhờ cơ chế JIT và SIMD.
+- SurrealDB tận dụng Rust để hợp nhất nhiều mô hình dữ liệu (tài liệu, đồ thị, quan hệ, chuỗi thời gian) vào một công cụ duy nhất chạy được từ trình duyệt đến đám mây.
+- [[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust|uutils coreutils]] và RustPython tiếp tục mục tiêu thay thế các công cụ GNU cơ bản và trình thông dịch CPython bằng các phiên bản viết hoàn toàn bằng Rust.
+- OpenCADStudio và rhwp đưa các ứng dụng CAD 2D/3D và trình soạn thảo tài liệu văn phòng HWP lên môi trường web thông qua WebAssembly (WASM).
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites & (chi tiết)|Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites & — chi tiết]]
 
-## Nguồn (7)
+## Nguồn (10)
+- [[2026-08-09_radar_surrealdbsurrealdb|surrealdb/surrealdb]] · [link](https://github.com/surrealdb/surrealdb)
 - [[2026-08-09_radar_malisperpgrust|malisper/pgrust]] · [link](https://github.com/malisper/pgrust)
 - [[2026-08-09_radar_RustPythonRustPython|RustPython/RustPython]] · [link](https://github.com/RustPython/RustPython)
-- [[2026-08-09_radar_surrealdbsurrealdb|surrealdb/surrealdb]] · [link](https://github.com/surrealdb/surrealdb)
-- [[2026-08-09_radar_lancedblancedb|lancedb/lancedb]] · [link](https://github.com/lancedb/lancedb)
 - [[2026-08-08_radar_uutilscoreutils|uutils/coreutils]] · [link](https://github.com/uutils/coreutils)
-- [[2026-08-08_radar_pimalayahimalaya|pimalaya/himalaya]] · [link](https://github.com/pimalaya/himalaya)
+- [[2026-08-09_radar_HakanSeven12OpenCADStudio|HakanSeven12/OpenCADStudio]] · [link](https://github.com/HakanSeven12/OpenCADStudio)
+- [[2026-08-09_radar_DioxusLabsblitz|DioxusLabs/blitz]] · [link](https://github.com/DioxusLabs/blitz)
+- [[2026-08-08_radar_edwardkimrhwp|edwardkim/rhwp]] · [link](https://github.com/edwardkim/rhwp)
 - [[2026-08-08_radar_cloud-hypervisorcloud-hypervis|cloud-hypervisor/cloud-hypervisor]] · [link](https://github.com/cloud-hypervisor/cloud-hypervisor)
+- [[2026-08-09_radar_lancedblancedb|lancedb/lancedb]] · [link](https://github.com/lancedb/lancedb)
+- [[2026-08-08_radar_pimalayahimalaya|pimalaya/himalaya]] · [link](https://github.com/pimalaya/himalaya)
 
 ## Liên quan
-- [[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust (chi tiết)]]
-- [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust]]
-- [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust (chi tiết)]]
+- [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust]]
+- [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust (chi tiết)]]
+- [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết)]]

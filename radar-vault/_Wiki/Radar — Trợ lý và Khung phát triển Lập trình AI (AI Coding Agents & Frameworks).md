@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-08'
+updated: '2026-08-10'
 ---
 
 # Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)
@@ -43,6 +43,7 @@ updated: '2026-08-08'
 - [[2026-08-06_radar_addyosmaniagent-skills|addyosmani/agent-skills]] · [link](https://github.com/addyosmani/agent-skills)
 
 ## Liên quan
+- [[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)]]
 - [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới]]
 - [[Radar — Công cụ Lập trình AI và Coding Agents]]
 - [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]

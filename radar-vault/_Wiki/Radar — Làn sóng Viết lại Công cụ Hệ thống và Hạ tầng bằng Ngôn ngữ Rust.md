@@ -29,7 +29,7 @@ updated: '2026-08-08'
 - Cloud Hypervisor là trình giám sát máy ảo (VMM) viết bằng Rust, tối ưu hóa cho các tác vụ đám mây hiện đại chạy trên KVM và Microsoft Hypervisor.
 - Deno giới thiệu celld, một daemon tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) chạy Cloudflare Workers và Durable Objects sử dụng SQLite và S3.
 - Nub mang đến bộ công cụ all-in-one viết bằng Rust giúp tăng tốc các tác vụ Node.js (như cài đặt package nhanh hơn 18 lần).
-- Các công cụ chuyên biệt như Himalaya (quản lý email CLI), Warpgate (bastion host bảo mật), Rayhunter (phát hiện trạm giả lập sóng di động) và [[Radar — Các dự án mã nguồn mở độc đáo và Tài liệu Giáo dục (Unique OSS Projects &|rhwp]] (đọc/ghi file HWP bằng Rust + WASM) chứng minh tính đa dụng của Rust.
+- Các công cụ chuyên biệt như Himalaya (quản lý email CLI), [[Radar — Công cụ Bảo mật, Giám sát mạng và Quản lý Hệ thống (Security, Network|Warpgate]] (bastion host bảo mật), Rayhunter (phát hiện trạm giả lập sóng di động) và [[Radar — Các dự án mã nguồn mở độc đáo và Tài liệu Giáo dục (Unique OSS Projects &|rhwp]] (đọc/ghi file HWP bằng Rust + WASM) chứng minh tính đa dụng của Rust.
 
 ## Chi tiết
 

@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-07'
+updated: '2026-08-10'
 ---
 
 # Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust
@@ -46,6 +46,7 @@ updated: '2026-08-07'
 - [[2026-08-05_radar_gfx-rswgpu|gfx-rs/wgpu]] · [link](https://github.com/gfx-rs/wgpu)
 
 ## Liên quan
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]
 - [[Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance]]
 - [[Radar — Hệ sinh thái Rust & Lập trình hệ thống]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]

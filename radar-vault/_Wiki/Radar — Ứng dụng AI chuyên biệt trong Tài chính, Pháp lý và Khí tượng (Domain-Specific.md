@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-10'
+updated: '2026-08-12'
 ---
 
 # Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific
@@ -39,6 +39,7 @@ updated: '2026-08-10'
 - [[2026-08-09_radar_ZhuLinsendaily_stock_analysis|ZhuLinsen/daily_stock_analysis]] · [link](https://github.com/ZhuLinsen/daily_stock_analysis)
 
 ## Liên quan
+- [[Radar — Mô hình AI chuyên biệt, Framework & Đánh giá hiệu năng]]
 - [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]
 - [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý- (chi tiết)]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết)]]

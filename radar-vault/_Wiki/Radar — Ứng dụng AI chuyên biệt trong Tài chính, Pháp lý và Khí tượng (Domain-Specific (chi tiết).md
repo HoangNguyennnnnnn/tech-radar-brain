@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-08-10
+updated: '2026-08-12'
 ---
 
 # Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific — Chi tiết
@@ -42,3 +42,6 @@ updated: 2026-08-10
 - [[2026-08-08_radar_harvard-edgecs249r_book|harvard-edge/cs249r_book]] · [link](https://github.com/harvard-edge/cs249r_book)
 - [[2026-08-09_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 - [[2026-08-09_radar_ZhuLinsendaily_stock_analysis|ZhuLinsen/daily_stock_analysis]] · [link](https://github.com/ZhuLinsen/daily_stock_analysis)
+
+## Liên quan
+- [[Radar — Mô hình AI chuyên biệt, Framework & Đánh giá hiệu năng]]

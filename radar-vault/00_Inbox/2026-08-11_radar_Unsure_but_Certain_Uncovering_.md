@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-08-11
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2608.08791
+published: "Tue, 11 Aug 2026 00:00:00 -0400"
+---
+
+# Unsure but Certain: Uncovering the Representation-Confidence Gap in Diffusion Language Models
+
+> Nguồn: https://arxiv.org/abs/2608.08791 · 📅 Tue, 11 Aug 2026 00:00:00 -0400
+
+arXiv:2608.08791v1 Announce Type: new 
+Abstract: Diffusion language models use broad context to create text, suggesting they might handle input noise better than standard models. Testing reveals this is only partially true. Internally, diffusion models detect text errors highly accurately. Externally, their reported certainty ignores this signal. As accuracy drops due to noise, confidence stays near its maximum and the ability to correctly rank answers degrades toward random chance. We call this mismatch the representation confidence gap. The visible concentration of high certainty scores is a misleading surface symptom. Standard math adjustments remove this concentration but fail to fix the underlying loss of ranking order. This ranking deficit favors standard models under noisy conditions and resists common remedies. Matching training recovers accuracy but not ranking, while score recalibration and input level error signals cannot reorder the final answers. However, the information needed to properly evaluate an answer survives in the hidden states. A lightweight extraction tool uses this signal to improve ranking. This approach is highly efficient because it leaves the base model completely frozen and requires zero additional text generation steps. We present this tool to prove the signal exists, while clearly noting its limits. Ultimately, certainty reliability is a more pressing limit than overall accuracy under noisy conditions.

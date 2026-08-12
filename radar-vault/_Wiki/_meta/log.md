@@ -2293,3 +2293,33 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-11] link | 25 link / 19 trang
 → cascade T0/T1 · 153 gray
+
+## [2026-08-11] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-12] evolve | Radar — Hệ điều hành & Nền tảng quản lý AI Agent
+→ nối Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Hệ điều hành và Khung quản lý AI Agent, Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-
+
+## [2026-08-12] evolve | Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents
+→ nối Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces), Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)
+
+## [2026-08-12] evolve | Radar — Bộ nhớ, Tìm kiếm & Trích xuất tri thức cho AI
+→ nối Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &, Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory) (chi tiết), Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)
+
+## [2026-08-12] evolve | Radar — Mô hình AI chuyên biệt, Framework & Đánh giá hiệu năng
+→ nối Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific, Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific (chi tiết), Radar — Nghiên cứu và Ứng dụng AI (chi tiết)
+
+## [2026-08-12] evolve | Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường
+→ nối Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa, Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu, Radar — Tích hợp Tài chính, Giao dịch & Dữ liệu thị trường
+
+## [2026-08-12] evolve | Radar — Công nghệ & Công cụ hệ thống viết bằng Rust
+→ nối Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &, Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust, Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust (chi tiết)
+
+## [2026-08-12] evolve | Radar — Công cụ phát triển & Quản lý môi trường lập trình
+→ nối Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits, Radar — Công cụ phát triển & Quản lý hệ thống, Radar — Framework & Công cụ phát triển phần mềm
+
+## [2026-08-12] evolve | Radar — Ứng dụng người dùng & Tiện ích nguồn mở
+→ nối Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa (chi tiết), Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa, Radar — Giải pháp AI chuyên biệt và Ứng dụng
+
+## [2026-08-12] link | 30 link / 21 trang
+→ cascade T0/T1 · 168 gray

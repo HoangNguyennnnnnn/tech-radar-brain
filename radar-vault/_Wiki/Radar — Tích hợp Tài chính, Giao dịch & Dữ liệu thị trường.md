@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-05'
+updated: '2026-08-12'
 ---
 
 # Tích hợp Tài chính, Giao dịch & Dữ liệu thị trường
@@ -33,6 +33,7 @@ updated: '2026-08-05'
 - [[2026-08-04_radar_atilaahmettanertradingview-mcp|atilaahmettaner/tradingview-mcp]] · [link](https://github.com/atilaahmettaner/tradingview-mcp)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]
 - [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản]]
 - [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản (chi tiết)]]
 - [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]]

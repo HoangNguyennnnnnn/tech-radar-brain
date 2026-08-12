@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-10
+updated: '2026-08-12'
 ---
 
 # Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-08-10
 - [[2026-08-09_radar_ZhuLinsendaily_stock_analysis|ZhuLinsen/daily_stock_analysis]] · [link](https://github.com/ZhuLinsen/daily_stock_analysis)
 - [[2026-08-09_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 - [[2026-08-09_radar_DayuanJiangnext-ai-draw-io|DayuanJiang/next-ai-draw-io]] · [link](https://github.com/DayuanJiang/next-ai-draw-io)
+
+## Liên quan
+- [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]

@@ -1,0 +1,25 @@
+---
+type: rss-capture
+created: 2026-08-11
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2608.08180
+published: "Tue, 11 Aug 2026 00:00:00 -0400"
+---
+
+# A Grounded and Decomposed Framework for Relation-Level Hallucination Evaluation in Abstractive Summarization
+
+> Nguồn: https://arxiv.org/abs/2608.08180 · 📅 Tue, 11 Aug 2026 00:00:00 -0400
+
+arXiv:2608.08180v1 Announce Type: new 
+Abstract: Abstractive text summarization systems frequently generate fluent yet unfaithful summaries by fabricating or distorting relationships between entities and
+ events. Such relation-level hallucinations undermine the reliability of generated summaries, particularly in high-stakes domains. In this work, we present a
+ refined and grounded framework for evaluating relation hallucination in abstractive summarization. We present the empirical Relation Hallucination Index (RHI) by
+ introducing a dependency-aware relation extraction algorithm that incorporates lemmatization-based normalization, named entity grounded subject resolution,
+ passive agent recovery, negation-aware verb modeling, reporting verb filtering, nominal relation fallback, clausal propagation, and systematic deduplication.
+ These enhancements improve the structural fidelity of extracted relation triples and reduce spurious matches during evaluation. In addition, we introduce a
+ normalized formulation of RHI to ensure scale-invariant comparison between datasets and models. The revised metric decomposes hallucination into interpretable
+ components, aggregates relation hallucination metric into a normalized relation faithfulness score. Extensive evaluation across multiple state-of-the-art
+ summarization models demonstrates that the grounded extraction process yields more stable and discriminative hallucination measurements. The proposed framework
+ advances automated relation-level faithfulness evaluation and supports coherence-aware, hallucination-sensitive model analysis.

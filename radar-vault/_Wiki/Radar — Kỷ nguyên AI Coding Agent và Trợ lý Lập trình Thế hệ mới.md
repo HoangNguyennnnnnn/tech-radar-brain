@@ -30,7 +30,7 @@ updated: '2026-08-09'
 - Freebuff cung cấp bộ 5 sản phẩm AI lập trình miễn phí (Desktop, CLI, Web, Cloud, Chat) hỗ trợ các mô hình như DeepSeek V4, GPT-5.6 Luna.
 - LangChain ra mắt Open SWE, khung phát triển mã nguồn mở bất đồng bộ cho phép các tổ chức tự xây dựng coding agent nội bộ dựa trên LangGraph.
 - Các giải pháp điều phối đa agent như [[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)|SwarmForge]] (dựa trên tmux) và [[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)|Prime Agent]] (sử dụng mô hình ngôn ngữ đệ quy RLM) giúp tối ưu hóa các tác vụ lập trình dài hạn.
-- AionUi và [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)|BitFun]] mang đến trải nghiệm desktop agent toàn diện, hỗ trợ làm việc cộng tác (cowork) 24/7 và đồng bộ hóa đa thiết bị.
+- [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)|AionUi]] và [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)|BitFun]] mang đến trải nghiệm desktop agent toàn diện, hỗ trợ làm việc cộng tác (cowork) 24/7 và đồng bộ hóa đa thiết bị.
 
 ## Chi tiết
 

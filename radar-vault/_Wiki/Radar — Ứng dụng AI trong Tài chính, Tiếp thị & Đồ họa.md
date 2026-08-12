@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-10'
+updated: '2026-08-12'
 ---
 
 # Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa
@@ -22,7 +22,7 @@ updated: '2026-08-10'
 ## Điểm chính
 
 - AiToEarn tự động hóa quy trình tiếp thị nội dung đa kênh và biến đổi hoạt động quảng bá ngoại tuyến thành nhiệm vụ trực tuyến cho các cá nhân/doanh nghiệp nhỏ.
-- daily_stock_analysis cung cấp hệ thống phân tích cổ phiếu đa thị trường tự động gửi báo cáo quyết định hàng ngày qua các kênh liên lạc phổ biến.
+- [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường|daily_stock_analysis]] cung cấp hệ thống phân tích cổ phiếu đa thị trường tự động gửi báo cáo quyết định hàng ngày qua các kênh liên lạc phổ biến.
 - TradingAgents ra mắt phiên bản v0.3.1 (tháng 7/2026) tối ưu hóa độ ổn định cho khung giao dịch tài chính đa tác nhân sử dụng LLM.
 - Next AI Draw.io tích hợp AI (sử dụng mô hình GLM-4.7) giúp tạo và chỉnh sửa sơ đồ trực quan thông qua câu lệnh tự nhiên.
 
@@ -37,6 +37,8 @@ updated: '2026-08-10'
 - [[2026-08-09_radar_DayuanJiangnext-ai-draw-io|DayuanJiang/next-ai-draw-io]] · [link](https://github.com/DayuanJiang/next-ai-draw-io)
 
 ## Liên quan
+- [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]
+- [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]
 - [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt (chi tiết)]]

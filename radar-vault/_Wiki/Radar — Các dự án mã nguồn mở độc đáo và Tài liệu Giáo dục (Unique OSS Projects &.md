@@ -23,7 +23,7 @@ updated: '2026-08-09'
 
 ## Điểm chính
 
-- Đại học Harvard chia sẻ giáo trình "Machine Learning Systems" (CS249r) nhằm chuẩn hóa ngành kỹ nghệ AI (AI Engineering).
+- Đại học Harvard chia sẻ giáo trình "[[Radar — Ứng dụng AI trong Tài chính & Giao dịch định lượng|Machine Learning]] Systems" ([[Radar — Các dự án Khoa học, Giáo dục và Đồ họa Độc đáo|CS249r]]) nhằm chuẩn hóa ngành kỹ nghệ AI (AI Engineering).
 - Dự án [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|rhwp]] sử dụng Rust và WebAssembly để xây dựng trình đọc và biên tập file HWP/HWPX (định dạng văn bản của Hàn Quốc) miễn phí và bảo mật.
 - AiToEarn hỗ trợ các công ty một thành viên (OPC) tự động hóa quy trình tiếp thị nội dung và kiếm tiền trên các nền tảng mạng xã hội lớn.
 - Witr cung cấp công cụ CLI/TUI giúp truy vết nguồn gốc khởi chạy của bất kỳ tiến trình, cổng mạng hay container nào trên hệ thống.

@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-07-22
+updated: '2026-08-13'
 ---
 
 # Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng — Chi tiết
@@ -34,3 +34,6 @@ updated: 2026-07-22
 - [[2026-07-04_radar_The_browser_wars_arent_about_s|The browser wars aren’t about search anymore — here are the best alternatives to Chrome and Safari]] · [link](https://techcrunch.com/2026/07/03/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/) · 📅 Fri, 03 Jul 2026 18:43:00 +0000
 - [[2026-07-04_radar_I_Wasnt_Allowed_Prompting_Chat|I Wasn't Allowed Prompting ChatGPT During My Chalk Talk: This Is Discrimination (2025)]] · [link](https://inpreparation.substack.com/p/opinion-i-was-not-allowed-to-type) · 📅 Fri, 03 Jul 2026 17:46:10 +0000
 - [[2026-07-04_radar_Users_Dont_Need_More_Tools_The|Users Don’t Need More Tools: They Need Seamless Integrations]] · [link](https://smashingmagazine.com/2026/07/users-dont-need-more-tools-need-seamless-integrations/) · 📅 Fri, 03 Jul 2026 13:00:00 GMT
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật]]

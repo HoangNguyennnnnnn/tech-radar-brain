@@ -27,7 +27,7 @@ updated: '2026-08-12'
 - DSPy (Stanford) chuyển dịch tư duy từ viết prompt thủ công sang lập trình và tự động tối ưu hóa hướng dẫn/trọng số cho mô hình ngôn ngữ.
 - Hindsight giới thiệu hệ thống bộ nhớ học tập liên tục cho agent, đạt điểm số tối ưu (SOTA) trên benchmark LongMemEval tính đến tháng 1/2026.
 - Rivet Actors cung cấp các tiến trình gọn nhẹ, lưu trạng thái liên tục (stateful) trong bộ nhớ phục vụ cho AI agent và ứng dụng cộng tác.
-- Semantica đóng vai trò hạ tầng đồ thị tri thức ([[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]]) giúp minh bạch hóa và truy vết nguồn gốc quyết định của AI agent trong các lĩnh vực pháp lý/tài chính.
+- [[Radar — Công nghệ Quản lý Ngữ cảnh và Bản đồ Tri thức cho AI (Context Engineering)|Semantica]] đóng vai trò hạ tầng đồ thị tri thức ([[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]]) giúp minh bạch hóa và truy vết nguồn gốc quyết định của AI agent trong các lĩnh vực pháp lý/tài chính.
 - [[Radar — Hệ sinh thái Plugin, Kỹ năng (Skills) và Giao thức MCP cho AI Agent|CopilotKit]] chuẩn hóa việc tích hợp AI agent và giao diện động (Generative UI) vào ứng dụng thông qua giao thức [[Radar — Giao thức & Hạ tầng cho AI Agent|AG-UI]].
 
 ## Chi tiết

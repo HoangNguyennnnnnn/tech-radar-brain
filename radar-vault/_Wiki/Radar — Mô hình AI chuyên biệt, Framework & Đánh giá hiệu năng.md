@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-12'
+updated: '2026-08-13'
 ---
 
 # Mô hình AI chuyên biệt, Framework & Đánh giá hiệu năng
@@ -40,6 +40,7 @@ updated: '2026-08-12'
 - [[2026-08-09_radar_google-deepmindweathernext|google-deepmind/weathernext]] · [link](https://github.com/google-deepmind/weathernext)
 
 ## Liên quan
+- [[Radar — Công nghệ Robot và Mô hình Dự báo Khoa học]]
 - [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]]
 - [[Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific (chi tiết)]]
 - [[Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-11
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-13'
 ---
 
 # Ứng dụng AI trong Tài chính & Phân tích thị trường — Chi tiết
@@ -22,3 +26,6 @@ source_count: 3
 - [[2026-08-11_radar_LLMQuantquant-mind|LLMQuant/quant-mind]] · [link](https://github.com/LLMQuant/quant-mind)
 - [[2026-08-09_radar_ZhuLinsendaily_stock_analysis|ZhuLinsen/daily_stock_analysis]] · [link](https://github.com/ZhuLinsen/daily_stock_analysis)
 - [[2026-08-09_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
+
+## Liên quan
+- [[Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn]]

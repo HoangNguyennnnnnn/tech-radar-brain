@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-11
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-08-13'
 ---
 
 # Công nghệ & Công cụ hệ thống viết bằng Rust — Chi tiết
@@ -28,3 +32,6 @@ source_count: 6
 - [[2026-08-09_radar_HakanSeven12OpenCADStudio|HakanSeven12/OpenCADStudio]] · [link](https://github.com/HakanSeven12/OpenCADStudio)
 - [[2026-08-09_radar_RustPythonRustPython|RustPython/RustPython]] · [link](https://github.com/RustPython/RustPython)
 - [[2026-08-09_radar_DioxusLabsblitz|DioxusLabs/blitz]] · [link](https://github.com/DioxusLabs/blitz)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu và Công cụ lập trình thế hệ mới]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: 2026-07-07
+updated: '2026-08-13'
 ---
 
 # Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude) — Chi tiết
@@ -41,3 +41,6 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-07-01_radar_Anthropics_Claude_Science_bets|Anthropic’s Claude Science bets on workflow, not a new model, to win over scientists]] · [link](https://techcrunch.com/2026/06/30/anthropics-claude-science-bets-on-workflow-not-a-new-model-to-win-over-scientists/) · 📅 Tue, 30 Jun 2026 17:00:00 +0000
 - [[2026-07-01_radar_Claude_Code_is_steganographica|Claude Code is steganographically marking requests]] · [link](https://thereallo.dev/blog/claude-code-prompt-steganography) · 📅 Tue, 30 Jun 2026 15:44:24 +0000
 - [[2026-07-01_radar_X_now_offers_an_MCP_server_to_|X now offers an MCP server to make its platform easier for AI tools to use]] · [link](https://techcrunch.com/2026/06/30/x-now-offers-an-mcp-server-to-make-its-platform-easier-for-ai-tools-to-use/) · 📅 Tue, 30 Jun 2026 15:08:42 +0000
+
+## Liên quan
+- [[Radar — Hệ sinh thái Kỹ năng và Công cụ bổ trợ cho Claude Code]]

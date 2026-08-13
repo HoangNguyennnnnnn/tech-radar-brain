@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-08-12
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2608.10715
+published: "Wed, 12 Aug 2026 00:00:00 -0400"
+---
+
+# Most biomedical publications show signs of LLM-assisted writing
+
+> Nguồn: https://arxiv.org/abs/2608.10715 · 📅 Wed, 12 Aug 2026 00:00:00 -0400
+
+arXiv:2608.10715v1 Announce Type: new 
+Abstract: Over the past several years, LLM-powered chatbots and agents have become widely used as a tool for academic writing. LLM-assisted writing can be valuable by removing language barriers but at the same time causes concerns about misconduct and fraud. To inform policy decisions, it is necessary to monitor the prevalence of LLM-altered texts in scholarly publications. Despite some recent progress in this direction, no existing method can produce reliable estimates. Here we suggest and validate a new unbiased approach to estimate LLM usage in a corpus of texts based on changing word frequencies. We apply our method to the full texts of open-access biomedical papers from Pubmed Central, and show that by the end of 2025, 89% of papers show excess of LLM-associated vocabulary. We also find that LLMs are twice as likely to be used when writing a paragraph in the Discussion section (68%) compared to a paragraph in the Methods section (32%), but even inside the Methods section, the overall prevalence of LLM usage is over 50%. We believe that our estimates are crucial to shape future guidelines and policies.

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-11
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-13'
 ---
 
 # Công cụ lập trình AI & Kỹ năng cho Coding Agents — Chi tiết
@@ -29,3 +33,6 @@ source_count: 7
 - [[2026-08-11_radar_anthropicsskills|anthropics/skills]] · [link](https://github.com/anthropics/skills)
 - [[2026-08-09_radar_JCodesMoreai-website-cloner-te|JCodesMore/ai-website-cloner-template]] · [link](https://github.com/JCodesMore/ai-website-cloner-template)
 - [[2026-08-09_radar_Kuberwastakenclaurst|Kuberwastaken/claurst]] · [link](https://github.com/Kuberwastaken/claurst)
+
+## Liên quan
+- [[Radar — Hệ sinh thái Kỹ năng và Công cụ bổ trợ cho Claude Code]]

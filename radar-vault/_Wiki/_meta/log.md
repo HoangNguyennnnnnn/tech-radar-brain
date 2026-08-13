@@ -2323,3 +2323,33 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-12] link | 30 link / 21 trang
 → cascade T0/T1 · 168 gray
+
+## [2026-08-12] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-13] evolve | Radar — Hệ sinh thái Kỹ năng và Công cụ bổ trợ cho Claude Code
+→ nối Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents, Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết), Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude) (chi tiết)
+
+## [2026-08-13] evolve | Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent
+→ nối Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-
+
+## [2026-08-13] evolve | Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn
+→ nối Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường, Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường (chi tiết), Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu
+
+## [2026-08-13] evolve | Radar — Lập trình, Tối ưu hóa và Lưu trữ cho Mô hình Ngôn ngữ lớn
+→ nối Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ, Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết), Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ (chi tiết)
+
+## [2026-08-13] evolve | Radar — Cơ sở dữ liệu và Công cụ lập trình thế hệ mới
+→ nối Radar — Công nghệ & Công cụ hệ thống viết bằng Rust, Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &, Radar — Công nghệ & Công cụ hệ thống viết bằng Rust (chi tiết)
+
+## [2026-08-13] evolve | Radar — Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật
+→ nối Radar — Giải pháp AI chuyên biệt và Ứng dụng (chi tiết), Radar — Giải pháp AI chuyên biệt và Ứng dụng, Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng (chi tiết)
+
+## [2026-08-13] evolve | Radar — Công nghệ Robot và Mô hình Dự báo Khoa học
+→ nối Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific (chi tiết), Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific, Radar — Mô hình AI chuyên biệt, Framework & Đánh giá hiệu năng
+
+## [2026-08-13] evolve | Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở
+→ nối Radar — Công cụ phát triển & Quản lý hệ thống, Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics, Radar — Ứng dụng người dùng & Tiện ích nguồn mở
+
+## [2026-08-13] link | 12 link / 9 trang
+→ cascade T0/T1 · 180 gray

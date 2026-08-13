@@ -28,7 +28,7 @@ updated: '2026-08-12'
 - Anthropic ra mắt Claude Code, công cụ lập trình dạng agent chạy trực tiếp trên terminal, hỗ trợ thực hiện các tác vụ lặp đi lặp lại và quản lý git.
 - Claurst xuất hiện dưới dạng một bản tái triển khai mã nguồn mở bằng Rust của Claude Code, hỗ trợ đa nhà cung cấp và tối ưu hiệu năng.
 - InsForge cung cấp nền tảng backend "tất cả trong một" (database, auth, storage, compute, hosting) dành riêng cho các agent lập trình.
-- [[Radar — Hệ điều hành & Nền tảng quản lý AI Agent|Kun]] và Freebuff mang đến không gian làm việc AI agent đa nền tảng (GUI/TUI) giúp tự động hóa quy trình viết mã và nghiên cứu mà không cần cấu hình phức tạp.
+- [[Radar — Hệ điều hành & Nền tảng quản lý AI Agent|Kun]] và [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới|Freebuff]] mang đến không gian làm việc AI agent đa nền tảng (GUI/TUI) giúp tự động hóa quy trình viết mã và nghiên cứu mà không cần cấu hình phức tạp.
 - Các khung điều phối như SwarmForge (dựa trên tmux) và Open Mercato định hình cách thức phối hợp nhiều agent theo các quy chuẩn kiến trúc nghiêm ngặt.
 
 ## Chi tiết

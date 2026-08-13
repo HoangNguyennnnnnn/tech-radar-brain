@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-09'
+updated: '2026-08-13'
 ---
 
 # Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics
@@ -40,6 +40,7 @@ updated: '2026-08-09'
 - [[2026-08-08_radar_kijaiComfyUI-KJNodes|kijai/ComfyUI-KJNodes]] · [link](https://github.com/kijai/ComfyUI-KJNodes)
 
 ## Liên quan
+- [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
 - [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh]]
 - [[Radar — Công cụ AI cho Truyền thông & Khoa học]]

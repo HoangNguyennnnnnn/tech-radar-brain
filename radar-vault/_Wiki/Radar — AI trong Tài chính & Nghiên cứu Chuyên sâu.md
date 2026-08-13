@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-12'
+updated: '2026-08-13'
 ---
 
 # AI trong Tài chính & Nghiên cứu Chuyên sâu
@@ -38,6 +38,7 @@ updated: '2026-08-12'
 - [[2026-07-23_radar_HKUDSLightRAG|HKUDS/LightRAG]] · [link](https://github.com/HKUDS/LightRAG)
 
 ## Liên quan
+- [[Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]
 - [[Radar — Ứng dụng AI trong Tài chính & Giao dịch định lượng]]
 - [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI]]

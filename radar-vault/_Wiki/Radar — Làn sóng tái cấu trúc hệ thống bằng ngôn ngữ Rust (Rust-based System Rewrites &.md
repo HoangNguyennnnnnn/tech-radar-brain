@@ -16,7 +16,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-12'
+updated: '2026-08-13'
 ---
 
 # Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &
@@ -47,6 +47,7 @@ updated: '2026-08-12'
 - [[2026-08-08_radar_pimalayahimalaya|pimalaya/himalaya]] · [link](https://github.com/pimalaya/himalaya)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu và Công cụ lập trình thế hệ mới]]
 - [[Radar — Công nghệ & Công cụ hệ thống viết bằng Rust]]
 - [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust]]
 - [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust (chi tiết)]]

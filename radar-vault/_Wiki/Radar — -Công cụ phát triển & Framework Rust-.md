@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-08'
+updated: '2026-08-14'
 ---
 
 # <Công cụ phát triển & Framework Rust>
@@ -43,6 +43,8 @@ updated: '2026-08-08'
 - [[2026-08-05_radar_bytecodealliancewasmtime|bytecodealliance/wasmtime]] · [link](https://github.com/bytecodealliance/wasmtime)
 
 ## Liên quan
+- [[Radar — Trình duyệt, Terminal và Quản lý môi trường phát triển]]
+- [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao]]
 - [[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở]]
 - [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits]]
 - [[Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native) (chi tiết)]]

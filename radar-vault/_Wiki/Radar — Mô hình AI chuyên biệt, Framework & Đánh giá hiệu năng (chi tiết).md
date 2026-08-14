@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-08-11
+updated: '2026-08-14'
 ---
 
 # Mô hình AI chuyên biệt, Framework & Đánh giá hiệu năng — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-08-11
 - [[2026-08-09_radar_stanfordnlpdspy|stanfordnlp/dspy]] · [link](https://github.com/stanfordnlp/dspy)
 - [[2026-08-09_radar_harveyaiharvey-labs|harveyai/harvey-labs]] · [link](https://github.com/harveyai/harvey-labs)
 - [[2026-08-09_radar_google-deepmindweathernext|google-deepmind/weathernext]] · [link](https://github.com/google-deepmind/weathernext)
+
+## Liên quan
+- [[Radar — Mô hình AI siêu nhỏ cho thiết bị Edge]]

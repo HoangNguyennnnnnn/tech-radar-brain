@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-11
+updated: '2026-08-14'
 ---
 
 # Công cụ phát triển & Quản lý môi trường lập trình — Chi tiết
@@ -33,3 +33,6 @@ updated: 2026-08-11
 - [[2026-08-11_radar_nvm-shnvm|nvm-sh/nvm]] · [link](https://github.com/nvm-sh/nvm)
 - [[2026-08-09_radar_nitrojsnitro|nitrojs/nitro]] · [link](https://github.com/nitrojs/nitro)
 - [[2026-08-09_radar_githubdocs|github/docs]] · [link](https://github.com/github/docs)
+
+## Liên quan
+- [[Radar — Trình duyệt, Terminal và Quản lý môi trường phát triển]]

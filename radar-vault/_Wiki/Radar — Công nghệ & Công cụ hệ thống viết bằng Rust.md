@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-13'
+updated: '2026-08-14'
 ---
 
 # Công nghệ & Công cụ hệ thống viết bằng Rust
@@ -42,6 +42,7 @@ updated: '2026-08-13'
 - [[2026-08-09_radar_DioxusLabsblitz|DioxusLabs/blitz]] · [link](https://github.com/DioxusLabs/blitz)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao]]
 - [[Radar — Cơ sở dữ liệu và Công cụ lập trình thế hệ mới]]
 - [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust (chi tiết)]]
 - [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust]]

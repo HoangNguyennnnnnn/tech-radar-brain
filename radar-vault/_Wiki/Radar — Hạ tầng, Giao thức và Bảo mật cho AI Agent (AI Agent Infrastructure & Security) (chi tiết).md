@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-08'
+updated: '2026-08-14'
 ---
 
 # Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security) — Chi tiết
@@ -32,4 +32,5 @@ updated: '2026-08-08'
 - [[2026-08-06_radar_BerriAIlitellm|BerriAI/litellm]] · [link](https://github.com/BerriAI/litellm)
 
 ## Liên quan
+- [[Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM]]
 - [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)]]

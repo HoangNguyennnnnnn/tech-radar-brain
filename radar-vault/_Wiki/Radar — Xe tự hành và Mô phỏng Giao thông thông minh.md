@@ -10,7 +10,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-18'
+updated: '2026-08-14'
 ---
 
 # Xe tự hành và Mô phỏng Giao thông thông minh
@@ -34,6 +34,7 @@ updated: '2026-07-18'
 - [[2026-07-02_radar_TrafficAlign_Aligning_Large_La|TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation]] · [link](https://arxiv.org/abs/2606.29097) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Điều khiển Robot và Mô phỏng chuyển động]]
 - [[Radar — Robot thông minh và Công nghệ xe tự hành]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]
 - [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-25'
+updated: '2026-08-14'
 ---
 
 # Giáo trình & Sách học về AI Agent — Chi tiết
@@ -24,4 +24,5 @@ updated: '2026-07-25'
 - [[2026-07-23_radar_bojieliai-agent-book|bojieli/ai-agent-book]] · [link](https://github.com/bojieli/ai-agent-book)
 
 ## Liên quan
+- [[Radar — AI Agent trong Giáo dục và Lập trình]]
 - [[Radar — Giáo dục công nghệ & Mã nguồn lịch sử]]

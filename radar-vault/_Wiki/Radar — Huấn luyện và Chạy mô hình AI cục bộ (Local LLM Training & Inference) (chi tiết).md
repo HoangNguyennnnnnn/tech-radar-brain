@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-03
+updated: '2026-08-14'
 ---
 
 # Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference) — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-08-03
 
 ## Nguồn (1)
 - [[2026-08-03_radar_unslothaiunsloth|unslothai/unsloth]] · [link](https://github.com/unslothai/unsloth)
+
+## Liên quan
+- [[Radar — Thư viện định nghĩa mô hình học máy]]

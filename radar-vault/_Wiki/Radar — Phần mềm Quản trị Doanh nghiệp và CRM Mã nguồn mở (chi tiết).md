@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-08
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-08-14'
 ---
 
 # Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở — Chi tiết
@@ -22,3 +26,6 @@ source_count: 3
 - [[2026-08-07_radar_makeplaneplane|makeplane/plane]] · [link](https://github.com/makeplane/plane)
 - [[2026-08-07_radar_frappehrms|frappe/hrms]] · [link](https://github.com/frappe/hrms)
 - [[2026-08-06_radar_melgarafaelDeskcommCRM|melgarafael/DeskcommCRM]] · [link](https://github.com/melgarafael/DeskcommCRM)
+
+## Liên quan
+- [[Radar — Hệ thống CRM mã nguồn mở hướng AI]]

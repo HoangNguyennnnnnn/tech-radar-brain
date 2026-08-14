@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-12'
+updated: '2026-08-14'
 ---
 
 # Hệ điều hành và Khung quản lý AI Agent
@@ -42,6 +42,7 @@ updated: '2026-08-12'
 - [[2026-08-03_radar_bytedancedeer-flow|bytedance/deer-flow]] · [link](https://github.com/bytedance/deer-flow)
 
 ## Liên quan
+- [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Hệ điều hành & Nền tảng quản lý AI Agent]]
 - [[Radar — Hạ tầng & Điều phối AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]

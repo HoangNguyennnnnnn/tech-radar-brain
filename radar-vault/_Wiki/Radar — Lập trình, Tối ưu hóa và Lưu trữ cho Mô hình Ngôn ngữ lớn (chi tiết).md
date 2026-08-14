@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-12
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-08-14'
 ---
 
 # Lập trình, Tối ưu hóa và Lưu trữ cho Mô hình Ngôn ngữ lớn — Chi tiết
@@ -23,3 +27,6 @@ source_count: 4
 - [[2026-08-11_radar_cactus-computeneedle|cactus-compute/needle]] · [link](https://github.com/cactus-compute/needle)
 - [[2026-08-09_radar_stanfordnlpdspy|stanfordnlp/dspy]] · [link](https://github.com/stanfordnlp/dspy)
 - [[2026-08-09_radar_lancedblancedb|lancedb/lancedb]] · [link](https://github.com/lancedb/lancedb)
+
+## Liên quan
+- [[Radar — Thư viện định nghĩa mô hình học máy]]

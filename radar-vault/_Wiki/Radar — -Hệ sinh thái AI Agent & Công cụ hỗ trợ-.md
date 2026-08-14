@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-13'
+updated: '2026-08-14'
 ---
 
 # <Hệ sinh thái AI Agent & Công cụ hỗ trợ>
@@ -46,6 +46,7 @@ updated: '2026-08-13'
 - [[2026-08-05_radar_Dicklesworthstonedestructive_c|Dicklesworthstone/destructive_command_guard]] · [link](https://github.com/Dicklesworthstone/destructive_command_guard)
 
 ## Liên quan
+- [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent]]
 - [[Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents]]
 - [[Radar — Hệ điều hành & Nền tảng quản lý AI Agent]]

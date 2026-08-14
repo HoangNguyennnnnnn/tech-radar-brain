@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-12
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-14'
 ---
 
 # Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở — Chi tiết
@@ -46,3 +50,6 @@ source_count: 15
 - [[2026-08-09_radar_githubdocs|github/docs]] · [link](https://github.com/github/docs)
 - [[2026-08-09_radar_RustPythonRustPython|RustPython/RustPython]] · [link](https://github.com/RustPython/RustPython)
 - [[2026-08-09_radar_clarationImpactor|claration/Impactor]] · [link](https://github.com/claration/Impactor)
+
+## Liên quan
+- [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]]

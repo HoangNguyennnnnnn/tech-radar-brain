@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-04
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-14'
 ---
 
 # Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động — Chi tiết
@@ -20,3 +24,6 @@ source_count: 3
 - [[2026-08-04_radar_ccxtccxt|ccxt/ccxt]] · [link](https://github.com/ccxt/ccxt)
 - [[2026-08-03_radar_Zipstackunstract|Zipstack/unstract]] · [link](https://github.com/Zipstack/unstract)
 - [[2026-08-03_radar_ArnasDonwacrm|ArnasDon/wacrm]] · [link](https://github.com/ArnasDon/wacrm)
+
+## Liên quan
+- [[Radar — Tự động hóa UI dựa trên thị giác máy tính]]

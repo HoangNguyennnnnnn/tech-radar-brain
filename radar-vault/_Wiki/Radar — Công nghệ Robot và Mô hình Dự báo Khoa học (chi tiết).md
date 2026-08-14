@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-08-12
+updated: '2026-08-14'
 ---
 
 # Công nghệ Robot và Mô hình Dự báo Khoa học — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-08-12
 ## Nguồn (2)
 - [[2026-08-11_radar_NVlabsGR00T-WholeBodyControl|NVlabs/GR00T-WholeBodyControl]] · [link](https://github.com/NVlabs/GR00T-WholeBodyControl)
 - [[2026-08-09_radar_google-deepmindweathernext|google-deepmind/weathernext]] · [link](https://github.com/google-deepmind/weathernext)
+
+## Liên quan
+- [[Radar — Điều khiển Robot và Mô phỏng chuyển động]]

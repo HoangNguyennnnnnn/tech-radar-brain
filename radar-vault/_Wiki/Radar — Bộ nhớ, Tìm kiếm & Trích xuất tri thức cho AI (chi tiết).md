@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-08-11
+updated: '2026-08-14'
 ---
 
 # Bộ nhớ, Tìm kiếm & Trích xuất tri thức cho AI — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-08-11
 - [[2026-08-11_radar_HKUDSDeepTutor|HKUDS/DeepTutor]] · [link](https://github.com/HKUDS/DeepTutor)
 - [[2026-08-09_radar_vectorize-iohindsight|vectorize-io/hindsight]] · [link](https://github.com/vectorize-io/hindsight)
 - [[2026-08-09_radar_lancedblancedb|lancedb/lancedb]] · [link](https://github.com/lancedb/lancedb)
+
+## Liên quan
+- [[Radar — Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI]]

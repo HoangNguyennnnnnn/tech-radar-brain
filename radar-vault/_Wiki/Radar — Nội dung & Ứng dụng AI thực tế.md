@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-05'
+updated: '2026-08-14'
 ---
 
 # Nội dung & Ứng dụng AI thực tế
@@ -49,6 +49,7 @@ updated: '2026-08-05'
 - [[2026-07-31_radar_deepfakesfaceswap|deepfakes/faceswap]] · [link](https://github.com/deepfakes/faceswap)
 
 ## Liên quan
+- [[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện]]
 - [[Radar — Công cụ AI cho Truyền thông & Khoa học]]
 - [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống (chi tiết)]]
 - [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống]]

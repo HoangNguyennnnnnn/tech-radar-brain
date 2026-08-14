@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-12'
+updated: '2026-08-14'
 ---
 
 # Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory) — Chi tiết
@@ -41,5 +41,6 @@ updated: '2026-08-12'
 - [[2026-08-02_radar_FlowiseAIFlowise|FlowiseAI/Flowise]] · [link](https://github.com/FlowiseAI/Flowise)
 
 ## Liên quan
+- [[Radar — Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI]]
 - [[Radar — Bộ nhớ, Tìm kiếm & Trích xuất tri thức cho AI]]
 - [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &]]

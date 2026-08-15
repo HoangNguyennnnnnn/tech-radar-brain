@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-12
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-14'
 ---
 
 # Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật — Chi tiết
@@ -24,3 +28,6 @@ source_count: 4
 - [[2026-08-11_radar_HKUDSDeepTutor|HKUDS/DeepTutor]] · [link](https://github.com/HKUDS/DeepTutor)
 - [[2026-08-09_radar_funstory-aiBabelDOC|funstory-ai/BabelDOC]] · [link](https://github.com/funstory-ai/BabelDOC)
 - [[2026-08-09_radar_danielmiesslerLifeOS|danielmiessler/LifeOS]] · [link](https://github.com/danielmiessler/LifeOS)
+
+## Liên quan
+- [[Radar — AI Chuyên ngành & Ứng dụng Đời sống]]

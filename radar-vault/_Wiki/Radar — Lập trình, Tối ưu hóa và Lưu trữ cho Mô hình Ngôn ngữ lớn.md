@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-13'
+updated: '2026-08-14'
 ---
 
 # Lập trình, Tối ưu hóa và Lưu trữ cho Mô hình Ngôn ngữ lớn
@@ -38,6 +38,7 @@ updated: '2026-08-13'
 - [[2026-08-09_radar_lancedblancedb|lancedb/lancedb]] · [link](https://github.com/lancedb/lancedb)
 
 ## Liên quan
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ]]
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ (chi tiết)]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)]]
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]

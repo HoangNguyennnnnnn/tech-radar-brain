@@ -28,6 +28,7 @@ updated: '2026-08-14'
 - [[2026-07-24_radar_Show_HN_Echo_Fable-level_resul|Show HN: Echo – Fable-level results at 1/3 the cost using open-weight models]] · [link](https://news.ycombinator.com/item?id=49026810) · 📅 Thu, 23 Jul 2026 19:26:01 +0000
 
 ## Liên quan
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ]]
 - [[Radar — Thư viện định nghĩa mô hình học máy]]
 - [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)]]
 - [[Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ]]

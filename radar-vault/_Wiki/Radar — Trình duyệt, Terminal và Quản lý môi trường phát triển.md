@@ -22,8 +22,8 @@ updated: '2026-08-14'
 
 ## Điểm chính
 
-- Giải pháp chạy VS Code trên máy chủ từ xa và truy cập qua trình duyệt (code-server).
-- Công cụ quản lý phiên bản Node.js (nvm) và bộ định tuyến web an toàn về kiểu dữ liệu ([[Radar — Công cụ phát triển & Quản lý môi trường lập trình|TanStack Router]]).
+- Giải pháp chạy VS Code trên máy chủ từ xa và truy cập qua trình duyệt ([[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại|code-server]]).
+- Công cụ quản lý phiên bản Node.js ([[Radar — Công cụ phát triển & Quản lý môi trường lập trình|nvm]]) và bộ định tuyến web an toàn về kiểu dữ liệu ([[Radar — Công cụ phát triển & Quản lý môi trường lập trình|TanStack Router]]).
 - Trình giả lập terminal tăng tốc bằng GPU (Alacritty) và công cụ tái cấu trúc bàn phím đa lớp ([[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở|kanata]]).
 
 ## Chi tiết

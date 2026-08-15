@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-12
+updated: '2026-08-14'
 ---
 
 # Hệ sinh thái Kỹ năng và Công cụ bổ trợ cho Claude Code — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-08-12
 - [[2026-08-11_radar_AgriciDanielclaude-obsidian|AgriciDaniel/claude-obsidian]] · [link](https://github.com/AgriciDaniel/claude-obsidian)
 - [[2026-08-09_radar_JCodesMoreai-website-cloner-te|JCodesMore/ai-website-cloner-template]] · [link](https://github.com/JCodesMore/ai-website-cloner-template)
 - [[2026-08-08_radar_wshobsonagents|wshobson/agents]] · [link](https://github.com/wshobson/agents)
+
+## Liên quan
+- [[Radar — Thư viện Kỹ năng & Tài liệu Đào tạo AI Agent]]

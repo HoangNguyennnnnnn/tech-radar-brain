@@ -33,6 +33,7 @@ updated: '2026-08-14'
 - [[2026-06-26_radar_Collabora_releases_CODE_2604_a|Collabora releases CODE 26.04 as rivalry between FOSS cloudy office suites heats up]] · [link](https://www.theregister.com/applications/2026/06/25/collabora-releases-code-2604-as-rivalry-between-foss-cloudy-office-suites-heats-up/5261468) · 📅 Thu, 25 Jun 2026 13:47:00 +0200
 
 ## Liên quan
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]]
 - [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh]]
 - [[Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ]]

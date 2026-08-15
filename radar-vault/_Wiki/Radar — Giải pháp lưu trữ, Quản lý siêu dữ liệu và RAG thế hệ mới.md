@@ -41,6 +41,7 @@ updated: '2026-08-14'
 - [[2026-07-27_radar_RyanCodraiturbovec|RyanCodrai/turbovec]] · [link](https://github.com/RyanCodrai/turbovec)
 
 ## Liên quan
+- [[Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới]]
 - [[Radar — Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI]]
 - [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]]
 - [[Radar — Quản lý dữ liệu, Metadata và Phân tích cho AI]]

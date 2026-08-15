@@ -41,6 +41,7 @@ updated: '2026-08-14'
 - [[2026-08-09_radar_nitrojsnitro|nitrojs/nitro]] · [link](https://github.com/nitrojs/nitro)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]
 - [[Radar — Công nghệ & Công cụ hệ thống viết bằng Rust]]
 - [[Radar — -Công cụ phát triển & Framework Rust-]]

@@ -36,6 +36,7 @@ updated: '2026-08-14'
 - [[2026-08-09_radar_lanyeeeebilibili-video-downloa|lanyeeee/bilibili-video-downloader]] · [link](https://github.com/lanyeeee/bilibili-video-downloader)
 
 ## Liên quan
+- [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]
 - [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

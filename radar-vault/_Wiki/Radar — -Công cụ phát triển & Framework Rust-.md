@@ -43,6 +43,7 @@ updated: '2026-08-14'
 - [[2026-08-05_radar_bytecodealliancewasmtime|bytecodealliance/wasmtime]] · [link](https://github.com/bytecodealliance/wasmtime)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]]
 - [[Radar — Trình duyệt, Terminal và Quản lý môi trường phát triển]]
 - [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao]]
 - [[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-13
+updated: '2026-08-14'
 ---
 
 # Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI — Chi tiết
@@ -34,3 +34,6 @@ updated: 2026-08-13
 - [[2026-08-11_radar_LLMQuantquant-mind|LLMQuant/quant-mind]] · [link](https://github.com/LLMQuant/quant-mind)
 - [[2026-08-11_radar_AgriciDanielclaude-obsidian|AgriciDaniel/claude-obsidian]] · [link](https://github.com/AgriciDaniel/claude-obsidian)
 - [[2026-08-09_radar_vectorize-iohindsight|vectorize-io/hindsight]] · [link](https://github.com/vectorize-io/hindsight)
+
+## Liên quan
+- [[Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới]]

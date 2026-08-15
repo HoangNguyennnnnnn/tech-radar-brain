@@ -23,7 +23,7 @@ updated: '2026-07-14'
 - Liên minh Châu Âu (EU) nới lỏng dự thảo xếp hạng môi trường cho các trung tâm dữ liệu dưới áp lực vận động hành lang, cho phép bù đắp khí thải bằng chứng chỉ năng lượng sạch xuyên biên giới.
 - Databricks ra mắt giải pháp LTAP (lake transactional/analytical processing) sử dụng công cụ Reyden và Lakebase nhằm hợp nhất OLTP và OLAP trực tiếp tại lớp lưu trữ mà không cần sao chép dữ liệu.
 - Công ty thiết bị y tế AdaptHealth bị rò rỉ dữ liệu nhạy cảm của bệnh nhân và mật khẩu thanh toán bảo hiểm sau một vụ tấn công phi kỹ thuật (social engineering) nhắm vào nhà thầu phụ.
-- Startup Ampera (Mỹ) ra mắt nguyên mẫu module lò phản ứng hạt nhân vi mô sử dụng công nghệ in 3D và nhiên liệu thorium nhằm cung cấp năng lượng sạch cho các trung tâm dữ liệu.
+- Startup Ampera (Mỹ) ra mắt nguyên mẫu module lò phản ứng hạt nhân vi mô sử dụng công nghệ in 3D và nhiên liệu thorium nhằm cung cấp [[Radar — Hạ tầng, Phần cứng và Năng lượng|năng lượng]] sạch cho các trung tâm dữ liệu.
 
 ## Chi tiết
 

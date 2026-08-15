@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-13'
+updated: '2026-08-14'
 ---
 
 # Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở
@@ -52,6 +52,7 @@ updated: '2026-08-13'
 - [[2026-08-09_radar_clarationImpactor|claration/Impactor]] · [link](https://github.com/claration/Impactor)
 
 ## Liên quan
+- [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]
 - [[Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

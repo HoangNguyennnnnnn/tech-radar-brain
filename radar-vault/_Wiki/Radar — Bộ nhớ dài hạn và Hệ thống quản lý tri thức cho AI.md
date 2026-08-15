@@ -43,6 +43,7 @@ updated: '2026-08-14'
 - [[2026-08-09_radar_vectorize-iohindsight|vectorize-io/hindsight]] · [link](https://github.com/vectorize-io/hindsight)
 
 ## Liên quan
+- [[Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]
 - [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory) (chi tiết)]]
 - [[Radar — Bộ nhớ, Tìm kiếm & Trích xuất tri thức cho AI (chi tiết)]]

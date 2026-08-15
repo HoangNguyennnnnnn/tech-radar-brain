@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-13
+updated: '2026-08-14'
 ---
 
 # Công cụ mã nguồn mở thay thế ứng dụng phổ biến — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-08-13
 - [[2026-08-13_radar_localsendlocalsend|localsend/localsend]] · [link](https://github.com/localsend/localsend)
 - [[2026-08-11_radar_Fredolxopen-tv|Fredolx/open-tv]] · [link](https://github.com/Fredolx/open-tv)
 - [[2026-08-09_radar_lanyeeeebilibili-video-downloa|lanyeeee/bilibili-video-downloader]] · [link](https://github.com/lanyeeee/bilibili-video-downloader)
+
+## Liên quan
+- [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]

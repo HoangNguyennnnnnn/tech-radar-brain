@@ -27,7 +27,7 @@ updated: '2026-08-14'
 - Các nền tảng hỗ trợ chia sẻ bộ nhớ (shared [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]), tích hợp giao thức MCP và quản lý thông tin xác thực an toàn.
 - Khả năng đồng bộ đa thiết bị (máy tính, điện thoại) và chạy trong môi trường sandbox cô lập (Kubernetes, Docker).
 - Sự xuất hiện của các mô hình "Actor" (như Rivet Actors) giúp duy trì trạng thái (stateful) cho các tác vụ AI dài hạn.
-- Proxy trung gian (Switchyard) giúp dịch mã lệnh API giữa OpenAI và Anthropic cho các coding agent.
+- Proxy trung gian ([[Radar — Hệ điều hành & Khung điều phối AI Agent|Switchyard]]) giúp dịch mã lệnh API giữa OpenAI và Anthropic cho các coding agent.
 
 ## Chi tiết
 
@@ -45,6 +45,7 @@ updated: '2026-08-14'
 - [[2026-08-09_radar_msitarzewskiagency-agents|msitarzewski/agency-agents]] · [link](https://github.com/msitarzewski/agency-agents)
 
 ## Liên quan
+- [[Radar — Hệ điều hành & Khung điều phối AI Agent]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ điều hành và Khung quản lý AI Agent]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]

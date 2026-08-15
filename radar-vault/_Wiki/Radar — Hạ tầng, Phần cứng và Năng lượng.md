@@ -1,4 +1,6 @@
 ---
+aliases:
+- Năng lượng
 source_count: 25
 status: draft
 tags:

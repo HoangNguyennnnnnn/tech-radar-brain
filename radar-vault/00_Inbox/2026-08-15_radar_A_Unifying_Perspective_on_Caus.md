@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-08-15
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2608.13456
+published: "Sat, 15 Aug 2026 00:00:00 -0400"
+---
+
+# A Unifying Perspective on Causal World Models: From Observations to Representations to Structure
+
+> Nguồn: https://arxiv.org/abs/2608.13456 · 📅 Sat, 15 Aug 2026 00:00:00 -0400
+
+arXiv:2608.13456v1 Announce Type: new 
+Abstract: World Models (WM) are increasingly seen as a foundation for intelligent agents that can predict, plan, and act beyond their training distribution. In this paper, we study WMs from a causal perspective across multiple levels of abstraction, ranging from perceptual observations to building a conceptual representation of the structure governing the environment dynamics. We argue that useful WMs must go beyond generative capabilities alone: they should also capture entity properties, entity-to-entity interactions, and entity-to-environment interactions that determine and explain the dynamics of a system. We provide a formal definition of Causal WMs (CWMs) grounded in the tasks they are intended to support, connecting world modelling with existing work in causal representation learning, object-centric learning, causal discovery, structural causal models, and model-based decision-making. Finally, we relate CWMs to the literature on identifiability, clarifying when the components of a WM can be recovered from data and up to which equivalence. With this, we ground WMs in representations and structures that support causal reasoning and informed decision-making.

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-14'
+updated: '2026-08-15'
 ---
 
 # Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)
@@ -40,6 +40,7 @@ updated: '2026-08-14'
 - [[2026-08-08_radar_K2SOsintLegendary_OSINT|K2SOsint/Legendary_OSINT]] · [link](https://github.com/K2SOsint/Legendary_OSINT)
 
 ## Liên quan
+- [[Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)]]
 - [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động]]
 - [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án (chi tiết)]]
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng]]

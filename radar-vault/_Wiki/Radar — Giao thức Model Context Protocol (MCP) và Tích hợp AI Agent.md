@@ -18,7 +18,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-14'
+updated: '2026-08-15'
 ---
 
 # Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent
@@ -52,6 +52,7 @@ updated: '2026-08-14'
 - [[2026-08-01_radar_google-labs-codestitch-skills|google-labs-code/stitch-skills]] · [link](https://github.com/google-labs-code/stitch-skills)
 
 ## Liên quan
+- [[Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent]]
 - [[Radar — Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ]]
 - [[Radar — Hệ sinh thái Plugin, Kỹ năng (Skills) và Giao thức MCP cho AI Agent]]
 - [[Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)]]

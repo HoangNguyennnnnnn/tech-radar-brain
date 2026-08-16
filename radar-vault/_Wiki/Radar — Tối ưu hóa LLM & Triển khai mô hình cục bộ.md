@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-24'
+updated: '2026-08-15'
 ---
 
 # Tối ưu hóa LLM & Triển khai mô hình cục bộ
@@ -40,6 +40,7 @@ updated: '2026-07-24'
 - [[2026-07-24_radar_Show_HN_Echo_Fable-level_resul|Show HN: Echo – Fable-level results at 1/3 the cost using open-weight models]] · [link](https://news.ycombinator.com/item?id=49026810) · 📅 Thu, 23 Jul 2026 19:26:01 +0000
 
 ## Liên quan
+- [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]
 - [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization (chi tiết)]]
 - [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]

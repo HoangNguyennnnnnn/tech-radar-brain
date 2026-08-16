@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-14'
+updated: '2026-08-15'
 ---
 
 # Công cụ phát triển & Quản lý môi trường lập trình — Chi tiết
@@ -35,4 +35,5 @@ updated: '2026-08-14'
 - [[2026-08-09_radar_githubdocs|github/docs]] · [link](https://github.com/github/docs)
 
 ## Liên quan
+- [[Radar — Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình]]
 - [[Radar — Trình duyệt, Terminal và Quản lý môi trường phát triển]]

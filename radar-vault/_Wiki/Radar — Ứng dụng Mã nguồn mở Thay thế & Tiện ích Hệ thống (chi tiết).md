@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-14
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-15'
 ---
 
 # Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống — Chi tiết
@@ -32,3 +36,6 @@ Về mặt tiện ích hệ thống, **Pake** (8) cho phép người dùng biế
 - [[2026-08-11_radar_jaywcjloveawesome-mac|jaywcjlove/awesome-mac]] · [link](https://github.com/jaywcjlove/awesome-mac)
 - [[2026-08-11_radar_jtrookanata|jtroo/kanata]] · [link](https://github.com/jtroo/kanata)
 - [[2026-08-11_radar_alacrittyalacritty|alacritty/alacritty]] · [link](https://github.com/alacritty/alacritty)
+
+## Liên quan
+- [[Radar — Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại]]

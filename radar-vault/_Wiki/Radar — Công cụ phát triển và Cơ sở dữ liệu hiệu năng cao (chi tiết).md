@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-14'
+updated: '2026-08-15'
 ---
 
 # Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao — Chi tiết
@@ -32,4 +32,5 @@ updated: '2026-08-14'
 - [[2026-08-09_radar_nitrojsnitro|nitrojs/nitro]] · [link](https://github.com/nitrojs/nitro)
 
 ## Liên quan
+- [[Radar — Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình]]
 - [[Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa]]

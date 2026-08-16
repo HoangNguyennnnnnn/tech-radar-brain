@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-14'
+updated: '2026-08-15'
 ---
 
 # Công cụ Tiện ích, Bảo mật và Quản lý Dự án — Chi tiết
@@ -42,6 +42,7 @@ updated: '2026-08-14'
 - [[2026-08-02_radar_usekaneokaneo|usekaneo/kaneo]] · [link](https://github.com/usekaneo/kaneo)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI]]
 - [[Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa]]
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
 - [[Radar — Bảo mật, OSINT & Công cụ Hacking]]

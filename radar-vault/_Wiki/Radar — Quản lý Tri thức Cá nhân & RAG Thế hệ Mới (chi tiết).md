@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-14
+updated: '2026-08-15'
 ---
 
 # Quản lý Tri thức Cá nhân & RAG Thế hệ Mới — Chi tiết
@@ -31,3 +31,6 @@ Công nghệ RAG (Retrieval-Augmented Generation) đang tiến hóa mạnh mẽ 
 - [[2026-08-13_radar_VectifyAIOpenKB|VectifyAI/OpenKB]] · [link](https://github.com/VectifyAI/OpenKB)
 - [[2026-08-11_radar_lfnovoopen-notebook|lfnovo/open-notebook]] · [link](https://github.com/lfnovo/open-notebook)
 - [[2026-08-11_radar_garrytangbrain|garrytan/gbrain]] · [link](https://github.com/garrytan/gbrain)
+
+## Liên quan
+- [[Radar — Quản lý tri thức & Công nghệ RAG thế hệ mới]]

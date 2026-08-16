@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-14
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-08-15'
 ---
 
 # Công cụ Lập trình & Môi trường Phát triển Hiện đại — Chi tiết
@@ -29,3 +33,6 @@ Trải nghiệm phát triển phần mềm đang được định hình lại b�
 - [[2026-08-11_radar_oven-shbun|oven-sh/bun]] · [link](https://github.com/oven-sh/bun)
 - [[2026-08-11_radar_cachixdevenv|cachix/devenv]] · [link](https://github.com/cachix/devenv)
 - [[2026-08-11_radar_TanStackrouter|TanStack/router]] · [link](https://github.com/TanStack/router)
+
+## Liên quan
+- [[Radar — Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình]]

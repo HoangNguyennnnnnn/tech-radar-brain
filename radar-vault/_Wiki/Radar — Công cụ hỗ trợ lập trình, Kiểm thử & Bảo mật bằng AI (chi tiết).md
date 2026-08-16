@@ -1,0 +1,34 @@
+---
+source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-15
+---
+
+# Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI]] · 6 nguồn · 🗓 2026-08-15
+
+## Tổng hợp đầy đủ
+
+- **vercel-labs/[[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|deepsec]]**: Trình quét lỗ hổng bảo mật vận hành bằng AI agent, tối ưu hóa cho việc rà soát theo yêu cầu trên các kho mã nguồn lớn. Công cụ sử dụng các mô hình AI tốt nhất ở mức độ tư duy tối đa (thinking level), chạy song song trên các máy trạm và lưu trữ trạng thái trong thư mục `.deepsec/`.
+- **KeygraphHQ/shannon**: Công cụ [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]] tự động (Shannon 2.0) dành cho ứng dụng web và API. Shannon phân tích mã nguồn để tìm hướng tấn công, sau đó sử dụng tự động hóa trình duyệt và công cụ CLI để thực thi các cuộc khai thác thực tế nhằm chứng minh lỗ hổng trước khi đưa vào sản xuất.
+- **jlcodes99/cockpit-tools**: Công cụ quản lý tài khoản AI IDE đa nền tảng (macOS, Windows, Linux). Hỗ trợ chuyển đổi tài khoản nhanh, giám sát hạn ngạch (quota) và chạy song song nhiều phiên bản cho các công cụ như Cursor, GitHub Copilot, Windsurf, Trae, Zed, v.v.
+- **github/spec-kit**: Bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] hỗ trợ quy trình Phát triển hướng đặc tả (Spec-Driven Development). Sử dụng CLI `specify-cli` (cài đặt qua `uv`) để biến các tài liệu đặc tả kỹ thuật thành các bản thực thi mã nguồn thực tế thông qua bất kỳ AI coding agent nào.
+- **deepseek-ai/awesome-deepseek-agent**: Danh sách tổng hợp các hướng dẫn tích hợp mô hình DeepSeek-V4-Pro và [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]]-Flash vào các công cụ hỗ trợ lập trình phổ biến như Claude Code, Cline, Codex, Deep Code, DeepSeek-TUI, GitHub Copilot.
+- **sourcebot-dev/sourcebot**: Công cụ tự lưu trữ giúp tìm kiếm và điều hướng mã nguồn. Cho phép người dùng và AI agent đặt câu hỏi bằng ngôn ngữ tự nhiên, tìm kiếm mã nguồn siêu nhanh bằng regex, và điều hướng mã nguồn ở cấp độ IDE (goto definition, find references).
+
+---
+
+## Nguồn (6)
+- [[2026-08-15_radar_vercel-labsdeepsec|vercel-labs/deepsec]] · [link](https://github.com/vercel-labs/deepsec)
+- [[2026-08-15_radar_jlcodes99cockpit-tools|jlcodes99/cockpit-tools]] · [link](https://github.com/jlcodes99/cockpit-tools)
+- [[2026-08-15_radar_deepseek-aiawesome-deepseek-ag|deepseek-ai/awesome-deepseek-agent]] · [link](https://github.com/deepseek-ai/awesome-deepseek-agent)
+- [[2026-08-15_radar_githubspec-kit|github/spec-kit]] · [link](https://github.com/github/spec-kit)
+- [[2026-08-14_radar_KeygraphHQshannon|KeygraphHQ/shannon]] · [link](https://github.com/KeygraphHQ/shannon)
+- [[2026-08-11_radar_sourcebot-devsourcebot|sourcebot-dev/sourcebot]] · [link](https://github.com/sourcebot-dev/sourcebot)

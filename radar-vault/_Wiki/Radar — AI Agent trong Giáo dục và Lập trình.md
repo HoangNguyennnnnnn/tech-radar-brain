@@ -24,7 +24,7 @@ updated: '2026-08-14'
 - Ứng dụng [[AI Agent]] vào việc dạy học cá nhân hóa trọn đời và học ngoại ngữ.
 - Khung lập trình (thay vì viết prompt) cho các mô hình ngôn ngữ lớn (DSPy) giúp tối ưu hóa hệ thống AI một cách có hệ thống.
 - Sự kết hợp giữa lý thuyết giáo dục truyền thống và trợ lý AI để tạo ra các công cụ tự học hiệu quả.
-- Khung phát triển luồng tác vụ Agent trên JVM (Embabel) hỗ trợ tìm đường đi thông minh hướng tới mục tiêu.
+- Khung phát triển luồng tác vụ Agent trên JVM ([[Radar — Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình|Embabel]]) hỗ trợ tìm đường đi thông minh hướng tới mục tiêu.
 
 ## Chi tiết
 

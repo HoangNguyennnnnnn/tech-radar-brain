@@ -1,0 +1,48 @@
+---
+aliases:
+- Claude Code
+- Codex
+- OpenHands
+- holaOS
+- Orca
+- GBrain
+- Centaur
+source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-08-15'
+---
+
+# Hệ sinh thái AI Agent & Công cụ điều phối đa Agent
+
+> 📈 Xu hướng · 7 nguồn · 🗓 🆕 Mới 2026-08-15
+
+## Điểm chính
+
+- Xu hướng phát triển các nền tảng điều phối (orchestration) và không gian làm việc (workspace) cho phép chạy song song nhiều AI Agent như Claude Code, Codex, Pi.
+- Giải quyết vấn đề "mất trí nhớ" của Agent thông qua cơ chế bộ nhớ chia sẻ (shared memory) và ngữ cảnh đồng nhất trên một thiết bị hoặc hệ thống local-first.
+- Tích hợp sâu với các công cụ quản lý công việc như GitHub, Slack, Linear để tự động hóa quy trình phát triển phần mềm của doanh nghiệp.
+- GBrain của Garry Tan (CEO Y Combinator) cung cấp lớp xử lý tri thức, tổng hợp thông tin tự động cho các Agent như OpenClaw và Hermes.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent (chi tiết)|Hệ sinh thái AI Agent & Công cụ điều phối đa Agent — chi tiết]]
+
+## Nguồn (7)
+- [[2026-08-15_radar_pacifioatlas|pacifio/atlas]] · [link](https://github.com/pacifio/atlas)
+- [[2026-08-15_radar_OpenHandsOpenHands|OpenHands/OpenHands]] · [link](https://github.com/OpenHands/OpenHands)
+- [[2026-08-13_radar_paradigmxyzcentaur|paradigmxyz/centaur]] · [link](https://github.com/paradigmxyz/centaur)
+- [[2026-08-13_radar_omnigent-aiomnigent|omnigent-ai/omnigent]] · [link](https://github.com/omnigent-ai/omnigent)
+- [[2026-08-13_radar_holaboss-aiholaOS|holaboss-ai/holaOS]] · [link](https://github.com/holaboss-ai/holaOS)
+- [[2026-08-11_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
+- [[2026-08-11_radar_garrytangbrain|garrytan/gbrain]] · [link](https://github.com/garrytan/gbrain)
+
+## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
+- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]

@@ -2434,3 +2434,33 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-15] link | 20 link / 18 trang
 → cascade T0/T1 · 199 gray
+
+## [2026-08-15] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-15] evolve | Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent
+→ nối Radar — Hệ điều hành và Môi trường quản lý AI Agent, Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình
+
+## [2026-08-15] evolve | Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI
+→ nối Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting), Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án (chi tiết), Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)
+
+## [2026-08-15] evolve | Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent
+→ nối Radar — Giao thức MCP & Bảo mật cho AI Agent, Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent, Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)
+
+## [2026-08-15] evolve | Radar — Quản lý tri thức & Công nghệ RAG thế hệ mới
+→ nối Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới, Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới (chi tiết), Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới
+
+## [2026-08-15] evolve | Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán
+→ nối Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ, Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ, Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ
+
+## [2026-08-15] evolve | Radar — Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại
+→ nối Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống (chi tiết), Radar — Hệ thống CRM mã nguồn mở hướng AI, Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống
+
+## [2026-08-15] evolve | Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)
+→ nối Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống, Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools), Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết)
+
+## [2026-08-15] evolve | Radar — Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình
+→ nối Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại (chi tiết), Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao (chi tiết), Radar — Công cụ phát triển & Quản lý môi trường lập trình (chi tiết)
+
+## [2026-08-16] link | 12 link / 7 trang
+→ cascade T0/T1 · 208 gray

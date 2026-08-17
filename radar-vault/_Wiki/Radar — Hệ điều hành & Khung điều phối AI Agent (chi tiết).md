@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-14
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-08-16'
 ---
 
 # Hệ điều hành & Khung điều phối AI Agent — Chi tiết
@@ -31,3 +35,6 @@ Về mặt hạ tầng, **Centaur** của Paradigm cung cấp môi trường san
 - [[2026-08-11_radar_eigent-aieigent|eigent-ai/eigent]] · [link](https://github.com/eigent-ai/eigent)
 - [[2026-08-11_radar_corsairdevcorsair|corsairdev/corsair]] · [link](https://github.com/corsairdev/corsair)
 - [[2026-08-11_radar_code-yeongyuoh-my-openagent|code-yeongyu/oh-my-openagent]] · [link](https://github.com/code-yeongyu/oh-my-openagent)
+
+## Liên quan
+- [[Radar — Hệ điều hành và Khung điều phối AI Agent]]

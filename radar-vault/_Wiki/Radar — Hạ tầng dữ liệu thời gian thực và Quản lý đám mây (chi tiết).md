@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-06
+updated: '2026-08-16'
 ---
 
 # Hạ tầng dữ liệu thời gian thực và Quản lý đám mây — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-08-06
 - [[2026-08-06_radar_risingwavelabsrisingwave|risingwavelabs/risingwave]] · [link](https://github.com/risingwavelabs/risingwave)
 - [[2026-08-05_radar_mesherymeshery|meshery/meshery]] · [link](https://github.com/meshery/meshery)
 - [[2026-08-05_radar_neondatabaseneon|neondatabase/neon]] · [link](https://github.com/neondatabase/neon)
+
+## Liên quan
+- [[Radar — Hạ tầng Blockchain và Giao thức Cầu nối Web3]]

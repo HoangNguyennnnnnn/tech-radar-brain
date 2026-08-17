@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-15'
+updated: '2026-08-16'
 ---
 
 # Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán
@@ -23,7 +23,7 @@ updated: '2026-08-15'
 
 ## Điểm chính
 
-- exo cho phép kết nối nhiều thiết bị cá nhân thành một cụm tính toán AI phân tán để chạy các mô hình lớn cục bộ, hỗ trợ RDMA qua Thunderbolt 5 và MLX.
+- [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao|exo]] cho phép kết nối nhiều thiết bị cá nhân thành một cụm tính toán AI phân tán để chạy các mô hình lớn cục bộ, hỗ trợ RDMA qua Thunderbolt 5 và MLX.
 - vLLM tiếp tục tối ưu hóa hiệu suất phục vụ LLM với các kỹ thuật PagedAttention, speculative decoding và hỗ trợ định dạng lượng hóa mới (FP8, NVFP4).
 - NVIDIA NeMo AutoModel hỗ trợ tinh chỉnh (fine-tuning) phân tán gốc PyTorch cho các mô hình lớn như Qwen3.8, MuseGlimmer, Nemotron 3.5 và Kimi K3.
 - LTX-2 ra đời dưới dạng mô hình nền tảng tạo video-âm thanh đồng bộ dựa trên kiến trúc DiT (Diffusion Transformer).
@@ -43,6 +43,7 @@ updated: '2026-08-15'
 - [[2026-08-13_radar_LightricksLTX-2|Lightricks/LTX-2]] · [link](https://github.com/Lightricks/LTX-2)
 
 ## Liên quan
+- [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao]]
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ]]
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]

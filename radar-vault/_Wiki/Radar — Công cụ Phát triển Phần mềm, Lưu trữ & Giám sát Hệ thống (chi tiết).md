@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-31
+updated: '2026-08-16'
 ---
 
 # Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống — Chi tiết
@@ -16,7 +16,7 @@ updated: 2026-07-31
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống|OneUptime]]**: Nền tảng quan sát (observability) mã nguồn mở tích hợp tất cả trong một, cho phép tự lưu trữ (self-host) miễn phí. OneUptime thay thế hoàn toàn các công cụ SaaS riêng lẻ như Pingdom/UptimeRobot (giám sát uptime), StatusPage.io (trang trạng thái), PagerDuty/Opsgenie (lịch trực và cảnh báo), Incident.io (quản lý sự cố), Datadog/New Relic (APM & số liệu hiệu năng) và Loggly (quản lý log).
+- **[[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống|OneUptime]]**: Nền tảng quan sát ([[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu|observability]]) mã nguồn mở tích hợp tất cả trong một, cho phép tự lưu trữ (self-host) miễn phí. OneUptime thay thế hoàn toàn các công cụ SaaS riêng lẻ như Pingdom/UptimeRobot (giám sát uptime), StatusPage.io (trang trạng thái), PagerDuty/Opsgenie (lịch trực và cảnh báo), Incident.io (quản lý sự cố), Datadog/New Relic (APM & số liệu hiệu năng) và Loggly (quản lý log).
 - **[[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống|RustFS]]**: Hệ thống lưu trữ đối tượng phân tán, hiệu năng cao được viết hoàn toàn bằng Rust. RustFS tương thích rộng rãi với API S3, được tối ưu hóa cho các hồ dữ liệu (data lakes), AI và khối lượng công việc dữ liệu lớn. Hệ thống được phát hành dưới giấy phép Apache 2.0 (tránh các hạn chế của AGPL như MinIO) và đạt tốc độ nhanh hơn MinIO gấp 2.3 lần khi xử lý các payload đối tượng kích thước 4KB.
 - **axum**: Thư viện định tuyến HTTP và xử lý yêu cầu dành cho ngôn ngữ Rust. axum không xây dựng hệ thống middleware riêng mà tận dụng trực tiếp hệ sinh thái `tower::Service`, giúp tích hợp sẵn các tính năng như giới hạn thời gian chờ (timeouts), nén dữ liệu, xác thực và truy vết (tracing) mà không tốn nhiều mã nguồn khai báo. Phiên bản axum 0.9 hiện đang được phát triển trên nhánh chính với một số thay đổi lớn (breaking changes).
 - **FastAPI**: Khung phát triển Web API hiệu năng cao dành cho Python dựa trên các tiêu chuẩn mở như OpenAPI và JSON Schema. FastAPI giúp tăng tốc độ phát triển tính năng từ 200% đến 300% và giảm khoảng 40% lỗi do lập trình viên tự gây ra nhờ hỗ trợ tự động tạo tài liệu tương tác và kiểm tra kiểu dữ liệu nghiêm ngặt qua Pydantic.
@@ -45,3 +45,6 @@ updated: 2026-07-31
 - [[2026-07-29_radar_ocornutimgui|ocornut/imgui]] · [link](https://github.com/ocornut/imgui)
 - [[2026-07-29_radar_rustdeskrustdesk|rustdesk/rustdesk]] · [link](https://github.com/rustdesk/rustdesk)
 - [[2026-07-29_radar_freenetfreenet-core|freenet/freenet-core]] · [link](https://github.com/freenet/freenet-core)
+
+## Liên quan
+- [[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu]]

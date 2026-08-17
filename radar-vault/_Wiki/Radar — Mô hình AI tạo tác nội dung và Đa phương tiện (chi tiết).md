@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-13
+updated: '2026-08-16'
 ---
 
 # Mô hình AI tạo tác nội dung và Đa phương tiện — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-08-13
 - [[2026-08-13_radar_hugohe3ppt-master|hugohe3/ppt-master]] · [link](https://github.com/hugohe3/ppt-master)
 - [[2026-08-09_radar_vladmandicsdnext|vladmandic/sdnext]] · [link](https://github.com/vladmandic/sdnext)
 - [[2026-08-09_radar_yikartAiToEarn|yikart/AiToEarn]] · [link](https://github.com/yikart/AiToEarn)
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật]]

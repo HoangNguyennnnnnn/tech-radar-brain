@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-14'
+updated: '2026-08-16'
 ---
 
 # <Ứng dụng AI chuyên biệt & Nền tảng quản lý> — Chi tiết
@@ -36,5 +36,6 @@ Các ứng dụng AI đang đi vào chiều sâu của từng ngành nghề. **C
 - [[2026-08-05_radar_karakeep-appkarakeep|karakeep-app/karakeep]] · [link](https://github.com/karakeep-app/karakeep)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật]]
 - [[Radar — AI Chuyên ngành & Ứng dụng Đời sống]]
 - [[Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific]]

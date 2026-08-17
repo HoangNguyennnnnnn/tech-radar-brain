@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-05'
+updated: '2026-08-16'
 ---
 
 # Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện
@@ -42,6 +42,7 @@ updated: '2026-08-05'
 - [[2026-08-03_radar_Narcoooinkos|Narcooo/inkos]] · [link](https://github.com/Narcooo/inkos)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật]]
 - [[Radar — Công cụ AI cho Truyền thông & Khoa học]]
 - [[Radar — Nội dung & Ứng dụng AI thực tế (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông (chi tiết)]]

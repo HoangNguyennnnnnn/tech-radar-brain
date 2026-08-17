@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-14
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-08-16'
 ---
 
 # AI Chuyên ngành & Ứng dụng Đời sống — Chi tiết
@@ -26,3 +30,6 @@ Trong mảng giáo dục, **everyone-can-use-english** (Enjoy) (32) tận dụng
 - [[2026-08-11_radar_NVlabsGR00T-WholeBodyControl|NVlabs/GR00T-WholeBodyControl]] · [link](https://github.com/NVlabs/GR00T-WholeBodyControl)
 - [[2026-08-11_radar_LLMQuantquant-mind|LLMQuant/quant-mind]] · [link](https://github.com/LLMQuant/quant-mind)
 - [[2026-08-11_radar_HKUDSDeepTutor|HKUDS/DeepTutor]] · [link](https://github.com/HKUDS/DeepTutor)
+
+## Liên quan
+- [[Radar — Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính]]

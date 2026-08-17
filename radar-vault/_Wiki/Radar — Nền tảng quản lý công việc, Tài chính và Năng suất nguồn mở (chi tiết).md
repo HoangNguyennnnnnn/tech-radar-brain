@@ -21,7 +21,7 @@ updated: '2026-08-07'
 - **[[Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở|Ever Gauzy]]:** Hệ thống quản lý doanh nghiệp tích hợp đầy đủ ERP, [[Radar — Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở|CRM]], HRM, ATS và quản lý dự án. Dự án vừa phát hành **Ever Works** - một runtime agentic mã nguồn mở hoạt động tự trị 24/7 để nghiên cứu, vận hành và duy trì toàn bộ hoạt động kinh doanh.
 - **Karakeep (Hoarder):** Ứng dụng lưu trữ mọi thứ (đường dẫn, ghi chú, hình ảnh, PDF) hỗ trợ tự lưu trữ (self-hosting). Karakeep tích hợp LLM (hỗ trợ cả mô hình chạy cục bộ qua Ollama) để tự động gắn thẻ, tóm tắt, trích xuất văn bản từ ảnh (OCR), lưu trữ toàn bộ trang web để chống hỏng liên kết (link rot) và tự động tải video qua yt-dlp.
 - **Actual Budget:** Ứng dụng quản lý ngân sách cá nhân theo phương pháp Envelope budgeting. Ứng dụng hoạt động theo cơ chế local-first, đồng bộ hóa dữ liệu giữa các thiết bị, hỗ trợ cài đặt qua Docker, Fly.io, PikaPods hoặc chạy ứng dụng ngoại tuyến trên máy tính.
-- **Circle:** Giao diện quản lý dự án, theo dõi vấn đề (issues), dự án và đội ngũ. Dự án sử dụng Next.js, TypeScript, shadcn/ui và [[Radar — -Công cụ phát triển & Framework Rust-|Tailwind CSS]], mang lại trải nghiệm UI mượt mà tương tự như Linear.
+- **Circle:** Giao diện quản lý dự án, theo dõi vấn đề (issues), dự án và đội ngũ. Dự án sử dụng Next.js, [[Radar — Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng|TypeScript]], shadcn/ui và [[Radar — -Công cụ phát triển & Framework Rust-|Tailwind CSS]], mang lại trải nghiệm UI mượt mà tương tự như Linear.
 
 ---
 

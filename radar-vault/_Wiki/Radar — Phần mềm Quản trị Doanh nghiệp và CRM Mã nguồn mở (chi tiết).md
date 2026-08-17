@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-14'
+updated: '2026-08-16'
 ---
 
 # Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-08-14'
 - [[2026-08-06_radar_melgarafaelDeskcommCRM|melgarafael/DeskcommCRM]] · [link](https://github.com/melgarafael/DeskcommCRM)
 
 ## Liên quan
+- [[Radar — Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại]]
 - [[Radar — Hệ thống CRM mã nguồn mở hướng AI]]

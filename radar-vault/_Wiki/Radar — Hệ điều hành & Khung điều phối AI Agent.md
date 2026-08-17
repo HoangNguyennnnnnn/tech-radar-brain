@@ -16,7 +16,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-14'
+updated: '2026-08-16'
 ---
 
 # Hệ điều hành & Khung điều phối AI Agent
@@ -47,6 +47,7 @@ updated: '2026-08-14'
 - [[2026-08-11_radar_code-yeongyuoh-my-openagent|code-yeongyu/oh-my-openagent]] · [link](https://github.com/code-yeongyu/oh-my-openagent)
 
 ## Liên quan
+- [[Radar — Hệ điều hành và Khung điều phối AI Agent]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ điều hành và Khung quản lý AI Agent]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]

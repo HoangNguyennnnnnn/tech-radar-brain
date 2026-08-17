@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-08-14
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-08-16'
 ---
 
 # Công cụ OSINT & Kiểm thử Bảo mật Tự động — Chi tiết
@@ -22,3 +26,6 @@ An ninh mạng và thu thập thông tin đang bước vào kỷ nguyên tự đ
 - [[2026-08-14_radar_KeygraphHQshannon|KeygraphHQ/shannon]] · [link](https://github.com/KeygraphHQ/shannon)
 - [[2026-08-14_radar_soxojmaigret|soxoj/maigret]] · [link](https://github.com/soxoj/maigret)
 - [[2026-08-14_radar_megadoseholehe|megadose/holehe]] · [link](https://github.com/megadose/holehe)
+
+## Liên quan
+- [[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động]]

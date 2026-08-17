@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-04'
+updated: '2026-08-16'
 ---
 
 # Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)
@@ -43,6 +43,7 @@ updated: '2026-08-04'
 - [[2026-08-02_radar_zhaoxuya520reverse-skill|zhaoxuya520/reverse-skill]] · [link](https://github.com/zhaoxuya520/reverse-skill)
 
 ## Liên quan
+- [[Radar — Tích hợp Kỹ năng, Giao thức MCP và Tự động hóa Giao diện cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP) (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]
 - [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]

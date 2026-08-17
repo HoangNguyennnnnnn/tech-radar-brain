@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-15'
+updated: '2026-08-16'
 ---
 
 # Hệ điều hành và Môi trường quản lý AI Agent
@@ -45,6 +45,8 @@ updated: '2026-08-15'
 - [[2026-08-09_radar_msitarzewskiagency-agents|msitarzewski/agency-agents]] · [link](https://github.com/msitarzewski/agency-agents)
 
 ## Liên quan
+- [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE]]
+- [[Radar — Hệ điều hành và Khung điều phối AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
 - [[Radar — Hệ điều hành & Khung điều phối AI Agent]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]

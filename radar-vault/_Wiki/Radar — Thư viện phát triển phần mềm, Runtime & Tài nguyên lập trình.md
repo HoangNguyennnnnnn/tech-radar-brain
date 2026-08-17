@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-15'
+updated: '2026-08-16'
 ---
 
 # Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình
@@ -31,7 +31,7 @@ updated: '2026-08-15'
 - CZSC chuyển đổi lõi thuật toán phân tích kỹ thuật Chan (缠论) sang ngôn ngữ Rust để tối ưu hóa hiệu suất giao dịch định lượng.
 - Embabel giới thiệu khung phát triển (framework) cho JVM để xây dựng các luồng xử lý agentic thích ứng động dựa trên mục tiêu và điều kiện.
 - AntV Infographic là công cụ khai báo đồ họa thông tin thế hệ mới được tối ưu hóa cho việc tạo ảnh bằng AI.
-- Các tài nguyên cộng đồng nổi bật bao gồm Project Based Learning (danh sách hướng dẫn lập trình theo dự án), Awesome Mac (phần mềm macOS chất lượng cao) và Everyone Can Use English ([[Radar — AI Agent trong Giáo dục và Lập trình|Enjoy]] - trợ lý học tiếng Anh bằng AI).
+- Các tài nguyên cộng đồng nổi bật bao gồm Project Based Learning (danh sách hướng dẫn lập trình theo dự án), [[Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa|Awesome Mac]] (phần mềm macOS chất lượng cao) và Everyone Can Use English ([[Radar — AI Agent trong Giáo dục và Lập trình|Enjoy]] - trợ lý học tiếng Anh bằng AI).
 
 ## Chi tiết
 
@@ -53,6 +53,7 @@ updated: '2026-08-15'
 - [[2026-08-11_radar_oven-shbun|oven-sh/bun]] · [link](https://github.com/oven-sh/bun)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng]]
 - [[Radar — Công cụ phát triển & Quản lý môi trường lập trình (chi tiết)]]
 - [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao (chi tiết)]]
 - [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại (chi tiết)]]

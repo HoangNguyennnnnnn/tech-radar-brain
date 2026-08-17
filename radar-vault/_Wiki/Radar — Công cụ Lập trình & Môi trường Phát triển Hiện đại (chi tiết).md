@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-15'
+updated: '2026-08-16'
 ---
 
 # Công cụ Lập trình & Môi trường Phát triển Hiện đại — Chi tiết
@@ -35,4 +35,5 @@ Trải nghiệm phát triển phần mềm đang được định hình lại b�
 - [[2026-08-11_radar_TanStackrouter|TanStack/router]] · [link](https://github.com/TanStack/router)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng]]
 - [[Radar — Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình]]

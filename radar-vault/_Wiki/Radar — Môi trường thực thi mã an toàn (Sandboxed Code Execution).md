@@ -24,7 +24,7 @@ updated: '2026-08-03'
 - Microsoft giới thiệu bản xem trước của Microsoft eXecution Container (MXC), hệ thống thực thi mã cô lập đa nền tảng.
 - Thiết kế để chạy các đoạn mã không đáng tin cậy (đầu ra của mô hình AI, plugin, công cụ) trên Windows, Linux và macOS.
 - Cung cấp nhiều backend cô lập từ sandbox tiến trình gốc của hệ điều hành đến máy ảo toàn phần (VM).
-- Quản lý chính sách bảo mật và tham số thực thi thông qua cấu hình [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] thống nhất và TypeScript SDK.
+- Quản lý chính sách bảo mật và tham số thực thi thông qua cấu hình [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] thống nhất và [[Radar — Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng|TypeScript]] SDK.
 
 ## Chi tiết
 

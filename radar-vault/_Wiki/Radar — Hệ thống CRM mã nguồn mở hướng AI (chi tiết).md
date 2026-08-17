@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-13
+updated: '2026-08-16'
 ---
 
 # Hệ thống CRM mã nguồn mở hướng AI — Chi tiết
@@ -20,3 +20,6 @@ updated: 2026-08-13
 
 ## Nguồn (1)
 - [[2026-08-13_radar_twentyhqtwenty|twentyhq/twenty]] · [link](https://github.com/twentyhq/twenty)
+
+## Liên quan
+- [[Radar — Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại]]

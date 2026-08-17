@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-08-02'
+updated: '2026-08-16'
 ---
 
 # Hạ tầng kỹ thuật & Hiệu năng AI — Chi tiết
@@ -25,5 +25,6 @@ Các dự án này cho thấy sự chuyển dịch mạnh mẽ sang việc sử 
 - [[2026-07-28_radar_rolldownrolldown|rolldown/rolldown]] · [link](https://github.com/rolldown/rolldown)
 
 ## Liên quan
+- [[Radar — Hạ tầng Blockchain và Giao thức Cầu nối Web3]]
 - [[Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)]]
 - [[Radar — Hạ tầng dữ liệu & AI Inference]]

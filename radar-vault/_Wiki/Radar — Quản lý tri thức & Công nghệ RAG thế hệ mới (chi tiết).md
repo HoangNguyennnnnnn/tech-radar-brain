@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-15
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-08-16'
 ---
 
 # Quản lý tri thức & Công nghệ RAG thế hệ mới — Chi tiết
@@ -26,3 +30,6 @@ source_count: 5
 - [[2026-08-13_radar_infiniflowragflow|infiniflow/ragflow]] · [link](https://github.com/infiniflow/ragflow)
 - [[2026-08-13_radar_VectifyAIOpenKB|VectifyAI/OpenKB]] · [link](https://github.com/VectifyAI/OpenKB)
 - [[2026-08-11_radar_lfnovoopen-notebook|lfnovo/open-notebook]] · [link](https://github.com/lfnovo/open-notebook)
+
+## Liên quan
+- [[Radar — Hệ thống Quản lý Tri thức Cá nhân và Công nghệ RAG]]

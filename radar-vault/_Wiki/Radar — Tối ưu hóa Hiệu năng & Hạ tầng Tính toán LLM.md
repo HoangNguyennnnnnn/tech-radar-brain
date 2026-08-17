@@ -15,7 +15,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-31'
+updated: '2026-08-16'
 ---
 
 # Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM
@@ -46,6 +46,7 @@ updated: '2026-07-31'
 - [[2026-07-30_radar_lightseekorgtokenspeed|lightseekorg/tokenspeed]] · [link](https://github.com/lightseekorg/tokenspeed)
 
 ## Liên quan
+- [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao]]
 - [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization]]
 - [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization (chi tiết)]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI]]

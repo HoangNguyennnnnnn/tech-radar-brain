@@ -4608,3 +4608,8 @@ orphan=5 broken=1 stale=0
 
 ## [2026-08-16] persona | _Persona.md
 → cập nhật từ 150 trang + 4 note
+
+## [2026-08-17] dream | 15 weak-tie · 0 nguồn quên · 28 thiếu nguồn
+
+## [2026-08-17] lint | 459 trang
+orphan=5 broken=1 stale=0

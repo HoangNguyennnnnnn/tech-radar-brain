@@ -25,7 +25,7 @@ updated: '2026-08-03'
 - Xu hướng tích hợp giao thức Model Context Protocol (MCP) giúp các AI Agent (như Claude Code, Cursor) truy vấn trực tiếp cơ sở dữ liệu một cách an toàn.
 - DBX (bài 16, 59) là client cơ sở dữ liệu siêu nhẹ (20 MB) hỗ trợ hơn 70 loại database, tích hợp sẵn AI trợ lý và MCP Server.
 - Chat2DB (bài 42) cung cấp không gian làm việc SQL hỗ trợ hơn 30 loại database, cho phép tạo, giải thích và tối ưu hóa câu lệnh SQL bằng ngôn ngữ tự nhiên.
-- Notion chính thức ra mắt Notion MCP Server (bài 5) hỗ trợ cài đặt qua OAuth, tối ưu hóa lượng token tiêu thụ khi AI Agent chỉnh sửa trang Notion dưới dạng Markdown.
+- Notion chính thức ra mắt Notion MCP Server (bài 5) hỗ trợ cài đặt qua OAuth, tối ưu hóa lượng token tiêu thụ khi AI Agent chỉnh sửa trang Notion dưới dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]].
 
 ## Chi tiết
 

@@ -18,7 +18,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-16'
+updated: '2026-08-17'
 ---
 
 # Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại
@@ -54,6 +54,7 @@ updated: '2026-08-16'
 - [[2026-08-13_radar_OpenCut-appOpenCut|OpenCut-app/OpenCut]] · [link](https://github.com/OpenCut-app/OpenCut)
 
 ## Liên quan
+- [[Radar — Nền tảng Web và Dịch vụ Doanh nghiệp Mã nguồn mở]]
 - [[Radar — Hệ thống CRM mã nguồn mở hướng AI (chi tiết)]]
 - [[Radar — Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở (chi tiết)]]
 - [[Radar — Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở]]

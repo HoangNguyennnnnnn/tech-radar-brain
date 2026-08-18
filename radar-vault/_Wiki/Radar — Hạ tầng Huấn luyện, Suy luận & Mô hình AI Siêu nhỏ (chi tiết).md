@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-08-14
+updated: '2026-08-17'
 ---
 
 # Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ — Chi tiết
@@ -31,3 +31,6 @@ Về mặt đa phương tiện, **LTX-2** (36) từ Lightricks là mô hình n�
 - [[2026-08-13_radar_LightricksLTX-2|Lightricks/LTX-2]] · [link](https://github.com/Lightricks/LTX-2)
 - [[2026-08-11_radar_huggingfacetransformers|huggingface/transformers]] · [link](https://github.com/huggingface/transformers)
 - [[2026-08-11_radar_cactus-computeneedle|cactus-compute/needle]] · [link](https://github.com/cactus-compute/needle)
+
+## Liên quan
+- [[Radar — Mô hình nền tảng và Khung huấn luyện AI]]

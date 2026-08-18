@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-08-16
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-08-16
+published: Sun, 16 Aug 2026 13:21:45 +0000
 source: https://wildstatic.com/
-published: "Sun, 16 Aug 2026 13:21:45 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Show HN: A public AI whose memory is shared across all users
@@ -16,5 +18,8 @@ One AI · One memory
  Everyone talks to the same one. 
  Day — · — experiences 
  Static said · · All updates 
- Static is taking a short break while I make some changes to keep up with today’s
- traffic. Back soon.
+ Public pool empty 
+ Static is paused. 
+ Its memory is intact, but it cannot hear another public message until the pool is
+ funded. 
+ Fund the public pool

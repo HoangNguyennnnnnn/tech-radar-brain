@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-09'
+updated: '2026-08-17'
 ---
 
 # Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-08-09'
 - [[2026-08-07_radar_AdventDevInckudu|AdventDevInc/kudu]] · [link](https://github.com/AdventDevInc/kudu)
 
 ## Liên quan
+- [[Radar — Công cụ OSINT và Điều tra thông tin]]
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]

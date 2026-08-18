@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-16'
+updated: '2026-08-17'
 ---
 
 # Hệ thống Quản lý Tri thức Cá nhân và Công nghệ RAG
@@ -38,6 +38,7 @@ updated: '2026-08-16'
 - [[2026-08-13_radar_infiniflowragflow|infiniflow/ragflow]] · [link](https://github.com/infiniflow/ragflow)
 
 ## Liên quan
+- [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]
 - [[Radar — -Hạ tầng dữ liệu & RAG cho AI-]]
 - [[Radar — Quản lý tri thức & Công nghệ RAG thế hệ mới (chi tiết)]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]

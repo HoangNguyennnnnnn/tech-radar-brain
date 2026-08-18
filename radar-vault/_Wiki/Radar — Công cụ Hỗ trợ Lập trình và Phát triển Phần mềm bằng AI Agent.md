@@ -28,7 +28,7 @@ updated: '2026-08-16'
 - `deepsec` của Vercel Labs là công cụ quét lỗ hổng bảo mật tự động bằng cách sử dụng các mô hình AI tốt nhất ở mức độ tư duy tối đa.
 - `repomix` giúp đóng gói toàn bộ kho lưu trữ mã nguồn (repository) thành một tệp duy nhất, tối ưu hóa cho các LLM như Claude, ChatGPT, DeepSeek.
 - `embabel-agent` cung cấp khung phát triển (framework) cho JVM (Kotlin/Java) để xây dựng các luồng xử lý Agentic dựa trên mô hình OODA loop.
-- DeepSeek phát hành danh sách `awesome-deepseek-agent` hướng dẫn tích hợp các mô hình [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]] vào các trợ lý lập trình phổ biến.
+- [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|DeepSeek]] phát hành danh sách `awesome-deepseek-agent` hướng dẫn tích hợp các mô hình [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]] vào các trợ lý lập trình phổ biến.
 
 ## Chi tiết
 

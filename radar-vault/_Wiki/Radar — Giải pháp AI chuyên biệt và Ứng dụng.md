@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-13'
+updated: '2026-08-17'
 ---
 
 # Giải pháp AI chuyên biệt và Ứng dụng
@@ -38,6 +38,7 @@ updated: '2026-08-13'
 - [[2026-07-24_radar_vnpyvnpy|vnpy/vnpy]] · [link](https://github.com/vnpy/vnpy)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá)]]
 - [[Radar — Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật]]
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]
 - [[Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa]]

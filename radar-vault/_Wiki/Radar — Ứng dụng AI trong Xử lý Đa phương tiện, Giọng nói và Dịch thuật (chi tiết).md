@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-16
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-17'
 ---
 
 # Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật — Chi tiết
@@ -23,3 +27,6 @@ source_count: 5
 - [[2026-08-14_radar_altic-devFluidVoice|altic-dev/FluidVoice]] · [link](https://github.com/altic-dev/FluidVoice)
 - [[2026-08-13_radar_index-ttsindex-tts|index-tts/index-tts]] · [link](https://github.com/index-tts/index-tts)
 - [[2026-08-13_radar_hugohe3ppt-master|hugohe3/ppt-master]] · [link](https://github.com/hugohe3/ppt-master)
+
+## Liên quan
+- [[Radar — Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá)]]

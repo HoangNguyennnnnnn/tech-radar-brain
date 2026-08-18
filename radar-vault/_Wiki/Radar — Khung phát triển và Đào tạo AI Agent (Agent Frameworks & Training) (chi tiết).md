@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-08-10'
+updated: '2026-08-17'
 ---
 
 # Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training) — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-08-10'
 - [[2026-08-06_radar_NovaSky-AISkyRL|NovaSky-AI/SkyRL]] · [link](https://github.com/NovaSky-AI/SkyRL)
 
 ## Liên quan
+- [[Radar — Mô hình nền tảng và Khung huấn luyện AI]]
 - [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &]]

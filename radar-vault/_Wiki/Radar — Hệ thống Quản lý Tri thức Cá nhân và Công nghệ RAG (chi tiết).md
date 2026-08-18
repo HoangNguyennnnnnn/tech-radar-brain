@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-16
+updated: '2026-08-17'
 ---
 
 # Hệ thống Quản lý Tri thức Cá nhân và Công nghệ RAG — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-08-16
 - [[2026-08-14_radar_kenforthewinatomic|kenforthewin/atomic]] · [link](https://github.com/kenforthewin/atomic)
 - [[2026-08-13_radar_run-llamaliteparse|run-llama/liteparse]] · [link](https://github.com/run-llama/liteparse)
 - [[2026-08-13_radar_infiniflowragflow|infiniflow/ragflow]] · [link](https://github.com/infiniflow/ragflow)
+
+## Liên quan
+- [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]

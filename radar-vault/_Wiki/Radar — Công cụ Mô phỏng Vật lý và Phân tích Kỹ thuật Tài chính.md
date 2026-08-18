@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-16'
+updated: '2026-08-17'
 ---
 
 # Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính
@@ -37,6 +37,7 @@ updated: '2026-08-16'
 - [[2026-08-14_radar_wadituczsc|waditu/czsc]] · [link](https://github.com/waditu/czsc)
 
 ## Liên quan
+- [[Radar — Mô phỏng Vật lý và Lĩnh vực chuyên biệt]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]
 - [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản (chi tiết)]]
 - [[Radar — AI Chuyên ngành & Ứng dụng Đời sống (chi tiết)]]

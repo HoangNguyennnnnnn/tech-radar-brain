@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: 2026-08-16
+updated: '2026-08-17'
 ---
 
 # Công cụ OSINT và Kiểm thử Bảo mật Tự động — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-08-16
 - [[2026-08-14_radar_megadoseholehe|megadose/holehe]] · [link](https://github.com/megadose/holehe)
 - [[2026-08-14_radar_soxojmaigret|soxoj/maigret]] · [link](https://github.com/soxoj/maigret)
 - [[2026-08-14_radar_KeygraphHQshannon|KeygraphHQ/shannon]] · [link](https://github.com/KeygraphHQ/shannon)
+
+## Liên quan
+- [[Radar — Công cụ OSINT và Điều tra thông tin]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-16
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-08-17'
 ---
 
 # Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính — Chi tiết
@@ -18,3 +22,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-08-15_radar_newton-physicsnewton|newton-physics/newton]] · [link](https://github.com/newton-physics/newton)
 - [[2026-08-14_radar_wadituczsc|waditu/czsc]] · [link](https://github.com/waditu/czsc)
+
+## Liên quan
+- [[Radar — Mô phỏng Vật lý và Lĩnh vực chuyên biệt]]

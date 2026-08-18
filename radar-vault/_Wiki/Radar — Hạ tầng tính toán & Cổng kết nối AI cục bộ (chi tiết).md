@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-25
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-17'
 ---
 
 # Hạ tầng tính toán & Cổng kết nối AI cục bộ — Chi tiết
@@ -23,3 +27,6 @@ source_count: 6
 - [[2026-07-25_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
 - [[2026-07-24_radar_skypilot-orgskypilot|skypilot-org/skypilot]] · [link](https://github.com/skypilot-org/skypilot)
 - [[2026-07-24_radar_raullenchaiRapid-MLX|raullenchai/Rapid-MLX]] · [link](https://github.com/raullenchai/Rapid-MLX)
+
+## Liên quan
+- [[Radar — Hạ tầng phần cứng và Chạy AI cục bộ]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-15'
+updated: '2026-08-17'
 ---
 
 # Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống — Chi tiết
@@ -38,4 +38,5 @@ Về mặt tiện ích hệ thống, **Pake** (8) cho phép người dùng biế
 - [[2026-08-11_radar_alacrittyalacritty|alacritty/alacritty]] · [link](https://github.com/alacritty/alacritty)
 
 ## Liên quan
+- [[Radar — Nền tảng Web và Dịch vụ Doanh nghiệp Mã nguồn mở]]
 - [[Radar — Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại]]

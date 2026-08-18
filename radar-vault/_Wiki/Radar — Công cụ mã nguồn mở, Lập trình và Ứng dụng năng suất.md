@@ -22,7 +22,7 @@ updated: '2026-07-24'
 - [[Hugging Face]] Jobs cho phép khởi tạo máy chủ vLLM riêng tư tương thích với OpenAI chỉ bằng một dòng lệnh duy nhất.
 - Apple chính thức tiếp quản Swift Package Index (SPI) nhưng cam kết giữ dự án này dưới dạng mã nguồn mở và loại bỏ sự phụ thuộc vào GitHub.
 - Ra mắt OpenKnowledge, một trình soạn thảo markdown mã nguồn mở tích hợp trực tiếp với Claude và Codex, định vị là giải pháp thay thế cho Obsidian và Notion.
-- Collabora phát hành CODE 26.04, bộ ứng dụng văn phòng đám mây mã nguồn mở, bổ sung tính năng Markdown và tích hợp AI (tắt theo mặc định).
+- Collabora phát hành CODE 26.04, bộ ứng dụng văn phòng đám mây mã nguồn mở, bổ sung tính năng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] và tích hợp AI (tắt theo mặc định).
 
 ## Chi tiết
 

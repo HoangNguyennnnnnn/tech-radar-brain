@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-16'
+updated: '2026-08-17'
 ---
 
 # Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI
@@ -42,6 +42,7 @@ updated: '2026-08-16'
 - [[2026-08-11_radar_sourcebot-devsourcebot|sourcebot-dev/sourcebot]] · [link](https://github.com/sourcebot-dev/sourcebot)
 
 ## Liên quan
+- [[Radar — Quản lý tài khoản và API AI]]
 - [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE]]
 - [[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]

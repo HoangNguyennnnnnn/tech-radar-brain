@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-16'
+updated: '2026-08-17'
 ---
 
 # Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán
@@ -43,6 +43,7 @@ updated: '2026-08-16'
 - [[2026-08-13_radar_LightricksLTX-2|Lightricks/LTX-2]] · [link](https://github.com/Lightricks/LTX-2)
 
 ## Liên quan
+- [[Radar — Hạ tầng phần cứng và Chạy AI cục bộ]]
 - [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao]]
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ]]

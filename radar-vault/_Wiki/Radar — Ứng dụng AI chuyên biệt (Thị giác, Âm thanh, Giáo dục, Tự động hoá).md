@@ -22,7 +22,7 @@ updated: '2026-08-17'
 ## Điểm chính
 
 - AI được tùy biến sâu cho các tác vụ chuyên biệt như dịch thuật truyện tranh, tối ưu hóa SEO, tự động hóa giao diện và giáo dục trực tuyến.
-- Koharu sử dụng mô hình thị giác và [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|LLM cục bộ]] để tự động dịch thuật, xóa chữ và dựng lại lời thoại cho truyện tranh (manga).
+- [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật|Koharu]] sử dụng mô hình thị giác và [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|LLM cục bộ]] để tự động dịch thuật, xóa chữ và dựng lại lời thoại cho truyện tranh (manga).
 - OpenMAIC v0.3.2 nâng cấp trải nghiệm lớp học tương tác đa Agent với khả năng xuất video MP4 một chạm và lưu trữ Postgres.
 - Midscene.js tự động hóa kiểm thử giao diện (UI testing) hoàn toàn bằng thị giác máy tính và ngôn ngữ tự nhiên, không phụ thuộc vào cấu trúc DOM.
 - OpenSEO cung cấp giải pháp thay thế mã nguồn mở cho Semrush/Ahrefs, tích hợp giao thức MCP cho các AI Agent.

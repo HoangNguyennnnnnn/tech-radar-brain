@@ -2548,3 +2548,12 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-18] link | 34 link / 25 trang
 → cascade T0/T1 · 238 gray
+
+## [2026-08-18] radar | 1 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-18] evolve | Radar — Hệ sinh thái Agent lập trình & Công cụ CLI
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent, Radar — Hệ điều hành & Khung điều phối AI Agent, Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-
+
+## [2026-08-19] link | 11 link / 10 trang
+→ cascade T0/T1 · 250 gray

@@ -17,7 +17,7 @@ updated: 2026-08-17
 ## Tổng hợp đầy đủ
 
 Việc sử dụng nhiều công cụ AI và tài khoản khác nhau dẫn đến nhu cầu quản lý tập trung:
-- **[[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|Antigravity-Manager]] (Bài 14):** Ứng dụng desktop xây dựng bằng Tauri v2 và React (Rust), giúp quản lý tài khoản và chuyển đổi giao thức. Công cụ này cho phép chuyển đổi các phiên đăng nhập Web (Session) của Google và Anthropic thành các API tiêu chuẩn, giúp giảm chi phí và vượt qua rào cản API. Dự án được tài trợ bởi các bên trung gian như PackyCode, APIKEY.FUN, Claude API, AICodeMirror.
+- **[[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|Antigravity-Manager]] (Bài 14):** Ứng dụng desktop xây dựng bằng Tauri v2 và React (Rust), giúp quản lý tài khoản và chuyển đổi giao thức. Công cụ này cho phép chuyển đổi các phiên đăng nhập Web (Session) của Google và Anthropic thành các API tiêu chuẩn, giúp giảm chi phí và vượt qua rào cản API. Dự án được tài trợ bởi các bên trung gian như [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|PackyCode]], APIKEY.FUN, Claude API, AICodeMirror.
 - **Cockpit Tools (Bài 31):** Trình quản lý tài khoản AI IDE đa năng, hỗ trợ một danh sách dài các công cụ bao gồm [[Radar — Quản lý tài khoản và API AI|Antigravity]], Codex, GitHub Copilot, Windsurf, Cursor, Trae, Zed, v.v. Công cụ hỗ trợ chuyển đổi tài khoản một chạm, giám sát hạn mức (quota), tự động kích hoạt và chạy song song nhiều phiên bản ứng dụng.
 
 ---

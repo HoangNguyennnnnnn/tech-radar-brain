@@ -25,7 +25,7 @@ updated: '2026-08-07'
 - **[[Radar — -Hạ tầng dữ liệu & RAG cho AI-|FalkorDB]]** là cơ sở dữ liệu đồ thị cực nhanh sử dụng ma trận thưa (sparse matrices) và đại số tuyến tính, tối ưu cho GraphRAG.
 - **[[Radar — -Hạ tầng dữ liệu & RAG cho AI-|Code-Graph-RAG]]** phân tích cú pháp mã nguồn đa ngôn ngữ bằng Tree-sitter và xây dựng đồ thị cấu trúc trong Memgraph để truy vấn bằng tiếng Anh.
 - **Graphify** chuyển đổi toàn bộ mã nguồn, tài liệu, cấu hình và file PDF thành đồ thị tri thức mà không cần đến cơ sở dữ liệu vector.
-- Khóa học **Production Agentic RAG** hướng dẫn xây dựng hệ thống RAG thực tế (arXiv Paper Curator) kết hợp tìm kiếm từ khóa BM25 và vector.
+- Khóa học **Production Agentic RAG** hướng dẫn xây dựng hệ thống RAG thực tế (arXiv Paper Curator) kết hợp tìm kiếm từ khóa BM25 và [[Radar — Công cụ giám sát và Quan sát hệ thống (Observability)|vector]].
 
 ## Chi tiết
 

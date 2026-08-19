@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-30'
+updated: '2026-08-19'
 ---
 
 # Mạng phi tập trung, Bảo mật và Vượt tường lửa — Chi tiết
@@ -31,4 +31,5 @@ Các giải pháp mạng thế hệ mới tập trung vào khả năng kết n�
 - [[2026-07-27_radar_permissionlesstechbitchat|permissionlesstech/bitchat]] · [link](https://github.com/permissionlesstech/bitchat)
 
 ## Liên quan
+- [[Radar — Công nghệ Blockchain và Cầu nối phi tập trung]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích]]

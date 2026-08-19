@@ -1,0 +1,41 @@
+---
+aliases:
+- Docling
+- PipesHub
+- OpenSEO
+- RAG
+- MCP
+source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-08-19'
+---
+
+# Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI
+
+> 📄 Thông tin · 3 nguồn · 🗓 🆕 Mới 2026-08-19
+
+## Điểm chính
+
+- Docling đơn giản hóa việc xử lý tài liệu đa định dạng (PDF, DOCX, XLSX, âm thanh/video) phục vụ cho AI tạo sinh.
+- PipesHub đóng vai trò là lớp ngữ cảnh nguồn mở cho AI doanh nghiệp, tích hợp tìm kiếm ngữ nghĩa và đồ thị tri thức.
+- OpenSEO là giải pháp thay thế nguồn mở cho Semrush/Ahrefs, tích hợp máy chủ MCP để AI Agent trực tiếp khai thác dữ liệu SEO.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI (chi tiết)|Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI — chi tiết]]
+
+## Nguồn (3)
+- [[2026-08-19_radar_docling-projectdocling|docling-project/docling]] · [link](https://github.com/docling-project/docling)
+- [[2026-08-19_radar_pipeshub-aipipeshub-ai|pipeshub-ai/pipeshub-ai]] · [link](https://github.com/pipeshub-ai/pipeshub-ai)
+- [[2026-08-15_radar_every-appopen-seo|every-app/open-seo]] · [link](https://github.com/every-app/open-seo)
+
+## Liên quan
+- [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết)]]
+- [[Radar — Quản lý dữ liệu, Metadata và Phân tích cho AI (chi tiết)]]
+- [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]

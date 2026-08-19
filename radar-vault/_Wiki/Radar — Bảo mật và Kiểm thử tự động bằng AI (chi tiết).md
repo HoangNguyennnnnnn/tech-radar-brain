@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-17
+updated: '2026-08-19'
 ---
 
 # Bảo mật và Kiểm thử tự động bằng AI — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-08-17
 ## Nguồn (2)
 - [[2026-08-15_radar_vercel-labsdeepsec|vercel-labs/deepsec]] · [link](https://github.com/vercel-labs/deepsec)
 - [[2026-08-14_radar_KeygraphHQshannon|KeygraphHQ/shannon]] · [link](https://github.com/KeygraphHQ/shannon)
+
+## Liên quan
+- [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI]]

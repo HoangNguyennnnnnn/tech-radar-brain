@@ -13,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-17'
+updated: '2026-08-19'
 ---
 
 # Hạ tầng phần cứng và Chạy AI cục bộ
@@ -37,6 +37,7 @@ updated: '2026-08-17'
 - [[2026-08-15_radar_exo-exploreexo|exo-explore/exo]] · [link](https://github.com/exo-explore/exo)
 
 ## Liên quan
+- [[Radar — Hạ tầng tối ưu hóa hiệu năng và Suy luận mô hình lớn (LLM)]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]
 - [[Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ (chi tiết)]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]

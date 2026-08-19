@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-16'
+updated: '2026-08-19'
 ---
 
 # Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật
@@ -41,6 +41,7 @@ updated: '2026-08-16'
 - [[2026-08-13_radar_hugohe3ppt-master|hugohe3/ppt-master]] · [link](https://github.com/hugohe3/ppt-master)
 
 ## Liên quan
+- [[Radar — Công nghệ AI đa phương tiện- Thị giác máy tính và Xử lý âm thanh]]
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện]]
 - [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý- (chi tiết)]]
 - [[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện (chi tiết)]]

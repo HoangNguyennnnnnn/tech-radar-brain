@@ -10,7 +10,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-12'
+updated: '2026-08-19'
 ---
 
 # Nghiên cứu AI: Ứng dụng Khoa học, Năng lượng & Giao thông
@@ -39,6 +39,7 @@ updated: '2026-07-12'
 - [[2026-07-11_radar_PARA-PV_Physics-Aware_Retrieva|PARA-PV: Physics-Aware Retrieval-Augmented PV Prediction Based on Frozen Foundation Model and Distribution Shift Correction]] · [link](https://arxiv.org/abs/2607.08079) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Dự báo, Mô phỏng và Đầu tư]]
 - [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]]
 - [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp (chi tiết)]]
 - [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-17'
+updated: '2026-08-19'
 ---
 
 # Giải pháp AI chuyên biệt và Ứng dụng — Chi tiết
@@ -33,6 +33,7 @@ Trong tài chính định lượng, **VeighNa** (vnpy) (24) là một framework 
 - [[2026-07-24_radar_vnpyvnpy|vnpy/vnpy]] · [link](https://github.com/vnpy/vnpy)
 
 ## Liên quan
+- [[Radar — AI tương tác cá nhân, Giáo dục và Phát hiện nội dung]]
 - [[Radar — Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá)]]
 - [[Radar — Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt]]

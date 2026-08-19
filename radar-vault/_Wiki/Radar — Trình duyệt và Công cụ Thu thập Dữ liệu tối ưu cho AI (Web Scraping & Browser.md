@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-08-19'
 ---
 
 # Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser
@@ -42,6 +42,7 @@ updated: '2026-07-28'
 - [[2026-07-26_radar_citrolabsego-lite|citrolabs/ego-lite]] · [link](https://github.com/citrolabs/ego-lite)
 
 ## Liên quan
+- [[Radar — Công cụ thu thập dữ liệu Web (Web Scraping)]]
 - [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
 - [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới]]

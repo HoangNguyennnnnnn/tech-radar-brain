@@ -24,7 +24,7 @@ updated: '2026-08-12'
 ## Điểm chính
 
 - Corsair cung cấp lớp tích hợp hợp nhất (Unified Integration Layer) giúp kiểm soát quyền hạn và bảo mật cho AI Agent khi kết nối ứng dụng.
-- [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent|Eigent]] và Kun phát triển không gian làm việc cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) hỗ trợ cả giao diện đồ họa (GUI) và dòng lệnh (TUI).
+- [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent|Eigent]] và Kun phát triển không gian làm việc cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) hỗ trợ cả giao diện [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] (GUI) và dòng lệnh (TUI).
 - Orca và [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &|PraisonAI]] tối ưu hóa việc điều phối, vận hành đồng thời nhiều Agent ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Multi-Agent]]) trên các môi trường khác nhau.
 - InsForge đóng vai trò là nền tảng backend toàn diện (database, auth, storage, hosting) dành riêng cho lập trình Agentic.
 - Chợ ứng dụng [[Radar — Hệ sinh thái Plugin, Kỹ năng (Skills) và Giao thức MCP cho AI Agent|Agentic Plugin Marketplace]] ([[Radar — Hệ sinh thái Kỹ năng và Công cụ bổ trợ cho Claude Code|wshobson/agents]]) ra mắt với hàng trăm plugin và kỹ năng tương thích chéo giữa các nền tảng chạy Agent.

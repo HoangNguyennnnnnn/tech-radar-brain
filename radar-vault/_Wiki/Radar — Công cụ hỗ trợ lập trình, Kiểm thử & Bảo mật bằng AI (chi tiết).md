@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-17'
+updated: '2026-08-19'
 ---
 
 # Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI — Chi tiết
@@ -16,7 +16,7 @@ updated: '2026-08-17'
 
 ## Tổng hợp đầy đủ
 
-- **vercel-labs/[[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|deepsec]]**: Trình quét lỗ hổng bảo mật vận hành bằng AI agent, tối ưu hóa cho việc rà soát theo yêu cầu trên các kho mã nguồn lớn. Công cụ sử dụng các mô hình AI tốt nhất ở mức độ tư duy tối đa (thinking level), chạy song song trên các máy trạm và lưu trữ trạng thái trong thư mục `.deepsec/`.
+- **[[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI|vercel]]-labs/[[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|deepsec]]**: Trình quét lỗ hổng bảo mật vận hành bằng AI agent, tối ưu hóa cho việc rà soát theo yêu cầu trên các kho mã nguồn lớn. Công cụ sử dụng các mô hình AI tốt nhất ở mức độ tư duy tối đa (thinking level), chạy song song trên các máy trạm và lưu trữ trạng thái trong thư mục `.deepsec/`.
 - **KeygraphHQ/shannon**: Công cụ [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]] tự động (Shannon 2.0) dành cho ứng dụng web và API. Shannon phân tích mã nguồn để tìm hướng tấn công, sau đó sử dụng tự động hóa trình duyệt và công cụ CLI để thực thi các cuộc khai thác thực tế nhằm chứng minh lỗ hổng trước khi đưa vào sản xuất.
 - **jlcodes99/cockpit-tools**: Công cụ quản lý tài khoản [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|AI IDE]] đa nền tảng (macOS, Windows, Linux). Hỗ trợ chuyển đổi tài khoản nhanh, giám sát hạn ngạch (quota) và chạy song song nhiều phiên bản cho các công cụ như Cursor, GitHub Copilot, Windsurf, Trae, Zed, v.v.
 - **github/[[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent|spec-kit]]**: Bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] hỗ trợ quy trình Phát triển hướng đặc tả ([[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent|Spec-Driven Development]]). Sử dụng CLI `specify-cli` (cài đặt qua `uv`) để biến các tài liệu đặc tả kỹ thuật thành các bản thực thi mã nguồn thực tế thông qua bất kỳ AI coding agent nào.
@@ -34,5 +34,6 @@ updated: '2026-08-17'
 - [[2026-08-11_radar_sourcebot-devsourcebot|sourcebot-dev/sourcebot]] · [link](https://github.com/sourcebot-dev/sourcebot)
 
 ## Liên quan
+- [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI]]
 - [[Radar — Bảo mật và Kiểm thử tự động bằng AI]]
 - [[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent]]

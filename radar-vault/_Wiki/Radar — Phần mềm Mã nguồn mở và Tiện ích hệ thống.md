@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-17'
+updated: '2026-08-19'
 ---
 
 # Phần mềm Mã nguồn mở và Tiện ích hệ thống
@@ -45,6 +45,7 @@ updated: '2026-08-17'
 - [[2026-08-14_radar_EasyTierEasyTier|EasyTier/EasyTier]] · [link](https://github.com/EasyTier/EasyTier)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển phần mềm và Nền tảng Web nguồn mở]]
 - [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở (chi tiết)]]

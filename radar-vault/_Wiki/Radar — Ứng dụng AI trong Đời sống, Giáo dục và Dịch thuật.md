@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-13'
+updated: '2026-08-19'
 ---
 
 # Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật
@@ -38,6 +38,7 @@ updated: '2026-08-13'
 - [[2026-08-09_radar_danielmiesslerLifeOS|danielmiessler/LifeOS]] · [link](https://github.com/danielmiessler/LifeOS)
 
 ## Liên quan
+- [[Radar — AI tương tác cá nhân, Giáo dục và Phát hiện nội dung]]
 - [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng (chi tiết)]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng (chi tiết)]]

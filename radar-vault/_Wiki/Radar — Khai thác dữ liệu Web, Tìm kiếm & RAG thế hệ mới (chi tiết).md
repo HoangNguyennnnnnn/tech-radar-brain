@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-08-04'
+updated: '2026-08-19'
 ---
 
 # Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới — Chi tiết
@@ -26,6 +26,8 @@ updated: '2026-08-04'
 - [[2026-07-23_radar_HKUDSLightRAG|HKUDS/LightRAG]] · [link](https://github.com/HKUDS/LightRAG)
 
 ## Liên quan
+- [[Radar — Công cụ thu thập dữ liệu Web (Web Scraping)]]
+- [[Radar — Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI]]
 - [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]
 - [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser]]

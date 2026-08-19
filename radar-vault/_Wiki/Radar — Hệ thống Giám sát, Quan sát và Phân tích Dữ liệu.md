@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-16'
+updated: '2026-08-19'
 ---
 
 # Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu
@@ -36,6 +36,7 @@ updated: '2026-08-16'
 - [[2026-08-16_radar_grafanagrafana|grafana/grafana]] · [link](https://github.com/grafana/grafana)
 
 ## Liên quan
+- [[Radar — Công cụ giám sát và Quan sát hệ thống (Observability)]]
 - [[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống (chi tiết)]]

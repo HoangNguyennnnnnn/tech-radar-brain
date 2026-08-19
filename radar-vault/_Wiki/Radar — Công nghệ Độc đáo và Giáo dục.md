@@ -12,7 +12,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-07'
+updated: '2026-08-19'
 ---
 
 # Công nghệ Độc đáo và Giáo dục
@@ -41,6 +41,7 @@ updated: '2026-08-07'
 - [[2026-07-24_radar_chrislgarryApollo-11|chrislgarry/Apollo-11]] · [link](https://github.com/chrislgarry/Apollo-11)
 
 ## Liên quan
+- [[Radar — Phần cứng nguồn mở và Hệ thống Radar tự chế (DIY)]]
 - [[Radar — Tài nguyên Giáo dục Mở (Open Educational Resources)]]
 - [[Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông]]
 - [[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo (chi tiết)]]

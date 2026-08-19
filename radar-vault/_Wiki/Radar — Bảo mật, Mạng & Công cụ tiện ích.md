@@ -12,7 +12,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-30'
+updated: '2026-08-19'
 ---
 
 # Bảo mật, Mạng & Công cụ tiện ích
@@ -36,6 +36,7 @@ updated: '2026-07-30'
 - [[2026-07-28_radar_permissionlesstechbitchat-andr|permissionlesstech/bitchat-android]] · [link](https://github.com/permissionlesstech/bitchat-android)
 
 ## Liên quan
+- [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối]]
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng]]
 - [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa (chi tiết)]]
 - [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa]]

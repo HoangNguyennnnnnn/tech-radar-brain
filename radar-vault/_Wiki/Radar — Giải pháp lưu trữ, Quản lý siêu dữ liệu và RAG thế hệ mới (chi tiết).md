@@ -16,7 +16,7 @@ updated: 2026-07-27
 
 ## Tổng hợp đầy đủ
 
-- **RAG và Vector Index thế hệ mới**:
+- **RAG và [[Radar — Công cụ giám sát và Quan sát hệ thống (Observability)|Vector]] Index thế hệ mới**:
   - **[[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới|PageIndex]] (Bài 24)**: Giải quyết hạn chế của RAG truyền thống (vốn dựa vào độ tương đồng ngữ nghĩa dễ bị sai lệch). PageIndex xây dựng cây chỉ mục cấp tệp (tree indexing) giúp LLM tự suy luận và truy xuất thông tin chính xác từ các tài liệu chuyên ngành dài mà không cần phân mảnh (chunking) hay dùng Vector DB.
   - **turbovec (Bài 31)**: Chỉ mục vector viết bằng Rust với liên kết Python, áp dụng thuật toán TurboQuant giúp giảm dung lượng RAM cần thiết tới gần 8 lần (từ 31 GB xuống 4 GB cho 10 triệu tài liệu) và hỗ trợ tìm kiếm SIMD cực nhanh trên ARM và x86.
 - **Quản lý siêu dữ liệu và Ngữ cảnh**:

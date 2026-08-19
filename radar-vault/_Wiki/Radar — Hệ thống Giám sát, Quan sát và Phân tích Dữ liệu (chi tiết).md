@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-16
+updated: '2026-08-19'
 ---
 
 # Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-08-16
 ## Nguồn (2)
 - [[2026-08-16_radar_elastickibana|elastic/kibana]] · [link](https://github.com/elastic/kibana)
 - [[2026-08-16_radar_grafanagrafana|grafana/grafana]] · [link](https://github.com/grafana/grafana)
+
+## Liên quan
+- [[Radar — Công cụ giám sát và Quan sát hệ thống (Observability)]]

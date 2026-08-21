@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-19
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-20'
 ---
 
 # Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI — Chi tiết
@@ -20,3 +24,6 @@ source_count: 3
 - [[2026-08-19_radar_docling-projectdocling|docling-project/docling]] · [link](https://github.com/docling-project/docling)
 - [[2026-08-19_radar_pipeshub-aipipeshub-ai|pipeshub-ai/pipeshub-ai]] · [link](https://github.com/pipeshub-ai/pipeshub-ai)
 - [[2026-08-15_radar_every-appopen-seo|every-app/open-seo]] · [link](https://github.com/every-app/open-seo)
+
+## Liên quan
+- [[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI]]

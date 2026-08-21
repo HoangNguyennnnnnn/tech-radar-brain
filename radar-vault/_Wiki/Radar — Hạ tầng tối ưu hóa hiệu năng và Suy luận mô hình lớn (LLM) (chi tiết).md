@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-19
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-08-20'
 ---
 
 # Hạ tầng tối ưu hóa hiệu năng và Suy luận mô hình lớn (LLM) — Chi tiết
@@ -22,3 +26,6 @@ source_count: 5
 - [[2026-08-17_radar_THUDMslime|THUDM/slime]] · [link](https://github.com/THUDM/slime)
 - [[2026-08-17_radar_AlexsJonesllmfit|AlexsJones/llmfit]] · [link](https://github.com/AlexsJones/llmfit)
 - [[2026-08-15_radar_exo-exploreexo|exo-explore/exo]] · [link](https://github.com/exo-explore/exo)
+
+## Liên quan
+- [[Radar — Mô hình nền tảng, Học tăng cường & Huấn luyện LLM]]

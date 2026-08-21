@@ -27,7 +27,7 @@ updated: '2026-07-26'
 - Oxc (Oxidation Compiler) phát triển bộ công cụ hiệu năng cao cho JavaScript/TypeScript viết bằng Rust, hỗ trợ [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|Rolldown]] và Nuxt.
 - Dioxus hỗ trợ xây dựng ứng dụng đa nền tảng (web, desktop, mobile) từ một cơ sở mã nguồn duy nhất bằng Rust với tính năng hot-reloading cực nhanh.
 - Harper cung cấp giải pháp kiểm tra ngữ pháp tiếng Anh ngoại tuyến, bảo mật và siêu nhanh bằng Rust và WebAssembly.
-- Quiche của Cloudflare là thư viện triển khai giao thức vận chuyển [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|QUIC]] và [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối|HTTP/3]] hiệu năng cao.
+- Quiche của [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối|Cloudflare]] là thư viện triển khai giao thức vận chuyển [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|QUIC]] và [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối|HTTP/3]] hiệu năng cao.
 
 ## Chi tiết
 

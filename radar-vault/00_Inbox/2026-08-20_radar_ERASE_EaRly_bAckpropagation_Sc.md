@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-08-20
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2608.18469
+published: "Thu, 20 Aug 2026 00:00:00 -0400"
+---
+
+# ERASE: EaRly bAckpropagation SchEdule for Faster Training of Modern Recommendation Systems
+
+> Nguồn: https://arxiv.org/abs/2608.18469 · 📅 Thu, 20 Aug 2026 00:00:00 -0400
+
+arXiv:2608.18469v1 Announce Type: new 
+Abstract: Lightweight proxy models enable rapid experimentation without repeatedly training frontier-scale systems, but their small kernels often leave modern accelerators underutilized. Conventional training compounds this inefficiency by scheduling the forward and backward passes as disjoint phases, so spare capacity in one cannot be filled by work from the other. We reinterpret the detachment mechanism of Forward-Forward (FF) as a scheduling primitive: given a local objective, detaching a block's output removes downstream gradient dependencies, making its backward pass ready when its forward pass finishes. ERASE launches each detached subgraph's backward pass early on a separate CUDA stream, overlapping it with subsequent forward work. Execution trace on a lightweight transformer demonstrates this overlap and its limit: a kernel that saturates the device leaves no capacity for concurrency. On a large-scale click-through-rate model, detaching six dense subarchitectures improves training throughput by up to $9.51\%$ while keeping normalized entropy close to the baseline.

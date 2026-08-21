@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-13'
+updated: '2026-08-20'
 ---
 
 # Ứng dụng người dùng & Tiện ích nguồn mở
@@ -52,6 +52,7 @@ updated: '2026-08-13'
 - [[2026-08-09_radar_fosrlpangolin|fosrl/pangolin]] · [link](https://github.com/fosrl/pangolin)
 
 ## Liên quan
+- [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật]]
 - [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]
 - [[Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa]]

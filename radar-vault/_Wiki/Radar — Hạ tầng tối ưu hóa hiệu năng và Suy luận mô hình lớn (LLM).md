@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-19'
+updated: '2026-08-20'
 ---
 
 # Hạ tầng tối ưu hóa hiệu năng và Suy luận mô hình lớn (LLM)
@@ -40,6 +40,8 @@ updated: '2026-08-19'
 - [[2026-08-15_radar_exo-exploreexo|exo-explore/exo]] · [link](https://github.com/exo-explore/exo)
 
 ## Liên quan
+- [[Radar — Mô hình nền tảng, Học tăng cường & Huấn luyện LLM]]
+- [[Radar — Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]
 - [[Radar — Hạ tầng phần cứng và Chạy AI cục bộ]]

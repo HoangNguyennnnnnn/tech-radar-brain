@@ -24,7 +24,7 @@ updated: '2026-08-17'
 - Xuất hiện các công cụ chuyên dụng để quản lý, chuyển đổi tài khoản và tối ưu hóa chi phí sử dụng API AI.
 - [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|Antigravity-Manager]] hỗ trợ chuyển đổi mượt mà các tài khoản Web Session (Google/Anthropic) thành API chuẩn hóa.
 - Cockpit Tools hỗ trợ quản lý đa tài khoản cho hàng loạt [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|AI IDE]] phổ biến như Cursor, Windsurf, Copilot, Trae.
-- Các dịch vụ trung gian (như [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|APIKEY.FUN]], PackyCode) cung cấp API giá rẻ, hỗ trợ đầy đủ cho các công cụ như Claude Code.
+- Các dịch vụ trung gian (như [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|APIKEY.FUN]], [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|PackyCode]]) cung cấp API giá rẻ, hỗ trợ đầy đủ cho các công cụ như Claude Code.
 
 ## Chi tiết
 

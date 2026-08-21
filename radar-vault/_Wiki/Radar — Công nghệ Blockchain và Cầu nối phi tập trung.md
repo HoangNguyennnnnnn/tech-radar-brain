@@ -23,7 +23,7 @@ updated: '2026-08-19'
 ## Điểm chính
 
 - GenLayer giới thiệu dự án mẫu về "hợp đồng thông minh thông minh" (intelligent contracts) tích hợp truy cập web và LLM.
-- [[Radar — Hạ tầng Blockchain và Giao thức Cầu nối Web3|Union]] là giao thức cầu nối không tin cậy (trust-minimized) sử dụng công nghệ chứng minh tri thức không (zero-knowledge).
+- [[Radar — Hạ tầng Blockchain và Giao thức Cầu nối Web3|Union]] là giao thức cầu nối không tin cậy (trust-minimized) sử dụng công nghệ chứng minh tri thức không ([[Radar — Hạ tầng Blockchain và Giao thức Cầu nối Web3|zero-knowledge]]).
 - Base là giải pháp mở rộng Layer 2 (rollup) trên Ethereum, cung cấp giao dịch tốc độ 1 giây với chi phí dưới 1 cent.
 
 ## Chi tiết

@@ -30,7 +30,7 @@ updated: '2026-08-16'
 - Newton là công cụ mô phỏng vật lý tăng tốc bằng GPU được xây dựng trên NVIDIA Warp dành cho nghiên cứu robot.
 - CZSC chuyển đổi lõi thuật toán phân tích kỹ thuật Chan (缠论) sang ngôn ngữ Rust để tối ưu hóa hiệu suất giao dịch định lượng.
 - Embabel giới thiệu khung phát triển (framework) cho JVM để xây dựng các luồng xử lý agentic thích ứng động dựa trên mục tiêu và điều kiện.
-- AntV Infographic là công cụ khai báo [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] thông tin thế hệ mới được tối ưu hóa cho việc tạo ảnh bằng AI.
+- AntV [[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện|Infographic]] là công cụ khai báo [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] thông tin thế hệ mới được tối ưu hóa cho việc tạo ảnh bằng AI.
 - Các tài nguyên cộng đồng nổi bật bao gồm [[Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa|Project Based Learning]] (danh sách hướng dẫn lập trình theo dự án), [[Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa|Awesome Mac]] (phần mềm macOS chất lượng cao) và Everyone Can Use English ([[Radar — AI Agent trong Giáo dục và Lập trình|Enjoy]] - trợ lý học tiếng Anh bằng AI).
 
 ## Chi tiết

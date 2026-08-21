@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-19'
+updated: '2026-08-20'
 ---
 
 # Bảo mật mã nguồn và An ninh mạng bằng AI
@@ -23,7 +23,7 @@ updated: '2026-08-19'
 ## Điểm chính
 
 - Anthropic phát hành khung tham chiếu (Defending Code Reference Harness) giúp tự động phát hiện và khắc phục lỗ hổng bảo mật bằng Claude.
-- Thư viện nguồn mở "Anthropic Cybersecurity Skills" cung cấp 817 kỹ năng bảo mật chuẩn hóa cho AI Agent.
+- Thư viện nguồn mở "[[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI|Anthropic Cybersecurity Skills]]" cung cấp 817 kỹ năng bảo mật chuẩn hóa cho AI Agent.
 - Vercel giới thiệu `deepsec`, một công cụ quét lỗ hổng bảo mật tự động chạy trên hạ tầng riêng của người dùng, tối ưu hóa cho các kho mã nguồn lớn.
 
 ## Chi tiết
@@ -36,6 +36,7 @@ updated: '2026-08-19'
 - [[2026-08-15_radar_vercel-labsdeepsec|vercel-labs/deepsec]] · [link](https://github.com/vercel-labs/deepsec)
 
 ## Liên quan
+- [[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI]]
 - [[Radar — Bảo mật và Kiểm thử tự động bằng AI (chi tiết)]]
 - [[Radar — Bảo mật và Kiểm thử tự động bằng AI]]
 - [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI (chi tiết)]]

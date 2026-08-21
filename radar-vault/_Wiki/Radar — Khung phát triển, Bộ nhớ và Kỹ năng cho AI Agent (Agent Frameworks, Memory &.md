@@ -15,7 +15,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-12'
+updated: '2026-08-20'
 ---
 
 # Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &
@@ -46,6 +46,7 @@ updated: '2026-08-12'
 - [[2026-08-08_radar_CopilotKitCopilotKit|CopilotKit/CopilotKit]] · [link](https://github.com/CopilotKit/CopilotKit)
 
 ## Liên quan
+- [[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent]]
 - [[Radar — Bộ nhớ, Tìm kiếm & Trích xuất tri thức cho AI]]
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
 - [[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)]]

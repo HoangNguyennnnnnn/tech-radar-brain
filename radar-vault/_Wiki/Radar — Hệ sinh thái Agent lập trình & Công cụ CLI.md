@@ -25,7 +25,7 @@ updated: '2026-08-19'
 
 - Xu hướng chuyển dịch mạnh mẽ sang các Agent lập trình chạy trực tiếp trên Terminal (CLI) như Claude Code, Codex, OpenCode.
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối dữ liệu và công cụ cho các Agent.
-- Xuất hiện các giải pháp quản lý bộ nhớ dài hạn (ai-memory, Atlas) giúp đồng bộ ngữ cảnh khi chuyển đổi giữa các Agent khác nhau.
+- Xuất hiện các giải pháp quản lý bộ nhớ dài hạn ([[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|ai-memory]], Atlas) giúp đồng bộ ngữ cảnh khi chuyển đổi giữa các Agent khác nhau.
 - Các công cụ điều phối đa Agent ([[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Munder Difflin]]) và tự động hóa quy trình (OpenHands Agent Canvas) giúp xây dựng "văn phòng AI" làm việc tự động.
 - Khái niệm "[[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent|Spec-Driven Development]]" (Phát triển dựa trên đặc tả) được thúc đẩy bởi GitHub [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|Spec Kit]], biến tài liệu đặc tả thành mã nguồn thực thi.
 

@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-24'
+updated: '2026-08-20'
 ---
 
 # Công cụ Năng suất & Tiện ích Mã nguồn mở
@@ -49,6 +49,7 @@ updated: '2026-07-24'
 - [[2026-07-23_radar_Show_HN_Bento_-_An_entire_Powe|Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)]] · [link](https://bento.page/slides/) · 📅 Wed, 22 Jul 2026 15:19:23 +0000
 
 ## Liên quan
+- [[Radar — Phần cứng nguồn mở và Hệ thống Radar tự chế (DIY)]]
 - [[Radar — Công nghệ Độc đáo và Giáo dục]]
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng]]
 - [[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo]]

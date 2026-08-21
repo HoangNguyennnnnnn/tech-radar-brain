@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-07
+updated: '2026-08-20'
 ---
 
 # <Công cụ phát triển & Framework Rust> — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-08-07
 - [[2026-08-05_radar_rust-langcargo|rust-lang/cargo]] · [link](https://github.com/rust-lang/cargo)
 - [[2026-08-05_radar_gfx-rswgpu|gfx-rs/wgpu]] · [link](https://github.com/gfx-rs/wgpu)
 - [[2026-08-05_radar_bytecodealliancewasmtime|bytecodealliance/wasmtime]] · [link](https://github.com/bytecodealliance/wasmtime)
+
+## Liên quan
+- [[Radar — Hệ sinh thái công cụ hiệu năng cao viết bằng Rust]]

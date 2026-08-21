@@ -24,9 +24,9 @@ updated: '2026-08-19'
 ## Điểm chính
 
 - Xu hướng phát triển mạnh mẽ của các AI Coding Agent chạy trên terminal/CLI như Claude Code, Codex, OpenClaude.
-- Các giải pháp bộ nhớ dài hạn (Memvid, ai-memory) giúp duy trì ngữ cảnh làm việc liên tục giữa các phiên và các nhà cung cấp AI khác nhau.
-- Công cụ quản lý tài khoản và chuyển đổi session ([[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|Antigravity-Manager]], Cockpit Tools) hỗ trợ quản lý nhiều tài khoản AI IDE cùng lúc.
-- Các dự án tối ưu hóa tìm kiếm file (fff) và kiểm soát phiên bản (Atlas) dành riêng cho AI Agent.
+- Các giải pháp bộ nhớ dài hạn ([[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|Memvid]], ai-memory) giúp duy trì ngữ cảnh làm việc liên tục giữa các phiên và các nhà cung cấp AI khác nhau.
+- Công cụ quản lý tài khoản và chuyển đổi session ([[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|Antigravity-Manager]], Cockpit Tools) hỗ trợ quản lý nhiều tài khoản [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|AI IDE]] cùng lúc.
+- Các dự án tối ưu hóa tìm kiếm file ([[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI|fff]]) và kiểm soát phiên bản (Atlas) dành riêng cho AI Agent.
 - Sáng kiến "[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Agent-Native]]" (CLI-Anything) giúp chuyển đổi mọi phần mềm thông thường thành giao diện dòng lệnh thân thiện với AI Agent.
 
 ## Chi tiết

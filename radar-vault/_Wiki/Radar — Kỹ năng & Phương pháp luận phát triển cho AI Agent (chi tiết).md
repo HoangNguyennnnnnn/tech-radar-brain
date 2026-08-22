@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-20
+updated: '2026-08-21'
 ---
 
 # Kỹ năng & Phương pháp luận phát triển cho AI Agent — Chi tiết
@@ -19,7 +19,7 @@ updated: 2026-08-20
 - **HyperFrames**: Framework mã nguồn mở chuyển đổi HTML/CSS và hoạt ảnh thành video MP4. Tích hợp trực tiếp với các coding agent (Claude Code, Cursor, Gemini CLI) để tự động hóa quy trình sản xuất video ngắn.
 - **Claude Ads**: Công cụ hỗ trợ vận hành truyền thông trả phí dành riêng cho Claude Code. Hỗ trợ kiểm toán tài khoản, lập kế hoạch ngân sách, tạo nội dung quảng cáo và báo cáo định dạng JSON/Markdown trên 12 nền tảng (Google, Meta, TikTok, X...).
 - **Superpowers**: Phương pháp luận phát triển phần mềm dành cho coding agent. Thay vì viết code ngay, agent sẽ làm rõ yêu cầu, chia nhỏ thiết kế, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] thực hiện theo chuẩn TDD (Test-Driven Development) và điều phối các sub-agent thực hiện.
-- **mattpocock-skills**: Thư viện kỹ năng nhỏ gọn, dễ tùy biến cho kỹ sư phần mềm sử dụng AI agent, có thể cài đặt dưới dạng plugin của Claude Code hoặc sao chép trực tiếp vào dự án.
+- **[[Radar — Kỹ năng & Phương pháp luận phát triển cho AI Agent|mattpocock-skills]]**: Thư viện kỹ năng nhỏ gọn, dễ tùy biến cho kỹ sư phần mềm sử dụng AI agent, có thể cài đặt dưới dạng plugin của Claude Code hoặc sao chép trực tiếp vào dự án.
 - **[[Radar — Kỹ năng & Phương pháp luận phát triển cho AI Agent|career-ops]]**: Hệ thống tìm kiếm việc làm tự động chạy trên các CLI của AI agent. Công cụ tự động quét các cổng tuyển dụng, đánh giá tin tuyển dụng theo thang điểm từ 1.0 đến 5.0, tùy chỉnh CV định dạng PDF và theo dõi trạng thái ứng tuyển.
 
 ---
@@ -30,3 +30,6 @@ updated: 2026-08-20
 - [[2026-08-20_radar_obrasuperpowers|obra/superpowers]] · [link](https://github.com/obra/superpowers)
 - [[2026-08-20_radar_mattpocockskills|mattpocock/skills]] · [link](https://github.com/mattpocock/skills)
 - [[2026-08-18_radar_santifercareer-ops|santifer/career-ops]] · [link](https://github.com/santifer/career-ops)
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp]]

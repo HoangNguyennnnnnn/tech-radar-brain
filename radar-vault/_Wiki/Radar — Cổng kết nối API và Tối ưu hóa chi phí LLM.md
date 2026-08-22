@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-08-21'
 ---
 
 # Cổng kết nối API và Tối ưu hóa chi phí LLM
@@ -34,6 +34,7 @@ updated: '2026-07-28'
 - [[2026-07-28_radar_EvanZhouDevopenai-oauth|EvanZhouDev/openai-oauth]] · [link](https://github.com/EvanZhouDev/openai-oauth)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa chi phí và hiệu năng LLM]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways (chi tiết)]]
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]]

@@ -24,7 +24,7 @@ updated: '2026-08-20'
 - Docling đơn giản hóa việc xử lý tài liệu đa định dạng (PDF, DOCX, âm thanh, hình ảnh) và tích hợp sâu với hệ sinh thái GenAI (LangChain, LlamaIndex).
 - [[Radar — Công cụ thu thập dữ liệu Web (Web Scraping)|Scrapling]] là framework cào web thích ứng bằng Python, có khả năng tự động định vị lại phần tử khi cấu trúc trang web thay đổi.
 - fff cung cấp SDK tìm kiếm tệp tin siêu nhanh và chống lỗi gõ sai dành riêng cho các AI agent và trình soạn thảo mã nguồn.
-- Scrapy tiếp tục duy trì vị thế là framework thu thập thông tin và trích xuất dữ liệu cấu trúc quy mô lớn bằng Python.
+- [[Radar — Công cụ thu thập dữ liệu Web (Web Scraping)|Scrapy]] tiếp tục duy trì vị thế là framework thu thập thông tin và trích xuất dữ liệu cấu trúc quy mô lớn bằng Python.
 
 ## Chi tiết
 

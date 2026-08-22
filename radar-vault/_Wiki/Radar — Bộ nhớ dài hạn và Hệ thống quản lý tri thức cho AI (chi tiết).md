@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-14'
+updated: '2026-08-21'
 ---
 
 # Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI — Chi tiết
@@ -36,4 +36,5 @@ updated: '2026-08-14'
 - [[2026-08-09_radar_vectorize-iohindsight|vectorize-io/hindsight]] · [link](https://github.com/vectorize-io/hindsight)
 
 ## Liên quan
+- [[Radar — Xử lý tài liệu, RAG và Bộ nhớ cho AI]]
 - [[Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới]]

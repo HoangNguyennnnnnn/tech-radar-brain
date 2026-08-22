@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-20'
+updated: '2026-08-21'
 ---
 
 # Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI — Chi tiết
@@ -26,4 +26,5 @@ updated: '2026-08-20'
 - [[2026-08-15_radar_every-appopen-seo|every-app/open-seo]] · [link](https://github.com/every-app/open-seo)
 
 ## Liên quan
+- [[Radar — Xử lý tài liệu, RAG và Bộ nhớ cho AI]]
 - [[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI]]

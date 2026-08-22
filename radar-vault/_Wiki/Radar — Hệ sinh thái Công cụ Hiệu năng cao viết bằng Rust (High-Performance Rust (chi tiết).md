@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-14'
+updated: '2026-08-21'
 ---
 
 # Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust — Chi tiết
@@ -42,6 +42,7 @@ Rust đang dần thay thế các ngôn ngữ truyền thống trong việc phát
 - [[2026-07-25_radar_verus-langverus|verus-lang/verus]] · [link](https://github.com/verus-lang/verus)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust]]
 - [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao]]
 - [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust]]
 - [[Radar — Hệ sinh thái Rust & Lập trình hệ thống]]

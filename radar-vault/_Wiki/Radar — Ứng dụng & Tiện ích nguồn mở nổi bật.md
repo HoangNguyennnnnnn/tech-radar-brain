@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-20'
+updated: '2026-08-21'
 ---
 
 # Ứng dụng & Tiện ích nguồn mở nổi bật
@@ -53,6 +53,7 @@ updated: '2026-08-20'
 - [[2026-08-16_radar_unionlabsunion|unionlabs/union]] · [link](https://github.com/unionlabs/union)
 
 ## Liên quan
+- [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]
 - [[Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại]]
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]
 - [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối (chi tiết)]]

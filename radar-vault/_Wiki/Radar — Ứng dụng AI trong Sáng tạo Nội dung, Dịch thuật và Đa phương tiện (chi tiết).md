@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-04
+updated: '2026-08-21'
 ---
 
 # Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-08-04
 - [[2026-08-03_radar_abus-aikoreavoice-pro|abus-aikorea/voice-pro]] · [link](https://github.com/abus-aikorea/voice-pro)
 - [[2026-08-03_radar_LibreTranslateLibreTranslate|LibreTranslate/LibreTranslate]] · [link](https://github.com/LibreTranslate/LibreTranslate)
 - [[2026-08-03_radar_Narcoooinkos|Narcooo/inkos]] · [link](https://github.com/Narcooo/inkos)
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp]]

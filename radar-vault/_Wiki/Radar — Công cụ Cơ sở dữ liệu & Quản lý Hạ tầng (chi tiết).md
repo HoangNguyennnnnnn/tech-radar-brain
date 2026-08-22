@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-07-29'
+updated: '2026-08-21'
 ---
 
 # Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng — Chi tiết
@@ -28,6 +28,7 @@ updated: '2026-07-29'
 - [[2026-07-23_radar_rustdeskrustdesk-server|rustdesk/rustdesk-server]] · [link](https://github.com/rustdesk/rustdesk-server)
 
 ## Liên quan
+- [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]
 - [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]]
 - [[Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại]]
 - [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &]]

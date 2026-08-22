@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-20
+updated: '2026-08-21'
 ---
 
 # Hệ sinh thái công cụ hiệu năng cao viết bằng Rust — Chi tiết
@@ -36,3 +36,6 @@ updated: 2026-08-20
 - [[2026-08-19_radar_vectordotdevvector|vectordotdev/vector]] · [link](https://github.com/vectordotdev/vector)
 - [[2026-08-19_radar_cloudflarequiche|cloudflare/quiche]] · [link](https://github.com/cloudflare/quiche)
 - [[2026-08-17_radar_sxyaziyazi|sxyazi/yazi]] · [link](https://github.com/sxyazi/yazi)
+
+## Liên quan
+- [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust]]

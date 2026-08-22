@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-20
+updated: '2026-08-21'
 ---
 
 # Ứng dụng & Tiện ích nguồn mở nổi bật — Chi tiết
@@ -47,3 +47,6 @@ updated: 2026-08-20
 - [[2026-08-18_radar_Sollimannbonsai|Sollimann/bonsai]] · [link](https://github.com/Sollimann/bonsai)
 - [[2026-08-17_radar_basecampomarchy|basecamp/omarchy]] · [link](https://github.com/basecamp/omarchy)
 - [[2026-08-16_radar_unionlabsunion|unionlabs/union]] · [link](https://github.com/unionlabs/union)
+
+## Liên quan
+- [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]

@@ -2638,3 +2638,33 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-21] link | 36 link / 28 trang
 → cascade T0/T1 · 270 gray
+
+## [2026-08-21] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-21] evolve | Radar — Khung phát triển và Hạ tầng AI Agent
+→ nối Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training), Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) (chi tiết)
+
+## [2026-08-21] evolve | Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic
+→ nối Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent, Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer, Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)
+
+## [2026-08-21] evolve | Radar — Tối ưu hóa chi phí và hiệu năng LLM
+→ nối Radar — Tối ưu hóa và Hiệu suất LLM cục bộ (chi tiết), Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways, Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM
+
+## [2026-08-21] evolve | Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust
+→ nối Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust, Radar — Hệ sinh thái công cụ hiệu năng cao viết bằng Rust (chi tiết), Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)
+
+## [2026-08-21] evolve | Radar — Bảo mật hệ thống và Đánh giá an ninh AI
+→ nối Radar — Bảo mật mã nguồn & Pentest tự động bằng AI, Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI, Radar — Bảo mật mã nguồn & Pentest tự động bằng AI (chi tiết)
+
+## [2026-08-21] evolve | Radar — Xử lý tài liệu, RAG và Bộ nhớ cho AI
+→ nối Radar — Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI (chi tiết), Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới, Radar — Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI (chi tiết)
+
+## [2026-08-21] evolve | Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp
+→ nối Radar — Kỹ năng & Phương pháp luận phát triển cho AI Agent (chi tiết), Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện (chi tiết), Radar — Giải pháp AI chuyên biệt và Ứng dụng
+
+## [2026-08-21] evolve | Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ
+→ nối Radar — Ứng dụng & Tiện ích nguồn mở nổi bật, Radar — Ứng dụng & Tiện ích nguồn mở nổi bật (chi tiết), Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng (chi tiết)
+
+## [2026-08-22] link | 44 link / 36 trang
+→ cascade T0/T1 · 281 gray

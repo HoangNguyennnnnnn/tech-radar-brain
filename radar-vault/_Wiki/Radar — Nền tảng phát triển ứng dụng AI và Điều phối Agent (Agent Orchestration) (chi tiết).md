@@ -21,7 +21,7 @@ updated: '2026-07-28'
   - **DataFlow (Bài 27)**: Công cụ chuẩn bị dữ liệu cho LLM, phiên bản WebUI mới hỗ trợ xây dựng và quản lý pipeline bằng AI Agent.
   - **Claude Cookbooks (Bài 34)**: Bộ sưu tập các notebook và công thức mẫu (recipes) giúp nhà phát triển dễ dàng tích hợp và tối ưu hóa các tính năng của Claude vào dự án.
 - **Nền tảng tự động hóa và điều phối**:
-  - **Dify (Bài 55)**: Nền tảng phát triển ứng dụng LLM toàn diện, hỗ trợ RAG pipeline, quản lý mô hình và tích hợp các công cụ quan sát như [[Radar — Giám sát & Đánh giá LLM (LLM Observability)|Opik]], Langfuse.
+  - **Dify (Bài 55)**: Nền tảng phát triển ứng dụng LLM toàn diện, hỗ trợ RAG pipeline, quản lý mô hình và tích hợp các công cụ quan sát như [[Radar — Giám sát & Đánh giá LLM (LLM Observability)|Opik]], [[Radar — Nền tảng và Framework Phát triển AI Agent|Langfuse]].
   - **n8n (Bài 7)**: Nền tảng tự động hóa quy trình dạng "fair-code", tích hợp hơn 1500 ứng dụng, cho phép kết hợp kéo thả trực quan với mã code tùy chỉnh (JS, Python).
 - **Trợ lý cá nhân và Agent cục bộ**:
   - **[[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)|Goose]] (Bài 19)**: Agent đa năng mã nguồn mở thuộc [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|Agentic AI]] Foundation (AAIF), hỗ trợ hơn 15 nhà cung cấp LLM và kết nối qua giao thức Model Context Protocol ([[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]]).

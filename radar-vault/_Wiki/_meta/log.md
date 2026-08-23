@@ -2668,3 +2668,36 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-22] link | 44 link / 36 trang
 → cascade T0/T1 · 281 gray
+
+## [2026-08-22] radar | 9 note
+→ mode=llm · 2 cập nhật · 0 archived
+
+## [2026-08-22] evolve | Radar — Tối ưu hóa Context và Token cho AI Coding Agents
+→ nối Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent, Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents (chi tiết), Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent
+
+## [2026-08-22] evolve | Radar — Nền tảng và Framework Phát triển AI Agent
+→ nối Radar — Khung phát triển và Hạ tầng AI Agent, Radar — Khung phát triển và Hạ tầng AI Agent (chi tiết), Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) (chi tiết)
+
+## [2026-08-22] evolve | Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển
+→ nối Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic, Radar — Công cụ Lập trình và Trợ lý AI cho Terminal, Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent (chi tiết)
+
+## [2026-08-22] evolve | Radar — Cơ sở dữ liệu Context và Quản lý Bộ nhớ cho AI
+→ nối Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent (chi tiết), Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent, Radar — Quản lý dữ liệu, Metadata và Phân tích cho AI (chi tiết)
+
+## [2026-08-22] evolve | Radar — Bảo mật hệ thống và Đánh giá an ninh AI
+→ nối Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting), Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI (chi tiết), Radar — Bảo mật và Kiểm thử tự động bằng AI
+
+## [2026-08-22] evolve | Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI
+→ nối Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp (chi tiết), Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp, Radar — Công cụ AI cho Truyền thông & Khoa học (chi tiết)
+
+## [2026-08-22] evolve | Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust
+→ nối Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust, Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust, Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust (chi tiết)
+
+## [2026-08-22] evolve | Radar — Công cụ Hệ thống và Tiện ích Mã nguồn mở
+→ nối Radar — Công cụ phát triển & Quản lý hệ thống, Radar — Công cụ phát triển phần mềm và Nền tảng Web nguồn mở, Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở (chi tiết)
+
+## [2026-08-22] evolve | Radar — Thư viện và Trình tăng tốc Học máy
+→ nối Radar — Thư viện và Mô hình AI chuyên biệt cho Tính toán Hiệu năng cao (Specialized AI (chi tiết), Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM (chi tiết), Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán
+
+## [2026-08-23] link | 43 link / 38 trang
+→ cascade T0/T1 · 292 gray

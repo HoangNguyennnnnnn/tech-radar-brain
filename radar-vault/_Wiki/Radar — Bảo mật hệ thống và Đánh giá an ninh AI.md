@@ -5,7 +5,10 @@ aliases:
 - Zizmor
 - AI Red Teaming
 - Pentesting
-source_count: 3
+- OBLITERATUS
+- Red Teaming
+- Abliteration
+source_count: 4
 status: draft
 tags:
 - type/radar
@@ -13,29 +16,31 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-08-21'
+updated: '2026-08-22'
 ---
 
 # Bảo mật hệ thống và Đánh giá an ninh AI
 
-> ⚠️ Vấn đề · 3 nguồn · 🗓 🆕 Mới 2026-08-21
+> ⚠️ Vấn đề · 4 nguồn · 🗓 🔄 Cập nhật 2026-08-22
 
 ## Điểm chính
 
-- AI-Infra-Guard (A.I.G) của Tencent Zhuque Lab là nền tảng Red Teaming toàn diện giúp rà soát lỗ hổng hạ tầng AI và đánh giá tấn công bẻ khóa (jailbreak).
-- Strix là công cụ kiểm thử xâm nhập ([[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động|pentesting]]) tự động bằng AI, hoạt động như các hacker AI tự chủ để tìm và vá lỗ hổng ứng dụng.
-- [[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI|Zizmor]] thực hiện phân tích tĩnh (static analysis) để phát hiện các rủi ro bảo mật trong hệ thống CI/CD như GitHub Actions.
+- Mối lo ngại về an ninh hạ tầng AI thúc đẩy sự ra đời của các công cụ Red Teaming và kiểm thử xâm nhập tự động.
+- **AI-Infra-Guard (47)** của Tencent Zhuque Lab là nền tảng Red Teaming toàn diện quét lỗ hổng từ MCP, Agent Skills đến đánh giá jailbreak.
+- **Strix (56)** là công cụ [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]] tự động bằng AI giúp phát hiện và vá lỗ hổng ứng dụng trực tiếp trong CI/CD.
+- **OBLITERATUS (23)** cung cấp bộ công cụ mã nguồn mở để nghiên cứu và loại bỏ hành vi từ chối phản hồi (refusal behaviors) của LLM thông qua kỹ thuật abliteration.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Bảo mật hệ thống và Đánh giá an ninh AI (chi tiết)|Bảo mật hệ thống và Đánh giá an ninh AI — chi tiết]]
 
-## Nguồn (3)
+## Nguồn (4)
+- [[2026-08-22_radar_elder-pliniusOBLITERATUS|elder-plinius/OBLITERATUS]] · [link](https://github.com/elder-plinius/OBLITERATUS)
 - [[2026-08-21_radar_TencentAI-Infra-Guard|Tencent/AI-Infra-Guard]] · [link](https://github.com/Tencent/AI-Infra-Guard)
-- [[2026-08-20_radar_zizmorcorezizmor|zizmorcore/zizmor]] · [link](https://github.com/zizmorcore/zizmor)
 - [[2026-08-20_radar_usestrixstrix|usestrix/strix]] · [link](https://github.com/usestrix/strix)
+- [[2026-08-20_radar_zizmorcorezizmor|zizmorcore/zizmor]] · [link](https://github.com/zizmorcore/zizmor)
 
 ## Liên quan
-- [[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI (chi tiết)]]
-- [[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI]]
-- [[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI]]
+- [[Radar — Bảo mật và Kiểm thử tự động bằng AI]]
+- [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI (chi tiết)]]
+- [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)]]

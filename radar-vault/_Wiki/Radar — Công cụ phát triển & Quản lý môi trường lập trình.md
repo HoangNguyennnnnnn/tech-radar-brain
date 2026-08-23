@@ -27,7 +27,7 @@ updated: '2026-08-14'
 - devenv sử dụng Nix để tạo ra các môi trường phát triển nhanh, có thể tái lập và khai báo rõ ràng (declarative).
 - TanStack Router cung cấp bộ định tuyến an toàn về kiểu dữ liệu (type-safe router) và khung phát triển full-stack TanStack Start cho React.
 - Alacritty là trình giả lập dòng lệnh (terminal emulator) đa nền tảng, tăng tốc bằng GPU qua OpenGL.
-- Nitro giới thiệu nhánh v3, mở rộng ứng dụng Vite với máy chủ sẵn sàng cho môi trường production.
+- Nitro giới thiệu nhánh v3, mở rộng ứng dụng [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust|Vite]] với máy chủ sẵn sàng cho môi trường production.
 
 ## Chi tiết
 

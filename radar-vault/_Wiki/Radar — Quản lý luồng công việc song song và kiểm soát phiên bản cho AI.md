@@ -23,7 +23,7 @@ updated: '2026-07-28'
 ## Điểm chính
 
 - Sự dịch chuyển sang quy trình phát triển song song (parallel development) nơi nhiều AI Agent chạy đồng thời trên các nhánh/thư mục làm việc khác nhau.
-- `Worktrunk` và `Workmux` đơn giản hóa việc quản lý Git Worktrees và các cửa sổ terminal (tmux, zellij) để tránh xung đột mã nguồn giữa các Agent.
+- `Worktrunk` và `Workmux` đơn giản hóa việc quản lý Git Worktrees và các cửa sổ terminal (tmux, [[Radar — Công cụ Hệ thống và Tiện ích Mã nguồn mở|zellij]]) để tránh xung đột mã nguồn giữa các Agent.
 - Nền tảng [[Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native)|monorepo]] `Nx` tích hợp Rust giúp tối ưu hóa build, CI tự phục hồi (self-healing CI) bằng AI và cung cấp ngữ cảnh cho Agent.
 - `GitButler` tái định nghĩa trình quản lý phiên bản với các tính năng nhánh xếp chồng (stacked branches) và quản lý commit trực quan tối ưu cho AI.
 

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-16
+updated: '2026-08-22'
 ---
 
 # Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-08-16
 - [[2026-08-15_radar_deepseek-aiawesome-deepseek-ag|deepseek-ai/awesome-deepseek-agent]] · [link](https://github.com/deepseek-ai/awesome-deepseek-agent)
 - [[2026-08-13_radar_yamadashyrepomix|yamadashy/repomix]] · [link](https://github.com/yamadashy/repomix)
 - [[2026-08-13_radar_embabelembabel-agent|embabel/embabel-agent]] · [link](https://github.com/embabel/embabel-agent)
+
+## Liên quan
+- [[Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển]]

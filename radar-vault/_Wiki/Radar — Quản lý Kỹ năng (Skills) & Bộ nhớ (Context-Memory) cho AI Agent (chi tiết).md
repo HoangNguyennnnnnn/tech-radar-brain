@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-07-31
+updated: '2026-08-22'
 ---
 
 # Quản lý Kỹ năng (Skills) & Bộ nhớ (Context/Memory) cho AI Agent — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-07-31
 - [[2026-07-29_radar_sickn33agentic-awesome-skills|sickn33/agentic-awesome-skills]] · [link](https://github.com/sickn33/agentic-awesome-skills)
 - [[2026-07-29_radar_vudovnag-kit|vudovn/ag-kit]] · [link](https://github.com/vudovn/ag-kit)
 - [[2026-07-29_radar_mvanhornlast30days-skill|mvanhorn/last30days-skill]] · [link](https://github.com/mvanhorn/last30days-skill)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu Context và Quản lý Bộ nhớ cho AI]]

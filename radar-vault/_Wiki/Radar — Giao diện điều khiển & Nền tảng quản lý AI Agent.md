@@ -27,7 +27,7 @@ updated: '2026-08-20'
 - T3 Code cung cấp giao diện điều khiển đa nền tảng (mobile, web, desktop) để quản lý các agent chạy cục bộ như Claude Code, Cursor, Grok Build.
 - Desktop Commander MCP mang lại khả năng kiểm soát terminal, tìm kiếm hệ thống tệp và chỉnh sửa file diff cho Claude thông qua giao thức MCP.
 - Letta Code tập trung vào việc xây dựng các stateful agent có bộ nhớ, danh tính riêng và khả năng tự cấu hình/học hỏi theo thời gian.
-- nodeterm và [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Munder Difflin]] mang đến trải nghiệm quản lý agent trực quan: [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic|nodeterm]] sử dụng canvas vô cực dựa trên tmux, trong khi [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Munder Difflin]] mô phỏng văn phòng 2D để điều phối nhiều agent.
+- [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic|nodeterm]] và [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Munder Difflin]] mang đến trải nghiệm quản lý agent trực quan: [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic|nodeterm]] sử dụng canvas vô cực dựa trên tmux, trong khi [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Munder Difflin]] mô phỏng văn phòng 2D để điều phối nhiều agent.
 - [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)|goose]] là AI agent nguồn mở đa năng viết bằng Rust, hỗ trợ hơn 15 nhà cung cấp mô hình và kết nối hơn 70 [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] mở rộng qua giao thức MCP.
 
 ## Chi tiết

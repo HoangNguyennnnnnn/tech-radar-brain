@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-20'
+updated: '2026-08-22'
 ---
 
 # Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI — Chi tiết
@@ -34,6 +34,7 @@ updated: '2026-08-20'
 - [[2026-08-11_radar_sourcebot-devsourcebot|sourcebot-dev/sourcebot]] · [link](https://github.com/sourcebot-dev/sourcebot)
 
 ## Liên quan
+- [[Radar — Bảo mật hệ thống và Đánh giá an ninh AI]]
 - [[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI]]
 - [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI]]
 - [[Radar — Bảo mật và Kiểm thử tự động bằng AI]]

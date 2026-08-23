@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-19'
+updated: '2026-08-22'
 ---
 
 # Công cụ phát triển phần mềm và Nền tảng Web nguồn mở
@@ -46,6 +46,7 @@ updated: '2026-08-19'
 - [[2026-08-15_radar_dubincdub|dubinc/dub]] · [link](https://github.com/dubinc/dub)
 
 ## Liên quan
+- [[Radar — Công cụ Hệ thống và Tiện ích Mã nguồn mở]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Phần mềm Mã nguồn mở và Tiện ích hệ thống]]

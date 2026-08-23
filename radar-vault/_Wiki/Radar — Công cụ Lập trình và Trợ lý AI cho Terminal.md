@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-05'
+updated: '2026-08-22'
 ---
 
 # Công cụ Lập trình và Trợ lý AI cho Terminal
@@ -42,6 +42,7 @@ updated: '2026-08-05'
 - [[2026-08-03_radar_anomalycoopencode|anomalyco/opencode]] · [link](https://github.com/anomalyco/opencode)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển]]
 - [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]

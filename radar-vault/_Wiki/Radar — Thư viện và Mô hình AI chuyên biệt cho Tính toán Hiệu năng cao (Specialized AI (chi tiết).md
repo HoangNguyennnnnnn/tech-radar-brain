@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-26
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-08-22'
 ---
 
 # Thư viện và Mô hình AI chuyên biệt cho Tính toán Hiệu năng cao (Specialized AI — Chi tiết
@@ -25,3 +29,6 @@ Bên cạnh các mô hình ngôn ngữ lớn đa dụng, các nghiên cứu và 
 - [[2026-07-26_radar_pyg-teampytorch_geometric|pyg-team/pytorch_geometric]] · [link](https://github.com/pyg-team/pytorch_geometric)
 - [[2026-07-26_radar_flashinfer-aiflashinfer|flashinfer-ai/flashinfer]] · [link](https://github.com/flashinfer-ai/flashinfer)
 - [[2026-07-26_radar_shiyu-coderKronos|shiyu-coder/Kronos]] · [link](https://github.com/shiyu-coder/Kronos)
+
+## Liên quan
+- [[Radar — Thư viện và Trình tăng tốc Học máy]]

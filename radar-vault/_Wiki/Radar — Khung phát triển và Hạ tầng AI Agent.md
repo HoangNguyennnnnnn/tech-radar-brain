@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-21'
+updated: '2026-08-22'
 ---
 
 # Khung phát triển và Hạ tầng AI Agent
@@ -23,10 +23,10 @@ updated: '2026-08-21'
 
 ## Điểm chính
 
-- Microsoft Agent Framework (MAF) hỗ trợ xây dựng và điều phối agent đa ngôn ngữ (.NET và Python) cho môi trường production.
+- [[Radar — Nền tảng và Framework Phát triển AI Agent|Microsoft Agent Framework]] (MAF) hỗ trợ xây dựng và điều phối agent đa ngôn ngữ (.NET và Python) cho môi trường production.
 - Agent Substrate (dự án không chính thức của Google) cung cấp môi trường runtime mật độ cao, tối ưu hóa tài nguyên chạy agent quy mô lớn.
 - Letta Code tạo ra các agent có trạng thái (stateful), sở hữu bộ nhớ dài hạn, danh tính và khả năng tự học hỏi theo thời gian.
-- Maka (thuộc Apache) và Magnitude tập trung vào giải pháp AI Agent chạy [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]], bảo mật dữ liệu tuyệt đối trên thiết bị người dùng.
+- Maka (thuộc Apache) và Magnitude tập trung vào giải pháp AI Agent chạy [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]], [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn|bảo mật dữ liệu]] tuyệt đối trên thiết bị người dùng.
 - Superpowers định hình một phương pháp luận phát triển phần mềm hoàn chỉnh cho các coding agent dựa trên các kỹ năng có thể tái sử dụng.
 
 ## Chi tiết
@@ -42,6 +42,7 @@ updated: '2026-08-21'
 - [[2026-08-20_radar_obrasuperpowers|obra/superpowers]] · [link](https://github.com/obra/superpowers)
 
 ## Liên quan
+- [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) (chi tiết)]]
 - [[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

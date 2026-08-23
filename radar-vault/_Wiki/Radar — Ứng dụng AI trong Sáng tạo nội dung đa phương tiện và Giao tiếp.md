@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-21'
+updated: '2026-08-22'
 ---
 
 # Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp
@@ -24,7 +24,7 @@ updated: '2026-08-21'
 
 ## Điểm chính
 
-- Pixelle-Video và HyperFrames tự động hóa quy trình sản xuất video ngắn từ văn bản hoặc mã HTML/CSS.
+- [[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI|Pixelle-Video]] và HyperFrames tự động hóa quy trình sản xuất video ngắn từ văn bản hoặc mã HTML/CSS.
 - Pipecat cung cấp khung làm việc Python mã nguồn mở để xây dựng các agent đàm thoại giọng nói và đa phương tiện thời gian thực.
 - [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Browser Use]] cho phép các AI agent tương tác và tự động hóa các tác vụ trên trình duyệt web giống như con người.
 - Meetily là trợ lý họp hành bảo mật cao, xử lý cục bộ 100% việc ghi âm, chuyển chữ (transcription) và tóm tắt cuộc họp.
@@ -48,6 +48,7 @@ updated: '2026-08-21'
 - [[2026-08-19_radar_rmyndharisOpenWA|rmyndharis/OpenWA]] · [link](https://github.com/rmyndharis/OpenWA)
 
 ## Liên quan
+- [[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện (chi tiết)]]
 - [[Radar — Kỹ năng & Phương pháp luận phát triển cho AI Agent (chi tiết)]]

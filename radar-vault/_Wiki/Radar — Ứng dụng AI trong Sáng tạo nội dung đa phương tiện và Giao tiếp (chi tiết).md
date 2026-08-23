@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-21
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-22'
 ---
 
 # Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp — Chi tiết
@@ -39,3 +43,6 @@ source_count: 11
 - [[2026-08-20_radar_DrewThomassonebook2audiobook|DrewThomasson/ebook2audiobook]] · [link](https://github.com/DrewThomasson/ebook2audiobook)
 - [[2026-08-20_radar_AgriciDanielclaude-ads|AgriciDaniel/claude-ads]] · [link](https://github.com/AgriciDaniel/claude-ads)
 - [[2026-08-19_radar_rmyndharisOpenWA|rmyndharis/OpenWA]] · [link](https://github.com/rmyndharis/OpenWA)
+
+## Liên quan
+- [[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-31'
+updated: '2026-08-22'
 ---
 
 # Quản lý Kỹ năng (Skills) & Bộ nhớ (Context/Memory) cho AI Agent
@@ -23,7 +23,7 @@ updated: '2026-07-31'
 
 ## Điểm chính
 
-- OpenViking là cơ sở dữ liệu ngữ cảnh mã nguồn mở cho AI Agent, tổ chức bộ nhớ và kỹ năng dưới dạng hệ thống tệp ảo `viking://`.
+- [[Radar — Cơ sở dữ liệu Context và Quản lý Bộ nhớ cho AI|OpenViking]] là cơ sở dữ liệu ngữ cảnh mã nguồn mở cho AI Agent, tổ chức bộ nhớ và kỹ năng dưới dạng hệ thống tệp ảo `viking://`.
 - OpenSpace đóng vai trò là lớp quản lý kỹ năng ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Skill Management]] Layer) giúp AI Agent tìm kiếm, đánh giá và tiến hóa kỹ năng qua mỗi lần chạy.
 - AAS Core cung cấp bảng điều khiển cục bộ chứa hơn 1.987 kỹ năng để các coding agent tự động lựa chọn và lập kế hoạch.
 - AG Kit là bộ công cụ kỹ thuật agent tối ưu cho Google Antigravity, tích hợp sẵn các quy tắc, định tuyến chuyên gia và cơ chế an toàn.
@@ -43,6 +43,7 @@ updated: '2026-07-31'
 - [[2026-07-29_radar_mvanhornlast30days-skill|mvanhorn/last30days-skill]] · [link](https://github.com/mvanhorn/last30days-skill)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu Context và Quản lý Bộ nhớ cho AI]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]

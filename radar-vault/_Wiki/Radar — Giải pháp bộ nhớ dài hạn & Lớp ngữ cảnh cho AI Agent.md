@@ -21,7 +21,7 @@ updated: '2026-08-20'
 
 ## Điểm chính
 
-- [[Radar — Xử lý tài liệu, RAG và Bộ nhớ cho AI|Memvid]] thay thế các pipeline RAG phức tạp bằng một lớp bộ nhớ không máy chủ, lưu trữ dưới dạng một file duy nhất sử dụng cấu trúc "Smart Frames".
+- [[Radar — Xử lý tài liệu, RAG và Bộ nhớ cho AI|Memvid]] thay thế các pipeline RAG phức tạp bằng một lớp bộ nhớ không máy chủ, lưu trữ dưới dạng một file duy nhất sử dụng cấu trúc "[[Radar — Xử lý tài liệu, RAG và Bộ nhớ cho AI|Smart Frames]]".
 - PipesHub AI đóng vai trò là lớp ngữ cảnh hợp nhất dữ liệu doanh nghiệp, hỗ trợ tìm kiếm phân quyền và tự động hóa quy trình agent.
 - ai-memory cho phép lưu trữ bộ nhớ dài hạn cục bộ để chuyển giao công việc mượt mà giữa các AI agent từ các nhà cung cấp khác nhau.
 - ai-data-extraction giúp trích xuất toàn bộ lịch sử chat, ngữ cảnh mã nguồn và lịch sử chỉnh sửa từ các trợ lý AI phổ biến.

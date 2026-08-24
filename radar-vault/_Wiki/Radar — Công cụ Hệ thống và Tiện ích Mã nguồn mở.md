@@ -28,7 +28,7 @@ updated: '2026-08-22'
 - **Zellij (10)** cung cấp không gian làm việc terminal (terminal multiplexer) hiện đại, hỗ trợ plugin WebAssembly.
 - **Firecracker (38)** của AWS tiếp tục là công nghệ ảo hóa microVM bảo mật, siêu nhẹ cho serverless computing.
 - **RuView (58)** biến tín hiệu sóng WiFi thông thường thành dữ liệu giám sát không gian và nhịp thở mà không cần camera.
-- **OpenLogi (52)** là giải pháp thay thế mã nguồn mở, cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) bằng Rust cho phần mềm Logitech Options+.
+- **[[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ|OpenLogi]] (52)** là giải pháp thay thế mã nguồn mở, cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) bằng Rust cho phần mềm Logitech Options+.
 
 ## Chi tiết
 

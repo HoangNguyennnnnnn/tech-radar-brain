@@ -16,7 +16,7 @@ updated: '2026-07-31'
 
 ## Tổng hợp đầy đủ
 
-Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng loạt công cụ và nền tảng mới nhằm nâng cao khả năng của các tác nhân AI, đặc biệt trong lĩnh vực lập trình.
+Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng loạt công cụ và nền tảng mới nhằm nâng cao khả năng của các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]], đặc biệt trong lĩnh vực lập trình.
 
 Các công cụ cốt lõi như **Pi** (5) và **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|oh-my-pi]]** (2) cung cấp bộ công cụ AI Agent mạnh mẽ cho terminal, với khả năng chỉnh sửa code được neo bằng hash, bộ công cụ tối ưu hóa, hỗ trợ LSP và tích hợp trình duyệt. **jcode** (20) là một harness agent thế hệ mới, tập trung vào hiệu suất và khả năng tùy chỉnh cho các quy trình làm việc đa phiên, với mức tiêu thụ RAM thấp hơn đáng kể so với các đối thủ như Claude Code hay OpenCode. **pi-web** (36) cung cấp giao diện web cho Pi, giúp quản lý phiên làm việc, cấu hình model và xem trước dự án dễ dàng hơn.
 

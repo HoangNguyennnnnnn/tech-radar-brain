@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-05'
+updated: '2026-08-23'
 ---
 
 # Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications & — Chi tiết
@@ -41,5 +41,6 @@ Quyền riêng tư dữ liệu và khả năng tự vận hành (sovereignty) đ
 - [[2026-07-26_radar_blockbuzz|block/buzz]] · [link](https://github.com/block/buzz)
 
 ## Liên quan
+- [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống]]
 - [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)]]
 - [[Radar — Quản lý nội dung & Tự động hóa truyền thông]]

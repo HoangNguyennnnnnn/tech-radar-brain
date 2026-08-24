@@ -24,7 +24,7 @@ updated: '2026-08-22'
 ## Điểm chính
 
 - Hệ sinh thái phát triển [[AI Agent]] phát triển mạnh mẽ từ mức hạ tầng chạy sandbox đến các framework điều phối đa agent ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|multi-agent]]).
-- **[[Radar — Khung phát triển và Hạ tầng AI Agent|Microsoft Agent Framework]] (44)** hỗ trợ xây dựng quy trình multi-agent trên cả .NET và Python.
+- **[[Radar — Khung phát triển và Hạ tầng AI Agent|Microsoft Agent Framework]] (44)** hỗ trợ xây dựng quy trình [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|multi-agent]] trên cả .NET và Python.
 - **Agent Substrate (35)** cung cấp môi trường runtime mật độ cao, quản lý vòng đời sandbox (microVMs, gVisor) cho các deployment agent quy mô lớn.
 - **Langfuse (2)** (đã sáp nhập vào ClickHouse từ 1/2026) cung cấp nền tảng quan sát (observability) và đánh giá LLM mã nguồn mở.
 - **n8n (9)** và **[[Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp|Pipecat]] (28)** hỗ trợ tự động hóa quy trình AI và xây dựng [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|voice agent]] thời gian thực.

@@ -29,7 +29,7 @@ updated: 2026-08-22
 - **Các tiện ích khác**:
     - **Osmantic Deployment System (ODS)**: Giúp biến PC/Mac/Linux thành máy chủ AI cá nhân bằng cách tự động cài đặt và kết nối Ollama, Open WebUI, n8n, ComfyUI.
     - **NautilusTrader**: Động cơ giao dịch đa tài sản, đa sàn giao dịch viết bằng Rust với kiến trúc hướng sự kiện xác định (deterministic event-driven).
-    - **BookOrbit**: Nền tảng đọc sách và thư viện tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) hỗ trợ đồng bộ 3 chiều giữa thiết bị Kobo, KOReader và trình duyệt web.
+    - **[[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ|BookOrbit]]**: Nền tảng đọc sách và thư viện tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) hỗ trợ đồng bộ 3 chiều giữa thiết bị Kobo, KOReader và trình duyệt web.
     - **Pumpkin**: Máy chủ Minecraft hiệu năng cao viết hoàn toàn bằng Rust, hỗ trợ đa luồng và tương thích với các phiên bản Java & Bedrock mới nhất.
     - **Protobuf**: Định dạng trao đổi dữ liệu tuần tự hóa của Google.
     - **Ghost**: Nền tảng xuất bản độc lập cho thành viên, đăng ký và bản tin.

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-22'
+updated: '2026-08-23'
 ---
 
 # Công cụ phát triển Web hiệu năng cao dựa trên Rust
@@ -41,6 +41,7 @@ updated: '2026-08-22'
 - [[2026-07-27_radar_rust-langrustup|rust-lang/rustup]] · [link](https://github.com/rust-lang/rustup)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển Web và Trình biên dịch hiệu năng cao]]
 - [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust (chi tiết)]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust]]

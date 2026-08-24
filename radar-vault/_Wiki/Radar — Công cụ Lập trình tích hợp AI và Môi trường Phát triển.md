@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-22'
+updated: '2026-08-23'
 ---
 
 # Công cụ Lập trình tích hợp AI và Môi trường Phát triển
@@ -44,6 +44,7 @@ updated: '2026-08-22'
 - [[2026-08-20_radar_wonderwhy-erDesktopCommanderMC|wonderwhy-er/DesktopCommanderMCP]] · [link](https://github.com/wonderwhy-er/DesktopCommanderMCP)
 
 ## Liên quan
+- [[Radar — Môi trường phát triển, Terminal và Hệ thống kiểm soát phiên bản thế hệ mới]]
 - [[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent (chi tiết)]]
 - [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]]
 - [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic]]

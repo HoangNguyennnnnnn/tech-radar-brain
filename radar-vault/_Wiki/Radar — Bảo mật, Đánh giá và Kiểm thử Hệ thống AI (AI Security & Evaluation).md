@@ -23,7 +23,7 @@ updated: '2026-08-08'
 
 ## Điểm chính
 
-- Promptfoo, công cụ đánh giá và [[Radar — Bảo mật hệ thống và Đánh giá an ninh AI|red teaming]] nổi tiếng cho ứng dụng LLM, chính thức sáp nhập vào OpenAI nhưng vẫn giữ giấy phép mã nguồn mở MIT.
+- [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)|Promptfoo]], công cụ đánh giá và [[Radar — Bảo mật hệ thống và Đánh giá an ninh AI|red teaming]] nổi tiếng cho ứng dụng LLM, chính thức sáp nhập vào OpenAI nhưng vẫn giữ giấy phép mã nguồn mở MIT.
 - [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Uber]] phát triển và triển khai ADR ([[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|Agentic AI]] Detection and Response), hệ thống bảo mật doanh nghiệp giúp giám sát, phát hiện mối đe dọa từ AI agent.
 - Tau-Bench cập nhật phiên bản v1.0.1 (tháng 7/2026), sửa đổi các lỗi chấm điểm trong lĩnh vực tri thức ngân hàng và hỗ trợ đánh giá giọng nói song công (voice full-duplex).
 - VulnClaw là agent kiểm thử xâm nhập tự động dựa trên LLM và MCP, tự động hóa toàn bộ quy trình từ thu thập thông tin đến khai thác lỗ hổng và tạo báo cáo.

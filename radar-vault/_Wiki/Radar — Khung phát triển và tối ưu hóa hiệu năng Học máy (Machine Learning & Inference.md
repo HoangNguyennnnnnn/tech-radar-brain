@@ -1,0 +1,46 @@
+---
+aliases:
+- JAX
+- ONNX Runtime
+- FastVideo
+- Modular
+- Mojo
+- nanoGPT
+source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-08-23'
+---
+
+# Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference
+
+> 🔬 Nghiên cứu · 5 nguồn · 🗓 🆕 Mới 2026-08-23
+
+## Điểm chính
+
+- Các thư viện và khung phát triển tập trung vào việc tăng tốc độ huấn luyện, suy luận mô hình trên nhiều loại phần cứng (GPU, TPU, Apple Silicon).
+- JAX của Google hỗ trợ các phép biến đổi chương trình Python+NumPy, biên dịch JIT qua XLA và tự động tính đạo hàm.
+- ONNX Runtime tối ưu hóa suy luận và huấn luyện đa nền tảng cho các mô hình từ PyTorch, TensorFlow sang các phần cứng khác nhau.
+- [[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI|FastVideo]] cung cấp khung suy luận và hậu huấn luyện (post-training) tăng tốc tạo video, hỗ trợ MLX trên Apple Silicon.
+- Modular Platform thúc đẩy ngôn ngữ [[Radar — Thư viện và Trình tăng tốc Học máy|Mojo]] và MAX Framework nhằm tối ưu hóa hiệu năng chạy mô hình AI.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference (chi tiết)|Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference — chi tiết]]
+
+## Nguồn (5)
+- [[2026-08-23_radar_karpathynanoGPT|karpathy/nanoGPT]] · [link](https://github.com/karpathy/nanoGPT)
+- [[2026-08-22_radar_jax-mljax|jax-ml/jax]] · [link](https://github.com/jax-ml/jax)
+- [[2026-08-22_radar_hao-ai-labFastVideo|hao-ai-lab/FastVideo]] · [link](https://github.com/hao-ai-lab/FastVideo)
+- [[2026-08-22_radar_microsoftonnxruntime|microsoft/onnxruntime]] · [link](https://github.com/microsoft/onnxruntime)
+- [[2026-08-21_radar_modularmodular|modular/modular]] · [link](https://github.com/modular/modular)
+
+## Liên quan
+- [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM (chi tiết)]]
+- [[Radar — Thư viện và Trình tăng tốc Học máy (chi tiết)]]
+- [[Radar — Thư viện và Trình tăng tốc Học máy]]

@@ -2701,3 +2701,45 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-23] link | 43 link / 38 trang
 → cascade T0/T1 · 292 gray
+
+## [2026-08-23] radar | 12 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-23] evolve | Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent
+→ nối Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình, Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết), Radar — Hệ sinh thái Agent lập trình & Công cụ CLI
+
+## [2026-08-23] evolve | Radar — Quản lý ngữ cảnh, bộ nhớ và điều phối AI Agent (Context, Memory & Orchestration)
+→ nối Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent, Radar — Cơ sở dữ liệu Context và Quản lý Bộ nhớ cho AI, Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent (chi tiết)
+
+## [2026-08-23] evolve | Radar — Cổng kết nối API AI và tối ưu hóa chi phí Token
+→ nối Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM, Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM (chi tiết), Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways
+
+## [2026-08-23] evolve | Radar — Công cụ phát triển Web và Trình biên dịch hiệu năng cao
+→ nối Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust, Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust, Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust
+
+## [2026-08-23] evolve | Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference
+→ nối Radar — Thư viện và Trình tăng tốc Học máy, Radar — Thư viện và Trình tăng tốc Học máy (chi tiết), Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM (chi tiết)
+
+## [2026-08-23] evolve | Radar — Môi trường phát triển, Terminal và Hệ thống kiểm soát phiên bản thế hệ mới
+→ nối Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển, Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển (chi tiết), Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại
+
+## [2026-08-23] evolve | Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống
+→ nối Radar — Nền tảng và Công cụ Tự host (Self-hosted) (chi tiết), Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications & (chi tiết), Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ
+
+## [2026-08-23] evolve | Radar — Nền tảng tự động hóa quy trình và điều phối công việc
+→ nối Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent, Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình
+
+## [2026-08-23] evolve | Radar — Công cụ đa phương tiện, Trợ lý giọng nói và Tìm kiếm AI
+→ nối Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp, Radar — Công cụ Năng suất và Quản lý tri thức cá nhân, Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật
+
+## [2026-08-23] evolve | Radar — Tài nguyên học tập và Danh mục dịch vụ miễn phí cho lập trình viên
+→ nối Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa (chi tiết), Radar — -Tài liệu học tập & Hướng dẫn-, Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm
+
+## [2026-08-23] evolve | Radar — Nghiên cứu loại bỏ hành vi từ chối của mô hình ngôn ngữ lớn
+→ nối Radar — Nghiên cứu khoa học và giải mã mô hình ngôn ngữ lớn (LLM) (chi tiết), Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ, Radar — Nghiên cứu khoa học và giải mã mô hình ngôn ngữ lớn (LLM)
+
+## [2026-08-23] evolve | Radar — Công cụ thu thập dữ liệu Web và tự động hóa trình duyệt
+→ nối Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser (chi tiết), Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser, Radar — Công cụ thu thập dữ liệu Web (Web Scraping)
+
+## [2026-08-24] link | 37 link / 32 trang
+→ cascade T0/T1 · 301 gray

@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-19
+updated: '2026-08-23'
 ---
 
 # Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình — Chi tiết
@@ -34,3 +34,6 @@ updated: 2026-08-19
 - [[2026-08-15_radar_pacifioatlas|pacifio/atlas]] · [link](https://github.com/pacifio/atlas)
 - [[2026-08-16_radar_HKUDSCLI-Anything|HKUDS/CLI-Anything]] · [link](https://github.com/HKUDS/CLI-Anything)
 - [[2026-08-15_radar_deepseek-aiawesome-deepseek-ag|deepseek-ai/awesome-deepseek-agent]] · [link](https://github.com/deepseek-ai/awesome-deepseek-agent)
+
+## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]

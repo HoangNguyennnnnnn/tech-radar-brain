@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-22'
+updated: '2026-08-23'
 ---
 
 # Thư viện và Trình tăng tốc Học máy
@@ -25,7 +25,7 @@ updated: '2026-08-22'
 - Các thư viện và trình tăng tốc tính toán hiệu năng cao tiếp tục tối ưu hóa quá trình huấn luyện và suy luận mô hình AI.
 - **JAX (18)** của Google cung cấp khả năng tự động vi phân các chương trình Python+NumPy và biên dịch JIT sang GPU/TPU qua XLA.
 - **ONNX Runtime (22)** của Microsoft hỗ trợ tăng tốc suy luận và huấn luyện đa nền tảng cho các mô hình từ PyTorch, TensorFlow.
-- **Modular (40)** phát triển nền tảng hợp nhất gồm MAX Framework và ngôn ngữ lập trình Mojo tối ưu cho AI.
+- **[[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference|Modular]] (40)** phát triển nền tảng hợp nhất gồm MAX Framework và ngôn ngữ lập trình Mojo tối ưu cho AI.
 
 ## Chi tiết
 
@@ -37,6 +37,7 @@ updated: '2026-08-22'
 - [[2026-08-21_radar_modularmodular|modular/modular]] · [link](https://github.com/modular/modular)
 
 ## Liên quan
+- [[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM (chi tiết)]]
 - [[Radar — Thư viện và Mô hình AI chuyên biệt cho Tính toán Hiệu năng cao (Specialized AI (chi tiết)]]

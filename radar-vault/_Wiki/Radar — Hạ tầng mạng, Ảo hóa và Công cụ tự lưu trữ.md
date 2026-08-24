@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-21'
+updated: '2026-08-23'
 ---
 
 # Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ
@@ -51,6 +51,7 @@ updated: '2026-08-21'
 - [[2026-08-19_radar_bia-pain-bacheBPB-Worker-Panel|bia-pain-bache/BPB-Worker-Panel]] · [link](https://github.com/bia-pain-bache/BPB-Worker-Panel)
 
 ## Liên quan
+- [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống]]
 - [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng (chi tiết)]]
 - [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật (chi tiết)]]
 - [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật]]

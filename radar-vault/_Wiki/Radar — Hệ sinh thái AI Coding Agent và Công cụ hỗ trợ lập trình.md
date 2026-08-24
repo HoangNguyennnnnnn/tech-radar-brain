@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-19'
+updated: '2026-08-23'
 ---
 
 # Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình
@@ -48,6 +48,7 @@ updated: '2026-08-19'
 - [[2026-08-15_radar_deepseek-aiawesome-deepseek-ag|deepseek-ai/awesome-deepseek-agent]] · [link](https://github.com/deepseek-ai/awesome-deepseek-agent)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-19'
+updated: '2026-08-23'
 ---
 
 # Hệ sinh thái Agent lập trình & Công cụ CLI
@@ -47,6 +47,7 @@ updated: '2026-08-19'
 - [[2026-08-15_radar_OpenHandsOpenHands|OpenHands/OpenHands]] · [link](https://github.com/OpenHands/OpenHands)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
 - [[Radar — Hệ điều hành & Khung điều phối AI Agent]]

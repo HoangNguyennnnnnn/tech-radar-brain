@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-08-22
+updated: '2026-08-23'
 ---
 
 # Thư viện và Trình tăng tốc Học máy — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-08-22
 - [[2026-08-22_radar_jax-mljax|jax-ml/jax]] · [link](https://github.com/jax-ml/jax)
 - [[2026-08-22_radar_microsoftonnxruntime|microsoft/onnxruntime]] · [link](https://github.com/microsoft/onnxruntime)
 - [[2026-08-21_radar_modularmodular|modular/modular]] · [link](https://github.com/modular/modular)
+
+## Liên quan
+- [[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference]]

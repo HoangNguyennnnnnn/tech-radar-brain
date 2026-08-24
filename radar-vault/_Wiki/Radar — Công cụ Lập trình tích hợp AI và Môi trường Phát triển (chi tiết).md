@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-22
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-08-23'
 ---
 
 # Công cụ Lập trình tích hợp AI và Môi trường Phát triển — Chi tiết
@@ -31,3 +35,6 @@ source_count: 8
 - [[2026-08-21_radar_WecomTeamwecom-cli|WecomTeam/wecom-cli]] · [link](https://github.com/WecomTeam/wecom-cli)
 - [[2026-08-20_radar_t8y2dbx|t8y2/dbx]] · [link](https://github.com/t8y2/dbx)
 - [[2026-08-20_radar_wonderwhy-erDesktopCommanderMC|wonderwhy-er/DesktopCommanderMCP]] · [link](https://github.com/wonderwhy-er/DesktopCommanderMCP)
+
+## Liên quan
+- [[Radar — Môi trường phát triển, Terminal và Hệ thống kiểm soát phiên bản thế hệ mới]]

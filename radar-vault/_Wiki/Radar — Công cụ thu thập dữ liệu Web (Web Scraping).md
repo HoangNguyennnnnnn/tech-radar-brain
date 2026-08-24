@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-19'
+updated: '2026-08-23'
 ---
 
 # Công cụ thu thập dữ liệu Web (Web Scraping)
@@ -34,6 +34,7 @@ updated: '2026-08-19'
 - [[2026-08-18_radar_D4VinciScrapling|D4Vinci/Scrapling]] · [link](https://github.com/D4Vinci/Scrapling)
 
 ## Liên quan
+- [[Radar — Công cụ thu thập dữ liệu Web và tự động hóa trình duyệt]]
 - [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết)]]
 - [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser]]
 - [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser (chi tiết)]]

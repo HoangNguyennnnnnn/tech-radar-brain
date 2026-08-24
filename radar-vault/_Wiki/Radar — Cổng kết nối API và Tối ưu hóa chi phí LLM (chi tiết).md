@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-28
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-23'
 ---
 
 # Cổng kết nối API và Tối ưu hóa chi phí LLM — Chi tiết
@@ -21,3 +25,6 @@ Chi phí sử dụng API của các mô hình thương mại lớn vẫn là m�
 ## Nguồn (2)
 - [[2026-07-28_radar_tashfeenahmedfreellmapi|tashfeenahmed/freellmapi]] · [link](https://github.com/tashfeenahmed/freellmapi)
 - [[2026-07-28_radar_EvanZhouDevopenai-oauth|EvanZhouDev/openai-oauth]] · [link](https://github.com/EvanZhouDev/openai-oauth)
+
+## Liên quan
+- [[Radar — Cổng kết nối API AI và tối ưu hóa chi phí Token]]

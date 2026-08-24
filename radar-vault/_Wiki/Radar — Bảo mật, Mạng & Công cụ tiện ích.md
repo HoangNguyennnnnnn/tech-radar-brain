@@ -23,7 +23,7 @@ updated: '2026-08-19'
 
 - **Vượt rào kiểm duyệt**: Các công cụ như MasterHttpRelayVPN (mhrv-rs) giúp vượt DPI/SNI bằng cách tận dụng hạ tầng Google Apps Script.
 - **Mạng phi tập trung**: Iroh (QUIC + NAT Traversal) và Bitchat (Bluetooth mesh) tập trung vào kết nối ngang hàng (P2P) không cần máy chủ trung tâm.
-- **Tải xuống thông minh**: Ghost Downloader 3 tích hợp AI để tăng tốc và xử lý đa giao thức.
+- **Tải xuống thông minh**: [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống|Ghost]] Downloader 3 tích hợp AI để tăng tốc và xử lý đa giao thức.
 
 ## Chi tiết
 

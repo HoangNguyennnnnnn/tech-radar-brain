@@ -30,7 +30,7 @@ updated: 2026-08-21
   - *Neko Master*: Giao diện trực quan hóa và phân tích lưu lượng mạng thời gian thực cho môi trường gateway cục bộ.
   - *AdGuard Home*: Máy chủ DNS chặn quảng cáo và trình theo dõi trên toàn bộ mạng gia đình mà không cần cài đặt phần mềm phía client.
   - *TG WS Proxy*: Proxy MTProto cục bộ cho Telegram Desktop giúp tăng tốc độ tải bằng cách chuyển hướng lưu lượng qua kết nối WebSocket.
-  - *[[Radar — Giao thức mạng, Proxy và Bảo mật kết nối|BPB Worker Panel]]*: Bảng điều khiển GUI cung cấp cấu hình proxy miễn phí (VLESS, Trojan, Warp) chạy trên [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối|Cloudflare]] Workers/Pages, tích hợp máy chủ DoH riêng và các quy tắc định tuyến thông minh để vượt chặn.
+  - *[[Radar — Giao thức mạng, Proxy và Bảo mật kết nối|BPB Worker Panel]]*: Bảng điều khiển GUI cung cấp cấu hình [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] miễn phí (VLESS, Trojan, Warp) chạy trên [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối|Cloudflare]] Workers/Pages, tích hợp máy chủ DoH riêng và các quy tắc định tuyến thông minh để vượt chặn.
 
 ## Nguồn (14)
 - [[2026-08-21_radar_foru17neko-master|foru17/neko-master]] · [link](https://github.com/foru17/neko-master)

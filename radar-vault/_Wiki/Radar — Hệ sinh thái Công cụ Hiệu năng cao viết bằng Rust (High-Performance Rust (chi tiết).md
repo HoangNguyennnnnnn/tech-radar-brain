@@ -22,7 +22,7 @@ Rust đang dần thay thế các ngôn ngữ truyền thống trong việc phát
 - **Topcoat (bài 20):** Một framework full-stack thử nghiệm cho Rust, kết hợp khả năng render phía server (SSR) với tính năng phản ứng (reactivity) ở client mà không cần build step hay bundle WASM phức tạp.
 - **Zed (bài 21):** Trình soạn thảo mã nguồn thế hệ mới từ những người sáng tạo ra Atom và Tree-sitter, nổi bật với tốc độ phản hồi cực nhanh và khả năng lập trình chung theo thời gian thực.
 - **Verus (bài 60):** Công cụ nghiên cứu và ứng dụng thực tế giúp chứng minh tính chính xác của mã nguồn Rust bằng các bộ giải tĩnh (solvers), cho phép kiểm tra an toàn ngay cả với các đoạn mã sử dụng con trỏ thô (raw pointers) vượt ngoài hệ thống kiểm tra kiểu thông thường của Rust.
-- **Các ứng dụng hệ thống khác:** Vaultwarden (bài 15 - máy chủ Bitwarden siêu nhẹ), DockPanel (bài 26 - bảng quản trị máy chủ Docker chỉ tốn 19MB RAM), Trippy (bài 22 - công cụ chẩn đoán mạng), Harper (bài 52 - trình kiểm tra ngữ pháp tiếng Anh ngoại tuyến siêu nhanh), Pumpkin (bài 54 - máy chủ Minecraft đa luồng hiệu năng cao), và Apache Arrow Rust (bài 18).
+- **Các ứng dụng hệ thống khác:** [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống|Vaultwarden]] (bài 15 - máy chủ Bitwarden siêu nhẹ), DockPanel (bài 26 - bảng quản trị máy chủ Docker chỉ tốn 19MB RAM), Trippy (bài 22 - công cụ chẩn đoán mạng), Harper (bài 52 - trình kiểm tra ngữ pháp tiếng Anh ngoại tuyến siêu nhanh), Pumpkin (bài 54 - máy chủ Minecraft đa luồng hiệu năng cao), và Apache Arrow Rust (bài 18).
 
 ---
 

@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-08-23'
 ---
 
 # Khung phát triển ứng dụng AI và Tự động hóa quy trình
@@ -38,6 +38,7 @@ updated: '2026-07-28'
 - [[2026-07-27_radar_genkit-aigenkit|genkit-ai/genkit]] · [link](https://github.com/genkit-ai/genkit)
 
 ## Liên quan
+- [[Radar — Nền tảng tự động hóa quy trình và điều phối công việc]]
 - [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks & (chi tiết)]]
 - [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration) (chi tiết)]]
 - [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)]]

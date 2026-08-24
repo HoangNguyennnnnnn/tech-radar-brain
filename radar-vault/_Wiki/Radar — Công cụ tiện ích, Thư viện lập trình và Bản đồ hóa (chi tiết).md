@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-13
+updated: '2026-08-23'
 ---
 
 # Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-08-13
 - [[2026-08-11_radar_3b1bmanim|3b1b/manim]] · [link](https://github.com/3b1b/manim)
 - [[2026-08-09_radar_louis-earnis|louis-e/arnis]] · [link](https://github.com/louis-e/arnis)
 - [[2026-08-09_radar_lissy93web-check|lissy93/web-check]] · [link](https://github.com/lissy93/web-check)
+
+## Liên quan
+- [[Radar — Tài nguyên học tập và Danh mục dịch vụ miễn phí cho lập trình viên]]

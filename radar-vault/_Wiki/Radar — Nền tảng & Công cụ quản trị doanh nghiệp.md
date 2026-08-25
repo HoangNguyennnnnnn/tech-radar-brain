@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-24'
 ---
 
 # Nền tảng & Công cụ quản trị doanh nghiệp
@@ -47,6 +47,7 @@ updated: '2026-08-06'
 - [[2026-07-28_radar_macro-incmacro|macro-inc/macro]] · [link](https://github.com/macro-inc/macro)
 
 ## Liên quan
+- [[Radar — Hạ tầng dữ liệu & Công cụ phát triển (DevTools)]]
 - [[Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở]]
 - [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án]]
 - [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản]]

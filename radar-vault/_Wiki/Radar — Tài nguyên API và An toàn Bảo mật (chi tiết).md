@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-08-03'
+updated: '2026-08-24'
 ---
 
 # Tài nguyên API và An toàn Bảo mật — Chi tiết
@@ -31,4 +31,5 @@ updated: '2026-08-03'
 - [[2026-08-02_radar_zhaoxuya520reverse-skill|zhaoxuya520/reverse-skill]] · [link](https://github.com/zhaoxuya520/reverse-skill)
 
 ## Liên quan
+- [[Radar — Bảo mật & Tài nguyên cộng đồng]]
 - [[Radar — Tài nguyên học tập, Tuyển dụng & API cộng đồng]]

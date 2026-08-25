@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-23'
+updated: '2026-08-24'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ điều phối đa Agent
@@ -43,6 +43,8 @@ updated: '2026-08-23'
 - [[2026-08-11_radar_garrytangbrain|garrytan/gbrain]] · [link](https://github.com/garrytan/gbrain)
 
 ## Liên quan
+- [[Radar — AI dự báo & Tự động hóa thông minh]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — Nền tảng tự động hóa quy trình và điều phối công việc]]
 - [[Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

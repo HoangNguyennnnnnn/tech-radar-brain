@@ -28,7 +28,7 @@ updated: '2026-08-22'
 - Mối lo ngại về an ninh hạ tầng AI thúc đẩy sự ra đời của các công cụ Red Teaming và kiểm thử xâm nhập tự động.
 - **AI-Infra-Guard (47)** của Tencent Zhuque Lab là nền tảng Red Teaming toàn diện quét lỗ hổng từ MCP, Agent Skills đến đánh giá jailbreak.
 - **Strix (56)** là công cụ [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]] tự động bằng AI giúp phát hiện và vá lỗ hổng ứng dụng trực tiếp trong CI/CD.
-- **OBLITERATUS (23)** cung cấp bộ công cụ mã nguồn mở để nghiên cứu và loại bỏ hành vi từ chối phản hồi (refusal behaviors) của LLM thông qua kỹ thuật [[Radar — Nghiên cứu loại bỏ hành vi từ chối của mô hình ngôn ngữ lớn|abliteration]].
+- **OBLITERATUS (23)** cung cấp bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] để nghiên cứu và loại bỏ hành vi từ chối phản hồi (refusal behaviors) của LLM thông qua kỹ thuật [[Radar — Nghiên cứu loại bỏ hành vi từ chối của mô hình ngôn ngữ lớn|abliteration]].
 
 ## Chi tiết
 

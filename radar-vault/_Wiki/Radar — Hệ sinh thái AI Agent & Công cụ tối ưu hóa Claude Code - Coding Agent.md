@@ -26,7 +26,7 @@ updated: '2026-08-24'
 - Sự bùng nổ của các công cụ hỗ trợ và tối ưu hóa cho Claude Code và các coding agent khác như Codex, Cursor.
 - Model Context Protocol (MCP) trở thành tiêu chuẩn kết nối LLM với các công cụ và nguồn dữ liệu bên ngoài.
 - Các giải pháp nén và tối ưu hóa ngữ cảnh (như Context Mode, RTK) giúp giảm tới 90-98% lượng token tiêu thụ từ các lệnh terminal.
-- Xuất hiện các khung tích hợp kỹ năng (skills) và tự động hóa trình duyệt (như Browser Harness, [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Agent Reach]]) giúp AI agent tự vận hành trực tiếp trên web.
+- Xuất hiện các khung tích hợp kỹ năng (skills) và tự động hóa trình duyệt (như [[Radar — Công cụ Thu thập Dữ liệu Web và Tìm kiếm tối ưu cho LLM-AI Agent|Browser Harness]], [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Agent Reach]]) giúp AI agent tự vận hành trực tiếp trên web.
 - Các dự án mã nguồn mở cung cấp giải pháp chạy [[AI Agent]] hoàn toàn cục bộ (offline) như [[Radar — Khung phát triển và Hạ tầng AI Agent|Magnitude]].
 
 ## Chi tiết

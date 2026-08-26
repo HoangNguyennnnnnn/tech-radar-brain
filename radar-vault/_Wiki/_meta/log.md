@@ -2761,3 +2761,30 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-25] link | 11 link / 10 trang
 → cascade T0/T1 · 309 gray
+
+## [2026-08-25] radar | 7 note
+→ mode=llm · 0 cập nhật · 1 archived
+
+## [2026-08-25] evolve | Radar — IDE và Môi trường chạy song song cho AI Coding Agent
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ lập trình, Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent, Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &
+
+## [2026-08-25] evolve | Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent (chi tiết), Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết), Radar — Hệ sinh thái Kỹ năng và Công cụ bổ trợ cho Claude Code (chi tiết)
+
+## [2026-08-25] evolve | Radar — Công cụ Thu thập Dữ liệu Web và Tìm kiếm tối ưu cho LLM-AI Agent
+→ nối Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser, Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết), Radar — Công cụ thu thập dữ liệu Web và tự động hóa trình duyệt
+
+## [2026-08-25] evolve | Radar — Khung phát triển và Giao thức kết nối AI Agent
+→ nối Radar — Hệ điều hành & Khung điều phối AI Agent, Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent, Radar — Giao thức MCP & Bảo mật cho AI Agent
+
+## [2026-08-25] evolve | Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện
+→ nối Radar — AI dự báo & Tự động hóa thông minh, Radar — Giải pháp AI chuyên biệt và Ứng dụng, Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa
+
+## [2026-08-25] evolve | Radar — Công cụ Lập trình, Quản lý Mã nguồn và Hạ tầng nguồn mở
+→ nối Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer, Radar — Hạ tầng dữ liệu & Công cụ phát triển (DevTools), Radar — Công cụ Lập trình AI và Coding Agents
+
+## [2026-08-25] evolve | Radar — Tài liệu, Thư viện và Tài nguyên Học tập Công nghệ
+→ nối Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &, Radar — Tài liệu, Giáo trình & Học tập Công nghệ, Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm
+
+## [2026-08-26] link | 22 link / 16 trang
+→ cascade T0/T1 · 324 gray

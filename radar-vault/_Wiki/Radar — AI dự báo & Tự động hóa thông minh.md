@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-24'
+updated: '2026-08-25'
 ---
 
 # AI dự báo & Tự động hóa thông minh
@@ -45,6 +45,7 @@ updated: '2026-08-24'
 - [[2026-08-22_radar_hao-ai-labFastVideo|hao-ai-lab/FastVideo]] · [link](https://github.com/hao-ai-lab/FastVideo)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]

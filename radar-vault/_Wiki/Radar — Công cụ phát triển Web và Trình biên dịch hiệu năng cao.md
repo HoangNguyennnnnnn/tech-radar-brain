@@ -23,7 +23,7 @@ updated: '2026-08-23'
 
 - Làn sóng chuyển dịch các công cụ phát triển web sang ngôn ngữ Rust để đạt hiệu năng vượt trội ([[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|VoidZero]] ecosystem).
 - Oxc (Oxidation Compiler) cung cấp bộ công cụ hiệu năng cao (parser, linter, formatter, resolver) viết bằng Rust cho JS/TS.
-- Rolldown là trình đóng gói (bundler) viết bằng Rust tương thích với API của Rollup, được định hướng trở thành bundler tương lai của [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust|Vite]].
+- Rolldown là trình đóng gói (bundler) viết bằng Rust tương thích với API của [[Radar — Hạ tầng Blockchain và Giao thức Cầu nối Web3|Rollup]], được định hướng trở thành bundler tương lai của [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust|Vite]].
 - TanStack Query tiếp tục là thư viện quản lý trạng thái [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]] và đồng bộ hóa dữ liệu máy chủ phổ biến trên nhiều framework web.
 
 ## Chi tiết

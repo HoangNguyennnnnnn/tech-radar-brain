@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-09'
+updated: '2026-08-25'
 ---
 
 # Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &
@@ -37,6 +37,7 @@ updated: '2026-08-09'
 - [[2026-07-26_radar_Lordogdive-into-llms|Lordog/dive-into-llms]] · [link](https://github.com/Lordog/dive-into-llms)
 
 ## Liên quan
+- [[Radar — Tài liệu, Thư viện và Tài nguyên Học tập Công nghệ]]
 - [[Radar — Các dự án mã nguồn mở độc đáo và Tài liệu Giáo dục (Unique OSS Projects &]]
 - [[Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm]]
 - [[Radar — Tài nguyên học tập, Tuyển dụng & API cộng đồng]]

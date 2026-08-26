@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-24'
+updated: '2026-08-25'
 ---
 
 # Hạ tầng dữ liệu & Công cụ phát triển (DevTools)
@@ -51,6 +51,7 @@ updated: '2026-08-24'
 - [[2026-08-23_radar_spacedriveappspacedrive|spacedriveapp/spacedrive]] · [link](https://github.com/spacedriveapp/spacedrive)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình, Quản lý Mã nguồn và Hạ tầng nguồn mở]]
 - [[Radar — Framework & Công cụ phát triển phần mềm]]
 - [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]]
 - [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits]]

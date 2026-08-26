@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-23
+updated: '2026-08-25'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code / Coding Agent — Chi tiết
@@ -49,3 +49,6 @@ updated: 2026-08-23
 - [[2026-08-22_radar_Alishahryar1free-claude-code|Alishahryar1/free-claude-code]] · [link](https://github.com/Alishahryar1/free-claude-code)
 - [[2026-08-22_radar_MadsLorentzenai-job-search|MadsLorentzen/ai-job-search]] · [link](https://github.com/MadsLorentzen/ai-job-search)
 - [[2026-08-21_radar_rtk-airtk|rtk-ai/rtk]] · [link](https://github.com/rtk-ai/rtk)
+
+## Liên quan
+- [[Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents]]

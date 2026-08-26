@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-10'
+updated: '2026-08-25'
 ---
 
 # Công cụ Lập trình AI và Coding Agents
@@ -43,6 +43,7 @@ updated: '2026-08-10'
 - [[2026-08-01_radar_githubawesome-copilot|github/awesome-copilot]] · [link](https://github.com/github/awesome-copilot)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình, Quản lý Mã nguồn và Hạ tầng nguồn mở]]
 - [[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)]]
 - [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới]]
 - [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)]]

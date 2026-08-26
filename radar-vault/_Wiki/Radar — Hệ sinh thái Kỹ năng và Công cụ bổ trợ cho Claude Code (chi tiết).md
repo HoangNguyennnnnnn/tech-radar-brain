@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-14'
+updated: '2026-08-25'
 ---
 
 # Hệ sinh thái Kỹ năng và Công cụ bổ trợ cho Claude Code — Chi tiết
@@ -34,4 +34,5 @@ updated: '2026-08-14'
 - [[2026-08-08_radar_wshobsonagents|wshobson/agents]] · [link](https://github.com/wshobson/agents)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents]]
 - [[Radar — Thư viện Kỹ năng & Tài liệu Đào tạo AI Agent]]

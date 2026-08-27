@@ -23,9 +23,9 @@ updated: '2026-08-25'
 
 ## Điểm chính
 
-- AWS cung cấp AgentCore CLI giúp phát triển, chạy cục bộ và triển khai AI Agent lên Amazon Bedrock AgentCore một cách an toàn.
+- AWS cung cấp [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent|AgentCore CLI]] giúp phát triển, chạy cục bộ và triển khai AI Agent lên Amazon Bedrock AgentCore một cách an toàn.
 - Giao thức Model Context Protocol (MCP) phát triển mạnh với kho máy chủ tham chiếu (`modelcontextprotocol/servers`) do nhóm điều hành MCP duy trì.
-- RuVector cung cấp giải pháp lưu trữ bộ nhớ vector GNN tự học, hiệu năng cao bằng Rust cho AI Agent mà không cần API key hay máy chủ DB.
+- [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent|RuVector]] cung cấp giải pháp lưu trữ bộ nhớ vector GNN tự học, hiệu năng cao bằng Rust cho AI Agent mà không cần API key hay máy chủ DB.
 - OpenSRE ra mắt phiên bản v0.1 Alpha, cung cấp khung làm việc nguồn mở cho AI SRE Agent để giải quyết các sự cố vận hành hệ thống.
 - LangChain phát triển Open Deep Research, một agent nghiên cứu chuyên sâu nguồn mở đạt thứ hạng cao trên bảng xếp hạng Deep Research Bench.
 

@@ -26,7 +26,7 @@ updated: '2026-08-17'
 - `vLLM` tiếp tục tối ưu hóa hiệu năng phục vụ LLM với các kỹ thuật PagedAttention, continuous batching, và hỗ trợ các định dạng định lượng (FP8, INT4, [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|GGUF]]).
 - `SGLang-Omni` là runtime phục vụ đa giai đoạn (multi-stage serving) chuyên biệt cho các mô hình âm thanh, TTS (IndexTTS-2.5, MiniMax Music 3).
 - `exo` cho phép kết hợp nhiều thiết bị cá nhân (như Mac Studio) thành một cụm máy tính AI (AI cluster) để chạy các mô hình biên giới (frontier models) cục bộ.
-- `NVIDIA NeMo AutoModel` hỗ trợ huấn luyện phân tán (PyTorch Distributed) nguyên bản cho các mô hình cực lớn như Kimi K3 (2.8T MoE) và Qwen3.8 (2.4T).
+- `NVIDIA NeMo AutoModel` hỗ trợ huấn luyện phân tán (PyTorch Distributed) nguyên bản cho các mô hình cực lớn như Kimi K3 (2.8T [[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)|MoE]]) và Qwen3.8 (2.4T).
 
 ## Chi tiết
 

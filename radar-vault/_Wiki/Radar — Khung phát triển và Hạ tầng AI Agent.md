@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-22'
+updated: '2026-08-27'
 ---
 
 # Khung phát triển và Hạ tầng AI Agent
@@ -42,6 +42,7 @@ updated: '2026-08-22'
 - [[2026-08-20_radar_obrasuperpowers|obra/superpowers]] · [link](https://github.com/obra/superpowers)
 
 ## Liên quan
+- [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent]]
 - [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) (chi tiết)]]
 - [[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)]]

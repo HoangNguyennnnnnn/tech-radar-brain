@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-25'
+updated: '2026-08-27'
 ---
 
 # Công cụ Thu thập Dữ liệu Web và Tìm kiếm tối ưu cho LLM/AI Agent
@@ -39,6 +39,7 @@ updated: '2026-08-25'
 - [[2026-08-23_radar_browser-usebrowser-harness|browser-use/browser-harness]] · [link](https://github.com/browser-use/browser-harness)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu]]
 - [[Radar — Công cụ thu thập dữ liệu Web và tự động hóa trình duyệt]]
 - [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết)]]
 - [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser]]

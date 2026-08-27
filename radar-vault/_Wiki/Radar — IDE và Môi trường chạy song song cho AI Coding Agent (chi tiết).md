@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-25
+updated: '2026-08-27'
 ---
 
 # IDE và Môi trường chạy song song cho AI Coding Agent — Chi tiết
@@ -27,3 +27,6 @@ updated: 2026-08-25
 - [[2026-08-25_radar_1jehuangjcode|1jehuang/jcode]] · [link](https://github.com/1jehuang/jcode)
 - [[2026-08-24_radar_superset-shsuperset|superset-sh/superset]] · [link](https://github.com/superset-sh/superset)
 - [[2026-08-24_radar_proliferate-aiproliferate|proliferate-ai/proliferate]] · [link](https://github.com/proliferate-ai/proliferate)
+
+## Liên quan
+- [[Radar — Môi trường phát triển & IDE chuyên biệt cho AI Agent]]

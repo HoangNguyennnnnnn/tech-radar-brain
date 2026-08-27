@@ -12,7 +12,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-20'
+updated: '2026-08-27'
 ---
 
 # Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent
@@ -37,6 +37,7 @@ updated: '2026-08-20'
 - [[2026-08-17_radar_0xSeroai-data-extraction|0xSero/ai-data-extraction]] · [link](https://github.com/0xSero/ai-data-extraction)
 
 ## Liên quan
+- [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent]]
 - [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)]]
 - [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &]]
 - [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory) (chi tiết)]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-25'
+updated: '2026-08-27'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ lập trình
@@ -23,7 +23,7 @@ updated: '2026-08-25'
 
 ## Điểm chính
 
-- Xu hướng phát triển các "Agentic IDE" (như [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Proliferate]], Superset) cho phép chạy hàng trăm coding agent song song trong các môi trường [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|git worktree]] cô lập.
+- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các "Agentic IDE" (như [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Proliferate]], Superset) cho phép chạy hàng trăm coding agent song song trong các môi trường [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|git worktree]] cô lập.
 - Sự bùng nổ của các thư viện kỹ năng (skills) và cấu hình (templates) cho AI (như `buildwithclaude`, `claude-code-templates`) giúp tối ưu hóa hành vi của agent.
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối dữ liệu và công cụ cho các agent.
 - Các giải pháp tối ưu hóa cửa sổ ngữ cảnh (như `context-mode`) giúp giảm thiểu tiêu thụ token và duy trì bộ nhớ phiên làm việc hiệu quả.
@@ -49,6 +49,7 @@ updated: '2026-08-25'
 - [[2026-08-22_radar_googleadk-samples|google/adk-samples]] · [link](https://github.com/google/adk-samples)
 
 ## Liên quan
+- [[Radar — Môi trường phát triển & IDE chuyên biệt cho AI Agent]]
 - [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]

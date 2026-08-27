@@ -23,7 +23,7 @@ updated: '2026-08-25'
 
 ## Điểm chính
 
-- OpenAI ra mắt Codex CLI, một coding agent gọn nhẹ chạy trực tiếp trên terminal của người dùng.
+- OpenAI ra mắt [[Radar — Hệ sinh thái & Công cụ hỗ trợ AI Coding Agent|Codex CLI]], một coding agent gọn nhẹ chạy trực tiếp trên terminal của người dùng.
 - GitHub cung cấp Copilot SDK đa ngôn ngữ (Python, TS, Go, .NET, Java, Rust) để nhúng quy trình agent vào ứng dụng.
 - Cursor công bố đặc tả plugin chính thức hỗ trợ các tác vụ tự động hóa, đánh giá mã nguồn và bộ nhớ agent.
 - Git AI giới thiệu tiện ích mở rộng cho Git giúp theo dõi, quy trách nhiệm chi tiết từng dòng code do AI tạo ra.

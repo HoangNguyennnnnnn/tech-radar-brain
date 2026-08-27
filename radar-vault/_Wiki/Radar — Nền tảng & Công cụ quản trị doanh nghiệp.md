@@ -24,7 +24,7 @@ updated: '2026-08-24'
 
 - Các nền tảng quản trị doanh nghiệp (Macro, Jenkins, Prisma) đang tích hợp sâu AI để tăng năng suất.
 - Sự phát triển của các công cụ chuyên biệt: GIS (GeoLibre), Database (Cassandra), Shell (Nushell).
-- Các ứng dụng hỗ trợ làm việc từ xa và cộng tác (RustDesk, [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa|Bitchat]]) nhấn mạnh vào tính bảo mật và phi tập trung.
+- Các ứng dụng hỗ trợ làm việc từ xa và cộng tác ([[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống|RustDesk]], [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa|Bitchat]]) nhấn mạnh vào tính bảo mật và phi tập trung.
 
 ## Chi tiết
 

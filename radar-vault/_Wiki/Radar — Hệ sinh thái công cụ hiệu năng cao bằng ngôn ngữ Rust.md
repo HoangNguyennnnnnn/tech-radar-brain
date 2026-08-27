@@ -17,7 +17,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-23'
+updated: '2026-08-27'
 ---
 
 # Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust
@@ -49,6 +49,7 @@ updated: '2026-08-23'
 - [[2026-08-19_radar_cloudflarequiche|cloudflare/quiche]] · [link](https://github.com/cloudflare/quiche)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]]
 - [[Radar — Công cụ phát triển Web và Trình biên dịch hiệu năng cao]]
 - [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust (chi tiết)]]
 - [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust]]

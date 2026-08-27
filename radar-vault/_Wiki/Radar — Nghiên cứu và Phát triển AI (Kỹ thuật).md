@@ -21,7 +21,7 @@ updated: '2026-07-11'
 - Đề xuất **ConOrd**, khung học tương phản cho hồi quy thứ tự (ordinal regression) giúp mô hình hóa mối quan hệ thứ tự mịn giữa các cặp mẫu.
 - Giới thiệu phương pháp tạo dữ liệu tổng hợp bảo mật vi phân (DP) bảo toàn khối lượng công việc phục vụ suy luận nhân quả (Causal Inference).
 - Khảo sát vai trò của Tối ưu hóa Tổ hợp (Combinatorial Optimization - CO) trong việc xây dựng hệ thống học máy đáng tin cậy (Trustworthy ML).
-- Đề xuất chiến lược phân loại hình ảnh lấy cảm hứng từ lượng tử (quantum-inspired) kết hợp cơ chế Mixture of Experts (MoE).
+- Đề xuất chiến lược phân loại hình ảnh lấy cảm hứng từ lượng tử (quantum-inspired) kết hợp cơ chế Mixture of Experts ([[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)|MoE]]).
 
 ## Chi tiết
 

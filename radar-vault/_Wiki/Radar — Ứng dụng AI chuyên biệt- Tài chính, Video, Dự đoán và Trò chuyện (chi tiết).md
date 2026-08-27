@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-25
+updated: '2026-08-27'
 ---
 
 # Ứng dụng AI chuyên biệt: Tài chính, Video, Dự đoán và Trò chuyện — Chi tiết
@@ -38,3 +38,6 @@ updated: 2026-08-25
 - [[2026-08-24_radar_666ghjMiroFish|666ghj/MiroFish]] · [link](https://github.com/666ghj/MiroFish)
 - [[2026-08-23_radar_shy3130tickflow-stock-panel|shy3130/tickflow-stock-panel]] · [link](https://github.com/shy3130/tickflow-stock-panel)
 - [[2026-08-23_radar_debpalashVoiceStudio|debpalash/VoiceStudio]] · [link](https://github.com/debpalash/VoiceStudio)
+
+## Liên quan
+- [[Radar — AI Agent ứng dụng chuyên biệt (Tài chính, Video, Thiết kế, Đời sống)]]

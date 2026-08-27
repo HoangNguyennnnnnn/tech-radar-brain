@@ -16,7 +16,7 @@ updated: '2026-08-21'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI|OpenKB]] (Bài 11)**: Hệ thống mã nguồn mở biên dịch tài liệu thô thành cơ sở tri thức dạng wiki liên kết chéo, sử dụng cơ chế truy xuất dựa trên lập luận không cần Vector DB (PageIndex).
+- **[[Radar — Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI|OpenKB]] (Bài 11)**: Hệ thống mã nguồn mở biên dịch tài liệu thô thành cơ sở tri thức dạng wiki liên kết chéo, sử dụng cơ chế truy xuất dựa trên lập luận không cần [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent|Vector DB]] (PageIndex).
 - **RAGFlow (Bài 19)**: Động cơ RAG mã nguồn mở kết hợp khả năng của Agent, hỗ trợ đồng bộ dữ liệu từ Confluence, Notion, S3 và tích hợp kỹ năng truy cập tập dữ liệu qua OpenClaw.
 - **GBrain (Bài 27)**: Hệ thống quản lý tri thức của Garry Tan (CEO Y Combinator) dành cho OpenClaw/Hermes, hỗ trợ tổng hợp, duyệt đồ thị và phân tích khoảng trống thông tin, phân quyền truy cập an toàn cho doanh nghiệp.
 - **Open Notebook (Bài 32)**: Giải pháp thay thế mã nguồn mở, bảo mật cho Google NotebookLM, chạy 100% cục bộ, hỗ trợ hơn 18 nhà cung cấp AI và khả năng tạo podcast đa giọng nói chuyên nghiệp.

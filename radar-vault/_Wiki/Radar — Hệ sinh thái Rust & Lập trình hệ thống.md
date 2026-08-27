@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-08-27'
 ---
 
 # Hệ sinh thái Rust & Lập trình hệ thống
@@ -49,6 +49,7 @@ updated: '2026-08-06'
 - [[2026-08-04_radar_emilkegui|emilk/egui]] · [link](https://github.com/emilk/egui)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]]
 - [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]
 - [[Radar — Lập trình Hệ thống & Web bằng Ngôn ngữ Rust]]

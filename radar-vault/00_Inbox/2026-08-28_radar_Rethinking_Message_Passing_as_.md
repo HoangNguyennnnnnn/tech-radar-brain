@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-08-28
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2608.26732
+published: "Fri, 28 Aug 2026 00:00:00 -0400"
+---
+
+# Rethinking Message Passing as Retrieval for Text-Attributed Graph Learning
+
+> Nguồn: https://arxiv.org/abs/2608.26732 · 📅 Fri, 28 Aug 2026 00:00:00 -0400
+
+arXiv:2608.26732v1 Announce Type: new 
+Abstract: Graph neural networks (GNNs) are typically conceptualized as message-passing neural networks, yet it remains unclear why neighborhood aggregation reliably outperforms node-wise multilayer perceptrons (MLPs). Despite its empirical success, this paradigm can be computationally expensive and sensitive to imperfect graph structures. In this work, we present a retrieval-augmented view of GNNs: each layer makes predictions by applying an MLP to a node representation together with a permutation-invariant summary of retrieved graph context. Motivated by this perspective, we propose RTA, a simple MLP-based framework that replaces structural message passing with label-aware retrieval and propagation. We provide theoretical insights that (i) connect retrieval-based aggregation to softmax-attention message passing, and (ii) establish the robustness of retrieved-context supervision to mis-retrieved outliers. Experiments on multiple text-attributed graph benchmarks show that RTA matches or even outperforms strong GNN and graph LLM baselines while improving efficiency and robustness across diverse scenarios.

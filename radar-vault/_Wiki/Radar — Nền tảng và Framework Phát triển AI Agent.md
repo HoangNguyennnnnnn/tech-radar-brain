@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-27'
+updated: '2026-08-28'
 ---
 
 # Nền tảng và Framework Phát triển AI Agent
@@ -51,6 +51,7 @@ updated: '2026-08-27'
 - [[2026-08-21_radar_clinecline|cline/cline]] · [link](https://github.com/cline/cline)
 
 ## Liên quan
+- [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)]]
 - [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent]]
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) (chi tiết)]]
 - [[Radar — Khung phát triển và Hạ tầng AI Agent (chi tiết)]]

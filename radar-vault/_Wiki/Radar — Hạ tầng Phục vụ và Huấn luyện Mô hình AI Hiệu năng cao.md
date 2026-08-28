@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-17'
+updated: '2026-08-28'
 ---
 
 # Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao
@@ -39,6 +39,7 @@ updated: '2026-08-17'
 - [[2026-08-14_radar_NVIDIA-NeMoAutomodel|NVIDIA-NeMo/Automodel]] · [link](https://github.com/NVIDIA-NeMo/Automodel)
 
 ## Liên quan
+- [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)]]
 - [[Radar — Mô hình nền tảng và Khung huấn luyện AI]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết)]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-23'
+updated: '2026-08-28'
 ---
 
 # Công cụ Lập trình tích hợp AI và Môi trường Phát triển — Chi tiết
@@ -37,4 +37,5 @@ updated: '2026-08-23'
 - [[2026-08-20_radar_wonderwhy-erDesktopCommanderMC|wonderwhy-er/DesktopCommanderMCP]] · [link](https://github.com/wonderwhy-er/DesktopCommanderMCP)
 
 ## Liên quan
+- [[Radar — Công cụ và Môi trường làm việc cho Lập trình viên AI]]
 - [[Radar — Môi trường phát triển, Terminal và Hệ thống kiểm soát phiên bản thế hệ mới]]

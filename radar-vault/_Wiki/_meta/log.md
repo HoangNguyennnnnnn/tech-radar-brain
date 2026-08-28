@@ -2818,3 +2818,30 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-27] link | 40 link / 35 trang
 → cascade T0/T1 · 332 gray
+
+## [2026-08-28] radar | 7 note
+→ mode=llm · 0 cập nhật · 1 archived
+
+## [2026-08-28] evolve | Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent
+→ nối Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — Hệ sinh thái & Công cụ hỗ trợ AI Coding Agent, Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent
+
+## [2026-08-28] evolve | Radar — Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent
+→ nối Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent, Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent (chi tiết), Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent (chi tiết)
+
+## [2026-08-28] evolve | Radar — Công cụ và Môi trường làm việc cho Lập trình viên AI
+→ nối Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent, Radar — Hệ sinh thái AI Agent & Công cụ lập trình, Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển (chi tiết)
+
+## [2026-08-28] evolve | Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)
+→ nối Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent (chi tiết), Radar — Nền tảng và Framework Phát triển AI Agent, Radar — Khung phát triển và Hạ tầng AI Agent
+
+## [2026-08-28] evolve | Radar — Hệ sinh thái Lập trình Rust và Công cụ Hệ thống
+→ nối Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống, Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết), Radar — Hệ sinh thái Rust & Lập trình hệ thống
+
+## [2026-08-28] evolve | Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)
+→ nối Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán, Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ (chi tiết), Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao
+
+## [2026-08-28] evolve | Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích
+→ nối Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu, Radar — Nền tảng & Công cụ quản trị doanh nghiệp, Radar — Phát triển Web, Tiện ích & Đa phương tiện
+
+## [2026-08-28] link | 30 link / 30 trang
+→ cascade T0/T1 · 342 gray

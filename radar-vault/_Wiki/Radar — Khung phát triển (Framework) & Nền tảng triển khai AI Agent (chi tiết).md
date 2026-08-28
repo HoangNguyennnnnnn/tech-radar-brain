@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-27
+updated: '2026-08-28'
 ---
 
 # Khung phát triển (Framework) & Nền tảng triển khai AI Agent — Chi tiết
@@ -19,7 +19,7 @@ updated: 2026-08-27
 - **Framework lập trình và điều phối**:
   - **[[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent|Mastra]]** hỗ trợ các nhà phát triển TypeScript xây dựng AI Agent thông qua công cụ định tuyến mô hình chuẩn hóa (OpenAI, Anthropic, Gemini...) và công cụ xây dựng workflow dạng đồ thị (graph-based) với cú pháp trực quan (`.then()`, `.branch()`, `.parallel()`). Mastra cũng hỗ trợ tạm dừng agent để chờ phê duyệt từ con người (Human-in-the-loop).
   - **OpenClaw** là trợ lý AI cá nhân chạy trên thiết bị của người dùng, kết nối các mô hình, công cụ và kênh nhắn tin thông qua một Gateway duy nhất, quản lý bằng giao diện Control UI.
-  - **AgentCore CLI** của AWS giúp các nhà phát triển tạo, kiểm thử cục bộ và triển khai AI Agent lên Amazon Bedrock [[Radar — Khung phát triển và Giao thức kết nối AI Agent|AgentCore]] một cách nhanh chóng bằng Node.js hoặc Python.
+  - **[[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent|AgentCore CLI]]** của AWS giúp các nhà phát triển tạo, kiểm thử cục bộ và triển khai AI Agent lên Amazon Bedrock [[Radar — Khung phát triển và Giao thức kết nối AI Agent|AgentCore]] một cách nhanh chóng bằng Node.js hoặc Python.
 - **Nghiên cứu chuyên sâu và Tích hợp công cụ**:
   - **Open Deep Research** (LangChain) là tác nhân nghiên cứu chuyên sâu mã nguồn mở, hoạt động dựa trên LangGraph. Dự án liên tục cập nhật hiệu năng, tích hợp GPT-5 và đạt thứ hạng cao trên các bảng xếp hạng đánh giá năng lực nghiên cứu.
   - **Composio** giải quyết bài toán kết nối ngoại vi cho AI Agent bằng cách cung cấp hơn 1000 tích hợp ứng dụng có sẵn, quản lý xác thực (authentication) và môi trường workbench an toàn để agent thực thi hành động.
@@ -36,3 +36,6 @@ updated: 2026-08-27
 - [[2026-08-25_radar_awsagentcore-cli|aws/agentcore-cli]] · [link](https://github.com/aws/agentcore-cli)
 - [[2026-08-25_radar_Tracer-Cloudopensre|Tracer-Cloud/opensre]] · [link](https://github.com/Tracer-Cloud/opensre)
 - [[2026-08-25_radar_ComposioHQcomposio|ComposioHQ/composio]] · [link](https://github.com/ComposioHQ/composio)
+
+## Liên quan
+- [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)]]

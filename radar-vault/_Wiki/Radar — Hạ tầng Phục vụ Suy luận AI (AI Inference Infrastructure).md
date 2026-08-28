@@ -23,7 +23,7 @@ updated: '2026-08-02'
 
 ## Điểm chính
 
-- Dynamo là framework điều phối phục vụ suy luận phân tán quy mô trung tâm dữ liệu (datacenter-scale).
+- [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)|Dynamo]] là framework điều phối phục vụ suy luận phân tán quy mô trung tâm dữ liệu (datacenter-scale).
 - Dự án hoạt động như một lớp điều phối phía trên các engine phổ biến như SGLang, TensorRT-LLM và vLLM.
 - Hỗ trợ các tính năng nâng cao như disaggregated serving (tách biệt prefill và decode) và định tuyến nhận biết KV-cache.
 - Được xây dựng bằng Rust để tối ưu hiệu năng cốt lõi và Python để dễ dàng mở rộng.

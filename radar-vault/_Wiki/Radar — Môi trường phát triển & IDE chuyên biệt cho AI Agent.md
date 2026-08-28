@@ -23,7 +23,7 @@ updated: '2026-08-27'
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch từ các IDE truyền thống sang các IDE chuyên biệt cho AI Agent (Agentic IDE) hỗ trợ chạy song song hàng trăm tác vụ.
+- Xu hướng chuyển dịch từ các IDE truyền thống sang các IDE chuyên biệt cho AI Agent ([[Radar — Hệ sinh thái AI Agent & Công cụ lập trình|Agentic IDE]]) hỗ trợ chạy song song hàng trăm tác vụ.
 - **[[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Superset]]** và **Proliferate** sử dụng cơ chế cô lập nhánh bằng [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|Git Worktree]] để ngăn các AI Agent can thiệp lẫn nhau khi xử lý nhiều nhiệm vụ cùng lúc.
 - **Traycer** đóng vai trò là trung tâm điều phối (Nerve Center) cho phép các AI Agent giao tiếp chéo (agent-to-agent) và chia sẻ bộ nhớ chung.
 - **Cloudflare OS** là môi trường năng suất AI chạy trên Cloudflare Workers, tích hợp khung bảo mật Gatekeepers để kiểm soát an toàn cho các ứng dụng và agent.

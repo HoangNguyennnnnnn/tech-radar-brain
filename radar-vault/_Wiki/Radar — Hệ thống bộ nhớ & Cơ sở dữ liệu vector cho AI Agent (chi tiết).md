@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-08-27
+updated: '2026-08-28'
 ---
 
 # Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent — Chi tiết
@@ -29,3 +29,6 @@ updated: 2026-08-27
 - [[2026-08-27_radar_MemPalacemempalace|MemPalace/mempalace]] · [link](https://github.com/MemPalace/mempalace)
 - [[2026-08-27_radar_asciimoohister|asciimoo/hister]] · [link](https://github.com/asciimoo/hister)
 - [[2026-08-25_radar_ruvnetRuVector|ruvnet/RuVector]] · [link](https://github.com/ruvnet/RuVector)
+
+## Liên quan
+- [[Radar — Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent]]

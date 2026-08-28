@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-27'
+updated: '2026-08-28'
 ---
 
 # Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu
@@ -25,7 +25,7 @@ updated: '2026-08-27'
 
 - Các công cụ tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) và mã nguồn mở thay thế cho các dịch vụ đám mây độc quyền đang phát triển mạnh mẽ.
 - **Crawl4AI** (v0.9.2) là trình thu thập và trích xuất dữ liệu web tối ưu cho LLM, hỗ trợ dọn dẹp nội dung sang định dạng Markdown để làm RAG.
-- **Openship** cung cấp nền tảng triển khai ứng dụng tự lưu trữ (self-hosted deployment) tích hợp sẵn CI/CD, điều khiển qua Desktop app hoặc CLI.
+- **Openship** cung cấp nền tảng triển khai ứng dụng tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]] deployment) tích hợp sẵn CI/CD, điều khiển qua Desktop app hoặc CLI.
 - **Puter** là một "máy tính Internet" (internet computer) mã nguồn mở, tự lưu trữ, tích hợp sẵn các ứng dụng văn phòng và công cụ cho nhà phát triển.
 - **Astryx** là hệ thống thiết kế (design system) mã nguồn mở được Meta phát triển trong 8 năm qua, hỗ trợ React 19 và StyleX, tối ưu cho cả con người và AI Agent.
 
@@ -49,6 +49,7 @@ updated: '2026-08-27'
 - [[2026-08-24_radar_biomejsbiome|biomejs/biome]] · [link](https://github.com/biomejs/biome)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích]]
 - [[Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM]]
 - [[Radar — Công cụ Thu thập Dữ liệu Web và Tìm kiếm tối ưu cho LLM-AI Agent]]
 - [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết)]]

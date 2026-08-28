@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-27'
+updated: '2026-08-28'
 ---
 
 # Hệ sinh thái lập trình Rust & Công cụ hệ thống
@@ -46,6 +46,7 @@ updated: '2026-08-27'
 - [[2026-08-24_radar_gitbutlerappgitbutler|gitbutlerapp/gitbutler]] · [link](https://github.com/gitbutlerapp/gitbutler)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Lập trình Rust và Công cụ Hệ thống]]
 - [[Radar — Hệ sinh thái Rust & Lập trình hệ thống]]
 - [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]

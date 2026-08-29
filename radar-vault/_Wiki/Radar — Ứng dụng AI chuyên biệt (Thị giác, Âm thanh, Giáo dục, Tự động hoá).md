@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-19'
+updated: '2026-08-29'
 ---
 
 # Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá)
@@ -38,6 +38,7 @@ updated: '2026-08-19'
 - [[2026-08-13_radar_web-infra-devmidscene|web-infra-dev/midscene]] · [link](https://github.com/web-infra-dev/midscene)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI tạo tác & Đa phương tiện]]
 - [[Radar — Công nghệ AI đa phương tiện- Thị giác máy tính và Xử lý âm thanh]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]
 - [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật (chi tiết)]]

@@ -24,7 +24,7 @@ updated: '2026-08-23'
 
 - Các thư viện và trình tăng tốc tính toán hiệu năng cao tiếp tục tối ưu hóa quá trình huấn luyện và suy luận mô hình AI.
 - **JAX (18)** của Google cung cấp khả năng tự động vi phân các chương trình Python+NumPy và biên dịch JIT sang GPU/TPU qua XLA.
-- **ONNX Runtime (22)** của Microsoft hỗ trợ tăng tốc suy luận và huấn luyện đa nền tảng cho các mô hình từ [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)|PyTorch]], TensorFlow.
+- **[[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference|ONNX Runtime]] (22)** của Microsoft hỗ trợ tăng tốc suy luận và huấn luyện đa nền tảng cho các mô hình từ [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)|PyTorch]], TensorFlow.
 - **[[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference|Modular]] (40)** phát triển nền tảng hợp nhất gồm MAX Framework và ngôn ngữ lập trình [[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference|Mojo]] tối ưu cho AI.
 
 ## Chi tiết

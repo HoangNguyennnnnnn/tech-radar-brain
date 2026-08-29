@@ -21,7 +21,7 @@ updated: 2026-08-27
   - **rust-analyzer**: Trình phân tích mã nguồn (Language Server) cung cấp các tính năng IDE (go-to-definition, refactoring, code completion) cho Rust, tương thích với mọi trình soạn thảo hỗ trợ LSP.
   - **SQLx**: Thư viện SQL bất đồng bộ thuần Rust hỗ trợ PostgreSQL, MySQL, SQLite. SQLx nổi bật với tính năng kiểm tra truy vấn tại thời điểm biên dịch mà không cần sử dụng DSL (Domain Specific Language).
 - **Giao diện người dùng và Ứng dụng hệ thống**:
-  - **[[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống|Ratatui]]**: Thư viện (crate) Rust chuyên dùng để xây dựng giao diện người dùng trên terminal (TUI), phù hợp cho các ứng dụng dòng lệnh và dashboard tương tác.
+  - **[[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống|Ratatui]]**: Thư viện (crate) Rust chuyên dùng để xây dựng giao diện người dùng trên terminal (TUI), phù hợp cho các ứng dụng dòng lệnh và [[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu|dashboard]] tương tác.
   - **[[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống|RustDesk]]**: Ứng dụng điều khiển máy tính từ xa viết bằng Rust, sử dụng Flutter cho giao diện người dùng, cho phép người dùng tự thiết lập máy chủ trung gian (relay server) để kiểm soát hoàn toàn dữ liệu.
   - **Martin**: Máy chủ phục vụ bản đồ vector (tile server) siêu nhanh viết bằng Rust, tạo tile trực tiếp từ cơ sở dữ liệu PostGIS, tệp GeoJSON, PMTiles và MBTiles.
   - **Usage**: Đặc tả (spec) và framework Rust để định nghĩa giao diện dòng lệnh (CLI), giúp tự động tạo tài liệu Markdown, man pages và shell completions từ một khai báo KDL duy nhất.

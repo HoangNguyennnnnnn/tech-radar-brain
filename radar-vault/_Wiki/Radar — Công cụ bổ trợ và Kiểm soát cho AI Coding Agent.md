@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-22'
+updated: '2026-08-29'
 ---
 
 # Công cụ bổ trợ và Kiểm soát cho AI Coding Agent
@@ -45,6 +45,7 @@ updated: '2026-08-22'
 - [[2026-08-05_radar_Dicklesworthstonedestructive_c|Dicklesworthstone/destructive_command_guard]] · [link](https://github.com/Dicklesworthstone/destructive_command_guard)
 
 ## Liên quan
+- [[Radar — Công cụ & Kỹ năng tối ưu cho AI Coding Assistants]]
 - [[Radar — Tối ưu hóa Context và Token cho AI Coding Agents]]
 - [[Radar — Công nghệ Quản lý Ngữ cảnh và Bản đồ Tri thức cho AI (Context Engineering)]]
 - [[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code]]

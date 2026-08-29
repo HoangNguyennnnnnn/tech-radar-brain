@@ -11,7 +11,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-16'
+updated: '2026-08-29'
 ---
 
 # Ứng dụng AI trong Tài chính & Phân tích thị trường
@@ -34,6 +34,7 @@ updated: '2026-08-16'
 - [[2026-08-09_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 
 ## Liên quan
+- [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]]
 - [[Radar — Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính]]
 - [[Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn]]
 - [[Radar — Tích hợp Tài chính, Giao dịch & Dữ liệu thị trường]]

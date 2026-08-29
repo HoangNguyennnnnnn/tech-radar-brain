@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-28'
+updated: '2026-08-29'
 ---
 
 # Hạ tầng và Công nghệ AI/ML (AI/ML Infrastructure & Core Tech)
@@ -40,6 +40,7 @@ updated: '2026-08-28'
 - [[2026-08-27_radar_NVIDIAMegatron-LM|NVIDIA/Megatron-LM]] · [link](https://github.com/NVIDIA/Megatron-LM)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI]]
 - [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ (chi tiết)]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]

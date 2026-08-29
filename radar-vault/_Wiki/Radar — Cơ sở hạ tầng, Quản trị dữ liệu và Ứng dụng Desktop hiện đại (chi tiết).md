@@ -37,7 +37,7 @@ updated: '2026-08-05'
 - **Đào tạo và Mô hình hóa**:
   - **AI Engineering from Scratch (Bài 44)**: Giáo trình kỹ thuật AI mã nguồn mở gồm 503 bài học (~320 giờ) giúp tự xây dựng các thuật toán AI từ toán học cơ bản bằng Python, TS, Rust, Julia.
   - **[[Radar — Thư viện và Mô hình AI chuyên biệt cho Tính toán Hiệu năng cao (Specialized AI|PyTorch Geometric]] (Bài 54)**: Thư viện mạng thần kinh đồ thị (GNN) phổ biến xây dựng trên [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)|PyTorch]] dành cho dữ liệu cấu trúc phức tạp.
-  - **LikeC4 (Bài 57)**: Ngôn ngữ mô hình hóa giúp tự động vẽ sơ đồ kiến trúc phần mềm trực tiếp từ mã nguồn.
+  - **LikeC4 (Bài 57)**: Ngôn ngữ mô hình hóa giúp tự động vẽ sơ đồ [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|kiến trúc phần mềm]] trực tiếp từ mã nguồn.
   - **TorBot (Bài 25)**: Công cụ tình báo nguồn mở (OSINT) dành cho Dark Web, hỗ trợ thu thập liên kết (.onion) và trực quan hóa cấu trúc liên kết.
 
 ## Nguồn (15)

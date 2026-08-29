@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-28'
+updated: '2026-08-29'
 ---
 
 # Hệ sinh thái Lập trình Rust và Công cụ Hệ thống
@@ -45,6 +45,7 @@ updated: '2026-08-28'
 - [[2026-08-25_radar_rust-langbook|rust-lang/book]] · [link](https://github.com/rust-lang/book)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình & Phát triển Phần mềm bằng Rust]]
 - [[Radar — Hệ sinh thái Rust & Lập trình hệ thống]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]
 - [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]]

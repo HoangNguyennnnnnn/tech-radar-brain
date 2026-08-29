@@ -2845,3 +2845,27 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-28] link | 30 link / 30 trang
 → cascade T0/T1 · 342 gray
+
+## [2026-08-29] radar | 6 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-08-29] evolve | Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol)
+→ nối Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP) (chi tiết), Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent, Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)
+
+## [2026-08-29] evolve | Radar — Công cụ & Kỹ năng tối ưu cho AI Coding Assistants
+→ nối Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent, Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết), Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent
+
+## [2026-08-29] evolve | Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI
+→ nối Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn, Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường, Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường (chi tiết)
+
+## [2026-08-29] evolve | Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI
+→ nối Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech), Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán, Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao
+
+## [2026-08-29] evolve | Radar — Công cụ Lập trình & Phát triển Phần mềm bằng Rust
+→ nối Radar — Hệ sinh thái Lập trình Rust và Công cụ Hệ thống, Radar — -Công cụ phát triển & Framework Rust-, Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native)
+
+## [2026-08-29] evolve | Radar — Ứng dụng AI tạo tác & Đa phương tiện
+→ nối Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện (chi tiết), Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp, Radar — Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá)
+
+## [2026-08-29] link | 21 link / 17 trang
+→ cascade T0/T1 · 349 gray

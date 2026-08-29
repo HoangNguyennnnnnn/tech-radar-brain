@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-27'
+updated: '2026-08-29'
 ---
 
 # Ứng dụng AI chuyên biệt: Tài chính, Video, Dự đoán và Trò chuyện — Chi tiết
@@ -40,4 +40,5 @@ updated: '2026-08-27'
 - [[2026-08-23_radar_debpalashVoiceStudio|debpalash/VoiceStudio]] · [link](https://github.com/debpalash/VoiceStudio)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI tạo tác & Đa phương tiện]]
 - [[Radar — AI Agent ứng dụng chuyên biệt (Tài chính, Video, Thiết kế, Đời sống)]]

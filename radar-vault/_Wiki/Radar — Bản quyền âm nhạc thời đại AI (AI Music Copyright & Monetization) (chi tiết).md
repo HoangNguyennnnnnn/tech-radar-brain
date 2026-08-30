@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-06-30
-status: draft
 source_count: 1
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-06-30
 ---
 
 # Bản quyền âm nhạc thời đại AI (AI Music Copyright & Monetization) — Chi tiết

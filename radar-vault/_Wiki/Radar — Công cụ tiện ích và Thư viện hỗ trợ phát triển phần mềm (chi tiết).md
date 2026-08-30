@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-06
+updated: '2026-08-30'
 ---
 
 # Công cụ tiện ích và Thư viện hỗ trợ phát triển phần mềm — Chi tiết
@@ -37,3 +37,6 @@ updated: 2026-08-06
 - [[2026-08-05_radar_reacherhqcheck-if-email-exists|reacherhq/check-if-email-exists]] · [link](https://github.com/reacherhq/check-if-email-exists)
 - [[2026-08-05_radar_darkreaderdarkreader|darkreader/darkreader]] · [link](https://github.com/darkreader/darkreader)
 - [[2026-08-05_radar_iptv-orgiptv|iptv-org/iptv]] · [link](https://github.com/iptv-org/iptv)
+
+## Liên quan
+- [[Radar — Thư viện lập trình & Framework cốt lõi]]

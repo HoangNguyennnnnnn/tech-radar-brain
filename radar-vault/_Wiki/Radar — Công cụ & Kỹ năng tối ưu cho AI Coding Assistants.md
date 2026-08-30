@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-29'
+updated: '2026-08-30'
 ---
 
 # Công cụ & Kỹ năng tối ưu cho AI Coding Assistants
@@ -23,7 +23,7 @@ updated: '2026-08-29'
 
 ## Điểm chính
 
-- Các công cụ quản lý bộ nhớ và ngữ cảnh như agentmemory và Context Engineering Kit giúp AI agent ghi nhớ thông tin dài hạn và tối ưu hóa lượng token tiêu thụ.
+- Các công cụ quản lý bộ nhớ và ngữ cảnh như agentmemory và [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent|Context Engineering Kit]] giúp AI agent ghi nhớ thông tin dài hạn và tối ưu hóa lượng token tiêu thụ.
 - BrowserSkill và Chrome DevTools MCP cho phép AI agent tương tác trực tiếp với trình duyệt thực tế của người dùng mà không làm gián đoạn công việc.
 - Luvus và Tutti cung cấp giao diện quản lý (mission control) và không gian làm việc chung để điều phối, giám sát nhiều AI agent chạy song song.
 - Các kỹ năng chuyên biệt như Graphify (chuyển mã nguồn thành đồ thị tri thức), Archify (vẽ sơ đồ kiến trúc từ JSON) và Scientific Agent Skills (hỗ trợ nghiên cứu khoa học) mở rộng khả năng của agent.
@@ -51,6 +51,7 @@ updated: '2026-08-29'
 - [[2026-08-28_radar_NeoLabHQcontext-engineering-ki|NeoLabHQ/context-engineering-kit]] · [link](https://github.com/NeoLabHQ/context-engineering-kit)
 
 ## Liên quan
+- [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
 - [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]

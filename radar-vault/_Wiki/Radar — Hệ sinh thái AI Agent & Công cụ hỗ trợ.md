@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-17'
+updated: '2026-08-30'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
@@ -50,6 +50,7 @@ updated: '2026-08-17'
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 
 ## Liên quan
+- [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ điều hành và Khung quản lý AI Agent]]
 - [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]]

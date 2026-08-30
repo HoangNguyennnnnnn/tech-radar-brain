@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-15
+updated: '2026-08-30'
 ---
 
 # Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình — Chi tiết
@@ -44,3 +44,6 @@ updated: 2026-08-15
 - [[2026-08-11_radar_jaywcjloveawesome-mac|jaywcjlove/awesome-mac]] · [link](https://github.com/jaywcjlove/awesome-mac)
 - [[2026-08-11_radar_nvm-shnvm|nvm-sh/nvm]] · [link](https://github.com/nvm-sh/nvm)
 - [[2026-08-11_radar_oven-shbun|oven-sh/bun]] · [link](https://github.com/oven-sh/bun)
+
+## Liên quan
+- [[Radar — Thư viện lập trình & Framework cốt lõi]]

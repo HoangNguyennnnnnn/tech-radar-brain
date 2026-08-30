@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-29
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-30'
 ---
 
 # Công cụ Lập trình & Phát triển Phần mềm bằng Rust — Chi tiết
@@ -12,7 +16,7 @@ source_count: 11
 
 ## Tổng hợp đầy đủ
 
-- **dbt Core v2.0 (beta)**: Được viết lại hoàn toàn bằng Rust, đóng vai trò là nền tảng của Fusion engine. Cải thiện đáng kể tốc độ phân tích và biên dịch dự án, đồng thời tạo ra các artifact định dạng Parquet dễ dàng truy vấn.
+- **[[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ|dbt Core]] v2.0 (beta)**: Được viết lại hoàn toàn bằng Rust, đóng vai trò là nền tảng của Fusion engine. Cải thiện đáng kể tốc độ phân tích và biên dịch dự án, đồng thời tạo ra các artifact định dạng Parquet dễ dàng truy vấn.
 - **Apache DataFusion**: Công cụ truy vấn SQL mở rộng viết bằng Rust, sử dụng Apache Arrow làm định dạng bộ nhớ trong, hỗ trợ xử lý dữ liệu dạng cột, đa luồng và vector hóa.
 - **Iroh**: Thư viện mạng cho phép kết nối trực tiếp giữa các thiết bị bằng khóa công khai (public key) thay vì IP, tích hợp sẵn QUIC, NAT traversal và truyền dữ liệu blob BLAKE3.
 - **Tailcat**: Công cụ dòng lệnh và thư viện Go do Tailscale phát triển, hoạt động tương tự netcat nhưng chạy trên lớp dữ liệu mã hóa WireGuard của Tailscale mà không cần lớp điều khiển (control plane) hay tài khoản Tailscale.
@@ -36,3 +40,6 @@ source_count: 11
 - [[2026-08-28_radar_denolanddeno|denoland/deno]] · [link](https://github.com/denoland/deno)
 - [[2026-08-28_radar_ajeetdsouzazoxide|ajeetdsouza/zoxide]] · [link](https://github.com/ajeetdsouza/zoxide)
 - [[2026-08-28_radar_GyulyVGCsniffnet|GyulyVGC/sniffnet]] · [link](https://github.com/GyulyVGC/sniffnet)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ]]

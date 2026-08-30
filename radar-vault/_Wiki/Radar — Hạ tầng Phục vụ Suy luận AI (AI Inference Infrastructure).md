@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-02'
+updated: '2026-08-30'
 ---
 
 # Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)
@@ -36,6 +36,7 @@ updated: '2026-08-02'
 - [[2026-08-01_radar_ai-dynamodynamo|ai-dynamo/dynamo]] · [link](https://github.com/ai-dynamo/dynamo)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI (chi tiết)]]
 - [[Radar — Hạ tầng dữ liệu & AI Inference (chi tiết)]]
 - [[Radar — Hạ tầng dữ liệu & AI Inference]]

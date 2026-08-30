@@ -4,7 +4,7 @@ aliases:
 - Hạ tầng Internet (Hardware History
 - Internet Infrastructure
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -13,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-08-30'
 ---
 
 # Quản lý luồng công việc song song và kiểm soát phiên bản cho AI
@@ -38,6 +38,7 @@ updated: '2026-07-28'
 - [[2026-07-27_radar_gitbutlerappgitbutler|gitbutlerapp/gitbutler]] · [link](https://github.com/gitbutlerapp/gitbutler)
 
 ## Liên quan
+- [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới]]
 - [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]

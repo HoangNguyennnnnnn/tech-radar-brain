@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-20'
+updated: '2026-08-30'
 ---
 
 # Ứng dụng AI thực tế & Công cụ sáng tạo — Chi tiết
@@ -27,6 +27,7 @@ updated: '2026-08-20'
 - [[2026-07-23_radar_ZSeven-Wopenpencil|ZSeven-W/openpencil]] · [link](https://github.com/ZSeven-W/openpencil)
 
 ## Liên quan
+- [[Radar — Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực]]
 - [[Radar — Phần cứng nguồn mở và Hệ thống Radar tự chế (DIY)]]
 - [[Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông]]
 - [[Radar — Công nghệ Độc đáo và Giáo dục]]

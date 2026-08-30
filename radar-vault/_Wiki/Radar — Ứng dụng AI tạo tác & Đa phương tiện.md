@@ -25,7 +25,7 @@ updated: '2026-08-29'
 - Screenshot-to-code hỗ trợ chuyển đổi ảnh chụp màn hình, thiết kế Figma hoặc video quay màn hình thành mã nguồn chạy được bằng các mô hình AI tiên tiến như Gemini 3.1 Pro và GPT-5.5.
 - GPT-SoVITS cung cấp giải pháp chuyển đổi văn bản thành giọng nói (TTS) và nhân bản giọng nói chất lượng cao chỉ với 1 phút dữ liệu huấn luyện.
 - Godogen tự động hóa quy trình phát triển game cho Godot, Bevy và Babylon.js bằng cách sử dụng Claude Code và Codex.
-- Các ứng dụng giám sát thời gian thực như God's Eye View và FlightScnr Pi trực quan hóa dữ liệu vệ tinh, máy bay và tàu biển trên bản đồ 3D/radar tròn.
+- Các ứng dụng giám sát thời gian thực như God's Eye View và [[Radar — Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực|FlightScnr Pi]] trực quan hóa dữ liệu vệ tinh, máy bay và tàu biển trên bản đồ 3D/radar tròn.
 
 ## Chi tiết
 

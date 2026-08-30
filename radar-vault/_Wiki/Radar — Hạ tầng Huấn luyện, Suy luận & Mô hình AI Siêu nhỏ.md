@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-15'
+updated: '2026-08-30'
 ---
 
 # Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ
@@ -41,6 +41,7 @@ updated: '2026-08-15'
 - [[2026-08-11_radar_cactus-computeneedle|cactus-compute/needle]] · [link](https://github.com/cactus-compute/needle)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ (chi tiết)]]

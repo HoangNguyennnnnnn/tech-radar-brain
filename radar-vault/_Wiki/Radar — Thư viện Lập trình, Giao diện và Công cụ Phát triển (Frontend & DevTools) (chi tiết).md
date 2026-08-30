@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-02
+updated: '2026-08-30'
 ---
 
 # Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools) — Chi tiết
@@ -50,3 +50,6 @@ updated: 2026-08-02
 - [[2026-08-01_radar_cypress-iocypress|cypress-io/cypress]] · [link](https://github.com/cypress-io/cypress)
 - [[2026-08-01_radar_dotnetaspnetcore|dotnet/aspnetcore]] · [link](https://github.com/dotnet/aspnetcore)
 - [[2026-08-01_radar_cloudflarepingora|cloudflare/pingora]] · [link](https://github.com/cloudflare/pingora)
+
+## Liên quan
+- [[Radar — Thư viện lập trình & Framework cốt lõi]]

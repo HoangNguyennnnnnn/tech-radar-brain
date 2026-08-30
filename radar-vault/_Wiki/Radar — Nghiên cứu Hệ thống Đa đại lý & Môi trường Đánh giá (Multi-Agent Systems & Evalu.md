@@ -3,7 +3,7 @@ aliases:
 - Nghiên cứu Hệ thống Đa đại lý
 - Môi trường Đánh giá (Multi-Agent Systems
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

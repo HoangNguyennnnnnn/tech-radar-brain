@@ -22,7 +22,7 @@ updated: '2026-08-05'
 
 ## Điểm chính
 
-- AirLLM cho phép chạy các mô hình ngôn ngữ lớn như Llama 3.1 405B trên GPU 8GB và DeepSeek-V3 671B trên GPU 12GB mà không cần lượng tử hóa hay cắt tỉa.
+- AirLLM cho phép chạy các mô hình ngôn ngữ lớn như Llama 3.1 405B trên GPU 8GB và [[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent|DeepSeek-V3]] 671B trên GPU 12GB mà không cần lượng tử hóa hay cắt tỉa.
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|DwarfStar]] (ds4) là công cụ chạy suy luận cục bộ siêu nhỏ gọn, tối ưu hóa đặc biệt cho [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|DeepSeek V4]] Flash trên Metal, CUDA và ROCm.
 - Kỹ thuật truyền trực tuyến chuyên gia (expert streaming) trong các mô hình [[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)|MoE]] giúp giảm đáng kể yêu cầu bộ nhớ [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|VRAM]].
 

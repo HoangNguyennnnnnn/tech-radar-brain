@@ -16,7 +16,7 @@ updated: 2026-08-29
 
 ## Tổng hợp đầy đủ
 
-- **Agenta**: Cho phép tự lưu trữ (self-host) để chạy agent cục bộ bằng tài khoản Claude hoặc ChatGPT hiện có mà không cần qua API tính phí theo lượt. Hỗ trợ các tiêu chuẩn agent mở như AGENTS.md, MCP server.
+- **[[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình|Agenta]]**: Cho phép tự lưu trữ (self-host) để chạy agent cục bộ bằng tài khoản Claude hoặc ChatGPT hiện có mà không cần qua API tính phí theo lượt. Hỗ trợ các tiêu chuẩn agent mở như AGENTS.md, MCP server.
 - **Agentgateway**: Proxy mã nguồn mở cung cấp bảo mật, giám sát và quản trị cho giao tiếp agent-to-LLM, agent-to-tool và agent-to-agent. Hỗ trợ định tuyến suy luận thông minh dựa trên hiệu suất GPU và KV cache.
 - **[[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiveKit Agents]]**: Hỗ trợ tích hợp STT, LLM, TTS, WebRTC và phát hiện lượt nói bằng mô hình transformer để giảm thiểu gián đoạn khi giao tiếp bằng giọng nói.
 - **HVE Core (Microsoft)**: Khung phát triển SDLC dựa trên agent, cung cấp các khối xây dựng có cấu trúc bao gồm agent chuyên biệt, prompt lặp lại, hướng dẫn viết code và kỹ năng được xác thực cho GitHub Copilot.

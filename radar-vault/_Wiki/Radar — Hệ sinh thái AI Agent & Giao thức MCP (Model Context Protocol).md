@@ -24,7 +24,7 @@ updated: '2026-08-29'
 ## Điểm chính
 
 - Agenta cung cấp không gian làm việc mã nguồn mở để xây dựng, chạy và tự động hóa các agent bằng cách trò chuyện và kết nối ứng dụng.
-- Agentgateway đóng vai trò là proxy kết nối thế hệ mới cho AI Agent, hỗ trợ các giao thức MCP và A2A (Agent-to-Agent).
+- Agentgateway đóng vai trò là [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] kết nối thế hệ mới cho AI Agent, hỗ trợ các giao thức MCP và A2A (Agent-to-Agent).
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiveKit Agents]] là framework xây dựng các agent giọng nói đa phương thức thời gian thực, hỗ trợ WebRTC và tích hợp sẵn MCP.
 - Microsoft giới thiệu HVE Core, một thư viện prompt và quy trình AI được chuẩn hóa cho GitHub Copilot.
 - OpenWorker (phát triển từ [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)|aisuite]] của Andrew Ng) và Deep Agents Code cung cấp các trợ lý AI chạy trực tiếp trên máy tính để thực hiện tác vụ văn phòng và lập trình.

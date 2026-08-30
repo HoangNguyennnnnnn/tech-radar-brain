@@ -2869,3 +2869,30 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-29] link | 21 link / 17 trang
 → cascade T0/T1 · 349 gray
+
+## [2026-08-30] radar | 7 note
+→ mode=llm · 1 cập nhật · 7 archived
+
+## [2026-08-30] evolve | Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent, Radar — Hệ điều hành và Môi trường quản lý AI Agent, Radar — Hệ sinh thái AI Agent & Công cụ lập trình
+
+## [2026-08-30] evolve | Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent
+→ nối Radar — Công cụ & Kỹ năng tối ưu cho AI Coding Assistants, Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ
+
+## [2026-08-30] evolve | Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ lập trình, Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI, Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)
+
+## [2026-08-30] evolve | Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ
+→ nối Radar — Công cụ Lập trình & Phát triển Phần mềm bằng Rust (chi tiết), Radar — Hạ tầng dữ liệu & AI Inference, Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao
+
+## [2026-08-30] evolve | Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI
+→ nối Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure), Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ, Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ
+
+## [2026-08-30] evolve | Radar — Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực
+→ nối Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông, Radar — Công nghệ Độc đáo và Giáo dục, Radar — Ứng dụng AI thực tế & Công cụ sáng tạo (chi tiết)
+
+## [2026-08-30] evolve | Radar — Thư viện lập trình & Framework cốt lõi
+→ nối Radar — Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình (chi tiết), Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools) (chi tiết), Radar — Công cụ tiện ích và Thư viện hỗ trợ phát triển phần mềm (chi tiết)
+
+## [2026-08-30] link | 22 link / 20 trang
+→ cascade T0/T1 · 335 gray

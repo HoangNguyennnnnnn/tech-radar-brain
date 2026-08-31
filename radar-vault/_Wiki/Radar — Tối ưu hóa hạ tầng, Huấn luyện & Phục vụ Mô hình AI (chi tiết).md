@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-30
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-08-31'
 ---
 
 # Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI — Chi tiết
@@ -34,3 +38,6 @@ source_count: 9
 - [[2026-08-29_radar_lance-formatlance|lance-format/lance]] · [link](https://github.com/lance-format/lance)
 - [[2026-08-29_radar_fla-orgflash-linear-attention|fla-org/flash-linear-attention]] · [link](https://github.com/fla-org/flash-linear-attention)
 - [[2026-08-28_radar_pytorchpytorch|pytorch/pytorch]] · [link](https://github.com/pytorch/pytorch)
+
+## Liên quan
+- [[Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu]]

@@ -2896,3 +2896,33 @@ orphan=13 broken=0 stale=0
 
 ## [2026-08-30] link | 22 link / 20 trang
 → cascade T0/T1 · 335 gray
+
+## [2026-08-31] radar | 8 note
+→ mode=llm · 0 cập nhật · 1 archived
+
+## [2026-08-31] evolve | Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent
+→ nối Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent, Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent
+
+## [2026-08-31] evolve | Radar — Khung phát triển & Hệ điều hành cho AI Agent
+→ nối Radar — Hệ điều hành và Khung quản lý AI Agent, Radar — Hệ điều hành và Khung điều phối AI Agent, Radar — Hệ điều hành và Khung điều phối AI Agent (chi tiết)
+
+## [2026-08-31] evolve | Radar — Công cụ lập trình & Quản lý dự án thế hệ mới
+→ nối Radar — Công cụ phát triển & Quản lý hệ thống, Radar — -Công cụ phát triển & Framework Rust-, Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại
+
+## [2026-08-31] evolve | Radar — Cơ sở dữ liệu & Hạ tầng tìm kiếm cho AI
+→ nối Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ, Radar — Hạ tầng dữ liệu & AI Inference, Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance (chi tiết)
+
+## [2026-08-31] evolve | Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu
+→ nối Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ, Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ, Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI (chi tiết)
+
+## [2026-08-31] evolve | Radar — Ứng dụng AI & Tự động hóa đa phương tiện
+→ nối Radar — Ứng dụng AI tạo tác & Đa phương tiện (chi tiết), Radar — Ứng dụng AI tạo tác & Đa phương tiện, Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa
+
+## [2026-08-31] evolve | Radar — Giám sát địa lý, Không gian & Mô phỏng thời gian thực
+→ nối Radar — Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực, Radar — Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực (chi tiết), Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông
+
+## [2026-08-31] evolve | Radar — Tài nguyên học tập, Bảo mật & Công cụ hệ thống
+→ nối Radar — Bảo mật & Tài nguyên cộng đồng, Radar — Bảo mật, OSINT & Công cụ Hacking (chi tiết), Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động (chi tiết)
+
+## [2026-08-31] link | 17 link / 17 trang
+→ cascade T0/T1 · 351 gray

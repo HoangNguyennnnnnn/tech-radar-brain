@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-07
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-31'
 ---
 
 # Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance — Chi tiết
@@ -20,3 +24,6 @@ source_count: 3
 - [[2026-08-06_radar_pola-rspolars|pola-rs/polars]] · [link](https://github.com/pola-rs/polars)
 - [[2026-08-06_radar_risingwavelabsrisingwave|risingwavelabs/risingwave]] · [link](https://github.com/risingwavelabs/risingwave)
 - [[2026-08-06_radar_FalkorDBFalkorDB|FalkorDB/FalkorDB]] · [link](https://github.com/FalkorDB/FalkorDB)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu & Hạ tầng tìm kiếm cho AI]]

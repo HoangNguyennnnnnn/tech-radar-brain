@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-30
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-08-31'
 ---
 
 # Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực — Chi tiết
@@ -31,3 +35,6 @@ source_count: 8
 - [[2026-08-28_radar_tonhowtfomniget|tonhowtf/omniget]] · [link](https://github.com/tonhowtf/omniget)
 - [[2026-08-28_radar_home-assistantcore|home-assistant/core]] · [link](https://github.com/home-assistant/core)
 - [[2026-08-28_radar_RVC-BossGPT-SoVITS|RVC-Boss/GPT-SoVITS]] · [link](https://github.com/RVC-Boss/GPT-SoVITS)
+
+## Liên quan
+- [[Radar — Giám sát địa lý, Không gian & Mô phỏng thời gian thực]]

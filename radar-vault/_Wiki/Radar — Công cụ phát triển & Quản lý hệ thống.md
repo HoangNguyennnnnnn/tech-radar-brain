@@ -14,7 +14,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-08-22'
+updated: '2026-08-31'
 ---
 
 # Công cụ phát triển & Quản lý hệ thống
@@ -25,7 +25,7 @@ updated: '2026-08-22'
 
 - **Rust chiếm ưu thế**: Hàng loạt công cụ hệ thống (Rūsternetes, OpenLogi, ast-grep, Nushell) được viết lại bằng Rust để tăng độ an toàn và tốc độ.
 - **Quản lý tài nguyên**: Các dự án như Nx (monorepo), Prisma (ORM), và Immich (quản lý ảnh) tập trung vào việc tối ưu hóa quy trình làm việc cho nhà phát triển.
-- **Công cụ chuyên biệt**: Các dự án như GeoLibre (GIS), OpenReel (video editor), và Seerr (media manager) cho thấy xu hướng đưa các ứng dụng phức tạp lên trình duyệt (browser-based) nhờ WebGPU.
+- **Công cụ chuyên biệt**: Các dự án như GeoLibre (GIS), OpenReel (video editor), và Seerr (media manager) cho thấy xu hướng đưa các ứng dụng phức tạp lên trình duyệt (browser-based) nhờ [[Radar — Công cụ lập trình & Quản lý dự án thế hệ mới|WebGPU]].
 
 ## Chi tiết
 
@@ -49,6 +49,7 @@ updated: '2026-08-22'
 - [[2026-07-28_radar_puppeteerpuppeteer|puppeteer/puppeteer]] · [link](https://github.com/puppeteer/puppeteer)
 
 ## Liên quan
+- [[Radar — Công cụ lập trình & Quản lý dự án thế hệ mới]]
 - [[Radar — Công cụ Hệ thống và Tiện ích Mã nguồn mở]]
 - [[Radar — Công cụ phát triển phần mềm và Nền tảng Web nguồn mở]]
 - [[Radar — Phần mềm Mã nguồn mở và Tiện ích hệ thống]]

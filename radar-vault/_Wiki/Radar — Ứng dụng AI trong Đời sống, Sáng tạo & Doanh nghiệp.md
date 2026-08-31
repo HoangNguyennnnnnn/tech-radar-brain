@@ -2,7 +2,7 @@
 aliases:
 - Ứng dụng AI trong Đời sống
 source_count: 8
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

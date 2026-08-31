@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-29'
+updated: '2026-08-31'
 ---
 
 # Ứng dụng AI tạo tác & Đa phương tiện
@@ -42,6 +42,7 @@ updated: '2026-08-29'
 - [[2026-08-28_radar_RVC-BossGPT-SoVITS|RVC-Boss/GPT-SoVITS]] · [link](https://github.com/RVC-Boss/GPT-SoVITS)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI & Tự động hóa đa phương tiện]]
 - [[Radar — Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá)]]
 - [[Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp]]
 - [[Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện (chi tiết)]]

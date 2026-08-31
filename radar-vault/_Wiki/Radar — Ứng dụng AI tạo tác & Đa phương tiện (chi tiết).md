@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-29
+updated: '2026-08-31'
 ---
 
 # Ứng dụng AI tạo tác & Đa phương tiện — Chi tiết
@@ -34,3 +34,6 @@ updated: 2026-08-29
 - [[2026-08-28_radar_htdtgodogen|htdt/godogen]] · [link](https://github.com/htdt/godogen)
 - [[2026-08-28_radar_likec4likec4|likec4/likec4]] · [link](https://github.com/likec4/likec4)
 - [[2026-08-28_radar_RVC-BossGPT-SoVITS|RVC-Boss/GPT-SoVITS]] · [link](https://github.com/RVC-Boss/GPT-SoVITS)
+
+## Liên quan
+- [[Radar — Ứng dụng AI & Tự động hóa đa phương tiện]]

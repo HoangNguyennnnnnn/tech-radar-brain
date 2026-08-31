@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-16
+updated: '2026-08-31'
 ---
 
 # Hệ điều hành và Khung điều phối AI Agent — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-08-16
 - [[2026-08-13_radar_paradigmxyzcentaur|paradigmxyz/centaur]] · [link](https://github.com/paradigmxyz/centaur)
 - [[2026-08-13_radar_omnigent-aiomnigent|omnigent-ai/omnigent]] · [link](https://github.com/omnigent-ai/omnigent)
 - [[2026-08-13_radar_holaboss-aiholaOS|holaboss-ai/holaOS]] · [link](https://github.com/holaboss-ai/holaOS)
+
+## Liên quan
+- [[Radar — Khung phát triển & Hệ điều hành cho AI Agent]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-30'
+updated: '2026-08-31'
 ---
 
 # Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực
@@ -25,7 +25,7 @@ updated: '2026-08-30'
 
 - Các ứng dụng giám sát không gian, địa chính trị và đa phương tiện thời gian thực tích hợp AI đang phát triển mạnh mẽ trên các thiết bị cá nhân và phần cứng giá rẻ (Raspberry Pi).
 - [[Radar — Ứng dụng AI tạo tác & Đa phương tiện|God's Eye View]] và World Monitor tổng hợp các nguồn dữ liệu mở (OSINT) như định vị máy bay, tàu biển, động đất, camera công cộng lên bản đồ 3D trực quan.
-- FlightScnr Pi biến Raspberry Pi và màn hình tròn 4 inch thành một radar theo dõi hàng hải và hàng không thời gian thực tại thực địa.
+- [[Radar — Giám sát địa lý, Không gian & Mô phỏng thời gian thực|FlightScnr Pi]] biến Raspberry Pi và màn hình tròn 4 inch thành một radar theo dõi hàng hải và hàng không thời gian thực tại thực địa.
 - GPT-SoVITS hỗ trợ chuyển đổi văn bản thành giọng nói (TTS) và giả lập giọng nói (voice cloning) chất lượng cao chỉ với 1 phút dữ liệu huấn luyện.
 - wacrm cung cấp giải pháp CRM tự lưu trữ (self-host) cho WhatsApp tích hợp trợ lý soạn thảo tin nhắn bằng AI.
 
@@ -44,6 +44,7 @@ updated: '2026-08-30'
 - [[2026-08-28_radar_RVC-BossGPT-SoVITS|RVC-Boss/GPT-SoVITS]] · [link](https://github.com/RVC-Boss/GPT-SoVITS)
 
 ## Liên quan
+- [[Radar — Giám sát địa lý, Không gian & Mô phỏng thời gian thực]]
 - [[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo (chi tiết)]]
 - [[Radar — Công nghệ Độc đáo và Giáo dục]]
 - [[Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông]]

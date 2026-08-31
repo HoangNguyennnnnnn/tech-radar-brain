@@ -28,7 +28,7 @@ updated: '2026-08-30'
 - Các cập nhật quan trọng từ các thư viện nền tảng, trình biên dịch và framework phát triển phần mềm phổ biến.
 - TypePHP (từ Swoole) là trình biên dịch AOT (Ahead-Of-Time) cho phép biên dịch mã nguồn PHP trực tiếp thành mã máy native (thông qua C++).
 - GS Quant là bộ công cụ Python dành cho tài chính định lượng được phát triển và duy trì bởi các chuyên gia (quants) tại Goldman Sachs.
-- Ghidra (NSA) tiếp tục là framework mã nguồn mở hàng đầu phục vụ phân tích mã độc và đảo ngược kỹ nghệ phần mềm (SRE).
+- Ghidra (NSA) tiếp tục là framework mã nguồn mở hàng đầu phục vụ phân tích [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] và đảo ngược kỹ nghệ phần mềm (SRE).
 - LikeC4 cung cấp ngôn ngữ mô hình hóa [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|kiến trúc phần mềm]] dưới dạng mã nguồn (Architecture-as-code) để tự động tạo sơ đồ trực quan.
 
 ## Chi tiết

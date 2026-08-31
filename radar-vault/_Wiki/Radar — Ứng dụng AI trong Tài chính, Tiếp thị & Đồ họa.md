@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-25'
+updated: '2026-08-31'
 ---
 
 # Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa
@@ -37,6 +37,7 @@ updated: '2026-08-25'
 - [[2026-08-09_radar_DayuanJiangnext-ai-draw-io|DayuanJiang/next-ai-draw-io]] · [link](https://github.com/DayuanJiang/next-ai-draw-io)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI & Tự động hóa đa phương tiện]]
 - [[Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện]]
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]

@@ -23,7 +23,7 @@ updated: '2026-08-28'
 - **Nghiên cứu chuyên sâu và Tích hợp công cụ**:
   - **Open Deep Research** (LangChain) là tác nhân nghiên cứu chuyên sâu mã nguồn mở, hoạt động dựa trên LangGraph. Dự án liên tục cập nhật hiệu năng, tích hợp GPT-5 và đạt thứ hạng cao trên các bảng xếp hạng đánh giá năng lực nghiên cứu.
   - **Composio** giải quyết bài toán kết nối ngoại vi cho AI Agent bằng cách cung cấp hơn 1000 tích hợp ứng dụng có sẵn, quản lý xác thực (authentication) và môi trường workbench an toàn để agent thực thi hành động.
-  - **OpenSRE** hướng tới giải quyết bài toán khắc phục sự cố sản xuất (production incidents) - vốn phức tạp và khó mô phỏng hơn viết code cục bộ. Dự án cung cấp môi trường học máy tăng cường (reinforcement learning) để huấn luyện AI Agent phân tích log, metric, trace và runbook trực tiếp trên hạ tầng của doanh nghiệp.
+  - **OpenSRE** hướng tới giải quyết bài toán khắc phục sự cố sản xuất (production incidents) - vốn phức tạp và khó mô phỏng hơn viết code cục bộ. Dự án cung cấp môi trường học máy tăng cường ([[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)|reinforcement learning]]) để huấn luyện AI Agent phân tích log, metric, trace và runbook trực tiếp trên hạ tầng của doanh nghiệp.
   - **Awesome LLM Apps** tổng hợp hơn 100 ứng dụng RAG và AI Agent mã nguồn mở (giấy phép Apache-2.0) chạy được với nhiều mô hình lớn khác nhau.
 
 ---

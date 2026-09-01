@@ -16,7 +16,7 @@ updated: 2026-08-13
 
 ## Tổng hợp đầy đủ
 
-- **Transformers (Bài 29)**: Thư viện cốt lõi của Hugging Face giúp thống nhất cách định nghĩa mô hình học máy trên toàn bộ hệ sinh thái. Nhờ sự chuẩn hóa này, một mô hình khi được hỗ trợ bởi Transformers sẽ tự động tương thích với phần lớn các thư viện huấn luyện (như Axolotl, Unsloth, PyTorch-Lightning) và các công cụ suy luận (vLLM, llama.cpp). Thư viện yêu cầu Python 3.10+ và [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)|PyTorch]] 2.5+.
+- **Transformers (Bài 29)**: Thư viện cốt lõi của Hugging Face giúp thống nhất cách định nghĩa mô hình học máy trên toàn bộ hệ sinh thái. Nhờ sự chuẩn hóa này, một mô hình khi được hỗ trợ bởi Transformers sẽ tự động tương thích với phần lớn các thư viện huấn luyện (như Axolotl, [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI|Unsloth]], PyTorch-Lightning) và các công cụ suy luận (vLLM, llama.cpp). Thư viện yêu cầu Python 3.10+ và [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)|PyTorch]] 2.5+.
 
 ## Nguồn (1)
 - [[2026-08-11_radar_huggingfacetransformers|huggingface/transformers]] · [link](https://github.com/huggingface/transformers)

@@ -13,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-31'
+updated: '2026-09-01'
 ---
 
 # Công cụ lập trình & Quản lý dự án thế hệ mới
@@ -22,7 +22,7 @@ updated: '2026-08-31'
 
 ## Điểm chính
 
-- Vite+ (Voidzero) ra mắt như một bộ công cụ hợp nhất (unified toolchain) cho phát triển web, tích hợp Vite, Rolldown, Oxlint và quản lý runtime.
+- [[Radar — Công cụ Lập trình, Quản lý Dự án và Phát triển Web Hiệu năng cao|Vite+]] (Voidzero) ra mắt như một bộ công cụ hợp nhất (unified toolchain) cho phát triển web, tích hợp Vite, Rolldown, Oxlint và quản lý runtime.
 - Astral tiếp tục nâng cấp `uv`, trình quản lý dự án và gói Python viết bằng Rust với tốc độ nhanh hơn pip từ 10 đến 100 lần.
 - dbt Core v2.0 (beta) được viết lại hoàn toàn bằng Rust, mang lại hiệu năng biên dịch và thực thi vượt trội cho các kỹ sư dữ liệu.
 - TypePHP giới thiệu trình biên dịch Ahead-Of-Time (AOT) chuyển đổi mã nguồn PHP thành mã máy gốc thông qua C++.
@@ -45,6 +45,7 @@ updated: '2026-08-31'
 - [[2026-08-29_radar_dbt-labsdbt-core|dbt-labs/dbt-core]] · [link](https://github.com/dbt-labs/dbt-core)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình, Quản lý Dự án và Phát triển Web Hiệu năng cao]]
 - [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]]
 - [[Radar — -Công cụ phát triển & Framework Rust-]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

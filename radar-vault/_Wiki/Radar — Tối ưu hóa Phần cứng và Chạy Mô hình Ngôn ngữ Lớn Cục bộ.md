@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-31'
+updated: '2026-09-01'
 ---
 
 # Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ
@@ -38,6 +38,7 @@ updated: '2026-08-31'
 - [[2026-08-03_radar_unslothaiunsloth|unslothai/unsloth]] · [link](https://github.com/unslothai/unsloth)
 
 ## Liên quan
+- [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI]]
 - [[Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu]]
 - [[Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI]]
 - [[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)]]

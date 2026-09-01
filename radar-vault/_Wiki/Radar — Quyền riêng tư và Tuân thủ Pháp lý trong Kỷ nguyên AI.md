@@ -2,7 +2,7 @@
 aliases:
 - Tuân thủ Pháp lý trong Kỷ nguyên AI
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

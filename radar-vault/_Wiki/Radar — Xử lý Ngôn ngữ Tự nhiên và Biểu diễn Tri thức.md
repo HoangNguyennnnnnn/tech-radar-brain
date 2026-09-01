@@ -3,7 +3,7 @@ aliases:
 - Xử lý Ngôn ngữ Tự nhiên
 - Biểu diễn Tri thức
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

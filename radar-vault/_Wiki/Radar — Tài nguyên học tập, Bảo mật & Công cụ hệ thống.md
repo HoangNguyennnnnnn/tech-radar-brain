@@ -26,7 +26,7 @@ updated: '2026-08-31'
 - Roadmap.sh cập nhật các lộ trình học tập tương tác mới cho lập trình viên, bao gồm cả các chủ đề mới như Claude Code và Vibe Coding.
 - NSA tiếp tục duy trì Ghidra, khung phân tích mã nguồn và dịch ngược (SRE) mạnh mẽ hỗ trợ nhiều nền tảng và kiến trúc vi xử lý.
 - User Scanner cung cấp bộ công cụ OSINT mạnh mẽ quét hơn 455 vector để truy vết dấu vết số từ email hoặc tên người dùng.
-- Windhawk hỗ trợ tùy biến và can thiệp (hooking) vào các chương trình Windows thông qua cơ chế tiêm mã toàn cục (global injection).
+- [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở|Windhawk]] hỗ trợ tùy biến và can thiệp (hooking) vào các chương trình Windows thông qua cơ chế tiêm mã toàn cục (global injection).
 - Tailcat (Tailscale) cho phép thiết lập các đường truyền mã hóa WireGuard trực tiếp giữa hai máy mà không cần qua control plane của Tailscale.
 
 ## Chi tiết

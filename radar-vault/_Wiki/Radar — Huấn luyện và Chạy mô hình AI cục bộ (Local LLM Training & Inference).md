@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-04'
+updated: '2026-09-01'
 ---
 
 # Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)
@@ -23,7 +23,7 @@ updated: '2026-08-04'
 
 ## Điểm chính
 
-- Unsloth giới thiệu Unsloth Studio (Beta), giao diện cục bộ hỗ trợ huấn luyện và chạy các mô hình AI lớn trên Windows, Linux và macOS.
+- [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI|Unsloth]] giới thiệu Unsloth Studio (Beta), giao diện cục bộ hỗ trợ huấn luyện và chạy các mô hình AI lớn trên Windows, Linux và macOS.
 - Hỗ trợ các mô hình hàng đầu hiện nay bao gồm Kimi K3, Gemma 4, Qwen3.6, DeepSeek-V4 và GLM.
 - Cung cấp khả năng tìm kiếm, tải và chạy trực tiếp các định dạng mô hình GGUF, LoRA adapters và safetensors.
 - Tích hợp các tính năng nâng cao như gọi công cụ tự sửa lỗi (self-healing [[Radar — Mô hình AI siêu nhỏ cho thiết bị Edge|tool calling]]), thực thi mã trong môi trường sandbox và xuất mô hình.
@@ -36,6 +36,7 @@ updated: '2026-08-04'
 - [[2026-08-03_radar_unslothaiunsloth|unslothai/unsloth]] · [link](https://github.com/unslothai/unsloth)
 
 ## Liên quan
+- [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI]]
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết)]]

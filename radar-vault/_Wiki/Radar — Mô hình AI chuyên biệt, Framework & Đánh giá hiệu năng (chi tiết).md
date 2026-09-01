@@ -20,7 +20,7 @@ updated: '2026-08-14'
 - **WeatherNext 2 (WN2)**: Mô hình dự báo khí quyển toàn cầu của Google DeepMind, cung cấp dữ liệu qua Google Cloud, WeatherLab và OpenMeteo. WN2 kế thừa và nâng cấp từ các mô hình GraphCast và GenCast trước đó.
 - **Harvey LAB**: Bộ benchmark nguồn mở gồm tập dữ liệu tác vụ pháp lý thực tế (như rà soát phòng dữ liệu M&A) và hệ thống chấm điểm tự động bằng trọng tài LLM (LLM judge).
 - **DSPy**: Khung phát triển giúp tối ưu hóa lời nhắc và trọng số mô hình một cách tự động thông qua mã Python có tính cấu trúc, thay thế cho việc thử sai lời nhắc thủ công.
-- **Transformers**: Đóng vai trò cầu nối tương thích giữa các khung huấn luyện (Axolotl, Unsloth...) và các công cụ suy luận (vLLM, llama.cpp...).
+- **Transformers**: Đóng vai trò cầu nối tương thích giữa các khung huấn luyện (Axolotl, [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI|Unsloth]]...) và các công cụ suy luận (vLLM, llama.cpp...).
 
 ---
 

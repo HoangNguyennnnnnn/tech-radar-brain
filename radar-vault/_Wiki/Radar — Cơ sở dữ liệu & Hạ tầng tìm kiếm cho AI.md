@@ -23,7 +23,7 @@ updated: '2026-08-31'
 
 ## Điểm chính
 
-- Chroma Cloud ra mắt dịch vụ lưu trữ vector serverless, hỗ trợ tìm kiếm hybrid và full-text với tốc độ cao và chi phí tối ưu.
+- [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI|Chroma]] Cloud ra mắt dịch vụ lưu trữ vector serverless, hỗ trợ tìm kiếm hybrid và full-text với tốc độ cao và chi phí tối ưu.
 - Qdrant cung cấp cơ sở dữ liệu vector hiệu năng cao viết bằng Rust, tích hợp sẵn các kỹ năng chuyên biệt cho AI agent.
 - Lance giới thiệu định dạng hồ dữ liệu (Lakehouse) mở tối ưu cho AI đa phương thức, cho phép truy cập ngẫu nhiên nhanh hơn Parquet 100 lần.
 - Neon tiếp tục phát triển nền tảng Postgres serverless với kiến trúc tách biệt lưu trữ và tính toán, hỗ trợ tự động co giãn và phân nhánh mã nguồn.

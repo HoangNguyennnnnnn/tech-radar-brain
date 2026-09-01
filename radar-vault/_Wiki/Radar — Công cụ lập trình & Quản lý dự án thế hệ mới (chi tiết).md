@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-31
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-09-01'
 ---
 
 # Công cụ lập trình & Quản lý dự án thế hệ mới — Chi tiết
@@ -29,3 +33,6 @@ source_count: 10
 - [[2026-08-29_radar_helix-editorhelix|helix-editor/helix]] · [link](https://github.com/helix-editor/helix)
 - [[2026-08-29_radar_ekzhangbore|ekzhang/bore]] · [link](https://github.com/ekzhang/bore)
 - [[2026-08-29_radar_dbt-labsdbt-core|dbt-labs/dbt-core]] · [link](https://github.com/dbt-labs/dbt-core)
+
+## Liên quan
+- [[Radar — Công cụ Lập trình, Quản lý Dự án và Phát triển Web Hiệu năng cao]]

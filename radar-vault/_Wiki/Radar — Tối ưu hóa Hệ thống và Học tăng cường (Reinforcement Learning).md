@@ -10,7 +10,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-19'
+updated: '2026-09-01'
 ---
 
 # Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)
@@ -21,7 +21,7 @@ updated: '2026-07-19'
 
 - DigenRL là khung [[Học tăng cường]] phân rã (disaggregated RL) giúp tăng tốc độ huấn luyện cho các mô hình ngôn ngữ lớn tạo hình ảnh dựa trên khuếch tán.
 - Khung Agentic-LTPO ứng dụng AI tác nhân để tối ưu hóa cấu hình lớp vật lý trong mạng viễn thông (Cell-free MIMO), cải thiện hiệu suất dài hạn thêm 57,2%.
-- Giới thiệu Causal Reinforcement Learning (Học tăng cường nhân quả) - sự giao thoa giữa suy luận nhân quả và học tăng cường.
+- Giới thiệu Causal [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)|Reinforcement Learning]] (Học tăng cường nhân quả) - sự giao thoa giữa suy luận nhân quả và học tăng cường.
 - Thuật toán ASALT giải quyết bài toán chuyển giao chính sách trong học tăng cường đa tác nhân (MARL) khi không khớp số chiều không gian trạng thái.
 - Ứng dụng thuật toán Bayesian Contextual Bandits (BCB) giúp tối ưu hóa hệ thống phân loại hàng hóa thời gian thực tại kho thương mại điện tử, tăng 2,03% hiệu quả thu hoạch phần thưởng.
 - Tổng quan về Khám phá và Suy luận Nhân quả Liên bang (Federated Causal Discovery and Inference) bảo vệ quyền riêng tư dữ liệu.
@@ -41,6 +41,7 @@ updated: '2026-07-19'
 - [[2026-06-24_radar_EMAgnet_Parameter-Space_EMA_Re|EMAgnet: Parameter-Space EMA Regularization for Policy Gradient Self-Play in Large Games]] · [link](https://arxiv.org/abs/2606.23995) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)]]
 - [[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM]]
 - [[Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI]]
 - [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-28'
+updated: '2026-09-01'
 ---
 
 # Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu
@@ -49,6 +49,7 @@ updated: '2026-08-28'
 - [[2026-08-24_radar_biomejsbiome|biomejs/biome]] · [link](https://github.com/biomejs/biome)
 
 ## Liên quan
+- [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI]]
 - [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích]]
 - [[Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM]]
 - [[Radar — Công cụ Thu thập Dữ liệu Web và Tìm kiếm tối ưu cho LLM-AI Agent]]

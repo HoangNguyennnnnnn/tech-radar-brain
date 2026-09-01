@@ -24,7 +24,7 @@ updated: '2026-08-14'
 ## Điểm chính
 
 - Chuyển dịch từ RAG truyền thống sang hệ thống tri thức dạng Wiki tự động tích lũy và liên kết thông tin theo thời gian.
-- Ứng dụng mô hình "LLM Wiki" của Andrej Karpathy để tự động trích xuất thực thể, tóm tắt và tạo liên kết chéo.
+- Ứng dụng mô hình "[[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI|LLM Wiki]]" của Andrej Karpathy để tự động trích xuất thực thể, tóm tắt và tạo liên kết chéo.
 - Các giải pháp lưu trữ tri thức cục bộ, bảo mật cao, hỗ trợ phân quyền truy cập cho doanh nghiệp.
 - Công nghệ bộ nhớ học hỏi theo thời gian (Hindsight) đạt hiệu suất vượt trội trên các bài kiểm tra bộ nhớ dài hạn.
 

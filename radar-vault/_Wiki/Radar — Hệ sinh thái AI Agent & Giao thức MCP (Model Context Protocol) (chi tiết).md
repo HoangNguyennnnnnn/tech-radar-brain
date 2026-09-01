@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-29
+updated: '2026-09-01'
 ---
 
 # Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol) — Chi tiết
@@ -35,3 +35,6 @@ updated: 2026-08-29
 - [[2026-08-28_radar_open-webuiopen-webui|open-webui/open-webui]] · [link](https://github.com/open-webui/open-webui)
 - [[2026-08-28_radar_directusdirectus|directus/directus]] · [link](https://github.com/directus/directus)
 - [[2026-08-28_radar_langchain-aideepagents|langchain-ai/deepagents]] · [link](https://github.com/langchain-ai/deepagents)
+
+## Liên quan
+- [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent]]

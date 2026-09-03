@@ -29,7 +29,7 @@ updated: '2026-09-01'
 - Xu hướng phát triển "Kỹ năng" (Skills) chuyên biệt cho Claude Code và các coding agent khác đang nở rộ nhằm giải quyết các bài toán thực tế.
 - Destructive Command Guard (dcg) giúp chặn các lệnh phá hoại (như xóa file, git nguy hiểm) từ AI agent trước khi thực thi.
 - Plannotator cung cấp giao diện trình duyệt cục bộ để người dùng trực quan hóa, đánh dấu và phản hồi các kế hoạch/diff code của agent.
-- Các kỹ năng chuyên sâu xuất hiện: Webnovel Writer (hỗ trợ viết tiểu thuyết dài tập không bị "ảo giác"), Nuwa Skill (chuyển đổi tư duy của người nổi tiếng thành mô hình trí tuệ), và claude-watch (giúp Claude "xem" video qua phân tích khung cảnh và transcript).
+- Các kỹ năng chuyên sâu xuất hiện: Webnovel Writer (hỗ trợ viết tiểu thuyết dài tập không bị "ảo giác"), Nuwa Skill (chuyển đổi tư duy của người nổi tiếng thành mô hình trí tuệ), và [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện|claude-watch]] (giúp Claude "xem" video qua phân tích khung cảnh và transcript).
 
 ## Chi tiết
 

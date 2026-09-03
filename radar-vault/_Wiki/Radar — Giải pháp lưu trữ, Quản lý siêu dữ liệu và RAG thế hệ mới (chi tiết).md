@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-07-27
+updated: '2026-09-03'
 ---
 
 # Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-07-27
 - [[2026-07-27_radar_apacheiceberg-rust|apache/iceberg-rust]] · [link](https://github.com/apache/iceberg-rust)
 - [[2026-07-27_radar_VectifyAIPageIndex|VectifyAI/PageIndex]] · [link](https://github.com/VectifyAI/PageIndex)
 - [[2026-07-27_radar_RyanCodraiturbovec|RyanCodrai/turbovec]] · [link](https://github.com/RyanCodrai/turbovec)
+
+## Liên quan
+- [[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị]]

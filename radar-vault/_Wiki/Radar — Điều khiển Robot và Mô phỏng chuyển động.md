@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-01'
+updated: '2026-09-03'
 ---
 
 # Điều khiển Robot và Mô phỏng chuyển động
@@ -34,6 +34,7 @@ updated: '2026-09-01'
 - [[2026-08-11_radar_NVlabsGR00T-WholeBodyControl|NVlabs/GR00T-WholeBodyControl]] · [link](https://github.com/NVlabs/GR00T-WholeBodyControl)
 
 ## Liên quan
+- [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]]
 - [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]
 - [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models) (chi tiết)]]

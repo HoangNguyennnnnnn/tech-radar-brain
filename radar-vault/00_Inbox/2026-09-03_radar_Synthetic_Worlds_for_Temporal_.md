@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-09-03
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2609.00184
+published: "Wed, 02 Sep 2026 00:00:00 -0400"
+---
+
+# Synthetic Worlds for Temporal Evaluation and Knowledge Updating in LLMs
+
+> Nguồn: https://arxiv.org/abs/2609.00184 · 📅 Wed, 02 Sep 2026 00:00:00 -0400
+
+arXiv:2609.00184v1 Announce Type: new 
+Abstract: Large language models (LLMs) rely on static pretraining corpora, causing their knowledge to become outdated over time. Existing approaches for evaluating knowledge edits either suffer from rapid contamination or rely on counterfactual edits that conflict with rigid existing knowledge. In this work, we propose a synthetic, simulation-driven framework for studying knowledge insertion in LLMs. We introduce {\sc ParallelEvents}, a benchmark of fictional yet realistic future worlds that generates coherent event trajectories for controlled evaluation, avoiding contamination while preserving consistency. Building on this dataset, we develop {\sc Synapse}, a training framework that uses model-generated data to update model parameters via mid-training and instruction tuning. This synthetic pipeline enables scalable knowledge integration without costly human-curated data. Empirically, {\sc Synapse} outperforms existing methods by 14.23\%, demonstrating that simulation-based synthetic training leads to robust and coherent knowledge insertions.

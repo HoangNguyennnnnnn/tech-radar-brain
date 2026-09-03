@@ -30,7 +30,7 @@ updated: '2026-08-16'
 - axum là thư viện định tuyến HTTP và xử lý yêu cầu bằng Rust tập trung vào tính công thái học và mô-đun.
 - FastAPI tiếp tục khẳng định vị thế là khung phát triển API hiệu năng cao dựa trên gợi ý kiểu (type hints) của Python.
 - Effect phát hành phiên bản V4 Beta hỗ trợ xây dựng các ứng dụng TypeScript mạnh mẽ và an toàn về kiểu dữ liệu.
-- Ant Design giới thiệu Ant Design X, mở rộng thư viện UI React chuẩn doanh nghiệp.
+- Ant Design giới thiệu Ant Design X, mở rộng thư viện UI [[Radar — Framework & Công cụ phát triển phần mềm|React]] chuẩn doanh nghiệp.
 - [[Radar — Công cụ Lập trình, Quản lý Dự án và Phát triển Web Hiệu năng cao|tuicr]] cung cấp giao diện dòng lệnh (TUI) để đánh giá mã nguồn (code review) với các phím tắt kiểu Vim.
 - Linkwarden là trình quản lý dấu trang cộng tác tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) giúp lưu trữ bản sao trang web dưới dạng PDF và ảnh chụp màn hình.
 - Freenet Core hướng tới mạng ngang hàng (P2P) phi tập trung hoàn toàn, cho phép người dùng kiểm soát độc lập dữ liệu số.

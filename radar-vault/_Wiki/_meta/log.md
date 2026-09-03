@@ -2953,3 +2953,33 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-01] link | 29 link / 28 trang
 → cascade T0/T1 · 361 gray
+
+## [2026-09-03] radar | 8 note
+→ mode=llm · 0 cập nhật · 4 archived
+
+## [2026-09-03] evolve | Radar — Hệ sinh thái AI Agent, giao thức MCP và công cụ hỗ trợ lập trình
+→ nối Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent (chi tiết), Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol) (chi tiết), Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol)
+
+## [2026-09-03] evolve | Radar — Bảo mật và môi trường thực thi an toàn cho AI Agent
+→ nối Radar — Môi trường thực thi & Tích hợp AI Agent an toàn (chi tiết), Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents), Radar — Môi trường thực thi & Tích hợp AI Agent an toàn
+
+## [2026-09-03] evolve | Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị
+→ nối Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới, Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới (chi tiết), Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI
+
+## [2026-09-03] evolve | Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ
+→ nối Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI, Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference), Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI (chi tiết)
+
+## [2026-09-03] evolve | Radar — Học máy tăng cường (RL) và mô phỏng robot học
+→ nối Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning), Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning) (chi tiết), Radar — Điều khiển Robot và Mô phỏng chuyển động
+
+## [2026-09-03] evolve | Radar — Công cụ trích xuất, tải và phân tích đa phương tiện
+→ nối Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI, Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động, Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI (chi tiết)
+
+## [2026-09-03] evolve | Radar — Thư viện lập trình và hạ tầng phần mềm mã nguồn mở
+→ nối Radar — Công cụ phát triển & Quản lý hệ thống, Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống, Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ
+
+## [2026-09-03] evolve | Radar — Ứng dụng tiện ích và công cụ cục bộ cho người dùng
+→ nối Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích (chi tiết), Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở, Radar — Công cụ Năng suất và Quản lý tri thức cá nhân
+
+## [2026-09-03] link | 22 link / 18 trang
+→ cascade T0/T1 · 369 gray

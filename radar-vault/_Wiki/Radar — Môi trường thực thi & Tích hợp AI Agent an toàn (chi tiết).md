@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-03'
+updated: '2026-09-03'
 ---
 
 # Môi trường thực thi & Tích hợp AI Agent an toàn — Chi tiết
@@ -27,5 +27,6 @@ updated: '2026-08-03'
 - [[2026-07-23_radar_AstrBotDevsAstrBot|AstrBotDevs/AstrBot]] · [link](https://github.com/AstrBotDevs/AstrBot)
 
 ## Liên quan
+- [[Radar — Bảo mật và môi trường thực thi an toàn cho AI Agent]]
 - [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]]
 - [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent]]

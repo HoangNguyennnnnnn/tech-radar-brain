@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-09-01
+updated: '2026-09-03'
 ---
 
 # Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-09-01
 - [[2026-08-31_radar_workweaverouter|workweave/router]] · [link](https://github.com/workweave/router)
 - [[2026-08-31_radar_p-e-wheretic|p-e-w/heretic]] · [link](https://github.com/p-e-w/heretic)
 - [[2026-08-31_radar_alibabaanolisa|alibaba/anolisa]] · [link](https://github.com/alibaba/anolisa)
+
+## Liên quan
+- [[Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ]]

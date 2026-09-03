@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-01'
+updated: '2026-09-03'
 ---
 
 # Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI
@@ -25,7 +25,7 @@ updated: '2026-09-01'
 
 ## Điểm chính
 
-- Unsloth ra mắt ứng dụng desktop cục bộ hỗ trợ chạy và huấn luyện nhiều dòng LLM/Diffusion (GGUF, MLX, Kimi K3, FLUX).
+- [[Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ|Unsloth]] ra mắt ứng dụng desktop cục bộ hỗ trợ chạy và huấn luyện nhiều dòng LLM/Diffusion (GGUF, MLX, Kimi K3, FLUX).
 - Fizgig 5.0 cho phép tinh chỉnh toàn phần (full fine-tuning) các mô hình lớn như MiniMax H3 và Krea 2 trên GPU tiêu dùng chỉ từ 16GB.
 - Open Interpreter tối ưu hóa tác vụ lập trình cho các mô hình giá rẻ, tái triển khai harness Kimi Code bằng Rust để đạt hiệu năng tối đa với Kimi K3.
 - Weave Router giúp định tuyến prompt đến đúng mô hình tối ưu trong dưới 50ms, cắt giảm chi phí từ 40-70%.
@@ -45,6 +45,7 @@ updated: '2026-09-01'
 - [[2026-08-31_radar_alibabaanolisa|alibaba/anolisa]] · [link](https://github.com/alibaba/anolisa)
 
 ## Liên quan
+- [[Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ]]
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]
 - [[Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI (chi tiết)]]
 - [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)]]

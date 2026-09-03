@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-09-01
+updated: '2026-09-03'
 ---
 
 # Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI — Chi tiết
@@ -31,3 +31,6 @@ updated: 2026-09-01
 - [[2026-08-31_radar_yifanfeng97Hyper-Extract|yifanfeng97/Hyper-Extract]] · [link](https://github.com/yifanfeng97/Hyper-Extract)
 - [[2026-08-31_radar_kaifcodecuser-scanner|kaifcodec/user-scanner]] · [link](https://github.com/kaifcodec/user-scanner)
 - [[2026-08-31_radar_chroma-corechroma|chroma-core/chroma]] · [link](https://github.com/chroma-core/chroma)
+
+## Liên quan
+- [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện]]

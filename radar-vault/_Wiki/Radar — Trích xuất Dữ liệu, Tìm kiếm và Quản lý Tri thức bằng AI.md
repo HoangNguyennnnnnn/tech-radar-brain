@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-01'
+updated: '2026-09-03'
 ---
 
 # Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI
@@ -43,6 +43,7 @@ updated: '2026-09-01'
 - [[2026-08-31_radar_chroma-corechroma|chroma-core/chroma]] · [link](https://github.com/chroma-core/chroma)
 
 ## Liên quan
+- [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện]]
 - [[Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu]]
 - [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]]
 - [[Radar — Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI]]

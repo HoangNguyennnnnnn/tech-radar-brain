@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-03'
+updated: '2026-09-04'
 ---
 
 # Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới
@@ -23,7 +23,7 @@ updated: '2026-09-03'
 
 ## Điểm chính
 
-- **[[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị|PageIndex]]** giới thiệu giải pháp RAG không cần cơ sở dữ liệu vector (Vectorless RAG), dựa trên suy luận ngữ cảnh của LLM để tăng độ chính xác cho tài liệu dài.
+- **[[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị|PageIndex]]** giới thiệu giải pháp RAG không cần cơ sở dữ liệu vector ([[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị|Vectorless RAG]]), dựa trên suy luận ngữ cảnh của LLM để tăng độ chính xác cho tài liệu dài.
 - **turbovec** nén dữ liệu vector từ 31 GB xuống còn 4 GB bằng thuật toán TurboQuant của Google Research, cho tốc độ tìm kiếm nhanh hơn FAISS.
 - **OpenMetadata** đóng vai trò là lớp ngữ cảnh hợp nhất (Open Context Layer) cung cấp tri thức và bộ nhớ cho các trợ lý AI.
 - Các định dạng lưu trữ hiện đại như **Lance** (tối ưu cho AI đa phương tiện) và các thư viện Rust cho **Delta Lake (delta-rs)** và **Apache Iceberg** tăng tốc độ truy cập dữ liệu.
@@ -41,6 +41,7 @@ updated: '2026-09-03'
 - [[2026-07-27_radar_RyanCodraiturbovec|RyanCodrai/turbovec]] · [link](https://github.com/RyanCodrai/turbovec)
 
 ## Liên quan
+- [[Radar — Khung phát triển, Suy luận và Công nghệ RAG]]
 - [[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị]]
 - [[Radar — Xử lý tài liệu, RAG và Bộ nhớ cho AI]]
 - [[Radar — Hệ thống Quản lý Tri thức Cá nhân và Công nghệ RAG]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-09-03
+updated: '2026-09-04'
 ---
 
 # Ứng dụng tiện ích và công cụ cục bộ cho người dùng — Chi tiết
@@ -47,3 +47,6 @@ updated: 2026-09-03
 - [[2026-09-01_radar_martin-olivierairgorah|martin-olivier/airgorah]] · [link](https://github.com/martin-olivier/airgorah)
 - [[2026-09-01_radar_fish-shellfish-shell|fish-shell/fish-shell]] · [link](https://github.com/fish-shell/fish-shell)
 - [[2026-09-01_radar_Automatticharper|Automattic/harper]] · [link](https://github.com/Automattic/harper)
+
+## Liên quan
+- [[Radar — Ứng dụng Năng suất, Giáo dục và Đọc sách]]

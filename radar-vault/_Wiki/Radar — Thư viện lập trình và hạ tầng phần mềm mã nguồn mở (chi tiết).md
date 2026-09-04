@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-03
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-04'
 ---
 
 # Thư viện lập trình và hạ tầng phần mềm mã nguồn mở — Chi tiết
@@ -31,3 +35,6 @@ source_count: 8
 - [[2026-09-01_radar_meilisearchmeilisearch|meilisearch/meilisearch]] · [link](https://github.com/meilisearch/meilisearch)
 - [[2026-09-01_radar_colinhackszod|colinhacks/zod]] · [link](https://github.com/colinhacks/zod)
 - [[2026-08-31_radar_vercel-labsvgpu|vercel-labs/vgpu]] · [link](https://github.com/vercel-labs/vgpu)
+
+## Liên quan
+- [[Radar — Công cụ Lập trình và Hạ tầng Hệ thống]]

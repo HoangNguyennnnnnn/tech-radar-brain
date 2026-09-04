@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-03
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-04'
 ---
 
 # Huấn luyện, tinh chỉnh và triển khai LLM cục bộ — Chi tiết
@@ -30,3 +34,6 @@ source_count: 6
 - [[2026-09-01_radar_unslothaiunsloth|unslothai/unsloth]] · [link](https://github.com/unslothai/unsloth)
 - [[2026-09-01_radar_shootthesoundFizgig|shootthesound/Fizgig]] · [link](https://github.com/shootthesound/Fizgig)
 - [[2026-08-31_radar_p-e-wheretic|p-e-w/heretic]] · [link](https://github.com/p-e-w/heretic)
+
+## Liên quan
+- [[Radar — Khung phát triển, Suy luận và Công nghệ RAG]]

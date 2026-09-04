@@ -23,7 +23,7 @@ updated: '2026-09-03'
 
 ## Điểm chính
 
-- [[Radar — Học máy tăng cường (RL) và mô phỏng robot học|Microduck RL]] chia sẻ công thức Sim2Real đầy đủ để huấn luyện robot hai chân Microduck nặng 800g bằng thuật toán PPO trên môi trường MuJoCo Warp.
+- [[Radar — Học máy tăng cường (RL) và mô phỏng robot học|Microduck RL]] chia sẻ công thức [[Radar — Học máy tăng cường (RL) và mô phỏng robot học|Sim2Real]] đầy đủ để huấn luyện robot hai chân Microduck nặng 800g bằng thuật toán PPO trên môi trường MuJoCo Warp.
 - Open Duck Mini v2 tiến hành chế tạo phiên bản mini của BDX Droid (Disney) cao 42cm với chi phí linh kiện dưới $400, đạt tiến triển lớn về Sim2Real.
 - World of ClaudeCraft ra mắt game MMO cổ điển chạy hoàn toàn trên trình duyệt, hỗ trợ môi trường học tăng cường (RL) không đầu (headless) qua giao diện Gym để huấn luyện AI chơi game.
 

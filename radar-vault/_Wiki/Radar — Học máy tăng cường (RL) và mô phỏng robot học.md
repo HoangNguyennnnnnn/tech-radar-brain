@@ -6,6 +6,9 @@ aliases:
 - Isaac Lab
 - Sim2Real
 - Pollen Robotics
+- Robotics
+- Reinforcement Learning
+- Microduck
 source_count: 2
 status: draft
 tags:
@@ -14,19 +17,17 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-03'
+updated: '2026-09-04'
 ---
 
 # Học máy tăng cường (RL) và mô phỏng robot học
 
-> 🔬 Nghiên cứu · 2 nguồn · 🗓 🆕 Mới 2026-09-03
+> 🔬 Nghiên cứu · 2 nguồn · 🗓 🔄 Cập nhật 2026-09-04
 
 ## Điểm chính
 
-- mjlab kết hợp API quản lý của Isaac Lab với MuJoCo Warp để tăng tốc mô phỏng vật lý bằng GPU phục vụ nghiên cứu RL và robot.
-- Microduck RL cung cấp môi trường huấn luyện học máy tăng cường cho robot bipedal [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)|Microduck]] cao 25cm của Pollen Robotics.
-- Quy trình Sim2Real hoàn chỉnh được mã hóa bao gồm vật lý cơ cấu chấp hành BAM, ngẫu nhiên hóa miền (domain randomization) và mô phỏng độ rơ (backlash).
-- Các chính sách (policies) được huấn luyện bằng thuật toán PPO ở tần số 50 Hz, xuất ra định dạng ONNX để chạy trực tiếp trên robot thật.
+- mjlab kết hợp API của Isaac Lab với MuJoCo Warp tăng tốc bằng GPU, cung cấp các khối dựng tối giản cho thiết kế môi trường mô phỏng robot.
+- Dự án microduck_rl chia sẻ toàn bộ quy trình huấn luyện học tăng cường (RL) từ mô phỏng sang thực tế ([[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)|sim2real]]) cho robot hai chân Microduck.
 
 ## Chi tiết
 
@@ -37,6 +38,6 @@ updated: '2026-09-03'
 - [[2026-09-01_radar_pollen-roboticsmicroduck_rl|pollen-robotics/microduck_rl]] · [link](https://github.com/pollen-robotics/microduck_rl)
 
 ## Liên quan
-- [[Radar — Điều khiển Robot và Mô phỏng chuyển động]]
-- [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning) (chi tiết)]]
-- [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)]]
+- [[Radar — Điều khiển Robot và Mô phỏng chuyển động (chi tiết)]]
+- [[Radar — Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính (chi tiết)]]
+- [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning) (chi tiết)]]

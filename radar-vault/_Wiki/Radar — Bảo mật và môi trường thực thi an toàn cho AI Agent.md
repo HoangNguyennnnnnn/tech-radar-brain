@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-09-03'
+updated: '2026-09-04'
 ---
 
 # Bảo mật và môi trường thực thi an toàn cho AI Agent
@@ -24,7 +24,7 @@ updated: '2026-09-03'
 
 - Nghiên cứu thực tế chỉ ra 26.1% kỹ năng (skills) của AI agent chứa lỗ hổng bảo mật và 5.2% có dấu hiệu độc hại.
 - NVIDIA ra mắt OpenShell, một runtime an toàn và riêng tư sử dụng các hộp cát (sandboxed environments) để cô lập hoạt động của agent tự trị.
-- NVIDIA giới thiệu SkillSpector, công cụ quét tĩnh giúp phát hiện mã độc, rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
+- NVIDIA giới thiệu [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|SkillSpector]], công cụ quét tĩnh giúp phát hiện mã độc, rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
 - SkillSpector là một phần của đường ống kiểm duyệt "NVIDIA Verified Skills" nhằm đánh giá và ký xác nhận an toàn cho các kỹ năng trước khi đưa lên catalog.
 
 ## Chi tiết
@@ -36,6 +36,7 @@ updated: '2026-09-03'
 - [[2026-09-03_radar_NVIDIASkillSpector|NVIDIA/SkillSpector]] · [link](https://github.com/NVIDIA/SkillSpector)
 
 ## Liên quan
+- [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]]
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]]
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn (chi tiết)]]

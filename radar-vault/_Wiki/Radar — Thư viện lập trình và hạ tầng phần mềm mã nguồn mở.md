@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-03'
+updated: '2026-09-04'
 ---
 
 # Thư viện lập trình và hạ tầng phần mềm mã nguồn mở
@@ -44,6 +44,7 @@ updated: '2026-09-03'
 - [[2026-08-31_radar_vercel-labsvgpu|vercel-labs/vgpu]] · [link](https://github.com/vercel-labs/vgpu)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình và Hạ tầng Hệ thống]]
 - [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]
 - [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

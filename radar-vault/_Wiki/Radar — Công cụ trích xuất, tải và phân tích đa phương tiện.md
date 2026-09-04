@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-03'
+updated: '2026-09-04'
 ---
 
 # Công cụ trích xuất, tải và phân tích đa phương tiện
@@ -42,6 +42,7 @@ updated: '2026-09-03'
 - [[2026-09-01_radar_firecrawlfirecrawl|firecrawl/firecrawl]] · [link](https://github.com/firecrawl/firecrawl)
 
 ## Liên quan
+- [[Radar — Công cụ Đa phương tiện và Trình giả lập]]
 - [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI (chi tiết)]]
 - [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]]
 - [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI]]

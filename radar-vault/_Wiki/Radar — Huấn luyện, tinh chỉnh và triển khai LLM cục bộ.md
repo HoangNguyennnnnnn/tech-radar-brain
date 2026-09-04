@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-03'
+updated: '2026-09-04'
 ---
 
 # Huấn luyện, tinh chỉnh và triển khai LLM cục bộ
@@ -42,6 +42,7 @@ updated: '2026-09-03'
 - [[2026-08-31_radar_p-e-wheretic|p-e-w/heretic]] · [link](https://github.com/p-e-w/heretic)
 
 ## Liên quan
+- [[Radar — Khung phát triển, Suy luận và Công nghệ RAG]]
 - [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI (chi tiết)]]
 - [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)]]
 - [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI]]

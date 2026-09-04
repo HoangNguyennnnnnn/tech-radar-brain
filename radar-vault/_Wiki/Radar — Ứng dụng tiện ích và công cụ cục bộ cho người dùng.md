@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-03'
+updated: '2026-09-04'
 ---
 
 # Ứng dụng tiện ích và công cụ cục bộ cho người dùng
@@ -52,6 +52,7 @@ updated: '2026-09-03'
 - [[2026-09-01_radar_Automatticharper|Automattic/harper]] · [link](https://github.com/Automattic/harper)
 
 ## Liên quan
+- [[Radar — Ứng dụng Năng suất, Giáo dục và Đọc sách]]
 - [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]
 - [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở]]
 - [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích (chi tiết)]]

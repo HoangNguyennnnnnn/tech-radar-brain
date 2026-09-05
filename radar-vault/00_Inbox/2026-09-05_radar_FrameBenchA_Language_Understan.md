@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-09-05
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2609.03370
+published: "Fri, 04 Sep 2026 00:00:00 -0400"
+---
+
+# FrameBench:A Language Understanding Benchmark Based on Frame Semantics
+
+> Nguồn: https://arxiv.org/abs/2609.03370 · 📅 Fri, 04 Sep 2026 00:00:00 -0400
+
+arXiv:2609.03370v1 Announce Type: new 
+Abstract: In frame semantics, sentence comprehension is assumed to proceed by relating lexical meaning to background knowledge called semantic frames, thereby enabling readers to implicitly enrich the text with unstated information. Recent large language models (LLMs) have achieved strong performance across a wide range of downstream tasks. However, it remains unclear whether they can reproduce the kinds of implicit enrichment that humans naturally make during comprehension. To address this question, we introduce FrameBench, a benchmark grounded in frame semantics. FrameBench consists of multiple-choice questions that test whether models distinguish the frames evoked by the same verb across contexts. We construct the benchmark for English and Japanese using FrameNet-style resources and a generation-and-verification pipeline with native-speaker judgments. Our experiments on a diverse set of models reveal challenges for small models, while several large models surpass the human reference scores. We release the constructed FrameBench dataset and the code for dataset construction and evaluation at https://github.com/SasanoLab/FrameBench.

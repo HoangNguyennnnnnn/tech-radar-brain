@@ -27,7 +27,7 @@ updated: '2026-09-04'
 ## Điểm chính
 
 - mjlab kết hợp API của Isaac Lab với MuJoCo Warp tăng tốc bằng GPU, cung cấp các khối dựng tối giản cho thiết kế môi trường mô phỏng robot.
-- Dự án microduck_rl chia sẻ toàn bộ quy trình huấn luyện học tăng cường (RL) từ mô phỏng sang thực tế ([[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)|sim2real]]) cho robot hai chân Microduck.
+- Dự án microduck_rl chia sẻ toàn bộ quy trình huấn luyện học tăng cường (RL) từ mô phỏng sang thực tế ([[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)|sim2real]]) cho robot hai chân [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)|Microduck]].
 
 ## Chi tiết
 

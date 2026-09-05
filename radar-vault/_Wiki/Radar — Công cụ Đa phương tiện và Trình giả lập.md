@@ -23,7 +23,7 @@ updated: '2026-09-04'
 ## Điểm chính
 
 - yt-dlp tiếp tục là công cụ dòng lệnh tải video/audio mạnh mẽ nhất, hỗ trợ hàng ngàn trang web.
-- [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện|ReClip]] cung cấp giao diện web tự lưu trữ (self-hosted) gọn nhẹ bọc ngoài yt-dlp để tải video dễ dàng.
+- [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện|ReClip]] cung cấp giao diện web tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) gọn nhẹ bọc ngoài yt-dlp để tải video dễ dàng.
 - Invidious đóng vai trò là giao diện thay thế (front-end) mã nguồn mở cho YouTube, không quảng cáo và không theo dõi người dùng.
 - Ruffle là trình giả lập Adobe Flash Player viết bằng Rust, hỗ trợ chạy các tệp SWF trực tiếp trên web thông qua WebAssembly.
 - Graphite là công cụ sáng tạo nội dung 2D (vector và raster) mã nguồn mở, hoạt động dựa trên công cụ đồ họa thủ tục (procedural).

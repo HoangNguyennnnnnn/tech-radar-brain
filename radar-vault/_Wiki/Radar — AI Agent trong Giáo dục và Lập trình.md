@@ -12,7 +12,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-19'
+updated: '2026-09-05'
 ---
 
 # AI Agent trong Giáo dục và Lập trình
@@ -37,6 +37,7 @@ updated: '2026-08-19'
 - [[2026-08-09_radar_stanfordnlpdspy|stanfordnlp/dspy]] · [link](https://github.com/stanfordnlp/dspy)
 
 ## Liên quan
+- [[Radar — Nghiên cứu & Đào tạo AI]]
 - [[Radar — AI tương tác cá nhân, Giáo dục và Phát hiện nội dung]]
 - [[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)]]
 - [[Radar — Giáo trình & Sách học về AI Agent (chi tiết)]]

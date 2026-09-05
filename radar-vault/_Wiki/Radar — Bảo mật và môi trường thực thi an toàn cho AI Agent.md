@@ -24,8 +24,8 @@ updated: '2026-09-04'
 
 - Nghiên cứu thực tế chỉ ra 26.1% kỹ năng (skills) của AI agent chứa lỗ hổng bảo mật và 5.2% có dấu hiệu độc hại.
 - NVIDIA ra mắt OpenShell, một runtime an toàn và riêng tư sử dụng các hộp cát (sandboxed environments) để cô lập hoạt động của agent tự trị.
-- NVIDIA giới thiệu [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|SkillSpector]], công cụ quét tĩnh giúp phát hiện mã độc, rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
-- SkillSpector là một phần của đường ống kiểm duyệt "NVIDIA Verified Skills" nhằm đánh giá và ký xác nhận an toàn cho các kỹ năng trước khi đưa lên catalog.
+- NVIDIA giới thiệu [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|SkillSpector]], công cụ quét tĩnh giúp phát hiện [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]], rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
+- [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|SkillSpector]] là một phần của đường ống kiểm duyệt "NVIDIA Verified Skills" nhằm đánh giá và ký xác nhận an toàn cho các kỹ năng trước khi đưa lên catalog.
 
 ## Chi tiết
 

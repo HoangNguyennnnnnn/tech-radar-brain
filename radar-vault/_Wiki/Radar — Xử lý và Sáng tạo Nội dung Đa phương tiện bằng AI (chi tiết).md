@@ -16,7 +16,7 @@ updated: 2026-09-04
 
 ## Tổng hợp đầy đủ
 
-- **Nhân vật số và Deepfake**:
+- **Nhân vật số và [[Radar — Nghiên cứu & Đào tạo AI|Deepfake]]**:
   - **[[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI|LiveTalking]]**: Động cơ nhân vật số tương tác thời gian thực, đồng bộ âm thanh và hình ảnh (hỗ trợ các mô hình ernerf, musetalk, wav2lip). Hệ thống hỗ trợ nhân bản giọng nói, xử lý ngắt lời khi đang nói, xuất luồng WebRTC/RTMP và chạy đa luồng đồng thời.
   - **Deep-Live-Cam**: Công cụ hoán đổi khuôn mặt thời gian thực và tạo video deepfake bằng một cú nhấp chuột từ một ảnh duy nhất. Phần mềm tích hợp sẵn bộ lọc ngăn chặn xử lý các nội dung không phù hợp (khỏa thân, bạo lực, nhạy cảm).
 - **Dựng hình 3D và Dịch thuật**:

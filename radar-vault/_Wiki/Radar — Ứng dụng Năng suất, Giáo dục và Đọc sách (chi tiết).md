@@ -17,7 +17,7 @@ updated: 2026-09-04
 ## Tổng hợp đầy đủ
 
 - **Quản lý công việc và Đọc sách**:
-  - **[[Radar — Ứng dụng Năng suất, Giáo dục và Đọc sách|Mindwtr]]**: Ứng dụng GTD cục bộ (local-first) trên máy tính và thiết bị di động, giúp người dùng nhanh chóng ghi lại mọi ý tưởng, phân loại thành các bước nhỏ của dự án, theo dõi các việc đang chờ (Waiting For) và hỗ trợ quy trình đánh giá hàng tuần (weekly review).
+  - **[[Radar — Ứng dụng Năng suất, Giáo dục và Đọc sách|Mindwtr]]**: Ứng dụng GTD cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) trên máy tính và thiết bị di động, giúp người dùng nhanh chóng ghi lại mọi ý tưởng, phân loại thành các bước nhỏ của dự án, theo dõi các việc đang chờ (Waiting For) và hỗ trợ quy trình đánh giá hàng tuần (weekly review).
   - **Readest**: Trình đọc sách điện tử mã nguồn mở hỗ trợ nhiều định dạng (EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT, MD). Ứng dụng hỗ trợ tìm kiếm toàn văn, ghi chú, tra cứu từ điển (bao gồm Yomitan ZIP), đọc song song hai cuốn sách trên màn hình chia đôi và đồng bộ đa nền tảng.
 - **Học tập và Giáo dục**:
   - **TypeWords**: Công cụ luyện gõ phím kết hợp học tiếng Anh mã nguồn mở. Công cụ cung cấp các chế độ luyện từ vựng (theo sát, chính tả, tự kiểm tra) và ghi nhớ bài viết theo câu, tự động lưu các từ gõ sai vào sổ tay để ôn tập.

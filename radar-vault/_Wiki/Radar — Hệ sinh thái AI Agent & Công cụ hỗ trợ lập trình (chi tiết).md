@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-09-05
+updated: '2026-09-06'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình — Chi tiết
@@ -36,3 +36,6 @@ updated: 2026-09-05
 - [[2026-09-04_radar_arcboxlabsarcbox|arcboxlabs/arcbox]] · [link](https://github.com/arcboxlabs/arcbox)
 - [[2026-09-04_radar_NousResearchhermes-agent|NousResearch/hermes-agent]] · [link](https://github.com/NousResearch/hermes-agent)
 - [[2026-09-03_radar_vitali87code-graph-rag|vitali87/code-graph-rag]] · [link](https://github.com/vitali87/code-graph-rag)
+
+## Liên quan
+- [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm]]

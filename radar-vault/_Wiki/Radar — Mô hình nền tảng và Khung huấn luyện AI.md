@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-27'
+updated: '2026-09-06'
 ---
 
 # Mô hình nền tảng và Khung huấn luyện AI
@@ -42,6 +42,7 @@ updated: '2026-08-27'
 - [[2026-08-14_radar_NVIDIA-NeMoAutomodel|NVIDIA-NeMo/Automodel]] · [link](https://github.com/NVIDIA-NeMo/Automodel)
 
 ## Liên quan
+- [[Radar — Nghiên cứu và Phát triển Mô hình AI]]
 - [[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)]]
 - [[Radar — Mô hình nền tảng, Học tăng cường & Huấn luyện LLM]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ (chi tiết)]]

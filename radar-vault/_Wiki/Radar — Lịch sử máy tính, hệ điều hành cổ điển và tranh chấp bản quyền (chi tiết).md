@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-07
-status: draft
 source_count: 5
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-07
 ---
 
 # Lịch sử máy tính, hệ điều hành cổ điển và tranh chấp bản quyền — Chi tiết

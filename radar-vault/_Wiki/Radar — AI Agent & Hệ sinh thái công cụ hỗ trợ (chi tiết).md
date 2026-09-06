@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-04'
+updated: '2026-09-06'
 ---
 
 # AI Agent & Hệ sinh thái công cụ hỗ trợ — Chi tiết
@@ -35,4 +35,5 @@ Các dự án này tập trung vào việc biến AI từ một chatbot đơn l�
 - [[2026-07-28_radar_microsoftagent-governance-tool|microsoft/agent-governance-toolkit]] · [link](https://github.com/microsoft/agent-governance-toolkit)
 
 ## Liên quan
+- [[Radar — AI và Tương tác Người dùng-Giao diện]]
 - [[Radar — Hệ điều hành và Khung quản lý AI Agent]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-25
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-06'
 ---
 
 # Công cụ Lập trình, Quản lý Mã nguồn và Hạ tầng nguồn mở — Chi tiết
@@ -36,3 +40,6 @@ source_count: 10
 - [[2026-08-23_radar_Wei-Shawsub2api|Wei-Shaw/sub2api]] · [link](https://github.com/Wei-Shaw/sub2api)
 - [[2026-08-23_radar_dani-garciavaultwarden|dani-garcia/vaultwarden]] · [link](https://github.com/dani-garcia/vaultwarden)
 - [[2026-08-23_radar_nocobasenocobase|nocobase/nocobase]] · [link](https://github.com/nocobase/nocobase)
+
+## Liên quan
+- [[Radar — Quản lý và Tối ưu hóa Mã nguồn và Môi trường Phát triển]]

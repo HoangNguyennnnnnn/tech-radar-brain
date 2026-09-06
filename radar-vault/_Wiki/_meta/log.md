@@ -3031,3 +3031,63 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-05] link | 20 link / 14 trang
 → cascade T0/T1 · 385 gray
+
+## [2026-09-06] radar | 18 note
+→ mode=llm · 126 cập nhật · 23 archived
+
+## [2026-09-06] evolve | Radar — Agent Skills và Công cụ Phát triển AI
+→ nối Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent, Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent (chi tiết), Radar — Công cụ & Khung phát triển AI Agent cho Lập trình
+
+## [2026-09-06] evolve | Radar — Nền tảng và Cơ sở hạ tầng cho AI-LLM
+→ nối Radar — AI và Tối ưu hóa Mô hình Ngôn ngữ Lớn (LLM), Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao, Radar — AI và Tối ưu hóa Hiệu suất Hệ thống (chi tiết)
+
+## [2026-09-06] evolve | Radar — Phát triển Giao diện Người dùng và Ứng dụng Desktop
+→ nối Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools) (chi tiết), Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools), Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based)
+
+## [2026-09-06] evolve | Radar — Nghiên cứu và Phát triển Mô hình AI
+→ nối Radar — Nghiên cứu & Đào tạo AI, Radar — Mô hình nền tảng và Khung huấn luyện AI, Radar — Nghiên cứu và Ứng dụng AI (chi tiết)
+
+## [2026-09-06] evolve | Radar — Quản lý và Tối ưu hóa Mã nguồn và Môi trường Phát triển
+→ nối Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI (chi tiết), Radar — Công cụ Lập trình, Quản lý Mã nguồn và Hạ tầng nguồn mở (chi tiết), Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code (chi tiết)
+
+## [2026-09-06] evolve | Radar — Công cụ và Thư viện Lập trình
+→ nối Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa (chi tiết), Radar — Công cụ phát triển & Quản lý hệ thống, Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại
+
+## [2026-09-06] evolve | Radar — AI và Tối ưu hóa Tìm kiếm-Nội dung
+→ nối Radar — AI và Tối ưu hóa Tìm kiếm-Truy xuất Thông tin, Radar — AI và Tự động hóa Công việc, Radar — Giải pháp AI chuyên biệt và Ứng dụng
+
+## [2026-09-06] evolve | Radar — AI và Tự động hóa Công việc
+→ nối Radar — AI và Tự động hóa Lập trình, Radar — AI và Tự động hóa Công việc Văn phòng-Dịch vụ, Radar — AI và Tự động hóa Kỹ thuật Phần mềm
+
+## [2026-09-06] evolve | Radar — AI và Tự động hóa Trình duyệt-Tương tác Web
+→ nối Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện, Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser (chi tiết), Radar — Hệ điều hành và Khung điều phối AI Agent (chi tiết)
+
+## [2026-09-06] evolve | Radar — AI và Tối ưu hóa Dữ liệu-Lưu trữ
+→ nối Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ, Radar — Hạ tầng kỹ thuật & Hiệu năng AI (chi tiết), Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance (chi tiết)
+
+## [2026-09-06] evolve | Radar — AI và Tương tác Người dùng-Giao diện
+→ nối Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent (chi tiết), Radar — Hệ điều hành và Khung điều phối AI Agent (chi tiết), Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ (chi tiết)
+
+## [2026-09-06] evolve | Radar — AI và Tối ưu hóa Mô hình Ngôn ngữ Lớn (LLM)
+→ nối Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết), Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao, Radar — Nền tảng và Cơ sở hạ tầng cho AI-LLM (chi tiết)
+
+## [2026-09-06] evolve | Radar — AI và Tự động hóa Kỹ thuật Phần mềm
+→ nối Radar — AI và Tự động hóa Lập trình, Radar — AI và Tự động hóa Lập trình (chi tiết), Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình (chi tiết)
+
+## [2026-09-06] evolve | Radar — AI và Tạo Nội dung Đa phương tiện
+→ nối Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI, Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI (chi tiết), Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp (chi tiết)
+
+## [2026-09-06] evolve | Radar — AI và Tối ưu hóa Hiệu suất Hệ thống
+→ nối Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao (chi tiết), Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI (chi tiết), Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết)
+
+## [2026-09-06] evolve | Radar — AI và Tự động hóa Công việc Văn phòng-Dịch vụ
+→ nối Radar — AI và Tự động hóa Công việc (chi tiết), Radar — Ứng dụng AI Chuyên biệt và Tự động hoá (chi tiết), Radar — AI và Tự động hóa Lập trình
+
+## [2026-09-06] evolve | Radar — AI và Tối ưu hóa Tìm kiếm-Truy xuất Thông tin
+→ nối Radar — AI và Tối ưu hóa Hiệu suất Hệ thống, Radar — Giải pháp AI chuyên biệt và Ứng dụng, Radar — AI và Tối ưu hóa Mô hình Ngôn ngữ Lớn (LLM) (chi tiết)
+
+## [2026-09-06] evolve | Radar — AI và Tự động hóa Lập trình
+→ nối Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết), Radar — AI và Tự động hóa Kỹ thuật Phần mềm (chi tiết), Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)
+
+## [2026-09-06] link | 29 link / 26 trang
+→ cascade T0/T1 · 416 gray

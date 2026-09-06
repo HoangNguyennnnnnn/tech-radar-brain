@@ -3,7 +3,7 @@ aliases:
 - AI trong Khảo cổ học
 - Khám phá Khoa học
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-16
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-09-06'
 ---
 
 # Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao — Chi tiết
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-08-15_radar_exo-exploreexo|exo-explore/exo]] · [link](https://github.com/exo-explore/exo)
 - [[2026-08-14_radar_vllm-projectvllm|vllm-project/vllm]] · [link](https://github.com/vllm-project/vllm)
 - [[2026-08-14_radar_NVIDIA-NeMoAutomodel|NVIDIA-NeMo/Automodel]] · [link](https://github.com/NVIDIA-NeMo/Automodel)
+
+## Liên quan
+- [[Radar — AI và Tối ưu hóa Hiệu suất Hệ thống]]

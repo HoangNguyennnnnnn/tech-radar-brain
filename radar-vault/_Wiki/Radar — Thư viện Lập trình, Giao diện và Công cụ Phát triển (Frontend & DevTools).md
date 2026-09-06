@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-02'
+updated: '2026-09-06'
 ---
 
 # Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)
@@ -51,6 +51,7 @@ updated: '2026-08-02'
 - [[2026-08-01_radar_cloudflarepingora|cloudflare/pingora]] · [link](https://github.com/cloudflare/pingora)
 
 ## Liên quan
+- [[Radar — Phát triển Giao diện Người dùng và Ứng dụng Desktop]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Framework & Công cụ phát triển phần mềm]]
 - [[Radar — Framework & Công cụ phát triển phần mềm (chi tiết)]]

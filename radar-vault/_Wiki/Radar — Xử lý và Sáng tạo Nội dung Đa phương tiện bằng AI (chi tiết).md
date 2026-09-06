@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-09-04
+updated: '2026-09-06'
 ---
 
 # Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-09-04
 - [[2026-09-04_radar_lipkuLiveTalking|lipku/LiveTalking]] · [link](https://github.com/lipku/LiveTalking)
 - [[2026-09-04_radar_hacksiderDeep-Live-Cam|hacksider/Deep-Live-Cam]] · [link](https://github.com/hacksider/Deep-Live-Cam)
 - [[2026-09-04_radar_PDFMathTranslatePDFMathTransla|PDFMathTranslate/PDFMathTranslate]] · [link](https://github.com/PDFMathTranslate/PDFMathTranslate)
+
+## Liên quan
+- [[Radar — AI và Tạo Nội dung Đa phương tiện]]

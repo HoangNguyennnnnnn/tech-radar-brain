@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-28
+updated: '2026-09-06'
 ---
 
 # Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent — Chi tiết
@@ -39,3 +39,6 @@ updated: 2026-08-28
 - [[2026-08-27_radar_Shubhamsabooawesome-llm-apps|Shubhamsaboo/awesome-llm-apps]] · [link](https://github.com/Shubhamsaboo/awesome-llm-apps)
 - [[2026-08-27_radar_EveryInccompound-engineering-p|EveryInc/compound-engineering-plugin]] · [link](https://github.com/EveryInc/compound-engineering-plugin)
 - [[2026-08-27_radar_DietrichGebertponytail|DietrichGebert/ponytail]] · [link](https://github.com/DietrichGebert/ponytail)
+
+## Liên quan
+- [[Radar — Agent Skills và Công cụ Phát triển AI]]

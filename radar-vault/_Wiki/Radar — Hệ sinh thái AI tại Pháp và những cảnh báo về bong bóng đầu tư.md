@@ -3,7 +3,7 @@ aliases:
 - Hệ sinh thái AI tại Pháp
 - những cảnh báo về bong bóng đầu tư
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

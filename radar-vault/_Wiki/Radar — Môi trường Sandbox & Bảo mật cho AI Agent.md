@@ -22,7 +22,7 @@ updated: '2026-08-03'
 
 ## Điểm chính
 
-- agent-browser là CLI tự động hóa trình duyệt viết bằng Rust dành riêng cho AI Agent.
+- [[Radar — AI và Tự động hóa Trình duyệt-Tương tác Web|agent-browser]] là CLI tự động hóa trình duyệt viết bằng Rust dành riêng cho AI Agent.
 - microsandbox cung cấp môi trường chạy microVM cục bộ, nhanh chóng và cô lập phần cứng để thực thi các tác vụ không đáng tin cậy của AI Agent.
 - nono là giải pháp sandbox không độ trễ, không cần cấu hình để chạy an toàn các AI Agent như Claude Code, Codex trên macOS, Linux và Windows.
 

@@ -28,7 +28,7 @@ updated: '2026-08-08'
 - **Ever Gauzy** phát triển nền tảng quản lý doanh nghiệp mở (ERP/CRM/HRM) và vừa ra mắt runtime tự trị **Ever Works**.
 - **Karakeep** (trước đây là Hoarder) là ứng dụng lưu trữ bookmark cá nhân tự lưu trữ tích hợp AI tự động gắn thẻ và tìm kiếm toàn văn.
 - **[[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|Actual Budget]]** cung cấp giải pháp quản lý tài chính cá nhân [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]] miễn phí 100% hoạt động trên nền tảng NodeJS.
-- **[[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở|Circle]]** là giao diện quản lý dự án hiện đại lấy cảm hứng từ Linear, xây dựng bằng [[Radar — -Công cụ phát triển & Framework Rust-|Next.js]] và shadcn/ui.
+- **[[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở|Circle]]** là giao diện quản lý dự án hiện đại lấy cảm hứng từ Linear, xây dựng bằng [[Radar — -Công cụ phát triển & Framework Rust-|Next.js]] và [[Radar — Quản lý và Tối ưu hóa Mã nguồn và Môi trường Phát triển|shadcn/ui]].
 
 ## Chi tiết
 

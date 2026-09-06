@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-09-06'
 ---
 
 # Trình duyệt Agentic và Tự động hóa tương tác giao diện
@@ -40,6 +40,7 @@ updated: '2026-07-28'
 - [[2026-07-27_radar_heygen-comhyperframes|heygen-com/hyperframes]] · [link](https://github.com/heygen-com/hyperframes)
 
 ## Liên quan
+- [[Radar — AI và Tự động hóa Trình duyệt-Tương tác Web]]
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
 - [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser]]
 - [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser (chi tiết)]]

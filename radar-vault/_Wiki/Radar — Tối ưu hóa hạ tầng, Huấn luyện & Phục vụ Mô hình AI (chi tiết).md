@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-09-01'
+updated: '2026-09-06'
 ---
 
 # Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI — Chi tiết
@@ -40,5 +40,6 @@ updated: '2026-09-01'
 - [[2026-08-28_radar_pytorchpytorch|pytorch/pytorch]] · [link](https://github.com/pytorch/pytorch)
 
 ## Liên quan
+- [[Radar — AI và Tối ưu hóa Hiệu suất Hệ thống]]
 - [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI]]
 - [[Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu]]

@@ -4,7 +4,7 @@ aliases:
 - lừa đảo
 - lỗ hổng bảo mật ngân hàng
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

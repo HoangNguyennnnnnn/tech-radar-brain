@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-04'
+updated: '2026-09-06'
 ---
 
 # Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp — Chi tiết
@@ -45,5 +45,6 @@ updated: '2026-09-04'
 - [[2026-08-19_radar_rmyndharisOpenWA|rmyndharis/OpenWA]] · [link](https://github.com/rmyndharis/OpenWA)
 
 ## Liên quan
+- [[Radar — AI và Tạo Nội dung Đa phương tiện]]
 - [[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI]]
 - [[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI]]

@@ -1,16 +1,12 @@
 ---
 type: persona
-updated: 2026-08-30
+updated: 2026-09-06
 status: draft
 ---
 # Hồ sơ chủ nhân — "AI của tôi"
 
 ## Lĩnh vực quan tâm & chuyên môn
-*   **AI, RAG & Đồ thị tri thức (Knowledge Graph)**: 
-    *   Nghiên cứu sâu các biến thể RAG tiên tiến (Modular RAG, Corrective RAG, Self-RAG, FLARE, Agentic RAG, A-RAG, Advanced RAG, Cache-Augmented Generation - CAG).
-    *   Tìm hiểu GraphRAG (thuật toán Leiden, cấu trúc cộng đồng - community structure, 4-Signal Relevance Model và Phân tích Đồ thị Tri thức).
-    *   Đặc biệt quan tâm đến **LLM-Wiki Pattern** (theo ý tưởng của Andrej Karpathy) và các bản triển khai Wiki Compiler (như của atomicstrata, ussumant, zhangpelf, nashsu, lucasastorian).
-    *   Nghiên cứu thuật toán biên dịch tài liệu thô **WiCER** (BatchWiCER, Online WiCER, cơ chế Fact Pinning) và cơ sở dữ liệu đồ thị FalkorDB.
+*   **AI, RAG & Đồ thị tri thức (Knowledge Graph)**: Nghiên cứu sâu các biến thể RAG tiên tiến (Modular RAG, Corrective RAG, Self-RAG, FLARE, Agentic RAG, A-RAG, Advanced RAG, Cache-Augmented Generation - CAG). Tìm hiểu GraphRAG (thuật toán Leiden, cấu trúc cộng đồng - community structure, 4-Signal Relevance Model và Phân tích Đồ thị Tri thức). Đặc biệt quan tâm đến LLM-Wiki Pattern (theo ý tưởng của Andrej Karpathy) và các bản triển khai Wiki Compiler. Nghiên cứu thuật toán biên dịch tài liệu thô WiCER (BatchWiCER, Online WiCER, cơ chế Fact Pinning) và cơ sở dữ liệu đồ thị FalkorDB.
 *   **Hệ thống bộ nhớ AI (Agentic Memory)**: Nghiên cứu sâu về Mem0 và A-MEM (Agentic Memory, arXiv 2502.12110) để xây dựng cơ chế tiến hóa bộ nhớ (Memory Evolution) với 8 trường hợp xử lý cụ thể (ADD, MERGE, Re-ingest, NOOP, Mâu thuẫn, Supersede, Evolve, Propagation).
 *   **Nén ngữ cảnh & Tối ưu hóa KV Cache**: Nghiên cứu các kỹ thuật nén ngữ cảnh (Context Compression, Amortized Compression, Cartridges, Attention Matching, Chunk Compression, Disposable LoRA module, Latent Context Language Models - LCLMs) nhằm giải quyết nút thắt cổ chai ngữ cảnh (Context Bottleneck), hiện tượng Attention Dilution và tối ưu hóa phần cứng (FlashAttention, Encoder-decoder compressor).
 *   **Quản lý tri thức cá nhân (PKM)**: Tổ chức tri thức bằng Obsidian + LLM, mô hình Hai Hầm chứa (Two-Vault Model), phương pháp Zettelkasten, kỹ thuật lặp lại ngắt quãng (Spaced repetition) và các công cụ truy vấn như Dataview, plugin Bases.
@@ -54,4 +50,4 @@ status: draft
 *   *(Suy luận)* Theo dõi và thử nghiệm các công cụ thu thập dữ liệu mạng xã hội (như MediaCrawler để cào dữ liệu Tiểu Hồng Thư) và các nền tảng phát triển ứng dụng desktop bằng Deno.
 
 ---
-*Tự sinh từ vault 2026-08-30 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*
+*Tự sinh từ vault 2026-09-06 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*

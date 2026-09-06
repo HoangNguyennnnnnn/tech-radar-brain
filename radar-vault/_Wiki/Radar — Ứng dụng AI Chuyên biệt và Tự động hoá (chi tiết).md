@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-09-04
+updated: '2026-09-06'
 ---
 
 # Ứng dụng AI Chuyên biệt và Tự động hoá — Chi tiết
@@ -29,3 +29,6 @@ updated: 2026-09-04
 - [[2026-09-04_radar_shaxiuXianyuAutoAgent|shaxiu/XianyuAutoAgent]] · [link](https://github.com/shaxiu/XianyuAutoAgent)
 - [[2026-09-04_radar_sngyaiSequoia-X|sngyai/Sequoia-X]] · [link](https://github.com/sngyai/Sequoia-X)
 - [[2026-09-03_radar_apurvsinghgautamrobin|apurvsinghgautam/robin]] · [link](https://github.com/apurvsinghgautam/robin)
+
+## Liên quan
+- [[Radar — AI và Tự động hóa Công việc Văn phòng-Dịch vụ]]

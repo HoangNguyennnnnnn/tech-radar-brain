@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-05'
+updated: '2026-09-06'
 ---
 
 # Nghiên cứu & Đào tạo AI
@@ -23,7 +23,7 @@ updated: '2026-09-05'
 ## Điểm chính
 
 - Các dự án giáo dục từ cơ bản đến nâng cao giúp người dùng hiểu sâu về LLM (MiniMind, Hello-Agents, 30 Days of Python).
-- Công nghệ AI đang được ứng dụng mạnh mẽ vào các lĩnh vực đặc thù: Digital Human ([[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI|LiveTalking]]), Deepfake (Deep-Live-Cam), và OSINT ([[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá|Robin]]).
+- Công nghệ AI đang được ứng dụng mạnh mẽ vào các lĩnh vực đặc thù: Digital Human ([[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI|LiveTalking]]), Deepfake ([[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI|Deep-Live-Cam]]), và OSINT ([[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá|Robin]]).
 - Xu hướng "AI-native": Xây dựng ứng dụng dựa trên khả năng suy luận của LLM thay vì chỉ dùng API đơn thuần.
 
 ## Chi tiết
@@ -45,6 +45,7 @@ updated: '2026-09-05'
 - [[2026-09-03_radar_apurvsinghgautamrobin|apurvsinghgautam/robin]] · [link](https://github.com/apurvsinghgautam/robin)
 
 ## Liên quan
+- [[Radar — Nghiên cứu và Phát triển Mô hình AI]]
 - [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]]
 - [[Radar — AI Agent trong Giáo dục và Lập trình]]
 - [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &]]

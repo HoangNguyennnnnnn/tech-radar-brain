@@ -2,7 +2,7 @@
 aliases:
 - Hạ tầng Trung tâm Dữ liệu
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

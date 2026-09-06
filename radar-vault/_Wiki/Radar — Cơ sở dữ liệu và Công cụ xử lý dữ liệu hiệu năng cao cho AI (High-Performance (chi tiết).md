@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-31'
+updated: '2026-09-06'
 ---
 
 # Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance — Chi tiết
@@ -26,4 +26,5 @@ updated: '2026-08-31'
 - [[2026-08-06_radar_FalkorDBFalkorDB|FalkorDB/FalkorDB]] · [link](https://github.com/FalkorDB/FalkorDB)
 
 ## Liên quan
+- [[Radar — AI và Tối ưu hóa Dữ liệu-Lưu trữ]]
 - [[Radar — Cơ sở dữ liệu & Hạ tầng tìm kiếm cho AI]]

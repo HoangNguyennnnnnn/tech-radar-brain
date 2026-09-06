@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-20
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-09-06'
 ---
 
 # Giao diện điều khiển & Nền tảng quản lý AI Agent — Chi tiết
@@ -30,3 +34,6 @@ source_count: 7
 - [[2026-08-20_radar_aaif-goosegoose|aaif-goose/goose]] · [link](https://github.com/aaif-goose/goose)
 - [[2026-08-18_radar_Gitlawbopenclaude|Gitlawb/openclaude]] · [link](https://github.com/Gitlawb/openclaude)
 - [[2026-08-17_radar_chaitanyagirimunder-difflin|chaitanyagiri/munder-difflin]] · [link](https://github.com/chaitanyagiri/munder-difflin)
+
+## Liên quan
+- [[Radar — AI và Tương tác Người dùng-Giao diện]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-31'
+updated: '2026-09-06'
 ---
 
 # Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ
@@ -42,6 +42,7 @@ updated: '2026-08-31'
 - [[2026-08-28_radar_directusdirectus|directus/directus]] · [link](https://github.com/directus/directus)
 
 ## Liên quan
+- [[Radar — AI và Tối ưu hóa Dữ liệu-Lưu trữ]]
 - [[Radar — Cơ sở dữ liệu & Hạ tầng tìm kiếm cho AI]]
 - [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao]]
 - [[Radar — Hạ tầng dữ liệu & AI Inference]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-08'
+updated: '2026-09-06'
 ---
 
 # Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-08-08'
 - [[2026-08-06_radar_huangruitengloopx|huangruiteng/loopx]] · [link](https://github.com/huangruiteng/loopx)
 
 ## Liên quan
+- [[Radar — Quản lý và Tối ưu hóa Mã nguồn và Môi trường Phát triển]]
 - [[Radar — Công nghệ Quản lý Ngữ cảnh và Bản đồ Tri thức cho AI (Context Engineering)]]

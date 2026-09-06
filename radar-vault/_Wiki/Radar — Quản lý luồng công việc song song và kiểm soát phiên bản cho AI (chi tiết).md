@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-28
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-09-06'
 ---
 
 # Quản lý luồng công việc song song và kiểm soát phiên bản cho AI — Chi tiết
@@ -24,3 +28,6 @@ Khi các AI Agent có khả năng xử lý các tác vụ dài hạn mà không 
 - [[2026-07-28_radar_raineworkmux|raine/workmux]] · [link](https://github.com/raine/workmux)
 - [[2026-07-27_radar_max-sixtyworktrunk|max-sixty/worktrunk]] · [link](https://github.com/max-sixty/worktrunk)
 - [[2026-07-27_radar_gitbutlerappgitbutler|gitbutlerapp/gitbutler]] · [link](https://github.com/gitbutlerapp/gitbutler)
+
+## Liên quan
+- [[Radar — Quản lý và Tối ưu hóa Mã nguồn và Môi trường Phát triển]]

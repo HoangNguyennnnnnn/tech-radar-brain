@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-09-06
+updated: '2026-09-07'
 ---
 
 # Nghiên cứu và Phát triển Mô hình AI — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-09-06
 - [[2026-09-04_radar_lightningpixelmodly|lightningpixel/modly]] · [link](https://github.com/lightningpixel/modly)
 - [[2026-09-04_radar_lipkuLiveTalking|lipku/LiveTalking]] · [link](https://github.com/lipku/LiveTalking)
 - [[2026-09-04_radar_hacksiderDeep-Live-Cam|hacksider/Deep-Live-Cam]] · [link](https://github.com/hacksider/Deep-Live-Cam)
+
+## Liên quan
+- [[Radar — Tài liệu, Học tập và Nghiên cứu Công nghệ (Learning, Datasets & Benchmarks)]]

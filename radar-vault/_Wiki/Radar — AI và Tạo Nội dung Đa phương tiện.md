@@ -21,7 +21,7 @@ updated: '2026-09-06'
 ## Điểm chính
 
 - Các dự án sử dụng AI để tạo ra nội dung đa phương tiện, bao gồm mô hình 3D từ hình ảnh, [[Radar — Nghiên cứu và Phát triển Mô hình AI|digital human]] thời gian thực và deepfake video.
-- **Image-to-3D (43)**: Công cụ tạo mô hình 3D từ ảnh hoặc prompt bằng AI cục bộ.
+- **[[Radar — Nghiên cứu và Phát triển Mô hình AI|Image-to-3D]] (43)**: Công cụ tạo mô hình 3D từ ảnh hoặc prompt bằng AI cục bộ.
 - **Digital Human (53)**: Engine digital human tương tác thời gian thực.
 - **Deepfake (58)**: Phần mềm deepfake video thời gian thực.
 

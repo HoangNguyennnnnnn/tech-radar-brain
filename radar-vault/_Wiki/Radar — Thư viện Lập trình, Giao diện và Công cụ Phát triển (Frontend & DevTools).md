@@ -7,7 +7,10 @@ aliases:
 - Pingora
 - mise
 - Fresh IDE
-source_count: 14
+- GPUI Kit
+- shadcn/ui
+- Libraries.dev
+source_count: 18
 status: draft
 tags:
 - type/radar
@@ -15,26 +18,29 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-06'
+updated: '2026-09-07'
 ---
 
 # Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)
 
-> 📄 Thông tin · 14 nguồn · 🗓 🆕 Mới 2026-08-02
+> 📄 Thông tin · 18 nguồn · 🗓 🔄 Cập nhật 2026-09-07
 
 ## Điểm chính
 
-- GPUI Component cung cấp hơn 60 thành phần giao diện desktop đa nền tảng viết bằng Rust, lấy cảm hứng từ Zed editor.
-- Slint là bộ công cụ GUI khai báo gọn nhẹ cho Rust, C++, JS và Python, tối ưu cho cả hệ thống nhúng và desktop.
-- Streamlit và Storybook tiếp tục là tiêu chuẩn để xây dựng nhanh ứng dụng dữ liệu Python và thử nghiệm component UI cô lập.
-- Cloudflare Pingora cung cấp framework Rust hiệu năng cao để xây dựng các dịch vụ mạng và proxy an toàn bộ nhớ.
-- Các công cụ CLI như mise (quản lý môi trường/tác vụ) và Fresh (IDE terminal không cấu hình) tối ưu hóa hiệu suất lập trình.
+- Slint là bộ công cụ GUI khai báo mã nguồn mở, hỗ trợ Rust, C++, JS và Python, tối ưu cho các hệ thống nhúng và máy tính để bàn gọn nhẹ.
+- GPUI Kit mang lại giải pháp xây dựng ứng dụng desktop hiệu năng cao bằng Rust với tốc độ 120 FPS, hỗ trợ hơn 60 thành phần UI và mở rộng bằng JS.
+- shadcn/ui tiếp tục là nền tảng phân phối mã nguồn mở phổ biến cho các thành phần giao diện đẹp mắt và dễ tùy biến.
+- Libraries.dev giới thiệu các thư viện React UI chất lượng cao (như Border beam, Orbs, Gooey) thiết kế riêng cho các giao diện AI agent.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools) (chi tiết)|Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools) — chi tiết]]
 
-## Nguồn (14)
+## Nguồn (18)
+- [[2026-09-07_radar_JakubantalikLibrariesdev|Jakubantalik/Libraries.dev]] · [link](https://github.com/Jakubantalik/Libraries.dev)
+- [[2026-09-07_radar_slint-uislint|slint-ui/slint]] · [link](https://github.com/slint-ui/slint)
+- [[2026-09-06_radar_shadcn-uiui|shadcn-ui/ui]] · [link](https://github.com/shadcn-ui/ui)
+- [[2026-09-06_radar_longbridgegpui-kit|longbridge/gpui-kit]] · [link](https://github.com/longbridge/gpui-kit)
 - [[2026-08-02_radar_fingerprintjsfingerprintjs|fingerprintjs/fingerprintjs]] · [link](https://github.com/fingerprintjs/fingerprintjs)
 - [[2026-08-02_radar_sinelawfresh|sinelaw/fresh]] · [link](https://github.com/sinelaw/fresh)
 - [[2026-08-02_radar_bruitssatteri|bruits/satteri]] · [link](https://github.com/bruits/satteri)
@@ -51,7 +57,6 @@ updated: '2026-09-06'
 - [[2026-08-01_radar_cloudflarepingora|cloudflare/pingora]] · [link](https://github.com/cloudflare/pingora)
 
 ## Liên quan
-- [[Radar — Phát triển Giao diện Người dùng và Ứng dụng Desktop]]
-- [[Radar — Công cụ phát triển & Quản lý hệ thống]]
-- [[Radar — Framework & Công cụ phát triển phần mềm]]
-- [[Radar — Framework & Công cụ phát triển phần mềm (chi tiết)]]
+- [[Radar — -Công cụ phát triển & Framework Rust-]]
+- [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits (chi tiết)]]
+- [[Radar — Phát triển Giao diện Người dùng và Ứng dụng Desktop (chi tiết)]]

@@ -20,7 +20,7 @@ updated: '2026-09-06'
 ## Điểm chính
 
 - Các dự án cung cấp các công cụ để AI agents tương tác và tự động hóa các tác vụ trên trình duyệt web.
-- **agent-browser (39)**: CLI tự động hóa trình duyệt cho AI agents.
+- **[[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|agent-browser]] (39)**: CLI tự động hóa trình duyệt cho AI agents.
 - **[[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|BrowserOS]] (49)**: Trình duyệt agentic mã nguồn mở, cho phép AI agents thực hiện các tác vụ web.
 
 ## Chi tiết

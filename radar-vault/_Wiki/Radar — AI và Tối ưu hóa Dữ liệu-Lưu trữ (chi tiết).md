@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-06
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-07'
 ---
 
 # AI và Tối ưu hóa Dữ liệu/Lưu trữ — Chi tiết
@@ -20,3 +24,6 @@ Dưới đây là bản tổng hợp đã được tích hợp và cập nhật:
 ## Nguồn (2)
 - [[2026-09-06_radar_GreptimeTeamgreptimedb|GreptimeTeam/greptimedb]] · [link](https://github.com/GreptimeTeam/greptimedb)
 - [[2026-09-05_radar_rustfsrustfs|rustfs/rustfs]] · [link](https://github.com/rustfs/rustfs)
+
+## Liên quan
+- [[Radar — Cơ sở hạ tầng dữ liệu và Tối ưu hóa hiệu năng AI (Databases & High-Performance]]

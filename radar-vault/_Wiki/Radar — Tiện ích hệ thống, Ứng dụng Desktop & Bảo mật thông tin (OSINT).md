@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-15'
+updated: '2026-09-07'
 ---
 
 # Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)
@@ -51,6 +51,7 @@ updated: '2026-08-15'
 - [[2026-08-11_radar_jtrookanata|jtroo/kanata]] · [link](https://github.com/jtroo/kanata)
 
 ## Liên quan
+- [[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết)]]
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
 - [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]

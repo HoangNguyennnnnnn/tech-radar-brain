@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-06'
+updated: '2026-09-07'
 ---
 
 # Nghiên cứu và Phát triển Mô hình AI
@@ -27,7 +27,7 @@ updated: '2026-09-06'
 - **WeatherNext (14)**: Mô hình dự báo thời tiết toàn cầu, tầm trung của Google DeepMind và Google Research.
 - **Miles (19)**: Framework reinforcement learning cho post-training mô hình quy mô lớn.
 - **Deepfake/Face Swap (58, 53)**: Các công cụ tạo deepfake và [[Radar — AI và Tạo Nội dung Đa phương tiện|digital human]] thời gian thực.
-- **Image-to-3D (43)**: Công cụ tạo mô hình 3D từ ảnh hoặc prompt bằng AI cục bộ.
+- **[[Radar — AI và Tạo Nội dung Đa phương tiện|Image-to-3D]] (43)**: Công cụ tạo mô hình 3D từ ảnh hoặc prompt bằng AI cục bộ.
 
 ## Chi tiết
 
@@ -42,6 +42,7 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_hacksiderDeep-Live-Cam|hacksider/Deep-Live-Cam]] · [link](https://github.com/hacksider/Deep-Live-Cam)
 
 ## Liên quan
+- [[Radar — Tài liệu, Học tập và Nghiên cứu Công nghệ (Learning, Datasets & Benchmarks)]]
 - [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]]
 - [[Radar — Mô hình nền tảng và Khung huấn luyện AI]]
 - [[Radar — Nghiên cứu & Đào tạo AI]]

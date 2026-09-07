@@ -21,7 +21,7 @@ updated: '2026-08-21'
 
 ## Điểm chính
 
-- AutoGPT tiếp tục phát triển nền tảng mã nguồn mở cho phép xây dựng, triển khai và chạy các AI Agent tự động hóa quy trình qua giao diện kéo thả hoặc ngôn ngữ tự nhiên.
+- [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)|AutoGPT]] tiếp tục phát triển nền tảng mã nguồn mở cho phép xây dựng, triển khai và chạy các AI Agent tự động hóa quy trình qua giao diện kéo thả hoặc ngôn ngữ tự nhiên.
 - Dự án ai-agents-from-zero cung cấp lộ trình học tập và thực chiến AI Agent hệ thống nhất năm 2026 bằng tiếng Trung, tập trung vào hệ sinh thái Python.
 - Weft giới thiệu một ngôn ngữ lập trình thử nghiệm (POC) chuyên biệt cho việc điều phối và thực thi bền bỉ các hệ thống AI.
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|SkyRL]] ra mắt thư viện [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)|học tăng cường (Reinforcement Learning)]] toàn diện và mô-đun hóa dành riêng cho các mô hình ngôn ngữ lớn (LLM).

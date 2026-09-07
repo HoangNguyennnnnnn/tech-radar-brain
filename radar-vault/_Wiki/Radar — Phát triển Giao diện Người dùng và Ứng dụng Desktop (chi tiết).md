@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-06
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-07'
 ---
 
 # Phát triển Giao diện Người dùng và Ứng dụng Desktop — Chi tiết
@@ -20,3 +24,6 @@ source_count: 3
 - [[2026-09-06_radar_longbridgegpui-kit|longbridge/gpui-kit]] · [link](https://github.com/longbridge/gpui-kit)
 - [[2026-09-05_radar_SimoHyperslimusic|SimoHypers/limusic]] · [link](https://github.com/SimoHypers/limusic)
 - [[2026-09-04_radar_emilkegui|emilk/egui]] · [link](https://github.com/emilk/egui)
+
+## Liên quan
+- [[Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)]]

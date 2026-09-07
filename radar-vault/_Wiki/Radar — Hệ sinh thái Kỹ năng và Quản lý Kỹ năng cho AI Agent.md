@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-06'
+updated: '2026-09-07'
 ---
 
 # Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent
@@ -44,6 +44,7 @@ updated: '2026-09-06'
 - [[2026-08-27_radar_DietrichGebertponytail|DietrichGebert/ponytail]] · [link](https://github.com/DietrichGebert/ponytail)
 
 ## Liên quan
+- [[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent]]
 - [[Radar — Agent Skills và Công cụ Phát triển AI]]
 - [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]

@@ -3,7 +3,7 @@ aliases:
 - Tin tức Công nghệ
 - Tài chính nổi bật khác
 source_count: 16
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

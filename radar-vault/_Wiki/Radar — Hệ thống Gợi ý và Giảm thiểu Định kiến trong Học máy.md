@@ -3,7 +3,7 @@ aliases:
 - Hệ thống Gợi ý
 - Giảm thiểu Định kiến trong Học máy
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

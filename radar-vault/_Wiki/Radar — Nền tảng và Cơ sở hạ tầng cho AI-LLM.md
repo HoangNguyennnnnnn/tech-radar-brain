@@ -27,7 +27,7 @@ updated: '2026-09-06'
 - **Open Brain (5)**: Lớp hạ tầng cho tư duy, kết nối nhiều AI tools với một bộ nhớ bền vững duy nhất.
 - **SGLang (8)**: Framework phục vụ hiệu năng cao cho LLM và multimodal models.
 - **Miles (19)**: Framework reinforcement learning cho post-training mô hình quy mô lớn.
-- **[[Radar — AI và Tối ưu hóa Dữ liệu-Lưu trữ|GreptimeDB]] (6)**: Cơ sở dữ liệu observability mã nguồn mở cho metrics, logs, và traces.
+- **[[Radar — AI và Tối ưu hóa Dữ liệu-Lưu trữ|GreptimeDB]] (6)**: Cơ sở dữ liệu [[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu|observability]] mã nguồn mở cho metrics, logs, và traces.
 - **RustFS (21)**: Hệ thống lưu trữ object hiệu năng cao, tương thích S3, viết bằng Rust.
 - **SIE (56)**: Máy chủ inference mã nguồn mở và cụm sản xuất cho các mô hình AI.
 

@@ -16,7 +16,7 @@ updated: 2026-09-06
 
 ## Tổng hợp đầy đủ
 
-- **eriklindernoren/[[Radar — Công cụ và Thư viện Lập trình|ML-From-Scratch]] (9)**: Triển khai các mô hình và thuật toán Machine Learning cơ bản từ đầu bằng NumPy, tập trung vào tính minh bạch và dễ tiếp cận.
+- **eriklindernoren/[[Radar — Công cụ và Thư viện Lập trình|ML-From-Scratch]] (9)**: Triển khai các mô hình và thuật toán [[Radar — Ứng dụng AI trong Tài chính & Giao dịch định lượng|Machine Learning]] cơ bản từ đầu bằng NumPy, tập trung vào tính minh bạch và dễ tiếp cận.
 - **rust-unofficial/awesome-rust (23)**: Một danh sách được tuyển chọn các mã nguồn và tài nguyên Rust, bao gồm các ứng dụng, công cụ phát triển và thư viện.
 - **fmtlib/fmt (42)**: {fmt} là một thư viện định dạng mã nguồn mở, cung cấp giải pháp thay thế nhanh và an toàn cho C stdio và C++ iostreams, với cú pháp tương tự Python format và hiệu năng cao.
 - **fujiapple852/trippy (50)**: Trippy là một công cụ chẩn đoán mạng kết hợp chức năng của traceroute và ping, được thiết kế để hỗ trợ phân tích các vấn đề mạng.

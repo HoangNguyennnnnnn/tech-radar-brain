@@ -30,7 +30,7 @@ updated: '2026-09-06'
 - **MathModelAgent (10)**: Agent chuyên dụng cho mô hình toán học, bao gồm cả việc viết code.
 - **AI-DLC (25)**: Quy trình làm việc thích ứng cho AI coding agents.
 - **DeepSWE (27)**: Benchmark đo lường coding agents trên các tác vụ kỹ thuật phần mềm dài hạn.
-- **Agent Skills (28)**, **Skills Hub (29)**: Công cụ quản lý và triển khai các kỹ năng cho AI coding agents.
+- **Agent Skills (28)**, **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|Skills Hub]] (29)**: Công cụ quản lý và triển khai các kỹ năng cho AI coding agents.
 - **GEO-SEO (38)**: Kỹ năng SEO cho Claude Code.
 - **NotebookLM (41)**: API cho Google Gemini Notebook, tích hợp với các agent lập trình.
 - **Hello-Agents (46)**: Hướng dẫn xây dựng [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]], bao gồm các khía cạnh lập trình.

@@ -10,7 +10,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-06'
+updated: '2026-09-07'
 ---
 
 # AI và Tối ưu hóa Dữ liệu/Lưu trữ
@@ -32,6 +32,7 @@ updated: '2026-09-06'
 - [[2026-09-05_radar_rustfsrustfs|rustfs/rustfs]] · [link](https://github.com/rustfs/rustfs)
 
 ## Liên quan
+- [[Radar — Cơ sở hạ tầng dữ liệu và Tối ưu hóa hiệu năng AI (Databases & High-Performance]]
 - [[Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance (chi tiết)]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI (chi tiết)]]
 - [[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ]]

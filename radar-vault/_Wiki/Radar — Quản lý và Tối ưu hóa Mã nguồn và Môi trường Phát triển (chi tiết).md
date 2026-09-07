@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-06
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-09-06
 ---
 
 # Quản lý và Tối ưu hóa Mã nguồn và Môi trường Phát triển — Chi tiết
@@ -25,7 +29,7 @@ source_count: 15
 - **qufei1993/skills-hub (29)**: Ứng dụng desktop đa nền tảng để quản lý Agent Skills, đồng bộ chúng tới nhiều công cụ AI coding.
 - **vercel-labs/portless (37)**: Thay thế số cổng bằng URL local có tên ổn định, cho cả người dùng và agent.
 - **vercel-labs/agent-browser (39)**: CLI tự động hóa trình duyệt cho AI agents, viết bằng Rust.
-- **teng-lin/notebooklm-py (41)**: Python API không chính thức và kỹ năng agentic cho Google Gemini Notebook, cung cấp quyền truy cập chương trình đầy đủ.
+- **teng-lin/[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|notebooklm-py]] (41)**: Python API không chính thức và kỹ năng agentic cho Google Gemini Notebook, cung cấp quyền truy cập chương trình đầy đủ.
 - **pnpm/pnpm (45)**: Trình quản lý gói nhanh, hiệu quả dung lượng đĩa, và nghiêm ngặt.
 - **earendil-works/pi (48)**: Bộ công cụ AI agent bao gồm API LLM thống nhất, vòng lặp agent, TUI, và CLI coding agent.
 - **browseros-ai/BrowserOS (49)**: Trình duyệt agentic mã nguồn mở, cho phép AI agents thực hiện các tác vụ web.

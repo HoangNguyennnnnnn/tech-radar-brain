@@ -3091,3 +3091,27 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-06] link | 29 link / 26 trang
 → cascade T0/T1 · 416 gray
+
+## [2026-09-07] radar | 6 note
+→ mode=llm · 1 cập nhật · 5 archived
+
+## [2026-09-07] evolve | Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)
+→ nối Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình, Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết), Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent
+
+## [2026-09-07] evolve | Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent
+→ nối Radar — Agent Skills và Công cụ Phát triển AI, Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent, Radar — Agent Skills và Công cụ Phát triển AI (chi tiết)
+
+## [2026-09-07] evolve | Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)
+→ nối Radar — Phát triển Giao diện Người dùng và Ứng dụng Desktop (chi tiết), Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits (chi tiết), Radar — -Công cụ phát triển & Framework Rust-
+
+## [2026-09-07] evolve | Radar — Cơ sở hạ tầng dữ liệu và Tối ưu hóa hiệu năng AI (Databases & High-Performance
+→ nối Radar — AI và Tối ưu hóa Dữ liệu-Lưu trữ, Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance (chi tiết), Radar — AI và Tối ưu hóa Dữ liệu-Lưu trữ (chi tiết)
+
+## [2026-09-07] evolve | Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source
+→ nối Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT), Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống, Radar — Ứng dụng tiện ích và công cụ cục bộ cho người dùng
+
+## [2026-09-07] evolve | Radar — Tài liệu, Học tập và Nghiên cứu Công nghệ (Learning, Datasets & Benchmarks)
+→ nối Radar — Nghiên cứu và Phát triển Mô hình AI, Radar — Nghiên cứu và Phát triển Mô hình AI (chi tiết), Radar — Mô hình AI chuyên biệt, Framework & Đánh giá hiệu năng
+
+## [2026-09-07] link | 25 link / 25 trang
+→ cascade T0/T1 · 428 gray

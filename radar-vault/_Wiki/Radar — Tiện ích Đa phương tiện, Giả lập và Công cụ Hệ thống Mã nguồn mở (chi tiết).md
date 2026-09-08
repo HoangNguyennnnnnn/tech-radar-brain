@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-01
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-08'
 ---
 
 # Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở — Chi tiết
@@ -40,3 +44,6 @@ source_count: 13
 - [[2026-09-01_radar_majdipatool|majd/ipatool]] · [link](https://github.com/majd/ipatool)
 - [[2026-08-31_radar_ramensoftwarewindhawk|ramensoftware/windhawk]] · [link](https://github.com/ramensoftware/windhawk)
 - [[2026-08-31_radar_harry0703MoneyPrinterTurbo|harry0703/MoneyPrinterTurbo]] · [link](https://github.com/harry0703/MoneyPrinterTurbo)
+
+## Liên quan
+- [[Radar — Công cụ tiện ích & Hệ thống]]

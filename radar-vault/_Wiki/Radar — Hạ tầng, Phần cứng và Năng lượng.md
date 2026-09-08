@@ -2,7 +2,7 @@
 aliases:
 - Năng lượng
 source_count: 25
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

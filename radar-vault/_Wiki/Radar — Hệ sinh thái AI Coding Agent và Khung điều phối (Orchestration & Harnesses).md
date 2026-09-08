@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-07'
+updated: '2026-09-08'
 ---
 
 # Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)
@@ -47,6 +47,7 @@ updated: '2026-09-07'
 - [[2026-09-05_radar_awslabsaidlc-workflows|awslabs/aidlc-workflows]] · [link](https://github.com/awslabs/aidlc-workflows)
 
 ## Liên quan
+- [[Radar — AI Coding Agents & Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

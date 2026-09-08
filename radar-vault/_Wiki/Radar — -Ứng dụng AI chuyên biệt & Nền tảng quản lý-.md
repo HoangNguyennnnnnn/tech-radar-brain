@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-17'
+updated: '2026-09-08'
 ---
 
 # <Ứng dụng AI chuyên biệt & Nền tảng quản lý>
@@ -49,6 +49,7 @@ updated: '2026-08-17'
 - [[2026-08-05_radar_karakeep-appkarakeep|karakeep-app/karakeep]] · [link](https://github.com/karakeep-app/karakeep)
 
 ## Liên quan
+- [[Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học]]
 - [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]
 - [[Radar — Hệ thống CRM mã nguồn mở hướng AI]]
 - [[Radar — Tự động hóa UI dựa trên thị giác máy tính]]

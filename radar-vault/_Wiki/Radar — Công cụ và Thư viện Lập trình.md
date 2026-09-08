@@ -22,7 +22,7 @@ updated: '2026-09-06'
 
 ## Điểm chính
 
-- Các dự án cung cấp các thư viện và công cụ lập trình hữu ích, tập trung vào Machine Learning, Rust, và các công cụ mạng.
+- Các dự án cung cấp các thư viện và công cụ lập trình hữu ích, tập trung vào [[Radar — Ứng dụng AI trong Tài chính & Giao dịch định lượng|Machine Learning]], Rust, và các công cụ mạng.
 - **[[Radar — Tài liệu, Học tập và Nghiên cứu Công nghệ (Learning, Datasets & Benchmarks)|ML-From-Scratch]] (9)**: Triển khai các mô hình Machine Learning từ đầu bằng NumPy.
 - **Awesome Rust (23)**: Danh sách curated các mã nguồn và tài nguyên Rust.
 - **fmtlib (42)**: Thư viện định dạng hiện đại, nhanh và an toàn cho C++.

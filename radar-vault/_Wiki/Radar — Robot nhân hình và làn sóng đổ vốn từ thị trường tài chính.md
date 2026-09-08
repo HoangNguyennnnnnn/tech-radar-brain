@@ -3,7 +3,7 @@ aliases:
 - Robot nhân hình
 - làn sóng đổ vốn từ thị trường tài chính
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -17,7 +17,7 @@ updated: 2026-08-02
 ## Tổng hợp đầy đủ
 
 - **Đột phá trong kiến trúc cơ sở dữ liệu**:
-  - **[[Radar — Cơ sở dữ liệu và Công nghệ Backend Nguồn mở|Turso]]** (bài 17) hướng tới mục tiêu trở thành "LLVM của thế giới cơ sở dữ liệu" bằng cách sử dụng một lõi ảo hóa duy nhất (VDBE) nhưng hỗ trợ nhiều ngôn ngữ truy vấn. Hiện tại, ngoài SQLite, Turso đã thử nghiệm thành công frontend Postgres.
+  - **[[Radar — Cơ sở dữ liệu và Công nghệ Backend Nguồn mở|Turso]]** (bài 17) hướng tới mục tiêu trở thành "[[Radar — Hạ tầng & Framework phát triển phần mềm|LLVM]] của thế giới cơ sở dữ liệu" bằng cách sử dụng một lõi ảo hóa duy nhất (VDBE) nhưng hỗ trợ nhiều ngôn ngữ truy vấn. Hiện tại, ngoài SQLite, Turso đã thử nghiệm thành công frontend Postgres.
   - **SpacetimeDB** (bài 57) giới thiệu kiến trúc độc đáo: nhà phát triển viết schema và logic bằng Rust, C#, TS hoặc C++, sau đó biên dịch và chạy trực tiếp bên trong DB. Trình khách (client) kết nối thẳng tới DB, loại bỏ hoàn toàn nhu cầu về web server, container hay Kubernetes trung gian.
 - **Hạ tầng Backend và CMS thế hệ mới**:
   - **Appwrite** (bài 2) tích hợp sẵn xác thực (Auth), cơ sở dữ liệu, lưu trữ, hàm đám mây (Functions) và hosting trong một nền tảng duy nhất, hỗ trợ cả bản tự vận hành ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]).

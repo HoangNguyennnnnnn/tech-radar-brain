@@ -28,7 +28,7 @@ updated: 2026-09-06
 - **addyosmani/agent-skills (28)**: Agent Skills là các kỹ năng kỹ thuật cấp sản xuất cho AI coding agents, đóng gói các quy trình làm việc, cổng chất lượng và các thực hành tốt nhất.
 - **qufei1993/skills-hub (29)**: Ứng dụng desktop đa nền tảng để quản lý Agent Skills, đồng bộ chúng tới nhiều công cụ AI coding.
 - **vercel-labs/portless (37)**: Thay thế số cổng bằng URL local có tên ổn định, cho cả người dùng và agent.
-- **vercel-labs/agent-browser (39)**: CLI tự động hóa trình duyệt cho AI agents, viết bằng Rust.
+- **[[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI|vercel]]-labs/agent-browser (39)**: CLI tự động hóa trình duyệt cho AI agents, viết bằng Rust.
 - **teng-lin/[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|notebooklm-py]] (41)**: Python API không chính thức và kỹ năng agentic cho Google Gemini Notebook, cung cấp quyền truy cập chương trình đầy đủ.
 - **pnpm/pnpm (45)**: Trình quản lý gói nhanh, hiệu quả dung lượng đĩa, và nghiêm ngặt.
 - **earendil-works/pi (48)**: Bộ công cụ AI agent bao gồm API LLM thống nhất, vòng lặp agent, TUI, và CLI coding agent.

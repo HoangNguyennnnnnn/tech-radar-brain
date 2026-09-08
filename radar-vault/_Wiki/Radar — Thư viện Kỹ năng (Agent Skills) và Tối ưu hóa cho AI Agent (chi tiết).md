@@ -22,7 +22,7 @@ updated: 2026-09-07
   - **Agent Skills của Addy Osmani** (bài 45) đóng gói các quy trình kỹ thuật chuẩn của kỹ sư cấp cao thành 9 lệnh gạch chéo (như `/spec`, `/plan`, `/build`, `/test`, `/review`, `/ship`) để agent tuân thủ nhất quán qua từng giai đoạn phát triển.
 - **Bộ kỹ năng chuyên ngành**:
   - **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|Everything Claude Code]]** (bài 16) là bộ sưu tập cấu hình, kỹ năng, lệnh và hook được tối ưu hóa cho Claude Code (đạt giải hackathon của Anthropic), tập trung vào tối ưu hóa token, duy trì bộ nhớ và tự động trích xuất mẫu session thành kỹ năng tái sử dụng.
-  - **Text-to-CAD** (bài 24) cung cấp thư viện kỹ năng cho agent trong lĩnh vực CAD, CAE và CAM, cho phép tạo, kiểm tra, tìm kiếm linh kiện STEP, vẽ DXF 2D và viết file cấu trúc robot URDF/SRDF từ mô tả tự nhiên hoặc hình ảnh.
+  - **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|Text-to-CAD]]** (bài 24) cung cấp thư viện kỹ năng cho agent trong lĩnh vực CAD, CAE và CAM, cho phép tạo, kiểm tra, tìm kiếm linh kiện STEP, vẽ DXF 2D và viết file cấu trúc robot URDF/SRDF từ mô tả tự nhiên hoặc hình ảnh.
   - **MathModelAgent** (bài 23) là agent chuyên biệt cho toán mô hình, tự động phân tích đề bài, viết mã (qua local/cloud interpreter), sửa lỗi và xuất ra bài báo cáo hoàn chỉnh đạt chuẩn nộp bài thi.
   - **GEO-first SEO** (bài 55) là kỹ năng tối ưu hóa công cụ tìm kiếm thế hệ mới (Generative Engine Optimization) dành cho Claude Code, giúp tối ưu hóa website để hiển thị tốt trên các công cụ tìm kiếm bằng AI (ChatGPT, Claude, Perplexity, Gemini) thông qua việc chấm điểm trích dẫn và phân tích crawler.
 - **Tích hợp dịch vụ lớn**:

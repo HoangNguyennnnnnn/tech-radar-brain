@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-09
-status: draft
 source_count: 9
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-07-09
 ---
 
 # Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp — Chi tiết

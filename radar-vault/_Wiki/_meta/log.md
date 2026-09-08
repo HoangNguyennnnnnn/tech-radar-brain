@@ -3115,3 +3115,21 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-07] link | 25 link / 25 trang
 → cascade T0/T1 · 428 gray
+
+## [2026-09-08] radar | 4 note
+→ mode=llm · 0 cập nhật · 13 archived
+
+## [2026-09-08] evolve | Radar — AI Coding Agents & Công cụ hỗ trợ lập trình
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent, Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &, Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)
+
+## [2026-09-08] evolve | Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học
+→ nối Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-, Radar — Nghiên cứu và Ứng dụng AI (chi tiết), Radar — Nghiên cứu và Phát triển Mô hình AI
+
+## [2026-09-08] evolve | Radar — Hạ tầng & Framework phát triển phần mềm
+→ nối Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based), Radar — -Công cụ phát triển & Framework Rust-, Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native)
+
+## [2026-09-08] evolve | Radar — Công cụ tiện ích & Hệ thống
+→ nối Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở (chi tiết), Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở (chi tiết), Radar — Công cụ phát triển & Quản lý hệ thống
+
+## [2026-09-08] link | 21 link / 15 trang
+→ cascade T0/T1 · 437 gray

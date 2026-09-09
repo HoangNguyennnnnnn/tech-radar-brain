@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-03
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-09'
 ---
 
 # Tài nguyên học tập, Tuyển dụng & API cộng đồng — Chi tiết
@@ -20,3 +24,6 @@ source_count: 3
 - [[2026-08-03_radar_SimplifyJobsSummer2027-Interns|SimplifyJobs/Summer2027-Internships]] · [link](https://github.com/SimplifyJobs/Summer2027-Internships)
 - [[2026-08-03_radar_microsoftgenerative-ai-for-beg|microsoft/generative-ai-for-beginners]] · [link](https://github.com/microsoft/generative-ai-for-beginners)
 - [[2026-08-02_radar_public-apispublic-apis|public-apis/public-apis]] · [link](https://github.com/public-apis/public-apis)
+
+## Liên quan
+- [[Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên]]

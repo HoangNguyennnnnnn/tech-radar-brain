@@ -3133,3 +3133,27 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-08] link | 21 link / 15 trang
 → cascade T0/T1 · 437 gray
+
+## [2026-09-09] radar | 6 note
+→ mode=llm · 0 cập nhật · 7 archived
+
+## [2026-09-09] evolve | Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent
+→ nối Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-, Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Hệ điều hành và Môi trường quản lý AI Agent
+
+## [2026-09-09] evolve | Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu
+→ nối Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent (chi tiết), Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP), Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent
+
+## [2026-09-09] evolve | Radar — Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI
+→ nối Radar — Công nghệ xử lý Giọng nói, Âm thanh & Dịch thuật (Speech, Audio & Translation), Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật, Radar — Công nghệ Giọng nói, Hình ảnh và Video AI (chi tiết)
+
+## [2026-09-09] evolve | Radar — Phát triển Ứng dụng Giao diện và Đồ họa Hiệu năng cao
+→ nối Radar — Phát triển Giao diện Người dùng và Ứng dụng Desktop (chi tiết), Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools), Radar — -Công cụ phát triển & Framework Rust-
+
+## [2026-09-09] evolve | Radar — Cơ sở dữ liệu, Môi trường Phát triển và Quản lý Hệ thống
+→ nối Radar — Cơ sở hạ tầng dữ liệu và Tối ưu hóa hiệu năng AI (Databases & High-Performance (chi tiết), Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao, Radar — Hạ tầng & Framework phát triển phần mềm (chi tiết)
+
+## [2026-09-09] evolve | Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên
+→ nối Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM, Radar — Tài liệu, Thư viện và Tài nguyên Học tập Công nghệ (chi tiết), Radar — Tài nguyên học tập, Tuyển dụng & API cộng đồng (chi tiết)
+
+## [2026-09-09] link | 10 link / 8 trang
+→ cascade T0/T1 · 441 gray

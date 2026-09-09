@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-25
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-09-09'
 ---
 
 # Tài liệu, Thư viện và Tài nguyên Học tập Công nghệ — Chi tiết
@@ -38,3 +42,6 @@ source_count: 15
 - [[2026-08-24_radar_AnmolSaini16mapcn|AnmolSaini16/mapcn]] · [link](https://github.com/AnmolSaini16/mapcn)
 - [[2026-08-23_radar_starshipstarship|starship/starship]] · [link](https://github.com/starship/starship)
 - [[2026-08-23_radar_swisskyrepoPayloadsAllTheThing|swisskyrepo/PayloadsAllTheThings]] · [link](https://github.com/swisskyrepo/PayloadsAllTheThings)
+
+## Liên quan
+- [[Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên]]

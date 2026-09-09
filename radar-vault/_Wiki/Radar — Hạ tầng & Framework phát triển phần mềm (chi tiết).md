@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-09-08
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: '2026-09-09'
 ---
 
 # Hạ tầng & Framework phát triển phần mềm — Chi tiết
@@ -30,3 +34,6 @@ Hạ tầng phần mềm đang chứng kiến sự thống trị của ngôn ng�
 - [[2026-09-06_radar_sgl-projectsglang|sgl-project/sglang]] · [link](https://github.com/sgl-project/sglang)
 - [[2026-09-06_radar_longbridgegpui-kit|longbridge/gpui-kit]] · [link](https://github.com/longbridge/gpui-kit)
 - [[2026-09-05_radar_rustfsrustfs|rustfs/rustfs]] · [link](https://github.com/rustfs/rustfs)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu, Môi trường Phát triển và Quản lý Hệ thống]]

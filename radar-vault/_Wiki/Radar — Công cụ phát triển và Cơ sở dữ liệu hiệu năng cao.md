@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-30'
+updated: '2026-09-09'
 ---
 
 # Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao
@@ -41,6 +41,7 @@ updated: '2026-08-30'
 - [[2026-08-09_radar_nitrojsnitro|nitrojs/nitro]] · [link](https://github.com/nitrojs/nitro)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu, Môi trường Phát triển và Quản lý Hệ thống]]
 - [[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ]]
 - [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]

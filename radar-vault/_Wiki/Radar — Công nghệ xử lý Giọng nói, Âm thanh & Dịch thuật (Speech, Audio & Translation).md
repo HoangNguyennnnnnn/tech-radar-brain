@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-03'
+updated: '2026-09-09'
 ---
 
 # Công nghệ xử lý Giọng nói, Âm thanh & Dịch thuật (Speech, Audio & Translation)
@@ -41,6 +41,7 @@ updated: '2026-08-03'
 - [[2026-08-02_radar_cjpaisHandy|cjpais/Handy]] · [link](https://github.com/cjpais/Handy)
 
 ## Liên quan
+- [[Radar — Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI]]
 - [[Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ (chi tiết)]]
 - [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI (chi tiết)]]
 - [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI]]

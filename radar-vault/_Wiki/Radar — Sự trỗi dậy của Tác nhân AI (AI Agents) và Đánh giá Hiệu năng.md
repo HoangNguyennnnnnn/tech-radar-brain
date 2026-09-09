@@ -3,7 +3,7 @@ aliases:
 - Sự trỗi dậy của Tác nhân AI (AI Agents)
 - Đánh giá Hiệu năng
 source_count: 10
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

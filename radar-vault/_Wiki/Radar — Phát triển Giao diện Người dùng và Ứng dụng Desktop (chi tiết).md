@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-07'
+updated: '2026-09-09'
 ---
 
 # Phát triển Giao diện Người dùng và Ứng dụng Desktop — Chi tiết
@@ -26,4 +26,5 @@ updated: '2026-09-07'
 - [[2026-09-04_radar_emilkegui|emilk/egui]] · [link](https://github.com/emilk/egui)
 
 ## Liên quan
+- [[Radar — Phát triển Ứng dụng Giao diện và Đồ họa Hiệu năng cao]]
 - [[Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)]]

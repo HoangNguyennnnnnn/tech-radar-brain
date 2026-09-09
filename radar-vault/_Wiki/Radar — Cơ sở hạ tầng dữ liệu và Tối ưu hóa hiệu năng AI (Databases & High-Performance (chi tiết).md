@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-09-07
+updated: '2026-09-09'
 ---
 
 # Cơ sở hạ tầng dữ liệu và Tối ưu hóa hiệu năng AI (Databases & High-Performance — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-09-07
 - [[2026-09-06_radar_sgl-projectsglang|sgl-project/sglang]] · [link](https://github.com/sgl-project/sglang)
 - [[2026-09-05_radar_rustfsrustfs|rustfs/rustfs]] · [link](https://github.com/rustfs/rustfs)
 - [[2026-09-06_radar_GreptimeTeamgreptimedb|GreptimeTeam/greptimedb]] · [link](https://github.com/GreptimeTeam/greptimedb)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu, Môi trường Phát triển và Quản lý Hệ thống]]

@@ -16,7 +16,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-09'
+updated: '2026-09-10'
 ---
 
 # Hạ tầng và Công cụ tối ưu hóa cho AI Agent
@@ -49,6 +49,7 @@ updated: '2026-09-09'
 - [[2026-09-07_radar_WorldFlowAIeverything-claude-c|WorldFlowAI/everything-claude-code]] · [link](https://github.com/WorldFlowAI/everything-claude-code)
 
 ## Liên quan
+- [[Radar — Quản lý hạ tầng & Dịch vụ Web]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]

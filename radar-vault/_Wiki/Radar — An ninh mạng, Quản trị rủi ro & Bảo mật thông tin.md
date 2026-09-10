@@ -3,7 +3,7 @@ aliases:
 - Quản trị rủi ro
 - Bảo mật thông tin
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

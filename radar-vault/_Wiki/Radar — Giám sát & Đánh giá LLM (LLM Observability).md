@@ -22,7 +22,7 @@ updated: '2026-08-05'
 ## Điểm chính
 
 - Opik là nền tảng mã nguồn mở giúp kiểm thử, đánh giá và giám sát các ứng dụng LLM, hệ thống RAG và quy trình agent.
-- PostHog cung cấp các công cụ quan sát AI, phân tích sản phẩm và theo dõi lỗi để cung cấp ngữ cảnh đầy đủ cho các agent tự vận hành.
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|PostHog]] cung cấp các công cụ quan sát AI, phân tích sản phẩm và theo dõi lỗi để cung cấp ngữ cảnh đầy đủ cho các agent tự vận hành.
 - Cả hai công cụ đều hỗ trợ ghi vết chi tiết (tracing) các cuộc gọi LLM và hoạt động của agent để tối ưu hóa hiệu năng.
 
 ## Chi tiết

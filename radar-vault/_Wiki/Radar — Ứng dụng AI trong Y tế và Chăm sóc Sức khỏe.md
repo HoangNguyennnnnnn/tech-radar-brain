@@ -2,7 +2,7 @@
 aliases:
 - Chăm sóc Sức khỏe
 source_count: 23
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

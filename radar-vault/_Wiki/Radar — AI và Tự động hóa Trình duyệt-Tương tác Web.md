@@ -10,7 +10,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-06'
+updated: '2026-09-10'
 ---
 
 # AI và Tự động hóa Trình duyệt/Tương tác Web
@@ -32,6 +32,7 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_browseros-aiBrowserOS|browseros-ai/BrowserOS]] · [link](https://github.com/browseros-ai/BrowserOS)
 
 ## Liên quan
+- [[Radar — Quản lý hạ tầng & Dịch vụ Web]]
 - [[Radar — Hệ điều hành và Khung điều phối AI Agent (chi tiết)]]
 - [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser (chi tiết)]]
 - [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện]]

@@ -23,7 +23,7 @@ updated: '2026-09-08'
 
 ## Điểm chính
 
-- AI được ứng dụng sâu vào các lĩnh vực chuyên biệt: y tế (OpenMed), toán học (MathModelAgent), khí tượng ([[Radar — Nghiên cứu và Phát triển Mô hình AI|WeatherNext]]) và tài chính (AutoHedge).
+- AI được ứng dụng sâu vào các lĩnh vực chuyên biệt: y tế ([[Radar — Công cụ AI cho Media & Nội dung|OpenMed]]), toán học (MathModelAgent), khí tượng ([[Radar — Nghiên cứu và Phát triển Mô hình AI|WeatherNext]]) và tài chính (AutoHedge).
 - Ưu tiên các giải pháp "[[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|Local-first]]": chạy [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ|mô hình cục bộ]] để [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn|bảo mật dữ liệu]] (OpenMed, Vibe, [[Radar — Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI|OpenWhispr]]).
 - Các mô hình đa nhiệm (Whisper, [[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source|OmniVoice]]) hỗ trợ đa ngôn ngữ và xử lý dữ liệu quy mô lớn.
 

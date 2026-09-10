@@ -3,7 +3,7 @@ aliases:
 - Công nghệ Tạo
 - Tái dựng Hình ảnh 3D
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

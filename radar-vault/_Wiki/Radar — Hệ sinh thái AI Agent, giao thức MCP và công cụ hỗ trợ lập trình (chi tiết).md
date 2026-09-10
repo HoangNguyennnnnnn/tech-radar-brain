@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-03
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-09-10'
 ---
 
 # Hệ sinh thái AI Agent, giao thức MCP và công cụ hỗ trợ lập trình — Chi tiết
@@ -34,3 +38,6 @@ source_count: 11
 - [[2026-09-01_radar_agent0aiagent-zero|agent0ai/agent-zero]] · [link](https://github.com/agent0ai/agent-zero)
 - [[2026-09-01_radar_Waishnavdevspace|Waishnav/devspace]] · [link](https://github.com/Waishnav/devspace)
 - [[2026-08-31_radar_lingfengQAQwebnovel-writer|lingfengQAQ/webnovel-writer]] · [link](https://github.com/lingfengQAQ/webnovel-writer)
+
+## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]

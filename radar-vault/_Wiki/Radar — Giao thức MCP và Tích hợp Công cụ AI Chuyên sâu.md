@@ -24,7 +24,7 @@ updated: '2026-09-09'
 ## Điểm chính
 
 - Giao thức Model Context Protocol (MCP) đang trở thành tiêu chuẩn để kết nối LLM với các công cụ chuyên sâu bên ngoài.
-- Konnect và Blender-MCP cho phép AI trực tiếp thiết kế mạch PCB trên KiCAD 10 và dựng hình 3D trong Blender.
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|Konnect]] và Blender-MCP cho phép AI trực tiếp thiết kế mạch PCB trên KiCAD 10 và dựng hình 3D trong Blender.
 - CVE MCP Server biến Claude thành chuyên gia phân tích bảo mật bằng cách kết nối 27 công cụ tình báo an ninh mạng qua 21 API.
 - Pascal Editor tích hợp dịch vụ MCP được xác thực để hỗ trợ thiết kế kiến trúc 3D trực tiếp thông qua AI Agent.
 

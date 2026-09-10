@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-29'
+updated: '2026-09-10'
 ---
 
 # Quản lý nội dung & Tự động hóa truyền thông
@@ -40,6 +40,7 @@ updated: '2026-07-29'
 - [[2026-07-28_radar_fqscfqjY2A-Auto|fqscfqj/Y2A-Auto]] · [link](https://github.com/fqscfqj/Y2A-Auto)
 
 ## Liên quan
+- [[Radar — Công cụ AI cho Media & Nội dung]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications & (chi tiết)]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted) (chi tiết)]]

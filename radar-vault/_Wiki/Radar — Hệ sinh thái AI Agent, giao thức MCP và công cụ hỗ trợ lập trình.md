@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-03'
+updated: '2026-09-10'
 ---
 
 # Hệ sinh thái AI Agent, giao thức MCP và công cụ hỗ trợ lập trình
@@ -47,6 +47,7 @@ updated: '2026-09-03'
 - [[2026-08-31_radar_lingfengQAQwebnovel-writer|lingfengQAQ/webnovel-writer]] · [link](https://github.com/lingfengQAQ/webnovel-writer)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
 - [[Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol)]]
 - [[Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol) (chi tiết)]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent (chi tiết)]]

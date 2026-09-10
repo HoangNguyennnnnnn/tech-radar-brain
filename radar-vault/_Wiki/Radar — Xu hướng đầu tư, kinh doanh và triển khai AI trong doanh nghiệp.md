@@ -4,7 +4,7 @@ aliases:
 - kinh doanh
 - triển khai AI trong doanh nghiệp
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -3157,3 +3157,21 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-09] link | 10 link / 8 trang
 → cascade T0/T1 · 441 gray
+
+## [2026-09-10] radar | 4 note
+→ mode=llm · 0 cập nhật · 13 archived
+
+## [2026-09-10] evolve | Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)
+→ nối Radar — Hệ sinh thái AI Agent, giao thức MCP và công cụ hỗ trợ lập trình, Radar — Hệ sinh thái AI Agent, giao thức MCP và công cụ hỗ trợ lập trình (chi tiết), Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol)
+
+## [2026-09-10] evolve | Radar — Công cụ phát triển & Môi trường lập trình
+→ nối Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại, Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based), Radar — -Công cụ phát triển & Framework Rust-
+
+## [2026-09-10] evolve | Radar — Công cụ AI cho Media & Nội dung
+→ nối Radar — Quản lý nội dung & Tự động hóa truyền thông, Radar — Nội dung & Ứng dụng AI thực tế, Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu
+
+## [2026-09-10] evolve | Radar — Quản lý hạ tầng & Dịch vụ Web
+→ nối Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu, Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent, Radar — AI và Tự động hóa Trình duyệt-Tương tác Web
+
+## [2026-09-10] link | 9 link / 7 trang
+→ cascade T0/T1 · 445 gray

@@ -23,7 +23,7 @@ updated: '2026-08-14'
 
 - Khung định nghĩa mô hình chuẩn hóa cho các tác vụ văn bản, thị giác máy tính, âm thanh và đa phương thức.
 - Đóng vai trò là trục xoay kết nối giữa các khung huấn luyện (Axolotl, DeepSpeed) và các động cơ suy luận (vLLM, SGLang).
-- Hệ sinh thái khổng lồ với hơn 1 triệu checkpoint mô hình có sẵn trên Hugging Face Hub.
+- Hệ sinh thái khổng lồ với hơn 1 triệu checkpoint mô hình có sẵn trên [[Radar — Bộ nhớ bền vững cho AI|Hugging Face Hub]].
 
 ## Chi tiết
 

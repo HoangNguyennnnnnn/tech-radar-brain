@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-07-12
-status: draft
 source_count: 6
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-07-12
 ---
 
 # Nghiên cứu AI: Ứng dụng Khoa học, Năng lượng & Giao thông — Chi tiết

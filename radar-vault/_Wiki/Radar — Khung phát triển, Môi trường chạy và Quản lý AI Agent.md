@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-28'
+updated: '2026-09-11'
 ---
 
 # Khung phát triển, Môi trường chạy và Quản lý AI Agent
@@ -50,6 +50,7 @@ updated: '2026-08-28'
 - [[2026-08-09_radar_KunAgentKun|KunAgent/Kun]] · [link](https://github.com/KunAgent/Kun)
 
 ## Liên quan
+- [[Radar — Khung phát triển & Môi trường thực thi AI Agent]]
 - [[Radar — Công cụ và Môi trường làm việc cho Lập trình viên AI]]
 - [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]

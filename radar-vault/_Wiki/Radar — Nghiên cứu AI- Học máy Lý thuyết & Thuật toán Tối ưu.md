@@ -3,7 +3,7 @@ aliases:
 - Học máy Lý thuyết
 - Thuật toán Tối ưu
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-09'
+updated: '2026-09-11'
 ---
 
 # Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI
@@ -42,6 +42,7 @@ updated: '2026-09-09'
 - [[2026-09-07_radar_thewh1teaglevibe|thewh1teagle/vibe]] · [link](https://github.com/thewh1teagle/vibe)
 
 ## Liên quan
+- [[Radar — Công nghệ Âm thanh & Video AI]]
 - [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật]]
 - [[Radar — Công nghệ xử lý Giọng nói, Âm thanh & Dịch thuật (Speech, Audio & Translation)]]

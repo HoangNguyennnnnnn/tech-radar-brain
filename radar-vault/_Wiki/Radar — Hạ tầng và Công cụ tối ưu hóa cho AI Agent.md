@@ -16,7 +16,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-10'
+updated: '2026-09-11'
 ---
 
 # Hạ tầng và Công cụ tối ưu hóa cho AI Agent
@@ -26,7 +26,7 @@ updated: '2026-09-10'
 ## Điểm chính
 
 - Sự bùng nổ của các khung vận hành (harness) và môi trường chạy (sandbox) bảo mật cho AI Agent như DeerFlow, [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|nono]], và [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)|LazyCodex]].
-- Trình duyệt headless chuyên dụng cho AI Agent (Lightpanda viết bằng Zig, Camoufox giả lập vân tay trình duyệt ở cấp C++) giúp vượt qua các hệ thống chặn bot.
+- Trình duyệt headless chuyên dụng cho AI Agent (Lightpanda viết bằng [[Radar — Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent|Zig]], Camoufox giả lập vân tay trình duyệt ở cấp C++) giúp vượt qua các hệ thống chặn bot.
 - Giải pháp quản lý bộ nhớ dài hạn (funes) và đồng bộ ngữ cảnh liên tục (CocoIndex) cho các tác vụ phức tạp kéo dài.
 - Các bộ công cụ tối ưu hóa quy trình làm việc (loop engineering, everything-claude-code) giúp tự động hóa việc viết mã và sửa lỗi.
 
@@ -49,6 +49,7 @@ updated: '2026-09-10'
 - [[2026-09-07_radar_WorldFlowAIeverything-claude-c|WorldFlowAI/everything-claude-code]] · [link](https://github.com/WorldFlowAI/everything-claude-code)
 
 ## Liên quan
+- [[Radar — Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent]]
 - [[Radar — Quản lý hạ tầng & Dịch vụ Web]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

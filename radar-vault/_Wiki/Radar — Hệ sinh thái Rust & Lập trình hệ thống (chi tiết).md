@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-05
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-05
 ---
 
 # Hệ sinh thái Rust & Lập trình hệ thống — Chi tiết
@@ -12,7 +16,7 @@ source_count: 12
 
 ## Tổng hợp đầy đủ
 
-- **Rustlings**: Dự án chính thức của tổ chức Rust, chứa các bài tập thực hành từ cơ bản đến nâng cao để người dùng làm quen với cú pháp và tư duy lập trình Rust.
+- **[[Radar — Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình|Rustlings]]**: Dự án chính thức của tổ chức Rust, chứa các bài tập thực hành từ cơ bản đến nâng cao để người dùng làm quen với cú pháp và tư duy lập trình Rust.
 - **Cargo & Clippy**: Cargo đảm nhận việc tải các phụ thuộc và biên dịch dự án Rust. Clippy giúp cải thiện chất lượng mã nguồn bằng cách phân loại các cảnh báo thành các nhóm như độ chính xác (correctness), hiệu năng (perf), độ phức tạp (complexity) và phong cách viết mã (style).
 - **Wasmtime**: Thuộc Bytecode Alliance, hỗ trợ chạy các thành phần WebAssembly biên dịch từ Rust hoặc các ngôn ngữ khác một cách nhanh chóng và an toàn.
 - **Đồ họa & Giao diện**:

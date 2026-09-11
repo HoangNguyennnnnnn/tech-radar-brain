@@ -27,7 +27,7 @@ updated: '2026-08-16'
 - Seedance 2.0 cung cấp quy trình sản xuất phim AI bốn chế độ (quad-modal), tập trung vào ý đồ đạo diễn (camera, ống kính, ánh sáng, diễn xuất) thay vì chỉ tạo prompt mô tả chung chung.
 - InkOS (đối tác của Kimi) là hệ thống AI Agent chuyên dụng cho sáng tạo câu chuyện, tiểu thuyết, kịch bản và dịch thuật đa ngôn ngữ, hỗ trợ推演 (đối chiếu/thử nghiệm) nhiều tuyến cốt truyện song song.
 - VideoLingo và Voice-Pro tự động hóa quy trình tải video, nhận dạng âm thanh cấp độ từ (WhisperX), phân đoạn phụ đề chuẩn Netflix và lồng tiếng (dubbing) bằng AI.
-- Voicebox và LibreTranslate cung cấp các giải pháp mã nguồn mở chạy cục bộ cho việc nhân bản giọng nói (voice cloning), chuyển văn bản thành giọng nói (TTS) và dịch thuật máy không phụ thuộc vào API đám mây của bên thứ ba.
+- Voicebox và LibreTranslate cung cấp các giải pháp mã nguồn mở chạy cục bộ cho việc nhân bản giọng nói (voice cloning), chuyển văn bản thành giọng nói ([[Radar — Công nghệ Âm thanh & Video AI|TTS]]) và dịch thuật máy không phụ thuộc vào API đám mây của bên thứ ba.
 
 ## Chi tiết
 

@@ -25,7 +25,7 @@ updated: '2026-08-21'
 - LightRAG (được chấp nhận tại EMNLP 2025) tối ưu hóa tốc độ và độ chính xác của RAG thông qua việc tích hợp đồ thị tri thức và các chiến lược phân mảnh văn bản mới.
 - Docling đơn giản hóa việc chuyển đổi các định dạng tài liệu phức tạp (PDF, DOCX, hình ảnh, âm thanh) thành dữ liệu sẵn sàng cho Gen AI.
 - [[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|Memvid]] thay thế các đường ống RAG phức tạp bằng một lớp bộ nhớ tệp đơn lẻ (single-file memory layer) siêu nhanh dựa trên cấu trúc "Smart Frames".
-- PipesHub đóng vai trò là lớp ngữ cảnh (Context Layer) hợp nhất dữ liệu doanh nghiệp cho tìm kiếm và tự động hóa quy trình agentic.
+- PipesHub đóng vai trò là lớp ngữ cảnh ([[Radar — Bộ nhớ bền vững cho AI|Context Layer]]) hợp nhất dữ liệu doanh nghiệp cho tìm kiếm và tự động hóa quy trình agentic.
 
 ## Chi tiết
 

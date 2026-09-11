@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-06'
+updated: '2026-09-11'
 ---
 
 # Công cụ và Thư viện Lập trình
@@ -41,6 +41,7 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_gfx-rswgpu|gfx-rs/wgpu]] · [link](https://github.com/gfx-rs/wgpu)
 
 ## Liên quan
+- [[Radar — Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình]]
 - [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa (chi tiết)]]

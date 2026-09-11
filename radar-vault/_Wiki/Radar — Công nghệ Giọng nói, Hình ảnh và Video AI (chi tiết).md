@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-09'
+updated: '2026-09-11'
 ---
 
 # Công nghệ Giọng nói, Hình ảnh và Video AI — Chi tiết
@@ -34,5 +34,6 @@ updated: '2026-09-09'
 - [[2026-08-01_radar_harry0703MoneyPrinterTurbo|harry0703/MoneyPrinterTurbo]] · [link](https://github.com/harry0703/MoneyPrinterTurbo)
 
 ## Liên quan
+- [[Radar — Công nghệ Âm thanh & Video AI]]
 - [[Radar — Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI]]
 - [[Radar — Công nghệ xử lý Giọng nói, Âm thanh & Dịch thuật (Speech, Audio & Translation)]]

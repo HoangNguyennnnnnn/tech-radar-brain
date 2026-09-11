@@ -17,7 +17,7 @@ updated: 2026-09-09
 ## Tổng hợp đầy đủ
 
 - **Nhận dạng và tổng hợp giọng nói**: `OmniVoice` là mô hình Text-to-Speech (TTS) zero-shot đa ngôn ngữ hỗ trợ hơn 600 ngôn ngữ, sử dụng kiến trúc mô hình ngôn ngữ khuếch tán (diffusion language model) cho phép nhân bản và thiết kế giọng nói (điều chỉnh giới tính, tuổi tác, tông giọng, tiếng thì thầm) với tốc độ nhanh gấp 40 lần thời gian thực. `Whisper` của OpenAI vẫn là mô hình nhận dạng giọng nói đa nhiệm mạnh mẽ được huấn luyện trên lượng lớn dữ liệu giám sát yếu.
-- **Hội thoại thời gian thực**: NVIDIA giới thiệu `PersonaPlex`, mô hình hội thoại speech-to-speech song công (full-duplex) thời gian thực dựa trên kiến trúc Moshi, cho phép kiểm soát nhân vật qua văn bản và giọng nói mẫu với độ trễ thấp.
+- **Hội thoại thời gian thực**: NVIDIA giới thiệu `PersonaPlex`, mô hình hội thoại [[Radar — Công nghệ Âm thanh & Video AI|speech-to-speech]] song công (full-duplex) thời gian thực dựa trên kiến trúc Moshi, cho phép kiểm soát nhân vật qua văn bản và giọng nói mẫu với độ trễ thấp.
 - **Ứng dụng cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|Local-first]])**: `OpenWhispr` và `Vibe` là các ứng dụng dịch thuật và ghi âm/chuyển văn bản ngoại tuyến bảo mật, hỗ trợ các mô hình Whisper, NVIDIA Parakeet và Nemotron. `Koharu` là công cụ dịch truyện tranh (manga) cục bộ viết bằng Rust, tự động hóa quy trình từ phát hiện bong bóng thoại, OCR, dịch thuật bằng LLM cho đến xóa chữ (inpainting) và dàn trang. `OpenMed` tập trung vào lĩnh vực y tế, chạy 100% ngoại tuyến trên thiết bị (Apple MLX, ONNX Runtime Mobile) để trích xuất thực thể lâm sàng (NER) và xóa thông tin định danh bệnh nhân (HIPAA PII) trên 21 ngôn ngữ.
 
 ## Nguồn (7)

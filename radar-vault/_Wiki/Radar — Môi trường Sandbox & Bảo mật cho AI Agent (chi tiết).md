@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: 2026-07-31
+updated: '2026-09-11'
 ---
 
 # Môi trường Sandbox & Bảo mật cho AI Agent — Chi tiết
@@ -26,3 +26,7 @@ updated: 2026-07-31
 - [[2026-07-31_radar_vercel-labsagent-browser|vercel-labs/agent-browser]] · [link](https://github.com/vercel-labs/agent-browser)
 - [[2026-07-31_radar_superradcompanymicrosandbox|superradcompany/microsandbox]] · [link](https://github.com/superradcompany/microsandbox)
 - [[2026-07-31_radar_nolabs-ainono|nolabs-ai/nono]] · [link](https://github.com/nolabs-ai/nono)
+
+## Liên quan
+- [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]]
+- [[Radar — Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent]]

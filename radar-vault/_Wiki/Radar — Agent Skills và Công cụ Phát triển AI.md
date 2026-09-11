@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-07'
+updated: '2026-09-11'
 ---
 
 # Agent Skills và Công cụ Phát triển AI
@@ -49,6 +49,7 @@ updated: '2026-09-07'
 - [[2026-09-04_radar_browseros-aiBrowserOS|browseros-ai/BrowserOS]] · [link](https://github.com/browseros-ai/BrowserOS)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]
 - [[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent (chi tiết)]]

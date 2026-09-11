@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-28'
+updated: '2026-09-11'
 ---
 
 # Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent
@@ -37,6 +37,7 @@ updated: '2026-08-28'
 - [[2026-08-25_radar_ruvnetRuVector|ruvnet/RuVector]] · [link](https://github.com/ruvnet/RuVector)
 
 ## Liên quan
+- [[Radar — Bộ nhớ bền vững cho AI]]
 - [[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent (chi tiết)]]
 - [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent (chi tiết)]]
 - [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent]]

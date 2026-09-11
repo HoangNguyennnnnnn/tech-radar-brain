@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-02'
+updated: '2026-09-11'
 ---
 
 # Hạ tầng và Công cụ Quản lý Container, Kubernetes
@@ -39,6 +39,7 @@ updated: '2026-08-02'
 - [[2026-08-01_radar_ansibleansible|ansible/ansible]] · [link](https://github.com/ansible/ansible)
 
 ## Liên quan
+- [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]]
 - [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm (chi tiết)]]
 - [[Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại (chi tiết)]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống (chi tiết)]]

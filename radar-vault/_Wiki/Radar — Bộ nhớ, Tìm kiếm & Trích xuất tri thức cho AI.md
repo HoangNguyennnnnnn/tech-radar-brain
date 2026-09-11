@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-12'
+updated: '2026-09-11'
 ---
 
 # Bộ nhớ, Tìm kiếm & Trích xuất tri thức cho AI
@@ -42,6 +42,7 @@ updated: '2026-08-12'
 - [[2026-08-09_radar_lancedblancedb|lancedb/lancedb]] · [link](https://github.com/lancedb/lancedb)
 
 ## Liên quan
+- [[Radar — Bộ nhớ bền vững cho AI]]
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)]]
 - [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory) (chi tiết)]]
 - [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &]]

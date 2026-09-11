@@ -3175,3 +3175,36 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-10] link | 9 link / 7 trang
 → cascade T0/T1 · 445 gray
+
+## [2026-09-11] radar | 9 note
+→ mode=llm · 1 cập nhật · 8 archived
+
+## [2026-09-11] evolve | Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent
+→ nối Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent, Radar — Agent Skills và Công cụ Phát triển AI, Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent (chi tiết)
+
+## [2026-09-11] evolve | Radar — Khung phát triển & Môi trường thực thi AI Agent
+→ nối Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory), Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent
+
+## [2026-09-11] evolve | Radar — Giao thức MCP & Công cụ bảo mật-chuyên dụng cho AI Agent
+→ nối Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu, Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol), Radar — Giao thức MCP & Bảo mật cho AI Agent
+
+## [2026-09-11] evolve | Radar — Bộ nhớ bền vững cho AI
+→ nối Radar — Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent, Radar — Bộ nhớ, Tìm kiếm & Trích xuất tri thức cho AI, Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent
+
+## [2026-09-11] evolve | Radar — Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent
+→ nối Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent, Radar — AI và Tự động hóa Trình duyệt-Tương tác Web, Radar — Môi trường Sandbox & Bảo mật cho AI Agent (chi tiết)
+
+## [2026-09-11] evolve | Radar — Công nghệ Âm thanh & Video AI
+→ nối Radar — Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI, Radar — Công cụ AI cho Media & Nội dung, Radar — Công nghệ Giọng nói, Hình ảnh và Video AI (chi tiết)
+
+## [2026-09-11] evolve | Radar — Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI
+→ nối Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật, Radar — Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá) (chi tiết), Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật (chi tiết)
+
+## [2026-09-11] evolve | Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)
+→ nối Radar — Hạ tầng, Bảo mật và Quản lý AI Agent, Radar — Môi trường Sandbox & Bảo mật cho AI Agent (chi tiết), Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes
+
+## [2026-09-11] evolve | Radar — Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình
+→ nối Radar — Công cụ phát triển & Quản lý hệ thống, Radar — Công cụ phát triển & Môi trường lập trình, Radar — Công cụ và Thư viện Lập trình
+
+## [2026-09-11] link | 32 link / 28 trang
+→ cascade T0/T1 · 459 gray

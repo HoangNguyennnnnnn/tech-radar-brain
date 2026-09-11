@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-10'
+updated: '2026-09-11'
 ---
 
 # Công cụ AI cho Media & Nội dung
@@ -50,6 +50,7 @@ updated: '2026-09-10'
 - [[2026-09-08_radar_maziyarpanahiopenmed|maziyarpanahi/openmed]] · [link](https://github.com/maziyarpanahi/openmed)
 
 ## Liên quan
+- [[Radar — Công nghệ Âm thanh & Video AI]]
 - [[Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu]]
 - [[Radar — Nội dung & Ứng dụng AI thực tế]]
 - [[Radar — Quản lý nội dung & Tự động hóa truyền thông]]

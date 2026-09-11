@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-04'
+updated: '2026-09-11'
 ---
 
 # Hạ tầng, Bảo mật và Quản lý AI Agent
@@ -44,6 +44,7 @@ updated: '2026-09-04'
 - [[2026-09-01_radar_openinterpreteropeninterpreter|openinterpreter/openinterpreter]] · [link](https://github.com/openinterpreter/openinterpreter)
 
 ## Liên quan
+- [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent (chi tiết)]]
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn (chi tiết)]]
 - [[Radar — Bảo mật và môi trường thực thi an toàn cho AI Agent]]

@@ -23,7 +23,7 @@ updated: '2026-08-23'
 
 - Các khung phát triển và ứng dụng tập trung vào xử lý giọng nói thời gian thực, nhân bản giọng nói cục bộ và tìm kiếm bảo mật.
 - Pipecat cung cấp khung phát triển Python mã nguồn mở cho các voice agent thời gian thực và ứng dụng đa phương thức (multimodal).
-- VoiceStudio là giải pháp thay thế ElevenLabs chạy hoàn toàn cục bộ, hỗ trợ nhân bản giọng nói và chuyển văn bản thành giọng nói (TTS) cho 646 ngôn ngữ.
+- VoiceStudio là giải pháp thay thế ElevenLabs chạy hoàn toàn cục bộ, hỗ trợ nhân bản giọng nói và chuyển văn bản thành giọng nói ([[Radar — Công nghệ Âm thanh & Video AI|TTS]]) cho 646 ngôn ngữ.
 - Vane là công cụ tìm kiếm và trả lời tích hợp AI chú trọng quyền riêng tư, hỗ trợ cả [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|LLM cục bộ]] (Ollama) và đám mây.
 
 ## Chi tiết

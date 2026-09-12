@@ -24,7 +24,7 @@ updated: '2026-09-11'
 ## Điểm chính
 
 - Sự bùng nổ của các "harness" (khung điều phối) giúp AI Agent kết nối với môi trường thực tế thông qua giao thức MCP.
-- Các công cụ chuyên biệt hóa cho Agent: từ bảo mật (HexStrike), marketing (NotFair, MarketingSkills), đến kỹ thuật phần cứng (Konnect cho KiCAD, [[Radar — Giao thức MCP & Công cụ bảo mật-chuyên dụng cho AI Agent|FreeCAD MCP]]).
+- Các công cụ chuyên biệt hóa cho Agent: từ bảo mật (HexStrike), marketing (NotFair, MarketingSkills), đến kỹ thuật phần cứng (Konnect cho [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|KiCAD]], [[Radar — Giao thức MCP & Công cụ bảo mật-chuyên dụng cho AI Agent|FreeCAD MCP]]).
 - Xu hướng "Stateful API" (vLLM [[Radar — Khung phát triển & Môi trường thực thi AI Agent|Agentic API]]) và quản lý bộ nhớ dài hạn cho Agent ([[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent|Funes]], CocoIndex) để tăng tính nhất quán.
 - Chuyển dịch từ các prompt đơn lẻ sang các bộ kỹ năng (Skills) có thể tái sử dụng và chia sẻ trong cộng đồng.
 

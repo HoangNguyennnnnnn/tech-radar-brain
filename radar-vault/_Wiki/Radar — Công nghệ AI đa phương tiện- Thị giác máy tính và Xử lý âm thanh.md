@@ -24,7 +24,7 @@ updated: '2026-08-19'
 ## Điểm chính
 
 - SGLang-Omni cung cấp runtime phục vụ đa giai đoạn cho các mô hình đa phương tiện, giọng nói và [[Radar — Công nghệ Âm thanh & Video AI|TTS]].
-- [[Radar — Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon|MLX-Audio]] tối ưu hóa các tác vụ xử lý âm thanh (TTS, STT, STS) trên chip Apple Silicon.
+- [[Radar — Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon|MLX-Audio]] tối ưu hóa các tác vụ xử lý âm thanh ([[Radar — Công nghệ Âm thanh & Video AI|TTS]], STT, STS) trên chip Apple Silicon.
 - ModLens là plugin thị giác đầu tiên dành cho DeepSeek Harness, giúp các mô hình thuần văn bản có khả năng đọc hiểu hình ảnh trực tiếp.
 - Koharu ứng dụng học máy để tự động hóa quy trình dịch thuật manga (truyện tranh) cục bộ.
 - Dự án RVC (Retrieval-based Voice Conversion) hỗ trợ chuyển đổi giọng nói chất lượng cao với dữ liệu huấn luyện dưới 10 phút.

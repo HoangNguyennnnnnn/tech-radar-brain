@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-09-08
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-09-12'
 ---
 
 # Công cụ AI chuyên dụng & Nghiên cứu khoa học — Chi tiết
@@ -28,3 +32,6 @@ Các dự án này cho thấy sự chuyển dịch từ các mô hình AI tổng
 - [[2026-09-06_radar_google-deepmindweathernext|google-deepmind/weathernext]] · [link](https://github.com/google-deepmind/weathernext)
 - [[2026-09-06_radar_Sumanth077Hands-On-AI-Engineer|Sumanth077/Hands-On-AI-Engineering]] · [link](https://github.com/Sumanth077/Hands-On-AI-Engineering)
 - [[2026-09-06_radar_jihe520MathModelAgent|jihe520/MathModelAgent]] · [link](https://github.com/jihe520/MathModelAgent)
+
+## Liên quan
+- [[Radar — Khoa học, Di truyền học & Công cụ Tìm kiếm Observability]]

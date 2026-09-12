@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-05'
+updated: '2026-09-12'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình
@@ -50,6 +50,7 @@ updated: '2026-09-05'
 - [[2026-09-03_radar_vitali87code-graph-rag|vitali87/code-graph-rag]] · [link](https://github.com/vitali87/code-graph-rag)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]

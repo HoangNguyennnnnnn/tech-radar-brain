@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-06
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-12'
 ---
 
 # AI và Tự động hóa Trình duyệt/Tương tác Web — Chi tiết
@@ -20,3 +24,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-09-04_radar_vercel-labsagent-browser|vercel-labs/agent-browser]] · [link](https://github.com/vercel-labs/agent-browser)
 - [[2026-09-04_radar_browseros-aiBrowserOS|browseros-ai/BrowserOS]] · [link](https://github.com/browseros-ai/BrowserOS)
+
+## Liên quan
+- [[Radar — Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent]]

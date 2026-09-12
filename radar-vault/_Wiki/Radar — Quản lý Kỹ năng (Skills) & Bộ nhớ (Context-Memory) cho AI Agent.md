@@ -28,7 +28,7 @@ updated: '2026-08-23'
 - AAS Core cung cấp bảng điều khiển cục bộ chứa hơn 1.987 kỹ năng để các coding agent tự động lựa chọn và lập kế hoạch.
 - AG Kit là bộ công cụ kỹ thuật agent tối ưu cho Google Antigravity, tích hợp sẵn các quy tắc, định tuyến chuyên gia và cơ chế an toàn.
 - Cangjie Skill chắt lọc các phương pháp luận từ sách, video dài và podcast thành các kỹ năng AI có thể thực thi được.
-- last30days-skill là kỹ năng AI Agent giúp tìm kiếm và tổng hợp thông tin từ Reddit, X, YouTube, HN và Polymarket dựa trên tương tác thực tế của người dùng.
+- last30days-skill là kỹ năng AI Agent giúp tìm kiếm và tổng hợp thông tin từ Reddit, X, YouTube, HN và [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán|Polymarket]] dựa trên tương tác thực tế của người dùng.
 
 ## Chi tiết
 

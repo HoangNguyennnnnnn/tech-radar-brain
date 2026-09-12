@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-29'
+updated: '2026-09-12'
 ---
 
 # AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn
@@ -40,6 +40,7 @@ updated: '2026-08-29'
 - [[2026-08-09_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 
 ## Liên quan
+- [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán]]
 - [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]]
 - [[Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường (chi tiết)]]

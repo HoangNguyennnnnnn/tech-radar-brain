@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-11'
+updated: '2026-09-12'
 ---
 
 # Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu
@@ -39,6 +39,7 @@ updated: '2026-09-11'
 - [[2026-09-08_radar_ahujasidblender-mcp|ahujasid/blender-mcp]] · [link](https://github.com/ahujasid/blender-mcp)
 
 ## Liên quan
+- [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]]
 - [[Radar — Giao thức MCP & Công cụ bảo mật-chuyên dụng cho AI Agent]]
 - [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-09-11'
+updated: '2026-09-12'
 ---
 
 # Công cụ phát triển & Quản lý hệ thống
@@ -49,6 +49,7 @@ updated: '2026-09-11'
 - [[2026-07-28_radar_puppeteerpuppeteer|puppeteer/puppeteer]] · [link](https://github.com/puppeteer/puppeteer)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình, Quản lý Mã nguồn & Tài nguyên Phát triển (Developer Tools)]]
 - [[Radar — Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình]]
 - [[Radar — Công cụ tiện ích & Hệ thống]]
 - [[Radar — Công cụ và Thư viện Lập trình]]

@@ -26,7 +26,7 @@ updated: '2026-09-11'
 - Google Magika sử dụng AI siêu nhẹ (vài MB) để nhận diện chính xác loại tệp tin trong vài mili-giây, xử lý hàng trăm tỷ tệp hàng tuần tại Google.
 - Microsoft MarkItDown hỗ trợ chuyển đổi nhiều định dạng tài liệu phức tạp (PDF, Word, Excel, YouTube URL) sang Markdown để tối ưu hóa cho LLM tiêu thụ.
 - Koharu là công cụ dịch truyện tranh (manga) tự động chạy cục bộ bằng Rust, tích hợp phát hiện vật thể, OCR đa ngôn ngữ và inpainting để xóa chữ gốc.
-- LogoCreator là trình tạo logo mã nguồn mở miễn phí chạy trên Together AI, sử dụng mô hình Flux.2 pro để thiết kế bộ nhận diện thương hiệu nhanh chóng.
+- [[Radar — Công cụ Sáng tạo, Thiết kế & Tiện ích Media hỗ trợ bởi AI|LogoCreator]] là trình tạo logo mã nguồn mở miễn phí chạy trên Together AI, sử dụng mô hình Flux.2 pro để thiết kế bộ nhận diện thương hiệu nhanh chóng.
 
 ## Chi tiết
 

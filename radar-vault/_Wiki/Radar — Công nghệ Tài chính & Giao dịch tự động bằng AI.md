@@ -13,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-29'
+updated: '2026-09-12'
 ---
 
 # Công nghệ Tài chính & Giao dịch tự động bằng AI
@@ -39,6 +39,7 @@ updated: '2026-08-29'
 - [[2026-08-28_radar_tradingviewlightweight-charts|tradingview/lightweight-charts]] · [link](https://github.com/tradingview/lightweight-charts)
 
 ## Liên quan
+- [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]
 - [[Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn]]

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-11'
+updated: '2026-09-12'
 ---
 
 # Công cụ phát triển & Môi trường lập trình
@@ -42,6 +42,7 @@ updated: '2026-09-11'
 - [[2026-09-08_radar_llvmllvm-project|llvm/llvm-project]] · [link](https://github.com/llvm/llvm-project)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình, Quản lý Mã nguồn & Tài nguyên Phát triển (Developer Tools)]]
 - [[Radar — Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình]]
 - [[Radar — -Công cụ phát triển & Framework Rust-]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based)]]

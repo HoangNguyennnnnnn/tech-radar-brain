@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-03'
+updated: '2026-09-12'
 ---
 
 # Công cụ Năng suất và Quản lý tri thức cá nhân
@@ -36,6 +36,7 @@ updated: '2026-09-03'
 - [[2026-08-13_radar_run-llamaliteparse|run-llama/liteparse]] · [link](https://github.com/run-llama/liteparse)
 
 ## Liên quan
+- [[Radar — Quản lý Dữ liệu, Ghi chú & Đồng bộ hóa Local-First]]
 - [[Radar — Ứng dụng tiện ích và công cụ cục bộ cho người dùng]]
 - [[Radar — Công cụ đa phương tiện, Trợ lý giọng nói và Tìm kiếm AI]]
 - [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]

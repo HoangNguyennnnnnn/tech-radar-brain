@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-12'
+updated: '2026-09-13'
 ---
 
 # Khoa học, Di truyền học & Công cụ Tìm kiếm Observability
@@ -42,6 +42,7 @@ updated: '2026-09-12'
 - [[2026-09-09_radar_numpynumpy|numpy/numpy]] · [link](https://github.com/numpy/numpy)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển Phần mềm & Tiện ích Mã nguồn mở]]
 - [[Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học]]
 - [[Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học (chi tiết)]]
 - [[Radar — Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI (chi tiết)]]

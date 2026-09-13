@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-09
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-13'
 ---
 
 # Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu — Chi tiết
@@ -20,3 +24,6 @@ source_count: 4
 - [[2026-09-09_radar_pascalorgeditor|pascalorg/editor]] · [link](https://github.com/pascalorg/editor)
 - [[2026-09-08_radar_mixelpixxKonnect|mixelpixx/Konnect]] · [link](https://github.com/mixelpixx/Konnect)
 - [[2026-09-08_radar_ahujasidblender-mcp|ahujasid/blender-mcp]] · [link](https://github.com/ahujasid/blender-mcp)
+
+## Liên quan
+- [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]]

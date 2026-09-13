@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-12'
+updated: '2026-09-13'
 ---
 
 # Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-09-12'
 - [[2026-09-09_radar_Nutlopelogocreator|Nutlope/logocreator]] · [link](https://github.com/Nutlope/logocreator)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển Phần mềm & Tiện ích Mã nguồn mở]]
 - [[Radar — Khoa học, Di truyền học & Công cụ Tìm kiếm Observability]]

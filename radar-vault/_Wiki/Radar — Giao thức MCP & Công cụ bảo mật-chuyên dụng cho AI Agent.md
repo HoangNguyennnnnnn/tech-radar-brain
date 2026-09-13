@@ -24,7 +24,7 @@ updated: '2026-09-11'
 ## Điểm chính
 
 - Giao thức MCP (Model Context Protocol) ngày càng phổ biến, cho phép AI Agent tương tác trực tiếp với các phần mềm chuyên dụng.
-- [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|FreeCAD MCP]] cho phép Claude Desktop điều khiển trực tiếp phần mềm thiết kế CAD 3D FreeCAD để vẽ các chi tiết kỹ thuật từ bản vẽ 2D hoặc mô tả.
+- [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|FreeCAD MCP]] cho phép [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|Claude Desktop]] điều khiển trực tiếp phần mềm thiết kế CAD 3D FreeCAD để vẽ các chi tiết kỹ thuật từ bản vẽ 2D hoặc mô tả.
 - HexStrike AI và CVE MCP Server tích hợp hàng trăm công cụ bảo mật (NVD, Shodan, VirusTotal) giúp AI Agent tự động hóa việc kiểm thử xâm nhập và phân tích lỗ hổng bảo mật.
 - METATRON là trợ lý kiểm thử xâm nhập chạy hoàn toàn cục bộ trên Linux (Parrot OS) kết hợp mô hình AI metatron-qwen qua Ollama.
 - Trình chỉnh sửa kiến trúc 3D Pascal Editor tích hợp dịch vụ MCP chạy ngầm để AI Agent có thể tương tác và dựng hình.

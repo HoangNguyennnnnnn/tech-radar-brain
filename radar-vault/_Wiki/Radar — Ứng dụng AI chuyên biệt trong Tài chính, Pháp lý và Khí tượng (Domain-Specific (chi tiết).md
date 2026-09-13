@@ -29,7 +29,7 @@ updated: '2026-08-13'
         *   *Khung thực thi (execution framework):* Dùng để chạy và đánh giá các agent pháp lý.
 
 *   **Lĩnh vực Tài chính:**
-    *   **TradingAgents** cung cấp một khung giao dịch đa Agent sử dụng LLM, hỗ trợ phân tích tâm lý thị trường từ các nguồn như [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán|Polymarket]] và tích hợp nhiều mô hình thế hệ mới (Claude Sonnet 5, Fable 5).
+    *   **TradingAgents** cung cấp một khung giao dịch đa Agent sử dụng LLM, hỗ trợ phân tích tâm lý thị trường từ các nguồn như [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán|Polymarket]] và tích hợp nhiều mô hình thế hệ mới (Claude Sonnet 5, [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Fable 5]]).
     *   Dự án **daily_stock_analysis** mang đến giải pháp phân tích cổ phiếu thông minh đa thị trường (bao gồm cả ETF và dữ liệu K-line), cho phép người dùng thiết lập chạy tự động không tốn chi phí qua GitHub Actions và đẩy báo cáo trực tiếp về Slack, Discord hoặc Telegram.
 
 *   **Lĩnh vực Đào tạo & Kỹ nghệ AI (AI Engineering):**

@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-09-12
+updated: '2026-09-13'
 ---
 
 # Agent Giao dịch Tài chính & Thị trường Dự đoán — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-09-12
 ## Nguồn (2)
 - [[2026-09-12_radar_alsk1992CloddsBot|alsk1992/CloddsBot]] · [link](https://github.com/alsk1992/CloddsBot)
 - [[2026-09-10_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
+
+## Liên quan
+- [[Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch]]

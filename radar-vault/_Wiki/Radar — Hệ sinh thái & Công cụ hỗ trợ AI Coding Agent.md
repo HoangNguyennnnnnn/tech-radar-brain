@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-04'
+updated: '2026-09-13'
 ---
 
 # Hệ sinh thái & Công cụ hỗ trợ AI Coding Agent
@@ -48,6 +48,7 @@ updated: '2026-09-04'
 - [[2026-08-24_radar_davepoonbuildwithclaude|davepoon/buildwithclaude]] · [link](https://github.com/davepoon/buildwithclaude)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]
 - [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent]]
 - [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]

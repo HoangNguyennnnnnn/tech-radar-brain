@@ -3,7 +3,7 @@ aliases:
 - Hạ tầng đám mây
 - Thách thức về năng lượng
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

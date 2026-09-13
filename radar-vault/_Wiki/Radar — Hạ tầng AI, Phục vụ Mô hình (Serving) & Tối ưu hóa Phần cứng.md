@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-12'
+updated: '2026-09-13'
 ---
 
 # Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng
@@ -39,6 +39,7 @@ updated: '2026-09-12'
 - [[2026-09-09_radar_vllm-projectagentic-api|vllm-project/agentic-api]] · [link](https://github.com/vllm-project/agentic-api)
 
 ## Liên quan
+- [[Radar — Hạ tầng & Tối ưu hóa Hiệu năng LLM]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao]]

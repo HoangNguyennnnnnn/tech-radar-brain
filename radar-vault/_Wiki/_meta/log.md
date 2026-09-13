@@ -3241,3 +3241,30 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-12] link | 29 link / 26 trang
 → cascade T0/T1 · 466 gray
+
+## [2026-09-13] radar | 7 note
+→ mode=llm · 2 cập nhật · 24 archived
+
+## [2026-09-13] evolve | Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent
+→ nối Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills), Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent, Radar — Hệ sinh thái & Công cụ hỗ trợ AI Coding Agent
+
+## [2026-09-13] evolve | Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI
+→ nối Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học, Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI, Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết)
+
+## [2026-09-13] evolve | Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent
+→ nối Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution), Radar — Môi trường thực thi & Tích hợp AI Agent an toàn (chi tiết), Radar — Giao thức MCP & Bảo mật cho AI Agent (chi tiết)
+
+## [2026-09-13] evolve | Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống
+→ nối Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP), Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP) (chi tiết), Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu (chi tiết)
+
+## [2026-09-13] evolve | Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch
+→ nối Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán, Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI, Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán (chi tiết)
+
+## [2026-09-13] evolve | Radar — Hạ tầng & Tối ưu hóa Hiệu năng LLM
+→ nối Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ, Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM, Radar — Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng
+
+## [2026-09-13] evolve | Radar — Công cụ Phát triển Phần mềm & Tiện ích Mã nguồn mở
+→ nối Radar — Khoa học, Di truyền học & Công cụ Tìm kiếm Observability, Radar — Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI (chi tiết), Radar — Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI
+
+## [2026-09-13] link | 18 link / 16 trang
+→ cascade T0/T1 · 472 gray

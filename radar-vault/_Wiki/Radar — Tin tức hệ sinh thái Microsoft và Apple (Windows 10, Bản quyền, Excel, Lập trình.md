@@ -3,7 +3,7 @@ aliases:
 - Tin tức hệ sinh thái Microsoft
 - Apple (Windows 10
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

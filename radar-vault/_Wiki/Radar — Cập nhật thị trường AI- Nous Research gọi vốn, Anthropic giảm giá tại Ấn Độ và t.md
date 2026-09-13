@@ -4,7 +4,7 @@ aliases:
 - Nous Research gọi vốn
 - Anthropic giảm giá tại Ấn Độ
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -15,7 +15,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-13'
+updated: '2026-09-14'
 ---
 
 # Hạ tầng & Tối ưu hóa Hiệu năng LLM
@@ -45,6 +45,7 @@ updated: '2026-09-13'
 - [[2026-09-11_radar_supermemoryaisupermemory|supermemoryai/supermemory]] · [link](https://github.com/supermemoryai/supermemory)
 
 ## Liên quan
+- [[Radar — Hạ tầng, Phần cứng & Tối ưu hóa Chạy Mô hình LLM (LLM Infrastructure, Hardware]]
 - [[Radar — Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]

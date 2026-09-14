@@ -5,7 +5,12 @@ aliases:
 - Feynman
 - Claude Code
 - Deep Research
-source_count: 3
+- DataHub
+- FalkorDB
+- LLM for Zotero
+- Supermemory
+- GraphRAG
+source_count: 6
 status: draft
 tags:
 - type/radar
@@ -13,30 +18,34 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-13'
+updated: '2026-09-14'
 ---
 
 # Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI
 
-> 📄 Thông tin · 3 nguồn · 🗓 🆕 Mới 2026-09-13
+> 📄 Thông tin · 6 nguồn · 🗓 🔄 Cập nhật 2026-09-14
 
 ## Điểm chính
 
-- `Hyperresearch` biến Claude Code thành tác nhân nghiên cứu sâu với quy trình 16 bước thích ứng, dẫn đầu bảng xếp hạng DeepResearch-Bench.
-- `llm-for-zotero` tích hợp LLM trực tiếp vào trình đọc tài liệu Zotero, hỗ trợ trò chuyện với PDF, hình ảnh và trích dẫn ngược lại nguồn gốc.
-- `Feynman` là tác nhân nghiên cứu AI mã nguồn mở chạy độc lập trên máy tính cá nhân (macOS, Linux, Windows).
-- Các công cụ này giải quyết bài toán xác thực thông tin bằng cách kiểm tra chéo nguồn trích dẫn và loại bỏ các nội dung sao chép trùng lặp.
+- Ứng dụng AI vào việc thu thập, phân tích tài liệu khoa học và quản lý siêu dữ liệu (metadata) doanh nghiệp.
+- `Hyperresearch` biến Claude Code thành agent nghiên cứu chuyên sâu, dẫn đầu bảng xếp hạng DeepResearch-Bench RACE nhờ quy trình 16 bước và xác minh nguồn trích dẫn nghiêm ngặt.
+- `llm-for-zotero` tích hợp LLM trực tiếp vào trình đọc Zotero để trò chuyện với tệp PDF, so sánh tài liệu và ghi chú tự động.
+- `supermemory` đóng vai trò là lớp bộ nhớ dài hạn cho AI, đạt tỷ lệ thu hồi thông tin (Recall@15) 95% và giảm 99.4% ngữ cảnh thừa.
+- `FalkorDB` cung cấp cơ sở dữ liệu đồ thị cực nhanh dựa trên GraphBLAS để tối ưu hóa GraphRAG cho LLM.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI (chi tiết)|Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI — chi tiết]]
 
-## Nguồn (3)
+## Nguồn (6)
 - [[2026-09-13_radar_jordan-gibbshyperresearch|jordan-gibbs/hyperresearch]] · [link](https://github.com/jordan-gibbs/hyperresearch)
+- [[2026-09-13_radar_datahub-projectdatahub|datahub-project/datahub]] · [link](https://github.com/datahub-project/datahub)
+- [[2026-09-13_radar_FalkorDBFalkorDB|FalkorDB/FalkorDB]] · [link](https://github.com/FalkorDB/FalkorDB)
 - [[2026-09-12_radar_yilewangllm-for-zotero|yilewang/llm-for-zotero]] · [link](https://github.com/yilewang/llm-for-zotero)
+- [[2026-09-11_radar_supermemoryaisupermemory|supermemoryai/supermemory]] · [link](https://github.com/supermemoryai/supermemory)
 - [[2026-09-10_radar_advaitpaliwalfeynman|advaitpaliwal/feynman]] · [link](https://github.com/advaitpaliwal/feynman)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết)]]
-- [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI]]
-- [[Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học]]
+- [[Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM]]
+- [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent (chi tiết)]]
+- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]

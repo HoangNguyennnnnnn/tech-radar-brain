@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-09-11
+updated: '2026-09-14'
 ---
 
 # Công nghệ Âm thanh & Video AI — Chi tiết
@@ -27,3 +27,6 @@ updated: 2026-09-11
 - [[2026-09-10_radar_hpcaitechOpen-Sora|hpcaitech/Open-Sora]] · [link](https://github.com/hpcaitech/Open-Sora)
 - [[2026-09-08_radar_openaiwhisper|openai/whisper]] · [link](https://github.com/openai/whisper)
 - [[2026-09-09_radar_NVIDIApersonaplex|NVIDIA/personaplex]] · [link](https://github.com/NVIDIA/personaplex)
+
+## Liên quan
+- [[Radar — AI Đa phương tiện- Âm thanh, Giọng nói & Âm nhạc (Multimodal AI- Audio, Voice &]]

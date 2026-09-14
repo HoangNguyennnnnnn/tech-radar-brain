@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-09-12
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-09-14'
 ---
 
 # Khoa học, Di truyền học & Công cụ Tìm kiếm Observability — Chi tiết
@@ -28,3 +32,6 @@ source_count: 6
 - [[2026-09-10_radar_quickwit-ossquickwit|quickwit-oss/quickwit]] · [link](https://github.com/quickwit-oss/quickwit)
 - [[2026-09-10_radar_PostHogposthog|PostHog/posthog]] · [link](https://github.com/PostHog/posthog)
 - [[2026-09-09_radar_numpynumpy|numpy/numpy]] · [link](https://github.com/numpy/numpy)
+
+## Liên quan
+- [[Radar — AI trong Y sinh & Di truyền học (AI in Biomedicine & Genomics)]]

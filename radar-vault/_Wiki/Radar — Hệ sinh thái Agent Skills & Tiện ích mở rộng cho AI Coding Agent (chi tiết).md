@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-01
-status: draft
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-09-14'
 ---
 
 # Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent — Chi tiết
@@ -55,3 +59,6 @@ source_count: 16
 - [[2026-08-29_radar_Graphify-Labsgraphify|Graphify-Labs/graphify]] · [link](https://github.com/Graphify-Labs/graphify)
 - [[2026-08-29_radar_JetBrainsgo-modern-guidelines|JetBrains/go-modern-guidelines]] · [link](https://github.com/JetBrains/go-modern-guidelines)
 - [[2026-08-29_radar_ChromeDevToolschrome-devtools-|ChromeDevTools/chrome-devtools-mcp]] · [link](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+
+## Liên quan
+- [[Radar — Hệ sinh thái Kỹ năng cho AI Agent (Agent Skills Ecosystem)]]

@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-13'
+updated: '2026-09-14'
 ---
 
 # Tác nhân AI tự động hóa Quy trình & Giao dịch
@@ -44,6 +44,7 @@ updated: '2026-09-13'
 - [[2026-09-10_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 
 ## Liên quan
+- [[Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)]]
 - [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán (chi tiết)]]
 - [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]]
 - [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán]]

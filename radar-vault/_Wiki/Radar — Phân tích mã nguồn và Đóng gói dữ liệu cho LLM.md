@@ -12,7 +12,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-09'
+updated: '2026-09-14'
 ---
 
 # Phân tích mã nguồn và Đóng gói dữ liệu cho LLM
@@ -34,6 +34,7 @@ updated: '2026-09-09'
 - [[2026-08-11_radar_sourcebot-devsourcebot|sourcebot-dev/sourcebot]] · [link](https://github.com/sourcebot-dev/sourcebot)
 
 ## Liên quan
+- [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI]]
 - [[Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên]]
 - [[Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu]]
 - [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]]

@@ -16,7 +16,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-08-22'
+updated: '2026-09-14'
 ---
 
 # Bảo mật hệ thống và Đánh giá an ninh AI
@@ -41,6 +41,7 @@ updated: '2026-08-22'
 - [[2026-08-20_radar_zizmorcorezizmor|zizmorcore/zizmor]] · [link](https://github.com/zizmorcore/zizmor)
 
 ## Liên quan
+- [[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)]]
 - [[Radar — Bảo mật và Kiểm thử tự động bằng AI]]
 - [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI (chi tiết)]]
 - [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)]]

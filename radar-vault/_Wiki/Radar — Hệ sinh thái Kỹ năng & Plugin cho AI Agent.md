@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-13'
+updated: '2026-09-14'
 ---
 
 # Hệ sinh thái Kỹ năng & Plugin cho AI Agent
@@ -43,6 +43,7 @@ updated: '2026-09-13'
 - [[2026-09-08_radar_openaiskills|openai/skills]] · [link](https://github.com/openai/skills)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Kỹ năng cho AI Agent (Agent Skills Ecosystem)]]
 - [[Radar — Hệ sinh thái & Công cụ hỗ trợ AI Coding Agent]]
 - [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)]]

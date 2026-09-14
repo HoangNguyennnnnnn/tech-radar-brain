@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-09-14'
 ---
 
 # Các công cụ phát triển và tự động hóa hệ thống truyền thống
@@ -47,6 +47,7 @@ updated: '2026-07-28'
 - [[2026-07-27_radar_facebookpyrefly|facebook/pyrefly]] · [link](https://github.com/facebook/pyrefly)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình & Framework Hiệu năng cao (High-Performance Developer Tools &]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình (chi tiết)]]
 - [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python) (chi tiết)]]
 - [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)]]

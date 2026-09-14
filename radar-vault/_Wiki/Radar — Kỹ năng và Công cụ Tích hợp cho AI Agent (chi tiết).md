@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-04
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-14'
 ---
 
 # Kỹ năng và Công cụ Tích hợp cho AI Agent — Chi tiết
@@ -39,3 +43,6 @@ source_count: 10
 - [[2026-09-03_radar_VoltAgentawesome-design-md|VoltAgent/awesome-design-md]] · [link](https://github.com/VoltAgent/awesome-design-md)
 - [[2026-09-03_radar_Imbad0202academic-research-ski|Imbad0202/academic-research-skills]] · [link](https://github.com/Imbad0202/academic-research-skills)
 - [[2026-09-01_radar_taoufik123-collabclaude-watch|taoufik123-collab/claude-watch]] · [link](https://github.com/taoufik123-collab/claude-watch)
+
+## Liên quan
+- [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI]]

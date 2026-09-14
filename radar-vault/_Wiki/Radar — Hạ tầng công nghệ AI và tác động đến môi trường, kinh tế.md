@@ -4,7 +4,7 @@ aliases:
 - tác động đến môi trường
 - kinh tế
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

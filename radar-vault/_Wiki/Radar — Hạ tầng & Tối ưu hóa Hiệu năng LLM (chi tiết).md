@@ -16,7 +16,7 @@ updated: 2026-09-13
 
 ## Tổng hợp đầy đủ
 
-- **Colibrì**: Công cụ suy luận này giải quyết rào cản phần cứng bằng cách coi VRAM, RAM và ổ cứng lưu trữ là một phân tầng bộ nhớ duy nhất ([[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent|AI memory]] multitiering). Nó hỗ trợ các dòng mô hình lớn như GLM-5.2/5.3 (744B), Kimi K3 (2.8T), DeepSeek V4 Flash (284B) chạy trên phần cứng không đồng nhất mà không làm thay đổi ngữ nghĩa mô hình.
+- **Colibrì**: Công cụ suy luận này giải quyết rào cản phần cứng bằng cách coi [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|VRAM]], RAM và ổ cứng lưu trữ là một phân tầng bộ nhớ duy nhất ([[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent|AI memory]] multitiering). Nó hỗ trợ các dòng mô hình lớn như GLM-5.2/5.3 (744B), Kimi K3 (2.8T), DeepSeek V4 Flash (284B) chạy trên phần cứng không đồng nhất mà không làm thay đổi ngữ nghĩa mô hình.
 - **cuda-oxide**: Dự án thử nghiệm (alpha) của NVlabs cho phép biên dịch mã Rust tiêu chuẩn trực tiếp thành CUDA PTX mà không cần DSL hay liên kết ngôn ngữ ngoài. Nó kết hợp biên dịch nguồn đơn (mã host và device nằm chung một tệp) và sử dụng khung IR Pliron tương tự MLIR.
 - **Quản lý cụm GPU**:
   - `Mesh LLM` gộp tài nguyên GPU và bộ nhớ của nhiều máy thành một API tương thích với OpenAI, tự động quyết định chạy mô hình cục bộ hoặc phân tách qua Skippy stage khi mô hình quá lớn.

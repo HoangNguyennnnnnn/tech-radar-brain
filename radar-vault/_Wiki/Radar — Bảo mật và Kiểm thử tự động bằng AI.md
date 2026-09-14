@@ -12,7 +12,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-22'
+updated: '2026-09-14'
 ---
 
 # Bảo mật và Kiểm thử tự động bằng AI
@@ -35,6 +35,7 @@ updated: '2026-08-22'
 - [[2026-08-14_radar_KeygraphHQshannon|KeygraphHQ/shannon]] · [link](https://github.com/KeygraphHQ/shannon)
 
 ## Liên quan
+- [[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)]]
 - [[Radar — Bảo mật hệ thống và Đánh giá an ninh AI]]
 - [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI]]
 - [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI (chi tiết)]]

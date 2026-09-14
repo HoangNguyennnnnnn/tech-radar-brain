@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-11
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-14'
 ---
 
 # Ứng dụng người dùng & Tiện ích nguồn mở — Chi tiết
@@ -45,3 +49,6 @@ source_count: 15
 - [[2026-08-09_radar_amruthpillaireactive-resume|amruthpillai/reactive-resume]] · [link](https://github.com/amruthpillai/reactive-resume)
 - [[2026-08-09_radar_clarationImpactor|claration/Impactor]] · [link](https://github.com/claration/Impactor)
 - [[2026-08-09_radar_fosrlpangolin|fosrl/pangolin]] · [link](https://github.com/fosrl/pangolin)
+
+## Liên quan
+- [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media]]

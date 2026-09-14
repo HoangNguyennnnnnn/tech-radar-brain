@@ -14,7 +14,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-08-17'
+updated: '2026-09-14'
 ---
 
 # Công cụ OSINT và Kiểm thử Bảo mật Tự động
@@ -40,6 +40,7 @@ updated: '2026-08-17'
 - [[2026-08-14_radar_KeygraphHQshannon|KeygraphHQ/shannon]] · [link](https://github.com/KeygraphHQ/shannon)
 
 ## Liên quan
+- [[Radar — An ninh mạng, OSINT & Quản trị Hệ thống (Cybersecurity, OSINT & System Admin)]]
 - [[Radar — Công cụ OSINT và Điều tra thông tin]]
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
 - [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động (chi tiết)]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-19
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-09-14'
 ---
 
 # Công nghệ AI đa phương tiện: Thị giác máy tính và Xử lý âm thanh — Chi tiết
@@ -22,3 +26,6 @@ source_count: 6
 - [[2026-08-16_radar_sgl-projectsglang-omni|sgl-project/sglang-omni]] · [link](https://github.com/sgl-project/sglang-omni)
 - [[2026-08-16_radar_liustackmodlens|liustack/modlens]] · [link](https://github.com/liustack/modlens)
 - [[2026-08-15_radar_upscaylupscayl|upscayl/upscayl]] · [link](https://github.com/upscayl/upscayl)
+
+## Liên quan
+- [[Radar — AI Đa phương tiện- Âm thanh, Giọng nói & Âm nhạc (Multimodal AI- Audio, Voice &]]

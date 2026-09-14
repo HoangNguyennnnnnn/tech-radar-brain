@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-09-12'
+updated: '2026-09-14'
 ---
 
 # Công cụ AI chuyên dụng & Nghiên cứu khoa học — Chi tiết
@@ -34,4 +34,5 @@ Các dự án này cho thấy sự chuyển dịch từ các mô hình AI tổng
 - [[2026-09-06_radar_jihe520MathModelAgent|jihe520/MathModelAgent]] · [link](https://github.com/jihe520/MathModelAgent)
 
 ## Liên quan
+- [[Radar — AI trong Y sinh & Di truyền học (AI in Biomedicine & Genomics)]]
 - [[Radar — Khoa học, Di truyền học & Công cụ Tìm kiếm Observability]]

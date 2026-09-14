@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-27'
+updated: '2026-09-14'
 ---
 
 # Môi trường phát triển & IDE chuyên biệt cho AI Agent
@@ -39,6 +39,7 @@ updated: '2026-08-27'
 - [[2026-08-24_radar_proliferate-aiproliferate|proliferate-ai/proliferate]] · [link](https://github.com/proliferate-ai/proliferate)
 
 ## Liên quan
+- [[Radar — Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments &]]
 - [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent]]

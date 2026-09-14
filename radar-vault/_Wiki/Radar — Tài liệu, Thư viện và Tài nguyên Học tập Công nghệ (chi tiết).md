@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-09-09'
+updated: '2026-09-14'
 ---
 
 # Tài liệu, Thư viện và Tài nguyên Học tập Công nghệ — Chi tiết
@@ -44,4 +44,5 @@ updated: '2026-09-09'
 - [[2026-08-23_radar_swisskyrepoPayloadsAllTheThing|swisskyrepo/PayloadsAllTheThings]] · [link](https://github.com/swisskyrepo/PayloadsAllTheThings)
 
 ## Liên quan
+- [[Radar — Tài liệu, Học tập & Cơ hội Nghề nghiệp (Educational Resources, System Design &]]
 - [[Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên]]

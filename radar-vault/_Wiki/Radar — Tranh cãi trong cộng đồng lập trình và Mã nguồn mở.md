@@ -2,7 +2,7 @@
 aliases:
 - Tranh cãi trong cộng đồng lập trình
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

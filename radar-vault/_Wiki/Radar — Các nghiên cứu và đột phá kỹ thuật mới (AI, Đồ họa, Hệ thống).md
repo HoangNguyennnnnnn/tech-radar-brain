@@ -4,7 +4,7 @@ aliases:
 - Đồ họa
 - Hệ thống)
 source_count: 15
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

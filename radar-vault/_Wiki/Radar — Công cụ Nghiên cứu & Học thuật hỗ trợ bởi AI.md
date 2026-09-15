@@ -18,7 +18,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-14'
+updated: '2026-09-15'
 ---
 
 # Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI
@@ -46,6 +46,7 @@ updated: '2026-09-14'
 - [[2026-09-10_radar_advaitpaliwalfeynman|advaitpaliwal/feynman]] · [link](https://github.com/advaitpaliwal/feynman)
 
 ## Liên quan
+- [[Radar — Công cụ nghiên cứu, Phân tích & Tiện ích chuyên dụng]]
 - [[Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM]]
 - [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent (chi tiết)]]
 - [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]

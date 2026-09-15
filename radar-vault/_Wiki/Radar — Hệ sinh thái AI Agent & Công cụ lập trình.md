@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-14'
+updated: '2026-09-15'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ lập trình
@@ -49,6 +49,7 @@ updated: '2026-09-14'
 - [[2026-08-22_radar_googleadk-samples|google/adk-samples]] · [link](https://github.com/google/adk-samples)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]]
 - [[Radar — Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments &]]
 - [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới]]
 - [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]

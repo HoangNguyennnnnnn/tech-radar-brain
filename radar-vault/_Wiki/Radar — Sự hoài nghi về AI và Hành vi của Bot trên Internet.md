@@ -3,7 +3,7 @@ aliases:
 - Sự hoài nghi về AI
 - Hành vi của Bot trên Internet
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

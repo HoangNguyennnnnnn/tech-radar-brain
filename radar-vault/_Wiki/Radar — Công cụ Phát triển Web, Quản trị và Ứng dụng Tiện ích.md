@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-28'
+updated: '2026-09-15'
 ---
 
 # Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích
@@ -50,6 +50,7 @@ updated: '2026-08-28'
 - [[2026-08-27_radar_midday-aimidday|midday-ai/midday]] · [link](https://github.com/midday-ai/midday)
 
 ## Liên quan
+- [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)]]
 - [[Radar — Phát triển Web, Tiện ích & Đa phương tiện]]
 - [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]]
 - [[Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu]]

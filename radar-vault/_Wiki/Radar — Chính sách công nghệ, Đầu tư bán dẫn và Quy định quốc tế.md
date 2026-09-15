@@ -4,7 +4,7 @@ aliases:
 - Đầu tư bán dẫn
 - Quy định quốc tế
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

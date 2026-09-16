@@ -32,7 +32,7 @@ updated: '2026-09-06'
 - **shadcn/ui (4)**: Bộ component UI đẹp mắt và dễ tiếp cận.
 - **LoopX (13)**: Control plane cho agent dài hạn, quản lý công việc bền vững.
 - **Claude Code (15)**, **OpenCode (18)**, **BrowserOS (49)**: Các công cụ hỗ trợ code và tự động hóa tác vụ cho AI agents.
-- **AI-DLC (25)**: Quy trình làm việc thích ứng cho AI coding agents.
+- **AI-DLC (25)**: Quy trình làm việc thích ứng cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agents.
 - **DeepSWE (27)**: Benchmark đo lường coding agents trên các tác vụ kỹ thuật phần mềm dài hạn.
 - **portless (37)**, **agent-browser (39)**: Công cụ hỗ trợ phát triển local và tự động hóa trình duyệt cho agents.
 - **pnpm (45)**: Trình quản lý gói nhanh và hiệu quả dung lượng đĩa.

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-09-14
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-09-16'
 ---
 
 # AI Đa phương tiện: Âm thanh, Giọng nói & Âm nhạc (Multimodal AI: Audio, Voice & — Chi tiết
@@ -22,3 +26,6 @@ source_count: 3
 - [[2026-09-14_radar_multimodal-art-projectionYuE|multimodal-art-projection/YuE]] · [link](https://github.com/multimodal-art-projection/YuE)
 - [[2026-09-12_radar_huggingfacespeech-to-speech|huggingface/speech-to-speech]] · [link](https://github.com/huggingface/speech-to-speech)
 - [[2026-09-11_radar_jamiepinevoicebox|jamiepine/voicebox]] · [link](https://github.com/jamiepine/voicebox)
+
+## Liên quan
+- [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống]]

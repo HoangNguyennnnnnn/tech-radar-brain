@@ -3,7 +3,7 @@ aliases:
 - Hệ sinh thái Lập trình
 - Phần mềm Mã nguồn mở
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

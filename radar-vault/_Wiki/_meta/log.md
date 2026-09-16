@@ -3328,3 +3328,33 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-15] link | 6 link / 3 trang
 → cascade T0/T1 · 488 gray
+
+## [2026-09-16] radar | 8 note
+→ mode=llm · 0 cập nhật · 32 archived
+
+## [2026-09-16] evolve | Radar — Hệ sinh thái và Khung phát triển AI Agent
+→ nối Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent
+
+## [2026-09-16] evolve | Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn
+→ nối Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết), Radar — AI và Tự động hóa Lập trình, Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)
+
+## [2026-09-16] evolve | Radar — Bảo mật và Kiểm thử Xâm nhập bằng AI
+→ nối Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting), Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting) (chi tiết), Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)
+
+## [2026-09-16] evolve | Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng
+→ nối Radar — Bảo mật, Mạng & Công cụ tiện ích, Radar — Giao thức mạng, Proxy và Bảo mật kết nối (chi tiết), Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết)
+
+## [2026-09-16] evolve | Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính
+→ nối Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI, Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn, Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường
+
+## [2026-09-16] evolve | Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống
+→ nối Radar — Mô hình AI tạo tác nội dung và Đa phương tiện (chi tiết), Radar — AI Đa phương tiện- Âm thanh, Giọng nói & Âm nhạc (Multimodal AI- Audio, Voice & (chi tiết), Radar — AI Đa phương tiện- Âm thanh, Giọng nói & Âm nhạc (Multimodal AI- Audio, Voice &
+
+## [2026-09-16] evolve | Radar — Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân
+→ nối Radar — Quản lý nội dung & Tự động hóa truyền thông (chi tiết), Radar — Quản lý nội dung & Tự động hóa truyền thông, Radar — Nền tảng và Công cụ Tự host (Self-hosted) (chi tiết)
+
+## [2026-09-16] evolve | Radar — Khung phát triển Phần mềm và Công cụ Lập trình
+→ nối Radar — Công cụ Lập trình & Framework Hiệu năng cao (High-Performance Developer Tools & (chi tiết), Radar — Công cụ Lập trình & Framework Hiệu năng cao (High-Performance Developer Tools &, Radar — Các công cụ phát triển và tự động hóa hệ thống truyền thống
+
+## [2026-09-16] link | 30 link / 30 trang
+→ cascade T0/T1 · 492 gray

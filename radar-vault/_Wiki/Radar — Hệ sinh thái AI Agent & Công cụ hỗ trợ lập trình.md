@@ -28,7 +28,7 @@ updated: '2026-09-15'
 
 - Xu hướng phát triển các "kỹ năng" (skills) và bộ nhớ (memory) chuyên biệt cho AI Agent để tăng tính chính xác và bảo mật.
 - Các công cụ mới giúp giám sát, đánh giá hiệu suất và quản lý phiên làm việc của AI (AI Engineer Coach, git-ai).
-- Tập trung vào tính bảo mật: các thư viện kỹ năng được kiểm duyệt (Agent Skills) nhằm thay thế các marketplace chứa mã độc.
+- Tập trung vào tính bảo mật: các thư viện kỹ năng được kiểm duyệt (Agent Skills) nhằm thay thế các marketplace chứa [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]].
 - Sự trỗi dậy của các [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống Agent]] chuyên biệt: rà soát code ([[Radar — Nền tảng và Công cụ Phát triển AI Agent|OpenCodeReview]]), nghiên cứu chuyên sâu ([[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI|Hyperresearch]]), và bảo mật tấn công ([[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]], claude-red).
 
 ## Chi tiết

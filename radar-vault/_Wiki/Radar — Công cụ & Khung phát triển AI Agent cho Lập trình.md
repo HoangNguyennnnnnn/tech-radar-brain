@@ -21,7 +21,7 @@ updated: '2026-09-06'
 
 ## Điểm chính
 
-- Sự bùng nổ của các khung phát triển (harness) và proxy giúp tối ưu hóa hiệu năng và chi phí cho AI coding agent.
+- Sự bùng nổ của các khung phát triển (harness) và proxy giúp tối ưu hóa hiệu năng và chi phí cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent.
 - Công cụ `rtk` và `jcode` giúp giảm lượng tiêu thụ token LLM từ 60% đến 90% bằng cách nén đầu ra của các lệnh CLI.
 - `SkillOpt` của Microsoft giới thiệu cơ chế tự động tối ưu hóa kỹ năng ngôn ngữ tự nhiên cho các agent mà không cần tinh chỉnh trọng số mô hình.
 - `book-to-skill` chuyển đổi sách kỹ thuật PDF thành kỹ năng cho Claude Code, giảm lượng token tiêu thụ từ 24 đến 51 lần so với việc đưa toàn bộ sách vào ngữ cảnh.

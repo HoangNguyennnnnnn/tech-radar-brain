@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-06'
+updated: '2026-09-16'
 ---
 
 # AI và Tự động hóa Lập trình
@@ -58,6 +58,7 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_shaxiuXianyuAutoAgent|shaxiu/XianyuAutoAgent]] · [link](https://github.com/shaxiu/XianyuAutoAgent)
 
 ## Liên quan
+- [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm (chi tiết)]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]

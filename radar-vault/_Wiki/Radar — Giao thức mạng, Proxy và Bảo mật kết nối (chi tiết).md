@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-20'
+updated: '2026-09-16'
 ---
 
 # Giao thức mạng, Proxy và Bảo mật kết nối — Chi tiết
@@ -24,4 +24,5 @@ updated: '2026-08-20'
 - [[2026-08-19_radar_cloudflarequiche|cloudflare/quiche]] · [link](https://github.com/cloudflare/quiche)
 
 ## Liên quan
+- [[Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng]]
 - [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật]]

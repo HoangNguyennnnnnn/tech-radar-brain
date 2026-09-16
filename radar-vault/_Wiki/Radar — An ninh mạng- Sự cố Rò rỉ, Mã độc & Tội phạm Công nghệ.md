@@ -4,7 +4,7 @@ aliases:
 - Mã độc
 - Tội phạm Công nghệ
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

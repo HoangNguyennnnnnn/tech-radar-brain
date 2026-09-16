@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-07-29
+updated: '2026-09-16'
 ---
 
 # Quản lý nội dung & Tự động hóa truyền thông — Chi tiết
@@ -27,3 +27,6 @@ Người dùng đang chuyển dịch sang các giải pháp tự lưu trữ ([[R
 - [[2026-07-29_radar_bradautomatesclaude-video|bradautomates/claude-video]] · [link](https://github.com/bradautomates/claude-video)
 - [[2026-07-29_radar_NanmiCoderMediaCrawler|NanmiCoder/MediaCrawler]] · [link](https://github.com/NanmiCoder/MediaCrawler)
 - [[2026-07-28_radar_fqscfqjY2A-Auto|fqscfqj/Y2A-Auto]] · [link](https://github.com/fqscfqj/Y2A-Auto)
+
+## Liên quan
+- [[Radar — Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân]]

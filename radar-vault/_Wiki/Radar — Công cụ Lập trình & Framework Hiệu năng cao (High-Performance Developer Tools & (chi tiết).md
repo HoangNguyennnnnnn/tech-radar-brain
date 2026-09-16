@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-14
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-16'
 ---
 
 # Công cụ Lập trình & Framework Hiệu năng cao (High-Performance Developer Tools & — Chi tiết
@@ -36,3 +40,6 @@ source_count: 13
 - [[2026-09-12_radar_armory3darmorpaint|armory3d/armorpaint]] · [link](https://github.com/armory3d/armorpaint)
 - [[2026-09-11_radar_solidjssolid|solidjs/solid]] · [link](https://github.com/solidjs/solid)
 - [[2026-09-11_radar_googlemagika|google/magika]] · [link](https://github.com/google/magika)
+
+## Liên quan
+- [[Radar — Khung phát triển Phần mềm và Công cụ Lập trình]]

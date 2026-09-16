@@ -24,7 +24,7 @@ updated: '2026-08-31'
 
 ## Điểm chính
 
-- **[[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code|LeanCTX]]** giúp giảm 60–90% lượng token tiêu thụ cho AI coding agent bằng cách tối ưu hóa và nén ngữ cảnh cục bộ.
+- **[[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code|LeanCTX]]** giúp giảm 60–90% lượng token tiêu thụ cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent bằng cách tối ưu hóa và nén ngữ cảnh cục bộ.
 - **[[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|Destructive Command Guard]] (dcg)** ngăn chặn các lệnh shell và git nguy hiểm từ các AI agent như Claude Code, Codex trước khi thực thi.
 - **[[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)|Agent Skills]]** cung cấp 8 lệnh slash chuẩn hóa quy trình phát triển phần mềm (từ lập spec đến ship) cho [[AI Agent]].
 - **[[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|LoopX]]** đóng vai trò là nhân trạng thái cục bộ giúp quản lý, duy trì mục tiêu và hạn mức (quota) cho các nhóm agent chạy dài hạn.

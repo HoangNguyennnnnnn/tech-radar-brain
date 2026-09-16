@@ -24,7 +24,7 @@ updated: '2026-08-29'
 
 ## Điểm chính
 
-- Sự bùng nổ của các AI Coding Agent ([[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Claude Code]], [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]], [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Cursor]]) thúc đẩy nhu cầu tối ưu hóa ngữ cảnh và chi phí token.
+- Sự bùng nổ của các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]] Agent ([[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Claude Code]], [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]], [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Cursor]]) thúc đẩy nhu cầu tối ưu hóa ngữ cảnh và chi phí token.
 - **[[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Context Mode]]** và **RTK** giúp giảm dung lượng dữ liệu rác trong cửa sổ ngữ cảnh (Context Window) lần lượt là 98% và 60-90%.
 - **[[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|ECC]]** và **[[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Superpowers]]** cung cấp các bộ kỹ năng (skills), bản năng (instincts) và quy trình phát triển phần mềm chuẩn hóa cho agent.
 - **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|Open Code Review]]** (từ Alibaba) và **[[Radar — Cổng kết nối API AI và tối ưu hóa chi phí Token|Free Claude Code]]** tối ưu hóa chi phí và hiệu năng duyệt code/gọi API thông qua [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] và agent chuyên biệt.

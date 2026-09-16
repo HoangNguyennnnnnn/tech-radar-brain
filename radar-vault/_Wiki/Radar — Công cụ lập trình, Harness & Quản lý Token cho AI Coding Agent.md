@@ -24,7 +24,7 @@ updated: '2026-07-31'
 
 ## Điểm chính
 
-- botmux kết nối Feishu/Lark với các AI coding CLI như Claude Code, Codex, Gemini để điều khiển từ xa qua điện thoại hoặc máy tính.
+- botmux kết nối Feishu/Lark với các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] CLI như Claude Code, Codex, Gemini để điều khiển từ xa qua điện thoại hoặc máy tính.
 - Codex-Manager cung cấp giao diện quản lý tài khoản Codex CLI, theo dõi dung lượng và chuyển tiếp cổng cục bộ (local gateway).
 - jcode tối ưu hóa bộ nhớ RAM vượt trội so với Claude Code và Codex CLI khi chạy nhiều phiên làm việc đồng thời (chỉ dùng 27.8 MB RAM cho 1 session khi tắt local embedding).
 - Ruflo hoạt động như một meta-harness cho Claude Code và Codex, bổ sung khả năng tự học, phối hợp swarm và bảo mật doanh nghiệp.

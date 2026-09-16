@@ -3,7 +3,7 @@ aliases:
 - Các cuộc tấn công mạng nghiêm trọng
 - sự cố an ninh hạ tầng
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

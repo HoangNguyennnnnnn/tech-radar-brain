@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-14'
+updated: '2026-09-16'
 ---
 
 # Công cụ Lập trình & Framework Hiệu năng cao (High-Performance Developer Tools &
@@ -52,6 +52,7 @@ updated: '2026-09-14'
 - [[2026-09-11_radar_googlemagika|google/magika]] · [link](https://github.com/google/magika)
 
 ## Liên quan
+- [[Radar — Khung phát triển Phần mềm và Công cụ Lập trình]]
 - [[Radar — Các công cụ phát triển và tự động hóa hệ thống truyền thống (chi tiết)]]
 - [[Radar — Các công cụ phát triển và tự động hóa hệ thống truyền thống]]
 - [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)]]

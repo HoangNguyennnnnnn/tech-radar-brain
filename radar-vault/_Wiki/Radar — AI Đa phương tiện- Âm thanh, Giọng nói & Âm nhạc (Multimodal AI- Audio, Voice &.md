@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-14'
+updated: '2026-09-16'
 ---
 
 # AI Đa phương tiện: Âm thanh, Giọng nói & Âm nhạc (Multimodal AI: Audio, Voice &
@@ -37,6 +37,7 @@ updated: '2026-09-14'
 - [[2026-09-11_radar_jamiepinevoicebox|jamiepine/voicebox]] · [link](https://github.com/jamiepine/voicebox)
 
 ## Liên quan
+- [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống]]
 - [[Radar — Công nghệ Âm thanh & Video AI (chi tiết)]]
 - [[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI (chi tiết)]]
 - [[Radar — Công nghệ AI đa phương tiện- Thị giác máy tính và Xử lý âm thanh (chi tiết)]]

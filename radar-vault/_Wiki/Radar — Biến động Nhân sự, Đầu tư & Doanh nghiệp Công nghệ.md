@@ -3,7 +3,7 @@ aliases:
 - Biến động Nhân sự
 - Doanh nghiệp Công nghệ
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

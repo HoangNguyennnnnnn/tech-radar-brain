@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-09-09
+updated: '2026-09-17'
 ---
 
 # Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-09-09
 - [[2026-09-08_radar_OpenWhispropenwhispr|OpenWhispr/openwhispr]] · [link](https://github.com/OpenWhispr/openwhispr)
 - [[2026-09-07_radar_k2-fsaOmniVoice|k2-fsa/OmniVoice]] · [link](https://github.com/k2-fsa/OmniVoice)
 - [[2026-09-07_radar_thewh1teaglevibe|thewh1teagle/vibe]] · [link](https://github.com/thewh1teagle/vibe)
+
+## Liên quan
+- [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống]]

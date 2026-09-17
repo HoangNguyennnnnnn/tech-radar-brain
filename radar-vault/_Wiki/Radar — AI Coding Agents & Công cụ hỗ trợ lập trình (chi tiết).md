@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-09-08
+updated: '2026-09-17'
 ---
 
 # AI Coding Agents & Công cụ hỗ trợ lập trình — Chi tiết
@@ -34,3 +34,6 @@ Các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding
 - [[2026-09-07_radar_nolabs-ainono|nolabs-ai/nono]] · [link](https://github.com/nolabs-ai/nono)
 - [[2026-09-06_radar_upstashcontext7|upstash/context7]] · [link](https://github.com/upstash/context7)
 - [[2026-09-06_radar_huangruitengloopx|huangruiteng/loopx]] · [link](https://github.com/huangruiteng/loopx)
+
+## Liên quan
+- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa]]

@@ -3358,3 +3358,87 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-16] link | 30 link / 30 trang
 → cascade T0/T1 · 492 gray
+
+## [2026-09-17] radar | 26 note
+→ mode=llm · 61 cập nhật · 24 archived
+
+## [2026-09-17] evolve | Radar — Nền tảng và Công cụ Phát triển AI Agent
+→ nối Radar — Agent Skills và Công cụ Phát triển AI, Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks & (chi tiết), Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent (chi tiết)
+
+## [2026-09-17] evolve | Radar — Quản lý Dữ liệu Cá nhân và Riêng tư
+→ nối Radar — Công cụ và Nền tảng Bảo mật & Quyền riêng tư (chi tiết), Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ, Radar — Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Phát triển Phần mềm
+→ nối Radar — Công cụ và Nền tảng Lập trình & Phát triển, Radar — -Công cụ phát triển & Framework Rust-, Radar — Công cụ và Nền tảng Lập trình & Phát triển (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ Phân tích và Giám sát Dữ liệu
+→ nối Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích, Radar — Công cụ và Nền tảng Giám sát & Cảnh báo (chi tiết), Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Đa phương tiện & Truyền thông
+→ nối Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media, Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến, Radar — Công cụ Truyền thông, Giải trí & Giả lập
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Chuyên biệt
+→ nối Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích, Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở (chi tiết), Radar — Công cụ tiện ích và Thư viện hỗ trợ phát triển phần mềm
+
+## [2026-09-17] evolve | Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống
+→ nối Radar — Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI (chi tiết), Radar — Mô hình AI tạo tác nội dung và Đa phương tiện, Radar — Công nghệ Âm thanh & Video AI (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Hệ thống & Mạng lưới
+→ nối Radar — Công cụ và Nền tảng Mạng & Truy cập, Radar — Công cụ và Nền tảng Mạng & Truy cập (chi tiết), Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích
+→ nối Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính, Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools) (chi tiết), Radar — Công cụ Phân tích và Giám sát Dữ liệu (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Phát triển Ứng dụng Di động & Desktop
+→ nối Radar — Công cụ và Nền tảng Hệ thống & Mạng lưới (chi tiết), Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ (chi tiết), Radar — Công cụ và Nền tảng Hệ thống & Mạng lưới
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Bảo mật & Quyền riêng tư
+→ nối Radar — Công cụ và Nền tảng Mạng & Truy cập, Radar — Công cụ và Nền tảng Mạng & Truy cập (chi tiết), Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Lập trình & Phát triển
+→ nối Radar — Công cụ và Nền tảng Lập trình & Tự động hóa, Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents, Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Quản lý & Tổ chức
+→ nối Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ, Radar — Công cụ và Nền tảng Quản lý Ảnh & Video (chi tiết), Radar — Công cụ và Nền tảng Quản lý Ảnh & Video
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Tìm kiếm & Khám phá
+→ nối Radar — Bảo mật, OSINT & Công cụ Hacking, Radar — Công cụ và Nền tảng Bảo mật & Quyền riêng tư, Radar — Công cụ Phân tích và Giám sát Dữ liệu
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Đồ họa & Trực quan hóa Dữ liệu
+→ nối Radar — Công cụ Phân tích và Giám sát Dữ liệu (chi tiết), Radar — Công cụ và Nền tảng Hệ thống & Mạng lưới (chi tiết), Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Âm thanh & Giọng nói
+→ nối Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống (chi tiết), Radar — Công nghệ Âm thanh & Video AI (chi tiết), Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Lập trình & Tự động hóa
+→ nối Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI (chi tiết), Radar — Công cụ và Nền tảng Lập trình & Phát triển (chi tiết), Radar — AI Coding Agents & Công cụ hỗ trợ lập trình (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ
+→ nối Radar — Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân (chi tiết), Radar — Quản lý nội dung & Tự động hóa truyền thông (chi tiết), Radar — Công cụ và Nền tảng Quản lý Ảnh & Video (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Tích hợp & API
+→ nối Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory) (chi tiết), Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Mạng & Truy cập
+→ nối Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng, Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng (chi tiết), Radar — Giao thức mạng, Proxy và Bảo mật kết nối (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Tài chính Cá nhân
+→ nối Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án, Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích (chi tiết), Radar — Công cụ và Nền tảng Bảo mật & Quyền riêng tư (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Quản lý Ảnh & Video
+→ nối Radar — Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân (chi tiết), Radar — Quản lý nội dung & Tự động hóa truyền thông (chi tiết), Radar — Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Giám sát & Cảnh báo
+→ nối Radar — Công cụ Phân tích và Giám sát Dữ liệu, Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools) (chi tiết), Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Phân tích Mã nguồn
+→ nối Radar — Công cụ Lập trình, Quản lý Mã nguồn & Tài nguyên Phát triển (Developer Tools) (chi tiết), Radar — Công cụ Lập trình, Quản lý Mã nguồn & Tài nguyên Phát triển (Developer Tools), Radar — Công cụ và Nền tảng Lập trình & Phát triển
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Lập trình & Phát triển Web
+→ nối Radar — Công cụ và Nền tảng Lập trình & Phát triển (chi tiết), Radar — Công cụ và Nền tảng Lập trình & Tự động hóa (chi tiết), Radar — Công cụ và Nền tảng Phát triển Phần mềm (chi tiết)
+
+## [2026-09-17] evolve | Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI
+→ nối Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — AI và Tự động hóa Lập trình, Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết)
+
+## [2026-09-17] link | 103 link / 85 trang
+→ cascade T0/T1 · 528 gray

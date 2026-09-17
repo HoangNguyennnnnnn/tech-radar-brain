@@ -3,7 +3,7 @@ aliases:
 - Robot thông minh
 - Công nghệ xe tự hành
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

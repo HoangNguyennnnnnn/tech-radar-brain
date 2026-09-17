@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-16'
+updated: '2026-09-17'
 ---
 
 # Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân
@@ -46,6 +46,7 @@ updated: '2026-09-16'
 - [[2026-09-13_radar_SonarrSonarr|Sonarr/Sonarr]] · [link](https://github.com/Sonarr/Sonarr)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Quản lý Ảnh & Video]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted) (chi tiết)]]
 - [[Radar — Quản lý nội dung & Tự động hóa truyền thông]]
 - [[Radar — Quản lý nội dung & Tự động hóa truyền thông (chi tiết)]]

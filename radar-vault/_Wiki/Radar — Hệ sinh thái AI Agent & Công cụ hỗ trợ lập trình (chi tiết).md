@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-15
-status: draft
 source_count: 27
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-17'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình — Chi tiết
@@ -17,7 +21,7 @@ source_count: 27
 - **Quản lý Agent:** 
   - Các dự án như *Skills Hub* và *Agent Skills* (của Addy Osmani) tập trung vào việc chuẩn hóa và đồng bộ hóa "kỹ năng" cho các agent trên nhiều nền tảng khác nhau. 
   - Giải pháp `TencentDB-Agent-Memory` kết hợp cùng `Agent-Skills` cung cấp cơ sở hạ tầng giúp Agent sở hữu bộ nhớ dài hạn và các kỹ năng đã được kiểm chứng thực tế.
-  - *DeepSWE* cung cấp benchmark để đo lường khả năng thực tế của các agent trên các tác vụ kỹ thuật dài hạn.
+  - *DeepSWE* cung cấp [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] để đo lường khả năng thực tế của các agent trên các tác vụ kỹ thuật dài hạn.
 - **Hạ tầng & Môi trường:** 
   - *[[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|BrowserOS]]* tạo ra một trình duyệt riêng biệt cho agent để thực hiện các tác vụ web mà không ảnh hưởng đến người dùng. 
   - *ArcBox* cung cấp môi trường sandbox cô lập (kernel, filesystem) với tốc độ khởi động cực nhanh (<100ms) bằng Rust. 
@@ -55,3 +59,6 @@ source_count: 27
 - [[2026-09-04_radar_arcboxlabsarcbox|arcboxlabs/arcbox]] · [link](https://github.com/arcboxlabs/arcbox)
 - [[2026-09-04_radar_NousResearchhermes-agent|NousResearch/hermes-agent]] · [link](https://github.com/NousResearch/hermes-agent)
 - [[2026-09-03_radar_vitali87code-graph-rag|vitali87/code-graph-rag]] · [link](https://github.com/vitali87/code-graph-rag)
+
+## Liên quan
+- [[Radar — Công cụ và Nền tảng Tích hợp & API]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-14'
+updated: '2026-09-17'
 ---
 
 # Công nghệ Âm thanh & Video AI — Chi tiết
@@ -29,4 +29,6 @@ updated: '2026-09-14'
 - [[2026-09-09_radar_NVIDIApersonaplex|NVIDIA/personaplex]] · [link](https://github.com/NVIDIA/personaplex)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Âm thanh & Giọng nói]]
+- [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống]]
 - [[Radar — AI Đa phương tiện- Âm thanh, Giọng nói & Âm nhạc (Multimodal AI- Audio, Voice &]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-12
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-17'
 ---
 
 # Công cụ Lập trình, Quản lý Mã nguồn & Tài nguyên Phát triển (Developer Tools) — Chi tiết
@@ -37,3 +41,6 @@ source_count: 10
 - [[2026-09-10_radar_rust-langrustlings|rust-lang/rustlings]] · [link](https://github.com/rust-lang/rustlings)
 - [[2026-09-09_radar_vintaawesome-python|vinta/awesome-python]] · [link](https://github.com/vinta/awesome-python)
 - [[2026-09-09_radar_remorsesgpuix|remorses/gpuix]] · [link](https://github.com/remorses/gpuix)
+
+## Liên quan
+- [[Radar — Công cụ và Nền tảng Phân tích Mã nguồn]]

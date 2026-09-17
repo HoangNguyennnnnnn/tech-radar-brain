@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-16'
+updated: '2026-09-17'
 ---
 
 # Giải pháp Vượt tường lửa và Bảo mật Mạng
@@ -39,6 +39,8 @@ updated: '2026-09-16'
 - [[2026-09-13_radar_p1neappleXpressOpenFlux|p1neappleXpress/OpenFlux]] · [link](https://github.com/p1neappleXpress/OpenFlux)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Mạng & Truy cập]]
+- [[Radar — Công cụ và Nền tảng Hệ thống & Mạng lưới]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết)]]
 - [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối (chi tiết)]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích]]

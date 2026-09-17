@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-16
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-17'
 ---
 
 # Giải pháp Vượt tường lửa và Bảo mật Mạng — Chi tiết
@@ -21,3 +25,6 @@ source_count: 4
 - [[2026-09-16_radar_CluvexStudioAether|CluvexStudio/Aether]] · [link](https://github.com/CluvexStudio/Aether)
 - [[2026-09-14_radar_Flowsealzapret-discord-youtube|Flowseal/zapret-discord-youtube]] · [link](https://github.com/Flowseal/zapret-discord-youtube)
 - [[2026-09-13_radar_p1neappleXpressOpenFlux|p1neappleXpress/OpenFlux]] · [link](https://github.com/p1neappleXpress/OpenFlux)
+
+## Liên quan
+- [[Radar — Công cụ và Nền tảng Mạng & Truy cập]]

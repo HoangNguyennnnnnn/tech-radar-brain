@@ -25,7 +25,7 @@ updated: '2026-08-16'
 
 - Chuyển dịch từ [[Radar — Công cụ giám sát và Quan sát hệ thống (Observability)|Vector]] Database sang [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]] ([[Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance|GraphRAG]]) để tăng độ chính xác.
 - RisingWave cung cấp nền tảng streaming dữ liệu thời gian thực cho AI.
-- Các bộ benchmark (τ-Bench) giúp đánh giá tương tác giữa Agent-Công cụ-Người dùng.
+- Các bộ [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] (τ-Bench) giúp đánh giá tương tác giữa Agent-Công cụ-Người dùng.
 - Công cụ quan sát (Opik) hỗ trợ debug và [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng|đánh giá hiệu năng]] ứng dụng LLM.
 
 ## Chi tiết

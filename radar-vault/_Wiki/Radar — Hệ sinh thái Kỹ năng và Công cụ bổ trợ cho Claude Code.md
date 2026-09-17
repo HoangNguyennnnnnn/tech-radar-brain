@@ -28,7 +28,7 @@ updated: '2026-08-14'
 - Baoyu chia sẻ bộ sưu tập hơn 20 kỹ năng (`baoyu-skills`) giúp tối ưu hóa quy trình làm việc hàng ngày như thiết kế ảnh bìa, minh họa bài viết và đăng bài WeChat.
 - `claude-obsidian` kết hợp Claude Code với Obsidian tạo thành "bộ não thứ hai" tự tổ chức thông tin dưới dạng Markdown cục bộ.
 - `ai-website-cloner-template` cho phép sao chép và tái cấu trúc bất kỳ trang web nào thành mã nguồn Next.js chỉ bằng một lệnh thông qua Claude Code.
-- Chợ ứng dụng `wshobson/agents` cung cấp 94 plugin, 203 agent và 175 kỹ năng tương thích chéo giữa Claude Code, Codex, Cursor và Gemini.
+- Chợ ứng dụng `wshobson/agents` cung cấp 94 plugin, 203 agent và 175 kỹ năng tương thích chéo giữa Claude Code, Codex, Cursor và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]].
 
 ## Chi tiết
 

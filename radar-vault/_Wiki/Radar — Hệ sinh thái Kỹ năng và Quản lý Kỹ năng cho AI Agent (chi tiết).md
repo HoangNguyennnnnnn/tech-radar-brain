@@ -16,7 +16,7 @@ updated: '2026-09-12'
 
 ## Tổng hợp đầy đủ
 
-- **Quản lý kỹ năng tập trung**: Dự án `skills-manager` cung cấp một ứng dụng desktop gọn nhẹ để quản lý, đồng bộ và tổ chức các kỹ năng của AI agent trên hơn 50 công cụ lập trình (Claude Code, Codex, Cursor, Copilot, Gemini CLI...). Người dùng có thể cài đặt kỹ năng từ kho lưu trữ Git, thư mục cục bộ, tệp nén hoặc chợ ứng dụng skills.sh, đồng thời quản lý theo các thiết lập sẵn (presets) cho từng phạm vi dự án.
+- **Quản lý kỹ năng tập trung**: Dự án `skills-manager` cung cấp một ứng dụng desktop gọn nhẹ để quản lý, đồng bộ và tổ chức các kỹ năng của AI agent trên hơn 50 công cụ lập trình (Claude Code, Codex, Cursor, Copilot, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI...). Người dùng có thể cài đặt kỹ năng từ kho lưu trữ Git, thư mục cục bộ, tệp nén hoặc chợ ứng dụng skills.sh, đồng thời quản lý theo các thiết lập sẵn (presets) cho từng phạm vi dự án.
 - **Tối ưu hóa mã nguồn và ngữ cảnh**: 
   - `ponytail` là kỹ năng giúp AI agent tư duy tối giản ("như một lập trình viên kỳ cựu lười biếng"). Thử nghiệm trên các phiên làm việc thực tế của Claude Code chỉnh sửa kho lưu trữ FastAPI + React cho thấy ponytail giúp giảm trung bình 54% lượng code viết ra (lên tới 94% ở một số tác vụ), tiết kiệm ~20% chi phí và tăng tốc ~27% nhờ tận dụng tối đa các tính năng sẵn có của trình duyệt hoặc hệ thống thay vì cài đặt thêm thư viện ngoài.
   - `context-engineering-kit` (CEK) cung cấp các kỹ năng tối ưu hóa ngữ cảnh (context engineering) được thiết kế thủ công cho Claude Code, OpenCode, Cursor... giúp cải thiện chất lượng và tính nhất quán của kết quả đầu ra với lượng tiêu thụ token tối thiểu.

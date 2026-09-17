@@ -24,7 +24,7 @@ updated: '2026-08-13'
 ## Điểm chính
 
 - Google DeepMind phát triển WeatherNext 2 (WN2), mô hình AI dự báo thời tiết trung hạn và đường đi của bão nhiệt đới có độ chính xác cao.
-- Harvey AI mở nguồn Legal Agent Benchmark (LAB) để [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent|đánh giá năng lực]] xử lý các công việc pháp lý thực tế của các AI agent.
+- Harvey AI mở nguồn Legal Agent [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] (LAB) để [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent|đánh giá năng lực]] xử lý các công việc pháp lý thực tế của các AI agent.
 - Giáo trình "Machine Learning Systems" (Harvard Edge) chuẩn bị xuất bản bản in thông qua MIT Press vào năm 2026.
 
 ## Chi tiết

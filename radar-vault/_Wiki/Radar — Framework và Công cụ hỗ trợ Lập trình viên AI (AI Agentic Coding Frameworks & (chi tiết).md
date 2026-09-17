@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-07-28'
+updated: '2026-09-17'
 ---
 
 # Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks & — Chi tiết
@@ -37,5 +37,6 @@ Làn sóng phát triển phần mềm dựa trên AI (AI-driven development) đa
 - [[2026-07-25_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
 
 ## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình]]
 - [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)]]

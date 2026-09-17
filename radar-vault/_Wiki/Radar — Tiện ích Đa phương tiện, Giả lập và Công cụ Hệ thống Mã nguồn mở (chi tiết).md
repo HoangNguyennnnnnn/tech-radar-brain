@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-08'
+updated: '2026-09-17'
 ---
 
 # Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở — Chi tiết
@@ -46,4 +46,5 @@ updated: '2026-09-08'
 - [[2026-08-31_radar_harry0703MoneyPrinterTurbo|harry0703/MoneyPrinterTurbo]] · [link](https://github.com/harry0703/MoneyPrinterTurbo)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Chuyên biệt]]
 - [[Radar — Công cụ tiện ích & Hệ thống]]

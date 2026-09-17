@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-14'
+updated: '2026-09-17'
 ---
 
 # Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools) — Chi tiết
@@ -32,4 +32,6 @@ Lĩnh vực an ninh mạng và điều tra nguồn mở (OSINT) đang chứng ki
 - [[2026-08-08_radar_K2SOsintLegendary_OSINT|K2SOsint/Legendary_OSINT]] · [link](https://github.com/K2SOsint/Legendary_OSINT)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Giám sát & Cảnh báo]]
+- [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích]]
 - [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động]]

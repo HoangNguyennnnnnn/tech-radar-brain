@@ -23,7 +23,7 @@ updated: '2026-09-13'
 
 ## Điểm chính
 
-- Các công cụ hỗ trợ [[AI Agent]] như Claude Code, [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]], Cursor và Gemini CLI đang bùng nổ với nhiều giải pháp tối ưu hóa hiệu năng và quản lý kỹ năng.
+- Các công cụ hỗ trợ [[AI Agent]] như Claude Code, [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]], Cursor và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI đang bùng nổ với nhiều giải pháp tối ưu hóa hiệu năng và quản lý kỹ năng.
 - **Skills Manager** và **Build with Claude** đóng vai trò là các chợ ứng dụng và trình quản lý kỹ năng (skills) tập trung cho AI Agent.
 - **jcode** tối ưu hóa tài nguyên hệ thống vượt trội, giảm lượng RAM tiêu thụ khi chạy nhiều phiên làm việc (session) đồng thời của AI Agent.
 - **cursor-byok** cho phép người dùng tự cấu hình API riêng (OpenAI/Anthropic) để làm backend cho Cursor mà vẫn giữ nguyên các tính năng nâng cao.

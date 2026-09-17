@@ -5,7 +5,7 @@ aliases:
 - Backdoor tự hủy
 - Rò rỉ chuỗi cung ứng
 source_count: 8
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

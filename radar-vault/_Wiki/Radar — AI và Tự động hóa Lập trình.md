@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-16'
+updated: '2026-09-17'
 ---
 
 # AI và Tự động hóa Lập trình
@@ -29,10 +29,10 @@ updated: '2026-09-16'
 - **Claude Code (15)**, **OpenCode (18)**: Các công cụ code agentic hỗ trợ lập trình viên.
 - **MathModelAgent (10)**: Agent chuyên dụng cho mô hình toán học, bao gồm cả việc viết code.
 - **AI-DLC (25)**: Quy trình làm việc thích ứng cho AI coding agents.
-- **DeepSWE (27)**: Benchmark đo lường coding agents trên các tác vụ kỹ thuật phần mềm dài hạn.
+- **DeepSWE (27)**: [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] đo lường coding agents trên các tác vụ kỹ thuật phần mềm dài hạn.
 - **Agent Skills (28)**, **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|Skills Hub]] (29)**: Công cụ quản lý và triển khai các kỹ năng cho AI coding agents.
 - **GEO-SEO (38)**: Kỹ năng SEO cho Claude Code.
-- **NotebookLM (41)**: API cho Google Gemini Notebook, tích hợp với các agent lập trình.
+- **NotebookLM (41)**: API cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, tích hợp với các agent lập trình.
 - **Hello-Agents (46)**: Hướng dẫn xây dựng [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]], bao gồm các khía cạnh lập trình.
 - **pi (48)**, **BrowserOS (49)**: Bộ công cụ và trình duyệt cho AI agents, hỗ trợ lập trình.
 - **XianyuAutoAgent (59)**: Robot dịch vụ khách hàng AI, có thể bao gồm các tác vụ liên quan đến code.
@@ -58,6 +58,7 @@ updated: '2026-09-16'
 - [[2026-09-04_radar_shaxiuXianyuAutoAgent|shaxiu/XianyuAutoAgent]] · [link](https://github.com/shaxiu/XianyuAutoAgent)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI]]
 - [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm (chi tiết)]]

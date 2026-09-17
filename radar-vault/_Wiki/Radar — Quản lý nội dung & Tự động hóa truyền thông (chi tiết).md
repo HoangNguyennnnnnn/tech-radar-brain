@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-16'
+updated: '2026-09-17'
 ---
 
 # Quản lý nội dung & Tự động hóa truyền thông — Chi tiết
@@ -29,4 +29,6 @@ Người dùng đang chuyển dịch sang các giải pháp tự lưu trữ ([[R
 - [[2026-07-28_radar_fqscfqjY2A-Auto|fqscfqj/Y2A-Auto]] · [link](https://github.com/fqscfqj/Y2A-Auto)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Quản lý Ảnh & Video]]
+- [[Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ]]
 - [[Radar — Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân]]

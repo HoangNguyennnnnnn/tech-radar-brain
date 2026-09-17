@@ -21,7 +21,7 @@ updated: 2026-08-11
 - **Orca**: Trình điều phối AI (ADE) cho phép chạy song song các Agent như Codex, Claude Code, OpenCode trên các nhánh Git (worktree) khác nhau, hỗ trợ ứng dụng di động để giám sát và điều khiển từ xa.
 - **InsForge**: Cung cấp hạ tầng backend hoàn chỉnh (database, auth, compute, hosting, AI gateway) để Agent tự xây dựng và triển khai ứng dụng full-stack thông qua giao thức MCP hoặc CLI.
 - **PraisonAI**: Khung phát triển cho phép triển khai lực lượng lao động AI hoạt động 24/7 chỉ với 5 dòng mã, tích hợp sẵn bộ nhớ, RAG và hỗ trợ hơn 100 LLM.
-- **[[Radar — Hệ sinh thái Plugin, Kỹ năng (Skills) và Giao thức MCP cho AI Agent|Agentic Plugin Marketplace]]**: Cung cấp 94 plugin, 203 agent và 175 kỹ năng từ một nguồn [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] duy nhất, tương thích với Claude Code, Codex, Cursor, Gemini CLI.
+- **[[Radar — Hệ sinh thái Plugin, Kỹ năng (Skills) và Giao thức MCP cho AI Agent|Agentic Plugin Marketplace]]**: Cung cấp 94 plugin, 203 agent và 175 kỹ năng từ một nguồn [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] duy nhất, tương thích với Claude Code, Codex, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI.
 - **[[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &|Rivet Actors]]**: Đơn vị cơ bản (primitive) cho các tác vụ lưu trạng thái (stateful workloads) dài hạn của AI Agent, hỗ trợ lưu trữ bộ nhớ tự động trong bộ nhớ (in-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]).
 - **OCTO Web**: Giao diện nhắn tin nguồn mở tối ưu hóa cho tương tác giữa người và Agent (Lobsters), chạy trên trình duyệt và máy tính qua Electron từ một cơ sở mã React + TypeScript.
 

@@ -13,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-16'
+updated: '2026-09-17'
 ---
 
 # AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính
@@ -40,6 +40,7 @@ updated: '2026-09-16'
 - [[2026-09-13_radar_datahub-projectdatahub|datahub-project/datahub]] · [link](https://github.com/datahub-project/datahub)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]
 - [[Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn]]
 - [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI]]

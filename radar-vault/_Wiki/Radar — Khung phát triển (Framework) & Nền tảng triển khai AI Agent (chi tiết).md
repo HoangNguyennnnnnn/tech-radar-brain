@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-28'
+updated: '2026-09-17'
 ---
 
 # Khung phát triển (Framework) & Nền tảng triển khai AI Agent — Chi tiết
@@ -17,7 +17,7 @@ updated: '2026-08-28'
 ## Tổng hợp đầy đủ
 
 - **Framework lập trình và điều phối**:
-  - **[[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent|Mastra]]** hỗ trợ các nhà phát triển TypeScript xây dựng AI Agent thông qua công cụ định tuyến mô hình chuẩn hóa (OpenAI, Anthropic, Gemini...) và công cụ xây dựng workflow dạng đồ thị (graph-based) với cú pháp trực quan (`.then()`, `.branch()`, `.parallel()`). Mastra cũng hỗ trợ tạm dừng agent để chờ phê duyệt từ con người (Human-in-the-loop).
+  - **[[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent|Mastra]]** hỗ trợ các nhà phát triển TypeScript xây dựng AI Agent thông qua công cụ định tuyến mô hình chuẩn hóa (OpenAI, Anthropic, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]]...) và công cụ xây dựng workflow dạng đồ thị (graph-based) với cú pháp trực quan (`.then()`, `.branch()`, `.parallel()`). Mastra cũng hỗ trợ tạm dừng agent để chờ phê duyệt từ con người (Human-in-the-loop).
   - **OpenClaw** là trợ lý AI cá nhân chạy trên thiết bị của người dùng, kết nối các mô hình, công cụ và kênh nhắn tin thông qua một Gateway duy nhất, quản lý bằng giao diện Control UI.
   - **[[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent|AgentCore CLI]]** của AWS giúp các nhà phát triển tạo, kiểm thử cục bộ và triển khai AI Agent lên Amazon Bedrock [[Radar — Khung phát triển và Giao thức kết nối AI Agent|AgentCore]] một cách nhanh chóng bằng Node.js hoặc Python.
 - **Nghiên cứu chuyên sâu và Tích hợp công cụ**:
@@ -38,4 +38,5 @@ updated: '2026-08-28'
 - [[2026-08-25_radar_ComposioHQcomposio|ComposioHQ/composio]] · [link](https://github.com/ComposioHQ/composio)
 
 ## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)]]

@@ -24,7 +24,7 @@ updated: '2026-09-07'
 
 - Needle 2 là mô hình nền móng siêu nhỏ (14MB, 45M tham số) chuyên dụng cho gọi công cụ (tool calling) trên thiết bị IoT và thiết bị đeo.
 - Google DeepMind ra mắt WeatherNext 2 (WN2), mô hình dự báo thời tiết trung hạn và bão nhiệt đới tiên tiến nhất của hãng.
-- Harvey giới thiệu Legal Agent Benchmark (LAB) nhằm đánh giá năng lực thực hiện công việc pháp lý thực tế của AI Agent.
+- Harvey giới thiệu Legal Agent [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] (LAB) nhằm đánh giá năng lực thực hiện công việc pháp lý thực tế của AI Agent.
 - DSPy cung cấp khung lập trình (programming) thay vì viết gợi ý (prompting) cho các mô hình ngôn ngữ lớn.
 - Hugging Face Transformers tiếp tục là khung định nghĩa mô hình trung tâm với hơn 1 triệu checkpoint trên Hub.
 

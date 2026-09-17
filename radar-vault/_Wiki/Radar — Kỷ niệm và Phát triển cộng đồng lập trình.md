@@ -3,7 +3,7 @@ aliases:
 - Kỷ niệm
 - Phát triển cộng đồng lập trình
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

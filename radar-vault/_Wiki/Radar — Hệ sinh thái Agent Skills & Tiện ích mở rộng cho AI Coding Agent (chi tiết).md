@@ -19,7 +19,7 @@ updated: '2026-09-14'
 # KẾT QUẢ (bản đã tích hợp)
 
 - **Sự phát triển của Agent Skills**: 
-  - Các AI coding agent (Claude Code, Cursor, Codex, Gemini CLI, v.v.) giờ đây có thể mở rộng tính năng thông qua giao thức Agent Skills. 
+  - Các AI coding agent (Claude Code, Cursor, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, v.v.) giờ đây có thể mở rộng tính năng thông qua giao thức Agent Skills. 
   - Các kho lưu trữ như `common-skills` (thư viện chia sẻ giữa các kho lưu trữ của warpdotdev) cung cấp các quy trình chuẩn hóa như viết đặc tả sản phẩm (PRODUCT.md, TECH.md), tạo PR (Pull Request) và chẩn đoán lỗi CI.
   - **claude-code-action**: GitHub Action chính thức cho phép tích hợp Claude Code vào luồng công việc PR và Issue để tự động sửa lỗi hoặc đánh giá mã nguồn.
 

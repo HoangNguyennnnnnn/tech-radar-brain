@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-12'
+updated: '2026-09-17'
 ---
 
 # Công cụ Lập trình, Quản lý Mã nguồn & Tài nguyên Phát triển (Developer Tools)
@@ -46,6 +46,7 @@ updated: '2026-09-12'
 - [[2026-09-09_radar_remorsesgpuix|remorses/gpuix]] · [link](https://github.com/remorses/gpuix)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Phân tích Mã nguồn]]
 - [[Radar — Công cụ phát triển & Môi trường lập trình]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-16
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-17'
 ---
 
 # Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân — Chi tiết
@@ -26,3 +30,8 @@ source_count: 9
 - [[2026-09-14_radar_teamcloudayAndroidMic|teamclouday/AndroidMic]] · [link](https://github.com/teamclouday/AndroidMic)
 - [[2026-09-13_radar_nab138iloader|nab138/iloader]] · [link](https://github.com/nab138/iloader)
 - [[2026-09-13_radar_SonarrSonarr|Sonarr/Sonarr]] · [link](https://github.com/Sonarr/Sonarr)
+
+## Liên quan
+- [[Radar — Công cụ và Nền tảng Quản lý Ảnh & Video]]
+- [[Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ]]
+- [[Radar — Quản lý Dữ liệu Cá nhân và Riêng tư]]

@@ -4,7 +4,7 @@ aliases:
 - Xử lý Video
 - Mô hình Thế giới (Computer Vision
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

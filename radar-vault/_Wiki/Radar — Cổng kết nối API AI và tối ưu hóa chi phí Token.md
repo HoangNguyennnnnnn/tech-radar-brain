@@ -24,7 +24,7 @@ updated: '2026-08-23'
 - Các giải pháp gộp (aggregate) và tận dụng hạn mức miễn phí (free tiers) từ hàng chục nhà cung cấp LLM để giảm chi phí sử dụng API.
 - OmniRoute tích hợp 340+ nhà cung cấp (hơn 90 nhà cung cấp miễn phí) với 1200+ mô hình, hỗ trợ tự động chuyển đổi dự phòng (fallback) và nén token từ 15-95%.
 - FreeLLMAPI cung cấp proxy tương thích OpenAI, gộp các gói miễn phí của 28 nhà cung cấp để đạt tới ~4 tỷ token miễn phí mỗi tháng.
-- Sub2API hỗ trợ chia sẻ và phân phối hạn mức đăng ký (subscription quota) của các dịch vụ lớn như Claude, OpenAI, Gemini, Grok.
+- Sub2API hỗ trợ chia sẻ và phân phối hạn mức đăng ký (subscription quota) của các dịch vụ lớn như Claude, OpenAI, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], Grok.
 
 ## Chi tiết
 

@@ -3,7 +3,7 @@ aliases:
 - Hạ tầng Điện toán đám mây
 - Xu hướng Bán sỉ Compute
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

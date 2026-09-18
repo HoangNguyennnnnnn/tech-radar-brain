@@ -18,7 +18,7 @@ updated: '2026-09-17'
 
 NestJS (3) là một framework Node.js tiến bộ, được xây dựng với TypeScript, nhằm mục đích cung cấp kiến trúc ứng dụng sẵn có để tạo ra các ứng dụng dễ kiểm thử, có khả năng mở rộng và dễ bảo trì.
 
-Claude Code (6, 17, 55, 56) và các dự án liên quan như [[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]] (6), Agent Skills (37), LibreChat (17), Hyperresearch (56) đang định hình lại cách các nhà phát triển tương tác với AI để viết mã. Claude Skills cung cấp 67 kỹ năng chuyên biệt cho các nhà phát triển full-stack. Agent Skills là kho kỹ năng an toàn và đã được xác minh cho các agent lập trình chuyên nghiệp. LibreChat là một bản sao ChatGPT nâng cao với các tính năng agentic. Hyperresearch biến Claude Code thành một agent nghiên cứu sâu. System Prompts Leaks (55) cung cấp các prompt hệ thống bị rò rỉ từ các mô hình AI lớn.
+Claude Code (6, 17, 55, 56) và các dự án liên quan như [[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]] (6), Agent Skills (37), LibreChat (17), Hyperresearch (56) đang định hình lại cách các nhà phát triển tương tác với AI để viết mã. [[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]] cung cấp 67 kỹ năng chuyên biệt cho các nhà phát triển full-stack. Agent Skills là kho kỹ năng an toàn và đã được xác minh cho các agent lập trình chuyên nghiệp. LibreChat là một bản sao ChatGPT nâng cao với các tính năng agentic. Hyperresearch biến Claude Code thành một agent nghiên cứu sâu. System Prompts Leaks (55) cung cấp các prompt hệ thống bị rò rỉ từ các mô hình AI lớn.
 
 Atlas (10) cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình, theo dõi thay đổi và truy vấn chúng.
 

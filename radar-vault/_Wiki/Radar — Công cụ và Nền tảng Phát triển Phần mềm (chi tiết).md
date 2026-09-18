@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-17'
+updated: '2026-09-18'
 ---
 
 # Công cụ và Nền tảng Phát triển Phần mềm — Chi tiết
@@ -50,4 +50,5 @@ Cool Retro Term (43) là một trình giả lập terminal có giao diện mô p
 - [[2026-09-14_radar_angularangular|angular/angular]] · [link](https://github.com/angular/angular)
 
 ## Liên quan
+- [[Radar — Nền tảng phát triển Web, Di động và Giao diện người dùng]]
 - [[Radar — Công cụ và Nền tảng Lập trình & Phát triển Web]]

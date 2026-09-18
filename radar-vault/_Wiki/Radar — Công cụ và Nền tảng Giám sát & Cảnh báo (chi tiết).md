@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-17'
+updated: '2026-09-18'
 ---
 
 # Công cụ và Nền tảng Giám sát & Cảnh báo — Chi tiết
@@ -25,4 +25,5 @@ Frigate (22) là một NVR (Network Video Recorder) với khả năng phát hi�
 - [[2026-09-16_radar_blakeblackshearfrigate|blakeblackshear/frigate]] · [link](https://github.com/blakeblackshear/frigate)
 
 ## Liên quan
+- [[Radar — Công cụ phân tích mã nguồn, Thị giác máy tính và Giám sát dữ liệu]]
 - [[Radar — Công cụ Phân tích và Giám sát Dữ liệu]]

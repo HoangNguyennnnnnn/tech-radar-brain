@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-17'
+updated: '2026-09-18'
 ---
 
 # Công cụ và Nền tảng Bảo mật & Quyền riêng tư
@@ -44,6 +44,7 @@ updated: '2026-09-17'
 - [[2026-09-14_radar_reacherhqcheck-if-email-exists|reacherhq/check-if-email-exists]] · [link](https://github.com/reacherhq/check-if-email-exists)
 
 ## Liên quan
+- [[Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng]]
 - [[Radar — Công cụ và Nền tảng Tìm kiếm & Khám phá]]
 - [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án]]
 - [[Radar — Công cụ và Nền tảng Mạng & Truy cập (chi tiết)]]

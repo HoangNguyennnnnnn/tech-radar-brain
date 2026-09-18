@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-17'
+updated: '2026-09-18'
 ---
 
 # Mô hình AI Tạo sinh và Chỉ thị Hệ thống
@@ -42,6 +42,7 @@ updated: '2026-09-17'
 - [[2026-09-14_radar_asgeirtjsystem_prompts_leaks|asgeirtj/system_prompts_leaks]] · [link](https://github.com/asgeirtj/system_prompts_leaks)
 
 ## Liên quan
+- [[Radar — Mô hình AI tạo sinh Video và Âm thanh]]
 - [[Radar — Công cụ và Nền tảng Âm thanh & Giọng nói]]
 - [[Radar — Công nghệ Âm thanh & Video AI (chi tiết)]]
 - [[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện]]

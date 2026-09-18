@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-17'
+updated: '2026-09-18'
 ---
 
 # Công cụ và Nền tảng Chuyên biệt
@@ -57,6 +57,7 @@ updated: '2026-09-17'
 - [[2026-09-13_radar_melgarafaelDeskcommCRM|melgarafael/DeskcommCRM]] · [link](https://github.com/melgarafael/DeskcommCRM)
 
 ## Liên quan
+- [[Radar — Công cụ phân tích mã nguồn, Thị giác máy tính và Giám sát dữ liệu]]
 - [[Radar — Công cụ tiện ích và Thư viện hỗ trợ phát triển phần mềm]]
 - [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở (chi tiết)]]
 - [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích]]

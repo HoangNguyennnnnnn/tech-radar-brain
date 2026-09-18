@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-17
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-18'
 ---
 
 # Công cụ và Nền tảng Lập trình & Phát triển Web — Chi tiết
@@ -22,3 +26,6 @@ Angular (59) tiếp tục là một nền tảng phát triển web hiện đại
 - [[2026-09-17_radar_nestjsnest|nestjs/nest]] · [link](https://github.com/nestjs/nest)
 - [[2026-09-14_radar_DioxusLabsdioxus|DioxusLabs/dioxus]] · [link](https://github.com/DioxusLabs/dioxus)
 - [[2026-09-14_radar_angularangular|angular/angular]] · [link](https://github.com/angular/angular)
+
+## Liên quan
+- [[Radar — Nền tảng phát triển Web, Di động và Giao diện người dùng]]

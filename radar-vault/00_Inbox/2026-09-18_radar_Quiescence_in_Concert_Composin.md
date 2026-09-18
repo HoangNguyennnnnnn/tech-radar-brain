@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-09-18
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2609.17640
+published: "Thu, 17 Sep 2026 00:00:00 -0400"
+---
+
+# Quiescence in Concert: Composing Multi-Channel Time-Outs for IOCO
+
+> Nguồn: https://arxiv.org/abs/2609.17640 · 📅 Thu, 17 Sep 2026 00:00:00 -0400
+
+arXiv:2609.17640v1 Announce Type: new 
+Abstract: In Model-Based Testing (MBT), test suites are generated automatically from a formal specification. The theory of testing real-time systems is rich, but often underused in practice, partly because applying the timed machinery demands expertise practitioners should not need. In prior work we addressed this for timed testing with a canonic lifting operator, which lets a modeller specify behaviour as plain labelled transition systems while implicitly obtaining the timed automata that express their quiescent behaviour (the explicit absence of outputs) with timers. This paper takes the next step: we show that our lifting still works when each component carries its own time-out on its own channel. This way, we introduce a multi-channel lifting. We show that it commutes with parallel composition, i.e. composing and lifting is the same as lifting first and then composing. We show that the MBT apparatus survives: conformance, test generation and verdicts are preserved by the lifting, on the testable traces that a time-out based tester can observe.

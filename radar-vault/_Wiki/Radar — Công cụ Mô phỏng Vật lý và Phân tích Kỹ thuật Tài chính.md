@@ -26,7 +26,7 @@ updated: '2026-08-17'
 - `Newton` là động cơ mô phỏng vật lý tăng tốc bằng GPU dành cho nghiên cứu robot, được xây dựng trên nền tảng NVIDIA Warp.
 - Dự án Newton được khởi xướng bởi Disney Research, Google DeepMind và NVIDIA, hiện thuộc Linux Foundation.
 - `czsc` là bộ công cụ phân tích kỹ thuật theo lý thuyết "Thiền Trung Thuyết Thiền" (缠中说禅 - Chan Theory) phục vụ giao dịch định lượng (quant trading).
-- Phiên bản czsc 1.0 đã chuyển dịch toàn bộ thuật toán cốt lõi sang Rust, kết nối với Python thông qua PyO3.
+- Phiên bản czsc 1.0 đã chuyển dịch toàn bộ thuật toán cốt lõi sang Rust, kết nối với Python thông qua [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|PyO3]].
 
 ## Chi tiết
 

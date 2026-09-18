@@ -16,7 +16,7 @@ updated: 2026-08-13
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Trình duyệt, Terminal và Quản lý môi trường phát triển|code-server]] (Bài 6)**: Cho phép chạy VS Code trên bất kỳ máy chủ Linux nào và truy cập trực tiếp từ trình duyệt, giúp đồng nhất môi trường phát triển và tiết kiệm pin cho thiết bị di động.
+- **[[Radar — Trình duyệt, Terminal và Quản lý môi trường phát triển|code-server]] (Bài 6)**: Cho phép chạy [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]] trên bất kỳ máy chủ Linux nào và truy cập trực tiếp từ trình duyệt, giúp đồng nhất môi trường phát triển và tiết kiệm pin cho thiết bị di động.
 - **nvm (Bài 24)**: Trình quản lý phiên bản Node.js tuân thủ POSIX, giúp cài đặt và chuyển đổi nhanh giữa các phiên bản Node.js qua dòng lệnh.
 - **TanStack Router (Bài 40)**: Bộ định tuyến phía client và khung phát triển full-stack (TanStack Start) an toàn về kiểu dữ liệu (type-safe) dành cho React và các thư viện web khác.
 - **Alacritty (Bài 38)**: Trình giả lập terminal đa nền tảng, tăng tốc bằng GPU (OpenGL) tập trung vào hiệu năng cao và khả năng cấu hình mạnh mẽ.

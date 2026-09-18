@@ -19,7 +19,7 @@ updated: 2026-08-20
 - **slime**: Framework hậu huấn luyện LLM cho RL scaling do THUDM phát triển. Kết nối Megatron (huấn luyện hiệu năng cao) với SGLang (rollout nhanh), hỗ trợ tạo dữ liệu linh hoạt và tính toán phần thưởng. Slime đã được kiểm chứng qua các đợt huấn luyện thực tế cho các mô hình từ GLM-4.5 đến GLM-5.2.
 - **TimesFM**: Mô hình nền tảng chỉ giải mã (decoder-only) cho dự báo chuỗi thời gian của Google Research. Phiên bản mới nhất hỗ trợ tích hợp trong BigQuery ML, Google Sheets, Vertex Model Garden và bổ sung kỹ năng gọi Agent (TimesFM SKILL.md).
 - **Grok-1**: Mô hình MoE 314B tham số của xAI, sử dụng 2 chuyên gia (experts) cho mỗi token. Mã nguồn ví dụ viết bằng JAX hỗ trợ sharding hoạt hóa và lượng hóa 8-bit, yêu cầu phần cứng GPU rất lớn để chạy thử nghiệm.
-- **RD-Agent**: Công cụ tự động khai thác nhân tố (factor mining) và tối ưu hóa mô hình trong R&D đầu tư định lượng (Quant), tích hợp trực tiếp vào nền tảng đầu tư AI [[Radar — Ứng dụng AI trong Dự báo, Mô phỏng và Đầu tư|Qlib]] của Microsoft.
+- **RD-Agent**: Công cụ tự động khai thác nhân tố (factor mining) và tối ưu hóa mô hình trong R&D đầu tư định lượng ([[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|Quant]]), tích hợp trực tiếp vào nền tảng đầu tư AI [[Radar — Ứng dụng AI trong Dự báo, Mô phỏng và Đầu tư|Qlib]] của Microsoft.
 - **GenLayer Project Boilerplate**: Cung cấp mã nguồn mẫu cho việc triển khai hợp đồng thông minh thông minh (intelligent contracts) tích hợp LLM và truy cập web, đi kèm Next.js 15 frontend và các bộ kiểm thử in-memory nhanh.
 
 ---

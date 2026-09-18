@@ -21,7 +21,7 @@ updated: 2026-08-12
   - `oh-my-openagent` (OmO / [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)|LazyCodex]]) là một harness chuyên dụng cho các codebase phức tạp, hỗ trợ Codex, OpenCode và được duy trì tự động bởi trợ lý AI Jobdori.
 - **Quản lý bộ nhớ và tri thức**:
   - `GBrain` của Garry Tan thực hiện tổng hợp thông tin, duyệt đồ thị (graph traversal) và phân tích khoảng trống dữ liệu (gap analysis). Hệ thống đang vận hành thực tế với hơn 146k trang, 24k người dùng và 5k công ty, tự động hợp nhất ký ức qua đêm.
-  - `Hindsight` là hệ thống bộ nhớ học tập dài hạn cho agent, vượt trội hơn RAG và Knowledge Graph truyền thống, đạt hiệu suất tối ưu trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] LongMemEval (được kiểm chứng độc lập bởi Virginia Tech và The Washington Post).
+  - `Hindsight` là hệ thống bộ nhớ học tập dài hạn cho agent, vượt trội hơn RAG và Knowledge Graph truyền thống, đạt hiệu suất tối ưu trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] [[Radar — Bộ nhớ bền vững cho AI|LongMemEval]] (được kiểm chứng độc lập bởi Virginia Tech và The Washington Post).
 - **Bảo mật và Tích hợp**:
   - `Corsair` giải quyết vấn đề bảo mật khi cấp quyền cho agent. Khi agent gọi các API nhạy cảm (như gửi email qua Gmail), Corsair sẽ chặn lại và tạo yêu cầu phê duyệt (approval request) hiển thị rõ nội dung cho người dùng duyệt trước khi thực thi.
 - **Hạ tầng Backend và Giao diện**:

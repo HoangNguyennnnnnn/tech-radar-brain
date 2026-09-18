@@ -26,7 +26,7 @@ updated: '2026-09-17'
 ## Điểm chính
 
 - Các nền tảng và công cụ mới đang thúc đẩy sự phát triển của AI Agent và tự động hóa trong lập trình.
-- OpenFang là một "Agent Operating System" mã nguồn mở.
+- [[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]] là một "Agent Operating System" mã nguồn mở.
 - Claude Code và các hệ sinh thái kỹ năng liên quan ([[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]], Agent Skills) đang cách mạng hóa lập trình với sự hỗ trợ của AI.
 - Atlas cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình.
 - ZeroClaw là một trợ lý AI cá nhân tự động.

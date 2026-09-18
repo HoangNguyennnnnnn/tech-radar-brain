@@ -26,7 +26,7 @@ updated: '2026-09-06'
 - **Context7 (3)**: Cung cấp tài liệu code cập nhật cho LLM.
 - **SGLang (8)**: Framework phục vụ hiệu năng cao cho LLM.
 - **Miles (19)**: Framework reinforcement learning cho post-training LLM.
-- **NotebookLM (41)**: API cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, cho phép truy cập LLM programmatically.
+- **[[Radar — Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật|NotebookLM]] (41)**: API cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, cho phép truy cập LLM programmatically.
 - **SIE (56)**: Máy chủ inference cho các mô hình AI, bao gồm LLM.
 
 ## Chi tiết

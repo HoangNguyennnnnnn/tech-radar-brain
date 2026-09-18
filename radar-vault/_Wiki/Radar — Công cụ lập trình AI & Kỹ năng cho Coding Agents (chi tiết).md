@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-04'
+updated: '2026-09-18'
 ---
 
 # Công cụ lập trình AI & Kỹ năng cho Coding Agents — Chi tiết
@@ -35,6 +35,7 @@ updated: '2026-09-04'
 - [[2026-08-09_radar_Kuberwastakenclaurst|Kuberwastaken/claurst]] · [link](https://github.com/Kuberwastaken/claurst)
 
 ## Liên quan
+- [[Radar — Plugin và Kỹ năng (Skills) tối ưu hóa cho Coding Agent]]
 - [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent]]
 - [[Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents]]
 - [[Radar — Kỹ năng & Phương pháp luận phát triển cho AI Agent]]

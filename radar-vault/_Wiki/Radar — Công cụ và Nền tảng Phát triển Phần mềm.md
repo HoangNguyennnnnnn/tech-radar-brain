@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-17'
+updated: '2026-09-18'
 ---
 
 # Công cụ và Nền tảng Phát triển Phần mềm
@@ -55,6 +55,7 @@ updated: '2026-09-17'
 - [[2026-09-14_radar_angularangular|angular/angular]] · [link](https://github.com/angular/angular)
 
 ## Liên quan
+- [[Radar — Nền tảng phát triển Web, Di động và Giao diện người dùng]]
 - [[Radar — Công cụ và Nền tảng Lập trình & Phát triển (chi tiết)]]
 - [[Radar — -Công cụ phát triển & Framework Rust-]]
 - [[Radar — Công cụ và Nền tảng Lập trình & Phát triển]]

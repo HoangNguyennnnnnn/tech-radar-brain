@@ -23,7 +23,7 @@ updated: '2026-08-30'
 - **waditu/czsc**: Công cụ phân tích kỹ thuật theo lý thuyết Chan (缠论) phục vụ giao dịch định lượng. Từ phiên bản 1.0, các thuật toán cốt lõi đã được chuyển dịch hoàn toàn sang Rust và liên kết với Python thông qua PyO3 để tăng tốc độ xử lý.
 - **embabel/[[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent|embabel-agent]]**: Khung phát triển luồng xử lý agentic trên JVM (viết bằng Kotlin, hỗ trợ Java). Embabel mô hình hóa các luồng xử lý dưới dạng Hành động (Actions), Mục tiêu (Goals), Điều kiện (Conditions) và tự động lập kế hoạch thích ứng động (OODA loop).
 - **antvis/Infographic**: Khung tạo và kết xuất đồ họa thông tin (infographic) thế hệ mới của AntV. Cú pháp khai báo được tối ưu hóa cho việc tạo nội dung bằng AI, hỗ trợ xuất định dạng SVG chất lượng cao và tích hợp sẵn trình chỉnh sửa.
-- **coder/code-server**: Giải pháp chạy VS Code trên máy chủ từ xa và truy cập trực tiếp thông qua trình duyệt web trên bất kỳ thiết bị nào.
+- **coder/code-server**: Giải pháp chạy [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]] trên máy chủ từ xa và truy cập trực tiếp thông qua trình duyệt web trên bất kỳ thiết bị nào.
 - **nvm-sh/nvm**: Công cụ quản lý phiên bản Node.js (Node Version Manager) hoạt động dưới dạng tập lệnh bash tương thích POSIX.
 - **Jakubantalik/Libraries**: Bộ sưu tập các hiệu ứng động dành cho React bao gồm Border beam và Liquid Gooey.
 - **practical-tutorials/project-based-learning**: Danh sách tuyển tập các hướng dẫn lập trình theo dự án thực tế, chia theo nhiều ngôn ngữ lập trình khác nhau.

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-16'
+updated: '2026-09-18'
 ---
 
 # AI hỗ trợ Lập trình và Quản lý Mã nguồn
@@ -42,6 +42,7 @@ updated: '2026-09-16'
 - [[2026-09-13_radar_git-ai-projectgit-ai|git-ai-project/git-ai]] · [link](https://github.com/git-ai-project/git-ai)
 
 ## Liên quan
+- [[Radar — Công cụ phân tích và Thuật ngữ AI Coding]]
 - [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)]]
 - [[Radar — AI và Tự động hóa Lập trình]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]

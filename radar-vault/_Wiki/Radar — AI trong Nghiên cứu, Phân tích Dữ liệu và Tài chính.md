@@ -13,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-17'
+updated: '2026-09-18'
 ---
 
 # AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính
@@ -23,7 +23,7 @@ updated: '2026-09-17'
 ## Điểm chính
 
 - [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI|Hyperresearch]] biến Claude Code thành agent nghiên cứu chuyên sâu với quy trình 16 bước thích ứng, dẫn đầu bảng xếp hạng DeepResearch-Bench.
-- TradingAgents-Astock là khung nghiên cứu đầu tư đa Agent được tối ưu hóa riêng cho thị trường chứng khoán Trung Quốc (A-share).
+- [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|TradingAgents-Astock]] là khung nghiên cứu đầu tư đa Agent được tối ưu hóa riêng cho thị trường chứng khoán Trung Quốc (A-share).
 - CZSC chuyển đổi thuật toán cốt lõi của lý thuyết Thiền (Chan theory) sang Rust để tối ưu hóa giao dịch định lượng.
 - DataHub ra mắt Analytics Agent mã nguồn mở cho phép truy vấn dữ liệu bằng ngôn ngữ tự nhiên.
 - Changedetection.io tích hợp LLM để tóm tắt và lọc thông minh các thay đổi trên trang web theo yêu cầu của người dùng.
@@ -40,6 +40,7 @@ updated: '2026-09-17'
 - [[2026-09-13_radar_datahub-projectdatahub|datahub-project/datahub]] · [link](https://github.com/datahub-project/datahub)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính]]
 - [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]
 - [[Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn]]

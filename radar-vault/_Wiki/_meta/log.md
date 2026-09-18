@@ -3442,3 +3442,45 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-17] link | 103 link / 85 trang
 → cascade T0/T1 · 528 gray
+
+## [2026-09-18] radar | 12 note
+→ mode=llm · 1 cập nhật · 25 archived
+
+## [2026-09-18] evolve | Radar — Hệ sinh thái và Framework phát triển AI Agent
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ, Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình, Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent
+
+## [2026-09-18] evolve | Radar — Plugin và Kỹ năng (Skills) tối ưu hóa cho Coding Agent
+→ nối Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết), Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent (chi tiết), Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents
+
+## [2026-09-18] evolve | Radar — Công cụ phân tích và Thuật ngữ AI Coding
+→ nối Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn (chi tiết), Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn, Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent
+
+## [2026-09-18] evolve | Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)
+→ nối Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu, Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks), Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent (chi tiết)
+
+## [2026-09-18] evolve | Radar — Mô hình AI tạo sinh Video và Âm thanh
+→ nối Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI, Radar — Mô hình AI tạo tác nội dung và Đa phương tiện (chi tiết), Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống
+
+## [2026-09-18] evolve | Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust
+→ nối Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust (chi tiết), Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based), Radar — Công cụ Lập trình & Phát triển Phần mềm bằng Rust
+
+## [2026-09-18] evolve | Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư
+→ nối Radar — Quản lý Dữ liệu Cá nhân và Riêng tư, Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống (chi tiết), Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống
+
+## [2026-09-18] evolve | Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng
+→ nối Radar — Công cụ và Nền tảng Mạng & Truy cập (chi tiết), Radar — Công cụ và Nền tảng Bảo mật & Quyền riêng tư, Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa
+
+## [2026-09-18] evolve | Radar — Nền tảng phát triển Web, Di động và Giao diện người dùng
+→ nối Radar — Công cụ và Nền tảng Phát triển Phần mềm (chi tiết), Radar — Công cụ và Nền tảng Lập trình & Phát triển Web (chi tiết), Radar — Công cụ và Nền tảng Phát triển Phần mềm
+
+## [2026-09-18] evolve | Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính
+→ nối Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường, Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường (chi tiết), Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính
+
+## [2026-09-18] evolve | Radar — Nền tảng tích hợp doanh nghiệp và Thanh toán mã nguồn mở
+→ nối Radar — Công cụ và Nền tảng Tích hợp & API (chi tiết), Radar — Công cụ tiện ích và Thư viện hỗ trợ phát triển phần mềm (chi tiết), Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở
+
+## [2026-09-18] evolve | Radar — Công cụ phân tích mã nguồn, Thị giác máy tính và Giám sát dữ liệu
+→ nối Radar — Công cụ và Nền tảng Chuyên biệt (chi tiết), Radar — Công cụ và Nền tảng Chuyên biệt, Radar — Công cụ và Nền tảng Giám sát & Cảnh báo (chi tiết)
+
+## [2026-09-18] link | 57 link / 52 trang
+→ cascade T0/T1 · 564 gray

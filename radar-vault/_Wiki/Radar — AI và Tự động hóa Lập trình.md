@@ -28,7 +28,7 @@ updated: '2026-09-17'
 - Các dự án tập trung vào việc sử dụng AI để hỗ trợ và tự động hóa quá trình lập trình, từ viết code, gỡ lỗi đến quản lý dự án.
 - **Claude Code (15)**, **OpenCode (18)**: Các công cụ code agentic hỗ trợ lập trình viên.
 - **MathModelAgent (10)**: Agent chuyên dụng cho mô hình toán học, bao gồm cả việc viết code.
-- **AI-DLC (25)**: Quy trình làm việc thích ứng cho AI coding agents.
+- **AI-DLC (25)**: Quy trình làm việc thích ứng cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agents.
 - **DeepSWE (27)**: [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] đo lường coding agents trên các tác vụ kỹ thuật phần mềm dài hạn.
 - **Agent Skills (28)**, **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|Skills Hub]] (29)**: Công cụ quản lý và triển khai các kỹ năng cho AI coding agents.
 - **GEO-SEO (38)**: Kỹ năng SEO cho Claude Code.

@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-19'
+updated: '2026-09-18'
 ---
 
 # Mạng phi tập trung, Bảo mật và Vượt tường lửa
@@ -39,6 +39,7 @@ updated: '2026-08-19'
 - [[2026-07-27_radar_permissionlesstechbitchat|permissionlesstech/bitchat]] · [link](https://github.com/permissionlesstech/bitchat)
 
 ## Liên quan
+- [[Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng]]
 - [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted) (chi tiết)]]

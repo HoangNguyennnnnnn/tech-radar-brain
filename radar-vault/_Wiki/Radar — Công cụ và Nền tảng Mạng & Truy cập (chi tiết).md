@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-17'
+updated: '2026-09-18'
 ---
 
 # Công cụ và Nền tảng Mạng & Truy cập — Chi tiết
@@ -25,5 +25,6 @@ Aether (28) là một client vượt tường lửa cho các mạng bị kiểm 
 - [[2026-09-16_radar_CluvexStudioAether|CluvexStudio/Aether]] · [link](https://github.com/CluvexStudio/Aether)
 
 ## Liên quan
+- [[Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng]]
 - [[Radar — Công cụ và Nền tảng Bảo mật & Quyền riêng tư]]
 - [[Radar — Công cụ và Nền tảng Hệ thống & Mạng lưới]]

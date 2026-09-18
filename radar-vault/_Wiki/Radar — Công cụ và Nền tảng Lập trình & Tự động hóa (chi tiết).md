@@ -20,7 +20,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 
 *   **NestJS (3)**: Là một framework Node.js tiến bộ, được xây dựng với TypeScript, nhằm mục đích cung cấp kiến trúc ứng dụng sẵn có để tạo ra các ứng dụng dễ kiểm thử, có khả năng mở rộng và dễ bảo trì.
 *   **Hệ điều hành & Điều phối Agent (Agent OS & Orchestrator)**:
-    *   **OpenFang (5)**: Tự định vị là một "Agent Operating System" mã nguồn mở, tập trung vào các agent tự động hoạt động 24/7.
+    *   **[[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]] (5)**: Tự định vị là một "Agent Operating System" mã nguồn mở, tập trung vào các agent tự động hoạt động 24/7.
     *   **Agent-Native (54)**: Là một framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp.
     *   **Orca (47)**: Là một "AI Orchestrator" cho phép chạy nhiều agent lập trình song song.
     *   **Background Agents (44)**: Cung cấp một hệ thống coding agent chạy nền, có thể truy cập môi trường phát triển đầy đủ và tích hợp với nhiều nền tảng.

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-17
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-18'
 ---
 
 # Công cụ và Nền tảng Chuyên biệt — Chi tiết
@@ -49,3 +53,6 @@ DeskcommCRM (60) là một hệ thống bán hàng AI mã nguồn mở, tự lư
 - [[2026-09-14_radar_reacherhqcheck-if-email-exists|reacherhq/check-if-email-exists]] · [link](https://github.com/reacherhq/check-if-email-exists)
 - [[2026-09-13_radar_nab138iloader|nab138/iloader]] · [link](https://github.com/nab138/iloader)
 - [[2026-09-13_radar_melgarafaelDeskcommCRM|melgarafael/DeskcommCRM]] · [link](https://github.com/melgarafael/DeskcommCRM)
+
+## Liên quan
+- [[Radar — Công cụ phân tích mã nguồn, Thị giác máy tính và Giám sát dữ liệu]]

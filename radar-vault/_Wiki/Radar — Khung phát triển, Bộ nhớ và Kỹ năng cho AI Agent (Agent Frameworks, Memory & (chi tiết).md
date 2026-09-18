@@ -26,7 +26,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 ### **Lưu trữ, Quản lý Ngữ cảnh và Truy xuất**
 *   **[[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &|Hindsight]]**: Hệ thống bộ nhớ Agent giải quyết triệt để điểm nghẽn của RAG truyền thống và [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]]. 
     *   Tập trung vào việc giúp Agent tự học hỏi theo thời gian thay vì chỉ ghi nhớ lịch sử trò chuyện đơn thuần.
-    *   Đạt điểm số tối ưu trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] LongMemEval và đã được kiểm chứng độc lập bởi Đại học Virginia Tech và The Washington Post.
+    *   Đạt điểm số tối ưu trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] [[Radar — Bộ nhớ bền vững cho AI|LongMemEval]] và đã được kiểm chứng độc lập bởi Đại học Virginia Tech và The Washington Post.
 *   **Semantica**: Hạ tầng đồ thị gốc (graph-native) và đồ thị ngữ nghĩa (Context Graph) đóng vai trò như một lớp xác định tính minh bạch bên dưới LLM.
     *   Cung cấp khả năng quản lý ngữ cảnh và suy luận nhân quả cho AI Agent mà không cần LLM tham gia vào quá trình dựng đồ thị.
     *   Giúp mọi quyết định của Agent đều có thể được giải thích, kiểm toán và đảm bảo tuân thủ quy định — yếu tố sống còn trong các lĩnh vực pháp lý hoặc tài chính.

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-29'
+updated: '2026-09-18'
 ---
 
 # Công cụ Lập trình & Phát triển Phần mềm bằng Rust
@@ -46,6 +46,7 @@ updated: '2026-08-29'
 - [[2026-08-28_radar_GyulyVGCsniffnet|GyulyVGC/sniffnet]] · [link](https://github.com/GyulyVGC/sniffnet)
 
 ## Liên quan
+- [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust]]
 - [[Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native)]]
 - [[Radar — -Công cụ phát triển & Framework Rust-]]
 - [[Radar — Hệ sinh thái Lập trình Rust và Công cụ Hệ thống]]

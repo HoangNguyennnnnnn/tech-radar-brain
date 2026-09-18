@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-17'
+updated: '2026-09-18'
 ---
 
 # Quản lý Dữ liệu Cá nhân và Riêng tư
@@ -38,6 +38,7 @@ updated: '2026-09-17'
 - [[2026-09-16_radar_immich-appimmich|immich-app/immich]] · [link](https://github.com/immich-app/immich)
 
 ## Liên quan
+- [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư]]
 - [[Radar — Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân (chi tiết)]]
 - [[Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ]]
 - [[Radar — Công cụ và Nền tảng Bảo mật & Quyền riêng tư (chi tiết)]]

@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-23'
+updated: '2026-09-18'
 ---
 
 # Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống
@@ -25,7 +25,7 @@ updated: '2026-08-23'
 - Các công cụ mã nguồn mở cho phép người dùng tự triển khai (self-host) dịch vụ để đảm bảo tính riêng tư, bảo mật và kiểm soát dữ liệu.
 - Vaultwarden cung cấp máy chủ tương thích API Bitwarden viết bằng Rust, tối ưu tài nguyên cho việc tự vận hành.
 - Firecracker hỗ trợ tạo và quản lý các microVM bảo mật, đa người dùng (multi-tenant) với độ trễ tối thiểu cho serverless.
-- Neko Master và tickflow-stock-panel là các bảng điều khiển tự lưu trữ phục vụ giám sát lưu lượng mạng và phân tích định lượng chứng khoán A-share.
+- Neko Master và tickflow-stock-panel là các bảng điều khiển tự lưu trữ phục vụ giám sát lưu lượng mạng và phân tích định lượng chứng khoán [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|A-share]].
 
 ## Chi tiết
 
@@ -40,6 +40,7 @@ updated: '2026-08-23'
 - [[2026-08-21_radar_firecracker-microvmfirecracker|firecracker-microvm/firecracker]] · [link](https://github.com/firecracker-microvm/firecracker)
 
 ## Liên quan
+- [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư]]
 - [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications & (chi tiết)]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted) (chi tiết)]]

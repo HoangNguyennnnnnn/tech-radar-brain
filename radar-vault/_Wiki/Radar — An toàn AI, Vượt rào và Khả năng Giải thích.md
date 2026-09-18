@@ -7,7 +7,7 @@ aliases:
 - T5-CSBoost
 - Falsifiable Release Gates
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

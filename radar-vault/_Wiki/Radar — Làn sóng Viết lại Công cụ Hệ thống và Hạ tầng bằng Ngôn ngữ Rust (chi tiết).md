@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-09'
+updated: '2026-09-18'
 ---
 
 # Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust — Chi tiết
@@ -41,4 +41,5 @@ updated: '2026-08-09'
 - [[2026-08-06_radar_pola-rspolars|pola-rs/polars]] · [link](https://github.com/pola-rs/polars)
 
 ## Liên quan
+- [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust]]
 - [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]

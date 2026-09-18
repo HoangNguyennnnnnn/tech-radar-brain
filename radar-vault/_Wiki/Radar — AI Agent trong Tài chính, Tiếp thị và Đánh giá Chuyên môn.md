@@ -25,8 +25,8 @@ updated: '2026-09-16'
 - `QuantMind` là khung trích xuất và truy xuất tri thức tài chính định lượng hướng tác nhân (agent-native), vừa được chấp nhận tại NeurIPS 2025 Workshop.
 - `TradingAgents` phát hành phiên bản v0.3.1, hỗ trợ các mô hình thế hệ mới như Claude Sonnet 5, GPT-5.5 và tích hợp dữ liệu từ FRED, Polymarket.
 - `AiToEarn` tự động hóa quy trình tiếp thị nội dung và kiếm tiền cho các công ty một thành viên (OPC) trên các nền tảng mạng xã hội lớn toàn cầu.
-- Hệ thống `daily_stock_analysis` sử dụng LLM để phân tích tự động nhiều thị trường chứng khoán (A-share, HK, US, Nhật, Hàn, Đài Loan) và gửi báo cáo hàng ngày.
-- Harvey AI giới thiệu `Harvey LAB` (Legal Agent [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]]), một bộ benchmark mã nguồn mở để [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent|đánh giá năng lực]] của AI Agent trong công việc pháp lý thực tế.
+- Hệ thống `daily_stock_analysis` sử dụng LLM để phân tích tự động nhiều thị trường chứng khoán ([[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|A-share]], HK, US, Nhật, Hàn, Đài Loan) và gửi báo cáo hàng ngày.
+- Harvey AI giới thiệu `Harvey LAB` (Legal Agent [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]]), một bộ [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] mã nguồn mở để [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent|đánh giá năng lực]] của AI Agent trong công việc pháp lý thực tế.
 
 ## Chi tiết
 

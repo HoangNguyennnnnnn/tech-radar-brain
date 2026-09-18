@@ -11,7 +11,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-16'
+updated: '2026-09-18'
 ---
 
 # Ứng dụng AI trong Tài chính & Phân tích thị trường
@@ -22,7 +22,7 @@ updated: '2026-09-16'
 
 - [[Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu|QuantMind]] là khung trích xuất và truy xuất tri thức tài chính định lượng hướng Agent (agent-native).
 - TradingAgents phát hành phiên bản v0.3.1, sửa lỗi bảo mật lộ trình ticker và hỗ trợ các mô hình thế hệ mới như Claude Sonnet 5.
-- Hệ thống daily_stock_analysis hỗ trợ phân tích tự động đa thị trường cổ phiếu (A-share, HK, US, JP, KR, TW) bằng LLM và gửi báo cáo qua các kênh chat.
+- Hệ thống daily_stock_analysis hỗ trợ phân tích tự động đa thị trường cổ phiếu ([[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|A-share]], HK, US, JP, KR, TW) bằng LLM và gửi báo cáo qua các kênh chat.
 
 ## Chi tiết
 
@@ -34,6 +34,7 @@ updated: '2026-09-16'
 - [[2026-08-09_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính]]
 - [[Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính]]
 - [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán]]
 - [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]]

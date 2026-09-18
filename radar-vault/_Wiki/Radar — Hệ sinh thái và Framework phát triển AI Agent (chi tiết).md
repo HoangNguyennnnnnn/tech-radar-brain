@@ -1,0 +1,34 @@
+---
+source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-18
+---
+
+# Hệ sinh thái và Framework phát triển AI Agent — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ sinh thái và Framework phát triển AI Agent]] · 6 nguồn · 🗓 2026-09-18
+
+## Tổng hợp đầy đủ
+
+Sự phát triển của AI Agent đang chuyển dịch mạnh mẽ từ các thư viện gọi API đơn giản sang các hệ điều hành và framework chuyên dụng, tối ưu hóa hiệu năng và khả năng tự vận hành:
+- **Vercel [[Radar — Hệ sinh thái và Framework phát triển AI Agent|AI SDK]] & Eve**: Vercel cung cấp AI SDK dưới dạng bộ công cụ TypeScript mã nguồn mở, hỗ trợ Next.js, React, Svelte, Vue, Angular và Node.js 22+. Nó tích hợp sẵn Vercel AI Gateway để kết nối đồng thời với OpenAI, Anthropic, Google. Song song đó, framework `eve` của Vercel tổ chức agent theo cấu trúc thư mục trực quan (instructions, tools, skills, channels, schedules), giúp dễ dàng kiểm tra và vận hành.
+- **MemOS 2.0 (Stardust)**: Hệ điều hành [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM|bộ nhớ cho LLM]] và Agent, hợp nhất việc lưu trữ, truy xuất và quản lý bộ nhớ dài hạn dưới dạng đồ thị (graph) thay vì chỉ là kho lưu trữ embedding thông thường. MemOS hỗ trợ đa phương thức (văn bản, hình ảnh, dấu vết công cụ) và giúp tiết kiệm 35.24% token, đồng thời hỗ trợ DeepSeek Harness.
+- **Ouroboros**: Một hệ điều hành Agent tập trung vào các quy trình lập trình AI có thể tái hiện (replayable). Agent tự động chạy, thất bại và tự thông minh hơn qua từng thế hệ mà không cần kỹ nghệ gợi ý (prompt engineering) phức tạp, hỗ trợ 14 môi trường runtime bao gồm Claude Code, Codex CLI, Gemini CLI.
+- **OpenFang**: Hệ điều hành Agent viết hoàn toàn bằng Rust với hơn 137K dòng code, biên dịch thành một file binary duy nhất khoảng 32MB. Điểm đặc biệt của OpenFang là cơ chế "Hands" - các gói tính năng tự trị chạy theo lịch trình 24/7 mà không cần người dùng nhập liệu.
+- **ZeroClaw**: Hạ tầng trợ lý AI cá nhân viết bằng Rust, cho phép người dùng sở hữu toàn bộ dữ liệu và chạy cục bộ trên máy. ZeroClaw kết nối với hơn 20 nhà cung cấp LLM và tương tác qua hơn 30 kênh như Discord, Telegram, Matrix, email, voice, webhooks.
+
+---
+
+## Nguồn (6)
+- [[2026-09-18_radar_vercelai|vercel/ai]] · [link](https://github.com/vercel/ai)
+- [[2026-09-18_radar_verceleve|vercel/eve]] · [link](https://github.com/vercel/eve)
+- [[2026-09-18_radar_MemTensorMemOS|MemTensor/MemOS]] · [link](https://github.com/MemTensor/MemOS)
+- [[2026-09-18_radar_Q00ouroboros|Q00/ouroboros]] · [link](https://github.com/Q00/ouroboros)
+- [[2026-09-17_radar_RightNow-AIopenfang|RightNow-AI/openfang]] · [link](https://github.com/RightNow-AI/openfang)
+- [[2026-09-15_radar_zeroclaw-labszeroclaw|zeroclaw-labs/zeroclaw]] · [link](https://github.com/zeroclaw-labs/zeroclaw)

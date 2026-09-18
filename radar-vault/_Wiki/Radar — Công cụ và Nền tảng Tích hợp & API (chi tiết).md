@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-17
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-18'
 ---
 
 # Công cụ và Nền tảng Tích hợp & API — Chi tiết
@@ -22,3 +26,6 @@ Wechaty (49) là một SDK RPA đàm thoại giúp đơn giản hóa việc xây
 - [[2026-09-16_radar_NangoHQnango|NangoHQ/nango]] · [link](https://github.com/NangoHQ/nango)
 - [[2026-09-15_radar_TencentCloudTencentDB-Agent-Me|TencentCloud/TencentDB-Agent-Memory]] · [link](https://github.com/TencentCloud/TencentDB-Agent-Memory)
 - [[2026-09-14_radar_wechatywechaty|wechaty/wechaty]] · [link](https://github.com/wechaty/wechaty)
+
+## Liên quan
+- [[Radar — Nền tảng tích hợp doanh nghiệp và Thanh toán mã nguồn mở]]

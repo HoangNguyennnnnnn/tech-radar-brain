@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-18
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-19'
 ---
 
 # Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư — Chi tiết
@@ -30,3 +34,6 @@ Làn sóng phần mềm tự lưu trữ (self-hosted) và ưu tiên dữ liệu 
 - [[2026-09-16_radar_jetkvmkvm|jetkvm/kvm]] · [link](https://github.com/jetkvm/kvm)
 - [[2026-09-16_radar_blakeblackshearfrigate|blakeblackshear/frigate]] · [link](https://github.com/blakeblackshear/frigate)
 - [[2026-09-16_radar_Crosstalk-Solutionsproject-nom|Crosstalk-Solutions/project-nomad]] · [link](https://github.com/Crosstalk-Solutions/project-nomad)
+
+## Liên quan
+- [[Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp]]

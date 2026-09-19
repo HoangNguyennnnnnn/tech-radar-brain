@@ -3,7 +3,7 @@ aliases:
 - Hệ sinh thái sản phẩm
 - tranh cãi bảo mật của Anthropic (Claude)
 source_count: 11
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

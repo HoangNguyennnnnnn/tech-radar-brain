@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-09-19
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2609.19182
+published: "Fri, 18 Sep 2026 00:00:00 -0400"
+---
+
+# What Do We Expect from LLMs? Mapping the Design of LLM Benchmarks
+
+> Nguồn: https://arxiv.org/abs/2609.19182 · 📅 Fri, 18 Sep 2026 00:00:00 -0400
+
+arXiv:2609.19182v1 Announce Type: new 
+Abstract: Benchmarks are central to how progress in large language models (LLMs) is assessed and communicated. Yet model rankings alone reveal little about how evaluation requirements themselves are changing. The expanding variety of benchmarks offers another perspective: what researchers expect LLMs to do, and what they count as successful performance. We systematically map 14,767 papers introducing or updating evaluation resources from arXiv submissions between January 2022 and August 2026. Using staged screening and automated full-text coding, we examine changes in target systems and domains, evaluation materials and conditions, and scoring mechanisms. The collection shows growing emphasis on action, interaction, and professional applications, while established and newer design elements frequently coexist. Model participation also develops unevenly: LLM-based scoring grows within both agent and non-agent groups, whereas model-generated materials show no comparable sustained increase in recent cohorts. These findings illuminate how public research translates capability expectations into concrete tests and criteria for success. As AI participates in constructing tests, performing tasks, and judging responses, they also raise a question: does expanding evaluation provide more independent evidence, or risk reproducing the preferences and blind spots of its participating models?

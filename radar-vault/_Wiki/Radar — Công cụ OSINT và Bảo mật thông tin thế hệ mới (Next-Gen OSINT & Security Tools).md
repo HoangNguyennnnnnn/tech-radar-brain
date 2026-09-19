@@ -25,7 +25,7 @@ updated: '2026-09-17'
 
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở|Web-Check]] và [[Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống|Blackbird]] cung cấp giải pháp tình báo nguồn mở (OSINT) mạnh mẽ để phân tích website và truy vết tài khoản người dùng qua email/username.
 - [[Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống|Legendary OSINT]] đóng vai trò là danh mục tài nguyên tổng hợp khổng lồ phục vụ cho giới điều tra gian lận, phân tích mã độc và KYC/AML.
-- Pangolin kết hợp giải pháp VPN và reverse proxy dựa trên WireGuard để thiết lập kết nối an toàn xuyên qua các tường lửa hạn chế.
+- [[Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp|Pangolin]] kết hợp giải pháp VPN và reverse proxy dựa trên WireGuard để thiết lập kết nối an toàn xuyên qua các tường lửa hạn chế.
 - witr giải quyết câu hỏi "Tại sao tiến trình này lại chạy?" bằng cách truy vết chuỗi nguyên nhân khởi chạy của bất kỳ tiến trình, cổng mạng hay container nào.
 
 ## Chi tiết

@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-31'
+updated: '2026-09-19'
 ---
 
 # Hệ điều hành và Khung điều phối AI Agent
@@ -44,6 +44,7 @@ updated: '2026-08-31'
 - [[2026-08-13_radar_holaboss-aiholaOS|holaboss-ai/holaOS]] · [link](https://github.com/holaboss-ai/holaOS)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái và Framework phát triển AI Agent]]
 - [[Radar — Khung phát triển & Hệ điều hành cho AI Agent]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Hệ điều hành & Khung điều phối AI Agent]]

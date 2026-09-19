@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-15'
+updated: '2026-09-19'
 ---
 
 # Quản lý Tri thức Cá nhân & RAG Thế hệ Mới
@@ -41,6 +41,7 @@ updated: '2026-08-15'
 - [[2026-08-11_radar_garrytangbrain|garrytan/gbrain]] · [link](https://github.com/garrytan/gbrain)
 
 ## Liên quan
+- [[Radar — Quản lý tri thức, RAG & Semantic Layer]]
 - [[Radar — Quản lý tri thức & Công nghệ RAG thế hệ mới]]
 - [[Radar — Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI (chi tiết)]]
 - [[Radar — Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI]]

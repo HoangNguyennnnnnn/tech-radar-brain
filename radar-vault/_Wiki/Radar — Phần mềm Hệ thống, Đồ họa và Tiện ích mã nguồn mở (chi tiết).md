@@ -17,7 +17,7 @@ updated: '2026-09-08'
 ## Tổng hợp đầy đủ
 
 - **Công cụ hệ thống và Tiện ích**:
-  - `uutils/coreutils` đặt mục tiêu thay thế hoàn toàn GNU coreutils bằng Rust, đảm bảo đầu ra (stdout và error code) khớp chính xác tuyệt đối và đã được cài đặt mặc định trên Ubuntu từ bản 25.10.
+  - `uutils/coreutils` đặt mục tiêu thay thế hoàn toàn GNU [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|coreutils]] bằng Rust, đảm bảo đầu ra (stdout và error code) khớp chính xác tuyệt đối và đã được cài đặt mặc định trên Ubuntu từ bản 25.10.
   - `kanata` là công cụ ánh xạ lại bàn phím (keyboard remapper) đa nền tảng, cho phép tùy biến các phím chức năng nâng cao như tap-hold, macros và gán nhiều lớp (layers) chức năng tương tự phím Shift.
   - `Impactor` hỗ trợ sideload ứng dụng iOS/iPadOS/tvOS mã nguồn mở trên macOS, Linux và Windows bằng Apple ID cá nhân, tự động tạo file pairing cho SideStore và LiveContainer.
   - `pangolin` là nền tảng truy cập từ xa dựa trên WireGuard, kết hợp tính năng reverse-proxy và VPN để vượt tường lửa (NAT traversal) mà không cần IP tĩnh.

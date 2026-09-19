@@ -3484,3 +3484,30 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-18] link | 57 link / 52 trang
 → cascade T0/T1 · 564 gray
+
+## [2026-09-19] radar | 7 note
+→ mode=llm · 1 cập nhật · 28 archived
+
+## [2026-09-19] evolve | Radar — Hệ sinh thái và Framework phát triển AI Agent
+→ nối Radar — Hệ điều hành & Khung điều phối AI Agent, Radar — Hệ điều hành và Khung điều phối AI Agent, Radar — Hệ điều hành & Khung điều phối AI Agent (chi tiết)
+
+## [2026-09-19] evolve | Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin
+→ nối Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết), Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents, Radar — Plugin và Kỹ năng (Skills) tối ưu hóa cho Coding Agent (chi tiết)
+
+## [2026-09-19] evolve | Radar — Quản lý tri thức, RAG & Semantic Layer
+→ nối Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted), Radar — Quản lý tri thức & Công nghệ RAG thế hệ mới, Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới
+
+## [2026-09-19] evolve | Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện
+→ nối Radar — Mô hình AI tạo sinh Video và Âm thanh, Radar — Mô hình AI tạo sinh Video và Âm thanh (chi tiết), Radar — AI và Tạo Nội dung Đa phương tiện
+
+## [2026-09-19] evolve | Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust
+→ nối Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust, Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust (chi tiết), Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based)
+
+## [2026-09-19] evolve | Radar — Ứng dụng Local-first, Tự lưu trữ & Bảo mật cá nhân
+→ nối Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first), Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first) (chi tiết), Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án
+
+## [2026-09-19] evolve | Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp
+→ nối Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư (chi tiết), Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ (chi tiết), Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư
+
+## [2026-09-19] link | 26 link / 23 trang
+→ cascade T0/T1 · 574 gray

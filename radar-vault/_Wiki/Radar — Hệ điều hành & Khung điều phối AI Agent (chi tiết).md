@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-16'
+updated: '2026-09-19'
 ---
 
 # Hệ điều hành & Khung điều phối AI Agent — Chi tiết
@@ -37,4 +37,5 @@ Về mặt hạ tầng, **Centaur** của Paradigm cung cấp môi trường san
 - [[2026-08-11_radar_code-yeongyuoh-my-openagent|code-yeongyu/oh-my-openagent]] · [link](https://github.com/code-yeongyu/oh-my-openagent)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái và Framework phát triển AI Agent]]
 - [[Radar — Hệ điều hành và Khung điều phối AI Agent]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-18
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: '2026-09-19'
 ---
 
 # Plugin và Kỹ năng (Skills) tối ưu hóa cho Coding Agent — Chi tiết
@@ -29,3 +33,6 @@ Làn sóng các công cụ hỗ trợ lập trình bằng AI (Coding Agents) nh�
 - [[2026-09-17_radar_Jeffallanclaude-skills|Jeffallan/claude-skills]] · [link](https://github.com/Jeffallan/claude-skills)
 - [[2026-09-16_radar_rlaopeoh-my-hermes|rlaope/oh-my-hermes]] · [link](https://github.com/rlaope/oh-my-hermes)
 - [[2026-09-15_radar_tech-leads-clubagent-skills|tech-leads-club/agent-skills]] · [link](https://github.com/tech-leads-club/agent-skills)
+
+## Liên quan
+- [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin]]

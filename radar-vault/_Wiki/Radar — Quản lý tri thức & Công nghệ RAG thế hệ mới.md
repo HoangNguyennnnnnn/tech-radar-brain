@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-08-15'
+updated: '2026-09-19'
 ---
 
 # Quản lý tri thức & Công nghệ RAG thế hệ mới
@@ -40,6 +40,7 @@ updated: '2026-08-15'
 - [[2026-08-11_radar_lfnovoopen-notebook|lfnovo/open-notebook]] · [link](https://github.com/lfnovo/open-notebook)
 
 ## Liên quan
+- [[Radar — Quản lý tri thức, RAG & Semantic Layer]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]
 - [[Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới (chi tiết)]]
 - [[Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới]]

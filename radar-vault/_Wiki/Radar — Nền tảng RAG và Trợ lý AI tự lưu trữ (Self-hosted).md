@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-18'
+updated: '2026-09-19'
 ---
 
 # Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)
@@ -38,6 +38,7 @@ updated: '2026-09-18'
 - [[2026-09-16_radar_danny-avilaLibreChat|danny-avila/LibreChat]] · [link](https://github.com/danny-avila/LibreChat)
 
 ## Liên quan
+- [[Radar — Quản lý tri thức, RAG & Semantic Layer]]
 - [[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent (chi tiết)]]
 - [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)]]
 - [[Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu]]

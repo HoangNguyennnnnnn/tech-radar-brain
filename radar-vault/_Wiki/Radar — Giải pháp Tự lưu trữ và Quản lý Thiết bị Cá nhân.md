@@ -25,7 +25,7 @@ updated: '2026-09-17'
 
 - Immich cung cấp giải pháp tự lưu trữ hình ảnh và video hiệu năng cao, hỗ trợ sao lưu tự động và tìm kiếm bằng CLIP/khuôn mặt.
 - Frigate biến camera IP thành hệ thống NVR thông minh nhờ nhận diện vật thể cục bộ bằng OpenCV và TensorFlow.
-- [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư|JetKVM]] là giải pháp KVM over IP mã nguồn mở giúp điều khiển máy tính từ xa ở cấp độ BIOS với độ trễ cực thấp (30-60ms).
+- [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư|JetKVM]] là giải pháp [[Radar — Công cụ và Nền tảng Chuyên biệt|KVM]] over IP mã nguồn mở giúp điều khiển máy tính từ xa ở cấp độ BIOS với độ trễ cực thấp (30-60ms).
 - OpenDisplay cho phép biến iPhone hoặc iPad thành màn hình phụ thực tế cho máy Mac qua kết nối USB hoặc WiFi.
 - Project NOMAD xây dựng máy chủ giáo dục và tri thức ngoại tuyến (offline-first) tích hợp sẵn Wikipedia và AI cục bộ.
 - LocalSend là ứng dụng chia sẻ tệp tin mã nguồn mở không cần kết nối Internet, thay thế cho AirDrop trên nhiều nền tảng.

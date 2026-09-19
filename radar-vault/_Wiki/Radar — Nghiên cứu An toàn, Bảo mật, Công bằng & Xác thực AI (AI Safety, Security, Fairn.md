@@ -5,7 +5,7 @@ aliases:
 - Xác thực AI (AI Safety
 - Fairn
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

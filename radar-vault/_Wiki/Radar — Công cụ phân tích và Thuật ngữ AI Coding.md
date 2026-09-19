@@ -23,7 +23,7 @@ updated: '2026-09-18'
 
 - Microsoft phát triển AI Engineering Coach giúp phân tích nhật ký sử dụng trợ lý AI ngay trên máy cục bộ của lập trình viên.
 - Công cụ hỗ trợ phát hiện 45 phản mẫu (anti-patterns) liên quan đến chất lượng gợi ý, quản lý ngữ cảnh và sử dụng công cụ.
-- Từ điển AI Coding (Dictionary of [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]]) giải nghĩa các thuật ngữ chuyên ngành phức tạp bằng tiếng Anh giản dị.
+- Từ điển [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]] (Dictionary of [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]]) giải nghĩa các thuật ngữ chuyên ngành phức tạp bằng tiếng Anh giản dị.
 
 ## Chi tiết
 

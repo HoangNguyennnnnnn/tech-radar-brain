@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-09-18
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-09-19'
 ---
 
 # Mô hình AI tạo sinh Video và Âm thanh — Chi tiết
@@ -23,3 +27,6 @@ Công nghệ tạo sinh đa phương tiện (multimodal generation) đang đạt
 - [[2026-09-18_radar_remotion-devremotion|remotion-dev/remotion]] · [link](https://github.com/remotion-dev/remotion)
 - [[2026-09-18_radar_meituan-longcatLongCat-Video|meituan-longcat/LongCat-Video]] · [link](https://github.com/meituan-longcat/LongCat-Video)
 - [[2026-09-16_radar_OpenBMBVoxCPM|OpenBMB/VoxCPM]] · [link](https://github.com/OpenBMB/VoxCPM)
+
+## Liên quan
+- [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện]]

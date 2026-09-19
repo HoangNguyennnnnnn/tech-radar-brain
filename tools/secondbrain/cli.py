@@ -15,6 +15,7 @@ from pathlib import Path
 
 import typer
 from rich.console import Console
+from rich.markup import escape
 from rich.table import Table
 
 from . import vault_io
@@ -24,7 +25,7 @@ app = typer.Typer(no_args_is_help=True, add_completion=False, help="Second Brain
 capture_app = typer.Typer(no_args_is_help=True, help="Passive capture → 00_Inbox (raw)")
 wiki_app = typer.Typer(no_args_is_help=True, help="LLM-Wiki: ingest/query/lint (_Wiki/)")
 radar_app = typer.Typer(no_args_is_help=True, help="Tech-Radar: crawl tin → Brief cơ hội")
-eval_app = typer.Typer(no_args_is_help=True, help="Eval: A1 naive-RAG vs A2 wiki + noise (H2/H3)")
+eval_app = typer.Typer(no_args_is_help=True, help="Eval: recall · RAGAS · multihop · bench")
 app.add_typer(capture_app, name="capture")
 app.add_typer(wiki_app, name="wiki")
 app.add_typer(radar_app, name="radar")
@@ -32,53 +33,89 @@ app.add_typer(eval_app, name="eval")
 console = Console()
 
 
-@eval_app.command("qa")
-def eval_qa_cmd(
-    golden: str = typer.Option("docs/eval/golden_qa.jsonl", "--golden", help="Golden set JSONL"),
-    k: int = typer.Option(8, "--k", help="Top-k retrieval"),
-    report_out: str = typer.Option("docs/eval/report.md", "--out", help="File báo cáo"),
-    full: bool = typer.Option(
-        False, "--full", help="Đa góc độ: recall@k×k + độ trễ + nén + nhiễu (deterministic)"
-    ),
-) -> None:
-    """So recall@k A1 (naive RAG) vs A2 (compiled wiki) trên golden set → báo cáo (H2, 0 LLM)."""
-    from . import eval as ev
+def _wl(title: str) -> str:
+    """`[[title]]` an toàn cho Rich markup — không escape thì '[qmd]' bị nuốt như thẻ style."""
+    return escape(f"[[{title}]]")
 
-    vault = get_settings().vault_path
-    gold = ev.load_golden(golden)
-    if not gold:
-        console.print(f"[yellow]Golden trống/thiếu ({golden}). `sb eval golden` để sinh nháp.[/]")
-        return
-    label = "A1/A2 đa góc độ (recall@k, độ trễ, nén, nhiễu)" if full else "A1 naive vs A2 wiki"
-    with console.status(f"Đang eval ({label})..."):
-        text = ev.report_full(vault, gold) if full else ev.report(vault, gold, k=k)
-    console.print(text)
-    p = Path(report_out)
+
+def _save_report(text: str, out: str | Path) -> None:
+    """Ghi báo cáo markdown (tự tạo thư mục) + in xác nhận."""
+    p = Path(out)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(text, encoding="utf-8")
-    console.print(f"[green]✓ Báo cáo → {report_out}[/]")
+    console.print(f"[green]✓ Báo cáo → {out}[/]")
+
+
+_GOLDEN = typer.Option("docs/eval/golden_qa.jsonl", "--golden", help="Golden set JSONL")
+
+
+def _golden(path: str) -> list[dict]:
+    """Golden set; rỗng/thiếu → in hướng dẫn và trả []."""
+    from . import eval as ev
+
+    gold = ev.load_golden(path)
+    if not gold:
+        console.print(f"[yellow]Golden trống/thiếu ({path}). `sb eval golden` để sinh nháp.[/]")
+    return gold
+
+
+@eval_app.command("qa")
+def eval_qa_cmd(
+    golden: str = _GOLDEN,
+    out: str = typer.Option("docs/eval/report.md", "--out", help="File báo cáo"),
+) -> None:
+    """Recall@k k∈{1,3,5,8} của đường truy hồi PRODUCTION (`query_context`) — 0 LLM."""
+    from . import eval as ev
+
+    if not (gold := _golden(golden)):
+        return
+    with console.status("Đo recall@k trên bản sao vault..."):
+        text = ev.retrieval_report(get_settings().vault_path, gold)
+    console.print(text)
+    _save_report(text, out)
 
 
 @eval_app.command("multihop")
 def eval_multihop_cmd(
-    golden: str = typer.Option("docs/eval/golden_qa.jsonl", "--golden", help="Golden set JSONL"),
+    golden: str = _GOLDEN,
     out: str = typer.Option("docs/eval/multihop-report.md", "--out", help="File báo cáo"),
 ) -> None:
     """A/B bandit vs FIFO cho multi-hop (recall@budget + độ trùng, 0 LLM — arXiv 2510.18633)."""
     from . import eval as ev
 
-    vault = get_settings().vault_path
-    gold = ev.load_golden(golden)
-    if not gold:
-        console.print(f"[yellow]Golden trống/thiếu ({golden}).[/]")
+    if not (gold := _golden(golden)):
         return
     with console.status("A/B bandit vs FIFO (traverse thuần)..."):
-        text = ev.report_multihop(vault, gold)
+        text = ev.report_multihop(get_settings().vault_path, gold)
     console.print(text)
-    p = Path(out)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(text, encoding="utf-8")
-    console.print(f"[green]✓ Báo cáo → {out}[/]")
+    _save_report(text, out)
+
+
+@eval_app.command("ragas")
+def eval_ragas_cmd(
+    golden: str = _GOLDEN,
+    k: int = typer.Option(5, "--k", help="Số context đưa LLM"),
+    n: int = typer.Option(0, "--n", help="Giới hạn số câu (0 = tất cả)"),
+    judge_model: str = typer.Option("", "--judge-model", help="Model judge (rỗng = SB_LLM_CHEAP)"),
+    out: str = typer.Option("docs/eval/ragas-report.md", "--out", help="File báo cáo"),
+) -> None:
+    """RAGAS native: chấm CÂU TRẢ LỜI (faithfulness · answer relevancy · context precision/recall).
+
+    Cần LLM (~5 call/câu). Chạy trên bản sao vault → vault thật không bị ghi. Chi tiết từng câu →
+    <out>.jsonl.
+    """
+    from . import ragas_eval as rg
+
+    if not (gold := _golden(golden)):
+        return
+    with console.status("RAGAS: chuẩn bị bản sao vault...") as st:
+        res = rg.evaluate(get_settings().vault_path, gold, k=k, limit=n,
+                          judge_model=judge_model or None, progress=st.update)
+    text = rg.report(res)
+    console.print(text)
+    _save_report(text, out)
+    rows = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in res["rows"])
+    Path(out).with_suffix(".jsonl").write_text(rows, encoding="utf-8")
 
 
 @eval_app.command("bench")
@@ -120,23 +157,6 @@ def eval_golden_cmd(
             f.write(json.dumps(it, ensure_ascii=False) + "\n")
     console.print(f"[green]✓ Thêm {len(items)} câu (status draft) → {out}. Duyệt/sửa rồi eval.[/]")
 
-
-@eval_app.command("noise")
-def eval_noise_cmd(
-    level: int = typer.Option(50, "--level", help="% note raw bị paraphrase (bản trùng mềm)"),
-    distractors: int = typer.Option(30, "--distractors", help="Số note lạc chủ đề"),
-    out: str = typer.Option("", "--out", help="Thư mục vault nhiễu (mặc định <vault>-noisy-N)"),
-) -> None:
-    """Sinh vault NHIỄU cho ablation H3 (paraphrase + distractors). Cần LLM (task=cheap)."""
-    from . import eval as ev
-
-    vault = get_settings().vault_path
-    out = out or f"{vault}-noisy-{level}"
-    with console.status(f"Sinh nhiễu {level}% + {distractors} distractor..."):
-        res = ev.make_noise(vault, out, level=level, distractors=distractors)
-    console.print(
-        f"[green]✓ {res['paraphrased']} trùng + {res['distractors']} distractor → {res['out']}[/]"
-    )
 
 # LLM-Wiki tối giản: 1 chỗ thả nguồn raw + bộ não wiki + templates tùy chọn.
 PARA_DIRS = ["00_Inbox", "_Wiki", "_Templates"]
@@ -478,13 +498,13 @@ def radar_merge(
         raise typer.Exit(code=1)
     verb = "ĐÃ gộp" if apply else "SẼ gộp (DRY-RUN, thêm --apply để ghi)"
     console.print(
-        f"[green]{verb}:[/] [[{res['keep']}]] ← [[{res['drop']}]] · "
+        f"[green]{verb}:[/] {_wl(res['keep'])} ← {_wl(res['drop'])} · "
         f"+{res['points_added']} điểm · +{res['sources_added']} nguồn · "
         f"{res['links_redirected']} link redirect · xoá {res['files_deleted']} file."
     )
     if res.get("dangling_after"):          # bất biến vỡ → link treo còn sót, cảnh báo ĐỎ
         console.print(
-            f"[red]⚠ {res['dangling_after']} link [[{res['drop']}]] CÒN SÓT (vault gãy) → "
+            f"[red]⚠ {res['dangling_after']} link {_wl(res['drop'])} CÒN SÓT (vault gãy) → "
             "`sb wiki lint` rồi `sb radar relink --apply`.[/]"
         )
 
@@ -610,7 +630,7 @@ def wiki_ingest(
     vmsg = f" · verify {v['iters']} vòng, pin {len(v['pinned'])} fact" if v else ""
     console.print(f"[green]✓ {len(pages)} trang từ nguồn '{res['source']}'[/]{vmsg}")
     for w in pages:
-        console.print(f"   - [[{w['title']}]] ({w['action']})")
+        console.print(f"   - {_wl(w['title'])} ({w['action']})")
 
 
 @wiki_app.command("sync")
@@ -703,7 +723,7 @@ def wiki_clean(
         bad = wiki.pages_with_facts_dump(vault)
         console.print(f"{len(bad)} trang còn ## Facts:")
         for t in bad[:50]:
-            console.print(f"  - [[{t}]]")
+            console.print(f"  - {_wl(t)}")
         if len(bad) > 50:
             console.print(f"  … và {len(bad) - 50} trang nữa")
         return
@@ -856,6 +876,62 @@ def wiki_dedupe(
     )
 
 
+@wiki_app.command("repair")
+def wiki_repair(
+    summaries: bool = typer.Option(
+        False, "--summaries", help="Sinh `summary` thiếu cho concept/entity bằng LLM (task=cheap)"
+    ),
+    limit: int = typer.Option(0, "--limit", help="Tối đa số trang sinh summary (0 = tất cả)"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định DRY-RUN)"),
+) -> None:
+    """Chuẩn hoá _Wiki theo _SCHEMA (0 LLM, idempotent — job đêm chạy --apply): file lạ,
+    source_count, aliases từ thân, gỡ khối Type/Summary/Aliases di sản, đồng bộ stub radar +
+    danh mục khái niệm; (opt-in --summaries) LLM sinh summary. Không đổi `updated`.
+    DRY-RUN mặc định.
+    """
+    from . import repair
+
+    vault = get_settings().vault_path
+    msg = "Đang lập kế hoạch sửa" + (" (LLM sinh summary)..." if summaries else "...")
+    with console.status(msg):
+        rp = repair.plan(vault, summaries=summaries, limit=limit)
+    console.print(
+        f"File lạ ở _Wiki/: {len(rp.stray)} · thiếu source_count: {len(rp.source_count)} · "
+        f"aliases gộp thêm: {len(rp.aliases)} · thân cần dọn: {len(rp.body)} · "
+        f"stub radar đồng bộ: {rp.stubs} · danh mục khái niệm: {'dựng lại' if rp.hub else 'ổn'} · "
+        f"thiếu summary: {rp.missing_summary} (bỏ {rp.skipped_sensitive} trang nhạy cảm)"
+    )
+    for path, a in list(rp.aliases.items())[:5]:
+        console.print(f"  [cyan]{escape(path.stem)}[/] ← aliases {escape(', '.join(a))}")
+    for path, s in list(rp.summary.items())[:5]:
+        console.print(f"  [cyan]{path.stem}[/] — {s}")
+    if rp.summary:
+        console.print(f"  … sinh được {len(rp.summary)} summary · lô lỗi: {rp.failed_batches}")
+    if not apply:
+        console.print("[dim]DRY-RUN — thêm [b]--apply[/] để ghi.[/]")
+        return
+    n = repair.apply(vault, rp)
+    console.print(f"[green]✓ Sửa {n} trang · gỡ {len(rp.stray)} file lạ · reindex.[/]")
+
+
+@wiki_app.command("rename")
+def wiki_rename(
+    old: str = typer.Argument(..., help="Tên trang hiện tại"),
+    new: str = typer.Argument(..., help="Tên mới"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định DRY-RUN)"),
+) -> None:
+    """ĐỔI TÊN trang + redirect mọi [[link]] (mọi cách viết tên cũ). Tên cũ KHÔNG thành alias."""
+    from . import wiki
+
+    r = wiki.rename_page(get_settings().vault_path, old, new, apply=apply)
+    if "error" in r:
+        console.print(f"[red]✗ {r['error']}[/]")
+        raise typer.Exit(1)
+    verb = "✓ Đổi tên" if apply else "[yellow]DRY-RUN[/]:"
+    console.print(f"{verb} {_wl(r['old'])} → {_wl(r['new'])} ({r['refs']} link redirect)."
+                  + ("" if apply else " Thêm [b]--apply[/] để ghi."))
+
+
 @wiki_app.command("merge")
 def wiki_merge(
     keep: str = typer.Argument(..., help="Trang GIỮ (đích)"),
@@ -876,12 +952,12 @@ def wiki_merge(
         return
     if not apply:
         console.print(
-            f"[yellow]DRY-RUN[/]: gộp [[{r['drop']}]] → [[{r['keep']}]] "
+            f"[yellow]DRY-RUN[/]: gộp {_wl(r['drop'])} → {_wl(r['keep'])} "
             f"({r['refs']} link sẽ redirect). Thêm [b]--apply[/] để ghi."
         )
         return
     console.print(
-        f"[green]✓ Gộp [[{r['drop']}]] → [[{r['keep']}]][/]: redirect {r['redirected']} link."
+        f"[green]✓ Gộp {_wl(r['drop'])} → {_wl(r['keep'])}[/]: redirect {r['redirected']} link."
     )
 
 
@@ -936,7 +1012,7 @@ def wiki_fix_links(
     tag = "[green]ĐÃ SỬA[/]" if apply else "[yellow]DRY-RUN[/]"
     console.print(f"{tag}: {r['unlinked']} link gãy/self / {r['pages']} trang")
     for t in r["targets"][:20]:
-        console.print(f"  · [[{t}]]")
+        console.print(f"  · {_wl(t)}")
     if not apply and r["unlinked"]:
         console.print("[dim]→ thêm --apply để ghi[/]")
 
@@ -945,7 +1021,7 @@ def wiki_fix_links(
 def wiki_gate(
     quiet: bool = typer.Option(False, "--quiet", help="Chỉ in khi có lỗi (dùng cho git hook)"),
 ) -> None:
-    """CỔNG pre-commit (0 LLM): CHẶN commit nếu _Wiki có [[link]] gãy / case-collision.
+    """CỔNG pre-commit (0 LLM): CHẶN commit nếu _Wiki có YAML hỏng / [[link]] gãy / case-collision.
 
     Fail-OPEN: lỗi hạ tầng (thiếu dep, vault lạ…) → cảnh báo + CHO QUA (exit 0), KHÔNG brick git.
     Fail-CLOSED: vi phạm cấu trúc thật → exit 1 → git chặn commit. Khẩn: git commit --no-verify.
@@ -963,8 +1039,8 @@ def wiki_gate(
         console.print(f"[yellow]⚠ gate bỏ qua (lỗi hạ tầng): {e}[/]")
         raise typer.Exit(0) from None
 
-    broken, collisions = res["broken"], res["collisions"]
-    if not broken and not collisions:
+    broken, collisions, invalid = res["broken"], res["collisions"], res.get("invalid", [])
+    if not broken and not collisions and not invalid:
         if not quiet:
             console.print(
                 f"[green]✓ gate sạch[/]: {res['pages']} trang · 0 link gãy · 0 case-collision."
@@ -972,17 +1048,21 @@ def wiki_gate(
         raise typer.Exit(0)
 
     console.print("[red]✗ pre-commit gate CHẶN[/] — sửa cấu trúc trước khi commit:")
+    if invalid:
+        console.print(f"[red]  {len(invalid)} trang YAML hỏng (làm sập search/lint):[/]")
+        for e in invalid[:20]:
+            console.print(f"    · {escape(e)}")
     if broken:
         console.print(f"[red]  {len(broken)} link gãy:[/]")
         for e in broken[:20]:
-            console.print(f"    · {e}")
+            console.print(f"    · {escape(e)}")
         if len(broken) > 20:
             console.print(f"    … +{len(broken) - 20} nữa")
         console.print("  [dim]→ sửa nhanh: uv run sb wiki fix-links --apply[/]")
     if collisions:
         console.print(f"[red]  {len(collisions)} case-collision:[/]")
         for e in collisions[:20]:
-            console.print(f"    · {e}")
+            console.print(f"    · {escape(e)}")
         console.print("  [dim]→ đổi tên 1 trang cho khác hẳn, hoặc git rm --cached bản thừa[/]")
     console.print("  [dim]Bỏ qua (khẩn cấp): git commit --no-verify[/]")
     raise typer.Exit(1)
@@ -1013,10 +1093,10 @@ def wiki_consolidate(
             pf = wiki.wiki_dir(vault) / f"{wiki.safe_title(title)}.md"
             n = pf.read_text(encoding="utf-8").count("## Cập nhật") if pf.exists() else 0
             console.print(
-                f"[yellow]DRY-RUN[/]: [[{title}]] có {n} block 'Cập nhật'. [b]--apply[/] để gộp."
+                f"[yellow]DRY-RUN[/]: {_wl(title)} có {n} block 'Cập nhật'. [b]--apply[/] để gộp."
             )
             return
-        with console.status(f"LLM gộp/làm giàu [[{title}]]..."):
+        with console.status(f"LLM gộp/làm giàu {_wl(title)}..."):
             r = wiki.consolidate_page(vault, title, verify=verify)
         if r.get("error"):
             console.print(f"[red]{r['error']}[/]")
@@ -1030,7 +1110,7 @@ def wiki_consolidate(
             if v and not v.get("skipped"):
                 extra += f" · {v['iters']} vòng, pin {len(v['pinned'])}"
             console.print(
-                f"[green]✓ Gộp [[{r['title']}]]: {r['old_len']}→{r['new_len']} ký tự{extra}.[/]"
+                f"[green]✓ Gộp {_wl(r['title'])}: {r['old_len']}→{r['new_len']} ký tự{extra}.[/]"
             )
         return
     res = wiki.consolidate(
@@ -1039,7 +1119,7 @@ def wiki_consolidate(
     if not apply:
         console.print(f"[yellow]DRY-RUN[/]: {res['count']} trang bị lặp (≥{min_blocks} block):")
         for t, n, ln in res["bloated"][:30]:
-            console.print(f"  · [[{t}]] — {n} block · {ln} ký tự")
+            console.print(f"  · {_wl(t)} — {n} block · {ln} ký tự")
         if res["count"]:
             console.print(
                 "[dim]→ --apply để ghi; WiCER tự bật khi có raw (--no-verify để tắt)[/]"
@@ -1050,9 +1130,9 @@ def wiki_consolidate(
     for r in res["consolidated"][:30]:
         extra = f" · tách {r.get('split', 0)}" if r.get("split") else ""
         extra += f" · raw {r.get('raw_sources', 0)}"
-        console.print(f"  · [[{r['title']}]] {r['old_len']}→{r['new_len']}{extra}")
+        console.print(f"  · {_wl(r['title'])} {r['old_len']}→{r['new_len']}{extra}")
     for r in (res.get("failed") or [])[:10]:
-        console.print(f"  [red]· [[{r.get('title','?')}]] {r.get('error')}[/]")
+        console.print(f"  [red]· {_wl(r.get('title','?'))} {r.get('error')}[/]")
 
 
 @wiki_app.command("refresh")
@@ -1085,7 +1165,7 @@ def wiki_refresh(
         )
         for row in (res.get("thin") or [])[:40]:
             t, w, rlen, ratio = row[0], row[1], row[2], row[3]
-            console.print(f"  · [[{t}]] wiki={w} raw={rlen} ratio={ratio}")
+            console.print(f"  · {_wl(t)} wiki={w} raw={rlen} ratio={ratio}")
         if res["count"]:
             console.print("[dim]→ thêm --apply để ghi (tốn token; --cap N giới hạn)[/]")
         return
@@ -1095,11 +1175,11 @@ def wiki_refresh(
         delta = r["new_len"] - r["old_len"]
         sign = "+" if delta >= 0 else ""
         console.print(
-            f"  · [[{r['title']}]] {r['old_len']}→{r['new_len']} ({sign}{delta})"
+            f"  · {_wl(r['title'])} {r['old_len']}→{r['new_len']} ({sign}{delta})"
             f" raw={r.get('raw_sources', 0)}"
         )
     for r in (res.get("failed") or [])[:10]:
-        console.print(f"  [red]· [[{r.get('title','?')}]] {r.get('error')}[/]")
+        console.print(f"  [red]· {_wl(r.get('title','?'))} {r.get('error')}[/]")
 
 
 @wiki_app.command("enrich")
@@ -1118,17 +1198,17 @@ def wiki_enrich(
             console.print(f"[red]{r['error']}[/]")
         elif r.get("added", 0) == 0:
             reason = r.get("reason", "không thêm")
-            console.print(f"[yellow]noop [[{r.get('title', title)}]]: {reason}[/]")
+            console.print(f"[yellow]noop {_wl(r.get('title', title))}: {reason}[/]")
         else:
             console.print(
-                f"[green]✓ Enrich [[{r['title']}]]: {r['old_len']}→{r['new_len']} "
+                f"[green]✓ Enrich {_wl(r['title'])}: {r['old_len']}→{r['new_len']} "
                 f"(+{r['added']}) raw={r.get('raw_sources')}[/]"
             )
         return
     res = wiki.enrich_thin_pages(vault, max_ratio=max_ratio, cap=cap)
     console.print(f"[green]✓ Enrich {res['count']} trang (bỏ qua {len(res['skipped'])}).[/]")
     for r in res["enriched"][:40]:
-        console.print(f"  · [[{r['title']}]] +{r['added']} ({r['old_len']}→{r['new_len']})")
+        console.print(f"  · {_wl(r['title'])} +{r['added']} ({r['old_len']}→{r['new_len']})")
 
 
 @wiki_app.command("errorbook")
@@ -1168,10 +1248,7 @@ def wiki_errorbook(
     text = errorbook.report(vault)
     console.print(text)
     if out:
-        p = Path(out)
-        p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(text, encoding="utf-8")
-        console.print(f"[green]✓ Báo cáo → {out}[/]")
+        _save_report(text, out)
 
 
 @wiki_app.command("autolink")

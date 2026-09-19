@@ -455,6 +455,19 @@ def test_match_existing_topic_reuses_title(monkeypatch):
     assert radar._match_existing_topic("Trí tuệ bầy đàn", "swarm", index) is None   # khác → tạo mới
 
 
+def test_match_existing_topic_registers_topics_created_in_same_run(monkeypatch):
+    # Gốc 160 cặp trùng radar: chủ đề MỚI tạo trong lượt chạy không vào index → lô sau đặt tên
+    # hơi khác là tạo trang thứ hai. register=True: chủ đề mới vào index ngay khi tạo.
+    import secondbrain.embeddings as emb
+    monkeypatch.setattr(emb, "embed", lambda ts: [_fake_vec(t) for t in ts])
+    index: list = []
+    assert radar._match_existing_topic("Hệ sinh thái AI Agent", "y tế", index,
+                                       register=True) is None                # mới → đăng ký
+    assert radar._match_existing_topic("Hệ sinh thái Agent AI", "y tế", index,
+                                       register=True) == "Hệ sinh thái AI Agent"
+    assert radar._match_existing_topic("X", "y tế", []) is None     # không register: như cũ
+
+
 def test_integrate_detail_zero_loss_on_llm_error(monkeypatch):
     # LLM lỗi khi tích hợp → UNION giữ nguyên cũ + nối mới, KHÔNG mất thông tin.
     import secondbrain.llm as llm
@@ -569,6 +582,13 @@ def test_parse_clusters_extracts_keywords():
     """TỪ KHOÁ → cluster['keywords'] (tách phẩy, bỏ quá ngắn, dedup) — nền alias wiki-link."""
     c = radar._parse_clusters(_LLM_CLUSTERS_KW, 1)[0]
     assert c["keywords"] == ["AI Agent", "Prime Intellect", "Claude Code"]   # 'x' quá ngắn → bỏ
+
+
+def test_parse_clusters_strips_prompt_placeholder_brackets():
+    """LLM chép nguyên mẫu '### <Tên chủ đề>' → tên trang '<…>' (đã gặp ở radar-vault 2026-09)."""
+    text = _LLM_CLUSTERS_KW.replace("### ", "### **<", 1).replace("\n", ">**\n", 1)
+    assert radar._parse_clusters(text, 1)[0]["title"] == \
+        radar._parse_clusters(_LLM_CLUSTERS_KW, 1)[0]["title"]
 
 
 def test_parse_clusters_accepts_khoa_spelling_variant():

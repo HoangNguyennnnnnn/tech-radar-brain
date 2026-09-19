@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from secondbrain import wiki
+from secondbrain import vault_io, wiki
 
 
 def _page(vault: Path, name: str, body: str, **meta) -> None:
@@ -409,6 +409,14 @@ def test_index_summary_is_prose_not_title_echo(tmp_path: Path):
     line = next(ln for ln in text.splitlines() if "[[GraphRAG]]" in ln)
     assert "Kỹ thuật kết hợp" in line          # có câu mô tả thật
     assert line.strip() != "- [[GraphRAG]] — GraphRAG"   # không phải chỉ echo tên
+
+
+def test_lint_orphans_skip_archived_pages(tmp_path: Path):
+    # Archive = CỐ Ý rời đồ thị (temporal hygiene) → báo orphan là nhiễu.
+    _page(tmp_path, "Cũ", "tin một lần.")
+    _page(tmp_path, "Mới", "không ai trỏ tới.")
+    wiki.archive_page(tmp_path, "Cũ")
+    assert wiki.lint(tmp_path).orphans == ["Mới"]
 
 
 def test_lint_detects_orphan_and_broken(tmp_path: Path):
@@ -930,6 +938,22 @@ def test_supersede_claim_moves_old_to_history(tmp_path: Path):
     assert "## Đã thay thế (lịch sử)" in page and "~~Giá là 5 đô.~~" in page  # cũ giữ ở lịch sử
 
 
+def test_supersede_history_heading_is_line_anchored_and_one_line(tmp_path: Path):
+    # Hồi quy 2026-09-18: trang nhắc chuỗi '## Đã thay thế (lịch sử)' TRONG bảng → lịch sử bị chèn
+    # giữa bảng; claim nhiều dòng có '## …' → heading bị nhân đôi trong mục lịch sử.
+    wiki.write_page(tmp_path, "Z", (
+        "| Tool | Việc |\n|---|---|\n| `sup` | cũ vào `## Đã thay thế (lịch sử)` |\n\n"
+        "## 2. Query\n1. bước cũ\n"
+    ), page_type="guide")
+    wiki.supersede_claim(tmp_path, "Z", "## 2. Query\n1. bước cũ", "## 2. Query\n1. bước mới")
+    body = wiki.load_note(tmp_path / "_Wiki" / "Z.md").body
+    assert "| `sup` | cũ vào `## Đã thay thế (lịch sử)` |" in body      # bảng nguyên vẹn
+    assert [ln for ln in body.splitlines() if ln.startswith("## ")] == \
+        ["## 2. Query", "## Đã thay thế (lịch sử)"]                    # 0 heading rò vào lịch sử
+    hist = body.split("## Đã thay thế (lịch sử)\n")[1].strip()
+    assert hist.count("\n") == 0 and "~~## 2. Query ⏎ 1. bước cũ~~" in hist
+
+
 def test_pages_referencing_for_propagation(tmp_path: Path):
     _page(tmp_path, "Core", "trung tâm")
     _page(tmp_path, "User", "xem [[Core]] để biết")
@@ -1024,6 +1048,18 @@ def test_write_page_persists_aliases(tmp_path: Path):
     wiki.write_page(tmp_path, "Large Language Model", "mô hình", aliases=["LLM", "đại ngôn ngữ"])
     page = (tmp_path / "_Wiki" / "Large Language Model.md").read_text(encoding="utf-8")
     assert "aliases:" in page and "LLM" in page
+
+
+def test_write_page_update_keeps_unmanaged_meta(tmp_path: Path):
+    """Ghi đè thân trang (re-ingest/wiki_save) KHÔNG xoá summary/review_by/alias cũ."""
+    wiki.write_page(tmp_path, "Mem0", "bản 1", aliases=["mem-zero"])
+    pf = tmp_path / "_Wiki" / "Mem0.md"
+    vault_io.patch_frontmatter(pf, {"summary": "Lớp bộ nhớ cho agent.", "review_by": "2027-01-01"})
+    wiki.write_page(tmp_path, "Mem0", "bản 2", aliases=["Mem 0"], sources=["s1"])
+    meta = vault_io.load_note(pf).meta
+    assert meta["summary"] == "Lớp bộ nhớ cho agent." and str(meta["review_by"]) == "2027-01-01"
+    assert meta["aliases"] == ["mem-zero", "Mem 0"] and meta["sources"] == ["s1"]
+    assert "bản 2" in vault_io.load_note(pf).body
 
 
 # ── Autolink: quét cả vault, gắn [[link]] cho mention chưa nối ───────────────────
@@ -1254,6 +1290,27 @@ def test_lint_gate_flags_broken_link(tmp_path: Path):
     res = wiki.lint_gate([tmp_path])
     assert res["broken"] and any("Bóng Ma" in b for b in res["broken"])
     assert res["broken"][0].startswith(f"{tmp_path.name}: ")   # gắn tiền tố tên vault
+
+
+def test_lint_gate_blocks_unparseable_frontmatter(tmp_path: Path):
+    # 1 trang YAML hỏng làm SẬP iter_wiki_pages (search/lint/MCP) — gate phải CHẶN, không fail-open.
+    _page(tmp_path, "A", "ổn.")
+    (tmp_path / "_Wiki" / "Hỏng.md").write_text(
+        "---\naliases: [x]\n- mảnh list sót\n---\nthân\n", encoding="utf-8")
+    res = wiki.lint_gate([tmp_path])
+    assert res["invalid"] and "Hỏng.md" in res["invalid"][0]
+
+
+def test_lint_gate_flags_broken_cross_vault_deeplink(tmp_path: Path):
+    """Stub radar trỏ obsidian:// sang vault cá nhân; trang đích bị gộp/đổi tên → gate chặn."""
+    personal, radar = tmp_path / "vault", tmp_path / "radar"
+    _page(personal, "Transformer", "đích.")
+    _page(radar, "Ok", "[x](obsidian://open?vault=vault&file=_Wiki/Transformer.md)")
+    _page(radar, "Gãy", "[x](obsidian://open?vault=vault&file=_Wiki/Ki%E1%BA%BFn%20tr%C3%BAc.md)")
+    # vault ngoài cổng: bỏ qua
+    _page(radar, "Lạ", "[x](obsidian://open?vault=khac&file=_Wiki/Z.md)")
+    res = wiki.lint_gate([personal, radar])
+    assert res["broken"] == ["radar: Gãy → obsidian://vault/_Wiki/Kiến trúc.md"]
 
 
 def test_casefold_collisions_pure():
@@ -1620,6 +1677,57 @@ def test_merge_pages_zero_loss_redirect_and_clean(tmp_path: Path):
     assert wiki.lint(tmp_path).broken_links == []                    # 0 link gãy sau merge
 
 
+def test_merge_pages_redirects_every_spelling_and_keeps_old_names_resolvable(tmp_path: Path):
+    # Hồi quy (vault thật 2026-09-18): file drop tên 'Q- B' (safe_title đổi ':'), trang khác link
+    # '[[Q: B]]' → redirect cũ chỉ bắt đúng tên file → 4 link gãy. Alias drop cũng mất theo.
+    _page(tmp_path, "Keep", "Fact A.")
+    (tmp_path / "_Wiki" / "Q- B.md").write_text(
+        "---\ntype: concept\naliases: [QB]\n---\n=== PAGE: [[Keep]]\n== Tính năng ==\nFact B.\n",
+        encoding="utf-8")
+    _page(tmp_path, "R1", "Xem [[Q: B|chi tiết]] và [[q- b]].")
+    r = wiki.merge_pages(tmp_path, "Keep", "Q- B", apply=True)
+    assert r["refs"] == 2 and r["redirected"] == 2
+    assert "[[Keep|chi tiết]]" in wiki.load_note(tmp_path / "_Wiki" / "R1.md").body
+    keep = wiki.load_note(tmp_path / "_Wiki" / "Keep.md")
+    assert {"Q- B", "QB"} <= set(keep.meta["aliases"])               # tên cũ vẫn resolve
+    assert "=== PAGE" not in keep.body and "== Tính năng ==" not in keep.body   # artifact bị gỡ
+    assert "## Tính năng" in keep.body and "Fact B" in keep.body
+    assert wiki.lint(tmp_path).broken_links == []
+
+
+def test_rename_page_moves_content_and_redirects_every_spelling(tmp_path: Path):
+    # Trang 'HyDE (RAG)' thật ra viết về HM-RAG → đổi tên, link theo; tên cũ KHÔNG thành alias.
+    _page(tmp_path, "HyDE (RAG)", "# HyDE (RAG)\n\nHM-RAG là RAG đa tác nhân phân cấp.")
+    _page(tmp_path, "R", "Xem [[HyDE (RAG)]] và [[hyde (rag)|bản này]].")
+    assert wiki.rename_page(tmp_path, "HyDE (RAG)", "HM-RAG", apply=False)["refs"] == 2
+    r = wiki.rename_page(tmp_path, "HyDE (RAG)", "HM-RAG", apply=True)
+    assert r["redirected"] == 2 and not (tmp_path / "_Wiki" / "HyDE (RAG).md").exists()
+    new = wiki.load_note(tmp_path / "_Wiki" / "HM-RAG.md")
+    assert new.body.startswith("# HM-RAG") and "đa tác nhân" in new.body
+    assert "HyDE (RAG)" not in (new.meta.get("aliases") or [])
+    ref = wiki.load_note(tmp_path / "_Wiki" / "R.md").body
+    assert "Xem [[HM-RAG]] và [[HM-RAG|bản này]]." in ref
+    assert wiki.rename_page(tmp_path, "R", "HM-RAG")["error"].startswith("đã có trang")
+
+
+def test_rename_and_merge_redirect_cross_vault_deeplinks(tmp_path: Path):
+    # Stub radar trỏ obsidian:// sang vault cá nhân; đổi tên/gộp ở vault cá nhân phải kéo theo,
+    # không thì stub mở ra trang trống (gate chặn commit).
+    personal, radar = tmp_path / "vault", tmp_path / "radar"
+    _page(personal, "HyDE (RAG)", "# HyDE (RAG)\n\nHM-RAG.")
+    _page(personal, "Keep", "a")
+    _page(personal, "Drop", "b")
+    _page(radar, "Stub", f"[HyDE (RAG)]({wiki.deeplink('vault', 'HyDE (RAG)')}) · "
+                         f"[bản gộp]({wiki.deeplink('vault', 'Drop')})")
+    assert wiki.rename_page(personal, "HyDE (RAG)", "HM-RAG")["deeplinks"] == 1   # dry-run đếm
+    wiki.rename_page(personal, "HyDE (RAG)", "HM-RAG", apply=True)
+    wiki.merge_pages(personal, "Keep", "Drop", apply=True)
+    body = wiki.load_note(radar / "_Wiki" / "Stub.md").body
+    assert body.endswith(f"[HM-RAG]({wiki.deeplink('vault', 'HM-RAG')}) · "
+                         f"[bản gộp]({wiki.deeplink('vault', 'Keep')})")     # nhãn riêng giữ nguyên
+    assert wiki.lint_gate([personal, radar])["broken"] == []
+
+
 def test_merge_pages_dry_run_counts_only(tmp_path: Path):
     _page(tmp_path, "Keep", "a")
     _page(tmp_path, "Drop", "b")
@@ -1627,3 +1735,20 @@ def test_merge_pages_dry_run_counts_only(tmp_path: Path):
     r = wiki.merge_pages(tmp_path, "Keep", "Drop", apply=False)
     assert r["refs"] == 1 and "redirected" not in r
     assert (tmp_path / "_Wiki" / "Drop.md").exists()                 # dry-run KHÔNG xoá
+
+
+def test_query_context_search_ranks_before_weak_index_matches(tmp_path: Path, monkeypatch):
+    # Hồi quy (RAGAS 2026-09-18): index-first từng đặt trang khớp ÂM TIẾT chung ('ra','định','mới')
+    # TRƯỚC kết quả search → trang đúng bị đẩy khỏi top-k (recall trang-gold @5: 50% vs 100%).
+    from secondbrain import embeddings as emb
+
+    monkeypatch.setattr(emb, "embed", lambda ts, **kw: [[1.0, 0.0] for _ in ts])  # BM25 quyết
+    _page(tmp_path, "Mem0", "Mem0 chọn ADD, UPDATE hay NOOP khi ghi một fact mới vào bộ nhớ.")
+    for i in range(6):
+        # dòng index khớp 5 âm tiết (ra/quyết/định/ghi/mới) > trang đúng 4 (mem0/ghi/fact/mới),
+        # nhưng toàn từ PHỔ BIẾN → BM25 (IDF thấp) vẫn xếp trang đúng lên đầu.
+        _page(tmp_path, f"Nhiễu {i}", f"Ra quyết định ghi mới {i}: chủ đề khác hẳn.")
+    wiki.rebuild_index(tmp_path)
+    res = wiki.query_context(tmp_path, "Mem0 ra quyết định gì khi ghi một fact mới?", k=3)
+    assert res["pages"][0]["title"] == "Mem0"
+    assert len(res["index_matches"]) >= 6          # index vẫn trả về cho client, chỉ không lấn

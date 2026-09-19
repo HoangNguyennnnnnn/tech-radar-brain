@@ -590,17 +590,40 @@ class MCPServer:
                 ln.strip() for ln in content.splitlines() if ln.lstrip().startswith("#")
             ][:40]
             words = len(content.split())
-            min_pages = 3 if (words > 600 or len(outline) >= 3) else (2 if words > 200 else 1)
+            # Sizing guide — dựa trên thực tế vault (HippoRAG→15, WiCER→15, MRL→8, RAGAS→2)
+            # và research SOTA (Proposition Chunking, HiRAG concept-level granularity):
+            # <200w → 1 trang; 200–600w → 2 trang; 600–2000w → 3; 2000–5000w → 5; >5000w → 8
+            if words > 5000:
+                min_pages = 8
+            elif words > 2000:
+                min_pages = 5
+            elif words > 600 or len(outline) >= 3:
+                min_pages = 3
+            elif words > 200:
+                min_pages = 2
+            else:
+                min_pages = 1
             return {
                 "action": "delegate_to_agent",
                 "client": host,
                 "message": (
                     f"{host} quản lý LLM nên wiki_ingest KHÔNG tự gọi API (.env). "
                     "Bạn tự làm theo 4 BƯỚC:\n"
-                    "1) PHÂN RÃ: tách nguồn thành NHIỀU trang — mỗi entity/khái niệm "
-                    "đáng-tra-cứu-lại = 1 trang RIÊNG (type concept hoặc entity). Dùng "
-                    f"source_outline làm khung; nguồn này nên ≥{min_pages} trang. "
-                    "ĐỪNG nhồi tất cả vào 1 trang.\n"
+                    f"1) PHÂN RÃ (concept-level, KHÔNG theo section): tách nguồn thành "
+                    f"NHIỀU trang — nguồn này nên ≥{min_pages} trang. "
+                    "QUY TẮC 7 TIÊU CHÍ cho mỗi concept X tìm thấy:\n"
+                    "   a) Reusability: nguồn KHÁC có thể nhắc X? → tách\n"
+                    "   b) Đã tồn tại: X có trang rồi → UPDATE (wiki_update), KHÔNG tạo mới\n"
+                    "   c) Named: X có tên riêng (method/dataset/tool)? → tách\n"
+                    "   d) Kích thước: đủ ≥300 từ cho 1 trang? Nếu <300 → giữ trong anchor\n"
+                    "   e) Source count: chỉ 1 nguồn nói về X → GIỮ trong anchor; "
+                    "≥2 nguồn → tách riêng (grow on demand)\n"
+                    "   f) Scope: tổng quát → tách; cụ thể cho nguồn → giữ\n"
+                    "   g) Graph hub: X sẽ là hub (nhiều link) hay leaf?\n"
+                    "   Scoring ≥4 'tách' → tách riêng. "
+                    "LOẠI TRANG: A=Anchor (luôn có), B=Sub-concept, C=Entity, D=Update, E=NOOP.\n"
+                    "   ANTI-PATTERN CẤM: 1 paper=1 trang | tách theo section | "
+                    "mỗi claim=1 trang | copy nguyên text.\n"
                     "2) ĐỐI CHIẾU (ADD/UPDATE/NOOP — Mem0): với MỖI khái niệm soi existing_pages. "
                     "CHƯA có → ADD (wiki_save trang mới). ĐÃ có trang → đừng tạo trùng: hoặc "
                     "wiki_query đọc trang cũ rồi wiki_save body ĐÃ TÍCH HỢP, hoặc wiki_update "

@@ -194,6 +194,9 @@ def compile_prompt_from_facts(
     return (
         "Bạn là người bảo trì wiki theo pattern LLM-Wiki (Karpathy). "
         "Biên dịch các FACT dưới đây thành 1 HOẶC NHIỀU trang wiki liên kết chéo.\n"
+        "- 1 trang Anchor (chủ đề chính). Trang Sub-concept riêng khi: "
+        "Reusability ✅ + Named ✅ + ≥300 từ + Scope tổng quát (≥3/4 → tách). "
+        "KHÔNG tách theo section, KHÔNG mỗi claim=1 trang.\n"
         "- TÍCH HỢP **MỌI** fact vào narrative tiếng Việt — không bỏ sót số liệu/công thức/tên.\n"
         "- CẤM tạo header `## Facts`, `## Narrative`, `## Extracted facts` (dump list).\n"
         "- Chia `##` theo CHỦ ĐỀ (Phương pháp, Kết quả, Liên quan…), không theo pipeline.\n"

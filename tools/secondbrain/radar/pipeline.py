@@ -1,0 +1,133 @@
+"""`synthesize_notes`: gom tin mới thành chủ đề (LLM) → ghi 2 lớp → relink → decay."""
+
+from __future__ import annotations
+
+from datetime import date
+from pathlib import Path
+
+from .feeds import _recent_radar_records, logger
+from .links import _relink_inline_sources, backfill_aliases, relink_pages
+from .notes import (
+    _DETAIL_SUFFIX,
+    _LINK_GATE,
+    _NOTES_PROMPT,
+    _archive_cold_topics,
+    _parse_clusters,
+    _render_raw_note,
+    _upsert_summary_note,
+    _write_detail_note,
+)
+from .topics import _existing_summary_index, _match_existing_topic
+from .trends import _build_trending_topics
+
+
+def synthesize_notes(
+    vault: str | Path, *, limit: int = 40, analyze: bool = True, link: bool = True,
+    decay_days: int = 21, archive_days: int = 60, batch_size: int = 60,
+) -> dict:
+    """Đọc tin radar gần đây → AI GOM thành topic note (CHỈ thông tin, không ý tưởng KD).
+
+    HAI LỚP mỗi chủ đề: note TÓM TẮT 'Radar — X' (chắt lọc Điểm chính) link sang note CHI TIẾT
+    'Radar — X (chi tiết)' (bản tổng hợp đầy đủ). Cả hai do AI quản lý trong _Wiki.
+    Phân tích theo LÔ ``batch_size`` tin/lần gọi (tránh 1 prompt quá lớn rớt mạng) → phủ HẾT tin;
+    chủ đề trùng giữa các lô được UPSERT gộp lại; chủ đề tái xuất CẬP NHẬT thay vì tạo trùng.
+    ``decay_days`` chủ đề nguội rơi khỏi 'Bảng tin nổi cộm'; ``archive_days`` quá lâu → archived.
+    Offline/quota → fallback note thô 1 tin (giữ thông tin).
+    """
+    from .. import capture, wiki
+
+    recs = _recent_radar_records(vault, limit)
+    if not recs:
+        return {"error": "chưa có tin radar — chạy `sb radar crawl` trước"}
+    today = date.today().isoformat()
+    wdir = wiki.wiki_dir(vault)
+    wdir.mkdir(parents=True, exist_ok=True)
+    created: list[str] = []
+    updated = archived = 0
+    mode = "raw"
+    if analyze:
+        from .. import llm
+        seen: set[str] = set()
+        existing_index = _existing_summary_index(wdir)   # chủ đề đã có → khớp về, không tạo trùng
+        for start in range(0, len(recs), max(batch_size, 1)):   # chia lô → tránh call quá lớn
+            batch = recs[start:start + max(batch_size, 1)]
+            # ~1500 ký tự/tin: đủ để AI gom + phân tích; ≤60 tin gọn trong 1 lần gọi nên chủ đề
+            # KHÔNG bị tách trùng giữa các lô (full nội dung vẫn nằm ở 00_Inbox).
+            digest = "\n".join(
+                f"{i + 1}. {r['title']} — {r['summary'][:1500]}" for i, r in enumerate(batch)
+            )
+            try:
+                clusters = _parse_clusters(
+                    llm.complete(_NOTES_PROMPT.format(digest=digest), task="cheap"), len(batch)
+                )
+            except Exception as e:  # noqa: BLE001 — lô lỗi không chặn lô khác
+                logger.warning(f"radar notes: lô {start // max(batch_size, 1)} lỗi ({e})")
+                continue
+            for c in clusters:
+                canon = _match_existing_topic(c["title"], c.get("points"), existing_index,
+                                              register=True)
+                if canon:                        # tái xuất → gắn về note cũ (không tạo trùng)
+                    c = {**c, "title": canon}
+                # Chuẩn hoá link LLM tự bịa ([[Tin N]]/[[arXiv:ID]]) → [[raw-slug]] NGAY khi sinh
+                c = {**c,
+                     "points": _relink_inline_sources(c.get("points"), batch=batch),
+                     "detail": _relink_inline_sources(c.get("detail"), batch=batch)}
+                # canonical_title: ngăn case-collision (LLM tạo 'Radar — X' rồi 'Radar — x')
+                stem = wiki.canonical_title(vault, wiki.safe_title(f"Radar — {c['title']}"))
+                srcs = [batch[i - 1] for i in c["articles"]]
+                detail_stem = (
+                    wiki.canonical_title(
+                        vault, wiki.safe_title(f"Radar — {c['title']}{_DETAIL_SUFFIX}"))
+                    if c.get("detail") else None
+                )
+                if _upsert_summary_note(wdir, stem, detail_stem, c, srcs, today) == "update":
+                    updated += 1
+                if detail_stem:             # bản chi tiết đi kèm (note tóm tắt link sang)
+                    _write_detail_note(wdir, detail_stem, stem, c, srcs, today)
+                if stem not in seen:        # chủ đề trùng giữa các lô → đã gộp, không đếm lại
+                    seen.add(stem)
+                    created.append(stem)
+        mode = "llm" if created else "raw"
+    if mode == "llm":                         # có phân tích → decay + bảng nổi cộm
+        archived = _archive_cold_topics(vault, today, archive_days=archive_days)
+        _build_trending_topics(vault, today, decay_days=decay_days)
+        relink_pages(vault, apply=True)       # dọn link bịa còn sót ở trang KHÔNG regenerate lô này
+    elif not analyze:                         # --no-analyze: chủ ý lấy note thô 1 tin/file
+        for r in recs:
+            stem = wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}")
+            (wdir / f"{stem}.md").write_text(_render_raw_note(r, today), "utf-8")
+            created.append(stem)
+    else:                                     # analyze=True nhưng LLM lỗi toàn bộ lô (vd 503)
+        logger.warning("radar notes: mọi lô LLM lỗi → GIỮ topic note cũ, không tạo note thô")
+        wiki.log_event(vault, "radar", "0 note", "→ LLM tạm lỗi, giữ note cũ")
+        return {
+            "error": "LLM tạm lỗi (vd 503 quá tải) — giữ note cũ, thử lại sau",
+            "mode": "raw", "notes": 0, "updated": 0, "archived": 0, "linked": 0, "titles": [],
+        }
+    wiki.rebuild_index(vault)
+    wiki.log_event(
+        vault, "radar", f"{len(created)} note",
+        f"→ mode={mode} · {updated} cập nhật · {archived} archived",
+    )
+    linked = 0
+    if link and mode == "llm":                # nối topic note tương tự (cosine); offline → bỏ
+        for t in created:
+            try:
+                linked += len(wiki.evolve_neighbors(vault, t))
+            except Exception:  # noqa: BLE001 — không có model/offline → không nối, không sập
+                break
+    wikilinks = 0
+    if link and mode == "llm":                # từ khoá → [[link]] kiểu Wikipedia (0 LLM)
+        try:
+            from .. import wikilink
+
+            backfill_aliases(vault)           # trang cũ chưa có alias → suy từ tiêu đề
+            wikilinks = wikilink.run(
+                vault, apply=True, review=False, gate=_LINK_GATE,
+            )["links"]
+        except Exception as e:  # noqa: BLE001 — thiếu dep/model → bỏ qua, không chặn notes
+            logger.warning(f"radar autolink bỏ qua ({e})")
+    return {
+        "notes": len(created), "mode": mode, "updated": updated, "archived": archived,
+        "linked": linked, "wikilinks": wikilinks, "titles": created,
+    }

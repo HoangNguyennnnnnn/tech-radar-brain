@@ -296,4 +296,6 @@ def run_wizard() -> None:
     c.print("\n[bold green]✅ Xong![/] Hằng ngày: [bold]chat với Claude Desktop[/] "
             "(nói 'trong bộ não có gì về X?') · bấm [bold]🧠 Bộ Não[/] để mở "
             "bản đồ kiến thức trong [bold]Obsidian[/].\n"
-            "[dim]Claude Desktop cần khởi động lại 1 lần để nhận kết nối bộ não.[/]\n")
+            "[dim]Claude Desktop cần khởi động lại 1 lần để nhận kết nối bộ não.[/]\n"
+            "Lưu bài web 1 phím: cài [bold]Obsidian Web Clipper[/] + import template "
+            "[bold]docs/web-clipper/second-brain.json[/] — hướng dẫn: docs/web-clipper.md\n")

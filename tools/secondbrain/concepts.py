@@ -10,11 +10,11 @@ Trang tự-sinh mang ``status=draft`` (chờ duyệt) — không để LLM bịa
 
 from __future__ import annotations
 
-import json
 import logging
 import re
-import urllib.parse
 from pathlib import Path
+
+from .llm import parse_json
 
 logger = logging.getLogger("secondbrain.concepts")
 
@@ -39,17 +39,8 @@ Trả về CHỈ JSON (KHÔNG kèm ```), một mảng:
 
 
 def _parse_json_array(text: str) -> list[dict]:
-    """Bóc JSON array từ output LLM (chịu được ``` fence + rác quanh)."""
-    t = text.strip()
-    if t.startswith("```"):
-        t = re.sub(r"^```[a-zA-Z]*\n?|\n?```$", "", t).strip()
-    m = re.search(r"\[.*\]", t, re.S)
-    if not m:
-        return []
-    try:
-        data = json.loads(m.group(0))
-    except Exception:  # noqa: BLE001 — JSON hỏng → coi như rỗng, không sập
-        return []
+    """Trang {title, body} từ JSON array trong output LLM; hỏng/thiếu → []."""
+    data = parse_json(text, list) or []
     return [d for d in data if isinstance(d, dict) and d.get("title") and d.get("body")]
 
 
@@ -90,12 +81,49 @@ def _radar_stub_body(title: str, full_body: str, personal_vault: str | Path) -> 
     from . import wiki
 
     first = wiki._first_prose(full_body) or f"Khái niệm **{title}** (xuất hiện trong tin radar)."
-    vault_name = Path(personal_vault).name
-    rel = f"_Wiki/{title}.md"
-    uri = (f"obsidian://open?vault={urllib.parse.quote(vault_name)}"
-           f"&file={urllib.parse.quote(rel)}")
+    uri = wiki.deeplink(Path(personal_vault).name, title)
     return (f"{first}\n\n> 📖 Trang đầy đủ trong **bộ não cá nhân**: [{title}]({uri})\n\n"
             f"*(Stub tự-sinh — khái niệm nổi trong tin radar, nối tới bộ não chính.)*")
+
+
+def _summary(body: str, limit: int = 200) -> str:
+    """Câu ĐẦU của định nghĩa (0 LLM) → frontmatter `summary` (dòng catalog index + profile T1)."""
+    from . import wiki
+
+    first = _strip_wikilinks(wiki._first_prose(body))
+    sent = re.split(r"(?<=[.!?])\s", first, maxsplit=1)[0]
+    return sent if len(sent) <= limit else sent[:limit].rsplit(" ", 1)[0] + "…"
+
+
+HUB_TITLE = "Bản đồ — Khái niệm nền"
+_RADAR_MOC = "Bản đồ — Tech Radar"
+
+
+def refresh_concept_hub(radar_vault: str | Path, *, apply: bool = True) -> dict:
+    """MOC liệt kê MỌI stub khái niệm của radar (0 LLM) — lối vào cho stub mà tin radar chỉ nhắc
+    trong heading/link (cascade không nối được) → stub không mồ côi. IDEMPOTENT: danh mục không
+    đổi thì không ghi (job đêm không tạo diff/`updated` mới mỗi ngày). `changed` báo có cần ghi."""
+    from . import wiki
+
+    stubs = [p for p in wiki.iter_wiki_pages(radar_vault)
+             if "concept-stub" in (p.meta.get("tags") or [])]
+    if not stubs:
+        return {"page": None, "stubs": 0, "changed": False}
+    rows = "\n".join(
+        f"- [[{p.title}]] — {str(p.meta.get('summary') or '').strip() or _summary(p.body)}"
+        for p in sorted(stubs, key=lambda p: p.title.casefold()))
+    body = ("> Khái niệm/thực thể hay xuất hiện trong tin radar. Mỗi trang là STUB ngắn trỏ sang "
+            "trang đầy đủ trong **bộ não cá nhân**. Tự sinh bởi `sb radar concepts` — đừng sửa tay."
+            f"\n\n## Danh mục ({len(stubs)})\n\n{rows}")
+    if (wiki.wiki_dir(radar_vault) / f"{_RADAR_MOC}.md").exists():   # link gãy sẽ bị gỡ khi ghi
+        body += f"\n\nXem thêm: [[{_RADAR_MOC}]]"
+    page = wiki.wiki_dir(radar_vault) / f"{HUB_TITLE}.md"
+    old = wiki.load_note(page).body.strip() if page.exists() else ""
+    changed = old != f"# {HUB_TITLE}\n\n{body}".strip()
+    if changed and apply:
+        wiki.write_page(radar_vault, HUB_TITLE, body, page_type="moc", status="evergreen",
+                        tags=["type/moc", "domain/radar"])
+    return {"page": str(page), "stubs": len(stubs), "changed": changed}
 
 
 def grow_concepts(
@@ -122,7 +150,7 @@ def grow_concepts(
         rep["digest_preview"] = digest[:1600]
         return rep
 
-    from . import llm, wikilink
+    from . import llm, vault_io, wikilink
 
     prompt = _CONCEPT_PROMPT.format(
         digest=digest, existing=", ".join(sorted(existing))[:2500], cap=cap)
@@ -138,16 +166,23 @@ def grow_concepts(
         aliases = [str(a).strip() for a in (c.get("aliases") or []) if str(a).strip()]
         body = str(c["body"]).strip()
         # 1) Vault CÁ NHÂN: trang khái niệm ĐẦY ĐỦ (draft, bỏ [[link]] radar tránh dangling).
-        wiki.write_page(personal_vault, title, _strip_wikilinks(body), page_type="concept",
-                        status="draft", aliases=aliases, tags=["type/concept", "auto-concept"])
         # 2) Kho RADAR: STUB trỏ về (để [[title]] trong radar resolve; title luôn qua df-filter).
-        wiki.write_page(radar_vault, title, _radar_stub_body(title, body, personal_vault),
-                        page_type="concept", status="draft", aliases=aliases,
-                        tags=["type/concept", "concept-stub"])
+        # Cả hai có `summary` ngay (lint _SCHEMA §2.4 không báo thiếu, index có dòng catalog).
+        for vault, text, tag in (
+            (personal_vault, _strip_wikilinks(body), "auto-concept"),
+            (radar_vault, _radar_stub_body(title, body, personal_vault), "concept-stub"),
+        ):
+            res = wiki.write_page(vault, title, text, page_type="concept", status="draft",
+                                  aliases=aliases, tags=["type/concept", tag])
+            if summary := _summary(body):
+                vault_io.patch_frontmatter(res["page"], {"summary": summary})
         rep["created"].append(title)
         existing.add(title.lower())
+    if rep["created"]:                              # index đọc `summary` vừa patch
+        wiki.rebuild_index(personal_vault)
+        refresh_concept_hub(radar_vault)            # write_page → rebuild index radar
 
-    if rep["created"] and autolink:                 # nối mọi lần nhắc → trang concept/stub vừa tạo
+    if rep["created"] and autolink:                # nối mọi lần nhắc → trang concept/stub vừa tạo
         try:
             wikilink.run(radar_vault, apply=True, review=False, gate=0.50)
             wikilink.run(personal_vault, apply=True, review=False)

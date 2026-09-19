@@ -13,11 +13,6 @@ AGENT_HOSTED_LLM_MODELS = frozenset({
     "antigravity", "cursor", "claude-code", "claude-desktop", "windsurf", "agent", "ide",
 })
 
-KNOWN_MCP_CLIENTS = frozenset({
-    "antigravity", "cursor", "claude-code", "claude-desktop", "windsurf",
-})
-
-
 def mcp_client() -> str | None:
     """Client đang spawn MCP server, hoặc None nếu CLI/web."""
     explicit = (os.environ.get("SB_MCP_CLIENT") or "").strip().lower()

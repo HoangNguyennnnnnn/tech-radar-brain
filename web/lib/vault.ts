@@ -111,15 +111,24 @@ export function obsidianOpenUrl(vaultName: string, relPath?: string): string {
   return relPath ? `${base}&file=${encodeURIComponent(relPath)}` : base;
 }
 
+// Thư mục nguồn thô: 00_Inbox + Clippings (thư mục mặc định của Obsidian Web Clipper).
+export const INBOX_DIRS = ["00_Inbox", "Clippings"];
+
 async function findRaw(vaultDir: string, safe: string): Promise<string | null> {
-  const inbox = path.resolve(path.join(vaultDir, "00_Inbox"));
-  const direct = path.join(inbox, safe + ".md");
-  try {
-    await fs.access(direct);
-    return direct;
-  } catch {
-    /* quét đệ quy: tên có thể ở subfolder */
+  for (const dir of INBOX_DIRS) {
+    const inbox = path.resolve(path.join(vaultDir, dir));
+    const direct = path.join(inbox, safe + ".md");
+    try {
+      await fs.access(direct);
+      return direct;
+    } catch {
+      /* quét đệ quy: tên có thể ở subfolder */
+    }
+    const found = await walk(inbox);
+    if (found) return found;
   }
+  return null;
+
   async function walk(d: string): Promise<string | null> {
     let entries;
     try {
@@ -138,7 +147,6 @@ async function findRaw(vaultDir: string, safe: string): Promise<string | null> {
     }
     return null;
   }
-  return walk(inbox);
 }
 
 function extractSourceUrl(fm: Record<string, string>, body: string): string | undefined {

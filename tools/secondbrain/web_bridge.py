@@ -198,10 +198,11 @@ def handle(req: dict) -> dict[str, Any]:
         import re as _re
 
         import frontmatter
-        inbox = Path(vault) / "00_Inbox"
+
+        from .vault_io import inbox_files
         limit = int(req.get("limit") or 300)
-        files = sorted(inbox.glob("*.md"), key=lambda p: p.stat().st_mtime, reverse=True) \
-            if inbox.is_dir() else []
+        # 00_Inbox + Clippings (Obsidian Web Clipper) — clip từ trình duyệt hiện ngay để nạp
+        files = sorted(inbox_files(vault), key=lambda p: p.stat().st_mtime, reverse=True)
         # frontmatter wiki_status HOẶC ledger key canonical (không phụ thuộc CWD)
         done_flags = [wiki.is_source_ingested(vault, f) for f in files]
         total = len(files)
@@ -319,7 +320,8 @@ def handle(req: dict) -> dict[str, Any]:
                 head = _sub_template(tmpl.read_text(encoding="utf-8"), "")
             else:
                 label = _KIND_SLUG.get(kind, "")
-                head = f"---\ntype: note\ndate: {today}\n---\n\n# {today} {label}\n"
+                head = (f"---\ntype: note\ndate: {today}\ncreated: {today}\ntags: [note]\n"
+                        f"status: draft\nconfidence: medium\n---\n\n# {today} {label}\n")
             fp.write_text(head, encoding="utf-8")
         with fp.open("a", encoding="utf-8") as f:
             f.write("\n\n" + block + "\n")

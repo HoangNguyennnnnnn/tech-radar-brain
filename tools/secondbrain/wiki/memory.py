@@ -1,0 +1,392 @@
+"""Cập nhật bộ nhớ kiểu Mem0/A-MEM: add/update/noop, merge zero-loss, supersede, evolve."""
+
+from __future__ import annotations
+
+import datetime
+import re
+from pathlib import Path
+
+from .. import wiki as _w  # tra qua package → monkeypatch còn hiệu lực
+from ..vault_io import Note, load_note, save_note
+from .base import (
+    _NAV_TYPES,
+    DEEPLINK_RE,
+    deeplink,
+    deeplink_target,
+    iter_wiki_pages,
+    log_event,
+    sibling_vaults,
+    wiki_dir,
+)
+from .pages import (
+    LinkSanitizeCtx,
+    _strip_leading_frontmatter,
+    build_link_sanitize_ctx,
+    rebuild_index,
+    resolve_link_target,
+    safe_title,
+    sanitize_wikilinks,
+    strip_ingest_artifacts,
+    write_page,
+)
+from .retrieval import _link_graph
+from .text import _MATH_RE, _NUM_RE, _content_words, _norm_text
+
+
+def save_page(
+    vault: str | Path, title: str, body: str, *,
+    sources: list[str] | None = None, aliases: list[str] | None = None,
+) -> dict:
+    """Query → file back: lưu câu trả lời/phân tích thành trang wiki mới (compounding).
+
+    ``aliases``: tên đồng nghĩa/viết tắt (vd 'AI') → link [[AI]] tự quy về trang này (alias-aware).
+    """
+    decision = resolve_action(vault, title, body=body)
+    target = decision["target"]
+    if decision["action"] == "noop":
+        res = {"page": str(wiki_dir(vault) / f"{target}.md"), "action": "noop", "title": target}
+        log_event(vault, "save", title, f"→ NOOP [[{target}]]")
+    elif decision["action"] == "update":
+        res = merge_page(vault, target, body, sources=sources)
+        log_event(vault, "save", title, f"→ UPDATE [[{target}]] ({res['action']})")
+    else:
+        res = write_page(vault, title, body, sources=sources, page_type="note", aliases=aliases)
+        log_event(vault, "save", title, f"→ [[{res['title']}]] ({res['action']})")
+    res["decision"] = decision["action"]
+    return res
+
+
+def resolve_action(vault: str | Path, title: str, *, body: str = "") -> dict:
+    """Quyết định ADD / UPDATE / NOOP cho 1 concept (Mem0-style), 0 LLM.
+
+    - Trùng tên (sau safe_title): NOOP nếu nội dung mới đã nằm trong trang cũ, ngược lại UPDATE.
+    - Khớp mờ trang đã có (alias / viết tắt 'AI'↔'Artificial Intelligence' / ký hiệu '&'↔'and' /
+      difflib ≥ 0.9): UPDATE vào trang đó → tránh tách đôi 1 khái niệm thành trang trùng.
+    - Còn lại: ADD. Trả {"action", "target"} với target = trang đích khi UPDATE.
+    """
+    pages = list(iter_wiki_pages(vault))
+    by_title = {p.title: p for p in pages}
+    title_s = safe_title(title)
+    if title_s in by_title:
+        if body and _norm_text(body) in _norm_text(by_title[title_s].body):
+            return {"action": "noop", "target": title_s}
+        return {"action": "update", "target": title_s}
+    target = resolve_link_target(vault, title, pages=pages)
+    if target:
+        return {"action": "update", "target": target}
+    return {"action": "add", "target": title_s}
+
+
+def _novel_blocks(existing_body: str, addition: str, *, contain: float = 0.82) -> str:
+    """Giữ CHỈ đoạn MỚI trong ``addition`` so với ``existing_body`` (0-LLM, chống lặp block).
+
+    Đoạn bị coi TRÙNG (bỏ) khi ≥``contain`` từ-có-nghĩa của nó ĐÃ nằm trong trang cũ, HOẶC gần
+    y hệt (norm-text là con của trang cũ). Thiên về GIỮ (zero-loss): đoạn mang SỐ benchmark mới
+    hoặc CÔNG THỨC $…$ mới → luôn giữ (chống mất định lượng — đúng nỗi lo mất eval/công thức).
+    Rỗng trả về ⇒ caller (merge_page) coi như noop, không dán '## Cập nhật' thừa.
+    """
+    ex_words = _content_words(existing_body)
+    ex_nums = set(_NUM_RE.findall(existing_body))
+    ex_math = set(_MATH_RE.findall(existing_body))
+    ex_norm = _norm_text(existing_body)
+    kept: list[str] = []
+    for block in re.split(r"\n\s*\n", addition):
+        b = block.strip()
+        if not b:
+            continue
+        words = _content_words(b)
+        if not words:                                  # thuần ký hiệu/heading → giữ (rẻ, vô hại)
+            kept.append(b)
+            continue
+        if (set(_NUM_RE.findall(b)) - ex_nums) or (set(_MATH_RE.findall(b)) - ex_math):
+            kept.append(b)                             # có số/công thức MỚI → giữ chắc (zero-loss)
+            continue
+        overlap = len(words & ex_words) / len(words)
+        if overlap >= contain or _norm_text(b) in ex_norm:
+            continue                                   # trùng nghĩa (đã có ≥82% từ) → bỏ
+        kept.append(b)
+    return "\n\n".join(kept)
+
+
+def merge_page(
+    vault: str | Path,
+    title: str,
+    new_body: str,
+    *,
+    sources: list[str] | None = None,
+    contradicts: str | None = None,
+    link_ctx: LinkSanitizeCtx | None = None,
+) -> dict:
+    """UPDATE an toàn (A-MEM): KHÔNG ghi đè — append section có ngày + hợp nhất sources.
+
+    Giữ nguyên fact cũ (chống mất mát), thêm tri thức mới phía dưới. Tích hợp 'thông minh'
+    (viết lại gọn) là việc của agent qua wiki_save; merge_page là primitive an toàn mặc định.
+
+    `contradicts`: nếu thông tin mới TRÁI với claim cũ → chèn callout '⚠️ Mâu thuẫn' (Obsidian)
+    trích claim cũ + mới để lint bắt được + người duyệt (không tự ý quyết bên nào đúng).
+    """
+    title = safe_title(title)
+    page_file = wiki_dir(vault) / f"{title}.md"
+    if not page_file.exists():
+        return write_page(
+            vault, title, new_body, sources=sources, page_type="concept", link_ctx=link_ctx,
+        )
+    existing = load_note(page_file)
+    today = datetime.date.today().isoformat()
+    ctx = link_ctx or build_link_sanitize_ctx(vault, extra_titles=[title])
+    addition = sanitize_wikilinks(
+        strip_ingest_artifacts(_strip_leading_frontmatter(new_body)).strip(),
+        page_title=title,
+        allowed=ctx.allowed | {title},
+        alias_map=ctx.alias_map,
+    )
+    if addition.startswith("#"):                      # bỏ H1 lặp tiêu đề (CHỈ H1, giữ ##…)
+        addition = re.sub(r"^#(?!#).*\n+", "", addition, count=1)
+    merged_sources = list(dict.fromkeys((existing.meta.get("sources") or []) + (sources or [])))
+    meta = dict(existing.meta)
+    meta.update(sources=merged_sources, source_count=len(merged_sources), updated=today)
+    if contradicts:
+        section = (
+            f"\n\n> [!warning] Mâu thuẫn (cần người duyệt) [{today}]\n"
+            f"> **Claim cũ:** {contradicts.strip()}\n"
+            f"> **Claim mới:** {addition}\n"
+        )
+        action = "conflict"
+    else:
+        # 0-LLM chống lặp: chỉ giữ đoạn THẬT SỰ mới so với trang cũ. Không còn gì mới → noop
+        # (đây là gốc của bệnh 6 block '## Cập nhật' lặp lại cùng 1 khái niệm).
+        addition = _novel_blocks(existing.body, addition)
+        if not addition.strip():
+            return {"page": str(page_file), "action": "noop", "title": title}
+        section = f"\n\n## Cập nhật [{today}]\n\n{addition}\n"
+        action = "merged"
+    # Quét lại toàn thân: gỡ self-link / dangling cũ còn sót từ lần ghi trước.
+    body = sanitize_wikilinks(
+        existing.body.rstrip() + section,
+        page_title=title,
+        allowed=ctx.allowed | {title},
+        alias_map=ctx.alias_map,
+    )
+    save_note(Note(path=page_file, meta=meta, body=body))
+    rebuild_index(vault)
+    log_event(vault, "update", title, f"→ {action} ({len(merged_sources)} nguồn)")
+    return {"page": str(page_file), "action": action, "title": title}
+
+
+def supersede_claim(
+    vault: str | Path, title: str, old_claim: str, new_claim: str,
+    *, sources: list[str] | None = None,
+) -> dict:
+    """Thông tin mới ĐÈ thông tin cũ — AN TOÀN: thay claim cũ bằng mới trong thân chính, ĐỒNG THỜI
+    lưu claim cũ vào mục '## Đã thay thế (lịch sử)' (gạch ngang + ngày). Không mất provenance.
+
+    Dùng khi claim cũ SAI/lỗi thời (khác merge_page = bổ sung). 0 LLM (thao tác chuỗi).
+    """
+    title = safe_title(title)
+    page_file = wiki_dir(vault) / f"{title}.md"
+    if not page_file.exists():
+        return {"error": f"không có trang [[{title}]]"}
+    note = load_note(page_file)
+    today = datetime.date.today().isoformat()
+    old, new = old_claim.strip(), new_claim.strip()
+    found = bool(old) and old in note.body
+    body = note.body.replace(old, new, 1) if found else note.body
+    if not found:                                     # không thấy claim cũ → thêm mới vào cuối
+        body = body.rstrip() + f"\n\n{new}\n"
+    # Mục lịch sử là 1 bullet 1 dòng: claim nhiều dòng (heading/bảng) gộp bằng ' ⏎ ' — để nguyên
+    # thì '## …' trong claim thành heading mới, '| … |' vỡ bảng.
+    def _one_line(s: str) -> str:
+        return " ⏎ ".join(ln.strip() for ln in s.splitlines() if ln.strip())
+
+    hist_entry = f"- [{today}] ~~{_one_line(old)}~~ → {_one_line(new)}"
+    # Heading PHẢI đứng đầu dòng — trang có thể nhắc chuỗi này trong bảng/inline code.
+    m = re.search(r"^## Đã thay thế \(lịch sử\)[ \t]*$", body, re.M)
+    if m:
+        body = f"{body[:m.end()]}\n{hist_entry}{body[m.end():]}"
+    else:
+        body = body.rstrip() + f"\n\n## Đã thay thế (lịch sử)\n{hist_entry}\n"
+    meta = dict(note.meta)
+    meta["sources"] = list(dict.fromkeys((meta.get("sources") or []) + (sources or [])))
+    meta["source_count"] = len(meta["sources"])
+    meta["updated"] = today
+    save_note(Note(path=page_file, meta=meta, body=body))
+    rebuild_index(vault)
+    log_event(vault, "supersede", title, "→ claim cũ chuyển vào lịch sử")
+    return {
+        "page": str(page_file), "action": "superseded", "title": title, "found_old": bool(found),
+    }
+
+
+_LINK_RE = re.compile(r"\[\[([^\]|#]+)([^\]]*)\]\]")    # group1 đích, group2 '#heading'/'|nhãn'
+
+
+def _redirect_links(vault: str | Path, old_t: str, new_t: str, *, apply: bool) -> int:
+    """Đổi mọi [[old…]] → [[new…]] khắp _Wiki (giữ #heading/|nhãn), trả số link. Khớp MỌI cách
+    viết tên cũ: '[[A: B]]' (file là 'A- B' do safe_title), khác hoa/thường.
+    `apply=False`: chỉ đếm."""
+    def is_old(m: re.Match[str]) -> bool:
+        return safe_title(m.group(1)).casefold() == old_t.casefold()
+
+    total = 0
+    for f in wiki_dir(vault).glob("*.md"):
+        text = f.read_text("utf-8")
+        if (n := sum(1 for m in _LINK_RE.finditer(text) if is_old(m))) and apply:
+            f.write_text(_LINK_RE.sub(
+                lambda m: f"[[{new_t}{m.group(2)}]]" if is_old(m) else m.group(0), text),
+                encoding="utf-8")
+        total += n
+    return total
+
+
+def _redirect_deeplinks(vault: str | Path, old_t: str, new_t: str, *, apply: bool) -> int:
+    """Link CHÉO VAULT (stub radar `[nhãn](obsidian://…vault=<vault này>&file=_Wiki/<old>.md)`)
+    → trỏ `new`; nhãn trùng tên cũ đổi theo. Vault anh em không thấy [[link]] redirect nên phải
+    sửa riêng, không thì stub mở ra trang trống. `apply=False`: chỉ đếm."""
+    name = Path(vault).resolve().name
+
+    def is_old(m: re.Match[str]) -> bool:
+        v, rel = deeplink_target(m)
+        return v == name and Path(rel).stem.casefold() == old_t.casefold()
+
+    def new_link(m: re.Match[str]) -> str:
+        label = new_t if m.group(1).casefold() == old_t.casefold() else m.group(1)
+        return f"[{label}]({deeplink(name, new_t)})"
+
+    total = 0
+    for root in sibling_vaults(vault):
+        for f in wiki_dir(root).glob("*.md"):
+            text = f.read_text("utf-8")
+            if (n := sum(1 for m in DEEPLINK_RE.finditer(text) if is_old(m))) and apply:
+                f.write_text(DEEPLINK_RE.sub(
+                    lambda m: new_link(m) if is_old(m) else m.group(0), text), encoding="utf-8")
+            total += n
+    return total
+
+
+def rename_page(vault: str | Path, old: str, new: str, *, apply: bool = False) -> dict:
+    """ĐỔI TÊN trang (giữ nội dung + meta) và redirect mọi [[link]] tới nó. DRY-RUN mặc định.
+
+    Tên cũ KHÔNG thành alias: đổi tên thường vì tên cũ SAI nghĩa (vd trang 'HyDE (RAG)' thật ra
+    viết về HM-RAG) — giữ alias sẽ tiếp tục kéo link sai về đây.
+    """
+    old_t, new_t = safe_title(old), safe_title(new)
+    src, dst = wiki_dir(vault) / f"{old_t}.md", wiki_dir(vault) / f"{new_t}.md"
+    if not src.exists():
+        return {"error": f"không thấy trang: {old_t}"}
+    if dst.exists():
+        return {"error": f"đã có trang: {new_t}"}
+    report = {"old": old_t, "new": new_t, "apply": apply,
+              "refs": _redirect_links(vault, old_t, new_t, apply=False),
+              "deeplinks": _redirect_deeplinks(vault, old_t, new_t, apply=False)}
+    if not apply:
+        return report
+    note = load_note(src)
+    body = re.sub(rf"^# {re.escape(old_t)}\s*$", f"# {new_t}", note.body, count=1, flags=re.M)
+    save_note(Note(path=dst, meta=note.meta, body=body))
+    src.unlink()
+    report["redirected"] = _redirect_links(vault, old_t, new_t, apply=True)
+    _redirect_deeplinks(vault, old_t, new_t, apply=True)
+    rebuild_index(vault)
+    log_event(vault, "rename", old_t, f"→ [[{new_t}]], redirect {report['redirected']} link")
+    return report
+
+
+def merge_pages(vault: str | Path, keep: str, drop: str, *, apply: bool = False) -> dict:
+    """GỘP trang ``drop`` vào ``keep`` (zero-loss + redirect [[link]], 0 LLM). DRY-RUN mặc định.
+
+    Nửa APPLY của ``find_duplicates``: (1) ``merge_page`` union novel-only drop→keep (KHÔNG mất
+    fact, KHÔNG phình vì bỏ đoạn trùng); (2) xoá file drop; (3) redirect ``[[drop]]``/``[[drop|
+    nhãn]]`` → keep khắp _Wiki; (4) sanitize keep (gỡ self-link do redirect) + reindex. Thứ tự
+    ghi-keep→xoá-drop→redirect: self-link trong body hút vào KHÔNG gãy. Kiểm chứng: lint broken==0.
+    """
+    keep_t, drop_t = safe_title(keep), safe_title(drop)
+    wdir = wiki_dir(vault)
+    keep_fp, drop_fp = wdir / f"{keep_t}.md", wdir / f"{drop_t}.md"
+    if keep_t == drop_t:
+        return {"error": "keep và drop trùng nhau"}
+    if not keep_fp.exists():
+        return {"error": f"không thấy trang giữ: {keep_t}"}
+    if not drop_fp.exists():
+        return {"error": f"không thấy trang gộp: {drop_t}"}
+    report = {"keep": keep_t, "drop": drop_t, "apply": apply,
+              "refs": _redirect_links(vault, drop_t, keep_t, apply=False),
+              "deeplinks": _redirect_deeplinks(vault, drop_t, keep_t, apply=False)}
+    if not apply:
+        return report
+    drop_note = load_note(drop_fp)
+    merge_page(vault, keep_t, drop_note.body, sources=list(drop_note.meta.get("sources") or []))
+    drop_fp.unlink()                                   # xoá TRƯỚC redirect (self-link hút OK)
+    redirected = _redirect_links(vault, drop_t, keep_t, apply=True)
+    _redirect_deeplinks(vault, drop_t, keep_t, apply=True)
+    kn = load_note(keep_fp)                             # gỡ self-link [[keep]] do redirect body
+    # Tên cũ + alias của drop thành alias của keep → mọi cách gọi cũ vẫn resolve.
+    old = [str(a) for a in (kn.meta.get("aliases") or [])]
+    carried = [drop_t, *[str(a) for a in (drop_note.meta.get("aliases") or [])]]
+    kn.meta["aliases"] = list(dict.fromkeys(a for a in old + carried if a and a != keep_t))
+    ctx = build_link_sanitize_ctx(vault)
+    save_note(Note(path=keep_fp, meta=kn.meta, body=sanitize_wikilinks(
+        kn.body, page_title=keep_t, allowed=ctx.allowed | {keep_t}, alias_map=ctx.alias_map)))
+    rebuild_index(vault)
+    log_event(vault, "merge", drop_t, f"→ gộp vào [[{keep_t}]], redirect {redirected} link")
+    report["redirected"] = redirected
+    return report
+
+
+def _append_related_link(vault: str | Path, page_title: str, link_target: str) -> bool:
+    """Thêm [[link_target]] vào mục '## Liên quan' của trang (Obsidian: hiện ở graph + backlink)."""
+    pf = wiki_dir(vault) / f"{page_title}.md"
+    if not pf.exists():
+        return False
+    note = load_note(pf)
+    if f"[[{link_target}]]" in note.body:
+        return False
+    lines = note.body.rstrip().split("\n")
+    bullet = f"- [[{link_target}]]"
+    for i, ln in enumerate(lines):
+        if ln.strip() == "## Liên quan":
+            lines.insert(i + 1, bullet)
+            break
+    else:
+        lines += ["", "## Liên quan", bullet]
+    meta = dict(note.meta)
+    meta["updated"] = datetime.date.today().isoformat()
+    save_note(Note(path=pf, meta=meta, body="\n".join(lines)))
+    return True
+
+
+def evolve_neighbors(
+    vault: str | Path, title: str, *, k: int = 3, threshold: float = 0.55
+) -> list[str]:
+    """A-MEM 'link-then-evolve': sau khi viết trang X, tự nối 2 chiều tới top-k trang giống nhất
+    CHƯA nối. Graph tự dày lên mỗi lần ingest, 0 LLM (tái dùng vector cache). Trả tên trang đã nối.
+    """
+    from .. import embeddings
+
+    title = safe_title(title)
+    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) not in _NAV_TYPES]
+    idx = {p.title: i for i, p in enumerate(pages)}
+    if title not in idx or len(pages) < 2:
+        return []
+    try:
+        vecs = _w._page_vectors(vault, pages)
+    except Exception:  # noqa: BLE001 — offline / no model
+        return []
+    xi = idx[title]
+    links = _link_graph(pages)
+    cands: list[tuple[str, float]] = []
+    for j, p in enumerate(pages):
+        if j == xi or p.title in links[title] or title in links[p.title]:
+            continue
+        sim = embeddings.cosine(vecs[xi], vecs[j])
+        if sim >= threshold:
+            cands.append((p.title, sim))
+    cands.sort(key=lambda x: x[1], reverse=True)
+    linked = []
+    for tj, _ in cands[:k]:
+        _append_related_link(vault, tj, title)        # láng giềng ← [[X]]
+        _append_related_link(vault, title, tj)        # X → [[láng giềng]]
+        linked.append(tj)
+    if linked:
+        rebuild_index(vault)
+        log_event(vault, "evolve", title, f"→ nối {', '.join(linked)}")
+    return linked

@@ -59,6 +59,11 @@ target-version = "py311"
 select = ["E", "F", "I", "UP", "B"]
 ignore = ["UP042"]  # StrEnum: forward compat only, str+Enum is fine
 
+[tool.ruff.lint.per-file-ignores]
+# Package facade: re-export mọi tên của wiki.py / radar.py cũ → API `wiki.X` / `radar.X` giữ nguyên.
+"tools/secondbrain/wiki/__init__.py" = ["F401"]
+"tools/secondbrain/radar/__init__.py" = ["F401"]
+
 [tool.ruff.lint.flake8-bugbear]
 # Typer dùng call trong default arg như API design — không phải bug B008
 extend-immutable-calls = ["typer.Argument", "typer.Option"]

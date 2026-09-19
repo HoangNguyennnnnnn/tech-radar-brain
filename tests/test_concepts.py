@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 import frontmatter
-from secondbrain import concepts
+from secondbrain import concepts, wiki
 
 
 def _radar_topic(radar_wiki: Path, title: str, body: str) -> None:
@@ -41,6 +41,19 @@ def test_grow_concepts_creates_personal_full_and_radar_stub(tmp_path: Path, monk
     # Kho radar: STUB trỏ obsidian:// về bộ não cá nhân.
     stub = (radar / "_Wiki" / "AI Agent.md").read_text(encoding="utf-8")
     assert "obsidian://open" in stub and "vault=vault" in stub
+    # Cả 2 có `summary` (câu đầu định nghĩa) → lint không báo thiếu meta;
+    # stub không bị báo provenance yếu.
+    for v in (personal, radar):
+        post = frontmatter.load(v / "_Wiki" / "AI Agent.md")
+        assert post.get("summary") == "AI Agent là hệ thống tự hành."
+    lint = wiki.lint(radar)
+    assert "AI Agent" not in lint.missing_meta and "AI Agent" not in lint.weak_support
+    # trang đầy đủ 0 nguồn: vẫn cần củng cố
+    assert "AI Agent" in wiki.lint(personal).weak_support
+    # Hub khái niệm: stub có inbound link ngay cả khi tin radar chỉ nhắc trong heading/link.
+    hub = (radar / "_Wiki" / f"{concepts.HUB_TITLE}.md").read_text(encoding="utf-8")
+    assert "- [[AI Agent]] — AI Agent là hệ thống tự hành." in hub
+    assert "AI Agent" not in lint.orphans
 
 
 def test_grow_concepts_dry_run_creates_nothing(tmp_path: Path):

@@ -11,8 +11,10 @@ bị bỏ qua khi standalone → rơi thẳng xuống fallback.
 
 from __future__ import annotations
 
+import json
 import logging
 import os
+import re
 
 from .agent_host import AGENT_HOSTED_LLM_MODELS, should_delegate_to_agent
 from .config import get_settings
@@ -143,3 +145,19 @@ def complete(
             raise
     assert last_exc is not None  # không bao giờ tới đây (attempts luôn ≥ 1)
     raise last_exc
+
+
+def parse_json(text: str, want: type | None = None):
+    """JSON trong output LLM (chịu ```json fence / lời dẫn quanh). Không parse được → None.
+
+    `want=list|dict`: chỉ bóc đúng loại đó (object bọc ngoài array → lấy array bên trong).
+    """
+    pat = {list: r"\[.*\]", dict: r"\{.*\}"}.get(want, r"[\[{].*[\]}]")
+    m = re.search(pat, text or "", re.S)
+    if not m:
+        return None
+    try:
+        data = json.loads(m.group(0))
+    except json.JSONDecodeError:
+        return None
+    return data if want is None or isinstance(data, want) else None

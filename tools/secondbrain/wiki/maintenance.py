@@ -1,0 +1,767 @@
+"""Bảo trì: lint, pre-commit gate, dream (weak-tie), measure, autolink, archive."""
+
+from __future__ import annotations
+
+import datetime
+import re
+from collections import Counter
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from .. import wiki as _w  # tra qua package → monkeypatch còn hiệu lực
+from ..vault_io import Note, load_note, save_note
+from .base import (
+    _NAV_TYPES,
+    DEEPLINK_RE,
+    _is_active,
+    all_notes_outside_wiki,
+    deeplink_target,
+    iter_wiki_pages,
+    log_event,
+    wiki_dir,
+)
+from .ledger import is_source_ingested
+from .pages import _alias_map, _page_aliases, rebuild_index, safe_title, write_page
+from .privacy import is_sensitive_note
+from .retrieval import _link_graph
+from .text import _acronym, _norm_name
+
+# ── lint ──────────────────────────────────────────────────────────────────────
+
+@dataclass
+class LintReport:
+    total_pages: int = 0
+    orphans: list[str] = field(default_factory=list)        # không có inbound link
+    broken_links: list[str] = field(default_factory=list)   # [[X]] tới trang không tồn tại
+    stale: list[str] = field(default_factory=list)          # updated quá cũ
+    missing_frontmatter: list[str] = field(default_factory=list)
+    missing_xrefs: list[str] = field(default_factory=list)  # A nhắc tên B nhưng chưa [[link]]
+    missing_pages: list[str] = field(default_factory=list)   # khái niệm nhắc nhiều, chưa có trang
+    contradictions: list[str] = field(default_factory=list)  # trang có cờ ⚠️ Mâu thuẫn chưa xử lý
+    unreviewed_writeback: list[str] = field(default_factory=list)  # note LLM tự viết, chưa duyệt
+    untraceable_sources: list[str] = field(default_factory=list)  # URL nguồn không có bản capture
+    sensitive_notes: list[str] = field(default_factory=list)  # bị loại khỏi retrieval/persona
+    missing_meta: list[str] = field(default_factory=list)  # entity/concept thiếu aliases/summary
+    review_overdue: list[str] = field(default_factory=list)  # review_by quá hạn → đề xuất archive
+    weak_support: list[str] = field(default_factory=list)  # provenance yếu (epistemic per-page)
+
+    def to_text(self) -> str:
+        out = [f"Lint wiki: {self.total_pages} trang"]
+        for label, items in (
+            ("⚠️ Mâu thuẫn chưa giải quyết", self.contradictions),
+            ("Orphan (không inbound link)", self.orphans),
+            ("Broken link [[...]]", self.broken_links),
+            ("Stale (updated cũ)", self.stale),
+            ("Thiếu frontmatter type/updated", self.missing_frontmatter),
+            ("Thiếu cross-ref (nhắc tên, chưa link)", self.missing_xrefs),
+            ("Khái niệm nên có trang riêng", self.missing_pages),
+            ("Write-back chưa review (LLM tự viết, status=draft)", self.unreviewed_writeback),
+            ("Nguồn không truy được (URL chưa capture → provenance đáng ngờ)",
+             self.untraceable_sources),
+            ("Sensitive note (bị loại khỏi retrieval/persona)", self.sensitive_notes),
+            ("Entity/concept thiếu aliases/summary (nền auto-link đa ngữ)", self.missing_meta),
+            ("review_by quá hạn (đề xuất archive — temporal hygiene)", self.review_overdue),
+            ("Provenance yếu (epistemic: 0 nguồn + 0 trích inline)", self.weak_support),
+        ):
+            out.append(f"  {label}: {len(items)}")
+            out.extend(f"    - {x}" for x in items[:15])
+        return "\n".join(out)
+
+
+def epistemic_status(meta: dict, body: str) -> str:
+    """Độ vững PROVENANCE của 1 trang (0-LLM, từ tín hiệu sẵn có) — per-page "confidence".
+
+    Bổ trợ ``coverage_label`` (đếm nguồn) + Error Book ``unsupported_fact`` (LLM, opt-in).
+    Trả:
+      · 'solid'      — evergreen HOẶC ≥2 nguồn (đã củng cố).
+      · 'developing' — có nguồn (≥1) và/hoặc có trích [[nguồn|nhãn]]/URL inline.
+      · 'weak'       — 0 nguồn VÀ không trích nguồn inline → claim treo, cần củng cố.
+    ``has_cite``: [[slug|nhãn]] (link CÓ nhãn = trích nguồn đọc-được) hoặc URL trong thân.
+    """
+    status = str(meta.get("status", "")).lower()
+    if status == "evergreen":
+        return "solid"
+    sc = int(meta.get("source_count") or 0)
+    if sc >= 2:
+        return "solid"
+    has_cite = bool(re.search(r"\[\[[^\]]*\|", body)) or "http" in body
+    if sc >= 1 or has_cite:
+        return "developing"
+    return "weak"
+
+
+def archive_page(vault: str | Path, title: str) -> dict:
+    """Chuyển 1 trang vào `_Wiki/archive/` + status=archived → loại khỏi retrieval, KHÔNG xoá."""
+    import frontmatter
+
+    wdir = wiki_dir(vault)
+    src = wdir / f"{title}.md"
+    if not src.exists():
+        return {"error": f"không thấy trang: {title}"}
+    arch = wdir / "archive"
+    arch.mkdir(parents=True, exist_ok=True)
+    post = frontmatter.load(src)
+    post["status"] = "archived"
+    post["updated"] = datetime.date.today().isoformat()
+    (arch / f"{title}.md").write_text(frontmatter.dumps(post), encoding="utf-8")
+    src.unlink()
+    log_event(vault, "archive", title, "→ _Wiki/archive/")
+    rebuild_index(vault)
+    return {"archived": title, "path": f"archive/{title}.md"}
+
+
+def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
+    pages = iter_wiki_pages(vault)
+    titles = {p.title for p in pages}
+    raw_notes = all_notes_outside_wiki(vault)
+    # Link tới nguồn raw (ngoài _Wiki) là HỢP LỆ — chỉ broken nếu không tồn tại ở đâu cả.
+    all_titles = titles | {n.title for n in raw_notes}
+    # Alias/viết tắt: link [[AI]] tới trang 'Artificial Intelligence' (alias/acronym) là HỢP LỆ
+    # — đúng cách Obsidian resolve alias. Tránh false-broken (Todo wiki_save: alias auto-link).
+    amap = _alias_map(pages)
+    # Provenance audit (D2): URL nào ĐÃ capture (có note inbox với source: == URL đó).
+    captured_urls = {str(n.meta.get("source", "")).strip() for n in raw_notes}
+    captured_urls.discard("")
+    inbound: Counter = Counter()
+    rep = LintReport(total_pages=len(pages))
+    today = datetime.date.today()
+    # Đếm broken-link target theo số trang trỏ tới → khái niệm nhắc nhiều nhưng chưa có trang.
+    broken_by: Counter = Counter()
+
+    # Dò "nhắc tên nhưng chưa link": gộp mọi tên trang ≥4 ký tự thành 1 regex alternation
+    # → quét mỗi body ĐÚNG MỘT LẦN (O(n) thay cho O(n²) vòng lồng vòng ở quy mô lớn).
+    mentionable = {p.title.replace("_", " ").lower(): p.title for p in pages if len(p.title) >= 4}
+    xref_re = None
+    if mentionable:
+        alt = "|".join(re.escape(d) for d in sorted(mentionable, key=len, reverse=True))
+        xref_re = re.compile(rf"\b(?:{alt})\b")
+
+    for p in pages:
+        if is_sensitive_note(p):
+            rep.sensitive_notes.append(p.title)
+        link_targets = {t.split("|")[0].strip() for t in p.wikilinks}
+        for t in link_targets:
+            # Quy về title chuẩn: trùng tên, hoặc khớp alias/acronym/ký-hiệu của 1 trang.
+            canon = t if t in titles else (amap.get(_norm_name(t)) or amap.get(_acronym(t)))
+            # Self-link ([[Trang này]] trên chính trang) = hỏng UX → broken để fix-links gỡ.
+            if (canon or t) == p.title or (canon and canon.casefold() == p.title.casefold()):
+                rep.broken_links.append(f"{p.title} → [[{t}]]")
+                broken_by[t] += 1
+            elif canon in titles and canon != p.title:
+                inbound[canon] += 1                  # alias link vẫn tính inbound cho trang đích
+            elif t in all_titles:
+                pass                                 # link tới nguồn raw — hợp lệ
+            elif canon is None:
+                rep.broken_links.append(f"{p.title} → [[{t}]]")
+                broken_by[t] += 1
+        if not p.meta.get("type") or not p.meta.get("updated"):
+            rep.missing_frontmatter.append(p.title)
+        # Entity/concept nên có aliases (đa ngữ T0) + summary (profile T1 + index) — _SCHEMA §2.4.
+        if str(p.meta.get("type")) in ("entity", "concept") and (
+            not p.meta.get("aliases") or not str(p.meta.get("summary", "")).strip()
+        ):
+            rep.missing_meta.append(p.title)
+        # Epistemic (per-page confidence): trang concept/entity provenance YẾU (0 nguồn + không
+        # trích [[nguồn]] inline) → claim treo, đề xuất củng cố. 0 LLM, ít nhiễu (radar/nav bỏ qua).
+        # Stub radar (`sb radar concepts`) chỉ trỏ sang trang đầy đủ ở vault cá nhân → provenance
+        # nằm ở đó, không báo yếu.
+        if str(p.meta.get("type")) in ("entity", "concept") and \
+                "concept-stub" not in (p.meta.get("tags") or []) and \
+                epistemic_status(p.meta, p.body) == "weak":
+            rep.weak_support.append(p.title)
+        # Chỉ tính khi có CỜ mâu thuẫn thật (callout/marker) trên trang TRI THỨC — trang
+        # hướng dẫn/bản đồ giải thích marker thì bỏ qua (tránh false-positive).
+        if str(p.meta.get("type")) not in _NAV_TYPES and \
+                re.search(r"(?:\[!warning\]|⚠️)\s*Mâu thuẫn", p.body):
+            rep.contradictions.append(p.title)
+        # D2: nguồn là URL ngoài nhưng KHÔNG có bản capture → provenance không truy được.
+        for s in p.meta.get("sources") or []:
+            s = str(s).strip()
+            if s.startswith(("http://", "https://")) and s not in captured_urls:
+                rep.untraceable_sources.append(f"{p.title} → {s}")
+        # Compounding-hallucination guard: trang LLM tự viết (type=note) chưa người duyệt.
+        # Bỏ topic radar (type=note + draft cố ý, hàng trăm trang) — không phải write-back cá nhân.
+        if str(p.meta.get("type")) == "note" and \
+                str(p.meta.get("status", "draft")) not in ("review", "evergreen"):
+            tags = p.meta.get("tags") or []
+            tag_l = [str(t).lower() for t in (tags if isinstance(tags, list) else [tags])]
+            is_radar = (
+                p.title.startswith(("Radar —", "Radar -", "Bảng tin nổi cộm"))
+                or any("radar" in t for t in tag_l)
+            )
+            if not is_radar:
+                rep.unreviewed_writeback.append(p.title)
+        upd = str(p.meta.get("updated", ""))
+        try:
+            d = datetime.date.fromisoformat(upd[:10])
+            if (today - d).days > stale_days:
+                rep.stale.append(f"{p.title} (updated {upd})")
+        except (ValueError, TypeError):
+            pass
+        rb = str(p.meta.get("review_by", ""))[:10]
+        if rb:
+            try:
+                if datetime.date.fromisoformat(rb) < today:
+                    rep.review_overdue.append(f"{p.title} (review_by {rb})")
+            except ValueError:
+                pass
+
+        # Missing cross-ref: body nhắc tên trang khác (text thường) mà chưa [[link]] tới.
+        if xref_re:
+            seen: set[str] = set()
+            for mobj in xref_re.finditer(p.body.lower()):
+                slug = mentionable.get(mobj.group(0))
+                if not slug or slug == p.title or slug in link_targets or slug in seen:
+                    continue
+                seen.add(slug)
+                rep.missing_xrefs.append(
+                    f"{p.title} nhắc '{slug.replace('_', ' ')}' → nên [[{slug}]]"
+                )
+
+    for n in raw_notes:
+        if is_sensitive_note(n):
+            try:
+                rel = n.path.relative_to(Path(vault))
+            except ValueError:
+                rel = n.path
+            rep.sensitive_notes.append(str(rel).replace("\\", "/"))
+
+    rep.orphans = [       # trang archived CỐ Ý ra khỏi đồ thị → không phải orphan
+        p.title for p in pages
+        if inbound[p.title] == 0 and str(p.meta.get("type")) not in _NAV_TYPES and _is_active(p)
+    ]
+    rep.missing_pages = [f"{t} ({c} trang trỏ tới)" for t, c in broken_by.most_common() if c >= 2]
+    return rep
+
+
+def _casefold_collisions(stems: list[str]) -> list[str]:
+    """Cặp stem trùng nhau khi casefold (khác hoa/thường) → git thấy 2 entry (ping-pong Windows).
+
+    Hàm THUẦN (list vào, list ra) để test được trên fs case-insensitive — nơi KHÔNG tạo nổi 2 file
+    'Foo.md'/'foo.md' cùng lúc. Trả ["Foo.md ↔ foo.md", …]; rỗng nếu không đụng nhau.
+    """
+    seen: dict[str, str] = {}
+    hits: list[str] = []
+    for s in stems:
+        key = s.casefold()
+        if key in seen and seen[key] != s:
+            hits.append(f"{seen[key]}.md ↔ {s}.md")
+        else:
+            seen.setdefault(key, s)
+    return hits
+
+
+def lint_gate(vaults: list[str | Path]) -> dict:
+    """CỔNG pre-commit DETERMINISTIC (0 LLM/embedding): chỉ lỗi CẤU TRÚC phải CHẶN commit —
+    (1) ``[[link]]`` GÃY và (2) case-collision (2 trang khác hoa/thường → git ping-pong Windows).
+
+    Tái dùng ``lint`` cho broken (đã 0-LLM); quét casefold ``_Wiki/*.md`` cho collision. Trả
+    ``{"broken": [...], "collisions": [...], "pages": n}`` — rỗng hết = sạch, hook cho commit qua.
+    Nhẹ (~sub-giây/vault) nên hợp làm git hook. KHÔNG chặn stale/orphan/weak (chỉ khuyến nghị,
+    không phải lỗi cấu trúc). Nhiều vault (personal + radar) → gộp, gắn tiền tố tên vault mỗi mục.
+    """
+    broken: list[str] = []
+    collisions: list[str] = []
+    invalid: list[str] = []
+    total = 0
+    for v in vaults:
+        wd = wiki_dir(v)
+        if not wd.exists():
+            continue
+        vname = Path(v).name
+        # (0) frontmatter YAML hỏng: 1 trang hỏng làm SẬP mọi đường đọc (search/lint/MCP) → chặn.
+        bad = []
+        for f in sorted(wd.rglob("*.md")):
+            try:
+                load_note(f)
+            except Exception as e:  # noqa: BLE001 — mọi lỗi parse đều là lỗi cấu trúc
+                bad.append(f"{vname}: {f.relative_to(wd).as_posix()} ({type(e).__name__})")
+        if bad:
+            invalid.extend(bad)
+            continue                                   # lint sẽ ném lỗi trên chính trang hỏng
+        rep = lint(v)
+        total += rep.total_pages
+        broken.extend(f"{vname}: {e}" for e in rep.broken_links)
+        # canonical_title đã CHẶN ở write; đây là lưới an toàn (checkout case-sensitive / sửa tay).
+        collisions.extend(
+            f"{vname}: {c}" for c in _casefold_collisions([p.stem for p in sorted(wd.glob("*.md"))])
+        )
+    broken.extend(_broken_deeplinks(vaults))
+    return {"broken": broken, "collisions": collisions, "invalid": invalid, "pages": total}
+
+
+def _broken_deeplinks(vaults: list[str | Path]) -> list[str]:
+    """Link chéo vault `obsidian://open?vault=X&file=Y` (stub radar → trang vault cá nhân) mà Y
+    không còn (merge/rename thủ công, sửa tay). Chỉ xét X là vault đang gác cổng."""
+    roots = {Path(v).name: Path(v) for v in vaults}
+    out: list[str] = []
+    for v in vaults:
+        for f in sorted(wiki_dir(v).glob("*.md")) if wiki_dir(v).exists() else ():
+            for m in DEEPLINK_RE.finditer(f.read_text(encoding="utf-8")):
+                name, rel = deeplink_target(m)
+                if name in roots and not (roots[name] / rel).exists():
+                    out.append(f"{Path(v).name}: {f.stem} → obsidian://{name}/{rel}")
+    return out
+
+
+def unlink_broken_links(vault: str | Path, *, apply: bool = False) -> dict:
+    """Gỡ [[wikilink]] gãy: dangling (không có trang) + self-link → chữ thường (0 LLM).
+
+    Root-cause: ingest/LLM hay tạo [[Khái niệm chưa có]] hoặc bọc [[Tên trang đang viết]].
+    Dùng broken-list của ``lint`` (đã loại link nguồn raw + alias hợp lệ). Dry-run mặc định.
+    """
+    import frontmatter
+
+    rep = lint(vault)
+    per_page: dict[str, set[str]] = {}
+    for entry in rep.broken_links:                 # "Page → [[target]]"
+        page, sep, tgt = entry.partition(" → [[")
+        if not sep:
+            continue
+        per_page.setdefault(page.strip(), set()).add(tgt.rstrip("]").strip())
+
+    # Self-link đôi khi lint bắt bằng title; bổ sung quét trực tiếp để chắc chắn gỡ hết.
+    for p in iter_wiki_pages(vault):
+        for raw in p.wikilinks:
+            t = raw.split("|")[0].strip().split("#", 1)[0].strip()
+            if t == p.title or t.casefold() == p.title.casefold():
+                per_page.setdefault(p.title, set()).add(t)
+
+    wdir = wiki_dir(vault)
+    changed_pages = 0
+    unlinked = 0
+    for page, targets in per_page.items():
+        fp = wdir / f"{page}.md"
+        if not fp.exists():
+            continue
+        post = frontmatter.load(fp)
+        body = new = post.content
+        for tgt in targets:
+            esc = re.escape(tgt)
+            new2 = re.sub(rf"\[\[{esc}\|([^\]]+)\]\]", r"\1", new)   # [[t|nhãn]] → nhãn
+            new2 = new2.replace(f"[[{tgt}]]", tgt)                    # [[t]] → t
+            if new2 != new:
+                unlinked += 1
+            new = new2
+        if new != body:
+            changed_pages += 1
+            if apply:
+                post.content = new
+                fp.write_text(frontmatter.dumps(post), encoding="utf-8")
+
+    if apply and changed_pages:
+        rebuild_index(vault)
+        log_event(vault, "fix-links", f"{changed_pages} trang", f"gỡ {unlinked} link gãy/self")
+    return {"pages": changed_pages, "unlinked": unlinked,
+            "targets": sorted({t for s in per_page.values() for t in s})}
+
+
+def weak_ties(
+    vault: str | Path, *, threshold: float = 0.55, limit: int = 15
+) -> list[tuple[str, str, float]]:
+    """Cặp trang GIỐNG nhau (cosine ≥ threshold) nhưng CHƯA [[link]] → gợi ý nối (serendipity).
+
+    Lõi 'Nightly Dreaming': 0 LLM, dùng lại vector cache của search. Trang `moc` bỏ qua (bản đồ
+    nối mọi thứ → nhiễu). Embedding lỗi/offline → trả [] (degrade, không sập).
+    """
+    from .. import embeddings
+
+    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) not in _NAV_TYPES]
+    if len(pages) < 2:
+        return []
+    try:
+        vecs = _w._page_vectors(vault, pages)
+    except Exception:  # noqa: BLE001 — offline / no model
+        return []
+    links = _link_graph(pages)
+    out: list[tuple[str, str, float]] = []
+    for i in range(len(pages)):
+        ti = pages[i].title
+        for j in range(i + 1, len(pages)):
+            tj = pages[j].title
+            if tj in links[ti] or ti in links[tj]:
+                continue                          # đã nối rồi
+            sim = embeddings.cosine(vecs[i], vecs[j])
+            if sim >= threshold:
+                out.append((ti, tj, round(sim, 3)))
+    out.sort(key=lambda x: x[2], reverse=True)
+    return out[:limit]
+
+
+def forgotten_sources(vault: str | Path, *, limit: int = 30) -> list[str]:
+    """Note raw trong 00_Inbox CHƯA từng ingest (frontmatter/ledger) → 'bị bỏ quên'."""
+    inbox = (Path(vault) / "00_Inbox").resolve()
+    out: list[str] = []
+    for n in all_notes_outside_wiki(vault):
+        rp = n.path.resolve()
+        if inbox in rp.parents and not is_source_ingested(vault, rp):
+            out.append(n.title)
+    return sorted(out)[:limit]
+
+
+@dataclass
+class DreamReport:
+    weak_ties: list[tuple[str, str, float]] = field(default_factory=list)
+    forgotten: list[str] = field(default_factory=list)
+    low_coverage: list[str] = field(default_factory=list)
+
+    def to_text(self) -> str:
+        out = ["🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)"]
+        out.append(f"\nLiên kết yếu (giống nhau nhưng CHƯA nối) — {len(self.weak_ties)}:")
+        out.extend(f"    - [[{a}]] ↔ [[{b}]]  (sim {s})" for a, b, s in self.weak_ties)
+        out.append(f"\nNguồn bị bỏ quên (raw chưa ingest) — {len(self.forgotten)}:")
+        out.extend(f"    - {t}" for t in self.forgotten[:15])
+        out.append(f"\nTrang thiếu nguồn (coverage thấp) — {len(self.low_coverage)}:")
+        out.extend(f"    - {t}" for t in self.low_coverage[:15])
+        return "\n".join(out)
+
+
+def dream(vault: str | Path, *, threshold: float = 0.55, limit: int = 15) -> DreamReport:
+    """Nightly Dreaming: weak-tie + nguồn bị quên + coverage thấp. Agent dùng để tự sinh Insight."""
+    pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) not in _NAV_TYPES]
+    rep = DreamReport(
+        weak_ties=weak_ties(vault, threshold=threshold, limit=limit),
+        forgotten=forgotten_sources(vault),
+        low_coverage=[p.title for p in pages if not p.meta.get("source_count")],
+    )
+    log_event(
+        vault, "dream",
+        f"{len(rep.weak_ties)} weak-tie · {len(rep.forgotten)} nguồn quên · "
+        f"{len(rep.low_coverage)} thiếu nguồn",
+    )
+    return rep
+
+
+def generate_insight(vault: str | Path, title_a: str, title_b: str) -> dict:
+    """C2 'Insight Generation': từ 1 cặp weak-tie → trang draft 'Insight — A ↔ B'.
+
+    LLM tổng hợp góc nhìn chung nếu cấu hình được; nếu không (vd Antigravity/offline) → STUB
+    có cấu trúc để agent/người tự viết tiếp. Luôn `status=draft` → lint bắt để duyệt.
+    """
+    ta, tb = safe_title(title_a), safe_title(title_b)
+    pa, pb = wiki_dir(vault) / f"{ta}.md", wiki_dir(vault) / f"{tb}.md"
+    if not (pa.exists() and pb.exists()):
+        return {"error": "cần cả 2 trang tồn tại"}
+    body = ""
+    try:
+        from .. import llm
+
+        prompt = (
+            "Hai trang wiki dưới đây tương đồng (weak-tie) nhưng CHƯA nối. Viết 1 đoạn ngắn "
+            "(tiếng Việt) nêu MỐI LIÊN HỆ ẩn / góc nhìn chung đáng ghi lại, link "
+            f"[[{ta}]] và [[{tb}]]. KHÔNG bịa ngoài 2 trang.\n\n"
+            f"# {ta}\n{load_note(pa).body[:1200]}\n\n# {tb}\n{load_note(pb).body[:1200]}"
+        )
+        body = llm.complete(prompt, task="cheap").strip()
+    except Exception:  # noqa: BLE001 — không có LLM → stub
+        body = ""
+    if not body:
+        body = (
+            f"> [!note] Insight nháp — cần tổng hợp\n"
+            f"> [[{ta}]] và [[{tb}]] tương đồng (weak-tie) nhưng chưa nối. "
+            f"Góc nhìn/mối liên hệ chung là gì?\n\n## Liên quan\n- [[{ta}]]\n- [[{tb}]]"
+        )
+    res = write_page(
+        vault, f"Insight — {ta} ↔ {tb}", body,
+        sources=[f"[[{ta}]]", f"[[{tb}]]"], page_type="note", status="draft",
+    )
+    log_event(vault, "insight", res["title"], f"← weak-tie [[{ta}]]↔[[{tb}]]")
+    return res
+
+
+# ── measure (đo lường hiệu quả, 0 LLM) ────────────────────────────────────────
+
+@dataclass
+class WikiMetrics:
+    pages: int = 0
+    by_type: dict[str, int] = field(default_factory=dict)
+    reuse_rate: float = 0.0        # % trang có ≥1 liên kết wiki (vào HOẶC ra) — tái sử dụng
+    orphan_rate: float = 0.0       # % trang không có inbound link
+    recall_at5: float | None = None    # self-test: query trang bằng nội dung → có trong top-5?
+    median_latency_ms: float | None = None
+    broken_links: int = 0
+    contradictions: int = 0
+    # Chi phí nhập liệu ↔ hiệu quả (input cost vs effect)
+    raw_notes: int = 0                  # số nguồn raw người đã thả vào 00_Inbox
+    sources_total: int = 0             # tổng nguồn được biên dịch vào các trang
+    avg_sources_per_page: float = 0.0  # đòn bẩy: mỗi trang gói bao nhiêu nguồn
+
+    def to_text(self) -> str:
+        def pct(x): return f"{x * 100:.1f}%"
+        r5 = pct(self.recall_at5) if self.recall_at5 is not None else "N/A"
+        lat = f"{self.median_latency_ms:.0f} ms" if self.median_latency_ms is not None else "N/A"
+        types = " · ".join(f"{k}={v}" for k, v in sorted(self.by_type.items()))
+        return (
+            f"Đo lường wiki: {self.pages} trang ({types})\n"
+            f"  Tỷ lệ tái sử dụng (có link)   : {pct(self.reuse_rate)}   (target > 70%)\n"
+            f"  Tỷ lệ orphan (cô lập)         : {pct(self.orphan_rate)}\n"
+            f"  Retrieval recall@5 (self-test): {r5}   (target > 80%)\n"
+            f"  Search latency (median)       : {lat}\n"
+            f"  Broken links / mâu thuẫn      : {self.broken_links} / {self.contradictions}"
+        )
+
+
+def measure(vault: str | Path) -> WikiMetrics:
+    """Đo sức khoẻ + hiệu quả retrieval của wiki. 0 LLM, deterministic, tái lập được."""
+    pages = iter_wiki_pages(vault)
+    m = WikiMetrics(pages=len(pages))
+    if not pages:
+        return m
+    for p in pages:
+        m.by_type[str(p.meta.get("type", "concept"))] = m.by_type.get(
+            str(p.meta.get("type", "concept")), 0) + 1
+
+    titles = {p.title for p in pages}
+    # Tái sử dụng = trang có ≥1 link ra/vào với trang wiki khác.
+    out_links = {p.title: {t.split("|")[0].strip() for t in p.wikilinks} & titles for p in pages}
+    has_in = {t for links in out_links.values() for t in links}
+    connected = sum(1 for p in pages if out_links[p.title] - {p.title} or p.title in has_in)
+    m.reuse_rate = connected / len(pages)
+
+    rep = lint(vault)
+    m.orphan_rate = len(rep.orphans) / len(pages)
+    m.broken_links = len(rep.broken_links)
+    m.contradictions = len(rep.contradictions)
+
+    # Chi phí nhập liệu: số nguồn raw người thả vào ↔ đòn bẩy biên dịch (nguồn/trang).
+    m.raw_notes = len(all_notes_outside_wiki(vault))
+    m.sources_total = sum(len(p.meta.get("sources") or []) for p in pages)
+    m.avg_sources_per_page = m.sources_total / len(pages)
+
+    # Self-test retrieval: query mỗi trang bằng ~10 từ trong body → trang đó có trong top-5?
+    import time as _t
+
+    hits, lat = 0, []
+    tested = 0
+    for p in pages:
+        words = " ".join(p.body.split()[1:12])
+        if len(words) < 15:
+            continue
+        tested += 1
+        t0 = _t.perf_counter()
+        top = [h.title for h in _w.search(vault, words, k=5)]
+        lat.append((_t.perf_counter() - t0) * 1000)
+        if p.title in top:
+            hits += 1
+    if tested:
+        m.recall_at5 = hits / tested
+        m.median_latency_ms = sorted(lat)[len(lat) // 2]
+    return m
+
+
+def measure_report(vault: str | Path) -> str:
+    """Sinh báo cáo markdown docs/measurement-report.md (đề bài: 効果測定レポート)."""
+    m = measure(vault)
+    today = datetime.date.today().isoformat()
+
+    def pct(x): return f"{x * 100:.1f}%" if x is not None else "N/A"
+
+    r5 = pct(m.recall_at5)
+    lat = f"{m.median_latency_ms:.0f} ms" if m.median_latency_ms is not None else "N/A"
+    ok_reuse = "✅" if m.reuse_rate > 0.7 else "⚠️"
+    ok_recall = "✅" if (m.recall_at5 or 0) > 0.8 else "⚠️"
+    ok_lat = "✅" if (m.median_latency_ms or 9999) < 1000 else "⚠️"
+    ok_broken = "✅" if m.broken_links == 0 else "⚠️"
+    sizes = " · ".join(f"{k}: {v}" for k, v in sorted(m.by_type.items()))
+    pages_per_raw = (m.pages / m.raw_notes) if m.raw_notes else 0
+    return f"""# Báo cáo đo lường hiệu quả — LLM-Wiki
+
+> Sinh tự động: `sb wiki measure --report` · {today} · **0 LLM** (deterministic, tái lập được).
+
+## Quy mô
+- **{m.pages} trang wiki** ({sizes})
+
+## Chỉ số (đề bài: 知識の再利用率 + 回想検索の精度・スピード)
+| Chỉ số | Giá trị | Target | |
+|---|---|---|---|
+| Tỷ lệ tái sử dụng kiến thức (trang có link) | {pct(m.reuse_rate)} | > 70% | {ok_reuse} |
+| Retrieval recall@5 (self-test) | {r5} | > 80% | {ok_recall} |
+| Search latency (median) | {lat} | < 1000 ms | {ok_lat} |
+| Tỷ lệ orphan (cô lập) | {pct(m.orphan_rate)} | thấp | — |
+| Broken links / mâu thuẫn | {m.broken_links} / {m.contradictions} | 0 | {ok_broken} |
+
+## Chi phí nhập liệu ↔ Hiệu quả (入力コストと効果のバランス)
+| Chỉ số | Giá trị | Ý nghĩa |
+|---|---|---|
+| Nguồn raw đã thả (00_Inbox) | {m.raw_notes} | công sức NHẬP của người (trả 1 lần) |
+| Trang wiki hiệu lực | {m.pages} | đơn vị tri thức tái dùng được |
+| Trang / nguồn raw | {pages_per_raw:.1f}× | >1 = tổng hợp + liên kết SINH THÊM trang |
+| Nguồn trích dẫn / trang | {m.avg_sources_per_page:.1f} | mật độ truy nguồn (MOC ít nguồn là bt) |
+| Tái sử dụng (trang có link) | {pct(m.reuse_rate)} | hiệu quả: % trang không cô lập |
+
+> **Cân bằng:** người thả **{m.raw_notes} nguồn** (chi phí nhập, trả 1 lần) → nhận **{m.pages}
+> trang** liên kết chặt (**{pct(m.reuse_rate)}** tái dùng). Tỷ lệ {pages_per_raw:.1f}× cho thấy
+> biên dịch không chỉ nén mà còn TỔNG HỢP thêm (trang concept/MOC nối các nguồn rời). Chất
+> lượng truy hồi + câu trả lời: `sb eval qa` (recall@k) · `sb eval ragas` (RAGAS).
+
+## Cách đo
+- **Tái sử dụng**: % trang có ≥1 `[[wikilink]]` nối tới/từ trang wiki khác (không cô lập).
+- **Recall@5**: với mỗi trang, query bằng ~10 từ trong nội dung → trang đó có nằm trong top-5
+  hybrid search (BM25+cosine) không. Đo trên chính wiki, không cần nhãn ngoài.
+- **Latency**: trung vị thời gian 1 query (đã có embedding cache).
+
+> ⚠️ **Recall@5 là self-test trên nội dung-trang-sạch → con số LẠC QUAN.** Nó query trang bằng
+> chính chữ của trang nên gần như luôn cao. Trên dữ liệu thật lộn xộn (ghi chú họp, transcript
+> đầy từ đệm, code) recall thực sẽ thấp hơn (~70–80%). Hai van để vá: ingest mặc định WiCER
+> (2-phase extract→compile + probe→pin→recompile; `--no-verify`/`--one-shot` để tắt), và
+> `wiki lint` tìm lỗ hổng. Embedder mặc định EmbeddingGemma-300M đã đa ngữ
+> (Việt/Nhật/Anh) — không cần đổi; nếu cần nhanh hơn ~20% đổi `SB_EMBEDDING_MODEL` sang mpnet.
+
+## Chi phí token
+Đo lường + search + lint = **0 token**. Chỉ `ingest` gọi LLM; ledger bỏ qua nguồn chưa đổi.
+
+> Kiểm chứng "thông tin dư thừa làm kém đi": xem `docs/noise-verification.md`.
+"""
+
+
+@dataclass
+class AutolinkReport:
+    """Kết quả quét-cả-vault gắn wikilink cho 'nhắc tên trang nhưng chưa link' (alias-aware)."""
+
+    scanned: int = 0
+    links_added: int = 0
+    applied: bool = False
+    by_page: dict[str, list[str]] = field(default_factory=dict)
+
+    def to_text(self) -> str:
+        mode = "ĐÃ GHI" if self.applied else "DRY-RUN (chưa ghi, thêm --apply để ghi)"
+        head = f"🔗 Autolink — {mode}: {self.links_added} link trên {len(self.by_page)} trang " \
+               f"(quét {self.scanned})"
+        lines = [head]
+        for page, items in sorted(self.by_page.items()):
+            lines.append(f"\n  ▸ {page}")
+            lines.extend(f"      {it}" for it in items)
+        return "\n".join(lines)
+
+
+def _autolink_segment(
+    seg: str, surfaces: list[str], surface_map: dict[str, str],
+    linked: set[str], added: list[str], confirm=None,
+) -> str:
+    """Gắn `[[link]]` cho lần-nhắc-ĐẦU của mỗi trang trong 1 đoạn prose (đã tách code/link sẵn).
+
+    Thu mọi match, chọn KHÔNG chồng lấn (trái→phải, ưu tiên surface dài: 'Knowledge Graph' trước
+    'Graph'), mỗi trang đích link đúng 1 lần/trang. Giữ nguyên chữ gốc qua nhãn `[[Canon|chữ gốc]]`.
+    ``confirm(canon, ctx)``: cổng tuỳ chọn — chỉ nối nếu ngữ cảnh đủ gần nghĩa trang đích.
+    """
+    matches = []
+    for surf in surfaces:
+        canon = surface_map[surf]
+        if canon in linked:
+            continue
+        m = re.search(rf"\b{re.escape(surf)}\b", seg, re.IGNORECASE)
+        if not m:
+            continue
+        if confirm is not None and not confirm(canon, seg):   # cổng ngữ nghĩa
+            continue
+        matches.append((m.start(), m.end(), canon, seg[m.start():m.end()]))
+    matches.sort(key=lambda x: (x[0], -(x[1] - x[0])))
+    out: list[str] = []
+    cursor = 0
+    for start, end, canon, matched in matches:
+        if start < cursor or canon in linked:        # chồng lấn / đã link ở match trước
+            continue
+        out.append(seg[cursor:start])
+        out.append(f"[[{canon}]]" if matched == canon else f"[[{canon}|{matched}]]")
+        cursor = end
+        linked.add(canon)
+        added.append(f"{matched} → [[{canon}]]")
+    out.append(seg[cursor:])
+    return "".join(out)
+
+
+def _autolink_body(
+    page: Note, surfaces: list[str], surface_map: dict[str, str], confirm=None
+) -> tuple[str, list]:
+    """Quét thân 1 trang, gắn link cho mention chưa nối. Bỏ qua code/heading/callout/link sẵn."""
+    linked = {
+        surface_map.get(t.split("|")[0].strip().lower(), t.split("|")[0].strip())
+        for t in page.wikilinks
+    }
+    linked.add(page.title)                            # không tự-link chính mình
+    added: list[str] = []
+    out_lines: list[str] = []
+    in_fence = False
+    for line in page.body.split("\n"):
+        stripped = line.lstrip()
+        if stripped.startswith("```"):
+            in_fence = not in_fence
+            out_lines.append(line)
+            continue
+        if in_fence or stripped.startswith(("#", ">", "|")):   # code/heading/callout/bảng
+            out_lines.append(line)
+            continue
+        # Bảo vệ [[link]] sẵn và `inline code` — chỉ sửa các đoạn xen giữa.
+        parts = re.split(r"(\[\[[^\]]*\]\]|`[^`]*`)", line)
+        for i in range(0, len(parts), 2):
+            parts[i] = _autolink_segment(parts[i], surfaces, surface_map, linked, added, confirm)
+        out_lines.append("".join(parts))
+    return "\n".join(out_lines), added
+
+
+def _semantic_confirm(vault: str | Path, pages: list[Note], threshold: float):
+    """Trả callback ``confirm(canon, ctx)`` dựa cosine(ngữ cảnh, vector trang); None nếu offline.
+
+    'Chuẩn hơn' min_len thuần từ vựng: chỉ nối khi CÂU chứa mention thật sự gần nghĩa trang — chặn
+    đồng âm khác nghĩa (vd 'Python' con rắn vs ngôn ngữ). 0 LLM (embedding cục bộ), cache ngữ cảnh.
+    """
+    from .. import embeddings
+
+    try:
+        vecs = _w._page_vectors(vault, pages)
+    except Exception:  # noqa: BLE001 — offline / no model → bỏ cổng, quay về thuần từ vựng
+        return None
+    title_vec = {p.title: vecs[i] for i, p in enumerate(pages)}
+    ctx_cache: dict[str, list[float]] = {}
+
+    def confirm(canon: str, ctx: str) -> bool:
+        tv = title_vec.get(canon)
+        if tv is None:
+            return True
+        cv = ctx_cache.get(ctx)
+        if cv is None:
+            cv = embeddings.embed([ctx])[0]
+            ctx_cache[ctx] = cv
+        return embeddings.cosine(cv, tv) >= threshold
+
+    return confirm
+
+
+def autolink(
+    vault: str | Path, *, apply: bool = False, min_len: int = 4,
+    semantic: bool = False, sem_threshold: float = 0.35,
+) -> AutolinkReport:
+    """Quét CẢ vault: chỗ nào nhắc tên/alias 1 trang mà chưa `[[link]]` → tự gắn (alias-aware).
+
+    Bổ trợ `evolve_neighbors` (nối theo cosine) bằng nối theo **mention thực sự**. Mặc định DRY-RUN:
+    chỉ báo cáo; `apply=True` mới ghi. An toàn: lần-nhắc-đầu, bỏ qua code/heading/link-sẵn.
+
+    ``semantic=True``: bật **cổng ngữ nghĩa** — chỉ nối khi ngữ cảnh đủ gần nghĩa trang đích (chống
+    đồng âm). Chính xác hơn nhưng cần model embedding; offline → tự bỏ cổng.
+    """
+    pages = list(iter_wiki_pages(vault))
+    surface_map: dict[str, str] = {}
+    for p in pages:
+        for name in (p.title, *_page_aliases(p.meta)):
+            # ≥ min_len (4): tránh nối nhầm từ ngắn (vd 'ai' tiếng Việt = đại từ).
+            # Alias/acronym ngắn vẫn được resolve_action/check_links lo (dedup + validate link).
+            key = name.replace("_", " ").lower()
+            if len(key) >= min_len:
+                surface_map.setdefault(key, p.title)
+    surfaces = sorted(surface_map, key=len, reverse=True)   # dài trước để khớp cụm trước từ đơn
+    confirm = _semantic_confirm(vault, pages, sem_threshold) if semantic else None
+    rep = AutolinkReport(scanned=len(pages), applied=apply)
+    for p in pages:
+        new_body, added = _autolink_body(p, surfaces, surface_map, confirm)
+        if not added:
+            continue
+        rep.by_page[p.title] = added
+        rep.links_added += len(added)
+        if apply:
+            meta = dict(p.meta)
+            meta["updated"] = datetime.date.today().isoformat()
+            save_note(Note(path=p.path, meta=meta, body=new_body))
+    if apply and rep.links_added:
+        rebuild_index(vault)
+        log_event(vault, "autolink", f"{rep.links_added} link", f"trên {len(rep.by_page)} trang")
+    return rep

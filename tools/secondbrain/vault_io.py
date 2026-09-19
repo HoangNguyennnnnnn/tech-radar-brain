@@ -5,6 +5,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 from collections.abc import Iterator
 from dataclasses import dataclass
@@ -63,10 +64,31 @@ def iter_notes(vault: str | Path) -> Iterator[Note]:
         yield load_note(p)
 
 
+# Nguồn raw chờ nạp wiki: 00_Inbox (capture/radar/template Second Brain) + Clippings (thư mục
+# MẶC ĐỊNH của Obsidian Web Clipper — clip bằng template gốc vẫn được nạp, không cần chuyển tay).
+INBOX_DIRS = ("00_Inbox", "Clippings")
+# Template gốc Web Clipper chỉ ghi title/source/author/published/created/description/tags —
+# không có status/confidence của schema này. Clip vẫn hợp lệ nếu có created + source.
+CLIP_REQUIRED_FIELDS = ("created", "source")
+
+
+def inbox_files(vault: str | Path) -> list[Path]:
+    """Mọi note raw ở thư mục inbox (`INBOX_DIRS`), sắp theo đường dẫn."""
+    return sorted(f for d in INBOX_DIRS for f in (Path(vault) / d).glob("*.md"))
+
+
+def is_web_clip(note: Note) -> bool:
+    """Note do Obsidian Web Clipper tạo: tag `clippings` (template gốc + template Second Brain)
+    hoặc nằm trong thư mục `Clippings/`."""
+    tags = note.meta.get("tags") or []
+    tags = [tags] if isinstance(tags, str) else tags
+    return "Clippings" in note.path.parent.parts or "clippings" in {str(t).strip() for t in tags}
+
+
 def validate_frontmatter(note: Note) -> list[str]:
     """Trả về danh sách lỗi schema (rỗng nghĩa là hợp lệ)."""
     issues: list[str] = []
-    for f in REQUIRED_FIELDS:
+    for f in CLIP_REQUIRED_FIELDS if is_web_clip(note) else REQUIRED_FIELDS:
         value = note.meta.get(f)
         if value in (None, "", []):
             issues.append(f"thiếu field bắt buộc: {f}")
@@ -87,13 +109,59 @@ def validate_frontmatter(note: Note) -> list[str]:
 
 
 def save_note(note: Note, path: str | Path = None) -> None:
-    """Lưu note vào file (cập nhật frontmatter + body)."""
+    """Lưu note vào file (cập nhật frontmatter + body).
+
+    Giữ THỨ TỰ field như trong `meta` và đặt `type:` lên dòng đầu (quy ước _SCHEMA) — YAML dump
+    mặc định sort key sẽ xáo mọi note mỗi lần ghi.
+    """
     path = Path(path or note.path)
     path.parent.mkdir(parents=True, exist_ok=True)
 
-    post = frontmatter.Post(note.body, **note.meta)
+    meta = {"type": note.meta["type"], **note.meta} if "type" in note.meta else note.meta
+    post = frontmatter.Post(note.body, **meta)
     with open(path, "w", encoding="utf-8") as f:
-        f.write(frontmatter.dumps(post))
+        f.write(frontmatter.dumps(post, sort_keys=False))
 
     # Cập nhật path của note nếu đã move
     note.path = path
+
+
+_FM_BLOCK = re.compile(r"---\n.*?\n---\n", re.S)
+
+
+def read_body(path: str | Path) -> str:
+    """THÂN note nguyên văn (không qua python-frontmatter — nó cắt khoảng trắng đầu/cuối)."""
+    text = Path(path).read_text(encoding="utf-8")
+    m = _FM_BLOCK.match(text)
+    return text[m.end():] if m else text
+
+
+def write_body(path: str | Path, body: str) -> None:
+    """Thay THÂN note, giữ NGUYÊN VĂN khối frontmatter (khác `save_note`: dump lại cả YAML)."""
+    p = Path(path)
+    text = p.read_text(encoding="utf-8")
+    m = _FM_BLOCK.match(text)
+    p.write_text((text[:m.end()] if m else "") + body, encoding="utf-8")
+
+
+def patch_frontmatter(path: str | Path, fields: dict[str, Any]) -> None:
+    """Đặt field frontmatter TẠI CHỖ — giữ thứ tự/định dạng các dòng khác + body nguyên vẹn.
+
+    Khác `save_note` (dump lại cả YAML → sort key, đẩy `type:` khỏi dòng đầu, đổi style list).
+    Field đã có (kể cả giá trị nhiều dòng) được thay; chưa có → thêm cuối frontmatter.
+    Giá trị ghi dạng JSON — tập con hợp lệ của YAML.
+    """
+    p = Path(path)
+    text = p.read_text(encoding="utf-8")
+    m = re.match(r"---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        raise ValueError(f"không có frontmatter: {p}")
+    fm = m.group(1)
+    for key, value in fields.items():
+        line = f"{key}: {json.dumps(value, ensure_ascii=False)}"
+        # key + dòng tiếp nối (thụt lề HOẶC mục '- x' sát lề — kiểu save_note ghi) → thay cả khối
+        pat = rf"^{re.escape(key)}:.*(?:\n(?:[ \t]|- ).*)*"
+        fm, n = re.subn(pat, lambda _m, ln=line: ln, fm, count=1, flags=re.M)
+        if not n:
+            fm += "\n" + line
+    p.write_text(text[:m.start(1)] + fm + text[m.end(1):], encoding="utf-8")

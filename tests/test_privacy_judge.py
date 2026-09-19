@@ -13,11 +13,38 @@ def _note(body: str, meta: dict | None = None, path: str = "vault/_Wiki/x.md") -
 
 def test_sensitive_detects_secret_in_body():
     """Note QUÊN gắn nhãn nhưng body chứa khoá thật → vẫn bị loại khỏi cloud."""
-    assert wiki.is_sensitive_note(_note("khoá: sk-abcdefghijklmnopqrstuvwxyz012345"))
+    assert wiki.is_sensitive_note(_note("khoá: sk-q8Xm2LwT9vRk4ZpN7cYb1HdF3sJ6"))
     assert wiki.is_sensitive_note(_note("token: ghp_" + "a" * 36))
     assert wiki.is_sensitive_note(_note("-----BEGIN RSA PRIVATE KEY-----\nMIIE...\n-----END"))
-    assert wiki.is_sensitive_note(_note("password = hunter2example123"))
+    assert wiki.is_sensitive_note(_note("password = hunter2Qz81mxT"))
     assert wiki.is_sensitive_note(_note("cấu hình api_key: AIza" + "B" * 35))
+    assert wiki.is_sensitive_note(_note("secret: 'Zk3pQw9xLm2vRt7y'"))
+    assert wiki.is_sensitive_note(_note("password: correcthorsebatterystaple"))  # dài, chữ thường
+
+
+def test_sensitive_ignores_doc_placeholders():
+    """README repo chép vào tin radar: giá trị MẪU không phải secret → KHÔNG loại khỏi truy hồi."""
+    for body in (
+        'client = Client(api_key="your-api-key")',
+        'api_key="fc-YOUR_API_KEY"',
+        "apiKey: 'YOUR_PUBLIC_API_KEY', secret: 'YOUR_SECRET_PRIVATE_KEY'",
+        'token="dapi-xxxxxxxx"',
+        'password: "replace-with-a-strong-password"',
+        'secret: "change-this-to-a-secure-random-string"',
+        'api_key="ROBOFLOW_API_KEY"',                        # tên biến env
+        "PASSWORD=admin_password",                           # chỉ nhắc lại tên key
+        'apiKey: "openai-oauth"',                            # chữ thường ngắn = tên
+        "ví dụ ghp_aBcDeFgHiJkLmNoPqRsTuVwXyZ0123456789 và AKIA1234567890123456",  # token bịa dãy
+        "AWS docs: AKIAIOSFODNN7EXAMPLE",
+    ):
+        assert not wiki.is_sensitive_note(_note(body)), body
+
+
+def test_sensitive_path_checks_folders_not_titles():
+    """Tên FILE là tiêu đề tin ('Even the Secret Service…') → không coi là nhãn nhạy cảm."""
+    news = "radar-vault/00_Inbox/Even_the_Secret_Service.md"
+    assert not wiki.is_sensitive_note(_note("tin", path=news))
+    assert wiki.is_sensitive_note(_note("x", path="vault/_Sensitive/note.md"))
 
 
 def test_sensitive_ignores_prose_mentions():

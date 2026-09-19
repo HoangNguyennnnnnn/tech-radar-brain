@@ -68,3 +68,16 @@ def test_iter_notes_skips_template_dirs(tmp_path: Path):
     _write(tmp_path / "_Templates", "tpl.md", VALID)
     names = [n.path.name for n in vault_io.iter_notes(tmp_path)]
     assert names == ["real.md"]
+
+
+def test_save_note_keeps_field_order_with_type_first(tmp_path):
+    # YAML dump mặc định SORT key → `type:` rời dòng đầu (trái _SCHEMA) + xáo field mỗi lần ghi.
+    from secondbrain.vault_io import Note, load_note, save_note
+
+    p = tmp_path / "n.md"
+    save_note(Note(path=p, meta={"tags": ["a"], "type": "concept", "updated": "2026-01-01",
+                                 "aliases": ["X"]}, body="thân\n"))
+    head = p.read_text(encoding="utf-8").split("---")[1].strip().splitlines()
+    assert [ln.split(":")[0] for ln in head if not ln.startswith("-")] == [
+        "type", "tags", "updated", "aliases"]
+    assert load_note(p).meta["aliases"] == ["X"]

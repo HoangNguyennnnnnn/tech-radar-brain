@@ -43,11 +43,16 @@ if ($radarPaused) {
   # --autolink: quét-nối toàn vault CHẬM nhiều phút — chạy đêm không ai chờ nên bật ở đây
   Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 10 --autolink }
 }
+# Tự dọn (0 LLM, idempotent): stub khái niệm đồng bộ summary/alias/deep-link + danh mục khái niệm
+Step "radar repair"      { & $uv run --extra ai sb wiki repair --apply }
 
 # 3) Dreaming trên vault cá nhân (weak-tie + nguồn quên) + DỌN link gãy (ingest hay đẻ dangling)
 $env:SB_VAULT_PATH = $vault
 Step "wiki dream"        { & $uv run --extra ai sb wiki dream }
 Step "wiki fix-links"    { & $uv run --extra ai sb wiki fix-links --apply }
+# Tự dọn (0 LLM): source_count · alias trong thân → frontmatter · khối Type/Summary/Aliases di sản
+Step "wiki repair"       { & $uv run --extra ai sb wiki repair --apply }
+Step "wiki gate"         { & $uv run --extra ai sb wiki gate }
 
 # 4) TỰ ĐỒNG BỘ GIT (opt-in): đặt SB_NIGHTLY_GIT=1 để job đêm tự commit+rebase+push nội dung
 # sinh ra → sáng ra máy khác chỉ việc `git pull` (fast-forward, KHÔNG conflict, nhờ .gitattributes

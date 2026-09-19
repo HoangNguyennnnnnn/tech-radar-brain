@@ -58,3 +58,17 @@ def test_gemma_embed_batches_and_orders(monkeypatch):
     out = emb._gemma_embed(["a", "b", "c"], batch=2)   # 2 lô: [a,b] rồi [c]
     assert len(out) == 3 and all(len(r) == 4 for r in out)
     assert out[0] == [0.0, 1.0, 2.0, 3.0] and out[2] == [0.0, 1.0, 2.0, 3.0]
+
+
+def test_similarity_vectors_use_gemma_sts_prompt_only_for_gemma(monkeypatch):
+    # EmbeddingGemma so 2 CÂU cần task prompt (trần câu cùng nghĩa ~0.85 → ~0.92); khác: nguyên văn.
+    from secondbrain import embeddings as emb
+
+    seen: list[list[str]] = []
+    monkeypatch.setattr(emb, "embed", lambda ts: seen.append(ts) or [[1.0] for _ in ts])
+    for model, prefixed in [("onnx-community/embeddinggemma-300m-ONNX", True),
+                            ("sentence-transformers/paraphrase-multilingual-mpnet-base-v2", False)]:
+        monkeypatch.setattr(emb, "get_settings",
+                            lambda m=model: type("S", (), {"embedding_model": m})())
+        emb.similarity_vectors(["câu hỏi"])
+        assert seen[-1][0].startswith(emb._STS_PROMPT) is prefixed

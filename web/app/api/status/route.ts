@@ -1,7 +1,7 @@
 import path from "node:path";
 import { NextRequest, NextResponse } from "next/server";
 import { resolveVault, VAULTS } from "@/lib/config";
-import { countMd, obsidianOpenUrl } from "@/lib/vault";
+import { countMd, INBOX_DIRS, obsidianOpenUrl } from "@/lib/vault";
 import { runBridge } from "@/lib/engine";
 
 export const runtime = "nodejs";
@@ -11,7 +11,9 @@ export async function GET(req: NextRequest) {
   const sp = req.nextUrl.searchParams;
   const v = resolveVault(sp.get("vault"));
   const wikiCount = await countMd(path.join(v.dir, "_Wiki"));
-  const inboxCount = await countMd(path.join(v.dir, "00_Inbox"));
+  const inboxCount = (
+    await Promise.all(INBOX_DIRS.map((d) => countMd(path.join(v.dir, d))))
+  ).reduce((a, b) => a + b, 0);
   const radarCount = await countMd(path.join(VAULTS.radar.dir, "_Wiki"));
 
   const base = {

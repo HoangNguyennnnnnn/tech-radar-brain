@@ -105,6 +105,17 @@ def _gemma_embed(texts: list[str], *, batch: int = 16) -> list[list[float]]:
     return out
 
 
+_STS_PROMPT = "task: sentence similarity | query: "
+
+
+def similarity_vectors(texts: list[str]) -> list[list[float]]:
+    """Vector để so 2 CÂU/TÊN với nhau. EmbeddingGemma cần task prompt STS (model card): không có
+    thì 2 câu cùng nghĩa chỉ ~0.85 cosine, có prompt ~0.92. Model khác: embed nguyên văn."""
+    if get_settings().embedding_model in _GEMMA_ALIASES:
+        texts = [_STS_PROMPT + t for t in texts]
+    return embed(texts)
+
+
 def embed(texts: list[str], *, model: str | None = None) -> list[list[float]]:
     """Vector embedding cho từng text — dispatch EmbeddingGemma (onnxruntime) ↔ fastembed."""
     name = model or get_settings().embedding_model

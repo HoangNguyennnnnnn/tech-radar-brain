@@ -1,0 +1,323 @@
+"""Crawl RSS/Atom → 00_Inbox (lọc AI/IT, dedup link đã thấy, lọc ngày) + enrich tin ngắn."""
+
+from __future__ import annotations
+
+import json
+import logging
+import random
+import re
+import time
+from dataclasses import dataclass, field
+from datetime import UTC, date, datetime, timedelta
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+logger = logging.getLogger("secondbrain.radar")
+
+
+# Mốc "rất cũ" để tin KHÔNG đọc được ngày tháng xếp xuống cuối khi sort theo ngày.
+_MIN_DT = datetime.min.replace(tzinfo=UTC)
+
+
+def _parse_pub(s: str) -> datetime | None:
+    """Ngày đăng (RFC822 'Mon, 22 Jun 2026 14:00:00 +0200' hoặc ISO) → datetime UTC. Lỗi → None."""
+    s = (s or "").strip().strip('"')
+    if not s:
+        return None
+    dt: datetime | None = None
+    try:
+        dt = parsedate_to_datetime(s)              # RFC822/2822 (đa số RSS/Atom)
+    except (TypeError, ValueError, IndexError):
+        try:
+            dt = datetime.fromisoformat(s.replace("Z", "+00:00"))   # ISO 8601 dự phòng
+        except ValueError:
+            return None
+    if dt is None:
+        return None
+    if dt.tzinfo is None:                          # naive → coi như UTC
+        dt = dt.replace(tzinfo=UTC)
+    return dt.astimezone(UTC)
+
+
+# Feed RSS/Atom MIỄN PHÍ — ưu tiên CÔNG NGHỆ MỚI / REPO HAY / PAPER HAY (bớt tin tức báo chí).
+# Đã BỎ nguồn media-news (TechCrunch/VentureBeat/The Register/Smashing) để radar nghiêng về: dự án
+# GitHub trending, sản phẩm Show HN, paper arXiv, blog release kỹ thuật của hãng. Tin lệch chủ đề
+# còn sót bị _is_relevant() lọc. Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL/dòng).
+DEFAULT_FEEDS: list[str] = [
+    # --- REPO HAY: GitHub Trending (dự án nổi bật trong ngày, RSS cộng đồng) ---
+    "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",         # trending mọi ngôn ngữ
+    "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml",      # trending Python
+    "https://mshibanami.github.io/GitHubTrendingRSS/daily/rust.xml",        # trending Rust
+    "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml",  # trending TypeScript
+    # --- CÔNG NGHỆ MỚI: sản phẩm/tool người ta vừa build ---
+    "https://hnrss.org/show?points=50",                 # Show HN (≥50đ) — dự án/tool mới ra mắt
+    "https://hnrss.org/frontpage?points=100",           # Hacker News top (≥100đ; lọc lại AI/IT)
+    # --- PAPER HAY: arXiv (nghiên cứu mới) ---
+    "http://export.arxiv.org/rss/cs.AI",                # AI
+    "http://export.arxiv.org/rss/cs.LG",                # machine learning
+    "http://export.arxiv.org/rss/cs.CL",                # NLP / ngôn ngữ (LLM)
+    "http://export.arxiv.org/rss/cs.CV",                # computer vision
+    "http://export.arxiv.org/rss/cs.SE",                # software engineering
+    # --- Model/phần cứng mới: blog kỹ thuật của hãng (ít PR) ---
+    "https://huggingface.co/blog/feed.xml",             # Hugging Face — model/release mới
+    "https://developer.nvidia.com/blog/feed/",          # NVIDIA — GPU/CUDA/kỹ thuật
+]
+
+
+# Lọc chủ đề: CHỈ giữ tin AI / IT (phần mềm, hạ tầng, bảo mật, phần cứng máy tính). Khớp theo
+# RANH GIỚI TỪ (\b) để 'ai' KHÔNG dính 'trains'/'available'… (chống false-positive). 0 LLM.
+_TOPIC_TERMS = [
+    r"a\.?i", "agi", "ml", "llms?", "genai", "gpt", "chatgpt", "openai", "anthropic",
+    "claude", "gemini", "llama", "mistral", "deepmind", "deepseek", "huggingface",
+    "machine learning", "deep learning", "neural", "transformers?", "diffusion",
+    "generative", "multimodal", "nlp", "computer vision", "reinforcement learning",
+    "embeddings?", "inference", r"fine-?tun\w*", r"pre-?train\w*", "benchmark", "datasets?",
+    "agents?", "agentic", "rag", "models?", "chatbot",
+    "software", "hardware", "developers?", "programming", "programmer", "coding",
+    "code", "codebase", "apis?", "sdk", "framework", "library", "compiler", r"open-?source",
+    "javascript", "typescript", "python", "rust", "golang", "kotlin", "webassembly",
+    "cloud", "aws", "azure", "kubernetes", "docker", "container", "serverless",
+    "database", "server", "linux", "unix", "windows", "macos", "android", "ios",
+    "browser", "frontend", "backend", "devops", "saas",
+    "cybersecurity", "infosec", "security", "hackers?", "hacking", "malware",
+    "ransomware", "phishing", "spyware", "botnet", "encryption", r"cryptograph\w*",
+    r"vulnerabilit\w+", "zero-day", "exploits?", r"breach\w*", "ddos", "firewall",
+    "nvidia", "amd", "intel", "arm", "tsmc", "gpus?", "tpu", "cpu", "npu",
+    "chips?", "silicon", "semiconductors?", "datacenter", "data center", r"supercomput\w+",
+    r"quantum comput\w+", "robots?", "robotics", "autonomous", "automation",
+    "blockchain", "crypto", "startups?",
+]
+
+
+_TOPIC_RE = re.compile(r"\b(?:" + "|".join(_TOPIC_TERMS) + r")\b", re.IGNORECASE)
+
+
+def _is_relevant(*texts: str) -> bool:
+    """True nếu tiêu đề/tóm tắt có ÍT NHẤT 1 từ khoá AI/IT → giữ; không có → tin lệch chủ đề, bỏ."""
+    return bool(_TOPIC_RE.search(" ".join(t for t in texts if t)))
+
+
+def _seen_path(vault: str | Path) -> Path:
+    return Path(vault) / "_Wiki" / "_meta" / ".radar_seen.json"
+
+
+def _load_seen(vault: str | Path) -> dict[str, None]:
+    """Ledger link đã thấy — dict GIỮ THỨ TỰ chèn (recency) để prune đúng '5000 gần nhất'."""
+    p = _seen_path(vault)
+    if not p.exists():
+        return {}
+    try:
+        return dict.fromkeys(json.loads(p.read_text(encoding="utf-8")))
+    except Exception as e:  # noqa: BLE001 — ledger hỏng → coi như rỗng, không sập
+        logger.warning(f"radar seen ledger lỗi: {e}")
+        return {}
+
+
+def _save_seen(vault: str | Path, seen: dict[str, None]) -> None:
+    p = _seen_path(vault)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    # Giữ 5000 link THÊM GẦN ĐÂY NHẤT (theo thứ tự chèn dict), KHÔNG theo bảng chữ cái: link mới
+    # có alphabet thấp (vd 'a...') từng bị sorted()[-5000:] prune oan → re-crawl thành note trùng.
+    p.write_text(json.dumps(list(seen)[-5000:], ensure_ascii=False), encoding="utf-8")
+
+
+def load_feeds(feeds_file: str | Path | None) -> list[str]:
+    """Đọc danh sách feed từ file (1 URL/dòng, bỏ dòng trống + dòng '#'). None → DEFAULT_FEEDS."""
+    if not feeds_file:
+        return list(DEFAULT_FEEDS)
+    lines = Path(feeds_file).read_text(encoding="utf-8").splitlines()
+    urls = [ln.strip() for ln in lines if ln.strip() and not ln.lstrip().startswith("#")]
+    return urls or list(DEFAULT_FEEDS)
+
+
+@dataclass
+class RadarReport:
+    feeds: int = 0
+    new_items: int = 0
+    skipped: int = 0           # đã thấy trước đó (dedup)
+    stale: int = 0             # quá cũ so với --days (lọc tin lỗi thời)
+    off_topic: int = 0         # không phải AI/IT → bỏ (lọc chủ đề)
+    failed_feeds: int = 0
+    titles: list[str] = field(default_factory=list)
+
+
+def _fetch_feeds(feeds: list[str], concurrency: int) -> list[tuple[str, str | None]]:
+    """Tải XML các feed SONG SONG (mỗi feed 1 domain → lịch sự, an toàn) → [(url, xml|None)].
+
+    Học MediaCrawler: crawl đồng thời có kiểm soát. Feed lỗi → (url, None), không chặn feed khác.
+    ``concurrency`` ≤ 1 hoặc ≤ 1 feed → chạy tuần tự.
+    """
+    from .. import capture
+
+    def _one(u: str) -> tuple[str, str | None]:
+        try:
+            return u, capture._fetch_url(u)
+        except Exception as e:  # noqa: BLE001 — 1 feed lỗi không chặn feed khác
+            logger.warning(f"radar feed lỗi {u}: {e}")
+            return u, None
+
+    if concurrency <= 1 or len(feeds) <= 1:
+        return [_one(u) for u in feeds]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=min(concurrency, len(feeds))) as ex:
+        return list(ex.map(_one, feeds))
+
+
+def crawl(
+    vault: str | Path, *, feeds: list[str] | None = None,
+    max_items: int = 15, dedup: bool = True, enrich: bool = False, enrich_min: int = 200,
+    days: int | None = None, topic_filter: bool = True, concurrency: int = 5,
+) -> RadarReport:
+    """Fetch feeds → lưu tin MỚI vào 00_Inbox (tag `radar`). 0 LLM. Dedup theo link đã thấy.
+
+    ``days``: chỉ giữ tin đăng trong N ngày gần đây (crawl SÁT NGÀY, bỏ tin lỗi thời evergreen
+    mà feed kẹp vào). Tin không đọc được ngày → vẫn giữ. ``None``/≤0 = không lọc.
+    Mỗi feed lấy tin MỚI NHẤT trước (sort theo ngày đăng) rồi mới cắt ``max_items``.
+
+    ``topic_filter``: CHỈ giữ tin AI/IT (``_is_relevant``) — bỏ tin khoa học/chính trị/tài chính
+    lệch chủ đề. Tắt bằng ``topic_filter=False`` nếu muốn lấy tất cả.
+
+    ``enrich``: feed nào tóm tắt < ``enrich_min`` ký tự (HN/HF chỉ có tiêu đề) → tự fetch bài báo
+    lấy nội dung thật. Graceful: paywall/timeout/chặn → giữ tóm tắt gốc, không sập.
+    """
+    from .. import capture
+
+    feeds = feeds if feeds is not None else list(DEFAULT_FEEDS)
+    seen: dict[str, None] = _load_seen(vault) if dedup else {}
+    cutoff = datetime.now(UTC) - timedelta(days=days) if days and days > 0 else None
+    rep = RadarReport(feeds=len(feeds))
+    for _url, xml_text in _fetch_feeds(feeds, concurrency):   # tải feed song song, xử lý tuần tự
+        if xml_text is None:                          # feed lỗi (đã log trong _fetch_feeds)
+            rep.failed_feeds += 1
+            continue
+        items = capture._parse_feed(xml_text)
+        items.sort(key=lambda it: _parse_pub(it.get("published", "")) or _MIN_DT, reverse=True)
+        kept = 0
+        for item in items:
+            if max_items and kept >= max_items:   # max_items ≤ 0 → không giới hạn số tin/feed
+                break
+            link = item.get("link") or ""
+            key = link or item["title"]
+            if dedup and key in seen:
+                rep.skipped += 1
+                continue
+            pub_dt = _parse_pub(item.get("published", ""))
+            if cutoff and pub_dt and pub_dt < cutoff:        # tin quá cũ → bỏ (giữ tin sát ngày)
+                rep.stale += 1
+                continue
+            _, summary = capture._strip_html(item.get("summary", ""))
+            if topic_filter and not _is_relevant(item["title"], summary):   # chỉ giữ AI/IT
+                rep.off_topic += 1
+                continue
+            if enrich and len(summary) < enrich_min and link.startswith("http"):
+                try:                                          # tin thiếu nội dung → lấy từ bài báo
+                    _, full = capture._strip_html(capture._fetch_url(link, timeout=10))
+                    if len(full) > len(summary):
+                        summary = full[:15000]                # lấy gần như toàn bài, không cắt cụt
+                except Exception:  # noqa: BLE001 — paywall/timeout/chặn → giữ summary gốc
+                    pass
+            pub = (item.get("published") or "").replace('"', "'").strip()
+            head = f"> Nguồn: {link}" + (f" · 📅 {pub}" if pub else "")
+            body = f"{head}\n\n{summary}"
+            content = capture._build_note(
+                item["title"], body, source=link, tags=["type/rss-capture", "radar"],
+                extra_meta={"published": f'"{pub}"'} if pub else None,
+            )
+            fname = f"{date.today().isoformat()}_radar_{capture._slugify(item['title'], 30)}.md"
+            capture._save(content, fname, Path(vault))
+            seen[key] = None
+            rep.new_items += 1
+            rep.titles.append(item["title"])
+            kept += 1
+    if dedup:
+        _save_seen(vault, seen)
+    return rep
+
+
+def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
+    """Tin radar MỚI NHẤT theo NGÀY ĐĂNG → dict {title, summary, source, published}. 0 LLM.
+
+    Sort theo ngày đăng (không phải mtime) → note luôn ưu tiên tin sát ngày; tin lỗi thời
+    còn sót trong inbox bị đẩy xuống cuối, rơi khỏi ``limit``.
+    """
+    import frontmatter
+
+    inbox = Path(vault) / "00_Inbox"
+    out: list[dict] = []
+    for f in inbox.glob("*_radar_*.md"):
+        post = frontmatter.load(f)
+        lines = post.content.splitlines()
+        title = next((ln.lstrip("# ").strip() for ln in lines if ln.strip()), f.stem)
+        prose = "\n".join(
+            ln for ln in lines if ln.strip() and not ln.lstrip().startswith(("#", ">"))
+        ).strip()
+        pub = str(post.get("published", ""))
+        out.append({
+            "title": title,
+            "summary": prose[:8000],          # gần như đầy đủ (tin đã enrich) cho AI phân tích sâu
+            "source": str(post.get("source", "")),
+            "published": pub,
+            "file": f.stem,                   # để topic note trỏ [[raw]] về tin gốc (truy nguồn)
+            "_dt": _parse_pub(pub) or datetime.fromtimestamp(f.stat().st_mtime, tz=UTC),
+        })
+    out.sort(key=lambda r: r["_dt"], reverse=True)
+    for r in out:
+        r.pop("_dt", None)
+    return out if limit <= 0 else out[:limit]   # limit ≤ 0 → lấy TẤT CẢ (không giới hạn)
+
+
+def enrich_inbox(
+    vault: str | Path, *, min_len: int = 400, max_chars: int = 15000,
+    timeout: int = 12, limit: int | None = None, force: bool = False, sleep_sec: float = 0.5,
+) -> dict:
+    """Bù nội dung: tin radar nào nội dung < ``min_len`` → fetch lại TRANG GỐC lấy nội dung đầy đủ.
+
+    Ghi đè phần thân note trong 00_Inbox (giữ frontmatter + tiêu đề + dòng Nguồn). Chỉ cập nhật khi
+    nội dung mới DÀI HƠN (không làm tệ đi). ``force``: fetch lại MỌI tin (kể cả đã dài) để làm sạch
+    nội dung cũ lẫn nav/menu. Graceful: fetch lỗi → giữ nguyên. Trả số đã bù/lỗi.
+
+    ``sleep_sec``: nghỉ ngẫu nhiên 0..sleep_sec giây GIỮA các lần fetch (học MediaCrawler) → lịch
+    sự, đỡ bị rate-limit/chặn. 0 = không nghỉ (test).
+    """
+    import frontmatter
+
+    from .. import capture
+
+    inbox = Path(vault) / "00_Inbox"
+    files = sorted(inbox.glob("*_radar_*.md"), key=lambda p: p.stat().st_mtime, reverse=True)
+    if limit:
+        files = files[:limit]
+    res = {"checked": 0, "enriched": 0, "failed": 0}
+    for f in files:
+        post = frontmatter.load(f)
+        lines = post.content.splitlines()
+        prose = "\n".join(
+            ln for ln in lines
+            if ln.strip() and not ln.startswith("#") and not ln.lstrip().startswith(">")
+        ).strip()
+        if not force and len(prose) >= min_len:    # đã đủ nội dung → bỏ qua (trừ khi --force)
+            continue
+        res["checked"] += 1
+        src = str(post.get("source", ""))
+        if not src.startswith("http"):
+            continue
+        if sleep_sec > 0:                          # lịch sự: giãn cách giữa các lần fetch
+            time.sleep(random.uniform(0, sleep_sec))
+        try:
+            _, full = capture._strip_html(capture._fetch_url(src, timeout=timeout))
+        except Exception as e:  # noqa: BLE001 — paywall/timeout/chặn → giữ nguyên
+            res["failed"] += 1
+            logger.warning(f"radar enrich lỗi {src}: {e}")
+            continue
+        full = full.strip()[:max_chars]
+        if len(full) < 200:                        # fetch ra gần rỗng → giữ nguyên
+            continue
+        if not force and len(full) <= len(prose):  # không dài hơn → không ghi đè
+            continue
+        title_line = next((ln for ln in lines if ln.startswith("# ")), f"# {f.stem}")
+        head_line = next((ln for ln in lines if ln.lstrip().startswith(">")), "")
+        parts = [title_line, ""] + ([head_line, ""] if head_line else []) + [full]
+        post.content = "\n".join(parts).strip() + "\n"
+        f.write_text(frontmatter.dumps(post), encoding="utf-8")
+        res["enriched"] += 1
+    return res

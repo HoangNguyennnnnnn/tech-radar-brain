@@ -45,6 +45,8 @@ jobs:
           # --limit 60: gom 60 tin MỚI NHẤT trong 1 lô → chủ đề gọn, mạch lạc (tránh phân mảnh khi
           # gom cả kho inbox cũ). Tin cũ vẫn nằm ở 00_Inbox; chủ đề nguội tự decay/archive.
           uv run sb radar notes --limit 60
+          # tự dọn 0-LLM: stub khái niệm (summary/alias/deep-link) + danh mục khái niệm
+          uv run sb wiki repair --apply || true
           uv run sb wiki index
 
       - name: Vault cá nhân — bảo trì 0-LLM (validate + dreaming + lint + Error Book + index)
@@ -59,6 +61,8 @@ jobs:
           uv run sb wiki lint >> docs/nightly-latest.md || true
           # Error Book (evolvability SOTA): discover lỗi + Layer-1 tự sửa (rebuild index) mỗi đêm.
           uv run sb wiki errorbook --fix >> docs/nightly-latest.md || true
+          # tự dọn 0-LLM: source_count · alias trong thân → frontmatter · khối Type/Summary di sản
+          uv run sb wiki repair --apply >> docs/nightly-latest.md || true
           uv run sb wiki index
 
       - name: Persona TỰ CẬP NHẬT (Chủ nhật hằng tuần, chỉ khi còn draft)

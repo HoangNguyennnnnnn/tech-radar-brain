@@ -1,4 +1,4 @@
-"""Test eval harness (eval.py) — naive RAG + recall + report (deterministic)."""
+"""Test eval harness (eval.py) — recall đường production + multihop A/B + bench (deterministic)."""
 
 from __future__ import annotations
 
@@ -6,14 +6,6 @@ from pathlib import Path
 
 import pytest
 from secondbrain import eval as ev
-
-
-def test_chunk_overlap():
-    text = " ".join(str(i) for i in range(120))
-    chunks = ev._chunk(text, size=50, overlap=10)
-    assert len(chunks) >= 2
-    assert chunks[0].split()[0] == "0"                 # bắt đầu từ từ đầu
-    assert chunks[1].split()[0] == "40"                # step = size - overlap = 40
 
 
 def test_recall_at_k_loose_match():
@@ -30,115 +22,26 @@ def test_load_golden_skips_comments(tmp_path: Path):
     assert len(g) == 1 and g[0]["question"] == "q"
 
 
-def test_naive_retrieve_ranks_by_chunk_cosine(tmp_path: Path, monkeypatch):
-    inbox = tmp_path / "00_Inbox"
-    inbox.mkdir(parents=True)
-    (inbox / "Note A.md").write_text("---\ntags: []\n---\n# Note A\n\ngraph rag data\n", "utf-8")
-    (inbox / "Note B.md").write_text("---\ntags: []\n---\n# Note B\n\ncooking recipe\n", "utf-8")
+def test_retrieval_report_measures_query_context_on_a_copy(tmp_path: Path, monkeypatch):
+    # Đo ĐÚNG đường production (query_context ghi log.md) → phải chạy trên bản sao vault.
     import secondbrain.embeddings as emb
-    monkeypatch.setattr(
-        emb, "embed", lambda ts: [[1.0, 0.0] if "graph" in t else [0.0, 1.0] for t in ts]
-    )
-    idx = ev.build_naive_index(tmp_path)
-    got = ev.naive_retrieve(idx, "graph rag", k=2)
-    assert got[0] == "Note A"                          # chunk gần query nhất → note nguồn lên đầu
 
-
-def test_naive_retrieve_hybrid_uses_bm25(monkeypatch):
-    """A1-hybrid: BM25 phải ĐỔI thứ hạng so cosine thuần (note chứa từ khoá được kéo lên)."""
-    idx = ev.NaiveIndex(
-        chunks=["alpha alpha alpha", "beta beta beta", "gamma zebra gamma"],
-        sources=["A", "B", "C"],
-        vecs=[[1.0, 0.0], [0.7, 0.71], [0.0, 1.0]],
-    )
-    import secondbrain.embeddings as emb
-    monkeypatch.setattr(emb, "embed", lambda ts: [[1.0, 0.0] for _ in ts])   # query gần A
-    assert ev.naive_retrieve(idx, "zebra", 3) == ["A", "B", "C"]              # cosine: C cuối
-    hyb = ev.naive_retrieve_hybrid(idx, "zebra", 3)
-    assert hyb.index("C") < hyb.index("B")            # BM25 'zebra' kéo C VƯỢT B (cosine: C cuối)
-
-
-def test_report_renders_h2_verdict(monkeypatch):
-    monkeypatch.setattr(ev, "eval_qa", lambda v, g, k=8: {
-        "n": 2, "k": k, "a1_recall": 0.50, "a2_recall": 0.80,
-        "by_type": {"single-hop": 0.80}, "rows": [],
-    })
-    text = ev.report("x", [{"question": "q", "gold_notes": ["A"]}])
-    assert "A2" in text and "80.0%" in text and "ủng hộ H2" in text
-
-
-def test_inject_dup_noise_pollutes_top1():
-    """Bản-trùng (vector y hệt, tên '⟨dup⟩') chiếm top-1 → naive recall@1 tụt."""
-    idx = ev.NaiveIndex(chunks=["c"], sources=["Real"], vecs=[[1.0, 0.0]])
-    noisy = ev._inject_dup_noise(idx, factor=2)
-    assert len(noisy.sources) == 3                       # 1 gốc + 2 bản trùng
-    import secondbrain.embeddings as emb  # noqa: PLC0415
-
-    def fake(ts):
-        return [[1.0, 0.0] for _ in ts]
-    orig = emb.embed
-    emb.embed = fake
-    try:
-        assert ev.naive_retrieve(noisy, "q", 1)[0].startswith("⟨dup")   # bản trùng lên top-1
-    finally:
-        emb.embed = orig
-
-
-def test_distinct_ratio_counts_unique_sources():
-    scored = [(0.9, "A"), (0.8, "A"), (0.7, "B"), (0.6, "A")]
-    assert ev._distinct_ratio(scored, 4) == 0.5          # {A,B}/4 chunk = 2/4
-    assert ev._distinct_ratio([], 4) == 0.0
-
-
-def test_topk_sources_dedups_in_order():
-    scored = [(0.9, "A"), (0.85, "A"), (0.8, "B"), (0.7, "C")]
-    assert ev._topk_sources(scored, 2) == ["A", "B"]
-
-
-def _mk_vault(tmp_path: Path):
-    inbox = tmp_path / "00_Inbox"
-    inbox.mkdir(parents=True)
-    (inbox / "Note A.md").write_text("---\ntags: []\n---\n# Note A\n\ngraph rag data\n", "utf-8")
-    wiki = tmp_path / "_Wiki"
-    wiki.mkdir()
-    (wiki / "Note A.md").write_text(
-        "---\ntype: concept\nsources: [Note A]\nstatus: evergreen\n---\n# Note A\n\ngraph rag\n",
-        "utf-8",
-    )
-    return tmp_path
-
-
-def test_compare_full_shape_and_a2_flat_under_noise(tmp_path: Path, monkeypatch):
-    """compare_full trả đủ khối; A2 phẳng dưới nhiễu (đọc wiki đã hợp nhất)."""
-    import secondbrain.embeddings as emb  # noqa: PLC0415
-    monkeypatch.setattr(
-        emb, "embed", lambda ts: [[1.0, 0.0] if "graph" in t else [0.0, 1.0] for t in ts]
-    )
-    vault = _mk_vault(tmp_path)
-    golden = [{"question": "graph rag", "gold_notes": ["Note A"], "type": "single-hop"}]
-    c = ev.compare_full(vault, golden, ks=(1, 3))
-    assert set(c) >= {"recall_by_k", "latency", "corpus", "cost", "redundancy", "noise"}
-    assert c["corpus"]["raw_notes"] == 1
-    assert c["noise"]["a2_clean"] == c["noise"]["a2_noisy"]                   # A2 phẳng
-    # cost: A1 quét nhiều chunk hơn A2 quét trang → nhiều phép/câu hơn (hoặc bằng)
-    assert c["cost"]["a1_query_ops"] >= c["cost"]["a2_query_ops"]
-    assert c["cost"]["dim"] == 2                                             # embed mock 2 chiều
-    text = ev.report_full(vault, golden, ks=(1, 3))
-    assert "Recall@k theo k" in text and "Stress-test nhiễu" in text
-    assert "Chi phí (cost)" in text and "Quy mô (scale)" in text
-
-
-def test_compare_full_reuses_prebuilt_index(tmp_path: Path, monkeypatch):
-    """Truyền idx sẵn → compare_full KHÔNG gọi build_naive_index lại (tiết kiệm embed)."""
-    import secondbrain.embeddings as emb  # noqa: PLC0415
-    monkeypatch.setattr(emb, "embed", lambda ts: [[1.0, 0.0] for _ in ts])
-    vault = _mk_vault(tmp_path)
-    idx = ev.build_naive_index(vault)
-    monkeypatch.setattr(
-        ev, "build_naive_index", lambda *a, **k: (_ for _ in ()).throw(AssertionError("rebuilt!"))
-    )
-    c = ev.compare_full(vault, [{"question": "q", "gold_notes": ["Note A"]}], ks=(1,), idx=idx)
-    assert c["cost"]["a1_query_ops"] == len(idx.chunks)
+    monkeypatch.setattr(emb, "embed", lambda ts, **kw: [[1.0, 0.0] for _ in ts])
+    vault = tmp_path / "vault"
+    (vault / "_Wiki").mkdir(parents=True)
+    for title, body in [("Mem0", "Mem0 là bộ nhớ dài hạn cho agent."),
+                        ("Cosine similarity", "Cosine đo góc giữa hai vector.")]:
+        (vault / "_Wiki" / f"{title}.md").write_text(
+            f"---\ntype: concept\n---\n{body}\n", encoding="utf-8")
+    before = {p: p.read_bytes() for p in vault.rglob("*") if p.is_file()}
+    golden = [
+        {"question": "Mem0 là bộ nhớ gì?", "gold_notes": ["Mem0"], "type": "single-hop"},
+        {"question": "Giá cổ phiếu mai?", "gold_notes": [], "type": "abstention"},
+    ]
+    text = ev.retrieval_report(vault, golden, ks=(1, 5))
+    assert {p: p.read_bytes() for p in vault.rglob("*") if p.is_file()} == before
+    assert "| 1 | 100.0% | 100.0% |" in text          # abstention không tính vào mẫu số
+    assert "- (không có)" in text                       # không câu nào hụt ở k=5
 
 
 def test_compare_multihop_bandit_vs_fifo(tmp_path: Path, monkeypatch):
@@ -160,18 +63,6 @@ def test_compare_multihop_bandit_vs_fifo(tmp_path: Path, monkeypatch):
     assert c["arms"]["bandit"]["avg_gold_rank"] == 1.0
     text = ev.report_multihop(tmp_path, golden, budgets=(1, 2))
     assert "Bandit" in text and "Recall@budget" in text
-
-
-def test_scale_probe_grows_with_factor(tmp_path: Path, monkeypatch):
-    """scale_probe: ×N → số chunk (và RAM) nở tuyến tính theo factor."""
-    import secondbrain.embeddings as emb  # noqa: PLC0415
-    monkeypatch.setattr(emb, "embed", lambda ts: [[1.0, 0.0] for _ in ts])
-    monkeypatch.setattr(emb, "cosine", lambda a, b: 1.0)
-    vault = _mk_vault(tmp_path)
-    idx = ev.build_naive_index(vault)
-    sc = ev.scale_probe([{"question": "q"}], idx, factors=(1, 2, 4))
-    ns = [r["n_chunks"] for r in sc["rows"]]
-    assert ns[1] == 2 * ns[0] and ns[2] == 4 * ns[0]                          # tuyến tính
 
 
 def test_bench_bm25_prefers_term_match():

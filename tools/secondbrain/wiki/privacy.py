@@ -1,0 +1,125 @@
+"""Privacy guardrail: phát hiện note nhạy cảm (đường dẫn, nhãn, secret/số thẻ trong nội dung)."""
+
+from __future__ import annotations
+
+import re
+
+from ..vault_io import Note
+
+# Secret/PII precision-first: chỉ khớp định dạng NHẬN DIỆN CHẮC (private key, token nhà cung cấp,
+# hoặc gán `key: <giá-trị-dài-không-cách>`) → err an-toàn (loại note khỏi cloud) mà ít oan cho prose
+# chỉ NHẮC "api key". Note vẫn đọc/ingest được local; chỉ chặn gửi LLM cloud.
+_SECRET_PATTERNS = [
+    re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),                 # khối private key
+    re.compile(r"\bAIza[0-9A-Za-z_\-]{35}\b"),                          # Google API key
+    re.compile(r"\bsk-[A-Za-z0-9]{20,}\b"),                             # OpenAI-style
+    re.compile(r"\bgh[posru]_[A-Za-z0-9]{30,}\b"),                      # GitHub token
+    re.compile(r"\bAKIA[0-9A-Z]{16}\b"),                               # AWS access key
+    re.compile(r"\bxox[baprs]-[A-Za-z0-9\-]{10,}\b"),                  # Slack token
+]
+# gán `key: <giá-trị-dài>` — giá trị (group "v") còn phải qua `_real_assigned_value`
+_ASSIGNED_SECRET = re.compile(r"(?i)\b(?P<k>api[_-]?key|secret|password|passwd|token)\b\s*[:=]\s*"
+                              r"['\"]?(?P<v>[A-Za-z0-9/+_\-]{12,})")
+
+# Giá trị MẪU trong README/tài liệu (tin radar chép README repo): `your-api-key`, `YOUR_GROQ_KEY`,
+# `dapi-xxxxxxxx`, `replace-with-a-strong-password`… — không phải secret, loại để khỏi oan.
+_PLACEHOLDER = re.compile(r"(?i)your|xxxx|example|replace|change|placeholder|dummy|sample")
+_ENV_NAME = re.compile(r"[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+")   # ROBOFLOW_API_KEY = tên biến env
+
+
+def _sequential_run(s: str, n: int = 6) -> bool:
+    """Có dãy ≥n ký tự liên tiếp tăng dần (`abcdef`, `123456`) — dấu hiệu token VÍ DỤ bịa tay
+    (`ghp_aBcDeFgH…`, `AKIA1234567890…`); token thật ngẫu nhiên gần như không có (~62⁻⁵/vị trí)."""
+    s, run = s.casefold(), 1
+    for a, b in zip(s, s[1:], strict=False):
+        run = run + 1 if ord(b) == ord(a) + 1 else 1
+        if run >= n:
+            return True
+    return False
+
+
+def _fake_token(tok: str) -> bool:
+    return bool(_PLACEHOLDER.search(tok)) or _sequential_run(tok)
+
+
+def _real_assigned_value(key: str, val: str) -> bool:
+    """Giá trị gán cho key có giống secret thật? Loại: chữ mẫu, tên biến env, giá trị chỉ nhắc lại
+    tên key (`admin_password`), và chuỗi chữ-thường thuần ngắn (`openai-oauth`) — secret thật thường
+    có số / hoa-thường lẫn lộn / dài."""
+    if _fake_token(val) or _ENV_NAME.fullmatch(val):
+        return False
+    if re.sub(r"[_-]", "", key).casefold() in re.sub(r"[_-]", "", val).casefold():
+        return False
+    mixed_case = val.lower() != val and val.upper() != val
+    return any(c.isdigit() for c in val) or mixed_case or len(val) >= 20
+
+
+# PII số thẻ tín dụng/ghi nợ (khoảng trống đã ghi ở diem-yeu §10). Ứng viên = 13–19 chữ số nhóm
+# tùy chọn bằng cách/gạch; CHỈ báo khi khớp TIỀN TỐ thẻ thật + qua Luhn checksum → gần 0 oan (số
+# ngẫu nhiên qua cả prefix lẫn Luhn cực hiếm; hash/ID trong vault thường có chữ nên không lọt).
+# CHỈ nhận 2 hình dạng thẻ THẬT: 13–19 chữ số LIỀN, hoặc nhóm 4-4-4-4 (space/gạch). KHÔNG nhận
+# dãy số cách-nhau tùy ý (mảng dữ liệu 3-số/nhóm) — đó là nguồn oan trên KB lớn. biên (?<![\w.])
+# chặn dãy DÍNH chữ/định-danh (DOI 'd41586-023-…', ID trong URL). → 0 oan đo trên vault + radar.
+_CARD_CANDIDATE = re.compile(
+    r"(?<![\w.])(?:\d{13,19}|\d{4}[ -]\d{4}[ -]\d{4}[ -]\d{4})(?![\w.])"
+)
+
+
+# tiền tố thẻ thật: Visa/Mastercard/Amex/Discover/JCB/UnionPay
+_CARD_PREFIX = re.compile(r"(?:4|5[1-5]|3[47]|6011|65|35\d\d|62)")
+
+
+def _luhn_ok(num: str) -> bool:
+    """Luhn checksum (mod-10) — chuẩn xác thực số thẻ. `num` = chuỗi CHỈ chữ số."""
+    total, alt = 0, False
+    for ch in reversed(num):
+        d = ord(ch) - 48
+        if alt:
+            d = d * 2 - 9 if d * 2 > 9 else d * 2
+        total += d
+        alt = not alt
+    return total % 10 == 0
+
+
+def _has_card_number(text: str) -> bool:
+    """True nếu text chứa số thẻ HỢP LỆ (tiền tố thẻ thật + Luhn) — precision-first, ít oan."""
+    for m in _CARD_CANDIDATE.finditer(text):
+        digits = m.group().replace(" ", "").replace("-", "")
+        if 13 <= len(digits) <= 19 and _CARD_PREFIX.match(digits) and _luhn_ok(digits):
+            return True
+    return False
+
+
+def _has_secret_content(text: str) -> bool:
+    """text chứa secret/khoá/PII-thẻ NHẬN DIỆN CHẮC (precision-first, bỏ giá trị mẫu tài liệu)."""
+    if any(not _fake_token(m.group()) for p in _SECRET_PATTERNS for m in p.finditer(text)):
+        return True
+    if any(_real_assigned_value(m["k"], m["v"]) for m in _ASSIGNED_SECRET.finditer(text)):
+        return True
+    return _has_card_number(text)
+
+
+def is_sensitive_note(note: Note) -> bool:
+    """True nếu note phải bị loại khỏi context agent/cloud LLM theo privacy guardrail.
+
+    Ba tầng: (1) đường dẫn (`secret/`…), (2) frontmatter (tags/classification), (3) QUÉT NỘI DUNG
+    tìm secret/khoá (bắt cả note nhạy cảm QUÊN gắn nhãn → chống lọt lên cloud LLM).
+    """
+    markers = {
+        "classification/confidential", "confidential", "sensitive", "secret",
+        "_sensitive", "secrets",
+    }
+    # chỉ THƯ MỤC: tên file là tiêu đề tin/note ("Even the Secret Service…") → không phải nhãn
+    parts = {p.lower() for p in note.path.parent.parts}
+    if parts & markers or any(m in part for part in parts for m in ("_sensitive", "secret")):
+        return True
+    vals: list[str] = []
+    for key in ("tags", "tag", "classification", "privacy", "sensitivity"):
+        v = note.meta.get(key)
+        if isinstance(v, (list, tuple, set)):
+            vals.extend(str(x).strip().lower() for x in v)
+        elif v:
+            vals.append(str(v).strip().lower())
+    if any(v in markers or v.startswith("classification/confidential") for v in vals):
+        return True
+    return _has_secret_content(note.body)

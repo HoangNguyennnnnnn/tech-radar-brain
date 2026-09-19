@@ -1,0 +1,56 @@
+{
+	"schemaVersion": "0.1.0",
+	"name": "Second Brain → 00_Inbox",
+	"behavior": "create",
+	"noteNameFormat": "{{date|date:\"YYYY-MM-DD\"}}_{{title|safe_name}}",
+	"path": "00_Inbox",
+	"noteContentFormat": "# {{title}}\n\n> Nguồn: {{url}}\n\n{{content}}",
+	"properties": [
+		{
+			"name": "type",
+			"value": "web-clip",
+			"type": "text"
+		},
+		{
+			"name": "created",
+			"value": "{{date|date:\"YYYY-MM-DD\"}}",
+			"type": "date"
+		},
+		{
+			"name": "tags",
+			"value": "type/web-clip, clippings",
+			"type": "multitext"
+		},
+		{
+			"name": "status",
+			"value": "draft",
+			"type": "text"
+		},
+		{
+			"name": "confidence",
+			"value": "low",
+			"type": "text"
+		},
+		{
+			"name": "source",
+			"value": "{{url}}",
+			"type": "text"
+		},
+		{
+			"name": "author",
+			"value": "{{author}}",
+			"type": "text"
+		},
+		{
+			"name": "published",
+			"value": "{{published|date:\"YYYY-MM-DD\"}}",
+			"type": "date"
+		},
+		{
+			"name": "description",
+			"value": "{{description}}",
+			"type": "text"
+		}
+	],
+	"triggers": []
+}

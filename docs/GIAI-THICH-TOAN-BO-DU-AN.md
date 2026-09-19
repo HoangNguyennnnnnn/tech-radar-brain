@@ -140,7 +140,11 @@ inbox duy nhất, bất biến** — không phân loại sớm (phân loại là
 `.docx/.xlsx/.pptx` bằng **stdlib** (`zipfile` + XML), `.pdf` bằng `pypdf` (cần `--extra pdf`). 0
 dep nặng cho định dạng phổ biến.
 
-### 3.4. `radar.py` — Tech-Radar 2 lớp, tích hợp zero-loss
+### 3.4. `radar/` — Tech-Radar 2 lớp, tích hợp zero-loss
+> Package 6 module (tách 2026-09-18 từ `radar.py`, `radar.X` không đổi): `feeds` (crawl/lọc) →
+> `notes` (parse/2 lớp/tích hợp chi tiết) → `trends` (term/decay) → `links` (relink/prune) → `topics`
+> (khớp chủ đề ổn định, dedupe/merge) → `pipeline` (`synthesize_notes`).
+
 Pipeline: **`crawl`** (0 LLM, hút RSS/Atom công khai — hợp pháp, $0, **không scrape HTML thẳng**; lọc
 tin SÁT NGÀY + CHỈ AI/IT qua `_is_relevant`; dedup bằng ledger `.radar_seen.json`) → **`enrich`**
 (tin ngắn → fetch lại trang gốc) → **`notes`** (Gemini gom): mỗi chủ đề thành **2 lớp**:
@@ -157,8 +161,10 @@ tin SÁT NGÀY + CHỈ AI/IT qua `_is_relevant`; dedup bằng ledger `.radar_see
 > **MediaCrawler** (mã nguồn mở). "Topic document cập-nhật-được theo thời gian" ≈ *Infini Memory*
 > (SOTA bộ nhớ, theo tài liệu dự án).
 
-### 3.5. `wiki.py` ★ — trái tim hệ thống
-Module lớn nhất; gom nhiều luồng. Tách theo chức năng:
+### 3.5. `wiki/` ★ — trái tim hệ thống
+Package 14 module (tách 2026-09-18 từ `wiki.py` 4.6k dòng; `from secondbrain import wiki` + `wiki.X`
+không đổi): `text` · `privacy` · `templates` · `base` → `pages` → `ledger` → `retrieval` → `persona` →
+`memory` → `ingestion` → `consolidation` → `maintenance` → `answering` → `multihop`. Theo chức năng:
 
 #### 3.5.1. INGEST + WiCER
 `ingest()` đọc 1 nguồn raw → LLM **phân rã thành 1 HOẶC NHIỀU trang** liên kết chéo
@@ -205,7 +211,7 @@ Mặc định TẮT (+2–4s/câu CPU; CE thiên tiếng Anh → VI/JA đã bão
 > **Nguồn:** cross-encoder `Xenova/ms-marco-MiniLM-L-6-v2` (huấn luyện trên **MS MARCO**). Số đo:
 > HotpotQA **81→91% hit@1**, **77→83.2% recall@5** (`docs/eval/bench-rerank-hotpot.md`).
 
-#### 3.5.6. Các luồng phụ trong `wiki.py`
+#### 3.5.6. Các luồng phụ trong `wiki/` (`answering.py`, `templates.py`, `memory.py`)
 `answer()` (trả lời theo **mẫu báo cáo** auto-detect: qa/news/deepdive/daily/compare/decision +
 **chat/study/research/plan** cho web) · `summarize_dialogue()` (nén hồi quy hội thoại, [Phần 4.4]) ·
 `persona` (hồ sơ chủ nhân → tiêm vào mọi câu trả lời) · `dream` (nightly weak-tie + nguồn quên +
@@ -242,9 +248,11 @@ web) → trang ĐẦY ĐỦ ở vault cá nhân (type=concept, draft) + STUB tr�
 biết thì tự xây, có rồi thì link tới."
 
 ### 3.10. `eval.py` — chứng minh bằng SỐ
-`eval qa` (A1 naive-RAG vs A2 compiled-wiki, recall@k, 0 LLM) · `--full` (recall@k×k, độ trễ, nén
-corpus, RAM, quy mô ×N, stress nhiễu) · `eval bench` (HotpotQA + XQuAD-vi + JSQuAD-ja, ablation 5–6
-arm **cùng stack** với `wiki.search`) · `eval multihop` (bandit vs FIFO) · `golden`/`noise` (LLM).
+`eval qa` (recall@k k∈{1,3,5,8} của đường production `query_context`, 0 LLM, trên bản sao vault) ·
+`eval ragas` (`ragas_eval.py`: chấm CÂU TRẢ LỜI — answer_rate, faithfulness, answer relevancy + trần
+đo được, context precision/recall) · `eval bench` (HotpotQA + XQuAD-vi + JSQuAD-ja, ablation 5–6
+arm **cùng stack** với `wiki.search`) · `eval multihop` (bandit vs FIFO) · `golden` (LLM nháp).
+Baseline naive-RAG A1 (+ `--full`/noise) đã gỡ 2026-09-18 sau khi chứng minh xong (số cũ trong git history).
 Tăng tốc scoring numpy (`_bm25_prep` 1 lần/corpus): **58.6s→1.7s = 35×**, parity với bản cũ.
 > **Nguồn dữ liệu:** **HotpotQA** (đa-hop EN), **XQuAD-vi** (Google), **JSQuAD-ja** — bộ chuẩn công
 > khai. Kỷ luật "đo trước, tin sau": mọi quyết định kiến trúc có A/B đứng sau (`docs/eval/*`).
@@ -394,13 +402,13 @@ mode → template riêng trong `wiki.py`). **Lưu phát hiện**: nút 💾 dồ
 
 ---
 
-## Phần 8 — Kiểm thử (302 test) — bản đồ
+## Phần 8 — Kiểm thử (~400 test) — bản đồ
 
-19 file test phủ mọi module: `test_embeddings` (định tuyến Gemma onnxruntime vs fastembed) ·
+25 file test phủ mọi module (thêm 2026-09: `test_ragas_eval`, `test_repair`, `test_cli`): `test_embeddings` (định tuyến Gemma onnxruntime vs fastembed) ·
 `test_privacy_judge` (quét secret/PII Luhn) · `test_wiki` (81 ca: ingest/search/multihop/chat/
 summarize) · `test_wikilink` (T0/T1, mask giữ-offset, boundary VN, CJK longest-match) ·
 `test_japanese` (mọi ca tiếng Nhật) · `test_errorbook` (7 loại lỗi + constraint injection) ·
-`test_multihop` (bandit/sufficiency/budget) · `test_eval` (A1-vs-A2 + chi phí + scale + nhiễu) ·
+`test_multihop` (bandit/sufficiency/budget) · `test_eval` (recall đường production + bench) ·
 `test_radar` (2 lớp/decay/zero-loss/roll-archive) · `test_concepts` · `test_web_bridge` (new_note
 idempotent/no-overwrite, save_raw guard, append collector) · `test_setup` (.env/MCP merge
 không-đè/shortcut) · `test_integration_memory` (vòng đời E2E) · `test_capture`/`office`/`llm`/
@@ -425,11 +433,11 @@ không-đè/shortcut) · `test_integration_memory` (vòng đời E2E) · `test_c
 Năm câu hỏi vận hành, mỗi cái có cơ chế:
 | Tình huống | Cơ chế | Ở đâu |
 |---|---|---|
-| **2 thông tin gần trùng** | hợp nhất lúc ingest; `wiki dedupe`/`radar dedupe` (cosine) | `wiki.py`/`radar.py` |
-| **Nhiễu nhiều** | `_is_relevant` lọc AI/IT; `deprioritize_noise` đẩy meta xuống cuối | `radar.py`/MCP |
+| **2 thông tin gần trùng** | hợp nhất lúc ingest; `wiki dedupe`/`radar dedupe` (cosine) → `merge`/`rename` | `wiki/memory.py`/`radar/topics.py` |
+| **Nhiễu nhiều** | `_is_relevant` lọc AI/IT; `deprioritize_noise` đẩy meta xuống cuối | `radar/feeds.py`/MCP |
 | **Thông tin cũ** | recency prior + decay + `archive` (loại khỏi retrieval, giữ lịch sử) | `wiki.search`/`radar` |
 | **Cập nhật vs tạo mới** | `wiki_update` (bổ sung) / `wiki_supersede` (thay-có-lịch-sử) thay vì trùng | MCP |
-| **1 lĩnh vực quá nhiều tin** | radar 2 lớp (tóm tắt↔chi tiết) + `_roll_detail_archive` (16k → tách lưu trữ) | `radar.py` |
+| **1 lĩnh vực quá nhiều tin** | radar 2 lớp (tóm tắt↔chi tiết) + `_roll_detail_archive` (16k → tách lưu trữ) | `radar/notes.py` |
 > Chi tiết + nguồn (Infini Memory / temporal decay): vault doc *"Bản đồ — Vòng đời tri thức"*.
 
 ---
@@ -509,15 +517,15 @@ fusion; Qwen3 chậm; KV-cache/recurrent lạc tuyến với API model).
 
 | Phần | File chính | Đào sâu |
 |---|---|---|
-| Ingest + WiCER | `wiki.py` | KIEN-TRUC §2 |
-| Search hybrid + PPR | `wiki.py` | KIEN-TRUC §4–5 |
-| Multi-hop + bandit | `wiki.py` | KIEN-TRUC §6 |
-| Reranker | `embeddings.py`,`wiki.py` | KIEN-TRUC §7 |
+| Ingest + WiCER | `wiki/ingestion.py` | KIEN-TRUC §2 |
+| Search hybrid + PPR | `wiki/retrieval.py` | KIEN-TRUC §4–5 |
+| Multi-hop + bandit | `wiki/multihop.py` | KIEN-TRUC §6 |
+| Reranker | `embeddings.py`,`wiki/retrieval.py` | KIEN-TRUC §7 |
 | Cascade wikilink | `wikilink.py` | KIEN-TRUC §8 |
-| Radar 2 lớp + relink | `radar.py` | KIEN-TRUC §9–10 |
+| Radar 2 lớp + relink | `radar/` (pipeline · notes · links) | KIEN-TRUC §9–10 |
 | Error Book | `errorbook.py` | KIEN-TRUC §3 |
 | Multi-AI routing | `llm.py`,`config.py` | KIEN-TRUC §12 |
-| Eval | `eval.py` | KIEN-TRUC §13, `docs/eval/*` |
+| Eval | `eval.py`,`ragas_eval.py` | KIEN-TRUC §13, `docs/eval/*` |
 | Embeddings hạ tầng | `embeddings.py` | KIEN-TRUC §14 |
 | Web Control Panel | `web/` | Phần 4 (tài liệu này) |
 | Trí nhớ hội thoại | `ChatPanel.tsx`,`wiki.summarize_dialogue` | vault *"Trí nhớ hội thoại"* |

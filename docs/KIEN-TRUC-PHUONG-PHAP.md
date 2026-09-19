@@ -299,9 +299,13 @@ Không khoá 1 model. Route theo việc:
 ## 13. Luồng EVAL — chứng minh bằng SỐ, và tăng tốc
 
 ### Bản chất (`eval.py`)
-- **A1 vs A2** (`eval qa`): naive RAG (chunk raw + embed) vs compiled wiki (hybrid + sources) →
-  recall@k trên golden set, 0 LLM. `--full`: recall@k×k, độ trễ, nén corpus, chi phí RAM/cosine,
-  quy mô (nhân ảo ×N → A1 nở tuyến tính, A2 phẳng), stress nhiễu bản-trùng.
+- **Recall đường production** (`eval qa`): recall@k k∈{1,3,5,8} của `query_context` (đúng hàm
+  answer/MCP/web gọi) trên golden set, 0 LLM, chạy trên BẢN SAO vault (đường đọc ghi `log.md`). Đo
+  thẳng `search()` từng che lỗi index-first (search 100% nhưng `query_context` 50% @5).
+- **RAGAS native** (`eval ragas`, `ragas_eval.py`): chấm câu trả lời — faithfulness (N/A khi từ chối),
+  answer relevancy (cosine; đọc theo TRẦN đo được ~0.92, không so 1.0), context precision/recall.
+- *Lịch sử:* A1 naive-RAG vs A2 compiled-wiki (95.7% vs 34.8% recall@8, kể cả naive+hybrid+reranker;
+  quy mô ×N A1 nở tuyến tính; nhiễu bản-trùng A1 −20pp) — đã chứng minh xong, code gỡ 2026-09-18.
 - **Benchmark công khai** (`eval bench`): HotpotQA (đa-hop EN) + XQuAD-vi + JSQuAD-ja, ablation
   5–6 arm (dense/bm25/hybrid/rrf/rrf+title[/+rerank]) — **cùng stack** với `wiki.search`.
 - **Tăng tốc scoring numpy**: cosine → matmul chuẩn hoá 1 lần; BM25 → `_bm25_prep` tính 1 lần/corpus
@@ -357,17 +361,17 @@ có A/B đứng sau, kể cả những hướng đã **loại bằng số** (RRF
 
 | Phương pháp | File | Hàm/điểm chính |
 |---|---|---|
-| Ingest + WiCER | `wiki.py` | `ingest`, `_compile_prompt`, `_synthesize_verified` |
+| Ingest + WiCER | `wiki/ingestion.py` | `ingest`, `_compile_prompt`, `_synthesize_verified` |
 | Error Book | `errorbook.py` | `_RULES`, discover/constrain/inject/verify |
-| Hybrid search | `wiki.py` | `search` |
-| PPR | `wiki.py` | `_assoc_graph`, `_ppr` |
-| Multi-hop + bandit | `wiki.py` | `answer_multihop`, `_traverse`, `_bandit_pick` |
-| Reranker | `embeddings.py`, `wiki.py` | `rerank`, hook `SB_RERANKER` trong `search` |
+| Hybrid search | `wiki/retrieval.py` | `search`, `query_context` (đường production) |
+| PPR | `wiki/retrieval.py` | `_assoc_graph`, `_ppr` |
+| Multi-hop + bandit | `wiki/multihop.py` | `answer_multihop`, `_traverse`, `_bandit_pick` |
+| Reranker | `embeddings.py`, `wiki/retrieval.py` | `rerank`, hook `SB_RERANKER` trong `search` |
 | Cascade wikilink | `wikilink.py` | T0 Aho-Corasick, T1 margin, `gate` |
-| Radar 2 lớp | `radar.py` | `synthesize_notes`, `_integrate_detail` |
-| Relink provenance | `radar.py` | `_relink_inline_sources`, `relink_pages` |
+| Radar 2 lớp | `radar/pipeline.py`, `radar/notes.py` | `synthesize_notes`, `_integrate_detail` |
+| Relink provenance | `radar/links.py` | `_relink_inline_sources`, `relink_pages` |
 | Multi-AI routing | `llm.py`, `config.py` | `complete(task=)`, `model_for` |
-| Eval + speedup | `eval.py` | `eval_qa`, `bench_public`, `_bm25_prep` |
+| Eval + speedup | `eval.py`, `ragas_eval.py` | `retrieval_report`, `bench_public`, RAGAS `evaluate`; BM25 dùng chung `wiki/text.py` |
 | Embeddings hạ tầng | `embeddings.py` | cache ghim, `embed_cached`, custom registry |
 
 > Số liệu chi tiết: `docs/eval/{report,bench-public,bench-rerank-hotpot,bench-qwen3,multihop-report}.md`.

@@ -1,6 +1,6 @@
 # Quy tắc agent — Second Brain (LLM-Wiki)
 
-> Áp dụng cho MỌI trợ lý AI trong repo này (Cursor, Antigravity/Windsurf…). Bản đầy đủ: CLAUDE.md §7.
+> Áp dụng cho MỌI trợ lý AI trong repo này (Cursor, Antigravity/Windsurf…). Bối cảnh chung (bản đồ code, quy ước, việc còn mở): AGENTS.md · bản đầy đủ: CLAUDE.md §7.
 
 ## 1. Ưu tiên MCP tool (BẮT BUỘC)
 - Cần đọc kiến thức trong vault → gọi MCP tool TRƯỚC TIÊN, chủ động: `read_brain` / `wiki_query`.

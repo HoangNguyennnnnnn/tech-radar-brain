@@ -208,15 +208,17 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-    GOLD[golden_qa.jsonl] --> QA[eval qa: A1 naive-RAG vs A2 wiki → recall@k]
-    QA --> FULL[--full: + cost/RAM + scale nở-tuyến-tính + nhiễu]
+    GOLD[golden_qa.jsonl] --> SNAP[vault_snapshot: bản sao vault]
+    SNAP --> QA[eval qa: query_context → recall@1/3/5/8]
+    SNAP --> RG[eval ragas: answer → faithfulness · relevancy+trần · context P/R]
     GOLD --> MH[eval multihop: bandit vs FIFO → recall@budget + trùng]
-    FULL & MH --> REP[docs/eval/*.md]
+    QA & RG & MH --> REP[docs/eval/*.md]
 ```
 
-- **H2:** `compare_full` — A2 (compiled wiki) > A1 (naive RAG) recall@k + chi phí + quy mô + nhiễu bản-trùng.
+- **Recall:** `retrieval_report` — đo đúng đường production `query_context` (không phải `search()` trần).
+- **RAGAS:** `ragas_eval.evaluate` — judge `llm.complete(task=cheap)`, lỗi parse = None (không tính 0).
 - **Bandit A/B:** `compare_multihop` — recall@budget + hạng gold + độ trùng (bandit ≥ FIFO).
-- CLI: `sb eval qa [--full]` · `sb eval multihop` · `sb eval golden` (sinh nháp).
+- CLI: `sb eval qa` · `sb eval ragas` · `sb eval multihop` · `sb eval golden` (sinh nháp).
 
 ---
 

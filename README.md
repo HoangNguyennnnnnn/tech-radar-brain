@@ -1,6 +1,7 @@
 # Second Brain — LLM-Wiki
 
 > 🟢 **Người mới / không rành kỹ thuật?** Cài 1 lần: double-click **`CAI-DAT.bat`** → wizard tự cài + kết nối **Obsidian** (bản đồ kiến thức) & **Claude Desktop** (chat với bộ não). Hằng ngày: chat với AI ("trong bộ não có gì về X?") hoặc bấm shortcut **🧠 Bộ Não** mở bản đồ kiến thức trong Obsidian. KHÔNG cần terminal. Chi tiết: [**Hướng dẫn dễ hiểu nhất**](docs/huong-dan-don-gian.md) (5 phút).
+> · 📎 **Lưu bài web 1 phím** vào bộ não bằng [Obsidian Web Clipper](https://microsoftedge.microsoft.com/addons/detail/obsidian-web-clipper/eigdjhmgnaaeaonimdklocfekkaanfme): [**cách cài + template**](docs/web-clipper.md).
 > · 🤖 Dùng trên **nhiều AI** (Antigravity/Claude/Claude Code/Cursor…): [**Cách dùng đa-client**](docs/cach-su-dung-da-client.md).
 > · 🖥️ **Giao diện web cục bộ** (Next.js): [`web/`](web/) — `cd web && npm install && npm run dev` → localhost:8765. Tab **Trò chuyện** có trí nhớ 3 tầng + 4 chế độ (Trò chuyện/Học/Nghiên cứu/Kế hoạch) + 2 toggle nâng cao **🔎 Đa bước** (multihop) & **🎯 Chính xác cao** (rerank); tạo note 7 loại + thêm nguồn + duyệt + graph + radar.
 > · 🔧 Hiểu sâu [**luồng chi tiết từng pipeline**](docs/luong-chi-tiet.md) (sơ đồ + code).
@@ -44,6 +45,10 @@ vault/
 ## Cài đặt
 
 ```bash
+uv run sb setup                    # WIZARD 1 lệnh: chọn AI + dán key → .env, tải model, MCP config, mở Obsidian
+```
+Hoặc từng bước:
+```bash
 # 1. Tooling (Python 3.11+ qua uv)
 uv sync --extra ai                 # base + litellm (ingest) + fastembed (search/link)
 
@@ -75,14 +80,15 @@ cp .env.example .env               # rồi sửa SB_LLM_MODEL:
 ```bash
 # 1. CAPTURE nguồn raw → 00_Inbox (bất biến)
 uv run sb capture url https://...            # web article → markdown
-#   (hoặc kéo thả file / dùng Obsidian Web Clipper vào 00_Inbox/)
+#   hoặc bấm Obsidian Web Clipper trên trình duyệt (template: docs/web-clipper/second-brain.json
+#   → 00_Inbox/; template gốc → Clippings/ cũng được nạp) — xem docs/web-clipper.md
 
 # 2. INGEST: LLM tổng hợp nguồn → trang wiki + index + log  (cần LLM)
 uv run sb wiki ingest --folder 00_Inbox      # batch (bỏ qua nguồn chưa đổi → tiết kiệm token)
 uv run sb wiki ingest vault/00_Inbox/x.md    # một nguồn
 uv run sb wiki ingest x.md --verify          # WiCER: kiểm chứng fact không bị mất khi tổng hợp (opt-in, tốn thêm token)
 
-# 3. QUERY: hỏi dựa trên wiki (index-first, 0 LLM ở khâu tìm)
+# 3. QUERY: hỏi dựa trên wiki (hybrid search xếp hạng + index.md bù trang sót, 0 LLM ở khâu tìm)
 uv run sb wiki query "câu hỏi của bạn"       # trả về trang liên quan
 uv run sb wiki ask "câu hỏi của bạn"         # LLM tổng hợp câu trả lời + trích nguồn (cần LLM)
 uv run sb wiki search "từ khoá"              # BM25 + cosine thuần
@@ -90,6 +96,9 @@ echo "<nội dung>" | uv run sb wiki save "Tên trang"   # lưu câu trả lời
 
 # 4. LINT: kiểm tra sức khoẻ wiki định kỳ (0 LLM)
 uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross-ref · nên tạo trang
+uv run sb wiki gate     # CỔNG pre-commit: YAML hỏng · [[link]] gãy · link chéo vault gãy · trùng hoa/thường
+uv run sb wiki repair   # TỰ DỌN (0 LLM, job đêm chạy sẵn): alias, khối Type/Summary cũ, stub radar — DRY-RUN, --apply để ghi
+uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki rename` (DRY-RUN mặc định)
 ```
 
 > **Cách đơn giản nhất:** không cần gõ lệnh — chỉ cần **nói chuyện với AI agent** (Claude Code /
@@ -104,8 +113,9 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 
 ## Hiệu quả & chi phí
 
-- **Search:** vault thật ~89 trang → recall@5 **100%** self-test (lạc quan), latency **~172ms**; **golden 23 câu → A2 recall@8 95.7%** (multi-hop 100%).
-- **Eval A/B:** compiled wiki **95.7%** vs naive RAG **34.8%** @k=8 — naive + hybrid + reranker vẫn ≤34.8% → gap là *paradigm* (bench công khai HotpotQA/XQuAD/JSQuAD ở [eval/](docs/eval/); [report.md](docs/eval/report.md)).
+- **Truy hồi** (`sb eval qa`, đường production `query_context`, 22 câu golden): trang đúng ở **top-1 72.7% · top-3 95.5% · top-5 100%** ([report.md](docs/eval/report.md)).
+- **Câu trả lời** (`sb eval ragas`, RAGAS native): answer_rate **1.0** · faithfulness **1.0** · answer relevancy **0.819** (= 89% trần đo được 0.92 của embedding) · context precision **0.813** · context recall **0.933** ([ragas-report.md](docs/eval/ragas-report.md)).
+- **Wiki vs naive RAG** (đo 2026-07, code baseline đã gỡ — xem git history): compiled wiki **95.7%** vs naive RAG **34.8%** recall@8, kể cả khi naive dùng hybrid + reranker → gap là *paradigm*. Bench công khai HotpotQA/XQuAD/JSQuAD ở [eval/](docs/eval/).
 - **Token:** chỉ `ingest` tốn LLM; ledger bỏ qua nguồn không đổi; embedding local $0.
 - Chi tiết: `sb wiki measure --report` · `uv run python scripts/bench_wiki_scale.py`.
 
@@ -120,6 +130,9 @@ uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross
 
 ## Phát triển
 ```bash
-uv run pytest && uv run ruff check .    # 302 test xanh
+uv run pytest && uv run ruff check .    # ~400 test xanh
+git config core.hooksPath .githooks    # bật cổng pre-commit `sb wiki gate` (wizard tự làm)
 ```
+Code: `tools/secondbrain/` — `wiki/` (lõi LLM-Wiki, 14 module) · `radar/` (tin công nghệ) · `eval.py` +
+`ragas_eval.py` (đo) · `cli.py` / `mcp_server.py` / `web_bridge.py` (3 mặt tiền). Bối cảnh cho AI agent: [AGENTS.md](AGENTS.md).
 Stack: Python 3.11 · uv · Typer/Rich · python-frontmatter · litellm · fastembed · pytest/ruff.

@@ -1,30 +1,30 @@
 <!-- gitnexus:start -->
 # GitNexus — Code Intelligence
 
-This project is indexed by GitNexus as **tech-radar-brain** (8613 symbols, 9773 relationships, 145 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
+This project is indexed by GitNexus as **tech-radar-brain** (48689 symbols, 53095 relationships, 477 execution flows).
 
-> Index stale? Run `node .gitnexus/run.cjs analyze` from the project root — it auto-selects an available runner. No `.gitnexus/run.cjs` yet? `npx gitnexus analyze` (npm 11 crash → `npm i -g gitnexus`; #1939).
+> Index stale? Run `node .gitnexus/run.cjs analyze --index-only` from the project root — it auto-selects an available runner. No `.gitnexus/run.cjs` yet? Bootstrap with `npx`, `bunx`, or `pnpm dlx` — e.g. `bunx gitnexus@latest analyze` (npm 11 npx crash; #1939).
 
 ## Always Do
 
-- **MUST run impact analysis before editing any symbol.** Before modifying a function, class, or method, run `impact({target: "symbolName", direction: "upstream"})` and report the blast radius (direct callers, affected processes, risk level) to the user.
-- **MUST run `detect_changes()` before committing** to verify your changes only affect expected symbols and execution flows. For regression review, compare against the default branch: `detect_changes({scope: "compare", base_ref: "main"})`.
-- **MUST warn the user** if impact analysis returns HIGH or CRITICAL risk before proceeding with edits.
-- When exploring unfamiliar code, use `query({search_query: "concept"})` to find execution flows instead of grepping. It returns process-grouped results ranked by relevance.
-- When you need full context on a specific symbol — callers, callees, which execution flows it participates in — use `context({name: "symbolName"})`.
+- **MUST run impact before editing.** Use `impact({target: "symbolName", direction: "upstream"})` or `node .gitnexus/run.cjs impact "symbolName" --direction upstream --repo .`; report callers, processes, and risk. Never substitute grep for graph analysis.
+- **MUST analyze graph changes before committing.** Use `detect_changes({scope: "all"})` (MCP) or `node .gitnexus/run.cjs detect-changes --scope all --repo .` (CLI fallback). `partial: true` or `truncated: true` is not a clean check — a zero means unseen, not unaffected; re-run it. For regression review: `detect_changes({scope: "compare", base_ref: "main"})` or `node .gitnexus/run.cjs detect-changes --scope compare --base-ref "main" --repo .`.
+- MUST warn on HIGH/CRITICAL `risk` pre-edit; never use `riskSharedAxes` to waive a HIGH/CRITICAL `risk` warning. Compare File/symbol: MCP File omits axes; Graph-RAG expands File.
+- **MUST treat `risk: UNKNOWN` as unresolved, not as low.** An empty caller set is not evidence the symbol is unused — it can also mean the callers are not resolvable by the index (plain-object property access, dynamic dispatch, cross-language calls). `impact` pairs `UNKNOWN` with a `riskNote` saying so. Confirm with a text search before treating the symbol as safe to change or delete; do not proceed on the strength of a zero.
+- **MUST use `query({search_query: "concept"})` for concepts/flows, `context({name: "symbolName"})` for a named symbol, or `impact` for blast radius, on read-only callers, dependencies, imports, or execution flow.** Graph first; text search only for empty/`UNKNOWN`/literals.
 - For security review, `explain({target: "fileOrSymbol"})` lists taint findings (source→sink flows; needs `analyze --pdg`).
 
 ## Never Do
 
-- NEVER edit a function, class, or method without first running `impact` on it.
-- NEVER ignore HIGH or CRITICAL risk warnings from impact analysis.
+- NEVER edit a function, class, or method before MCP/CLI impact analysis.
+- NEVER ignore HIGH or CRITICAL risk warnings from impact analysis, and never read `UNKNOWN` as an all-clear — it means the walk could not answer, which is the one verdict that requires confirming by other means.
 - NEVER rename symbols with find-and-replace — use `rename` which understands the call graph.
-- NEVER commit changes without running `detect_changes()` to check affected scope.
+- NEVER commit before MCP/CLI graph change analysis.
 
 ## Resources
 
 | Resource | Use for |
-|----------|---------|
+| --- | --- |
 | `gitnexus://repo/tech-radar-brain/context` | Codebase overview, check index freshness |
 | `gitnexus://repo/tech-radar-brain/clusters` | All functional areas |
 | `gitnexus://repo/tech-radar-brain/processes` | All execution flows |
@@ -33,28 +33,113 @@ This project is indexed by GitNexus as **tech-radar-brain** (8613 symbols, 9773 
 ## CLI
 
 | Task | Read this skill file |
-|------|---------------------|
-| Understand architecture / "How does X work?" | `.claude/skills/gitnexus/gitnexus-exploring/SKILL.md` |
-| Blast radius / "What breaks if I change X?" | `.claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md` |
-| Trace bugs / "Why is X failing?" | `.claude/skills/gitnexus/gitnexus-debugging/SKILL.md` |
-| Rename / extract / split / refactor | `.claude/skills/gitnexus/gitnexus-refactoring/SKILL.md` |
-| Tools, resources, schema reference | `.claude/skills/gitnexus/gitnexus-guide/SKILL.md` |
-| Index, status, clean, wiki CLI commands | `.claude/skills/gitnexus/gitnexus-cli/SKILL.md` |
+| --- | --- |
+| Understand architecture / "How does X work?" | `.claude/skills/gitnexus-exploring/SKILL.md` |
+| Blast radius / "What breaks if I change X?" | `.claude/skills/gitnexus-impact-analysis/SKILL.md` |
+| Trace bugs / "Why is X failing?" | `.claude/skills/gitnexus-debugging/SKILL.md` |
+| Rename / extract / split / refactor | `.claude/skills/gitnexus-refactoring/SKILL.md` |
+| Tools, resources, schema reference | `.claude/skills/gitnexus-guide/SKILL.md` |
+| Index, status, clean, wiki CLI commands | `.claude/skills/gitnexus-cli/SKILL.md` |
 
 <!-- gitnexus:end -->
 
-# Second Brain — quy tắc agent (LLM-Wiki)
+# Second Brain — bối cảnh chung cho MỌI agent (LLM-Wiki)
 
-> Cho MỌI trợ lý AI đọc file này. Bản đầy đủ: CLAUDE.md §7. (Phần trên do GitNexus quản lý — đừng sửa.)
+> **Nguồn sự thật chung** cho Claude Code, Antigravity/Gemini, Cursor, Windsurf, Codex. Phần GitNexus ở trên do
+> GitNexus quản lý — đừng sửa. `CLAUDE.md` = bản chi tiết (lệnh đầy đủ, số đo). Claude Desktop không đọc repo →
+> lấy bối cảnh qua MCP: `wiki_read(["Hướng dẫn — Lệnh & MCP tools"])`, `wiki_read(["index"])`.
 
-## Ưu tiên MCP tool (BẮT BUỘC)
-- Đọc kiến thức trong vault → gọi MCP tool TRƯỚC TIÊN: `read_brain` / `wiki_query`. KHÔNG `ls`/`cat`/`grep` vault thủ công, KHÔNG web-search trước khi tra vault.
-- Chọn đúng server: tin công nghệ/AI/"gần đây có gì mới"/xu hướng → **tech-radar**; kiến thức cá nhân/concept/dự án → **secondbrain**.
-- Trả lời từ vault → nói rõ "(Từ wiki: <tên trang>)" + trích `[[nguồn]]`.
+## 1. Dự án trong 30 giây
+"Bộ não thứ hai" theo pattern **LLM-Wiki** (Karpathy): LLM **biên dịch kiến thức MỘT LẦN** thành wiki markdown
+liên kết chéo rồi giữ nó cập nhật — thay vì RAG tra lại từ đầu mỗi câu hỏi. 0 vector DB, 0 Neo4j.
 
-## Báo cáo theo MẪU (BẮT BUỘC)
-- Muốn tổng hợp / bản tin / đào sâu / so sánh / khuyến nghị / báo cáo ngày → gọi `wiki_ask(question, mode)` lấy `report_template` + `pages`, rồi ĐIỀN theo mẫu: giữ tiêu đề `##` và BẢNG, trích `[[nguồn]]` từng ô, KHÔNG bịa (thiếu → "chưa rõ"). mode = auto|qa|news|deepdive|daily|compare|decision.
+| Lớp | Vị trí | Ai ghi |
+|---|---|---|
+| Nguồn thô (bất biến) | `vault/00_Inbox/` (+ `Daily/`, `Notes/` của người dùng) | người dùng — agent CHỈ ĐỌC |
+| Wiki (tích luỹ) | `vault/_Wiki/*.md` (phẳng) + `_meta/` (index, log, persona, schema) | LLM/agent |
+| Hợp đồng | `vault/_Wiki/_meta/_SCHEMA.md` — **đọc trước khi đụng `_Wiki/`** | người + LLM |
 
-## Ghi vault
-- Kiến thức mới đáng tra lại → hỏi "Lưu vào vault không?" rồi `save_learning` / `wiki_ingest`.
-- LLM CHỈ ghi `_Wiki/`. KHÔNG sửa/xoá nguồn raw (`00_Inbox/`) khi chưa hỏi.
+Hai vault, 1 MCP server/vault: `vault/` = kiến thức cá nhân (server **secondbrain**) · `radar-vault/` = tin
+AI/IT gom mỗi đêm (server **tech-radar**, `scripts/nightly.ps1` 02:00).
+
+## 2. Bản đồ code (`tools/secondbrain/`, import `secondbrain`)
+| Module | Vai trò |
+|---|---|
+| `config.py` `llm.py` | Settings `SB_*` · MỌI LLM qua `llm.complete(prompt, task=compile\|cheap\|privacy)` + fallback chain; `llm.parse_json` bóc JSON từ output LLM |
+| `vault_io.py` `embeddings.py` | Đọc/ghi note (`patch_frontmatter` sửa tại chỗ) · embed EmbeddingGemma-300M ONNX + cache theo hash |
+| `wiki/` ★ | Lõi, package 14 module (`wiki.X` như cũ — `__init__` re-export): `text` tách từ + BM25 · `privacy` · `templates` mẫu báo cáo · `base` đường dẫn/log · `pages` ghi trang an toàn + index + alias · `ledger` provenance · `retrieval` `search`/`query_context` (đường truy hồi PRODUCTION) · `persona` · `memory` add/update/merge/supersede · `ingestion` ingest + vòng WiCER · `consolidation` · `maintenance` lint/gate/dream/measure/autolink · `answering` `answer` · `multihop` `answer_multihop` |
+| `wikilink.py` `linking.py` | Auto-wikilink cascade T0 Aho-Corasick → T1 cổng ngữ nghĩa · gợi ý note liên quan |
+| `radar/` `concepts.py` | Tech-radar, package: `feeds` crawl → `notes` chủ đề 2 lớp (tóm tắt ↔ chi tiết) → `trends` · `links` relink/alias → `topics` khớp/dedupe/merge → `pipeline` `synthesize_notes` · tự xây trang khái niệm |
+| `facts.py` `errorbook.py` | Trích fact 2 pha cho ingest · sổ lỗi 7 loại → luật nhét vào prompt ingest |
+| `eval.py` `ragas_eval.py` | Recall@k của đường production `query_context` (0 LLM) · A/B multihop · bench công khai · **RAGAS native** chấm câu trả lời (+ trần relevancy) |
+| `repair.py` | Chuẩn hoá frontmatter theo `_SCHEMA` (`sb wiki repair`) |
+| `cli.py` `mcp_server.py` `web_bridge.py` | CLI `sb` · MCP 15 tool · cầu nối web Next.js (`web/`, localhost:8765) |
+
+## 3. Lệnh hay dùng
+```bash
+uv sync --extra ai && uv run pytest && uv run ruff check .      # PHẢI xanh trước khi báo "xong"
+uv run sb wiki query|ask|search "<câu hỏi>"                      # truy hồi (ask cần LLM)
+uv run sb wiki lint · sb wiki gate · sb wiki repair [--apply]    # sức khoẻ vault (0 LLM, repair DRY-RUN)
+uv run sb wiki dedupe → sb wiki merge "<GIỮ>" "<GỘP>" [--apply]  # gộp trùng (DRY-RUN mặc định)
+uv run sb wiki rename "<CŨ>" "<MỚI>" [--apply]                    # đổi tên trang sai nghĩa + redirect link
+uv run sb eval qa · sb eval ragas [--n N]                        # đo retrieval · đo câu trả lời (LLM)
+$env:SB_VAULT_PATH="radar-vault"; uv run sb radar dedupe         # lệnh radar chạy trên radar-vault
+```
+
+## 4. Quy tắc với vault (BẮT BUỘC)
+- **Đọc kiến thức → MCP TRƯỚC**: `read_brain` / `wiki_query` (không `ls`/`cat`/`grep` vault, không web-search trước). Chọn server: tin công nghệ/AI/"gần đây có gì mới" → **tech-radar**; kiến thức cá nhân/concept/dự án → **secondbrain**. Trả lời từ vault → ghi "(Từ wiki: <tên trang>)" + trích `[[nguồn]]`.
+- **Báo cáo theo MẪU**: tổng hợp/bản tin/đào sâu/so sánh/khuyến nghị/báo cáo ngày → `wiki_ask(question, mode)` lấy `report_template` + `pages`, điền giữ `##` và BẢNG, trích `[[nguồn]]` từng ô, thiếu → "chưa rõ". mode = auto|qa|news|deepdive|daily|compare|decision.
+- **Ghi**: kiến thức mới đáng tra lại → hỏi "Lưu vào vault không?" → `save_learning`/`wiki_ingest`. Đã có trang → `wiki_update` (bổ sung); claim cũ SAI → `wiki_supersede` (cũ vào lịch sử); rồi rà `review_neighbors`.
+- LLM CHỈ ghi `_Wiki/`. KHÔNG sửa/xoá nguồn raw khi chưa hỏi. Note nhạy cảm không gửi cloud LLM.
+- Gộp/xoá/archive trang: luôn DRY-RUN trước, người duyệt rồi mới `--apply`.
+
+## 5. Quy ước code
+- Diễn giải tiếng Việt; định danh code + thuật ngữ giữ tiếng Anh. Type hints, ruff (line 100), import nặng lười trong hàm.
+- Test **monkeypatch thuộc tính module** (`llm.complete`, `embeddings.embed`, `wiki.search`…) → code phải gọi qua module (`llm.complete(...)`), ĐỪNG `from .llm import complete` ở chỗ bị patch (test vẫn xanh nhưng gọi model thật).
+- Trong package `wiki/`: 5 hàm SEAM (`search`, `load_persona`, `_page_vectors`, `_judge_answerable`, `_frontier_vectors`) LUÔN gọi qua package `_w.X` (`from .. import wiki as _w`), kể cả trong cùng module — test patch `wiki.X`. Thêm hàm mới bị test patch từ trong wiki → thêm vào nhóm SEAM. Module mới: đặt đúng tầng (text/privacy/templates → base → pages → ledger → retrieval → persona → memory → ingestion → consolidation → maintenance → answering → multihop), không import ngược tầng.
+- Sửa vài field frontmatter: `vault_io.patch_frontmatter` (tại chỗ, thay cả khối list kể cả `- x` sát lề). Ghi cả note: `save_note` (giữ thứ tự field, `type:` dòng đầu — đã bỏ sort key 2026-09-19).
+- Gộp/đổi tên trang: `sb wiki merge` (tên cũ + alias thành alias trang giữ) / `sb wiki rename` (tên cũ SAI nghĩa → KHÔNG giữ alias). Cả hai redirect mọi cách viết link (`:`↔`-`, hoa/thường). Thử trên BẢN SAO vault trước.
+- In tiêu đề trang qua Rich: `cli._wl(title)` / `rich.markup.escape` — không thì `[[qmd]]` in ra `[]`.
+- Eval phải đo **đường production** (`query_context`/`answer`), không chỉ `search`; chạy trên bản sao vault (đường đọc có ghi log/refine).
+- Commit: `feat/fix/docs/refactor/chore:` + mô tả "tại sao". Không commit `.env`. Hook `.githooks/pre-commit` chạy `sb wiki gate`.
+
+## 6. Môi trường & bẫy đã biết
+- Windows; repo CRLF trên đĩa (`core.autocrlf`) — diff git vẫn sạch.
+- **`git worktree` hỏng** ở repo này: tên file `radar-vault/` vượt MAX_PATH → đừng dùng agent `isolation: worktree`.
+- GitNexus: index dựng lại 2026-09-18 (`node .gitnexus/run.cjs analyze --force`, 48.8k node) → `impact`/`context` chạy; full-text (FTS) build lỗi `File.file_fts` kể cả `--repair-fts` → `query` theo từ khoá yếu. GitNexus KHÔNG thấy lời gọi qua thuộc tính package (`wiki.X(...)` từ cli/mcp_server/web_bridge/eval) → caller đó bị thiếu / `risk: UNKNOWN`: luôn xác nhận thêm bằng `grep -rn "wiki\.<tên>("`.
+- `is_sensitive_note` khớp chuỗi `_sensitive`/`secret` trong **tên THƯ MỤC của đường dẫn tuyệt đối** (không xét tên file — tiêu đề tin kiểu "Secret Service" không oan) → vault đặt dưới thư mục tên như vậy sẽ bị coi là nhạy cảm toàn bộ (test: đừng đặt tmp dir/tên test chứa `sensitive`). Quét nội dung BỎ giá trị mẫu README (`your-api-key`, `YOUR_X_KEY`, `xxxx`, tên biến env, token bịa dãy `abcdef`/`123456`) — radar từng bị loại oan 28 tin vì vậy.
+- Python heredoc qua Git Bash làm hỏng `\n` trong chuỗi — sửa code bằng tool Edit/Write, không qua heredoc.
+
+## 7. Trạng thái & việc còn mở (cập nhật 2026-09-19)
+**Số đo hiện tại:** `sb eval qa` recall trang-gold 72.7% @1 · 95.5% @3 · 100% @5 · `sb eval ragas` answer_rate
+1.00 · faithfulness 1.00 · answer_relevancy 0.819 (= 89% trần 0.920) · context_precision 0.813 · context_recall
+0.933 · từ chối đúng 1/1. Gate: 1682 trang, 0 link gãy/YAML hỏng/deep-link gãy. 414 test xanh. Lint: vault
+1 orphan (Deno Desktop, không có trang cha hợp lý) · radar 0 orphan, 0 provenance yếu, 0 note nhạy cảm oan.
+
+**Vault TỰ SẠCH (không cần dọn tay):** job đêm (`scripts/nightly.ps1`, `.github/workflows/nightly.yml`) chạy
+`sb wiki repair --apply` (0 LLM, idempotent — lần 2 luôn "0 việc") cho cả 2 vault rồi `sb wiki gate`. Repair lo:
+source_count · alias trong dòng `Aliases:` của thân → frontmatter (GỘP, qua bộ lọc + `_meta/_data/blocklist.txt`
+— alias đã gỡ vì chung chung ghi vào đây để KHÔNG quay lại) · khối `Type/Summary/Aliases` di sản (mọi hoa/thường,
+dạng `- **Type:**`; chỉ khi CẢ khối là key di sản; `Summary` giữ thành đoạn văn; link chỉ nằm trong dòng bị gỡ →
+chuyển xuống `## Liên quan`) · stub radar (summary/alias an toàn từ trang đầy đủ, deep-link tới trang đã gộp → chủ
+mới) · `Bản đồ — Khái niệm nền` (MOC mọi stub, chỉ ghi khi danh mục đổi). `merge`/`rename` tự sửa deep-link
+`obsidian://` ở vault anh em; gate chặn deep-link gãy. `write_page` ghi đè thân GIỮ summary/review_by/alias cũ.
+
+**Obsidian Web Clipper:** template `docs/web-clipper/second-brain.json` (→ `00_Inbox/`, đủ schema, tên có ngày) —
+hướng dẫn `docs/web-clipper.md`. Clip bằng template GỐC (`Clippings/`, không status/confidence) vẫn hợp lệ:
+`vault_io.INBOX_DIRS`/`inbox_files` (sync, panel Nạp wiki, web `findRaw`/status) + `validate` chỉ đòi
+`created`+`source` cho clip.
+
+**Đã xong:** RAGAS native (chỉ wiki; naive-RAG đã gỡ) + trần relevancy · sửa `query_context` index-first (recall
+@5 50%→100%) · tách `wiki.py`/`radar.py` thành package + gỡ trùng (BM25, vòng WiCER, prompt trả lời, resolver
+tiêu đề) · vault: summary đủ, aliases lấy từ thân (có lọc), 11 gộp vault + 15 gộp radar, 2 trang đổi tên đúng
+nghĩa (`CLAUDE.md (tệp quy tắc agent)`, `HM-RAG (…)`), 224 link tự động — chi tiết `docs/vault-review.md`.
+Gốc rễ đã sửa: supersede chèn vào bảng · merge bỏ sót link/alias + kéo artifact · save_note sort key ·
+patch_frontmatter bỏ sót list sát lề · radar tạo chủ đề trùng giữa các lô · gate cho qua YAML hỏng.
+
+**Còn mở (theo thứ tự ưu tiên):**
+1. Golden set 23 câu toàn `draft` (chỉ 3 multi-hop) → mở rộng + duyệt để số eval có sức nặng.
+2. ~200 trang concept/entity thiếu `aliases` — không còn nguồn alias nào trong thân để lấy; bổ sung khi
+   ingest/cập nhật (sinh hàng loạt bằng LLM dễ tạo alias chung chung → link sai, đã gặp 2 lần).
+3. 7 trang write-back `draft` + 7 trang 0 nguồn cần người duyệt/nạp nguồn (danh sách trong vault-review.md).
+4. `cli.py` (~1.4k dòng) còn lặp boilerplate Typer; `lint()` ~120 dòng nên tách thành danh sách rule.

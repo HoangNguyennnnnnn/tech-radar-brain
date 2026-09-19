@@ -98,6 +98,7 @@ echo "<nội dung>" | uv run sb wiki save "Tên trang"   # lưu câu trả lời
 uv run sb wiki lint     # mâu thuẫn · orphan · broken link · thiếu cross-ref · nên tạo trang
 uv run sb wiki gate     # CỔNG pre-commit: YAML hỏng · [[link]] gãy · link chéo vault gãy · trùng hoa/thường
 uv run sb wiki repair   # TỰ DỌN (0 LLM, job đêm chạy sẵn): alias, khối Type/Summary cũ, stub radar — DRY-RUN, --apply để ghi
+uv run sb wiki repair --aliases   # (LLM) đề xuất tên khác cho trang chưa có alias — duyệt rồi --apply
 uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki rename` (DRY-RUN mặc định)
 ```
 
@@ -113,7 +114,7 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 
 ## Hiệu quả & chi phí
 
-- **Truy hồi** (`sb eval qa`, đường production `query_context`, 22 câu golden): trang đúng ở **top-1 72.7% · top-3 95.5% · top-5 100%** ([report.md](docs/eval/report.md)).
+- **Truy hồi** (`sb eval qa`, đường production `query_context`, 22 câu golden): trang đúng ở **top-1 81.8% · top-3 95.5% · top-5 100%** ([report.md](docs/eval/report.md)).
 - **Câu trả lời** (`sb eval ragas`, RAGAS native): answer_rate **1.0** · faithfulness **1.0** · answer relevancy **0.819** (= 89% trần đo được 0.92 của embedding) · context precision **0.813** · context recall **0.933** ([ragas-report.md](docs/eval/ragas-report.md)).
 - **Wiki vs naive RAG** (đo 2026-07, code baseline đã gỡ — xem git history): compiled wiki **95.7%** vs naive RAG **34.8%** recall@8, kể cả khi naive dùng hybrid + reranker → gap là *paradigm*. Bench công khai HotpotQA/XQuAD/JSQuAD ở [eval/](docs/eval/).
 - **Token:** chỉ `ingest` tốn LLM; ledger bỏ qua nguồn không đổi; embedding local $0.

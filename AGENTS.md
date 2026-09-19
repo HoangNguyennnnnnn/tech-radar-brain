@@ -72,7 +72,7 @@ AI/IT gom mỗi đêm (server **tech-radar**, `scripts/nightly.ps1` 02:00).
 | `radar/` `concepts.py` | Tech-radar, package: `feeds` crawl → `notes` chủ đề 2 lớp (tóm tắt ↔ chi tiết) → `trends` · `links` relink/alias → `topics` khớp/dedupe/merge → `pipeline` `synthesize_notes` · tự xây trang khái niệm |
 | `facts.py` `errorbook.py` | Trích fact 2 pha cho ingest · sổ lỗi 7 loại → luật nhét vào prompt ingest |
 | `eval.py` `ragas_eval.py` | Recall@k của đường production `query_context` (0 LLM) · A/B multihop · bench công khai · **RAGAS native** chấm câu trả lời (+ trần relevancy) |
-| `repair.py` | Chuẩn hoá frontmatter theo `_SCHEMA` (`sb wiki repair`) |
+| `repair.py` | `sb wiki repair` — vault tự sạch (0 LLM, idempotent, nightly `--apply`): alias từ thân, khối Type/Summary di sản, stub radar + MOC khái niệm · opt-in LLM `--summaries` / `--aliases` |
 | `cli.py` `mcp_server.py` `web_bridge.py` | CLI `sb` · MCP 15 tool · cầu nối web Next.js (`web/`, localhost:8765) |
 
 ## 3. Lệnh hay dùng
@@ -110,11 +110,12 @@ $env:SB_VAULT_PATH="radar-vault"; uv run sb radar dedupe         # lệnh radar 
 - `is_sensitive_note` khớp chuỗi `_sensitive`/`secret` trong **tên THƯ MỤC của đường dẫn tuyệt đối** (không xét tên file — tiêu đề tin kiểu "Secret Service" không oan) → vault đặt dưới thư mục tên như vậy sẽ bị coi là nhạy cảm toàn bộ (test: đừng đặt tmp dir/tên test chứa `sensitive`). Quét nội dung BỎ giá trị mẫu README (`your-api-key`, `YOUR_X_KEY`, `xxxx`, tên biến env, token bịa dãy `abcdef`/`123456`) — radar từng bị loại oan 28 tin vì vậy.
 - Python heredoc qua Git Bash làm hỏng `\n` trong chuỗi — sửa code bằng tool Edit/Write, không qua heredoc.
 
-## 7. Trạng thái & việc còn mở (cập nhật 2026-09-19)
-**Số đo hiện tại:** `sb eval qa` recall trang-gold 72.7% @1 · 95.5% @3 · 100% @5 · `sb eval ragas` answer_rate
-1.00 · faithfulness 1.00 · answer_relevancy 0.819 (= 89% trần 0.920) · context_precision 0.813 · context_recall
-0.933 · từ chối đúng 1/1. Gate: 1682 trang, 0 link gãy/YAML hỏng/deep-link gãy. 414 test xanh. Lint: vault
-1 orphan (Deno Desktop, không có trang cha hợp lý) · radar 0 orphan, 0 provenance yếu, 0 note nhạy cảm oan.
+## 7. Trạng thái & việc còn mở (cập nhật 2026-09-19, sau merge nightly 09-12→09-19)
+**Số đo hiện tại:** `sb eval qa` recall trang-gold 81.8% @1 · 95.5% @3 · 100% @5 (22 câu) · `sb eval ragas`
+(đo trước đợt dọn cuối) answer_rate 1.00 · faithfulness 1.00 · answer_relevancy 0.819 (= 89% trần 0.920) ·
+context_precision 0.813 · context_recall 0.933. Gate: 1811 trang, 0 link gãy/YAML hỏng/deep-link gãy. 417 test xanh.
+Lint cả 2 vault: 0 orphan · 0 link gãy · 0 thiếu aliases/summary · 0 note nhạy cảm oan. Còn (cần NGƯỜI): 6 trang
+khái niệm tự sinh 0 nguồn + 7 trang write-back `draft` ở vault cá nhân.
 
 **Vault TỰ SẠCH (không cần dọn tay):** job đêm (`scripts/nightly.ps1`, `.github/workflows/nightly.yml`) chạy
 `sb wiki repair --apply` (0 LLM, idempotent — lần 2 luôn "0 việc") cho cả 2 vault rồi `sb wiki gate`. Repair lo:
@@ -124,6 +125,15 @@ dạng `- **Type:**`; chỉ khi CẢ khối là key di sản; `Summary` giữ th
 chuyển xuống `## Liên quan`) · stub radar (summary/alias an toàn từ trang đầy đủ, deep-link tới trang đã gộp → chủ
 mới) · `Bản đồ — Khái niệm nền` (MOC mọi stub, chỉ ghi khi danh mục đổi). `merge`/`rename` tự sửa deep-link
 `obsidian://` ở vault anh em; gate chặn deep-link gãy. `write_page` ghi đè thân GIỮ summary/review_by/alias cũ.
+`sb wiki repair --aliases` (opt-in LLM): đề xuất tên khác cho concept/entity CHƯA rà (key `aliases` vắng) → lọc
+(`_alias_ok`: không tên trang khác/blocklist, viết tắt ≤3 ký tự phải có trong trang, duy nhất, cosine ≥ 0.60) →
+DUYỆT danh sách trước khi `--apply` (đợt 2026-09-19: 78/194 trang có alias, bỏ tay 12 alias sai/chung chung).
+`aliases: []` = ĐÃ RÀ, không có tên khác thật → lint thôi báo; trang archived không bị báo thiếu meta.
+
+**Radar crawl:** dedup theo `source:` của tin trong 00_Inbox (+ `.radar_seen.json` chỉ là cache, KHÔNG version,
+CI thôi `git add -f`) · `capture._unique_path` coi tên chỉ khác hoa/thường là trùng (CI Linux từng đẻ cặp
+`…_Without_AI`/`…_without_AI` → Windows chồng file). Merge nightly có xung đột trang radar: nhận bản nightly rồi
+PHÁT LẠI `sb radar merge` (union dedup theo dòng) thay vì sửa tay từng hunk.
 
 **Obsidian Web Clipper:** template `docs/web-clipper/second-brain.json` (→ `00_Inbox/`, đủ schema, tên có ngày) —
 hướng dẫn `docs/web-clipper.md`. Clip bằng template GỐC (`Clippings/`, không status/confidence) vẫn hợp lệ:
@@ -132,14 +142,13 @@ hướng dẫn `docs/web-clipper.md`. Clip bằng template GỐC (`Clippings/`, 
 
 **Đã xong:** RAGAS native (chỉ wiki; naive-RAG đã gỡ) + trần relevancy · sửa `query_context` index-first (recall
 @5 50%→100%) · tách `wiki.py`/`radar.py` thành package + gỡ trùng (BM25, vòng WiCER, prompt trả lời, resolver
-tiêu đề) · vault: summary đủ, aliases lấy từ thân (có lọc), 11 gộp vault + 15 gộp radar, 2 trang đổi tên đúng
-nghĩa (`CLAUDE.md (tệp quy tắc agent)`, `HM-RAG (…)`), 224 link tự động — chi tiết `docs/vault-review.md`.
-Gốc rễ đã sửa: supersede chèn vào bảng · merge bỏ sót link/alias + kéo artifact · save_note sort key ·
-patch_frontmatter bỏ sót list sát lề · radar tạo chủ đề trùng giữa các lô · gate cho qua YAML hỏng.
+tiêu đề) · vault: summary đủ, aliases đủ (từ thân + LLM có duyệt), 14 gộp vault + 25 gộp radar, 2 trang đổi tên
+đúng nghĩa (`CLAUDE.md (tệp quy tắc agent)`, `HM-RAG (…)`) — chi tiết `docs/vault-review.md`. Privacy precision:
+bỏ chữ mẫu README + số thẻ kiểm độ dài theo mạng (SĐT mẫu 13 số đầu 55 từng bị coi là Mastercard).
 
 **Còn mở (theo thứ tự ưu tiên):**
-1. Golden set 23 câu toàn `draft` (chỉ 3 multi-hop) → mở rộng + duyệt để số eval có sức nặng.
-2. ~200 trang concept/entity thiếu `aliases` — không còn nguồn alias nào trong thân để lấy; bổ sung khi
-   ingest/cập nhật (sinh hàng loạt bằng LLM dễ tạo alias chung chung → link sai, đã gặp 2 lần).
-3. 7 trang write-back `draft` + 7 trang 0 nguồn cần người duyệt/nạp nguồn (danh sách trong vault-review.md).
-4. `cli.py` (~1.4k dòng) còn lặp boilerplate Typer; `lint()` ~120 dòng nên tách thành danh sách rule.
+1. Golden set 22 câu toàn `draft` (chỉ 3 multi-hop) → mở rộng + duyệt để số eval có sức nặng (`sb eval golden`).
+2. 6 trang khái niệm do `sb radar concepts` tự viết (AI Agent, Công nghệ Tạo sinh, Enterprise AI, Học tăng cường,
+   Multimodal AI, Tấn công mạng sử dụng AI) 0 nguồn + 7 trang write-back `draft` (Blockchain, Cryptocurrency, DeFi,
+   MediaCrawler, Memcached, Orca (ADE), Sakana Fugu) → người duyệt / nạp nguồn; KHÔNG tự đổi status/bịa nguồn.
+3. `cli.py` (~1.4k dòng) còn lặp boilerplate Typer; `lint()` ~120 dòng nên tách thành danh sách rule.

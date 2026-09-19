@@ -1,4 +1,4 @@
-# Rà soát vault — 2026-09-18 → 19
+# Rà soát vault — 2026-09-18 → 19 (3 đợt)
 
 > Kết quả "setup lại vault" (sửa + dọn). Mọi thao tác gộp/đổi tên đều **chạy thử trên bản sao vault**
 > trước, chỉ áp dụng khi bản sao sạch (gate: 0 link gãy, 0 YAML hỏng). Chạy lại rà soát:
@@ -9,15 +9,16 @@
 
 | | Trước | Sau |
 |---|---|---|
-| Trang (vault + radar-vault) | 1722 | 1682 |
+| Trang (vault + radar-vault) | 1722 | 1811 (radar +152 chủ đề nightly 09-12→19, −25 gộp) |
 | Link gãy · case-collision · YAML hỏng · deep-link chéo vault gãy | 0 · 0 · — · 1 | 0 · 0 · 0 · 0 |
 | `sb validate` (note raw) | 4 lỗi | 0 |
 | Concept/entity thiếu `summary` | 373 | 0 |
-| Concept/entity thiếu `aliases` (vault cá nhân) | 336 | ~200 |
+| Concept/entity chưa rà `aliases` (vault cá nhân) | 336 | 0 (78 trang có alias mới, 116 `[]` = không có tên khác thật) |
 | Trang còn khối `Type:/Summary:/Aliases:` di sản trong thân | 239 | 0 (chỉ còn trong infobox lẫn key khác) |
-| Orphan (vault · radar) | 5 · 6 | 1 · 0 (Deno Desktop — không có trang cha hợp lý) |
+| Orphan (vault · radar) | 5 · 6 | 0 · 0 |
 | Radar: note raw bị coi "nhạy cảm" oan (loại khỏi truy hồi) | 28 | 0 |
-| Radar: stub khái niệm thiếu summary/alias · provenance yếu | 16 · 11 | 2 · 0 (Hugging Face, NVIDIA: tên riêng, không có alias thật) |
+| Radar: stub khái niệm thiếu summary/alias · provenance yếu | 16 · 11 | 0 · 0 |
+| `sb eval qa` recall trang-gold @1 · @3 · @5 | 72.7% · 95.5% · 100% | 81.8% · 95.5% · 100% |
 
 ## Đã làm
 
@@ -69,14 +70,27 @@ trùng giữa các lô (chủ đề mới giờ vào index ngay) · parser radar
 - Cascade nối lại 10 link radar (LLM Serving ×5, AI Agent ×3, NVIDIA ×2) sau khi stub có summary.
 - Obsidian Web Clipper: template `docs/web-clipper/second-brain.json` + clip mặc định `Clippings/` đều được nạp.
 
+**Đợt 3 (2026-09-19) — merge 8 đêm nightly (09-12→09-19) + dọn nốt:**
+- Xung đột 27 trang radar: nhận bản nightly rồi PHÁT LẠI `sb radar merge` (union 0-LLM) → không mất nội dung phía
+  nào; +11 link trong trang nightly mới redirect về trang giữ. Tin trùng tên khác hoa/thường do CI Linux lưu →
+  tin thứ hai thành `…_without_AI_2.md` (sửa gốc: `capture._unique_path`).
+- Radar gộp thêm 10 cặp chủ đề trùng (nightly cũ chạy code chưa sửa lỗi trùng giữa các lô) — đã đọc Điểm chính
+  từng cặp; giữ riêng 5 cặp khác phạm vi.
+- Vault cá nhân gộp 3 cặp: `Retrieval-Augmented Generation` → `Retrieval Augmented Generation` (73 + 30 link, nay
+  13 nguồn), 2 trang so sánh nén ngữ cảnh, `Templater Daily Note Date Function` → trang Templater Daily Note.
+- `sb wiki repair --aliases` (LLM, duyệt tay): 194 trang chưa rà → 78 có alias, 116 `[]`; bỏ 12 đề xuất sai/chung
+  chung ('Heston model' cho HAR, 'Lớp 1/2', 'ANN', 'Tăng cường LLM'…).
+- `Hồ sơ chủ nhân (persona)` đổi `type: guide` (tài liệu cơ chế hệ thống, như trang `Tool — …`, không phải tri
+  thức từ nguồn); `Deno Desktop` nối từ `LLM Wiki App (nashsu)` (cùng bài toán đóng gói app desktop, Tauri v2).
+- Privacy: số thẻ kiểm độ dài theo mạng (SĐT mẫu `5511999999999` bị coi là Mastercard). Crawl dedup từ `source:`
+  trong 00_Inbox → CI thôi `git add -f .radar_seen.json` (nguồn conflict mỗi lần pull).
+
 ## Còn lại (có lý do)
 
-- **~200 trang thiếu `aliases`**: không có dòng alias nào để lấy; sinh hàng loạt bằng LLM dễ tạo alias chung
-  chung → link sai (đã gặp 2 lần ở đợt này). Nên bổ sung dần khi ingest/cập nhật trang.
-- **91 chỗ nhắc tên chưa link**: phần còn lại cascade cố ý không nối (cổng ngữ nghĩa / chỉ nối lần nhắc đầu).
-- **7 trang write-back `draft`** (Blockchain, Cryptocurrency, DeFi, MediaCrawler, Memcached, Orca (ADE), Sakana
-  Fugu) và **7 trang 0 nguồn** (AI Agent, Công nghệ Tạo sinh, Enterprise AI, Học tăng cường, Hồ sơ chủ nhân,
-  Multimodal AI, Tấn công mạng sử dụng AI): cần người duyệt / nạp nguồn — không tự sửa nội dung.
-- **Radar còn 94 cặp cosine ≥ 0.85** (từ 160), chỉ 2 cặp ≥ 0.90 — gồm cặp hạ tầng vs đánh giá đã cố ý giữ riêng.
-  Đa số là "liên quan nhưng khác phạm vi"; nightly từ nay không tạo thêm trùng kiểu cũ. Duyệt thêm bằng
-  `sb radar dedupe` khi cần.
+- **6 trang khái niệm tự sinh 0 nguồn** (AI Agent, Công nghệ Tạo sinh, Enterprise AI, Học tăng cường, Multimodal
+  AI, Tấn công mạng sử dụng AI — do `sb radar concepts` viết từ tin radar + kiến thức model) và **7 trang write-back
+  `draft`** (Blockchain, Cryptocurrency, DeFi, MediaCrawler, Memcached, Orca (ADE), Sakana Fugu): cần NGƯỜI duyệt /
+  nạp nguồn — không tự đổi status hay gắn nguồn sau.
+- **Nhắc tên chưa link** (vault 88 · radar 1153): cascade cố ý không nối (cổng ngữ nghĩa / chỉ nối lần nhắc đầu).
+- **Radar cặp cosine 0.88–0.94 còn giữ riêng** (hạ tầng vs đánh giá bảo mật agent, tự động hoá lập trình vs công
+  việc, hệ sinh thái coding agent vs công cụ bổ trợ, MCP bảo mật vs kỹ năng…): liên quan nhưng khác phạm vi.

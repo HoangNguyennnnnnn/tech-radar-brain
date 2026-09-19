@@ -21,6 +21,7 @@ from .feeds import (
     DEFAULT_FEEDS,
     RadarReport,
     _fetch_feeds,
+    _inbox_sources,
     _is_relevant,
     _load_seen,
     _parse_pub,

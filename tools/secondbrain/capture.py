@@ -203,11 +203,15 @@ def _build_note(
 
 
 def _unique_path(path: Path) -> Path:
-    """Tránh ghi đè im lặng: nếu trùng tên → thêm hậu tố _2, _3… (giữ nguồn raw an toàn)."""
-    if not path.exists():
-        return path
-    i = 2
-    while (cand := path.with_name(f"{path.stem}_{i}{path.suffix}")).exists():
+    """Tránh ghi đè im lặng: nếu trùng tên → thêm hậu tố _2, _3… (giữ nguồn raw an toàn).
+
+    Trùng KHÔNG phân biệt hoa/thường: CI (Linux) từng lưu '…_Without_AI.md' cạnh '…_without_AI.md'
+    → trên Windows 2 file chồng lên nhau, 1 tin mất và git báo sửa mãi không hết.
+    """
+    taken = {p.name.casefold() for p in path.parent.iterdir()} if path.parent.is_dir() else set()
+    cand, i = path, 2
+    while cand.name.casefold() in taken:
+        cand = path.with_name(f"{path.stem}_{i}{path.suffix}")
         i += 1
     return cand
 

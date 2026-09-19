@@ -65,8 +65,19 @@ _CARD_CANDIDATE = re.compile(
 )
 
 
-# tiền tố thẻ thật: Visa/Mastercard/Amex/Discover/JCB/UnionPay
-_CARD_PREFIX = re.compile(r"(?:4|5[1-5]|3[47]|6011|65|35\d\d|62)")
+# Tiền tố thẻ thật + ĐỘ DÀI hợp lệ của từng mạng (Visa/Mastercard/Amex/Discover/JCB/UnionPay).
+# Chỉ tiền tố thì oan: SĐT mẫu '5511999999999' (13 số, đầu 55) qua cả Luhn — nhưng Mastercard
+# luôn 16 số.
+_CARD_NETWORKS = [
+    (re.compile(r"4"), {13, 16, 19}),
+    (re.compile(r"5[1-5]"), {16}),
+    (re.compile(r"3[47]"), {15}),
+    (re.compile(r"6011|65|35\d\d|62"), set(range(16, 20))),
+]
+
+
+def _card_network_ok(digits: str) -> bool:
+    return any(p.match(digits) and len(digits) in lens for p, lens in _CARD_NETWORKS)
 
 
 def _luhn_ok(num: str) -> bool:
@@ -85,7 +96,7 @@ def _has_card_number(text: str) -> bool:
     """True nếu text chứa số thẻ HỢP LỆ (tiền tố thẻ thật + Luhn) — precision-first, ít oan."""
     for m in _CARD_CANDIDATE.finditer(text):
         digits = m.group().replace(" ", "").replace("-", "")
-        if 13 <= len(digits) <= 19 and _CARD_PREFIX.match(digits) and _luhn_ok(digits):
+        if _card_network_ok(digits) and _luhn_ok(digits):
             return True
     return False
 

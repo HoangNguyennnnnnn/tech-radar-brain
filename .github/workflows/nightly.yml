@@ -80,7 +80,8 @@ jobs:
         run: |
           git config user.name  "radar-bot"
           git config user.email "radar@local"
-          git add -f radar-vault/_Wiki/_meta/.radar_seen.json || true
+          # KHÔNG `git add -f .radar_seen.json`: state máy (gitignore) → crawl tự dedup từ `source:`
+          # của tin trong 00_Inbox; force-add ledger từng làm mọi lần pull về máy khác conflict.
           git add docs/nightly-latest.md radar-vault/00_Inbox radar-vault/_Wiki vault/_Wiki
           git commit -m "chore(nightly): radar tin + bảo trì wiki $(date +%F)" || echo "không có thay đổi"
           git pull --rebase --autostash || true

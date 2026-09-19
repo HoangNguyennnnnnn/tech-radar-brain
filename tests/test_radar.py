@@ -40,6 +40,18 @@ def test_radar_crawl_dedup_skips_seen(tmp_path: Path, monkeypatch):
     assert len(list((tmp_path / "00_Inbox").glob("*_radar_*.md"))) == 2   # không nạp lại
 
 
+def test_crawl_dedup_works_without_ledger(tmp_path: Path, monkeypatch):
+    # .radar_seen.json KHÔNG version (gitignore) → CI checkout mới không có ledger. Dedup vẫn
+    # phải đúng nhờ `source:` của tin đã lưu trong 00_Inbox (trước đây CI phải `git add -f`
+    # ledger → pull về máy khác luôn conflict).
+    _mock_fetch(monkeypatch)
+    radar.crawl(tmp_path, feeds=["http://feed"])
+    radar._seen_path(tmp_path).unlink()                           # máy/CI mới: mất ledger
+    rep2 = radar.crawl(tmp_path, feeds=["http://feed"])
+    assert rep2.new_items == 0 and rep2.skipped == 2
+    assert sorted(radar._inbox_sources(tmp_path)) == ["https://ex.com/a", "https://ex.com/b"]
+
+
 def test_seen_ledger_prunes_by_recency_not_alphabet(tmp_path: Path):
     # BUG cũ: sorted(seen)[-5000:] giữ 5000 alphabet-CAO, không phải 5000 gần nhất → link mới
     # alphabet-thấp ('a...') bị prune oan → re-crawl thành note trùng. Fix: giữ theo thứ tự chèn.

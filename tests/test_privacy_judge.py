@@ -73,6 +73,8 @@ def test_card_detection_precision_first():
     assert not wiki.is_sensitive_note(_note("phiên bản 2026.07.22 build 100"))  # số ngắn/năm
     assert not wiki.is_sensitive_note(_note("commit a1b2c3d4e5f6a7b8c9d0"))  # có chữ, không số thẻ
     assert not wiki.is_sensitive_note(_note("SĐT 0912345678 gọi lúc 9h"))    # 10 số < 13
+    # SĐT mẫu trong README API (tin radar): đầu 55 + qua Luhn nhưng 13 số ≠ độ dài Mastercard (16)
+    assert not wiki.is_sensitive_note(_note('POST /message/send ( { "to": "5511999999999" } )'))
 
 
 def test_judge_answerable_parse_fail_default(monkeypatch):

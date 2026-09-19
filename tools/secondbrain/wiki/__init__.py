@@ -176,7 +176,7 @@ from .persona import (
 )
 from .privacy import (
     _CARD_CANDIDATE,
-    _CARD_PREFIX,
+    _CARD_NETWORKS,
     _SECRET_PATTERNS,
     _has_card_number,
     _has_secret_content,

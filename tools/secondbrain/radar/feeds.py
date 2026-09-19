@@ -113,6 +113,26 @@ def _load_seen(vault: str | Path) -> dict[str, None]:
         return {}
 
 
+_SOURCE_LINE = re.compile(r"^source:[ \t]*(\S+)[ \t]*$", re.M)
+
+
+def _inbox_sources(vault: str | Path) -> list[str]:
+    """Link gốc (`source:`) của mọi tin radar ĐÃ lưu trong 00_Inbox, theo thứ tự ngày (tên file).
+
+    Dedup không phụ thuộc ledger: `.radar_seen.json` là state máy, KHÔNG version (gitignore) →
+    CI checkout mới / máy khác vẫn không nạp lại tin cũ. Ledger chỉ còn là cache nhanh.
+    """
+    out: list[str] = []
+    for f in sorted((Path(vault) / "00_Inbox").glob("*_radar_*.md")):
+        try:
+            head = f.read_text(encoding="utf-8")[:1500]      # frontmatter nằm đầu file
+        except OSError:
+            continue
+        if m := _SOURCE_LINE.search(head):
+            out.append(m.group(1))
+    return out
+
+
 def _save_seen(vault: str | Path, seen: dict[str, None]) -> None:
     p = _seen_path(vault)
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -183,7 +203,8 @@ def crawl(
     from .. import capture
 
     feeds = feeds if feeds is not None else list(DEFAULT_FEEDS)
-    seen: dict[str, None] = _load_seen(vault) if dedup else {}
+    seen: dict[str, None] = (
+        {**dict.fromkeys(_inbox_sources(vault)), **_load_seen(vault)} if dedup else {})
     cutoff = datetime.now(UTC) - timedelta(days=days) if days and days > 0 else None
     rep = RadarReport(feeds=len(feeds))
     for _url, xml_text in _fetch_feeds(feeds, concurrency):   # tải feed song song, xử lý tuần tự

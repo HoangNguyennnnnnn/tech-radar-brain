@@ -78,6 +78,17 @@ def test_capture_no_silent_overwrite(tmp_path: Path):
     assert (tmp_path / r1.saved_path).exists() and (tmp_path / r2.saved_path).exists()
 
 
+def test_unique_path_treats_case_variants_as_taken(tmp_path: Path, monkeypatch):
+    # CI Linux từng lưu 2 tin '…_Without_AI.md' / '…_without_AI.md' → trên Windows chồng lên nhau.
+    from secondbrain.capture import _unique_path
+
+    (tmp_path / "2026-09-12_radar_Show_HN_Without_AI.md").write_text("a", encoding="utf-8")
+    monkeypatch.setattr(Path, "exists", lambda self: self.parent.is_dir() and self.name in {
+        p.name for p in self.parent.iterdir()})          # giả lập FS PHÂN BIỆT hoa/thường (Linux)
+    got = _unique_path(tmp_path / "2026-09-12_radar_Show_HN_without_AI.md")
+    assert got.name == "2026-09-12_radar_Show_HN_without_AI_2.md"
+
+
 def test_capture_gist_uses_raw_and_comments(tmp_path: Path):
     # GitHub gist: phải lấy RAW + comment qua API, KHÔNG strip HTML đầy chrome.
     def fake_fetch(url, timeout=15):

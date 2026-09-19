@@ -41,7 +41,7 @@ updated: '2026-08-29'
 - [[2026-08-12_radar_cathrynlaverydiagram-design|cathrynlavery/diagram-design]] · [link](https://github.com/cathrynlavery/diagram-design)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol)]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
 - [[Radar — Khung phát triển và Giao thức kết nối AI Agent]]
 - [[Radar — Tích hợp Kỹ năng, Giao thức MCP và Tự động hóa Giao diện cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]

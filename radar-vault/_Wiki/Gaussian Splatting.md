@@ -9,6 +9,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Kỹ thuật tái tạo 3D chất lượng cao và render thời gian thực từ hình ảnh 2D bằng cách sử dụng các Gaussian 3D."
 ---
 
 # Gaussian Splatting

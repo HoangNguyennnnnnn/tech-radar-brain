@@ -9,6 +9,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Tổng quan về các cuộc tấn công mạng dùng AI để tự động hóa, tăng cường hiệu quả hoặc tạo ra các phương thức tấn công mới, phức tạp."
 ---
 
 # Tấn công mạng sử dụng AI

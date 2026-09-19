@@ -1,5 +1,5 @@
 ---
-aliases: []
+aliases: ["AI Safety"]
 source_count: 0
 sources: []
 status: draft
@@ -8,6 +8,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Lĩnh vực nghiên cứu đảm bảo các hệ thống AI hoạt động đáng tin cậy, minh bạch và căn chỉnh với giá trị con người để giảm thiểu rủi ro."
 ---
 
 # An toàn AI

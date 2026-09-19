@@ -40,7 +40,7 @@ updated: '2026-08-08'
 - [[2026-08-07_radar_goauthentikauthentik|goauthentik/authentik]] · [link](https://github.com/goauthentik/authentik)
 
 ## Liên quan
-- [[Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống]]
+- [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
 - [[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng]]

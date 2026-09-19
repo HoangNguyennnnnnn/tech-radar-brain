@@ -56,7 +56,7 @@ updated: '2026-09-06'
 - [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser]]
-- [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ]]
 - [[Radar — Khung phát triển & Kỹ năng cho AI Agent]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]

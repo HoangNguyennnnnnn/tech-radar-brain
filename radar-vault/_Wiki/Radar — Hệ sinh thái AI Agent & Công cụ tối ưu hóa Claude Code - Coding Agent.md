@@ -27,7 +27,7 @@ updated: '2026-09-08'
 - Model Context Protocol (MCP) trở thành tiêu chuẩn kết nối LLM với các công cụ và nguồn dữ liệu bên ngoài.
 - Các giải pháp nén và tối ưu hóa ngữ cảnh (như Context Mode, RTK) giúp giảm tới 90-98% lượng token tiêu thụ từ các lệnh terminal.
 - Xuất hiện các khung tích hợp kỹ năng (skills) và tự động hóa trình duyệt (như [[Radar — Công cụ Thu thập Dữ liệu Web và Tìm kiếm tối ưu cho LLM-AI Agent|Browser Harness]], [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Agent Reach]]) giúp AI agent tự vận hành trực tiếp trên web.
-- Các dự án mã nguồn mở cung cấp giải pháp chạy [[AI Agent]] hoàn toàn cục bộ (offline) như [[Radar — Khung phát triển và Hạ tầng AI Agent|Magnitude]].
+- Các dự án mã nguồn mở cung cấp giải pháp chạy [[AI Agent]] hoàn toàn cục bộ (offline) như [[Radar — Nền tảng và Framework Phát triển AI Agent|Magnitude]].
 
 ## Chi tiết
 
@@ -52,8 +52,8 @@ updated: '2026-09-08'
 
 ## Liên quan
 - [[Radar — AI Coding Agents & Công cụ hỗ trợ lập trình]]
-- [[Radar — Hệ sinh thái & Công cụ hỗ trợ AI Coding Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

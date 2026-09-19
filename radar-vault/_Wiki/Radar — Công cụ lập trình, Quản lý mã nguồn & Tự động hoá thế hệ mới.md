@@ -48,4 +48,4 @@ updated: '2026-08-30'
 ## Liên quan
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
 - [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

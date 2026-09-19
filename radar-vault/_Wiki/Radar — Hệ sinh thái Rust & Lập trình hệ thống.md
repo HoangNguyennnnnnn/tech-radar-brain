@@ -49,7 +49,7 @@ updated: '2026-08-28'
 - [[2026-08-04_radar_emilkegui|emilk/egui]] · [link](https://github.com/emilk/egui)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái Lập trình Rust và Công cụ Hệ thống]]
+- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]]
 - [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]]
 - [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]

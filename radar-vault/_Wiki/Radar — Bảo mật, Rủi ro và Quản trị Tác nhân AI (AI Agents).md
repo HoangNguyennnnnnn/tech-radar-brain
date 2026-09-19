@@ -43,7 +43,7 @@ updated: '2026-09-03'
 - [[2026-07-18_radar_SearchOS-V1_Towards_Robust_Ope|SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration]] · [link](https://arxiv.org/abs/2607.15257) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Bảo mật và môi trường thực thi an toàn cho AI Agent]]
+- [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]]
 - [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)]]
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]

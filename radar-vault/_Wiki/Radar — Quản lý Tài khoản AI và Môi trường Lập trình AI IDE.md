@@ -39,6 +39,6 @@ updated: '2026-08-17'
 
 ## Liên quan
 - [[Radar — Quản lý tài khoản và API AI]]
-- [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI]]

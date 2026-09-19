@@ -30,4 +30,4 @@ updated: '2026-09-03'
 - [[2026-09-01_radar_punkpeyeawesome-mcp-servers|punkpeye/awesome-mcp-servers]] · [link](https://github.com/punkpeye/awesome-mcp-servers)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent, giao thức MCP và công cụ hỗ trợ lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]

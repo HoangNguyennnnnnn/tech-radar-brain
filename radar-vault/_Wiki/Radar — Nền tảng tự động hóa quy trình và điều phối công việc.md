@@ -37,4 +37,4 @@ updated: '2026-08-23'
 ## Liên quan
 - [[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
-- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

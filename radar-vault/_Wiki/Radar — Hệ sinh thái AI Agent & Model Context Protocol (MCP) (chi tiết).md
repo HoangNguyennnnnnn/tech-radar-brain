@@ -35,7 +35,7 @@ Hệ sinh thái AI Agent đang chuyển dịch mạnh mẽ sang việc chuẩn h
 
 ## Liên quan
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol)]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
 - [[Radar — Công cụ tích hợp và Giao tiếp cho AI Agent (MCP & Integration Tools)]]
 - [[Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)]]
 - [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]

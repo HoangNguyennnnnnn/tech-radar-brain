@@ -45,6 +45,6 @@ updated: '2026-08-13'
 - [[2026-08-09_radar_nitrojsnitro|nitrojs/nitro]] · [link](https://github.com/nitrojs/nitro)
 
 ## Liên quan
-- [[Radar — Công nghệ & Công cụ hệ thống viết bằng Rust (chi tiết)]]
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites & (chi tiết)]]
 - [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]
-- [[Radar — Công nghệ & Công cụ hệ thống viết bằng Rust]]
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]

@@ -50,7 +50,7 @@ updated: '2026-09-11'
 ## Liên quan
 - [[Radar — Khung phát triển & Môi trường thực thi AI Agent]]
 - [[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent]]
-- [[Radar — Khung phát triển và Hạ tầng AI Agent]]
+- [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent]]
 - [[Radar — Hệ điều hành & Nền tảng quản lý AI Agent]]
 - [[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)]]

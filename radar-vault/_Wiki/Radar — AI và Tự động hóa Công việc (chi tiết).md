@@ -1,18 +1,14 @@
 ---
-source_count: 5
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
-updated: '2026-09-06'
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
+updated: 2026-09-19
+status: draft
+source_count: 5
 ---
 
 # AI và Tự động hóa Công việc — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI và Tự động hóa Công việc]] · 5 nguồn · 🗓 2026-09-06
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI và Tự động hóa Công việc]] · 5 nguồn · 🗓 2026-09-19
 
 ## Tổng hợp đầy đủ
 
@@ -28,6 +24,3 @@ updated: '2026-09-06'
 - [[2026-09-05_radar_CapSoftwareCap|CapSoftware/Cap]] · [link](https://github.com/CapSoftware/Cap)
 - [[2026-09-04_radar_datawhalechinahello-agents|datawhalechina/hello-agents]] · [link](https://github.com/datawhalechina/hello-agents)
 - [[2026-09-04_radar_shaxiuXianyuAutoAgent|shaxiu/XianyuAutoAgent]] · [link](https://github.com/shaxiu/XianyuAutoAgent)
-
-## Liên quan
-- [[Radar — AI và Tự động hóa Công việc Văn phòng-Dịch vụ]]

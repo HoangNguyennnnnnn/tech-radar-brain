@@ -24,7 +24,7 @@ updated: '2026-07-28'
   - **Dify (Bài 55)**: Nền tảng phát triển ứng dụng LLM toàn diện, hỗ trợ RAG pipeline, quản lý mô hình và tích hợp các công cụ quan sát như [[Radar — Giám sát & Đánh giá LLM (LLM Observability)|Opik]], [[Radar — Nền tảng và Framework Phát triển AI Agent|Langfuse]].
   - **n8n (Bài 7)**: Nền tảng tự động hóa quy trình dạng "fair-code", tích hợp hơn 1500 ứng dụng, cho phép kết hợp kéo thả trực quan với mã code tùy chỉnh (JS, Python).
 - **Trợ lý cá nhân và Agent cục bộ**:
-  - **[[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)|Goose]] (Bài 19)**: Agent đa năng mã nguồn mở thuộc [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-|Agentic AI]] Foundation (AAIF), hỗ trợ hơn 15 nhà cung cấp LLM và kết nối qua giao thức Model Context Protocol ([[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]]).
+  - **[[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)|Goose]] (Bài 19)**: Agent đa năng mã nguồn mở thuộc [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Agentic AI]] Foundation (AAIF), hỗ trợ hơn 15 nhà cung cấp LLM và kết nối qua giao thức Model Context Protocol ([[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]]).
   - **OpenHuman (Bài 47)**: Kiến trúc AI cá nhân lưu trữ bộ nhớ dưới dạng Markdown nén trong SQLite cục bộ, đồng bộ với Obsidian Wiki và điều phối các luồng công việc phức tạp.
   - **OpenWorker / aisuite (Bài 30)**: Thư viện `aisuite` của Andrew Ng cung cấp API hợp nhất cho nhiều nhà cung cấp LLM, làm nền tảng cho OpenWorker - trợ lý ảo chạy trên desktop thực hiện các tác vụ văn phòng trực tiếp trên máy tính.
 

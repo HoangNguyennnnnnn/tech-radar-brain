@@ -41,5 +41,5 @@ updated: '2026-08-30'
 - [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới]]
 - [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
-- [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình (chi tiết)]]

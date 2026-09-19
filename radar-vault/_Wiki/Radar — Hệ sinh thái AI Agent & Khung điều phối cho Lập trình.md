@@ -23,7 +23,7 @@ updated: '2026-08-24'
 - Sự bùng nổ của các "harness" (khung điều phối) tối ưu cho [[AI Agent]] lập trình như [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình|jcode]], Orca, và Pi.
 - Các giải pháp giảm thiểu tiêu thụ token LLM từ 60-90% như [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|rtk]] (CLI [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]]) và [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình|code-review-graph]] (bản đồ cấu trúc code).
 - Sự xuất hiện của các kỹ năng (skills) chuyên biệt như book-to-skill (chuyển PDF sách kỹ thuật thành kỹ năng cho Claude Code) và i-have-adhd (tối ưu hóa đầu ra ngắn gọn).
-- Các tài liệu hướng dẫn thực tế như claude-howto giúp lập trình viên làm chủ [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Claude Code]] nhanh chóng.
+- Các tài liệu hướng dẫn thực tế như claude-howto giúp lập trình viên làm chủ [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Claude Code]] nhanh chóng.
 
 ## Chi tiết
 
@@ -47,7 +47,7 @@ updated: '2026-08-24'
 - [[Radar — AI dự báo & Tự động hóa thông minh]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
 - [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent]]
-- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent]]
 - [[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI]]
@@ -59,7 +59,7 @@ updated: '2026-08-24'
 - [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &]]
-- [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]

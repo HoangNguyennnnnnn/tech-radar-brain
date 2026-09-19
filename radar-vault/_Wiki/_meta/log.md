@@ -3208,3 +3208,82 @@ orphan=13 broken=0 stale=0
 
 ## [2026-09-11] link | 32 link / 28 trang
 → cascade T0/T1 · 459 gray
+## [2026-08-03] query | tin cong nghe AI moi nhat gan day co gi hay xu huong
+
+## [2026-09-11] query | gần đây có gì hay
+
+## [2026-09-11] query | Tin tức công nghệ AI mới nhất trong tháng 9 năm 2026, những sự kiện nóng hổi nhấ
+
+## [2026-09-11] query | Tin tức công nghệ mới nhất tháng 9 năm 2026, những xu hướng và cập nhật nóng hổi
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]] ← [[Radar — Hệ sinh thái Lập trình Rust và Công cụ Hệ thống]]
+
+## [2026-09-19] radar | merge
+[[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]] ← [[Radar — Công nghệ & Công cụ hệ thống viết bằng Rust]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] ← [[Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol)]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] ← [[Radar — Hệ sinh thái AI Agent, giao thức MCP và công cụ hỗ trợ lập trình]]
+
+## [2026-09-19] radar | merge
+[[Radar — IDE và Môi trường chạy song song cho AI Coding Agent]] ← [[Radar — Môi trường phát triển & IDE chuyên biệt cho AI Agent]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] ← [[Radar — Hệ sinh thái & Công cụ hỗ trợ AI Coding Agent]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] ← [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] ← [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
+
+## [2026-09-19] radar | merge
+[[Radar — AI và Tự động hóa Công việc]] ← [[Radar — AI và Tự động hóa Công việc Văn phòng-Dịch vụ]]
+
+## [2026-09-19] radar | merge
+[[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &]] ← [[Radar — Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở]]
+
+## [2026-09-19] radar | merge
+[[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]] ← [[Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống]]
+
+## [2026-09-19] radar | merge
+[[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động]] ← [[Radar — Công cụ OSINT và Điều tra thông tin]]
+
+## [2026-09-19] radar | merge
+[[Radar — Nền tảng và Framework Phát triển AI Agent]] ← [[Radar — Khung phát triển và Hạ tầng AI Agent]]
+
+## [2026-09-19] radar | merge
+[[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] ← [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]] ← [[Radar — Bảo mật và môi trường thực thi an toàn cho AI Agent]]
+
+## [2026-09-19] lint | 1231 trang
+orphan=6 broken=0 stale=0
+
+## [2026-09-19] link | 1 link / 1 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-09-19] link | 1 link / 1 trang
+→ cascade T0/T1 · 2 gray
+
+## [2026-09-19] link | 2 link / 1 trang
+→ cascade T0/T1 · 1 gray
+
+## [2026-09-19] link | 1 link / 1 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-09-19] link | 1 link / 1 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-09-19] link | 2 link / 1 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-09-19] link | 1 link / 1 trang
+→ cascade T0/T1 · 1 gray
+
+## [2026-09-19] link | 1 link / 1 trang
+→ cascade T0/T1 · 0 gray

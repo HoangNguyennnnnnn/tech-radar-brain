@@ -53,6 +53,6 @@ updated: '2026-09-11'
 - [[Radar — Khung phát triển & Môi trường thực thi AI Agent]]
 - [[Radar — Công cụ và Môi trường làm việc cho Lập trình viên AI]]
 - [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic]]
-- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

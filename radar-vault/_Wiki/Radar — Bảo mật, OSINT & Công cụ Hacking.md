@@ -34,7 +34,7 @@ updated: '2026-08-10'
 
 ## Liên quan
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
-- [[Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống]]
+- [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
 - [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án]]
 - [[Radar — Tài nguyên API và An toàn Bảo mật]]
 - [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án (chi tiết)]]

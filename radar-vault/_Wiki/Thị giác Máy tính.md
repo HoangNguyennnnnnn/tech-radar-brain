@@ -1,5 +1,5 @@
 ---
-aliases: []
+aliases: ["Computer Vision"]
 source_count: 0
 sources: []
 status: draft
@@ -8,6 +8,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Lĩnh vực AI cho phép máy tính hiểu và xử lý hình ảnh hoặc video tương tự như thị giác con người."
 ---
 
 # Thị giác Máy tính

@@ -37,7 +37,7 @@ updated: '2026-09-03'
 - [[2026-07-23_radar_AstrBotDevsAstrBot|AstrBotDevs/AstrBot]] · [link](https://github.com/AstrBotDevs/AstrBot)
 
 ## Liên quan
-- [[Radar — Bảo mật và môi trường thực thi an toàn cho AI Agent]]
+- [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent (chi tiết)]]

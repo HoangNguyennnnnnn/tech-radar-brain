@@ -48,11 +48,11 @@ updated: '2026-08-24'
 - [[2026-07-28_radar_microsoftagent-governance-tool|microsoft/agent-governance-toolkit]] · [link](https://github.com/microsoft/agent-governance-toolkit)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ điều hành & Khung điều phối AI Agent]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Hệ sinh thái Plugin, Kỹ năng (Skills) và Giao thức MCP cho AI Agent]]
-- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent]]
 - [[Radar — Hệ điều hành và Khung quản lý AI Agent]]
 - [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]

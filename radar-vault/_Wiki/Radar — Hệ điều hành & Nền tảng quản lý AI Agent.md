@@ -46,6 +46,6 @@ updated: '2026-08-12'
 - [[2026-08-09_radar_MervinPraisonPraisonAI|MervinPraison/PraisonAI]] · [link](https://github.com/MervinPraison/PraisonAI)
 
 ## Liên quan
-- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ điều hành và Khung quản lý AI Agent]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

@@ -39,6 +39,6 @@ updated: '2026-08-23'
 
 ## Liên quan
 - [[Radar — Nền tảng tự động hóa quy trình và điều phối công việc]]
-- [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks & (chi tiết)]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent (chi tiết)]]
 - [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration) (chi tiết)]]
 - [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)]]

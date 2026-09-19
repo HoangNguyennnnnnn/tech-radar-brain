@@ -39,6 +39,6 @@ updated: '2026-08-21'
 - [[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI]]
 - [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)]]
 - [[Radar — Tài nguyên API và An toàn Bảo mật]]
-- [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent (chi tiết)]]

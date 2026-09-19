@@ -37,7 +37,7 @@ updated: '2026-08-21'
 - [[2026-08-06_radar_NovaSky-AISkyRL|NovaSky-AI/SkyRL]] · [link](https://github.com/NovaSky-AI/SkyRL)
 
 ## Liên quan
-- [[Radar — Khung phát triển và Hạ tầng AI Agent]]
+- [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — AI Agent trong Giáo dục và Lập trình]]
 - [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &]]
 - [[Radar — Khung phát triển & Kỹ năng cho AI Agent]]

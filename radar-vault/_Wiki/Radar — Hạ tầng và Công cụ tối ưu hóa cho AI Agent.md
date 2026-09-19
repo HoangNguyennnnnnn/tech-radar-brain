@@ -53,4 +53,4 @@ updated: '2026-09-11'
 - [[Radar — Quản lý hạ tầng & Dịch vụ Web]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
-- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

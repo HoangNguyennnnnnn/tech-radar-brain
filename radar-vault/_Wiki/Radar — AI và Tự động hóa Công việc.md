@@ -1,24 +1,15 @@
 ---
-aliases:
-- MathModelAgent
-- Hands-On AI Engineering
-- Cap
-- Hello-Agents
-- XianyuAutoAgent
-source_count: 5
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 type: note
-updated: '2026-09-06'
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
+aliases: ["MathModelAgent", "Hands-On AI Engineering", "Cap", "Hello-Agents", "XianyuAutoAgent"]
+updated: 2026-09-19
+status: draft
+source_count: 5
 ---
 
 # AI và Tự động hóa Công việc
 
-> 📄 Thông tin · 5 nguồn · 🗓 🆕 Mới 2026-09-06
+> 📄 Thông tin · 5 nguồn · 🗓 🔄 Cập nhật 2026-09-19
 
 ## Điểm chính
 
@@ -28,6 +19,7 @@ updated: '2026-09-06'
 - **Cap (35)**: Giải pháp thay thế Loom mã nguồn mở, cho phép quay màn hình, chỉnh sửa và chia sẻ.
 - **Hello-Agents (46)**: Hướng dẫn xây dựng [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] từ đầu.
 - **XianyuAutoAgent (59)**: Robot dịch vụ khách hàng AI cho nền tảng Xianyu.
+- Các dự án sử dụng AI để tự động hóa các tác vụ chuyên biệt trong môi trường văn phòng hoặc dịch vụ.
 
 ## Chi tiết
 
@@ -42,6 +34,6 @@ updated: '2026-09-06'
 
 ## Liên quan
 - [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm]]
-- [[Radar — AI và Tự động hóa Công việc Văn phòng-Dịch vụ]]
 - [[Radar — AI và Tự động hóa Lập trình]]
 - [[Radar — AI và Tối ưu hóa Tìm kiếm-Nội dung]]
+- [[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá (chi tiết)]]

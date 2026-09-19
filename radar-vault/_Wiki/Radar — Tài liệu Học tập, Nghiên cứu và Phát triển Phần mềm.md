@@ -22,7 +22,7 @@ updated: '2026-08-25'
 ## Điểm chính
 
 - Các tài nguyên giáo dục, kho lưu trữ mã nguồn mở và hệ thống nghiên cứu tự động giúp lập trình viên nâng cao trình độ chuyên môn.
-- Andrej Karpathy giới thiệu dự án "[[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|autoresearch]]", cho phép các AI Agent tự động chạy thử nghiệm, sửa đổi mã nguồn và tối ưu hóa việc huấn luyện mô hình nanochat trên một GPU duy nhất.
+- Andrej Karpathy giới thiệu dự án "[[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|autoresearch]]", cho phép các [[AI Agent]] tự động chạy thử nghiệm, sửa đổi mã nguồn và tối ưu hóa việc huấn luyện mô hình nanochat trên một GPU duy nhất.
 - Dự án "Build your own X" tổng hợp các hướng dẫn từng bước để tự xây dựng lại các công nghệ phổ biến (Docker, Git, trình duyệt, cơ sở dữ liệu, v.v.) từ con số 0.
 - Microsoft cung cấp khóa học miễn phí "Generative AI for beginners" gồm 21 bài học toàn diện về xây dựng ứng dụng AI tạo sinh, hỗ trợ dịch thuật đa ngôn ngữ.
 - Kho lưu trữ "Summer 2027 Internships" cập nhật hàng ngày các cơ hội thực tập công nghệ toàn cầu trong các lĩnh vực kỹ thuật phần mềm, AI/ML, tài chính định lượng và phần cứng.

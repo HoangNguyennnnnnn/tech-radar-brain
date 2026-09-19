@@ -34,6 +34,6 @@ updated: '2026-08-15'
 
 ## Liên quan
 - [[Radar — Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại]]
-- [[Radar — Phần mềm Quản trị Doanh nghiệp và CRM Mã nguồn mở (chi tiết)]]
+- [[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise & (chi tiết)]]
 - [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt (chi tiết)]]

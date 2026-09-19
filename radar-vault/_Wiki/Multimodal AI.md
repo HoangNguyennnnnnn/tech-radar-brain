@@ -1,5 +1,5 @@
 ---
-aliases: []
+aliases: ["AI Đa phương tiện"]
 source_count: 0
 sources: []
 status: draft
@@ -8,6 +8,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Lĩnh vực AI tập trung phát triển hệ thống có khả năng xử lý, hiểu và kết hợp thông tin từ nhiều phương thức dữ liệu khác nhau như văn bản, hình ảnh và âm thanh."
 ---
 
 # Multimodal AI

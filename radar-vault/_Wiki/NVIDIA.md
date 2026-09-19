@@ -7,6 +7,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Công ty công nghệ hàng đầu cung cấp phần cứng GPU và hệ sinh thái phần mềm CUDA, đóng vai trò then chốt trong huấn luyện và triển khai các mô hình AI."
 ---
 
 # NVIDIA

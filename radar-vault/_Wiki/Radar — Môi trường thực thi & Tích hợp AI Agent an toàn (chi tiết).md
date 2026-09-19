@@ -28,6 +28,6 @@ updated: '2026-09-04'
 
 ## Liên quan
 - [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]]
-- [[Radar — Bảo mật và môi trường thực thi an toàn cho AI Agent]]
+- [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]]
 - [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]]
 - [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent]]

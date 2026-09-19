@@ -44,5 +44,5 @@ updated: '2026-08-13'
 ## Liên quan
 - [[Radar — Hệ sinh thái Kỹ năng và Công cụ bổ trợ cho Claude Code]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
-- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)]]

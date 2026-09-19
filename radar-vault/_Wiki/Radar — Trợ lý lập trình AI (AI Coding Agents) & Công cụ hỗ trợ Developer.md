@@ -49,5 +49,5 @@ updated: '2026-08-25'
 - [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic]]
 - [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
-- [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Công cụ Lập trình AI và Coding Agents]]

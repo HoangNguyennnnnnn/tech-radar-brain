@@ -45,6 +45,6 @@ updated: '2026-09-04'
 - [[2026-09-01_radar_taoufik123-collabclaude-watch|taoufik123-collab/claude-watch]] · [link](https://github.com/taoufik123-collab/claude-watch)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái & Công cụ hỗ trợ AI Coding Agent]]
-- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết)]]

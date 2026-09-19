@@ -61,6 +61,6 @@ updated: '2026-09-06'
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm (chi tiết)]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
-- [[Radar — AI và Tự động hóa Công việc Văn phòng-Dịch vụ]]
+- [[Radar — AI và Tự động hóa Công việc]]
 - [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm]]
 - [[Radar — AI và Tự động hóa Công việc]]

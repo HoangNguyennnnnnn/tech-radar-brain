@@ -45,4 +45,4 @@ updated: '2026-08-27'
 ## Liên quan
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) (chi tiết)]]
 - [[Radar — Nền tảng và Framework Phát triển AI Agent]]
-- [[Radar — Khung phát triển và Hạ tầng AI Agent]]
+- [[Radar — Nền tảng và Framework Phát triển AI Agent]]

@@ -23,7 +23,7 @@ updated: '2026-07-20'
 - Apple đệ đơn kiện OpenAI vi phạm bí mật thương mại, cáo buộc đối thủ có hành vi lôi kéo nhân viên Apple để thu thập thông tin mật.
 - Vụ kiện có thể gây trì hoãn các kế hoạch phát triển phần cứng (bắt đầu bằng loa thông minh di động) và lộ trình IPO của OpenAI.
 - Công cụ Claude Code của Anthropic tiềm ẩn rủi ro bảo mật lớn khi chạy trực tiếp trên máy tính chính của người dùng, đặc biệt là khi bỏ qua các bước cấp quyền.
-- Cộng đồng công nghệ đề xuất giải pháp thiết lập một máy Mac phụ chuyên dụng để [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &|Claude Code]] kiểm soát từ xa nhằm cô lập rủi ro.
+- Cộng đồng công nghệ đề xuất giải pháp thiết lập một máy Mac phụ chuyên dụng để [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Claude Code]] kiểm soát từ xa nhằm cô lập rủi ro.
 
 ## Chi tiết
 

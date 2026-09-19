@@ -43,6 +43,6 @@ updated: '2026-08-28'
 - [[2026-08-25_radar_trayceraitraycer|traycerai/traycer]] · [link](https://github.com/traycerai/traycer)
 
 ## Liên quan
-- [[Radar — Khung phát triển và Hạ tầng AI Agent]]
+- [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent (chi tiết)]]

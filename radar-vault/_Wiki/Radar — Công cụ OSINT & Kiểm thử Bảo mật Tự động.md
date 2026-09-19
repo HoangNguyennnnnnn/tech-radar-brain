@@ -41,5 +41,5 @@ updated: '2026-08-17'
 - [[Radar — Bảo mật và Kiểm thử tự động bằng AI]]
 - [[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động]]
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
-- [[Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống]]
+- [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools) (chi tiết)]]

@@ -31,4 +31,4 @@ updated: '2026-09-06'
 - [[2026-09-03_radar_apurvsinghgautamrobin|apurvsinghgautam/robin]] · [link](https://github.com/apurvsinghgautam/robin)
 
 ## Liên quan
-- [[Radar — AI và Tự động hóa Công việc Văn phòng-Dịch vụ]]
+- [[Radar — AI và Tự động hóa Công việc]]

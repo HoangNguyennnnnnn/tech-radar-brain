@@ -1,5 +1,5 @@
 ---
-aliases: []
+aliases: ["Reinforcement Learning"]
 source_count: 0
 sources: []
 status: draft
@@ -8,6 +8,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Nhánh học máy nơi tác nhân học cách ra quyết định thông qua tương tác với môi trường để tối đa hóa phần thưởng tích lũy."
 ---
 
 # Học tăng cường

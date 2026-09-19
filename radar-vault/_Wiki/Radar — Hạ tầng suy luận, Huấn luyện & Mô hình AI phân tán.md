@@ -24,8 +24,8 @@ updated: '2026-08-29'
 ## Điểm chính
 
 - [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao|exo]] cho phép kết nối nhiều thiết bị cá nhân thành một cụm tính toán AI phân tán để chạy các mô hình lớn cục bộ, hỗ trợ RDMA qua Thunderbolt 5 và MLX.
-- vLLM tiếp tục tối ưu hóa hiệu suất phục vụ LLM với các kỹ thuật PagedAttention, speculative decoding và hỗ trợ định dạng lượng hóa mới (FP8, NVFP4).
-- NVIDIA NeMo AutoModel hỗ trợ tinh chỉnh (fine-tuning) phân tán gốc PyTorch cho các mô hình lớn như Qwen3.8, MuseGlimmer, Nemotron 3.5 và Kimi K3.
+- vLLM tiếp tục tối ưu hóa hiệu suất [[LLM Serving|phục vụ LLM]] với các kỹ thuật PagedAttention, speculative decoding và hỗ trợ định dạng lượng hóa mới (FP8, NVFP4).
+- [[NVIDIA]] NeMo AutoModel hỗ trợ tinh chỉnh (fine-tuning) phân tán gốc PyTorch cho các mô hình lớn như Qwen3.8, MuseGlimmer, Nemotron 3.5 và Kimi K3.
 - LTX-2 ra đời dưới dạng mô hình nền tảng tạo video-âm thanh đồng bộ dựa trên kiến trúc DiT (Diffusion Transformer).
 - IndexTTS-2.5 nâng cấp hệ thống chuyển đổi văn bản thành giọng nói zero-shot, hỗ trợ đa ngôn ngữ và kiểm soát cảm xúc/tốc độ nói chi tiết.
 - PPT Master ứng dụng mô hình Kimi K3 để tự động chuyển đổi tài liệu thành slide PowerPoint gốc có đầy đủ hiệu ứng và biểu đồ.

@@ -9,6 +9,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Tập hợp các kỹ thuật giảm kích thước và yêu cầu tính toán của LLM nhằm tối ưu hóa hiệu suất, chi phí và khả năng triển khai trên các thiết bị hạn chế."
 ---
 
 # Nén mô hình ngôn ngữ lớn

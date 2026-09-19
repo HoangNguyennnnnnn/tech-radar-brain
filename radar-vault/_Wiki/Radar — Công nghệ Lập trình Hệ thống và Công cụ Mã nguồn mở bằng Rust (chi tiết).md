@@ -38,5 +38,5 @@ updated: '2026-08-12'
 - [[2026-08-02_radar_tursodatabaseturso|tursodatabase/turso]] · [link](https://github.com/tursodatabase/turso)
 
 ## Liên quan
-- [[Radar — Công nghệ & Công cụ hệ thống viết bằng Rust]]
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]
 - [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]

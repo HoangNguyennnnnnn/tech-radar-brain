@@ -10,6 +10,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Quá trình triển khai và quản lý LLM để xử lý yêu cầu inference hiệu quả thông qua tối ưu hóa hiệu suất, quản lý tài nguyên và cân bằng tải."
 ---
 
 # LLM Serving

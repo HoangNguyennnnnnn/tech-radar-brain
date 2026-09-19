@@ -1,18 +1,14 @@
 ---
-source_count: 13
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-detail
 type: note
-updated: '2026-08-07'
+tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
+updated: 2026-09-19
+status: draft
+source_count: 18
 ---
 
 # Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] · 13 nguồn · 🗓 2026-07-27
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] · 18 nguồn · 🗓 2026-09-19
 
 ## Tổng hợp đầy đủ
 
@@ -30,8 +26,16 @@ updated: '2026-08-07'
   - **T3 Code (Bài 43)**: Giao diện web tối giản (GUI) hỗ trợ quản lý trực quan các agent lập trình.
   - **[[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|HyperFrames]] (Bài 1)**: Thư viện mã nguồn mở giúp agent chuyển đổi HTML/CSS thành video MP4 phục vụ dựng hoạt cảnh tự động.
   - **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|Pi Agent]] Harness (Bài 60)**: Bộ [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent|công cụ agent]] tự mở rộng tích hợp TUI và CLI lập trình.
+Làn sóng phát triển phần mềm dựa trên AI (AI-driven development) đang chuyển dịch mạnh mẽ sang mô hình Agentic (tự trị). Các công cụ trong nhóm này tập trung vào việc tối ưu hóa quy trình làm việc của lập trình viên khi tương tác với các AI Agent hàng đầu hiện nay như [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Claude Code]], [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Cursor]], [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]], và [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|OpenCode]].
+- **AI-Driven Dev Framework (bài 1):** Cài đặt một chu trình SDLC hoàn chỉnh trực tiếp vào [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]], tự động chuyển đổi ý tưởng thô thành đặc tả (spec), kế hoạch (plan), thực thi (implement), đánh giá (review) và gửi PR (ship).
+- **T3 Code (bài 2) & Pi Web (bài 6):** Cung cấp giao diện đồ họa (GUI) tối giản trên web và desktop để quản lý, cấu hình và trò chuyện trực quan với các coding agent, thay thế cho giao diện dòng lệnh (CLI) truyền thống.
+- **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|Pi Agent]] Toolkit (bài 3):** Bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] bao gồm API LLM hợp nhất, runtime quản lý trạng thái agent và CLI lập trình tương tác.
+- **[[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Memanto]] (bài 32):** Giải quyết điểm yếu mất trí nhớ của AI Agent bằng cách xây dựng một "agent bộ nhớ" chạy hoàn toàn cục bộ trên máy (qua Docker + Ollama), không cần cơ sở dữ liệu vector hay API key, giúp Agent duy trì ngữ cảnh qua nhiều phiên làm việc.
+- **Orca (bài 58):** Môi trường phát triển Agentic (ADE) hỗ trợ chạy song song một fleet (hạm đội) các agent trên các worktree cô lập để lập trình viên so sánh, đánh giá và gộp (merge) kết quả tối ưu nhất.
+- **Hệ sinh thái kỹ năng (bài 45, 55):** Cung cấp các kỹ năng đóng gói sẵn (như liên kết GitHub, Slack, Linear) giúp AI Agent thực hiện các hành động thực tế thay vì chỉ tạo văn bản đơn thuần.
+---
 
-## Nguồn (13)
+## Nguồn (18)
 - [[2026-07-27_radar_heygen-comhyperframes|heygen-com/hyperframes]] · [link](https://github.com/heygen-com/hyperframes)
 - [[2026-07-27_radar_chaitinMonkeyCode|chaitin/MonkeyCode]] · [link](https://github.com/chaitin/MonkeyCode)
 - [[2026-07-27_radar_different-aiopenwork|different-ai/openwork]] · [link](https://github.com/different-ai/openwork)
@@ -45,8 +49,8 @@ updated: '2026-08-07'
 - [[2026-07-26_radar_rtk-airtk|rtk-ai/rtk]] · [link](https://github.com/rtk-ai/rtk)
 - [[2026-07-26_radar_mattpocockskills|mattpocock/skills]] · [link](https://github.com/mattpocock/skills)
 - [[2026-07-26_radar_earendil-workspi|earendil-works/pi]] · [link](https://github.com/earendil-works/pi)
-
-## Liên quan
-- [[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code]]
-- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]
-- [[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent]]
+- [[2026-07-26_radar_ai-driven-devframework|ai-driven-dev/framework]] · [link](https://github.com/ai-driven-dev/framework)
+- [[2026-07-26_radar_agegrpi-web|agegr/pi-web]] · [link](https://github.com/agegr/pi-web)
+- [[2026-07-26_radar_moorcheh-aimemanto|moorcheh-ai/memanto]] · [link](https://github.com/moorcheh-ai/memanto)
+- [[2026-07-26_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
+- [[2026-07-25_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)

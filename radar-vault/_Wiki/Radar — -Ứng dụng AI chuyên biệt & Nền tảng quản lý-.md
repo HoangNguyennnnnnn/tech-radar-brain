@@ -24,7 +24,7 @@ updated: '2026-09-08'
 ## Điểm chính
 
 - Sự đa dạng của các ứng dụng AI: từ quản lý CRM (DeskcommCRM), tài chính (Actual), đến sáng tạo nội dung (ComfyUI, InvokeAI).
-- Các framework chuyên biệt cho voice AI ([[Radar — Hệ sinh thái AI Agent & Giao thức MCP (Model Context Protocol)|LiveKit]]) và khoa học (Scientific Agent Skills).
+- Các framework chuyên biệt cho voice AI ([[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|LiveKit]]) và khoa học (Scientific Agent Skills).
 - Xu hướng "[[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|Local-first]]": ưu tiên lưu trữ và xử lý dữ liệu cục bộ để đảm bảo quyền riêng tư.
 
 ## Chi tiết

@@ -39,6 +39,6 @@ updated: '2026-08-20'
 - [[2026-08-18_radar_santifercareer-ops|santifer/career-ops]] · [link](https://github.com/santifer/career-ops)
 
 ## Liên quan
-- [[Radar — -Hệ sinh thái AI Agent & Công cụ hỗ trợ-]]
-- [[Radar — Framework và Công cụ hỗ trợ Lập trình viên AI (AI Agentic Coding Frameworks &]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết)]]

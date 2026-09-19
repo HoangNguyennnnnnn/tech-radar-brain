@@ -9,6 +9,7 @@ tags:
 - concept-stub
 type: concept
 updated: '2026-07-23'
+summary: "Phần mềm độc hại mã hóa dữ liệu của nạn nhân và đòi tiền chuộc, gây ra các mối đe dọa nghiêm trọng về an ninh mạng."
 ---
 
 # Ransomware

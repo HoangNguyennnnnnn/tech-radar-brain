@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-22
+updated: 2026-09-19
 status: draft
-source_count: 15
+source_count: 18
 ---
 
 # Nền tảng và Framework Phát triển AI Agent — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nền tảng và Framework Phát triển AI Agent]] · 15 nguồn · 🗓 2026-08-22
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nền tảng và Framework Phát triển AI Agent]] · 18 nguồn · 🗓 2026-09-19
 
 ## Tổng hợp đầy đủ
 
@@ -24,8 +24,13 @@ source_count: 15
     - **Apache Maka (Incubating)**: Không gian làm việc agent cục bộ (local-first), ghi lại mọi tin nhắn, cuộc gọi công cụ và quyết định dưới dạng nhật ký append-only (Runtime Event Log).
     - **Cline**: Agent lập trình tự trị dưới dạng SDK, extension IDE (VS Code, JetBrains) hoặc CLI assistant.
     - **Magnitude**: Agent mã nguồn mở chạy hoàn toàn ngoại tuyến (offline) và riêng tư, tự động cấu hình mô hình phù hợp với phần cứng của máy mà không cần Ollama hay model server.
+- **[[Radar — Nền tảng và Framework Phát triển AI Agent|Microsoft Agent Framework]] (MAF)**: Là khung phát triển mã nguồn mở hỗ trợ cả .NET và Python, giúp các nhóm phát triển đưa agent từ giai đoạn thử nghiệm (prototype) lên vận hành thực tế (production). MAF hỗ trợ các mô hình điều phối dạng đồ thị (graph-based) như tuần tự, đồng thời, bàn giao nhiệm vụ (handoff) và cộng tác nhóm, tích hợp sâu với Azure OpenAI, Microsoft Foundry và GitHub Copilot SDK.
+- **Agent Substrate**: Một dự án không chính thức từ Google, thiết kế để quản lý vòng đời của các sandbox chứa agent (hỗ trợ microVMs và gVisor). Hệ thống này cho phép tạm dừng/khôi phục agent trong chưa đầy một giây, giúp tối ưu hóa hạ tầng bằng cách dồn nhiều agent chạy trên cùng một tài nguyên phần cứng (multiplexing).
+- **Letta Code**: Hướng tới việc tạo ra các agent "giống con người" hơn là công cụ đơn thuần. Các agent này có bộ nhớ dài hạn, danh tính riêng, tự cải tiến thông qua việc viết lại bộ nhớ, kỹ năng và prompt của chính mình. Người dùng có thể tương tác qua CLI, ứng dụng desktop, web hoặc các nền tảng nhắn tin như Telegram, Slack, Discord.
+- **[[Radar — Nền tảng và Framework Phát triển AI Agent|Maka]] & [[Radar — Nền tảng và Framework Phát triển AI Agent|Magnitude]]**: [[Radar — Nền tảng và Framework Phát triển AI Agent|Maka]] (đang trong giai đoạn ấp ủ của Apache) là không gian làm việc AI Agent ưu tiên chạy cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]), ghi lại mọi hoạt động dưới dạng nhật ký bất biến (append-only log). [[Radar — Nền tảng và Framework Phát triển AI Agent|Magnitude]] là agent mã nguồn mở chạy offline hoàn toàn, tự động phân tích cấu hình phần cứng để đề xuất mô hình cục bộ tối ưu nhất mà không cần cài đặt Ollama hay máy chủ suy luận phức tạp.
+- **Superpowers**: Cung cấp một phương pháp luận phát triển phần mềm cho coding agent, bắt đầu từ việc làm rõ yêu cầu (spec), [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] thực thi chi tiết theo chuẩn TDD (Test-Driven Development) và vận hành thông qua các sub-agent.
 
-## Nguồn (15)
+## Nguồn (18)
 - [[2026-08-22_radar_langfuselangfuse|langfuse/langfuse]] · [link](https://github.com/langfuse/langfuse)
 - [[2026-08-22_radar_ahmadrosidnakama|ahmadrosid/nakama]] · [link](https://github.com/ahmadrosid/nakama)
 - [[2026-08-22_radar_anthropicsclaude-quickstarts|anthropics/claude-quickstarts]] · [link](https://github.com/anthropics/claude-quickstarts)
@@ -41,3 +46,6 @@ source_count: 15
 - [[2026-08-21_radar_magnitudedevmagnitude|magnitudedev/magnitude]] · [link](https://github.com/magnitudedev/magnitude)
 - [[2026-08-21_radar_apachemaka|apache/maka]] · [link](https://github.com/apache/maka)
 - [[2026-08-21_radar_clinecline|cline/cline]] · [link](https://github.com/cline/cline)
+- [[2026-08-21_radar_microsoftagent-framework|microsoft/agent-framework]] · [link](https://github.com/microsoft/agent-framework)
+- [[2026-08-20_radar_letta-ailetta-code|letta-ai/letta-code]] · [link](https://github.com/letta-ai/letta-code)
+- [[2026-08-20_radar_obrasuperpowers|obra/superpowers]] · [link](https://github.com/obra/superpowers)

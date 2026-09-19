@@ -43,7 +43,7 @@ Rust đang dần thay thế các ngôn ngữ truyền thống trong việc phát
 
 ## Liên quan
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based)]]
-- [[Radar — Hệ sinh thái Lập trình Rust và Công cụ Hệ thống]]
+- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]]
 - [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]]
 - [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust]]
 - [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao]]

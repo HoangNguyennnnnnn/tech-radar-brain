@@ -45,5 +45,5 @@ updated: '2026-09-09'
 - [[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ]]
 - [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]
-- [[Radar — Công nghệ & Công cụ hệ thống viết bằng Rust]]
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]
 - [[Radar — -Công cụ phát triển & Framework Rust-]]

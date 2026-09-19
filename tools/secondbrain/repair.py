@@ -39,6 +39,13 @@ _SUMMARY_PROMPT = (
     "đây: nói trang đó LÀ GÌ / nói gì. Không mở đầu bằng 'Trang này', không bịa ngoài nội dung.\n"
     'Chỉ trả JSON object {"<số trong [ ]>": "<summary>"}.\n\n'
 )
+_ALIAS_PROMPT = (
+    "Với MỖI trang wiki dưới đây, liệt kê TÊN GỌI KHÁC của CHÍNH khái niệm/thực thể đó (dùng để "
+    "tự nối link đa ngữ): bản dịch Việt↔Anh, tên đầy đủ↔viết tắt chuẩn, tên chính thức↔tên thường "
+    "gọi. KHÔNG đưa thuật ngữ liên quan, khái niệm rộng/hẹp hơn, tên sản phẩm/tác giả/tổ chức "
+    "khác, cụm chung chung. Không có tên khác THẬT → []. Tối đa 3 tên/trang.\n"
+    'Chỉ trả JSON object {"<số trong [ ]>": ["tên khác", ...]}.\n\n'
+)
 
 
 @dataclass
@@ -51,6 +58,7 @@ class RepairPlan:
     stubs: int = 0                    # stub radar được đồng bộ (summary/aliases/deep-link)
     hub: bool = False                 # danh mục khái niệm radar cần dựng lại
     missing_summary: int = 0          # concept/entity thiếu summary (đủ điều kiện gửi LLM)
+    missing_aliases: int = 0          # concept/entity CHƯA rà alias (key vắng; `[]` = đã rà)
     skipped_sensitive: int = 0        # thiếu summary nhưng nhạy cảm → không gửi cloud
     failed_batches: int = 0
 
@@ -128,24 +136,52 @@ def _keep_links(new: str, dropped: list[str], resolve, self_title: str) -> str:
     return f"{new.rstrip()}\n\n## Liên quan\n{bullets}\n"
 
 
-def _body_aliases(page, owner_of, blocked: set[str] = frozenset()) -> list[str]:
-    """Ứng viên alias MỚI từ các dòng `Aliases:` trong thân. Bỏ mảnh vỡ (ngoặc [ ] / ngoặc tròn
-    lệch — dòng bị cắt giữa link), trùng tiêu đề, đã là alias của chính trang, là tên/alias trang
-    KHÁC (`owner_of`), alias đã bị gỡ vì chung chung (`_meta/_data/blocklist.txt`, `blocked`)."""
+def _clean_alias(raw: str) -> str:
+    return raw.strip().strip("*`'\" ").rstrip(".").strip()
+
+
+def _alias_ok(a: str, page, owner_of, blocked) -> bool:
+    """Alias hợp lệ cho `page`: không mảnh vỡ (ngoặc [ ] / ngoặc tròn lệch — dòng bị cắt giữa
+    link), khác tiêu đề + alias sẵn có, không thuộc trang KHÁC (`owner_of`), không bị gỡ vì chung
+    chung (`_meta/_data/blocklist.txt`); tên ≤3 ký tự (viết tắt) phải CÓ trong trang."""
     from .wikilink import _norm
 
-    have = {str(a).casefold() for a in _as_list(page.meta.get("aliases"))}
+    have = {str(x).casefold() for x in _as_list(page.meta.get("aliases"))}
+    if (len(a) < 2 or "[" in a or "]" in a or a.count("(") != a.count(")")
+            or a.casefold() in have or a.casefold() == page.title.casefold()
+            or _norm(a).strip() in blocked or owner_of(a) not in (None, page.title)):
+        return False
+    grounded = re.search(rf"(?<!\w){re.escape(a)}(?!\w)", f"{page.title}\n{page.body}")
+    return len(a) > 3 or bool(grounded)
+
+
+def _body_aliases(page, owner_of, blocked: set[str] = frozenset()) -> list[str]:
+    """Ứng viên alias MỚI từ các dòng `Aliases:` trong thân (lọc bằng `_alias_ok`)."""
     out: dict[str, str] = {}
     for line in _ALIAS_LINE.findall(page.body):
         for raw in line.split(","):
-            a = raw.strip().strip("*`'\" ").rstrip(".").strip()
-            if (len(a) < 2 or "[" in a or "]" in a or a.count("(") != a.count(")")
-                    or a.casefold() in have or a.casefold() == page.title.casefold()
-                    or _norm(a).strip() in blocked
-                    or owner_of(a) not in (None, page.title)):
-                continue
-            out.setdefault(a.casefold(), a)
+            if _alias_ok(a := _clean_alias(raw), page, owner_of, blocked):
+                out.setdefault(a.casefold(), a)
     return list(out.values())[:6]
+
+
+def _suggest_aliases(pages: list) -> dict:
+    """1 call LLM cho cả lô → {path: [tên khác]} (khoá SỐ như `_summarize`). Trang LLM không
+    trả về thì vắng mặt → lần sau hỏi lại (khác `[]` = đã rà, không có)."""
+    from . import llm
+
+    blocks = "\n\n".join(
+        f"## [{i}] {p.title}\n{str(p.meta.get('summary') or '').strip()}\n{p.body.strip()[:400]}"
+        for i, p in enumerate(pages, 1))
+    data = llm.parse_json(llm.complete(_ALIAS_PROMPT + blocks, task="cheap", temperature=0.0),
+                          dict) or {}
+    by_key = {str(i): p for i, p in enumerate(pages, 1)}
+    out: dict[Path, list[str]] = {}
+    for key, names in data.items():
+        page = by_key.get(str(key).strip("[] "))
+        if page is not None and isinstance(names, list):
+            out[page.path] = [_clean_alias(str(n)) for n in names if str(n).strip()][:3]
+    return out
 
 
 def _filter_aliases(cands: dict, min_sim: float = _ALIAS_MIN_SIM) -> dict[Path, list[str]]:
@@ -207,7 +243,7 @@ def _sync_stubs(vault: str | Path, pages: list, owner_of, rp: RepairPlan) -> Non
             safe = [a for a in map(str, _as_list(src.meta.get("aliases")))
                     if _safe_stub_alias(a) and a.casefold() != p.title.casefold()
                     and owner_of(a) in (None, p.title)]
-            if safe:
+            if safe or p.meta.get("aliases") is None:      # [] = đã rà, không có alias an toàn
                 rp.aliases[p.path] = safe
         rp.stubs += (len(rp.summary), len(rp.aliases), len(rp.body)) != before
 
@@ -230,9 +266,10 @@ def _summarize(pages: list) -> dict[Path, str]:
     return out
 
 
-def plan(vault: str | Path, *, summaries: bool = False, batch: int = 20,
+def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, batch: int = 20,
          limit: int = 0) -> RepairPlan:
-    """Lập kế hoạch sửa (KHÔNG ghi). `summaries=True` gọi LLM sinh summary (≤ `limit` trang)."""
+    """Lập kế hoạch sửa (KHÔNG ghi). `summaries=True` gọi LLM sinh summary, `aliases=True` gọi LLM
+    đề xuất tên khác cho concept/entity CHƯA có key `aliases` (≤ `limit` trang mỗi loại)."""
     from . import concepts, vault_io, wiki, wikilink
 
     wd = wiki.wiki_dir(vault)
@@ -285,7 +322,36 @@ def plan(vault: str | Path, *, summaries: bool = False, batch: int = 20,
                 rp.summary.update(_summarize(need[i:i + batch]))
             except Exception:  # noqa: BLE001 — 1 lô lỗi (quota…) không bỏ cả kế hoạch
                 rp.failed_batches += 1
+    todo = [p for p in pages if p.meta.get("type") in _NEEDS_SUMMARY and wiki._is_active(p)
+            and p.meta.get("aliases") is None and p.path not in rp.aliases
+            and not wiki.is_sensitive_note(p)]
+    rp.missing_aliases = len(todo)
+    if aliases:
+        _plan_llm_aliases(todo[:limit] if limit else todo, owner_of, blocked, batch, rp)
     return rp
+
+
+def _plan_llm_aliases(todo: list, owner_of, blocked, batch: int, rp: RepairPlan) -> None:
+    """LLM đề xuất → lọc `_alias_ok` + `_filter_aliases` (duy nhất, cosine ≥ 0.60 với tiêu đề).
+    Trang LLM đã rà mà không còn tên nào qua lọc → `[]` (đã rà — lint thôi báo)."""
+    suggested: dict[Path, list[str]] = {}
+    for i in range(0, len(todo), batch):
+        try:
+            suggested.update(_suggest_aliases(todo[i:i + batch]))
+        except Exception:  # noqa: BLE001 — 1 lô lỗi (quota…) → trang đó hỏi lại lần sau
+            rp.failed_batches += 1
+    by_path = {p.path: p for p in todo}
+    cands = {}
+    for path, names in suggested.items():
+        page = by_path[path]
+        cands[path] = (page.title,
+                       [a for a in dict.fromkeys(names) if _alias_ok(a, page, owner_of, blocked)])
+    try:
+        kept = _filter_aliases({k: v for k, v in cands.items() if v[1]})
+    except Exception:  # noqa: BLE001 — thiếu model embed → không ghi gì (hỏi lại lần sau)
+        return
+    for path in suggested:
+        rp.aliases[path] = kept.get(path, [])
 
 
 def apply(vault: str | Path, rp: RepairPlan) -> int:

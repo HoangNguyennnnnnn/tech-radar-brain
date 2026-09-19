@@ -157,8 +157,10 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
         if not p.meta.get("type") or not p.meta.get("updated"):
             rep.missing_frontmatter.append(p.title)
         # Entity/concept nên có aliases (đa ngữ T0) + summary (profile T1 + index) — _SCHEMA §2.4.
-        if str(p.meta.get("type")) in ("entity", "concept") and (
-            not p.meta.get("aliases") or not str(p.meta.get("summary", "")).strip()
+        # `aliases: []` = ĐÃ RÀ, không có tên khác thật (repair --aliases ghi) → không báo mãi.
+        # Trang archived đã loại khỏi truy hồi → thiếu meta không còn ý nghĩa.
+        if str(p.meta.get("type")) in ("entity", "concept") and _is_active(p) and (
+            p.meta.get("aliases") is None or not str(p.meta.get("summary", "")).strip()
         ):
             rep.missing_meta.append(p.title)
         # Epistemic (per-page confidence): trang concept/entity provenance YẾU (0 nguồn + không

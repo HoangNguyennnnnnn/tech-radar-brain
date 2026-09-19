@@ -413,10 +413,11 @@ def test_index_summary_is_prose_not_title_echo(tmp_path: Path):
 
 def test_lint_orphans_skip_archived_pages(tmp_path: Path):
     # Archive = CỐ Ý rời đồ thị (temporal hygiene) → báo orphan là nhiễu.
-    _page(tmp_path, "Cũ", "tin một lần.")
+    _page(tmp_path, "Cũ", "tin một lần.", type="concept")         # thiếu aliases/summary
     _page(tmp_path, "Mới", "không ai trỏ tới.")
     wiki.archive_page(tmp_path, "Cũ")
-    assert wiki.lint(tmp_path).orphans == ["Mới"]
+    rep = wiki.lint(tmp_path)
+    assert rep.orphans == ["Mới"] and "Cũ" not in rep.missing_meta   # archived: bỏ cả thiếu meta
 
 
 def test_lint_detects_orphan_and_broken(tmp_path: Path):
@@ -434,9 +435,11 @@ def test_lint_flags_entity_missing_aliases_or_summary(tmp_path: Path):
     # Entity/concept thiếu aliases/summary → lint cảnh báo (nền auto-link đa ngữ + index).
     _page(tmp_path, "Neo4j thiếu meta", "Graph DB.", type="entity")   # thiếu aliases+summary
     _page(tmp_path, "Đầy đủ", "Có đủ.", type="concept", aliases="[A, B]", summary="Tóm tắt.")
+    # aliases: [] = đã rà, KHÔNG có tên khác thật (NVIDIA…) → không báo mãi
+    _page(tmp_path, "NVIDIA", "Hãng GPU.", type="entity", aliases="[]", summary="Hãng GPU.")
     rep = wiki.lint(tmp_path)
     assert "Neo4j thiếu meta" in rep.missing_meta
-    assert "Đầy đủ" not in rep.missing_meta
+    assert "Đầy đủ" not in rep.missing_meta and "NVIDIA" not in rep.missing_meta
 
 
 def test_lint_flags_review_overdue(tmp_path: Path):

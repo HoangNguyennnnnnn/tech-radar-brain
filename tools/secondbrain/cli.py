@@ -881,7 +881,11 @@ def wiki_repair(
     summaries: bool = typer.Option(
         False, "--summaries", help="Sinh `summary` thiếu cho concept/entity bằng LLM (task=cheap)"
     ),
-    limit: int = typer.Option(0, "--limit", help="Tối đa số trang sinh summary (0 = tất cả)"),
+    aliases: bool = typer.Option(
+        False, "--aliases",
+        help="LLM đề xuất tên khác (bản dịch/viết tắt) cho concept/entity chưa rà alias; lọc chặt, "
+             "không có → [] (đã rà)"),
+    limit: int = typer.Option(0, "--limit", help="Tối đa số trang gửi LLM mỗi loại (0 = tất cả)"),
     apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định DRY-RUN)"),
 ) -> None:
     """Chuẩn hoá _Wiki theo _SCHEMA (0 LLM, idempotent — job đêm chạy --apply): file lạ,
@@ -892,14 +896,16 @@ def wiki_repair(
     from . import repair
 
     vault = get_settings().vault_path
-    msg = "Đang lập kế hoạch sửa" + (" (LLM sinh summary)..." if summaries else "...")
+    llm_steps = [s for s, on in (("summary", summaries), ("aliases", aliases)) if on]
+    msg = "Đang lập kế hoạch sửa" + (f" (LLM: {', '.join(llm_steps)})..." if llm_steps else "...")
     with console.status(msg):
-        rp = repair.plan(vault, summaries=summaries, limit=limit)
+        rp = repair.plan(vault, summaries=summaries, aliases=aliases, limit=limit)
     console.print(
         f"File lạ ở _Wiki/: {len(rp.stray)} · thiếu source_count: {len(rp.source_count)} · "
         f"aliases gộp thêm: {len(rp.aliases)} · thân cần dọn: {len(rp.body)} · "
         f"stub radar đồng bộ: {rp.stubs} · danh mục khái niệm: {'dựng lại' if rp.hub else 'ổn'} · "
-        f"thiếu summary: {rp.missing_summary} (bỏ {rp.skipped_sensitive} trang nhạy cảm)"
+        f"thiếu summary: {rp.missing_summary} (bỏ {rp.skipped_sensitive} trang nhạy cảm) · "
+        f"chưa rà alias: {rp.missing_aliases}"
     )
     for path, a in list(rp.aliases.items())[:5]:
         console.print(f"  [cyan]{escape(path.stem)}[/] ← aliases {escape(', '.join(a))}")

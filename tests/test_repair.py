@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+import re
 from pathlib import Path
 
 import frontmatter
@@ -193,3 +195,34 @@ def test_links_only_in_dropped_legacy_lines_move_to_related(tmp_path: Path):
     assert vault_io.load_note(p).body == ("# U\n\nCông cụ, xem [[Advanced RAG]].\n\n"
                                           "## Liên quan\n- [[Egonex]]\n- [[Advanced RAG]]")
     assert "Egonex" not in wiki.lint(tmp_path).orphans
+
+
+def test_llm_aliases_are_filtered_and_empty_means_reviewed(tmp_path: Path, monkeypatch):
+    # `repair --aliases`: LLM đề xuất → lọc chặt; không còn tên nào → [] (đã rà, lint thôi báo);
+    # trang LLM không trả lời → KHÔNG ghi (lần sau hỏi lại).
+    fm = "type: concept\nsummary: có."
+    _page(tmp_path, "Retrieval-Augmented Generation", fm, body="RAG kết hợp truy hồi và sinh.\n")
+    _page(tmp_path, "NVIDIA", fm.replace("concept", "entity"), body="Hãng GPU.\n")
+    _page(tmp_path, "Đồ thị", fm, body="Đồ thị tri thức.\n")
+    _page(tmp_path, "Knowledge Graph", fm + "\naliases: [KG]")
+    _page(tmp_path, "Chưa trả lời", fm)
+    import secondbrain.embeddings as emb
+    import secondbrain.llm as llm
+
+    monkeypatch.setattr(emb, "similarity_vectors", lambda ts: [[1.0, 0.0] for _ in ts])
+    answers = {"Retrieval-Augmented Generation": ["RAG", "LLM", "Tạo sinh tăng cường truy hồi"],
+               "NVIDIA": [], "Đồ thị": ["Knowledge Graph"]}      # 'Chưa trả lời': LLM bỏ sót
+
+    def fake(prompt, **_k):
+        blocks = re.findall(r"^## \[(\d+)\] (.+)$", prompt, re.M)
+        return json.dumps({i: answers[t] for i, t in blocks if t in answers}, ensure_ascii=False)
+
+    monkeypatch.setattr(llm, "complete", fake)
+    rp = repair.plan(tmp_path, aliases=True)
+    got = {p.stem: a for p, a in rp.aliases.items()}
+    # 'LLM' ngắn mà không có trong trang · 'Knowledge Graph' là tên trang khác
+    assert got == {"Retrieval-Augmented Generation": ["RAG", "Tạo sinh tăng cường truy hồi"],
+                   "NVIDIA": [], "Đồ thị": []}
+    repair.apply(tmp_path, rp)
+    assert wiki.lint(tmp_path).missing_meta == ["Chưa trả lời"]
+    assert repair.plan(tmp_path).missing_aliases == 1

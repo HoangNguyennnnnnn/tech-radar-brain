@@ -16,7 +16,7 @@ updated: '2026-08-07'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Công cụ tích hợp và Giao tiếp cho AI Agent (MCP & Integration Tools)|n8n-mcp]]:** Máy chủ giao thức Model Context Protocol (MCP) cung cấp cho các trợ lý AI (Claude Desktop, Claude Code, Windsurf, Cursor) khả năng truy cập sâu vào tài liệu, thuộc tính và hoạt động của 2.412 node tự động hóa của n8n (bao gồm cả các node AI và thư viện template).
+- **[[Radar — Công cụ tích hợp và Giao tiếp cho AI Agent (MCP & Integration Tools)|n8n-mcp]]:** Máy chủ giao thức Model Context Protocol (MCP) cung cấp cho các trợ lý AI ([[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|Claude Desktop]], Claude Code, Windsurf, Cursor) khả năng truy cập sâu vào tài liệu, thuộc tính và hoạt động của 2.412 node tự động hóa của n8n (bao gồm cả các node AI và thư viện template).
 - **Weft:** Một ngôn ngữ lập trình đang trong giai đoạn thử nghiệm (POC) dành riêng cho việc điều phối AI (AI orchestrations). Weft tích hợp sẵn các nguyên mẫu để gọi LLM, khởi tạo cơ sở dữ liệu, chờ phản hồi từ con người và điều phối agent. Dự kiến phiên bản MVP sẽ ra mắt vào tháng 8 năm 2026.
 - **LiteLLM:** Cổng kết nối AI Gateway mã nguồn mở, tự lưu trữ (self-hosted), cho phép gọi hơn 100 nhà cung cấp LLM (OpenAI, Anthropic, Gemini, Bedrock, Azure...) thông qua một giao diện OpenAI duy nhất. LiteLLM hỗ trợ theo dõi chi phí, cân bằng tải, thiết lập rào cản bảo vệ và đã được áp dụng bởi các doanh nghiệp lớn như Netflix.
 - **Plano:** Lớp dữ liệu và proxy AI-native giúp tách biệt các tác vụ hạ tầng phức tạp khỏi logic cốt lõi của agent. Plano đảm nhận việc định tuyến giữa các agent với độ trễ thấp, lọc kiểm duyệt an toàn, và thu thập tín hiệu truy vết để cải tiến liên tục.

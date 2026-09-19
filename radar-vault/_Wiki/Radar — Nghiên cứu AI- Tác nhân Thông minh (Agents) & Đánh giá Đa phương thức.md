@@ -3,7 +3,7 @@ aliases:
 - Tác nhân Thông minh (Agents)
 - Đánh giá Đa phương thức
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

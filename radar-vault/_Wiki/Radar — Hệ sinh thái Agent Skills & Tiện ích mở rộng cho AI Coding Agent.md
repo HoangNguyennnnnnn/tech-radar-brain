@@ -17,7 +17,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-01'
+updated: '2026-09-13'
 ---
 
 # Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent
@@ -54,6 +54,7 @@ updated: '2026-09-01'
 - [[2026-08-29_radar_ChromeDevToolschrome-devtools-|ChromeDevTools/chrome-devtools-mcp]] · [link](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

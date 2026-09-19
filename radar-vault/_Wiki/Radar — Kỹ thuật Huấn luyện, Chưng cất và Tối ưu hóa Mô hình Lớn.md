@@ -4,7 +4,7 @@ aliases:
 - Chưng cất
 - Tối ưu hóa Mô hình Lớn
 source_count: 21
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

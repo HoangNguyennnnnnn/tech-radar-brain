@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-09-07
+updated: '2026-09-14'
 ---
 
 # Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source — Chi tiết
@@ -54,3 +54,6 @@ updated: 2026-09-07
 - [[2026-09-04_radar_vercel-labsagent-browser|vercel-labs/agent-browser]] · [link](https://github.com/vercel-labs/agent-browser)
 - [[2026-09-04_radar_zyrononTypeWords|zyronon/TypeWords]] · [link](https://github.com/zyronon/TypeWords)
 - [[2026-09-04_radar_lightningpixelmodly|lightningpixel/modly]] · [link](https://github.com/lightningpixel/modly)
+
+## Liên quan
+- [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media]]

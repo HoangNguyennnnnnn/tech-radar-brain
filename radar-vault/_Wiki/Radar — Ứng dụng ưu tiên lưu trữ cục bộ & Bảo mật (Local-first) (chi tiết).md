@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-08-05
+updated: '2026-09-19'
 ---
 
 # Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first) — Chi tiết
@@ -29,3 +29,7 @@ updated: 2026-08-05
 - [[2026-08-05_radar_karakeep-appkarakeep|karakeep-app/karakeep]] · [link](https://github.com/karakeep-app/karakeep)
 - [[2026-08-04_radar_wealthfoliowealthfolio|wealthfolio/wealthfolio]] · [link](https://github.com/wealthfolio/wealthfolio)
 - [[2026-08-04_radar_jamiepinevoicebox|jamiepine/voicebox]] · [link](https://github.com/jamiepine/voicebox)
+
+## Liên quan
+- [[Radar — Ứng dụng Local-first, Tự lưu trữ & Bảo mật cá nhân]]
+- [[Radar — Quản lý Dữ liệu, Ghi chú & Đồng bộ hóa Local-First]]

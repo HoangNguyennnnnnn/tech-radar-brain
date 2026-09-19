@@ -5,7 +5,7 @@ aliases:
 - Rivian R2
 - Tax Credit
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

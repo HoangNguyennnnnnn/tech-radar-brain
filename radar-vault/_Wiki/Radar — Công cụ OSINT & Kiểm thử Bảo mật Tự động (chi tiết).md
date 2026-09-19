@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: '2026-08-31'
+updated: '2026-09-14'
 ---
 
 # Công cụ OSINT & Kiểm thử Bảo mật Tự động — Chi tiết
@@ -28,6 +28,7 @@ An ninh mạng và thu thập thông tin đang bước vào kỷ nguyên tự đ
 - [[2026-08-14_radar_megadoseholehe|megadose/holehe]] · [link](https://github.com/megadose/holehe)
 
 ## Liên quan
+- [[Radar — An ninh mạng, OSINT & Quản trị Hệ thống (Cybersecurity, OSINT & System Admin)]]
 - [[Radar — Tài nguyên học tập, Bảo mật & Công cụ hệ thống]]
 - [[Radar — Bảo mật và Kiểm thử tự động bằng AI]]
 - [[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động]]

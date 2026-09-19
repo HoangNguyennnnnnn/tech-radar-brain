@@ -26,7 +26,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 ### **Lưu trữ, Quản lý Ngữ cảnh và Truy xuất**
 *   **[[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &|Hindsight]]**: Hệ thống bộ nhớ Agent giải quyết triệt để điểm nghẽn của RAG truyền thống và [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]]. 
     *   Tập trung vào việc giúp Agent tự học hỏi theo thời gian thay vì chỉ ghi nhớ lịch sử trò chuyện đơn thuần.
-    *   Đạt điểm số tối ưu trên benchmark LongMemEval và đã được kiểm chứng độc lập bởi Đại học Virginia Tech và The Washington Post.
+    *   Đạt điểm số tối ưu trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] [[Radar — Bộ nhớ bền vững cho AI|LongMemEval]] và đã được kiểm chứng độc lập bởi Đại học Virginia Tech và The Washington Post.
 *   **Semantica**: Hạ tầng đồ thị gốc (graph-native) và đồ thị ngữ nghĩa (Context Graph) đóng vai trò như một lớp xác định tính minh bạch bên dưới LLM.
     *   Cung cấp khả năng quản lý ngữ cảnh và suy luận nhân quả cho AI Agent mà không cần LLM tham gia vào quá trình dựng đồ thị.
     *   Giúp mọi quyết định của Agent đều có thể được giải thích, kiểm toán và đảm bảo tuân thủ quy định — yếu tố sống còn trong các lĩnh vực pháp lý hoặc tài chính.
@@ -34,7 +34,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 
 ### **Chuẩn hóa Kỹ năng và Giao diện Agent**
 *   **Agent Skills (Google & Android)**: Các kho lưu trữ kỹ năng (như `android/skills` và `google/skills`) được tối ưu hóa dưới dạng tài liệu đặc tả kỹ thuật chuẩn Markdown (`SKILL.md`). Chúng giúp LLM hiểu sâu và thực thi chính xác các quy trình kỹ thuật, phát triển Android hoặc dịch vụ Google Cloud theo đúng thực tế khuyến nghị.
-*   **CopilotKit**: Bộ SDK hoàn chỉnh để xây dựng ứng dụng tích hợp Agent (agentic full-stack) và Generative UI trên nhiều nền tảng ([[Radar — Framework & Công cụ phát triển phần mềm|React]], [[Radar — Framework & Công cụ phát triển phần mềm|Angular]], Mobile, Slack). Đây là đơn vị khởi xướng giao thức [[Radar — Giao thức & Hạ tầng cho AI Agent|AG-UI]] được các ông lớn công nghệ như AWS, Microsoft và Google đồng thuận áp dụng.
+*   **CopilotKit**: Bộ SDK hoàn chỉnh để xây dựng ứng dụng tích hợp Agent (agentic full-stack) và [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống|Generative UI]] trên nhiều nền tảng ([[Radar — Framework & Công cụ phát triển phần mềm|React]], [[Radar — Framework & Công cụ phát triển phần mềm|Angular]], Mobile, Slack). Đây là đơn vị khởi xướng giao thức [[Radar — Giao thức & Hạ tầng cho AI Agent|AG-UI]] được các ông lớn công nghệ như AWS, Microsoft và Google đồng thuận áp dụng.
 
 ### **Vận hành và Triển khai Agent**
 *   **[[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &|Rivet Actors]]**: Đơn vị cơ bản để quản lý các tiến trình Agent có trạng thái (stateful workloads). Mỗi actor là một tiến trình chạy nền gọn nhẹ, tự động lưu trữ trạng thái vào bộ nhớ, hỗ trợ hàng đợi và lập lịch, giúp tối ưu hóa cho các phiên làm việc của Agent.

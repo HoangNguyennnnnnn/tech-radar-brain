@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-07'
+updated: '2026-09-15'
 ---
 
 # Khung phát triển ứng dụng AI và Tự động hóa quy trình — Chi tiết
@@ -31,4 +31,5 @@ Các công cụ phát triển ứng dụng AI đang chuyển dịch mạnh mẽ 
 - [[2026-07-27_radar_genkit-aigenkit|genkit-ai/genkit]] · [link](https://github.com/genkit-ai/genkit)
 
 ## Liên quan
+- [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)]]
 - [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]

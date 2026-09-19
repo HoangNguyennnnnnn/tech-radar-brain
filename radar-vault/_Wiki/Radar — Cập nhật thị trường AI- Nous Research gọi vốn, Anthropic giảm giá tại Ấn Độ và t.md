@@ -4,7 +4,7 @@ aliases:
 - Nous Research gọi vốn
 - Anthropic giảm giá tại Ấn Độ
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
@@ -22,7 +22,7 @@ updated: '2026-07-14'
 
 - Startup Nous Research đang đàm phán vòng gọi vốn mới trị giá ít nhất 75 triệu USD, nâng định giá công ty lên 1,5 tỷ USD.
 - Anthropic bắt đầu áp dụng chính sách giá nội địa hóa bằng đồng Rupee tại Ấn Độ, thị trường lớn thứ hai của hãng ngoài Mỹ.
-- Ứng dụng dẫn đường Waze tích hợp các tính năng AI mới được hỗ trợ bởi Google Gemini, cho phép báo cáo tình trạng đường sá bằng giọng nói tự nhiên.
+- Ứng dụng dẫn đường Waze tích hợp các tính năng AI mới được hỗ trợ bởi Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], cho phép báo cáo tình trạng đường sá bằng giọng nói tự nhiên.
 
 ## Chi tiết
 

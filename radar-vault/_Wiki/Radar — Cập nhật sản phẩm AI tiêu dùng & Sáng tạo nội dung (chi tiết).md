@@ -1,6 +1,6 @@
 ---
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
@@ -16,7 +16,7 @@ updated: 2026-07-17
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường|Google]] Vids & Gemini Notebook**: Google nâng cấp Google Vids vượt ra ngoài công cụ thuyết trình văn phòng, tích hợp mô hình đa phương thức Gemini Omni để tạo video từ văn bản/hình ảnh và hỗ trợ avatar kỹ thuật số cá nhân hóa (được đóng dấu watermark ẩn). Đồng thời, NotebookLM chính thức được đổi tên thành Gemini Notebook, hỗ trợ chạy mã trực tiếp trong ghi chú để phân tích dữ liệu phức tạp (áp dụng trước cho người dùng trả phí gói Google AI Ultra và Workspace).
+- **[[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường|Google]] Vids & [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook**: Google nâng cấp Google Vids vượt ra ngoài công cụ thuyết trình văn phòng, tích hợp mô hình đa phương thức Gemini Omni để tạo video từ văn bản/hình ảnh và hỗ trợ avatar kỹ thuật số cá nhân hóa (được đóng dấu watermark ẩn). Đồng thời, NotebookLM chính thức được đổi tên thành Gemini Notebook, hỗ trợ chạy mã trực tiếp trong ghi chú để phân tích dữ liệu phức tạp (áp dụng trước cho người dùng trả phí gói Google AI Ultra và Workspace).
 - **Google AI Mode liên kết ứng dụng**: Người dùng tại Mỹ hiện có thể kết nối tài khoản Instacart, Canva hoặc YouTube Music trực tiếp trong AI Mode để thực hiện các tác vụ như tự động thêm nguyên liệu nấu ăn vào giỏ hàng hoặc tạo danh sách phát nhạc.
 - **Roblox Build**: Tính năng mới cho phép người dùng thiết kế trò chơi trực tiếp trên điện thoại bằng AI thông qua các câu lệnh đơn giản (ví dụ: tạo game phiêu lưu trong rừng). Tuy nhiên, tính năng này vấp phải lo ngại từ giới phát triển (52% chuyên gia trong khảo sát GDC đánh giá tiêu cực về AI tạo sinh) vì lo ngại tràn ngập game kém chất lượng.
 - **X chống đánh cắp nội dung**: Nền tảng X sử dụng phiên bản Grok AI mới để quét và phát hiện các bài đăng hoặc video sao chép trái phép. Nếu phát hiện sao chép (kể cả khi đã thêm watermark hoặc chỉnh sửa để qua mặt hệ thống), doanh thu từ lượt hiển thị quảng cáo sẽ được chuyển trực tiếp về cho người đăng gốc. X đã phát hiện 1,5 triệu bài đăng bị đánh cắp trong chu kỳ gần nhất.

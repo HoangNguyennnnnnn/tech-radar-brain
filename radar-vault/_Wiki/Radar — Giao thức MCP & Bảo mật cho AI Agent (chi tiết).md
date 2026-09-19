@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-04'
+updated: '2026-09-13'
 ---
 
 # Giao thức MCP & Bảo mật cho AI Agent — Chi tiết
@@ -36,6 +36,7 @@ updated: '2026-09-04'
 - [[2026-07-23_radar_AstrBotDevsAstrBot|AstrBotDevs/AstrBot]] · [link](https://github.com/AstrBotDevs/AstrBot)
 
 ## Liên quan
+- [[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent]]
 - [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]]
 - [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]]
 - [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent]]

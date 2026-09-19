@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-08-09'
+updated: '2026-09-18'
 ---
 
 # Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust — Chi tiết
@@ -16,7 +16,7 @@ updated: '2026-08-09'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust|uutils coreutils]]**: Dự án viết lại các công cụ GNU coreutils bằng ngôn ngữ Rust nhằm mang lại khả năng chạy đa nền tảng (Linux, macOS, Windows, WASI), cải thiện hiệu năng và hỗ trợ quốc tế hóa tốt hơn. Dự án đặt mục tiêu tương thích hoàn toàn với đầu ra của GNU và đã được chọn làm mặc định trên Ubuntu kể từ bản 25.10.
+- **[[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust|uutils coreutils]]**: Dự án viết lại các công cụ GNU [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|coreutils]] bằng ngôn ngữ Rust nhằm mang lại khả năng chạy đa nền tảng (Linux, macOS, Windows, WASI), cải thiện hiệu năng và hỗ trợ quốc tế hóa tốt hơn. Dự án đặt mục tiêu tương thích hoàn toàn với đầu ra của GNU và đã được chọn làm mặc định trên Ubuntu kể từ bản 25.10.
 - **Cloud Hypervisor**: Trình giám sát máy ảo (VMM) mã nguồn mở viết bằng Rust, dựa trên các crate của dự án Rust-VMM. Nó tập trung vào các tác vụ đám mây hiện đại, hỗ trợ hotplug CPU/bộ nhớ, giảm thiểu tối đa việc giả lập các thiết bị di sản (legacy) để đạt độ trễ thấp và hiệu năng cao trên KVM và MSHV.
 - **celld (Deno)**: Một daemon phân tán, tự lưu trữ cho phép chạy Cloudflare Workers và Durable Objects trên hạ tầng riêng. Mỗi đối tượng (object) là một cơ sở dữ liệu SQLite riêng biệt và được sao lưu lên bộ lưu trữ tương thích S3. Các node điều phối trực tiếp qua S3 mà không cần mặt phẳng điều khiển (control plane) hay cơ chế đồng thuận phức tạp.
 - **Nub**: Bộ công cụ viết bằng Rust đóng vai trò cải tiến trải nghiệm nhà phát triển (DX) cho Node.js mà không thay thế runtime gốc. Nub hỗ trợ chạy trực tiếp TypeScript/JSX, tăng tốc chạy script nhanh hơn 24 lần, cài đặt package nhanh hơn 18 lần so với pnpm, tích hợp sẵn trình quản lý phiên bản Node và cơ chế watch mode gốc.
@@ -41,4 +41,5 @@ updated: '2026-08-09'
 - [[2026-08-06_radar_pola-rspolars|pola-rs/polars]] · [link](https://github.com/pola-rs/polars)
 
 ## Liên quan
+- [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust]]
 - [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &]]

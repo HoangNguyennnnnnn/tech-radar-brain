@@ -23,7 +23,7 @@ updated: '2026-09-04'
 ## Điểm chính
 
 - XianyuAutoAgent mang đến giải pháp trực chat tự động 24/7 cho nền tảng Xianyu với khả năng mặc cả thông minh và phân tuyến chuyên gia.
-- Sequoia-X là hệ thống quét và lọc cổ phiếu tự động cho thị trường chứng khoán chữ A (A-Share) dựa trên các mô hình kỹ thuật kinh điển.
+- Sequoia-X là hệ thống quét và lọc cổ phiếu tự động cho thị trường chứng khoán chữ A ([[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|A-Share]]) dựa trên các mô hình kỹ thuật kinh điển.
 - Robin tận dụng sức mạnh của LLM để tối ưu hóa truy vấn, lọc kết quả và tóm tắt điều tra OSINT trên mạng ẩn (Dark Web).
 
 ## Chi tiết

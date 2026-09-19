@@ -34,6 +34,8 @@ updated: 2026-09-19
 - NVIDIA ra mắt OpenShell, một runtime an toàn và riêng tư sử dụng các hộp cát (sandboxed environments) để cô lập hoạt động của agent tự trị.
 - NVIDIA giới thiệu SkillSpector, công cụ quét tĩnh giúp phát hiện [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]], rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
 - SkillSpector là một phần của đường ống kiểm duyệt "NVIDIA Verified Skills" nhằm đánh giá và ký xác nhận an toàn cho các kỹ năng trước khi đưa lên catalog.
+- NVIDIA giới thiệu SkillSpector, công cụ quét tĩnh giúp phát hiện [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]], rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
+- SkillSpector là một phần của đường ống kiểm duyệt "NVIDIA Verified Skills" nhằm đánh giá và ký xác nhận an toàn cho các kỹ năng trước khi đưa lên catalog.
 
 ## Chi tiết
 

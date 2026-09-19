@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-10
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-12'
 ---
 
 # Công cụ AI cho Media & Nội dung — Chi tiết
@@ -30,3 +34,6 @@ Mảng nội dung số chứng kiến sự trỗi dậy của các công cụ AI
 - [[2026-09-09_radar_MoonTechLabLunaTV|MoonTechLab/LunaTV]] · [link](https://github.com/MoonTechLab/LunaTV)
 - [[2026-09-08_radar_hydralauncherhydra|hydralauncher/hydra]] · [link](https://github.com/hydralauncher/hydra)
 - [[2026-09-08_radar_maziyarpanahiopenmed|maziyarpanahi/openmed]] · [link](https://github.com/maziyarpanahi/openmed)
+
+## Liên quan
+- [[Radar — Công cụ Sáng tạo, Thiết kế & Tiện ích Media hỗ trợ bởi AI]]

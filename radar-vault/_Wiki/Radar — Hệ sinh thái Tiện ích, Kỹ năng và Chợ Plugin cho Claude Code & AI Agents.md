@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-25'
+updated: '2026-09-19'
 ---
 
 # Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents
@@ -42,6 +42,8 @@ updated: '2026-08-25'
 - [[2026-08-23_radar_multica-aiandrej-karpathy-skil|multica-ai/andrej-karpathy-skills]] · [link](https://github.com/multica-ai/andrej-karpathy-skills)
 
 ## Liên quan
+- [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin]]
+- [[Radar — Plugin và Kỹ năng (Skills) tối ưu hóa cho Coding Agent]]
 - [[Radar — Hệ sinh thái Kỹ năng và Công cụ bổ trợ cho Claude Code (chi tiết)]]
 - [[Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent (chi tiết)]]

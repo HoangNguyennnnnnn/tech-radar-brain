@@ -3,7 +3,7 @@ aliases:
 - Thị trường Startup
 - Xu hướng Định giá AI
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

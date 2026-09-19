@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-31'
+updated: '2026-09-18'
 ---
 
 # Công cụ bổ trợ và Kiểm soát cho AI Coding Agent
@@ -24,7 +24,7 @@ updated: '2026-08-31'
 
 ## Điểm chính
 
-- **[[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code|LeanCTX]]** giúp giảm 60–90% lượng token tiêu thụ cho AI coding agent bằng cách tối ưu hóa và nén ngữ cảnh cục bộ.
+- **[[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code|LeanCTX]]** giúp giảm 60–90% lượng token tiêu thụ cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent bằng cách tối ưu hóa và nén ngữ cảnh cục bộ.
 - **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Destructive Command Guard]] (dcg)** ngăn chặn các lệnh shell và git nguy hiểm từ các AI agent như Claude Code, Codex trước khi thực thi.
 - **[[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)|Agent Skills]]** cung cấp 8 lệnh slash chuẩn hóa quy trình phát triển phần mềm (từ lập spec đến ship) cho [[AI Agent]].
 - **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|LoopX]]** đóng vai trò là nhân trạng thái cục bộ giúp quản lý, duy trì mục tiêu và hạn mức (quota) cho các nhóm agent chạy dài hạn.
@@ -45,6 +45,7 @@ updated: '2026-08-31'
 - [[2026-08-05_radar_Dicklesworthstonedestructive_c|Dicklesworthstone/destructive_command_guard]] · [link](https://github.com/Dicklesworthstone/destructive_command_guard)
 
 ## Liên quan
+- [[Radar — Công cụ phân tích và Thuật ngữ AI Coding]]
 - [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]]
 - [[Radar — Công cụ & Kỹ năng tối ưu cho AI Coding Assistants]]
 - [[Radar — Tối ưu hóa Context và Token cho AI Coding Agents]]

@@ -1,6 +1,6 @@
 ---
 type: persona
-updated: 2026-09-06
+updated: 2026-09-13
 status: draft
 ---
 # Hồ sơ chủ nhân — "AI của tôi"
@@ -50,4 +50,4 @@ status: draft
 *   *(Suy luận)* Theo dõi và thử nghiệm các công cụ thu thập dữ liệu mạng xã hội (như MediaCrawler để cào dữ liệu Tiểu Hồng Thư) và các nền tảng phát triển ứng dụng desktop bằng Deno.
 
 ---
-*Tự sinh từ vault 2026-09-06 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*
+*Tự sinh từ vault 2026-09-13 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-23
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-18'
 ---
 
 # Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống — Chi tiết
@@ -28,3 +32,6 @@ source_count: 6
 - [[2026-08-22_radar_TryGhostGhost|TryGhost/Ghost]] · [link](https://github.com/TryGhost/Ghost)
 - [[2026-08-21_radar_foru17neko-master|foru17/neko-master]] · [link](https://github.com/foru17/neko-master)
 - [[2026-08-21_radar_firecracker-microvmfirecracker|firecracker-microvm/firecracker]] · [link](https://github.com/firecracker-microvm/firecracker)
+
+## Liên quan
+- [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư]]

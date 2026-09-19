@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["deepsec", "holehe", "maigret", "Shannon", "Pentesting", "OSINT", "Holehe", "Maigret", "Username Discovery"]
-updated: 2026-09-19
-status: draft
+aliases:
+- deepsec
+- holehe
+- maigret
+- Shannon
+- Pentesting
+- OSINT
+- Holehe
+- Maigret
+- Username Discovery
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-09-19
 ---
 
 # Công cụ OSINT và Kiểm thử Bảo mật Tự động
@@ -34,7 +47,8 @@ source_count: 4
 - [[2026-08-14_radar_KeygraphHQshannon|KeygraphHQ/shannon]] · [link](https://github.com/KeygraphHQ/shannon)
 
 ## Liên quan
+- [[Radar — An ninh mạng, OSINT & Quản trị Hệ thống (Cybersecurity, OSINT & System Admin)]]
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]
 - [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động (chi tiết)]]
 - [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động]]
-- [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools) (chi tiết)]]
+- Radar — Công cụ OSINT, An ninh mạng và Tối ưu Hệ thống (chi tiết)

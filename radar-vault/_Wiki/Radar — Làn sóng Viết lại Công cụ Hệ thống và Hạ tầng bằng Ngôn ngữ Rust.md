@@ -25,7 +25,7 @@ updated: '2026-08-08'
 
 ## Điểm chính
 
-- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|uutils coreutils]] viết lại hoàn toàn bộ công cụ GNU coreutils bằng Rust, được tích hợp mặc định trên Ubuntu từ phiên bản 25.10.
+- [[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|uutils coreutils]] viết lại hoàn toàn bộ công cụ GNU [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|coreutils]] bằng Rust, được tích hợp mặc định trên Ubuntu từ phiên bản 25.10.
 - Cloud Hypervisor là trình giám sát máy ảo (VMM) viết bằng Rust, tối ưu hóa cho các tác vụ đám mây hiện đại chạy trên KVM và Microsoft Hypervisor.
 - Deno giới thiệu celld, một daemon tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) chạy [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối|Cloudflare]] Workers và Durable Objects sử dụng SQLite và S3.
 - [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits|Nub]] mang đến bộ công cụ all-in-one viết bằng Rust giúp tăng tốc các tác vụ Node.js (như cài đặt package nhanh hơn 18 lần).

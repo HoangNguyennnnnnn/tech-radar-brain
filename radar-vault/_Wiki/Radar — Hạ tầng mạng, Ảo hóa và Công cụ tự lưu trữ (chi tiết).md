@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-21
+updated: '2026-09-19'
 ---
 
 # Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ — Chi tiết
@@ -47,3 +47,6 @@ updated: 2026-08-21
 - [[2026-08-19_radar_scrapyscrapy|scrapy/scrapy]] · [link](https://github.com/scrapy/scrapy)
 - [[2026-08-19_radar_genlayerlabsgenlayer-project-b|genlayerlabs/genlayer-project-boilerplate]] · [link](https://github.com/genlayerlabs/genlayer-project-boilerplate)
 - [[2026-08-19_radar_bia-pain-bacheBPB-Worker-Panel|bia-pain-bache/BPB-Worker-Panel]] · [link](https://github.com/bia-pain-bache/BPB-Worker-Panel)
+
+## Liên quan
+- [[Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp]]

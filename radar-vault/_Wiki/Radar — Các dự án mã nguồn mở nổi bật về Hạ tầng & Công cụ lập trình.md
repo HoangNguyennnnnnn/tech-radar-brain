@@ -26,7 +26,7 @@ updated: '2026-09-11'
 ## Điểm chính
 
 - Hạ tầng & GitOps: Krops quản lý hạ tầng dạng khai báo qua Kubernetes API; Quickwit 0.8 tối ưu hóa tìm kiếm log/trace trên cloud storage; Devenv sử dụng Nix để tạo môi trường phát triển đồng nhất.
-- Công cụ lập trình & Thư viện: SolidJS tối ưu UI không dùng Virtual DOM; Rustlings cung cấp bài tập học Rust; GPUIX mang React bindings lên GPUI của Zed; LLVM tiếp tục phát triển hạ tầng trình biên dịch.
+- Công cụ lập trình & Thư viện: [[Radar — Công cụ Lập trình, Quản lý Mã nguồn & Tài nguyên Phát triển (Developer Tools)|SolidJS]] tối ưu UI không dùng Virtual DOM; Rustlings cung cấp bài tập học Rust; GPUIX mang React bindings lên GPUI của Zed; LLVM tiếp tục phát triển hạ tầng trình biên dịch.
 - Ứng dụng Desktop & Hệ điều hành: Seelen UI thay thế toàn diện giao diện Windows 10/11; Open CAD Studio hỗ trợ vẽ kỹ thuật 2D/3D bằng Rust; Escrcpy điều khiển Android; VTracer chuyển đổi ảnh raster sang vector (SVG).
 - Bảo mật & Giám sát: SpiderFoot tự động hóa OSINT; PostHog cung cấp nền tảng phân tích sản phẩm tự vận hành (self-driving products) tích hợp MCP.
 - Ứng dụng Đời sống & Giải trí: Notesnook mã hóa đầu cuối thay thế Evernote; Obsidian-LiveSync đồng bộ ghi chú P2P; Remux làm máy chủ media tương thích Jellyfin; [[Radar — Công cụ AI cho Media & Nội dung|MusicFree]] phát nhạc không quảng cáo; Arnis dựng bản đồ thế giới thực vào Minecraft.

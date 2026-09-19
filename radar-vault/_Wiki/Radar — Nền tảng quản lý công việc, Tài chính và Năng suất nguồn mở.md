@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-08'
+updated: '2026-09-18'
 ---
 
 # Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở
@@ -25,7 +25,7 @@ updated: '2026-08-08'
 
 - **Univer** là bộ SDK văn phòng full-stack nguồn mở hỗ trợ nhúng bảng tính, tài liệu và slide trực tiếp vào sản phẩm SaaS hoặc AI.
 - **AFFiNE** là không gian làm việc tích hợp "Notion + Miro" nguồn mở, ưu tiên quyền riêng tư và hỗ trợ bảng vẽ edgeless canvas.
-- **Ever Gauzy** phát triển nền tảng quản lý doanh nghiệp mở (ERP/CRM/HRM) và vừa ra mắt runtime tự trị **Ever Works**.
+- **[[Radar — Nền tảng tích hợp doanh nghiệp và Thanh toán mã nguồn mở|Ever Gauzy]]** phát triển nền tảng quản lý doanh nghiệp mở (ERP/CRM/HRM) và vừa ra mắt runtime tự trị **Ever Works**.
 - **Karakeep** (trước đây là Hoarder) là ứng dụng lưu trữ bookmark cá nhân tự lưu trữ tích hợp AI tự động gắn thẻ và tìm kiếm toàn văn.
 - **[[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|Actual Budget]]** cung cấp giải pháp quản lý tài chính cá nhân [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]] miễn phí 100% hoạt động trên nền tảng NodeJS.
 - **[[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở|Circle]]** là giao diện quản lý dự án hiện đại lấy cảm hứng từ Linear, xây dựng bằng [[Radar — -Công cụ phát triển & Framework Rust-|Next.js]] và [[Radar — Quản lý và Tối ưu hóa Mã nguồn và Môi trường Phát triển|shadcn/ui]].
@@ -43,6 +43,7 @@ updated: '2026-08-08'
 - [[2026-08-05_radar_actualbudgetactual|actualbudget/actual]] · [link](https://github.com/actualbudget/actual)
 
 ## Liên quan
+- [[Radar — Nền tảng tích hợp doanh nghiệp và Thanh toán mã nguồn mở]]
 - [[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &]]
 - [[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &]]
 - [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)]]

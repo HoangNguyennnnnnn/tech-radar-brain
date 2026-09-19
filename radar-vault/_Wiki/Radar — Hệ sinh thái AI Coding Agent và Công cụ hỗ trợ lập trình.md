@@ -13,7 +13,7 @@ source_count: 44
 
 ## Điểm chính
 
-- Xu hướng phát triển mạnh mẽ của các AI Coding Agent chạy trên terminal/CLI như Claude Code, Codex, OpenClaude.
+- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] mạnh mẽ của các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]] Agent chạy trên terminal/CLI như Claude Code, Codex, OpenClaude.
 - Các giải pháp bộ nhớ dài hạn ([[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|Memvid]], [[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|ai-memory]]) giúp duy trì ngữ cảnh làm việc liên tục giữa các phiên và các nhà cung cấp AI khác nhau.
 - Công cụ quản lý tài khoản và chuyển đổi session ([[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|Antigravity-Manager]], Cockpit Tools) hỗ trợ quản lý nhiều tài khoản [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|AI IDE]] cùng lúc.
 - Các dự án tối ưu hóa tìm kiếm file ([[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI|fff]]) và kiểm soát phiên bản (Atlas) dành riêng cho AI Agent.
@@ -32,6 +32,7 @@ source_count: 44
 - Sự bùng nổ của các thư viện kỹ năng (skills) và cấu hình (templates) cho AI (như `buildwithclaude`, `claude-code-templates`) giúp tối ưu hóa hành vi của agent.
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối dữ liệu và công cụ cho các agent.
 - Các giải pháp tối ưu hóa cửa sổ ngữ cảnh (như `context-mode`) giúp giảm thiểu tiêu thụ token và duy trì bộ nhớ phiên làm việc hiệu quả.
+- Các công cụ hỗ trợ [[AI Agent]] như Claude Code, [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]], Cursor và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI đang bùng nổ với nhiều giải pháp tối ưu hóa hiệu năng và quản lý kỹ năng.
 
 ## Chi tiết
 
@@ -113,3 +114,6 @@ source_count: 44
 - [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Công cụ và Môi trường làm việc cho Lập trình viên AI]]
 - [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent]]
+- [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]
+- [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI]]
+- [[Radar — Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments &]]

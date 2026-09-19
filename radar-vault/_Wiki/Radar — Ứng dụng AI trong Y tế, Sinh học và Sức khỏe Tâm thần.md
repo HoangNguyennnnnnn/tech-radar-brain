@@ -3,7 +3,7 @@ aliases:
 - Sinh học
 - Sức khỏe Tâm thần
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

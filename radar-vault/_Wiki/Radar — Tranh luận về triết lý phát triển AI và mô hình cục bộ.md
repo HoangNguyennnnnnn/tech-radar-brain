@@ -3,7 +3,7 @@ aliases:
 - Tranh luận về triết lý phát triển AI
 - mô hình cục bộ
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -29,7 +29,7 @@ updated: '2026-08-16'
 - `Pake` hỗ trợ đóng gói bất kỳ trang web nào thành ứng dụng máy tính (desktop app) bằng Rust Tauri, dung lượng bộ cài nhỏ hơn 20 lần so với Electron.
 - Microsoft giới hạn các thay đổi mã nguồn trong kho lưu trữ `TypeScript` chính, chuyển hầu hết các bản sửa lỗi sang kho lưu trữ `typescript-go`.
 - `LACT` là công cụ cấu hình và giám sát GPU (AMD, Nvidia, Intel) trên hệ điều hành Linux, hỗ trợ ép xung và điều khiển quạt.
-- `code-server` cho phép chạy VS Code trên máy chủ từ xa và truy cập trực tiếp qua trình duyệt web trên mọi thiết bị.
+- `code-server` cho phép chạy [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]] trên máy chủ từ xa và truy cập trực tiếp qua trình duyệt web trên mọi thiết bị.
 
 ## Chi tiết
 

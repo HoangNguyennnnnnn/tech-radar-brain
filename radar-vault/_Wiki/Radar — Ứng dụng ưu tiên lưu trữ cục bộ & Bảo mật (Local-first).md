@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-08-06'
+updated: '2026-09-19'
 ---
 
 # Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)
@@ -41,6 +41,8 @@ updated: '2026-08-06'
 - [[2026-08-04_radar_jamiepinevoicebox|jamiepine/voicebox]] · [link](https://github.com/jamiepine/voicebox)
 
 ## Liên quan
+- [[Radar — Ứng dụng Local-first, Tự lưu trữ & Bảo mật cá nhân]]
+- [[Radar — Quản lý Dữ liệu, Ghi chú & Đồng bộ hóa Local-First]]
 - [[Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications & (chi tiết)]]

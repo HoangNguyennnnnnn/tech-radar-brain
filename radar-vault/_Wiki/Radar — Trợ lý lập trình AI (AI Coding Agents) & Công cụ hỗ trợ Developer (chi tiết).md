@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-09-06'
+updated: '2026-09-16'
 ---
 
 # Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer — Chi tiết
@@ -20,7 +20,7 @@ updated: '2026-09-06'
   - *[[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|OpenCode]]*: Trợ lý lập trình AI mã nguồn mở hỗ trợ cài đặt qua nhiều trình quản lý gói (brew, npm, scoop, choco) và cung cấp ứng dụng Desktop Beta cho macOS, Windows, Linux.
   - *CC Switch*: Trình quản lý máy để bàn đa nền tảng (ccswitch.io) hỗ trợ cấu hình và chuyển đổi nhanh giữa Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw và Hermes Agent. Dự án hỗ trợ mô hình Kimi K3 (3T-class, 2.8 nghìn tỷ tham số, cửa sổ ngữ cảnh 1 triệu token).
 - **Công cụ quản lý và SDK từ GitHub**:
-  - *gh-stack*: Tiện ích mở rộng của GitHub CLI giúp quản lý các nhánh và pull request xếp chồng (stacked PRs), chia nhỏ các thay đổi lớn thành chuỗi PR nhỏ hơn. Có tích hợp kỹ năng cho AI coding agent.
+  - *gh-stack*: Tiện ích mở rộng của GitHub CLI giúp quản lý các nhánh và pull request xếp chồng (stacked PRs), chia nhỏ các thay đổi lớn thành chuỗi PR nhỏ hơn. Có tích hợp kỹ năng cho [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]].
   - *GitHub Copilot SDK*: Hỗ trợ tích hợp luồng công việc của Copilot Agent vào ứng dụng thông qua các ngôn ngữ Python, TypeScript, Go, .NET, Java và Rust.
 - **Quản lý bộ nhớ và nguồn gốc mã**:
   - *agentmemory*: Giải pháp bộ nhớ vĩnh viễn cho Claude Code, Cursor, Copilot CLI, v.v. dựa trên công cụ iii, mở rộng mô hình [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI|LLM Wiki]] của Karpathy với tính năng chấm điểm độ tin cậy và tìm kiếm lai (hybrid search).
@@ -41,6 +41,7 @@ updated: '2026-09-06'
 - [[2026-08-02_radar_cursorplugins|cursor/plugins]] · [link](https://github.com/cursor/plugins)
 
 ## Liên quan
+- [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn]]
 - [[Radar — AI và Tự động hóa Lập trình]]
 - [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới]]
 - [[Radar — Công cụ & Kỹ năng tối ưu cho AI Coding Assistants]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-30'
+updated: '2026-09-18'
 ---
 
 # Công cụ tiện ích và Thư viện hỗ trợ phát triển phần mềm — Chi tiết
@@ -39,4 +39,5 @@ updated: '2026-08-30'
 - [[2026-08-05_radar_iptv-orgiptv|iptv-org/iptv]] · [link](https://github.com/iptv-org/iptv)
 
 ## Liên quan
+- [[Radar — Nền tảng tích hợp doanh nghiệp và Thanh toán mã nguồn mở]]
 - [[Radar — Thư viện lập trình & Framework cốt lõi]]

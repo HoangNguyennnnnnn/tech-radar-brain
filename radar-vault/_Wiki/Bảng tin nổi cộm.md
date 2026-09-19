@@ -1,352 +1,381 @@
 ---
 type: moc
 tags: [type/radar-trending]
-updated: 2026-09-11
+updated: 2026-09-19
 ---
 
-# Bảng tin nổi cộm (2026-09-11)
+# Bảng tin nổi cộm (2026-09-19)
 
 > Nhiều nguồn + mới = nóng. Lâu không có tin mới sẽ mờ dần rồi rơi khỏi bảng (decay).
 
 ## 🔥 Chủ đề đang nóng
 
-- [[Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)]] — 18 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình]] — 15 nguồn · mới hôm nay · *thông tin*
-- [[Radar — Công cụ AI cho Media & Nội dung]] — 15 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]] — 30 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]] — 27 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based)]] — 15 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] — 15 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Nội dung & Ứng dụng AI thực tế]] — 14 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]] — 15 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên]] — 15 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]] — 15 nguồn · 3 ngày trước · *thông tin*
-- [[Radar — AI Coding Agents & Công cụ hỗ trợ lập trình]] — 15 nguồn · 3 ngày trước · *thông tin*
-- [[Radar — Công cụ phát triển & Quản lý hệ thống]] — 15 nguồn · 3 ngày trước · *vấn đề*
-- [[Radar — Hạ tầng & Framework phát triển phần mềm]] — 15 nguồn · 3 ngày trước · *vấn đề*
-- [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]] — 15 nguồn · 3 ngày trước · *xu hướng*
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]] — 15 nguồn · 1 ngày trước · *xu hướng*
+- [[Radar — Công cụ và Nền tảng Lập trình & Phát triển]] — 15 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI]] — 15 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa]] — 15 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — AI và Tự động hóa Lập trình]] — 14 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Khung phát triển Phần mềm và Công cụ Lập trình]] — 15 nguồn · 3 ngày trước · *thông tin*
 - [[Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu]] — 13 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Quản lý hạ tầng & Dịch vụ Web]] — 13 nguồn · 1 ngày trước · *vấn đề*
-- [[Radar — Tài liệu, Học tập và Nghiên cứu Công nghệ (Learning, Datasets & Benchmarks)]] — 15 nguồn · 4 ngày trước · *nghiên cứu*
-- [[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source]] — 15 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — Ứng dụng tiện ích và công cụ cục bộ cho người dùng]] — 15 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]] — 13 nguồn · 2 ngày trước · *xu hướng*
-- [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]] — 13 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent]] — 12 nguồn · 1 ngày trước · *xu hướng*
-- [[Radar — Quản lý và Tối ưu hóa Mã nguồn và Môi trường Phát triển]] — 15 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học]] — 13 nguồn · 3 ngày trước · *nghiên cứu*
-- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] — 11 nguồn · 1 ngày trước · *xu hướng*
-- [[Radar — AI và Tự động hóa Lập trình]] — 14 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]] — 15 nguồn · 6 ngày trước · *xu hướng*
-- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]] — 15 nguồn · 6 ngày trước · *xu hướng*
-- [[Radar — Agent Skills và Công cụ Phát triển AI]] — 13 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]] — 13 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — 11 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]] — 10 nguồn · 1 ngày trước · *xu hướng*
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — 12 nguồn · 4 ngày trước · *xu hướng*
-- [[Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native)]] — 11 nguồn · 3 ngày trước · *nghiên cứu*
-- [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]] — 11 nguồn · 3 ngày trước · *xu hướng*
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]] — 12 nguồn · 5 ngày trước · *xu hướng*
-- [[Radar — Nghiên cứu & Đào tạo AI]] — 12 nguồn · 5 ngày trước · *nghiên cứu*
-- [[Radar — -Công cụ phát triển & Framework Rust-]] — 9 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] — 9 nguồn · 1 ngày trước · *xu hướng*
-- [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]] — 14 nguồn · 8 ngày trước · *thông tin*
-- [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở]] — 13 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]] — 16 nguồn · 10 ngày trước · *xu hướng*
-- [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]] — 9 nguồn · 2 ngày trước · *xu hướng*
-- [[Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)]] — 10 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — Công cụ Lập trình, Quản lý Dự án và Phát triển Web Hiệu năng cao]] — 15 nguồn · 10 ngày trước · *xu hướng*
-- [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật]] — 15 nguồn · 10 ngày trước · *thông tin*
-- [[Radar — Quản lý nội dung & Tự động hóa truyền thông]] — 8 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Công cụ Lập trình và Hạ tầng Hệ thống]] — 12 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — Ứng dụng Local-first, Tự lưu trữ & Bảo mật cá nhân]] — 12 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích]] — 15 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Công cụ nghiên cứu, Phân tích & Tiện ích chuyên dụng]] — 15 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Agent Skills và Công cụ Phát triển AI]] — 13 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Chuyên biệt]] — 12 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]] — 12 nguồn · 1 ngày trước · *xu hướng*
+- [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin]] — 11 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Hệ sinh thái và Framework phát triển AI Agent]] — 11 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — 14 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]] — 15 nguồn · 5 ngày trước · *thông tin*
+- [[Radar — Công cụ Lập trình & Framework Hiệu năng cao (High-Performance Developer Tools &]] — 13 nguồn · 3 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]] — 16 nguồn · 6 ngày trước · *xu hướng*
+- [[Radar — Công cụ Lập trình & Phát triển Phần mềm bằng Rust]] — 11 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Phát triển Phần mềm]] — 11 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust]] — 10 nguồn · mới hôm nay · *xu hướng*
+- [[Radar — Công cụ Phát triển Phần mềm & Tiện ích Mã nguồn mở]] — 15 nguồn · 6 ngày trước · *thông tin*
+- [[Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học]] — 13 nguồn · 4 ngày trước · *nghiên cứu*
+- [[Radar — Công cụ AI cho Media & Nội dung]] — 15 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — Công cụ phát triển & Quản lý hệ thống]] — 15 nguồn · 7 ngày trước · *vấn đề*
+- [[Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)]] — 18 nguồn · 10 ngày trước · *thông tin*
+- [[Radar — Các công cụ phát triển và tự động hóa hệ thống truyền thống]] — 11 nguồn · 3 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái và Khung phát triển AI Agent]] — 11 nguồn · 3 ngày trước · *xu hướng*
+- [[Radar — Công cụ Lập trình, Quản lý Mã nguồn & Tài nguyên Phát triển (Developer Tools)]] — 10 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án]] — 10 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ tiện ích và Thư viện hỗ trợ phát triển phần mềm]] — 10 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Phát triển Ứng dụng Di động & Desktop]] — 10 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình]] — 15 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] — 15 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]] — 13 nguồn · 6 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)]] — 12 nguồn · 5 ngày trước · *xu hướng*
+- [[Radar — Nền tảng phát triển Web, Di động và Giao diện người dùng]] — 9 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Công cụ Sáng tạo, Thiết kế & Tiện ích Media hỗ trợ bởi AI]] — 13 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — -Công cụ phát triển & Framework Rust-]] — 9 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Giải pháp Tự lưu trữ và Quản lý Thiết bị Cá nhân]] — 9 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — 11 nguồn · 5 ngày trước · *thông tin*
+- [[Radar — Nội dung & Ứng dụng AI thực tế]] — 14 nguồn · 9 ngày trước · *thông tin*
+- [[Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên]] — 15 nguồn · 10 ngày trước · *thông tin*
+- [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư]] — 8 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Plugin và Kỹ năng (Skills) tối ưu hóa cho Coding Agent]] — 8 nguồn · 1 ngày trước · *xu hướng*
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — 11 nguồn · 6 ngày trước · *xu hướng*
+- [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]] — 15 nguồn · 11 ngày trước · *thông tin*
+- [[Radar — AI Coding Agents & Công cụ hỗ trợ lập trình]] — 15 nguồn · 11 ngày trước · *thông tin*
+- [[Radar — Hạ tầng & Framework phát triển phần mềm]] — 15 nguồn · 11 ngày trước · *vấn đề*
+- [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]] — 15 nguồn · 11 ngày trước · *xu hướng*
+- [[Radar — Quản lý hạ tầng & Dịch vụ Web]] — 13 nguồn · 9 ngày trước · *vấn đề*
+- [[Radar — Công cụ và Nền tảng Hệ thống & Mạng lưới]] — 8 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent]] — 12 nguồn · 8 ngày trước · *xu hướng*
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]] — 9 nguồn · 4 ngày trước · *xu hướng*
-- [[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent]] — 9 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — 11 nguồn · 7 ngày trước · *xu hướng*
-- [[Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp]] — 11 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Công cụ phát triển & Môi trường lập trình]] — 7 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Hạ tầng dữ liệu & AI Inference]] — 14 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Công cụ & Kỹ năng tối ưu cho AI Coding Assistants]] — 15 nguồn · 12 ngày trước · *thông tin*
-- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] — 8 nguồn · 3 ngày trước · *xu hướng*
-- [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent]] — 10 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI]] — 7 nguồn · 2 ngày trước · *nghiên cứu*
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — 14 nguồn · 12 ngày trước · *thông tin*
-- [[Radar — Phát triển Ứng dụng Giao diện và Đồ họa Hiệu năng cao]] — 7 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Giao thức MCP & Công cụ bảo mật-chuyên dụng cho AI Agent]] — 6 nguồn · mới hôm nay · *thông tin*
-- [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]] — 6 nguồn · mới hôm nay · *xu hướng*
-- [[Radar — Công cụ tiện ích & Hệ thống]] — 7 nguồn · 3 ngày trước · *thông tin*
-- [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích]] — 15 nguồn · 14 ngày trước · *thông tin*
-- [[Radar — Nền tảng và Framework Phát triển AI Agent]] — 15 nguồn · 14 ngày trước · *thông tin*
-- [[Radar — Phát triển Web, Tiện ích & Đa phương tiện]] — 15 nguồn · 14 ngày trước · *thông tin*
-- [[Radar — Tài nguyên học tập, Bảo mật & Công cụ hệ thống]] — 12 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]] — 9 nguồn · 7 ngày trước · *xu hướng*
-- [[Radar — Khung phát triển, Suy luận và Công nghệ RAG]] — 9 nguồn · 7 ngày trước · *nghiên cứu*
-- [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]] — 14 nguồn · 14 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]] — 7 nguồn · 4 ngày trước · *xu hướng*
-- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] — 13 nguồn · 13 ngày trước · *xu hướng*
-- [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao]] — 6 nguồn · 2 ngày trước · *xu hướng*
-- [[Radar — Công nghệ xử lý Giọng nói, Âm thanh & Dịch thuật (Speech, Audio & Translation)]] — 6 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Cơ sở dữ liệu, Môi trường Phát triển và Quản lý Hệ thống]] — 6 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Công cụ lập trình & Quản lý dự án thế hệ mới]] — 10 nguồn · 10 ngày trước · *xu hướng*
-- [[Radar — Khung phát triển & Môi trường thực thi AI Agent]] — 5 nguồn · mới hôm nay · *thông tin*
-- [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]] — 7 nguồn · 5 ngày trước · *xu hướng*
-- [[Radar — Thư viện lập trình và hạ tầng phần mềm mã nguồn mở]] — 8 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Nghiên cứu và Phát triển Mô hình AI]] — 6 nguồn · 3 ngày trước · *nghiên cứu*
-- [[Radar — Hạ tầng dữ liệu & Công cụ phát triển (DevTools)]] — 15 nguồn · 17 ngày trước · *thông tin*
-- [[Radar — Tài liệu, Thư viện và Tài nguyên Học tập Công nghệ]] — 15 nguồn · 17 ngày trước · *nghiên cứu*
-- [[Radar — Hệ sinh thái Rust & Lập trình hệ thống]] — 12 nguồn · 14 ngày trước · *thông tin*
-- [[Radar — Công cụ Lập trình & Phát triển Phần mềm bằng Rust]] — 11 nguồn · 13 ngày trước · *thông tin*
-- [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent]] — 10 nguồn · 12 ngày trước · *thông tin*
-- [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật]] — 5 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ]] — 6 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Mô hình nền tảng và Khung huấn luyện AI]] — 6 nguồn · 5 ngày trước · *nghiên cứu*
-- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]] — 11 nguồn · 14 ngày trước · *thông tin*
-- [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent]] — 11 nguồn · 14 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]] — 10 nguồn · 13 ngày trước · *thông tin*
-- [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]] — 14 nguồn · 18 ngày trước · *thông tin*
-- [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]] — 7 nguồn · 8 ngày trước · *vấn đề*
-- [[Radar — Framework & Công cụ phát triển phần mềm]] — 14 nguồn · 18 ngày trước · *thông tin*
-- [[Radar — Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI]] — 4 nguồn · mới hôm nay · *thông tin*
-- [[Radar — Công nghệ Âm thanh & Video AI]] — 4 nguồn · mới hôm nay · *thông tin*
-- [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới]] — 9 nguồn · 12 ngày trước · *thông tin*
-- [[Radar — Thư viện lập trình & Framework cốt lõi]] — 9 nguồn · 12 ngày trước · *thông tin*
-- [[Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI]] — 9 nguồn · 12 ngày trước · *nghiên cứu*
-- [[Radar — Cơ sở hạ tầng dữ liệu và Tối ưu hóa hiệu năng AI (Databases & High-Performance]] — 5 nguồn · 4 ngày trước · *nghiên cứu*
-- [[Radar — Mô hình AI chuyên biệt, Framework & Đánh giá hiệu năng]] — 5 nguồn · 4 ngày trước · *nghiên cứu*
-- [[Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông]] — 8 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Ứng dụng AI tạo tác & Đa phương tiện]] — 8 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực]] — 8 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện]] — 6 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]] — 6 nguồn · 7 ngày trước · *nghiên cứu*
-- [[Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ]] — 6 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — AI và Tối ưu hóa Mô hình Ngôn ngữ Lớn (LLM)]] — 5 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — AI và Tối ưu hóa Tìm kiếm-Nội dung]] — 5 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — AI và Tự động hóa Công việc]] — 5 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Công cụ và Thư viện Lập trình]] — 5 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust]] — 10 nguồn · 15 ngày trước · *xu hướng*
-- [[Radar — Nền tảng và Cơ sở hạ tầng cho AI-LLM]] — 5 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện]] — 5 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Công cụ Hệ thống và Tiện ích Mã nguồn mở]] — 14 nguồn · 20 ngày trước · *thông tin*
-- [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)]] — 7 nguồn · 10 ngày trước · *nghiên cứu*
-- [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust]] — 13 nguồn · 19 ngày trước · *xu hướng*
-- [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu]] — 4 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]] — 8 nguồn · 12 ngày trước · *xu hướng*
-- [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI]] — 6 nguồn · 8 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]] — 12 nguồn · 18 ngày trước · *xu hướng*
-- [[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị]] — 6 nguồn · 8 ngày trước · *nghiên cứu*
-- [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI]] — 6 nguồn · 8 ngày trước · *thông tin*
-- [[Radar — Bảo mật & Tài nguyên cộng đồng]] — 7 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]] — 7 nguồn · 11 ngày trước · *xu hướng*
-- [[Radar — Hệ điều hành và Khung điều phối AI Agent]] — 7 nguồn · 11 ngày trước · *xu hướng*
-- [[Radar — AI dự báo & Tự động hóa thông minh]] — 10 nguồn · 17 ngày trước · *xu hướng*
-- [[Radar — Công cụ Lập trình, Quản lý Mã nguồn và Hạ tầng nguồn mở]] — 10 nguồn · 17 ngày trước · *thông tin*
-- [[Radar — Công cụ Truyền thông, Giải trí & Giả lập]] — 5 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Công cụ Đa phương tiện và Trình giả lập]] — 5 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Hệ điều hành & Khung điều phối AI Agent]] — 10 nguồn · 17 ngày trước · *xu hướng*
-- [[Radar — Ứng dụng Năng suất, Giáo dục và Đọc sách]] — 5 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Công cụ và Môi trường làm việc cho Lập trình viên AI]] — 8 nguồn · 14 ngày trước · *xu hướng*
-- [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)]] — 8 nguồn · 14 ngày trước · *xu hướng*
-- [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]] — 11 nguồn · 19 ngày trước · *xu hướng*
-- [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits]] — 10 nguồn · 18 ngày trước · *thông tin*
-- [[Radar — AI Agent ứng dụng chuyên biệt (Tài chính, Video, Thiết kế, Đời sống)]] — 8 nguồn · 15 ngày trước · *xu hướng*
-- [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]] — 4 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao]] — 4 nguồn · 5 ngày trước · *nghiên cứu*
-- [[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI]] — 4 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện]] — 8 nguồn · 15 ngày trước · *thông tin*
-- [[Radar — Hệ điều hành và Khung quản lý AI Agent]] — 6 nguồn · 11 ngày trước · *xu hướng*
-- [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer]] — 9 nguồn · 17 ngày trước · *xu hướng*
-- [[Radar — AI Agent trong Giáo dục và Lập trình]] — 4 nguồn · 6 ngày trước · *nghiên cứu*
-- [[Radar — Công nghệ Độc đáo và Giáo dục]] — 6 nguồn · 12 ngày trước · *nghiên cứu*
-- [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ]] — 6 nguồn · 12 ngày trước · *nghiên cứu*
-- [[Radar — Công cụ phát triển phần mềm và Nền tảng Web nguồn mở]] — 10 nguồn · 20 ngày trước · *thông tin*
-- [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent]] — 7 nguồn · 15 ngày trước · *thông tin*
-- [[Radar — Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá)]] — 4 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa]] — 4 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật]] — 4 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent]] — 6 nguồn · 13 ngày trước · *xu hướng*
-- [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]] — 6 nguồn · 13 ngày trước · *nghiên cứu*
-- [[Radar — Cơ sở dữ liệu & Hạ tầng tìm kiếm cho AI]] — 5 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Giám sát địa lý, Không gian & Mô phỏng thời gian thực]] — 5 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Khung phát triển & Hệ điều hành cho AI Agent]] — 5 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Ứng dụng AI & Tự động hóa đa phương tiện]] — 5 nguồn · 11 ngày trước · *thông tin*
-- [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]] — 4 nguồn · 8 ngày trước · *nghiên cứu*
-- [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn]] — 4 nguồn · 8 ngày trước · *thông tin*
-- [[Radar — Nền tảng và Framework Phát triển AI Agent]] — 6 nguồn · 14 ngày trước · *xu hướng*
-- [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust]] — 9 nguồn · 20 ngày trước · *nghiên cứu*
-- [[Radar — Công cụ Lập trình AI và Coding Agents]] — 7 nguồn · 17 ngày trước · *xu hướng*
-- [[Radar — Giao thức MCP & Bảo mật cho AI Agent]] — 7 nguồn · 17 ngày trước · *thông tin*
-- [[Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents]] — 7 nguồn · 17 ngày trước · *thông tin*
-- [[Radar — Tài liệu, Giáo trình & Học tập Công nghệ]] — 7 nguồn · 17 ngày trước · *thông tin*
-- [[Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển]] — 8 nguồn · 19 ngày trước · *xu hướng*
-- [[Radar — AI và Tạo Nội dung Đa phương tiện]] — 3 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — AI và Tối ưu hóa Hiệu suất Hệ thống]] — 3 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — AI và Tối ưu hóa Tìm kiếm-Truy xuất Thông tin]] — 3 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm]] — 3 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Phát triển Giao diện Người dùng và Ứng dụng Desktop]] — 3 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn]] — 5 nguồn · 13 ngày trước · *nghiên cứu*
-- [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]] — 5 nguồn · 13 ngày trước · *xu hướng*
-- [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)]] — 5 nguồn · 13 ngày trước · *nghiên cứu*
-- [[Radar — Bộ nhớ bền vững cho AI]] — 2 nguồn · mới hôm nay · *nghiên cứu*
-- [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent]] — 4 nguồn · 10 ngày trước · *xu hướng*
-- [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]] — 2 nguồn · mới hôm nay · *thông tin*
-- [[Radar — Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent]] — 2 nguồn · mới hôm nay · *thông tin*
-- [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &]] — 3 nguồn · 6 ngày trước · *thông tin*
-- [[Radar — AI và Tự động hóa Trình duyệt-Tương tác Web]] — 2 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu]] — 4 nguồn · 11 ngày trước · *nghiên cứu*
-- [[Radar — Công cụ AI cho Truyền thông & Khoa học]] — 3 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser]] — 6 nguồn · 17 ngày trước · *thông tin*
-- [[Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm]] — 6 nguồn · 17 ngày trước · *nghiên cứu*
-- [[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá]] — 3 nguồn · 7 ngày trước · *thông tin*
-- [[Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM]] — 2 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI]] — 4 nguồn · 12 ngày trước · *xu hướng*
-- [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]] — 3 nguồn · 8 ngày trước · *thông tin*
-- [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]] — 3 nguồn · 8 ngày trước · *thông tin*
-- [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)]] — 3 nguồn · 8 ngày trước · *nghiên cứu*
-- [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust]] — 6 nguồn · 19 ngày trước · *thông tin*
-- [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]] — 6 nguồn · 19 ngày trước · *thông tin*
-- [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống]] — 6 nguồn · 19 ngày trước · *thông tin*
-- [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]] — 6 nguồn · 19 ngày trước · *nghiên cứu*
-- [[Radar — Quản lý ngữ cảnh, bộ nhớ và điều phối AI Agent (Context, Memory & Orchestration)]] — 6 nguồn · 19 ngày trước · *xu hướng*
-- [[Radar — Khung phát triển và Giao thức kết nối AI Agent]] — 5 nguồn · 17 ngày trước · *nghiên cứu*
-- [[Radar — AI và Tối ưu hóa Dữ liệu-Lưu trữ]] — 2 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]] — 6 nguồn · 20 ngày trước · *xu hướng*
-- [[Radar — Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI]] — 3 nguồn · 10 ngày trước · *thông tin*
-- [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic]] — 6 nguồn · 20 ngày trước · *xu hướng*
-- [[Radar — Tối ưu hóa Context và Token cho AI Coding Agents]] — 6 nguồn · 20 ngày trước · *xu hướng*
-- [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]] — 3 nguồn · 10 ngày trước · *nghiên cứu*
-- [[Radar — Tài nguyên API và An toàn Bảo mật]] — 5 nguồn · 18 ngày trước · *vấn đề*
-- [[Radar — AI và Tương tác Người dùng-Giao diện]] — 2 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — AI và Tự động hóa Công việc]] — 2 nguồn · 5 ngày trước · *thông tin*
-- [[Radar — Công cụ Thu thập Dữ liệu Web và Tìm kiếm tối ưu cho LLM-AI Agent]] — 4 nguồn · 15 ngày trước · *thông tin*
-- [[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent]] — 4 nguồn · 15 ngày trước · *nghiên cứu*
-- [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent]] — 4 nguồn · 15 ngày trước · *xu hướng*
-- [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent]] — 4 nguồn · 15 ngày trước · *xu hướng*
-- [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt]] — 4 nguồn · 15 ngày trước · *xu hướng*
-- [[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference]] — 5 nguồn · 19 ngày trước · *nghiên cứu*
-- [[Radar — Môi trường phát triển, Terminal và Hệ thống kiểm soát phiên bản thế hệ mới]] — 5 nguồn · 19 ngày trước · *xu hướng*
-- [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]] — 2 nguồn · 7 ngày trước · *vấn đề*
-- [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]] — 2 nguồn · 7 ngày trước · *nghiên cứu*
-- [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]] — 3 nguồn · 13 ngày trước · *thông tin*
-- [[Radar — Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent]] — 3 nguồn · 14 ngày trước · *thông tin*
-- [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent]] — 3 nguồn · 14 ngày trước · *nghiên cứu*
-- [[Radar — Công cụ phát triển Web và Trình biên dịch hiệu năng cao]] — 4 nguồn · 19 ngày trước · *xu hướng*
-- [[Radar — Công cụ đa phương tiện, Trợ lý giọng nói và Tìm kiếm AI]] — 4 nguồn · 19 ngày trước · *thông tin*
-- [[Radar — Cổng kết nối API AI và tối ưu hóa chi phí Token]] — 4 nguồn · 19 ngày trước · *thông tin*
-- [[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình]] — 4 nguồn · 19 ngày trước · *thông tin*
-- [[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)]] — 3 nguồn · 15 ngày trước · *nghiên cứu*
-- [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)]] — 4 nguồn · 20 ngày trước · *thông tin*
-- [[Radar — Bảo mật hệ thống và Đánh giá an ninh AI]] — 4 nguồn · 20 ngày trước · *vấn đề*
-- [[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI]] — 4 nguồn · 21 ngày trước · *vấn đề*
-- [[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)]] — 4 nguồn · 21 ngày trước · *nghiên cứu*
-- [[Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ]] — 2 nguồn · 11 ngày trước · *nghiên cứu*
-- [[Radar — Tối ưu hóa chi phí và hiệu năng LLM]] — 4 nguồn · 21 ngày trước · *thông tin*
-- [[Radar — Xử lý tài liệu, RAG và Bộ nhớ cho AI]] — 4 nguồn · 21 ngày trước · *nghiên cứu*
-- [[Radar — -Tài liệu học tập & Hướng dẫn-]] — 3 nguồn · 19 ngày trước · *thông tin*
-- [[Radar — Cơ sở dữ liệu Context và Quản lý Bộ nhớ cho AI]] — 3 nguồn · 19 ngày trước · *nghiên cứu*
-- [[Radar — Nghiên cứu khoa học và giải mã mô hình ngôn ngữ lớn (LLM)]] — 3 nguồn · 19 ngày trước · *nghiên cứu*
-- [[Radar — Nền tảng tự động hóa quy trình và điều phối công việc]] — 3 nguồn · 19 ngày trước · *xu hướng*
-- [[Radar — Thư viện và Trình tăng tốc Học máy]] — 3 nguồn · 19 ngày trước · *nghiên cứu*
-- [[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI]] — 3 nguồn · 20 ngày trước · *thông tin*
-- [[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI]] — 3 nguồn · 21 ngày trước · *vấn đề*
-- [[Radar — Công cụ thu thập dữ liệu Web và tự động hóa trình duyệt]] — 2 nguồn · 17 ngày trước · *thông tin*
-- [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)]] — 1 nguồn · 8 ngày trước · *thông tin*
-- [[Radar — Tài nguyên học tập và Danh mục dịch vụ miễn phí cho lập trình viên]] — 2 nguồn · 18 ngày trước · *thông tin*
-- [[Radar — Điều khiển Robot và Mô phỏng chuyển động]] — 1 nguồn · 8 ngày trước · *nghiên cứu*
-- [[Radar — Công cụ thu thập dữ liệu Web (Web Scraping)]] — 2 nguồn · 19 ngày trước · *thông tin*
-- [[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM]] — 2 nguồn · 19 ngày trước · *thông tin*
-- [[Radar — Bảo mật và Kiểm thử tự động bằng AI]] — 2 nguồn · 20 ngày trước · *xu hướng*
-- [[Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)]] — 1 nguồn · 12 ngày trước · *thông tin*
-- [[Radar — Nghiên cứu loại bỏ hành vi từ chối của mô hình ngôn ngữ lớn]] — 1 nguồn · 19 ngày trước · *nghiên cứu*
+- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]] — 7 nguồn · 1 ngày trước · *xu hướng*
+- [[Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng]] — 7 nguồn · 1 ngày trước · *vấn đề*
+- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]] — 7 nguồn · 1 ngày trước · *xu hướng*
+- [[Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents]] — 7 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Tài liệu, Học tập và Nghiên cứu Công nghệ (Learning, Datasets & Benchmarks)]] — 15 nguồn · 12 ngày trước · *nghiên cứu*
+- [[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source]] — 15 nguồn · 12 ngày trước · *thông tin*
+- [[Radar — Ứng dụng tiện ích và công cụ cục bộ cho người dùng]] — 15 nguồn · 12 ngày trước · *thông tin*
+- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]] — 13 nguồn · 10 ngày trước · *xu hướng*
+- [[Radar — Quản lý nội dung & Tự động hóa truyền thông]] — 8 nguồn · 3 ngày trước · *thông tin*
+- [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent]] — 11 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]] — 10 nguồn · 7 ngày trước · *xu hướng*
+- [[Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents]] — 7 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Quản lý và Tối ưu hóa Mã nguồn và Môi trường Phát triển]] — 15 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]] — 9 nguồn · 6 ngày trước · *xu hướng*
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] — 11 nguồn · 9 ngày trước · *xu hướng*
+- [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]] — 13 nguồn · 12 ngày trước · *thông tin*
+- [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn]] — 6 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Bảo mật & Quyền riêng tư]] — 6 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống]] — 6 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở]] — 6 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust]] — 6 nguồn · 1 ngày trước · *xu hướng*
+- [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)]] — 6 nguồn · 1 ngày trước · *xu hướng*
+- [[Radar — Hạ tầng & Tối ưu hóa Hiệu năng LLM]] — 7 nguồn · 4 ngày trước · *nghiên cứu*
+- [[Radar — Hạ tầng AI, Runtime & Công cụ tối ưu hóa]] — 7 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Công cụ Phân tích và Giám sát Dữ liệu]] — 6 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — 12 nguồn · 12 ngày trước · *xu hướng*
+- [[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện]] — 6 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media]] — 6 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]] — 9 nguồn · 8 ngày trước · *xu hướng*
+- [[Radar — Công cụ phát triển & Hạ tầng phần mềm (Rust-native)]] — 11 nguồn · 11 ngày trước · *nghiên cứu*
+- [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]] — 11 nguồn · 11 ngày trước · *xu hướng*
+- [[Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp]] — 5 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — An ninh mạng, OSINT & Quản trị Hệ thống (Cybersecurity, OSINT & System Admin)]] — 7 nguồn · 5 ngày trước · *thông tin*
+- [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)]] — 7 nguồn · 5 ngày trước · *thông tin*
+- [[Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch]] — 7 nguồn · 5 ngày trước · *xu hướng*
+- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]] — 12 nguồn · 13 ngày trước · *xu hướng*
+- [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI]] — 6 nguồn · 3 ngày trước · *thông tin*
+- [[Radar — Nghiên cứu & Đào tạo AI]] — 12 nguồn · 13 ngày trước · *nghiên cứu*
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] — 9 nguồn · 9 ngày trước · *xu hướng*
+- [[Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính]] — 5 nguồn · 1 ngày trước · *xu hướng*
+- [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống]] — 5 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa]] — 5 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]] — 14 nguồn · 16 ngày trước · *thông tin*
+- [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở]] — 13 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)]] — 8 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)]] — 6 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]] — 9 nguồn · 10 ngày trước · *xu hướng*
+- [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]] — 5 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ Truyền thông, Giải trí & Giả lập]] — 5 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích]] — 5 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Quản lý Dữ liệu & Lưu trữ]] — 5 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)]] — 10 nguồn · 12 ngày trước · *thông tin*
+- [[Radar — Công cụ phát triển & Môi trường lập trình]] — 7 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — Công cụ Lập trình, Quản lý Dự án và Phát triển Web Hiệu năng cao]] — 15 nguồn · 18 ngày trước · *xu hướng*
+- [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật]] — 15 nguồn · 18 ngày trước · *thông tin*
+- [[Radar — Công cụ Lập trình và Hạ tầng Hệ thống]] — 12 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]] — 6 nguồn · 5 ngày trước · *xu hướng*
+- [[Radar — Hệ sinh thái Kỹ năng cho AI Agent (Agent Skills Ecosystem)]] — 6 nguồn · 5 ngày trước · *xu hướng*
+- [[Radar — Khoa học, Di truyền học & Công cụ Tìm kiếm Observability]] — 6 nguồn · 5 ngày trước · *nghiên cứu*
+- [[Radar — Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments &]] — 6 nguồn · 5 ngày trước · *thông tin*
+- [[Radar — Tài liệu, Học tập & Cơ hội Nghề nghiệp (Educational Resources, System Design &]] — 6 nguồn · 5 ngày trước · *thông tin*
+- [[Radar — AI Agent trong Tài chính, Tiếp thị và Đánh giá Chuyên môn]] — 5 nguồn · 3 ngày trước · *nghiên cứu*
+- [[Radar — Công nghệ Nhận dạng, Xử lý Giọng nói và Dịch thuật AI]] — 7 nguồn · 8 ngày trước · *nghiên cứu*
+- [[Radar — Giao thức MCP & Bảo mật cho AI Agent]] — 7 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện]] — 4 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Quản lý tri thức, RAG & Semantic Layer]] — 4 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI]] — 6 nguồn · 6 ngày trước · *thông tin*
+- [[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent]] — 9 nguồn · 12 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp]] — 11 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Hạ tầng dữ liệu & AI Inference]] — 14 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Công cụ & Kỹ năng tối ưu cho AI Coding Assistants]] — 15 nguồn · 20 ngày trước · *thông tin*
+- [[Radar — Công cụ phân tích mã nguồn, Thị giác máy tính và Giám sát dữ liệu]] — 4 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] — 8 nguồn · 11 ngày trước · *xu hướng*
+- [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)]] — 4 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]] — 6 nguồn · 7 ngày trước · *nghiên cứu*
+- [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser]] — 6 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent]] — 10 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]] — 5 nguồn · 5 ngày trước · *nghiên cứu*
+- [[Radar — Phát triển Ứng dụng Giao diện và Đồ họa Hiệu năng cao]] — 7 nguồn · 10 ngày trước · *thông tin*
+- [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]] — 4 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Quản lý & Tổ chức]] — 4 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Bộ nhớ, Tìm kiếm & Trích xuất tri thức cho AI]] — 6 nguồn · 8 ngày trước · *nghiên cứu*
+- [[Radar — Giao thức MCP & Công cụ bảo mật-chuyên dụng cho AI Agent]] — 6 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]] — 5 nguồn · 6 ngày trước · *xu hướng*
+- [[Radar — Công cụ tiện ích & Hệ thống]] — 7 nguồn · 11 ngày trước · *thông tin*
+- [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)]] — 4 nguồn · 3 ngày trước · *thông tin*
+- [[Radar — Bảo mật, Mạng & Công cụ tiện ích]] — 4 nguồn · 3 ngày trước · *vấn đề*
+- [[Radar — Tài nguyên học tập, Bảo mật & Công cụ hệ thống]] — 12 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Khung phát triển, Suy luận và Công nghệ RAG]] — 9 nguồn · 15 ngày trước · *nghiên cứu*
+- [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện]] — 5 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)]] — 5 nguồn · 7 ngày trước · *xu hướng*
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] — 13 nguồn · 21 ngày trước · *xu hướng*
+- [[Radar — Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng]] — 4 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao]] — 6 nguồn · 10 ngày trước · *xu hướng*
+- [[Radar — Công nghệ xử lý Giọng nói, Âm thanh & Dịch thuật (Speech, Audio & Translation)]] — 6 nguồn · 10 ngày trước · *thông tin*
+- [[Radar — Cơ sở dữ liệu, Môi trường Phát triển và Quản lý Hệ thống]] — 6 nguồn · 10 ngày trước · *thông tin*
+- [[Radar — Công cụ lập trình & Quản lý dự án thế hệ mới]] — 10 nguồn · 18 ngày trước · *xu hướng*
+- [[Radar — Công cụ và Thư viện Lập trình]] — 5 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Khung phát triển & Môi trường thực thi AI Agent]] — 5 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật]] — 5 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]] — 7 nguồn · 13 ngày trước · *xu hướng*
+- [[Radar — Bảo mật hệ thống và Đánh giá an ninh AI]] — 4 nguồn · 5 ngày trước · *vấn đề*
+- [[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động]] — 4 nguồn · 5 ngày trước · *vấn đề*
+- [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent]] — 4 nguồn · 5 ngày trước · *xu hướng*
+- [[Radar — Thư viện lập trình và hạ tầng phần mềm mã nguồn mở]] — 8 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt]] — 4 nguồn · 5 ngày trước · *xu hướng*
+- [[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI]] — 3 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Mô hình AI tạo sinh Video và Âm thanh]] — 3 nguồn · 1 ngày trước · *nghiên cứu*
+- [[Radar — Nghiên cứu và Phát triển Mô hình AI]] — 6 nguồn · 11 ngày trước · *nghiên cứu*
+- [[Radar — Nền tảng tích hợp doanh nghiệp và Thanh toán mã nguồn mở]] — 3 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Quản lý Dữ liệu Cá nhân và Riêng tư]] — 3 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]] — 3 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI]] — 4 nguồn · 6 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Lập trình & Phát triển Web]] — 3 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Tích hợp & API]] — 3 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Đa phương tiện & Truyền thông]] — 3 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent]] — 10 nguồn · 20 ngày trước · *thông tin*
+- [[Radar — Công nghệ Âm thanh & Video AI]] — 4 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu]] — 4 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao]] — 4 nguồn · 7 ngày trước · *nghiên cứu*
+- [[Radar — Quản lý Dữ liệu, Ghi chú & Đồng bộ hóa Local-First]] — 4 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — AI Đa phương tiện- Âm thanh, Giọng nói & Âm nhạc (Multimodal AI- Audio, Voice &]] — 3 nguồn · 3 ngày trước · *nghiên cứu*
+- [[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)]] — 3 nguồn · 3 ngày trước · *vấn đề*
+- [[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ]] — 6 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — Mô hình nền tảng và Khung huấn luyện AI]] — 6 nguồn · 13 ngày trước · *nghiên cứu*
+- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống]] — 10 nguồn · 21 ngày trước · *thông tin*
+- [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]] — 7 nguồn · 16 ngày trước · *vấn đề*
+- [[Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes]] — 4 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới]] — 9 nguồn · 20 ngày trước · *thông tin*
+- [[Radar — Thư viện lập trình & Framework cốt lõi]] — 9 nguồn · 20 ngày trước · *thông tin*
+- [[Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI]] — 9 nguồn · 20 ngày trước · *nghiên cứu*
+- [[Radar — Cơ sở hạ tầng dữ liệu và Tối ưu hóa hiệu năng AI (Databases & High-Performance]] — 5 nguồn · 12 ngày trước · *nghiên cứu*
+- [[Radar — Mô hình AI chuyên biệt, Framework & Đánh giá hiệu năng]] — 5 nguồn · 12 ngày trước · *nghiên cứu*
+- [[Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông]] — 8 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI tạo tác & Đa phương tiện]] — 8 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực]] — 8 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện]] — 6 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]] — 6 nguồn · 15 ngày trước · *nghiên cứu*
+- [[Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ]] — 6 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Hạ tầng, Phần cứng & Tối ưu hóa Chạy Mô hình LLM (LLM Infrastructure, Hardware]] — 3 nguồn · 5 ngày trước · *nghiên cứu*
+- [[Radar — AI và Tối ưu hóa Mô hình Ngôn ngữ Lớn (LLM)]] — 5 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — AI và Tối ưu hóa Tìm kiếm-Nội dung]] — 5 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — AI và Tự động hóa Công việc]] — 5 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — Nền tảng và Cơ sở hạ tầng cho AI-LLM]] — 5 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)]] — 7 nguồn · 18 ngày trước · *nghiên cứu*
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]] — 8 nguồn · 20 ngày trước · *xu hướng*
+- [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI]] — 6 nguồn · 16 ngày trước · *thông tin*
+- [[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị]] — 6 nguồn · 16 ngày trước · *nghiên cứu*
+- [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]] — 3 nguồn · 6 ngày trước · *nghiên cứu*
+- [[Radar — Bảo mật & Tài nguyên cộng đồng]] — 7 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Hệ điều hành và Khung điều phối AI Agent]] — 7 nguồn · 19 ngày trước · *xu hướng*
+- [[Radar — Công cụ phân tích và Thuật ngữ AI Coding]] — 2 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính]] — 2 nguồn · 1 ngày trước · *nghiên cứu*
+- [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]] — 3 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — Công cụ Đa phương tiện và Trình giả lập]] — 5 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Ứng dụng Năng suất, Giáo dục và Đọc sách]] — 5 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Bảo mật, OSINT & Công cụ Hacking]] — 2 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Giám sát & Cảnh báo]] — 2 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Mạng & Truy cập]] — 2 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Phân tích Mã nguồn]] — 2 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Tìm kiếm & Khám phá]] — 2 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Âm thanh & Giọng nói]] — 2 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Đồ họa & Trực quan hóa Dữ liệu]] — 2 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent]] — 3 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent]] — 3 nguồn · 8 ngày trước · *nghiên cứu*
+- [[Radar — Bảo mật và Kiểm thử Xâm nhập bằng AI]] — 2 nguồn · 3 ngày trước · *nghiên cứu*
+- [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]] — 4 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI]] — 4 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — Hệ điều hành và Khung quản lý AI Agent]] — 6 nguồn · 19 ngày trước · *xu hướng*
+- [[Radar — AI Agent trong Giáo dục và Lập trình]] — 4 nguồn · 14 ngày trước · *nghiên cứu*
+- [[Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM]] — 2 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Công nghệ Độc đáo và Giáo dục]] — 6 nguồn · 20 ngày trước · *nghiên cứu*
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ]] — 6 nguồn · 20 ngày trước · *nghiên cứu*
+- [[Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)]] — 2 nguồn · 5 ngày trước · *xu hướng*
+- [[Radar — Bảo mật và Kiểm thử tự động bằng AI]] — 2 nguồn · 5 ngày trước · *xu hướng*
+- [[Radar — Giáo trình & Sách học về AI Agent]] — 2 nguồn · 5 ngày trước · *thông tin*
+- [[Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ]] — 2 nguồn · 5 ngày trước · *nghiên cứu*
+- [[Radar — Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá)]] — 4 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa]] — 4 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật]] — 4 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent]] — 6 nguồn · 21 ngày trước · *xu hướng*
+- [[Radar — Cơ sở dữ liệu & Hạ tầng tìm kiếm cho AI]] — 5 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Giám sát địa lý, Không gian & Mô phỏng thời gian thực]] — 5 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Khung phát triển & Hệ điều hành cho AI Agent]] — 5 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI & Tự động hóa đa phương tiện]] — 5 nguồn · 19 ngày trước · *thông tin*
+- [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán]] — 2 nguồn · 6 ngày trước · *xu hướng*
+- [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]] — 4 nguồn · 16 ngày trước · *nghiên cứu*
+- [[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent]] — 2 nguồn · 6 ngày trước · *thông tin*
+- [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn]] — 4 nguồn · 16 ngày trước · *thông tin*
+- [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]] — 2 nguồn · 6 ngày trước · *thông tin*
+- [[Radar — Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent]] — 2 nguồn · 7 ngày trước · *thông tin*
+- [[Radar — AI và Tạo Nội dung Đa phương tiện]] — 3 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — AI và Tối ưu hóa Hiệu suất Hệ thống]] — 3 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — AI và Tối ưu hóa Tìm kiếm-Truy xuất Thông tin]] — 3 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm]] — 3 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — Phát triển Giao diện Người dùng và Ứng dụng Desktop]] — 3 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)]] — 5 nguồn · 21 ngày trước · *nghiên cứu*
+- [[Radar — AI và Tự động hóa Trình duyệt-Tương tác Web]] — 2 nguồn · 8 ngày trước · *thông tin*
+- [[Radar — Bộ nhớ bền vững cho AI]] — 2 nguồn · 8 ngày trước · *nghiên cứu*
+- [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent]] — 4 nguồn · 18 ngày trước · *xu hướng*
+- [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &]] — 3 nguồn · 14 ngày trước · *thông tin*
+- [[Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu]] — 4 nguồn · 19 ngày trước · *nghiên cứu*
+- [[Radar — Công cụ AI cho Truyền thông & Khoa học]] — 3 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá]] — 3 nguồn · 15 ngày trước · *thông tin*
+- [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI]] — 4 nguồn · 20 ngày trước · *xu hướng*
+- [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]] — 3 nguồn · 16 ngày trước · *thông tin*
+- [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)]] — 3 nguồn · 16 ngày trước · *nghiên cứu*
+- [[Radar — AI và Tối ưu hóa Dữ liệu-Lưu trữ]] — 2 nguồn · 12 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Quản lý Ảnh & Video]] — 1 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Công cụ và Nền tảng Tài chính Cá nhân]] — 1 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI]] — 3 nguồn · 18 ngày trước · *thông tin*
+- [[Radar — AI và Tương tác Người dùng-Giao diện]] — 2 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — AI và Tự động hóa Công việc]] — 2 nguồn · 13 ngày trước · *thông tin*
+- [[Radar — AI trong Y sinh & Di truyền học (AI in Biomedicine & Genomics)]] — 1 nguồn · 5 ngày trước · *nghiên cứu*
+- [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]] — 2 nguồn · 15 ngày trước · *vấn đề*
+- [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]] — 2 nguồn · 15 ngày trước · *nghiên cứu*
+- [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)]] — 1 nguồn · 16 ngày trước · *thông tin*
+- [[Radar — Điều khiển Robot và Mô phỏng chuyển động]] — 1 nguồn · 16 ngày trước · *nghiên cứu*
+- [[Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)]] — 1 nguồn · 20 ngày trước · *thông tin*
 
 ## ⚠️ Vấn đề & xu hướng đáng chú ý
 
-- [[Radar — AI Agent ứng dụng chuyên biệt (Tài chính, Video, Thiết kế, Đời sống)]] — *xu hướng*
-- [[Radar — AI dự báo & Tự động hóa thông minh]] — *xu hướng*
+- [[Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)]] — *xu hướng*
+- [[Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính]] — *xu hướng*
+- [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán]] — *xu hướng*
+- [[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)]] — *vấn đề*
 - [[Radar — Bảo mật hệ thống và Đánh giá an ninh AI]] — *vấn đề*
-- [[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI]] — *vấn đề*
 - [[Radar — Bảo mật và Kiểm thử tự động bằng AI]] — *xu hướng*
 - [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]] — *vấn đề*
+- [[Radar — Bảo mật, Mạng & Công cụ tiện ích]] — *vấn đề*
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]] — *vấn đề*
+- [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust]] — *xu hướng*
 - [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]] — *xu hướng*
 - [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]] — *xu hướng*
-- [[Radar — Công cụ Lập trình AI và Coding Agents]] — *xu hướng*
-- [[Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển]] — *xu hướng*
-- [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]] — *xu hướng*
 - [[Radar — Công cụ Lập trình, Quản lý Dự án và Phát triển Web Hiệu năng cao]] — *xu hướng*
+- [[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động]] — *vấn đề*
 - [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]] — *xu hướng*
 - [[Radar — Công cụ lập trình & Quản lý dự án thế hệ mới]] — *xu hướng*
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]] — *xu hướng*
+- [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin]] — *xu hướng*
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]] — *vấn đề*
-- [[Radar — Công cụ phát triển Web và Trình biên dịch hiệu năng cao]] — *xu hướng*
 - [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao]] — *xu hướng*
-- [[Radar — Công cụ và Môi trường làm việc cho Lập trình viên AI]] — *xu hướng*
 - [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]] — *xu hướng*
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] — *xu hướng*
 - [[Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent]] — *xu hướng*
+- [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]] — *xu hướng*
 - [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]] — *xu hướng*
+- [[Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng]] — *vấn đề*
 - [[Radar — Hạ tầng & Framework phát triển phần mềm]] — *vấn đề*
+- [[Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp]] — *vấn đề*
 - [[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent]] — *xu hướng*
 - [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]] — *xu hướng*
-- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]] — *xu hướng*
+- [[Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]] — *xu hướng*
 - [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]] — *xu hướng*
-- [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]] — *xu hướng*
-- [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust]] — *xu hướng*
 - [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]] — *xu hướng*
+- [[Radar — Hệ sinh thái Kỹ năng cho AI Agent (Agent Skills Ecosystem)]] — *xu hướng*
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]] — *xu hướng*
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent]] — *xu hướng*
-- [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust]] — *xu hướng*
-- [[Radar — Hệ điều hành & Khung điều phối AI Agent]] — *xu hướng*
+- [[Radar — Hệ sinh thái và Framework phát triển AI Agent]] — *xu hướng*
+- [[Radar — Hệ sinh thái và Khung phát triển AI Agent]] — *xu hướng*
 - [[Radar — Hệ điều hành và Khung quản lý AI Agent]] — *xu hướng*
 - [[Radar — Hệ điều hành và Khung điều phối AI Agent]] — *xu hướng*
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]] — *xu hướng*
 - [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent]] — *xu hướng*
-- [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)]] — *xu hướng*
-- [[Radar — Nền tảng và Framework Phát triển AI Agent]] — *xu hướng*
-- [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent]] — *xu hướng*
-- [[Radar — Môi trường phát triển, Terminal và Hệ thống kiểm soát phiên bản thế hệ mới]] — *xu hướng*
-- [[Radar — Nền tảng tự động hóa quy trình và điều phối công việc]] — *xu hướng*
+- [[Radar — Plugin và Kỹ năng (Skills) tối ưu hóa cho Coding Agent]] — *xu hướng*
 - [[Radar — Quản lý hạ tầng & Dịch vụ Web]] — *vấn đề*
 - [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI]] — *xu hướng*
-- [[Radar — Quản lý ngữ cảnh, bộ nhớ và điều phối AI Agent (Context, Memory & Orchestration)]] — *xu hướng*
-- [[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI]] — *vấn đề*
-- [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer]] — *xu hướng*
-- [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic]] — *xu hướng*
-- [[Radar — Tài nguyên API và An toàn Bảo mật]] — *vấn đề*
-- [[Radar — Tối ưu hóa Context và Token cho AI Coding Agents]] — *xu hướng*
+- [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust]] — *xu hướng*
+- [[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)]] — *xu hướng*
+- [[Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch]] — *xu hướng*
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] — *xu hướng*
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt]] — *xu hướng*
+- [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)]] — *xu hướng*
 
 ## 🔤 Từ khoá nổi bật (21 ngày · định lượng, 0 LLM)
 
-- **Models** · 331×
-- **Learning** · 261×
-- **Language** · 222×
-- **LLM** · 186×
-- **Agents** · 166×
-- **Language Models** · 158×
-- **AI** · 156×
-- **Generation** · 146×
-- **Reasoning** · 127×
-- **Model** · 125×
-- **Large** · 124×
-- **Detection** · 119×
-- **Agentic** · 108×
-- **Large Language** · 105×
-- **Framework** · 102×
-- **LLMs** · 101×
-- **Agent** · 90×
-- **Evaluation** · 88×
-- **Multimodal** · 84×
-- **Code** · 80×
-- **Data** · 77×
-- **Benchmark** · 77×
-- **Video** · 70×
-- **Beyond** · 70×
-- **Software** · 68×
+- **Models** · 339×
+- **Learning** · 263×
+- **Language** · 226×
+- **Agents** · 194×
+- **LLM** · 182×
+- **AI** · 160×
+- **Model** · 152×
+- **Language Models** · 150×
+- **Reasoning** · 141×
+- **Generation** · 140×
+- **Framework** · 122×
+- **Large** · 120×
+- **Detection** · 112×
+- **LLMs** · 107×
+- **Agentic** · 100×
+- **Large Language** · 100×
+- **Data** · 96×
+- **Code** · 93×
+- **Evaluation** · 92×
+- **Agent** · 92×
+- **Multimodal** · 90×
+- **Benchmark** · 89×
+- **Beyond** · 77×
+- **Optimization** · 73×
+- **Prediction** · 72×

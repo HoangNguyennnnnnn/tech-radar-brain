@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-13
-status: draft
 source_count: 4
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-13
 ---
 
 # Hạ tầng trung tâm dữ liệu: Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El — Chi tiết

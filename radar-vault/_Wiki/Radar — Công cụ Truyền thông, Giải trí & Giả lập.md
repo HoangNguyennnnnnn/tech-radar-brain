@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-04'
+updated: '2026-09-17'
 ---
 
 # Công cụ Truyền thông, Giải trí & Giả lập
@@ -40,6 +40,7 @@ updated: '2026-09-04'
 - [[2026-08-04_radar_HarbourMastersLighthouse|HarbourMasters/Lighthouse]] · [link](https://github.com/HarbourMasters/Lighthouse)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Đa phương tiện & Truyền thông]]
 - [[Radar — Công cụ Đa phương tiện và Trình giả lập]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng]]

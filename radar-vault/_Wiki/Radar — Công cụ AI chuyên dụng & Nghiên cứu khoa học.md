@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-09-08'
+updated: '2026-09-15'
 ---
 
 # Công cụ AI chuyên dụng & Nghiên cứu khoa học
@@ -47,6 +47,9 @@ updated: '2026-09-08'
 - [[2026-09-06_radar_jihe520MathModelAgent|jihe520/MathModelAgent]] · [link](https://github.com/jihe520/MathModelAgent)
 
 ## Liên quan
+- [[Radar — Công cụ nghiên cứu, Phân tích & Tiện ích chuyên dụng]]
+- [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI]]
+- [[Radar — Khoa học, Di truyền học & Công cụ Tìm kiếm Observability]]
 - [[Radar — Nghiên cứu và Phát triển Mô hình AI]]
 - [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]]
 - [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]

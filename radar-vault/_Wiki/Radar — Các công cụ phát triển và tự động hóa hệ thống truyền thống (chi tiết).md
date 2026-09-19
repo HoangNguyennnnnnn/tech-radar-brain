@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-28
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: '2026-09-14'
 ---
 
 # Các công cụ phát triển và tự động hóa hệ thống truyền thống — Chi tiết
@@ -30,3 +34,6 @@ Bên cạnh làn sóng AI, các công cụ hạ tầng và khung phát triển p
 - [[2026-07-28_radar_jenkinscijenkins|jenkinsci/jenkins]] · [link](https://github.com/jenkinsci/jenkins)
 - [[2026-07-27_radar_microsoftinshellisense|microsoft/inshellisense]] · [link](https://github.com/microsoft/inshellisense)
 - [[2026-07-27_radar_facebookpyrefly|facebook/pyrefly]] · [link](https://github.com/facebook/pyrefly)
+
+## Liên quan
+- [[Radar — Công cụ Lập trình & Framework Hiệu năng cao (High-Performance Developer Tools &]]

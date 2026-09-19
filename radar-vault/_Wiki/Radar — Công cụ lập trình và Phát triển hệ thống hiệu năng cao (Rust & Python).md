@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-28'
+updated: '2026-09-14'
 ---
 
 # Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)
@@ -41,6 +41,7 @@ updated: '2026-07-28'
 - [[2026-07-26_radar_oxc-projectoxc|oxc-project/oxc]] · [link](https://github.com/oxc-project/oxc)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình & Framework Hiệu năng cao (High-Performance Developer Tools &]]
 - [[Radar — Các công cụ phát triển và tự động hóa hệ thống truyền thống]]
 - [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]

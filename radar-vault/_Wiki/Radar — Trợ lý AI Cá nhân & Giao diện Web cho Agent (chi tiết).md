@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-08-03'
+updated: '2026-09-18'
 ---
 
 # Trợ lý AI Cá nhân & Giao diện Web cho Agent — Chi tiết
@@ -32,4 +32,5 @@ updated: '2026-08-03'
 - [[2026-07-29_radar_moeru-aiairi|moeru-ai/airi]] · [link](https://github.com/moeru-ai/airi)
 
 ## Liên quan
+- [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)]]
 - [[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa]]

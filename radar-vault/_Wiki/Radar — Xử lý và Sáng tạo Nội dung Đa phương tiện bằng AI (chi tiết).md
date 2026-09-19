@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-06'
+updated: '2026-09-14'
 ---
 
 # Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI — Chi tiết
@@ -32,4 +32,5 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_PDFMathTranslatePDFMathTransla|PDFMathTranslate/PDFMathTranslate]] · [link](https://github.com/PDFMathTranslate/PDFMathTranslate)
 
 ## Liên quan
+- [[Radar — AI Đa phương tiện- Âm thanh, Giọng nói & Âm nhạc (Multimodal AI- Audio, Voice &]]
 - [[Radar — AI và Tạo Nội dung Đa phương tiện]]

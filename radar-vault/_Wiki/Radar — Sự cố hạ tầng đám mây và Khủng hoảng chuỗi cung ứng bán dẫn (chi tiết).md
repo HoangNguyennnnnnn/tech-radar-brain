@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-17
-status: draft
 source_count: 3
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-07-17
 ---
 
 # Sự cố hạ tầng đám mây và Khủng hoảng chuỗi cung ứng bán dẫn — Chi tiết

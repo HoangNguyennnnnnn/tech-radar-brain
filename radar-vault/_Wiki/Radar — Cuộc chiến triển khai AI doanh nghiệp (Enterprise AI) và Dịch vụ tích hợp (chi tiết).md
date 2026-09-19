@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-07-16
-status: draft
 source_count: 5
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-07-16
 ---
 
 # Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp — Chi tiết

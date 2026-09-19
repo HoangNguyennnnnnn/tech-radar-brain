@@ -3,7 +3,7 @@ aliases:
 - Chính sách công nghệ
 - Dự án hạ tầng
 source_count: 18
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

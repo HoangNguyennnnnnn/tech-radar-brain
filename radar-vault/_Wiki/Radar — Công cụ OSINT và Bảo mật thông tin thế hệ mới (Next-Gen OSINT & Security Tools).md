@@ -26,7 +26,7 @@ updated: 2026-09-19
 
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở|Web-Check]] và Blackbird cung cấp giải pháp tình báo nguồn mở (OSINT) mạnh mẽ để phân tích website và truy vết tài khoản người dùng qua email/username.
 - Legendary OSINT đóng vai trò là danh mục tài nguyên tổng hợp khổng lồ phục vụ cho giới điều tra gian lận, phân tích mã độc và KYC/AML.
-- Pangolin kết hợp giải pháp VPN và reverse proxy dựa trên WireGuard để thiết lập kết nối an toàn xuyên qua các tường lửa hạn chế.
+- [[Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp|Pangolin]] kết hợp giải pháp VPN và reverse proxy dựa trên WireGuard để thiết lập kết nối an toàn xuyên qua các tường lửa hạn chế.
 - witr giải quyết câu hỏi "Tại sao tiến trình này lại chạy?" bằng cách truy vết chuỗi nguyên nhân khởi chạy của bất kỳ tiến trình, cổng mạng hay container nào.
 - Blackbird là công cụ OSINT mạnh mẽ hỗ trợ tìm kiếm tài khoản theo username và email trên hơn 600 nền tảng, tích hợp phân tích hồ sơ bằng AI miễn phí.
 - Legendary OSINT tổng hợp danh sách đồ sộ các công cụ và tài nguyên [[Radar — Bảo mật, OSINT & Công cụ Hacking|OSINT]] phục vụ cho điều tra gian lận, phân tích [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] và tình báo an ninh mạng.
@@ -45,6 +45,7 @@ updated: 2026-09-19
 - [[2026-08-07_radar_AdventDevInckudu|AdventDevInc/kudu]] · [link](https://github.com/AdventDevInc/kudu)
 
 ## Liên quan
+- [[Radar — Công cụ và Nền tảng Giám sát & Cảnh báo]]
 - [[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động]]
 - [[Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)]]
 - [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động]]

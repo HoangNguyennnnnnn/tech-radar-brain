@@ -1,6 +1,6 @@
 ---
 source_count: 32
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

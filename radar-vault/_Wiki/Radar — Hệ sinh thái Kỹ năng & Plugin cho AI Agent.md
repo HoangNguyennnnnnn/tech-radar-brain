@@ -6,6 +6,7 @@ aliases:
 - TeamAI
 - NotFair Plugin
 - Agent Skills
+- Codex
 source_count: 6
 status: draft
 tags:
@@ -14,20 +15,20 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-11'
+updated: '2026-09-14'
 ---
 
 # Hệ sinh thái Kỹ năng & Plugin cho AI Agent
 
-> 📈 Xu hướng · 6 nguồn · 🗓 🆕 Mới 2026-09-11
+> 📈 Xu hướng · 6 nguồn · 🗓 🔄 Cập nhật 2026-09-13
 
 ## Điểm chính
 
-- Vercel ra mắt công cụ CLI `skills` (`npx skills`) hỗ trợ cài đặt và sử dụng các kỹ năng mở cho các AI Agent như Claude Code, Cursor, Codex.
-- Kho lưu trữ kỹ năng (Skill Store) của anbeime tổng hợp hơn 245 kỹ năng từ các đội ngũ hàng đầu như Anthropic, Vercel, Cloudflare, Google Labs.
-- NotFair Plugin cung cấp các kỹ năng chuyên sâu về SEO, GEO (tối ưu hóa công cụ tạo câu trả lời bằng AI) và Marketing cho AI Agent thay vì các prompt chung chung.
-- OpenAI Plugins (thay thế cho kho lưu trữ Skills cũ đã bị khai tử) cung cấp các ví dụ tích hợp Codex với Figma, Notion, iOS/macOS/Web apps.
-- Tencent giới thiệu `teamai-cli` giúp quản lý tập trung kỹ năng, quy tắc, MCP và tri thức của AI Agent trong nội bộ doanh nghiệp hoặc đội ngũ.
+- Vercel phát hành `skills` CLI (`npx skills`) hỗ trợ cài đặt và sử dụng kỹ năng cho hơn 75 tác nhân AI bao gồm Claude Code, Codex, Cursor.
+- Dự án `anbeime/skill` xây dựng cửa hàng kỹ năng AI Agent toàn diện, tự động cập nhật từ GitHub và sao lưu 100% các gói kỹ năng gốc.
+- `NotFair Plugin` cung cấp các kỹ năng tiếp thị, SEO và GEO (Generative Engine Optimization) thực tế cho các tác nhân AI.
+- Tencent giới thiệu `teamai-cli` giúp các đội ngũ quản lý tập trung kỹ năng, quy tắc, MCP và kiến thức dùng chung cho AI Agent.
+- OpenAI duy trì kho lưu trữ plugin Codex mẫu hỗ trợ tích hợp sâu với Figma, Notion, Expo và các quy trình phát triển ứng dụng.
 
 ## Chi tiết
 
@@ -42,6 +43,7 @@ updated: '2026-09-11'
 - [[2026-09-08_radar_openaiskills|openai/skills]] · [link](https://github.com/openai/skills)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent (chi tiết)]]
-- [[Radar — Agent Skills và Công cụ Phát triển AI]]
-- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
+- [[Radar — Hệ sinh thái Kỹ năng cho AI Agent (Agent Skills Ecosystem)]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
+- [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]]
+- [[Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)]]

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-09-08
+updated: '2026-09-17'
 ---
 
 # AI Coding Agents & Công cụ hỗ trợ lập trình — Chi tiết
@@ -16,7 +16,7 @@ updated: 2026-09-08
 
 ## Tổng hợp đầy đủ
 
-Các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] đang chuyển dịch từ việc chỉ hỗ trợ viết code sang khả năng tự vận hành toàn bộ vòng đời dự án. Các dự án như **Claude Code**, **OpenCode** và **[[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)|LazyCodex]]** cung cấp môi trường để AI hiểu codebase, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi. Điểm nhấn quan trọng là **MCP (Model Context Protocol)**, cho phép AI kết nối trực tiếp với các công cụ như [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|Blender]] ([[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|blender]]-mcp), [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|KiCAD]] (Konnect), hoặc các hệ thống tài liệu (Context7). Các nền tảng như **LoopX** và **Loop Engineering** tập trung vào việc quản trị các tác vụ dài hạn, đảm bảo tính bền vững và khả năng kiểm soát của con người trong các quy trình tự động.
+Các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] đang chuyển dịch từ việc chỉ hỗ trợ viết code sang khả năng tự vận hành toàn bộ vòng đời dự án. Các dự án như **Claude Code**, **OpenCode** và **[[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)|LazyCodex]]** cung cấp môi trường để AI hiểu codebase, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi. Điểm nhấn quan trọng là **MCP (Model Context Protocol)**, cho phép AI kết nối trực tiếp với các công cụ như [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|Blender]] ([[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|blender]]-mcp), [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|KiCAD]] ([[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|Konnect]]), hoặc các hệ thống tài liệu (Context7). Các nền tảng như **LoopX** và **Loop Engineering** tập trung vào việc quản trị các tác vụ dài hạn, đảm bảo tính bền vững và khả năng kiểm soát của con người trong các quy trình tự động.
 
 ## Nguồn (15)
 - [[2026-09-08_radar_KnockOutEZwigolo|KnockOutEZ/wigolo]] · [link](https://github.com/KnockOutEZ/wigolo)
@@ -34,3 +34,6 @@ Các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding
 - [[2026-09-07_radar_nolabs-ainono|nolabs-ai/nono]] · [link](https://github.com/nolabs-ai/nono)
 - [[2026-09-06_radar_upstashcontext7|upstash/context7]] · [link](https://github.com/upstash/context7)
 - [[2026-09-06_radar_huangruitengloopx|huangruiteng/loopx]] · [link](https://github.com/huangruiteng/loopx)
+
+## Liên quan
+- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa]]

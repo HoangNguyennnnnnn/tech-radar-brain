@@ -3,7 +3,7 @@ aliases:
 - Nghiên cứu học thuật
 - Kỹ thuật tối ưu hóa AI
 source_count: 10
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

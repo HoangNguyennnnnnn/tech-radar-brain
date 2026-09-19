@@ -28,7 +28,7 @@ updated: '2026-08-05'
 - NautilusTrader là công cụ giao dịch đa tài sản viết bằng Rust với kiến trúc hướng sự kiện xác định (deterministic event-driven).
 - Polar là nền tảng thanh toán (billing) thiết kế riêng cho kỷ nguyên AI, hỗ trợ tính phí theo token, lượt chạy agent và tài nguyên tính toán.
 - Shadowbroker là nền tảng tình báo địa không gian thời gian thực (OSINT) tổng hợp hơn 60 nguồn dữ liệu trực tiếp.
-- SpiderFoot tự động hóa OSINT phục vụ tình báo đe dọa an ninh mạng và lập bản đồ bề mặt tấn công với hơn 200 mô-đun tích hợp.
+- [[Radar — An ninh mạng, OSINT & Quản trị Hệ thống (Cybersecurity, OSINT & System Admin)|SpiderFoot]] tự động hóa OSINT phục vụ tình báo đe dọa an ninh mạng và lập bản đồ bề mặt tấn công với hơn 200 mô-đun tích hợp.
 - Snipe-IT phát hành phiên bản chạy trên Laravel 12 hỗ trợ quản lý tài sản và giấy phép CNTT mã nguồn mở.
 - Seerr là trình quản lý yêu cầu và khám phá phương tiện truyền thông mã nguồn mở tích hợp với Jellyfin, Plex và Emby.
 - FaceSwap là công cụ học sâu mã nguồn mở hỗ trợ nhận dạng và hoán đổi khuôn mặt trong ảnh và video.

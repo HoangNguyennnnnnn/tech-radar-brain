@@ -33,6 +33,8 @@ updated: 2026-09-19
 - **Superset** và **Proliferate** sử dụng cơ chế cô lập nhánh bằng [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|Git Worktree]] để ngăn các AI Agent can thiệp lẫn nhau khi xử lý nhiều nhiệm vụ cùng lúc.
 - **Traycer** đóng vai trò là trung tâm điều phối (Nerve Center) cho phép các AI Agent giao tiếp chéo (agent-to-agent) và chia sẻ bộ nhớ chung.
 - **Cloudflare OS** là môi trường năng suất AI chạy trên Cloudflare Workers, tích hợp khung bảo mật Gatekeepers để kiểm soát an toàn cho các ứng dụng và agent.
+- Xu hướng chuyển dịch từ các IDE truyền thống sang các IDE chuyên biệt cho AI Agent ([[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Agentic IDE]]) hỗ trợ chạy song song hàng trăm tác vụ.
+- **Superset** và **Proliferate** sử dụng cơ chế cô lập nhánh bằng [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|Git Worktree]] để ngăn các AI Agent can thiệp lẫn nhau khi xử lý nhiều nhiệm vụ cùng lúc.
 
 ## Chi tiết
 
@@ -48,4 +50,6 @@ updated: 2026-09-19
 ## Liên quan
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
+- [[Radar — Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments &]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

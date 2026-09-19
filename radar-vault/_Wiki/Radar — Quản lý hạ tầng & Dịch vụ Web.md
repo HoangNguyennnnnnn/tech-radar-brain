@@ -26,7 +26,7 @@ updated: '2026-09-10'
 - Nhu cầu về các công cụ tìm kiếm và quan sát ([[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu|observability]]) hiệu năng cao trên cloud (Quickwit).
 - Các giải pháp thay thế trình duyệt ([[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent|Lightpanda]], Camoufox) được thiết kế riêng cho AI Agent để vượt qua các rào cản bot detection.
 - Sự phổ biến của các kho lưu trữ kiến thức (System Design Primer) và các bộ sưu tập workflow (n8n) giúp chuẩn hóa quy trình kỹ thuật.
-- Các ứng dụng bảo mật và quyền riêng tư (Notesnook) ngày càng được chú trọng trong bối cảnh dữ liệu cá nhân bị khai thác.
+- Các ứng dụng bảo mật và quyền riêng tư ([[Radar — Quản lý Dữ liệu, Ghi chú & Đồng bộ hóa Local-First|Notesnook]]) ngày càng được chú trọng trong bối cảnh dữ liệu cá nhân bị khai thác.
 
 ## Chi tiết
 

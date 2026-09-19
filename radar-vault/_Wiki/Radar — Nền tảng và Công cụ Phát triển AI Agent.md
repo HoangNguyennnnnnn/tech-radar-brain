@@ -3,7 +3,14 @@ aliases:
 - Orca
 - SkillOpt
 - OpenCodeReview
-source_count: 15
+- AI Agent
+- Agent OS
+- Claude Code
+- OpenAI
+- Gemini
+- Nango
+- Open Source
+source_count: 30
 status: draft
 tags:
 - type/radar
@@ -11,26 +18,41 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-11'
+updated: '2026-09-17'
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
 
-> 📄 Thông tin · 15 nguồn · 🗓 🆕 Mới 2026-07-24
+> 📄 Thông tin · 30 nguồn · 🗓 🔄 Cập nhật 2026-09-17
 
 ## Điểm chính
 
-- Nhiều công cụ mới tập trung vào việc xây dựng, quản lý và tối ưu hóa các [[AI Agent]], đặc biệt trong lĩnh vực lập trình.
-- Các nền tảng như Pi, jcode, và Orca cung cấp môi trường tương tác, công cụ và khả năng điều phối nhiều agent song song.
-- Xu hướng phát triển các "kỹ năng" (skills) cho agent, cho phép chúng thực hiện các tác vụ phức tạp và tích hợp với nhiều ứng dụng.
-- Giao thức [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]] ([[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Model Context Protocol]]) nổi lên như một tiêu chuẩn để các agent tương tác với công cụ và dữ liệu.
-- Các công cụ AI hỗ trợ quy trình phát triển phần mềm như đánh giá code, theo dõi code do AI tạo ra, và phát triển dựa trên đặc tả.
+- Các nền tảng và framework mới đang nổi lên để xây dựng và quản lý các AI Agent, tập trung vào khả năng tự động hóa, tích hợp, và quản lý quy trình làm việc phức tạp.
+- Nhiều dự án nhấn mạnh vào việc cung cấp các "skills" hoặc "plugins" để mở rộng khả năng của AI Agent, cho phép chúng tương tác với các API, công cụ, và dữ liệu bên ngoài.
+- Các công cụ mới như OpenCodeReview, PentAGI, và Orca tập trung vào việc nâng cao hiệu suất, bảo mật, và khả năng tự động hóa cho các tác vụ chuyên biệt như đánh giá mã nguồn, kiểm thử thâm nhập, và nghiên cứu sâu.
+- Xu hướng tích hợp AI vào các quy trình làm việc hiện có, từ phát triển phần mềm đến quản lý [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] và nghiên cứu.
+- Việc quản lý và chia sẻ "trí nhớ" (memory) cho các AI Agent đang trở thành một lĩnh vực quan trọng, giúp chúng duy trì ngữ cảnh và học hỏi theo thời gian.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)|Nền tảng và Công cụ Phát triển AI Agent — chi tiết]]
 
-## Nguồn (15)
+## Nguồn (30)
+- [[2026-09-17_radar_RightNow-AIopenfang|RightNow-AI/openfang]] · [link](https://github.com/RightNow-AI/openfang)
+- [[2026-09-17_radar_Jeffallanclaude-skills|Jeffallan/claude-skills]] · [link](https://github.com/Jeffallan/claude-skills)
+- [[2026-09-17_radar_pacifioatlas|pacifio/atlas]] · [link](https://github.com/pacifio/atlas)
+- [[2026-09-16_radar_rlaopeoh-my-hermes|rlaope/oh-my-hermes]] · [link](https://github.com/rlaope/oh-my-hermes)
+- [[2026-09-16_radar_danny-avilaLibreChat|danny-avila/LibreChat]] · [link](https://github.com/danny-avila/LibreChat)
+- [[2026-09-16_radar_NangoHQnango|NangoHQ/nango]] · [link](https://github.com/NangoHQ/nango)
+- [[2026-09-15_radar_zeroclaw-labszeroclaw|zeroclaw-labs/zeroclaw]] · [link](https://github.com/zeroclaw-labs/zeroclaw)
+- [[2026-09-15_radar_mattpocockdictionary-of-ai-cod|mattpocock/dictionary-of-ai-coding]] · [link](https://github.com/mattpocock/dictionary-of-ai-coding)
+- [[2026-09-15_radar_microsoftAI-Engineering-Coach|microsoft/AI-Engineering-Coach]] · [link](https://github.com/microsoft/AI-Engineering-Coach)
+- [[2026-09-15_radar_tech-leads-clubagent-skills|tech-leads-club/agent-skills]] · [link](https://github.com/tech-leads-club/agent-skills)
+- [[2026-09-15_radar_alibabaopen-code-review|alibaba/open-code-review]] · [link](https://github.com/alibaba/open-code-review)
+- [[2026-09-15_radar_TencentCloudTencentDB-Agent-Me|TencentCloud/TencentDB-Agent-Memory]] · [link](https://github.com/TencentCloud/TencentDB-Agent-Memory)
+- [[2026-09-15_radar_ColeMurraybackground-agents|ColeMurray/background-agents]] · [link](https://github.com/ColeMurray/background-agents)
+- [[2026-09-14_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
+- [[2026-09-14_radar_vxcontrolpentagi|vxcontrol/pentagi]] · [link](https://github.com/vxcontrol/pentagi)
 - [[2026-07-24_radar_can1357oh-my-pi|can1357/oh-my-pi]] · [link](https://github.com/can1357/oh-my-pi)
 - [[2026-07-24_radar_earendil-workspi|earendil-works/pi]] · [link](https://github.com/earendil-works/pi)
 - [[2026-07-24_radar_Fission-AIOpenSpec|Fission-AI/OpenSpec]] · [link](https://github.com/Fission-AI/OpenSpec)
@@ -48,20 +70,8 @@ updated: '2026-09-11'
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 
 ## Liên quan
-- [[Radar — Khung phát triển & Môi trường thực thi AI Agent]]
-- [[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent]]
-- [[Radar — Nền tảng và Framework Phát triển AI Agent]]
-- [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent]]
-- [[Radar — Hệ điều hành & Nền tảng quản lý AI Agent]]
-- [[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)]]
-- [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)]]
-- [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)]]
-- [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]]
-- [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
-- [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)]]
-- [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &]]
-- [[Radar — Khung phát triển & Kỹ năng cho AI Agent]]
-- [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]
-- [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
-- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
+- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI]]
+- [[Radar — Công cụ và Nền tảng Tích hợp & API]]
+- [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent (chi tiết)]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent (chi tiết)]]
+- [[Radar — Agent Skills và Công cụ Phát triển AI]]

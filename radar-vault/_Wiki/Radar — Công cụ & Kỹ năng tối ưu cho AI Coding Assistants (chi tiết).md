@@ -16,7 +16,7 @@ updated: 2026-08-29
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)|agentmemory]]**: Giải pháp bộ nhớ vĩnh viễn cho Claude Code, Cursor, Gemini CLI... dựa trên công cụ iii, kết hợp chấm điểm độ tin cậy, vòng đời thông tin và tìm kiếm lai (hybrid search).
+- **[[Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)|agentmemory]]**: Giải pháp bộ nhớ vĩnh viễn cho Claude Code, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI... dựa trên công cụ iii, kết hợp chấm điểm độ tin cậy, vòng đời thông tin và tìm kiếm lai (hybrid search).
 - **Context Engineering Kit (CEK)**: Bộ kỹ năng Claude Code tập trung vào kỹ thuật ngữ cảnh hiệu quả về token, sử dụng các sub-agent định hướng lệnh thay vì nạp thông tin chung chung.
 - **BrowserSkill (Tencent)**: Cho phép AI agent mượn các tab trình duyệt đã đăng nhập của người dùng để thực hiện tác vụ, hỗ trợ cơ chế human-in-the-loop khi gặp captcha hoặc xác nhận bảo mật.
 - **Luvus**: Trung tâm điều khiển cho AI agent, hỗ trợ quản lý workspace, chia pane/tab, theo dõi trạng thái hoạt động, chi phí token của agent và tích hợp Git worktree để điều phối tác vụ song song.

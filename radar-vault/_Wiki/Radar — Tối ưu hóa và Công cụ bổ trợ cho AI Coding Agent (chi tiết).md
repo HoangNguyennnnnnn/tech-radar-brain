@@ -34,6 +34,8 @@ Làn sóng phát triển phần mềm dựa trên AI (AI-driven development) đa
 - **Orca (bài 58):** Môi trường phát triển Agentic (ADE) hỗ trợ chạy song song một fleet (hạm đội) các agent trên các worktree cô lập để lập trình viên so sánh, đánh giá và gộp (merge) kết quả tối ưu nhất.
 - **Hệ sinh thái kỹ năng (bài 45, 55):** Cung cấp các kỹ năng đóng gói sẵn (như liên kết GitHub, Slack, Linear) giúp AI Agent thực hiện các hành động thực tế thay vì chỉ tạo văn bản đơn thuần.
 ---
+Làn sóng phát triển phần mềm dựa trên AI (AI-driven development) đang chuyển dịch mạnh mẽ sang mô hình Agentic (tự trị). Các công cụ trong nhóm này tập trung vào việc tối ưu hóa quy trình làm việc của lập trình viên khi tương tác với các AI Agent hàng đầu hiện nay như [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Claude Code]], [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Cursor]], [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]], và [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|OpenCode]].
+- **[[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Memanto]] (bài 32):** Giải quyết điểm yếu mất trí nhớ của AI Agent bằng cách xây dựng một "agent bộ nhớ" chạy hoàn toàn cục bộ trên máy (qua Docker + Ollama), không cần cơ sở dữ liệu vector hay API key, giúp Agent duy trì ngữ cảnh qua nhiều phiên làm việc.
 
 ## Nguồn (18)
 - [[2026-07-27_radar_heygen-comhyperframes|heygen-com/hyperframes]] · [link](https://github.com/heygen-com/hyperframes)

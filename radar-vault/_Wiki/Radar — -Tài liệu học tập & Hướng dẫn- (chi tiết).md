@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-08-07
+updated: '2026-09-14'
 ---
 
 # <Tài liệu học tập & Hướng dẫn> — Chi tiết
@@ -22,3 +22,6 @@ Các tài liệu này đóng vai trò là "bộ não" cho người học. **Syst
 - [[2026-08-06_radar_iam-veeramallaaws-devops-zero-|iam-veeramalla/aws-devops-zero-to-hero]] · [link](https://github.com/iam-veeramalla/aws-devops-zero-to-hero)
 - [[2026-08-06_radar_didililiai-agents-from-zero|didilili/ai-agents-from-zero]] · [link](https://github.com/didilili/ai-agents-from-zero)
 - [[2026-08-05_radar_donnemartinsystem-design-prime|donnemartin/system-design-primer]] · [link](https://github.com/donnemartin/system-design-primer)
+
+## Liên quan
+- [[Radar — Tài liệu, Học tập & Cơ hội Nghề nghiệp (Educational Resources, System Design &]]

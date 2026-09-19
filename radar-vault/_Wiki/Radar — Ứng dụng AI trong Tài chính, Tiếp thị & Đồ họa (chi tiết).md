@@ -17,7 +17,7 @@ updated: '2026-08-12'
 ## Tổng hợp đầy đủ
 
 - **AiToEarn**: Công cụ tiếp thị nội dung AI dành cho công ty một thành viên (OPC) và nhà sáng tạo, hỗ trợ tự động hóa việc tạo, phân phối và kiếm tiền trên các nền tảng lớn (TikTok, YouTube, Rednote, X, v.v.). Phiên bản 2.5 (tháng 6/2026) nâng cấp cấu hình Relay phân tách giữa Server Relay (ủy quyền nền tảng) và AI Relay (mô hình AI).
-- **daily_stock_analysis**: Hệ thống phân tích cổ phiếu thông minh hỗ trợ các thị trường A-share, Hồng Kông, Mỹ, Nhật Bản, Hàn Quốc, Đài Loan. Hệ thống tự động tổng hợp dữ liệu K-line, tin tức, mạng xã hội và đẩy "Bảng điều khiển quyết định" đến WeChat, Lark, Telegram, Discord, Slack hoặc Email thông qua GitHub Actions hoặc Docker.
+- **daily_stock_analysis**: Hệ thống phân tích cổ phiếu thông minh hỗ trợ các thị trường [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|A-share]], Hồng Kông, Mỹ, Nhật Bản, Hàn Quốc, Đài Loan. Hệ thống tự động tổng hợp dữ liệu K-line, tin tức, mạng xã hội và đẩy "Bảng điều khiển quyết định" đến WeChat, Lark, Telegram, Discord, Slack hoặc Email thông qua GitHub Actions hoặc Docker.
 - **TradingAgents**: Khung giao dịch tài chính đa tác nhân (Multi-Agents LLM). Bản cập nhật v0.3.1 sửa lỗi lọc dữ liệu Alpha Vantage, cải thiện an toàn định tuyến đồ thị, hỗ trợ các nguồn phân tích tâm lý tiền số và tích hợp các mô hình mới như Claude Sonnet 5 / [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Fable 5]].
 - **Next AI Draw.io**: Ứng dụng Next.js tích hợp khả năng AI vào sơ đồ draw.io, cho phép người dùng vẽ các kiến trúc phức tạp (như Transformer, quy trình RAG) bằng cách trò chuyện trực tiếp với AI.
 

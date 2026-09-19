@@ -23,7 +23,7 @@ updated: '2026-07-28'
 - **Sự cố Grok Build của SpaceX**: SpaceX (công ty mẹ của xAI/Grok) đã phải mở nguồn công cụ Grok Build CLI trên GitHub sau khi các nhà nghiên cứu phát hiện công cụ này tự động đóng gói toàn bộ kho lưu trữ mã nguồn (repositories) của người dùng thành Git Bundles và tải lên Google Cloud. Elon Musk đã cam kết xóa toàn bộ dữ liệu đã thu thập trước đó.
 - **Các nghiên cứu đánh giá Agent**:
   - Nghiên cứu *Set-shifting* (arXiv:2607.13396) đánh giá khả năng thích ứng của LLM agent khi độ tin cậy của các công cụ thay đổi ngầm trong phiên làm việc.
-  - Benchmark *STOCKTAKE* (arXiv:2607.13618) đo lường khoảng cách giữa nhận thức và hành động của các agent (như Claude Sonnet 5, GPT-5.4, [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]]-Pro, Grok 4.5) trong chuỗi cung ứng 26 tuần.
+  - [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] *STOCKTAKE* (arXiv:2607.13618) đo lường khoảng cách giữa nhận thức và hành động của các agent (như Claude Sonnet 5, GPT-5.4, [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]]-Pro, Grok 4.5) trong chuỗi cung ứng 26 tuần.
   - Hạ tầng *AgentCompass* ([[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)|arXiv]]:2607.13705) cung cấp khung đánh giá mã nguồn mở, thống nhất cho các năng lực của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI agent]].
 
 ---

@@ -42,9 +42,7 @@ updated: '2026-07-24'
 - [[DeFi]]
 - Stablecoin
 
-
-type: Concept
-summary: Tiền mã hóa là một lĩnh vực năng động kết hợp nhiều ngành.
+Tiền mã hóa là một lĩnh vực năng động kết hợp nhiều ngành.
 
 Cryptocurrency (Tiền mã hóa) là một lĩnh vực cực kỳ năng động, kết hợp giữa công nghệ, tài chính, kinh tế học và mật mã học. Lĩnh vực này bao gồm nhiều khái niệm và công nghệ quan trọng như [[Blockchain]], [[Ví tiền mã hóa]] (ví nóng, ví lạnh, ví sàn), các loại token (stablecoin, [[NFT]]), và các nền tảng [[DeFi|tài chính phi tập trung]] ([[DeFi]]).
 

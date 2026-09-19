@@ -7,12 +7,11 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tập hợp các kết quả thực nghiệm, điểm chuẩn hiệu năng và các đánh giá mô hình trong hệ thống."
+aliases: []
 ---
 
 # Experimental Results and Scoring Performance
-
-type: experimental results / performance benchmarks
-aliases: Scoring Performance, Empirical Results, Model Benchmarks
 
 ## Liên quan
 - [[Scorers, Baselines, and Inference Benchmarks]]

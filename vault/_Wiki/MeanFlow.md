@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Định nghĩa vận tốc trung bình trong mô hình dòng chảy, nền tảng cho kỹ thuật lấy mẫu fast-forward (1-NFE) trong Flow Matching."
 ---
 
 # MeanFlow

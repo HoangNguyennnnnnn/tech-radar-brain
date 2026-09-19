@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Cung cấp góc nhìn thời gian thực về hoạt động thị trường trái phiếu Vương quốc Anh cho nhà đầu tư theo công bố từ FCA."
 ---
 
 # Thị trường Trái phiếu Vương quốc Anh (UK Bond Market)
 
-Type: Domain / Financial Infrastructure
-Summary: Cung cấp góc nhìn thời gian thực về hoạt động thị trường trái phiếu Vương quốc Anh cho nhà đầu tư lần đầu tiên, theo công bố từ [[FCA (Financial Conduct Authority)]].
+Cung cấp góc nhìn thời gian thực về hoạt động thị trường trái phiếu Vương quốc Anh cho nhà đầu tư lần đầu tiên, theo công bố từ [[FCA (Financial Conduct Authority)]].
 
 ## Tổng quan và Nguồn dữ liệu
 

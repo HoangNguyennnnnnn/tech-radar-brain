@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Các hàm mất mát và nhiệm vụ tái tạo ngữ cảnh giúp ổn định quá trình tối ưu hóa trong Latent Context Compilation."
+aliases: ["Nhiệm vụ Tái tạo Ngữ cảnh"]
 ---
 
 # Manifold Regularization và Context Reconstruction Task
 
-- Type: Phương pháp tối ưu hóa / Regularization
-- Summary: Các hàm mất mát và nhiệm vụ tái tạo ngữ cảnh giúp ổn định quá trình tối ưu hóa trong [[Latent Context Compilation]].
-- Aliases: Manifold Regularization, Nhiệm vụ Tái tạo Ngữ cảnh
+Các hàm mất mát và nhiệm vụ tái tạo ngữ cảnh giúp ổn định quá trình tối ưu hóa trong [[Latent Context Compilation]].
 
 ## Liên quan
 - [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]

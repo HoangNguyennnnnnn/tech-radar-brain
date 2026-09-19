@@ -88,9 +88,55 @@ superseded_by: ""        # (tùy chọn) trang thay thế nếu status=supersede
    MCP `list_notes` / web IngestPanel / CLI đồng bộ (tránh lệch path abs/rel theo CWD).
 2. **Phân rã 1 nguồn → 1 hoặc NHIỀU trang** liên kết chéo (concept chính + entity con). TÍCH HỢP,
    không chép. `--verify` (WiCER): probe→pin fact mất→recompile, chống mất fact.
+   **Tuân theo quy tắc phân rã §4.1.1 dưới đây.**
 3. Gắn cờ `> ⚠️ Mâu thuẫn:` nếu trái claim cũ (KHÔNG ghi đè im lặng).
 4. Cập nhật `index.md`; append `log.md`: `## [YYYY-MM-DD] ingest | <nguồn>`.
 5. Error Book nhét luật (lỗi lặp trước) vào compile prompt → LLM ngừng lặp lỗi.
+
+#### 4.1.1. QUY TẮC PHÂN RÃ NGUỒN (Decomposition Standard)
+
+> Triết lý: **Concept-level granularity** — không quá mịn (statement), không quá thô (monolith).
+> Cơ sở: Proposition Chunking (Chen 2024), HiRAG (ACL 2025), Multi-granularity Extraction
+> (M2Edit/AAAI 2025), Zettelkasten atomicity, dữ liệu thực vault (HippoRAG→15 trang,
+> WiCER→15, MRL→8, RAGAS→2).
+
+**5 loại trang phân rã từ nguồn:**
+
+| Loại | `type` | Khi nào | Kích thước |
+|---|---|---|---|
+| **A. Anchor** (framework/method chính) | `concept` | Luôn — 1 nguồn = 1 anchor | 500–2000 từ |
+| **B. Sub-concept** (kỹ thuật con tái sử dụng) | `concept` | Concept X đáng-tra-lại từ nguồn khác | 300–1000 từ |
+| **C. Entity** (dataset/tool/org) | `entity` | Tên riêng + URL/repo | 200–800 từ |
+| **D. Update** | — | Concept **đã có** trong wiki | +1–3 đoạn |
+| **E. NOOP** | — | Quá cụ thể, chỉ có ý nghĩa trong nguồn gốc | 0 |
+
+**7 tiêu chí quyết định TÁCH hay GIỮ** (scoring ≥4 "tách" → tách riêng):
+
+1. **Reusability**: nguồn khác có thể nhắc X? (QUAN TRỌNG NHẤT)
+2. **Đã tồn tại**: X có trang rồi → UPDATE, không tạo mới
+3. **Named**: X có tên riêng (method/dataset/tool)?
+4. **Kích thước**: đủ ≥300 từ cho 1 trang?
+5. **Source count**: bao nhiêu nguồn nói về X? (1 nguồn → giữ; ≥2 → tách)
+6. **Scope**: tổng quát hay cụ thể cho nguồn?
+7. **Graph hub**: X sẽ là hub (nhiều link) hay leaf?
+
+**Sizing guide** (dựa trên thực tế vault):
+
+| Nguồn | Raw size | Wiki pages |
+|---|---|---|
+| Ngắn (≤6 trang, <50KB) | <50KB | 2–4 trang |
+| Trung (7–15 trang, 50–100KB) | 50–100KB | 5–10 trang |
+| Dài (>15 trang, >100KB) | >100KB | 8–20 trang |
+
+**Grow on demand**: bắt đầu gộp (ít trang), tách dần khi có nguồn thứ 2 nói về X.
+Mỗi trang 300–2000 từ; <300 → merge vào trang khác; >2000 → cân nhắc tách sub-concept.
+
+**Anti-patterns CẤM:**
+- ❌ 1 paper = 1 trang monolith
+- ❌ Tách theo section (Related Work ≠ concept)
+- ❌ Mỗi claim/statement = 1 trang (orphan hell)
+- ❌ Copy nguyên text (vi phạm TÍCH HỢP)
+- ❌ Tạo trang trùng trang đã có
 
 ### 4.2. QUERY (`sb wiki query`/`ask`, `--multihop` cho câu đa-hop)
 1. Đọc `index.md` trước → hybrid search (BM25+cosine+title+recency+PPR) → trang liên quan.

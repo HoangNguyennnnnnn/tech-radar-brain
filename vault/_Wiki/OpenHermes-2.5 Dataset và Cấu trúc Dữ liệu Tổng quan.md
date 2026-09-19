@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng quan về bộ dữ liệu OpenHermes-2.5, bao gồm quy mô, thành phần tập huấn và các thông số kỹ thuật trên Hugging Face."
 ---
 
 # OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan
 
-- **Type**: dataset-overview
-- **Summary**: Tổng quan về bộ dữ liệu [[OpenHermes (Dataset)]] phiên bản 2.5 với các thông số quy mô, thành phần tập huấn và phân phối dữ liệu huấn luyện mã nguồn mở.
+Tổng quan về bộ dữ liệu [[OpenHermes (Dataset)]] phiên bản 2.5 với các thông số quy mô, thành phần tập huấn và phân phối dữ liệu huấn luyện mã nguồn mở.
 
 ## Quy mô và Thông số Kỹ thuật
 [[OpenHermes (Dataset)]] (được biết đến qua [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]] và [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]) là một bộ dữ liệu quy mô lớn chuyên dùng cho các mô hình [[Large Language Model]]. 

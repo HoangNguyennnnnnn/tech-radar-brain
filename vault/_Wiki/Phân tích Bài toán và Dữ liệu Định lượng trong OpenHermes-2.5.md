@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Khảo sát các dạng bài toán định lượng, logic và thông số mô phỏng thực tế được nhúng trong cấu trúc mẫu của tập dữ liệu OpenHermes."
 ---
 
 # Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5
 
-- **Type**: data-analysis
-- **Summary**: Khảo sát các dạng bài toán định lượng, bài toán đố logic, và thông số mô phỏng thực tế được nhúng bên trong cấu trúc mẫu của [[OpenHermes (Dataset)]].
+Khảo sát các dạng bài toán định lượng, bài toán đố logic, và thông số mô phỏng thực tế được nhúng bên trong cấu trúc mẫu của [[OpenHermes (Dataset)]].
 
 ## Các Bài toán Định lượng và Logic Cơ bản
 Bên trong không gian dữ liệu của [[OpenHermes (Dataset)]], các mẫu huấn luyện bao gồm nhiều dạng bài toán định lượng và logic thực tế nhằm rèn luyện khả năng tính toán cho [[Large Language Model]]:

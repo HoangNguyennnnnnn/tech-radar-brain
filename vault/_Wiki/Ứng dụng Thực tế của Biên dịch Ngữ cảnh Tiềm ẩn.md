@@ -1,8 +1,12 @@
 ---
+aliases:
+- Ứng dụng LCC
 source_count: 1
 sources:
 - '[[2026-07-23_260221221_LatentContextCompilation|2026-07-23 260221221 LatentContextCompilation]]'
 status: draft
+summary: Phân tích việc ứng dụng Latent Context Compilation trong tối ưu hóa tài nguyên,
+  triển khai thiết bị biên và quản lý tri thức doanh nghiệp.
 tags:
 - type/concept
 type: concept
@@ -11,10 +15,7 @@ updated: '2026-07-24'
 
 # Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn
 
-- **Type**: Practical Deployment / Enterprise and On-Device Solutions
-- **Aliases**: Ứng dụng LCC, Server-Side Agents and Edge Applications
-
-Công nghệ biên dịch ngữ cảnh tiềm ẩn ([[Latent Context Compilation]]) mở ra những hướng đi mới và giải quyết các bài toán cổ điển trong việc tối ưu hóa tài nguyên phần cứng, triển khai hệ thống thông minh trên thiết bị biên (On-Device Intelligence) cũng như quản lý tri thức doanh nghiệp (Enterprise Knowledge Bases).
+Công nghệ [[Latent Context Compilation|biên dịch ngữ cảnh tiềm ẩn]] ([[Latent Context Compilation]]) mở ra những hướng đi mới và giải quyết các bài toán cổ điển trong việc tối ưu hóa tài nguyên phần cứng, triển khai hệ thống thông minh trên thiết bị biên (On-Device Intelligence) cũng như quản lý tri thức doanh nghiệp (Enterprise Knowledge Bases).
 
 ## Tác nhân Cá nhân hóa Phía Máy chủ
 Các tác nhân cá nhân hóa phía máy chủ (Server-Side Personalized Agents) tận dụng một bộ đệm chạy (running buffer) nhằm lưu trữ hồ sơ người dùng ([[Hồ sơ chủ nhân (persona)]]) cùng lịch sử tương tác nhằm phục vụ cho bộ nhớ dài hạn ([[Long-Term Memory (AI)]]). 

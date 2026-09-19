@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tài liệu chi tiết về cấu hình phần cứng, tập dữ liệu tiền huấn luyện và quét siêu tham số cho các mô hình LCLM."
+aliases: ["LCLM Training Datasets", "Architecture Search and Training LCLM"]
 ---
 
 # LCLM Architecture Search and Training Datasets
 
-- **Type**: Technical Configuration & Dataset Specification
-- **Summary**: Tài liệu chi tiết về cấu hình phần cứng, các tập dữ liệu tiền huấn luyện tiếp theo (continual pre-training), và quét siêu tham số của họ mô hình [[LCLM (Latent Context Language Models)]].
-- **Aliases**: LCLM Training Datasets, Architecture Search and Training LCLM.
+Tài liệu chi tiết về cấu hình phần cứng, các tập dữ liệu tiền huấn luyện tiếp theo (continual pre-training), và quét siêu tham số của họ mô hình [[LCLM (Latent Context Language Models)]].
 
 ## Tập dữ liệu Huấn luyện Tiếp theo (Continual Pre-training Datasets)
 Quá trình huấn luyện dòng mô hình LCLM sử dụng hỗn hợp dữ liệu phong phú với tổng cộng $192.06\mathrm{M}$ mẫu và $283.78\mathrm{B}$ token trước khi nén. Các tập dữ liệu thành phần bao gồm:

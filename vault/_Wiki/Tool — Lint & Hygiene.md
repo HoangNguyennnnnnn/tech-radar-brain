@@ -46,7 +46,6 @@ Trang `moc`/`guide` bị **loại** khỏi orphan / weak-tie / coverage → tài
 - Agent: `wiki_lint` (trả đủ 9 nhóm).
 - CLI: `sb wiki lint` · `sb wiki measure --report`.
 
-
 **Tool — Lint & Hygiene** (bao gồm các công cụ thuộc nhóm **[[Knowledge base]] Linting**) là tập hợp các giải pháp tự động kiểm tra tính nhất quán, phát hiện liên kết hỏng, tìm kiếm trang mồ côi (orphan pages), kiểm tra thuật ngữ không đồng nhất và xác định các lỗ hổng bao phủ (coverage gaps) trong các [[Knowledge base|cơ sở tri thức]] định dạng Markdown.
 
 Các công cụ tiêu biểu trong danh mục này bao gồm:
@@ -57,7 +56,4 @@ Các công cụ tiêu biểu trong danh mục này bao gồm:
 
 Việc duy trì vệ sinh dữ liệu thông qua các công cụ này giúp đảm bảo hệ thống [[LLM Wiki Pattern by Andrej Karpathy]] luôn sạch sẽ, tối ưu hóa hiệu suất cho [[AI Agent]] và các thuật toán tìm kiếm.
 
-
-- Type: Maintenance Tool / Quality Control
-- Aliases: `Lint operation`, `Wiki health-check`, `Kiểm tra lỗi wiki`
-- Summary: Thao tác kiểm tra sức khỏe giúp LLM phát hiện mâu thuẫn, thông tin lỗi thời và trang mồ côi trong wiki.
+Thao tác kiểm tra sức khỏe giúp LLM phát hiện mâu thuẫn, thông tin lỗi thời và trang mồ côi trong wiki.

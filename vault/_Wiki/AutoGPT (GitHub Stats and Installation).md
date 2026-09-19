@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phân tích thống kê kho lưu trữ GitHub, phân bố ngôn ngữ và hướng dẫn cài đặt cho dự án mã nguồn mở AutoGPT."
 ---
 
 # AutoGPT (GitHub Stats and Installation)
 
-Type: Repository Analysis | Summary: Thống kê kho lưu trữ GitHub, phân bố ngôn ngữ lập trình, tập lệnh cài đặt và công cụ dòng lệnh CLI của [[AutoGPT]].
-Aliases: Significant-Gravitas/[[AutoGPT]], [[AutoGPT]] GitHub
+Thống kê kho lưu trữ GitHub, phân bố ngôn ngữ lập trình, tập lệnh cài đặt và công cụ dòng lệnh CLI của [[AutoGPT]].
 
 Kho lưu trữ mã nguồn mở [[AutoGPT]] trên GitHub (phát triển bởi Significant-Gravitas) đạt được mức độ quan tâm lớn từ cộng đồng lập trình viên toàn cầu.
 

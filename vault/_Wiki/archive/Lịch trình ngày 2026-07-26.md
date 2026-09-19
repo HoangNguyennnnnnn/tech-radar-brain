@@ -2,18 +2,18 @@
 source_count: 1
 sources:
 - '[[2026-07-26|2026-07-26]]'
-status: draft
+status: archived
+summary: Nhật ký ghi lại các mốc thời gian công bố dự án và cuộc hẹn ăn tối diễn ra
+  vào ngày 26/07/2026.
 tags:
 - type/concept
 type: concept
-updated: '2026-07-26'
+updated: '2026-09-18'
 ---
 
 # Lịch trình ngày 2026-07-26
 
-Type: Nhật ký sự kiện / Schedule Log
-Summary: Tổng hợp chi tiết lịch trình công bố dự án và cuộc hẹn ăn tối diễn ra vào ngày 2026-07-26.
-Aliases: Lịch trình 2026-07-26, 2026-07-26 Schedule, 2026-07-26 スケジュール
+Tổng hợp chi tiết lịch trình công bố dự án và cuộc hẹn ăn tối diễn ra vào ngày 2026-07-26.
 
 ## Tổng quan Lịch trình
 

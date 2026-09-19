@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+summary: "Giải pháp chia sẻ cơ sở tri thức cho đội ngũ thông qua việc triển khai hệ thống RAG và máy chủ MCP."
+aliases: ["geetansharora knowledge sharing", "Team RAG and MCP server"]
 ---
 
 # geetansharora (Team RAG & MCP)
 
-- Type: Enterprise Practice / Knowledge Sharing
-- Aliases: `geetansharora knowledge sharing`, `Team RAG and MCP server`
-- Summary: Giải pháp chia sẻ [[Knowledge base|cơ sở tri thức]] cho đội ngũ thông qua việc triển khai hệ thống RAG và máy chủ MCP.
+Giải pháp chia sẻ [[Knowledge base|cơ sở tri thức]] cho đội ngũ thông qua việc triển khai hệ thống RAG và máy chủ MCP.
 
 ## Liên quan
 - [[Antigravity]]

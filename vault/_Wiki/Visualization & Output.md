@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Các công cụ chuyển đổi Markdown và dữ liệu thành các định dạng trực quan như slide, sơ đồ và bản đồ tư duy."
+aliases: ["AI Visualization"]
 ---
 
 # Visualization & Output
 
-- **Type**: Tool Category
-- **Summary**: Các công cụ chuyển đổi Markdown và dữ liệu thành các định dạng trực quan như slide, sơ đồ và bản đồ tư duy.
-- **Aliases**: AI Visualization, Markdown Presentation Tools.
+Các công cụ chuyển đổi Markdown và dữ liệu thành các định dạng trực quan như slide, sơ đồ và bản đồ tư duy.
 
 ## Liên quan
 - [[SoMaCoSF (SVG & Mermaid Gists)]]

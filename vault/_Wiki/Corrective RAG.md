@@ -39,7 +39,7 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 - [[Advanced RAG]]
 - [[Knowledge Graph]]
 - [[Microsoft GraphRAG]]
-- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[Query Decomposition (RAG)]]
 - [[Thuật toán — Reranker (Cross-Encoder)]]
 - [[Re-ranking (RAG)]]
@@ -49,7 +49,6 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 - [[GraphRAG]]
 - [[Retrieval Augmented Generation]]
 - [[Modular RAG]]
-
 
 Corrective RAG (CRAG) là một biến thể của [[Retrieval Augmented Generation]] (RAG) tập trung vào việc đánh giá chất lượng của các tài liệu được truy xuất và điều chỉnh chiến lược truy xuất dựa trên đánh giá đó.
 
@@ -74,11 +73,3 @@ Corrective RAG hoạt động theo một quy trình có điều kiện sau khi t
 
 Corrective RAG là một ví dụ về [[Modular RAG]] với mẫu luồng [[Modular RAG Flow Patterns#Conditional (Có điều kiện)]], nơi luồng thực thi phụ thuộc vào kết quả đánh giá chất lượng.
 
-
-- **Type:** Automation / Process
-- **Summary:** Quy trình tự động hóa hàng đêm giúp tổng hợp các nguồn tài liệu thô thành [[Knowledge base|cơ sở tri thức]] vĩnh viễn.
-- **Aliases:** [[CLAUDE]] Routine, [[Claude Code]] Routines, Nightly Routine
-
-
-- Type: RAG Verification Mechanism
-- Aliases: Corrective RAG, CRAG

@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Thuật toán biên dịch corpus bài báo thành wiki tối ưu với chi phí LLM được kiểm soát và đảm bảo hội tụ trong chu trình WiCER."
+aliases: ["BatchWiCER", "BatchWiCER compilation", "batch WiCER convergence guarantee"]
 ---
 
 # BatchWiCER and Compilation Architecture
 
-- Type: Compilation Algorithm / Batch Processing
-- Summary: Thuật toán BatchWiCER biên dịch corpus bài báo thành wiki tối ưu với chi phí và đảm bảo hội tụ.
-- Aliases: BatchWiCER, BatchWiCER compilation, batch WiCER convergence guarantee
+Thuật toán BatchWiCER biên dịch corpus bài báo thành wiki tối ưu với chi phí và đảm bảo hội tụ.
 
 Thuật toán **[[BatchWiCER and Academic References]]** nhận vào một corpus bài báo $D$ cùng token budget $B$ để sản xuất một wiki đã biên dịch $W$. Chi phí biên dịch của BatchWiCER đạt $O(|D| \cdot |K|)$ LLM calls, chủ yếu bị chi phối bởi bước trích xuất fact trong bước 1. 
 

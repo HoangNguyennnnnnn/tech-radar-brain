@@ -5,6 +5,8 @@ sources:
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 - '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
 status: draft
+summary: Cơ chế bộ nhớ lưu trữ các cặp Key-Value của token đã xử lý trong LLM để tránh
+  tính toán lại, giúp tăng tốc độ suy luận và giảm chi phí.
 tags:
 - type/concept
 type: concept
@@ -37,7 +39,7 @@ Mặc dù mang lại hiệu quả lớn, KV Cache đối mặt với những gi�
 * **Tăng trưởng tuyến tính:** Kích thước của KV Cache tăng tuyến tính với độ dài ngữ cảnh và kích thước batch. Đối với các hệ thống xử lý ngữ cảnh dài, KV Cache trở thành một nút thắt cổ chai cực kỳ nghiêm trọng về dung lượng bộ nhớ GPU và độ trễ truyền tải dữ liệu (I/O).
 * **Hiện tượng [[Attention Dilution]] (Pha loãng chú ý):** Khi quy mô tài liệu tăng lên, hiệu năng của cơ chế full-context KV cache bắt đầu suy giảm do hiện tượng [[Attention Dilution]]. 
   * *Ví dụ thực tế:* Trên tập dữ liệu Policygenius (curated, 30 bài viết, ~67K tokens, chiếm 70% cửa sổ ngữ cảnh 96K), [[Full-context KV cache inference]] vượt trội RAG (4.38 vs 4.08/5) và đạt tốc độ TTFT (Time to First Token) nhanh hơn 7.3×. Tuy nhiên, khi mở rộng quy mô lên 80 tài liệu [[RepLiQA]] thô mỗi chủ đề (55–95K tokens, chiếm 57–99% cửa sổ ngữ cảnh), [[Attention Dilution]] khiến chất lượng của full-context giảm xuống dưới RAG (3.47 vs 3.64).
-* **[[Compilation Gap]] (Khoảng cách biên dịch):** Việc biên dịch mù (blind compilation) tài liệu thô thành một wiki tĩnh để giảm tải bộ nhớ thường thất bại thảm hại do LLM compiler nén quá đà (2–3× so với mục tiêu), làm mất các sự kiện quan trọng và chỉ đạt điểm số 2.14–2.32 so với 3.47 của tài liệu thô (tỉ lệ lỗi thảm họa lên tới 53–60%). Để giải quyết vấn đề này, các thuật toán như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] đã được phát triển.
+* **[[Compilation Gap]] (Khoảng cách biên dịch):** Việc biên dịch mù (blind compilation) [[Raw sources|tài liệu thô]] thành một wiki tĩnh để giảm tải bộ nhớ thường thất bại thảm hại do LLM compiler nén quá đà (2–3× so với mục tiêu), làm mất các sự kiện quan trọng và chỉ đạt điểm số 2.14–2.32 so với 3.47 của tài liệu thô (tỉ lệ lỗi thảm họa lên tới 53–60%). Để giải quyết vấn đề này, các thuật toán như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] đã được phát triển.
 
 ---
 
@@ -130,7 +132,7 @@ documents into a structured wiki—fails catastrophically due to information los
 LLM compiler over-compresses 2–3× beyond targets, discarding critical facts and scoring 2.14–2.32
 vs. 3.47 for raw full-context (Section 6).
 WiCER.We proposeWiCER(Wiki-memory Compile, Evaluate, Refine), an iterative algorithm
-that closes this compilation gap. Inspired by CEGAR Clarke et al. [2000]—which refines an abstract
+that closes this [[Compilation Gap]]. Inspired by CEGAR Clarke et al. [2000]—which refines an abstract
 model whenever a spurious counterexample reveals inadequate precision—WiCER evaluates each
 compiled wiki against diagnostic probes, diagnoses which facts the compiler dropped, and forces the
 next compilation to preserve them. Across seventeen topics, one to two WiCER iterations recover
@@ -178,7 +180,7 @@ predicted from streaming signals.
 The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
 alternative to [[Retrieval-Augmented Generation]] (RAG) [Lewis et al., 2020]: rather than retrieving
 documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
-cache, enabling fast, grounded inference without retrieval latency. The WiCER algorithm [Huerta,
+cache, enabling fast, grounded inference without retrieval latency. The [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER algorithm]] [Huerta,
 2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
 counterexample-guided abstraction refinement (CEGAR) [Clarke et al., 2000]: compile a wiki,
 evaluate it against probe questions, diagnose missing facts,pinthem, and recompile.
@@ -286,7 +288,7 @@ Compression Ratio Compression Methods
 8×
 16×
 No Compression
-LCLM 0.6B-4B (Ours)
+[[LCLM (Latent Context Language Models)|LCLM 0.6B-4B]] (Ours)
 4×
 8×
 16×

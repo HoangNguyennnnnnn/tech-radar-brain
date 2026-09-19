@@ -9,6 +9,7 @@ tags:
 - auto-concept
 type: concept
 updated: '2026-07-24'
+summary: "Nền tảng mã nguồn mở cung cấp công cụ, thư viện và kho lưu trữ mô hình AI, đóng vai trò trung tâm trong cộng đồng phát triển trí tuệ nhân tạo."
 ---
 
 # Hugging Face

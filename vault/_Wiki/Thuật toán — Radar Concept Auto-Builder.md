@@ -10,6 +10,7 @@ tags:
 - project/algorithms
 type: concept
 updated: '2026-07-24'
+summary: "Thuật toán tự động xây dựng trang khái niệm cho các chủ đề nổi bật trong radar mà chưa có trang nội dung."
 ---
 
 # Thuật toán — Radar Concept Auto-Builder

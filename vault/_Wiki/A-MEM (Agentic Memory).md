@@ -14,12 +14,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Hệ thống bộ nhớ tác nhân (AI Agent) tiên tiến giúp LLM tổ chức bộ nhớ linh hoạt, đạt hiệu năng vượt trội so với các baseline SOTA hiện có."
 ---
 
 # A-MEM (Agentic Memory)
 
-- Type: Framework / Agentic System
-- Summary: A-MEM (Agentic Memory) là hệ thống bộ nhớ tác nhân ([[AI Agent]]) được thiết kế nhằm giúp các mô hình ngôn ngữ lớn tổ chức bộ nhớ một cách linh hoạt, đạt cải tiến vượt trội so với các baseline SOTA hiện có.
+A-MEM (Agentic Memory) là hệ thống bộ nhớ tác nhân ([[AI Agent]]) được thiết kế nhằm giúp các mô hình ngôn ngữ lớn tổ chức bộ nhớ một cách linh hoạt, đạt cải tiến vượt trội so với các baseline SOTA hiện có.
 
 ## Tổng quan và Quá trình Phát triển
 A-MEM (Agentic Memory) (được biết đến qua bài báo khoa học *A-MEM: Agentic Memory for LLM Agents*, mã định danh `arXiv:2502.12110`) là một hệ thống bộ nhớ tác nhân tiên tiến. Nghiên cứu này được nộp lần đầu vào ngày 17 tháng 2 năm 2025 và trải qua lần sửa đổi cuối cùng vào ngày 8 tháng 10 năm 2025. Về mặt học thuật, công trình đã được chính thức chấp nhận tại hội nghị Neural Information Processing Systems (NeurIPS 2025).

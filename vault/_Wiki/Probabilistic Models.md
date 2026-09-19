@@ -13,7 +13,7 @@ updated: '2026-07-24'
 
 # Probabilistic Models
 
-**Probabilistic Models** (Mô hình Xác suất) là một nền tảng cốt lõi trong Trí tuệ Nhân tạo và [[Machine Learning]], cho phép hệ thống suy luận trong môi trường không chắc chắn [1][2][3]. Khác với các mô hình tất định (deterministic models) đưa ra một dự đoán duy nhất, mô hình xác suất biểu diễn các kết quả dưới dạng **phân phối xác suất** [4][5][6].
+**Probabilistic Models** ([[Probabilistic Models (Non-neural)|Mô hình Xác suất]]) là một nền tảng cốt lõi trong Trí tuệ Nhân tạo và [[Machine Learning]], cho phép hệ thống suy luận trong môi trường không chắc chắn [1][2][3]. Khác với các mô hình tất định (deterministic models) đưa ra một dự đoán duy nhất, mô hình xác suất biểu diễn các kết quả dưới dạng **phân phối xác suất** [4][5][6].
 
 ## Tại sao cần Mô hình Xác suất?
 Trong thế giới thực (như chẩn đoán y tế, dự báo tài chính, xe tự lái), dữ liệu thường không đầy đủ, có nhiễu hoặc mơ hồ [4][1][7]. Mô hình xác suất giải quyết vấn đề này bằng cách:

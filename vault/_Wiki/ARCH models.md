@@ -10,6 +10,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Lớp mô hình thống kê dùng để dự báo biến động của chuỗi thời gian tài chính bằng cách cho phép phương sai thay đổi theo thời gian."
 ---
 
 # ARCH models

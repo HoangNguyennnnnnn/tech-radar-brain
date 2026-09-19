@@ -8,6 +8,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-23'
+summary: "Kỹ thuật lặp lại trong kiểm chứng hình thức giúp tinh chỉnh mô hình trừu tượng dựa trên các phản ví dụ giả."
 ---
 
 # CEGAR (Counterexample-Guided Abstraction Refinement)

@@ -5,6 +5,8 @@ tags: [meeting]
 attendees: []
 project:
 status: draft
+created: {{date}}
+confidence: medium
 ---
 
 # Họp — {{title}}

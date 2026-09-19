@@ -8,13 +8,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "File cấu hình định nghĩa mục tiêu, phạm vi nghiên cứu và các luận điểm cốt lõi của một LLM Wiki."
+aliases: ["Wiki Purpose", "Hồ sơ mục đích"]
 ---
 
 # Purpose.md — Linh hồn của Wiki
 
-Type: Configuration File
-Summary: File định nghĩa mục tiêu, phạm vi nghiên cứu và luận điểm cốt lõi của một LLM Wiki.
-Aliases: purpose.md, Wiki Purpose, Hồ sơ mục đích
+File định nghĩa mục tiêu, phạm vi nghiên cứu và luận điểm cốt lõi của một LLM Wiki.
 
 ## Liên quan
 - [[Raw sources]]

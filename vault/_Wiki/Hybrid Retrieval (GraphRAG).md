@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
 status: draft
+summary: Phương pháp truy xuất kết hợp tìm kiếm vector ngữ nghĩa và duyệt đồ thị tri
+  thức để giải quyết các câu hỏi phức tạp.
 tags:
 - type/concept
 type: concept
@@ -11,7 +13,7 @@ updated: '2026-07-26'
 
 # Hybrid Retrieval (GraphRAG)
 
-Hybrid Retrieval (GraphRAG) là một phương pháp truy xuất thông tin kết hợp nhiều chiến lược khác nhau để tận dụng tối đa ưu điểm của từng phương pháp. Trong bối cảnh [[GraphRAG]], nó đặc biệt đề cập đến việc kết hợp:
+Hybrid Retrieval (GraphRAG) là một phương pháp [[Information retrieval|truy xuất thông tin]] kết hợp nhiều chiến lược khác nhau để tận dụng tối đa ưu điểm của từng phương pháp. Trong bối cảnh [[GraphRAG]], nó đặc biệt đề cập đến việc kết hợp:
 1.  **Tìm kiếm vector ngữ nghĩa ([[Semantic Search]])**: Sử dụng các [[Vector Database|vector]] biểu diễn ngữ nghĩa của văn bản để tìm kiếm các đoạn thông tin có liên quan dựa trên độ tương đồng ngữ nghĩa.
 2.  **Duyệt đồ thị (Graph [[Thuật toán — Multi-hop & Bandit|Traversal]])**: Khám phá các mối quan hệ và liên kết giữa các Thực thể (Nodes) và Mối quan hệ (Edges) trong [[Knowledge Graph|Đồ thị tri thức]] (Knowledge Graphs).
 
@@ -34,7 +36,7 @@ Sự kết hợp này cho phép [[GraphRAG]] giải quyết các câu hỏi ph�
 - [[Retrieval Encoders]]
 - [[Multi-modal Search]]
 - [[Modular RAG]]
-- [[HyDE (RAG)]]
+- [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)]]
 - [[Agentic RAG]]
 - [[Corrective RAG]]
 - [[Retrieval Augmented Generation]]

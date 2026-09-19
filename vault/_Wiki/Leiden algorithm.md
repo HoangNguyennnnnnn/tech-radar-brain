@@ -12,14 +12,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Thuật toán phát hiện cộng đồng cải tiến từ Louvain, giúp khắc phục các vấn đề về cấu trúc rời rạc và giới hạn độ phân giải trong mạng lưới."
 ---
 
 # Leiden algorithm
 
-Type: Thuật toán (Algorithm)
-Summary: Thuật toán Leiden là một cải tiến của Louvain algorithm do Traag et al. phát triển tại Đại học Leiden nhằm khắc phục các điểm yếu về cấu trúc cộng đồng rời rạc và giới hạn độ phân giải.
-
-Aliases: Leiden, Leiden method, Thuật toán Leiden.
+Thuật toán Leiden là một cải tiến của Louvain algorithm do Traag et al. phát triển tại Đại học Leiden nhằm khắc phục các điểm yếu về cấu trúc cộng đồng rời rạc và giới hạn độ phân giải.
 
 ## Phương pháp và Cải tiến cốt lõi
 

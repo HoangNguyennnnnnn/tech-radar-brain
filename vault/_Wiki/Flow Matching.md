@@ -7,12 +7,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phương pháp học trường vận tốc để mô hình hóa sự chuyển dịch giữa phân phối tiền nghiệm và phân phối dữ liệu đích."
 ---
 
 # Flow Matching
 
-type: technical-concept
-summary: Phương pháp học trường vận tốc để mô hình hóa sự chuyển dịch giữa phân phối tiền nghiệm và phân phối dữ liệu đích.
+Phương pháp học trường vận tốc để mô hình hóa sự chuyển dịch giữa phân phối tiền nghiệm và phân phối dữ liệu đích.
 
 ## Liên quan
 - [[Tham số và Kỹ thuật Tối ưu hóa trong iMF]]

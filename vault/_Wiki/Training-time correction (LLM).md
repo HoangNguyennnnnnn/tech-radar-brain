@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Nhóm các phương pháp điều chỉnh hoặc huấn luyện lại mô hình để giảm thiểu hallucination và cải thiện độ chính xác của LLM."
 ---
 
 # Training-time correction (LLM)

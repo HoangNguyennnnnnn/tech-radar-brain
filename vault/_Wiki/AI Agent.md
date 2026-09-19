@@ -10,6 +10,7 @@ tags:
 - auto-concept
 type: concept
 updated: '2026-07-24'
+summary: "Thực thể phần mềm tự trị có khả năng lập kế hoạch, sử dụng công cụ, ghi nhớ và tự điều chỉnh để đạt được các mục tiêu cụ thể mà không cần can thiệp."
 ---
 
 # AI Agent

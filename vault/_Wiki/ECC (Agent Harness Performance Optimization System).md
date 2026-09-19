@@ -1,9 +1,15 @@
 ---
+aliases:
+- affaan-m/ECC
+- Agent Harness Performance Optimization System
+- ECC v2.0.0
 source_count: 1
 sources:
 - '[[2026-06-20_GitHub_-_affaan-mECC_The_agent_harness_p|2026-06-20 GitHub - affaan-mECC
   The agent harness p]]'
 status: draft
+summary: Hệ điều hành khai thác và tối ưu hóa tác nhân mã hóa đa nền tảng, cung cấp
+  kỹ năng, hook và quy tắc tích hợp cho Claude Code, Cursor, Codex và GitHub Copilot.
 tags:
 - type/concept
 type: concept
@@ -12,12 +18,10 @@ updated: '2026-07-24'
 
 # ECC (Agent Harness Performance Optimization System)
 
-- **Type:** Framework / Agent Harness / Tooling
-- **Summary:** Hệ điều hành khai thác và tối ưu hóa tác nhân mã hóa đa nền tảng (affaan-m/ECC), cung cấp hàng trăm kỹ năng, hook, quy tắc và cơ chế tích hợp cho [[Claude Code]], Cursor, Codex, OpenCode và GitHub Copilot.
-- **Aliases:** affaan-m/ECC, Agent Harness Performance Optimization System, ECC v2.0.0.
+Hệ điều hành khai thác và tối ưu hóa tác nhân mã hóa đa nền tảng (affaan-m/ECC), cung cấp hàng trăm kỹ năng, hook, quy tắc và cơ chế tích hợp cho [[Claude Code]], Cursor, Codex, OpenCode và GitHub Copilot.
 
 ## Tổng quan và Chỉ số Dự án
-Được phát triển qua hơn 10 tháng sử dụng kỹ thuật hàng ngày cường độ cao bởi hơn 230 cộng tác viên trải dài trên hơn 12 hệ sinh thái ngôn ngữ, mã nguồn mở `affaan-m/ECC` (phát hành theo giấy phép MIT) đã đạt được hơn 211.9K (hoặc 219k) sao, 1.1k người theo dõi (watchers), hơn 32.5K (hoặc 33.5k) lượt fork và 2,180 commit. Dự án duy trì nhịp độ cập nhật hàng tuần qua 7 agent harness với sự đóng góp từ 30 cộng tác viên trên 6 ngôn ngữ. Về phân bố mã nguồn chính, dự án bao gồm 63.5% JavaScript, 27.1% Rust, 5.4% Python, 2.8% Shell và 1.0% TypeScript. Tài trợ mã nguồn mở cho ECC bắt đầu từ $5 mỗi tháng, trong khi phiên bản ECC Pro dành cho private repository được cung cấp dưới dạng GitHub App được host với giá $19 mỗi seat mỗi tháng. ECC công bố các nhà tài trợ thương mại gồm CodeRabbit, Greptile và Atlas Cloud. Các định danh công khai của hệ thống bao gồm `affaan-m/ECC` trên GitHub, `ecc@ecc` trên [[CLAUDE]] marketplace và `ecc-universal` trên npm (với các gói npm chính thức gồm `ecc-universal` và `ecc-agentshield`).
+Được phát triển qua hơn 10 tháng sử dụng kỹ thuật hàng ngày cường độ cao bởi hơn 230 cộng tác viên trải dài trên hơn 12 hệ sinh thái ngôn ngữ, mã nguồn mở `affaan-m/ECC` (phát hành theo giấy phép MIT) đã đạt được hơn 211.9K (hoặc 219k) sao, 1.1k người theo dõi (watchers), hơn 32.5K (hoặc 33.5k) lượt fork và 2,180 commit. Dự án duy trì nhịp độ cập nhật hàng tuần qua 7 agent harness với sự đóng góp từ 30 cộng tác viên trên 6 ngôn ngữ. Về phân bố mã nguồn chính, dự án bao gồm 63.5% JavaScript, 27.1% Rust, 5.4% Python, 2.8% Shell và 1.0% TypeScript. Tài trợ mã nguồn mở cho ECC bắt đầu từ $5 mỗi tháng, trong khi phiên bản ECC Pro dành cho private repository được cung cấp dưới dạng GitHub App được host với giá $19 mỗi seat mỗi tháng. ECC công bố các nhà tài trợ thương mại gồm CodeRabbit, Greptile và Atlas Cloud. Các định danh công khai của hệ thống bao gồm `affaan-m/ECC` trên GitHub, `ecc@ecc` trên Claude marketplace và `ecc-universal` trên npm (với các gói npm chính thức gồm `ecc-universal` và `ecc-agentshield`).
 
 ## Tiến trình Phiên bản và Các Cột mốc Phát triển
 Hệ thống ECC trải qua nhiều phiên bản cải tiến liên tục:
@@ -43,7 +47,7 @@ ECC cung cấp khả năng tương thích với nhiều IDE và công cụ dòng
 | **Codex CLI** | - | Ref config v2.0.0 | 10 native skills | 7 auto-merged MCP servers |
 | **GitHub Copilot** | - | 5 instruction prompts | 1 always-on rule (`copilot-instructions.md`) | - |
 
-- **Claude Code Integration:** Yêu cầu tối thiểu CLI phiên bản v2.1.0 hoặc cao hơn. Phiên bản v2.1+ tự động nạp file `hooks/hooks.json` của mọi plugin được cài đặt. Bộ cài đặt ECC ghi các hook đã giải quyết vào `~/.claude/hooks/hooks.json` trong khi để nguyên `~/.claude/settings.json`. Thêm trường `hooks` vào `.claude-plugin/plugin.json` sẽ gây ra lỗi thực thi hook trùng lặp. Việc thêm marketplace thực hiện qua lệnh `/plugin marketplace add https://github.com/affaan-m/ECC`.
+- **[[Claude Code]] Integration:** Yêu cầu tối thiểu CLI phiên bản v2.1.0 hoặc cao hơn. Phiên bản v2.1+ tự động nạp file `hooks/hooks.json` của mọi plugin được cài đặt. Bộ cài đặt ECC ghi các hook đã giải quyết vào `~/.claude/hooks/hooks.json` trong khi để nguyên `~/.claude/settings.json`. Thêm trường `hooks` vào `.claude-plugin/plugin.json` sẽ gây ra lỗi thực thi hook trùng lặp. Việc thêm marketplace thực hiện qua lệnh `/plugin marketplace add https://github.com/affaan-m/ECC`.
 - **Cursor Adaptation:** Cung cấp 15 sự kiện hook (như `sessionStart`, `beforeShellExecution`, `afterFileEdit`, `beforeMCPExecution`, `beforeSubmitPrompt`), 16 script Node.js mỏng trỏ tới `scripts/hooks/`, và 34 quy tắc YAML frontmatter chứa `description`, `globs`, và `alwaysApply`.
 - **Codex & OpenCode:** Codex hỗ trợ cả ứng dụng macOS và CLI với adapter drift guards và cơ chế fallback `SessionStart` trong PR #257 (lệnh nạp kỹ năng cục bộ không đáng tin cậy theo upstream issue `openai/codex#26037`, bật đa tác nhân qua `features.multi_agent = true` trong `.codex/config.toml`). OpenCode tự động phát hiện cấu hình từ `.opencode/opencode.json` (cài đặt qua `npm install -g opencode`), hỗ trợ lệnh `/prune` để xóa các pending instinct hết hạn với thời gian sống (TTL) 30 ngày.
 

@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
 status: draft
+summary: Thách thức nén thông tin quá mức khi biên dịch tài liệu thô thành LLM Wiki,
+  gây mất mát dữ liệu và giảm chất lượng phản hồi.
 tags:
 - type/concept
 type: concept
@@ -11,7 +13,7 @@ updated: '2026-07-24'
 
 # Compilation Gap
 
-Compilation Gap là một thuật ngữ mô tả thách thức trong việc biên dịch (compile) các tài liệu thô (raw documents) thành một wiki hoặc [[Knowledge base]] có cấu trúc cho các hệ thống [[LLM Wiki Pattern by Andrej Karpathy]] mà không làm mất đi các sự kiện quan trọng (critical facts) một cách thảm khốc.
+Compilation Gap là một thuật ngữ mô tả thách thức trong việc biên dịch (compile) các [[Raw sources|tài liệu thô]] (raw documents) thành một wiki hoặc [[Knowledge base]] có cấu trúc cho các hệ thống [[LLM Wiki Pattern by Andrej Karpathy]] mà không làm mất đi các sự kiện quan trọng (critical facts) một cách thảm khốc.
 
 **Vấn đề:**
 Khi thực hiện biên dịch mù quáng (blind compilation), các trình biên dịch [[Large Language Model]] có xu hướng nén thông tin quá mức (over-compress), thường là 2-3 lần so với mục tiêu, dẫn đến [[Information Loss (Compilation)]] đáng kể. Sự mất mát này làm giảm chất lượng phản hồi của LLM một cách nghiêm trọng.

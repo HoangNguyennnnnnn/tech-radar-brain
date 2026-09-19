@@ -1,8 +1,12 @@
 ---
+aliases:
+- HippoRAG
 source_count: 1
 sources:
 - '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
 status: draft
+summary: Phương pháp truy hồi tăng cường lấy cảm hứng từ cấu trúc bộ nhớ con người,
+  tối ưu hóa truy vấn đa chặng bằng cách mô phỏng vùng hải mã.
 tags:
 - type/concept
 type: concept
@@ -11,9 +15,7 @@ updated: '2026-07-24'
 
 # Hippocampus (HippoRAG)
 
-- Type: Mô hình trí nhớ dài hạn sinh học / Kiến trúc [[GraphRAG|RAG đồ thị]] tri thức
-- Summary: Hippocampus (HippoRAG) (hoặc HippoRAG) là phương pháp truy hồi tăng cường thế hệ mới lấy cảm hứng từ cấu trúc bộ nhớ dài hạn của con người, tích hợp các thành phần mô phỏng vùng [[Neocortex (HippoRAG)]] và vùng đệm vỏ não để tối ưu hóa truy vấn đa chặng ([[Multi-hop Question Answering (QA)]]).
-- Aliases: HippoRAG, Hippocampal [[GraphRAG|Graph RAG]]
+Hippocampus (HippoRAG) (hoặc HippoRAG) là phương pháp truy hồi tăng cường thế hệ mới lấy cảm hứng từ cấu trúc bộ nhớ dài hạn của con người, tích hợp các thành phần mô phỏng vùng [[Neocortex (HippoRAG)]] và vùng đệm vỏ não để tối ưu hóa truy vấn đa chặng ([[Multi-hop Question Answering (QA)]]).
 
 ## Cơ chế Sinh học và Nguyên lý Hoạt động
 Hệ thống trí nhớ con người được cấu thành từ ba thành phần chính, chịu trách nhiệm thực hiện hai tiến trình cốt lõi là phân tách mẫu (pattern separation) và hoàn thiện mẫu (pattern completion). Trong đó, tiểu vùng CA3 sub-region thực thi một mạng lưới nơ-ron kết nối dày đặc, đóng vai trò cốt lõi cho các hệ thống bộ nhớ phụ thuộc ngữ cảnh. Hippocampus (HippoRAG) mô phỏng trực tiếp nguyên lý này bằng cách kết hợp một mạng lưới các mối liên kết (web of associations) trong chỉ mục hải mã và thuật toán tìm kiếm đồ thị để xác định mức độ liên quan và truy hồi văn bản. 
@@ -41,7 +43,7 @@ Về mặt chi phí và tốc độ truy hồi trực tuyến, phương pháp tr
 ## Phân tích Lỗi và Nền tảng Tham chiếu
 Trong quá trình phân tích 100 trường hợp lỗi của Hippocampus (HippoRAG) trên tập dữ liệu MuSiQue:
 - Các giới hạn về [[Named entity recognition|Nhận dạng Thực thể]] Có tên (NER limitations) chiếm **48%** tổng số lỗi.
-- Trích xuất thông tin mở (OpenIE) không chính xác hoặc bị thiếu chiếm **28%** số lỗi.
+- [[Open Information Extraction (OpenIE)|Trích xuất thông tin mở]] (OpenIE) không chính xác hoặc bị thiếu chiếm **28%** số lỗi.
 - Thuật toán Personalized [[PageRank]] algorithm (PPR) đóng góp **24%** số lỗi còn lại.
 
 Nghiên cứu này nhận được sự tài trợ một phần từ các quỹ NSF OAC 2112606, NIH R01LM014199, ARL W911NF2220144 và Cisco. Các công trình học thuật nền tảng liên quan bao gồm hướng dẫn nghiên cứu mô hình ngôn ngữ và [[Knowledge Graph|đồ thị tri thức]] của Pan et al., cùng các công trình từ các tác giả như H. Eichenbaum, T. H. Haveliwala, và ColBERTv2.

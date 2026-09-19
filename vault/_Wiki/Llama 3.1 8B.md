@@ -8,6 +8,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Mô hình LLM 8 tỷ tham số được sử dụng làm backbone trong các hệ thống như Online WiCER để dự đoán tín hiệu quan trọng trong tài chính."
+aliases: ["Llama-3.1-8B"]
 ---
 
 # Llama 3.1 8B
@@ -39,7 +41,6 @@ Llama 3.1 8B là một ví dụ về cách các [[Large Language Model|LLM]] hi�
 - [[AI Hermes (Nous Research)]]
 - [[Hermes 3 (LLM)]]
 
-
 Llama 3.1 8B là một phiên bản của dòng [[Large Language Model|LLM]] Llama do Meta phát triển, cụ thể là phiên bản 8 tỷ tham số. Trong ngữ cảnh của bài báo "[[Latent Context Compilation]]", phiên bản Llama-3.1-8B-Instruct đã được sử dụng làm mô hình cơ sở để thực hiện các thử nghiệm và đánh giá framework [[Latent Context Compilation]].
 
 **Vai trò trong nghiên cứu:**
@@ -48,6 +49,3 @@ Llama 3.1 8B là một phiên bản của dòng [[Large Language Model|LLM]] Lla
 
 Việc sử dụng một mô hình phổ biến và mạnh mẽ như Llama 3.1 8B giúp xác nhận tính hiệu quả và khả năng ứng dụng của [[Latent Context Compilation]] trong môi trường thực tế.
 
-
-type: model architecture / LLM backbone
-aliases: Llama 3.1 8B, Llama-3.1-8B

@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Khung đánh giá chất lượng mô hình sử dụng GPT-4o và các tập dữ liệu benchmark như CoQA và Synthetic Fictional Story."
+aliases: ["LLM-as-a-Judge Evaluation Suite"]
 ---
 
 # LLM-as-a-Judge Framework và Các Benchmark Đánh giá
 
-- Type: Đánh giá / Framework Benchmark
-- Summary: Khung đánh giá sử dụng GPT-4o và các tập dữ liệu benchmark như CoQA và Synthetic Fictional Story.
-- Aliases: LLM-as-a-Judge Evaluation Suite
+Khung đánh giá sử dụng GPT-4o và các tập dữ liệu benchmark như CoQA và Synthetic Fictional Story.
 
 ## Liên quan
 - [[Chain-of-Verification (CoVe)]]
@@ -23,5 +23,5 @@ updated: '2026-07-24'
 - [[LLM-as-Judge Evaluation and Kripke Structure M]]
 - [[Đánh giá và Thực nghiệm của CoVe]]
 - [[LLM-as-judge confound]]
-- [[LM vs LM (Cohen et al.)]]
+- [[LM vs LM]]
 - [[LLM-as-Judge Evaluation]]

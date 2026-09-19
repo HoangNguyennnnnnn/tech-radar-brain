@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp các kết quả thử nghiệm về kiến trúc, pooling và masking nhằm tối ưu hóa hiệu năng cho các mô hình LCLM."
+aliases: ["Causal masking LCLM"]
 ---
 
 # Nghiên cứu Kiến trúc và Tối ưu hóa LCLM
 
-- Type: Nghiên cứu Kiến trúc & Thử nghiệm Thực nghiệm (Architectural Sweep & Benchmarks)
-- Summary: Tổng hợp các kết quả thử nghiệm kiến trúc, pooling, window size, masking và các khoản tài trợ nghiên cứu cho [[LCLM (Latent Context Language Models)]].
-- Aliases: Architecture sweep LCLM, Pooling methods, Causal masking LCLM
+Tổng hợp các kết quả thử nghiệm kiến trúc, pooling, window size, masking và các khoản tài trợ nghiên cứu cho [[LCLM (Latent Context Language Models)]].
 
 ## Liên quan
 - [[LLM Agent and Tool Integration in LCLM]]

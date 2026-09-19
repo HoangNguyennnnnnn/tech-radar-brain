@@ -1,16 +1,19 @@
 ---
+type: concept
 source_count: 1
 sources:
 - '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
 status: draft
 tags:
 - type/concept
-type: concept
 updated: '2026-07-24'
+summary: Hệ thống hội tụ các xu hướng RAG phân cấp, đa tác nhân và đa phương thức,
+  tối ưu hóa quy trình truy xuất thông tin.
+aliases:
+- HM-RAG
 ---
 
-# HyDE (RAG)
-
+# HM-RAG (Hierarchical Multi-Agent Multimodal RAG)
 - Type: Hierarchical Multi-Agent [[Multimodal RAG]]
 - Aliases: HM-RAG
 

@@ -7,14 +7,14 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Quy trình 4 bước giúp LLM tự kiểm tra và sửa lỗi phản hồi của chính mình nhằm giảm thiểu hiện tượng ảo giác."
 ---
 
 # Chain-of-Verification (CoVe)
 
 Chain-of-Verification (COVE) | CoVe | [[Self-verification (LLM)]]
 
-- **Type**: Framework / Kỹ thuật giảm [[Hallucination (LLM)]]
-- **Summary**: Chain-of-Verification (CoVe) là phương pháp cải thiện độ chính xác của [[Large Language Model]] thông qua quy trình 4 bước: phác thảo phản hồi, lập kế hoạch câu hỏi kiểm tra, trả lời độc lập và tinh chỉnh phản hồi cuối cùng.
+Chain-of-Verification (CoVe) là phương pháp cải thiện độ chính xác của [[Large Language Model]] thông qua quy trình 4 bước: phác thảo phản hồi, lập kế hoạch câu hỏi kiểm tra, trả lời độc lập và tinh chỉnh phản hồi cuối cùng.
 
 ## Phương pháp và Quy trình Thực thi
 
@@ -24,7 +24,7 @@ Phương pháp Chain-of-Verification (COVE) (được công bố trong nghiên c
 3. **Bước 3 (Executing verifications)**: Thực thi xác thực bằng cách trả lời từng câu hỏi kiểm tra một cách độc lập nhằm phát hiện các điểm mâu thuẫn hoặc sai sót. Các biến thể của bước 3 được nghiên cứu bao gồm phiên bản kết hợp (*joint*), phiên bản 2 bước (*2-step*), và phiên bản tách rời (*factored*).
 4. **Bước 4 (Generating final verified response)**: Tạo phản hồi cuối cùng đã được kiểm chứng bằng cách tích hợp kết quả từ quá trình xác thực.
 
-Bên cạnh đó, các tác giả như Agrawal et al. (2023) cũng sử dụng nhiều mẫu (multiple samples) kết hợp phát hiện tính nhất quán bằng các truy vấn trực tiếp và gián tiếp nhằm kiểm tra các tài liệu tham khảo bịa đặt. Tương tự, Cohen et al. (2023) giới thiệu phương pháp [[LM vs LM (Cohen et al.)]] mô phỏng thiết lập tương tác chéo giữa hai LLM, cho thấy việc sử dụng các mâu thuẫn trong các tác vụ hỏi đáp (`QA tasks`) đem lại hiệu quả vượt trội hơn việc sử dụng điểm tin cậy (*confidence scores*) để phát hiện ảo giác.
+Bên cạnh đó, các tác giả như Agrawal et al. (2023) cũng sử dụng nhiều mẫu (multiple samples) kết hợp phát hiện tính nhất quán bằng các truy vấn trực tiếp và gián tiếp nhằm kiểm tra các tài liệu tham khảo bịa đặt. Tương tự, Cohen et al. (2023) giới thiệu phương pháp [[LM vs LM]] mô phỏng thiết lập tương tác chéo giữa hai LLM, cho thấy việc sử dụng các mâu thuẫn trong các tác vụ hỏi đáp (`QA tasks`) đem lại hiệu quả vượt trội hơn việc sử dụng điểm tin cậy (*confidence scores*) để phát hiện ảo giác.
 
 ## Kết quả Thực nghiệm và Benchmark
 
@@ -55,6 +55,7 @@ Mặc dù Chain-of-Verification (CoVe) cải thiện mạnh mẽ độ tin cậy
 Nghiên cứu liên quan còn bao gồm các công trình của Sabrina J Mielke (2022) về hiệu chỉnh ngôn ngữ, Long Ouyang (2022) về huấn luyện mô hình theo dõi chỉ dẫn với phản hồi từ con người, Weiwei Sun (2023) về học đối lập giảm ảo giác, và Jason Wei (2022) về [[Chain-of-Thought]] kích thích suy luận.
 
 ## Liên quan
+- [[Hallucination (LLM)]]
 - [[LLM-as-Judge Evaluation]]
 - [[LLM Serving]]
 - [[LLM-as-a-Judge Framework và Các Benchmark Đánh giá]]

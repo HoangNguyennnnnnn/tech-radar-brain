@@ -16,6 +16,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Hệ thống benchmark đầu tiên đánh giá các điều kiện cụ thể mà GraphRAG vượt trội hơn so với RAG truyền thống."
 ---
 
 # GraphRAG-Bench

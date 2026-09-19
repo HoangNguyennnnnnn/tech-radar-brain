@@ -3,17 +3,18 @@ source_count: 1
 sources:
 - '[[2026-06-22_radar_Codex_logging_bug_may_write_TB|2026-06-22 radar Codex logging
   bug may write TB]]'
-status: draft
+status: archived
+summary: Sự cố phần mềm khiến hệ thống ghi log dữ liệu rác quá mức vào ổ cứng, gây
+  nguy cơ cạn kiệt dung lượng lưu trữ.
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
 ---
 
 # Codex Logging Bug (GitHub Issue 28224)
 
-Type: Incident / Bug Report
-Summary: Lỗi ghi nhật ký của Codex khiến hệ thống ghi dữ liệu lên ổ cứng SSD cục bộ với dung lượng lên đến hàng terabyte, được thảo luận sôi nổi trên Hacker News.
+Lỗi ghi nhật ký của Codex khiến hệ thống ghi dữ liệu lên ổ cứng SSD cục bộ với dung lượng lên đến hàng terabyte, được thảo luận sôi nổi trên Hacker News.
 
 ## Sự cố và Báo cáo Kỹ thuật
 

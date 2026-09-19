@@ -58,7 +58,6 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn [[RAG truyền thống]]. Nó gâ
 - [[Agentic System with Latent Context]]
 - [[A-MEM (Agentic Memory)]]
 
-
 ## Bổ sung định lượng từ nguồn
 
 ## Links
@@ -68,15 +67,11 @@ Agentic RAG KHÔNG nên thay thế hoàn toàn [[RAG truyền thống]]. Nó gâ
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
 - https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
-- https://alphaxiv.org/abs/2504.12330 (HM-RAG)
+- https://alphaxiv.org/abs/2504.12330 ([[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]])
 - https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
 - https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])
 - https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])
 - https://alphaxiv.org/abs/2604.18509 ([[MASS-RAG]])
-
-
-- Type: [[AI Agent]] RAG Paradigm
-- Aliases: Agentic RAG, [[Agentic RAG Taxonomy]]
 
 ## Tổng quan
 Agentic RAG tích hợp các [[AI Agent]] tự trị vào pipeline RAG thông qua 4 mẫu thiết kế (design patterns): Phản chiếu (Reflection), Lập kế hoạch ([[Cursor (Plan Mode)]]), Sử dụng công cụ (Tool Use), và Hợp tác đa tác nhân (Multi-Agent Collaboration).

@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Thư mục chứa các tệp markdown do LLM tạo ra, bao gồm tóm tắt, trang thực thể, khái niệm và các tài liệu tổng hợp tri thức."
+aliases: ["Lớp Wiki (LLM Wiki)"]
 ---
 
 # Wiki layer (LLM Wiki)
 
-type: component
-summary: Thư mục chứa các tệp markdown được tạo bởi LLM, bao gồm tóm tắt, trang thực thể, trang khái niệm, so sánh, tổng quan và tổng hợp.
-aliases: Lớp Wiki (LLM Wiki), Wiki Layer
+Thư mục chứa các tệp markdown được tạo bởi LLM, bao gồm tóm tắt, trang thực thể, trang khái niệm, so sánh, tổng quan và tổng hợp.
 
 ## Liên quan
 - [[Personal Knowledge Management]]

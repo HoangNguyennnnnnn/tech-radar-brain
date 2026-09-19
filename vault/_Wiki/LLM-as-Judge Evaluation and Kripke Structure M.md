@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Khung đánh giá sử dụng LLM làm giám khảo kết hợp kiểm định cấu trúc Kripke, đạt hệ số tương quan Pearson 0.940 với chuyên gia con người."
+aliases: ["Kripke structure M"]
 ---
 
 # LLM-as-Judge Evaluation and Kripke Structure M
 
-Type: Khung đánh giá / Phương pháp Kiểm định
-Summary: Khung đánh giá sử dụng LLM làm giám khảo (LLM-as-judge) kết hợp kiểm định cấu trúc Kripke và đối chiếu chuyên gia con người với hệ số tương quan Pearson r đạt 0.940.
-Aliases: [[LLM-as-Judge Evaluation]], Kripke structure M, Human Evaluation Validation
+Khung đánh giá sử dụng LLM làm giám khảo (LLM-as-judge) kết hợp kiểm định cấu trúc Kripke và đối chiếu chuyên gia con người với hệ số tương quan Pearson r đạt 0.940.
 
 ## Phương pháp Kiểm định và Độ tin cậy của Giám khảo LLM
 Để đảm bảo tính khách quan trong việc chấm điểm chất lượng câu trả lời, một chuyên gia miền độc lập đã đánh giá một mẫu phân tầng gồm 100 cặp câu hỏi - câu trả lời bao trùm toàn bộ 5 điều kiện khác nhau. Kết quả kiểm định cho thấy mô hình giám khảo ([[Claude Sonnet|Claude Sonnet API]] theo điều khoản dịch vụ chuẩn) đạt độ tương quan cực kỳ cao so với đánh giá của con người:

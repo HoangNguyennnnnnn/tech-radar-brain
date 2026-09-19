@@ -8,13 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kho lưu trữ mã nguồn triển khai LLM Wiki Compiler giúp nén tài liệu thành dạng wiki theo pattern của Andrej Karpathy."
 ---
 
 # ussumantllm-wiki-compiler-github-repository
 
-- Type: GitHub Repository / Công cụ phần mềm
-- Summary: Kho lưu trữ mã nguồn ussumantllm-wiki-compiler triển khai mô hình [[LLM Wiki Compiler]] giúp nén tài liệu mã nguồn và văn bản thành dạng wiki chủ đề theo Andrej Karpathy's LLM [[Knowledge base]] pattern.
-- Aliases: ussumant/[[LLM Wiki Pattern by Andrej Karpathy|llm-wiki]]-compiler, [[LLM Wiki Compiler]] GitHub Repo
+Kho lưu trữ mã nguồn ussumantllm-wiki-compiler triển khai mô hình [[LLM Wiki Compiler]] giúp nén tài liệu mã nguồn và văn bản thành dạng wiki chủ đề theo Andrej Karpathy's LLM [[Knowledge base]] pattern.
 
 ## Tổng quan và Thống kê Kho lưu trữ
 Kho lưu trữ mã nguồn ussumantllm-wiki-compiler-github-repository (tác giả ussumant) đạt được 283 stars, 7 watching và 32 forks, với tổng cộng 30 commits 1, 78, 79, 80. Phân bố ngôn ngữ lập trình trong mã nguồn bao gồm HTML chiếm 58.1%, JavaScript chiếm 26.1% và Shell chiếm 15.8% 81, 82, 83. Toàn bộ dự án được phân phối dưới giấy phép mở MIT License 84.

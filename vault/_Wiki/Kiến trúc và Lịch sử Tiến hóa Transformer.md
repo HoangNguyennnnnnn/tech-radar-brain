@@ -10,6 +10,8 @@ sources:
 - '[[2026-06-21]]'
 - '[[2026-07-24]]'
 status: draft
+summary: Tổng quan lịch sử phát triển từ mạng RNN, cơ chế Attention đến kiến trúc
+  Transformer hiện đại và các mốc mô hình ngôn ngữ lớn quan trọng.
 tags:
 - type/concept
 type: concept
@@ -18,15 +20,14 @@ updated: '2026-07-26'
 
 # Kiến trúc và Lịch sử Tiến hóa Transformer
 
-- **Type**: Khái niệm cốt lõi / Lịch sử kiến trúc
-- **Summary**: Tổng quan lịch sử phát triển từ mạng RNN, cơ chế [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer|Attention]] đến [[Kiến trúc Transformer]] hiện đại và các mốc mô hình ngôn ngữ lớn quan trọng.
+Tổng quan lịch sử phát triển từ mạng RNN, cơ chế [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer|Attention]] đến [[Transformer (deep learning)]] hiện đại và các mốc mô hình ngôn ngữ lớn quan trọng.
 
 Được nghiên cứu và tổng hợp qua bài viết của Sidwyn Koh vào ngày 20/06/2026, nền tảng của các mô hình ngôn ngữ lớn khởi nguồn từ các kỹ thuật mạng nơ-ron truyền thống. Vào năm 2014, Pieter Abbeel đã giảng dạy khóa học CS:188 tại Berkeley, trong đó bao gồm mạng Recurrent Neural Networks. Cũng trong năm 2014, Bahdanau et al. đã đặt nền móng cho cơ chế [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer|Attention]] trong mạng nơ-ron. Ba năm sau, vào năm 2017, tám nhà nghiên cứu tại Google (bao gồm Vaswani et al.) đã xuất bản bài báo đột phá *"[[Attention Is All You Need]]"* ngay trước thời hạn của hội nghị NIPS.
 
 ### Các Mốc Phát Triển Mô Hình Ngôn Ngữ
 Sự tiến hóa của các kiến trúc giải mã và mã hóa đã định hình [[Large Language Model|LLM]] hiện đại qua các mốc thời gian:
-* **2018 (BERT)**: Google phát hành BERT, được xây dựng từ một [[Kiến trúc Transformer|transformer encoder]]. Tới năm 2019, Google đã tích hợp BERT vào hệ thống xếp hạng của [[Google Search]].
-* **Tháng 6/2018 (GPT-1)**: Được tạo ra bởi Alec, Karthik Narasimhan, Tim Salimans và Ilya Sutskever dưới dạng một [[Kiến trúc Transformer|decoder-only transformer]].
+* **2018 (BERT)**: Google phát hành BERT, được xây dựng từ một [[Transformer (deep learning)|transformer encoder]]. Tới năm 2019, Google đã tích hợp BERT vào hệ thống xếp hạng của [[Google Search]].
+* **Tháng 6/2018 (GPT-1)**: Được tạo ra bởi Alec, Karthik Narasimhan, Tim Salimans và Ilya Sutskever dưới dạng một [[Transformer (deep learning)|decoder-only transformer]].
 * **2019 (GPT-2)**: Ra mắt với lượng tham số và dữ liệu lớn gấp khoảng 10 lần so với phiên bản tiền nhiệm.
 * **2020 (GPT-3)**: Mở rộng quy mô kích thước mô hình thêm 100 lần nữa.
 
@@ -47,8 +48,8 @@ Sự tiến hóa của các kiến trúc giải mã và mã hóa đã định h�
 
 **Fact đã pin:**
 - Các thành phần cấu trúc quan trọng khác ngoài Attention trong Transformer bao gồm: **Add & Norm** (giúp ổn định gradient và chuẩn hóa vector) và **Feed-Forward Network** (nơi lưu trữ phần lớn tham số của mô hình).
-- Cơ chế **Grouped-Query Attention (GQA)**: kỹ thuật chia sẻ các đầu Key/Value giữa các đầu Query để giảm đáng kể bộ nhớ KV cache, được sử dụng trong hầu hết các mô hình mở từ năm 2023.
-- Kỹ thuật **FlashAttention**: phương pháp tối ưu hóa bộ nhớ bằng cách sử dụng "tiling" để tính toán các khối nhỏ trong SRAM của GPU, giúp giảm thiểu việc truy xuất dữ liệu chậm từ VRAM.
+- Cơ chế **[[Grouped-Query Attention]] (GQA)**: kỹ thuật chia sẻ các đầu Key/Value giữa các đầu Query để giảm đáng kể bộ nhớ [[KV Cache]], được sử dụng trong hầu hết các mô hình mở từ năm 2023.
+- Kỹ thuật **[[FlashAttention]]**: phương pháp tối ưu hóa bộ nhớ bằng cách sử dụng "tiling" để tính toán các khối nhỏ trong SRAM của GPU, giúp giảm thiểu việc truy xuất dữ liệu chậm từ VRAM.
 
 This generative pre-training is the first step of an AI model, where it is trained on a massive general dataset to learn general-purpose representations and patterns (think grammar, language, reasoning). 
  Alec, together with Karthik Narasimhan, Tim Salimans and Ilya Sutskever, came up with GPT-1 in June 2018, a decoder-only transformer. 
@@ -62,7 +63,7 @@ There are a couple of places where BPE falters. Here’s three of them:
  Token spelling: “How many r’s are there in strawberry?” This is hard for a model because it could have broken out “straw” and “berry” into two different tokens, say token 2516 and 426. There would be no way for the model to know the spelling of token 426.
 
 The model handles this by generating a unique positional vector for each index and merging it with the word vector . 
- Positional Vector: A 512-length vector is generated specifically for Position 1 . We used sine and cosine waves in 2017 since they would fluctuate strictly between -1 and 1 and would not overpower the actual meaning of words.
+ Positional Vector: A 512-length vector is generated specifically for Position 1 . We used sine and [[Cosine similarity|cosine]] waves in 2017 since they would fluctuate strictly between -1 and 1 and would not overpower the actual meaning of words.
 
 Step 1: “sat”’s Query dot-producted with every Key, then divided by √d k . 
  We then divide by √d k . This refers to the key dimension (e.g. if the Key is [0.1, -0.5, 0.9, 0.2], the dimension is 4, and the sqrt of that is 2). 
@@ -94,10 +95,10 @@ The FFN blows each token’s vector up 4x, bends it, and squashes it back. No to
 - Bạn có lịch ăn tối vào lúc 17h30.
 
 ## Ghi chú lúc 1:39:29 AM
-今日はAntigravityにMCPを統合してみた。ローカルの知識ベースとAIエディタが直結して、とても素晴らしい体験だった！
+今日は[[Antigravity]]にMCPを統合してみた。ローカルの知識ベースとAIエディタが直結して、とても素晴らしい体験だった！
 
 ## Ghi chú lúc 1:51:24 AM
-今日、NexusFrameworkという新しいアーキテクチャを設計した。最大の特徴は、GraphRAGとVectorSearchを動的に切り替える「DynamicRouter」コンポーネントを搭載している点だ。
+今日、[[NexusFramework]]という新しいアーキテクチャを設計した。最大の特徴は、[[GraphRAG]]とVectorSearchを動的に切り替える「[[DynamicRouter]]」コンポーネントを搭載している点だ。
 
 ## Ghi chú lúc 1:58:33 AM
 Hôm nay tôi có lịch thuyết trình project với giám đốc HBA vào 13h chiều và ăn tối lúc 17h30

@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Quá trình tự động nhận diện thực thể và mối quan hệ từ văn bản phi cấu trúc để xây dựng Knowledge Graph trong kiến trúc GraphRAG."
 ---
 
 # Entity-Relation Extraction

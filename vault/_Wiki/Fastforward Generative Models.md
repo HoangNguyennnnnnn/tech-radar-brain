@@ -7,13 +7,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Nhóm mô hình sinh tích hợp gia tốc giải phương trình vi phân vào mục tiêu huấn luyện để tạo mẫu trong rất ít bước hoặc 1 bước (1-NFE)."
 ---
 
 # Fastforward Generative Models
 
-type: concept
-summary: Nhóm mô hình sinh (diffusion/flow-based) tích hợp việc gia tốc giải phương trình vi phân trực tiếp vào mục tiêu huấn luyện để tạo mẫu trong rất ít bước hoặc 1 bước (1-NFE).
-aliases: [Fastforward models, Fast-forward generative models]
+Nhóm mô hình sinh (diffusion/flow-based) tích hợp việc gia tốc giải phương trình vi phân trực tiếp vào mục tiêu huấn luyện để tạo mẫu trong rất ít bước hoặc 1 bước (1-NFE).
 
 Fastforward Generative Models là một lớp các Diffusion and Flow-based Models được thiết kế đặc biệt nhằm gia tốc quá trình giải phương trình vi phân thông thường hoặc ngẫu nhiên (ODE/SDE) để rút ngắn số lần đánh giá hàm (NFEs) xuống còn rất ít hoặc thậm chí 1 bước duy nhất (1-NFE).
 

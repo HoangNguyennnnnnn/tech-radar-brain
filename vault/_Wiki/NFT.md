@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Token không thể thay thế trên Blockchain, đại diện cho quyền sở hữu đối với các tài sản kỹ thuật số độc nhất."
 ---
 
 # NFT
 
-type: Concept
-summary: Token không thể thay thế, đại diện cho tài sản độc nhất.
+Token không thể thay thế, đại diện cho tài sản độc nhất.
 
 NFT (Non-Fungible Token - Token không thể thay thế) là một loại token trên [[Blockchain]] đại diện cho một tài sản độc nhất, không thể trao đổi ngang bằng với tài sản khác. NFT thường được sử dụng để biểu diễn quyền sở hữu đối với các tài sản kỹ thuật số như tác phẩm nghệ thuật, vật phẩm trong game, hoặc bất động sản ảo. Các tiêu chuẩn phổ biến cho NFT trên Ethereum bao gồm ERC-721 và ERC-1155.
 

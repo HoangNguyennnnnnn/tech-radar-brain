@@ -7,6 +7,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Danh sách các tài liệu học thuật, tác giả và nghiên cứu nền tảng về giảm thiểu ảo giác và hiệu chỉnh mô hình ngôn ngữ."
+aliases: ["Academic References LLM Hallucination"]
 ---
 
 # Tài liệu tham khảo và Nghiên cứu Liên quan đến LLM Hallucination

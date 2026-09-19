@@ -8,6 +8,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tệp log.md lưu giữ nhật ký theo trình tự thời gian về các hoạt động nạp liệu, truy vấn và kiểm tra lint trong hệ thống LLM Wiki."
+aliases: ["log.md", "Nhật ký Wiki"]
 ---
 
 # Wiki Log
@@ -27,11 +29,8 @@ Mỗi mục nhật ký bắt đầu với tiền tố chuẩn `## [YYYY-MM-DD] a
 - [[Index (wiki-index.md)]]
 - [[Unix tools]]
 - [[Log vận hành (wiki-log.md)]]
-- [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
+- [[LLM Wiki App (lucasastorian)]]
 - [[Awesome LLM Knowledge Bases]]
 - [[LLM Wiki App (lucasastorian)]]
 
-
-type: file
-summary: Tệp `log.md` là một bản ghi theo trình tự thời gian, chỉ thêm vào, về các hoạt động nạp liệu, truy vấn và kiểm tra lint trong LLM Wiki.
-aliases: log.md, Nhật ký Wiki
+Tệp `log.md` là một bản ghi theo trình tự thời gian, chỉ thêm vào, về các hoạt động nạp liệu, truy vấn và kiểm tra lint trong LLM Wiki.

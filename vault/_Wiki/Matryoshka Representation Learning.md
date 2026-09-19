@@ -1,10 +1,14 @@
 ---
+aliases:
+- MRL
 source_count: 3
 sources:
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
 - '[[2026-07-23_220513147_Matryoshka|2026-07-23 220513147 Matryoshka]]'
 - '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
 status: draft
+summary: Phương pháp huấn luyện biểu diễn linh hoạt cho phép một embedding tự thích
+  ứng với các ràng buộc tài nguyên khác nhau mà không cần huấn luyện lại.
 tags:
 - type/concept
 type: concept
@@ -34,7 +38,7 @@ MRL mang lại hiệu quả vượt trội cho hai tác vụ nền tảng của 
 
 ### 1. [[Adaptive Classification (MRL)]]
 Sử dụng các cascade thích ứng với các biểu diễn kích thước thay đổi, giúp giảm đáng kể chiều dài trung bình của embedding cần thiết để đạt được một mức độ chính xác mục tiêu.
-- **ImageNet-1K**: Đạt kích thước biểu diễn nhỏ hơn tới $14\times$ ở cùng mức độ chính xác so với các baseline được huấn luyện độc lập.
+- **[[ImageNet Benchmark and Datasets|ImageNet-1K]]**: Đạt kích thước biểu diễn nhỏ hơn tới $14\times$ ở cùng mức độ chính xác so với các baseline được huấn luyện độc lập.
 
 ### 2. [[Adaptive Retrieval (MRL)]]
 - **Quy trình**: Khi nhận được truy vấn, hệ thống thực hiện lọc ứng viên (shortlisting) bằng cách sử dụng $m$ chiều đầu tiên của embedding truy vấn, sau đó sử dụng nhiều chiều hơn để sắp xếp lại (re-ranking) tập hợp kết quả thu gọn.
@@ -65,6 +69,7 @@ MRL có khả năng thích ứng mượt mà trên nhiều quy mô dữ liệu, 
 ---
 
 ## Liên quan
+- [[Matryoshka Representations]]
 - [[Machine Learning]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
 - [[Adaptive Retrieval and Classification]]
@@ -76,7 +81,4 @@ MRL có khả năng thích ứng mượt mà trên nhiều quy mô dữ liệu, 
 - [[Adaptive Retrieval (MRL)]]
 - [[Embedding Cache]]
 
-
-- Type: Kỹ thuật Học biểu diễn (Representation Learning Technique) / Tối ưu hóa Vector Embedding
-- Summary: Phương pháp học biểu diễn [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]] (Matryoshka Representation Learning - MRL) tối ưu hóa các không gian embedding ở nhiều kích thước lồng nhau (nested dimensions), cho phép giảm kích thước vector đến 14 lần mà vẫn giữ nguyên độ chính xác, tối ưu hóa tốc độ tìm kiếm láng giềng gần nhất và phân loại thích ứng.
-- Aliases: MRL, [[Matryoshka Representations]], Học biểu diễn [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]].
+Phương pháp học biểu diễn [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]] (Matryoshka Representation Learning - MRL) tối ưu hóa các không gian embedding ở nhiều kích thước lồng nhau (nested dimensions), cho phép giảm kích thước vector đến 14 lần mà vẫn giữ nguyên độ chính xác, tối ưu hóa tốc độ tìm kiếm láng giềng gần nhất và phân loại thích ứng.

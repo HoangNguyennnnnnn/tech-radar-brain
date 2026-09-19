@@ -64,21 +64,16 @@ Hệ chuyên gia được dùng phổ biến trong:
 - [[Machine Learning]]
 - [[Probabilistic Models]]
 
-
 Expert Systems (Hệ chuyên gia) là các chương trình máy tính thuộc lĩnh vực [[Non-neural network AI]] được thiết kế để mô phỏng khả năng ra quyết định và giải quyết vấn đề của một chuyên gia con người trong một lĩnh vực chuyên biệt.
 
-== Đặc điểm và Cơ chế hoạt động ==
+## Đặc điểm và Cơ chế hoạt động
 * Sử dụng hệ thống các quy luật dạng "nếu - thì" (if-then rules) do con người xây dựng để xác định cách máy tính phản hồi các đầu vào khác nhau.
 * Dựa trên lập luận dựa trên luật (rule-based reasoning) và kỹ thuật biểu diễn tri thức (Knowledge Representation) để cung cấp các giải pháp chính xác và có thể giải thích được cho các bài toán phức tạp.
-* Không sử dụng [[Kiến trúc Transformer]] hay mạng nơ-ron nhân tạo.
+* Không sử dụng [[Transformer (deep learning)]] hay mạng nơ-ron nhân tạo.
 
-== Ứng dụng ==
+## Ứng dụng
 Expert Systems được ứng dụng rộng rãi trong các lĩnh vực đòi hỏi độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] và chuyên môn sâu như y tế, tài chính, và kỹ thuật.
 
+Hệ chuyên gia là các hệ thống dựa trên tri thức tiên phong sử dụng thuật ngữ [[Knowledge base|cơ sở tri thức]] trong lĩnh vực [[Symbolic Artificial Intelligence|trí tuệ nhân tạo biểu tượng]].
 
-- **Type**: Historical AI / System Architecture
-- **Summary**: Hệ chuyên gia là các hệ thống dựa trên tri thức tiên phong sử dụng thuật ngữ [[Knowledge base|cơ sở tri thức]] trong lĩnh vực trí tuệ nhân tạo biểu tượng.
-
-
-type: concept
-summary: Expert systems represent the earliest form of knowledge-based systems designed to emulate human expertise.
+Expert systems represent the earliest form of knowledge-based systems designed to emulate human expertise.

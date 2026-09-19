@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Chiến lược tối ưu hóa trong Latent Context Compilation giúp nén ngữ cảnh thành Buffer Tokens hiệu quả mà không cần dữ liệu QA tổng hợp đắt đỏ."
 ---
 
 # Self-aligned optimization strategy

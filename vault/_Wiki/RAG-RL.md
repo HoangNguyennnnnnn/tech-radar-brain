@@ -8,6 +8,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Hướng nghiên cứu sử dụng học tăng cường để huấn luyện đồng thời bộ truy xuất và bộ tạo sinh nhằm tối ưu hóa quy trình RAG end-to-end."
 ---
 
 # RAG-RL

@@ -7,9 +7,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tập hợp các công thức toán học và phương trình mô hình dùng để tối ưu hóa điểm số và regret trong hệ thống."
+aliases: ["Regret Optimization"]
 ---
 
 # Scoring and Regret Optimization Formulas
-
-type: mathematical formulation / model equations
-aliases: Scoring Formulas, Regret Optimization, Hybrid Fusion Formula

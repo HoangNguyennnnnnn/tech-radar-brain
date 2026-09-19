@@ -98,7 +98,7 @@ nhưng mù tên riêng/mã) — hai cái bù đúng điểm yếu của nhau. Xe
 - **Okapi BM25** — Stephen Robertson & Karen Spärck Jones, phát triển tại City University London (hệ Okapi),
   chuẩn hoá qua các kỳ **TREC** thập niên 1990.
 - Tổng quan chuẩn: Robertson & Zaragoza, *"The Probabilistic Relevance Framework: BM25 and Beyond"* (2009).
-- Nền lý thuyết: mô hình xác suất truy hồi (Probabilistic Relevance Model) + ý tưởng **idf** của Spärck Jones (1972).
+- Nền lý thuyết: [[Probabilistic Models (Non-neural)|mô hình xác suất]] truy hồi (Probabilistic Relevance Model) + ý tưởng **idf** của Spärck Jones (1972).
 
 ## Liên quan
 - [[Information retrieval]]

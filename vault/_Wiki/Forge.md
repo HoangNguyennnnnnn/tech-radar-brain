@@ -8,6 +8,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Bộ công cụ trong hệ sinh thái AutoGPT giúp đơn giản hóa quá trình xây dựng AI Agent tùy chỉnh và giảm thiểu mã lặp."
 ---
 
 # Forge

@@ -8,12 +8,11 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kho mã nguồn dự án dựa trên LLM Wiki Pattern của Andrej Karpathy, hỗ trợ biên dịch và quản lý tri thức bằng TypeScript."
+aliases: ["atomicstrata llm-wiki-compiler", "atomicstrata/llm-wiki-compiler"]
 ---
 
 # atomicstrata-llm-wiki-compiler
-
-Type: software / repository
-Aliases: `llm-wiki-compiler`, `atomicstrata llm-wiki-compiler`, `atomicstrata/llm-wiki-compiler`
 
 Trang này ghi nhận các thông số kỹ thuật, cấu trúc mã nguồn và tiến trình phát triển của atomicstrata-llm-wiki-compiler dựa trên nền tảng [[LLM Wiki Pattern by Andrej Karpathy]] do Andrej Karpathy conceptualized.
 

@@ -16,12 +16,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Cơ sở tri thức sử dụng mô hình dữ liệu đồ thị để lưu trữ và biểu diễn các thực thể liên kết cùng ngữ nghĩa của chúng."
 ---
 
 # Knowledge Graph
 
-- **Type**: Khái niệm Nền tảng Tri thức
-- **Summary**: Đồ thị tri thức là [[Knowledge base|cơ sở tri thức]] sử dụng mô hình dữ liệu cấu trúc đồ thị để lưu trữ và biểu diễn các thực thể liên kết cùng ngữ nghĩa của chúng.
+Đồ thị tri thức là [[Knowledge base|cơ sở tri thức]] sử dụng mô hình dữ liệu cấu trúc đồ thị để lưu trữ và biểu diễn các thực thể liên kết cùng ngữ nghĩa của chúng.
 
 ## Định nghĩa và Cấu trúc
 
@@ -31,7 +31,7 @@ Trong hệ thống [[Graph database]] và các phương pháp như [[GraphRAG]] 
 
 ## Ứng dụng trong Tri thức và [[LLM Wiki]]
 
-Việc biểu diễn tri thức dưới dạng Knowledge Graph giúp tối ưu hóa khả năng truy vấn cấu trúc, cải thiện [[Hybrid Retrieval (GraphRAG)]] và kết hợp chặt chẽ với các [[Vector Database]] trong hệ sinh thái [[LLM Wiki Compiler]] hoặc [[4-Signal Relevance Model và Phân tích Đồ thị Tri thức]].
+Việc biểu diễn tri thức dưới dạng Knowledge Graph giúp tối ưu hóa khả năng truy vấn cấu trúc, cải thiện [[Hybrid Retrieval (GraphRAG)]] và kết hợp chặt chẽ với các [[Vector Database]] trong hệ sinh thái [[LLM Wiki Compiler]] hoặc [[4-Signal Relevance Model]].
 
 ## Liên quan
 - [[Personal Knowledge Management]]

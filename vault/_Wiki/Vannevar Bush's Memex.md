@@ -8,10 +8,10 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Ý tưởng sơ khai về một kho lưu trữ tri thức cá nhân có tính liên kết associative từ năm 1945."
+aliases: ["Memex"]
 ---
 
 # Vannevar Bush's Memex
 
-- Type: History
-- Summary: Ý tưởng sơ khai về một kho lưu trữ tri thức cá nhân có tính liên kết associative từ năm 1945.
-- Aliases: Memex, Associative Trails.
+Ý tưởng sơ khai về một kho lưu trữ tri thức cá nhân có tính liên kết associative từ năm 1945.

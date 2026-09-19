@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phương pháp nén KV Cache được sử dụng để tối ưu hóa hiệu suất và tốc độ trong các mô hình ngôn ngữ lớn."
 ---
 
 # Attention Matching (KV Cache Compression)

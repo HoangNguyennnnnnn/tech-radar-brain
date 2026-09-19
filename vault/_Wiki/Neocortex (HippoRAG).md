@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
 status: draft
+summary: Thành phần trong HippoRAG mô phỏng Neocortex, sử dụng LLM để trích xuất thực
+  thể và chuyển đổi corpus thành Knowledge Graph không schema.
 tags:
 - type/concept
 type: concept
@@ -11,7 +13,7 @@ updated: '2026-07-24'
 
 # Neocortex (HippoRAG)
 
-Trong kiến trúc HippoRAG, Neocortex (HippoRAG) là một thành phần nhân tạo mô phỏng chức năng của Neocortex trong [[Hippocampal Memory Indexing Theory]] của bộ não con người.
+Trong kiến trúc [[Hippocampus (HippoRAG)|HippoRAG]], Neocortex (HippoRAG) là một thành phần nhân tạo mô phỏng chức năng của Neocortex trong [[Hippocampal Memory Indexing Theory]] của bộ não con người.
 
 **Vai trò và Chức năng:**
 *   **Xử lý đầu vào:** Neocortex (HippoRAG) được hiện thực hóa bằng một [[Large Language Model|LLM]] mạnh mẽ, được tinh chỉnh theo hướng dẫn (instruction-tuned LLM). Nó chịu trách nhiệm xử lý "đầu vào cảm nhận" (perceptual input), tức là các đoạn văn bản từ corpus.

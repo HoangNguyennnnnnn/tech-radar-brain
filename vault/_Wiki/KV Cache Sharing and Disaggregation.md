@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Các kỹ thuật chia sẻ, kết hợp và phân phối KV Cache trên nhiều yêu cầu và máy móc nhằm tối ưu hóa tài nguyên và hiệu suất cho LLM Serving."
 ---
 
 # KV Cache Sharing and Disaggregation

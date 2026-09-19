@@ -10,7 +10,7 @@ type: note
 updated: '2026-07-24'
 ---
 
-**Self-RAG** (Self-Reflective [[Retrieval-Augmented Generation]]) là một biến thể chuyên biệt SOTA trong hệ sinh thái [[Bản đồ — Các biến thể RAG SOTA]] (và [[Retrieval Augmented Generation]]), cho phép [[Large Language Model|LLM]] tự chủ hơn trong việc quyết định khi nào cần truy xuất thông tin và cách sử dụng thông tin đó. Thay vì luôn truy xuất một cách thụ động, Self-RAG huấn luyện LLM tạo ra các **special reflection tokens** để tự điều phối và đánh giá toàn bộ quy trình retrieval.
+**Self-RAG** (Self-Reflective [[Retrieval-Augmented Generation]]) là một biến thể chuyên biệt SOTA trong hệ sinh thái [[Bản đồ — Các biến thể RAG SOTA]] (và [[Retrieval Augmented Generation]]), cho phép [[Large Language Model|LLM]] tự chủ hơn trong việc quyết định khi nào cần [[Information retrieval|truy xuất thông tin]] và cách sử dụng thông tin đó. Thay vì luôn truy xuất một cách thụ động, Self-RAG huấn luyện LLM tạo ra các **special reflection tokens** để tự điều phối và đánh giá toàn bộ quy trình retrieval.
 
 ## Cách thức hoạt động
 Self-RAG huấn luyện LLM để tạo ra các reflection tokens đặc biệt cùng với các token văn bản thông thường:
@@ -48,7 +48,6 @@ Thuộc nhóm các biến thể chuyên biệt SOTA, là bước tiến trong c�
 - [[Retrieval Augmented Generation]]
 - [[Bản đồ — Các biến thể RAG SOTA]]
 
-
 ## Bổ sung định lượng từ nguồn
 
 ## Links
@@ -58,15 +57,11 @@ Thuộc nhóm các biến thể chuyên biệt SOTA, là bước tiến trong c�
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
 - https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
-- https://alphaxiv.org/abs/2504.12330 (HM-RAG)
+- https://alphaxiv.org/abs/2504.12330 ([[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]])
 - https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
 - https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])
 - https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])
 - https://alphaxiv.org/abs/2604.18509 ([[MASS-RAG]])
-
-
-- Type: Model Architecture / Training Paradigm
-- Aliases: Self-RAG, [[Reflection Tokens (Self-RAG)]]
 
 ## Tổng quan
 Self-RAG là phương pháp huấn luyện các [[Large Language Model]] tự sinh ra các token phản chiếu ([[Reflection Tokens (Self-RAG)]]) bao gồm Retrieve, IsREL, IsSUP, và IsUSE để kiểm soát chất lượng sinh nội dung và truy hồi thông tin.

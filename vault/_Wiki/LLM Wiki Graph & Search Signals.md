@@ -8,6 +8,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Đặc tả thuật toán về trọng số liên kết đồ thị, chỉ số kết dính cụm và điểm thưởng tìm kiếm trong hệ thống LLM Wiki."
+aliases: ["Tín hiệu Đồ thị LLM Wiki", "Search Signals LLM Wiki"]
 ---
 
 # LLM Wiki Graph & Search Signals

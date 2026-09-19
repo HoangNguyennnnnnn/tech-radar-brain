@@ -21,7 +21,7 @@ type: concept
 updated: '2026-07-24'
 ---
 
-**Retrieval Augmented Generation (RAG)** (đề xuất năm 2020 bởi Lewis et al., Facebook AI Research) là một kiến trúc kết hợp khả năng tạo sinh của mô hình ngôn ngữ (parametric memory - pre-trained LLM) với khả năng truy xuất thông tin từ một kho tri thức bên ngoài (non-parametric memory - external knowledge retrieval). 
+**Retrieval Augmented Generation (RAG)** (đề xuất năm 2020 bởi Lewis et al., Facebook AI Research) là một kiến trúc kết hợp khả năng tạo sinh của mô hình ngôn ngữ (parametric memory - pre-trained LLM) với khả năng [[Information retrieval|truy xuất thông tin]] từ một kho tri thức bên ngoài (non-parametric memory - external knowledge retrieval). 
 
 RAG cho phép LLM truy xuất và chèn thông tin mới từ nguồn ngoài trước khi trả lời, thay vì chỉ dựa vào tri thức đã huấn luyện. Bằng cách tham chiếu một tập tài liệu được chỉ định, LLM có thể sử dụng được dữ liệu **cập nhật** hoặc **riêng tư** (dữ liệu nội bộ công ty) mà model chưa từng thấy trong quá trình huấn luyện, giúp giải quyết triệt để vấn đề hallucination và knowledge cutoff.
 
@@ -89,7 +89,6 @@ Thay vì truy xuất tài liệu tại thời điểm truy vấn, các hệ th�
 * [[Context Bottleneck]]
 * [[Adaptive Retrieval (MRL)]]
 
-
 [[Streaming Knowledge Compilation]]: Proactive
 Materiality-Scored Pinning for Time-Evolving LLM
 Wikis
@@ -129,7 +128,7 @@ predicted from streaming signals.
 The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
 alternative to [[Retrieval-Augmented Generation]] (RAG) [Lewis et al., 2020]: rather than retrieving
 documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
-cache, enabling fast, grounded inference without retrieval latency. The WiCER algorithm [Huerta,
+cache, enabling fast, grounded inference without retrieval latency. The [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER algorithm]] [Huerta,
 2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
 counterexample-guided abstraction refinement (CEGAR) [Clarke et al., 2000]: compile a wiki,
 evaluate it against probe questions, diagnose missing facts,pinthem, and recompile.
@@ -161,12 +160,10 @@ failures. Amateriality signal ϕt(k, n)∈[
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
 - https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
-- https://alphaxiv.org/abs/2504.12330 (HM-RAG)
+- https://alphaxiv.org/abs/2504.12330 ([[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]])
 - https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
 - https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])
 - https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])
 - https://alphaxiv.org/abs/2604.18509 ([[MASS-RAG]])
 
-
-- Type: Kỹ thuật / Phương pháp [[Large Language Model]]
-- Summary: [[Retrieval-Augmented Generation]] là kỹ thuật giúp [[Large Language Model]] truy xuất và kết hợp thông tin mới từ các nguồn dữ liệu bên ngoài, mở rộng khả năng tiếp cận thông tin cập nhật.
+[[Retrieval-Augmented Generation]] là kỹ thuật giúp [[Large Language Model]] truy xuất và kết hợp thông tin mới từ các nguồn dữ liệu bên ngoài, mở rộng khả năng tiếp cận thông tin cập nhật.

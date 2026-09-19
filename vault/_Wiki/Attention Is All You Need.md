@@ -1,4 +1,6 @@
 ---
+aliases:
+- Attention Is All You Need Paper
 source_count: 4
 sources:
 - '[[2026-07-24_ImprovedMeanFlow|2026-07-24 ImprovedMeanFlow]]'
@@ -6,6 +8,8 @@ sources:
 - '[[2026-07-23_220513147_Matryoshka]]'
 - '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn]]'
 status: draft
+summary: Bài báo khoa học giới thiệu kiến trúc Transformer, nền tảng cốt lõi cho hầu
+  hết các mô hình ngôn ngữ lớn và AI tạo sinh hiện đại.
 tags:
 - type/concept
 type: concept
@@ -15,14 +19,14 @@ updated: '2026-07-26'
 # Attention Is All You Need
 
 - **Type**: Bài báo khoa học nền tảng / Kiến trúc học sâu (Deep Learning Architecture)
-- **Summary**: Bài báo giới thiệu [[Kiến trúc Transformer]] hoàn toàn dựa trên cơ chế tự chú ý (self-attention), loại bỏ hoàn toàn mạng nơ-ron hồi quy (RNN) và mạng tích chập (CNN), trở thành nền tảng cốt lõi cho đa số các mô hình ngôn ngữ lớn (LLM) và mô hình tạo sinh hiện đại.
+- **Summary**: Bài báo giới thiệu [[Transformer (deep learning)]] hoàn toàn dựa trên cơ chế tự chú ý (self-attention), loại bỏ hoàn toàn mạng nơ-ron hồi quy (RNN) và mạng tích chập (CNN), trở thành nền tảng cốt lõi cho đa số các mô hình ngôn ngữ lớn (LLM) và mô hình tạo sinh hiện đại.
 - **Authors**: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin (8 nhà nghiên cứu thuộc Google Brain / Google Research).
 - **Publication**: Xuất bản tại hội nghị NeurIPS vào năm 2017.
 
 ## Các Pinned Fact Bắt buộc
-- [[Kiến trúc Transformer]] được giới thiệu trong bài báo "Attention Is All You Need".
+- [[Transformer (deep learning)]] được giới thiệu trong bài báo "Attention Is All You Need".
 - Bài báo "Attention Is All You Need" được viết bởi Vaswani et al. (tám nhà nghiên cứu của Google).
-- Bài báo giới thiệu kiến trúc transformer được xuất bản tại NeurIPS vào năm 2017.
+- Bài báo giới thiệu [[Transformer (deep learning)|kiến trúc transformer]] được xuất bản tại NeurIPS vào năm 2017.
 
 ## Động lực và Bối cảnh Kỹ thuật
 
@@ -64,9 +68,7 @@ Mô hình Transformer nguyên bản dạng Encoder-Decoder được phát triể
 
 ## Cập nhật [2026-07-26]
 
-- **Type**: Bài báo khoa học / Công trình nền tảng (Research Paper / Landmark Work)
-- **Summary**: Bài báo khoa học ra đời năm 2017 bởi các tác giả Ashish Vaswani et al. từ Google Brain & Google Research, giới thiệu kiến trúc Transformer và cơ chế Attention thay thế cho mạng học sâu truyền thống.
-- **Aliases**: Attention Is All You Need Paper, Vaswani et al. 2017
+Bài báo khoa học ra đời năm 2017 bởi các tác giả Ashish Vaswani et al. từ Google Brain & Google Research, giới thiệu kiến trúc Transformer và cơ chế Attention thay thế cho mạng học sâu truyền thống.
 
 ## Thông tin chính
 - **Tác giả**: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin.

@@ -1,9 +1,14 @@
 ---
+aliases:
+- Non-neural artificial intelligence
+- Non-neuronal algorithmic rule
 source_count: 1
 sources:
 - '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
   Breaking Away fr]]'
 status: draft
+summary: Khảo sát các phương pháp AI phi mạng neural tập trung vào tính giải thích
+  được và hiệu quả tài nguyên thay vì các mô hình deep learning.
 tags:
 - type/concept
 type: concept
@@ -12,9 +17,7 @@ updated: '2026-07-24'
 
 # Non-neural Network AI and Alternative Approaches
 
-- **Type**: [[Non-neural network AI]] / [[Expert Systems]] / [[Symbolic AI]]
-- **Summary**: Khảo sát tổng quan về các phương pháp và thuật toán trí tuệ nhân tạo phi mạng neural (xuất bản ngày 11.01.2024, thời gian đọc ước tính 15 phút), tập trung vào tính giải thích được, tài nguyên tính toán thấp và các mô hình thay thế Neural (deep learning).
-- **Aliases**: Non-neural artificial intelligence, Non-neuronal algorithmic rule, [[Non-neural network AI]]
+Khảo sát tổng quan về các phương pháp và thuật toán trí tuệ nhân tạo phi mạng neural (xuất bản ngày 11.01.2024, thời gian đọc ước tính 15 phút), tập trung vào tính giải thích được, tài nguyên tính toán thấp và các mô hình thay thế Neural (deep learning).
 
 ## Cơ chế và Các Phương pháp Phi Mạng Neural
 
@@ -24,7 +27,7 @@ Bên cạnh các mô hình Neural networks vốn mang tính toán thâm dụng (
 
 * **[[Symbolic Artificial Intelligence]] (AI Biểu tượng)**: Dựa trên biểu diễn tri thức và suy luận logic nhằm giải quyết vấn đề. Phân tích biểu tượng (`symbolical psychoanalysis`) sử dụng các quy định nhất quán và định lượng để bóc tách dữ liệu, phục vụ cho việc chứng minh định lý và tự động hóa.
 * **[[Genetic and Evolutionary Algorithms]] (Thuật toán Di truyền và Tiến hóa)**: Lấy cảm hứng từ tiến hóa sinh học, sử dụng các cơ chế như đột biến và chọn lọc để tối ưu hóa nguồn gốc và xác định các quy ước trong các tập dữ liệu lớn.
-* **[[Probabilistic Models]] (Mô hình Xác suất)**: Ứng dụng xác suất và kỹ thuật thống kê để lập luận trong điều kiện bất định, ví dụ như trong các tác vụ lập mô hình ngôn ngữ.
+* **[[Probabilistic Models]] ([[Probabilistic Models (Non-neural)|Mô hình Xác suất]])**: Ứng dụng xác suất và kỹ thuật thống kê để lập luận trong điều kiện bất định, ví dụ như trong các tác vụ lập mô hình ngôn ngữ.
 * **Hệ thống Dựa trên Luật ([[Expert Systems]])**: Sử dụng tập hợp các sắc lệnh dạng "nếu-thì" (`if-and-then decrees`) để định rõ cách máy tính phản hồi trước các đầu vào khác nhau.
 
 Các thuật toán phi mạng neural phổ biến (`non-neuronal algorithmic rule`) bao gồm cây quyết định (`decision trees`), máy vector hỗ trợ (`support vector machines` hay `financial backing transmitter autos`), và rừng ngẫu nhiên (`random forests`).
@@ -48,6 +51,8 @@ So với mạng neural — vốn là một dạng mô phỏng học máy lấy c
 Bản chất của Artificial intelligence — sự mô phỏng trí tuệ con người trong máy móc được lập trình để ghi nhớ và học hỏi như nhân loại — vì thế được mở rộng mạnh mẽ thông qua việc kết hợp các hệ thống dựa trên luật, thuật toán tiến hóa, tổ chức chuyên gia và cây quyết định mà không hoàn toàn phụ thuộc vào cấu trúc mạng neural phức tạp.
 
 ## Liên quan
+- [[Non-neural network AI]]
+- [[Symbolic AI]]
 - [[Network-free AI]]
 - [[Probabilistic Models (Non-neural)]]
 - [[Applications of Network-free AI]]

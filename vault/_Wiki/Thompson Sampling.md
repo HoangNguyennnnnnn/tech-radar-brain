@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-23'
+summary: "Thuật toán Multi-Armed Bandit dựa trên Bayes giúp giải quyết bài toán cân bằng giữa khai thác (exploitation) và khám phá (exploration)."
 ---
 
 # Thompson Sampling
@@ -30,11 +31,11 @@ updated: '2026-07-23'
 *   Hiệu quả trong việc tối đa hóa tổng phần thưởng theo thời gian.
 *   Dễ dàng triển khai và hiểu.
 
-**Trong bối cảnh [[Query Decomposition for RAG: Balancing Exploration-Exploitation]]**:
+**Trong bối cảnh [[Bandit Learning and Sub-Query Decomposition for Retrieval]]**:
 *   Thompson Sampling được sử dụng để động lực chọn sub-query nào để truy xuất tài liệu tiếp theo.
 *   Mỗi lần truy xuất một tài liệu và đánh giá mức độ liên quan của nó sẽ cập nhật niềm tin về tiện ích của sub-query tương ứng, giúp hệ thống đưa ra quyết định tốt hơn trong các bước tiếp theo.
 
-**Liên quan đến:** [[Multi-Armed Bandit (MAB)]], [[Exploitation-Exploration Dilemma]], [[Query Decomposition for RAG: Balancing Exploration-Exploitation]], [[Probabilistic Models]], [[Học tăng cường]].
+**Liên quan đến:** [[Multi-Armed Bandit (MAB)]], [[Exploitation-Exploration Dilemma]], [[Bandit Learning and Sub-Query Decomposition for Retrieval]], [[Probabilistic Models]], [[Học tăng cường]].
 
 ## Liên quan
 - [[Thuật toán — Multi-hop & Bandit]]

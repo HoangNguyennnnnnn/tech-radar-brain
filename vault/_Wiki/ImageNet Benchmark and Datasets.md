@@ -7,15 +7,16 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp các bộ dữ liệu chuẩn quy mô lớn dùng để huấn luyện và đánh giá các mô hình học biểu diễn và thị giác máy tính."
+aliases: ["ImageNet Datasets", "ImageNet Benchmarks", "ImageNet-1K", "ImageNet-4K"]
 ---
 
 # ImageNet Benchmark and Datasets
 
-- Type: Bộ dữ liệu chuẩn (Benchmark Datasets) / [[Thị giác Máy tính]]
-- Summary: Tổng hợp các tập dữ liệu lớn dùng để đánh giá mô hình học máy và học biểu diễn, bao gồm các biến thể của ImageNet, JFT-300M, ALIGN, ImageNetV2, ImageNet-A, ImageNet-R, ImageNet-Sketch và ObjectNet.
-- Aliases: ImageNet Datasets, ImageNet Benchmarks, ImageNet-1K, ImageNet-4K.
+Tổng hợp các tập dữ liệu lớn dùng để đánh giá mô hình học máy và học biểu diễn, bao gồm các biến thể của ImageNet, JFT-300M, ALIGN, ImageNetV2, ImageNet-A, ImageNet-R, ImageNet-Sketch và ObjectNet.
 
 ## Liên quan
+- [[Thị giác Máy tính]]
 - [[ResearchyQuestions Dataset]]
 - [[ImageNet và Các Tài liệu Tham khảo Liên quan]]
 - [[HotpotQA (Benchmark)]]

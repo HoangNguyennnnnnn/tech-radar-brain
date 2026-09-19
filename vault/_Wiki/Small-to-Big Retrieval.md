@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kỹ thuật RAG truy xuất các đoạn văn nhỏ để xác định độ liên quan, sau đó cung cấp ngữ cảnh lớn hơn cho LLM để đảm bảo câu trả lời đầy đủ."
 ---
 
 # Small-to-Big Retrieval

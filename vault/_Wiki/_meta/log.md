@@ -4742,3 +4742,149 @@ orphan=5 broken=1 stale=0
 
 ## [2026-09-11] lint | 459 trang
 orphan=5 broken=1 stale=0
+
+## [2026-09-18] query | 
+
+## [2026-09-18] query | 
+
+## [2026-09-18] query | 
+
+## [2026-09-18] save | RAGAS (Retrieval Augmented Generation Assessment)
+→ [[RAGAS (Retrieval Augmented Generation Assessment)]] (created)
+
+## [2026-09-18] evolve | RAGAS (Retrieval Augmented Generation Assessment)
+→ nối Retrieval-Augmented Generation, GraphRAG, Re-ranking (RAG)
+
+## [2026-09-18] save | WikiEval (Dataset)
+→ [[WikiEval (Dataset)]] (created)
+
+## [2026-09-18] evolve | WikiEval (Dataset)
+→ nối Financial and Wikipedia Evaluation Datasets, GraphRAG, RAG Research Links Collection
+
+## [2026-09-18] update | Hallucination (LLM)
+→ merged (1 nguồn)
+
+## [2026-09-18] evolve | Hallucination (LLM)
+→ nối Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM, LM vs LM (Cohen et al.), Frontier LLMs
+
+## [2026-09-18] query | 
+
+## [2026-09-18] repair | 370 trang (frontmatter) · gỡ 1 file lạ
+
+## [2026-09-18] repair | 1 trang (frontmatter) · gỡ 0 file lạ
+
+## [2026-09-18] supersede | Tool — Truy hồi (Search, Query, Ask)
+→ claim cũ chuyển vào lịch sử
+
+## [2026-09-18] supersede | Hướng dẫn — Lệnh & MCP tools
+→ claim cũ chuyển vào lịch sử
+
+## [2026-09-18] supersede | Hướng dẫn — Lệnh & MCP tools
+→ claim cũ chuyển vào lịch sử
+
+## [2026-09-18] supersede | Bản đồ — Kiến trúc kỹ thuật
+→ claim cũ chuyển vào lịch sử
+
+## [2026-09-18] supersede | Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)
+→ claim cũ chuyển vào lịch sử
+
+## [2026-09-18] supersede | Kiến trúc — Luồng dữ liệu end-to-end
+→ claim cũ chuyển vào lịch sử
+
+## [2026-09-18] supersede | Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)
+→ claim cũ chuyển vào lịch sử
+
+## [2026-09-18] update | LLM Wiki App (lucasastorian)
+→ merged (4 nguồn)
+
+## [2026-09-18] merge | 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
+→ gộp vào [[LLM Wiki App (lucasastorian)]], redirect 9 link
+
+## [2026-09-18] update | qmd
+→ merged (3 nguồn)
+
+## [2026-09-18] merge | QMD (Local Search Engine)
+→ gộp vào [[qmd]], redirect 2 link
+
+## [2026-09-18] update | LM vs LM
+→ merged (1 nguồn)
+
+## [2026-09-18] merge | LM vs LM (Cohen et al.)
+→ gộp vào [[LM vs LM]], redirect 7 link
+
+## [2026-09-18] update | Transformer (deep learning)
+→ merged (4 nguồn)
+
+## [2026-09-18] merge | Kiến trúc Transformer
+→ gộp vào [[Transformer (deep learning)]], redirect 25 link
+
+## [2026-09-18] update | CLAUDE
+→ merged (2 nguồn)
+
+## [2026-09-18] merge | Schema CLAUDE
+→ gộp vào [[CLAUDE]], redirect 5 link
+
+## [2026-09-18] update | 4-Signal Relevance Model
+→ merged (1 nguồn)
+
+## [2026-09-18] merge | 4-Signal Relevance Model và Phân tích Đồ thị Tri thức
+→ gộp vào [[4-Signal Relevance Model]], redirect 2 link
+
+## [2026-09-18] update | Tài liệu Tích hợp Obsidian, CLI và Công cụ AI 2026
+→ merged (1 nguồn)
+
+## [2026-09-18] merge | Tài liệu đọc thêm về Tích hợp Obsidian và Công cụ CLI 2026
+→ gộp vào [[Tài liệu Tích hợp Obsidian, CLI và Công cụ AI 2026]], redirect 2 link
+
+## [2026-09-18] update | Bandit Learning and Sub-Query Decomposition for Retrieval
+→ merged (1 nguồn)
+
+## [2026-09-18] merge | Query Decomposition for RAG- Balancing Exploration-Exploitation
+→ gộp vào [[Bandit Learning and Sub-Query Decomposition for Retrieval]], redirect 18 link
+
+## [2026-09-18] update | Bản đồ — Các biến thể RAG SOTA
+→ merged (2 nguồn)
+
+## [2026-09-18] merge | Tổng quan các biến thể RAG SOTA
+→ gộp vào [[Bản đồ — Các biến thể RAG SOTA]], redirect 5 link
+
+## [2026-09-18] update | LLM Wiki Pattern by Andrej Karpathy
+→ merged (7 nguồn)
+
+## [2026-09-18] merge | LLM Wiki và Hệ thống Tri thức Cá nhân
+→ gộp vào [[LLM Wiki Pattern by Andrej Karpathy]], redirect 5 link
+
+## [2026-09-18] update | Obsidian Web Clipper
+→ merged (2 nguồn)
+
+## [2026-09-18] merge | Obsidian Web Clipper và Công cụ Nạp nguồn LLM Wiki
+→ gộp vào [[Obsidian Web Clipper]], redirect 4 link
+
+## [2026-09-18] clean | artifacts
+4 trang dọn, 446 giữ nguyên
+
+## [2026-09-18] repair | 1 trang (frontmatter) · gỡ 0 file lạ
+
+## [2026-09-18] lint | 450 trang
+orphan=5 broken=0 stale=0
+
+## [2026-09-18] archive | Lịch trình ngày 2026-07-26
+→ _Wiki/archive/
+
+## [2026-09-18] archive | Codex Logging Bug (GitHub Issue 28224)
+→ _Wiki/archive/
+
+## [2026-09-18] rename | CLAUDE
+→ [[CLAUDE.md (tệp quy tắc agent)]]; 32 link sửa theo nghĩa
+
+## [2026-09-18] repair | 120 trang (frontmatter) · gỡ 0 file lạ
+
+## [2026-09-19] rename | HyDE (RAG)
+→ [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)]], redirect 8 link
+
+## [2026-09-19] link | 224 link / 126 trang
+→ cascade T0/T1 · 0 gray
+
+## [2026-09-19] repair | 202 trang · gỡ 0 file lạ
+
+## [2026-09-19] repair | 38 trang · gỡ 0 file lạ

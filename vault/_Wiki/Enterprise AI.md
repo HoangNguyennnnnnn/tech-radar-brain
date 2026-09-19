@@ -9,6 +9,7 @@ tags:
 - auto-concept
 type: concept
 updated: '2026-07-24'
+summary: "Việc triển khai các công nghệ AI có khả năng mở rộng, bảo mật và tích hợp sâu vào quy trình vận hành, quản trị dữ liệu trong môi trường doanh nghiệp."
 ---
 
 # Enterprise AI

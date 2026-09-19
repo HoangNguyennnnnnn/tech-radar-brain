@@ -1,8 +1,12 @@
 ---
+aliases:
+- Finance Domain Instantiation
 source_count: 1
 sources:
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 status: draft
+summary: Ứng dụng thực nghiệm của khung Online WiCER trong miền tài chính để dự báo
+  biến động cổ phiếu S&P 500 từ dữ liệu tin tức.
 tags:
 - type/concept
 type: concept
@@ -11,9 +15,7 @@ updated: '2026-07-24'
 
 # Finance domain instantiation (Online WiCER)
 
-- **Type:** Nghiên cứu Thực nghiệm Miền Tài chính
-- **Summary:** Ứng dụng thực tế của [[Online WiCER framework]] trong miền tài chính sử dụng dữ liệu tin tức Finnhub financial news corpus để dự báo sự biến động bất thường của cổ phiếu S&P 500.
-- **Aliases:** Finance Domain Instantiation, Finance domain instantiation (Online WiCER), Finance domain instantiation
+Ứng dụng thực tế của [[Online WiCER framework]] trong miền tài chính sử dụng dữ liệu tin tức Finnhub [[Financial and Wikipedia Evaluation Datasets|financial news corpus]] để dự báo sự biến động bất thường của cổ phiếu S&P 500.
 
 ## Kiến trúc Điểm số và [[FinBERT]] / [[BloombergGPT]]
 Trong Finance domain instantiation, tín hiệu mức độ quan trọng $\phi_t$ đóng vai trò là mức độ biến động cổ phiếu bất thường được dự đoán bởi một đầu phân loại (classification head) gắn trên mô hình [[Llama 3.1 8B]] được đóng băng (frozen). [[Llama 3.1 8B]] sử dụng kiến trúc điểm số thống nhất với kích thước chiều ẩn $d = 4096$ trong các thí nghiệm đầu hồi quy (regression head), chạy cục bộ trên chip Apple M4 với 24GB bộ nhớ hợp nhất thông qua MLX. 

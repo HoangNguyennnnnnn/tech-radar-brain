@@ -7,12 +7,11 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Định nghĩa các chỉ số đo lường tín hiệu tầm quan trọng và độ biến động bất thường trong hệ thống tri thức."
+aliases: ["Materiality Signal", "Abnormal Volatility Ratio"]
 ---
 
 # Materiality Signal and Volatility Metrics
-
-type: metric / signal definition
-aliases: Materiality Signal, Abnormal Volatility Ratio, AVR, V(k, n)
 
 ## Liên quan
 - [[Realized Volatility]]

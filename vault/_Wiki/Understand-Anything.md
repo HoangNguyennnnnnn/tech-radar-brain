@@ -8,13 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Công cụ mã nguồn mở phân tích mã nguồn thành đồ thị tri thức (Knowledge Graph) tương tác, hỗ trợ đa agent và các trợ lý AI dòng lệnh."
 ---
 
 # Understand-Anything
 
-Type: Công cụ / Mã nguồn mở
-Summary: Công cụ mã nguồn mở phân tích mã nguồn thành [[Knowledge Graph|đồ thị tri thức]] tương tác, hỗ trợ đa agent và tương thích với nhiều trợ lý AI dòng lệnh.
-Aliases: [Understand-Anything, [[Egonex]]-AI/Understand-Anything, understand-anything.com]
+Công cụ mã nguồn mở phân tích mã nguồn thành [[Knowledge Graph|đồ thị tri thức]] tương tác, hỗ trợ đa agent và tương thích với nhiều trợ lý AI dòng lệnh.
 
 ## Tổng quan và Thông số Dự án
 Understand-Anything (do Lum1104 khởi tạo ban đầu, hiện thuộc sở hữu và phát hành bởi Yuxiang Lin cùng Infinite Universe, Inc. dưới [[MIT License]]) là một kho lưu trữ mã nguồn mở nổi bật trên GitHub (`Egonex-AI/Understand-Anything`) đạt 64.4k stars, 5.3k forks, 205 watching, 601 commits, và 7 releases (phiên bản mới nhất là `v2.7.3` ra mắt ngày 19 tháng 5 năm 2026). Công cụ này biến mã nguồn thành [[Knowledge Graph|đồ thị tri thức]] tương tác tại `understand-anything.com`. 
@@ -48,6 +47,7 @@ Giao diện người dùng thích ứng theo vai trò (Persona-Adaptive UI) đi�
 Tham số `--language` hỗ trợ 6 tùy chọn ngôn ngữ gồm `en`, `zh`, `zh-TW`, `ja`, `ko`, và `ru`, ảnh hưởng trực tiếp đến tóm tắt nút, mô tả, nhãn giao diện, nút bấm, chú thích công cụ (tooltips) và giải thích trong các chuyến tham quan có hướng dẫn. Tùy chọn ngôn ngữ này được lưu trong `.understand-anything/config.json` để tái sử dụng. Tùy chọn cấu hình người dùng cũng được lưu trữ tại `.understand-anything/config.json`.
 
 ## Liên quan
+- [[Egonex]]
 - [[Awesome LLM Knowledge Bases]]
 - [[LLM Wiki Compiler]]
 - [[llmwiki (Compiler và Hệ sinh thái)]]

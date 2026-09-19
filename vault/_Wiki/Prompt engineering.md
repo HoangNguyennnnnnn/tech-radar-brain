@@ -12,12 +12,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Lĩnh vực thiết kế câu lệnh và quản lý hệ thống ngữ cảnh bao gồm system instructions, metadata, API tools để tối ưu hóa hiệu năng LLM."
 ---
 
 # Prompt engineering
 
-- **Type**: Lĩnh vực kỹ thuật phần mềm phụ trợ cho Prompt engineering
-- **Summary**: Context engineering mở rộng từ Prompt engineering để quản lý toàn bộ hệ thống ngữ cảnh, bao gồm system instructions, metadata, API tools và token nhằm tối ưu hóa hiệu năng của [[Large Language Model]].
+Context engineering mở rộng từ Prompt engineering để quản lý toàn bộ hệ thống ngữ cảnh, bao gồm system instructions, metadata, API tools và token nhằm tối ưu hóa hiệu năng của [[Large Language Model]].
 
 ## Kiến trúc Quản lý Ngữ cảnh
 Trong hệ sinh thái phát triển ứng dụng thông minh hiện đại, Prompt engineering cung cấp phương pháp thiết kế câu lệnh đầu vào, trong khi **Context engineering** đảm nhiệm vai trò quản lý toàn bộ hạ tầng thông tin xung quanh. 

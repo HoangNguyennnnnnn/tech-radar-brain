@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-23'
+summary: "Cơ chế trong thuật toán WiCER giúp ghim các sự kiện quan trọng để đảm bảo chúng được bảo toàn qua các vòng lặp biên dịch, khắc phục mất mát thông tin."
 ---
 
 # Fact Pinning

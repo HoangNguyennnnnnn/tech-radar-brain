@@ -7,12 +7,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Công cụ chuyển đổi dự án Deno thành ứng dụng máy tính độc lập, hỗ trợ biên dịch chéo và cập nhật tự động."
 ---
 
 # Deno Desktop
 
-Type: Tool / Application Runtime
-Summary: Tính năng Deno Desktop (xuất hiện từ phiên bản Deno v2.9.0) giúp chuyển đổi các dự án Deno thành ứng dụng máy tính khép kín (self-contained desktop application), hỗ trợ biên dịch chéo và cập nhật tự động.
+Tính năng Deno Desktop (xuất hiện từ phiên bản Deno v2.9.0) giúp chuyển đổi các dự án Deno thành ứng dụng máy tính khép kín (self-contained desktop application), hỗ trợ biên dịch chéo và cập nhật tự động.
 
 ## Giới thiệu và Khả năng Triển khai
 Deno Desktop là một công cụ mạnh mẽ được tích hợp bắt đầu từ Deno Desktop phiên bản v2.9.0 (và tiếp tục hoàn thiện trong Deno 2.9). Mục đích chính của công cụ này là biến một dự án Deno thông thường thành một ứng dụng máy tính độc lập (self-contained desktop application) mà không cần cấu hình phức tạp bên ngoài. 

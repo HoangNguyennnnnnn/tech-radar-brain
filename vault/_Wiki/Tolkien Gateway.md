@@ -7,10 +7,10 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Trang wiki do người hâm mộ xây dựng với hàng ngàn trang liên kết chéo về thế giới của Tolkien."
+aliases: ["Tolkien Wiki", "Tolkien Gateway Database"]
 ---
 
 # Tolkien Gateway
 
-- Type: Fan Wiki / Reference Site
-- Aliases: `Tolkien Wiki`, `Tolkien Gateway Database`
-- Summary: Một trang wiki do người hâm mộ xây dựng bao gồm hàng ngàn trang liên kết chéo về các nhân vật, địa điểm, sự kiện và ngôn ngữ.
+Một trang wiki do người hâm mộ xây dựng bao gồm hàng ngàn trang liên kết chéo về các nhân vật, địa điểm, sự kiện và ngôn ngữ.

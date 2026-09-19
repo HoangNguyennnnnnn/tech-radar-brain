@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Hệ thống cấu hình quản lý ngân sách ngữ cảnh, phân bổ token và các giới hạn lịch sử hội thoại trong LLM Wiki."
 ---
 
 # LLM Wiki Context Window & Budget Control
 
-- Type: System Configuration / Resource Management
-- Summary: Quản lý ngân sách ngữ cảnh, phân bổ token và các giới hạn lịch sử hội thoại trong LLM Wiki.
+Quản lý ngân sách ngữ cảnh, phân bổ token và các giới hạn lịch sử hội thoại trong LLM Wiki.
 
 ## Liên quan
 - [[Prompt engineering]]

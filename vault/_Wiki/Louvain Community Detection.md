@@ -8,13 +8,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Thuật toán phát hiện cộng đồng được sử dụng để tự động phân cụm tri thức trong LLM Wiki."
+aliases: ["Phát hiện cộng đồng Louvain"]
 ---
 
 # Louvain Community Detection
 
-Type: Algorithm
-Summary: Thuật toán phát hiện cộng đồng được sử dụng để tự động phân cụm tri thức trong LLM Wiki.
-Aliases: Phát hiện cộng đồng Louvain, Louvain Algorithm
+Thuật toán phát hiện cộng đồng được sử dụng để tự động phân cụm tri thức trong LLM Wiki.
 
 ## Liên quan
 - [[LLM Wiki Graph & Search Signals]]

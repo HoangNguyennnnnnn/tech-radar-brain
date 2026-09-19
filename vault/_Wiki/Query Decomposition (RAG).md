@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kỹ thuật phân rã truy vấn phức tạp thành các sub-query đơn giản hơn để cải thiện khả năng truy xuất và bao phủ thông tin trong RAG."
 ---
 
 # Query Decomposition (RAG)
@@ -27,10 +28,10 @@ updated: '2026-07-24'
 *   Việc giới thiệu tài liệu không liên quan làm giảm chất lượng tạo sinh (generation) của LLM.
 *   Các phương pháp phân bổ tài liệu truyền thống thường truy xuất một số lượng tài liệu cố định cho mỗi sub-query, không thích ứng với tiện ích thực tế của chúng.
 
-**Giải pháp được đề xuất trong [[Query Decomposition for RAG: Balancing Exploration-Exploitation]]**:
+**Giải pháp được đề xuất trong [[Bandit Learning and Sub-Query Decomposition for Retrieval]]**:
 Kết hợp với [[Multi-Armed Bandit (MAB)]] để phân bổ ngân sách truy xuất một cách thích ứng giữa các sub-query, cân bằng giữa [[Exploitation-Exploration Dilemma]]. Điều này giúp chọn lọc các tài liệu liên quan hiệu quả hơn, giảm nhiễu và tối ưu hóa việc sử dụng cửa sổ ngữ cảnh của LLM.
 
-**Liên quan đến:** [[Retrieval Augmented Generation]], [[Query Decomposition for RAG: Balancing Exploration-Exploitation]], [[Multi-hop Question Answering (QA)]], [[Prompt engineering]], [[Large Language Model]].
+**Liên quan đến:** [[Retrieval Augmented Generation]], [[Bandit Learning and Sub-Query Decomposition for Retrieval]], [[Multi-hop Question Answering (QA)]], [[Prompt engineering]], [[Large Language Model]].
 
 ## Liên quan
 - [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
@@ -40,7 +41,7 @@ Kết hợp với [[Multi-Armed Bandit (MAB)]] để phân bổ ngân sách truy
 - [[Modular RAG Flow Patterns]]
 - [[Chunk Compression (RAG)]]
 - [[Re-ranking (RAG)]]
-- [[HyDE (RAG)]]
+- [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)]]
 - [[Query Rewriting (RAG)]]
 - [[Knowledge Graph]]
 - [[Microsoft GraphRAG]]

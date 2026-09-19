@@ -24,6 +24,6 @@ Dự án của **atomicstrata** (`atomicmemory`) là một trình [[Wiki Compile
 
 ## Liên quan
 - [[Antigravity]]
-- [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
+- [[LLM Wiki App (lucasastorian)]]
 - [[atomicstrata-llm-wiki-compiler]]
 - [[Wiki Compiler App (ussumant)]]

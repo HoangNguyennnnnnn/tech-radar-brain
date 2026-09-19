@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kết quả kiểm tra các benchmark CoQA, GPQA và ứng dụng thực tế của kỹ thuật nén ngữ cảnh cho tác nhân và cơ sở tri thức."
+aliases: ["Benchmark Evaluation and Use Cases of Context Compilation"]
 ---
 
 # Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh
 
-- Type: Đánh giá Benchmark & Ứng dụng (Evaluation Benchmarks & Use Cases)
-- Summary: Kết quả kiểm tra trên các benchmark CoQA, GPQA cùng các ứng dụng thực tế cho agent cá nhân hóa và [[Knowledge base|cơ sở tri thức]] doanh nghiệp.
-- Aliases: Benchmark Evaluation and Use Cases of Context Compilation
+Kết quả kiểm tra trên các benchmark CoQA, GPQA cùng các ứng dụng thực tế cho agent cá nhân hóa và [[Knowledge base|cơ sở tri thức]] doanh nghiệp.
 
 ## Liên quan
 - [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]]

@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-07-24_ImprovedMeanFlow|2026-07-24 ImprovedMeanFlow]]'
 status: draft
+summary: Chi tiết các tham số cấu hình, hàm toán học và kỹ thuật điều kiện hóa quy
+  mô hướng dẫn (CFG) dùng trong iMF.
 tags:
 - type/concept
 type: concept
@@ -11,8 +13,7 @@ updated: '2026-07-26'
 
 # Tham số và Kỹ thuật Tối ưu hóa trong iMF
 
-type: technical-concept
-summary: Chi tiết các tham số cấu hình, hàm toán học và kỹ thuật điều kiện hóa quy mô hướng dẫn (CFG) dùng trong iMF.
+Chi tiết các tham số cấu hình, hàm toán học và kỹ thuật điều kiện hóa quy mô hướng dẫn (CFG) dùng trong [[Improved MeanFlow (iMF)|iMF]].
 
 ## Liên quan
 - [[Transformer (deep learning)]]

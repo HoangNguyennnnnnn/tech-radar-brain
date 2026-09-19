@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+summary: "Thế hệ đầu tiên của Retrieval Augmented Generation với quy trình tuyến tính: lập chỉ mục, truy xuất dựa trên độ tương đồng và tạo câu trả lời bằng LLM."
 ---
 
 # Naive RAG
@@ -39,13 +40,9 @@ Sự phát triển từ Naive RAG đã dẫn đến các thế hệ [[Advanced R
 - [[RAG truyền thống]]
 - [[Corrective RAG]]
 
-
-- Type: Concept / RAG Paradigm
-- Aliases: Naive RAG, [[RAG truyền thống]]
-
 ## Tổng quan
 Naive RAG là mô hình [[Retrieval Augmented Generation]] cơ bản nhất, đi theo một pipeline tuyến tính gồm ba bước: Lập chỉ mục (Index), Truy hồi (Retrieve), và Sinh văn bản (Generate). Trong giai đoạn sinh, mô hình sử dụng công thức $y = \text{LLM}([D_q, q])$, trong đó $D_q$ biểu diễn các phân đoạn top-k (chunks) dựa trên độ đo [[Cosine similarity]].
 
-Xem thêm các biến thể tiên tiến hơn tại [[Advanced RAG]], [[Modular RAG]], và [[Tổng quan các biến thể RAG SOTA]].
+Xem thêm các biến thể tiên tiến hơn tại [[Advanced RAG]], [[Modular RAG]], và [[Bản đồ — Các biến thể RAG SOTA]].
 
 ---

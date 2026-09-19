@@ -7,12 +7,11 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Hệ thống lưu đệm (caching) và cơ sở dữ liệu hiệu năng cao hỗ trợ lưu trữ và truy xuất dữ liệu nhanh chóng."
+aliases: ["Redis cache"]
 ---
 
 # Redis
-
-Type: Hệ thống lưu đệm và cơ sở dữ liệu / Caching and Persistence System
-Aliases: Redis, Redis cache
 
 ## Liên quan
 - [[Embedding Cache]]

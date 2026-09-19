@@ -2,6 +2,9 @@
 type: daily
 date: {{date}}
 tags: [daily]
+created: {{date}}
+status: draft
+confidence: medium
 ---
 
 # {{date}}

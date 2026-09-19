@@ -8,13 +8,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Chi tiết phần cứng, siêu tham số và tập dữ liệu surrogate dùng để huấn luyện mô hình Latent Context Compilation."
+aliases: ["Hyperparameters & Experimental Setup", "Training Hyperparameters and Datasets for LCLM", "Thông số Huấn luyện LCLM"]
 ---
 
 # Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation
 
-- Type: Cấu hình hệ thống / Thiết lập Thực nghiệm
-- Summary: Chi tiết phần cứng, siêu tham số và tập dữ liệu surrogate dùng để huấn luyện [[Latent Context Compilation]].
-- Aliases: Hyperparameters & Experimental Setup
+Chi tiết phần cứng, siêu tham số và tập dữ liệu surrogate dùng để huấn luyện [[Latent Context Compilation]].
 
 ## Liên quan
 - [[Prompt engineering]]
@@ -30,7 +30,4 @@ updated: '2026-07-24'
 - [[Context Reconstruction Task]]
 - [[Manifold Regularization và Context Reconstruction Task]]
 
-
-- Type: Experimental Configuration & Training Setup
-- Summary: Detailed learning rates, token allocations, dataset mixtures, and hardware cluster configurations for training LCLM models.
-- Aliases: Training Hyperparameters and Datasets for LCLM, Thông số Huấn luyện LCLM
+Detailed learning rates, token allocations, dataset mixtures, and hardware cluster configurations for training LCLM models.

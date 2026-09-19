@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Danh mục các trình soạn thảo mã nguồn và công cụ dòng lệnh tích hợp tác nhân AI để hỗ trợ lập trình."
+aliases: ["AI Code Editors"]
 ---
 
 # IDE & Viewers
 
-- **Type**: Tool Category
-- **Summary**: Các trình soạn thảo mã nguồn và công cụ dòng lệnh tích hợp [[AI Agent|tác nhân AI]] ([[AI Agent|Agentic AI]]).
-- **Aliases**: AI Code Editors, AI Coding Agents.
+Các trình soạn thảo mã nguồn và công cụ dòng lệnh tích hợp [[AI Agent|tác nhân AI]] ([[AI Agent|Agentic AI]]).
 
 ## Liên quan
 - [[Cursor (Plan Mode)]]

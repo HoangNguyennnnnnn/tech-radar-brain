@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp các phương pháp cắt tỉa, mô hình autoencoder và kỹ thuật nén ngữ cảnh tiềm ẩn trong hệ sinh thái AI."
+aliases: ["Context Compression SOTA Methods"]
 ---
 
 # Các phương pháp Nén Ngữ cảnh và So sánh SOTA
 
-- Type: Phân tích so sánh (Comparative Analysis)
-- Summary: Tổng hợp các phương pháp cắt tỉa trích xuất, mô hình autoencoder và kỹ thuật nén ngữ cảnh tiềm ẩn trong hệ sinh thái AI.
-- Aliases: Context Compression SOTA Methods
+Tổng hợp các phương pháp cắt tỉa trích xuất, mô hình autoencoder và kỹ thuật nén ngữ cảnh tiềm ẩn trong hệ sinh thái AI.
 
 ## Liên quan
 - [[Cartridges and Context Compression SOTA Methods]]

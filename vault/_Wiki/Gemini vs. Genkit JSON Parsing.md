@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Trải nghiệm thực tế về việc Gemini không duy trì được cấu trúc output, dẫn đến việc chuyển đổi từ Genkit sang parse JSON thủ công."
+aliases: ["Gemini JSON parsing issue"]
 ---
 
 # Gemini vs. Genkit JSON Parsing
 
-- Type: Development Challenge / LLM Structured Output
-- Aliases: `Gemini JSON parsing issue`, `Genkit schema enforcement failure`
-- Summary: Trải nghiệm thực tế khi Gemini không duy trì được cấu trúc output, dẫn đến việc chuyển đổi từ Genkit sang parse JSON thủ công.
+Trải nghiệm thực tế khi Gemini không duy trì được cấu trúc output, dẫn đến việc chuyển đổi từ Genkit sang parse JSON thủ công.
 
 ## Liên quan
 - [[LLM Wiki Compiler]]

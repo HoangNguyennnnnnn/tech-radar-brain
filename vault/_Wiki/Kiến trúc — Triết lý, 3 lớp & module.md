@@ -16,7 +16,7 @@ updated: 2026-06-21
 ## 1. Triết lý: LLM-Wiki thay vì RAG
 | | RAG | [[Large Language Model|LLM]]-Wiki (project này) |
 |---|---|---|
-| Khi hỏi | Lục lại tài liệu thô **mỗi lần** | Đọc trang **đã biên dịch** |
+| Khi hỏi | Lục lại [[Raw sources|tài liệu thô]] **mỗi lần** | Đọc trang **đã biên dịch** |
 | Token | Cao (đọc lại) | Thấp (biên dịch 1 lần) |
 | Kiến thức | Không tích luỹ | **Tích luỹ** (compounding) |
 | Ảo giác | Dễ | Ít (trang gọn, có cross-ref) |

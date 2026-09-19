@@ -1,10 +1,12 @@
 ---
-type: guide
-tags: [type/guide, domain/dev]
-status: evergreen
-updated: 2026-06-21
 source_count: 0
 sources: []
+status: evergreen
+tags:
+- type/guide
+- domain/dev
+type: guide
+updated: '2026-09-18'
 ---
 
 # Kiến trúc — Luồng dữ liệu end-to-end
@@ -35,7 +37,7 @@ Câu trả lời + trích nguồn
 1. **Idempotency gate** (`_src_hash` + ledger): nguồn không đổi → `{action: "skipped"}`, không tốn token. `--force` để bỏ qua.
 2. **Decision gate** (`resolve_action`): mỗi trang ứng viên → ADD/UPDATE/NOOP (tránh trùng/ghi đè mù).
 3. **Evolution** (`evolve_neighbors`): sau khi ghi → tự nối trang giống nhau (graph tự dày).
-4. **Index-first** (`query_context`): đọc `index.md` trước khi search nội dung.
+4. **Search + index bù** (`query_context`): [[Thuật toán — Hybrid Search|hybrid search]] xếp hạng; `index.md` chỉ bù trang search sót (xếp sau).
 5. **Coverage gate** (`answer`): trang thiếu nguồn chỉ tham khảo, không làm căn cứ.
 
 ## Bảo trì nền (định kỳ, 0 LLM)
@@ -43,3 +45,6 @@ Câu trả lời + trích nguồn
 - [[Tool — Lint & Hygiene]]: orphan/broken/mâu thuẫn/provenance.
 
 Tiếp: [[Kiến trúc — Hai chế độ chạy]].
+
+## Đã thay thế (lịch sử)
+- [2026-09-18] ~~4. **Index-first** (`query_context`): đọc `index.md` trước khi search nội dung.~~ → 4. **Search + index bù** (`query_context`): hybrid search xếp hạng; `index.md` chỉ bù trang search sót (xếp sau).

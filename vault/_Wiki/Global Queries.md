@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Các câu hỏi tổng quát yêu cầu tổng hợp thông tin từ nhiều nguồn hoặc thực thể khác nhau trong tập dữ liệu lớn."
 ---
 
 # Global Queries
@@ -22,6 +23,6 @@ Global Queries (Câu hỏi vĩ mô) là các loại câu hỏi mang tính tổng
 ## Liên quan
 - [[Multi-modal Search]]
 - [[Modular RAG]]
-- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[Query Decomposition (RAG)]]
 - [[Multi-hop Question Answering (QA)]]

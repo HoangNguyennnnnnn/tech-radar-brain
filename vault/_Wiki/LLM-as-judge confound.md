@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Vấn đề phương pháp luận khi LLM trọng tài sử dụng bộ nhớ tham số huấn luyện thay vì chỉ dựa vào ngữ cảnh được cung cấp để chấm điểm."
 ---
 
 # LLM-as-judge confound

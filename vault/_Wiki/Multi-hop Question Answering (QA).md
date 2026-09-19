@@ -4,6 +4,8 @@ sources:
 - '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
 - '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
 status: draft
+summary: Tác vụ QA yêu cầu tích hợp thông tin từ nhiều nguồn tài liệu khác nhau để
+  trả lời các câu hỏi phức tạp đòi hỏi tìm kiếm đường dẫn kiến thức.
 tags:
 - type/concept
 type: concept
@@ -19,7 +21,7 @@ Multi-hop Question Answering (QA) là một loại tác vụ Question Answering 
 *   Để giải quyết các tác vụ như vậy, các hệ thống [[RAG truyền thống]] thường phải sử dụng nhiều bước truy xuất và tạo sinh [[Large Language Model|LLM]] lặp đi lặp lại (ví dụ: [[IRCoT (Iterative Retrieval with Chain-of-Thought)]]) để ghép nối các đoạn văn bản rời rạc. Tuy nhiên, ngay cả khi được thực hiện hoàn hảo, phương pháp này vẫn thường không đủ cho nhiều kịch bản [[Knowledge Integration (AI)]] phức tạp, đặc biệt là các câu hỏi "path-finding [[Thuật toán — Multi-hop & Bandit|multi-hop]] questions" yêu cầu tìm kiếm đường dẫn trong mạng lưới kiến thức.
 
 **Giải pháp của [[Thuật toán — Graph Boost (PPR)|HippoRAG]]:**
-HippoRAG được thiết kế đặc biệt để giải quyết các thách thức của Multi-hop Question Answering (QA) bằng cách:
+[[Hippocampus (HippoRAG)|HippoRAG]] được thiết kế đặc biệt để giải quyết các thách thức của Multi-hop Question Answering (QA) bằng cách:
 *   Sử dụng [[Knowledge Graph|Knowledge Graph (KG)]] làm chỉ mục bộ nhớ dài hạn, cho phép lưu trữ các liên kết và hiệp hội giữa các đơn vị kiến thức.
 *   Áp dụng thuật toán [[Personalized PageRank (PPR)]] để khám phá các đường dẫn trong [[Knowledge Graph|KG]] và thực hiện suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] trong một bước truy xuất duy nhất. Điều này giúp HippoRAG tích hợp thông tin hiệu quả hơn nhiều.
 
@@ -30,7 +32,7 @@ Xem thêm: [[Thuật toán — Multi-hop & Bandit|Multi-hop]] & Bandit
 
 ## Liên quan
 - [[Multi-modal Search]]
-- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[RepLiQA]]
 - [[Modular RAG]]
 - [[Global Queries]]
@@ -58,7 +60,7 @@ Multi-hop Question Answering (QA) là một loại tác vụ Hỏi đáp (QA) tr
 *   **[[Chain-of-Thought]] (CoT)**: Hướng dẫn LLM suy luận từng bước.
 *   **[[IRCoT (Iterative Retrieval with Chain-of-Thought)]]**: Kết hợp truy xuất lặp lại với suy luận CoT.
 *   **[[GraphRAG]]**: Sử dụng [[Knowledge Graph|Đồ thị tri thức]] (Knowledge Graphs) để biểu diễn mối quan hệ giữa các thực thể, giúp dễ dàng duyệt qua các liên kết và tổng hợp thông tin từ nhiều "hop". [[GraphRAG]] đặc biệt hiệu quả trong việc giải quyết các Multi-hop Question Answering (QA) bằng cách tận dụng cấu trúc đồ thị và [[Hybrid Retrieval (GraphRAG)]].
-*   **[[Agentic RAG]]**: Các [[AI Agent]] có thể lập kế hoạch và thực hiện các bước truy xuất thông tin cần thiết để trả lời câu hỏi [[Thuật toán — Multi-hop & Bandit|đa bước]].
+*   **[[Agentic RAG]]**: Các [[AI Agent]] có thể lập kế hoạch và thực hiện các bước [[Information retrieval|truy xuất thông tin]] cần thiết để trả lời câu hỏi [[Thuật toán — Multi-hop & Bandit|đa bước]].
 
 **Benchmarks:**
 *   [[HotpotQA (Benchmark)]]

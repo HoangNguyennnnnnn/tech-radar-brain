@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Nhiệm vụ huấn luyện trong Latent Context Compilation nhằm đảm bảo Buffer Tokens giữ được độ trung thực cao so với ngữ cảnh gốc."
 ---
 
 # Context Reconstruction Task

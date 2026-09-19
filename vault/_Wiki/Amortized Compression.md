@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phương pháp giải quyết Context Bottleneck trong LLM bằng cách học chính sách nén cố định hoặc nén mềm để giảm độ dài đầu vào."
 ---
 
 # Amortized Compression

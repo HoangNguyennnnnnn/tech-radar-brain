@@ -52,13 +52,8 @@ Bản thân Second Brain là một dạng KB markdown nhẹ (xem [[Personal Know
 - [[Hippocampus (HippoRAG)]]
 - [[KV Cache]]
 
-
 Nguồn Wikipedia bổ sung: Knowledge base là kho lưu trữ thông tin có cấu trúc dùng cho hệ thống AI hoặc con người tra cứu. Phân loại: machine-readable KB (Cyc, Freebase) vs human-readable KB (FAQ, documentation). Liên quan chặt với [[Expert Systems]] và knowledge engineering. Trong AI hiện đại, KB được dùng làm nguồn cho RAG.
 
+Cơ sở tri thức (knowledge base) là tập hợp các câu diễn đạt bằng ngôn ngữ biểu diễn tri thức, tích hợp giao diện nhập/truy vấn và suy luận để lưu trữ dữ liệu cấu trúc phức tạp.
 
-- **Type**: Core Concept / Technology
-- **Summary**: Cơ sở tri thức (knowledge base) là tập hợp các câu diễn đạt bằng ngôn ngữ biểu diễn tri thức, tích hợp giao diện nhập/truy vấn và suy luận để lưu trữ dữ liệu cấu trúc phức tạp.
-
-
-type: concept
-summary: A knowledge base is a formal collection of sentences or complex structured data with interfaces for queries and updates, originating historically from [[Expert Systems]].
+A knowledge base is a formal collection of sentences or complex structured data with interfaces for queries and updates, originating historically from [[Expert Systems]].

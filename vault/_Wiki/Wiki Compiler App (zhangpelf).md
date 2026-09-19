@@ -36,23 +36,19 @@ updated: '2026-07-24'
 - [[Information Loss (Compilation)]]
 - [[Compilation Gap]]
 
-
 Wiki Compiler App (zhangpelf) là một mã nguồn mở/công cụ tri thức học thuật cấp cao (Academic-grade Agentic Knowledge Orchestration Engine) phiên bản V3 do **zhangpelf** phát triển trên GitHub (`zhangpelf/wiki-compiler`), nhằm hiện thực hóa triết lý [[LLM Wiki Pattern by Andrej Karpathy]] để chấm dứt tình trạng "chỉ nhớ không đọc" (digital hoarding).
 
-== Các Đặc Tính Cốt Lõi (V3) ==
+## Các Đặc Tính Cốt Lõi (V3)
 - **Weaver 2.1 (Map-Reduce)**: Hỗ trợ cờ `--files` để chỉ định thủ công các tài liệu nguồn cho mục đích cross-examination (đối chiếu chéo) và tổng quan học thuật với cơ chế **Sentence-level Source Citation (LSC)** (mỗi kết luận đều đi kèm 引文 để loại bỏ ảo giác).
 - **Nightly Dreaming (`/wiki-dream`)**: Tính năng "làm đêm" chủ động quét dữ liệu thô chưa xử lý và tìm kiếm các mối liên kết yếu giữa các khái niệm khác nhau nhằm kết tinh ra các điểm nhận định ([[Nightly Dreaming (LLM Wiki)]] / Insight.md).
 - **VK Spec 1.0 Protocol**: Thiết lập chuẩn công nghiệp tự động hóa cho kho tri thức cá nhân dựa trên cấu trúc 3 tầng (`raw/`, `wiki/`, `.meta/`) kèm theo mô hình trưởng thành (maturity model) từ `stub` đến `authoritative`.
 - **Idempotent Sync (编译幂等)**: Động cơ chống trùng lặp bằng hàm băm (hash-based duplicate prevention), đảm bảo chỉ xử lý các tệp mới hoặc đã chỉnh sửa trong mỗi lần chạy lệnh `/wiki-compiler`.
 
-== Luồng Công Việc (VK Workflow) ==
-1. **Raw Ingestion (`raw/`)**: Đưa tài liệu thô vào hệ thống.
+## Luồng Công Việc (VK Workflow)
+1. **Raw Ingestion (`raw/`)**: Đưa [[Raw sources|tài liệu thô]] vào hệ thống.
 2. **Incremental Compilation**: Chạy `/wiki-compiler` để tự động kiểm tra theo VK Spec, trích xuất thực thể và lưu vào cấu trúc thư mục [[Obsidian (software)]] `wiki/`.
 3. **Deep Synthesis (`/wiki-weaver`)**: Gom nhóm các mảnh tri thức thông qua Map-Reduce để phân tích đồng thuận, chia rẽ học thuật và tạo tài liệu nguồn gốc khắt khe.
 
 Xem thêm các công cụ tương tự tại [[Wiki Compiler Implementations (Insight)]], [[Wiki Compiler App (atomicstrata)]], [[Wiki Compiler App (ussumant)]], [[LLM Wiki App (lucasastorian)]], và [[LLM Wiki App (nashsu)]].
 
-
-Type: Repository / Tool
-Summary: Tổng quan về kho lưu trữ mã nguồn zhangpelf/wiki-compiler thuộc hệ sinh thái [[Wiki Compiler]].
-Aliases: zhangpelf/wiki-compiler, zhangpelf wiki-compiler, zhangpelf-wiki-compiler
+Tổng quan về kho lưu trữ mã nguồn zhangpelf/wiki-compiler thuộc hệ sinh thái [[Wiki Compiler]].

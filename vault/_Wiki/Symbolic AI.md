@@ -58,7 +58,4 @@ Ngày nay, Symbolic AI đang chứng kiến sự hồi sinh thông qua **Neuro-S
 - [[Symbolic Artificial Intelligence]]
 - [[Network-free AI]]
 
-
-* **Type**: Research Organization / AI Lab
-* **Summary**: Phòng thí nghiệm nghiên cứu trí tuệ nhân tạo có trụ sở tại Tokyo, nổi tiếng với các công trình về hợp nhất mô hình (model merging) và điều phối học tập như Trinity và Conductor.
-* **Aliases**: Sakana
+Phòng thí nghiệm nghiên cứu trí tuệ nhân tạo có trụ sở tại Tokyo, nổi tiếng với các công trình về hợp nhất mô hình (model merging) và điều phối học tập như [[Trinity and Conductor|Trinity]] và Conductor.

@@ -1,9 +1,13 @@
 ---
+aliases:
+- LLM Wiki Compiler v2.1
 source_count: 1
 sources:
 - '[[2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud|2026-06-20 GitHub - ussumantllm-wiki-compiler
   Claud]]'
 status: draft
+summary: Công cụ biên dịch tài liệu thô thành wiki chủ đề giúp tiết kiệm 90% chi phí
+  ngữ cảnh token, tích hợp hai lớp tài liệu Global và Local.
 tags:
 - type/concept
 type: concept
@@ -12,9 +16,7 @@ updated: '2026-07-24'
 
 # LLM Wiki Compiler
 
-- Type: Software Tool / Context Compression System
-- Summary: Công cụ biên dịch tài liệu thô thành wiki chủ đề giúp tiết kiệm khoảng 90% chi phí ngữ cảnh ngữ token, tích hợp hai lớp tài liệu Global và Local.
-- Aliases: [[Wiki Compiler]], ussumant/[[LLM Wiki Pattern by Andrej Karpathy|llm-wiki]]-compiler GitHub repository, LLM Wiki Compiler v2.1
+Công cụ biên dịch [[Raw sources|tài liệu thô]] thành wiki chủ đề giúp tiết kiệm khoảng 90% chi phí ngữ cảnh ngữ token, tích hợp hai lớp tài liệu Global và Local.
 
 ## Phương pháp Biên dịch và Giảm thiểu Ngữ cảnh
 LLM Wiki Compiler giảm thiểu chi phí ngữ cảnh khoảng 90% bằng cách chuyển đổi các tệp tri thức thô hoặc mã nguồn thành hệ thống wiki theo chủ đề 2. Thay vì phải đọc từ 13 tệp thô trở lên (~3.200 dòng) cho mỗi phiên làm việc, hệ thống chỉ yêu cầu đọc `INDEX` cùng 2 bài viết chủ đề (~330 dòng) 6. 
@@ -44,6 +46,8 @@ Hệ thống đánh giá độ tin cậy dựa trên số lượng nguồn tríc
 Đối với các chủ đề nhạy cảm về thời gian, bộ biên dịch sẽ gắn biểu tượng cảnh báo cho các khiếu nại/thông tin cũ hơn 18 tháng 43. Riêng các chủ đề ổn định như phát triển sự nghiệp hoặc cá nhân, ngưỡng thời gian suy giảm được nâng lên 24 hoặc 48 tháng 44.
 
 ## Liên quan
+- [[Wiki Compiler]]
+- [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[LCLM (Latent Context Language Models)]]
 - [[Obsidian Web Clipper]]
 - [[LLM Wiki App (lucasastorian)]]

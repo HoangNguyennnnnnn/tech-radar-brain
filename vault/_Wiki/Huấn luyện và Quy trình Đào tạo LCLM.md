@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tài liệu tổng hợp các giai đoạn huấn luyện, siêu tham số và cấu hình phần cứng cho các mô hình LCLM."
+aliases: ["Stage 0-3 LCLM"]
 ---
 
 # Huấn luyện và Quy trình Đào tạo LCLM
 
-- Type: Quy trình Huấn luyện Mô hình (Training Recipe & SFT Mixture)
-- Summary: Tài liệu tổng hợp các giai đoạn huấn luyện, siêu tham số, dữ liệu SFT và cấu hình phần cứng cho [[LCLM (Latent Context Language Models)]].
-- Aliases: Training Recipe, SFT mixture, Stage 0-3 LCLM
+Tài liệu tổng hợp các giai đoạn huấn luyện, siêu tham số, dữ liệu SFT và cấu hình phần cứng cho [[LCLM (Latent Context Language Models)]].
 
 ## Liên quan
 - [[LCLM Architecture Search and Training Datasets]]

@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tập hợp các kỹ thuật như PagedAttention và lượng tử hóa nhằm cải thiện hiệu suất, bộ nhớ và tốc độ của KV Cache trong suy luận LLM."
 ---
 
 # KV Cache Optimization

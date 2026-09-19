@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Thành phần kiến trúc trong LCLM giúp tổng hợp các trạng thái ẩn từ encoder thành các latent token đại diện cho ngữ cảnh đã nén."
 ---
 
 # Pooling method (LCLM)

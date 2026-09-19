@@ -7,6 +7,8 @@ sources:
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming]]'
 - '[[Retrieval_augmented_generation]]'
 status: draft
+summary: Phương pháp tải trước tri thức vào ngữ cảnh và lưu trữ KV Cache để loại bỏ
+  chi phí và lỗi truy xuất khi suy luận.
 tags:
 - type/concept
 type: concept
@@ -25,7 +27,7 @@ CAG thể hiện một trực giác tương tự như [[LLM Wiki Pattern by Andr
 
 **Thách thức:**
 Mặc dù CAG giải quyết vấn đề lỗi truy xuất, nó vẫn kế thừa một số thách thức cố hữu của việc sử dụng ngữ cảnh dài:
-*   **[[Lost in the Middle Problem]]**: Khi số lượng tài liệu trong ngữ cảnh trở nên quá lớn, LLM có thể gặp khó khăn trong việc truy xuất thông tin quan trọng nằm ở giữa.
+*   **[[Lost in the Middle Problem]]**: Khi số lượng tài liệu trong ngữ cảnh trở nên quá lớn, LLM có thể gặp khó khăn trong việc [[Information retrieval|truy xuất thông tin]] quan trọng nằm ở giữa.
 *   **[[Attention Dilution]]**: Sự chú ý của mô hình có thể bị pha loãng trên một lượng lớn token, làm giảm khả năng tập trung vào các chi tiết quan trọng.
 *   **[[Information Loss (Compilation)]]**: Nếu tri thức không được biên dịch hiệu quả từ các nguồn thô, thông tin quan trọng có thể bị mất trước khi được đưa vào ngữ cảnh.
 
@@ -73,8 +75,8 @@ Cache-Augmented Generation (CAG) là một bước tiến quan trọng trong vi�
 > Câu hỏi: cụ thể hơn
 
 **Fact đã pin:**
-- WiCER là một thuật toán lặp lại lấy cảm hứng từ CEGAR (Counterexample-Guided Abstraction Refinement) để đóng "Compilation Gap" bằng cách đánh giá wiki qua các diagnostic probes và ép buộc bảo toàn các facts bị mất.
-- Trong các thử nghiệm trên 17 chủ đề RepLiQA, WiCER giúp phục hồi 80% chất lượng bị mất do biên dịch mù quáng và giảm 55% tỷ lệ lỗi thảm khốc (catastrophic failures).
+- WiCER là một thuật toán lặp lại lấy cảm hứng từ [[CEGAR (Counterexample-Guided Abstraction Refinement)]] để đóng "[[Compilation Gap]]" bằng cách đánh giá wiki qua các diagnostic probes và ép buộc bảo toàn các facts bị mất.
+- Trong các thử nghiệm trên 17 chủ đề [[RepLiQA]], WiCER giúp phục hồi 80% chất lượng bị mất do biên dịch mù quáng và giảm 55% tỷ lệ lỗi thảm khốc (catastrophic failures).
 - Một nghiên cứu ablation xác nhận rằng sự cải thiện của WiCER đến từ việc chẩn đoán có mục tiêu (targeted diagnosis, +0.95 điểm) thay vì chỉ ghim thông tin một cách ngẫu nhiên (generic pinning, +0.16 điểm).
 
 WiCER: Wiki-memory Compile, Evaluate, Refine
@@ -87,13 +89,13 @@ Greenwich, CT 06830, USA
 juan.huerta@zinnia.com
 Abstract
 TheLLM Wikipattern—to compile and provide domain knowledge into a persistent
-artifact and serve it to LLMs via KV cache inference—promises context access
+artifact and serve it to LLMs via [[KV Cache]] inference—promises context access
 at sub-second latency with zero retrieval failure. Realizing this requires solving
 thecompilation gap: LLM-compilation distilling raw documents into a wiki with-
 out catastrophically discarding critical facts. We characterize this gap across 17
 RepLiQA domains (6,800 questions): we observe that full-context KV cache infer-
 ence outperforms RAG on curated knowledge (4.38 vs. 4.08/5, 7.3× faster TTFT)
-but degrades below RAG at scale due to attention dilution, and blind compilation
+but degrades below RAG at scale due to [[Attention Dilution]], and blind compilation
 fails entirely (2.14–2.32 vs. 3.46, 53–60% catastrophic failure rate). To address the
 compilation gap, we proposeWiCER(Wiki-memory Compile, Evaluate, Refine),
 an iterative algorithm inspired by counterexample-guided abstraction refinement
@@ -115,7 +117,7 @@ the retriever fails.
 A fundamentally different approach is gaining interest: rather than retrieving fragments at query
 time,compiledomain knowledge into a persistent artifact and let the model reason over the full
 collection. Karpathy’sLLM Wikipattern Karpathy [2026] articulates this vision—a three-layer
-architecture of raw sources, compiled wiki, and structured schemas, where “knowledge is compiled
+architecture of [[Raw sources]], compiled wiki, and structured schemas, where “knowledge is compiled
 once and then kept current, not re-derived on every query.” Chanet al.formalize the same intuition
 asCache-Augmented Generation(CAG) Chan et al. [2025]: preload all knowledge into the context
 and cache the resulting KV states.
@@ -132,7 +134,7 @@ RAG baseline.The alternative embeds queries and retrieves the top- k most releva
 chunks, constructing a focused prompt with only the retrieved passages Lewis et al. [2020], Karpukhin
 et al. [2020]. This dramatically reduces per-query token consumption but risks missing relevant
 information when retrieval fails.
-Compilation gap.Full-context KV cache inference delivers on the LLM Wiki approach when
+Compilation gap.[[Full-context KV cache inference]] delivers on the LLM Wiki approach when
 knowledge is pre-compiled: e.g., using the 30 curated articles of the Policygenius corpus (67K tokens,
 70% of the 96K context window), it outperforms RAG (4.38 vs. 4.08/5) with 7.3× faster TTFT
 (Section 4).

@@ -1,8 +1,5 @@
 ---
-aliases:
-- Cosine
-- Độ tương đồng cosine
-- cosine similarity
+aliases: ["Cosine", "Độ tương đồng cosine", "cosine similarity", "Cosine Distance Metric"]
 source_count: 3
 sources:
 - '[[Cosine_similarity|Wikipedia: Cosine similarity]]'
@@ -13,6 +10,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Độ đo góc giữa hai véc-tơ trong không gian tích trong, dùng để lượng hóa mức độ tương đồng ngữ nghĩa trong các hệ thống LLM."
 ---
 
 # Cosine similarity

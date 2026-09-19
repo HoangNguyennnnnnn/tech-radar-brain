@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Các công cụ dòng lệnh Unix như grep hỗ trợ phân tích cú pháp nhật ký và dữ liệu trong kho tri thức wiki."
+aliases: ["Command-line tools", "grep utilities"]
 ---
 
 # Unix tools
 
-- Type: System Utility / Parsing Tool
-- Aliases: `Command-line tools`, `grep utilities`
-- Summary: Các công cụ dòng lệnh Unix như grep hỗ trợ phân tích cú pháp nhật ký và dữ liệu trong kho tri thức wiki.
+Các công cụ dòng lệnh Unix như grep hỗ trợ phân tích cú pháp nhật ký và dữ liệu trong kho tri thức wiki.
 
 ## Liên quan
 - [[Công cụ và Thực thi LLM Wiki]]

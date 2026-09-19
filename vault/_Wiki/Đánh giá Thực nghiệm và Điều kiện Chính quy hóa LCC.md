@@ -7,12 +7,11 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Trang phân tích hiệu năng của Latent Context Compilation thông qua các siêu tham số và khung giám định LLM-as-Judge."
+aliases: ["Đánh giá LCC", "Quy chế Điều kiện Chính quy hóa LCC"]
 ---
 
 # Đánh giá Thực nghiệm và Điều kiện Chính quy hóa LCC
-
-- **Type**: Experimental Analysis / Hyperparameter Study
-- **Aliases**: Đánh giá LCC, Quy chế Điều kiện Chính quy hóa LCC
 
 Quá trình đánh giá hiệu năng của [[Latent Context Compilation]] đòi hỏi sự kiểm soát chặt chẽ về các siêu tham số, quy chế điều kiện chính quy hóa (regularization) cũng như việc sử dụng các mô hình thẩm định tự động như GPT-4o.
 

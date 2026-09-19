@@ -10,6 +10,7 @@ tags:
 - auto-concept
 type: concept
 updated: '2026-07-24'
+summary: "Loại mô hình AI dự đoán động lực môi trường và tác động của hành động, hỗ trợ lập kế hoạch và ra quyết định cho robot hoặc tác nhân AI."
 ---
 
 # World-Action Models

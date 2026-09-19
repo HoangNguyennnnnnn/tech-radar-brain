@@ -8,6 +8,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Thư mục lưu trữ tài liệu wiki toàn cục mặc định của LLM Wiki Compiler."
+aliases: ["Global wiki directory", "Thư mục Global wiki"]
 ---
 
 # Global wiki

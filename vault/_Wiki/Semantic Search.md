@@ -15,12 +15,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phương pháp tìm kiếm dựa trên ý định và ngữ cảnh thay vì từ khóa, sử dụng Vector Database và EmbeddingGemma để cải thiện độ chính xác."
 ---
 
 # Semantic Search
 
-- **Type**: Định nghĩa cốt lõi / Kỹ thuật [[Information retrieval]]
-- **Summary**: Khái niệm tìm kiếm ngữ nghĩa, cách thức hoạt động vượt qua tìm kiếm từ khóa truyền thống thông qua việc hiểu ý định và bối cảnh sử dụng [[Vector Database]] cùng [[Thuật toán — Embeddings (EmbeddingGemma)]].
+Khái niệm tìm kiếm ngữ nghĩa, cách thức hoạt động vượt qua tìm kiếm từ khóa truyền thống thông qua việc hiểu ý định và bối cảnh sử dụng [[Vector Database]] cùng [[Thuật toán — Embeddings (EmbeddingGemma)]].
 
 ## Bản chất và Cơ chế hoạt động
 

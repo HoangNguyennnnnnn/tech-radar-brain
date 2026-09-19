@@ -4,6 +4,8 @@ sources:
 - '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn|2026-06-23 Everything a Senior
   Engineer Needs to Kn]]'
 status: draft
+summary: Giải thích cách tính toán vector, ma trận Attention, Grouped-Query Attention
+  và các tối ưu hóa phần cứng GPU.
 tags:
 - type/concept
 type: concept
@@ -12,10 +14,9 @@ updated: '2026-07-26'
 
 # Cơ chế Attention và Tối ưu hóa Vector trong Transformer
 
-- **Type**: Kỹ thuật toán học & Phần cứng
-- **Summary**: Chi tiết về cách tính toán vector, ma trận [[KV Cache|Attention]], [[Grouped-Query Attention]], và các tối ưu hóa phần cứng GPU liên quan.
+Chi tiết về cách tính toán vector, ma trận [[KV Cache|Attention]], [[Grouped-Query Attention]], và các tối ưu hóa phần cứng GPU liên quan.
 
-Trong [[Kiến trúc Transformer]], các từ ngữ được biểu diễn thông qua không gian vector. Ví dụ, từ "cat" được chuyển đổi thành một vector có độ dài 512 chiều biểu diễn ý nghĩa ngữ nghĩa của nó. Vector kích thước này có thể co giãn hoặc định hình tùy thuộc vào siêu tham số của mô hình; ví dụ, trong nhiều mô hình lớp 7B, kích thước ẩn (hidden size) bao gồm $4,096$ số cho mỗi token. 
+Trong [[Transformer (deep learning)]], các từ ngữ được biểu diễn thông qua không gian vector. Ví dụ, từ "cat" được chuyển đổi thành một vector có độ dài 512 chiều biểu diễn ý nghĩa ngữ nghĩa của nó. Vector kích thước này có thể co giãn hoặc định hình tùy thuộc vào siêu tham số của mô hình; ví dụ, trong nhiều mô hình lớp 7B, kích thước ẩn (hidden size) bao gồm $4,096$ số cho mỗi token. 
 
 ### Tính Toán và Điểm Số Attention
 Trong bài báo gốc của Vaswani et al., tổng kích thước vector của mô hình được thiết lập là $512$, được chia thành $8$ head, mỗi head có $64$ chiều. Khi thực hiện scaled dot-product attention, các kết nối không hợp lệ được loại bỏ bằng cách đặt giá trị của chúng về âm vô cực ($\infty$) ngay đầu vào của hàm softmax. Ví dụ định tính trong câu chỉ ra token "sat" tập trung vào từ "cat" với điểm số $0.42$, và tập trung vào từ "mat" với điểm số $0.30$. 
@@ -29,7 +30,7 @@ Chi phí tính toán của cơ chế attention tăng theo bậc toàn phương $
 | Mô hình | Tổng Query Heads | Shared K/V Heads | Kỹ thuật áp dụng |
 | :--- | :--- | :--- | :--- |
 | **Llama 2 70B** | 64 | 8 | [[Grouped-Query Attention]] |
-| **Mistral 7B** | 32 | 8 | Grouped-Query Attention |
+| **Mistral 7B** | 32 | 8 | [[Grouped-Query Attention]] |
 
 ## Liên quan
 - [[Attention Is All You Need]]

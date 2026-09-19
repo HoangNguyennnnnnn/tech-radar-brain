@@ -4,12 +4,13 @@ aliases:
 - Algorithms
 - Bản đồ thuật toán
 source_count: 0
+sources: []
 status: draft
 tags:
 - type/moc
 - project/algorithms
 type: moc
-updated: 2026-07-22
+updated: '2026-09-18'
 ---
 
 # Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)
@@ -31,7 +32,7 @@ updated: 2026-07-22
 | **[[Thuật toán — Graph Boost (PPR)|Graph boost]] ([[Thuật toán — Graph Boost (PPR)|PPR]])** | +0.15·[[Thuật toán — Graph Boost (PPR)|Personalized PageRank]] trên đồ thị wikilink từ seed top-8 (kiểu [[Thuật toán — Graph Boost (PPR)|HippoRAG]]-2): trang được các hit đầu TRỎ tới nổi lên. Trí nhớ liên tưởng | `search(graph_boost=)` | mặc định bật |
 | **[[Thuật toán — Reranker (Cross-Encoder)|Cross-encoder]] [[Thuật toán — Reranker (Cross-Encoder)|Reranker]]** | Re-score cửa sổ top-20 bằng CE MiniLM query↔trang. Hotpot 81→91 hit@1. Opt-in (CPU +2–4s, thiên tiếng Anh) | `search` | `SB_RERANKER=1` |
 | **RRF fusion** | Reciprocal Rank Fusion: gộp bảng xếp hạng bằng `Σ 1/(k+rank)`. Arm so sánh trong bench | `eval.py` | `sb eval bench` |
-| **Index-first query** | Đọc `index.md` (summary) tìm trang TRƯỚC, rồi hybrid → gộp; `full_body` nhét thân trang cho LLM | `query_context()` | `sb wiki query` |
+| **Query (search + index bù)** | [[Thuật toán — Hybrid Search|Hybrid search]] xếp hạng; `index.md` (summary) chỉ BÙ trang search sót, xếp sau; `full_body` nhét thân trang cho LLM | `query_context()` | `sb wiki query` |
 | **Stopword-filter tokenizer** | Lọc stopword Việt+Anh + tách bigram CJK (tiếng Nhật) → query tiếng Việt/Nhật chính xác | `_tok()` | tự động |
 
 ## 2. Đa-hop (Compositional Retrieval) — SOTA arXiv 2605.25480
@@ -131,3 +132,6 @@ updated: 2026-07-22
 - [[Bản đồ — Kiến trúc kỹ thuật]] · [[Bản đồ — RAG và Truy hồi]] · [[Bản đồ — Quản lý tri thức]]
 - [[Tool — Truy hồi (Search, Query, Ask)]] · [[Tool — Memory Evolution (tổng quan)]] · [[Tool — Ingest & WiCER]]
 - [[Hướng dẫn — Lệnh & MCP tools]]
+
+## Đã thay thế (lịch sử)
+- [2026-09-18] ~~| **Index-first query** | Đọc `index.md` (summary) tìm trang TRƯỚC, rồi hybrid → gộp; `full_body` nhét thân trang cho LLM | `query_context()` | `sb wiki query` |~~ → | **Query (search + index bù)** | Hybrid search xếp hạng; `index.md` (summary) chỉ BÙ trang search sót, xếp sau; `full_body` nhét thân trang cho LLM | `query_context()` | `sb wiki query` |

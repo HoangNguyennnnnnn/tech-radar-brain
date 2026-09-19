@@ -1,8 +1,14 @@
 ---
+aliases:
+- LCLM family
+- Latent Context Language Models
+- LCLM 0.6B-4B
 source_count: 1
 sources:
 - '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
 status: draft
+summary: Họ mô hình sử dụng kiến trúc encoder-decoder để nén văn bản với tỷ lệ cao,
+  giúp giảm đáng kể thời gian sinh token đầu tiên (TTFT).
 tags:
 - type/concept
 type: concept
@@ -11,9 +17,7 @@ updated: '2026-07-24'
 
 # LCLM (Latent Context Language Models)
 
-- **Type**: Core Architecture & Compression Framework
-- **Summary**: Mô hình ngôn ngữ ngữ cảnh tiềm ẩn (LCLM (Latent Context Language Models)) sử dụng kiến trúc encoder-decoder (0.6B-encoder, 4B-decoder) để nén văn bản với tỷ lệ cao ($1:4$, $1:8$, $1:16$), giảm đáng kể thời gian sinh token đầu tiên (Time to First Token - TTFT).
-- **Aliases**: LCLM family, Latent Context Language Models, LCLM 0.6B-4B.
+Mô hình ngôn ngữ ngữ cảnh tiềm ẩn (LCLM (Latent Context Language Models)) sử dụng kiến trúc encoder-decoder (0.6B-encoder, 4B-decoder) để nén văn bản với tỷ lệ cao ($1:4$, $1:8$, $1:16$), giảm đáng kể thời gian sinh token đầu tiên (Time to First Token - TTFT).
 
 ## Kiến trúc và Phương pháp Nén Ngữ Cảnh Tiềm Ẩn
 Họ mô hình LCLM được huấn luyện tiền liên tục liên tục (continual pre-training) trên hơn $350\mathrm{B}$ token với các tỷ lệ nén $1:4$, $1:8$, và $1:16$ (tương ứng với việc loại bỏ $93.75\%$ token đầu vào ở tỷ lệ $16\times$ và $87.5\%$ ở tỷ lệ $8\times$). Qwen3-0.6B được sử dụng làm kiến trúc nền tảng cho cả encoder và decoder. Trong các thí nghiệm chính, hệ thống sử dụng Qwen3-Embedding-0.6B làm encoder và [[Qwen3-4B-Instruct-2507]] làm decoder.
@@ -30,7 +34,7 @@ Các đo lường về bộ nhớ GPU đỉnh và thời gian sinh token đầu 
 
 | Biến thể / Phương pháp | Tỷ lệ nén | Ngữ cảnh | Điểm RULER / LongBench tương ứng |
 | :--- | :---: | :---: | :--- |
-| **Qwen 4B Instruct** (Baseline) | $1\times$ | $4\text{k}$ | RULER: $94.41$ |
+| **[[Qwen3-4B-Instruct-2507|Qwen 4B Instruct]]** (Baseline) | $1\times$ | $4\text{k}$ | RULER: $94.41$ |
 | **LCLM 0.6B-4B (Mean)** | $16\times$ | $4\text{k}$ | RULER: $75.06$ |
 | **[[KVzip]]** | $8\times$ | $4\text{k}$ | RULER: $90.27$ |
 | **AM-Fast** | $8\times$ | $4\text{k}$ | RULER: $89.63$ |

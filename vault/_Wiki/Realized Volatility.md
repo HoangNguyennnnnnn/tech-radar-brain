@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 status: draft
+summary: Thước đo biến động tài sản tài chính dựa trên dữ liệu giá tần số cao, dùng
+  làm cơ sở tính toán tín hiệu Abnormal Stock Volatility.
 tags:
 - type/concept
 type: concept
@@ -18,7 +20,7 @@ Realized Volatility là một thước đo biến động "model-free" (không p
 
 **Vai trò trong [[Abnormal Stock Volatility]]:**
 *   **Cơ sở tính toán:** Trong nghiên cứu về [[Online WiCER]], Realized Volatility trong 5 ngày tới được tính toán từ dữ liệu Yahoo Finance.
-*   **Chỉ số AVR (Abnormal Volatility Ratio):** Chỉ số này kế thừa nền tảng của Realized Volatility và áp dụng chuẩn hóa theo mặt cắt ngang (cross-sectional normalization) để cô lập các sự kiện thông tin cụ thể của công ty khỏi các biến động thị trường chung.
+*   **Chỉ số AVR ([[Materiality Signal and Volatility Metrics|Abnormal Volatility Ratio]]):** Chỉ số này kế thừa nền tảng của Realized Volatility và áp dụng chuẩn hóa theo mặt cắt ngang (cross-sectional normalization) để cô lập các sự kiện thông tin cụ thể của công ty khỏi các biến động thị trường chung.
 
 **Bối cảnh tài chính:**
 *   **Ước tính biến động:** Realized Volatility cung cấp một cách trực tiếp và hiệu quả để ước tính biến động, một yếu tố quan trọng trong định giá quyền chọn (options pricing) và quản lý rủi ro thị trường.

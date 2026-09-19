@@ -8,15 +8,16 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Các mô hình sử dụng kỹ thuật xác suất và thống kê để thực hiện suy luận trong điều kiện bất định mà không dựa vào mạng thần kinh."
+aliases: ["Mô hình xác suất"]
 ---
 
 # Probabilistic Models (Non-neural)
 
-- Type: Statistical Model / AI Method
-- Summary: Các mô hình xác suất sử dụng kỹ thuật xác suất và thống kê để suy luận trong điều kiện bất định.
-- Aliases: [[Probabilistic Models]], Mô hình xác suất.
+Các mô hình xác suất sử dụng kỹ thuật xác suất và thống kê để suy luận trong điều kiện bất định.
 
 ## Liên quan
+- [[Probabilistic Models]]
 - [[Non-neural Network AI and Alternative Approaches]]
 - [[Large Language Model]]
 - [[AI without networks]]

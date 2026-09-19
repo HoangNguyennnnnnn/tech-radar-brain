@@ -14,8 +14,7 @@ updated: '2026-07-24'
 
 # Memcached
 
-Type: Công nghệ / Hệ thống Cache Phân tán
-Summary: Hệ thống lưu trữ đối tượng bộ nhớ phân tán, hiệu năng cao, mã nguồn mở, được thiết kế để tăng tốc ứng dụng web động thông qua cơ chế phi trạng thái và băm khóa ở phía client.
+Hệ thống lưu trữ đối tượng bộ nhớ phân tán, hiệu năng cao, mã nguồn mở, được thiết kế để tăng tốc ứng dụng web động thông qua cơ chế phi trạng thái và băm khóa ở phía client.
 
 ## Tổng quan và Kiến trúc Hệ thống
 Memcached là một hệ thống bộ nhớ đệm đối tượng phân tán (distributed memory object caching system) hoàn toàn miễn phí, mã nguồn mở và đạt hiệu năng cao, với mục đích chính là tăng tốc các ứng dụng web động. Khác với các cơ sở dữ liệu truyền thống, Memcached hoàn toàn không lưu trữ dữ liệu xuống đĩa (does not persist data to disk), từ đó biến nó thành một khối lượng công việc phi trạng thái (stateless workload) điển hình trong các hệ thống hạ tầng [[Infrastructure and Hardware Specifications]].

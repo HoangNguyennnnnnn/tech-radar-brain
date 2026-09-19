@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Quy trình và công cụ tự động di chuyển dữ liệu, cấu hình, kỹ năng từ môi trường OpenClaw sang hệ sinh thái Hermes Agent."
+aliases: ["openclaw-migration` skill"]
 ---
 
 # OpenClaw Migration
 
-- Type: Quy trình Kỹ thuật / Di chuyển Dữ liệu
-- Aliases: OpenClaw Migration, Di chuyển OpenClaw sang [[AI Hermes (Nous Research)|Hermes]], `openclaw-migration` skill
-- Summary: Cơ chế và lệnh di chuyển tự động dữ liệu, cấu hình, kỹ năng và khóa API từ môi trường OpenClaw sang [[Hermes Agent]].
+Cơ chế và lệnh di chuyển tự động dữ liệu, cấu hình, kỹ năng và khóa API từ môi trường OpenClaw sang [[Hermes Agent]].
 
 ## Quy trình Phát hiện và Di chuyển Tự động
 
@@ -33,4 +33,5 @@ Quá trình di chuyển được hỗ trợ thông qua tập lệnh dòng lệnh
 Khi tiến hành di chuyển, tệp nhân cách `SOUL.md` sẽ được nhập vào hệ thống. Các kỹ năng do người dùng tạo trước đó từ OpenClaw sẽ được đưa vào thư mục `~/.hermes/skills/openclaw-imports/`. Tiến trình này cũng thực hiện nhập các bí mật được phép truy cập (allowlisted secrets) bao gồm tài khoản cho Telegram, OpenRouter, OpenAI, Anthropic và ElevenLabs. Hơn thế nữa, khi sử dụng cờ `--workspace-target`, các hướng dẫn không gian làm việc từ tệp `AGENTS.md` cũng sẽ được tích hợp đầy đủ.
 
 ## Liên quan
+- [[AI Hermes (Nous Research)]]
 - [[Cài đặt và Triển khai Hermes Agent]]

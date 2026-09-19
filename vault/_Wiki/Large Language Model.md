@@ -13,12 +13,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Mạng neural được huấn luyện trên lượng lớn văn bản để xử lý ngôn ngữ tự nhiên, tạo sinh văn bản và là nền tảng cho các hệ thống AI."
 ---
 
 # Large Language Model
 
-* Type: Khái niệm cốt lõi / Công nghệ nền tảng
-* Summary: Large Language Model là một mạng neural được huấn luyện trên lượng lớn văn bản để xử lý ngôn ngữ tự nhiên và tạo sinh văn bản.
+Large Language Model là một mạng neural được huấn luyện trên lượng lớn văn bản để xử lý ngôn ngữ tự nhiên và tạo sinh văn bản.
 
 ## Tổng quan và Khái niệm
 Một Large Language Model (mô hình ngôn ngữ lớn — LLM) là một Neural network được huấn luyện trên một khối lượng văn bản khổng lồ nhằm phục vụ các tác vụ xử lý ngôn ngữ tự nhiên (Natural Language Processing — NLP), với thế mạnh đặc biệt trong việc tạo sinh ngôn ngữ. Các mô hình này đóng vai trò là Foundation Technology đứng sau các hệ thống Chatbot hiện đại trong hệ sinh thái Artificial Intelligence.

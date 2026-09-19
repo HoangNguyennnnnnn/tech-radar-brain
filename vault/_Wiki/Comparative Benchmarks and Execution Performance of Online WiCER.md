@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phân tích độ trễ, thông lượng và biến thể siêu tham số khi triển khai Online WiCER framework trên phần cứng Apple M4."
+aliases: ["Execution Performance WiCER"]
 ---
 
 # Comparative Benchmarks and Execution Performance of Online WiCER
 
-- **Type:** Đánh giá Hiệu năng phần cứng & So sánh Mô hình
-- **Summary:** Phân tích chi tiết về độ trễ, thông lượng xử lý dòng tin tức, và các biến thể siêu tham số khi triển khai [[Online WiCER framework]] trên phần cứng Apple M4.
-- **Aliases:** Comparative Benchmarks [[Online WiCER]], Execution Performance WiCER, [[Scorers, Baselines, and Inference Benchmarks]]
+Phân tích chi tiết về độ trễ, thông lượng xử lý dòng tin tức, và các biến thể siêu tham số khi triển khai [[Online WiCER framework]] trên phần cứng Apple M4.
 
 ## Các Đường dẫn Suy luận và Hiệu năng Phần cứng
 Hệ thống hỗ trợ nhiều đường dẫn suy luận khác nhau chạy trên phần cứng [[Apple M4]] với 24GB bộ nhớ hợp nhất sử dụng mô hình [[Llama 3.1 8B]] lượng tử hóa 4-bit qua MLX. Dòng cấp dữ liệu Finnhub S&P 500 có trạng thái ổn định khoảng $120$ bài báo/giờ và đạt đỉnh khoảng $500$ bài báo/giờ trong mùa công bố báo cáo tài chính. 
@@ -40,6 +40,7 @@ Các thực nghiệm đánh giá ảnh hưởng của các siêu tham số và m
 - Khi $\lambda = 0.10$ (mặc định): tỷ lệ giữ lại tài liệu trọng yếu là $33.3\%$, độ chính xác hàng đợi là $0.120$.
 
 ## Liên quan
+- [[Scorers, Baselines, and Inference Benchmarks]]
 - [[Regret Analysis (Online WiCER)]]
 - [[Wiki Compression and Hardware Benchmark]]
 - [[Online WiCER]]

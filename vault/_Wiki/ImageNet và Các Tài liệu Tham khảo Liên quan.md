@@ -7,12 +7,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp thông tin về tập dữ liệu ImageNet và danh mục các công trình nghiên cứu, bài báo khoa học liên quan đến mô hình sinh."
 ---
 
 # ImageNet và Các Tài liệu Tham khảo Liên quan
 
-type: technical-concept
-summary: Tổng hợp thông tin về tập dữ liệu ImageNet và danh mục các công trình nghiên cứu, bài báo khoa học liên quan đến mô hình sinh.
+Tổng hợp thông tin về tập dữ liệu ImageNet và danh mục các công trình nghiên cứu, bài báo khoa học liên quan đến mô hình sinh.
 
 ## Liên quan
 - [[Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy]]

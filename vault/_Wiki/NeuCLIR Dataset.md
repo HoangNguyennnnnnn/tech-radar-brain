@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tập dữ liệu đa ngôn ngữ quy mô lớn gồm tiếng Trung, Nga và Ba Tư, phục vụ đánh giá các mô hình truy hồi thông tin và phân rã truy vấn."
+aliases: ["NeuCLIR"]
 ---
 
 # NeuCLIR Dataset
 
-- **Type**: Dữ liệu chuẩn / Benchmark (Dataset)
-- **Summary**: Tập dữ liệu đa ngôn ngữ quy mô lớn chứa hàng triệu tài liệu tiếng Trung, Nga và Ba Tư, phục vụ đánh giá các mô hình truy hồi thông tin và phân rã truy vấn nâng cao.
-- **Aliases**: NeuCLIR Dataset, NeuCLIR
+Tập dữ liệu đa ngôn ngữ quy mô lớn chứa hàng triệu tài liệu tiếng Trung, Nga và Ba Tư, phục vụ đánh giá các mô hình truy hồi thông tin và phân rã truy vấn nâng cao.
 
 ## Tổng quan Cấu trúc Dữ liệu
 

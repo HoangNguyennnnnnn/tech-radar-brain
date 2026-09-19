@@ -32,10 +32,7 @@ updated: '2026-07-24'
 ## Liên quan
 - [[MediaCrawler (NanmiCoder)]]
 
-
-- **Type**: Tool / Open Source Repository
-- **Aliases**: [[MediaCrawler (NanmiCoder)]], NanmiCoder MediaCrawler
-- **Summary**: Công cụ mã nguồn mở viết bằng Python (100.0%) dùng để cào dữ liệu và bình luận từ các nền tảng mạng xã hội lớn.
+Công cụ mã nguồn mở viết bằng Python (100.0%) dùng để cào dữ liệu và bình luận từ các nền tảng mạng xã hội lớn.
 
 MediaCrawler là một dự án mã nguồn mở phổ biến (được viết hoàn toàn bằng Python, chiếm 100.0%) chuyên phục vụ việc cào dữ liệu từ các mạng xã hội. Kho lưu trữ của MediaCrawler ghi nhận 52.4k stars trên GitHub, 223 watchers, 10.9k forks và tổng cộng 776 commits trong lịch sử repository.
 
@@ -45,10 +42,7 @@ MediaCrawler sử dụng framework tự động hóa trình duyệt Playwright �
 
 Ngoài ra, hệ thống tích hợp với [[TikHub.io]], nơi cung cấp hơn 900 giao diện dữ liệu (data interfaces) và hơn 40 triệu tập dữ liệu cấu trúc (structured datasets). Dữ liệu sau khi cào có thể được lưu trữ linh hoạt dưới nhiều định dạng khác nhau như CSV, JSON, JSONL, Excel, SQLite và MySQL.
 
-
-- Type: Software Repository
-- Summary: Open-source data crawling tool built primarily in Python for major domestic and foreign platforms.
-- Aliases: MediaCrawler repository, [[MediaCrawler (NanmiCoder)]]
+Open-source data crawling tool built primarily in Python for major domestic and foreign platforms.
 
 MediaCrawler là một kho mã nguồn mở (repository) phổ biến được viết hoàn toàn bằng Python (100.0% Python language). Kho mã này hiện có 52.4k stars, 223 watchers và 10.9k forks trên GitHub, bên cạnh lịch sử phát triển với 776 commits nhưng không có bản phát hành chính thức nào được công bố (no published releases).
 

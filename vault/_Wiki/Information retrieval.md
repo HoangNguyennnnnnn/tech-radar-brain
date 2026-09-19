@@ -8,13 +8,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Khoa học và tác vụ xác định, tìm kiếm các tài nguyên thông tin, tài liệu hoặc cơ sở dữ liệu đáp ứng nhu cầu thông tin của người dùng."
+aliases: ["Truy xuất thông tin", "Information search"]
 ---
 
 # Information retrieval
 
-Type: Khái niệm Cốt lõi / Core Concept
-Summary: Truy xuất thông tin (Information Retrieval - IR) là khoa học và tác vụ xác định, tìm kiếm các tài nguyên hệ thống thông tin, tài liệu, siêu dữ liệu hoặc cơ sở dữ liệu đa phương tiện đáp ứng nhu cầu thông tin của người dùng.
-Aliases: Information retrieval, Truy xuất thông tin, Information search
+Truy xuất thông tin (Information Retrieval - IR) là khoa học và tác vụ xác định, tìm kiếm các tài nguyên hệ thống thông tin, tài liệu, siêu dữ liệu hoặc cơ sở dữ liệu đa phương tiện đáp ứng nhu cầu thông tin của người dùng.
 
 ## Khái niệm và Mục tiêu Tổng quan
 

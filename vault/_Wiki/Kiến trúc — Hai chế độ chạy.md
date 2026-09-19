@@ -14,7 +14,7 @@ updated: 2026-07-24
 > Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. Điểm dễ nhầm nhất của project.
 
 ## Bảng so sánh
-| | **Antigravity / [[CLAUDE]] (agent)** | **CLI / lập trình** |
+| | **[[Antigravity]] / Claude (agent)** | **CLI / lập trình** |
 |---|---|---|
 | `SB_LLM_MODEL` | `antigravity` (IDE giữ [[Large Language Model|LLM]]) | model litellm thật (Ollama/API) |
 | Ai tổng hợp? | **Chính AI-agent** | hàm `llm.complete()` |

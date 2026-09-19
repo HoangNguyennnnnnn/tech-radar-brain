@@ -98,7 +98,7 @@ Case 2/5/6 **không bao giờ ghi đè mù**: MERGE luôn **giữ fact cũ** (ap
 
 **Fact đã pin:**
 - [[Mem0]] đạt được 26% cải thiện tương đối trong chỉ số "LLM-as-a-Judge" so với OpenAI.
-- Mem0 với bộ nhớ đồ thị (graph memory) đạt điểm tổng thể cao hơn khoảng 2% so với cấu hình cơ sở.
+- [[Mem0]] với bộ nhớ đồ thị (graph memory) đạt điểm tổng thể cao hơn khoảng 2% so với cấu hình cơ sở.
 - Mem0 giúp giảm 91% độ trễ p95 và tiết kiệm hơn 90% chi phí token so với phương pháp ngữ cảnh đầy đủ (full-context).
 
 arXiv:2504.19413 (cs) 

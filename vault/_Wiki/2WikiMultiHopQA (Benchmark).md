@@ -7,6 +7,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tập dữ liệu benchmark phổ biến dùng để đánh giá khả năng trả lời câu hỏi đa chặng (multi-hop) với 6.119 phân đoạn văn bản và 42.694 nút."
+aliases: ["2WikiMultiHopQA Dataset"]
 ---
 
 # 2WikiMultiHopQA (Benchmark)

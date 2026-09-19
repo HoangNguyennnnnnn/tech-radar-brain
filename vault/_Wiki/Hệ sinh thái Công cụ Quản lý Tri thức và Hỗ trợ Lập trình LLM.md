@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp các khung công cụ, cơ sở dữ liệu vector và trình soạn thảo hỗ trợ phát triển ứng dụng AI và quản lý tri thức cá nhân."
+aliases: ["LLM Knowledge Tools Ecosystem", "Hệ sinh thái công cụ LLM"]
 ---
 
 # Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM
 
-- **Type**: Ecosystem Guide / Tool Taxonomy
-- **Summary**: Tổng hợp toàn diện các khung công cụ (framework), [[Vector Database|cơ sở dữ liệu vector]], trình soạn thảo Markdown và giải pháp tinh chỉnh mô hình phục vụ phát triển ứng dụng AI và [[Personal Knowledge Management]].
-- **Aliases**: `LLM Knowledge Tools Ecosystem`, `Hệ sinh thái công cụ LLM`
+Tổng hợp toàn diện các khung công cụ (framework), [[Vector Database|cơ sở dữ liệu vector]], trình soạn thảo Markdown và giải pháp tinh chỉnh mô hình phục vụ phát triển ứng dụng AI và [[Personal Knowledge Management]].
 
 ## Nền tảng Tri thức và Soạn thảo Markdown
 

@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Quy trình nạp một nguồn tài liệu mới vào LLM Wiki, trong đó LLM xử lý và có thể ảnh hưởng đến nhiều trang wiki."
+aliases: ["Quy trình nạp liệu (LLM Wiki)", "Ingestion Process"]
 ---
 
 # Ingestion Process (LLM Wiki)
 
-type: workflow
-summary: Quy trình nạp một nguồn tài liệu mới vào LLM Wiki, trong đó LLM xử lý và có thể ảnh hưởng đến nhiều trang wiki.
-aliases: Quy trình nạp liệu (LLM Wiki), Ingestion Process
+Quy trình nạp một nguồn tài liệu mới vào LLM Wiki, trong đó LLM xử lý và có thể ảnh hưởng đến nhiều trang wiki.
 
 ## Liên quan
 - [[Wiki Compiler]]

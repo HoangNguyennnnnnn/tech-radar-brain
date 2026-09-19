@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phương pháp nén ngữ cảnh dài cho LLM thông qua kỹ thuật extractive pruning để loại bỏ các token dư thừa dựa trên lý thuyết thông tin."
 ---
 
 # LLMLingua

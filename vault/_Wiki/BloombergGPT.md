@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-23'
+summary: "Mô hình LLM chuyên biệt được huấn luyện từ đầu trên tập dữ liệu tài chính khổng lồ để tối ưu hóa các tác vụ tài chính."
 ---
 
 # BloombergGPT

@@ -60,7 +60,7 @@ Kiến trúc Modular RAG cho phép tích hợp và xây dựng các giải pháp
 - **[[Agentic RAG]]**: Nhúng các autonomous AI agents vào pipeline RAG. Phân loại theo [[Agentic RAG Taxonomy]] bao gồm: Single-Agent Router, Multi-Agent, Hierarchical, Corrective Agentic, và Graph-Based Agentic, hoạt động dựa trên 4 design patterns chính: Reflection, Planning, Tool Use, và Multi-Agent Collaboration.
 - **[[A-RAG]] (2026)**: Sử dụng các giao diện truy xuất phân cấp (hierarchical retrieval interfaces), tận dụng khả năng reasoning của các [[Frontier LLMs]].
 - **[[Multimodal RAG]] (MRAG)**: Xử lý đồng thời văn bản, hình ảnh và video.
-- **HM-RAG**: Hierarchical Multi-Agent [[Multimodal RAG]] — sự hội tụ của nhiều xu hướng SOTA.
+- **[[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]]**: Hierarchical Multi-Agent [[Multimodal RAG]] — sự hội tụ của nhiều xu hướng SOTA.
 
 ### Hướng nghiên cứu nổi bật:
 - **[[RAG-RL]]**: Áp dụng Curriculum learning để huấn luyện đồng thời cả retriever lẫn generator.
@@ -102,7 +102,6 @@ Modular RAG là bước trung gian quan trọng giữa [[Advanced RAG]] (chỉ t
 - [[Cache-Augmented Generation (CAG)]]
 - [[Matryoshka Representation Learning]]
 
-
 [[Matryoshka Representation Learning]]
 Aditya Kusupati∗ †⋄, Gantavya Bhatt∗†, Aniket Rege∗†,
 Matthew Wallingford†, Aditya Sinha⋄, Vivek Ramanujan†, William Howard-Snyder†,
@@ -117,14 +116,14 @@ stream task are unknown. In this context, rigid fixed-capacity representations
 can be either over or under-accommodating to the task at hand. This leads us
 to ask: can we design a flexible representation that can adapt to multiple down-
 stream tasks with varying computational resources? Our main contribution is
-[[Matryoshka Representation Learning]](MRL) which encodes information at
+[[Matryoshka Representation Learning]]([[Matryoshka Representation Learning|MRL]]) which encodes information at
 different granularities and allows a single embedding to adapt to the computational
 constraints of downstream tasks. MRL minimally modifies existing representation
 learning pipelines and imposes no additional cost during inference and deployment.
 MRL learns [[Coarse-to-fine representations]] that are at least as accurate and rich as
 independently trained low-dimensional representations. The flexibility within the
 learned [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]] Representationsoffer: (a) up to 14× smaller embedding
-size for ImageNet-1K classification at the same level of accuracy; (b) up to 14×
+size for [[ImageNet Benchmark and Datasets|ImageNet-1K]] classification at the same level of accuracy; (b) up to 14×
 real-world speed-ups for large-scale retrieval on ImageNet-1K and 4K; and (c) up
 to 2% accuracy improvements for long-tail few-shot classification, all while being
 as robust as the original representations. Finally, we show that MRL extends seam-
@@ -171,6 +170,3 @@ TrainingInference
 <latexit sha1_base64="eh9hk+peBkdsPY6v+r4rONmxYLY=">AAAB7nicbVBNSwMxEJ2tX7V+VT16CRbBU9kVoR6LXjxWsB/QLiWbZtvQbBKSrFCW/ggvHhTx6u/x5r8x2+5BWx8MPN6bYWZepDgz1ve/vdLG5tb2Tnm3srd/cHhUPT7pGJlqQttEcql7ETaUM0HblllOe0pTnEScdqPpXe53n6g2TIpHO1M0TPBYsJgRbJ3UHUjFU1MZVmt+3V8ArZOgIDUo0BpWvwYjSdKECks4NqYf+MqGGdaWEU7nlUFqqMJkise076jACTVhtjh3ji6cMkKx1K6ERQv190SGE2NmSeQ6E2wnZtXLxf+8fmrjmzBjQqWWCrJcFKccWYny39GIaUosnzmCiWbuVkQmWGNiXUJ5CMHqy+ukc1UP/HrwcF1r3hZxlOEMzuESAmhAE+6hBW0gMIVneIU3T3kv3rv3sWwtecXMKfyB9/kDBrKPWQ==</latexit>
 <latexit sha1_base64="szvlzTDYQEH5M/GSBtp0D9XaTiU=">AAAB/HicbVDLSsNAFL2pr1pf0S7dDBahbkoiguKq6MaFiwr2AW0Ik8m0HTp5MDMRYqi/4saFIm79EHf+jZM2C209MHA4517umePFnEllWd9GaWV1bX2jvFnZ2t7Z3TP3DzoySgShbRLxSPQ8LClnIW0rpjjtxYLiwOO0602uc7/7QIVkUXiv0pg6AR6FbMgIVlpyzeogwGpMMEe39Uc3sy/96Ylr1qyGNQNaJnZBalCg5ZpfAz8iSUBDRTiWsm9bsXIyLBQjnE4rg0TSGJMJHtG+piEOqHSyWfgpOtaKj4aR0C9UaKb+3shwIGUaeHoyjyoXvVz8z+snanjhZCyME0VDMj80TDhSEcqbQD4TlCieaoKJYDorImMsMFG6r4ouwV788jLpnDZsq2HfndWaV0UdZTiEI6iDDefQhBtoQRsIpPAMr/BmPBkvxrvxMR8tGcVOFf7A+PwBd6WT/A==</latexit> <latexit sha1_base64="EDzxxYGdFHE0OT/8r1yzvduiKkY=">AAAB/nicbVDLSsNAFL2pr1pfUXHlZrAIdVOTIiiuim5cuKhgH9CGMJlM26GTBzMToYaCv+LGhSJu/Q53/o2TNgttPTBwOOde7pnjxZxJZVnfRmFpeWV1rbhe2tjc2t4xd/daMkoEoU0S8Uh0PCwpZyFtKqY47cSC4sDjtO2NrjO//UCFZFF4r8YxdQI8CFmfEay05JoHvQCrIcEc3VYe3dS+9E9rkxPXLFtVawq0SOyclCFHwzW/en5EkoCGinAsZde2YuWkWChGOJ2UeomkMSYjPKBdTUMcUOmk0/gTdKwVH/UjoV+o0FT9vZHiQMpx4OnJLKyc9zLxP6+bqP6Fk7IwThQNyexQP+FIRSjrAvlMUKL4WBNMBNNZERligYnSjZV0Cfb8lxdJq1a1rap9d1auX+V1FOEQjqACNpxDHW6gAU0gkMIzvMKb8WS8GO/Gx2y0YOQ7+/AHxucPYdOUcQ==</latexit> <latexit sha1_base64="GlggPMD8z4lB+hiIvM4R0NcwGwo=">AAAB/nicbVDLSsNAFL2pr1pfUXHlZrAIdVMTKSiuim5cuKhgH9CGMJlM26GTBzMToYaCv+LGhSJu/Q53/o2TNgttPTBwOOde7pnjxZxJZVnfRmFpeWV1rbhe2tjc2t4xd/daMkoEoU0S8Uh0PCwpZyFtKqY47cSC4sDjtO2NrjO//UCFZFF4r8YxdQI8CFmfEay05JoHvQCrIcEc3VYe3dS+9E9rkxPXLFtVawq0SOyclCFHwzW/en5EkoCGinAsZde2YuWkWChGOJ2UeomkMSYjPKBdTUMcUOmk0/gTdKwVH/UjoV+o0FT9vZHiQMpx4OnJLKyc9zLxP6+bqP6Fk7IwThQNyexQP+FIRSjrAvlMUKL4WBNMBNNZERligYnSjZV0Cfb8lxdJ66xqW1X7rlauX+V1FOEQjqACNpxDHW6gAU0gkMIzvMKb8WS8GO/Gx2y0YOQ7+/AHxucPZN+Ucw==</latexit> <latexit sha1_base64="tEtInXKd9mqmi/oFctu/VjSe+v0=">AAAB/nicbVDLSsNAFL2pr1pfUXHlZrAIdVMTESyuim5cuKhgH9CGMJlM26GTBzMToYaCv+LGhSJu/Q53/o2TNgttPTBwOOde7pnjxZxJZVnfRmFpeWV1rbhe2tjc2t4xd/daMkoEoU0S8Uh0PCwpZyFtKqY47cSC4sDjtO2NrjO//UCFZFF4r8YxdQI8CFmfEay05JoHvQCrIcEc3VYe3dS+9E9rkxPXLFtVawq0SOyclCFHwzW/en5EkoCGinAsZde2YuWkWChGOJ2UeomkMSYjPKBdTUMcUOmk0/gTdKwVH/UjoV+o0FT9vZHiQMpx4OnJLKyc9zLxP6+bqH7NSVkYJ4qGZHaon3CkIpR1gXwmKFF8rAkmgumsiAyxwETpxkq6BHv+y4ukdVa1rap9d16uX+V1FOEQjqACNlxAHW6gAU0gkMIzvMKb8WS8GO/Gx2y0YOQ7+/AHxucPaveUdw==</latexit> <latexit sha1_base64="dyCsZ/ny7rQzKcXztjElUtg2QPg=">AAAB/3icbVDLSgMxFM3UV62vUcGNm2AR6qZORFRcFd24cFHBPqAdhkwmbUMzmSHJCHXswl9x40IRt/6GO//GTDsLrR4IHM65l3ty/JgzpR3nyyrMzS8sLhWXSyura+sb9uZWU0WJJLRBIh7Jto8V5UzQhmaa03YsKQ59Tlv+8DLzW3dUKhaJWz2KqRvivmA9RrA2kmfvdEOsBwRzeF2591J0Hhyik/GBZ5edqjMB/EtQTsogR92zP7tBRJKQCk04VqqDnFi7KZaaEU7HpW6iaIzJEPdpx1CBQ6rcdJJ/DPeNEsBeJM0TGk7UnxspDpUahb6ZzNKqWS8T//M6ie6duSkTcaKpINNDvYRDHcGsDBgwSYnmI0MwkcxkhWSAJSbaVFYyJaDZL/8lzaMqcqro5r
 
-
-- Type: Framework / Architecture
-- Aliases: Modular RAG, [[Modular RAG Flow Patterns]], Modular RAG Architecture

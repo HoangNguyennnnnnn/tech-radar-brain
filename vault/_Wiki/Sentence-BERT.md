@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-23'
+summary: "Kiến trúc sửa đổi từ BERT sử dụng pooling để tạo ra các vector câu dày đặc, hỗ trợ hiệu quả cho Semantic Search và RAG."
 ---
 
 # Sentence-BERT
@@ -27,6 +28,6 @@ Sentence-BERT đã trở thành một công cụ phổ biến và hiệu quả t
 
 ## Liên quan
 - [[FinBERT]]
-- [[Kiến trúc Transformer]]
+- [[Transformer (deep learning)]]
 - [[Structured Knowledge Compilation]]
 - [[Thuật toán — Embeddings (EmbeddingGemma)]]

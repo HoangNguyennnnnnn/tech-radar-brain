@@ -10,13 +10,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Công cụ lập trình dòng lệnh tích hợp hỗ trợ quản lý wiki, ghi chú và tự động hóa quy trình tri thức."
+aliases: ["Claude Code CLI", "Claude Code Environment"]
 ---
 
 # Claude Code
 
-- Type: AI Coding Assistant / CLI Tool
-- Summary: Công cụ lập trình dòng lệnh tích hợp hỗ trợ các lệnh quản lý wiki, ghi chú và tự động hóa quy trình tri thức.
-- Aliases: Claude Code CLI, Claude Code Environment
+Công cụ lập trình dòng lệnh tích hợp hỗ trợ các lệnh quản lý wiki, ghi chú và tự động hóa quy trình tri thức.
 
 ## Lệnh và Tích hợp Quy trình Wiki
 Claude Code đóng vai trò môi trường thực thi chính cho [[LLM Wiki Compiler]] thông qua các lệnh tùy chỉnh:

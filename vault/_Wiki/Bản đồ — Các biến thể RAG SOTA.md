@@ -1,4 +1,6 @@
 ---
+aliases:
+- Tổng quan các biến thể RAG SOTA
 source_count: 2
 sources:
 - 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
@@ -7,14 +9,12 @@ status: review
 tags:
 - type/note
 type: note
-updated: '2026-07-24'
+updated: '2026-09-18'
 ---
 
 # Bản đồ — Các biến thể RAG SOTA
 
-- **Type**: SOTA Technical Map
-- **Summary**: Tổng quan phân loại các kiến trúc [[Retrieval-Augmented Generation]], từ [[Naive RAG]] tuyến tính đến các mô hình [[Modular RAG]], [[Agentic RAG]] và [[Multimodal RAG]] tích hợp đa phương thức.
-- **Aliases**: SOTA RAG Variants, Bản đồ Biến thể RAG
+Tổng quan phân loại các kiến trúc [[Retrieval-Augmented Generation]], từ [[Naive RAG]] tuyến tính đến các mô hình [[Modular RAG]], [[Agentic RAG]] và [[Multimodal RAG]] tích hợp đa phương thức.
 
 ## Tiến trình Phát triển Kiến trúc RAG
 
@@ -39,7 +39,7 @@ Bên cạnh đó, các hệ thống đồ thị như [[GraphRAG]] tích hợp c�
 
 [[Agentic RAG]] nhúng các [[AI Agent]] tự trị vào chuỗi xử lý RAG thông qua 4 mẫu thiết kế cốt lõi: Reflection, Planning, Tool Use và Multi-Agent Collaboration (nghiên cứu tại [AlphaXiv](https://alphaxiv.org/abs/2501.09136) [[Agentic RAG]] link). 
 
-Đến năm 2026, [[A-RAG]] ra mắt, tận dụng các giao diện truy hồi phân cấp kết hợp với khả năng suy luận của [[Frontier LLMs]] ([AlphaXiv](https://alphaxiv.org/abs/2602.03442) [[A-RAG]] link). Đối với dữ liệu đa dạng, [[Multimodal RAG]] cho phép xử lý đồng thời văn bản, hình ảnh và video. Sự hội tụ của các xu hướng này tạo nên [[HM-RAG]] (Hierarchical Multi-Agent [[Multimodal RAG]]), được giới thiệu tại [AlphaXiv](https://alphaxiv.org/abs/2504.12330) HM-RAG link.
+Đến năm 2026, [[A-RAG]] ra mắt, tận dụng các giao diện truy hồi phân cấp kết hợp với khả năng suy luận của [[Frontier LLMs]] ([AlphaXiv](https://alphaxiv.org/abs/2602.03442) [[A-RAG]] link). Đối với dữ liệu đa dạng, [[Multimodal RAG]] cho phép xử lý đồng thời văn bản, hình ảnh và video. Sự hội tụ của các xu hướng này tạo nên [[HM-RAG]] (Hierarchical Multi-Agent [[Multimodal RAG]]), được giới thiệu tại [AlphaXiv](https://alphaxiv.org/abs/2504.12330) [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]] link.
 
 | Biến thể RAG | Đặc điểm Cốt lõi | Nguồn Tài liệu / Liên kết |
 | :--- | :--- | :--- |
@@ -60,3 +60,30 @@ Bên cạnh đó, các hệ thống đồ thị như [[GraphRAG]] tích hợp c�
 - [[RAG truyền thống]]
 - [[RAG-RL]]
 - [[Các thế hệ phát triển RAG (SOTA)]]
+
+## Cập nhật [2026-09-18]
+
+[[Retrieval Augmented Generation]] (RAG) đã phát triển qua ba thế hệ chính, từ các hệ thống tuyến tính đơn giản đến các kiến trúc mô-đun linh hoạt và các biến thể chuyên biệt tích hợp các kỹ thuật tiên tiến. Bức tranh tổng thể về các biến thể RAG hiệu quả SOTA (State-of-the-Art) hiện nay bao gồm:
+
+**1. Ba thế hệ RAG:**
+*   [[Naive RAG]]: Nền tảng ban đầu với quy trình tuyến tính.
+*   [[Advanced RAG]]: Tối ưu hóa quá trình [[Information retrieval|truy xuất thông tin]] bằng các kỹ thuật tiền và hậu xử lý.
+*   [[Modular RAG]]: Kiến trúc linh hoạt, cho phép tái cấu hình các module như LEGO.
+
+**2. Các biến thể chuyên biệt SOTA:**
+Từ [[Modular RAG]] đã phân nhánh ra nhiều hướng chuyên biệt, giải quyết các thách thức cụ thể và mở rộng khả năng của RAG:
+*   [[Self-RAG]]: Huấn luyện [[Large Language Model]] (LLM) tự quyết định khi nào cần truy xuất và đánh giá chất lượng thông tin.
+*   [[FLARE]]: Kỹ thuật truy xuất chủ động, lặp lại có điều kiện dựa trên xác suất token.
+*   [[Corrective RAG]] (CRAG): Đánh giá chất lượng thông tin sau truy xuất và điều chỉnh chiến lược.
+*   [[GraphRAG]]: Tích hợp [[Knowledge Graph]] để cải thiện khả năng suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] và cấu trúc tri thức.
+*   [[Agentic RAG]]: Nhúng các [[AI Agent]] tự chủ vào quy trình RAG để thực hiện các tác vụ phức tạp.
+*   [[A-RAG]]: Giao diện truy xuất phân cấp, tận dụng khả năng suy luận của các [[Frontier LLMs]].
+*   [[Multimodal RAG]] (MRAG): Xử lý đồng thời nhiều loại dữ liệu như văn bản, hình ảnh, video.
+*   [[HM-RAG]]: Một biến thể hội tụ nhiều xu hướng SOTA, kết hợp truy xuất phân cấp, đa tác nhân và đa phương thức.
+
+**3. Hướng nghiên cứu nổi bật:**
+Các hướng nghiên cứu tiếp theo tập trung vào việc khắc phục các hạn chế hiện có và mở rộng ứng dụng của RAG:
+*   [[RAG-RL]]: Sử dụng [[Học tăng cường]] để huấn luyện cả bộ truy xuất và bộ tạo sinh.
+*   [[Stable-RAG]]: Giải quyết vấn đề [[Hallucination (LLM)]] do thứ tự tài liệu.
+*   [[RAG-MCP]]: Giải quyết vấn đề [[Prompt Bloat]] khi lựa chọn từ hàng ngàn công cụ.
+*   [[MASS-RAG]]: Tổng hợp đa tác nhân để xử lý ngữ cảnh nhiễu.

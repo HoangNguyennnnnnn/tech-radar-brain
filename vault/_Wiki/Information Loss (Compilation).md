@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
 status: draft
+summary: Sự mất mát thông tin quan trọng khi biên dịch tài liệu thô thành wiki, gây
+  giảm chất lượng phản hồi và tạo ra Compilation Gap trong hệ thống LLM Wiki.
 tags:
 - type/concept
 type: concept
@@ -11,7 +13,7 @@ updated: '2026-07-23'
 
 # Information Loss (Compilation)
 
-Information Loss (Compilation) là sự mất mát các sự kiện, chi tiết hoặc thông tin quan trọng trong quá trình biên dịch (compilation) tài liệu thô thành một định dạng cô đọng hơn, chẳng hạn như một wiki cấu trúc hoặc một [[Knowledge base]].
+Information Loss (Compilation) là sự mất mát các sự kiện, chi tiết hoặc thông tin quan trọng trong quá trình biên dịch (compilation) [[Raw sources|tài liệu thô]] thành một định dạng cô đọng hơn, chẳng hạn như một wiki cấu trúc hoặc một [[Knowledge base]].
 
 **Nguyên nhân và Bối cảnh:**
 Đây là một vấn đề nghiêm trọng trong việc triển khai [[LLM Wiki Pattern by Andrej Karpathy]], đặc biệt khi sử dụng "biên dịch mù quáng" (blind compilation). Các trình biên dịch [[Large Language Model]] có xu hướng nén thông tin quá mức (over-compress), thường là 2-3 lần so với mục tiêu, dẫn đến việc loại bỏ các sự kiện quan trọng mà không có cơ chế kiểm soát.

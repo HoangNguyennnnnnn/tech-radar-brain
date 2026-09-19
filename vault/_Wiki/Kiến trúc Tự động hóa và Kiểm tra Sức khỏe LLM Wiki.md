@@ -7,12 +7,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Cơ chế tự động hóa, kiểm tra chất lượng và xử lý các vấn đề như mâu thuẫn thông tin, trang mồ côi trong hệ thống LLM Wiki."
 ---
 
 # Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki
 
-type: architecture
-summary: Cơ chế tự động hóa, kiểm tra chất lượng và các biến thể mã nguồn mở của hệ thống LLM Wiki.
+Cơ chế tự động hóa, kiểm tra chất lượng và các biến thể mã nguồn mở của hệ thống LLM Wiki.
 
 ## Tự động hóa Tác vụ và Kiểm tra Sức khỏe Hệ thống
 Trong mô hình [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy), [[LLM Agent]] đóng vai trò chủ đạo trong việc xây dựng các chi tiết chuyên sâu thông qua sự cộng tác tương tác với người dùng. Người dùng không trực tiếp viết hay duy trì wiki, mà [[Large Language Model|LLM]] sẽ thực hiện các chỉnh sửa dựa trên ngữ cảnh hội thoại. Để đảm bảo độ bền vững của cấu trúc, [[Large Language Model|LLM]] thực hiện các đợt kiểm tra sức khỏe định kỳ (*health-check*) nhằm phát hiện và xử lý:
@@ -41,4 +41,4 @@ Một số thách thức kỹ thuật thực tế cũng được ghi nhận, ch�
 - [[LLM Wiki App (lucasastorian)]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[Kiến trúc ba lớp LLM Wiki]]
-- [[LLM Wiki và Hệ thống Tri thức Cá nhân]]
+- [[LLM Wiki Pattern by Andrej Karpathy]]

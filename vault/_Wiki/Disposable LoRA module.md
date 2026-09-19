@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Mô-đun LoRA dùng một lần đóng vai trò trình biên dịch để chuyển hóa ngữ cảnh thành các token đệm."
+aliases: ["Disposable LoRA", "LoRA Compiler Module"]
 ---
 
 # Disposable LoRA module
 
-- Type: Kỹ thuật huấn luyện / Mô-đun nén
-- Summary: Mô-đun LoRA dùng một lần hoạt động như trình biên dịch để chuyển hóa ngữ cảnh thành các token đệm.
-- Aliases: Disposable LoRA, LoRA Compiler Module
+Mô-đun LoRA dùng một lần hoạt động như trình biên dịch để chuyển hóa ngữ cảnh thành các token đệm.
 
 ## Liên quan
 - [[Latent Context Language Models (LCLMs)]]

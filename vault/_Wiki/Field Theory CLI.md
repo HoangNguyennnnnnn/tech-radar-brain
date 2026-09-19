@@ -8,13 +8,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Công cụ dòng lệnh mã nguồn mở dùng để đồng bộ nội dung từ các nền tảng bên ngoài như X bookmarks vào hệ thống tri thức cá nhân."
+aliases: ["Field Theory Tool"]
 ---
 
 # Field Theory CLI
 
-- Type: External Sync Tool / CLI Utility
-- Summary: Công cụ dòng lệnh mang giấy phép MIT dùng để đồng bộ nội dung ngoài (như X bookmarks) vào hệ thống tri thức.
-- Aliases: Field Theory Tool, X Bookmark Fetcher
+Công cụ dòng lệnh mang giấy phép MIT dùng để đồng bộ nội dung ngoài (như X bookmarks) vào hệ thống tri thức.
 
 ## Yêu cầu Hệ thống và Vận hành
 Field Theory CLI là phần mềm mã nguồn mở được phân phối dưới giấy phép MIT, phục vụ việc đồng bộ dữ liệu từ các nền tảng bên ngoài vào hệ sinh thái quản lý tri thức 22, 28. 

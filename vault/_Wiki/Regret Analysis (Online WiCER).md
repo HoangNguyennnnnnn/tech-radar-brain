@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
 sources:
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
+summary: Phương pháp đánh giá hiệu suất hệ thống bằng cách đo lường tổn thất tích
+  lũy so với một oracle ngoại tuyến lý tưởng.
 ---
 
 # Regret Analysis (Online WiCER)
@@ -37,6 +39,7 @@ Nghiên cứu chứng minh một định lý phân rã regret, cho thấy regret
 Regret Analysis (Online WiCER) cung cấp một khung đánh giá mạnh mẽ và minh bạch cho các hệ thống tri thức động, đảm bảo rằng các cải tiến được đo lường là do khả năng của hệ thống trong việc quản lý tri thức streaming, chứ không phải do các yếu tố nhiễu loạn bên ngoài.
 
 ## Liên quan
+- [[Scoring and Regret Optimization Formulas]]
 - [[Comparative Benchmarks and Execution Performance of Online WiCER]]
 - [[Wikipedia Domain Instantiation and Evaluation]]
 - [[Online WiCER framework]]

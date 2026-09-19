@@ -7,12 +7,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp các kiến trúc và biến thể mô hình sinh dựa trên quỹ đạo thời gian và khớp lệnh dòng chảy."
 ---
 
 # Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác
 
-type: technical-concept
-summary: Tổng hợp các kiến trúc và biến thể mô hình sinh dựa trên quỹ đạo thời gian và khớp lệnh dòng chảy.
+Tổng hợp các kiến trúc và biến thể mô hình sinh dựa trên quỹ đạo thời gian và khớp lệnh dòng chảy.
 
 ## Liên quan
 - [[Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy]]

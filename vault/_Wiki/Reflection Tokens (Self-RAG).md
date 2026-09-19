@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
 status: draft
+summary: Các token đặc biệt trong kiến trúc Self-RAG giúp LLM tự đánh giá chất lượng
+  truy xuất và điều chỉnh hành vi tạo sinh.
 tags:
 - type/concept
 type: concept
@@ -15,7 +17,7 @@ Reflection Tokens (Self-RAG) là một khái niệm cốt lõi trong kiến trú
 
 **Mục đích:**
 *   **Tự đánh giá**: LLM có khả năng tự đánh giá chất lượng của các đoạn văn được truy xuất và độ liên quan của chúng với truy vấn.
-*   **Điều khiển truy xuất**: LLM có thể quyết định khi nào cần thực hiện truy xuất thông tin và khi nào không cần.
+*   **Điều khiển truy xuất**: LLM có thể quyết định khi nào cần thực hiện [[Information retrieval|truy xuất thông tin]] và khi nào không cần.
 *   **Cải thiện chất lượng tạo sinh**: Dựa trên đánh giá, LLM có thể điều chỉnh cách nó sử dụng thông tin được truy xuất để tạo ra câu trả lời tốt hơn.
 
 **Các loại Reflection Tokens:**

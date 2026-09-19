@@ -8,13 +8,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+summary: "Phiên bản nâng cao của LLM Wiki với quản lý vòng đời bộ nhớ, điểm tin cậy và theo dõi sự lỗi thời dựa trên đường cong quên lãng."
+aliases: ["LLM Wiki v2 Extensions"]
 ---
 
 # LLM Wiki v2 và Các Mở rộng Nâng cao
 
-- **Type**: Kiến trúc nâng cao / Quản lý tri thức
-- **Aliases**: LLM Wiki v2 Extensions, Advanced Memory Lifecycle in LLMs
-- **Summary**: Phiên bản nâng cao LLM Wiki v2 mở rộng mô hình cơ sở với quản lý vòng đời bộ nhớ, điểm tin cậy, theo dõi sự lỗi thời và độ suy giảm lưu giữ dựa trên [[Forgetting curve|đường cong quên lãng Ebbinghaus]].
+Phiên bản nâng cao LLM Wiki v2 mở rộng mô hình cơ sở với quản lý vòng đời bộ nhớ, điểm tin cậy, theo dõi sự lỗi thời và độ suy giảm lưu giữ dựa trên [[Forgetting curve|đường cong quên lãng Ebbinghaus]].
 
 ## Quản lý Vòng đời Tri thức và Các Tiêu chí Mở rộng
 Khi các [[LLM Wiki]] phát triển vượt qua ngưỡng từ khoảng 100 đến 200 trang, các tiện ích mở rộng trong LLM Wiki v2 bắt đầu trở nên cần thiết để duy trì tính chính xác của hệ thống. Các cơ chế bổ sung bao gồm:

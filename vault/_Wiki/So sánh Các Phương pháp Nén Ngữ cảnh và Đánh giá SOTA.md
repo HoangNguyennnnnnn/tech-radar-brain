@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp và so sánh các phương pháp nén ngữ cảnh, trích xuất văn bản và KV Cache với kết quả benchmark của Latent Context Compilation."
+aliases: ["Context Compression Benchmark"]
 ---
 
 # So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA
 
-- Type: Benchmark / Khảo sát SOTA
-- Summary: Tổng hợp các phương pháp nén ngữ cảnh kinh điển, trích xuất văn bản, [[KV Cache]] và kết quả benchmark so sánh với [[Latent Context Compilation]].
-- Aliases: Context Compression Benchmark, Extractive Pruning Survey
+Tổng hợp các phương pháp nén ngữ cảnh kinh điển, trích xuất văn bản, [[KV Cache]] và kết quả benchmark so sánh với [[Latent Context Compilation]].
 
 ## Liên quan
 - [[Cartridges and Context Compression SOTA Methods]]

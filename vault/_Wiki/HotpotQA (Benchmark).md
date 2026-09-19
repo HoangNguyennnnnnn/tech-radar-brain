@@ -7,6 +7,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tập dữ liệu chuẩn phục vụ đánh giá khả năng trả lời câu hỏi đa chặng và có khả năng giải thích."
+aliases: ["HotpotQA Dataset"]
 ---
 
 # HotpotQA (Benchmark)

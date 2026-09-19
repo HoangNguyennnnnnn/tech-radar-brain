@@ -11,6 +11,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Quá trình tìm kiếm các mục dữ liệu tương đồng trong không gian vector bằng cách đo khoảng cách giữa các embedding, thường dùng Vector Database."
 ---
 
 # Similarity Search

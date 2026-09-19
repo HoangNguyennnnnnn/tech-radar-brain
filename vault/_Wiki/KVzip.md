@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phương pháp nén KV Cache bằng cách phân bổ ngân sách loại bỏ không đồng đều, nhưng gặp hạn chế về tương thích với các engine suy luận hiện đại."
 ---
 
 # KVzip
@@ -14,7 +15,7 @@ updated: '2026-07-24'
 KVzip là một phương pháp [[Nén KV Cache]] được thiết kế để giảm kích thước của [[KV Cache]] trong [[Large Language Model]]s.
 
 **Cơ chế:**
-KVzip phân bổ ngân sách loại bỏ (eviction budgets) không đồng đều trên các attention head và layer của [[Kiến trúc Transformer]].
+KVzip phân bổ ngân sách loại bỏ (eviction budgets) không đồng đều trên các attention head và layer của [[Transformer (deep learning)]].
 
 **Hạn chế:**
 *   **Không giảm chiều dài chuỗi:** Do cách phân bổ ngân sách loại bỏ, KVzip không thể giảm chiều dài chuỗi của [[KV Cache]]. Thay vào đó, nó che các vị trí bị loại bỏ trong tính toán attention.

@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kiến trúc mô hình nén chuỗi token dài thành các latent embeddings ngắn hơn, đóng vai trò là giải pháp thay thế hiệu quả cho nén KV Cache trong LLM."
 ---
 
 # Encoder-decoder compressor

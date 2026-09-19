@@ -8,13 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng quan về hệ sinh thái tiền mã hóa và công nghệ chuỗi khối, bao gồm lịch sử, ví, mạng lưới, tiêu chuẩn token và bảo mật."
 ---
 
 # Lộ trình học tập Crypto & Blockchain
 
-- Type: Domain Overview / Learning Roadmap
-- Summary: Tổng quan về hệ sinh thái [[Cryptocurrency|tiền mã hóa]] và [[Blockchain|công nghệ chuỗi khối]], bao gồm các mốc lịch sử, phân loại ví, mạng lưới, tiêu chuẩn token và bảo mật.
-- Aliases: [[Cryptocurrency]] and [[Blockchain]] Roadmap, Lộ trình học tập Crypto & Blockchain
+Tổng quan về hệ sinh thái [[Cryptocurrency|tiền mã hóa]] và [[Blockchain|công nghệ chuỗi khối]], bao gồm các mốc lịch sử, phân loại ví, mạng lưới, tiêu chuẩn token và bảo mật.
 
 ## Tổng quan và Nền tảng Kỹ thuật
 

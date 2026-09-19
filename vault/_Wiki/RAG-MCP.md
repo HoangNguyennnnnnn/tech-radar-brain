@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+summary: "Hướng nghiên cứu RAG tập trung giải quyết vấn đề Prompt Bloat khi hệ thống cần lựa chọn và sử dụng từ hàng ngàn công cụ khác nhau."
 ---
 
 # RAG-MCP
@@ -38,6 +39,6 @@ RAG-MCP là một hướng nghiên cứu quan trọng để làm cho các hệ t
 - [[geetansharora (Team RAG & MCP)]]
 - [[GraphRAG]]
 - [[Modular RAG]]
-- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[Query Expansion (RAG)]]
 - [[Chunk Compression (RAG)]]

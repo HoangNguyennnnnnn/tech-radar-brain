@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Thực hành cộng đồng hướng dẫn bot AI xuất bản các hình ảnh trực quan như sơ đồ SVG và logic Mermaid lên Gists."
+aliases: ["SoMaCoSF visual workflow", "Gist diagram publishing"]
 ---
 
 # SoMaCoSF (SVG & Mermaid Gists)
 
-- Type: Community Practice / Visual Documentation
-- Aliases: `SoMaCoSF visual workflow`, `Gist diagram publishing`
-- Summary: Thực hành hướng dẫn bot AI xuất bản các hình ảnh trực quan phát triển, gồm sơ đồ SVG và logic Mermaid lên Gists.
+Thực hành hướng dẫn bot AI xuất bản các hình ảnh trực quan phát triển, gồm sơ đồ SVG và logic Mermaid lên Gists.
 
 ## Liên quan
 - [[AutoGPT Platform]]

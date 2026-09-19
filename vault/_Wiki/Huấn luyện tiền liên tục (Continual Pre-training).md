@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kỹ thuật huấn luyện giúp các mô hình LCLM học cách nén ngữ cảnh hiệu quả và bảo toàn khả năng của mô hình cơ sở."
 ---
 
 # Huấn luyện tiền liên tục (Continual Pre-training)

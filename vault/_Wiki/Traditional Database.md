@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Hệ thống quản lý dữ liệu truyền thống lưu trữ dữ liệu có cấu trúc, khác biệt với Vector Database ở khả năng tìm kiếm tương đồng ngữ nghĩa."
 ---
 
 # Traditional Database

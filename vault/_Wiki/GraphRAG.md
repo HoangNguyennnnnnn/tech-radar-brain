@@ -1,8 +1,5 @@
 ---
-aliases:
-- GraphRAG
-- Graph RAG
-- RAG đồ thị
+aliases: ["GraphRAG", "Graph RAG", "RAG đồ thị", "Đồ thị RAG"]
 source_count: 11
 sources:
 - '[[Retrieval_augmented_generation]]'
@@ -17,17 +14,17 @@ sources:
 - 00_Inbox\2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
 - '[[2026-05-29_Tim_hieu_ve_GraphRAG|2026-05-29 Tim hieu ve GraphRAG]]'
 status: draft
+summary: Phương pháp kết hợp Knowledge Graph và RAG truyền thống để nâng cao khả năng
+  xử lý truy vấn phức tạp và Global Queries.
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
 ---
 
 # GraphRAG
 
-- **Type**: Framework / Kỹ thuật Truy xuất Tri thức
-- **Summary**: Phương pháp kết hợp giữa [[Knowledge Graph|Đồ thị tri thức]] và [[RAG truyền thống]] để nâng cao khả năng xử lý truy vấn phức tạp và [[Global Queries]].
-- **Aliases**: Graph-based [[Retrieval-Augmented Generation]], Đồ thị RAG
+Phương pháp kết hợp giữa [[Knowledge Graph|Đồ thị tri thức]] và [[RAG truyền thống]] để nâng cao khả năng xử lý truy vấn phức tạp và [[Global Queries]].
 
 ## Nguyên lý hoạt động và Cấu trúc
 
@@ -38,7 +35,7 @@ GraphRAG là sự kết hợp chặt chẽ giữa [[Knowledge Graph]] ([[Knowled
 | Phương pháp | Cơ chế lưu trữ cốt lõi | Khả năng xử lý [[Thuật toán — Multi-hop & Bandit|Multi-hop]] & Global |
 | :--- | :--- | :--- |
 | [[RAG truyền thống]] | Văn bản phẳng, [[Vector Database]] | Thấp (Dễ gặp hiện tượng [[Lost in the Middle Problem]]) |
-| GraphRAG | Đồ thị tri thức ([[NetworkX]], [[Neo4j]]) | Cao (Tối ưu cho cả truy vấn cục bộ và vĩ mô) |
+| GraphRAG | [[Knowledge Graph|Đồ thị tri thức]] ([[NetworkX]], [[Neo4j]]) | Cao (Tối ưu cho cả truy vấn cục bộ và vĩ mô) |
 
 ## Lưu trữ và Kỹ thuật Truy vấn
 
@@ -53,8 +50,10 @@ Hệ thống đồ thị tri thức trong các giải pháp GraphRAG thường �
 Việc triển khai GraphRAG đòi hỏi sự tích hợp của các framework và công cụ lưu trữ hiện đại. Các framework tiêu biểu được khuyên dùng bao gồm [[Microsoft GraphRAG]], [[LlamaIndex]], và [[LangChain]]. Về mặt hạ tầng lưu trữ đồ thị, hai lựa chọn hàng đầu là [[Neo4j]] và [[FalkorDB]]. Các phương pháp này giúp tối ưu hóa hiệu suất truy xuất dữ liệu phức tạp và tổng hợp thông tin ở mức độ vĩ mô trong các hệ thống [[Advanced RAG]] và [[Modular RAG]].
 
 ## Liên quan
+- [[WikiEval (Dataset)]]
+- [[RAGAS (Retrieval Augmented Generation Assessment)]]
 - [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[Hippocampus (HippoRAG)]]
 - [[Naive RAG]]
-- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[RAG-RL]]

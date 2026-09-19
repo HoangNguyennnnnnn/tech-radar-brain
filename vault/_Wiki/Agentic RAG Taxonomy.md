@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
 status: draft
+summary: Hệ thống phân loại các mô hình triển khai Agentic RAG, bao gồm Single-Agent
+  Router, Multi-Agent và các cấu trúc phân cấp (Hierarchical).
 tags:
 - type/concept
 type: concept
@@ -14,7 +16,7 @@ updated: '2026-07-24'
 [[Agentic RAG]] là một biến thể tiên tiến của [[Retrieval Augmented Generation]] tích hợp các [[AI Agent]] tự chủ vào quy trình. Để hiểu rõ hơn về các cách thức triển khai [[Agentic RAG]], một phân loại (taxonomy) đã được đề xuất, bao gồm các loại hình chính:
 
 1.  **Single-Agent Router (Bộ định tuyến tác nhân đơn):**
-    *   **Mô tả:** Một tác nhân duy nhất đóng vai trò là bộ điều phối chính, quyết định khi nào và làm thế nào để truy xuất thông tin, hoặc chọn công cụ/module RAG phù hợp.
+    *   **Mô tả:** Một tác nhân duy nhất đóng vai trò là bộ điều phối chính, quyết định khi nào và làm thế nào để [[Information retrieval|truy xuất thông tin]], hoặc chọn công cụ/module RAG phù hợp.
     *   **Chức năng:** Hướng dẫn luồng RAG, có thể thực hiện [[Query Rewriting (RAG)]] hoặc [[Re-ranking (RAG)]].
 
 2.  **Multi-Agent (Đa tác nhân):**
@@ -36,7 +38,7 @@ updated: '2026-07-24'
 Ngoài ra, [[Agentic RAG]] còn được đặc trưng bởi bốn design patterns (mẫu thiết kế) chính: Reflection, Planning, Tool Use, và Multi-Agent Collaboration.
 
 ## Liên quan
-- [[HyDE (RAG)]]
+- [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)]]
 - [[Naive RAG]]
 - [[Các thế hệ phát triển RAG (SOTA)]]
 - [[AutoGPT]]
@@ -46,4 +48,4 @@ Ngoài ra, [[Agentic RAG]] còn được đặc trưng bởi bốn design patter
 - [[Query Decomposition (RAG)]]
 - [[Bản đồ — Các biến thể RAG SOTA]]
 - [[Modular RAG Flow Patterns]]
-- [[Tổng quan các biến thể RAG SOTA]]
+- [[Bản đồ — Các biến thể RAG SOTA]]

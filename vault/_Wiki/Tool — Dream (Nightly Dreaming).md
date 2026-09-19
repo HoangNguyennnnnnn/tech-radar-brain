@@ -24,7 +24,7 @@ updated: '2026-06-22'
 | **Coverage thấp** | trong `dream()` | Trang `source_count = 0` |
 
 ## Cơ chế weak-tie (chi tiết)
-- Dùng lại vector cache của search (`_page_vectors`) → 0 token.
+- Dùng lại [[Embedding Cache|vector cache]] của search (`_page_vectors`) → 0 token.
 - Xây đồ thị link hiện có (`_link_graph`); cặp đã nối → bỏ qua.
 - O(n²) [[Cosine similarity|cosine]] — đủ nhanh ở quy mô vừa; offline/no-model → trả `[]` (degrade).
 

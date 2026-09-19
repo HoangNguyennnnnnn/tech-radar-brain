@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp các chỉ số đo lường hiệu năng tìm kiếm, độ phức tạp thời gian và hiệu suất phần cứng của các kỹ thuật truy xuất."
+aliases: ["HNSW Performance"]
 ---
 
 # Retrieval & Search Performance Metrics
 
-- Type: Đánh giá Hiệu năng Hệ thống Tìm kiếm (Retrieval & Search Performance Metrics)
-- Summary: Tổng hợp các công thức độ phức tạp thời gian (Time Complexity), kết quả kiểm thử độ chính xác P@1, mAP@10, cùng hiệu suất phần cứng (CPU, GPU, TPU) khi áp dụng các kỹ thuật tìm kiếm như HNSW và Exact Search.
-- Aliases: Retrieval Metrics, Search Complexity, HNSW Performance.
+Tổng hợp các công thức độ phức tạp thời gian (Time Complexity), kết quả kiểm thử độ chính xác P@1, mAP@10, cùng hiệu suất phần cứng (CPU, GPU, TPU) khi áp dụng các kỹ thuật tìm kiếm như HNSW và Exact Search.
 
 ## Liên quan
 - [[Semantic Search]]

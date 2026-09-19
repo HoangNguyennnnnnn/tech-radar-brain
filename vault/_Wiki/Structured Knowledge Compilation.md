@@ -4,6 +4,8 @@ sources:
 - '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 status: draft
+summary: Phương pháp tổ chức tài liệu thành các biểu diễn trung gian như cây hoặc
+  đồ thị để tăng hiệu quả truy xuất và tạo sinh cho LLM.
 tags:
 - type/concept
 type: concept
@@ -15,7 +17,7 @@ updated: '2026-07-24'
 Structured Knowledge Compilation là một phương pháp tổ chức tài liệu thành các biểu diễn trung gian phong phú hơn (richer intermediate representations) trước khi truy xuất hoặc tạo sinh bởi [[Large Language Model]]. Mục tiêu là tạo ra một cấu trúc tri thức có tổ chức, dễ truy cập và hiệu quả hơn.
 
 **Các phương pháp tiêu biểu:**
-*   **RAPTOR (Sarthi et al. [2024]):** Đệ quy nhóm (recursively clusters) và tóm tắt các đoạn tài liệu thành một cấu trúc cây, cho phép truy xuất thông tin ở nhiều cấp độ trừu tượng khác nhau.
+*   **RAPTOR (Sarthi et al. [2024]):** Đệ quy nhóm (recursively clusters) và tóm tắt các đoạn tài liệu thành một cấu trúc cây, cho phép [[Information retrieval|truy xuất thông tin]] ở nhiều cấp độ trừu tượng khác nhau.
 *   **[[GraphRAG]] (Edge et al. [2024]):** Trích xuất các đồ thị thực thể-quan hệ (entity-relation graphs) từ tài liệu và tạo ra các bản tóm tắt cộng đồng (community summaries), hỗ trợ các truy vấn toàn cầu có thể trải rộng nhiều tài liệu.
 *   **Tóm tắt phân cấp cổ điển (Classical hierarchical summarization) (Chang et al. [2023]):** Xây dựng các bản tóm tắt từ dưới lên (bottom-up) với độ chi tiết tăng dần.
 

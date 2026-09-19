@@ -84,7 +84,7 @@ For more context, see the upstream Astral reports: [astral-sh/uv#13553](https://
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
 - https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
-- https://alphaxiv.org/abs/2504.12330 (HM-RAG)
+- https://alphaxiv.org/abs/2504.12330 ([[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]])
 - https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
 - https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])
 - https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])

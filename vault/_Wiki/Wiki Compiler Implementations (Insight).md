@@ -20,7 +20,7 @@ Dựa trên ý tưởng gốc về [[LLM Wiki Pattern by Andrej Karpathy]] và k
    - **Phù hợp cho:** Người dùng phổ thông cần một giao diện trực quan và khả năng mở rộng tìm kiếm tri thức tự động.
 
 2. **[[LLM Wiki App (lucasastorian)]] - Hướng tới Tự trị (Autonomous Maintenance)**
-   - **Đặc trưng:** Tập trung vào khả năng tự bảo trì và cập nhật thông qua *[[CLAUDE]] Routine*.
+   - **Đặc trưng:** Tập trung vào khả năng tự bảo trì và cập nhật thông qua *Claude Routine*.
    - **Thế mạnh:** Tích hợp MCP rất mạnh mẽ, chạy ngầm định kỳ để gom nhặt highlight từ Chrome Web Clipper, tự động biên dịch trong lúc người dùng ngủ.
    - **Phù hợp cho:** Những người muốn xây dựng "bộ nhớ" cá nhân hoặc tổ chức (institutional memory) một cách hoàn toàn thụ động.
 
@@ -48,7 +48,7 @@ Dù chia sẻ chung lý thuyết lõi từ Andrej Karpathy, các phiên bản đ
 - [[Index (wiki-index.md)]]
 - [[Log vận hành (wiki-log.md)]]
 - [[Personal Knowledge Management]]
-- [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
+- [[LLM Wiki App (lucasastorian)]]
 - [[Open Knowledge Format (OKF)]]
 - [[Purpose.md — Linh hồn của Wiki]]
 - [[IDE & Viewers]]

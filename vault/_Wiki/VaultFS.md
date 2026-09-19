@@ -8,13 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Lớp trừu tượng lưu trữ (storage abstraction) cho phép LLM Wiki hoạt động trên nhiều loại backend khác nhau."
 ---
 
 # VaultFS
 
-- **Type:** Architecture / Storage
-- **Summary:** Lớp trừu tượng lưu trữ (storage abstraction) cho phép LLM Wiki hoạt động trên nhiều loại backend khác nhau.
-- **Aliases:** VaultFS
+Lớp trừu tượng lưu trữ (storage abstraction) cho phép LLM Wiki hoạt động trên nhiều loại backend khác nhau.
 
 ## Liên quan
 - [[LLM Wiki Pattern by Andrej Karpathy]]

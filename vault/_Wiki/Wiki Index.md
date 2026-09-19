@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tệp index.md hoạt động như danh mục hướng nội dung, liệt kê toàn bộ các trang kèm liên kết và tóm tắt một dòng."
+aliases: ["index.md", "Content-oriented catalog"]
 ---
 
 # Wiki Index
 
-- Type: Navigation Catalog / Core Wiki File
-- Aliases: `index.md`, `Content-oriented catalog`
-- Summary: Tệp index.md hoạt động như danh mục hướng nội dung, liệt kê toàn bộ các trang kèm liên kết và tóm tắt một dòng.
+Tệp index.md hoạt động như danh mục hướng nội dung, liệt kê toàn bộ các trang kèm liên kết và tóm tắt một dòng.
 
 ## Liên quan
 - [[LLM Wiki Pattern by Andrej Karpathy]]

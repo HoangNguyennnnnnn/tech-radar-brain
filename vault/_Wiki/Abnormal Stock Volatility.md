@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
 status: draft
+summary: Chỉ báo biến động giá cổ phiếu bất thường dùng làm proxy trong Online WiCER
+  để xác định tin tức quan trọng cần đưa vào tri thức của LLM.
 tags:
 - type/concept
 type: concept
@@ -18,7 +20,7 @@ Trong bối cảnh tài chính, Abnormal Stock Volatility được sử dụng l
 
 **Cách xác định và dự đoán:**
 *   **Nguồn dữ liệu:** Dữ liệu giá OHLCV (Open, High, Low, Close, Volume) tần số cao từ các nguồn như Yahoo Finance được sử dụng để tính toán [[Realized Volatility]] trong 5 ngày tới.
-*   **Chỉ số AVR (Abnormal Volatility Ratio):** Chỉ số này kế thừa nền tảng của [[Realized Volatility]] và áp dụng chuẩn hóa theo mặt cắt ngang (cross-sectional normalization) để cô lập các sự kiện thông tin cụ thể của công ty khỏi các biến động thị trường chung.
+*   **Chỉ số AVR ([[Materiality Signal and Volatility Metrics|Abnormal Volatility Ratio]]):** Chỉ số này kế thừa nền tảng của [[Realized Volatility]] và áp dụng chuẩn hóa theo mặt cắt ngang (cross-sectional normalization) để cô lập các sự kiện thông tin cụ thể của công ty khỏi các biến động thị trường chung.
 *   **Mô hình dự đoán:** Một classification head nhẹ được huấn luyện trên đỉnh của một [[Llama 3.1 8B]] đã đóng băng. Mô hình này dự đoán Abnormal Stock Volatility với AUROC = 0.728 trên 76K bài báo, với phân tách thời gian nghiêm ngặt. Các bài báo được dự đoán là "material" (quan trọng) có biến động thực tế trong tương lai cao hơn 1.49 lần.
 *   **Thiết kế:** Thay vì sử dụng một mô hình encoder riêng biệt cho phân loại, một classification head được huấn luyện trên cùng một [[Large Language Model|LLM]] được sử dụng để biên dịch wiki, tạo ra một kiến trúc mô hình thống nhất.
 

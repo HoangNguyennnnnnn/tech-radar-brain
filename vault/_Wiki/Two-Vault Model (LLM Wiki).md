@@ -21,7 +21,7 @@ Kiến trúc Second Brain tách biệt vật lý kho tri thức thành hai "Vaul
 
 1. **Machine-Compiled Vault:** 
    - Khu vực "sân chơi" của AI. 
-   - Chứa kết quả biên dịch từ các tài liệu thô ([[Raw sources]]). 
+   - Chứa kết quả biên dịch từ các [[Raw sources|tài liệu thô]] ([[Raw sources]]). 
    - AI có toàn quyền Thêm/Sửa/Xóa tại đây. Con người chỉ đóng vai trò người đọc (read-only).
 
 2. **Human-Curated Vault:**

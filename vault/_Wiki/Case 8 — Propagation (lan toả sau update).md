@@ -47,7 +47,7 @@ Bổ trợ: [[Tool — Dream (Nightly Dreaming)]] tìm liên kết yếu trên t
 > Câu hỏi: nói cụ thể cách ingest là gì
 
 **Fact đã pin:**
-- Ingest là quy trình LLM đọc tài liệu thô từ thư mục `raw/`, phân tích nội dung, sau đó tự động tạo hoặc cập nhật các trang wiki (tóm tắt, thực thể, khái niệm) và cập nhật các tệp điều hướng như `index.md` và `log.md`.
+- Ingest là quy trình LLM đọc [[Raw sources|tài liệu thô]] từ thư mục `raw/`, phân tích nội dung, sau đó tự động tạo hoặc cập nhật các trang wiki (tóm tắt, thực thể, khái niệm) và cập nhật các tệp điều hướng như `index.md` và `log.md`.
 - Quy trình này thường được thực hiện theo cơ chế "Two-Step [[Chain-of-Thought]]": Bước 1 (Analysis) LLM phân tích các thực thể, khái niệm và mâu thuẫn; Bước 2 (Generation) LLM dựa trên phân tích đó để tạo/cập nhật các tệp markdown trong thư mục `wiki/`.
 - Hệ thống sử dụng cơ chế "SHA256 incremental cache" để băm nội dung tệp nguồn, giúp tự động bỏ qua các tệp không thay đổi nhằm tiết kiệm token và thời gian, đồng thời hỗ trợ hàng đợi nạp dữ liệu bền vững (persistent ingest queue) để xử lý tuần tự và tự động thử lại khi gặp lỗi.
 
@@ -65,7 +65,7 @@ Andrej Karpathy 曾指出： 不要再痛苦地手写笔记！ 现在的研究�
 V3.1 ：矛盾检测引擎（自动识别文献间的观点冲突）。 
  V3.2 ：知识图谱持久化（支持图语义查询）。 
  V4.0 ：知识蒸馏（将笔记库转化为本地模型的微调数据集）。 
- "I rarely touch the wiki directly. It's the domain of the LLM." – Andrej Karpathy Wiki Compiler V3 让这句话成为了现实。 
+ "I rarely touch the wiki directly. It's the domain of the LLM." – Andrej Karpathy [[Wiki Compiler]] V3 让这句话成为了现实。 
  🔗 GitHub 仓库 ： zhangpelf/wiki-compiler
 
 Activity 

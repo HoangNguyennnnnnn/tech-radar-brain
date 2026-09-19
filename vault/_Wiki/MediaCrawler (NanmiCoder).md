@@ -12,9 +12,7 @@ updated: '2026-07-24'
 
 # MediaCrawler (NanmiCoder)
 
-- **Type**: Open-Source Repository / Data Crawler Tool
-- **Summary**: [[MediaCrawler]] (tác giả MediaCrawler (NanmiCoder)) là một dự án mã nguồn mở chuyên thu thập dữ liệu mạng xã hội và thương mại điện tử với độ phổ biến cao trên GitHub.
-- **Aliases**: NanmiCoder [[MediaCrawler]], 小红书笔记 评论
+[[MediaCrawler]] (tác giả MediaCrawler (NanmiCoder)) là một dự án mã nguồn mở chuyên thu thập dữ liệu mạng xã hội và thương mại điện tử với độ phổ biến cao trên GitHub.
 
 ## Thông số Kho lưu trữ và Mã nguồn GitHub
 Kho lưu trữ chính thức của [[MediaCrawler]] ghi nhận các số liệu ấn tượng từ cộng đồng lập trình viên:

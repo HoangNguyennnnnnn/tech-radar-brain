@@ -7,13 +7,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Thống kê hiệu suất các mô hình chấm điểm, bộ định tuyến (router) và đo lường độ trễ phần cứng trong hệ thống."
 ---
 
 # Scorers, Baselines, and Inference Benchmarks
 
-- Type: Benchmark / Model Scorer Architecture
-- Summary: Thống kê hiệu suất các phân loại viên (classification head), zero-shot scorer, hybrid router và đo lường độ trễ phần cứng.
-- Aliases: Classification head, Zero-shot scorer, State-aware regression head, Hybrid router
+Thống kê hiệu suất các phân loại viên (classification head), zero-shot scorer, hybrid router và đo lường độ trễ phần cứng.
 
 Các thực nghiệm so sánh phương pháp chấm điểm (**Scorers, Baselines, and Inference Benchmarks**) chỉ ra rằng classification head đạt AUROC 0.728 và F1 0.212, trong khi zero-shot baseline đạt AUROC 0.541 và F1 0.157. Majority-class baseline đạt độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] nhất 0.928 bằng cách dự đoán toàn bộ là negative. 
 

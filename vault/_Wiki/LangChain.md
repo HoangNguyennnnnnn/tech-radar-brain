@@ -7,12 +7,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Framework phổ biến dùng để phát triển các ứng dụng tích hợp LLM."
 ---
 
 # LangChain
 
-type: Framework
-summary: LangChain là một framework phổ biến để phát triển các ứng dụng sử dụng LLM.
+LangChain là một framework phổ biến để phát triển các ứng dụng sử dụng LLM.
 
 ## Liên quan
 - [[Chain-of-Verification (CoVe)]]

@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tập dữ liệu gồm 100 nghìn câu hỏi phức tạp từ Bing, đòi hỏi cơ chế phân rã truy vấn và lập chỉ mục chặt chẽ."
+aliases: ["ResearchyQuestions"]
 ---
 
 # ResearchyQuestions Dataset
 
-- **Type**: Dữ liệu chuẩn / Benchmark (Dataset)
-- **Summary**: Tập dữ liệu đánh giá gồm các câu hỏi phức tạp từ Bing mang tính phi sự kiện và đa góc nhìn, đòi hỏi cơ chế phân rã truy vấn và lập chỉ mục chặt chẽ.
-- **Aliases**: ResearchyQuestions Dataset, ResearchyQuestions
+Tập dữ liệu đánh giá gồm các câu hỏi phức tạp từ Bing mang tính phi sự kiện và đa góc nhìn, đòi hỏi cơ chế phân rã truy vấn và lập chỉ mục chặt chẽ.
 
 ## Đặc điểm và Quy mô Dữ liệu
 

@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Chỉ báo tầm quan trọng thông tin dựa trên tốc độ chỉnh sửa được chuẩn hóa, dùng trong thuật toán Online WiCER để cập nhật tri thức cho LLM."
 ---
 
 # Abnormal Edit Ratio (AER)

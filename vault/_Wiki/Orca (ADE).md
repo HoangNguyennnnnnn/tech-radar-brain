@@ -16,8 +16,7 @@ updated: '2026-07-24'
 
 # Orca (ADE)
 
-Type: Dự án mã nguồn mở / Nền tảng phát triển ứng dụng AI
-Summary: Kho lưu trữ mã nguồn mở của Orca (ADE) trên GitHub đạt quy mô phát triển mạnh mẽ với ngôn ngữ chủ đạo là TypeScript, cung cấp cơ sở hạ tầng quan trọng cho [[LLM Agents & Frameworks]].
+Kho lưu trữ mã nguồn mở của Orca (ADE) trên GitHub đạt quy mô phát triển mạnh mẽ với ngôn ngữ chủ đạo là TypeScript, cung cấp cơ sở hạ tầng quan trọng cho [[LLM Agents & Frameworks]].
 
 ## Tổng quan Kho lưu trữ GitHub và Số liệu Phát triển
 

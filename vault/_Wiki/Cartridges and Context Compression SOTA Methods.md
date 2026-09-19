@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp các phương pháp nén ngữ cảnh tiên tiến như Cartridges, KVZip, LLMLingua và CEPE trong hệ sinh thái LLM."
+aliases: ["SOTA Context Compression Methods"]
 ---
 
 # Cartridges and Context Compression SOTA Methods
 
-- **Type**: Comparative Analysis & Compression Techniques
-- **Summary**: Tổng hợp các phương pháp nén ngữ cảnh tiên tiến (Cartridges, [[KVZip]], [[LLMLingua]], CEPE) và các nghiên cứu liên quan trong hệ sinh thái xử lý ngữ cảnh dài.
-- **Aliases**: Cartridges [[KV Cache]], SOTA Context Compression Methods.
+Tổng hợp các phương pháp nén ngữ cảnh tiên tiến (Cartridges, [[KVZip]], [[LLMLingua]], CEPE) và các nghiên cứu liên quan trong hệ sinh thái xử lý ngữ cảnh dài.
 
 ## Các Phương pháp Nén Ngữ Cảnh và So sánh
 Bên cạnh [[LCLM (Latent Context Language Models)]], nhiều kỹ thuật [[Nén KV Cache]] và nén ngữ cảnh đã ra mắt nhằm tối ưu hóa chi phí tính toán cho các mô hình ngôn ngữ lớn:

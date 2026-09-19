@@ -7,6 +7,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Cấu hình phần cứng và hạ tầng thực nghiệm cần thiết cho các hệ thống như HippoRAG, bao gồm yêu cầu về GPU H100, RTX A6000 và vi xử lý AMD EPYC."
+aliases: ["Cấu hình phần cứng và hạ tầng thực nghiệm"]
 ---
 
 # Infrastructure and Hardware Specifications

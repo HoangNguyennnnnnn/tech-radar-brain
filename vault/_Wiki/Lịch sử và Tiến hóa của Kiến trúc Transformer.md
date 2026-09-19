@@ -8,13 +8,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp lịch sử phát triển của Kiến trúc Transformer từ năm 2014 đến các mô hình ngôn ngữ lớn tiên phong và kỹ thuật tiền xử lý."
+aliases: ["History of Transformers", "Transformer Evolution"]
 ---
 
 # Lịch sử và Tiến hóa của Kiến trúc Transformer
 
-- Type: Lịch sử & Tổng quan Kiến trúc
-- Summary: Tổng hợp lịch sử phát triển của [[Kiến trúc Transformer]], từ các mốc nền tảng năm 2014 đến các mô hình ngôn ngữ lớn tiên phong (GPT, BERT) và các kỹ thuật tiền xử lý token.
-- Aliases: History of Transformers, Transformer Evolution, [[Kiến trúc Transformer]]
+Tổng hợp lịch sử phát triển của [[Transformer (deep learning)]], từ các mốc nền tảng năm 2014 đến các mô hình ngôn ngữ lớn tiên phong (GPT, BERT) và các kỹ thuật tiền xử lý token.
 
 ## Liên quan
 - [[Kiến trúc Transformer và Biểu diễn Token]]

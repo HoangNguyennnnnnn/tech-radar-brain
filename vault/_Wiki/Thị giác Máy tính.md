@@ -10,6 +10,7 @@ tags:
 - auto-concept
 type: concept
 updated: '2026-07-24'
+summary: "Lĩnh vực AI cho phép máy tính hiểu và xử lý hình ảnh hoặc video tương tự như thị giác con người."
 ---
 
 # Thị giác Máy tính
@@ -18,7 +19,7 @@ Thị giác Máy tính (Computer Vision) là một lĩnh vực của trí tuệ 
 
 - **Các tác vụ chính:** Thị giác Máy tính bao gồm nhiều tác vụ như nhận diện đối tượng, phân loại hình ảnh, phát hiện và theo dõi chuyển động, phân đoạn hình ảnh, nhận diện khuôn mặt, và tái tạo 3D.
 - **Ứng dụng đa dạng:** Lĩnh vực này có ứng dụng rộng rãi trong nhiều ngành, bao gồm xe tự lái, y tế (chẩn đoán hình ảnh), an ninh (giám sát), sản xuất (kiểm tra chất lượng), và giải trí (thực tế ảo/tăng cường).
-- **Tiến bộ nhờ học sâu:** Sự phát triển của học sâu, đặc biệt là mạng nơ-ron tích chập (CNN) và gần đây là [[Kiến trúc Transformer|kiến trúc Transformer]], đã cách mạng hóa khả năng của Thị giác Máy tính.
+- **Tiến bộ nhờ học sâu:** Sự phát triển của học sâu, đặc biệt là mạng nơ-ron tích chập (CNN) và gần đây là [[Transformer (deep learning)|kiến trúc Transformer]], đã cách mạng hóa khả năng của Thị giác Máy tính.
 - **Liên kết với [[Multimodal AI|AI đa phương tiện]]:** Thị giác Máy tính thường được kết hợp với xử lý ngôn ngữ tự nhiên để tạo ra các mô hình đa phương tiện ([[Multimodal AI]]) có khả năng hiểu và tương tác với cả hình ảnh và văn bản.
 - **Nghiên cứu liên tục:** Các nghiên cứu mới liên tục xuất hiện, tập trung vào cải thiện độ chính xác, hiệu quả và khả năng ứng dụng của các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] Thị giác Máy tính trong các môi trường phức tạp.
 

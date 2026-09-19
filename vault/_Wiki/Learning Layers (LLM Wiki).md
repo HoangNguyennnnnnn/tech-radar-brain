@@ -31,7 +31,7 @@ Bằng cách này, hệ thống không chỉ "giữ" kiến thức hộ bạn, m
 - [[Awesome LLM Knowledge Bases]]
 - [[LLM Wiki App (lucasastorian)]]
 - [[Kiến trúc ba lớp LLM Wiki]]
-- [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
+- [[LLM Wiki App (lucasastorian)]]
 - [[Purpose.md — Linh hồn của Wiki]]
 - [[LLM Wiki App (nashsu)]]
 - [[Wiki Compiler App (zhangpelf)]]

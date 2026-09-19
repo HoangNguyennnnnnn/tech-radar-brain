@@ -11,12 +11,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Hệ thống quản lý bộ nhớ thông minh giúp cải thiện hiệu năng LLM thông qua tối ưu hóa độ trễ, chi phí token và tích hợp Knowledge Graph."
 ---
 
 # Mem0
 
-Type: Framework / Memory Management
-Summary: Mem0 là một hệ thống quản lý bộ nhớ thông minh giúp cải thiện hiệu năng [[LLM]] thông qua cơ chế tối ưu hóa độ trễ, chi phí token và tích hợp [[Knowledge Graph]].
+Mem0 là một hệ thống quản lý bộ nhớ thông minh giúp cải thiện hiệu năng [[LLM]] thông qua cơ chế tối ưu hóa độ trễ, chi phí token và tích hợp [[Knowledge Graph]].
 
 ## Kiến trúc và Phương pháp
 Mem0 được thiết kế nhằm khắc phục các điểm nghẽn về ngữ cảnh và chi phí của các phương pháp [[Long-Context Language Model Inference]] truyền thống. Hệ thống này cung cấp một cấu trúc quản lý bộ nhớ linh hoạt, bao gồm cả biến thể Mem0 with graph memory (Mem0 tích hợp bộ nhớ đồ thị). Nghiên cứu và thông tin chi tiết về hệ thống này đã được công bố chính thức trong tài liệu [[arXiv-2309.11495|arXiv:2504.19413]] (được nộp vào ngày 28 tháng 4 năm 2025).

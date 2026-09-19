@@ -4,6 +4,8 @@ sources:
 - '[[2026-07-23_230911495_ChainOfVerification|2026-07-23 230911495 ChainOfVerification]]'
 - '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
 status: draft
+summary: Nhóm các phương pháp như RAG sử dụng tài nguyên bên ngoài để hỗ trợ LLM,
+  giúp giảm thiểu ảo giác và tăng độ chính xác thông tin.
 tags:
 - type/concept
 type: concept
@@ -16,7 +18,7 @@ Augmentation (tăng cường) trong ngữ cảnh của [[Large Language Model]] 
 
 **Các kỹ thuật phổ biến:**
 1.  **[[Retrieval Augmented Generation]] (RAG):** Đây là một trong những phương pháp tăng cường phổ biến nhất. RAG cho phép [[Large Language Model]] truy xuất các tài liệu hoặc đoạn văn liên quan từ một kho dữ liệu bên ngoài (ví dụ: [[Vector Database]], [[Knowledge base]]) trước khi tạo ra phản hồi. Thông tin được truy xuất sau đó được sử dụng làm ngữ cảnh để "neo" (grounding) quá trình tạo sinh, giúp giảm [[Hallucination (LLM)|hallucination]] và đảm bảo tính chính xác của thông tin. Ví dụ: Shuster et al. (2021), Jiang et al. (2023b), Yu et al. (2023).
-    *   **[[Chain-of-Thought]] Verification với RAG:** Kết hợp [[Chain-of-Thought]] với RAG để không chỉ truy xuất thông tin mà còn sử dụng nó để xác minh các bước suy luận. Ví dụ: Zhao et al. (2023).
+    *   **[[Chain-of-Thought]] Verification với RAG:** Kết hợp [[Chain-of-Thought]] với RAG để không chỉ [[Information retrieval|truy xuất thông tin]] mà còn sử dụng nó để xác minh các bước suy luận. Ví dụ: Zhao et al. (2023).
 2.  **Sử dụng công cụ kiểm tra thực tế (Fact-checking Tools):** Tích hợp các công cụ bên ngoài chuyên dụng để kiểm tra tính đúng đắn của các tuyên bố thực tế do LLM tạo ra. Các công cụ này có thể là các API truy cập cơ sở dữ liệu, công cụ tìm kiếm, hoặc các hệ thống kiểm tra thực tế tự động. Ví dụ: Chern et al. (2023a), Galitsky (2023), Peng et al. (2023).
 3.  **Liên kết với tài liệu bên ngoài và Attribution:** Khuyến khích mô hình không chỉ tạo ra thông tin mà còn cung cấp các liên kết hoặc tham chiếu đến các nguồn tài liệu gốc mà nó đã sử dụng để tạo ra thông tin đó. Điều này giúp người dùng xác minh tính chính xác và tăng cường độ tin cậy. Ví dụ: Menick et al. (2022), Rashkin et al. (2023), Gao et al. (2023).
 

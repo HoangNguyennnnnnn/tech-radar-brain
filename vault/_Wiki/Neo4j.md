@@ -4,6 +4,8 @@ sources:
 - '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
 - 00_Inbox\Neo4j.md
 status: draft
+summary: Cơ sở dữ liệu đồ thị (Graph database) sử dụng ngôn ngữ Cypher, tối ưu cho
+  việc lưu trữ và truy vấn các mối quan hệ phức tạp trong Knowledge Graph.
 tags:
 - type/concept
 type: concept
@@ -12,7 +14,7 @@ updated: '2026-07-24'
 
 # Neo4j
 
-Neo4j là một Cơ sở dữ liệu Đồ thị ([[Graph database]]) hàng đầu, được thiết kế để lưu trữ, quản lý và truy vấn dữ liệu dưới dạng đồ thị. Dữ liệu trong Neo4j được biểu diễn dưới dạng các Thực thể (Nodes) và Mối quan hệ (Edges) giữa chúng, cho phép mô hình hóa các mối liên kết phức tạp một cách tự nhiên và hiệu quả.
+Neo4j là một [[Graph database|Cơ sở dữ liệu Đồ thị]] ([[Graph database]]) hàng đầu, được thiết kế để lưu trữ, quản lý và truy vấn dữ liệu dưới dạng đồ thị. Dữ liệu trong Neo4j được biểu diễn dưới dạng các Thực thể (Nodes) và Mối quan hệ (Edges) giữa chúng, cho phép mô hình hóa các mối liên kết phức tạp một cách tự nhiên và hiệu quả.
 
 **Đặc điểm nổi bật:**
 *   **Ngôn ngữ truy vấn Cypher**: Một ngôn ngữ khai báo trực quan, được tối ưu hóa cho việc duyệt và phân tích đồ thị.

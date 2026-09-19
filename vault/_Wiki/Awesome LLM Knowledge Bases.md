@@ -64,7 +64,7 @@ Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghé
 - [[Wiki Log]]
 - [[Wiki Index]]
 - [[Open Knowledge Format (OKF)]]
-- [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
+- [[LLM Wiki App (lucasastorian)]]
 - [[Synthetic Data & Fine-tuning (Knowledge Bases)]]
 - [[LLM Agents & Frameworks]]
 - [[Wiki Compiler]]
@@ -74,7 +74,4 @@ Danh sách này là kim chỉ nam hữu ích để lựa chọn các mảnh ghé
 - [[Structured Knowledge Compilation]]
 - [[Knowledge Graph]]
 
-
-- **Type**: Repository / Resource List
-- **Summary**: Danh sách tổng hợp các công cụ và tài nguyên để xây dựng kho tri thức cá nhân ([[Personal Knowledge Management|PKM]]) được hỗ trợ bởi LLM.
-- **Aliases**: awesome-llm-knowledge-bases, SingggggYee repo.
+Danh sách tổng hợp các công cụ và tài nguyên để xây dựng kho tri thức cá nhân ([[Personal Knowledge Management|PKM]]) được hỗ trợ bởi LLM.

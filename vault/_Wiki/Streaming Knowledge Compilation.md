@@ -16,6 +16,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Khung phương pháp biên dịch tri thức từ luồng tài liệu liên tục vào KV Cache để tối ưu suy luận mà không bị độ trễ như RAG truyền thống."
 ---
 
 # Streaming Knowledge Compilation

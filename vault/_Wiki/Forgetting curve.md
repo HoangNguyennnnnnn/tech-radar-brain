@@ -11,12 +11,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Lý thuyết nhận thức về sự suy giảm khả năng lưu giữ trí nhớ theo thời gian khi không có sự ôn tập."
 ---
 
 # Forgetting curve
 
-- Type: Lý thuyết Nhận thức & Trí nhớ
-- Summary: Đường cong quên (forgetting curve) giả thuyết sự suy giảm khả năng lưu giữ trí nhớ theo thời gian khi không có sự ôn tập.
+Đường cong quên (forgetting curve) giả thuyết sự suy giảm khả năng lưu giữ trí nhớ theo thời gian khi không có sự ôn tập.
 
 ## Cơ chế Quên và Lưu giữ Trí nhớ
 

@@ -7,12 +7,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Danh mục các công trình nghiên cứu hàn lâm về mô hình ngôn ngữ lớn, Thị giác Máy tính và phương pháp tạo sinh tại các hội nghị ICLR, NeurIPS, CVPR, ICCV."
 ---
 
 # Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính
 
-- Type: Tài liệu tham khảo / Danh mục nghiên cứu (References / Literature Review)
-- Summary: Danh sách các công trình nghiên cứu hàn lâm và bài báo khoa học liên quan đến mô hình ngôn ngữ lớn, [[Thị giác Máy tính]] và các phương pháp tạo sinh tiên tiến xuất bản tại các hội nghị lớn như ICLR, NeurIPS, CVPR, ICCV.
+Danh sách các công trình nghiên cứu hàn lâm và bài báo khoa học liên quan đến mô hình ngôn ngữ lớn, [[Thị giác Máy tính]] và các phương pháp tạo sinh tiên tiến xuất bản tại các hội nghị lớn như ICLR, NeurIPS, CVPR, ICCV.
 
 ## Liên quan
 - [[NeuCLIR Dataset]]

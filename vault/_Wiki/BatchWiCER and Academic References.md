@@ -7,12 +7,10 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tập hợp các tài liệu tham khảo và công trình học thuật liên quan đến khung làm việc BatchWiCER."
 ---
 
 # BatchWiCER and Academic References
-
-type: algorithmic variant / reference list
-aliases: BatchWiCER, Academic Literature, Related References
 
 ## Liên quan
 - [[Wikipedia Domain Instantiation and Evaluation]]

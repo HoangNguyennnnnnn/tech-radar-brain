@@ -3,6 +3,8 @@ type: idea
 date: {{date}}
 tags: [idea]
 status: seed
+created: {{date}}
+confidence: medium
 ---
 
 # 💡 {{title}}

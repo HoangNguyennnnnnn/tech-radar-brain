@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Hướng nghiên cứu sử dụng tổng hợp đa tác nhân để xử lý ngữ cảnh nhiễu trong Retrieval Augmented Generation."
 ---
 
 # MASS-RAG

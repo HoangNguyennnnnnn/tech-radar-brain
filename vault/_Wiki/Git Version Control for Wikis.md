@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Việc lưu trữ wiki dưới dạng kho lưu trữ git giúp cung cấp lịch sử phiên bản và khả năng cộng tác miễn phí."
+aliases: ["Git repo for markdown wiki", "Git versioning"]
 ---
 
 # Git Version Control for Wikis
 
-- Type: Version Control / Collaboration Tool
-- Aliases: `Git repo for markdown wiki`, `Git versioning`
-- Summary: Lưu trữ wiki dưới dạng kho lưu trữ git chứa các tệp markdown giúp cung cấp lịch sử phiên bản và khả năng cộng tác hoàn toàn miễn phí.
+Lưu trữ wiki dưới dạng kho lưu trữ git chứa các tệp markdown giúp cung cấp lịch sử phiên bản và khả năng cộng tác hoàn toàn miễn phí.
 
 ## Liên quan
 - [[MediaCrawler (NanmiCoder)]]

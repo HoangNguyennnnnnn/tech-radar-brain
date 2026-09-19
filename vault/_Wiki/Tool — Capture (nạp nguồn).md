@@ -12,11 +12,6 @@ updated: '2026-07-24'
 
 # Tool — Capture (nạp nguồn)
 
-- **Type**: Tool Category
-- **Summary**: Các công cụ trích xuất dữ liệu từ tài liệu phức tạp và chuyển đổi sang định dạng Markdown để nạp vào wiki.
-- **Aliases**: Document Ingestion, OCR & Extraction.
+Các công cụ trích xuất dữ liệu từ tài liệu phức tạp và chuyển đổi sang định dạng Markdown để nạp vào wiki.
 
-
-- Type: Ingestion Tool / Browser Extension
-- Aliases: `Obsidian Web Clipper`, `Source collection tool`
-- Summary: Tiện ích mở rộng trình duyệt [[Obsidian Web Clipper]] chuyển đổi bài viết web thành markdown để thu thập nguồn.
+Tiện ích mở rộng trình duyệt [[Obsidian Web Clipper]] chuyển đổi bài viết web thành markdown để thu thập nguồn.

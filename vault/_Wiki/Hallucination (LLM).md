@@ -3,10 +3,12 @@ source_count: 1
 sources:
 - '[[2026-07-23_230911495_ChainOfVerification|2026-07-23 230911495 ChainOfVerification]]'
 status: draft
+summary: Hiện tượng mô hình ngôn ngữ lớn tạo ra thông tin nghe có vẻ hợp lý nhưng
+  sai lệch thực tế hoặc không có căn cứ.
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
 ---
 
 # Hallucination (LLM)
@@ -34,9 +36,20 @@ Các phương pháp giảm thiểu hallucination có thể được chia thành 
 [[Chain-of-Verification (CoVe)]] là một ví dụ điển hình của phương pháp [[Generation-time correction (LLM)|sửa lỗi trong quá trình tạo sinh]] nhằm giải quyết vấn đề hallucination bằng cách khuyến khích mô hình tự kiểm tra và điều chỉnh.
 
 ## Liên quan
+- [[Frontier LLMs]]
+- [[LM vs LM]]
+- [[Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM]]
 - [[Tài liệu tham khảo và Nghiên cứu Liên quan đến LLM Hallucination]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[LLM-as-judge confound]]
 - [[Lost in the Middle Problem]]
 - [[LLM Serving]]
 - [[Attention Dilution]]
+
+## Cập nhật [2026-09-18]
+
+## Đo lường & Đánh giá Hallucination
+
+- [[RAGAS (Retrieval Augmented Generation Assessment)|RAGAS]]: framework reference-free đánh giá RAG, trong đó **Faithfulness metric** đo mức độ câu trả lời grounded trong context (phân rã thành statements → verify từng cái).
+- **SelfCheckGPT** (Manakul et al., 2023): phát hiện hallucination bằng cách so sánh nhiều câu trả lời sampled — factual answers ổn định hơn.
+- **FActScore** (Min et al., 2023): đánh giá atomic factual precision bằng cách liên kết claim với external [[Knowledge base]].

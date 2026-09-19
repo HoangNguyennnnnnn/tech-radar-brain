@@ -7,15 +7,16 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Các khung làm việc dùng để điều phối, xây dựng và quản lý các hệ thống đa tác nhân (Multi-agent systems)."
+aliases: ["Agentic Frameworks"]
 ---
 
 # LLM Agents & Frameworks
 
-- **Type**: Framework Category
-- **Summary**: Các khung làm việc để điều phối và xây dựng hệ thống đa tác nhân (Multi-agent systems).
-- **Aliases**: Agentic Frameworks, [[AI Agent]] Orchestration.
+Các khung làm việc để điều phối và xây dựng hệ thống đa tác nhân (Multi-agent systems).
 
 ## Liên quan
+- [[AI Agent]]
 - [[Prompt engineering]]
 - [[Large Language Model]]
 - [[Mem0]]

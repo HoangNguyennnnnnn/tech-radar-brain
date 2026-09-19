@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kỹ thuật tự động khám phá không gian kiến trúc mạng nơ-ron để tìm cấu hình tối ưu cho các tác vụ cụ thể, như trong mô hình LCLM."
 ---
 
 # Kiến trúc tìm kiếm (Architecture Search)

@@ -1,12 +1,16 @@
 ---
+type: concept
 source_count: 1
 sources:
 - '[[2026-07-23_230911495_ChainOfVerification|2026-07-23 230911495 ChainOfVerification]]'
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
+summary: Kỹ thuật phát hiện ảo giác bằng cách mô phỏng cuộc thẩm vấn chéo giữa một
+  LLM tạo sinh và một LLM kiểm tra để đối chiếu tính nhất quán.
+aliases:
+- LM vs LM (Cohen et al.)
 ---
 
 # LM vs LM
@@ -44,3 +48,7 @@ Cả hai phương pháp đều thể hiện tiềm năng lớn trong việc nân
 - [[Self-verification (LLM)]]
 - [[Augmentation (LLM)]]
 - [[Training-time correction (LLM)]]
+
+## Cập nhật [2026-09-18]
+
+Phương pháp kiểm tra tính nhất quán đầu ra giữa hai mô hình ngôn ngữ lớn để phát hiện ảo giác.

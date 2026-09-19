@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kỹ thuật Prompt engineering khuyến khích LLM suy luận từng bước để cải thiện độ chính xác trong các tác vụ phức tạp."
 ---
 
 # Chain-of-Thought

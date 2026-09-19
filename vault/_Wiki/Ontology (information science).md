@@ -12,11 +12,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Biểu diễn hình thức các danh mục, thuộc tính và mối quan hệ giữa các khái niệm, thực thể trong một lĩnh vực tri thức cụ thể."
 ---
 
 # Ontology (information science)
 
-Type: Khái niệm nền tảng | Summary: Biểu diễn hình thức các danh mục, thuộc tính và mối quan hệ giữa các khái niệm trong khoa học thông tin.
+Biểu diễn hình thức các danh mục, thuộc tính và mối quan hệ giữa các khái niệm trong khoa học thông tin.
 
 ## Khái niệm và Định nghĩa
 Trong khoa học thông tin, Ontology (information science) (còn gọi là *ontologia* trong một số ngữ cảnh triết học ứng dụng) bao gồm một tập hợp các biểu diễn, tên gọi chính thức (formal naming), và các định nghĩa về danh mục (categories), thuộc tính (properties), cũng như các mối quan hệ (relations) giữa các khái niệm, dữ liệu, hoặc thực thể [[Entity-Relation Extraction]]. 

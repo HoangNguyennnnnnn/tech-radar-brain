@@ -1,6 +1,5 @@
 ---
-aliases:
-- Transformer
+aliases: ["Transformer", "Kiến trúc Transformer", "Transformer Architecture", "Mạng Transformer"]
 source_count: 4
 sources:
 - '[[Transformer_deep_learning|Wikipedia: Transformer (deep learning)]]'
@@ -14,13 +13,13 @@ tags:
 - type/concept
 - domain/ai
 type: concept
-updated: '2026-07-26'
+updated: '2026-09-18'
 ---
 
 **Transformer** là họ kiến trúc mạng nơ-ron dựa trên cơ chế multi-head attention (self-attention), được giới thiệu lần đầu vào năm 2017 bởi Vaswani et al. trong bài báo đột phá *"[[Attention Is All You Need]]"*. Kiến trúc này giải quyết triệt để các hạn chế của mạng Recurrent Neural Networks (RNN/LSTM/GRU) như:
 1. **Sequential bottleneck:** Không thể song song hóa huấn luyện vì chuỗi độ dài $N$ đòi hỏi đúng $N$ bước tuần tự, bị ràng buộc bởi độ dài chuỗi thay vì kích thước phần cứng. Huấn luyện RNN phải lan truyền ngược (backpropagating) qua từng bước, nhân với cùng một trọng số dẫn đến triệt tiêu hoặc bùng nổ gradient (long-range decay).
 
-Trong [[Kiến trúc Transformer]], văn bản được chuyển đổi thành các **token**, sau đó mỗi token được ánh xạ thành một vector thông qua bảng tra cứu word embedding. Tại mỗi lớp, mỗi token được đặt vào ngữ cảnh với các token khác (unmasked) trong context window thông qua cơ chế self-attention song song bằng phép nhân ma trận trên mọi cặp token đồng thời — giúp khuếch đại token quan trọng và giảm token kém quan trọng, đồng thời không để thông tin bị suy giảm theo thời gian chuỗi. 
+Trong Transformer (deep learning), văn bản được chuyển đổi thành các **token**, sau đó mỗi token được ánh xạ thành một vector thông qua bảng tra cứu word embedding. Tại mỗi lớp, mỗi token được đặt vào ngữ cảnh với các token khác (unmasked) trong context window thông qua cơ chế self-attention song song bằng phép nhân ma trận trên mọi cặp token đồng thời — giúp khuếch đại token quan trọng và giảm token kém quan trọng, đồng thời không để thông tin bị suy giảm theo thời gian chuỗi. 
 
 Vì self-attention có tính chất bất biến với hoán vị (permutation-invariant), transformer chèn thêm **thông tin vị trí** (thông qua *positional encodings* với sóng sine và [[Cosine similarity|cosine]] dao động nghiêm ngặt từ $-1$ đến $1$ để không lấn át ý nghĩa thực sự của từ, hoặc *learned positional [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]*) ngay sau khi chuyển đổi vector từ và trước các lớp attention, giúp thứ tự token ảnh hưởng đến đầu ra.
 
@@ -72,7 +71,6 @@ Mô hình đi qua $N$ khối (blocks) giống hệt nhau và kết thúc bằng 
 ## Nguồn
 - Wikipedia: Transformer (deep learning)
 - Sidwyn Koh (Path to Staff, 06/2026)
-
 
 ## Bổ sung định lượng từ nguồn
 
@@ -135,13 +133,10 @@ The MoE router scores all 8 experts and wakes only the top 2, while the rest of 
  The idea dates back to Shazeer et al. in 2017 (yes, the same Noam Shazeer from [[Attention Is All You Need]] - and yes this guy just moved to OpenAI this week.), scaled up by Google’s Switch Transformer . Today, Mixtral 8x7B (8 experts, top-2: 47B total parameters, only 13B active per token) and DeepSeek-V3 (256 experts plus 1 shared, top-8: 671B total, 37B active) are leveraging this. 
  One catch worth knowing: routers can collapse, learning to send everything to a couple of favorite experts while the rest atrophy. The fix is a load-balancing loss during training that nudges tokens to spread out evenly.
 
-
-- **Type**: Concept
-- **Summary**: Transformer là họ kiến trúc mạng thần kinh nhân tạo trong học sâu dựa trên cơ chế multi-head attention và mã hóa thông tin vị trí.
-- **Aliases**: [[Kiến trúc Transformer|Transformer architecture]], Mạng Transformer, Transformer (deep learning)
+Transformer là họ kiến trúc mạng thần kinh nhân tạo trong học sâu dựa trên cơ chế multi-head attention và mã hóa thông tin vị trí.
 
 ## Tổng quan và Nguyên lý cốt lõi
-Mô hình Transformer (deep learning) thuộc họ kiến trúc mạng thần kinh nhân tạo (artificial neural network architectures) trong học sâu (deep learning). Các [[Kiến trúc Transformer]] được xây dựng dựa trên cơ chế multi-head attention, đóng vai trò nền tảng cho xử lý ngôn ngữ tự nhiên hiện đại và các [[Large Language Model]].
+Mô hình Transformer (deep learning) thuộc họ kiến trúc mạng thần kinh nhân tạo (artificial neural network architectures) trong học sâu (deep learning). Các Transformer (deep learning) được xây dựng dựa trên cơ chế multi-head attention, đóng vai trò nền tảng cho xử lý ngôn ngữ tự nhiên hiện đại và các [[Large Language Model]].
 
 ## Biểu diễn Token và Vector Embedding
 Trong mô hình Transformer (deep learning), văn bản đầu vào được chuyển đổi thành các biểu diễn dạng số gọi là token. 
@@ -171,7 +166,7 @@ Bản thân cơ chế self-attention khi đứng độc lập có tính chất h
 
 ## Ưu điểm và Tác động
 - **Song song hóa (Parallelization)**: Tăng tốc độ huấn luyện đáng kể so với các mạng tuần tự như RNN/LSTM.
-- **Nền tảng của Generative AI**: Đứng sau hầu hết các mô hình ngôn ngữ lớn (LLM) hiện đại như GPT, Gemini, Llama, cũng như ứng dụng trong thị giác máy tính (Vision Transformer - ViT).
+- **Nền tảng của [[Công nghệ Tạo sinh|Generative AI]]**: Đứng sau hầu hết các mô hình ngôn ngữ lớn (LLM) hiện đại như GPT, Gemini, Llama, cũng như ứng dụng trong [[Thị giác Máy tính]] (Vision Transformer - ViT).
 
 ## Liên quan
 - [[Attention Is All You Need]]
@@ -179,3 +174,13 @@ Bản thân cơ chế self-attention khi đứng độc lập có tính chất h
 - [[Large Language Model]]
 - [[Embedding Cache]]
 - [[Machine Learning]]
+
+## Cập nhật [2026-09-18]
+
+Kiến trúc Transformer là một kiến trúc mạng nơ-ron được giới thiệu vào năm 2017, đã cách mạng hóa lĩnh vực xử lý ngôn ngữ tự nhiên (NLP) và trở thành nền tảng cho hầu hết các mô hình AI tiên tiến hiện nay, bao gồm các [[Large Language Model|Mô hình ngôn ngữ lớn]] (LLM) và mô hình đa phương tiện.
+
+- **Cơ chế Self-Attention:** Điểm đột phá của Transformer là cơ chế "self-attention" (tự chú ý), cho phép mô hình đánh giá tầm quan trọng của các phần khác nhau trong dữ liệu đầu vào khi xử lý từng phần tử, giúp nắm bắt các mối quan hệ ngữ cảnh xa.
+- **Xử lý song song:** Không giống như các kiến trúc tuần tự trước đây (như RNN hay LSTM), Transformer có khả năng xử lý dữ liệu song song, giúp tăng tốc độ huấn luyện đáng kể trên các bộ dữ liệu lớn.
+- **Khả năng mở rộng:** Kiến trúc này cho phép xây dựng các mô hình với hàng tỷ tham số, dẫn đến sự ra đời của các LLM mạnh mẽ như GPT-3, BERT, và các biến thể khác.
+- **Ứng dụng rộng rãi:** Ban đầu được thiết kế cho NLP, Transformer đã được mở rộng thành công sang các lĩnh vực khác như [[Thị giác Máy tính|thị giác máy tính]] (Vision Transformers) và xử lý đa phương tiện.
+- **Nghiên cứu và tối ưu hóa:** Các nghiên cứu liên tục tập trung vào tối ưu hóa kiến trúc Transformer, cải thiện hiệu quả tính toán, giảm chi phí và mở rộng khả năng ứng dụng của nó trong nhiều bài toán AI phức tạp.

@@ -12,12 +12,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tác vụ trích xuất thông tin nhằm định vị và phân loại các thực thể có tên trong văn bản phi cấu trúc thành các danh mục định trước."
 ---
 
 # Named entity recognition
 
-Type: Định nghĩa và Khái niệm Chuyên ngành
-Summary: Khám phá về Named entity recognition (Nhận diện thực thể có tên) như một tác vụ trích xuất thông tin nhằm định vị và phân loại thực thể trong văn bản phi cấu trúc.
+Khám phá về Named entity recognition (Nhận diện thực thể có tên) như một tác vụ trích xuất thông tin nhằm định vị và phân loại thực thể trong văn bản phi cấu trúc.
 
 ## Phương pháp và Định nghĩa
 Named entity recognition là một tiểu tác vụ quan trọng trong lĩnh vực [[Information retrieval]] và Information extraction, có mục tiêu định vị và phân loại các thực thể có tên được đề cập trong văn bản phi cấu trúc thành các danh mục định trước. Kỹ thuật này còn được biết đến qua các tên gọi và bí danh khác như *named entity identification*, *entity chunking*, và *entity extraction*.

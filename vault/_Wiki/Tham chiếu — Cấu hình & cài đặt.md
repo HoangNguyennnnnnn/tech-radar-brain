@@ -71,7 +71,7 @@ wiki hybrid search → (thiếu / "cụ thể hơn") → quét 00_Inbox RAW → 
 Mọi task đều qua `SB_LLM_FALLBACK` khi model chính lỗi.
 
 ## Chế độ chạy
-- **Antigravity / [[CLAUDE]] (agent)**: `SB_LLM_MODEL=antigravity` — xem [[Kiến trúc — Hai chế độ chạy]].
+- **[[Antigravity]] / Claude (agent)**: `SB_LLM_MODEL=antigravity` — xem [[Kiến trúc — Hai chế độ chạy]].
 - **CLI / web worker tự động**: đặt model litellm thật → `sb wiki ingest|ask` chạy full pipeline.
 
 ## 15 MCP tools (cho agent)

@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Các tiêu chuẩn kỹ thuật về phần cứng, hệ điều hành và phần mềm cần thiết để triển khai và vận hành hệ thống AutoGPT."
 ---
 
 # AutoGPT System Requirements
 
-Type: System Specification | Summary: Yêu cầu phần cứng, hệ điều hành và công cụ phần mềm tối thiểu để triển khai và vận hành hệ thống [[AutoGPT]].
-Aliases: [[AutoGPT]] Hardware Requirements, Cấu hình [[AutoGPT]]
+Yêu cầu phần cứng, hệ điều hành và công cụ phần mềm tối thiểu để triển khai và vận hành hệ thống [[AutoGPT]].
 
 Để vận hành [[AutoGPT]], hệ thống phần cứng và phần mềm cần đáp ứng các tiêu chuẩn kỹ thuật cụ thể nhằm đảm bảo hiệu suất hoạt động ổn định của [[AutoGPT Platform]] và [[AutoGPT Server]].
 

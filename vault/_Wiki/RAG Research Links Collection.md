@@ -6,13 +6,11 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
+summary: "Trang tổng hợp các liên kết nghiên cứu quan trọng về hệ sinh thái RAG và các biến thể hiện đại như RAG-RL, Stable-RAG, RAG-MCP."
 ---
 
 # RAG Research Links Collection
-
-- Type: Reference / Index
-- Aliases: [[MRAG link]], [[RAG-RL]] link, [[Stable-RAG]] link, [[RAG-MCP]] link, [[MASS-RAG link]]
 
 ## Tổng quan
 Trang này tổng hợp các liên kết bài báo nghiên cứu quan trọng thuộc hệ sinh thái [[Retrieval Augmented Generation]] và các biến thể hiện đại như [[RAG-RL]], [[Stable-RAG]], [[RAG-MCP]], và [[MASS-RAG]]:
@@ -22,9 +20,12 @@ Trang này tổng hợp các liên kết bài báo nghiên cứu quan trọng th
 - [[RAG-MCP]]: `https://alphaxiv.org/abs/2505.03275`
 - [[MASS-RAG]]: `https://alphaxiv.org/abs/2604.18509`
 
-Xem thêm: [[Bản đồ — Các biến thể RAG SOTA]], [[Tổng quan các biến thể RAG SOTA]].
+Xem thêm: [[Bản đồ — Các biến thể RAG SOTA]], [[Bản đồ — Các biến thể RAG SOTA]].
 
 ## Liên quan
+- [[Machine Learning]]
+- [[Matryoshka Representation Learning]]
+- [[WikiEval (Dataset)]]
 - [[Corrective RAG]]
 - [[Các thế hệ phát triển RAG (SOTA)]]
-- [[HyDE (RAG)]]
+- [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)]]

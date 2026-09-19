@@ -4,6 +4,8 @@ sources:
 - '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
 - '[[Vector_database|Vector database]]'
 status: draft
+summary: Các bộ mã hóa dày đặc (dense encoders) giúp liên kết truy vấn với các nút
+  trong Knowledge Graph để hỗ trợ truy xuất thông tin.
 tags:
 - type/concept
 type: concept
@@ -12,7 +14,7 @@ updated: '2026-07-24'
 
 # Retrieval Encoders
 
-Retrieval Encoders là các thành phần trong HippoRAG đóng vai trò tương tự như [[Parahippocampal Regions (HippoRAG)]] trong bộ não con người. Chúng là các bộ mã hóa dày đặc (dense encoders) có sẵn, được tinh chỉnh cho mục đích truy xuất.
+Retrieval Encoders là các thành phần trong [[Hippocampus (HippoRAG)|HippoRAG]] đóng vai trò tương tự như [[Parahippocampal Regions (HippoRAG)]] trong bộ não con người. Chúng là các bộ mã hóa dày đặc (dense encoders) có sẵn, được tinh chỉnh cho mục đích truy xuất.
 
 **Chức năng trong [[Thuật toán — Graph Boost (PPR)|HippoRAG]]:**
 1.  **Trong giai đoạn lập chỉ mục ngoại tuyến (Offline Indexing):**
@@ -27,7 +29,7 @@ Tóm lại, Retrieval Encoders là cầu nối quan trọng giữa các thành p
 ## Liên quan
 - [[Information retrieval]]
 - [[Query Rewriting (RAG)]]
-- [[HyDE (RAG)]]
+- [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)]]
 - [[Hybrid Retrieval (GraphRAG)]]
 - [[GraphRAG]]
 - [[Retrieval Augmented Generation]]

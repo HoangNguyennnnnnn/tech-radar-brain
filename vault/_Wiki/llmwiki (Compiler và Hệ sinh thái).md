@@ -8,12 +8,11 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Mô tả công cụ LLM Wiki Compiler, các phiên bản phát hành, hệ thống lệnh và tích hợp SDK trong hệ sinh thái LLM Wiki."
+aliases: ["llmwiki", "llm-wiki-compiler package"]
 ---
 
 # llmwiki (Compiler và Hệ sinh thái)
-
-Type: tool / framework
-Aliases: `llmwiki`, `llm-wiki-compiler package`, `LLM Wiki Compiler`
 
 Trang này mô tả chi tiết về công cụ [[LLM Wiki Compiler]], các phiên bản phát hành, các loại trang được trích xuất cũng như hệ thống lệnh và tích hợp hệ sinh thái xoay quanh [[LLM Wiki Pattern by Andrej Karpathy]].
 
@@ -26,7 +25,7 @@ Trình biên dịch llmwiki trích xuất các khái niệm và tự động sin
 Gói phần mềm có thể cài đặt toàn cục bằng lệnh `npm install -g llm-wiki-compiler`. Ngoài ra, thư viện hỗ trợ hàm SDK `createWiki({ root })` cho phép thực thi các thao tác wiki trực tiếp bằng TypeScript mà không cần gọi lệnh qua terminal.
 
 Các tham số và lệnh vận hành tiêu chuẩn:
-- **Nhập phiên làm việc:** Lệnh `llmwiki ingest-session <path>` dùng để nhập các phiên làm việc đã xuất từ [[CLAUDE]], Codex hoặc Cursor vào thư mục `sources/`.
+- **Nhập phiên làm việc:** Lệnh `llmwiki ingest-session <path>` dùng để nhập các phiên làm việc đã xuất từ Claude, Codex hoặc Cursor vào thư mục `sources/`.
 - **Sửa chữa tri thức cũ:** Lệnh `llmwiki refresh --stale` giúp khôi phục các tri thức đã thay đổi mà không cần biên dịch lại các nguồn mới không liên quan.
 - **Đánh giá chất lượng:** Lệnh `llmwiki eval --suite fast|full` đo lường chất lượng wiki và khả năng hỗ trợ trích dẫn tùy chọn.
 - **Khởi Chạy Máy chủ MCP:** Lệnh `llmwiki serve --root <dir>` khởi động Model Context Protocol server.

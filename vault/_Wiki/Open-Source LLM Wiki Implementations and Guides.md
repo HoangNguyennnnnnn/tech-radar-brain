@@ -8,12 +8,11 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Danh sách các kho lưu trữ mã nguồn mở, công cụ tích hợp và tài liệu hướng dẫn vận hành hệ thống LLM Wiki trong cộng đồng."
+aliases: ["LLM Wiki Repositories", "Open-Source Wiki Integrations", "Community LLM Wiki Projects"]
 ---
 
 # Open-Source LLM Wiki Implementations and Guides
-
-Type: Ecosystem / Tooling
-Aliases: LLM Wiki Repositories, Open-Source Wiki Integrations, Community LLM Wiki Projects
 
 Tóm tắt: Danh sách các kho lưu trữ mã nguồn mở, công cụ tích hợp và tài liệu hướng dẫn vận hành hệ thống LLM Wiki trong cộng đồng.
 
@@ -29,6 +28,6 @@ Tóm tắt: Danh sách các kho lưu trữ mã nguồn mở, công cụ tích h�
 - [[atomicstrata-llm-wiki-compiler]]
 - [[Triển khai Thực tế và Hệ sinh thái LLM Wiki]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
-- [[2026-06-20 GitHub - lucasastorianllmwiki Open Sourc]]
+- [[LLM Wiki App (lucasastorian)]]
 - [[LLM Wiki Compiler]]
 - [[Công cụ và Thực thi LLM Wiki]]

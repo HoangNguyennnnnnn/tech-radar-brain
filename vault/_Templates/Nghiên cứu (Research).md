@@ -4,6 +4,8 @@ date: {{date}}
 tags: [research]
 question:
 status: draft
+created: {{date}}
+confidence: medium
 ---
 
 # Nghiên cứu — {{title}}

@@ -16,13 +16,13 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
+summary: "Kỹ thuật cho phép LLM truy xuất và tích hợp thông tin từ nguồn dữ liệu bên ngoài để tạo câu trả lời chính xác và cập nhật."
 ---
 
 # Retrieval-Augmented Generation
 
-- **Type**: Kỹ thuật mở rộng tri thức cho LLM | **Summary**: Cơ chế truy xuất và tích hợp thông tin từ nguồn dữ liệu bên ngoài giúp mô hình sử dụng dữ liệu cập nhật hoặc đặc thù mà không cần huấn luyện lại.
-- **Aliases**: RAG, Retrieval-Augmented Generation, Retrieval-augmented generation, [[Retrieval & Search Performance Metrics]], [[Augmentation (LLM)]]
+Cơ chế truy xuất và tích hợp thông tin từ nguồn dữ liệu bên ngoài giúp mô hình sử dụng dữ liệu cập nhật hoặc đặc thù mà không cần huấn luyện lại.
 
 ## Tổng quan và Nguồn gốc
 
@@ -33,6 +33,9 @@ Retrieval-Augmented Generation (RAG) là một kỹ thuật tiên tiến đượ
 Nhờ có cơ chế RAG, các mô hình ngôn ngữ lớn có thể tận dụng dữ liệu theo từng lĩnh vực cụ thể (domain-specific) cũng như các thông tin mới được cập nhật liên tục — những yếu tố vốn không có sẵn trong tập dữ liệu huấn luyện ban đầu ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}. Phương pháp này đóng vai trò quan trọng trong hệ sinh thái của các hệ thống tri thức, kết hợp chặt chẽ với các phương pháp như [[Advanced RAG]], [[Modular RAG]], và các mô hình [[Bản đồ — Các biến thể RAG SOTA]] để tối ưu hóa hiệu suất truy hồi thông tin.
 
 ## Liên quan
+- [[Retrieval & Search Performance Metrics]]
+- [[Augmentation (LLM)]]
+- [[RAGAS (Retrieval Augmented Generation Assessment)]]
 - [[Query Expansion (RAG)]]
 - [[Multimodal RAG]]
-- [[Tổng quan các biến thể RAG SOTA]]
+- [[Bản đồ — Các biến thể RAG SOTA]]

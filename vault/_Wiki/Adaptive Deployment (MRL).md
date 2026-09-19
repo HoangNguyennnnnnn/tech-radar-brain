@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Khả năng triển khai linh hoạt các Matryoshka Representations, cho phép điều chỉnh kích thước embedding trong thời gian chạy để tối ưu tài nguyên tính toán."
 ---
 
 # Adaptive Deployment (MRL)

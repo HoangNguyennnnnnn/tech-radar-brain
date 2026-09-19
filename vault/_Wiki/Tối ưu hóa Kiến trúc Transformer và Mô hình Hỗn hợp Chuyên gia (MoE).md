@@ -10,6 +10,8 @@ sources:
 - '[[2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr]]'
 - '[[2026-06-21_httpsrawgithubusercontentcomnashsullm_wi]]'
 status: draft
+summary: Chi tiết về cấu trúc mạng chuyển tiếp (FFN), cơ chế chuyên gia hỗn hợp Mixture
+  of Experts (MoE) và các kỹ thuật định tuyến chuyên gia quy mô lớn.
 tags:
 - type/concept
 type: concept
@@ -18,8 +20,7 @@ updated: '2026-07-26'
 
 # Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)
 
-- **Type**: Kiến trúc Mô hình Nâng cao
-- **Summary**: Chi tiết về cấu trúc mạng chuyển tiếp (FFN), cơ chế chuyên gia hỗn hợp [[Mixture of Experts|MoE]], và các cơ chế định tuyến chuyên gia quy mô lớn.
+Chi tiết về cấu trúc mạng chuyển tiếp (FFN), cơ chế chuyên gia hỗn hợp [[Mixture of Experts|MoE]], và các cơ chế định tuyến chuyên gia quy mô lớn.
 
 Bên cạnh cơ chế [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer|Attention]], tầng mạng chuyển tiếp (feed-forward network) trong transformer đóng vai trò mở rộng vector của mỗi token lên gấp $4$ lần chiều rộng trước khi nén thu nhỏ trở lại. Đối với transformer 512 chiều nguyên bản, các tham số feed-forward chiếm xấp xỉ $2.1$ triệu tham số cho mỗi tầng, cao gấp khoảng đôi so với lượng tham số mà tầng attention sử dụng.
 
@@ -38,8 +39,6 @@ Ngoài ra, các thành phần như **induction heads** trong mô hình có khả
 - [[Tham số và Kỹ thuật Tối ưu hóa trong iMF]]
 - [[Kiến trúc và Lịch sử Tiến hóa Transformer]]
 
-
-
 This generative pre-training is the first step of an AI model, where it is trained on a massive general dataset to learn general-purpose representations and patterns (think grammar, language, reasoning). 
  Alec, together with Karthik Narasimhan, Tim Salimans and Ilya Sutskever, came up with GPT-1 in June 2018, a decoder-only transformer. 
  While Google was doubling down on BERT, OpenAI doubled down on Generative Pre-Training (GPT), pushing out GPT-2 in 2019 with the same architecture but roughly 10x the parameters and data. Now, the model could start doing tasks zero-shot from prompting, without any fine-tuning. GPT-3 in 2020 scaled another 100x. 
@@ -52,7 +51,7 @@ There are a couple of places where BPE falters. Here’s three of them:
  Token spelling: “How many r’s are there in strawberry?” This is hard for a model because it could have broken out “straw” and “berry” into two different tokens, say token 2516 and 426. There would be no way for the model to know the spelling of token 426.
 
 The model handles this by generating a unique positional vector for each index and merging it with the word vector . 
- Positional Vector: A 512-length vector is generated specifically for Position 1 . We used sine and cosine waves in 2017 since they would fluctuate strictly between -1 and 1 and would not overpower the actual meaning of words.
+ Positional Vector: A 512-length vector is generated specifically for Position 1 . We used sine and [[Cosine similarity|cosine]] waves in 2017 since they would fluctuate strictly between -1 and 1 and would not overpower the actual meaning of words.
 
 Step 1: “sat”’s Query dot-producted with every Key, then divided by √d k . 
  We then divide by √d k . This refers to the key dimension (e.g. if the Key is [0.1, -0.5, 0.9, 0.2], the dimension is 4, and the sqrt of that is 2). 
@@ -77,9 +76,7 @@ The FFN blows each token’s vector up 4x, bends it, and squashes it back. No to
 - **Nguyên nhân lỗi đếm ký tự (ví dụ: "strawberry"):** Lỗi này xuất phát từ quá trình tokenization, khi các từ bị chia nhỏ thành các token con (ví dụ: "straw" và "berry") khiến mô hình không thể truy xuất chính xác cách đánh vần của từng token, buộc phải dựa vào suy luận hoặc công cụ bên ngoài.
 - **Cơ chế Rotary Positional Encoding (RoPE):** Thay vì cộng trực tiếp các số vị trí vào vector (gây nhiễu ngữ nghĩa), RoPE injects thứ tự bằng cách xoay các vector trong không gian toán học dựa trên chỉ số vị trí, giúp bảo toàn độ dài (ý nghĩa) của vector.
 
-
-
-Streaming Knowledge Compilation: Proactive
+[[Streaming Knowledge Compilation]]: Proactive
 Materiality-Scored Pinning for Time-Evolving LLM
 Wikis
 Juan M. Huerta
@@ -99,13 +96,13 @@ entity k at time t and acts as a surrogate for query relevance, permitting proac
 pinning before queries arrive; we prove an O(√TlogK) regret bound where the
 prediction-error term ε=E[|ϕ t − ˆϕt|] is the only domain-specific quantity. We
 instantiate the framework in two domains:finance, where ϕt is abnormal stock
-volatility predicted by a frozen Llama 3.1 8B classification head (AUROC = 0.728
+volatility predicted by a frozen [[Llama 3.1 8B]] classification head (AUROC = 0.728
 on 76K articles, strict temporal split; 1.49× higher realized forward volatility for
 predicted-material articles); andWikipedia, where ϕt is the Abnormal Edit Ratio
 (AER), a cross-sectionally normalized edit velocity—demonstrating that the same
 algorithm generalizes to non-financial streaming corpora under a different signal.
 End-to-end QA evaluation on 173 matched pairs (finance) and 119 matched pairs
-(Wikipedia) reveals a pervasive LLM-as-judge confound on post-training facts, es-
+(Wikipedia) reveals a pervasive [[LLM-as-judge confound]] on post-training facts, es-
 tablishing that regret analysis—not absolute QA scores—is the reliable evaluation
 metric for compiled knowledge systems. Finance cumulative regret converges to
 −20.0 (−0.12/step); Wikipedia regret is +16.0 (+0.13/step), with positive sign
@@ -116,9 +113,9 @@ and O(√TlogK) guarantee apply to any domain where knowledge gaps can be
 predicted from streaming signals.
 1 Introduction
 The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
-alternative to retrieval-augmented generation (RAG) [Lewis et al., 2020]: rather than retrieving
+alternative to [[Retrieval-Augmented Generation]] (RAG) [Lewis et al., 2020]: rather than retrieving
 documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
-cache, enabling fast, grounded inference without retrieval latency. The WiCER algorithm [Huerta,
+cache, enabling fast, grounded inference without retrieval latency. The [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER algorithm]] [Huerta,
 2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
 counterexample-guided abstraction refinement (CEGAR) [Clarke et al., 2000]: compile a wiki,
 evaluate it against probe questions, diagnose missing facts,pinthem, and recompile.
@@ -128,7 +125,7 @@ arXiv:2606.09877v1  [cs.LG]  3 Jun 2026
 This framework implicitly assumes astaticunderlying corpus. In practice, this assumption fails
 across a wide range of high-value domains. Consider a financial analyst wiki compiled on a Friday
 evening for a portfolio of 50 stocks: by Monday morning, a DOJ antitrust investigation may have been
-announced, an earnings surprise reported, or a CEO departed. Consider a medical knowledge base for
+announced, an earnings surprise reported, or a CEO departed. Consider a medical [[Knowledge base]] for
 clinical decision support: a drug recall, trial result, or updated dosing guideline may arrive overnight.
 Consider a Wikipedia-backed QA system: the pages for major AI companies or geopolitical events
 may receive hundreds of edits in a single day around a breaking development. In each case, the

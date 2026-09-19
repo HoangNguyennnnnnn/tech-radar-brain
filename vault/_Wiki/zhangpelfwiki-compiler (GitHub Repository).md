@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kho lưu trữ mã nguồn zhangpelf/wiki-compiler hỗ trợ Wiki Compiler, chủ yếu sử dụng ngôn ngữ Python và Shell."
 ---
 
 # zhangpelfwiki-compiler (GitHub Repository)
 
-- Type: Mã nguồn / Kho lưu trữ GitHub (GitHub Repository)
-- Summary: Kho lưu trữ mã nguồn zhangpelf/wiki-compiler chuyên hỗ trợ [[Wiki Compiler]] với ngôn ngữ lập trình chủ đạo là Python và Shell.
+Kho lưu trữ mã nguồn zhangpelf/wiki-compiler chuyên hỗ trợ [[Wiki Compiler]] với ngôn ngữ lập trình chủ đạo là Python và Shell.
 
 ## Thông tin Kho lưu trữ và Ngôn ngữ Lập trình
 

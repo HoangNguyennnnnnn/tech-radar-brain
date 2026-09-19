@@ -7,12 +7,11 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Thuật toán và khung làm việc (framework) hỗ trợ bộ nhớ trực tuyến (streaming memory) cho các hệ thống LLM."
+aliases: ["Streaming WiCER", "WiCER Online"]
 ---
 
 # Online WiCER
-
-type: algorithm / streaming memory framework
-aliases: Online WiCER, Streaming WiCER, WiCER Online
 
 ## Liên quan
 - [[Comparative Benchmarks and Execution Performance of Online WiCER]]

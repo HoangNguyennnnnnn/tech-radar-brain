@@ -1,19 +1,21 @@
 ---
+type: concept
 source_count: 1
 sources:
 - '[[2026-07-23_251018633_QueryDecomp-Bandit|2026-07-23 251018633 QueryDecomp-Bandit]]'
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
+summary: Khung phương pháp tích hợp học tập băng-địt và phân rã truy vấn phụ để tối
+  ưu hóa độ chính xác khi truy hồi tài liệu phức tạp.
+aliases:
+- Query Decomposition for RAG- Balancing Exploration-Exploitation
 ---
 
 # Bandit Learning and Sub-Query Decomposition for Retrieval
 
-- **Type**: Kỹ thuật / Thuật toán (Algorithm / Technical Concept)
-- **Summary**: Khung phương pháp tích hợp học tập băng-địt (bandit learning) và phân rã truy vấn phụ cấp tầng (hierarchical sub-query decomposition) nhằm tối ưu hóa độ chính xác và độ đa dạng khi truy hồi tài liệu từ các tập dữ liệu đa ngôn ngữ và phức tạp.
-- **Aliases**: [[Query Decomposition (RAG)]], [[Multi-Armed Bandit (MAB)]], Bandit Learning and Sub-Query Decomposition for Retrieval
+Khung phương pháp tích hợp học tập băng-địt (bandit learning) và phân rã truy vấn phụ cấp tầng (hierarchical sub-query decomposition) nhằm tối ưu hóa độ chính xác và độ đa dạng khi truy hồi tài liệu từ các tập dữ liệu đa ngôn ngữ và phức tạp.
 
 ## Phương pháp và Công thức Toán học
 
@@ -50,5 +52,17 @@ Nghiên cứu này nhận được sự hỗ trợ một phần từ Hội đồ
 ## Liên quan
 - [[Information retrieval]]
 - [[GraphRAG]]
-- [[Tổng quan các biến thể RAG SOTA]]
 - [[Bản đồ — Các biến thể RAG SOTA]]
+- [[Bản đồ — Các biến thể RAG SOTA]]
+
+## Cập nhật [2026-09-18]
+
+Trang này mô tả việc áp dụng khung [[Multi-Armed Bandit (MAB)]] để tối ưu hóa [[Query Decomposition (RAG)]] và truy hồi tài liệu theo ngân sách hạn hẹp.
+
+## Liên quan
+- [[qmd]]
+- [[GraphRAG]]
+- Bandit Learning and Sub-Query Decomposition for Retrieval
+- [[Multimodal RAG]]
+- [[Re-ranking (RAG)]]
+- [[Query Rewriting (RAG)]]

@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Vấn đề phát sinh khi prompt trở nên quá dài và phức tạp do chứa quá nhiều công cụ, ngữ cảnh hoặc lịch sử hội thoại, gây giảm hiệu suất LLM."
 ---
 
 # Prompt Bloat

@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Quá trình thực thi LLM với ngữ cảnh dài, đối mặt với thách thức về KV Cache và vấn đề Lost in the Middle."
 ---
 
 # Long-Context Language Model Inference

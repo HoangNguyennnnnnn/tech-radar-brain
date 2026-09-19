@@ -30,7 +30,7 @@ updated: 2026-07-23
 | PARA (`10_Projects`…) | Note theo dự án/lĩnh vực (tuỳ chọn) | người |
 
 **Đặt tên:** note thô theo ngày `YYYY-MM-DD_<loại>_<tựa-ngắn>` (crawl tự theo quy tắc này); trang wiki
-đặt **tên ngôn ngữ tự nhiên** ("[[Kiến trúc Transformer]]"), KHÔNG trùng slug note thô.
+đặt **tên ngôn ngữ tự nhiên** ("[[Transformer (deep learning)]]"), KHÔNG trùng slug note thô.
 
 ## 2. Bốn mẫu — dùng khi nào
 

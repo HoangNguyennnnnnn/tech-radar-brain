@@ -5,6 +5,8 @@ tags: [study]
 topic:
 source:
 status: draft
+created: {{date}}
+confidence: medium
 ---
 
 # Học — {{title}}

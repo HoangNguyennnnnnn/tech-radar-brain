@@ -26,7 +26,7 @@ Thả bất cứ thứ gì đáng nhớ vào kho thô. Có thể tự thả file
 
 ## 2. Tổng hợp vào não (Ingest)
 Biến nguồn thô thành tri thức liên kết.
-- **Qua [[AI Agent]] (Antigravity/[[CLAUDE]]):** *"Tổng hợp `00_Inbox/<file>` vào não."* → agent phân rã
+- **Qua [[AI Agent]] ([[Antigravity]]/Claude):** *"Tổng hợp `00_Inbox/<file>` vào não."* → agent phân rã
   thành nhiều trang, đối chiếu trang đã có (ADD/UPDATE), gắn cờ mâu thuẫn, tự nối link.
 - **Qua CLI (cần Ollama/API):** `sb wiki ingest "00_Inbox/<file>"` (thêm `--verify` để chống mất fact).
 

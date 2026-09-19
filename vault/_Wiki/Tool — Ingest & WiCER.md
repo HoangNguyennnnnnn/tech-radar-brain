@@ -142,7 +142,7 @@ WiCER dựa trên một **paper có thật**, đã tải về `00_Inbox` và ing
   như bản nháp trước đoán. Xem [[CEGAR (Counterexample-Guided Abstraction Refinement)]].
 - **Phát hiện then chốt của paper:** lợi ích đến từ **chẩn đoán CÓ MỤC TIÊU** (+0.95 điểm), **không** phải ghim
   chung chung (+0.16) → xác nhận thiết kế `_diagnose_lost` (chỉ đích danh fact rơi) quan trọng hơn việc pin thô.
-- Họ ý tưởng liên quan (self-verify): Chain-of-Verification (Dhuliawala et al., 2309.11495), Self-Refine
+- Họ ý tưởng liên quan (self-verify): Chain-of-Verification (Dhuliawala et al., [[arXiv-2309.11495|2309.11495]]), Self-Refine
   (Madaan et al., 2303.17651) — [[Sentence-BERT]], [[Lost in the Middle Problem]] cũng do paper trích dẫn.
 
 > **Sửa lỗi minh bạch:** bản nháp trước của trang này gọi `2605.07068` là "future-dated, không truy được" và đoán

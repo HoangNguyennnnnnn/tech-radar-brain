@@ -1,4 +1,6 @@
 ---
+aliases:
+- iMF
 source_count: 4
 sources:
 - '[[2026-07-24_ImprovedMeanFlow|2026-07-24 ImprovedMeanFlow]]'
@@ -6,6 +8,8 @@ sources:
 - '[[2026-07-23_220513147_Matryoshka]]'
 - '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn]]'
 status: evergreen
+summary: Phương pháp iMF cải tiến MeanFlow (MF) để giải quyết mục tiêu huấn luyện
+  và CFG, đạt 1.72 FID với 1-NFE trên ImageNet 256×256 mà không cần chắt lọc.
 tags:
 - type/concept
 type: concept
@@ -28,7 +32,7 @@ $$\mathcal{L}_{\text{FM}} = \mathbb{E}_{t,x,e} \| v_\theta(z_t, t) - (e - x) \|^
 Mô hình [[MeanFlow]] (MF) định nghĩa trường vận tốc trung bình $u(z_t, r, t)$ giữa hai thời điểm $r$ và $t$:
 $$u(z_t, r, t) \triangleq \frac{1}{t-r} \int_r^t v(z_\tau) d\tau$$
 
-Để tránh việc tích phân phức tạp khi huấn luyện, MF sử dụng đẳng thức MeanFlow Identity:
+Để tránh việc tích phân phức tạp khi huấn luyện, MF sử dụng đẳng thức [[MeanFlow]] Identity:
 $$u(z_t) = v(z_t) - (t-r) \frac{d}{dt} u(z_t)$$
 trong đó đạo hàm theo thời gian $\frac{d}{dt} u(z_t)$ được tính bằng Tích chập Jacobian-Vector (JVP):
 $$\frac{d}{dt} u(z_t) = \partial_z u(z_t) v(z_t) + \partial_t u(z_t) \triangleq \mathrm{JVP}(u; v)$$

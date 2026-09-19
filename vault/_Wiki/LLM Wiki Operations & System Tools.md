@@ -8,16 +8,16 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp các tác vụ nền, tiện ích mở rộng Chrome và cơ chế xử lý đường dẫn, thời gian chờ khi trích xuất dữ liệu."
 ---
 
 # LLM Wiki Operations & System Tools
 
-- Type: Operational Tool / Extension Architecture
-- Summary: Các tác vụ nền, tiện ích mở rộng Chrome, cơ chế xử lý đường dẫn và thời gian chờ khi trích xuất dữ liệu.
+Các tác vụ nền, tiện ích mở rộng Chrome, cơ chế xử lý đường dẫn và thời gian chờ khi trích xuất dữ liệu.
 
 ## Liên quan
 - [[Obsidian Web Clipper]]
-- [[Obsidian Web Clipper và Công cụ Nạp nguồn LLM Wiki]]
+- [[Obsidian Web Clipper]]
 - [[Ba thao tác cốt lõi trong LLM Wiki]]
 - [[LLM Wiki Compiler]]
 - [[Công cụ và Thực thi LLM Wiki]]

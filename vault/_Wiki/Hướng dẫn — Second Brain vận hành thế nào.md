@@ -16,7 +16,7 @@ updated: '2026-07-21'
 > [[Large Language Model|LLM]]-Wiki của Karpathy), rồi giữ luôn cập nhật — thay vì RAG tra-cứu-lại mỗi lần hỏi.
 
 ## Triết lý: khác RAG ở đâu?
-- **RAG**: mỗi câu hỏi → lục lại tài liệu thô từ đầu → tốn token, dễ ảo giác.
+- **RAG**: mỗi câu hỏi → lục lại [[Raw sources|tài liệu thô]] từ đầu → tốn token, dễ ảo giác.
 - **[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (ta)**: LLM đọc nguồn **một lần**, viết thành trang concept gọn, liên kết chéo bằng
   wikilink, rồi tái dùng mãi. Kiến thức **tích luỹ** (compounding) chứ không tính lại.
 
@@ -49,7 +49,7 @@ Bộ não **không chỉ thêm trang**, mà **tiến hoá** như trí nhớ th�
 - **Lint** (`wiki lint`): orphan / broken link / mâu thuẫn / nguồn không truy được / coverage.
 
 ## Vào não bằng cách nào?
-- **[[AI Agent]]** (Antigravity, [[CLAUDE]]…) qua **MCP** — xem [[Tong-quan-ve-MCP-Second-Brain]].
+- **[[AI Agent]]** ([[Antigravity]], Claude…) qua **MCP** — xem [[Tong-quan-ve-MCP-Second-Brain]].
 - **Dòng lệnh** `sb ...` — xem [[Hướng dẫn — Lệnh & MCP tools]].
 
 → Bắt đầu dùng: [[Hướng dẫn — Sử dụng hằng ngày]].

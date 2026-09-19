@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phương pháp điều chỉnh mô hình tại thời điểm kiểm tra để giảm thiểu sự dịch chuyển phân phối và cải thiện độ bền dự đoán."
 ---
 
 # Test-Time Adaptation (TTA)

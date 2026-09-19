@@ -14,12 +14,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+summary: "Hệ thống quản lý cơ sở dữ liệu chuyên dụng để lưu trữ, lập chỉ mục và truy xuất các embedding trong không gian vector đa chiều."
 ---
 
 # Vector Database
 
-Type: Công nghệ lưu trữ dữ liệu
-Summary: Hệ thống quản lý cơ sở dữ liệu chuyên dụng để lưu trữ, lập chỉ mục và truy xuất các embedding trong không gian vector đa chiều.
+Hệ thống quản lý cơ sở dữ liệu chuyên dụng để lưu trữ, lập chỉ mục và truy xuất các embedding trong không gian vector đa chiều.
 
 ## Phương pháp và Thuật toán Truy xuất
 Vector Database (còn được gọi là cơ sở dữ liệu vector) là hệ thống chuyên dụng đóng vai trò lưu trữ và truy xuất các embedding dữ liệu trong không gian vector. Để thực hiện các phép [[Semantic Search|tìm kiếm ngữ nghĩa]] hiệu quả trên tập dữ liệu lớn, các hệ thống Vector database thường triển khai các thuật toán [[Approximate Nearest Neighbor]] nhằm tối ưu hóa tốc độ tìm kiếm thay vì duyệt toàn bộ không gian (exhaustive search). 

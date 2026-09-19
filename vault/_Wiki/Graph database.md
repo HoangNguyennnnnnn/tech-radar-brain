@@ -8,12 +8,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Hệ thống cơ sở dữ liệu sử dụng cấu trúc nút, cạnh và thuộc tính để lưu trữ và truy vấn mối quan hệ dữ liệu."
+aliases: ["Cơ sở dữ liệu đồ thị", "Graph DB"]
 ---
 
 # Graph database
 
-- Type: Graph database | Summary: Hệ thống cơ sở dữ liệu sử dụng cấu trúc đồ thị gồm các nút, cạnh và thuộc tính để biểu diễn và lưu trữ dữ liệu với ưu thế truy vấn mối quan hệ.
-- Aliases: Cơ sở dữ liệu đồ thị, Graph DB.
+Hệ thống cơ sở dữ liệu sử dụng cấu trúc đồ thị gồm các nút, cạnh và thuộc tính để biểu diễn và lưu trữ dữ liệu với ưu thế truy vấn mối quan hệ.
 
 ## Cấu trúc và Khái niệm Cốt lõi
 

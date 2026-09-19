@@ -12,6 +12,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kỹ thuật học tập dựa trên hiệu ứng khoảng cách, sử dụng hệ thống thẻ ghi nhớ để tối ưu hóa tốc độ và khả năng ghi nhớ thông tin."
 ---
 
 # Spaced repetition

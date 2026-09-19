@@ -6,15 +6,15 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
+summary: "Tập hợp các bộ dữ liệu đánh giá và benchmark phục vụ nghiên cứu trong lĩnh vực tài chính và Wikipedia."
+aliases: ["Financial News Corpus"]
 ---
 
 # Financial and Wikipedia Evaluation datasets
 
-type: dataset / evaluation benchmarks
-aliases: Financial News Corpus, Wikipedia Instantiation, Evaluation Datasets
-
 ## Liên quan
+- [[WikiEval (Dataset)]]
 - [[HotpotQA (Benchmark)]]
 - [[System Implementation and Additional Benchmarks]]
 - [[2WikiMultiHopQA (Benchmark)]]

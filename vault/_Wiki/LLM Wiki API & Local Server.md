@@ -8,6 +8,8 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tài liệu kỹ thuật về API, máy chủ HTTP cục bộ, MCP server và cấu hình mạng hỗ trợ các tác vụ tìm kiếm, đọc tệp và duyệt đồ thị trong hệ thống."
+aliases: ["API LLM Wiki", "Local Server API", "MCP Server LLM Wiki"]
 ---
 
 # LLM Wiki API & Local Server

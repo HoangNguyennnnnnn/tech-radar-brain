@@ -3,6 +3,8 @@ source_count: 1
 sources:
 - '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
 status: draft
+summary: Thành phần trong kiến trúc HippoRAG mô phỏng chức năng định tuyến và liên
+  kết thông tin giữa Neocortex và Hippocampus.
 tags:
 - type/concept
 type: concept
@@ -11,7 +13,7 @@ updated: '2026-07-24'
 
 # Parahippocampal Regions (HippoRAG)
 
-Trong kiến trúc HippoRAG, Parahippocampal Regions (HippoRAG) là một thành phần nhân tạo mô phỏng chức năng của Parahippocampal Regions (PHR) trong [[Hippocampal Memory Indexing Theory]] của bộ não con người.
+Trong kiến trúc [[Hippocampus (HippoRAG)|HippoRAG]], Parahippocampal Regions (HippoRAG) là một thành phần nhân tạo mô phỏng chức năng của Parahippocampal Regions (PHR) trong [[Hippocampal Memory Indexing Theory]] của bộ não con người.
 
 **Vai trò và Chức năng:**
 *   **Cầu nối:** Parahippocampal Regions (HippoRAG) được hiện thực hóa bằng các [[Retrieval Encoders]] có sẵn, được tinh chỉnh cho mục đích truy xuất. Chúng đóng vai trò là cầu nối giữa [[Neocortex (HippoRAG)]] (LLM) và [[Hippocampus (HippoRAG)]] ([[Knowledge Graph]]).

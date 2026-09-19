@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-23'
+summary: "Các mô hình thống kê dùng để mô hình hóa và dự báo biến động (volatility) của chuỗi thời gian tài chính."
 ---
 
 # GARCH models

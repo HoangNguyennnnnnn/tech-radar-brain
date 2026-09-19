@@ -3,7 +3,6 @@ aliases:
 - Reranker
 - Cross-Encoder
 - Cross Encoder
-- Chính xác cao
 - re-rank
 source_count: 2
 sources:
@@ -129,7 +128,7 @@ predicted from streaming signals.
 The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
 alternative to [[Retrieval-Augmented Generation]] (RAG) [Lewis et al., 2020]: rather than retrieving
 documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
-cache, enabling fast, grounded inference without retrieval latency. The WiCER algorithm [Huerta,
+cache, enabling fast, grounded inference without retrieval latency. The [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER algorithm]] [Huerta,
 2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
 counterexample-guided abstraction refinement (CEGAR) [Clarke et al., 2000]: compile a wiki,
 evaluate it against probe questions, diagnose missing facts,pinthem, and recompile.
@@ -173,7 +172,7 @@ conditions on the current pin set and enables a greedy pin selection rule with a
 submodular approximation guarantee (§4.3).
 4. Aregret decomposition theoremproving O(√TlogK) cumulative regret where the only
 domain-specific term is the prediction errorε=E[|ϕ t − ˆϕt|], establishing that the framework
-applies to any bounded materiality signal (§5).
+applies to any bounded [[Materiality Signal and Volatility Metrics|materiality signal]] (§5).
 5. A formalization ofpredictive CEGAR, extending the reactive CEGAR paradigm to proac-
 tive, prediction-driven refinement, applicable to any domain where knowledge gaps can be
 predicted from streaming signals (§4.7).
@@ -209,7 +208,7 @@ financial data. Recent work explores LLMs for stock prediction [Lopez-Lira and T
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
 - https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
 - https://alphaxiv.org/abs/2504.08748 (MRAG)
-- https://alphaxiv.org/abs/2504.12330 (HM-RAG)
+- https://alphaxiv.org/abs/2504.12330 ([[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]])
 - https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
 - https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])
 - https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])

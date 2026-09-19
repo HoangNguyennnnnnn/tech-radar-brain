@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+summary: "Kho lưu trữ mã nguồn mở tổng hợp các công cụ xây dựng hệ thống tri thức cá nhân và knowledge base tích hợp LLM."
+aliases: ["SingggggYee/awesome-llm-knowledge-bases"]
 ---
 
 # SingggggYee-awesome-llm-knowledge-bases
 
-- **Type**: GitHub Repository / Open-Source Resource List
-- **Summary**: Kho lưu trữ mã nguồn mở curating danh sách công cụ xây dựng [[Personal Knowledge Management|hệ thống tri thức cá nhân]] và [[Knowledge base|knowledge base]] tích hợp [[Large Language Model|LLM]].
-- **Aliases**: `awesome-llm-knowledge-bases`, `SingggggYee/awesome-llm-knowledge-bases`
+Kho lưu trữ mã nguồn mở curating danh sách công cụ xây dựng [[Personal Knowledge Management|hệ thống tri thức cá nhân]] và [[Knowledge base|knowledge base]] tích hợp [[Large Language Model|LLM]].
 
 ## Thông số và Thống kê GitHub
 

@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Khả năng tìm kiếm thông tin đồng thời trên nhiều định dạng dữ liệu như văn bản, hình ảnh, âm thanh dựa trên sự tương đồng ngữ nghĩa trong không gian embedding."
 ---
 
 # Multi-modal Search
@@ -21,7 +22,7 @@ Multi-modal Search thường sử dụng [[Vector Database]] để lưu trữ c�
 ## Liên quan
 - [[Embedding Cache]]
 - [[qmd]]
-- [[QMD (Local Search Engine)]]
+- [[qmd]]
 - [[Global Queries]]
 - [[Multi-hop Question Answering (QA)]]
 - [[Hybrid Retrieval (GraphRAG)]]

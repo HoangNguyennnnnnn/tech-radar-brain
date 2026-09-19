@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kỹ thuật tiền xử lý RRR (Rewrite-Retrieve-Rerank) sử dụng LLM để viết lại truy vấn nhằm làm rõ nghĩa và tối ưu hóa kết quả truy xuất."
 ---
 
 # Query Rewriting (RAG)
@@ -29,7 +30,7 @@ Query Rewriting (RAG) là một phần quan trọng trong việc tối ưu hóa 
 
 ## Liên quan
 - [[Retrieval-Augmented Generation]]
-- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[Personalized PageRank (PPR)]]
 - [[Modular RAG]]
 - [[Microsoft GraphRAG]]
@@ -37,7 +38,7 @@ Query Rewriting (RAG) là một phần quan trọng trong việc tối ưu hóa 
 - [[Retrieval Encoders]]
 - [[FLARE]]
 - [[Self-RAG]]
-- [[HyDE (RAG)]]
+- [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)]]
 - [[GraphRAG]]
 - [[Small-to-Big Retrieval]]
 - [[Corrective RAG]]

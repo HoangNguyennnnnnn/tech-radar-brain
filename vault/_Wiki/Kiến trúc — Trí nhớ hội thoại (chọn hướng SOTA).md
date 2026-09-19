@@ -4,25 +4,28 @@ aliases:
 - Conversation memory
 - Chat memory architecture
 source_count: 0
+sources: []
 status: draft
+summary: Ghi chép quyết định kiến trúc về việc chọn bộ nhớ ngoài cho hệ thống chạy
+  trên API model thay vì các kỹ thuật nén KV-cache hay kiến trúc Recurrent.
 tags:
 - type/concept
 - project/algorithms
 type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
 ---
 
 # Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)
 
 > Câu hỏi: giữ nhiều đoạn hội thoại + nhớ ngữ cảnh mà vẫn **rẻ token + nhanh** — chọn hướng SOTA nào?
 > Trang này ghi lại **quyết định kiến trúc** (2026-07-23) + vì sao. Bối cảnh: hệ thống chạy trên
-> **API model** (Gemini/[[CLAUDE]] qua litellm) — KHÔNG tự train, KHÔNG kiểm soát nội bộ model.
+> **API model** (Gemini/Claude qua litellm) — KHÔNG tự train, KHÔNG kiểm soát nội bộ model.
 
 ## Loại ngay 2 nhóm KHÔNG hợp hệ thống
 
 | Nhóm SOTA | Ví dụ | Vì sao KHÔNG dùng ở đây |
 |---|---|---|
-| **Nén KV-cache** | SeKV, FreqDepthKV, IndexMem, Meta-Soft, End-to-End Compression | Tác động vào **[[KV Cache]] nội bộ lúc inference** → cần kiểm soát engine/trọng số model. Ta gọi **API đóng** (Gemini/[[CLAUDE]]), không chạm được. (Chỉ hưởng gián tiếp qua **prompt caching** của nhà cung cấp.) |
+| **Nén KV-cache** | SeKV, FreqDepthKV, IndexMem, Meta-Soft, End-to-End Compression | Tác động vào **[[KV Cache]] nội bộ lúc inference** → cần kiểm soát engine/trọng số model. Ta gọi **API đóng** (Gemini/Claude), không chạm được. (Chỉ hưởng gián tiếp qua **prompt caching** của nhà cung cấp.) |
 | **Kiến trúc Recurrent/Associative** | Associative Recurrent Memory, SSM | Đổi **kiến trúc model + phải train**. Ta không train model. |
 
 > Nói thẳng: đây là kỹ thuật cho ai **tự host/tự train** model. Với app RAG trên API, chúng lạc tuyến.
@@ -36,7 +39,7 @@ Bộ nhớ ngoài, model đóng băng — đúng tầng của [[LLM Wiki Pattern
 | **AtomMem** | Phân rã thành *atomic facts* | `_Atomic/` + phân rã đa-trang khi ingest (Karpathy) |
 | **Infini Memory** | *Topic document* cập-nhật-được theo thời gian | Radar 2-lớp + tích hợp zero-loss + decay ([[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)|Vòng đời tri thức]]) |
 | **Mandol** | Hợp nhất *vector + graph* | [[Thuật toán — Hybrid Search]] ([[Cosine similarity|cosine]]) + [[Thuật toán — Graph Boost (PPR)|graph PPR]] |
-| **MemoRAG** | *Bộ nhớ toàn cục* sinh nháp DẪN retrieval | `index.md` (bản đồ toàn cục) + index-first retrieval |
+| **MemoRAG** | *Bộ nhớ toàn cục* sinh nháp DẪN retrieval | `index.md` (bản đồ toàn cục, dòng = `summary`) bù cho hybrid retrieval |
 | **RaMem** | *Contextual reinstatement* — khôi phục ký ức theo ngữ cảnh hiện tại | Retrieval hybrid mỗi lượt hỏi |
 
 → Kết luận: **không cần hệ bộ-nhớ-chat riêng biệt**; dùng chính vault làm trí nhớ dài hạn.
@@ -81,3 +84,6 @@ Gửi lên LLM mỗi lượt = **[tóm tắt tầng 2] + [verbatim tầng 1] + [
 - [[KV Cache]]
 - [[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)]] · [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)]]
 - [[Thuật toán — Hybrid Search]] · [[Thuật toán — Graph Boost (PPR)]]
+
+## Đã thay thế (lịch sử)
+- [2026-09-18] ~~`index.md` (bản đồ toàn cục) + index-first retrieval~~ → `index.md` (bản đồ toàn cục, dòng = `summary`) bù cho hybrid retrieval

@@ -5,17 +5,18 @@ sources:
   LLM Wiki The Comp]]'
 - '[[2026-06-20_llm-wiki_GitHub|2026-06-20 llm-wiki GitHub]]'
 status: draft
+summary: File danh mục trung tâm trong thư mục wiki giúp LLM định vị và điều hướng
+  kho tri thức nhanh chóng.
 tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: ["Index File"]
 ---
 
 # Index (wiki-index.md)
 
-Type: concept
-Aliases: [Master Content Catalog, Mục lục chính của Wiki]
-Summary: File danh mục trung tâm trong thư mục wiki giúp LLM định vị và điều hướng kho tri thức nhanh chóng.
+File danh mục trung tâm trong thư mục wiki giúp LLM định vị và điều hướng kho tri thức nhanh chóng.
 
 `wiki/index.md` là file **Index** đóng vai trò là thư mục tổng hợp nội dung của toàn bộ [[LLM Wiki Pattern by Andrej Karpathy]]. Mỗi khi một thao tác [[Ba thao tác cốt lõi trong LLM Wiki|Ingest]] diễn ra, LLM sẽ tự động cập nhật danh mục này. 
 
@@ -30,12 +31,9 @@ Khi thực hiện truy vấn ([[Ba thao tác cốt lõi trong LLM Wiki|Query]]),
 - [[Global wiki]]
 - [[Purpose.md — Linh hồn của Wiki]]
 - [[LlamaIndex]]
-- [[Schema CLAUDE]]
+- [[CLAUDE.md (tệp quy tắc agent)|CLAUDE.md]]
 - [[Kiến trúc ba lớp LLM Wiki]]
 - [[Log vận hành (wiki-log.md)]]
 - [[Wiki Index]]
 
-
-type: file
-summary: Tệp tin `index.md` trong LLM Wiki, hoạt động hiệu quả ở quy mô vừa phải mà không cần hạ tầng RAG dựa trên embedding.
-aliases: wiki-index.md, Index File
+Tệp tin `index.md` trong LLM Wiki, hoạt động hiệu quả ở quy mô vừa phải mà không cần hạ tầng RAG dựa trên embedding.

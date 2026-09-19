@@ -6,7 +6,8 @@ status: draft
 tags:
 - type/concept
 type: concept
-updated: '2026-07-24'
+updated: '2026-09-18'
+summary: "Kỹ thuật hậu xử lý giúp sắp xếp lại các tài liệu đã truy xuất để ưu tiên thông tin liên quan nhất trước khi đưa vào LLM."
 ---
 
 # Re-ranking (RAG)
@@ -29,9 +30,10 @@ Sau khi bước truy xuất ban đầu (ví dụ, dựa trên [[Cosine similarit
 Re-ranking (RAG) là một bước thiết yếu để tinh chỉnh kết quả từ các bộ truy xuất ban đầu, đặc biệt khi các bộ truy xuất đó có thể trả về nhiều tài liệu không hoàn toàn phù hợp.
 
 ## Liên quan
+- [[RAGAS (Retrieval Augmented Generation Assessment)]]
 - [[Retrieval-Augmented Generation]]
 - [[Named entity recognition]]
-- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[Self-RAG]]
 - [[Modular RAG]]
 - [[Naive RAG]]

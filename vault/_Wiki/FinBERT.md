@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-23'
+summary: "Mô hình ngôn ngữ dựa trên kiến trúc BERT được tinh chỉnh chuyên biệt cho lĩnh vực tài chính, tập trung vào phân tích cảm xúc văn bản."
 ---
 
 # FinBERT

@@ -19,7 +19,7 @@ updated: '2026-07-24'
 Thay vì sử dụng các hệ thống [[Retrieval Augmented Generation|RAG]] truyền thống (vốn lấy dữ liệu thô và tái tạo lại câu trả lời mỗi lần truy vấn), phương pháp "Wiki Compiler" coi [[Large Language Model|LLM]] như một **trình biên dịch (compiler)** tương tự như trong lập trình phần mềm.
 
 ## Cơ chế hoạt động (Compilation Workflow)
-1. **[[Raw sources]] (Mã nguồn thô):** Bạn đổ các tài liệu thô (PDF, Markdown, Source code, Web clips) vào một thư mục `raw/` hoặc `sources/`.
+1. **[[Raw sources]] (Mã nguồn thô):** Bạn đổ các [[Raw sources|tài liệu thô]] (PDF, Markdown, Source code, Web clips) vào một thư mục `raw/` hoặc `sources/`.
 2. **The Compilation (Biên dịch):** LLM chạy một tác vụ biên dịch hàng loạt. Nó đọc các file này, trích xuất thực thể, giải quyết mâu thuẫn, và "biên dịch" chúng thành các trang Wiki gọn gàng, được liên kết chéo với nhau.
 3. **The Wiki (Kết quả biên dịch):** Đầu ra là một thư mục `wiki/` chứa các file Markdown có cấu trúc. Đây là sản phẩm cuối cùng mà bạn (hoặc AI) có thể đọc nhanh hơn rất nhiều so với mã nguồn thô.
 

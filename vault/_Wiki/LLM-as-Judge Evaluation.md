@@ -8,6 +8,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phương pháp đánh giá văn bản tự động bằng cách sử dụng một LLM làm trọng tài thay thế cho đánh giá thủ công của con người."
 ---
 
 # LLM-as-Judge Evaluation
@@ -15,7 +16,7 @@ updated: '2026-07-24'
 LLM-as-Judge Evaluation là một phương pháp đánh giá văn bản được tạo ra bởi [[Large Language Model]] bằng cách sử dụng một LLM khác làm trọng tài (judge). Phương pháp này đã trở nên phổ biến như một giải pháp thay thế có thể mở rộng cho đánh giá của con người (human evaluation).
 
 **Cơ chế:**
-Một LLM (ví dụ: [[CLAUDE]] Sonnet được sử dụng trong nghiên cứu [[WiCER]]) được cung cấp các tiêu chí chấm điểm có cấu trúc (structured scoring rubrics) và được yêu cầu đánh giá chất lượng, độ chính xác, tính liên quan, v.v., của câu trả lời do một LLM khác tạo ra.
+Một LLM (ví dụ: Claude Sonnet được sử dụng trong nghiên cứu [[WiCER]]) được cung cấp các tiêu chí chấm điểm có cấu trúc (structured scoring rubrics) và được yêu cầu đánh giá chất lượng, độ chính xác, tính liên quan, v.v., của câu trả lời do một LLM khác tạo ra.
 
 **Ưu điểm:**
 *   **Khả năng mở rộng (Scalability):** Có thể đánh giá một lượng lớn câu trả lời nhanh chóng và tự động, vượt xa khả năng của đánh giá thủ công.
@@ -31,7 +32,7 @@ Trong nghiên cứu về [[WiCER]], phương pháp LLM-as-Judge Evaluation đư�
 - [[Chain-of-Verification (CoVe)]]
 - [[Named entity recognition]]
 - [[LLM-as-a-Judge Framework và Các Benchmark Đánh giá]]
-- [[LM vs LM (Cohen et al.)]]
+- [[LM vs LM]]
 - [[RULER (Benchmark)]]
 - [[Llama 3.1 8B]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]

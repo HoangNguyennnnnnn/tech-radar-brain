@@ -6,6 +6,8 @@ sources:
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming]]'
 - '[[Retrieval_augmented_generation]]'
 status: draft
+summary: Phương pháp tải toàn bộ tài liệu vào cửa sổ ngữ cảnh và duy trì trạng thái
+  KV Cache để thay thế cho việc truy xuất RAG truyền thống.
 tags:
 - type/concept
 type: concept
@@ -22,7 +24,7 @@ Full-context KV cache inference là một phương pháp triển khai thực t�
 *   **Hiệu suất cao trên tri thức tuyển chọn:** Trên các tập tri thức được tuyển chọn như [[Policygenius (Corpus)]], nó vượt trội hơn [[Retrieval Augmented Generation]] về chất lượng (4.38 so với 4.08/5) và tốc độ (nhanh hơn 7.3 lần TTFT - Time To First Token).
 
 **Nhược điểm và Thách thức:**
-*   **[[Attention Dilution]]**: Khi số lượng tài liệu thô tăng lên (ví dụ: 80 tài liệu [[RepLiQA]] mỗi chủ đề), chất lượng của Full-context KV cache inference có thể suy giảm xuống dưới mức của [[Retrieval Augmented Generation]].
+*   **[[Attention Dilution]]**: Khi số lượng [[Raw sources|tài liệu thô]] tăng lên (ví dụ: 80 tài liệu [[RepLiQA]] mỗi chủ đề), chất lượng của Full-context KV cache inference có thể suy giảm xuống dưới mức của [[Retrieval Augmented Generation]].
 *   **[[Information Loss (Compilation)]]**: Nếu tài liệu thô được biên dịch mù quáng thành wiki, thông tin quan trọng có thể bị mất một cách thảm khốc, dẫn đến hiệu suất kém nghiêm trọng. Đây là vấn đề chính mà [[Compilation Gap]] và [[WiCER]] tìm cách giải quyết.
 *   **[[Lost in the Middle Problem]]**: Phương pháp này kế thừa vấn đề "mất giữa" khi thông tin quan trọng nằm ở giữa một ngữ cảnh quá dài, khiến LLM khó truy xuất.
 
@@ -39,11 +41,11 @@ Full-context KV cache inference là một phương pháp triển khai thực t�
 
 ## Cập nhật từ truy vấn (Reactive CEGAR)
 
-> Câu hỏi: RAGとLLM-Wikiの違いは何ですか？
+> Câu hỏi: RAGと[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]の違いは何ですか？
 
 **Fact đã pin:**
 - RAG hoạt động theo luồng tuyến tính (Index → Retrieve → Generate), trong khi LLM-Wiki hoạt động theo chu trình (Ingest → Compile → Lint → View → Query → Enhance).
-- LLM-Wiki giúp giảm chi phí token ngữ cảnh khoảng 84-90% so với việc đọc hàng trăm tệp thô như RAG truyền thống.
+- LLM-Wiki giúp giảm chi phí token ngữ cảnh khoảng 84-90% so với việc đọc hàng trăm tệp thô như [[RAG truyền thống]].
 - LLM-as-judge thường bị nhiễu (confound) khi đánh giá các sự kiện post-training, khiến regret analysis trở thành thước đo tin cậy hơn so với điểm QA tuyệt đối.
 
 WiCER: Wiki-memory Compile, Evaluate, Refine
@@ -56,15 +58,15 @@ Greenwich, CT 06830, USA
 juan.huerta@zinnia.com
 Abstract
 TheLLM Wikipattern—to compile and provide domain knowledge into a persistent
-artifact and serve it to LLMs via KV cache inference—promises context access
+artifact and serve it to LLMs via [[KV Cache]] inference—promises context access
 at sub-second latency with zero retrieval failure. Realizing this requires solving
 thecompilation gap: LLM-compilation distilling raw documents into a wiki with-
 out catastrophically discarding critical facts. We characterize this gap across 17
-RepLiQA domains (6,800 questions): we observe that full-context KV cache infer-
+[[RepLiQA]] domains (6,800 questions): we observe that full-context KV cache infer-
 ence outperforms RAG on curated knowledge (4.38 vs. 4.08/5, 7.3× faster TTFT)
-but degrades below RAG at scale due to attention dilution, and blind compilation
+but degrades below RAG at scale due to [[Attention Dilution]], and blind compilation
 fails entirely (2.14–2.32 vs. 3.46, 53–60% catastrophic failure rate). To address the
-compilation gap, we proposeWiCER(Wiki-memory Compile, Evaluate, Refine),
+[[Compilation Gap]], we proposeWiCER(Wiki-memory Compile, Evaluate, Refine),
 an iterative algorithm inspired by counterexample-guided abstraction refinement
 (CEGAR) that closes this gap. WiCER evaluates compiled wikis against diagnostic
 probes, identifies dropped facts, and forces their preservation in subsequent compi-

@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Cấu hình cửa sổ ngữ cảnh, phân bổ ngân sách token và các tính năng truy xuất trong hệ thống LLM Wiki."
 ---
 
 # Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki
 
-Type: Architecture / Retrieval Pipeline
-Summary: Cấu hình cửa sổ ngữ cảnh, phân bổ ngân sách token, tính năng Deep Research và tích hợp tiện ích mở rộng trong LLM Wiki.
+Cấu hình cửa sổ ngữ cảnh, phân bổ ngân sách token, tính năng Deep Research và tích hợp tiện ích mở rộng trong LLM Wiki.
 
 ## Cửa sổ Ngữ cảnh và Phân bổ Ngân sách Token
 Hệ thống [[LLM Wiki]] cung cấp khả năng cấu hình linh hoạt cửa sổ ngữ cảnh (Context window) thông qua thanh trượt dao động từ $4,000$ đến $1,000,000$ tokens ($4\text{K}$ đến $1\text{M}$ tokens) 37, 49. Pipeline truy xuất và phân bổ ngân sách token (Budget Control) được chia theo tỷ lệ cố định để tối ưu hóa hiệu năng sinh dữ liệu:

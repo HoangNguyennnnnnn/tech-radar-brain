@@ -8,12 +8,12 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+summary: "Nền tảng low-code hỗ trợ xây dựng, quản lý và vận hành các AI agent tự trị thông qua hệ thống Forge và các khối hành động."
 ---
 
 # AutoGPT Platform
 
-Type: Framework & Tooling | Summary: Nền tảng xây dựng và quản lý các agent tự trị thông qua giao diện low-code, [[Forge]], và các tiêu chuẩn tương thích [[AI Agent]].
-Aliases: [[AutoGPT]] Core Platform, AutoGPT Platform
+Nền tảng xây dựng và quản lý các agent tự trị thông qua giao diện low-code, [[Forge]], và các tiêu chuẩn tương thích [[AI Agent]].
 
 AutoGPT Platform là hệ thống cốt lõi cung cấp môi trường phát triển và thực thi cho các [[AI Agent]], tích hợp chặt chẽ với [[Forge]] và [[AutoGPT System Requirements]].
 

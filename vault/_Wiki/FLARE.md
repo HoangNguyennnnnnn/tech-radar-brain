@@ -33,8 +33,7 @@ Thuộc **Looping Pattern** trong [[Modular RAG]]. Liên quan: [[Self-RAG]], [[C
 ## Nguồn gốc
 - Paper gốc: <https://alphaxiv.org/abs/2407.21059>
 
-
-FLARE (Forward-Looking Active Retrieval) là một biến thể tiên tiến của [[Retrieval Augmented Generation]] (RAG) tập trung vào việc thực hiện truy xuất thông tin một cách chủ động và có điều kiện trong quá trình tạo sinh của [[Large Language Model]] (LLM).
+FLARE (Forward-Looking Active Retrieval) là một biến thể tiên tiến của [[Retrieval Augmented Generation]] (RAG) tập trung vào việc thực hiện [[Information retrieval|truy xuất thông tin]] một cách chủ động và có điều kiện trong quá trình tạo sinh của [[Large Language Model]] (LLM).
 
 **Mục tiêu:**
 *   **Truy xuất chủ động:** Thay vì truy xuất tất cả thông tin trước khi tạo sinh, FLARE truy xuất thông tin khi LLM nhận thấy cần thiết trong quá trình tạo câu trả lời.
@@ -54,10 +53,6 @@ FLARE hoạt động theo một quy trình lặp đi lặp lại có điều ki�
 *   **Tạo sinh linh hoạt:** Cho phép LLM điều chỉnh hành vi tạo sinh của mình một cách động.
 
 FLARE là một ví dụ về [[Modular RAG]] với mẫu luồng [[Modular RAG Flow Patterns#Looping (Lặp lại)]], nơi quá trình tạo sinh và truy xuất được lặp lại có điều kiện.
-
-
-- Type: Retrieval Strategy
-- Aliases: FLARE, Forward-Looking Active Retrieval
 
 ## Tổng quan
 FLARE (Forward-Looking Active Retrieval) sử dụng các vòng lặp điều kiện để kích hoạt quá trình truy hồi dựa trên xác suất của token trong quá trình sinh văn bản.

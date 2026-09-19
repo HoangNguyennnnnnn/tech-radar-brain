@@ -8,13 +8,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Khái niệm lưu trữ và tái sử dụng các vector embedding đã tính toán nhằm tối ưu hóa hiệu năng, giảm độ trễ cho các hệ thống RAG và Vector Database."
+aliases: ["Bộ đệm embedding", "Vector Cache", "Embedding Caching"]
 ---
 
 # Embedding Cache
 
-- Type: Concept / Technical Infrastructure
-- Summary: Khái niệm về bộ nhớ đệm embedding (Embedding Cache) dùng để lưu trữ và tái sử dụng các vector embedding đã tính toán nhằm tối ưu hóa hiệu năng, giảm độ trễ và tiết kiệm tài nguyên tính toán trong các hệ thống [[Information retrieval]], [[Vector Database]] và [[Retrieval-Augmented Generation]].
-- Aliases: Bộ đệm embedding, Vector Cache, Embedding Caching.
+Khái niệm về bộ nhớ đệm embedding (Embedding Cache) dùng để lưu trữ và tái sử dụng các vector embedding đã tính toán nhằm tối ưu hóa hiệu năng, giảm độ trễ và tiết kiệm tài nguyên tính toán trong các hệ thống [[Information retrieval]], [[Vector Database]] và [[Retrieval-Augmented Generation]].
 
 Embedding Cache là một thành phần kỹ thuật quan trọng trong các hệ thống xử lý ngôn ngữ tự nhiên và [[Large Language Model]] hiện đại, đặc biệt là trong các ứng dụng [[Semantic Search]] và [[Retrieval-Augmented Generation]]. Thay vì tính toán lại các vector biểu diễn cho cùng một văn bản, câu truy vấn hoặc đoạn chunk dữ liệu nhiều lần, hệ thống sử dụng Embedding Cache để lưu trữ kết quả của các mô hình sinh embedding (như [[Sentence-BERT]] hoặc các [[Retrieval Encoders]]) vào bộ nhớ tốc độ cao (như [[Redis]] hoặc [[Memcached]]).
 

@@ -10,6 +10,7 @@ tags:
 - auto-concept
 type: concept
 updated: '2026-07-24'
+summary: "Nhánh AI tập trung tạo ra nội dung mới từ dữ liệu hiện có, sử dụng các kiến trúc như Transformer và Diffusion Models."
 ---
 
 # Công nghệ Tạo sinh

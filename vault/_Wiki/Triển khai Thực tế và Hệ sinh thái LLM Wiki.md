@@ -7,13 +7,13 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Tổng hợp các công cụ tìm kiếm, cấu trúc thư mục .brain và đóng góp cộng đồng trong hệ sinh thái LLM Wiki."
+aliases: ["Community LLM Wiki Tools"]
 ---
 
 # Triển khai Thực tế và Hệ sinh thái LLM Wiki
 
-Type: Triển khai / Community Implementations
-Summary: Tổng hợp các công cụ tìm kiếm, thư mục trạng thái tác nhân (.brain), và các đóng góp từ cộng đồng (samflipppy, [[qmd]], geetansharora).
-Aliases: [Ecosystem Implementation, Community LLM Wiki Tools, .brain Architecture]
+Tổng hợp các công cụ tìm kiếm, thư mục trạng thái tác nhân (.brain), và các đóng góp từ cộng đồng (samflipppy, [[qmd]], geetansharora).
 
 Hệ sinh thái xung quanh mô hình tri thức [[LLM Wiki Pattern by Andrej Karpathy]] bao gồm nhiều giải pháp tìm kiếm cục bộ và cấu trúc thư mục lưu trữ trạng thái cho agent. Công cụ [[qmd]] hoạt động như một công cụ tìm kiếm cục bộ dành cho các tệp markdown, sử dụng [[Thuật toán — Hybrid Search|tìm kiếm lai]] [[Thuật toán — BM25|BM25]]/vector kết hợp với khả năng sắp xếp lại bằng LLM ngay trên thiết bị ([[qmd]]), đồng thời cung cấp một máy chủ MCP (Model Context Protocol) và dòng lệnh CLI để LLM sử dụng công cụ tìm kiếm này một cách tự nhiên.
 

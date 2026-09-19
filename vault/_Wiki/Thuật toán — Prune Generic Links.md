@@ -9,6 +9,7 @@ tags:
 - project/algorithms
 type: concept
 updated: '2026-07-23'
+summary: "Công cụ dọn dữ liệu giúp gỡ bỏ các alias phổ thông và unlink các wikilink sai trong hệ thống radar."
 ---
 
 # Thuật toán — Prune Generic Links

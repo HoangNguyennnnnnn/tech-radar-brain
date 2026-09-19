@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Kỹ thuật tiền xử lý trong Advanced RAG nhằm mở rộng truy vấn bằng từ đồng nghĩa hoặc khái niệm liên quan để tăng khả năng tìm thấy tài liệu."
 ---
 
 # Query Expansion (RAG)
@@ -37,5 +38,5 @@ Bằng cách mở rộng truy vấn, hệ thống [[Retrieval Augmented Generati
 - [[Modular RAG]]
 - [[GraphRAG]]
 - [[Corrective RAG]]
-- [[Query Decomposition for RAG- Balancing Exploration-Exploitation]]
+- [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[Re-ranking (RAG)]]

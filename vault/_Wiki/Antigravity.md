@@ -1,8 +1,12 @@
 ---
+aliases:
+- Antigravity Integration
 source_count: 1
 sources:
 - '[[2026-07-26|2026-07-26]]'
 status: draft
+summary: Antigravity được tích hợp giao thức MCP nhằm kết nối trực tiếp cơ sở tri
+  thức cục bộ với các AI editor để tối ưu hóa hiệu suất lập trình.
 tags:
 - type/concept
 type: concept
@@ -11,9 +15,7 @@ updated: '2026-07-26'
 
 # Antigravity
 
-Type: Tool / Platform
-Summary: Antigravity được tích hợp giao thức MCP nhằm kết nối trực tiếp cơ sở tri thức cục bộ với các AI editor.
-Aliases: Antigravity AI, Antigravity Integration, Antigravity Platform
+Antigravity được tích hợp giao thức MCP nhằm kết nối trực tiếp [[Knowledge base|cơ sở tri thức]] cục bộ với các AI editor.
 
 ## Tổng quan và Tích hợp Giao thức MCP
 

@@ -1,7 +1,5 @@
 ---
-aliases:
-- Hermes Agent
-- Hermes tự cải thiện
+aliases: ["Hermes Agent", "Hermes tự cải thiện", "Nous Hermes Agent"]
 source_count: 2
 sources:
 - '[[2026-06-21_httpsrawgithubusercontentcomnousresearch|Hermes Agent README (GitHub)]]'
@@ -11,13 +9,12 @@ tags:
 - type/entity
 type: entity
 updated: '2026-07-24'
+summary: "Trợ lý AI mã nguồn mở do Nous Research phát triển, hỗ trợ hàng trăm mô hình và tích hợp hệ thống công cụ phong phú."
 ---
 
 # Hermes Agent
 
-- Type: Công cụ / Trợ lý AI ([[AI Agent]])
-- Aliases: [[AI Hermes (Nous Research)|Hermes]], Hermes Agent, Nous Hermes Agent
-- Summary: Trợ lý AI mã nguồn mở do [[AI Hermes (Nous Research)]] phát triển, hỗ trợ hàng trăm mô hình, tích hợp nền tảng nhắn tin và hệ thống công cụ phong phú.
+Trợ lý AI mã nguồn mở do [[AI Hermes (Nous Research)]] phát triển, hỗ trợ hàng trăm mô hình, tích hợp nền tảng nhắn tin và hệ thống công cụ phong phú.
 
 ## Tổng quan và Kiến trúc Hệ thống
 

@@ -7,6 +7,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+summary: "Phương pháp nén ngữ cảnh bằng cách chọn lọc hoặc tóm tắt trực tiếp các token từ đầu vào thay vì chuyển đổi sang nhúng liên tục."
 ---
 
 # Nén hard-token

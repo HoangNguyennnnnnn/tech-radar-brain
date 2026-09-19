@@ -10,6 +10,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: ["Recursive Abstractive Processing for Tree-Organized Retrieval"]
 ---
 
 # RAPTOR (RAG)

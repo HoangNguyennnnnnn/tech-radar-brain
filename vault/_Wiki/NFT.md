@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Token không thể thay thế trên Blockchain, đại diện cho quyền sở hữu đối với các tài sản kỹ thuật số độc nhất."
+aliases: ["Non-Fungible Token"]
 ---
 
 # NFT

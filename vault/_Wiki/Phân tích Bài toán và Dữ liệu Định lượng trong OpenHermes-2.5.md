@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Khảo sát các dạng bài toán định lượng, logic và thông số mô phỏng thực tế được nhúng trong cấu trúc mẫu của tập dữ liệu OpenHermes."
+aliases: []
 ---
 
 # Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5

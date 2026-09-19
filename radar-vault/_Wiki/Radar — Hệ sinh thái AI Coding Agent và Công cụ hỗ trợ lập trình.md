@@ -4,12 +4,12 @@ tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
 aliases: ["Claude Code", "Codex", "Cursor", "OpenClaude", "Munder Difflin", "CLI-Anything", "Codex CLI", "Skills Manager", "cursor-byok", "jcode"]
 updated: 2026-09-19
 status: draft
-source_count: 44
+source_count: 59
 ---
 
 # Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình
 
-> 📈 Xu hướng · 44 nguồn · 🗓 🔄 Cập nhật 2026-09-19
+> 📈 Xu hướng · 59 nguồn · 🗓 🔄 Cập nhật 2026-09-19
 
 ## Điểm chính
 
@@ -26,19 +26,27 @@ source_count: 44
 - **Ponytail** là kỹ năng giúp AI Agent viết mã tối giản hơn (giảm trung bình 54% lượng code, tiết kiệm 20% chi phí và nhanh hơn 27%).
 - Sự bùng nổ của các công cụ quản lý, bảo mật và tối ưu hóa cho AI Agent (Claude Code, Cursor, Codex).
 - Xu hướng "Agentic workflow": tập trung vào khả năng tự vận hành, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi tác vụ phức tạp.
-- Các giải pháp bảo mật ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|ADR]], [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent|Destructive Command Guard]]) nhằm ngăn chặn hành vi nguy hiểm từ AI.
-- Công cụ tối ưu hóa ngữ cảnh ([[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent|LeanCTX]]) giúp giảm 60-90% token tiêu thụ.
+- Các giải pháp bảo mật ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|ADR]], [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Destructive Command Guard]]) nhằm ngăn chặn hành vi nguy hiểm từ AI.
+- Công cụ tối ưu hóa ngữ cảnh ([[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|LeanCTX]]) giúp giảm 60-90% token tiêu thụ.
 - [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các "Agentic IDE" (như [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Proliferate]], Superset) cho phép chạy hàng trăm coding agent song song trong các môi trường [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|git worktree]] cô lập.
 - Sự bùng nổ của các thư viện kỹ năng (skills) và cấu hình (templates) cho AI (như `buildwithclaude`, `claude-code-templates`) giúp tối ưu hóa hành vi của agent.
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối dữ liệu và công cụ cho các agent.
 - Các giải pháp tối ưu hóa cửa sổ ngữ cảnh (như `context-mode`) giúp giảm thiểu tiêu thụ token và duy trì bộ nhớ phiên làm việc hiệu quả.
 - Các công cụ hỗ trợ [[AI Agent]] như Claude Code, [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]], Cursor và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI đang bùng nổ với nhiều giải pháp tối ưu hóa hiệu năng và quản lý kỹ năng.
+- Các nền tảng và công cụ mới đang thúc đẩy sự phát triển của AI Agent và tự động hóa trong lập trình.
+- [[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]] là một "Agent Operating System" mã nguồn mở.
+- Claude Code và các hệ sinh thái kỹ năng liên quan ([[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]], Agent Skills) đang cách mạng hóa lập trình với sự hỗ trợ của AI.
+- Atlas cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình.
+- ZeroClaw là một trợ lý AI cá nhân tự động.
+- PentAGI là hệ thống [[AI Agent]] tự động cho kiểm thử thâm nhập.
+- Hyperresearch biến Claude Code thành agent nghiên cứu sâu.
+- AI Engineer Coach phân tích việc sử dụng trợ lý AI để cải thiện hiệu suất.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết)|Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình — chi tiết]]
 
-## Nguồn (44)
+## Nguồn (59)
 - [[2026-08-19_radar_memvidmemvid|memvid/memvid]] · [link](https://github.com/memvid/memvid)
 - [[2026-08-18_radar_santifercareer-ops|santifer/career-ops]] · [link](https://github.com/santifer/career-ops)
 - [[2026-08-18_radar_akitaonrailsai-memory|akitaonrails/ai-memory]] · [link](https://github.com/akitaonrails/ai-memory)
@@ -83,6 +91,21 @@ source_count: 44
 - [[2026-08-23_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 - [[2026-08-22_radar_mksglucontext-mode|mksglu/context-mode]] · [link](https://github.com/mksglu/context-mode)
 - [[2026-08-22_radar_googleadk-samples|google/adk-samples]] · [link](https://github.com/google/adk-samples)
+- [[2026-09-17_radar_RightNow-AIopenfang|RightNow-AI/openfang]] · [link](https://github.com/RightNow-AI/openfang)
+- [[2026-09-17_radar_Jeffallanclaude-skills|Jeffallan/claude-skills]] · [link](https://github.com/Jeffallan/claude-skills)
+- [[2026-09-17_radar_pacifioatlas|pacifio/atlas]] · [link](https://github.com/pacifio/atlas)
+- [[2026-09-16_radar_rlaopeoh-my-hermes|rlaope/oh-my-hermes]] · [link](https://github.com/rlaope/oh-my-hermes)
+- [[2026-09-16_radar_danny-avilaLibreChat|danny-avila/LibreChat]] · [link](https://github.com/danny-avila/LibreChat)
+- [[2026-09-15_radar_zeroclaw-labszeroclaw|zeroclaw-labs/zeroclaw]] · [link](https://github.com/zeroclaw-labs/zeroclaw)
+- [[2026-09-15_radar_microsoftAI-Engineering-Coach|microsoft/AI-Engineering-Coach]] · [link](https://github.com/microsoft/AI-Engineering-Coach)
+- [[2026-09-15_radar_tech-leads-clubagent-skills|tech-leads-club/agent-skills]] · [link](https://github.com/tech-leads-club/agent-skills)
+- [[2026-09-15_radar_alibabaopen-code-review|alibaba/open-code-review]] · [link](https://github.com/alibaba/open-code-review)
+- [[2026-09-15_radar_ColeMurraybackground-agents|ColeMurray/background-agents]] · [link](https://github.com/ColeMurray/background-agents)
+- [[2026-09-14_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
+- [[2026-09-14_radar_vxcontrolpentagi|vxcontrol/pentagi]] · [link](https://github.com/vxcontrol/pentagi)
+- [[2026-09-14_radar_google-geminigemini-skills|google-gemini/gemini-skills]] · [link](https://github.com/google-gemini/gemini-skills)
+- [[2026-09-14_radar_BuilderIOagent-native|BuilderIO/agent-native]] · [link](https://github.com/BuilderIO/agent-native)
+- [[2026-09-14_radar_asgeirtjsystem_prompts_leaks|asgeirtj/system_prompts_leaks]] · [link](https://github.com/asgeirtj/system_prompts_leaks)
 
 ## Liên quan
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]]
@@ -109,7 +132,7 @@ source_count: 44
 - [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
-- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới]]
 - [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Công cụ và Môi trường làm việc cho Lập trình viên AI]]
@@ -117,3 +140,6 @@ source_count: 44
 - [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]
 - [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI]]
 - [[Radar — Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments &]]
+- [[Radar — AI và Tự động hóa Lập trình]]
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
+- [[Radar — Công cụ và Nền tảng Lập trình & Phát triển]]

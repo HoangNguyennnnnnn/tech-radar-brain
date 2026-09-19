@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-26'
 summary: "Nền tảng low-code hỗ trợ xây dựng, quản lý và vận hành các AI agent tự trị thông qua hệ thống Forge và các khối hành động."
+aliases: ["Nền tảng AutoGPT"]
 ---
 
 # AutoGPT Platform

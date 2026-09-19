@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp huấn luyện tại thời điểm kiểm tra nhằm \"nội hóa\" ngữ cảnh vào tham số mô hình để có thể loại bỏ văn bản gốc."
+aliases: ["TTT"]
 ---
 
 # Test-Time Training (TTT)

@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-26'
 summary: "Framework phổ biến hỗ trợ xây dựng các ứng dụng dựa trên LLM, đặc biệt là các giải pháp RAG."
+aliases: []
 ---
 
 # LlamaIndex

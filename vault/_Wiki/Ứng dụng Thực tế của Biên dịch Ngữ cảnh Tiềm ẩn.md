@@ -23,7 +23,7 @@ Các tác nhân cá nhân hóa phía máy chủ (Server-Side Personalized Agents
 Bộ đệm chạy này có thể được cập nhật định kỳ thông qua các tiến trình biên dịch ban đêm ([[Nightly Dreaming (LLM Wiki)]]). Nhờ phương pháp này, hệ thống cho phép duy trì bộ nhớ vô hạn mà vẫn giữ được độ trễ suy luận ở mức thời gian hằng số ($O(1)$) [[A-MEM (Agentic Memory)]].
 
 ## Giải pháp cho Cơ sở Tri thức Doanh nghiệp
-Các hệ thống [[Retrieval-Augmented Generation]] truyền thống thường gặp thất bại trong các [[Knowledge base|cơ sở tri thức]] doanh nghiệp do tình trạng phân mảnh thông tin và mất mát các mối quan hệ chéo giữa các tài liệu. 
+Các hệ thống [[Retrieval Augmented Generation]] truyền thống thường gặp thất bại trong các [[Knowledge base|cơ sở tri thức]] doanh nghiệp do tình trạng phân mảnh thông tin và mất mát các mối quan hệ chéo giữa các tài liệu. 
 
 Bằng cách sử dụng [[Latent Context Compilation]], toàn bộ một tài liệu lớn (ví dụ: thỏa thuận sáp nhập dài 100 trang hoặc báo cáo tài chính năm) có thể được biên dịch gọn gàng thành một trạng thái tiềm ẩn toàn diện. Điều này cho phép mô hình thực hiện suy luận toàn cầu ([[Global Queries]]) xuyên suốt các văn bản phức tạp mà không bị giới hạn bởi hiện tượng mất tập trung [[Attention Dilution]], [[Lost in the Middle Problem]].
 

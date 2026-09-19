@@ -37,8 +37,8 @@ updated: '2026-07-21'
 
 ## Liên quan
 - [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ]]
-- [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
-- [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
+- [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
+- [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]]
 - [[Radar — Lịch sử máy tính, hệ điều hành cổ điển và tranh chấp bản quyền]]
 - [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng]]

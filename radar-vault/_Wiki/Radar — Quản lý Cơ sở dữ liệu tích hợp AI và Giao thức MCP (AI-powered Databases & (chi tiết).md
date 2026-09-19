@@ -30,5 +30,5 @@ Sự ra đời của giao thức Model Context Protocol ([[Radar — Quản lý 
 - [[2026-07-25_radar_t8y2dbx|t8y2/dbx]] · [link](https://github.com/t8y2/dbx)
 
 ## Liên quan
-- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]

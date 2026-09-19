@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: ["Biến động giá cổ phiếu bất thường"]
 ---
 
 # Abnormal Stock Volatility

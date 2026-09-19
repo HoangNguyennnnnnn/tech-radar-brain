@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp bảo mật bổ sung yêu cầu hai loại bằng chứng để xác minh danh tính người dùng khi đăng nhập tài khoản."
+aliases: ["Xác thực hai yếu tố", "2FA"]
 ---
 
 # Xác thực 2 lớp

@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tổng hợp các tác vụ nền, tiện ích mở rộng Chrome và cơ chế xử lý đường dẫn, thời gian chờ khi trích xuất dữ liệu."
+aliases: []
 ---
 
 # LLM Wiki Operations & System Tools

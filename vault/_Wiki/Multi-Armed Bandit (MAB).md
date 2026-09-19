@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-23'
 summary: "Framework trong Reinforcement Learning giải quyết Exploitation-Exploration Dilemma bằng cách tối ưu hóa lựa chọn giữa các arm có phần thưởng chưa biết."
+aliases: ["MAB"]
 ---
 
 # Multi-Armed Bandit (MAB)

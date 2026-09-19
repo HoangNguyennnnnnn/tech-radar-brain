@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: ["Hippocampal indexing theory", "Thuyết lập chỉ mục trí nhớ hồi hải mã"]
 ---
 
 # Hippocampal Memory Indexing Theory

@@ -36,7 +36,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 *   **Bảo mật & Kiểm thử**:
     *   **PentAGI (48)**: Hệ thống AI Agent tự động cho các tác vụ kiểm thử thâm nhập (penetration testing).
 *   **Phân tích & Tối ưu hóa AI**:
-    *   **[[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI|AI Engineer Coach]] (34)**: Đọc nhật ký phiên AI cục bộ và biến chúng thành thông tin chi tiết có thể hành động, giúp phân tích việc sử dụng trợ lý AI.
+    *   **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]] (34)**: Đọc nhật ký phiên AI cục bộ và biến chúng thành thông tin chi tiết có thể hành động, giúp phân tích việc sử dụng trợ lý AI.
 *   **Trợ lý AI & Kỹ năng**:
     *   **Gemini Skills (52)**: Cung cấp các kỹ năng cho API [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], SDK và tương tác mô hình/agent.
     *   **ZeroClaw (30)**: Trợ lý AI cá nhân tự động, có thể triển khai ở bất kỳ đâu.

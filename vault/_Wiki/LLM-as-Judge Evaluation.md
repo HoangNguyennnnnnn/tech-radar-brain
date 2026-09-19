@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp đánh giá văn bản tự động bằng cách sử dụng một LLM làm trọng tài thay thế cho đánh giá thủ công của con người."
+aliases: []
 ---
 
 # LLM-as-Judge Evaluation

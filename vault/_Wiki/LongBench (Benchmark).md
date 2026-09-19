@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Benchmark đánh giá hiệu suất của Large Language Models trong các tác vụ lý luận và xử lý ngữ cảnh dài (Long-Context Language Model Inference)."
+aliases: ["LongBench"]
 ---
 
 # LongBench (Benchmark)

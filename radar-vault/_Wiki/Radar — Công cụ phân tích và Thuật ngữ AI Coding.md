@@ -34,6 +34,6 @@ updated: '2026-09-18'
 - [[2026-09-15_radar_microsoftAI-Engineering-Coach|microsoft/AI-Engineering-Coach]] · [link](https://github.com/microsoft/AI-Engineering-Coach)
 
 ## Liên quan
-- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn]]
 - [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn (chi tiết)]]

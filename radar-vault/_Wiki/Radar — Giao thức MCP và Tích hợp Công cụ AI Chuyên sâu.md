@@ -25,7 +25,7 @@ updated: '2026-09-12'
 
 - Giao thức Model Context Protocol (MCP) đang trở thành tiêu chuẩn để kết nối LLM với các công cụ chuyên sâu bên ngoài.
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|Konnect]] và Blender-MCP cho phép AI trực tiếp thiết kế mạch PCB trên KiCAD 10 và dựng hình 3D trong Blender.
-- [[Radar — Giao thức MCP & Công cụ bảo mật-chuyên dụng cho AI Agent|CVE MCP Server]] biến Claude thành chuyên gia phân tích bảo mật bằng cách kết nối 27 công cụ tình báo an ninh mạng qua 21 API.
+- [[Radar — Giao thức MCP & Bảo mật cho AI Agent|CVE MCP Server]] biến Claude thành chuyên gia phân tích bảo mật bằng cách kết nối 27 công cụ tình báo an ninh mạng qua 21 API.
 - Pascal Editor tích hợp dịch vụ MCP được xác thực để hỗ trợ thiết kế kiến trúc 3D trực tiếp thông qua AI Agent.
 
 ## Chi tiết
@@ -40,7 +40,7 @@ updated: '2026-09-12'
 
 ## Liên quan
 - [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]]
-- [[Radar — Giao thức MCP & Công cụ bảo mật-chuyên dụng cho AI Agent]]
-- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]
-- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent (chi tiết)]]
+- [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol) (chi tiết)]]

@@ -43,4 +43,4 @@ updated: '2026-08-22'
 ## Liên quan
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents (chi tiết)]]
-- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]

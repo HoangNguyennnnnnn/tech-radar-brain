@@ -65,7 +65,7 @@ updated: '2026-09-17'
 
 ## Liên quan
 - [[Radar — Công cụ và Nền tảng Phân tích Mã nguồn]]
-- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents]]
 - [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa]]
 - [[Radar — Công cụ và Nền tảng Phát triển Phần mềm]]

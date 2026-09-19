@@ -75,7 +75,7 @@ df_cap = max(6, số_trang // 10)     ← alias xuất hiện ở > df_cap trang
 - **Tiêu đề LUÔN được giữ:** một trang tên "[[GraphRAG]]" thì mọi lần nhắc "[[GraphRAG]]" vẫn nối về nó → **vault cá nhân
   (nối bằng chính tên concept) 0 hồi quy**. Chỉ **alias-từ-khoá chung** bị loại.
 - **Ví dụ:** vault 100 trang → df_cap = max(6, 10) = 10. Alias "[[AI Agent]]" xuất hiện ở 40 trang (40 > 10) → **loại
-  khỏi automaton** → không còn nối bừa. Alias "[[Retrieval-Augmented Generation]]" ở 3 trang (≤10) → **giữ**.
+  khỏi automaton** → không còn nối bừa. Alias "[[Retrieval Augmented Generation]]" ở 3 trang (≤10) → **giữ**.
 
 Bổ trợ: `radar.backfill_aliases` có df-cap 2 mức (brand 25% / plain 8%) khi SUY alias từ tiêu đề; `prune_generic_links`
 ([[Thuật toán — Prune Generic Links]]) dọn dữ liệu ĐÃ lỡ nối sai.

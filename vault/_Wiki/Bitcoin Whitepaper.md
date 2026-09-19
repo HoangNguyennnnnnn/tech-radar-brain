@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tài liệu năm 2008 giới thiệu về Bitcoin, công nghệ Blockchain và nền tảng cho sự phát triển của Cryptocurrency."
+aliases: []
 ---
 
 # Bitcoin Whitepaper

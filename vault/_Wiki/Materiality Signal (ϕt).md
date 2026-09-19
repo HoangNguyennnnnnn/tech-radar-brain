@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-23'
 summary: "Tín hiệu chấm điểm tầm quan trọng của tài liệu, hỗ trợ Online WiCER ghim thông tin vào KV Cache của LLM một cách chủ động."
+aliases: []
 ---
 
 # Materiality Signal (ϕt)

@@ -29,7 +29,7 @@ Framework này được khuyến nghị sử dụng trong các ứng dụng [[Gr
 - [[Query Rewriting (RAG)]]
 - [[Multimodal RAG]]
 - [[GraphRAG-Bench]]
-- [[Retrieval-Augmented Generation]]
+- [[Retrieval Augmented Generation]]
 - [[GFM-RAG]]
 - [[Knowledge base]]
 - [[Corrective RAG]]
@@ -61,4 +61,4 @@ Pha Querying là một trong các pha chính trong GraphRAG của Microsoft, cun
 - **Local Search:** Local Search trong pha Querying của GraphRAG (Microsoft) tập trung vào thực thể và các mối quan hệ lân cận trực tiếp. Do đó, Local Search thích hợp cho các câu hỏi chi tiết về một thực thể.
 - **Global Search:** Global Search trong pha Querying của GraphRAG (Microsoft) dựa trên các bản tóm tắt cộng đồng để tổng hợp câu trả lời. Nhờ đó, Global Search được dùng để trả lời các [[Global Queries|truy vấn tổng quát]] toàn hệ thống.
 
-Microsoft GraphRAG là một Framework được đề xuất nhằm hỗ trợ việc triển khai [[GraphRAG]]. Framework này cung cấp các công cụ và cấu trúc để tích hợp [[Đồ thị tri thức]] với quy trình [[Retrieval-Augmented Generation]] truyền thống, giúp nâng cao khả năng truy xuất và tổng hợp thông tin cho các tác vụ phức tạp.
+Microsoft GraphRAG là một Framework được đề xuất nhằm hỗ trợ việc triển khai [[GraphRAG]]. Framework này cung cấp các công cụ và cấu trúc để tích hợp [[Đồ thị tri thức]] với quy trình [[Retrieval Augmented Generation]] truyền thống, giúp nâng cao khả năng truy xuất và tổng hợp thông tin cho các tác vụ phức tạp.

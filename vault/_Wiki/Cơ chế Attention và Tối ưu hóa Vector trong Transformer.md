@@ -10,6 +10,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+aliases: []
 ---
 
 # Cơ chế Attention và Tối ưu hóa Vector trong Transformer

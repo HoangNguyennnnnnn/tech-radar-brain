@@ -47,6 +47,6 @@ updated: '2026-09-12'
 - [[Radar — Công cụ thu thập dữ liệu Web và tự động hóa trình duyệt]]
 - [[Radar — Công cụ thu thập dữ liệu Web (Web Scraping)]]
 - [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện]]
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới]]
 - [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới (chi tiết)]]

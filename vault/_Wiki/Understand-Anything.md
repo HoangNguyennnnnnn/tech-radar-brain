@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Công cụ mã nguồn mở phân tích mã nguồn thành đồ thị tri thức (Knowledge Graph) tương tác, hỗ trợ đa agent và các trợ lý AI dòng lệnh."
+aliases: []
 ---
 
 # Understand-Anything

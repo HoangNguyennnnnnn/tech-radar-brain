@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kho lưu trữ mã nguồn zhangpelf/wiki-compiler hỗ trợ Wiki Compiler, chủ yếu sử dụng ngôn ngữ Python và Shell."
+aliases: []
 ---
 
 # zhangpelfwiki-compiler (GitHub Repository)

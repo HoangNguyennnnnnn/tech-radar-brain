@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-23'
 summary: "Cách biểu diễn thông tin theo các mức độ từ tổng quát đến chi tiết, thường dùng trong Matryoshka Representation Learning."
+aliases: []
 ---
 
 # Coarse-to-fine representations

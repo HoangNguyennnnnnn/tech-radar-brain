@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phân tích đánh giá so sánh giữa hai mô hình GLM 5.2 và Opus dựa trên dữ liệu từ Tech Stack Ups và cộng đồng Hacker News."
+aliases: []
 ---
 
 # GLM 5.2 vs. Opus

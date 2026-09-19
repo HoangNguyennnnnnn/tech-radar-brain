@@ -30,5 +30,5 @@ updated: '2026-07-19'
 - [[2026-07-14_radar_The_real_AI_race_may_no_longer|The real AI race may no longer be at the frontier]] · [link](https://techcrunch.com/2026/07/14/the-real-ai-race-may-no-longer-be-at-the-frontier-open-models-hugging-face/) · 📅 Tue, 14 Jul 2026 14:24:53 +0000
 
 ## Liên quan
-- [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
+- [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
 - [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn]]

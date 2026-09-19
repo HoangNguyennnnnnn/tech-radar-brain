@@ -34,6 +34,6 @@ updated: '2026-08-05'
 - [[2026-08-05_radar_comet-mlopik|comet-ml/opik]] · [link](https://github.com/comet-ml/opik)
 
 ## Liên quan
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết)]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]

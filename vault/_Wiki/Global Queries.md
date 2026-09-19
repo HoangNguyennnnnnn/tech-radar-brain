@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Các câu hỏi tổng quát yêu cầu tổng hợp thông tin từ nhiều nguồn hoặc thực thể khác nhau trong tập dữ liệu lớn."
+aliases: ["Câu hỏi vĩ mô"]
 ---
 
 # Global Queries

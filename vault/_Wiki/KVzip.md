@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp nén KV Cache bằng cách phân bổ ngân sách loại bỏ không đồng đều, nhưng gặp hạn chế về tương thích với các engine suy luận hiện đại."
+aliases: []
 ---
 
 # KVzip

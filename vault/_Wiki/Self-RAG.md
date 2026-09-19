@@ -10,7 +10,7 @@ type: note
 updated: '2026-07-24'
 ---
 
-**Self-RAG** (Self-Reflective [[Retrieval-Augmented Generation]]) là một biến thể chuyên biệt SOTA trong hệ sinh thái [[Bản đồ — Các biến thể RAG SOTA]] (và [[Retrieval Augmented Generation]]), cho phép [[Large Language Model|LLM]] tự chủ hơn trong việc quyết định khi nào cần [[Information retrieval|truy xuất thông tin]] và cách sử dụng thông tin đó. Thay vì luôn truy xuất một cách thụ động, Self-RAG huấn luyện LLM tạo ra các **special reflection tokens** để tự điều phối và đánh giá toàn bộ quy trình retrieval.
+**Self-RAG** (Self-Reflective [[Retrieval Augmented Generation]]) là một biến thể chuyên biệt SOTA trong hệ sinh thái [[Bản đồ — Các biến thể RAG SOTA]] (và [[Retrieval Augmented Generation]]), cho phép [[Large Language Model|LLM]] tự chủ hơn trong việc quyết định khi nào cần [[Information retrieval|truy xuất thông tin]] và cách sử dụng thông tin đó. Thay vì luôn truy xuất một cách thụ động, Self-RAG huấn luyện LLM tạo ra các **special reflection tokens** để tự điều phối và đánh giá toàn bộ quy trình retrieval.
 
 ## Cách thức hoạt động
 Self-RAG huấn luyện LLM để tạo ra các reflection tokens đặc biệt cùng với các token văn bản thông thường:

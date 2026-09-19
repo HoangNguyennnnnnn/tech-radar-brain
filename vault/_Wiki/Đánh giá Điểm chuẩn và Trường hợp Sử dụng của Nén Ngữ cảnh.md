@@ -23,7 +23,7 @@ Kết quả kiểm tra trên các benchmark CoQA, GPQA cùng các ứng dụng t
 - [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]
 - [[RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống]]
 - [[Llama 3.1 8B]]
-- [[Các phương pháp Nén Ngữ cảnh và So sánh SOTA]]
+- [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[LLM-as-a-Judge Framework và Các Benchmark Đánh giá]]
 - [[Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh]]

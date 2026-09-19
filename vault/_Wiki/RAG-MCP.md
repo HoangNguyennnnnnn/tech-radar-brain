@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-26'
 summary: "Hướng nghiên cứu RAG tập trung giải quyết vấn đề Prompt Bloat khi hệ thống cần lựa chọn và sử dụng từ hàng ngàn công cụ khác nhau."
+aliases: []
 ---
 
 # RAG-MCP

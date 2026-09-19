@@ -9,6 +9,7 @@ tags:
 updated: '2026-09-18'
 summary: Phương pháp đánh giá hiệu suất hệ thống bằng cách đo lường tổn thất tích
   lũy so với một oracle ngoại tuyến lý tưởng.
+aliases: []
 ---
 
 # Regret Analysis (Online WiCER)

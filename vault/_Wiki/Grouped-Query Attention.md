@@ -10,6 +10,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Biến thể của cơ chế attention trong Transformer giúp tối ưu hóa tài nguyên tính toán và bộ nhớ bằng cách chia sẻ K/V heads giữa nhiều query heads."
+aliases: ["GQA"]
 ---
 
 # Grouped-Query Attention

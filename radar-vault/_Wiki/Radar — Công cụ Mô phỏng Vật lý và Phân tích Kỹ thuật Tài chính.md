@@ -1,25 +1,15 @@
 ---
-aliases:
-- Newton
-- NVIDIA Warp
-- czsc
-- Chan Theory
-- Quant Trading
-- PyO3
-source_count: 2
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 type: note
-updated: '2026-08-17'
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["Newton", "NVIDIA Warp", "czsc", "Chan Theory", "Quant Trading", "PyO3"]
+updated: 2026-09-19
+status: draft
+source_count: 2
 ---
 
 # Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính
 
-> 🔬 Nghiên cứu · 2 nguồn · 🗓 🆕 Mới 2026-08-16
+> 🔬 Nghiên cứu · 2 nguồn · 🗓 🔄 Cập nhật 2026-09-19
 
 ## Điểm chính
 
@@ -27,6 +17,9 @@ updated: '2026-08-17'
 - Dự án Newton được khởi xướng bởi Disney Research, Google DeepMind và NVIDIA, hiện thuộc Linux Foundation.
 - `czsc` là bộ công cụ phân tích kỹ thuật theo lý thuyết "Thiền Trung Thuyết Thiền" (缠中说禅 - Chan Theory) phục vụ giao dịch định lượng (quant trading).
 - Phiên bản czsc 1.0 đã chuyển dịch toàn bộ thuật toán cốt lõi sang Rust, kết nối với Python thông qua [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|PyO3]].
+- Ứng dụng tính toán hiệu năng cao bằng GPU vào các lĩnh vực mô phỏng vật lý robot và phân tích kỹ thuật tài chính.
+- Newton là công cụ mô phỏng vật lý tăng tốc bằng GPU xây dựng trên NVIDIA Warp, hướng tới nghiên cứu robot.
+- czsc chuyển đổi toàn bộ thuật toán cốt lõi của lý thuyết Chan (缠论) sang ngôn ngữ Rust để tối ưu hóa giao dịch định lượng.
 
 ## Chi tiết
 
@@ -37,7 +30,6 @@ updated: '2026-08-17'
 - [[2026-08-14_radar_wadituczsc|waditu/czsc]] · [link](https://github.com/waditu/czsc)
 
 ## Liên quan
-- [[Radar — Mô phỏng Vật lý và Lĩnh vực chuyên biệt]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]
 - [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản (chi tiết)]]
 - [[Radar — AI Chuyên ngành & Ứng dụng Đời sống (chi tiết)]]

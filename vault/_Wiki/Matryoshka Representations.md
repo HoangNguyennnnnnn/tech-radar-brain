@@ -10,6 +10,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Các biểu diễn vector đa dung lượng chứa thông tin ở nhiều mức độ chi tiết, cho phép linh hoạt lựa chọn số chiều dựa trên tài nguyên."
+aliases: []
 ---
 
 # Matryoshka Representations

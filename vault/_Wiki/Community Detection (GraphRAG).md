@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kỹ thuật gom cụm các thực thể có liên kết chặt chẽ trong đồ thị tri thức để hỗ trợ trả lời các truy vấn vĩ mô."
+aliases: []
 ---
 
 # Community Detection (GraphRAG)

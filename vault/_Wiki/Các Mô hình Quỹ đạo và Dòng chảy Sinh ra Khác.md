@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tổng hợp các kiến trúc và biến thể mô hình sinh dựa trên quỹ đạo thời gian và khớp lệnh dòng chảy."
+aliases: []
 ---
 
 # Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác

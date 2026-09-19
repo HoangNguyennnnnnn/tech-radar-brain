@@ -70,7 +70,7 @@ updated: '2026-09-17'
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 
 ## Liên quan
-- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Công cụ và Nền tảng Tích hợp & API]]
 - [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent (chi tiết)]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent (chi tiết)]]

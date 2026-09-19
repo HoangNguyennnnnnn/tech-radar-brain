@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Thống kê hiệu suất các mô hình chấm điểm, bộ định tuyến (router) và đo lường độ trễ phần cứng trong hệ thống."
+aliases: []
 ---
 
 # Scorers, Baselines, and Inference Benchmarks

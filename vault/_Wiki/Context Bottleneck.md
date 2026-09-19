@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Hạn chế về chi phí tính toán quadratic của Attention và KV Cache lớn, gây khó khăn khi triển khai LLM với ngữ cảnh dài."
+aliases: []
 ---
 
 # Context Bottleneck

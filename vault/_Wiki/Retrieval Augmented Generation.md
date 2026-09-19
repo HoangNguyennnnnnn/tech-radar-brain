@@ -1,9 +1,10 @@
 ---
+type: concept
 aliases:
 - RAG
-- Retrieval Augmented Generation
 - Sinh tăng cường truy hồi
-source_count: 6
+- Retrieval-Augmented Generation
+source_count: 13
 sources:
 - '[[Retrieval_augmented_generation|Wikipedia: RAG]]'
 - '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
@@ -11,14 +12,20 @@ sources:
 - '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
 - 00_Inbox\Retrieval_augmented_generation.md
 - '[[Retrieval_augmented_generation|Retrieval augmented generation]]'
+- '[[Retrieval_augmented_generation]]'
+- '[[Knowledge_graph]]'
+- '[[PageRank]]'
+- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
+- 00_Inbox/2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
+- 00_Inbox\2026-05-29_Tim_hieu_ve_GraphRAG.md
+- 00_Inbox\2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
 status: review
 summary: Cho LLM truy xuất + chèn thông tin từ nguồn ngoài trước khi trả lời, thay
   vì chỉ dựa tri thức đã huấn luyện.
 tags:
 - domain/ai
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-09-19'
 ---
 
 **Retrieval Augmented Generation (RAG)** (đề xuất năm 2020 bởi Lewis et al., Facebook AI Research) là một kiến trúc kết hợp khả năng tạo sinh của mô hình ngôn ngữ (parametric memory - pre-trained LLM) với khả năng [[Information retrieval|truy xuất thông tin]] từ một kho tri thức bên ngoài (non-parametric memory - external knowledge retrieval). 
@@ -70,7 +77,7 @@ Các biến thể chuyên biệt tiêu biểu bao gồm:
 Thay vì truy xuất tài liệu tại thời điểm truy vấn, các hệ thống này biên dịch một corpus thành một wiki có cấu trúc và điền trước [[KV Cache]] của LLM. Điều này cho phép suy luận nhanh, có căn cứ mà không gặp độ trễ truy xuất, đổi lại là chi phí biên dịch ban đầu. Mặc dù RAG là một kỹ thuật mạnh mẽ, các hệ thống LLM wiki cung cấp một hướng tiếp cận tối ưu hơn về mặt độ trễ trong các môi trường thông tin thay đổi liên tục.
 
 ## Nguồn
-- Wikipedia: [[Retrieval-Augmented Generation]]
+- Wikipedia: Retrieval Augmented Generation
 - arXiv:2606.09877 (OnlineWiCER-Streaming)
 
 ## Liên quan
@@ -126,7 +133,7 @@ and O(√TlogK) guarantee apply to any domain where knowledge gaps can be
 predicted from streaming signals.
 1 Introduction
 The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
-alternative to [[Retrieval-Augmented Generation]] (RAG) [Lewis et al., 2020]: rather than retrieving
+alternative to Retrieval Augmented Generation (RAG) [Lewis et al., 2020]: rather than retrieving
 documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
 cache, enabling fast, grounded inference without retrieval latency. The [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER algorithm]] [Huerta,
 2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
@@ -166,4 +173,22 @@ failures. Amateriality signal ϕt(k, n)∈[
 - https://alphaxiv.org/abs/2505.03275 ([[RAG-MCP]])
 - https://alphaxiv.org/abs/2604.18509 ([[MASS-RAG]])
 
-[[Retrieval-Augmented Generation]] là kỹ thuật giúp [[Large Language Model]] truy xuất và kết hợp thông tin mới từ các nguồn dữ liệu bên ngoài, mở rộng khả năng tiếp cận thông tin cập nhật.
+Retrieval Augmented Generation là kỹ thuật giúp [[Large Language Model]] truy xuất và kết hợp thông tin mới từ các nguồn dữ liệu bên ngoài, mở rộng khả năng tiếp cận thông tin cập nhật.
+
+## Cập nhật [2026-09-19]
+
+## Tổng quan và Nguồn gốc
+
+Retrieval-Augmented Generation (RAG) là một kỹ thuật tiên tiến được đề xuất lần đầu tiên vào năm 2020 ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}. Công nghệ này cho phép các [[Large Language Model]] truy xuất và kết hợp các thông tin mới từ các nguồn dữ liệu bên ngoài hệ thống huấn luyện gốc ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}.
+
+## Ứng dụng và Lợi ích
+
+Nhờ có cơ chế RAG, các mô hình ngôn ngữ lớn có thể tận dụng dữ liệu theo từng lĩnh vực cụ thể (domain-specific) cũng như các thông tin mới được cập nhật liên tục — những yếu tố vốn không có sẵn trong tập dữ liệu huấn luyện ban đầu ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}. Phương pháp này đóng vai trò quan trọng trong hệ sinh thái của các hệ thống tri thức, kết hợp chặt chẽ với các phương pháp như [[Advanced RAG]], [[Modular RAG]], và các mô hình [[Bản đồ — Các biến thể RAG SOTA]] để tối ưu hóa hiệu suất truy hồi thông tin.
+
+## Liên quan
+- [[Retrieval & Search Performance Metrics]]
+- [[Augmentation (LLM)]]
+- [[RAGAS (Retrieval Augmented Generation Assessment)]]
+- [[Query Expansion (RAG)]]
+- [[Multimodal RAG]]
+- [[Bản đồ — Các biến thể RAG SOTA]]

@@ -12,6 +12,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+aliases: ["Cache-Augmented Generation"]
 ---
 
 # Full-context KV cache inference

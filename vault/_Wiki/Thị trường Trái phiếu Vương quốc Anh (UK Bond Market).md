@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Cung cấp góc nhìn thời gian thực về hoạt động thị trường trái phiếu Vương quốc Anh cho nhà đầu tư theo công bố từ FCA."
+aliases: ["UK Bond Market"]
 ---
 
 # Thị trường Trái phiếu Vương quốc Anh (UK Bond Market)

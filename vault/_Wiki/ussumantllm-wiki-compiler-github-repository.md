@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kho lưu trữ mã nguồn triển khai LLM Wiki Compiler giúp nén tài liệu thành dạng wiki theo pattern của Andrej Karpathy."
+aliases: []
 ---
 
 # ussumantllm-wiki-compiler-github-repository

@@ -18,7 +18,7 @@ Danh mục các công trình nghiên cứu, mô hình và thư viện mã nguồ
 ## Liên quan
 - [[Cartridges and Context Compression SOTA Methods]]
 - [[LCLM (Latent Context Language Models)]]
-- [[Các phương pháp Nén Ngữ cảnh và So sánh SOTA]]
+- [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
 - [[Encoder-decoder compressor]]
 - [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]

@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-26'
 summary: "Các mẫu luồng điều phối tương tác giữa các module trong kiến trúc Modular RAG, bao gồm các dạng tuyến tính, có điều kiện và phân nhánh."
+aliases: ["Modular RAG Patterns"]
 ---
 
 # Modular RAG Flow Patterns

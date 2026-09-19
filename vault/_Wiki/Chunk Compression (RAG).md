@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kỹ thuật hậu xử lý nén các đoạn văn được truy xuất để tối ưu hóa ngữ cảnh và giảm chi phí tính toán cho LLM."
+aliases: []
 ---
 
 # Chunk Compression (RAG)

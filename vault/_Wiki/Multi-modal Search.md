@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Khả năng tìm kiếm thông tin đồng thời trên nhiều định dạng dữ liệu như văn bản, hình ảnh, âm thanh dựa trên sự tương đồng ngữ nghĩa trong không gian embedding."
+aliases: ["Multimodal Information Retrieval"]
 ---
 
 # Multi-modal Search

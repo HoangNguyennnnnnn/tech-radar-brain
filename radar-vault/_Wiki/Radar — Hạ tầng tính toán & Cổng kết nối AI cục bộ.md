@@ -41,6 +41,6 @@ updated: '2026-07-26'
 
 ## Liên quan
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]]
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]

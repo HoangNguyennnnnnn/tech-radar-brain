@@ -10,6 +10,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp giải quyết Context Bottleneck trong LLM bằng cách học chính sách nén cố định hoặc nén mềm để giảm độ dài đầu vào."
+aliases: []
 ---
 
 # Amortized Compression
@@ -33,7 +34,7 @@ Amortized Compression, còn được gọi là General Context Compression, là 
 [[Latent Context Compilation]] khắc phục [[Generalization Gap]] của Amortized Compression bằng cách sử dụng một phương pháp biên dịch ngữ cảnh cụ thể cho từng trường hợp (instance-specific compilation) và một [[Self-aligned optimization strategy]] không yêu cầu dữ liệu tổng hợp.
 
 ## Liên quan
-- [[Các phương pháp Nén Ngữ cảnh và So sánh SOTA]]
+- [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[Attention Dilution]]
 - [[Long-Context Language Model Inference]]

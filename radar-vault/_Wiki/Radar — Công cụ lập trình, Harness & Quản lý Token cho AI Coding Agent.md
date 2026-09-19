@@ -43,5 +43,5 @@ updated: '2026-07-31'
 
 ## Liên quan
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent (chi tiết)]]
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]

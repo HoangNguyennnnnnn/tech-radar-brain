@@ -45,5 +45,5 @@ _(chưa tổng hợp — xem nguồn bên dưới)_
 ## Liên quan
 - [[Radar — AI Coding Agents & Công cụ hỗ trợ lập trình (chi tiết)]]
 - [[Radar — Công cụ và Nền tảng Lập trình & Phát triển (chi tiết)]]
-- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI (chi tiết)]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết)]]
 - [[Radar — Công cụ và Nền tảng Lập trình & Phát triển]]

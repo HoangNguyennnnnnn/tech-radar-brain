@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kỹ thuật tiền xử lý RRR (Rewrite-Retrieve-Rerank) sử dụng LLM để viết lại truy vấn nhằm làm rõ nghĩa và tối ưu hóa kết quả truy xuất."
+aliases: ["Viết lại truy vấn"]
 ---
 
 # Query Rewriting (RAG)
@@ -29,7 +30,7 @@ Nếu truy vấn ban đầu là "AI Karpathy", mô hình có thể viết lại 
 Query Rewriting (RAG) là một phần quan trọng trong việc tối ưu hóa [[Retrieval Augmented Generation]] và thường được kết hợp với các kỹ thuật khác như [[Query Expansion (RAG)]] và [[Re-ranking (RAG)]].
 
 ## Liên quan
-- [[Retrieval-Augmented Generation]]
+- [[Retrieval Augmented Generation]]
 - [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[Personalized PageRank (PPR)]]
 - [[Modular RAG]]

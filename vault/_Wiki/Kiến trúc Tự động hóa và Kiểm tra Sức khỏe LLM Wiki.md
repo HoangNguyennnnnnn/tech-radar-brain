@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Cơ chế tự động hóa, kiểm tra chất lượng và xử lý các vấn đề như mâu thuẫn thông tin, trang mồ côi trong hệ thống LLM Wiki."
+aliases: []
 ---
 
 # Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki

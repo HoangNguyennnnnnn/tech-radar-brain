@@ -33,12 +33,12 @@ Các trường hợp sử dụng cốt lõi của Vector Database bao gồm:
 - [[Multi-modal Search]] (tìm kiếm đa phương thức)
 - Hệ thống gợi ý (recommendation engines)
 - Nhận diện đối tượng (object detection)
-- [[Retrieval-Augmented Generation]] (tạo [[Retrieval Augmented Generation|sinh tăng cường truy hồi]])
+- [[Retrieval Augmented Generation]] (tạo [[Retrieval Augmented Generation|sinh tăng cường truy hồi]])
 
 | Trường hợp sử dụng | Mô tả chức năng | Công nghệ liên quan |
 | :--- | :--- | :--- |
 | **[[Semantic Search]]** | Tìm kiếm dựa trên ý nghĩa ngữ nghĩa thay vì từ khóa | [[Approximate Nearest Neighbor]], Vector database |
-| **[[Retrieval-Augmented Generation]]** | Cung cấp ngữ cảnh liên quan cho mô hình ngôn ngữ lớn | [[Retrieval-Augmented Generation]], Vector database |
+| **[[Retrieval Augmented Generation]]** | Cung cấp ngữ cảnh liên quan cho mô hình ngôn ngữ lớn | [[Retrieval Augmented Generation]], Vector database |
 | **[[Multi-modal Search]]** | Truy xuất chéo giữa văn bản, hình ảnh và đa phương thức | [[Multi-modal Search]], Vector database |
 
 ## Liên quan

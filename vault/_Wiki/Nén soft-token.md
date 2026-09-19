@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kỹ thuật mã hóa các token đầu vào thô thành chuỗi nhúng liên tục ngắn hơn (latent token) để cung cấp cho bộ giải mã LLM thay vì ngữ cảnh gốc."
+aliases: []
 ---
 
 # Nén soft-token

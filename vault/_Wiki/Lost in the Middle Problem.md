@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: ["Lost in the Middle"]
 ---
 
 # Lost in the Middle Problem

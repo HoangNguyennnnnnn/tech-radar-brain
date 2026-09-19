@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-23'
 summary: "Mô hình toán học năm 1973 dùng để định giá quyền chọn kiểu châu Âu, một công thức quan trọng trong tài chính định lượng."
+aliases: ["Black-Scholes-Merton model"]
 ---
 
 # Black-Scholes model

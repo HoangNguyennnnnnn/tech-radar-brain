@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Công cụ chuyển đổi dự án Deno thành ứng dụng máy tính độc lập, hỗ trợ biên dịch chéo và cập nhật tự động."
+aliases: []
 ---
 
 # Deno Desktop

@@ -54,4 +54,4 @@ updated: '2026-08-30'
 - [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
-- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]

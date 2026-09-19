@@ -22,7 +22,7 @@ Thuộc **Looping Pattern** trong [[Modular RAG]]. Liên quan: [[Self-RAG]], [[C
 ## Liên quan
 - [[A-RAG]]
 - [[Advanced RAG]]
-- [[Retrieval-Augmented Generation]]
+- [[Retrieval Augmented Generation]]
 - [[Agentic RAG]]
 - [[Query Rewriting (RAG)]]
 - [[Re-ranking (RAG)]]

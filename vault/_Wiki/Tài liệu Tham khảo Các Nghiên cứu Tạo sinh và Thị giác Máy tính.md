@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Danh mục các công trình nghiên cứu hàn lâm về mô hình ngôn ngữ lớn, Thị giác Máy tính và phương pháp tạo sinh tại các hội nghị ICLR, NeurIPS, CVPR, ICCV."
+aliases: []
 ---
 
 # Tài liệu Tham khảo Các Nghiên cứu Tạo sinh và Thị giác Máy tính

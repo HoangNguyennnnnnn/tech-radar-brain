@@ -24,7 +24,7 @@ Trong hệ sinh thái phát triển ứng dụng thông minh hiện đại, Prom
 
 Cụ thể, context engineering quản lý các thành phần trọng yếu sau:
 - **System instructions**: Các chỉ dẫn hệ thống định hình hành vi và tính cách của mô hình ([[Hồ sơ chủ nhân (persona)]]).
-- **Metadata**: Các thông tin bổ trợ cấu trúc tri thức cho hệ thống [[Retrieval-Augmented Generation]].
+- **Metadata**: Các thông tin bổ trợ cấu trúc tri thức cho hệ thống [[Retrieval Augmented Generation]].
 - **API tools**: Các công cụ ngoại vi tích hợp cho tác vụ gọi hàm và tự động hóa.
 - **Tokens**: Quản lý hạn mức phân bổ token nhằm tránh hiện tượng tràn bộ đệm hoặc lãng phí chi phí tính toán trong [[Long-Context Language Model Inference]].
 

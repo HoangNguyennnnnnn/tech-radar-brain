@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Engine suy luận hiệu suất cao cho Large Language Models, tối ưu hóa thông lượng và độ trễ thông qua kỹ thuật PagedAttention và quản lý KV Cache."
+aliases: []
 ---
 
 # vLLM

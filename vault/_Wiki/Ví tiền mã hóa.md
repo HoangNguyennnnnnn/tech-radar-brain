@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Khái niệm về các loại ví nóng, ví lạnh và ví sàn dùng để lưu trữ và quản lý tài sản Cryptocurrency."
+aliases: ["Cryptocurrency Wallet"]
 ---
 
 # Ví tiền mã hóa

@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kỹ thuật tìm kiếm thiết kế kiến trúc tối ưu cho các mô hình encoder-decoder nhằm cân bằng chất lượng nén, tốc độ và hiệu quả bộ nhớ."
+aliases: []
 ---
 
 # Architecture Search (LCLM)

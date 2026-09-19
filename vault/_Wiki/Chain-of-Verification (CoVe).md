@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Quy trình 4 bước giúp LLM tự kiểm tra và sửa lỗi phản hồi của chính mình nhằm giảm thiểu hiện tượng ảo giác."
+aliases: []
 ---
 
 # Chain-of-Verification (CoVe)

@@ -3617,3 +3617,35 @@ orphan=6 broken=0 stale=0
 
 ## [2026-09-19] radar | merge
 [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]] ← [[Radar — Bảo mật và môi trường thực thi an toàn cho AI Agent]]
+
+## [2026-09-19] radar | merge
+[[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)]] ← [[Radar — Bảo mật và Kiểm thử Xâm nhập bằng AI]]
+
+## [2026-09-19] radar | merge
+[[Radar — Giao thức MCP & Bảo mật cho AI Agent]] ← [[Radar — Giao thức MCP & Công cụ bảo mật-chuyên dụng cho AI Agent]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]] ← [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
+
+## [2026-09-19] radar | merge
+[[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]] ← [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]
+
+## [2026-09-19] radar | merge
+[[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]] ← [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] ← [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI]]
+
+## [2026-09-19] radar | merge
+[[Radar — Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính]] ← [[Radar — Mô phỏng Vật lý và Lĩnh vực chuyên biệt]]
+
+## [2026-09-19] radar | merge
+[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]] ← [[Radar — Cơ sở dữ liệu Context và Quản lý Bộ nhớ cho AI]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] ← [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]
+
+## [2026-09-19] radar | merge
+[[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]] ← [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]
+
+## [2026-09-19] repair | 1 trang · gỡ 0 file lạ

@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Công ty cung cấp công nghệ tình báo đồ thị và các giải pháp quản lý dữ liệu liên kết cao, hỗ trợ đắc lực cho các hệ thống GraphRAG."
+aliases: []
 ---
 
 # Neo4j, Inc

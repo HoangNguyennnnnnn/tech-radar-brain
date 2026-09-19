@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Môi trường thử nghiệm song song với mạng chính của Blockchain, cho phép phát triển ứng dụng mà không tốn chi phí thực tế."
+aliases: []
 ---
 
 # Testnet

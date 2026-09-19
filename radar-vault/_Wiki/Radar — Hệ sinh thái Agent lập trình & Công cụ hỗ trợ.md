@@ -54,5 +54,5 @@ updated: '2026-08-05'
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)]]
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

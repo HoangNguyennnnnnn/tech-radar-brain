@@ -34,7 +34,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   **GPT-Live-1 của OpenAI:** OpenAI giới thiệu GPT-Live-1 và phiên bản mini để thay thế Advanced Voice Mode mặc định trong ChatGPT. Mô hình này có khả năng nghe và nói đồng thời (full-duplex), xử lý ngắt lời tự nhiên, dịch thuật trực tiếp và có thể giữ im lặng để tiếp thu ngữ cảnh trước khi phản hồi. Nó cũng tích hợp khả năng hiển thị thông tin dạng hình ảnh nhờ kết nối với các mô hình văn bản mới nhất như GPT-5.5.
 
 *   **Biến động giá token trên thị trường:** Thị trường AI đang chia làm hai phân khúc rõ rệt:
-    *   *Phân khúc mô hình thông thường:* Giá token giảm sâu nhờ sự cạnh tranh từ [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ|DeepSeek R1]] (giá chỉ bằng một phần nhỏ so với o1-preview của OpenAI).
+    *   *Phân khúc mô hình thông thường:* Giá token giảm sâu nhờ sự cạnh tranh từ [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|DeepSeek R1]] (giá chỉ bằng một phần nhỏ so với o1-preview của OpenAI).
     *   *Phân khúc mô hình biên giới (frontier models):* Giá có xu hướng tăng mạnh. Điển hình là GPT-5.5 của OpenAI tăng gấp đôi giá ($5 input / $30 output mỗi triệu token), và Gemini Flash 3.5 của Google cũng đắt hơn từ 3 đến 6 lần so với phiên bản tiền nhiệm.
 
 ## Nguồn (7)

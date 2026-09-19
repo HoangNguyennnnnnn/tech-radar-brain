@@ -10,6 +10,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Biến thể của Retrieval Augmented Generation mở rộng khả năng truy xuất và tạo sinh câu trả lời từ nhiều loại dữ liệu đa phương tiện như hình ảnh và video."
+aliases: ["MRAG"]
 ---
 
 # Multimodal RAG
@@ -31,7 +32,7 @@ Multimodal RAG là một lĩnh vực nghiên cứu đang phát triển nhanh ch�
 
 ## Liên quan
 - [[Multi-modal Search]]
-- [[Retrieval-Augmented Generation]]
+- [[Retrieval Augmented Generation]]
 - [[MuSiQue (Benchmark)]]
 - [[Bandit Learning and Sub-Query Decomposition for Retrieval]]
 - [[Hybrid Retrieval (GraphRAG)]]

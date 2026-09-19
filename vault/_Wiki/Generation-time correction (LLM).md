@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Các kỹ thuật suy luận nhằm phát hiện và giảm thiểu lỗi hoặc hallucination sau khi mô hình đã tạo ra phản hồi ban đầu."
+aliases: ["Generation-time correction"]
 ---
 
 # Generation-time correction (LLM)

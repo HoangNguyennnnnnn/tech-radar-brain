@@ -16,6 +16,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+aliases: []
 ---
 
 # Kiến trúc và Lịch sử Tiến hóa Transformer

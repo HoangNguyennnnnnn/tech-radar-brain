@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phân tích thống kê kho lưu trữ GitHub, phân bố ngôn ngữ và hướng dẫn cài đặt cho dự án mã nguồn mở AutoGPT."
+aliases: []
 ---
 
 # AutoGPT (GitHub Stats and Installation)

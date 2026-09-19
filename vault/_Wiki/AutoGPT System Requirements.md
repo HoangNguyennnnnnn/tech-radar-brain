@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Các tiêu chuẩn kỹ thuật về phần cứng, hệ điều hành và phần mềm cần thiết để triển khai và vận hành hệ thống AutoGPT."
+aliases: []
 ---
 
 # AutoGPT System Requirements

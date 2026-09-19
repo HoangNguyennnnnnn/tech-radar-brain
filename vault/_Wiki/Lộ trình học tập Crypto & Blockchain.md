@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tổng quan về hệ sinh thái tiền mã hóa và công nghệ chuỗi khối, bao gồm lịch sử, ví, mạng lưới, tiêu chuẩn token và bảo mật."
+aliases: ["Crypto & Blockchain Learning Roadmap"]
 ---
 
 # Lộ trình học tập Crypto & Blockchain

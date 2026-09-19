@@ -10,6 +10,7 @@ tags:
 type: concept
 updated: '2026-07-26'
 summary: "Thế hệ đầu tiên của Retrieval Augmented Generation với quy trình tuyến tính: lập chỉ mục, truy xuất dựa trên độ tương đồng và tạo câu trả lời bằng LLM."
+aliases: ["Vanilla RAG"]
 ---
 
 # Naive RAG

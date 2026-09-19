@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-26'
 summary: "Tổng quan về kiến trúc Transformer, cơ chế Attention và phương pháp chuyển đổi văn bản thành vector thông qua embedding và mã hóa vị trí."
+aliases: []
 ---
 
 # Kiến trúc Transformer và Biểu diễn Token

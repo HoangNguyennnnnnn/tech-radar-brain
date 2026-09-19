@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Nhóm các phương pháp giảm bộ nhớ cho KV Cache bằng cách loại bỏ mục nhập hoặc huấn luyện cache nhỏ gọn, dù thường kém hiệu quả hơn nén soft-token."
+aliases: []
 ---
 
 # Nén KV Cache

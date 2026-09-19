@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: []
 ---
 
 # RAG truyền thống
@@ -25,4 +26,4 @@ RAG truyền thống là phương pháp [[Information retrieval|truy xuất thô
 - [[Naive RAG]]
 - [[Query Rewriting (RAG)]]
 - [[Retrieval Augmented Generation]]
-- [[Retrieval-Augmented Generation]]
+- [[Retrieval Augmented Generation]]

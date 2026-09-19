@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Danh sách các lệnh điều khiển và cấu hình cho Hermes Agent trên giao diện dòng lệnh và các nền tảng nhắn tin."
+aliases: []
 ---
 
 # Hermes Agent Commands

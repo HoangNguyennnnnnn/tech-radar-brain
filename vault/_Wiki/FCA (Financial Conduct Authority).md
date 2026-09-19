@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Cơ quan quản lý dịch vụ tài chính Vương quốc Anh, giám sát thị trường và thúc đẩy tính minh bạch thông qua dữ liệu thời gian thực."
+aliases: ["Financial Conduct Authority"]
 ---
 
 # FCA (Financial Conduct Authority)

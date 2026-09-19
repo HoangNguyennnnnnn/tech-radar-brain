@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tiêu chuẩn chia sẻ tri thức biên dịch dưới dạng tệp Markdown di động kèm metadata, được hỗ trợ bởi llm-wiki-compiler."
+aliases: ["OKF"]
 ---
 
 # Open Knowledge Format (OKF)

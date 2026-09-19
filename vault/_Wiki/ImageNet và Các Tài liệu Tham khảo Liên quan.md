@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tổng hợp thông tin về tập dữ liệu ImageNet và danh mục các công trình nghiên cứu, bài báo khoa học liên quan đến mô hình sinh."
+aliases: []
 ---
 
 # ImageNet và Các Tài liệu Tham khảo Liên quan

@@ -26,4 +26,4 @@ So sánh hiệu năng, tốc độ TTFT, throughput và chất lượng trả l�
 
 ## Cập nhật [2026-07-24]
 
-Phân tích hiệu năng so sánh giữa phương pháp suy luận [[KV Cache]] toàn bộ ngữ cảnh ([[Full-context KV cache inference]]) và [[Retrieval-Augmented Generation]] trên các tập dữ liệu chuẩn.
+Phân tích hiệu năng so sánh giữa phương pháp suy luận [[KV Cache]] toàn bộ ngữ cảnh ([[Full-context KV cache inference]]) và [[Retrieval Augmented Generation]] trên các tập dữ liệu chuẩn.

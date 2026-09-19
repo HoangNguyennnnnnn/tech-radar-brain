@@ -31,6 +31,6 @@ updated: '2026-08-22'
 - [[2026-07-27_radar_apachesuperset|apache/superset]] · [link](https://github.com/apache/superset)
 
 ## Liên quan
-- [[Radar — Cơ sở dữ liệu Context và Quản lý Bộ nhớ cho AI]]
+- [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]]
 - [[Radar — Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI]]
 - [[Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer)]]

@@ -48,4 +48,4 @@ updated: '2026-08-08'
 ## Liên quan
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
-- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp AI Agent]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]

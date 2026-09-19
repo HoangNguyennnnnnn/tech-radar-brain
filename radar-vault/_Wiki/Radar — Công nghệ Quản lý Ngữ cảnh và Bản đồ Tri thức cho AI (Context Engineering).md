@@ -41,6 +41,6 @@ updated: '2026-08-08'
 - [[2026-08-06_radar_yvgudelean-ctx|yvgude/lean-ctx]] · [link](https://github.com/yvgude/lean-ctx)
 
 ## Liên quan
-- [[Radar — Công cụ bổ trợ và Kiểm soát cho AI Coding Agent]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code (chi tiết)]]
 - [[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code]]

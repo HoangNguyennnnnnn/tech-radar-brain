@@ -49,6 +49,6 @@ updated: '2026-09-16'
 ## Liên quan
 - [[Radar — Khung phát triển Phần mềm và Công cụ Lập trình]]
 - [[Radar — Công cụ Lập trình & Framework Hiệu năng cao (High-Performance Developer Tools &]]
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình (chi tiết)]]
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình (chi tiết)]]
 - [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python) (chi tiết)]]
 - [[Radar — Công cụ lập trình và Phát triển hệ thống hiệu năng cao (Rust & Python)]]

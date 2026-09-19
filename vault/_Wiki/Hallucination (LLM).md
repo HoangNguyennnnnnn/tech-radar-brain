@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-09-18'
+aliases: ["Ảo giác (LLM)"]
 ---
 
 # Hallucination (LLM)

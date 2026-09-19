@@ -3,6 +3,7 @@ aliases:
 - Orca
 - jcode
 - code-review-graph
+- SkillOpt
 source_count: 12
 status: draft
 tags:
@@ -11,19 +12,24 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-18'
+updated: 2026-09-19
 ---
 
 # Hệ sinh thái AI Agent & Khung điều phối cho Lập trình
 
-> 📈 Xu hướng · 12 nguồn · 🗓 🆕 Mới 2026-07-23
+> 📈 Xu hướng · 12 nguồn · 🗓 🔄 Cập nhật 2026-09-19
 
 ## Điểm chính
 
-- Sự bùng nổ của các "harness" (khung điều phối) tối ưu cho [[AI Agent]] lập trình như [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình|jcode]], Orca, và Pi.
-- Các giải pháp giảm thiểu tiêu thụ token LLM từ 60-90% như [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|rtk]] (CLI [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]]) và [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình|code-review-graph]] (bản đồ cấu trúc code).
+- Sự bùng nổ của các "harness" (khung điều phối) tối ưu cho [[AI Agent]] lập trình như jcode, Orca, và Pi.
+- Các giải pháp giảm thiểu tiêu thụ token LLM từ 60-90% như [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|rtk]] (CLI [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]]) và code-review-graph (bản đồ cấu trúc code).
 - Sự xuất hiện của các kỹ năng (skills) chuyên biệt như book-to-skill (chuyển PDF sách kỹ thuật thành kỹ năng cho Claude Code) và i-have-adhd (tối ưu hóa đầu ra ngắn gọn).
 - Các tài liệu hướng dẫn thực tế như claude-howto giúp lập trình viên làm chủ [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Claude Code]] nhanh chóng.
+- Sự bùng nổ của các khung phát triển (harness) và proxy giúp tối ưu hóa hiệu năng và chi phí cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent.
+- Công cụ `rtk` và `jcode` giúp giảm lượng tiêu thụ token LLM từ 60% đến 90% bằng cách nén đầu ra của các lệnh CLI.
+- `SkillOpt` của Microsoft giới thiệu cơ chế tự động tối ưu hóa kỹ năng ngôn ngữ tự nhiên cho các agent mà không cần tinh chỉnh trọng số mô hình.
+- `book-to-skill` chuyển đổi sách kỹ thuật PDF thành kỹ năng cho Claude Code, giảm lượng token tiêu thụ từ 24 đến 51 lần so với việc đưa toàn bộ sách vào ngữ cảnh.
+- Các công cụ hỗ trợ giao diện như `Orca` và `Pi Web` cung cấp không gian làm việc đa nhiệm, quản lý song song nhiều agent lập trình.
 
 ## Chi tiết
 
@@ -64,7 +70,16 @@ updated: '2026-09-18'
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
 - [[Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t]]
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
+- [[Radar — Agent Skills và Công cụ Phát triển AI]]
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
+- [[Radar — Giám sát & Đánh giá LLM (LLM Observability)]]
+- [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]]
+- [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)]]
+- [[Radar — Công cụ Lập trình AI và Coding Agents]]
+- [[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent]]
+- [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser]]
+- [[Radar — Hạ tầng tính toán & Cổng kết nối AI cục bộ]]
+- [[Radar — Khung phát triển & Kỹ năng cho AI Agent]]

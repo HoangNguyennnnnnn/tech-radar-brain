@@ -35,6 +35,6 @@ updated: '2026-07-21'
 - [[2026-07-21_radar_Whos_Afraid_of_Chinese_Models|Who's Afraid of Chinese Models?]] · [link](https://stratechery.com/2026/whos-afraid-of-chinese-models/) · 📅 Mon, 20 Jul 2026 11:05:58 +0000
 
 ## Liên quan
-- [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
-- [[Radar — Cạnh tranh Mô hình AI lớn & Địa chính trị Công nghệ]]
+- [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
+- [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
 - [[Radar — Chính sách và Quản lý AI]]

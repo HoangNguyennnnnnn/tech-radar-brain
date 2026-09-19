@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-23'
 summary: "Thuật toán Multi-Armed Bandit dựa trên Bayes giúp giải quyết bài toán cân bằng giữa khai thác (exploitation) và khám phá (exploration)."
+aliases: []
 ---
 
 # Thompson Sampling

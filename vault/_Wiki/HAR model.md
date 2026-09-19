@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-23'
 summary: "Mô hình biến động ngẫu nhiên mở rộng từ Black-Scholes, cho phép biến động thay đổi theo thời gian để nắm bắt đặc điểm thực tế của thị trường tài chính."
+aliases: []
 ---
 
 # HAR model

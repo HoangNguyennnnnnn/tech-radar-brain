@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Họ mô hình encoder-decoder thực hiện nén ngữ cảnh end-to-end bằng cách chuyển đổi chuỗi token dài thành các latent token ngắn hơn."
+aliases: []
 ---
 
 # Latent Context Language Models (LCLMs)

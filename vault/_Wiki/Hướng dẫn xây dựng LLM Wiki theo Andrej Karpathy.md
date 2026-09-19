@@ -30,9 +30,9 @@ Vào tháng 4 năm 2026, Andrej Karpathy đã đăng bài trên X về việc t�
 Người dùng có thể sử dụng [[Obsidian]] làm giao diện hiển thị và điều hướng [[LLM Wiki]] bằng cách mở trực tiếp thư mục `wiki/` dưới dạng một [[VaultFS|vault]].
 
 ## Ngưỡng Vận hành và So sánh với RAG
-Mô hình [[LLM Wiki]] tự định vị như một giải pháp thay thế có trạng thái (stateful) và đơn giản hơn so với [[Retrieval-Augmented Generation|RAG]] truyền thống khi áp dụng cho quy mô cá nhân hoặc nhóm nhỏ. 
+Mô hình [[LLM Wiki]] tự định vị như một giải pháp thay thế có trạng thái (stateful) và đơn giản hơn so với [[Retrieval Augmented Generation|RAG]] truyền thống khi áp dụng cho quy mô cá nhân hoặc nhóm nhỏ. 
 
-| Đặc điểm / Thành phần | [[LLM Wiki]] (Cơ bản) | Hệ thống [[Retrieval-Augmented Generation|RAG]] |
+| Đặc điểm / Thành phần | [[LLM Wiki]] (Cơ bản) | Hệ thống [[Retrieval Augmented Generation|RAG]] |
 | :--- | :--- | :--- |
 | **Trạng thái lưu trữ** | Có trạng thái (Stateful markdown files) | Không có trạng thái / Truy xuất động |
 | **Quy mô tối ưu (Sweet spot)** | Dưới khoảng 100 - 200 tài liệu nguồn | Phù hợp với cơ sở dữ liệu lớn (hàng triệu doc) |

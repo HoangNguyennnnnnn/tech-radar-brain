@@ -44,6 +44,6 @@ updated: '2026-08-22'
 ## Liên quan
 - [[Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển]]
 - [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal]]
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]

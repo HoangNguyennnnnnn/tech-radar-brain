@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Ngành nghiên cứu hiện thực hóa các ontology như những biểu diễn cấu trúc của danh mục, thuộc tính và quan hệ trong các miền diễn ngôn cụ thể."
+aliases: ["Ontology ứng dụng"]
 ---
 
 # Applied ontology

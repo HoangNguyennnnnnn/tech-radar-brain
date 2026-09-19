@@ -10,6 +10,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: []
 ---
 
 # RULER (Benchmark)
@@ -22,7 +23,7 @@ RepLiQA (Benchmark) bao gồm 17 miền chủ đề với tổng cộng 1.360 t�
 Đánh giá quy mô kiểm tra trên 17 chủ đề RepLiQA sử dụng 80 tài liệu mỗi chủ đề, lấp đầy 57% đến 99% cửa sổ 96K với 400 cặp QA cho mỗi phần. Riêng đối với [[Policygenius (Corpus)]], tập dữ liệu gồm 30 bài báo tuyển chọn có tổng dung lượng khoảng 67K token (trung bình 2.250 token mỗi bài), phủ sóng $70\%$ cửa sổ ngữ cảnh 96K và sinh ra 240 cặp QA (trung bình 8 câu hỏi mỗi bài).
 
 ## So sánh Hiệu năng Giữa Full-Context và RAG
-Trên tập Policygenius với 67K token, suy luận [[Full-context KV cache inference]] vượt trội hơn [[Retrieval-Augmented Generation|RAG]] với điểm số chất lượng 4.38 so với 4.08 trên thang điểm 5. 
+Trên tập Policygenius với 67K token, suy luận [[Full-context KV cache inference]] vượt trội hơn [[Retrieval Augmented Generation|RAG]] với điểm số chất lượng 4.38 so với 4.08 trên thang điểm 5. 
 
 | Chỉ số / Biến thể Model | Full-Context [[KV Cache]] | RAG (all-MiniLM-L6-v2) | WiCER / Biên dịch Wiki |
 | :--- | :--- | :--- | :--- |

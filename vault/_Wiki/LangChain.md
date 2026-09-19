@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Framework phổ biến dùng để phát triển các ứng dụng tích hợp LLM."
+aliases: []
 ---
 
 # LangChain

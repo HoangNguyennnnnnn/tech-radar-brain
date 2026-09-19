@@ -1,18 +1,14 @@
 ---
-source_count: 6
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-detail
 type: note
-updated: 2026-07-22
+tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
+updated: 2026-09-19
+status: draft
+source_count: 9
 ---
 
 # Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]] · 6 nguồn · 🗓 2026-07-22
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]] · 9 nguồn · 🗓 2026-09-19
 
 ## Tổng hợp đầy đủ
 
@@ -21,13 +17,19 @@ updated: 2026-07-22
 - **Google cập nhật dòng Gemini Flash:** Google DeepMind phát hành ba mô hình mới: Gemini 3.6 Flash, 3.5 Flash-Lite và 3.5 Flash Cyber. Gemini 3.6 Flash giảm lượng token đầu ra tới 17% so với bản 3.5 Flash (và giảm tới 65% trên một số benchmark như DeepSWE), giúp hạ giá thành đáng kể. Gemini 3.5 Flash-Lite đạt tốc độ 350 token/giây, tối ưu cho độ trễ thấp. Gemini 3.5 Flash Cyber là phiên bản chuyên biệt được tinh chỉnh để tìm và sửa lỗi bảo mật, cung cấp giới hạn cho chính phủ và đối tác tin cậy. Đáng chú ý, Google vẫn chưa tung ra bản cập nhật cho dòng flagship Gemini Pro (vốn chưa được cập nhật từ tháng 2), trong khi các đối thủ đã liên tục ra mắt GPT-5.5/5.6 (OpenAI) và Claude Opus 4.8/Sonnet 5/[[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Fable 5]] (Anthropic).
 - **poolside ra mắt Laguna S 2.1:** Mô hình hỗn hợp chuyên gia (MoE) có tổng dung lượng tham số 118B (kích hoạt 8B tham số mỗi token), hỗ trợ cửa sổ ngữ cảnh lên tới 1M token ở cả chế độ suy nghĩ (thinking) và không suy nghĩ. Mô hình hoàn thành huấn luyện và ra mắt trong chưa đầy 9 tuần, đạt kết quả cạnh tranh với các mô hình lớn hơn nhiều lần trên các benchmark lập trình dài hạn như Terminal-Bench 2.1 và SWE-Bench Multilingual.
 - **Dân chủ hóa AI với mô hình ngôn ngữ nhỏ (SLM):** Nghiên cứu đánh giá 9 mô hình nguồn mở có kích thước từ 135M đến 3B tham số trên benchmark 16 chủ đề cho thấy Qwen Coder 3B dẫn đầu với độ chính xác 75,67%, theo sau là Qwen2.5 1.5B (67,10%). Việc áp dụng quy trình tinh chỉnh hiệu quả tham số (PEFT) sử dụng định dạng lượng tử hóa 4-bit NF4 với các bộ điều hợp DoRA/[[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|LoRA]] trên ngân sách phần cứng một GPU [[NVIDIA]] L4 giúp cải thiện đáng kể hiệu năng của các mô hình nhỏ (Qwen Coder 3B tăng thêm 26,85 điểm), mở ra cơ hội triển khai AI cục bộ cho các tổ chức có tài nguyên hạn chế.
-
 ---
+- **Sự trỗi dậy của [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Kimi K3]]**: Moonshot AI công bố [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI|Kimi K3]], dù vẫn đi sau Claude Fable 5 và [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|GPT-5.6 Sol]] nhưng đã vượt qua nhiều mô hình thử nghiệm khác, đạt hiệu suất cấp biên giới (frontier-level). Đánh giá độc lập từ Arena.ai và Vals AI xác nhận năng lực cạnh tranh của Kimi. Sự kiện này trùng với bài phát biểu của Chủ tịch [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Tập Cận Bình]] tại Hội nghị AI Thế giới ở Thượng Hải, làm dấy lên lo ngại về vị thế công nghệ của Mỹ.
+- **Phản ứng của thị trường và chính trị**: Phố Wall phản ứng tiêu cực khi chỉ số Nasdaq giảm khoảng 1% vào thứ Sáu do nhà đầu tư bán tháo cổ phiếu chip (như [[NVIDIA]]). Cựu Giám đốc AI của chính quyền Trump, [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|David Sacks]], chỉ trích Mỹ đang tự trói chân mình bằng các tranh cãi chính trị trong khi Trung Quốc tiến nhanh. Bối cảnh này diễn ra sau cuộc chiến thuế quan của Trump và các lo ngại an ninh quốc gia liên quan đến Anthropic.
+- **Đột phá toán học của GPT-5.6**: GPT-5.6 Sol đã sử dụng một prompt để thu hẹp khoảng cách 30 năm trong lĩnh vực tối ưu hóa lồi, dựa trên công bố chứng minh CDC của OpenAI.
+- **Claude Fable 5 đối đầu GPT-5.6 Sol**: Trong thử nghiệm với bài toán tối ưu hóa NP-hard (bài toán thiết kế mạng cáp sợi quang KIRO từ năm 2018), Claude Fable 5 tỏ ra cực kỳ xuất sắc, tạo ra giải pháp tốt nhất và có tính nhất quán cao. Chế độ `/goal` của các mô hình này không phải là chiếc đũa thần "try harder" mà thay đổi vòng lặp kiểm soát và đường dẫn tìm kiếm, đôi khi mang lại kết quả tốt hơn nhưng đôi khi lại khiến ý tưởng tồi tệ có thêm thời gian phát triển.
 
-## Nguồn (6)
+## Nguồn (9)
 - [[2026-07-21_radar_Kimi_K3_Is_Competitive_with_Fa|Kimi K3 Is Competitive with Fable; Kimi K3 and Fable Is SoTA]] · [link](https://fireworks.ai/blog/kimik3-fable) · 📅 Tue, 21 Jul 2026 22:35:24 +0000
 - [[2026-07-21_radar_Laguna_S_21|Laguna S 2.1]] · [link](https://poolside.ai/blog/introducing-laguna-s-2-1) · 📅 Tue, 21 Jul 2026 17:17:06 +0000
 - [[2026-07-21_radar_Google_releases_three_new_Gemi|Google releases three new Gemini models — but no 3.5 Pro]] · [link](https://techcrunch.com/2026/07/21/google-releases-three-new-gemini-models-but-no-3-5-pro/) · 📅 Tue, 21 Jul 2026 17:11:50 +0000
 - [[2026-07-21_radar_US_threatens_sanctions_against|US threatens sanctions against Chinese AI models over IP theft]] · [link](https://techcrunch.com/2026/07/21/us-threatens-sanctions-against-chinese-ai-models-over-ip-theft/) · 📅 Tue, 21 Jul 2026 15:37:05 +0000
 - [[2026-07-21_radar_Gemini_36_Flash_35_Flash-Lite_|Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber]] · [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/) · 📅 Tue, 21 Jul 2026 15:17:16 +0000
 - [[2026-07-21_radar_Democratizing_AI_with_Small_La|Democratizing AI with Small Language Models: Structured Benchmarking and Parameter-Efficient Fine-Tuning for Local Deployment]] · [link](https://arxiv.org/abs/2607.16202) · 📅 Tue, 21 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Kimi_Threat_or_menace|Kimi: Threat or menace?]] · [link](https://techcrunch.com/2026/07/18/kimi-threat-or-menace/) · 📅 Sat, 18 Jul 2026 18:51:07 +0000
+- [[2026-07-18_radar_GPT-56_used_a_prompt_to_close_|GPT-5.6 used a prompt to close a 30-year gap in convex optimization]] · [link](https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a/) · 📅 Sat, 18 Jul 2026 13:00:52 +0000
+- [[2026-07-18_radar_Fable_5_vs_GPT-56_Sol_on_an_NP|Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?]] · [link](https://charlesazam.com/blog/fable-5-gpt-5-6-sol-goal/) · 📅 Sat, 18 Jul 2026 11:00:29 +0000

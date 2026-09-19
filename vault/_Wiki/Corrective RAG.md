@@ -31,7 +31,7 @@ Liên quan: [[Self-RAG]], [[FLARE]], [[Agentic RAG]].
 
 ## Liên quan
 - [[RAG Research Links Collection]]
-- [[Retrieval-Augmented Generation]]
+- [[Retrieval Augmented Generation]]
 - [[Multimodal RAG]]
 - [[GraphRAG-Bench]]
 - [[Naive RAG]]

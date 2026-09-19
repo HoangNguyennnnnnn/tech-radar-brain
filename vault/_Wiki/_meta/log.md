@@ -4930,3 +4930,23 @@ orphan=5 broken=1 stale=0
 
 ## [2026-09-19] lint | 459 trang
 orphan=5 broken=1 stale=0
+
+## [2026-09-19] repair | 194 trang · gỡ 0 file lạ
+
+## [2026-09-19] update | Retrieval Augmented Generation
+→ merged (13 nguồn)
+
+## [2026-09-19] merge | Retrieval-Augmented Generation
+→ gộp vào [[Retrieval Augmented Generation]], redirect 37 link
+
+## [2026-09-19] update | So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA
+→ merged (1 nguồn)
+
+## [2026-09-19] merge | Các phương pháp Nén Ngữ cảnh và So sánh SOTA
+→ gộp vào [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]], redirect 5 link
+
+## [2026-09-19] update | Templater Daily Note và Quy trình Trích xuất Dữ liệu
+→ merged (1 nguồn)
+
+## [2026-09-19] merge | Templater Daily Note Date Function
+→ gộp vào [[Templater Daily Note và Quy trình Trích xuất Dữ liệu]], redirect 1 link

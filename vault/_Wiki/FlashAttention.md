@@ -10,6 +10,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Thuật toán tối ưu hóa cơ chế attention bằng cách phân mảnh tính toán trên SRAM của GPU, giúp tăng tốc huấn luyện mà vẫn đảm bảo độ chính xác."
+aliases: []
 ---
 
 # FlashAttention

@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp tăng tốc truy hồi quy mô lớn bằng cách kết hợp rút gọn danh sách (shortlisting) và xếp hạng lại (re-ranking) dựa trên Matryoshka Representations."
+aliases: []
 ---
 
 # Adaptive Retrieval (MRL)

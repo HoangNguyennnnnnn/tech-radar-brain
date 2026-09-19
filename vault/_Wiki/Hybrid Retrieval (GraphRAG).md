@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
+aliases: []
 ---
 
 # Hybrid Retrieval (GraphRAG)

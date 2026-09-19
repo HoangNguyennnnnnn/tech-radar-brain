@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Các giải pháp mở rộng xây dựng trên Layer 1 nhằm tăng tốc độ xử lý giao dịch và giảm phí mà vẫn đảm bảo tính bảo mật."
+aliases: []
 ---
 
 # Layer 2

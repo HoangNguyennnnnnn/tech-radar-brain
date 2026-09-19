@@ -14,7 +14,7 @@ updated: '2026-09-18'
 
 # Bản đồ — Các biến thể RAG SOTA
 
-Tổng quan phân loại các kiến trúc [[Retrieval-Augmented Generation]], từ [[Naive RAG]] tuyến tính đến các mô hình [[Modular RAG]], [[Agentic RAG]] và [[Multimodal RAG]] tích hợp đa phương thức.
+Tổng quan phân loại các kiến trúc [[Retrieval Augmented Generation]], từ [[Naive RAG]] tuyến tính đến các mô hình [[Modular RAG]], [[Agentic RAG]] và [[Multimodal RAG]] tích hợp đa phương thức.
 
 ## Tiến trình Phát triển Kiến trúc RAG
 

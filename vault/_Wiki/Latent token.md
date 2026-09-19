@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Các nhúng liên tục đại diện cho các khối token đầu vào đã được nén, đóng vai trò là ngữ cảnh cô đọng cho bộ giải mã LLM."
+aliases: []
 ---
 
 # Latent token

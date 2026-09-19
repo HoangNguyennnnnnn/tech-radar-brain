@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: ["Khả năng di động của dữ liệu"]
 ---
 
 # Data Portability

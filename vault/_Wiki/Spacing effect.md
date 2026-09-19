@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Hiệu ứng tâm lý học chứng minh việc phân bổ thời gian ôn tập thay vì học dồn giúp cải thiện đáng kể khả năng ghi nhớ thông tin."
+aliases: ["Hiệu ứng giãn cách"]
 ---
 
 # Spacing effect

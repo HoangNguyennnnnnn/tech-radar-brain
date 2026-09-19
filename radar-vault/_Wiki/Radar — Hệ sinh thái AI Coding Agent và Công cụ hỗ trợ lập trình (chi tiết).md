@@ -3,12 +3,12 @@ type: note
 tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
 updated: 2026-09-19
 status: draft
-source_count: 44
+source_count: 59
 ---
 
 # Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] · 44 nguồn · 🗓 2026-09-19
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]] · 59 nguồn · 🗓 2026-09-19
 
 ## Tổng hợp đầy đủ
 
@@ -29,8 +29,19 @@ source_count: 44
 ---
 Hệ sinh thái AI Agent đang chuyển dịch từ các mô hình chat đơn thuần sang các "Agent" có khả năng thực thi tác vụ thực tế (coding, chỉnh sửa video, quản lý dự án). Các dự án như **LeanCTX** giúp tối ưu hóa chi phí token bằng cách nén ngữ cảnh cục bộ. Về mặt bảo mật, **ADR** (từ Uber) và **Destructive Command Guard** cung cấp các lớp bảo vệ, giám sát và chặn các lệnh nguy hiểm trước khi chúng được thực thi trên hệ thống. Ngoài ra, các công cụ như **LoopX** hay **Plano** đóng vai trò là "control plane" để quản lý các tác vụ dài hạn, đảm bảo tính ổn định và khả năng phục hồi khi Agent làm việc.
 Các công cụ lập trình đang chuyển dịch mạnh mẽ sang mô hình "Agent-first". Các nền tảng như Proliferate hay Superset cho phép lập trình viên chạy nhiều agent cùng lúc, mỗi agent có môi trường làm việc riêng biệt để tránh xung đột. Để quản lý hiệu quả, các kho lưu trữ như `awesome-agent-skills` hay `buildwithclaude` cung cấp hàng ngàn kỹ năng (skills) và lệnh (commands) đã được kiểm chứng. Đặc biệt, các dự án như `book-to-skill` hay `context-mode` tập trung vào việc nén dữ liệu và tối ưu hóa ngữ cảnh, giúp AI không bị "quên" hoặc "ảo tưởng" khi xử lý các dự án lớn. Giao thức MCP đóng vai trò là "hệ thần kinh" kết nối các agent với dữ liệu bên ngoài một cách bảo mật và chuẩn hóa.
+[[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]] (5) tự định vị là một "Agent Operating System" mã nguồn mở, tập trung vào các agent tự động hoạt động 24/7.
+Claude Code (6, 17, 55, 56) và các dự án liên quan như [[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]] (6), Agent Skills (37), LibreChat (17), Hyperresearch (56) đang định hình lại cách các nhà phát triển tương tác với AI để viết mã. [[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]] cung cấp 67 kỹ năng chuyên biệt cho các nhà phát triển full-stack. Agent Skills là kho kỹ năng an toàn và đã được xác minh cho các agent lập trình chuyên nghiệp. LibreChat là một bản sao ChatGPT nâng cao với các tính năng agentic. Hyperresearch biến Claude Code thành một agent nghiên cứu sâu. System Prompts Leaks (55) cung cấp các prompt hệ thống bị rò rỉ từ các mô hình AI lớn.
+Atlas (10) cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình, theo dõi thay đổi và truy vấn chúng.
+ZeroClaw (30) là một trợ lý AI cá nhân tự động, có thể triển khai ở bất kỳ đâu.
+PentAGI (48) là hệ thống AI Agent tự động cho các tác vụ kiểm thử thâm nhập.
+[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]] (34) đọc nhật ký phiên AI cục bộ và biến chúng thành thông tin chi tiết có thể hành động, giúp phân tích việc sử dụng trợ lý AI.
+Orca (47) là một "AI Orchestrator" cho phép chạy nhiều agent lập trình song song.
+Agent-Native (54) là một framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp.
+OpenCodeReview (40) là công cụ đánh giá mã nguồn AI, có khả năng tạo bình luận chi tiết ở cấp độ dòng mã.
+Gemini Skills (52) cung cấp các kỹ năng cho API [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], SDK và tương tác mô hình/agent.
+Background Agents (44) cung cấp một hệ thống coding agent chạy nền, có thể truy cập môi trường phát triển đầy đủ và tích hợp với nhiều nền tảng.
 
-## Nguồn (44)
+## Nguồn (59)
 - [[2026-08-19_radar_memvidmemvid|memvid/memvid]] · [link](https://github.com/memvid/memvid)
 - [[2026-08-18_radar_santifercareer-ops|santifer/career-ops]] · [link](https://github.com/santifer/career-ops)
 - [[2026-08-18_radar_akitaonrailsai-memory|akitaonrails/ai-memory]] · [link](https://github.com/akitaonrails/ai-memory)
@@ -75,3 +86,18 @@ Các công cụ lập trình đang chuyển dịch mạnh mẽ sang mô hình "A
 - [[2026-08-23_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 - [[2026-08-22_radar_mksglucontext-mode|mksglu/context-mode]] · [link](https://github.com/mksglu/context-mode)
 - [[2026-08-22_radar_googleadk-samples|google/adk-samples]] · [link](https://github.com/google/adk-samples)
+- [[2026-09-17_radar_RightNow-AIopenfang|RightNow-AI/openfang]] · [link](https://github.com/RightNow-AI/openfang)
+- [[2026-09-17_radar_Jeffallanclaude-skills|Jeffallan/claude-skills]] · [link](https://github.com/Jeffallan/claude-skills)
+- [[2026-09-17_radar_pacifioatlas|pacifio/atlas]] · [link](https://github.com/pacifio/atlas)
+- [[2026-09-16_radar_rlaopeoh-my-hermes|rlaope/oh-my-hermes]] · [link](https://github.com/rlaope/oh-my-hermes)
+- [[2026-09-16_radar_danny-avilaLibreChat|danny-avila/LibreChat]] · [link](https://github.com/danny-avila/LibreChat)
+- [[2026-09-15_radar_zeroclaw-labszeroclaw|zeroclaw-labs/zeroclaw]] · [link](https://github.com/zeroclaw-labs/zeroclaw)
+- [[2026-09-15_radar_microsoftAI-Engineering-Coach|microsoft/AI-Engineering-Coach]] · [link](https://github.com/microsoft/AI-Engineering-Coach)
+- [[2026-09-15_radar_tech-leads-clubagent-skills|tech-leads-club/agent-skills]] · [link](https://github.com/tech-leads-club/agent-skills)
+- [[2026-09-15_radar_alibabaopen-code-review|alibaba/open-code-review]] · [link](https://github.com/alibaba/open-code-review)
+- [[2026-09-15_radar_ColeMurraybackground-agents|ColeMurray/background-agents]] · [link](https://github.com/ColeMurray/background-agents)
+- [[2026-09-14_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
+- [[2026-09-14_radar_vxcontrolpentagi|vxcontrol/pentagi]] · [link](https://github.com/vxcontrol/pentagi)
+- [[2026-09-14_radar_google-geminigemini-skills|google-gemini/gemini-skills]] · [link](https://github.com/google-gemini/gemini-skills)
+- [[2026-09-14_radar_BuilderIOagent-native|BuilderIO/agent-native]] · [link](https://github.com/BuilderIO/agent-native)
+- [[2026-09-14_radar_asgeirtjsystem_prompts_leaks|asgeirtj/system_prompts_leaks]] · [link](https://github.com/asgeirtj/system_prompts_leaks)

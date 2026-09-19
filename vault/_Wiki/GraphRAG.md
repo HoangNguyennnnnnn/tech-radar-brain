@@ -28,7 +28,7 @@ Phương pháp kết hợp giữa [[Knowledge Graph|Đồ thị tri thức]] và
 
 ## Nguyên lý hoạt động và Cấu trúc
 
-GraphRAG là sự kết hợp chặt chẽ giữa [[Knowledge Graph]] ([[Knowledge Graph|Đồ thị tri thức]]) và [[Retrieval-Augmented Generation]], giải quyết triệt để các hạn chế của [[RAG truyền thống]]. Trong khi phương pháp [[RAG truyền thống]] chỉ đơn thuần chia nhỏ văn bản phẳng thành các chunk, lưu vector và thực hiện so khớp độ tương đồng theo [[Cosine similarity]], cách tiếp cận này thường gặp khó khăn lớn đối với các câu hỏi mang tính tổng quát hoặc câu hỏi cần liên kết nhiều thực thể cách xa nhau, hay còn gọi là [[Multi-hop Question Answering (QA)]].
+GraphRAG là sự kết hợp chặt chẽ giữa [[Knowledge Graph]] ([[Knowledge Graph|Đồ thị tri thức]]) và [[Retrieval Augmented Generation]], giải quyết triệt để các hạn chế của [[RAG truyền thống]]. Trong khi phương pháp [[RAG truyền thống]] chỉ đơn thuần chia nhỏ văn bản phẳng thành các chunk, lưu vector và thực hiện so khớp độ tương đồng theo [[Cosine similarity]], cách tiếp cận này thường gặp khó khăn lớn đối với các câu hỏi mang tính tổng quát hoặc câu hỏi cần liên kết nhiều thực thể cách xa nhau, hay còn gọi là [[Multi-hop Question Answering (QA)]].
 
 Để khắc phục, GraphRAG vận dụng [[Large Language Model]] để đọc qua tài liệu, thực hiện [[Entity-Relation Extraction]] nhằm trích xuất cấu trúc thông tin dưới dạng các Thực thể (Nodes) và Mối quan hệ (Edges). Các thành phần này sau đó được kết nối lại thành một mạng lưới tri thức toàn diện. 
 

@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Hệ thống AI Agent sử dụng các ngữ cảnh dài đã nén (latent tokens) để xử lý hiệu quả các tác vụ dài hạn mà không bị quá tải dữ liệu."
+aliases: ["Hệ thống tác nhân với ngữ cảnh tiềm ẩn"]
 ---
 
 # Agentic System with Latent Context

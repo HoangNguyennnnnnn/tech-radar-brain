@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Nhóm kỹ thuật cho phép LLM tự kiểm tra, đánh giá và sửa đổi phản hồi của chính mình nhằm nâng cao độ chính xác và giảm thiểu Hallucination."
+aliases: ["Tự xác minh"]
 ---
 
 # Self-verification (LLM)

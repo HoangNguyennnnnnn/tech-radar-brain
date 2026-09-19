@@ -38,4 +38,4 @@ updated: '2026-07-24'
 
 Cập nhật 2026-06-21: Thêm bản đồ chuyên sâu về các biến thể RAG SOTA tại [[Bản đồ — Các biến thể RAG SOTA]], bao gồm: [[Modular RAG]], [[Self-RAG]], [[FLARE]], [[Corrective RAG]], [[Agentic RAG]], và các hướng nghiên cứu mới ([[RAG-RL]], [[Stable-RAG]], [[RAG-MCP]], [[MASS-RAG]], [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]], [[A-RAG]], MRAG, [[GFM-RAG]]).
 
-Tổng quan hệ sinh thái các framework và cơ sở dữ liệu hỗ trợ kỹ thuật [[Retrieval-Augmented Generation]].
+Tổng quan hệ sinh thái các framework và cơ sở dữ liệu hỗ trợ kỹ thuật [[Retrieval Augmented Generation]].

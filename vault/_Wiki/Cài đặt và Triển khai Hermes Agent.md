@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Hướng dẫn chi tiết quy trình cài đặt, cấu hình môi trường Python 3.11 và thiết lập kho lưu trữ Git cho Hermes Agent trên Windows và Linux."
+aliases: ["Hermes Agent installation"]
 ---
 
 # Cài đặt và Triển khai Hermes Agent

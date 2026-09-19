@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp nén KV Cache phụ thuộc vào prompt, giúp giảm dấu chân bộ nhớ nhưng hạn chế khả năng tái sử dụng cache trong hội thoại đa lượt."
+aliases: []
 ---
 
 # SnapKV

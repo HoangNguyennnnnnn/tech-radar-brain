@@ -58,7 +58,7 @@ updated: '2026-09-17'
 - [[2026-09-04_radar_shaxiuXianyuAutoAgent|shaxiu/XianyuAutoAgent]] · [link](https://github.com/shaxiu/XianyuAutoAgent)
 
 ## Liên quan
-- [[Radar — Công cụ và Nền tảng Lập trình & Tự động hóa AI]]
+- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]
 - [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm (chi tiết)]]

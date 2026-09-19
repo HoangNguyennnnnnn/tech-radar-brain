@@ -32,5 +32,5 @@ Hệ sinh thái nghiên cứu ghi nhận sự đóng góp của nhiều mô hìn
 
 ## Liên quan
 - [[Tài liệu Tham khảo và Hệ sinh thái SOTA liên quan]]
-- [[Các phương pháp Nén Ngữ cảnh và So sánh SOTA]]
+- [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]

@@ -8,9 +8,8 @@ sources: []
 status: draft
 summary: Hồ sơ tổng hợp mối quan tâm/cách nghĩ/dự án của chủ nhân, tiêm vào câu trả
   lời để AI 'trở thành' chủ nhân.
-tags:
-- type/concept
-type: concept
+tags: ["type/guide", "domain/dev"]
+type: "guide"
 updated: '2026-07-12'
 ---
 

@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Thành phần trong Online WiCER sử dụng regression head để đánh giá giá trị biên của thông tin trước khi ghim vào wiki."
+aliases: []
 ---
 
 # State-aware Marginal Regret Scorer

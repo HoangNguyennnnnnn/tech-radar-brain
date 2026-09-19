@@ -9,6 +9,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: ["Phân loại Agentic RAG"]
 ---
 
 # Agentic RAG Taxonomy

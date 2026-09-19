@@ -43,3 +43,4 @@ Khả năng trực quan hóa [[Knowledge Graph|đồ thị tri thức]] (Graph V
 - [[LLM Wiki Compiler]]
 - [[Công cụ và Thực thi LLM Wiki]]
 - [[LLM Wiki App (lucasastorian)]]
+- [[Deno Desktop]] — cách khác đóng gói ứng dụng web thành app desktop (thay cho Tauri v2)

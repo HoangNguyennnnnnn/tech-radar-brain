@@ -32,5 +32,5 @@ Trong mảng giáo dục, **everyone-can-use-english** (Enjoy) (32) tận dụng
 - [[2026-08-11_radar_HKUDSDeepTutor|HKUDS/DeepTutor]] · [link](https://github.com/HKUDS/DeepTutor)
 
 ## Liên quan
-- [[Radar — Mô phỏng Vật lý và Lĩnh vực chuyên biệt]]
+- [[Radar — Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính]]
 - [[Radar — Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính]]

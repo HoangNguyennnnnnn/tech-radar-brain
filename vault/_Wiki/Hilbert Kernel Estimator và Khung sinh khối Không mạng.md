@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp dự báo thuần dữ liệu, tất định và không tham số, giúp loại bỏ các 'hộp đen' mạng nơ-ron trong công nghệ tạo sinh."
+aliases: ["Hilbert generative framework"]
 ---
 
 # Hilbert Kernel Estimator và Khung sinh khối Không mạng

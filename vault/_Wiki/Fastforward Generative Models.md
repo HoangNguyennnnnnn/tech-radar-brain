@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Nhóm mô hình sinh tích hợp gia tốc giải phương trình vi phân vào mục tiêu huấn luyện để tạo mẫu trong rất ít bước hoặc 1 bước (1-NFE)."
+aliases: []
 ---
 
 # Fastforward Generative Models

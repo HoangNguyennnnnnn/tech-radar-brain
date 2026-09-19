@@ -10,6 +10,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: []
 ---
 
 # A-RAG
@@ -32,7 +33,7 @@ A-RAG đại diện cho một bước tiến quan trọng hướng tới việc 
 - [[Advanced RAG]]
 - [[RAG-RL]]
 - [[MASS-RAG]]
-- [[Retrieval-Augmented Generation]]
+- [[Retrieval Augmented Generation]]
 - [[FLARE]]
 - [[Hermes Agent]]
 - [[A-MEM (Agentic Memory)]]

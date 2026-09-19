@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Các mạng lưới Blockchain cơ sở nơi các giao dịch được xác nhận và hoàn tất trực tiếp trên chuỗi chính."
+aliases: []
 ---
 
 # Layer 1

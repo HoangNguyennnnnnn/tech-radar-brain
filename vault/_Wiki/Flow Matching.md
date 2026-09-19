@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp học trường vận tốc để mô hình hóa sự chuyển dịch giữa phân phối tiền nghiệm và phân phối dữ liệu đích."
+aliases: []
 ---
 
 # Flow Matching

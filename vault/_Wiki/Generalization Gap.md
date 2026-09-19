@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Sự khác biệt về hiệu suất của mô hình giữa dữ liệu huấn luyện và dữ liệu mới hoặc dữ liệu ngoài phân phối (OOD)."
+aliases: ["Khoảng cách tổng quát hóa"]
 ---
 
 # Generalization Gap

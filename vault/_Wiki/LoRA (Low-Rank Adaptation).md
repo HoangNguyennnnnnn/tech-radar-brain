@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kỹ thuật tinh chỉnh hiệu quả tham số cho LLM bằng cách thêm các ma trận hạng thấp vào trọng số, giúp tiết kiệm tài nguyên huấn luyện."
+aliases: ["LoRA"]
 ---
 
 # LoRA (Low-Rank Adaptation)

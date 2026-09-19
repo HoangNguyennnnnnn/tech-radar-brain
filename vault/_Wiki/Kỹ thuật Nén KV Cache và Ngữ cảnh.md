@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tổng hợp các phương pháp tối ưu hóa bộ nhớ như nén KV Cache và nén ngữ cảnh thông qua các thuật toán và giải pháp phần cứng/phần mềm."
+aliases: []
 ---
 
 # Kỹ thuật Nén KV Cache và Ngữ cảnh

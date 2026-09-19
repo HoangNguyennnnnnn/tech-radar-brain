@@ -35,6 +35,6 @@ updated: '2026-08-07'
 - [[2026-08-06_radar_czlonkowskin8n-mcp|czlonkowski/n8n-mcp]] · [link](https://github.com/czlonkowski/n8n-mcp)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP) (chi tiết)]]
-- [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol) (chi tiết)]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent (chi tiết)]]

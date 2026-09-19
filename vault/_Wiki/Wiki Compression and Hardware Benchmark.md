@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Đánh giá hiệu suất nén wiki và các cấu hình phần cứng như Apple M4 Pro, NVIDIA RTX 4090 và AWS Inferentia2."
+aliases: []
 ---
 
 # Wiki Compression and Hardware Benchmark

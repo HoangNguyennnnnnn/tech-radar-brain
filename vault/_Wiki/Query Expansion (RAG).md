@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kỹ thuật tiền xử lý trong Advanced RAG nhằm mở rộng truy vấn bằng từ đồng nghĩa hoặc khái niệm liên quan để tăng khả năng tìm thấy tài liệu."
+aliases: ["Mở rộng truy vấn"]
 ---
 
 # Query Expansion (RAG)
@@ -31,7 +32,7 @@ Nếu truy vấn là "tác động của biến đổi khí hậu", Query Expans
 Bằng cách mở rộng truy vấn, hệ thống [[Retrieval Augmented Generation]] có cơ hội cao hơn để khớp với các tài liệu có liên quan trong [[Knowledge base|cơ sở tri thức]], ngay cả khi chúng không sử dụng chính xác các từ ngữ trong truy vấn gốc.
 
 ## Liên quan
-- [[Retrieval-Augmented Generation]]
+- [[Retrieval Augmented Generation]]
 - [[Knowledge Graph]]
 - [[Self-RAG]]
 - [[RAG-MCP]]

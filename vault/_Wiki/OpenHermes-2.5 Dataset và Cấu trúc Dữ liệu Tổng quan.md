@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tổng quan về bộ dữ liệu OpenHermes-2.5, bao gồm quy mô, thành phần tập huấn và các thông số kỹ thuật trên Hugging Face."
+aliases: ["OpenHermes-2.5"]
 ---
 
 # OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan

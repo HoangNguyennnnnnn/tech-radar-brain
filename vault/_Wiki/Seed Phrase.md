@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Cụm từ khôi phục gồm 12 hoặc 24 từ dùng để bảo mật và lấy lại quyền truy cập vào ví tiền mã hóa."
+aliases: ["Seed recovery phrase"]
 ---
 
 # Seed Phrase

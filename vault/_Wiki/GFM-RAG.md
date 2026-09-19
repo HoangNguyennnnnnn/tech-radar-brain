@@ -18,6 +18,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
+aliases: ["Graph Foundation Model for Graph Retrieval"]
 ---
 
 # GFM-RAG

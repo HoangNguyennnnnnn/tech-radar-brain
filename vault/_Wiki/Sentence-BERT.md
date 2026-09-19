@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-23'
 summary: "Kiến trúc sửa đổi từ BERT sử dụng pooling để tạo ra các vector câu dày đặc, hỗ trợ hiệu quả cho Semantic Search và RAG."
+aliases: ["SBERT"]
 ---
 
 # Sentence-BERT

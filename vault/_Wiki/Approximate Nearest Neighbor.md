@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Thuật toán tìm kiếm điểm dữ liệu gần đúng trong không gian đa chiều, giúp tăng tốc độ truy xuất cho các Vector Database và Semantic Search."
+aliases: []
 ---
 
 # Approximate Nearest Neighbor

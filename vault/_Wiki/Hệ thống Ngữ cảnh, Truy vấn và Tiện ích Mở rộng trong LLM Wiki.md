@@ -9,6 +9,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Cấu hình cửa sổ ngữ cảnh, phân bổ ngân sách token và các tính năng truy xuất trong hệ thống LLM Wiki."
+aliases: []
 ---
 
 # Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki

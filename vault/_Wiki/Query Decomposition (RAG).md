@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kỹ thuật phân rã truy vấn phức tạp thành các sub-query đơn giản hơn để cải thiện khả năng truy xuất và bao phủ thông tin trong RAG."
+aliases: ["Phân rã truy vấn"]
 ---
 
 # Query Decomposition (RAG)

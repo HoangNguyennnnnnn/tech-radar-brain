@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Framework suy luận hiệu suất cao cho LLM, tối ưu hóa khả năng mở rộng và tương thích tốt với các phương pháp nén soft-token như LCLMs."
+aliases: []
 ---
 
 # SGLang

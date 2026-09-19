@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Phương pháp giảm kích thước ngữ cảnh đầu vào cho LLM nhằm giải quyết nút thắt bộ nhớ và độ trễ của KV Cache trong quá trình suy luận ngữ cảnh dài."
+aliases: []
 ---
 
 # Nén ngữ cảnh end-to-end

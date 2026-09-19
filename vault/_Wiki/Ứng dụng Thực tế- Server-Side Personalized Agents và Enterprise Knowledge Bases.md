@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Các kịch bản ứng dụng của Latent Context Compilation trong tác nhân cá nhân hóa, cơ sở tri thức doanh nghiệp và kiến trúc Local-First."
+aliases: []
 ---
 
 # Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases

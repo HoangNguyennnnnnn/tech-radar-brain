@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tech Stack Ups là nguồn bài viết so sánh giữa GLM 5.2 và Opus."
+aliases: []
 ---
 
 # Tech Stack Ups

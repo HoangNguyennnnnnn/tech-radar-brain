@@ -48,6 +48,6 @@ updated: '2026-08-06'
 - [[2026-08-05_radar_PostHogposthog|PostHog/posthog]] · [link](https://github.com/PostHog/posthog)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Model Context Protocol (MCP)]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]

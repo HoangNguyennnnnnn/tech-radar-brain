@@ -18,7 +18,7 @@ Truy xuất thông tin (Information Retrieval - IR) là khoa học và tác vụ
 
 ## Khái niệm và Mục tiêu Tổng quan
 
-Truy xuất thông tin (Information retrieval) là khoa học và tác vụ tập trung vào việc xác định và trích xuất các tài nguyên hệ thống thông tin có liên quan trực tiếp đến một nhu cầu thông tin cụ thể (Information need) như được mô tả trong [[Retrieval-Augmented Generation]] hay Information retrieval. Nhu cầu thông tin này thường được cụ thể hóa dưới dạng một truy vấn tìm kiếm (Search query) [[2WikiMultiHopQA (Benchmark)]].
+Truy xuất thông tin (Information retrieval) là khoa học và tác vụ tập trung vào việc xác định và trích xuất các tài nguyên hệ thống thông tin có liên quan trực tiếp đến một nhu cầu thông tin cụ thể (Information need) như được mô tả trong [[Retrieval Augmented Generation]] hay Information retrieval. Nhu cầu thông tin này thường được cụ thể hóa dưới dạng một truy vấn tìm kiếm (Search query) [[2WikiMultiHopQA (Benchmark)]].
 
 Trong phạm vi Document retrieval, các truy vấn này có thể được xây dựng dựa trên lập chỉ mục toàn văn (full-text indexing) hoặc các phương pháp lập chỉ mục dựa trên nội dung khác nhằm khai thác tối ưu các cơ sở dữ liệu văn bản [[4-Signal Relevance Model]].
 

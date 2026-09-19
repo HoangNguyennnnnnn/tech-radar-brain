@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Tập hợp các tài liệu tham khảo và công trình học thuật liên quan đến khung làm việc BatchWiCER."
+aliases: []
 ---
 
 # BatchWiCER and Academic References

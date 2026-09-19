@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Plugin Obsidian cho phép chạy truy vấn trên frontmatter của trang để tạo ra các bảng và danh sách động."
+aliases: []
 ---
 
 # Dataview

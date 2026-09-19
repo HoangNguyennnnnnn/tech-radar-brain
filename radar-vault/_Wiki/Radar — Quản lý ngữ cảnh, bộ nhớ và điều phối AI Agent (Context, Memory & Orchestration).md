@@ -42,5 +42,5 @@ updated: '2026-08-23'
 
 ## Liên quan
 - [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent (chi tiết)]]
-- [[Radar — Cơ sở dữ liệu Context và Quản lý Bộ nhớ cho AI]]
+- [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]]
 - [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]]

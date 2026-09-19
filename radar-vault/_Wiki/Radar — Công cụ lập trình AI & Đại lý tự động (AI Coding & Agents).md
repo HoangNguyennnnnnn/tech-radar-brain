@@ -44,7 +44,7 @@ updated: '2026-09-06'
 - [[Radar — Công cụ Lập trình AI và Coding Agents]]
 - [[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI]]
 - [[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo]]
-- [[Radar — Công cụ & Khung phát triển AI Agent cho Lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết)]]

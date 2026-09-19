@@ -8,6 +8,7 @@ tags:
 type: concept
 updated: '2026-09-18'
 summary: "Trang tổng hợp các liên kết nghiên cứu quan trọng về hệ sinh thái RAG và các biến thể hiện đại như RAG-RL, Stable-RAG, RAG-MCP."
+aliases: []
 ---
 
 # RAG Research Links Collection

@@ -10,6 +10,7 @@ tags:
 type: concept
 updated: '2026-07-24'
 summary: "Kiến trúc mạng nơ-ron sử dụng bộ định tuyến để điều hướng token đến các chuyên gia phù hợp, giúp mở rộng tham số mà không tăng chi phí tính toán."
+aliases: ["MoE"]
 ---
 
 # Mixture of Experts

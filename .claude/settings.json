@@ -1,4 +1,13 @@
 {
+  "permissions": {
+    "deny": [
+      "Read(.fastembed_cache/**)",
+      "Read(.bench_wiki/**)",
+      "Read(.gitnexus/**/*.db)",
+      "Read(web/node_modules/**)",
+      "Read(web/.next/**)"
+    ]
+  },
   "mcpServers": {
     "secondbrain": {
       "type": "stdio",

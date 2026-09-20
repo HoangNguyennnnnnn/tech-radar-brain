@@ -1,4 +1,4 @@
-# Rà soát vault — 2026-09-18 → 19 (3 đợt)
+# Rà soát vault — 2026-09-18 → 19 (4 đợt)
 
 > Kết quả "setup lại vault" (sửa + dọn). Mọi thao tác gộp/đổi tên đều **chạy thử trên bản sao vault**
 > trước, chỉ áp dụng khi bản sao sạch (gate: 0 link gãy, 0 YAML hỏng). Chạy lại rà soát:
@@ -9,7 +9,7 @@
 
 | | Trước | Sau |
 |---|---|---|
-| Trang (vault + radar-vault) | 1722 | 1811 (radar +152 chủ đề nightly 09-12→19, −25 gộp) |
+| Trang (vault + radar-vault) | 1722 | 1812 (radar +152 chủ đề nightly 09-12→19, −25 gộp; +1 MOC) |
 | Link gãy · case-collision · YAML hỏng · deep-link chéo vault gãy | 0 · 0 · — · 1 | 0 · 0 · 0 · 0 |
 | `sb validate` (note raw) | 4 lỗi | 0 |
 | Concept/entity thiếu `summary` | 373 | 0 |
@@ -18,7 +18,8 @@
 | Orphan (vault · radar) | 5 · 6 | 0 · 0 |
 | Radar: note raw bị coi "nhạy cảm" oan (loại khỏi truy hồi) | 28 | 0 |
 | Radar: stub khái niệm thiếu summary/alias · provenance yếu | 16 · 11 | 0 · 0 |
-| `sb eval qa` recall trang-gold @1 · @3 · @5 | 72.7% · 95.5% · 100% | 81.8% · 95.5% · 100% |
+| `sb eval qa` recall trang-gold @1 · @3 · @5 | 72.7% · 95.5% · 100% (22 câu) | 87.5% · 100% · 100% (40 câu, gồm 18 câu khó) |
+| Hạng trang-gold @1 · MRR (40 câu, gồm 18 câu khó) | 80.0% · 0.870 | 95.0% · 0.971 |
 
 ## Đã làm
 
@@ -85,12 +86,79 @@ trùng giữa các lô (chủ đề mới giờ vào index ngay) · parser radar
 - Privacy: số thẻ kiểm độ dài theo mạng (SĐT mẫu `5511999999999` bị coi là Mastercard). Crawl dedup từ `source:`
   trong 00_Inbox → CI thôi `git add -f .radar_seen.json` (nguồn conflict mỗi lần pull).
 
+**Đợt 4 (2026-09-19) — vault dễ query nhất (đo bằng 18 câu golden KHÓ mới + bench công khai):**
+- Metadata là đầu vào truy hồi: 105 trang sửa (43 `summary` cho trang `note` tri thức, alias bản dịch/viết tắt duyệt
+  tay, 97 trang `sources` đường dẫn → `[[slug|nhãn]]`, 2 trang điều hướng đúng `type`). Alias trùng TIÊU ĐỀ trang khác
+  bị gỡ (25 trang radar, 3 chuyển về đúng chủ: WiCER, CAG, Community Detection). Alias bị loại ghi vào blocklist.
+- Search: tên + alias + summary vào BM25 và embedding; thưởng "nhắc đủ tên" (longest-match). Hạng trang-gold @1
+  80.0% → 95.0%, MRR 0.870 → 0.971 (tách công dữ liệu vs code + A/B HotpotQA/XQuAD/JSQuAD:
+  [eval/bench-name-bonus.md](eval/bench-name-bonus.md)).
+- Lỗi resolve viết tắt (`[[CoQA dataset]]` coi như link hợp lệ theo chữ cái đầu) → sửa gốc (`AliasMap.names`); lộ 48
+  link gãy thật → `fix-links` nâng cấp: 6 redirect về đúng trang, 42 gỡ thành chữ thường.
+- GPTQ: capture arXiv lấy TOÀN VĂN, chống trùng theo nguồn; note chỉ-abstract thừa đã xoá; trang GPTQ / Optimal Brain
+  Quantization (OBQ) / Post-Training Quantization viết lại từ toàn văn. MCP: capture + ingest cùng lượt.
+- Trang `auto-concept` chỉ được radar trỏ qua deep-link (Gaussian Splatting mồ côi) → MOC tự sinh `Bản đồ — Khái
+  niệm tự xây từ radar` (repair giữ cập nhật; cũng là danh sách chờ duyệt). Note radar không bị đòi summary/alias.
+
+**Đợt 5 (2026-09-20) — "wiki chỉ link wiki" + chặn 3 lỗi Gemini 3.1 Pro lặp lại:**
+- Quy ước mới (`_SCHEMA` §2.5): trang wiki KHÔNG `[[link]]` note thô. Thân trích nguồn bằng link URL GỐC,
+  `sources:` = slug trơn. Dọn: 29 link thân (GPTQ/OBQ/PTQ/AutoGPT) + 398 trang `sources` → vault cá nhân còn
+  **0** link tới `00_Inbox` (trước: 536 mục ở 396 trang). Tự động ở `write_page` + `sb wiki repair`
+  (`wiki.raw_cites_to_urls`, idempotent); note radar được miễn (danh sách `## Nguồn` là provenance bản tin).
+- `wiki_save` nhận URL trong `sources` → **tự capture** về `00_Inbox` (arXiv = toàn văn) rồi trả `next_step`
+  bắt agent đọc nguồn và viết lại trang. Root cause của "Gemini lưu AWQ mà không lưu paper".
+- `save_page` TỪ CHỐI tên trang là nguyên tiêu đề paper viết HOA (tên trang là khoá khớp link/alias/search).
+- Auto-link `evolve_neighbors` chặt lại: cosine ≥**0,62** + **mutual k-NN** (trang kia phải có trang mới trong
+  top-10 láng giềng của nó). Đo trên vault: link đúng 0,624–0,691 (hạng 2–5), link sai 0,559–0,598 (hạng 11–35)
+  → luật mới giữ GPTQ/PTQ, chặn cả 3 trang nén ngữ cảnh. Trang HUB rộng cũng không bị hút mọi trang con.
+- AWQ: capture toàn văn arXiv 2306.00978 (50 KB) → viết `AWQ (Activation-aware Weight Quantization)` từ NGUỒN
+  (bảng PPL Llama/Llama-2, $s=2$ → PPL 23,54→11,92, calibration nhỏ hơn 10×, TinyChat 3,2–3,3×); trang Gemini
+  đổi tên thành ghi chú quyết định `AWQ hay GPTQ — chọn mặc định cho model mới` (6 link redirect); gỡ 3 back-link
+  sai do auto-evolve (nén NGỮ CẢNH ≠ lượng tử hoá TRỌNG SỐ), nối đúng GPTQ/PTQ/Nén-mô-hình.
+
+**Đợt 6 (2026-09-20) — query "không sai, không thừa" (ngân sách ngữ cảnh):**
+- Đo trước: mỗi câu hỏi trả 12 trang ĐẦY ĐỦ = **15.406 token payload** (đỉnh ~19k) — trong khi đo trên 40 câu
+  golden thì **39/40 câu đáp án nằm ngay trang hạng 1**. Tức phần lớn token là trả thừa, không phải trả đúng.
+- `query_context(full_body=True)` nay tiêu `body_budget` = 12.000 ký tự từ trang hạng cao xuống: trang đầu
+  nguyên văn → trang vừa hết ngân sách cắt theo MỤC khớp query nhất (`_fit_body`, kèm dòng `✂️ Mục chưa hiện`)
+  → trang còn lại chỉ THẺ (`outline` danh sách mục + `links` + `body_omitted`). `_enrich_page_bodies` tôn trọng
+  ngân sách (trước đây `answer()` nạp lại full → ngân sách vô nghĩa). `body_budget=0` = hành vi cũ.
+- Kết quả: **15.406 → 6.543 token/câu (−58%)**, đáp án vẫn nằm trong payload **40/40**; recall trang-gold không
+  đổi (100% @3/@5/@8 — xếp hạng không bị đụng). `index_matches` cắt còn 20 tên (từng chiếm 18% payload, tín hiệu
+  yếu). `wiki_query` (chỉ snippet) ≈1.596 token; default `k` của hàm Python sửa 100 → 8 cho khớp inputSchema.
+- Cửa thoát: `wiki_read` KHÔNG giới hạn (đọc cả nguồn thô) và mọi thẻ đều kèm `outline`/`links` → agent biết
+  trang có gì mà xin tiếp. Hai lỗi thiết kế bắt được khi làm: chọn mục bằng BM25 cho idf=0 khi trang chỉ có 2
+  mục (điểm bằng nhau → chọn bừa) → đổi sang mật độ từ-khoá; greedy knapsack giữ mục lạc đề khi mục đúng không
+  vừa ngân sách → nay CẮT BỚT mục đúng thay vì thay bằng mục sai. Cả hai có test hồi quy.
+- ⚠️ Số RAGAS `context_precision/recall` trong README/AGENTS đo bằng payload CŨ (trang đầy đủ) → cần chạy lại
+  `sb eval ragas` để cập nhật (tốn ~5 LLM call/câu). RAGAS nay chỉ lấy trang CÓ THÂN làm context (thẻ rỗng
+  không phải context — đưa vào thì tự làm sai `context_precision`).
+
+**Soát hồi quy đợt 6 (bắt 4 tác dụng phụ, tất cả đã sửa + có test):**
+1. **`evolve_neighbors` chậm 50 GIÂY** trên radar-vault (1.361 trang): luật mutual k-NN chạy `embeddings.cosine`
+   bằng vòng Python → `wiki_save` qua MCP sẽ timeout. Chuẩn hoá ma trận MỘT LẦN + matmul numpy → **1,41s**
+   (`_cosine_rows`; fallback vòng Python nếu thiếu numpy).
+2. **Guard tên-HOA khoá luôn đường SỬA**: trang cũ có tên viết HOA sẽ không `wiki_save` được nữa → nay chỉ chặn
+   khi TẠO MỚI (`decision == "add"`), trang đã tồn tại vẫn update/chữa được.
+3. **Ngân sách đẩy `answer()` sang nhánh RAW**: trọng tài chấm "thiếu" trên bản cắt → lội note thô với
+   `body_limit=None` (paper toàn văn 50 KB × 5) → tốn HƠN lúc chưa cắt. Nay: nới ngân sách WIKI lên 36k rồi chấm
+   lại (rẻ, đúng tầng), chỉ khi vẫn thiếu mới đào raw, và mỗi note thô bị chặn 8.000 ký tự.
+4. **`wiki_query` (k=100) bị gắn thẻ `outline`/`links` cho 100 trang** → tiết kiệm chỗ này tiêu chỗ khác; nay thẻ
+   chỉ gắn ở đường đọc-thân (`full_body=True`).
+- Đã kiểm lại phần KHÔNG bị ảnh hưởng: radar pipeline ghi file trực tiếp (không qua `write_page`) · `multihop`
+  không gọi `query_context` · web chỉ nhận câu trả lời (không đọc `body`) · không test nào phụ thuộc `CLAUDE.md`.
+  `sb eval multihop` chạy lại: recall bằng nhau, bandit vẫn đọc đa dạng hơn (0,566 < 0,585).
+- ⚠️ Lần chạy đầu sau đợt này, radar-vault phải **embed lại 1.361 trang (~7 phút)** vì văn bản embed đã đổi ở đợt
+  4 (thêm tên + summary). Một lần duy nhất, nightly gánh.
+
 ## Còn lại (có lý do)
 
 - **6 trang khái niệm tự sinh 0 nguồn** (AI Agent, Công nghệ Tạo sinh, Enterprise AI, Học tăng cường, Multimodal
-  AI, Tấn công mạng sử dụng AI — do `sb radar concepts` viết từ tin radar + kiến thức model) và **7 trang write-back
-  `draft`** (Blockchain, Cryptocurrency, DeFi, MediaCrawler, Memcached, Orca (ADE), Sakana Fugu): cần NGƯỜI duyệt /
-  nạp nguồn — không tự đổi status hay gắn nguồn sau.
+  AI, Tấn công mạng sử dụng AI — do `sb radar concepts` viết từ tin radar + kiến thức model) và **6 trang write-back
+  `draft`** (Blockchain, Cryptocurrency, DeFi, Memcached, Orca (ADE), Sakana Fugu — MediaCrawler đã gộp): cần NGƯỜI
+  duyệt / nạp nguồn — không tự đổi status hay gắn nguồn sau.
+- **2 câu golden chưa top-1** ("Mem0 …" hạng 3, "cryptocurrency wallet" hạng 2): không chỉnh thêm công thức để
+  tránh khớp quá sát bộ 40 câu.
 - **Nhắc tên chưa link** (vault 88 · radar 1153): cascade cố ý không nối (cổng ngữ nghĩa / chỉ nối lần nhắc đầu).
 - **Radar cặp cosine 0.88–0.94 còn giữ riêng** (hạ tầng vs đánh giá bảo mật agent, tự động hoá lập trình vs công
   việc, hệ sinh thái coding agent vs công cụ bổ trợ, MCP bảo mật vs kỹ năng…): liên quan nhưng khác phạm vi.

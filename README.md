@@ -114,7 +114,7 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 
 ## Hiệu quả & chi phí
 
-- **Truy hồi** (`sb eval qa`, đường production `query_context`, 22 câu golden): trang đúng ở **top-1 81.8% · top-3 95.5% · top-5 100%** ([report.md](docs/eval/report.md)).
+- **Truy hồi** (`sb eval qa`, đường production `query_context`, 40 câu golden gồm 18 câu khó hỏi bằng bản dịch/viết tắt/tên ngắn): trang đúng đứng **top-1 95.0% · top-3 100%** (MRR 0.971, trước đợt tối ưu 80.0%) — [report.md](docs/eval/report.md), [bench-name-bonus.md](docs/eval/bench-name-bonus.md).
 - **Câu trả lời** (`sb eval ragas`, RAGAS native): answer_rate **1.0** · faithfulness **1.0** · answer relevancy **0.819** (= 89% trần đo được 0.92 của embedding) · context precision **0.813** · context recall **0.933** ([ragas-report.md](docs/eval/ragas-report.md)).
 - **Wiki vs naive RAG** (đo 2026-07, code baseline đã gỡ — xem git history): compiled wiki **95.7%** vs naive RAG **34.8%** recall@8, kể cả khi naive dùng hybrid + reranker → gap là *paradigm*. Bench công khai HotpotQA/XQuAD/JSQuAD ở [eval/](docs/eval/).
 - **Token:** chỉ `ingest` tốn LLM; ledger bỏ qua nguồn không đổi; embedding local $0.
@@ -126,6 +126,8 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 - **[CLAUDE.md](CLAUDE.md)** — schema cho AI agent (kiến trúc, lệnh, quy ước, guardrails).
 - **[vault/_Wiki/_meta/_SCHEMA.md](vault/_Wiki/_meta/_SCHEMA.md)** — hợp đồng bảo trì wiki. Đọc trước khi sửa `_Wiki/`.
 - [docs/mcp-setup.md](docs/mcp-setup.md) — **cài MCP cho Claude Code / Antigravity / Cursor / Claude Desktop / Windsurf**.
+- [docs/BAN-DO-CODE-VA-LENH.md](docs/BAN-DO-CODE-VA-LENH.md) — mô tả chi tiết từng module + mọi lệnh `sb` kèm số đo ·
+- [docs/cong-cu-ngoai-da-can-nhac.md](docs/cong-cu-ngoai-da-can-nhac.md) — công cụ ngoài đã xét (ponytail, agent-skills, graphify, OmniRoute, headroom) + nơi token thật sự đi ·
 - [docs/KIEN-TRUC-PHUONG-PHAP.md](docs/KIEN-TRUC-PHUONG-PHAP.md) — từng luồng/phương pháp đến bản chất · [docs/luong-chi-tiet.md](docs/luong-chi-tiet.md) — luồng chi tiết (mermaid + tên hàm) · [docs/plugin-setup.md](docs/plugin-setup.md) — cài plugin · [docs/SECURITY_POLICY.md](docs/SECURITY_POLICY.md) — privacy.
 - **Báo cáo:** [measurement-report.md](docs/measurement-report.md) (hiệu quả) · [noise-verification.md](docs/noise-verification.md) (kiểm chứng "dư thừa → kém", −14.5đ recall).
 

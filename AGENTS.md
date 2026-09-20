@@ -63,6 +63,7 @@ Hai vault, 1 MCP server/vault: `vault/` = kiến thức cá nhân (server **seco
 AI/IT gom mỗi đêm (server **tech-radar**, `scripts/nightly.ps1` 02:00).
 
 ## 2. Bản đồ code (`tools/secondbrain/`, import `secondbrain`)
+> Mô tả CHI TIẾT từng module + mọi lệnh `sb` kèm số đo/bẫy: [`docs/BAN-DO-CODE-VA-LENH.md`](docs/BAN-DO-CODE-VA-LENH.md).
 | Module | Vai trò |
 |---|---|
 | `config.py` `llm.py` | Settings `SB_*` · MỌI LLM qua `llm.complete(prompt, task=compile\|cheap\|privacy)` + fallback chain; `llm.parse_json` bóc JSON từ output LLM |
@@ -88,8 +89,12 @@ $env:SB_VAULT_PATH="radar-vault"; uv run sb radar dedupe         # lệnh radar 
 
 ## 4. Quy tắc với vault (BẮT BUỘC)
 - **Đọc kiến thức → MCP TRƯỚC**: `read_brain` / `wiki_query` (không `ls`/`cat`/`grep` vault, không web-search trước). Chọn server: tin công nghệ/AI/"gần đây có gì mới" → **tech-radar**; kiến thức cá nhân/concept/dự án → **secondbrain**. Trả lời từ vault → ghi "(Từ wiki: <tên trang>)" + trích `[[nguồn]]`.
+- **Ngân sách ngữ cảnh**: truy hồi trả thân trang theo ngân sách (12k ký tự). Trang có `body_omitted` chỉ kèm `outline` (mục) + `links`; `body_trimmed` = chỉ mục khớp nhất + dòng `✂️ Mục chưa hiện`. Thiếu dữ kiện → `wiki_read([tên trang])` (full, đọc được cả `00_Inbox/...`), KHÔNG suy diễn từ thẻ.
 - **Báo cáo theo MẪU**: tổng hợp/bản tin/đào sâu/so sánh/khuyến nghị/báo cáo ngày → `wiki_ask(question, mode)` lấy `report_template` + `pages`, điền giữ `##` và BẢNG, trích `[[nguồn]]` từng ô, thiếu → "chưa rõ". mode = auto|qa|news|deepdive|daily|compare|decision.
 - **Ghi**: kiến thức mới đáng tra lại → hỏi "Lưu vào vault không?" → `save_learning`/`wiki_ingest`. Đã có trang → `wiki_update` (bổ sung); claim cũ SAI → `wiki_supersede` (cũ vào lịch sử); rồi rà `review_neighbors`.
+- **Thêm NGUỒN (URL / paper / file) = capture + ingest TRONG 1 LƯỢT**: người dùng nói "thêm/add/lưu … vào vault/wiki/não" → `capture_from_url`/`capture_file` (mặc định `ingest=true` trả luôn hướng dẫn ingest) → viết trang NGAY, KHÔNG dừng ở `00_Inbox`, KHÔNG hỏi lại. Chỉ `ingest=false` khi người dùng nói rõ "chỉ lưu / đọc sau". arXiv tự lấy TOÀN VĂN; nguồn `fulltext: false` (chỉ abstract) → báo người dùng, đề nghị PDF.
+- **Trang viết từ nguồn** (`wiki_save`): `title` = TÊN KHÁI NIỆM (viết HOA nguyên tiêu đề paper → bị TỪ CHỐI) + `type` concept|entity + `summary` 1 dòng + `sources=[note thô]` (URL cũng được — server tự capture rồi trả `next_step` bắt đọc nguồn và viết lại) + `aliases`; CHỈ điều nguồn nói (kiến thức nền → ghi rõ hoặc bỏ); giữ nguyên số liệu/công thức/bảng; paper đủ vấn đề → phương pháp → thí nghiệm → hạn chế; `## Liên quan` chỉ trang THẬT SỰ liên quan. Xong → báo danh sách trang + điều nguồn chưa có.
+- **WIKI CHỈ LINK WIKI**: `[[...]]` chỉ cho trang `_Wiki/`. Trích nguồn thô = link URL gốc `[Nhãn](https://…)`; `sources:` = slug trơn. `write_page`/`repair` tự chuyển link `[[00_Inbox/...]]` → URL, nên đừng "sửa lại" thành wikilink. Note radar miễn luật này.
 - LLM CHỈ ghi `_Wiki/`. KHÔNG sửa/xoá nguồn raw khi chưa hỏi. Note nhạy cảm không gửi cloud LLM.
 - Gộp/xoá/archive trang: luôn DRY-RUN trước, người duyệt rồi mới `--apply`.
 
@@ -110,12 +115,26 @@ $env:SB_VAULT_PATH="radar-vault"; uv run sb radar dedupe         # lệnh radar 
 - `is_sensitive_note` khớp chuỗi `_sensitive`/`secret` trong **tên THƯ MỤC của đường dẫn tuyệt đối** (không xét tên file — tiêu đề tin kiểu "Secret Service" không oan) → vault đặt dưới thư mục tên như vậy sẽ bị coi là nhạy cảm toàn bộ (test: đừng đặt tmp dir/tên test chứa `sensitive`). Quét nội dung BỎ giá trị mẫu README (`your-api-key`, `YOUR_X_KEY`, `xxxx`, tên biến env, token bịa dãy `abcdef`/`123456`) — radar từng bị loại oan 28 tin vì vậy.
 - Python heredoc qua Git Bash làm hỏng `\n` trong chuỗi — sửa code bằng tool Edit/Write, không qua heredoc.
 
-## 7. Trạng thái & việc còn mở (cập nhật 2026-09-19, sau merge nightly 09-12→09-19)
-**Số đo hiện tại:** `sb eval qa` recall trang-gold 81.8% @1 · 95.5% @3 · 100% @5 (22 câu) · `sb eval ragas`
-(đo trước đợt dọn cuối) answer_rate 1.00 · faithfulness 1.00 · answer_relevancy 0.819 (= 89% trần 0.920) ·
-context_precision 0.813 · context_recall 0.933. Gate: 1811 trang, 0 link gãy/YAML hỏng/deep-link gãy. 417 test xanh.
-Lint cả 2 vault: 0 orphan · 0 link gãy · 0 thiếu aliases/summary · 0 note nhạy cảm oan. Còn (cần NGƯỜI): 6 trang
-khái niệm tự sinh 0 nguồn + 7 trang write-back `draft` ở vault cá nhân.
+## 7. Trạng thái & việc còn mở (cập nhật 2026-09-19, đợt 4 "vault dễ query nhất")
+**Số đo hiện tại:** `sb eval qa` (40 câu = 22 cũ + 18 câu KHÓ `probe`) recall 87.5% @1 · 100% @3/@5/@8; hạng
+trang-gold đầu tiên @1 95.0% · MRR 0.971 (trước đợt 4: 80.0% · 0.870 — docs/eval/bench-name-bonus.md) ·
+`sb eval ragas` (đo trước đợt dọn cuối) answer_rate 1.00 · faithfulness 1.00 · answer_relevancy 0.819 (= 89% trần
+0.920) · context_precision 0.813 · context_recall 0.933. Gate: 1814 trang, 0 link gãy/YAML hỏng/deep-link gãy.
+436 test xanh. Vault cá nhân: 0 link thân→`00_Inbox`, 0 `sources` dạng wikilink (§quy ước wiki-chỉ-link-wiki). Lint cả 2 vault: 0 orphan · 0 link gãy · 0 thiếu aliases/summary · 0 note nhạy cảm oan. `sb wiki
+repair` cả 2 vault = 0 việc. Còn (cần NGƯỜI): 6 trang khái niệm tự sinh 0 nguồn (liệt kê ở `Bản đồ — Khái niệm tự
+xây từ radar`) + 6 trang write-back `draft` ở vault cá nhân.
+
+**Truy hồi (đợt 4):** văn bản search của trang = TÊN (tiêu đề + aliases) + summary + thân; embed = tên + summary +
+đầu thân (bỏ H1). `retrieval._name_bonus`: query nhắc ĐỦ tên/alias 1 trang → sàn `_MENTION`=0.5 (longest-match;
+A/B HotpotQA +1pp hit@1, VI/JA không đổi, 1.0 thì tụt) — `sb eval bench` dùng CHUNG hàm. Vì vậy **alias/summary
+đúng = truy hồi đúng**: thêm alias bản dịch/viết tắt thật khi viết trang; alias sai gây kéo nhầm → blocklist.
+Viết tắt chỉ resolve theo TÊN/alias thật (`AliasMap.names`, `_acro_lookup`) — trước đó `[[CoQA dataset]]` bị coi là
+link tới trang có chữ cái đầu khớp. `sb wiki fix-links` redirect link gãy khi đích rõ duy nhất, còn lại gỡ.
+
+**Nguồn vào:** capture arXiv lấy TOÀN VĂN + chống trùng theo nguồn (bản chỉ-abstract được nâng cấp tại chỗ);
+`capture_from_url`/`capture_file` MCP mặc định ingest cùng lượt; `wiki_save` nhận `type`/`summary`, chuẩn hoá
+`sources` về `[[slug|nhãn]]`, ghi đè thân có guard (thân mới < 40% cũ → từ chối). Note radar (tag `type/radar`)
+không bị repair đòi summary/alias (pipeline radar viết lại mỗi đêm).
 
 **Vault TỰ SẠCH (không cần dọn tay):** job đêm (`scripts/nightly.ps1`, `.github/workflows/nightly.yml`) chạy
 `sb wiki repair --apply` (0 LLM, idempotent — lần 2 luôn "0 việc") cho cả 2 vault rồi `sb wiki gate`. Repair lo:

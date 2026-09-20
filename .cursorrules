@@ -18,4 +18,7 @@
 
 ## 3. Ghi vault
 - Kiến thức mới đáng tra lại → hỏi "Lưu vào vault không?" rồi `save_learning` / `wiki_ingest`.
+- **Thêm NGUỒN (URL/paper/file) = capture + ingest TRONG 1 LƯỢT**: "thêm/add/lưu … vào vault/wiki/não" → `capture_from_url`/`capture_file` (mặc định ingest=true) → viết trang NGAY theo hướng dẫn trả về, KHÔNG dừng ở `00_Inbox`, KHÔNG hỏi lại. `ingest=false` chỉ khi người dùng nói "chỉ lưu / đọc sau".
+- Trang từ nguồn (`wiki_save`): `title` = TÊN KHÁI NIỆM (nguyên tiêu đề paper viết HOA bị từ chối) + `type` concept|entity + `summary` 1 dòng + `sources=[note thô]` (URL cũng được — server tự capture rồi bắt đọc nguồn viết lại); CHỈ điều nguồn nói, giữ nguyên số/công thức/bảng, `## Liên quan` chỉ trang thật sự liên quan. Nguồn chỉ có abstract (`fulltext: false`) → báo người dùng. Chi tiết: AGENTS.md §4.
+- **WIKI CHỈ LINK WIKI**: `[[...]]` chỉ cho trang `_Wiki/`; trích nguồn thô = link URL gốc `[Nhãn](https://…)`, `sources:` = slug trơn (write_page/repair tự chuyển). Note radar miễn luật này.
 - LLM CHỈ ghi vào `_Wiki/`. KHÔNG sửa/xoá nguồn raw (`00_Inbox/`) khi chưa hỏi.

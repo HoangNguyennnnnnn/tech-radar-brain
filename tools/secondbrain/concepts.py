@@ -96,34 +96,49 @@ def _summary(body: str, limit: int = 200) -> str:
 
 
 HUB_TITLE = "Bản đồ — Khái niệm nền"
+AUTO_HUB_TITLE = "Bản đồ — Khái niệm tự xây từ radar"
 _RADAR_MOC = "Bản đồ — Tech Radar"
+# tag trang máy sinh → (MOC liệt kê chúng, lời dẫn, tag domain). Vault có loại nào dựng MOC đó:
+# radar có stub, vault cá nhân có trang đầy đủ (tin radar chỉ trỏ qua deep-link → mồ côi).
+_HUBS = {
+    "concept-stub": (HUB_TITLE, "Khái niệm/thực thể hay xuất hiện trong tin radar. Mỗi trang là "
+                     "STUB ngắn trỏ sang trang đầy đủ trong **bộ não cá nhân**. Tự sinh bởi "
+                     "`sb radar concepts` — đừng sửa tay.", "domain/radar"),
+    "auto-concept": (AUTO_HUB_TITLE, "Trang khái niệm `sb radar concepts` TỰ VIẾT từ tin radar + "
+                     "kiến thức model (chưa có nguồn riêng) → NGƯỜI duyệt: nạp nguồn thật, đổi "
+                     "`status`. Tự sinh bởi `sb wiki repair` — đừng sửa tay.", "domain/ai"),
+}
 
 
-def refresh_concept_hub(radar_vault: str | Path, *, apply: bool = True) -> dict:
-    """MOC liệt kê MỌI stub khái niệm của radar (0 LLM) — lối vào cho stub mà tin radar chỉ nhắc
-    trong heading/link (cascade không nối được) → stub không mồ côi. IDEMPOTENT: danh mục không
-    đổi thì không ghi (job đêm không tạo diff/`updated` mới mỗi ngày). `changed` báo có cần ghi."""
+def refresh_concept_hub(vault: str | Path, *, apply: bool = True) -> dict:
+    """MOC liệt kê MỌI trang khái niệm máy sinh của vault (0 LLM, xem `_HUBS`) — lối vào cho trang
+    mà không trang nào khác link tới (cascade không nối được) → không mồ côi. IDEMPOTENT: danh mục
+    không đổi thì không ghi (job đêm không tạo diff/`updated` mới mỗi ngày). `changed` báo có cần
+    ghi."""
     from . import wiki
 
-    stubs = [p for p in wiki.iter_wiki_pages(radar_vault)
-             if "concept-stub" in (p.meta.get("tags") or [])]
-    if not stubs:
-        return {"page": None, "stubs": 0, "changed": False}
-    rows = "\n".join(
-        f"- [[{p.title}]] — {str(p.meta.get('summary') or '').strip() or _summary(p.body)}"
-        for p in sorted(stubs, key=lambda p: p.title.casefold()))
-    body = ("> Khái niệm/thực thể hay xuất hiện trong tin radar. Mỗi trang là STUB ngắn trỏ sang "
-            "trang đầy đủ trong **bộ não cá nhân**. Tự sinh bởi `sb radar concepts` — đừng sửa tay."
-            f"\n\n## Danh mục ({len(stubs)})\n\n{rows}")
-    if (wiki.wiki_dir(radar_vault) / f"{_RADAR_MOC}.md").exists():   # link gãy sẽ bị gỡ khi ghi
-        body += f"\n\nXem thêm: [[{_RADAR_MOC}]]"
-    page = wiki.wiki_dir(radar_vault) / f"{HUB_TITLE}.md"
-    old = wiki.load_note(page).body.strip() if page.exists() else ""
-    changed = old != f"# {HUB_TITLE}\n\n{body}".strip()
-    if changed and apply:
-        wiki.write_page(radar_vault, HUB_TITLE, body, page_type="moc", status="evergreen",
-                        tags=["type/moc", "domain/radar"])
-    return {"page": str(page), "stubs": len(stubs), "changed": changed}
+    pages = wiki.iter_wiki_pages(vault)
+    out = {"pages": [], "stubs": 0, "changed": False}
+    for tag, (title, intro, domain) in _HUBS.items():
+        members = [p for p in pages if tag in (p.meta.get("tags") or []) and wiki._is_active(p)]
+        if not members:
+            continue
+        rows = "\n".join(
+            f"- [[{p.title}]] — {str(p.meta.get('summary') or '').strip() or _summary(p.body)}"
+            for p in sorted(members, key=lambda p: p.title.casefold()))
+        body = f"> {intro}\n\n## Danh mục ({len(members)})\n\n{rows}"
+        if tag == "concept-stub" and (wiki.wiki_dir(vault) / f"{_RADAR_MOC}.md").exists():
+            body += f"\n\nXem thêm: [[{_RADAR_MOC}]]"            # link gãy sẽ bị gỡ khi ghi
+        page = wiki.wiki_dir(vault) / f"{title}.md"
+        old = wiki.load_note(page).body.strip() if page.exists() else ""
+        changed = old != f"# {title}\n\n{body}".strip()
+        if changed and apply:
+            wiki.write_page(vault, title, body, page_type="moc", status="evergreen",
+                            tags=["type/moc", domain])
+        out["pages"].append(str(page))
+        out["stubs"] += len(members)
+        out["changed"] |= changed
+    return out
 
 
 def grow_concepts(

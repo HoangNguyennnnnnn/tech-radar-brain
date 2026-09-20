@@ -41,13 +41,16 @@ def test_plan_is_dry_run_and_finds_gaps(tmp_path: Path):
     _page(tmp_path, "Thiếu", "type: concept\nsources: ['[[a]]', '[[b]]']")
     _page(tmp_path, "Đủ", "type: concept\nsummary: có rồi\nsources: ['[[a]]']\nsource_count: 1")
     _page(tmp_path, "Nav", "type: moc")
+    # Note radar do pipeline viết lại mỗi đêm ('Điểm chính' = tóm tắt) → không đòi summary/alias.
+    _page(tmp_path, "Radar — X", "type: note\ntags: [type/radar]\nstatus: draft")
     (tmp_path / "_Wiki" / ".embcache.json").write_text("{}", encoding="utf-8")
     before = {p: p.read_bytes() for p in (tmp_path / "_Wiki").rglob("*") if p.is_file()}
 
     rp = repair.plan(tmp_path)                                   # summaries=False → 0 LLM
     assert [p.name for p in rp.stray] == [".embcache.json"]
     assert {p.stem: n for p, n in rp.source_count.items()} == {"Thiếu": 2}
-    assert rp.missing_summary == 1                               # moc không cần summary
+    assert rp.missing_summary == 1                               # moc + note radar không cần
+    assert rp.missing_aliases == 2                               # 'Thiếu' + 'Đủ', không radar
     assert {p: p.read_bytes() for p in before} == before         # plan KHÔNG ghi
 
 
@@ -168,6 +171,47 @@ def test_stub_sync_follows_merged_page_and_builds_hub(tmp_path: Path):
     assert (again.stubs, again.hub, again.body, again.edits) == (0, False, {}, {})
 
 
+def test_repair_unlinks_raw_cites_but_keeps_radar_source_lists(tmp_path: Path):
+    # Vault thật: 29 link thân + 536 mục `sources` trỏ 00_Inbox → Obsidian vẽ nút Inbox trong đồ
+    # thị wiki. Repair dọn trang tri thức; note radar GIỮ danh sách [[tin]] (provenance bản tin).
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True)
+    (inbox / "2026-09-19_arxiv_GPTQ.md").write_text(
+        "---\nsource: https://arxiv.org/abs/2210.17323\n---\n# GPTQ\n", encoding="utf-8")
+    (inbox / "tin_01.md").write_text("---\nsource: https://vnexpress.net/x\n---\n# Tin\n",
+                                     encoding="utf-8")
+    k = _page(tmp_path, "GPTQ", "type: concept\nsummary: x.\naliases: []\n"
+              "sources: ['[[2026-09-19_arxiv_GPTQ|2026-09-19 arxiv GPTQ]]']\nsource_count: 1",
+              body="# GPTQ\n\nLượng tử 3-4 bit [[2026-09-19_arxiv_GPTQ|GPTQ §2]].\n")
+    r = _page(tmp_path, "Radar — Tin", "type: note\ntags: [type/radar]\nsource_count: 1",
+              body="# Radar — Tin\n\n## Nguồn\n- [[tin_01]]\n")
+    repair.apply(tmp_path, repair.plan(tmp_path))
+    kb = vault_io.read_body(k)
+    assert "[GPTQ §2](https://arxiv.org/abs/2210.17323)" in kb and "[[2026-09-19" not in kb
+    assert vault_io.load_note(k).meta["sources"] == ["2026-09-19_arxiv_GPTQ"]   # slug trơn
+    assert "- [[tin_01]]" in vault_io.read_body(r)                  # radar: KHÔNG đụng
+    assert repair.plan(tmp_path).body == {}                         # idempotent
+
+
+def test_personal_vault_hub_lists_auto_concepts_so_none_is_orphan(tmp_path: Path):
+    # Vault thật 2026-09-19: 'Gaussian Splatting' (do `sb radar concepts` viết) chỉ được tin radar
+    # trỏ qua deep-link → mồ côi trong vault cá nhân. MOC tự sinh nối mọi trang auto-concept.
+    _page(tmp_path, "Gaussian Splatting", "type: concept\ntags: [type/concept, auto-concept]\n"
+          "status: draft\nsummary: Tái tạo 3D bằng Gaussian.\nupdated: '2026-07-23'")
+    _page(tmp_path, "Cũ", "type: concept\ntags: [auto-concept]\nstatus: archived\n"
+          "updated: '2026-01-01'")
+    assert wiki.lint(tmp_path).orphans == ["Gaussian Splatting"]
+
+    rp = repair.plan(tmp_path)
+    assert rp.hub
+    repair.apply(tmp_path, rp)
+    hub = vault_io.load_note(tmp_path / "_Wiki" / "Bản đồ — Khái niệm tự xây từ radar.md")
+    assert hub.meta["type"] == "moc" and "[[Cũ]]" not in hub.body   # archived: không liệt kê
+    assert "- [[Gaussian Splatting]] — Tái tạo 3D bằng Gaussian." in hub.body
+    assert wiki.lint(tmp_path).orphans == []
+    assert not repair.plan(tmp_path).hub                           # idempotent
+
+
 def test_blocklisted_alias_is_not_reharvested(tmp_path: Path, monkeypatch):
     # Alias chung chung đã gỡ (link sai hàng loạt) còn nằm trong dòng 'Aliases:' của thân →
     # repair KHÔNG được đưa lại lên frontmatter.
@@ -226,3 +270,38 @@ def test_llm_aliases_are_filtered_and_empty_means_reviewed(tmp_path: Path, monke
     repair.apply(tmp_path, rp)
     assert wiki.lint(tmp_path).missing_meta == ["Chưa trả lời"]
     assert repair.plan(tmp_path).missing_aliases == 1
+
+
+def test_alias_that_is_another_pages_title_is_dropped(tmp_path: Path):
+    # 2026-09-19: alias 'Cache-Augmented Generation' nằm ở trang khác trong khi đã có trang
+    # 'Cache-Augmented Generation (CAG)'; chủ đề radar mang alias 'AI Agent' = tên trang khái niệm.
+    cag = _page(tmp_path, "Cache-Augmented Generation (CAG)", "type: concept\nsummary: CAG.")
+    _page(tmp_path, "AI Agent", "type: concept\nsummary: tác nhân.\naliases: []")
+    p = _page(tmp_path, "Full-context KV cache inference",
+              'type: concept\nsummary: x.\naliases: ["Cache-Augmented Generation", "Full-context"]')
+    t = _page(tmp_path, "Radar — Hệ sinh thái AI Agent",
+              'type: radar\naliases: ["AI Agent", "MCP"]')
+    # [[Cache-Augmented Generation]] vốn resolve nhờ alias ở trang SAI → phải còn resolve (sang CAG)
+    _page(tmp_path, "Ghi chú", "type: concept\nsummary: y.",
+          body="Xem [[Cache-Augmented Generation]].")
+    rp = repair.plan(tmp_path)
+    assert rp.aliases[p] == ["Full-context"] and rp.aliases[t] == ["MCP"]
+    assert rp.aliases[cag] == ["Cache-Augmented Generation"]      # alias CHUYỂN sang trang chủ tên
+    repair.apply(tmp_path, rp)
+    assert repair.plan(tmp_path).aliases == {}                              # idempotent
+    assert wiki.lint_gate([tmp_path])["broken"] == []                       # không gãy link
+
+
+def test_normalizes_path_sources_and_nav_page_types(tmp_path: Path):
+    # sources dạng đường dẫn/wikilink (wiki_save cũ) → SLUG TRƠN; 'Bản đồ — …' là moc (_SCHEMA).
+    raw = tmp_path / "00_Inbox" / "2026-06-20_nguon.md"
+    raw.parent.mkdir(parents=True)
+    raw.write_text("---\ncreated: x\n---\n# nguồn\n", encoding="utf-8")
+    p = _page(tmp_path, "Agentic RAG",
+              "type: note\nsummary: x.\nsources: [00_Inbox/2026-06-20_nguon.md]")
+    m = _page(tmp_path, "Bản đồ — RAG", "type: note\nsummary: bản đồ.")
+    repair.apply(tmp_path, repair.plan(tmp_path))
+    assert vault_io.load_note(p).meta["sources"] == ["2026-06-20_nguon"]
+    assert vault_io.load_note(m).meta["type"] == "moc"
+    again = repair.plan(tmp_path)
+    assert (again.sources, again.page_type) == ({}, {})                   # idempotent

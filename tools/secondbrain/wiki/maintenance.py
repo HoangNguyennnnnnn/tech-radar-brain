@@ -21,10 +21,17 @@ from .base import (
     wiki_dir,
 )
 from .ledger import is_source_ingested
-from .pages import _alias_map, _page_aliases, rebuild_index, safe_title, write_page
+from .pages import (
+    _acro_lookup,
+    _alias_map,
+    _page_aliases,
+    rebuild_index,
+    safe_title,
+    write_page,
+)
 from .privacy import is_sensitive_note
 from .retrieval import _link_graph
-from .text import _acronym, _norm_name
+from .text import _norm_name
 
 # ── lint ──────────────────────────────────────────────────────────────────────
 
@@ -142,7 +149,7 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
         link_targets = {t.split("|")[0].strip() for t in p.wikilinks}
         for t in link_targets:
             # Quy về title chuẩn: trùng tên, hoặc khớp alias/acronym/ký-hiệu của 1 trang.
-            canon = t if t in titles else (amap.get(_norm_name(t)) or amap.get(_acronym(t)))
+            canon = t if t in titles else (amap.get(_norm_name(t)) or _acro_lookup(amap, t))
             # Self-link ([[Trang này]] trên chính trang) = hỏng UX → broken để fix-links gỡ.
             if (canon or t) == p.title or (canon and canon.casefold() == p.title.casefold()):
                 rep.broken_links.append(f"{p.title} → [[{t}]]")
@@ -306,13 +313,38 @@ def _broken_deeplinks(vaults: list[str | Path]) -> list[str]:
     return out
 
 
-def unlink_broken_links(vault: str | Path, *, apply: bool = False) -> dict:
-    """Gỡ [[wikilink]] gãy: dangling (không có trang) + self-link → chữ thường (0 LLM).
+def _link_repair_target(target: str, titles: list[str]) -> str | None:
+    """Link gãy trỏ TÊN BIẾN THỂ của 1 trang có thật → tiêu đề đó (0 LLM), chỉ khi DUY NHẤT:
+    tên gốc bỏ hậu tố '(...)' ('Re-ranking' → 'Re-ranking (RAG)') hoặc gần trùng tên (difflib
+    ≥0.9 trên tên chuẩn hoá: 'Retrieval encoder' → 'Retrieval Encoders', 'Agent Shield' →
+    'AgentShield')."""
+    import difflib
 
-    Root-cause: ingest/LLM hay tạo [[Khái niệm chưa có]] hoặc bọc [[Tên trang đang viết]].
+    key = _norm_name(target)
+    if not key:
+        return None
+    strip = re.compile(r"\s*\([^)]*\)\s*$")
+    base = [t for t in titles if _norm_name(strip.sub("", t)) == key]
+    if len(base) == 1:
+        return base[0]
+    if (bare := _norm_name(strip.sub("", target))) != key:     # link có hậu tố 'RepLiQA (…)'
+        exact = [t for t in titles if _norm_name(t) == bare]
+        if len(exact) == 1:
+            return exact[0]
+    norm = {_norm_name(t): t for t in titles}
+    near = difflib.get_close_matches(key, list(norm), n=2, cutoff=0.9)
+    return norm[near[0]] if len(near) == 1 else None
+
+
+def unlink_broken_links(vault: str | Path, *, apply: bool = False) -> dict:
+    """Sửa [[wikilink]] gãy (0 LLM): link trỏ TÊN BIẾN THỂ của trang có thật → NỐI LẠI đúng trang
+    (`_link_repair_target`); còn lại (dangling thật / self-link) → chữ thường.
+
+    Root-cause: ingest/LLM hay tạo [[Khái niệm chưa có]] hoặc bọc [[Tên trang đang viết]]; trước
+    đây mọi link gãy đều bị gỡ — kể cả [[Re-ranking]] vốn chỉ viết thiếu '(RAG)' → mất cạnh đúng.
     Dùng broken-list của ``lint`` (đã loại link nguồn raw + alias hợp lệ). Dry-run mặc định.
     """
-    import frontmatter
+    from ..vault_io import read_body, write_body
 
     rep = lint(vault)
     per_page: dict[str, set[str]] = {}
@@ -330,31 +362,40 @@ def unlink_broken_links(vault: str | Path, *, apply: bool = False) -> dict:
                 per_page.setdefault(p.title, set()).add(t)
 
     wdir = wiki_dir(vault)
-    changed_pages = 0
-    unlinked = 0
+    titles = [p.title for p in iter_wiki_pages(vault)]
+    changed_pages = unlinked = 0
+    redirected: dict[str, str] = {}
     for page, targets in per_page.items():
         fp = wdir / f"{page}.md"
         if not fp.exists():
             continue
-        post = frontmatter.load(fp)
-        body = new = post.content
+        body = new = read_body(fp)
         for tgt in targets:
             esc = re.escape(tgt)
-            new2 = re.sub(rf"\[\[{esc}\|([^\]]+)\]\]", r"\1", new)   # [[t|nhãn]] → nhãn
-            new2 = new2.replace(f"[[{tgt}]]", tgt)                    # [[t]] → t
-            if new2 != new:
-                unlinked += 1
+            dest = _link_repair_target(tgt, titles)
+            if dest and dest.casefold() != page.casefold():          # nối lại (giữ chữ hiển thị)
+                def relink(m: re.Match[str], d: str = dest, t: str = tgt) -> str:
+                    return f"[[{d}{m.group(1) or ''}|{m.group(2) or t}]]"
+
+                new2 = re.sub(rf"\[\[{esc}(#[^\]|]*)?(?:\|([^\]]+))?\]\]", relink, new)
+                if new2 != new:
+                    redirected[tgt] = dest
+            else:
+                new2 = re.sub(rf"\[\[{esc}\|([^\]]+)\]\]", r"\1", new)   # [[t|nhãn]] → nhãn
+                new2 = new2.replace(f"[[{tgt}]]", tgt)                    # [[t]] → t
+                if new2 != new:
+                    unlinked += 1
             new = new2
         if new != body:
             changed_pages += 1
             if apply:
-                post.content = new
-                fp.write_text(frontmatter.dumps(post), encoding="utf-8")
+                write_body(fp, new)                   # giữ nguyên văn khối YAML (không dump lại)
 
     if apply and changed_pages:
         rebuild_index(vault)
-        log_event(vault, "fix-links", f"{changed_pages} trang", f"gỡ {unlinked} link gãy/self")
-    return {"pages": changed_pages, "unlinked": unlinked,
+        log_event(vault, "fix-links", f"{changed_pages} trang",
+                  f"nối lại {len(redirected)} · gỡ {unlinked} link gãy/self")
+    return {"pages": changed_pages, "unlinked": unlinked, "redirected": redirected,
             "targets": sorted({t for s in per_page.values() for t in s})}
 
 

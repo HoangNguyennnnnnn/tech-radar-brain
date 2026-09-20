@@ -27,7 +27,20 @@ _ALIAS_LINE = re.compile(r"^\s*[-*]?\s*\**\s*Aliases\s*\**\s*:\s*\**\s*(.+)$", r
 # alias ↔ tiêu đề (embed STS): dưới ngưỡng đa số là thuật ngữ LIÊN QUAN/mảnh vỡ, không phải tên
 # khác của trang (đo 238 ứng viên vault 2026-09-18: <0.60 gần như toàn rác; bản dịch VN ~0.62–0.70).
 _ALIAS_MIN_SIM = 0.60
-_NEEDS_SUMMARY = {"concept", "entity"}
+# Trang TRI THỨC (kể cả `note` — _SCHEMA: 'trang tổng hợp nhẹ hơn concept', vd Agentic RAG): search
+# dùng summary + aliases (embedding + BM25 + khớp tên) → thiếu là truy hồi hụt.
+_NEEDS_SUMMARY = {"concept", "entity", "note"}
+# Note radar (tag type/radar) do `radar notes` VIẾT LẠI mỗi đêm: 'Điểm chính' là tóm tắt, TỪ KHOÁ là
+# alias → repair không đòi LLM sinh summary/alias cho ~1.3k trang máy (sẽ cũ ngay đêm sau).
+_PIPELINE_TAG = "type/radar"
+
+
+def _knowledge_page(p) -> bool:
+    tags = _as_list(p.meta.get("tags"))
+    return p.meta.get("type") in _NEEDS_SUMMARY and _PIPELINE_TAG not in tags
+
+# Quy ước tên trang điều hướng (_SCHEMA §2): 'Bản đồ — …' = moc, 'Hướng dẫn — …' = guide.
+_NAV_PREFIX = {"Bản đồ — ": "moc", "Hướng dẫn — ": "guide"}
 _BODY_CHARS = 1200                    # phần thân gửi LLM để tóm tắt (đủ ý, rẻ token)
 _LEGACY_KEY = re.compile(
     r"^\s*(?:[-*]\s+)?(?:\*\*)?(type|summary|aliases)(?:\*\*)?\s*:\s*(?:\*\*)?\s*(.*?)\s*$", re.I)
@@ -55,6 +68,8 @@ class RepairPlan:
     summary: dict[Path, str] = field(default_factory=dict)
     aliases: dict[Path, list[str]] = field(default_factory=dict)
     body: dict[Path, str] = field(default_factory=dict)   # thân mới (gỡ di sản / sửa deep-link)
+    sources: dict[Path, list[str]] = field(default_factory=dict)  # đường dẫn → [[slug|nhãn]]
+    page_type: dict[Path, str] = field(default_factory=dict)      # 'Bản đồ — …' → moc …
     stubs: int = 0                    # stub radar được đồng bộ (summary/aliases/deep-link)
     hub: bool = False                 # danh mục khái niệm radar cần dựng lại
     missing_summary: int = 0          # concept/entity thiếu summary (đủ điều kiện gửi LLM)
@@ -71,6 +86,10 @@ class RepairPlan:
             out.setdefault(p, {})["summary"] = s
         for p, a in self.aliases.items():
             out.setdefault(p, {})["aliases"] = a
+        for p, s in self.sources.items():
+            out.setdefault(p, {})["sources"] = s
+        for p, t in self.page_type.items():
+            out.setdefault(p, {}).update({"type": t, "tags": [f"type/{t}"]})
         return out
 
 
@@ -204,6 +223,53 @@ def _filter_aliases(cands: dict, min_sim: float = _ALIAS_MIN_SIM) -> dict[Path, 
     return out
 
 
+_PAREN_SUFFIX = re.compile(r"\s*\([^)]*\)\s*$")
+
+
+def _title_owners(pages: list) -> dict[str, set[str]]:
+    """Tên chuẩn hoá → các trang có TIÊU ĐỀ đó, kể cả tên gốc bỏ hậu tố '(...)': 'Cache-Augmented
+    Generation (CAG)' sở hữu cả 'Cache-Augmented Generation'."""
+    from . import wiki
+
+    owners: dict[str, set[str]] = {}
+    for q in pages:
+        for n in {q.title, _PAREN_SUFFIX.sub("", q.title)}:
+            if key := wiki._norm_name(n):
+                owners.setdefault(key, set()).add(q.title)
+    return owners
+
+
+def _title_collisions(pages: list, owners: dict[str, set[str]]) -> dict[Path, list[str]]:
+    """Alias trùng TIÊU ĐỀ (hoặc tên gốc) của trang KHÁC → tiêu đề thắng, gỡ alias. Vd alias
+    'Cache-Augmented Generation' ở trang khác trong khi đã có trang '… (CAG)'; chủ đề radar mang
+    alias 'AI Agent' = tên trang khái niệm → search/auto-link kéo nhầm. {path: alias còn lại}."""
+    from . import wiki
+
+    out: dict[Path, list[str]] = {}
+    by_title = {q.title: q for q in pages}
+    moved: dict[str, list[str]] = {}
+    for p in pages:
+        al = [str(a) for a in _as_list(p.meta.get("aliases"))]
+        keep = []
+        for a in al:
+            other = owners.get(wiki._norm_name(a), set()) - {p.title}
+            if not other:
+                keep.append(a)
+            elif len(other) == 1 and (q := next(iter(other))) and \
+                    wiki._norm_name(a) != wiki._norm_name(q):
+                moved.setdefault(q, []).append(a)     # chỉ khớp TÊN GỐC → alias chuyển sang chủ
+        if len(keep) != len(al):
+            out[p.path] = keep
+    # Chuyển (không chỉ gỡ): `[[WiCER]]` vốn resolve nhờ alias ở trang SAI — gỡ trơn làm 11 link
+    # gãy. Alias sang trang sở hữu tên gốc ('WiCER (…)') → link vẫn resolve, và resolve ĐÚNG trang.
+    for q, names in moved.items():
+        cur = out.get(by_title[q].path, [str(a) for a in _as_list(by_title[q].meta.get("aliases"))])
+        add = [n for n in dict.fromkeys(names) if n.casefold() not in {c.casefold() for c in cur}]
+        if add:
+            out[by_title[q].path] = [*cur, *add]
+    return out
+
+
 def _safe_stub_alias(a: str) -> bool:
     """Alias chép sang STUB radar phải an toàn với văn bản TIN: ≥2 từ, ≥5 ký tự. Loại viết tắt
     ngắn (`CV` = sơ yếu lý lịch trong tin tuyển dụng, `RL`, `HF`) và từ đơn chung (`Multimodal`)."""
@@ -276,9 +342,12 @@ def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, b
     rp = RepairPlan(stray=[wd / n for n in _STRAY if (wd / n).is_file()])
     pages = wiki.iter_wiki_pages(vault)
     amap = wiki._alias_map(pages)
+    owners = _title_owners(pages)
 
     def owner_of(name: str) -> str | None:
-        return amap.get(wiki._norm_name(name)) or amap.get(wiki._acronym(name))
+        titled = sorted(owners.get(wiki._norm_name(name), ()))     # tiêu đề/tên gốc thắng alias
+        return (titled[0] if len(titled) == 1 else None) or amap.get(wiki._norm_name(name)) \
+            or wiki._acro_lookup(amap, name)
 
     _sync_stubs(vault, pages, owner_of, rp)
     blocked = wikilink._load_blocklist(vault)
@@ -289,12 +358,27 @@ def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, b
         name = name.strip()
         return name if name in titles else owner_of(name)
 
+    from .wiki.memory import _normalize_sources
+
+    ctx = wiki.build_link_sanitize_ctx(vault)      # tên trang + note thô + URL nguồn (quét 1 lần)
     for p in pages:
         raw = rp.body.get(p.path) or vault_io.read_body(p.path)
         new, dropped = _legacy_split(raw)
         if new != raw:
             rp.body[p.path] = _keep_links(new, dropped, resolve, p.title)
-        if p.meta.get("type") not in _NEEDS_SUMMARY:
+        # Wiki chỉ link wiki: `[[note-thô|nhãn]]` trong thân → `[nhãn](URL gốc)`. Note radar giữ
+        # danh sách [[tin]] của nó (pipeline radar sở hữu, là provenance của bản tin).
+        if _PIPELINE_TAG not in _as_list(p.meta.get("tags")):
+            cur = rp.body.get(p.path, raw)
+            if (conv := wiki.raw_cites_to_urls(cur, ctx)) != cur:
+                rp.body[p.path] = conv
+        srcs = [str(s) for s in _as_list(p.meta.get("sources"))]
+        if srcs and (norm := _normalize_sources(vault, srcs)[0]) != srcs:
+            rp.sources[p.path] = norm                 # 1 kiểu trích nguồn cho lint/provenance
+        for prefix, nav in _NAV_PREFIX.items():
+            if p.title.startswith(prefix) and p.meta.get("type") != nav:
+                rp.page_type[p.path] = nav
+        if not _knowledge_page(p):
             continue
         if not p.meta.get("source_count") and _as_list(p.meta.get("sources")):
             rp.source_count[p.path] = len(_as_list(p.meta.get("sources")))
@@ -322,12 +406,17 @@ def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, b
                 rp.summary.update(_summarize(need[i:i + batch]))
             except Exception:  # noqa: BLE001 — 1 lô lỗi (quota…) không bỏ cả kế hoạch
                 rp.failed_batches += 1
-    todo = [p for p in pages if p.meta.get("type") in _NEEDS_SUMMARY and wiki._is_active(p)
+    todo = [p for p in pages if _knowledge_page(p) and wiki._is_active(p)
             and p.meta.get("aliases") is None and p.path not in rp.aliases
             and not wiki.is_sensitive_note(p)]
     rp.missing_aliases = len(todo)
     if aliases:
         _plan_llm_aliases(todo[:limit] if limit else todo, owner_of, blocked, batch, rp)
+    for path, want in _title_collisions(pages, owners).items():       # sau cùng: lọc cả bản vừa gộp
+        existing = [str(a) for a in _as_list(by_path[path].meta.get("aliases"))]
+        planned = rp.aliases.get(path, existing)
+        res = [a for a in planned if a in want or a not in existing]   # bỏ alias gỡ, giữ alias mới
+        rp.aliases[path] = res + [a for a in want if a not in res]     # + alias chuyển tới
     return rp
 
 

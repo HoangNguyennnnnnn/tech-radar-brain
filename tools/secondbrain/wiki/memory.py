@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import datetime
 import re
+from collections.abc import Callable
 from pathlib import Path
 
 from .. import wiki as _w  # tra qua package → monkeypatch còn hiệu lực
@@ -33,25 +34,93 @@ from .retrieval import _link_graph
 from .text import _MATH_RE, _NUM_RE, _content_words, _norm_text
 
 
+def _normalize_sources(vault: str | Path, sources: list[str] | None) -> tuple[list[str], bool]:
+    """`sources=` từ agent (đường dẫn `00_Inbox/x.md`, `[[slug|nhãn]]`, slug) → dạng CHUẨN = SLUG
+    TRƠN (lint/provenance/relink chỉ đọc 1 kiểu). KHÔNG bọc `[[...]]`: Obsidian coi wikilink trong
+    frontmatter là link thật → đồ thị wiki lẫn nút `00_Inbox` (quy ước 2026-09-20: wiki chỉ link
+    wiki). Trả (sources, có_nguồn_thô) — có nguồn thô ⇒ trang tổng hợp từ nguồn, không phải chat."""
+    from .ledger import _resolve_source_cite, cite_slug
+
+    wd = wiki_dir(vault).resolve()
+    out: list[str] = []
+    from_raw = False
+    for s in sources or []:
+        s = str(s)
+        p = _resolve_source_cite(vault, s)
+        if p is not None and wd not in p.resolve().parents:
+            from_raw = True
+            s = p.stem
+        elif "[[" in s:
+            s = cite_slug(s)      # nguồn TREO (vd '[[2026-07-26]]' Daily đã mất): bỏ cú pháp link
+        out.append(s)
+    return list(dict.fromkeys(out)), from_raw
+
+
+_MIN_REPLACE_RATIO = 0.4   # body ghi đè ngắn hơn 40% bản cũ → nghi agent gửi thiếu → từ chối
+
+
+def _shouty_title(title: str) -> bool:
+    """Tiêu đề là NGUYÊN TIÊU ĐỀ PAPER viết HOA (vd 'AWQ: ACTIVATION-AWARE WEIGHT QUANTIZATION FOR
+    ON-DEVICE LLM…')? _SCHEMA §2: tên trang = TÊN KHÁI NIỆM ngôn ngữ tự nhiên → alias/search khớp
+    được, không phải dòng tiêu đề paper. Chỉ bắt ca rõ ràng: dài + gần như toàn chữ HOA."""
+    letters = [c for c in title if c.isalpha()]
+    return len(title) > 25 and len(letters) > 10 and \
+        sum(c.isupper() for c in letters) / len(letters) > 0.8
+
+
 def save_page(
     vault: str | Path, title: str, body: str, *,
     sources: list[str] | None = None, aliases: list[str] | None = None,
+    page_type: str | None = None, summary: str | None = None, replace: bool = False,
 ) -> dict:
     """Query → file back: lưu câu trả lời/phân tích thành trang wiki mới (compounding).
 
     ``aliases``: tên đồng nghĩa/viết tắt (vd 'AI') → link [[AI]] tự quy về trang này (alias-aware).
+    ``page_type``: mặc định `concept` khi `sources` trỏ note THÔ (agent ingest qua wiki_save —
+    trước đây mọi trang bị gán `note` → lint coi là write-back chat, bỏ qua kiểm summary và
+    provenance), ngược lại `note`. ``summary``: 1 dòng catalog (index.md + profile auto-link).
+    ``replace``: trang ĐÃ có → GHI ĐÈ thân bằng bản đã tích hợp (MCP wiki_save — đúng như mô tả
+    tool; trước đây vẫn append nên agent không sửa được trang sai), giữ meta + gộp sources.
+    Mặc định append (CLI `wiki save` / `ask --save`).
     """
+    from ..vault_io import patch_frontmatter
+
+    sources, from_raw = _normalize_sources(vault, sources)
     decision = resolve_action(vault, title, body=body)
     target = decision["target"]
+    # Chặn tên HOA CHỈ khi TẠO MỚI: trang đã tồn tại (kể cả tên HOA từ trước) vẫn phải update/sửa
+    # được — guard mà khoá luôn đường sửa thì agent hết cách chữa trang xấu.
+    if decision["action"] == "add" and _shouty_title(title):
+        return {"error": (
+            f"Tên trang {title!r} là nguyên tiêu đề paper viết HOA. Đặt tên = TÊN KHÁI NIỆM "
+            "(vd 'AWQ (Activation-aware Weight Quantization)'), tiêu đề đầy đủ để trong thân + "
+            "`aliases`. Lý do: tên trang là khoá khớp link/alias/tìm kiếm.")}
     if decision["action"] == "noop":
         res = {"page": str(wiki_dir(vault) / f"{target}.md"), "action": "noop", "title": target}
         log_event(vault, "save", title, f"→ NOOP [[{target}]]")
+    elif decision["action"] == "update" and replace:
+        old = load_note(wiki_dir(vault) / f"{target}.md")
+        if len(body.strip()) < _MIN_REPLACE_RATIO * len(old.body.strip()):
+            return {"error": (
+                f"Body mới chỉ {len(body.strip())} ký tự so với {len(old.body.strip())} của "
+                f"[[{target}]] — nghi gửi THIẾU. Gửi body ĐÃ TÍCH HỢP đầy đủ, hoặc wiki_update (bổ "
+                "sung) / wiki_supersede (sửa 1 claim)."), "title": target, "decision": "update"}
+        res = write_page(
+            vault, target, body, aliases=aliases,
+            sources=_normalize_sources(vault, [*(old.meta.get("sources") or []), *sources])[0],
+            page_type=page_type or str(old.meta.get("type") or "concept"),
+            status=str(old.meta.get("status") or "draft"))
+        log_event(vault, "save", title, f"→ REPLACE [[{target}]]")
     elif decision["action"] == "update":
         res = merge_page(vault, target, body, sources=sources)
         log_event(vault, "save", title, f"→ UPDATE [[{target}]] ({res['action']})")
     else:
-        res = write_page(vault, title, body, sources=sources, page_type="note", aliases=aliases)
+        res = write_page(vault, title, body, sources=sources, aliases=aliases,
+                         page_type=page_type or ("concept" if from_raw else "note"))
         log_event(vault, "save", title, f"→ [[{res['title']}]] ({res['action']})")
+    if summary and summary.strip() and res["action"] != "noop":
+        patch_frontmatter(res["page"], {"summary": " ".join(summary.split())[:200]})
+        rebuild_index(vault)
     res["decision"] = decision["action"]
     return res
 
@@ -354,14 +423,36 @@ def _append_related_link(vault: str | Path, page_title: str, link_target: str) -
     return True
 
 
+def _cosine_rows(vecs: list[list[float]]) -> Callable[[int], list[float]]:
+    """Trả hàm `row(i)` = cosine của vector i với TẤT CẢ vector, CHUẨN HOÁ MỘT LẦN.
+
+    Vì sao: luật mutual k-NN cần hạng của X trong láng giềng từng ứng viên. Đo thật trên
+    radar-vault (1.361 trang): vòng `embeddings.cosine` thuần Python 50 GIÂY mỗi `wiki_save` (MCP
+    timeout), chuẩn hoá lại ma trận mỗi ứng viên vẫn 9,6s → chuẩn hoá 1 lần còn ~0,1s.
+    """
+    try:
+        import numpy as np
+
+        m = np.asarray(vecs, dtype=np.float32)
+        m /= np.linalg.norm(m, axis=1, keepdims=True) + 1e-12
+        return lambda i: (m @ m[i]).tolist()
+    except Exception:  # noqa: BLE001 — thiếu numpy → chậm nhưng vẫn đúng
+        from .. import embeddings
+
+        return lambda i: [embeddings.cosine(vecs[i], v) for v in vecs]
+
+
 def evolve_neighbors(
-    vault: str | Path, title: str, *, k: int = 3, threshold: float = 0.55
+    vault: str | Path, title: str, *, k: int = 3, threshold: float = 0.62, mutual_k: int = 10,
 ) -> list[str]:
     """A-MEM 'link-then-evolve': sau khi viết trang X, tự nối 2 chiều tới top-k trang giống nhất
     CHƯA nối. Graph tự dày lên mỗi lần ingest, 0 LLM (tái dùng vector cache). Trả tên trang đã nối.
-    """
-    from .. import embeddings
 
+    PRECISION (2026-09-20): cosine một chiều ≥0.55 từng nối SAI — trang AWQ (lượng tử hoá TRỌNG SỐ)
+    bị nối sang 3 trang nén NGỮ CẢNH vì cùng chữ 'compression' (đo thật: 0.559–0.598, hạng 11–35).
+    Nay (a) ngưỡng 0.62 — link đúng đo được 0.62–0.69, (b) GẦN NHAU HAI CHIỀU: X phải nằm trong
+    top-`mutual_k` láng giềng của Y (mutual k-NN) → chặn trang HUB rộng bị hút mọi trang con.
+    """
     title = safe_title(title)
     pages = [p for p in iter_wiki_pages(vault) if str(p.meta.get("type")) not in _NAV_TYPES]
     idx = {p.title: i for i, p in enumerate(pages)}
@@ -373,16 +464,20 @@ def evolve_neighbors(
         return []
     xi = idx[title]
     links = _link_graph(pages)
-    cands: list[tuple[str, float]] = []
-    for j, p in enumerate(pages):
-        if j == xi or p.title in links[title] or title in links[p.title]:
-            continue
-        sim = embeddings.cosine(vecs[xi], vecs[j])
-        if sim >= threshold:
-            cands.append((p.title, sim))
-    cands.sort(key=lambda x: x[1], reverse=True)
+    free = [j for j, p in enumerate(pages)
+            if j != xi and p.title not in links[title] and title not in links[p.title]]
+    rows = _cosine_rows(vecs)
+    sims = rows(xi)
+    cands = sorted(((pages[j].title, sims[j]) for j in free if sims[j] >= threshold),
+                   key=lambda x: x[1], reverse=True)
+
+    def _mutual(tj: str) -> bool:
+        """X có nằm trong top-`mutual_k` láng giềng của Y? (chặn hub hút trang con lệch chủ đề)"""
+        row = rows(idx[tj])
+        return sum(1 for s in row if s > row[xi]) < mutual_k + 1   # +1: chính Y (sim=1) trong hàng
+
     linked = []
-    for tj, _ in cands[:k]:
+    for tj, _ in [c for c in cands if _mutual(c[0])][:k]:
         _append_related_link(vault, tj, title)        # láng giềng ← [[X]]
         _append_related_link(vault, title, tj)        # X → [[láng giềng]]
         linked.append(tj)

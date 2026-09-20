@@ -1010,16 +1010,20 @@ def wiki_lint(
 def wiki_fix_links(
     apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định dry-run)"),
 ) -> None:
-    """Gỡ link GÃY (dangling + self-link) → chữ thường (0 LLM). Root-cause trang ma / tự link."""
+    """Sửa link GÃY (0 LLM): tên biến thể của trang có thật → NỐI LẠI đúng trang; dangling thật +
+    self-link → chữ thường."""
     from . import wiki
 
     vault = get_settings().vault_path
     r = wiki.unlink_broken_links(vault, apply=apply)
     tag = "[green]ĐÃ SỬA[/]" if apply else "[yellow]DRY-RUN[/]"
-    console.print(f"{tag}: {r['unlinked']} link gãy/self / {r['pages']} trang")
-    for t in r["targets"][:20]:
+    console.print(f"{tag}: nối lại {len(r['redirected'])} · gỡ {r['unlinked']} link gãy/self "
+                  f"/ {r['pages']} trang")
+    for src, dst in list(r["redirected"].items())[:20]:
+        console.print(f"  ↪ {_wl(src)} → {_wl(dst)}")
+    for t in [t for t in r["targets"] if t not in r["redirected"]][:20]:
         console.print(f"  · {_wl(t)}")
-    if not apply and r["unlinked"]:
+    if not apply and (r["unlinked"] or r["redirected"]):
         console.print("[dim]→ thêm --apply để ghi[/]")
 
 

@@ -101,6 +101,110 @@ class TestMCPServer:
         assert "wiki_save" in res["message"]
         assert "Nội dung nguồn cần tổng hợp" in res["source_content"]
 
+    def test_capture_then_ingest_in_one_turn(self, server, monkeypatch):
+        # Hồi quy 2026-09-19: Gemini/Antigravity gọi capture_from_url → chỉ lưu 00_Inbox rồi dừng,
+        # người dùng phải nói thêm "add hẳn vào wiki" mới ingest. Giờ capture trả luôn ingest.
+        from secondbrain import capture
+        from secondbrain.capture import CaptureResult
+
+        def fake_capture(url, vault, save=True):
+            f = Path(vault) / "00_Inbox" / "2026-09-19_arxiv_221017323_GPTQ.md"
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text("---\nsource: https://arxiv.org/abs/2210.17323\nfulltext: false\n---\n"
+                         "# GPTQ\n\nAbstract.", encoding="utf-8")
+            return CaptureResult("GPTQ", "", url, "00_Inbox/2026-09-19_arxiv_221017323_GPTQ.md")
+
+        monkeypatch.setattr(capture, "capture_from_url", fake_capture)
+        monkeypatch.setenv("SB_MCP_SERVER", "1")
+        monkeypatch.setenv("SB_MCP_CLIENT", "antigravity")
+        res = server.capture_from_url("https://arxiv.org/abs/2210.17323")
+        ing = res["ingest"]
+        assert res["status"] == "captured" and ing["action"] == "delegate_to_agent"
+        assert "không hỏi lại" in res["next_step"]
+        # Trích nguồn = link URL GỐC, không [[note thô]] (wiki chỉ link wiki)
+        assert ing["cite"] == ("[2026-09-19 arxiv 221017323 GPTQ]"
+                               "(https://arxiv.org/abs/2210.17323)")
+        assert "QUY TẮC CHẤT LƯỢNG" in ing["message"] and "type=concept|entity" in ing["message"]
+        assert "CHỈ có abstract" in ing["message"]                  # fulltext: false → cảnh báo
+        only = server.capture_from_url("https://arxiv.org/abs/2210.17323", ingest=False)
+        assert "ingest" not in only and "wiki_ingest" in only["next_step"]
+
+    def test_wiki_save_replaces_existing_page_keeping_meta(self, server):
+        # Mô tả tool là GHI ĐÈ bằng body đã tích hợp — trước đây thực tế vẫn append (merge_page)
+        # nên agent không sửa được trang sai (vd trang GPTQ viết từ abstract).
+        from secondbrain import vault_io, wiki
+
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        (inbox / "a.md").write_text("---\ncreated: x\n---\n# a\n", encoding="utf-8")
+        wiki.write_page(server.vault_path, "GPTQ", "Nội dung sai: dùng xấp xỉ Fisher đường chéo.",
+                        sources=["00_Inbox/a.md"], page_type="concept",   # dạng đường dẫn cũ
+                        aliases=["GPTQ Quantization"])
+        pf = server.vault_path / "_Wiki" / "GPTQ.md"
+        vault_io.patch_frontmatter(pf, {"summary": "cũ"})
+        res = server.wiki_save("GPTQ", "GPTQ dùng Hessian lớp 2XXᵀ, lượng tử cột theo thứ tự cố "
+                               "định, cập nhật lười theo khối 128 cột.", sources=["[[b|b]]"])
+        note = vault_io.load_note(pf)
+        assert res["decision"] == "update" and "Fisher" not in note.body
+        # sources = SLUG TRƠN (wiki chỉ link wiki) — kể cả nguồn treo, bỏ cú pháp [[...]]
+        assert note.meta["sources"] == ["a", "b"] and note.meta["summary"] == "cũ"
+        assert note.meta["aliases"] == ["GPTQ Quantization"] and note.meta["type"] == "concept"
+        short = server.wiki_save("GPTQ", "ngắn")                     # nghi gửi thiếu → từ chối
+        assert "error" in short and "Hessian" in vault_io.load_note(pf).body
+
+    def test_capture_existing_ingested_source_returns_pages(self, server, monkeypatch):
+        # Nguồn ĐÃ capture + đã nạp → không tạo bản trùng, không ingest lại; báo trang đang trích.
+        from secondbrain import capture, wiki
+        from secondbrain.capture import CaptureResult
+
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        (inbox / "gptq.md").write_text(
+            "---\nsource: x\nwiki_status: ingested\n---\n# GPTQ\n", encoding="utf-8")
+        wiki.write_page(server.vault_path, "GPTQ", "thân", sources=["[[gptq|GPTQ paper]]"])
+        monkeypatch.setattr(capture, "capture_from_url", lambda u, v, save=True: CaptureResult(
+            "GPTQ", "", u, "00_Inbox/gptq.md", duplicate=True))
+        res = server.capture_from_url("https://arxiv.org/abs/2210.17323")
+        assert res["status"] == "exists" and res["pages"] == ["GPTQ"] and "ingest" not in res
+
+    def test_wiki_save_rejects_unknown_type(self, server):
+        assert "error" in server.wiki_save("X", "body", page_type="random")
+
+    def test_wiki_save_url_source_is_captured_and_must_be_reread(self, server, monkeypatch):
+        # Vault thật 2026-09-19 (AWQ): agent viết trang từ KÝ ỨC MODEL, để URL arXiv ở sources →
+        # không có bản thô để đối chiếu. Nay server tự capture rồi đòi viết lại THEO nguồn.
+        from secondbrain import capture, vault_io
+        from secondbrain.capture import CaptureResult
+
+        def fake(url, vault, save=True):
+            p = Path(vault) / "00_Inbox" / "2026_arxiv_230600978_AWQ.md"
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(f"---\nsource: {url}\nfulltext: true\n---\n# AWQ\n\nToàn văn.\n",
+                         encoding="utf-8")
+            return CaptureResult("AWQ", p.read_text(encoding="utf-8"), url,
+                                 "00_Inbox/2026_arxiv_230600978_AWQ.md")
+
+        monkeypatch.setattr(capture, "capture_from_url", fake)
+        res = server.wiki_save("AWQ (Activation-aware Weight Quantization)",
+                               "AWQ giữ 1% kênh trọng số nổi bật theo activation.",
+                               sources=["https://arxiv.org/abs/2306.00978"])
+        assert res["captured_sources"] == ["2026_arxiv_230600978_AWQ"]
+        assert "wiki_read" in res["next_step"]                  # bắt đọc nguồn rồi ghi lại
+        srcs = vault_io.load_note(Path(res["page"])).meta["sources"]
+        assert srcs == ["2026_arxiv_230600978_AWQ"]            # slug thật, không còn URL
+
+    def test_wiki_save_refuses_paper_title_in_shouting_caps(self, server):
+        # Gemini 3.1 Pro từng đặt tên trang = nguyên tiêu đề paper viết HOA → tên trang vô dụng
+        # cho link/alias/tìm kiếm (file 'AWQ- ACTIVATION-AWARE WEIGHT QUANTIZATION FOR…').
+        res = server.wiki_save(
+            "AWQ: ACTIVATION-AWARE WEIGHT QUANTIZATION FOR ON-DEVICE LLM COMPRESSION",
+            "Nội dung đủ dài về lượng tử hoá theo activation.")
+        assert "error" in res and "TÊN KHÁI NIỆM" in res["error"]
+        assert not list((server.vault_path / "_Wiki").glob("AWQ*"))
+        ok = server.wiki_save("AWQ (Activation-aware Weight Quantization)",
+                              "Nội dung đủ dài về lượng tử hoá theo activation.")
+        assert "error" not in ok
+
     def test_wiki_ingest_legacy_antigravity_model(self, server, monkeypatch):
         from types import SimpleNamespace
 

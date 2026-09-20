@@ -21,6 +21,7 @@ from .ledger import (
     _ledger_key,
     _resolve_in_vault,
     _src_hash,
+    cite_slug,
     is_source_ingested,
     mark_source_ingested,
 )
@@ -286,7 +287,8 @@ def _write_pages_evolving(
         elif decision["action"] == "update" and pf.exists():
             ex = load_note(pf)
             ex_srcs = ex.meta.get("sources") or []
-            if src_link in ex_srcs and set(ex_srcs) == {src_link}:
+            # So theo SLUG: trang cũ có thể còn ghi `[[slug|nhãn]]` (quy ước trước 2026-09-20).
+            if {cite_slug(s) for s in ex_srcs} == {cite_slug(src_link)}:
                 # Re-ingest đúng một nguồn đã tạo trang này: được replace bản tổng hợp của nguồn đó.
                 res = write_page(
                     vault, target, b, sources=ex_srcs,
@@ -375,7 +377,7 @@ def ingest(
     if not pages:
         return {"action": "failed", "error": "LLM không trả trang nào", "source": src.title}
 
-    src_link = f"[[{src.title}|{src.title.replace('_', ' ')}]]"
+    src_link = src.title                     # slug trơn: wiki chỉ link wiki
     written = _write_pages_evolving(vault, pages, src_link, replace=force)
     mark_source_ingested(vault, src.path, h)  # frontmatter + ledger → MCP/web/CLI đồng bộ
     # Coverage guard (0-LLM, anti-loss): fact (số/công thức/nội dung) KHÔNG vào được trang → PIN
@@ -470,7 +472,7 @@ def recompile(
     if not pages:
         return {"action": "failed", "error": "LLM không trả trang nào", "source": src.title}
 
-    src_link = f"[[{src.title}|{src.title.replace('_', ' ')}]]"
+    src_link = src.title                     # slug trơn: wiki chỉ link wiki
     written = _write_pages_evolving(vault, pages, src_link, replace=True)
     detail = f"recompile → {len(written)} trang · {len(extracted)} facts (cache)"
     if vinfo:

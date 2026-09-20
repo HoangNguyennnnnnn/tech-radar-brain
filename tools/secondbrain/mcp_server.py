@@ -165,17 +165,37 @@ _TOOLS = [
         "description": (
             "Lưu/GHI ĐÈ 1 trang wiki (_Wiki/). Trả decision (add/update/noop) + auto_linked "
             "(trang tự nối) + broken_links. Khi UPDATE: hãy wiki_query đọc trang cũ rồi gửi body "
-            "ĐÃ TÍCH HỢP. Chỉ bổ sung 1 ý → dùng wiki_update thay vì wiki_save."
+            "ĐÃ TÍCH HỢP. Chỉ bổ sung 1 ý → dùng wiki_update thay vì wiki_save. Trang tổng hợp từ "
+            "NGUỒN (ingest): sources=[đường dẫn note thô] + type concept|entity + summary 1 dòng."
         ),
         "inputSchema": {
             "type": "object",
             "properties": {
-                "title": {"type": "string"},
+                "title": {
+                    "type": "string",
+                    "description": "TÊN KHÁI NIỆM ngôn ngữ tự nhiên (vd 'AWQ (Activation-aware "
+                                   "Weight Quantization)') — KHÔNG phải nguyên tiêu đề paper viết "
+                                   "HOA (bị từ chối); tiêu đề đầy đủ để trong thân + aliases",
+                },
                 "body": {"type": "string", "description": "Body markdown"},
-                "sources": {"type": "array", "items": {"type": "string"}},
+                "sources": {
+                    "type": "array", "items": {"type": "string"},
+                    "description": "Note thô đã dùng (vd '00_Inbox/x.md'). URL cũng được: server "
+                                   "TỰ capture về 00_Inbox (arXiv = toàn văn) rồi trả next_step "
+                                   "để bạn đọc nguồn và viết lại trang THEO nguồn",
+                },
                 "aliases": {
                     "type": "array", "items": {"type": "string"},
                     "description": "Tên đồng nghĩa/viết tắt (vd 'AI') → [[AI]] tự quy về trang này",
+                },
+                "type": {
+                    "type": "string", "enum": ["concept", "entity", "note"],
+                    "description": "concept/entity = tri thức từ nguồn; note = ghi chú/câu trả lời "
+                                   "chat. Bỏ trống: có sources thô → concept, không → note",
+                },
+                "summary": {
+                    "type": "string",
+                    "description": "1 dòng ≤160 ký tự: trang LÀ GÌ (dòng catalog index.md)",
                 },
             },
             "required": ["title", "body"],
@@ -236,22 +256,36 @@ _TOOLS = [
     },
     {
         "name": "capture_from_url",
-        "description": "Fetch web page → strip HTML → note 00_Inbox/ (nguồn raw).",
+        "description": (
+            "THÊM 1 NGUỒN WEB vào bộ não: lưu nguồn THÔ vào 00_Inbox/ RỒI INGEST vào wiki trong "
+            "CÙNG lượt (ingest=true mặc định). Người dùng nói 'thêm/add/lưu vào vault|wiki|não' = "
+            "cả 2 bước — làm tiếp theo 'ingest' trả về NGAY, KHÔNG dừng ở Inbox, KHÔNG hỏi lại. "
+            "ingest=false CHỈ khi người dùng nói rõ 'chỉ lưu / đọc sau'. arXiv (abs/pdf/html): tự "
+            "lấy TOÀN VĂN + tác giả/ngày (không chỉ abstract)."
+        ),
         "inputSchema": {
             "type": "object",
-            "properties": {"url": {"type": "string"}},
+            "properties": {
+                "url": {"type": "string"},
+                "ingest": {"type": "boolean", "default": True,
+                           "description": "false = chỉ lưu thô (người dùng nói 'đọc sau')"},
+            },
             "required": ["url"],
         },
     },
     {
         "name": "capture_file",
         "description": (
-            "Đọc file .docx/.xlsx/.pptx/.pdf → trích text → note 00_Inbox/ (nguồn raw). "
-            ".pdf cần 'uv sync --extra pdf'. Sau đó wiki_ingest để tổng hợp vào wiki."
+            "THÊM 1 FILE (.docx/.xlsx/.pptx/.pdf) vào bộ não: trích text → note 00_Inbox/ RỒI "
+            "INGEST vào wiki trong cùng lượt (ingest=true mặc định, như capture_from_url). "
+            ".pdf cần 'uv sync --extra pdf'."
         ),
         "inputSchema": {
             "type": "object",
-            "properties": {"path": {"type": "string", "description": "Đường dẫn file"}},
+            "properties": {
+                "path": {"type": "string", "description": "Đường dẫn file"},
+                "ingest": {"type": "boolean", "default": True},
+            },
             "required": ["path"],
         },
     },
@@ -402,15 +436,17 @@ class MCPServer:
                 a.get("question"), a.get("mode", "auto"), a.get("k", 8)),
             "wiki_read": lambda a: self.wiki_read(a.get("paths") or []),
             "wiki_save": lambda a: self.wiki_save(
-                a.get("title"), a.get("body"), a.get("sources"), a.get("aliases")),
+                a.get("title"), a.get("body"), a.get("sources"), a.get("aliases"),
+                a.get("type"), a.get("summary")),
             "wiki_update": lambda a: self.wiki_update(
                 a.get("title"), a.get("new_info"), a.get("sources"), a.get("contradicts")),
             "wiki_supersede": lambda a: self.wiki_supersede(
                 a.get("title"), a.get("old_claim"), a.get("new_claim"), a.get("sources")),
             "wiki_lint": lambda a: self.wiki_lint(),
             "wiki_dream": lambda a: self.wiki_dream(a.get("threshold", 0.55)),
-            "capture_from_url": lambda a: self.capture_from_url(a.get("url")),
-            "capture_file": lambda a: self.capture_file(a.get("path")),
+            "capture_from_url": lambda a: self.capture_from_url(
+                a.get("url"), a.get("ingest", True)),
+            "capture_file": lambda a: self.capture_file(a.get("path"), a.get("ingest", True)),
         }
         handler = handlers.get(name)
         return handler(args) if handler else None
@@ -436,7 +472,13 @@ class MCPServer:
             if is_report:                    # cáo phó/sự kiện/tuyển dụng xuống cuối → tech dẫn
                 pages = wiki.deprioritize_noise(pages)
             for p in pages:
-                context.append(f"# {p['title']}\n\n{p.get('body') or p.get('snippet', '')}")
+                if p.get("body_omitted"):        # hết ngân sách → THẺ: nói trang có gì để đi tiếp
+                    outline = " · ".join(p.get("outline") or []) or "(không có mục)"
+                    context.append(
+                        f"# {p['title']} (chỉ THẺ — gọi wiki_read(['{p['title']}']) nếu cần)\n\n"
+                        f"{p.get('snippet', '')}\n\nMục: {outline}")
+                else:
+                    context.append(f"# {p['title']}\n\n{p.get('body') or p.get('snippet', '')}")
                 entities.append(p["title"])
             if not entities:                      # wiki chưa có trang liên quan → quét note raw
                 ctx, entities = self._raw_keyword_search(query, top_k)
@@ -580,9 +622,10 @@ class MCPServer:
 
             host = client_label()
             src_path = Path(source) if Path(source).is_absolute() else self.vault_path / source
-            content = ""
+            content, src_meta = "", {}
             try:
-                content = load_note(src_path).body
+                src_note = load_note(src_path)
+                content, src_meta = src_note.body, src_note.meta
             except Exception as e:  # noqa: BLE001
                 logger.warning(f"wiki_ingest đọc nguồn lỗi: {e}")
             existing = wiki.page_digest(self.vault_path)
@@ -603,6 +646,14 @@ class MCPServer:
                 min_pages = 2
             else:
                 min_pages = 1
+            # Trích nguồn inline = link URL GỐC (wiki chỉ [[link]] trang wiki — quy ước 2026-09-20).
+            src_url = str(src_meta.get("source") or "").strip()
+            label = src_path.stem.replace("_", " ")
+            cite = f"[{label}]({src_url})" if src_url.startswith(("http://", "https://")) else label
+            fulltext_warning = (
+                "Nguồn CHỈ có abstract (fulltext: false) — trang viết từ đây sẽ thiếu phương pháp/"
+                "kết quả. Báo người dùng và đề nghị capture_file bản PDF trước khi ingest sâu."
+                if src_meta.get("fulltext") is False else "")
             return {
                 "action": "delegate_to_agent",
                 "client": host,
@@ -633,9 +684,24 @@ class MCPServer:
                     "vào lịch sử). NỐI link 2 chiều (wiki_save tự nối qua auto_linked).\n"
                     "4) LƯU + LAN TOẢ: wiki_save (ADD/ghi đè) / wiki_update (bổ sung) mỗi trang. "
                     "Đọc review_neighbors trả về → rà các trang trỏ tới trang vừa đổi (cập nhật "
-                    "bộ nhớ sau update). Diễn giải tiếng Việt, giữ thuật ngữ Anh."
+                    "bộ nhớ sau update). Diễn giải tiếng Việt, giữ thuật ngữ Anh.\n"
+                    "QUY TẮC CHẤT LƯỢNG (bắt buộc):\n"
+                    "   • CHỈ viết điều source_content NÓI. Kiến thức nền ngoài nguồn: bỏ, hoặc "
+                    "ghi rõ '(kiến thức nền, không từ nguồn)'. KHÔNG bịa số liệu/tác giả/năm.\n"
+                    f"   • Trích nguồn inline `{cite}` sau ý quan trọng — KHÔNG [[link]] sang note "
+                    "thô (wiki chỉ [[link]] trang wiki); "
+                    "wiki_save(sources=[source], type=concept|entity, summary=1 dòng ≤160 ký "
+                    "tự, aliases=[bản dịch/viết tắt]).\n"
+                    "   • Định lượng giữ NGUYÊN VĂN: số, bảng kết quả, công thức LaTeX $...$.\n"
+                    "   • Paper: đủ vấn đề → phương pháp (từng bước) → thí nghiệm/số liệu → "
+                    "hạn chế.\n"
+                    "   • '## Liên quan' CHỈ trang THẬT SỰ liên quan có trong existing_pages — "
+                    "không nối cho có.\n"
+                    "   • Xong: báo người dùng danh sách trang + điều CHƯA có trong nguồn."
+                    + (f"\n⚠️ {fulltext_warning}" if fulltext_warning else "")
                 ),
                 "source": source,
+                "cite": cite,
                 "source_content": content,
                 "source_outline": outline,
                 "suggested_min_pages": min_pages,
@@ -645,7 +711,7 @@ class MCPServer:
             self.vault_path, source, page_title=title or None, verify=True,
         )
 
-    def wiki_query(self, question: str, k: int = 100) -> dict:
+    def wiki_query(self, question: str, k: int = 8) -> dict:   # khớp default trong inputSchema
         from . import wiki
 
         res = wiki.query_context(self.vault_path, question or "", k=k)
@@ -673,7 +739,9 @@ class MCPServer:
             "found": res.get("found", False),
             "instruction": (
                 f"Viết báo cáo theo ĐÚNG report_template (mode={m}): giữ nguyên tiêu đề ## và "
-                "BẢNG, điền từ 'pages', trích [[Tên trang]] từng ô, KHÔNG bịa; thiếu → 'chưa rõ'."
+                "BẢNG, điền từ 'pages', trích [[Tên trang]] từng ô, KHÔNG bịa; thiếu → 'chưa rõ'. "
+                "Trang có `body_omitted` hoặc `body_trimmed` chỉ kèm phần liên quan nhất + "
+                "`outline` (danh sách mục) → cần thêm thì gọi wiki_read([tên trang]), đừng đoán."
             ),
         }
 
@@ -693,17 +761,53 @@ class MCPServer:
             ),
         }
 
+    def _capture_url_sources(
+        self, sources: list[str] | None,
+    ) -> tuple[list[str], list[str], list[str]]:
+        """`sources` là URL chưa có bản thô → TỰ capture vào 00_Inbox (arXiv = TOÀN VĂN) rồi thay
+        bằng slug note. Vì sao: agent hay ghi trang từ KIẾN THỨC MODEL rồi để URL ở `sources`
+        (AWQ 2026-09-19) → không có bản thô để đối chiếu, lint báo 'nguồn không truy được'.
+        Trả (sources đã thay, note vừa capture, lỗi capture)."""
+        from . import capture
+
+        out: list[str] = []
+        captured: list[str] = []
+        failed: list[str] = []
+        for s in sources or []:
+            s = str(s).strip()
+            if not s.lower().startswith(("http://", "https://")):
+                out.append(s)
+                continue
+            try:
+                res = capture.capture_from_url(s, Path(self.vault_path), save=True)
+            except Exception as e:  # noqa: BLE001 — offline/404: giữ URL, báo agent
+                failed.append(f"{s} → {e}")
+                out.append(s)
+                continue
+            slug = Path(res.saved_path or "").stem
+            out.append(slug or s)
+            if slug and not res.duplicate:
+                captured.append(slug)
+        return list(dict.fromkeys(out)), captured, failed
+
     def wiki_save(
         self, title: str, body: str, sources: list[str] | None = None,
-        aliases: list[str] | None = None,
+        aliases: list[str] | None = None, page_type: str | None = None,
+        summary: str | None = None,
     ) -> dict:
         from . import wiki
 
         if not title or not body:
             return {"error": "title + body required"}
+        sources, captured, cap_failed = self._capture_url_sources(sources)
+        if page_type not in (None, "", "concept", "entity", "note"):
+            return {"error": f"type không hợp lệ: {page_type!r} (concept|entity|note)"}
         # Mem0: quyết định ADD/UPDATE/NOOP TRƯỚC khi ghi (cảnh báo nếu khái niệm đã có trang).
         decision = wiki.resolve_action(self.vault_path, title, body=body)
-        res = wiki.save_page(self.vault_path, title, body, sources=sources, aliases=aliases)
+        res = wiki.save_page(self.vault_path, title, body, sources=sources, aliases=aliases,
+                             page_type=page_type or None, summary=summary, replace=True)
+        if "error" in res:                     # body ghi đè quá ngắn → không ghi, trả hướng dẫn
+            return res
         res["decision"] = decision["action"]
         if decision["action"] == "update":
             res["note"] = (
@@ -715,6 +819,15 @@ class MCPServer:
         # Luồng Antigravity: agent wiki_save thay wiki_ingest → đóng dấu raw Inbox (sources=)
         # để web/MCP list_notes thấy 'đã nạp' (không chỉ khi gọi wiki.ingest litellm).
         res["marked_sources"] = wiki.mark_sources_from_cites(self.vault_path, sources)
+        if captured:                        # URL → vừa capture bản thô: trang phải viết TỪ nguồn
+            res["captured_sources"] = captured
+            res["next_step"] = (
+                f"Nguồn vừa được lưu vào 00_Inbox: {', '.join(captured)}. CHƯA XONG: gọi "
+                f"wiki_read(['{captured[0]}']) đọc TOÀN VĂN rồi wiki_save lại trang này viết theo "
+                "nguồn (số liệu/công thức/hạn chế đúng như nguồn), không theo ký ức model."
+            )
+        if cap_failed:
+            res["capture_failed"] = cap_failed
         # Feedback ground-link: báo [[link]] trỏ trang chưa có + gợi ý tên gần đúng để agent sửa.
         chk = wiki.check_links(self.vault_path, body)
         res["broken_links"] = chk["broken_links"]
@@ -795,27 +908,58 @@ class MCPServer:
             ),
         }
 
-    def capture_from_url(self, url: str) -> dict:
+    def capture_from_url(self, url: str, ingest: bool = True) -> dict:
         try:
             from .capture import capture_from_url as _capture
 
             result = _capture(url, self.vault_path, save=True)
-            return {"title": result.title, "saved_path": result.saved_path, "status": "captured"}
         except Exception as e:
             logger.warning(f"capture_from_url error: {e}")
             return {"status": "failed", "reason": str(e)}
+        return self._after_capture(result, ingest)
 
-    def capture_file(self, path: str) -> dict:
+    def capture_file(self, path: str, ingest: bool = True) -> dict:
         if not path:
             return {"status": "failed", "reason": "path required"}
         try:
             from .capture import capture_from_file
 
             result = capture_from_file(path, self.vault_path, save=True)
-            return {"title": result.title, "saved_path": result.saved_path, "status": "captured"}
         except Exception as e:
             logger.warning(f"capture_file error: {e}")
             return {"status": "failed", "reason": str(e)}
+        return self._after_capture(result, ingest)
+
+    def _after_capture(self, result, ingest: bool) -> dict:
+        """'Thêm vào bộ não' = capture + ingest TRONG 1 LƯỢT. Trước đây capture chỉ trả
+        saved_path → agent (Gemini/Antigravity 2026-09-19) dừng ở 00_Inbox, người dùng phải nhắc
+        thêm một câu nữa mới ingest."""
+        from . import wiki
+
+        out: dict = {"title": result.title, "saved_path": result.saved_path, "status": "captured"}
+        if getattr(result, "upgraded", False):
+            out["status"] = "upgraded"          # note arXiv cũ chỉ abstract → nâng cấp toàn văn
+        if getattr(result, "duplicate", False):
+            out["status"] = "exists"            # đã capture trước → dùng lại, không tạo bản trùng
+            src = self.vault_path / result.saved_path
+            if wiki.is_source_ingested(self.vault_path, src):
+                slug = src.stem
+                out["pages"] = [p.title for p in wiki.iter_wiki_pages(self.vault_path)
+                                if slug in str(p.meta.get("sources") or "")]
+                out["next_step"] = ("Nguồn ĐÃ có trong bộ não — báo người dùng các trang trong "
+                                    "'pages' (wiki_read để xem), không ingest lại.")
+                return out
+        if not ingest or not result.saved_path:
+            out["next_step"] = "Đã lưu THÔ. Muốn đưa vào wiki: wiki_ingest(source=saved_path)."
+            return out
+        out["ingest"] = self.wiki_ingest(result.saved_path)
+        out["next_step"] = (
+            "CHƯA XONG — làm tiếp NGAY theo ingest.message (viết trang bằng wiki_save/"
+            "wiki_update), không hỏi lại người dùng; xong mới báo kết quả."
+            if out["ingest"].get("action") == "delegate_to_agent"
+            else "Đã ingest vào wiki — báo các trang trong 'ingest'."
+        )
+        return out
 
     # ── stdio loop ──────────────────────────────────────────────────────────────
     def _process_line(self, line: str) -> str | None:

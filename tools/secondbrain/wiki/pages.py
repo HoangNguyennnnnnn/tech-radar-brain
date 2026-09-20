@@ -5,7 +5,7 @@ from __future__ import annotations
 import datetime
 import re
 from collections.abc import Callable, Iterable
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from ..vault_io import Note, load_note, save_note
@@ -119,6 +119,8 @@ class LinkSanitizeCtx:
 
     allowed: set[str]
     alias_map: dict[str, str]  # _norm_name / acronym → title
+    raw_urls: dict[str, str] = field(default_factory=dict)      # note thô (casefold) → URL nguồn
+    wiki_titles: frozenset[str] = frozenset()                   # chỉ trang _Wiki (kể cả peer batch)
 
 
 def build_link_sanitize_ctx(
@@ -126,11 +128,38 @@ def build_link_sanitize_ctx(
 ) -> LinkSanitizeCtx:
     """allowed = trang wiki + note raw + tiêu đề batch (peer cùng lần ingest)."""
     pages = list(iter_wiki_pages(vault))
-    allowed = {p.title for p in pages} | {n.title for n in all_notes_outside_wiki(vault)}
+    raws = list(all_notes_outside_wiki(vault))
+    allowed = {p.title for p in pages} | {n.title for n in raws}
+    wiki_titles = {p.title for p in pages}
     for t in extra_titles:
         if t := safe_title(str(t)):
             allowed.add(t)
-    return LinkSanitizeCtx(allowed=allowed, alias_map=_alias_map(pages))
+            wiki_titles.add(t)
+    return LinkSanitizeCtx(
+        allowed=allowed, alias_map=_alias_map(pages),
+        raw_urls={n.title.casefold(): str(n.meta.get("source") or "").strip() for n in raws},
+        wiki_titles=frozenset(wiki_titles),
+    )
+
+
+def raw_cites_to_urls(body: str, ctx: LinkSanitizeCtx) -> str:
+    """`[[note-thô|nhãn]]` trong thân trang wiki → `[nhãn](URL nguồn)`, hoặc nhãn trơn nếu nguồn
+    không có URL. Idempotent.
+
+    Quy ước (2026-09-20): **trang wiki chỉ [[link]] trang wiki**. Link tới `00_Inbox` làm bẩn đồ
+    thị Obsidian (bấm khái niệm ra bản thô) và điều hướng sai tầng; provenance vẫn đủ: `sources`
+    frontmatter giữ slug note thô, thân trích URL GỐC đọc được. Không đụng link trang wiki.
+    """
+    def _repl(m: re.Match[str]) -> str:
+        target, label = m.group(1).strip(), m.group(2)
+        base = target.split("#", 1)[0].strip()
+        display = (label if label is not None else base).strip()
+        if not base or base in ctx.wiki_titles or base.casefold() not in ctx.raw_urls:
+            return m.group(0)                      # trang wiki / đích lạ → để sanitize lo
+        url = ctx.raw_urls[base.casefold()]
+        return f"[{display}]({url})" if url.startswith(("http://", "https://")) else display
+
+    return _SANITIZE_LINK_RE.sub(_repl, body)
 
 
 def sanitize_wikilinks(
@@ -159,7 +188,7 @@ def sanitize_wikilinks(
             return hit
         if (n := _norm_name(t)) and (canon := amap.get(n)) and canon in allowed:
             return canon
-        if (ac := _acronym(t)) and (canon := amap.get(ac)) and canon in allowed:
+        if (canon := _acro_lookup(amap, t)) and canon in allowed:
             return canon
         return None
 
@@ -304,6 +333,7 @@ def write_page(
     action = "updated" if page_file.exists() else "created"
     ctx = link_ctx or build_link_sanitize_ctx(vault, extra_titles=[title])
     body = strip_ingest_artifacts(sanitize_latex_math(body))
+    body = raw_cites_to_urls(body, ctx)          # wiki chỉ link wiki: trích nguồn thô → URL gốc
     body = sanitize_wikilinks(
         body, page_title=title, allowed=ctx.allowed | {title}, alias_map=ctx.alias_map,
     )
@@ -375,7 +405,7 @@ def check_links(vault: str | Path, body: str) -> dict:
     amap = _alias_map(pages)        # alias/acronym/ký-hiệu → title: [[AI]] không bị tính broken
 
     def _resolvable(t: str) -> bool:
-        return t in valid or _norm_name(t) in amap or bool(_acronym(t)) and _acronym(t) in amap
+        return t in valid or _norm_name(t) in amap or _acro_lookup(amap, t) is not None
 
     targets = {m.split("|")[0].strip() for m in re.findall(r"\[\[([^\]]+)\]\]", body)}
     broken = sorted(t for t in targets if t and not _resolvable(t))
@@ -406,16 +436,35 @@ def _name_variants(title: str, aliases: list[str]) -> set[str]:
     return out
 
 
-def _alias_map(pages: list[Note]) -> dict[str, str]:
+class AliasMap(dict):
+    """norm-variant (title/alias + viết tắt của tên nhiều từ) → title. `.names`: CHỈ tên thật
+    (title/alias chuẩn hoá) — tra VIẾT TẮT CỦA LINK phải đi qua đây (`_acro_lookup`)."""
+
+    names: dict[str, str]
+
+
+def _alias_map(pages: list[Note]) -> AliasMap:
     """norm-variant (title/alias/acronym) → title trang. Khớp link/alias O(1), 0 LLM.
 
     Trang đầu tiên chiếm 1 variant (setdefault) → ổn định khi acronym trùng (vd 2 trang cùng 'ai').
     """
-    m: dict[str, str] = {}
+    m = AliasMap()
+    m.names = {}
     for p in pages:
         for v in _name_variants(p.title, _page_aliases(p.meta)):
             m.setdefault(v, p.title)
+        for n in (p.title, *_page_aliases(p.meta)):
+            if nn := _norm_name(n):
+                m.names.setdefault(nn, p.title)
     return m
+
+
+def _acro_lookup(amap: dict[str, str], name: str) -> str | None:
+    """Link nhiều từ → trang có TÊN THẬT bằng viết tắt của nó ('Retrieval Augmented Generation' →
+    trang 'RAG'). KHÔNG so viết tắt với viết tắt: 'CoQA dataset' ('cd') từng khớp 'Community
+    detection' ('cd') → lint giấu link gãy, wiki_save UPDATE nhầm trang, multihop đi sai."""
+    ac = _acronym(name)
+    return getattr(amap, "names", amap).get(ac) if ac else None
 
 
 def title_resolver(pages: dict[str, Note]) -> Callable[[str], str | None]:
@@ -425,7 +474,7 @@ def title_resolver(pages: dict[str, Note]) -> Callable[[str], str | None]:
 
     def resolve(target: str) -> str | None:
         t = target.split("|")[0].strip()
-        return t if t in pages else (amap.get(_norm_name(t)) or amap.get(_acronym(t)))
+        return t if t in pages else (amap.get(_norm_name(t)) or _acro_lookup(amap, t))
 
     return resolve
 
@@ -446,9 +495,9 @@ def resolve_link_target(
     if name_s in by_title:
         return name_s
     amap = _alias_map(pages)
-    for cand in (_norm_name(name), _acronym(name)):
-        if cand and cand in amap:
-            return amap[cand]
+    if hit := (amap.get(_norm_name(name)) if _norm_name(name) else None) or _acro_lookup(
+            amap, name):
+        return hit
     norm_to_title = {_norm_name(p.title): p.title for p in pages}
     near = difflib.get_close_matches(_norm_name(name), list(norm_to_title), n=1, cutoff=fuzzy)
     if near:

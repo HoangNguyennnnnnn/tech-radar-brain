@@ -169,6 +169,13 @@ def mark_source_ingested(
     return {"path": key, "stamped": stamped, "hash": content_hash}
 
 
+def cite_slug(cite: str) -> str:
+    """1 mục `sources=` (mọi thời kỳ: `[[slug|nhãn]]`, `00_Inbox/x.md`, slug) → SLUG so sánh được.
+    Dùng để đối chiếu nguồn bất kể trang cũ còn ghi kiểu wikilink (quy ước cũ) hay slug trơn."""
+    m = re.search(r"\[\[([^\]|#]+)", str(cite))
+    return Path((m.group(1) if m else str(cite)).strip()).stem
+
+
 def _resolve_source_cite(vault: str | Path, cite: str) -> Path | None:
     """Resolve 1 mục `sources=` → file raw nếu có: `[[slug|nhãn]]` / slug / `00_Inbox/x.md`."""
     m = re.search(r"\[\[([^\]|#]+)", str(cite))

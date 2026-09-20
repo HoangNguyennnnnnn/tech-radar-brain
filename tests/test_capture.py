@@ -191,3 +191,86 @@ def test_capture_from_transcript_saves_meeting(tmp_path: Path):
     assert "type/meeting" in content
     assert "Sprint Planning" in content
     assert "Transcript" in content
+
+
+_ARXIV_ABS = """<html><head><title>[2210.17323] GPTQ</title>
+<meta name="citation_title" content="GPTQ: Accurate Post-Training Quantization" />
+<meta name="citation_author" content="Frantar, Elias" />
+<meta name="citation_author" content="Alistarh, Dan" />
+<meta name="citation_date" content="2022/10/31" />
+<meta name="citation_abstract" content="We propose GPTQ, a one-shot weight quantization method." />
+</head><body><table><tr><td class="tablecell comments mathjax">ICLR 2023</td></tr></table>
+<blockquote class="abstract">Abstract: We propose GPTQ...</blockquote></body></html>"""
+_ARXIV_HTML = r"""<html><body><article>
+<h1 class="ltx_title ltx_title_document">GPTQ</h1>
+<div class="ltx_abstract"><p>We propose GPTQ (trùng abstract)</p></div>
+<section><h2 class="ltx_title ltx_title_section"><span class="ltx_tag">3</span>Background</h2>
+<h5 class="ltx_title ltx_title_paragraph">Optimal Brain Quantization.</h5>
+<p>The Hessian is
+<math alttext="\mathbf{H}_{F}=2\mathbf{X}_{F}\mathbf{X}_{F}^{\top}"><mi>H</mi></math>
+and GPTQ quantizes all rows in the same order.</p>""" + "<p>Lazy batch updates. </p>" * 120 + """
+</section><section class="ltx_bibliography"><p>Frantar et al. 2022. Optimal Brain Compression.</p>
+</section></article></body></html>"""
+
+
+def test_capture_arxiv_gets_full_text_not_just_abstract(tmp_path: Path):
+    # Hồi quy 2026-09-19: capture /abs/ chỉ lưu abstract + menu → ingest GPTQ mất cả phương pháp.
+    def fake(url, timeout=15):
+        return _ARXIV_ABS if "/abs/" in url else _ARXIV_HTML
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake):
+        r = capture_from_url("https://arxiv.org/pdf/2210.17323v2", tmp_path, save=True)
+    assert r.title == "GPTQ: Accurate Post-Training Quantization"
+    assert r.saved_path.startswith("00_Inbox/") and "_arxiv_221017323_" in r.saved_path
+    c = r.content
+    assert 'arxiv: "2210.17323"' in c and '"Elias Frantar", "Dan Alistarh"' in c
+    assert "fulltext: true" in c and "Elias Frantar, Dan Alistarh · 2022-10-31 · ICLR 2023" in c
+    assert "## 3 Background" in c and "#### Optimal Brain Quantization." in c
+    assert r"$\mathbf{H}_{F}=2\mathbf{X}_{F}\mathbf{X}_{F}^{\top}$" in c     # công thức giữ LaTeX
+    # bỏ tài liệu tham khảo + abstract lặp lại trong HTML
+    assert "Optimal Brain Compression" not in c and "trùng abstract" not in c
+
+
+def test_capture_same_source_twice_reuses_note(tmp_path: Path):
+    # Chống nguồn thô TRÙNG: capture lại cùng URL (khác scheme/'/' cuối) → dùng lại note cũ.
+    html = "<html><head><title>RAG Guide</title></head><body><p>RAG is great</p></body></html>"
+    with patch("secondbrain.capture._fetch_url", return_value=html):
+        r1 = capture_from_url("https://example.com/rag", tmp_path, save=True)
+        r2 = capture_from_url("http://www.example.com/rag/", tmp_path, save=True)
+    assert r2.duplicate and r2.saved_path == r1.saved_path and r2.title == "RAG Guide"
+    assert len(list((tmp_path / "00_Inbox").glob("*.md"))) == 1
+
+
+def test_capture_arxiv_upgrades_abstract_only_note_in_place(tmp_path: Path):
+    # Note arXiv cũ chỉ có abstract (capture kiểu cũ) → capture lại = nâng cấp TOÀN VĂN tại chỗ,
+    # giữ tên file để [[trích nguồn]] trong wiki không gãy.
+    old = tmp_path / "00_Inbox" / "2026-09-19_221017323_GPTQ.md"
+    old.parent.mkdir(parents=True)
+    old.write_text("---\nsource: https://arxiv.org/abs/2210.17323\n---\n# GPTQ\n\nabstract",
+                   encoding="utf-8")
+
+    def fake(url, timeout=15):
+        return _ARXIV_ABS if "/abs/" in url else _ARXIV_HTML
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake):
+        r = capture_from_url("https://arxiv.org/pdf/2210.17323v2", tmp_path, save=True)
+    assert r.upgraded and r.saved_path == "00_Inbox/2026-09-19_221017323_GPTQ.md"
+    assert "fulltext: true" in old.read_text(encoding="utf-8")
+    assert len(list(old.parent.glob("*.md"))) == 1
+    with patch("secondbrain.capture._fetch_url", side_effect=fake):   # lần 3: đã đủ → dùng lại
+        assert capture_from_url("https://arxiv.org/abs/2210.17323", tmp_path, save=True).duplicate
+
+
+def test_capture_arxiv_without_full_text_warns(tmp_path: Path):
+    from urllib.error import HTTPError
+
+    def fake(url, timeout=15):
+        if "/html/" in url:
+            raise HTTPError(url, 404, "no html", None, None)
+        return _ARXIV_ABS
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake), \
+            patch("secondbrain.capture._fetch_bytes", side_effect=OSError("offline")):
+        r = capture_from_url("https://arxiv.org/abs/2210.17323", tmp_path, save=False)
+    assert "fulltext: false" in r.content and "⚠️ Chưa lấy được TOÀN VĂN" in r.content
+    assert "We propose GPTQ, a one-shot weight quantization method." in r.content

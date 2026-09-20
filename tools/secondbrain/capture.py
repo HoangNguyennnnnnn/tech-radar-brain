@@ -45,6 +45,8 @@ class CaptureResult:
     content: str           # full markdown (frontmatter + body)
     source: str            # url / commit / rss / transcript
     saved_path: str | None = None
+    duplicate: bool = False    # nguồn đã capture trước đó → dùng lại note cũ, không tạo bản trùng
+    upgraded: bool = False     # note cũ (arXiv chỉ abstract) được nâng cấp toàn văn tại chỗ
 
 
 # ── HTML → text (stdlib) ───────────────────────────────────────────────────────
@@ -251,15 +253,150 @@ def _capture_gist(url: str, user: str, gid: str, vault: Path, save: bool) -> Cap
     return CaptureResult(title=title, content=content, source=url, saved_path=saved)
 
 
+# arXiv: trang /abs/ chỉ có ABSTRACT (+ menu "NASA ADS", "Submission history") → ingest từ đó mất
+# toàn bộ phương pháp/thí nghiệm (GPTQ 2026-09-19: 5.7k ký tự abs vs ~60k toàn văn). Lấy TOÀN VĂN:
+# bản HTML (LaTeXML, giữ mục + công thức) → PDF (pypdf) → chỉ abstract kèm cảnh báo.
+_ARXIV_RE = re.compile(r"arxiv\.org/(?:abs|pdf|html)/(\d{4}\.\d{4,5})(?:v\d+)?", re.I)
+_LTX_HEADING = re.compile(r'<h([2-5])[^>]*class="ltx_title[^"]*"[^>]*>(.*?)</h\1>', re.S)
+_HEADING_LEVEL = {"2": "##", "3": "###", "4": "####", "5": "####"}
+
+
+def _meta_tags(html: str, name: str) -> list[str]:
+    from html import unescape
+
+    return [unescape(v).strip()
+            for v in re.findall(rf'<meta name="{name}" content="([^"]*)"', html)]
+
+
+def _arxiv_html_text(html: str) -> str:
+    """HTML LaTeXML của arXiv → markdown thô: heading → ##/###, công thức → $alttext$, bỏ tài
+    liệu tham khảo + tiêu đề/abstract (đã có ở phần đầu note)."""
+    from html import unescape
+
+    html = re.sub(r'<section[^>]*class="[^"]*ltx_bibliography.*?</section>', "", html, flags=re.S)
+    html = re.sub(r'<div[^>]*class="[^"]*ltx_abstract.*?</div>', "", html, count=1, flags=re.S)
+    html = re.sub(r'<math[^>]*?alttext="([^"]*)"[^>]*>.*?</math>',
+                  lambda m: f" ${unescape(m.group(1))}$ ", html, flags=re.S)
+    html = _LTX_HEADING.sub(
+        lambda m: f"<p>{_HEADING_LEVEL[m.group(1)]} {_strip_html(m.group(2))[1]}</p>", html)
+    text = _strip_html(html)[1]
+    return re.sub(r"\n[ \t]+", "\n", text).strip()
+
+
+def _fetch_bytes(url: str, timeout: int = 60) -> bytes:
+    """Tải nhị phân (PDF). Tách riêng để test mock được."""
+    req = Request(url, headers={"User-Agent": _UA})
+    with urlopen(req, timeout=timeout) as resp:  # noqa: S310 — URL arXiv dựng từ ID đã kiểm
+        return resp.read()
+
+
+def _arxiv_pdf_text(arxiv_id: str) -> str:
+    import tempfile
+
+    from . import office
+
+    with tempfile.TemporaryDirectory() as d:
+        pdf = Path(d) / "paper.pdf"
+        pdf.write_bytes(_fetch_bytes(f"https://arxiv.org/pdf/{arxiv_id}"))
+        return office.extract_text(pdf)
+
+
+def _capture_arxiv(arxiv_id: str, vault: Path, save: bool) -> CaptureResult:
+    """Paper arXiv → metadata (tác giả, ngày, comment) + abstract + TOÀN VĂN (HTML → PDF)."""
+    from html import unescape
+
+    abs_url = f"https://arxiv.org/abs/{arxiv_id}"
+    page = _fetch_url(abs_url)
+    title = (_meta_tags(page, "citation_title") or [f"arXiv {arxiv_id}"])[0]
+    authors = [" ".join(reversed(a.split(", ", 1))) for a in _meta_tags(page, "citation_author")]
+    abstract = " ".join((_meta_tags(page, "citation_abstract") or [""])[0].split())
+    date_ = (_meta_tags(page, "citation_date") or [""])[0].replace("/", "-")
+    cm = re.search(r'<td class="tablecell comments[^"]*">(.*?)</td>', page, re.S)
+    comments = unescape(re.sub(r"<[^>]+>", "", cm.group(1))).strip() if cm else ""
+
+    full, via = "", ""
+    for label, fetch in (
+        ("HTML", lambda: _arxiv_html_text(_fetch_url(f"https://arxiv.org/html/{arxiv_id}", 30))),
+        ("PDF", lambda: _arxiv_pdf_text(arxiv_id)),
+    ):
+        try:
+            full = fetch()
+        except Exception as e:  # noqa: BLE001 — chưa có HTML (404) / thiếu pypdf → thử cách sau
+            logger.info(f"arXiv {arxiv_id} {label} lỗi: {e}")
+            continue
+        if len(full) > 2000:                      # toàn văn thật (không phải trang lỗi/rỗng)
+            via = label
+            break
+        full = ""
+    info = " · ".join(x for x in (", ".join(authors), date_, comments) if x)
+    body = f"> Nguồn: {abs_url} · arXiv:{arxiv_id}" + (f"\n> {info}" if info else "")
+    body += f"\n\n## Abstract\n\n{abstract}\n\n"
+    body += (f"## Toàn văn (arXiv {via})\n\n{full}" if full else
+             "> ⚠️ Chưa lấy được TOÀN VĂN (arXiv chưa có bản HTML, PDF lỗi/thiếu pypdf) — note chỉ "
+             "có abstract. Tải PDF rồi `capture_file` để ingest đủ phương pháp/kết quả.")
+    content = _build_note(title, body, source=abs_url, tags=["type/paper", "type/web-capture"],
+                          extra_meta={"arxiv": f'"{arxiv_id}"',
+                                      "authors": json.dumps(authors, ensure_ascii=False),
+                                      "fulltext": "true" if full else "false"})
+    saved = None
+    if save:
+        slug = f"arxiv_{arxiv_id.replace('.', '')}_{_slugify(title, 30)}"
+        fname = f"{date.today().isoformat()}_{slug}.md"
+        saved = _save(content, fname, vault)
+    return CaptureResult(title=title, content=content, source=abs_url, saved_path=saved)
+
+
+_SOURCE_LINE = re.compile(r"^source:[ \t]*['\"]?(\S+?)['\"]?[ \t]*$", re.M)
+
+
+def _norm_source(url: str) -> str:
+    """Khoá so trùng nguồn: bỏ scheme/www/#/'/' cuối, lowercase; arXiv → `arxiv:<id>` (abs/pdf/html
+    và mọi phiên bản vN là CÙNG 1 paper)."""
+    if m := _ARXIV_RE.search(url):
+        return f"arxiv:{m.group(1)}"
+    u = re.sub(r"^https?://(www\.)?", "", url.strip().split("#")[0], flags=re.I)
+    return u.rstrip("/").lower()
+
+
+def _find_captured(vault: Path, url: str) -> Path | None:
+    """Note thô ĐÃ capture từ cùng nguồn (so `source:` frontmatter) trong 00_Inbox/Clippings."""
+    from .vault_io import inbox_files
+
+    key = _norm_source(url)
+    for f in inbox_files(vault):
+        head = f.read_text(encoding="utf-8", errors="replace")[:1500]
+        if (m := _SOURCE_LINE.search(head)) and _norm_source(m.group(1)) == key:
+            return f
+    return None
+
+
 def capture_from_url(
     url: str,
     vault: Path,
     save: bool = True,
 ) -> CaptureResult:
-    """Fetch web page → strip HTML → note 00_Inbox. GitHub gist: dùng raw + comment API."""
+    """Fetch web page → strip HTML → note 00_Inbox. GitHub gist: dùng raw + comment API.
+    arXiv (abs/pdf/html): lấy TOÀN VĂN + metadata thay vì chỉ trang abstract.
+
+    CÙNG nguồn đã capture → KHÔNG tạo bản trùng (GPTQ 2026-09-19 từng có 2 note: abstract + toàn
+    văn): trả note cũ (`duplicate=True`); riêng note arXiv cũ CHƯA có toàn văn → nâng cấp TẠI CHỖ
+    (giữ tên file → mọi [[trích nguồn]] vẫn đúng).
+    """
+    if save and vault is not None and (dup := _find_captured(Path(vault), url)):
+        rel = dup.relative_to(Path(vault)).as_posix()
+        old = dup.read_text(encoding="utf-8")
+        if (m := _ARXIV_RE.search(url)) and "fulltext: true" not in old:
+            fresh = _capture_arxiv(m.group(1), Path(vault), save=False)
+            if "fulltext: true" in fresh.content:
+                dup.write_text(fresh.content, encoding="utf-8")
+                return CaptureResult(fresh.title, fresh.content, fresh.source, rel, upgraded=True)
+        h1 = re.search(r"(?m)^#\s+(.+)$", old)
+        return CaptureResult(h1.group(1).strip() if h1 else dup.stem, old, url, rel, duplicate=True)
     m = _GIST_RE.search(url)
     if m:
         return _capture_gist(url, m.group(1), m.group(2), vault, save)
+    if m := _ARXIV_RE.search(url):
+        return _capture_arxiv(m.group(1), vault, save)
 
     html = _fetch_url(url)
     title, text = _strip_html(html)

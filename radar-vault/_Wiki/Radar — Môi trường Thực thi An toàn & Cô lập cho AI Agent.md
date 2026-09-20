@@ -22,7 +22,7 @@ updated: '2026-09-13'
 
 ## Điểm chính
 
-- `Microsandbox` cung cấp môi trường chạy microVM cục bộ, khởi động dưới 100ms, dùng để cô lập các tác vụ không đáng tin cậy của AI Agent.
+- `Microsandbox` cung cấp môi trường chạy microVM cục bộ, khởi động dưới 100ms, dùng để cô lập các tác vụ không đáng tin cậy của [[AI Agent]].
 - Microsoft giới thiệu `MXC` (Microsoft eXecution Container), hệ thống hộp cát đa nền tảng hỗ trợ chạy mã do AI tạo ra hoặc các plugin không an toàn.
 - Cả hai giải pháp đều cung cấp khả năng cách ly ở cấp độ phần cứng hoặc hệ điều hành để bảo vệ máy chủ vật lý.
 - Hỗ trợ tích hợp sâu với các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] thông qua giao thức MCP hoặc SDK chuyên dụng.

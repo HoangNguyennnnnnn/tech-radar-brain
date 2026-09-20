@@ -21,7 +21,7 @@ updated: '2026-09-14'
 ## Điểm chính
 
 - Khóa học `AI Engineering from Scratch` cung cấp lộ trình 503 bài học (khoảng 320 giờ) giúp tự xây dựng các thuật toán AI từ toán học cơ bản.
-- Cuốn sách "深入理解 [[AI Agent]]：设计原理与工程实践" (Hiểu sâu về AI Agent: Nguyên lý thiết kế và Thực tiễn công trình) của tác giả Li Bojie được phát hành mã nguồn mở hoàn toàn.
+- Cuốn sách "深入理解 [[AI Agent]]：设计原理与工程实践" (Hiểu sâu về [[AI Agent]]: Nguyên lý thiết kế và Thực tiễn công trình) của tác giả Li Bojie được phát hành mã nguồn mở hoàn toàn.
 
 ## Chi tiết
 

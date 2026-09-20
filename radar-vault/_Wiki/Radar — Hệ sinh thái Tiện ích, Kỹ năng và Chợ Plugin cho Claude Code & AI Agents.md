@@ -23,7 +23,7 @@ updated: '2026-09-19'
 
 ## Điểm chính
 
-- Composio cung cấp hơn 1000 bộ công cụ được xác thực trước giúp AI Agent thực hiện hành động trên nhiều ứng dụng.
+- Composio cung cấp hơn 1000 bộ công cụ được xác thực trước giúp [[AI Agent]] thực hiện hành động trên nhiều ứng dụng.
 - Sự bùng nổ của các kho lưu trữ kỹ năng (skills) và plugin như `buildwithclaude` (hơn 20k plugin cộng đồng) và `awesome-agent-skills` (hơn 1000 kỹ năng từ các đội ngũ lớn).
 - Anthropic duy trì chợ plugin cộng đồng chính thức (`claude-plugins-community`) được đồng bộ hàng đêm từ quy trình kiểm duyệt nội bộ.
 - Các công cụ tối ưu hóa hành vi agent xuất hiện như `book-to-skill` (chuyển sách PDF thành kỹ năng cấu trúc) và `andrej-karpathy-skills` (file CLAUDE.md sửa lỗi lập trình phổ biến của LLM).

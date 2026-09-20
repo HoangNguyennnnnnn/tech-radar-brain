@@ -23,7 +23,7 @@ updated: 2026-08-13
 - **Orca (Bài 23)**: Môi trường phát triển Agent (ADE) hỗ trợ chạy song song các agent trên các nhánh Git cô lập (worktrees) để so sánh kết quả, tích hợp terminal WebGL và chế độ thiết kế (Design Mode) gửi trực tiếp ảnh chụp màn hình UI vào prompt.
 - **Eigent (Bài 30)**: Ứng dụng desktop mã nguồn mở thay thế cho Claude Cowork, xây dựng trên dự án CAMEL-AI để tạo lực lượng lao động đa Agent ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Multi-Agent]] Workforce) chạy song song cục bộ.
 - **[[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)|LazyCodex]] / oh-my-openagent (Bài 37)**: Bộ khung điều phối (harness) tối ưu hóa cho các kho mã nguồn phức tạp, được bảo trì bởi trợ lý AI Jobdori chạy trên OpenClaw.
-- **Rivet Actors (Bài 52)**: Đơn vị xử lý trạng thái (stateful workloads) siêu nhẹ, tự động lưu trữ bộ nhớ trong RAM và đồng bộ hóa luồng dữ liệu thời gian thực với client, tối ưu cho AI Agent.
+- **Rivet Actors (Bài 52)**: Đơn vị xử lý trạng thái (stateful workloads) siêu nhẹ, tự động lưu trữ bộ nhớ trong RAM và đồng bộ hóa luồng dữ liệu thời gian thực với client, tối ưu cho [[AI Agent]].
 - **Agency Agents (Bài 56)**: Ứng dụng native trên macOS/Linux/Windows giúp cài đặt nhanh các nhân vật [[AI Agent]] chuyên biệt vào Claude Code, Cursor, Codex chỉ với một cú nhấp chuột.
 
 ## Nguồn (9)

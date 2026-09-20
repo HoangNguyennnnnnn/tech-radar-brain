@@ -26,7 +26,7 @@ updated: '2026-09-17'
 - Homebrew có giao diện GUI chính thức cho macOS.
 - Immich là giải pháp quản lý ảnh/video tự lưu trữ, hiệu năng cao.
 - Ever Gauzy là nền tảng quản lý kinh doanh mở (ERP/CRM/HRM/ATS/PM).
-- TencentDB-Agent-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]] cung cấp "bộ nhớ" cho các nhóm AI Agent.
+- TencentDB-Agent-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]] cung cấp "bộ nhớ" cho các nhóm [[AI Agent]].
 
 ## Chi tiết
 

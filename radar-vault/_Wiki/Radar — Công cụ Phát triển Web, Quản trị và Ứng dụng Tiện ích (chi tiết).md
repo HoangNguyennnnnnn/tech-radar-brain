@@ -17,7 +17,7 @@ updated: '2026-09-15'
 ## Tổng hợp đầy đủ
 
 - **Quản trị và Phát triển Web**:
-  - `directus`: Backend linh hoạt giúp bọc bất kỳ cơ sở dữ liệu SQL nào bằng một lớp API REST/GraphQL tự động, đi kèm giao diện quản lý trực quan và máy chủ MCP gốc cho AI agent.
+  - `directus`: Backend linh hoạt giúp bọc bất kỳ cơ sở dữ liệu SQL nào bằng một lớp API REST/GraphQL tự động, đi kèm giao diện quản lý trực quan và máy chủ MCP gốc cho [[AI Agent]].
   - `ant-design/ant-design`: Ngôn ngữ thiết kế UI cấp doanh nghiệp và thư viện linh kiện React viết bằng TypeScript, hỗ trợ tùy biến chủ đề mạnh mẽ qua CSS-in-JS và giới thiệu bộ linh kiện mới Ant Design X.
   - `likec4`: Ngôn ngữ mô hình hóa kiến trúc phần mềm, tự động tạo sơ đồ cập nhật trực tiếp từ mã nguồn.
   - `denoland/deno`: Trình thực thi (runtime) hiện đại cho JavaScript, TypeScript và WebAssembly xây dựng trên V8, Rust và Tokio với các thiết lập bảo mật mặc định an toàn.

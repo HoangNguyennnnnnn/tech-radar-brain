@@ -17,8 +17,8 @@ updated: 2026-09-19
 
 ## Điểm chính
 
-- NVIDIA giới thiệu SkillSpector (quét lỗ hổng bảo mật của Agent) và OpenShell (môi trường thực thi sandbox an toàn được kiểm soát bằng chính sách YAML).
-- ArcBox cung cấp giải pháp chạy AI Agent trong các microVM cô lập siêu nhanh (<100ms boot) trên hệ điều hành macOS bằng ngôn ngữ Rust.
+- [[NVIDIA]] giới thiệu SkillSpector (quét lỗ hổng bảo mật của Agent) và OpenShell (môi trường thực thi sandbox an toàn được kiểm soát bằng chính sách YAML).
+- ArcBox cung cấp giải pháp chạy [[AI Agent]] trong các microVM cô lập siêu nhanh (<100ms boot) trên hệ điều hành macOS bằng ngôn ngữ Rust.
 - Các công cụ quản lý như CC Switch và Open Interpreter hỗ trợ tối ưu hóa hiệu năng và chuyển đổi linh hoạt giữa các mô hình lớn, đặc biệt là mô hình Kimi K3 mới ra mắt.
 - Trình duyệt chuyên dụng [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|BrowserOS]] neo và CLI [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|agent-browser]] hỗ trợ tự động hóa các tác vụ duyệt web song song cho AI Agent.
 - Nghiên cứu thực tế chỉ ra 26.1% kỹ năng (skills) của AI agent chứa lỗ hổng bảo mật và 5.2% có dấu hiệu độc hại.

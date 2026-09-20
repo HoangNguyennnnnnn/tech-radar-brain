@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-19
-status: draft
 source_count: 25
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-19
 ---
 
 # Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent — Chi tiết
@@ -12,7 +16,7 @@ source_count: 25
 
 ## Tổng hợp đầy đủ
 
-- **Bối cảnh**: Khi các AI Agent như Claude Code hay [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]] thực hiện các tác vụ lập trình dài hạn, chúng thường làm tràn cửa sổ ngữ cảnh bằng dữ liệu thô từ các công cụ (như log, git diff, kết quả test), dẫn đến việc mất trí nhớ tạm thời và tiêu tốn lượng lớn token.
+- **Bối cảnh**: Khi các [[AI Agent]] như Claude Code hay [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]] thực hiện các tác vụ lập trình dài hạn, chúng thường làm tràn cửa sổ ngữ cảnh bằng dữ liệu thô từ các công cụ (như log, git diff, kết quả test), dẫn đến việc mất trí nhớ tạm thời và tiêu tốn lượng lớn token.
 - **Giải pháp tối ưu ngữ cảnh**:
   - **Context Mode (Bài 10)**: Sử dụng SQLite và FTS5 để lưu trữ và truy vấn lịch sử phiên làm việc thay vì đẩy toàn bộ vào ngữ cảnh, giúp giảm 98% dung lượng dữ liệu thô (từ 315 KB xuống 5.4 KB).
   - **RTK (Bài 49)**: Một proxy viết bằng Rust giúp nén và lọc đầu ra của hơn 100 lệnh terminal phổ biến (như `git status`, `cargo test`, `cat`) trước khi gửi tới LLM, tiết kiệm 60-90% token tiêu thụ.
@@ -41,7 +45,7 @@ Làn sóng phát triển phần mềm dựa trên AI (AI-driven development) đa
 - **[[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Agent Skills]] (bởi Addy Osmani):** Bộ kỹ năng chuẩn kỹ nghệ dành cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent với 8 lệnh slash tương ứng với vòng đời phát triển phần mềm: `/spec` (định nghĩa), `/plan` ([[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]]), `/build` (xây dựng), `/test` (kiểm thử), `/review` (đánh giá), `/webperf` (đo hiệu năng web), `/code-simplify` (đơn giản hóa) và `/ship` (triển khai).
 - **LoopX:** Nhân trạng thái (state kernel) gọn nhẹ, không phụ thuộc vào runtime của agent, giúp quản lý các vòng lặp hoạt động dài hạn của nhóm AI agent. LoopX lưu trữ mục tiêu, rào cản kiểm soát, danh sách việc cần làm, nhật ký bằng chứng và hạn mức chi tiêu để đảm bảo tiến độ công việc luôn trong tầm kiểm soát của con người.
 - **Happy:** Giải pháp client di động (iOS/Android) và web dành cho Claude Code và Codex. Happy sử dụng mã hóa đầu cuối (E2EE) và cho phép người dùng chuyển đổi điều khiển mượt mà giữa máy tính và điện thoại, kèm theo thông báo đẩy khi agent cần cấp quyền hoặc gặp lỗi.
-- **Code Puppy:** AI agent viết code mã nguồn mở được tạo ra như một giải pháp thay thế cho các IDE trả phí như Cursor hay Windsurf. Code Puppy tích hợp tùy chọn DBOS để thực thi bền bỉ (durable execution), cho phép phục hồi các phiên chạy dài của agent ngay cả khi bị sập nguồn.
+- **[[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)|Code Puppy]]:** AI agent viết code mã nguồn mở được tạo ra như một giải pháp thay thế cho các IDE trả phí như Cursor hay Windsurf. Code Puppy tích hợp tùy chọn DBOS để thực thi bền bỉ (durable execution), cho phép phục hồi các phiên chạy dài của agent ngay cả khi bị sập nguồn.
 - **Humanizer:** Một kỹ năng di động dưới dạng Markdown giúp loại bỏ các dấu vết văn bản do AI tạo ra, giúp câu từ tự nhiên hơn, có thể chạy trên bất kỳ khung vận hành nào hỗ trợ định dạng SKILL.md hoặc tích hợp trực tiếp vào Claude Code dưới dạng plugin.
 
 ## Nguồn (25)

@@ -23,7 +23,7 @@ updated: '2026-08-12'
 
 ## Điểm chính
 
-- [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|Flowise]] tiếp tục là công cụ kéo-thả trực quan phổ biến để xây dựng AI Agent nhanh chóng.
+- [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|Flowise]] tiếp tục là công cụ kéo-thả trực quan phổ biến để xây dựng [[AI Agent]] nhanh chóng.
 - Nous Research giới thiệu [[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa|Hermes Agent]], trợ lý AI tự cải thiện kỹ năng thông qua vòng lặp học tập tích hợp.
 - [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|CocoIndex]] cung cấp công cụ đồng bộ và cập nhật ngữ cảnh liên tục (incremental engine) cho các ứng dụng LLM.
 - [[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa|Chatwoot]] tích hợp AI Agent "Captain" giúp tự động hóa phản hồi và giảm tải cho nhân viên hỗ trợ khách hàng.

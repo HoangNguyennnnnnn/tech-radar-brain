@@ -36,7 +36,7 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
     *   **Kỳ lân pháp lý AI - Norm**: Startup Norm đã đạt danh hiệu kỳ lân sau vòng gọi vốn Series C trị giá 120 triệu USD do Khosla Ventures dẫn đầu. Norm xây dựng một văn phòng luật AI (Norm Law) sử dụng các tác tử AI tự phát triển, được giám sát bởi các luật sư là con người và tính phí dựa trên kết quả đầu ra thay vì tính giờ.
 
 *   **Ứng dụng chuyên biệt**:
-    *   **NVIDIA Nemotron trong công nghiệp**: [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] Nemotron được ứng dụng để xây dựng các tác tử phân tích cảnh báo máy móc, giúp kỹ thuật viên tự động truy xuất bối cảnh lịch sử và đưa ra khuyến nghị xử lý.
+    *   **[[NVIDIA]] Nemotron trong công nghiệp**: [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]] Nemotron được ứng dụng để xây dựng các tác tử phân tích cảnh báo máy móc, giúp kỹ thuật viên tự động truy xuất bối cảnh lịch sử và đưa ra khuyến nghị xử lý.
     *   **Raven-Agent trong tài chính**: Raven-Agent xuất hiện như một tác tử giao dịch tự chủ đầu tiên trên các thị trường dự đoán, đạt tỷ suất lợi nhuận dương trong các thử nghiệm mô phỏng.
 
 *   **Rủi ro bảo mật và lỗ hổng**:

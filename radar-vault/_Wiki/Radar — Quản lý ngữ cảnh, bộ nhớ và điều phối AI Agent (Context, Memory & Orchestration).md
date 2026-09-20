@@ -23,10 +23,10 @@ updated: '2026-08-23'
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch sang lưu trữ bộ nhớ và ngữ cảnh của AI Agent dưới dạng hệ thống tệp cục bộ hoặc đồ thị tri thức thay vì chỉ dùng cơ sở dữ liệu vector truyền thống.
+- Xu hướng chuyển dịch sang lưu trữ bộ nhớ và ngữ cảnh của [[AI Agent]] dưới dạng hệ thống tệp cục bộ hoặc đồ thị tri thức thay vì chỉ dùng cơ sở dữ liệu vector truyền thống.
 - OpenViking thống nhất bộ nhớ, tri thức RAG và kỹ năng của Agent dưới giao thức ảo `viking://` với cấu trúc tải dữ liệu phân tầng (L0, L1, L2).
 - OpenHuman xây dựng bộ nhớ cá nhân cục bộ (local-first) dựa trên cấu trúc cây bộ nhớ (Memory Tree) kết hợp Obsidian Wiki.
-- Các giải pháp quản lý và điều phối hạ tầng agent quy mô lớn như Nasiko (Control Plane) và Agent Substrate (Runtime hiệu năng cao hỗ trợ microVMs/gVisor).
+- Các giải pháp quản lý và điều phối hạ tầng agent quy mô lớn như Nasiko (Control [[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &|Plane]]) và [[Radar — Nền tảng và Framework Phát triển AI Agent|Agent Substrate]] (Runtime hiệu năng cao hỗ trợ microVMs/gVisor).
 
 ## Chi tiết
 

@@ -24,7 +24,7 @@ updated: '2026-09-19'
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch từ phần mềm phục vụ con người sang phần mềm tương thích với AI Agent ([[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Agent-Native]]).
+- Xu hướng chuyển dịch từ phần mềm phục vụ con người sang phần mềm tương thích với [[AI Agent]] ([[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Agent-Native]]).
 - Các nền tảng như holaOS, Centaur và [[Radar — Hệ điều hành và Môi trường quản lý AI Agent|Omnigent]] cung cấp không gian làm việc hợp nhất, chia sẻ bộ nhớ và ngữ cảnh giữa nhiều Agent (Claude Code, Codex).
 - [[Radar — Hệ sinh thái AI Agent và Công cụ hỗ trợ lập trình|CLI-Anything]] giúp chuyển đổi mọi phần mềm thành giao diện dòng lệnh (CLI) để [[AI Agent]] dễ dàng tương tác.
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent|OpenHands]] Agent Canvas và Centaur hỗ trợ môi trường sandbox cô lập (Docker, Kubernetes) để chạy Agent an toàn.

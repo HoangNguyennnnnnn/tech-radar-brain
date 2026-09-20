@@ -25,7 +25,7 @@ updated: '2026-08-30'
 - **Deno**: Runtime hiện đại cho JavaScript, TypeScript và WebAssembly viết bằng Rust, V8 và Tokio, tích hợp sẵn các thiết lập bảo mật mặc định.
 - **Bore**: Công cụ CLI đơn giản bằng Rust giúp tạo tunnel TCP từ localhost ra ngoài internet công cộng, vượt qua tường lửa NAT.
 - **Zoxide**: Lệnh `cd` thông minh viết bằng Rust, tự động ghi nhớ các thư mục thường xuyên truy cập để hỗ trợ di chuyển nhanh.
-- **Sniffnet**: Ứng dụng giám sát lưu lượng mạng đa nền tảng viết bằng Rust với giao diện trực quan, hỗ trợ xuất báo cáo PCAP và theo dõi thời gian thực.
+- **[[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống|Sniffnet]]**: Ứng dụng giám sát lưu lượng mạng đa nền tảng viết bằng Rust với giao diện trực quan, hỗ trợ xuất báo cáo PCAP và theo dõi thời gian thực.
 - **Bevy**: Game engine hướng dữ liệu đơn giản viết bằng Rust, sử dụng mô hình Entity Component System (ECS).
 
 ## Nguồn (11)

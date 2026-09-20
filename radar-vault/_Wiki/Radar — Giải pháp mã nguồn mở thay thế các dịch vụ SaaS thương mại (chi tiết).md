@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-16
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-08-16
 ---
 
 # Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại — Chi tiết
@@ -19,7 +23,7 @@ Dưới đây là bản cập nhật tích hợp đầy đủ thông tin cũ và
 - **calcom/cal.diy**: Phiên bản cộng đồng của nền tảng đặt lịch Cal.com. Dự án được cấp phép 100% theo giấy phép MIT, loại bỏ hoàn toàn các tính năng dành cho doanh nghiệp (Teams, Organizations, Workflows, SSO/SAML), hoạt động ngay lập tức mà không yêu cầu khóa bản quyền hay tài khoản Cal.com.
 - **dubinc/dub**: Nền tảng định danh liên kết (link attribution) mã nguồn mở dành cho liên kết rút gọn, theo dõi chuyển đổi và chương trình tiếp thị liên kết. Sử dụng bộ công nghệ Next.js, TypeScript, Tailwind, Prisma, Upstash, Tinybird, PlanetScale; có khả năng xử lý hơn 100 triệu lượt nhấp chuột mỗi tháng.
 - **ToolJet/ToolJet**: Nền tảng xây dựng công cụ nội bộ và ứng dụng doanh nghiệp. Phiên bản cộng đồng cung cấp trình dựng trực quan kéo thả với hơn 60 thành phần giao diện và kết nối với hơn 80 nguồn dữ liệu; phiên bản Enterprise tích hợp thêm các tính năng AI để tạo UI và truy vấn tự động.
-- **OpenCut-app/OpenCut**: Trình chỉnh sửa video mã nguồn mở thay thế CapCut. Dự án đang được viết lại hoàn toàn từ đầu với lõi bằng Rust, hỗ trợ đa nền tảng (desktop, di động, trình duyệt), cung cấp API biên tập, chế độ không đầu (headless) để tự động hóa và máy chủ MCP cho AI agent.
+- **OpenCut-app/OpenCut**: Trình chỉnh sửa video mã nguồn mở thay thế CapCut. Dự án đang được viết lại hoàn toàn từ đầu với lõi bằng Rust, hỗ trợ đa nền tảng (desktop, di động, trình duyệt), cung cấp API biên tập, chế độ không đầu (headless) để tự động hóa và máy chủ MCP cho [[AI Agent]].
 - **OpenSEO**: Giải pháp thay thế Semrush/Ahrefs với mô hình trả tiền theo mức sử dụng (pay-as-you-go) thông qua khóa API DataForSEO cá nhân và hỗ trợ máy chủ MCP cho AI Agent.
 - **LocalSend**: Ứng dụng truyền tệp trực tiếp giữa các thiết bị gần nhau sử dụng giao thức REST API và mã hóa HTTPS.
 - **EasyTier**: Giải pháp mạng hỗ trợ duyệt NAT hiệu quả (NAT4-NAT4), proxy mạng con (subnet proxy) và tối ưu hóa băng thông trong môi trường mất gói tin cao bằng KCP/QUIC.

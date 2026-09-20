@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-14
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-14
 ---
 
 # Hệ sinh thái Kỹ năng cho AI Agent (Agent Skills Ecosystem) — Chi tiết
@@ -12,7 +16,7 @@ source_count: 6
 
 ## Tổng hợp đầy đủ
 
-- **Khái niệm và cơ chế hoạt động**: Kỹ năng (Skills) là các tệp ngữ cảnh nhẹ (như SKILL.md) giúp AI Agent vượt qua giới hạn kiến thức tĩnh. Chúng được tải theo nhu cầu dựa trên từ khóa kích hoạt trong hội thoại, giúp tiết kiệm dung lượng cửa sổ ngữ cảnh (context window).
+- **Khái niệm và cơ chế hoạt động**: Kỹ năng (Skills) là các tệp ngữ cảnh nhẹ (như SKILL.md) giúp [[AI Agent]] vượt qua giới hạn kiến thức tĩnh. Chúng được tải theo nhu cầu dựa trên từ khóa kích hoạt trong hội thoại, giúp tiết kiệm dung lượng cửa sổ ngữ cảnh (context window).
 - **Thư viện chính thức từ Google**: `google-gemini/gemini-skills` cung cấp ngữ cảnh phát triển ứng dụng với Gemini API (bao gồm gọi hàm, xuất dữ liệu cấu trúc, Deep Research). Thử nghiệm cho thấy kỹ năng này nâng cao hiệu suất viết code API đúng chuẩn của Gemini 3 Flash lên 87% và Gemini 3.1 Pro lên 96%.
 - **Công cụ quản lý của Vercel**: CLI `skills` (`npx skills`) hỗ trợ cài đặt (`skills add`) hoặc chạy thử (`skills use`) trực tiếp các kỹ năng với các agent như Claude Code. Công cụ hỗ trợ cả kho lưu trữ riêng tư thông qua cấu hình xác thực sẵn có của Git.
 - **Các bộ kỹ năng nổi bật**:

@@ -23,7 +23,7 @@ updated: '2026-08-27'
 ## Điểm chính
 
 - Các dự án nghiên cứu tập trung vào việc cung cấp công cụ huấn luyện mô hình ngôn ngữ lớn (LLM) ở quy mô siêu lớn và chia sẻ tri thức xây dựng mô hình một cách cởi mở.
-- **NVIDIA Megatron-LM** và **Megatron Core** cung cấp các khối xây dựng tối ưu hóa cho GPU để huấn luyện các mô hình Transformer quy mô lớn.
+- **[[NVIDIA]] Megatron-LM** và **Megatron Core** cung cấp các khối xây dựng tối ưu hóa cho GPU để huấn luyện các mô hình Transformer quy mô lớn.
 - **Marin** là chương trình nghiên cứu mã nguồn mở hướng tới việc huấn luyện từ đầu một mô hình Mixture-of-Experts (MoE) lớn với hơn 500 tỷ tham số.
 - Giáo trình **AI Engineering from Scratch** cung cấp lộ trình học tập toàn diện gồm 511 bài học để tự xây dựng các ứng dụng AI từ gốc.
 

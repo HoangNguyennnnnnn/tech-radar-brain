@@ -1,6 +1,6 @@
 ---
 type: persona
-updated: 2026-09-13
+updated: 2026-09-20
 status: draft
 ---
 # Hồ sơ chủ nhân — "AI của tôi"
@@ -22,7 +22,7 @@ status: draft
 *   **Thực tế & Tối ưu chi phí**: Luôn so sánh giá và hiệu năng (ví dụ: benchmark giá API của Sakana Fugu, so sánh GLM 5.2 vs Opus, sử dụng memcached).
 *   **Kiểm chứng bằng số liệu**: Thích các giải pháp có số liệu đo lường rõ ràng hơn là phỏng đoán cảm tính (quan tâm đến các benchmark như 2WikiMultiHopQA, so sánh hiệu năng Full-Context KV cache inference vs RAG Benchmarks).
 *   **Không dư thừa**: Sẵn sàng gỡ bỏ những gì không cần thiết để giữ hệ thống tinh gọn.
-*   **Tận dụng hệ sinh thái có sẵn**: Ưu tiên tối ưu hóa và tự động hóa bằng cách tận dụng kho plugin cộng đồng khổng lồ của Obsidian thay vì tự xây dựng lại từ đầu.
+*   **Tận dụng hệ sinh thái có sẵn**: Ưu tiên tối ưu hóa và tự động hóa bằng cách tận dụng kho plugin cộng đồng khổng lồ của Obsidian (như Bases plugin) thay vì tự xây dựng lại từ đầu.
 *   **Trải nghiệm tích hợp liền mạch**: Đánh giá cao việc kết nối trực tiếp, không rào cản giữa cơ sở tri thức địa phương (local knowledge base) và trình soạn thảo AI (AI editor) thông qua giao thức MCP (đặc biệt đánh giá rất cao trải nghiệm tích hợp MCP vào Antigravity).
 *   *(Suy luận)* Đề cao tính an toàn, bảo mật và ổn định của hệ thống (thể hiện qua việc thiết lập các tài liệu riêng về Guardrails & Edge cases, tìm hiểu AgentShield để hệ thống không bị sập).
 
@@ -47,7 +47,7 @@ status: draft
 *   **Tối ưu hóa MCP Server**: Hoàn thiện các công cụ trong server `secondbrain` (đặc biệt là `wiki_ingest` và `wiki_save`) để AI Agent tương tác chuẩn xác.
 *   **Bù đắp dữ liệu thiếu hụt**: Thực hiện task bổ sung capture cho 8 nguồn URL từ `alphaxiv.org` và HuggingFace đang bị đánh dấu là "untraceable" trong các trang tài liệu về RAG (ghi nhận ngày 2026-07-24).
 *   **Tối ưu hóa môi trường làm việc**: Duy trì và cải tiến việc tích hợp MCP vào Antigravity nhằm kết nối trực tiếp local knowledge base với AI editor (ghi nhận ngày 2026-07-26).
-*   *(Suy luận)* Theo dõi và thử nghiệm các công cụ thu thập dữ liệu mạng xã hội (như MediaCrawler để cào dữ liệu Tiểu Hồng Thư) và các nền tảng phát triển ứng dụng desktop bằng Deno.
+*   *(Suy luận)* Theo dõi và thử nghiệm các công cụ thu thập dữ liệu mạng xã hội (như MediaCrawler để cào dữ liệu Tiểu Hồng Thư) và các nền tảng phát triển ứng dụng desktop bằng Deno (Deno Desktop).
 
 ---
-*Tự sinh từ vault 2026-09-13 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*
+*Tự sinh từ vault 2026-09-20 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*

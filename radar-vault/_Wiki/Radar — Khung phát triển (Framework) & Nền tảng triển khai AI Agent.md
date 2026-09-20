@@ -26,7 +26,7 @@ updated: '2026-08-27'
 - Các framework hiện đại tập trung vào việc đơn giản hóa quy trình xây dựng, tích hợp công cụ và triển khai AI Agent lên môi trường sản xuất.
 - **Mastra** là framework TypeScript hiện đại hỗ trợ định tuyến mô hình (hơn 40 nhà cung cấp), xây dựng agent tự trị và thiết lập quy trình Human-in-the-loop.
 - **Open Deep Research** của LangChain đạt vị trí thứ 6 trên bảng xếp hạng Deep Research Bench với điểm số 0.4344, hỗ trợ nhiều mô hình (gồm cả GPT-5).
-- **Composio** cung cấp hơn 1000 bộ công cụ (toolkits) đã được xác thực trước, hỗ trợ quản lý phiên người dùng và môi trường sandbox cho AI Agent.
+- **Composio** cung cấp hơn 1000 bộ công cụ (toolkits) đã được xác thực trước, hỗ trợ quản lý phiên người dùng và môi trường sandbox cho [[AI Agent]].
 - **[[Radar — Khung phát triển và Giao thức kết nối AI Agent|OpenSRE]]** ra mắt phiên bản Alpha, tập trung vào việc xây dựng AI Agent chuyên khắc phục sự cố hệ thống (SRE) trên hạ tầng tự vận hành.
 
 ## Chi tiết

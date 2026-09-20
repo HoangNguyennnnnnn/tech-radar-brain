@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-28
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-28
 ---
 
 # Trình duyệt Agentic và Tự động hóa tương tác giao diện — Chi tiết
@@ -12,7 +16,7 @@ source_count: 5
 
 ## Tổng hợp đầy đủ
 
-Để AI Agent thực sự giải quyết được các tác vụ thực tế, chúng cần khả năng tương tác trực tiếp với thế giới web và các định dạng đa phương tiện:
+Để [[AI Agent]] thực sự giải quyết được các tác vụ thực tế, chúng cần khả năng tương tác trực tiếp với thế giới web và các định dạng đa phương tiện:
 - **Vượt qua rào cản đăng nhập**: Các AI Agent thông thường thường bị chặn lại ở màn hình đăng nhập khi thực hiện các tác vụ như đặt vé máy bay hay tải hóa đơn. `BrowserClaw` (thuộc dự án BrowserOS) giải quyết vấn đề này bằng cách cho phép các Agent (Claude Code, Cursor, Codex) điều khiển trực tiếp một trình duyệt Chromium đã đăng nhập sẵn các tài khoản cá nhân của người dùng, đồng thời cho phép người dùng xem trực tiếp hoặc xem lại toàn bộ quá trình dưới dạng video.
 - **Giao thức điều khiển trình duyệt**: Thư viện điều khiển trình duyệt phổ biến `Puppeteer` đã bổ sung hỗ trợ cho giao thức WebMCP thử nghiệm và máy chủ MCP `chrome-devtools-mcp`, giúp các Agent dễ dàng gỡ lỗi và tự động hóa trình duyệt qua DevTools Protocol hoặc WebDriver BiDi.
 - **Ghi nhận hoạt động cục bộ**: `Screenpipe` (thành viên khóa YC S26) hoạt động ngầm để ghi lại toàn bộ màn hình và âm thanh 24/7 hoàn toàn cục bộ. Dữ liệu này được chuyển hóa thành bộ nhớ dài hạn cho AI, giúp tự động hóa việc tạo quy trình vận hành tiêu chuẩn (SOP). Dự án cũng vừa công bố mô hình AI nhận diện thông tin nhạy cảm (PII) chạy cục bộ với độ trễ chỉ 9ms.

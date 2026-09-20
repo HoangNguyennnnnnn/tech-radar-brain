@@ -21,7 +21,7 @@ updated: '2026-08-21'
 
 ## Điểm chính
 
-- Microsoft ra mắt `Agent Governance Toolkit` giải quyết các vấn đề thực thi chính sách, định danh zero-trust và hộp cát thực thi cho AI Agent, bao phủ 10/10 rủi ro OWASP Agentic Top 10.
+- Microsoft ra mắt `Agent Governance Toolkit` giải quyết các vấn đề thực thi chính sách, định danh zero-trust và hộp cát thực thi cho [[AI Agent]], bao phủ 10/10 rủi ro OWASP Agentic Top 10.
 - `Strix` là công cụ kiểm thử xâm nhập (pentesting) tự động bằng AI, giả lập hacker thực tế để tìm kiếm, xác thực lỗ hổng và tạo bản vá tự động.
 - Alibaba mở nguồn `Open Code Review`, công cụ đánh giá mã nguồn lai (deterministic pipelines + LLM Agent) đã qua kiểm chứng ở quy mô lớn của tập đoàn.
 

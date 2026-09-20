@@ -25,7 +25,7 @@ updated: '2026-09-15'
 ## Điểm chính
 
 - `Colibrì` là công cụ suy luận viết bằng C thuần, cho phép chạy các mô hình MoE khổng lồ (từ 744B đến 2.8T tham số) trên phần cứng phổ thông nhờ phân tầng bộ nhớ.
-- NVIDIA giới thiệu `cuda-oxide`, trình biên dịch Rust-to-CUDA cho phép viết các nhân GPU SIMT trực tiếp bằng ngôn ngữ Rust an toàn.
+- [[NVIDIA]] giới thiệu `cuda-oxide`, trình biên dịch Rust-to-CUDA cho phép viết các nhân GPU SIMT trực tiếp bằng ngôn ngữ Rust an toàn.
 - `Mesh LLM` và `GPUStack` cung cấp các giải pháp quản lý cụm GPU phân tán và điều phối các công cụ suy luận hiệu năng cao (vLLM, SGLang).
 - `FalkorDB` tối ưu hóa cơ sở dữ liệu đồ thị bằng ma trận thưa và đại số tuyến tính để phục vụ GraphRAG cho LLM với độ trễ cực thấp.
 - Hugging Face phát hành đường ống thoại `speech-to-speech` độ trễ thấp, mô-đun hóa hoàn toàn từ VAD, STT, LLM đến TTS bằng các mô hình mã nguồn mở.

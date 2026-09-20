@@ -23,7 +23,7 @@ updated: '2026-08-28'
 
 ## Điểm chính
 
-- Xu hướng chuẩn hóa hạ tầng kết nối, bảo mật và quản trị cho các hệ thống AI Agent đa mô hình.
+- Xu hướng chuẩn hóa hạ tầng kết nối, bảo mật và quản trị cho các hệ thống [[AI Agent]] đa mô hình.
 - `agentgateway` cung cấp giải pháp proxy thế hệ mới hỗ trợ các giao thức MCP (Model Context Protocol) và A2A (Agent-to-Agent).
 - Các khung phát triển (framework) hiện đại như `Mastra` (TypeScript) và `Deep Agents` (LangGraph) giúp xây dựng agent tự trị có khả năng kiểm soát luồng công việc phức tạp.
 - Giải pháp thanh toán an toàn cho agent thông qua `Link CLI` của Stripe, cho phép agent thực hiện giao dịch dưới sự phê duyệt của người dùng.

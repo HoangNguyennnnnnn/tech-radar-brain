@@ -16,7 +16,7 @@ updated: '2026-09-06'
 
 ## Tổng hợp đầy đủ
 
-- **Tầm nhìn [[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Agent-Native]]**: [[Radar — Hệ điều hành và Khung điều phối AI Agent|CLI-Anything]] giải quyết khoảng cách giữa phần mềm hiện tại và AI Agent bằng cách tự động tạo CLI, cho phép các Agent như Cursor, Claude Code sử dụng phần mềm trực tiếp thông qua CLI-Hub.
+- **Tầm nhìn [[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Agent-Native]]**: [[Radar — Hệ điều hành và Khung điều phối AI Agent|CLI-Anything]] giải quyết khoảng cách giữa phần mềm hiện tại và [[AI Agent]] bằng cách tự động tạo CLI, cho phép các Agent như Cursor, Claude Code sử dụng phần mềm trực tiếp thông qua CLI-Hub.
 - **Không gian làm việc hợp nhất**: holaOS và Omnigent cho phép chạy song song nhiều Agent (Claude Code, Codex, Pi) trong cùng một phiên làm việc, chia sẻ chung bộ nhớ cục bộ dưới dạng tệp phẳng (plain files) và đồng bộ hóa trên nhiều thiết bị (PC, trình duyệt, điện thoại).
 - **Quản lý phiên bản và bộ nhớ chung**: Atlas hoạt động như một hệ thống kiểm soát nguồn (source control) dành riêng cho Agent, giúp theo dõi các thay đổi mã nguồn của từng Agent và đồng bộ hóa quyết định của Agent này vào gợi ý (prompt) của Agent khác.
 - **Môi trường thực thi an toàn**: Centaur cung cấp môi trường sandbox Kubernetes cô lập cho các cuộc hội thoại của Agent qua Slack, hỗ trợ lưu trữ trạng thái có thể phát lại (replayable state). OpenHands Agent Canvas đóng vai trò là trung tâm điều khiển tự lưu trữ (self-hosted) để tự động hóa các tác vụ hàng ngày.

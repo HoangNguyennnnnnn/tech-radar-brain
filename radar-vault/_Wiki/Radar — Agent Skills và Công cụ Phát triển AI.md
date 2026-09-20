@@ -1,5 +1,14 @@
 ---
-aliases: ["Agent Skills", "Claude Code", "Codex", "OpenCode", "Google Cloud", "GitHub Copilot", "Agent Browser"]
+type: note
+aliases:
+- Agent Skills
+- Claude Code
+- Codex
+- OpenCode
+- Google Cloud
+- AI Agent
+- GitHub Copilot
+- Agent Browser
 source_count: 13
 status: draft
 tags:
@@ -7,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-17'
+updated: '2026-09-20'
 ---
 
 # Agent Skills và Công cụ Phát triển AI
@@ -41,6 +49,8 @@ updated: '2026-09-17'
 - [[2026-09-04_radar_browseros-aiBrowserOS|browseros-ai/BrowserOS]] · [link](https://github.com/browseros-ai/BrowserOS)
 
 ## Liên quan
+- [[Radar — Plugin, Kỹ năng & Bộ nhớ cho AI Agent]]
+- [[Radar — Khung phát triển & SDK cho AI Agent]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]

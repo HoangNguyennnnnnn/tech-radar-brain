@@ -17,7 +17,7 @@ updated: '2026-08-13'
 
 ## Điểm chính
 
-- NVIDIA phát hành mã nguồn `GR00T-WholeBodyControl` (WBC), nền tảng hợp nhất để phát triển và triển khai các bộ điều khiển robot nhân hình tiên tiến.
+- [[NVIDIA]] phát hành mã nguồn `GR00T-WholeBodyControl` (WBC), nền tảng hợp nhất để phát triển và triển khai các bộ điều khiển robot nhân hình tiên tiến.
 - Google DeepMind giới thiệu `WeatherNext 2` (WN2), mô hình dự báo khí quyển và bão nhiệt đới tầm trung toàn cầu thế hệ mới.
 - NVIDIA công bố checkpoint SONIC v1.1 hỗ trợ điều khiển robot chuẩn hóa hướng (heading-normalized) và thực thi VLA.
 - Dữ liệu dự báo từ WeatherNext 2 được cung cấp trực tiếp qua Google Cloud, WeatherLab và OpenMeteo API.

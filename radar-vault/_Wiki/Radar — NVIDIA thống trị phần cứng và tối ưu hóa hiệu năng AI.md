@@ -18,7 +18,7 @@ updated: '2026-07-24'
 ## Điểm chính
 
 - [[NVIDIA]] Blackwell giành chiến thắng tuyệt đối trong kỳ đánh giá MLPerf Training v6.0, đạt tốc độ huấn luyện nhanh nhất ở quy mô lớn.
-- Google DeepMind tối ưu hóa mô hình DiffusionGemma chạy trên các nền tảng của NVIDIA nhằm giải quyết bài toán nghẽn tốc độ tạo token.
+- Google DeepMind tối ưu hóa mô hình DiffusionGemma chạy trên các nền tảng của [[NVIDIA]] nhằm giải quyết bài toán nghẽn tốc độ tạo token.
 - NVIDIA giới thiệu định dạng số học NVFP4 trên Blackwell kết hợp với JAX và MaxText giúp tăng tốc độ huấn luyện các mô hình ngôn ngữ lớn (LLM) biên giới.
 - Công cụ [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|TensorRT]] được nâng cấp hỗ trợ suy luận đa thiết bị (Multi-Device Inference), cho phép phân tách các pipeline tạo media nặng trên nhiều GPU.
 

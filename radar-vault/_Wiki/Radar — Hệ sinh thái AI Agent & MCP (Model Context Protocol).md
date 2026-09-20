@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["MCP", "Claude Code", "PostHog", "HexStrike", "Konnect", "Agentgateway", "OpenWorker", "Deep Agents", "LiveKit"]
-updated: 2026-09-19
-status: draft
+aliases:
+- MCP
+- Claude Code
+- AI Agent
+- PostHog
+- HexStrike
+- Konnect
+- Agentgateway
+- OpenWorker
+- Deep Agents
+- LiveKit
 source_count: 58
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-09-19
 ---
 
 # Hệ sinh thái AI Agent & MCP (Model Context Protocol)
@@ -13,7 +27,7 @@ source_count: 58
 
 ## Điểm chính
 
-- Sự bùng nổ của các "harness" (khung điều phối) giúp AI Agent kết nối với môi trường thực tế thông qua giao thức MCP.
+- Sự bùng nổ của các "harness" (khung điều phối) giúp [[AI Agent]] kết nối với môi trường thực tế thông qua giao thức MCP.
 - Các công cụ chuyên biệt hóa cho Agent: từ bảo mật (HexStrike), marketing (NotFair, MarketingSkills), đến kỹ thuật phần cứng (Konnect cho [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|KiCAD]], [[Radar — Giao thức MCP & Bảo mật cho AI Agent|FreeCAD MCP]]).
 - Xu hướng "Stateful API" (vLLM [[Radar — Khung phát triển & Môi trường thực thi AI Agent|Agentic API]]) và quản lý bộ nhớ dài hạn cho Agent ([[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent|Funes]], CocoIndex) để tăng tính nhất quán.
 - Chuyển dịch từ các prompt đơn lẻ sang các bộ kỹ năng (Skills) có thể tái sử dụng và chia sẻ trong cộng đồng.
@@ -26,7 +40,7 @@ source_count: 58
 - Khung đại lý [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent|Agent Zero]] cung cấp cho AI một máy tính Linux ảo (Dockerized) đầy đủ tính năng để thực thi tác vụ phức tạp thay vì chỉ trò chuyện.
 - [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI|Open Interpreter]] tái triển khai bộ khung Kimi Code bằng Rust để tối ưu hóa hiệu suất của mô hình 3T-class Kimi K3 trên giao diện dòng lệnh.
 - Xuất hiện các kỹ năng (skills) chuyên biệt cho Claude Code và các agent: biên tập video tự động (video-use), hỗ trợ nghiên cứu học thuật (academic-research-skills) và viết tiểu thuyết dài tập (webnovel-writer).
-- Các công cụ quản lý như CC Switch, Workmux và DevSpace giúp lập trình viên điều phối, chạy song song nhiều agent và kết nối an toàn LLM với máy cục bộ.
+- Các công cụ quản lý như CC Switch, Workmux và [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent|DevSpace]] giúp lập trình viên điều phối, chạy song song nhiều agent và kết nối an toàn LLM với máy cục bộ.
 - MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối dữ liệu cho LLM, được hỗ trợ bởi nhiều SDK (TypeScript, Rust).
 - Sự bùng nổ của các công cụ hỗ trợ agent: `stitch-skills` (kỹ năng agent), `chrome-devtools-mcp` (điều khiển trình duyệt), `agent-browser` (tự động hóa trình duyệt).
 - Các giải pháp sandbox cho agent như `microsandbox` và `nono` tập trung vào tính bảo mật, cô lập môi trường và khởi động tức thì.

@@ -23,7 +23,7 @@ updated: '2026-09-16'
   - *gh-stack*: Tiện ích mở rộng của GitHub CLI giúp quản lý các nhánh và pull request xếp chồng (stacked PRs), chia nhỏ các thay đổi lớn thành chuỗi PR nhỏ hơn. Có tích hợp kỹ năng cho [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]].
   - *GitHub Copilot SDK*: Hỗ trợ tích hợp luồng công việc của Copilot Agent vào ứng dụng thông qua các ngôn ngữ Python, TypeScript, Go, .NET, Java và Rust.
 - **Quản lý bộ nhớ và nguồn gốc mã**:
-  - *agentmemory*: Giải pháp bộ nhớ vĩnh viễn cho Claude Code, Cursor, Copilot CLI, v.v. dựa trên công cụ iii, mở rộng mô hình [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI|LLM Wiki]] của Karpathy với tính năng chấm điểm độ tin cậy và tìm kiếm lai (hybrid search).
+  - *agentmemory*: Giải pháp bộ nhớ vĩnh viễn cho Claude Code, Cursor, Copilot CLI, v.v. dựa trên công cụ [[Radar — Nền tảng Tri thức & Trợ lý AI Doanh nghiệp|iii]], mở rộng mô hình [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI|LLM Wiki]] của Karpathy với tính năng chấm điểm độ tin cậy và tìm kiếm lai (hybrid search).
   - *git-ai*: Tiện ích mở rộng Git giúp theo dõi dòng mã nào do AI tạo ra, liên kết trực tiếp mã nguồn với agent, mô hình và prompt đã tạo ra nó thông qua lệnh `git ai blame`.
 - **Thay đổi trạng thái dự án**: Dự án trợ lý code mã nguồn mở tiên phong *Continue* thông báo ngừng duy trì tích cực (read-only) sau khi phát hành phiên bản cuối cùng 2.0.0 (loại bỏ telemetry ẩn danh và xác thực).
 

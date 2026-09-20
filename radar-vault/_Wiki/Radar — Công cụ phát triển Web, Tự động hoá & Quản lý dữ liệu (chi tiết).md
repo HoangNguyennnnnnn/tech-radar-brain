@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-27
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-27
 ---
 
 # Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu — Chi tiết
@@ -15,7 +19,7 @@ source_count: 13
 - **Thu thập dữ liệu và Triển khai ứng dụng**:
   - **Crawl4AI**: Công cụ cào dữ liệu web thân thiện với LLM. Phiên bản v0.9.2 sửa lỗi rò rỉ trang khi đóng luồng thu thập dữ liệu, bảo mật hóa Docker API server (bật xác thực mặc định, coi body yêu cầu là ranh giới không tin cậy để tránh RCE, SSRF). Công cụ này chuyển đổi trang web thành Markdown sạch để phục vụ các đường ống dữ liệu AI.
   - **Openship**: Nền tảng triển khai ứng dụng mã nguồn mở. Người dùng chỉ cần trỏ Openship tới một kho lưu trữ (repository), hệ thống sẽ tự động xây dựng, triển khai, định tuyến và cấu hình chứng chỉ TLS. Đối với cá nhân, Openship có thể chạy trực tiếp từ ứng dụng desktop và điều khiển máy chủ qua SSH mà không cần cài đặt phức tạp.
-  - **pi-autoresearch**: Tiện ích mở rộng cho AI Agent `pi` chạy trong terminal, giúp tự động hóa các vòng lặp thử nghiệm tối ưu hóa (tốc độ kiểm thử, kích thước gói build, thời gian huấn luyện LLM) theo mô hình thử nghiệm - đo lường - giữ lại cải tiến - lặp lại.
+  - **pi-autoresearch**: Tiện ích mở rộng cho [[AI Agent]] `pi` chạy trong terminal, giúp tự động hóa các vòng lặp thử nghiệm tối ưu hóa (tốc độ kiểm thử, kích thước gói build, thời gian huấn luyện LLM) theo mô hình thử nghiệm - đo lường - giữ lại cải tiến - lặp lại.
 - **Hệ điều hành đám mây và Cơ sở dữ liệu**:
   - **Puter**: Nền tảng máy tính ảo chạy trên trình duyệt. Đối với người dùng, Puter cung cấp các ứng dụng như Notepad, Voice Recorder, Spreadsheet. Đối với nhà phát triển, Puter cung cấp hosting, lưu trữ đám mây, cơ sở dữ liệu và serverless workers, cho phép xuất bản ứng dụng lên App Store tích hợp sẵn.
   - **NocoDB**: Giải pháp thay thế Airtable mã nguồn mở và tự lưu trữ. NocoDB hỗ trợ thiết lập nhanh qua Docker với SQLite hoặc PostgreSQL, tự động cấu hình SSL và cổng Traefik thông qua kịch bản cài đặt tự động.

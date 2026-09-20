@@ -24,7 +24,7 @@ updated: '2026-07-27'
 ## Điểm chính
 
 - **Sana** (NVIDIA) là mô hình Linear Diffusion Transformer hiệu quả cao cho việc tổng hợp hình ảnh và video độ phân giải cao theo thời gian thực.
-- **[[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|Screenpipe]]** ghi lại màn hình và âm thanh cục bộ 24/7 để làm bộ nhớ và tự động hóa quy trình cho AI Agent.
+- **[[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|Screenpipe]]** ghi lại màn hình và âm thanh cục bộ 24/7 để làm bộ nhớ và tự động hóa quy trình cho [[AI Agent]].
 - **[[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI|Strix]]** là công cụ kiểm thử xâm nhập (penetration testing) tự động bằng AI giúp phát hiện và vá lỗ hổng bảo mật trong CI/CD.
 - **Kronos** là mô hình nền tảng (foundation model) đầu tiên chuyên biệt cho dữ liệu biểu đồ tài chính (K-lines), được chấp nhận tại AAAI 2026.
 

@@ -16,7 +16,7 @@ updated: '2026-08-06'
 
 ## Tổng hợp đầy đủ
 
-Nhóm này bao gồm các công cụ nền tảng cho lập trình viên. Đáng chú ý là dự án **Rūsternetes** (viết lại Kubernetes bằng Rust) và **Nushell** (shell thế hệ mới). Xu hướng chung là các công cụ này đều hỗ trợ mạnh mẽ cho AI Agent (ví dụ: Nx được tối ưu để Agent có thể đọc hiểu cấu trúc dự án). Ngoài ra, các ứng dụng như **OpenReel** hay **GeoLibre** tận dụng sức mạnh của WebGPU để thực hiện các tác vụ nặng (chỉnh sửa video, phân tích dữ liệu địa lý) ngay trên trình duyệt mà không cần cài đặt phần mềm.
+Nhóm này bao gồm các công cụ nền tảng cho lập trình viên. Đáng chú ý là dự án **Rūsternetes** (viết lại Kubernetes bằng Rust) và **Nushell** (shell thế hệ mới). Xu hướng chung là các công cụ này đều hỗ trợ mạnh mẽ cho [[AI Agent]] (ví dụ: Nx được tối ưu để Agent có thể đọc hiểu cấu trúc dự án). Ngoài ra, các ứng dụng như **OpenReel** hay **GeoLibre** tận dụng sức mạnh của WebGPU để thực hiện các tác vụ nặng (chỉnh sửa video, phân tích dữ liệu địa lý) ngay trên trình duyệt mà không cần cài đặt phần mềm.
 
 ## Nguồn (15)
 - [[2026-07-29_radar_pascalorgeditor|pascalorg/editor]] · [link](https://github.com/pascalorg/editor)

@@ -20,7 +20,7 @@ updated: '2026-08-16'
 - **VectifyAI/OpenKB**: Hệ thống cơ sở tri thức mở (giao diện CLI) giúp biên dịch tài liệu thô thành một wiki có cấu trúc và liên kết chặt chẽ. OpenKB sử dụng công nghệ truy xuất dựa trên lập luận không cần Vector DB của PageIndex, tự động trích xuất và đồng bộ hóa các trang thực thể (người, tổ chức, địa điểm, sản phẩm).
 - **infiniflow/ragflow**: Động cơ RAG mã nguồn mở tích hợp năng lực AI Agent. Hỗ trợ đồng bộ dữ liệu từ Confluence, S3, Notion, Discord, Google Drive; hỗ trợ các mô hình DeepSeek v4, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] 3 Pro và cung cấp kỹ năng RAGFlow trên OpenClaw.
 - **kenforthewin/atomic**: Cơ sở tri thức cá nhân tự lưu trữ, tự động phân mảnh (chunking), nhúng (embedding), gắn thẻ và liên kết các ghi chú [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] dựa trên độ tương đồng ngữ nghĩa bằng `sqlite-vec`. Hỗ trợ trực quan hóa đồ thị tri thức, tổng hợp bài viết wiki kèm trích dẫn và giao diện chat RAG.
-- **run-llama/liteparse**: Công cụ phân tích cú pháp PDF mã nguồn mở chạy cục bộ, tập trung vào tốc độ. Sử dụng PDFium để phân tích văn bản không gian kèm bounding box, tích hợp hệ thống OCR (Tesseract hoặc máy chủ OCR ngoài) và tạo ảnh chụp màn hình trang chất lượng cao cho các AI agent.
+- **run-llama/liteparse**: Công cụ phân tích cú pháp PDF mã nguồn mở chạy cục bộ, tập trung vào tốc độ. Sử dụng PDFium để phân tích văn bản không gian kèm bounding box, tích hợp hệ thống OCR (Tesseract hoặc máy chủ OCR ngoài) và tạo ảnh chụp màn hình trang chất lượng cao cho các [[AI Agent]].
 
 ---
 

@@ -20,7 +20,7 @@ updated: '2026-09-14'
   - **academic-research-skills**: Bộ kỹ năng dành cho Claude Code hỗ trợ toàn bộ quy trình nghiên cứu học thuật (tìm kiếm tài liệu tham khảo, định dạng trích dẫn, kiểm tra tính nhất quán logic, hiệu chỉnh phong cách viết).
   - **geo-seo-claude**: Kỹ năng tối ưu hóa công cụ tìm kiếm thế hệ mới (GEO - Generative Engine Optimization) cho Claude Code, giúp tối ưu hóa website hiển thị trên các công cụ AI như ChatGPT, Perplexity, Gemini.
   - **humanizer**: Kỹ năng viết lại văn bản do AI tạo ra dựa trên 35 mẫu nhận diện của Wikipedia nhằm giúp văn bản tự nhiên hơn mà không làm thay đổi nội dung gốc.
-  - **notebooklm-py**: Thư viện Python không chính thức cung cấp quyền truy cập lập trình đầy đủ vào các tính năng của Google Gemini Notebook (tên mới của NotebookLM) cho các AI Agent.
+  - **notebooklm-py**: Thư viện Python không chính thức cung cấp quyền truy cập lập trình đầy đủ vào các tính năng của Google Gemini Notebook (tên mới của NotebookLM) cho các [[AI Agent]].
 - **Tích hợp Không gian làm việc**:
   - **claudian**: Plugin dành cho Obsidian nhúng trực tiếp các coding agent (Claude Code, Codex, Grok) vào vault cá nhân, biến vault thành thư mục làm việc trực tiếp của Agent.
   - **open-knowledge**: Trình soạn thảo Markdown WYSIWYG tích hợp sẵn AI-editing với Claude, Codex, OpenCode, hỗ trợ MCP và tìm kiếm agentic cho các LLM wiki.

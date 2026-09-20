@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - RAG
 - Semantic Layer
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-19'
+updated: '2026-09-20'
 ---
 
 # Quản lý tri thức, RAG & Semantic Layer
@@ -40,6 +40,7 @@ updated: '2026-09-19'
 - [[2026-09-18_radar_TencentWeKnora|Tencent/WeKnora]] · [link](https://github.com/Tencent/WeKnora)
 
 ## Liên quan
+- [[Radar — Nền tảng Tri thức & Trợ lý AI Doanh nghiệp]]
 - [[Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới]]
 - [[Radar — Quản lý tri thức & Công nghệ RAG thế hệ mới]]
 - [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)]]

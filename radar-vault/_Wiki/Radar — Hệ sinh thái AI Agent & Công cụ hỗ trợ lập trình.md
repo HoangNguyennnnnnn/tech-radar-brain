@@ -8,7 +8,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-15'
+updated: '2026-09-20'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình
@@ -17,7 +17,7 @@ updated: '2026-09-15'
 
 ## Điểm chính
 
-- Xu hướng phát triển các "kỹ năng" (skills) và bộ nhớ (memory) chuyên biệt cho AI Agent để tăng tính chính xác và bảo mật.
+- Xu hướng phát triển các "kỹ năng" (skills) và bộ nhớ (memory) chuyên biệt cho [[AI Agent]] để tăng tính chính xác và bảo mật.
 - Các công cụ mới giúp giám sát, đánh giá hiệu suất và quản lý phiên làm việc của AI (AI Engineer Coach, git-ai).
 - Tập trung vào tính bảo mật: các thư viện kỹ năng được kiểm duyệt (Agent Skills) nhằm thay thế các marketplace chứa [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]].
 - Sự trỗi dậy của các [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống Agent]] chuyên biệt: rà soát code ([[Radar — Nền tảng và Công cụ Phát triển AI Agent|OpenCodeReview]]), nghiên cứu chuyên sâu ([[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI|Hyperresearch]]), và bảo mật tấn công ([[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]], claude-red).
@@ -56,6 +56,7 @@ updated: '2026-09-15'
 - [[2026-09-03_radar_vitali87code-graph-rag|vitali87/code-graph-rag]] · [link](https://github.com/vitali87/code-graph-rag)
 
 ## Liên quan
+- [[Radar — Plugin, Kỹ năng & Bộ nhớ cho AI Agent]]
 - [[Radar — Agent Skills và Công cụ Phát triển AI]]
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

@@ -22,7 +22,7 @@ updated: '2026-07-28'
 
 ## Điểm chính
 
-- Ứng dụng máy tính `agent-teams-ai` cho phép người dùng quản lý các nhóm AI Agent tự động giao tiếp, đánh giá chéo công việc qua bảng Kanban.
+- Ứng dụng máy tính `agent-teams-ai` cho phép người dùng quản lý các nhóm [[AI Agent]] tự động giao tiếp, đánh giá chéo công việc qua bảng Kanban.
 - `Macro` huy động thành công 30 triệu USD từ a16z để xây dựng không gian làm việc hợp nhất (Email, Docs, Tasks, CRM) với bộ nhớ AI chia sẻ.
 - `OpenWork` đóng vai trò là giải pháp thay thế nguồn mở cho Claude Cowork, cho phép chia sẻ quy trình làm việc và MCP kết nối giữa các đồng nghiệp.
 - Khung nghiên cứu đầu tư `AI Berkshire` ứng dụng phân tích đối kháng đa Agent dựa trên phương pháp luận của Buffett, Munger, Đoạn Vĩnh Bình, Lý Lục.

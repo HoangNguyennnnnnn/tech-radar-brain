@@ -22,7 +22,7 @@ updated: '2026-08-20'
 
 ## Điểm chính
 
-- HyperFrames cho phép AI agent tạo video MP4 từ mã HTML, CSS và các hiệu ứng chuyển động một cách nhất quán.
+- HyperFrames cho phép [[AI Agent]] tạo video MP4 từ mã HTML, CSS và các hiệu ứng chuyển động một cách nhất quán.
 - Claude Ads cung cấp bộ kỹ năng chuyên biệt cho Claude Code để kiểm toán và lập kế hoạch quảng cáo trên 12 nền tảng lớn.
 - Superpowers định hình một phương pháp luận phát triển phần mềm hoàn chỉnh cho coding agent, nhấn mạnh vào TDD, YAGNI và DRY.
 - mattpocock-skills và career-ops cung cấp các kỹ năng thực tế, dễ tùy biến cho kỹ sư và quy trình tìm kiếm việc làm tự động bằng AI.

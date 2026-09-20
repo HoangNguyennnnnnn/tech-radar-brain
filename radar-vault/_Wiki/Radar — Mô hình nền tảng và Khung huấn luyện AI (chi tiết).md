@@ -22,7 +22,7 @@ Các bước tiến mới trong nghiên cứu mô hình và hạ tầng huấn l
 - **Grok-1 (Bài 9):** xAI phát hành trọng số mã nguồn mở của Grok-1. Mô hình có kiến trúc MoE 8 chuyên gia (kích hoạt 2 chuyên gia mỗi token), 64 lớp, độ dài ngữ cảnh 8.192 token và tổng số tham số lên tới 314 tỷ.
 - **SGLang-Omni (Bài 19):** Trình chạy phục vụ (serving runtime) đa giai đoạn dành cho các mô hình omni, giọng nói và TTS. Phiên bản mới hỗ trợ ngay lập tức MiniMax Music 3 (tạo nhạc stereo 32 kHz từ lời bài hát) và MOSS-TTS.
 - **vLLM (Bài 42):** Thư viện suy luận LLM hiệu năng cao tiếp tục tối ưu hóa bộ nhớ thông qua PagedAttention, continuous batching và hỗ trợ nhiều định dạng định lượng (FP8, INT8, [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|GGUF]]...).
-- **NeMo AutoModel (Bài 54):** Thư viện huấn luyện phân tán gốc [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)|PyTorch]] của NVIDIA, hỗ trợ tinh chỉnh ([[Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu|fine-tuning]]) toàn phần hoặc [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|LoRA]] cho các mô hình lớn như Qwen3.8, Kimi K3 (trên hệ thống GB200), [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Laguna S 2.1]].
+- **NeMo AutoModel (Bài 54):** Thư viện huấn luyện phân tán gốc [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)|PyTorch]] của [[NVIDIA]], hỗ trợ tinh chỉnh ([[Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu|fine-tuning]]) toàn phần hoặc [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|LoRA]] cho các mô hình lớn như Qwen3.8, Kimi K3 (trên hệ thống GB200), [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Laguna S 2.1]].
 
 ---
 

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Openship
 - Crawl4AI
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-18'
+updated: '2026-09-20'
 ---
 
 # Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu
@@ -49,6 +49,7 @@ updated: '2026-09-18'
 - [[2026-08-24_radar_biomejsbiome|biomejs/biome]] · [link](https://github.com/biomejs/biome)
 
 ## Liên quan
+- [[Radar — Phát triển Web, Cơ sở dữ liệu & Giám sát hệ thống]]
 - [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)]]
 - [[Radar — Quản lý hạ tầng & Dịch vụ Web]]
 - [[Radar — Công cụ AI cho Media & Nội dung]]

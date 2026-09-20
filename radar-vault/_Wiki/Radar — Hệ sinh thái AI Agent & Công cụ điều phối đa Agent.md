@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-18'
+updated: '2026-09-20'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ điều phối đa Agent
@@ -24,7 +24,7 @@ updated: '2026-09-18'
 
 ## Điểm chính
 
-- Xu hướng phát triển các nền tảng điều phối (orchestration) và không gian làm việc (workspace) cho phép chạy song song nhiều AI Agent như Claude Code, Codex, Pi.
+- Xu hướng phát triển các nền tảng điều phối (orchestration) và không gian làm việc (workspace) cho phép chạy song song nhiều [[AI Agent]] như Claude Code, Codex, Pi.
 - Giải quyết vấn đề "mất trí nhớ" của Agent thông qua cơ chế bộ nhớ chia sẻ (shared memory) và ngữ cảnh đồng nhất trên một thiết bị hoặc hệ thống local-first.
 - Tích hợp sâu với các công cụ quản lý công việc như GitHub, Slack, Linear để tự động hóa quy trình phát triển phần mềm của doanh nghiệp.
 - GBrain của Garry Tan (CEO Y Combinator) cung cấp lớp xử lý tri thức, tổng hợp thông tin tự động cho các Agent như OpenClaw và Hermes.
@@ -43,6 +43,7 @@ updated: '2026-09-18'
 - [[2026-08-11_radar_garrytangbrain|garrytan/gbrain]] · [link](https://github.com/garrytan/gbrain)
 
 ## Liên quan
+- [[Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ]]
 - [[Radar — Hệ sinh thái và Framework phát triển AI Agent]]
 - [[Radar — Hệ sinh thái và Khung phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]]

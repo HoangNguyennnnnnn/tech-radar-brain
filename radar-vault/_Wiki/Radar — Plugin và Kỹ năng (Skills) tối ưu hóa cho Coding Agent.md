@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Agent Skills
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-18'
+updated: '2026-09-20'
 ---
 
 # Plugin và Kỹ năng (Skills) tối ưu hóa cho Coding Agent
@@ -44,6 +44,7 @@ updated: '2026-09-18'
 - [[2026-09-15_radar_tech-leads-clubagent-skills|tech-leads-club/agent-skills]] · [link](https://github.com/tech-leads-club/agent-skills)
 
 ## Liên quan
+- [[Radar — Plugin, Kỹ năng & Bộ nhớ cho AI Agent]]
 - [[Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent (chi tiết)]]
 - [[Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết)]]

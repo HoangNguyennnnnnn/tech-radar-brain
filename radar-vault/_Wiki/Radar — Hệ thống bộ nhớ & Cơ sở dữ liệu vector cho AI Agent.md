@@ -23,7 +23,7 @@ updated: '2026-09-11'
 
 ## Điểm chính
 
-- Các giải pháp bộ nhớ cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) và [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn|bảo mật dữ liệu]] đang trở thành ưu tiên hàng đầu để AI Agent lưu trữ thông tin qua các phiên làm việc.
+- Các giải pháp bộ nhớ cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) và [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn|bảo mật dữ liệu]] đang trở thành ưu tiên hàng đầu để [[AI Agent]] lưu trữ thông tin qua các phiên làm việc.
 - **MemPalace** lưu trữ lịch sử hội thoại dưới dạng văn bản gốc (verbatim), đạt tỷ lệ thu hồi 96.6% R@5 trên LongMemEval mà không cần gọi API ngoài.
 - **RuVector** là chất nền bộ nhớ (memory substrate) dạng Vector GNN hiệu năng cao viết bằng Rust, hỗ trợ tự học từ phản hồi thực tế.
 - **Hister** hoạt động như một công cụ tìm kiếm cá nhân riêng tư, lập chỉ mục toàn bộ nội dung trang web đã truy cập và file cục bộ, hỗ trợ kết nối qua MCP.

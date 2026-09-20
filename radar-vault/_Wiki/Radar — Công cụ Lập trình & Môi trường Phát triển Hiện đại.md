@@ -27,7 +27,7 @@ updated: '2026-09-12'
 - Rust tiếp tục xâm chiếm thế giới công cụ lập trình với tốc độ vượt trội (Ruff, Bun).
 - Xu hướng đóng gói toàn bộ mã nguồn thành một file duy nhất ([[Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM|Repomix]]) để tối ưu hóa ngữ cảnh cho LLM.
 - Môi trường phát triển có thể tái tạo (reproducible) dựa trên Nix (Devenv) giúp thiết lập dự án trong tích tắc.
-- Các công cụ tìm kiếm và hiểu mã nguồn tự lưu trữ (Sourcebot) hỗ trợ đắc lực cho cả lập trình viên và AI Agent.
+- Các công cụ tìm kiếm và hiểu mã nguồn tự lưu trữ (Sourcebot) hỗ trợ đắc lực cho cả lập trình viên và [[AI Agent]].
 
 ## Chi tiết
 

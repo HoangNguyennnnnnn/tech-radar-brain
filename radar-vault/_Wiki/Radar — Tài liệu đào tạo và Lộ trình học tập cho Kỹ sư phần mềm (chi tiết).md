@@ -16,7 +16,7 @@ updated: '2026-08-07'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)|ai-agents-from-zero]] (bởi [[Radar — Tài liệu đào tạo và Lộ trình học tập cho Kỹ sư phần mềm|didilili]]):** Hướng dẫn thực chiến AI Agent toàn diện cập nhật liên tục trong năm 2026, hướng tới các vị trí kỹ sư ứng dụng mô hình lớn. Lộ trình tập trung vào hệ sinh thái Python, LangChain, LangGraph, RAG doanh nghiệp và MCP. Dự án đã hoàn thành hai dự án thực tế lớn: "Đại lý hỏi đáp thương mại điện tử" (NL2SQL + LangGraph) và "Nghiên cứu sâu đa tác nhân" (DeepAgents).
+- **[[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)|ai-agents-from-zero]] (bởi [[Radar — Tài liệu đào tạo và Lộ trình học tập cho Kỹ sư phần mềm|didilili]]):** Hướng dẫn thực chiến [[AI Agent]] toàn diện cập nhật liên tục trong năm 2026, hướng tới các vị trí kỹ sư ứng dụng mô hình lớn. Lộ trình tập trung vào hệ sinh thái Python, LangChain, LangGraph, RAG doanh nghiệp và MCP. Dự án đã hoàn thành hai dự án thực tế lớn: "Đại lý hỏi đáp thương mại điện tử" (NL2SQL + LangGraph) và "Nghiên cứu sâu đa tác nhân" (DeepAgents).
 - **aws-devops-zero-to-hero:** Kho tài liệu học tập AWS miễn phí đi kèm danh sách phát YouTube trong 30 ngày. Lộ trình bao gồm các bài học thực tế từ cơ bản về Cloud, IAM, EC2 đến các dịch vụ nâng cao, giúp kỹ sư DevOps tích lũy kỹ năng thực hành thực tế.
 - **System Design Primer (bởi Donne Martin):** Thư mục tài liệu học tập và chuẩn bị phỏng vấn thiết kế hệ thống quy mô lớn nổi tiếng nhất trên GitHub. Tài liệu bao gồm các hướng dẫn tiếp cận câu hỏi phỏng vấn, các giải pháp mẫu bằng sơ đồ và mã nguồn, cùng bộ thẻ ghi nhớ Anki để ôn tập.
 

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-19
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-09-20'
 status: draft
 source_count: 4
 ---
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-09-19_radar_LLMQuantquant-mind|LLMQuant/quant-mind]] · [link](https://github.com/LLMQuant/quant-mind)
 - [[2026-09-18_radar_onyx-dot-apponyx|onyx-dot-app/onyx]] · [link](https://github.com/onyx-dot-app/onyx)
 - [[2026-09-18_radar_TencentWeKnora|Tencent/WeKnora]] · [link](https://github.com/Tencent/WeKnora)
+
+## Liên quan
+- [[Radar — Nền tảng Tri thức & Trợ lý AI Doanh nghiệp]]

@@ -22,7 +22,7 @@ updated: '2026-09-15'
 ## Điểm chính
 
 - Công cụ đóng gói toàn bộ kho mã nguồn (repository) thành một file duy nhất được tối ưu hóa cho LLM.
-- Hệ thống tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) giúp con người và AI Agent tìm kiếm, điều hướng và hiểu sâu về mã nguồn.
+- Hệ thống tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) giúp con người và [[AI Agent]] tìm kiếm, điều hướng và hiểu sâu về mã nguồn.
 - Khả năng phản hồi các câu hỏi phức tạp về code kèm theo trích dẫn nội tuyến (inline citations).
 
 ## Chi tiết

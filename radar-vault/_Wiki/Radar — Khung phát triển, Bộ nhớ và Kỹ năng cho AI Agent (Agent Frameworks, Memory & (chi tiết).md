@@ -28,7 +28,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
     *   Tập trung vào việc giúp Agent tự học hỏi theo thời gian thay vì chỉ ghi nhớ lịch sử trò chuyện đơn thuần.
     *   Đạt điểm số tối ưu trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] [[Radar — Bộ nhớ bền vững cho AI|LongMemEval]] và đã được kiểm chứng độc lập bởi Đại học Virginia Tech và The Washington Post.
 *   **Semantica**: Hạ tầng đồ thị gốc (graph-native) và đồ thị ngữ nghĩa (Context Graph) đóng vai trò như một lớp xác định tính minh bạch bên dưới LLM.
-    *   Cung cấp khả năng quản lý ngữ cảnh và suy luận nhân quả cho AI Agent mà không cần LLM tham gia vào quá trình dựng đồ thị.
+    *   Cung cấp khả năng quản lý ngữ cảnh và suy luận nhân quả cho [[AI Agent]] mà không cần LLM tham gia vào quá trình dựng đồ thị.
     *   Giúp mọi quyết định của Agent đều có thể được giải thích, kiểm toán và đảm bảo tuân thủ quy định — yếu tố sống còn trong các lĩnh vực pháp lý hoặc tài chính.
 *   **LanceDB**: Thư viện truy xuất nhúng (embedded retrieval) mã nguồn mở dành cho AI đa phương tiện, hỗ trợ tìm kiếm vector tốc độ cao trên định dạng cột Lance.
 

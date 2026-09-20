@@ -26,7 +26,7 @@ updated: '2026-09-04'
 - **[[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị|PageIndex]]** giới thiệu giải pháp RAG không cần cơ sở dữ liệu vector ([[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị|Vectorless RAG]]), dựa trên suy luận ngữ cảnh của LLM để tăng độ chính xác cho tài liệu dài.
 - **turbovec** nén dữ liệu vector từ 31 GB xuống còn 4 GB bằng thuật toán TurboQuant của Google Research, cho tốc độ tìm kiếm nhanh hơn FAISS.
 - **OpenMetadata** đóng vai trò là lớp ngữ cảnh hợp nhất (Open Context Layer) cung cấp tri thức và bộ nhớ cho các trợ lý AI.
-- Các định dạng lưu trữ hiện đại như **Lance** (tối ưu cho AI đa phương tiện) và các thư viện Rust cho **Delta Lake (delta-rs)** và **Apache Iceberg** tăng tốc độ truy cập dữ liệu.
+- Các định dạng lưu trữ hiện đại như **Lance** (tối ưu cho [[Multimodal AI|AI đa phương tiện]]) và các thư viện Rust cho **Delta Lake (delta-rs)** và **Apache Iceberg** tăng tốc độ truy cập dữ liệu.
 
 ## Chi tiết
 

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-23
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-08-23
 ---
 
 # Quản lý ngữ cảnh, bộ nhớ và điều phối AI Agent (Context, Memory & Orchestration) — Chi tiết
@@ -13,7 +17,7 @@ source_count: 6
 ## Tổng hợp đầy đủ
 
 - **Lưu trữ ngữ cảnh và bộ nhớ thế hệ mới**:
-  - `OpenViking` (27) là cơ sở dữ liệu ngữ cảnh tự tiến hóa cho AI Agent. Thay vì truy vấn vector dạng "hộp đen", nó lưu trữ bộ nhớ, tài nguyên và kỹ năng dưới dạng một hệ thống tệp ảo (giao thức `viking://`). Dữ liệu được chia làm 3 tầng: L0 (tóm tắt), L1 (tổng quan), L2 (chi tiết) để tải theo nhu cầu, giúp tiết kiệm token.
+  - `OpenViking` (27) là cơ sở dữ liệu ngữ cảnh tự tiến hóa cho [[AI Agent]]. Thay vì truy vấn vector dạng "hộp đen", nó lưu trữ bộ nhớ, tài nguyên và kỹ năng dưới dạng một hệ thống tệp ảo (giao thức `viking://`). Dữ liệu được chia làm 3 tầng: L0 (tóm tắt), L1 (tổng quan), L2 (chi tiết) để tải theo nhu cầu, giúp tiết kiệm token.
   - `OpenHuman` (24) hướng tới xây dựng một "siêu trí tuệ cá nhân" cục bộ, lưu trữ thông tin cuộc sống của người dùng vào SQLite dưới dạng cây bộ nhớ (Memory Tree) và Obsidian Wiki, hỗ trợ điều phối các luồng công việc phức tạp.
   - `Spacedrive` (7) là trình quản lý tệp đa nền tảng sử dụng hệ thống tệp phân tán ảo (VDFS) viết bằng Rust. Nó định danh tệp bằng mã băm BLAKE3, hỗ trợ đồng bộ P2P qua Iroh/QUIC và tích hợp màng lọc bảo vệ an toàn cho các AI agent khi truy cập tệp.
 - **Quản trị và điều phối hạ tầng Agent**:

@@ -27,7 +27,7 @@ updated: '2026-08-13'
 - `SurrealDB` là cơ sở dữ liệu đa mô hình (document, graph, relational) viết bằng Rust, hỗ trợ tìm kiếm vector và thời gian thực cho các tác nhân AI.
 - `Bun` tiếp tục khẳng định vị thế là bộ công cụ JavaScript/TypeScript "tất cả trong một" siêu nhanh, thay thế trực tiếp cho Node.js.
 - `devenv` sử dụng Nix để tạo môi trường phát triển nhanh, có tính khai báo, có thể tái tạo và độc lập với hệ điều hành.
-- `Sourcebot` cung cấp công cụ tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) giúp con người và AI Agent tìm kiếm, điều hướng và hiểu sâu codebase thông qua ngôn ngữ tự nhiên.
+- `Sourcebot` cung cấp công cụ tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) giúp con người và [[AI Agent]] tìm kiếm, điều hướng và hiểu sâu codebase thông qua ngôn ngữ tự nhiên.
 - `TanStack Router` và `TanStack Start` cung cấp giải pháp định tuyến an toàn kiểu dữ liệu (type-safe) và khung phát triển full-stack cho [[Radar — Framework & Công cụ phát triển phần mềm|React]].
 
 ## Chi tiết

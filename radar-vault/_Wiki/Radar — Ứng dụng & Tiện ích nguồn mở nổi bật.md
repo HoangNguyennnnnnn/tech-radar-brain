@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - DBX
 - OpenWA
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-01'
+updated: '2026-09-20'
 ---
 
 # Ứng dụng & Tiện ích nguồn mở nổi bật
@@ -53,6 +53,7 @@ updated: '2026-09-01'
 - [[2026-08-16_radar_unionlabsunion|unionlabs/union]] · [link](https://github.com/unionlabs/union)
 
 ## Liên quan
+- [[Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở]]
 - [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở]]
 - [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]
 - [[Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại]]

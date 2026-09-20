@@ -31,7 +31,7 @@ updated: 2026-09-06
 - **[[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI|vercel]]-labs/agent-browser (39)**: CLI tự động hóa trình duyệt cho AI agents, viết bằng Rust.
 - **teng-lin/[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|notebooklm-py]] (41)**: Python API không chính thức và kỹ năng agentic cho Google Gemini Notebook, cung cấp quyền truy cập chương trình đầy đủ.
 - **pnpm/pnpm (45)**: Trình quản lý gói nhanh, hiệu quả dung lượng đĩa, và nghiêm ngặt.
-- **earendil-works/pi (48)**: Bộ công cụ AI agent bao gồm API LLM thống nhất, vòng lặp agent, TUI, và CLI coding agent.
+- **earendil-works/pi (48)**: Bộ công cụ [[AI Agent]] bao gồm API LLM thống nhất, vòng lặp agent, TUI, và CLI coding agent.
 - **browseros-ai/BrowserOS (49)**: Trình duyệt agentic mã nguồn mở, cho phép AI agents thực hiện các tác vụ web.
 - **arcboxlabs/arcbox (51)**: Runtime container và VM nhanh, mã nguồn mở cho macOS, hỗ trợ AI agents.
 - **superlinked/sie (56)**: SIE (Superlinked Inference Engine) là máy chủ inference mã nguồn mở và cụm sản xuất cho các mô hình AI, cho phép tự host inference cho agent, phục vụ nhiều mô hình qua một API duy nhất.

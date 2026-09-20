@@ -23,7 +23,7 @@ updated: '2026-09-09'
 
 ## Điểm chính
 
-- Xu hướng xây dựng không gian làm việc (workspace) hợp nhất để chạy song song nhiều AI Agent (Claude Code, Codex, Cursor, Pi).
+- Xu hướng xây dựng không gian làm việc (workspace) hợp nhất để chạy song song nhiều [[AI Agent]] (Claude Code, Codex, Cursor, Pi).
 - Các nền tảng hỗ trợ chia sẻ bộ nhớ (shared [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]), tích hợp giao thức MCP và quản lý thông tin xác thực an toàn.
 - Khả năng đồng bộ đa thiết bị (máy tính, điện thoại) và chạy trong môi trường sandbox cô lập (Kubernetes, Docker).
 - Sự xuất hiện của các mô hình "Actor" (như Rivet Actors) giúp duy trì trạng thái (stateful) cho các tác vụ AI dài hạn.

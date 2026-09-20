@@ -23,7 +23,7 @@ updated: '2026-08-05'
 
 ## Điểm chính
 
-- [[Radar — Hệ điều hành và Khung quản lý AI Agent|elizaOS]] hoạt động như một hệ điều hành cục bộ cho AI agent, hỗ trợ chạy trực tiếp trên thiết bị (desktop, di động, Android).
+- [[Radar — Hệ điều hành và Khung quản lý AI Agent|elizaOS]] hoạt động như một hệ điều hành cục bộ cho [[AI Agent]], hỗ trợ chạy trực tiếp trên thiết bị (desktop, di động, Android).
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|Plano]] đóng vai trò là [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] server và data [[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &|plane]] cho các ứng dụng agent, xử lý định tuyến LLM, giám sát và thiết lập rào cản bảo vệ (guardrails).
 - [[Radar — Thư viện lập trình và hạ tầng phần mềm mã nguồn mở|Rig]] cung cấp thư viện Rust để xây dựng các ứng dụng LLM mô-đun hóa và có khả năng mở rộng cao.
 - [[Radar — Hệ điều hành và Khung quản lý AI Agent|Paperclip]] và [[Radar — Hệ điều hành và Khung quản lý AI Agent|Sim]] cung cấp không gian làm việc trực quan để quản lý, điều phối và giám sát chi phí của các đội ngũ AI agent.

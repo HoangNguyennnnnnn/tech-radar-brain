@@ -20,7 +20,7 @@ AI đang len lỏi vào từng ngóc ngách chuyên môn sâu của đời sốn
 
 Về tương tác người-máy, **FluidVoice** (16) mang đến giải pháp nhập liệu bằng giọng nói offline siêu nhanh cho macOS nhờ mô hình Parakeet và bộ tăng cường AI cục bộ Fluid Intelligence. **Midscene.js** (17) cách mạng hóa việc tự động hóa UI bằng cách chỉ sử dụng ảnh chụp màn hình (vision-driven) thay vì phụ thuộc vào cấu trúc DOM dễ gãy, hỗ trợ kiểm thử mượt mà trên cả Web, iOS và Android.
 
-Trong mảng giáo dục, **everyone-can-use-english** (Enjoy) (32) tận dụng AI làm giáo viên dạy tiếng Anh thông qua các bài tập luyện giọng và tự rèn luyện, hỗ trợ cả tiện ích trình duyệt và ứng dụng desktop. **DeepTutor** (60) hướng tới mô hình gia sư cá nhân hóa trọn đời, tích hợp sâu với Codex và LightRAG để tối ưu hóa việc học. Cuối cùng, ở lĩnh vực phần cứng, NVIDIA phát hành **GR00T-WholeBodyControl (WBC)** (57), nền tảng thống nhất để phát triển và triển khai các bộ điều khiển toàn thân tiên tiến cho robot humanoid (như Gr00t N1.5/N1.6), hỗ trợ điều khiển từ xa với độ trễ cực thấp.
+Trong mảng giáo dục, **everyone-can-use-english** (Enjoy) (32) tận dụng AI làm giáo viên dạy tiếng Anh thông qua các bài tập luyện giọng và tự rèn luyện, hỗ trợ cả tiện ích trình duyệt và ứng dụng desktop. **DeepTutor** (60) hướng tới mô hình gia sư cá nhân hóa trọn đời, tích hợp sâu với Codex và LightRAG để tối ưu hóa việc học. Cuối cùng, ở lĩnh vực phần cứng, [[NVIDIA]] phát hành **GR00T-WholeBodyControl (WBC)** (57), nền tảng thống nhất để phát triển và triển khai các bộ điều khiển toàn thân tiên tiến cho robot humanoid (như Gr00t N1.5/N1.6), hỗ trợ điều khiển từ xa với độ trễ cực thấp.
 
 ## Nguồn (7)
 - [[2026-08-14_radar_wadituczsc|waditu/czsc]] · [link](https://github.com/waditu/czsc)

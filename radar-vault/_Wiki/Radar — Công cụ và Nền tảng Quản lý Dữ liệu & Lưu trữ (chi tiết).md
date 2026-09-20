@@ -24,7 +24,7 @@ Wealthfolio (4) là một trình theo dõi tài chính cá nhân mã nguồn m�
 
 Immich (15) cung cấp giải pháp quản lý ảnh và video tự lưu trữ, hiệu năng cao, hỗ trợ sao lưu tự động, quản lý album và tìm kiếm nâng cao.
 
-TencentDB-Agent-Memory (41) tập trung vào việc tạo ra "bộ nhớ" cho các nhóm AI Agent, biến cuộc trò chuyện, tài liệu và mã nguồn thành các tài sản có thể tái sử dụng, được quản lý và chia sẻ.
+TencentDB-Agent-Memory (41) tập trung vào việc tạo ra "bộ nhớ" cho các nhóm [[AI Agent]], biến cuộc trò chuyện, tài liệu và mã nguồn thành các tài sản có thể tái sử dụng, được quản lý và chia sẻ.
 
 ## Nguồn (5)
 - [[2026-09-17_radar_opengeosGeoLibre|opengeos/GeoLibre]] · [link](https://github.com/opengeos/GeoLibre)

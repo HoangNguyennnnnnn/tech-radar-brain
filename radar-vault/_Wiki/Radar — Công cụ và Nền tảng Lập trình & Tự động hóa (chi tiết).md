@@ -34,7 +34,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
     *   **Atlas (10)**: Cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình, theo dõi thay đổi và truy vấn chúng.
     *   **OpenCodeReview (40)**: Công cụ đánh giá mã nguồn AI, có khả năng tạo bình luận chi tiết ở cấp độ dòng mã, được phát triển dựa trên kinh nghiệm của Alibaba.
 *   **Bảo mật & Kiểm thử**:
-    *   **PentAGI (48)**: Hệ thống AI Agent tự động cho các tác vụ kiểm thử thâm nhập (penetration testing).
+    *   **[[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]] (48)**: Hệ thống [[AI Agent]] tự động cho các tác vụ kiểm thử thâm nhập (penetration testing).
 *   **Phân tích & Tối ưu hóa AI**:
     *   **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]] (34)**: Đọc nhật ký phiên AI cục bộ và biến chúng thành thông tin chi tiết có thể hành động, giúp phân tích việc sử dụng trợ lý AI.
 *   **Trợ lý AI & Kỹ năng**:

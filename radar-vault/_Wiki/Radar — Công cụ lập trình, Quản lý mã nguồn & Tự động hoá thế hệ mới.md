@@ -24,7 +24,7 @@ updated: '2026-08-30'
 
 ## Điểm chính
 
-- Sự xuất hiện của các công cụ quản lý mã nguồn và tự động hóa được thiết kế riêng cho quy trình làm việc song song của AI Agent.
+- Sự xuất hiện của các công cụ quản lý mã nguồn và tự động hóa được thiết kế riêng cho quy trình làm việc song song của [[AI Agent]].
 - Worktrunk đơn giản hóa việc quản lý Git worktree, giúp chạy 5-10 Agent song song trên các thư mục làm việc riêng biệt mà không bị xung đột code.
 - screenshot-to-code hỗ trợ chuyển đổi hình ảnh/video thiết kế thành mã nguồn (HTML, React, Vue) sử dụng các mô hình tiên tiến như Gemini 3.1 Pro, GPT-5.5, Claude 4.8.
 - Godogen hỗ trợ phát triển game tự động trên các engine Godot, Bevy, Babylon.js thông qua Claude Code và Codex.

@@ -24,7 +24,7 @@ updated: '2026-08-31'
 
 - MoneyPrinterTurbo hỗ trợ tạo video ngắn HD tự động từ từ khóa, tích hợp các mô hình lớn như Kimi K3 để viết kịch bản và chọn cảnh.
 - Screenshot-to-code sử dụng AI (Gemini 3.1 Pro, GPT-5.5, Claude Opus) để chuyển đổi ảnh chụp màn hình hoặc video quay màn hình thành mã nguồn sạch.
-- AI-Trader ra mắt nền tảng giao dịch tự động 100% dành riêng cho các AI agent, hỗ trợ tích hợp nhiều loại agent khác nhau.
+- AI-Trader ra mắt nền tảng giao dịch tự động 100% dành riêng cho các [[AI Agent]], hỗ trợ tích hợp nhiều loại agent khác nhau.
 - WACRM cung cấp giải pháp CRM tự lưu trữ (self-hostable) cho WhatsApp, tích hợp trợ lý trả lời bằng AI và tự động hóa không cần code.
 - Scalable CLI mang đến giao diện dòng lệnh an toàn, hỗ trợ tự động hóa cục bộ và tương thích với AI agent cho Scalable Broker.
 

@@ -28,7 +28,7 @@ updated: '2026-08-30'
 
 - Các giải pháp mạng ngang hàng (P2P), NAT traversal và tối ưu hóa hạ tầng phục vụ việc huấn luyện/suy luận mô hình AI quy mô lớn.
 - Soup giới thiệu kỹ thuật truyền phát lớp (layer streaming), cho phép fine-tune mô hình LLM 8B (như Llama-3.1) trên GPU laptop chỉ có 4GB VRAM.
-- Dynamo (NVIDIA) là khung phục vụ suy luận phân tán quy mô trung tâm dữ liệu, điều phối và tối ưu hóa hiệu năng cho vLLM, SGLang, TensorRT-LLM.
+- Dynamo ([[NVIDIA]]) là khung phục vụ suy luận phân tán quy mô trung tâm dữ liệu, điều phối và tối ưu hóa hiệu năng cho vLLM, SGLang, TensorRT-LLM.
 - Tailcat (từ Tailscale) và iroh cung cấp các giải pháp kết nối ngang hàng trực tiếp sử dụng giao thức WireGuard/QUIC và kỹ thuật hole-punching vượt tường lửa NAT.
 
 ## Chi tiết

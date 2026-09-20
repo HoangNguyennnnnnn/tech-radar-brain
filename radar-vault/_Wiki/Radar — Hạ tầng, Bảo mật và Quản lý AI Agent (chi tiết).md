@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-19
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-19
 ---
 
 # Hạ tầng, Bảo mật và Quản lý AI Agent — Chi tiết
@@ -13,7 +17,7 @@ source_count: 9
 ## Tổng hợp đầy đủ
 
 - **Bảo mật và Môi trường cô lập cho Agent**:
-  - NVIDIA ra mắt **SkillSpector**, một công cụ quét bảo mật dành cho các kỹ năng (skills) của AI Agent (như Claude Code, Codex). Công cụ này phát hiện 71 mẫu lỗ hổng thuộc 17 danh mục (tấn công prompt injection, rò rỉ dữ liệu, rủi ro chuỗi cung ứng). Thống kê cho thấy 26.1% kỹ năng chứa lỗ hổng và 5.2% có ý đồ độc hại.
+  - NVIDIA ra mắt **[[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|SkillSpector]]**, một công cụ quét bảo mật dành cho các kỹ năng (skills) của AI Agent (như Claude Code, Codex). Công cụ này phát hiện 71 mẫu lỗ hổng thuộc 17 danh mục (tấn công prompt injection, rò rỉ dữ liệu, rủi ro chuỗi cung ứng). Thống kê cho thấy 26.1% kỹ năng chứa lỗ hổng và 5.2% có ý đồ độc hại.
   - NVIDIA **OpenShell** cung cấp môi trường thực thi (runtime) an toàn, riêng tư cho các Agent tự trị, sử dụng các chính sách YAML khai báo để ngăn chặn truy cập tệp trái phép và rò rỉ dữ liệu.
   - **[[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|ArcBox]]** là một runtime container và VM mã nguồn mở viết bằng Rust cho macOS, cho phép chạy các AI Agent trên các máy ảo siêu nhỏ (microVMs) dùng riêng kernel, hệ thống tệp và mạng với thời gian khởi động dưới 100ms.
 - **Quản lý và Tối ưu hóa Mô hình**:
@@ -23,10 +27,10 @@ source_count: 9
   - **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|Pi Agent]] Harness** cung cấp bộ công cụ gồm runtime cốt lõi, API LLM hợp nhất đa nhà cung cấp và CLI hỗ trợ viết mã tương tác.
 - **Tự động hóa trình duyệt**:
   - **[[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|BrowserOS]] neo** là trình duyệt phụ chuyên dụng chạy song song bên cạnh Chrome, cho phép người dùng giao việc cho các Agent (Claude Code, Codex, MCP) thực hiện các tác vụ cần đăng nhập như đăng bài mạng xã hội, dọn dẹp hộp thư, cập nhật CRM.
-  - **agent-browser** là một CLI tự động hóa trình duyệt viết bằng Rust dành riêng cho các AI Agent.
+  - **agent-browser** là một CLI tự động hóa trình duyệt viết bằng Rust dành riêng cho các [[AI Agent]].
 ---
-- **Mối đe dọa từ các kỹ năng của Agent**: Do các kỹ năng (skills) của AI agent (dùng cho Claude Code, Codex, Gemini CLI...) thường được thực thi với quyền hạn cao và thiếu sự kiểm duyệt kỹ lưỡng, chúng trở thành mục tiêu dễ bị khai thác. Các rủi ro chính bao gồm tiêm lệnh (prompt injection), đánh cắp thông tin đăng nhập, rò rỉ dữ liệu ra ngoài và rủi ro chuỗi cung ứng.
-- **Giải pháp bảo mật từ NVIDIA**:
+- **Mối đe dọa từ các kỹ năng của Agent**: Do các kỹ năng (skills) của AI agent (dùng cho Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI...) thường được thực thi với quyền hạn cao và thiếu sự kiểm duyệt kỹ lưỡng, chúng trở thành mục tiêu dễ bị khai thác. Các rủi ro chính bao gồm tiêm lệnh (prompt injection), đánh cắp thông tin đăng nhập, rò rỉ dữ liệu ra ngoài và rủi ro chuỗi cung ứng.
+- **Giải pháp bảo mật từ [[NVIDIA]]**:
   - `OpenShell` (9): Là một runtime bảo mật được thiết kế riêng cho AI agent. Công cụ này tạo ra các môi trường thực thi hộp cát (sandbox) được quản lý bởi các chính sách khai báo bằng tệp YAML. Các chính sách này ngăn chặn nghiêm ngặt việc truy cập tệp trái phép, rò rỉ dữ liệu và các hoạt động mạng không được kiểm soát. OpenShell hỗ trợ chạy trên Linux, macOS và Windows (qua WSL 2) sử dụng Docker, Podman hoặc ảo hóa MicroVM.
   - `SkillSpector` (15): Công cụ quét bảo mật tĩnh hỗ trợ nhiều định dạng đầu vào (Git repo, URL, tệp zip, thư mục). SkillSpector có khả năng phát hiện 71 mẫu lỗ hổng bảo mật thuộc 17 danh mục khác nhau. Công cụ này có thể được tích hợp trực tiếp như một công cụ trong phiên làm việc của agent để tự động quét trước khi cài đặt bất kỳ kỹ năng mới nào.
 - **Mối đe dọa từ các kỹ năng của Agent**: Do các kỹ năng (skills) của AI agent (dùng cho Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI...) thường được thực thi với quyền hạn cao và thiếu sự kiểm duyệt kỹ lưỡng, chúng trở thành mục tiêu dễ bị khai thác. Các rủi ro chính bao gồm tiêm lệnh (prompt injection), đánh cắp thông tin đăng nhập, rò rỉ dữ liệu ra ngoài và rủi ro chuỗi cung ứng.

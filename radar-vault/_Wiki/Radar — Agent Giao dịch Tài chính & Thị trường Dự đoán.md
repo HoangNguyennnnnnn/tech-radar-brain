@@ -22,7 +22,7 @@ updated: '2026-09-13'
 
 ## Điểm chính
 
-- Sự trỗi dậy của các AI Agent tự chủ vận hành 24/7 trên các thị trường tài chính truyền thống, crypto và thị trường dự đoán (prediction markets).
+- Sự trỗi dậy của các [[AI Agent]] tự chủ vận hành 24/7 trên các thị trường tài chính truyền thống, crypto và thị trường dự đoán (prediction markets).
 - `CloddsBot` tích hợp Claude hỗ trợ giao dịch trên hơn 1000 thị trường bao gồm Polymarket, Kalshi, Binance, Hyperliquid và các sàn DEX.
 - Khung giao dịch đa agent `TradingAgents` cập nhật phiên bản v0.4.0, sửa lỗi dữ liệu vĩ mô FRED và tích hợp các mô hình thế hệ mới.
 - Khả năng phân tích tâm lý xã hội (social sentiment) và theo dõi ví cá mập (whale tracking) được tự động hóa hoàn toàn qua ngôn ngữ tự nhiên.

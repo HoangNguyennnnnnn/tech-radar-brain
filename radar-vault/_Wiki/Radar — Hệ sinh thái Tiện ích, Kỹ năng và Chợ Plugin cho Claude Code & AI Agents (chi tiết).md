@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-25
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-25
 ---
 
 # Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents — Chi tiết
@@ -12,7 +16,7 @@ source_count: 7
 
 ## Tổng hợp đầy đủ
 
-- **Composio**: Cung cấp SDK (hỗ trợ cả TypeScript và Python) và CLI giúp trang bị cho AI Agent hơn 1000 bộ công cụ được xác thực trước, quản lý phiên làm việc theo từng người dùng, cơ chế kích hoạt (triggers) và môi trường sandbox để chuyển đổi ý định của người dùng thành hành động thực tế trên các ứng dụng.
+- **Composio**: Cung cấp SDK (hỗ trợ cả TypeScript và Python) và CLI giúp trang bị cho [[AI Agent]] hơn 1000 bộ công cụ được xác thực trước, quản lý phiên làm việc theo từng người dùng, cơ chế kích hoạt (triggers) và môi trường sandbox để chuyển đổi ý định của người dùng thành hành động thực tế trên các ứng dụng.
 - **Chợ ứng dụng và Kỹ năng**: 
   - `buildwithclaude` là một trung tâm khám phá tích hợp hơn 20.000 plugin cộng đồng, 4.500 máy chủ MCP và 1.100 chợ plugin khác nhau, phân loại rõ ràng thành Agents, Commands, Hooks và Skills.
   - `awesome-agent-skills` tập hợp hơn 1000 kỹ năng thực tế được chọn lọc từ các đội ngũ kỹ thuật hàng đầu (Anthropic, Google Labs, Vercel, Stripe, Cloudflare...) tương thích với nhiều dòng CLI agent.

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Documenso
 - LocalSend
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-07'
+updated: '2026-09-20'
 ---
 
 # Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống
@@ -49,6 +49,7 @@ updated: '2026-09-07'
 - [[2026-08-11_radar_alacrittyalacritty|alacritty/alacritty]] · [link](https://github.com/alacritty/alacritty)
 
 ## Liên quan
+- [[Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở]]
 - [[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source]]
 - [[Radar — Thư viện lập trình và hạ tầng phần mềm mã nguồn mở]]
 - [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở]]

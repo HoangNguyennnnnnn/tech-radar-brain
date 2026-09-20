@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Claude Code", "Context Mode", "RTK", "Open Code Review", "ECC", "Superpowers", "T3 Code", "Cursor", "Memanto"]
-updated: 2026-09-19
-status: draft
+aliases:
+- Claude Code
+- Context Mode
+- RTK
+- Open Code Review
+- ECC
+- Superpowers
+- T3 Code
+- Cursor
+- AI Agent
+- Memanto
 source_count: 25
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-09-19
 ---
 
 # Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent
@@ -20,7 +34,7 @@ source_count: 25
 - Các giao diện như **T3 Code** và công cụ quản lý nhánh như **[[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|Worktrunk]]** hỗ trợ chạy song song nhiều agent hiệu quả.
 - Xuất hiện hàng loạt framework và giao diện quản lý dành riêng cho các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent như Claude Code, [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|Cursor]], [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]].
 - AI-Driven Dev Framework (bài 1) tự động hóa toàn bộ chu trình phát triển phần mềm (SDLC) từ ý tưởng đến Pull Request.
-- Memanto (bài 32) cung cấp bộ nhớ dài hạn, cục bộ và miễn phí 100% giúp các AI Agent không bị mất ngữ cảnh giữa các phiên làm việc.
+- Memanto (bài 32) cung cấp bộ nhớ dài hạn, cục bộ và miễn phí 100% giúp các [[AI Agent]] không bị mất ngữ cảnh giữa các phiên làm việc.
 - Orca (bài 58) cho phép chạy song song nhiều AI Agent trên các nhánh Git (worktree) khác nhau để so sánh kết quả.
 - Các bộ kỹ năng (skills) như của Matt Pocock (bài 45) và danh sách hơn 1000 kỹ năng từ [[Radar — Giao thức & Hạ tầng cho AI Agent|Composio]] (bài 55) giúp mở rộng khả năng hành động thực tế của Agent.
 - **[[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code|LeanCTX]]** giúp giảm 60–90% lượng token tiêu thụ cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent bằng cách tối ưu hóa và nén ngữ cảnh cục bộ.

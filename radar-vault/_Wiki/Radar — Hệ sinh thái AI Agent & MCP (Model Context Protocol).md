@@ -1,15 +1,5 @@
 ---
-aliases:
-- MCP
-- Claude Code
-- AI Agent
-- PostHog
-- HexStrike
-- Konnect
-- Agentgateway
-- OpenWorker
-- Deep Agents
-- LiveKit
+aliases: ["MCP", "Claude Code", "PostHog", "HexStrike", "Konnect", "Agentgateway", "OpenWorker", "Deep Agents", "LiveKit"]
 source_count: 58
 status: draft
 tags:

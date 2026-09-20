@@ -1,14 +1,6 @@
 ---
 type: note
-aliases:
-- Agent Skills
-- Claude Code
-- Codex
-- OpenCode
-- Google Cloud
-- AI Agent
-- GitHub Copilot
-- Agent Browser
+aliases: ["Agent Skills", "Claude Code", "Codex", "OpenCode", "Google Cloud", "GitHub Copilot", "Agent Browser"]
 source_count: 13
 status: draft
 tags:

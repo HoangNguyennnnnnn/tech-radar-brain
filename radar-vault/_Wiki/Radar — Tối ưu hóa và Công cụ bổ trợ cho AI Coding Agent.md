@@ -1,15 +1,5 @@
 ---
-aliases:
-- Claude Code
-- Context Mode
-- RTK
-- Open Code Review
-- ECC
-- Superpowers
-- T3 Code
-- Cursor
-- AI Agent
-- Memanto
+aliases: ["Claude Code", "Context Mode", "RTK", "Open Code Review", "ECC", "Superpowers", "T3 Code", "Cursor", "Memanto"]
 source_count: 25
 status: draft
 tags:

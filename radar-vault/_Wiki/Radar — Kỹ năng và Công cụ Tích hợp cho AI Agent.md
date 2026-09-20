@@ -24,7 +24,7 @@ updated: '2026-09-04'
 ## Điểm chính
 
 - Xuất hiện các bộ kỹ năng chuyên dụng cho Claude Code như "academic-research-skills" (hỗ trợ nghiên cứu học thuật) và "geo-seo-claude" (tối ưu hóa công cụ tìm kiếm bằng AI - GEO).
-- Dự án "Awesome DESIGN.md" chuẩn hóa tài liệu thiết kế dạng plain-text giúp AI Agent đọc hiểu và tự động dựng giao diện (UI) đồng nhất.
+- Dự án "Awesome DESIGN.md" chuẩn hóa tài liệu thiết kế dạng plain-text giúp [[AI Agent]] đọc hiểu và tự động dựng giao diện (UI) đồng nhất.
 - Các công cụ như Claudian và OpenKnowledge tích hợp trực tiếp các Agent (Claude Code, Codex) vào Obsidian và trình soạn thảo Markdown cục bộ.
 - Kỹ năng "video-use" và "claude-watch" cho phép AI Agent tự động biên tập video và phân tích nội dung video thông qua việc trích xuất khung hình thông minh.
 

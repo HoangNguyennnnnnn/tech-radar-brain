@@ -27,7 +27,7 @@ updated: '2026-09-04'
 - PageIndex giới thiệu giải pháp RAG không cần cơ sở dữ liệu vector (vectorless), tập trung vào khả năng suy luận ngữ cảnh trên tài liệu dài.
 - WebLLM mang lại khả năng suy luận LLM hiệu năng cao trực tiếp trên trình duyệt web nhờ tăng tốc phần cứng WebGPU.
 - Code-Graph-RAG kết hợp Tree-sitter và Memgraph để xây dựng đồ thị tri thức cho việc truy vấn và chỉnh sửa mã nguồn trong monorepo.
-- A2UI (Agent-to-User Interface) đề xuất chuẩn JSON khai báo giúp AI Agent tự động tạo và hiển thị giao diện người dùng tương tác an toàn.
+- A2UI (Agent-to-User Interface) đề xuất chuẩn JSON khai báo giúp [[AI Agent]] tự động tạo và hiển thị giao diện người dùng tương tác an toàn.
 
 ## Chi tiết
 

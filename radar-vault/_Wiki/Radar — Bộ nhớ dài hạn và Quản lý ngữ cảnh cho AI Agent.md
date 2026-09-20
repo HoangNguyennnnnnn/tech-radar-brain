@@ -22,7 +22,7 @@ updated: '2026-09-11'
 
 ## Điểm chính
 
-- Giải quyết triệt để vấn đề mất ngữ cảnh và phải giải thích lại yêu cầu cho AI agent qua các phiên làm việc khác nhau.
+- Giải quyết triệt để vấn đề mất ngữ cảnh và phải giải thích lại yêu cầu cho [[AI Agent]] qua các phiên làm việc khác nhau.
 - Dự án `agentmemory` xây dựng trên iii engine cung cấp bộ nhớ vĩnh viễn tương thích với Claude Code, Cursor, Gemini CLI và các MCP client.
 - `MemPalace` đạt điểm số ấn tượng 96.6% R@5 trên LongMemEval, lưu trữ hội thoại dạng văn bản gốc và tìm kiếm ngữ nghĩa cục bộ không cần gọi API ngoài.
 - `RuVector` là cơ sở dữ liệu bộ nhớ vector GNN hiệu năng cao viết bằng Rust, hỗ trợ tự học hỏi từ phản hồi thực tế của người dùng.

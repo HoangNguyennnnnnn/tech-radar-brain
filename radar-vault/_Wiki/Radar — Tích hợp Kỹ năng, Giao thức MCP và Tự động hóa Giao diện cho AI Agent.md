@@ -28,7 +28,7 @@ updated: '2026-08-16'
 - `modlens` là plugin thị giác đầu tiên cho DeepSeek Harness, giúp các mô hình thuần văn bản (DeepSeek, GLM) đọc hiểu hình ảnh trực tiếp từ clipboard.
 - `dot-skill` (colleague-skill) cho phép "chưng cất" tính cách, kiến thức của đồng nghiệp, người thân hoặc thần tượng thành một kỹ năng AI hoạt động trên DeepSeek Harness.
 - `OpenBiliClaw` là Agent khám phá nội dung đa nền tảng (Bilibili, YouTube, Reddit...) chạy cục bộ, hỗ trợ tích hợp trực tiếp vào DeepSeek Harness.
-- `apify-mcp-server` kết nối AI Agent với hàng nghìn công cụ cào dữ liệu (scrapers) trên Apify Store, hỗ trợ thanh toán tự động (agentic payments).
+- `apify-mcp-server` kết nối [[AI Agent]] với hàng nghìn công cụ cào dữ liệu (scrapers) trên Apify Store, hỗ trợ thanh toán tự động (agentic payments).
 - `Midscene.js` tự động hóa và kiểm thử giao diện (UI testing) hoàn toàn bằng thị giác máy tính và ngôn ngữ tự nhiên, không phụ thuộc vào cấu trúc DOM.
 
 ## Chi tiết

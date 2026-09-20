@@ -22,7 +22,7 @@ updated: '2026-08-27'
   - **Hermes Agent** (bài 27) của Nous Research nổi bật với khả năng tự cải tiến: tự tạo kỹ năng mới sau các tác vụ phức tạp, tìm kiếm lịch sử hội thoại cũ và hoạt động đa nền tảng (Telegram, Discord, Slack, CLI).
 - **Quản lý dữ liệu và ngữ cảnh**:
   - **CocoIndex** (bài 14) giải quyết bài toán dữ liệu bị lỗi thời bằng cách theo dõi và chỉ xử lý phần thay đổi (delta) từ các nguồn như Slack, PDF, video, mã nguồn để làm mới ngữ cảnh cho agent trong vòng 10 phút.
-  - **TencentDB Agent Memory** (bài 9) đóng vai trò là trung tâm lưu trữ bộ nhớ cấp đội ngũ, phân tách thành Chat [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], Skill, LLM-Wiki và Code-Graph.
+  - **[[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|TencentDB Agent Memory]]** (bài 9) đóng vai trò là trung tâm lưu trữ bộ nhớ cấp đội ngũ, phân tách thành Chat [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], Skill, LLM-Wiki và Code-Graph.
 - **Ứng dụng thực tế và tài liệu**:
   - Nền tảng hỗ trợ khách hàng **[[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa|Chatwoot]]** (bài 33) ra mắt AI Agent "Captain" để tự động trả lời các câu hỏi thường gặp của khách hàng.
   - Cuốn sách *"Understanding AI Agents: Design Principles and Engineering Practices"* của Bojie Li (bài 48) được mở nguồn hoàn toàn (bao gồm PDF, EPUB và 94 bài thực hành bằng nhiều ngôn ngữ, có cả tiếng Việt) giúp người đọc nắm vững công thức: Agent = LLM + Ngữ cảnh + Công cụ.

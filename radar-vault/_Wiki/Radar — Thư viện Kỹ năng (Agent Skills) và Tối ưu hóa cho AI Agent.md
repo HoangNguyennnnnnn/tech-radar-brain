@@ -23,7 +23,7 @@ updated: '2026-09-07'
 
 ## Điểm chính
 
-- Xu hướng đóng gói quy trình làm việc thành "kỹ năng" (skills) cho AI agent giúp chuẩn hóa các bước phát triển phần mềm từ [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] đến triển khai.
+- Xu hướng đóng gói quy trình làm việc thành "kỹ năng" (skills) cho [[AI Agent]] giúp chuẩn hóa các bước phát triển phần mềm từ [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] đến triển khai.
 - [[Radar — AI và Tự động hóa Lập trình|Skills Hub]] và HumanLayer cung cấp giải pháp quản lý, đồng bộ hóa kỹ năng tập trung cho nhiều công cụ [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] khác nhau (Claude Code, Cursor, OpenCode).
 - Các bộ kỹ năng chuyên biệt xuất hiện: Text-to-CAD (thiết kế cơ khí), MathModelAgent (tự động hóa nghiên cứu toán học), và GEO-first SEO (tối ưu hóa tìm kiếm cho AI).
 - Google phát hành bộ kỹ năng chính thức cho các dịch vụ Google Cloud; trong khi NotebookLM-py mở khóa API không chính thức của [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook cho agent.

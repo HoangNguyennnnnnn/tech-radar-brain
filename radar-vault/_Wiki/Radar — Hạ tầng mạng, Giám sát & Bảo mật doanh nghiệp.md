@@ -25,7 +25,7 @@ updated: '2026-09-19'
 ## Điểm chính
 
 - Các giải pháp hạ tầng doanh nghiệp tập trung vào việc giảm chi phí lưu trữ, tăng hiệu năng mạng và tối ưu hóa quy trình phân tích bảo mật.
-- [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư|OpenObserve]] định vị là giải pháp thay thế Datadog/Splunk với chi phí lưu trữ rẻ hơn tới 140 lần nhờ kiến trúc S3-native và định dạng Parquet.
+- [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư|OpenObserve]] định vị là giải pháp thay thế [[Radar — Công cụ giám sát và Quan sát hệ thống (Observability)|Datadog]]/Splunk với chi phí lưu trữ rẻ hơn tới 140 lần nhờ kiến trúc S3-native và định dạng Parquet.
 - Cilium tận dụng công nghệ eBPF trong nhân Linux để cung cấp giải pháp mạng, bảo mật và giám sát hiệu năng cao cho Kubernetes.
 - Pangolin cung cấp nền tảng SASE mã nguồn mở xây dựng trên WireGuard, tích hợp zero-trust VPN và AI gateway an toàn.
 - Droid ASC giới thiệu phương pháp dịch ngược APK Android siêu nhanh bằng cách truy vấn trực tiếp luồng bit Deflate mà không cần giải nén toàn bộ.

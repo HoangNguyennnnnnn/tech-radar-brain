@@ -26,7 +26,7 @@ updated: '2026-09-19'
 
 - Claude Code của Anthropic trở thành tâm điểm với hàng loạt chợ plugin và bộ kỹ năng (skills) được phát triển xung quanh.
 - Anthropic mở kho plugin chính thức (claude-plugins-official) và bộ 11 plugin "Knowledge Work Plugins" cho Claude Cowork.
-- WebCodex và Coder cung cấp môi trường phát triển thực tế (local/cloud) an toàn cho các Cloud AI Agent mà không cần di chuyển mã nguồn.
+- WebCodex và Coder cung cấp môi trường phát triển thực tế (local/cloud) an toàn cho các Cloud [[AI Agent]] mà không cần di chuyển mã nguồn.
 - Atlas đóng vai trò là hệ thống kiểm soát phiên bản (source control) dành riêng cho Agent, giúp theo dõi lịch sử prompt và thay đổi mã nguồn.
 - Các bên thứ ba như Trail of Bits, Jeffallan và wshobson tung ra hàng trăm kỹ năng chuyên sâu về bảo mật, phát triển full-stack và tự động hóa.
 

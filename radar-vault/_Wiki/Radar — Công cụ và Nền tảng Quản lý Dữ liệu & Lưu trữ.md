@@ -28,7 +28,7 @@ updated: '2026-09-17'
 - GeoLibre quản lý dữ liệu địa lý trên nhiều nền tảng.
 - SparkyFitness và Wealthfolio ưu tiên quyền riêng tư và lưu trữ dữ liệu cục bộ.
 - Immich là giải pháp quản lý ảnh/video tự lưu trữ, hiệu năng cao.
-- TencentDB-Agent-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]] tạo ra "bộ nhớ" có thể chia sẻ cho các AI Agent.
+- TencentDB-Agent-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]] tạo ra "bộ nhớ" có thể chia sẻ cho các [[AI Agent]].
 
 ## Chi tiết
 

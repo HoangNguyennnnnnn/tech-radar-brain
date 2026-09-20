@@ -17,7 +17,7 @@ updated: 2026-08-27
 ## Tổng hợp đầy đủ
 
 - **Tài chính và Thanh toán tự động**:
-  - **[[Radar — AI Agent ứng dụng chuyên biệt (Tài chính, Video, Thiết kế, Đời sống)|Stripe Link CLI]]**: Giải pháp bảo mật cho phép AI Agent mua sắm thay thế người dùng. CLI này tạo ra thông tin thanh toán dùng một lần (thẻ ảo PAN hoạt động ở mọi cổng thanh toán tiêu chuẩn, không giới hạn trong hệ thống Stripe) hoặc Shared Payment Token (SPT) cho các giao thức thanh toán máy (Machine Payment Protocols). Hiện tại tính năng này mới chỉ áp dụng cho các tài khoản Link tại Mỹ.
+  - **[[Radar — AI Agent ứng dụng chuyên biệt (Tài chính, Video, Thiết kế, Đời sống)|Stripe Link CLI]]**: Giải pháp bảo mật cho phép [[AI Agent]] mua sắm thay thế người dùng. CLI này tạo ra thông tin thanh toán dùng một lần (thẻ ảo PAN hoạt động ở mọi cổng thanh toán tiêu chuẩn, không giới hạn trong hệ thống Stripe) hoặc Shared Payment Token (SPT) cho các giao thức thanh toán máy (Machine Payment Protocols). Hiện tại tính năng này mới chỉ áp dụng cho các tài khoản Link tại Mỹ.
   - **Vibe-Trading**: Tác nhân giao dịch cá nhân hỗ trợ tích hợp tài khoản thực qua cổng IBKR (Interactive Brokers). Phiên bản mới đã giải quyết được lỗi xác thực OAuth của IBKR gateway, cho phép agent sử dụng các công cụ đọc tóm tắt tài khoản và vị thế thực tế một cách an toàn.
   - **Tick-Stock-Panel (TSP)**: Môi trường làm việc định lượng tự lưu trữ cho thị trường cổ phiếu A-share (Trung Quốc). TSP tích hợp công cụ quét Polars siêu nhanh, 18 chiến lược có sẵn, hệ thống kiểm thử lịch sử (backtest), phân tích 4 chiều bằng LLM và hệ thống cảnh báo thời gian thực qua Feishu.
 - **Sáng tạo nội dung và Thiết kế**:

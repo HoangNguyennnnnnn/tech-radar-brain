@@ -23,7 +23,7 @@ updated: '2026-09-14'
 
 ## Điểm chính
 
-- Sự chuyển dịch từ giao diện dòng lệnh (CLI) sang các môi trường phát triển chuyên dụng (ADE) và ứng dụng desktop cho AI Agent.
+- Sự chuyển dịch từ giao diện dòng lệnh (CLI) sang các môi trường phát triển chuyên dụng (ADE) và ứng dụng desktop cho [[AI Agent]].
 - `stablyai/orca` và `PI-Desktop` cung cấp không gian làm việc desktop độc lập, cho phép chạy song song nhiều agent (Claude Code, Codex, Pi) trên các nhánh Git (worktree) riêng biệt.
 - Framework `agent-native` hỗ trợ xây dựng ứng dụng agentic bằng TypeScript với giao diện người dùng (UI) chuyên biệt, chia sẻ hành động, dữ liệu và trạng thái ứng dụng.
 - Công cụ kiểm soát và giám sát: `git-ai` theo dõi dòng code do AI tạo ra; `herdr-reviewr` hỗ trợ duyệt code trực tiếp từ terminal; `ai-usagebar` giám sát hạn mức/chi phí sử dụng API.

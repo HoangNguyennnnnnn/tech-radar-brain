@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-19
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-19
 ---
 
 # Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI — Chi tiết
@@ -18,7 +22,7 @@ source_count: 9
 - **poolside ra mắt Laguna S 2.1:** Mô hình hỗn hợp chuyên gia (MoE) có tổng dung lượng tham số 118B (kích hoạt 8B tham số mỗi token), hỗ trợ cửa sổ ngữ cảnh lên tới 1M token ở cả chế độ suy nghĩ (thinking) và không suy nghĩ. Mô hình hoàn thành huấn luyện và ra mắt trong chưa đầy 9 tuần, đạt kết quả cạnh tranh với các mô hình lớn hơn nhiều lần trên các benchmark lập trình dài hạn như Terminal-Bench 2.1 và SWE-Bench Multilingual.
 - **Dân chủ hóa AI với mô hình ngôn ngữ nhỏ (SLM):** Nghiên cứu đánh giá 9 mô hình nguồn mở có kích thước từ 135M đến 3B tham số trên benchmark 16 chủ đề cho thấy Qwen Coder 3B dẫn đầu với độ chính xác 75,67%, theo sau là Qwen2.5 1.5B (67,10%). Việc áp dụng quy trình tinh chỉnh hiệu quả tham số (PEFT) sử dụng định dạng lượng tử hóa 4-bit NF4 với các bộ điều hợp DoRA/[[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|LoRA]] trên ngân sách phần cứng một GPU [[NVIDIA]] L4 giúp cải thiện đáng kể hiệu năng của các mô hình nhỏ (Qwen Coder 3B tăng thêm 26,85 điểm), mở ra cơ hội triển khai AI cục bộ cho các tổ chức có tài nguyên hạn chế.
 ---
-- **Sự trỗi dậy của [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Kimi K3]]**: Moonshot AI công bố [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI|Kimi K3]], dù vẫn đi sau Claude Fable 5 và [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|GPT-5.6 Sol]] nhưng đã vượt qua nhiều mô hình thử nghiệm khác, đạt hiệu suất cấp biên giới (frontier-level). Đánh giá độc lập từ Arena.ai và Vals AI xác nhận năng lực cạnh tranh của Kimi. Sự kiện này trùng với bài phát biểu của Chủ tịch [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Tập Cận Bình]] tại Hội nghị AI Thế giới ở Thượng Hải, làm dấy lên lo ngại về vị thế công nghệ của Mỹ.
+- **Sự trỗi dậy của [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Kimi K3]]**: [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Moonshot AI]] công bố [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI|Kimi K3]], dù vẫn đi sau Claude Fable 5 và [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|GPT-5.6 Sol]] nhưng đã vượt qua nhiều mô hình thử nghiệm khác, đạt hiệu suất cấp biên giới (frontier-level). Đánh giá độc lập từ Arena.ai và Vals AI xác nhận năng lực cạnh tranh của Kimi. Sự kiện này trùng với bài phát biểu của Chủ tịch [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Tập Cận Bình]] tại Hội nghị AI Thế giới ở Thượng Hải, làm dấy lên lo ngại về vị thế công nghệ của Mỹ.
 - **Phản ứng của thị trường và chính trị**: Phố Wall phản ứng tiêu cực khi chỉ số Nasdaq giảm khoảng 1% vào thứ Sáu do nhà đầu tư bán tháo cổ phiếu chip (như [[NVIDIA]]). Cựu Giám đốc AI của chính quyền Trump, [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|David Sacks]], chỉ trích Mỹ đang tự trói chân mình bằng các tranh cãi chính trị trong khi Trung Quốc tiến nhanh. Bối cảnh này diễn ra sau cuộc chiến thuế quan của Trump và các lo ngại an ninh quốc gia liên quan đến Anthropic.
 - **Đột phá toán học của GPT-5.6**: GPT-5.6 Sol đã sử dụng một prompt để thu hẹp khoảng cách 30 năm trong lĩnh vực tối ưu hóa lồi, dựa trên công bố chứng minh CDC của OpenAI.
 - **Claude Fable 5 đối đầu GPT-5.6 Sol**: Trong thử nghiệm với bài toán tối ưu hóa NP-hard (bài toán thiết kế mạng cáp sợi quang KIRO từ năm 2018), Claude Fable 5 tỏ ra cực kỳ xuất sắc, tạo ra giải pháp tốt nhất và có tính nhất quán cao. Chế độ `/goal` của các mô hình này không phải là chiếc đũa thần "try harder" mà thay đổi vòng lặp kiểm soát và đường dẫn tìm kiếm, đôi khi mang lại kết quả tốt hơn nhưng đôi khi lại khiến ý tưởng tồi tệ có thêm thời gian phát triển.

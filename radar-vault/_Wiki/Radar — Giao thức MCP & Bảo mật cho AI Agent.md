@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["OpenShell", "Corsair", "wigolo", "Crawl4AI", "Model Context Protocol", "HexStrike AI", "CVE MCP Server", "FreeCAD MCP", "Pascal Editor", "METATRON"]
-updated: 2026-09-19
-status: draft
+aliases:
+- OpenShell
+- Corsair
+- wigolo
+- Crawl4AI
+- Model Context Protocol
+- HexStrike AI
+- CVE MCP Server
+- FreeCAD MCP
+- Pascal Editor
+- METATRON
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-09-19
 ---
 
 # Giao thức MCP & Bảo mật cho AI Agent
@@ -17,7 +31,7 @@ source_count: 13
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|OpenShell]] ([[NVIDIA]]) cung cấp môi trường thực thi [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|sandbox]] an toàn cho [[AI Agent]] tự trị bằng chính sách YAML.
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|Corsair]] đóng vai trò là lớp tích hợp hợp nhất, kiểm soát quyền truy cập và yêu cầu phê duyệt từ người dùng trước khi Agent thực hiện hành động nhạy cảm.
 - Các công cụ như DBX (quản lý [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp|database]]) và [[Radar — Khai thác dữ liệu Web, Tìm kiếm & RAG thế hệ mới|wigolo]] (tìm kiếm/cào web cục bộ) tích hợp sẵn [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]] để Agent dễ dàng truy vấn dữ liệu trực tiếp.
-- Giao thức MCP (Model Context Protocol) ngày càng phổ biến, cho phép AI Agent tương tác trực tiếp với các phần mềm chuyên dụng.
+- Giao thức MCP (Model Context Protocol) ngày càng phổ biến, cho phép [[AI Agent]] tương tác trực tiếp với các phần mềm chuyên dụng.
 - [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|FreeCAD MCP]] cho phép [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|Claude Desktop]] điều khiển trực tiếp phần mềm thiết kế CAD 3D FreeCAD để vẽ các chi tiết kỹ thuật từ bản vẽ 2D hoặc mô tả.
 - HexStrike AI và CVE MCP Server tích hợp hàng trăm công cụ bảo mật (NVD, Shodan, VirusTotal) giúp AI Agent tự động hóa việc kiểm thử xâm nhập và phân tích lỗ hổng bảo mật.
 - METATRON là trợ lý kiểm thử xâm nhập chạy hoàn toàn cục bộ trên Linux (Parrot OS) kết hợp mô hình AI metatron-qwen qua Ollama.

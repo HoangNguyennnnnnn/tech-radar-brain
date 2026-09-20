@@ -24,7 +24,7 @@ updated: '2026-09-12'
 ## Điểm chính
 
 - Voicebox là studio âm thanh AI chạy cục bộ (local-first), hỗ trợ nhân bản giọng nói (cloning) từ vài giây âm thanh mẫu và hỗ trợ 23 ngôn ngữ.
-- NVIDIA giới thiệu PersonaPlex, mô hình hội thoại song công (full-duplex) thời gian thực cho phép kiểm soát giọng nói và vai diễn qua prompt.
+- [[NVIDIA]] giới thiệu PersonaPlex, mô hình hội thoại song công (full-duplex) thời gian thực cho phép kiểm soát giọng nói và vai diễn qua prompt.
 - Open-Sora phát hành phiên bản 2.0 (mô hình 11B) đạt hiệu năng ngang ngửa với HunyuanVideo và Step-Video nhưng chi phí huấn luyện cực thấp (chỉ khoảng $200K).
 - Whisper của OpenAI tiếp tục là mô hình nhận dạng giọng nói đa nhiệm mã nguồn mở phổ biến cho các tác vụ dịch thuật và nhận diện ngôn ngữ.
 

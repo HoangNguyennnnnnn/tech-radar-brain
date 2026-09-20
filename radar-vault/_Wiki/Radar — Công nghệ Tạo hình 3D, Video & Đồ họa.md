@@ -24,7 +24,7 @@ updated: '2026-07-31'
 ## Điểm chính
 
 - Microsoft giới thiệu TRELLIS.2, mô hình tạo hình 3D lớn (4 tỷ tham số) từ hình ảnh với độ phân giải cao và vật liệu PBR đầy đủ.
-- Flint là ngôn ngữ trực quan hóa trung gian giúp AI Agent dễ dàng tạo ra các biểu đồ đẹp mắt và chuẩn xác từ các đặc tả đơn giản.
+- Flint là ngôn ngữ trực quan hóa trung gian giúp [[AI Agent]] dễ dàng tạo ra các biểu đồ đẹp mắt và chuẩn xác từ các đặc tả đơn giản.
 - Pascal Editor là trình chỉnh sửa tòa nhà 3D được xây dựng bằng React Three Fiber và WebGPU, tổ chức dưới dạng monorepo Turborepo.
 - GeoLibre là nền tảng GIS mã nguồn mở, gọn nhẹ và cloud-native để trực quan hóa và phân tích dữ liệu địa không gian trên nhiều nền tảng.
 - Modly là ứng dụng desktop mã nguồn mở giúp chuyển đổi hình ảnh thành lưới 3D (image-to-3D) chạy hoàn toàn cục bộ trên GPU của người dùng.

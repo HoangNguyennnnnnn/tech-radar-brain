@@ -24,7 +24,7 @@ updated: '2026-09-14'
 ## Điểm chính
 
 - Các tài liệu học tập, kho lưu trữ kiến thức hệ thống và cơ hội thực tập công nghệ được chia sẻ công khai.
-- Sách "深入理解 AI Agent：设计原理与工程实践" (Hiểu sâu về AI Agent) của tác giả Li Bojie ra mắt phiên bản 2.0, mở nguồn toàn bộ nội dung, hình vẽ và 109 bài thực hành bằng 15 ngôn ngữ (có tiếng Việt).
+- Sách "深入理解 [[AI Agent]]：设计原理与工程实践" (Hiểu sâu về AI Agent) của tác giả Li Bojie ra mắt phiên bản 2.0, mở nguồn toàn bộ nội dung, hình vẽ và 109 bài thực hành bằng 15 ngôn ngữ (có tiếng Việt).
 - Kho lưu trữ `system_prompts_leaks` tổng hợp các chỉ dẫn hệ thống (system prompts) bị rò rỉ của các mô hình hàng đầu như Claude Fable 5.1, GPT-6-Astra, Gemini 3.8, Grok 4.6.
 - Pitt CSC và Simplify duy trì danh sách hơn 1600 vị trí thực tập công nghệ mùa hè năm 2027 (Summer 2027 Internships) thuộc các mảng SWE, AI/ML, Quant, PM và Phần cứng.
 - Tài liệu ôn tập thiết kế hệ thống dựa trên cuốn sách nổi tiếng "System Design Interview" của Alex Xu được tổng hợp chi tiết.

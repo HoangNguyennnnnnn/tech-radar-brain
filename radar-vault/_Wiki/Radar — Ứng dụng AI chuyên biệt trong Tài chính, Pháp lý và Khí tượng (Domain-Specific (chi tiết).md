@@ -24,7 +24,7 @@ updated: '2026-08-13'
     *   Dự án cũng lưu trữ mã nguồn của các mô hình thế hệ trước như GraphCast và GenCast.
 
 *   **Lĩnh vực Luật pháp:**
-    *   Harvey AI đã mở nguồn dự án **[[Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific|Harvey LAB]] (Legal Agent [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]])**. Đây là bộ công cụ [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ|đánh giá tiêu chuẩn]] giúp đo lường chính xác khả năng hỗ trợ công việc pháp lý của các AI Agent, bao gồm hai phần:
+    *   Harvey AI đã mở nguồn dự án **[[Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific|Harvey LAB]] (Legal Agent [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]])**. Đây là bộ công cụ [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ|đánh giá tiêu chuẩn]] giúp đo lường chính xác khả năng hỗ trợ công việc pháp lý của các [[AI Agent]], bao gồm hai phần:
         *   *Tập dữ liệu:* Chứa các chỉ dẫn tác vụ, tài liệu pháp lý thực tế (như thẩm định phòng dữ liệu M&A, xử lý hồ sơ mua bán sáp nhập) và các tiêu chí chấm điểm tự động bằng LLM (rubric).
         *   *Khung thực thi (execution framework):* Dùng để chạy và đánh giá các agent pháp lý.
 

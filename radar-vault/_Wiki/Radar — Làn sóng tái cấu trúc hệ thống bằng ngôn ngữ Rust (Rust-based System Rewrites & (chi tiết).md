@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-19
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-19
 ---
 
 # Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites & — Chi tiết
@@ -51,7 +55,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 - **OpenCADStudio (OCS)**: Hỗ trợ các định dạng DWG/DXF (R13 đến R2018), xuất STL/STEP, và các lệnh vẽ 2D/3D nâng cao với khả năng tăng tốc phần cứng bằng GPU.
 - **RustPython**: Trình thông dịch tương thích với CPython >= 3.14.0, yêu cầu phiên bản Rust ổn định gần đây để biên dịch cục bộ hoặc chạy bản demo trực tuyến.
 - **Blitz**: Dự án của DioxusLabs nhằm loại bỏ sự cồng kềnh của các trình duyệt truyền thống khi chỉ cần kết xuất HTML/CSS. Blitz hỗ trợ bố cục hiện đại (flexbox, grid) và tích hợp trực tiếp với WGPU.
-- **GR00T-WholeBodyControl (WBC)**: Nền tảng của NVIDIA dùng để phát triển và triển khai các bộ điều khiển toàn thân cho robot nhân hình (humanoid), hỗ trợ các mô hình GR00T N1.5, N1.6 và dòng [[Radar — Điều khiển Robot và Mô phỏng chuyển động|GEAR-SONIC]].
+- **GR00T-WholeBodyControl (WBC)**: Nền tảng của [[NVIDIA]] dùng để phát triển và triển khai các bộ điều khiển toàn thân cho robot nhân hình (humanoid), hỗ trợ các mô hình GR00T N1.5, N1.6 và dòng [[Radar — Điều khiển Robot và Mô phỏng chuyển động|GEAR-SONIC]].
 ---
 
 ## Nguồn (11)

@@ -23,7 +23,7 @@ updated: '2026-08-17'
 
 ## Điểm chính
 
-- Xu hướng phát triển mạnh mẽ của các AI Agent chạy cục bộ (local-first) và tích hợp sâu vào terminal hoặc hệ thống.
+- Xu hướng phát triển mạnh mẽ của các [[AI Agent]] chạy cục bộ (local-first) và tích hợp sâu vào terminal hoặc hệ thống.
 - DeepSeek Harness (DSH) trở thành nền tảng phổ biến với nhiều plugin hỗ trợ như ModLens (thêm thị giác) và OpenBiliClaw (khám phá nội dung).
 - Các công cụ quản lý mã nguồn và bộ nhớ dùng chung (như [[Radar — Hệ điều hành và Khung điều phối AI Agent|Atlas]], holaOS) giúp nhiều AI Agent hoạt động song song mà không mất ngữ cảnh.
 - Xuất hiện các giải pháp đóng gói toàn bộ kho mã nguồn (Repomix) và trích xuất dữ liệu lịch sử chat ([[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|ai-data-extraction]]) để huấn luyện AI.

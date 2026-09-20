@@ -26,7 +26,7 @@ updated: '2026-08-07'
 - ComfyUI tiếp tục khẳng định vị thế là công cụ GUI và backend dạng nút (node-based) mạnh mẽ nhất cho các mô hình khuếch tán (diffusion models).
 - NVIDIA NeMo Speech cập nhật các mô hình giọng nói thế hệ mới, bao gồm MagpieTTS hỗ trợ đa ngôn ngữ (có tiếng Việt) và Nemotron-3.5-ASR-Streaming.
 - SuperSplat cung cấp trình chỉnh sửa và tối ưu hóa dữ liệu 3D Gaussian Splatting miễn phí chạy trực tiếp trên trình duyệt.
-- Supervision (Roboflow) cung cấp bộ công cụ tái sử dụng cho các tác vụ thị giác máy tính như phân loại, phát hiện vật thể và phân vùng.
+- Supervision (Roboflow) cung cấp bộ công cụ tái sử dụng cho các tác vụ [[Thị giác Máy tính]] như phân loại, phát hiện vật thể và phân vùng.
 - Video-use cho phép biên tập video tự động (cắt khoảng lặng, chỉnh màu, chèn phụ đề) thông qua việc trò chuyện với Claude Code.
 - Antra là ứng dụng desktop giúp tải và tự động gắn thẻ (tagging) thư viện nhạc cục bộ chất lượng cao từ các liên kết dịch vụ phát trực tuyến.
 

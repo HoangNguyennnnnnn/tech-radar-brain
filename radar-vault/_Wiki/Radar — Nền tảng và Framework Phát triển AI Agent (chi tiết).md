@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-19
-status: draft
 source_count: 18
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-09-19
 ---
 
 # Nền tảng và Framework Phát triển AI Agent — Chi tiết
@@ -16,7 +20,7 @@ source_count: 18
     - **Agent Substrate**: Dự án (không thuộc diện hỗ trợ chính thức của Google) giúp chạy các agent quy mô lớn bằng cách ánh xạ tập hợp lớn các "actors" (agent) lên tập hợp nhỏ các "workers" sẵn sàng hoạt động, tận dụng thời gian rảnh của agent để tối ưu hóa tài nguyên phần cứng. Hỗ trợ microVMs và gVisor trên nền Kubernetes.
     - **Nasiko**: Control plane cho các agent giao tiếp qua giao thức A2A (Agent-to-Agent). Nó xử lý TLS, xác thực, định tuyến thông minh và giám sát lưu lượng mà không cần gateway hay sidecar.
 - **Framework điều phối và phát triển**:
-    - **Microsoft Agent Framework (MAF)**: Framework đa ngôn ngữ (.NET và Python) hỗ trợ các mô hình đồ thị như tuần tự, đồng thời, bàn giao tác vụ (handoff) và cộng tác nhóm, hướng tới môi trường production bền vững.
+    - **[[Radar — Nền tảng và Framework Phát triển AI Agent|Microsoft Agent Framework]] (MAF)**: Framework đa ngôn ngữ (.NET và Python) hỗ trợ các mô hình đồ thị như tuần tự, đồng thời, bàn giao tác vụ (handoff) và cộng tác nhóm, hướng tới môi trường production bền vững.
     - **n8n**: Nền tảng tự động hóa quy trình tích hợp AI nguyên bản, hỗ trợ hơn 1500 tích hợp và 9000 mẫu quy trình, cho phép kết hợp giao diện trực quan với code tùy chỉnh (JS/Python).
     - **Pipecat**: Framework Python mã nguồn mở chuyên cho voice agent và ứng dụng đa phương thức (multimodal) thời gian thực, hỗ trợ truyền phát âm thanh/video và điều phối đa agent.
     - **Ruflo & ECC**: Các bộ khung (harness) tối ưu hóa hiệu suất cho Claude Code và Codex, hỗ trợ tự tổ chức swarm (bầy đàn), bộ nhớ tự học và bảo mật doanh nghiệp.
@@ -27,7 +31,7 @@ source_count: 18
 - **[[Radar — Nền tảng và Framework Phát triển AI Agent|Microsoft Agent Framework]] (MAF)**: Là khung phát triển mã nguồn mở hỗ trợ cả .NET và Python, giúp các nhóm phát triển đưa agent từ giai đoạn thử nghiệm (prototype) lên vận hành thực tế (production). MAF hỗ trợ các mô hình điều phối dạng đồ thị (graph-based) như tuần tự, đồng thời, bàn giao nhiệm vụ (handoff) và cộng tác nhóm, tích hợp sâu với Azure OpenAI, Microsoft Foundry và GitHub Copilot SDK.
 - **Agent Substrate**: Một dự án không chính thức từ Google, thiết kế để quản lý vòng đời của các sandbox chứa agent (hỗ trợ microVMs và gVisor). Hệ thống này cho phép tạm dừng/khôi phục agent trong chưa đầy một giây, giúp tối ưu hóa hạ tầng bằng cách dồn nhiều agent chạy trên cùng một tài nguyên phần cứng (multiplexing).
 - **Letta Code**: Hướng tới việc tạo ra các agent "giống con người" hơn là công cụ đơn thuần. Các agent này có bộ nhớ dài hạn, danh tính riêng, tự cải tiến thông qua việc viết lại bộ nhớ, kỹ năng và prompt của chính mình. Người dùng có thể tương tác qua CLI, ứng dụng desktop, web hoặc các nền tảng nhắn tin như Telegram, Slack, Discord.
-- **[[Radar — Nền tảng và Framework Phát triển AI Agent|Maka]] & [[Radar — Nền tảng và Framework Phát triển AI Agent|Magnitude]]**: [[Radar — Nền tảng và Framework Phát triển AI Agent|Maka]] (đang trong giai đoạn ấp ủ của Apache) là không gian làm việc AI Agent ưu tiên chạy cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]), ghi lại mọi hoạt động dưới dạng nhật ký bất biến (append-only log). [[Radar — Nền tảng và Framework Phát triển AI Agent|Magnitude]] là agent mã nguồn mở chạy offline hoàn toàn, tự động phân tích cấu hình phần cứng để đề xuất mô hình cục bộ tối ưu nhất mà không cần cài đặt Ollama hay máy chủ suy luận phức tạp.
+- **[[Radar — Nền tảng và Framework Phát triển AI Agent|Maka]] & [[Radar — Nền tảng và Framework Phát triển AI Agent|Magnitude]]**: [[Radar — Nền tảng và Framework Phát triển AI Agent|Maka]] (đang trong giai đoạn ấp ủ của Apache) là không gian làm việc [[AI Agent]] ưu tiên chạy cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]), ghi lại mọi hoạt động dưới dạng nhật ký bất biến (append-only log). [[Radar — Nền tảng và Framework Phát triển AI Agent|Magnitude]] là agent mã nguồn mở chạy offline hoàn toàn, tự động phân tích cấu hình phần cứng để đề xuất mô hình cục bộ tối ưu nhất mà không cần cài đặt Ollama hay máy chủ suy luận phức tạp.
 - **Superpowers**: Cung cấp một phương pháp luận phát triển phần mềm cho coding agent, bắt đầu từ việc làm rõ yêu cầu (spec), [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] thực thi chi tiết theo chuẩn TDD (Test-Driven Development) và vận hành thông qua các sub-agent.
 
 ## Nguồn (18)

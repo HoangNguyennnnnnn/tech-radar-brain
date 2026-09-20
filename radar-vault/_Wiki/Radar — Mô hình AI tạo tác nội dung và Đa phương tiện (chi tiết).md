@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-09-18'
+updated: '2026-09-20'
 ---
 
 # Mô hình AI tạo tác nội dung và Đa phương tiện — Chi tiết
@@ -32,6 +32,7 @@ updated: '2026-09-18'
 - [[2026-08-09_radar_yikartAiToEarn|yikart/AiToEarn]] · [link](https://github.com/yikart/AiToEarn)
 
 ## Liên quan
+- [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện]]
 - [[Radar — Mô hình AI tạo sinh Video và Âm thanh]]
 - [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống]]
 - [[Radar — Công nghệ AI đa phương tiện- Thị giác máy tính và Xử lý âm thanh]]

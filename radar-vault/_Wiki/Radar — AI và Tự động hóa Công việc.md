@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["MathModelAgent", "Hands-On AI Engineering", "Cap", "Hello-Agents", "XianyuAutoAgent"]
-updated: 2026-09-19
-status: draft
+aliases:
+- MathModelAgent
+- Hands-On AI Engineering
+- Cap
+- Hello-Agents
+- XianyuAutoAgent
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-09-19
 ---
 
 # AI và Tự động hóa Công việc
@@ -18,7 +27,7 @@ source_count: 5
 - **Hands-On AI Engineering (16)**: Bộ sưu tập các dự án AI thực tế, bao gồm AI agents, RAG, OCR.
 - **Cap (35)**: Giải pháp thay thế Loom mã nguồn mở, cho phép quay màn hình, chỉnh sửa và chia sẻ.
 - **Hello-Agents (46)**: Hướng dẫn xây dựng [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] từ đầu.
-- **XianyuAutoAgent (59)**: Robot dịch vụ khách hàng AI cho nền tảng Xianyu.
+- **[[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá|XianyuAutoAgent]] (59)**: Robot dịch vụ khách hàng AI cho nền tảng Xianyu.
 - Các dự án sử dụng AI để tự động hóa các tác vụ chuyên biệt trong môi trường văn phòng hoặc dịch vụ.
 
 ## Chi tiết

@@ -16,7 +16,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-19'
+updated: '2026-09-20'
 ---
 
 # Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust
@@ -27,9 +27,9 @@ updated: '2026-09-19'
 
 - Làn sóng viết lại các công cụ hệ thống và hạ tầng bằng Rust tiếp tục bùng nổ nhờ lợi thế về tốc độ và an toàn bộ nhớ.
 - [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust|dbt v2.0]] được viết lại hoàn toàn bằng Rust, mang lại tốc độ biên dịch và phân tích vượt trội cùng định dạng artifact Parquet mới.
-- Dora-rs 1.0 ra mắt framework 100% Rust cho robot và AI, đạt tốc độ nhanh hơn 10-17 lần so với ROS2 Python nhờ tận dụng Zenoh SHM.
+- [[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust|Dora-rs]] 1.0 ra mắt framework 100% Rust cho robot và AI, đạt tốc độ nhanh hơn 10-17 lần so với ROS2 Python nhờ tận dụng Zenoh SHM.
 - Rspack (trình đóng gói web tương thích webpack) và uutils/coreutils (thay thế GNU coreutils) tiếp tục hoàn thiện hệ sinh thái Rust.
-- Các công cụ dòng lệnh kinh điển như ripgrep (rg), fd, và trình quản lý SSH OmnySSH khẳng định vị thế nhờ hiệu năng vượt trội.
+- Các công cụ dòng lệnh kinh điển như ripgrep (rg), fd, và trình quản lý SSH [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust|OmnySSH]] khẳng định vị thế nhờ hiệu năng vượt trội.
 
 ## Chi tiết
 
@@ -48,6 +48,7 @@ updated: '2026-09-19'
 - [[2026-09-18_radar_dora-rsdora|dora-rs/dora]] · [link](https://github.com/dora-rs/dora)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based)]]
 - [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust (chi tiết)]]
 - [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust]]

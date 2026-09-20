@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rust
 - Tauri
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-19'
+updated: '2026-09-20'
 ---
 
 # Công cụ phát triển & Tiện ích hệ thống (Rust-based)
@@ -48,6 +48,7 @@ updated: '2026-09-19'
 - [[2026-09-04_radar_fujiapple852trippy|fujiapple852/trippy]] · [link](https://github.com/fujiapple852/trippy)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust]]
 - [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust]]
 - [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust]]
 - [[Radar — Công cụ phát triển & Môi trường lập trình]]

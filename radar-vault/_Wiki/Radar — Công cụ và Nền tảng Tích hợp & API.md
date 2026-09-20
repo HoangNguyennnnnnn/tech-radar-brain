@@ -24,7 +24,7 @@ updated: '2026-09-17'
 
 - Các nền tảng mới đang đơn giản hóa việc tích hợp ứng dụng và xây dựng chatbot.
 - Nango giúp xây dựng tích hợp sản phẩm với AI, kết nối ứng dụng với hơn 1000 API.
-- TencentDB-Agent-Memory tạo ra "bộ nhớ" có thể chia sẻ cho các AI Agent, hỗ trợ tích hợp.
+- TencentDB-Agent-Memory tạo ra "bộ nhớ" có thể chia sẻ cho các [[AI Agent]], hỗ trợ tích hợp.
 - Wechaty là SDK RPA đàm thoại cho chatbot, hỗ trợ nhiều nền tảng nhắn tin.
 
 ## Chi tiết

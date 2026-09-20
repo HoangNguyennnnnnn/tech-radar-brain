@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-13
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-09-13
 ---
 
 # Công cụ Phát triển Phần mềm & Tiện ích Mã nguồn mở — Chi tiết
@@ -14,7 +18,7 @@ source_count: 15
 
 - **Google Magika**: Công cụ nhận diện loại tệp sử dụng mô hình học sâu tối ưu hóa cao chỉ nặng vài MB, cho phép nhận diện chính xác trong vài mili-giây ngay trên CPU. Magika được huấn luyện trên 100 triệu mẫu thuộc hơn 200 loại nội dung (cả nhị phân và văn bản). Công cụ có sẵn dưới dạng CLI viết bằng Rust, thư viện Python và các liên kết cho JS/Java.
 - **Microsoft Ontology Playground**: Ứng dụng web tĩnh chạy hoàn toàn trên trình duyệt, sử dụng thư viện Cytoscape.js để hiển thị các bản thể luận dưới dạng sơ đồ nút và cạnh tương tác. Người dùng có thể khám phá thư viện bản thể luận có sẵn thuộc 6 lĩnh vực (Bán lẻ, Thương mại điện tử, Y tế, Tài chính, Sản xuất, Giáo dục) hoặc tự thiết kế và xuất ra định dạng RDF/XML.
-- **Diagram Design**: Bộ sưu tập 38 loại sơ đồ biên tập (như Sankey, fishbone, Wardley map, kanban, UML class) được thiết kế tối giản, tự chứa trong mã HTML và SVG. Công cụ này giúp các AI Agent (như Claude Code, Codex) tạo ra các sơ đồ kiến trúc đẹp mắt, trực quan mà không cần dùng đến các hộp bo góc mặc định của Mermaid hay Figma.
+- **Diagram Design**: Bộ sưu tập 38 loại sơ đồ biên tập (như Sankey, fishbone, Wardley map, kanban, UML class) được thiết kế tối giản, tự chứa trong mã HTML và SVG. Công cụ này giúp các [[AI Agent]] (như Claude Code, Codex) tạo ra các sơ đồ kiến trúc đẹp mắt, trực quan mà không cần dùng đến các hộp bo góc mặc định của Mermaid hay Figma.
 - **GameFactory-3A**: Khung công việc mã nguồn mở giúp chuyển đổi các yêu cầu trò chơi thành tài nguyên đồ họa (hình ảnh, mô hình 3D, chuyển động, âm thanh, video CG) và mã nguồn tương thích với các công cụ game phổ biến. Dự án sử dụng các mô hình như Meshy, Hunyuan3D và Puppeteer để tạo nhân vật và chuyển động tự động.
 - **Các công cụ phát triển và tiện ích nổi bật**:
   - `Quickwit 0.8`: Công cụ tìm kiếm log và trace phân tán, tối ưu hóa cho lưu trữ đám mây (S3, Azure Blob, GCS) với tốc độ truy vấn dưới một giây.

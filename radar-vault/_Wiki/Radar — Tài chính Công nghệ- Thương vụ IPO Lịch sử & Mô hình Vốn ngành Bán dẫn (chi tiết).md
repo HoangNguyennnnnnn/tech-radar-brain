@@ -34,7 +34,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
     *   Các nhà phân tích cảnh báo về mô hình tài chính của các nhà cung cấp đám mây chuyên dụng ("[[Radar — Hạ tầng đám mây- Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu|Neoclouds]]") như CoreWeave và Nebius. 
     *   Dù doanh thu và đơn hàng tồn đọng tăng trưởng chóng mặt nhờ quyền tiếp cận sớm các dòng GPU mới nhất của [[NVIDIA]], sự tăng trưởng này chưa mang lại lợi nhuận, dòng tiền còn hạn chế và phụ thuộc lớn vào nợ nần chồng chất. 
     *   Cả CoreWeave và Nebius đều đã ký hợp đồng đảm bảo công suất điện lên tới 3,5 GW cho các trung tâm dữ liệu của họ. 
-    *   Đáng chú ý là mối quan hệ "tài chính tuần hoàn" (circular financing) tạo ra một vòng lặp tài chính khép kín cần được giám sát chặt chẽ: Nvidia vừa là nhà đầu tư, vừa là bên bảo lãnh tài chính cho các đối tác này để thúc đẩy doanh số bán chip của chính mình.
+    *   Đáng chú ý là mối quan hệ "tài chính tuần hoàn" (circular financing) tạo ra một vòng lặp tài chính khép kín cần được giám sát chặt chẽ: [[NVIDIA]] vừa là nhà đầu tư, vừa là bên bảo lãnh tài chính cho các đối tác này để thúc đẩy doanh số bán chip của chính mình.
 
 *   **Quỹ Yosemite của Reed Jobs**: 
     *   Quỹ đầu tư Yosemite do Reed Jobs (con trai Steve Jobs) thành lập hiện đã phát triển lên quy mô 17 thành viên. 

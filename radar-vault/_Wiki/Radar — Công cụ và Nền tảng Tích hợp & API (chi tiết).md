@@ -18,7 +18,7 @@ updated: '2026-09-18'
 
 Nango (26) là một nền tảng mã nguồn mở để xây dựng tích hợp sản phẩm, hỗ trợ hơn 1000 API và hoạt động với mọi ngôn ngữ backend, công cụ lập trình AI và SDK agent. Nó xử lý xác thực, thực thi, mở rộng quy mô và giám sát.
 
-TencentDB-Agent-Memory (41) tập trung vào việc tạo ra "bộ nhớ" cho các nhóm AI Agent, biến cuộc trò chuyện, tài liệu và mã nguồn thành các tài sản có thể tái sử dụng, được quản lý và chia sẻ, hỗ trợ tích hợp giữa các agent và framework.
+TencentDB-Agent-Memory (41) tập trung vào việc tạo ra "bộ nhớ" cho các nhóm [[AI Agent]], biến cuộc trò chuyện, tài liệu và mã nguồn thành các tài sản có thể tái sử dụng, được quản lý và chia sẻ, hỗ trợ tích hợp giữa các agent và framework.
 
 Wechaty (49) là một SDK RPA đàm thoại giúp đơn giản hóa việc xây dựng chatbot. Nó cung cấp giao diện phổ quát cho các nền tảng nhắn tin khác nhau như WhatsApp, WeChat, cho phép viết mã bot một lần và chạy trên nhiều nền tảng.
 

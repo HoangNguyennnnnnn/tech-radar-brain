@@ -25,7 +25,7 @@ updated: '2026-08-25'
 
 - Chương trình học "AI Engineering from Scratch" cung cấp 511 bài học miễn phí giúp xây dựng ứng dụng AI từ cơ bản đến nâng cao.
 - Marin giới thiệu khung nghiên cứu nguồn mở để huấn luyện các mô hình nền tảng lớn (LLM, MoE) lên tới hơn 500 tỷ tham số.
-- Meta mở nguồn Astryx, một hệ sinh thái thiết kế (design system) toàn diện, có thể tùy biến hoàn toàn và thân thiện với AI Agent.
+- Meta mở nguồn Astryx, một hệ sinh thái thiết kế (design system) toàn diện, có thể tùy biến hoàn toàn và thân thiện với [[AI Agent]].
 - DefinitelyTyped đưa ra cảnh báo nghiêm ngặt cấm các AI Agent tự động gửi PR hàng loạt nếu không có sự xác nhận tiêu dùng thực tế từ người dùng.
 - Nhiều thư viện và tài liệu lập trình phổ biến cập nhật trạng thái như Rust Book, rust-analyzer, Vite, Biome, [[Radar — Hạ tầng dữ liệu & Công cụ phát triển (DevTools)|Astro]], [[Radar — Các công cụ phát triển và tự động hóa hệ thống truyền thống|Django]], và danh sách tài nguyên bảo mật PayloadsAllTheThings.
 

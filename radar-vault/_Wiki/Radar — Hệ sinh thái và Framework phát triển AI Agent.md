@@ -28,8 +28,8 @@ updated: '2026-09-19'
 ## Điểm chính
 
 - Xu hướng chuyển dịch mạnh mẽ từ chatbot đơn lẻ sang hệ điều hành Agent (Agent OS) có khả năng tự vận hành 24/7.
-- OpenFang và Ouroboros giới thiệu kiến trúc Agent OS chạy độc lập, tự tối ưu hóa hiệu năng qua các vòng lặp đánh giá.
-- MemOS 2.0 (Stardust) cung cấp hệ thống quản lý bộ nhớ dài hạn dạng đồ thị trực quan, hỗ trợ DeepSeek Harness.
+- OpenFang và [[Radar — Khung phát triển & SDK cho AI Agent|Ouroboros]] giới thiệu kiến trúc Agent OS chạy độc lập, tự tối ưu hóa hiệu năng qua các vòng lặp đánh giá.
+- [[Radar — Plugin, Kỹ năng & Bộ nhớ cho AI Agent|MemOS]] 2.0 (Stardust) cung cấp hệ thống quản lý bộ nhớ dài hạn dạng đồ thị trực quan, hỗ trợ DeepSeek Harness.
 - Vercel AI SDK và Eve định hình lại cách phát triển Agent bằng phương pháp tiếp cận hợp nhất và ưu tiên hệ thống tệp (filesystem-first).
 - LibreChat v0.8.8-rc3 ra mắt Agent Management API và tính năng không gian làm việc đính kèm (attached workspaces) thử nghiệm.
 

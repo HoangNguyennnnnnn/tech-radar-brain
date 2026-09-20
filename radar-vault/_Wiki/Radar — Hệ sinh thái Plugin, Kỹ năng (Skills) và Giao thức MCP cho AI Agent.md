@@ -30,7 +30,7 @@ updated: '2026-08-08'
 - Thị trường plugin "Agentic Plugin Marketplace" (wshobson/agents) cung cấp 94 plugin và 203 agent từ một nguồn Markdown duy nhất cho nhiều nền tảng AI.
 - Google và Android phát hành các kho lưu trữ "Agent Skills" chuẩn hóa dưới dạng file Markdown (SKILL.md) để tối ưu hóa hiệu suất của LLM trong các tác vụ chuyên biệt.
 - AWS ra mắt Agent Toolkit hỗ trợ các MCP server, kỹ năng và plugin chính thức giúp AI agent xây dựng và quản lý ứng dụng trên AWS.
-- Wigolo cung cấp giải pháp tìm kiếm, cào dữ liệu và nghiên cứu web cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) qua giao thức MCP cho AI agent mà không tốn chi phí API.
+- Wigolo cung cấp giải pháp tìm kiếm, cào dữ liệu và nghiên cứu web cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]) qua giao thức MCP cho [[AI Agent]] mà không tốn chi phí API.
 
 ## Chi tiết
 

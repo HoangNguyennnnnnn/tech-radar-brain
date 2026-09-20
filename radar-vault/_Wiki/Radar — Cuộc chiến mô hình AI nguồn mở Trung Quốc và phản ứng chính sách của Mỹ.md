@@ -3,7 +3,7 @@ aliases:
 - Qwen 3.8
 - Moonshot Labs
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

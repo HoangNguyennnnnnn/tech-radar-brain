@@ -16,7 +16,7 @@ updated: '2026-08-31'
 
 ## Tổng hợp đầy đủ
 
-- **God's Eye View**: Trình mô phỏng vệ tinh do thám chạy trực tiếp trên trình duyệt sử dụng dữ liệu thực tế công cộng (flight transponders, ship beacons, seismographs...). Hỗ trợ điều khiển bằng giọng nói thông qua AI Agent thời gian thực.
+- **God's Eye View**: Trình mô phỏng vệ tinh do thám chạy trực tiếp trên trình duyệt sử dụng dữ liệu thực tế công cộng (flight transponders, ship beacons, seismographs...). Hỗ trợ điều khiển bằng giọng nói thông qua [[AI Agent]] thời gian thực.
 - **World Monitor**: Bảng điều khiển thông tin tình báo toàn cầu thời gian thực. Tích hợp công cụ bản đồ kép (3D globe và WebGL flat map), chỉ số bất ổn quốc gia (CII v8), radar tài chính và khả năng chạy hoàn toàn ngoại tuyến (local AI) thông qua Ollama. Đóng gói ứng dụng desktop bằng Tauri 2.
 - **FlightScnr Pi**: Thiết bị theo dõi radar hàng không/hàng hải cá nhân. Sử dụng màn hình cảm ứng tròn 720x720, tích hợp dữ liệu thời tiết Tomorrow.io, dữ liệu động đất USGS, bản đồ cháy rừng và âm thanh LiveATC trực tiếp.
 - **GPT-SoVITS**: Công cụ chuyển đổi giọng nói (TTS) mạnh mẽ. Hỗ trợ Zero-shot TTS (chỉ cần 5 giây mẫu giọng nói) và Few-shot TTS (fine-tune với 1 phút dữ liệu). Phiên bản v2 ProPlus đạt tốc độ suy luận cực nhanh (RTF 0.014 trên card RTX 4090).

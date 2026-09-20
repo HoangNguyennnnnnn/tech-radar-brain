@@ -18,7 +18,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-17'
+updated: '2026-09-20'
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
@@ -27,7 +27,7 @@ updated: '2026-09-17'
 
 ## Điểm chính
 
-- Các nền tảng và framework mới đang nổi lên để xây dựng và quản lý các AI Agent, tập trung vào khả năng tự động hóa, tích hợp, và quản lý quy trình làm việc phức tạp.
+- Các nền tảng và framework mới đang nổi lên để xây dựng và quản lý các [[AI Agent]], tập trung vào khả năng tự động hóa, tích hợp, và quản lý quy trình làm việc phức tạp.
 - Nhiều dự án nhấn mạnh vào việc cung cấp các "skills" hoặc "plugins" để mở rộng khả năng của AI Agent, cho phép chúng tương tác với các API, công cụ, và dữ liệu bên ngoài.
 - Các công cụ mới như OpenCodeReview, PentAGI, và Orca tập trung vào việc nâng cao hiệu suất, bảo mật, và khả năng tự động hóa cho các tác vụ chuyên biệt như đánh giá mã nguồn, kiểm thử thâm nhập, và nghiên cứu sâu.
 - Xu hướng tích hợp AI vào các quy trình làm việc hiện có, từ phát triển phần mềm đến quản lý [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] và nghiên cứu.
@@ -70,6 +70,7 @@ updated: '2026-09-17'
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 
 ## Liên quan
+- [[Radar — Khung phát triển & SDK cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Công cụ và Nền tảng Tích hợp & API]]
 - [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent (chi tiết)]]

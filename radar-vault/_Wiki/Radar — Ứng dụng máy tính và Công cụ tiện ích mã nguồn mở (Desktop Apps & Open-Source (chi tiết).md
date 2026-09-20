@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-14'
+updated: '2026-09-20'
 ---
 
 # Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source — Chi tiết
@@ -23,7 +23,7 @@ updated: '2026-09-14'
 - **Tiện ích hệ thống và Phát triển**:
   - **Portless** (bài 54) giải quyết phiền toái về số cổng (port) trong phát triển local bằng cách thay thế chúng bằng các URL `.localhost` cố định (ví dụ: `https://myapp.localhost`), tự động cấu hình cổng cho các framework phổ biến.
   - **Espanso** (bài 49) là trình mở rộng văn bản (text expander) viết bằng Rust, hoạt động hoàn toàn cục bộ, bảo mật cao, hỗ trợ phím tắt hệ thống, emoji, script tùy chỉnh và cấu hình bằng file YAML.
-  - **Agent-browser** (bài 56) cung cấp CLI tự động hóa trình duyệt viết bằng Rust, được thiết kế riêng cho các AI agent tương tác với web.
+  - **Agent-browser** (bài 56) cung cấp CLI tự động hóa trình duyệt viết bằng Rust, được thiết kế riêng cho các [[AI Agent]] tương tác với web.
   - **Impactor** (bài 10) là ứng dụng sideload ứng dụng iOS/iPadOS/tvOS đa nền tảng mã nguồn mở, hỗ trợ ký ứng dụng bằng Apple ID và tích hợp SideStore/LiveContainer.
   - **RenoDX** (bài 34) cung cấp bộ công cụ mod game DirectX, cho phép thay thế shader, chèn buffer và nâng cấp swapchain thông qua hệ thống add-on của Reshade.
 - **Quay màn hình, Đồ họa và Giải trí**:
@@ -56,4 +56,5 @@ updated: '2026-09-14'
 - [[2026-09-04_radar_lightningpixelmodly|lightningpixel/modly]] · [link](https://github.com/lightningpixel/modly)
 
 ## Liên quan
+- [[Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở]]
 - [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media]]

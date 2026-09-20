@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Payload CMS
 - Element Plus
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-28'
+updated: '2026-09-20'
 ---
 
 # Phát triển Web, Tiện ích & Đa phương tiện
@@ -50,6 +50,7 @@ updated: '2026-08-28'
 - [[2026-08-08_radar_element-pluselement-plus|element-plus/element-plus]] · [link](https://github.com/element-plus/element-plus)
 
 ## Liên quan
+- [[Radar — Phát triển Web, Cơ sở dữ liệu & Giám sát hệ thống]]
 - [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích]]
 - [[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở (chi tiết)]]
 - [[Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS]]

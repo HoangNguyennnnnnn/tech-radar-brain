@@ -16,7 +16,7 @@ updated: '2026-09-19'
 
 ## Tổng hợp đầy đủ
 
-Mảng công nghệ AI Agent đang chứng kiến sự bùng nổ của các nền tảng điều phối (orchestration) và không gian làm việc tích hợp (workspaces). Thay vì chạy các dòng lệnh đơn lẻ, các dự án như **holaOS** (21), **Centaur** (22), **Omnigent** (25) và **Orca** (39) đang định hình khái niệm "Agent OS" - nơi người dùng có thể chạy song song nhiều Agent hàng đầu như Claude Code, Codex, Cursor hay Pi trong cùng một môi trường, chia sẻ chung bộ nhớ (shared memory) và ngữ cảnh.
+Mảng công nghệ [[AI Agent]] đang chứng kiến sự bùng nổ của các nền tảng điều phối (orchestration) và không gian làm việc tích hợp (workspaces). Thay vì chạy các dòng lệnh đơn lẻ, các dự án như **holaOS** (21), **Centaur** (22), **Omnigent** (25) và **Orca** (39) đang định hình khái niệm "Agent OS" - nơi người dùng có thể chạy song song nhiều Agent hàng đầu như Claude Code, Codex, Cursor hay Pi trong cùng một môi trường, chia sẻ chung bộ nhớ (shared memory) và ngữ cảnh.
 
 Để giải quyết bài toán kết nối, giao thức **Model Context Protocol (MCP)** được áp dụng rộng rãi, tiêu biểu là **Apify MCP Server** (2) giúp Agent truy cập hàng ngàn công cụ cào dữ liệu web, hay **Corsair** (52) đóng vai trò lớp tích hợp hợp nhất bảo mật, cho phép người dùng kiểm soát quyền truy cập nhạy cảm (như gửi email) thông qua cơ chế phê duyệt thủ công.
 

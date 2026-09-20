@@ -24,7 +24,7 @@ updated: 2026-08-02
   - **[[Radar — Cơ sở dữ liệu và Công nghệ Backend Nguồn mở|Strapi]]** (bài 47) tích hợp lớp [[Radar — Cơ sở dữ liệu và Công nghệ Backend Nguồn mở|Strapi]] AI để tự động hóa việc mô hình hóa nội dung, dịch thuật và tạo văn bản thay thế cho ảnh (alt text).
   - **Directus** (bài 49) cung cấp Studio quản lý trực quan và trợ lý AI Assistant hỗ trợ thao tác trực tiếp trên nội dung.
   - **Hasura V3** (bài 50) hỗ trợ kết nối PostgreSQL, MongoDB, ClickHouse, MS SQL Server và cho phép viết logic tùy biến qua các bộ SDK kết nối bằng TypeScript, Python, Go.
-  - **Cube Core** (bài 12) là lớp ngữ nghĩa headless, định nghĩa các chỉ số (metrics) và quy tắc truy cập một lần bằng code, sau đó cung cấp qua SQL, REST và GraphQL cho các công cụ BI hoặc AI agent tiêu thụ mà không cần định nghĩa lại.
+  - **Cube Core** (bài 12) là lớp ngữ nghĩa headless, định nghĩa các chỉ số (metrics) và quy tắc truy cập một lần bằng code, sau đó cung cấp qua SQL, REST và GraphQL cho các công cụ BI hoặc [[AI Agent]] tiêu thụ mà không cần định nghĩa lại.
   - **Stalwart** (bài 21) cung cấp giải pháp máy chủ email và cộng tác toàn diện viết bằng Rust, hỗ trợ đầy đủ các giao thức hiện đại như JMAP, IMAP4, SMTP, CalDAV, CardDAV và WebDAV.
 
 ---

@@ -4,7 +4,7 @@ aliases:
 - CVE-2026-60137
 - wp2shell
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

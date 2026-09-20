@@ -4,7 +4,7 @@ aliases:
 - Khoa học tự nhiên (AI in Healthcare
 - Biology
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

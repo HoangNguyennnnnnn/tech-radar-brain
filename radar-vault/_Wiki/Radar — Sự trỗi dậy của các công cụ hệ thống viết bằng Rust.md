@@ -24,7 +24,7 @@ updated: '2026-09-19'
 ## Điểm chính
 
 - DORA 1.0 ra mắt, cung cấp middleware robot và AI viết bằng Rust, nhanh hơn 10-17 lần so với ROS2 Python.
-- Dự án uutils/[[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|coreutils]] tái triển khai các công cụ GNU coreutils bằng Rust nhằm thay thế trực tiếp và tăng hiệu năng.
+- Dự án uutils/[[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|coreutils]] tái triển khai các công cụ GNU [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|coreutils]] bằng Rust nhằm thay thế trực tiếp và tăng hiệu năng.
 - OmnySSH là công cụ TUI quản lý kết nối SSH siêu nhanh viết bằng Rust, hỗ trợ dashboard trực quan và SFTP.
 - dbt v2.0 được viết lại hoàn toàn bằng Rust, giúp cải thiện đáng kể tốc độ biên dịch và phân tích dự án dữ liệu lớn.
 - Công cụ tìm kiếm tệp tin `fd` và bộ kiểm tra mã nguồn `rust-clippy` tiếp tục khẳng định vị thế của Rust trong lập trình hệ thống.

@@ -29,7 +29,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 - **zubair-trabzada/geo-seo-claude (38)**: [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|GEO]]-first SEO skill cho Claude Code, tối ưu hóa tìm kiếm AI cho website, tập trung vào các công cụ tìm kiếm AI và SEO truyền thống.
 - **teng-lin/[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|notebooklm-py]] (41)**: Python API không chính thức và kỹ năng agentic cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, cung cấp quyền truy cập chương trình đầy đủ, tích hợp với các agent lập trình như Claude Code, Codex.
 - **datawhalechina/hello-agents (46)**: Hello-Agents là một hướng dẫn học tập hệ thống về xây dựng agent, tập trung vào AI Native Agent, từ lý thuyết cơ bản đến ứng dụng thực tế, bao gồm các khía cạnh lập trình.
-- **earendil-works/pi (48)**: Bộ công cụ AI agent bao gồm API LLM thống nhất, vòng lặp agent, TUI, và CLI coding agent.
+- **earendil-works/pi (48)**: Bộ công cụ [[AI Agent]] bao gồm API LLM thống nhất, vòng lặp agent, TUI, và CLI coding agent.
 - **browseros-ai/BrowserOS (49)**: BrowserOS neo là trình duyệt thứ hai, dành riêng cho AI agents của bạn. Nó cho phép nhập thông tin đăng nhập từ Chrome, kết nối với Claude Code, Codex, hoặc bất kỳ agent MCP nào, và giao phó các tác vụ web cho agent, bao gồm cả các tác vụ lập trình.
 - **shaxiu/XianyuAutoAgent (59)**: Hệ thống robot dịch vụ khách hàng AI thông minh cho nền tảng Xianyu, cung cấp giải pháp tự động hóa 24/7, hỗ trợ ra quyết định đa chuyên gia, đàm phán thông minh và hội thoại nhận biết ngữ cảnh, có thể bao gồm các tác vụ liên quan đến code.
 

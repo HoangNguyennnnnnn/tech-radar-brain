@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Claude Code", "Codex", "Cursor", "OpenClaude", "Munder Difflin", "CLI-Anything", "Codex CLI", "Skills Manager", "cursor-byok", "jcode"]
-updated: 2026-09-19
-status: draft
+aliases:
+- Claude Code
+- Codex
+- Cursor
+- OpenClaude
+- Munder Difflin
+- CLI-Anything
+- Codex CLI
+- Skills Manager
+- cursor-byok
+- jcode
 source_count: 59
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-09-19
 ---
 
 # Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình
@@ -16,9 +30,9 @@ source_count: 59
 - [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] mạnh mẽ của các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]] Agent chạy trên terminal/CLI như Claude Code, Codex, OpenClaude.
 - Các giải pháp bộ nhớ dài hạn ([[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|Memvid]], [[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|ai-memory]]) giúp duy trì ngữ cảnh làm việc liên tục giữa các phiên và các nhà cung cấp AI khác nhau.
 - Công cụ quản lý tài khoản và chuyển đổi session ([[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|Antigravity-Manager]], Cockpit Tools) hỗ trợ quản lý nhiều tài khoản [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|AI IDE]] cùng lúc.
-- Các dự án tối ưu hóa tìm kiếm file ([[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI|fff]]) và kiểm soát phiên bản (Atlas) dành riêng cho AI Agent.
+- Các dự án tối ưu hóa tìm kiếm file ([[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI|fff]]) và kiểm soát phiên bản (Atlas) dành riêng cho [[AI Agent]].
 - Sáng kiến "[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Agent-Native]]" (CLI-Anything) giúp chuyển đổi mọi phần mềm thông thường thành giao diện dòng lệnh thân thiện với AI Agent.
-- Các công cụ hỗ trợ [[AI Agent]] như Claude Code, [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]], Cursor và Gemini CLI đang bùng nổ với nhiều giải pháp tối ưu hóa hiệu năng và quản lý kỹ năng.
+- Các công cụ hỗ trợ [[AI Agent]] như Claude Code, [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]], Cursor và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI đang bùng nổ với nhiều giải pháp tối ưu hóa hiệu năng và quản lý kỹ năng.
 - **Skills Manager** và **Build with Claude** đóng vai trò là các chợ ứng dụng và trình quản lý kỹ năng (skills) tập trung cho AI Agent.
 - **jcode** tối ưu hóa tài nguyên hệ thống vượt trội, giảm lượng RAM tiêu thụ khi chạy nhiều phiên làm việc (session) đồng thời của AI Agent.
 - **cursor-byok** cho phép người dùng tự cấu hình API riêng (OpenAI/Anthropic) để làm backend cho Cursor mà vẫn giữ nguyên các tính năng nâng cao.
@@ -28,7 +42,7 @@ source_count: 59
 - Xu hướng "Agentic workflow": tập trung vào khả năng tự vận hành, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi tác vụ phức tạp.
 - Các giải pháp bảo mật ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|ADR]], [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Destructive Command Guard]]) nhằm ngăn chặn hành vi nguy hiểm từ AI.
 - Công cụ tối ưu hóa ngữ cảnh ([[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|LeanCTX]]) giúp giảm 60-90% token tiêu thụ.
-- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các "Agentic IDE" (như [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Proliferate]], Superset) cho phép chạy hàng trăm coding agent song song trong các môi trường [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|git worktree]] cô lập.
+- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các "Agentic IDE" (như [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Proliferate]], [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Superset]]) cho phép chạy hàng trăm coding agent song song trong các môi trường [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|git worktree]] cô lập.
 - Sự bùng nổ của các thư viện kỹ năng (skills) và cấu hình (templates) cho AI (như `buildwithclaude`, `claude-code-templates`) giúp tối ưu hóa hành vi của agent.
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối dữ liệu và công cụ cho các agent.
 - Các giải pháp tối ưu hóa cửa sổ ngữ cảnh (như `context-mode`) giúp giảm thiểu tiêu thụ token và duy trì bộ nhớ phiên làm việc hiệu quả.

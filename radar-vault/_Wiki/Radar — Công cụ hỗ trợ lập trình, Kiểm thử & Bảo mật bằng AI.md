@@ -25,7 +25,7 @@ updated: '2026-08-17'
 
 - Ứng dụng [[AI Agent]] vào việc tự động quét lỗ hổng bảo mật và thực thi các cuộc tấn công thử nghiệm ([[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]]) trực tiếp trên mã nguồn.
 - [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|Cockpit Tools]] hỗ trợ quản lý đa tài khoản và đa thực thể cho các IDE AI phổ biến như Cursor, [[Radar — Agent Skills và Công cụ Phát triển AI|GitHub Copilot]], Windsurf, Trae.
-- Spec Kit giới thiệu quy trình phát triển hướng đặc tả ([[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent|Spec-Driven Development]]), biến các tài liệu đặc tả thành mã nguồn thực thi thông qua AI Agent.
+- Spec Kit giới thiệu quy trình phát triển hướng đặc tả ([[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent|Spec-Driven Development]]), biến các tài liệu đặc tả thành mã nguồn thực thi thông qua [[AI Agent]].
 - DeepSeek phát hành danh sách hướng dẫn tích hợp các mô hình V4-Pro và V4-Flash vào các công cụ lập trình hàng đầu.
 - Sourcebot cung cấp công cụ tìm kiếm và điều hướng mã nguồn tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) tối ưu cho cả con người và AI Agent.
 

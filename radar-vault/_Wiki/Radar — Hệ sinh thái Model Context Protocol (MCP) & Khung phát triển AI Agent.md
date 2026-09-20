@@ -26,7 +26,7 @@ updated: '2026-09-01'
 - Danh sách tổng hợp awesome-mcp-servers đạt cột mốc ấn tượng với hơn 93,6k stars trên GitHub, cho thấy sự bùng nổ của hệ sinh thái MCP.
 - Mobile Next ra mắt MCP Server hỗ trợ tự động hóa và thu thập dữ liệu trên thiết bị di động (iOS, Android, giả lập) không phụ thuộc nền tảng.
 - DevSpace cung cấp harness MCP tự chạy (self-hosted) giúp kết nối an toàn và biến ChatGPT thành một coding agent dạng Codex trực tiếp trên máy cục bộ.
-- Agent Zero cung cấp môi trường Linux Docker hóa toàn diện cho AI Agent, tích hợp trình duyệt tương tác DOM và khả năng cộng tác tài liệu trực tiếp.
+- Agent Zero cung cấp môi trường Linux Docker hóa toàn diện cho [[AI Agent]], tích hợp trình duyệt tương tác DOM và khả năng cộng tác tài liệu trực tiếp.
 
 ## Chi tiết
 

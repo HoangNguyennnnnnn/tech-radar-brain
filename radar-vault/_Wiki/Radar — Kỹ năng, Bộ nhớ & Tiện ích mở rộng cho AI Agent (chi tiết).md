@@ -22,7 +22,7 @@ updated: 2026-08-30
 - **Graphify**: Thay vì dùng cơ sở dữ liệu vector (vector store) dễ gây nhiễu, Graphify phân tích cú pháp AST cục bộ bằng tree-sitter để dựng đồ thị tri thức của dự án. Phân biệt rõ ràng giữa các liên kết tường minh (EXTRACTED) và liên kết suy luận (INFERRED).
 - **Scientific Agent Skills (K-Dense AI)**: Thư viện kỹ năng khoa học hàng đầu, hỗ trợ các lĩnh vực sinh học, hóa học, y học và phát triển thuốc. Đi kèm K-Dense BYOK - không gian nghiên cứu khoa học AI chạy cục bộ trên máy tính cá nhân.
 - **Context Engineering Kit (CEK)**: Bộ kỹ năng tối ưu hóa ngữ cảnh cho Claude Code và các Agent khác, tập trung vào việc giảm thiểu lượng token tiêu thụ bằng cách ưu tiên các kỹ năng hướng lệnh (command-oriented) và sub-agents.
-- **go-modern-guidelines (JetBrains)**: Bộ hướng dẫn giúp AI Agent viết mã nguồn Go hiện đại (Go 1.26 - 1.27), khắc phục tình trạng Agent tạo ra code lỗi thời do dữ liệu huấn luyện cũ hoặc thiên lệch tần suất (frequency bias).
+- **go-modern-guidelines (JetBrains)**: Bộ hướng dẫn giúp [[AI Agent]] viết mã nguồn Go hiện đại (Go 1.26 - 1.27), khắc phục tình trạng Agent tạo ra code lỗi thời do dữ liệu huấn luyện cũ hoặc thiên lệch tần suất (frequency bias).
 - **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|last30days-skill]]**: Kỹ năng tìm kiếm và tổng hợp thông tin đa nguồn (Reddit, X, YouTube, Polymarket, arXiv) được chấm điểm dựa trên tương tác thực tế của người dùng và tỷ lệ đặt cược tài chính, thay vì thuật toán của các biên tập viên.
 
 ---

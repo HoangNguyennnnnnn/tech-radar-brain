@@ -25,7 +25,7 @@ updated: '2026-09-19'
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch mạnh mẽ từ chatbot đơn lẻ sang hệ điều hành AI Agent (Agent OS) đa nhiệm và chạy song song.
+- Xu hướng chuyển dịch mạnh mẽ từ chatbot đơn lẻ sang hệ điều hành [[AI Agent]] (Agent OS) đa nhiệm và chạy song song.
 - Giao thức Model Context Protocol (MCP) trở thành tiêu chuẩn kết nối dữ liệu và công cụ cho các Agent.
 - Các giải pháp quản lý quyền hạn (permissions) và bảo mật sandbox (như Kubernetes) được tích hợp sâu để kiểm soát hành vi Agent.
 - Khả năng đồng bộ đa thiết bị (Desktop, Mobile, Terminal) giúp người dùng giám sát Agent mọi lúc mọi nơi.

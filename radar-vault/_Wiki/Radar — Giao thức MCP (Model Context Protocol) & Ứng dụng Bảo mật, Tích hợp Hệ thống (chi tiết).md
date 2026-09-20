@@ -23,7 +23,7 @@ updated: 2026-09-13
   - `pascalorg/editor` là trình chỉnh sửa kiến trúc 3D (React Three Fiber + WebGPU) tích hợp dịch vụ MCP chạy ngầm để kết nối với agent.
 - **An ninh mạng & Tình báo lỗ hổng**:
   - `cve-mcp-server` cung cấp cho Claude 27 công cụ tình báo bảo mật trên 21 API (NVD, EPSS, CISA KEV, Shodan, VirusTotal), giúp tự động hóa việc đánh giá và tính điểm rủi ro của CVE.
-  - `hexstrike-ai` là nền tảng tự động hóa pentest dựa trên MCP, cho phép AI agent chạy hơn 150 công cụ bảo mật để phát hiện lỗ hổng và săn lỗi nhận thưởng (bug bounty).
+  - `hexstrike-ai` là nền tảng tự động hóa pentest dựa trên MCP, cho phép [[AI Agent]] chạy hơn 150 công cụ bảo mật để phát hiện lỗ hổng và săn lỗi nhận thưởng (bug bounty).
   - `spiderfoot` tự động hóa OSINT cho tình báo mối đe dọa và lập bản đồ bề mặt tấn công với hơn 200 mô-đun, tích hợp SQLite và giao diện web/CLI.
 - **Điều khiển thiết bị**: 
   - `escrcpy` hỗ trợ hiển thị và điều khiển thiết bị Android trên máy tính, tích hợp tính năng "Copilot" (trợ lý AI dựa trên giao thức MCP) hỗ trợ trò chuyện đa mô hình, thực hiện các lệnh điều khiển thiết bị thông minh bằng nhiều mô hình ngôn ngữ, kết hợp với tính năng kịch bản tự động hóa nhận diện hình ảnh trên màn hình.

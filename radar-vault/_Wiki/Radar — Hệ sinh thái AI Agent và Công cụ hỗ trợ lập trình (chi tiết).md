@@ -16,7 +16,7 @@ updated: 2026-08-17
 
 ## Tổng hợp đầy đủ
 
-Sự bùng nổ của các AI Agent hỗ trợ lập trình đang định hình lại quy trình làm việc của nhà phát triển thông qua các dự án nổi bật:
+Sự bùng nổ của các [[AI Agent]] hỗ trợ lập trình đang định hình lại quy trình làm việc của nhà phát triển thông qua các dự án nổi bật:
 - **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Munder Difflin]] (Bài 1):** Một ứng dụng desktop mã nguồn mở, chạy cục bộ, đóng vai trò điều phối (harness) cho nhiều AI Agent khác nhau như Claude Code, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] ([[Radar — Quản lý tài khoản và API AI|Antigravity]]), Grok, Qwen. Nó trực quan hóa các agent hoạt động trên một sơ đồ văn phòng 2D và tự động phân chia công việc.
 - **fff (Bài 3):** SDK tìm kiếm file cực nhanh và chính xác dành cho AI Agent và các trình soạn thảo, hỗ trợ giao thức MCP để giảm thiểu dung lượng ngữ cảnh bị lãng phí.
 - **Trích xuất dữ liệu (Bài 5):** Bộ công cụ `ai-data-extraction` tự động phát hiện và trích xuất toàn bộ lịch sử chat, ngữ cảnh mã nguồn và diff từ các trợ lý như Cursor, Claude Code, Windsurf để phục vụ huấn luyện ML.

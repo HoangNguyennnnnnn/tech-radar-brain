@@ -27,7 +27,7 @@ updated: '2026-08-31'
 - Workweave Router cung cấp giải pháp định tuyến prompt thông minh đến mô hình tối ưu trong dưới 50ms, giúp giảm 40-70% chi phí.
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiveKit Agents]] hỗ trợ xây dựng các trợ lý giọng nói đa phương thức thời gian thực, tích hợp sẵn MCP và phát hiện lượt nói.
 - Agenta cung cấp không gian làm việc mã nguồn mở để xây dựng, chạy và quản lý các agent tự động hóa trong doanh nghiệp.
-- Tutti giải quyết bài toán cộng tác giữa người và nhiều AI agent thông qua một không gian làm việc chia sẻ thời gian thực.
+- Tutti giải quyết bài toán cộng tác giữa người và nhiều [[AI Agent]] thông qua một không gian làm việc chia sẻ thời gian thực.
 
 ## Chi tiết
 

@@ -20,7 +20,7 @@ updated: '2026-08-28'
     - **Warp**: Terminal thế hệ mới tích hợp sẵn coding agent (hoặc mang theo agent riêng như Claude Code, Codex). OpenAI là nhà tài trợ sáng lập cho kho lưu trữ mã nguồn mở mới của Warp, sử dụng các mô hình GPT để vận hành quy trình quản lý agentic (như triage issue, viết spec, review PR).
     - **Zed**: Trình soạn thảo mã nguồn hiệu năng cao viết bằng Rust, hỗ trợ cộng tác nhiều người chơi (multiplayer), được phát triển bởi những người tạo ra Atom và Tree-sitter.
 - **Tự động hóa tác vụ và tương tác**:
-    - **Browser Use**: Thư viện Python giúp AI agent sử dụng trình duyệt web (mở trang, click, điền form, trích xuất dữ liệu) giống như con người. Tương thích với các agent như Claude Code, Cursor, Hermes.
+    - **Browser Use**: Thư viện Python giúp [[AI Agent]] sử dụng trình duyệt web (mở trang, click, điền form, trích xuất dữ liệu) giống như con người. Tương thích với các agent như Claude Code, Cursor, Hermes.
     - **Desktop Commander MCP**: Server MCP cung cấp cho Claude khả năng kiểm soát terminal, tìm kiếm hệ thống tệp và chỉnh sửa file diff trực quan.
     - **Wecom-cli**: Công cụ dòng lệnh cho doanh nghiệp WeChat (WeCom), cho phép cả con người và AI Agent thao tác các tính năng như tin nhắn, tài liệu, lịch trình, cuộc họp trực tiếp từ terminal.
     - **AI Job Search**: Framework tìm kiếm việc làm tự động chạy trên máy cục bộ dựa trên Claude Code, giúp đánh giá tin tuyển dụng, tùy chỉnh CV, viết cover letter và chuẩn bị phỏng vấn.

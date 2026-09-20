@@ -3,7 +3,7 @@ aliases:
 - Sự trỗi dậy của mô hình AI nguồn mở
 - xu hướng dịch chuyển khỏi mô hình đóng
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

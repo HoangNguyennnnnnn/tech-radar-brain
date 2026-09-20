@@ -1,6 +1,6 @@
 ---
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
@@ -17,7 +17,7 @@ updated: 2026-07-21
 ## Tổng hợp đầy đủ
 
 - **Chip "[[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường|Frozen v2]]" của [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường|Google]]:** Nhằm giảm sự phụ thuộc vào [[NVIDIA]] và tối ưu hóa chi phí vận hành mô hình Gemini, Google đang phát triển chip "[[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường|Frozen v2]]". Chip này hướng tới mục tiêu cải thiện hiệu suất năng lượng (đo bằng số lượng token tạo ra trên mỗi đơn vị điện năng) gấp 6 đến 10 lần so với các chip hiện tại của hãng. Dự án dự kiến hoàn thiện vào năm 2028.
-- **Nỗ lực thay thế CUDA:** NVIDIA hiện thống trị nhờ hệ sinh thái phần cứng kết hợp phần mềm CUDA. Startup Infinity (sáng lập bởi cựu nghiên cứu viên Jeremy Nixon) đã gọi vốn 15 triệu USD với định giá 100 triệu USD từ Touring Capital và các nhà nghiên cứu của OpenAI, Anthropic. Infinity đang xây dựng một thư viện suy luận vạn năng chạy được trên nhiều loại chip khác nhau (SRAM, GPU, chip điện thoại), giúp các nhà phát triển không phải tự viết lại mã nguồn cấp thấp khi chuyển đổi phần cứng.
+- **Nỗ lực thay thế CUDA:** [[NVIDIA]] hiện thống trị nhờ hệ sinh thái phần cứng kết hợp phần mềm CUDA. Startup Infinity (sáng lập bởi cựu nghiên cứu viên Jeremy Nixon) đã gọi vốn 15 triệu USD với định giá 100 triệu USD từ Touring Capital và các nhà nghiên cứu của OpenAI, Anthropic. Infinity đang xây dựng một thư viện suy luận vạn năng chạy được trên nhiều loại chip khác nhau (SRAM, GPU, chip điện thoại), giúp các nhà phát triển không phải tự viết lại mã nguồn cấp thấp khi chuyển đổi phần cứng.
 - **Mối đe dọa an ninh năng lượng "Bit2Watt":** Các nhà nghiên cứu từ Đại học Chiết Giang (Trung Quốc) đã mô tả một lỗ hổng bảo mật vật lý-không gian mạng mới mang tên Bit2Watt. Kẻ tấn công có thể giả dạng khách hàng thuê đám mây thông thường, sau đó chạy các tác vụ tính toán GPU được thiết kế đặc biệt để tạo ra các đợt dao động công suất lớn (power swings). Nếu tần số dao động này trùng khớp với tần số tới hạn của hệ thống điện, nó có thể gây mất điện diện rộng hoặc phá hủy vật lý các thiết bị lưới điện hỗ trợ trung tâm dữ liệu.
 - **Tác động môi trường của AI:** Chương trình podcast *The Kettle* thảo luận về tác động tiêu cực của các trung tâm dữ liệu AI đối với biến đổi khí hậu. Phóng viên Lora Kolodny của CNBC chia sẻ về bộ phim tài liệu của cô liên quan đến trung tâm dữ liệu Colossus của xAI tại Memphis, Tennessee. Để đáp ứng nhu cầu điện năng khổng lồ cho việc huấn luyện AI, các trung tâm này đang phải tự xây dựng các tuabin khí phát điện riêng, trực tiếp làm gia tăng lượng khí thải nhà kính và ảnh hưởng đến chất lượng không khí khu vực.
 

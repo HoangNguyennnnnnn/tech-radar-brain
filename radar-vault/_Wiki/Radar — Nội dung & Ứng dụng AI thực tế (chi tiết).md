@@ -16,7 +16,7 @@ updated: '2026-08-14'
 
 ## Tổng hợp đầy đủ
 
-Các ứng dụng AI đang đi sâu vào các ngách cụ thể. `MoneyPrinterTurbo` (bài 29) tận dụng các mô hình ngôn ngữ lớn để tự động hóa quy trình sản xuất video ngắn. `TRELLIS.2` (bài 46) mang đến khả năng tạo mô hình 3D chất lượng cao từ ảnh. Đáng chú ý là xu hướng "chưng cất" tri thức (bài 52) – biến các nội dung dài (sách, podcast) thành các bộ kỹ năng (skills) có thể thực thi được bởi AI agent, giúp tri thức không chỉ dừng lại ở mức "đọc" mà còn có thể "áp dụng".
+Các ứng dụng AI đang đi sâu vào các ngách cụ thể. `MoneyPrinterTurbo` (bài 29) tận dụng các mô hình ngôn ngữ lớn để tự động hóa quy trình sản xuất video ngắn. `TRELLIS.2` (bài 46) mang đến khả năng tạo mô hình 3D chất lượng cao từ ảnh. Đáng chú ý là xu hướng "chưng cất" tri thức (bài 52) – biến các nội dung dài (sách, podcast) thành các bộ kỹ năng (skills) có thể thực thi được bởi [[AI Agent]], giúp tri thức không chỉ dừng lại ở mức "đọc" mà còn có thể "áp dụng".
 
 ## Nguồn (14)
 - [[2026-08-01_radar_bojieliai-agent-book|bojieli/ai-agent-book]] · [link](https://github.com/bojieli/ai-agent-book)

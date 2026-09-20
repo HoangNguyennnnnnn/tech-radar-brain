@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-09-19
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-09-20'
 status: draft
 source_count: 5
 ---
@@ -23,3 +27,6 @@ source_count: 5
 - [[2026-09-18_radar_openobserveopenobserve|openobserve/openobserve]] · [link](https://github.com/openobserve/openobserve)
 - [[2026-09-17_radar_nestjsnest|nestjs/nest]] · [link](https://github.com/nestjs/nest)
 - [[2026-09-17_radar_MG1937ASC|MG1937/ASC]] · [link](https://github.com/MG1937/ASC)
+
+## Liên quan
+- [[Radar — Phát triển Web, Cơ sở dữ liệu & Giám sát hệ thống]]

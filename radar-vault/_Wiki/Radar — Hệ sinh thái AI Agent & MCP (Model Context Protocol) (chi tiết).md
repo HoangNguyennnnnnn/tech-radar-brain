@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-19
-status: draft
 source_count: 58
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-09-19
 ---
 
 # Hệ sinh thái AI Agent & MCP (Model Context Protocol) — Chi tiết
@@ -20,7 +24,7 @@ Hệ sinh thái AI đang chuyển dịch mạnh mẽ từ các mô hình ngôn n
 - **OpenWorker & aisuite**: Thư viện aisuite của Andrew Ng cung cấp giao diện API Chat Completions thống nhất giữa nhiều nhà cung cấp LLM (OpenAI, Anthropic, Google, Ollama). OpenWorker là ứng dụng máy tính xây dựng trên [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)|aisuite]] để thực hiện các tác vụ như đọc file, kết nối Slack/email, tạo PDF.
 - **Deep Agents (LangChain)**: Khung quản lý agent tích hợp sẵn (batteries-included) chạy trên LangGraph, hỗ trợ sub-agent, quản lý ngữ cảnh, bộ nhớ dài hạn và phê duyệt từ con người (human-in-the-loop).
 - **Chrome DevTools MCP**: Cho phép các agent lập trình (Claude, Cursor, Copilot) điều khiển và kiểm tra trình duyệt Chrome trực tiếp thông qua giao thức MCP và Puppeteer.
-- **Directus**: Nền tảng backend cộng tác tích hợp sẵn MCP server gốc, cho phép các AI agent tương tác trực tiếp với cơ sở dữ liệu SQL thông qua quyền hạn chi tiết.
+- **Directus**: Nền tảng backend cộng tác tích hợp sẵn MCP server gốc, cho phép các [[AI Agent]] tương tác trực tiếp với cơ sở dữ liệu SQL thông qua quyền hạn chi tiết.
 - **Sự trỗi dậy của MCP và kết nối cục bộ**: Giao thức Model Context Protocol (MCP) đang trở thành tiêu chuẩn để kết nối các mô hình trí tuệ nhân tạo với môi trường máy tính của người dùng. Dự án `awesome-mcp-servers` (34) đóng vai trò là danh mục tổng hợp các máy chủ MCP do cộng đồng phát triển. `DevSpace` (53) là một máy chủ MCP tự lưu trữ (self-hosted) cho phép ChatGPT hoặc các agent khác truy cập, đọc, sửa và chạy mã trực tiếp trong các dự án cục bộ thông qua một đường hầm bảo mật (tunnel) do người dùng kiểm soát. `mobile-mcp` (36) mở rộng khả năng này sang mảng di động, cho phép các AI agent tự động hóa thao tác và cào dữ liệu trên thiết bị iOS, Android thật hoặc giả lập mà không cần kiến thức chuyên sâu về hệ điều hành.
 - **Môi trường thực thi toàn diện cho Agent**: `Agent Zero` (50) cung cấp một hệ điều hành Linux ảo chạy trong Docker, tích hợp trình duyệt có chú thích DOM, khả năng cộng tác tài liệu trực tiếp và cơ chế điều phối đa đại lý (multi-agent). `Open Interpreter` (33) tập trung tối ưu hóa cho các mô hình chi phí thấp, đặc biệt là việc tích hợp mô hình Kimi K3 (2,8 nghìn tỷ tham số, cửa sổ ngữ cảnh 1 triệu token từ Moonshot AI) thông qua việc viết lại bộ khung Kimi Code bằng Rust.
 - **Quản lý và lập trình song song**: `Workmux` (11) kết hợp git worktrees và tmux để tạo ra các môi trường phát triển cô lập, cho phép chạy nhiều AI agent song song trên các nhánh tính năng khác nhau mà không lo xung đột mã nguồn. `CC Switch` (8) hoạt động như một trình quản lý All-in-One trên desktop giúp người dùng dễ dàng cấu hình và chuyển đổi qua lại giữa các công cụ agent như Claude Code, Codex, Gemini CLI, Grok Build và Hermes Agent. `Claudian` (3) là một plugin dành cho Obsidian, biến vault ghi chú cá nhân thành thư mục làm việc trực tiếp của các agent như Claude Code hay Codex.
@@ -38,13 +42,13 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
   - **Google Stitch** (bài 55): Ra mắt thư viện Stitch Design Skills tuân thủ tiêu chuẩn mở Agent Skills, tương thích với Claude Code, Cursor và Gemini CLI.
   - **Google Workspace CLI (`gws`)**: Hỗ trợ hơn 40 kỹ năng AI Agent, tự động xây dựng giao diện dòng lệnh động từ Google Discovery Service để tương tác với các dịch vụ như Drive, Gmail, Calendar, v.v.
 - **Quản lý bộ nhớ và kỹ năng chuyên biệt**:
-  - **TencentDB Agent Memory** (bài 9): Giải quyết bài toán mất ngữ cảnh bằng cách chuyển đổi hội thoại, tài liệu và mã nguồn thành 4 loại tài sản bộ nhớ dùng chung cho các agent.
+  - **[[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|TencentDB Agent Memory]]** (bài 9): Giải quyết bài toán mất ngữ cảnh bằng cách chuyển đổi hội thoại, tài liệu và mã nguồn thành 4 loại tài sản bộ nhớ dùng chung cho các agent.
   - **[[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|ext-apps]]** (bài 8) & **[[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|MCP Apps]]**: Cung cấp đặc tả và SDK để xây dựng giao diện tương tác (biểu đồ, biểu mẫu, bảng điều khiển) hiển thị trực tiếp (inline) trong các trình chat AI như Claude hoặc ChatGPT. Dự án [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|MCP Apps]] đi kèm 4 kỹ năng tự động hóa để tạo, di chuyển hoặc tích hợp UI vào máy chủ MCP hiện có.
   - **Bộ kỹ năng nội địa k-skill**: Bộ kỹ năng tối ưu cho người dùng Hàn Quốc, cho phép AI Agent thực hiện các tác vụ nội địa như đặt vé tàu SRT/KTX, tra cứu kết quả xổ số, tìm kiếm lưu trữ KakaoTalk trên macOS, kiểm tra tình trạng tắc nghẽn tại Seoul mà không cần thêm lớp API trung gian.
   - **Ứng dụng bảo mật**:
     - **Trail of Bits** (bài 30): Phát hành các kỹ năng kiểm thử hợp đồng thông minh và kiểm tra an toàn GitHub Actions. Đây đồng thời là chợ ứng dụng kỹ năng dành cho Claude Code tập trung vào nghiên cứu bảo mật, phát hiện lỗ hổng và kiểm toán mã nguồn (đặc biệt là bảo mật hợp đồng thông minh trên 6 blockchain khác nhau).
     - **`reverse-skill`** (bài 35): Cung cấp bộ công cụ tự động hóa pentest và dịch ngược mã nguồn dành riêng cho AI Agent.
-    - **`HexStrike AI`** (bài 25): Cung cấp máy chủ MCP bảo mật nâng cao (HexStrike AI MCP Agents) tích hợp hơn 150 công cụ an ninh mạng và 12 agent tự trị phục vụ pentest, săn lỗi nhận thưởng (bug bounty) và giải CTF.
+    - **`HexStrike AI`** (bài 25): Cung cấp máy chủ MCP bảo mật nâng cao (HexStrike AI MCP Agents) tích hợp hơn 150 công cụ an ninh mạng và 12 agent tự trị phục vụ [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]], săn lỗi nhận thưởng (bug bounty) và giải CTF.
 
 ## Nguồn (58)
 - [[2026-09-10_radar_advaitpaliwalfeynman|advaitpaliwal/feynman]] · [link](https://github.com/advaitpaliwal/feynman)

@@ -26,7 +26,7 @@ updated: '2026-09-16'
 ## Điểm chính
 
 - LibreChat v0.8.8-rc3 ra mắt Agent Management API và không gian làm việc đính kèm (attached workspaces) thử nghiệm.
-- Nango hỗ trợ kết nối AI Agent với hơn 1.000 API thông qua các hàm TypeScript và quản lý xác thực tự động.
+- Nango hỗ trợ kết nối [[AI Agent]] với hơn 1.000 API thông qua các hàm TypeScript và quản lý xác thực tự động.
 - ZeroClaw cung cấp hạ tầng trợ lý AI cá nhân tự trị chạy trực tiếp trên máy người dùng bằng một file nhị phân Rust duy nhất.
 - Orca giới thiệu môi trường phát triển tích hợp (ADE) cho phép chạy song song nhiều coding agent (Codex, ClaudeCode) trên các nhánh git riêng biệt.
 - Agent-Native và DeskcommCRM mang đến các khung phát triển ứng dụng agentic kết hợp giao diện người dùng (UI) chuyên biệt.

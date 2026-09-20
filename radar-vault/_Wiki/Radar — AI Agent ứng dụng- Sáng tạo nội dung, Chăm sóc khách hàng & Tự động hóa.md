@@ -25,7 +25,7 @@ updated: '2026-08-03'
 - InkOS ra mắt phiên bản v1.7 hỗ trợ sáng tạo tiểu thuyết, kịch bản đa ngôn ngữ, tích hợp mô hình mã nguồn mở Kimi K2.7.
 - wacrm cung cấp mẫu CRM tự vận hành (self-hostable) cho WhatsApp tích hợp trợ lý phản hồi bằng AI.
 - Postiz là công cụ lập lịch đăng bài mạng xã hội tích hợp AI, thay thế cho Buffer và Hypefury.
-- Chatwoot tích hợp AI Agent mang tên "Captain" để tự động hóa quy trình hỗ trợ khách hàng đa kênh.
+- Chatwoot tích hợp [[AI Agent]] mang tên "Captain" để tự động hóa quy trình hỗ trợ khách hàng đa kênh.
 - Nous Research phát hành [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)|Hermes Agent]], trợ lý AI tự cải tiến kỹ năng thông qua vòng lặp học tập tích hợp.
 
 ## Chi tiết

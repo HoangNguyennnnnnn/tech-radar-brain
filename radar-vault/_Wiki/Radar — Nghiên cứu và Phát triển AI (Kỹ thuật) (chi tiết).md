@@ -35,7 +35,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   **Dữ liệu tổng hợp DP (Differential Privacy) cho suy luận nhân quả**: Đề xuất các "causal workloads" - tập hợp các truy vấn DP được thiết kế xung quanh các moment trực giao được sử dụng bởi các bộ ước lượng nhân quả doubly robust. Phương pháp này cho phép tái tạo dữ liệu tổng hợp thông qua hiệu chuẩn entropy tối đa (maximum-entropy calibration), hỗ trợ phân tích tác động điều trị trung bình (ATE) mà không tốn thêm ngân sách bảo mật vi phân.
 
 *   **[[AI Agent]], Ứng dụng Y tế và An toàn hệ thống:**
-    *   Trong lĩnh vực AI agent, các nghiên cứu tập trung vào việc quản trị hành động thay vì chỉ giám sát suy luận (Institutional Attestation).
+    *   Trong lĩnh vực [[AI Agent]], các nghiên cứu tập trung vào việc quản trị hành động thay vì chỉ giám sát suy luận (Institutional Attestation).
     *   Các công cụ như **NeuraDock Agent** đang mở đường cho việc [[Radar — Ứng dụng AI trong Y tế, Khoa học & Đời sống|ứng dụng AI trong y tế]] và EEG với các quy trình kiểm soát chất lượng nghiêm ngặt.
     *   Các mối đe dọa chuỗi cung ứng phần mềm như chiến dịch **Miasma** vẫn là thách thức lớn đối với các nhà phát triển.
     *   **Actual causality in fault trees**: Nghiên cứu phân tích cây lỗi hệ thống phức tạp dưới góc độ lý thuyết nhân quả thực tế của Halpern & Pearl để trả lời câu hỏi "tại sao hệ thống bị lỗi?", hỗ trợ chẩn đoán sự cố.

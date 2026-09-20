@@ -25,7 +25,7 @@ updated: '2026-08-22'
 
 - [[Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển|Cline]] hoạt động như một coding agent tự chủ dưới dạng SDK, tiện ích mở rộng IDE ([[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]], JetBrains) hoặc CLI.
 - Warp chuyển mình thành môi trường phát triển agentic (agentic development environment) khởi nguồn từ terminal, được tài trợ bởi OpenAI.
-- Goose (thuộc Linux Foundation) là AI agent đa năng chạy cục bộ, hỗ trợ hơn 15 nhà cung cấp mô hình và kết nối qua giao thức MCP.
+- Goose (thuộc Linux Foundation) là [[AI Agent]] đa năng chạy cục bộ, hỗ trợ hơn 15 nhà cung cấp mô hình và kết nối qua giao thức MCP.
 - T3 Code và [[Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent|Nodeterm]] cung cấp giao diện điều khiển trực quan (canvas vô cực, ứng dụng di động) để quản lý nhiều phiên làm việc của agent song song.
 - Desktop Commander MCP mang đến khả năng kiểm soát terminal và chỉnh sửa file trực tiếp cho Claude thông qua giao thức MCP.
 

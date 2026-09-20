@@ -23,7 +23,7 @@ updated: '2026-08-23'
 - Xu hướng xây dựng các nền tảng tự động hóa quy trình (workflow automation) kết hợp giữa giao diện trực quan (low-code/no-code) và viết mã tùy chỉnh.
 - n8n tích hợp sâu các khả năng AI bản địa (native AI), cho phép kết nối linh hoạt với nhiều nhà cung cấp mô hình (OpenAI, Anthropic, Google) và hơn 1500 ứng dụng.
 - Windmill là nền tảng nhà phát triển mã nguồn mở thay thế cho Retool và Temporal, tự động chuyển đổi các đoạn script thành webhook, workflow và giao diện UI.
-- Nakama là nền tảng AI agent được thiết kế riêng cho làm việc nhóm, hỗ trợ phân quyền và tích hợp các kênh liên lạc (Telegram, Discord, WhatsApp).
+- Nakama là nền tảng [[AI Agent]] được thiết kế riêng cho làm việc nhóm, hỗ trợ phân quyền và tích hợp các kênh liên lạc (Telegram, Discord, WhatsApp).
 
 ## Chi tiết
 

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-19
-status: draft
 source_count: 59
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-19
 ---
 
 # Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình — Chi tiết
@@ -15,8 +19,8 @@ source_count: 59
 - **Sự bùng nổ của [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]] Agent**: Các công cụ như OpenClaude (CLI đa nền tảng hỗ trợ OpenAI, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], Ollama), [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Munder Difflin]] (nền tảng desktop điều phối nhiều agent như Claude Code, Grok, Kimi hoạt động đồng thời trên một văn phòng ảo 2D) đang định hình lại cách lập trình viên tương tác với AI.
 - **Giải quyết bài toán bộ nhớ và ngữ cảnh**: [[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|Memvid]] cung cấp lớp bộ nhớ di động, không cần cơ sở dữ liệu dưới dạng file đơn lẻ, lấy cảm hứng từ mã hóa video (Smart Frames), giúp tăng độ chính xác thu hồi thông tin dài hạn (+35% SOTA trên LoCoMo). Dự án `ai-memory` cho phép lập trình viên chuyển đổi mượt mà giữa các agent (ví dụ: tắt Claude Code, bật Codex) mà không mất ngữ cảnh kiến trúc hay các hướng tiếp cận đã thử nghiệm. Atlas đóng vai trò như một hệ thống kiểm soát phiên bản (source control) dành riêng cho agent, cho phép chạy song song nhiều agent và chia sẻ bộ nhớ cục bộ.
 - **Quản lý tài khoản và phân bổ tài nguyên**: Antigravity-Manager (xây dựng bằng Tauri v2 + React) và Cockpit Tools hỗ trợ quản lý, chuyển đổi tài khoản, giám sát hạn ngạch (quota) và chạy đa luồng cho các công cụ như Cursor, Windsurf, Copilot, Gemini-cli. Bộ công cụ `ai-data-extraction` hỗ trợ trích xuất toàn bộ lịch sử chat, ngữ cảnh code và diff từ các trợ lý này để phục vụ huấn luyện ML.
-- **Tối ưu hóa công cụ bổ trợ**: `fff` là SDK tìm kiếm file siêu nhanh chống lỗi chính tả dành cho AI Agent và Neovim, hoạt động nhanh hơn ripgrep/fzf trong các tiến trình chạy dài. CLI-Anything (với CLI-Hub) hướng tới mục tiêu biến mọi phần mềm thành "[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Agent-Native]]" bằng cách tạo ra các giao diện dòng lệnh mà AI Agent có thể dễ dàng thao tác. Awesome [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|DeepSeek]] Agent tổng hợp các hướng dẫn tích hợp mô hình [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]] vào các trợ lý lập trình phổ biến.
-- **Sự phát triển của các CLI Agent**: OpenAI cung cấp **Codex CLI** chạy cục bộ trên máy tính; Google ra mắt **Gemini CLI** mã nguồn mở tích hợp sẵn các công cụ tìm kiếm, thao tác file và hỗ trợ giao thức MCP. Tại Nga, công cụ **Antigravity** (uncloker) giúp người dùng lách rào cản địa lý để sử dụng các chương trình AI Agent của Google mà không cần VPN.
+- **Tối ưu hóa công cụ bổ trợ**: `fff` là SDK tìm kiếm file siêu nhanh chống lỗi chính tả dành cho AI Agent và Neovim, hoạt động nhanh hơn ripgrep/fzf trong các tiến trình chạy dài. CLI-Anything (với CLI-Hub) hướng tới mục tiêu biến mọi phần mềm thành "[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Agent-Native]]" bằng cách tạo ra các giao diện dòng lệnh mà [[AI Agent]] có thể dễ dàng thao tác. Awesome [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|DeepSeek]] Agent tổng hợp các hướng dẫn tích hợp mô hình [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]] vào các trợ lý lập trình phổ biến.
+- **Sự phát triển của các CLI Agent**: OpenAI cung cấp **Codex CLI** chạy cục bộ trên máy tính; Google ra mắt **[[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI** mã nguồn mở tích hợp sẵn các công cụ tìm kiếm, thao tác file và hỗ trợ giao thức MCP. Tại Nga, công cụ **Antigravity** (uncloker) giúp người dùng lách rào cản địa lý để sử dụng các chương trình AI Agent của Google mà không cần VPN.
 - **Quản lý và phân phối kỹ năng (Skills)**:
   - **Skills Manager** là ứng dụng desktop gọn nhẹ giúp quản lý, đồng bộ và tổ chức các kỹ năng của AI Agent trên hơn 50 công cụ lập trình (Claude Code, Cursor, Copilot...).
   - **Build with Claude** hoạt động như một trung tâm khám phá các kỹ năng, lệnh (slash commands), hook và plugin cho hệ sinh thái Claude.
@@ -33,7 +37,7 @@ Các công cụ lập trình đang chuyển dịch mạnh mẽ sang mô hình "A
 Claude Code (6, 17, 55, 56) và các dự án liên quan như [[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]] (6), Agent Skills (37), LibreChat (17), Hyperresearch (56) đang định hình lại cách các nhà phát triển tương tác với AI để viết mã. [[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]] cung cấp 67 kỹ năng chuyên biệt cho các nhà phát triển full-stack. Agent Skills là kho kỹ năng an toàn và đã được xác minh cho các agent lập trình chuyên nghiệp. LibreChat là một bản sao ChatGPT nâng cao với các tính năng agentic. Hyperresearch biến Claude Code thành một agent nghiên cứu sâu. System Prompts Leaks (55) cung cấp các prompt hệ thống bị rò rỉ từ các mô hình AI lớn.
 Atlas (10) cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình, theo dõi thay đổi và truy vấn chúng.
 ZeroClaw (30) là một trợ lý AI cá nhân tự động, có thể triển khai ở bất kỳ đâu.
-PentAGI (48) là hệ thống AI Agent tự động cho các tác vụ kiểm thử thâm nhập.
+[[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]] (48) là hệ thống AI Agent tự động cho các tác vụ kiểm thử thâm nhập.
 [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]] (34) đọc nhật ký phiên AI cục bộ và biến chúng thành thông tin chi tiết có thể hành động, giúp phân tích việc sử dụng trợ lý AI.
 Orca (47) là một "AI Orchestrator" cho phép chạy nhiều agent lập trình song song.
 Agent-Native (54) là một framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp.

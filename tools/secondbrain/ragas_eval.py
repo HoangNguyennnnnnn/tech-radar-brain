@@ -158,7 +158,9 @@ def contexts(vault: Path, question: str, k: int) -> list[str]:
     from . import wiki
 
     pages = wiki.query_context(vault, question, k=k, full_body=True)["pages"][:k]
-    return [f"# {p['title']}\n{p.get('body', '')}"[:CTX_CHARS] for p in pages]
+    # Chỉ trang CÓ THÂN là context thật. Trang hết ngân sách chỉ còn THẺ (outline/links) — đưa vào
+    # thì context_precision bị chia cho những mục rỗng, không phản ánh gì (đo sai chính mình).
+    return [f"# {p['title']}\n{p['body']}"[:CTX_CHARS] for p in pages if p.get("body")]
 
 
 def score_one(ask: Ask, question: str, answer: str, ctxs: list[str],

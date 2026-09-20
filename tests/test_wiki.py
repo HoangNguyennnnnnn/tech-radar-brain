@@ -132,6 +132,24 @@ def test_search_title_boost_prefers_named_page(tmp_path: Path):
     assert hits[0].title == "Vector Database"
 
 
+def test_name_bonus_mentioned_page_is_subject_longest_match_wins():
+    # Golden thật: 'Mem0 ra quyết định gì…' xếp trang Mem0 hạng 5 — tên ngắn chìm trong câu dài
+    # (1/6 từ query). Nhắc ĐỦ tên → sàn _MENTION; tên bị tên dài hơn bao trùm ('RAG' ⊂ 'Agentic
+    # RAG', 'Cryptocurrency' ⊂ alias 'Cryptocurrency Wallet') thì không được sàn.
+    from secondbrain.wiki.retrieval import _MENTION, _name_bonus, _tok
+
+    q = _tok("Mem0 ra quyết định gì khi ghi một fact mới?")
+    mem0, other = _name_bonus(q, [["Mem0"], ["Tool — Memory Evolution"]])
+    assert mem0 == _MENTION and other == 0.0
+    q = _tok("Agentic RAG khác Modular RAG ở kiến trúc nào?")
+    agentic, modular, rag = _name_bonus(q, [["Agentic RAG"], ["Modular RAG"], ["RAG"]])
+    assert agentic == modular == _MENTION and rag < _MENTION
+    q = _tok("What kinds of cryptocurrency wallet exist?")
+    wallet, coin = _name_bonus(q, [["Ví tiền mã hóa", "Cryptocurrency Wallet"], ["Cryptocurrency"]])
+    assert wallet == _MENTION and coin < _MENTION
+    assert _name_bonus([], [["X"]]) == [0.0]
+
+
 def test_search_recency_prior_is_mild(tmp_path: Path):
     # Hai trang liên quan NGANG nhau (cùng thân bài) → trang cập nhật MỚI hơn xếp trên.
     _page(tmp_path, "RAG bản cũ", "Kỹ thuật retrieval augmented generation.", updated="2025-01-01")
@@ -256,6 +274,26 @@ def test_unlink_broken_links_removes_dangling_keeps_valid(tmp_path):
     assert "[[Trang ma]]" not in body and "[[Trang ma|" not in body  # dangling → gỡ
     assert "Trang ma" in body and "cái này" in body                  # giữ chữ (nhãn)
     assert "[[B]]" in body                                            # link hợp lệ GIỮ NGUYÊN
+
+
+def test_fix_links_redirects_name_variants_instead_of_unlinking(tmp_path: Path):
+    # [[Re-ranking]] chỉ viết thiếu '(RAG)', [[Retrieval encoder]] thiếu 's' → NỐI LẠI đúng trang
+    # (trước đây bị gỡ thành chữ, mất cạnh đồ thị đúng). Dangling thật vẫn gỡ; YAML giữ nguyên văn.
+    _page(tmp_path, "Re-ranking (RAG)", "xếp hạng lại.")
+    _page(tmp_path, "Retrieval Encoders", "bộ mã hoá.")
+    _page(tmp_path, "RepLiQA", "benchmark.")
+    a = tmp_path / "_Wiki" / "A.md"
+    a.write_text("---\ntype: concept\nupdated: '2026-07-24'\n---\n# A\n\nXem [[Re-ranking]], "
+                 "[[Retrieval encoder|encoder]], [[RepLiQA (Benchmark)]] và [[Heston model]].",
+                 encoding="utf-8")
+    r = wiki.unlink_broken_links(tmp_path, apply=True)
+    assert r["redirected"] == {"Re-ranking": "Re-ranking (RAG)", "RepLiQA (Benchmark)": "RepLiQA",
+                               "Retrieval encoder": "Retrieval Encoders"}
+    text = a.read_text(encoding="utf-8")
+    assert text.startswith("---\ntype: concept\nupdated: '2026-07-24'\n---")   # YAML nguyên văn
+    assert "[[Re-ranking (RAG)|Re-ranking]]" in text and "[[Retrieval Encoders|encoder]]" in text
+    assert "[[Heston model]]" not in text and "Heston model" in text
+    assert wiki.lint(tmp_path).broken_links == []
 
 
 def test_sanitize_wikilinks_strips_self_and_dangling(tmp_path):
@@ -498,6 +536,63 @@ def test_lint_missing_pages(tmp_path: Path):
     _page(tmp_path, "B", "also [[Mystery]] there")
     rep = wiki.lint(tmp_path)
     assert any("Mystery" in x for x in rep.missing_pages)
+
+
+def test_multiword_link_does_not_match_other_pages_by_shared_initials(tmp_path: Path):
+    # Hồi quy 2026-09-19: [[CoQA dataset]] ('cd') "khớp" alias 'Community detection' ('cd') → lint
+    # giấu link GÃY, wiki_save('CoQA dataset') UPDATE nhầm vào trang Community structure.
+    _page(tmp_path, "Community structure", "cộng đồng.", aliases='["Community detection"]')
+    _page(tmp_path, "RAG", "retrieval augmented generation.")
+    _page(tmp_path, "Artificial Intelligence", "AI.")
+    _page(tmp_path, "Latent", "Xem [[CoQA dataset]], [[Retrieval Augmented Generation]], [[AI]].")
+    assert wiki.lint(tmp_path).broken_links == ["Latent → [[CoQA dataset]]"]
+    assert wiki.resolve_link_target(tmp_path, "CoQA dataset") is None
+    assert wiki.resolve_link_target(tmp_path, "Retrieval Augmented Generation") == "RAG"
+    assert wiki.resolve_link_target(tmp_path, "AI") == "Artificial Intelligence"
+    assert wiki.resolve_action(tmp_path, "CoQA dataset")["action"] == "add"
+
+
+def test_write_page_turns_raw_cites_into_source_urls(tmp_path: Path):
+    # Quy ước 2026-09-20: trang wiki chỉ [[link]] trang wiki. Trích nguồn thô → link URL GỐC
+    # (bấm ra paper, không ra bản copy trong 00_Inbox; đồ thị Obsidian không lẫn nút Inbox).
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True)
+    (inbox / "2026-09-19_arxiv_AWQ.md").write_text(
+        "---\nsource: https://arxiv.org/abs/2306.00978\n---\n# AWQ\n", encoding="utf-8")
+    (inbox / "ghi_tay.md").write_text("---\ncreated: x\n---\n# Ghi tay\n", encoding="utf-8")
+    _page(tmp_path, "GPTQ", "Lượng tử hoá.")
+    body = ("AWQ giữ 1% kênh nổi bật [[2026-09-19_arxiv_AWQ|AWQ §3]]. Ý khác "
+            "[[ghi_tay|sổ tay]]. So với [[GPTQ]] thì khác.")
+    res = wiki.write_page(tmp_path, "AWQ (Activation-aware Weight Quantization)", body,
+                          sources=["2026-09-19_arxiv_AWQ"], page_type="concept")
+    out = vault_io.load_note(res["page"]).body
+    assert "[AWQ §3](https://arxiv.org/abs/2306.00978)" in out       # có URL → link ngoài
+    assert "sổ tay" in out and "[[ghi_tay" not in out                # không URL → chữ thường
+    assert "[[GPTQ]]" in out                                         # link trang wiki: giữ
+    assert "[[2026-09-19_arxiv_AWQ" not in out
+    again = wiki.write_page(tmp_path, "AWQ (Activation-aware Weight Quantization)", out,
+                            sources=["2026-09-19_arxiv_AWQ"], page_type="concept")
+    assert vault_io.load_note(again["page"]).body == out              # idempotent
+
+
+def test_save_page_from_raw_source_is_concept_with_canonical_sources(tmp_path: Path):
+    # Hồi quy 2026-09-19 (Antigravity ingest GPTQ qua wiki_save): trang bị gán `type: note`,
+    # sources để dạng đường dẫn, không summary → lint coi là write-back chat.
+    raw = tmp_path / "00_Inbox" / "2026-09-19_arxiv_GPTQ.md"
+    raw.parent.mkdir(parents=True)
+    raw.write_text("---\ncreated: 2026-09-19\n---\n# GPTQ\n", encoding="utf-8")
+    res = wiki.save_page(tmp_path, "GPTQ", "Lượng tử hoá 3-4 bit.",
+                         sources=["00_Inbox/2026-09-19_arxiv_GPTQ.md"],
+                         summary="PTQ một lần cho LLM, dùng thông tin bậc hai.")
+    meta = vault_io.load_note(res["page"]).meta
+    assert meta["type"] == "concept" and meta["summary"].startswith("PTQ một lần")
+    assert meta["sources"] == ["2026-09-19_arxiv_GPTQ"]     # slug trơn, không wikilink
+    note = wiki.save_page(tmp_path, "Câu trả lời", "Tổng hợp từ chat.")          # không nguồn thô
+    assert vault_io.load_note(note["page"]).meta["type"] == "note"
+    upd = wiki.save_page(tmp_path, "GPTQ", "Chạy OPT-175B trên 1 GPU.",           # trang đã có
+                         sources=["00_Inbox/2026-09-19_arxiv_GPTQ.md"])
+    assert upd["decision"] == "update"
+    assert vault_io.load_note(upd["page"]).meta["sources"] == ["2026-09-19_arxiv_GPTQ"]
 
 
 def test_save_page_then_query_index_first(tmp_path: Path):
@@ -750,6 +845,58 @@ def test_answer_feeds_full_page_not_snippet(tmp_path: Path, monkeypatch):
     assert res["found"] and tail in captured["p"]            # full page tới được LLM
 
 
+def test_answer_widens_wiki_budget_before_digging_raw(tmp_path: Path, monkeypatch):
+    # Bẫy "sửa cái này hỏng cái khác": ngân sách thân trang làm trọng tài chấm THIẾU → answer lội
+    # sang note THÔ (paper toàn văn 50 KB) → tốn hơn lúc chưa cắt. Nay nới ngân sách WIKI trước.
+    for i in range(6):
+        _page(tmp_path, f"RAG {i}", "graphrag " * 300 + ("\n\n## Kết luận\nMỐC_CUỐI" if i else ""))
+    raw = tmp_path / "00_Inbox"
+    raw.mkdir(parents=True, exist_ok=True)
+    (raw / "paper.md").write_text("---\ntags: []\n---\n# Paper\n\n" + "graphrag thô " * 4000,
+                                  encoding="utf-8")
+    wiki.rebuild_index(tmp_path)
+    import secondbrain.llm as llm
+
+    seen: list[str] = []
+    scores = iter(["2", "5"])          # lần 1 (bản cắt) thiếu → lần 2 (bản nới) đủ
+
+    def fake(prompt, **kw):
+        seen.append(prompt)
+        if "Chấm điểm 1–5" in prompt:
+            return next(scores, "5")
+        return "trả lời [[RAG 1]]"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.answer(tmp_path, "graphrag")
+    assert res["found"] and res["raw_fallback"] is False       # KHÔNG phải lội raw
+    assert "graphrag thô" not in seen[-1]                      # note thô không vào prompt
+
+
+def test_answer_clips_raw_notes_in_fallback_prompt(tmp_path: Path, monkeypatch):
+    # Khi BUỘC phải lội raw, mỗi note thô bị chặn (_RAW_LIMIT) — không nhét nguyên paper 50 KB.
+    from secondbrain.wiki.answering import _RAW_LIMIT
+
+    _page(tmp_path, "RAG", "graphrag ngắn.")
+    raw = tmp_path / "00_Inbox"
+    raw.mkdir(parents=True, exist_ok=True)
+    (raw / "paper.md").write_text("---\ntags: []\n---\n# Paper\n\n" + "graphrag thô " * 6000,
+                                  encoding="utf-8")
+    wiki.rebuild_index(tmp_path)
+    import secondbrain.llm as llm
+
+    seen: list[str] = []
+
+    def fake(prompt, **kw):
+        seen.append(prompt)
+        return "1" if "Chấm điểm 1–5" in prompt else "trả lời"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.answer(tmp_path, "graphrag", refine=False)
+    assert res["raw_fallback"] is True
+    assert seen[-1].count("graphrag thô") < 6000               # đã chặn
+    assert len(seen[-1]) < _RAW_LIMIT * 3
+
+
 def test_wiki_and_link_caches_do_not_thrash(tmp_path: Path, monkeypatch):
     # Regression: link cache và wiki cache TÁCH file → gọi find_related KHÔNG xoá vector wiki.
     _page(tmp_path, "GraphRAG", "graph retrieval augmented generation " * 20)
@@ -983,6 +1130,41 @@ def test_lint_traceable_when_source_captured(tmp_path: Path):
     assert not any("real.example" in s for s in rep.untraceable_sources)
 
 
+def test_query_context_spends_body_budget_then_returns_cards(tmp_path: Path):
+    # Đo thật 2026-09-20: trả 12 trang FULL = 12.5k token/câu, mà 39/40 câu đáp án ở trang hạng 1
+    # → tiêu ngân sách từ trang hạng cao xuống; trang còn lại chỉ THẺ (outline + links) để agent
+    # gọi wiki_read khi cần. Nếu không, mỗi câu hỏi nuốt nguyên vault vào context.
+    big = "# T\n\nMở đầu về graphrag.\n\n## Chi tiết\n" + ("graphrag dày. " * 400)
+    for name in ("Alpha", "Beta", "Gamma"):
+        _page(tmp_path, name,
+              big.replace("# T", f"# {name}") + f"\n\n## Liên quan\n- [[{name}X]]\n")
+        _page(tmp_path, f"{name}X", "Trang phụ graphrag.")
+    res = wiki.query_context(tmp_path, "graphrag", k=8, full_body=True, body_budget=7000)
+    got = res["pages"]
+    assert (got[0].get("body") or "").startswith("# ")            # hạng 1: nguyên trang
+    assert sum(len(p.get("body") or "") for p in got) <= 7000     # KHÔNG vượt ngân sách
+    cards = [p for p in got if p.get("body_omitted")]
+    assert cards and all("body" not in p for p in cards)
+    assert any(p["outline"] for p in got)                          # thẻ vẫn nói trang có mục gì
+    assert any(p["links"] for p in got)                            # … và đi tiếp được sang đâu
+    kept = wiki._enrich_page_bodies(tmp_path, got)                 # answer() không được phình lại
+    assert sum(len(p.get("body") or "") for p in kept) <= 7000
+    unlimited = wiki.query_context(tmp_path, "graphrag", k=8, full_body=True, body_budget=0)
+    assert sum(len(p.get("body") or "") for p in unlimited["pages"]) > 7000   # 0 = như cũ
+
+
+def test_fit_body_keeps_intro_and_matching_section(tmp_path: Path):
+    from secondbrain.wiki.retrieval import _fit_body, page_outline
+
+    body = ("# X\n\nĐịnh nghĩa mở đầu.\n\n## Cài đặt\n" + ("cài đặt docker. " * 60)
+            + "\n\n## Đánh giá\n" + ("recall benchmark hotpot. " * 60))
+    assert page_outline(body) == ["Cài đặt", "Đánh giá"]
+    out = _fit_body(body, ["recall", "benchmark"], 1400)
+    assert "Định nghĩa mở đầu" in out and "recall benchmark" in out
+    assert "cài đặt docker" not in out                  # mục không khớp: cắt
+    assert "✂️ Mục chưa hiện" in out and "Cài đặt" in out    # nhưng NÓI RÕ đã cắt gì
+
+
 def test_query_context_tags_coverage_for_gate(tmp_path: Path):
     # D4: query_context gắn coverage + status để LLM cân nhắc độ tin.
     _page(tmp_path, "Solid", "graphrag là gì", source_count=5, status="evergreen")
@@ -1001,6 +1183,27 @@ def test_evolve_neighbors_auto_links_similar(tmp_path: Path, monkeypatch):
     beta = (tmp_path / "_Wiki" / "Beta.md").read_text(encoding="utf-8")
     assert "[[Beta]]" in alpha and "[[Alpha]]" in beta     # nối 2 chiều
     assert "## Liên quan" in alpha
+
+
+def test_evolve_neighbors_needs_two_way_closeness(tmp_path: Path, monkeypatch):
+    # Hồi quy vault thật 2026-09-20: trang AWQ (lượng tử hoá TRỌNG SỐ) bị nối sang 3 trang nén NGỮ
+    # CẢNH (cosine 0.56–0.60 một chiều). Nay cần cosine ≥0.62 VÀ gần nhau HAI CHIỀU (mutual k-NN).
+    vecs = {"AWQ": [1.0, 0.0, 0.0],
+            "GPTQ": [0.95, 0.31, 0.0],          # gần AWQ cả 2 chiều → ĐƯỢC nối
+            "Nén ngữ cảnh": [0.72, 0.0, 0.70],  # ≥0.62 với AWQ, nhưng có 11 trang gần nó hơn
+            "Xa": [0.0, 0.0, 1.0]}              # dưới ngưỡng
+    for t in vecs:
+        _page(tmp_path, t, "noi dung")
+    for i in range(11):                          # cụm sát 'Nén ngữ cảnh' → đẩy AWQ khỏi top-10
+        n = f"Nén {i}"
+        _page(tmp_path, n, "noi dung")
+        vecs[n] = [0.70, 0.02 * (i + 1), 0.71]
+    monkeypatch.setattr(wiki, "_page_vectors",
+                        lambda v, pages: [vecs[p.title] for p in pages])
+    linked = wiki.evolve_neighbors(tmp_path, "AWQ")
+    assert linked == ["GPTQ"]
+    body = (tmp_path / "_Wiki" / "Nén ngữ cảnh.md").read_text(encoding="utf-8")
+    assert "[[AWQ]]" not in body                 # không còn back-link sai
 
 
 # ── Auto-linker thông minh: fuzzy viết tắt/ký hiệu + alias (Todo wiki_save) ──────

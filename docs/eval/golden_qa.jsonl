@@ -17,7 +17,7 @@
 {"question": "Vấn đề pháp lý-đạo đức then chốt của Credit Assignment trong AI Tạo sinh là gì?", "gold_notes": ["Credit Assignment in Generative AI"], "answer": "Làm thế nào để xác định rằng đầu ra của một hệ thống AI tạo sinh được lấy từ nguồn dữ liệu huấn luyện nào, và nên trả công (hoặc ghi công) cho ai.", "type": "single-hop", "status": "draft"}
 {"question": "Hồ sơ chủ nhân (persona) là gì?", "gold_notes": ["Hồ sơ chủ nhân (persona)"], "answer": "Là bản tổng hợp mối quan tâm, cách nghĩ, lĩnh vực và dự án của chủ nhân, được chắt lọc từ chính vault (trang wiki + note thô) rồi tiêm vào mọi câu trả lời.", "type": "single-hop", "status": "draft"}
 {"question": "Transformer là họ kiến trúc mạng nơ-ron dựa trên cơ chế nào?", "gold_notes": ["Transformer (deep learning)"], "answer": "multi-head attention", "type": "single-hop", "status": "draft"}
-{"question": "Theo trang wiki, Hệ chuyên gia (Expert Systems) mô phỏng khả năng ra quyết định của đối tượng nào?", "gold_notes": ["Non-neural network AI"], "answer": "Chuyên gia", "type": "single-hop", "status": "draft"}
+{"question": "Theo trang wiki, Hệ chuyên gia (Expert Systems) mô phỏng khả năng ra quyết định của đối tượng nào?", "gold_notes": ["Expert Systems", "Non-neural network AI"], "answer": "Chuyên gia", "type": "single-hop", "status": "draft"}
 {"question": "Mem0 là kiến trúc bộ nhớ gì cho AI agent?", "gold_notes": ["Mem0"], "answer": "Bộ nhớ dài hạn", "type": "single-hop", "status": "draft"}
 {"question": "Giá trị của Cosine similarity nằm trong khoảng nào?", "gold_notes": ["Cosine similarity"], "answer": "[−1, 1]", "type": "single-hop", "status": "draft"}
 {"question": "Cơ chế 'Nightly Dreaming' trong LLM Wiki được kích hoạt bằng lệnh nào?", "gold_notes": ["Nightly Dreaming (LLM Wiki)"], "answer": "/wiki-dream", "type": "single-hop", "status": "draft"}
@@ -25,3 +25,22 @@
 {"question": "So với RAG cơ bản, Corrective RAG và Self-RAG mỗi loại thêm cơ chế đánh giá/tự-phản-tư nào?", "gold_notes": ["Corrective RAG", "Self-RAG"], "type": "multi-hop", "status": "draft"}
 {"question": "A-MEM và Mem0 tiếp cận việc lưu và cập nhật bộ nhớ agent khác nhau ra sao?", "gold_notes": ["A-MEM (Agentic Memory)", "Mem0"], "type": "multi-hop", "status": "draft"}
 {"question": "Agentic RAG và Modular RAG khác nhau ở điểm cốt lõi nào về kiến trúc?", "gold_notes": ["Agentic RAG", "Modular RAG"], "type": "multi-hop", "status": "draft"}
+# 2026-09-19: +18 câu KHÓ (field "probe"): hỏi bằng ALIAS/tiếng Việt/tiếng Anh, diễn đạt lại không nêu tên, đa-hop — bộ cũ gần như câu nào cũng nêu thẳng tên trang.
+{"question": "Kỹ thuật CoT giúp LLM trả lời chính xác hơn nhờ điều gì?", "gold_notes": ["Chain-of-Thought"], "type": "single-hop", "status": "draft", "probe": "alias"}
+{"question": "Sinh tăng cường truy hồi hoạt động theo pipeline nào?", "gold_notes": ["Retrieval Augmented Generation"], "type": "single-hop", "status": "draft", "probe": "alias-vi"}
+{"question": "Trong MoE, bộ định tuyến làm nhiệm vụ gì?", "gold_notes": ["Mixture of Experts"], "type": "single-hop", "status": "draft", "probe": "alias"}
+{"question": "Viết lại truy vấn giúp cải thiện kết quả truy hồi ra sao?", "gold_notes": ["Query Rewriting (RAG)"], "type": "single-hop", "status": "draft", "probe": "alias-vi"}
+{"question": "Hiệu ứng giãn cách nói gì về cách ôn tập hiệu quả?", "gold_notes": ["Spacing effect"], "type": "single-hop", "status": "draft", "probe": "alias-vi"}
+{"question": "What kinds of cryptocurrency wallet exist for storing crypto assets?", "gold_notes": ["Ví tiền mã hóa"], "type": "single-hop", "status": "draft", "probe": "alias-en"}
+{"question": "Lượng tử hóa sau huấn luyện khác quantization-aware training ở điểm nào?", "gold_notes": ["Post-Training Quantization"], "type": "single-hop", "status": "draft", "probe": "alias-vi"}
+{"question": "Phương pháp nào nén mô hình 175 tỷ tham số xuống 3-4 bit chỉ trong vài giờ GPU?", "gold_notes": ["GPTQ"], "type": "single-hop", "status": "draft", "probe": "paraphrase"}
+{"question": "Cache-Augmented Generation thay thế việc truy hồi bằng cách nào?", "gold_notes": ["Cache-Augmented Generation (CAG)"], "type": "single-hop", "status": "draft", "probe": "alias"}
+{"question": "Vì sao mô hình ngôn ngữ đôi khi bịa ra thông tin nghe có vẻ hợp lý nhưng sai?", "gold_notes": ["Hallucination (LLM)"], "type": "single-hop", "status": "draft", "probe": "paraphrase"}
+{"question": "2FA yêu cầu những gì để xác minh danh tính người dùng?", "gold_notes": ["Xác thực 2 lớp"], "type": "single-hop", "status": "draft", "probe": "alias"}
+{"question": "LLM hay bỏ sót thông tin nằm ở giữa một ngữ cảnh dài — hiện tượng này là gì?", "gold_notes": ["Lost in the Middle Problem"], "type": "single-hop", "status": "draft", "probe": "paraphrase"}
+{"question": "Kỹ thuật tinh chỉnh nào chỉ thêm các ma trận hạng thấp vào trọng số của LLM?", "gold_notes": ["LoRA (Low-Rank Adaptation)"], "type": "single-hop", "status": "draft", "probe": "paraphrase"}
+{"question": "Lý thuyết nào cho rằng hồi hải mã đóng vai trò chỉ mục để tái tạo ký ức?", "gold_notes": ["Hippocampal Memory Indexing Theory"], "type": "single-hop", "status": "draft", "probe": "paraphrase-vi"}
+{"question": "SBERT tạo vector cho cả câu bằng cách nào?", "gold_notes": ["Sentence-BERT"], "type": "single-hop", "status": "draft", "probe": "alias"}
+{"question": "Vanilla RAG gồm những bước nào?", "gold_notes": ["Naive RAG"], "type": "single-hop", "status": "draft", "probe": "alias"}
+{"question": "GPTQ mở rộng phương pháp lượng tử bậc hai nào, và phương pháp gốc đó tốn chi phí tính toán bao nhiêu?", "gold_notes": ["GPTQ", "Optimal Brain Quantization (OBQ)"], "type": "multi-hop", "status": "draft", "probe": "multi-hop"}
+{"question": "Khi chạy OPT-175B 3-bit trên một GPU, bộ nhớ đệm Key-Value chiếm thêm bao nhiêu và nó dùng để làm gì?", "gold_notes": ["GPTQ", "KV Cache"], "type": "multi-hop", "status": "draft", "probe": "multi-hop"}

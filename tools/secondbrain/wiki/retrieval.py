@@ -25,6 +25,88 @@ from .pages import _alias_map, safe_title, title_resolver
 from .privacy import is_sensitive_note
 from .text import _bm25_scores, _norm_name, _page_age_days, _recency_score, _tok, coverage_label
 
+_MENTION = 0.5          # sàn title_bonus khi query nhắc ĐỦ tên/alias trang (× title_weight)
+_BODY_BUDGET = 12_000   # ký tự thân trang trả về mỗi lượt query (~3.7k token) — xem query_context
+_MIN_CHUNK = 1_200      # dưới mức này thì cắt tiếp vô nghĩa → trả THẺ thay vì mẩu vụn
+_HEADING_RE = re.compile(r"^(#{2,4})\s+(.+)$", re.M)
+
+
+def _sections(body: str) -> list[tuple[str, str]]:
+    """Tách thân trang theo heading `##`/`###`: [(tiêu đề mục, nguyên văn mục)]; mục đầu tiêu đề
+    rỗng = phần mở đầu (định nghĩa khái niệm — luôn giữ khi cắt)."""
+    pos = [(m.start(), m.group(2).strip()) for m in _HEADING_RE.finditer(body)]
+    if not pos:
+        return [("", body)]
+    out = [("", body[:pos[0][0]])]
+    out += [(h, body[s:(pos[i + 1][0] if i + 1 < len(pos) else len(body))])
+            for i, (s, h) in enumerate(pos)]
+    return [(h, t) for h, t in out if t.strip()]
+
+
+def page_outline(body: str) -> list[str]:
+    """Danh sách tiêu đề mục — 'mục lục' cho thẻ trang (agent biết trang có gì mà gọi wiki_read)."""
+    return [h for h, _ in _sections(body) if h]
+
+
+def _section_score(text: str, q_set: set[str]) -> float:
+    """MẬT ĐỘ từ-query trong mục (không dùng BM25: 1 trang chỉ vài mục → term có ở 1/2 mục cho
+    idf=0, mọi điểm bằng nhau và việc chọn mục thành ngẫu nhiên theo thứ tự)."""
+    toks = _tok(text)
+    if not toks or not q_set:
+        return 0.0
+    hit = sum(1 for t in toks if t in q_set)
+    return hit / (len(toks) ** 0.5)      # chuẩn hoá độ dài → mục ngắn mà đúng không bị lép
+
+
+def _cut(text: str, limit: int) -> str:
+    """Cắt còn ≤ `limit` ký tự, dừng ở ranh giới đọc được (dòng → câu → từ) gần cuối cửa sổ."""
+    if len(text) <= limit:
+        return text
+    window = text[:max(0, limit - 3)]              # chỗ cho '…' → kết quả KHÔNG vượt `limit`
+    for sep in ("\n", ". ", " "):
+        i = window.rfind(sep)
+        if i > limit * 0.6:                 # ranh giới quá sớm → thử ranh giới mịn hơn
+            return window[:i].rstrip() + "\n…\n"
+    return window.rstrip() + "\n…\n"
+
+
+def _fit_body(body: str, q_terms: list[str], budget: int) -> str:
+    """Giữ phần mở đầu + các MỤC khớp query nhất, vừa `budget` ký tự; ghi rõ mục nào chưa hiện."""
+    secs = _sections(body)
+    intro = secs[0][1].strip() if secs and secs[0][0] == "" else ""
+    rest = [s for s in secs if s[0]]
+    if not rest:
+        return body[:budget]
+    q_set = set(q_terms)
+    budget -= 44 + sum(len(h) for h, _ in rest)    # chỗ cho dòng '✂️ Mục chưa hiện: …'
+    scores = [_section_score(t, q_set) for _, t in rest]
+    order = sorted(range(len(rest)), key=lambda j: (scores[j], -j), reverse=True)
+    if scores[order[0]] <= 0:                       # không mục nào khớp → giữ thứ tự gốc
+        order = list(range(len(rest)))
+    kept: dict[int, str] = {}
+    used = len(intro)
+    for n, i in enumerate(order):
+        text = rest[i][1]
+        if scores[i] <= 0 and kept:                 # đã có mục khớp → thôi nhồi mục lạc đề
+            break
+        if used + len(text) <= budget:
+            kept[i] = text
+            used += len(text)
+        elif n == 0 and budget - used > 200:
+            # Mục KHỚP NHẤT không vừa → CẮT BỚT nó, đừng thay bằng mục không liên quan (greedy
+            # knapsack từng giữ mục 'Cài đặt' và bỏ 'Đánh giá' đúng chủ đề — test hồi quy).
+            kept[i] = _cut(text, budget - used)
+            used = budget
+    body_out = intro + "\n\n" + "".join(kept[i] for i in sorted(kept))
+    if (miss := [rest[i][0] for i in range(len(rest)) if i not in kept]):
+        body_out += f"\n\n> ✂️ Mục chưa hiện (gọi `wiki_read` nếu cần): {' · '.join(miss)}\n"
+    return body_out.strip()
+
+
+def _fit_body_capped(body: str, q_terms: list[str], budget: int) -> str:
+    """`_fit_body` + chặn cứng: KHÔNG trả dài hơn `budget` (ngân sách phải đúng là ngân sách)."""
+    return _cut(_fit_body(body, q_terms, budget), budget)
+
 
 @dataclass
 class SearchHit:
@@ -34,8 +116,43 @@ class SearchHit:
     snippet: str
 
 
+def _names(p: Note) -> list[str]:
+    """TÊN của trang: tiêu đề + `aliases` (bản dịch Việt/Anh, viết tắt, tên thường gọi)."""
+    al = p.meta.get("aliases") or []
+    al = [al] if isinstance(al, str) else al
+    return [p.title, *(str(a) for a in al if str(a).strip())]
+
+
+def _name_bonus(q_terms: list[str], names: list[list[str]]) -> list[float]:
+    """Thưởng khớp TÊN ∈ [0,1] mỗi trang (`names[i]` = tiêu đề + alias trang i).
+
+    Tỷ lệ từ query (đã bỏ stopword) nằm trong tên khớp nhất — hỏi 'CoT', 'Sinh tăng cường truy
+    hồi' cũng trúng trang. Query NHẮC ĐỦ 1 tên ('Mem0 ra quyết định gì…') → trang đó là CHỦ THỂ:
+    sàn `_MENTION`, tên ngắn không chìm trong câu dài. Longest-match như T0 wikilink: tên bị tên
+    KHÁC dài hơn cũng được nhắc bao trùm ('RAG' ⊂ 'Agentic RAG') không tính → trang chung không
+    hưởng."""
+    q = set(q_terms)
+    if not q:
+        return [0.0] * len(names)
+    toks = [[frozenset(_tok(nm)) for nm in ns] for ns in names]
+    said = {t for ts in toks for t in ts if t and t <= q}
+    said = {t for t in said if not any(t < u for u in said)}
+    return [max(max((len(q & t) for t in ts), default=0) / len(q),
+                _MENTION if said.intersection(ts) else 0.0) for ts in toks]
+
+
+def _search_text(p: Note) -> str:
+    """Văn bản BM25 của trang: tên + `summary` + thân. Trước chỉ tiêu đề + thân → hỏi bằng
+    alias/bản dịch ('Sinh tăng cường truy hồi' → trang RAG) hụt dù alias đã khai báo."""
+    return " ".join([*_names(p), str(p.meta.get("summary") or ""), p.body])
+
+
 def _emb_text(p: Note) -> str:
-    return f"{p.title}\n{p.body[:500]}"
+    """Văn bản embed trang: tên + summary (câu mô tả cô đọng) + đầu thân (bỏ H1 lặp tiêu đề).
+    Trước chỉ `tiêu đề + 500 ký tự đầu thân` — bỏ phí summary/aliases đã điền đủ."""
+    body = re.sub(r"^#\s+.*\n+", "", p.body.lstrip(), count=1)
+    parts = (" · ".join(_names(p)), str(p.meta.get("summary") or "").strip(), body[:500])
+    return "\n".join(x for x in parts if x)
 
 
 def _page_vectors(vault: str | Path, pages: list[Note]) -> list[list[float]]:
@@ -171,7 +288,7 @@ def search(
     if not pages:
         return []
 
-    docs = [_tok(f"{p.title} {p.body}") for p in pages]
+    docs = [_tok(_search_text(p)) for p in pages]
     n = len(pages)
     q_terms = _tok(query)
     bm25 = _bm25_scores(docs, q_terms)
@@ -198,12 +315,8 @@ def search(
 
     bn, cn = _norm(bm25), _norm(cos)
 
-    # Precision: khớp TIÊU ĐỀ = tín hiệu "đúng trang" mạnh (tên concept). Tỷ lệ từ query (đã bỏ
-    # stopword) xuất hiện trong tiêu đề. title>0 ⟹ bm25>0 → không tự surface trang 0-liên-quan.
-    q_set = set(q_terms)
-    title_bonus = [
-        len(q_set & set(_tok(p.title))) / len(q_set) if q_set else 0.0 for p in pages
-    ]
+    # Precision: khớp TÊN = tín hiệu "đúng trang" mạnh. Tên ⊂ docs BM25 ⟹ bonus>0 kéo theo bm25>0.
+    title_bonus = _name_bonus(q_terms, [_names(p) for p in pages])
     today = datetime.date.today()
     rec = [_recency_score(_page_age_days(p, today)) for p in pages]
 
@@ -263,12 +376,16 @@ def _link_graph(pages: list[Note]) -> dict[str, set[str]]:
 def query_context(
     vault: str | Path, question: str, k: int = 8, *, full_body: bool = False,
     graph_hops: int = 1, neighbor_budget: int = 4, exclude_sensitive: bool = True,
-    rerank: bool = False,
+    rerank: bool = False, body_budget: int = _BODY_BUDGET,
 ) -> dict:
     """Truy hồi cho answer/MCP/web: hybrid search xếp hạng → index.md BÙ trang search sót → 1-hop.
 
-    `full_body=True`: kèm TOÀN BỘ thân trang (không cắt) — để LLM tổng hợp đọc FULL PAGE chứ
-    không phải snippet 200 ký tự (đúng pattern Karpathy LLM-Wiki).
+    `full_body=True`: kèm thân trang để LLM tổng hợp đọc FULL PAGE chứ không phải snippet 200 ký
+    tự (pattern Karpathy LLM-Wiki) — nhưng theo NGÂN SÁCH `body_budget` ký tự, tiêu từ trang hạng
+    cao xuống (`0` = không giới hạn, hành vi cũ). Hết ngân sách: trang còn lại chỉ trả THẺ (title +
+    snippet + `outline` các mục + `links`) kèm `body_omitted=True` → agent gọi `wiki_read` khi thật
+    sự cần. Đo golden 40 câu: 12.197 → 4.234 token/câu (−65%), đáp án vẫn nằm trong payload 40/40
+    (39/40 câu đáp án ở NGAY trang hạng 1) — trả 12 trang đầy đủ là trả thừa, không phải trả đúng.
     `graph_hops=1`: thêm wikilink/backlink 1-hop từ trang direct, có budget riêng.
     """
     all_pages = iter_wiki_pages(vault)
@@ -329,6 +446,8 @@ def query_context(
     ordered = direct + graph_added
     log_event(vault, "query", question[:80])
     snip = {h.title: h.snippet for h in hits}
+    q_tok = _tok(question)               # list (không dùng lại tên q_terms = set ở phần index trên)
+    left = body_budget if body_budget > 0 else None      # None = không giới hạn (hành vi cũ)
     pages: list[dict] = []
     for t in ordered:
         note = page_by_title.get(t)
@@ -343,12 +462,26 @@ def query_context(
             "status": str(note.meta.get("status", "")),
         }
         if full_body:
-            entry["body"] = note.body
+            # Thẻ (outline/links) CHỈ ở đường đọc-thân: `wiki_query` chạy k=100 chỉ cần snippet —
+            # gắn mục lục cho 100 trang thì tiết kiệm chỗ này lại tiêu chỗ khác.
+            entry["outline"] = page_outline(note.body)     # trang này có những mục nào
+            entry["links"] = outgoing.get(t, [])[:12]      # … và đi tiếp được sang đâu
+            if left is None or len(note.body) <= left:
+                entry["body"] = note.body
+                left = None if left is None else left - len(note.body)
+            elif left >= _MIN_CHUNK:
+                entry["body"] = _fit_body_capped(note.body, q_tok, left)
+                entry["body_trimmed"] = True
+                left = 0
+            else:
+                entry["body_omitted"] = True             # chỉ còn thẻ → wiki_read nếu cần
         pages.append(entry)
     return {
         "question": question,
         "found": bool(ordered),
-        "index_matches": index_matches,
+        # Trả TỐI ĐA 20 tên: đây là tín hiệu YẾU (trùng âm tiết dòng catalog) chỉ để client biết
+        # "còn trang nào nữa"; đo thật trung bình 4.662 ký tự/câu (đỉnh 10.549) = 18% payload.
+        "index_matches": index_matches[:20],
         "pages": pages,
     }
 
@@ -357,9 +490,16 @@ def _enrich_page_bodies(
     vault: str | Path, pages: list[dict], *, direct_limit: int | None = None,
     other_limit: int | None = None,
 ) -> list[dict]:
-    """Nạp lại thân trang đầy đủ (không cắt — ``*_limit=None``)."""
+    """Nạp lại thân trang đầy đủ (không cắt — ``*_limit=None``).
+
+    TÔN TRỌNG ngân sách của `query_context`: trang đã bị cắt/bỏ thân (`body_trimmed`/`body_omitted`)
+    thì GIỮ NGUYÊN — nếu không, `answer()` nạp lại full body và ngân sách thành vô nghĩa.
+    """
     out: list[dict] = []
     for p in pages:
+        if p.get("body_trimmed") or p.get("body_omitted"):
+            out.append(p)
+            continue
         title = p.get("title") or ""
         pf = wiki_dir(vault) / f"{safe_title(title)}.md"
         lim = direct_limit if p.get("retrieval_reason") == "direct" else other_limit

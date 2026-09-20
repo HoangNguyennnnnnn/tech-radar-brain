@@ -398,6 +398,7 @@ def bench_public(*, n: int = 200, k: int = 5, sets: str = "") -> dict:
     `sets`: chọn bộ chạy (vd "tydiqa-ja" để A/B embedder không tốn lại cả EN+VI).
     """
     from . import embeddings, wiki
+    from .wiki.retrieval import _name_bonus
 
     keys = [s.strip() for s in sets.split(",") if s.strip()] or list(_BENCH_SETS)
     bad = [x for x in keys if x not in _BENCH_SETS]
@@ -411,7 +412,7 @@ def bench_public(*, n: int = 200, k: int = 5, sets: str = "") -> dict:
         titles = [corpus[i][0] for i in ids]
         texts = [f"{corpus[i][0]} {corpus[i][1]}" for i in ids]
         docs_toks = [wiki._tok(t) for t in texts]
-        title_toks = [set(wiki._tok(t)) for t in titles]
+        title_names = [[t] for t in titles]
         import os as _os
 
         # Lô nhỏ chống nổ RAM (gặp THẬT 2 lần: lô 128 → numpy MemoryError; model 0.6B
@@ -443,10 +444,9 @@ def bench_public(*, n: int = 200, k: int = 5, sets: str = "") -> dict:
         for qi in range(len(queries)):
             gold = set(golds[qi])
             q_terms = wiki._tok(queries[qi])
-            q_set = set(q_terms)
             cos = (dmat @ qmat[qi]).tolist()
             bm = _bm25_scores(docs_toks, q_terms, prep)
-            tb = [len(q_set & tt) / len(q_set) if q_set else 0.0 for tt in title_toks]
+            tb = _name_bonus(q_terms, title_names)             # CÙNG hàm wiki.search dùng
 
             def _norm(xs: list[float]) -> list[float]:
                 lo, hi = min(xs), max(xs)

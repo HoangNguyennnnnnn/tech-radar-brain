@@ -33,6 +33,8 @@ def _recent_activity_block(vault: str | Path, *, log_n: int = 15, pages_n: int =
 
 
 # Câu follow-up muốn ĐÀO SÂU → luôn thử RAW dù judge wiki đã ≥ threshold.
+_WIDE_BUDGET = 36_000   # nới ngân sách wiki khi trọng tài nói thiếu (3× mặc định) — xem answer()
+_RAW_LIMIT = 8_000      # tối đa mỗi note THÔ đưa vào prompt fallback (paper toàn văn ~50 KB)
 _DEEPER_MARKERS = (
     "cụ thể", "chi tiết hơn", "giải thích sâu", "đào sâu", "nói rõ hơn", "thêm số liệu",
     "more detail", "elaborate", "explain more", "go deeper", "deep dive", "be specific",
@@ -234,6 +236,23 @@ def answer(
 
     raw_hits: list[dict] = []
     used_fallback = False
+    # Wiki bị CẮT theo ngân sách mà trọng tài nói "chưa đủ" → NỚI NGÂN SÁCH WIKI trước (rẻ, local,
+    # đúng tầng) rồi chấm lại 1 lần; chỉ khi vẫn thiếu mới lội RAW. Nếu không, mỗi lần cắt bớt lại
+    # đẩy sang nhánh raw (note arXiv toàn văn 50 KB) → tiết kiệm chỗ này, tiêu gấp mấy chỗ kia.
+    if (raw_fallback and not force_raw and wiki_score < suff_threshold
+            and any(p.get("body_trimmed") or p.get("body_omitted") for p in pages)):
+        wide = query_context(vault, retrieval_q, k=k, full_body=True, rerank=rerank,
+                             body_budget=_WIDE_BUDGET)["pages"]
+        wide_src = "\n\n".join(_hdr(p) for p in wide)
+        if len(wide_src) > len(wiki_src):
+            try:
+                wide_score = _w._judge_answerable(wide_src, question, on_parse_fail=3)
+            except Exception:  # noqa: BLE001
+                wide_score = wiki_score
+            if wide_score > wiki_score:
+                pages, wiki_src, wiki_score = wide, wide_src, wide_score
+                if activity:
+                    wiki_src = f"{activity}\n\n{wiki_src}"
     if raw_fallback and (wiki_score < suff_threshold or not pages or force_raw):
         prefer: list[str] = []
         # force_raw = "đào sâu CÙNG chủ đề" → sources của trang đang bàn là manh mối DUY NHẤT
@@ -247,6 +266,7 @@ def answer(
                     prefer.extend(load_note(pf).meta.get("sources") or [])
         raw_hits = search_raw(
             vault, question, k=max(5, k // 2), prefer_sources=prefer,
+            body_limit=_RAW_LIMIT,     # note thô có thể là paper TOÀN VĂN 50 KB → chặn từng note
         )
         if raw_hits:
             used_fallback = True

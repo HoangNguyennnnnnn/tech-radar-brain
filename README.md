@@ -115,7 +115,7 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 ## Hiệu quả & chi phí
 
 - **Truy hồi** (`sb eval qa`, đường production `query_context`, 40 câu golden gồm 18 câu khó hỏi bằng bản dịch/viết tắt/tên ngắn): trang đúng đứng **top-1 95.0% · top-3 100%** (MRR 0.971, trước đợt tối ưu 80.0%) — [report.md](docs/eval/report.md), [bench-name-bonus.md](docs/eval/bench-name-bonus.md).
-- **Câu trả lời** (`sb eval ragas`, RAGAS native): answer_rate **1.0** · faithfulness **1.0** · answer relevancy **0.819** (= 89% trần đo được 0.92 của embedding) · context precision **0.813** · context recall **0.933** ([ragas-report.md](docs/eval/ragas-report.md)).
+- **Câu trả lời** (`sb eval ragas`, RAGAS native, 20 câu): answer_rate **1.0** · faithfulness **0.982** · answer relevancy **0.817** (= 88% trần đo được 0.929 của embedding) · context precision **0.856** · context recall **1.000** ([ragas-report.md](docs/eval/ragas-report.md)). Đo SAU khi cắt ngữ cảnh theo ngân sách: context tốt lên (precision 0.813→0.856, recall 0.933→1.000) trong khi trả lời giữ chất.
 - **Wiki vs naive RAG** (đo 2026-07, code baseline đã gỡ — xem git history): compiled wiki **95.7%** vs naive RAG **34.8%** recall@8, kể cả khi naive dùng hybrid + reranker → gap là *paradigm*. Bench công khai HotpotQA/XQuAD/JSQuAD ở [eval/](docs/eval/).
 - **Token:** chỉ `ingest` tốn LLM; ledger bỏ qua nguồn không đổi; embedding local $0.
 - Chi tiết: `sb wiki measure --report` · `uv run python scripts/bench_wiki_scale.py`.

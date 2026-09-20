@@ -130,9 +130,12 @@ trùng giữa các lô (chủ đề mới giờ vào index ngay) · parser radar
   trang có gì mà xin tiếp. Hai lỗi thiết kế bắt được khi làm: chọn mục bằng BM25 cho idf=0 khi trang chỉ có 2
   mục (điểm bằng nhau → chọn bừa) → đổi sang mật độ từ-khoá; greedy knapsack giữ mục lạc đề khi mục đúng không
   vừa ngân sách → nay CẮT BỚT mục đúng thay vì thay bằng mục sai. Cả hai có test hồi quy.
-- ⚠️ Số RAGAS `context_precision/recall` trong README/AGENTS đo bằng payload CŨ (trang đầy đủ) → cần chạy lại
-  `sb eval ragas` để cập nhật (tốn ~5 LLM call/câu). RAGAS nay chỉ lấy trang CÓ THÂN làm context (thẻ rỗng
-  không phải context — đưa vào thì tự làm sai `context_precision`).
+- RAGAS chạy lại trên payload ĐÃ cắt (2026-09-20, 20 câu): answer_rate 1.000 · faithfulness **0.982** ·
+  answer_relevancy 0.817 (88% trần 0.929) · context_precision **0.856** (trước 0.813) · context_recall **1.000**
+  (trước 0.933). Tức cắt ngữ cảnh làm context TỐT LÊN (ít đoạn lạc đề hơn) mà câu trả lời không kém đi.
+  faithfulness 0.982 đến từ ĐÚNG 1 câu (Hermes Agent) do generator thêm vế "(hoặc AI Hermes)" nguồn không nói —
+  lỗi diễn đạt, không phải do thiếu ngữ cảnh (context của câu đó đầy đủ, không có dấu `✂️`). Câu "giá cổ phiếu
+  ngày mai" bị TỪ CHỐI đúng → faithfulness N/A theo thiết kế. RAGAS nay chỉ lấy trang CÓ THÂN làm context.
 
 **Soát hồi quy đợt 6 (bắt 4 tác dụng phụ, tất cả đã sửa + có test):**
 1. **`evolve_neighbors` chậm 50 GIÂY** trên radar-vault (1.361 trang): luật mutual k-NN chạy `embeddings.cosine`

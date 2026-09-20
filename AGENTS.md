@@ -118,9 +118,10 @@ $env:SB_VAULT_PATH="radar-vault"; uv run sb radar dedupe         # lệnh radar 
 ## 7. Trạng thái & việc còn mở (cập nhật 2026-09-19, đợt 4 "vault dễ query nhất")
 **Số đo hiện tại:** `sb eval qa` (40 câu = 22 cũ + 18 câu KHÓ `probe`) recall 87.5% @1 · 100% @3/@5/@8; hạng
 trang-gold đầu tiên @1 95.0% · MRR 0.971 (trước đợt 4: 80.0% · 0.870 — docs/eval/bench-name-bonus.md) ·
-`sb eval ragas` (đo trước đợt dọn cuối) answer_rate 1.00 · faithfulness 1.00 · answer_relevancy 0.819 (= 89% trần
-0.920) · context_precision 0.813 · context_recall 0.933. Gate: 1814 trang, 0 link gãy/YAML hỏng/deep-link gãy.
-436 test xanh. Vault cá nhân: 0 link thân→`00_Inbox`, 0 `sources` dạng wikilink (§quy ước wiki-chỉ-link-wiki). Lint cả 2 vault: 0 orphan · 0 link gãy · 0 thiếu aliases/summary · 0 note nhạy cảm oan. `sb wiki
+`sb eval ragas` (2026-09-20, 20 câu, ĐÃ đo trên payload có ngân sách) answer_rate 1.00 · faithfulness 0.982 ·
+answer_relevancy 0.817 (= 88% trần 0.929) · context_precision 0.856 · context_recall 1.000 — cắt ngữ cảnh làm
+context tốt LÊN (precision 0.813→0.856, recall 0.933→1.000), chất lượng trả lời giữ nguyên. Gate: 1828 trang,
+0 link gãy/YAML hỏng/deep-link gãy. 441 test xanh. Vault cá nhân: 0 link thân→`00_Inbox`, 0 `sources` dạng wikilink (§quy ước wiki-chỉ-link-wiki). Lint cả 2 vault: 0 orphan · 0 link gãy · 0 thiếu aliases/summary · 0 note nhạy cảm oan. `sb wiki
 repair` cả 2 vault = 0 việc. Còn (cần NGƯỜI): 6 trang khái niệm tự sinh 0 nguồn (liệt kê ở `Bản đồ — Khái niệm tự
 xây từ radar`) + 6 trang write-back `draft` ở vault cá nhân.
 

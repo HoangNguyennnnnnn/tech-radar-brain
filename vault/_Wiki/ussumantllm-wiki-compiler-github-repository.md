@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud|2026-06-20 GitHub - ussumantllm-wiki-compiler
-  Claud]]'
+sources: ["2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud"]
 status: draft
 tags:
 - type/concept
@@ -23,7 +21,7 @@ Kho lưu trữ mã nguồn ussumantllm-wiki-compiler-github-repository (tác gi�
 [[LLM Wiki Compiler]] hiện thực hóa Andrej Karpathy's LLM [[Knowledge base]] pattern, cho phép các mô hình ngôn ngữ lớn biên soạn dữ liệu thô thành định dạng wiki markdown hỗ trợ thao tác dòng lệnh (CLI) và trình xem [[Obsidian]] 5. Khác với các hệ thống cũ như Google Code Wiki, công cụ này yêu cầu zero cơ sở hạ tầng vì hoạt động hoàn toàn như một plugin của [[Claude Code]] 25.
 
 Các phiên bản cải tiến chính bao gồm:
-- **Phiên bản v2.0**: Bổ sung [[Codebase Mode]], tính năng tự động nhận diện thông qua lệnh `/wiki-init`, cùng giao diện canvas tương tác trực quan cho biểu đồ tri thức 4, 12.
+- **Phiên bản v2.0**: Bổ sung Codebase Mode, tính năng tự động nhận diện thông qua lệnh `/wiki-init`, cùng giao diện canvas tương tác trực quan cho biểu đồ tri thức 4, 12.
 - **Phiên bản v2.1**: Giới thiệu metadata plugin tương thích với Codex, quy trình làm việc theo hướng kỹ năng (skill-first Codex workflows), và công cụ hỗ trợ ngữ cảnh phiên làm việc chung (shared session context helper) 3.
 
 Manifest plugin của Codex được đặt tại đường dẫn `plugin/.codex-plugin/plugin.json`, trong khi metadata thị trường cục bộ nằm tại `.agents/plugins/marketplace.json` 8.

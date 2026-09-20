@@ -1,13 +1,5 @@
 ---
-aliases:
-- AI Agent
-- LibreChat
-- Nango
-- ZeroClaw
-- Orca
-- Agent-Native
-- DeskcommCRM
-- Microsandbox
+aliases: ["LibreChat", "Nango", "ZeroClaw", "Orca", "Agent-Native", "DeskcommCRM", "Microsandbox"]
 source_count: 11
 status: draft
 tags:

@@ -3,9 +3,7 @@ aliases:
 - Non-neural artificial intelligence
 - Non-neuronal algorithmic rule
 source_count: 1
-sources:
-- '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
-  Breaking Away fr]]'
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr"]
 status: draft
 summary: Khảo sát các phương pháp AI phi mạng neural tập trung vào tính giải thích
   được và hiệu quả tài nguyên thay vì các mô hình deep learning.

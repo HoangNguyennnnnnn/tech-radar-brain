@@ -1,15 +1,13 @@
 ---
 source_count: 3
-sources:
-- 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
-- '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
-  Breaking Away fr]]'
-- '[[Knowledge_base|Knowledge base]]'
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr", "Knowledge_base"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Expert Systems là nhánh AI mô phỏng khả năng ra quyết định của chuyên gia con người thông qua cơ sở tri thức và động cơ suy luận logic."
+aliases: ["Hệ chuyên gia"]
 ---
 
 # Expert Systems

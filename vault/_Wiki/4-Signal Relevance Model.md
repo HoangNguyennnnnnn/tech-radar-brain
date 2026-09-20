@@ -1,9 +1,7 @@
 ---
 type: concept
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr|2026-06-20 GitHub - nashsullm
-  wiki LLM Wiki is a cr]]'
+sources: ["2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr"]
 status: draft
 tags:
 - type/concept
@@ -39,11 +37,11 @@ Mô hình tính toán độ liên quan 4 tín hiệu và thuật toán phân c�
 | **Type Affinity** | Điểm thưởng bổ sung cho các trang thuộc cùng một loại phân loại | $1.0$ (bonus) 25 |
 
 ## Phát hiện Cụm Tri thức và Phân tích Cấu trúc Đồ thị
-Để tự động khám phá các cụm tri thức ([[Knowledge clusters]]) từ cấu trúc topology của mạng lưới, ứng dụng sử dụng thuật toán [[Louvain Community Detection]] kết hợp với việc tính toán điểm số gắn kết ([[Cohesion scoring]]) 5, 28. Giao diện trực quan hóa sử dụng bảng màu gồm 12 màu (12-color palette) nhằm tạo ra sự phân tách rõ ràng giữa các cụm tri thức được phát hiện 30.
+Để tự động khám phá các cụm tri thức (Knowledge clusters) từ cấu trúc topology của mạng lưới, ứng dụng sử dụng thuật toán [[Louvain Community Detection]] kết hợp với việc tính toán điểm số gắn kết (Cohesion scoring) 5, 28. Giao diện trực quan hóa sử dụng bảng màu gồm 12 màu (12-color palette) nhằm tạo ra sự phân tách rõ ràng giữa các cụm tri thức được phát hiện 30.
 
 Hệ thống định nghĩa và giám sát các cấu trúc đồ thị đặc biệt thông qua các tiêu chí sau:
 - **Trang cô lập (Isolated pages):** Các trang được xác định khi có bậc đồ thị (graph degree) bằng 1 hoặc nhỏ hơn 31.
-- **Cộng đồng thưa thớt ([[Sparse communities]]):** Khu vực tri thức chứa ít nhất 3 trang nhưng có điểm số gắn kết dưới $0.15$ 32.
+- **Cộng đồng thưa thớt (Sparse communities):** Khu vực tri thức chứa ít nhất 3 trang nhưng có điểm số gắn kết dưới $0.15$ 32.
 - **Node cầu nối (Bridge nodes):** Các trang nút thắt cổ chai quan trọng có nhiệm vụ kết nối từ 3 cụm tri thức trở lên 33.
 - **Cảnh báo độ gắn kết:** Các cụm tri thức có điểm số gắn kết thấp hơn $0.15$ sẽ bị gắn cờ cảnh báo để người dùng tinh chỉnh 29.
 

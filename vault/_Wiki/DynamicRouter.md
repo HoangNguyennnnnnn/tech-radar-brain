@@ -3,8 +3,7 @@ aliases:
 - Dynamic Router
 - Dynamic Query Router
 source_count: 1
-sources:
-- '[[2026-07-26|2026-07-26]]'
+sources: ["2026-07-26"]
 status: draft
 summary: Thành phần cốt lõi trong NexusFramework đảm nhiệm chuyển đổi linh hoạt giữa
   GraphRAG và VectorSearch.

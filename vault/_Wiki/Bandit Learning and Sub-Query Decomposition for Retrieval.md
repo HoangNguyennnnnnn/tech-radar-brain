@@ -1,8 +1,7 @@
 ---
 type: concept
 source_count: 1
-sources:
-- '[[2026-07-23_251018633_QueryDecomp-Bandit|2026-07-23 251018633 QueryDecomp-Bandit]]'
+sources: ["2026-07-23_251018633_QueryDecomp-Bandit"]
 status: draft
 tags:
 - type/concept

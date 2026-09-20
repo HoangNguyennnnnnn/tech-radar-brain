@@ -1,14 +1,13 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud.md
-- '[[2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud|2026-06-20 GitHub - ussumantllm-wiki-compiler
-  Claud]]'
+sources: ["2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Wiki Compiler App (ussumant) là plugin cho Claude Code giúp biên dịch codebase thành tài liệu Wiki cô đọng, tiết kiệm token và cung cấp chỉ báo độ tin cậy."
+aliases: []
 ---
 
 # Wiki Compiler App (ussumant)

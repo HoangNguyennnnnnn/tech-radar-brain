@@ -1,8 +1,7 @@
 ---
 type: concept
 source_count: 1
-sources:
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
 status: draft
 tags:
 - type/concept

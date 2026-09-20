@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -23,7 +22,7 @@ Long-Context Language Model Inference là quá trình chạy các [[Large Langua
 **Giải pháp:**
 Để giải quyết những thách thức này, các phương pháp [[Nén ngữ cảnh end-to-end]] đã xuất hiện, bao gồm:
 *   [[Nén KV Cache]]: Trực tiếp giảm kích thước của [[KV Cache]].
-*   [[Nén soft-token]]: Mã hóa ngữ cảnh dài thành một chuỗi nhúng ngắn hơn (ví dụ: [[Latent Context Language Models (LCLMs)]]).
+*   [[Nén soft-token]]: Mã hóa ngữ cảnh dài thành một chuỗi nhúng ngắn hơn (ví dụ: [[LCLM (Latent Context Language Models)]]).
 
 Các giải pháp này nhằm mục đích cải thiện hiệu quả và khả năng của [[Large Language Model]]s trong việc xử lý các ngữ cảnh dài, vượt qua các hạn chế của [[Full-context KV cache inference]].
 

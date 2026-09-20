@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Khả năng truy xuất bộ nhớ hoàn chỉnh từ một tín hiệu một phần, được HippoRAG
   mô phỏng bằng thuật toán Personalized PageRank trên đồ thị tri thức.

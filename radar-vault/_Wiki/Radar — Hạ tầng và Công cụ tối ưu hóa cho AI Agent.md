@@ -1,13 +1,5 @@
 ---
-aliases:
-- AI Agent
-- Claude Code
-- Codex
-- Lightpanda
-- Camoufox
-- nono
-- funes
-- DeerFlow
+aliases: ["Claude Code", "Codex", "Lightpanda", "Camoufox", "nono", "funes", "DeerFlow"]
 source_count: 12
 status: draft
 tags:

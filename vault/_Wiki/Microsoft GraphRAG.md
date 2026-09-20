@@ -2,9 +2,7 @@
 aliases:
 - GraphRAG của Microsoft
 source_count: 2
-sources:
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG|2026-05-29 Tim hieu ve GraphRAG]]'
+sources: ["2026-05-29_Tim_hieu_ve_GraphRAG_v2", "2026-05-29_Tim_hieu_ve_GraphRAG"]
 status: draft
 summary: Framework của Microsoft kết hợp Đồ thị tri thức với Retrieval Augmented Generation
   để cải thiện khả năng truy xuất và tổng hợp thông tin.

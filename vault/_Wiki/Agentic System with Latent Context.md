@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -13,7 +12,7 @@ aliases: ["Hệ thống tác nhân với ngữ cảnh tiềm ẩn"]
 
 # Agentic System with Latent Context
 
-Agentic System with Latent Context là một ứng dụng của [[Latent Context Language Models (LCLMs)]] trong đó một [[AI Agent]] sử dụng các ngữ cảnh dài đã được nén.
+Agentic System with Latent Context là một ứng dụng của [[LCLM (Latent Context Language Models)]] trong đó một [[AI Agent]] sử dụng các ngữ cảnh dài đã được nén.
 
 **Cơ chế hoạt động:**
 Trong hệ thống này, [[AI Agent]] có khả năng "lướt qua" một ngữ cảnh dài đã nén (được biểu diễn bởi các [[latent token]]) và sau đó mở rộng một cách thích ứng các phân đoạn liên quan theo yêu cầu. Điều này cho phép agent xử lý hiệu quả các tác vụ dài hạn (long-horizon tasks) mà không bị quá tải bởi độ dài ngữ cảnh thô.

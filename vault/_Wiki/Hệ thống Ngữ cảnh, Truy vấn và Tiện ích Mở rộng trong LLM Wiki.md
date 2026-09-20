@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr|2026-06-20 GitHub - nashsullm
-  wiki LLM Wiki is a cr]]'
+sources: ["2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr"]
 status: draft
 tags:
 - type/concept
@@ -28,7 +26,7 @@ Hệ thống [[LLM Wiki]] cung cấp khả năng cấu hình linh hoạt cửa s
 ## Tính năng Nghiên cứu Sâu và Giao diện Hiển thị
 Tính năng nghiên cứu sâu (Deep Research) tích hợp khả năng tìm kiếm web đa truy vấn thông qua các nhà cung cấp như Tavily, SerpApi hoặc SearXNG 11. Hàng đợi tác vụ cho Deep Research hỗ trợ xử lý đồng thời tối đa 3 tác vụ 45. 
 
-Trong quá trình sinh nội dung, tính năng hiển thị suy nghĩ dòng chảy ([[Thinking display]]) cung cấp màn hình cuộn 5 dòng kèm hiệu ứng mờ dần theo độ mờ (opacity fade) 42. Hệ thống hỗ trợ định dạng công thức toán học nội tuyến và khối thông qua thư viện KaTeX (`remark-math` và `rehype-katex`) 43, kết hợp với hệ thống dự phòng ký tự Unicode (Unicode fallback) gồm hơn 100 ánh xạ ký tự cho các kýý hiệu đơn giản bên ngoài khối toán học 44.
+Trong quá trình sinh nội dung, tính năng hiển thị suy nghĩ dòng chảy (Thinking display) cung cấp màn hình cuộn 5 dòng kèm hiệu ứng mờ dần theo độ mờ (opacity fade) 42. Hệ thống hỗ trợ định dạng công thức toán học nội tuyến và khối thông qua thư viện KaTeX (`remark-math` và `rehype-katex`) 43, kết hợp với hệ thống dự phòng ký tự Unicode (Unicode fallback) gồm hơn 100 ánh xạ ký tự cho các kýý hiệu đơn giản bên ngoài khối toán học 44.
 
 ## Tích hợp Hệ sinh thái và Công cụ Hỗ trợ
 Ứng dụng tích hợp máy chủ MCP cục bộ nằm trong thư mục `mcp-server/` 66. Người dùng có thể cài đặt sẵn kỹ năng tác nhân (LLM Wiki Skill) thông qua câu lệnh:

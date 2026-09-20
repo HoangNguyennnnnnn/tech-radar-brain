@@ -1,10 +1,5 @@
 ---
-aliases:
-- AI Agent
-- MCP
-- Claude Code
-- Codex
-- Agent Governance
+aliases: ["MCP", "Claude Code", "Codex", "Agent Governance"]
 source_count: 14
 status: draft
 tags:

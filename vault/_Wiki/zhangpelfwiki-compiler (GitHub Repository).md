@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub|2026-06-20 GitHub - zhangpelfwiki-compiler
-  GitHub]]'
+sources: ["2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub"]
 status: draft
 tags:
 - type/concept

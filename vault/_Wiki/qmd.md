@@ -1,11 +1,7 @@
 ---
 aliases: ["QMD (Local Search Engine)", "qmd search engine", "Tobi Lutke qmd"]
 source_count: 3
-sources:
-- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
-- '[[2026-06-20_llm-wiki_GitHub|2026-06-20 llm-wiki GitHub]]'
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
+sources: ["2026-06-20_gist_LLM_Wiki_2", "2026-06-20_llm-wiki_GitHub", "2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp"]
 status: draft
 summary: Công cụ tìm kiếm cục bộ cho tệp markdown, kết hợp BM25, tìm kiếm vector và
   LLM re-ranking để tối ưu hóa truy xuất thông tin.

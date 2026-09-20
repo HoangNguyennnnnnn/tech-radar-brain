@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -13,7 +12,7 @@ aliases: []
 
 # Nén KV Cache
 
-Nén KV Cache là một nhóm các phương pháp nhằm giảm dấu chân bộ nhớ của [[KV Cache]] bằng cách loại bỏ các mục nhập cache hoặc huấn luyện một cache nhỏ gọn ngoại tuyến. Mặc dù là một lĩnh vực nghiên cứu được quan tâm, chúng có những hạn chế đáng kể so với [[Nén soft-token]] như [[Latent Context Language Models (LCLMs)]].
+Nén KV Cache là một nhóm các phương pháp nhằm giảm dấu chân bộ nhớ của [[KV Cache]] bằng cách loại bỏ các mục nhập cache hoặc huấn luyện một cache nhỏ gọn ngoại tuyến. Mặc dù là một lĩnh vực nghiên cứu được quan tâm, chúng có những hạn chế đáng kể so với [[Nén soft-token]] như [[LCLM (Latent Context Language Models)]].
 
 **Cơ chế:**
 *   **Loại bỏ mục nhập:** Hầu hết các phương pháp dựa vào các heuristic được thiết kế thủ công hoặc học được để chọn các mục nhập cache cần loại bỏ.
@@ -30,7 +29,7 @@ Nén KV Cache là một nhóm các phương pháp nhằm giảm dấu chân bộ
 *   **Chi phí huấn luyện cao:** Một số phương pháp như [[Cartridges (KV Cache Compression)]] có chi phí huấn luyện đáng kể cho mỗi corpus.
 *   **Prefill dài:** Một số phương pháp yêu cầu các lượt prefill dài gấp hai đến ba lần so với đầu vào gốc.
 
-Ngược lại, các phương pháp [[Nén soft-token]] như [[Latent Context Language Models (LCLMs)]] hoàn toàn tương thích với các framework suy luận mã nguồn mở, giải quyết nhiều hạn chế này.
+Ngược lại, các phương pháp [[Nén soft-token]] như [[LCLM (Latent Context Language Models)]] hoàn toàn tương thích với các framework suy luận mã nguồn mở, giải quyết nhiều hạn chế này.
 
 ## Liên quan
 - [[Kỹ thuật Nén KV Cache và Ngữ cảnh]]

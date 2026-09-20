@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[Knowledge_base|Knowledge base]]'
+sources: ["Knowledge_base"]
 status: draft
 summary: Khái niệm về cơ sở tri thức như tập hợp các câu lệnh biểu diễn tri thức,
   tích hợp giao diện truy vấn và là nền tảng cho các hệ chuyên gia.

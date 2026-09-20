@@ -2,13 +2,7 @@
 aliases:
 - Obsidian
 source_count: 5
-sources:
-- '[[Obsidian_software|Wikipedia: Obsidian (software)]]'
-- 00_Inbox\Obsidian_software.md
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
-- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
-- '[[Obsidian_software|Obsidian software]]'
+sources: ["Obsidian_software", "2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp", "2026-06-20_gist_LLM_Wiki_2"]
 status: review
 tags:
 - type/concept

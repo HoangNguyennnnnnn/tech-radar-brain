@@ -4,8 +4,7 @@ aliases:
 - Thực thi LLM Wiki
 - Tooling Ecosystem for LLM Wiki
 source_count: 1
-sources:
-- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
+sources: ["2026-06-20_gist_LLM_Wiki_2"]
 status: draft
 summary: Tổng hợp công cụ, phần mở rộng như Obsidian và quy trình vận hành hệ thống
   tri thức LLM Wiki.

@@ -1,12 +1,7 @@
 ---
-aliases: ["Community detection", "Phân cụm cộng đồng", "Cấu trúc cộng đồng", "Non-overlapping community structure"]
+aliases: ["Phân cụm cộng đồng", "Cấu trúc cộng đồng", "Non-overlapping community structure"]
 source_count: 4
-sources:
-- '[[Community_structure|Wikipedia: Community structure]]'
-- 00_Inbox\Community_structure.md
-- '[[2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc|2026-06-20 GitHub - lucasastorianllmwiki
-  Open Sourc]]'
-- '[[Community_structure|Community structure]]'
+sources: ["Community_structure", "2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc"]
 status: review
 tags:
 - type/concept

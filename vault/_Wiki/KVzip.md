@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -22,7 +21,7 @@ KVzip phân bổ ngân sách loại bỏ (eviction budgets) không đồng đề
 *   **Không giảm chiều dài chuỗi:** Do cách phân bổ ngân sách loại bỏ, KVzip không thể giảm chiều dài chuỗi của [[KV Cache]]. Thay vào đó, nó che các vị trí bị loại bỏ trong tính toán attention.
 *   **Không tương thích với engine hiện đại:** Hạn chế này khiến KVzip khó tích hợp với các công cụ suy luận hiện đại như [[vLLM]] hoặc [[SGLang]], vốn giả định một độ dài chuỗi chia sẻ trên toàn bộ cache và tận dụng các tối ưu hóa như PagedAttention để đạt được lợi ích về bộ nhớ và thông lượng.
 
-Nghiên cứu về [[Latent Context Language Models (LCLMs)]] đã nhấn mạnh rằng các phương pháp [[Nén soft-token]] như LCLMs cung cấp một giải pháp tương thích hoàn toàn với các framework suy luận mã nguồn mở, khắc phục những hạn chế mà KVzip và các phương pháp [[Nén KV Cache]] tương tự gặp phải.
+Nghiên cứu về [[LCLM (Latent Context Language Models)]] đã nhấn mạnh rằng các phương pháp [[Nén soft-token]] như LCLMs cung cấp một giải pháp tương thích hoàn toàn với các framework suy luận mã nguồn mở, khắc phục những hạn chế mà KVzip và các phương pháp [[Nén KV Cache]] tương tự gặp phải.
 
 ## Liên quan
 - [[LLMLingua]]

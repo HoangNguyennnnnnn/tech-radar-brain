@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression", "2026-07-23_260507068_WiCER"]
 status: draft
 summary: Tập dữ liệu chuẩn hóa gồm 17 miền chủ đề dùng để kiểm định khả năng xử lý
   ngữ cảnh dài và các giải pháp RAG.

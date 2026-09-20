@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
 status: draft
 summary: Thế hệ thứ hai của RAG tập trung tối ưu hóa quá trình tiền và hậu xử lý để
   cải thiện độ chính xác thông qua các kỹ thuật như Query Rewriting và HyDE.
@@ -27,7 +25,7 @@ Các kỹ thuật này được áp dụng trước khi thực hiện bước tr
 
 ## Các kỹ thuật Post-retrieval (Hậu truy xuất)
 Các kỹ thuật này được áp dụng sau khi các tài liệu đã được truy xuất nhưng trước khi chúng được đưa vào LLM để tạo sinh:
-*   **[[Re-ranking (RAG)]]:** Sắp xếp lại thứ tự các kết quả truy xuất để ưu tiên các tài liệu có liên quan cao nhất. Kỹ thuật này thường sử dụng các mô hình [[Re-ranking]] chuyên biệt.
+*   **[[Re-ranking (RAG)]]:** Sắp xếp lại thứ tự các kết quả truy xuất để ưu tiên các tài liệu có liên quan cao nhất. Kỹ thuật này thường sử dụng các mô hình [[Re-ranking (RAG)|Re-ranking]] chuyên biệt.
 *   **[[Chunk Compression (RAG)]]:** Loại bỏ các token dư thừa hoặc không cần thiết từ các đoạn văn (chunks) được truy xuất để giảm kích thước ngữ cảnh, ví dụ sử dụng [[LLMLingua]].
 *   **[[Small-to-Big Retrieval]]:** Ban đầu truy xuất các chunks nhỏ để xác định sự liên quan, sau đó cung cấp các chunks lớn hơn, đầy đủ ngữ cảnh hơn cho giai đoạn tạo sinh của LLM.
 
@@ -44,7 +42,7 @@ Các kỹ thuật này được áp dụng sau khi các tài liệu đã đượ
 - [[Agentic RAG]]
 
 ## Tổng quan
-Advanced RAG tối ưu hóa quá trình truy hồi bằng cách bổ sung các bước tiền xử lý (pre-processing) và hậu xử lý (post-processing) như viết lại truy vấn (Query Rewriting) và sắp xếp lại kết quả ([[Re-ranking (RAG)]]). Cụ thể, thao tác Query Rewriting trong Advanced RAG sử dụng một mô hình ngôn ngữ nhỏ (như T5-large) kết hợp với [[Học tăng cường]] ([[Học tăng cường]]). Ngoài ra, [[Chunk compression]] sử dụng [[LLMLingua]] để loại bỏ các token dư thừa trong giai đoạn hậu truy hồi.
+Advanced RAG tối ưu hóa quá trình truy hồi bằng cách bổ sung các bước tiền xử lý (pre-processing) và hậu xử lý (post-processing) như viết lại truy vấn (Query Rewriting) và sắp xếp lại kết quả ([[Re-ranking (RAG)]]). Cụ thể, thao tác Query Rewriting trong Advanced RAG sử dụng một mô hình ngôn ngữ nhỏ (như T5-large) kết hợp với [[Học tăng cường]] ([[Học tăng cường]]). Ngoài ra, [[Chunk Compression (RAG)|Chunk compression]] sử dụng [[LLMLingua]] để loại bỏ các token dư thừa trong giai đoạn hậu truy hồi.
 
 Liên kết hữu ích: [[Modular RAG]], [[Nén KV Cache]], [[RAG truyền thống]].
 

@@ -1,14 +1,6 @@
 ---
 source_count: 7
-sources:
-- '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn|2026-06-23 Everything a Senior
-  Engineer Needs to Kn]]'
-- '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn]]'
-- '[[2026-06-20_gist_LLM_Wiki_2]]'
-- '[[2026-06-20_llm-wiki_GitHub]]'
-- '[[2026-07-26]]'
-- '[[2026-06-21]]'
-- '[[2026-07-24]]'
+sources: ["2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn", "2026-06-20_gist_LLM_Wiki_2", "2026-06-20_llm-wiki_GitHub", "2026-07-26", "2026-06-21", "2026-07-24"]
 status: draft
 summary: Tổng quan lịch sử phát triển từ mạng RNN, cơ chế Attention đến kiến trúc
   Transformer hiện đại và các mốc mô hình ngôn ngữ lớn quan trọng.
@@ -27,7 +19,7 @@ Tổng quan lịch sử phát triển từ mạng RNN, cơ chế [[Cơ chế Att
 
 ### Các Mốc Phát Triển Mô Hình Ngôn Ngữ
 Sự tiến hóa của các kiến trúc giải mã và mã hóa đã định hình [[Large Language Model|LLM]] hiện đại qua các mốc thời gian:
-* **2018 (BERT)**: Google phát hành BERT, được xây dựng từ một [[Transformer (deep learning)|transformer encoder]]. Tới năm 2019, Google đã tích hợp BERT vào hệ thống xếp hạng của [[Google Search]].
+* **2018 (BERT)**: Google phát hành BERT, được xây dựng từ một [[Transformer (deep learning)|transformer encoder]]. Tới năm 2019, Google đã tích hợp BERT vào hệ thống xếp hạng của Google Search.
 * **Tháng 6/2018 (GPT-1)**: Được tạo ra bởi Alec, Karthik Narasimhan, Tim Salimans và Ilya Sutskever dưới dạng một [[Transformer (deep learning)|decoder-only transformer]].
 * **2019 (GPT-2)**: Ra mắt với lượng tham số và dữ liệu lớn gấp khoảng 10 lần so với phiên bản tiền nhiệm.
 * **2020 (GPT-3)**: Mở rộng quy mô kích thước mô hình thêm 100 lần nữa.

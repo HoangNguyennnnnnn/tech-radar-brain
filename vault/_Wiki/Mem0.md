@@ -2,10 +2,7 @@
 aliases:
 - Mem0
 source_count: 2
-sources:
-- '[[2026-06-21_250419413_Mem0_Building_Production-Ready|Mem0 (arXiv 2504.19413)]]'
-- '[[2026-06-21_250419413_Mem0_Building_Production-Ready|2026-06-21 250419413 Mem0
-  Building Production-Ready]]'
+sources: ["2026-06-21_250419413_Mem0_Building_Production-Ready"]
 status: review
 tags:
 - type/concept

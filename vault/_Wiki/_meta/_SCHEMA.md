@@ -47,6 +47,11 @@ index/log/persona/schema/error_book; `archive/` (tạo khi cần) chứa trang �
 > `_NAV_TYPES = {moc, guide}` → loại khỏi orphan/weak-tie/coverage (đúng: trang nav không phải
 > tri thức từ nguồn). Trang `note` tích luỹ đủ chín có thể nâng thành `concept`.
 
+> **TÊN TRANG = TÊN KHÁI NIỆM** ngôn ngữ tự nhiên, vì tên là khoá khớp link/alias/tìm kiếm:
+> `AWQ (Activation-aware Weight Quantization)`, KHÔNG phải nguyên tiêu đề paper viết HOA
+> (`AWQ: ACTIVATION-AWARE WEIGHT QUANTIZATION FOR ON-DEVICE…`) — `save_page` TỪ CHỐI kiểu này.
+> Tiêu đề đầy đủ của paper để trong thân + `aliases`.
+
 ### Frontmatter chuẩn (entity/concept/note)
 ```yaml
 ---
@@ -54,7 +59,7 @@ type: concept            # concept | entity | note | guide | moc | persona | sch
 tags: [domain/...]       # namespace như CLAUDE.md
 aliases: [Đồ thị tri thức, ナレッジグラフ, Knowledge Graph, KG]   # ĐỦ 3 NGỮ (VN/JP/EN) — §2.4
 summary: "Một dòng tóm tắt trang."     # BẮT BUỘC entity/concept — nuôi auto-link T1 + index.md
-sources: ["[[Knowledge_graph|Wikipedia: Knowledge graph]]"]   # raw notes đã tổng hợp
+sources: [2026-07-20_Knowledge_graph]   # SLUG TRƠN note thô — KHÔNG [[...]] (§2.5 wiki chỉ link wiki)
 updated: 2026-07-20      # ngày sửa gần nhất
 status: draft            # draft | review | evergreen | unverified | superseded
 source_count: 3          # số nguồn đã tích hợp
@@ -71,10 +76,24 @@ superseded_by: ""        # (tùy chọn) trang thay thế nếu status=supersede
 - **`summary` bắt buộc** cho entity/concept: T1 linking dùng làm *profile embedding*, `index.md`
   dùng làm dòng catalog. `sb wiki lint` cảnh báo trang thiếu `aliases`/`summary`.
 
+### 2.5. WIKI CHỈ LINK WIKI (2026-09-20)
+`[[...]]` chỉ dành cho trang trong `_Wiki/`. Trang wiki KHÔNG `[[link]]` sang note thô
+(`00_Inbox/`, `Daily/`, `_Templates/`):
+- **Thân trang**: trích nguồn bằng link URL GỐC — `[GPTQ paper](https://arxiv.org/abs/2210.17323)`;
+  nguồn không có URL (note viết tay, file .docx) → viết nhãn chữ thường, không link.
+- **`sources:`**: slug trơn (`2026-09-19_arxiv_221017323_GPTQ…`). Obsidian coi wikilink trong
+  properties là link thật → đồ thị wiki lẫn nút `00_Inbox` và nút "ma" cho nguồn đã mất.
+- **Vì sao**: điều hướng đúng tầng (bấm khái niệm ra khái niệm; cần nguồn thì ra PAPER GỐC, không
+  ra bản copy), đồ thị wiki sạch. Provenance KHÔNG mất: `sources` + `source_count` + `wiki_status`
+  trên note thô vẫn truy được cả hai chiều.
+- **Tự động**: `wiki.write_page` (mọi đường ghi) + `sb wiki repair` chuyển `[[note-thô|nhãn]]` →
+  `[nhãn](url)` (`wiki.raw_cites_to_urls`), idempotent. **Miễn trừ**: note radar (tag `type/radar`)
+  giữ danh sách `## Nguồn` dạng `[[tin]]` — pipeline `sb radar notes` sở hữu và viết lại mỗi đêm.
+
 ## 3. Quy ước liên kết
 
 - Trỏ **trang wiki khác**: `[[GraphRAG]]` — tên trang ngôn ngữ tự nhiên, có dấu cách.
-- Trích **nguồn raw**: `[[Knowledge_graph|Wikipedia: Knowledge graph]]` (slug | nhãn đọc được).
+- Trích **nguồn raw**: link URL gốc `[Wikipedia: Knowledge graph](https://…)` — §2.5, KHÔNG `[[slug]]`.
 - Trang wiki **KHÔNG trùng tên** note raw (raw slug `Knowledge_graph`; wiki `Knowledge Graph`).
 - Ưu tiên link **2 chiều**; chỉ `[[link]]` tới trang ĐÃ CÓ hoặc entity tạo trong cùng lần ingest
   (luật Error Book `dangling_link`).
@@ -92,6 +111,13 @@ superseded_by: ""        # (tùy chọn) trang thay thế nếu status=supersede
 3. Gắn cờ `> ⚠️ Mâu thuẫn:` nếu trái claim cũ (KHÔNG ghi đè im lặng).
 4. Cập nhật `index.md`; append `log.md`: `## [YYYY-MM-DD] ingest | <nguồn>`.
 5. Error Book nhét luật (lỗi lặp trước) vào compile prompt → LLM ngừng lặp lỗi.
+6. **Ingest qua agent (MCP delegate — Claude Code / Antigravity / Cursor tự viết):** "thêm nguồn vào
+   não" = `capture_from_url`/`capture_file` (ingest=true) → viết trang NGAY trong cùng lượt bằng
+   `wiki_save(type=concept|entity, summary, sources=[note thô], aliases)`. Chỉ điều NGUỒN nói (kiến
+   thức nền → ghi rõ hoặc bỏ), trích nguồn inline bằng link URL GỐC `[Nhãn](https://…)` (§2.5 — KHÔNG
+   `[[slug]]`), giữ nguyên số/công thức/bảng; paper đủ
+   vấn đề → phương pháp → thí nghiệm → hạn chế; `## Liên quan` chỉ trang thật sự liên quan. Nguồn
+   paper arXiv: capture tự lấy TOÀN VĂN; `fulltext: false` = chỉ abstract → báo người dùng.
 
 #### 4.1.1. QUY TẮC PHÂN RÃ NGUỒN (Decomposition Standard)
 

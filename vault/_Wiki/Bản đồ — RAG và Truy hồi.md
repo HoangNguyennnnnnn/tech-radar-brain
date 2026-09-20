@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview", "2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
 status: evergreen
 tags:
 - domain/ai

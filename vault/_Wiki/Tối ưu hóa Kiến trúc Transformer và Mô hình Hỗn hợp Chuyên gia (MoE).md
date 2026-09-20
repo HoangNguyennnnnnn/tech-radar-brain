@@ -1,14 +1,6 @@
 ---
 source_count: 7
-sources:
-- '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn|2026-06-23 Everything a Senior
-  Engineer Needs to Kn]]'
-- '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn]]'
-- '[[2026-06-20_gist_LLM_Wiki_2]]'
-- '[[2026-06-20_llm-wiki_GitHub]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming]]'
-- '[[2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr]]'
-- '[[2026-06-21_httpsrawgithubusercontentcomnashsullm_wi]]'
+sources: ["2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn", "2026-06-20_gist_LLM_Wiki_2", "2026-06-20_llm-wiki_GitHub", "2026-07-23_260609877_OnlineWiCER-Streaming", "2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr", "2026-06-21_httpsrawgithubusercontentcomnashsullm_wi"]
 status: draft
 summary: Chi tiết về cấu trúc mạng chuyển tiếp (FFN), cơ chế chuyên gia hỗn hợp Mixture
   of Experts (MoE) và các kỹ thuật định tuyến chuyên gia quy mô lớn.

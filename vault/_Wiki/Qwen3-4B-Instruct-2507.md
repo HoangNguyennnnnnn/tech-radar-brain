@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -18,5 +17,5 @@ Qwen3-4B-Instruct-2507 đóng vai trò là mô hình giải mã nền tảng (ba
 ## Liên quan
 - [[Experimental Results and Scoring Performance of Context Compression]]
 - [[Nén mô hình ngôn ngữ lớn]]
-- [[Latent Context Language Models (LCLMs)]]
+- [[LCLM (Latent Context Language Models)]]
 - [[Encoder-decoder compressor]]

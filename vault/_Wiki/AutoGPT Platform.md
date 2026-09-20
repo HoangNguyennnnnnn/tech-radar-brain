@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut|2026-06-20 GitHub - Significant-GravitasAutoGPT
-  Aut]]'
+sources: ["2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut"]
 status: draft
 tags:
 - type/concept

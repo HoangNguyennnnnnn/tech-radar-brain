@@ -1,16 +1,13 @@
 ---
 source_count: 3
-sources:
-- 00_Inbox/2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr.md
-- '[[2026-06-21_httpsrawgithubusercontentcomnashsullm_wi|2026-06-21 httpsrawgithubusercontentcomnashsullm
-  wi]]'
-- '[[2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr|2026-06-20 GitHub - nashsullm
-  wiki LLM Wiki is a cr]]'
+sources: ["2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr", "2026-06-21_httpsrawgithubusercontentcomnashsullm_wi"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "LLM Wiki App (nashsu) là ứng dụng desktop đa nền tảng sử dụng Tauri v2 để tự động hóa việc chuyển đổi tài liệu thô thành cơ sở tri thức liên kết."
+aliases: ["nashsu/llm_wiki"]
 ---
 
 # LLM Wiki App (nashsu)
@@ -35,9 +32,9 @@ Quá trình nạp tài liệu ([[Ingestion Process (LLM Wiki)]]) áp dụng phư
 Đối với các định dạng tài liệu phức tạp chứa bảng, công thức và bố cục dày đặc như PDF, ứng dụng tích hợp tùy chọn MinerU cloud parsing 10. Phản hồi từ [[LLM]] được tạo ra theo cấu hình ngôn ngữ của người dùng, cụ thể hỗ trợ tiếng Anh hoặc tiếng Trung 21.
 
 ## Hệ thống Tìm kiếm, Đồ thị Tri thức và API
-Hệ thống tích hợp tìm kiếm văn bản có phân tách token ([[Tokenized Search]]), hỗ trợ tách từ bằng CJK bigram cho văn bản tiếng Trung, kết hợp với điểm thưởng +10 cho khớp tiêu đề (Title match) 34, 35. [[Semantic Search|Tìm kiếm ngữ nghĩa]] vector (Vector Search) được lưu trữ qua LanceDB sử dụng backend viết bằng ngôn ngữ Rust để tối ưu tốc độ truy xuất, đồng thời tương thích với bất kỳ endpoint nào tuân thủ chuẩn OpenAI 6, 36.
+Hệ thống tích hợp tìm kiếm văn bản có phân tách token (Tokenized Search), hỗ trợ tách từ bằng CJK bigram cho văn bản tiếng Trung, kết hợp với điểm thưởng +10 cho khớp tiêu đề (Title match) 34, 35. [[Semantic Search|Tìm kiếm ngữ nghĩa]] vector (Vector Search) được lưu trữ qua LanceDB sử dụng backend viết bằng ngôn ngữ Rust để tối ưu tốc độ truy xuất, đồng thời tương thích với bất kỳ endpoint nào tuân thủ chuẩn OpenAI 6, 36.
 
-Khả năng trực quan hóa [[Knowledge Graph|đồ thị tri thức]] (Graph Visualization) vận hành thông qua các thư viện `sigma.js`, `graphology`, và thuật toán bố cục `ForceAtlas2` 26. Kích thước của các node trong đồ thị được co giãn theo căn bậc hai của số lượng liên kết (Node sizes) 27. Hệ thống quản lý thông qua Local HTTP API và MCP server tích hợp, chạy trên cổng `127.0.0.1:19828` được bảo vệ bằng mã thông báo bảo mật (Token-protected) 7, 63. API này cung cấp endpoint kiểm tra trạng thái tại `GET /api/v1/health` không yêu cầu xác thực 64, và endpoint tìm kiếm hỗn hợp tại `POST /api/v1/projects/{id}/search` trả về các tham số `tokenHits` và `vectorScore` 65. Ngoài ra, gói mở rộng trình duyệt [[Chrome Extension]] xây dựng trên nền tảng Manifest V3 giao tiếp với ứng dụng qua cổng `19827`, đi kèm công cụ theo dõi đoạn cắt (Clip watcher) quét tài liệu mới mỗi 3 giây 46, 47, 48.
+Khả năng trực quan hóa [[Knowledge Graph|đồ thị tri thức]] (Graph Visualization) vận hành thông qua các thư viện `sigma.js`, `graphology`, và thuật toán bố cục `ForceAtlas2` 26. Kích thước của các node trong đồ thị được co giãn theo căn bậc hai của số lượng liên kết (Node sizes) 27. Hệ thống quản lý thông qua Local HTTP API và MCP server tích hợp, chạy trên cổng `127.0.0.1:19828` được bảo vệ bằng mã thông báo bảo mật (Token-protected) 7, 63. API này cung cấp endpoint kiểm tra trạng thái tại `GET /api/v1/health` không yêu cầu xác thực 64, và endpoint tìm kiếm hỗn hợp tại `POST /api/v1/projects/{id}/search` trả về các tham số `tokenHits` và `vectorScore` 65. Ngoài ra, gói mở rộng trình duyệt Chrome Extension xây dựng trên nền tảng Manifest V3 giao tiếp với ứng dụng qua cổng `19827`, đi kèm công cụ theo dõi đoạn cắt (Clip watcher) quét tài liệu mới mỗi 3 giây 46, 47, 48.
 
 ## Liên quan
 - [[LLM Wiki Compiler]]

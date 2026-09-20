@@ -1,9 +1,6 @@
 ---
 source_count: 3
-sources:
-- '[[Transformer_deep_learning|Wikipedia: Transformer (deep learning)]]'
-- 00_Inbox\2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn.md
-- 00_Inbox\Transformer_deep_learning.md
+sources: ["Transformer_deep_learning", "2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
 status: draft
 tags:
 - type/concept

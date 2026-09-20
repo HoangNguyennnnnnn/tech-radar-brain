@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Lý thuyết thần kinh học giải thích cách hồi hải mã đóng vai trò chỉ mục để
   tái tạo các ký ức phân tán tại tân vỏ não.

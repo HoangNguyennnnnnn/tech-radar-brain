@@ -10,8 +10,7 @@ aliases:
   - Retrieval Augmented Generation Assessment
   - RAG Evaluation Framework
 summary: "Framework reference-free đánh giá pipeline RAG theo 3 chiều: Faithfulness, Answer Relevance, Context Relevance — không cần ground truth, dùng LLM-as-Judge phân rã từng chiều."
-sources:
-  - "[[2026-09-18_230915217_Ragas_Automated_Evaluation_RAG|arXiv:2309.15217 — Ragas paper]]"
+sources: ["2026-09-18_230915217_Ragas_Automated_Evaluation_RAG"]
 updated: 2026-09-18
 status: draft
 source_count: 1

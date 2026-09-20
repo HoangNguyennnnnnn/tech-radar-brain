@@ -2,9 +2,7 @@
 aliases:
 - Card File System
 source_count: 2
-sources:
-- '[[Zettelkasten|Zettelkasten]]'
-- 00_Inbox\Zettelkasten.md
+sources: ["Zettelkasten"]
 status: draft
 summary: Hệ thống quản lý tri thức cá nhân sử dụng các thẻ thông tin liên kết với
   nhau để phục vụ nghiên cứu và viết lách.

@@ -1,8 +1,7 @@
 ---
 type: concept
 source_count: 1
-sources:
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
+sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
 status: draft
 tags:
 - type/concept

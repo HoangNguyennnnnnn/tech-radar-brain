@@ -1,11 +1,6 @@
 ---
 source_count: 5
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
-- '[[2026-06-21_SOTA_RAG_Variants_Overview]]'
-- '[[2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud]]'
-- '[[2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview", "2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud", "2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T"]
 status: draft
 summary: Hướng nghiên cứu RAG nhằm giảm Hallucination và giải quyết vấn đề Lost in
   the Middle bằng cách ổn định thứ tự tài liệu trong ngữ cảnh.

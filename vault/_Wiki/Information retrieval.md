@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox\Information_retrieval.md
-- '[[Information_retrieval|Information retrieval]]'
+sources: ["Information_retrieval"]
 status: draft
 tags:
 - type/concept

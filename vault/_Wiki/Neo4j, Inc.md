@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[Neo4j|Neo4j]]'
+sources: ["Neo4j"]
 status: draft
 tags:
 - type/concept

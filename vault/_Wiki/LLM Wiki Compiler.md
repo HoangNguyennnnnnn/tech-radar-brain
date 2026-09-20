@@ -2,9 +2,7 @@
 aliases:
 - LLM Wiki Compiler v2.1
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud|2026-06-20 GitHub - ussumantllm-wiki-compiler
-  Claud]]'
+sources: ["2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud"]
 status: draft
 summary: Công cụ biên dịch tài liệu thô thành wiki chủ đề giúp tiết kiệm 90% chi phí
   ngữ cảnh token, tích hợp hai lớp tài liệu Global và Local.

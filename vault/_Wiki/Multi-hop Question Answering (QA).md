@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
+sources: ["2026-07-23_240514831_HippoRAG", "2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
 status: draft
 summary: Tác vụ QA yêu cầu tích hợp thông tin từ nhiều nguồn tài liệu khác nhau để
   trả lời các câu hỏi phức tạp đòi hỏi tìm kiếm đường dẫn kiến thức.

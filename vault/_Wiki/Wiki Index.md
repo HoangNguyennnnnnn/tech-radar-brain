@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
+sources: ["2026-06-20_gist_LLM_Wiki_2"]
 status: draft
 tags:
 - type/concept

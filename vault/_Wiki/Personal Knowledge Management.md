@@ -4,12 +4,7 @@ aliases:
 - Personal Knowledge Management
 - Quản lý tri thức cá nhân
 source_count: 5
-sources:
-- '[[Personal_knowledge_management|Wikipedia: PKM]]'
-- '[[Zettelkasten|Wikipedia: Zettelkasten]]'
-- 00_Inbox\Personal_knowledge_management.md
-- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
-- '[[Personal_knowledge_management|Personal knowledge management]]'
+sources: ["Personal_knowledge_management", "Zettelkasten", "2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
 status: review
 summary: Phương pháp tiếp cận từ dưới lên giúp cá nhân thu thập, lưu trữ, tìm kiếm
   và chia sẻ tri thức trong công việc và học tập.

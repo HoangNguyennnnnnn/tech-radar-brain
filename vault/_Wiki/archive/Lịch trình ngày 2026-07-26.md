@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-26|2026-07-26]]'
+sources: ["2026-07-26"]
 status: archived
 summary: Nhật ký ghi lại các mốc thời gian công bố dự án và cuộc hẹn ăn tối diễn ra
   vào ngày 26/07/2026.

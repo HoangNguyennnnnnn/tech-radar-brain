@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut|2026-06-20 GitHub - Significant-GravitasAutoGPT
-  Aut]]'
+sources: ["2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut"]
 status: draft
 tags:
 - type/concept
@@ -21,7 +19,7 @@ Forge là bộ công cụ (toolkit) sẵn sàng sử dụng được cung cấp 
 - **Modular hóa**: Các thành phần bên trong Forge có thể được sử dụng độc lập để tăng tốc độ phát triển và giảm thiểu lượng mã rườm rà trong bất kỳ dự án agent nào.
 - **Tích hợp Benchmark**: Hỗ trợ tích hợp sẵn với agbenchmark và giao diện người dùng, giúp nhà phát triển nhanh chóng đưa agent vào môi trường kiểm thử và triển khai thực tế.
 
-Xem thêm: [[AutoGPT]], [[AutoGPT Classic]], [[LLM Agents & Frameworks]].
+Xem thêm: [[AutoGPT]], AutoGPT Classic, [[LLM Agents & Frameworks]].
 
 ## Liên quan
 - [[AutoGPT System Requirements]]

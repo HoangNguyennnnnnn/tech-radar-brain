@@ -2,8 +2,7 @@
 aliases:
 - Experimental Evaluation of HippoRAG
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Báo cáo chi tiết về cấu hình phần cứng, thực nghiệm trích xuất OpenIE và
   bảng điểm chuẩn của hệ thống Hippocampus (HippoRAG).

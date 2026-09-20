@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn|2026-06-23 Everything a Senior
-  Engineer Needs to Kn]]'
+sources: ["2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
 status: draft
 tags:
 - type/concept

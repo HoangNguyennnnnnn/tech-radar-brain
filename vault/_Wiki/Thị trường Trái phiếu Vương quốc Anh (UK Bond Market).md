@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-22_radar_Investors_get_real-time_view_o|2026-06-22 radar Investors get
-  real-time view o]]'
+sources: ["2026-06-22_radar_Investors_get_real-time_view_o"]
 status: draft
 tags:
 - type/concept

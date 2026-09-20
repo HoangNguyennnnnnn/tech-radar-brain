@@ -4,10 +4,7 @@ aliases:
 - Tiến hoá trí nhớ
 - add/update/supersede
 source_count: 3
-sources:
-- '[[2026-06-21_250419413_Mem0_Building_Production-Ready]]'
-- '[[2026-06-20_gist_LLM_Wiki_2]]'
-- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg]]'
+sources: ["2026-06-21_250419413_Mem0_Building_Production-Ready", "2026-06-20_gist_LLM_Wiki_2", "2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
 status: evergreen
 summary: 'Cập nhật trí nhớ như bộ não thật: ADD/UPDATE/NOOP + supersede (giữ lịch
   sử) + tự nối láng giềng + lan toả — theo Mem0 & A-MEM, không ghi đè mù.'

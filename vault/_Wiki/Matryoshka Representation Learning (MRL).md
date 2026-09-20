@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_220513147_Matryoshka|2026-07-23 220513147 Matryoshka]]'
+sources: ["2026-07-23_220513147_Matryoshka"]
 status: draft
 summary: Kỹ thuật học biểu diễn vector đa tỉ lệ lồng nhau, giúp giảm kích thước embedding
   mà không làm giảm độ chính xác.

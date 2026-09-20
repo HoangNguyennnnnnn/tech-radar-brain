@@ -1,10 +1,7 @@
 ---
-aliases: ["Cosine", "Độ tương đồng cosine", "cosine similarity", "Cosine Distance Metric"]
+aliases: ["Cosine", "Độ tương đồng cosine", "cosine similarity", "Cosine Distance Metric", "Cosine Measure"]
 source_count: 3
-sources:
-- '[[Cosine_similarity|Wikipedia: Cosine similarity]]'
-- 00_Inbox\Cosine_similarity.md
-- '[[Cosine_similarity|Cosine similarity]]'
+sources: ["Cosine_similarity"]
 status: evergreen
 tags:
 - type/concept

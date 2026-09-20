@@ -3,13 +3,7 @@ aliases:
 - Semantic Search
 - Tìm kiếm ngữ nghĩa
 source_count: 6
-sources:
-- '[[Semantic_search|Wikipedia: Semantic search]]'
-- '[[Information_retrieval|Wikipedia: IR]]'
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
-- '[[Vector_database|Vector database]]'
-- 00_Inbox\Semantic_search.md
-- '[[Semantic_search|Semantic search]]'
+sources: ["Semantic_search", "Information_retrieval", "2026-05-29_Tim_hieu_ve_GraphRAG_v2", "Vector_database"]
 status: review
 tags:
 - type/concept

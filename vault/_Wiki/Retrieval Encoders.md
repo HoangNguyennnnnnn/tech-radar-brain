@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
-- '[[Vector_database|Vector database]]'
+sources: ["2026-07-23_240514831_HippoRAG", "Vector_database"]
 status: draft
 summary: Các bộ mã hóa dày đặc (dense encoders) giúp liên kết truy vấn với các nút
   trong Knowledge Graph để hỗ trợ truy xuất thông tin.

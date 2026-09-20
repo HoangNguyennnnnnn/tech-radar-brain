@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -19,5 +18,5 @@ Tài liệu tổng hợp các giai đoạn huấn luyện, siêu tham số, dữ
 - [[LCLM Architecture Search and Training Datasets]]
 - [[Large Language Model]]
 - [[Nghiên cứu Kiến trúc và Tối ưu hóa LCLM]]
-- [[Latent Context Language Models (LCLMs)]]
+- [[LCLM (Latent Context Language Models)]]
 - [[Huấn luyện tiền liên tục (Continual Pre-training)]]

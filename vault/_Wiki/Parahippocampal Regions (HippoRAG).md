@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Thành phần trong kiến trúc HippoRAG mô phỏng chức năng định tuyến và liên
   kết thông tin giữa Neocortex và Hippocampus.

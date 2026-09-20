@@ -1,10 +1,6 @@
 ---
 source_count: 3
-sources:
-- '[[2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A|A-MEM (arXiv 2502.12110)]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
-- '[[2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A|2026-06-21 250212110 A-MEM
-  Agentic Memory for LLM A]]'
+sources: ["2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A", "2026-07-23_260609877_OnlineWiCER-Streaming"]
 status: draft
 tags:
 - type/concept

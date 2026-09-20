@@ -2,8 +2,7 @@
 aliases:
 - Finance Domain Instantiation
 source_count: 1
-sources:
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
+sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
 status: draft
 summary: Ứng dụng thực nghiệm của khung Online WiCER trong miền tài chính để dự báo
   biến động cổ phiếu S&P 500 từ dữ liệu tin tức.

@@ -1,15 +1,13 @@
 ---
 source_count: 3
-sources:
-- https://huggingface.co/datasets/teknium/OpenHermes-2.5
-- '[[Vector_database|Vector database]]'
-- '[[2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging|2026-07-12 tekniumOpenHermes-25
-  Datasets at Hugging]]'
+sources: ["https://huggingface.co/datasets/teknium/OpenHermes-2.5", "Vector_database", "2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "OpenHermes là tập dữ liệu tổng hợp (Synthetic Data) mang tính lịch sử, giúp huấn luyện các mô hình ngôn ngữ nhỏ đạt hiệu năng cao như mô hình lớn."
+aliases: ["OpenHermes Dataset"]
 ---
 
 # OpenHermes (Dataset)

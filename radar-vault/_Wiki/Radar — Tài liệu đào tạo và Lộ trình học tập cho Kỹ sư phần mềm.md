@@ -1,10 +1,5 @@
 ---
-aliases:
-- AWS DevOps
-- AI Agent
-- System Design
-- LangGraph
-- didilili
+aliases: ["AWS DevOps", "System Design", "LangGraph", "didilili"]
 source_count: 3
 status: draft
 tags:

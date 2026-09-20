@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Traditional Machine Learning là các thuật toán học từ dữ liệu đòi hỏi con người can thiệp vào bước trích xuất đặc trưng (Feature Engineering)."
+aliases: ["Học máy truyền thống", "Học máy cổ điển"]
 ---
 
 # Traditional Machine Learning

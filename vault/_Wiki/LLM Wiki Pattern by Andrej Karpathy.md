@@ -1,16 +1,7 @@
 ---
 aliases: ["LLM Wiki", "LLM-Wiki", "Karpathy LLM Wiki", "LLM Wiki và Hệ thống Tri thức Cá nhân", "Karpathy LLM-Wiki", "LLM Wiki Pattern", "Karpathy Wiki Pattern"]
 source_count: 7
-sources:
-- '[[2026-06-20_llm-wiki_GitHub|2026-06-20 llm-wiki GitHub]]'
-- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
-- '[[2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T|2026-06-20 GitHub - atomicstratallm-wiki-compiler
-  T]]'
-- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
-- 00_Inbox\2026-06-20_gist_LLM_Wiki.md
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
-- '[[2026-06-20_gist_LLM_Wiki|2026-06-20 gist LLM Wiki]]'
+sources: ["2026-06-20_llm-wiki_GitHub", "2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg", "2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T", "2026-06-20_gist_LLM_Wiki_2", "2026-06-20_gist_LLM_Wiki", "2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp"]
 status: draft
 summary: Kiến trúc hệ thống tri thức cá nhân dựa trên LLM và cấu trúc thư mục markdown
   liên kết chặt chẽ để tối ưu hóa truy xuất thông tin.
@@ -32,7 +23,7 @@ Mô hình LLM Wiki được chia thành ba lớp cốt lõi, giúp phân tách r
 
 1. **[[Raw sources]] (Lớp nguồn thô):** Là một tập hợp các tài liệu nguồn bất biến (immutable collection), bao gồm các bài báo, tài liệu nghiên cứu, hình ảnh và tệp dữ liệu ([[Raw sources]]).
 2. **[[Wiki layer (LLM Wiki)]] (Lớp wiki):** Thư mục chứa các tệp markdown do LLM tự động sinh ra và duy trì, bao gồm các tóm tắt, trang thực thể, trang khái niệm, bảng so sánh, tài liệu tổng quan và các bài tổng hợp (The wiki layer).
-3. **[[Schema (LLM Wiki)]] (Lớp cấu hình):** Là một tài liệu cấu hình như `CLAUDE.md` hoặc `AGENTS.md` có nhiệm vụ định nghĩa cấu trúc, các quy ước và quy trình làm việc cho LLM khi tương tác với hệ thống ([[Schema configuration]]).
+3. **[[Schema (LLM Wiki)]] (Lớp cấu hình):** Là một tài liệu cấu hình như `CLAUDE.md` hoặc `AGENTS.md` có nhiệm vụ định nghĩa cấu trúc, các quy ước và quy trình làm việc cho LLM khi tương tác với hệ thống (Schema configuration).
 
 ## Quy trình Nạp liệu và Vận hành (Ingestion & Maintenance)
 

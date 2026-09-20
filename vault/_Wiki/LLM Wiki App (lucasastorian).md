@@ -2,17 +2,13 @@
 aliases:
 - 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
 source_count: 4
-sources:
-- 00_Inbox/2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc.md
-- '[[2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc|2026-06-20 GitHub - lucasastorianllmwiki
-  Open Sourc]]'
-- '[[2026-06-20_gist_LLM_Wiki|2026-06-20 gist LLM Wiki]]'
-- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
+sources: ["2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc", "2026-06-20_gist_LLM_Wiki", "2026-06-20_gist_LLM_Wiki_2"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-09-18'
+summary: "LLM Wiki App (lucasastorian) là hiện thực hóa mã nguồn mở của LLM Wiki Pattern, tích hợp Next.js và VaultFS để quản lý tri thức cục bộ."
 ---
 
 # LLM Wiki App (lucasastorian)

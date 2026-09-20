@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
+sources: ["2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp"]
 status: draft
 summary: Ba nhóm tác vụ chính gồm Ingest (nạp), Query (truy vấn) và Lint (kiểm tra
   sức khỏe) do LLM thực hiện trên kho tri thức.

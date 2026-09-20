@@ -4,15 +4,13 @@ aliases:
 - decentralized finance
 - tài chính phi tập trung
 source_count: 2
-sources:
-- 00_Inbox\2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien.md
-- '[[2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien|2026-05-29 Lo trinh hoc
-  tap Crypto Blockchain toan dien]]'
+sources: ["2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien"]
 status: draft
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "DeFi là hệ sinh thái dịch vụ tài chính phi tập trung xây dựng trên Blockchain, loại bỏ trung gian truyền thống thông qua các giao thức tự động."
 ---
 
 # DeFi

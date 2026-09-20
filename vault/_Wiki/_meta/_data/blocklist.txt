@@ -6,3 +6,6 @@ Hybrid Fusion Formula
 Markdown Presentation Tools
 System Implementation
 Training Recipe
+MRL-AC
+MRL-E
+Mô hình Hai Hầm chứa

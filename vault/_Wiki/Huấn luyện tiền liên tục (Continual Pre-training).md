@@ -1,13 +1,13 @@
 ---
+type: concept
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Kỹ thuật huấn luyện giúp các mô hình LCLM học cách nén ngữ cảnh hiệu quả và bảo toàn khả năng của mô hình cơ sở."
+updated: '2026-09-19'
+summary: Kỹ thuật huấn luyện giúp các mô hình LCLM học cách nén ngữ cảnh hiệu quả
+  và bảo toàn khả năng của mô hình cơ sở.
 aliases: []
 ---
 
@@ -27,6 +27,7 @@ Huấn luyện tiền liên tục (Continual Pre-training) giúp các [[LCLM (La
 *   [[Large Language Model]]
 
 ## Liên quan
+- [[Post-Training Quantization]]
 - [[LCLM Architecture Search and Training Datasets]]
 - [[Huấn luyện và Quy trình Đào tạo LCLM]]
 - [[Architecture Search (LCLM)]]

@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
+sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming"]
 status: draft
 tags:
 - type/concept
@@ -48,6 +46,6 @@ Vòng lặp này tiếp tục cho đến khi thuộc tính được chứng minh
 
 **Liên quan đến [[Streaming Knowledge Compilation]] và [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]:**
 *   **Cảm hứng cho [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]:** Thuật toán [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] được lấy cảm hứng từ vòng lặp CEGAR (Counterexample-Guided Abstraction Refinement). Trong [[WiCER]], việc biên dịch wiki là bước trừu tượng hóa, đánh giá bằng câu hỏi là bước kiểm tra, và chẩn đoán các sự kiện thiếu (missing facts) từ các lỗi QA (counterexample) là bước tinh chỉnh.
-*   **Mở rộng sang [[Predictive CEGAR]]:** [[Streaming Knowledge Compilation]] và [[Online WiCER]] mở rộng mô hình CEGAR (Counterexample-Guided Abstraction Refinement) phản ứng này thành [[Predictive CEGAR]]. Thay vì chờ đợi các "counterexample" (lỗi QA) để chẩn đoán các khoảng trống tri thức, [[Predictive CEGAR]] sử dụng [[Materiality Signal (ϕt)]] để dự đoán và chủ động ghim thông tin quan trọng, chuyển từ chẩn đoán phản ứng sang tinh chỉnh chủ động, dựa trên dự đoán.
+*   **Mở rộng sang Predictive CEGAR:** [[Streaming Knowledge Compilation]] và [[Online WiCER]] mở rộng mô hình CEGAR (Counterexample-Guided Abstraction Refinement) phản ứng này thành Predictive CEGAR. Thay vì chờ đợi các "counterexample" (lỗi QA) để chẩn đoán các khoảng trống tri thức, Predictive CEGAR sử dụng [[Materiality Signal (ϕt)]] để dự đoán và chủ động ghim thông tin quan trọng, chuyển từ chẩn đoán phản ứng sang tinh chỉnh chủ động, dựa trên dự đoán.
 
 CEGAR (Counterexample-Guided Abstraction Refinement) cung cấp một khuôn khổ mạnh mẽ cho việc kiểm chứng và tinh chỉnh, và các nguyên tắc của nó đã được áp dụng sáng tạo để giải quyết các thách thức trong việc quản lý tri thức cho [[Large Language Model|LLM]] trong các môi trường động.

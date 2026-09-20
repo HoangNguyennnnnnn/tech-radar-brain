@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-23_Sakana_Fugu_Guide_2026_Pricing_API_Bench|2026-06-23 Sakana Fugu Guide
-  2026 Pricing API Bench]]'
+sources: ["2026-06-23_Sakana_Fugu_Guide_2026_Pricing_API_Bench"]
 status: draft
 tags:
 - type/concept

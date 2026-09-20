@@ -4950,3 +4950,101 @@ orphan=5 broken=1 stale=0
 
 ## [2026-09-19] merge | Templater Daily Note Date Function
 → gộp vào [[Templater Daily Note và Quy trình Trích xuất Dữ liệu]], redirect 1 link
+
+## [2026-09-19] save | GPTQ
+→ [[GPTQ]] (created)
+
+## [2026-09-19] evolve | GPTQ
+→ nối Nén mô hình ngôn ngữ lớn, Grouped-Query Attention, KV Cache Optimization
+
+## [2026-09-19] save | Post-Training Quantization
+→ [[Post-Training Quantization]] (created)
+
+## [2026-09-19] evolve | Post-Training Quantization
+→ nối Nén mô hình ngôn ngữ lớn, Nén ngữ cảnh end-to-end, KV Cache Optimization
+
+## [2026-09-19] save | Approximate Second-Order Information
+→ [[Approximate Second-Order Information]] (created)
+
+## [2026-09-19] evolve | Approximate Second-Order Information
+→ nối Hilbert Kernel Interpolator
+
+## [2026-09-19] rename | Approximate Second-Order Information
+→ [[Optimal Brain Quantization (OBQ)]], redirect 1 link
+
+## [2026-09-19] save | GPTQ
+→ REPLACE [[GPTQ]]
+
+## [2026-09-19] save | Optimal Brain Quantization (OBQ)
+→ REPLACE [[Optimal Brain Quantization (OBQ)]]
+
+## [2026-09-19] evolve | Optimal Brain Quantization (OBQ)
+→ nối Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5
+
+## [2026-09-19] save | Post-Training Quantization
+→ REPLACE [[Post-Training Quantization]]
+
+## [2026-09-19] evolve | Post-Training Quantization
+→ nối Huấn luyện tiền liên tục (Continual Pre-training), Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM, Amortized Compression
+
+## [2026-09-19] update | LCLM (Latent Context Language Models)
+→ merged (1 nguồn)
+
+## [2026-09-19] merge | Latent Context Language Models (LCLMs)
+→ gộp vào [[LCLM (Latent Context Language Models)]], redirect 29 link
+
+## [2026-09-19] update | MediaCrawler (NanmiCoder)
+→ merged (2 nguồn)
+
+## [2026-09-19] merge | MediaCrawler
+→ gộp vào [[MediaCrawler (NanmiCoder)]], redirect 5 link
+
+## [2026-09-19] merge | Materiality Signal and Volatility Metrics
+→ gộp vào [[Materiality Signal (ϕt)]], redirect 5 link
+
+## [2026-09-19] repair | 3 trang · gỡ 0 file lạ
+
+## [2026-09-19] fix-links | 36 trang
+nối lại 6 · gỡ 42 link gãy/self
+
+## [2026-09-19] repair | 105 trang · gỡ 0 file lạ
+
+## [2026-09-19] lint | 447 trang
+orphan=1 broken=0 stale=0
+
+## [2026-09-19] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-09-19] save | AWQ: ACTIVATION-AWARE WEIGHT QUANTIZATION FOR ON-DEVICE LLM COMPRESSION AND ACCELERATION
+→ [[AWQ- ACTIVATION-AWARE WEIGHT QUANTIZATION FOR ON-DEVICE LLM COMPRESSION AND ACCELERATION]] (created)
+
+## [2026-09-19] evolve | AWQ- ACTIVATION-AWARE WEIGHT QUANTIZATION FOR ON-DEVICE LLM COMPRESSION AND ACCELERATION
+→ nối Experimental Results and Scoring Performance of Context Compression, Nén mô hình ngôn ngữ lớn, Post-Training Quantization
+
+## [2026-09-19] update | AWQ- ACTIVATION-AWARE WEIGHT QUANTIZATION FOR ON-DEVICE LLM COMPRESSION AND ACCELERATION
+→ merged (1 nguồn)
+
+## [2026-09-19] evolve | AWQ- ACTIVATION-AWARE WEIGHT QUANTIZATION FOR ON-DEVICE LLM COMPRESSION AND ACCELERATION
+→ nối GPTQ, Amortized Compression, Cartridges and Context Compression SOTA Methods
+
+## [2026-09-20] query | GPTQ
+
+## [2026-09-20] repair | 392 trang · gỡ 0 file lạ
+
+## [2026-09-20] repair | 5 trang · gỡ 0 file lạ
+
+## [2026-09-20] save | AWQ (Activation-aware Weight Quantization)
+→ [[AWQ (Activation-aware Weight Quantization)]] (created)
+
+## [2026-09-20] rename | AWQ- ACTIVATION-AWARE WEIGHT QUANTIZATION FOR ON-DEVICE LLM COMPRESSION AND ACCELERATION
+→ [[AWQ hay GPTQ — chọn mặc định cho model mới]], redirect 6 link
+
+## [2026-09-20] lint | 450 trang
+orphan=1 broken=0 stale=0
+
+## [2026-09-20] lint | 450 trang
+orphan=0 broken=0 stale=0
+
+## [2026-09-20] query | AWQ chọn kênh nổi bật theo activation như thế nào?
+
+## [2026-09-20] lint | 450 trang
+orphan=0 broken=0 stale=0

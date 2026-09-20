@@ -9,6 +9,8 @@ tags:
 - wiki
 type: note
 updated: '2026-07-26'
+summary: "MCP secondbrain là hệ thống quản lý tri thức cá nhân tích hợp các công cụ đọc, lưu trữ, biên dịch Wiki và hỏi đáp để đóng gói kiến thức tự động."
+aliases: []
 ---
 
 # Tong-quan-ve-MCP-Second-Brain

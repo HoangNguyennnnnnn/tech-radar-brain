@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud|2026-06-20 GitHub - ussumantllm-wiki-compiler
-  Claud]]'
+sources: ["2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud"]
 status: draft
 tags:
 - type/concept

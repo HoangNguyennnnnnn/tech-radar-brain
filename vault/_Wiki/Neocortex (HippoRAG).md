@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Thành phần trong HippoRAG mô phỏng Neocortex, sử dụng LLM để trích xuất thực
   thể và chuyển đổi corpus thành Knowledge Graph không schema.

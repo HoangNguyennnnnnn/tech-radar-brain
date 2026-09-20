@@ -1,12 +1,13 @@
 ---
+type: note
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_AI_without_networks.md
+sources: ["2026-06-21_AI_without_networks"]
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-07-24'
+updated: '2026-09-19'
+summary: "Hilbert Kernel Interpolator là công cụ ước lượng nội suy không tham số, cốt lõi của Network-free AI, đảm bảo tính nhất quán thống kê."
+aliases: ["Hilbert Kernel Interpolation"]
 ---
 
 # Hilbert Kernel Interpolator
@@ -62,6 +63,7 @@ Có thể mở rộng bằng các biến đổi tọa độ $x \to \Phi(x)$ vớ
 | ANNs ([[Transformer (deep learning)|Transformer]]…) | Hàng tỷ | Phụ thuộc kiến trúc | ❌ |
 
 ## Liên quan
+- [[Optimal Brain Quantization (OBQ)]]
 - Ứng dụng Kiểm soát Tối ưu và Dự đoán Riemann Zeta
 - Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert
 - [[Hilbert Kernel Estimator và Khung sinh khối Không mạng]]

@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Synthetic Data là dữ liệu được tạo ra nhân tạo để mô phỏng dữ liệu thực tế, giúp huấn luyện mô hình khi dữ liệu thật khan hiếm hoặc cần bảo mật."
+aliases: ["Dữ liệu tổng hợp"]
 ---
 
 # Synthetic Data

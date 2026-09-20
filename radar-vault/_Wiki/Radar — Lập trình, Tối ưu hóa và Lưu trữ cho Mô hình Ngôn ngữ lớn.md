@@ -1,10 +1,5 @@
 ---
-aliases:
-- Hugging Face
-- Transformers
-- DSPy
-- Needle 2
-- LanceDB
+aliases: ["Transformers", "DSPy", "Needle 2", "LanceDB"]
 source_count: 4
 status: draft
 tags:

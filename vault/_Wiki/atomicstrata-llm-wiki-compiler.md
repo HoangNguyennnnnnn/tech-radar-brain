@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T|2026-06-20 GitHub - atomicstratallm-wiki-compiler
-  T]]'
+sources: ["2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T"]
 status: draft
 tags:
 - type/concept

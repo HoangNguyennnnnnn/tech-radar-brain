@@ -4,10 +4,7 @@ aliases:
 - AI Hermes
 - Nous Research
 source_count: 3
-sources:
-- '[[2026-06-21_httpsrawgithubusercontentcomnousresearch|Hermes Agent README (GitHub)]]'
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
-- 00_Inbox\2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging.md
+sources: ["2026-06-21_httpsrawgithubusercontentcomnousresearch", "2026-06-21_SOTA_RAG_Variants_Overview", "2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging"]
 status: review
 summary: Hệ sinh thái mô hình + công cụ AI mã nguồn mở, không kiểm duyệt của Nous
   Research.

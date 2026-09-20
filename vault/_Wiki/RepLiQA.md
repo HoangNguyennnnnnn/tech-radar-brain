@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+sources: ["2026-07-23_260507068_WiCER"]
 status: draft
 summary: Bộ benchmark QA đa miền, không bị nhiễm bẩn, sử dụng tài liệu tổng hợp để
   đánh giá chính xác khả năng truy xuất của LLM.

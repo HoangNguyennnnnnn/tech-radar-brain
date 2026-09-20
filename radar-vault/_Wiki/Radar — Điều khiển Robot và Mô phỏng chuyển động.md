@@ -1,10 +1,5 @@
 ---
-aliases:
-- GR00T
-- Whole-Body Control
-- GEAR-SONIC
-- MotionBricks
-- NVIDIA
+aliases: ["GR00T", "Whole-Body Control", "GEAR-SONIC", "MotionBricks"]
 source_count: 1
 status: draft
 tags:

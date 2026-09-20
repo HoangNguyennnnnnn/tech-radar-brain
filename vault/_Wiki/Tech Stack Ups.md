@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-22_radar_GLM_52_vs_Opus|2026-06-22 radar GLM 52 vs Opus]]'
+sources: ["2026-06-22_radar_GLM_52_vs_Opus"]
 status: draft
 tags:
 - type/concept

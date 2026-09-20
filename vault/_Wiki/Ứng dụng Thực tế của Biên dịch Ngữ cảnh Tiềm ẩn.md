@@ -2,8 +2,7 @@
 aliases:
 - Ứng dụng LCC
 source_count: 1
-sources:
-- '[[2026-07-23_260221221_LatentContextCompilation|2026-07-23 260221221 LatentContextCompilation]]'
+sources: ["2026-07-23_260221221_LatentContextCompilation"]
 status: draft
 summary: Phân tích việc ứng dụng Latent Context Compilation trong tối ưu hóa tài nguyên,
   triển khai thiết bị biên và quản lý tri thức doanh nghiệp.

@@ -4,9 +4,7 @@ aliases:
 - WikiEval Dataset
 - explodinggradients/WikiEval
 source_count: 1
-sources:
-- '[[2026-09-18_230915217_Ragas_Automated_Evaluation_RAG|arXiv:2309.15217 — Ragas
-  paper]]'
+sources: ["2026-09-18_230915217_Ragas_Automated_Evaluation_RAG"]
 status: draft
 summary: Dataset đánh giá RAG gồm 50 bộ (question, context, answer) từ Wikipedia post-2022,
   annotated bởi người theo 3 chiều Faithfulness/Answer Relevance/Context Relevance.

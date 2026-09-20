@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Khả năng của hệ thống AI trong việc kết hợp thông tin từ nhiều nguồn hoặc
   đoạn văn bản khác nhau để hình thành hiểu biết toàn diện.

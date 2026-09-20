@@ -1,7 +1,5 @@
 ---
-aliases:
-- Công nghệ Tạo sinh
-- Chỉnh sửa Hình ảnh-Video
+aliases: ["Chỉnh sửa Hình ảnh-Video"]
 source_count: 17
 status: archived
 tags:

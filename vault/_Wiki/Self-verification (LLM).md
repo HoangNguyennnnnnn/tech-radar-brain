@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_230911495_ChainOfVerification|2026-07-23 230911495 ChainOfVerification]]'
+sources: ["2026-07-23_230911495_ChainOfVerification"]
 status: draft
 tags:
 - type/concept

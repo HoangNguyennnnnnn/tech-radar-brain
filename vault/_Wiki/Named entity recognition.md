@@ -3,10 +3,7 @@ aliases:
 - NER
 - Nhận dạng thực thể
 source_count: 3
-sources:
-- '[[Named_entity_recognition|Wikipedia: Named-entity recognition]]'
-- 00_Inbox\Named_entity_recognition.md
-- '[[Named_entity_recognition|Named entity recognition]]'
+sources: ["Named_entity_recognition"]
 status: review
 tags:
 - type/concept

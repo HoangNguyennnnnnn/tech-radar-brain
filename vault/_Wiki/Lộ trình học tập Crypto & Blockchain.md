@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien|2026-05-29 Lo trinh hoc
-  tap Crypto Blockchain toan dien]]'
+sources: ["2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien"]
 status: draft
 tags:
 - type/concept
@@ -41,4 +39,4 @@ Hệ sinh thái [[Blockchain]] phân tầng rõ rệt từ lớp nền tảng đ
 - **[[Layer 2]]:** Arbitrum, Optimism, và Base đóng vai trò mở rộng quy mô, tăng tốc độ và giảm phí giao dịch.
 - **Môi trường [[Testnet]]:** Sepolia và Devnet là các môi trường thử nghiệm nơi người dùng có thể nhận coin faucet miễn phí để kiểm thử ứng dụng.
 
-Để bảo vệ tài khoản và giao dịch trên các nền tảng Web3, người dùng bắt buộc phải áp dụng [[Xác thực 2 lớp]] thông qua các công ứng dụng phổ biến như [[Google Authenticator]].
+Để bảo vệ tài khoản và giao dịch trên các nền tảng Web3, người dùng bắt buộc phải áp dụng [[Xác thực 2 lớp]] thông qua các công ứng dụng phổ biến như Google Authenticator.

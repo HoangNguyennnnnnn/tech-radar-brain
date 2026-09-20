@@ -1,10 +1,5 @@
 ---
-aliases:
-- GR00T
-- NVIDIA
-- WeatherNext 2
-- Google DeepMind
-- Humanoid Robot
+aliases: ["GR00T", "WeatherNext 2", "Google DeepMind", "Humanoid Robot"]
 source_count: 2
 status: draft
 tags:

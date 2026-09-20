@@ -1,10 +1,6 @@
 ---
 source_count: 3
-sources:
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
-- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
-- '[[2026-06-20_llm-wiki_GitHub|2026-06-20 llm-wiki GitHub]]'
+sources: ["2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp", "2026-06-20_gist_LLM_Wiki_2", "2026-06-20_llm-wiki_GitHub"]
 status: draft
 summary: Mô hình phân tách 3 tầng gồm nguồn thô bất biến, không gian wiki do LLM tạo
   lập và schema điều khiển để duy trì tri thức bền vững.

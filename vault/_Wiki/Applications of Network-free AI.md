@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_AI_without_networks.md
+sources: ["2026-06-21_AI_without_networks"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Applications of Network-free AI chứng minh phương pháp nội suy không tham số Hilbert Kernel có thể thay thế mạng nơ-ron trong các bài toán phức tạp."
+aliases: []
 ---
 
 # Applications of Network-free AI

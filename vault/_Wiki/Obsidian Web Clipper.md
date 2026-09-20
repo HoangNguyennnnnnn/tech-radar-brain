@@ -1,10 +1,7 @@
 ---
 type: concept
 source_count: 2
-sources:
-- '[[2026-06-20_llm-wiki_GitHub|2026-06-20 llm-wiki GitHub]]'
-- '[[2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc|2026-06-20 GitHub - lucasastorianllmwiki
-  Open Sourc]]'
+sources: ["2026-06-20_llm-wiki_GitHub", "2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc"]
 status: draft
 tags:
 - type/concept

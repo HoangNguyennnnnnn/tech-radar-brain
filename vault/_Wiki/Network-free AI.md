@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_AI_without_networks.md
+sources: ["2026-06-21_AI_without_networks"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Network-free AI là hướng tiếp cận thay thế mạng nơ-ron hộp đen bằng các phương pháp nội suy dữ liệu minh bạch, không tham số để tăng tính giải thích."
+aliases: ["AI không dùng mạng nơ-ron"]
 ---
 
 # Network-free AI

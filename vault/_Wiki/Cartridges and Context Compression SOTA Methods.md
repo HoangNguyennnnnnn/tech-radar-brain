@@ -1,14 +1,15 @@
 ---
+type: concept
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Tổng hợp các phương pháp nén ngữ cảnh tiên tiến như Cartridges, KVZip, LLMLingua và CEPE trong hệ sinh thái LLM."
-aliases: ["SOTA Context Compression Methods"]
+updated: '2026-09-19'
+summary: Tổng hợp các phương pháp nén ngữ cảnh tiên tiến như Cartridges, KVZip, LLMLingua
+  và CEPE trong hệ sinh thái LLM.
+aliases:
+- SOTA Context Compression Methods
 ---
 
 # Cartridges and Context Compression SOTA Methods

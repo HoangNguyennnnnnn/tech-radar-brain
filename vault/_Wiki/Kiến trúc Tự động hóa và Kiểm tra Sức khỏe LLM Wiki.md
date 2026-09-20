@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_gist_LLM_Wiki|2026-06-20 gist LLM Wiki]]'
+sources: ["2026-06-20_gist_LLM_Wiki"]
 status: draft
 tags:
 - type/concept
@@ -16,7 +15,7 @@ aliases: []
 Cơ chế tự động hóa, kiểm tra chất lượng và các biến thể mã nguồn mở của hệ thống LLM Wiki.
 
 ## Tự động hóa Tác vụ và Kiểm tra Sức khỏe Hệ thống
-Trong mô hình [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy), [[LLM Agent]] đóng vai trò chủ đạo trong việc xây dựng các chi tiết chuyên sâu thông qua sự cộng tác tương tác với người dùng. Người dùng không trực tiếp viết hay duy trì wiki, mà [[Large Language Model|LLM]] sẽ thực hiện các chỉnh sửa dựa trên ngữ cảnh hội thoại. Để đảm bảo độ bền vững của cấu trúc, [[Large Language Model|LLM]] thực hiện các đợt kiểm tra sức khỏe định kỳ (*health-check*) nhằm phát hiện và xử lý:
+Trong mô hình [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy), LLM Agent đóng vai trò chủ đạo trong việc xây dựng các chi tiết chuyên sâu thông qua sự cộng tác tương tác với người dùng. Người dùng không trực tiếp viết hay duy trì wiki, mà [[Large Language Model|LLM]] sẽ thực hiện các chỉnh sửa dựa trên ngữ cảnh hội thoại. Để đảm bảo độ bền vững của cấu trúc, [[Large Language Model|LLM]] thực hiện các đợt kiểm tra sức khỏe định kỳ (*health-check*) nhằm phát hiện và xử lý:
 - Các mâu thuẫn thông tin ([[Case 5 — Mâu thuẫn (thông tin trái nhau)]]).
 - Các tuyên bố đã cũ hoặc lỗi thời ([[Case 6 — Supersede (claim cũ sai)]]).
 - Các trang mồ côi (*orphan pages*), trang còn thiếu, thiếu liên kết chéo hoặc các khoảng trống dữ liệu (*data gaps*).

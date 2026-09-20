@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
+sources: ["2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
 status: draft
 summary: Phương pháp truy xuất thông tin từ kho dữ liệu kết hợp với LLM để tạo câu
   trả lời mà không qua các bước xử lý phức tạp.

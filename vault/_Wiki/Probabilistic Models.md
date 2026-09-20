@@ -1,14 +1,13 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
-- '[[2026-06-21_httpsrawgithubusercontentcomnashsullm_wi|2026-06-21 httpsrawgithubusercontentcomnashsullm
-  wi]]'
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr", "2026-06-21_httpsrawgithubusercontentcomnashsullm_wi"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Probabilistic Models là nền tảng AI sử dụng phân phối xác suất để suy luận và định lượng sự không chắc chắn trong các môi trường dữ liệu phức tạp."
+aliases: []
 ---
 
 # Probabilistic Models

@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+sources: ["2026-07-23_260507068_WiCER"]
 status: draft
 summary: Tài liệu chi tiết về tập dữ liệu RepLiQA, cấu hình phần cứng và các thông
   số đánh giá thực nghiệm cho mô hình.

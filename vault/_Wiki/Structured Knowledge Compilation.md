@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
+sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming"]
 status: draft
 summary: Phương pháp tổ chức tài liệu thành các biểu diễn trung gian như cây hoặc
   đồ thị để tăng hiệu quả truy xuất và tạo sinh cho LLM.

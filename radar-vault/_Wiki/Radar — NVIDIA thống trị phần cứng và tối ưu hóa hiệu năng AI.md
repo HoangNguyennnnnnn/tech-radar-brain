@@ -1,8 +1,5 @@
 ---
-aliases:
-- NVIDIA thống trị phần cứng
-- tối ưu hóa hiệu năng AI
-- NVIDIA
+aliases: ["NVIDIA thống trị phần cứng", "tối ưu hóa hiệu năng AI"]
 source_count: 15
 status: draft
 tags:

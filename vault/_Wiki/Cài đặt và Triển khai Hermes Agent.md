@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-21_httpsrawgithubusercontentcomnousresearch|2026-06-21 httpsrawgithubusercontentcomnousresearch]]'
+sources: ["2026-06-21_httpsrawgithubusercontentcomnousresearch"]
 status: draft
 tags:
 - type/concept

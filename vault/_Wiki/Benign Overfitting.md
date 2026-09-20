@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_AI_without_networks.md
+sources: ["2026-06-21_AI_without_networks"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Benign Overfitting là hiện tượng mô hình học máy dù khớp hoàn hảo dữ liệu nhiễu nhưng vẫn đạt khả năng khái quát hóa tốt trên dữ liệu mới."
+aliases: ["Overfitting lành tính"]
 ---
 
 # Benign Overfitting

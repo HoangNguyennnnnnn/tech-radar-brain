@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-24_ImprovedMeanFlow|2026-07-24 ImprovedMeanFlow]]'
+sources: ["2026-07-24_ImprovedMeanFlow"]
 status: draft
 summary: Chi tiết các tham số cấu hình, hàm toán học và kỹ thuật điều kiện hóa quy
   mô hướng dẫn (CFG) dùng trong iMF.

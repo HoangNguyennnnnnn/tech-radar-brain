@@ -1,14 +1,17 @@
 ---
+type: concept
 source_count: 1
-sources:
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
+sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
 status: draft
 tags:
 - type/concept
-type: concept
 updated: '2026-07-23'
-summary: "Tín hiệu chấm điểm tầm quan trọng của tài liệu, hỗ trợ Online WiCER ghim thông tin vào KV Cache của LLM một cách chủ động."
-aliases: []
+summary: Tín hiệu chấm điểm tầm quan trọng của tài liệu, hỗ trợ Online WiCER ghim
+  thông tin vào KV Cache của LLM một cách chủ động.
+aliases:
+- Materiality Signal and Volatility Metrics
+- Materiality Signal
+- Abnormal Volatility Ratio
 ---
 
 # Materiality Signal (ϕt)

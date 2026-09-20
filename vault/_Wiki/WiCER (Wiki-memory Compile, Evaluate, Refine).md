@@ -1,11 +1,7 @@
 ---
-aliases:
-- Wiki-memory Compile Evaluate Refine
-- WiCER algorithm
+aliases: ["Wiki-memory Compile Evaluate Refine", "WiCER algorithm", "WiCER"]
 source_count: 2
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
+sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming"]
 status: draft
 summary: Thuật toán lặp lấy cảm hứng từ CEGAR nhằm thu hẹp khoảng cách biên dịch và
   khắc phục lỗi trong LLM Wiki.
@@ -28,7 +24,7 @@ Hệ thống mô hình hóa hệ thống bê tông $M$ dưới dạng một [[LL
 Trong quá trình thực thi, mỗi lần lặp WiCER tiêu tốn khoảng 130K token đầu vào API và 17K token đầu ra. Với mức giá của Sonnet, chi phí cho mỗi vòng lặp dao động từ $1 đến $2 và hoàn thành trong khoảng 50 phút. Mỗi tác vụ trích xuất khoảng 50 đến 100 từ cho mỗi lỗi thất bại, so với khoảng 700 từ cho mỗi tài liệu nguồn gốc.
 
 ## Kết quả và Hiệu năng Thực nghiệm
-Thông qua việc đánh giá trên 17 miền của [[RepLiQA (Benchmark)]] bao gồm 6.800 câu hỏi, WiCER chứng minh khả năng phục hồi vượt trội. 
+Thông qua việc đánh giá trên 17 miền của [[RepLiQA|RepLiQA (Benchmark)]] bao gồm 6.800 câu hỏi, WiCER chứng minh khả năng phục hồi vượt trội. 
 - WiCER giảm tỷ lệ lỗi nghiêm trọng (catastrophic failure) xuống còn $24.8\%$ từ mức $55.1\%$, tương đương mức giảm tương đối **55%** so với phương pháp [[Full-context KV cache inference|full-context thô]].
 - WiCER phục hồi **80%** chất lượng bị mất trong quá trình biên dịch mù, đạt điểm trung bình là 3.24 so với 3.47 của full-context thô.
 - Trong tổng số 17 chủ đề, có 10 chủ đề đạt đỉnh ở lần lặp thứ 2, trong khi 7 chủ đề còn lại đạt đỉnh ở lần lặp thứ 1 hoặc không tăng thêm. Có 16/17 chủ đề cải thiện chất lượng rõ rệt, chỉ duy nhất 1 chủ đề không có sự tăng trưởng và hội tụ sớm.

@@ -1,16 +1,16 @@
 ---
+type: concept
 aliases:
 - LLM Compression
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
 - auto-concept
-type: concept
-updated: '2026-07-24'
-summary: "Tập hợp các kỹ thuật giảm kích thước và yêu cầu tính toán của LLM nhằm tối ưu hóa hiệu suất, chi phí và khả năng triển khai trên các thiết bị hạn chế."
+updated: '2026-09-19'
+summary: Tập hợp các kỹ thuật giảm kích thước và yêu cầu tính toán của LLM nhằm tối
+  ưu hóa hiệu suất, chi phí và khả năng triển khai trên các thiết bị hạn chế.
 ---
 
 # Nén mô hình ngôn ngữ lớn
@@ -23,6 +23,9 @@ Nén [[Large Language Model|mô hình ngôn ngữ lớn]] ([[Large Language Mode
 *   Các nghiên cứu gần đây liên tục tìm kiếm các phương pháp tối ưu hóa, nén token và phục vụ mô hình ([[LLM Serving]]) hiệu quả hơn, cho thấy đây là một lĩnh vực nghiên cứu kỹ thuật sôi động.
 
 ## Liên quan
+- [[AWQ (Activation-aware Weight Quantization)]]
+- [[Post-Training Quantization]]
+- [[GPTQ]]
 - [[Latent Context Compilation]]
 - [[Matryoshka Representation Learning (MRL)]]
 - [[Qwen3-4B-Instruct-2507]]
@@ -57,9 +60,9 @@ Nén mô hình ngôn ngữ lớn là một lĩnh vực nghiên cứu và phát t
 
 **Các phương pháp chính:**
 *   **[[Nén ngữ cảnh end-to-end]]**: Tập trung vào việc giảm kích thước của ngữ cảnh đầu vào trước khi nó được xử lý bởi mô hình chính. Các phương pháp này bao gồm:
-    *   [[Nén soft-token]]: Chuyển đổi ngữ cảnh dài thành một chuỗi nhúng liên tục ngắn hơn (ví dụ: [[Latent Context Language Models (LCLMs)]]).
+    *   [[Nén soft-token]]: Chuyển đổi ngữ cảnh dài thành một chuỗi nhúng liên tục ngắn hơn (ví dụ: [[LCLM (Latent Context Language Models)]]).
     *   [[Nén hard-token]]: Chọn lọc hoặc tóm tắt các token thực tế từ ngữ cảnh.
 *   **[[Nén KV Cache]]**: Trực tiếp giảm dấu chân bộ nhớ của [[KV Cache]] trong quá trình suy luận.
 *   **Nén mô hình (Model Compression)**: Các kỹ thuật như lượng tử hóa (quantization), cắt tỉa (pruning), chưng cất tri thức (knowledge distillation) để giảm kích thước của chính mô hình.
 
-[[Latent Context Language Models (LCLMs)]] là một đóng góp quan trọng trong lĩnh vực [[Nén ngữ cảnh end-to-end]], đặc biệt là trong việc giải quyết các thách thức của [[Long-Context Language Model Inference]] bằng cách cung cấp một giải pháp nén ngữ cảnh hiệu quả và chất lượng cao.
+[[LCLM (Latent Context Language Models)]] là một đóng góp quan trọng trong lĩnh vực [[Nén ngữ cảnh end-to-end]], đặc biệt là trong việc giải quyết các thách thức của [[Long-Context Language Model Inference]] bằng cách cung cấp một giải pháp nén ngữ cảnh hiệu quả và chất lượng cao.

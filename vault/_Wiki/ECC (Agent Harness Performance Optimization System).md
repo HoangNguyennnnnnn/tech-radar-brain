@@ -4,9 +4,7 @@ aliases:
 - Agent Harness Performance Optimization System
 - ECC v2.0.0
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_affaan-mECC_The_agent_harness_p|2026-06-20 GitHub - affaan-mECC
-  The agent harness p]]'
+sources: ["2026-06-20_GitHub_-_affaan-mECC_The_agent_harness_p"]
 status: draft
 summary: Hệ điều hành khai thác và tối ưu hóa tác nhân mã hóa đa nền tảng, cung cấp
   kỹ năng, hook và quy tắc tích hợp cho Claude Code, Cursor, Codex và GitHub Copilot.

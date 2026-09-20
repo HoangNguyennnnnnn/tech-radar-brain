@@ -1,15 +1,13 @@
 ---
 source_count: 4
-sources:
-- 00_Inbox/2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud.md
-- 00_Inbox/2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T.md
-- 00_Inbox/2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub.md
-- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
+sources: ["2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud", "2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T", "2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub", "2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Wiki Compiler là mô hình coi LLM như trình biên dịch để chuyển đổi Raw sources thành các trang Wiki có cấu trúc, thay thế cho hệ thống RAG truyền thống."
+aliases: ["Trình biên dịch Wiki"]
 ---
 
 # Wiki Compiler
@@ -57,7 +55,7 @@ Giống như mã nguồn đã được biên dịch thành file thực thi chạ
 
 ## Cập nhật [2026-07-24]
 
-Wiki Compiler chỉ nhóm các công cụ và tác nhân LLM chịu trách nhiệm tự động hóa việc tổ chức, biên dịch và cấu trúc hóa các mảnh dữ liệu Markdown thô thành một hệ thống wiki mạch lạc, có liên kết chéo (`[[Tên trang]]`).
+Wiki Compiler chỉ nhóm các công cụ và tác nhân LLM chịu trách nhiệm tự động hóa việc tổ chức, biên dịch và cấu trúc hóa các mảnh dữ liệu Markdown thô thành một hệ thống wiki mạch lạc, có liên kết chéo (`Tên trang`).
 
 Trong hệ sinh thái [[LLM Wiki Pattern by Andrej Karpathy]], các giải pháp tiêu biểu bao gồm:
 - **`wiki-compiler`**: Trình biên dịch hướng dẫn bằng LLM chuyên tổ chức các mảnh dữ liệu thành wiki có cấu trúc.

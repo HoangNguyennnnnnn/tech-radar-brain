@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox\Graph_database.md
-- '[[Graph_database|Graph database]]'
+sources: ["Graph_database"]
 status: draft
 tags:
 - type/concept

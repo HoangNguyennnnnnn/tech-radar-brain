@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien|2026-05-29 Lo trinh hoc
-  tap Crypto Blockchain toan dien]]'
+sources: ["2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien"]
 status: draft
 tags:
 - type/concept

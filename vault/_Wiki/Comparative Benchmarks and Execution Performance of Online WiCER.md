@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
+sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
 status: draft
 tags:
 - type/concept
@@ -16,7 +15,7 @@ aliases: ["Execution Performance WiCER"]
 Phân tích chi tiết về độ trễ, thông lượng xử lý dòng tin tức, và các biến thể siêu tham số khi triển khai [[Online WiCER framework]] trên phần cứng Apple M4.
 
 ## Các Đường dẫn Suy luận và Hiệu năng Phần cứng
-Hệ thống hỗ trợ nhiều đường dẫn suy luận khác nhau chạy trên phần cứng [[Apple M4]] với 24GB bộ nhớ hợp nhất sử dụng mô hình [[Llama 3.1 8B]] lượng tử hóa 4-bit qua MLX. Dòng cấp dữ liệu Finnhub S&P 500 có trạng thái ổn định khoảng $120$ bài báo/giờ và đạt đỉnh khoảng $500$ bài báo/giờ trong mùa công bố báo cáo tài chính. 
+Hệ thống hỗ trợ nhiều đường dẫn suy luận khác nhau chạy trên phần cứng Apple M4 với 24GB bộ nhớ hợp nhất sử dụng mô hình [[Llama 3.1 8B]] lượng tử hóa 4-bit qua MLX. Dòng cấp dữ liệu Finnhub S&P 500 có trạng thái ổn định khoảng $120$ bài báo/giờ và đạt đỉnh khoảng $500$ bài báo/giờ trong mùa công bố báo cáo tài chính. 
 
 | Đường dẫn Suy luận (Scoring Path) | Độ trễ Trung bình (ms) | Thông lượng (Bài báo / Giờ) |
 | :--- | :--- | :--- |
@@ -25,7 +24,7 @@ Hệ thống hỗ trợ nhiều đường dẫn suy luận khác nhau chạy tr�
 | **Zero-Shot Path** | $456.9$ | $7,879$ |
 | **Hybrid Path ($\alpha = 0.4$)** | $113.9$ | $31,607$ |
 
-Bộ định tuyến lai ([[Hybrid router]]) định tuyến chỉ 4% các bài báo mơ hồ sang chế độ zero-shot, giúp hệ thống đạt độ chính xác tương đương trong khi vẫn duy trì được 83% thông lượng của đường dẫn chỉ sử dụng phần đầu (head-only throughput) ở mức $31,607$ bài báo/giờ. Đầu phân loại mang lại khả năng mở rộng thông lượng gấp $63\times$ so với lưu lượng dòng đỉnh trên phần cứng thương mại.
+Bộ định tuyến lai (Hybrid router) định tuyến chỉ 4% các bài báo mơ hồ sang chế độ zero-shot, giúp hệ thống đạt độ chính xác tương đương trong khi vẫn duy trì được 83% thông lượng của đường dẫn chỉ sử dụng phần đầu (head-only throughput) ở mức $31,607$ bài báo/giờ. Đầu phân loại mang lại khả năng mở rộng thông lượng gấp $63\times$ so với lưu lượng dòng đỉnh trên phần cứng thương mại.
 
 ## Phân tích Biến thể Kiến trúc và Siêu tham số
 Các thực nghiệm đánh giá ảnh hưởng của các siêu tham số và mô hình nền tảng (backbone) khác nhau cho thấy:

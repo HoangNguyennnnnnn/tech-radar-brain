@@ -2,8 +2,7 @@
 aliases:
 - Antigravity Integration
 source_count: 1
-sources:
-- '[[2026-07-26|2026-07-26]]'
+sources: ["2026-07-26"]
 status: draft
 summary: Antigravity được tích hợp giao thức MCP nhằm kết nối trực tiếp cơ sở tri
   thức cục bộ với các AI editor để tối ưu hóa hiệu suất lập trình.

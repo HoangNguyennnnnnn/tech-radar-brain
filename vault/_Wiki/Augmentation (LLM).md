@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-23_230911495_ChainOfVerification|2026-07-23 230911495 ChainOfVerification]]'
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_230911495_ChainOfVerification", "2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 summary: Nhóm các phương pháp như RAG sử dụng tài nguyên bên ngoài để hỗ trợ LLM,
   giúp giảm thiểu ảo giác và tăng độ chính xác thông tin.

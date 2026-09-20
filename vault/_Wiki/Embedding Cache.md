@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[Embedding Cache|Embedding Cache]]'
-- 00_Inbox\Embedding Cache.md
+sources: ["Embedding Cache"]
 status: draft
 tags:
 - type/concept

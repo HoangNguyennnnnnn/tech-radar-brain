@@ -4,13 +4,7 @@ aliases:
 - Knowledge Graph
 - Đồ thị tri thức
 source_count: 6
-sources:
-- '[[Knowledge_graph|Wikipedia: Knowledge graph]]'
-- '[[Graph_database|Wikipedia: Graph database]]'
-- '[[Neo4j|Wikipedia: Neo4j]]'
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
-- 00_Inbox\Knowledge_graph.md
-- '[[Knowledge_graph|Knowledge graph]]'
+sources: ["Knowledge_graph", "Graph_database", "Neo4j", "2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
 status: review
 tags:
 - type/concept

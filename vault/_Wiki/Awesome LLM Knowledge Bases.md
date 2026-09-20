@@ -1,13 +1,13 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg.md
-- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
+sources: ["2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Awesome LLM Knowledge Bases là danh sách tuyển chọn các công cụ và quy trình xây dựng cơ sở tri thức cá nhân được hỗ trợ bởi LLM."
+aliases: []
 ---
 
 # Awesome LLM Knowledge Bases

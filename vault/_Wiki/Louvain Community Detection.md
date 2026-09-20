@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr|2026-06-20 GitHub - nashsullm
-  wiki LLM Wiki is a cr]]'
+sources: ["2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr"]
 status: draft
 tags:
 - type/concept

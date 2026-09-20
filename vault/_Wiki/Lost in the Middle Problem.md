@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+sources: ["2026-07-23_260507068_WiCER"]
 status: draft
 summary: Hiện tượng LLM khó truy xuất thông tin quan trọng nằm ở giữa ngữ cảnh dài,
   thường chỉ chú ý đến phần đầu hoặc cuối.

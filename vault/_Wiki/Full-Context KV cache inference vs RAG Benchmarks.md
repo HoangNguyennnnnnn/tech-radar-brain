@@ -1,8 +1,7 @@
 ---
 aliases: ["Full-Context vs RAG", "So sánh Full-context và RAG"]
 source_count: 1
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+sources: ["2026-07-23_260507068_WiCER"]
 status: draft
 summary: So sánh hiệu năng, tốc độ TTFT, throughput và chất lượng trả lời giữa Full-context
   KV cache inference và RAG truyền thống.

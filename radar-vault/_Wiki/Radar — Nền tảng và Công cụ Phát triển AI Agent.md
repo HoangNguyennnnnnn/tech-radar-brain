@@ -1,15 +1,5 @@
 ---
-aliases:
-- Orca
-- SkillOpt
-- OpenCodeReview
-- AI Agent
-- Agent OS
-- Claude Code
-- OpenAI
-- Gemini
-- Nango
-- Open Source
+aliases: ["Orca", "SkillOpt", "OpenCodeReview", "Agent OS", "Claude Code", "OpenAI", "Gemini", "Nango", "Open Source"]
 source_count: 30
 status: draft
 tags:

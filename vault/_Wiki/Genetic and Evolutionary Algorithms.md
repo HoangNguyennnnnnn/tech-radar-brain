@@ -1,14 +1,13 @@
 ---
 type: note
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
-- '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
-  Breaking Away fr]]'
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr"]
 status: review
 tags:
 - type/note
 updated: '2026-07-24'
+summary: "Genetic and Evolutionary Algorithms là các kỹ thuật tối ưu hóa lấy cảm hứng từ tiến hóa sinh học để giải quyết các bài toán phức tạp."
+aliases: ["EAs", "Thuật toán tiến hóa"]
 ---
 
 # Genetic and Evolutionary Algorithms

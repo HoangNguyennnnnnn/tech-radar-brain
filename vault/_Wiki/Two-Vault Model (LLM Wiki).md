@@ -6,6 +6,8 @@ tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Two-Vault Model là kiến trúc tách biệt Machine-Compiled Vault và Human-Curated Vault để tránh việc AI ghi đè lên các phân tích sâu sắc của con người."
+aliases: []
 ---
 
 # Two-Vault Model (LLM Wiki)

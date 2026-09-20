@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_220513147_Matryoshka|2026-07-23 220513147 Matryoshka]]'
+sources: ["2026-07-23_220513147_Matryoshka"]
 status: draft
 summary: Kỹ thuật phân loại quy mô lớn tối ưu tài nguyên bằng cách sử dụng các biểu
   diễn thô-đến-tinh (coarse-to-fine) từ Matryoshka Representation Learning.

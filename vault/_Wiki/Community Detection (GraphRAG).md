@@ -1,14 +1,13 @@
 ---
 source_count: 1
-sources:
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
+sources: ["2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
 status: draft
 tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
 summary: "Kỹ thuật gom cụm các thực thể có liên kết chặt chẽ trong đồ thị tri thức để hỗ trợ trả lời các truy vấn vĩ mô."
-aliases: []
+aliases: ["Community detection"]
 ---
 
 # Community Detection (GraphRAG)

@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn|2026-06-23 Everything a Senior
-  Engineer Needs to Kn]]'
+sources: ["2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
 status: draft
 summary: Giải thích cách tính toán vector, ma trận Attention, Grouped-Query Attention
   và các tối ưu hóa phần cứng GPU.
@@ -26,7 +24,7 @@ Chi phí tính toán của cơ chế attention tăng theo bậc toàn phương $
 
 ### Các Biến Thể Attention Nâng Cao
 * **[[Grouped-Query Attention]] (GQA)**: Giúp giảm dung lượng [[KV Cache]] bằng cách nhóm nhiều query head chia sẻ chung một số lượng nhỏ key/value head.
-* **Rotary Positional Encoding (RoPE)**: Được đề xuất bởi Su et al. vào năm 2021 để khắc phục các giới hạn về vị trí. Kết hợp với các kỹ thuật [[RoPE Scaling]], mô hình vốn được huấn luyện trên chuỗi $4,000$ token có thể mở rộng khả năng đọc tới $128,000$ token.
+* **Rotary Positional Encoding (RoPE)**: Được đề xuất bởi Su et al. vào năm 2021 để khắc phục các giới hạn về vị trí. Kết hợp với các kỹ thuật RoPE Scaling, mô hình vốn được huấn luyện trên chuỗi $4,000$ token có thể mở rộng khả năng đọc tới $128,000$ token.
 
 | Mô hình | Tổng Query Heads | Shared K/V Heads | Kỹ thuật áp dụng |
 | :--- | :--- | :--- | :--- |

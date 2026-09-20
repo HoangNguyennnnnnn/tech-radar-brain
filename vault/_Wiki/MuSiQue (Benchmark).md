@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
-- '[[2026-06-23_In_praise_of_memcached|2026-06-23 In praise of memcached]]'
+sources: ["2026-07-23_240514831_HippoRAG", "2026-06-23_In_praise_of_memcached"]
 status: draft
 summary: Bộ dữ liệu benchmark dùng để đánh giá hiệu suất các hệ thống Question Answering
   trong việc tích hợp thông tin đa nguồn cho các câu hỏi phức tạp.

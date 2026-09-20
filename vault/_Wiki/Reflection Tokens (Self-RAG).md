@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
 status: draft
 summary: Các token đặc biệt trong kiến trúc Self-RAG giúp LLM tự đánh giá chất lượng
   truy xuất và điều chỉnh hành vi tạo sinh.

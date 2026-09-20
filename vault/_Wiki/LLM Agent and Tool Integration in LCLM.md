@@ -2,8 +2,7 @@
 aliases:
 - LCLM Agent Integration
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 summary: Cơ chế tích hợp Agent và công cụ EXPAND trong LCLM để truy xuất văn bản gốc,
   giúp cải thiện độ chính xác khi xử lý ngữ cảnh nén.

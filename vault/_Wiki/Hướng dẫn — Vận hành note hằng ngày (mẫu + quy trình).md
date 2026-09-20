@@ -6,10 +6,8 @@ aliases:
 - Templates
 source_count: 0
 status: draft
-tags:
-- type/moc
-- project/guide
-type: moc
+tags: ["type/guide"]
+type: "guide"
 updated: 2026-07-23
 ---
 

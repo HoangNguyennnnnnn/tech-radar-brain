@@ -3,11 +3,7 @@ aliases:
 - LLM
 - Mô hình ngôn ngữ lớn
 source_count: 4
-sources:
-- '[[Large_language_model|Wikipedia: Large language model]]'
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
-- 00_Inbox\Large_language_model.md
-- '[[Large_language_model|Large language model]]'
+sources: ["Large_language_model", "2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
 status: review
 tags:
 - type/concept

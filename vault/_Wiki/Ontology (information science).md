@@ -3,10 +3,7 @@ aliases:
 - Ontology
 - Bản thể luận
 source_count: 3
-sources:
-- '[[Ontology_information_science|Wikipedia: Ontology (information science)]]'
-- 00_Inbox\Ontology_information_science.md
-- '[[Ontology_information_science|Ontology information science]]'
+sources: ["Ontology_information_science"]
 status: review
 tags:
 - type/concept

@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -13,7 +12,7 @@ aliases: []
 
 # Kỹ thuật Nén KV Cache và Ngữ cảnh
 
-Tổng hợp các phương pháp nén [[KV Cache]], nén ngữ cảnh như [[KVzip]], [[SnapKV]], [[Attention Matching]], và các giải pháp phần cứng/phần mềm liên quan.
+Tổng hợp các phương pháp nén [[KV Cache]], nén ngữ cảnh như [[KVzip]], [[SnapKV]], [[Attention Matching (KV Cache Compression)|Attention Matching]], và các giải pháp phần cứng/phần mềm liên quan.
 
 ## Liên quan
 - [[KV Cache Optimization]]

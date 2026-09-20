@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_AI_without_networks.md
+sources: ["2026-06-21_AI_without_networks"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-06-21'
+summary: "Statistically Consistent Interpolation (SCI) là kỹ thuật hồi quy khớp hoàn hảo dữ liệu huấn luyện nhưng vẫn đảm bảo khả năng khái quát hóa tốt."
+aliases: []
 ---
 
 # Statistically Consistent Interpolation

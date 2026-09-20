@@ -5,20 +5,7 @@ aliases:
 - Sinh tăng cường truy hồi
 - Retrieval-Augmented Generation
 source_count: 13
-sources:
-- '[[Retrieval_augmented_generation|Wikipedia: RAG]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
-- 00_Inbox\Retrieval_augmented_generation.md
-- '[[Retrieval_augmented_generation|Retrieval augmented generation]]'
-- '[[Retrieval_augmented_generation]]'
-- '[[Knowledge_graph]]'
-- '[[PageRank]]'
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- 00_Inbox/2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
-- 00_Inbox\2026-05-29_Tim_hieu_ve_GraphRAG.md
-- 00_Inbox\2026-05-29_Tim_hieu_ve_GraphRAG_v2.md
+sources: ["Retrieval_augmented_generation", "2026-07-23_260609877_OnlineWiCER-Streaming", "2026-05-29_Tim_hieu_ve_GraphRAG_v2", "2026-06-21_SOTA_RAG_Variants_Overview", "Knowledge_graph", "PageRank", "2026-05-29_Tim_hieu_ve_GraphRAG"]
 status: review
 summary: Cho LLM truy xuất + chèn thông tin từ nguồn ngoài trước khi trả lời, thay
   vì chỉ dựa tri thức đã huấn luyện.

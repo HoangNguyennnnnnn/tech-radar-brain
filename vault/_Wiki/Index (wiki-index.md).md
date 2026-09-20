@@ -1,9 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
-- '[[2026-06-20_llm-wiki_GitHub|2026-06-20 llm-wiki GitHub]]'
+sources: ["2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp", "2026-06-20_llm-wiki_GitHub"]
 status: draft
 summary: File danh mục trung tâm trong thư mục wiki giúp LLM định vị và điều hướng
   kho tri thức nhanh chóng.

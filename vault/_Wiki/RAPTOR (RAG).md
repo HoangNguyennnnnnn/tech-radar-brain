@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-07-23_260609877_OnlineWiCER-Streaming", "2026-06-21_SOTA_RAG_Variants_Overview"]
 status: draft
 summary: Phương pháp xây dựng bản tóm tắt phân cấp theo cấu trúc cây để cải thiện
   hiệu suất truy xuất và giảm nhiễu cho Retrieval Augmented Generation.

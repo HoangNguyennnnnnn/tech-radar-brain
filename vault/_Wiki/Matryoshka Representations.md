@@ -1,9 +1,6 @@
 ---
 source_count: 3
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-07-23_220513147_Matryoshka|2026-07-23 220513147 Matryoshka]]'
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview", "2026-07-23_220513147_Matryoshka"]
 status: draft
 tags:
 - type/concept

@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_llm-wiki_GitHub|2026-06-20 llm-wiki GitHub]]'
+sources: ["2026-06-20_llm-wiki_GitHub"]
 status: draft
 tags:
 - type/concept

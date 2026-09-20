@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
-- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
+sources: ["2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg", "2026-06-20_gist_LLM_Wiki_2"]
 status: draft
 tags:
 - type/guide

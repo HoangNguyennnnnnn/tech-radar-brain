@@ -3,10 +3,7 @@ aliases:
 - Leiden
 - Thuật toán Leiden
 source_count: 3
-sources:
-- '[[Leiden_algorithm|Wikipedia: Leiden algorithm]]'
-- 00_Inbox\Leiden_algorithm.md
-- '[[Leiden_algorithm|Leiden algorithm]]'
+sources: ["Leiden_algorithm"]
 status: review
 tags:
 - type/concept

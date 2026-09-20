@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[Spaced_repetition|Spaced repetition]]'
+sources: ["Spaced_repetition"]
 status: draft
 tags:
 - type/concept

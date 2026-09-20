@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -28,7 +27,7 @@ Encoder-decoder compressor là một kiến trúc mô hình được sử dụng
 *   **Mở rộng ngữ cảnh:** Có khả năng mở rộng đáng kể độ dài ngữ cảnh mà bộ giải mã có thể xử lý.
 
 **Thách thức:**
-Các phương pháp encoder-decoder compressor trước đây thường gặp phải vấn đề làm giảm chất lượng mô hình đáng kể hoặc yêu cầu huấn luyện chuyên biệt theo miền. [[Latent Context Language Models (LCLMs)]] đã được phát triển để khắc phục những hạn thức này, thu hẹp khoảng cách về độ chính xác-hiệu quả.
+Các phương pháp encoder-decoder compressor trước đây thường gặp phải vấn đề làm giảm chất lượng mô hình đáng kể hoặc yêu cầu huấn luyện chuyên biệt theo miền. [[LCLM (Latent Context Language Models)]] đã được phát triển để khắc phục những hạn thức này, thu hẹp khoảng cách về độ chính xác-hiệu quả.
 
 ## Liên quan
 - [[Kiến trúc Transformer và Biểu diễn Token]]

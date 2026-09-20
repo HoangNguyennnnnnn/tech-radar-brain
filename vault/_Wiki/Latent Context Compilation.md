@@ -3,8 +3,7 @@ aliases:
 - LCC
 - Biên dịch Ngữ cảnh Tiềm ẩn
 source_count: 1
-sources:
-- '[[2026-07-23_260221221_LatentContextCompilation|2026-07-23 260221221 LatentContextCompilation]]'
+sources: ["2026-07-23_260221221_LatentContextCompilation"]
 status: draft
 summary: Phương pháp nén ngữ cảnh dài thành các buffer tokens gọn nhẹ tại thời điểm
   suy luận, giúp giảm bộ nhớ mà vẫn duy trì độ chính xác cao.
@@ -38,10 +37,10 @@ Trong hệ sinh thái nén ngữ cảnh và trích xuất, có nhiều phương 
 | **[[LLMLingua]]-2 / ChunkKV** | $5\mathrm{x}$ ($20\%$ token) | - | Cắt tỉa trích xuất tiêu chuẩn |
 | **Model chuẩn (Không có LoRA/Regularization)** | $1\mathrm{x}$ | $2.89$ | Hiệu năng cơ sở không nén |
 
-Bên cạnh đó, việc lựa chọn hàm mục tiêu đóng vai trò cốt lõi. Mô hình huấn luyện theo hàm mất mát Kullback-Leibler ($\mathrm{KL}$-trained model) đạt điểm số ấn tượng $4.08$ trên tập dữ liệu câu chuyện giả tưởng (Fictional Story dataset), trong khi biến thể sử dụng sai số bình phương trung bình ($\mathrm{MSE}$ variant) tỏ ra kém hơn hẳn với chỉ $2.87$ điểm. Trên tập dữ liệu [[CoQA dataset]], mô hình nén sử dụng mục tiêu $\mathrm{KL}$ vượt trội nhẹ so với mô hình cơ sở khi đạt $3.29$ điểm so với $2.89$ điểm [[Adaptive Retrieval (MRL)]].
+Bên cạnh đó, việc lựa chọn hàm mục tiêu đóng vai trò cốt lõi. Mô hình huấn luyện theo hàm mất mát Kullback-Leibler ($\mathrm{KL}$-trained model) đạt điểm số ấn tượng $4.08$ trên tập dữ liệu câu chuyện giả tưởng (Fictional Story dataset), trong khi biến thể sử dụng sai số bình phương trung bình ($\mathrm{MSE}$ variant) tỏ ra kém hơn hẳn với chỉ $2.87$ điểm. Trên tập dữ liệu CoQA dataset, mô hình nén sử dụng mục tiêu $\mathrm{KL}$ vượt trội nhẹ so với mô hình cơ sở khi đạt $3.29$ điểm so với $2.89$ điểm [[Adaptive Retrieval (MRL)]].
 
 ## Liên quan
-- [[Latent Context Language Models (LCLMs)]]
+- [[LCLM (Latent Context Language Models)]]
 - [[LCLM (Latent Context Language Models)]]
 - [[Nén mô hình ngôn ngữ lớn]]
 - [[Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh]]

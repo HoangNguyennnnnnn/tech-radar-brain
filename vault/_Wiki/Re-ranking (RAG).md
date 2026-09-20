@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
 status: draft
 tags:
 - type/concept
@@ -21,7 +20,7 @@ Re-ranking (RAG) là một kỹ thuật hậu xử lý (post-retrieval) quan tr�
 *   Tối ưu hóa ngữ cảnh đầu vào cho LLM, giúp LLM tập trung vào thông tin quan trọng nhất.
 
 **Cách thức hoạt động:**
-Sau khi bước truy xuất ban đầu (ví dụ, dựa trên [[Cosine similarity]]) trả về một tập hợp các đoạn văn (chunks), một mô hình [[Re-ranking]] chuyên biệt sẽ được sử dụng. Mô hình này thường là một mô hình [[Transformer (deep learning)]] nhỏ hơn, được huấn luyện để đánh giá mức độ liên quan giữa truy vấn và từng tài liệu được truy xuất. Nó sẽ gán một điểm số mới cho mỗi tài liệu, sau đó các tài liệu sẽ được sắp xếp lại theo điểm số này. Chỉ top-k tài liệu được xếp hạng cao nhất mới được chuyển tiếp đến LLM.
+Sau khi bước truy xuất ban đầu (ví dụ, dựa trên [[Cosine similarity]]) trả về một tập hợp các đoạn văn (chunks), một mô hình Re-ranking chuyên biệt sẽ được sử dụng. Mô hình này thường là một mô hình [[Transformer (deep learning)]] nhỏ hơn, được huấn luyện để đánh giá mức độ liên quan giữa truy vấn và từng tài liệu được truy xuất. Nó sẽ gán một điểm số mới cho mỗi tài liệu, sau đó các tài liệu sẽ được sắp xếp lại theo điểm số này. Chỉ top-k tài liệu được xếp hạng cao nhất mới được chuyển tiếp đến LLM.
 
 **Lợi ích:**
 *   Cải thiện độ chính xác và liên quan của ngữ cảnh đầu vào cho LLM.

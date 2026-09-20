@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
 status: draft
 summary: Biến thể tiên tiến của Agentic RAG (2026) sử dụng giao diện truy xuất phân
   cấp và khả năng suy luận của các Frontier LLMs cho các truy vấn phức tạp.

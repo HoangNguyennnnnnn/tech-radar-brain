@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
+sources: ["2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
 status: draft
 summary: Thư viện Python dùng để tạo, thao tác và nghiên cứu cấu trúc mạng lưới phức
   tạp, thường dùng để phát triển các mô hình đồ thị trong GraphRAG.

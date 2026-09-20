@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg|2026-06-20 GitHub - SingggggYeeawesome-llm-knowledg]]'
+sources: ["2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
 status: draft
 tags:
 - type/concept

@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_AI_without_networks.md
+sources: ["2026-06-21_AI_without_networks"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-23'
+summary: "Credit Assignment in Generative AI nghiên cứu vấn đề pháp lý và đạo đức trong việc xác định nguồn gốc dữ liệu huấn luyện cho đầu ra của AI tạo sinh."
+aliases: ["Ghi nhận đóng góp trong AI tạo sinh"]
 ---
 
 # Credit Assignment in Generative AI

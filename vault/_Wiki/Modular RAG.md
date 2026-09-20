@@ -1,14 +1,13 @@
 ---
 source_count: 3
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-07-23_220513147_Matryoshka|2026-07-23 220513147 Matryoshka]]'
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview", "2026-07-23_220513147_Matryoshka"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Modular RAG là kiến trúc RAG thế hệ thứ ba, phân rã pipeline tuyến tính thành các module độc lập, linh hoạt như khối LEGO để tối ưu hóa truy xuất."
+aliases: []
 ---
 
 # Modular RAG

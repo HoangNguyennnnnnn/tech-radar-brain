@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
-  Breaking Away fr]]'
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr"]
 status: draft
 tags:
 - type/concept

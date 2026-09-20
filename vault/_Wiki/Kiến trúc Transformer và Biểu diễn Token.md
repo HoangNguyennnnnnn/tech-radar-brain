@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[Transformer_deep_learning|Transformer deep learning]]'
+sources: ["Transformer_deep_learning"]
 status: draft
 tags:
 - type/concept

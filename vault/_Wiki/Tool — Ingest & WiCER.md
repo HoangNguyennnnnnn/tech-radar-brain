@@ -1,10 +1,5 @@
 ---
-aliases:
-- WiCER
-- Ingest
-- verify-refine ingest
-- Wiki Compile-Edit-Refine
-- chống mất fact
+aliases: ["Ingest", "verify-refine ingest", "Wiki Compile-Edit-Refine", "chống mất fact"]
 source_count: 0
 sources: []
 status: evergreen

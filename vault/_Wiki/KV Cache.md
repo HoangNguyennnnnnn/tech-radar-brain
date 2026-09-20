@@ -1,9 +1,6 @@
 ---
 source_count: 3
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming", "2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 summary: Cơ chế bộ nhớ lưu trữ các cặp Key-Value của token đã xử lý trong LLM để tránh
   tính toán lại, giúp tăng tốc độ suy luận và giảm chi phí.
@@ -53,7 +50,7 @@ Mặc dù mang lại hiệu quả lớn, KV Cache đối mặt với những gi�
 * **[[Nén KV Cache]] trực tiếp:**
   * Các phương pháp như [[Attention Matching (KV Cache Compression)]], [[Cartridges (KV Cache Compression)]], hay [[KVzip]] thực hiện cắt giảm dung lượng cache bằng cách loại bỏ các mục nhập ít quan trọng. Tuy nhiên, các phương pháp này gặp hạn chế khi tích hợp vào các công cụ suy luận hiện đại (như [[vLLM]] hoặc [[SGLang]]) do phân bổ ngân sách không đồng đều giữa các attention head và layer, hoặc yêu cầu bước prefill dài gấp 2-3 lần thông thường.
 * **Nén ngữ cảnh đầu vào (Soft-token Compression):**
-  * Thay vì can thiệp trực tiếp vào KV Cache, các mô hình [[Encoder-decoder compressor]] như [[Latent Context Language Models (LCLMs)]] nén toàn bộ ngữ cảnh đầu vào thành các latent embedding ngắn hơn trước khi đưa vào decoder, giúp tối ưu hóa toàn diện cả tốc độ prefill lẫn dung lượng KV Cache.
+  * Thay vì can thiệp trực tiếp vào KV Cache, các mô hình [[Encoder-decoder compressor]] như [[LCLM (Latent Context Language Models)]] nén toàn bộ ngữ cảnh đầu vào thành các latent embedding ngắn hơn trước khi đưa vào decoder, giúp tối ưu hóa toàn diện cả tốc độ prefill lẫn dung lượng KV Cache.
 
 ---
 
@@ -61,7 +58,7 @@ Mặc dù mang lại hiệu quả lớn, KV Cache đối mặt với những gi�
 * [[Cache-Augmented Generation (CAG)]]
 * [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
 * [[Online WiCER]]
-* [[Latent Context Language Models (LCLMs)]]
+* [[LCLM (Latent Context Language Models)]]
 * [[Embedding Cache]]
 
 ## Cập nhật [2026-07-24]

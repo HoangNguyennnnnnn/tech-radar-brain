@@ -1,7 +1,7 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Claude Code", "Context Mode", "RTK", "Open Code Review", "ECC", "Superpowers", "T3 Code", "Cursor", "AI Agent", "Memanto"]
+aliases: ["Claude Code", "Context Mode", "RTK", "Open Code Review", "ECC", "Superpowers", "T3 Code", "Cursor", "Memanto"]
 updated: 2026-09-19
 status: draft
 source_count: 25

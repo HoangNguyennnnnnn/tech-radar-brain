@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging|2026-07-12 tekniumOpenHermes-25
-  Datasets at Hugging]]'
+sources: ["2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging"]
 status: draft
 tags:
 - type/concept

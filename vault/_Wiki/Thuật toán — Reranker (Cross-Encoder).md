@@ -5,9 +5,7 @@ aliases:
 - Cross Encoder
 - re-rank
 source_count: 2
-sources:
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-07-23_260609877_OnlineWiCER-Streaming", "2026-06-21_SOTA_RAG_Variants_Overview"]
 status: evergreen
 summary: Đọc kỹ lại top-20 bằng cross-encoder (đưa CẢ câu hỏi + trang vào một lượt)
   để xếp lại chính xác hơn; opt-in vì chậm + thiên tiếng Anh.
@@ -172,7 +170,7 @@ conditions on the current pin set and enables a greedy pin selection rule with a
 submodular approximation guarantee (§4.3).
 4. Aregret decomposition theoremproving O(√TlogK) cumulative regret where the only
 domain-specific term is the prediction errorε=E[|ϕ t − ˆϕt|], establishing that the framework
-applies to any bounded [[Materiality Signal and Volatility Metrics|materiality signal]] (§5).
+applies to any bounded [[Materiality Signal (ϕt)|materiality signal]] (§5).
 5. A formalization ofpredictive CEGAR, extending the reactive CEGAR paradigm to proac-
 tive, prediction-driven refinement, applicable to any domain where knowledge gaps can be
 predicted from streaming signals (§4.7).

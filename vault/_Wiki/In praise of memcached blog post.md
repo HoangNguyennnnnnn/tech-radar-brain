@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-23_In_praise_of_memcached|2026-06-23 In praise of memcached]]'
+sources: ["2026-06-23_In_praise_of_memcached"]
 status: draft
 tags:
 - type/concept

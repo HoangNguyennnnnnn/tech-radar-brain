@@ -1,14 +1,5 @@
 ---
-aliases:
-- AI Agent
-- ArcBox
-- SkillSpector
-- OpenShell
-- Open Interpreter
-- CC Switch
-- NVIDIA
-- AI Agent Security
-- Sandbox
+aliases: ["ArcBox", "SkillSpector", "OpenShell", "Open Interpreter", "CC Switch", "AI Agent Security", "Sandbox"]
 source_count: 9
 status: draft
 tags:

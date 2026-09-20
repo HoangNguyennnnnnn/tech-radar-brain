@@ -1,13 +1,13 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Agentic RAG là paradigm SOTA tích hợp autonomous AI agents vào pipeline RAG, cho phép hệ thống tự lập kế hoạch, suy luận và sử dụng công cụ linh hoạt."
+aliases: ["Agentic Retrieval-Augmented Generation"]
 ---
 
 **Agentic RAG** (arXiv:2501.09136, Aditi Singh et al.) là paradigm SOTA nhất hiện tại, nhúng các **autonomous AI agents** vào pipeline RAG. Thay vì một luồng cố định (rigid pipeline), các tác nhân này có thể tự lập kế hoạch, suy luận, sử dụng công cụ và cộng tác để thực hiện các tác vụ phức tạp.

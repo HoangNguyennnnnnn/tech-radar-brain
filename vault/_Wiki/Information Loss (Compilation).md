@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+sources: ["2026-07-23_260507068_WiCER"]
 status: draft
 summary: Sự mất mát thông tin quan trọng khi biên dịch tài liệu thô thành wiki, gây
   giảm chất lượng phản hồi và tạo ra Compilation Gap trong hệ thống LLM Wiki.

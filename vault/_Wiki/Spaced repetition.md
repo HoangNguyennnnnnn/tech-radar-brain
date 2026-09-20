@@ -3,10 +3,7 @@ aliases:
 - SRS
 - Lặp lại ngắt quãng
 source_count: 3
-sources:
-- '[[Spaced_repetition|Wikipedia: Spaced repetition]]'
-- '[[Spaced_repetition|Spaced repetition]]'
-- 00_Inbox\Spaced_repetition.md
+sources: ["Spaced_repetition"]
 status: review
 tags:
 - type/concept

@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-23_Desktop_apps_Deno_Docs|2026-06-23 Desktop apps Deno Docs]]'
+sources: ["2026-06-23_Desktop_apps_Deno_Docs"]
 status: draft
 tags:
 - type/concept

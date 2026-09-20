@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+sources: ["2026-07-23_260507068_WiCER"]
 status: draft
 summary: Hiện tượng suy giảm chất lượng phản hồi của LLM khi cơ chế chú ý bị phân
   tán do cửa sổ ngữ cảnh chứa quá nhiều thông tin.

@@ -1,10 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
-- '[[2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud|2026-06-20 GitHub - ussumantllm-wiki-compiler
-  Claud]]'
+sources: ["2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp", "2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud"]
 status: draft
 tags:
 - type/concept

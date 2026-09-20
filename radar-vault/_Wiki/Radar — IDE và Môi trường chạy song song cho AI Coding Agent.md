@@ -1,13 +1,5 @@
 ---
-aliases:
-- Superset
-- Proliferate
-- Traycer
-- jcode
-- AI Agent
-- Claude Code
-- Cloudflare OS
-- Git Worktree
+aliases: ["Superset", "Proliferate", "Traycer", "jcode", "Claude Code", "Cloudflare OS", "Git Worktree"]
 source_count: 5
 status: draft
 tags:

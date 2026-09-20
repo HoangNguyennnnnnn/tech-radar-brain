@@ -1,10 +1,5 @@
 ---
-aliases:
-- PyTorch
-- Megatron-LM
-- Dynamo
-- GPT-SoVITS
-- Gaussian Splatting
+aliases: ["PyTorch", "Megatron-LM", "Dynamo", "GPT-SoVITS"]
 source_count: 5
 status: draft
 tags:

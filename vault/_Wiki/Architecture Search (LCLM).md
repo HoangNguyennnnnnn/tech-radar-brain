@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -13,7 +12,7 @@ aliases: []
 
 # Architecture Search (LCLM)
 
-Architecture Search (LCLM) là một bước quan trọng trong quá trình phát triển [[Latent Context Language Models (LCLMs)]]. Nó liên quan đến việc tìm kiếm có hệ thống các lựa chọn thiết kế kiến trúc tối ưu cho các mô hình [[encoder-decoder compressor]] được sử dụng trong [[Nén ngữ cảnh end-to-end]].
+Architecture Search (LCLM) là một bước quan trọng trong quá trình phát triển [[LCLM (Latent Context Language Models)]]. Nó liên quan đến việc tìm kiếm có hệ thống các lựa chọn thiết kế kiến trúc tối ưu cho các mô hình [[encoder-decoder compressor]] được sử dụng trong [[Nén ngữ cảnh end-to-end]].
 
 **Mục đích:**
 Mục tiêu của Architecture Search (LCLM) là xác định cách tốt nhất để thiết kế và huấn luyện các bộ nén encoder-decoder nhằm đạt được sự cân bằng tối ưu giữa chất lượng nén, tốc độ và hiệu quả bộ nhớ.

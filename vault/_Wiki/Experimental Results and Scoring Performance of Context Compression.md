@@ -1,14 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Tổng hợp các chỉ số hiệu năng và đánh giá so sánh trên RULER, LongBench và GSM8K cho LCLM cùng các mô hình nén ngữ cảnh cơ sở."
-aliases: ["Kết quả Thực nghiệm Nén Ngữ cảnh", "Experimental Results and Benchmarks"]
+updated: '2026-09-19'
+summary: Tổng hợp các chỉ số hiệu năng và đánh giá so sánh trên RULER, LongBench và
+  GSM8K cho LCLM cùng các mô hình nén ngữ cảnh cơ sở.
+aliases:
+- Kết quả Thực nghiệm Nén Ngữ cảnh
+- Experimental Results and Benchmarks
 ---
 
 # Experimental Results and Scoring Performance of Context Compression

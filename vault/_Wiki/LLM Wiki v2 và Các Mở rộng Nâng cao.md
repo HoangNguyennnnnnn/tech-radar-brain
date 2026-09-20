@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
+sources: ["2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp"]
 status: draft
 tags:
 - type/concept
@@ -30,7 +28,7 @@ Sự hiệu quả của phương pháp này đã được minh chứng qua thự
 
 Tuy nhiên, hệ thống cũng đối mặt với các giới hạn kỹ thuật:
 - **Suy giảm cửa sổ ngữ cảnh**: Sự xuống cấp thực tế của cửa sổ ngữ cảnh bắt đầu xuất hiện rõ rệt trong khoảng từ 200K đến 300K token.py.
-- **[[Complexity ceiling|Ngưỡng độ phức tạp]]**: Mô hình [[LLM Wiki]] cơ bản hoạt động hiệu quả nhất ở quy mô từ 50 đến 200 tài liệu nguồn.
+- **Ngưỡng độ phức tạp**: Mô hình [[LLM Wiki]] cơ bản hoạt động hiệu quả nhất ở quy mô từ 50 đến 200 tài liệu nguồn.
 
 ## Tiến trình Tư duy Lịch sử và Công nghệ
 Sự phát triển của phương pháp quản lý tri thức này gắn liền với chuỗi tư tưởng công nghệ qua các thời kỳ:

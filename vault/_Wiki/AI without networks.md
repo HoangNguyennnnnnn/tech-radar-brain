@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-21_AI_without_networks|2026-06-21 AI without networks]]'
+sources: ["2026-06-21_AI_without_networks"]
 status: draft
 tags:
 - type/concept

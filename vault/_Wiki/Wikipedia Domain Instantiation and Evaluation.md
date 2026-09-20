@@ -3,11 +3,7 @@ aliases:
 - Wikipedia Domain Instantiation
 - Wikipedia Domain Evaluation
 source_count: 4
-sources:
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming]]'
-- '[[2026-07-23_260221221_LatentContextCompilation]]'
-- '[[2026-07-23_240514831_HippoRAG]]'
+sources: ["2026-07-23_260609877_OnlineWiCER-Streaming", "2026-07-23_260221221_LatentContextCompilation", "2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Nghiên cứu thực nghiệm đánh giá mô hình Online WiCER trên dữ liệu Wikipedia,
   sử dụng chỉ số AER để phân tích động lực cập nhật tri thức.

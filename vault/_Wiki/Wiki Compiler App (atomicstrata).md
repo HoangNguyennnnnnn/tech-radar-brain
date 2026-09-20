@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T.md
+sources: ["2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-26'
+summary: "Wiki Compiler App (atomicstrata) là trình biên dịch Wiki tập trung vào tính minh bạch, khả năng trích dẫn nguồn và quy trình duyệt để tránh ảo giác AI."
+aliases: []
 ---
 
 # Wiki Compiler App (atomicstrata)

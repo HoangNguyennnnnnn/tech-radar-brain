@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
-- 00_Inbox\Neo4j.md
+sources: ["2026-05-29_Tim_hieu_ve_GraphRAG_v2", "Neo4j"]
 status: draft
 summary: Cơ sở dữ liệu đồ thị (Graph database) sử dụng ngôn ngữ Cypher, tối ưu cho
   việc lưu trữ và truy vấn các mối quan hệ phức tạp trong Knowledge Graph.

@@ -6,6 +6,8 @@ tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Learning Layers là khái niệm nâng cao trong LLM Wiki giúp biến hệ thống tri thức thành công cụ rèn luyện trí não thông qua thực hành tự động."
+aliases: []
 ---
 
 # Learning Layers (LLM Wiki)

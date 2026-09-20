@@ -2,11 +2,7 @@
 aliases:
 - Attention Is All You Need Paper
 source_count: 4
-sources:
-- '[[2026-07-24_ImprovedMeanFlow|2026-07-24 ImprovedMeanFlow]]'
-- '[[2026-07-24_ImprovedMeanFlow]]'
-- '[[2026-07-23_220513147_Matryoshka]]'
-- '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn]]'
+sources: ["2026-07-24_ImprovedMeanFlow", "2026-07-23_220513147_Matryoshka", "2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
 status: draft
 summary: Bài báo khoa học giới thiệu kiến trúc Transformer, nền tảng cốt lõi cho hầu
   hết các mô hình ngôn ngữ lớn và AI tạo sinh hiện đại.

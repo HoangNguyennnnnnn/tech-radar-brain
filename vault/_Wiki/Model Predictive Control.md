@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_AI_without_networks.md
+sources: ["2026-06-21_AI_without_networks"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Model Predictive Control (MPC) là chiến lược điều khiển tiên tiến dự đoán hành vi tương lai của hệ thống để tìm chuỗi đầu vào tối ưu thỏa mãn ràng buộc."
+aliases: ["MPC", "Điều khiển dự báo mô hình"]
 ---
 
 # Model Predictive Control

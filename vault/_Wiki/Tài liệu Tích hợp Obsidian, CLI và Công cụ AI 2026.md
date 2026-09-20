@@ -2,9 +2,7 @@
 aliases:
 - Tài liệu đọc thêm về Tích hợp Obsidian và Công cụ CLI 2026
 source_count: 1
-sources:
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
+sources: ["2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp"]
 status: draft
 summary: Tổng hợp tài liệu và hướng dẫn thực hành năm 2026 về tích hợp Obsidian với
   Claude Code, theo dõi token và các tiện ích CLI cho lập trình AI.

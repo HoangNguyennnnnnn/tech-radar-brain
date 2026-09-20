@@ -4,15 +4,13 @@ aliases:
 - chuỗi khối
 - công nghệ chuỗi khối
 source_count: 2
-sources:
-- 00_Inbox\2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien.md
-- '[[2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien|2026-05-29 Lo trinh hoc
-  tap Crypto Blockchain toan dien]]'
+sources: ["2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien"]
 status: draft
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Blockchain là hệ thống sổ cái phân tán, phi tập trung, đảm bảo tính bất biến và minh bạch cho các giao dịch mà không cần trung gian."
 ---
 
 # Blockchain

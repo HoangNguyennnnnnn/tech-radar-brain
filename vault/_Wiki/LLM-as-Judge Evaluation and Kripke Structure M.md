@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
+sources: ["2026-07-23_260507068_WiCER"]
 status: draft
 tags:
 - type/concept
@@ -16,11 +15,11 @@ aliases: ["Kripke structure M"]
 Khung đánh giá sử dụng LLM làm giám khảo (LLM-as-judge) kết hợp kiểm định cấu trúc Kripke và đối chiếu chuyên gia con người với hệ số tương quan Pearson r đạt 0.940.
 
 ## Phương pháp Kiểm định và Độ tin cậy của Giám khảo LLM
-Để đảm bảo tính khách quan trong việc chấm điểm chất lượng câu trả lời, một chuyên gia miền độc lập đã đánh giá một mẫu phân tầng gồm 100 cặp câu hỏi - câu trả lời bao trùm toàn bộ 5 điều kiện khác nhau. Kết quả kiểm định cho thấy mô hình giám khảo ([[Claude Sonnet|Claude Sonnet API]] theo điều khoản dịch vụ chuẩn) đạt độ tương quan cực kỳ cao so với đánh giá của con người:
+Để đảm bảo tính khách quan trong việc chấm điểm chất lượng câu trả lời, một chuyên gia miền độc lập đã đánh giá một mẫu phân tầng gồm 100 cặp câu hỏi - câu trả lời bao trùm toàn bộ 5 điều kiện khác nhau. Kết quả kiểm định cho thấy mô hình giám khảo (Claude Sonnet API theo điều khoản dịch vụ chuẩn) đạt độ tương quan cực kỳ cao so với đánh giá của con người:
 - Hệ số tương quan Pearson r đạt **0.940**.
 - Hệ số Spearman ρ đạt **0.928** với $p < 10^{-43}$.
 - Hệ số Kendall τ đạt **0.873** với $p < 10^{-25}$.
-- Tỷ lệ đồng thuận chính xác tuyệt đối ([[Exact agreement]]) đạt **75.0%** (75/100 mẫu).
+- Tỷ lệ đồng thuận chính xác tuyệt đối (Exact agreement) đạt **75.0%** (75/100 mẫu).
 - Tỷ lệ đồng thuận trong phạm vi 1 điểm đạt **99.0%** (99/100 mẫu).
 - Sai số tuyệt đối trung bình (Mean absolute error) là **0.26**.
 - Độ lệch chuẩn tính bằng điểm LLM trừ điểm con người (Bias) là **+0.06**.

@@ -1,13 +1,13 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "FLARE là biến thể RAG sử dụng cơ chế truy xuất chủ động và có điều kiện trong quá trình tạo sinh để giảm thiểu hiện tượng ảo giác của LLM."
+aliases: ["Forward-Looking Active Retrieval"]
 ---
 
 # FLARE (Forward-Looking Active Retrieval)

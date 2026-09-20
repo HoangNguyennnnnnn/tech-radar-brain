@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub.md
+sources: ["2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Nightly Dreaming là cơ chế tự động hóa trong LLM Wiki cho phép AI thực hiện quét dữ liệu, tìm liên kết yếu và sinh tri thức mới khi hệ thống rảnh rỗi."
+aliases: ["Ngủ mơ hàng đêm"]
 ---
 
 # Nightly Dreaming (LLM Wiki)

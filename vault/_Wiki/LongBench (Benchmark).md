@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -19,7 +18,7 @@ LongBench (Benchmark) là một benchmark được sử dụng để đánh giá
 LongBench cung cấp một bộ các tác vụ đa dạng để kiểm tra khả năng của mô hình trong việc xử lý và lý luận trên các ngữ cảnh đầu vào dài.
 
 **Sử dụng trong LCLM:**
-[[Latent Context Language Models (LCLMs)]] đã được đánh giá trên LongBench (Benchmark) để chứng minh khả năng nén hiệu quả và duy trì độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] của chúng trên các ngữ cảnh dài.
+[[LCLM (Latent Context Language Models)]] đã được đánh giá trên LongBench (Benchmark) để chứng minh khả năng nén hiệu quả và duy trì độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]] của chúng trên các ngữ cảnh dài.
 
 ## Liên quan
 - [[HotpotQA (Benchmark)]]

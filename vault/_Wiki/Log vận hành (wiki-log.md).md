@@ -1,9 +1,6 @@
 ---
 source_count: 2
-sources:
-- '[[2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp|2026-07-24 How to Build Karpathys
-  LLM Wiki The Comp]]'
-- '[[2026-06-20_gist_LLM_Wiki_2|2026-06-20 gist LLM Wiki 2]]'
+sources: ["2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp", "2026-06-20_gist_LLM_Wiki_2"]
 status: draft
 summary: Tệp nhật ký dạng append-only ghi lại lịch sử thay đổi, thao tác ingest, cập
   nhật trang và các mâu thuẫn tri thức trong hệ thống LLM Wiki.

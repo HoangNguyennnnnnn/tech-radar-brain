@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_Egonex-AIUnderstand-Anything_Gr|2026-06-20 GitHub - Egonex-AIUnderstand-Anything
-  Gr]]'
+sources: ["2026-06-20_GitHub_-_Egonex-AIUnderstand-Anything_Gr"]
 status: draft
 tags:
 - type/concept

@@ -3,15 +3,13 @@ aliases:
 - Orca ADE
 - stablyai/orca
 source_count: 2
-sources:
-- 00_Inbox\2026-06-23_GitHub_-_stablyaiorca_Orca_is_the_ADE_fo.md
-- '[[2026-06-23_GitHub_-_stablyaiorca_Orca_is_the_ADE_fo|2026-06-23 GitHub - stablyaiorca
-  Orca is the ADE fo]]'
+sources: ["2026-06-23_GitHub_-_stablyaiorca_Orca_is_the_ADE_fo"]
 status: draft
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Orca (ADE) là môi trường phát triển tác nhân (Agentic Development Environment) mã nguồn mở trên GitHub, hỗ trợ xây dựng AI Agent và hệ thống Agentic RAG."
 ---
 
 # Orca (ADE)

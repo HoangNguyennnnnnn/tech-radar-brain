@@ -1,13 +1,13 @@
 ---
+type: concept
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Phương pháp giảm kích thước ngữ cảnh đầu vào cho LLM nhằm giải quyết nút thắt bộ nhớ và độ trễ của KV Cache trong quá trình suy luận ngữ cảnh dài."
+updated: '2026-09-19'
+summary: Phương pháp giảm kích thước ngữ cảnh đầu vào cho LLM nhằm giải quyết nút
+  thắt bộ nhớ và độ trễ của KV Cache trong quá trình suy luận ngữ cảnh dài.
 aliases: []
 ---
 
@@ -17,7 +17,7 @@ Nén ngữ cảnh end-to-end là một phương pháp tiếp cận tổng quát 
 
 **Các loại phương pháp nén ngữ cảnh:**
 1.  **[[Nén hard-token]]**: Các phương pháp này giảm độ dài ngữ cảnh bằng cách chọn hoặc tóm tắt các token thực tế từ chuỗi đầu vào. Nguồn cho thấy chúng thường có hiệu suất kém hơn so với các phương pháp khác.
-2.  **[[Nén soft-token]]**: Các mô hình này mã hóa các token đầu vào thô thành một chuỗi nhúng liên tục ngắn hơn (gọi là [[latent token]] hoặc soft token), sau đó được cung cấp cho bộ giải mã [[Large Language Model]] thay vì ngữ cảnh gốc. [[Latent Context Language Models (LCLMs)]] là một ví dụ nổi bật của phương pháp này.
+2.  **[[Nén soft-token]]**: Các mô hình này mã hóa các token đầu vào thô thành một chuỗi nhúng liên tục ngắn hơn (gọi là [[latent token]] hoặc soft token), sau đó được cung cấp cho bộ giải mã [[Large Language Model]] thay vì ngữ cảnh gốc. [[LCLM (Latent Context Language Models)]] là một ví dụ nổi bật của phương pháp này.
 3.  **[[Nén KV Cache]]**: Các phương pháp này trực tiếp thao tác với [[KV Cache]] bằng cách loại bỏ các mục nhập cache hoặc huấn luyện một cache nhỏ gọn ngoại tuyến.
 
 **Lợi ích (đặc biệt đối với [[Nén soft-token]]):**
@@ -32,6 +32,7 @@ Nén ngữ cảnh end-to-end là một phương pháp tiếp cận tổng quát 
 Nén ngữ cảnh end-to-end là một lĩnh vực quan trọng trong việc cải thiện hiệu quả và khả năng của [[Large Language Model]]s khi xử lý các ngữ cảnh dài, giúp giải quyết vấn đề [[Context Bottleneck]] và [[Lost in the Middle Problem]].
 
 ## Liên quan
+- [[Post-Training Quantization]]
 - [[Prompt engineering]]
 - [[Named entity recognition]]
 - [[Chain-of-Verification (CoVe)]]

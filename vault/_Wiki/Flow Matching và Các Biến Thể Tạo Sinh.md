@@ -2,8 +2,7 @@
 aliases:
 - Generative Flow Models
 source_count: 1
-sources:
-- '[[2026-07-24_ImprovedMeanFlow|2026-07-24 ImprovedMeanFlow]]'
+sources: ["2026-07-24_ImprovedMeanFlow"]
 status: draft
 summary: Tổng hợp các mô hình sinh dựa trên dòng chảy và phương trình vi phân nhằm
   tăng tốc suy luận mà không làm giảm chất lượng mẫu.
@@ -15,11 +14,11 @@ updated: '2026-07-24'
 
 # Flow Matching và Các Biến Thể Tạo Sinh
 
-Tổng hợp các mô hình dựa trên dòng chảy (Flow-based generative models), bao gồm [[Flow Matching]], [[Consistency Models]], [[improved MeanFlow (iMF)]] và các biến thể quỹ đạo thời gian.
+Tổng hợp các mô hình dựa trên dòng chảy (Flow-based generative models), bao gồm [[Flow Matching]], Consistency Models, [[improved MeanFlow (iMF)]] và các biến thể quỹ đạo thời gian.
 
 ## Phân loại các Phương pháp Mô hình Dòng chảy
 
-Các mô hình sinh dựa trên dòng (Flow) và phương trình vi phân đã phát triển qua nhiều hình thái nhằm tăng tốc độ suy luận mà không làm giảm chất lượng mẫu. [[Consistency Models]] định nghĩa quá trình như một cú nhảy từ bước thời gian trung gian trực tiếp đến điểm cuối của quỹ đạo. Trong khi đó, Consistency Trajectory Models hướng đến việc học quỹ đạo giữa bất kỳ hai mốc thời gian nào thông qua việc giải tường minh các phương trình [[ODE/SDE]] trong quá trình huấn luyện. [[Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy|Flow Map Matching]] thực hiện hồi quy các đạo hàm bậc không và bậc nhất của các trường dòng. Shortcut Models xây dựng dựa trên mối quan hệ giữa hai mốc thời gian và điểm trung điểm của chúng, còn IMM khai thác việc khớp mô men (moment matching) tại các mốc thời gian khác nhau.
+Các mô hình sinh dựa trên dòng (Flow) và phương trình vi phân đã phát triển qua nhiều hình thái nhằm tăng tốc độ suy luận mà không làm giảm chất lượng mẫu. Consistency Models định nghĩa quá trình như một cú nhảy từ bước thời gian trung gian trực tiếp đến điểm cuối của quỹ đạo. Trong khi đó, Consistency Trajectory Models hướng đến việc học quỹ đạo giữa bất kỳ hai mốc thời gian nào thông qua việc giải tường minh các phương trình ODE/SDE trong quá trình huấn luyện. [[Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy|Flow Map Matching]] thực hiện hồi quy các đạo hàm bậc không và bậc nhất của các trường dòng. Shortcut Models xây dựng dựa trên mối quan hệ giữa hai mốc thời gian và điểm trung điểm của chúng, còn IMM khai thác việc khớp mô men (moment matching) tại các mốc thời gian khác nhau.
 
 ## Quan hệ giữa Flow Matching và MeanFlow
 

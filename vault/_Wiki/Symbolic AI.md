@@ -1,14 +1,13 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
-- '[[2026-06-23_Sakana_Fugu_Guide_2026_Pricing_API_Bench|2026-06-23 Sakana Fugu Guide
-  2026 Pricing API Bench]]'
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr", "2026-06-23_Sakana_Fugu_Guide_2026_Pricing_API_Bench"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Symbolic AI (GOFAI) là phương pháp tiếp cận AI dựa trên việc thao tác rõ ràng các ký hiệu, logic và quy tắc thay vì học từ dữ liệu như máy học hiện đại."
+aliases: ["Trí tuệ Nhân tạo Ký hiệu", "GOFAI", "Good Old-Fashioned AI"]
 ---
 
 # Symbolic AI

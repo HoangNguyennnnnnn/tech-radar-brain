@@ -2,9 +2,7 @@
 aliases:
 - Nightly Claude Routine
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc|2026-06-20 GitHub - lucasastorianllmwiki
-  Open Sourc]]'
+sources: ["2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc"]
 status: draft
 summary: Cơ chế tự động hóa định kỳ vận hành bởi Claude Code để tổng hợp, đồng bộ
   hóa và duy trì cơ sở tri thức LLM Wiki.

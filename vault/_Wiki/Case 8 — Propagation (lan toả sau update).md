@@ -1,9 +1,6 @@
 ---
 source_count: 3
-sources:
-- '[[2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub]]'
-- '[[2026-06-21]]'
-- '[[2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg]]'
+sources: ["2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub", "2026-06-21", "2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
 status: evergreen
 tags:
 - type/guide

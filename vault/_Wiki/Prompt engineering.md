@@ -3,10 +3,7 @@ aliases:
 - Kỹ thuật prompt
 - Context engineering
 source_count: 3
-sources:
-- '[[Prompt_engineering|Wikipedia: Prompt engineering]]'
-- 00_Inbox\Prompt_engineering.md
-- '[[Prompt_engineering|Prompt engineering]]'
+sources: ["Prompt_engineering"]
 status: review
 tags:
 - type/concept

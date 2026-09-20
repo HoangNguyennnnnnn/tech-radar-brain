@@ -1,14 +1,5 @@
 ---
-aliases:
-- AI Agent
-- Claude Code
-- Cursor
-- Dify
-- MCP
-- Rust
-- Agent Skills
-- OpenCodeReview
-- Git AI
+aliases: ["Claude Code", "Cursor", "Dify", "MCP", "Rust", "Agent Skills", "OpenCodeReview", "Git AI"]
 source_count: 27
 status: draft
 tags:

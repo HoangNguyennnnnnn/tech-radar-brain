@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[Vector_database|Vector database]]'
+sources: ["Vector_database"]
 status: draft
 tags:
 - type/concept

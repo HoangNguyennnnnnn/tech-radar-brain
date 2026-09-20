@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
 status: draft
 summary: Hệ thống phân loại các mô hình triển khai Agentic RAG, bao gồm Single-Agent
   Router, Multi-Agent và các cấu trúc phân cấp (Hierarchical).

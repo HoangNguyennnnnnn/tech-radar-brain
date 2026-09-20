@@ -1,14 +1,13 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
-- '[[2026-06-21_Artificial_Intelligence_Breaking_Away_fr|2026-06-21 Artificial Intelligence
-  Breaking Away fr]]'
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Non-neural network AI bao gồm các thuật toán phân tích và dự đoán như hệ chuyên gia, thuật toán tiến hóa, mô hình xác suất không dùng mạng nơ-ron."
+aliases: ["Trí tuệ nhân tạo không dùng mạng nơ-ron"]
 ---
 
 # Non-neural network AI

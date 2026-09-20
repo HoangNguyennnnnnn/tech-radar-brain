@@ -1,14 +1,13 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_230911495_ChainOfVerification|2026-07-23 230911495 ChainOfVerification]]'
+sources: ["2026-07-23_230911495_ChainOfVerification"]
 status: draft
 tags:
 - type/concept
 type: concept
 updated: '2026-07-24'
 summary: "Trang tổng hợp kết quả benchmark, số liệu thực nghiệm và các biến thể thực thi của phương pháp Chain-of-Verification (CoVe)."
-aliases: ["MultiSpanQA Benchmark Evaluation"]
+aliases: ["MultiSpanQA Benchmark Evaluation", "CoVe Benchmarks", "CoVe Experiments"]
 ---
 
 # Đánh giá và Thực nghiệm của CoVe

@@ -1,8 +1,6 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox\PageRank.md
-- '[[PageRank|PageRank]]'
+sources: ["PageRank"]
 status: draft
 tags:
 - type/concept

@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_230911495_ChainOfVerification|2026-07-23 230911495 ChainOfVerification]]'
+sources: ["2026-07-23_230911495_ChainOfVerification"]
 status: draft
 summary: Hiện tượng mô hình ngôn ngữ lớn tạo ra thông tin nghe có vẻ hợp lý nhưng
   sai lệch thực tế hoặc không có căn cứ.
@@ -22,7 +21,7 @@ Hallucination trong ngữ cảnh của [[Large Language Model]] (LLM) là hiện
 
 **Nguyên nhân:**
 *   **Lesser known facts (Torso and Tail Distribution Facts):** Các mô hình thường gặp khó khăn với những sự kiện ít phổ biến, hiếm khi xuất hiện trong dữ liệu huấn luyện. Trong những trường hợp này, mô hình có thể tạo ra một phản hồi thay thế, thường là một thực thể tương tự nhưng không chính xác.
-*   **Exposure Bias:** Trong các tác vụ tạo văn bản dài (longform text generation) bao gồm nhiều câu hoặc đoạn văn, vấn đề hallucination có thể trở nên trầm trọng hơn do [[Exposure Bias]]. Điều này xảy ra khi mô hình được huấn luyện để dự đoán từ tiếp theo dựa trên các từ đúng trước đó, nhưng trong quá trình tạo sinh thực tế, nó phải dựa vào các từ mà chính nó đã tạo ra, có thể chứa lỗi.
+*   **Exposure Bias:** Trong các tác vụ tạo văn bản dài (longform text generation) bao gồm nhiều câu hoặc đoạn văn, vấn đề hallucination có thể trở nên trầm trọng hơn do Exposure Bias. Điều này xảy ra khi mô hình được huấn luyện để dự đoán từ tiếp theo dựa trên các từ đúng trước đó, nhưng trong quá trình tạo sinh thực tế, nó phải dựa vào các từ mà chính nó đã tạo ra, có thể chứa lỗi.
 *   **Inconsistencies in training data:** Dữ liệu huấn luyện khổng lồ có thể chứa các thông tin mâu thuẫn hoặc lỗi thời, dẫn đến việc mô hình học được các thông tin không chính xác.
 
 **Tác động:**

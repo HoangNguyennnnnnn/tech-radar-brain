@@ -1,14 +1,13 @@
 ---
+type: concept
 source_count: 1
-sources:
-- '[[2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging|2026-07-12 tekniumOpenHermes-25
-  Datasets at Hugging]]'
+sources: ["2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging"]
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Khảo sát các dạng bài toán định lượng, logic và thông số mô phỏng thực tế được nhúng trong cấu trúc mẫu của tập dữ liệu OpenHermes."
+updated: '2026-09-19'
+summary: Khảo sát các dạng bài toán định lượng, logic và thông số mô phỏng thực tế
+  được nhúng trong cấu trúc mẫu của tập dữ liệu OpenHermes.
 aliases: []
 ---
 
@@ -30,6 +29,7 @@ Bộ dữ liệu cũng chứa các kịch bản tương tác với nhân vật g
 - **Địa sinh học và Sinh học**: Đại Dương Thái Bình Dương (Pacific Ocean) trải rộng hơn $63\text{ triệu dặm vuông}$, chiếm hơn $60\%$ tổng diện tích đại dương trên Trái Đất. Khoảng $90\%$ dân số Indonesia sinh sống trên hòn đảo lớn nhất của quốc gia này là đảo Java. Bộ gene người (human genome) chứa khoảng $20.000$ đến $25.000$ gene mã hóa protein. Sự kiện đặc biệt trong ngành giải trí như việc **Elon Musk** xuất hiện với một vai khách mời (cameo) trong bộ phim năm 2010 *Iron Man 2*.
 
 ## Liên quan
+- [[Optimal Brain Quantization (OBQ)]]
 - [[2WikiMultiHopQA (Benchmark)]]
 - [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
 - [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]

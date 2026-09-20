@@ -1,15 +1,13 @@
 ---
+type: concept
 source_count: 2
-sources:
-- '[[2026-07-23_260221221_LatentContextCompilation|2026-07-23 260221221 LatentContextCompilation]]'
-- '[[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut|2026-06-20 GitHub - Significant-GravitasAutoGPT
-  Aut]]'
+sources: ["2026-07-23_260221221_LatentContextCompilation", "2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut"]
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Phương pháp giải quyết Context Bottleneck trong LLM bằng cách học chính sách nén cố định hoặc nén mềm để giảm độ dài đầu vào."
+updated: '2026-09-19'
+summary: Phương pháp giải quyết Context Bottleneck trong LLM bằng cách học chính sách
+  nén cố định hoặc nén mềm để giảm độ dài đầu vào.
 aliases: []
 ---
 
@@ -34,6 +32,7 @@ Amortized Compression, còn được gọi là General Context Compression, là 
 [[Latent Context Compilation]] khắc phục [[Generalization Gap]] của Amortized Compression bằng cách sử dụng một phương pháp biên dịch ngữ cảnh cụ thể cho từng trường hợp (instance-specific compilation) và một [[Self-aligned optimization strategy]] không yêu cầu dữ liệu tổng hợp.
 
 ## Liên quan
+- [[Post-Training Quantization]]
 - [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[Attention Dilution]]
@@ -43,7 +42,7 @@ Amortized Compression, còn được gọi là General Context Compression, là 
 - [[Cartridges (KV Cache Compression)]]
 - [[Nén KV Cache]]
 - [[Nén ngữ cảnh end-to-end]]
-- [[Latent Context Language Models (LCLMs)]]
+- [[LCLM (Latent Context Language Models)]]
 - [[Latent token]]
 - [[Encoder-decoder compressor]]
 - [[Nén soft-token]]

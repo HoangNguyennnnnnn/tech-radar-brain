@@ -1,9 +1,7 @@
 ---
 aliases: ["Hermes Agent", "Hermes tự cải thiện", "Nous Hermes Agent"]
 source_count: 2
-sources:
-- '[[2026-06-21_httpsrawgithubusercontentcomnousresearch|Hermes Agent README (GitHub)]]'
-- '[[2026-06-21_httpsrawgithubusercontentcomnousresearch|2026-06-21 httpsrawgithubusercontentcomnousresearch]]'
+sources: ["2026-06-21_httpsrawgithubusercontentcomnousresearch"]
 status: review
 tags:
 - type/entity

@@ -1,15 +1,5 @@
 ---
-aliases:
-- AI SDK
-- Vercel Eve
-- MemOS
-- Ouroboros
-- OpenFang
-- ZeroClaw
-- AI Agent
-- Agent OS
-- LibreChat
-- Strands Agents
+aliases: ["AI SDK", "Vercel Eve", "MemOS", "Ouroboros", "OpenFang", "ZeroClaw", "Agent OS", "LibreChat", "Strands Agents"]
 source_count: 11
 status: draft
 tags:

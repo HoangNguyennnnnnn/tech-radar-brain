@@ -1,11 +1,6 @@
 ---
 source_count: 5
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming|2026-07-23 260609877 OnlineWiCER-Streaming]]'
-- '[[2026-07-23_260507068_WiCER]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming]]'
-- '[[Retrieval_augmented_generation]]'
+sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming", "Retrieval_augmented_generation"]
 status: draft
 summary: Phương pháp tải trước tri thức vào ngữ cảnh và lưu trữ KV Cache để loại bỏ
   chi phí và lỗi truy xuất khi suy luận.
@@ -13,7 +8,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
-aliases: []
+aliases: ["Cache-Augmented Generation"]
 ---
 
 # Cache-Augmented Generation (CAG)

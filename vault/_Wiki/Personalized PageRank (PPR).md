@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Phiên bản mở rộng của PageRank dùng để phân phối trọng số xác suất ưu tiên
   trên đồ thị tri thức dựa trên các nút truy vấn ban đầu.

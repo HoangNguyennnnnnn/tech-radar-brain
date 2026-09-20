@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-22_radar_Codex_logging_bug_may_write_TB|2026-06-22 radar Codex logging
-  bug may write TB]]'
+sources: ["2026-06-22_radar_Codex_logging_bug_may_write_TB"]
 status: archived
 summary: Sự cố phần mềm khiến hệ thống ghi log dữ liệu rác quá mức vào ổ cứng, gây
   nguy cơ cạn kiệt dung lượng lưu trữ.

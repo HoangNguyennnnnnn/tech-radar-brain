@@ -1,15 +1,13 @@
 ---
 source_count: 3
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
-- '[[2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc|2026-06-20 GitHub - lucasastorianllmwiki
-  Open Sourc]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview", "2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Corrective RAG (CRAG) là biến thể RAG bổ sung lớp đánh giá chất lượng để tinh chỉnh truy vấn hoặc tìm kiếm thêm từ web khi kết quả truy xuất thấp."
+aliases: ["CRAG"]
 ---
 
 # Corrective RAG (CRAG)

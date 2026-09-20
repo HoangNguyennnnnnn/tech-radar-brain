@@ -1,13 +1,5 @@
 ---
-aliases:
-- NestJS
-- AI Agent
-- Agent OS
-- Claude Code
-- Atlas
-- LibreChat
-- Nango
-- ZeroClaw
+aliases: ["NestJS", "Agent OS", "Claude Code", "Atlas", "LibreChat", "Nango", "ZeroClaw"]
 source_count: 15
 status: draft
 tags:

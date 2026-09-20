@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Khả năng phân biệt các trải nghiệm tương tự để tránh chồng chéo ký ức, được
   HippoRAG thực hiện thông qua trích xuất cụm danh từ rời rạc.

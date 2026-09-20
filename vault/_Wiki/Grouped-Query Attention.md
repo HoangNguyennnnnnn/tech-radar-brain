@@ -1,16 +1,15 @@
 ---
+type: concept
 source_count: 3
-sources:
-- '[[Transformer_deep_learning|Wikipedia: Transformer (deep learning)]]'
-- 00_Inbox\2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn.md
-- 00_Inbox\Transformer_deep_learning.md
+sources: ["Transformer_deep_learning", "2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Biến thể của cơ chế attention trong Transformer giúp tối ưu hóa tài nguyên tính toán và bộ nhớ bằng cách chia sẻ K/V heads giữa nhiều query heads."
-aliases: ["GQA"]
+updated: '2026-09-19'
+summary: Biến thể của cơ chế attention trong Transformer giúp tối ưu hóa tài nguyên
+  tính toán và bộ nhớ bằng cách chia sẻ K/V heads giữa nhiều query heads.
+aliases:
+- GQA
 ---
 
 # Grouped-Query Attention
@@ -25,6 +24,7 @@ Trong GQA, nhiều query heads sẽ chia sẻ chung một cặp K/V (Key/Value) 
 *   **Mistral 7B:** Sử dụng tỉ lệ 32 query heads vs 8 K/V heads.
 
 ## Liên quan
+- [[GPTQ]]
 - [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
 - [[Transformer (deep learning)]]

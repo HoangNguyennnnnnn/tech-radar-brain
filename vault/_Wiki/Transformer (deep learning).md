@@ -1,11 +1,7 @@
 ---
 aliases: ["Transformer", "Kiến trúc Transformer", "Transformer Architecture", "Mạng Transformer"]
 source_count: 4
-sources:
-- '[[Transformer_deep_learning|Wikipedia: Transformer (deep learning)]]'
-- 00_Inbox\2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn.md
-- 00_Inbox\Transformer_deep_learning.md
-- '[[Transformer_deep_learning|Transformer deep learning]]'
+sources: ["Transformer_deep_learning", "2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
 status: review
 summary: Họ kiến trúc mạng nơ-ron dựa trên multi-head attention — nền của LLM hiện
   đại.

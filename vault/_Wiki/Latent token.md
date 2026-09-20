@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -13,7 +12,7 @@ aliases: []
 
 # Latent token
 
-Trong ngữ cảnh của [[Latent Context Language Models (LCLMs)]] và [[Nén soft-token]], latent token là các nhúng liên tục (continuous [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]) đại diện cho các khối token đầu vào thô đã được nén. Chúng còn được gọi là "soft token".
+Trong ngữ cảnh của [[LCLM (Latent Context Language Models)]] và [[Nén soft-token]], latent token là các nhúng liên tục (continuous [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]) đại diện cho các khối token đầu vào thô đã được nén. Chúng còn được gọi là "soft token".
 
 **Vai trò:**
 *   **Đại diện nén:** Các latent token đóng vai trò là một dạng đại diện cô đọng của ngữ cảnh đầu vào dài.

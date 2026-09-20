@@ -1,11 +1,5 @@
 ---
-aliases:
-- Camoufox
-- Lightpanda
-- Headless Browser
-- Anti-detection
-- Zig
-- AI Agent
+aliases: ["Camoufox", "Lightpanda", "Headless Browser", "Anti-detection", "Zig"]
 source_count: 2
 status: draft
 tags:

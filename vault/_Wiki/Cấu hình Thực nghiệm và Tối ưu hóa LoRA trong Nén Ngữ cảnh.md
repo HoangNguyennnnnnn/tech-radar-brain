@@ -2,11 +2,7 @@
 aliases:
 - Experimental Setup & LoRA Optimization for Context Compilation
 source_count: 4
-sources:
-- '[[2026-07-23_260221221_LatentContextCompilation|2026-07-23 260221221 LatentContextCompilation]]'
-- '[[2026-07-23_260221221_LatentContextCompilation]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming]]'
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2]]'
+sources: ["2026-07-23_260221221_LatentContextCompilation", "2026-07-23_260609877_OnlineWiCER-Streaming", "2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
 status: draft
 summary: Chi tiết cấu hình phần cứng, siêu tham số huấn luyện LoRA và các biến thể
   điều tiết trong quá trình biên dịch ngữ cảnh.

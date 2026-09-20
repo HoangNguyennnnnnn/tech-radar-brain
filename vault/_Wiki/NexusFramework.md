@@ -3,8 +3,7 @@ aliases:
 - Nexus RAG Framework
 - Nexus Dynamic Architecture
 source_count: 1
-sources:
-- '[[2026-07-26|2026-07-26]]'
+sources: ["2026-07-26"]
 status: draft
 summary: Kiến trúc truy hồi tích hợp DynamicRouter cho phép hệ thống tự động chuyển
   đổi linh hoạt giữa GraphRAG và VectorSearch để tối ưu hóa truy vấn.

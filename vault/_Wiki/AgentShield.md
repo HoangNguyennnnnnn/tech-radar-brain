@@ -1,8 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-06-20_GitHub_-_affaan-mECC_The_agent_harness_p|2026-06-20 GitHub - affaan-mECC
-  The agent harness p]]'
+sources: ["2026-06-20_GitHub_-_affaan-mECC_The_agent_harness_p"]
 status: draft
 summary: Công cụ bảo mật và quét cấu hình cho Claude Code, cung cấp 1,282 bài kiểm
   thử và các quy tắc phân tích tĩnh để ngăn chặn việc triển khai mã không an toàn.

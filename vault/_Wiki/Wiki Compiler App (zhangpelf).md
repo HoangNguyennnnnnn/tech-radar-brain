@@ -1,14 +1,13 @@
 ---
 source_count: 2
-sources:
-- 00_Inbox/2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub.md
-- '[[2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub|2026-06-20 GitHub - zhangpelfwiki-compiler
-  GitHub]]'
+sources: ["2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Wiki Compiler V3 của zhangpelf là động cơ biên dịch tri thức Agent cấp độ học thuật, sử dụng VK Spec 1.0, cơ chế Weaver và Nightly Dreaming để quản lý wiki."
+aliases: []
 ---
 
 # Wiki Compiler App (zhangpelf)

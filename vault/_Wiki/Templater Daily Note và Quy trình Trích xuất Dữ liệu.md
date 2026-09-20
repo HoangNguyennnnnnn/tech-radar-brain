@@ -1,8 +1,7 @@
 ---
 type: concept
 source_count: 1
-sources:
-- '[[2026-06-21|2026-06-21]]'
+sources: ["2026-06-21"]
 status: draft
 tags:
 - type/concept

@@ -2,14 +2,13 @@
 aliases:
 - memcached
 source_count: 2
-sources:
-- 00_Inbox\2026-06-23_In_praise_of_memcached.md
-- '[[2026-06-23_In_praise_of_memcached|2026-06-23 In praise of memcached]]'
+sources: ["2026-06-23_In_praise_of_memcached"]
 status: draft
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Memcached là hệ thống lưu trữ đối tượng bộ nhớ phân tán mã nguồn mở, hiệu năng cao, giúp tăng tốc ứng dụng web động thông qua cơ chế băm khóa phía client."
 ---
 
 # Memcached

@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -30,7 +29,7 @@ Các phương pháp này thường sử dụng kiến trúc [[encoder-decoder co
 *   **Đánh giá hạn chế:** Không phải lúc nào cũng được đánh giá trên các benchmark ngữ cảnh dài, thông tin dày đặc như [[RULER (Benchmark)]], vốn đòi hỏi sự hiểu biết chi tiết.
 
 **Ví dụ nổi bật:**
-[[Latent Context Language Models (LCLMs)]] là một ví dụ tiên phong trong việc khắc phục những hạn chế này, cung cấp một bộ nén tổng quát, không phụ thuộc tác vụ, có khả năng bảo toàn hiệu suất của mô hình cơ sở.
+[[LCLM (Latent Context Language Models)]] là một ví dụ tiên phong trong việc khắc phục những hạn chế này, cung cấp một bộ nén tổng quát, không phụ thuộc tác vụ, có khả năng bảo toàn hiệu suất của mô hình cơ sở.
 
 ## Liên quan
 - [[Latent Context Compilation]]

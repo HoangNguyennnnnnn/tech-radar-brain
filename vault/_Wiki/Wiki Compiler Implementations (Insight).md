@@ -6,6 +6,8 @@ tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Trang này tổng hợp 5 biến thể của Wiki Compiler, tập trung vào các giải pháp quản trị tri thức tự động từ giao diện người dùng đến khả năng tự bảo trì."
+aliases: []
 ---
 
 # Wiki Compiler Implementations (Insight)

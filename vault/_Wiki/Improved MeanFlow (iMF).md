@@ -2,11 +2,7 @@
 aliases:
 - iMF
 source_count: 4
-sources:
-- '[[2026-07-24_ImprovedMeanFlow|2026-07-24 ImprovedMeanFlow]]'
-- '[[2026-07-24_ImprovedMeanFlow]]'
-- '[[2026-07-23_220513147_Matryoshka]]'
-- '[[2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn]]'
+sources: ["2026-07-24_ImprovedMeanFlow", "2026-07-23_220513147_Matryoshka", "2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
 status: evergreen
 summary: Phương pháp iMF cải tiến MeanFlow (MF) để giải quyết mục tiêu huấn luyện
   và CFG, đạt 1.72 FID với 1-NFE trên ImageNet 256×256 mà không cần chắt lọc.

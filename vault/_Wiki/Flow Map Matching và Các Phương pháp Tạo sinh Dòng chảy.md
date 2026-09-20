@@ -2,8 +2,7 @@
 aliases:
 - Flow Map Matching
 source_count: 1
-sources:
-- '[[2026-07-24_ImprovedMeanFlow|2026-07-24 ImprovedMeanFlow]]'
+sources: ["2026-07-24_ImprovedMeanFlow"]
 status: draft
 summary: Tổng quan lý thuyết về các phương pháp hồi quy trường dòng chảy và kỹ thuật
   rút ngắn đường dẫn ODE/SDE trong mô hình tạo sinh.
@@ -15,11 +14,11 @@ updated: '2026-07-24'
 
 # Flow Map Matching và Các Phương pháp Tạo sinh Dòng chảy
 
-Tổng hợp các phương pháp hồi quy trường dòng chảy, từ [[Flow Matching]], [[Consistency Models]], cho đến [[MeanFlow]] và AlphaFlow.
+Tổng hợp các phương pháp hồi quy trường dòng chảy, từ [[Flow Matching]], Consistency Models, cho đến [[MeanFlow]] và AlphaFlow.
 
 ## Phân loại Các Phương pháp Dòng chảy và Hồi quy Quỹ đạo
 Quá trình phát triển các mô hình tạo sinh nhanh (fastforward models) chứng kiến sự ra đời của nhiều kỹ thuật rút ngắn đường dẫn ODE/SDE:
-- **[[Consistency Models]]**: Định hình quá trình như một bước nhảy từ mốc thời gian trung gian trực tiếp đến điểm kết thúc của quỹ đạo.
+- **Consistency Models**: Định hình quá trình như một bước nhảy từ mốc thời gian trung gian trực tiếp đến điểm kết thúc của quỹ đạo.
 - **Consistency Trajectory Models**: Hướng tới học quỹ đạo giữa bất kỳ hai mốc thời gian nào dựa trên việc giải tường minh ODE/SDE trong quá trình huấn luyện.
 - **Flow Map Matching**: Thực hiện hồi quy đạo đạo hàm bậc không và bậc nhất của các trường dòng chảy.
 - **Shortcut Models**: Xây dựng dựa trên mối quan hệ giữa hai mốc thời gian và điểm trung điểm của chúng.

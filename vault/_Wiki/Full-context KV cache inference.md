@@ -1,10 +1,6 @@
 ---
 source_count: 4
-sources:
-- '[[2026-07-23_260507068_WiCER|2026-07-23 260507068 WiCER]]'
-- '[[2026-07-23_260507068_WiCER]]'
-- '[[2026-07-23_260609877_OnlineWiCER-Streaming]]'
-- '[[Retrieval_augmented_generation]]'
+sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming", "Retrieval_augmented_generation"]
 status: draft
 summary: Phương pháp tải toàn bộ tài liệu vào cửa sổ ngữ cảnh và duy trì trạng thái
   KV Cache để thay thế cho việc truy xuất RAG truyền thống.
@@ -12,7 +8,7 @@ tags:
 - type/concept
 type: concept
 updated: '2026-07-26'
-aliases: ["Cache-Augmented Generation"]
+aliases: []
 ---
 
 # Full-context KV cache inference

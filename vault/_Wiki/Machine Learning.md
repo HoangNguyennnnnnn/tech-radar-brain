@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_Artificial_Intelligence_Breaking_Away_fr.md
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-07-24'
+summary: "Machine Learning là nhánh AI phát triển các thuật toán cho phép máy tính tự học hỏi và đưa ra quyết định từ dữ liệu mà không cần lập trình tường minh."
+aliases: ["Học máy"]
 ---
 
 # Machine Learning

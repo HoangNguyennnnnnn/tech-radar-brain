@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[Ontology_information_science|Ontology information science]]'
+sources: ["Ontology_information_science"]
 status: draft
 tags:
 - type/concept

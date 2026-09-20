@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Khái niệm mô phỏng khả năng lưu trữ và tích hợp kiến thức dài hạn của con
   người trong AI, bao gồm các framework như HippoRAG.

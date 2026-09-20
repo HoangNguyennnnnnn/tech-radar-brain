@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260221221_LatentContextCompilation|2026-07-23 260221221 LatentContextCompilation]]'
+sources: ["2026-07-23_260221221_LatentContextCompilation"]
 status: draft
 tags:
 - type/concept
@@ -16,7 +15,7 @@ aliases: ["Disposable LoRA", "LoRA Compiler Module"]
 Mô-đun LoRA dùng một lần hoạt động như trình biên dịch để chuyển hóa ngữ cảnh thành các token đệm.
 
 ## Liên quan
-- [[Latent Context Language Models (LCLMs)]]
+- [[LCLM (Latent Context Language Models)]]
 - [[Latent token]]
 - [[LoRA (Low-Rank Adaptation)]]
 - [[Buffer Tokens]]

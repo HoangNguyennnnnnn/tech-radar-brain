@@ -2,8 +2,7 @@
 aliases:
 - HippoRAG
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Phương pháp truy hồi tăng cường lấy cảm hứng từ cấu trúc bộ nhớ con người,
   tối ưu hóa truy vấn đa chặng bằng cách mô phỏng vùng hải mã.

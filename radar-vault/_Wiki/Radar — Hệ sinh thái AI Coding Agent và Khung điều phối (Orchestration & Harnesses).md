@@ -1,11 +1,5 @@
 ---
-aliases:
-- Claude Code
-- OpenCode
-- AutoGPT
-- LazyCodex
-- LoopX
-- AI Agent
+aliases: ["Claude Code", "OpenCode", "AutoGPT", "LazyCodex", "LoopX"]
 source_count: 11
 status: draft
 tags:

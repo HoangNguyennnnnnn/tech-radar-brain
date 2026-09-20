@@ -1,7 +1,7 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["MCP", "Claude Code", "AI Agent", "PostHog", "HexStrike", "Konnect", "Agentgateway", "OpenWorker", "Deep Agents", "LiveKit"]
+aliases: ["MCP", "Claude Code", "PostHog", "HexStrike", "Konnect", "Agentgateway", "OpenWorker", "Deep Agents", "LiveKit"]
 updated: 2026-09-19
 status: draft
 source_count: 58

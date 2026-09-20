@@ -4,11 +4,7 @@ aliases:
 - Vector Database
 - Cơ sở dữ liệu vector
 source_count: 4
-sources:
-- '[[Vector_database|Wikipedia: Vector database]]'
-- '[[2026-05-29_Tim_hieu_ve_GraphRAG_v2|2026-05-29 Tim hieu ve GraphRAG v2]]'
-- '[[Vector_database|Vector database]]'
-- 00_Inbox\Vector_database.md
+sources: ["Vector_database", "2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
 status: review
 tags:
 - type/concept

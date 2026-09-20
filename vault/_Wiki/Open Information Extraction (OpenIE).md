@@ -3,8 +3,7 @@ aliases:
 - OpenIE
 - Trích xuất thông tin mở
 source_count: 1
-sources:
-- '[[2026-07-23_240514831_HippoRAG|2026-07-23 240514831 HippoRAG]]'
+sources: ["2026-07-23_240514831_HippoRAG"]
 status: draft
 summary: Kỹ thuật NLP trích xuất thông tin dạng cấu trúc từ văn bản tự nhiên để xây
   dựng đồ thị tri thức (Knowledge Graph).

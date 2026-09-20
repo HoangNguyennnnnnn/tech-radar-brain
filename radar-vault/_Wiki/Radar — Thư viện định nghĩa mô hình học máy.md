@@ -1,9 +1,5 @@
 ---
-aliases:
-- Transformers
-- Hugging Face
-- Model Definition
-- ML Ecosystem
+aliases: ["Transformers", "Model Definition", "ML Ecosystem"]
 source_count: 1
 status: draft
 tags:

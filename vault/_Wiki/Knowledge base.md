@@ -3,10 +3,7 @@ aliases:
 - KB
 - Cơ sở tri thức
 source_count: 3
-sources:
-- '[[Knowledge_base|Wikipedia: Knowledge base]]'
-- 00_Inbox\Knowledge_base.md
-- '[[Knowledge_base|Knowledge base]]'
+sources: ["Knowledge_base"]
 status: review
 summary: Tập câu viết bằng ngôn ngữ biểu diễn tri thức với giao diện tell/ask + suy
   luận — khác CSDL thường.

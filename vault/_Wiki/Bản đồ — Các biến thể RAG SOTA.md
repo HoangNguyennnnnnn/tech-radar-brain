@@ -2,14 +2,12 @@
 aliases:
 - Tổng quan các biến thể RAG SOTA
 source_count: 2
-sources:
-- 00_Inbox/2026-06-21_SOTA_RAG_Variants_Overview.md
-- '[[2026-06-21_SOTA_RAG_Variants_Overview|2026-06-21 SOTA RAG Variants Overview]]'
+sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
 status: review
-tags:
-- type/note
-type: note
+tags: ["type/moc"]
+type: "moc"
 updated: '2026-09-18'
+summary: "Bản đồ — Các biến thể RAG SOTA tổng quan sự tiến hóa của các kiến trúc RAG từ Naive RAG đến Modular RAG, Agentic RAG và Multimodal RAG."
 ---
 
 # Bản đồ — Các biến thể RAG SOTA

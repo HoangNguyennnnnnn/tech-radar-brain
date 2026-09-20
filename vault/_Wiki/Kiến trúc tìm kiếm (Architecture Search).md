@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260609659_LCLM-ContextCompression|2026-07-23 260609659 LCLM-ContextCompression]]'
+sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
 status: draft
 tags:
 - type/concept
@@ -16,7 +15,7 @@ aliases: []
 Kiến trúc tìm kiếm (Architecture Search) là một kỹ thuật trong [[Machine Learning]] nhằm tự động tìm kiếm các kiến trúc mạng nơ-ron tối ưu cho một tác vụ cụ thể. Thay vì thiết kế kiến trúc thủ công, quá trình này khám phá một không gian kiến trúc rộng lớn để tìm ra cấu hình hiệu quả nhất.
 
 **Ứng dụng trong LCLM:**
-Trong ngữ cảnh của [[Latent Context Language Models (LCLMs)]], một [[Architecture Search (LCLM)]] quy mô lớn đã được thực hiện để xác định các lựa chọn thiết kế tối ưu cho các mô hình [[encoder-decoder compressor]]. Quá trình này bao gồm việc huấn luyện nhiều biến thể từ đầu để tìm ra cách tốt nhất để thiết kế và huấn luyện các bộ nén này, từ đó cải thiện hiệu suất trên các tiêu chí như chất lượng nén, tốc độ và sử dụng bộ nhớ.
+Trong ngữ cảnh của [[LCLM (Latent Context Language Models)]], một [[Architecture Search (LCLM)]] quy mô lớn đã được thực hiện để xác định các lựa chọn thiết kế tối ưu cho các mô hình [[encoder-decoder compressor]]. Quá trình này bao gồm việc huấn luyện nhiều biến thể từ đầu để tìm ra cách tốt nhất để thiết kế và huấn luyện các bộ nén này, từ đó cải thiện hiệu suất trên các tiêu chí như chất lượng nén, tốc độ và sử dụng bộ nhớ.
 
 **Lợi ích:**
 *   **Tối ưu hóa hiệu suất:** Giúp tìm ra các kiến trúc vượt trội so với thiết kế thủ công.

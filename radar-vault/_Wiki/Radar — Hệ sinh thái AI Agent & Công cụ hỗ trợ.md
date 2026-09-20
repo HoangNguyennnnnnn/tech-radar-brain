@@ -1,11 +1,5 @@
 ---
-aliases:
-- AI Agent
-- MCP
-- Claude Code
-- Memory
-- Skill Management
-- Governance
+aliases: ["MCP", "Claude Code", "Memory", "Skill Management", "Governance"]
 source_count: 15
 status: draft
 tags:

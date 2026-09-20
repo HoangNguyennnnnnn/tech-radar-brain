@@ -2,10 +2,7 @@
 aliases:
 - Đường cong quên lãng
 source_count: 3
-sources:
-- '[[Forgetting_curve|Wikipedia: Forgetting curve]]'
-- 00_Inbox\Forgetting_curve.md
-- '[[Forgetting_curve|Forgetting curve]]'
+sources: ["Forgetting_curve"]
 status: review
 tags:
 - type/concept

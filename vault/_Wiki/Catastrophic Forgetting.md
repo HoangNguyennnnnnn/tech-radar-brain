@@ -1,7 +1,6 @@
 ---
 source_count: 1
-sources:
-- '[[2026-07-23_260221221_LatentContextCompilation|2026-07-23 260221221 LatentContextCompilation]]'
+sources: ["2026-07-23_260221221_LatentContextCompilation"]
 status: draft
 summary: Hiện tượng mạng nơ-ron quên đột ngột thông tin cũ khi học thông tin mới,
   một thách thức trong Test-Time Training.

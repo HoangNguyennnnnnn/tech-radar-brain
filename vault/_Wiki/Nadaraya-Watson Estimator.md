@@ -1,12 +1,13 @@
 ---
 source_count: 1
-sources:
-- 00_Inbox/2026-06-21_AI_without_networks.md
+sources: ["2026-06-21_AI_without_networks"]
 status: review
 tags:
 - type/note
 type: note
 updated: '2026-06-22'
+summary: "Nadaraya-Watson Estimator là phương pháp hồi quy phi tham số ước lượng giá trị tại một điểm bằng cách tính trung bình có trọng số của các quan sát."
+aliases: ["Bộ ước lượng Nadaraya-Watson"]
 ---
 
 # Nadaraya-Watson Estimator

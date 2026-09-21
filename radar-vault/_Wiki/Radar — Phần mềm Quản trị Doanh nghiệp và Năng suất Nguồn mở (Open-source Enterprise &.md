@@ -34,7 +34,7 @@ updated: 2026-09-19
 - AFFiNE và Ever Gauzy tích hợp các công nghệ AI Agent tự động (như Ever Works) vào không gian làm việc và [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp|quản trị doanh nghiệp]].
 - Plane nổi lên như một giải pháp thay thế mã nguồn mở hiện đại cho Jira, Linear và ClickUp để quản lý tác vụ, chu kỳ (cycles) và lộ trình sản phẩm.
 - Frappe HR cung cấp hệ thống quản trị nhân sự (HRMS) và tính lương mã nguồn mở toàn diện với hơn 13 mô-đun tích hợp chặt chẽ với ERPNext.
-- DeskcommCRM là hệ điều hành bán hàng qua chat ([[Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)|AI Sales OS]]) tự lưu trữ, tích hợp sẵn AI agent và WhatsApp (WAHA) để tự động hóa quy trình bán hàng.
+- DeskcommCRM là hệ điều hành bán hàng qua chat ([[Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)|AI Sales OS]]) tự lưu trữ, tích hợp sẵn [[AI Agent]] và WhatsApp (WAHA) để tự động hóa quy trình bán hàng.
 - DeskcommCRM là hệ điều hành bán hàng qua chat ([[Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)|AI Sales OS]]) tự lưu trữ, tích hợp sẵn [[AI Agent]] và WhatsApp (WAHA) để tự động hóa quy trình bán hàng.
 
 ## Chi tiết

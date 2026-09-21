@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Unstract
 - Cube Core
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-04'
+updated: '2026-09-21'
 ---
 
 # Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI/BI (Data Extraction & Semantic Layer)
@@ -35,6 +35,7 @@ updated: '2026-08-04'
 - [[2026-08-02_radar_cube-jscube|cube-js/cube]] · [link](https://github.com/cube-js/cube)
 
 ## Liên quan
+- [[Radar — Hạ tầng dữ liệu và Bộ nhớ cho AI]]
 - [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]]
 - [[Radar — Quản lý dữ liệu, Metadata và Phân tích cho AI (chi tiết)]]
 - [[Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI (chi tiết)]]

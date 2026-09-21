@@ -22,7 +22,7 @@ updated: 2026-08-04
 - **k-skill**: Bộ kỹ năng dành riêng cho thị trường Hàn Quốc, hỗ trợ đặt vé tàu SRT (srt-booking), KTX (ktx-booking), xe buýt, tra cứu phòng trống tại các khu nghỉ dưỡng tự nhiên, và tìm kiếm ngữ nghĩa trong kho lưu trữ KakaoTalk trên macOS.
 - **Trail of Bits Skills**: Chợ ứng dụng plugin dành cho Claude Code và Codex, cung cấp các công cụ quét lỗ hổng bảo mật hợp đồng thông minh trên 6 chuỗi blockchain và kiểm tra bảo mật cho các quy trình GitHub Actions.
 - **reverse-skill**: Gói định tuyến kỹ năng bảo mật giúp AI Agent tự động xác định phương pháp và công cụ phù hợp (như jadx, apktool, Frida, IDA, BurpSuite) khi đối mặt với các tệp APK, ELF, JS, PCAP hoặc các thử thách CTF, thay vì đoán lệnh một cách ngẫu nhiên.
-- **gh-stack**: Tiện ích mở rộng của GitHub CLI hỗ trợ quản lý các nhánh và Pull Request xếp chồng (stacked PRs). Công cụ này cung cấp kỹ năng "[[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|gh-stack]]" tích hợp để các AI Agent lập trình biết cách làm việc với các PR xếp chồng.
+- **gh-stack**: Tiện ích mở rộng của GitHub CLI hỗ trợ quản lý các nhánh và Pull Request xếp chồng (stacked PRs). Công cụ này cung cấp kỹ năng "[[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|gh-stack]]" tích hợp để các [[AI Agent]] lập trình biết cách làm việc với các PR xếp chồng.
 
 ---
 

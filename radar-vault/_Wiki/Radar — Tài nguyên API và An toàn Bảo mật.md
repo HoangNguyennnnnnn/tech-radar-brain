@@ -26,7 +26,7 @@ updated: '2026-08-24'
 - ESP32 Bit Pirate là công cụ hack phần cứng nguồn mở hỗ trợ giao tiếp và phân tích hầu hết các giao thức số và vô tuyến.
 - HexStrike AI tích hợp hơn 150 công cụ bảo mật vào giao thức MCP để [[AI Agent]] tự động thực hiện [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]].
 - Trail of Bits cung cấp các kỹ năng [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn|phân tích an toàn]] mã nguồn và hợp đồng thông minh cho Claude Code.
-- [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)|reverse-skill]] giải quyết vấn đề AI agent thiếu định hướng khi thực hiện các tác vụ dịch ngược và giải CTF.
+- [[Radar — An ninh mạng & Kiểm thử bảo mật tự động bằng AI (Cybersecurity & Pentesting)|reverse-skill]] giải quyết vấn đề [[AI Agent]] thiếu định hướng khi thực hiện các tác vụ dịch ngược và giải CTF.
 
 ## Chi tiết
 

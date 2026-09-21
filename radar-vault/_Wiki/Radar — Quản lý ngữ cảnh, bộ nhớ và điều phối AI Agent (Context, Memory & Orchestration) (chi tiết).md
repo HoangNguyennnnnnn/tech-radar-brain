@@ -22,7 +22,7 @@ updated: 2026-08-23
   - `Spacedrive` (7) là trình quản lý tệp đa nền tảng sử dụng hệ thống tệp phân tán ảo (VDFS) viết bằng Rust. Nó định danh tệp bằng mã băm BLAKE3, hỗ trợ đồng bộ P2P qua Iroh/QUIC và tích hợp màng lọc bảo vệ an toàn cho các AI agent khi truy cập tệp.
 - **Quản trị và điều phối hạ tầng Agent**:
   - `OpenMetadata` (43) đóng vai trò là lớp ngữ cảnh mở (Open Context Layer) cho dữ liệu và AI, kết nối siêu dữ liệu kỹ thuật, chất lượng dữ liệu, dòng chảy dữ liệu (lineage) thành một đồ thị tri thức thống nhất, cung cấp ngữ cảnh có quản trị cho các hệ thống AI qua máy chủ MCP.
-  - `Nasiko` (48) cung cấp một Developer Control Plane cho AI Agent, giúp triển khai, định tuyến, bảo mật và giám sát lưu lượng giao tiếp giữa các agent (A2A) thông qua một tiến trình kiểm soát duy nhất, hỗ trợ xác thực TLS và thiết lập hạn mức (rate limits).
+  - `Nasiko` (48) cung cấp một Developer Control Plane cho [[AI Agent]], giúp triển khai, định tuyến, bảo mật và giám sát lưu lượng giao tiếp giữa các agent (A2A) thông qua một tiến trình kiểm soát duy nhất, hỗ trợ xác thực TLS và thiết lập hạn mức (rate limits).
   - `Agent Substrate` (55) là môi trường runtime hiệu năng cao phục vụ triển khai agent quy mô lớn. Hệ thống quản lý vòng đời sandbox (hỗ trợ microVMs và gVisor), cho phép tạm dừng/khôi phục agent trong thời gian dưới một giây và tối ưu hóa tài nguyên bằng cách ánh xạ nhiều "actor" (agent) lên một số lượng ít "worker" thực thi.
 
 ## Nguồn (6)

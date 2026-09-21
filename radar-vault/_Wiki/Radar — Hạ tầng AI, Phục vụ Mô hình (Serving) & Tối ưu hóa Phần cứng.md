@@ -26,7 +26,7 @@ updated: '2026-09-15'
 - `gpustack` hỗ trợ quản lý cụm GPU đa môi trường và tự động cấu hình các engine hiệu năng cao như vLLM, SGLang.
 - `colibri` cho phép chạy các mô hình MoE khổng lồ (từ 744B đến 2.8T tham số) trên phần cứng phổ thông bằng cách stream các expert từ ổ đĩa.
 - `agentic-api` chuyển dịch logic vòng lặp gọi công cụ (tool-call loops) và quản lý trạng thái hội thoại từ phía client lên phía server.
-- Hugging Face phát hành pipeline voice-agent `speech-to-speech` độ trễ thấp, mô-đun hóa hoàn toàn (VAD -> STT -> LLM -> [[Radar — Công nghệ Âm thanh & Video AI|TTS]]).
+- [[Hugging Face]] phát hành pipeline voice-agent `speech-to-speech` độ trễ thấp, mô-đun hóa hoàn toàn (VAD -> STT -> LLM -> [[Radar — Công nghệ Âm thanh & Video AI|TTS]]).
 
 ## Chi tiết
 

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-07-22
-status: draft
 source_count: 9
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-07-22
 ---
 
 # Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI — Chi tiết

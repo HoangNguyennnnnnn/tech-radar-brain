@@ -4,7 +4,7 @@ aliases:
 - bảo mật dữ liệu
 - gánh nặng chi phí của các mô hình AI lớn
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

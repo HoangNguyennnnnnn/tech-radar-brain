@@ -27,7 +27,7 @@ updated: '2026-09-20'
 - THUDM phát hành [[Radar — Hạ tầng tối ưu hóa hiệu năng và Suy luận mô hình lớn (LLM)|slime]], khung hậu huấn luyện (post-training) tối ưu cho Học tăng cường (RL Scaling), đứng sau dòng mô hình GLM-5.
 - xAI mở nguồn Grok-1, mô hình Mixture of Experts (MoE) khổng lồ với 314 tỷ tham số.
 - SGLang-Omni tối ưu hóa việc phục vụ các mô hình đa phương thức và giọng nói (như MiniMax Music 3).
-- [[NVIDIA]] giới thiệu NeMo AutoModel hỗ trợ huấn luyện phân tán trực tiếp các mô hình từ Hugging Face.
+- [[NVIDIA]] giới thiệu NeMo AutoModel hỗ trợ huấn luyện phân tán trực tiếp các mô hình từ [[Hugging Face]].
 
 ## Chi tiết
 

@@ -23,7 +23,7 @@ updated: '2026-08-07'
 ## Điểm chính
 
 - Polars, công cụ truy vấn DataFrame siêu nhanh viết bằng Rust, hỗ trợ xử lý dữ liệu lớn hơn RAM và tích hợp các kỹ năng/MCP cho [[AI Agent]].
-- RisingWave cung cấp nền tảng truyền phát sự kiện (event streaming) cho AI Agent, hợp nhất việc thu nhận, xử lý và phục vụ luồng dữ liệu thời gian thực.
+- RisingWave cung cấp nền tảng truyền phát sự kiện (event streaming) cho [[AI Agent]], hợp nhất việc thu nhận, xử lý và phục vụ luồng dữ liệu thời gian thực.
 - FalkorDB tối ưu hóa cơ sở dữ liệu đồ thị cực nhanh bằng cách sử dụng ma trận thưa và đại số tuyến tính, hướng tới làm nền tảng [[Radar — -Hạ tầng dữ liệu & RAG cho AI-|GraphRAG]] tốt nhất cho LLM.
 
 ## Chi tiết

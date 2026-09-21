@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Microsoft Execution Container
 - MXC
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-13'
+updated: '2026-09-21'
 ---
 
 # Môi trường thực thi mã an toàn (Sandboxed Code Execution)
@@ -37,6 +37,7 @@ updated: '2026-09-13'
 - [[2026-08-02_radar_microsoftmxc|microsoft/mxc]] · [link](https://github.com/microsoft/mxc)
 
 ## Liên quan
+- [[Radar — Môi trường phát triển và Huấn luyện Agentic]]
 - [[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent]]
 - [[Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes]]
 - [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent (chi tiết)]]

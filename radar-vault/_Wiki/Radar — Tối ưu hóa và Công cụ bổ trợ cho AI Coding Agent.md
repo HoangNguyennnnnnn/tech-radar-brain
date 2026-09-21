@@ -1,5 +1,14 @@
 ---
-aliases: ["Claude Code", "Context Mode", "RTK", "Open Code Review", "ECC", "Superpowers", "T3 Code", "Cursor", "Memanto"]
+aliases:
+- Claude Code
+- Context Mode
+- RTK
+- Open Code Review
+- ECC
+- Superpowers
+- T3 Code
+- Cursor
+- Memanto
 source_count: 25
 status: draft
 tags:
@@ -25,7 +34,7 @@ updated: 2026-09-19
 - Xuất hiện hàng loạt framework và giao diện quản lý dành riêng cho các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent như Claude Code, [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|Cursor]], [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]].
 - AI-Driven Dev Framework (bài 1) tự động hóa toàn bộ chu trình phát triển phần mềm (SDLC) từ ý tưởng đến Pull Request.
 - Memanto (bài 32) cung cấp bộ nhớ dài hạn, cục bộ và miễn phí 100% giúp các [[AI Agent]] không bị mất ngữ cảnh giữa các phiên làm việc.
-- Orca (bài 58) cho phép chạy song song nhiều AI Agent trên các nhánh Git (worktree) khác nhau để so sánh kết quả.
+- Orca (bài 58) cho phép chạy song song nhiều [[AI Agent]] trên các nhánh Git (worktree) khác nhau để so sánh kết quả.
 - Các bộ kỹ năng (skills) như của Matt Pocock (bài 45) và danh sách hơn 1000 kỹ năng từ [[Radar — Giao thức & Hạ tầng cho AI Agent|Composio]] (bài 55) giúp mở rộng khả năng hành động thực tế của Agent.
 - **[[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code|LeanCTX]]** giúp giảm 60–90% lượng token tiêu thụ cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent bằng cách tối ưu hóa và nén ngữ cảnh cục bộ.
 - **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Destructive Command Guard]] (dcg)** ngăn chặn các lệnh shell và git nguy hiểm từ các AI agent như Claude Code, Codex trước khi thực thi.

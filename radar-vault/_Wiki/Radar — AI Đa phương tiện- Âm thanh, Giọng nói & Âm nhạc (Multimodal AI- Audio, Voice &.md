@@ -24,7 +24,7 @@ updated: '2026-09-16'
 
 - Những bước tiến mới trong việc tạo và chỉnh sửa âm nhạc, giọng nói chất lượng cao bằng AI.
 - `YuE2` đạt điểm số cao nhất trên bảng xếp hạng WildSongBench, kết hợp tạo nhạc dạng sóng (audio) và lập kế hoạch ký hiệu (symbolic planning) để người dùng có thể chỉnh sửa giai điệu và hợp âm.
-- Hugging Face phát triển pipeline voice-agent `speech-to-speech` độ trễ thấp, tích hợp đầy đủ các thành phần VAD -> STT -> LLM -> TTS có thể hoán đổi linh hoạt.
+- [[Hugging Face]] phát triển pipeline voice-agent `speech-to-speech` độ trễ thấp, tích hợp đầy đủ các thành phần VAD -> STT -> LLM -> TTS có thể hoán đổi linh hoạt.
 - `Voicebox` là studio giọng nói AI chạy cục bộ, hỗ trợ nhân bản giọng nói (voice cloning) từ vài giây âm thanh mẫu và hỗ trợ 23 ngôn ngữ.
 
 ## Chi tiết

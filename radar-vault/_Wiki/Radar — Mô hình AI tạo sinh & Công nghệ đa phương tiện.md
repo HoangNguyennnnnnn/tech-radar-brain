@@ -15,7 +15,7 @@ aliases:
 - GLiNER2
 - QuantMind
 - GRPO
-updated: '2026-09-20'
+updated: '2026-09-21'
 status: draft
 source_count: 6
 ---
@@ -44,6 +44,7 @@ source_count: 6
 - [[2026-09-17_radar_roboflowsupervision|roboflow/supervision]] · [link](https://github.com/roboflow/supervision)
 
 ## Liên quan
+- [[Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM]]
 - [[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện]]
 - [[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện (chi tiết)]]
 - [[Radar — Mô hình nền tảng và Khung huấn luyện AI]]

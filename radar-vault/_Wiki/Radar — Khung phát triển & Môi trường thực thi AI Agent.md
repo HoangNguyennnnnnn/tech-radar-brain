@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Prime Agent
 - PI-Desktop
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-11'
+updated: '2026-09-21'
 ---
 
 # Khung phát triển & Môi trường thực thi AI Agent
@@ -41,6 +41,7 @@ updated: '2026-09-11'
 - [[2026-09-09_radar_bytedancedeer-flow|bytedance/deer-flow]] · [link](https://github.com/bytedance/deer-flow)
 
 ## Liên quan
+- [[Radar — Khung phát triển và Môi trường chạy AI Agent]]
 - [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)]]

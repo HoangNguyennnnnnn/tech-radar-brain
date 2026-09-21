@@ -22,7 +22,7 @@ updated: 2026-09-13
   - `Mesh LLM` gộp tài nguyên GPU và bộ nhớ của nhiều máy thành một API tương thích với OpenAI, tự động quyết định chạy mô hình cục bộ hoặc phân tách qua Skippy stage khi mô hình quá lớn.
   - `GPUStack` quản lý cụm GPU trên nhiều môi trường (on-premises, Kubernetes, đám mây), tự động cấu hình các công cụ vLLM, SGLang và hỗ trợ các kỹ thuật giảm độ trễ như LMCache, HiCache.
 - **FalkorDB**: Cơ sở dữ liệu đồ thị thuộc tính đầu tiên sử dụng ma trận thưa để biểu diễn ma trận kề và đại số tuyến tính để truy vấn, tối ưu hóa hiệu năng lưu trữ và truy xuất kiến thức cho LLM.
-- **Hugging Face Speech-to-Speech**: Đường ống thoại mô-đun hóa hoàn toàn (VAD -> STT -> LLM -> [[Radar — Công nghệ Âm thanh & Video AI|TTS]]) sử dụng giao thức OpenAI Realtime qua WebSocket và WebRTC. Mặc định sử dụng nhận dạng giọng nói Parakeet TDT cục bộ và đầu ra Qwen3-TTS, cho phép người dùng tự xây dựng hệ thống thoại cục bộ hoặc kết hợp đám mây.
+- **[[Hugging Face]] Speech-to-Speech**: Đường ống thoại mô-đun hóa hoàn toàn (VAD -> STT -> LLM -> [[Radar — Công nghệ Âm thanh & Video AI|TTS]]) sử dụng giao thức OpenAI Realtime qua WebSocket và WebRTC. Mặc định sử dụng nhận dạng giọng nói Parakeet TDT cục bộ và đầu ra Qwen3-TTS, cho phép người dùng tự xây dựng hệ thống thoại cục bộ hoặc kết hợp đám mây.
 - **Supermemory**: Đạt vị trí số 1 trên các bảng xếp hạng LongMemEval, LoCoMo và ConvoMem. Hệ thống tự động học hỏi từ các cuộc hội thoại, xử lý mâu thuẫn thông tin, tự động xóa dữ liệu hết hạn và hỗ trợ tìm kiếm kết hợp (RAG + [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]]) trong một truy vấn duy nhất.
 
 ## Nguồn (7)

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - SASE
 - eBPF
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-09-19'
+updated: '2026-09-21'
 ---
 
 # Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp
@@ -42,6 +42,7 @@ updated: '2026-09-19'
 - [[2026-09-17_radar_MG1937ASC|MG1937/ASC]] · [link](https://github.com/MG1937/ASC)
 
 ## Liên quan
+- [[Radar — Hạ tầng mạng, Bảo mật và Hệ thống phân tán]]
 - [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư]]
 - [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ (chi tiết)]]
 - [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư (chi tiết)]]

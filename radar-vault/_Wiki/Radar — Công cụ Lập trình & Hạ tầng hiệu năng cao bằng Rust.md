@@ -28,7 +28,7 @@ updated: '2026-09-20'
 - Epic Games phát triển Lore, hệ thống quản lý phiên bản (VCS) thế hệ mới mã nguồn mở tối ưu cho các dự án game chứa tài nguyên nhị phân lớn.
 - dbt Labs chuyển đổi dbt v2.0 sang viết bằng Rust, mang lại tốc độ biên dịch và phân tích vượt trội so với bản Python v1.
 - [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|dora-rs]] phát hành phiên bản 1.0, khung trung gian (middleware) cho robot và ứng dụng AI viết bằng Rust, nhanh gấp 10-17 lần ROS2 Python.
-- Các công cụ dòng lệnh kinh điển và trình đóng gói (bundler) như coreutils, ripgrep, fd, Rspack tiếp tục khẳng định ưu thế tốc độ của Rust.
+- Các công cụ dòng lệnh kinh điển và trình đóng gói (bundler) như [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|coreutils]], ripgrep, fd, Rspack tiếp tục khẳng định ưu thế tốc độ của Rust.
 
 ## Chi tiết
 

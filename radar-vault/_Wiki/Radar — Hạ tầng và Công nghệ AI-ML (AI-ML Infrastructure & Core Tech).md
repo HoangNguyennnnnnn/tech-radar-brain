@@ -1,5 +1,9 @@
 ---
-aliases: ["PyTorch", "Megatron-LM", "Dynamo", "GPT-SoVITS"]
+aliases:
+- PyTorch
+- Megatron-LM
+- Dynamo
+- GPT-SoVITS
 source_count: 5
 status: draft
 tags:
@@ -20,7 +24,7 @@ updated: '2026-08-29'
 - Các bước tiến mới trong hạ tầng tính toán, huấn luyện mô hình lớn và công nghệ tái tạo 3D/giọng nói.
 - `ai-dynamo/dynamo` cung cấp lớp điều phối suy luận phân tán quy mô trung tâm dữ liệu, tối ưu hóa hiệu suất cho các mô hình LLM và đa phương tiện.
 - Thư viện `Megatron-LM` và `Megatron Core` của [[NVIDIA]] tối ưu hóa việc huấn luyện các mô hình Transformer ở quy mô cực lớn trên GPU.
-- Công nghệ tái tạo 3D thời gian thực `Brush` sử dụng Gaussian Splatting chạy trực tiếp trên trình duyệt qua WebGPU.
+- Công nghệ tái tạo 3D thời gian thực `Brush` sử dụng [[Gaussian Splatting]] chạy trực tiếp trên trình duyệt qua WebGPU.
 - Giải pháp nhân bản giọng nói ít mẫu (few-shot voice cloning) hiệu quả cao với `GPT-SoVITS`.
 
 ## Chi tiết

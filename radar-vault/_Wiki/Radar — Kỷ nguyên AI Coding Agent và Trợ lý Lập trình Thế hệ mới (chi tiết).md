@@ -22,7 +22,7 @@ updated: '2026-08-09'
 - **Open SWE (LangChain)**: Khung phát triển mã nguồn mở giúp các doanh nghiệp xây dựng coding agent nội bộ (như Slackbot, CLI) tương tự mô hình của Stripe, Ramp hay Coinbase. Được xây dựng trên LangGraph và Deep Agents, Open SWE cung cấp môi trường sandbox đám mây, tích hợp Slack/Linear, điều phối subagent và tự động tạo PR.
 - **SwarmForge**: Nền tảng điều phối agent dựa trên tmux, giúp điều phối các nhóm [[AI Agent]] làm việc trên các nhánh git worktree khác nhau mà không bị xung đột, tuân thủ theo một hiến pháp (constitution) chung.
 - **Prime Agent**: Agent lập trình tự cải tiến dựa trên mô hình ngôn ngữ đệ quy (RLM) và Continual Harness. Nó sử dụng môi trường IPython liên tục làm công cụ điều khiển, cho phép gọi các subagent đệ quy và cập nhật các kỹ năng, bộ nhớ vào trạng thái bền vững.
-- **AionUi & BitFun**: AionUi là ứng dụng cowork mã nguồn mở chạy 24/7, cho phép AI agent truy cập tệp tin, thực thi lệnh và tự động hóa tác vụ dưới sự phê duyệt của người dùng, hỗ trợ điều khiển từ xa qua Telegram/WeChat. BitFun kết hợp runtime bằng Rust hiệu năng cao với ứng dụng desktop, cung cấp các "Mini Apps" giao diện trực quan cho từng tác vụ AI và hỗ trợ đồng bộ hóa đa thiết bị tự lưu trữ (self-hosted).
+- **AionUi & BitFun**: AionUi là ứng dụng cowork mã nguồn mở chạy 24/7, cho phép [[AI Agent]] truy cập tệp tin, thực thi lệnh và tự động hóa tác vụ dưới sự phê duyệt của người dùng, hỗ trợ điều khiển từ xa qua Telegram/WeChat. BitFun kết hợp runtime bằng Rust hiệu năng cao với ứng dụng desktop, cung cấp các "Mini Apps" giao diện trực quan cho từng tác vụ AI và hỗ trợ đồng bộ hóa đa thiết bị tự lưu trữ (self-hosted).
 
 ---
 

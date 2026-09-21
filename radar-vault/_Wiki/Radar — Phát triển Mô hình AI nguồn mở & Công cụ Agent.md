@@ -3,7 +3,7 @@ aliases:
 - Phát triển Mô hình AI nguồn mở
 - Công cụ Agent
 source_count: 8
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

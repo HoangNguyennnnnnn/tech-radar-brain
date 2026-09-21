@@ -24,7 +24,7 @@ updated: 2026-09-13
   - `Quickwit 0.8`: Công cụ tìm kiếm log và trace phân tán, tối ưu hóa cho lưu trữ đám mây (S3, Azure Blob, GCS) với tốc độ truy vấn dưới một giây.
   - `navop`: Không gian làm việc tất cả trong một viết bằng Rust và GPUI, hỗ trợ quản lý nhiều loại cơ sở dữ liệu (MySQL, PostgreSQL, SQLite, MongoDB, Redis...), kết nối SSH/SFTP, terminal và tích hợp tác nhân AI.
   - `voicebox`: Studio giọng nói AI cục bộ, cho phép nhân bản giọng nói từ vài giây âm thanh mẫu, hỗ trợ 23 ngôn ngữ trên 7 công cụ TTS (như Qwen3-TTS, Kokoro) và tích hợp với các tác nhân AI hỗ trợ MCP.
-  - `ai-agent-book`: Cuốn sách "深入理解 AI Agent：设计原理与工程实践" của tác giả Li Bojie được dịch sang 15 ngôn ngữ (bao gồm tiếng Việt), cung cấp 10 chương lý thuyết và 109 thí nghiệm thực hành mã nguồn mở.
+  - `ai-agent-book`: Cuốn sách "深入理解 [[AI Agent]]：设计原理与工程实践" của tác giả Li Bojie được dịch sang 15 ngôn ngữ (bao gồm tiếng Việt), cung cấp 10 chương lý thuyết và 109 thí nghiệm thực hành mã nguồn mở.
   - `Folia-major` & `MusicFree`: Các trình phát nhạc mã nguồn mở tập trung vào trải nghiệm cá nhân hóa, hỗ trợ hiển thị lời bài hát động và tích hợp AI để tự động tạo chủ đề màu sắc dựa trên cảm xúc bài hát.
 
 ## Nguồn (15)

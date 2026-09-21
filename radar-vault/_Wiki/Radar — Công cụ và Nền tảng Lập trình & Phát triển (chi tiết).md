@@ -26,7 +26,7 @@ Clippy (14) là một bộ công cụ linting cho Rust, cung cấp hơn 800 quy 
 
 CZSC (31) là công cụ phân tích kỹ thuật dựa trên "Chan Lun" cho chứng khoán và futures, với lõi thuật toán được viết bằng Rust để tăng hiệu suất.
 
-Transformers (39) của Hugging Face là framework định nghĩa mô hình học máy tiên tiến, hỗ trợ các mô hình văn bản, thị giác máy tính, âm thanh và đa phương thức cho cả suy luận và huấn luyện.
+Transformers (39) của [[Hugging Face]] là framework định nghĩa mô hình học máy tiên tiến, hỗ trợ các mô hình văn bản, thị giác máy tính, âm thanh và đa phương thức cho cả suy luận và huấn luyện.
 
 OpenCodeReview (40) là công cụ đánh giá mã nguồn AI, có khả năng tạo bình luận chi tiết ở cấp độ dòng mã, được phát triển dựa trên kinh nghiệm của Alibaba.
 

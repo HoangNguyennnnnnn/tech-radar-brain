@@ -1,5 +1,12 @@
 ---
-aliases: ["LibreChat", "Nango", "ZeroClaw", "Orca", "Agent-Native", "DeskcommCRM", "Microsandbox"]
+aliases:
+- LibreChat
+- Nango
+- ZeroClaw
+- Orca
+- Agent-Native
+- DeskcommCRM
+- Microsandbox
 source_count: 11
 status: draft
 tags:
@@ -22,7 +29,7 @@ updated: '2026-09-16'
 - ZeroClaw cung cấp hạ tầng trợ lý AI cá nhân tự trị chạy trực tiếp trên máy người dùng bằng một file nhị phân Rust duy nhất.
 - Orca giới thiệu môi trường phát triển tích hợp (ADE) cho phép chạy song song nhiều coding agent (Codex, ClaudeCode) trên các nhánh git riêng biệt.
 - Agent-Native và DeskcommCRM mang đến các khung phát triển ứng dụng agentic kết hợp giao diện người dùng (UI) chuyên biệt.
-- Microsandbox cung cấp môi trường chạy microVM cục bộ, bảo mật cao cho các tác vụ của AI agent với thời gian khởi động dưới 100ms.
+- Microsandbox cung cấp môi trường chạy microVM cục bộ, bảo mật cao cho các tác vụ của [[AI Agent]] với thời gian khởi động dưới 100ms.
 
 ## Chi tiết
 

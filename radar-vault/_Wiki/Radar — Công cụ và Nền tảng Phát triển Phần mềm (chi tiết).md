@@ -28,7 +28,7 @@ Mailspring (27) là một ứng dụng email mã nguồn mở, nhanh và hiệu 
 
 CZSC (31) là công cụ phân tích kỹ thuật dựa trên "Chan Lun" cho chứng khoán và futures, với lõi thuật toán được viết bằng Rust để tăng hiệu suất.
 
-Transformers (39) của Hugging Face là framework định nghĩa mô hình học máy tiên tiến, hỗ trợ các mô hình văn bản, thị giác máy tính, âm thanh và đa phương thức cho cả suy luận và huấn luyện.
+Transformers (39) của [[Hugging Face]] là framework định nghĩa mô hình học máy tiên tiến, hỗ trợ các mô hình văn bản, thị giác máy tính, âm thanh và đa phương thức cho cả suy luận và huấn luyện.
 
 Dioxus (53) là một framework ứng dụng fullstack cho phép xây dựng ứng dụng cho web, desktop và mobile từ một codebase duy nhất, với thiết lập không cấu hình, hot-reloading và quản lý trạng thái dựa trên tín hiệu.
 

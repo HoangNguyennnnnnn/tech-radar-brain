@@ -3,7 +3,7 @@ aliases:
 - tự động hóa trong công nghiệp
 - vận tải
 source_count: 13
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

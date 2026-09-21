@@ -6,7 +6,7 @@ aliases:
 - Copyright Infringement
 - Geo-blocking
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

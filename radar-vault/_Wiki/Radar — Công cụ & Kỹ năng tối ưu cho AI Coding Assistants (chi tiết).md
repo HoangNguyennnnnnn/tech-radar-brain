@@ -19,7 +19,7 @@ updated: 2026-08-29
 - **[[Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)|agentmemory]]**: Giải pháp bộ nhớ vĩnh viễn cho Claude Code, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI... dựa trên công cụ [[Radar — Nền tảng Tri thức & Trợ lý AI Doanh nghiệp|iii]], kết hợp chấm điểm độ tin cậy, vòng đời thông tin và tìm kiếm lai (hybrid search).
 - **Context Engineering Kit (CEK)**: Bộ kỹ năng Claude Code tập trung vào kỹ thuật ngữ cảnh hiệu quả về token, sử dụng các sub-agent định hướng lệnh thay vì nạp thông tin chung chung.
 - **BrowserSkill (Tencent)**: Cho phép [[AI Agent]] mượn các tab trình duyệt đã đăng nhập của người dùng để thực hiện tác vụ, hỗ trợ cơ chế human-in-the-loop khi gặp captcha hoặc xác nhận bảo mật.
-- **Luvus**: Trung tâm điều khiển cho AI agent, hỗ trợ quản lý workspace, chia pane/tab, theo dõi trạng thái hoạt động, chi phí token của agent và tích hợp Git worktree để điều phối tác vụ song song.
+- **Luvus**: Trung tâm điều khiển cho [[AI Agent]], hỗ trợ quản lý workspace, chia pane/tab, theo dõi trạng thái hoạt động, chi phí token của agent và tích hợp Git worktree để điều phối tác vụ song song.
 - **Tutti**: Không gian làm việc chia sẻ thời gian thực giúp giải quyết vấn đề chuyển giao công việc (handoff) giữa các agent khác nhau (ví dụ: Claude viết API, Codex dựng frontend).
 - **Graphify**: Chuyển đổi toàn bộ codebase, tài liệu, schema SQL thành đồ thị tri thức có thể truy vấn trực tiếp bằng tree-sitter AST cục bộ mà không cần cơ sở dữ liệu vector.
 - **Archify**: Biên dịch JSON IR thành sơ đồ kiến trúc hệ thống dạng HTML/SVG tương tác trực tiếp trong chat của Cursor hoặc Claude Code.

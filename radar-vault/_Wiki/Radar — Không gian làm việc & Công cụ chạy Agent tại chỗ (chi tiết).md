@@ -16,7 +16,7 @@ updated: 2026-09-20
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ|Claude Code Haha]] (cc-haha)**: Không gian làm việc desktop (macOS, Windows, Linux) hỗ trợ đa phiên, tìm kiếm toàn cục, duyệt trước bằng trình duyệt tích hợp, phê duyệt quyền qua GUI, điều khiển máy tính (Computer Use), tích hợp các kênh nhắn tin (WeChat, Feishu, DingTalk, Telegram, WhatsApp) và chợ kỹ năng.
+- **[[Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ|Claude Code Haha]] ([[Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex|cc-haha]])**: Không gian làm việc desktop (macOS, Windows, Linux) hỗ trợ đa phiên, tìm kiếm toàn cục, duyệt trước bằng trình duyệt tích hợp, phê duyệt quyền qua GUI, điều khiển máy tính (Computer Use), tích hợp các kênh nhắn tin (WeChat, Feishu, DingTalk, Telegram, WhatsApp) và chợ kỹ năng.
 - **tty7**: Terminal workbench thuần Rust sử dụng nhân VT từ Alacritty và kết xuất GPU qua gpui của Zed. Hiệu suất nhanh gấp 2 lần Alacritty/Ghostty. Hỗ trợ các phiên shell bền bỉ không cần tmux, tự động phát hiện trạng thái của 22 CLI agent, cho phép các agent tự mở pane và giao việc cho nhau.
 - **Codex-X**: Công cụ quản lý trực quan cho OpenAI Codex (Desktop/CLI). Giúp quản lý prompt, API bên thứ ba, đồng bộ phiên làm việc theo đường dẫn dự án, quản lý trực quan Skills/MCP và theo dõi xu hướng sử dụng token.
 - **WebCodex**: Cho phép các cloud agent như ChatGPT, Claude truy cập trực tiếp vào môi trường phát triển cục bộ của người dùng thông qua Server + Runner và OpenAI Secure Tunnel, giữ mã nguồn an toàn tại máy khách.

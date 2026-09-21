@@ -3,7 +3,7 @@ aliases:
 - Cuộc chiến thiết bị phần cứng AI
 - tranh chấp nhân sự giữa Apple
 source_count: 9
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

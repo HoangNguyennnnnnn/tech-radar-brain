@@ -27,7 +27,7 @@ updated: '2026-08-31'
 - elizaOS hoạt động như một hệ điều hành cục bộ (local-first) cho phép chạy tác tử trực tiếp trên thiết bị cá nhân (Linux, Android, Desktop) và tích hợp ví phi lưu ký.
 - Paperclip và Sim cung cấp không gian làm việc trực quan để quản lý, phân bổ mục tiêu, theo dõi chi phí và điều phối một "đội ngũ" [[AI Agent]] làm việc tự trị 24/7.
 - ByteDance ra mắt DeerFlow 2.0 - khung siêu tác tử (SuperAgent) mã nguồn mở hỗ trợ các tác vụ dài hạn (long-horizon) kéo dài từ vài phút đến vài giờ.
-- Dự án "500 AI Agents Projects" tổng hợp hơn 500 trường hợp sử dụng thực tế của AI Agent trên nhiều lĩnh vực như y tế, tài chính, giáo dục và an ninh mạng.
+- Dự án "500 AI Agents Projects" tổng hợp hơn 500 trường hợp sử dụng thực tế của [[AI Agent]] trên nhiều lĩnh vực như y tế, tài chính, giáo dục và an ninh mạng.
 
 ## Chi tiết
 

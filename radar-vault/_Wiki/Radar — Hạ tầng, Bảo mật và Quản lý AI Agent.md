@@ -1,5 +1,12 @@
 ---
-aliases: ["ArcBox", "SkillSpector", "OpenShell", "Open Interpreter", "CC Switch", "AI Agent Security", "Sandbox"]
+aliases:
+- ArcBox
+- SkillSpector
+- OpenShell
+- Open Interpreter
+- CC Switch
+- AI Agent Security
+- Sandbox
 source_count: 9
 status: draft
 tags:
@@ -20,10 +27,10 @@ updated: 2026-09-19
 - [[NVIDIA]] giới thiệu SkillSpector (quét lỗ hổng bảo mật của Agent) và OpenShell (môi trường thực thi sandbox an toàn được kiểm soát bằng chính sách YAML).
 - ArcBox cung cấp giải pháp chạy [[AI Agent]] trong các microVM cô lập siêu nhanh (<100ms boot) trên hệ điều hành macOS bằng ngôn ngữ Rust.
 - Các công cụ quản lý như CC Switch và Open Interpreter hỗ trợ tối ưu hóa hiệu năng và chuyển đổi linh hoạt giữa các mô hình lớn, đặc biệt là mô hình Kimi K3 mới ra mắt.
-- Trình duyệt chuyên dụng [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|BrowserOS]] neo và CLI [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|agent-browser]] hỗ trợ tự động hóa các tác vụ duyệt web song song cho AI Agent.
+- Trình duyệt chuyên dụng [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|BrowserOS]] neo và CLI [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|agent-browser]] hỗ trợ tự động hóa các tác vụ duyệt web song song cho [[AI Agent]].
 - Nghiên cứu thực tế chỉ ra 26.1% kỹ năng (skills) của AI agent chứa lỗ hổng bảo mật và 5.2% có dấu hiệu độc hại.
 - NVIDIA ra mắt OpenShell, một runtime an toàn và riêng tư sử dụng các hộp cát (sandboxed environments) để cô lập hoạt động của agent tự trị.
-- NVIDIA giới thiệu SkillSpector, công cụ quét tĩnh giúp phát hiện [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]], rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
+- [[NVIDIA]] giới thiệu SkillSpector, công cụ quét tĩnh giúp phát hiện [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]], rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
 - SkillSpector là một phần của đường ống kiểm duyệt "NVIDIA Verified Skills" nhằm đánh giá và ký xác nhận an toàn cho các kỹ năng trước khi đưa lên catalog.
 - NVIDIA giới thiệu SkillSpector, công cụ quét tĩnh giúp phát hiện [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]], rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
 - SkillSpector là một phần của đường ống kiểm duyệt "NVIDIA Verified Skills" nhằm đánh giá và ký xác nhận an toàn cho các kỹ năng trước khi đưa lên catalog.

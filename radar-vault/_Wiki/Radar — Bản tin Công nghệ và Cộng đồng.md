@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["ruanyf/weekly", "freeCodeCamp", "Rspack", "Vitest", "GitHub Desktop"]
-updated: 2026-09-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- ruanyf/weekly
+- freeCodeCamp
+- Rspack
+- Vitest
+- GitHub Desktop
+updated: '2026-09-22'
 status: draft
 source_count: 5
 ---
@@ -29,3 +38,6 @@ source_count: 5
 - [[2026-09-19_radar_web-infra-devrspack|web-infra-dev/rspack]] · [link](https://github.com/web-infra-dev/rspack)
 - [[2026-09-19_radar_vitest-devvitest|vitest-dev/vitest]] · [link](https://github.com/vitest-dev/vitest)
 - [[2026-09-18_radar_desktopdesktop|desktop/desktop]] · [link](https://github.com/desktop/desktop)
+
+## Liên quan
+- [[Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao]]

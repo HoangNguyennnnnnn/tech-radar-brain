@@ -28,7 +28,7 @@ updated: 2026-09-19
 - [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)|Traycer]] đóng vai trò là trung tâm điều phối (Nerve Center) cho phép các agent giao tiếp chéo và chia sẻ bộ nhớ ngữ cảnh giữa các mô hình khác nhau.
 - jcode tối ưu hóa hiệu năng cực hạn, giảm thiểu dung lượng RAM tiêu thụ khi chạy nhiều session agent đồng thời (chỉ tốn 117MB cho 10 session so với mức hàng GB của các công cụ khác).
 - Các công cụ này giải quyết bài toán nghẽn cổ chai hiệu năng và xung đột tài nguyên khi vận hành nhiều [[AI Agent]] cùng lúc trên một dự án.
-- Xu hướng chuyển dịch từ các IDE truyền thống sang các IDE chuyên biệt cho AI Agent ([[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Agentic IDE]]) hỗ trợ chạy song song hàng trăm tác vụ.
+- Xu hướng chuyển dịch từ các IDE truyền thống sang các IDE chuyên biệt cho [[AI Agent]] ([[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Agentic IDE]]) hỗ trợ chạy song song hàng trăm tác vụ.
 - **Superset** và **Proliferate** sử dụng cơ chế cô lập nhánh bằng [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|Git Worktree]] để ngăn các AI Agent can thiệp lẫn nhau khi xử lý nhiều nhiệm vụ cùng lúc.
 - **[[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)|Traycer]]** đóng vai trò là trung tâm điều phối (Nerve Center) cho phép các AI Agent giao tiếp chéo (agent-to-agent) và chia sẻ bộ nhớ chung.
 - **Cloudflare OS** là môi trường năng suất AI chạy trên Cloudflare Workers, tích hợp khung bảo mật Gatekeepers để kiểm soát an toàn cho các ứng dụng và agent.

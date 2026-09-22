@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Agent Lightning
 - Strands Agents
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-21'
+updated: '2026-09-22'
 ---
 
 # Khung phát triển & SDK cho AI Agent
@@ -40,6 +40,7 @@ updated: '2026-09-21'
 - [[2026-09-18_radar_Q00ouroboros|Q00/ouroboros]] · [link](https://github.com/Q00/ouroboros)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)]]
 - [[Radar — Môi trường phát triển và Huấn luyện Agentic]]
 - [[Radar — Khung phát triển và Môi trường chạy AI Agent]]
 - [[Radar — Agent Skills và Công cụ Phát triển AI]]

@@ -21,7 +21,7 @@ updated: '2026-09-06'
 - **[[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Crawlee]] (bài 10):** Thư viện Node.js/Python giúp xây dựng các trình thu thập dữ liệu (crawler) hoạt động giống con người, tích hợp sẵn các công cụ như Playwright, [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|Puppeteer]] và Cheerio.
 - **[[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Browser Use]] (bài 34):** Cho phép [[AI Agent]] điều khiển trình duyệt như người thật (click, gõ, điền form) chỉ bằng cách mô tả tác vụ bằng ngôn ngữ tự nhiên.
 - **Agent Reach (bài 35):** Giải pháp CLI miễn phí giúp Agent vượt qua các rào cản API trả phí hoặc chặn IP của các nền tảng mạng xã hội lớn (Twitter, Reddit, YouTube, Bilibili, XiaoHongShu) để thu thập thông tin và tóm tắt nội dung.
-- **Ego-lite (bài 50):** Trình duyệt chuyên biệt cho phép người dùng và AI Agent hoạt động song song. Agent có thể thực hiện các tác vụ tự động hóa trong không gian riêng (Spaces) nhưng vẫn thừa hưởng trạng thái đăng nhập thực tế của người dùng mà không gây gián đoạn trải nghiệm duyệt web thông thường.
+- **Ego-lite (bài 50):** Trình duyệt chuyên biệt cho phép người dùng và [[AI Agent]] hoạt động song song. Agent có thể thực hiện các tác vụ tự động hóa trong không gian riêng (Spaces) nhưng vẫn thừa hưởng trạng thái đăng nhập thực tế của người dùng mà không gây gián đoạn trải nghiệm duyệt web thông thường.
 
 ---
 

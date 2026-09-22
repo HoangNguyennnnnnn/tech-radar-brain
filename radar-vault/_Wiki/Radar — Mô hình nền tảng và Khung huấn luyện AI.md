@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - TimesFM
 - slime
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-20'
+updated: '2026-09-22'
 ---
 
 # Mô hình nền tảng và Khung huấn luyện AI
@@ -42,6 +42,7 @@ updated: '2026-09-20'
 - [[2026-08-14_radar_NVIDIA-NeMoAutomodel|NVIDIA-NeMo/Automodel]] · [link](https://github.com/NVIDIA-NeMo/Automodel)
 
 ## Liên quan
+- [[Radar — Cơ sở hạ tầng Dữ liệu, Huấn luyện & Suy luận AI]]
 - [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện]]
 - [[Radar — Nghiên cứu và Phát triển Mô hình AI]]
 - [[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)]]

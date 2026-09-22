@@ -24,7 +24,7 @@ updated: 2026-09-19
 - **Quản lý và phân phối kỹ năng (Skills)**:
   - **Skills Manager** là ứng dụng desktop gọn nhẹ giúp quản lý, đồng bộ và tổ chức các kỹ năng của [[AI Agent]] trên hơn 50 công cụ lập trình (Claude Code, Cursor, Copilot...).
   - **Build with Claude** hoạt động như một trung tâm khám phá các kỹ năng, lệnh (slash commands), hook và plugin cho hệ sinh thái Claude.
-  - **Compound Engineering** cung cấp plugin gồm 33 kỹ năng cấu trúc hóa công việc của kỹ sư (lên kế hoạch, xây dựng, đánh giá) tương thích với 14 nền tảng AI Agent.
+  - **Compound Engineering** cung cấp plugin gồm 33 kỹ năng cấu trúc hóa công việc của kỹ sư (lên kế hoạch, xây dựng, đánh giá) tương thích với 14 nền tảng [[AI Agent]].
   - **book-to-skill** giải quyết vấn đề lãng phí token bằng cách phân tách sách PDF kỹ thuật thành các tệp kỹ năng theo chương, giúp AI Agent truy xuất chính xác khi cần mà không phải nạp toàn bộ cuốn sách vào ngữ cảnh (giảm 24-51 lần lượng token tiêu thụ).
 - **Tối ưu hóa hiệu năng và chi phí**:
   - **jcode** là harness tối ưu RAM tốt nhất hiện nay. Khi chạy 10 session đồng thời, jcode chỉ tiêu thụ 260.8 MB RAM (hoặc 117.0 MB khi tắt local embedding), so với mức 2300.6 MB của Claude Code và 1632.4 MB của Cursor Agent.

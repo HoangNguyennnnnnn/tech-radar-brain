@@ -22,7 +22,7 @@ updated: 2026-09-19
 ---
 - **Cơ chế cô lập bằng Git Worktree**:
   - **[[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Superset]]** là một Agentic IDE cho phép điều phối hơn 100 coding agent chạy song song. Mỗi agent hoạt động trong một Git Worktree riêng biệt với nhánh, terminal và môi trường độc lập, giúp lập trình viên không bị gián đoạn bởi việc chuyển đổi ngữ cảnh (context switching).
-  - **Proliferate** là IDE AI mã nguồn mở hỗ trợ chạy song song các agent như Claude Code, Codex, OpenCode, Grok. Nền tảng này hỗ trợ cơ chế "subagent" (agent cha giao việc cho agent con và nhận lại kết quả) và cho phép tự lưu trữ (self-hosting) toàn bộ hệ thống điều khiển qua Docker, AWS, GCP.
+  - **[[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Proliferate]]** là IDE AI mã nguồn mở hỗ trợ chạy song song các agent như Claude Code, Codex, OpenCode, Grok. Nền tảng này hỗ trợ cơ chế "subagent" (agent cha giao việc cho agent con và nhận lại kết quả) và cho phép tự lưu trữ (self-hosting) toàn bộ hệ thống điều khiển qua Docker, AWS, GCP.
 - **Điều phối và Giao tiếp chéo**:
   - **Traycer** cung cấp khả năng kết nối các agent hiện có của người dùng (BYOA - Bring Your Own Agent). Điểm đặc biệt của Traycer là khả năng chuyển đổi mô hình tức thì trong cùng một agent mà không mất ngữ cảnh, đồng thời tạo ra các vòng lặp tự động để các agent tự thảo luận kiến trúc hoặc đánh giá mã nguồn của nhau.
 - **Hệ điều hành AI doanh nghiệp**:

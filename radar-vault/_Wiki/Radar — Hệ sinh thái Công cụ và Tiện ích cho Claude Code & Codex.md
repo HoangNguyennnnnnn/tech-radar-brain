@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-21'
+updated: '2026-09-22'
 ---
 
 # Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex
@@ -24,7 +24,7 @@ updated: '2026-09-21'
 ## Điểm chính
 
 - Codex-X cung cấp giao diện trực quan để quản lý prompt, API provider, Skills và MCP cho OpenAI Codex.
-- cc-haha (Claude Code Haha) là không gian làm việc desktop local-first hỗ trợ đa phiên làm việc, duyệt web trực tiếp và duyệt diff cho Claude Code.
+- [[Radar — Tiện ích mở rộng & Giao diện quản lý cho Claude Code và Codex|cc-haha]] (Claude Code Haha) là không gian làm việc desktop local-first hỗ trợ đa phiên làm việc, duyệt web trực tiếp và duyệt diff cho Claude Code.
 - Trail of Bits và wshobson ra mắt các chợ ứng dụng (marketplace) cung cấp hàng chục plugin và kỹ năng bảo mật, phát triển cho Claude Code và Codex.
 - Các kỹ năng chuyên biệt như viết tiểu thuyết (chinese-novelist-skill) và xem tử vi (bazi-skill) được tích hợp trực tiếp vào các dòng lệnh của agent.
 - Phương pháp BMad ([[Radar — Plugin, Kỹ năng & Bộ nhớ cho AI Agent|BMAD-METHOD]]) cung cấp quy trình phát triển phần mềm linh hoạt (Agile) tối ưu cho AI.
@@ -45,6 +45,7 @@ updated: '2026-09-21'
 - [[2026-09-18_radar_wshobsonagents|wshobson/agents]] · [link](https://github.com/wshobson/agents)
 
 ## Liên quan
+- [[Radar — Tiện ích mở rộng & Giao diện quản lý cho Claude Code và Codex]]
 - [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]
 - [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal]]
 - [[Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ]]

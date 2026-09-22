@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rust
 - mold
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-09-21
+updated: '2026-09-22'
 ---
 
 # Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust
@@ -39,3 +39,6 @@ updated: 2026-09-21
 - [[2026-09-20_radar_l0ng-aitty7|l0ng-ai/tty7]] · [link](https://github.com/l0ng-ai/tty7)
 - [[2026-09-19_radar_BurntSushiripgrep|BurntSushi/ripgrep]] · [link](https://github.com/BurntSushi/ripgrep)
 - [[2026-09-18_radar_sharkdpfd|sharkdp/fd]] · [link](https://github.com/sharkdp/fd)
+
+## Liên quan
+- [[Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao]]

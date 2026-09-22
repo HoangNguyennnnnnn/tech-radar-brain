@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Sentry
 - GitDiagram
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-20'
+updated: '2026-09-22'
 ---
 
 # Phát triển Web, Cơ sở dữ liệu & Giám sát hệ thống
@@ -47,6 +47,7 @@ updated: '2026-09-20'
 - [[2026-09-18_radar_desktopdesktop|desktop/desktop]] · [link](https://github.com/desktop/desktop)
 
 ## Liên quan
+- [[Radar — Hạ tầng mạng, Bảo mật và Hệ thống phân tán]]
 - [[Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp (chi tiết)]]
 - [[Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu]]
 - [[Radar — Phát triển Web, Tiện ích & Đa phương tiện]]

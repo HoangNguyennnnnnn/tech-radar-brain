@@ -12,7 +12,7 @@ aliases:
 - Higgsfield
 - LongCat-Video
 - Vercel AI SDK
-updated: '2026-09-21'
+updated: '2026-09-22'
 status: draft
 source_count: 7
 ---
@@ -44,6 +44,7 @@ source_count: 7
 - [[2026-09-18_radar_meituan-longcatLongCat-Video|meituan-longcat/LongCat-Video]] · [link](https://github.com/meituan-longcat/LongCat-Video)
 
 ## Liên quan
+- [[Radar — Cơ sở hạ tầng Dữ liệu, Huấn luyện & Suy luận AI]]
 - [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)]]
 - [[Radar — Mô hình AI tạo sinh Video và Âm thanh]]
 - [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện]]

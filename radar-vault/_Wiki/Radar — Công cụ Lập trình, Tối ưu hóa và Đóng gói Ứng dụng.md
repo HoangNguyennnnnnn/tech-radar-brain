@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Cordis
 - TypeScript
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-16'
+updated: '2026-09-22'
 ---
 
 # Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng
@@ -45,6 +45,7 @@ updated: '2026-08-16'
 - [[2026-08-13_radar_astral-shruff|astral-sh/ruff]] · [link](https://github.com/astral-sh/ruff)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao]]
 - [[Radar — Thư viện phát triển phần mềm, Runtime & Tài nguyên lập trình]]
 - [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao (chi tiết)]]
 - [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại (chi tiết)]]

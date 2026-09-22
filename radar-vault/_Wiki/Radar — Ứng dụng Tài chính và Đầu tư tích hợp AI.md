@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - AI Hedge Fund
 - OpenStock
 - Trading
 - Next.js
 - Finnhub
-updated: '2026-09-21'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-09-22'
 ---
 
 # Ứng dụng Tài chính và Đầu tư tích hợp AI
@@ -22,7 +22,7 @@ source_count: 2
 
 ## Điểm chính
 
-- AI Hedge Fund là dự án thử nghiệm (proof of concept) xây dựng một quỹ đầu cơ vận hành hoàn toàn bằng các agent AI đóng vai trò là các mô hình alpha.
+- [[Radar — Ứng dụng AI trong Tài chính & Đầu tư|AI Hedge Fund]] là dự án thử nghiệm (proof of concept) xây dựng một quỹ đầu cơ vận hành hoàn toàn bằng các agent AI đóng vai trò là các mô hình alpha.
 - OpenStock là nền tảng theo dõi thị trường chứng khoán mã nguồn mở thay thế cho các dịch vụ trả phí đắt đỏ.
 - Cả hai dự án đều được phát triển công khai và nhấn mạnh mục đích giáo dục, nghiên cứu, không cung cấp lời khuyên tài chính trực tiếp.
 
@@ -35,4 +35,5 @@ source_count: 2
 - [[2026-09-21_radar_Open-Dev-SocietyOpenStock|Open-Dev-Society/OpenStock]] · [link](https://github.com/Open-Dev-Society/OpenStock)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Tài chính & Đầu tư]]
 - [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI]]

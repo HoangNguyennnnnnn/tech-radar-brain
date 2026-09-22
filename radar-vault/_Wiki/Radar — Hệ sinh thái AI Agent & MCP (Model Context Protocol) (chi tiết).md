@@ -47,7 +47,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
   - **Bộ kỹ năng nội địa k-skill**: Bộ kỹ năng tối ưu cho người dùng Hàn Quốc, cho phép AI Agent thực hiện các tác vụ nội địa như đặt vé tàu SRT/KTX, tra cứu kết quả xổ số, tìm kiếm lưu trữ KakaoTalk trên macOS, kiểm tra tình trạng tắc nghẽn tại Seoul mà không cần thêm lớp API trung gian.
   - **Ứng dụng bảo mật**:
     - **Trail of Bits** (bài 30): Phát hành các kỹ năng kiểm thử hợp đồng thông minh và kiểm tra an toàn GitHub Actions. Đây đồng thời là chợ ứng dụng kỹ năng dành cho Claude Code tập trung vào nghiên cứu bảo mật, phát hiện lỗ hổng và kiểm toán mã nguồn (đặc biệt là bảo mật hợp đồng thông minh trên 6 blockchain khác nhau).
-    - **`reverse-skill`** (bài 35): Cung cấp bộ công cụ tự động hóa pentest và dịch ngược mã nguồn dành riêng cho AI Agent.
+    - **`reverse-skill`** (bài 35): Cung cấp bộ công cụ tự động hóa pentest và dịch ngược mã nguồn dành riêng cho [[AI Agent]].
     - **`HexStrike AI`** (bài 25): Cung cấp máy chủ MCP bảo mật nâng cao (HexStrike AI MCP Agents) tích hợp hơn 150 công cụ an ninh mạng và 12 agent tự trị phục vụ [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]], săn lỗi nhận thưởng (bug bounty) và giải CTF.
 
 ## Nguồn (58)

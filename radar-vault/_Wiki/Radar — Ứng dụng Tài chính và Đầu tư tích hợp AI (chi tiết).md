@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-21
+updated: '2026-09-22'
 ---
 
 # Ứng dụng Tài chính và Đầu tư tích hợp AI — Chi tiết
@@ -21,3 +21,6 @@ Sự giao thoa giữa công nghệ AI và tài chính đang hình thành các c�
 ## Nguồn (2)
 - [[2026-09-21_radar_viratttai-hedge-fund|virattt/ai-hedge-fund]] · [link](https://github.com/virattt/ai-hedge-fund)
 - [[2026-09-21_radar_Open-Dev-SocietyOpenStock|Open-Dev-Society/OpenStock]] · [link](https://github.com/Open-Dev-Society/OpenStock)
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Tài chính & Đầu tư]]

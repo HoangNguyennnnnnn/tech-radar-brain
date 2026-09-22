@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-09-21
+updated: '2026-09-22'
 ---
 
 # Mô hình nền tảng và Tối ưu hóa suy luận LLM — Chi tiết
@@ -26,3 +26,6 @@ Lĩnh vực mô hình nền tảng và tối ưu hóa hiệu năng tính toán �
 - [[2026-09-19_radar_google-researchtimesfm|google-research/timesfm]] · [link](https://github.com/google-research/timesfm)
 - [[2026-09-18_radar_vercelai|vercel/ai]] · [link](https://github.com/vercel/ai)
 - [[2026-09-18_radar_meituan-longcatLongCat-Video|meituan-longcat/LongCat-Video]] · [link](https://github.com/meituan-longcat/LongCat-Video)
+
+## Liên quan
+- [[Radar — Cơ sở hạ tầng Dữ liệu, Huấn luyện & Suy luận AI]]

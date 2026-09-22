@@ -23,7 +23,7 @@ updated: '2026-09-12'
 - **Kỹ năng chuyên môn hóa**:
   - `claude-seo`: Plugin phân tích SEO mã nguồn mở cho Claude Code, vận hành 25 kỹ năng phụ và 18 agent chuyên biệt chạy song song để kiểm tra kỹ thuật SEO, chất lượng nội dung (E-E-A-T), cấu trúc Schema, tối ưu hóa tìm kiếm AI (GEO/AEO), bản đồ và báo cáo.
   - `archify`: Kỹ năng biên dịch mã nguồn hoặc mô tả hệ thống thành sơ đồ kiến trúc, luồng dữ liệu, hoặc vòng đời tương tác dưới dạng tệp HTML/SVG tự chứa, hỗ trợ so sánh các thay đổi kiến trúc trước và sau khi hợp nhất (merge).
-  - `open-slide` & `garden-skills` (web-video-presentation): Khung làm việc thiết kế slide chuyên dụng cho agent. Người dùng mô tả yêu cầu bằng ngôn ngữ tự nhiên, AI agent sẽ tự động viết mã nguồn React/Vite/TypeScript để kết xuất ra khung hình chuẩn 1920 × 1080 phục vụ trình chiếu hoặc quay video chất lượng cao.
+  - `open-slide` & `garden-skills` (web-video-presentation): Khung làm việc thiết kế slide chuyên dụng cho agent. Người dùng mô tả yêu cầu bằng ngôn ngữ tự nhiên, [[AI Agent]] sẽ tự động viết mã nguồn React/Vite/TypeScript để kết xuất ra khung hình chuẩn 1920 × 1080 phục vụ trình chiếu hoặc quay video chất lượng cao.
   - `compound-engineering-plugin`: Bộ 33 kỹ năng dành cho 14 nền tảng chạy agent, cấu trúc hóa công việc lập trình theo chu trình khép kín: động não, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]], xây dựng, đánh giá và ghi nhận bài học.
   - `awesome-llm-apps`: Thư viện tổng hợp hơn 100 AI agent, kỹ năng và ứng dụng RAG mã nguồn mở, cho phép tích hợp nhanh vào các coding agent chỉ bằng một dòng lệnh npx.
 

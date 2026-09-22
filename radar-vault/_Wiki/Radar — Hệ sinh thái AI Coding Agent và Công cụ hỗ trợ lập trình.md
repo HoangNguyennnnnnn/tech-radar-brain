@@ -33,7 +33,7 @@ updated: 2026-09-19
 - Các dự án tối ưu hóa tìm kiếm file ([[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI|fff]]) và kiểm soát phiên bản (Atlas) dành riêng cho [[AI Agent]].
 - Sáng kiến "[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Agent-Native]]" (CLI-Anything) giúp chuyển đổi mọi phần mềm thông thường thành giao diện dòng lệnh thân thiện với [[AI Agent]].
 - Các công cụ hỗ trợ [[AI Agent]] như Claude Code, [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]], Cursor và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI đang bùng nổ với nhiều giải pháp tối ưu hóa hiệu năng và quản lý kỹ năng.
-- **Skills Manager** và **Build with Claude** đóng vai trò là các chợ ứng dụng và trình quản lý kỹ năng (skills) tập trung cho AI Agent.
+- **Skills Manager** và **Build with Claude** đóng vai trò là các chợ ứng dụng và trình quản lý kỹ năng (skills) tập trung cho [[AI Agent]].
 - **jcode** tối ưu hóa tài nguyên hệ thống vượt trội, giảm lượng RAM tiêu thụ khi chạy nhiều phiên làm việc (session) đồng thời của AI Agent.
 - **cursor-byok** cho phép người dùng tự cấu hình API riêng (OpenAI/Anthropic) để làm backend cho Cursor mà vẫn giữ nguyên các tính năng nâng cao.
 - **book-to-skill** và **Compound Engineering** giúp chuyển đổi tài liệu kỹ thuật hoặc quy trình kỹ nghệ thành các kỹ năng cấu trúc cho AI Agent sử dụng trực tiếp.

@@ -35,7 +35,7 @@ updated: 2026-09-19
 - [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|FreeCAD MCP]] cho phép [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|Claude Desktop]] điều khiển trực tiếp phần mềm thiết kế CAD 3D FreeCAD để vẽ các chi tiết kỹ thuật từ bản vẽ 2D hoặc mô tả.
 - HexStrike AI và CVE MCP Server tích hợp hàng trăm công cụ bảo mật (NVD, Shodan, VirusTotal) giúp [[AI Agent]] tự động hóa việc kiểm thử xâm nhập và phân tích lỗ hổng bảo mật.
 - METATRON là trợ lý kiểm thử xâm nhập chạy hoàn toàn cục bộ trên Linux (Parrot OS) kết hợp mô hình AI metatron-qwen qua Ollama.
-- Trình chỉnh sửa kiến trúc 3D Pascal Editor tích hợp dịch vụ MCP chạy ngầm để AI Agent có thể tương tác và dựng hình.
+- Trình chỉnh sửa kiến trúc 3D Pascal Editor tích hợp dịch vụ MCP chạy ngầm để [[AI Agent]] có thể tương tác và dựng hình.
 - Trình điều khiển Android [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|Escrcpy]] tích hợp tính năng Copilot dựa trên giao thức MCP để điều khiển thiết bị di động bằng AI.
 
 ## Chi tiết

@@ -24,7 +24,7 @@ updated: '2026-08-04'
 - **Quản lý mạng xã hội**:
   - *Postiz*: Công cụ lập lịch đăng bài mạng xã hội ứng dụng AI, hỗ trợ cộng tác nhóm, phân tích số liệu và tích hợp tự động hóa qua API với N8N, Make.com, Zapier.
 - **Agent cá nhân tự cải tiến**:
-  - *Hermes Agent (Nous Research)*: AI Agent có khả năng tự học hỏi từ trải nghiệm, tự tạo và nâng cấp kỹ năng sau khi hoàn thành các tác vụ phức tạp, hỗ trợ giao tiếp đa nền tảng (Telegram, Discord, Slack, CLI) và chạy được trên các máy chủ ảo (VPS) cấu hình thấp.
+  - *Hermes Agent (Nous Research)*: [[AI Agent]] có khả năng tự học hỏi từ trải nghiệm, tự tạo và nâng cấp kỹ năng sau khi hoàn thành các tác vụ phức tạp, hỗ trợ giao tiếp đa nền tảng (Telegram, Discord, Slack, CLI) và chạy được trên các máy chủ ảo (VPS) cấu hình thấp.
 
 ---
 

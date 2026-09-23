@@ -1242,6 +1242,27 @@ def test_lint_flags_source_changed_after_ingest(tmp_path: Path):
     assert out and out[0].startswith("P ← paper") and "đã đổi sau lần nạp" in out[0]
 
 
+def test_lint_flags_measurement_number_absent_from_sources(tmp_path: Path):
+    # Điểm yếu #4/#8: fact-check bằng LLM phải TẮT (gắn cờ nhầm synthesis hợp lệ), nhưng một CON SỐ
+    # thì kiểm được máy móc: số đo trên trang phải có trong nguồn trang đang trích.
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    (inbox / "paper.md").write_text(
+        "---\ntags: []\n---\n# P\n\nF1 đạt 46.6 trên 11,656 câu hỏi, tăng tốc 4x, mô hình 70B.\n",
+        encoding="utf-8")
+    _page(tmp_path, "Đúng nguồn",
+          "Đạt F1 46,6 trên 11.656 câu hỏi (viết kiểu Việt), nhanh 4×, bản 70B.",
+          sources=["paper"])
+    _page(tmp_path, "Bịa số", "Kết quả F1 đạt 88.8 và nhanh gấp 9×.", sources=["paper"])
+    _page(tmp_path, "Không nguồn", "Một con số 77.7 treo lơ lửng.")
+
+    flagged = {s.split(" → ")[0]: s for s in wiki.lint(tmp_path).unsupported_numbers}
+    # Dấu phân cách thập phân Việt/Anh khác nhau nhưng GIÁ TRỊ trùng → không được báo oan.
+    assert "Đúng nguồn" not in flagged
+    assert "Không nguồn" not in flagged           # 0 nguồn đọc được → để rule weak_support lo
+    assert "88.8" in flagged["Bịa số"] and "9" in flagged["Bịa số"]
+
+
 def test_lint_traceable_when_source_captured(tmp_path: Path):
     inbox = tmp_path / "00_Inbox"
     inbox.mkdir(parents=True, exist_ok=True)

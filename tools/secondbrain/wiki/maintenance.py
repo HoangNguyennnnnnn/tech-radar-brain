@@ -53,6 +53,7 @@ class LintReport:
     missing_meta: list[str] = field(default_factory=list)  # entity/concept thiếu aliases/summary
     review_overdue: list[str] = field(default_factory=list)  # review_by quá hạn → đề xuất archive
     weak_support: list[str] = field(default_factory=list)  # provenance yếu (epistemic per-page)
+    unsupported_numbers: list[str] = field(default_factory=list)  # số đo KHÔNG có trong nguồn
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -74,6 +75,8 @@ class LintReport:
             ("Entity/concept thiếu aliases/summary (nền auto-link đa ngữ)", self.missing_meta),
             ("review_by quá hạn (đề xuất archive — temporal hygiene)", self.review_overdue),
             ("Provenance yếu (epistemic: 0 nguồn + 0 trích inline)", self.weak_support),
+            ("Số ĐO không thấy trong nguồn của trang (chép sai? nguồn chưa khai?)",
+             self.unsupported_numbers),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
@@ -122,6 +125,68 @@ def archive_page(vault: str | Path, title: str) -> dict:
     return {"archived": title, "path": f"archive/{title}.md"}
 
 
+# Số ĐO LƯỜNG trên trang: có phần thập phân, hoặc dính đơn vị/%/×/k/M/B ngay sau. Số nguyên trần
+# ('3 tầng', '52' rơi vãi từ chú thích nguồn) KHÔNG tính — đo trên vault thật: siết như vậy hạ
+# nhiễu từ 8,8% xuống 4,5% số bị cờ mà vẫn giữ nguyên các ca THẬT (F1 46.6, 405B, 11,656 câu hỏi).
+_MEASURE_RE = re.compile(
+    r"(?<![\w.,])(\d+[.,]\d+|\d+(?=\s?(?:%|×|x\b|k\b|M\b|B\b|GB\b|MB\b|ms\b|tok)))")
+_ANY_NUM_RE = re.compile(r"\d+(?:[.,]\d+)?")              # bên NGUỒN: mọi số, kể cả 1 chữ số
+_ARXIV_ID_RE = re.compile(r"\b\d{4}\.\d{4,5}\b")          # 2309.11495 = ID paper, không phải số đo
+_LINK_TARGET_RE = re.compile(r"\]\([^)]*\)|https?://\S+")  # số trong URL/đích link không phải claim
+
+
+def _number_readings(tok: str) -> set[float]:
+    """Mọi CÁCH ĐỌC của một token số: '11,92' = 11.92 (kiểu Việt) hoặc 1192 (kiểu Anh, nghìn).
+
+    Phải so theo GIÁ TRỊ chứ không theo chuỗi: trang viết tiếng Việt dùng dấu phẩy thập phân còn
+    paper dùng dấu chấm — đo trên vault thật, riêng khác biệt này đã tạo 40% số cờ oan.
+    """
+    out: set[float] = set()
+    for cand in {tok, tok.replace(",", "."), tok.replace(",", ""), tok.replace(".", "")}:
+        try:
+            out.add(float(cand))
+        except ValueError:
+            continue
+    return out
+
+
+def _unsupported_numbers(
+    vault: str | Path, p: Note, cache: dict[str, set[float]], limit: int = 6
+) -> list[str]:
+    """Số ĐO LƯỜNG trên trang mà KHÔNG nguồn nào của trang chứa (0 LLM, precision-first).
+
+    Đây là mảnh fact-check duy nhất làm được không cần LLM: `unsupported_fact` bằng LLM đã phải TẮT
+    vì gắn cờ nhầm synthesis hợp lệ (docs/diem-yeu-va-gioi-han §4), nhưng một CON SỐ thì kiểm được
+    máy móc — nó phải có mặt trong nguồn đang trích, nếu không thì hoặc chép sai, hoặc lấy từ nguồn
+    chưa khai. Đo trên vault thật: 20/399 trang bị cờ, gồm ca đúng kiểu "trang ghi R@5 46.6 mà note
+    nguồn 103 KB không hề có 46.6" và "trang MuSiQue trích nhầm nguồn memcached".
+    """
+    from .ledger import _resolve_source_cite, cite_slug
+
+    src: set[float] = set()
+    for s in p.meta.get("sources") or []:
+        slug = cite_slug(str(s))
+        if slug not in cache:
+            path = _resolve_source_cite(vault, slug)
+            try:
+                text = path.read_text(encoding="utf-8", errors="ignore") if path else ""
+            except OSError:
+                text = ""
+            # Bên NGUỒN lấy MỌI số (kể cả 1 chữ số): `facts._metric_nums` cố tình bỏ số 1 chữ số
+            # cho việc khác, dùng ở đây thì '4×' trên trang không bao giờ khớp nổi '4x' trong nguồn.
+            vals: set[float] = set()
+            for t in _ANY_NUM_RE.findall(text):
+                vals |= _number_readings(t)
+            cache[slug] = vals
+        src |= cache[slug]
+    if not src:
+        return []                    # không nguồn nào đọc được → rule `weak_support` lo, đừng đoán
+    body = _LINK_TARGET_RE.sub(" ", _ARXIV_ID_RE.sub(" ", p.body))
+    miss = [t for t in dict.fromkeys(_MEASURE_RE.findall(body))
+            if not (_number_readings(t) & src)]
+    return miss[:limit]
+
+
 def _source_drift(vault: str | Path, cite: str, cache: dict[str, str | None]) -> str | None:
     """Nguồn `cite` có ĐỔI NỘI DUNG sau lần nạp cuối không? Trả mô tả ngắn, hoặc None nếu còn khớp.
 
@@ -167,6 +232,7 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     # Provenance audit (D2): URL nào ĐÃ capture (có note inbox với source: == URL đó).
     captured_urls = {str(n.meta.get("source", "")).strip() for n in raw_notes}
     hash_cache: dict[str, str | None] = {}      # slug nguồn → mô tả drift (None = còn khớp)
+    num_cache: dict[str, set[float]] = {}       # slug nguồn → mọi GIÁ TRỊ số đọc được trong nguồn
     captured_urls.discard("")
     inbound: Counter = Counter()
     rep = LintReport(total_pages=len(pages))
@@ -217,6 +283,11 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
                 "concept-stub" not in (p.meta.get("tags") or []) and \
                 epistemic_status(p.meta, p.body) == "weak":
             rep.weak_support.append(p.title)
+        # Fact-check 0-LLM (mảnh làm được máy móc): con số ĐO LƯỜNG trên trang phải có trong nguồn
+        # trang đang trích. Không có ⇒ chép sai HOẶC lấy từ nguồn chưa khai — cả hai đều đáng rà.
+        if (str(p.meta.get("type")) in ("entity", "concept") and _is_active(p)
+                and (bad := _unsupported_numbers(vault, p, num_cache))):
+            rep.unsupported_numbers.append(f"{p.title} → {' · '.join(bad)}")
         # Chỉ tính khi có CỜ mâu thuẫn thật (callout/marker) trên trang TRI THỨC — trang
         # hướng dẫn/bản đồ giải thích marker thì bỏ qua (tránh false-positive).
         if str(p.meta.get("type")) not in _NAV_TYPES and \

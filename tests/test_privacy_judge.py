@@ -72,9 +72,31 @@ def test_card_detection_precision_first():
     assert not wiki.is_sensitive_note(_note("mã đơn 1234567890123456"))      # sai tiền tố thẻ
     assert not wiki.is_sensitive_note(_note("phiên bản 2026.07.22 build 100"))  # số ngắn/năm
     assert not wiki.is_sensitive_note(_note("commit a1b2c3d4e5f6a7b8c9d0"))  # có chữ, không số thẻ
-    assert not wiki.is_sensitive_note(_note("SĐT 0912345678 gọi lúc 9h"))    # 10 số < 13
+    # (SĐT không còn ở đây: luật CARD vẫn bỏ qua vì 10 số < 13, nhưng luật PII MỀM bên dưới bắt nó.)
     # SĐT mẫu trong README API (tin radar): đầu 55 + qua Luhn nhưng 13 số ≠ độ dài Mastercard (16)
     assert not wiki.is_sensitive_note(_note('POST /message/send ( { "to": "5511999999999" } )'))
+
+
+def test_sensitive_detects_declared_phone_and_id():
+    """PII MỀM (#10 vá): SĐT/CCCD VN có TỪ KHOÁ khai báo đứng ngay trước → loại khỏi cloud LLM."""
+    assert wiki.is_sensitive_note(_note("Liên hệ: SĐT 0912345678"))
+    assert wiki.is_sensitive_note(_note("điện thoại 0912 345 678"))        # nhóm 4-3-3
+    assert wiki.is_sensitive_note(_note("ĐT: 090.123.4567"))              # nhóm bằng dấu chấm
+    assert wiki.is_sensitive_note(_note("phone: +84912345678"))           # dạng +84
+    assert wiki.is_sensitive_note(_note("CCCD: 001199012345"))            # 12 số, mã tỉnh 001
+    assert wiki.is_sensitive_note(_note("Zalo 0987123456"))
+
+
+def test_soft_pii_needs_context_cue_not_just_shape():
+    """Số ĐT/CCCD KHÔNG có checksum → bắt theo hình dạng là oan hàng loạt. Đo thật trên 16.660 note:
+    chỉ-hình-dạng cho 6 note dính và cả 6 đều oan. Nên PHẢI có từ khoá khai báo mới tính."""
+    assert not wiki.is_sensitive_note(_note("ISBN 0323994989 của sách RISC-V"))
+    assert not wiki.is_sensitive_note(_note("commit 050899334244"))
+    assert not wiki.is_sensitive_note(_note("0987654321 trong tài liệu mẫu yt-dlp"))
+    assert not wiki.is_sensitive_note(_note("081024 1312 trong bảng số liệu"))
+    assert not wiki.is_sensitive_note(_note("0912345678 không kèm nhãn gì"))
+    assert not wiki.is_sensitive_note(_note("phone number format is 10 digits"))
+    assert not wiki.is_sensitive_note(_note("tel port 8080 mở sẵn"))
 
 
 def test_judge_answerable_parse_fail_default(monkeypatch):

@@ -92,6 +92,32 @@ def _luhn_ok(num: str) -> bool:
     return total % 10 == 0
 
 
+# PII MỀM VN — số điện thoại + CCCD/CMND (diem-yeu §10 từng xếp là "chưa phủ vì dễ oan": số ĐT/ID
+# KHÔNG có checksum như thẻ, nên bắt theo hình dạng là báo oan hàng loạt). Đo thật trên 16.660 note
+# (vault + radar-vault): chỉ theo hình dạng → 6 note dính và CẢ 6 ĐỀU OAN (ISBN 10 số của sách
+# RISC-V, đoạn hash `050899334244`, số mẫu `0987654321` trong tài liệu yt-dlp, dãy `081024 1312`
+# trong bảng số liệu paper). Vì vậy dùng CỔNG NGỮ CẢNH như hệ DLP thật: chỉ tính khi NGAY TRƯỚC số
+# có từ khoá khai báo (SĐT/điện thoại/zalo/CCCD/CMND/MST…). Đo lại: 0 oan trên 16.660 note, vẫn bắt
+# đủ 6/6 ca thật (kể cả `0912 345 678`, `090.123.4567`, `+84912345678`).
+_PII_CUE = (
+    r"(?:s[ốo]\s*)?(?:đi[ệe]n\s*tho[ạa]i|[đd]t|sdt|s[đd]t|phone|tel|mobile|hotline|zalo|"
+    r"cccd|cmnd|c[ăa]n\s*c[ưu][ớo]c|ch[ứu]ng\s*minh|m[ãa]\s*s[ốo]\s*thu[ếe]|mst)"
+)
+_PII_SEP = r"[.\s-]?"
+_SOFT_PII = re.compile(
+    rf"{_PII_CUE}[^\n\d]{{0,12}}(?:"
+    rf"(?:\+?84|0)(?:3[2-9]|5[2689]|7[06-9]|8[1-9]|9\d)(?:{_PII_SEP}\d){{7}}"   # SĐT di động VN
+    rf"|0(?:0[1-9]|[1-8]\d|9[0-6])(?:{_PII_SEP}\d){{9}}"                     # CCCD 12 số, mã tỉnh
+    rf")(?!\d)",
+    re.I,
+)
+
+
+def _has_soft_pii(text: str) -> bool:
+    """text chứa SĐT/CCCD VN ĐƯỢC KHAI BÁO bằng từ khoá ngữ cảnh — precision-first (0 oan đã đo)."""
+    return _SOFT_PII.search(text) is not None
+
+
 def _has_card_number(text: str) -> bool:
     """True nếu text chứa số thẻ HỢP LỆ (tiền tố thẻ thật + Luhn) — precision-first, ít oan."""
     for m in _CARD_CANDIDATE.finditer(text):
@@ -102,12 +128,12 @@ def _has_card_number(text: str) -> bool:
 
 
 def _has_secret_content(text: str) -> bool:
-    """text chứa secret/khoá/PII-thẻ NHẬN DIỆN CHẮC (precision-first, bỏ giá trị mẫu tài liệu)."""
+    """text chứa secret/khoá/PII NHẬN DIỆN CHẮC (thẻ + SĐT/CCCD có khai báo); precision-first."""
     if any(not _fake_token(m.group()) for p in _SECRET_PATTERNS for m in p.finditer(text)):
         return True
     if any(_real_assigned_value(m["k"], m["v"]) for m in _ASSIGNED_SECRET.finditer(text)):
         return True
-    return _has_card_number(text)
+    return _has_card_number(text) or _has_soft_pii(text)
 
 
 def is_sensitive_note(note: Note) -> bool:

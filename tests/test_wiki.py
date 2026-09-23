@@ -1242,6 +1242,51 @@ def test_lint_flags_source_changed_after_ingest(tmp_path: Path):
     assert out and out[0].startswith("P ← paper") and "đã đổi sau lần nạp" in out[0]
 
 
+def test_page_snapshot_reads_disk_once_per_window(tmp_path: Path):
+    # Profile query_context: nó nạp lại TOÀN BỘ trang 3 lần/câu (chính nó + search + _page_vectors)
+    # → parse YAML 445 trang ×3. Cửa sổ chỉ-đọc chụp 1 lần; ra khỏi cửa sổ phải thấy đĩa mới lại.
+    from secondbrain.wiki.base import page_snapshot
+
+    _page(tmp_path, "A", "nội dung a")
+    calls = {"n": 0}
+    import secondbrain.wiki.base as wb
+
+    orig = wb._read_wiki_pages
+    try:
+        wb._read_wiki_pages = lambda v: (calls.__setitem__("n", calls["n"] + 1), orig(v))[1]
+        with page_snapshot(tmp_path):
+            a = wiki.iter_wiki_pages(tmp_path)
+            b = wiki.iter_wiki_pages(tmp_path)
+            with page_snapshot(tmp_path):                 # tái nhập: vẫn cùng 1 lần đọc
+                c = wiki.iter_wiki_pages(tmp_path)
+            _page(tmp_path, "B", "trang mới giữa cửa sổ")
+            assert [p.title for p in wiki.iter_wiki_pages(tmp_path)] == ["A"]   # ảnh chụp cũ
+        assert calls["n"] == 1 and a is b is c
+        titles = sorted(p.title for p in wiki.iter_wiki_pages(tmp_path))
+        assert titles == ["A", "B"] and calls["n"] == 2   # ra ngoài → đọc lại đĩa
+    finally:
+        wb._read_wiki_pages = orig
+
+
+def test_privacy_scan_cache_follows_edited_note(tmp_path: Path):
+    # (tên test KHÔNG được chứa 'secret'/'_sensitive': luật ĐƯỜNG DẪN của is_sensitive_note coi
+    #  thư mục chứa các chuỗi đó là nhãn nhạy cảm → tmp_path của pytest làm test tự bẫy mình.)
+    # `query_context` gọi is_sensitive_note cho MỌI trang MỖI query (đo: 288ms/câu) → phải cache,
+    # nhưng cache theo mtime/size: thêm secret vào note thì lượt sau PHẢI thấy, không có cửa sổ mù.
+    import os
+
+    from secondbrain.vault_io import load_note
+
+    p = tmp_path / "n.md"
+    p.write_text("---\ntags: []\n---\n# N\n\nnội dung thường\n", encoding="utf-8")
+    assert not wiki.is_sensitive_note(load_note(p))
+
+    p.write_text("---\ntags: []\n---\n# N\n\nkhoá: sk-q8Xm2LwT9vRk4ZpN7cYb1HdF3sJ6\n",
+                 encoding="utf-8")
+    os.utime(p, (p.stat().st_atime, p.stat().st_mtime + 2))
+    assert wiki.is_sensitive_note(load_note(p))
+
+
 def test_vault_lock_blocks_other_process_and_steals_stale(tmp_path: Path):
     # Điểm yếu #9: MCP là mặt phẳng ĐA CLIENT trên cùng 1 vault + nightly repair → hai bên cùng
     # ghi một trang thì bên sau ĐÈ mất phần của bên trước, âm thầm. Khoá tuần tự hoá chuỗi ghi.

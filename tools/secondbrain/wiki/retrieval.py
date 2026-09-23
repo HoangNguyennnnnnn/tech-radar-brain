@@ -18,6 +18,7 @@ from .base import (
     index_path,
     iter_wiki_pages,
     log_event,
+    read_snapshot,
     wiki_dir,
 )
 from .ledger import _ledger_key, _resolve_source_cite
@@ -528,6 +529,7 @@ def _same_source_siblings(by_source: dict[str, list[str]], note: Note, limit: in
     return out[:limit]
 
 
+@read_snapshot
 def query_context(
     vault: str | Path, question: str, k: int = 8, *, full_body: bool = False,
     graph_hops: int = 1, neighbor_budget: int = 4, exclude_sensitive: bool = True,

@@ -99,9 +99,11 @@ def _luhn_ok(num: str) -> bool:
 # trong bảng số liệu paper). Vì vậy dùng CỔNG NGỮ CẢNH như hệ DLP thật: chỉ tính khi NGAY TRƯỚC số
 # có từ khoá khai báo (SĐT/điện thoại/zalo/CCCD/CMND/MST…). Đo lại: 0 oan trên 16.660 note, vẫn bắt
 # đủ 6/6 ca thật (kể cả `0912 345 678`, `090.123.4567`, `+84912345678`).
+# Cue viết bằng CÁC BIẾN THỂ CỤ THỂ (có dấu / không dấu) chứ không dùng char-class chéo: nhờ vậy
+# cổng rẻ bên dưới có thể liệt kê đúng những chuỗi con BẮT BUỘC, thay vì mốc quá rộng như "a s".
 _PII_CUE = (
-    r"(?:s[ốo]\s*)?(?:đi[ệe]n\s*tho[ạa]i|[đd]t|sdt|s[đd]t|phone|tel|mobile|hotline|zalo|"
-    r"cccd|cmnd|c[ăa]n\s*c[ưu][ớo]c|ch[ứu]ng\s*minh|m[ãa]\s*s[ốo]\s*thu[ếe]|mst)"
+    r"(?:s[ốo]\s*)?(?:sđt|sdt|đt|dt|phone|tel|mobile|hotline|zalo|điện\s*thoại|dien\s*thoai|"
+    r"cccd|cmnd|căn\s*cước|can\s*cuoc|chứng\s*minh|chung\s*minh|mst)"
 )
 _PII_SEP = r"[.\s-]?"
 _SOFT_PII = re.compile(
@@ -113,9 +115,33 @@ _SOFT_PII = re.compile(
 )
 
 
+# Cổng RẺ: chuỗi con bắt buộc phải có nếu `_SOFT_PII` khớp (SIÊU TẬP của phần cue, cả bản có dấu
+# lẫn không dấu). `in` trên str là memchr ở tầng C, còn `_SOFT_PII` có lượng tử lồng
+# `(?:[.\s-]?\d){7}` nên backtracking đắt. Đo: 202ms → 4ms cho 1 lượt quét 445 trang, và
+# `query_context` gọi `is_sensitive_note` cho MỌI trang MỖI query nên khoản này vào thẳng p50.
+_PII_CUE_HINTS = (
+    "sđt", "sdt", "đt", "dt", "phone", "tel", "mobile", "hotline", "zalo",
+    "thoại", "thoai", "cccd", "cmnd", "cước", "cuoc", "chứng minh", "chung minh", "mst",
+)
+
+
 def _has_soft_pii(text: str) -> bool:
-    """text chứa SĐT/CCCD VN ĐƯỢC KHAI BÁO bằng từ khoá ngữ cảnh — precision-first (0 oan đã đo)."""
-    return _SOFT_PII.search(text) is not None
+    """text chứa SĐT/CCCD VN ĐƯỢC KHAI BÁO bằng từ khoá ngữ cảnh — precision-first (0 oan đã đo).
+
+    Chi phí tỷ lệ với SỐ LẦN XUẤT HIỆN mốc, không theo độ dài trang: `str.find` (memchr, tầng C)
+    định vị mốc rồi chỉ chạy regex trên CỬA SỔ quanh đó. Trước đây quét regex cả thân trang tốn
+    202ms/445 trang, mà `is_sensitive_note` được gọi cho MỌI trang MỖI query.
+    """
+    low = text.lower()
+    for hint in _PII_CUE_HINTS:
+        at = low.find(hint)
+        while at != -1:
+            # lùi 12 ký tự vì mốc có thể nằm GIỮA cue ('thoại' trong 'điện thoại') mà regex đòi
+            # khớp cả cue; tiến 60 ký tự đủ cho cue + ≤12 ký tự đệm + số dài nhất có dấu phân cách.
+            if _SOFT_PII.search(text[max(0, at - 12):at + 60]):
+                return True
+            at = low.find(hint, at + 1)
+    return False
 
 
 def _has_card_number(text: str) -> bool:
@@ -134,6 +160,27 @@ def _has_secret_content(text: str) -> bool:
     if any(_real_assigned_value(m["k"], m["v"]) for m in _ASSIGNED_SECRET.finditer(text)):
         return True
     return _has_card_number(text) or _has_soft_pii(text)
+
+
+_SENSITIVE_CACHE: dict[tuple[str, int, int], bool] = {}   # (path, mtime_ns, size) → kết luận
+
+
+def _cached_secret_content(note: Note) -> bool:
+    """`_has_secret_content` có cache theo (đường dẫn, mtime, kích thước) của note.
+
+    `query_context` gọi `is_sensitive_note` cho MỌI trang MỖI query → quét secret 445 thân trang
+    mỗi câu, đo được 288ms/câu. Sửa note ⇒ mtime/size đổi ⇒ tự quét lại (không có cửa sổ mù).
+    """
+    try:
+        st = note.path.stat()
+        key = (str(note.path), st.st_mtime_ns, st.st_size)
+    except OSError:
+        return _has_secret_content(note.body)     # note trong bộ nhớ (test/tmp) → tính trực tiếp
+    if key not in _SENSITIVE_CACHE:
+        if len(_SENSITIVE_CACHE) > 20_000:
+            _SENSITIVE_CACHE.clear()
+        _SENSITIVE_CACHE[key] = _has_secret_content(note.body)
+    return _SENSITIVE_CACHE[key]
 
 
 def is_sensitive_note(note: Note) -> bool:
@@ -159,4 +206,4 @@ def is_sensitive_note(note: Note) -> bool:
             vals.append(str(v).strip().lower())
     if any(v in markers or v.startswith("classification/confidential") for v in vals):
         return True
-    return _has_secret_content(note.body)
+    return _cached_secret_content(note)

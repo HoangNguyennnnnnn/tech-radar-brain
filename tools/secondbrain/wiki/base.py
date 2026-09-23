@@ -109,6 +109,19 @@ def vault_lock(vault: str | Path, *, timeout: float = 10.0, stale: float = 60.0)
         path.unlink(missing_ok=True)
 
 
+def read_snapshot(fn):
+    """Decorator: chạy hàm ĐỌC trong `page_snapshot` (đối số đầu là vault)
+    → cả lượt chỉ nạp trang MỘT lần."""
+    import functools
+
+    @functools.wraps(fn)
+    def wrapper(vault, *args, **kwargs):
+        with page_snapshot(vault):
+            return fn(vault, *args, **kwargs)
+
+    return wrapper
+
+
 def locked_write(fn):
     """Decorator: chạy hàm ghi trong `vault_lock` (đối số ĐẦU TIÊN phải là vault).
 
@@ -125,8 +138,46 @@ def locked_write(fn):
     return wrapper
 
 
+_PAGE_SNAP: dict[str, list] = {}      # vault → [depth, pages] trong cửa sổ CHỈ-ĐỌC
+
+
+@contextlib.contextmanager
+def page_snapshot(vault: str | Path):
+    """Cửa sổ CHỈ-ĐỌC: mọi `iter_wiki_pages` bên trong dùng CHUNG một lần đọc đĩa.
+
+    Vì sao: profile `query_context` cho thấy nó nạp lại toàn bộ trang **3 lần mỗi câu** — một lần ở
+    chính nó, một lần trong `search`, một lần trong `_page_vectors` — tức parse YAML 445 trang ×3.
+    Trong cửa sổ này KHÔNG ai ghi (đường truy hồi thuần đọc) nên chụp 1 lần là đủ.
+
+    ⚠️ CHỈ bọc đoạn đọc: trang được trả về là CÙNG object, và thay đổi trên đĩa giữa cửa sổ sẽ
+    không thấy. Đường ghi (`save_page`…) đã có `vault_lock`, đừng bọc chung.
+    """
+    key = str(Path(vault).resolve())
+    slot = _PAGE_SNAP.get(key)
+    if slot is not None:
+        slot[0] += 1
+        try:
+            yield
+        finally:
+            slot[0] -= 1
+        return
+    _PAGE_SNAP[key] = [1, None]
+    try:
+        yield
+    finally:
+        _PAGE_SNAP.pop(key, None)
+
+
 def iter_wiki_pages(vault: str | Path) -> list[Note]:
     """Trang wiki = mọi .md trong _Wiki/ TRỪ thư mục _meta (file hệ thống)."""
+    if (slot := _PAGE_SNAP.get(str(Path(vault).resolve()))) is not None:
+        if slot[1] is None:
+            slot[1] = _read_wiki_pages(vault)
+        return slot[1]
+    return _read_wiki_pages(vault)
+
+
+def _read_wiki_pages(vault: str | Path) -> list[Note]:
     wd = wiki_dir(vault)
     if not wd.exists():
         return []

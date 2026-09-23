@@ -43,6 +43,6 @@ Kiến trúc mã nguồn của Orca (ADE) được xây dựng chủ yếu dựa
 Với tỷ lệ áp đảo 97.2% thuộc về **TypeScript**, mã nguồn của Orca (ADE) đảm bảo tính chặt chẽ về kiểu dữ liệu, khả năng mở rộng hệ thống cao, dễ dàng tích hợp vào các [[LLM Wiki App (lucasastorian)]] hay LLM API & Local Server để phục vụ các tác vụ tự động hóa phức tạp cùng [[Claude Code]] hoặc các [[IDE & Viewers]].
 
 ## Liên quan
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[SingggggYee-awesome-llm-knowledge-bases]]
 - [[AutoGPT (GitHub Stats and Installation)]]

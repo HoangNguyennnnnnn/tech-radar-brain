@@ -7,14 +7,16 @@
 | k | 1 | 3 | 5 | 8 |
 |---|---|---|---|---|
 | hit — hỏi NGUYÊN VĂN | 100.0% | 100.0% | 100.0% | 100.0% |
-| **hit — nhớ MANG MÁNG** | 62.5% | 80.0% | 85.0% | 90.0% |
-| recall (đủ mọi trang cùng nguồn) — mang máng | 25.9% | 41.0% | 46.2% | 56.6% |
+| **hit — nhớ MANG MÁNG** | 60.0% | 75.0% | 80.0% | 85.0% |
+| recall (đủ mọi trang cùng nguồn) — mang máng | 29.4% | 39.2% | 44.3% | 54.9% |
 
-## 6 câu hụt ở k=5 (chế độ nhớ mang máng)
+## 8 câu hụt ở k=5 (chế độ nhớ mang máng)
 
+- `The learning rate selected via hyperparameter by training models completion evaluating on the GPT4All benchmar…` → gold ['Hermes 3 (LLM)'] · top ['Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation', 'Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh']
 - `Its effect on quality is small and benchmark-dependent, with consistently the other.…` → gold ['Huấn luyện Indexer trong Sparse Attention', 'KV-outer Sparse Attention'] · top ['Spacing effect', 'SnapKV']
 - `Atomic gives agents that is searchable, scoped, correctable, and inspectable.…` → gold ['atomicstrata-llm-wiki-compiler', 'LLM Wiki Pattern by Andrej Karpathy'] · top ['LLM Agents & Frameworks', 'IDE & Viewers']
-- `This shows how information lost over time is no attempt to retain it.…` → gold ['Forgetting curve'] · top ['Lost in the Middle Problem', 'Full-context KV cache inference']
-- `2 show that 38.2% the KV cache is used to store states in the systems.…` → gold ['PagedAttention', 'vLLM'] · top ['KV Cache', 'Full-context KV cache inference']
+- `Additionally, implement error errors the fetch operation fai...…` → gold ['AI Hermes (Nous Research)', 'Naive RAG'] · top ['Tool — Error Book (tự sửa lỗi)', 'Hướng dẫn xây dựng LLM Wiki theo Andrej Karpathy']
 - `Optional: configure source folder auto-watch…` → gold ['LLM Wiki API & Local Server', 'LLM Wiki App (nashsu)'] · top ['samflipppy (.brain folder)', 'bhagyeshsp (Learning Sprints)']
+- `2 show that 38.2% the KV cache is used to store states in the systems.…` → gold ['PagedAttention', 'vLLM'] · top ['KV Cache', 'Full-context KV cache inference']
 - `each tradeoffs you have to live with: huge binaries, missing platform…` → gold ['Deno Desktop'] · top ['Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)', 'AI Hermes (Nous Research)']
+- `This shows how information lost over time is no attempt to retain it.…` → gold ['Forgetting curve'] · top ['Lost in the Middle Problem', 'Full-context KV cache inference']

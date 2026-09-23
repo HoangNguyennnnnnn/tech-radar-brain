@@ -32,7 +32,7 @@ aliases: []
 - [[Two-Vault Model (LLM Wiki)]]
 - [[Learning Layers (LLM Wiki)]]
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
-- [[Information Loss (Compilation)]]
+- [[Compilation Gap]]
 - [[Compilation Gap]]
 
 Wiki Compiler App (zhangpelf) là một mã nguồn mở/công cụ tri thức học thuật cấp cao (Academic-grade Agentic Knowledge Orchestration Engine) phiên bản V3 do **zhangpelf** phát triển trên GitHub (`zhangpelf/wiki-compiler`), nhằm hiện thực hóa triết lý [[LLM Wiki Pattern by Andrej Karpathy]] để chấm dứt tình trạng "chỉ nhớ không đọc" (digital hoarding).

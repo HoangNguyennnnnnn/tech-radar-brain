@@ -27,7 +27,7 @@ Hệ thống này tận dụng khả năng nén chất lượng cao và bảo to
 - [[LLM Agent and Tool Integration in LCLM]]
 - [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]]
 - [[Large Language Model]]
-- [[Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases]]
+- [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]]
 - [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]
 - [[Latent Context Compilation]]
 - [[LLM Agents & Frameworks]]

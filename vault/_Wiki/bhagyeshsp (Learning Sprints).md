@@ -15,5 +15,5 @@ aliases: ["bhagyeshsp learning sprints"]
 Các đợt chạy nước rút học tập 15-30 phút nơi [[AI Agent]] cập nhật tệp progress.md và thiết lập mục tiêu cho phiên làm việc tiếp theo.
 
 ## Liên quan
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[samflipppy (.brain folder)]]

@@ -30,7 +30,7 @@ aliases: ["Trí tuệ nhân tạo không dùng mạng nơ-ron"]
 - [[Tấn công mạng sử dụng AI]]
 - [[AI Agent]]
 - [[Multimodal AI]]
-- [[AI without networks]]
+- [[Applications of Network-free AI]]
 - [[A-MEM (Agentic Memory)]]
 - [[Transformer (deep learning)]]
 - Non-neural network AI
@@ -43,7 +43,7 @@ Khảo sát các hệ thống trí tuệ nhân tạo không dựa vào mạng n�
 
 ## Cập nhật [2026-07-24]
 
-[[AI without networks|Non-neural network artificial intelligence]] đề cập đến các phương pháp và cách tiếp cận trong Artificial Intelligence không dựa vào cấu trúc [[Transformer (deep learning)]] hay [[Machine Learning]] phức tạp lấy cảm hứng từ sinh học của mạng nơ-ron. Thay vào đó, các hệ thống này tập trung vào phân tích dữ liệu, mô hình toán học, thống kê và suy luận logic.
+[[Applications of Network-free AI|Non-neural network artificial intelligence]] đề cập đến các phương pháp và cách tiếp cận trong Artificial Intelligence không dựa vào cấu trúc [[Transformer (deep learning)]] hay [[Machine Learning]] phức tạp lấy cảm hứng từ sinh học của mạng nơ-ron. Thay vào đó, các hệ thống này tập trung vào phân tích dữ liệu, mô hình toán học, thống kê và suy luận logic.
 
 ## Các hướng tiếp cận chính
 * [[Traditional Machine Learning]]: Sử dụng các thuật toán như cây quyết định (decision tree), rừng ngẫu nhiên (random forest) và máy vector hỗ trợ (SVM) dựa trên thống kê và mô hình số.

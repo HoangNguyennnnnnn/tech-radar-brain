@@ -16,6 +16,6 @@ Tổng hợp các công thức độ phức tạp thời gian (Time Complexity),
 
 ## Liên quan
 - [[Semantic Search]]
-- [[Adaptive Retrieval and Classification]]
+- [[Adaptive Retrieval (MRL)]]
 - [[Information retrieval]]
 - [[Similarity Search]]

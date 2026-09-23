@@ -29,7 +29,7 @@ Object Detection là một tác vụ trong lĩnh vực [[Thị giác Máy tính]
 [[Thị giác Máy tính]]
 
 ## Liên quan
-- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
+- [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
 - [[A-MEM (Agentic Memory)]]
 - [[Hermes Agent Commands]]
 - [[OpenClaw Migration]]

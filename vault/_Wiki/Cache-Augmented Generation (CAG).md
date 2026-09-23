@@ -25,9 +25,9 @@ CAG thể hiện một trực giác tương tự như [[LLM Wiki Pattern by Andr
 Mặc dù CAG giải quyết vấn đề lỗi truy xuất, nó vẫn kế thừa một số thách thức cố hữu của việc sử dụng ngữ cảnh dài:
 *   **[[Lost in the Middle Problem]]**: Khi số lượng tài liệu trong ngữ cảnh trở nên quá lớn, LLM có thể gặp khó khăn trong việc [[Information retrieval|truy xuất thông tin]] quan trọng nằm ở giữa.
 *   **[[Attention Dilution]]**: Sự chú ý của mô hình có thể bị pha loãng trên một lượng lớn token, làm giảm khả năng tập trung vào các chi tiết quan trọng.
-*   **[[Information Loss (Compilation)]]**: Nếu tri thức không được biên dịch hiệu quả từ các nguồn thô, thông tin quan trọng có thể bị mất trước khi được đưa vào ngữ cảnh.
+*   **[[Compilation Gap]]**: Nếu tri thức không được biên dịch hiệu quả từ các nguồn thô, thông tin quan trọng có thể bị mất trước khi được đưa vào ngữ cảnh.
 
-**Liên quan:** [[LLM Wiki Pattern by Andrej Karpathy]], [[Full-context KV cache inference]], [[KV Cache]], [[Retrieval Augmented Generation]], [[Lost in the Middle Problem]], [[Attention Dilution]], [[Information Loss (Compilation)]], [[Large Language Model]].
+**Liên quan:** [[LLM Wiki Pattern by Andrej Karpathy]], [[Full-context KV cache inference]], [[KV Cache]], [[Retrieval Augmented Generation]], [[Lost in the Middle Problem]], [[Attention Dilution]], [[Compilation Gap]], [[Large Language Model]].
 
 ## Liên quan
 - [[Embedding Cache]]

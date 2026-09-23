@@ -46,5 +46,5 @@ Tại thư mục gốc của kho lưu trữ, một công cụ dòng lệnh (**CL
 - [[LLM Wiki App (lucasastorian)]]
 - [[Open-Source LLM Wiki Implementations and Guides]]
 - [[Git Version Control for Wikis]]
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[AutoGPT System Requirements]]

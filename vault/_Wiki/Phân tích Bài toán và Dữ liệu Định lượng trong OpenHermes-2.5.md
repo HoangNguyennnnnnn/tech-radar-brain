@@ -1,14 +1,20 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging"]
+sources:
+- 2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging
 status: draft
 tags:
 - type/concept
-updated: '2026-09-19'
+updated: '2026-09-23'
 summary: Khảo sát các dạng bài toán định lượng, logic và thông số mô phỏng thực tế
   được nhúng trong cấu trúc mẫu của tập dữ liệu OpenHermes.
-aliases: []
+aliases:
+- OpenHermes-2.5 Benchmark and Mathematical Word Problems
+- OpenHermes-2.5 Benchmark
+- Math and Logic Problems in OpenHermes
+- OpenHermes Math Word Problems
+- OpenHermes Logic Problems
 ---
 
 # Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5
@@ -31,6 +37,19 @@ Bộ dữ liệu cũng chứa các kịch bản tương tác với nhân vật g
 ## Liên quan
 - [[Optimal Brain Quantization (OBQ)]]
 - [[2WikiMultiHopQA (Benchmark)]]
-- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
-- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
+- Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5
+- Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5
 - [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan]]
+
+## Cập nhật [2026-09-23]
+
+## Liên quan
+- Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5
+- [[Hermes Agent]]
+- [[HotpotQA (Benchmark)]]
+- [[Hermes 3 (LLM)]]
+- [[AI Hermes (Nous Research)]]
+- OpenHermes-2.5 Benchmark and Mathematical Word Problems
+- [[OpenHermes (Dataset)]]
+
+## Cập nhật [2026-07-24]

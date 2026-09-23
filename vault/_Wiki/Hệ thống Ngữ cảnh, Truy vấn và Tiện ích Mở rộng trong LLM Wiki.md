@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr"]
+sources:
+- 2026-06-20_GitHub_-_nashsullm_wiki_LLM_Wiki_is_a_cr
 status: draft
 tags:
 - type/concept
-type: concept
 updated: '2026-07-24'
-summary: "Cấu hình cửa sổ ngữ cảnh, phân bổ ngân sách token và các tính năng truy xuất trong hệ thống LLM Wiki."
-aliases: []
+summary: Cấu hình cửa sổ ngữ cảnh, phân bổ ngân sách token và các tính năng truy xuất
+  trong hệ thống LLM Wiki.
+aliases:
+- LLM Wiki Context Window & Budget Control
 ---
 
 # Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki
@@ -46,4 +49,4 @@ Trong quá trình sinh nội dung, tính năng hiển thị suy nghĩ dòng ch�
 - [[LLM Wiki Compiler]]
 - [[LLM Wiki API & Local Server]]
 - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]
-- [[LLM Wiki Context Window & Budget Control]]
+- Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki

@@ -1,15 +1,17 @@
 ---
+type: concept
 aliases:
 - Ứng dụng LCC
+- Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 summary: Phân tích việc ứng dụng Latent Context Compilation trong tối ưu hóa tài nguyên,
   triển khai thiết bị biên và quản lý tri thức doanh nghiệp.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-09-23'
 ---
 
 # Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn
@@ -34,4 +36,13 @@ Kỹ thuật LCC giải quyết triệt để vấn đề này bằng cách nén
 ## Liên quan
 - [[Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh]]
 - [[Agentic System with Latent Context]]
-- [[Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases]]
+- Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn
+
+## Cập nhật [2026-09-23]
+
+## Liên quan
+- Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn
+- [[A-MEM (Agentic Memory)]]
+- [[Mem0]]
+- [[Enterprise AI]]
+- [[Agentic System with Latent Context]]

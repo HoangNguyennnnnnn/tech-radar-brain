@@ -69,7 +69,7 @@ MRL có khả năng thích ứng mượt mà trên nhiều quy mô dữ liệu, 
 - [[Matryoshka Representations]]
 - [[Machine Learning]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
-- [[Adaptive Retrieval and Classification]]
+- [[Adaptive Retrieval (MRL)]]
 - [[Matryoshka Representation Learning (MRL)]]
 - [[Transformer (deep learning)]]
 - [[Coarse-to-fine representations]]

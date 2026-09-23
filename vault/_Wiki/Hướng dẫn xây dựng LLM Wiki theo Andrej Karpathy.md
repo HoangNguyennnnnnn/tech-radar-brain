@@ -22,7 +22,7 @@ Vào tháng 4 năm 2026, Andrej Karpathy đã đăng bài trên X về việc t�
 - `raw/`: Thư mục chứa các tài liệu nguồn không thể thay đổi (immutable source documents), tuyệt đối không được chỉnh sửa trực tiếp.
 - `wiki/`: Thư mục lưu trữ các trang markdown do [[Large Language Model|LLM]] tự động tạo lập và duy trì.
 - [[Index (wiki-index.md)|`wiki/index.md`]]: Đóng vai trò là danh mục nội dung chính, bắt buộc phải được cập nhật sau mỗi thao tác (operation).
-- [[Log vận hành (wiki-log.md)|`wiki/log.md`]]: Nhật ký vận hành chỉ ghi nối tiếp (append-only operation log).
+- [[Wiki Log|`wiki/log.md`]]: Nhật ký vận hành chỉ ghi nối tiếp (append-only operation log).
 - `outputs/`: Thư mục chứa các báo cáo được sinh ra, bài thuyết trình, và kết quả kiểm tra lỗi (`lint`).
 
 Người dùng có thể sử dụng [[Obsidian]] làm giao diện hiển thị và điều hướng [[LLM Wiki]] bằng cách mở trực tiếp thư mục `wiki/` dưới dạng một [[VaultFS|vault]].

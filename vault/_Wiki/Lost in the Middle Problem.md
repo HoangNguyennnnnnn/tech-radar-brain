@@ -23,7 +23,7 @@ Vấn đề này đặc biệt liên quan đến các phương pháp như [[Cach
 *   Làm suy yếu hiệu quả của việc mở rộng cửa sổ ngữ cảnh, vì việc tăng độ dài ngữ cảnh không nhất thiết dẫn đến việc sử dụng thông tin tốt hơn.
 
 **Mối quan hệ với các vấn đề khác:**
-Lost in the Middle Problem có thể kết hợp với [[Attention Dilution]] để làm giảm chất lượng phản hồi của LLM trong các ngữ cảnh dài, ngay cả khi không có [[Information Loss (Compilation)]] ban đầu.
+Lost in the Middle Problem có thể kết hợp với [[Attention Dilution]] để làm giảm chất lượng phản hồi của LLM trong các ngữ cảnh dài, ngay cả khi không có [[Compilation Gap]] ban đầu.
 
 **Liên quan:** [[Cache-Augmented Generation (CAG)]], [[Full-context KV cache inference]], [[Large Language Model]], [[Attention Dilution]].
 

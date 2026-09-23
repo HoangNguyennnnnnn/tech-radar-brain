@@ -60,5 +60,5 @@ ECC cung cấp khả năng tương thích với nhiều IDE và công cụ dòng
 
 ## Liên quan
 - [[Claude Code]]
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[LLM Agents & Frameworks]]

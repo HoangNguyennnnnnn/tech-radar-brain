@@ -18,6 +18,6 @@ Các mô hình xác suất sử dụng kỹ thuật xác suất và thống kê 
 - [[Probabilistic Models]]
 - [[Non-neural Network AI and Alternative Approaches]]
 - [[Large Language Model]]
-- [[AI without networks]]
+- [[Applications of Network-free AI]]
 - [[Symbolic Artificial Intelligence]]
 - [[Non-neural network AI]]

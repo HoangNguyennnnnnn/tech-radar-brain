@@ -1,18 +1,22 @@
 ---
-source_count: 2
-sources: ["2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut"]
+type: note
+source_count: 1
+sources:
+- 2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-07-26'
-summary: "AutoGPT là nền tảng AI Agent tự trị nổi tiếng, cung cấp giao diện low-code/no-code để thiết kế và vận hành các luồng tự động hóa phức tạp."
-aliases: []
+updated: '2026-09-23'
+summary: AutoGPT là nền tảng AI Agent tự trị nổi tiếng, cung cấp giao diện low-code/no-code
+  để thiết kế và vận hành các luồng tự động hóa phức tạp.
+aliases:
+- AutoGPT Platform
+- Nền tảng AutoGPT
 ---
 
 # AutoGPT (Platform)
 
-**AutoGPT** (bởi Significant-Gravitas) là một trong những nền tảng [[AI Agent]] tự trị (Autonomous Agent) nổi tiếng nhất thế giới. Từ một dự án mã nguồn mở chạy bằng dòng lệnh vào đầu năm 2023, nó đã tiến hóa thành một **Nền tảng xây dựng Agent ([[AutoGPT Platform]])** hoàn chỉnh với giao diện trực quan (UI).
+**AutoGPT** (bởi Significant-Gravitas) là một trong những nền tảng [[AI Agent]] tự trị (Autonomous Agent) nổi tiếng nhất thế giới. Từ một dự án mã nguồn mở chạy bằng dòng lệnh vào đầu năm 2023, nó đã tiến hóa thành một **Nền tảng xây dựng Agent (AutoGPT)** hoàn chỉnh với giao diện trực quan (UI).
 
 ## Các thành phần chính của AutoGPT 2026
 1. **AutoGPT Frontend (Agent Builder):** Một giao diện kéo thả (low-code/no-code) cho phép bạn thiết kế các luồng tự động hóa (workflows) bằng cách nối các khối block lại với nhau (ví dụ: khối đọc Reddit -> khối tạo Video -> khối đăng bài).
@@ -22,7 +26,7 @@ aliases: []
 ## So sánh: AutoGPT vs. Second Brain
 AutoGPT và hệ thống của chúng ta đều hướng tới tự động hóa, nhưng đi theo 2 trường phái hoàn toàn khác biệt:
 
-| Tiêu chí | [[AutoGPT Platform]] | Second Brain (kèm [[Hermes Agent]]) |
+| Tiêu chí | AutoGPT | Second Brain (kèm [[Hermes Agent]]) |
 |---|---|---|
 | **Trải nghiệm** | Hướng tới Giao diện Kéo-thả (Visual Builder), phù hợp với người dùng thích xây luồng (pipeline) kiểu Zapier/Make. | Hướng tới "Code & Markdown-first". Mọi thứ nằm trong thư mục Vault của bạn, AI chạy ngầm và giao tiếp qua text. |
 | **Bản chất** | Một nền tảng tập trung (Platform) cài qua Docker, có Frontend/Backend phức tạp. | Phi tập trung, nhẹ nhàng. Dùng [[Obsidian (software)|Obsidian]] làm Frontend, GitHub Actions làm Backend. |
@@ -39,7 +43,7 @@ Nếu cần chạy các "dây chuyền" sản xuất nội dung khối lượng 
 - [[Sakana Fugu]]
 - [[Claude Code]]
 - [[A-RAG]]
-- [[AutoGPT Platform]]
+- AutoGPT
 - [[Thuật toán — Radar Concept Auto-Builder]]
 - [[Agentic System with Latent Context]]
 - [[Agentic RAG Taxonomy]]
@@ -68,3 +72,21 @@ Một dự án mã nguồn mở tiên phong trong việc xây dựng các [[AI A
 AutoGPT là một trong những dự án quan trọng nhất trong hệ sinh thái [[AI Agent]], thể hiện qua sức hút cực lớn trên GitHub với 185,000 stars (185k stars), 46,100 forks (46.1k forks) và 1.5k watchers. Dự án duy trì tốc độ phát triển ổn định với 8,719 commits và tổng cộng 108 bản phát hành (releases). Phiên bản mới nhất tính đến nay là `autogpt-platform-beta-v0.6.64`, được phát hành vào ngày 18 tháng 6 năm 2026.
 
 Về mặt kỹ thuật, mã nguồn của dự án chủ yếu được viết bằng ngôn ngữ Python (chiếm 68.9%), kết hợp với TypeScript (chiếm 29.5%) để xây dựng các thành phần giao diện và nền tảng. Về mặt pháp lý, các phần của kho lưu trữ nằm ngoài thư mục `autogpt_platform` được phân phối dưới giấy phép MIT License, cho phép cộng đồng tự do sử dụng và tùy biến. Dự án này đóng vai trò nền tảng cho các khái niệm về [[Agentic RAG]] và các hệ thống [[AI Agent]] tự vận hành.
+
+## Cập nhật [2026-09-23]
+
+Để duy trì hoạt động liên tục, **AutoGPT Server** cho phép các agent được kích hoạt tự động bởi các nguồn bên ngoài (external sources) và vận hành xuyên suốt. Các ví dụ điển hình về ứng dụng agent bao gồm:
+- Agent tự động nhận diện các chủ đề đang thịnh hành trên Reddit để tạo ra các video ngắn.
+- Agent tự động phiên mã các video YouTube nhằm xác định những câu trích dẫn có sức ảnh hưởng lớn và xuất bản chúng lên mạng xã hội.
+
+Để đảm bảo tính tương thích liền mạch giữa các hệ sinh thái [[AI Agent]], AutoGPT áp dụng tiêu chuẩn **Agent Protocol** được thiết lập bởi AI Engineer Foundation. Ngoài ra, công cụ **agbenchmark** được tích hợp sẵn trên PyPI nhằm thực hiện các đánh giá hiệu suất khách quan (objective performance evaluations) cho các agent được tạo ra.
+
+---
+
+## Liên quan
+- [[Antigravity]]
+- [[Sakana Fugu]]
+- [[Orca (ADE)]]
+- [[Claude Code]]
+- [[LLM Agents & Frameworks]]
+- [[AutoGPT (GitHub Stats and Installation)]]

@@ -6168,3 +6168,54 @@ orphan=0 broken=0 stale=0
 
 ## [2026-09-23] lint | 454 trang
 orphan=0 broken=0 stale=0
+
+## [2026-09-23] merge | LLM Wiki Context Window & Budget Control
+→ gộp vào [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]], redirect 3 link
+
+## [2026-09-23] update | Wiki Log
+→ merged (3 nguồn)
+
+## [2026-09-23] merge | Log vận hành (wiki-log.md)
+→ gộp vào [[Wiki Log]], redirect 7 link
+
+## [2026-09-23] update | Compilation Gap
+→ merged (1 nguồn)
+
+## [2026-09-23] merge | Information Loss (Compilation)
+→ gộp vào [[Compilation Gap]], redirect 19 link
+
+## [2026-09-23] update | Kiến trúc tìm kiếm (Architecture Search)
+→ merged (1 nguồn)
+
+## [2026-09-23] merge | Architecture Search (LCLM)
+→ gộp vào [[Kiến trúc tìm kiếm (Architecture Search)]], redirect 6 link
+
+## [2026-09-23] update | Adaptive Retrieval (MRL)
+→ merged (1 nguồn)
+
+## [2026-09-23] merge | Adaptive Retrieval and Classification
+→ gộp vào [[Adaptive Retrieval (MRL)]], redirect 7 link
+
+## [2026-09-23] update | AutoGPT
+→ merged (1 nguồn)
+
+## [2026-09-23] merge | AutoGPT Platform
+→ gộp vào [[AutoGPT]], redirect 17 link
+
+## [2026-09-23] update | Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5
+→ merged (1 nguồn)
+
+## [2026-09-23] merge | OpenHermes-2.5 Benchmark and Mathematical Word Problems
+→ gộp vào [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]], redirect 10 link
+
+## [2026-09-23] update | Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn
+→ merged (1 nguồn)
+
+## [2026-09-23] merge | Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases
+→ gộp vào [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]], redirect 4 link
+
+## [2026-09-23] merge | AI without networks
+→ gộp vào [[Applications of Network-free AI]], redirect 9 link
+
+## [2026-09-23] lint | 445 trang
+orphan=0 broken=0 stale=0

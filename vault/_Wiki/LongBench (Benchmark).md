@@ -29,4 +29,4 @@ LongBench cung cấp một bộ các tác vụ đa dạng để kiểm tra khả
 - [[LLM Serving]]
 - [[LCLM (Latent Context Language Models)]]
 - [[RULER (Benchmark)]]
-- [[Architecture Search (LCLM)]]
+- [[Kiến trúc tìm kiếm (Architecture Search)]]

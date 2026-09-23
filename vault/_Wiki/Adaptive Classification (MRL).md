@@ -24,5 +24,5 @@ Trên tập dữ liệu [[ImageNet Benchmark and Datasets|ImageNet-1K]], Adaptiv
 Adaptive Classification (MRL) là một ví dụ điển hình về cách [[Adaptive Deployment (MRL)]] có thể cải thiện hiệu suất của các hệ thống [[Machine Learning]] trong thực tế.
 
 ## Liên quan
-- [[Adaptive Retrieval and Classification]]
+- [[Adaptive Retrieval (MRL)]]
 - [[Adaptive Retrieval (MRL)]]

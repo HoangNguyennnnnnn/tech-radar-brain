@@ -40,6 +40,6 @@ với công thức entropy cụ thể là:
 \[ S(t) = -\sum_{i=1}^{n} w_i(x(t)) \log_2[w_i(x(t))] \]
 
 ## Liên quan
-- [[AI without networks]]
+- [[Applications of Network-free AI]]
 - [[Applications of Network-free AI]]
 - [[Hilbert Kernel Interpolator]]

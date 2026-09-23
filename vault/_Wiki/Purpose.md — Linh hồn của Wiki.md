@@ -18,6 +18,6 @@ File định nghĩa mục tiêu, phạm vi nghiên cứu và luận điểm cố
 - [[Raw sources]]
 - [[Wiki Index]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
-- [[Log vận hành (wiki-log.md)]]
+- [[Wiki Log]]
 - [[Công cụ và Thực thi LLM Wiki]]
 - [[Index (wiki-index.md)]]

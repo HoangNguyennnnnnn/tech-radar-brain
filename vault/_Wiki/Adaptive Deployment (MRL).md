@@ -25,4 +25,4 @@ Adaptive Deployment (MRL) là khả năng triển khai các [[Matryoshka Represe
 Adaptive Deployment (MRL) đảm bảo sự cân bằng gần tối ưu giữa độ chính xác và chi phí tính toán (accuracy-vs-compute trade-off), giúp các hệ thống [[AI Agent]] và [[Enterprise AI]] hoạt động hiệu quả hơn trong các tình huống thực tế với tài nguyên hạn chế.
 
 ## Liên quan
-- [[Adaptive Retrieval and Classification]]
+- [[Adaptive Retrieval (MRL)]]

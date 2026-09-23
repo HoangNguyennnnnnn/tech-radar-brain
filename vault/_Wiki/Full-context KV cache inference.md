@@ -22,10 +22,10 @@ Full-context KV cache inference là một phương pháp triển khai thực t�
 
 **Nhược điểm và Thách thức:**
 *   **[[Attention Dilution]]**: Khi số lượng [[Raw sources|tài liệu thô]] tăng lên (ví dụ: 80 tài liệu [[RepLiQA]] mỗi chủ đề), chất lượng của Full-context KV cache inference có thể suy giảm xuống dưới mức của [[Retrieval Augmented Generation]].
-*   **[[Information Loss (Compilation)]]**: Nếu tài liệu thô được biên dịch mù quáng thành wiki, thông tin quan trọng có thể bị mất một cách thảm khốc, dẫn đến hiệu suất kém nghiêm trọng. Đây là vấn đề chính mà [[Compilation Gap]] và [[WiCER]] tìm cách giải quyết.
+*   **[[Compilation Gap]]**: Nếu tài liệu thô được biên dịch mù quáng thành wiki, thông tin quan trọng có thể bị mất một cách thảm khốc, dẫn đến hiệu suất kém nghiêm trọng. Đây là vấn đề chính mà [[Compilation Gap]] và [[WiCER]] tìm cách giải quyết.
 *   **[[Lost in the Middle Problem]]**: Phương pháp này kế thừa vấn đề "mất giữa" khi thông tin quan trọng nằm ở giữa một ngữ cảnh quá dài, khiến LLM khó truy xuất.
 
-**Liên quan:** [[LLM Wiki Pattern by Andrej Karpathy]], [[Cache-Augmented Generation (CAG)]], [[KV Cache]], [[Retrieval Augmented Generation]], [[Attention Dilution]], [[Information Loss (Compilation)]], [[Compilation Gap]], [[WiCER]], [[Lost in the Middle Problem]], [[Policygenius (Corpus)]], [[RepLiQA]], [[Large Language Model]], [[Prompt engineering]].
+**Liên quan:** [[LLM Wiki Pattern by Andrej Karpathy]], [[Cache-Augmented Generation (CAG)]], [[KV Cache]], [[Retrieval Augmented Generation]], [[Attention Dilution]], [[Compilation Gap]], [[Compilation Gap]], [[WiCER]], [[Lost in the Middle Problem]], [[Policygenius (Corpus)]], [[RepLiQA]], [[Large Language Model]], [[Prompt engineering]].
 
 ## Liên quan
 - [[Embedding Cache]]

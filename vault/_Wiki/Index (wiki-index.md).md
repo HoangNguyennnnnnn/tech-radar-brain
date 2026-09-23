@@ -30,7 +30,7 @@ Khi thực hiện truy vấn ([[Ba thao tác cốt lõi trong LLM Wiki|Query]]),
 - [[LlamaIndex]]
 - [[CLAUDE.md (tệp quy tắc agent)|CLAUDE.md]]
 - [[Kiến trúc ba lớp LLM Wiki]]
-- [[Log vận hành (wiki-log.md)]]
+- [[Wiki Log]]
 - [[Wiki Index]]
 
 Tệp tin `index.md` trong LLM Wiki, hoạt động hiệu quả ở quy mô vừa phải mà không cần hạ tầng RAG dựa trên embedding.

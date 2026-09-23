@@ -26,4 +26,4 @@ Lưu trữ wiki dưới dạng kho lưu trữ git chứa các tệp markdown gi�
 - [[LLM Wiki Compiler]]
 - [[Obsidian (software)]]
 - [[Unix tools]]
-- [[Log vận hành (wiki-log.md)]]
+- [[Wiki Log]]

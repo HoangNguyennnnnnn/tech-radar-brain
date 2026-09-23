@@ -235,7 +235,7 @@ Auto-converted to Parquet Duplicate
 ## Liên quan
 - [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan]]
 - [[Cài đặt và Triển khai Hermes Agent]]
-- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
-- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
+- [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
+- [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
 - [[OpenClaw Migration]]
 - [[Hermes Agent Commands]]

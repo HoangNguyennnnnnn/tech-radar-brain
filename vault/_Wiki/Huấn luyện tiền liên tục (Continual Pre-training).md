@@ -30,7 +30,7 @@ Huấn luyện tiền liên tục (Continual Pre-training) giúp các [[LCLM (La
 - [[Post-Training Quantization]]
 - [[LCLM Architecture Search and Training Datasets]]
 - [[Huấn luyện và Quy trình Đào tạo LCLM]]
-- [[Architecture Search (LCLM)]]
+- [[Kiến trúc tìm kiếm (Architecture Search)]]
 - [[Nén mô hình ngôn ngữ lớn]]
 - [[Pooling method (LCLM)]]
 - [[Training-time correction (LLM)]]

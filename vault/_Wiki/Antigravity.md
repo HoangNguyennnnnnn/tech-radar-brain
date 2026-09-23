@@ -24,5 +24,5 @@ Khả năng tích hợp này cho phép kết nối trực tiếp cơ sở tri th
 
 ## Liên quan
 - [[RAG-MCP]]
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[Tong-quan-ve-MCP-Second-Brain]]

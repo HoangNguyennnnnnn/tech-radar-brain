@@ -37,5 +37,5 @@ Khoa học Information retrieval không chỉ giới hạn ở việc tìm kiế
 
 ## Liên quan
 - [[Ontology (information science)]]
-- [[Adaptive Retrieval and Classification]]
+- [[Adaptive Retrieval (MRL)]]
 - [[Bandit Learning and Sub-Query Decomposition for Retrieval]]

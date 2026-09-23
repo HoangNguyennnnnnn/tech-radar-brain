@@ -22,7 +22,7 @@ Các thực nghiệm trên tập CoQA và Synthetic Fictional Story benchmark ch
 Các biến thể kiến trúc và hiện tượng quá khớp cũng được ghi nhận qua các số liệu cụ thể:
 - **Biến thể ghép nối (Coupled variant with active LoRA)**: Đạt điểm CoQA $2.46$ và sụt giảm xuống $2.63$ trên bảng điểm Alpaca benchmark.
 - **Temp-LoRA**: Gặp hiện tượng quên thảm khốc ([[Catastrophic Forgetting]]), khiến điểm số trên benchmark GPQA sụt giảm nghiêm trọng xuống mức $0.51$ [[Catastrophic Forgetting]].
-- **Giới hạn dung lượng kênh truyền (Channel capacity limit)**: Xảy ra ở tỷ lệ nén $32\mathrm{x}$, khiến hiệu suất giảm mạnh xuống $2.87$ điểm. Ngược lại, ở tỷ lệ nén thấp hơn như $8\mathrm{x}$, điểm số đạt đỉnh ở mức $3.36$, trong khi tỷ lệ $16\mathrm{x}$ đạt $3.29$ điểm [[Information Loss (Compilation)]].
+- **Giới hạn dung lượng kênh truyền (Channel capacity limit)**: Xảy ra ở tỷ lệ nén $32\mathrm{x}$, khiến hiệu suất giảm mạnh xuống $2.87$ điểm. Ngược lại, ở tỷ lệ nén thấp hơn như $8\mathrm{x}$, điểm số đạt đỉnh ở mức $3.36$, trong khi tỷ lệ $16\mathrm{x}$ đạt $3.29$ điểm [[Compilation Gap]].
 
 ## Tác động của Dữ liệu Chính quy hóa ($N_Q$)
 Tầm quan trọng của việc lấy mẫu dữ liệu truy vấn ngẫu nhiên ($Q_{rnd}$) để chống lại sự suy giảm hiệu năng được thể hiện qua các chế độ huấn luyện:

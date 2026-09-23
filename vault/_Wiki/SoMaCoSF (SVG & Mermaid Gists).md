@@ -15,6 +15,6 @@ aliases: ["SoMaCoSF visual workflow", "Gist diagram publishing"]
 Thực hành hướng dẫn bot AI xuất bản các hình ảnh trực quan phát triển, gồm sơ đồ SVG và logic Mermaid lên Gists.
 
 ## Liên quan
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[Git Version Control for Wikis]]
 - [[Visualization & Output]]

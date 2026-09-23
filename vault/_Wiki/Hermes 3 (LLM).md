@@ -26,7 +26,7 @@ Xem hệ sinh thái: [[Hermes Agent]] · [[OpenHermes (Dataset)]].
 
 ## Liên quan
 - [[Cài đặt và Triển khai Hermes Agent]]
-- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
+- [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
 - [[OpenClaw Migration]]
 - [[Hermes Agent Commands]]
 - [[Llama 3.1 8B]]

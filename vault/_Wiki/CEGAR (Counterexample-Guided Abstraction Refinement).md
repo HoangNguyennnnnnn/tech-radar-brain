@@ -23,10 +23,10 @@ CEGAR (Counterexample-Guided Abstraction Refinement) là một kỹ thuật lặ
 **Ứng dụng trong AI:**
 Thuật toán [[WiCER]] được lấy cảm hứng trực tiếp từ CEGAR. Trong bối cảnh của [[WiCER]]:
 *   "Mô hình trừu tượng" là wiki đã biên dịch.
-*   "Phản ví dụ" là các truy vấn chẩn đoán mà wiki không thể trả lời chính xác do [[Information Loss (Compilation)]].
+*   "Phản ví dụ" là các truy vấn chẩn đoán mà wiki không thể trả lời chính xác do [[Compilation Gap]].
 *   "Tinh chỉnh" là quá trình [[Fact Pinning]] các sự kiện bị mất để đảm bảo chúng được bảo toàn trong các lần biên dịch tiếp theo, làm cho wiki chính xác hơn.
 
-**Liên quan:** [[WiCER]], [[Fact Pinning]], [[Information Loss (Compilation)]].
+**Liên quan:** [[WiCER]], [[Fact Pinning]], [[Compilation Gap]].
 
 ## Cập nhật [2026-07-23]
 

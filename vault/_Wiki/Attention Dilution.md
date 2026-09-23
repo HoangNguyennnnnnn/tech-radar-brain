@@ -28,6 +28,6 @@ Hiện tượng này đặc biệt liên quan đến các phương pháp như [[
 - [[Amortized Compression]]
 - [[Context Bottleneck]]
 - [[Hallucination (LLM)]]
-- [[Information Loss (Compilation)]]
+- [[Compilation Gap]]
 - [[LLM Serving]]
 - [[Nén mô hình ngôn ngữ lớn]]

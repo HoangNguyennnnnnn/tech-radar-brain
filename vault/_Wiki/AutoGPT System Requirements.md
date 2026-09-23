@@ -14,7 +14,7 @@ aliases: []
 
 Yêu cầu phần cứng, hệ điều hành và công cụ phần mềm tối thiểu để triển khai và vận hành hệ thống [[AutoGPT]].
 
-Để vận hành [[AutoGPT]], hệ thống phần cứng và phần mềm cần đáp ứng các tiêu chuẩn kỹ thuật cụ thể nhằm đảm bảo hiệu suất hoạt động ổn định của [[AutoGPT Platform]] và AutoGPT Server.
+Để vận hành [[AutoGPT]], hệ thống phần cứng và phần mềm cần đáp ứng các tiêu chuẩn kỹ thuật cụ thể nhằm đảm bảo hiệu suất hoạt động ổn định của [[AutoGPT]] và AutoGPT Server.
 
 ## Yêu cầu Phần cứng và Hệ điều hành
 

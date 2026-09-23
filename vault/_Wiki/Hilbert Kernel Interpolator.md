@@ -67,4 +67,4 @@ Có thể mở rộng bằng các biến đổi tọa độ $x \to \Phi(x)$ vớ
 - Ứng dụng Kiểm soát Tối ưu và Dự đoán Riemann Zeta
 - Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert
 - [[Hilbert Kernel Estimator và Khung sinh khối Không mạng]]
-- [[AI without networks]]
+- [[Applications of Network-free AI]]

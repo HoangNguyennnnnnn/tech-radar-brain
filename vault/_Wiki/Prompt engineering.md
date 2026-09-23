@@ -30,5 +30,5 @@ Cụ thể, context engineering quản lý các thành phần trọng yếu sau:
 - [[LLM Agents & Frameworks]]
 - [[LLM Agent and Tool Integration in LCLM]]
 - [[Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM]]
-- [[LLM Wiki Context Window & Budget Control]]
+- [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]]
 - [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]]

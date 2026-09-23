@@ -63,7 +63,7 @@ Bảng so sánh hiệu năng của các mô hình MRL tại các kích thước 
 
 ## Hệ thống Truy hồi và Phân loại Thích ứng (Adaptive Retrieval & Cascade)
 
-Kết hợp MRL với [[Adaptive Retrieval (MRL)|Adaptive Retrieval]] và phân loại thích ứng ([[Adaptive Classification (MRL)]]) cho phép hệ thống đạt được hiệu suất vượt trội. Hệ thống [[Adaptive Retrieval and Classification|truy hồi thích ứng]] sử dụng chiều lọc ngắn (shortlist dimension $D_s$) và chiều truy hồi đầy đủ ($D_r$). 
+Kết hợp MRL với [[Adaptive Retrieval (MRL)|Adaptive Retrieval]] và phân loại thích ứng ([[Adaptive Classification (MRL)]]) cho phép hệ thống đạt được hiệu suất vượt trội. Hệ thống [[Adaptive Retrieval (MRL)|truy hồi thích ứng]] sử dụng chiều lọc ngắn (shortlist dimension $D_s$) và chiều truy hồi đầy đủ ($D_r$). 
 
 - Trên [[ImageNet Benchmark and Datasets|ImageNet-1K]] ($1.3\text{M}$ mẫu database, $50\text{K}$ mẫu query), hệ thống [[Adaptive Retrieval (MRL)]] với $D_s = 16$ và $D_r = 2048$ đạt độ chính xác Top-1 tương đương tìm kiếm đơn nhịp (single-shot retrieval) với $d = 2048$, nhưng tiết kiệm khoảng $128\times$ chi phí FLOPs lý thuyết và tăng tốc độ thực tế lên tới $14\times$ wall-clock time.
 - Trên [[ImageNet Benchmark and Datasets|ImageNet-4K]] (~$4.2\text{M}$ mẫu database, ~$200\text{K}$ mẫu query qua $4202$ lớp), phương pháp mang lại tốc độ lý thuyết nhanh hơn $\sim 32\times$ và tốc độ thực tế nhanh hơn $\sim 6\times$. Chi phí tìm kiếm chính xác cho ImageNet-4K là $8.6\text{ GFLOPs}$ mỗi query (so với $2.6\text{ GFLOPs}$ của ResNet50 trên [[ImageNet Benchmark and Datasets|ImageNet-1K]]).

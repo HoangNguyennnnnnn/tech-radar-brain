@@ -18,5 +18,5 @@ Thư mục .brain đặt tại gốc dự án cung cấp bộ nhớ bền vững
 - [[A-MEM (Agentic Memory)]]
 - [[bhagyeshsp (Learning Sprints)]]
 - [[Mem0]]
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[Tong-quan-ve-MCP-Second-Brain]]

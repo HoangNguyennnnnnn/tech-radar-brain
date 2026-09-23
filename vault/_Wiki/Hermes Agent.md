@@ -45,6 +45,6 @@ Hệ thống cung cấp danh mục tài liệu *Tools & Toolsets* bao gồm hơn
 Bên cạnh đó, hệ thống hỗ trợ tính năng Lên lịch Cron (Cron Scheduling) cho phép thực thi các tác vụ theo lịch trình và gửi kết quả trực tiếp qua nền tảng nhắn tin. Các Tệp Ngữ cảnh (Context Files) giúp định hình mọi cuộc trò chuyện dựa trên ngữ cảnh của từng dự án cụ thể. Đặc biệt, cầu nối cộng đồng `HermesClaw` cho phép chạy đồng thời Hermes Agent và [[OpenClaw Migration|OpenClaw]] trên cùng một tài khoản WeChat.
 
 ## Liên quan
-- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
-- [[OpenHermes-2.5 Benchmark and Mathematical Word Problems]]
+- [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
+- [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
 - [[AI Agent]]

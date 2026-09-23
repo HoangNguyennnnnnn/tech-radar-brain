@@ -1,13 +1,18 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_220513147_Matryoshka"]
+sources:
+- 2026-07-23_220513147_Matryoshka
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Phương pháp tăng tốc truy hồi quy mô lớn bằng cách kết hợp rút gọn danh sách (shortlisting) và xếp hạng lại (re-ranking) dựa trên Matryoshka Representations."
-aliases: []
+updated: '2026-09-23'
+summary: Phương pháp tăng tốc truy hồi quy mô lớn bằng cách kết hợp rút gọn danh sách
+  (shortlisting) và xếp hạng lại (re-ranking) dựa trên Matryoshka Representations.
+aliases:
+- Adaptive Retrieval and Classification
+- Funnel Retrieval
+- Truy hồi thích ứng
 ---
 
 # Adaptive Retrieval (MRL)
@@ -28,7 +33,19 @@ Một triển khai đơn giản của phương pháp này có thể mang lại:
 Adaptive Retrieval (MRL) là một minh chứng rõ ràng về khả năng của [[Adaptive Deployment (MRL)]] trong việc cải thiện hiệu suất và hiệu quả của các hệ thống truy hồi trong các ứng dụng thực tế.
 
 ## Liên quan
-- [[Adaptive Retrieval and Classification]]
+- Adaptive Retrieval (MRL)
 - [[Modular RAG]]
 - [[Retrieval Augmented Generation]]
 - [[Adaptive Classification (MRL)]]
+
+## Cập nhật [2026-09-23]
+
+Tóm tắt một dòng: Các phương pháp truy hồi và phân loại thích ứng dựa trên [[Matryoshka Representation Learning (MRL)]] giúp tối ưu hiệu năng thông qua cơ chế lọc ngắn (shortlisting) và phễu (funnel).
+
+## Liên quan
+- [[Information retrieval]]
+- [[Retrieval & Search Performance Metrics]]
+- [[Matryoshka Representation Learning]]
+- [[Adaptive Deployment (MRL)]]
+- [[Adaptive Classification (MRL)]]
+- Adaptive Retrieval (MRL)

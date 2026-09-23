@@ -26,6 +26,6 @@ Các thí nghiệm thực nghiệm chuyên sâu được tiến hành trên sáu
 ## Liên quan
 - [[Memcached]]
 - [[Mem0]]
-- [[Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases]]
+- [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]]
 - [[samflipppy (.brain folder)]]
 - [[Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)]]

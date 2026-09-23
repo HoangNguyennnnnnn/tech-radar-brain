@@ -50,5 +50,5 @@ Tuy nhiên, tài liệu câu hỏi thường gặp (FAQ) chính thức xác nh�
 
 ## Liên quan
 - [[Frontier LLMs]]
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[AutoGPT]]

@@ -21,5 +21,5 @@ AgentShield là giải pháp bảo mật phân phối qua gói npm `ecc-agentshi
 Khi phát hiện các vấn đề nghiêm trọng, công cụ sẽ trả về mã thoát (exit code) bằng 2 nhằm đóng vai trò làm build gate ngăn chặn việc triển khai mã không an toàn. Đặc biệt, khi sử dụng cờ `--opus`, AgentShield sẽ khởi chạy đường ống (pipeline) gồm ba tác nhân Claude Opus 4.6 hoạt động theo mô hình đội đỏ / đội xanh / kiểm toán viên (`red-team/blue-team/auditor`) để kiểm tra an ninh toàn diện.
 
 ## Liên quan
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[Claude Code]]

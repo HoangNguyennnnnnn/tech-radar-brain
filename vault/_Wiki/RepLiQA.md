@@ -23,9 +23,9 @@ RepLiQA là một bộ benchmark QA (Question Answering) được giới thiệu
 *   **[[Raw sources|Tài liệu thô]]:** Các tài liệu trong RepLiQA là tài liệu thô, chưa được biên tập hay biên dịch trước, làm cho nó trở thành một môi trường thử nghiệm lý tưởng cho các vấn đề như [[Compilation Gap]].
 
 **Vai trò trong nghiên cứu WiCER:**
-RepLiQA được sử dụng làm môi trường thử nghiệm chính để đánh giá [[Compilation Gap]] và hiệu quả của thuật toán [[WiCER]]. Nó giúp định lượng khi nào [[Full-context KV cache inference]] bắt đầu suy giảm chất lượng do [[Attention Dilution]] và khi nào biên dịch mù quáng dẫn đến [[Information Loss (Compilation)]] thảm khốc.
+RepLiQA được sử dụng làm môi trường thử nghiệm chính để đánh giá [[Compilation Gap]] và hiệu quả của thuật toán [[WiCER]]. Nó giúp định lượng khi nào [[Full-context KV cache inference]] bắt đầu suy giảm chất lượng do [[Attention Dilution]] và khi nào biên dịch mù quáng dẫn đến [[Compilation Gap]] thảm khốc.
 
-**Liên quan:** [[WiCER]], [[Compilation Gap]], [[Full-context KV cache inference]], [[Attention Dilution]], [[Information Loss (Compilation)]], [[Policygenius (Corpus)]], [[Large Language Model]].
+**Liên quan:** [[WiCER]], [[Compilation Gap]], [[Full-context KV cache inference]], [[Attention Dilution]], [[Compilation Gap]], [[Policygenius (Corpus)]], [[Large Language Model]].
 
 ## Liên quan
 - [[RULER (Benchmark)]]

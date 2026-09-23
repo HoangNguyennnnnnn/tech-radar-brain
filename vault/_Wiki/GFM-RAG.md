@@ -22,7 +22,7 @@ aliases: ["Graph Foundation Model for Graph Retrieval"]
 
 ## Cách thức hoạt động
 GFM-RAG được thiết kế để học các biểu diễn (representations) mạnh mẽ của các nút (nodes) và cạnh (edges) trong đồ thị, cho phép nó thực hiện truy xuất hiệu quả trên các đồ thị mới. Phương pháp này bao gồm:
-- Sử dụng các kỹ thuật [[Architecture Search (LCLM)]] hoặc các kiến trúc [[Transformer (deep learning)]] được điều chỉnh chuyên biệt cho dữ liệu đồ thị.
+- Sử dụng các kỹ thuật [[Kiến trúc tìm kiếm (Architecture Search)]] hoặc các kiến trúc [[Transformer (deep learning)]] được điều chỉnh chuyên biệt cho dữ liệu đồ thị.
 - Học cách ánh xạ các truy vấn ngôn ngữ tự nhiên trực tiếp vào các đường đi hoặc mẫu (patterns) trong đồ thị.
 - Tích hợp các kỹ thuật nền tảng như [[Personalized PageRank (PPR)]] hoặc [[Community Detection (GraphRAG)]] để hiểu sâu cấu trúc và mối quan hệ trong đồ thị.
 

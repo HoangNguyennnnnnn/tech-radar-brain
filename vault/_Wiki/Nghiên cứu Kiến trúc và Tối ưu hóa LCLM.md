@@ -20,5 +20,5 @@ Tổng hợp các kết quả thử nghiệm kiến trúc, pooling, window size,
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
 - [[Kiến trúc tìm kiếm (Architecture Search)]]
 - [[Pooling method (LCLM)]]
-- [[Architecture Search (LCLM)]]
+- [[Kiến trúc tìm kiếm (Architecture Search)]]
 - [[Huấn luyện và Quy trình Đào tạo LCLM]]

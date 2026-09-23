@@ -18,5 +18,5 @@ Các trình soạn thảo mã nguồn và công cụ dòng lệnh tích hợp [[
 - [[Cursor (Plan Mode)]]
 - [[Visualization & Output]]
 - [[AI Agent]]
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[LLM Agents & Frameworks]]

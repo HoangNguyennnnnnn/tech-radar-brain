@@ -116,7 +116,7 @@ $env:SB_VAULT_PATH="radar-vault"; uv run sb radar dedupe         # lệnh radar 
 - Python heredoc qua Git Bash làm hỏng `\n` trong chuỗi — sửa code bằng tool Edit/Write, không qua heredoc.
 
 ## 7. Trạng thái & việc còn mở (cập nhật 2026-09-19, đợt 4 "vault dễ query nhất")
-**Số đo hiện tại:** `sb eval qa` (40 câu = 22 cũ + 18 câu KHÓ `probe`) recall 87.5% @1 · 100% @3/@5/@8; `sb eval raw` (40 câu lấy từ CHỮ NGUỒN THÔ — không thiên vị self-test) nguyên văn hit@1 100% · nhớ mang máng 62,5% @1 / 85,0% @5; hạng
+**Số đo hiện tại:** `sb eval qa` (40 câu = 22 cũ + 18 câu KHÓ `probe`) recall 87.5% @1 · 100% @3/@5/@8; `sb eval raw` (40 câu lấy từ CHỮ NGUỒN THÔ — không thiên vị self-test) nguyên văn hit@1 100% · nhớ mang máng 60,0% @1 / 80,0% @5; hạng
 trang-gold đầu tiên @1 95.0% · MRR 0.971 (trước đợt 4: 80.0% · 0.870 — docs/eval/bench-name-bonus.md) ·
 `sb eval ragas` (2026-09-20, 20 câu, ĐÃ đo trên payload có ngân sách) answer_rate 1.00 · faithfulness 0.982 ·
 answer_relevancy 0.817 (= 88% trần 0.929) · context_precision 0.856 · context_recall 1.000 — cắt ngữ cảnh làm

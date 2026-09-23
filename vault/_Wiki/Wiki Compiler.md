@@ -33,7 +33,7 @@ Giống như mã nguồn đã được biên dịch thành file thực thi chạ
 ## Liên quan
 - [[llmwiki (Compiler và Hệ sinh thái)]]
 - [[Ingestion Process (LLM Wiki)]]
-- [[Log vận hành (wiki-log.md)]]
+- [[Wiki Log]]
 - [[Kiến trúc ba lớp LLM Wiki]]
 - [[LLM Wiki Compiler]]
 - [[Ba thao tác cốt lõi trong LLM Wiki]]
@@ -48,7 +48,7 @@ Giống như mã nguồn đã được biên dịch thành file thực thi chạ
 - [[Online WiCER]]
 - [[2WikiMultiHopQA (Benchmark)]]
 - [[Structured Knowledge Compilation]]
-- [[Information Loss (Compilation)]]
+- [[Compilation Gap]]
 - [[Full-context KV cache inference]]
 - [[Compilation Gap]]
 - [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]

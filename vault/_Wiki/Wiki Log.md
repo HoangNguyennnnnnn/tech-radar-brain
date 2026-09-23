@@ -1,13 +1,22 @@
 ---
-source_count: 2
-sources: ["2026-06-20_gist_LLM_Wiki_2", "2026-06-20_llm-wiki_GitHub"]
+type: concept
+source_count: 3
+sources:
+- 2026-06-20_gist_LLM_Wiki_2
+- 2026-06-20_llm-wiki_GitHub
+- 2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Tệp log.md lưu giữ nhật ký theo trình tự thời gian về các hoạt động nạp liệu, truy vấn và kiểm tra lint trong hệ thống LLM Wiki."
-aliases: ["log.md", "Nhật ký Wiki"]
+updated: '2026-09-23'
+summary: Tệp log.md lưu giữ nhật ký theo trình tự thời gian về các hoạt động nạp liệu,
+  truy vấn và kiểm tra lint trong hệ thống LLM Wiki.
+aliases:
+- log.md
+- Nhật ký Wiki
+- Log vận hành (wiki-log.md)
+- Append-only log
+- Nhật ký vận hành
 ---
 
 # Wiki Log
@@ -26,9 +35,17 @@ Mỗi mục nhật ký bắt đầu với tiền tố chuẩn `## [YYYY-MM-DD] a
 - [[Ba thao tác cốt lõi trong LLM Wiki]]
 - [[Index (wiki-index.md)]]
 - [[Unix tools]]
-- [[Log vận hành (wiki-log.md)]]
+- Wiki Log
 - [[LLM Wiki App (lucasastorian)]]
 - [[Awesome LLM Knowledge Bases]]
 - [[LLM Wiki App (lucasastorian)]]
 
 Tệp `log.md` là một bản ghi theo trình tự thời gian, chỉ thêm vào, về các hoạt động nạp liệu, truy vấn và kiểm tra lint trong LLM Wiki.
+
+## Cập nhật [2026-09-23]
+
+File ghi chép theo dạng tuần tự (append-only) mọi thay đổi, thao tác ingest, cập nhật trang và mâu thuẫn phát sinh trong wiki.
+
+`wiki/log.md` là tệp nhật ký ghi lại toàn bộ lịch sử thay đổi của hệ thống [[LLM Wiki Pattern by Andrej Karpathy]]. Mỗi dòng hoặc khối trong log lưu vết thời gian và chi tiết về các tệp nguồn được nạp, các trang wiki bị ảnh hưởng, cũng như các cảnh báo mâu thuẫn tri thức được phát hiện trong quá trình [[Ba thao tác cốt lõi trong LLM Wiki|Lint]]. File này cung cấp khả năng kiểm toán minh bạch cho toàn bộ hệ thống tri thức.
+
+Tệp log.md ghi lại lịch sử chuỗi thời gian append-only của mọi thao tác wiki gồm ingest, query và lint pass.

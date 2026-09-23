@@ -1,13 +1,17 @@
 ---
+type: note
 source_count: 1
-sources: ["2026-06-21_AI_without_networks"]
+sources:
+- 2026-06-21_AI_without_networks
 status: review
 tags:
 - type/note
-type: note
 updated: '2026-07-24'
-summary: "Applications of Network-free AI chứng minh phương pháp nội suy không tham số Hilbert Kernel có thể thay thế mạng nơ-ron trong các bài toán phức tạp."
-aliases: []
+summary: Applications of Network-free AI chứng minh phương pháp nội suy không tham
+  số Hilbert Kernel có thể thay thế mạng nơ-ron trong các bài toán phức tạp.
+aliases:
+- AI without networks
+- Non-neural network artificial intelligence
 ---
 
 # Applications of Network-free AI
@@ -49,5 +53,5 @@ Ba ứng dụng này bao phủ từ dữ liệu chuỗi thời gian thực nghi�
 - Ứng dụng Kiểm soát Tối ưu và Dự đoán Riemann Zeta
 - Động lực học Hành vi Tập thể và Mô hình Cá nhân Hilbert
 - [[Hilbert Kernel Estimator và Khung sinh khối Không mạng]]
-- [[AI without networks]]
+- Applications of Network-free AI
 - [[Non-neural network AI]]

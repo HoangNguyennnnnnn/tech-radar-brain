@@ -16,5 +16,5 @@ Chế độ Plan Mode trong Cursor được nhận định có nét tương đ�
 
 ## Liên quan
 - [[Công cụ và Thực thi LLM Wiki]]
-- [[AutoGPT Platform]]
+- [[AutoGPT]]
 - [[IDE & Viewers]]

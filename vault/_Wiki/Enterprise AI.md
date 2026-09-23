@@ -24,7 +24,7 @@ Enterprise AI (AI doanh nghiệp) đề cập đến việc triển khai và ứ
 ## Liên quan
 - [[Neo4j, Inc]]
 - [[Named entity recognition]]
-- [[Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases]]
+- [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]]
 - [[Symbolic AI]]
 - [[Genetic and Evolutionary Algorithms]]
 - [[Expert Systems]]

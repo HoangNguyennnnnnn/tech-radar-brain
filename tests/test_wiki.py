@@ -177,6 +177,29 @@ def test_search_boosts_page_whose_SOURCE_matches_query(tmp_path: Path):
     assert got["Trang từ nguồn"] > 0 and got["Trang khác"] == 0
 
 
+def test_source_bonus_cache_follows_edited_source(tmp_path: Path):
+    # Thống kê BM25 của tập nguồn được CACHE (đo: +45ms/câu nếu dựng lại mỗi lượt). Cache phải
+    # theo mtime — sửa nguồn thì lượt sau thấy chữ MỚI, không trả kết quả của bản cũ.
+    import os
+
+    from secondbrain.wiki.retrieval import _source_bonus
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    raw = inbox / "paper.md"
+    raw.write_text("---\ntags: []\n---\n# Paper\n\nNội dung ban đầu về đóng gói.\n",
+                   encoding="utf-8")
+    _page(tmp_path, "Trang từ nguồn", "Diễn giải tiếng Việt.", sources=["paper"])
+    pages = list(wiki.iter_wiki_pages(tmp_path))
+    q = wiki._tok("SIMD-aware weight packing NEON")
+    assert _source_bonus(tmp_path, pages, q) == [0.0]           # chưa có chữ đó trong nguồn
+
+    raw.write_text("---\ntags: []\n---\n# Paper\n\nSIMD-aware weight packing ARM NEON.\n",
+                   encoding="utf-8")
+    os.utime(raw, (raw.stat().st_atime, raw.stat().st_mtime + 2))   # mtime chắc chắn khác
+    assert _source_bonus(tmp_path, pages, q)[0] > 0              # cache tự làm mới theo mtime
+
+
 def test_search_recency_prior_is_mild(tmp_path: Path):
     # Hai trang liên quan NGANG nhau (cùng thân bài) → trang cập nhật MỚI hơn xếp trên.
     _page(tmp_path, "RAG bản cũ", "Kỹ thuật retrieval augmented generation.", updated="2025-01-01")

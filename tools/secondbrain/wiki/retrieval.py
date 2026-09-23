@@ -23,7 +23,15 @@ from .base import (
 from .ledger import _ledger_key, _resolve_source_cite
 from .pages import _alias_map, safe_title, title_resolver
 from .privacy import is_sensitive_note
-from .text import _bm25_scores, _norm_name, _page_age_days, _recency_score, _tok, coverage_label
+from .text import (
+    _bm25_prep,
+    _bm25_scores,
+    _norm_name,
+    _page_age_days,
+    _recency_score,
+    _tok,
+    coverage_label,
+)
 
 _MENTION = 0.5          # sàn title_bonus khi query nhắc ĐỦ tên/alias trang (× title_weight)
 _BODY_BUDGET = 12_000   # ký tự thân trang trả về mỗi lượt query (~3.7k token) — xem query_context
@@ -149,9 +157,11 @@ def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str]) -> l
     ca hụt đều kiểu "câu này nằm trong abstract paper, không nằm trên trang".
 
     CHỈ quét nguồn ĐANG ĐƯỢC TRÍCH (`sources` của trang) → vault cá nhân ~70 file; radar-vault ghi
-    nguồn trong thân chứ không ở `sources` nên tập này rỗng, không tốn gì. Cache theo mtime.
+    nguồn trong thân chứ không ở `sources` nên tập này rỗng, không tốn gì. Thống kê BM25 của tập
+    nguồn được cache theo VÂN TAY (slug, mtime) — đo: +45ms/câu nếu dựng lại mỗi lượt (224k token),
+    còn ~3ms khi cache trúng; nguồn đổi/thêm → vân tay đổi → tự dựng lại.
     """
-    from .ledger import _resolve_source_cite, cite_slug
+    from .ledger import cite_slug
 
     cited: dict[str, list[int]] = {}
     for i, p in enumerate(pages):
@@ -160,20 +170,10 @@ def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str]) -> l
     out = [0.0] * len(pages)
     if not cited or not q_terms:
         return out
-    slugs, docs = [], []
-    for slug in cited:
-        path = _resolve_source_cite(vault, slug)
-        if path is None or wiki_dir(vault).resolve() in path.resolve().parents:
-            continue
-        try:
-            body = _raw_tokens(path)
-        except OSError:
-            continue
-        slugs.append(slug)
-        docs.append(body)
-    if not docs:
+    slugs, prep = _source_corpus(vault, tuple(cited))
+    if not slugs:
         return out
-    scores = _bm25_scores(docs, q_terms)
+    scores = _bm25_scores([], q_terms, prep=prep)
     hi = max(scores)
     if hi <= 0:
         return out
@@ -186,6 +186,45 @@ def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str]) -> l
 
 
 _RAW_TOK_CACHE: dict[tuple[str, float], list[str]] = {}
+_SRC_PATH_CACHE: dict[tuple[str, str], Path | None] = {}
+_SRC_PREP_CACHE: dict[tuple, tuple[list[str], dict]] = {}
+
+
+def _source_corpus(vault: str | Path, slugs: tuple[str, ...]) -> tuple[list[str], dict]:
+    """(slug đọc được, thống kê BM25) của tập note thô — cache theo vân tay (slug, mtime).
+
+    Tách khỏi `_source_bonus` vì phần ĐẮT là dựng tf/idf trên toàn corpus, KHÔNG phụ thuộc query:
+    dựng 1 lần rồi mọi query sau chỉ tra từ điển. Vân tay gồm mtime nên sửa/thêm nguồn là tự mới.
+    """
+    from .ledger import _resolve_source_cite
+
+    wd = wiki_dir(vault).resolve()
+    paths: list[tuple[str, Path]] = []
+    for slug in slugs:
+        key = (str(vault), slug)
+        if key not in _SRC_PATH_CACHE:
+            path = _resolve_source_cite(vault, slug)
+            _SRC_PATH_CACHE[key] = None if path is None or wd in path.resolve().parents else path
+        if (path := _SRC_PATH_CACHE[key]) is not None:
+            paths.append((slug, path))
+    fp: list[tuple[str, float]] = []
+    for slug, path in paths:
+        try:
+            fp.append((slug, path.stat().st_mtime))
+        except OSError:
+            _SRC_PATH_CACHE.pop((str(vault), slug), None)   # file đã xoá/đổi tên → quên đường dẫn
+    key_fp = tuple(sorted(fp))
+    if key_fp not in _SRC_PREP_CACHE:
+        _SRC_PREP_CACHE.clear()                  # chỉ giữ vân tay mới nhất của vault đang dùng
+        ok, docs = [], []
+        for slug, path in paths:
+            try:
+                docs.append(_raw_tokens(path))
+            except OSError:
+                continue
+            ok.append(slug)
+        _SRC_PREP_CACHE[key_fp] = (ok, _bm25_prep(docs) if docs else {})
+    return _SRC_PREP_CACHE[key_fp]
 
 
 def _raw_tokens(path: Path) -> list[str]:

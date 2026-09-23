@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import contextlib
 import datetime
 import re
 from pathlib import Path
@@ -44,6 +45,84 @@ def index_path(vault: str | Path) -> Path:
 
 def log_path(vault: str | Path) -> Path:
     return meta_dir(vault) / "log.md"
+
+
+def lock_path(vault: str | Path) -> Path:
+    return meta_dir(vault) / ".write.lock"
+
+
+_LOCK_DEPTH: dict[str, int] = {}     # tái nhập TRONG cùng tiến trình (merge_page → write_page…)
+
+
+@contextlib.contextmanager
+def vault_lock(vault: str | Path, *, timeout: float = 10.0, stale: float = 60.0):
+    """Khoá GHI cấp vault, hiệu lực LIÊN TIẾN TRÌNH — bọc cả chuỗi đọc-sửa-ghi của một trang.
+
+    Điểm yếu #9: MCP là mặt phẳng ĐA CLIENT (Claude Code · Antigravity · Cursor) trên cùng 1 vault,
+    lại còn `scripts/nightly.ps1` chạy `repair --apply`. Hai bên cùng `wiki_update` một trang thì
+    bên ghi sau ĐÈ mất phần bổ sung của bên kia, âm thầm. Khoá này tuần tự hoá chúng.
+
+    Cơ chế: tạo file khoá bằng `O_CREAT|O_EXCL` (nguyên tử trên cả Windows/POSIX, không cần dep).
+    · Khoá cũ hơn `stale` giây ⇒ chủ khoá đã chết (Ctrl+C, crash) → giành lấy, không treo mãi.
+    · Chờ quá `timeout` ⇒ `TimeoutError` để caller báo lỗi cho agent thử lại — KHÔNG ghi đè bừa.
+    · Tái nhập trong cùng tiến trình chỉ tăng bộ đếm (các primitive gọi lồng nhau).
+    """
+    import os
+    import time
+
+    key = str(Path(vault).resolve())
+    if _LOCK_DEPTH.get(key):
+        _LOCK_DEPTH[key] += 1
+        try:
+            yield
+        finally:
+            _LOCK_DEPTH[key] -= 1
+        return
+    path = lock_path(vault)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    deadline = time.monotonic() + timeout
+    while True:
+        try:
+            fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.write(fd, f"{os.getpid()} {datetime.datetime.now().isoformat()}".encode())
+            os.close(fd)
+            break
+        except FileExistsError:
+            try:
+                age = time.time() - path.stat().st_mtime
+            except OSError:
+                continue                      # chủ khoá vừa nhả giữa lúc ta xem → thử lại ngay
+            if age > stale:
+                path.unlink(missing_ok=True)  # khoá mồ côi (tiến trình chết) → giành
+                continue
+            if time.monotonic() > deadline:
+                raise TimeoutError(
+                    f"vault đang bị tiến trình khác ghi ({path.read_text(errors='ignore')[:60]}) "
+                    f"— chờ {timeout:g}s không được; thử lại sau"
+                ) from None
+            time.sleep(0.05)
+    _LOCK_DEPTH[key] = 1
+    try:
+        yield
+    finally:
+        _LOCK_DEPTH.pop(key, None)
+        path.unlink(missing_ok=True)
+
+
+def locked_write(fn):
+    """Decorator: chạy hàm ghi trong `vault_lock` (đối số ĐẦU TIÊN phải là vault).
+
+    Dùng cho cả hàm ghi vật lý (`write_page`) lẫn primitive ĐỌC-SỬA-GHI (`save_page`/`merge_page`/
+    `supersede_claim`) — khoá tái nhập nên lồng nhau vô hại, mà chuỗi đọc-sửa-ghi vẫn nguyên khối.
+    """
+    import functools
+
+    @functools.wraps(fn)
+    def wrapper(vault, *args, **kwargs):
+        with vault_lock(vault):
+            return fn(vault, *args, **kwargs)
+
+    return wrapper
 
 
 def iter_wiki_pages(vault: str | Path) -> list[Note]:

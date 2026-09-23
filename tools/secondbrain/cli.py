@@ -1407,7 +1407,13 @@ def main() -> None:
             stream.reconfigure(encoding="utf-8")
         except (AttributeError, ValueError):
             pass
-    app()
+    try:
+        app()
+    except TimeoutError as e:
+        # Khoá ghi vault (client MCP khác / nightly đang ghi) — đây là tình huống DỰ KIẾN,
+        # in câu tiếng Việt cho người dùng non-tech thay vì traceback.
+        console.print(f"[yellow]⏳ {e}[/]")
+        raise typer.Exit(code=75) from None      # 75 = EX_TEMPFAIL: thử lại được
 
 
 if __name__ == "__main__":

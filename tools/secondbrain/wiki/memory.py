@@ -15,6 +15,7 @@ from .base import (
     deeplink,
     deeplink_target,
     iter_wiki_pages,
+    locked_write,
     log_event,
     sibling_vaults,
     wiki_dir,
@@ -68,6 +69,7 @@ def _shouty_title(title: str) -> bool:
         sum(c.isupper() for c in letters) / len(letters) > 0.8
 
 
+@locked_write
 def save_page(
     vault: str | Path, title: str, body: str, *,
     sources: list[str] | None = None, aliases: list[str] | None = None,
@@ -183,6 +185,7 @@ def _novel_blocks(existing_body: str, addition: str, *, contain: float = 0.82) -
     return "\n\n".join(kept)
 
 
+@locked_write
 def merge_page(
     vault: str | Path,
     title: str,
@@ -248,6 +251,7 @@ def merge_page(
     return {"page": str(page_file), "action": action, "title": title}
 
 
+@locked_write
 def supersede_claim(
     vault: str | Path, title: str, old_claim: str, new_claim: str,
     *, sources: list[str] | None = None,

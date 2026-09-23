@@ -1242,6 +1242,55 @@ def test_lint_flags_source_changed_after_ingest(tmp_path: Path):
     assert out and out[0].startswith("P ← paper") and "đã đổi sau lần nạp" in out[0]
 
 
+def test_vault_lock_blocks_other_process_and_steals_stale(tmp_path: Path):
+    # Điểm yếu #9: MCP là mặt phẳng ĐA CLIENT trên cùng 1 vault + nightly repair → hai bên cùng
+    # ghi một trang thì bên sau ĐÈ mất phần của bên trước, âm thầm. Khoá tuần tự hoá chuỗi ghi.
+    import os
+    import time
+
+    import pytest
+    from secondbrain.wiki.base import lock_path, vault_lock
+
+    lp = lock_path(tmp_path)
+    lp.parent.mkdir(parents=True, exist_ok=True)
+    lp.write_text("99999 tiến-trình-khác", encoding="utf-8")   # giả lập client khác đang giữ khoá
+    t0 = time.perf_counter()
+    with pytest.raises(TimeoutError):
+        with vault_lock(tmp_path, timeout=0.2):
+            pass
+    assert time.perf_counter() - t0 < 5                        # phải BÁO LỖI nhanh, không treo
+
+    # Khoá MỒ CÔI (tiến trình chết giữa đường) không được treo vault vĩnh viễn → giành sau `stale`.
+    os.utime(lp, (time.time() - 600, time.time() - 600))
+    with vault_lock(tmp_path, timeout=0.2, stale=60):
+        assert lp.exists()
+        with vault_lock(tmp_path, timeout=0.2):                # tái nhập trong cùng tiến trình
+            pass
+        assert lp.exists()                                     # lối ra trong cùng KHÔNG nhả khoá
+    assert not lp.exists()                                     # ra khỏi khối ngoài mới nhả
+
+
+def test_page_write_holds_lock_so_concurrent_writer_fails_fast(tmp_path: Path):
+    # Đường ghi thật (`write_page`) phải nắm khoá: client khác đang ghi thì lượt này báo lỗi thay
+    # vì lặng lẽ ghi đè. Chứng minh bằng cách chiếm khoá trước rồi gọi save_page.
+    import pytest
+    from secondbrain.wiki.base import lock_path
+
+    lp = lock_path(tmp_path)
+    lp.parent.mkdir(parents=True, exist_ok=True)
+    lp.write_text("99999 client-khác", encoding="utf-8")
+    import secondbrain.wiki.base as wb
+
+    orig = wb.vault_lock
+    try:                     # timeout mặc định 10s → rút ngắn cho test khỏi chờ
+        wb.vault_lock = lambda v, **kw: orig(v, timeout=0.2, stale=kw.get("stale", 60))
+        with pytest.raises(TimeoutError):
+            wiki.save_page(tmp_path, "Trang mới", "nội dung")
+    finally:
+        wb.vault_lock = orig
+    assert not (tmp_path / "_Wiki" / "Trang mới.md").exists()   # KHÔNG ghi gì khi chưa có khoá
+
+
 def test_lint_flags_measurement_number_absent_from_sources(tmp_path: Path):
     # Điểm yếu #4/#8: fact-check bằng LLM phải TẮT (gắn cờ nhầm synthesis hợp lệ), nhưng một CON SỐ
     # thì kiểm được máy móc: số đo trên trang phải có trong nguồn trang đang trích.

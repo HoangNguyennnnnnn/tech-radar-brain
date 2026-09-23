@@ -15,6 +15,7 @@ from .base import (
     all_notes_outside_wiki,
     index_path,
     iter_wiki_pages,
+    locked_write,
     log_event,
     wiki_dir,
 )
@@ -310,6 +311,7 @@ def sanitize_latex_math(body: str) -> str:
     return "".join(_fix(p) if i % 2 else p for i, p in enumerate(parts))
 
 
+@locked_write
 def write_page(
     vault: str | Path,
     title: str,

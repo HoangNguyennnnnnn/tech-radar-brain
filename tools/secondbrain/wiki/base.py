@@ -51,10 +51,12 @@ def iter_wiki_pages(vault: str | Path) -> list[Note]:
     wd = wiki_dir(vault)
     if not wd.exists():
         return []
-    md = meta_dir(vault).resolve()
+    # So sánh trên đường dẫn TƯƠNG ĐỐI (rglob luôn trả path dựng từ chính `wd`) thay vì
+    # `p.resolve()`: resolve gọi syscall realpath cho TỪNG trang — 454 lần/câu query, ~10% thời
+    # gian một lượt search.
     return [
         load_note(p) for p in sorted(wd.rglob("*.md"))
-        if md not in p.resolve().parents
+        if meta_dir(vault).name not in p.relative_to(wd).parts
     ]
 
 

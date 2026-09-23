@@ -81,3 +81,29 @@ def test_save_note_keeps_field_order_with_type_first(tmp_path):
     assert [ln.split(":")[0] for ln in head if not ln.startswith("-")] == [
         "type", "tags", "updated", "aliases"]
     assert load_note(p).meta["aliases"] == ["X"]
+
+
+def test_fast_yaml_loader_parses_same_as_default(tmp_path: Path):
+    # `load_note` dùng CSafeLoader (libyaml) cho nhanh — phải cho ra ĐÚNG kết quả của loader
+    # thuần Python mà `python-frontmatter` dùng mặc định, kể cả ngày/list/unicode/chuỗi nhiều dòng.
+    import frontmatter
+
+    tricky = (
+        "---\n"
+        "type: concept\n"
+        "updated: 2026-09-23\n"
+        "tags: [type/concept, chủ-đề/AI]\n"
+        'aliases: ["Mô hình ngôn ngữ", "大規模言語モデル"]\n'
+        "source_count: 3\n"
+        "verified: true\n"
+        "summary: >-\n"
+        "  Câu tóm tắt trải\n"
+        "  nhiều dòng.\n"
+        "---\n"
+        "Thân trang có [[Liên kết]].\n"
+    )
+    p = _write(tmp_path, "tricky.md", tricky)
+    fast = vault_io.load_note(p)
+    plain = frontmatter.load(str(p))
+    assert fast.meta == dict(plain.metadata)
+    assert fast.body == plain.content

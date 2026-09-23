@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 import frontmatter
+import yaml
 
 # Schema chuẩn (xem CLAUDE.md mục Quy ước)
 REQUIRED_FIELDS = ("created", "tags", "status", "confidence")
@@ -51,8 +52,26 @@ class Note:
         return [m.strip() for m in _WIKILINK_RE.findall(self.body)]
 
 
+class _FastYAMLHandler(frontmatter.default_handlers.YAMLHandler):
+    """Parse frontmatter bằng loader C của libyaml (cùng ngữ nghĩa SafeLoader, nhanh hơn nhiều).
+
+    `python-frontmatter` mặc định dùng `yaml.SafeLoader` thuần Python. Profile `sb wiki search`
+    trên vault 454 trang: YAML parse chiếm ~1/4 thời gian mỗi câu query vì mỗi lượt đọc lại
+    toàn bộ trang. Máy không có libyaml → tự rơi về SafeLoader cũ.
+    """
+
+    _LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+    def load(self, fm: str, **kwargs: object) -> object:
+        kwargs.setdefault("Loader", self._LOADER)
+        return yaml.load(fm, **kwargs)  # type: ignore[arg-type]
+
+
+_FAST_YAML = _FastYAMLHandler()
+
+
 def load_note(path: str | Path) -> Note:
-    post = frontmatter.load(str(path))
+    post = frontmatter.load(str(path), handler=_FAST_YAML)
     return Note(path=Path(path), meta=dict(post.metadata), body=post.content)
 
 

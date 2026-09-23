@@ -120,6 +120,13 @@ def test_tok_cjk_emits_bigrams_for_bm25(tmp_path: Path):
     assert "モデ" in toks and "デル" in toks               # bigram
     assert all(len(t) >= 1 for t in toks)
 
+    # Tối ưu tốc độ: CHỈ soi CJK 1 lần/chuỗi rồi mới soi từng từ. Câu TRỘN phải giữ nguyên hành vi
+    # — từ CJK vẫn có bigram, từ Latin thì không (nếu không sẽ nở token rác cho mọi vault Việt/Anh).
+    mixed = wiki._tok("evaluate 言語モデル benchmark")
+    assert "モデ" in mixed and "言語モデル" in mixed
+    assert not any(t in mixed for t in ("ev", "va", "be", "en"))
+    assert "モデ" not in wiki._tok("evaluate benchmark only latin")
+
 
 def test_search_finds_japanese_page(tmp_path: Path):
     """End-to-end: query katakana khớp trang qua BM25 bigram (không cần embedding chuẩn)."""

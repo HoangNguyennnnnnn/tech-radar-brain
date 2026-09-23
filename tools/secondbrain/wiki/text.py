@@ -26,13 +26,15 @@ _STOP = set(
 
 # ── search (BM25 + cosine hybrid) ─────────────────────────────────────────────
 
+_CJK_RE = re.compile("[ぁ-ヿ㐀-鿿豈-﫿ｦ-ﾝ가-힣]")
+
+
 def _has_cjk(s: str) -> bool:
-    """Có chữ CJK (Nhật/Trung/Hàn) — dùng để bổ sung bigram cho BM25 (CJK không có dấu cách)."""
-    return any(
-        "ぁ" <= c <= "ヿ" or "㐀" <= c <= "鿿" or "豈" <= c <= "﫿"
-        or "ｦ" <= c <= "ﾝ" or "가" <= c <= "힣"
-        for c in s
-    )
+    """Có chữ CJK (Nhật/Trung/Hàn) — dùng để bổ sung bigram cho BM25 (CJK không có dấu cách).
+
+    Regex (quét ở tầng C) thay cho `any(... for c in s)`: profile `search` cho thấy vòng lặp
+    Python này ngốn ~40% thời gian một câu query (2,4 triệu lần gọi/12 câu trên vault 454 trang)."""
+    return _CJK_RE.search(s) is not None
 
 
 def _tok(text: str) -> list[str]:
@@ -40,10 +42,11 @@ def _tok(text: str) -> list[str]:
     # CJK KHÔNG có dấu cách → 1 câu = 1 token khổng lồ → BM25 vô dụng. Thêm BIGRAM ký tự cho
     # run CJK (言語モデル → 言語/語モ/モデ/デル) để khớp sub-term (kỹ thuật BM25 chuẩn cho CJK).
     toks: list[str] = []
+    cjk = _has_cjk(text)                 # 1 lần/CHUỖI: vault Việt/Anh khỏi soi CJK từng từ
     for w in re.findall(r"\w+", text.lower()):
         if len(w) > 1 and w not in _STOP:
             toks.append(w)
-        if _has_cjk(w) and len(w) >= 2:
+        if cjk and len(w) >= 2 and _has_cjk(w):
             toks.extend(w[i:i + 2] for i in range(len(w) - 1))
     return toks
 

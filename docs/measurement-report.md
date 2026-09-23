@@ -10,7 +10,7 @@
 |---|---|---|---|
 | Tỷ lệ tái sử dụng kiến thức (trang có link) | 100.0% | > 70% | ✅ |
 | Retrieval recall@5 (self-test) | 99.1% | > 80% | ✅ |
-| Search latency (median) | 1272 ms | < 1000 ms | ⚠️ |
+| Search latency (median) | 739 ms | < 1000 ms | ✅ |
 | Tỷ lệ orphan (cô lập) | 0.0% | thấp | — |
 | Broken links / mâu thuẫn | 0 / 0 | 0 | ✅ |
 

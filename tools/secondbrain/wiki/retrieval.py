@@ -149,7 +149,8 @@ def _name_bonus(q_terms: list[str], names: list[list[str]]) -> list[float]:
                 _MENTION if said.intersection(ts) else 0.0) for ts in toks]
 
 
-def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str]) -> list[float]:
+def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str],
+                  query: str = "") -> list[float]:
     """Thưởng theo PROVENANCE: query khớp NỘI DUNG NGUỒN THÔ → nâng trang biên dịch từ nguồn đó.
 
     Vì sao: trang wiki là bản ĐÃ NẤU — chữ trong paper thường không còn nguyên trên trang. Đo thật
@@ -170,28 +171,44 @@ def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str]) -> l
     out = [0.0] * len(pages)
     if not cited or not q_terms:
         return out
-    slugs, prep = _source_corpus(vault, tuple(cited))
+    slugs, prep, texts = _source_corpus(vault, tuple(cited))
     if not slugs:
         return out
+    quote = _norm_quote(query) if len(query) >= _QUOTE_MIN_CHARS and len(q_terms) >= 6 else ""
     scores = _bm25_scores([], q_terms, prep=prep)
     hi = max(scores)
-    if hi <= 0:
+    if hi <= 0 and not quote:
         return out
-    for slug, sc in zip(slugs, scores, strict=False):
+    for j, slug in enumerate(slugs):
+        sc = scores[j] / hi if hi > 0 else 0.0     # chuẩn hoá [0,1]
+        if quote and quote in texts[j]:
+            sc = _QUOTE                            # câu hỏi nằm NGUYÊN VĂN trong nguồn
         if sc <= 0:
             continue
         for i in cited[slug]:
-            out[i] = max(out[i], sc / hi)          # chuẩn hoá [0,1]; trang nhiều nguồn lấy max
+            out[i] = max(out[i], sc)               # trang nhiều nguồn lấy nguồn khớp nhất
     return out
 
 
-_RAW_TOK_CACHE: dict[tuple[str, float], list[str]] = {}
+_QUOTE = 3.0             # nhân với source_weight (0.25) ⇒ +0.75 điểm, đủ lật trang "đúng chủ đề"
+_QUOTE_MIN_CHARS = 40    # cụm ngắn ('PagedAttention') trùng nguyên văn là thường → không tính
+_WS_RE = re.compile(r"\s+")
+
+
+def _norm_quote(text: str) -> str:
+    """Chuẩn hoá để so TRÙNG NGUYÊN VĂN: thường hoá + gộp mọi khoảng trắng về 1 dấu cách."""
+    return _WS_RE.sub(" ", text.lower()).strip()
+
+
+_RAW_TOK_CACHE: dict[tuple[str, float], str] = {}
 _SRC_PATH_CACHE: dict[tuple[str, str], Path | None] = {}
-_SRC_PREP_CACHE: dict[tuple, tuple[list[str], dict]] = {}
+_SRC_PREP_CACHE: dict[tuple, tuple[list[str], dict, list[str]]] = {}
 
 
-def _source_corpus(vault: str | Path, slugs: tuple[str, ...]) -> tuple[list[str], dict]:
-    """(slug đọc được, thống kê BM25) của tập note thô — cache theo vân tay (slug, mtime).
+def _source_corpus(
+    vault: str | Path, slugs: tuple[str, ...]
+) -> tuple[list[str], dict, list[str]]:
+    """(slug đọc được, thống kê BM25, nguyên văn đã chuẩn hoá) — cache theo vân tay (slug, mtime).
 
     Tách khỏi `_source_bonus` vì phần ĐẮT là dựng tf/idf trên toàn corpus, KHÔNG phụ thuộc query:
     dựng 1 lần rồi mọi query sau chỉ tra từ điển. Vân tay gồm mtime nên sửa/thêm nguồn là tự mới.
@@ -216,23 +233,28 @@ def _source_corpus(vault: str | Path, slugs: tuple[str, ...]) -> tuple[list[str]
     key_fp = tuple(sorted(fp))
     if key_fp not in _SRC_PREP_CACHE:
         _SRC_PREP_CACHE.clear()                  # chỉ giữ vân tay mới nhất của vault đang dùng
-        ok, docs = [], []
+        ok, docs, texts = [], [], []
         for slug, path in paths:
             try:
-                docs.append(_raw_tokens(path))
+                text = _raw_text(path)
             except OSError:
                 continue
             ok.append(slug)
-        _SRC_PREP_CACHE[key_fp] = (ok, _bm25_prep(docs) if docs else {})
+            texts.append(text)
+            docs.append(_tok(text))
+        _SRC_PREP_CACHE[key_fp] = (ok, _bm25_prep(docs) if docs else {}, texts)
     return _SRC_PREP_CACHE[key_fp]
 
 
-def _raw_tokens(path: Path) -> list[str]:
-    """Token của note thô, cache theo (đường dẫn, mtime) — mỗi query khỏi đọc lại vài MB."""
+def _raw_text(path: Path) -> str:
+    """Nguyên văn note thô đã chuẩn hoá để so trùng, cache theo (đường dẫn, mtime).
+
+    `_tok` chỉ lấy `\\w+` và thường hoá nên token sinh từ bản chuẩn hoá y hệt bản gốc — giữ 1 bản
+    là đủ cho cả BM25 lẫn so-trùng-nguyên-văn (vài MB/vault, khỏi đọc lại mỗi query)."""
     key = (str(path), path.stat().st_mtime)
     if key not in _RAW_TOK_CACHE:
         _RAW_TOK_CACHE.clear() if len(_RAW_TOK_CACHE) > 4000 else None
-        _RAW_TOK_CACHE[key] = _tok(path.read_text(encoding="utf-8", errors="ignore"))
+        _RAW_TOK_CACHE[key] = _norm_quote(path.read_text(encoding="utf-8", errors="ignore"))
     return _RAW_TOK_CACHE[key]
 
 
@@ -413,7 +435,7 @@ def search(
 
     # Precision: khớp TÊN = tín hiệu "đúng trang" mạnh. Tên ⊂ docs BM25 ⟹ bonus>0 kéo theo bm25>0.
     title_bonus = _name_bonus(q_terms, [_names(p) for p in pages])
-    sb = _source_bonus(vault, pages, q_terms) if source_weight > 0 else [0.0] * n
+    sb = _source_bonus(vault, pages, q_terms, query) if source_weight > 0 else [0.0] * n
     today = datetime.date.today()
     rec = [_recency_score(_page_age_days(p, today)) for p in pages]
 

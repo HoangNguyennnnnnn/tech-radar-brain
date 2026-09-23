@@ -160,8 +160,40 @@ def raw_probes(vault: str | Path, *, n: int = 40, seed: int = 0) -> list[dict]:
         cands.sort(key=len, reverse=True)
         out.append({"question": cands[len(cands) // 2], "gold_notes": gold,
                     "type": "raw-probe", "source": raw.title})
+    # Hai note thô TRÙNG nội dung (cùng bài capture 2 lần) sinh ra CÙNG một câu hỏi → câu đó bị
+    # tính 2 lần, làm lệch tỷ lệ. Gộp: giữ 1 câu, hợp nhất gold của mọi nguồn sinh ra nó.
+    uniq: dict[str, dict] = {}
+    for pr in out:
+        if (cur := uniq.get(pr["question"])) is None:
+            uniq[pr["question"]] = pr
+        else:
+            cur["gold_notes"] = sorted({*cur["gold_notes"], *pr["gold_notes"]})
+            cur["source"] = f"{cur['source']} +{pr['source']}"
+    out = list(uniq.values())
     random.Random(seed).shuffle(out)
     return out[:n]
+
+
+def blur_probe(question: str, *, seed: int = 0, keep: float = 0.65) -> str:
+    """Biến câu NGUYÊN VĂN thành câu 'nhớ mang máng': giữ ~`keep` số từ, đúng thứ tự.
+
+    Cần thiết để thước đo KHÔNG tự giải bài của mình: truy hồi có thưởng TRÍCH NGUYÊN VĂN
+    (`_source_bonus`), mà probe lại cắt nguyên si từ nguồn → hỏi nguyên văn thì gần như luôn trúng,
+    không nói lên gì về câu hỏi thật. Bản mờ giữ nội dung nhưng phá thế 'khớp chuỗi'.
+    """
+    import random
+
+    words = question.split()
+    kept = words
+    for rate in (keep, 0.8, 0.9):       # câu ít từ nội dung → nới tay, ĐỪNG trả lại câu nguyên văn
+        rnd = random.Random(f"{seed}:{question}")
+        cand = [w for w in words if rnd.random() < rate]
+        if len(_tok(" ".join(cand))) >= 6:
+            kept = cand
+            break
+    if " ".join(kept) in question and len(kept) > 2:
+        kept.pop(len(kept) // 2)        # chỉ bỏ ở ĐẦU/CUỐI ⇒ vẫn là chuỗi con → bỏ thêm 1 từ GIỮA
+    return " ".join(kept)
 
 
 def raw_probe_report(vault: str | Path, *, n: int = 40, ks: tuple[int, ...] = KS) -> str:
@@ -171,26 +203,33 @@ def raw_probe_report(vault: str | Path, *, n: int = 40, ks: tuple[int, ...] = KS
     probes = raw_probes(vault, n=n)
     if not probes:
         return "# Recall — câu hỏi từ NGUỒN\n\n(không có note thô nào được trang wiki trích)\n"
+    blurred = [{**p, "question": blur_probe(p["question"])} for p in probes]
     with vault_snapshot(vault) as snap:
         s = retrieval_scores(snap, probes, ks)
-    rows = s["rows"]
+        sb = retrieval_scores(snap, blurred, ks)
+    rows, rows_b = s["rows"], sb["rows"]
 
-    def mean(k: int, key: str = "hit") -> str:
-        return f"{sum(r[key][k] for r in rows) / len(rows):.1%}"
+    def mean(rs: list[dict], k: int, key: str = "hit") -> str:
+        return f"{sum(r[key][k] for r in rs) / len(rs):.1%}"
 
-    gold_of = {p["question"]: p["gold_notes"] for p in probes}
-    miss = sorted((r for r in rows if r["hit"][5] < 1), key=lambda r: r["hit"][5])
+    gold_of = {p["question"]: p["gold_notes"] for p in blurred}
+    miss = sorted((r for r in rows_b if r["hit"][5] < 1), key=lambda r: r["hit"][5])
     return "\n".join([
         "# Recall@k — câu hỏi lấy từ CHỮ CỦA NGUỒN (chống thiên vị self-test)", "",
         f"> `sb eval raw` · {datetime.date.today().isoformat()} · {s['n']} câu · 0 LLM. Gold ="
         " trang có `sources` trỏ note thô đó. Khác `eval qa`: câu hỏi KHÔNG sinh từ trang wiki,"
         " nên đo được 'nhớ chữ trong paper → tìm ra trang đã biên dịch'.", "",
+        "> **Hai chế độ hỏi.** *Nguyên văn* = dán y hệt câu trong nguồn (truy hồi có thưởng"
+        " trích-nguyên-văn nên gần như luôn trúng — chính vì thế con số này KHÔNG dùng để khoe"
+        " chất lượng chung). *Nhớ mang máng* = bỏ bớt ~35% số từ, giữ thứ tự → phá thế khớp chuỗi,"
+        " đây mới là số đo ca khó.", "",
         "| k | " + " | ".join(str(k) for k in ks) + " |",
         "|---" * (len(ks) + 1) + "|",
-        "| hit (trúng ≥1 trang gold) | " + " | ".join(mean(k) for k in ks) + " |",
-        "| recall (đủ mọi trang cùng nguồn) | "
-        + " | ".join(mean(k, "recall") for k in ks) + " |", "",
-        f"## {len(miss)} câu hụt ở k=5", "",
+        "| hit — hỏi NGUYÊN VĂN | " + " | ".join(mean(rows, k) for k in ks) + " |",
+        "| **hit — nhớ MANG MÁNG** | " + " | ".join(mean(rows_b, k) for k in ks) + " |",
+        "| recall (đủ mọi trang cùng nguồn) — mang máng | "
+        + " | ".join(mean(rows_b, k, "recall") for k in ks) + " |", "",
+        f"## {len(miss)} câu hụt ở k=5 (chế độ nhớ mang máng)", "",
         *(f"- `{r['question'][:110]}…` → gold {gold_of.get(r['question'], [])[:2]}"
           f" · top {r['top'][:2]}" for r in miss[:15]),
     ]) + "\n"

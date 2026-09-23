@@ -177,6 +177,34 @@ def test_search_boosts_page_whose_SOURCE_matches_query(tmp_path: Path):
     assert got["Trang từ nguồn"] > 0 and got["Trang khác"] == 0
 
 
+def test_search_verbatim_quote_from_source_beats_topical_page(tmp_path: Path):
+    # "Tôi nhớ đã đọc CÂU NÀY ở đâu đó" — dán nguyên văn 1 câu trong nguồn. Trùng nguyên văn là
+    # bằng chứng provenance gần như chắc chắn nên phải thắng trang chỉ ĐÚNG CHỦ ĐỀ (giàu từ khoá).
+    from secondbrain.wiki.retrieval import _source_bonus
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    quote = "Atomic Memory gives agents runtime memory that is searchable and correctable."
+    (inbox / "blog.md").write_text(f"---\ntags: []\n---\n# Blog\n\n{quote}\n", encoding="utf-8")
+    _page(tmp_path, "Trang biên dịch từ blog", "Ghi chép lại ý chính bằng tiếng Việt.",
+          sources=["blog"])
+    _page(tmp_path, "Bộ nhớ agent", "memory memory agents runtime searchable correctable memory "
+                                    "agents memory runtime searchable correctable agents memory.")
+    wiki.rebuild_index(tmp_path)
+
+    hits = wiki.search(tmp_path, quote, k=5, use_vector=False)
+    assert hits and hits[0].title == "Trang biên dịch từ blog"
+    pages = list(wiki.iter_wiki_pages(tmp_path))
+    bonus = dict(zip([p.title for p in pages],
+                     _source_bonus(tmp_path, pages, wiki._tok(quote), quote), strict=False))
+    assert bonus["Trang biên dịch từ blog"] > 1.0     # thưởng TRÍCH NGUYÊN VĂN, không phải BM25
+
+    # Cụm NGẮN trùng nguyên văn là chuyện thường ngày → KHÔNG được coi là trích dẫn.
+    short = "Atomic Memory"
+    b2 = _source_bonus(tmp_path, pages, wiki._tok(short), short)
+    assert max(b2) <= 1.0
+
+
 def test_source_bonus_cache_follows_edited_source(tmp_path: Path):
     # Thống kê BM25 của tập nguồn được CACHE (đo: +45ms/câu nếu dựng lại mỗi lượt). Cache phải
     # theo mtime — sửa nguồn thì lượt sau thấy chữ MỚI, không trả kết quả của bản cũ.

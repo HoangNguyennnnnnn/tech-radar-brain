@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
+sources:
+- 2026-07-23_260609659_LCLM-ContextCompression
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Quá trình thực thi LLM với ngữ cảnh dài, đối mặt với thách thức về KV Cache và vấn đề Lost in the Middle."
-aliases: ["Long-Context LLM Inference"]
+updated: '2026-09-20'
+summary: Quá trình thực thi LLM với ngữ cảnh dài, đối mặt với thách thức về KV Cache
+  và vấn đề Lost in the Middle.
+aliases:
+- Long-Context LLM Inference
 ---
 
 # Long-Context Language Model Inference
@@ -27,6 +30,7 @@ Long-Context Language Model Inference là quá trình chạy các [[Large Langua
 Các giải pháp này nhằm mục đích cải thiện hiệu quả và khả năng của [[Large Language Model]]s trong việc xử lý các ngữ cảnh dài, vượt qua các hạn chế của [[Full-context KV cache inference]].
 
 ## Liên quan
+- [[PagedAttention]]
 - [[Embedding Cache]]
 - [[Prompt engineering]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]

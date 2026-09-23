@@ -1,11 +1,12 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-07-23_260507068_WiCER"]
+sources:
+- 2026-07-23_260507068_WiCER
 status: draft
 tags:
 - type/concept
-updated: '2026-09-19'
+updated: '2026-09-20'
 summary: Tập hợp các kỹ thuật như PagedAttention và lượng tử hóa nhằm cải thiện hiệu
   suất, bộ nhớ và tốc độ của KV Cache trong suy luận LLM.
 aliases: []
@@ -27,6 +28,7 @@ Quản lý [[KV Cache]] hiệu quả là rất quan trọng để triển khai c
 **Liên quan:** [[KV Cache]], [[Large Language Model]], [[Full-context KV cache inference]], [[KV Cache Sharing and Disaggregation]], [[LLM Serving]], [[Transformer (deep learning)]].
 
 ## Liên quan
+- [[PagedAttention]]
 - [[Post-Training Quantization]]
 - [[GPTQ]]
 - [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]

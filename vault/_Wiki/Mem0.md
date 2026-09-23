@@ -1,14 +1,16 @@
 ---
+type: concept
 aliases:
 - Mem0
 source_count: 2
-sources: ["2026-06-21_250419413_Mem0_Building_Production-Ready"]
+sources:
+- 2026-06-21_250419413_Mem0_Building_Production-Ready
 status: review
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Hệ thống quản lý bộ nhớ thông minh giúp cải thiện hiệu năng LLM thông qua tối ưu hóa độ trễ, chi phí token và tích hợp Knowledge Graph."
+updated: '2026-09-20'
+summary: Hệ thống quản lý bộ nhớ thông minh giúp cải thiện hiệu năng LLM thông qua
+  tối ưu hóa độ trễ, chi phí token và tích hợp Knowledge Graph.
 ---
 
 # Mem0

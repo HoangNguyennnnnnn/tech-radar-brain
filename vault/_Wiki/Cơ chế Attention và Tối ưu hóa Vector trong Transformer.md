@@ -1,13 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
+sources:
+- 2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn
 status: draft
 summary: Giải thích cách tính toán vector, ma trận Attention, Grouped-Query Attention
   và các tối ưu hóa phần cứng GPU.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-26'
+updated: '2026-09-21'
 aliases: []
 ---
 
@@ -32,6 +33,7 @@ Chi phí tính toán của cơ chế attention tăng theo bậc toàn phương $
 | **Mistral 7B** | 32 | 8 | [[Grouped-Query Attention]] |
 
 ## Liên quan
+- [[KV-outer Sparse Attention]]
 - [[Attention Is All You Need]]
 - [[Embedding Cache]]
 - [[Context Bottleneck]]

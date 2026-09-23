@@ -5058,3 +5058,43 @@ orphan=0 broken=1 stale=0
 
 ## [2026-09-20] lint | 450 trang
 orphan=0 broken=0 stale=0
+
+## [2026-09-20] query | AWQ
+
+## [2026-09-20] update | AWQ (Activation-aware Weight Quantization)
+→ merged (1 nguồn)
+
+## [2026-09-20] evolve | AWQ (Activation-aware Weight Quantization)
+→ nối LLMLingua, Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM, Qwen3-4B-Instruct-2507
+
+## [2026-09-20] update | AWQ hay GPTQ — chọn mặc định cho model mới
+→ merged (0 nguồn)
+
+## [2026-09-20] evolve | AWQ hay GPTQ — chọn mặc định cho model mới
+→ nối Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM, Optimal Brain Quantization (OBQ), Qwen3-4B-Instruct-2507
+
+## [2026-09-20] save | PagedAttention
+→ [[PagedAttention]] (created)
+
+## [2026-09-20] evolve | PagedAttention
+→ nối vLLM, KV Cache Optimization, KV Cache Sharing and Disaggregation
+
+## [2026-09-20] save | PagedAttention
+→ REPLACE [[PagedAttention]]
+
+## [2026-09-20] evolve | PagedAttention
+→ nối Context Bottleneck, Mem0, Long-Context Language Model Inference
+
+## [2026-09-21] save | MiniMax Sparse Attention
+→ [[MiniMax Sparse Attention]] (created)
+
+## [2026-09-21] save | Huấn luyện Indexer trong Sparse Attention
+→ [[Huấn luyện Indexer trong Sparse Attention]] (created)
+
+## [2026-09-21] save | KV-outer Sparse Attention
+→ [[KV-outer Sparse Attention]] (created)
+
+## [2026-09-21] evolve | KV-outer Sparse Attention
+→ nối Cơ chế Attention và Tối ưu hóa Vector trong Transformer, Huấn luyện Indexer trong Sparse Attention
+
+## [2026-09-23] repair | 1 trang · gỡ 0 file lạ

@@ -1,11 +1,12 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
+sources:
+- 2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn
 status: draft
 tags:
 - type/concept
-updated: '2026-09-19'
+updated: '2026-09-20'
 summary: Chi tiết về các thuật toán mã hóa token, biểu diễn vector và cơ chế self-attention
   trong kiến trúc Transformer.
 aliases:
@@ -18,6 +19,8 @@ aliases:
 Chi tiết về các thuật toán mã hóa token (BPE), kích thước từ vựng, biểu diễn vector (hidden size, positional encoding) và cơ chế self-attention trong Transformer.
 
 ## Liên quan
+- [[AWQ hay GPTQ — chọn mặc định cho model mới]]
+- [[AWQ (Activation-aware Weight Quantization)]]
 - [[Post-Training Quantization]]
 - [[Transformer (deep learning)]]
 - [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]

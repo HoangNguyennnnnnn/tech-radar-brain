@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Phương pháp nén ngữ cảnh dài cho LLM thông qua kỹ thuật extractive pruning để loại bỏ các token dư thừa dựa trên lý thuyết thông tin."
+updated: '2026-09-20'
+summary: Phương pháp nén ngữ cảnh dài cho LLM thông qua kỹ thuật extractive pruning
+  để loại bỏ các token dư thừa dựa trên lý thuyết thông tin.
 aliases: []
 ---
 

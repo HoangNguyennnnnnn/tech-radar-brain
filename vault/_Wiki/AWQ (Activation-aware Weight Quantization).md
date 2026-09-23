@@ -11,7 +11,9 @@ aliases:
 - AWQ
 - Activation-aware Weight Quantization
 - Lượng tử hoá trọng số theo activation
-summary: "Lượng tử hoá chỉ-trọng-số cho LLM: bảo vệ ~1% kênh nổi bật chọn theo activation bằng co giãn theo kênh, không backprop — tổng quát hơn GPTQ, kèm TinyChat 3,2–3,3× tốc độ."
+summary: 'Lượng tử hoá chỉ-trọng-số cho LLM: bảo vệ ~1% kênh nổi bật chọn theo activation
+  bằng co giãn theo kênh, không backprop — tổng quát hơn GPTQ, kèm TinyChat 3,2–3,3×
+  tốc độ.'
 ---
 
 # AWQ (Activation-aware Weight Quantization)
@@ -60,7 +62,22 @@ INT4-g128 AWQ cũng dẫn (vd L2-7B 5,60 vs GPTQ 5,69 · 65B 3,62 vs 3,66). Tác
 W4A16 tiết kiệm ~4× bộ nhớ nhưng phải giải nén trong vòng lặp tính toán mới nhanh. Phân tích trên Llama-7B/RTX 4090: sinh 20 token mất 310 ms trong khi đọc prompt 200 token chỉ 10 ms → **giai đoạn sinh là cổ chai và bị chặn bởi băng thông bộ nhớ** (arithmetic intensity ≈ 1 ở FP16, so với ngưỡng 165 của GPU). Vì vậy lượng tử hoá *chỉ trọng số* mới hiệu quả cho on-device. TinyChat dùng giải nén on-the-fly, kernel fusion và **SIMD-aware weight packing** (ARM NEON 128-bit) → **3,2–3,3× nhanh hơn** FP16 trên GPU desktop/laptop/mobile, và chạy được Llama-2-70B trên GPU di động.
 
 ## Liên quan
+- [[Qwen3-4B-Instruct-2507]]
+- [[Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM]]
 - [[AWQ hay GPTQ — chọn mặc định cho model mới]] — ghi chú quyết định của chủ nhân vault
 - [[GPTQ]] — hướng đối chiếu chính: dùng thông tin bậc hai (Hessian) + cập nhật bù sai số
 - [[Post-Training Quantization]] — họ phương pháp chứa cả hai
 - [[Nén mô hình ngôn ngữ lớn]] — bức tranh chung: lượng tử hoá, tỉa, chưng cất
+
+## Cập nhật [2026-09-20]
+
+## Tối ưu hiện thực (Implementation): Luồng dữ liệu và RMSNorm Fusion
+
+Khi triển khai AWQ thực tế trên GPU (như TinyChat, vLLM), luồng dữ liệu được tối ưu cực kỳ khôn ngoan bằng cách tận dụng kiến trúc Pre-Norm (RMSNorm đứng trước lớp Linear):
+
+1. **Fusion hệ số tỉ lệ ($1/s$) vào RMSNorm:** Việc chia dữ liệu đầu vào cho $s$ để cân bằng lại không được tính toán rời rạc lúc chạy. Thay vào đó, nó được **hợp nhất (fuse) từ trước** vào thẳng trọng số $\gamma$ của lớp RMSNorm ($\gamma' = \gamma / s$). Nhờ đó, thao tác chia $s$ tốn **0 chi phí (zero-overhead)** trong lúc suy luận.
+2. **Luồng dữ liệu phần cứng (Vòng đời của 1 Layer):**
+   - **(1) Đọc từ VRAM:** Bốc Activation $X$ (FP16) và trọng số RMSNorm $\gamma'$ (FP16) từ VRAM lên.
+   - **(2) RMSNorm:** Tính toán chuẩn hóa ngay trên lõi xử lý, sinh ra $X_{norm}$ (FP16).
+   - **(3) Linear Layer (Giải nén On-the-fly):** GPU dùng kỹ thuật Tiling bốc từng khối trọng số **INT4** từ VRAM lên SRAM. Tại đây, giải nén nó thành **FP16**, nhân với khối $X_{norm}$ tương ứng, cộng dồn kết quả. Ngay sau khi nhân xong, mảnh trọng số FP16 đó bị xóa ngay khỏi SRAM để nhường chỗ bốc khối INT4 tiếp theo.
+   - **(4) Ghi về VRAM:** Sau khi cộng dồn toàn bộ, kết quả cuối cùng (Output FP16) được ghi trả lại về kho VRAM, sẵn sàng làm Input cho Layer tiếp theo.

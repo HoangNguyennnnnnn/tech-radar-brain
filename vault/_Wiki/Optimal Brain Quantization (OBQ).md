@@ -6,8 +6,9 @@ aliases:
 - Approximate Second-Order Information
 tags:
 - type/concept
-sources: ["2026-09-19_arxiv_221017323_GPTQ_Accurate_Post-Training_Qu"]
-updated: '2026-09-19'
+sources:
+- 2026-09-19_arxiv_221017323_GPTQ_Accurate_Post-Training_Qu
+updated: '2026-09-20'
 status: draft
 source_count: 1
 summary: 'Lượng tử hoá lớp-theo-lớp dựa trên Hessian 2XXᵀ (mở rộng Optimal Brain Surgeon):
@@ -47,6 +48,7 @@ lượng tử mọi hàng theo cùng thứ tự cột, cập nhật lười theo
 pháp tương đương, 3-bit GPTQ nhỉnh hơn [GPTQ paper](https://arxiv.org/abs/2210.17323).
 
 ## Liên quan
+- [[AWQ hay GPTQ — chọn mặc định cho model mới]]
 - [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
 - [[GPTQ]] — mở rộng OBQ lên quy mô LLM
 - [[Post-Training Quantization]]

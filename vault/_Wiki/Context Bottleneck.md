@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Hạn chế về chi phí tính toán quadratic của Attention và KV Cache lớn, gây khó khăn khi triển khai LLM với ngữ cảnh dài."
+updated: '2026-09-20'
+summary: Hạn chế về chi phí tính toán quadratic của Attention và KV Cache lớn, gây
+  khó khăn khi triển khai LLM với ngữ cảnh dài.
 aliases: []
 ---
 
@@ -26,6 +28,7 @@ Context Bottleneck là một thách thức lớn trong việc triển khai các 
 [[Latent Context Compilation]] đề xuất một giải pháp bằng cách chắt lọc các ngữ cảnh dài thành các [[Buffer Tokens]] nhỏ gọn, không trạng thái và có thể di động. Điều này giúp giảm đáng kể độ dài đầu vào thực tế mà mô hình cần xử lý, từ đó giảm chi phí tính toán và bộ nhớ liên quan đến [[KV Cache]], khắc phục Context Bottleneck.
 
 ## Liên quan
+- [[PagedAttention]]
 - [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
 - [[Prompt engineering]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]

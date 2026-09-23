@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260507068_WiCER"]
+sources:
+- 2026-07-23_260507068_WiCER
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Các kỹ thuật chia sẻ, kết hợp và phân phối KV Cache trên nhiều yêu cầu và máy móc nhằm tối ưu hóa tài nguyên và hiệu suất cho LLM Serving."
+updated: '2026-09-20'
+summary: Các kỹ thuật chia sẻ, kết hợp và phân phối KV Cache trên nhiều yêu cầu và
+  máy móc nhằm tối ưu hóa tài nguyên và hiệu suất cho LLM Serving.
 aliases: []
 ---
 
@@ -29,6 +31,7 @@ Các kỹ thuật này nhằm mục đích cải thiện hiệu quả sử dụn
 **Liên quan:** [[KV Cache]], [[KV Cache Optimization]], [[Large Language Model]], [[LLM Serving]].
 
 ## Liên quan
+- [[PagedAttention]]
 - [[In praise of memcached blog post]]
 - [[Memcached]]
 - [[Embedding Cache]]

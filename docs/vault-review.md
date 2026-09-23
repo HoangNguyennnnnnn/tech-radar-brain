@@ -154,6 +154,28 @@ trùng giữa các lô (chủ đề mới giờ vào index ngay) · parser radar
 - ⚠️ Lần chạy đầu sau đợt này, radar-vault phải **embed lại 1.361 trang (~7 phút)** vì văn bản embed đã đổi ở đợt
   4 (thêm tên + summary). Một lần duy nhất, nightly gánh.
 
+**Đợt 7 (2026-09-23) — soát 3 paper Gemini 3.1 Pro nạp + đo ĐỘ PHỦ nguồn:**
+- Kiểm chứng thủ công: nguồn thô CÓ THẬT là toàn văn (PagedAttention 67 KB `fulltext: true`, MiniMax 66,9 KB) và
+  mọi số Gemini kể đều khớp nguyên văn nguồn (20,4–38,2% · 55% beam search · 28,4× compute · 14,2× prefill ·
+  109B). 4 trang mới tuân đúng quy ước mới: `sources` slug trơn, 0 link tới `00_Inbox`, có summary/type.
+- NHƯNG **phân rã sai**: PagedAttention (31 mục) gói trong 1 trang 4 KB, giữ **4/99 số liệu, 0/63 công thức**,
+  mất sạch phần Evaluation. Đã viết lại: [[PagedAttention]] (cơ chế khối + công thức + bảng throughput
+  1,7–2,7×/2,7–8×/22×, chia sẻ 6,1–9,8% và 37,6–55,2%, block size 16) + [[vLLM]] (hệ thống: FastAPI, 8,5K Python
+  + 2K CUDA, block engine, FCFS + all-or-nothing, swap vs recompute ≤20%, bảng cấu hình 13B/66B/175B). MiniMax
+  3 trang thì hợp lý (kiến trúc / huấn luyện Indexer / kernel KV-outer) và giữ đủ 5/5 số chốt + 23 công thức.
+- **Sửa TOOL (gốc rễ)**: đường agent `wiki_save` trước đây KHÔNG kiểm gì. Nay có `wiki.source_coverage` (0 LLM)
+  → `wiki_save` trả `source_coverage` + `next_step` khi mỏng. Thước đo đã tự soát lại 4 lần trước khi tin:
+  (1) bỏ tỉ lệ số-toàn-văn làm ngưỡng (mẫu số là mọi ô bảng → trang nào cũng ~5%, cảnh báo thành nhiễu) → dùng
+  **số trong Abstract**; (2) lọc năm trích dẫn/URL theo TOKEN, không theo dòng (abstract là 1 dòng dài, lọc dòng
+  làm mất sạch số); (3) nhận cả `$$display$$`; (4) so công thức sau CHUẨN HOÁ (`\ ` vs `\quad` từng làm công thức
+  đúng bị báo mất). Bỏ ý định viết bộ "dọn link tự động theo cosine": đo thật cho thấy nó xoá link ĐÚNG
+  (MiniMax⟷KV-outer cùng paper 0,616; AWQ⟷OBQ 0,559) mà giữ link SAI (PagedAttention⟷Mem0 0,661).
+- Link sai do auto-evolve chạy CODE CŨ trong Antigravity (chưa restart): gỡ tay 3 link (Mem0⟷PagedAttention,
+  LLMLingua⟷AWQ, KV-Cache-Sharing⟷AWQ) — luật mới (0,62 + mutual) sẽ không tạo chúng nữa. `repair` tự gỡ alias
+  `vLLM` mà Gemini gán cho PagedAttention (trùng tiêu đề trang khác + sai nghĩa: vLLM xây TRÊN PagedAttention).
+- Ghi chú quyết định AWQ+GPTQ: thêm bảng Table 9 (INT2-g64: OPT-6.7B 16,65→15,71; 13B 16,74→13,25) và đánh dấu
+  rõ phần cơ chế ghép là **suy luận** (nguồn không mô tả quy trình) — trước đó viết như thể nguồn nói.
+
 ## Còn lại (có lý do)
 
 - **6 trang khái niệm tự sinh 0 nguồn** (AI Agent, Công nghệ Tạo sinh, Enterprise AI, Học tăng cường, Multimodal

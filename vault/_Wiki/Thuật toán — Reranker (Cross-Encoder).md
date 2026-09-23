@@ -48,7 +48,7 @@ của IR hiện đại): (1) [[Thuật toán — Hybrid Search|hybrid]] nhanh l�
 
 ## 4. Số đo (vì sao đáng)
 
-Trên **HotpotQA** (đa-hop, tiếng Anh): hybrid **81 → 91% hit@1**, **77 → 83.2% recall@5**, MRR 0.884 → 0.944
+Trên **HotpotQA** (đa-hop, tiếng Anh): hybrid **81 → 91% hit@1**, **77 → 83.2% recall@5**, MRR 0.884 → 0.944 (số ĐO TẠI CHỖ của repo này, không lấy từ nguồn nghiên cứu: docs/eval/bench-rerank-hotpot.md)
 (`docs/eval/bench-rerank-hotpot.md`) — chạm đẳng SOTA **trên CPU, 0 GPU, 0 [[Vector Database|vector DB]]**.
 
 ## 5. Giá trị AUROC và Thực nghiệm Tài chính liên quan

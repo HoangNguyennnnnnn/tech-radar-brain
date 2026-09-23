@@ -1256,7 +1256,18 @@ def test_lint_flags_measurement_number_absent_from_sources(tmp_path: Path):
     _page(tmp_path, "Bịa số", "Kết quả F1 đạt 88.8 và nhanh gấp 9×.", sources=["paper"])
     _page(tmp_path, "Không nguồn", "Một con số 77.7 treo lơ lửng.")
 
+    # Bản trích PDF hay chèn dấu cách giữa số (`11, 656`, `79 .2`) → phải dán lại trước khi so.
+    (inbox / "pdf.md").write_text(
+        "---\ntags: []\n---\n# PDF\n\nBảng: # of Passages (P ) 11, 656 6 , 119 · AUC 79 .2\n",
+        encoding="utf-8")
+    _page(tmp_path, "Trang từ PDF", "Tập có 11.656 phân đoạn, AUC 79,2%.", sources=["pdf"])
+    # Trang TỰ TÀI LIỆU HOÁ repo mang số đo tại chỗ → nguồn nghiên cứu không thể chứa, đừng báo oan.
+    _page(tmp_path, "Thuật toán — Đo tại chỗ", "MRR 0.884 → 0.944 (đo trong repo).",
+          sources=["paper"], tags="[project/algorithms]")
+
     flagged = {s.split(" → ")[0]: s for s in wiki.lint(tmp_path).unsupported_numbers}
+    assert "Trang từ PDF" not in flagged
+    assert "Thuật toán — Đo tại chỗ" not in flagged
     # Dấu phân cách thập phân Việt/Anh khác nhau nhưng GIÁ TRỊ trùng → không được báo oan.
     assert "Đúng nguồn" not in flagged
     assert "Không nguồn" not in flagged           # 0 nguồn đọc được → để rule weak_support lo

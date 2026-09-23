@@ -2,8 +2,8 @@
 aliases:
 - Hermes 3
 - Hermes-3
-source_count: 1
-sources: ["2026-06-21_httpsrawgithubusercontentcomnousresearch"]
+source_count: 3
+sources: ["2026-06-21_httpsrawgithubusercontentcomnousresearch", "2026-09-23_NousResearchHermes-3-Llama-31-405B_Huggi", "2026-09-23_arxiv_240811857_Hermes_3_Technical_Report"]
 status: review
 summary: Dòng LLM tổng quát của Nous Research, fine-tune trên Llama 3.1 (8B/70B/405B),
   ít kiểm duyệt.

@@ -131,8 +131,14 @@ def archive_page(vault: str | Path, title: str) -> dict:
 _MEASURE_RE = re.compile(
     r"(?<![\w.,])(\d+[.,]\d+|\d+(?=\s?(?:%|×|x\b|k\b|M\b|B\b|GB\b|MB\b|ms\b|tok)))")
 _ANY_NUM_RE = re.compile(r"\d+(?:[.,]\d+)?")              # bên NGUỒN: mọi số, kể cả 1 chữ số
+# Bản trích PDF hay chèn dấu cách vào GIỮA số: bảng HippoRAG ra `11, 656`, `6 , 119`, `79 .2`.
+# Dán lại trước khi đọc số ở phía NGUỒN (chỉ phía nguồn: nối nhầm ở đó chỉ làm tập nguồn rộng hơn
+# = ít báo oan hơn; làm vậy với THÂN TRANG thì ngược lại, sẽ đẻ ra claim không có thật).
+_NUM_GLUE_RE = re.compile(r"(?<=\d)\s*([.,])\s*(?=\d)")
 _ARXIV_ID_RE = re.compile(r"\b\d{4}\.\d{4,5}\b")          # 2309.11495 = ID paper, không phải số đo
-_LINK_TARGET_RE = re.compile(r"\]\([^)]*\)|https?://\S+")  # số trong URL/đích link không phải claim
+# Số trong URL/đích link/TÊN TRANG wikilink không phải claim định lượng — `[[Llama 3.1 8B]]`,
+# `[[GLM 5.2 vs. Opus]]` là TÊN RIÊNG, đòi nguồn phải chứa chúng là báo oan.
+_LINK_TARGET_RE = re.compile(r"\[\[[^\]]*\]\]|\]\([^)]*\)|https?://\S+")
 
 
 def _number_readings(tok: str) -> set[float]:
@@ -163,6 +169,10 @@ def _unsupported_numbers(
     """
     from .ledger import _resolve_source_cite, cite_slug
 
+    # Trang TỰ TÀI LIỆU HOÁ hệ này (`project/…`) mang số ĐO TẠI CHỖ của chính repo (docs/eval/…),
+    # nguồn nghiên cứu bên ngoài không đời nào chứa chúng → đòi hỏi đó là báo oan có hệ thống.
+    if any(str(t).startswith("project/") for t in (p.meta.get("tags") or [])):
+        return []
     src: set[float] = set()
     for s in p.meta.get("sources") or []:
         slug = cite_slug(str(s))
@@ -175,7 +185,7 @@ def _unsupported_numbers(
             # Bên NGUỒN lấy MỌI số (kể cả 1 chữ số): `facts._metric_nums` cố tình bỏ số 1 chữ số
             # cho việc khác, dùng ở đây thì '4×' trên trang không bao giờ khớp nổi '4x' trong nguồn.
             vals: set[float] = set()
-            for t in _ANY_NUM_RE.findall(text):
+            for t in _ANY_NUM_RE.findall(_NUM_GLUE_RE.sub(r"\1", text)):
                 vals |= _number_readings(t)
             cache[slug] = vals
         src |= cache[slug]

@@ -834,6 +834,17 @@ class MCPServer:
                 f"{c['formulas'][0]}/{c['formulas'][1]}. Đọc tiếp nguồn (wiki_read) rồi wiki_save "
                 "bổ sung/TÁCH trang cho các ý trong `missing_facts` — giữ nguyên số và công thức."
             )
+        elif (few := [c for c in cov if c.get("under_split")]) and "next_step" not in res:
+            # "Nông mà không rỗng": đủ số chốt abstract nên không `thin`, nhưng 1 trang cho paper
+            # 50 KB thì phần phương pháp/thí nghiệm mất hết. Đo thật: AWQ 7.434 từ → 1 trang.
+            c = few[0]
+            res["next_step"] = (
+                f"CHƯA TÁCH ĐỦ: nguồn `{c['source']}` dài {c['raw_words']} từ mà chỉ có "
+                f"{len(c['pages'])} trang (nên ≥{c['suggested_min_pages']}); số liệu phủ "
+                f"{c['numbers'][0]}/{c['numbers'][1]}, công thức {c['formulas'][0]}/"
+                f"{c['formulas'][1]}. Đọc tiếp nguồn (wiki_read) rồi TÁCH thêm trang theo khái "
+                "niệm (vấn đề → phương pháp → thí nghiệm → hạn chế), giữ nguyên số/công thức."
+            )
         # Feedback ground-link: báo [[link]] trỏ trang chưa có + gợi ý tên gần đúng để agent sửa.
         chk = wiki.check_links(self.vault_path, body)
         res["broken_links"] = chk["broken_links"]

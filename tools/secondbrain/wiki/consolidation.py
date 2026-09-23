@@ -321,13 +321,22 @@ def source_coverage(vault: str | Path, source_slug: str) -> dict:
     # SỐ CHỐT = số trong ABSTRACT: ít, và là chỗ paper tự nêu kết quả chính ("2-4× throughput",
     # "28.4x", "3.2x"). Tỉ lệ trên TOÀN VĂN không dùng được làm thước "đủ" — mẫu số là mọi ô bảng
     # của paper 60 KB, trang wiki nào cũng chỉ ~5% và cảnh báo mất nghĩa (đo thật trên 3 paper).
-    head_nums = _metric_nums(_strip_citations(_abstract(raw.body)))
+    # Bỏ MÃ ĐỊNH DANH dạng arXiv (2405.14831) khỏi "số chốt": nó không phải kết quả nào cả, mà
+    # header note thô luôn có → đo thật: chính nó làm paper HippoRAG bị gắn cờ MỎNG oan dù đã có
+    # 20 trang biên dịch, còn cờ thật (thiếu số liệu) thì chìm trong cờ oan đó.
+    head_nums = {n for n in _metric_nums(_strip_citations(_abstract(raw.body)))
+                 if not _ARXIV_ID_RE.fullmatch(n)}
     head_miss = sorted(head_nums - p_nums)
     thin = bool(head_miss
                 or (len(s_form) >= 3 and form_hit == 0)
                 or len(ptxt) < 0.05 * len(raw.body))
+    # CHƯA TÁCH ĐỦ: nguồn đồ sộ mà chỉ có 1–2 trang. Khác `thin` (thiếu số chốt/công thức) — trang
+    # có thể đúng và đủ số chốt abstract mà vẫn chỉ là bản lược 1 trang cho paper 50 KB. Đo thật:
+    # paper AWQ 7.434 từ chỉ có 1 trang, phủ 18/323 số + 5/37 công thức, nhưng `thin=False` nên
+    # server im lặng — chính là kiểu "nông mà không rỗng" cần nhắc agent tách tiếp.
+    under_split = bool(words >= 2_000 and len(cited) * 2 < min_pages)
     return {
-        "source": source_slug, "raw_words": words,
+        "source": source_slug, "raw_words": words, "under_split": under_split,
         "pages": [p.title for p in cited], "suggested_min_pages": min_pages,
         "numbers": [num_hit, len(s_nums)], "formulas": [form_hit, len(s_form)],
         "headline_numbers": [len(head_nums) - len(head_miss), len(head_nums)],
@@ -337,6 +346,7 @@ def source_coverage(vault: str | Path, source_slug: str) -> dict:
     }
 
 
+_ARXIV_ID_RE = re.compile(r"\d{4}\.\d{4,5}")   # 2405.14831 = ID paper, không phải số liệu
 _REF_NOISE = ("doi", "arxiv:", "http", "isbn", "pp.", "proceedings")
 _MATH_ANY = re.compile(r"\$\$?[^$\n]+\$\$?")     # nhận CẢ $inline$ và $$display$$
 _CITE = re.compile(r"https?://\S+|\bdoi:\S+|\b[A-Z][\w-]+ et al\.|\((?:19|20)\d{2}[a-z]?\)")

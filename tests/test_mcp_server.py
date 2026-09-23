@@ -223,6 +223,25 @@ class TestMCPServer:
             sources=["00_Inbox/paper.md"], page_type="concept")
         assert full["source_coverage"][0]["formulas"][0] >= 1        # công thức đã vào trang
 
+    def test_wiki_save_nudges_when_big_source_has_too_few_pages(self, server):
+        # Ca "NÔNG mà không RỖNG": trang có đủ số chốt của abstract nên KHÔNG `thin`, nhưng 1 trang
+        # cho paper 7.400 từ thì phần phương pháp/thí nghiệm mất hết (đo thật: trang AWQ của Gemini
+        # — 1 trang, phủ 18/323 số, 5/37 công thức, mà server im lặng vì thin=False).
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        (inbox / "big.md").write_text(
+            "---\nsource: https://arxiv.org/abs/2\n---\n# Big\n\n"
+            "## Abstract\nPhương pháp đạt tăng tốc 3.2x trên thiết bị biên.\n\n"
+            "## Phần thân\n" + ("chi tiết phương pháp và thí nghiệm. " * 500),
+            encoding="utf-8")
+
+        res = server.wiki_save("Trang nông", "Phương pháp đạt tăng tốc 3.2x trên thiết bị biên. "
+                               + ("diễn giải khá dài cho đủ tỷ lệ thân trang. " * 40),
+                               sources=["00_Inbox/big.md"], page_type="concept")
+        cov = res["source_coverage"][0]
+        assert cov["thin"] is False and cov["under_split"] is True   # đủ số chốt nhưng chưa tách
+        assert "CHƯA TÁCH ĐỦ" in res["next_step"] and "wiki_read" in res["next_step"]
+
     def test_wiki_save_refuses_paper_title_in_shouting_caps(self, server):
         # Gemini 3.1 Pro từng đặt tên trang = nguyên tiêu đề paper viết HOA → tên trang vô dụng
         # cho link/alias/tìm kiếm (file 'AWQ- ACTIVATION-AWARE WEIGHT QUANTIZATION FOR…').

@@ -47,6 +47,8 @@ class LintReport:
     contradictions: list[str] = field(default_factory=list)  # trang có cờ ⚠️ Mâu thuẫn chưa xử lý
     unreviewed_writeback: list[str] = field(default_factory=list)  # note LLM tự viết, chưa duyệt
     untraceable_sources: list[str] = field(default_factory=list)  # URL nguồn không có bản capture
+    outdated_sources: list[str] = field(default_factory=list)  # NGUỒN đổi sau khi trang biên dịch
+    unstamped_sources: list[str] = field(default_factory=list)  # nguồn chưa neo hash → mù drift
     sensitive_notes: list[str] = field(default_factory=list)  # bị loại khỏi retrieval/persona
     missing_meta: list[str] = field(default_factory=list)  # entity/concept thiếu aliases/summary
     review_overdue: list[str] = field(default_factory=list)  # review_by quá hạn → đề xuất archive
@@ -65,6 +67,9 @@ class LintReport:
             ("Write-back chưa review (LLM tự viết, status=draft)", self.unreviewed_writeback),
             ("Nguồn không truy được (URL chưa capture → provenance đáng ngờ)",
              self.untraceable_sources),
+            ("NGUỒN ĐÃ ĐỔI sau khi trang biên dịch (→ `sb wiki ingest <nguồn> --force`"
+             " hoặc `sb wiki enrich <trang>`)", self.outdated_sources),
+            ("Nguồn chưa NEO hash nạp (không phát hiện được drift về sau)", self.unstamped_sources),
             ("Sensitive note (bị loại khỏi retrieval/persona)", self.sensitive_notes),
             ("Entity/concept thiếu aliases/summary (nền auto-link đa ngữ)", self.missing_meta),
             ("review_by quá hạn (đề xuất archive — temporal hygiene)", self.review_overdue),
@@ -117,6 +122,39 @@ def archive_page(vault: str | Path, title: str) -> dict:
     return {"archived": title, "path": f"archive/{title}.md"}
 
 
+def _source_drift(vault: str | Path, cite: str, cache: dict[str, str | None]) -> str | None:
+    """Nguồn `cite` có ĐỔI NỘI DUNG sau lần nạp cuối không? Trả mô tả ngắn, hoặc None nếu còn khớp.
+
+    Đối chiếu sha1 thân note thô hiện tại với `ingested_hash` đã đóng dấu lúc nạp (0 LLM). Bắt ca
+    mà 'stale theo NGÀY' mù: note arXiv chỉ-abstract được NÂNG CẤP toàn văn tại chỗ, hoặc người
+    dùng sửa/bổ sung note thô — trang wiki vẫn giữ nội dung biên dịch từ bản cũ.
+    """
+    from .ledger import _ledger_key, _load_ledger, _resolve_source_cite, _src_hash, cite_slug
+
+    slug = cite_slug(cite)
+    if slug in cache:
+        return cache[slug]
+    cache[slug] = None
+    p = _resolve_source_cite(vault, cite)
+    if p is None or wiki_dir(vault).resolve() in p.resolve().parents:
+        return None                      # nguồn không phải note thô (hoặc đã mất) → rule khác lo
+    try:
+        raw = load_note(p)
+    except (OSError, ValueError):
+        return None
+    # Hash lúc nạp lấy từ LEDGER trước: khi nguồn được ghi đè CẢ frontmatter (capture nâng cấp
+    # arXiv abstract → toàn văn tại chỗ) thì `ingested_hash` trên note bay mất — đúng ca cần bắt.
+    stamped = _load_ledger(vault, rewrite=False).get(_ledger_key(vault, p)) or ""
+    stamped = stamped or str(raw.meta.get("ingested_hash") or "")
+    if not stamped:
+        # Chưa NEO: trang trích nguồn này nhưng nguồn chưa từng đóng dấu nạp → không có mốc để so,
+        # drift về sau sẽ KHÔNG phát hiện được. Tiền tố '?' để caller tách sang mục riêng.
+        cache[slug] = f"?{slug} (chưa neo hash nạp — `sb wiki ingest` hoặc lưu lại trang)"
+    elif stamped != _src_hash(raw):
+        cache[slug] = f"{slug} (đã đổi sau lần nạp {raw.meta.get('ingested_at') or '?'})"
+    return cache[slug]
+
+
 def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     pages = iter_wiki_pages(vault)
     titles = {p.title for p in pages}
@@ -128,6 +166,7 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     amap = _alias_map(pages)
     # Provenance audit (D2): URL nào ĐÃ capture (có note inbox với source: == URL đó).
     captured_urls = {str(n.meta.get("source", "")).strip() for n in raw_notes}
+    hash_cache: dict[str, str | None] = {}      # slug nguồn → mô tả drift (None = còn khớp)
     captured_urls.discard("")
     inbound: Counter = Counter()
     rep = LintReport(total_pages=len(pages))
@@ -188,6 +227,13 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
             s = str(s).strip()
             if s.startswith(("http://", "https://")) and s not in captured_urls:
                 rep.untraceable_sources.append(f"{p.title} → {s}")
+            elif (drift := _source_drift(vault, s, hash_cache)) is not None:
+                # Trang được biên dịch từ BẢN CŨ của nguồn (vd note arXiv abstract sau được nâng
+                # cấp toàn văn tại chỗ) — 'stale theo NGÀY' không thấy được ca này.
+                if drift.startswith("?"):
+                    rep.unstamped_sources.append(f"{p.title} ← {drift[1:]}")
+                else:
+                    rep.outdated_sources.append(f"{p.title} ← {drift}")
         # Compounding-hallucination guard: trang LLM tự viết (type=note) chưa người duyệt.
         # Bỏ topic radar (type=note + draft cố ý, hàng trăm trang) — không phải write-back cá nhân.
         if str(p.meta.get("type")) == "note" and \

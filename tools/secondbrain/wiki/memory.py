@@ -121,6 +121,12 @@ def save_page(
     if summary and summary.strip() and res["action"] != "noop":
         patch_frontmatter(res["page"], {"summary": " ".join(summary.split())[:200]})
         rebuild_index(vault)
+    # Đóng dấu nguồn thô ĐÃ nạp (hash) — MCP `wiki_save` vốn làm, đường thư viện/CLI thì không nên
+    # provenance lệch: note nguồn hiện "chưa nạp" và lint KHÔNG phát hiện được nguồn đổi về sau.
+    if res["action"] != "noop":
+        from .ledger import mark_sources_from_cites
+
+        res["marked_sources"] = mark_sources_from_cites(vault, sources)
     res["decision"] = decision["action"]
     return res
 

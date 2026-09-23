@@ -7,14 +7,15 @@
 
 | # | Điểm yếu | Mức | Giảm thiểu hiện có |
 |---|---|---|---|
-| 1 | Golden set nhỏ → số eval là CHỈ BÁO | 🟡 vừa | ✅ mở rộng 5→**23 câu** (15 single-hop sinh + 3 multi-hop verify tay + abstention; gold_notes đều tồn tại) → A2 **95.7%** vs A1 34.8% recall@8, multi-hop 100% (report.md). Vẫn nên phủ thêm temporal/knowledge-update |
-| 2 | Baseline A1 (naive RAG) cosine-thuần có thể là strawman | 🟡 vừa | ✅ thêm **A1-hybrid** (chunk raw + CÙNG hybrid BM25+cosine như A2): đo được A1-hybrid **34.8% = A1** (hybrid KHÔNG cứu naive) vs A2 95.7% → gap là do PARADIGM, không phải thuật toán retrieval. So ngoài (LightRAG/HippoRAG) = non-goal (ethos 0 hạ tầng nặng) |
+| 1 | Golden set nhỏ → số eval là CHỈ BÁO | 🟡 vừa | ✅ mở rộng 5→23→**40 câu** (thêm 18 câu KHÓ `probe`: hỏi bằng bản dịch/viết tắt/tên ngắn/EN↔VI) → recall 87.5% @1 · 100% @3/@5/@8; hạng trang-gold @1 95.0%, MRR 0.971 (report.md, bench-name-bonus.md). Vẫn nên phủ thêm temporal/knowledge-update và câu ĐA-HOP thật |
+| 2 | So sánh với naive RAG: code baseline ĐÃ GỠ (2026-09-18) | 🟡 vừa | Số cũ (A2 95.7% vs A1/A1-hybrid 34.8% recall@8 — hybrid KHÔNG cứu naive nên gap là PARADIGM) còn trong git history, KHÔNG chạy lại được bằng code hiện tại. Nay đối chiếu bằng **benchmark công khai** (HotpotQA/XQuAD-vi/JSQuAD-ja, bench-public.md) thay cho baseline tự dựng. So với LightRAG/HippoRAG = non-goal (ethos 0 hạ tầng nặng) |
 | 3 | Chất lượng truy hồi phụ thuộc 1 embed model | 🟡 thấp | mặc định **EmbeddingGemma-300M** (đa ngữ tốt nhất đã đo — dense EN 74.5→91.0, JA 51.5→75.5 hit@1, docs/eval/bench-embeddinggemma.md); hybrid BM25+cosine + title-boost + PPR; **reranker cross-encoder opt-in `SB_RERANKER=1`** (HotpotQA 81→91, bench-rerank-hotpot.md); mpnet/Qwen3 opt-in |
 | 4 | Tự-sửa-lỗi nội dung (fact/mâu thuẫn) cần LLM, opt-in/đắt | 🟠 vừa | Error Book structural 0-LLM chạy nền (0 lỗi mở); Layer-2 fact-check opt-in — ✅ đã giảm dương-tính-giả (nới cửa sổ đối chiếu + prompt bảo thủ) sau khi chạy thử |
-| 5 | Chi phí biên dịch LLM + wiki có thể LỖI THỜI so với raw | 🟠 vừa | hash-ledger bỏ nguồn chưa đổi; review_by/archive |
-| 6 | Quy mô: search O(N trang), index.md phẳng, chưa sharding | 🟠 vừa | ổn ở quy mô vừa (89 trang); chưa hierarchical |
+| 5 | Chi phí biên dịch LLM + wiki có thể LỖI THỜI so với raw | 🟡 thấp | hash-ledger bỏ nguồn chưa đổi; review_by/archive; ✅ **2026-09-23: lint TỰ PHÁT HIỆN drift** — so sha1 nguồn hiện tại với hash lúc nạp (ledger trước, frontmatter sau) → "NGUỒN ĐÃ ĐỔI sau khi trang biên dịch" + "nguồn chưa NEO hash" (không neo thì mù drift). Nightly chạy `sb wiki lint` để cảnh báo tự nổi lên. Vẫn cần NGƯỜI/LLM quyết định re-ingest (`--force`) hay `enrich` |
+| 6 | Quy mô: search O(N trang), index.md phẳng, chưa sharding | 🟠 vừa | ổn ở quy mô hiện tại (**454 trang** vault cá nhân, **1.412** radar-vault): query ~1–2s, embed có cache đĩa. Chưa hierarchical/sharding; ngưỡng đau chưa đo — mốc cần theo dõi là khi 1 vault vượt ~5k trang |
 | 7 | Multi-hop tốn 1 LLM/bước (sufficiency); thiếu LLM → mù | 🟡 thấp | patience/budget chặn; **bandit chọn trang relevance×diversity+UCB (arXiv 2510.18633)**; ✅ đã vá stop-early: LLM trả rác → coi CHƯA đủ (on_parse_fail=1), không dừng traverse sớm |
-| 8 | Provenance: LLM compile/answer, không GUARANTEE grounded | 🟠 vừa | WiCER verify + trích [[nguồn]] + cờ unverified |
+| 8 | Provenance: LLM compile/answer, không GUARANTEE grounded | 🟠 vừa | WiCER verify + trích nguồn (link URL gốc) + cờ unverified; ✅ **đường agent cũng bị ĐO** (2026-09-23): `wiki_save` trả `source_coverage` 0-LLM (số chốt trong abstract, công thức, `missing_facts`) → bắt bổ sung/tách khi trang mỏng so với nguồn |
+| 11 | Auto-link: luật chính xác-trước (cosine ≥0.62 + gần nhau HAI CHIỀU) bỏ SÓT link đúng bất đối xứng | 🟡 thấp | Đo thật: chặn được link sai (nén ngữ cảnh ⟷ lượng tử trọng số) nhưng cũng loại link đúng kiểu trang-con ⟷ trang-hub (AWQ⟷OBQ 0.559, MiniMax⟷KV-outer 0.616) → những link đó phải do ingest/người thêm. KHÔNG có bộ "dọn link tự động": đo cho thấy cosine giữ link SAI (PagedAttention⟷Mem0 0.661) mà xoá link ĐÚNG → tự động xoá là phá |
 | 9 | Hạ tầng: MCP từng fragile; single-user, không khoá ghi | 🟡 thấp | đã fix JSON-RPC; log.md union khi merge |
 | 10 | Bảo mật: `is_sensitive_note` là heuristic từ khoá/path | 🟡 thấp | thư mục `secret/` + task=privacy (Ollama local); ✅ **quét nội dung** (private key/API token/`key: <giá-trị>`) + ✅ **PII số thẻ** (Luhn+tiền tố+hình-dạng, 0 oan trên 89+4283 note) → bắt cả note QUÊN gắn nhãn. Còn PII mềm ĐT/CMND (không checksum → dễ oan) |
 
@@ -37,6 +38,9 @@
 
 ### 5. Chi phí biên dịch + độ tươi
 - `ingest` cần LLM ($). Hash-ledger bỏ nguồn KHÔNG đổi, nhưng nếu nguồn đổi nhiều → tốn lại. Wiki là bản "đã nấu" → có thể **lỗi thời** so với raw nếu không re-ingest; `review_by`/archive giảm nhưng không tự phát hiện fact cũ.
+- ✅ **2026-09-23 — phát hiện DRIFT (0 LLM):** `lint` so sha1 thân nguồn hiện tại với hash đã neo lúc nạp (ledger `_meta/.ingest_ledger.json` trước, `ingested_hash` trên note sau) → báo đích danh trang nào biên dịch từ BẢN CŨ. Bắt được ca mà 'stale theo NGÀY' mù: note arXiv chỉ-abstract được nâng cấp TOÀN VĂN tại chỗ (ghi đè cả frontmatter nên dấu trên note bay mất — vì vậy phải đọc ledger trước). Kiểm chứng end-to-end trên bản sao vault thật: sửa 1 note thô → lint chỉ ra đúng trang bị ảnh hưởng.
+- Phát hiện kèm theo: `save_page` (đường thư viện/CLI) TRƯỚC ĐÂY không đóng dấu nguồn như MCP `wiki_save` → trang do script/CLI ghi làm nguồn 'chưa neo', drift mù vĩnh viễn. Đã sửa: mọi đường ghi đều neo hash; lint có thêm mục 'nguồn chưa NEO hash'.
+- **Vẫn là nợ:** phát hiện ≠ tự chữa. Re-ingest cần LLM ($) hoặc `sb wiki enrich` (0 LLM nhưng chỉ dán khối định lượng). Chưa có cơ chế tự chọn trang nào đáng re-ingest theo ngân sách.
 
 ### 6. Quy mô
 - `search` quét cosine trên MỌI trang active (O(N)); `index.md` là danh sách PHẲNG. Ở 89 trang thì nhanh (p50 ~220ms), nhưng **chục nghìn trang** → index cồng kềnh, chọn trang kém (đúng giới hạn bài SOTA nêu). **Chưa có** sharding/hierarchical index. Eval `scale_probe` cho thấy A1 nở tuyến tính; A2 phẳng khi raw TRÙNG, nhưng nội dung MỚI vẫn tăng số trang.

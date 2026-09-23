@@ -337,11 +337,13 @@ def handle(req: dict) -> dict[str, Any]:
             "missing_frontmatter": len(rep.missing_frontmatter),
             "contradictions": len(rep.contradictions),
             "weak_support": len(rep.weak_support),   # epistemic: provenance yếu (0-LLM)
+            "outdated_sources": len(rep.outdated_sources),   # nguồn đổi sau khi trang biên dịch
             # + DANH SÁCH tên cụ thể (để UI hiện file nào, bấm mở) — cắt 60 tránh phình.
             "orphan_list": list(rep.orphans)[:60],
             "stale_list": list(rep.stale)[:60],
             "broken_list": list(rep.broken_links)[:60],
             "weak_support_list": list(rep.weak_support)[:60],
+            "outdated_sources_list": list(rep.outdated_sources)[:60],
         }
 
     if cmd == "autolink":

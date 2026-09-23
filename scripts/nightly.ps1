@@ -53,6 +53,9 @@ Step "wiki fix-links"    { & $uv run --extra ai sb wiki fix-links --apply }
 # Tự dọn (0 LLM): source_count · alias trong thân → frontmatter · khối Type/Summary/Aliases di sản
 Step "wiki repair"       { & $uv run --extra ai sb wiki repair --apply }
 Step "wiki gate"         { & $uv run --extra ai sb wiki gate }
+# LINT (0 LLM, chỉ ĐỌC): surface cảnh báo cần NGƯỜI quyết — nhất là "NGUỒN ĐÃ ĐỔI sau khi trang
+# biên dịch" (wiki lỗi thời so với raw). Không chạy ở đây thì không ai thấy cho tới khi gõ tay.
+Step "wiki lint"         { & $uv run --extra ai sb wiki lint }
 
 # 4) TỰ ĐỒNG BỘ GIT (opt-in): đặt SB_NIGHTLY_GIT=1 để job đêm tự commit+rebase+push nội dung
 # sinh ra → sáng ra máy khác chỉ việc `git pull` (fast-forward, KHÔNG conflict, nhờ .gitattributes

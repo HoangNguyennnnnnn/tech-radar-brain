@@ -1119,6 +1119,24 @@ def test_lint_flags_untraceable_url_source(tmp_path: Path):
     assert any("made-up.example" in s for s in rep.untraceable_sources)
 
 
+def test_lint_flags_source_changed_after_ingest(tmp_path: Path):
+    # Điểm yếu #5 (docs/diem-yeu-va-gioi-han): wiki có thể LỖI THỜI so với raw mà hệ không tự biết —
+    # 'stale' cũ chỉ nhìn NGÀY. Ca thật: note arXiv chỉ-abstract được nâng cấp TOÀN VĂN tại chỗ.
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    src = inbox / "paper.md"
+    src.write_text("---\nsource: https://x.example/p\ntags: []\n---\n# P\n\nBản abstract ngắn.",
+                   encoding="utf-8")
+    _page(tmp_path, "P", "tổng hợp từ abstract", type="concept", sources=["paper"])
+    wiki.mark_source_ingested(tmp_path, src)                 # đóng dấu hash lúc nạp
+    assert wiki.lint(tmp_path).outdated_sources == []        # chưa đổi → im lặng
+
+    src.write_text("---\nsource: https://x.example/p\ntags: []\n---\n# P\n\nBản TOÀN VĂN dài hơn "
+                   "nhiều, có bảng số liệu và công thức.", encoding="utf-8")
+    out = wiki.lint(tmp_path).outdated_sources
+    assert out and out[0].startswith("P ← paper") and "đã đổi sau lần nạp" in out[0]
+
+
 def test_lint_traceable_when_source_captured(tmp_path: Path):
     inbox = tmp_path / "00_Inbox"
     inbox.mkdir(parents=True, exist_ok=True)

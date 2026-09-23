@@ -13,6 +13,7 @@ Golden set JSONL: {"question": "...", "gold_notes": ["Tên trang", ...], "type":
 from __future__ import annotations
 
 import json
+import re
 import shutil
 import tempfile
 from collections.abc import Iterator
@@ -20,7 +21,7 @@ from contextlib import contextmanager
 from pathlib import Path
 
 # BM25 CHUNG với production (wiki.search) → số bench luôn đo đúng công thức đang chạy.
-from .wiki.text import _bm25_prep, _bm25_scores
+from .wiki.text import _bm25_prep, _bm25_scores, _tok
 
 KS = (1, 3, 5, 8)
 
@@ -76,6 +77,10 @@ def retrieval_scores(vault: str | Path, golden: list[dict], ks: tuple[int, ...] 
         titles = [p["title"] for p in pages]
         rows.append({"question": g["question"], "type": g.get("type", "?"),
                      "recall": {k: recall_at_k(titles[:k], g["gold_notes"]) for k in ks},
+                     # hit@k = trúng ÍT NHẤT 1 trang gold (dùng cho probe-từ-nguồn: tìm ra ĐƯỢC
+                     # trang biên dịch từ nguồn là đủ, không đòi đủ mọi trang cùng nguồn)
+                     "hit": {k: 1.0 if recall_at_k(titles[:k], g["gold_notes"]) > 0 else 0.0
+                             for k in ks},
                      "top": titles[:3]})
     return {"n": len(rows), "ks": ks, "rows": rows}
 
@@ -111,6 +116,84 @@ def retrieval_report(vault: str | Path, golden: list[dict], ks: tuple[int, ...] 
 # Đo THUẦN retrieval (0 LLM, không sufficiency): traverse tới hết budget, so recall@budget của
 # gold PAGE + hạng gặp gold đầu tiên + độ TRÙNG trang đọc (diversity). Chứng minh bandit tiêu
 # budget khôn hơn FIFO. Lưu ý: golden đa số single-hop → recall dễ bằng nhau; diversity mới khác.
+
+
+_SENT_SPLIT = re.compile(r"(?<=[.!?])\s+|\n")
+# Dòng MỤC THAM KHẢO / danh sách tác giả — là chữ của paper nhưng KHÔNG phải nội dung để hỏi.
+_REF_LINE = re.compile(r"et al\.|Conference|Proceedings|Journal|Transactions|arXiv|vol\.|pp\.|"
+                       r"doi|ISBN|University Press", re.I)
+# Dòng MÃ / JSON / bảng dữ liệu — chữ trong nguồn nhưng không ai hỏi bằng câu đó.
+_CODEY = re.compile(r"[{}<>]|\"\s*:\s*\"|\bdef \b|\bfunction\b|\bimport \b|\breturn\b|\|\s*-{3,}")
+
+
+def raw_probes(vault: str | Path, *, n: int = 40, seed: int = 0) -> list[dict]:
+    """Sinh câu hỏi từ CHỮ CỦA NGUỒN (0 LLM) — chống thiên vị 'self-test' của golden hiện tại.
+
+    Golden cũ hỏi trang bằng CHÍNH chữ của trang (LLM sinh câu hỏi TỪ trang) nên recall luôn đẹp
+    (docs/diem-yeu-va-gioi-han §1 tự nhận). Ở đây: lấy 1 câu ĐẶC TRƯNG trong note thô, gold = mọi
+    trang có `sources` trỏ note đó → đo đúng tình huống thật "nhớ mang máng chữ trong paper, hỏi
+    xem bộ não có gì". Bỏ câu trích dẫn/URL/heading; ưu tiên câu dài, nhiều từ nội dung.
+    """
+    import random
+
+    from . import wiki
+    from .facts import _metric_nums
+    from .wiki.ledger import cite_slug
+
+    pages = list(wiki.iter_wiki_pages(vault))
+    by_slug: dict[str, list[str]] = {}
+    for p in pages:
+        for s in p.meta.get("sources") or []:
+            by_slug.setdefault(cite_slug(str(s)), []).append(p.title)
+    out: list[dict] = []
+    for raw in wiki.all_notes_outside_wiki(vault):
+        gold = by_slug.get(raw.title)
+        if not gold:
+            continue
+        cands = [" ".join(s.split()) for s in _SENT_SPLIT.split(raw.body)]
+        cands = [s for s in cands
+                 if 60 <= len(s) <= 260 and not s.startswith(("#", ">", "-", "|", "["))
+                 and "http" not in s and not _REF_LINE.search(s) and not _CODEY.search(s)
+                 and len(_metric_nums(s)) < 6 and len(_tok(s)) >= 6]
+        if not cands:
+            continue
+        cands.sort(key=len, reverse=True)
+        out.append({"question": cands[len(cands) // 2], "gold_notes": gold,
+                    "type": "raw-probe", "source": raw.title})
+    random.Random(seed).shuffle(out)
+    return out[:n]
+
+
+def raw_probe_report(vault: str | Path, *, n: int = 40, ks: tuple[int, ...] = KS) -> str:
+    """Báo cáo recall khi hỏi bằng chữ của NGUỒN (bổ trợ `sb eval qa`, 0 LLM)."""
+    import datetime
+
+    probes = raw_probes(vault, n=n)
+    if not probes:
+        return "# Recall — câu hỏi từ NGUỒN\n\n(không có note thô nào được trang wiki trích)\n"
+    with vault_snapshot(vault) as snap:
+        s = retrieval_scores(snap, probes, ks)
+    rows = s["rows"]
+
+    def mean(k: int, key: str = "hit") -> str:
+        return f"{sum(r[key][k] for r in rows) / len(rows):.1%}"
+
+    gold_of = {p["question"]: p["gold_notes"] for p in probes}
+    miss = sorted((r for r in rows if r["hit"][5] < 1), key=lambda r: r["hit"][5])
+    return "\n".join([
+        "# Recall@k — câu hỏi lấy từ CHỮ CỦA NGUỒN (chống thiên vị self-test)", "",
+        f"> `sb eval raw` · {datetime.date.today().isoformat()} · {s['n']} câu · 0 LLM. Gold ="
+        " trang có `sources` trỏ note thô đó. Khác `eval qa`: câu hỏi KHÔNG sinh từ trang wiki,"
+        " nên đo được 'nhớ chữ trong paper → tìm ra trang đã biên dịch'.", "",
+        "| k | " + " | ".join(str(k) for k in ks) + " |",
+        "|---" * (len(ks) + 1) + "|",
+        "| hit (trúng ≥1 trang gold) | " + " | ".join(mean(k) for k in ks) + " |",
+        "| recall (đủ mọi trang cùng nguồn) | "
+        + " | ".join(mean(k, "recall") for k in ks) + " |", "",
+        f"## {len(miss)} câu hụt ở k=5", "",
+        *(f"- `{r['question'][:110]}…` → gold {gold_of.get(r['question'], [])[:2]}"
+          f" · top {r['top'][:2]}" for r in miss[:15]),
+    ]) + "\n"
 
 
 def _first_gold_rank(visited: list[str], gold: list[str]) -> int | None:

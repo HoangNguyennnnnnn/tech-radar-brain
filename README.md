@@ -114,6 +114,7 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 
 ## Hiệu quả & chi phí
 
+- **Truy hồi trên câu hỏi KHÔNG tự-sinh** (`sb eval raw`, 40 câu cắt từ chữ của chính note thô, gold = trang trích nguồn đó): trúng trang đúng **top-1 70,0% · top-3/5 90,0%** — thước khắt khe hơn golden bên dưới, dựng riêng để lộ mức lạc quan của self-test ([raw-probe-report.md](docs/eval/raw-probe-report.md)).
 - **Truy hồi** (`sb eval qa`, đường production `query_context`, 40 câu golden gồm 18 câu khó hỏi bằng bản dịch/viết tắt/tên ngắn): trang đúng đứng **top-1 95.0% · top-3 100%** (MRR 0.971, trước đợt tối ưu 80.0%) — [report.md](docs/eval/report.md), [bench-name-bonus.md](docs/eval/bench-name-bonus.md).
 - **Câu trả lời** (`sb eval ragas`, RAGAS native, 20 câu): answer_rate **1.0** · faithfulness **0.982** · answer relevancy **0.817** (= 88% trần đo được 0.929 của embedding) · context precision **0.856** · context recall **1.000** ([ragas-report.md](docs/eval/ragas-report.md)). Đo SAU khi cắt ngữ cảnh theo ngân sách: context tốt lên (precision 0.813→0.856, recall 0.933→1.000) trong khi trả lời giữ chất.
 - **Wiki vs naive RAG** (đo 2026-07, code baseline đã gỡ — xem git history): compiled wiki **95.7%** vs naive RAG **34.8%** recall@8, kể cả khi naive dùng hybrid + reranker → gap là *paradigm*. Bench công khai HotpotQA/XQuAD/JSQuAD ở [eval/](docs/eval/).
@@ -133,7 +134,7 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 
 ## Phát triển
 ```bash
-uv run pytest && uv run ruff check .    # ~400 test xanh
+uv run pytest && uv run ruff check .    # 442 test xanh
 git config core.hooksPath .githooks    # bật cổng pre-commit `sb wiki gate` (wizard tự làm)
 ```
 Code: `tools/secondbrain/` — `wiki/` (lõi LLM-Wiki, 14 module) · `radar/` (tin công nghệ) · `eval.py` +

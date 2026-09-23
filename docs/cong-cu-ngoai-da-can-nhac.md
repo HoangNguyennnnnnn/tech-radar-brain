@@ -35,7 +35,7 @@ Có wheel Windows (`headroom_ai-0.37.0-cp310-abi3-win_amd64.whl`) nên **cài đ
 
 | Nguồn | Trước | Sau | Cách sửa |
 |---|---:|---:|---|
-| `CLAUDE.md` nạp mỗi phiên | 10.545 tok | 4.237 tok | Chuyển chi tiết sang `docs/BAN-DO-CODE-VA-LENH.md`, giữ quy tắc |
+| `CLAUDE.md` nạp mỗi phiên | 10.545 tok | 4.547 tok | Chuyển chi tiết sang `docs/BAN-DO-CODE-VA-LENH.md`, giữ quy tắc |
 | Payload 1 câu hỏi (`wiki_ask`/`answer`) | 15.406 tok | 6.543 tok | Ngân sách thân trang + thẻ `outline`/`links` (`query_context`) |
 | `wiki_query` (tra nhanh) | — | 1.596 tok | Chỉ snippet; `index_matches` cắt còn 20 tên |
 | Note thô trong nhánh fallback | không giới hạn (paper 50 KB × 5) | ≤8.000 ký tự/note | `_RAW_LIMIT` + nới ngân sách wiki trước khi đào raw |

@@ -141,6 +141,62 @@ def _name_bonus(q_terms: list[str], names: list[list[str]]) -> list[float]:
                 _MENTION if said.intersection(ts) else 0.0) for ts in toks]
 
 
+def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str]) -> list[float]:
+    """Thưởng theo PROVENANCE: query khớp NỘI DUNG NGUỒN THÔ → nâng trang biên dịch từ nguồn đó.
+
+    Vì sao: trang wiki là bản ĐÃ NẤU — chữ trong paper thường không còn nguyên trên trang. Đo thật
+    (`sb eval raw`, hỏi bằng câu lấy từ nguồn): hit@1 chỉ 60% trong khi golden tự-sinh đạt 95%; các
+    ca hụt đều kiểu "câu này nằm trong abstract paper, không nằm trên trang".
+
+    CHỈ quét nguồn ĐANG ĐƯỢC TRÍCH (`sources` của trang) → vault cá nhân ~70 file; radar-vault ghi
+    nguồn trong thân chứ không ở `sources` nên tập này rỗng, không tốn gì. Cache theo mtime.
+    """
+    from .ledger import _resolve_source_cite, cite_slug
+
+    cited: dict[str, list[int]] = {}
+    for i, p in enumerate(pages):
+        for s in p.meta.get("sources") or []:
+            cited.setdefault(cite_slug(str(s)), []).append(i)
+    out = [0.0] * len(pages)
+    if not cited or not q_terms:
+        return out
+    slugs, docs = [], []
+    for slug in cited:
+        path = _resolve_source_cite(vault, slug)
+        if path is None or wiki_dir(vault).resolve() in path.resolve().parents:
+            continue
+        try:
+            body = _raw_tokens(path)
+        except OSError:
+            continue
+        slugs.append(slug)
+        docs.append(body)
+    if not docs:
+        return out
+    scores = _bm25_scores(docs, q_terms)
+    hi = max(scores)
+    if hi <= 0:
+        return out
+    for slug, sc in zip(slugs, scores, strict=False):
+        if sc <= 0:
+            continue
+        for i in cited[slug]:
+            out[i] = max(out[i], sc / hi)          # chuẩn hoá [0,1]; trang nhiều nguồn lấy max
+    return out
+
+
+_RAW_TOK_CACHE: dict[tuple[str, float], list[str]] = {}
+
+
+def _raw_tokens(path: Path) -> list[str]:
+    """Token của note thô, cache theo (đường dẫn, mtime) — mỗi query khỏi đọc lại vài MB."""
+    key = (str(path), path.stat().st_mtime)
+    if key not in _RAW_TOK_CACHE:
+        _RAW_TOK_CACHE.clear() if len(_RAW_TOK_CACHE) > 4000 else None
+        _RAW_TOK_CACHE[key] = _tok(path.read_text(encoding="utf-8", errors="ignore"))
+    return _RAW_TOK_CACHE[key]
+
+
 def _search_text(p: Note) -> str:
     """Văn bản BM25 của trang: tên + `summary` + thân. Trước chỉ tiêu đề + thân → hỏi bằng
     alias/bản dịch ('Sinh tăng cường truy hồi' → trang RAG) hụt dù alias đã khai báo."""
@@ -271,6 +327,7 @@ def search(
     use_vector: bool = True,
     title_weight: float = 0.20,
     recency_weight: float = 0.10,
+    source_weight: float = 0.25,
     graph_boost: bool = True,
     graph_weight: float = 0.15,
     rerank: bool = False,
@@ -317,16 +374,19 @@ def search(
 
     # Precision: khớp TÊN = tín hiệu "đúng trang" mạnh. Tên ⊂ docs BM25 ⟹ bonus>0 kéo theo bm25>0.
     title_bonus = _name_bonus(q_terms, [_names(p) for p in pages])
+    sb = _source_bonus(vault, pages, q_terms) if source_weight > 0 else [0.0] * n
     today = datetime.date.today()
     rec = [_recency_score(_page_age_days(p, today)) for p in pages]
 
     base = [
         0.5 * cn[i] + 0.5 * bn[i] + title_weight * title_bonus[i] + recency_weight * rec[i]
+        + source_weight * sb[i]
         for i in range(n)
     ]
     if graph_boost:
         order = sorted(range(n), key=base.__getitem__, reverse=True)
-        seeds = {pages[i].title: base[i] for i in order[:8] if bm25[i] > 0 or cos[i] > 0}
+        seeds = {pages[i].title: base[i] for i in order[:8]
+                 if bm25[i] > 0 or cos[i] > 0 or sb[i] > 0}
         if seeds:
             pr = _ppr(_assoc_graph(pages), seeds)
             prn = _norm([pr.get(p.title, 0.0) for p in pages])
@@ -337,7 +397,7 @@ def search(
     # (~giây CPU). Guard 0-khớp-chữ giữ nguyên; offline/thiếu model CE → giữ nguyên thứ tự hybrid.
     if rerank or os.environ.get("SB_RERANKER"):
         order = sorted(range(n), key=base.__getitem__, reverse=True)
-        top = [i for i in order[:20] if bm25[i] > 0 or cos[i] > 0]
+        top = [i for i in order[:20] if bm25[i] > 0 or cos[i] > 0 or sb[i] > 0]
         if top:
             try:
                 from .. import embeddings
@@ -354,8 +414,10 @@ def search(
     ranked = sorted(range(n), key=base.__getitem__, reverse=True)[:k]
     hits: list[SearchHit] = []
     for i in ranked:
-        if bm25[i] == 0 and cos[i] == 0:
-            continue                    # 0 khớp chữ → recency/title KHÔNG kéo trang lạc lên
+        if bm25[i] == 0 and cos[i] == 0 and sb[i] == 0:
+            # 0 khớp chữ VÀ 0 khớp nguồn → recency/title KHÔNG kéo trang lạc lên. Khớp NGUỒN vẫn
+            # là bằng chứng thật (trang biên dịch từ note chứa đúng câu đang hỏi) nên được giữ.
+            continue
         body = pages[i].body.strip().replace("\n", " ")
         hits.append(
             SearchHit(

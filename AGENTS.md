@@ -83,7 +83,7 @@ uv run sb wiki query|ask|search "<câu hỏi>"                      # truy hồi
 uv run sb wiki lint · sb wiki gate · sb wiki repair [--apply]    # sức khoẻ vault (0 LLM, repair DRY-RUN)
 uv run sb wiki dedupe → sb wiki merge "<GIỮ>" "<GỘP>" [--apply]  # gộp trùng (DRY-RUN mặc định)
 uv run sb wiki rename "<CŨ>" "<MỚI>" [--apply]                    # đổi tên trang sai nghĩa + redirect link
-uv run sb eval qa · sb eval ragas [--n N]                        # đo retrieval · đo câu trả lời (LLM)
+uv run sb eval qa · sb eval raw · sb eval ragas [--n N]          # đo retrieval (raw = câu hỏi lấy từ NGUỒN THÔ) · câu trả lời (LLM)
 $env:SB_VAULT_PATH="radar-vault"; uv run sb radar dedupe         # lệnh radar chạy trên radar-vault
 ```
 
@@ -116,12 +116,12 @@ $env:SB_VAULT_PATH="radar-vault"; uv run sb radar dedupe         # lệnh radar 
 - Python heredoc qua Git Bash làm hỏng `\n` trong chuỗi — sửa code bằng tool Edit/Write, không qua heredoc.
 
 ## 7. Trạng thái & việc còn mở (cập nhật 2026-09-19, đợt 4 "vault dễ query nhất")
-**Số đo hiện tại:** `sb eval qa` (40 câu = 22 cũ + 18 câu KHÓ `probe`) recall 87.5% @1 · 100% @3/@5/@8; hạng
+**Số đo hiện tại:** `sb eval qa` (40 câu = 22 cũ + 18 câu KHÓ `probe`) recall 87.5% @1 · 100% @3/@5/@8; `sb eval raw` (40 câu lấy từ CHỮ NGUỒN THÔ — không thiên vị self-test) hit@1 70,0% · @3/@5 90,0%; hạng
 trang-gold đầu tiên @1 95.0% · MRR 0.971 (trước đợt 4: 80.0% · 0.870 — docs/eval/bench-name-bonus.md) ·
 `sb eval ragas` (2026-09-20, 20 câu, ĐÃ đo trên payload có ngân sách) answer_rate 1.00 · faithfulness 0.982 ·
 answer_relevancy 0.817 (= 88% trần 0.929) · context_precision 0.856 · context_recall 1.000 — cắt ngữ cảnh làm
-context tốt LÊN (precision 0.813→0.856, recall 0.933→1.000), chất lượng trả lời giữ nguyên. Gate: 1828 trang,
-0 link gãy/YAML hỏng/deep-link gãy. 441 test xanh. Vault cá nhân: 0 link thân→`00_Inbox`, 0 `sources` dạng wikilink (§quy ước wiki-chỉ-link-wiki). Lint cả 2 vault: 0 orphan · 0 link gãy · 0 thiếu aliases/summary · 0 note nhạy cảm oan. `sb wiki
+context tốt LÊN (precision 0.813→0.856, recall 0.933→1.000), chất lượng trả lời giữ nguyên. Gate: 1866 trang,
+0 link gãy/YAML hỏng/deep-link gãy. 442 test xanh. Vault cá nhân: 0 link thân→`00_Inbox`, 0 `sources` dạng wikilink (§quy ước wiki-chỉ-link-wiki). Lint cả 2 vault: 0 orphan · 0 link gãy · 0 thiếu aliases/summary · 0 note nhạy cảm oan. `sb wiki
 repair` cả 2 vault = 0 việc. Còn (cần NGƯỜI): 6 trang khái niệm tự sinh 0 nguồn (liệt kê ở `Bản đồ — Khái niệm tự
 xây từ radar`) + 6 trang write-back `draft` ở vault cá nhân.
 

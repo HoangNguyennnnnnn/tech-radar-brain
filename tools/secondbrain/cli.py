@@ -59,6 +59,20 @@ def _golden(path: str) -> list[dict]:
     return gold
 
 
+@eval_app.command("raw")
+def eval_raw_cmd(
+    n: int = typer.Option(40, "--n", help="Số câu probe sinh từ nguồn"),
+    out: str = typer.Option("docs/eval/raw-probe-report.md", "--out", help="File báo cáo"),
+) -> None:
+    """Recall khi hỏi bằng CHỮ CỦA NGUỒN (0 LLM) — chống thiên vị self-test của golden tự sinh."""
+    from . import eval as ev
+
+    with console.status("Sinh probe từ note thô + đo trên bản sao vault..."):
+        text = ev.raw_probe_report(get_settings().vault_path, n=n)
+    console.print(text)
+    _save_report(text, out)
+
+
 @eval_app.command("qa")
 def eval_qa_cmd(
     golden: str = _GOLDEN,

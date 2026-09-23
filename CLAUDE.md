@@ -49,7 +49,7 @@ uv run sb wiki lint · gate · repair [--apply] · fix-links    # sức khoẻ v
 uv run sb wiki dedupe → merge "<GIỮ>" "<GỘP>" [--apply]      # gộp trang trùng (DRY-RUN mặc định)
 uv run sb wiki rename "<CŨ>" "<MỚI>" [--apply]                # đổi tên sai nghĩa + redirect link
 uv run sb wiki index · persona · dream · autolink · link · alias-index · consolidate · archive · measure · errorbook
-uv run sb eval qa · bench · multihop · ragas · golden        # đo truy hồi / benchmark công khai / câu trả lời
+uv run sb eval qa · raw · bench · multihop · ragas · golden  # đo truy hồi (raw = hỏi bằng chữ NGUỒN, chống thiên vị self-test)
 uv run sb radar crawl --days 7 --enrich → notes → prune-links → concepts   # nightly: scripts/nightly.ps1
 uv run sb radar terms · dedupe · merge · autolink · relink   # phân tích + dọn radar (DRY-RUN mặc định)
 $env:SB_VAULT_PATH="radar-vault"; uv run sb …                # mọi lệnh chạy được trên vault radar

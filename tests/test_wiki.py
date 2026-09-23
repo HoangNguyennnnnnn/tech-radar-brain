@@ -150,6 +150,33 @@ def test_name_bonus_mentioned_page_is_subject_longest_match_wins():
     assert _name_bonus([], [["X"]]) == [0.0]
 
 
+def test_search_boosts_page_whose_SOURCE_matches_query(tmp_path: Path):
+    # Điểm yếu #1: trang wiki là bản ĐÃ NẤU nên chữ trong paper không còn nguyên trên trang. Đo
+    # thật (`sb eval raw`): hỏi bằng câu lấy từ nguồn chỉ hit@1 60%. Nay query khớp NỘI DUNG NGUỒN
+    # sẽ nâng trang biên dịch từ nguồn đó (provenance-aware retrieval).
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    (inbox / "paper.md").write_text(
+        "---\ntags: []\n---\n# Paper\n\nSIMD-aware weight packing cho ARM NEON 128-bit.\n",
+        encoding="utf-8")
+    _page(tmp_path, "Trang từ nguồn", "Diễn giải tiếng Việt, không nhắc cụm gốc.",
+          sources=["paper"])
+    _page(tmp_path, "Trang khác", "Một trang nói về đóng gói và bộ nhớ nói chung.")
+    wiki.rebuild_index(tmp_path)
+
+    q = "SIMD-aware weight packing NEON"
+    hits = wiki.search(tmp_path, q, k=5, use_vector=False)
+    assert hits and hits[0].title == "Trang từ nguồn"          # nhờ khớp NGUỒN
+    off = wiki.search(tmp_path, q, k=5, use_vector=False, source_weight=0.0)
+    assert not off or off[0].title != "Trang từ nguồn"         # tắt thưởng → không nổi lên
+    from secondbrain.wiki.retrieval import _source_bonus
+
+    pages = [p for p in wiki.iter_wiki_pages(tmp_path)]
+    sb = _source_bonus(tmp_path, pages, wiki._tok(q))
+    got = {p.title: b for p, b in zip(pages, sb, strict=False)}
+    assert got["Trang từ nguồn"] > 0 and got["Trang khác"] == 0
+
+
 def test_search_recency_prior_is_mild(tmp_path: Path):
     # Hai trang liên quan NGANG nhau (cùng thân bài) → trang cập nhật MỚI hơn xếp trên.
     _page(tmp_path, "RAG bản cũ", "Kỹ thuật retrieval augmented generation.", updated="2025-01-01")

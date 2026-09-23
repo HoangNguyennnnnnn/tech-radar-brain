@@ -632,20 +632,7 @@ class MCPServer:
             outline = [
                 ln.strip() for ln in content.splitlines() if ln.lstrip().startswith("#")
             ][:40]
-            words = len(content.split())
-            # Sizing guide — dựa trên thực tế vault (HippoRAG→15, WiCER→15, MRL→8, RAGAS→2)
-            # và research SOTA (Proposition Chunking, HiRAG concept-level granularity):
-            # <200w → 1 trang; 200–600w → 2 trang; 600–2000w → 3; 2000–5000w → 5; >5000w → 8
-            if words > 5000:
-                min_pages = 8
-            elif words > 2000:
-                min_pages = 5
-            elif words > 600 or len(outline) >= 3:
-                min_pages = 3
-            elif words > 200:
-                min_pages = 2
-            else:
-                min_pages = 1
+            min_pages = wiki.suggested_min_pages(content)   # dùng CHUNG với kiểm độ phủ wiki_save
             # Trích nguồn inline = link URL GỐC (wiki chỉ [[link]] trang wiki — quy ước 2026-09-20).
             src_url = str(src_meta.get("source") or "").strip()
             label = src_path.stem.replace("_", " ")
@@ -828,6 +815,21 @@ class MCPServer:
             )
         if cap_failed:
             res["capture_failed"] = cap_failed
+        # Độ phủ NGUỒN (0 LLM): trang mỏng so với nguồn / chưa tách đủ → BÁO + nói rõ thiếu gì.
+        # Trước đây server im lặng nên 1 paper 65 KB gói trong 1 trang 4 KB vẫn "thành công".
+        cov = [c for s in sources
+               if not (c := wiki.source_coverage(self.vault_path, str(s))).get("error")]
+        if cov:
+            res["source_coverage"] = cov
+        if (thin := [c for c in cov if c["thin"]]) and "next_step" not in res:
+            c = thin[0]
+            res["next_step"] = (
+                f"CHƯA ĐỦ so với nguồn: {len(c['pages'])} trang đang trích "
+                f"`{c['source']}` (nguồn {c['raw_words']} từ → nên ≥{c['suggested_min_pages']} "
+                f"trang), số liệu phủ {c['numbers'][0]}/{c['numbers'][1]}, công thức "
+                f"{c['formulas'][0]}/{c['formulas'][1]}. Đọc tiếp nguồn (wiki_read) rồi wiki_save "
+                "bổ sung/TÁCH trang cho các ý trong `missing_facts` — giữ nguyên số và công thức."
+            )
         # Feedback ground-link: báo [[link]] trỏ trang chưa có + gợi ý tên gần đúng để agent sửa.
         chk = wiki.check_links(self.vault_path, body)
         res["broken_links"] = chk["broken_links"]

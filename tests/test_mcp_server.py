@@ -193,6 +193,36 @@ class TestMCPServer:
         srcs = vault_io.load_note(Path(res["page"])).meta["sources"]
         assert srcs == ["2026_arxiv_230600978_AWQ"]            # slug thật, không còn URL
 
+    def test_wiki_save_reports_thin_coverage_vs_source(self, server):
+        # Vault thật 2026-09-21: Gemini gói paper PagedAttention (65 KB, 31 mục) vào 1 trang 4 KB
+        # — giữ 4/99 số liệu, 0/63 công thức — mà server vẫn báo thành công. Nay server ĐO và bắt
+        # làm tiếp: nói rõ còn thiếu số/công thức nào và nên tách bao nhiêu trang.
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        paper = ("---\nsource: https://arxiv.org/abs/1\n---\n# Paper\n\n"
+                 + "## 1 Mở đầu\n" + ("nội dung dài. " * 400)
+                 + "\n\n## 2 Kết quả\nThông lượng tăng 2.4x so với baseline, PPL giảm 11.92 điểm.\n"
+                 + "Bộ nhớ hiệu dụng chỉ 20.4% trong hệ cũ; tiết kiệm 55% cho beam search.\n\n"
+                 + "## 3 Công thức\n$Q(w)=\\Delta\\cdot round(w/\\Delta)$ với "
+                 + "$\\Delta=max(|w|)$.\n")
+        (inbox / "paper.md").write_text(paper, encoding="utf-8")
+
+        thin = server.wiki_save("Paper mỏng", "Một trang sơ sài không có số liệu nào.",
+                                sources=["00_Inbox/paper.md"], page_type="concept")
+        cov = thin["source_coverage"][0]
+        assert cov["thin"] is True and cov["suggested_min_pages"] >= 3
+        assert cov["numbers"][0] < cov["numbers"][1] and cov["formulas"][0] == 0
+        assert any("20.4%" in f or "2.4x" in f for f in cov["missing_facts"])   # nói RÕ thiếu gì
+        assert "TÁCH trang" in thin["next_step"]
+
+        full = server.wiki_save(
+            "Paper mỏng",
+            "Bản đầy đủ: thông lượng tăng 2.4x, bộ nhớ hiệu dụng 20.4%, beam search tiết kiệm "
+            "55%, PPL 11.92. Công thức $Q(w)=\\Delta\\cdot round(w/\\Delta)$ với "
+            "$\\Delta=max(|w|)$. " + ("diễn giải thêm. " * 60),
+            sources=["00_Inbox/paper.md"], page_type="concept")
+        assert full["source_coverage"][0]["formulas"][0] >= 1        # công thức đã vào trang
+
     def test_wiki_save_refuses_paper_title_in_shouting_caps(self, server):
         # Gemini 3.1 Pro từng đặt tên trang = nguyên tiêu đề paper viết HOA → tên trang vô dụng
         # cho link/alias/tìm kiếm (file 'AWQ- ACTIVATION-AWARE WEIGHT QUANTIZATION FOR…').

@@ -284,6 +284,144 @@ def _extract_quantitative_blocks(raw_body: str, *, limit: int = 16000) -> str:
     return "\n\n".join(kept)[:limit]
 
 
+def source_coverage(vault: str | Path, source_slug: str) -> dict:
+    """Độ phủ 0-LLM của nguồn thô `source_slug` trên CÁC TRANG đang trích nó.
+
+    Vì sao: đường agent (`wiki_save` qua MCP) trước đây không kiểm gì — Gemini 3.1 Pro gói nguyên
+    paper PagedAttention (65 KB, 31 mục) vào 1 trang 4 KB, giữ 4/99 số liệu và 0/63 công thức mà
+    server vẫn báo OK. Đo theo thứ HAY RỤNG nhất (số metric + công thức trong khối định lượng của
+    nguồn), so với thân các trang có `sources` chứa slug này.
+
+    Trả {pages, suggested_min_pages, numbers: (phủ, tổng), formulas: (phủ, tổng), missing_numbers,
+    thin}: `thin=True` ⇒ nên bổ sung (`sb wiki enrich`, 0-LLM) hoặc TÁCH thêm trang.
+    """
+    from ..facts import _metric_nums
+    from .ledger import _resolve_source_cite, cite_slug
+
+    raw_path = _resolve_source_cite(vault, source_slug)
+    if raw_path is None:
+        return {"error": f"không thấy nguồn {source_slug!r}"}
+    raw = load_note(raw_path)
+    quant = _extract_quantitative_blocks(raw.body, limit=200_000)
+    # So theo SLUG: agent gửi '00_Inbox/x.md' còn `sources` trên trang đã chuẩn hoá thành 'x'
+    # (và trang cũ có thể còn '[[x|nhãn]]') → so chuỗi thô là hụt hết, báo oan 0% độ phủ.
+    slug = cite_slug(source_slug)
+    cited = [p for p in iter_wiki_pages(vault)
+             if any(cite_slug(str(s)) == slug for s in (p.meta.get("sources") or []))]
+    ptxt = "\n".join(p.body for p in cited)
+    # Chỉ đếm thứ CÓ NGHĨA: bỏ dòng tham chiếu (DOI/arXiv/URL) khỏi số liệu, và chỉ coi là "công
+    # thức" khi có dấu '=' hoặc dài ≥12 ký tự — đếm mọi `$…$` thì ký hiệu lẻ ($B$, $k$) làm tỉ lệ
+    # luôn trông thảm hại và cảnh báo mất giá trị.
+    quant_clean = _strip_citations(quant)
+    s_nums, p_nums = _metric_nums(quant_clean), _metric_nums(ptxt)
+    s_form, p_form = _math_set(quant_clean), _math_set(ptxt)
+    words = len(raw.body.split())
+    min_pages = suggested_min_pages(raw.body)
+    num_hit, form_hit = len(s_nums & p_nums), _math_covered(s_form, p_form)
+    # SỐ CHỐT = số trong ABSTRACT: ít, và là chỗ paper tự nêu kết quả chính ("2-4× throughput",
+    # "28.4x", "3.2x"). Tỉ lệ trên TOÀN VĂN không dùng được làm thước "đủ" — mẫu số là mọi ô bảng
+    # của paper 60 KB, trang wiki nào cũng chỉ ~5% và cảnh báo mất nghĩa (đo thật trên 3 paper).
+    head_nums = _metric_nums(_strip_citations(_abstract(raw.body)))
+    head_miss = sorted(head_nums - p_nums)
+    thin = bool(head_miss
+                or (len(s_form) >= 3 and form_hit == 0)
+                or len(ptxt) < 0.05 * len(raw.body))
+    return {
+        "source": source_slug, "raw_words": words,
+        "pages": [p.title for p in cited], "suggested_min_pages": min_pages,
+        "numbers": [num_hit, len(s_nums)], "formulas": [form_hit, len(s_form)],
+        "headline_numbers": [len(head_nums) - len(head_miss), len(head_nums)],
+        "missing_headline": head_miss[:10],
+        "missing_facts": _missing_quant_lines(quant, s_nums - p_nums, s_form - p_form),
+        "thin": thin,
+    }
+
+
+_REF_NOISE = ("doi", "arxiv:", "http", "isbn", "pp.", "proceedings")
+_MATH_ANY = re.compile(r"\$\$?[^$\n]+\$\$?")     # nhận CẢ $inline$ và $$display$$
+_CITE = re.compile(r"https?://\S+|\bdoi:\S+|\b[A-Z][\w-]+ et al\.|\((?:19|20)\d{2}[a-z]?\)")
+
+
+def _abstract(body: str) -> str:
+    """Phần Abstract của note thô do `capture` ghi (`## Abstract` → heading kế). Rỗng → 1.200 ký
+    tự đầu (note không phải paper vẫn nêu ý chính ở đầu)."""
+    m = re.search(r"^#+\s*Abstract\s*$", body, re.M)
+    if not m:
+        return body[:1200]
+    nxt = re.search(r"^#+\s+\S", body[m.end():], re.M)
+    return body[m.end(): m.end() + (nxt.start() if nxt else 2500)]
+
+
+_MATH_NOISE = re.compile(
+    r"\\[\s,;!]|\\quad|\\qquad|\\left|\\right|\\mathbf|\\mathit|\s+")   # `\ ` trước rồi mới \s+
+
+
+def _norm_math(formula: str) -> str:
+    """Công thức về dạng so sánh được: bỏ khoảng trắng + lệnh giãn cách LaTeX + dấu câu cuối.
+
+    So chuỗi y nguyên là quá giòn: nguồn viết `…,\\ o_{i}=…` còn trang viết `$$…\\quad o_i=…$$`
+    → cùng công thức mà báo 'mất' (đo thật trên trang PagedAttention tôi tự viết)."""
+    return _MATH_NOISE.sub("", formula.strip("$ \n")).rstrip(",.;").lower()
+
+
+def _math_set(text: str) -> set[str]:
+    """Công thức CÓ NGHĨA trong text (bỏ ký hiệu lẻ như $B$, $k$) ở dạng đã chuẩn hoá."""
+    return {n for f in _MATH_ANY.findall(text)
+            if (n := _norm_math(f)) and ("=" in n or len(n) >= 12)}
+
+
+def _math_covered(src: set[str], page: set[str]) -> int:
+    """Đếm công thức nguồn có trên trang: khớp CHỨA-NHAU (trang có thể tách/ghép công thức)."""
+    return sum(1 for s in src if any(s in p or p in s for p in page))
+
+
+def _strip_citations(text: str) -> str:
+    """Bỏ TRÍCH DẪN (URL, doi, 'Han et al.', năm trong ngoặc) nhưng GIỮ phần còn lại của dòng.
+
+    Lọc theo DÒNG là sai: abstract sau khi bóc HTML là MỘT dòng dài, hễ trong đó có link GitHub là
+    mất sạch số liệu (đo thật: abstract PagedAttention/MiniMax về 0 số → cảnh báo thành mù)."""
+    return _CITE.sub(" ", text)
+
+
+def _missing_quant_lines(quant: str, miss_nums: set[str], miss_forms: set[str],
+                         *, cap: int = 8) -> list[str]:
+    """Dòng ĐỊNH LƯỢNG của nguồn chứa số/công thức chưa có trên trang — nói ĐƯỢC cái gì còn thiếu.
+
+    Liệt kê số trần vô dụng (agent nhận '10.1145' thì biết làm gì?): DOI/arXiv-id/số trang trích
+    dẫn bị loại, phần còn lại trả nguyên văn dòng để agent chép đúng số vào trang.
+    """
+    out: list[str] = []
+    for line in quant.splitlines():
+        s = " ".join(line.split())
+        low = s.lower()
+        if len(s) < 24 or any(n in low for n in _REF_NOISE):
+            continue
+        from ..facts import _metric_nums
+
+        if (_metric_nums(s) & miss_nums) or _math_covered(_math_set(s) & miss_forms, miss_forms):
+            out.append(s[:180])
+        if len(out) >= cap:
+            break
+    return out
+
+
+def suggested_min_pages(content: str) -> int:
+    """Số trang TỐI THIỂU nên phân rã từ 1 nguồn (0 LLM, theo độ dài + số mục).
+
+    Thực tế vault (HippoRAG→15, WiCER→15, MRL→8, RAGAS→2) + concept-level granularity: <200 từ →1;
+    200–600 →2; 600–2000 (hoặc ≥3 heading) →3; 2000–5000 →5; >5000 →8.
+    """
+    words = len(content.split())
+    outline = [ln for ln in content.splitlines() if ln.lstrip().startswith("#")]
+    if words > 5000:
+        return 8
+    if words > 2000:
+        return 5
+    if words > 600 or len(outline) >= 3:
+        return 3
+    return 2 if words > 200 else 1
+
+
 def enrich_from_raw(vault: str | Path, title: str) -> dict:
     """0-LLM zero-loss: bổ sung công thức/số liệu/bảng từ RAW còn thiếu trên trang wiki.
 

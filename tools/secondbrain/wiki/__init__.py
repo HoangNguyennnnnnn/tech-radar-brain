@@ -63,6 +63,8 @@ from .consolidation import (
     enrich_from_raw,
     enrich_thin_pages,
     refresh_from_raw,
+    source_coverage,
+    suggested_min_pages,
     thin_pages,
 )
 from .ingestion import (

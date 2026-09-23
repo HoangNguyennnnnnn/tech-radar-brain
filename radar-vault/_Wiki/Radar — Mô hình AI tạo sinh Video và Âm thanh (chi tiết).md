@@ -16,7 +16,7 @@ updated: '2026-09-19'
 
 ## Tổng hợp đầy đủ
 
-Công nghệ tạo sinh đa phương tiện (multimodal generation) đang đạt được những bước tiến lớn về cả hiệu năng lẫn phương thức điều khiển:
+[[Công nghệ Tạo sinh]] đa phương tiện (multimodal generation) đang đạt được những bước tiến lớn về cả hiệu năng lẫn phương thức điều khiển:
 - **Remotion**: Cho phép lập trình viên tạo video bằng code React. Trong kỷ nguyên AI Agent, Remotion hỗ trợ tạo video tự động (agentically) từ ý tưởng thông qua coding agent, kết xuất hàng loạt (batch rendering) hàng triệu video trên hạ tầng riêng (Lambda, Vercel).
 - **LongCat-Video (Meituan)**: Mô hình nền tảng tạo video có kích thước 13.6B tham số, hợp nhất các tác vụ Text-to-Video, Image-to-Video và Video-Continuation trong một khung duy nhất. Nhờ được huấn luyện trước trên các tác vụ tiếp nối video và áp dụng cơ chế Block Sparse Attention kết hợp thuật toán tối ưu hóa GRPO (RLHF đa phần thưởng), mô hình có thể tạo ra các video dài vài phút ở độ phân giải 720p, 30fps mà không bị trôi màu hay giảm chất lượng.
 - **VoxCPM2 (OpenBMB)**: Hệ thống TTS không cần tokenizer, trực tiếp tạo ra các biểu diễn âm thanh liên tục thông qua kiến trúc khuếch tán tự hồi quy (diffusion autoregressive) dựa trên xương sống MiniCPM-4 (2B tham số). Mô hình được huấn luyện trên hơn 2 triệu giờ dữ liệu âm thanh, hỗ trợ 30 ngôn ngữ, cho phép thiết kế giọng nói từ mô tả văn bản (Voice Design) và nhân bản giọng nói có kiểm soát (Controllable Cloning) ở chất lượng phòng thu 48kHz.

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Remotion
 - LongCat-Video
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-19'
+updated: '2026-09-21'
 ---
 
 # Mô hình AI tạo sinh Video và Âm thanh
@@ -36,6 +36,7 @@ updated: '2026-09-19'
 - [[2026-09-16_radar_OpenBMBVoxCPM|OpenBMB/VoxCPM]] · [link](https://github.com/OpenBMB/VoxCPM)
 
 ## Liên quan
+- [[Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM]]
 - [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện]]
 - [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống]]
 - [[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện (chi tiết)]]

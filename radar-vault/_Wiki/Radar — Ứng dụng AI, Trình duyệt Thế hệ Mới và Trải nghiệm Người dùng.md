@@ -1,10 +1,17 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Trình duyệt Thế hệ Mới", "Trình duyệt web thế hệ mới", "cuộc chiến AI tích hợp"]
-updated: 2026-07-22
-status: draft
+aliases:
+- Trình duyệt Thế hệ Mới
+- Trình duyệt web thế hệ mới
+- cuộc chiến AI tích hợp
 source_count: 6
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-07-22
 ---
 
 # Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng

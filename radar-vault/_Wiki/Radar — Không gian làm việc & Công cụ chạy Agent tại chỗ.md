@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-20'
+updated: '2026-09-21'
 ---
 
 # Không gian làm việc & Công cụ chạy Agent tại chỗ
@@ -25,7 +25,7 @@ updated: '2026-09-20'
 ## Điểm chính
 
 - Xu hướng chuyển dịch sang các không gian làm việc cục bộ (local-first) và bảo mật cho các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] như Claude Code và OpenAI Codex.
-- NanmiCoder phát triển cc-haha, không gian làm việc máy tính đa nền tảng cho Claude Code hỗ trợ duyệt web tích hợp, quản lý MCP và SubAgent.
+- NanmiCoder phát triển [[Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex|cc-haha]], không gian làm việc máy tính đa nền tảng cho Claude Code hỗ trợ duyệt web tích hợp, quản lý MCP và SubAgent.
 - tty7 giới thiệu terminal workbench viết bằng Rust, kết xuất đồ họa bằng GPU, hỗ trợ phiên làm việc bền bỉ và tích hợp sâu với các coding agent.
 - WebCodex và Coder cung cấp môi trường phát triển thực tế trên máy cục bộ hoặc hạ tầng tự lưu trữ cho các cloud agent (ChatGPT, Claude) mà không cần chuyển mã nguồn lên đám mây.
 - OpenBitFun và Freebuff mang đến các không gian làm việc và agent miễn phí/mã nguồn mở chạy trực tiếp trên máy tính cá nhân hoặc CLI.
@@ -44,6 +44,7 @@ updated: '2026-09-20'
 - [[2026-09-19_radar_CodebuffAIfreebuff|CodebuffAI/freebuff]] · [link](https://github.com/CodebuffAI/freebuff)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]
 - [[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]

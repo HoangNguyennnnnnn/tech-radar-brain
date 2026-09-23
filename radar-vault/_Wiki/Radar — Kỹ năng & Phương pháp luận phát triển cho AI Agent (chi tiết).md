@@ -20,7 +20,7 @@ updated: '2026-08-21'
 - **Claude Ads**: Công cụ hỗ trợ vận hành truyền thông trả phí dành riêng cho Claude Code. Hỗ trợ kiểm toán tài khoản, lập kế hoạch ngân sách, tạo nội dung quảng cáo và báo cáo định dạng JSON/Markdown trên 12 nền tảng (Google, Meta, TikTok, X...).
 - **Superpowers**: Phương pháp luận phát triển phần mềm dành cho coding agent. Thay vì viết code ngay, agent sẽ làm rõ yêu cầu, chia nhỏ thiết kế, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] thực hiện theo chuẩn TDD (Test-Driven Development) và điều phối các sub-agent thực hiện.
 - **[[Radar — Kỹ năng & Phương pháp luận phát triển cho AI Agent|mattpocock-skills]]**: Thư viện kỹ năng nhỏ gọn, dễ tùy biến cho kỹ sư phần mềm sử dụng [[AI Agent]], có thể cài đặt dưới dạng plugin của Claude Code hoặc sao chép trực tiếp vào dự án.
-- **[[Radar — Kỹ năng & Phương pháp luận phát triển cho AI Agent|career-ops]]**: Hệ thống tìm kiếm việc làm tự động chạy trên các CLI của AI agent. Công cụ tự động quét các cổng tuyển dụng, đánh giá tin tuyển dụng theo thang điểm từ 1.0 đến 5.0, tùy chỉnh CV định dạng PDF và theo dõi trạng thái ứng tuyển.
+- **[[Radar — Kỹ năng & Phương pháp luận phát triển cho AI Agent|career-ops]]**: Hệ thống tìm kiếm việc làm tự động chạy trên các CLI của [[AI Agent]]. Công cụ tự động quét các cổng tuyển dụng, đánh giá tin tuyển dụng theo thang điểm từ 1.0 đến 5.0, tùy chỉnh CV định dạng PDF và theo dõi trạng thái ứng tuyển.
 
 ---
 

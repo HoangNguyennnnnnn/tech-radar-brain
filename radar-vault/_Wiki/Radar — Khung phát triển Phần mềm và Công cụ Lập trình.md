@@ -26,7 +26,7 @@ updated: '2026-09-16'
 - Pyrefly là công cụ kiểm tra kiểu (type checker) siêu nhanh cho Python, được Meta sử dụng cho mã nguồn 20 triệu dòng của Instagram.
 - Wasmtime là môi trường chạy WebAssembly (runtime) độc lập, an toàn và tuân thủ các tiêu chuẩn của Bytecode Alliance.
 - Dioxus và Expo cung cấp các khung phát triển ứng dụng đa nền tảng (web, di động, desktop) từ một cơ sở mã nguồn duy nhất.
-- Hugging Face Transformers tiếp tục là khung định nghĩa mô hình cốt lõi cho các tác vụ học máy trong hệ sinh thái AI.
+- [[Hugging Face]] Transformers tiếp tục là khung định nghĩa mô hình cốt lõi cho các tác vụ học máy trong hệ sinh thái AI.
 - Wechaty đơn giản hóa việc xây dựng chatbot thông qua SDK tự động hóa quy trình hội thoại (Conversational RPA) đa nền tảng.
 
 ## Chi tiết

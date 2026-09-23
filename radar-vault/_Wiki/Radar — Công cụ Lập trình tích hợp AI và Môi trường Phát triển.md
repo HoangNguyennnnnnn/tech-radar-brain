@@ -26,7 +26,7 @@ updated: '2026-08-23'
 - Các môi trường phát triển (IDE, Terminal) và công cụ bổ trợ đang tích hợp sâu [[AI Agent]] để tự động hóa tác vụ của lập trình viên.
 - **Warp (33)** chuyển mình thành môi trường phát triển agentic (agentic development environment) với sự tài trợ của OpenAI.
 - **Zed (13)** tiếp tục phát triển trình biên tập mã nguồn hiệu năng cao, hỗ trợ multiplayer.
-- **Browser Use (42)** cho phép AI agent tự động tương tác với trình duyệt web như con người.
+- **Browser Use (42)** cho phép [[AI Agent]] tự động tương tác với trình duyệt web như con người.
 - **DBX (55)** tích hợp AI và MCP Server vào trình quản lý cơ sở dữ liệu siêu nhẹ (20 MB) hỗ trợ hơn 80 loại database.
 
 ## Chi tiết

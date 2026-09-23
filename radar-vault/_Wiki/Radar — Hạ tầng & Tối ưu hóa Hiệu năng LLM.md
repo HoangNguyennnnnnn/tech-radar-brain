@@ -28,7 +28,7 @@ updated: '2026-09-15'
 - [[NVIDIA]] giới thiệu `cuda-oxide`, trình biên dịch Rust-to-CUDA cho phép viết các nhân GPU SIMT trực tiếp bằng ngôn ngữ Rust an toàn.
 - `Mesh LLM` và `GPUStack` cung cấp các giải pháp quản lý cụm GPU phân tán và điều phối các công cụ suy luận hiệu năng cao (vLLM, SGLang).
 - `FalkorDB` tối ưu hóa cơ sở dữ liệu đồ thị bằng ma trận thưa và đại số tuyến tính để phục vụ GraphRAG cho LLM với độ trễ cực thấp.
-- Hugging Face phát hành đường ống thoại `speech-to-speech` độ trễ thấp, mô-đun hóa hoàn toàn từ VAD, STT, LLM đến TTS bằng các mô hình mã nguồn mở.
+- [[Hugging Face]] phát hành đường ống thoại `speech-to-speech` độ trễ thấp, mô-đun hóa hoàn toàn từ VAD, STT, LLM đến TTS bằng các mô hình mã nguồn mở.
 - `Supermemory` dẫn đầu các bảng xếp hạng bộ nhớ AI nhờ khả năng trích xuất sự thật từ hội thoại và duy trì hồ sơ người dùng với độ trễ ~50ms.
 
 ## Chi tiết

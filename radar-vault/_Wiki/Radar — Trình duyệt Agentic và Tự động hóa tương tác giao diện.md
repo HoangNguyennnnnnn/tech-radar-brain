@@ -25,7 +25,7 @@ updated: '2026-09-12'
 - `BrowserOS` giới thiệu trình duyệt Agentic nguồn mở (nhánh rẽ của Chromium) gồm `BrowserClaw` cho phép AI Agent điều khiển trực tiếp các tài khoản đã đăng nhập.
 - `Puppeteer` cập nhật hỗ trợ giao thức WebMCP và máy chủ MCP `chrome-devtools-mcp` phục vụ tự động hóa trình duyệt.
 - `Screenpipe` (thuộc YC S26) ghi lại màn hình và âm thanh cục bộ 24/7 để tạo bộ nhớ tìm kiếm được và SOP cho [[AI Agent]].
-- `HyperFrames` chuyển đổi mã HTML/CSS thành video MP4 chất lượng cao, tối ưu hóa cho quy trình sản xuất tự động của AI Agent.
+- `HyperFrames` chuyển đổi mã HTML/CSS thành video MP4 chất lượng cao, tối ưu hóa cho quy trình sản xuất tự động của [[AI Agent]].
 - Công cụ `Y2A-Auto` tự động hóa toàn bộ quy trình tải, dịch phụ đề bằng [[Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ|Whisper]], kiểm duyệt và đăng tải video từ YouTube sang AcFun/Bilibili.
 
 ## Chi tiết

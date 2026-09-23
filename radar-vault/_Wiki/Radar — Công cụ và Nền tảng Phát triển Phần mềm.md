@@ -32,7 +32,7 @@ updated: '2026-09-18'
 - LocalSend là giải pháp chia sẻ tệp mã nguồn mở, đa nền tảng, không cần internet.
 - Mailspring là ứng dụng email mã nguồn mở, nhanh và hiệu quả.
 - CZSC là công cụ phân tích kỹ thuật dựa trên "Chan Lun" cho chứng khoán và futures, với lõi Rust.
-- Transformers của Hugging Face là framework định nghĩa mô hình học máy tiên tiến.
+- Transformers của [[Hugging Face]] là framework định nghĩa mô hình học máy tiên tiến.
 - Dioxus là framework ứng dụng fullstack cho web, desktop, mobile.
 - Angular tiếp tục là nền tảng phát triển web hiện đại.
 - [[Radar — Công cụ và Nền tảng Đồ họa & Trực quan hóa Dữ liệu|Cool Retro Term]] là trình giả lập terminal có giao diện đẹp mắt.

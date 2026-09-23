@@ -26,7 +26,7 @@ updated: '2026-09-12'
 - Các công cụ cào dữ liệu (scraping) và tự động hóa trình duyệt được thiết kế lại để cung cấp đầu ra dạng Markdown sạch hoặc JSON cấu trúc, tối ưu hóa lượng token cho LLM.
 - Firecrawl (bài 4) và Crawl4AI (bài 28) dẫn đầu về khả năng chuyển đổi toàn bộ trang web phức tạp thành dữ liệu sẵn sàng cho RAG và [[AI Agent]].
 - Browser Use (bài 34) cho phép [[AI Agent]] tự động thực hiện các tác vụ trên trình duyệt như điền form, trích xuất dữ liệu hoặc kiểm thử QA.
-- Agent Reach (bài 35) giúp AI Agent vượt qua các rào cản chặn IP, yêu cầu đăng nhập để đọc dữ liệu từ Twitter, Reddit, YouTube, Bilibili, Tiểu Hồng Thư hoàn toàn miễn phí.
+- Agent Reach (bài 35) giúp [[AI Agent]] vượt qua các rào cản chặn IP, yêu cầu đăng nhập để đọc dữ liệu từ Twitter, Reddit, YouTube, Bilibili, Tiểu Hồng Thư hoàn toàn miễn phí.
 - Ego-lite (bài 50) là trình duyệt song song đầu tiên cho phép người dùng và AI Agent chia sẻ chung trạng thái đăng nhập mà không tranh chấp tab.
 
 ## Chi tiết

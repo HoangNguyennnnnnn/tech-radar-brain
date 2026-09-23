@@ -1,5 +1,12 @@
 ---
-aliases: ["Claude Code", "Codex", "Lightpanda", "Camoufox", "nono", "funes", "DeerFlow"]
+aliases:
+- Claude Code
+- Codex
+- Lightpanda
+- Camoufox
+- nono
+- funes
+- DeerFlow
 source_count: 12
 status: draft
 tags:
@@ -18,7 +25,7 @@ updated: '2026-09-11'
 ## Điểm chính
 
 - Sự bùng nổ của các khung vận hành (harness) và môi trường chạy (sandbox) bảo mật cho [[AI Agent]] như DeerFlow, [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|nono]], và [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)|LazyCodex]].
-- Trình duyệt headless chuyên dụng cho AI Agent (Lightpanda viết bằng [[Radar — Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent|Zig]], Camoufox giả lập vân tay trình duyệt ở cấp C++) giúp vượt qua các hệ thống chặn bot.
+- Trình duyệt headless chuyên dụng cho [[AI Agent]] (Lightpanda viết bằng [[Radar — Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent|Zig]], Camoufox giả lập vân tay trình duyệt ở cấp C++) giúp vượt qua các hệ thống chặn bot.
 - Giải pháp quản lý bộ nhớ dài hạn (funes) và đồng bộ ngữ cảnh liên tục (CocoIndex) cho các tác vụ phức tạp kéo dài.
 - Các bộ công cụ tối ưu hóa quy trình làm việc (loop engineering, everything-claude-code) giúp tự động hóa việc viết mã và sửa lỗi.
 

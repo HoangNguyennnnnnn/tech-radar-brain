@@ -26,7 +26,7 @@ updated: '2026-09-14'
 - Xu hướng chuyển dịch từ prompt đơn lẻ sang "Agent Harness" (khung vận hành) để tối ưu hóa khả năng tự chủ của LLM.
 - Ra mắt các công cụ quản lý kỹ năng tiêu chuẩn hóa như `skills` CLI của Vercel và kho lưu trữ `skill` tự động cập nhật.
 - Giải pháp quản lý agent cấp doanh nghiệp xuất hiện với `teamai-cli` của Tencent, giúp đồng bộ hóa kỹ năng và quy tắc cho toàn đội ngũ.
-- Tích hợp bộ nhớ dài hạn (durable [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) xuyên suốt các phiên làm việc thông qua `funes` (Hugging Face).
+- Tích hợp bộ nhớ dài hạn (durable [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) xuyên suốt các phiên làm việc thông qua `funes` ([[Hugging Face]]).
 - Các môi trường desktop chuyên dụng cho coding agent như `PI-Desktop` giúp tách biệt quy trình làm việc khỏi terminal truyền thống.
 
 ## Chi tiết

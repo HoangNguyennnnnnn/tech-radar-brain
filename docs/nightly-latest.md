@@ -1,29 +1,30 @@
-# Nightly Dreaming — 2026-09-20
+# Nightly Dreaming — 2026-09-22
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
 
 Liên kết yếu (giống nhau nhưng CHƯA nối) — 15:
-    - [[BatchWiCER and Academic References]] ↔ [[Online WiCER]]  (sim 0.832)
-    - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.79)
-    - [[Wiki Compiler Implementations (Insight)]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.785)
-    - [[Architecture Search (LCLM)]] ↔ [[LCLM Architecture Search and Training Datasets]]  (sim 0.779)
-    - [[Ba thao tác cốt lõi trong LLM Wiki]] ↔ [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]  (sim 0.776)
-    - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[Wiki Compiler]]  (sim 0.776)
-    - [[Công cụ và Thực thi LLM Wiki]] ↔ [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]  (sim 0.775)
-    - [[Global wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.775)
-    - [[Purpose.md — Linh hồn của Wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.772)
-    - [[Triển khai Thực tế và Hệ sinh thái LLM Wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.77)
-    - [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.766)
-    - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[Triển khai Thực tế và Hệ sinh thái LLM Wiki]]  (sim 0.765)
-    - [[Công cụ và Thực thi LLM Wiki]] ↔ [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]]  (sim 0.759)
-    - [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]] ↔ [[Open-Source LLM Wiki Implementations and Guides]]  (sim 0.759)
-    - [[Open-Source LLM Wiki Implementations and Guides]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.758)
+    - [[Huấn luyện và Quy trình Đào tạo LCLM]] ↔ [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]  (sim 0.822)
+    - [[LCLM Architecture Search and Training Datasets]] ↔ [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]  (sim 0.791)
+    - [[LLM-as-a-Judge Framework và Các Benchmark Đánh giá]] ↔ [[Đánh giá Thực nghiệm và Điều kiện Chính quy hóa LCC]]  (sim 0.778)
+    - [[Open-Source LLM Wiki Implementations and Guides]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.777)
+    - [[Ba thao tác cốt lõi trong LLM Wiki]] ↔ [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]  (sim 0.775)
+    - [[Open-Source LLM Wiki Implementations and Guides]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.774)
+    - [[Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh]] ↔ [[Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases]]  (sim 0.772)
+    - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[Wiki Compiler]]  (sim 0.771)
+    - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.769)
+    - [[Wiki Compiler Implementations (Insight)]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.768)
+    - [[Triển khai Thực tế và Hệ sinh thái LLM Wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.764)
+    - [[Agentic RAG]] ↔ [[Các thế hệ phát triển RAG (SOTA)]]  (sim 0.762)
+    - [[atomicstrata-llm-wiki-compiler]] ↔ [[ussumantllm-wiki-compiler-github-repository]]  (sim 0.761)
+    - [[Purpose.md — Linh hồn của Wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.76)
+    - [[Công cụ và Thực thi LLM Wiki]] ↔ [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]  (sim 0.759)
 
 Nguồn bị bỏ quên (raw chưa ingest) — 0:
 
-Trang thiếu nguồn (coverage thấp) — 26:
+Trang thiếu nguồn (coverage thấp) — 27:
     - AI Agent
+    - AWQ hay GPTQ — chọn mặc định cho model mới
     - An toàn AI
     - Công nghệ Tạo sinh
     - Enterprise AI
@@ -37,17 +38,15 @@ Trang thiếu nguồn (coverage thấp) — 26:
     - NVIDIA
     - Ransomware
     - Thuật toán — BM25
-    - Thuật toán — Cascade Auto-Wikilink & df-filter
 ```
 ✓ 4 note hợp lệ.
-Lint wiki: 447 trang
+Lint wiki: 450 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
-  Broken link [[...]]: 1
-    - AutoGPT → [[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut]]
+  Broken link [[...]]: 0
   Stale (updated cũ): 0
   Thiếu frontmatter type/updated: 0
-  Thiếu cross-ref (nhắc tên, chưa link): 88
+  Thiếu cross-ref (nhắc tên, chưa link): 85
     - AI Hermes (Nous Research) nhắc 'NVIDIA' → nên [[NVIDIA]]
     - AI Hermes (Nous Research) nhắc 'Modular RAG' → nên [[Modular RAG]]
     - AI Hermes (Nous Research) nhắc 'Multimodal RAG' → nên [[Multimodal RAG]]
@@ -70,11 +69,10 @@ Models]]
 [[PageRank]]
     - Bản đồ — Thuật toán & Kỹ thuật (toàn bộ) nhắc 'Mem0' → nên [[Mem0]]
   Khái niệm nên có trang riêng: 0
-  Write-back chưa review (LLM tự viết, status=draft): 7
+  Write-back chưa review (LLM tự viết, status=draft): 6
     - Blockchain
     - Cryptocurrency
     - DeFi
-    - MediaCrawler
     - Memcached
     - Orca (ADE)
     - Sakana Fugu
@@ -92,16 +90,15 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
     - Multimodal AI
     - Tấn công mạng sử dụng AI
 ✓ Layer-1: reindex + đóng 0 lỗi.
-Error Book: 2 lỗi mở / 2 tổng (+2 mới) · 2 luật đang inject.
+Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-09-20 · 2 lỗi mở / 2 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-09-22 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |
 |---|---:|---|
-| dangling_link | 1 | AutoGPT → 
-[[2026-06-20_GitHub_-_Significant-GravitasAutoGPT_ |
+| dangling_link | 0 | — |
 | incomplete_page | 0 | — |
 | malformed_ref | 1 | OpenHermes (Dataset) → 
 https://huggingface.co/datasets/tekni |
@@ -113,8 +110,6 @@ https://huggingface.co/datasets/tekni |
 ## Luật đang INJECT vào compile prompt (constraint injection)
 > Mỗi lần `ingest`, các luật này được nhét vào prompt để LLM tránh lặp lỗi:
 
-- Chỉ [] tới trang ĐÃ CÓ trong danh sách, hoặc entity bạn đang tạo trong CÙNG 
-lần này. Không link tới trang không tồn tại.
 - Trích nguồn đúng dạng [] hoặc URL đầy đủ ĐÃ capture; không để ref rỗng/sai.
 
 File lạ ở _Wiki/: 0 · thiếu source_count: 0 · aliases gộp thêm: 0 · thân cần 

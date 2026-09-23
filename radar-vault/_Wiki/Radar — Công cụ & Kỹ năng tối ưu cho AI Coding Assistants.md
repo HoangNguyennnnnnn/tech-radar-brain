@@ -24,8 +24,8 @@ updated: '2026-08-30'
 ## Điểm chính
 
 - Các công cụ quản lý bộ nhớ và ngữ cảnh như agentmemory và [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent|Context Engineering Kit]] giúp [[AI Agent]] ghi nhớ thông tin dài hạn và tối ưu hóa lượng token tiêu thụ.
-- BrowserSkill và [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent|Chrome DevTools MCP]] cho phép AI agent tương tác trực tiếp với trình duyệt thực tế của người dùng mà không làm gián đoạn công việc.
-- Luvus và Tutti cung cấp giao diện quản lý (mission control) và không gian làm việc chung để điều phối, giám sát nhiều AI agent chạy song song.
+- BrowserSkill và [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent|Chrome DevTools MCP]] cho phép [[AI Agent]] tương tác trực tiếp với trình duyệt thực tế của người dùng mà không làm gián đoạn công việc.
+- Luvus và Tutti cung cấp giao diện quản lý (mission control) và không gian làm việc chung để điều phối, giám sát nhiều [[AI Agent]] chạy song song.
 - Các kỹ năng chuyên biệt như Graphify (chuyển mã nguồn thành đồ thị tri thức), Archify (vẽ sơ đồ kiến trúc từ JSON) và Scientific Agent Skills (hỗ trợ nghiên cứu khoa học) mở rộng khả năng của agent.
 - Worktrunk và gstack tối ưu hóa quy trình làm việc của lập trình viên đơn lẻ bằng cách tự động hóa quản lý Git worktree và tích hợp hàng chục công cụ điều hành.
 

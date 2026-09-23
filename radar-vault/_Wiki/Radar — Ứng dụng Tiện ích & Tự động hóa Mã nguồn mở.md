@@ -13,7 +13,7 @@ aliases:
 - Remotion
 - Hyperswitch
 - Tinycast
-updated: '2026-09-20'
+updated: '2026-09-21'
 status: draft
 source_count: 10
 ---
@@ -47,6 +47,7 @@ source_count: 10
 - [[2026-09-18_radar_abue-ammartinycast|abue-ammar/tinycast]] · [link](https://github.com/abue-ammar/tinycast)
 
 ## Liên quan
+- [[Radar — Ứng dụng Local-first và Đời sống]]
 - [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật]]
 - [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]
 - [[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source (chi tiết)]]

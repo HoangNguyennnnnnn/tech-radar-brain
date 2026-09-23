@@ -5,7 +5,7 @@ aliases:
 - Góc nhìn Văn hóa
 - Chuyện bên lề ngành Công nghệ
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

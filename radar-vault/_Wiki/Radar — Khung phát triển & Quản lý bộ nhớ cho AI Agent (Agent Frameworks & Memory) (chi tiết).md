@@ -22,8 +22,8 @@ updated: '2026-09-17'
 - **Khung phát triển Agent (Agent Frameworks)**:
   - *[[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|DeerFlow]] 2.0 (ByteDance)*: Khung vận hành SuperAgent mã nguồn mở hỗ trợ điều phối sub-agent, bộ nhớ, môi trường sandbox và kỹ năng để xử lý các tác vụ phức tạp kéo dài từ vài phút đến vài giờ. Khuyên dùng với các mô hình Doubao-Seed-2.0-Code, DeepSeek v3.2 và Kimi 2.5.
   - *Deep Agents (LangChain)*: Thư viện JavaScript/TypeScript được tối ưu hóa cho các tác vụ dài hạn, đa bước. Tích hợp sẵn khả năng phân rã sub-agent, quản lý ngữ cảnh, truy cập shell trong sandbox, bộ nhớ vĩnh viễn và cơ chế duyệt thủ công (human-in-the-loop). Đi kèm công cụ dòng lệnh `dcode`.
-  - *Flowise*: Công cụ xây dựng AI Agent trực quan (no-code/low-code) hỗ trợ cài đặt nhanh qua npm hoặc Docker.
-  - *[[Radar — Hệ điều hành và Khung quản lý AI Agent|500 AI Agents Projects]]*: Bộ sưu tập tuyển chọn hơn 500 dự án và trường hợp sử dụng AI Agent thực tế trên nhiều lĩnh vực (Y tế, Tài chính, Giáo dục) sử dụng các khung phổ biến như [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)|LangGraph]], CrewAI, AutoGen, Agno.
+  - *Flowise*: Công cụ xây dựng [[AI Agent]] trực quan (no-code/low-code) hỗ trợ cài đặt nhanh qua npm hoặc Docker.
+  - *[[Radar — Hệ điều hành và Khung quản lý AI Agent|500 AI Agents Projects]]*: Bộ sưu tập tuyển chọn hơn 500 dự án và trường hợp sử dụng [[AI Agent]] thực tế trên nhiều lĩnh vực (Y tế, Tài chính, Giáo dục) sử dụng các khung phổ biến như [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)|LangGraph]], CrewAI, AutoGen, Agno.
 - **Nghiên cứu tự trị**:
   - *autoresearch (Karpathy)*: Dự án thử nghiệm cho phép AI Agent tự động chạy các thí nghiệm huấn luyện mô hình nanochat trên một GPU duy nhất. Agent tự sửa mã nguồn, chạy thử 5 phút, đánh giá kết quả và lặp lại liên tục dựa trên tệp cấu hình `program.md`.
   - *Hermes Agent (Nous Research)*: AI Agent tự cải tiến với vòng lặp học tập tích hợp, tự tạo kỹ năng từ trải nghiệm và lưu trữ bộ nhớ phiên làm việc qua FTS5.

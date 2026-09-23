@@ -32,7 +32,7 @@ updated: '2026-09-17'
 - Clippy là bộ công cụ linting cho Rust.
 - LibreChat là bản sao ChatGPT nâng cao với các tính năng agentic.
 - CZSC là công cụ phân tích kỹ thuật với lõi Rust.
-- Transformers của Hugging Face là framework định nghĩa mô hình học máy.
+- Transformers của [[Hugging Face]] là framework định nghĩa mô hình học máy.
 - OpenCodeReview sử dụng AI để đánh giá mã nguồn.
 - Background Agents cho phép các tác vụ lập trình chạy nền.
 - No AI Slop loại bỏ các mẫu câu "AI slop" khỏi văn bản.

@@ -3,7 +3,7 @@ aliases:
 - nén token
 - phục vụ mô hình (LLM Serving &
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

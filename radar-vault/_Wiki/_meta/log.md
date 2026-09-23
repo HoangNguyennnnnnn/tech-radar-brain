@@ -3696,3 +3696,67 @@ orphan=0 broken=0 stale=0
 
 ## [2026-09-20] lint | 1378 trang
 orphan=0 broken=0 stale=0
+
+## [2026-09-21] radar | 10 note
+→ mode=llm · 0 cập nhật · 35 archived
+
+## [2026-09-21] evolve | Radar — Khung phát triển và Môi trường chạy AI Agent
+→ nối Radar — Khung phát triển & SDK cho AI Agent, Radar — Khung phát triển & Môi trường thực thi AI Agent
+
+## [2026-09-21] evolve | Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex
+→ nối Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ, Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal, Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm
+
+## [2026-09-21] evolve | Radar — Môi trường phát triển và Huấn luyện Agentic
+→ nối Radar — Khung phát triển & SDK cho AI Agent, Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)
+
+## [2026-09-21] evolve | Radar — Hạ tầng dữ liệu và Bộ nhớ cho AI
+→ nối Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer)
+
+## [2026-09-21] evolve | Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM
+→ nối Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện, Radar — Mô hình AI tạo sinh Video và Âm thanh, Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)
+
+## [2026-09-21] evolve | Radar — Ứng dụng Tài chính và Đầu tư tích hợp AI
+→ nối Radar — Tài chính, Đầu tư và Tác động Xã hội của AI
+
+## [2026-09-21] evolve | Radar — Hạ tầng mạng, Bảo mật và Hệ thống phân tán
+→ nối Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp, Radar — Giao thức mạng, Proxy và Bảo mật kết nối
+
+## [2026-09-21] evolve | Radar — Ứng dụng Local-first và Đời sống
+→ nối Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở (chi tiết), Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở
+
+## [2026-09-21] link | 150 link / 137 trang
+→ cascade T0/T1 · 568 gray
+
+## [2026-09-21] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-09-22] radar | 8 note
+→ mode=llm · 1 cập nhật · 8 archived
+
+## [2026-09-22] evolve | Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)
+→ nối Radar — Môi trường phát triển và Huấn luyện Agentic, Radar — Khung phát triển và Môi trường chạy AI Agent, Radar — Khung phát triển & SDK cho AI Agent
+
+## [2026-09-22] evolve | Radar — Tiện ích mở rộng & Giao diện quản lý cho Claude Code và Codex
+→ nối Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex
+
+## [2026-09-22] evolve | Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI
+→ nối Radar — Công cụ Đa phương tiện và Trình giả lập
+
+## [2026-09-22] evolve | Radar — Cơ sở hạ tầng Dữ liệu, Huấn luyện & Suy luận AI
+→ nối Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM, Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM (chi tiết), Radar — Mô hình nền tảng và Khung huấn luyện AI
+
+## [2026-09-22] evolve | Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao
+→ nối Radar — Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust, Radar — Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng, Radar — Bản tin Công nghệ và Cộng đồng
+
+## [2026-09-22] evolve | Radar — Hạ tầng mạng, Bảo mật và Hệ thống phân tán
+→ nối Radar — Phát triển Web, Cơ sở dữ liệu & Giám sát hệ thống
+
+## [2026-09-22] evolve | Radar — Ứng dụng AI trong Tài chính & Đầu tư
+→ nối Radar — Ứng dụng Tài chính và Đầu tư tích hợp AI, Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán, Radar — Ứng dụng Tài chính và Đầu tư tích hợp AI (chi tiết)
+
+## [2026-09-22] evolve | Radar — Ứng dụng Đời sống, Giáo dục & Tiện ích Cá nhân
+→ nối Radar — Ứng dụng Local-first và Đời sống
+
+## [2026-09-22] link | 64 link / 55 trang
+→ cascade T0/T1 · 584 gray
+
+## [2026-09-22] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

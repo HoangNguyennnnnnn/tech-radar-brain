@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - yt-dlp
 - ReClip
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-04'
+updated: '2026-09-22'
 ---
 
 # Công cụ Đa phương tiện và Trình giả lập
@@ -40,6 +40,7 @@ updated: '2026-09-04'
 - [[2026-09-01_radar_ruffle-rsruffle|ruffle-rs/ruffle]] · [link](https://github.com/ruffle-rs/ruffle)
 
 ## Liên quan
+- [[Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI]]
 - [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện]]
 - [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở]]
 - [[Radar — Công cụ Truyền thông, Giải trí & Giả lập]]

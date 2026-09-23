@@ -1,5 +1,14 @@
 ---
-aliases: ["Orca", "SkillOpt", "OpenCodeReview", "Agent OS", "Claude Code", "OpenAI", "Gemini", "Nango", "Open Source"]
+aliases:
+- Orca
+- SkillOpt
+- OpenCodeReview
+- Agent OS
+- Claude Code
+- OpenAI
+- Gemini
+- Nango
+- Open Source
 source_count: 30
 status: draft
 tags:
@@ -18,10 +27,10 @@ updated: '2026-09-20'
 ## Điểm chính
 
 - Các nền tảng và framework mới đang nổi lên để xây dựng và quản lý các [[AI Agent]], tập trung vào khả năng tự động hóa, tích hợp, và quản lý quy trình làm việc phức tạp.
-- Nhiều dự án nhấn mạnh vào việc cung cấp các "skills" hoặc "plugins" để mở rộng khả năng của AI Agent, cho phép chúng tương tác với các API, công cụ, và dữ liệu bên ngoài.
+- Nhiều dự án nhấn mạnh vào việc cung cấp các "skills" hoặc "plugins" để mở rộng khả năng của [[AI Agent]], cho phép chúng tương tác với các API, công cụ, và dữ liệu bên ngoài.
 - Các công cụ mới như OpenCodeReview, PentAGI, và Orca tập trung vào việc nâng cao hiệu suất, bảo mật, và khả năng tự động hóa cho các tác vụ chuyên biệt như đánh giá mã nguồn, kiểm thử thâm nhập, và nghiên cứu sâu.
 - Xu hướng tích hợp AI vào các quy trình làm việc hiện có, từ phát triển phần mềm đến quản lý [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] và nghiên cứu.
-- Việc quản lý và chia sẻ "trí nhớ" (memory) cho các AI Agent đang trở thành một lĩnh vực quan trọng, giúp chúng duy trì ngữ cảnh và học hỏi theo thời gian.
+- Việc quản lý và chia sẻ "trí nhớ" (memory) cho các [[AI Agent]] đang trở thành một lĩnh vực quan trọng, giúp chúng duy trì ngữ cảnh và học hỏi theo thời gian.
 
 ## Chi tiết
 

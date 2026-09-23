@@ -23,11 +23,11 @@ updated: '2026-08-17'
 
 ## Điểm chính
 
-- Xu hướng phát triển mạnh mẽ của các [[AI Agent]] chạy cục bộ (local-first) và tích hợp sâu vào terminal hoặc hệ thống.
+- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] mạnh mẽ của các [[AI Agent]] chạy cục bộ (local-first) và tích hợp sâu vào terminal hoặc hệ thống.
 - DeepSeek Harness (DSH) trở thành nền tảng phổ biến với nhiều plugin hỗ trợ như ModLens (thêm thị giác) và OpenBiliClaw (khám phá nội dung).
-- Các công cụ quản lý mã nguồn và bộ nhớ dùng chung (như [[Radar — Hệ điều hành và Khung điều phối AI Agent|Atlas]], holaOS) giúp nhiều AI Agent hoạt động song song mà không mất ngữ cảnh.
+- Các công cụ quản lý mã nguồn và bộ nhớ dùng chung (như [[Radar — Hệ điều hành và Khung điều phối AI Agent|Atlas]], holaOS) giúp nhiều [[AI Agent]] hoạt động song song mà không mất ngữ cảnh.
 - Xuất hiện các giải pháp đóng gói toàn bộ kho mã nguồn (Repomix) và trích xuất dữ liệu lịch sử chat ([[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|ai-data-extraction]]) để huấn luyện AI.
-- Phương pháp Phát triển hướng Đặc tả ([[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent|Spec-Driven Development]]) được thúc đẩy bởi [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|Spec Kit]] của GitHub giúp AI Agent tự động tạo mã nguồn từ file đặc tả.
+- Phương pháp Phát triển hướng Đặc tả ([[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent|Spec-Driven Development]]) được thúc đẩy bởi [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|Spec Kit]] của GitHub giúp [[AI Agent]] tự động tạo mã nguồn từ file đặc tả.
 
 ## Chi tiết
 

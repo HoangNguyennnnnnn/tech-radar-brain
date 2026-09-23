@@ -5098,3 +5098,12 @@ orphan=0 broken=0 stale=0
 → nối Cơ chế Attention và Tối ưu hóa Vector trong Transformer, Huấn luyện Indexer trong Sparse Attention
 
 ## [2026-09-23] repair | 1 trang · gỡ 0 file lạ
+## [2026-09-21] dream | 15 weak-tie · 0 nguồn quên · 27 thiếu nguồn
+
+## [2026-09-21] lint | 450 trang
+orphan=0 broken=0 stale=0
+
+## [2026-09-22] dream | 15 weak-tie · 0 nguồn quên · 27 thiếu nguồn
+
+## [2026-09-22] lint | 450 trang
+orphan=0 broken=0 stale=0

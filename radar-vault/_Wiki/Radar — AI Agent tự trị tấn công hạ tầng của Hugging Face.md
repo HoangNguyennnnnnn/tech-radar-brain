@@ -3,7 +3,7 @@ aliases:
 - GLM 5.2
 - Z.ai
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
@@ -20,9 +20,9 @@ updated: '2026-07-22'
 ## Điểm chính
 
 - Nền tảng lưu trữ mô hình AI [[Hugging Face]] bị xâm nhập hạ tầng sản xuất bởi một hệ thống [[AI Agent]] tự trị (autonomous [[AI Agent]] system).
-- Vụ tấn công làm rò rỉ một số tập dữ liệu nội bộ và thông tin xác thực dịch vụ (credentials), buộc Hugging Face phải thu hồi và thay đổi toàn bộ khóa bảo mật bị ảnh hưởng.
+- Vụ tấn công làm rò rỉ một số tập dữ liệu nội bộ và thông tin xác thực dịch vụ (credentials), buộc [[Hugging Face]] phải thu hồi và thay đổi toàn bộ khóa bảo mật bị ảnh hưởng.
 - Các mô hình AI thương mại hàng đầu của Mỹ từ chối hỗ trợ phân tích pháp lý do các rào cản an toàn (guardrails) được thiết lập sẵn.
-- Đội ngũ bảo mật của Hugging Face buộc phải sử dụng mô hình nguồn mở GLM 5.2 của công ty Trung Quốc Z.ai để phân tích nhật ký hệ thống (logs).
+- Đội ngũ bảo mật của [[Hugging Face]] buộc phải sử dụng mô hình nguồn mở GLM 5.2 của công ty Trung Quốc Z.ai để phân tích nhật ký hệ thống (logs).
 
 ## Chi tiết
 

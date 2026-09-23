@@ -4,7 +4,7 @@ aliases:
 - React2Shell
 - CVE-2025-55182
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -8,7 +8,7 @@ aliases:
 - NeoST
 - Building2Building
 source_count: 15
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

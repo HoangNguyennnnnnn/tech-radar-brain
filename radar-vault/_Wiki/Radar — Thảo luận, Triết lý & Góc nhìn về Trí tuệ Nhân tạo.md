@@ -6,7 +6,7 @@ aliases:
 - Take-Home Scam
 - AI Agent Book
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

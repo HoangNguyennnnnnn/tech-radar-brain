@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - BPB Worker Panel
 - quiche
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-19'
+updated: '2026-09-21'
 ---
 
 # Giao thức mạng, Proxy và Bảo mật kết nối
@@ -35,6 +35,7 @@ updated: '2026-08-19'
 - [[2026-08-19_radar_cloudflarequiche|cloudflare/quiche]] · [link](https://github.com/cloudflare/quiche)
 
 ## Liên quan
+- [[Radar — Hạ tầng mạng, Bảo mật và Hệ thống phân tán]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích]]
 - [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết)]]

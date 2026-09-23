@@ -3,7 +3,7 @@ aliases:
 - Ứng dụng AI trong Công nghiệp
 - Phân tích Học thuật
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -22,8 +22,8 @@ updated: '2026-09-01'
 
 ## Điểm chính
 
-- [[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI|Docling]] đơn giản hóa việc xử lý tài liệu đa định dạng (PDF, DOCX, XLSX, âm thanh/video) phục vụ cho AI tạo sinh.
-- PipesHub đóng vai trò là lớp ngữ cảnh nguồn mở cho [[Enterprise AI|AI doanh nghiệp]], tích hợp tìm kiếm ngữ nghĩa và đồ thị tri thức.
+- [[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI|Docling]] đơn giản hóa việc xử lý tài liệu đa định dạng (PDF, DOCX, XLSX, âm thanh/video) phục vụ cho [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh|AI tạo sinh]].
+- [[Radar — Xử lý tài liệu, RAG và Bộ nhớ cho AI|PipesHub]] đóng vai trò là lớp ngữ cảnh nguồn mở cho [[Enterprise AI|AI doanh nghiệp]], tích hợp tìm kiếm ngữ nghĩa và đồ thị tri thức.
 - OpenSEO là giải pháp thay thế nguồn mở cho Semrush/Ahrefs, tích hợp máy chủ MCP để AI Agent trực tiếp khai thác dữ liệu SEO.
 
 ## Chi tiết

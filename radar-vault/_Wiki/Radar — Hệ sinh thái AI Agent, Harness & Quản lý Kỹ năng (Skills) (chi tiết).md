@@ -21,7 +21,7 @@ updated: 2026-09-12
   - `skills` CLI của Vercel (`npx skills`) hỗ trợ cài đặt và sử dụng kỹ năng cho các agent như Claude Code, Codex, Cursor.
   - Dự án `skill` (Skill Store) tự động thu thập hơn 245 kỹ năng từ GitHub (bao gồm Anthropic, Vercel, Cloudflare, Google Labs) mỗi 24 giờ, phân loại theo chức năng và độ phổ biến.
   - `teamai-cli` của Tencent giúp các đội ngũ quản lý kỹ năng, quy tắc, MCP và kiến thức dùng chung trên các agent như Claude Code, Cursor, CodeBuddy.
-- **Bộ nhớ dài hạn**: `funes` của Hugging Face cung cấp bộ nhớ bền vững, có thể tìm kiếm cho các phiên làm việc của agent (Claude Code, Codex, pi, Hermes), cho phép xuất bản bộ nhớ dưới dạng dataset lên Hugging Face Hub để chia sẻ.
+- **Bộ nhớ dài hạn**: `funes` của [[Hugging Face]] cung cấp bộ nhớ bền vững, có thể tìm kiếm cho các phiên làm việc của agent (Claude Code, Codex, pi, Hermes), cho phép xuất bản bộ nhớ dưới dạng dataset lên Hugging Face Hub để chia sẻ.
 - **Môi trường Desktop & Công cụ chuyên biệt**:
   - `PI-Desktop` là không gian làm việc desktop local-first (Electron + Rust) cho các coding agent, hỗ trợ kiểm soát quyền hạn và xem trước thay đổi.
   - `llm-for-zotero` đưa LLM vào trình đọc Zotero để tóm tắt, đặt câu hỏi và so sánh tài liệu nghiên cứu trực tiếp.

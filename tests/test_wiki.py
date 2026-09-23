@@ -205,6 +205,33 @@ def test_search_verbatim_quote_from_source_beats_topical_page(tmp_path: Path):
     assert max(b2) <= 1.0
 
 
+def test_query_context_lists_sibling_pages_from_same_source(tmp_path: Path):
+    # 1 paper thường bị chẻ thành nhiều trang khái niệm; `sb eval raw` đo được: trúng ≥1 trang gold
+    # 85% nhưng lấy ĐỦ mọi trang cùng nguồn chỉ ~46% @5 → thẻ trang phải nói "còn trang anh em nào".
+    from secondbrain.wiki.retrieval import _pages_by_source, _same_source_siblings
+
+    for i in range(3):
+        _page(tmp_path, f"Khái niệm {i}", "Nội dung về phân trang bộ nhớ KV cache.",
+              sources="[paper-x]")
+    # Nguồn HUB: nhiều trang cùng trích → liệt kê ra là nhiễu, phải im lặng.
+    for i in range(10):
+        _page(tmp_path, f"Trang hub {i}", "Chuyện khác hẳn: nướng bánh mì.",
+              sources="[survey-lon]")
+    wiki.rebuild_index(tmp_path)
+
+    ctx = wiki.query_context(tmp_path, "phân trang bộ nhớ KV cache", k=8, full_body=True)
+    got = {p["title"]: p.get("same_source") for p in ctx["pages"]}
+    fam = [t for t in got if t.startswith("Khái niệm")]
+    assert fam, "không trang nào trong họ được truy hồi"
+    for t in fam:
+        assert sorted(got[t]) == sorted(x for x in ("Khái niệm 0", "Khái niệm 1", "Khái niệm 2")
+                                        if x != t)
+
+    pages = {p.title: p for p in wiki.iter_wiki_pages(tmp_path)}
+    by_source = _pages_by_source(pages)
+    assert _same_source_siblings(by_source, pages["Trang hub 3"]) == []
+
+
 def test_source_bonus_cache_follows_edited_source(tmp_path: Path):
     # Thống kê BM25 của tập nguồn được CACHE (đo: +45ms/câu nếu dựng lại mỗi lượt). Cache phải
     # theo mtime — sửa nguồn thì lượt sau thấy chữ MỚI, không trả kết quả của bản cũ.

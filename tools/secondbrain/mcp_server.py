@@ -479,6 +479,10 @@ class MCPServer:
                         f"{p.get('snippet', '')}\n\nMục: {outline}")
                 else:
                     context.append(f"# {p['title']}\n\n{p.get('body') or p.get('snippet', '')}")
+                if sib := p.get("same_source"):
+                    # Trang ANH EM cùng nguồn thô: 1 paper hay bị chẻ thành nhiều trang khái niệm,
+                    # agent phải biết mà `wiki_read` tiếp thay vì tưởng đã đọc hết về nguồn đó.
+                    context[-1] += f"\n\n↔ Cùng nguồn thô: {' · '.join(sib)} (wiki_read để đọc)"
                 entities.append(p["title"])
             if not entities:                      # wiki chưa có trang liên quan → quét note raw
                 ctx, entities = self._raw_keyword_search(query, top_k)

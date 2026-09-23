@@ -496,6 +496,38 @@ def _link_graph(pages: list[Note]) -> dict[str, set[str]]:
     return {p.title: {t.split("|")[0].strip() for t in p.wikilinks} for p in pages}
 
 
+_SIB_MAX = 8      # nguồn được NHIỀU hơn ngần này trang trích = nguồn "hub" → gợi ý vô nghĩa
+
+
+def _pages_by_source(page_by_title: dict[str, Note]) -> dict[str, list[str]]:
+    """slug nguồn thô → tên các trang trích nó (dựng 1 lần cho cả lượt query)."""
+    from .ledger import cite_slug
+
+    out: dict[str, list[str]] = {}
+    for t, p in page_by_title.items():
+        for s in p.meta.get("sources") or []:
+            out.setdefault(cite_slug(str(s)), []).append(t)
+    return out
+
+
+def _same_source_siblings(by_source: dict[str, list[str]], note: Note, limit: int = 6) -> list[str]:
+    """Trang khác biên dịch từ CÙNG nguồn thô với `note`.
+
+    BỎ QUA nguồn "hub" (>`_SIB_MAX` trang cùng trích — survey lớn, trang tổng hợp nhiều nguồn):
+    liệt kê 6 cái tên đầu bảng chữ cái trong 50 trang là nhiễu, không phải điều hướng. Giữ đúng
+    trường hợp có ích: 1 paper bị chẻ thành vài trang khái niệm.
+    """
+    from .ledger import cite_slug
+
+    out: list[str] = []
+    for s in note.meta.get("sources") or []:
+        fam = by_source.get(cite_slug(str(s)), [])
+        if len(fam) > _SIB_MAX:
+            continue
+        out += [t for t in fam if t != note.title and t not in out]
+    return out[:limit]
+
+
 def query_context(
     vault: str | Path, question: str, k: int = 8, *, full_body: bool = False,
     graph_hops: int = 1, neighbor_budget: int = 4, exclude_sensitive: bool = True,
@@ -571,6 +603,7 @@ def query_context(
     snip = {h.title: h.snippet for h in hits}
     q_tok = _tok(question)               # list (không dùng lại tên q_terms = set ở phần index trên)
     left = body_budget if body_budget > 0 else None      # None = không giới hạn (hành vi cũ)
+    by_source = _pages_by_source(page_by_title) if full_body else {}
     pages: list[dict] = []
     for t in ordered:
         note = page_by_title.get(t)
@@ -589,6 +622,11 @@ def query_context(
             # gắn mục lục cho 100 trang thì tiết kiệm chỗ này lại tiêu chỗ khác.
             entry["outline"] = page_outline(note.body)     # trang này có những mục nào
             entry["links"] = outgoing.get(t, [])[:12]      # … và đi tiếp được sang đâu
+            if sib := _same_source_siblings(by_source, note):
+                # Trang ANH EM: cùng biên dịch từ một nguồn thô. 1 paper thường bị chẻ thành nhiều
+                # trang khái niệm; đo `sb eval raw`: truy hồi trúng ≥1 trang gold 85% nhưng lấy ĐỦ
+                # mọi trang cùng nguồn chỉ ~46% @5 → agent cần biết còn trang nào để `wiki_read`.
+                entry["same_source"] = sib
             if left is None or len(note.body) <= left:
                 entry["body"] = note.body
                 left = None if left is None else left - len(note.body)

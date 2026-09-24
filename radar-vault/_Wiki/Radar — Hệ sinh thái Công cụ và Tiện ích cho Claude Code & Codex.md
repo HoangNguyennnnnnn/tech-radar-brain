@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codex-X
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-22'
+updated: '2026-09-24'
 ---
 
 # Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex
@@ -45,6 +45,7 @@ updated: '2026-09-22'
 - [[2026-09-18_radar_wshobsonagents|wshobson/agents]] · [link](https://github.com/wshobson/agents)
 
 ## Liên quan
+- [[Radar — Công cụ quản lý và Môi trường làm việc cho AI Agent]]
 - [[Radar — Tiện ích mở rộng & Giao diện quản lý cho Claude Code và Codex]]
 - [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm]]
 - [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal]]

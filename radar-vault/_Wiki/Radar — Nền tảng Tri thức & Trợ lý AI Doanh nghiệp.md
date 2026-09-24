@@ -27,7 +27,7 @@ updated: '2026-09-20'
 - Rowboat giới thiệu trợ lý cá nhân cộng tác đa người chơi, cho phép mỗi thành viên chạy agent riêng cục bộ và chia sẻ không gian làm việc chung (Space).
 - Tencent ra mắt WeKnora (nền tảng tri thức LLM mã nguồn mở tích hợp RAG, ReAct Agent và Auto-Wiki) và [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)|Octop]] (trợ lý AI tự lưu trữ đa người dùng, đa agent).
 - Onyx cung cấp nền tảng AI mã nguồn mở hỗ trợ Agentic RAG, tìm kiếm sâu (Deep Research), thực thi mã trong sandbox và hơn 50 cổng kết nối dữ liệu.
-- iii giới thiệu giải pháp kết hợp, quan sát và mở rộng mọi dịch vụ trong hệ thống thời gian thực thông qua cơ chế Worker.
+- [[Radar — Khung phát triển và Điều phối AI Agent|iii]] giới thiệu giải pháp kết hợp, quan sát và mở rộng mọi dịch vụ trong hệ thống thời gian thực thông qua cơ chế Worker.
 
 ## Chi tiết
 

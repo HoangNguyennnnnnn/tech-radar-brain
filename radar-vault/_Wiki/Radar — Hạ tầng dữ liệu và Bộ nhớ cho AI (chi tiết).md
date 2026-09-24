@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-21
+updated: '2026-09-24'
 ---
 
 # Hạ tầng dữ liệu và Bộ nhớ cho AI — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-09-21
 - [[2026-09-20_radar_fastino-aiGLiNER2|fastino-ai/GLiNER2]] · [link](https://github.com/fastino-ai/GLiNER2)
 - [[2026-09-19_radar_cube-jscube|cube-js/cube]] · [link](https://github.com/cube-js/cube)
 - [[2026-09-19_radar_LLMQuantquant-mind|LLMQuant/quant-mind]] · [link](https://github.com/LLMQuant/quant-mind)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI]]

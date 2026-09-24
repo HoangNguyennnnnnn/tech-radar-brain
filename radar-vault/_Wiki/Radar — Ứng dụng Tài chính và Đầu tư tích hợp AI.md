@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI Hedge Fund
 - OpenStock
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-22'
+updated: '2026-09-24'
 ---
 
 # Ứng dụng Tài chính và Đầu tư tích hợp AI
@@ -35,5 +35,6 @@ updated: '2026-09-22'
 - [[2026-09-21_radar_Open-Dev-SocietyOpenStock|Open-Dev-Society/OpenStock]] · [link](https://github.com/Open-Dev-Society/OpenStock)
 
 ## Liên quan
+- [[Radar — AI trong Tài chính và Đầu tư]]
 - [[Radar — Ứng dụng AI trong Tài chính & Đầu tư]]
 - [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-09-24'
 status: draft
 source_count: 5
 ---
@@ -26,3 +30,6 @@ source_count: 5
 - [[2026-09-03_radar_iv-orginvidious|iv-org/invidious]] · [link](https://github.com/iv-org/invidious)
 - [[2026-09-01_radar_yt-dlpyt-dlp|yt-dlp/yt-dlp]] · [link](https://github.com/yt-dlp/yt-dlp)
 - [[2026-09-01_radar_ruffle-rsruffle|ruffle-rs/ruffle]] · [link](https://github.com/ruffle-rs/ruffle)
+
+## Liên quan
+- [[Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI]]

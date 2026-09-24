@@ -2,7 +2,7 @@
 aliases:
 - Kỷ nguyên AI Agent
 source_count: 21
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

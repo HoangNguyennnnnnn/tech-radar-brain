@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-09-22
+# Nightly Dreaming — 2026-09-24
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -10,15 +10,15 @@ Liên kết yếu (giống nhau nhưng CHƯA nối) — 15:
     - [[Open-Source LLM Wiki Implementations and Guides]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.777)
     - [[Ba thao tác cốt lõi trong LLM Wiki]] ↔ [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]  (sim 0.775)
     - [[Open-Source LLM Wiki Implementations and Guides]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.774)
-    - [[Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh]] ↔ [[Ứng dụng Thực tế- Server-Side Personalized Agents và Enterprise Knowledge Bases]]  (sim 0.772)
     - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[Wiki Compiler]]  (sim 0.771)
     - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.769)
     - [[Wiki Compiler Implementations (Insight)]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.768)
     - [[Triển khai Thực tế và Hệ sinh thái LLM Wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.764)
     - [[Agentic RAG]] ↔ [[Các thế hệ phát triển RAG (SOTA)]]  (sim 0.762)
     - [[atomicstrata-llm-wiki-compiler]] ↔ [[ussumantllm-wiki-compiler-github-repository]]  (sim 0.761)
-    - [[Purpose.md — Linh hồn của Wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.76)
     - [[Công cụ và Thực thi LLM Wiki]] ↔ [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]  (sim 0.759)
+    - [[Global wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.758)
+    - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.755)
 
 Nguồn bị bỏ quên (raw chưa ingest) — 0:
 
@@ -40,25 +40,20 @@ Trang thiếu nguồn (coverage thấp) — 27:
     - Thuật toán — BM25
 ```
 ✓ 4 note hợp lệ.
-Lint wiki: 450 trang
+Lint wiki: 445 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
   Broken link [[...]]: 0
   Stale (updated cũ): 0
   Thiếu frontmatter type/updated: 0
-  Thiếu cross-ref (nhắc tên, chưa link): 85
+  Thiếu cross-ref (nhắc tên, chưa link): 88
     - AI Hermes (Nous Research) nhắc 'NVIDIA' → nên [[NVIDIA]]
     - AI Hermes (Nous Research) nhắc 'Modular RAG' → nên [[Modular RAG]]
     - AI Hermes (Nous Research) nhắc 'Multimodal RAG' → nên [[Multimodal RAG]]
-    - AI without networks nhắc 'Probabilistic Models' → nên [[Probabilistic 
-Models]]
+    - AWQ (Activation-aware Weight Quantization) nhắc 'vLLM' → nên []
     - Adaptive Deployment (MRL) nhắc 'Matryoshka Representation Learning' → nên 
 [[Matryoshka Representation Learning]]
-    - Adaptive Retrieval (MRL) nhắc 'Matryoshka Representation Learning' → nên 
-[[Matryoshka Representation Learning]]
     - Agentic RAG Taxonomy nhắc 'Multimodal RAG' → nên [[Multimodal RAG]]
-    - Architecture Search (LCLM) nhắc 'Encoder-decoder compressor' → nên 
-[[Encoder-decoder compressor]]
     - Attention Is All You Need nhắc 'MeanFlow' → nên [[MeanFlow]]
     - Attention Is All You Need nhắc 'Matryoshka Representation Learning' → nên 
 [[Matryoshka Representation Learning]]
@@ -68,6 +63,8 @@ Models]]
     - Bản đồ — Thuật toán & Kỹ thuật (toàn bộ) nhắc 'PageRank' → nên 
 [[PageRank]]
     - Bản đồ — Thuật toán & Kỹ thuật (toàn bộ) nhắc 'Mem0' → nên [[Mem0]]
+    - Case 1 — ADD (khái niệm mới) nhắc 'GraphRAG' → nên [[GraphRAG]]
+    - Case 4 — NOOP (tránh trùng lặp) nhắc 'GraphRAG' → nên [[GraphRAG]]
   Khái niệm nên có trang riêng: 0
   Write-back chưa review (LLM tự viết, status=draft): 6
     - Blockchain
@@ -79,6 +76,9 @@ Models]]
   Nguồn không truy được (URL chưa capture → provenance đáng ngờ): 1
     - OpenHermes (Dataset) → 
 https://huggingface.co/datasets/teknium/OpenHermes-2.5
+  NGUỒN ĐÃ ĐỔI sau khi trang biên dịch (→ `sb wiki ingest <nguồn> --force` hoặc 
+`sb wiki enrich <trang>`): 0
+  Nguồn chưa NEO hash nạp (không phát hiện được drift về sau): 0
   Sensitive note (bị loại khỏi retrieval/persona): 0
   Entity/concept thiếu aliases/summary (nền auto-link đa ngữ): 0
   review_by quá hạn (đề xuất archive — temporal hygiene): 0
@@ -89,11 +89,12 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
     - Học tăng cường
     - Multimodal AI
     - Tấn công mạng sử dụng AI
+  Số ĐO không thấy trong nguồn của trang (chép sai? nguồn chưa khai?): 0
 ✓ Layer-1: reindex + đóng 0 lỗi.
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-09-22 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-09-24 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |

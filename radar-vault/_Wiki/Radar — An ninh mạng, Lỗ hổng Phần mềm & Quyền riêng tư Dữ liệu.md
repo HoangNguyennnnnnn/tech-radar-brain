@@ -3,7 +3,7 @@ aliases:
 - Lỗ hổng Phần mềm
 - Quyền riêng tư Dữ liệu
 source_count: 32
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

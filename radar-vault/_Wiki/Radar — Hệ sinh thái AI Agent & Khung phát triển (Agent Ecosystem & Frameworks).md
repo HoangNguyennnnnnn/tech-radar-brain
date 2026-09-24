@@ -1,5 +1,11 @@
 ---
-aliases: ["Stagehand", "Flue", "Mem0", "Agent Lightning", "WebCodex"]
+type: note
+aliases:
+- Stagehand
+- Flue
+- Mem0
+- Agent Lightning
+- WebCodex
 source_count: 11
 status: draft
 tags:
@@ -7,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-22'
+updated: '2026-09-24'
 ---
 
 # Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)
@@ -41,6 +46,8 @@ updated: '2026-09-22'
 - [[2026-09-19_radar_codercoder|coder/coder]] · [link](https://github.com/coder/coder)
 
 ## Liên quan
+- [[Radar — Kỹ năng và Tích hợp công cụ cho AI Agent]]
+- [[Radar — Khung phát triển và Điều phối AI Agent]]
 - [[Radar — Khung phát triển & SDK cho AI Agent]]
 - [[Radar — Khung phát triển và Môi trường chạy AI Agent]]
 - [[Radar — Môi trường phát triển và Huấn luyện Agentic]]

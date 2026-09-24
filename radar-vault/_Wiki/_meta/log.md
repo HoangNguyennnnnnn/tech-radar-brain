@@ -3760,3 +3760,41 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 584 gray
 
 ## [2026-09-22] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-09-24] radar | 11 note
+→ mode=llm · 1 cập nhật · 26 archived
+
+## [2026-09-24] evolve | Radar — Khung phát triển và Điều phối AI Agent
+→ nối Radar — Khung phát triển và Môi trường chạy AI Agent, Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks), Radar — Khung phát triển & SDK cho AI Agent
+
+## [2026-09-24] evolve | Radar — Công cụ quản lý và Môi trường làm việc cho AI Agent
+→ nối Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex, Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ, Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex (chi tiết)
+
+## [2026-09-24] evolve | Radar — Kỹ năng và Tích hợp công cụ cho AI Agent
+→ nối Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks), Radar — Công cụ tích hợp và Giao tiếp cho AI Agent (MCP & Integration Tools) (chi tiết)
+
+## [2026-09-24] evolve | Radar — AI trong Tài chính và Đầu tư
+→ nối Radar — Ứng dụng AI trong Tài chính & Đầu tư, Radar — Ứng dụng AI trong Tài chính & Đầu tư (chi tiết), Radar — Ứng dụng Tài chính và Đầu tư tích hợp AI
+
+## [2026-09-24] evolve | Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI
+→ nối Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent, Radar — Hạ tầng dữ liệu và Bộ nhớ cho AI (chi tiết), Radar — Hạ tầng dữ liệu và Bộ nhớ cho AI
+
+## [2026-09-24] evolve | Radar — Tối ưu hóa suy luận và Huấn luyện Mô hình lớn
+→ nối Radar — Cơ sở hạ tầng Dữ liệu, Huấn luyện & Suy luận AI, Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM, Radar — Tối ưu hóa Hiệu năng LLM & Tokenization
+
+## [2026-09-24] evolve | Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI
+→ nối Radar — Công cụ Đa phương tiện và Trình giả lập (chi tiết), Radar — Mô hình AI tạo sinh Video và Âm thanh, Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI
+
+## [2026-09-24] evolve | Radar — Giao diện người dùng thế hệ mới cho AI
+→ nối Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)
+
+## [2026-09-24] evolve | Radar — Công cụ lập trình và Cơ sở hạ tầng hiện đại
+→ nối Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao, Radar — Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust
+
+## [2026-09-24] evolve | Radar — Thiết bị thông minh và Dự án phần cứng cục bộ
+→ nối Radar — Ứng dụng Local-first và Đời sống, Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở (chi tiết), Radar — Ứng dụng Local-first và Đời sống (chi tiết)
+
+## [2026-09-24] link | 55 link / 41 trang
+→ cascade T0/T1 · 598 gray
+
+## [2026-09-24] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

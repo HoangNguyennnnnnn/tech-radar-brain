@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Financial Services
 - AI Hedge Fund
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-22'
+updated: '2026-09-24'
 ---
 
 # Ứng dụng AI trong Tài chính & Đầu tư
@@ -37,6 +37,7 @@ updated: '2026-09-22'
 - [[2026-09-20_radar_tradesdontlietradingview-mcp|tradesdontlie/tradingview-mcp]] · [link](https://github.com/tradesdontlie/tradingview-mcp)
 
 ## Liên quan
+- [[Radar — AI trong Tài chính và Đầu tư]]
 - [[Radar — Ứng dụng Tài chính và Đầu tư tích hợp AI (chi tiết)]]
 - [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán]]
 - [[Radar — Ứng dụng Tài chính và Đầu tư tích hợp AI]]

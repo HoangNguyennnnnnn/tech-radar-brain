@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Flue
 - Strands Agents
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-22'
+updated: '2026-09-24'
 ---
 
 # Khung phát triển và Môi trường chạy AI Agent
@@ -38,6 +38,7 @@ updated: '2026-09-22'
 - [[2026-09-18_radar_verceleve|vercel/eve]] · [link](https://github.com/vercel/eve)
 
 ## Liên quan
+- [[Radar — Khung phát triển và Điều phối AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)]]
 - [[Radar — Khung phát triển & Môi trường thực thi AI Agent]]
 - [[Radar — Khung phát triển & SDK cho AI Agent]]

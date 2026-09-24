@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 9
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-09-21
+updated: '2026-09-24'
 ---
 
 # Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex — Chi tiết
@@ -28,3 +28,6 @@ Hệ sinh thái xung quanh các [[Radar — Công cụ lập trình AI & Đại 
 - [[2026-09-19_radar_trailofbitsskills|trailofbits/skills]] · [link](https://github.com/trailofbits/skills)
 - [[2026-09-19_radar_bmad-code-orgBMAD-METHOD|bmad-code-org/BMAD-METHOD]] · [link](https://github.com/bmad-code-org/BMAD-METHOD)
 - [[2026-09-18_radar_wshobsonagents|wshobson/agents]] · [link](https://github.com/wshobson/agents)
+
+## Liên quan
+- [[Radar — Công cụ quản lý và Môi trường làm việc cho AI Agent]]

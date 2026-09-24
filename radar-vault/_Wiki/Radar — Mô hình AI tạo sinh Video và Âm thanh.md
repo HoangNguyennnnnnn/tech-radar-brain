@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-09-21'
+updated: '2026-09-24'
 ---
 
 # Mô hình AI tạo sinh Video và Âm thanh
@@ -36,6 +36,7 @@ updated: '2026-09-21'
 - [[2026-09-16_radar_OpenBMBVoxCPM|OpenBMB/VoxCPM]] · [link](https://github.com/OpenBMB/VoxCPM)
 
 ## Liên quan
+- [[Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI]]
 - [[Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM]]
 - [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện]]
 - [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống]]

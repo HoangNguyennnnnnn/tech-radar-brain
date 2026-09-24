@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code Haha
 - tty7
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-21'
+updated: '2026-09-24'
 ---
 
 # Không gian làm việc & Công cụ chạy Agent tại chỗ
@@ -44,6 +44,7 @@ updated: '2026-09-21'
 - [[2026-09-19_radar_CodebuffAIfreebuff|CodebuffAI/freebuff]] · [link](https://github.com/CodebuffAI/freebuff)
 
 ## Liên quan
+- [[Radar — Công cụ quản lý và Môi trường làm việc cho AI Agent]]
 - [[Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]
 - [[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)]]

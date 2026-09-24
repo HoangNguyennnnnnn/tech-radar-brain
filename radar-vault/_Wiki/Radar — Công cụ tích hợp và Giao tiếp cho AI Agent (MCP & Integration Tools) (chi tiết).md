@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-08-07
+updated: '2026-09-24'
 ---
 
 # Công cụ tích hợp và Giao tiếp cho AI Agent (MCP & Integration Tools) — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-08-07
 - [[2026-08-07_radar_KnockOutEZwigolo|KnockOutEZ/wigolo]] · [link](https://github.com/KnockOutEZ/wigolo)
 - [[2026-08-07_radar_CherryHQcherry-studio|CherryHQ/cherry-studio]] · [link](https://github.com/CherryHQ/cherry-studio)
 - [[2026-08-06_radar_czlonkowskin8n-mcp|czlonkowski/n8n-mcp]] · [link](https://github.com/czlonkowski/n8n-mcp)
+
+## Liên quan
+- [[Radar — Kỹ năng và Tích hợp công cụ cho AI Agent]]

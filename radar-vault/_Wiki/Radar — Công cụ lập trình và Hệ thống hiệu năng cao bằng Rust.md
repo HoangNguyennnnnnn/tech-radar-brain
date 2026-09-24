@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-22'
+updated: '2026-09-24'
 ---
 
 # Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust
@@ -41,4 +41,5 @@ updated: '2026-09-22'
 - [[2026-09-18_radar_sharkdpfd|sharkdp/fd]] · [link](https://github.com/sharkdp/fd)
 
 ## Liên quan
+- [[Radar — Công cụ lập trình và Cơ sở hạ tầng hiện đại]]
 - [[Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao]]

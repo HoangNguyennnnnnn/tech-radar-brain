@@ -26,7 +26,7 @@ updated: '2026-09-18'
 - Xu hướng viết lại các công cụ xử lý dữ liệu và hạ tầng bằng Rust tiếp tục mạnh mẽ với dbt Core v2.0 (beta) và Apache DataFusion.
 - Các giải pháp mạng và kết nối ngang hàng (P2P) như Iroh và Tailcat (Tailscale) đơn giản hóa việc thiết lập kết nối vượt NAT bằng giao thức QUIC và WireGuard.
 - Helix duy trì vị thế là trình soạn thảo văn bản modal hiện đại viết bằng Rust, tích hợp sẵn LSP và tree-sitter.
-- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống|OpenDAL]] cung cấp lớp truy cập dữ liệu thống nhất cho mọi loại lưu trữ từ object storage đến database.
+- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống|OpenDAL]] cung cấp lớp truy cập dữ liệu thống nhất cho mọi loại lưu trữ từ [[Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI|object storage]] đến database.
 
 ## Chi tiết
 

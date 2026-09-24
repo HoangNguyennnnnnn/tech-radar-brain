@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-21
+updated: '2026-09-24'
 ---
 
 # Ứng dụng Local-first và Đời sống — Chi tiết
@@ -25,3 +25,6 @@ updated: 2026-09-21
 - [[2026-09-19_radar_arnegiacomofugleramme|arnegiacomo/fugleramme]] · [link](https://github.com/arnegiacomo/fugleramme)
 - [[2026-09-19_radar_actualbudgetactual|actualbudget/actual]] · [link](https://github.com/actualbudget/actual)
 - [[2026-09-19_radar_Stirling-ToolsStirling-PDF|Stirling-Tools/Stirling-PDF]] · [link](https://github.com/Stirling-Tools/Stirling-PDF)
+
+## Liên quan
+- [[Radar — Thiết bị thông minh và Dự án phần cứng cục bộ]]

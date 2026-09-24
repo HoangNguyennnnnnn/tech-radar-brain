@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-09-24'
 status: draft
 source_count: 4
 ---
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-09-21_radar_viratttai-hedge-fund|virattt/ai-hedge-fund]] · [link](https://github.com/virattt/ai-hedge-fund)
 - [[2026-09-21_radar_Open-Dev-SocietyOpenStock|Open-Dev-Society/OpenStock]] · [link](https://github.com/Open-Dev-Society/OpenStock)
 - [[2026-09-20_radar_tradesdontlietradingview-mcp|tradesdontlie/tradingview-mcp]] · [link](https://github.com/tradesdontlie/tradingview-mcp)
+
+## Liên quan
+- [[Radar — AI trong Tài chính và Đầu tư]]

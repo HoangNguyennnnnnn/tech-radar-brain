@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - TensorRT-LLM
 - TimesFM 3.0
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-22'
+updated: '2026-09-24'
 ---
 
 # Cơ sở hạ tầng Dữ liệu, Huấn luyện & Suy luận AI
@@ -46,6 +46,7 @@ updated: '2026-09-22'
 - [[2026-09-19_radar_google-researchtimesfm|google-research/timesfm]] · [link](https://github.com/google-research/timesfm)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa suy luận và Huấn luyện Mô hình lớn]]
 - [[Radar — Mô hình nền tảng và Khung huấn luyện AI]]
 - [[Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM (chi tiết)]]
 - [[Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM]]

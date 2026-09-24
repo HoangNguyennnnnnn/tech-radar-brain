@@ -26,7 +26,7 @@ updated: 2026-08-29
 - **Scientific Agent Skills**: Thư viện chứa 163 kỹ năng và kết nối tới hơn 100 cơ sở dữ liệu khoa học (sinh học, hóa học, y học) giúp biến AI agent thành cộng sự nghiên cứu khoa học (K-Dense BYOK).
 - **Worktrunk**: CLI quản lý Git worktree giúp lập trình viên chạy song song 5-10 tác vụ của AI agent (như Claude Code, Codex) trong các thư mục riêng biệt mà không bị xung đột mã nguồn.
 - **gstack (Garry Tan)**: Bộ 23 công cụ tối ưu hóa cấu hình Claude Code được CEO của Y Combinator sử dụng để tăng tốc độ phát triển sản phẩm cá nhân lên gấp nhiều lần.
-- **Google Workspace CLI (gws)**: CLI tự động xây dựng giao diện lệnh từ Google Discovery Service, tích hợp hơn 40 kỹ năng cho AI agent thao tác trên Drive, Gmail, Sheets...
+- **Google Workspace CLI (gws)**: CLI tự động xây dựng giao diện lệnh từ Google Discovery Service, tích hợp hơn 40 kỹ năng cho [[AI Agent]] thao tác trên Drive, Gmail, Sheets...
 - **Go Modern Guidelines (JetBrains)**: Bộ quy tắc giúp [[AI Agent]] viết mã nguồn Go hiện đại (Go 1.26 - 1.27), khắc phục tình trạng tạo mã lỗi thời do độ trễ dữ liệu huấn luyện.
 - **roadmap.sh**: Cung cấp các lộ trình học tập tương tác cho lập trình viên, bao gồm các lộ trình mới như Claude Code, OpenClaw, Vibe Coding và AI Engineer.
 

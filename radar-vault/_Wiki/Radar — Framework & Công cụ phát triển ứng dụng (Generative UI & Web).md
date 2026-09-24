@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenUI
 - Dioxus
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-15'
+updated: '2026-09-24'
 ---
 
 # Framework & Công cụ phát triển ứng dụng (Generative UI & Web)
@@ -39,6 +39,7 @@ updated: '2026-09-15'
 - [[2026-09-12_radar_microsoftOntology-Playground|microsoft/Ontology-Playground]] · [link](https://github.com/microsoft/Ontology-Playground)
 
 ## Liên quan
+- [[Radar — Giao diện người dùng thế hệ mới cho AI]]
 - [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích]]
 - [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích (chi tiết)]]
 - [[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình (chi tiết)]]

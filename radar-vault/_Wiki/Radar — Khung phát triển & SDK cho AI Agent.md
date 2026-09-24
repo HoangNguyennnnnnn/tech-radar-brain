@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-09-22'
+updated: '2026-09-24'
 ---
 
 # Khung phát triển & SDK cho AI Agent
@@ -40,6 +40,7 @@ updated: '2026-09-22'
 - [[2026-09-18_radar_Q00ouroboros|Q00/ouroboros]] · [link](https://github.com/Q00/ouroboros)
 
 ## Liên quan
+- [[Radar — Khung phát triển và Điều phối AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)]]
 - [[Radar — Môi trường phát triển và Huấn luyện Agentic]]
 - [[Radar — Khung phát triển và Môi trường chạy AI Agent]]

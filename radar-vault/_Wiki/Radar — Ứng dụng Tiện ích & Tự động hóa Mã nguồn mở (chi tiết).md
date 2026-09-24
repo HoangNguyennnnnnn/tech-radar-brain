@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-09-21'
+updated: '2026-09-24'
 ---
 
 # Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở — Chi tiết
@@ -24,7 +24,7 @@ updated: '2026-09-21'
   - **OhMyKeymint**: Bản thực thi keystore tùy chỉnh cho Android Keystore Spoofer (Android 12+), giúp tăng độ ẩn nạp trước các công cụ phát hiện root/unlock.
   - **py12306**: Trợ lý mua vé tàu 12306 (Trung Quốc) hỗ trợ chạy phân tán, đa tài khoản, đa tác vụ và quản lý qua giao diện Web/Docker.
   - **Actual Budget**: Ứng dụng quản lý tài chính cá nhân ưu tiên cục bộ (local-first), miễn phí 100%, viết bằng NodeJS và hỗ trợ đồng bộ hóa giữa các thiết bị.
-  - **[[Radar — Ứng dụng Local-first và Đời sống|Fugleramme]]**: Khung tranh e-ink chạy trên Raspberry Pi giúp phát hiện chim trong vườn theo thời gian thực bằng âm thanh (qua BirdNET-Go) và hiển thị dưới dạng tranh minh họa phong cách thế kỷ 19.
+  - **[[Radar — Ứng dụng Local-first và Đời sống|Fugleramme]]**: Khung tranh e-ink chạy trên [[Radar — Thiết bị thông minh và Dự án phần cứng cục bộ|Raspberry Pi]] giúp phát hiện chim trong vườn theo thời gian thực bằng âm thanh (qua BirdNET-Go) và hiển thị dưới dạng tranh minh họa phong cách thế kỷ 19.
   - **Tinycast**: Trình khởi chạy (launcher) siêu nhẹ cho macOS (<100MB RAM) viết bằng SwiftUI/AppKit, hỗ trợ lịch sử clipboard, phím tắt và chạy các tiện ích mở rộng của Raycast.
   - **freeCodeCamp**: Nền tảng học lập trình, toán học và khoa học máy tính miễn phí thông qua các chứng chỉ thực hành tự điều phối.
 
@@ -41,4 +41,5 @@ updated: '2026-09-21'
 - [[2026-09-18_radar_abue-ammartinycast|abue-ammar/tinycast]] · [link](https://github.com/abue-ammar/tinycast)
 
 ## Liên quan
+- [[Radar — Thiết bị thông minh và Dự án phần cứng cục bộ]]
 - [[Radar — Ứng dụng Local-first và Đời sống]]

@@ -12,7 +12,7 @@ aliases:
 - Cube Core
 - QuantMind
 - Semantic Layer
-updated: '2026-09-21'
+updated: '2026-09-24'
 status: draft
 source_count: 5
 ---
@@ -41,4 +41,5 @@ source_count: 5
 - [[2026-09-19_radar_LLMQuantquant-mind|LLMQuant/quant-mind]] · [link](https://github.com/LLMQuant/quant-mind)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI]]
 - [[Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer)]]

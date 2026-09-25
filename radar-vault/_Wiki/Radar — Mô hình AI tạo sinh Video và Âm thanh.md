@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Remotion
 - LongCat-Video
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-09-24'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-09-24'
 
 - Remotion cung cấp bộ công cụ tạo video bằng lập trình React, hỗ trợ kỷ nguyên AI Agent tạo video tự động.
 - Meituan giới thiệu LongCat-Video, mô hình nền tảng tạo video 13.6B tham số, tối ưu hóa cho việc tạo video dài chất lượng cao.
-- OpenBMB ra mắt VoxCPM2, hệ thống chuyển văn bản thành giọng nói (TTS) không cần bộ mã hóa token (tokenizer-free) hỗ trợ 30 ngôn ngữ.
+- OpenBMB ra mắt VoxCPM2, hệ thống chuyển văn bản thành giọng nói (TTS) không cần bộ mã hóa token ([[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|tokenizer]]-free) hỗ trợ 30 ngôn ngữ.
 
 ## Chi tiết
 

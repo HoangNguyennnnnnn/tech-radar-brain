@@ -21,7 +21,7 @@ updated: '2026-07-31'
 - **Outlines (29)**: Thư viện từ .txt giúp kiểm soát đầu ra của LLM theo cấu hình định sẵn (JSON, XML, FHIR, custom schemas) trực tiếp trong quá trình sinh, loại bỏ các lỗi phân tích cú pháp (parsing) sau thế hệ. Được tin dùng bởi NVIDIA, Cohere, HuggingFace.
 - **llmfit (51)**: Công cụ dòng lệnh (TUI/CLI) tự động phát hiện phần cứng máy tính, đánh giá và gợi ý các mô hình LLM có kích thước và mức định lượng (quantization) phù hợp nhất để chạy mượt mà trên RAM, CPU, GPU cục bộ.
 - **[[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ|OmniRoute]] (31)**: Cổng kết nối AI (AI Gateway) miễn phí, tổng hợp các gói miễn phí của 43 nhà cung cấp (hơn 460 mô hình) thành một hạn mức duy nhất (~1.53 tỷ token miễn phí/tháng). Tích hợp công nghệ nén [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|RTK]]+Caveman giúp tiết kiệm 15-95% token.
-- **[[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|TensorRT]] Engine Builds (57)**: Bài viết giải quyết vấn đề các tiến trình build engine [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|TensorRT]] chạy lâu (từ vài giây đến nhiều phút) gây đóng băng terminal bằng cách cung cấp giải pháp giám sát (observable) và hủy bỏ (cancelable) tiến trình trong Python/C++.
+- **[[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|TensorRT]] Engine Builds (57)**: Bài viết giải quyết vấn đề các tiến trình build engine [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization|TensorRT]] chạy lâu (từ vài giây đến nhiều phút) gây đóng băng [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]] bằng cách cung cấp giải pháp giám sát (observable) và hủy bỏ (cancelable) tiến trình trong Python/C++.
 
 ---
 

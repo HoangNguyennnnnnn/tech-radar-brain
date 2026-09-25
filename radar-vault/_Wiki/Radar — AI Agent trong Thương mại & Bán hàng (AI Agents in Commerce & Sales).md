@@ -24,7 +24,7 @@ updated: '2026-09-14'
 
 - Sự xuất hiện của các [[AI Agent]] tự trị đảm nhận các vai trò kinh tế trực tiếp như bán hàng, chăm sóc khách hàng và giao dịch tài chính.
 - `DeskcommCRM` là hệ điều hành bán hàng bằng AI mã nguồn mở, tích hợp các agent tự động tư vấn, phân loại khách hàng và chốt đơn qua WhatsApp.
-- `CloddsBot` là terminal giao dịch AI tự trị hoạt động trên hơn 1000 thị trường tài chính (crypto, [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán|prediction markets]], futures) dựa trên mô hình Claude.
+- `CloddsBot` là [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]] giao dịch AI tự trị hoạt động trên hơn 1000 thị trường tài chính (crypto, [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán|prediction markets]], futures) dựa trên mô hình Claude.
 
 ## Chi tiết
 

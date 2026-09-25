@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Rust
 - Neomacs
@@ -14,7 +13,8 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-09-24'
+type: note
+updated: '2026-09-25'
 ---
 
 # Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao
@@ -23,7 +23,7 @@ updated: '2026-09-24'
 
 ## Điểm chính
 
-- [[Radar — Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust|Mold]] là trình liên kết (linker) hiện đại viết bằng Rust, đạt tốc độ liên kết nhanh gấp 4.9 lần so với LLVM lld.
+- [[Radar — Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust|Mold]] là trình liên kết ([[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|linker]]) hiện đại viết bằng Rust, đạt tốc độ liên kết nhanh gấp 4.9 lần so với LLVM lld.
 - Rspack là trình đóng gói (bundler) viết bằng Rust tương thích với hệ sinh thái webpack, mang lại tốc độ biên dịch cực nhanh.
 - Neomacs tái cấu trúc lõi C của Emacs bằng Rust và đưa công cụ hiển thị lên GPU nhằm tăng hiệu năng lên gấp 10 lần.
 - tty7 là terminal workbench viết bằng Rust, kết hợp công cụ kết xuất GPU của Zed (gpui) và lõi VT của Alacritty, hỗ trợ tích hợp sâu với Agent.
@@ -47,6 +47,7 @@ updated: '2026-09-24'
 - [[2026-09-19_radar_vitest-devvitest|vitest-dev/vitest]] · [link](https://github.com/vitest-dev/vitest)
 
 ## Liên quan
+- [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng]]
 - [[Radar — Công cụ lập trình và Cơ sở hạ tầng hiện đại]]
 - [[Radar — Bản tin Công nghệ và Cộng đồng]]
 - [[Radar — Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - hackingtool
 - Wealthfolio
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-19'
+updated: '2026-09-25'
 ---
 
 # Công cụ Tiện ích, Bảo mật và Quản lý Dự án
@@ -46,6 +46,7 @@ updated: '2026-09-19'
 - [[2026-08-02_radar_usekaneokaneo|usekaneo/kaneo]] · [link](https://github.com/usekaneo/kaneo)
 
 ## Liên quan
+- [[Radar — Công cụ tự động hóa & Quản lý dữ liệu]]
 - [[Radar — Ứng dụng Local-first, Tự lưu trữ & Bảo mật cá nhân]]
 - [[Radar — Công cụ và Nền tảng Tài chính Cá nhân]]
 - [[Radar — Công cụ và Nền tảng Bảo mật & Quyền riêng tư]]

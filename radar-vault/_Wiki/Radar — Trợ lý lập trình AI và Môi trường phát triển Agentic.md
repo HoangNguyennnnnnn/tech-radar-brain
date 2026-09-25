@@ -27,7 +27,7 @@ updated: '2026-08-22'
 - Warp chuyển mình thành môi trường phát triển agentic (agentic development environment) khởi nguồn từ terminal, được tài trợ bởi OpenAI.
 - Goose (thuộc Linux Foundation) là [[AI Agent]] đa năng chạy cục bộ, hỗ trợ hơn 15 nhà cung cấp mô hình và kết nối qua giao thức MCP.
 - T3 Code và [[Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent|Nodeterm]] cung cấp giao diện điều khiển trực quan (canvas vô cực, ứng dụng di động) để quản lý nhiều phiên làm việc của agent song song.
-- Desktop Commander MCP mang đến khả năng kiểm soát terminal và chỉnh sửa file trực tiếp cho Claude thông qua giao thức MCP.
+- Desktop Commander MCP mang đến khả năng kiểm soát [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]] và chỉnh sửa file trực tiếp cho Claude thông qua giao thức MCP.
 
 ## Chi tiết
 

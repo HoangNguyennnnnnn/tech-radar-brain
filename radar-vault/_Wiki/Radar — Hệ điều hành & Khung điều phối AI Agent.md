@@ -16,7 +16,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-19'
+updated: '2026-09-25'
 ---
 
 # Hệ điều hành & Khung điều phối AI Agent
@@ -28,7 +28,7 @@ updated: '2026-09-19'
 - Xu hướng chuyển dịch mạnh mẽ từ chatbot đơn lẻ sang hệ điều hành [[AI Agent]] (Agent OS) đa nhiệm và chạy song song.
 - Giao thức Model Context Protocol (MCP) trở thành tiêu chuẩn kết nối dữ liệu và công cụ cho các Agent.
 - Các giải pháp quản lý quyền hạn (permissions) và bảo mật sandbox (như Kubernetes) được tích hợp sâu để kiểm soát hành vi Agent.
-- Khả năng đồng bộ đa thiết bị (Desktop, Mobile, Terminal) giúp người dùng giám sát Agent mọi lúc mọi nơi.
+- Khả năng đồng bộ đa thiết bị (Desktop, Mobile, [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|Terminal]]) giúp người dùng giám sát Agent mọi lúc mọi nơi.
 
 ## Chi tiết
 
@@ -47,6 +47,7 @@ updated: '2026-09-19'
 - [[2026-08-11_radar_code-yeongyuoh-my-openagent|code-yeongyu/oh-my-openagent]] · [link](https://github.com/code-yeongyu/oh-my-openagent)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)]]
 - [[Radar — Hệ sinh thái và Framework phát triển AI Agent]]
 - [[Radar — Khung phát triển và Giao thức kết nối AI Agent]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]]

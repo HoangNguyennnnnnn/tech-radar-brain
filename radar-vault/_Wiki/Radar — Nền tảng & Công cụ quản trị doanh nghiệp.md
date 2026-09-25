@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GIS
 - Database
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-28'
+updated: '2026-09-25'
 ---
 
 # Nền tảng & Công cụ quản trị doanh nghiệp
@@ -47,6 +47,7 @@ updated: '2026-08-28'
 - [[2026-07-28_radar_macro-incmacro|macro-inc/macro]] · [link](https://github.com/macro-inc/macro)
 
 ## Liên quan
+- [[Radar — Công cụ tự động hóa & Quản lý dữ liệu]]
 - [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích]]
 - [[Radar — Hạ tầng dữ liệu & Công cụ phát triển (DevTools)]]
 - [[Radar — Nền tảng quản lý công việc, Tài chính và Năng suất nguồn mở]]

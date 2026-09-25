@@ -35,7 +35,7 @@ updated: '2026-09-18'
 - Transformers của [[Hugging Face]] là framework định nghĩa mô hình học máy tiên tiến.
 - Dioxus là framework ứng dụng fullstack cho web, desktop, mobile.
 - Angular tiếp tục là nền tảng phát triển web hiện đại.
-- [[Radar — Công cụ và Nền tảng Đồ họa & Trực quan hóa Dữ liệu|Cool Retro Term]] là trình giả lập terminal có giao diện đẹp mắt.
+- [[Radar — Công cụ và Nền tảng Đồ họa & Trực quan hóa Dữ liệu|Cool Retro Term]] là trình giả lập [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]] có giao diện đẹp mắt.
 
 ## Chi tiết
 

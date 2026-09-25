@@ -25,7 +25,7 @@ updated: '2026-08-20'
 - Xu hướng kết nối nhiều thiết bị cá nhân thành cụm tính toán (cluster) để chạy các mô hình AI biên giới (frontier models) tại nhà.
 - Dự án exo hỗ trợ liên kết các thiết bị qua Thunderbolt 5 (giảm 99% độ trễ nhờ RDMA) để chạy phân tán các mô hình như DeepSeek v3.1.
 - oMLX tối ưu hóa suy luận LLM trên Apple Silicon với cơ chế phân tầng bộ nhớ KV cache giữa RAM và SSD.
-- llmfit cung cấp công cụ terminal giúp tự động phát hiện phần cứng và đề xuất kích cỡ mô hình LLM phù hợp nhất.
+- llmfit cung cấp công cụ [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]] giúp tự động phát hiện phần cứng và đề xuất kích cỡ mô hình LLM phù hợp nhất.
 
 ## Chi tiết
 

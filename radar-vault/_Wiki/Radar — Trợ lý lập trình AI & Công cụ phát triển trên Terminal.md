@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Code
 - Codebuff
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-21'
 ---
 
@@ -27,7 +27,7 @@ updated: '2026-09-21'
 - Happy cung cấp ứng dụng di động và web mã hóa đầu-cuối để điều khiển Claude Code và Codex từ xa.
 - Destructive Command Guard (dcg) giúp chặn các lệnh git và shell nguy hiểm từ các AI agent.
 - Graphify và Code-Graph-RAG sử dụng Tree-sitter để phân tích cú pháp cục bộ và chuyển mã nguồn thành đồ thị tri thức ([[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]]).
-- Các trợ lý dòng lệnh như [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal|DeepSeek-Reasonix]], oh-my-pi (omp.sh), và [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal|CodeWhale]] tối ưu hóa chi phí và quy trình làm việc trực tiếp trên terminal.
+- Các trợ lý dòng lệnh như [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal|DeepSeek-Reasonix]], oh-my-pi (omp.sh), và [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal|CodeWhale]] tối ưu hóa chi phí và quy trình làm việc trực tiếp trên [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]].
 
 ## Chi tiết
 

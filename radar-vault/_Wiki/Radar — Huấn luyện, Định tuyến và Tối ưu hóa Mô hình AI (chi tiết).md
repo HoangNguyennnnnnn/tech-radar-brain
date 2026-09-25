@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-09-03'
+updated: '2026-09-25'
 ---
 
 # Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI — Chi tiết
@@ -34,4 +34,5 @@ updated: '2026-09-03'
 - [[2026-08-31_radar_alibabaanolisa|alibaba/anolisa]] · [link](https://github.com/alibaba/anolisa)
 
 ## Liên quan
+- [[Radar — Công cụ AI cục bộ & Tối ưu hóa mô hình]]
 - [[Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ]]

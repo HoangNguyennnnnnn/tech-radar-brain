@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-09-25'
 status: draft
 source_count: 6
 ---
@@ -21,3 +25,6 @@ Lĩnh vực phát triển ứng dụng đang tích hợp sâu AI vào quy trình
 - [[2026-09-13_radar_tailwindlabstailwindcss|tailwindlabs/tailwindcss]] · [link](https://github.com/tailwindlabs/tailwindcss)
 - [[2026-09-13_radar_expoexpo|expo/expo]] · [link](https://github.com/expo/expo)
 - [[2026-09-12_radar_microsoftOntology-Playground|microsoft/Ontology-Playground]] · [link](https://github.com/microsoft/Ontology-Playground)
+
+## Liên quan
+- [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)]]

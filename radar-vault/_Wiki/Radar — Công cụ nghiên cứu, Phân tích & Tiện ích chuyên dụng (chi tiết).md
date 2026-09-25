@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-09-25'
 status: draft
 source_count: 15
 ---
@@ -30,3 +34,6 @@ Nhóm này bao gồm các công cụ hỗ trợ công việc hàng ngày và ngh
 - [[2026-09-14_radar_reacherhqcheck-if-email-exists|reacherhq/check-if-email-exists]] · [link](https://github.com/reacherhq/check-if-email-exists)
 - [[2026-09-13_radar_SonarrSonarr|Sonarr/Sonarr]] · [link](https://github.com/Sonarr/Sonarr)
 - [[2026-09-13_radar_bojieliai-agent-book|bojieli/ai-agent-book]] · [link](https://github.com/bojieli/ai-agent-book)
+
+## Liên quan
+- [[Radar — Công cụ tự động hóa & Quản lý dữ liệu]]

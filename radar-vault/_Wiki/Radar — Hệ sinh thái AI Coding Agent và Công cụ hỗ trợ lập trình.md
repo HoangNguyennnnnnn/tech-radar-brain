@@ -27,7 +27,7 @@ updated: 2026-09-19
 
 ## Điểm chính
 
-- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] mạnh mẽ của các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]] Agent chạy trên terminal/CLI như Claude Code, Codex, OpenClaude.
+- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] mạnh mẽ của các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]] Agent chạy trên [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]]/CLI như Claude Code, Codex, OpenClaude.
 - Các giải pháp bộ nhớ dài hạn ([[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|Memvid]], [[Radar — Giải pháp bộ nhớ dài hạn & Lớp ngữ cảnh cho AI Agent|ai-memory]]) giúp duy trì ngữ cảnh làm việc liên tục giữa các phiên và các nhà cung cấp AI khác nhau.
 - Công cụ quản lý tài khoản và chuyển đổi session ([[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|Antigravity-Manager]], Cockpit Tools) hỗ trợ quản lý nhiều tài khoản [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE|AI IDE]] cùng lúc.
 - Các dự án tối ưu hóa tìm kiếm file ([[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI|fff]]) và kiểm soát phiên bản (Atlas) dành riêng cho [[AI Agent]].
@@ -36,7 +36,7 @@ updated: 2026-09-19
 - **Skills Manager** và **Build with Claude** đóng vai trò là các chợ ứng dụng và trình quản lý kỹ năng (skills) tập trung cho [[AI Agent]].
 - **jcode** tối ưu hóa tài nguyên hệ thống vượt trội, giảm lượng RAM tiêu thụ khi chạy nhiều phiên làm việc (session) đồng thời của [[AI Agent]].
 - **cursor-byok** cho phép người dùng tự cấu hình API riêng (OpenAI/Anthropic) để làm backend cho Cursor mà vẫn giữ nguyên các tính năng nâng cao.
-- **book-to-skill** và **Compound Engineering** giúp chuyển đổi tài liệu kỹ thuật hoặc quy trình kỹ nghệ thành các kỹ năng cấu trúc cho AI Agent sử dụng trực tiếp.
+- **book-to-skill** và **Compound Engineering** giúp chuyển đổi tài liệu kỹ thuật hoặc quy trình kỹ nghệ thành các kỹ năng cấu trúc cho [[AI Agent]] sử dụng trực tiếp.
 - **Ponytail** là kỹ năng giúp AI Agent viết mã tối giản hơn (giảm trung bình 54% lượng code, tiết kiệm 20% chi phí và nhanh hơn 27%).
 - Sự bùng nổ của các công cụ quản lý, bảo mật và tối ưu hóa cho AI Agent (Claude Code, Cursor, Codex).
 - Xu hướng "Agentic workflow": tập trung vào khả năng tự vận hành, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi tác vụ phức tạp.

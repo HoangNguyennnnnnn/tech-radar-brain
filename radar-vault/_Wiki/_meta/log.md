@@ -3798,3 +3798,26 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 598 gray
 
 ## [2026-09-24] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-09-25] radar | 5 note
+→ mode=llm · 0 cập nhật · 4 archived
+
+## [2026-09-25] evolve | Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent, Radar — Hệ điều hành & Khung điều phối AI Agent, Radar — Hệ sinh thái Agent lập trình & Công cụ CLI
+
+## [2026-09-25] evolve | Radar — Công cụ lập trình & Tối ưu hóa hiệu năng
+→ nối Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao, Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao (chi tiết), Radar — Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust (chi tiết)
+
+## [2026-09-25] evolve | Radar — Công cụ AI cục bộ & Tối ưu hóa mô hình
+→ nối Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference) (chi tiết), Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI (chi tiết), Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ
+
+## [2026-09-25] evolve | Radar — Công cụ tự động hóa & Quản lý dữ liệu
+→ nối Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án, Radar — Nền tảng & Công cụ quản trị doanh nghiệp, Radar — Công cụ nghiên cứu, Phân tích & Tiện ích chuyên dụng (chi tiết)
+
+## [2026-09-25] evolve | Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)
+→ nối Radar — Giao diện người dùng thế hệ mới cho AI, Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web), Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web) (chi tiết)
+
+## [2026-09-25] link | 45 link / 41 trang
+→ cascade T0/T1 · 611 gray
+
+## [2026-09-25] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

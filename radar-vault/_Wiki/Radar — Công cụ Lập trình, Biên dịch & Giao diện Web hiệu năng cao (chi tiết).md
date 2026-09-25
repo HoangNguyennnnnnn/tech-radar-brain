@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 10
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-09-22
+updated: '2026-09-25'
 ---
 
 # Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao — Chi tiết
@@ -40,3 +40,6 @@ updated: 2026-09-22
 - [[2026-09-20_radar_l0ng-aitty7|l0ng-ai/tty7]] · [link](https://github.com/l0ng-ai/tty7)
 - [[2026-09-19_radar_web-infra-devrspack|web-infra-dev/rspack]] · [link](https://github.com/web-infra-dev/rspack)
 - [[2026-09-19_radar_vitest-devvitest|vitest-dev/vitest]] · [link](https://github.com/vitest-dev/vitest)
+
+## Liên quan
+- [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng]]

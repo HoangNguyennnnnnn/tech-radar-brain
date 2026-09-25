@@ -18,7 +18,7 @@ updated: 2026-08-02
 
 - **Sự chuyển dịch của các công cụ hỗ trợ**: Thị trường coding agent chứng kiến sự thay đổi lớn khi dự án mã nguồn mở tiên phong **Continue** (bài 5) thông báo ngừng duy trì tích cực, chuyển kho lưu trữ sang chế độ chỉ đọc sau khi phát hành bản 2.0.0 (gỡ bỏ telemetry ẩn danh và xác thực).
 - **Các giải pháp thay thế và nâng cấp**:
-  - **OpenAI [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]]** (bài 38) mang đến trải nghiệm coding agent trực tiếp trong terminal thông qua cài đặt đơn giản bằng curl/powershell, bên cạnh phiên bản Codex Web trên ChatGPT.
+  - **OpenAI [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]]** (bài 38) mang đến trải nghiệm coding agent trực tiếp trong [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]] thông qua cài đặt đơn giản bằng curl/powershell, bên cạnh phiên bản Codex Web trên ChatGPT.
   - **GitHub Copilot SDK** (bài 34) cho phép các nhà phát triển tích hợp trực tiếp công cụ lập trình của Copilot vào ứng dụng riêng mà không cần tự xây dựng hệ thống điều phối (orchestration). Cộng đồng cũng đóng góp thư viện **Awesome Copilot** (bài 52) chia sẻ các chỉ dẫn, kỹ năng và cấu hình tối ưu.
   - **Cursor Plugins** (bài 10) định hình tiêu chuẩn plugin mới cho IDE Cursor, bao gồm các công cụ như `continual-learning` (cập nhật bộ nhớ agent), `thermos` (đánh giá bảo mật nhánh code) và `PR Review Canvas`.
 - **Theo dõi và quản lý mã nguồn AI**:

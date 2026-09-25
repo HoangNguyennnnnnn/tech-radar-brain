@@ -16,7 +16,7 @@ updated: 2026-09-24
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Công cụ lập trình và Cơ sở hạ tầng hiện đại|NEO Emacs]]**: Dự án hard fork từ GNU Emacs (đồng bộ với nhánh emacs-31.1). Nhân C khoảng 300.000 dòng được viết lại bằng Rust để cải thiện hiệu năng, hỗ trợ Elisp đa luồng, dọn rác concurrent GC không gây trễ và tận dụng sức mạnh GPU để dựng hình.
+- **[[Radar — Công cụ lập trình và Cơ sở hạ tầng hiện đại|NEO Emacs]]**: Dự án hard fork từ GNU [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|Emacs]] (đồng bộ với nhánh emacs-31.1). Nhân C khoảng 300.000 dòng được viết lại bằng Rust để cải thiện hiệu năng, hỗ trợ Elisp đa luồng, dọn rác concurrent GC không gây trễ và tận dụng sức mạnh GPU để dựng hình.
 - **mold**: Trình liên kết (linker) hiệu năng cao thay thế cho các linker Unix truyền thống. mold giúp tăng tốc đáng kể chu kỳ chỉnh sửa-biên dịch-chạy lại của các ngôn ngữ biên dịch như C, C++ và Rust.
 - **tty7**: Terminal workbench chạy trên nền tảng render GPU `gpui` của Zed và nhân VT của Alacritty. tty7 duy trì các session shell chạy ngầm độc lập với cửa sổ hiển thị (không cần tmux), đồng thời cho phép các AI Agent (Claude Code, Codex) tự động mở pane, giao việc và đọc kết quả trực tiếp.
 - **Lore (Epic Games)**: Hệ thống kiểm soát phiên bản mã nguồn mở được thiết kế để giải quyết bài toán mở rộng quy mô dữ liệu lớn của các dự án game và giải trí, nơi code thường xuyên đi kèm với các tài sản nhị phân dung lượng cao.

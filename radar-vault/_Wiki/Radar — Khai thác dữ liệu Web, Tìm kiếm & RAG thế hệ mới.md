@@ -5,7 +5,7 @@ aliases:
 - Open Deep Research
 - wigolo
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

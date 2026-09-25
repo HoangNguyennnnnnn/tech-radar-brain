@@ -14,7 +14,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-24'
+updated: '2026-09-25'
 ---
 
 # Giao diện người dùng thế hệ mới cho AI
@@ -24,7 +24,7 @@ updated: '2026-09-24'
 ## Điểm chính
 
 - Dự án "thinking-orbs" cung cấp các hiệu ứng vòng tròn động biểu thị trạng thái suy nghĩ của [[AI Agent]] trên giao diện 2D canvas.
-- Vercel Labs phát triển json-render, khung công việc [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống|Generative UI]] giúp tạo giao diện động từ prompt một cách an toàn và có kiểm soát.
+- [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI|Vercel]] Labs phát triển json-render, khung công việc [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống|Generative UI]] giúp tạo giao diện động từ prompt một cách an toàn và có kiểm soát.
 
 ## Chi tiết
 
@@ -35,4 +35,5 @@ updated: '2026-09-24'
 - [[2026-09-21_radar_vercel-labsjson-render|vercel-labs/json-render]] · [link](https://github.com/vercel-labs/json-render)
 
 ## Liên quan
+- [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)]]
 - [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)]]

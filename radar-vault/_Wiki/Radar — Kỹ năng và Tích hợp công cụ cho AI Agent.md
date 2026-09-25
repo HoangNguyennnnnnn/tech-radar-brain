@@ -24,7 +24,7 @@ updated: '2026-09-24'
 ## Điểm chính
 
 - Treg hoạt động như một "OpenRouter cho công cụ", cung cấp hơn 3.000 endpoint từ hơn 60 nhà cung cấp dịch vụ cho [[AI Agent]] chỉ với một API key duy nhất.
-- [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)|Stagehand]] là SDK đa ngôn ngữ (TS, Python, Go) giúp AI Agent tương tác và trích xuất dữ liệu từ bất kỳ trang web nào một cách tự nhiên như con người.
+- [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)|Stagehand]] là SDK đa ngôn ngữ (TS, Python, Go) giúp [[AI Agent]] tương tác và trích xuất dữ liệu từ bất kỳ trang web nào một cách tự nhiên như con người.
 - Agent Desktop sử dụng cây tiếp cận (accessibility trees) của hệ điều hành để giúp AI Agent điều khiển máy tính một cách chính xác mà không cần đoán pixel.
 - wx-cli biến dữ liệu WeChat cục bộ trên macOS thành nguồn dữ liệu có thể truy vấn, tìm kiếm và đăng ký thời gian thực cho các AI Agent.
 - Trail of Bits ra mắt chợ kỹ năng (Skills Marketplace) cho Claude Code phục vụ nghiên cứu bảo mật và phát hiện lỗ hổng.

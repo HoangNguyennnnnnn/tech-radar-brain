@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-13
+updated: '2026-09-26'
 ---
 
 # Môi trường Thực thi An toàn & Cô lập cho AI Agent — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-09-13
 ## Nguồn (2)
 - [[2026-09-13_radar_superradcompanymicrosandbox|superradcompany/microsandbox]] · [link](https://github.com/superradcompany/microsandbox)
 - [[2026-09-10_radar_microsoftmxc|microsoft/mxc]] · [link](https://github.com/microsoft/mxc)
+
+## Liên quan
+- [[Radar — Môi trường thực thi, Sandbox & Điều phối Agent]]

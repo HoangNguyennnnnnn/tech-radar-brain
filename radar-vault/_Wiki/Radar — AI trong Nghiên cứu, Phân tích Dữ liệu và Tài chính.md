@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - changedetection.io
 - czsc
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-18'
+updated: '2026-09-26'
 ---
 
 # AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính
@@ -40,6 +40,7 @@ updated: '2026-09-18'
 - [[2026-09-13_radar_datahub-projectdatahub|datahub-project/datahub]] · [link](https://github.com/datahub-project/datahub)
 
 ## Liên quan
+- [[Radar — AI trong Tài chính và Đầu tư]]
 - [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính]]
 - [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]

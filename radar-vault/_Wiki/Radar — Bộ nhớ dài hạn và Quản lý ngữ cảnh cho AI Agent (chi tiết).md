@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-08-28
+updated: '2026-09-26'
 ---
 
 # Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-08-28
 - [[2026-08-28_radar_rohitg00agentmemory|rohitg00/agentmemory]] · [link](https://github.com/rohitg00/agentmemory)
 - [[2026-08-27_radar_MemPalacemempalace|MemPalace/mempalace]] · [link](https://github.com/MemPalace/mempalace)
 - [[2026-08-25_radar_ruvnetRuVector|ruvnet/RuVector]] · [link](https://github.com/ruvnet/RuVector)
+
+## Liên quan
+- [[Radar — Bộ nhớ dài hạn & Đồ thị tri thức cho AI]]

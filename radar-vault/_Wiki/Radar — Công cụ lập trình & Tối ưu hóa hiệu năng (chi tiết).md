@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-09-25
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-09-26'
 status: draft
 source_count: 7
 ---
@@ -22,3 +26,6 @@ Cộng đồng lập trình đang đẩy mạnh việc thay thế các thành ph
 - [[2026-09-21_radar_rui314mold|rui314/mold]] · [link](https://github.com/rui314/mold)
 - [[2026-09-20_radar_makepadmakepad|makepad/makepad]] · [link](https://github.com/makepad/makepad)
 - [[2026-09-20_radar_getsentrysentry|getsentry/sentry]] · [link](https://github.com/getsentry/sentry)
+
+## Liên quan
+- [[Radar — Công cụ Hệ thống & Lập trình Hiệu năng cao]]

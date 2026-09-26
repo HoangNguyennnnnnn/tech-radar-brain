@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NEO Emacs
 - mold linker
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-24'
+updated: '2026-09-26'
 ---
 
 # Công cụ lập trình và Cơ sở hạ tầng hiện đại
@@ -53,5 +53,6 @@ updated: '2026-09-24'
 - [[2026-09-19_radar_denolandcelld|denoland/celld]] · [link](https://github.com/denoland/celld)
 
 ## Liên quan
+- [[Radar — Công cụ Hệ thống & Lập trình Hiệu năng cao]]
 - [[Radar — Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust]]
 - [[Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao]]

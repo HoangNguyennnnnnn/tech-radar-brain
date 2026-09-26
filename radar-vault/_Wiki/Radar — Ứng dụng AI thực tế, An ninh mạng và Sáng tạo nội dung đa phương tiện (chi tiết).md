@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-07-27
-status: draft
 source_count: 7
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-07-27
 ---
 
 # Ứng dụng AI thực tế, An ninh mạng và Sáng tạo nội dung đa phương tiện — Chi tiết

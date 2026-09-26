@@ -1,32 +1,33 @@
 ---
+type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
 aliases:
 - PanWatch
 - Claude Financial Services
 - AI Hedge Fund
 - TradingView MCP
 - OpenStock
-source_count: 5
+- TradingAgents
+updated: '2026-09-26'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
-type: note
-updated: '2026-09-24'
+source_count: 5
 ---
 
 # AI trong Tài chính và Đầu tư
 
-> 📈 Xu hướng · 5 nguồn · 🗓 🆕 Mới 2026-09-24
+> 📈 Xu hướng · 5 nguồn · 🗓 🔄 Cập nhật 2026-09-26
 
 ## Điểm chính
 
-- PanWatch là trợ lý AI tự quản lý (self-hosted) giúp giám sát thời gian thực thị trường chứng khoán ([[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|A-share]], HK, US) và tích hợp hệ thống đa agent TradingAgents.
-- Anthropic cung cấp kho tài nguyên "Claude for Financial Services" gồm các agent tham chiếu và skill chuyên biệt cho ngành tài chính.
-- Dự án mã nguồn mở AI Hedge Fund thử nghiệm mô hình quỹ phòng hộ vận hành hoàn toàn bằng AI để đưa ra quyết định giao dịch.
-- TradingView MCP Bridge kết nối Claude Code với ứng dụng TradingView Desktop cục bộ để tự động hóa phân tích biểu đồ và phát triển Pine Script.
-- OpenStock là giải pháp thay thế mã nguồn mở miễn phí cho các nền tảng theo dõi thị trường tài chính đắt đỏ.
+- PanWatch tích hợp khung quyết định đa Agent từ TradingAgents để tự động phân tích kỹ thuật, tin tức và đưa ra khuyến nghị đầu tư cổ phiếu.
+- Anthropic phát hành các Agent mẫu và công cụ kết nối dữ liệu chuyên biệt cho ngành dịch vụ tài chính (đầu tư, nghiên cứu cổ phiếu).
+- Dự án AI Hedge Fund thử nghiệm mô hình quỹ đầu tư vận hành liên tục bởi các Agent đóng vai trò là các "mô hình alpha" có thể kiểm thử ngược (backtest).
+- TradingView MCP Bridge kết nối Claude Code trực tiếp với ứng dụng TradingView Desktop qua giao thức Chrome DevTools để phân tích biểu đồ.
+- OpenStock ra mắt nền tảng theo dõi giá cổ phiếu thời gian thực mã nguồn mở thay thế cho các dịch vụ đắt đỏ.
 
 ## Chi tiết
 
@@ -40,6 +41,6 @@ updated: '2026-09-24'
 - [[2026-09-20_radar_tradesdontlietradingview-mcp|tradesdontlie/tradingview-mcp]] · [link](https://github.com/tradesdontlie/tradingview-mcp)
 
 ## Liên quan
-- [[Radar — Ứng dụng Tài chính và Đầu tư tích hợp AI]]
-- [[Radar — Ứng dụng AI trong Tài chính & Đầu tư (chi tiết)]]
-- [[Radar — Ứng dụng AI trong Tài chính & Đầu tư]]
+- [[Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa]]
+- [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường]]
+- [[Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính]]

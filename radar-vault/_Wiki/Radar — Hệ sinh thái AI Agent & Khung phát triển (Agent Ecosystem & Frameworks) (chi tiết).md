@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 11
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-09-22
+updated: '2026-09-26'
 ---
 
 # Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks) — Chi tiết
@@ -33,3 +33,6 @@ updated: 2026-09-22
 - [[2026-09-19_radar_strands-agentsharness-sdk|strands-agents/harness-sdk]] · [link](https://github.com/strands-agents/harness-sdk)
 - [[2026-09-19_radar_yyjeqhcwebcodex|yyjeqhc/webcodex]] · [link](https://github.com/yyjeqhc/webcodex)
 - [[2026-09-19_radar_codercoder|coder/coder]] · [link](https://github.com/coder/coder)
+
+## Liên quan
+- [[Radar — Tự động hóa Web & Thao tác Desktop bằng Agent]]

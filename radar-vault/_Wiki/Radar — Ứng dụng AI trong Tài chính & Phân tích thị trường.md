@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - QuantMind
 - TradingAgents
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-18'
+updated: '2026-09-26'
 ---
 
 # Ứng dụng AI trong Tài chính & Phân tích thị trường
@@ -34,6 +34,7 @@ updated: '2026-09-18'
 - [[2026-08-09_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 
 ## Liên quan
+- [[Radar — AI trong Tài chính và Đầu tư]]
 - [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính]]
 - [[Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính]]
 - [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán]]

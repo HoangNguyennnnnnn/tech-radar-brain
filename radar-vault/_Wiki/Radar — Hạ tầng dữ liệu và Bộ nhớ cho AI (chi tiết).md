@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-09-24'
+updated: '2026-09-26'
 ---
 
 # Hạ tầng dữ liệu và Bộ nhớ cho AI — Chi tiết
@@ -26,4 +26,5 @@ updated: '2026-09-24'
 - [[2026-09-19_radar_LLMQuantquant-mind|LLMQuant/quant-mind]] · [link](https://github.com/LLMQuant/quant-mind)
 
 ## Liên quan
+- [[Radar — Bộ nhớ dài hạn & Đồ thị tri thức cho AI]]
 - [[Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI]]

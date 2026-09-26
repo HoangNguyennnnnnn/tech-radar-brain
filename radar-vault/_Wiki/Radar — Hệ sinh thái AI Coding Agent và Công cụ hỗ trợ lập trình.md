@@ -37,7 +37,7 @@ updated: 2026-09-19
 - **jcode** tối ưu hóa tài nguyên hệ thống vượt trội, giảm lượng RAM tiêu thụ khi chạy nhiều phiên làm việc (session) đồng thời của [[AI Agent]].
 - **cursor-byok** cho phép người dùng tự cấu hình API riêng (OpenAI/Anthropic) để làm backend cho Cursor mà vẫn giữ nguyên các tính năng nâng cao.
 - **book-to-skill** và **Compound Engineering** giúp chuyển đổi tài liệu kỹ thuật hoặc quy trình kỹ nghệ thành các kỹ năng cấu trúc cho [[AI Agent]] sử dụng trực tiếp.
-- **Ponytail** là kỹ năng giúp AI Agent viết mã tối giản hơn (giảm trung bình 54% lượng code, tiết kiệm 20% chi phí và nhanh hơn 27%).
+- **Ponytail** là kỹ năng giúp [[AI Agent]] viết mã tối giản hơn (giảm trung bình 54% lượng code, tiết kiệm 20% chi phí và nhanh hơn 27%).
 - Sự bùng nổ của các công cụ quản lý, bảo mật và tối ưu hóa cho AI Agent (Claude Code, Cursor, Codex).
 - Xu hướng "Agentic workflow": tập trung vào khả năng tự vận hành, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi tác vụ phức tạp.
 - Các giải pháp bảo mật ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|ADR]], [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Destructive Command Guard]]) nhằm ngăn chặn hành vi nguy hiểm từ AI.

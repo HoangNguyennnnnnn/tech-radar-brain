@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AiToEarn
 - TradingAgents
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-04'
+updated: '2026-09-26'
 ---
 
 # Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa
@@ -37,6 +37,7 @@ updated: '2026-09-04'
 - [[2026-08-09_radar_DayuanJiangnext-ai-draw-io|DayuanJiang/next-ai-draw-io]] · [link](https://github.com/DayuanJiang/next-ai-draw-io)
 
 ## Liên quan
+- [[Radar — AI trong Tài chính và Đầu tư]]
 - [[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá]]
 - [[Radar — Ứng dụng AI & Tự động hóa đa phương tiện]]
 - [[Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện]]

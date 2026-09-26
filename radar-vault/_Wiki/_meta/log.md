@@ -3821,3 +3821,29 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 611 gray
 
 ## [2026-09-25] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-09-26] radar | 10 note
+→ mode=llm · 2 cập nhật · 4 archived
+
+## [2026-09-26] evolve | Radar — Môi trường thực thi, Sandbox & Điều phối Agent
+→ nối Radar — Khung phát triển và Điều phối AI Agent, Radar — Khung phát triển và Điều phối AI Agent (chi tiết), Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent (chi tiết)
+
+## [2026-09-26] evolve | Radar — Bộ nhớ dài hạn & Đồ thị tri thức cho AI
+→ nối Radar — Hạ tầng dữ liệu và Bộ nhớ cho AI, Radar — Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent (chi tiết), Radar — Hạ tầng dữ liệu và Bộ nhớ cho AI (chi tiết)
+
+## [2026-09-26] evolve | Radar — Tự động hóa Web & Thao tác Desktop bằng Agent
+→ nối Radar — Kỹ năng và Tích hợp công cụ cho AI Agent, Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks) (chi tiết)
+
+## [2026-09-26] evolve | Radar — AI trong Tài chính và Đầu tư
+→ nối Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính, Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường, Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa
+
+## [2026-09-26] evolve | Radar — Cơ sở dữ liệu & Hạ tầng tối ưu cho AI
+→ nối Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI (chi tiết), Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI, Radar — Cơ sở dữ liệu & Hạ tầng tìm kiếm cho AI (chi tiết)
+
+## [2026-09-26] evolve | Radar — Công cụ Hệ thống & Lập trình Hiệu năng cao
+→ nối Radar — Công cụ lập trình & Tối ưu hóa hiệu năng (chi tiết), Radar — Công cụ lập trình và Cơ sở hạ tầng hiện đại, Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao
+
+## [2026-09-26] link | 24 link / 20 trang
+→ cascade T0/T1 · 613 gray
+
+## [2026-09-26] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

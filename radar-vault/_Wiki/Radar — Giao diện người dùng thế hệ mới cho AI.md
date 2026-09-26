@@ -24,7 +24,7 @@ updated: '2026-09-25'
 ## Điểm chính
 
 - Dự án "thinking-orbs" cung cấp các hiệu ứng vòng tròn động biểu thị trạng thái suy nghĩ của [[AI Agent]] trên giao diện 2D canvas.
-- [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI|Vercel]] Labs phát triển json-render, khung công việc [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống|Generative UI]] giúp tạo giao diện động từ prompt một cách an toàn và có kiểm soát.
+- [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI|Vercel]] Labs phát triển [[Radar — Lõi Học máy & Xử lý Tài liệu|json-render]], khung công việc [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống|Generative UI]] giúp tạo giao diện động từ prompt một cách an toàn và có kiểm soát.
 
 ## Chi tiết
 

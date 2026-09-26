@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-09-24
+updated: '2026-09-26'
 ---
 
 # Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-09-24
 - [[2026-09-24_radar_hydra-dbhydradb|hydra-db/hydradb]] · [link](https://github.com/hydra-db/hydradb)
 - [[2026-09-22_radar_HelixDBhelix-db|HelixDB/helix-db]] · [link](https://github.com/HelixDB/helix-db)
 - [[2026-09-21_radar_mem0aimem0|mem0ai/mem0]] · [link](https://github.com/mem0ai/mem0)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu & Hạ tầng tối ưu cho AI]]

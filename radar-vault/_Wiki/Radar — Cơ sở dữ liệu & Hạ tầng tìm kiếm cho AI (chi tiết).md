@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-08-31
+updated: '2026-09-26'
 ---
 
 # Cơ sở dữ liệu & Hạ tầng tìm kiếm cho AI — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-08-31
 - [[2026-08-29_radar_qdrantqdrant|qdrant/qdrant]] · [link](https://github.com/qdrant/qdrant)
 - [[2026-08-29_radar_lance-formatlance|lance-format/lance]] · [link](https://github.com/lance-format/lance)
 - [[2026-08-29_radar_apachedatafusion|apache/datafusion]] · [link](https://github.com/apache/datafusion)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu & Hạ tầng tối ưu cho AI]]

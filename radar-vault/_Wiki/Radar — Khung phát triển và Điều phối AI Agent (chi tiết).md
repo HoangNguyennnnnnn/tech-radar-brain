@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-09-24
+updated: '2026-09-26'
 ---
 
 # Khung phát triển và Điều phối AI Agent — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-09-24
 - [[2026-09-20_radar_iii-hqiii|iii-hq/iii]] · [link](https://github.com/iii-hq/iii)
 - [[2026-09-20_radar_microsoftagent-lightning|microsoft/agent-lightning]] · [link](https://github.com/microsoft/agent-lightning)
 - [[2026-09-19_radar_strands-agentsharness-sdk|strands-agents/harness-sdk]] · [link](https://github.com/strands-agents/harness-sdk)
+
+## Liên quan
+- [[Radar — Môi trường thực thi, Sandbox & Điều phối Agent]]

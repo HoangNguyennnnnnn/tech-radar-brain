@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rust
 - Neomacs
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-25'
+updated: '2026-09-26'
 ---
 
 # Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao
@@ -47,6 +47,7 @@ updated: '2026-09-25'
 - [[2026-09-19_radar_vitest-devvitest|vitest-dev/vitest]] · [link](https://github.com/vitest-dev/vitest)
 
 ## Liên quan
+- [[Radar — Công cụ Hệ thống & Lập trình Hiệu năng cao]]
 - [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng]]
 - [[Radar — Công cụ lập trình và Cơ sở hạ tầng hiện đại]]
 - [[Radar — Bản tin Công nghệ và Cộng đồng]]

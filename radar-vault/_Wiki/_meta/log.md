@@ -3847,3 +3847,38 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 613 gray
 
 ## [2026-09-26] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-09-27] radar | 9 note
+→ mode=llm · 1 cập nhật · 10 archived
+
+## [2026-09-27] evolve | Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents
+→ nối Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình, Radar — Hệ sinh thái Agent Lập trình & Trợ lý Code, Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent
+
+## [2026-09-27] evolve | Radar — Hạ tầng, Sandbox và Điều phối AI Agent
+→ nối Radar — Môi trường thực thi, Sandbox & Điều phối Agent, Radar — Môi trường thực thi, Sandbox & Điều phối Agent (chi tiết), Radar — Khung phát triển và Điều phối AI Agent
+
+## [2026-09-27] evolve | Radar — AI trong Tài chính và Đầu tư
+→ nối Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI, Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán, Radar — Tài chính, Đầu tư và Tác động Xã hội của AI
+
+## [2026-09-27] evolve | Radar — Công cụ Sáng tạo Nội dung và Xử lý Video-Hình ảnh bằng AI
+→ nối Radar — Lõi Học máy & Xử lý Tài liệu, Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI, Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics
+
+## [2026-09-27] evolve | Radar — Cơ sở dữ liệu và Quản lý dữ liệu thế hệ mới
+→ nối Radar — Cơ sở dữ liệu & Hạ tầng tối ưu cho AI (chi tiết), Radar — Cơ sở dữ liệu & Hạ tầng tối ưu cho AI, Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI
+
+## [2026-09-27] evolve | Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ
+→ nối Radar — Công cụ AI cục bộ & Tối ưu hóa mô hình, Radar — Ứng dụng Ưu tiên Cục bộ & Bảo mật dữ liệu, Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động
+
+## [2026-09-27] evolve | Radar — Công cụ Hệ thống, Tiện ích và Phát triển Phần mềm
+→ nối Radar — Công cụ lập trình và Cơ sở hạ tầng hiện đại, Radar — Công cụ Hệ thống & Lập trình Hiệu năng cao
+
+## [2026-09-27] evolve | Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị
+→ nối Radar — Các công cụ tiện ích và Bảo mật (chi tiết)
+
+## [2026-09-27] evolve | Radar — Giải trí, Truyền thông và Game
+→ nối Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở
+
+## [2026-09-27] link | 22 link / 19 trang
+→ cascade T0/T1 · 616 gray
+
+## [2026-09-27] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

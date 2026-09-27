@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI-Trader
 - GS Quant
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-13'
+updated: '2026-09-27'
 ---
 
 # Công nghệ Tài chính & Giao dịch tự động bằng AI
@@ -39,6 +39,7 @@ updated: '2026-09-13'
 - [[2026-08-28_radar_tradingviewlightweight-charts|tradingview/lightweight-charts]] · [link](https://github.com/tradingview/lightweight-charts)
 
 ## Liên quan
+- [[Radar — AI trong Tài chính và Đầu tư]]
 - [[Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch]]
 - [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán]]
 - [[Radar — Ứng dụng AI trong Tài chính & Phân tích thị trường (chi tiết)]]

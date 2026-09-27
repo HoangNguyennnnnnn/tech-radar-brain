@@ -18,7 +18,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: 2026-09-19
+updated: '2026-09-27'
 ---
 
 # Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình
@@ -38,7 +38,7 @@ updated: 2026-09-19
 - **cursor-byok** cho phép người dùng tự cấu hình API riêng (OpenAI/Anthropic) để làm backend cho Cursor mà vẫn giữ nguyên các tính năng nâng cao.
 - **book-to-skill** và **Compound Engineering** giúp chuyển đổi tài liệu kỹ thuật hoặc quy trình kỹ nghệ thành các kỹ năng cấu trúc cho [[AI Agent]] sử dụng trực tiếp.
 - **Ponytail** là kỹ năng giúp [[AI Agent]] viết mã tối giản hơn (giảm trung bình 54% lượng code, tiết kiệm 20% chi phí và nhanh hơn 27%).
-- Sự bùng nổ của các công cụ quản lý, bảo mật và tối ưu hóa cho AI Agent (Claude Code, Cursor, Codex).
+- Sự bùng nổ của các công cụ quản lý, bảo mật và tối ưu hóa cho [[AI Agent]] (Claude Code, Cursor, Codex).
 - Xu hướng "Agentic workflow": tập trung vào khả năng tự vận hành, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi tác vụ phức tạp.
 - Các giải pháp bảo mật ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|ADR]], [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Destructive Command Guard]]) nhằm ngăn chặn hành vi nguy hiểm từ AI.
 - Công cụ tối ưu hóa ngữ cảnh ([[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|LeanCTX]]) giúp giảm 60-90% token tiêu thụ.
@@ -122,6 +122,7 @@ updated: 2026-09-19
 - [[2026-09-14_radar_asgeirtjsystem_prompts_leaks|asgeirtj/system_prompts_leaks]] · [link](https://github.com/asgeirtj/system_prompts_leaks)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]]
 - [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]

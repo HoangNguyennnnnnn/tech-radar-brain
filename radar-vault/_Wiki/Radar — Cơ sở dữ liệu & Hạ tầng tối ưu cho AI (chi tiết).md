@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-26
+updated: '2026-09-27'
 ---
 
 # Cơ sở dữ liệu & Hạ tầng tối ưu cho AI — Chi tiết
@@ -27,3 +27,6 @@ Hạ tầng kỹ thuật phục vụ AI đang được tối ưu hóa ở nhiề
 - [[2026-09-22_radar_HelixDBhelix-db|HelixDB/helix-db]] · [link](https://github.com/HelixDB/helix-db)
 - [[2026-09-21_radar_higgsfield-aihiggsfield|higgsfield-ai/higgsfield]] · [link](https://github.com/higgsfield-ai/higgsfield)
 - [[2026-09-21_radar_NVIDIATensorRT-LLM|NVIDIA/TensorRT-LLM]] · [link](https://github.com/NVIDIA/TensorRT-LLM)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu và Quản lý dữ liệu thế hệ mới]]

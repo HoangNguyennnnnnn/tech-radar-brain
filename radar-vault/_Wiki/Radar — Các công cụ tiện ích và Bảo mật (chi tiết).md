@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-24
+updated: '2026-09-27'
 ---
 
 # Các công cụ tiện ích và Bảo mật — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-09-24
 - [[2026-09-20_radar_jinchenma94bazi-skill|jinchenma94/bazi-skill]] · [link](https://github.com/jinchenma94/bazi-skill)
 - [[2026-09-20_radar_pjialinpy12306|pjialin/py12306]] · [link](https://github.com/pjialin/py12306)
 - [[2026-09-20_radar_qwq233OhMyKeymint|qwq233/OhMyKeymint]] · [link](https://github.com/qwq233/OhMyKeymint)
+
+## Liên quan
+- [[Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị]]

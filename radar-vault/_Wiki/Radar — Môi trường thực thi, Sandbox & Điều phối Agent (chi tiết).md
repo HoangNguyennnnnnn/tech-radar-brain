@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-26
+updated: '2026-09-27'
 ---
 
 # Môi trường thực thi, Sandbox & Điều phối Agent — Chi tiết
@@ -26,3 +26,6 @@ Việc vận hành các [[AI Agent]] tự trị đòi hỏi môi trường thự
 - [[2026-09-24_radar_googleax|google/ax]] · [link](https://github.com/google/ax)
 - [[2026-09-22_radar_smol-machinessmolvm|smol-machines/smolvm]] · [link](https://github.com/smol-machines/smolvm)
 - [[2026-09-21_radar_withastroflue|withastro/flue]] · [link](https://github.com/withastro/flue)
+
+## Liên quan
+- [[Radar — Hạ tầng, Sandbox và Điều phối AI Agent]]

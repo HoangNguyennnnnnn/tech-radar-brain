@@ -11,7 +11,7 @@ aliases:
 - Rift
 - DM Note
 - cs2-dumper
-updated: '2026-09-26'
+updated: '2026-09-27'
 status: draft
 source_count: 5
 ---
@@ -40,6 +40,7 @@ source_count: 5
 - [[2026-09-21_radar_rui314mold|rui314/mold]] · [link](https://github.com/rui314/mold)
 
 ## Liên quan
+- [[Radar — Công cụ Hệ thống, Tiện ích và Phát triển Phần mềm]]
 - [[Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao]]
 - [[Radar — Công cụ lập trình và Cơ sở hạ tầng hiện đại]]
 - [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng (chi tiết)]]

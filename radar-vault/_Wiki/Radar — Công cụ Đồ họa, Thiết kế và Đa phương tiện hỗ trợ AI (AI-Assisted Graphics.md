@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Next AI Draw.io
 - OpenCADStudio
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-13'
+updated: '2026-09-27'
 ---
 
 # Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics
@@ -40,6 +40,7 @@ updated: '2026-08-13'
 - [[2026-08-08_radar_kijaiComfyUI-KJNodes|kijai/ComfyUI-KJNodes]] · [link](https://github.com/kijai/ComfyUI-KJNodes)
 
 ## Liên quan
+- [[Radar — Công cụ Sáng tạo Nội dung và Xử lý Video-Hình ảnh bằng AI]]
 - [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
 - [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh]]

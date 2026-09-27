@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Financial Services
 - AI Hedge Fund
@@ -12,6 +11,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-24'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-09-24'
 
 ## Điểm chính
 
-- Anthropic phát hành kho tài nguyên Claude for Financial Services cung cấp các Agent và plugin mẫu cho ngành tài chính.
+- Anthropic phát hành kho tài nguyên [[Radar — AI trong Tài chính và Đầu tư|Claude for Financial Services]] cung cấp các Agent và plugin mẫu cho ngành tài chính.
 - Dự án [[Radar — Ứng dụng Tài chính và Đầu tư tích hợp AI|AI Hedge Fund]] thử nghiệm mô hình quỹ đầu tư mô phỏng vận hành hoàn toàn bằng các Agent đưa ra quyết định giao dịch.
 - OpenStock là giải pháp mã nguồn mở thay thế các nền tảng thị trường đắt đỏ, hỗ trợ theo dõi giá thời gian thực và cảnh báo cá nhân hóa.
 - TradingView MCP kết nối Claude Code với ứng dụng TradingView Desktop cục bộ để tự động hóa phân tích biểu đồ.

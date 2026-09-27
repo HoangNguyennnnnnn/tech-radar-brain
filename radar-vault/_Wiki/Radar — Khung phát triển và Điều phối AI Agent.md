@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Google AX
 - Flue Framework
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-26'
+updated: '2026-09-27'
 ---
 
 # Khung phát triển và Điều phối AI Agent
@@ -41,6 +41,7 @@ updated: '2026-09-26'
 - [[2026-09-19_radar_strands-agentsharness-sdk|strands-agents/harness-sdk]] · [link](https://github.com/strands-agents/harness-sdk)
 
 ## Liên quan
+- [[Radar — Hạ tầng, Sandbox và Điều phối AI Agent]]
 - [[Radar — Môi trường thực thi, Sandbox & Điều phối Agent]]
 - [[Radar — Khung phát triển & SDK cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)]]

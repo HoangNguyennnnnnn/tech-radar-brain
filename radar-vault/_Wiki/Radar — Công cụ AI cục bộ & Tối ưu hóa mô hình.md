@@ -10,7 +10,7 @@ aliases:
 - TensorRT-LLM
 - 3D Gaussian Splatting
 - GLiNER2
-updated: '2026-09-25'
+updated: '2026-09-27'
 status: draft
 source_count: 7
 ---
@@ -39,6 +39,7 @@ source_count: 7
 - [[2026-09-21_radar_EricLBuehlermistralrs|EricLBuehler/mistral.rs]] · [link](https://github.com/EricLBuehler/mistral.rs)
 
 ## Liên quan
+- [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ]]
 - [[Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ]]
 - [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI (chi tiết)]]
 - [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference) (chi tiết)]]

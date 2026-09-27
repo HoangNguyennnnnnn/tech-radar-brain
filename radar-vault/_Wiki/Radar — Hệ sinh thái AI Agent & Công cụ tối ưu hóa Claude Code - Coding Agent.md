@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Model Context Protocol
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-20'
+updated: '2026-09-27'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code / Coding Agent
@@ -51,6 +51,7 @@ updated: '2026-09-20'
 - [[2026-08-21_radar_rtk-airtk|rtk-ai/rtk]] · [link](https://github.com/rtk-ai/rtk)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents]]
 - [[Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ]]
 - [[Radar — AI Coding Agents & Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

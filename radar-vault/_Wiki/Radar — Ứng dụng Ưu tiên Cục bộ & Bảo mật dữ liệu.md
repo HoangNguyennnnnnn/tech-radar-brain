@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Laya", "Lap Photo", "MovieBox-Tui", "Atomic Chat", "wx-cli"]
-updated: 2026-09-26
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+aliases:
+- Laya
+- Lap Photo
+- MovieBox-Tui
+- Atomic Chat
+- wx-cli
+updated: '2026-09-27'
 status: draft
 source_count: 5
 ---
@@ -29,3 +38,6 @@ Xu hướng "local-first" (ưu tiên chạy cục bộ) ngày càng mạnh mẽ 
 - [[2026-09-25_radar_mesamirhMovieBox-Tui|mesamirh/MovieBox-Tui]] · [link](https://github.com/mesamirh/MovieBox-Tui)
 - [[2026-09-25_radar_AtomicBot-aiAtomic-Chat|AtomicBot-ai/Atomic-Chat]] · [link](https://github.com/AtomicBot-ai/Atomic-Chat)
 - [[2026-09-22_radar_pandorafuturewx-cli|pandorafuture/wx-cli]] · [link](https://github.com/pandorafuture/wx-cli)
+
+## Liên quan
+- [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ]]

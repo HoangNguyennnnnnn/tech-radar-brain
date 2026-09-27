@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - stable-diffusion.cpp
 - Spirula Studio
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-09-26
+updated: '2026-09-27'
 ---
 
 # Lõi Học máy & Xử lý Tài liệu
@@ -41,3 +41,6 @@ updated: 2026-09-26
 - [[2026-09-21_radar_opendatalabMinerU|opendatalab/MinerU]] · [link](https://github.com/opendatalab/MinerU)
 - [[2026-09-21_radar_vercel-labsjson-render|vercel-labs/json-render]] · [link](https://github.com/vercel-labs/json-render)
 - [[2026-09-21_radar_openaiopenai-python|openai/openai-python]] · [link](https://github.com/openai/openai-python)
+
+## Liên quan
+- [[Radar — Công cụ Sáng tạo Nội dung và Xử lý Video-Hình ảnh bằng AI]]

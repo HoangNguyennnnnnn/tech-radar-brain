@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - HydraDB
 - HelixDB
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-26'
+updated: '2026-09-27'
 ---
 
 # Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI
@@ -37,6 +37,7 @@ updated: '2026-09-26'
 - [[2026-09-21_radar_mem0aimem0|mem0ai/mem0]] · [link](https://github.com/mem0ai/mem0)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu và Quản lý dữ liệu thế hệ mới]]
 - [[Radar — Cơ sở dữ liệu & Hạ tầng tối ưu cho AI]]
 - [[Radar — Hạ tầng dữ liệu và Bộ nhớ cho AI]]
 - [[Radar — Hạ tầng dữ liệu và Bộ nhớ cho AI (chi tiết)]]

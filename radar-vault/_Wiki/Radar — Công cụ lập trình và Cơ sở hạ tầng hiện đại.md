@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-09-26'
+updated: '2026-09-27'
 ---
 
 # Công cụ lập trình và Cơ sở hạ tầng hiện đại
@@ -53,6 +53,7 @@ updated: '2026-09-26'
 - [[2026-09-19_radar_denolandcelld|denoland/celld]] · [link](https://github.com/denoland/celld)
 
 ## Liên quan
+- [[Radar — Công cụ Hệ thống, Tiện ích và Phát triển Phần mềm]]
 - [[Radar — Công cụ Hệ thống & Lập trình Hiệu năng cao]]
 - [[Radar — Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust]]
 - [[Radar — Công cụ Lập trình, Biên dịch & Giao diện Web hiệu năng cao]]

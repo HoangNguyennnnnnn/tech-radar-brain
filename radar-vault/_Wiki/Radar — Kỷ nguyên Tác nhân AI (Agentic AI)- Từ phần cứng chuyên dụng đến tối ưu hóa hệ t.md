@@ -2,7 +2,7 @@
 aliases:
 - Kỷ nguyên Tác nhân AI (Agentic AI)
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-09-22'
+updated: '2026-09-27'
 ---
 
 # Agent Giao dịch Tài chính & Thị trường Dự đoán
@@ -36,6 +36,7 @@ updated: '2026-09-22'
 - [[2026-09-10_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 
 ## Liên quan
+- [[Radar — AI trong Tài chính và Đầu tư]]
 - [[Radar — Ứng dụng AI trong Tài chính & Đầu tư]]
 - [[Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch]]
 - [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]]

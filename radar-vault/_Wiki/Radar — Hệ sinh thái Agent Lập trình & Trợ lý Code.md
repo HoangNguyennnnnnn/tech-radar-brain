@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Claude Code", "Codex", "Step Code", "MiMo Code", "Zeron", "yichen-skills"]
-updated: 2026-09-26
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+aliases:
+- Claude Code
+- Codex
+- Step Code
+- MiMo Code
+- Zeron
+- yichen-skills
+updated: '2026-09-27'
 status: draft
 source_count: 9
 ---
@@ -33,3 +43,6 @@ source_count: 9
 - [[2026-09-24_radar_Jakubantalikthinking-orbs|Jakubantalik/thinking-orbs]] · [link](https://github.com/Jakubantalik/thinking-orbs)
 - [[2026-09-21_radar_mcncarlyichen-skills|mcncarl/yichen-skills]] · [link](https://github.com/mcncarl/yichen-skills)
 - [[2026-09-21_radar_PenglongHuangchinese-novelist-|PenglongHuang/chinese-novelist-skill]] · [link](https://github.com/PenglongHuang/chinese-novelist-skill)
+
+## Liên quan
+- [[Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents]]

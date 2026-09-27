@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - AgentENV
 - Google AX
 - Monty
 - SmolVM
 - Flue Framework
-updated: '2026-09-26'
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-09-27'
 ---
 
 # Môi trường thực thi, Sandbox & Điều phối Agent
@@ -23,7 +23,7 @@ source_count: 5
 ## Điểm chính
 
 - Google giới thiệu AX, hệ thống điều phối khai báo (declarative orchestrator) giúp chạy hàng tỷ tác vụ Agent an toàn trong cụm máy chủ.
-- AgentENV (AENV) hỗ trợ chạy môi trường Agent quy mô lớn bằng Firecracker, phục vụ huấn luyện học tăng cường (RL) cho mô hình Kimi K3.
+- [[Radar — Hạ tầng, Sandbox và Điều phối AI Agent|AgentENV]] (AENV) hỗ trợ chạy môi trường Agent quy mô lớn bằng Firecracker, phục vụ huấn luyện học tăng cường (RL) cho mô hình Kimi K3.
 - Pydantic ra mắt Monty, một sandbox Python siêu nhẹ viết bằng Rust, khởi động dưới 1ms để thực thi mã do AI tạo ra mà không cần container.
 - SmolVM cho phép đóng gói và chạy các máy ảo Linux tùy chỉnh cục bộ với thời gian khởi động lạnh dưới một giây.
 - Flue Framework cung cấp bộ khung (harness framework) bằng TypeScript giúp lập trình viên thiết lập sandbox và cấp quyền tự trị cho Agent.
@@ -40,6 +40,7 @@ source_count: 5
 - [[2026-09-21_radar_withastroflue|withastro/flue]] · [link](https://github.com/withastro/flue)
 
 ## Liên quan
+- [[Radar — Hạ tầng, Sandbox và Điều phối AI Agent]]
 - [[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent (chi tiết)]]
 - [[Radar — Khung phát triển và Điều phối AI Agent (chi tiết)]]
 - [[Radar — Khung phát triển và Điều phối AI Agent]]

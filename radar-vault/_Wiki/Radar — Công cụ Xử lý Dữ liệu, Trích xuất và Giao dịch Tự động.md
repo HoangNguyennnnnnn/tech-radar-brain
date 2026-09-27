@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CCXT
 - Unstract
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-03'
+updated: '2026-09-27'
 ---
 
 # Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động
@@ -37,6 +37,7 @@ updated: '2026-09-03'
 - [[2026-08-03_radar_ArnasDonwacrm|ArnasDon/wacrm]] · [link](https://github.com/ArnasDon/wacrm)
 
 ## Liên quan
+- [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ]]
 - [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện]]
 - [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI]]
 - [[Radar — Công nghệ trích xuất dữ liệu & Xử lý tài liệu cho GenAI]]

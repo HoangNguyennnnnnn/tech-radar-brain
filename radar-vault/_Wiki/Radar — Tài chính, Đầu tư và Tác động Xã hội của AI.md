@@ -15,7 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-09-21'
+updated: '2026-09-27'
 ---
 
 # Tài chính, Đầu tư và Tác động Xã hội của AI
@@ -43,6 +43,7 @@ updated: '2026-09-21'
 - [[2026-07-18_radar_Decoding_Market_Emotion_from_B|Decoding Market Emotion from Blockchain Activity: A Data-Driven Sentiment Classifier]] · [link](https://arxiv.org/abs/2607.15258) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — AI trong Tài chính và Đầu tư]]
 - [[Radar — Ứng dụng Tài chính và Đầu tư tích hợp AI]]
 - [[Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa]]
 - [[Radar — AI trong Tài chính & Nghiên cứu Chuyên sâu]]

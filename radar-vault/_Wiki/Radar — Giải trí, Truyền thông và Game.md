@@ -13,7 +13,7 @@ aliases:
 - MovieBox-Tui
 - DmNote
 - Open Video Downloader
-updated: '2026-09-27'
+updated: '2026-09-28'
 status: draft
 source_count: 8
 ---
@@ -44,4 +44,5 @@ source_count: 8
 - [[2026-09-22_radar_jely2002youtube-dl-gui|jely2002/youtube-dl-gui]] · [link](https://github.com/jely2002/youtube-dl-gui)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ sáng tạo & AI nội dung]]
 - [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở]]

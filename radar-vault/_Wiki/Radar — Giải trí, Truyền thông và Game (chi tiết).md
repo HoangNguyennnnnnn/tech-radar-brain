@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-09-28'
 status: draft
 source_count: 8
 ---
@@ -24,3 +28,6 @@ source_count: 8
 - [[2026-09-25_radar_mesamirhMovieBox-Tui|mesamirh/MovieBox-Tui]] · [link](https://github.com/mesamirh/MovieBox-Tui)
 - [[2026-09-25_radar_DmNote-AppDmNote|DmNote-App/DmNote]] · [link](https://github.com/DmNote-App/DmNote)
 - [[2026-09-22_radar_jely2002youtube-dl-gui|jely2002/youtube-dl-gui]] · [link](https://github.com/jely2002/youtube-dl-gui)
+
+## Liên quan
+- [[Radar — Công cụ hỗ trợ sáng tạo & AI nội dung]]

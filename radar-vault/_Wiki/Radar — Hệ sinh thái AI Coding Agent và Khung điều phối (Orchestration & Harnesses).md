@@ -1,5 +1,11 @@
 ---
-aliases: ["Claude Code", "OpenCode", "AutoGPT", "LazyCodex", "LoopX"]
+type: note
+aliases:
+- Claude Code
+- OpenCode
+- AutoGPT
+- LazyCodex
+- LoopX
 source_count: 11
 status: draft
 tags:
@@ -7,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-08'
+updated: '2026-09-28'
 ---
 
 # Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)
@@ -41,6 +46,7 @@ updated: '2026-09-08'
 - [[2026-09-05_radar_awslabsaidlc-workflows|awslabs/aidlc-workflows]] · [link](https://github.com/awslabs/aidlc-workflows)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — AI Coding Agents & Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết)]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Vaultwarden
 - Firecracker
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-18'
+updated: '2026-09-28'
 ---
 
 # Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống
@@ -40,6 +40,7 @@ updated: '2026-09-18'
 - [[2026-08-21_radar_firecracker-microvmfirecracker|firecracker-microvm/firecracker]] · [link](https://github.com/firecracker-microvm/firecracker)
 
 ## Liên quan
+- [[Radar — Hạ tầng & Công cụ Self-hosting]]
 - [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư]]
 - [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications & (chi tiết)]]

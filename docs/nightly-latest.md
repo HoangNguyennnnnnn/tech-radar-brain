@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-09-27
+# Nightly Dreaming — 2026-09-28
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -94,7 +94,7 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-09-27 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-09-28 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |

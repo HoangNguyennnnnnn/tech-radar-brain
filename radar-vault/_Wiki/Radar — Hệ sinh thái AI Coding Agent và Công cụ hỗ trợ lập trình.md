@@ -39,7 +39,7 @@ updated: '2026-09-27'
 - **book-to-skill** và **Compound Engineering** giúp chuyển đổi tài liệu kỹ thuật hoặc quy trình kỹ nghệ thành các kỹ năng cấu trúc cho [[AI Agent]] sử dụng trực tiếp.
 - **Ponytail** là kỹ năng giúp [[AI Agent]] viết mã tối giản hơn (giảm trung bình 54% lượng code, tiết kiệm 20% chi phí và nhanh hơn 27%).
 - Sự bùng nổ của các công cụ quản lý, bảo mật và tối ưu hóa cho [[AI Agent]] (Claude Code, Cursor, Codex).
-- Xu hướng "Agentic workflow": tập trung vào khả năng tự vận hành, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi tác vụ phức tạp.
+- Xu hướng "[[Radar — Hệ sinh thái AI Agent & Công cụ lập trình|Agentic workflow]]": tập trung vào khả năng tự vận hành, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] và thực thi tác vụ phức tạp.
 - Các giải pháp bảo mật ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|ADR]], [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Destructive Command Guard]]) nhằm ngăn chặn hành vi nguy hiểm từ AI.
 - Công cụ tối ưu hóa ngữ cảnh ([[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|LeanCTX]]) giúp giảm 60-90% token tiêu thụ.
 - [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các "Agentic IDE" (như [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Proliferate]], [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Superset]]) cho phép chạy hàng trăm coding agent song song trong các môi trường [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|git worktree]] cô lập.
@@ -47,7 +47,7 @@ updated: '2026-09-27'
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối dữ liệu và công cụ cho các agent.
 - Các giải pháp tối ưu hóa cửa sổ ngữ cảnh (như `context-mode`) giúp giảm thiểu tiêu thụ token và duy trì bộ nhớ phiên làm việc hiệu quả.
 - Các công cụ hỗ trợ [[AI Agent]] như Claude Code, [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]], Cursor và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI đang bùng nổ với nhiều giải pháp tối ưu hóa hiệu năng và quản lý kỹ năng.
-- Các nền tảng và công cụ mới đang thúc đẩy sự phát triển của AI Agent và tự động hóa trong lập trình.
+- Các nền tảng và công cụ mới đang thúc đẩy sự phát triển của [[AI Agent]] và tự động hóa trong lập trình.
 - [[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]] là một "Agent Operating System" mã nguồn mở.
 - Claude Code và các hệ sinh thái kỹ năng liên quan ([[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]], Agent Skills) đang cách mạng hóa lập trình với sự hỗ trợ của AI.
 - Atlas cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình.

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Diffusion Studio
 - OpenCreator
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-27'
+updated: '2026-09-28'
 ---
 
 # Công cụ Sáng tạo & Biên tập Video tự động bằng AI
@@ -41,4 +41,5 @@ updated: '2026-09-27'
 - [[2026-09-22_radar_jely2002youtube-dl-gui|jely2002/youtube-dl-gui]] · [link](https://github.com/jely2002/youtube-dl-gui)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ sáng tạo & AI nội dung]]
 - [[Radar — Công cụ Sáng tạo Nội dung và Xử lý Video-Hình ảnh bằng AI]]

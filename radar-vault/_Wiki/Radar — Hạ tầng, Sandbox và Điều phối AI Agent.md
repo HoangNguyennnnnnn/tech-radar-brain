@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AgentENV
 - Google AX
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-27'
+updated: '2026-09-29'
 ---
 
 # Hạ tầng, Sandbox và Điều phối AI Agent
@@ -46,6 +46,7 @@ updated: '2026-09-27'
 - [[2026-09-22_radar_cloudflaremcp-server-cloudflar|cloudflare/mcp-server-cloudflare]] · [link](https://github.com/cloudflare/mcp-server-cloudflare)
 
 ## Liên quan
+- [[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn]]
 - [[Radar — Khung phát triển và Điều phối AI Agent]]
 - [[Radar — Môi trường thực thi, Sandbox & Điều phối Agent (chi tiết)]]
 - [[Radar — Môi trường thực thi, Sandbox & Điều phối Agent]]

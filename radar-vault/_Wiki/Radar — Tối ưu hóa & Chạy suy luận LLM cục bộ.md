@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-09-25'
+updated: '2026-09-29'
 ---
 
 # Tối ưu hóa & Chạy suy luận LLM cục bộ
@@ -35,6 +35,7 @@ updated: '2026-09-25'
 - [[2026-08-04_radar_antirezds4|antirez/ds4]] · [link](https://github.com/antirez/ds4)
 
 ## Liên quan
+- [[Radar — Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ]]
 - [[Radar — Công cụ AI cục bộ & Tối ưu hóa mô hình]]
 - [[Radar — Hạ tầng, Phần cứng & Tối ưu hóa Chạy Mô hình LLM (LLM Infrastructure, Hardware]]
 - [[Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu]]

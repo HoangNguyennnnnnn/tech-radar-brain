@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-09-27
+updated: '2026-09-29'
 ---
 
 # Cơ sở dữ liệu và Quản lý dữ liệu thế hệ mới — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-09-27
 - [[2026-09-26_radar_atomicstratallm-wiki-compiler|atomicstrata/llm-wiki-compiler]] · [link](https://github.com/atomicstrata/llm-wiki-compiler)
 - [[2026-09-24_radar_hydra-dbhydradb|hydra-db/hydradb]] · [link](https://github.com/hydra-db/hydradb)
 - [[2026-09-22_radar_HelixDBhelix-db|HelixDB/helix-db]] · [link](https://github.com/HelixDB/helix-db)
+
+## Liên quan
+- [[Radar — Cơ sở dữ liệu, giao thức, bảo mật và hạ tầng mạng]]

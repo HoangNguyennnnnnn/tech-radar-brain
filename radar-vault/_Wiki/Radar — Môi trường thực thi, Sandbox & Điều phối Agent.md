@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AgentENV
 - Google AX
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-27'
+updated: '2026-09-29'
 ---
 
 # Môi trường thực thi, Sandbox & Điều phối Agent
@@ -40,6 +40,7 @@ updated: '2026-09-27'
 - [[2026-09-21_radar_withastroflue|withastro/flue]] · [link](https://github.com/withastro/flue)
 
 ## Liên quan
+- [[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn]]
 - [[Radar — Hạ tầng, Sandbox và Điều phối AI Agent]]
 - [[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent (chi tiết)]]
 - [[Radar — Khung phát triển và Điều phối AI Agent (chi tiết)]]

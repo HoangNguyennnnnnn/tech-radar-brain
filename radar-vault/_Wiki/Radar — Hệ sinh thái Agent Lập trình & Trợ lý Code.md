@@ -12,7 +12,7 @@ aliases:
 - MiMo Code
 - Zeron
 - yichen-skills
-updated: '2026-09-27'
+updated: '2026-09-29'
 status: draft
 source_count: 9
 ---
@@ -45,4 +45,5 @@ source_count: 9
 - [[2026-09-21_radar_PenglongHuangchinese-novelist-|PenglongHuang/chinese-novelist-skill]] · [link](https://github.com/PenglongHuang/chinese-novelist-skill)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent]]
 - [[Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents]]

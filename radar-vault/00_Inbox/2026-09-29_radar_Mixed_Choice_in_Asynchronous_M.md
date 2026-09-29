@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-09-29
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2602.23927
+published: "Mon, 28 Sep 2026 00:00:00 -0400"
+---
+
+# Mixed Choice in Asynchronous Multiparty Session Types
+
+> Nguồn: https://arxiv.org/abs/2602.23927 · 📅 Mon, 28 Sep 2026 00:00:00 -0400
+
+arXiv:2602.23927v2 Announce Type: replace-cross 
+Abstract: We present a multiparty session type (MST) framework with asynchronous mixed choice (MC). We propose a core construct for MC that allows transient inconsistencies in protocol state between distributed participants, but ensures all participants can always eventually reach a mutually consistent state. We prove the correctness of our system by establishing a progress property and an operational correspondence between global types and distributed local type projections. Based on our theory, we implement a practical toolchain for specifying and validating asynchronous MST protocols featuring MC, and programming compliant gen_statem processes in Erlang/OTP. We test our framework by using our toolchain to specify and reimplement part of the amqp_client of the RabbitMQ broker for Erlang.

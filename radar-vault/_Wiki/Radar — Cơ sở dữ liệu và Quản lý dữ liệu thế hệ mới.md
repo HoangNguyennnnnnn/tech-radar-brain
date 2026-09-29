@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenBao
 - HydraDB
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-27'
+updated: '2026-09-29'
 ---
 
 # Cơ sở dữ liệu và Quản lý dữ liệu thế hệ mới
@@ -37,6 +37,7 @@ updated: '2026-09-27'
 - [[2026-09-22_radar_HelixDBhelix-db|HelixDB/helix-db]] · [link](https://github.com/HelixDB/helix-db)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu, giao thức, bảo mật và hạ tầng mạng]]
 - [[Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI]]
 - [[Radar — Cơ sở dữ liệu & Hạ tầng tối ưu cho AI]]
 - [[Radar — Cơ sở dữ liệu & Hạ tầng tối ưu cho AI (chi tiết)]]

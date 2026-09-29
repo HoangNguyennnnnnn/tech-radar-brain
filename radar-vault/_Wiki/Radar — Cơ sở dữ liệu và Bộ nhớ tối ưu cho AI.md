@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-09-27'
+updated: '2026-09-29'
 ---
 
 # Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI
@@ -37,6 +37,7 @@ updated: '2026-09-27'
 - [[2026-09-21_radar_mem0aimem0|mem0ai/mem0]] · [link](https://github.com/mem0ai/mem0)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu, giao thức, bảo mật và hạ tầng mạng]]
 - [[Radar — Cơ sở dữ liệu và Quản lý dữ liệu thế hệ mới]]
 - [[Radar — Cơ sở dữ liệu & Hạ tầng tối ưu cho AI]]
 - [[Radar — Hạ tầng dữ liệu và Bộ nhớ cho AI]]

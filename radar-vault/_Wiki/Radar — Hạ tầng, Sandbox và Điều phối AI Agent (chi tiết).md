@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-09-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-09-29'
 status: draft
 source_count: 10
 ---
@@ -28,3 +32,6 @@ source_count: 10
 - [[2026-09-22_radar_smol-machinessmolvm|smol-machines/smolvm]] · [link](https://github.com/smol-machines/smolvm)
 - [[2026-09-22_radar_browserbasestagehand|browserbase/stagehand]] · [link](https://github.com/browserbase/stagehand)
 - [[2026-09-22_radar_cloudflaremcp-server-cloudflar|cloudflare/mcp-server-cloudflare]] · [link](https://github.com/cloudflare/mcp-server-cloudflare)
+
+## Liên quan
+- [[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn]]

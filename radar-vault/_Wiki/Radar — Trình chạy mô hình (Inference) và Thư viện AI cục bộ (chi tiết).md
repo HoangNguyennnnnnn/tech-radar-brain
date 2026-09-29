@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 8
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-27
+updated: '2026-09-29'
 ---
 
 # Trình chạy mô hình (Inference) và Thư viện AI cục bộ — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-09-27
 - [[2026-09-24_radar_huggingfacetokenizers|huggingface/tokenizers]] · [link](https://github.com/huggingface/tokenizers)
 - [[2026-09-22_radar_pandorafuturewx-cli|pandorafuture/wx-cli]] · [link](https://github.com/pandorafuture/wx-cli)
 - [[2026-09-22_radar_FareedKhan-devtrain-llm-from-s|FareedKhan-dev/train-llm-from-scratch]] · [link](https://github.com/FareedKhan-dev/train-llm-from-scratch)
+
+## Liên quan
+- [[Radar — Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ]]

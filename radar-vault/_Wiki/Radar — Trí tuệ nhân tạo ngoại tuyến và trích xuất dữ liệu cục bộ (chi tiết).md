@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-29
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-29
 ---
 
 # Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ — Chi tiết
@@ -21,7 +25,7 @@ source_count: 10
   - **Laya** hoạt động như một trung tâm thông báo AI cục bộ. Công cụ sử dụng n8n chạy cục bộ để chuẩn hóa các sự kiện từ Slack, Gmail, GitHub, Jira, Notion, Outlook, sau đó dùng LLM cục bộ (qua Ollama, LM Studio) hoặc đám mây để phân loại, nghiên cứu và chuẩn bị sẵn các thẻ hành động (Action Cards) cho người dùng phê duyệt.
 - **Trích xuất và trực quan hóa dữ liệu**:
   - **langextract** của Google là thư viện Python sử dụng LLM để trích xuất thông tin có cấu trúc từ tài liệu (như ghi chú lâm sàng, báo cáo y tế). Điểm đặc biệt là khả năng ánh xạ chính xác từng thông tin được trích xuất về vị trí gốc trong văn bản nguồn để người dùng dễ dàng xác minh trực quan.
-  - **Data Formulator** của Microsoft là hệ thống phân tích dữ liệu tương tác tích hợp AI. Phiên bản 0.8 beta 1 hợp nhất quy trình tải dữ liệu, đặt câu hỏi và phân nhánh ngữ cảnh (Data Threads) để khám phá thông tin chuyên sâu mà không bị mất dấu vết lịch sử trò chuyện. Biểu đồ được xây dựng trên ngôn ngữ trực quan hóa mã nguồn mở Flint.
+  - **[[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị|Data Formulator]]** của Microsoft là hệ thống phân tích dữ liệu tương tác tích hợp AI. Phiên bản 0.8 beta 1 hợp nhất quy trình tải dữ liệu, đặt câu hỏi và phân nhánh ngữ cảnh (Data Threads) để khám phá thông tin chuyên sâu mà không bị mất dấu vết lịch sử trò chuyện. Biểu đồ được xây dựng trên ngôn ngữ trực quan hóa mã nguồn mở Flint.
   - **llm-wiki-compiler** (llmwiki) là trình biên dịch tri thức giúp chuyển đổi các thư mục nguồn thô thành một wiki markdown liên kết chặt chẽ, có thể truy xuất nguồn gốc trích dẫn, lấy cảm hứng từ mô hình LLM Wiki của Andrej Karpathy.
   - **Lap** là trình quản lý ảnh cục bộ, mã nguồn mở cho Windows, macOS và Linux. Ứng dụng tích hợp các công cụ AI chạy offline để tìm kiếm ảnh bằng văn bản, nhận diện khuôn mặt, tìm ảnh tương đồng và tự động gắn thẻ thông minh mà không cần tải ảnh lên đám mây.
 

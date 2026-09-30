@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Dokploy
 - Stalwart
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-04'
+updated: '2026-09-30'
 ---
 
 # Thư viện lập trình và hạ tầng phần mềm mã nguồn mở
@@ -44,6 +44,7 @@ updated: '2026-09-04'
 - [[2026-08-31_radar_vercel-labsvgpu|vercel-labs/vgpu]] · [link](https://github.com/vercel-labs/vgpu)
 
 ## Liên quan
+- [[Radar — Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao]]
 - [[Radar — Công cụ Lập trình và Hạ tầng Hệ thống]]
 - [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]
 - [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]

@@ -3925,3 +3925,38 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 640 gray
 
 ## [2026-09-29] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-09-30] radar | 9 note
+→ mode=llm · 1 cập nhật · 12 archived
+
+## [2026-09-30] evolve | Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent
+→ nối Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình, Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents (chi tiết), Radar — Hệ sinh thái AI Agent & Công cụ lập trình (chi tiết)
+
+## [2026-09-30] evolve | Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị
+→ nối Radar — Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ, Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ, Radar — Hạ tầng AI, Runtime & Công cụ tối ưu hóa
+
+## [2026-09-30] evolve | Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân
+→ nối Radar — Hạ tầng & Công cụ Self-hosting, Radar — Hạ tầng & Công cụ Self-hosting (chi tiết), Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư
+
+## [2026-09-30] evolve | Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản
+→ nối Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển, Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển (chi tiết)
+
+## [2026-09-30] evolve | Radar — Công nghệ Game, Giả lập và Đồ họa 3D
+→ nối Radar — Truyền thông, trò chơi, đồ họa 3D và tài chính, Radar — Truyền thông, trò chơi, đồ họa 3D và tài chính (chi tiết)
+
+## [2026-09-30] evolve | Radar — Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao
+→ nối Radar — Công cụ phát triển & Hiệu năng hệ thống, Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển, Radar — Thư viện lập trình và hạ tầng phần mềm mã nguồn mở
+
+## [2026-09-30] evolve | Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở
+→ nối Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên, Radar — Tài nguyên học tập và Danh mục dịch vụ miễn phí cho lập trình viên, Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa
+
+## [2026-09-30] evolve | Radar — Ứng dụng di động và Trình quản lý đa phương tiện
+→ nối Radar — Giải trí, Truyền thông và Game (chi tiết), Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media, Radar — Giải trí, Truyền thông và Game
+
+## [2026-09-30] evolve | Radar — An ninh mạng và Kiểm thử xâm nhập
+→ nối Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị, Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị (chi tiết)
+
+## [2026-09-30] link | 19 link / 15 trang
+→ cascade T0/T1 · 647 gray
+
+## [2026-09-30] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Exodium
 - Madeira
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-29'
+updated: '2026-09-30'
 ---
 
 # Truyền thông, trò chơi, đồ họa 3D và tài chính
@@ -48,4 +48,5 @@ updated: '2026-09-29'
 - [[2026-09-24_radar_TNT-LikelyPanWatch|TNT-Likely/PanWatch]] · [link](https://github.com/TNT-Likely/PanWatch)
 
 ## Liên quan
+- [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D]]
 - [[Radar — Giải trí, Truyền thông và Game]]

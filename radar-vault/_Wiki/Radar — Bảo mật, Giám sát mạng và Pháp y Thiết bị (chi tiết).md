@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-09-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-09-30'
 status: draft
 source_count: 2
 ---
@@ -18,3 +22,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-09-27_radar_derv82wifit3|derv82/wifit3]] · [link](https://github.com/derv82/wifit3)
 - [[2026-09-24_radar_mvt-projectmvt|mvt-project/mvt]] · [link](https://github.com/mvt-project/mvt)
+
+## Liên quan
+- [[Radar — An ninh mạng và Kiểm thử xâm nhập]]

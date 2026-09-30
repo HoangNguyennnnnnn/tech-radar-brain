@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - umbrelOS
 - OpenBao
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-28'
+updated: '2026-09-30'
 ---
 
 # Hạ tầng & Công cụ Self-hosting
@@ -41,6 +41,7 @@ updated: '2026-09-28'
 - [[2026-09-22_radar_pandorafuturewx-cli|pandorafuture/wx-cli]] · [link](https://github.com/pandorafuture/wx-cli)
 
 ## Liên quan
+- [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]
 - [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications & (chi tiết)]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted) (chi tiết)]]

@@ -12,7 +12,7 @@ aliases:
 - Ollama
 - AgenticSeek
 - Atomic Chat
-updated: '2026-09-29'
+updated: '2026-09-30'
 status: draft
 source_count: 10
 ---
@@ -46,6 +46,7 @@ source_count: 10
 - [[2026-09-25_radar_AtomicBot-aiAtomic-Chat|AtomicBot-ai/Atomic-Chat]] · [link](https://github.com/AtomicBot-ai/Atomic-Chat)
 
 ## Liên quan
+- [[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị]]
 - [[Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ]]
 - [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ (chi tiết)]]
 - [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ]]

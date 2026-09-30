@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-29
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-09-30'
 status: draft
 source_count: 9
 ---
@@ -37,3 +41,6 @@ source_count: 9
 - [[2026-09-26_radar_alchemy-runalchemy|alchemy-run/alchemy]] · [link](https://github.com/alchemy-run/alchemy)
 - [[2026-09-25_radar_westpoint-iomimik|westpoint-io/mimik]] · [link](https://github.com/westpoint-io/mimik)
 - [[2026-09-25_radar_acsandmannrift|acsandmann/rift]] · [link](https://github.com/acsandmann/rift)
+
+## Liên quan
+- [[Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản]]

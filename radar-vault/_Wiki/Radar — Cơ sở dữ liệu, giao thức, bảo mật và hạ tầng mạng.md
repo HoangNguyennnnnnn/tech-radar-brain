@@ -25,7 +25,7 @@ updated: '2026-09-29'
 
 - **HydraDB** là cơ sở dữ liệu đồ thị phân tán tối ưu cho lưu trữ đối tượng (S3-compatible) viết bằng Rust, kết hợp SlateDB và OpenCypher.
 - **OpenBao** (dưới sự quản lý của OpenSSF) cung cấp giải pháp nguồn mở để quản lý, lưu trữ và phân phối dữ liệu nhạy cảm như chứng chỉ, khóa và bí mật.
-- **Reth** (Rust [[Radar — Công nghệ Blockchain và Cầu nối phi tập trung|Ethereum]]) là client lớp thực thi Ethereum hiệu năng cao và mô-đun hóa do Paradigm phát triển, đạt tốc độ đồng bộ hóa ấn tượng.
+- **Reth** (Rust [[Radar — Công nghệ Blockchain và Cầu nối phi tập trung|Ethereum]]) là client lớp thực thi [[Radar — Công nghệ Blockchain và Cầu nối phi tập trung|Ethereum]] hiệu năng cao và mô-đun hóa do Paradigm phát triển, đạt tốc độ đồng bộ hóa ấn tượng.
 - **DeusData** ra mắt **codebase-memory-mcp**, một máy chủ MCP hiệu năng cao giúp lập chỉ mục toàn bộ kho mã nguồn thành đồ thị tri thức trong mili giây.
 - Các công cụ bảo mật và hạ tầng khác: **Mobile Verification Toolkit (MVT)** hỗ trợ điều tra dấu vết [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] trên iOS/Android; **Nginx Proxy Manager** đơn giản hóa việc quản lý proxy ngược và chứng chỉ SSL.
 

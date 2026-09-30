@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 11
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-09-27
+updated: '2026-09-30'
 ---
 
 # Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents — Chi tiết
@@ -33,3 +33,6 @@ updated: 2026-09-27
 - [[2026-09-25_radar_thedotmackclaude-mem|thedotmack/claude-mem]] · [link](https://github.com/thedotmack/claude-mem)
 - [[2026-09-25_radar_XiaomiMiMoMiMo-Code|XiaomiMiMo/MiMo-Code]] · [link](https://github.com/XiaomiMiMo/MiMo-Code)
 - [[2026-09-25_radar_DeusDatacodebase-memory-mcp|DeusData/codebase-memory-mcp]] · [link](https://github.com/DeusData/codebase-memory-mcp)
+
+## Liên quan
+- [[Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent]]

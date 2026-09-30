@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Project Based Learning
 - Awesome Mac
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-14'
+updated: '2026-09-30'
 ---
 
 # Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa
@@ -41,6 +41,7 @@ updated: '2026-08-14'
 - [[2026-08-09_radar_lissy93web-check|lissy93/web-check]] · [link](https://github.com/lissy93/web-check)
 
 ## Liên quan
+- [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở]]
 - [[Radar — Công cụ phát triển và Cơ sở dữ liệu hiệu năng cao (chi tiết)]]
 - [[Radar — Bảo mật, OSINT & Công cụ Hacking (chi tiết)]]
 - [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án (chi tiết)]]

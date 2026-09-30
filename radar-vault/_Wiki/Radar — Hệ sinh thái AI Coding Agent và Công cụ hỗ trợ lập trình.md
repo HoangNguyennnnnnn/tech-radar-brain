@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codex
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-27'
+updated: '2026-09-30'
 ---
 
 # Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình
@@ -122,6 +122,7 @@ updated: '2026-09-27'
 - [[2026-09-14_radar_asgeirtjsystem_prompts_leaks|asgeirtj/system_prompts_leaks]] · [link](https://github.com/asgeirtj/system_prompts_leaks)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent]]
 - [[Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]]
 - [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 12
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-29
+updated: '2026-09-30'
 ---
 
 # Truyền thông, trò chơi, đồ họa 3D và tài chính — Chi tiết
@@ -44,3 +44,6 @@ updated: 2026-09-29
 - [[2026-09-25_radar_harry7557558spirula-studio|harry7557558/spirula-studio]] · [link](https://github.com/harry7557558/spirula-studio)
 - [[2026-09-25_radar_DmNote-AppDmNote|DmNote-App/DmNote]] · [link](https://github.com/DmNote-App/DmNote)
 - [[2026-09-24_radar_TNT-LikelyPanWatch|TNT-Likely/PanWatch]] · [link](https://github.com/TNT-Likely/PanWatch)
+
+## Liên quan
+- [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D]]

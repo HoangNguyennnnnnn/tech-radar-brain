@@ -11,7 +11,7 @@ aliases:
 - Forensic
 - Wi-Fi Auditor
 - Spyware
-updated: '2026-09-27'
+updated: '2026-09-30'
 status: draft
 source_count: 2
 ---
@@ -35,4 +35,5 @@ source_count: 2
 - [[2026-09-24_radar_mvt-projectmvt|mvt-project/mvt]] · [link](https://github.com/mvt-project/mvt)
 
 ## Liên quan
+- [[Radar — An ninh mạng và Kiểm thử xâm nhập]]
 - [[Radar — Các công cụ tiện ích và Bảo mật (chi tiết)]]

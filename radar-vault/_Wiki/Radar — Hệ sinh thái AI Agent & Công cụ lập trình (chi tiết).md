@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 15
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-09-28
+updated: '2026-09-30'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ lập trình — Chi tiết
@@ -34,3 +34,6 @@ Các dự án này tập trung vào việc biến AI từ một chatbot đơn l�
 - [[2026-09-25_radar_thedotmackclaude-mem|thedotmack/claude-mem]] · [link](https://github.com/thedotmack/claude-mem)
 - [[2026-09-25_radar_XiaomiMiMoMiMo-Code|XiaomiMiMo/MiMo-Code]] · [link](https://github.com/XiaomiMiMo/MiMo-Code)
 - [[2026-09-25_radar_DeusDatacodebase-memory-mcp|DeusData/codebase-memory-mcp]] · [link](https://github.com/DeusData/codebase-memory-mcp)
+
+## Liên quan
+- [[Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent]]

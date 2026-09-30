@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-09-30
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2609.31013
+published: "Tue, 29 Sep 2026 00:00:00 -0400"
+---
+
+# Same Text, Different Numbers: The Divergence of LLM-Based Measures
+
+> Nguồn: https://arxiv.org/abs/2609.31013 · 📅 Tue, 29 Sep 2026 00:00:00 -0400
+
+arXiv:2609.31013v1 Announce Type: new 
+Abstract: Researchers increasingly use generative large language models (LLMs) to convert corporate text into empirical variables. We examine the extent to which LLM-based textual measures are invariant to model choice using thirteen measures, including sentiment, management clarity, uncertainty, answer specificity, and climate and political risk. Seven LLMs from different providers score earnings call transcripts of S&P 500 companies on these constructs. Cross-model rank correlations average only 0.52, and transcript-level differences common across providers account for only 34% of total score variation. Cross-model disagreement does not predict subsequent analyst or market disagreement, consistent with a substantial model-specific component rather than common ambiguity in the underlying disclosure. Model choice significantly affects downstream inference, with coefficient magnitudes, signs, and statistical significance varying substantially across models. Averaging across providers makes transcript rankings more stable for most constructs, but score levels remain sensitive to the models included in the ensemble. LLM-generated variables should therefore be treated as model-contingent measurements and validated across providers.

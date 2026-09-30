@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Awesome Python
 - NumPy
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-09'
+updated: '2026-09-30'
 ---
 
 # Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên
@@ -50,6 +50,7 @@ updated: '2026-09-09'
 - [[2026-09-08_radar_coreyhaines31marketingskills|coreyhaines31/marketingskills]] · [link](https://github.com/coreyhaines31/marketingskills)
 
 ## Liên quan
+- [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở]]
 - [[Radar — Tài nguyên học tập, Tuyển dụng & API cộng đồng (chi tiết)]]
 - [[Radar — Tài liệu, Thư viện và Tài nguyên Học tập Công nghệ (chi tiết)]]
 - [[Radar — Phân tích mã nguồn và Đóng gói dữ liệu cho LLM]]

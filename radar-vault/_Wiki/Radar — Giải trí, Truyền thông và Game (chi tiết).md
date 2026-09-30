@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-09-28'
+updated: '2026-09-30'
 status: draft
 source_count: 8
 ---
@@ -30,4 +30,5 @@ source_count: 8
 - [[2026-09-22_radar_jely2002youtube-dl-gui|jely2002/youtube-dl-gui]] · [link](https://github.com/jely2002/youtube-dl-gui)
 
 ## Liên quan
+- [[Radar — Ứng dụng di động và Trình quản lý đa phương tiện]]
 - [[Radar — Công cụ hỗ trợ sáng tạo & AI nội dung]]

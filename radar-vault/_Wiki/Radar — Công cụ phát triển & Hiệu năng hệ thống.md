@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rust
 - SIMD
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-28'
+updated: '2026-09-30'
 ---
 
 # Công cụ phát triển & Hiệu năng hệ thống
@@ -50,5 +50,6 @@ updated: '2026-09-28'
 - [[2026-09-25_radar_harry7557558spirula-studio|harry7557558/spirula-studio]] · [link](https://github.com/harry7557558/spirula-studio)
 
 ## Liên quan
+- [[Radar — Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao]]
 - [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]
 - [[Radar — Hạ tầng AI, Runtime & Công cụ tối ưu hóa]]

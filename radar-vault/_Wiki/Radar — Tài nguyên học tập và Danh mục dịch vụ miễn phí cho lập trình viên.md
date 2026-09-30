@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - free-for-dev
 - libros-programacion-gratis
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-24'
+updated: '2026-09-30'
 ---
 
 # Tài nguyên học tập và Danh mục dịch vụ miễn phí cho lập trình viên
@@ -32,6 +32,7 @@ updated: '2026-08-24'
 - [[2026-08-22_radar_midudevlibros-programacion-gra|midudev/libros-programacion-gratis]] · [link](https://github.com/midudev/libros-programacion-gratis)
 
 ## Liên quan
+- [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở]]
 - [[Radar — Bảo mật & Tài nguyên cộng đồng]]
 - [[Radar — Tài liệu Học tập, Nghiên cứu và Phát triển Phần mềm]]
 - [[Radar — -Tài liệu học tập & Hướng dẫn-]]

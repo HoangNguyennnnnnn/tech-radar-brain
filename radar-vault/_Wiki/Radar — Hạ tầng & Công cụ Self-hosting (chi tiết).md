@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-28
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-09-30'
 status: draft
 source_count: 8
 ---
@@ -23,3 +27,6 @@ Người dùng đang chuyển dịch sang các giải pháp tự lưu trữ đ�
 - [[2026-09-26_radar_FxEmbedFxEmbed|FxEmbed/FxEmbed]] · [link](https://github.com/FxEmbed/FxEmbed)
 - [[2026-09-24_radar_TNT-LikelyPanWatch|TNT-Likely/PanWatch]] · [link](https://github.com/TNT-Likely/PanWatch)
 - [[2026-09-22_radar_pandorafuturewx-cli|pandorafuture/wx-cli]] · [link](https://github.com/pandorafuture/wx-cli)
+
+## Liên quan
+- [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-01'
 status: draft
 source_count: 5
 ---
@@ -22,3 +26,6 @@ source_count: 5
 - [[2026-09-28_radar_getumbrelumbrel|getumbrel/umbrel]] · [link](https://github.com/getumbrel/umbrel)
 - [[2026-09-27_radar_openbaoopenbao|openbao/openbao]] · [link](https://github.com/openbao/openbao)
 - [[2026-09-27_radar_NginxProxyManagernginx-proxy-m|NginxProxyManager/nginx-proxy-manager]] · [link](https://github.com/NginxProxyManager/nginx-proxy-manager)
+
+## Liên quan
+- [[Radar — Công cụ Self-hosted & Tiện ích hệ thống]]

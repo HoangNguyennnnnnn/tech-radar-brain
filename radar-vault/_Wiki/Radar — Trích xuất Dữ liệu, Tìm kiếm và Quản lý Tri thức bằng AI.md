@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Firecrawl
 - LLM Wiki
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-13'
+updated: '2026-10-01'
 ---
 
 # Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI
@@ -43,6 +43,7 @@ updated: '2026-09-13'
 - [[2026-08-31_radar_chroma-corechroma|chroma-core/chroma]] · [link](https://github.com/chroma-core/chroma)
 
 ## Liên quan
+- [[Radar — Công cụ quản lý tri thức & Dữ liệu]]
 - [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI]]
 - [[Radar — Công cụ trích xuất, tải và phân tích đa phương tiện]]
 - [[Radar — Công cụ phát triển Web, Tự động hoá & Quản lý dữ liệu]]

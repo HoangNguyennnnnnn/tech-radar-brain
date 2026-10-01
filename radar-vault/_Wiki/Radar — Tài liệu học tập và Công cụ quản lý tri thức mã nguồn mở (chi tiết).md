@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-01'
 status: draft
 source_count: 6
 ---
@@ -23,3 +27,6 @@ source_count: 6
 - [[2026-09-27_radar_kelseyhightowerkubernetes-the-|kelseyhightower/kubernetes-the-hard-way]] · [link](https://github.com/kelseyhightower/kubernetes-the-hard-way)
 - [[2026-09-26_radar_atomicstratallm-wiki-compiler|atomicstrata/llm-wiki-compiler]] · [link](https://github.com/atomicstrata/llm-wiki-compiler)
 - [[2026-09-25_radar_westpoint-iomimik|westpoint-io/mimik]] · [link](https://github.com/westpoint-io/mimik)
+
+## Liên quan
+- [[Radar — Hướng dẫn & Tài liệu học tập]]

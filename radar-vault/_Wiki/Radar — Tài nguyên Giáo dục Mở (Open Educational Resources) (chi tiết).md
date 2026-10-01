@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-08-07
+updated: '2026-10-01'
 ---
 
 # Tài nguyên Giáo dục Mở (Open Educational Resources) — Chi tiết
@@ -20,3 +20,6 @@ updated: 2026-08-07
 
 ## Nguồn (1)
 - [[2026-08-07_radar_TapXWorldChinaTextbook|TapXWorld/ChinaTextbook]] · [link](https://github.com/TapXWorld/ChinaTextbook)
+
+## Liên quan
+- [[Radar — Hướng dẫn & Tài liệu học tập]]

@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-30'
+updated: '2026-10-01'
 ---
 
 # Hạ tầng & Công cụ Self-hosting
@@ -41,6 +41,7 @@ updated: '2026-09-30'
 - [[2026-09-22_radar_pandorafuturewx-cli|pandorafuture/wx-cli]] · [link](https://github.com/pandorafuture/wx-cli)
 
 ## Liên quan
+- [[Radar — Công cụ Self-hosted & Tiện ích hệ thống]]
 - [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]
 - [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications & (chi tiết)]]

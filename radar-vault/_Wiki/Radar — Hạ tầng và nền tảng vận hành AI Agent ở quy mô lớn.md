@@ -12,7 +12,7 @@ aliases:
 - Treg
 - StarNet
 - Firecracker
-updated: '2026-09-29'
+updated: '2026-10-01'
 status: draft
 source_count: 6
 ---
@@ -42,6 +42,7 @@ source_count: 6
 - [[2026-09-24_radar_googleax|google/ax]] · [link](https://github.com/google/ax)
 
 ## Liên quan
+- [[Radar — Hạ tầng, Hiệu năng & Tối ưu hóa AI]]
 - [[Radar — Hạ tầng, Sandbox và Điều phối AI Agent (chi tiết)]]
 - [[Radar — Hạ tầng, Sandbox và Điều phối AI Agent]]
 - [[Radar — Môi trường thực thi, Sandbox & Điều phối Agent]]

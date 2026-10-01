@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-08-14'
+updated: '2026-10-01'
 ---
 
 # Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động — Chi tiết
@@ -26,4 +26,5 @@ updated: '2026-08-14'
 - [[2026-08-03_radar_ArnasDonwacrm|ArnasDon/wacrm]] · [link](https://github.com/ArnasDon/wacrm)
 
 ## Liên quan
+- [[Radar — Công cụ quản lý tri thức & Dữ liệu]]
 - [[Radar — Tự động hóa UI dựa trên thị giác máy tính]]

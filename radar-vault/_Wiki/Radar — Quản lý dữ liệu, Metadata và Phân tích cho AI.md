@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Prisma
 - Apollo Client
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-28'
+updated: '2026-10-01'
 ---
 
 # Quản lý dữ liệu, Metadata và Phân tích cho AI
@@ -40,6 +40,7 @@ updated: '2026-07-28'
 - [[2026-07-27_radar_apachesuperset|apache/superset]] · [link](https://github.com/apache/superset)
 
 ## Liên quan
+- [[Radar — Công cụ quản lý tri thức & Dữ liệu]]
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]
 - [[Radar — Giải pháp AI chuyên biệt và Ứng dụng]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]

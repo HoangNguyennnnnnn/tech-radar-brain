@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-09-27'
+updated: '2026-10-01'
 ---
 
 # Lõi Học máy & Xử lý Tài liệu
@@ -43,4 +43,5 @@ updated: '2026-09-27'
 - [[2026-09-21_radar_openaiopenai-python|openai/openai-python]] · [link](https://github.com/openai/openai-python)
 
 ## Liên quan
+- [[Radar — Hạ tầng, Hiệu năng & Tối ưu hóa AI]]
 - [[Radar — Công cụ Sáng tạo Nội dung và Xử lý Video-Hình ảnh bằng AI]]

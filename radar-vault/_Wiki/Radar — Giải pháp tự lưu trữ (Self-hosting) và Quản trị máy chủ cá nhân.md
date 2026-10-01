@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-09-30'
+updated: '2026-10-01'
 ---
 
 # Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân
@@ -27,7 +27,7 @@ updated: '2026-09-30'
 - Quản lý proxy ngược và chứng chỉ SSL trở nên đơn giản hóa thông qua giao diện đồ họa của Nginx Proxy Manager.
 - Quản lý dự án và tác vụ nội bộ (TaskView) cung cấp giải pháp thay thế tự lưu trữ cho các nền tảng SaaS thương mại.
 - Quản lý dữ liệu nhạy cảm (OpenBao) được phát triển dưới dạng mã nguồn mở dưới sự bảo trợ của OpenSSF để thế chỗ các giải pháp độc quyền.
-- Các ứng dụng gia đình như Mealie hỗ trợ quản lý công thức nấu ăn và [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] ăn uống thông qua Docker.
+- Các ứng dụng gia đình như [[Radar — Công cụ Self-hosted & Tiện ích hệ thống|Mealie]] hỗ trợ quản lý công thức nấu ăn và [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] ăn uống thông qua Docker.
 
 ## Chi tiết
 
@@ -41,6 +41,7 @@ updated: '2026-09-30'
 - [[2026-09-27_radar_NginxProxyManagernginx-proxy-m|NginxProxyManager/nginx-proxy-manager]] · [link](https://github.com/NginxProxyManager/nginx-proxy-manager)
 
 ## Liên quan
+- [[Radar — Công cụ Self-hosted & Tiện ích hệ thống]]
 - [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư]]
 - [[Radar — Hạ tầng & Công cụ Self-hosting (chi tiết)]]
 - [[Radar — Hạ tầng & Công cụ Self-hosting]]

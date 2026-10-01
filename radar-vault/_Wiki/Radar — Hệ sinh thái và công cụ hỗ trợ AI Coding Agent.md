@@ -15,7 +15,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-09-30'
+updated: '2026-10-01'
 ---
 
 # Hệ sinh thái và công cụ hỗ trợ AI Coding Agent
@@ -28,7 +28,7 @@ updated: '2026-09-30'
 - Xuất hiện các giao diện đồ họa (GUI) đa công cụ như ccgui (Tauri) và hệ thống điều khiển cục bộ như Zeron để quản lý nhiều agent cùng lúc.
 - Các giải pháp bộ nhớ dài hạn (claude-mem) và mở rộng kỹ năng (claude-skills, Humanizer-zh) giúp tối ưu hóa ngữ cảnh và hiệu quả sử dụng token.
 - Giao thức MCP (Model Context Protocol) được ứng dụng mạnh mẽ để kết nối agent với cơ sở dữ liệu và API hệ thống (anythingmcp, codebase-memory-mcp).
-- Các hãng công nghệ lớn như Xiaomi ([[Radar — Hệ sinh thái Agent Lập trình & Trợ lý Code|MiMo Code]]) và Stepfun (Step Code) ra mắt các trợ lý lập trình [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]]-native tự phát triển.
+- Các hãng công nghệ lớn như Xiaomi ([[Radar — Hệ sinh thái Agent Lập trình & Trợ lý Code|MiMo Code]]) và Stepfun ([[Radar — Hệ sinh thái Agent Lập trình & Trợ lý Code|Step Code]]) ra mắt các trợ lý lập trình [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]]-native tự phát triển.
 
 ## Chi tiết
 
@@ -51,6 +51,7 @@ updated: '2026-09-30'
 - [[2026-09-25_radar_DeusDatacodebase-memory-mcp|DeusData/codebase-memory-mcp]] · [link](https://github.com/DeusData/codebase-memory-mcp)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình (chi tiết)]]
 - [[Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

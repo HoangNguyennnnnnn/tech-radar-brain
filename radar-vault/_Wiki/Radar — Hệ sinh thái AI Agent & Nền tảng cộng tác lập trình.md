@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Agenta
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-30'
+updated: '2026-10-01'
 ---
 
 # Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình
@@ -46,6 +46,7 @@ updated: '2026-08-30'
 - [[2026-08-28_radar_RizRiyzluvus|RizRiyz/luvus]] · [link](https://github.com/RizRiyz/luvus)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]

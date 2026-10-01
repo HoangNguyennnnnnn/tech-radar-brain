@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ChinaTextbook
 - PDF Textbook
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-07'
+updated: '2026-10-01'
 ---
 
 # Tài nguyên Giáo dục Mở (Open Educational Resources)
@@ -32,6 +32,7 @@ updated: '2026-08-07'
 - [[2026-08-07_radar_TapXWorldChinaTextbook|TapXWorld/ChinaTextbook]] · [link](https://github.com/TapXWorld/ChinaTextbook)
 
 ## Liên quan
+- [[Radar — Hướng dẫn & Tài liệu học tập]]
 - [[Radar — Công nghệ Độc đáo và Giáo dục (chi tiết)]]
 - [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education & (chi tiết)]]
 - [[Radar — Công nghệ Độc đáo và Giáo dục]]

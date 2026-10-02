@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-09-30'
+updated: '2026-10-02'
 ---
 
 # An ninh mạng và Kiểm thử xâm nhập
@@ -22,7 +22,7 @@ updated: '2026-09-30'
 
 ## Điểm chính
 
-- Sự xuất hiện của các khung kiểm thử xâm nhập ([[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|red team]]) tự động hóa hoàn toàn bằng AI như RedAmon, có khả năng tự sửa lỗi và mở pull request.
+- Sự xuất hiện của các khung kiểm thử xâm nhập ([[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|red team]]) tự động hóa hoàn toàn bằng AI như [[Radar — An ninh mạng và Kiểm thử Bảo mật|RedAmon]], có khả năng tự sửa lỗi và mở pull request.
 - Các công cụ kiểm tra bảo mật Wi-Fi độc lập (wifit3) hỗ trợ đa nền tảng và không phụ thuộc vào trình điều khiển hạt nhân (kernel drivers).
 
 ## Chi tiết
@@ -34,5 +34,6 @@ updated: '2026-09-30'
 - [[2026-09-27_radar_derv82wifit3|derv82/wifit3]] · [link](https://github.com/derv82/wifit3)
 
 ## Liên quan
+- [[Radar — An ninh mạng và Kiểm thử Bảo mật]]
 - [[Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị (chi tiết)]]
 - [[Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị]]

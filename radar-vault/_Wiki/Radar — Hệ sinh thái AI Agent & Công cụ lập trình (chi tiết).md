@@ -20,7 +20,7 @@ Dưới đây là bản cập nhật tích hợp đầy đủ thông tin cũ và
 
 * **Xu hướng phát triển:** Các dự án tập trung vào việc biến AI từ một chatbot đơn lẻ thành một "đội ngũ" chuyên gia làm việc tự chủ.
 * **Khả năng điều phối hệ thống:** Các nền tảng như **OpenRig** và **Zeron** cho phép điều phối các agent chạy trên nhiều thiết bị hoặc môi trường khác nhau, kết nối nhiều engine (như **Claude Code**, **Codex**, **Devin**) vào một hệ thống thống nhất.
-* **Công cụ giám sát và giao diện (GUI):** Các công cụ như **[[Radar — Hệ sinh thái AI Agent & Công cụ lập trình|Kaku]]** (terminal cho AI), **Desktop CC GUI** và **OpenCreator** bao bọc các engine để người dùng dễ dàng theo dõi tiến trình tư duy (thinking traces), lịch sử, và kiểm soát lượng token sử dụng một cách minh bạch, rõ ràng hơn.
+* **Công cụ giám sát và giao diện (GUI):** Các công cụ như **[[Radar — Hệ sinh thái AI Agent & Công cụ lập trình|Kaku]]** ([[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]] cho AI), **Desktop CC GUI** và **OpenCreator** bao bọc các engine để người dùng dễ dàng theo dõi tiến trình tư duy (thinking traces), lịch sử, và kiểm soát lượng token sử dụng một cách minh bạch, rõ ràng hơn.
 * **Giải pháp tối ưu chi phí và vận hành cục bộ:** 
   * **AgenticSeek** nổi bật với khả năng chạy hoàn toàn cục bộ, giúp thay thế các dịch vụ trả phí đắt đỏ.
   * Các dự án như **[[Radar — Bộ nhớ dài hạn & Đồ thị tri thức cho AI|Claude-Mem]]** và **codebase-memory-mcp** giải quyết vấn đề "mất trí nhớ" của AI bằng cách tạo ra các đồ thị tri thức (knowledge graph) từ codebase, giúp agent duy trì ngữ cảnh dài hạn với chi phí token thấp hơn.

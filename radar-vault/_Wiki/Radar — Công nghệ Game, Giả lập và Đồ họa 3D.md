@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Retro Gaming
 - Exodium
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-30'
+updated: '2026-10-02'
 ---
 
 # Công nghệ Game, Giả lập và Đồ họa 3D
@@ -42,5 +42,6 @@ updated: '2026-09-30'
 - [[2026-09-25_radar_harry7557558spirula-studio|harry7557558/spirula-studio]] · [link](https://github.com/harry7557558/spirula-studio)
 
 ## Liên quan
+- [[Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng]]
 - [[Radar — Truyền thông, trò chơi, đồ họa 3D và tài chính (chi tiết)]]
 - [[Radar — Truyền thông, trò chơi, đồ họa 3D và tài chính]]

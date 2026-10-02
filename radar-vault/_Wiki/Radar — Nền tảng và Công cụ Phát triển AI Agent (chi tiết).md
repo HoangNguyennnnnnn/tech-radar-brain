@@ -1,38 +1,80 @@
 ---
-source_count: 30
+source_count: 37
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-09-17
+updated: 2026-10-02
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nền tảng và Công cụ Phát triển AI Agent]] · 30 nguồn · 🗓 2026-09-17
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nền tảng và Công cụ Phát triển AI Agent]] · 37 nguồn · 🗓 2026-10-02
 
 ## Tổng hợp đầy đủ
 
+Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật, tích hợp đầy đủ các thông tin cũ và mới:
+
+# BẢN TỔNG HỢP TIN CÔNG NGHỆ: AI AGENT & HỆ SINH THÁI
+
 Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng loạt công cụ và nền tảng mới nhằm nâng cao khả năng của các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]], đặc biệt trong lĩnh vực lập trình.
 
-Các công cụ cốt lõi như **Pi** (5) và **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|oh-my-pi]]** (2) cung cấp bộ công cụ [[AI Agent]] mạnh mẽ cho [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]], với khả năng chỉnh sửa code được neo bằng hash, bộ công cụ tối ưu hóa, hỗ trợ LSP và tích hợp trình duyệt. **jcode** (20) là một harness agent thế hệ mới, tập trung vào hiệu suất và khả năng tùy chỉnh cho các quy trình làm việc đa phiên, với mức tiêu thụ RAM thấp hơn đáng kể so với các đối thủ như Claude Code hay OpenCode. **pi-web** (36) cung cấp giao diện web cho Pi, giúp quản lý phiên làm việc, cấu hình model và xem trước dự án dễ dàng hơn.
+### Công cụ và Framework phát triển Agent
+- **Pi** (5) và **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|oh-my-pi]]** (2): Cung cấp bộ công cụ [[AI Agent]] mạnh mẽ cho [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]], với khả năng chỉnh sửa code được neo bằng hash, bộ công cụ tối ưu hóa, hỗ trợ LSP và tích hợp trình duyệt.
+- **jcode** (20): Harness agent thế hệ mới, tập trung vào hiệu suất và khả năng tùy chỉnh cho các quy trình làm việc đa phiên, tiêu thụ RAM thấp.
+- **pi-web** (36): Cung cấp giao diện web cho Pi, giúp quản lý phiên làm việc, cấu hình model và xem trước dự án.
+- **[[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]]** (5): "Agent Operating System" mã nguồn mở, tập trung vào các agent tự động hoạt động 24/7.
+- **Agent-Native** (54): Framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp.
+- **[[Radar — Nền tảng và Công cụ Phát triển AI Agent|Pydantic AI]]**: SDK Python hỗ trợ xây dựng vòng lặp agent hướng kiểu (typed agent loop), tích hợp tạo ảnh, xử lý giọng nói, nhúng (embeddings), Pydantic Graph (luồng kiểm soát), Pydantic Evals (kiểm thử), cùng Pydantic Logfire và Pydantic AI Gateway để giám sát chi phí.
+- **VoltAgent**: Nền tảng kỹ nghệ [[AI Agent]] gồm Framework TypeScript ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], RAG, Guardrails, MCP, Voice, Workflow) và VoltOps Console (giám sát, triển khai, đánh giá), hỗ trợ hệ thống đa agent với agent giám sát (supervisor).
+- **[[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|AstrBot]]** (22): Framework phát triển [[AI Agent]] đa năng, tích hợp nhiều nền tảng IM, LLM và plugin, hỗ trợ sandbox thực thi code an toàn.
 
-Các dự án như **OpenFang** (5) tự định vị là một "Agent Operating System" mã nguồn mở, tập trung vào các agent tự động hoạt động 24/7. **Atlas** (10) cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình, theo dõi thay đổi và truy vấn chúng. **LibreChat** (17) là một bản sao ChatGPT nâng cao với nhiều tính năng agentic. **ZeroClaw** (30) là một trợ lý AI cá nhân tự động, có thể triển khai ở bất kỳ đâu. **Agent-Native** (54) là một framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp. **Hyperresearch** (56) biến Claude Code thành một agent nghiên cứu sâu, có khả năng thu thập, tìm kiếm và tổng hợp thông tin từ web vào một wiki có thể tìm kiếm.
+### Điều phối, Quản lý và Hạ tầng
+- **Orca** (8, 47): "AI Orchestrator" cho phép chạy song song các coding agent (Codex, ClaudeCode, [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|OpenCode]], Pi) trong các worktree riêng biệt, tích hợp GitHub/Linear, ứng dụng di động và chế độ thiết kế UI.
+- **SkyPilot** (27): Nền tảng điện toán AI quản lý khối lượng công việc trên mọi hạ tầng, với SkyPilot Sandboxes chạy code trên Kubernetes.
+- **StarNet**: Công cụ điều phối agent (desktop harness) với giao diện trạm vũ trụ pixel-art, hỗ trợ kết nối các mô hình qua OpenRouter hoặc tài khoản trực tiếp với khóa bảo mật lưu trong OS keychain.
+- **AgentENV (AENV)**: Nền tảng phân tán huấn luyện RL quy mô lớn, sử dụng Firecracker (khởi động <50ms) và overlaybd để quản lý tới 1,5 triệu hình ảnh container.
 
-Để quản lý và điều phối nhiều agent, **Orca** (8) nổi bật như một "AI Orchestrator" cho phép chạy song song các coding agent như [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|Codex]], ClaudeCode, [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|OpenCode]], hoặc Pi trong các worktree riêng biệt, theo dõi và hợp nhất kết quả. Orca còn có ứng dụng di động, chế độ thiết kế UI và tích hợp GitHub/Linear. **Orca** (47) cũng là một "AI Orchestrator" cho phép chạy nhiều agent lập trình song song. **[[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|AstrBot]]** (22) là một framework phát triển [[AI Agent]] đa năng, tích hợp nhiều nền tảng IM, LLM và plugin, hỗ trợ sandbox cho việc thực thi code an toàn. **SkyPilot** (27) là nền tảng điện toán AI giúp quản lý và mở rộng khối lượng công việc AI trên mọi hạ tầng, với tính năng SkyPilot Sandboxes cho phép chạy code do LLM tạo ra trên Kubernetes. Danh sách **awesome-ai-agents** (29) tổng hợp hơn 300 tài nguyên về [[AI Agent]], nhấn mạnh xu hướng các agent vượt trội hơn LLM truyền thống.
+### Bộ nhớ, Dữ liệu và Tích hợp
+- **Atlas** (10): Hệ thống kiểm soát phiên bản cho các agent lập trình.
+- **LibreChat** (17): Bản sao ChatGPT nâng cao với nhiều tính năng agentic.
+- **ZeroClaw** (30): Trợ lý AI cá nhân tự động, triển khai linh hoạt.
+- **Cognee**: Nền tảng bộ nhớ AI mã nguồn mở, cung cấp bộ nhớ dài hạn qua đồ thị tri thức tự lưu trữ, chạy cục bộ trên CPU không cần khóa API.
+- **AnythingMCP**: Máy chủ và cổng kết nối MCP tự lưu trữ, biến các API (REST, SOAP, SQL...) thành công cụ MCP cho Claude, ChatGPT, Copilot; tích hợp sẵn 265 cổng kết nối (SAP, Odoo, WooCommerce...).
+- **TencentDB-Agent-Memory** (41): Tạo "bộ nhớ" cho nhóm AI Agent, biến tài liệu và mã nguồn thành tài sản tái sử dụng.
 
-Trong quy trình phát triển phần mềm, **OpenSpec** (7) giới thiệu phương pháp phát triển dựa trên đặc tả (SDD) cho các trợ lý lập trình AI, với quy trình làm việc hướng tạo tác (artifact-guided workflow) giúp AI đề xuất, thiết kế và thực hiện các thay đổi. **Serena** (28) đóng vai trò như một IDE cho [[AI Agent]], cung cấp các công cụ truy xuất, chỉnh sửa, tái cấu trúc và gỡ lỗi code ở cấp độ ký hiệu thông qua giao thức **[[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]]** ([[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Model Context Protocol]]). **[[Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch|git-ai]]** (12) là một [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] mở rộng Git giúp theo dõi code do AI tạo ra, liên kết từng dòng code với agent, model và prompt đã tạo ra nó. **[[Radar — Nền tảng và Công cụ Phát triển AI Agent|OpenCodeReview]]** (35) của Alibaba là một công cụ CLI đánh giá code bằng AI, sử dụng kiến trúc lai (hybrid architecture) để đưa ra các bình luận chính xác ở cấp độ dòng, tiết kiệm token và đạt hiệu suất cao hơn các agent đa năng. **OpenCodeReview** (40) là công cụ đánh giá mã nguồn AI, có khả năng tạo bình luận chi tiết ở cấp độ dòng mã. **PentAGI** (48) là hệ thống [[AI Agent]] tự động cho các tác vụ kiểm thử thâm nhập.
+### Đánh giá, Kiểm thử và Kỹ năng
+- **OpenSpec** (7): Phương pháp phát triển dựa trên đặc tả (SDD) cho trợ lý lập trình AI.
+- **Serena** (28): IDE cho [[AI Agent]], cung cấp công cụ truy xuất, chỉnh sửa, gỡ lỗi qua giao thức **[[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]]** ([[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Model Context Protocol]]).
+- **[[Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch|git-ai]]** (12): [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|Tiện ích]] mở rộng Git liên kết code với agent/model/prompt tạo ra nó.
+- **[[Radar — Nền tảng và Công cụ Phát triển AI Agent|OpenCodeReview]]** (35, 40): Công cụ CLI đánh giá code bằng AI, sử dụng kiến trúc lai để bình luận chi tiết ở cấp độ dòng.
+- **[[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]]** (48): Hệ thống [[AI Agent]] tự động cho kiểm thử thâm nhập.
+- **iFixAi**: Công cụ kiểm toán độc lập đánh giá vai trò agent dựa trên KPI doanh nghiệp, thực hiện 32 bài kiểm tra trong 120 giây.
+- **SkillOpt** (30): Trình tối ưu hóa không gian văn bản cho các "kỹ năng" LLM agent.
+- **awesome-claude-skills** (38): Danh sách 1000+ kỹ năng/plugin cho Claude qua Composio.
+- **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|text-to-cad]]** (37): Thư viện kỹ năng chuyên biệt cho thiết kế CAD, robot và phần cứng.
+- **[[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]** (6) và **Agent Skills** (37): Bộ kỹ năng chuyên biệt cho các framework lập trình (NestJS, React...).
+- **Nango** (26): Kết nối ứng dụng với hơn 1000 API.
+- **Gemini Skills** (52): Kỹ năng cho API Gemini.
 
-Việc tối ưu hóa và mở rộng khả năng của agent cũng được chú trọng. **SkillOpt** (30) của Microsoft là một trình tối ưu hóa không gian văn bản, huấn luyện các "kỹ năng" ngôn ngữ tự nhiên có thể tái sử dụng cho các LLM agent thông qua các chỉnh sửa dựa trên quỹ đạo và cập nhật có kiểm định. **awesome-claude-skills** (38) là danh sách tổng hợp hơn 1000 kỹ năng và plugin cho Claude AI, cho phép agent thực hiện các hành động thực tế trên 500+ ứng dụng thông qua Composio. **text-to-cad** (37) là một thư viện kỹ năng agent chuyên biệt cho thiết kế CAD, robot và phần cứng, giúp agent tạo, kiểm tra và xử lý các tạo tác CAD.
+### Tài nguyên và Phân tích
+- **awesome-ai-agents** (29): Tổng hợp hơn 300 tài nguyên về [[AI Agent]].
+- **Hyperresearch** (56): Biến Claude Code thành agent nghiên cứu sâu, tổng hợp thông tin vào wiki.
+- **System Prompts Leaks** (55): Thu thập các prompt hệ thống bị rò rỉ.
+- **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]]** (34): Phân tích việc sử dụng trợ lý AI để đưa ra đề xuất cải thiện.
+- **Dictionary of [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]]** (32): Giải thích thuật ngữ chuyên ngành [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]].
 
-**[[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]** (6) và **Agent Skills** (37) cung cấp các bộ kỹ năng chuyên biệt cho các agent lập trình, giúp chúng hoạt động hiệu quả hơn với các framework như NestJS, React, v.v. **Nango** (26) giúp xây dựng tích hợp sản phẩm với AI, kết nối ứng dụng với hơn 1000 API. **Gemini Skills** (52) cung cấp các kỹ năng cho API Gemini.
-
-Các dự án khác như **TencentDB-Agent-Memory** (41) tập trung vào việc tạo ra "bộ nhớ" cho các nhóm AI Agent, biến cuộc trò chuyện, tài liệu và mã nguồn thành các tài sản có thể tái sử dụng. **System Prompts Leaks** (55) thu thập các prompt hệ thống bị rò rỉ từ các mô hình AI lớn, cung cấp cái nhìn sâu sắc về cách chúng hoạt động. **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]]** (34) phân tích việc sử dụng trợ lý AI để đưa ra các đề xuất cải thiện. **Dictionary of [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]]** (32) giải thích các thuật ngữ chuyên ngành [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] bằng ngôn ngữ đơn giản.
-
-## Nguồn (30)
+## Nguồn (37)
+- [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
+- [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)
+- [[2026-10-01_radar_VoltAgentvoltagent|VoltAgent/voltagent]] · [link](https://github.com/VoltAgent/voltagent)
+- [[2026-09-30_radar_topoteretescognee|topoteretes/cognee]] · [link](https://github.com/topoteretes/cognee)
+- [[2026-09-30_radar_HelpCode-aianythingmcp|HelpCode-ai/anythingmcp]] · [link](https://github.com/HelpCode-ai/anythingmcp)
+- [[2026-09-27_radar_androoAGIstarnet|androoAGI/starnet]] · [link](https://github.com/androoAGI/starnet)
+- [[2026-09-26_radar_kvcache-aiAgentENV|kvcache-ai/AgentENV]] · [link](https://github.com/kvcache-ai/AgentENV)
 - [[2026-09-17_radar_RightNow-AIopenfang|RightNow-AI/openfang]] · [link](https://github.com/RightNow-AI/openfang)
 - [[2026-09-17_radar_Jeffallanclaude-skills|Jeffallan/claude-skills]] · [link](https://github.com/Jeffallan/claude-skills)
 - [[2026-09-17_radar_pacifioatlas|pacifio/atlas]] · [link](https://github.com/pacifio/atlas)

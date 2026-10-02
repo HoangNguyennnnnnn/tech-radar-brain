@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Life Advancement Guide
 - CS341 Coursebook
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-01'
+updated: '2026-10-02'
 ---
 
 # Hướng dẫn & Tài liệu học tập
@@ -34,6 +34,7 @@ updated: '2026-10-01'
 - [[2026-09-29_radar_EbookFoundationfree-programmin|EbookFoundation/free-programming-books]] · [link](https://github.com/EbookFoundation/free-programming-books)
 
 ## Liên quan
+- [[Radar — Tài nguyên Học tập và Phát triển Cộng đồng]]
 - [[Radar — Tài nguyên Giáo dục Mở (Open Educational Resources)]]
 - [[Radar — Tài nguyên Giáo dục Mở (Open Educational Resources) (chi tiết)]]
 - [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở (chi tiết)]]

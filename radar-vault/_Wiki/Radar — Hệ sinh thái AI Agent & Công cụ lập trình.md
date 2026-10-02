@@ -1,5 +1,13 @@
 ---
-aliases: ["Claude Code", "Agentic Workflow", "MCP", "Zeron", "OpenRig", "MiMoCode", "AgenticSeek", "Kaku"]
+aliases:
+- Claude Code
+- Agentic Workflow
+- MCP
+- Zeron
+- OpenRig
+- MiMoCode
+- AgenticSeek
+- Kaku
 source_count: 18
 status: draft
 tags:
@@ -18,7 +26,7 @@ updated: '2026-10-01'
 ## Điểm chính
 
 - Sự bùng nổ của các nền tảng "Agent Engineering" (VoltAgent, OpenRig, Zeron) giúp quản lý đa tác nhân (multi-agent) và điều phối công việc lập trình.
-- Các công cụ hỗ trợ trực quan hóa (GUI) cho AI Coding (Desktop CC GUI, Kaku) đang thay thế dần giao diện dòng lệnh thuần túy.
+- Các công cụ hỗ trợ trực quan hóa (GUI) cho AI Coding (Desktop CC GUI, [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|Kaku]]) đang thay thế dần giao diện dòng lệnh thuần túy.
 - Xu hướng "Local-first" (AgenticSeek, Starnet) cho phép chạy tác nhân AI cục bộ, đảm bảo quyền riêng tư và không phụ thuộc vào phí API đám mây.
 - Các thư viện kỹ năng ([[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]) mở rộng khả năng thực thi của AI trong các tác vụ chuyên biệt từ C-level đến DevOps.
 

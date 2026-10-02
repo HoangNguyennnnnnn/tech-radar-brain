@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Rust
 - SIMD
@@ -15,6 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-09-30'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-09-30'
 ## Điểm chính
 
 - Rust trở thành ngôn ngữ thống trị trong việc xây dựng các công cụ hệ thống hiệu năng cao (Reth, Neomacs, smolvm, Monty).
-- Các dự án tối ưu hóa phần cứng: Fearless SIMD (xử lý song song), stable-diffusion.cpp (inference AI thuần C/C++).
+- Các dự án tối ưu hóa phần cứng: [[Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch|Fearless SIMD]] (xử lý song song), stable-diffusion.cpp (inference AI thuần C/C++).
 - Xu hướng "[[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent|Sandboxing]]" an toàn: Monty (Python sandbox cho AI) và smolvm (microVM cho agent) giúp chạy mã AI mà không cần container nặng nề.
 
 ## Chi tiết

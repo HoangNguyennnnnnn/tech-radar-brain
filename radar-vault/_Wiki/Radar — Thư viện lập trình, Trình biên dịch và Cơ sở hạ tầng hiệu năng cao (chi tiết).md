@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 10
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-09-30
+updated: '2026-10-02'
 ---
 
 # Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao — Chi tiết
@@ -31,3 +31,6 @@ updated: 2026-09-30
 - [[2026-09-26_radar_kvcache-aiAgentENV|kvcache-ai/AgentENV]] · [link](https://github.com/kvcache-ai/AgentENV)
 - [[2026-09-26_radar_leejetstable-diffusioncpp|leejet/stable-diffusion.cpp]] · [link](https://github.com/leejet/stable-diffusion.cpp)
 - [[2026-09-26_radar_alchemy-runalchemy|alchemy-run/alchemy]] · [link](https://github.com/alchemy-run/alchemy)
+
+## Liên quan
+- [[Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch]]

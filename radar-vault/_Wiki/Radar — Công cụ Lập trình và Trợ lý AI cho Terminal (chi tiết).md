@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-08-04
+updated: '2026-10-02'
 ---
 
 # Công cụ Lập trình và Trợ lý AI cho Terminal — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-08-04
 - [[2026-08-04_radar_esengineDeepSeek-Reasonix|esengine/DeepSeek-Reasonix]] · [link](https://github.com/esengine/DeepSeek-Reasonix)
 - [[2026-08-03_radar_farion1231cc-switch|farion1231/cc-switch]] · [link](https://github.com/farion1231/cc-switch)
 - [[2026-08-03_radar_anomalycoopencode|anomalyco/opencode]] · [link](https://github.com/anomalyco/opencode)
+
+## Liên quan
+- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]

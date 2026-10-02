@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rust
 - TensorFlow
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-30'
+updated: '2026-10-02'
 ---
 
 # Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao
@@ -47,6 +47,7 @@ updated: '2026-09-30'
 - [[2026-09-26_radar_alchemy-runalchemy|alchemy-run/alchemy]] · [link](https://github.com/alchemy-run/alchemy)
 
 ## Liên quan
+- [[Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch]]
 - [[Radar — Thư viện lập trình và hạ tầng phần mềm mã nguồn mở]]
 - [[Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển]]
 - [[Radar — Công cụ phát triển & Hiệu năng hệ thống]]

@@ -13,7 +13,7 @@ aliases:
 - Laya
 - AgenticSeek
 - Data Formulator
-updated: '2026-09-30'
+updated: '2026-10-02'
 status: draft
 source_count: 8
 ---
@@ -45,6 +45,7 @@ source_count: 8
 - [[2026-09-26_radar_FosowlagenticSeek|Fosowl/agenticSeek]] · [link](https://github.com/Fosowl/agenticSeek)
 
 ## Liên quan
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
 - [[Radar — Hạ tầng AI, Runtime & Công cụ tối ưu hóa]]
 - [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ]]
 - [[Radar — Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ]]

@@ -3983,3 +3983,32 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 647 gray
 
 ## [2026-10-01] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-02] radar | 8 note
+→ mode=llm · 2 cập nhật · 11 archived
+
+## [2026-10-02] evolve | Radar — Nền tảng và Công cụ Phát triển AI Agent
+→ nối Radar — Khung phát triển và Môi trường chạy AI Agent, Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ
+
+## [2026-10-02] evolve | Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới
+→ nối Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal, Radar — Công cụ Lập trình và Trợ lý AI cho Terminal (chi tiết)
+
+## [2026-10-02] evolve | Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật
+→ nối Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị
+
+## [2026-10-02] evolve | Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch
+→ nối Radar — Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao (chi tiết), Radar — Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao
+
+## [2026-10-02] evolve | Radar — An ninh mạng và Kiểm thử Bảo mật
+→ nối Radar — An ninh mạng và Kiểm thử xâm nhập, Radar — An ninh mạng và Kiểm thử xâm nhập (chi tiết), Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị
+
+## [2026-10-02] evolve | Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng
+→ nối Radar — Truyền thông, trò chơi, đồ họa 3D và tài chính, Radar — Công nghệ Game, Giả lập và Đồ họa 3D (chi tiết), Radar — Công nghệ Game, Giả lập và Đồ họa 3D
+
+## [2026-10-02] evolve | Radar — Tài nguyên Học tập và Phát triển Cộng đồng
+→ nối Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở, Radar — Hướng dẫn & Tài liệu học tập, Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở (chi tiết)
+
+## [2026-10-02] link | 25 link / 15 trang
+→ cascade T0/T1 · 652 gray
+
+## [2026-10-02] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

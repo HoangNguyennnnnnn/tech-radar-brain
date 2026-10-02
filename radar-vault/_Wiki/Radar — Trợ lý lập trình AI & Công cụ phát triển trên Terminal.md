@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codebuff
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-21'
+updated: '2026-10-02'
 ---
 
 # Trợ lý lập trình AI & Công cụ phát triển trên Terminal
@@ -45,6 +45,7 @@ updated: '2026-09-21'
 - [[2026-08-04_radar_HmbownCodeWhale|Hmbown/CodeWhale]] · [link](https://github.com/Hmbown/CodeWhale)
 
 ## Liên quan
+- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]
 - [[Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex]]
 - [[Radar — Công cụ Lập trình AI và Coding Agents]]
 - [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]]

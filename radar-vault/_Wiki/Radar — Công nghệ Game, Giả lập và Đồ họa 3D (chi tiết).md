@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-02'
 status: draft
 source_count: 6
 ---
@@ -23,3 +27,6 @@ source_count: 6
 - [[2026-09-27_radar_Alban1911Rose|Alban1911/Rose]] · [link](https://github.com/Alban1911/Rose)
 - [[2026-09-26_radar_a2xcs2-dumper|a2x/cs2-dumper]] · [link](https://github.com/a2x/cs2-dumper)
 - [[2026-09-25_radar_harry7557558spirula-studio|harry7557558/spirula-studio]] · [link](https://github.com/harry7557558/spirula-studio)
+
+## Liên quan
+- [[Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng]]

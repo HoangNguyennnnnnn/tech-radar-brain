@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Pi Agent
 - Oh-My-Pi
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-05'
+updated: '2026-10-02'
 ---
 
 # Hệ sinh thái Agent lập trình & Công cụ hỗ trợ
@@ -47,6 +47,7 @@ updated: '2026-08-05'
 - [[2026-07-24_radar_stablyaiorca|stablyai/orca]] · [link](https://github.com/stablyai/orca)
 
 ## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Giám sát & Đánh giá LLM (LLM Observability)]]
 - [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal]]
 - [[Radar — Tài nguyên API và An toàn Bảo mật]]

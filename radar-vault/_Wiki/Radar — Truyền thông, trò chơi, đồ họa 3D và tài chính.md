@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-30'
+updated: '2026-10-02'
 ---
 
 # Truyền thông, trò chơi, đồ họa 3D và tài chính
@@ -48,5 +48,6 @@ updated: '2026-09-30'
 - [[2026-09-24_radar_TNT-LikelyPanWatch|TNT-Likely/PanWatch]] · [link](https://github.com/TNT-Likely/PanWatch)
 
 ## Liên quan
+- [[Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D]]
 - [[Radar — Giải trí, Truyền thông và Game]]

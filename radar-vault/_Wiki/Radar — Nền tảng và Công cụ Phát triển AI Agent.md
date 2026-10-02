@@ -1,4 +1,10 @@
 ---
+type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
 aliases:
 - Orca
 - SkillOpt
@@ -9,34 +15,37 @@ aliases:
 - Gemini
 - Nango
 - Open Source
-source_count: 30
+- Pydantic AI
+updated: '2026-10-02'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-type: note
-updated: '2026-09-20'
+source_count: 37
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
 
-> 📄 Thông tin · 30 nguồn · 🗓 🔄 Cập nhật 2026-09-17
+> 📈 Xu hướng · 37 nguồn · 🗓 🔄 Cập nhật 2026-10-02
 
 ## Điểm chính
 
-- Các nền tảng và framework mới đang nổi lên để xây dựng và quản lý các [[AI Agent]], tập trung vào khả năng tự động hóa, tích hợp, và quản lý quy trình làm việc phức tạp.
-- Nhiều dự án nhấn mạnh vào việc cung cấp các "skills" hoặc "plugins" để mở rộng khả năng của [[AI Agent]], cho phép chúng tương tác với các API, công cụ, và dữ liệu bên ngoài.
-- Các công cụ mới như OpenCodeReview, PentAGI, và Orca tập trung vào việc nâng cao hiệu suất, bảo mật, và khả năng tự động hóa cho các tác vụ chuyên biệt như đánh giá mã nguồn, kiểm thử thâm nhập, và nghiên cứu sâu.
-- Xu hướng tích hợp AI vào các quy trình làm việc hiện có, từ phát triển phần mềm đến quản lý [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] và nghiên cứu.
-- Việc quản lý và chia sẻ "trí nhớ" (memory) cho các [[AI Agent]] đang trở thành một lĩnh vực quan trọng, giúp chúng duy trì ngữ cảnh và học hỏi theo thời gian.
+- Pydantic AI ra mắt SDK hướng kiểu (typed SDK) cho Python hỗ trợ vòng lặp agent, âm thanh thời gian thực, tạo ảnh và kiểm thử qua Pydantic Evals.
+- VoltAgent cung cấp framework TypeScript mã nguồn mở kết hợp console giám sát VoltOps để vận hành agent trong môi trường sản xuất.
+- Cognee và StarNet tập trung vào giải pháp lưu trữ bộ nhớ dài hạn (memory) chạy local và giao diện trực quan hóa trạng thái agent dưới dạng trạm vũ trụ pixel-art.
+- AgentENV (AENV) hỗ trợ chạy môi trường agent quy mô lớn bằng Firecracker, tối ưu cho huấn luyện học tăng cường (RL) của mô hình Kimi K3.
+- AnythingMCP cho phép chuyển đổi bất kỳ API REST, SOAP, GraphQL hoặc SQL nào thành công cụ MCP cho Claude và ChatGPT với 265 cổng kết nối có sẵn.
+- iFixAi cung cấp giải pháp kiểm thử độc lập (auditing) hiệu năng hoạt động của AI Agent dựa trên KPI doanh nghiệp và cấu trúc tổ chức trong vòng 120 giây.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)|Nền tảng và Công cụ Phát triển AI Agent — chi tiết]]
 
-## Nguồn (30)
+## Nguồn (37)
+- [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
+- [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)
+- [[2026-10-01_radar_VoltAgentvoltagent|VoltAgent/voltagent]] · [link](https://github.com/VoltAgent/voltagent)
+- [[2026-09-30_radar_topoteretescognee|topoteretes/cognee]] · [link](https://github.com/topoteretes/cognee)
+- [[2026-09-30_radar_HelpCode-aianythingmcp|HelpCode-ai/anythingmcp]] · [link](https://github.com/HelpCode-ai/anythingmcp)
+- [[2026-09-27_radar_androoAGIstarnet|androoAGI/starnet]] · [link](https://github.com/androoAGI/starnet)
+- [[2026-09-26_radar_kvcache-aiAgentENV|kvcache-ai/AgentENV]] · [link](https://github.com/kvcache-ai/AgentENV)
 - [[2026-09-17_radar_RightNow-AIopenfang|RightNow-AI/openfang]] · [link](https://github.com/RightNow-AI/openfang)
 - [[2026-09-17_radar_Jeffallanclaude-skills|Jeffallan/claude-skills]] · [link](https://github.com/Jeffallan/claude-skills)
 - [[2026-09-17_radar_pacifioatlas|pacifio/atlas]] · [link](https://github.com/pacifio/atlas)
@@ -69,9 +78,5 @@ updated: '2026-09-20'
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 
 ## Liên quan
-- [[Radar — Khung phát triển & SDK cho AI Agent]]
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
-- [[Radar — Công cụ và Nền tảng Tích hợp & API]]
-- [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent (chi tiết)]]
-- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent (chi tiết)]]
-- [[Radar — Agent Skills và Công cụ Phát triển AI]]
+- [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
+- [[Radar — Khung phát triển và Môi trường chạy AI Agent]]

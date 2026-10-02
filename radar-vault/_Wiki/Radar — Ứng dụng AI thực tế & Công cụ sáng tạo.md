@@ -6,7 +6,7 @@ aliases:
 - OpenSEO
 - Cloudflare Temp Email
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

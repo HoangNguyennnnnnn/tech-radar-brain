@@ -170,7 +170,7 @@ bỏ chữ mẫu README + số thẻ kiểm độ dài theo mạng (SĐT mẫu 1
 
 **Còn mở (theo thứ tự ưu tiên):**
 1. Golden set 22 câu toàn `draft` (chỉ 3 multi-hop) → mở rộng + duyệt để số eval có sức nặng (`sb eval golden`).
-2. 6 trang khái niệm do `sb radar concepts` tự viết (AI Agent, Công nghệ Tạo sinh, Enterprise AI, Học tăng cường,
-   Multimodal AI, Tấn công mạng sử dụng AI) 0 nguồn + 7 trang write-back `draft` (Blockchain, Cryptocurrency, DeFi,
-   MediaCrawler, Memcached, Orca (ADE), Sakana Fugu) → người duyệt / nạp nguồn; KHÔNG tự đổi status/bịa nguồn.
+2. ✅ 2026-10-04: 15 trang khái niệm tự sinh đều đã có nguồn (Wikipedia/arXiv/bài gốc), `grow_concepts` nay chỉ viết
+   TỪ bài nguồn đúng chủ đề, `sb radar reground` (nightly) gắn nguồn cho trang cũ; 6 bản nháp write-back (Blockchain,
+   Cryptocurrency, DeFi, Memcached, Orca (ADE), Sakana Fugu → tách 3 trang) viết lại từ nguồn, đối chiếu từng số.
 3. `cli.py` (~1.4k dòng) còn lặp boilerplate Typer; `lint()` ~120 dòng nên tách thành danh sách rule.

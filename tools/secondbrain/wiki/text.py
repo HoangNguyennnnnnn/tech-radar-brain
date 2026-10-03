@@ -147,6 +147,32 @@ _LIST_MARK = re.compile(r"^\s*[-\d.)]+\s+")
 MIN_SENT_WORDS = 8
 
 
+def consolidate_related(body: str) -> str:
+    """Nhiều mục '## Liên quan' → MỘT mục cuối trang, bullet hợp nhất, bỏ trùng theo đích link.
+
+    Gốc: merge_page/ingest dán nguyên '## Liên quan' của phần thêm vào khối '## Cập nhật', thành
+    mục thứ 2–3 (đo 2026-10-04: 17/463 trang). Mục '## Cập nhật [ngày]' chỉ còn vỏ thì gỡ luôn.
+    """
+    parts = re.split(r"(?m)^(?=#{1,2} )", body)
+    if sum(p.startswith("## Liên quan") for p in parts) < 2:
+        return body
+    kept, items, seen = [], [], set()
+    for part in parts:
+        head, _, rest = part.partition("\n")
+        if head.strip() != "## Liên quan":
+            kept.append(part)
+            continue
+        for ln in (x.rstrip() for x in rest.split("\n") if x.strip()):
+            m = _WIKILINK.search(ln)
+            key = (m.group(1) if m else ln).strip().casefold()
+            if key not in seen:
+                seen.add(key)
+                items.append(ln)
+    kept = [p for p in kept if not (re.match(r"## Cập nhật \[[^\]]*\]\s*$", p.strip()))]
+    text = re.sub(r"\n{3,}", "\n\n", "".join(kept)).rstrip()
+    return f"{text}\n\n## Liên quan\n" + "\n".join(items) + "\n"
+
+
 def prose_sentences(text: str) -> set[str]:
     """Các câu văn xuôi ≥`MIN_SENT_WORDS` từ, đã chuẩn hoá (thường hoá, gộp khoảng trắng, bỏ
     markdown, `[[x|nhãn]]` → nhãn).

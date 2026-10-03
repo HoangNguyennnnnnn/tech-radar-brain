@@ -376,9 +376,14 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
                 pass
 
         # Missing cross-ref: body nhắc tên trang khác (text thường) mà chưa [[link]] tới.
+        # Che link/code/URL/heading như autolink: 'Matryoshka Representation Learning' NẰM TRONG
+        # [[Matryoshka Representation Learning (MRL)]] hay 'GraphRAG' trong khối code không phải
+        # "nhắc mà chưa link" — 76 cờ đo 2026-10-03 phần lớn là kiểu này, autolink bỏ qua là đúng.
         if xref_re:
+            from ..wikilink import _mask_regions
+
             seen: set[str] = set()
-            for mobj in xref_re.finditer(p.body.lower()):
+            for mobj in xref_re.finditer(_mask_regions(p.body).lower()):
                 slug = mentionable.get(mobj.group(0))
                 if not slug or slug == p.title or slug in link_targets or slug in seen:
                     continue

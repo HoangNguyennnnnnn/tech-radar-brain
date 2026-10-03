@@ -42,6 +42,8 @@ if ($radarPaused) {
   # 2) TỰ XÂY khái niệm: concept nổi trong radar CHƯA có trang → vault cá nhân (full) + stub radar
   # --autolink: quét-nối toàn vault CHẬM nhiều phút — chạy đêm không ai chờ nên bật ở đây
   Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 10 --autolink }
+  # Nợ cũ: trang khái niệm tự sinh KHÔNG nguồn → gắn bài Wikipedia + viết lại chỉ từ bài đó
+  Step "radar reground"    { & $uv run --extra ai sb radar reground --apply --cap 5 }
 }
 # Tự dọn (0 LLM, idempotent): stub khái niệm đồng bộ summary/alias/deep-link + danh mục khái niệm
 Step "radar repair"      { & $uv run --extra ai sb wiki repair --apply }

@@ -1,7 +1,8 @@
 """Auto-grow concept pages (chạy đêm).
 
-Concept/entity TÁI XUẤT trong tin radar mà CHƯA có trang → LLM tự tra (từ chính tin radar + kiến
-thức sẵn) → viết TRANG KHÁI NIỆM đầy đủ vào vault CÁ NHÂN (bộ não chính) + tạo STUB trỏ trong kho
+Concept/entity TÁI XUẤT trong tin radar mà CHƯA có trang → LLM chọn + nêu bài Wikipedia → capture
+bài đó vào 00_Inbox → LLM viết CHỈ từ bài (``sources=[note thô]``, kiểm được; không có bài thì
+không tạo) → TRANG KHÁI NIỆM vào vault CÁ NHÂN (bộ não chính) + tạo STUB trỏ trong kho
 radar để link radar resolve được → autolink mọi lần nhắc về trang đó. Concept đã có trang → bỏ qua
 (link thẳng qua autolink title-match). Đúng yêu cầu 'không biết thì tự xây, có rồi thì link tới'.
 
@@ -27,21 +28,130 @@ Các trang ĐÃ CÓ (TUYỆT ĐỐI đừng tạo lại): {existing}
 
 Nhiệm vụ: chọn tối đa {cap} KHÁI NIỆM/THỰC THỂ đáng-tra-cứu-lại (công nghệ, mô hình, công ty, kỹ
 thuật — vd 'AI Agent', 'RAG', 'Hugging Face', 'VLM', 'Anthropic') XUẤT HIỆN trong tin trên nhưng
-CHƯA có trang. Với mỗi cái, viết 1 trang NGẮN (120–220 từ) tiếng Việt (thuật ngữ giữ tiếng Anh):
-- Mở đầu 1–2 câu ĐỊNH NGHĨA (nó là gì).
-- 3–5 gạch đầu dòng ĐIỂM CHÍNH: đặc điểm cốt lõi, vì sao quan trọng, liên hệ tin gần đây.
-- KHÔNG bịa số liệu/ngày; không chắc thì nói chung chung.
+CHƯA có trang, và CÓ bài Wikipedia tiếng Anh riêng. Với mỗi cái cho tên bài Wikipedia CHÍNH XÁC.
 BỎ QUA: từ vựng chung ('an ninh mạng', 'y tế', 'chi phí'), tên quá hẹp/1-lần, và thứ đã có trang.
 
 Trả về CHỈ JSON (KHÔNG kèm ```), một mảng:
-[{{"title":"Tên khái niệm","aliases":["viết tắt","tên khác"],"body":"markdown thân trang"}}]
+[{{"title":"Tên khái niệm","aliases":["viết tắt","tên khác"],"wikipedia":"English article title"}}]
 """
+
+# Bước 2 — viết từ NGUỒN. Trước đây 1 prompt vừa chọn vừa viết từ "kiến thức sẵn" → 14/15 trang
+# auto-concept `sources: []`, không kiểm được câu nào (lint weak_support, đo 2026-10-03).
+_WRITE_PROMPT = """Viết trang KHÁI NIỆM '{title}' cho wiki tri thức cá nhân, tiếng Việt (thuật ngữ
+giữ tiếng Anh), 150–400 từ, CHỈ dựa trên NGUỒN dưới đây — câu nào nguồn không nói thì KHÔNG viết,
+giữ nguyên số liệu/năm như nguồn.
+- Mở đầu 1–2 câu ĐỊNH NGHĨA (nó là gì).
+- Các mục ngắn (##) cho đặc điểm cốt lõi / lịch sử / ứng dụng / hạn chế — chỉ mục nào nguồn có.
+Trả CHỈ markdown thân trang (không frontmatter, không tiêu đề H1).
+
+NGUỒN ({url}):
+{source}
+"""
+_SOURCE_CHARS = 14_000        # ponytail: phần đầu bài (lead + mục đầu); bài dài hơn → trích thêm
+
+
+def _wikipedia_url(title: str) -> str:
+    from urllib.parse import quote
+
+    return "https://en.wikipedia.org/wiki/" + quote(title.strip().replace(" ", "_"))
+
+
+def _about(names: list[str], text: str) -> bool:
+    """Bài có ĐÚNG chủ đề: mọi từ của tên trang HOẶC của 1 alias đều có trong phần đầu bài.
+    LLM rẻ hay chọn bài 'na ná' (đo 2026-10-03: Enterprise AI → 'Enterprise software',
+    Tấn công mạng dùng AI → 'Cybersecurity', World-Action Models → 'World model'); cổng này chặn
+    đúng 3 ca đó và để qua cả 10 ca đúng."""
+    # Chỉ dòng VĂN XUÔI: hộp điều hướng đầu bài Wikipedia ('Part of a series on AI' — AI safety,
+    # Intelligent agent, Generative AI…) toàn dòng ngắn, để vào thì bài nào cũng 'đúng chủ đề'.
+    prose = " ".join(ln for ln in text.splitlines() if len(ln.strip()) >= 50)
+    words = set(re.findall(r"\w+", prose[:4000].casefold()))
+    return any(n.strip() and all(w in words for w in re.findall(r"\w+", n.casefold()))
+               for n in names)
+
+
+def _article_text(body: str) -> str:
+    """Bỏ phần trước đoạn văn đầu (hộp điều hướng 'Part of a series on AI': Applications → Art,
+    Music, Bioinformatics, Deepfake…). Ca thật 2026-10-04: LLM chép hộp đó thành 'ứng dụng của
+    Computer vision'. ponytail: hộp điều hướng CUỐI bài nằm ngoài _SOURCE_CHARS nên không cắt."""
+    lines = body.splitlines()
+    start = next((i for i, ln in enumerate(lines) if len(ln.strip()) >= 100), 0)
+    return "\n".join(lines[start:])
+
+
+def _grounded_page(vault: str | Path, title: str, wikipedia: str,
+                   aliases: list[str] | None = None) -> tuple[str, str] | None:
+    """Capture bài Wikipedia → 00_Inbox (chống trùng theo nguồn) → LLM viết thân CHỈ từ bài đó.
+    Trả (slug nguồn, thân) — hoặc None khi không lấy được bài / bài lệch chủ đề (KHÔNG tạo trang
+    không nguồn). ponytail: bài đã tải mà lệch chủ đề vẫn nằm lại 00_Inbox (nguồn thô bất biến)."""
+    from . import capture, llm, vault_io
+
+    url = _wikipedia_url(wikipedia)
+    try:
+        cap = capture.capture_from_url(url, Path(vault))
+    except Exception as e:  # noqa: BLE001 — 404/mạng: bỏ khái niệm này, không bịa
+        logger.warning(f"không lấy được {url}: {e}")
+        return None
+    if not cap.saved_path:
+        return None
+    path = Path(cap.saved_path)                   # bản trùng trả đường dẫn TƯƠNG ĐỐI vault
+    src = vault_io.load_note(path if path.is_absolute() else Path(vault) / path)
+    text = _article_text(src.body)
+    if len(text) < 800 or not _about([title, *(aliases or [])], text):
+        return None                               # trống/định hướng, hoặc bài lệch chủ đề
+    body = llm.complete(_WRITE_PROMPT.format(
+        title=title, url=url, source=text[:_SOURCE_CHARS]), task="cheap").strip()
+    return (path.stem, body) if body else None
+
+
+_MAP_PROMPT = """Cho mỗi khái niệm dưới đây, nêu tên bài Wikipedia tiếng Anh CHÍNH XÁC nói về nó
+(không có bài riêng thì bỏ qua). Trả CHỈ JSON object {{"tên khái niệm": "English article title"}}.
+
+{items}
+"""
+
+
+def reground_concepts(vault: str | Path, *, cap: int = 5, apply: bool = False) -> dict:
+    """Nợ cũ của `grow_concepts`: trang auto-concept KHÔNG nguồn → capture Wikipedia + viết lại
+    CHỈ từ bài đó (DRY-RUN mặc định). Giữ alias/tag/'## Liên quan'; không lấy được bài → để
+    nguyên (lint weak_support vẫn báo, lần sau thử lại)."""
+    from . import llm, vault_io, wiki
+    from .wiki.base import _is_active
+    from .wiki.ledger import _resolve_source_cite
+
+    todo = [p for p in wiki.iter_wiki_pages(vault)
+            if _is_active(p) and "auto-concept" in (p.meta.get("tags") or [])
+            and not any(_resolve_source_cite(vault, str(s)) for s in p.meta.get("sources") or [])]
+    rep: dict = {"pending": [p.title for p in todo], "regrounded": [], "skipped": [],
+                 "apply": apply}
+    if not apply or not todo:
+        return rep
+    batch = todo[:cap]
+    items = "\n".join(
+        f"- {p.title} (alias: {', '.join(map(str, p.meta.get('aliases') or []))})" for p in batch)
+    mapping = parse_json(llm.complete(_MAP_PROMPT.format(items=items), task="cheap"), dict) or {}
+    for p in batch:
+        aliases = [str(a) for a in p.meta.get("aliases") or []]
+        grounded = (art := mapping.get(p.title)) and _grounded_page(
+            vault, p.title, str(art), aliases)
+        if not grounded:
+            rep["skipped"].append(p.title)
+            continue
+        slug, body = grounded
+        related = re.search(r"(?ms)^## Liên quan\n.*", p.body)
+        res = wiki.write_page(
+            vault, p.title, body.rstrip() + (f"\n\n{related.group(0)}" if related else ""),
+            page_type=str(p.meta.get("type") or "concept"), status="draft", sources=[slug],
+            aliases=aliases, tags=[str(t) for t in p.meta.get("tags") or []])
+        if summary := _summary(body):
+            vault_io.patch_frontmatter(res["page"], {"summary": summary})
+        rep["regrounded"].append(p.title)
+    return rep
 
 
 def _parse_json_array(text: str) -> list[dict]:
     """Trang {title, body} từ JSON array trong output LLM; hỏng/thiếu → []."""
     data = parse_json(text, list) or []
-    return [d for d in data if isinstance(d, dict) and d.get("title") and d.get("body")]
+    return [d for d in data if isinstance(d, dict) and d.get("title") and d.get("wikipedia")]
 
 
 def _radar_topics(radar_vault: str | Path) -> list[tuple[str, str]]:
@@ -179,16 +289,18 @@ def grow_concepts(
         if not title or title.lower() in existing:
             continue
         aliases = [str(a).strip() for a in (c.get("aliases") or []) if str(a).strip()]
-        body = str(c["body"]).strip()
+        if not (grounded := _grounded_page(personal_vault, title, str(c["wikipedia"]), aliases)):
+            continue                                # không có nguồn → KHÔNG tạo trang
+        slug, body = grounded
         # 1) Vault CÁ NHÂN: trang khái niệm ĐẦY ĐỦ (draft, bỏ [[link]] radar tránh dangling).
         # 2) Kho RADAR: STUB trỏ về (để [[title]] trong radar resolve; title luôn qua df-filter).
         # Cả hai có `summary` ngay (lint _SCHEMA §2.4 không báo thiếu, index có dòng catalog).
-        for vault, text, tag in (
-            (personal_vault, _strip_wikilinks(body), "auto-concept"),
-            (radar_vault, _radar_stub_body(title, body, personal_vault), "concept-stub"),
+        for vault, text, tag, srcs in (
+            (personal_vault, _strip_wikilinks(body), "auto-concept", [slug]),
+            (radar_vault, _radar_stub_body(title, body, personal_vault), "concept-stub", None),
         ):
             res = wiki.write_page(vault, title, text, page_type="concept", status="draft",
-                                  aliases=aliases, tags=["type/concept", tag])
+                                  aliases=aliases, tags=["type/concept", tag], sources=srcs)
             if summary := _summary(body):
                 vault_io.patch_frontmatter(res["page"], {"summary": summary})
         rep["created"].append(title)

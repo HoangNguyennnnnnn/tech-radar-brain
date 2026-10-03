@@ -52,6 +52,7 @@ uv run sb wiki index · persona · dream · autolink · link · alias-index · c
 uv run sb eval qa · raw · bench · multihop · ragas · golden  # đo truy hồi (raw = hỏi bằng chữ NGUỒN, chống thiên vị self-test)
 uv run sb radar crawl --days 7 --enrich → notes → prune-links → concepts   # nightly: scripts/nightly.ps1
 uv run sb radar terms · dedupe · merge · autolink · relink   # phân tích + dọn radar (DRY-RUN mặc định)
+uv run sb radar reground [--apply]                           # trang khái niệm tự sinh 0 nguồn → gắn bài Wikipedia + viết lại từ bài
 $env:SB_VAULT_PATH="radar-vault"; uv run sb …                # mọi lệnh chạy được trên vault radar
 ```
 

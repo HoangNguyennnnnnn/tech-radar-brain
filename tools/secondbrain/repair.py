@@ -422,6 +422,7 @@ def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, b
 
     from .wiki.memory import _normalize_sources
     from .wiki.pages import split_embedded_frontmatter
+    from .wiki.text import consolidate_related
 
     ctx = wiki.build_link_sanitize_ctx(vault)      # tên trang + note thô + URL nguồn (quét 1 lần)
     for p in pages:
@@ -438,6 +439,9 @@ def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, b
             if extra := [a for a in emb_aliases if a != p.title]:
                 have = [*map(str, _as_list(p.meta.get("aliases")))]
                 rp.aliases[p.path] = list(dict.fromkeys([*have, *extra]))
+        cur = rp.body.get(p.path, raw)
+        if (merged := consolidate_related(cur)) != cur:   # nhiều '## Liên quan' → một
+            rp.body[p.path] = merged
         # Wiki chỉ link wiki: `[[note-thô|nhãn]]` trong thân → `[nhãn](URL gốc)`. Note radar giữ
         # danh sách [[tin]] của nó (pipeline radar sở hữu, là provenance của bản tin).
         if _PIPELINE_TAG not in _as_list(p.meta.get("tags")):

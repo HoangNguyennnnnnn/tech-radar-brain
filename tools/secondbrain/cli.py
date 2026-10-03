@@ -564,8 +564,8 @@ def radar_concepts(
         False, "--autolink",
         help="Quét-nối toàn vault sau khi tạo (CHẬM nhiều phút — nightly dùng; tương tác bỏ qua)"),
 ) -> None:
-    """TỰ XÂY trang khái niệm: concept tái xuất trong radar mà CHƯA có trang → LLM tự tra (tin radar
-    + kiến thức) → trang đầy đủ ở vault CÁ NHÂN + stub trỏ ở radar → autolink. Có rồi thì bỏ qua."""
+    """TỰ XÂY trang khái niệm: concept tái xuất trong radar mà CHƯA có trang → capture bài Wikipedia
+    → LLM viết CHỈ từ bài (có nguồn) → trang ở vault CÁ NHÂN + stub trỏ ở radar → autolink."""
     from . import concepts
 
     base = get_settings().vault_path.resolve().parent    # repo root (vault & radar-vault sibling)
@@ -586,6 +586,22 @@ def radar_concepts(
         f"[green]Đã xây {len(created)} trang concept[/] (cá nhân + stub radar): "
         + (", ".join(created[:15]) or "(không có concept mới)")
     )
+
+
+@radar_app.command("reground")
+def radar_reground(
+    cap: int = typer.Option(5, "--cap", help="Số trang tối đa mỗi lần (mỗi trang 1 lượt LLM)"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi (mặc định DRY-RUN liệt kê)"),
+) -> None:
+    """Trang khái niệm TỰ SINH mà KHÔNG nguồn → capture Wikipedia + viết lại CHỈ từ bài đó."""
+    from . import concepts
+
+    personal_v = get_settings().vault_path.resolve().parent / "vault"
+    rep = concepts.reground_concepts(personal_v, cap=cap, apply=apply)
+    console.print(f"Không nguồn: {len(rep['pending'])} trang — {', '.join(rep['pending'][:15])}")
+    if apply:
+        console.print(f"[green]Đã gắn nguồn + viết lại {len(rep['regrounded'])}[/]: "
+                      f"{', '.join(rep['regrounded'])} · bỏ qua: {', '.join(rep['skipped'])}")
 
 
 @radar_app.command("feeds")

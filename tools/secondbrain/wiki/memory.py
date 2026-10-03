@@ -34,7 +34,7 @@ from .pages import (
     write_page,
 )
 from .retrieval import _link_graph
-from .text import _MATH_RE, _NUM_RE, _content_words, _norm_text
+from .text import _MATH_RE, _NUM_RE, _content_words, _norm_text, consolidate_related
 
 
 def _normalize_sources(vault: str | Path, sources: list[str] | None) -> tuple[list[str], bool]:
@@ -363,10 +363,19 @@ def _novel_blocks(existing_body: str, addition: str, *, contain: float = 0.82) -
         if (set(_NUM_RE.findall(b)) - ex_nums) or (set(_MATH_RE.findall(b)) - ex_math):
             kept.append(b)                             # có số/công thức MỚI → giữ chắc (zero-loss)
             continue
-        overlap = len(words & ex_words) / len(words)
-        if overlap >= contain or _norm_text(b) in ex_norm:
-            continue                                   # trùng nghĩa (đã có ≥82% từ) → bỏ
+        # Xét TỪNG CÂU, không cả đoạn: đoạn 9 câu cũ + 1 câu mới vẫn đạt ≥82% từ trùng nên
+        # trước đây bị bỏ nguyên đoạn → mất đúng câu mới. Đoạn chỉ bỏ khi MỌI câu đều đã có.
+        def _covered(s: str) -> bool:
+            w = _content_words(s)
+            return not w or len(w & ex_words) / len(w) >= contain or _norm_text(s) in ex_norm
+
+        if all(_covered(s) for s in re.split(r"(?<=[.!?;])\s+|\n", b)):
+            continue                                   # trùng nghĩa (mọi câu ≥82% từ) → bỏ
         kept.append(b)
+    # Chỉ còn heading/đường kẻ '---' (không câu nào mới) → noop, khỏi sinh '## Cập nhật' rác.
+    if all(ln.lstrip().startswith("#") or re.fullmatch(r"[-*_\s]*", ln)
+           for k in kept for ln in k.splitlines()):
+        return ""
     return "\n\n".join(kept)
 
 
@@ -416,16 +425,24 @@ def merge_page(
         )
         action = "conflict"
     else:
+        # '## Liên quan' của phần thêm đi RIÊNG, không qua lọc trùng: bullet '- [[C]]' không có từ
+        # nội dung nên bị coi là 'đã có' → gộp trang từng làm mất cạnh đồ thị mới.
+        related = ""
+        if m := re.search(r"(?ms)^## Liên quan[ \t]*\n(.*?)(?=^#{1,2} |\Z)", addition):
+            addition = (addition[:m.start()] + addition[m.end():]).strip()
+            related = "\n".join(ln for ln in m.group(1).splitlines()
+                                if ln.strip() and ln.strip() not in existing.body)
         # 0-LLM chống lặp: chỉ giữ đoạn THẬT SỰ mới so với trang cũ. Không còn gì mới → noop
         # (đây là gốc của bệnh 6 block '## Cập nhật' lặp lại cùng 1 khái niệm).
         addition = _novel_blocks(existing.body, addition)
-        if not addition.strip():
+        if not addition.strip() and not related:
             return {"page": str(page_file), "action": "noop", "title": title}
-        section = f"\n\n## Cập nhật [{today}]\n\n{addition}\n"
+        section = (f"\n\n## Cập nhật [{today}]\n\n{addition}\n" if addition.strip() else "") + (
+            f"\n\n## Liên quan\n{related}\n" if related else "")
         action = "merged"
     # Quét lại toàn thân: gỡ self-link / dangling cũ còn sót từ lần ghi trước.
     body = sanitize_wikilinks(
-        existing.body.rstrip() + section,
+        consolidate_related(existing.body.rstrip() + section),   # '## Liên quan' thêm → nhập mục cũ
         page_title=title,
         allowed=ctx.allowed | {title},
         alias_map=ctx.alias_map,

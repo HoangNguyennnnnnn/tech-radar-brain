@@ -2028,6 +2028,46 @@ def test_novel_blocks_drops_duplicate_keeps_new():
     assert "retrieval trên đồ thị" not in out               # đoạn trùng BỎ
 
 
+def test_novel_blocks_keeps_paragraph_hiding_one_new_claim():
+    # Đoạn 6 câu, 5 câu đã có + 1 câu MỚI: tính theo cả đoạn thì ≥82% từ trùng → bị bỏ, mất
+    # câu mới. Xét TỪNG CÂU: còn 1 câu chưa có → giữ đoạn (zero-loss khi gộp trang).
+    known = [
+        "Mô hình nhúng văn bản biến câu thành vector dày đặc.",
+        "Vector dày đặc cho phép tìm kiếm theo độ tương đồng cosine.",
+        "Chỉ mục xấp xỉ giúp truy vấn nhanh trên hàng triệu vector.",
+        "Chất lượng truy hồi phụ thuộc mạnh vào miền dữ liệu huấn luyện.",
+        "Cần chuẩn hoá vector trước khi tính độ tương đồng cosine.",
+    ]
+    existing = " ".join(known)
+    add = " ".join(known[:3] + ["Phương pháp này thất bại với truy vấn phủ định."] + known[3:])
+    assert "phủ định" in wiki._novel_blocks(existing, add)
+    assert not wiki._novel_blocks(existing, " ".join(known)).strip()   # trùng hết → vẫn bỏ
+    # Chỉ còn đường kẻ/heading, không câu mới → noop (trước đây sinh '## Cập nhật' toàn '---').
+    assert not wiki._novel_blocks(existing, f"---\n\n## Mục\n\n{known[0]}\n\n---").strip()
+
+
+def test_merge_keeps_single_related_section(tmp_path: Path):
+    # Ca thật (gộp 'In praise of memcached blog post' → Memcached 2026-10-04): '## Liên quan' của
+    # trang gộp thành mục THỨ HAI trong '## Cập nhật'. Phải nhập vào mục cũ, bỏ link trùng.
+    wiki.write_page(tmp_path, "B", "x.", page_type="concept")
+    wiki.write_page(tmp_path, "C", "y.", page_type="concept")
+    wiki.write_page(tmp_path, "K", "Khái niệm K rất quan trọng.\n\n## Liên quan\n- [[B]]",
+                    page_type="concept")
+    wiki.merge_page(tmp_path, "K", "Ý mới hoàn toàn về K.\n\n## Liên quan\n- [[B]]\n- [[C]]")
+    body = wiki.load_note(tmp_path / "_Wiki" / "K.md").body
+    assert body.count("## Liên quan") == 1 and body.count("[[B]]") == 1 and "[[C]]" in body
+    assert "Ý mới hoàn toàn" in body
+
+
+def test_consolidate_related_drops_empty_update_shell():
+    from secondbrain.wiki.text import consolidate_related
+    out = consolidate_related(
+        "# T\n\nA.\n\n## Liên quan\n- [[X]]\n\n## Cập nhật [2026-10-04]\n\n## Liên quan\n- [[Y]]\n")
+    assert out.count("## Liên quan") == 1 and "Cập nhật" not in out
+    assert out.index("[[X]]") < out.index("[[Y]]")
+    assert consolidate_related("# T\n\n## Liên quan\n- [[X]]\n") == "# T\n\n## Liên quan\n- [[X]]\n"
+
+
 def test_novel_blocks_protects_numbers_and_formulas():
     # Zero-loss định lượng: đoạn mang SỐ mới / CÔNG THỨC mới luôn giữ dù trùng từ ngữ nhiều.
     existing = "Mô hình đạt độ chính xác cao trên benchmark."

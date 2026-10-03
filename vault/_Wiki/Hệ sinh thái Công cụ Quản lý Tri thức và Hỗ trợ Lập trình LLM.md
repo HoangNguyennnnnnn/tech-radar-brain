@@ -1,13 +1,17 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
+sources:
+- 2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Tổng hợp các khung công cụ, cơ sở dữ liệu vector và trình soạn thảo hỗ trợ phát triển ứng dụng AI và quản lý tri thức cá nhân."
-aliases: ["LLM Knowledge Tools Ecosystem", "Hệ sinh thái công cụ LLM"]
+updated: '2026-10-03'
+summary: Tổng hợp các khung công cụ, cơ sở dữ liệu vector và trình soạn thảo hỗ trợ
+  phát triển ứng dụng AI và quản lý tri thức cá nhân.
+aliases:
+- LLM Knowledge Tools Ecosystem
+- Hệ sinh thái công cụ LLM
 ---
 
 # Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM
@@ -64,12 +68,12 @@ Khả năng trực quan hóa cấu trúc tri thức và báo cáo dựa trên Ma
 
 ## Huấn luyện và Tinh chỉnh Mô hình (Fine-Tuning & Distillation)
 
-Quy trình tối ưu hóa và sinh dữ liệu tổng hợp cho mô hình ngôn ngữ lớn:
+Quy trình tối ưu hóa và sinh [[Synthetic Data|dữ liệu tổng hợp]] cho mô hình ngôn ngữ lớn:
 - **Distilabel**: Khung sinh dữ liệu tổng hợp (`synthetic data generation`) và phản hồi AI kiến tạo tập dữ liệu huấn luyện.
-- **Axolotl**: Công cụ tinh chỉnh hỗ trợ LoRA, QLoRA và full fine-tuning trên nhiều kiến trúc.
+- **Axolotl**: Công cụ tinh chỉnh hỗ trợ [[LoRA (Low-Rank Adaptation)|LoRA]], QLoRA và full fine-tuning trên nhiều kiến trúc.
 - **Unsloth**: Giải pháp tối ưu hóa mang lại tốc độ fine-tuning nhanh gấp 2 lần và giúp giảm 60% mức sử dụng bộ nhớ khi thực hiện fine-tuning.
 - **LitGPT**: Bản cài đặt mã nguồn mở tiền huấn luyện, tinh chỉnh và triển khai mô hình.
-- **MLX**: Khung mảng của Apple thiết kế cho học máy và tinh chỉnh cục bộ trên Apple Silicon.
+- **MLX**: Khung mảng của Apple thiết kế cho [[Machine Learning|học máy]] và tinh chỉnh cục bộ trên Apple Silicon.
 - **Argilla**: Nền tảng cộng tác xây dựng tập dữ liệu cho kỹ sư AI và chuyên gia miền (`domain experts`).
 - **[[Obsidian (software)|Obsidian]] Copilot**: Tiện ích bổ sung trò chuyện tích hợp AI và khám phá ghi chú trực tiếp trong [[Obsidian (software)]].
 

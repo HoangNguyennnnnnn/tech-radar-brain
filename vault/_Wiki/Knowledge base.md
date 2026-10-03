@@ -1,22 +1,23 @@
 ---
+type: concept
 aliases:
 - KB
 - Cơ sở tri thức
 source_count: 3
-sources: ["Knowledge_base"]
+sources:
+- Knowledge_base
 status: review
 summary: Tập câu viết bằng ngôn ngữ biểu diễn tri thức với giao diện tell/ask + suy
   luận — khác CSDL thường.
 tags:
 - type/concept
 - domain/ai
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Knowledge base
 
-Trong khoa học máy tính, **knowledge base (KB)** = tập các "câu" viết bằng **ngôn ngữ biểu diễn tri
+Trong khoa [[Machine Learning|học máy]] tính, **knowledge base (KB)** = tập các "câu" viết bằng **ngôn ngữ biểu diễn tri
 thức**, kèm giao diện **tell** (nạp câu mới) và **ask** (hỏi điều đã biết), có thể dùng suy luận
 (inference). Khác CSDL thường: KB lưu **tri thức có cấu trúc + quan hệ**, không chỉ bản ghi.
 

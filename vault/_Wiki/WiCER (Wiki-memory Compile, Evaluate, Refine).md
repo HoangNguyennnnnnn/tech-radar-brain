@@ -1,19 +1,24 @@
 ---
-aliases: ["Wiki-memory Compile Evaluate Refine", "WiCER algorithm", "WiCER"]
+type: concept
+aliases:
+- Wiki-memory Compile Evaluate Refine
+- WiCER algorithm
+- WiCER
 source_count: 2
-sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260507068_WiCER
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 summary: Thuật toán lặp lấy cảm hứng từ CEGAR nhằm thu hẹp khoảng cách biên dịch và
   khắc phục lỗi trong LLM Wiki.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # WiCER (Wiki-memory Compile, Evaluate, Refine)
 
-WiCER là thuật toán lặp lấy cảm hứng từ CEGAR nhằm thu hẹp khoảng cách biên dịch và khắc phục lỗi nghiêm trọng trong LLM Wiki theo pattern của Andrej Karpathy.
+WiCER là [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] lặp lấy cảm hứng từ CEGAR nhằm thu hẹp khoảng cách biên dịch và khắc phục lỗi nghiêm trọng trong LLM Wiki theo pattern của Andrej Karpathy.
 
 ## Phương pháp và Vận hành thuật toán
 WiCER (Wiki-memory Compile, Evaluate, Refine) là một thuật toán lặp lấy cảm hứng từ [[CEGAR (Counterexample-Guided Abstraction Refinement)]] nhằm thu hẹp [[Compilation Gap]]. Quá trình bắt đầu bằng việc biên dịch mù (blind compilation) các tài liệu nguồn thành một [[Knowledge base|wiki]], sau đó thực hiện vòng lặp đánh giá - chẩn đoán - tái biên dịch (evaluate-diagnose-recompile loop). Thuật toán sử dụng phản hồi từ các câu hỏi kiểm tra (QA feedback) để xác định các sự thật bị bỏ sót và buộc trình biên dịch phải giữ lại chúng trong các lần lặp tiếp theo [[Fact Pinning]].

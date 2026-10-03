@@ -1,18 +1,23 @@
 ---
-type: note
+type: entity
 tags:
 - type/note
-sources: []
-updated: '2026-10-01'
+sources:
+- 2026-10-03_AlexNet_-_Wikipedia
+updated: '2026-10-03'
 status: draft
-source_count: 0
-aliases: ["Alex Net"]
+source_count: 1
+aliases:
+- Alex Net
+summary: CNN 8 lớp (5 conv + 3 FC, ~60 triệu tham số) thắng ILSVRC 2012; phổ biến
+  ReLU, dropout, huấn luyện trên GPU.
 ---
+
 # AlexNet
 
 ## Tổng quan
 
-AlexNet là kiến trúc [[CNN Architecture]] đã **cách mạng hóa** lĩnh vực computer vision khi giành chiến thắng tại cuộc thi **ImageNet Large Scale Visual Recognition Challenge (ILSVRC) 2012** với khoảng cách lớn so với phương pháp thứ hai.
+AlexNet là kiến trúc [[CNN Architecture]] đã **cách mạng hóa** lĩnh vực [[Thị giác Máy tính|computer vision]] khi giành chiến thắng tại cuộc thi **ImageNet Large Scale Visual Recognition Challenge (ILSVRC) 2012** với khoảng cách lớn so với phương pháp thứ hai.
 
 ## Thông tin
 
@@ -42,7 +47,7 @@ Input (227×227×3) → Conv1 → Pool1 → Conv2 → Pool2 → Conv3 → Conv4 
 
 - Mở đầu kỷ nguyên **deep learning trong computer vision**
 - Làm nền tảng cho các kiến trúc sau: VGG, GoogLeNet, ResNet
-- Được dùng làm backbone trong nhiều ứng dụng bao gồm iTracker cho gaze estimation
+- Được dùng làm backbone trong nhiều ứng dụng bao gồm [[iTracker]] cho gaze estimation
 
 ## Liên kết
 

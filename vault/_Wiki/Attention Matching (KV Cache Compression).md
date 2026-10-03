@@ -1,18 +1,21 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
+sources:
+- 2026-07-23_260609659_LCLM-ContextCompression
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Phương pháp nén KV Cache được sử dụng để tối ưu hóa hiệu suất và tốc độ trong các mô hình ngôn ngữ lớn."
-aliases: ["Nén KV Cache bằng khớp chú ý"]
+updated: '2026-10-03'
+summary: Phương pháp nén KV Cache được sử dụng để tối ưu hóa hiệu suất và tốc độ trong
+  các mô hình ngôn ngữ lớn.
+aliases:
+- Nén KV Cache bằng khớp chú ý
 ---
 
 # Attention Matching (KV Cache Compression)
 
-Attention Matching (KV Cache Compression) là một phương pháp được đề cập trong bối cảnh các kỹ thuật [[Nén KV Cache]]. Nó là một trong những phương pháp được so sánh với [[LCLM (Latent Context Language Models)]] về hiệu suất nén và tốc độ.
+[[Attention Mechanism|Attention]] Matching (KV Cache Compression) là một phương pháp được đề cập trong bối cảnh các kỹ thuật [[Nén KV Cache]]. Nó là một trong những phương pháp được so sánh với [[LCLM (Latent Context Language Models)]] về hiệu suất nén và tốc độ.
 
 **Liên kết:**
 *   [[Nén KV Cache]]

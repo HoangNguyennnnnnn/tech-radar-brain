@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - Reinforcement Learning
 - RL
@@ -8,14 +9,14 @@ status: draft
 tags:
 - type/concept
 - auto-concept
-type: concept
-updated: '2026-07-24'
-summary: "Nhánh học máy nơi tác nhân học cách ra quyết định thông qua tương tác với môi trường để tối đa hóa phần thưởng tích lũy."
+updated: '2026-10-03'
+summary: Nhánh học máy nơi tác nhân học cách ra quyết định thông qua tương tác với
+  môi trường để tối đa hóa phần thưởng tích lũy.
 ---
 
 # Học tăng cường
 
-Học tăng cường (Reinforcement Learning - RL) là một nhánh của học máy, nơi một tác nhân (agent) học cách đưa ra quyết định thông qua tương tác với một môi trường để tối đa hóa phần thưởng tích lũy.
+Học tăng cường (Reinforcement Learning - RL) là một nhánh của [[Machine Learning|học máy]], nơi một tác nhân (agent) học cách đưa ra quyết định thông qua tương tác với một môi trường để tối đa hóa phần thưởng tích lũy.
 
 *   Tác nhân học bằng cách thử và sai, nhận phản hồi dưới dạng phần thưởng hoặc hình phạt cho các hành động của mình, thay vì được cung cấp dữ liệu được gán nhãn rõ ràng.
 *   Thường được ứng dụng trong các bài toán yêu cầu lập kế hoạch tuần tự và ra quyết định trong môi trường động, như robot học, trò chơi, hệ thống khuyến nghị và tối ưu hóa quy trình.

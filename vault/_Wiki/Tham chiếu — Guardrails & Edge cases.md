@@ -1,12 +1,12 @@
 ---
+type: guide
 source_count: 0
 sources: []
 status: evergreen
 tags:
 - type/guide
 - domain/dev
-type: guide
-updated: 2026-06-21
+updated: '2026-10-03'
 ---
 
 # Tham chiếu — Guardrails & Edge cases
@@ -14,7 +14,7 @@ updated: 2026-06-21
 > Một phần của [[Bản đồ — Kiến trúc kỹ thuật]]. Những gì giữ hệ thống an toàn & không sập.
 
 ## Guardrails (bất di bất dịch)
-- ⛔ AI **chỉ ghi vào `_Wiki/`**. KHÔNG sửa/xoá `00_Inbox` (nguồn thô = dữ liệu thật) khi chưa hỏi.
+- ⛔ AI **chỉ ghi vào `_Wiki/`**. KHÔNG sửa/xoá `00_Inbox` ([[Raw sources|nguồn thô]] = dữ liệu thật) khi chưa hỏi.
 - ⛔ KHÔNG commit `.env` / API key.
 - ⚠️ Note nhạy cảm không gửi lên cloud [[Large Language Model|LLM]] — nghi ngờ thì hỏi.
 - 🔒 `reflect_to_brain` chặn path [[Thuật toán — Multi-hop & Bandit|traversal]] (chỉ ghi trong vault).

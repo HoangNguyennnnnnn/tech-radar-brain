@@ -1,12 +1,19 @@
 ---
-type: "concept"
+type: concept
 tags:
 - type/note
-sources: ["2026-10-03_arxiv_220303339_L2CS-Net_Fine-Grained_Gaze_Est", "2026-10-03_arxiv_210514424_Gaze_Estimation_using_Transfor"]
+sources:
+- 2026-10-03_arxiv_220303339_L2CS-Net_Fine-Grained_Gaze_Est
+- 2026-10-03_arxiv_210514424_Gaze_Estimation_using_Transfor
 updated: '2026-10-03'
 status: draft
 source_count: 2
-aliases: ["L2CS Net", "Log Softmax Classification and Soft Regression", "L2CS-Net: Fine-Grained Gaze Estimation in Unconstrained Environments"]
+aliases:
+- L2CS Net
+- Log Softmax Classification and Soft Regression
+- 'L2CS-Net: Fine-Grained Gaze Estimation in Unconstrained Environments'
+summary: 'Gaze estimation bằng phân loại bin + hồi quy mềm, hai nhánh yaw/pitch riêng
+  trên ResNet-50: MPIIGaze 3.92°, Gaze360 10.41°.'
 ---
 
 # L2CS-Net
@@ -247,7 +254,7 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{yaw}} + \mathcal{L}_{\text{pit
 ### Hạn chế
 - $\beta$ **phụ thuộc dataset** → cần tune riêng cho mỗi dataset
 - Số bins ($N=90$) là **fixed** → không adaptive theo gaze range thực tế
-- Chưa sử dụng **Transformer** hay **attention mechanism** → có thể cải thiện thêm
+- Chưa sử dụng **[[Transformer (deep learning)|Transformer]]** hay **[[Attention Mechanism|attention mechanism]]** → có thể cải thiện thêm
 - Chưa đánh giá trên một số datasets quan trọng (ETH-XGaze, RT-Gene)
 - Phụ thuộc vào **face detection** chính xác (preprocessing)
 

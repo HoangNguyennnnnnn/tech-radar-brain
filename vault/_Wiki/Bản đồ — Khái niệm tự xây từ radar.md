@@ -4,7 +4,7 @@ tags:
 - type/moc
 - domain/ai
 sources: []
-updated: '2026-09-19'
+updated: '2026-10-03'
 status: evergreen
 source_count: 0
 ---
@@ -17,11 +17,11 @@ source_count: 0
 
 - [[AI Agent]] — Thực thể phần mềm tự trị có khả năng lập kế hoạch, sử dụng công cụ, ghi nhớ và tự điều chỉnh để đạt được các mục tiêu cụ thể mà không cần can thiệp.
 - [[An toàn AI]] — Lĩnh vực nghiên cứu đảm bảo các hệ thống AI hoạt động đáng tin cậy, minh bạch và căn chỉnh với giá trị con người để giảm thiểu rủi ro.
-- [[Công nghệ Tạo sinh]] — Nhánh AI tập trung tạo ra nội dung mới từ dữ liệu hiện có, sử dụng các kiến trúc như Transformer và Diffusion Models.
+- [[Công nghệ Tạo sinh]] — Nhánh AI tập trung tạo ra nội dung mới từ dữ liệu hiện có, sử dụng các kiến trúc như [[Transformer (deep learning)|Transformer]] và Diffusion Models.
 - [[Enterprise AI]] — Việc triển khai các công nghệ AI có khả năng mở rộng, bảo mật và tích hợp sâu vào quy trình vận hành, quản trị dữ liệu trong môi trường doanh nghiệp.
 - [[Gaussian Splatting]] — Kỹ thuật tái tạo 3D chất lượng cao và render thời gian thực từ hình ảnh 2D bằng cách sử dụng các Gaussian 3D.
 - [[Hugging Face]] — Nền tảng mã nguồn mở cung cấp công cụ, thư viện và kho lưu trữ mô hình AI, đóng vai trò trung tâm trong cộng đồng phát triển trí tuệ nhân tạo.
-- [[Học tăng cường]] — Nhánh học máy nơi tác nhân học cách ra quyết định thông qua tương tác với môi trường để tối đa hóa phần thưởng tích lũy.
+- [[Học tăng cường]] — Nhánh [[Machine Learning|học máy]] nơi tác nhân học cách ra quyết định thông qua tương tác với môi trường để tối đa hóa phần thưởng tích lũy.
 - [[LLM Serving]] — Quá trình triển khai và quản lý LLM để xử lý yêu cầu inference hiệu quả thông qua tối ưu hóa hiệu suất, quản lý tài nguyên và cân bằng tải.
 - [[Multimodal AI]] — Lĩnh vực AI tập trung phát triển hệ thống có khả năng xử lý, hiểu và kết hợp thông tin từ nhiều phương thức dữ liệu khác nhau như văn bản, hình ảnh và âm thanh.
 - [[NVIDIA]] — Công ty công nghệ hàng đầu cung cấp phần cứng GPU và hệ sinh thái phần mềm CUDA, đóng vai trò then chốt trong huấn luyện và triển khai các mô hình AI.

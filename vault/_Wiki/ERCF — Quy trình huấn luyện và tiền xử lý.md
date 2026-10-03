@@ -71,7 +71,7 @@ trong độ chính xác phù hợp để giảm lỗi số học.
 - danh sách subject train/validation/test;
 - seed;
 - phiên bản bbox;
-- cấu hình attention;
+- cấu hình [[Attention Mechanism|attention]];
 - optimizer và learning-rate schedule;
 - preprocessing;
 - checkpoint selection;

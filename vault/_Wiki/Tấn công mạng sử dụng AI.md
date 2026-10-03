@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - AI-powered Cyberattacks
 source_count: 0
@@ -7,14 +8,14 @@ status: draft
 tags:
 - type/concept
 - auto-concept
-type: concept
-updated: '2026-07-24'
-summary: "Tổng quan về các cuộc tấn công mạng dùng AI để tự động hóa, tăng cường hiệu quả hoặc tạo ra các phương thức tấn công mới, phức tạp."
+updated: '2026-10-03'
+summary: Tổng quan về các cuộc tấn công mạng dùng AI để tự động hóa, tăng cường hiệu
+  quả hoặc tạo ra các phương thức tấn công mới, phức tạp.
 ---
 
 # Tấn công mạng sử dụng AI
 
-Tấn công mạng sử dụng AI (AI-powered Cyberattacks) là các cuộc tấn công mạng mà trong đó kẻ xấu sử dụng trí tuệ nhân tạo hoặc học máy để tự động hóa, tăng cường hiệu quả hoặc tạo ra các phương thức tấn công mới, phức tạp hơn.
+Tấn công mạng sử dụng AI (AI-powered Cyberattacks) là các cuộc tấn công mạng mà trong đó kẻ xấu sử dụng trí tuệ nhân tạo hoặc [[Machine Learning|học máy]] để tự động hóa, tăng cường hiệu quả hoặc tạo ra các phương thức tấn công mới, phức tạp hơn.
 
 *   AI có thể được dùng để tự động hóa việc tìm kiếm lỗ hổng, tạo ra mã độc biến thể, thực hiện các chiến dịch lừa đảo (phishing) tinh vi hoặc vượt qua các hệ thống phòng thủ truyền thống.
 *   Các cuộc tấn công này có thể trở nên khó phát hiện và chống lại hơn do khả năng thích ứng, học hỏi và tự động mở rộng quy mô của AI.

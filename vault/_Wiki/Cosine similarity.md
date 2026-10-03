@@ -1,18 +1,25 @@
 ---
-aliases: ["Cosine", "Độ tương đồng cosine", "cosine similarity", "Cosine Distance Metric", "Cosine Measure"]
+type: concept
+aliases:
+- Cosine
+- Độ tương đồng cosine
+- cosine similarity
+- Cosine Distance Metric
+- Cosine Measure
 source_count: 3
-sources: ["Cosine_similarity"]
+sources:
+- Cosine_similarity
 status: evergreen
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Độ đo góc giữa hai véc-tơ trong không gian tích trong, dùng để lượng hóa mức độ tương đồng ngữ nghĩa trong các hệ thống LLM."
+updated: '2026-10-03'
+summary: Độ đo góc giữa hai véc-tơ trong không gian tích trong, dùng để lượng hóa
+  mức độ tương đồng ngữ nghĩa trong các hệ thống LLM.
 ---
 
 # Cosine similarity
 
-*Type: Thuật toán / Độ đo toán học* | *Summary: Độ đo góc giữa hai véc-tơ trong không gian tích trong, dùng để lượng hóa mức độ tương đồng ngữ nghĩa.*
+*Type: [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] / Độ đo toán học* | *Summary: Độ đo góc giữa hai véc-tơ trong không gian tích trong, dùng để lượng hóa mức độ tương đồng ngữ nghĩa.*
 *Aliases: Cosine Measure, Độ tương đồng Cosine, Cosine Distance Metric*
 
 ## Bản chất toán học và Công thức

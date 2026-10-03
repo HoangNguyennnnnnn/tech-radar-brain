@@ -8,14 +8,14 @@ tags:
 - type/concept
 sources:
 - 2026-09-20_arxiv_230906180_Efficient_Memory_Management_fo
-updated: '2026-09-23'
+updated: '2026-10-03'
 status: draft
 source_count: 1
 ---
 
 # PagedAttention
 
-**PagedAttention** là thuật toán attention cho phép lưu KV cache của một chuỗi trên **vùng nhớ KHÔNG liên tục**, lấy ý tưởng phân trang (paging) của hệ điều hành. Giới thiệu trong [Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180) (Kwon et al., UC Berkeley, SOSP 2023) — nền của engine [[vLLM]]. Đây là lời giải cho nút thắt bộ nhớ khi phục vụ [[Large Language Model]]: throughput tăng **2–4×** so với hệ tốt nhất trước đó ở cùng mức latency.
+**PagedAttention** là [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Attention Mechanism|attention]] cho phép lưu KV cache của một chuỗi trên **vùng nhớ KHÔNG liên tục**, lấy ý tưởng phân trang (paging) của hệ điều hành. Giới thiệu trong [Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/abs/2309.06180) (Kwon et al., UC Berkeley, SOSP 2023) — nền của engine [[vLLM]]. Đây là lời giải cho nút thắt bộ nhớ khi phục vụ [[Large Language Model]]: throughput tăng **2–4×** so với hệ tốt nhất trước đó ở cùng mức latency.
 
 ## Vấn đề: KV cache liên tục làm mất 60–80% bộ nhớ
 

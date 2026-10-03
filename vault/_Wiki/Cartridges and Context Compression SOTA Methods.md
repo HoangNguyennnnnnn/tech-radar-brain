@@ -1,11 +1,12 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
+sources:
+- 2026-07-23_260609659_LCLM-ContextCompression
 status: draft
 tags:
 - type/concept
-updated: '2026-09-19'
+updated: '2026-10-03'
 summary: Tổng hợp các phương pháp nén ngữ cảnh tiên tiến như Cartridges, KVZip, LLMLingua
   và CEPE trong hệ sinh thái LLM.
 aliases:
@@ -14,10 +15,10 @@ aliases:
 
 # Cartridges and Context Compression SOTA Methods
 
-Tổng hợp các phương pháp nén ngữ cảnh tiên tiến (Cartridges, [[KVZip]], [[LLMLingua]], CEPE) và các nghiên cứu liên quan trong hệ sinh thái xử lý ngữ cảnh dài.
+Tổng hợp các phương pháp nén ngữ cảnh tiên tiến ([[Cartridges (KV Cache Compression)|Cartridges]], [[KVZip]], [[LLMLingua]], CEPE) và các nghiên cứu liên quan trong hệ sinh thái xử lý ngữ cảnh dài.
 
 ## Các Phương pháp Nén Ngữ Cảnh và So sánh
-Bên cạnh [[LCLM (Latent Context Language Models)]], nhiều kỹ thuật [[Nén KV Cache]] và nén ngữ cảnh đã ra mắt nhằm tối ưu hóa chi phí tính toán cho các mô hình ngôn ngữ lớn:
+Bên cạnh [[LCLM (Latent Context Language Models)]], nhiều kỹ thuật [[Nén KV Cache]] và nén ngữ cảnh đã ra mắt nhằm tối ưu hóa chi phí tính toán cho các [[Large Language Model|mô hình ngôn ngữ lớn]]:
 - **Cartridges**: Được giới thiệu bởi Sabri Eyuboglu et al. (2025), phương pháp này chắt lọc một [[KV Cache]] có kích thước cố định cho mỗi tập ngữ cảnh với chất lượng tương đương In-Context Learning (ICL), chỉ mất khoảng $30$ phút trên một node $8\times\mathrm{H100}$ cho mô hình $8\mathrm{B}$.
 - **[[KVzip]]**: Do Jang-Hyun Kim et al. (2025) đề xuất, đây là phương pháp [[Nén KV Cache]] bất chấp truy vấn (query-agnostic) tích hợp tái tạo ngữ cảnh.
 - **CEPE**: Sử dụng một encoder nhỏ tạo ra biểu diễn dày đặc cho các khối ngữ cảnh dài một cách song song.

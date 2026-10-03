@@ -1,14 +1,17 @@
 ---
+type: concept
 source_count: 2
-sources: ["2026-07-23_240514831_HippoRAG", "2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
+sources:
+- 2026-07-23_240514831_HippoRAG
+- 2026-05-29_Tim_hieu_ve_GraphRAG_v2
 status: draft
 summary: Tác vụ QA yêu cầu tích hợp thông tin từ nhiều nguồn tài liệu khác nhau để
   trả lời các câu hỏi phức tạp đòi hỏi tìm kiếm đường dẫn kiến thức.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-aliases: ["Multi-hop QA"]
+updated: '2026-10-03'
+aliases:
+- Multi-hop QA
 ---
 
 # Multi-hop Question Answering (QA)
@@ -22,7 +25,7 @@ Multi-hop Question Answering (QA) là một loại tác vụ Question Answering 
 **Giải pháp của [[Thuật toán — Graph Boost (PPR)|HippoRAG]]:**
 [[Hippocampus (HippoRAG)|HippoRAG]] được thiết kế đặc biệt để giải quyết các thách thức của Multi-hop Question Answering (QA) bằng cách:
 *   Sử dụng [[Knowledge Graph|Knowledge Graph (KG)]] làm chỉ mục bộ nhớ dài hạn, cho phép lưu trữ các liên kết và hiệp hội giữa các đơn vị kiến thức.
-*   Áp dụng thuật toán [[Personalized PageRank (PPR)]] để khám phá các đường dẫn trong [[Knowledge Graph|KG]] và thực hiện suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] trong một bước truy xuất duy nhất. Điều này giúp HippoRAG tích hợp thông tin hiệu quả hơn nhiều.
+*   Áp dụng [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Personalized PageRank (PPR)]] để khám phá các đường dẫn trong [[Knowledge Graph|KG]] và thực hiện suy luận [[Thuật toán — Multi-hop & Bandit|đa bước]] trong một bước truy xuất duy nhất. Điều này giúp HippoRAG tích hợp thông tin hiệu quả hơn nhiều.
 
 **Đánh giá:**
 HippoRAG đã chứng minh hiệu suất vượt trội trên các benchmark Multi-hop Question Answering (QA) phổ biến như [[MuSiQue (Benchmark)]], [[2WikiMultiHopQA (Benchmark)]] và [[HotpotQA (Benchmark)]].

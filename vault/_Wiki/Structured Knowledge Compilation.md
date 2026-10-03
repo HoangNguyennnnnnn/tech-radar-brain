@@ -1,13 +1,15 @@
 ---
+type: concept
 source_count: 2
-sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260507068_WiCER
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 summary: Phương pháp tổ chức tài liệu thành các biểu diễn trung gian như cây hoặc
   đồ thị để tăng hiệu quả truy xuất và tạo sinh cho LLM.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 aliases: []
 ---
 
@@ -65,7 +67,7 @@ Khái niệm cốt lõi là sử dụng một [[Materiality Signal (ϕt)]] để
 *   **[[Materiality Signal (ϕt)]]:** Tín hiệu ϕt(k, n)∈[0,1] đánh giá tầm quan trọng thông tin của tài liệu n cho thực thể k tại thời điểm t, đóng vai trò là proxy cho sự liên quan của truy vấn, cho phép ghim chủ động trước khi truy vấn đến.
 *   **Minimizing Cumulative Regret:** Mục tiêu tối ưu hóa so với một oracle có khả năng nhìn trước hoàn hảo.
 
-**Thuật toán liên quan:**
+**[[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] liên quan:**
 [[Online WiCER]] là một thuật toán cụ thể triển khai khuôn khổ [[Streaming Knowledge Compilation]].
 
 **Ứng dụng:**

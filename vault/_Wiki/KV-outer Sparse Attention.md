@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-09-21_arxiv_260613392_MiniMax_Sparse_Attention
-updated: '2026-09-21'
+updated: '2026-10-03'
 status: draft
 source_count: 1
 aliases:
@@ -15,7 +15,7 @@ summary: Kỹ thuật lật ngược vòng lặp GPU Kernel gom Query theo khố
 
 # KV-outer Sparse Attention
 
-**KV-outer Sparse Attention** là một chiến lược tối ưu hóa cấp độ Kernel (GPU Kernel) để xử lý tính toán trong các mạng Sparse Attention (tiêu biểu như [[MiniMax Sparse Attention]]), nhằm tối đa hóa hiệu suất sử dụng Tensor Core dưới bối cảnh bộ nhớ bị phân mảnh (block-granular access).
+**KV-outer Sparse [[Attention Mechanism|Attention]]** là một chiến lược tối ưu hóa cấp độ Kernel (GPU Kernel) để xử lý tính toán trong các mạng Sparse Attention (tiêu biểu như [[MiniMax Sparse Attention]]), nhằm tối đa hóa hiệu suất sử dụng Tensor Core dưới bối cảnh bộ nhớ bị phân mảnh (block-granular access).
 
 Khi tính toán Attention, ta phải nhân ma trận Query ($Q$) với ma trận Key ($K$) và Value ($V$). Có 2 cách đặt vòng lặp (iteration) bên ngoài:
 
@@ -32,7 +32,7 @@ Khi tính toán Attention, ta phải nhân ma trận Query ($Q$) với ma trận
 
 Việc lật ngược vòng lặp sinh ra các thách thức kỹ thuật, được giải quyết bằng các cơ chế đồng thiết kế (co-designed) sau:
 
-- **Exp-free Top-k Selection:** Vì hàm Softmax giữ nguyên thứ tự độ lớn, kernel sẽ bỏ qua hoàn toàn phép tính max/exp/sum cực nhọc của Softmax, và đưa trực tiếp điểm thô (raw scores) vào thuật toán chọn Top-$k$ trên thanh ghi cục bộ (per-thread register top-$k$).
+- **Exp-free Top-k Selection:** Vì hàm Softmax giữ nguyên thứ tự độ lớn, kernel sẽ bỏ qua hoàn toàn phép tính max/exp/sum cực nhọc của Softmax, và đưa trực tiếp điểm thô (raw scores) vào [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] chọn Top-$k$ trên thanh ghi cục bộ (per-thread register top-$k$).
 - **Pre-scheduled Tile Chunking:** Nếu một khối KV quá phổ biến (sink rows) được hầu hết các Query trỏ tới, CTA phụ trách nó sẽ bị quá tải (hotspot). Thuật toán phải "băm" khối KV này thành các phần nhỏ (chia theo chiều Query) và phân tán ra nhiều CTA khác nhau để tránh thắt cổ chai.
 - **Two-phase Forward:** Do một Query bị xé lẻ ra cho nhiều CTA xử lý, ta không thể chuẩn hóa Softmax ngay lập tức. Tính toán được chia làm 2 pha: 
   1. Tính các kết quả cục bộ chưa chuẩn hóa kèm biến LSE (LogSumExp).

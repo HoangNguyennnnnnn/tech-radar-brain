@@ -6,7 +6,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-09-20'
+updated: '2026-10-03'
 summary: Chi tiết về các thuật toán mã hóa token, biểu diễn vector và cơ chế self-attention
   trong kiến trúc Transformer.
 aliases:
@@ -16,7 +16,7 @@ aliases:
 
 # Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM
 
-Chi tiết về các thuật toán mã hóa token (BPE), kích thước từ vựng, biểu diễn vector (hidden size, positional encoding) và cơ chế self-attention trong Transformer.
+Chi tiết về các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] mã hóa token (BPE), kích thước từ vựng, biểu diễn vector (hidden size, positional encoding) và cơ chế [[Attention Mechanism|self-attention]] trong Transformer.
 
 ## Liên quan
 - [[AWQ hay GPTQ — chọn mặc định cho model mới]]

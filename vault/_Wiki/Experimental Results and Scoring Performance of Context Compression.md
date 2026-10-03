@@ -1,11 +1,12 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
+sources:
+- 2026-07-23_260609659_LCLM-ContextCompression
 status: draft
 tags:
 - type/concept
-updated: '2026-09-19'
+updated: '2026-10-03'
 summary: Tổng hợp các chỉ số hiệu năng và đánh giá so sánh trên RULER, LongBench và
   GSM8K cho LCLM cùng các mô hình nén ngữ cảnh cơ sở.
 aliases:
@@ -15,7 +16,7 @@ aliases:
 
 # Experimental Results and Scoring Performance of Context Compression
 
-Performance metrics, comparative evaluations on RULER, LongBench, and GSM8K for LCLM and baseline compression models.
+Performance metrics, comparative evaluations on RULER, [[LongBench (Benchmark)|LongBench]], and GSM8K for LCLM and baseline compression models.
 
 ## Liên quan
 - [[LCLM (Latent Context Language Models)]]

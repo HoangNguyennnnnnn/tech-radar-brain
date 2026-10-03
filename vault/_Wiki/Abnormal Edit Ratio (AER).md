@@ -1,18 +1,20 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Chỉ báo tầm quan trọng thông tin dựa trên tốc độ chỉnh sửa được chuẩn hóa, dùng trong thuật toán Online WiCER để cập nhật tri thức cho LLM."
+updated: '2026-10-03'
+summary: Chỉ báo tầm quan trọng thông tin dựa trên tốc độ chỉnh sửa được chuẩn hóa,
+  dùng trong thuật toán Online WiCER để cập nhật tri thức cho LLM.
 aliases: []
 ---
 
 # Abnormal Edit Ratio (AER)
 
-Abnormal Edit Ratio (AER) là một dạng cụ thể của [[Materiality Signal (ϕt)]] được sử dụng trong bối cảnh Wikipedia cho khuôn khổ [[Streaming Knowledge Compilation]] và thuật toán [[Online WiCER]]. Nó được định nghĩa là tốc độ chỉnh sửa được chuẩn hóa theo mặt cắt ngang (cross-sectionally normalized edit velocity).
+Abnormal Edit Ratio (AER) là một dạng cụ thể của [[Materiality Signal (ϕt)]] được sử dụng trong bối cảnh Wikipedia cho khuôn khổ [[Streaming Knowledge Compilation]] và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Online WiCER]]. Nó được định nghĩa là tốc độ chỉnh sửa được chuẩn hóa theo mặt cắt ngang (cross-sectionally normalized edit velocity).
 
 **Vai trò trong [[Online WiCER]]:**
 Trong miền Wikipedia, Abnormal Edit Ratio (AER) đóng vai trò là một chỉ báo về tầm quan trọng thông tin của các trang wiki. Tốc độ chỉnh sửa bất thường cho thấy một trang đang trải qua những thay đổi đáng kể, có thể do một sự kiện tin tức nóng hổi hoặc một phát triển quan trọng, và do đó cần được ưu tiên để cập nhật trong wiki của [[Large Language Model|LLM]].

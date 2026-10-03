@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - Trí nhớ hội thoại
 - Conversation memory
@@ -11,8 +12,7 @@ summary: Ghi chép quyết định kiến trúc về việc chọn bộ nhớ ng
 tags:
 - type/concept
 - project/algorithms
-type: concept
-updated: '2026-09-18'
+updated: '2026-10-03'
 ---
 
 # Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)
@@ -66,7 +66,7 @@ Gửi lên LLM mỗi lượt = **[tóm tắt tầng 2] + [verbatim tầng 1] + [
 - **Nhanh:** chat dùng **model rẻ nhanh** (Gemini Flash, `task="cheap"`) + **mẫu súc tích** (`_TEMPLATE_CHAT`,
   ≤5 câu) → cắt OUTPUT token (nút thắt độ trễ thật). Đo thực: câu trả lời **6k→~700 ký tự**, độ trễ ấm
   **~19s→~6s**. Nén tầng-2 chạy async nên không cộng vào thời gian chờ.
-- **Prompt caching** (Anthropic, chế độ "Sâu"/Claude): prefix ổn định (persona + trang) cache-read rẻ ~90%,
+- **Prompt caching** (Anthropic, chế độ "Sâu"/Claude): prefix ổn định ([[Hồ sơ chủ nhân (persona)|persona]] + trang) cache-read rẻ ~90%,
   giảm latency — hướng tối ưu tiếp theo cho chế độ deep.
 
 ## Hướng mở rộng (chưa cài)

@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 5
-sources: ["2026-06-21_SOTA_RAG_Variants_Overview", "2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud", "2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T"]
+sources:
+- 2026-06-21_SOTA_RAG_Variants_Overview
+- 2026-06-20_GitHub_-_ussumantllm-wiki-compiler_Claud
+- 2026-06-20_GitHub_-_atomicstratallm-wiki-compiler_T
 status: draft
 summary: Hướng nghiên cứu RAG nhằm giảm Hallucination và giải quyết vấn đề Lost in
   the Middle bằng cách ổn định thứ tự tài liệu trong ngữ cảnh.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-26'
+updated: '2026-10-03'
 aliases: []
 ---
 
@@ -23,7 +26,7 @@ aliases: []
 ## Vấn đề giải quyết: "[[Lost in the Middle Problem]]"
 Các nghiên cứu chỉ ra rằng LLM thường có xu hướng chú ý nhiều hơn đến thông tin ở đầu và cuối của cửa sổ ngữ cảnh, đồng thời dễ bỏ qua thông tin quan trọng nằm ở giữa. Điều này dẫn đến việc:
 - Gây ra [[Hallucination (LLM)]] nếu thông tin cốt lõi bị "lạc" ở giữa và không được xử lý đúng cách.
-- Thay đổi trọng số chú ý (attention weights) của mô hình chỉ vì thay đổi thứ tự tài liệu đầu vào.
+- Thay đổi trọng số chú ý ([[Attention Mechanism|attention]] weights) của mô hình chỉ vì thay đổi thứ tự tài liệu đầu vào.
 
 ## Cách thức hoạt động
 Stable-RAG phát triển các kỹ thuật nhằm:
@@ -49,7 +52,7 @@ Stable-RAG phát triển các kỹ thuật nhằm:
 
 **Fact đã pin:**
 - **Khác biệt về bản chất:** RAG là kỹ thuật truy xuất và tái tạo câu trả lời tại thời điểm truy vấn (query-time), trong khi LLM-Wiki là kỹ thuật biên dịch tri thức thành các trang Markdown bền vững tại thời điểm biên dịch (compile-time).
-- **Khác biệt về quy trình:** RAG hoạt động theo luồng tuyến tính (Index → Retrieve → Generate), còn LLM-Wiki hoạt động theo chu trình (Ingest → Compile → Lint → View → Query → Enhance).
+- **Khác biệt về quy trình:** RAG hoạt động theo luồng tuyến tính (Index → Retrieve → Generate), còn LLM-Wiki hoạt động theo chu trình ([[Tool — Ingest & WiCER|Ingest]] → Compile → Lint → View → Query → Enhance).
 - **Khác biệt về hiệu quả ngữ cảnh:** LLM-Wiki giúp giảm chi phí token ngữ cảnh (khoảng 84-90%) bằng cách đọc các bài viết đã tổng hợp thay vì hàng trăm tệp thô như [[RAG truyền thống]].
 
 ## Links
@@ -58,7 +61,7 @@ Stable-RAG phát triển các kỹ thuật nhằm:
 - https://alphaxiv.org/abs/2506.05690 ([[GraphRAG|Graph RAG]])
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
 - https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
-- https://alphaxiv.org/abs/2504.08748 (MRAG)
+- https://alphaxiv.org/abs/2504.08748 ([[Multimodal RAG|MRAG]])
 - https://alphaxiv.org/abs/2504.12330 ([[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]])
 - https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
 - https://alphaxiv.org/abs/2601.02993 (Stable-RAG)

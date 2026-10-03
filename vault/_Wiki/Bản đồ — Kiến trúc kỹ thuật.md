@@ -1,4 +1,5 @@
 ---
+type: moc
 source_count: 0
 sources: []
 status: evergreen
@@ -6,8 +7,7 @@ tags:
 - type/moc
 - domain/pkm
 - domain/dev
-type: moc
-updated: '2026-09-18'
+updated: '2026-10-03'
 ---
 
 # Bản đồ — Kiến trúc kỹ thuật
@@ -17,7 +17,7 @@ updated: '2026-09-18'
 
 ## Tầng kiến trúc
 - [[Kiến trúc — Triết lý, 3 lớp & module]] — vì sao [[Large Language Model|LLM]]-Wiki, 3 lớp dữ liệu, bản đồ code.
-- [[Kiến trúc — Luồng dữ liệu end-to-end]] — đi từ nguồn thô tới câu trả lời.
+- [[Kiến trúc — Luồng dữ liệu end-to-end]] — đi từ [[Raw sources|nguồn thô]] tới câu trả lời.
 - [[Kiến trúc — Hai chế độ chạy]] — [[Antigravity]] (agent) vs CLI (litellm), vì sao có delegate.
 
 ## Từng tool (chi tiết hàm)

@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Sự khác biệt về hiệu suất của mô hình giữa dữ liệu huấn luyện và dữ liệu mới hoặc dữ liệu ngoài phân phối (OOD)."
-aliases: ["Khoảng cách tổng quát hóa"]
+updated: '2026-10-03'
+summary: Sự khác biệt về hiệu suất của mô hình giữa dữ liệu huấn luyện và dữ liệu
+  mới hoặc dữ liệu ngoài phân phối (OOD).
+aliases:
+- Khoảng cách tổng quát hóa
 ---
 
 # Generalization Gap
@@ -19,7 +22,7 @@ Generalization Gap (Khoảng cách tổng quát hóa) là một vấn đề ph�
 *   **Hậu quả**: Các phương pháp này thường hy sinh chi tiết để đổi lấy sự ngắn gọn, khiến chúng không phù hợp cho các tác vụ yêu cầu độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]].
 
 **Giải pháp của [[Latent Context Compilation]]:**
-[[Latent Context Compilation]] được thiết kế để khắc phục Generalization Gap này. Bằng cách sử dụng một phương pháp biên dịch cụ thể cho từng trường hợp (instance-specific compilation) thông qua [[LoRA (Low-Rank Adaptation)|LoRA]] và một [[Self-aligned optimization strategy]] không phụ thuộc vào dữ liệu tổng hợp, nó có thể chắt lọc ngữ cảnh một cách hiệu quả và chính xác cho từng đầu vào cụ thể, đảm bảo khả năng tổng quát hóa tốt hơn cho các ngữ cảnh đa dạng.
+[[Latent Context Compilation]] được thiết kế để khắc phục Generalization Gap này. Bằng cách sử dụng một phương pháp biên dịch cụ thể cho từng trường hợp (instance-specific compilation) thông qua [[LoRA (Low-Rank Adaptation)|LoRA]] và một [[Self-aligned optimization strategy]] không phụ thuộc vào [[Synthetic Data|dữ liệu tổng hợp]], nó có thể chắt lọc ngữ cảnh một cách hiệu quả và chính xác cho từng đầu vào cụ thể, đảm bảo khả năng tổng quát hóa tốt hơn cho các ngữ cảnh đa dạng.
 
 ## Liên quan
 - [[Benign Overfitting]]

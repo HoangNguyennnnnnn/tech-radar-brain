@@ -1,18 +1,22 @@
 ---
+type: concept
 source_count: 2
-sources: ["PageRank"]
+sources:
+- PageRank
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Thuật toán đánh giá tầm quan trọng của trang web dựa trên cấu trúc liên kết đồ thị, được sử dụng để tối ưu hóa truy hồi thông tin."
-aliases: ["PR", "Thuật toán PageRank"]
+updated: '2026-10-03'
+summary: Thuật toán đánh giá tầm quan trọng của trang web dựa trên cấu trúc liên kết
+  đồ thị, được sử dụng để tối ưu hóa truy hồi thông tin.
+aliases:
+- PR
+- Thuật toán PageRank
 ---
 
 # PageRank
 
-Thuật toán đánh giá độ quan trọng của trang web dựa trên cấu trúc liên kết đồ thị.
+[[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] đánh giá độ quan trọng của trang web dựa trên cấu trúc liên kết đồ thị.
 
 ## Tổng quan và Nguồn gốc
 

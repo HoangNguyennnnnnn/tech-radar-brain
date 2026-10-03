@@ -6,7 +6,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-09-20'
+updated: '2026-10-03'
 summary: Các kỹ thuật chia sẻ, kết hợp và phân phối KV Cache trên nhiều yêu cầu và
   máy móc nhằm tối ưu hóa tài nguyên và hiệu suất cho LLM Serving.
 aliases: []
@@ -25,7 +25,7 @@ Các kỹ thuật này nhằm mục đích cải thiện hiệu quả sử dụn
 *   **CacheBlend (Yao et al. [2025]):** Cho phép kết hợp [[KV Cache]] không theo tiền tố (non-prefix cache composition), tăng cường khả năng tái sử dụng cache ngay cả khi các yêu cầu không có cùng tiền tố chính xác.
 *   **CacheGen (Liu et al. [2024b]):** Tập trung vào streaming nén của [[KV Cache]].
 *   **ChunkAttention (Ye etal. [2024]):** Hỗ trợ chia sẻ tiền tố tại thời gian chạy (runtime prefix sharing).
-*   **Prompt Cache (Gim et al. [2024]):** Cung cấp các trạng thái attention có thể tái sử dụng.
+*   **Prompt Cache (Gim et al. [2024]):** Cung cấp các trạng thái [[Attention Mechanism|attention]] có thể tái sử dụng.
 *   **RAPTOR (Sarthi et al. [2024]):** Xây dựng cây tài liệu phân cấp (hierarchical document trees) mà có thể ánh xạ tự nhiên tới các phân đoạn cache được tổ chức theo chủ đề, hỗ trợ việc quản lý và truy xuất cache hiệu quả.
 
 **Liên quan:** [[KV Cache]], [[KV Cache Optimization]], [[Large Language Model]], [[LLM Serving]].

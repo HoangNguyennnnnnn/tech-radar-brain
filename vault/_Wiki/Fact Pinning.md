@@ -1,18 +1,20 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260507068_WiCER"]
+sources:
+- 2026-07-23_260507068_WiCER
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-23'
-summary: "Cơ chế trong thuật toán WiCER giúp ghim các sự kiện quan trọng để đảm bảo chúng được bảo toàn qua các vòng lặp biên dịch, khắc phục mất mát thông tin."
+updated: '2026-10-03'
+summary: Cơ chế trong thuật toán WiCER giúp ghim các sự kiện quan trọng để đảm bảo
+  chúng được bảo toàn qua các vòng lặp biên dịch, khắc phục mất mát thông tin.
 aliases: []
 ---
 
 # Fact Pinning
 
-Fact Pinning là một cơ chế được sử dụng trong thuật toán [[WiCER]] để đảm bảo rằng các sự kiện hoặc thông tin quan trọng đã bị mất trong quá trình biên dịch ban đầu được bảo toàn trong các lần biên dịch tiếp theo.
+Fact Pinning là một cơ chế được sử dụng trong [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[WiCER]] để đảm bảo rằng các sự kiện hoặc thông tin quan trọng đã bị mất trong quá trình biên dịch ban đầu được bảo toàn trong các lần biên dịch tiếp theo.
 
 **Cơ chế hoạt động:**
 Sau khi [[WiCER]] đánh giá một wiki đã biên dịch (thường thông qua các truy vấn chẩn đoán) và xác định các "dropped facts" (sự kiện bị bỏ qua) do [[Compilation Gap]], các sự kiện này sẽ được "ghim" (pinned). Điều này có nghĩa là chúng được đánh dấu hoặc ưu tiên đặc biệt để trình biên dịch [[Large Language Model]] phải giữ lại chúng trong các vòng lặp biên dịch sau đó.

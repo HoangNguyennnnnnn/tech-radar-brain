@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
+sources:
+- 2026-06-21_SOTA_RAG_Variants_Overview
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-09-18'
-summary: "Trang tổng hợp các liên kết nghiên cứu quan trọng về hệ sinh thái RAG và các biến thể hiện đại như RAG-RL, Stable-RAG, RAG-MCP."
+updated: '2026-10-03'
+summary: Trang tổng hợp các liên kết nghiên cứu quan trọng về hệ sinh thái RAG và
+  các biến thể hiện đại như RAG-RL, Stable-RAG, RAG-MCP.
 aliases: []
 ---
 
@@ -14,7 +16,7 @@ aliases: []
 
 ## Tổng quan
 Trang này tổng hợp các liên kết bài báo nghiên cứu quan trọng thuộc hệ sinh thái [[Retrieval Augmented Generation]] và các biến thể hiện đại như [[RAG-RL]], [[Stable-RAG]], [[RAG-MCP]], và [[MASS-RAG]]:
-- MRAG: `https://alphaxiv.org/abs/2504.08748`
+- [[Multimodal RAG|MRAG]]: `https://alphaxiv.org/abs/2504.08748`
 - [[RAG-RL]]: `https://alphaxiv.org/abs/2503.12759`
 - [[Stable-RAG]]: `https://alphaxiv.org/abs/2601.02993`
 - [[RAG-MCP]]: `https://alphaxiv.org/abs/2505.03275`

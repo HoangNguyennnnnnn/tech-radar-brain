@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Kỹ thuật tinh chỉnh hiệu quả tham số cho LLM bằng cách thêm các ma trận hạng thấp vào trọng số, giúp tiết kiệm tài nguyên huấn luyện."
-aliases: ["LoRA"]
+updated: '2026-10-03'
+summary: Kỹ thuật tinh chỉnh hiệu quả tham số cho LLM bằng cách thêm các ma trận hạng
+  thấp vào trọng số, giúp tiết kiệm tài nguyên huấn luyện.
+aliases:
+- LoRA
 ---
 
 # LoRA (Low-Rank Adaptation)
@@ -15,7 +18,7 @@ aliases: ["LoRA"]
 LoRA (Low-Rank Adaptation) là một kỹ thuật tinh chỉnh hiệu quả tham số (parameter-efficient fine-tuning) được sử dụng rộng rãi trong các [[Large Language Model|LLM]]. Nó hoạt động bằng cách thêm các ma trận hạng thấp (low-rank matrices) vào các trọng số của mô hình gốc, cho phép tinh chỉnh mô hình với một số lượng tham số có thể huấn luyện được nhỏ hơn đáng kể so với việc tinh chỉnh toàn bộ mô hình.
 
 **Cơ chế hoạt động:**
-Thay vì cập nhật trực tiếp các ma trận trọng số gốc của mô hình, LoRA đóng băng các trọng số này và tiêm vào các cặp ma trận hạng thấp (A và B) vào các lớp Transformer. Khi huấn luyện, chỉ các ma trận A và B này được cập nhật, trong khi các trọng số gốc của mô hình vẫn không thay đổi. Điều này giúp giảm đáng kể số lượng tham số cần huấn luyện, tiết kiệm bộ nhớ và thời gian tính toán.
+Thay vì cập nhật trực tiếp các ma trận trọng số gốc của mô hình, LoRA đóng băng các trọng số này và tiêm vào các cặp ma trận hạng thấp (A và B) vào các lớp [[Transformer (deep learning)|Transformer]]. Khi huấn luyện, chỉ các ma trận A và B này được cập nhật, trong khi các trọng số gốc của mô hình vẫn không thay đổi. Điều này giúp giảm đáng kể số lượng tham số cần huấn luyện, tiết kiệm bộ nhớ và thời gian tính toán.
 
 **Vai trò trong [[Latent Context Compilation]]:**
 Trong framework [[Latent Context Compilation]], LoRA được sử dụng một cách sáng tạo như một "compiler" dùng một lần (disposable compiler).

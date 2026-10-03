@@ -1,15 +1,16 @@
 ---
+type: concept
 aliases:
 - Experimental Setup & LoRA Optimization for Context Compilation
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 summary: Chi tiết cấu hình phần cứng, siêu tham số huấn luyện LoRA và các biến thể
   điều tiết trong quá trình biên dịch ngữ cảnh.
 tags:
 - type/concept
-type: concept
-updated: "2026-09-23"
+updated: '2026-10-03'
 ---
 
 # Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh
@@ -47,5 +48,5 @@ Tỷ lệ 2.000/2.000 giữa mẫu tái dựng và truy vấn không liên quan 
 giữ cho LoRA khỏi học tủ theo ngữ cảnh đang nén, tức là một dạng chính quy hoá — xem
 [[Manifold Regularization và Context Reconstruction Task]].
 
-Nguồn: Latent Context Compilation — Distilling Long Context into Compact Portable Memory (Zeju Li,
+Nguồn: [[Latent Context Compilation]] — Distilling Long Context into Compact Portable Memory (Zeju Li,
 Yizhou Zhou, Qiang Xu; preprint 26/02/2026), mục 4.1 Experimental Setup.

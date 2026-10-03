@@ -1,10 +1,10 @@
 ---
+type: note
 source_count: 0
 sources: []
 status: archived
 tags:
 - type/note
-type: note
 updated: '2026-10-03'
 ---
 
@@ -15,7 +15,7 @@ updated: '2026-10-03'
 # Lightweight Gaze Estimation Model Via Fusion Global Information
 
 ---
-tags: [paper, computer-vision, gaze-estimation, lightweight, CNN, Swin-Transformer, EfficientNet, CBAM, hybrid-architecture]
+tags: [paper, computer-vision, gaze-estimation, lightweight, CNN, Swin-[[Transformer (deep learning)|Transformer]], EfficientNet, CBAM, hybrid-architecture]
 aliases: [FGI-Net, Fusion Global Information Net, Lightweight Gaze FGI]
 date: 2024
 ---

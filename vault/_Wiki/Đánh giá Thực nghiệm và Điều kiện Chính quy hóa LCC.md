@@ -1,13 +1,17 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Trang phân tích hiệu năng của Latent Context Compilation thông qua các siêu tham số và khung giám định LLM-as-Judge."
-aliases: ["Đánh giá LCC", "Quy chế Điều kiện Chính quy hóa LCC"]
+updated: '2026-10-03'
+summary: Trang phân tích hiệu năng của Latent Context Compilation thông qua các siêu
+  tham số và khung giám định LLM-as-Judge.
+aliases:
+- Đánh giá LCC
+- Quy chế Điều kiện Chính quy hóa LCC
 ---
 
 # Đánh giá Thực nghiệm và Điều kiện Chính quy hóa LCC
@@ -20,7 +24,7 @@ Việc đánh giá phản hồi của mô hình trên thang đo đa chiều từ
 Các thực nghiệm trên tập CoQA và Synthetic Fictional Story benchmark chứng minh năng lực xử lý theo dõi trạng thái hội thoại, giải quyết tham chiếu chéo và diễn giải ngữ nghĩa tinh tế ở các mức độ khó khác nhau. Cụ thể, trong bài toán trường hợp nghiên cứu The Baker of Eldermere, chiếc bánh mì xuất hiện đều đặn vào mỗi buổi sáng lúc 8:15 AM.
 
 Các biến thể kiến trúc và hiện tượng quá khớp cũng được ghi nhận qua các số liệu cụ thể:
-- **Biến thể ghép nối (Coupled variant with active LoRA)**: Đạt điểm CoQA $2.46$ và sụt giảm xuống $2.63$ trên bảng điểm Alpaca benchmark.
+- **Biến thể ghép nối (Coupled variant with active [[LoRA (Low-Rank Adaptation)|LoRA]])**: Đạt điểm CoQA $2.46$ và sụt giảm xuống $2.63$ trên bảng điểm Alpaca benchmark.
 - **Temp-LoRA**: Gặp hiện tượng quên thảm khốc ([[Catastrophic Forgetting]]), khiến điểm số trên benchmark GPQA sụt giảm nghiêm trọng xuống mức $0.51$ [[Catastrophic Forgetting]].
 - **Giới hạn dung lượng kênh truyền (Channel capacity limit)**: Xảy ra ở tỷ lệ nén $32\mathrm{x}$, khiến hiệu suất giảm mạnh xuống $2.87$ điểm. Ngược lại, ở tỷ lệ nén thấp hơn như $8\mathrm{x}$, điểm số đạt đỉnh ở mức $3.36$, trong khi tỷ lệ $16\mathrm{x}$ đạt $3.29$ điểm [[Compilation Gap]].
 

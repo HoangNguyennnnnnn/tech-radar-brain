@@ -1,12 +1,12 @@
 ---
+type: guide
 source_count: 0
 sources: []
 status: evergreen
 tags:
 - type/guide
 - domain/pkm
-type: guide
-updated: '2026-07-21'
+updated: '2026-10-03'
 ---
 
 # Hướng dẫn — Sử dụng hằng ngày
@@ -25,10 +25,10 @@ Thả bất cứ thứ gì đáng nhớ vào kho thô. Có thể tự thả file
 > AI không sửa/xoá `00_Inbox/`. Đó là dữ liệu thật của bạn.
 
 ## 2. Tổng hợp vào não (Ingest)
-Biến nguồn thô thành tri thức liên kết.
+Biến [[Raw sources|nguồn thô]] thành tri thức liên kết.
 - **Qua [[AI Agent]] ([[Antigravity]]/Claude):** *"Tổng hợp `00_Inbox/<file>` vào não."* → agent phân rã
   thành nhiều trang, đối chiếu trang đã có (ADD/UPDATE), gắn cờ mâu thuẫn, tự nối link.
-- **Qua CLI (cần Ollama/API):** `sb wiki ingest "00_Inbox/<file>"` (thêm `--verify` để chống mất fact).
+- **Qua CLI (cần Ollama/API):** `sb wiki ingest "00_Inbox/<file>"` (thêm `--verify` để [[Tool — Ingest & WiCER|chống mất fact]]).
 
 Khi nguồn mới **mâu thuẫn** hoặc **sửa** cái cũ:
 - Bổ sung thêm ý → `wiki_update`. Trái claim cũ → `wiki_update(contradicts=...)`. Claim cũ SAI →

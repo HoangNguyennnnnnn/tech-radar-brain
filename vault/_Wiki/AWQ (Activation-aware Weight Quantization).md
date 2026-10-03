@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-09-20_arxiv_230600978_AWQ_Activation-aware_Weight_Qu
-updated: '2026-09-20'
+updated: '2026-10-03'
 status: draft
 source_count: 1
 aliases:
@@ -73,7 +73,7 @@ W4A16 tiết kiệm ~4× bộ nhớ nhưng phải giải nén trong vòng lặp 
 
 ## Tối ưu hiện thực (Implementation): Luồng dữ liệu và RMSNorm Fusion
 
-Khi triển khai AWQ thực tế trên GPU (như TinyChat, vLLM), luồng dữ liệu được tối ưu cực kỳ khôn ngoan bằng cách tận dụng kiến trúc Pre-Norm (RMSNorm đứng trước lớp Linear):
+Khi triển khai AWQ thực tế trên GPU (như TinyChat, [[vLLM]]), luồng dữ liệu được tối ưu cực kỳ khôn ngoan bằng cách tận dụng kiến trúc Pre-Norm (RMSNorm đứng trước lớp Linear):
 
 1. **Fusion hệ số tỉ lệ ($1/s$) vào RMSNorm:** Việc chia dữ liệu đầu vào cho $s$ để cân bằng lại không được tính toán rời rạc lúc chạy. Thay vào đó, nó được **hợp nhất (fuse) từ trước** vào thẳng trọng số $\gamma$ của lớp RMSNorm ($\gamma' = \gamma / s$). Nhờ đó, thao tác chia $s$ tốn **0 chi phí (zero-overhead)** trong lúc suy luận.
 2. **Luồng dữ liệu phần cứng (Vòng đời của 1 Layer):**

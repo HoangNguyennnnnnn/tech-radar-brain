@@ -1,11 +1,13 @@
 ---
 type: concept
 source_count: 3
-sources: ["Transformer_deep_learning", "2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
+sources:
+- Transformer_deep_learning
+- 2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn
 status: draft
 tags:
 - type/concept
-updated: '2026-09-19'
+updated: '2026-10-03'
 summary: Biến thể của cơ chế attention trong Transformer giúp tối ưu hóa tài nguyên
   tính toán và bộ nhớ bằng cách chia sẻ K/V heads giữa nhiều query heads.
 aliases:
@@ -14,7 +16,7 @@ aliases:
 
 # Grouped-Query Attention
 
-**Grouped-Query Attention (GQA)** là một biến thể của cơ chế attention trong kiến trúc [[Transformer (deep learning)]], được thiết kế để tối ưu hóa tài nguyên tính toán và bộ nhớ.
+**Grouped-Query [[Attention Mechanism|Attention]] (GQA)** là một biến thể của cơ chế attention trong kiến trúc [[Transformer (deep learning)]], được thiết kế để tối ưu hóa tài nguyên tính toán và bộ nhớ.
 
 ## Cơ chế hoạt động
 Trong GQA, nhiều query heads sẽ chia sẻ chung một cặp K/V (Key/Value) head. Kỹ thuật này giúp giảm đáng kể kích thước của [[KV Cache]], từ đó tăng tốc độ suy luận (inference) và tiết kiệm bộ nhớ phần cứng.

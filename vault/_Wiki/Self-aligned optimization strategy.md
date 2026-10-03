@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Chiến lược tối ưu hóa trong Latent Context Compilation giúp nén ngữ cảnh thành Buffer Tokens hiệu quả mà không cần dữ liệu QA tổng hợp đắt đỏ."
+updated: '2026-10-03'
+summary: Chiến lược tối ưu hóa trong Latent Context Compilation giúp nén ngữ cảnh
+  thành Buffer Tokens hiệu quả mà không cần dữ liệu QA tổng hợp đắt đỏ.
 aliases: []
 ---
 
@@ -20,7 +22,7 @@ Chiến lược này kết hợp hai thành phần chính:
 2.  **Regularization với các truy vấn ngẫu nhiên không liên quan đến ngữ cảnh (context-agnostic random queries)**: Đồng thời, mô hình được điều chỉnh để duy trì "instruction-following manifold" hiện có của nó. Điều này có nghĩa là, bên cạnh việc tái tạo ngữ cảnh, mô hình cũng phải duy trì khả năng phản hồi các truy vấn chung không liên quan đến ngữ cảnh cụ thể đang được nén.
 
 **Lợi ích:**
-*   **Loại bỏ nhu cầu về dữ liệu tổng hợp**: Giảm đáng kể chi phí và độ phức tạp trong quá trình huấn luyện.
+*   **Loại bỏ nhu cầu về [[Synthetic Data|dữ liệu tổng hợp]]**: Giảm đáng kể chi phí và độ phức tạp trong quá trình huấn luyện.
 *   **Ngăn ngừa "manifold collapse"**: Đảm bảo rằng các [[Buffer Tokens]] đã nén vẫn nằm trong không gian biểu diễn mà mô hình đã được huấn luyện, duy trì khả năng suy luận chung của mô hình và ngăn ngừa [[Catastrophic Forgetting]].
 *   **Đảm bảo độ trung thực cao**: Kết hợp tái tạo ngữ cảnh giúp giữ lại các chi tiết quan trọng.
 

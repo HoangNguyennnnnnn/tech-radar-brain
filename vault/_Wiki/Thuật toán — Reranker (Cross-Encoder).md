@@ -1,19 +1,21 @@
 ---
+type: concept
 aliases:
 - Reranker
 - Cross-Encoder
 - Cross Encoder
 - re-rank
 source_count: 2
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming", "2026-06-21_SOTA_RAG_Variants_Overview"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
+- 2026-06-21_SOTA_RAG_Variants_Overview
 status: evergreen
 summary: Đọc kỹ lại top-20 bằng cross-encoder (đưa CẢ câu hỏi + trang vào một lượt)
   để xếp lại chính xác hơn; opt-in vì chậm + thiên tiếng Anh.
 tags:
 - type/concept
 - project/algorithms
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 **Reranker** là bước **tuỳ chọn** (opt-in) đọc kỹ lại vài kết quả đầu để xếp lại cho chuẩn hơn. File:
@@ -96,70 +98,19 @@ Zinnia Tech Solutions
 Greenwich, CT 06830, USA
 juan.huerta@zinnia.com
 Abstract
-LLM wiki systems compile knowledge into pre-filled KV caches for efficient infer-
-ence, but assume a static corpus—an assumption that fails whenever the underlying
 information landscape evolves continuously. We formalizeStreaming Knowledge
-Compilation: given a document stream, a fixed token budget, and future queries un-
-known at ingestion time, maintain a compiled wiki that minimizes cumulative regret
 against an offline oracle with perfect foresight. The enabling insight is amateriality
-signal ϕt(k, n)∈[0,1] that scores the informational importance of document n for
-entity k at time t and acts as a surrogate for query relevance, permitting proactive
-pinning before queries arrive; we prove an O(√TlogK) regret bound where the
-prediction-error term ε=E[|ϕ t − ˆϕt|] is the only domain-specific quantity. We
-instantiate the framework in two domains:finance, where ϕt is abnormal stock
-volatility predicted by a frozen [[Llama 3.1 8B]] classification head (AUROC = 0.728
-on 76K articles, strict temporal split; 1.49× higher realized forward volatility for
-predicted-material articles); andWikipedia, where ϕt is the Abnormal Edit Ratio
-(AER), a cross-sectionally normalized edit velocity—demonstrating that the same
-algorithm generalizes to non-financial streaming corpora under a different signal.
-End-to-end QA evaluation on 173 matched pairs (finance) and 119 matched pairs
-(Wikipedia) reveals a pervasive [[LLM-as-judge confound]] on post-training facts, es-
-tablishing that regret analysis—not absolute QA scores—is the reliable evaluation
 metric for compiled knowledge systems. Finance cumulative regret converges to
-−20.0 (−0.12/step); Wikipedia regret is +16.0 (+0.13/step), with positive sign
-confirming that Wikipedia edit content is genuinely post-training—richer context
-consistently improves scores (No Wiki 3.80 vs. Oracle 4.74)—eliminating the
-confound present in the finance evaluation. The predictive CEGAR formalization
-and O(√TlogK) guarantee apply to any domain where knowledge gaps can be
+confound present in the finance evaluation. The predictive [[CEGAR (Counterexample-Guided Abstraction Refinement)|CEGAR]] formalization
 predicted from streaming signals.
 1 Introduction
-The emergence of LLM wiki systems [Huerta, 2026, Chan et al., 2025] has established a compelling
-alternative to [[Retrieval Augmented Generation]] (RAG) [Lewis et al., 2020]: rather than retrieving
-documents at query time, onecompilesa corpus into a structured wiki and pre-fills the LLM’s KV
-cache, enabling fast, grounded inference without retrieval latency. The [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER algorithm]] [Huerta,
-2026] formalizes this compilation through an iterativeCompile–Evaluate–Refineloop inspired by
-counterexample-guided abstraction refinement (CEGAR) [Clarke et al., 2000]: compile a wiki,
-evaluate it against probe questions, diagnose missing facts,pinthem, and recompile.
 Preprint.
-arXiv:2606.09877v1  [cs.LG]  3 Jun 2026
 
 This framework implicitly assumes astaticunderlying corpus. In practice, this assumption fails
-across a wide range of high-value domains. Consider a financial analyst wiki compiled on a Friday
-evening for a portfolio of 50 stocks: by Monday morning, a DOJ antitrust investigation may have been
-announced, an earnings surprise reported, or a CEO departed. Consider a medical [[Knowledge base]] for
-clinical decision support: a drug recall, trial result, or updated dosing guideline may arrive overnight.
-Consider a Wikipedia-backed QA system: the pages for major AI companies or geopolitical events
-may receive hundreds of edits in a single day around a breaking development. In each case, the
-wiki is stale before it is ever queried, and the fundamental challenge is not merelyupdatingit—it is
-decidingwhichof the hundreds of daily documents warrant incorporation within a fixed token budget.
-Our key insight is that the CEGAR “counterexample” need not be discovered reactively through QA
-failures. Amateriality signal ϕt(k, n)∈[0,1] —scoring the informational importance of document n
-for entity k at time t—can serve as a proxy for query relevance, enabling proactive pinning before
-any query exposes a knowledge gap. What this signal is concretely is domain-specific: in finance, it
-is [[Abnormal Stock Volatility]]; in Wikipedia, it is abnormal edit velocity. But the algorithm, theory, and
-guarantees are entirely agnostic to this choice. This transforms the WiCER refinement loop from
+guarantees are entirely agnostic to this choice. This transforms the [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER]] refinement loop from
 reactive diagnosis toproactive, prediction-drivenknowledge maintenance.
-We introduceOnline WiCER, an algorithm that operates on a continuous news stream:
-1.Mine: Extract candidate facts from incoming news articles.
-2. Score: Assess each fact’smarginalvalue using a state-aware scorer: a regression head on
-the same frozen backbone that conditions on the current pin set, estimating the expected
-regret reduction of each candidate given what is already pinned.
-3. Pin: Greedily select facts that maximise marginal regret reduction under the token budget,
-evicting stale pins via a decay-weighted priority queue.
-4. Compile: Perform incremental wiki updates daily and full WiCER recompilation every Tr
 steps.
 Contributions.
-1. Streaming Knowledge Compilationformalized as a budget-constrained online optimiza-
 tion problem: maintain a compiled wiki against a streaming corpus, minimize regret against
 an oracle with perfect foresight, and produce proactive pinning decisions from a domain-
 specific materiality signalϕ t (§3).
@@ -189,7 +140,7 @@ where the backbone’s parametric memory is a confound (§7.1.8).
 2 Related Work
 Knowledge compilation and LLM wikis.RAG [Lewis et al., 2020] retrieves relevant documents
 at query time, incurring latency and retrieval noise. [[Cache-Augmented Generation (CAG)]] [Chan
-et al., 2025] and the LLM wiki pattern pre-fill the [[KV Cache]] with compiled knowledge, trading
+et al., 2025] and the [[LLM Wiki Pattern by Andrej Karpathy|LLM wiki pattern]] pre-fill the [[KV Cache]] with compiled knowledge, trading
 compilation cost for inference speed. RAPTOR [Sarthi et al., 2024] builds hierarchical summaries;
 [[GraphRAG]] [Edge et al., 2024] constructs knowledge graphs. WiCER [Huerta, 2026] introduces
 iterative refinement via CEGAR-inspired pinning. All assume a static corpus. We extend WiCER to
@@ -205,7 +156,7 @@ financial data. Recent work explores LLMs for stock prediction [Lopez-Lira and T
 - https://alphaxiv.org/abs/2506.05690 ([[GraphRAG|Graph RAG]])
 - https://alphaxiv.org/abs/2502.01113 ([[GFM-RAG]])
 - https://alphaxiv.org/abs/2602.03442 ([[A-RAG]])
-- https://alphaxiv.org/abs/2504.08748 (MRAG)
+- https://alphaxiv.org/abs/2504.08748 ([[Multimodal RAG|MRAG]])
 - https://alphaxiv.org/abs/2504.12330 ([[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]])
 - https://alphaxiv.org/abs/2503.12759 ([[RAG-RL]])
 - https://alphaxiv.org/abs/2601.02993 ([[Stable-RAG]])

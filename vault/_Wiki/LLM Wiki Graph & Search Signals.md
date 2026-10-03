@@ -1,20 +1,24 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-06-21_httpsrawgithubusercontentcomnashsullm_wi"]
+sources:
+- 2026-06-21_httpsrawgithubusercontentcomnashsullm_wi
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Đặc tả thuật toán về trọng số liên kết đồ thị, chỉ số kết dính cụm và điểm thưởng tìm kiếm trong hệ thống LLM Wiki."
-aliases: ["Tín hiệu Đồ thị LLM Wiki", "Search Signals LLM Wiki"]
+updated: '2026-10-03'
+summary: Đặc tả thuật toán về trọng số liên kết đồ thị, chỉ số kết dính cụm và điểm
+  thưởng tìm kiếm trong hệ thống LLM Wiki.
+aliases:
+- Tín hiệu Đồ thị LLM Wiki
+- Search Signals LLM Wiki
 ---
 
 # LLM Wiki Graph & Search Signals
 
 - **Type**: algorithm-spec
 - **Aliases**: `Tín hiệu Đồ thị LLM Wiki`, `Search Signals LLM Wiki`, `Cohesion Scoring`
-- Tóm tắt: Chi tiết về trọng số liên kết đồ thị, các chỉ số kết dính cụm, điểm thưởng tìm kiếm và cấu hình cửa sổ ngữ cảnh trong LLM Wiki Graph & Search Signals.
+- Tóm tắt: Chi tiết về trọng số liên kết đồ thị, các chỉ số kết dính cụm, điểm thưởng tìm kiếm và cấu hình cửa sổ ngữ cảnh trong [[LLM Wiki Pattern by Andrej Karpathy|LLM Wiki]] Graph & Search Signals.
 
 ## Trọng số Liên kết và Tín hiệu Đồ thị
 

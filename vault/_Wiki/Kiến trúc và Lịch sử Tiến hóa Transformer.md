@@ -1,13 +1,19 @@
 ---
+type: concept
 source_count: 7
-sources: ["2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn", "2026-06-20_gist_LLM_Wiki_2", "2026-06-20_llm-wiki_GitHub", "2026-07-26", "2026-06-21", "2026-07-24"]
+sources:
+- 2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn
+- 2026-06-20_gist_LLM_Wiki_2
+- 2026-06-20_llm-wiki_GitHub
+- '2026-07-26'
+- '2026-06-21'
+- '2026-07-24'
 status: draft
 summary: Tổng quan lịch sử phát triển từ mạng RNN, cơ chế Attention đến kiến trúc
   Transformer hiện đại và các mốc mô hình ngôn ngữ lớn quan trọng.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-26'
+updated: '2026-10-03'
 aliases: []
 ---
 
@@ -40,38 +46,12 @@ Sự tiến hóa của các kiến trúc giải mã và mã hóa đã định h�
 > Câu hỏi: Hôm nay tôi có lịch gì?
 
 **Fact đã pin:**
-- Các thành phần cấu trúc quan trọng khác ngoài Attention trong Transformer bao gồm: **Add & Norm** (giúp ổn định gradient và chuẩn hóa vector) và **Feed-Forward Network** (nơi lưu trữ phần lớn tham số của mô hình).
+- Các thành phần cấu trúc quan trọng khác ngoài [[Attention Mechanism|Attention]] trong Transformer bao gồm: **Add & Norm** (giúp ổn định gradient và chuẩn hóa vector) và **Feed-Forward Network** (nơi lưu trữ phần lớn tham số của mô hình).
 - Cơ chế **[[Grouped-Query Attention]] (GQA)**: kỹ thuật chia sẻ các đầu Key/Value giữa các đầu Query để giảm đáng kể bộ nhớ [[KV Cache]], được sử dụng trong hầu hết các mô hình mở từ năm 2023.
 - Kỹ thuật **[[FlashAttention]]**: phương pháp tối ưu hóa bộ nhớ bằng cách sử dụng "tiling" để tính toán các khối nhỏ trong SRAM của GPU, giúp giảm thiểu việc truy xuất dữ liệu chậm từ VRAM.
 
-This generative pre-training is the first step of an AI model, where it is trained on a massive general dataset to learn general-purpose representations and patterns (think grammar, language, reasoning). 
- Alec, together with Karthik Narasimhan, Tim Salimans and Ilya Sutskever, came up with GPT-1 in June 2018, a decoder-only transformer. 
- While Google was doubling down on BERT, OpenAI doubled down on Generative Pre-Training (GPT), pushing out GPT-2 in 2019 with the same architecture but roughly 10x the parameters and data. Now, the model could start doing tasks zero-shot from prompting, without any fine-tuning. GPT-3 in 2020 scaled another 100x. 
- What happened to the fine-tuning step? By GPT-3, the model showed that it mostly didn’t need it. A big enough model was smart enough to understand most tasks from a prompt alone. More work was put into post-training, which we will cover in a future chapter. 
  Encoder Only vs Encoder-Decoder Models
 
-Repeat step 2-3 until the vocabulary hits your target size (which is a model hyperparameter, typically around 32-200k).
-
-There are a couple of places where BPE falters. Here’s three of them: 
- Token spelling: “How many r’s are there in strawberry?” This is hard for a model because it could have broken out “straw” and “berry” into two different tokens, say token 2516 and 426. There would be no way for the model to know the spelling of token 426.
-
-The model handles this by generating a unique positional vector for each index and merging it with the word vector . 
- Positional Vector: A 512-length vector is generated specifically for Position 1 . We used sine and [[Cosine similarity|cosine]] waves in 2017 since they would fluctuate strictly between -1 and 1 and would not overpower the actual meaning of words.
-
-Step 1: “sat”’s Query dot-producted with every Key, then divided by √d k . 
- We then divide by √d k . This refers to the key dimension (e.g. if the Key is [0.1, -0.5, 0.9, 0.2], the dimension is 4, and the sqrt of that is 2). 
- The reason we do this is that dot products of bigger vectors produce bigger numbers: the variance of the dot product of two random d k -dimensional vectors grows to d k , so dividing by sqrt(d k ) brings the scores back to a sane scale before they hit the softmax. 
- Then we need to convert these scores to probabilities. 
- To do this, we use the softmax function. Softmax exponentiates each score and normalizes. 
- The reason for the exponent is to eliminate negative numbers, since e raised to any power is always positive.
-
-Now to take this even more parallel, we can split up the vector dimension into multiple smaller vectors. Each of these smaller vectors is a head. In the paper, the model’s total vector dimension was set to 512, split into 8 heads of 64 dimensions each. Each head learns to look for something different: one might track which noun a word refers to, another might track syntax.
-
-The 512-dimensional vector is split into 8 heads of 64 dims each. The heads run in parallel, then their outputs are concatenated back into a single 512-dim vector. 
- That 64 turns out to be a very hardware-friendly number. Remember GPU warps from the first chapter? A warp is a group of 32 threads executing in lockstep, so a 64-dimensional head divides cleanly across warps. These days, AI engineers choose the head dimension - usually 64, 128 or 256 - to align with the GPU’s Tensor Cores. 
- What do thousands of heads actually learn? Anthropic’s interpretability team found induction heads - heads that spot the pattern “A B ... A” in your prompt and predict B comes next. They’re one of the clearest known mechanisms behind in-context learning, where the model picks up a pattern from your prompt and continues it.
-
-The FFN blows each token’s vector up 4x, bends it, and squashes it back. No token-to-token communication. 
  Why do we do this? When we blow up the vector, we can analyze it across many more dimensions. Think of a detective who empties a cramped case folder out across a huge table: in the origin
 
 ## Cập nhật [2026-07-26]

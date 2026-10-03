@@ -1,18 +1,24 @@
 ---
-type: note
+type: entity
 tags:
 - type/note
-sources: []
-updated: '2026-10-01'
+sources:
+- 2026-10-03_arxiv_150402863_Appearance-Based_Gaze_Estimati
+updated: '2026-10-03'
 status: draft
-source_count: 0
-aliases: ["MPII Gaze", "MPIIGaze Dataset"]
+source_count: 1
+aliases:
+- MPII Gaze
+- MPIIGaze Dataset
+summary: 'Dataset gaze in-the-wild của MPII: 213,659 ảnh từ 15 người dùng laptop hằng
+  ngày; đánh giá leave-one-person-out.'
 ---
+
 # MPIIGaze
 
 ## Tổng quan
 
-MPIIGaze là một **large-scale benchmark dataset** cho bài toán appearance-based gaze estimation, được phát triển bởi nhóm nghiên cứu tại **Max Planck Institute for Informatics (MPII)**.
+MPIIGaze là một **large-scale benchmark dataset** cho bài toán [[Appearance-Based Gaze Estimation|appearance-based gaze estimation]], được phát triển bởi nhóm nghiên cứu tại **Max Planck Institute for Informatics (MPII)**.
 
 ## Thông tin chính
 
@@ -20,7 +26,7 @@ MPIIGaze là một **large-scale benchmark dataset** cho bài toán appearance-b
 |---|---|
 | **Tác giả** | Xucong Zhang, Yusuke Sugano, Mario Fritz, Andreas Bulling |
 | **Năm** | 2015 |
-| **Số lượng ảnh** | ~213,000 images |
+| **Số lượng ảnh** | 213,659 |
 | **Số người** | 15 participants |
 | **Điều kiện** | In-the-wild (tự nhiên, sử dụng laptop hàng ngày) |
 | **Ground truth** | 2D gaze position trên màn hình + 3D gaze direction |
@@ -42,7 +48,7 @@ MPIIGaze là một **large-scale benchmark dataset** cho bài toán appearance-b
 ## Liên kết
 
 - **Sử dụng trong:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
-- **Related:** EYEDIAP, Appearance-Based Gaze Estimation
+- **Related:** [[EYEDIAP]], Appearance-Based Gaze Estimation
 
 ## Tham khảo
 

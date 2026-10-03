@@ -1,13 +1,15 @@
 ---
+type: concept
 source_count: 2
-sources: ["2026-07-23_260609659_LCLM-ContextCompression", "2026-07-23_260507068_WiCER"]
+sources:
+- 2026-07-23_260609659_LCLM-ContextCompression
+- 2026-07-23_260507068_WiCER
 status: draft
 summary: Tập dữ liệu chuẩn hóa gồm 17 miền chủ đề dùng để kiểm định khả năng xử lý
   ngữ cảnh dài và các giải pháp RAG.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 aliases: []
 ---
 
@@ -31,7 +33,7 @@ Trên tập Policygenius với 67K token, suy luận [[Full-context KV cache inf
 | **Tỷ lệ lỗi nghiêm trọng (Score 1)** | 17.0% | Gấp 4.7 lần lỗi RAG (ở một số trường hợp) | Giảm còn **24.8%** (giảm 55%) |
 | **Độ chính xác truy hồi tài liệu** | Toàn bộ ngữ cảnh trực tiếp | 92.5% (Policygenius) / 87.9% (17 chủ đề) | Cải thiện liên tục qua [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] |
 
-Chi tiết về cấu hình phần cứng: toàn bộ thực nghiệm vận hành trên máy Apple M4 Pro (24 GB RAM hợp nhất, băng thông 273 GB/s) kết hợp hệ sinh thái `llama.cpp` (`llama-server`), sử dụng mô hình [[Llama 3.1 8B]] Instruct Q5_K_M (hoặc Q4_K_M / Q8_0), cửa sổ ngữ cảnh 96K, Flash Attention, và giải mã tham lam (greedy decoding với $T = 0$).
+Chi tiết về cấu hình phần cứng: toàn bộ thực nghiệm vận hành trên máy Apple M4 Pro (24 GB RAM hợp nhất, băng thông 273 GB/s) kết hợp hệ sinh thái `llama.cpp` (`llama-server`), sử dụng mô hình [[Llama 3.1 8B]] Instruct Q5_K_M (hoặc Q4_K_M / Q8_0), cửa sổ ngữ cảnh 96K, Flash [[Attention Mechanism|Attention]], và giải mã tham lam (greedy decoding với $T = 0$).
 
 Tham khảo thêm các phân tích tại [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]] và [[Scorers, Baselines, and Inference Benchmarks]].
 

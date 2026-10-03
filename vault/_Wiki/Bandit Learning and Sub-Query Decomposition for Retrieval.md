@@ -1,11 +1,12 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-07-23_251018633_QueryDecomp-Bandit"]
+sources:
+- 2026-07-23_251018633_QueryDecomp-Bandit
 status: draft
 tags:
 - type/concept
-updated: '2026-09-18'
+updated: '2026-10-03'
 summary: Khung phương pháp tích hợp học tập băng-địt và phân rã truy vấn phụ để tối
   ưu hóa độ chính xác khi truy hồi tài liệu phức tạp.
 aliases:
@@ -20,7 +21,7 @@ Khung phương pháp tích hợp học tập băng-địt (bandit learning) và 
 
 Việc ước tính độ liên quan của tài liệu dựa trên thông tin thứ hạng (rank information) và phán quyết của con người mang lại mức tăng 35% về độ chính xác ở cấp độ tài liệu (document-level precision) cùng với mức tăng 15% chỉ số $\alpha\text{-nDCG}$. Trong khi đó, việc ước tính phân phối Bernoulli giúp thúc đẩy các ước tính độ liên quan tăng thêm 17% so với phương pháp đi tuần tự theo danh sách đã được xếp hạng. Khi xem xét phương phân rã truy vấn phụ đa cấp (multi-level sub-query decomposition), phương pháp này đem lại mức tăng độ chính xác 30% so với việc chọn toàn bộ tài liệu từ một mức phân rã đơn lẻ.
 
-Thuật toán chính thực hiện Lấy mẫu Thompson trong Không gian Rời rạc (Algorithm 1) sử dụng các truy vấn phụ $S = \{s_1, \dots, s_K\}$ cùng với một ngân sách tài nguyên $b$. 
+[[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] chính thực hiện Lấy mẫu Thompson trong Không gian Rời rạc (Algorithm 1) sử dụng các truy vấn phụ $S = \{s_1, \dots, s_K\}$ cùng với một ngân sách tài nguyên $b$. 
 
 Chính sách phần thưởng nhận biết tính đa dạng dựa trên giới hạn cận trên tin cậy kết hợp Bernoulli top-$k$ được định nghĩa trong phương trình sau:
 \[

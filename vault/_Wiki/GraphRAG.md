@@ -1,14 +1,25 @@
 ---
-aliases: ["GraphRAG", "Graph RAG", "RAG đồ thị", "Đồ thị RAG"]
+type: concept
+aliases:
+- GraphRAG
+- Graph RAG
+- RAG đồ thị
+- Đồ thị RAG
 source_count: 11
-sources: ["Retrieval_augmented_generation", "Knowledge_graph", "PageRank", "2026-06-21_SOTA_RAG_Variants_Overview", "2026-05-29_Tim_hieu_ve_GraphRAG_v2", "2026-07-23_260609877_OnlineWiCER-Streaming", "2026-05-29_Tim_hieu_ve_GraphRAG"]
+sources:
+- Retrieval_augmented_generation
+- Knowledge_graph
+- PageRank
+- 2026-06-21_SOTA_RAG_Variants_Overview
+- 2026-05-29_Tim_hieu_ve_GraphRAG_v2
+- 2026-07-23_260609877_OnlineWiCER-Streaming
+- 2026-05-29_Tim_hieu_ve_GraphRAG
 status: draft
 summary: Phương pháp kết hợp Knowledge Graph và RAG truyền thống để nâng cao khả năng
   xử lý truy vấn phức tạp và Global Queries.
 tags:
 - type/concept
-type: concept
-updated: '2026-09-18'
+updated: '2026-10-03'
 ---
 
 # GraphRAG
@@ -32,7 +43,7 @@ Hệ thống đồ thị tri thức trong các giải pháp GraphRAG thường �
 
 Để trả lời các [[Global Queries]] (truy vấn vĩ mô) và truy vấn sâu, hệ thống áp dụng các cơ chế phân tích nâng cao:
 - **Phân cụm và Tóm tắt**: Gom cụm các thực thể liên quan (ví dụ sử dụng [[Leiden algorithm]] hoặc [[Louvain Community Detection]]) và viết báo cáo tóm tắt giúp trả lời các câu hỏi toàn cảnh.
-- **Truy vấn Kết hợp**: Kết hợp linh hoạt giữa tìm kiếm vector ngữ nghĩa truyền thống và duyệt đồ thị thông qua [[Hybrid Retrieval (GraphRAG)]] hoặc các thuật toán xếp hạng như Topological graph boost (PPR).
+- **Truy vấn Kết hợp**: Kết hợp linh hoạt giữa tìm kiếm vector ngữ nghĩa truyền thống và duyệt đồ thị thông qua [[Hybrid Retrieval (GraphRAG)]] hoặc các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] xếp hạng như Topological graph boost (PPR).
 
 ## Hệ sinh thái và Framework hỗ trợ
 

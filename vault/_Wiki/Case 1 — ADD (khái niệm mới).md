@@ -1,8 +1,11 @@
 ---
 type: guide
-tags: [type/guide, domain/dev, case]
+tags:
+- type/guide
+- domain/dev
+- case
 status: evergreen
-updated: 2026-06-21
+updated: '2026-10-03'
 source_count: 0
 sources: []
 ---
@@ -28,7 +31,7 @@ resolve_action: {'action': 'add', 'target': 'GraphRAG'}
 ```
 
 ## Hàm & file
-`wiki.resolve_action` → `wiki.write_page` (`wiki.py`). Trong ingest: nhánh "chưa có trang" của
+`wiki.resolve_action` → `wiki.write_page` (`wiki.py`). Trong [[Tool — Ingest & WiCER|ingest]]: nhánh "chưa có trang" của
 `_write_pages_evolving`.
 
 ## Phân biệt

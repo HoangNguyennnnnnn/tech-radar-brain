@@ -68,7 +68,7 @@ Tuy nhiên, nó vẫn có chi phí bổ sung từ:
 - lưu feature maps tầng sớm;
 - ROI extraction;
 - projection;
-- attention;
+- [[Attention Mechanism|attention]];
 - định vị mắt.
 
 Vì vậy, hiệu quả tính toán cần đo bằng latency và bộ nhớ thực tế, không chỉ số parameters.

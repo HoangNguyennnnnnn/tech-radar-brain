@@ -22,7 +22,7 @@ summary: 'ERCF: x = concat(z_L, z_R, h) ∈ R^768 → MLP GELU dropout 0.1 → c
 
 ### 11.1. Ghép biểu diễn
 
-Sau attention, có hai vector mắt:
+Sau [[Attention Mechanism|attention]], có hai vector mắt:
 
 $$
 z_L,z_R\in\mathbb{R}^{128}.
@@ -80,7 +80,7 @@ Draft chưa nêu rõ loss hiện tại. Vì vậy, phần này là **đề xuấ
 
 ### 12.1. Loss đề xuất để khởi đầu
 
-Một lựa chọn đơn giản là cosine loss:
+Một lựa chọn đơn giản là [[Cosine similarity|cosine]] loss:
 
 $$
 \mathcal L_{\mathrm{gaze}}

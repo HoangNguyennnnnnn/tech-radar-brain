@@ -1,18 +1,20 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_251018633_QueryDecomp-Bandit"]
+sources:
+- 2026-07-23_251018633_QueryDecomp-Bandit
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-23'
-summary: "Thuật toán Multi-Armed Bandit dựa trên Bayes giúp giải quyết bài toán cân bằng giữa khai thác (exploitation) và khám phá (exploration)."
+updated: '2026-10-03'
+summary: Thuật toán Multi-Armed Bandit dựa trên Bayes giúp giải quyết bài toán cân
+  bằng giữa khai thác (exploitation) và khám phá (exploration).
 aliases: []
 ---
 
 # Thompson Sampling
 
-**Thompson Sampling** là một thuật toán [[Multi-Armed Bandit (MAB)]] dựa trên phương pháp Bayes, được sử dụng để giải quyết [[Exploitation-Exploration Dilemma]]. Nó hoạt động bằng cách duy trì một phân phối xác suất (posterior belief) về giá trị trung bình của phần thưởng cho mỗi "arm" (cánh tay).
+**Thompson Sampling** là một [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Multi-Armed Bandit (MAB)]] dựa trên phương pháp Bayes, được sử dụng để giải quyết [[Exploitation-Exploration Dilemma]]. Nó hoạt động bằng cách duy trì một phân phối xác suất (posterior belief) về giá trị trung bình của phần thưởng cho mỗi "arm" (cánh tay).
 
 **Cơ chế hoạt động (trong không gian rời rạc, ví dụ với phân phối Bernoulli):**
 1.  **Khởi tạo**: Gán các prior không thông tin (ví dụ: Beta priors với α=1, β=1) cho mỗi arm (sub-query). Các prior này đại diện cho niềm tin ban đầu về khả năng thành công của mỗi arm.

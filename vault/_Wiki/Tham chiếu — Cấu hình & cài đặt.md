@@ -1,12 +1,12 @@
 ---
+type: guide
 source_count: 0
 sources: []
 status: evergreen
 tags:
 - type/guide
 - domain/dev
-type: guide
-updated: 2026-07-24
+updated: '2026-10-03'
 ---
 
 # Tham chiếu — Cấu hình & cài đặt
@@ -45,7 +45,7 @@ uv run sb init --create  # PARA + _Atomic + _Wiki
 ```
 raw → chunk (song song) → extract facts (cheap) → compile từ facts (compile) → WiCER probe→pin→recompile
 ```
-- **2-phase** và **WiCER** mặc định **BẬT** (CLI, web, MCP khi không phải `antigravity`).
+- **2-phase** và **[[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER]]** mặc định **BẬT** (CLI, web, MCP khi không phải `antigravity`).
 - Tắt nhanh: `sb wiki ingest <note> --no-verify --one-shot`.
 - Facts cache: `_Wiki/_meta/.source_facts/` (tái dùng khi nguồn không đổi).
 - Không trần cắt nguồn (`_SRC_LIMIT=None`); chunk chỉ để extract song song.
@@ -56,7 +56,7 @@ wiki hybrid search → (thiếu / "cụ thể hơn") → quét 00_Inbox RAW → 
 ```
 - **[[Thuật toán — Multi-hop & Bandit|Đa bước]]** (`multihop`): [[Thuật toán — Multi-hop & Bandit|compositional retrieval]] — đi theo `link` (mặc định ON trên web + CLI).
 - **Chính xác cao** (`rerank` / `SB_RERANKER=1`): CE re-score top-20.
-- **Reactive CEGAR**: `raw_fallback` + `refine` mặc định ON (`sb wiki ask`).
+- **Reactive [[CEGAR (Counterexample-Guided Abstraction Refinement)|CEGAR]]**: `raw_fallback` + `refine` mặc định ON (`sb wiki ask`).
 
 ## Multi-AI routing
 `llm.complete(..., task=...)` → `Settings.model_for(task)`:

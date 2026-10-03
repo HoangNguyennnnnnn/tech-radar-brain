@@ -1,4 +1,5 @@
 ---
+type: guide
 source_count: 0
 sources: []
 status: evergreen
@@ -6,14 +7,13 @@ tags:
 - type/guide
 - domain/dev
 - case
-type: guide
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 > [[Tool — Memory Evolution (tổng quan)]] · trước: [[Case 2 — MERGE (nguồn khác bổ sung)]] · sau: [[Case 4 — NOOP (tránh trùng lặp)]]
 
 ## Tình huống
-Bạn **sửa nội dung 1 nguồn** rồi ingest lại. Trang nó từng tạo cần được **làm mới**, KHÔNG nên append thành bản trùng lặp.
+Bạn **sửa nội dung 1 nguồn** rồi [[Tool — Ingest & WiCER|ingest]] lại. Trang nó từng tạo cần được **làm mới**, KHÔNG nên append thành bản trùng lặp.
 
 ## Phát hiện
 Trang đã tồn tại VÀ `src_link` của nguồn này **đã** nằm trong `sources` của trang — đây là nguồn **chính chủ** của trang.

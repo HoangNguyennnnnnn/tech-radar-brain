@@ -1,18 +1,24 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_220513147_Matryoshka"]
+sources:
+- 2026-07-23_220513147_Matryoshka
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Tổng hợp các bộ dữ liệu chuẩn quy mô lớn dùng để huấn luyện và đánh giá các mô hình học biểu diễn và thị giác máy tính."
-aliases: ["ImageNet Datasets", "ImageNet Benchmarks", "ImageNet-1K", "ImageNet-4K"]
+updated: '2026-10-03'
+summary: Tổng hợp các bộ dữ liệu chuẩn quy mô lớn dùng để huấn luyện và đánh giá các
+  mô hình học biểu diễn và thị giác máy tính.
+aliases:
+- ImageNet Datasets
+- ImageNet Benchmarks
+- ImageNet-1K
+- ImageNet-4K
 ---
 
 # ImageNet Benchmark and Datasets
 
-Tổng hợp các tập dữ liệu lớn dùng để đánh giá mô hình học máy và học biểu diễn, bao gồm các biến thể của ImageNet, JFT-300M, ALIGN, ImageNetV2, ImageNet-A, ImageNet-R, ImageNet-Sketch và ObjectNet.
+Tổng hợp các tập dữ liệu lớn dùng để đánh giá mô hình [[Machine Learning|học máy]] và học biểu diễn, bao gồm các biến thể của ImageNet, JFT-300M, ALIGN, ImageNetV2, ImageNet-A, ImageNet-R, ImageNet-Sketch và ObjectNet.
 
 ## Liên quan
 - [[Thị giác Máy tính]]

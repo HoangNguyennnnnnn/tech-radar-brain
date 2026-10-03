@@ -41,7 +41,7 @@ Sau đó, với cấu hình fusion đã chọn:
 | ROI robustness | Không jitter, có jitter |
 | Reliability | Không gate, có gate |
 
-**Nguyên tắc:** không thay loss, backbone, bbox source và attention cùng lúc.
+**Nguyên tắc:** không thay loss, backbone, bbox source và [[Attention Mechanism|attention]] cùng lúc.
 
 Nếu B1 gần bằng B3, đó là kết quả có giá trị: mô hình đơn giản hơn có thể là lựa chọn tốt hơn.
 

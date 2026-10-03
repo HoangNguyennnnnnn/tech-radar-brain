@@ -1,17 +1,20 @@
 ---
 type: concept
 tags:
-  - domain/ai
-  - domain/rag
-  - domain/evaluation
+- domain/ai
+- domain/rag
+- domain/evaluation
 aliases:
-  - RAGAS
-  - Ragas
-  - Retrieval Augmented Generation Assessment
-  - RAG Evaluation Framework
-summary: "Framework reference-free đánh giá pipeline RAG theo 3 chiều: Faithfulness, Answer Relevance, Context Relevance — không cần ground truth, dùng LLM-as-Judge phân rã từng chiều."
-sources: ["2026-09-18_230915217_Ragas_Automated_Evaluation_RAG"]
-updated: 2026-09-18
+- RAGAS
+- Ragas
+- Retrieval Augmented Generation Assessment
+- RAG Evaluation Framework
+summary: 'Framework reference-free đánh giá pipeline RAG theo 3 chiều: Faithfulness,
+  Answer Relevance, Context Relevance — không cần ground truth, dùng LLM-as-Judge
+  phân rã từng chiều.'
+sources:
+- 2026-09-18_230915217_Ragas_Automated_Evaluation_RAG
+updated: '2026-10-03'
 status: draft
 source_count: 1
 ---
@@ -97,7 +100,7 @@ So sánh Ragas với 2 baseline trên dataset [[WikiEval (Dataset)|WikiEval]]:
 ## Ý nghĩa với Second Brain
 
 Ragas framework liên quan trực tiếp đến cách đánh giá chất lượng wiki-compiled knowledge:
-- **Faithfulness** ↔ [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER]] (chống mất fact khi compile)
+- **Faithfulness** ↔ [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER]] ([[Tool — Ingest & WiCER|chống mất fact]] khi compile)
 - **Context Relevance** ↔ [[Thuật toán — Hybrid Search]] (chỉ retrieve context tập trung)
 - **Answer Relevance** ↔ pipeline `wiki_ask` (trả lời đúng câu hỏi)
 

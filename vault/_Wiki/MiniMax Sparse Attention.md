@@ -4,17 +4,18 @@ tags:
 - type/concept
 sources:
 - 2026-09-21_arxiv_260613392_MiniMax_Sparse_Attention
-updated: '2026-09-21'
+updated: '2026-10-03'
 status: draft
 source_count: 1
 aliases:
 - MSA
-summary: "Cơ chế blockwise sparse attention xây trên GQA, dùng Index Branch chọn Top-k block, giảm 28.4x FLOPs cho context 1M."
+summary: Cơ chế blockwise sparse attention xây trên GQA, dùng Index Branch chọn Top-k
+  block, giảm 28.4x FLOPs cho context 1M.
 ---
 
 # MiniMax Sparse Attention (MSA)
 
-**MiniMax Sparse Attention (MSA)** là một cơ chế attention thưa (sparse attention) dạng khối (blockwise) được xây dựng dựa trên [[Grouped-Query Attention]] (GQA), thiết kế cho các mô hình ngôn ngữ cực lớn với ngữ cảnh siêu dài (ví dụ: 1 triệu token). MSA được giới thiệu bởi MiniMax AI (2026) nhằm giải quyết chi phí bậc hai (quadratic cost) của softmax attention truyền thống, đồng thời giữ nguyên khả năng của mô hình ở cả tác vụ văn bản và đa phương thức.
+**MiniMax Sparse [[Attention Mechanism|Attention]] (MSA)** là một cơ chế attention thưa (sparse attention) dạng khối (blockwise) được xây dựng dựa trên [[Grouped-Query Attention]] (GQA), thiết kế cho các mô hình ngôn ngữ cực lớn với ngữ cảnh siêu dài (ví dụ: 1 triệu token). MSA được giới thiệu bởi MiniMax AI (2026) nhằm giải quyết chi phí bậc hai (quadratic cost) của softmax attention truyền thống, đồng thời giữ nguyên khả năng của mô hình ở cả tác vụ văn bản và đa phương thức.
 
 ## Kiến trúc 2 nhánh (Two-Stage Process)
 
@@ -49,7 +50,7 @@ Khi $kB_k \ll N$, sự chênh lệch FLOPs ngày càng lớn. Với ngữ cảnh
 
 ## Nền tảng huấn luyện và tối ưu
 Để MSA hoạt động thực sự hiệu quả trên phần cứng và ổn định khi hội tụ, nó phụ thuộc vào:
-- Huấn luyện Indexer trong Sparse Attention (Giải quyết bài toán gradient không khả vi của Top-K).
-- KV-outer Sparse Attention (Tối ưu GPU Kernel).
+- [[Huấn luyện Indexer trong Sparse Attention]] (Giải quyết bài toán gradient không khả vi của Top-K).
+- [[KV-outer Sparse Attention]] (Tối ưu GPU Kernel).
 
 [2026-09-21 arxiv 260613392 MiniMax Sparse Attention](https://arxiv.org/abs/2606.13392)

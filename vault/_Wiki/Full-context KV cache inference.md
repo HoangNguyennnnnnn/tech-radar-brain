@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 4
-sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming", "Retrieval_augmented_generation"]
+sources:
+- 2026-07-23_260507068_WiCER
+- 2026-07-23_260609877_OnlineWiCER-Streaming
+- Retrieval_augmented_generation
 status: draft
 summary: Phương pháp tải toàn bộ tài liệu vào cửa sổ ngữ cảnh và duy trì trạng thái
   KV Cache để thay thế cho việc truy xuất RAG truyền thống.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-26'
+updated: '2026-10-03'
 aliases: []
 ---
 
@@ -41,7 +44,7 @@ Full-context KV cache inference là một phương pháp triển khai thực t�
 > Câu hỏi: RAGと[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]の違いは何ですか？
 
 **Fact đã pin:**
-- RAG hoạt động theo luồng tuyến tính (Index → Retrieve → Generate), trong khi LLM-Wiki hoạt động theo chu trình (Ingest → Compile → Lint → View → Query → Enhance).
+- RAG hoạt động theo luồng tuyến tính (Index → Retrieve → Generate), trong khi LLM-Wiki hoạt động theo chu trình ([[Tool — Ingest & WiCER|Ingest]] → Compile → Lint → View → Query → Enhance).
 - LLM-Wiki giúp giảm chi phí token ngữ cảnh khoảng 84-90% so với việc đọc hàng trăm tệp thô như [[RAG truyền thống]].
 - LLM-as-judge thường bị nhiễu (confound) khi đánh giá các sự kiện post-training, khiến regret analysis trở thành thước đo tin cậy hơn so với điểm QA tuyệt đối.
 
@@ -65,7 +68,7 @@ but degrades below RAG at scale due to [[Attention Dilution]], and blind compila
 fails entirely (2.14–2.32 vs. 3.46, 53–60% catastrophic failure rate). To address the
 [[Compilation Gap]], we proposeWiCER(Wiki-memory Compile, Evaluate, Refine),
 an iterative algorithm inspired by counterexample-guided abstraction refinement
-(CEGAR) that closes this gap. WiCER evaluates compiled wikis against diagnostic
+([[CEGAR (Counterexample-Guided Abstraction Refinement)|CEGAR]]) that closes this gap. WiCER evaluates compiled wikis against diagnostic
 probes, identifies dropped facts, and forces their preservation in subsequent compi-
 lations. One to two iterations recover 80% of lost quality (mean 3.24 vs. 3.47 for
 raw full-context across the 15 topics with baselines), reducing catastrophic failures

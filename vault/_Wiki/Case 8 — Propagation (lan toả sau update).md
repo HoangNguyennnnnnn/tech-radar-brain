@@ -1,13 +1,16 @@
 ---
+type: guide
 source_count: 3
-sources: ["2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub", "2026-06-21", "2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
+sources:
+- 2026-06-20_GitHub_-_zhangpelfwiki-compiler_GitHub
+- '2026-06-21'
+- 2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg
 status: evergreen
 tags:
 - type/guide
 - domain/dev
 - case
-type: guide
-updated: '2026-07-25'
+updated: '2026-10-03'
 ---
 
 # Case 8 — Propagation (lan toả sau update)
@@ -44,7 +47,7 @@ Bổ trợ: [[Tool — Dream (Nightly Dreaming)]] tìm liên kết yếu trên t
 > Câu hỏi: nói cụ thể cách ingest là gì
 
 **Fact đã pin:**
-- Ingest là quy trình LLM đọc [[Raw sources|tài liệu thô]] từ thư mục `raw/`, phân tích nội dung, sau đó tự động tạo hoặc cập nhật các trang wiki (tóm tắt, thực thể, khái niệm) và cập nhật các tệp điều hướng như `index.md` và `log.md`.
+- [[Tool — Ingest & WiCER|Ingest]] là quy trình LLM đọc [[Raw sources|tài liệu thô]] từ thư mục `raw/`, phân tích nội dung, sau đó tự động tạo hoặc cập nhật các trang wiki (tóm tắt, thực thể, khái niệm) và cập nhật các tệp điều hướng như `index.md` và `log.md`.
 - Quy trình này thường được thực hiện theo cơ chế "Two-Step [[Chain-of-Thought]]": Bước 1 (Analysis) LLM phân tích các thực thể, khái niệm và mâu thuẫn; Bước 2 (Generation) LLM dựa trên phân tích đó để tạo/cập nhật các tệp markdown trong thư mục `wiki/`.
 - Hệ thống sử dụng cơ chế "SHA256 incremental cache" để băm nội dung tệp nguồn, giúp tự động bỏ qua các tệp không thay đổi nhằm tiết kiệm token và thời gian, đồng thời hỗ trợ hàng đợi nạp dữ liệu bền vững (persistent ingest queue) để xử lý tuần tự và tự động thử lại khi gặp lỗi.
 

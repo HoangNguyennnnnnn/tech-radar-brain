@@ -1,5 +1,10 @@
 ---
-aliases: ["Ingest", "verify-refine ingest", "Wiki Compile-Edit-Refine", "chống mất fact"]
+type: guide
+aliases:
+- Ingest
+- verify-refine ingest
+- Wiki Compile-Edit-Refine
+- chống mất fact
 source_count: 0
 sources: []
 status: evergreen
@@ -8,8 +13,7 @@ summary: Biên dịch 1 nguồn thô → nhiều trang wiki; WiCER = vòng probe
 tags:
 - type/guide
 - domain/dev
-type: guide
-updated: '2026-07-23'
+updated: '2026-10-03'
 ---
 
 # Tool — Ingest & WiCER
@@ -20,7 +24,7 @@ updated: '2026-07-23'
 
 ## 1. Ingest làm gì (khung ngoài)
 
-Biên dịch **1 nguồn thô → NHIỀU trang wiki** liên kết chéo (đúng tinh thần [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]:
+Biên dịch **1 [[Raw sources|nguồn thô]] → NHIỀU trang wiki** liên kết chéo (đúng tinh thần [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]:
 "một nguồn có thể chạm 10–15 trang"). Bốn bước trong `ingest()`:
 
 1. **Idempotency** — `_src_hash()` (SHA1 của body nguồn) so với `.ingest_ledger.json`. Trùng hash → `skipped`
@@ -83,7 +87,7 @@ luận nặng — dồn ngân sách token cho vòng `_synthesize` (biên dịch)
 
 `pinned` được **nhét thẳng vào prompt biên dịch** ở vòng sau (`_synthesize(src, existing, pinned, …)` chuyển
 `pinned` thành các dòng ràng buộc kiểu *"BẮT BUỘC giữ các fact sau: …"*). Nghĩa là ta **không sửa tay trang**,
-mà **thay đổi đề bài** để lần nén sau không rơi đúng fact đó nữa. Đây chính là *constraint injection* — cùng cơ
+mà **thay đổi đề bài** để lần nén sau không rơi đúng fact đó nữa. Đây chính là *[[Tool — Error Book (tự sửa lỗi)|constraint injection]]* — cùng cơ
 chế mà Error Book dùng để chống lỗi lặp (xem §6).
 
 ## 4. Ví dụ chạy (minh hoạ)
@@ -133,7 +137,7 @@ WiCER dựa trên một **paper có thật**, đã tải về `00_Inbox` và ing
 - **WiCER: Wiki-memory Compile, Evaluate, Refine** — Juan M. Huerta (Zinnia Tech Solutions), arXiv **2605.07068**.
   Trang khái niệm đầy đủ từ ingest: [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]. Xác nhận đúng số liệu:
   blind-compile **53–60% catastrophic failure**, 1–2 vòng phục hồi **80%**, giảm **55%** lỗi thảm khốc.
-- **Cảm hứng thuật toán = CEGAR** (Counterexample-Guided Abstraction Refinement) — không phải Chain-of-Verification
+- **Cảm hứng [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] = CEGAR** (Counterexample-Guided Abstraction Refinement) — không phải Chain-of-Verification
   như bản nháp trước đoán. Xem [[CEGAR (Counterexample-Guided Abstraction Refinement)]].
 - **Phát hiện then chốt của paper:** lợi ích đến từ **chẩn đoán CÓ MỤC TIÊU** (+0.95 điểm), **không** phải ghim
   chung chung (+0.16) → xác nhận thiết kế `_diagnose_lost` (chỉ đích danh fact rơi) quan trọng hơn việc pin thô.

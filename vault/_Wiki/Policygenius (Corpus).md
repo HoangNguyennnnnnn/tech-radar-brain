@@ -1,12 +1,15 @@
 ---
+type: concept
 source_count: 2
-sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260507068_WiCER
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-23'
-summary: "Tập hợp 30 bài viết về tài chính, bảo hiểm được dùng làm kịch bản đánh giá hiệu suất Full-context KV cache inference so với RAG."
+updated: '2026-10-03'
+summary: Tập hợp 30 bài viết về tài chính, bảo hiểm được dùng làm kịch bản đánh giá
+  hiệu suất Full-context KV cache inference so với RAG.
 aliases: []
 ---
 
@@ -26,7 +29,7 @@ Trong nghiên cứu về [[WiCER]], Policygenius (Corpus) được sử dụng l
 
 ## Cập nhật [2026-07-23]
 
-Predictive CEGAR là một sự mở rộng của mô hình [[CEGAR (Counterexample-Guided Abstraction Refinement)]] truyền thống, chuyển đổi từ tinh chỉnh phản ứng sang tinh chỉnh chủ động, dựa trên dự đoán. Khái niệm này được giới thiệu trong khuôn khổ [[Streaming Knowledge Compilation]] và thuật toán [[Online WiCER]].
+Predictive CEGAR là một sự mở rộng của mô hình [[CEGAR (Counterexample-Guided Abstraction Refinement)]] truyền thống, chuyển đổi từ tinh chỉnh phản ứng sang tinh chỉnh chủ động, dựa trên dự đoán. Khái niệm này được giới thiệu trong khuôn khổ [[Streaming Knowledge Compilation]] và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Online WiCER]].
 
 **CEGAR truyền thống:**
 Trong [[CEGAR (Counterexample-Guided Abstraction Refinement)]] gốc và thuật toán [[WiCER (Wiki-memory Compile, Evaluate, Refine)]], vòng lặp tinh chỉnh hoạt động theo cách phản ứng:

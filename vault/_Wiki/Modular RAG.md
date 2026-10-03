@@ -1,12 +1,15 @@
 ---
+type: note
 source_count: 3
-sources: ["2026-06-21_SOTA_RAG_Variants_Overview", "2026-07-23_220513147_Matryoshka"]
+sources:
+- 2026-06-21_SOTA_RAG_Variants_Overview
+- 2026-07-23_220513147_Matryoshka
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-07-24'
-summary: "Modular RAG là kiến trúc RAG thế hệ thứ ba, phân rã pipeline tuyến tính thành các module độc lập, linh hoạt như khối LEGO để tối ưu hóa truy xuất."
+updated: '2026-10-03'
+summary: Modular RAG là kiến trúc RAG thế hệ thứ ba, phân rã pipeline tuyến tính thành
+  các module độc lập, linh hoạt như khối LEGO để tối ưu hóa truy xuất.
 aliases: []
 ---
 
@@ -22,7 +25,7 @@ Sự phát triển của RAG được chia thành ba thế hệ chính:
    - Công thức: $y = \text{LLM}([D_q, q])$ trong đó $D_q = \text{top-}k$ chunks dựa trên [[Cosine similarity]].
    - Hạn chế: Hiểu câu hỏi nông cạn (shallow query understanding), nhiễu truy xuất (retrieval noise), pipeline cứng nhắc (rigid pipeline).
 2. **[[Advanced RAG]]**: Tối ưu hóa quá trình truy xuất bằng cách bổ sung tiền xử lý (Pre-retrieval) và hậu xử lý (Post-retrieval).
-   - *Pre-retrieval*: Query Rewriting (RRR) viết lại truy vấn bằng LM nhỏ (như T5-large) kết hợp [[Học tăng cường]] (RL); HyDE tạo tài liệu giả định rồi dùng embedding của nó để truy xuất; Query Expansion mở rộng truy vấn thành nhiều sub-queries.
+   - *Pre-retrieval*: Query Rewriting (RRR) viết lại truy vấn bằng LM nhỏ (như T5-large) kết hợp [[Học tăng cường]] (RL); HyDE tạo tài liệu giả định rồi dùng embedding của nó để truy xuất; Query Expansion [[Query Expansion (RAG)|mở rộng truy vấn]] thành nhiều sub-queries.
    - *Post-retrieval*: Re-ranking (sắp xếp lại kết quả); [[Chunk Compression (RAG)]] loại bỏ token dư thừa (như [[LLMLingua]]); [[Small-to-Big Retrieval]] (truy xuất các chunk nhỏ nhưng cung cấp các chunk lớn hơn cho quá trình sinh).
 3. **Modular RAG**: Kiến trúc dạng LEGO cho phép cấu hình linh hoạt và tái cấu trúc pipeline dễ dàng.
 
@@ -168,4 +171,3 @@ Adaptive Classification
 TrainingInference
 <latexit sha1_base64="eh9hk+peBkdsPY6v+r4rONmxYLY=">AAAB7nicbVBNSwMxEJ2tX7V+VT16CRbBU9kVoR6LXjxWsB/QLiWbZtvQbBKSrFCW/ggvHhTx6u/x5r8x2+5BWx8MPN6bYWZepDgz1ve/vdLG5tb2Tnm3srd/cHhUPT7pGJlqQttEcql7ETaUM0HblllOe0pTnEScdqPpXe53n6g2TIpHO1M0TPBYsJgRbJ3UHUjFU1MZVmt+3V8ArZOgIDUo0BpWvwYjSdKECks4NqYf+MqGGdaWEU7nlUFqqMJkise076jACTVhtjh3ji6cMkKx1K6ERQv190SGE2NmSeQ6E2wnZtXLxf+8fmrjmzBjQqWWCrJcFKccWYny39GIaUosnzmCiWbuVkQmWGNiXUJ5CMHqy+ukc1UP/HrwcF1r3hZxlOEMzuESAmhAE+6hBW0gMIVneIU3T3kv3rv3sWwtecXMKfyB9/kDBrKPWQ==</latexit>
 <latexit sha1_base64="szvlzTDYQEH5M/GSBtp0D9XaTiU=">AAAB/HicbVDLSsNAFL2pr1pf0S7dDBahbkoiguKq6MaFiwr2AW0Ik8m0HTp5MDMRYqi/4saFIm79EHf+jZM2C209MHA4517umePFnEllWd9GaWV1bX2jvFnZ2t7Z3TP3DzoySgShbRLxSPQ8LClnIW0rpjjtxYLiwOO0602uc7/7QIVkUXiv0pg6AR6FbMgIVlpyzeogwGpMMEe39Uc3sy/96Ylr1qyGNQNaJnZBalCg5ZpfAz8iSUBDRTiWsm9bsXIyLBQjnE4rg0TSGJMJHtG+piEOqHSyWfgpOtaKj4aR0C9UaKb+3shwIGUaeHoyjyoXvVz8z+snanjhZCyME0VDMj80TDhSEcqbQD4TlCieaoKJYDorImMsMFG6r4ouwV788jLpnDZsq2HfndWaV0UdZTiEI6iDDefQhBtoQRsIpPAMr/BmPBkvxrvxMR8tGcVOFf7A+PwBd6WT/A==</latexit> <latexit sha1_base64="EDzxxYGdFHE0OT/8r1yzvduiKkY=">AAAB/nicbVDLSsNAFL2pr1pfUXHlZrAIdVOTIiiuim5cuKhgH9CGMJlM26GTBzMToYaCv+LGhSJu/Q53/o2TNgttPTBwOOde7pnjxZxJZVnfRmFpeWV1rbhe2tjc2t4xd/daMkoEoU0S8Uh0PCwpZyFtKqY47cSC4sDjtO2NrjO//UCFZFF4r8YxdQI8CFmfEay05JoHvQCrIcEc3VYe3dS+9E9rkxPXLFtVawq0SOyclCFHwzW/en5EkoCGinAsZde2YuWkWChGOJ2UeomkMSYjPKBdTUMcUOmk0/gTdKwVH/UjoV+o0FT9vZHiQMpx4OnJLKyc9zLxP6+bqP6Fk7IwThQNyexQP+FIRSjrAvlMUKL4WBNMBNNZERligYnSjZV0Cfb8lxdJq1a1rap9d1auX+V1FOEQjqACNpxDHW6gAU0gkMIzvMKb8WS8GO/Gx2y0YOQ7+/AHxucPYdOUcQ==</latexit> <latexit sha1_base64="GlggPMD8z4lB+hiIvM4R0NcwGwo=">AAAB/nicbVDLSsNAFL2pr1pfUXHlZrAIdVMTKSiuim5cuKhgH9CGMJlM26GTBzMToYaCv+LGhSJu/Q53/o2TNgttPTBwOOde7pnjxZxJZVnfRmFpeWV1rbhe2tjc2t4xd/daMkoEoU0S8Uh0PCwpZyFtKqY47cSC4sDjtO2NrjO//UCFZFF4r8YxdQI8CFmfEay05JoHvQCrIcEc3VYe3dS+9E9rkxPXLFtVawq0SOyclCFHwzW/en5EkoCGinAsZde2YuWkWChGOJ2UeomkMSYjPKBdTUMcUOmk0/gTdKwVH/UjoV+o0FT9vZHiQMpx4OnJLKyc9zLxP6+bqP6Fk7IwThQNyexQP+FIRSjrAvlMUKL4WBNMBNNZERligYnSjZV0Cfb8lxdJ66xqW1X7rlauX+V1FOEQjqACNpxDHW6gAU0gkMIzvMKb8WS8GO/Gx2y0YOQ7+/AHxucPZN+Ucw==</latexit> <latexit sha1_base64="tEtInXKd9mqmi/oFctu/VjSe+v0=">AAAB/nicbVDLSsNAFL2pr1pfUXHlZrAIdVMTESyuim5cuKhgH9CGMJlM26GTBzMToYaCv+LGhSJu/Q53/o2TNgttPTBwOOde7pnjxZxJZVnfRmFpeWV1rbhe2tjc2t4xd/daMkoEoU0S8Uh0PCwpZyFtKqY47cSC4sDjtO2NrjO//UCFZFF4r8YxdQI8CFmfEay05JoHvQCrIcEc3VYe3dS+9E9rkxPXLFtVawq0SOyclCFHwzW/en5EkoCGinAsZde2YuWkWChGOJ2UeomkMSYjPKBdTUMcUOmk0/gTdKwVH/UjoV+o0FT9vZHiQMpx4OnJLKyc9zLxP6+bqH7NSVkYJ4qGZHaon3CkIpR1gXwmKFF8rAkmgumsiAyxwETpxkq6BHv+y4ukdVa1rap9d16uX+V1FOEQjqACNlxAHW6gAU0gkMIzvMKb8WS8GO/Gx2y0YOQ7+/AHxucPaveUdw==</latexit> <latexit sha1_base64="dyCsZ/ny7rQzKcXztjElUtg2QPg=">AAAB/3icbVDLSgMxFM3UV62vUcGNm2AR6qZORFRcFd24cFHBPqAdhkwmbUMzmSHJCHXswl9x40IRt/6GO//GTDsLrR4IHM65l3ty/JgzpR3nyyrMzS8sLhWXSyura+sb9uZWU0WJJLRBIh7Jto8V5UzQhmaa03YsKQ59Tlv+8DLzW3dUKhaJWz2KqRvivmA9RrA2kmfvdEOsBwRzeF2591J0Hhyik/GBZ5edqjMB/EtQTsogR92zP7tBRJKQCk04VqqDnFi7KZaaEU7HpW6iaIzJEPdpx1CBQ6rcdJJ/DPeNEsBeJM0TGk7UnxspDpUahb6ZzNKqWS8T//M6ie6duSkTcaKpINNDvYRDHcGsDBgwSYnmI0MwkcxkhWSAJSbaVFYyJaDZL/8lzaMqcqro5r
-

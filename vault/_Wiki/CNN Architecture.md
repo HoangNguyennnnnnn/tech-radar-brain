@@ -1,13 +1,20 @@
 ---
-type: note
+type: concept
 tags:
 - type/note
-sources: []
-updated: '2026-10-01'
+sources:
+- 2026-10-03_Convolutional_neural_network_-_Wikipedia
+updated: '2026-10-03'
 status: draft
-source_count: 0
-aliases: ["Convolutional Neural Network", "ConvNet", "CNN"]
+source_count: 1
+aliases:
+- Convolutional Neural Network
+- ConvNet
+- CNN
+summary: 'Mạng tích chập: convolution + pooling trích đặc trưng không gian phân cấp;
+  các kiến trúc mốc LeNet, AlexNet, VGG, GoogLeNet, ResNet.'
 ---
+
 # CNN Architecture
 
 ## Tổng quan
@@ -40,4 +47,4 @@ Convolutional Neural Network (CNN) là kiến trúc mạng neural chuyên biệt
 
 ## Liên kết
 
-- **Related:** AlexNet, [[Attention Mechanism]], [[Appearance-Based Gaze Estimation]]
+- **Related:** [[AlexNet]], [[Attention Mechanism]], [[Appearance-Based Gaze Estimation]]

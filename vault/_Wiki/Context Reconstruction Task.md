@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Nhiệm vụ huấn luyện trong Latent Context Compilation nhằm đảm bảo Buffer Tokens giữ được độ trung thực cao so với ngữ cảnh gốc."
+updated: '2026-10-03'
+summary: Nhiệm vụ huấn luyện trong Latent Context Compilation nhằm đảm bảo Buffer
+  Tokens giữ được độ trung thực cao so với ngữ cảnh gốc.
 aliases: []
 ---
 
@@ -23,7 +25,7 @@ Trong quá trình tối ưu hóa, mô hình được huấn luyện để có th
 **Tầm quan trọng:**
 *   **Bảo toàn thông tin**: Đảm bảo rằng các chi tiết tinh tế (fine-grained details) và ngữ nghĩa toàn cầu (global semantics) của ngữ cảnh được bảo toàn trong quá trình nén.
 *   **Độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]]**: Là một yếu tố then chốt giúp [[Latent Context Compilation]] đạt được hiệu suất vượt trội trên các tác vụ QA và tóm tắt cụ thể theo ngữ cảnh, nơi việc duy trì thông tin chi tiết là rất quan trọng.
-*   **Một phần của [[Self-aligned optimization strategy]]**: Cùng với việc điều chỉnh bằng các truy vấn ngẫu nhiên không liên quan đến ngữ cảnh, nhiệm vụ này giúp tối ưu hóa quá trình biên dịch mà không cần dữ liệu tổng hợp, đồng thời ngăn ngừa "manifold collapse".
+*   **Một phần của [[Self-aligned optimization strategy]]**: Cùng với việc điều chỉnh bằng các truy vấn ngẫu nhiên không liên quan đến ngữ cảnh, nhiệm vụ này giúp tối ưu hóa quá trình biên dịch mà không cần [[Synthetic Data|dữ liệu tổng hợp]], đồng thời ngăn ngừa "manifold collapse".
 
 ## Liên quan
 - [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]

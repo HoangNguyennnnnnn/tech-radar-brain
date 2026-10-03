@@ -1,4 +1,5 @@
 ---
+type: moc
 aliases:
 - Vòng đời tri thức
 - Knowledge lifecycle
@@ -8,8 +9,7 @@ status: draft
 tags:
 - type/moc
 - project/algorithms
-type: moc
-updated: 2026-07-23
+updated: '2026-10-03'
 ---
 
 # Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)
@@ -80,8 +80,8 @@ Quy tắc 1 dòng: **khớp được chủ đề cũ → cập nhật CHÍNH nó
      Không bao giờ ghi đè mất fact.
 3. **Không khớp** → tạo chủ đề mới (2 lớp).
 
-→ Giống **Update Phase của [[Mem0]]** + **memory evolution của [[A-MEM (Agentic Memory)|A-MEM]]**, nhưng phần "có mất fact không" được
-chốt bằng guard độ-dài (WiCER-lite) thay vì tin LLM tuyệt đối. Nhánh cá nhân: `wiki_update` (bổ sung
+→ Giống **Update Phase của [[Mem0]]** + **[[Tool — Memory Evolution (tổng quan)|memory evolution]] của [[A-MEM (Agentic Memory)|A-MEM]]**, nhưng phần "có mất fact không" được
+chốt bằng guard độ-dài ([[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER]]-lite) thay vì tin LLM tuyệt đối. Nhánh cá nhân: `wiki_update` (bổ sung
 section có ngày, không đè) vs `wiki_save` (ADD) — bộ điều phối `resolve_action()` chọn giúp.
 
 ## 5. Một lĩnh vực quá nhiều tin — có bị nhồi 1 file không? Khi nào tách?

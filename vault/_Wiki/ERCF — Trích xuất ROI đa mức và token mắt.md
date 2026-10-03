@@ -103,7 +103,7 @@ Theo draft, projection và GroupNorm đã có; activation $\phi$ cần xác nh�
 
 ### 8.4. Chia sẻ trọng số giữa hai mắt
 
-**Đặc tả đề xuất:** dùng chung ROI projection và attention parameters cho hai mắt, nhưng giữ embedding hoặc query riêng để phân biệt mắt trái/phải.
+**Đặc tả đề xuất:** dùng chung ROI projection và [[Attention Mechanism|attention]] parameters cho hai mắt, nhưng giữ embedding hoặc query riêng để phân biệt mắt trái/phải.
 
 Lợi ích:
 

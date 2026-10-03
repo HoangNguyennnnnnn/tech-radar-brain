@@ -1,18 +1,26 @@
 ---
+type: concept
 source_count: 10
-sources: ["Retrieval_augmented_generation", "Knowledge_graph", "PageRank", "2026-06-21_SOTA_RAG_Variants_Overview", "2026-05-29_Tim_hieu_ve_GraphRAG_v2", "2026-07-23_260609877_OnlineWiCER-Streaming", "2026-05-29_Tim_hieu_ve_GraphRAG"]
+sources:
+- Retrieval_augmented_generation
+- Knowledge_graph
+- PageRank
+- 2026-06-21_SOTA_RAG_Variants_Overview
+- 2026-05-29_Tim_hieu_ve_GraphRAG_v2
+- 2026-07-23_260609877_OnlineWiCER-Streaming
+- 2026-05-29_Tim_hieu_ve_GraphRAG
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Hệ thống benchmark đầu tiên đánh giá các điều kiện cụ thể mà GraphRAG vượt trội hơn so với RAG truyền thống."
+updated: '2026-10-03'
+summary: Hệ thống benchmark đầu tiên đánh giá các điều kiện cụ thể mà GraphRAG vượt
+  trội hơn so với RAG truyền thống.
 aliases: []
 ---
 
 # GraphRAG-Bench
 
-**GraphRAG-Bench** là hệ thống benchmark đầu tiên được thiết kế để đánh giá toàn diện và xác định các điều kiện cụ thể khi nào [[GraphRAG]] thực sự vượt trội hơn so với vanilla RAG ([[RAG truyền thống]]).
+**GraphRAG-Bench** là hệ thống benchmark đầu tiên được thiết kế để đánh giá toàn diện và xác định các điều kiện cụ thể khi nào [[GraphRAG]] thực sự vượt trội hơn so với [[Naive RAG|vanilla RAG]] ([[RAG truyền thống]]).
 
 Hệ thống benchmark này được đề xuất trong nghiên cứu năm 2026: *"When to use Graphs in RAG"* (arXiv 2506.05690, tác giả Zhishang Xiang et al.).
 

@@ -1,18 +1,20 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Thành phần trong Online WiCER sử dụng regression head để đánh giá giá trị biên của thông tin trước khi ghim vào wiki."
+updated: '2026-10-03'
+summary: Thành phần trong Online WiCER sử dụng regression head để đánh giá giá trị
+  biên của thông tin trước khi ghim vào wiki.
 aliases: []
 ---
 
 # State-aware Marginal Regret Scorer
 
-State-aware Marginal Regret Scorer là một thành phần quan trọng của thuật toán [[Online WiCER]], chịu trách nhiệm đánh giá giá trị biên của các sự kiện/thông tin ứng cử viên để quyết định xem chúng có nên được ghim (pin) vào wiki hay không.
+State-aware Marginal Regret Scorer là một thành phần quan trọng của [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Online WiCER]], chịu trách nhiệm đánh giá giá trị biên của các sự kiện/thông tin ứng cử viên để quyết định xem chúng có nên được ghim (pin) vào wiki hay không.
 
 **Chức năng:**
 *   **Đánh giá giá trị biên:** Scorer này ước tính mức giảm "regret" (tổn thất) dự kiến mà việc ghim một sự kiện/thông tin ứng cử viên cụ thể sẽ mang lại, dựa trên trạng thái hiện tại của wiki (tức là những gì đã được ghim).

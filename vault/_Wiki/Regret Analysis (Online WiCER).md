@@ -1,11 +1,12 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 tags:
 - type/concept
-updated: '2026-09-18'
+updated: '2026-10-03'
 summary: Phương pháp đánh giá hiệu suất hệ thống bằng cách đo lường tổn thất tích
   lũy so với một oracle ngoại tuyến lý tưởng.
 aliases: []
@@ -13,7 +14,7 @@ aliases: []
 
 # Regret Analysis (Online WiCER)
 
-Regret Analysis (Online WiCER) là một phương pháp đánh giá đáng tin cậy được sử dụng trong khuôn khổ [[Streaming Knowledge Compilation]] và thuật toán [[Online WiCER]]. Nó được đề xuất như một thước đo hiệu suất chính xác hơn so với các điểm QA tuyệt đối, đặc biệt khi [[LLM-as-judge confound]] xuất hiện với các sự kiện "post-training facts" (sự kiện sau huấn luyện).
+Regret Analysis (Online WiCER) là một phương pháp đánh giá đáng tin cậy được sử dụng trong khuôn khổ [[Streaming Knowledge Compilation]] và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Online WiCER]]. Nó được đề xuất như một thước đo hiệu suất chính xác hơn so với các điểm QA tuyệt đối, đặc biệt khi [[LLM-as-judge confound]] xuất hiện với các sự kiện "post-training facts" (sự kiện sau huấn luyện).
 
 **Mục tiêu:**
 Đo lường sự khác biệt về hiệu suất giữa thuật toán [[Online WiCER]] (hoặc bất kỳ hệ thống tri thức đã biên dịch nào) và một "offline oracle" (oracle ngoại tuyến) có khả năng nhìn trước hoàn hảo. Mục tiêu của [[Streaming Knowledge Compilation]] là giảm thiểu "cumulative regret" (tổn thất tích lũy) này.

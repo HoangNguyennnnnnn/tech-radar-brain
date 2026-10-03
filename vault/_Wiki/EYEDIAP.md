@@ -1,13 +1,19 @@
 ---
-type: note
+type: entity
 tags:
 - type/note
-sources: []
-updated: '2026-10-01'
+sources:
+- 2026-10-03_EYEDIAP_Idiap
+updated: '2026-10-03'
 status: draft
-source_count: 0
-aliases: ["EYEDIAP Dataset", "Eye-DIAP"]
+source_count: 1
+aliases:
+- EYEDIAP Dataset
+- Eye-DIAP
+summary: Dataset gaze + head pose của Idiap (2014), quay trong lab với RGB và depth,
+  nhiều điều kiện đầu và mục tiêu nhìn.
 ---
+
 # EYEDIAP
 
 ## Tổng quan
@@ -35,7 +41,7 @@ EYEDIAP (EYE Dataset for the Interaction Analysis of People) là một dataset c
 ## Liên kết
 
 - **Sử dụng trong:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
-- **Related:** [[MPIIGaze]], Appearance-Based Gaze Estimation
+- **Related:** [[MPIIGaze]], [[Appearance-Based Gaze Estimation]]
 
 ## Liên quan
 - [[iTracker]]

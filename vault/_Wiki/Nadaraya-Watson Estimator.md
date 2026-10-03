@@ -1,13 +1,16 @@
 ---
+type: note
 source_count: 1
-sources: ["2026-06-21_AI_without_networks"]
+sources:
+- 2026-06-21_AI_without_networks
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-06-22'
-summary: "Nadaraya-Watson Estimator là phương pháp hồi quy phi tham số ước lượng giá trị tại một điểm bằng cách tính trung bình có trọng số của các quan sát."
-aliases: ["Bộ ước lượng Nadaraya-Watson"]
+updated: '2026-10-03'
+summary: Nadaraya-Watson Estimator là phương pháp hồi quy phi tham số ước lượng giá
+  trị tại một điểm bằng cách tính trung bình có trọng số của các quan sát.
+aliases:
+- Bộ ước lượng Nadaraya-Watson
 ---
 
 # Nadaraya-Watson Estimator
@@ -30,7 +33,7 @@ Trong đó:
 - Hilbert Kernel đặc biệt ở chỗ nó **loại bỏ hoàn toàn** tham số $h$, sử dụng kernel dạng lũy thừa $\|x - x_i\|^{-d}$ thay vì Gaussian [6].
 
 ## Mối liên hệ với Deep Learning
-Nadaraya-Watson được coi là tiền thân toán học của **cơ chế Attention (Attention Mechanism)** trong các mô hình [[Transformer (deep learning)|Transformer]] hiện đại [7][8]. Cả hai đều hoạt động theo nguyên lý: tính trọng số dựa trên mức độ tương đồng giữa query và key, rồi tổng hợp các value theo trọng số đó.
+Nadaraya-Watson được coi là tiền thân toán học của **cơ chế [[Attention Mechanism|Attention]] (Attention Mechanism)** trong các mô hình [[Transformer (deep learning)|Transformer]] hiện đại [7][8]. Cả hai đều hoạt động theo nguyên lý: tính trọng số dựa trên mức độ tương đồng giữa query và key, rồi tổng hợp các value theo trọng số đó.
 
 ---
 **Nguồn tham khảo:**

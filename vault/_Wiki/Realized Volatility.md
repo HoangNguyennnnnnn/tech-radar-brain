@@ -1,19 +1,20 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 summary: Thước đo biến động tài sản tài chính dựa trên dữ liệu giá tần số cao, dùng
   làm cơ sở tính toán tín hiệu Abnormal Stock Volatility.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 aliases: []
 ---
 
 # Realized Volatility
 
-Realized Volatility là một khái niệm nền tảng trong tài chính định lượng, được sử dụng để ước tính biến động (volatility) của một tài sản tài chính dựa trên dữ liệu giá tần số cao. Trong ngữ cảnh của [[Streaming Knowledge Compilation]] và thuật toán [[Online WiCER]], nó là cơ sở để tính toán [[Abnormal Stock Volatility]] làm [[Materiality Signal (ϕt)]].
+Realized Volatility là một khái niệm nền tảng trong tài chính định lượng, được sử dụng để ước tính biến động (volatility) của một tài sản tài chính dựa trên dữ liệu giá tần số cao. Trong ngữ cảnh của [[Streaming Knowledge Compilation]] và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Online WiCER]], nó là cơ sở để tính toán [[Abnormal Stock Volatility]] làm [[Materiality Signal (ϕt)]].
 
 **Định nghĩa:**
 Realized Volatility là một thước đo biến động "model-free" (không phụ thuộc mô hình) được tính toán từ dữ liệu giá tần số cao (ví dụ: giá mở, cao, thấp, đóng, khối lượng - OHLCV) trong một khoảng thời gian nhất định. Nó thường được tính bằng cách tổng hợp các bình phương lợi nhuận (squared returns) trong các khoảng thời gian nhỏ hơn trong ngày.

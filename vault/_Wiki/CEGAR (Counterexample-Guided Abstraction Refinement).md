@@ -1,13 +1,17 @@
 ---
+type: concept
 source_count: 2
-sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260507068_WiCER
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-23'
-summary: "Kỹ thuật lặp lại trong kiểm chứng hình thức giúp tinh chỉnh mô hình trừu tượng dựa trên các phản ví dụ giả."
-aliases: ["CEGAR"]
+updated: '2026-10-03'
+summary: Kỹ thuật lặp lại trong kiểm chứng hình thức giúp tinh chỉnh mô hình trừu
+  tượng dựa trên các phản ví dụ giả.
+aliases:
+- CEGAR
 ---
 
 # CEGAR (Counterexample-Guided Abstraction Refinement)
@@ -21,7 +25,7 @@ CEGAR (Counterexample-Guided Abstraction Refinement) là một kỹ thuật lặ
 4.  **Tinh chỉnh (Refinement):** Nếu phản ví dụ là giả, mô hình trừu tượng sẽ được tinh chỉnh để trở nên chính xác hơn, loại bỏ phản ví dụ giả đó. Quá trình này lặp lại cho đến khi không còn phản ví dụ giả nào hoặc đạt được độ chính xác mong muốn.
 
 **Ứng dụng trong AI:**
-Thuật toán [[WiCER]] được lấy cảm hứng trực tiếp từ CEGAR. Trong bối cảnh của [[WiCER]]:
+[[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] [[WiCER]] được lấy cảm hứng trực tiếp từ CEGAR. Trong bối cảnh của [[WiCER]]:
 *   "Mô hình trừu tượng" là wiki đã biên dịch.
 *   "Phản ví dụ" là các truy vấn chẩn đoán mà wiki không thể trả lời chính xác do [[Compilation Gap]].
 *   "Tinh chỉnh" là quá trình [[Fact Pinning]] các sự kiện bị mất để đảm bảo chúng được bảo toàn trong các lần biên dịch tiếp theo, làm cho wiki chính xác hơn.

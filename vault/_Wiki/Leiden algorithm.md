@@ -1,20 +1,22 @@
 ---
+type: concept
 aliases:
 - Leiden
 - Thuật toán Leiden
 source_count: 3
-sources: ["Leiden_algorithm"]
+sources:
+- Leiden_algorithm
 status: review
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Thuật toán phát hiện cộng đồng cải tiến từ Louvain, giúp khắc phục các vấn đề về cấu trúc rời rạc và giới hạn độ phân giải trong mạng lưới."
+updated: '2026-10-03'
+summary: Thuật toán phát hiện cộng đồng cải tiến từ Louvain, giúp khắc phục các vấn
+  đề về cấu trúc rời rạc và giới hạn độ phân giải trong mạng lưới.
 ---
 
 # Leiden algorithm
 
-Thuật toán Leiden là một cải tiến của Louvain algorithm do Traag et al. phát triển tại Đại học Leiden nhằm khắc phục các điểm yếu về cấu trúc cộng đồng rời rạc và giới hạn độ phân giải.
+[[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] Leiden là một cải tiến của Louvain algorithm do Traag et al. phát triển tại Đại học Leiden nhằm khắc phục các điểm yếu về [[Community structure|cấu trúc cộng đồng]] rời rạc và giới hạn độ phân giải.
 
 ## Phương pháp và Cải tiến cốt lõi
 

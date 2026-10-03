@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_251018633_QueryDecomp-Bandit"]
+sources:
+- 2026-07-23_251018633_QueryDecomp-Bandit
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-23'
-summary: "Framework trong Reinforcement Learning giải quyết Exploitation-Exploration Dilemma bằng cách tối ưu hóa lựa chọn giữa các arm có phần thưởng chưa biết."
-aliases: ["MAB"]
+updated: '2026-10-03'
+summary: Framework trong Reinforcement Learning giải quyết Exploitation-Exploration
+  Dilemma bằng cách tối ưu hóa lựa chọn giữa các arm có phần thưởng chưa biết.
+aliases:
+- MAB
 ---
 
 # Multi-Armed Bandit (MAB)
@@ -30,7 +33,7 @@ aliases: ["MAB"]
 *   Mức độ liên quan của một sub-query ban đầu không chắc chắn và niềm tin này được xây dựng với mỗi tài liệu được truy xuất.
 *   Việc lấy mẫu từ một arm không làm thay đổi phân phối cơ bản của arm đó.
 
-**Thuật toán phổ biến:**
+**[[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] phổ biến:**
 Các thuật toán MAB bao gồm [[Thompson Sampling]], UCB (Upper Confidence Bound), ε-greedy, v.v. Chúng cung cấp các chiến lược khác nhau để cân bằng giữa exploration và exploitation.
 
 **Liên quan đến:** [[Exploitation-Exploration Dilemma]], [[Học tăng cường]], [[Bandit Learning and Sub-Query Decomposition for Retrieval]], [[Thompson Sampling]], [[Retrieval Augmented Generation]].

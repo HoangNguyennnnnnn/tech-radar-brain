@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
+sources:
+- 2026-07-23_260609659_LCLM-ContextCompression
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Nhóm các phương pháp giảm bộ nhớ cho KV Cache bằng cách loại bỏ mục nhập hoặc huấn luyện cache nhỏ gọn, dù thường kém hiệu quả hơn nén soft-token."
+updated: '2026-10-03'
+summary: Nhóm các phương pháp giảm bộ nhớ cho KV Cache bằng cách loại bỏ mục nhập
+  hoặc huấn luyện cache nhỏ gọn, dù thường kém hiệu quả hơn nén soft-token.
 aliases: []
 ---
 
@@ -25,7 +27,7 @@ Nén KV Cache là một nhóm các phương pháp nhằm giảm dấu chân bộ
 **Hạn chế được nêu bật bởi nghiên cứu LCLM:**
 *   **Yêu cầu prefill:** Nhiều phương pháp vẫn yêu cầu toàn bộ ngữ cảnh phải được prefill trước khi nén.
 *   **Thời gian và bộ nhớ bổ sung:** Một số phương pháp yêu cầu thời gian hoặc bộ nhớ bổ sung đáng kể ngoài prefill ban đầu.
-*   **Khó tích hợp:** Các phương pháp loại bỏ cache không đồng đều trên các attention head và layer (ví dụ: [[KVzip]]) khó tích hợp với các công cụ suy luận hiện đại như [[vLLM]] hoặc [[SGLang]]. Chúng không thể giảm chiều dài chuỗi của [[KV Cache]] mà thay vào đó chỉ che các vị trí bị loại bỏ trong tính toán attention, làm mất đi lợi ích về bộ nhớ và thông lượng của các engine paged-attention.
+*   **Khó tích hợp:** Các phương pháp loại bỏ cache không đồng đều trên các [[Attention Mechanism|attention]] head và layer (ví dụ: [[KVzip]]) khó tích hợp với các công cụ suy luận hiện đại như [[vLLM]] hoặc [[SGLang]]. Chúng không thể giảm chiều dài chuỗi của [[KV Cache]] mà thay vào đó chỉ che các vị trí bị loại bỏ trong tính toán attention, làm mất đi lợi ích về bộ nhớ và thông lượng của các engine paged-attention.
 *   **Chi phí huấn luyện cao:** Một số phương pháp như [[Cartridges (KV Cache Compression)]] có chi phí huấn luyện đáng kể cho mỗi corpus.
 *   **Prefill dài:** Một số phương pháp yêu cầu các lượt prefill dài gấp hai đến ba lần so với đầu vào gốc.
 

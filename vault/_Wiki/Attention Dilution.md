@@ -1,19 +1,21 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260507068_WiCER"]
+sources:
+- 2026-07-23_260507068_WiCER
 status: draft
 summary: Hiện tượng suy giảm chất lượng phản hồi của LLM khi cơ chế chú ý bị phân
   tán do cửa sổ ngữ cảnh chứa quá nhiều thông tin.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-aliases: ["Pha loãng sự chú ý"]
+updated: '2026-10-03'
+aliases:
+- Pha loãng sự chú ý
 ---
 
 # Attention Dilution
 
-Attention Dilution là một hiện tượng xảy ra trong các [[Large Language Model]] khi cửa sổ ngữ cảnh (context window) chứa quá nhiều thông tin hoặc quá nhiều token. Trong tình huống này, cơ chế chú ý (attention mechanism) của mô hình phải phân bổ sự chú ý của nó trên một lượng lớn dữ liệu, làm cho sự chú ý trở nên "pha loãng" (diluted).
+[[Attention Mechanism|Attention]] Dilution là một hiện tượng xảy ra trong các [[Large Language Model]] khi cửa sổ ngữ cảnh (context window) chứa quá nhiều thông tin hoặc quá nhiều token. Trong tình huống này, cơ chế chú ý (attention mechanism) của mô hình phải phân bổ sự chú ý của nó trên một lượng lớn dữ liệu, làm cho sự chú ý trở nên "pha loãng" (diluted).
 
 **Hậu quả:**
 *   **Giảm khả năng tập trung:** Mô hình gặp khó khăn hơn trong việc xác định và tập trung vào các thông tin quan trọng nhất hoặc liên quan nhất trong ngữ cảnh để tạo ra câu trả lời chính xác.

@@ -1,6 +1,8 @@
 ---
 type: concept
-aliases: ["FGI-Net", "Fusion Global Information Network"]
+aliases:
+- FGI-Net
+- Fusion Global Information Network
 summary: 'Mô hình gaze estimation nhẹ 1.51M tham số / 0.38G FLOPs: CNN (EfficientNet)
   xen kẽ shifting window (Swin) + Res_CBAM; MPIIFaceGaze 3.74°.'
 tags:
@@ -14,13 +16,13 @@ source_count: 1
 
 # FGI-Net (Lightweight Gaze Estimation Model)
 
-**FGI-Net** (Fusion Global Information Network) là mô hình ước lượng hướng nhìn **nhẹ** từ ảnh khuôn mặt, đề xuất trong paper *Lightweight Gaze Estimation Model Via Fusion Global Information* (Zhang Cheng, Yanxia Wang — Chongqing Normal University; [arXiv:2411.18064](https://arxiv.org/abs/2411.18064), 2024). Ý tưởng cốt lõi: **đưa thông tin toàn cục trực tiếp vào CNN** bằng cơ chế shifting window, thay vì chồng nhiều lớp convolution và pooling để gián tiếp nới receptive field. Mô hình chỉ có **1.51M tham số** và **0.38G FLOPs**.
+**FGI-Net** (Fusion Global Information Network) là mô hình ước lượng hướng nhìn **nhẹ** từ ảnh khuôn mặt, đề xuất trong paper *[[Lightweight Gaze Estimation Model Via Fusion Global Information]]* (Zhang Cheng, Yanxia Wang — Chongqing Normal University; [arXiv:2411.18064](https://arxiv.org/abs/2411.18064), 2024). Ý tưởng cốt lõi: **đưa thông tin toàn cục trực tiếp vào CNN** bằng cơ chế shifting window, thay vì chồng nhiều lớp convolution và pooling để gián tiếp nới receptive field. Mô hình chỉ có **1.51M tham số** và **0.38G FLOPs**.
 
 ## 1. Vấn đề và động cơ
 
 - Mô hình gaze estimation độ chính xác cao thường nặng: nhiều tham số, huấn luyện lâu, hội tụ chậm.
 - Chồng convolution + pooling để lấy thông tin toàn cục gây **mất thông tin** ở pooling và tăng tham số.
-- ViT có cảm nhận toàn cục nhờ self-attention nhưng **thiếu inductive bias của CNN**, cần dữ liệu lớn mới vượt CNN → cần kết hợp ưu điểm của cả hai.
+- ViT có cảm nhận toàn cục nhờ [[Attention Mechanism|self-attention]] nhưng **thiếu inductive bias của CNN**, cần dữ liệu lớn mới vượt CNN → cần kết hợp ưu điểm của cả hai.
 - Các mô hình nhẹ trước đó có hạn chế riêng: Dilated-Net dùng dilated convolution để giảm tham số, nhưng dilation rate cao gây mất thông tin và giảm khả năng diễn giải — đặc biệt hại khi chỉ dùng ảnh vùng mắt; FR-Net dùng backbone MobileViT-v3 kèm FFT Residual Block để trích đặc trưng tần số và không gian vùng mắt.
 
 ## 2. Kiến trúc
@@ -32,7 +34,7 @@ source_count: 1
 Mỗi stage xen kẽ hai phần:
 
 - **CNN** (Module 1/2/3) theo cấu trúc khối tương ứng của EfficientNet — trích **đặc trưng cục bộ** hiệu quả.
-- **Shifting window** (Module 4, từ Swin Transformer) — **tương tác thông tin toàn cục**, nới receptive field mà không cần chồng thêm convolution/pooling.
+- **Shifting window** (Module 4, từ Swin [[Transformer (deep learning)|Transformer]]) — **tương tác thông tin toàn cục**, nới receptive field mà không cần chồng thêm convolution/pooling.
 
 Sau Stage 3, feature map đã giảm mẫu **16 lần** với **112 kênh**. Để không tăng đáng kể tham số và FLOPs, dữ liệu được giảm chiều và giảm mẫu trước lần tương tác toàn cục cuối, còn **96 kênh** ở mức giảm mẫu **32 lần**.
 
@@ -71,7 +73,7 @@ Lớp fully connected tăng lên **hai lớp**, lớp ẩn **32** neuron, để 
 | EyeDiap | 12 | 50 | 0.0005 | không decay |
 | RT-Gene | 32 | 50 | 0.0005 | không decay |
 
-- **Protocol đánh giá:** leave-one-out cross-validation cho MPIIFaceGaze, 4-fold cho EyeDiap, 3-fold cho RT-Gene (ba dataset này không tách sẵn train/test).
+- **Protocol đánh giá:** leave-one-out cross-validation cho MPIIFaceGaze, 4-fold cho [[EYEDIAP|EyeDiap]], 3-fold cho RT-Gene (ba dataset này không tách sẵn train/test).
 - **Riêng EyeDiap** (dữ liệu nhỏ, dễ overfit) dùng dropout giảm tuyến tính ở Stage 1/2/3 là **0.09 / 0.06 / 0.03** — tránh overfit đặc trưng mức thấp mà vẫn giữ ngữ nghĩa mức cao.
 
 ## 4. Dataset (Table I của paper)
@@ -104,7 +106,7 @@ ETH-XGaze được thu trong phòng thí nghiệm bằng máy ảnh SLR, 15 đi�
 | GazeCaps | **10.04°** | 5.44° | 6.92° | 4.06° | 2023 |
 | **FGI-Net** | 10.50° | **5.15°** | **6.02°** | **3.74°** | 2024 |
 
-So với GazeCaps (mô hình mới nhất trong bảng), FGI-Net giảm **87.1%** tham số và **79.1%** FLOPs; so với GazeTR giảm **86.7%** tham số, **79.2%** FLOPs, và tốt hơn trên mọi dataset — đặc biệt RT-Gene cải thiện **8%**.
+So với GazeCaps (mô hình mới nhất trong bảng), FGI-Net giảm **87.1%** tham số và **79.1%** FLOPs; so với [[GazeTR]] giảm **86.7%** tham số, **79.2%** FLOPs, và tốt hơn trên mọi dataset — đặc biệt RT-Gene cải thiện **8%**.
 
 ### 5.2. So với mô hình nhẹ (Table III)
 
@@ -150,7 +152,10 @@ Khi đạt độ chính xác tốt nhất trên Gaze360 và EyeDiap, FGI-Net c�
 
 Cùng mục tiêu gaze estimation nhẹ và cùng triết lý kết hợp attention không gian với ngữ cảnh toàn cục như [[ERCF (Eye-ROI Context Fusion)]]. FGI-Net đẩy giới hạn nhẹ xa hơn (1.51M tham số so với khoảng 11.6M của pipeline ResNet-18) bằng cách bỏ backbone ResNet sâu, thay bằng CNN nông xen kẽ khối Swin.
 
-Kết quả nội bộ ghi nhận với mô hình ROI-CA: khoảng 2.86° test và 3.25° validation trên một Proof-of-Concept 3-fold MPIIFaceGaze. **Chưa so sánh được** với con số 3.74° của FGI-Net: khác protocol (FGI-Net dùng leave-one-out 15 người), và theo nguyên tắc ở [[ERCF — Thiết kế thí nghiệm và đánh giá]], kết quả trên fold phát triển không phải bằng chứng test độc lập. (Hai số này đến từ thử nghiệm của dự án, không có trong paper.)
+> [!note] Kết quả nội bộ (thử nghiệm của dự án, không có trong paper)
+> Mô hình ROI-CA: khoảng 2.86° test và 3.25° validation trên một Proof-of-Concept 3-fold MPIIFaceGaze.
+
+Hai số trên **chưa so sánh được** với con số 3.74° của FGI-Net: khác protocol (FGI-Net dùng leave-one-out 15 người), và theo nguyên tắc ở [[ERCF — Thiết kế thí nghiệm và đánh giá]], kết quả trên fold phát triển không phải bằng chứng test độc lập.
 
 ## Liên quan
 - [[iTracker]]

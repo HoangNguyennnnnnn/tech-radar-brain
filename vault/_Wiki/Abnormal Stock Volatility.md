@@ -1,19 +1,21 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 summary: Chỉ báo biến động giá cổ phiếu bất thường dùng làm proxy trong Online WiCER
   để xác định tin tức quan trọng cần đưa vào tri thức của LLM.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-aliases: ["Biến động giá cổ phiếu bất thường"]
+updated: '2026-10-03'
+aliases:
+- Biến động giá cổ phiếu bất thường
 ---
 
 # Abnormal Stock Volatility
 
-Abnormal Stock Volatility là một dạng cụ thể của [[Materiality Signal (ϕt)]] được sử dụng trong lĩnh vực tài chính cho khuôn khổ [[Streaming Knowledge Compilation]] và thuật toán [[Online WiCER]]. Nó đại diện cho sự biến động bất thường của giá cổ phiếu, được coi là một chỉ báo về tầm quan trọng thông tin của các tài liệu tin tức liên quan.
+Abnormal Stock Volatility là một dạng cụ thể của [[Materiality Signal (ϕt)]] được sử dụng trong lĩnh vực tài chính cho khuôn khổ [[Streaming Knowledge Compilation]] và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Online WiCER]]. Nó đại diện cho sự biến động bất thường của giá cổ phiếu, được coi là một chỉ báo về tầm quan trọng thông tin của các tài liệu tin tức liên quan.
 
 **Vai trò trong [[Online WiCER]]:**
 Trong bối cảnh tài chính, Abnormal Stock Volatility được sử dụng làm proxy để dự đoán những tin tức nào sẽ gây ra biến động bất thường và do đó cần được đưa vào wiki của [[Large Language Model|LLM]]. Điều này cho phép "knowledge curation" (quản lý tri thức) chủ động, thay vì chỉ sử dụng tín hiệu NLP để giao dịch.

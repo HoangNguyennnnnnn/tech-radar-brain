@@ -1,12 +1,14 @@
 ---
+type: note
 source_count: 1
-sources: ["2026-06-21_AI_without_networks"]
+sources:
+- 2026-06-21_AI_without_networks
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-06-21'
-summary: "Statistically Consistent Interpolation (SCI) là kỹ thuật hồi quy khớp hoàn hảo dữ liệu huấn luyện nhưng vẫn đảm bảo khả năng khái quát hóa tốt."
+updated: '2026-10-03'
+summary: Statistically Consistent Interpolation (SCI) là kỹ thuật hồi quy khớp hoàn
+  hảo dữ liệu huấn luyện nhưng vẫn đảm bảo khả năng khái quát hóa tốt.
 aliases: []
 ---
 
@@ -17,7 +19,7 @@ aliases: []
 2. **Khái quát hóa tốt (Generalization):** Khi kích thước mẫu $n \to \infty$, sai số dự đoán kỳ vọng hội tụ về giới hạn Bayes tối ưu (excess risk $\to 0$).
 
 ## Tầm quan trọng trong bối cảnh học máy
-Trong lý thuyết học máy cổ điển, việc mô hình khớp hoàn hảo mọi điểm dữ liệu (nội suy) thường bị coi là **overfitting**, dẫn đến khả năng dự đoán kém trên dữ liệu mới. Tuy nhiên, nghiên cứu gần đây về [[Benign Overfitting]] cho thấy rằng các mạng nơ-ron đa tham số (overparameterized) vẫn tổng quát hóa tốt dù khớp hoàn hảo dữ liệu nhiễu.
+Trong lý thuyết [[Traditional Machine Learning|học máy cổ điển]], việc mô hình khớp hoàn hảo mọi điểm dữ liệu (nội suy) thường bị coi là **overfitting**, dẫn đến khả năng dự đoán kém trên dữ liệu mới. Tuy nhiên, nghiên cứu gần đây về [[Benign Overfitting]] cho thấy rằng các mạng nơ-ron đa tham số (overparameterized) vẫn tổng quát hóa tốt dù khớp hoàn hảo dữ liệu nhiễu.
 
 SCI định hình hóa điều kiện toán học chính xác để việc nội suy là "lành tính" mà **không cần mạng nơ-ron phức tạp**.
 

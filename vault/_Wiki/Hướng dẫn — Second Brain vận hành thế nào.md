@@ -1,12 +1,12 @@
 ---
+type: guide
 source_count: 0
 sources: []
 status: evergreen
 tags:
 - type/guide
 - domain/pkm
-type: guide
-updated: '2026-07-21'
+updated: '2026-10-03'
 ---
 
 # Hướng dẫn — Second Brain vận hành thế nào
@@ -29,7 +29,7 @@ updated: '2026-07-21'
 
 ## Ba thao tác cốt lõi
 1. **Capture** → nạp nguồn thô vào `00_Inbox/` (web, file Office/PDF, commit, RSS, meeting).
-2. **Ingest** → AI **phân rã 1 nguồn → NHIỀU trang** concept/entity liên kết chéo, ground link
+2. **[[Tool — Ingest & WiCER|Ingest]]** → AI **phân rã 1 nguồn → NHIỀU trang** concept/entity liên kết chéo, ground link
    vào trang đã có.
 3. **Query / Ask** → đọc `index.md` trước → drill trang liên quan → trả lời **kèm trích nguồn**.
 

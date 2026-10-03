@@ -1,12 +1,14 @@
 ---
+type: note
 source_count: 2
-sources: ["2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
+sources:
+- 2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-07-24'
-summary: "Awesome LLM Knowledge Bases là danh sách tuyển chọn các công cụ và quy trình xây dựng cơ sở tri thức cá nhân được hỗ trợ bởi LLM."
+updated: '2026-10-03'
+summary: Awesome LLM Knowledge Bases là danh sách tuyển chọn các công cụ và quy trình
+  xây dựng cơ sở tri thức cá nhân được hỗ trợ bởi LLM.
 aliases: []
 ---
 
@@ -16,7 +18,7 @@ aliases: []
 
 **Awesome LLM Knowledge Bases** là một danh sách tuyển chọn (curated list) các công cụ và quy trình làm việc (workflows) dành riêng cho việc xây dựng [[Knowledge base|Cơ sở Tri thức]] Cá nhân (Personal Knowledge Bases) được hỗ trợ bởi [[Large Language Model|LLM]], theo định hướng của [[LLM Wiki Pattern by Andrej Karpathy|LLM Wiki Pattern]].
 
-Quy trình chuẩn được hệ thống hóa qua danh sách này bao gồm: **Ingest → Compile → Lint → View → Query → Enhance → Repeat**.
+Quy trình chuẩn được hệ thống hóa qua danh sách này bao gồm: **[[Tool — Ingest & WiCER|Ingest]] → Compile → Lint → View → Query → Enhance → Repeat**.
 
 ## Hệ sinh thái Công cụ (Ecosystem)
 

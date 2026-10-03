@@ -1,18 +1,21 @@
 ---
+type: note
 source_count: 1
-sources: ["2026-06-21_AI_without_networks"]
+sources:
+- 2026-06-21_AI_without_networks
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-07-24'
-summary: "Benign Overfitting là hiện tượng mô hình học máy dù khớp hoàn hảo dữ liệu nhiễu nhưng vẫn đạt khả năng khái quát hóa tốt trên dữ liệu mới."
-aliases: ["Overfitting lành tính"]
+updated: '2026-10-03'
+summary: Benign Overfitting là hiện tượng mô hình học máy dù khớp hoàn hảo dữ liệu
+  nhiễu nhưng vẫn đạt khả năng khái quát hóa tốt trên dữ liệu mới.
+aliases:
+- Overfitting lành tính
 ---
 
 # Benign Overfitting
 
-**Benign Overfitting** (Overfitting lành tính) là một hiện tượng đáng ngạc nhiên trong học máy hiện đại: khi một mô hình có quá nhiều tham số (overparameterized) khớp hoàn hảo mọi điểm dữ liệu huấn luyện — kể cả nhiễu — nhưng vẫn đạt khả năng khái quát hóa (generalization) tốt trên dữ liệu mới [1][2][3].
+**Benign Overfitting** (Overfitting lành tính) là một hiện tượng đáng ngạc nhiên trong [[Machine Learning|học máy]] hiện đại: khi một mô hình có quá nhiều tham số (overparameterized) khớp hoàn hảo mọi điểm dữ liệu huấn luyện — kể cả nhiễu — nhưng vẫn đạt khả năng khái quát hóa (generalization) tốt trên dữ liệu mới [1][2][3].
 
 ## Tại sao đây là điều bất ngờ?
 Trong lý thuyết thống kê cổ điển, hiện tượng overfitting (mô hình "học vẹt" dữ liệu, kể cả nhiễu) luôn được coi là **có hại**, dẫn đến dự đoán kém trên dữ liệu mới (đường cong U-shape giữa bias và variance) [4][5]. Tuy nhiên, thực tiễn từ Deep Learning cho thấy các mạng nơ-ron khổng lồ vẫn tổng quát hóa tốt dù chúng đạt sai số bằng 0 trên tập huấn luyện [1][6].

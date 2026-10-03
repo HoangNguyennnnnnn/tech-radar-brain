@@ -1,15 +1,16 @@
 ---
+type: concept
 aliases:
 - Finance Domain Instantiation
 source_count: 1
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 summary: Ứng dụng thực nghiệm của khung Online WiCER trong miền tài chính để dự báo
   biến động cổ phiếu S&P 500 từ dữ liệu tin tức.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Finance domain instantiation (Online WiCER)
@@ -21,9 +22,9 @@ Trong Finance domain instantiation, tín hiệu mức độ quan trọng $\phi_t
 
 Chỉ số tỷ lệ biến động bất thường được định nghĩa chính thức qua công thức:
 \[ \mathrm{AVR}(k, t) = \frac{\mathrm{RV}_{k,t}}{\mathrm{RV}_t}, \quad V(k, n) = \mathbb{I}[\mathrm{AVR}(k, t) > 2] \]
-với định nghĩa biến động giá cổ phiếu bất thường là biến động lợi nhuận thực tế trong 5 ngày vượt quá 2 lần giá trị trung bình cắt ngang hiện tại trên tất cả các cổ phiếu S&P 500.
+với định nghĩa [[Abnormal Stock Volatility|biến động giá cổ phiếu bất thường]] là biến động lợi nhuận thực tế trong 5 ngày vượt quá 2 lần giá trị trung bình cắt ngang hiện tại trên tất cả các cổ phiếu S&P 500.
 
-Khung làm việc này bổ sung và mở rộng các nghiên cứu nền tảng trước đây trong Finance domain instantiation (Online WiCER), bao gồm [[FinBERT]] (2019) về phân tích cảm xúc tài chính, [[BloombergGPT]] (Wu et al., 2023) về LLM chuyên ngành tài chính, FinAgentBench do Choi et al. giới thiệu năm 2025 cho truy hồi tác tử trong QA tài chính, FinGPT (Yang et al., 2023), và InstructFinGPT (Zhang et al., 2023).
+Khung làm việc này bổ sung và mở rộng các nghiên cứu nền tảng trước đây trong Finance domain instantiation (Online [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER]]), bao gồm [[FinBERT]] (2019) về phân tích cảm xúc tài chính, [[BloombergGPT]] (Wu et al., 2023) về LLM chuyên ngành tài chính, FinAgentBench do Choi et al. giới thiệu năm 2025 cho truy hồi tác tử trong QA tài chính, FinGPT (Yang et al., 2023), và InstructFinGPT (Zhang et al., 2023).
 
 ## Dữ liệu Huấn luyện và Kết quả Đánh giá Định lượng
 Dữ liệu thử nghiệm thu thập $76,130$ bài báo tin tức tài chính từ Finnhub financial news corpus cho 39 công ty hàng đầu thuộc S&P 500 từ tháng 3 năm 2025 đến tháng 5 năm 2026. Tỷ lệ sự kiện biến động tổng thể là $7.2\%$, với mức phân hóa theo ngành cụ thể như sau:

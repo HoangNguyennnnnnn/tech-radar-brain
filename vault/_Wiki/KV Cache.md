@@ -1,23 +1,27 @@
 ---
+type: concept
 source_count: 3
-sources: ["2026-07-23_260507068_WiCER", "2026-07-23_260609877_OnlineWiCER-Streaming", "2026-07-23_260609659_LCLM-ContextCompression"]
+sources:
+- 2026-07-23_260507068_WiCER
+- 2026-07-23_260609877_OnlineWiCER-Streaming
+- 2026-07-23_260609659_LCLM-ContextCompression
 status: draft
 summary: Cơ chế bộ nhớ lưu trữ các cặp Key-Value của token đã xử lý trong LLM để tránh
   tính toán lại, giúp tăng tốc độ suy luận và giảm chi phí.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-aliases: ["Key-Value Cache"]
+updated: '2026-10-03'
+aliases:
+- Key-Value Cache
 ---
 
-Trong kiến trúc của các mô hình ngôn ngữ lớn (LLM), **KV Cache (Key-Value Cache)** là một cơ chế bộ nhớ dùng để lưu trữ các cặp Khóa (Key - K) và Giá trị (Value - V) của các token đã được xử lý trước đó trong một chuỗi. 
+Trong kiến trúc của các [[Large Language Model|mô hình ngôn ngữ lớn]] (LLM), **KV Cache (Key-Value Cache)** là một cơ chế bộ nhớ dùng để lưu trữ các cặp Khóa (Key - K) và Giá trị (Value - V) của các token đã được xử lý trước đó trong một chuỗi. 
 
-Cơ chế này giúp tránh việc phải tính toán lại các phép toán attention cho mỗi token mới trong quá trình tạo sinh (inference/decoding), từ đó tăng tốc độ suy luận và giảm chi phí vận hành.
+Cơ chế này giúp tránh việc phải tính toán lại các phép toán [[Attention Mechanism|attention]] cho mỗi token mới trong quá trình tạo sinh (inference/decoding), từ đó tăng tốc độ suy luận và giảm chi phí vận hành.
 
 ## Cơ chế hoạt động
 
-Trong một mô hình Transformer, mỗi token đầu vào được chuyển đổi thành các vector Query (Q), Key (K) và Value (V). 
+Trong một mô hình [[Transformer (deep learning)|Transformer]], mỗi token đầu vào được chuyển đổi thành các vector Query (Q), Key (K) và Value (V). 
 
 * **Giai đoạn Prefill (Điền trước):** Khi xử lý chuỗi đầu vào ban đầu, mô hình tính toán các vector K và V cho tất cả các token này và lưu chúng vào KV Cache.
 * **Giai đoạn Decoding (Giải mã tuần tự):** Khi mô hình tạo ra từng token tiếp theo:
@@ -37,7 +41,7 @@ Mặc dù mang lại hiệu quả lớn, KV Cache đối mặt với những gi�
 * **Tăng trưởng tuyến tính:** Kích thước của KV Cache tăng tuyến tính với độ dài ngữ cảnh và kích thước batch. Đối với các hệ thống xử lý ngữ cảnh dài, KV Cache trở thành một nút thắt cổ chai cực kỳ nghiêm trọng về dung lượng bộ nhớ GPU và độ trễ truyền tải dữ liệu (I/O).
 * **Hiện tượng [[Attention Dilution]] (Pha loãng chú ý):** Khi quy mô tài liệu tăng lên, hiệu năng của cơ chế full-context KV cache bắt đầu suy giảm do hiện tượng [[Attention Dilution]]. 
   * *Ví dụ thực tế:* Trên tập dữ liệu Policygenius (curated, 30 bài viết, ~67K tokens, chiếm 70% cửa sổ ngữ cảnh 96K), [[Full-context KV cache inference]] vượt trội RAG (4.38 vs 4.08/5) và đạt tốc độ TTFT (Time to First Token) nhanh hơn 7.3×. Tuy nhiên, khi mở rộng quy mô lên 80 tài liệu [[RepLiQA]] thô mỗi chủ đề (55–95K tokens, chiếm 57–99% cửa sổ ngữ cảnh), [[Attention Dilution]] khiến chất lượng của full-context giảm xuống dưới RAG (3.47 vs 3.64).
-* **[[Compilation Gap]] (Khoảng cách biên dịch):** Việc biên dịch mù (blind compilation) [[Raw sources|tài liệu thô]] thành một wiki tĩnh để giảm tải bộ nhớ thường thất bại thảm hại do LLM compiler nén quá đà (2–3× so với mục tiêu), làm mất các sự kiện quan trọng và chỉ đạt điểm số 2.14–2.32 so với 3.47 của tài liệu thô (tỉ lệ lỗi thảm họa lên tới 53–60%). Để giải quyết vấn đề này, các thuật toán như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] đã được phát triển.
+* **[[Compilation Gap]] (Khoảng cách biên dịch):** Việc biên dịch mù (blind compilation) [[Raw sources|tài liệu thô]] thành một wiki tĩnh để giảm tải bộ nhớ thường thất bại thảm hại do LLM compiler nén quá đà (2–3× so với mục tiêu), làm mất các sự kiện quan trọng và chỉ đạt điểm số 2.14–2.32 so với 3.47 của tài liệu thô (tỉ lệ lỗi thảm họa lên tới 53–60%). Để giải quyết vấn đề này, các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] như [[WiCER (Wiki-memory Compile, Evaluate, Refine)]] đã được phát triển.
 
 ---
 
@@ -66,7 +70,7 @@ Mặc dù mang lại hiệu quả lớn, KV Cache đối mặt với những gi�
 ## Bổ sung định lượng từ nguồn
 
 WiCER: Wiki-memory Compile, Evaluate, Refine
-Iterative Knowledge Compilation for LLM Wiki
+Iterative Knowledge Compilation for [[LLM Wiki Pattern by Andrej Karpathy|LLM Wiki]]
 Systems
 Juan M. Huerta
 Zinnia Tech Solutions
@@ -74,55 +78,19 @@ Zinnia Tech Solutions
 Greenwich, CT 06830, USA
 juan.huerta@zinnia.com
 Abstract
-TheLLM Wikipattern—to compile and provide domain knowledge into a persistent
-artifact and serve it to LLMs via KV cache inference—promises context access
-at sub-second latency with zero retrieval failure. Realizing this requires solving
-thecompilation gap: LLM-compilation distilling raw documents into a wiki with-
 out catastrophically discarding critical facts. We characterize this gap across 17
-[[RepLiQA]] domains (6,800 questions): we observe that full-context KV cache infer-
-ence outperforms RAG on curated knowledge (4.38 vs. 4.08/5, 7.3× faster TTFT)
-but degrades below RAG at scale due to [[Attention Dilution]], and blind compilation
 fails entirely (2.14–2.32 vs. 3.46, 53–60% catastrophic failure rate). To address the
-[[Compilation Gap]], we proposeWiCER(Wiki-memory Compile, Evaluate, Refine),
-an iterative algorithm inspired by counterexample-guided abstraction refinement
-(CEGAR) that closes this gap. WiCER evaluates compiled wikis against diagnostic
-probes, identifies dropped facts, and forces their preservation in subsequent compi-
-lations. One to two iterations recover 80% of lost quality (mean 3.24 vs. 3.47 for
-raw full-context across the 15 topics with baselines), reducing catastrophic failures
-by 55% relative. An ablation across all 17 topics confirms that targeted diagnosis
-(+0.95), not generic pinning (+0.16), drives the gains. All code and benchmarks
+([[CEGAR (Counterexample-Guided Abstraction Refinement)|CEGAR]]) that closes this gap. WiCER evaluates compiled wikis against diagnostic
 are released for reproducible research.
 1 Introduction
-A growing class of user-facing AI applications—customer support chatbots, domain-specific assistants
-and systems (e.g., legal, insurance, etc.), interactive knowledge bases—must satisfy two competing
-requirements simultaneously: answers must be grounded in authoritative domain knowledge, and
-response latency must be low enough for real-time conversational interaction. Retrieval-augmented
 generation (RAG) Lewis et al. [2020], Gao et al. [2024] addresses grounding by retrieving relevant
-document chunks at query time, but adds retrieval latency and risks missing relevant context when
 the retriever fails.
-A fundamentally different approach is gaining interest: rather than retrieving fragments at query
-time,compiledomain knowledge into a persistent artifact and let the model reason over the full
-collection. Karpathy’sLLM Wikipattern Karpathy [2026] articulates this vision—a three-layer
-architecture of [[Raw sources]], compiled wiki, and structured schemas, where “knowledge is compiled
-once and then kept current, not re-derived on every query.” Chanet al.formalize the same intuition
 asCache-Augmented Generation(CAG) Chan et al. [2025]: preload all knowledge into the context
 and cache the resulting KV states.
 Preprint.
-arXiv:2605.07068v1  [cs.CL]  8 May 2026
 
-In this paper, we argue thatfull-context KV cache inference is a practical, deployable im-
-plementation of the LLM Wiki pattern. By loading a curated document collection into a
-model’s context window and persisting the KV cache states (e.g., viallama.cpp’s prompt caching
-(–cache-prompt) ggml-org [2024]), every subsequent query is served against the full knowledge
-base with sub-second latency, while minimizing retrieval failure risk and chunk-boundary information
 loss.
-RAG baseline.The alternative embeds queries and retrieves the top- k most relevant document
-chunks, constructing a focused prompt with only the retrieved passages Lewis et al. [2020], Karpukhin
-et al. [2020]. This dramatically reduces per-query token consumption but risks missing relevant
 information when retrieval fails.
-[[Compilation Gap]].[[Full-context KV cache inference]] delivers on the LLM Wiki approach when
-knowledge is pre-compiled: e.g., using the 30 curated articles of the Policygenius corpus (67K tokens,
-70% of the 96K context window), it outperforms RAG (4.38 vs. 4.08/5) with 7.3× faster TTFT
 (Section 4). But the approach breaks at scale: on 80 raw [[RepLiQA]] documents Montero et al. [2024]
 per topic (55–95K tokens, filling 57–99% of the window) across 17 domains, [[Attention Dilution]]
 degrades full-context quality below RAG (3.47 vs. 3.64; Section 5). The natural fix—compiling raw
@@ -279,7 +247,7 @@ TTFT (s)
 35
 40
 45EN-16 macro (%)
-LongBench @ 64k Context
+[[LongBench (Benchmark)|LongBench]] @ 64k Context
 5.2× faster
 Compression Ratio Compression Methods
 4×

@@ -1,13 +1,18 @@
 ---
+type: note
 source_count: 3
-sources: ["https://huggingface.co/datasets/teknium/OpenHermes-2.5", "Vector_database", "2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging"]
+sources:
+- https://huggingface.co/datasets/teknium/OpenHermes-2.5
+- Vector_database
+- 2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-07-24'
-summary: "OpenHermes là tập dữ liệu tổng hợp (Synthetic Data) mang tính lịch sử, giúp huấn luyện các mô hình ngôn ngữ nhỏ đạt hiệu năng cao như mô hình lớn."
-aliases: ["OpenHermes Dataset"]
+updated: '2026-10-03'
+summary: OpenHermes là tập dữ liệu tổng hợp (Synthetic Data) mang tính lịch sử, giúp
+  huấn luyện các mô hình ngôn ngữ nhỏ đạt hiệu năng cao như mô hình lớn.
+aliases:
+- OpenHermes Dataset
 ---
 
 # OpenHermes (Dataset)
@@ -36,6 +41,6 @@ Object Detection là một tác vụ trong lĩnh vực [[Thị giác Máy tính]
 - [[Hugging Face]]
 - [[Hermes Agent]]
 
-OpenHermes (Dataset) (bao gồm OpenHermes-2.5) là tập dữ liệu instruction-tuning và chat quy mô lớn chứa khoảng 1 triệu mẫu, được công bố vào năm 2023 bởi Teknium trên [[Hugging Face]].
+OpenHermes (Dataset) (bao gồm [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan|OpenHermes-2.5]]) là tập dữ liệu instruction-tuning và chat quy mô lớn chứa khoảng 1 triệu mẫu, được công bố vào năm 2023 bởi Teknium trên [[Hugging Face]].
 
 Tập dữ liệu OpenHermes (Dataset) chứa hơn 1 triệu mẫu hướng dẫn và trò chuyện tổng hợp (synthetic), cung cấp nguồn dữ liệu quy mô lớn cho việc huấn luyện [[Large Language Model]].

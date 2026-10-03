@@ -8,7 +8,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-09-23'
+updated: '2026-10-03'
 summary: Tệp log.md lưu giữ nhật ký theo trình tự thời gian về các hoạt động nạp liệu,
   truy vấn và kiểm tra lint trong hệ thống LLM Wiki.
 aliases:
@@ -44,7 +44,7 @@ Tệp `log.md` là một bản ghi theo trình tự thời gian, chỉ thêm và
 
 ## Cập nhật [2026-09-23]
 
-File ghi chép theo dạng tuần tự (append-only) mọi thay đổi, thao tác ingest, cập nhật trang và mâu thuẫn phát sinh trong wiki.
+File ghi chép theo dạng tuần tự (append-only) mọi thay đổi, thao tác [[Tool — Ingest & WiCER|ingest]], cập nhật trang và mâu thuẫn phát sinh trong wiki.
 
 `wiki/log.md` là tệp nhật ký ghi lại toàn bộ lịch sử thay đổi của hệ thống [[LLM Wiki Pattern by Andrej Karpathy]]. Mỗi dòng hoặc khối trong log lưu vết thời gian và chi tiết về các tệp nguồn được nạp, các trang wiki bị ảnh hưởng, cũng như các cảnh báo mâu thuẫn tri thức được phát hiện trong quá trình [[Ba thao tác cốt lõi trong LLM Wiki|Lint]]. File này cung cấp khả năng kiểm toán minh bạch cho toàn bộ hệ thống tri thức.
 

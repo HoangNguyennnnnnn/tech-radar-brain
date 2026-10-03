@@ -8,7 +8,7 @@ summary: Thách thức nén thông tin quá mức khi biên dịch tài liệu t
   gây mất mát dữ liệu và giảm chất lượng phản hồi.
 tags:
 - type/concept
-updated: '2026-09-23'
+updated: '2026-10-03'
 aliases:
 - Information Loss (Compilation)
 ---
@@ -25,7 +25,7 @@ Khi thực hiện biên dịch mù quáng (blind compilation), các trình biên
 *   Tỷ lệ lỗi thảm khốc cao: Dẫn đến tỷ lệ thất bại từ 53% đến 60%.
 
 **Giải pháp:**
-[[WiCER]] được đề xuất như một thuật toán lặp lại để đóng Compilation Gap. [[WiCER]] đánh giá các wiki đã biên dịch, chẩn đoán các sự kiện bị bỏ qua và buộc chúng phải được bảo toàn trong các lần biên dịch tiếp theo thông qua [[Fact Pinning]].
+[[WiCER]] được đề xuất như một [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] lặp lại để đóng Compilation Gap. [[WiCER]] đánh giá các wiki đã biên dịch, chẩn đoán các sự kiện bị bỏ qua và buộc chúng phải được bảo toàn trong các lần biên dịch tiếp theo thông qua [[Fact Pinning]].
 
 **Bối cảnh:**
 Vấn đề này trở nên rõ rệt khi cố gắng triển khai [[Full-context KV cache inference]] ở quy mô lớn, nơi việc tải toàn bộ tài liệu thô vào ngữ cảnh có thể dẫn đến [[Attention Dilution]], và việc biên dịch chúng mà không có cơ chế tinh chỉnh sẽ gây ra mất mát thông tin không thể chấp nhận được.

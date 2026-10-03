@@ -1,13 +1,16 @@
 ---
+type: note
 source_count: 1
-sources: ["2026-06-21_AI_without_networks"]
+sources:
+- 2026-06-21_AI_without_networks
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-07-24'
-summary: "Network-free AI là hướng tiếp cận thay thế mạng nơ-ron hộp đen bằng các phương pháp nội suy dữ liệu minh bạch, không tham số để tăng tính giải thích."
-aliases: ["AI không dùng mạng nơ-ron"]
+updated: '2026-10-03'
+summary: Network-free AI là hướng tiếp cận thay thế mạng nơ-ron hộp đen bằng các phương
+  pháp nội suy dữ liệu minh bạch, không tham số để tăng tính giải thích.
+aliases:
+- AI không dùng mạng nơ-ron
 ---
 
 # Network-free AI
@@ -31,7 +34,7 @@ Phương pháp này loại bỏ hoàn toàn các mạng nơ-ron, thay vào đó 
 
 ## Nền tảng lý thuyết
 - [[Statistically Consistent Interpolation]]: Chứng minh rằng nội suy dữ liệu (kể cả nhiễu) vẫn đạt giới hạn Bayes tối ưu.
-- [[Benign Overfitting]]: Liên hệ chặt chẽ với lý thuyết "overfitting lành tính" trong học máy hiện đại.
+- [[Benign Overfitting]]: Liên hệ chặt chẽ với lý thuyết "overfitting lành tính" trong [[Machine Learning|học máy]] hiện đại.
 
 ## Các kết quả thực nghiệm
 Xem chi tiết tại [[Applications of Network-free AI]]:

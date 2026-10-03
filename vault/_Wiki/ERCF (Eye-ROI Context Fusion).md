@@ -29,7 +29,7 @@ Nội dung được tách rõ thành ba loại:
 - **Đặc tả đề xuất:** chi tiết cần bổ sung để phương pháp có thể triển khai và tái lập; phải đối chiếu với code trước khi đưa vào paper.
 - **Cải tiến nghiên cứu:** các giả thuyết chưa được kiểm chứng, không được trình bày như kết quả đã đạt.
 
-**Khuyến nghị chính:** giữ ERCF hiện tại làm baseline ổn định; ưu tiên cải tiến **hình học ROI và độ bền với sai lệch bbox**, trước khi thêm backbone lớn, nhiều tầng attention hoặc cơ chế phức tạp.
+**Khuyến nghị chính:** giữ ERCF hiện tại làm baseline ổn định; ưu tiên cải tiến **hình học ROI và độ bền với sai lệch bbox**, trước khi thêm backbone lớn, nhiều tầng [[Attention Mechanism|attention]] hoặc cơ chế phức tạp.
 
 **Mỗi ý chỉ nằm ở MỘT trang** — trang này giữ phần tổng quan; chi tiết ở các trang con:
 

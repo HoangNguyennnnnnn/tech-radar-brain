@@ -1,10 +1,10 @@
 ---
+type: moc
 status: evergreen
 tags:
 - domain/pkm
 - type/moc
-type: moc
-updated: 2026-06-20
+updated: '2026-10-03'
 ---
 
 # Bản đồ — Quản lý tri thức
@@ -21,7 +21,7 @@ updated: 2026-06-20
 
 ## Đi sâu LLM-Wiki
 - [[LLM Wiki Pattern by Andrej Karpathy]] — pattern gốc.
-- [[Wiki Compiler]] — cơ chế biên dịch lõi (ingest/query/lint).
+- [[Wiki Compiler]] — cơ chế biên dịch lõi ([[Tool — Ingest & WiCER|ingest]]/query/lint).
 - [[Bản đồ — Kiến trúc kỹ thuật]] — kiến trúc thực tế của dự án (toàn bộ tool, mức hàm/file).
 - [[Tong-quan-ve-MCP-Second-Brain]] — cách MCP nối [[AI Agent]] với "bộ não".
 

@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-06-20_GitHub_-_Egonex-AIUnderstand-Anything_Gr"]
+sources:
+- 2026-06-20_GitHub_-_Egonex-AIUnderstand-Anything_Gr
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Công cụ mã nguồn mở phân tích mã nguồn thành đồ thị tri thức (Knowledge Graph) tương tác, hỗ trợ đa agent và các trợ lý AI dòng lệnh."
+updated: '2026-10-03'
+summary: Công cụ mã nguồn mở phân tích mã nguồn thành đồ thị tri thức (Knowledge Graph)
+  tương tác, hỗ trợ đa agent và các trợ lý AI dòng lệnh.
 aliases: []
 ---
 
@@ -38,7 +40,7 @@ Trình cài đặt sẽ nhân bản kho lưu trữ vào thư mục `~/.understan
 - **Nhà cung cấp mô hình cục bộ:** Hỗ trợ Ollama nhằm đảm bảo tính riêng tư và triển khai cho doanh nghiệp.
 
 ## Giao diện, Tham số và Các Lệnh Tương tác
-Giao diện người dùng thích ứng theo vai trò (Persona-Adaptive UI) điều chỉnh mức độ chi tiết cho lập trình viên junior, quản lý sản phẩm (PM), và người dùng chuyên nghiệp. Các lệnh điều khiển chính bao gồm:
+Giao diện người dùng thích ứng theo vai trò ([[Hồ sơ chủ nhân (persona)|Persona]]-Adaptive UI) điều chỉnh mức độ chi tiết cho lập trình viên junior, quản lý sản phẩm (PM), và người dùng chuyên nghiệp. Các lệnh điều khiển chính bao gồm:
 - `/understand`: Thực thi quét ban đầu (có thể tiêu tốn lượng lớn token trên các dự án lớn). Các lần chạy sau đó mang tính tăng dần (incremental) theo mặc định, chỉ tái phân tích các tệp thay đổi.
 - `/understand-dashboard`: Mở bảng điều khiển web tương tác trực quan hóa đồ thị codebase được mã hóa màu và có thể tìm kiếm.
 - `/understand-knowledge`: Phân tích các [[LLM Wiki]] để trích xuất wikilinks và danh mục từ các tệp `index.md`.

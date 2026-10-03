@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - Embeddings
 - EmbeddingGemma
@@ -13,8 +14,7 @@ summary: Biến chữ → vector 768 chiều (toạ độ ý nghĩa) bằng Embe
 tags:
 - type/concept
 - project/algorithms
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Thuật toán — Embeddings (EmbeddingGemma)
@@ -27,7 +27,7 @@ kỹ thuật quan trọng (dễ sai).
 ## 1. Vector "ý nghĩa" là gì
 
 Một model đọc câu và trả **dãy 768 số**: đặt câu vào một điểm trên "bản đồ nghĩa" khổng lồ. **Gần nghĩa ⇒ gần
-nhau** ([[Cosine similarity|cosine]] cao). Nhờ vậy "mô hình chú ý" và "attention mechanism" nằm cạnh nhau dù khác mặt chữ — điều mà
+nhau** ([[Cosine similarity|cosine]] cao). Nhờ vậy "mô hình chú ý" và "[[Attention Mechanism|attention mechanism]]" nằm cạnh nhau dù khác mặt chữ — điều mà
 [[Thuật toán — BM25|BM25]] (khớp chữ) không làm được.
 
 ## 2. Cách EmbeddingGemma tạo vector câu (3 bước bên trong)

@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - Multi-hop
 - Multihop
@@ -13,8 +14,7 @@ summary: 'Câu bắc cầu A→B→C: đi theo wikilink qua nhiều trang (searc
 tags:
 - type/concept
 - project/algorithms
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Thuật toán — Multi-hop & Bandit
@@ -44,7 +44,7 @@ dừng khi:  đủ (≥4)  /  hết budget Tmax=15  /  patience=3 bước không
 
 - **search-first vs browse-first:** câu có tên riêng thì bắt đầu từ tìm kiếm; câu mở ("tổng quan…") thì đọc
   `index.md` trước để lấy bản đồ rồi mới đi.
-- **sufficiency (`_judge_answerable` ngưỡng ≥ 4):** dừng sớm khi đã đủ — khỏi đọc thừa. (Cùng hàm với WiCER
+- **sufficiency (`_judge_answerable` ngưỡng ≥ 4):** dừng sớm khi đã đủ — khỏi đọc thừa. (Cùng hàm với [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER]]
   nhưng truyền `on_parse_fail=1` → LLM trả rác thì coi là **chưa đủ**, cứ đi tiếp, không dừng nhầm.)
 - **patience & Tmax:** hai phanh chống lang thang vô hạn khi không có LLM hoặc câu không có lời giải.
 
@@ -93,7 +93,7 @@ trả `steps`/`strategy`). Trước đây chỉ có ở CLI `sb wiki ask --multi
 - **Multi-armed bandit / UCB1** — Auer, Cesa-Bianchi, Fischer, *"Finite-time Analysis of the Multiarmed Bandit
   Problem"* (2002): nền của công thức UCB (khai thác ↔ khám phá).
 - **[[PageRank]]/relevance** cho `rel` xem [[Thuật toán — Graph Boost (PPR)]].
-- **Paper THẬT (đã ingest):** `arXiv 2510.18633` = *"Query Decomposition for RAG: Balancing Exploration-Exploitation"*
+- **Paper THẬT (đã [[Tool — Ingest & WiCER|ingest]]):** `arXiv 2510.18633` = *"Query Decomposition for RAG: Balancing Exploration-Exploitation"*
   (bandit frontier) và `2605.25480` = *"Retrieval as Reasoning: Self-Evolving Agent-Native Retrieval via [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]"*
   (compositional multi-hop) — **cả hai CÓ THẬT trên arXiv**, đã tải về `00_Inbox` và ingest. Trang bám **mã nguồn
   thật** (`_traverse`, `_bandit_pick`) + UCB1 + hai paper trên. *(Bản nháp trước gọi chúng "future-dated" — SAI.)*

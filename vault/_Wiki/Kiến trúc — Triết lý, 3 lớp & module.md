@@ -1,12 +1,12 @@
 ---
+type: guide
 source_count: 0
 sources: []
 status: evergreen
 tags:
 - type/guide
 - domain/dev
-type: guide
-updated: 2026-06-21
+updated: '2026-10-03'
 ---
 
 # Kiến trúc — Triết lý, 3 lớp & module
@@ -31,7 +31,7 @@ updated: 2026-06-21
 | **Schema/meta** | `_Wiki/_meta/` | Người + AI | một phần tracked |
 
 `_meta/` chứa: `index.md` (catalog), `log.md` (lịch sử append-only), `_SCHEMA.md` (hợp đồng),
-`.ingest_ledger.json` (chống ingest lại), `.embcache.json` (cache vector).
+`.ingest_ledger.json` (chống [[Tool — Ingest & WiCER|ingest]] lại), `.embcache.json` (cache vector).
 
 ## 3. Bản đồ module (`tools/secondbrain/`, import là `secondbrain`)
 | File | Vai trò |

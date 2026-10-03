@@ -1,13 +1,14 @@
 ---
+type: guide
 source_count: 1
-sources: ["2026-06-21"]
+sources:
+- '2026-06-21'
 status: evergreen
 tags:
 - type/guide
 - domain/dev
 - case
-type: guide
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Case 4 — NOOP (tránh trùng lặp)
@@ -28,7 +29,7 @@ resolve_action (nội dung 'GraphRAG dùng cho QA doanh nghiệp.' đã có sẵ
 ```
 
 ## Hai lớp NOOP
-1. **Mức nguồn** (Idempotency gate): `_src_hash` + ledger → nguồn không đổi thì cả ingest bị skip.
+1. **Mức nguồn** (Idempotency gate): `_src_hash` + ledger → nguồn không đổi thì cả [[Tool — Ingest & WiCER|ingest]] bị skip.
 2. **Mức khái niệm** (`resolve_action`): từng trang ứng viên trùng nội dung → noop.
 
 ## Hàm & file

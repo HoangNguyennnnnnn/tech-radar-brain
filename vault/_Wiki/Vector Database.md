@@ -1,16 +1,19 @@
 ---
+type: concept
 aliases:
 - Vector DB
 - Vector Database
 - Cơ sở dữ liệu vector
 source_count: 4
-sources: ["Vector_database", "2026-05-29_Tim_hieu_ve_GraphRAG_v2"]
+sources:
+- Vector_database
+- 2026-05-29_Tim_hieu_ve_GraphRAG_v2
 status: review
 tags:
 - type/concept
-type: concept
-updated: '2026-07-26'
-summary: "Hệ thống quản lý cơ sở dữ liệu chuyên dụng để lưu trữ, lập chỉ mục và truy xuất các embedding trong không gian vector đa chiều."
+updated: '2026-10-03'
+summary: Hệ thống quản lý cơ sở dữ liệu chuyên dụng để lưu trữ, lập chỉ mục và truy
+  xuất các embedding trong không gian vector đa chiều.
 ---
 
 # Vector Database
@@ -18,7 +21,7 @@ summary: "Hệ thống quản lý cơ sở dữ liệu chuyên dụng để lưu
 Hệ thống quản lý cơ sở dữ liệu chuyên dụng để lưu trữ, lập chỉ mục và truy xuất các embedding trong không gian vector đa chiều.
 
 ## Phương pháp và Thuật toán Truy xuất
-Vector Database (còn được gọi là cơ sở dữ liệu vector) là hệ thống chuyên dụng đóng vai trò lưu trữ và truy xuất các embedding dữ liệu trong không gian vector. Để thực hiện các phép [[Semantic Search|tìm kiếm ngữ nghĩa]] hiệu quả trên tập dữ liệu lớn, các hệ thống Vector database thường triển khai các thuật toán [[Approximate Nearest Neighbor]] nhằm tối ưu hóa tốc độ tìm kiếm thay vì duyệt toàn bộ không gian (exhaustive search). 
+Vector Database (còn được gọi là cơ sở dữ liệu vector) là hệ thống chuyên dụng đóng vai trò lưu trữ và truy xuất các embedding dữ liệu trong không gian vector. Để thực hiện các phép [[Semantic Search|tìm kiếm ngữ nghĩa]] hiệu quả trên tập dữ liệu lớn, các hệ thống Vector database thường triển khai các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Approximate Nearest Neighbor]] nhằm tối ưu hóa tốc độ tìm kiếm thay vì duyệt toàn bộ không gian (exhaustive search). 
 
 Trong hệ sinh thái kỹ thuật hiện đại, các công cụ này phối hợp chặt chẽ với Vector Database, Vector Database, Vector Database, [[Embedding Cache]], và các cấu trúc [[Index (wiki-index.md)]] để duy trì hiệu năng cao cho các tác vụ [[Semantic Search]], [[Similarity Search]], và [[Multi-modal Search]].
 

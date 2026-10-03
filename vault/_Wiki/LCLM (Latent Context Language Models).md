@@ -6,13 +6,14 @@ aliases:
 - LCLM 0.6B-4B
 - Latent Context Language Models (LCLMs)
 source_count: 1
-sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
+sources:
+- 2026-07-23_260609659_LCLM-ContextCompression
 status: draft
 summary: Họ mô hình sử dụng kiến trúc encoder-decoder để nén văn bản với tỷ lệ cao,
   giúp giảm đáng kể thời gian sinh token đầu tiên (TTFT).
 tags:
 - type/concept
-updated: '2026-09-19'
+updated: '2026-10-03'
 ---
 
 # LCLM (Latent Context Language Models)
@@ -22,7 +23,7 @@ Mô hình ngôn ngữ ngữ cảnh tiềm ẩn (LCLM (Latent Context Language Mo
 ## Kiến trúc và Phương pháp Nén Ngữ Cảnh Tiềm Ẩn
 Họ mô hình LCLM được huấn luyện tiền liên tục liên tục (continual pre-training) trên hơn $350\mathrm{B}$ token với các tỷ lệ nén $1:4$, $1:8$, và $1:16$ (tương ứng với việc loại bỏ $93.75\%$ token đầu vào ở tỷ lệ $16\times$ và $87.5\%$ ở tỷ lệ $8\times$). Qwen3-0.6B được sử dụng làm kiến trúc nền tảng cho cả encoder và decoder. Trong các thí nghiệm chính, hệ thống sử dụng Qwen3-Embedding-0.6B làm encoder và [[Qwen3-4B-Instruct-2507]] làm decoder.
 
-Quá trình tìm kiếm kiến trúc (architecture search) chỉ ra rằng cấu hình tối ưu ở quy mô lớn sử dụng cửa sổ encoder $W = 1024$, cơ chế mặt nạ nhân quả (causal masking) thay vì chú ý hai chiều (bidirectional attention) do đạt mất mát tiền huấn luyện thấp hơn, cùng với bộ điều hợp MLP (MLP-only adapter) giúp giảm thiểu khối lượng tính toán nhưng vẫn vượt trội so với adapter dựa trên cơ chế attention. Đối với toán tử gộp (pooling operator), phép gộp trung bình (mean pooling) chiếm ưu thế nhỏ ở tỷ lệ nén $16\times$, trong khi phép nối (concat pooling) duy trì biểu diễn đầy đủ từng token bằng cách ghép các trạng thái ẩn encoder liên tiếp thành vector chiều $N d_{enc}$ và vượt trội hơn một chút ở tỷ lệ nén $4\times$.
+Quá trình tìm kiếm kiến trúc (architecture search) chỉ ra rằng cấu hình tối ưu ở quy mô lớn sử dụng cửa sổ encoder $W = 1024$, cơ chế mặt nạ nhân quả (causal masking) thay vì chú ý hai chiều (bidirectional [[Attention Mechanism|attention]]) do đạt mất mát tiền huấn luyện thấp hơn, cùng với bộ điều hợp MLP (MLP-only adapter) giúp giảm thiểu khối lượng tính toán nhưng vẫn vượt trội so với adapter dựa trên cơ chế attention. Đối với toán tử gộp (pooling operator), phép gộp trung bình (mean pooling) chiếm ưu thế nhỏ ở tỷ lệ nén $16\times$, trong khi phép nối (concat pooling) duy trì biểu diễn đầy đủ từng token bằng cách ghép các trạng thái ẩn encoder liên tiếp thành vector chiều $N d_{enc}$ và vượt trội hơn một chút ở tỷ lệ nén $4\times$.
 
 Cấu hình chi tiết của các giai đoạn huấn luyện (Stages 0–3) tuân thủ các thông số sau:
 - **Tốc độ học tối đa (Peak LR)**: Encoder ở Stage 1 là $6.0\times 10^{-5}$, Stage 2 là $6.0\times 10^{-5}$, Stage 3 là $3.0\times 10^{-5}$. Adapter ở Stage 0 là $1.0\times 10^{-3}$, Stage 1 là $6.0\times 10^{-5}$, Stage 2 là $6.0\times 10^{-5}$, Stage 3 là $3.0\times 10^{-5}$. LLM ở Stage 2 là $1.0\times 10^{-5}$ và Stage 3 là $3.0\times 10^{-5}$.

@@ -1,21 +1,22 @@
 ---
+type: concept
 aliases:
 - Non-neural artificial intelligence
 - Non-neuronal algorithmic rule
 source_count: 1
-sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr"]
+sources:
+- 2026-06-21_Artificial_Intelligence_Breaking_Away_fr
 status: draft
 summary: Khảo sát các phương pháp AI phi mạng neural tập trung vào tính giải thích
   được và hiệu quả tài nguyên thay vì các mô hình deep learning.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Non-neural Network AI and Alternative Approaches
 
-Khảo sát tổng quan về các phương pháp và thuật toán trí tuệ nhân tạo phi mạng neural (xuất bản ngày 11.01.2024, thời gian đọc ước tính 15 phút), tập trung vào tính giải thích được, tài nguyên tính toán thấp và các mô hình thay thế Neural (deep learning).
+Khảo sát tổng quan về các phương pháp và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] trí tuệ nhân tạo phi mạng neural (xuất bản ngày 11.01.2024, thời gian đọc ước tính 15 phút), tập trung vào tính giải thích được, tài nguyên tính toán thấp và các mô hình thay thế Neural (deep learning).
 
 ## Cơ chế và Các Phương pháp Phi Mạng Neural
 
@@ -40,7 +41,7 @@ Các thuật toán phi mạng neural phổ biến (`non-neuronal algorithmic rul
 
 Các ứng dụng dữ liệu phi mạng neural (`non-neural data applications`) bao gồm nhận diện hình ảnh, xử lý ngôn ngữ tự nhiên và phát hiện gian lận. Trong xử lý ngôn ngữ tự nhiên, các thuật toán dựa trên phương pháp thống kê và chuẩn ngữ pháp (`statistical method acting and lingual normal`) thực hiện việc phân tích và thấu hiểu thông tin văn bản. Việc loại bỏ các mật khẩu được niêm phong khỏi tâm lý học chiều sâu (depth psychology) giúp cải thiện độ chính xác và hiệu quả của các chương trình thuật toán thu gom (`motorcar pick up algorithmic program`).
 
-So với mạng neural — vốn là một dạng mô phỏng học máy lấy cảm hứng từ não bộ con người bao gồm các lớp nút phức tạp — các mô hình phi mạng neural mang lại nhiều lợi thế rõ rệt về mặt vận hành:
+So với mạng neural — vốn là một dạng mô phỏng [[Machine Learning|học máy]] lấy cảm hứng từ não bộ con người bao gồm các lớp nút phức tạp — các mô hình phi mạng neural mang lại nhiều lợi thế rõ rệt về mặt vận hành:
 
 * **Tính giải thích**: Các mô hình phi mạng neural có tính giải thích cao hơn và đòi hỏi ít tài nguyên tính toán cũng như thông tin chuẩn bị hơn so với mạng điện tử neural.
 * **Hạn chế xử lý dữ liệu phi cấu trúc**: Mặc dù có thể gặp hạn chế khi xử lý thông tin phi cấu trúc như hình ảnh (`tropes`) hoặc ngôn ngữ tự nhiên thông thường (`rude linguistic communication`), chúng lại vượt trội trong các kịch bản điểm dữ liệu tích hợp nơi tính minh bạch và khả năng giải thích đóng vai trò tối quan trọng.

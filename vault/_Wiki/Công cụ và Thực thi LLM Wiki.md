@@ -1,17 +1,18 @@
 ---
+type: concept
 aliases:
 - LLM Wiki Tools and Workflows
 - Thực thi LLM Wiki
 - Tooling Ecosystem for LLM Wiki
 source_count: 1
-sources: ["2026-06-20_gist_LLM_Wiki_2"]
+sources:
+- 2026-06-20_gist_LLM_Wiki_2
 status: draft
 summary: Tổng hợp công cụ, phần mở rộng như Obsidian và quy trình vận hành hệ thống
   tri thức LLM Wiki.
 tags:
 - type/concept
-type: concept
-updated: '2026-09-18'
+updated: '2026-10-03'
 ---
 
 # Công cụ và Thực thi LLM Wiki
@@ -40,7 +41,7 @@ Vào ngày 2026-04-04, nhiều người dùng trong cộng đồng [[Personal Kn
 - **logancautrell**: Thiết lập quy trình quản lý tri thức kết hợp giữa trình biên soạn Zed code và [[Obsidian (software)|Obsidian]].
 
 ## Thách thức Kỹ thuật và Giải pháp
-- **Xử lý hình ảnh trong LLM**: Mô hình ngôn ngữ lớn (LLM) không thể đọc trực tiếp tài liệu Markdown chứa hình ảnh chèn sẵn (inline images) trong một lượt đơn (single pass), đòi hỏi văn bản phải được xử lý trước khi xem xét các hình ảnh được tham chiếu. Để khắc phục, jamesalmeida (2026-04-04) đề xuất tạo trước các mô tả hình ảnh chi tiết (detailed image descriptions) cho LLM, giúp mô hình đọc ngữ cảnh văn bản và thị giác trong cùng một lượt.
+- **Xử lý hình ảnh trong LLM**: [[Large Language Model|Mô hình ngôn ngữ lớn]] (LLM) không thể đọc trực tiếp tài liệu Markdown chứa hình ảnh chèn sẵn (inline images) trong một lượt đơn (single pass), đòi hỏi văn bản phải được xử lý trước khi xem xét các hình ảnh được tham chiếu. Để khắc phục, jamesalmeida (2026-04-04) đề xuất tạo trước các mô tả hình ảnh chi tiết (detailed image descriptions) cho LLM, giúp mô hình đọc ngữ cảnh văn bản và thị giác trong cùng một lượt.
 - **Độ tin cậy của đầu ra cấu trúc**: Gemini thường xuyên thất bại khi sinh đầu ra cấu trúc (structured output), dẫn đến việc phải chuyển đổi từ cơ chế bắt buộc schema của Genkit sang phương pháp phân tích JSON thủ công (manual JSON parsing).
 
 ## Liên quan

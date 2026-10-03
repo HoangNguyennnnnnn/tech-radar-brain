@@ -1,12 +1,14 @@
 ---
+type: guide
 source_count: 2
-sources: ["2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg", "2026-06-20_gist_LLM_Wiki_2"]
+sources:
+- 2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg
+- 2026-06-20_gist_LLM_Wiki_2
 status: evergreen
 tags:
 - type/guide
 - domain/dev
-type: guide
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Tool — Lint & Hygiene
@@ -52,6 +54,6 @@ Các công cụ tiêu biểu trong danh mục này bao gồm:
 - **`markdown-link-check`**: Quét và kiểm tra toàn bộ các siêu liên kết trong tệp Markdown nhằm phát hiện liên kết chết.
 - **`Vale`**: Trợ lý kiểm tra văn phong (prose linter) mang phong cách kiểm tra mã nguồn vào văn bản tự nhiên, hỗ trợ thiết lập quy tắc tùy chỉnh.
 
-Việc duy trì vệ sinh dữ liệu thông qua các công cụ này giúp đảm bảo hệ thống [[LLM Wiki Pattern by Andrej Karpathy]] luôn sạch sẽ, tối ưu hóa hiệu suất cho [[AI Agent]] và các thuật toán tìm kiếm.
+Việc duy trì vệ sinh dữ liệu thông qua các công cụ này giúp đảm bảo hệ thống [[LLM Wiki Pattern by Andrej Karpathy]] luôn sạch sẽ, tối ưu hóa hiệu suất cho [[AI Agent]] và các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] tìm kiếm.
 
 Thao tác kiểm tra sức khỏe giúp LLM phát hiện mâu thuẫn, thông tin lỗi thời và trang mồ côi trong wiki.

@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - BM25
 - Okapi BM25
@@ -9,8 +10,7 @@ summary: 'Hàm xếp hạng lexical kinh điển: đếm từ khoá có bù (idf
 tags:
 - type/concept
 - project/algorithms
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Thuật toán — BM25
@@ -23,9 +23,9 @@ với [[Cosine similarity|cosine]]. Trang này giải thích **từng thành ph�
 
 Một thủ thư chấm "bài này hợp câu hỏi tới đâu" theo **3 quy tắc**, và BM25 chính là 3 quy tắc đó viết thành số:
 
-1. **Từ hiếm quý hơn từ nhan nhản.** "Transformer" xuất hiện ở 5/100 trang thì đáng giá; "của" xuất hiện
+1. **Từ hiếm quý hơn từ nhan nhản.** "[[Transformer (deep learning)|Transformer]]" xuất hiện ở 5/100 trang thì đáng giá; "của" xuất hiện
    ở 98/100 trang thì gần như vô nghĩa để phân biệt. → thành phần **idf**.
-2. **Lặp nhiều thì bão hoà.** Bài nhắc "attention" 10 lần không đáng gấp 10 lần bài nhắc 1 lần — sau vài lần
+2. **Lặp nhiều thì bão hoà.** Bài nhắc "[[Attention Mechanism|attention]]" 10 lần không đáng gấp 10 lần bài nhắc 1 lần — sau vài lần
    thì thêm cũng chẳng thêm bao nhiêu tin. → tham số **k1**.
 3. **Bài dài dễ trúng từ một cách tình cờ** → phải phạt. → tham số **b**.
 

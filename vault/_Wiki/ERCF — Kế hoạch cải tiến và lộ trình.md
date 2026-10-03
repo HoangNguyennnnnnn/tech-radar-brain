@@ -44,7 +44,7 @@ Thời gian dưới đây là khung công việc; thời gian chạy phụ thu�
 
 ### Quy tắc dừng
 
-- Nếu ROI không giúp: kiểm tra mapping tọa độ và feature quality trước khi thêm attention.
+- Nếu ROI không giúp: kiểm tra mapping tọa độ và feature quality trước khi thêm [[Attention Mechanism|attention]].
 - Nếu conditioning không giúp: không cố giữ nó chỉ vì tên phương pháp.
 - Nếu geometry không giúp: loại bỏ để giữ mô hình gọn.
 - Nếu jitter giúp bbox nhiễu nhưng làm bbox sạch tệ hơn: trình bày trade-off, không chọn một mặt kết quả.

@@ -1,4 +1,5 @@
 ---
+type: guide
 source_count: 0
 sources: []
 status: evergreen
@@ -6,8 +7,7 @@ tags:
 - type/guide
 - domain/dev
 - case
-type: guide
-updated: '2026-06-22'
+updated: '2026-10-03'
 ---
 
 # Case 7 — Evolve (tự nối láng giềng)
@@ -25,7 +25,7 @@ Sau khi viết/cập nhật 1 trang, có thể tồn tại các trang **rất gi
 - 0 [[Large Language Model|LLM]] (chỉ [[Cosine similarity|cosine]]). Offline/no-model → trả `[]`.
 
 ## Hiệu ứng
-Graph **tự dày lên** mỗi lần ingest mà không cần con người — backlinks + đồ thị [[Obsidian (software)|Obsidian]] phong phú dần.
+Graph **tự dày lên** mỗi lần [[Tool — Ingest & WiCER|ingest]] mà không cần con người — backlinks + đồ thị [[Obsidian (software)|Obsidian]] phong phú dần.
 
 ## Ví dụ thật (demo, dùng embedding thật)
 ```

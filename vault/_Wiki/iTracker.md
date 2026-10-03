@@ -1,12 +1,13 @@
 ---
-type: note
+type: "entity"
 tags:
 - type/note
-sources: []
+sources: ["2026-10-03_arxiv_160605814_Eye_Tracking_for_Everyone", "2026-10-03_AlexNet_-_Wikipedia", "2026-10-03_arxiv_161108860_Its_Written_All_Over_Your_Face"]
 updated: '2026-10-03'
 status: draft
-source_count: 0
+source_count: 3
 aliases: ["iTracker model", "GazeCapture iTracker"]
+summary: "Mô hình gaze nhiều luồng (2 mắt, mặt, face grid) trên dataset GazeCapture, dự đoán điểm nhìn trên màn hình di động."
 ---
 # iTracker
 
@@ -46,7 +47,7 @@ iTracker là mô hình **appearance-based gaze estimation** sử dụng deep lea
 | **Input** | 4 streams (eyes + face + grid) | Single full face |
 | **Backbone** | [[AlexNet]] | CNN + Spatial Weights |
 | **Complexity** | Nhiều CNN branches | Đơn giản hơn |
-| **Performance** | Competitive | Tốt hơn (↓14-28% error) |
+| **Performance** | Competitive | Tốt hơn (↓14.3% lỗi trên MPIIGaze, ↓27.7% trên EYEDIAP) |
 
 ## Đóng góp
 

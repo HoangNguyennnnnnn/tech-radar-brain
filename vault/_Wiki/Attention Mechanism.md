@@ -1,13 +1,21 @@
 ---
-type: note
+type: concept
 tags:
 - type/note
-sources: []
-updated: '2026-10-01'
+sources:
+- 2026-10-03_Attention_machine_learning_-_Wikipedia
+- 2026-10-03_arxiv_161108860_Its_Written_All_Over_Your_Face
+updated: '2026-10-03'
 status: draft
-source_count: 0
-aliases: ["Attention", "Self-Attention", "Spatial Attention"]
+source_count: 2
+aliases:
+- Attention
+- Self-Attention
+- Spatial Attention
+summary: 'Cơ chế cho mạng tập trung có chọn lọc vào phần quan trọng của input: spatial,
+  channel, self- và cross-attention.'
 ---
+
 # Attention Mechanism
 
 ## Tổng quan
@@ -26,7 +34,7 @@ Attention Mechanism là cơ chế cho phép mô hình neural network **tập tru
 
 ### 3. Self-Attention
 - Mỗi vị trí attend đến tất cả vị trí khác trong cùng sequence
-- Nền tảng của kiến trúc **Transformer**
+- Nền tảng của kiến trúc **[[Transformer (deep learning)|Transformer]]**
 - Công thức: $\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$
 
 ### 4. Cross-Attention
@@ -35,14 +43,14 @@ Attention Mechanism là cơ chế cho phép mô hình neural network **tập tru
 ## Ứng dụng
 
 - **NLP:** Transformer, BERT, GPT
-- **Computer Vision:** Vision Transformer (ViT), DETR
+- **[[Thị giác Máy tính|Computer Vision]]:** Vision Transformer (ViT), DETR
 - **Gaze Estimation:** Spatial weights cho full-face input
 - **Object Detection, Segmentation, Generation...**
 
 ## Liên kết
 
 - **Ứng dụng trong:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
-- **Related:** CNN Architecture, [[Appearance-Based Gaze Estimation]]
+- **Related:** [[CNN Architecture]], [[Appearance-Based Gaze Estimation]]
 
 ## Liên quan
 - [[Attention Is All You Need]]

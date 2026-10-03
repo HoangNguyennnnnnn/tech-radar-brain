@@ -1,24 +1,27 @@
 ---
+type: entity
 aliases:
 - Hermes
 - AI Hermes
 - Nous Research
 source_count: 3
-sources: ["2026-06-21_httpsrawgithubusercontentcomnousresearch", "2026-06-21_SOTA_RAG_Variants_Overview", "2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging"]
+sources:
+- 2026-06-21_httpsrawgithubusercontentcomnousresearch
+- 2026-06-21_SOTA_RAG_Variants_Overview
+- 2026-07-12_tekniumOpenHermes-25_Datasets_at_Hugging
 status: review
 summary: Hệ sinh thái mô hình + công cụ AI mã nguồn mở, không kiểm duyệt của Nous
   Research.
 tags:
 - type/entity
-type: entity
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 **AI Hermes** là hệ sinh thái mô hình và công cụ trí tuệ nhân tạo mã nguồn mở được phát triển bởi **Nous Research**, với sứ mệnh mang các giải pháp AI tiên tiến, không bị kiểm duyệt và có khả năng tự cải thiện đến với cộng đồng.
 
 Hệ sinh thái AI Hermes được xây dựng vững chắc dựa trên **3 trụ cột chính**:
 
-1. **Dữ liệu nền tảng**: [[OpenHermes (Dataset)]] — Tập dữ liệu tổng hợp (synthetic dataset) quy mô lớn (ví dụ OpenHermes-2.5 với 1 triệu dòng mẫu) được sử dụng để huấn luyện các mô hình ngôn ngữ đạt hiệu năng vượt trội.
+1. **Dữ liệu nền tảng**: [[OpenHermes (Dataset)]] — Tập [[Synthetic Data|dữ liệu tổng hợp]] (synthetic dataset) quy mô lớn (ví dụ OpenHermes-2.5 với 1 triệu dòng mẫu) được sử dụng để huấn luyện các mô hình ngôn ngữ đạt hiệu năng vượt trội.
 2. **Dòng mô hình ngôn ngữ**: [[Hermes 3 (LLM)]] — Dòng [[Large Language Model]] tinh chỉnh hiệu năng cao, hỗ trợ khả năng suy luận phức tạp.
 3. **Hệ thống tác nhân tự trị**: [[Hermes Agent]] — [[AI Agent|Tác nhân AI]] có khả năng tự học hỏi, tích lũy kỹ năng và vận hành linh hoạt trên nhiều hạ tầng khác nhau.
 
@@ -34,7 +37,7 @@ Hệ sinh thái AI Hermes được xây dựng vững chắc dựa trên **3 tr�
 
 **The self-improving [[AI Agent]] built by [Nous Research](https://nousresearch.com).** It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM.
 
-Use any model you want — [Nous Portal](https://portal.nousresearch.com), [OpenRouter](https://openrouter.ai) (200+ models), [NovitaAI](https://novita.ai) (AI-native cloud for Model API, Agent Sandbox, and GPU Cloud), [NVIDIA NIM](https://build.nvidia.com) (Nemotron), [Xiaomi MiMo](https://platform.xiaomimimo.com), [z.ai/GLM](https://z.ai), [Kimi/Moonshot](https://platform.moonshot.ai), [MiniMax](https://www.minimax.io), [Hugging Face](https://huggingface.co), OpenAI, or your own endpoint. Switch with `hermes model` — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output. Lives where you do Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity. A closed learning loop Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. Honcho dialectic user modeling. Compatible with the agentskills.io open standard. Scheduled automations Built-in cron scheduler with delivery to any platform. Daily reports, nightly backups, weekly audits — all in natural language, running unattended. Delegates and parallelizes Spawn isolated subagents for parallel workstreams. Write Python scripts that call tools via RPC, collapsing multi-step pipelines into zero-context-cost turns. Runs anywhere, not just your laptop Six terminal backends — local, Docker, SSH, Singularity, Modal, and Daytona. Daytona and Modal offer serverless persistence — your agent's environment hibernates when idle and wakes on demand, costing nearly nothing between sessions. Run it on a $5 VPS or a GPU cluster. Research-ready Batch trajectory generation, trajectory compression for training the next generation of tool-calling models. ---
+Use any model you want — [Nous Portal](https://portal.nousresearch.com), [OpenRouter](https://openrouter.ai) (200+ models), [NovitaAI](https://novita.ai) (AI-native cloud for Model API, Agent Sandbox, and GPU Cloud), [[[NVIDIA]] NIM](https://build.nvidia.com) (Nemotron), [Xiaomi MiMo](https://platform.xiaomimimo.com), [z.ai/GLM](https://z.ai), [Kimi/Moonshot](https://platform.moonshot.ai), [MiniMax](https://www.minimax.io), [Hugging Face](https://huggingface.co), OpenAI, or your own endpoint. Switch with `hermes model` — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output. Lives where you do Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity. A closed learning loop Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. Honcho dialectic user modeling. Compatible with the agentskills.io open standard. Scheduled automations Built-in cron scheduler with delivery to any platform. Daily reports, nightly backups, weekly audits — all in natural language, running unattended. Delegates and parallelizes Spawn isolated subagents for parallel workstreams. Write Python scripts that call tools via RPC, collapsing multi-step pipelines into zero-context-cost turns. Runs anywhere, not just your laptop Six terminal backends — local, Docker, SSH, Singularity, Modal, and Daytona. Daytona and Modal offer serverless persistence — your agent's environment hibernates when idle and wakes on demand, costing nearly nothing between sessions. Run it on a $5 VPS or a GPU cluster. Research-ready Batch trajectory generation, trajectory compression for training the next generation of tool-calling models. ---
 
 # Run verification
 $uv = "$env:LOCALAPPDATA\hermes\bin\uv.exe"

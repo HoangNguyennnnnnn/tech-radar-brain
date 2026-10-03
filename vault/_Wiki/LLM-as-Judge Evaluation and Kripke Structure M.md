@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260507068_WiCER"]
+sources:
+- 2026-07-23_260507068_WiCER
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Khung đánh giá sử dụng LLM làm giám khảo kết hợp kiểm định cấu trúc Kripke, đạt hệ số tương quan Pearson 0.940 với chuyên gia con người."
-aliases: ["Kripke structure M"]
+updated: '2026-10-03'
+summary: Khung đánh giá sử dụng LLM làm giám khảo kết hợp kiểm định cấu trúc Kripke,
+  đạt hệ số tương quan Pearson 0.940 với chuyên gia con người.
+aliases:
+- Kripke structure M
 ---
 
 # LLM-as-Judge Evaluation and Kripke Structure M
@@ -28,7 +31,7 @@ Giám khảo được hiệu chuẩn tốt ở mọi điều kiện với Pearso
 - **Điều kiện FC raw** (30 mẫu): Điểm trung bình LLM = 3.50, Con người = 3.50, Pearson $r = 0.890$, Đồng thuận chính xác = 16/30.
 - **Điều kiện RAG** (30 mẫu): Điểm trung bình LLM = 3.40, Con người = 3.23, Pearson $r = 0.912$, Đồng thuận chính xác = 24/30.
 - **Điều kiện Wiki blind** (31 mẫu): Điểm trung bình LLM = 2.26, Con người = 2.19, Pearson $r = 0.975$, Đồng thuận chính xác = 27/31.
-- **Điều kiện WiCER iter 1** (6 mẫu): Điểm trung bình LLM = 2.00, Con người = 2.17, Pearson $r = 0.937$, Đồng thuận chính xác = 5/6.
+- **Điều kiện [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER]] iter 1** (6 mẫu): Điểm trung bình LLM = 2.00, Con người = 2.17, Pearson $r = 0.937$, Đồng thuận chính xác = 5/6.
 - **Điều kiện WiCER iter 2** (3 mẫu): Điểm trung bình LLM = 3.00, Con người = 3.00, Pearson $r = 1.000$, Đồng thuận chính xác = 3/3.
 
 ## Mô hình hóa Hệ thống và Thống kê Lỗi

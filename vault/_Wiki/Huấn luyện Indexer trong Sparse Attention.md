@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-09-21_arxiv_260613392_MiniMax_Sparse_Attention
-updated: '2026-09-21'
+updated: '2026-10-03'
 status: draft
 source_count: 1
 summary: Quy trình huấn luyện nhánh Indexer không khả vi bằng KL Loss, Gradient Detach,
@@ -14,7 +14,7 @@ aliases: []
 
 # Huấn luyện Indexer trong Sparse Attention
 
-Trong các cơ chế Sparse Attention (như [[MiniMax Sparse Attention]]), việc chọn Top-$k$ khối quan trọng nhất (Top-k selection) là một phép toán không khả vi (non-differentiable). Điều này dẫn đến việc không thể dùng Backpropagation thông thường từ hàm loss ngôn ngữ (Language-modeling loss) để huấn luyện các trọng số của nhánh Indexer.
+Trong các cơ chế Sparse [[Attention Mechanism|Attention]] (như [[MiniMax Sparse Attention]]), việc chọn Top-$k$ khối quan trọng nhất (Top-k selection) là một phép toán không khả vi (non-differentiable). Điều này dẫn đến việc không thể dùng Backpropagation thông thường từ hàm loss ngôn ngữ (Language-modeling loss) để huấn luyện các trọng số của nhánh Indexer.
 
 Để giải quyết vấn đề này, MiniMax AI thiết kế một quy trình huấn luyện chuyên biệt với 4 cơ chế ổn định:
 
@@ -35,7 +35,7 @@ Nhờ đó, gradient từ $\mathcal{L}_{\rm KL}$ chỉ cập nhật duy nhất 2
 - **Sparse Training:** Sau khi Indexer đã "hiểu" cách chọn khối, mô hình chuyển sang chạy Sparse Attention, $\mathcal{L}_{\rm KL}$ lúc này chỉ tính trên Top-$k$ vị trí được chọn. 
 
 ## 4. Bắt buộc chọn khối cục bộ (Forced Local Block)
-Trong mọi trường hợp, khối cục bộ (chứa token hiện tại đang xử lý) luôn được mặc định ưu tiên chọn vào danh sách Top-$k$. Thuật toán chỉ cho phép Indexer tự do chọn $k-1$ khối còn lại. Cơ chế này chống lại các trạng thái thoái hóa (degenerate) khi mô hình bỏ qua chính các từ liền kề ngay sát nó.
+Trong mọi trường hợp, khối cục bộ (chứa token hiện tại đang xử lý) luôn được mặc định ưu tiên chọn vào danh sách Top-$k$. [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|Thuật toán]] chỉ cho phép Indexer tự do chọn $k-1$ khối còn lại. Cơ chế này chống lại các trạng thái thoái hóa (degenerate) khi mô hình bỏ qua chính các từ liền kề ngay sát nó.
 
 [2026-09-21 arxiv 260613392 MiniMax Sparse Attention](https://arxiv.org/abs/2606.13392)
 

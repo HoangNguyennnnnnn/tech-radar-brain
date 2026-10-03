@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
+sources:
+- 2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-26'
-summary: "Kho lưu trữ mã nguồn mở tổng hợp các công cụ xây dựng hệ thống tri thức cá nhân và knowledge base tích hợp LLM."
-aliases: ["SingggggYee/awesome-llm-knowledge-bases"]
+updated: '2026-10-03'
+summary: Kho lưu trữ mã nguồn mở tổng hợp các công cụ xây dựng hệ thống tri thức cá
+  nhân và knowledge base tích hợp LLM.
+aliases:
+- SingggggYee/awesome-llm-knowledge-bases
 ---
 
 # SingggggYee-awesome-llm-knowledge-bases
@@ -16,7 +19,7 @@ Kho lưu trữ mã nguồn mở curating danh sách công cụ xây dựng [[Per
 
 ## Thông số và Thống kê GitHub
 
-Kho lưu trữ `SingggggYee/awesome-llm-knowledge-bases` do tác giả SingggggYee duy trì, cung cấp danh sách các công cụ tối ưu hóa vòng đời tri thức theo mô hình [[LLM-Wiki Pattern by Andrej Karpathy|LLM Wiki Pattern]]. Tính đến thời điểm ghi nhận, dự án đạt được các thông số kỹ thuật và phân phối như sau:
+Kho lưu trữ `SingggggYee/awesome-llm-knowledge-bases` do tác giả SingggggYee duy trì, cung cấp danh sách các công cụ tối ưu hóa [[Bản đồ — Vòng đời tri thức (trùng, nhiễu, cũ, cập nhật, tách)|vòng đời tri thức]] theo mô hình [[LLM-Wiki Pattern by Andrej Karpathy|LLM Wiki Pattern]]. Tính đến thời điểm ghi nhận, dự án đạt được các thông số kỹ thuật và phân phối như sau:
 
 | Chỉ số GitHub | Giá trị |
 | :--- | :--- |

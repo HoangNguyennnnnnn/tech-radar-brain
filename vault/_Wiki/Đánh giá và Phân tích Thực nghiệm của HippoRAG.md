@@ -1,20 +1,21 @@
 ---
+type: concept
 aliases:
 - Experimental Evaluation of HippoRAG
 source_count: 1
-sources: ["2026-07-23_240514831_HippoRAG"]
+sources:
+- 2026-07-23_240514831_HippoRAG
 status: draft
 summary: Báo cáo chi tiết về cấu hình phần cứng, thực nghiệm trích xuất OpenIE và
   bảng điểm chuẩn của hệ thống Hippocampus (HippoRAG).
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Đánh giá và Phân tích Thực nghiệm của HippoRAG
 
-Trang này tổng hợp chi tiết cấu hình phần cứng, các thực nghiệm trích xuất [[Open Information Extraction (OpenIE)|OpenIE]] bằng mô hình ngôn ngữ lớn, các biến thể baseline và bảng điểm chuẩn chi tiết của [[Hippocampus (HippoRAG)]].
+Trang này tổng hợp chi tiết cấu hình phần cứng, các thực nghiệm trích xuất [[Open Information Extraction (OpenIE)|OpenIE]] bằng [[Large Language Model|mô hình ngôn ngữ lớn]], các biến thể baseline và bảng điểm chuẩn chi tiết của [[Hippocampus (HippoRAG)]].
 
 ## Cấu hình Phần cứng và Hiệu năng Lập chỉ mục Offline
 Quá trình lập chỉ mục và truy hồi ngoại tuyến cho các mô hình ColBERTv2 và Contriever sử dụng 4 GPU [[NVIDIA]] RTX A6000 với dung lượng bộ nhớ 48GB. Trong khi đó, quá trình lập chỉ mục sử dụng các biến thể họ mô hình Llama-3.1 đòi hỏi 4 GPU [[NVIDIA]] H100 với dung lượng bộ nhớ 80GB. Điển hình, mô hình Llama-3.1-70B-Instruct có khả năng lập chỉ mục 10.000 tài liệu trong khoảng thời gian 4 giờ.

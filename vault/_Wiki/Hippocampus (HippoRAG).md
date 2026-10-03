@@ -1,15 +1,16 @@
 ---
+type: concept
 aliases:
 - HippoRAG
 source_count: 1
-sources: ["2026-07-23_240514831_HippoRAG"]
+sources:
+- 2026-07-23_240514831_HippoRAG
 status: draft
 summary: Phương pháp truy hồi tăng cường lấy cảm hứng từ cấu trúc bộ nhớ con người,
   tối ưu hóa truy vấn đa chặng bằng cách mô phỏng vùng hải mã.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Hippocampus (HippoRAG)
@@ -17,7 +18,7 @@ updated: '2026-07-24'
 Hippocampus (HippoRAG) (hoặc HippoRAG) là phương pháp truy hồi tăng cường thế hệ mới lấy cảm hứng từ cấu trúc bộ nhớ dài hạn của con người, tích hợp các thành phần mô phỏng vùng [[Neocortex (HippoRAG)]] và vùng đệm vỏ não để tối ưu hóa truy vấn đa chặng ([[Multi-hop Question Answering (QA)]]).
 
 ## Cơ chế Sinh học và Nguyên lý Hoạt động
-Hệ thống trí nhớ con người được cấu thành từ ba thành phần chính, chịu trách nhiệm thực hiện hai tiến trình cốt lõi là phân tách mẫu (pattern separation) và hoàn thiện mẫu (pattern completion). Trong đó, tiểu vùng CA3 sub-region thực thi một mạng lưới nơ-ron kết nối dày đặc, đóng vai trò cốt lõi cho các hệ thống bộ nhớ phụ thuộc ngữ cảnh. Hippocampus (HippoRAG) mô phỏng trực tiếp nguyên lý này bằng cách kết hợp một mạng lưới các mối liên kết (web of associations) trong chỉ mục hải mã và thuật toán tìm kiếm đồ thị để xác định mức độ liên quan và truy hồi văn bản. 
+Hệ thống trí nhớ con người được cấu thành từ ba thành phần chính, chịu trách nhiệm thực hiện hai tiến trình cốt lõi là phân tách mẫu (pattern separation) và hoàn thiện mẫu (pattern completion). Trong đó, tiểu vùng CA3 sub-region thực thi một mạng lưới nơ-ron kết nối dày đặc, đóng vai trò cốt lõi cho các hệ thống bộ nhớ phụ thuộc ngữ cảnh. Hippocampus (HippoRAG) mô phỏng trực tiếp nguyên lý này bằng cách kết hợp một mạng lưới các mối liên kết (web of associations) trong chỉ mục hải mã và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] tìm kiếm đồ thị để xác định mức độ liên quan và truy hồi văn bản. 
 
 Phương pháp này sử dụng toàn bộ các thành phần có sẵn (off-the-shelf) mà không cần huấn luyện thêm bất kỳ trọng số nào. Khi tích hợp kiến thức mới, Hippocampus (HippoRAG) có thể cập nhật liên tục bằng cách đơn giản là thêm các cạnh mới vào [[Knowledge Graph|đồ thị tri thức]] của nó. Quá trình lập chỉ mục (indexing process) tạo ra một ma trận $P$ có kích thước $|N| cụm \times |P|$ văn bản, biểu diễn tần suất xuất hiện của mỗi cụm danh từ (noun phrase) trong từng đoạn văn bản.
 

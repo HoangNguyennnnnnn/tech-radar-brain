@@ -1,12 +1,14 @@
 ---
+type: moc
 source_count: 2
-sources: ["2026-06-21_SOTA_RAG_Variants_Overview", "2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg"]
+sources:
+- 2026-06-21_SOTA_RAG_Variants_Overview
+- 2026-06-20_GitHub_-_SingggggYeeawesome-llm-knowledg
 status: evergreen
 tags:
 - domain/ai
 - type/moc
-type: moc
-updated: '2026-07-24'
+updated: '2026-10-03'
 ---
 
 # Bản đồ — RAG và Truy hồi
@@ -34,6 +36,6 @@ updated: '2026-07-24'
 > RAG tra-cứu-lại **mỗi query**; pattern **[[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]]** (dự án dùng) biên dịch kiến thức **một lần**
 > vào wiki rồi giữ cập nhật. Xem [[Bản đồ — Quản lý tri thức]].
 
-Cập nhật 2026-06-21: Thêm bản đồ chuyên sâu về các biến thể RAG SOTA tại [[Bản đồ — Các biến thể RAG SOTA]], bao gồm: [[Modular RAG]], [[Self-RAG]], [[FLARE]], [[Corrective RAG]], [[Agentic RAG]], và các hướng nghiên cứu mới ([[RAG-RL]], [[Stable-RAG]], [[RAG-MCP]], [[MASS-RAG]], [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]], [[A-RAG]], MRAG, [[GFM-RAG]]).
+Cập nhật 2026-06-21: Thêm bản đồ chuyên sâu về các biến thể RAG SOTA tại [[Bản đồ — Các biến thể RAG SOTA]], bao gồm: [[Modular RAG]], [[Self-RAG]], [[FLARE]], [[Corrective RAG]], [[Agentic RAG]], và các hướng nghiên cứu mới ([[RAG-RL]], [[Stable-RAG]], [[RAG-MCP]], [[MASS-RAG]], [[HM-RAG (Hierarchical Multi-Agent Multimodal RAG)|HM-RAG]], [[A-RAG]], [[Multimodal RAG|MRAG]], [[GFM-RAG]]).
 
 Tổng quan hệ sinh thái các framework và cơ sở dữ liệu hỗ trợ kỹ thuật [[Retrieval Augmented Generation]].

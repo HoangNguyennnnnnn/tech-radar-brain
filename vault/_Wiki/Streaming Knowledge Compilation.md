@@ -1,12 +1,20 @@
 ---
+type: concept
 source_count: 10
-sources: ["Retrieval_augmented_generation", "Knowledge_graph", "PageRank", "2026-06-21_SOTA_RAG_Variants_Overview", "2026-05-29_Tim_hieu_ve_GraphRAG_v2", "2026-07-23_260609877_OnlineWiCER-Streaming", "2026-05-29_Tim_hieu_ve_GraphRAG"]
+sources:
+- Retrieval_augmented_generation
+- Knowledge_graph
+- PageRank
+- 2026-06-21_SOTA_RAG_Variants_Overview
+- 2026-05-29_Tim_hieu_ve_GraphRAG_v2
+- 2026-07-23_260609877_OnlineWiCER-Streaming
+- 2026-05-29_Tim_hieu_ve_GraphRAG
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Khung phương pháp biên dịch tri thức từ luồng tài liệu liên tục vào KV Cache để tối ưu suy luận mà không bị độ trễ như RAG truyền thống."
+updated: '2026-10-03'
+summary: Khung phương pháp biên dịch tri thức từ luồng tài liệu liên tục vào KV Cache
+  để tối ưu suy luận mà không bị độ trễ như RAG truyền thống.
 aliases: []
 ---
 
@@ -14,7 +22,7 @@ aliases: []
 
 **Streaming Knowledge Compilation** là một khung phương pháp luận giải quyết bài toán biên dịch tri thức từ một luồng tài liệu liên tục thay đổi vào các [[KV Cache]] được điền sẵn (pre-filled KV caches) của LLM nhằm tối ưu hóa hiệu năng suy luận mà không gặp phải độ trễ truy xuất như [[RAG truyền thống]].
 
-Khung làm việc này giải quyết hạn chế của các phương pháp như [[GraphRAG]], RAPTOR, hoặc WiCER truyền thống vốn giả định một corpus tĩnh (static corpus) — một giả định thường thất bại trong các môi trường thông tin biến động liên tục.
+Khung làm việc này giải quyết hạn chế của các phương pháp như [[GraphRAG]], RAPTOR, hoặc [[WiCER (Wiki-memory Compile, Evaluate, Refine)|WiCER]] truyền thống vốn giả định một corpus tĩnh (static corpus) — một giả định thường thất bại trong các môi trường thông tin biến động liên tục.
 
 ## Phát biểu bài toán (Formalization)
 Cho một luồng tài liệu (document stream), một ngân sách token cố định (fixed token budget), và các truy vấn tương lai chưa biết trước tại thời điểm nạp dữ liệu (ingestion time), hệ thống cần duy trì một wiki đã biên dịch sao cho giảm thiểu hối tiếc tích lũy (cumulative regret) so với một oracle ngoại tuyến có khả năng tiên tri hoàn hảo (offline oracle with perfect foresight).

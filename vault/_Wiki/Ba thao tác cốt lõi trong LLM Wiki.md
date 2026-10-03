@@ -1,19 +1,20 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp"]
+sources:
+- 2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp
 status: draft
 summary: Ba nhóm tác vụ chính gồm Ingest (nạp), Query (truy vấn) và Lint (kiểm tra
   sức khỏe) do LLM thực hiện trên kho tri thức.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-03'
 aliases: []
 ---
 
 # Ba thao tác cốt lõi trong LLM Wiki
 
-Ba nhóm tác vụ chính gồm Ingest (nạp), Query (truy vấn) và Lint (kiểm tra sức khỏe) do LLM thực hiện trên kho tri thức.
+Ba nhóm tác vụ chính gồm [[Tool — Ingest & WiCER|Ingest]] (nạp), Query (truy vấn) và Lint (kiểm tra sức khỏe) do LLM thực hiện trên kho tri thức.
 
 [[LLM Wiki Pattern by Andrej Karpathy]] vận hành dựa trên 3 thao tác chính được ví như chu trình biên dịch phần mềm:
 

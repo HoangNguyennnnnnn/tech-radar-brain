@@ -4,8 +4,9 @@ aliases:
 - GPTQ Quantization
 tags:
 - type/concept
-sources: ["2026-09-19_arxiv_221017323_GPTQ_Accurate_Post-Training_Qu"]
-updated: '2026-09-19'
+sources:
+- 2026-09-19_arxiv_221017323_GPTQ_Accurate_Post-Training_Qu
+updated: '2026-10-03'
 status: draft
 source_count: 1
 summary: 'PTQ một lần cho trọng số LLM dựa trên thông tin bậc hai (mở rộng OBQ): OPT-175B
@@ -15,7 +16,7 @@ summary: 'PTQ một lần cho trọng số LLM dựa trên thông tin bậc hai 
 # GPTQ
 
 **GPTQ** là phương pháp **[[Post-Training Quantization]]** *một lần* (one-shot) cho **trọng số** của
-mô hình Transformer sinh (GPT/OPT/BLOOM), dựa trên **thông tin bậc hai xấp xỉ**: nó mở rộng
+mô hình [[Transformer (deep learning)|Transformer]] sinh (GPT/OPT/BLOOM), dựa trên **thông tin bậc hai xấp xỉ**: nó mở rộng
 [[Optimal Brain Quantization (OBQ)]] để chạy được ở quy mô trăm tỷ tham số [GPTQ paper](https://arxiv.org/abs/2210.17323). Tên ghép họ mô hình
 OPT với viết tắt PTQ. Tác giả: Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh
 (IST Austria, ETH Zurich, NeuralMagic) — ICLR 2023; mã nguồn: https://github.com/IST-DASLab/gptq.
@@ -46,7 +47,7 @@ cho trọng số còn lại; chi phí $O(d_{\text{row}}\cdot d_{\text{col}}^{3})
    mọi thông tin cần từ $\mathbf{H}^{-1}$ bằng phân rã Cholesky, kèm dampening $\lambda$ = 1% trung
    bình đường chéo của $\mathbf{H}$.
 
-Toàn bộ thuật toán dùng $\mathbf{H}^{-1}=(2\mathbf{X}\mathbf{X}^{\top}+\lambda\mathbf{I})^{-1}$ và
+Toàn bộ [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] dùng $\mathbf{H}^{-1}=(2\mathbf{X}\mathbf{X}^{\top}+\lambda\mathbf{I})^{-1}$ và
 khối $B$ cột (Algorithm 1 trong paper) [GPTQ paper](https://arxiv.org/abs/2210.17323).
 
 ## Thiết lập thực nghiệm

@@ -56,7 +56,7 @@ Nếu conditioning đang được thực hiện bằng concatenation rồi MLP, 
 
 ### 10.3. Query, key và value
 
-Với một attention head:
+Với một [[Attention Mechanism|attention]] head:
 
 $$
 Q_j=q_jW_Q,

@@ -1,13 +1,19 @@
 ---
-type: note
+type: concept
 tags:
 - type/note
-sources: []
+sources:
+- 2026-10-03_arxiv_150402863_Appearance-Based_Gaze_Estimati
 updated: '2026-10-03'
 status: draft
-source_count: 0
-aliases: ["Appearance-based gaze", "Gaze estimation from appearance"]
+source_count: 1
+aliases:
+- Appearance-based gaze
+- Gaze estimation from appearance
+summary: Ước lượng hướng nhìn trực tiếp từ ảnh mắt/mặt bằng học máy, thay cho mô hình
+  hình học đồng tử–giác mạc; chạy được với webcam thường.
 ---
+
 # Appearance-Based Gaze Estimation
 
 ## Tổng quan
@@ -28,13 +34,13 @@ Appearance-Based Gaze Estimation là hướng tiếp cận **ước lượng hư
 
 ### Input types
 1. **Eye-only:** Chỉ dùng ảnh cắt vùng mắt
-2. **Face + Eyes:** Kết hợp ảnh mặt và ảnh mắt (e.g., iTracker)
+2. **Face + Eyes:** Kết hợp ảnh mặt và ảnh mắt (e.g., [[iTracker]])
 3. **Full-face:** Dùng toàn bộ ảnh khuôn mặt (e.g., [[Full-Face Gaze Estimation (Spatial Weights CNN)]])
 
 ### Kiến trúc
 - **Traditional:** HOG, LBP features + SVR/Random Forest
-- **Deep Learning:** CNN Architecture, ResNet, VGG với regression head
-- **Attention-based:** Attention Mechanism để focus vào vùng quan trọng
+- **Deep Learning:** [[CNN Architecture]], ResNet, VGG với regression head
+- **[[Attention Mechanism|Attention]]-based:** Attention Mechanism để focus vào vùng quan trọng
 
 ## Benchmark Datasets
 

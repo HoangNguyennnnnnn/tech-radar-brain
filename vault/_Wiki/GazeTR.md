@@ -1,12 +1,19 @@
 ---
-type: "concept"
+type: concept
 tags:
 - type/note
-sources: ["2026-10-03_arxiv_210514424_Gaze_Estimation_using_Transfor"]
+sources:
+- 2026-10-03_arxiv_210514424_Gaze_Estimation_using_Transfor
 updated: '2026-10-03'
 status: draft
 source_count: 1
-aliases: ["GazeTR-Hybrid", "GazeTR-Pure", "Gaze Transformer", "Gaze Estimation using Transformer"]
+aliases:
+- GazeTR-Hybrid
+- GazeTR-Pure
+- Gaze Transformer
+- Gaze Estimation using Transformer
+summary: 'Gaze estimation bằng Transformer (Cheng & Lu): GazeTR-Hybrid = ResNet-18
+  + encoder Transformer, 11.4M tham số, MPIIFaceGaze 4.00°.'
 ---
 
 # GazeTR
@@ -23,7 +30,7 @@ aliases: ["GazeTR-Hybrid", "GazeTR-Pure", "Gaze Transformer", "Gaze Estimation u
 
 ## 1. Tổng quan (Abstract)
 
-Bài báo **đánh giá một cách có hệ thống** hiệu quả của kiến trúc Transformer trong bài toán gaze estimation. Hai kiến trúc được khảo sát:
+Bài báo **đánh giá một cách có hệ thống** hiệu quả của [[Transformer (deep learning)|kiến trúc Transformer]] trong bài toán gaze estimation. Hai kiến trúc được khảo sát:
 
 1. **GazeTR-Pure:** Vision Transformer (ViT) thuần túy
 2. **GazeTR-Hybrid:** Kết hợp CNN + Transformer
@@ -33,7 +40,7 @@ Bài báo **đánh giá một cách có hệ thống** hiệu quả của kiến
 ## 2. Motivation & Vấn đề
 
 ### 2.1 Bối cảnh
-- Transformer đã chứng minh hiệu quả trong nhiều bài toán computer vision (ViT, DETR, Swin Transformer...)
+- Transformer đã chứng minh hiệu quả trong nhiều bài toán [[Thị giác Máy tính|computer vision]] (ViT, DETR, Swin Transformer...)
 - Tuy nhiên, **chưa có nghiên cứu hệ thống** đánh giá Transformer cho gaze estimation
 - Câu hỏi: Transformer có thể thay thế hoặc bổ sung CNN trong gaze estimation không?
 

@@ -1,11 +1,13 @@
 ---
 type: concept
 source_count: 2
-sources: ["2026-07-23_260221221_LatentContextCompilation", "2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
+- 2026-06-20_GitHub_-_Significant-GravitasAutoGPT_Aut
 status: draft
 tags:
 - type/concept
-updated: '2026-09-19'
+updated: '2026-10-03'
 summary: Phương pháp giải quyết Context Bottleneck trong LLM bằng cách học chính sách
   nén cố định hoặc nén mềm để giảm độ dài đầu vào.
 aliases: []
@@ -29,7 +31,7 @@ Amortized Compression, còn được gọi là General Context Compression, là 
 *   **Hy sinh chi tiết**: Thường hy sinh chi tiết để đổi lấy sự ngắn gọn, khiến chúng không phù hợp cho các tác vụ yêu cầu độ [[Thuật toán — Reranker (Cross-Encoder)|chính xác cao]].
 
 **So sánh với [[Latent Context Compilation]]:**
-[[Latent Context Compilation]] khắc phục [[Generalization Gap]] của Amortized Compression bằng cách sử dụng một phương pháp biên dịch ngữ cảnh cụ thể cho từng trường hợp (instance-specific compilation) và một [[Self-aligned optimization strategy]] không yêu cầu dữ liệu tổng hợp.
+[[Latent Context Compilation]] khắc phục [[Generalization Gap]] của Amortized Compression bằng cách sử dụng một phương pháp biên dịch ngữ cảnh cụ thể cho từng trường hợp (instance-specific compilation) và một [[Self-aligned optimization strategy]] không yêu cầu [[Synthetic Data|dữ liệu tổng hợp]].
 
 ## Liên quan
 - [[Post-Training Quantization]]

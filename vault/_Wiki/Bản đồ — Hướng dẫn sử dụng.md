@@ -1,10 +1,10 @@
 ---
+type: moc
 status: evergreen
 tags:
 - type/moc
 - domain/pkm
-type: moc
-updated: 2026-06-21
+updated: '2026-10-03'
 ---
 
 # Bản đồ — Hướng dẫn sử dụng
@@ -12,7 +12,7 @@ updated: 2026-06-21
 > **MOC**: điểm vào để học cách dùng "bộ não thứ hai". Bắt đầu từ trên xuống.
 
 ## Bắt đầu ở đây
-- [[Hướng dẫn — Second Brain vận hành thế nào]] — triết lý, 3 lớp, 3 thao tác, Memory Evolution.
+- [[Hướng dẫn — Second Brain vận hành thế nào]] — triết lý, 3 lớp, 3 thao tác, [[Tool — Memory Evolution (tổng quan)|Memory Evolution]].
 - [[Hướng dẫn — Sử dụng hằng ngày]] — vòng lặp Nạp → Tổng hợp → Hỏi → Trầm tư & Duyệt.
 - [[Hướng dẫn — Lệnh & MCP tools]] — tra cứu lệnh `sb` + MCP tools.
 

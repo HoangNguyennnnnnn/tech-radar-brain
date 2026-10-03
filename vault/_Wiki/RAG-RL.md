@@ -1,13 +1,17 @@
 ---
+type: concept
 source_count: 2
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming", "2026-06-21_SOTA_RAG_Variants_Overview"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
+- 2026-06-21_SOTA_RAG_Variants_Overview
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Hướng nghiên cứu sử dụng học tăng cường để huấn luyện đồng thời bộ truy xuất và bộ tạo sinh nhằm tối ưu hóa quy trình RAG end-to-end."
-aliases: ["RAG-Reinforcement Learning"]
+updated: '2026-10-03'
+summary: Hướng nghiên cứu sử dụng học tăng cường để huấn luyện đồng thời bộ truy xuất
+  và bộ tạo sinh nhằm tối ưu hóa quy trình RAG end-to-end.
+aliases:
+- RAG-Reinforcement Learning
 ---
 
 # RAG-RL
@@ -23,7 +27,7 @@ aliases: ["RAG-Reinforcement Learning"]
 Trong RAG-RL, quy trình RAG được coi là một tác vụ tuần tự, nơi bộ truy xuất và bộ tạo sinh là các tác nhân hoặc các phần của một tác nhân lớn hơn.
 1.  **Bộ truy xuất**: Học cách chọn các tài liệu (hoặc đoạn văn) tối ưu dựa trên truy vấn và trạng thái hiện tại.
 2.  **Bộ tạo sinh**: Học cách tạo ra câu trả lời chất lượng cao dựa trên truy vấn và các tài liệu được cung cấp bởi bộ truy xuất.
-3.  **Phần thưởng (Reward)**: Một hàm phần thưởng được thiết kế để đánh giá chất lượng của câu trả lời cuối cùng (ví dụ: độ chính xác, độ liên quan, tính đầy đủ). Phần thưởng này được sử dụng để cập nhật các chính sách của cả bộ truy xuất và bộ tạo sinh thông qua các thuật toán RL.
+3.  **Phần thưởng (Reward)**: Một hàm phần thưởng được thiết kế để đánh giá chất lượng của câu trả lời cuối cùng (ví dụ: độ chính xác, độ liên quan, tính đầy đủ). Phần thưởng này được sử dụng để cập nhật các chính sách của cả bộ truy xuất và bộ tạo sinh thông qua các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] RL.
 
 ### Lợi ích
 *   Có khả năng đạt được hiệu suất cao hơn so với các phương pháp tối ưu hóa từng phần.

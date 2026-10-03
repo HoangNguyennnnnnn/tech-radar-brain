@@ -1,18 +1,22 @@
 ---
+type: concept
 source_count: 2
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming", "2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Mô hình LLM 8 tỷ tham số được sử dụng làm backbone trong các hệ thống như Online WiCER để dự đoán tín hiệu quan trọng trong tài chính."
-aliases: ["Llama-3.1-8B"]
+updated: '2026-10-03'
+summary: Mô hình LLM 8 tỷ tham số được sử dụng làm backbone trong các hệ thống như
+  Online WiCER để dự đoán tín hiệu quan trọng trong tài chính.
+aliases:
+- Llama-3.1-8B
 ---
 
 # Llama 3.1 8B
 
-Llama 3.1 8B là một phiên bản cụ thể của dòng [[Large Language Model|LLM]] Llama, với 8 tỷ tham số. Trong ngữ cảnh của [[Streaming Knowledge Compilation]] và thuật toán [[Online WiCER]], nó được sử dụng làm backbone cho việc dự đoán [[Materiality Signal (ϕt)]] trong miền tài chính.
+Llama 3.1 8B là một phiên bản cụ thể của dòng [[Large Language Model|LLM]] Llama, với 8 tỷ tham số. Trong ngữ cảnh của [[Streaming Knowledge Compilation]] và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Online WiCER]], nó được sử dụng làm backbone cho việc dự đoán [[Materiality Signal (ϕt)]] trong miền tài chính.
 
 **Vai trò trong [[Online WiCER]] (miền tài chính):**
 *   **Frozen Backbone:** Llama 3.1 8B được sử dụng làm backbone đã đóng băng (frozen backbone). Điều này có nghĩa là các trọng số của mô hình cơ sở không được huấn luyện lại trong quá trình huấn luyện scorer.
@@ -46,4 +50,3 @@ Llama 3.1 8B là một phiên bản của dòng [[Large Language Model|LLM]] Lla
 *   **Kết quả thực nghiệm**: Các thử nghiệm cho thấy [[Latent Context Compilation]] đã vượt trội đáng kể so với các baseline trên các tác vụ QA và tóm tắt cụ thể theo ngữ cảnh khi sử dụng Llama 3.1 8B. Quan trọng hơn, nó đã chứng minh rằng mô hình vẫn duy trì hiệu suất tương đương với mô hình cơ sở gốc trên các benchmark suy luận chung, cho thấy khả năng ngăn ngừa [[Catastrophic Forgetting]] và bảo toàn các khả năng cơ bản của mô hình.
 
 Việc sử dụng một mô hình phổ biến và mạnh mẽ như Llama 3.1 8B giúp xác nhận tính hiệu quả và khả năng ứng dụng của [[Latent Context Compilation]] trong môi trường thực tế.
-

@@ -1,12 +1,20 @@
 ---
-type: "concept"
+type: concept
 tags:
 - type/note
-sources: ["2026-10-03_arxiv_161108860_Its_Written_All_Over_Your_Face"]
+sources:
+- 2026-10-03_arxiv_161108860_Its_Written_All_Over_Your_Face
 updated: '2026-10-03'
 status: draft
 source_count: 1
-aliases: ["Full-Face Gaze Estimation", "Zhang2017 Gaze", "It's Written All Over Your Face: Full-Face Appearance-Based Gaze Estimation", "Full-Face", "Spatial Weights CNN"]
+aliases:
+- Full-Face Gaze Estimation
+- Zhang2017 Gaze
+- 'It''s Written All Over Your Face: Full-Face Appearance-Based Gaze Estimation'
+- Full-Face
+- Spatial Weights CNN
+summary: 'Ước lượng gaze từ ẢNH CẢ KHUÔN MẶT với cơ chế spatial weights (Zhang et
+  al. 2017): MPIIGaze 4.8°, giảm lỗi 14.3%.'
 ---
 
 # Full-Face Gaze Estimation (Spatial Weights CNN)
@@ -25,7 +33,7 @@ aliases: ["Full-Face Gaze Estimation", "Zhang2017 Gaze", "It's Written All Over 
 
 Bài báo đề xuất phương pháp ước lượng hướng nhìn (gaze estimation) dựa trên diện mạo (appearance-based) sử dụng **toàn bộ ảnh khuôn mặt** làm đầu vào, thay vì chỉ sử dụng vùng mắt như các phương pháp truyền thống. Mô hình sử dụng mạng CNN với **spatial weights** (trọng số không gian) được áp dụng trên feature maps để linh hoạt tăng cường hoặc triệt tiêu thông tin từ các vùng khác nhau trên khuôn mặt.
 
-**Kết quả chính:** Cải thiện lên đến **14.3%** trên MPIIGaze và **27.7%** trên EYEDIAP cho bài toán person-independent 3D gaze estimation so với state-of-the-art thời điểm đó.
+**Kết quả chính:** Cải thiện lên đến **14.3%** trên [[MPIIGaze]] và **27.7%** trên [[EYEDIAP]] cho bài toán person-independent 3D gaze estimation so với state-of-the-art thời điểm đó.
 
 ## 2. Motivation & Vấn đề
 
@@ -120,7 +128,7 @@ Quy trình tiền xử lý quan trọng:
 ## 6. Đóng góp chính (Key Contributions)
 
 1. **Full-face input paradigm:** Chứng minh rằng toàn bộ khuôn mặt chứa thông tin gaze, không chỉ vùng mắt
-2. **Spatial weights mechanism:** Cơ chế attention spatial cho phép mô hình tự động học vùng quan trọng
+2. **Spatial weights mechanism:** Cơ chế [[Attention Mechanism|attention]] spatial cho phép mô hình tự động học vùng quan trọng
 3. **State-of-the-art results:** Cải thiện đáng kể trên 2 benchmark datasets lớn
 4. **Robustness analysis:** Phân tích chi tiết tính bền vững qua nhiều điều kiện
 
@@ -139,9 +147,9 @@ Quy trình tiền xử lý quan trọng:
 
 ## 8. Connections
 
-- **Related to:** Appearance-Based Gaze Estimation, Attention Mechanism, CNN Architecture
+- **Related to:** [[Appearance-Based Gaze Estimation]], Attention Mechanism, [[CNN Architecture]]
 - **Dataset:** MPIIGaze, EYEDIAP
-- **Builds on:** iTracker, AlexNet
+- **Builds on:** [[iTracker]], [[AlexNet]]
 - **Influenced:** Các nghiên cứu gaze estimation dùng full-face + attention sau 2017
 
 ## 9. Trích dẫn (Citation)

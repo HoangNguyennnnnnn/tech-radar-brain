@@ -5,8 +5,9 @@ aliases:
 - PTQ
 tags:
 - type/concept
-sources: ["2026-09-19_arxiv_221017323_GPTQ_Accurate_Post-Training_Qu"]
-updated: '2026-09-19'
+sources:
+- 2026-09-19_arxiv_221017323_GPTQ_Accurate_Post-Training_Qu
+updated: '2026-10-03'
 status: draft
 source_count: 1
 summary: Lượng tử hoá mô hình ĐÃ huấn luyện bằng ít dữ liệu hiệu chỉnh, không huấn
@@ -48,4 +49,4 @@ Các phương pháp này tốt tới khoảng 100 triệu tham số trong vài g
 - [[GPTQ]]
 - [[Optimal Brain Quantization (OBQ)]]
 - [[Nén mô hình ngôn ngữ lớn]]
-- [[KV Cache Optimization]] — lượng tử hoá cũng được dùng cho KV cache
+- [[KV Cache Optimization]] — lượng tử hoá cũng được dùng cho [[KV Cache|KV cache]]

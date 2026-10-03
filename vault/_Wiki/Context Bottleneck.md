@@ -6,7 +6,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-09-20'
+updated: '2026-10-03'
 summary: Hạn chế về chi phí tính toán quadratic của Attention và KV Cache lớn, gây
   khó khăn khi triển khai LLM với ngữ cảnh dài.
 aliases: []
@@ -17,7 +17,7 @@ aliases: []
 Context Bottleneck là một thách thức lớn trong việc triển khai các [[Large Language Model|LLM]] với ngữ cảnh dài một cách hiệu quả và có thể mở rộng.
 
 **Nguyên nhân:**
-*   **Chi phí quadratic của Attention**: Cơ chế attention trong [[Transformer (deep learning)]] có chi phí tính toán tăng theo bình phương độ dài ngữ cảnh, khiến việc xử lý các ngữ cảnh rất dài trở nên cực kỳ tốn kém.
+*   **Chi phí quadratic của [[Attention Mechanism|Attention]]**: Cơ chế attention trong [[Transformer (deep learning)]] có chi phí tính toán tăng theo bình phương độ dài ngữ cảnh, khiến việc xử lý các ngữ cảnh rất dài trở nên cực kỳ tốn kém.
 *   **Dấu chân [[KV Cache]] lớn**: Kích thước của [[KV Cache]] (Key-Value Cache) tăng tuyến tính với độ dài ngữ cảnh, dẫn đến yêu cầu bộ nhớ lớn và hạn chế khả năng phục vụ đồng thời (concurrent serving) các yêu cầu.
 
 **Hậu quả:**

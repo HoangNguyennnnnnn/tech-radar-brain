@@ -25,7 +25,7 @@ Thay một query bằng một vài query cho mỗi mắt.
 
 Mục tiêu: tạo nhiều vector tổng hợp, thay vì ép toàn bộ ROI vào một vector duy nhất.
 
-Nhưng nhiều query có thể học cùng một kiểu attention. Chỉ giữ nếu có lợi ích thực nghiệm rõ.
+Nhưng nhiều query có thể học cùng một kiểu [[Attention Mechanism|attention]]. Chỉ giữ nếu có lợi ích thực nghiệm rõ.
 
 ### 20.2. Tương tác giữa hai mắt
 

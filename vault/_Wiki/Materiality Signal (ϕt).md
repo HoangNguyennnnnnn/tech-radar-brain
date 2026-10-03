@@ -1,11 +1,12 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 tags:
 - type/concept
-updated: '2026-07-23'
+updated: '2026-10-03'
 summary: Tín hiệu chấm điểm tầm quan trọng của tài liệu, hỗ trợ Online WiCER ghim
   thông tin vào KV Cache của LLM một cách chủ động.
 aliases:
@@ -16,7 +17,7 @@ aliases:
 
 # Materiality Signal (ϕt)
 
-Materiality Signal (ϕt) là một khái niệm cốt lõi trong [[Streaming Knowledge Compilation]] và thuật toán [[Online WiCER]]. Nó được định nghĩa là ϕt(k, n)∈[0,1], một tín hiệu chấm điểm tầm quan trọng thông tin của tài liệu n đối với thực thể k tại thời điểm t.
+Materiality Signal (ϕt) là một khái niệm cốt lõi trong [[Streaming Knowledge Compilation]] và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Online WiCER]]. Nó được định nghĩa là ϕt(k, n)∈[0,1], một tín hiệu chấm điểm tầm quan trọng thông tin của tài liệu n đối với thực thể k tại thời điểm t.
 
 **Vai trò và mục đích:**
 *   **Proxy cho sự liên quan của truy vấn:** Materiality Signal (ϕt) đóng vai trò là một đại diện (surrogate) cho sự liên quan của truy vấn, cho phép hệ thống dự đoán tài liệu nào có khả năng quan trọng đối với các truy vấn trong tương lai.

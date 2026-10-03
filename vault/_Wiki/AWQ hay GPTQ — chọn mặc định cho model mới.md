@@ -6,10 +6,12 @@ aliases:
 - AWQ vs GPTQ
 tags:
 - type/note
-sources: []
-updated: '2026-09-23'
+sources:
+- 2026-09-20_arxiv_230600978_AWQ_Activation-aware_Weight_Qu
+- 2026-09-19_arxiv_221017323_GPTQ_Accurate_Post-Training_Qu
+updated: '2026-10-03'
 status: review
-source_count: 0
+source_count: 2
 ---
 
 # AWQ hay GPTQ — chọn mặc định cho model mới
@@ -23,7 +25,7 @@ source_count: 0
 - Tập calibration nhỏ.
 - Dữ liệu thực tế khác phân bố calibration.
 - Model là instruction-tuned.
-- Model làm coding, toán hoặc multimodal.
+- Model làm coding, toán hoặc [[Multimodal AI|multimodal]].
 - Muốn giữ khả năng tổng quát thay vì chỉ tối ưu perplexity trên một tập văn bản.
 
 ## Khi nào [[GPTQ]] vẫn là lựa chọn tốt

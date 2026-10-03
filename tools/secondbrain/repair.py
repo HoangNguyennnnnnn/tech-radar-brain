@@ -359,6 +359,7 @@ def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, b
         return name if name in titles else owner_of(name)
 
     from .wiki.memory import _normalize_sources
+    from .wiki.pages import split_embedded_frontmatter
 
     ctx = wiki.build_link_sanitize_ctx(vault)      # tên trang + note thô + URL nguồn (quét 1 lần)
     for p in pages:
@@ -366,6 +367,15 @@ def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, b
         new, dropped = _legacy_split(raw)
         if new != raw:
             rp.body[p.path] = _keep_links(new, dropped, resolve, p.title)
+        # Khối frontmatter LỒNG trong thân (agent dán nguyên note Obsidian vào wiki_save) → gỡ, và
+        # MANG alias của nó lên frontmatter thật (alias trong khối lồng không có hiệu lực).
+        cur = rp.body.get(p.path, raw)
+        cleaned, emb_aliases = split_embedded_frontmatter(cur)
+        if cleaned != cur:
+            rp.body[p.path] = cleaned
+            if extra := [a for a in emb_aliases if a != p.title]:
+                have = [*map(str, _as_list(p.meta.get("aliases")))]
+                rp.aliases[p.path] = list(dict.fromkeys([*have, *extra]))
         # Wiki chỉ link wiki: `[[note-thô|nhãn]]` trong thân → `[nhãn](URL gốc)`. Note radar giữ
         # danh sách [[tin]] của nó (pipeline radar sở hữu, là provenance của bản tin).
         if _PIPELINE_TAG not in _as_list(p.meta.get("tags")):
@@ -396,7 +406,8 @@ def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, b
         kept = {}
     by_path = {p.path: p for p in pages}
     for path, new_aliases in kept.items():             # GỘP: giữ alias cũ, thêm alias mới
-        rp.aliases[path] = [*map(str, _as_list(by_path[path].meta.get("aliases"))), *new_aliases]
+        base = rp.aliases.get(path) or [*map(str, _as_list(by_path[path].meta.get("aliases")))]
+        rp.aliases[path] = list(dict.fromkeys([*base, *new_aliases]))
     rp.hub = concepts.refresh_concept_hub(vault, apply=False)["changed"]
     rp.missing_summary = len(need)
     if summaries:

@@ -1424,6 +1424,51 @@ def test_lint_flags_duplicates_oversized_and_vanished_pages(tmp_path: Path):
     assert [v.split(" (")[0] for v in rep.vanished_pages] == ["Mất ngầm"]
 
 
+def test_write_page_strips_embedded_frontmatter_and_keeps_its_aliases(tmp_path: Path):
+    # Ca 2026-10-01: Gemini dán nguyên note Obsidian (kèm frontmatter riêng) vào body → khối YAML
+    # lồng sau H1, H1 lặp 2 lần, và alias trong khối KHÔNG có hiệu lực (hỏi 'GazeTR' không khớp).
+    from secondbrain.vault_io import load_note
+
+    body = ("# Gaze Estimation using Transformer\n\n---\ntags: [paper, gaze]\n"
+            "aliases: [GazeTR, GazeTR-Hybrid]\ndate: 2021\n---\n\n"
+            "# Gaze Estimation using Transformer\n\nNội dung thật.\n\n---\n\n"
+            "Thước kẻ ngang giữ nguyên.")
+    wiki.save_page(tmp_path, "Gaze Estimation using Transformer", body)
+    n = load_note(tmp_path / "_Wiki" / "Gaze Estimation using Transformer.md")
+    assert "tags: [paper" not in n.body and n.body.count("# Gaze Estimation using Transformer") == 1
+    assert {"GazeTR", "GazeTR-Hybrid"} <= set(n.meta.get("aliases") or [])
+    assert "Thước kẻ ngang giữ nguyên." in n.body             # '---' thường không bị đụng
+
+
+def test_repair_cleans_existing_embedded_frontmatter(tmp_path: Path):
+    from secondbrain import repair
+    from secondbrain.vault_io import load_note
+
+    # `_page` tự thêm '# EYEDIAP' → thân thành đúng mẫu Gemini: H1, khối YAML lồng, H1 lặp.
+    _page(tmp_path, "EYEDIAP",
+          "---\ntags: [dataset]\naliases: [Eye-DIAP]\n---\n\n# EYEDIAP\n\nDataset trong lab.")
+    repair.apply(tmp_path, repair.plan(tmp_path))
+    n = load_note(tmp_path / "_Wiki" / "EYEDIAP.md")
+    assert "tags: [dataset]" not in n.body and "Eye-DIAP" in (n.meta.get("aliases") or [])
+
+
+def test_rename_redirects_escaped_pipe_links_in_tables_and_archive(tmp_path: Path):
+    # Link trong BẢNG markdown phải escape pipe: `[[Tên\|nhãn]]`. rename/merge từng bỏ sót dạng này
+    # (đổi tên L2CS-Net 2026-10-03 báo '0 link redirect') và bỏ sót trang trong archive/ → gate đỏ.
+    from secondbrain.wiki.memory import _redirect_links
+
+    _page(tmp_path, "Old Paper Title", "nội dung")
+    _page(tmp_path, "Bảng",
+          "| Phương pháp | Lỗi |\n|---|---|\n| [[Old Paper Title\\|L2CS]] | 3.92° |")
+    arch = tmp_path / "_Wiki" / "archive"
+    arch.mkdir(parents=True, exist_ok=True)
+    (arch / "Cũ.md").write_text("---\ntype: concept\nstatus: archived\n---\n# Cũ\n\nXem "
+                                "[[Old Paper Title]].\n", encoding="utf-8")
+    assert _redirect_links(tmp_path, "Old Paper Title", "L2CS-Net", apply=True) == 2
+    assert "[[L2CS-Net\\|L2CS]]" in (tmp_path / "_Wiki" / "Bảng.md").read_text(encoding="utf-8")
+    assert "[[L2CS-Net]]" in (arch / "Cũ.md").read_text(encoding="utf-8")
+
+
 def test_lint_numbers_ignore_heading_section_numbers(tmp_path: Path):
     # '### 5.1. So với…' là số thứ tự mục, không phải số đo (báo oan khi viết lại trang FGI-Net).
     inbox = tmp_path / "00_Inbox"

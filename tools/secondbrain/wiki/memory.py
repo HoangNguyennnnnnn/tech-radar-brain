@@ -375,17 +375,29 @@ _LINK_RE = re.compile(r"\[\[([^\]|#]+)([^\]]*)\]\]")    # group1 đích, group2 
 def _redirect_links(vault: str | Path, old_t: str, new_t: str, *, apply: bool) -> int:
     """Đổi mọi [[old…]] → [[new…]] khắp _Wiki (giữ #heading/|nhãn), trả số link. Khớp MỌI cách
     viết tên cũ: '[[A: B]]' (file là 'A- B' do safe_title), khác hoa/thường.
-    `apply=False`: chỉ đếm."""
-    def is_old(m: re.Match[str]) -> bool:
-        return safe_title(m.group(1)).casefold() == old_t.casefold()
+    `apply=False`: chỉ đếm.
 
+    Link trong BẢNG markdown viết `[[Tên\\|nhãn]]` (pipe phải escape) → group1 dính dấu `\\` ở cuối;
+    trước đây so thẳng nên KHÔNG khớp → rename/merge bỏ sót, link gãy (ca đổi tên trang L2CS-Net
+    2026-10-03: '0 link redirect' trong khi bảng các trang khác vẫn trỏ tên cũ). Quét cả `archive/`:
+    gate vẫn kiểm link của trang đã lưu trữ."""
+    def is_old(m: re.Match[str]) -> bool:
+        return safe_title(m.group(1).rstrip("\\")).casefold() == old_t.casefold()
+
+    def repl(m: re.Match[str]) -> str:
+        if not is_old(m):
+            return m.group(0)
+        esc = "\\" if m.group(1).endswith("\\") else ""
+        return f"[[{new_t}{esc}{m.group(2)}]]"
+
+    meta = wiki_dir(vault) / "_meta"
     total = 0
-    for f in wiki_dir(vault).glob("*.md"):
+    for f in wiki_dir(vault).rglob("*.md"):
+        if meta in f.parents:
+            continue
         text = f.read_text("utf-8")
         if (n := sum(1 for m in _LINK_RE.finditer(text) if is_old(m))) and apply:
-            f.write_text(_LINK_RE.sub(
-                lambda m: f"[[{new_t}{m.group(2)}]]" if is_old(m) else m.group(0), text),
-                encoding="utf-8")
+            f.write_text(_LINK_RE.sub(repl, text), encoding="utf-8")
         total += n
     return total
 

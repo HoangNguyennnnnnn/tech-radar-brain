@@ -210,6 +210,33 @@ def _strip_leading_frontmatter(text: str) -> str:
     return text[m.end():].lstrip() if m else text
 
 
+_EMBEDDED_FM = re.compile(
+    r"\A(?P<h1>#[^\n]*\n\s*)?---\n(?P<yaml>(?:[A-Za-z_][\w-]*:[^\n]*\n)+)---\n\s*(?P<h1b>#[^\n]*\n)?")
+
+
+def split_embedded_frontmatter(body: str) -> tuple[str, list[str]]:
+    """Gỡ khối YAML `---…---` ở ĐẦU thân hoặc NGAY SAU H1 đầu → (thân sạch, aliases trong khối).
+
+    Ca 2026-10-01: Gemini dán nguyên note Obsidian (kèm frontmatter riêng) vào `body` của
+    wiki_save → 10/10 trang gaze-estimation có khối `tags/aliases/date` lồng sau H1 và H1 lặp 2 lần.
+    Alias khai trong khối đó KHÔNG có hiệu lực (Obsidian và search chỉ đọc frontmatter đầu file) →
+    hỏi 'GazeTR' không khớp alias. Nên gỡ khối + MANG alias sang frontmatter thật, không vứt đi.
+    """
+    import yaml
+
+    m = _EMBEDDED_FM.match(body.lstrip())
+    if not m:
+        return body, []
+    try:
+        meta = yaml.safe_load(m.group("yaml")) or {}
+    except yaml.YAMLError:
+        return body, []
+    al = meta.get("aliases") or [] if isinstance(meta, dict) else []
+    aliases = [str(a).strip() for a in ([al] if isinstance(al, str) else al) if str(a).strip()]
+    head = m.group("h1") or m.group("h1b") or ""
+    return (head.strip() + "\n\n" if head else "") + body.lstrip()[m.end():].lstrip(), aliases
+
+
 _HDR2 = re.compile(r"^##\s+", re.MULTILINE)
 _PAGE_DELIM = re.compile(r"^=== ?PAGE:.*$\n?", re.MULTILINE)       # vạch tách trang của compile
 _MEDIAWIKI_H2 = re.compile(r"^==\s*([^=\n].*?)\s*==\s*$", re.MULTILINE)
@@ -334,6 +361,9 @@ def write_page(
     page_file = wiki_dir(vault) / f"{title}.md"
     action = "updated" if page_file.exists() else "created"
     ctx = link_ctx or build_link_sanitize_ctx(vault, extra_titles=[title])
+    body, embedded_aliases = split_embedded_frontmatter(body)
+    if embedded_aliases:
+        aliases = [*(aliases or []), *(a for a in embedded_aliases if safe_title(a) != title)]
     body = strip_ingest_artifacts(sanitize_latex_math(body))
     body = raw_cites_to_urls(body, ctx)          # wiki chỉ link wiki: trích nguồn thô → URL gốc
     body = sanitize_wikilinks(

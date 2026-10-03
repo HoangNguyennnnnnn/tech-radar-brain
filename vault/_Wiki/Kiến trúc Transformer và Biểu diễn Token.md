@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["Transformer_deep_learning"]
+sources:
+- Transformer_deep_learning
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-26'
-summary: "Tổng quan về kiến trúc Transformer, cơ chế Attention và phương pháp chuyển đổi văn bản thành vector thông qua embedding và mã hóa vị trí."
+updated: '2026-10-01'
+summary: Tổng quan về kiến trúc Transformer, cơ chế Attention và phương pháp chuyển
+  đổi văn bản thành vector thông qua embedding và mã hóa vị trí.
 aliases: []
 ---
 
@@ -26,6 +28,7 @@ Mỗi token riêng lẻ tiếp tục được chuyển hóa thành một vector 
 - [[Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM]]
 
 ## Liên quan
+- [[Attention Mechanism]]
 - [[Attention Is All You Need]]
 - [[Encoder-decoder compressor]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]

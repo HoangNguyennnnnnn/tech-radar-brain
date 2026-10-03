@@ -8,7 +8,7 @@ summary: Giải thích cách tính toán vector, ma trận Attention, Grouped-Qu
   và các tối ưu hóa phần cứng GPU.
 tags:
 - type/concept
-updated: '2026-09-21'
+updated: '2026-10-01'
 aliases: []
 ---
 
@@ -33,6 +33,7 @@ Chi phí tính toán của cơ chế attention tăng theo bậc toàn phương $
 | **Mistral 7B** | 32 | 8 | [[Grouped-Query Attention]] |
 
 ## Liên quan
+- [[Attention Mechanism]]
 - [[KV-outer Sparse Attention]]
 - [[Attention Is All You Need]]
 - [[Embedding Cache]]

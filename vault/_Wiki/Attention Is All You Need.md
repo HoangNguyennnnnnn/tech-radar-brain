@@ -1,15 +1,18 @@
 ---
+type: concept
 aliases:
 - Attention Is All You Need Paper
 source_count: 4
-sources: ["2026-07-24_ImprovedMeanFlow", "2026-07-23_220513147_Matryoshka", "2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn"]
+sources:
+- 2026-07-24_ImprovedMeanFlow
+- 2026-07-23_220513147_Matryoshka
+- 2026-06-23_Everything_a_Senior_Engineer_Needs_to_Kn
 status: draft
 summary: Bài báo khoa học giới thiệu kiến trúc Transformer, nền tảng cốt lõi cho hầu
   hết các mô hình ngôn ngữ lớn và AI tạo sinh hiện đại.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-26'
+updated: '2026-10-01'
 ---
 
 # Attention Is All You Need
@@ -75,6 +78,7 @@ Bài báo khoa học ra đời năm 2017 bởi các tác giả Ashish Vaswani et
   - Chứng minh mô hình không cần đến các lớp tuần tự (RNN) hay chập (CNN) vẫn đạt kết quả SOTA trong dịch máy (Machine Translation).
 
 ## Liên quan
+- [[Attention Mechanism]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
 - [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
 - [[Kiến trúc Transformer và Biểu diễn Token]]

@@ -6271,4 +6271,799 @@ orphan=0 broken=0 stale=0
 ## [2026-10-03] dream | 15 weak-tie · 0 nguồn quên · 27 thiếu nguồn
 
 ## [2026-10-03] lint | 445 trang
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] query | PagedAttention quản lý bộ nhớ KV cache thế nào
+
+## [2026-09-23] query | AWQ chọn kênh trọng số quan trọng
+
+## [2026-09-23] query | Mem0 quyết định add update hay noop
+
+## [2026-09-23] query | sparse attention indexer huấn luyện
+
+## [2026-09-23] query | cách đo recall@k của hệ truy hồi
+
+## [2026-09-23] lint | 445 trang
+orphan=0 broken=0 stale=0
+
+## [2026-10-01] query | 
+
+## [2026-10-01] save | It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation
+→ [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]] (created)
+
+## [2026-10-01] save | MPIIGaze
+→ [[MPIIGaze]] (created)
+
+## [2026-10-01] save | EYEDIAP
+→ [[EYEDIAP]] (created)
+
+## [2026-10-01] save | Appearance-Based Gaze Estimation
+→ [[Appearance-Based Gaze Estimation]] (created)
+
+## [2026-10-01] evolve | Appearance-Based Gaze Estimation
+→ nối Thị giác Máy tính
+
+## [2026-10-01] save | Attention Mechanism
+→ [[Attention Mechanism]] (created)
+
+## [2026-10-01] evolve | Attention Mechanism
+→ nối Cơ chế Attention và Tối ưu hóa Vector trong Transformer, Kiến trúc Transformer và Biểu diễn Token, Attention Is All You Need
+
+## [2026-10-01] save | CNN Architecture
+→ [[CNN Architecture]] (created)
+
+## [2026-10-01] save | AlexNet
+→ [[AlexNet]] (created)
+
+## [2026-10-01] save | iTracker
+→ [[iTracker]] (created)
+
+## [2026-10-01] evolve | iTracker
+→ nối EYEDIAP
+
+## [2026-10-01] save | Gaze Estimation using Transformer
+→ [[Gaze Estimation using Transformer]] (created)
+
+## [2026-10-01] save | L2CS-Net - Fine-Grained Gaze Estimation in Unconstrained Environments
+→ [[L2CS-Net - Fine-Grained Gaze Estimation in Unconstrained Environments]] (created)
+
+## [2026-10-01] save | Lightweight Gaze Estimation Model Via Fusion Global Information
+→ [[Lightweight Gaze Estimation Model Via Fusion Global Information]] (created)
+
+## [2026-10-03] save | FGI-Net (Lightweight Gaze Estimation Model)
+→ [[FGI-Net (Lightweight Gaze Estimation Model)]] (created)
+
+## [2026-10-03] evolve | FGI-Net (Lightweight Gaze Estimation Model)
+→ nối Lightweight Gaze Estimation Model Via Fusion Global Information, It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation, Gaze Estimation using Transformer
+
+## [2026-10-03] save | FGI-Net (Lightweight Gaze Estimation Model)
+→ REPLACE [[FGI-Net (Lightweight Gaze Estimation Model)]]
+
+## [2026-10-03] evolve | FGI-Net (Lightweight Gaze Estimation Model)
+→ nối L2CS-Net - Fine-Grained Gaze Estimation in Unconstrained Environments
+
+## [2026-10-03] query | 
+
+## [2026-10-03] query | 
+
+## [2026-10-03] query | 
+
+## [2026-10-03] save | ERCF Method Paper (Full Specification)
+→ [[ERCF Method Paper (Full Specification)]] (created)
+
+## [2026-10-03] save | ERCF Method Paper (Full Specification)
+→ REPLACE [[ERCF Method Paper (Full Specification)]]
+
+## [2026-10-03] evolve | ERCF Method Paper (Full Specification)
+→ nối Lightweight Gaze Estimation Model Via Fusion Global Information
+
+## [2026-10-03] save | ERCF ROI and Attention Details
+→ [[ERCF ROI and Attention Details]] (created)
+
+## [2026-10-03] save | ERCF Experimental Design
+→ [[ERCF Experimental Design]] (created)
+
+## [2026-10-03] save | ERCF Research Roadmap
+→ [[ERCF Research Roadmap]] (created)
+
+## [2026-10-03] save | ERCF Master Plan (Full Specification and Research Roadmap)
+→ [[ERCF Master Plan (Full Specification and Research Roadmap)]] (created)
+
+## [2026-10-03] evolve | ERCF Master Plan (Full Specification and Research Roadmap)
+→ nối ERCF Research Roadmap, ERCF Method Paper (Full Specification), ERCF Experimental Design
+
+## [2026-10-03] lint | 458 trang
+orphan=2 broken=4 stale=0
+
+## [2026-10-03] lint | 458 trang
+orphan=2 broken=4 stale=0
+
+## [2026-10-03] lint | 458 trang
+orphan=2 broken=4 stale=0
+
+## [2026-10-03] archive | ERCF Master Plan (Full Specification and Research Roadmap)
+→ _Wiki/archive/
+
+## [2026-10-03] save | ERCF (Eye-ROI Context Fusion)
+→ [[ERCF (Eye-ROI Context Fusion)]] (created)
+
+## [2026-10-03] evolve | ERCF (Eye-ROI Context Fusion)
+→ nối ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+→ [[ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt]] (created)
+
+## [2026-10-03] evolve | ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+→ nối ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Xác định và chuẩn hoá ROI mắt
+→ [[ERCF — Xác định và chuẩn hoá ROI mắt]] (created)
+
+## [2026-10-03] evolve | ERCF — Xác định và chuẩn hoá ROI mắt
+→ nối ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+
+## [2026-10-03] save | ERCF — Trích xuất ROI đa mức và token mắt
+→ [[ERCF — Trích xuất ROI đa mức và token mắt]] (created)
+
+## [2026-10-03] evolve | ERCF — Trích xuất ROI đa mức và token mắt
+→ nối ERCF — Xác định và chuẩn hoá ROI mắt, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Cross-attention điều kiện hoá theo khuôn mặt
+→ [[ERCF — Cross-attention điều kiện hoá theo khuôn mặt]] (created)
+
+## [2026-10-03] evolve | ERCF — Cross-attention điều kiện hoá theo khuôn mặt
+→ nối ERCF — Xác định và chuẩn hoá ROI mắt, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Fusion, gaze head, hàm mất mát và metric
+→ [[ERCF — Fusion, gaze head, hàm mất mát và metric]] (created)
+
+## [2026-10-03] evolve | ERCF — Fusion, gaze head, hàm mất mát và metric
+→ nối ERCF — Trích xuất ROI đa mức và token mắt, ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt, ERCF — Xác định và chuẩn hoá ROI mắt
+
+## [2026-10-03] save | ERCF — Quy trình huấn luyện và tiền xử lý
+→ [[ERCF — Quy trình huấn luyện và tiền xử lý]] (created)
+
+## [2026-10-03] evolve | ERCF — Quy trình huấn luyện và tiền xử lý
+→ nối ERCF — Xác định và chuẩn hoá ROI mắt, ERCF — Fusion, gaze head, hàm mất mát và metric, ERCF — Cross-attention điều kiện hoá theo khuôn mặt
+
+## [2026-10-03] save | ERCF — Geometry-aware ROI tokens
+→ [[ERCF — Geometry-aware ROI tokens]] (created)
+
+## [2026-10-03] evolve | ERCF — Geometry-aware ROI tokens
+→ nối ERCF — Cross-attention điều kiện hoá theo khuôn mặt, ERCF — Xác định và chuẩn hoá ROI mắt, ERCF — Fusion, gaze head, hàm mất mát và metric
+
+## [2026-10-03] save | ERCF — ROI jitter và huấn luyện bền vững
+→ [[ERCF — ROI jitter và huấn luyện bền vững]] (created)
+
+## [2026-10-03] evolve | ERCF — ROI jitter và huấn luyện bền vững
+→ nối ERCF — Quy trình huấn luyện và tiền xử lý, ERCF — Geometry-aware ROI tokens, ERCF — Cross-attention điều kiện hoá theo khuôn mặt
+
+## [2026-10-03] save | ERCF — Reliability-aware eye fusion
+→ [[ERCF — Reliability-aware eye fusion]] (created)
+
+## [2026-10-03] evolve | ERCF — Reliability-aware eye fusion
+→ nối ERCF — Cross-attention điều kiện hoá theo khuôn mặt, ERCF — Trích xuất ROI đa mức và token mắt, ERCF — Geometry-aware ROI tokens
+
+## [2026-10-03] save | ERCF — Kiểm soát context conditioning
+→ [[ERCF — Kiểm soát context conditioning]] (created)
+
+## [2026-10-03] evolve | ERCF — Kiểm soát context conditioning
+→ nối ERCF — Fusion, gaze head, hàm mất mát và metric, ERCF — Reliability-aware eye fusion, ERCF — ROI jitter và huấn luyện bền vững
+
+## [2026-10-03] save | ERCF — Hướng nghiên cứu tạm hoãn
+→ [[ERCF — Hướng nghiên cứu tạm hoãn]] (created)
+
+## [2026-10-03] evolve | ERCF — Hướng nghiên cứu tạm hoãn
+→ nối ERCF — Cross-attention điều kiện hoá theo khuôn mặt, ERCF — Reliability-aware eye fusion, ERCF — Fusion, gaze head, hàm mất mát và metric
+
+## [2026-10-03] save | ERCF — Thiết kế thí nghiệm và đánh giá
+→ [[ERCF — Thiết kế thí nghiệm và đánh giá]] (created)
+
+## [2026-10-03] evolve | ERCF — Thiết kế thí nghiệm và đánh giá
+→ nối ERCF — Xác định và chuẩn hoá ROI mắt, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Kế hoạch cải tiến và lộ trình
+→ [[ERCF — Kế hoạch cải tiến và lộ trình]] (created)
+
+## [2026-10-03] evolve | ERCF — Kế hoạch cải tiến và lộ trình
+→ nối ERCF — Trích xuất ROI đa mức và token mắt, ERCF — Xác định và chuẩn hoá ROI mắt, ERCF — Quy trình huấn luyện và tiền xử lý
+
+## [2026-10-03] save | ERCF (Eye-ROI Context Fusion)
+→ REPLACE [[ERCF (Eye-ROI Context Fusion)]]
+
+## [2026-10-03] evolve | ERCF (Eye-ROI Context Fusion)
+→ nối ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+→ REPLACE [[ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt]]
+
+## [2026-10-03] evolve | ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+→ nối ERCF — Geometry-aware ROI tokens, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Xác định và chuẩn hoá ROI mắt
+→ REPLACE [[ERCF — Xác định và chuẩn hoá ROI mắt]]
+
+## [2026-10-03] evolve | ERCF — Xác định và chuẩn hoá ROI mắt
+→ nối ERCF — Reliability-aware eye fusion, ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+
+## [2026-10-03] save | ERCF — Trích xuất ROI đa mức và token mắt
+→ REPLACE [[ERCF — Trích xuất ROI đa mức và token mắt]]
+
+## [2026-10-03] evolve | ERCF — Trích xuất ROI đa mức và token mắt
+→ nối ERCF — Kiểm soát context conditioning, ERCF — Hướng nghiên cứu tạm hoãn, ERCF — Quy trình huấn luyện và tiền xử lý
+
+## [2026-10-03] save | ERCF — Cross-attention điều kiện hoá theo khuôn mặt
+→ NOOP [[ERCF — Cross-attention điều kiện hoá theo khuôn mặt]]
+
+## [2026-10-03] evolve | ERCF — Cross-attention điều kiện hoá theo khuôn mặt
+→ nối ERCF — Kế hoạch cải tiến và lộ trình, ERCF — Thiết kế thí nghiệm và đánh giá
+
+## [2026-10-03] save | ERCF — Fusion, gaze head, hàm mất mát và metric
+→ NOOP [[ERCF — Fusion, gaze head, hàm mất mát và metric]]
+
+## [2026-10-03] evolve | ERCF — Fusion, gaze head, hàm mất mát và metric
+→ nối ERCF — Kế hoạch cải tiến và lộ trình, ERCF — Thiết kế thí nghiệm và đánh giá, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Quy trình huấn luyện và tiền xử lý
+→ NOOP [[ERCF — Quy trình huấn luyện và tiền xử lý]]
+
+## [2026-10-03] evolve | ERCF — Quy trình huấn luyện và tiền xử lý
+→ nối ERCF — Kiểm soát context conditioning, ERCF — Hướng nghiên cứu tạm hoãn, ERCF — Thiết kế thí nghiệm và đánh giá
+
+## [2026-10-03] save | ERCF — Geometry-aware ROI tokens
+→ REPLACE [[ERCF — Geometry-aware ROI tokens]]
+
+## [2026-10-03] evolve | ERCF — Geometry-aware ROI tokens
+→ nối ERCF — Xác định và chuẩn hoá ROI mắt, ERCF — Kiểm soát context conditioning, ERCF — Hướng nghiên cứu tạm hoãn
+
+## [2026-10-03] save | ERCF — ROI jitter và huấn luyện bền vững
+→ REPLACE [[ERCF — ROI jitter và huấn luyện bền vững]]
+
+## [2026-10-03] evolve | ERCF — ROI jitter và huấn luyện bền vững
+→ nối ERCF — Geometry-aware ROI tokens, ERCF — Reliability-aware eye fusion, ERCF — Hướng nghiên cứu tạm hoãn
+
+## [2026-10-03] save | ERCF — Reliability-aware eye fusion
+→ REPLACE [[ERCF — Reliability-aware eye fusion]]
+
+## [2026-10-03] evolve | ERCF — Reliability-aware eye fusion
+→ nối ERCF — Geometry-aware ROI tokens, ERCF — Trích xuất ROI đa mức và token mắt, ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+
+## [2026-10-03] save | ERCF — Kiểm soát context conditioning
+→ REPLACE [[ERCF — Kiểm soát context conditioning]]
+
+## [2026-10-03] evolve | ERCF — Kiểm soát context conditioning
+→ nối ERCF — Reliability-aware eye fusion, ERCF — ROI jitter và huấn luyện bền vững, ERCF — Hướng nghiên cứu tạm hoãn
+
+## [2026-10-03] save | ERCF — Hướng nghiên cứu tạm hoãn
+→ REPLACE [[ERCF — Hướng nghiên cứu tạm hoãn]]
+
+## [2026-10-03] evolve | ERCF — Hướng nghiên cứu tạm hoãn
+→ nối ERCF — Reliability-aware eye fusion, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Thiết kế thí nghiệm và đánh giá
+→ REPLACE [[ERCF — Thiết kế thí nghiệm và đánh giá]]
+
+## [2026-10-03] evolve | ERCF — Thiết kế thí nghiệm và đánh giá
+→ nối ERCF — Xác định và chuẩn hoá ROI mắt, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Kế hoạch cải tiến và lộ trình
+→ NOOP [[ERCF — Kế hoạch cải tiến và lộ trình]]
+
+## [2026-10-03] evolve | ERCF — Kế hoạch cải tiến và lộ trình
+→ nối ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF (Eye-ROI Context Fusion)
+→ NOOP [[ERCF (Eye-ROI Context Fusion)]]
+
+## [2026-10-03] save | ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+→ NOOP [[ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt]]
+
+## [2026-10-03] evolve | ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+→ nối ERCF — Thiết kế thí nghiệm và đánh giá
+
+## [2026-10-03] save | ERCF — Xác định và chuẩn hoá ROI mắt
+→ NOOP [[ERCF — Xác định và chuẩn hoá ROI mắt]]
+
+## [2026-10-03] save | ERCF — Trích xuất ROI đa mức và token mắt
+→ NOOP [[ERCF — Trích xuất ROI đa mức và token mắt]]
+
+## [2026-10-03] evolve | ERCF — Trích xuất ROI đa mức và token mắt
+→ nối ERCF — ROI jitter và huấn luyện bền vững, ERCF — Thiết kế thí nghiệm và đánh giá, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Cross-attention điều kiện hoá theo khuôn mặt
+→ NOOP [[ERCF — Cross-attention điều kiện hoá theo khuôn mặt]]
+
+## [2026-10-03] save | ERCF — Fusion, gaze head, hàm mất mát và metric
+→ NOOP [[ERCF — Fusion, gaze head, hàm mất mát và metric]]
+
+## [2026-10-03] evolve | ERCF — Fusion, gaze head, hàm mất mát và metric
+→ nối Lightweight Gaze Estimation Model Via Fusion Global Information
+
+## [2026-10-03] save | ERCF — Quy trình huấn luyện và tiền xử lý
+→ NOOP [[ERCF — Quy trình huấn luyện và tiền xử lý]]
+
+## [2026-10-03] evolve | ERCF — Quy trình huấn luyện và tiền xử lý
+→ nối ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+
+## [2026-10-03] save | ERCF — Geometry-aware ROI tokens
+→ NOOP [[ERCF — Geometry-aware ROI tokens]]
+
+## [2026-10-03] save | ERCF — ROI jitter và huấn luyện bền vững
+→ NOOP [[ERCF — ROI jitter và huấn luyện bền vững]]
+
+## [2026-10-03] evolve | ERCF — ROI jitter và huấn luyện bền vững
+→ nối ERCF — Thiết kế thí nghiệm và đánh giá, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Reliability-aware eye fusion
+→ NOOP [[ERCF — Reliability-aware eye fusion]]
+
+## [2026-10-03] evolve | ERCF — Reliability-aware eye fusion
+→ nối ERCF — Quy trình huấn luyện và tiền xử lý, ERCF — Thiết kế thí nghiệm và đánh giá, ERCF Master Plan (Full Specification and Research Roadmap)
+
+## [2026-10-03] save | ERCF — Kiểm soát context conditioning
+→ NOOP [[ERCF — Kiểm soát context conditioning]]
+
+## [2026-10-03] evolve | ERCF — Kiểm soát context conditioning
+→ nối ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+
+## [2026-10-03] save | ERCF — Hướng nghiên cứu tạm hoãn
+→ NOOP [[ERCF — Hướng nghiên cứu tạm hoãn]]
+
+## [2026-10-03] save | ERCF — Thiết kế thí nghiệm và đánh giá
+→ NOOP [[ERCF — Thiết kế thí nghiệm và đánh giá]]
+
+## [2026-10-03] save | ERCF — Kế hoạch cải tiến và lộ trình
+→ NOOP [[ERCF — Kế hoạch cải tiến và lộ trình]]
+
+## [2026-10-03] save | ERCF (Eye-ROI Context Fusion)
+→ NOOP [[ERCF (Eye-ROI Context Fusion)]]
+
+## [2026-10-03] save | ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt
+→ NOOP [[ERCF — Backbone đa mức và nhánh ngữ cảnh khuôn mặt]]
+
+## [2026-10-03] save | ERCF — Xác định và chuẩn hoá ROI mắt
+→ NOOP [[ERCF — Xác định và chuẩn hoá ROI mắt]]
+
+## [2026-10-03] save | ERCF — Trích xuất ROI đa mức và token mắt
+→ NOOP [[ERCF — Trích xuất ROI đa mức và token mắt]]
+
+## [2026-10-03] save | ERCF — Cross-attention điều kiện hoá theo khuôn mặt
+→ NOOP [[ERCF — Cross-attention điều kiện hoá theo khuôn mặt]]
+
+## [2026-10-03] save | ERCF — Fusion, gaze head, hàm mất mát và metric
+→ NOOP [[ERCF — Fusion, gaze head, hàm mất mát và metric]]
+
+## [2026-10-03] save | ERCF — Quy trình huấn luyện và tiền xử lý
+→ NOOP [[ERCF — Quy trình huấn luyện và tiền xử lý]]
+
+## [2026-10-03] save | ERCF — Geometry-aware ROI tokens
+→ NOOP [[ERCF — Geometry-aware ROI tokens]]
+
+## [2026-10-03] save | ERCF — ROI jitter và huấn luyện bền vững
+→ NOOP [[ERCF — ROI jitter và huấn luyện bền vững]]
+
+## [2026-10-03] save | ERCF — Reliability-aware eye fusion
+→ NOOP [[ERCF — Reliability-aware eye fusion]]
+
+## [2026-10-03] save | ERCF — Kiểm soát context conditioning
+→ NOOP [[ERCF — Kiểm soát context conditioning]]
+
+## [2026-10-03] save | ERCF — Hướng nghiên cứu tạm hoãn
+→ NOOP [[ERCF — Hướng nghiên cứu tạm hoãn]]
+
+## [2026-10-03] save | ERCF — Thiết kế thí nghiệm và đánh giá
+→ NOOP [[ERCF — Thiết kế thí nghiệm và đánh giá]]
+
+## [2026-10-03] save | ERCF — Kế hoạch cải tiến và lộ trình
+→ NOOP [[ERCF — Kế hoạch cải tiến và lộ trình]]
+
+## [2026-10-03] archive | Lightweight Gaze Estimation Model Via Fusion Global Information
+→ _Wiki/archive/
+
+## [2026-10-03] save | FGI-Net (Lightweight Gaze Estimation Model)
+→ REPLACE [[FGI-Net (Lightweight Gaze Estimation Model)]]
+
+## [2026-10-03] evolve | FGI-Net (Lightweight Gaze Estimation Model)
+→ nối Appearance-Based Gaze Estimation, iTracker
+
+## [2026-10-03] lint | 472 trang
+orphan=0 broken=0 stale=0
+
+## [2026-10-03] lint | 472 trang
 orphan=0 broken=0 stale=0

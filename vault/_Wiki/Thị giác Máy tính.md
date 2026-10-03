@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - Computer Vision
 - CV
@@ -8,9 +9,9 @@ status: draft
 tags:
 - type/concept
 - auto-concept
-type: concept
-updated: '2026-07-24'
-summary: "Lĩnh vực AI cho phép máy tính hiểu và xử lý hình ảnh hoặc video tương tự như thị giác con người."
+updated: '2026-10-01'
+summary: Lĩnh vực AI cho phép máy tính hiểu và xử lý hình ảnh hoặc video tương tự
+  như thị giác con người.
 ---
 
 # Thị giác Máy tính
@@ -24,5 +25,6 @@ Thị giác Máy tính (Computer Vision) là một lĩnh vực của trí tuệ 
 - **Nghiên cứu liên tục:** Các nghiên cứu mới liên tục xuất hiện, tập trung vào cải thiện độ chính xác, hiệu quả và khả năng ứng dụng của các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] Thị giác Máy tính trong các môi trường phức tạp.
 
 ## Liên quan
+- [[Appearance-Based Gaze Estimation]]
 - [[Named entity recognition]]
 - [[Expert Systems]]

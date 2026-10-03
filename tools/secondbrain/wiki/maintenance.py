@@ -58,6 +58,7 @@ class LintReport:
     duplicated_passages: list[str] = field(default_factory=list)  # ≥3 câu nguyên văn ở 2 trang
     oversized_pages: list[str] = field(default_factory=list)      # thân > trần → phải tách
     vanished_pages: list[str] = field(default_factory=list)       # bị xoá NGOÀI tool → link gãy
+    unsourced_numbers: list[str] = field(default_factory=list)    # nhiều số đo mà KHÔNG nguồn
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -86,6 +87,8 @@ class LintReport:
             ("Trang QUÁ LỚN (phải tách thành nhiều trang khái niệm)", self.oversized_pages),
             ("Trang BIẾN MẤT ngoài tool (log có tạo, không có merge/rename/archive → link gãy)",
              self.vanished_pages),
+            ("Trang nhiều SỐ ĐO mà KHÔNG có nguồn (không kiểm được — gắn nguồn hoặc khai 'nội bộ')",
+             self.unsourced_numbers),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
@@ -151,6 +154,20 @@ _LINK_TARGET_RE = re.compile(r"\[\[[^\]]*\]\]|\]\([^)]*\)|https?://\S+")
 # Số thứ tự MỤC ở đầu heading ('### 5.1. So với…') không phải số đo. Bị báo oan khi viết lại trang
 # FGI-Net 2026-10-03 (5.1/5.2/5.4); trang ERCF lọt qua chỉ vì nguồn tình cờ có cùng số mục.
 _HEADING_NUM_RE = re.compile(r"^(#{1,6}\s*)[\d.]+\s", re.M)
+# Callout KHAI BÁO số của chính dự án ('> [!note] Kết quả nội bộ …' + các dòng '>' theo sau): số đo
+# trong đó KHÔNG đến từ nguồn trang trích mà từ thí nghiệm của người dùng — đã khai minh bạch nên
+# không phải "chép sai / nguồn chưa khai". Ca FGI-Net: 2.86°/3.25° của ROI-CA bị báo mãi.
+_INTERNAL_CALLOUT = re.compile(
+    r"^>\s*\[![\w-]+\][^\n]*(?:nội bộ|internal)[^\n]*\n(?:>[^\n]*\n?)*", re.M | re.I)
+
+
+def measurement_numbers(body: str) -> list[str]:
+    """Các SỐ ĐO (thập phân / có đơn vị) trên thân trang, đã bỏ: ID arXiv, số trong URL/tên trang
+    wikilink, số thứ tự mục ở heading, và số trong callout 'Kết quả nội bộ'. Dùng chung cho lint
+    `unsupported_numbers`/`unsourced_numbers` và guard ghi `content_guard`."""
+    body = _INTERNAL_CALLOUT.sub("", body)
+    body = _HEADING_NUM_RE.sub("", _LINK_TARGET_RE.sub(" ", _ARXIV_ID_RE.sub(" ", body)))
+    return list(dict.fromkeys(_MEASURE_RE.findall(body)))
 
 
 def _number_readings(tok: str) -> set[float]:
@@ -203,8 +220,7 @@ def _unsupported_numbers(
         src |= cache[slug]
     if not src:
         return []                    # không nguồn nào đọc được → rule `weak_support` lo, đừng đoán
-    body = _HEADING_NUM_RE.sub("", _LINK_TARGET_RE.sub(" ", _ARXIV_ID_RE.sub(" ", p.body)))
-    miss = [t for t in dict.fromkeys(_MEASURE_RE.findall(body))
+    miss = [t for t in measurement_numbers(p.body)
             if not (_number_readings(t) & src)]
     return miss[:limit]
 
@@ -288,6 +304,11 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
             elif canon is None:
                 rep.broken_links.append(f"{p.title} → [[{t}]]")
                 broken_by[t] += 1
+        # Trang ĐÃ ARCHIVE: link vẫn phải resolve (kiểm ở trên, gate cần), nhưng KHÔNG vào các hàng
+        # đợi rà/duyệt bên dưới — đã loại khỏi truy hồi rồi. Trước đây trang dump ERCF và trang FGI
+        # sai số đã lưu trữ vẫn nằm trong 'Write-back chưa review', bắt người dùng duyệt thứ đã bỏ.
+        if not _is_active(p):
+            continue
         if not p.meta.get("type") or not p.meta.get("updated"):
             rep.missing_frontmatter.append(p.title)
         # Entity/concept nên có aliases (đa ngữ T0) + summary (profile T1 + index) — _SCHEMA §2.4.
@@ -383,7 +404,32 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     rep.oversized_pages = [f"{p.title} ({len(p.body):,} ký tự)" for p in pages
                            if len(p.body) > MAX_PAGE_CHARS and _is_active(p)]
     rep.vanished_pages = _vanished_pages(vault, pages)
+    rep.unsourced_numbers = [
+        f"{p.title} ({len(nums)} số: {' · '.join(nums[:5])}…)" for p in pages
+        if len(nums := numbers_needing_source(vault, p)) >= MIN_UNSOURCED_NUMBERS]
     return rep
+
+
+MIN_UNSOURCED_NUMBERS = 5   # đo vault: chỉ 1 trang ngoài project/ chạm ngưỡng (AWQ hay GPTQ, 20 số)
+
+
+def numbers_needing_source(vault: str | Path, p: Note) -> list[str]:
+    """Số đo KHÔNG kiểm được vì trang không có nguồn thô nào đọc được (rỗng nếu được miễn).
+
+    Lỗ mà `unsupported_numbers` không phủ: luật đó chỉ chạy khi trang CÓ nguồn. Trang FGI-Net tiếng
+    Việt (Gemini 2026-10-01) có ~100 số và bảng benchmark bịa — lọt hoàn toàn vì `sources: []`.
+    Miễn: trang điều hướng, trang `project/…` (số đo-tại-chỗ của repo), tin radar (nguồn ghi trong
+    thân, pipeline radar sở hữu), trang đã archive; số trong callout 'Kết quả nội bộ' không tính.
+    """
+    from .ledger import _resolve_source_cite, cite_slug
+
+    tags = [str(t) for t in (p.meta.get("tags") or [])]
+    if (not _is_active(p) or str(p.meta.get("type")) in _NAV_TYPES or "type/radar" in tags
+            or any(t.startswith("project/") for t in tags) or p.title.startswith("Radar")):
+        return []
+    if any(_resolve_source_cite(vault, cite_slug(str(s))) for s in (p.meta.get("sources") or [])):
+        return []
+    return measurement_numbers(p.body)
 
 
 def _duplicated_passages(pages: list[Note], min_shared: int = 3) -> list[str]:

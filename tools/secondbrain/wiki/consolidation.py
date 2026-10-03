@@ -453,6 +453,13 @@ def enrich_from_raw(vault: str | Path, title: str) -> dict:
     if not addition.strip():
         return {"title": note.title, "action": "noop", "reason": "no_quant",
                 "old_len": len(note.body), "new_len": len(note.body), "added": 0}
+    # Khối đã nằm ở trang KHÁC (nhiều trang cùng trích 1 nguồn) → không dán lại: mỗi ý ở MỘT trang.
+    from .memory import drop_owned_elsewhere
+
+    addition = drop_owned_elsewhere(vault, main_title, addition)
+    if not addition.strip():
+        return {"title": note.title, "action": "noop", "reason": "owned_elsewhere",
+                "old_len": len(note.body), "new_len": len(note.body), "added": 0}
     old_len = len(note.body)
     res = merge_page(
         vault, main_title,

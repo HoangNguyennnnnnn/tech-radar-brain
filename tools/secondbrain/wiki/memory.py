@@ -120,6 +120,108 @@ def content_guard(
         "reason": "duplicate", "duplicate_sentences": dup[:20], "duplicate_pages": per_page}
 
 
+def drop_owned_elsewhere(vault: str | Path, target: str, text: str) -> str:
+    """Bỏ các DÒNG mà mọi câu (≥8 từ) trong đó đã nằm NGUYÊN VĂN ở trang khác đang hiệu lực.
+
+    Dùng cho đường TỰ ĐỘNG chèn khối thô vào trang (`enrich_from_raw`, write-back Reactive CEGAR).
+    Đo vault 2026-10-03: cả 4 khối trùng lớn (39/37/35/13 câu, 16 cặp trang) đều do 2 đường này
+    dán CÙNG một khối của nguồn vào MỌI trang trích nguồn đó — vd đoạn paper OnlineWiCER nằm cả ở
+    'KV Cache' lẫn 'Reranker'. `merge_page` chỉ khử trùng với chính trang đích nên không chặn được.
+    """
+    from .text import prose_sentences, sentence_owners
+
+    owners = sentence_owners({p.title: p.body for p in iter_wiki_pages(vault)
+                              if _is_active(p) and p.title != target})
+    keep = []
+    for ln in text.split("\n"):
+        ss = prose_sentences(ln)
+        if ss and all(s in owners for s in ss):
+            continue
+        keep.append(ln)
+    return "\n".join(keep)
+
+
+def _norm_title(s: str) -> str:
+    """So khớp tiêu đề paper bỏ qua dấu câu/hoa-thường: 'L2CS-Net: Fine-Grained …' ≡ 'L2CS-Net -
+    Fine-Grained …' (tên file không được chứa ':' nên agent hay thay bằng ' - ')."""
+    return re.sub(r"[\W_]+", " ", str(s).casefold()).strip()
+
+
+def _raw_titles(vault: str | Path, sources: list[str]) -> list[str]:
+    """Heading đầu của các note THÔ trong `sources` — với capture arXiv là tiêu đề paper."""
+    from .ledger import _resolve_source_cite
+
+    wd = wiki_dir(vault).resolve()
+    out = []
+    for s in sources:
+        p = _resolve_source_cite(vault, s)
+        if p is None or wd in p.resolve().parents:
+            continue
+        try:
+            head = next((ln for ln in load_note(p).body.splitlines() if ln.startswith("# ")), "")
+        except (OSError, ValueError):
+            continue
+        if t := head[2:].strip():
+            out.append(t)
+    return out
+
+
+def provenance_guard(
+    vault: str | Path, target: str, title: str, body: str, *, sources: list[str],
+    aliases: list[str] | None, has_raw_source: bool, exempt: bool, is_new: bool,
+    prior_body: str = "",
+) -> dict | None:
+    """3 kiểu hỏng provenance có thật, 0 LLM. Trả dict lỗi hoặc None.
+
+    1) SỐ ĐO KHÔNG NGUỒN: ≥5 số đo MỚI mà trang không có nguồn thô → không ai kiểm được. Trang
+       FGI-Net tiếng Việt (Gemini 2026-10-01, `sources: []`) có bảng benchmark bịa: FLOPs 0.98G
+       thay 0.38G, phương pháp không có trong paper. Số của chính dự án → khai trong callout
+       'Kết quả nội bộ'.
+    2) TÊN TRANG = NGUYÊN TIÊU ĐỀ PAPER (không viết HOA nên lọt `_shouty_title`): 'L2CS-Net -
+       Fine-Grained Gaze Estimation in Unconstrained Environments', 'Gaze Estimation using
+       Transformer'… Chỉ chặn khi TẠO MỚI.
+    3) TRANG THỨ HAI CHO CÙNG MỘT PAPER: trang mới tự nhận là trang của paper (tiêu đề paper nằm
+       trong tên/alias/H1) trong khi đã có trang mang đúng tên paper đó.
+    """
+    from .maintenance import MIN_UNSOURCED_NUMBERS, measurement_numbers
+
+    if not has_raw_source and not exempt:
+        old = set(measurement_numbers(prior_body))
+        new_nums = [n for n in measurement_numbers(body) if n not in old]
+        if len(new_nums) >= MIN_UNSOURCED_NUMBERS:
+            return {"error": (
+                f"SỐ ĐO KHÔNG NGUỒN: {len(new_nums)} số đo mới ({' · '.join(new_nums[:6])}…) mà "
+                "trang không có nguồn thô → không kiểm được, dễ thành số bịa. Gắn sources=[note "
+                "thô / URL paper] (URL được tự capture); nội dung người dùng dán → capture_text "
+                "trước. "
+                "Số từ thí nghiệm của chính dự án → đặt trong callout '> [!note] Kết quả nội bộ'."),
+                "reason": "unsourced_numbers", "numbers": new_nums[:20]}
+    raw = {_norm_title(t): t for t in _raw_titles(vault, sources)}
+    raw.pop("", None)
+    if is_new and (paper := raw.get(_norm_title(title))) and len(_norm_title(title).split()) >= 4:
+        return {"error": (
+            f"Tên trang {title!r} là NGUYÊN TIÊU ĐỀ PAPER. Đặt tên = TÊN KHÁI NIỆM / phương pháp "
+            "(vd 'L2CS-Net', 'GazeTR'), tiêu đề paper đầy đủ để trong `aliases` + thân. Lý do: tên "
+            "trang là khoá khớp link/alias/tìm kiếm; tiêu đề paper dài làm link gãy khi đổi tên."),
+            "reason": "paper_title", "paper_title": paper}
+    if raw:
+        h1 = next((ln[2:] for ln in body.splitlines() if ln.startswith("# ")), "")
+        claims = " | ".join(_norm_title(x) for x in [title, h1, *(aliases or [])])
+        live = {}
+        for p in iter_wiki_pages(vault):
+            if _is_active(p) and p.title != target:
+                for n in [p.title, *(str(a) for a in (p.meta.get("aliases") or []))]:
+                    live.setdefault(_norm_title(n), p.title)
+        for key, paper in raw.items():
+            if key in live and key in claims:
+                return {"error": (
+                    f"Trang [[{live[key]}]] đã là trang của paper «{paper}». Đừng tạo trang thứ "
+                    f"hai cho cùng paper: cập nhật [[{live[key]}]], hoặc tách KHÁI NIỆM CON với "
+                    "tên riêng (không lấy tiêu đề paper làm tên/alias/H1)."),
+                    "reason": "same_paper", "existing": live[key]}
+    return None
+
+
 @locked_write
 def save_page(
     vault: str | Path, title: str, body: str, *,
@@ -165,9 +267,19 @@ def save_page(
                 "sai thì báo người dùng chạy `sb wiki rename`/`sb wiki merge`."),
                 "reason": "alias_clash", "title": target, "decision": decision["action"]}
     if guard and decision["action"] != "noop":
-        prior = ""
+        prior, prior_meta = "", {}
         if decision["action"] == "update":
-            prior = load_note(wiki_dir(vault) / f"{target}.md").body
+            old_note = load_note(wiki_dir(vault) / f"{target}.md")
+            prior, prior_meta = old_note.body, old_note.meta
+        old_srcs = [str(s) for s in (prior_meta.get("sources") or [])]
+        bad = provenance_guard(
+            vault, target, title, body, sources=sources, aliases=aliases,
+            has_raw_source=from_raw or _normalize_sources(vault, old_srcs)[1],
+            exempt=any(str(t).startswith("project/") for t in (prior_meta.get("tags") or []))
+            or (page_type or str(prior_meta.get("type") or "")) in _NAV_TYPES,
+            is_new=decision["action"] == "add", prior_body=prior)
+        if bad is not None:
+            return {**bad, "title": target, "decision": decision["action"]}
         if (bad := content_guard(vault, target, body, prior_body=prior)) is not None:
             return {**bad, "title": target, "decision": decision["action"]}
     if decision["action"] == "noop":

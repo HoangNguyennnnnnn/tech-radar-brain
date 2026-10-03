@@ -615,6 +615,18 @@ def test_lint_flags_unreviewed_writeback(tmp_path: Path):
     assert "Đã duyệt" not in rep.unreviewed_writeback          # đã promote evergreen
 
 
+def test_lint_queues_skip_archived_pages_but_still_check_their_links(tmp_path: Path):
+    # Trang đã archive (dump bị tách, trang bịa số) không được bắt người dùng duyệt nữa —
+    # nhưng link trong nó vẫn phải resolve (gate dựa vào broken_links).
+    wiki.write_page(tmp_path, "Dump cũ", "Nháp LLM.", page_type="note")
+    wiki.archive_page(tmp_path, "Dump cũ")
+    arch = tmp_path / "_Wiki" / "archive" / "Dump cũ.md"     # write_page tự gỡ link gãy → ghi tay
+    arch.write_text(arch.read_text(encoding="utf-8") + "\nTrỏ [[Trang Ma]].\n", encoding="utf-8")
+    rep = wiki.lint(tmp_path)
+    assert "Dump cũ" not in rep.unreviewed_writeback
+    assert any("Trang Ma" in b for b in rep.broken_links)
+
+
 def test_lint_skips_radar_notes_as_writeback(tmp_path: Path):
     # Radar topic notes = type=note + draft cố ý (hàng trăm) — không phải write-back cá nhân.
     wiki.write_page(
@@ -1422,6 +1434,94 @@ def test_lint_flags_duplicates_oversized_and_vanished_pages(tmp_path: Path):
     assert rep.duplicated_passages == ["A ⟷ B: 3 câu"]
     assert rep.oversized_pages and rep.oversized_pages[0].startswith("To ")
     assert [v.split(" (")[0] for v in rep.vanished_pages] == ["Mất ngầm"]
+
+
+def _paper_raw(vault: Path, slug: str, title: str, text: str) -> None:
+    inbox = vault / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    (inbox / f"{slug}.md").write_text(
+        f"---\nsource: https://arxiv.org/abs/x\n---\n# {title}\n\n{text}\n", encoding="utf-8")
+
+
+def test_save_refuses_many_numbers_without_source_but_allows_internal_callout(tmp_path: Path):
+    # Trang FGI-Net tiếng Việt (Gemini 2026-10-01, `sources: []`) có bảng benchmark BỊA (FLOPs 0.98G
+    # thay 0.38G…) — lint số liệu không chạy vì trang không có nguồn để so.
+    table = "| A | 3.74° | 0.98G |\n| B | 4.27° | 5.42° |\n| C | 3.99° | 10.19° |"
+    res = wiki.save_page(tmp_path, "Bảng không nguồn", f"Kết quả các phương pháp.\n\n{table}")
+    assert res.get("reason") == "unsourced_numbers" and "0.98" in res["error"]
+    # Có nguồn thô → được ghi (lint unsupported_numbers sẽ đối chiếu từng số với nguồn).
+    _paper_raw(tmp_path, "p", "Some Paper", "Bảng: 3.74 0.98 4.27 5.42 3.99 10.19.")
+    assert "error" not in wiki.save_page(tmp_path, "Bảng có nguồn", table, sources=["p"])
+    # Số từ thí nghiệm CỦA DỰ ÁN, khai minh bạch trong callout 'Kết quả nội bộ' → được ghi, lint im.
+    internal = ("Ý chính của trang.\n\n> [!note] Kết quả nội bộ (PoC 3-fold)\n"
+                "> ROI-CA đạt 2.86° test, 3.25° val, 11.6M tham số, 1.2 ms, 4.5% lỗi.")
+    assert "error" not in wiki.save_page(tmp_path, "Ghi chú dự án", internal)
+    assert not any(s.startswith("Ghi chú dự án") for s in wiki.lint(tmp_path).unsourced_numbers)
+
+
+def test_save_refuses_full_paper_title_as_page_name(tmp_path: Path):
+    # 'L2CS-Net - Fine-Grained…' không viết HOA nên lọt `_shouty_title` (agent thay ':' bằng ' - ').
+    _paper_raw(tmp_path, "l2cs",
+               "L2CS-Net: Fine-Grained Gaze Estimation in Unconstrained Environments",
+               "Nội dung paper.")
+    res = wiki.save_page(tmp_path, "L2CS-Net - Fine-Grained Gaze Estimation in Unconstrained "
+                         "Environments", "Trang về paper.", sources=["l2cs"])
+    assert res.get("reason") == "paper_title"
+    assert "error" not in wiki.save_page(tmp_path, "L2CS-Net", "Trang về paper.", sources=["l2cs"])
+
+
+def test_save_refuses_second_page_for_same_paper_but_allows_sub_concepts(tmp_path: Path):
+    # Gemini tạo trang FGI-Net thứ hai (H1 chứa nguyên tiêu đề paper) dù đã có trang mang tên paper.
+    paper = "Lightweight Gaze Estimation Model Via Fusion Global Information"
+    _paper_raw(tmp_path, "fgi", paper, "Nội dung paper.")
+    _page(tmp_path, paper, "Trang paper có sẵn.")
+    res = wiki.save_page(tmp_path, "FGI-Net", f"# {paper} (FGI-Net)\n\nTóm tắt khác.",
+                         sources=["fgi"])
+    assert res.get("reason") == "same_paper" and res["existing"] == paper
+    # Tách KHÁI NIỆM CON từ cùng paper (tên riêng, không tự nhận là trang paper) → hợp lệ.
+    assert "error" not in wiki.save_page(tmp_path, "Res_CBAM", "Module attention.", sources=["fgi"])
+
+
+def test_enrich_does_not_paste_same_raw_block_into_second_page(tmp_path: Path):
+    # Gốc của 16 cặp trang trùng cũ: `enrich` dán CÙNG khối định lượng của một nguồn vào MỌI trang
+    # trích nguồn đó (đoạn paper OnlineWiCER nằm cả ở 'KV Cache' lẫn 'Reranker').
+    from secondbrain.wiki.consolidation import enrich_from_raw
+
+    _paper_raw(tmp_path, "w", "WiCER Paper",
+               "One to two iterations recover 80% of lost quality "
+               "with mean score 3.24 versus 1.99.\n\n"
+               "Accuracy rises from 41.2% to 63.5% on the hardest split of the benchmark suite.")
+    _page(tmp_path, "Trang A", "Nội dung A.", sources=["w"])
+    _page(tmp_path, "Trang B", "Nội dung B.", sources=["w"])
+    first = enrich_from_raw(tmp_path, "Trang A")
+    assert first["added"] > 0
+    second = enrich_from_raw(tmp_path, "Trang B")
+    assert second["action"] == "noop" and second["reason"] == "owned_elsewhere"
+    assert wiki.lint(tmp_path).duplicated_passages == []
+
+
+def test_repair_dedupes_passages_zero_loss_keeping_most_on_topic_page(tmp_path: Path):
+    # Nợ cũ: 4 khối (39/37/35/13 câu) dán vào 2–5 trang. Repair giữ ở trang hợp TÊN nhất, gỡ khỏi
+    # trang còn lại — chỉ gỡ dòng mà mọi câu đều đã có ở trang giữ ⇒ không mất câu nào.
+    from secondbrain import repair
+    from secondbrain.vault_io import load_note
+    from secondbrain.wiki.text import prose_sentences
+
+    block = ("Full context KV cache inference keeps every document in the cache window.\n"
+             "Full context KV cache inference avoids retrieval errors entirely on short corpora.\n"
+             "Full context KV cache inference costs more memory than retrieval on long corpora.\n")
+    _page(tmp_path, "Full-context KV cache inference", "Trang đúng chủ đề.\n\n" + block)
+    _page(tmp_path, "Cache-Augmented Generation", "Ý riêng của CAG không trùng ai cả nhé.\n\n"
+          "## Bổ sung định lượng từ nguồn\n\n" + block)
+    before = set().union(*(prose_sentences(p.body) for p in wiki.iter_wiki_pages(tmp_path)))
+    repair.apply(tmp_path, repair.plan(tmp_path))
+    cag = load_note(tmp_path / "_Wiki" / "Cache-Augmented Generation.md").body
+    full = load_note(tmp_path / "_Wiki" / "Full-context KV cache inference.md").body
+    assert "keeps every document" not in cag and "keeps every document" in full
+    assert "Ý riêng của CAG" in cag and "Bổ sung định lượng" not in cag     # vỏ mục rỗng bị gỡ
+    after = set().union(*(prose_sentences(p.body) for p in wiki.iter_wiki_pages(tmp_path)))
+    assert before == after                                                  # zero-loss
+    assert wiki.lint(tmp_path).duplicated_passages == []
 
 
 def test_write_page_strips_embedded_frontmatter_and_keeps_its_aliases(tmp_path: Path):

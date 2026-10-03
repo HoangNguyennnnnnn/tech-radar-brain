@@ -135,6 +135,68 @@ def _legacy_split(text: str) -> tuple[str, list[str]]:
     return (text if new == text else re.sub(r"\n{3,}", "\n\n", new)), dropped
 
 
+_AUTO_SECTIONS = ("## Bổ sung định lượng từ nguồn", "## Cập nhật từ truy vấn")
+
+
+def _dedupe_passages(pages: list, bodies: dict, min_shared: int = 3) -> dict:
+    """Khử trùng ZERO-LOSS giữa trang: khối ≥`min_shared` câu nằm nguyên văn ở 2–5 trang → giữ ở
+    trang hợp chủ đề nhất (khớp từ với tên/alias/summary), gỡ các DÒNG mà MỌI câu đều đã có ở trang
+    giữ khỏi các trang còn lại. Không bao giờ gỡ câu chỉ có ở một trang → không mất thông tin.
+
+    Đo vault 2026-10-03: 16 cặp trang trùng, gom thành 4 khối (39/37/35/13 câu) — đều do `enrich`
+    và write-back Reactive CEGAR dán cùng khối của một nguồn vào mọi trang trích nguồn đó (đã chặn
+    ở gốc bằng `memory.drop_owned_elsewhere`). Luật này dọn nợ cũ và bắt mọi ca lọt về sau.
+    """
+    from .wiki import _is_active
+    from .wiki.text import _tok, prose_sentences, sentence_owners
+
+    live = [p for p in pages if _is_active(p) and _knowledge_page(p)]
+    body_of = {p.title: bodies.get(p.path) or p.body for p in live}
+    path_of = {p.title: p.path for p in live}
+    owners = sentence_owners(body_of)
+    groups: dict[frozenset, set[str]] = {}
+    for s, ts in owners.items():
+        if 2 <= len(ts) <= 5:
+            groups.setdefault(frozenset(ts), set()).add(s)
+    by_title = {p.title: p for p in live}
+    out: dict = {}
+    for ts, sents in groups.items():
+        if len(sents) < min_shared:
+            continue
+        block = set(_tok(" ".join(sents)))
+
+        def score(t: str, block: set = block) -> tuple:
+            # TÊN + alias (không dùng summary: summary dài khớp vô tình nhiều từ — đo trên vault, nó
+            # kéo khối paper OnlineWiCER sang trang lạc đề). Tỷ lệ khớp → số từ khớp → trang dài hơn
+            # (thường là hub, giữ các khối cùng nguồn ở chung một chỗ).
+            names = set(_tok(" ".join([t, *map(str, _as_list(by_title[t].meta.get("aliases")))])))
+            hit = len(block & names)
+            return (hit / max(len(names), 1), hit, len(body_of[t]), t)
+
+        keep = max(ts, key=score)
+        for t in ts - {keep}:
+            cur = out.get(path_of[t], body_of[t])
+            lines = [ln for ln in cur.split("\n")
+                     if not ((ss := prose_sentences(ln)) and ss <= sents)]
+            out[path_of[t]] = _drop_empty_auto_sections("\n".join(lines))
+    return out
+
+
+def _drop_empty_auto_sections(text: str) -> str:
+    """Mục do tool tự chèn ('Bổ sung định lượng…', 'Cập nhật từ truy vấn…') trống sau khi khử trùng
+    (chỉ còn dòng trống / '> Câu hỏi:' / '**Fact đã pin:**') → gỡ luôn heading, khỏi để vỏ rỗng."""
+    parts = re.split(r"(?m)^(?=## )", text)
+    kept = []
+    for part in parts:
+        head, _, rest = part.partition("\n")
+        filler = [ln for ln in rest.split("\n") if ln.strip() and not ln.startswith("> Câu hỏi:")
+                  and ln.strip() != "**Fact đã pin:**"]
+        if head.startswith(_AUTO_SECTIONS) and not filler:
+            continue
+        kept.append(part)
+    return re.sub(r"\n{3,}", "\n\n", "".join(kept)).rstrip() + "\n"
+
+
 def strip_legacy_meta(text: str) -> str:
     """Gỡ khối metadata di sản trong thân (xem docstring module)."""
     return _legacy_split(text)[0]
@@ -400,6 +462,7 @@ def plan(vault: str | Path, *, summaries: bool = False, aliases: bool = False, b
             rp.skipped_sensitive += 1
         else:
             need.append(p)
+    rp.body.update(_dedupe_passages(pages, rp.body))     # trùng lặp giữa trang (zero-loss)
     try:
         kept = _filter_aliases(alias_cands)
     except Exception:  # noqa: BLE001 — thiếu model embed → bỏ bước alias, phần còn lại vẫn chạy

@@ -119,6 +119,10 @@ def refine_from_counterexample(
         # Merge fact (+ đoạn quant novel) vào trang chính liên quan.
         bullets = "\n".join(f"- {f}" for f in facts) if facts else ""
         quant = _extract_quantitative_blocks(raw_hits[0]["body"], limit=4000)
+        if quant:      # khối đã nằm ở trang KHÁC → đừng dán lại (gốc của 16 cặp trang trùng cũ)
+            from .memory import drop_owned_elsewhere
+
+            quant = drop_owned_elsewhere(vault, targets[0], quant).strip()
         addition = "## Cập nhật từ truy vấn (Reactive CEGAR)\n\n"
         addition += f"> Câu hỏi: {question[:200]}\n\n"
         if bullets:

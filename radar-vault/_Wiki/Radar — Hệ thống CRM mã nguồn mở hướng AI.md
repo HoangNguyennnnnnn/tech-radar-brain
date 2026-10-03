@@ -23,7 +23,7 @@ updated: '2026-08-15'
 
 - Giải pháp thay thế mã nguồn mở cho Salesforce, được thiết kế chuyên biệt để tích hợp với AI.
 - Cung cấp các khối xây dựng (objects, views, workflows, agents) cho phép các đội ngũ kỹ thuật tự xây dựng và quản lý CRM như một phần của mã nguồn dự án.
-- Hỗ trợ triển khai nhanh qua Cloud hoặc tự lưu trữ (self-hosting) bằng Docker Compose.
+- Hỗ trợ triển khai nhanh qua Cloud hoặc tự lưu trữ ([[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân|self-hosting]]) bằng Docker Compose.
 
 ## Chi tiết
 

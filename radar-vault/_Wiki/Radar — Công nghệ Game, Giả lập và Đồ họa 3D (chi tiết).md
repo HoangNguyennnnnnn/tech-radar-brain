@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-02'
+updated: '2026-10-03'
 status: draft
 source_count: 6
 ---
@@ -29,4 +29,5 @@ source_count: 6
 - [[2026-09-25_radar_harry7557558spirula-studio|harry7557558/spirula-studio]] · [link](https://github.com/harry7557558/spirula-studio)
 
 ## Liên quan
+- [[Radar — Giải trí, Truyền phát Media & Game cổ điển]]
 - [[Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng]]

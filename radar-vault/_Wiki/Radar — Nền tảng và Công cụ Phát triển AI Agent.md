@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Orca
 - SkillOpt
@@ -16,36 +10,48 @@ aliases:
 - Nango
 - Open Source
 - Pydantic AI
-updated: '2026-10-02'
+source_count: 44
 status: draft
-source_count: 37
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-10-03'
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
 
-> 📈 Xu hướng · 37 nguồn · 🗓 🔄 Cập nhật 2026-10-02
+> 📈 Xu hướng · 44 nguồn · 🗓 🔄 Cập nhật 2026-10-03
 
 ## Điểm chính
 
-- Pydantic AI ra mắt SDK hướng kiểu (typed SDK) cho Python hỗ trợ vòng lặp agent, âm thanh thời gian thực, tạo ảnh và kiểm thử qua Pydantic Evals.
-- VoltAgent cung cấp framework TypeScript mã nguồn mở kết hợp console giám sát VoltOps để vận hành agent trong môi trường sản xuất.
-- Cognee và StarNet tập trung vào giải pháp lưu trữ bộ nhớ dài hạn (memory) chạy local và giao diện trực quan hóa trạng thái agent dưới dạng trạm vũ trụ pixel-art.
-- AgentENV (AENV) hỗ trợ chạy môi trường agent quy mô lớn bằng Firecracker, tối ưu cho huấn luyện học tăng cường (RL) của mô hình Kimi K3.
-- AnythingMCP cho phép chuyển đổi bất kỳ API REST, SOAP, GraphQL hoặc SQL nào thành công cụ MCP cho Claude và ChatGPT với 265 cổng kết nối có sẵn.
-- iFixAi cung cấp giải pháp kiểm thử độc lập (auditing) hiệu năng hoạt động của AI Agent dựa trên KPI doanh nghiệp và cấu trúc tổ chức trong vòng 120 giây.
+- Pydantic AI và VoltAgent cung cấp các framework TypeScript/Python mạnh mẽ để xây dựng vòng lặp agent có định kiểu (typed agent loops).
+- Các công cụ quản lý và giao diện như Desktop CC GUI, OpenRig, Zeron và StarNet giúp hợp nhất, điều phối nhiều agent (Claude Code, Codex) chạy cục bộ.
+- Cognee mang lại bộ nhớ dài hạn (long-term [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) cho agent thông qua đồ thị tri thức (knowledge graphs).
+- iFixAi hỗ trợ kiểm thử độc lập hiệu năng của agent dựa trên KPI doanh nghiệp chỉ trong 120 giây.
+- AgentENV (AENV) giải quyết bài toán chạy môi trường agent ở quy mô lớn, hỗ trợ huấn luyện RL cho Kimi K3.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)|Nền tảng và Công cụ Phát triển AI Agent — chi tiết]]
 
-## Nguồn (37)
-- [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
+## Nguồn (44)
 - [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)
+- [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
+- [[2026-10-02_radar_colbymchenrycodegraph|colbymchenry/codegraph]] · [link](https://github.com/colbymchenry/codegraph)
 - [[2026-10-01_radar_VoltAgentvoltagent|VoltAgent/voltagent]] · [link](https://github.com/VoltAgent/voltagent)
 - [[2026-09-30_radar_topoteretescognee|topoteretes/cognee]] · [link](https://github.com/topoteretes/cognee)
 - [[2026-09-30_radar_HelpCode-aianythingmcp|HelpCode-ai/anythingmcp]] · [link](https://github.com/HelpCode-ai/anythingmcp)
+- [[2026-09-28_radar_zenbu-labsterminal-browser|zenbu-labs/terminal-browser]] · [link](https://github.com/zenbu-labs/terminal-browser)
+- [[2026-09-27_radar_zhukunpenglinyutongdesktop-cc-|zhukunpenglinyutong/desktop-cc-gui]] · [link](https://github.com/zhukunpenglinyutong/desktop-cc-gui)
+- [[2026-09-27_radar_mvschwarzopenrig|mvschwarz/openrig]] · [link](https://github.com/mvschwarz/openrig)
 - [[2026-09-27_radar_androoAGIstarnet|androoAGI/starnet]] · [link](https://github.com/androoAGI/starnet)
+- [[2026-09-27_radar_CodeZenoClaude-Code-Usage-Moni|CodeZeno/Claude-Code-Usage-Monitor]] · [link](https://github.com/CodeZeno/Claude-Code-Usage-Monitor)
+- [[2026-09-26_radar_zeronshzeron|zeronsh/zeron]] · [link](https://github.com/zeronsh/zeron)
 - [[2026-09-26_radar_kvcache-aiAgentENV|kvcache-ai/AgentENV]] · [link](https://github.com/kvcache-ai/AgentENV)
+- [[2026-09-26_radar_op7418Humanizer-zh|op7418/Humanizer-zh]] · [link](https://github.com/op7418/Humanizer-zh)
 - [[2026-09-17_radar_RightNow-AIopenfang|RightNow-AI/openfang]] · [link](https://github.com/RightNow-AI/openfang)
 - [[2026-09-17_radar_Jeffallanclaude-skills|Jeffallan/claude-skills]] · [link](https://github.com/Jeffallan/claude-skills)
 - [[2026-09-17_radar_pacifioatlas|pacifio/atlas]] · [link](https://github.com/pacifio/atlas)
@@ -78,5 +84,6 @@ source_count: 37
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
-- [[Radar — Khung phát triển và Môi trường chạy AI Agent]]
+- [[Radar — Môi trường phát triển và Huấn luyện Agentic]]
+- [[Radar — Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments & (chi tiết)]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]

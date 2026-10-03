@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-09-22'
+updated: '2026-10-03'
 ---
 
 # Môi trường phát triển và Huấn luyện Agentic
@@ -41,6 +41,7 @@ updated: '2026-09-22'
 - [[2026-09-19_radar_CodebuffAIfreebuff|CodebuffAI/freebuff]] · [link](https://github.com/CodebuffAI/freebuff)
 
 ## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)]]
 - [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]]
 - [[Radar — Khung phát triển & SDK cho AI Agent]]

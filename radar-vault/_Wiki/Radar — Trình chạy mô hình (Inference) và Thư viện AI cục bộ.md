@@ -12,7 +12,7 @@ aliases:
 - Atomic Chat
 - Tokenizers
 - wx-cli
-updated: '2026-09-30'
+updated: '2026-10-03'
 status: draft
 source_count: 8
 ---
@@ -43,6 +43,7 @@ source_count: 8
 - [[2026-09-22_radar_FareedKhan-devtrain-llm-from-s|FareedKhan-dev/train-llm-from-scratch]] · [link](https://github.com/FareedKhan-dev/train-llm-from-scratch)
 
 ## Liên quan
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
 - [[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị]]
 - [[Radar — Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ]]
 - [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]]

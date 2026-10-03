@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-14
+updated: '2026-10-03'
 ---
 
 # Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments & — Chi tiết
@@ -34,3 +34,6 @@ updated: 2026-09-14
 - [[2026-09-12_radar_persiyanovherdr-reviewr|persiyanov/herdr-reviewr]] · [link](https://github.com/persiyanov/herdr-reviewr)
 - [[2026-09-12_radar_akitaonrailsai-usagebar|akitaonrails/ai-usagebar]] · [link](https://github.com/akitaonrails/ai-usagebar)
 - [[2026-09-11_radar_vastsaPI-Desktop|vastsa/PI-Desktop]] · [link](https://github.com/vastsa/PI-Desktop)
+
+## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

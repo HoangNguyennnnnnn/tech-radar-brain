@@ -12,7 +12,7 @@ aliases:
 - Dust
 - Rift
 - MovieBox-Tui
-updated: '2026-09-30'
+updated: '2026-10-03'
 status: draft
 source_count: 6
 ---
@@ -42,5 +42,6 @@ source_count: 6
 - [[2026-09-25_radar_mesamirhMovieBox-Tui|mesamirh/MovieBox-Tui]] · [link](https://github.com/mesamirh/MovieBox-Tui)
 
 ## Liên quan
+- [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]
 - [[Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển (chi tiết)]]
 - [[Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển]]

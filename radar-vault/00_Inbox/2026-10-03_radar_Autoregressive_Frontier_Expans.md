@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-10-03
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2609.38506
+published: "Fri, 02 Oct 2026 00:00:00 -0400"
+---
+
+# Autoregressive Frontier Expansion: Growing Trees with Graph Machine Learning
+
+> Nguồn: https://arxiv.org/abs/2609.38506 · 📅 Fri, 02 Oct 2026 00:00:00 -0400
+
+arXiv:2609.38506v1 Announce Type: new 
+Abstract: Tree-like branching structures are common in nature, from botanical trees to neurons, blood vessels and respiratory trees. Their branching shape often reflects function, making structural modelling central to understanding how these systems work. Because acquiring real-world 3D data is often expensive or infeasible, realistic generative models are valuable for simulation and data augmentation. Existing morphology-specific models either constrain how topology is generated or rely on hand-tuned, mechanistic procedures. Generic 3D graph generators, by contrast, do not exploit or enforce the structure of trees. We propose Autoregressive Frontier Expansion, a generative framework that constructs trees through an iterative expansion process, simulating the biological growth of real trees. At each step, a flow-matching model parameterised by an SO(2)-equivariant GNN expands the frontier by predicting whether each active branch bifurcates or terminates. We evaluate our method on cortical neurons and botanical trees in unconditional, class-conditioned, and morphology-guided generation. Across both domains, the generated morphologies agree closely with the reference distributions and, in conditional experiments, with the specified targets.

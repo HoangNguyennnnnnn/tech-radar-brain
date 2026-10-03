@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-28'
+updated: '2026-10-03'
 ---
 
 # Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống
@@ -40,6 +40,7 @@ updated: '2026-09-28'
 - [[2026-08-21_radar_firecracker-microvmfirecracker|firecracker-microvm/firecracker]] · [link](https://github.com/firecracker-microvm/firecracker)
 
 ## Liên quan
+- [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]
 - [[Radar — Hạ tầng & Công cụ Self-hosting]]
 - [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư]]
 - [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]

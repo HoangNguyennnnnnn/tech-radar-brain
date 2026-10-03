@@ -7,7 +7,7 @@ aliases:
 - Kimi K3
 - Speech-to-Text
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

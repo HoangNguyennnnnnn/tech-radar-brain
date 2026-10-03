@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-09-30'
+updated: '2026-10-03'
 status: draft
 source_count: 2
 ---
@@ -24,4 +24,5 @@ source_count: 2
 - [[2026-09-24_radar_mvt-projectmvt|mvt-project/mvt]] · [link](https://github.com/mvt-project/mvt)
 
 ## Liên quan
+- [[Radar — An ninh mạng và Kiểm thử Bảo mật]]
 - [[Radar — An ninh mạng và Kiểm thử xâm nhập]]

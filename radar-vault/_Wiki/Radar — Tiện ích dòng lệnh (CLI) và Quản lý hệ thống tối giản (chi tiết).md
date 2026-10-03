@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-03'
 status: draft
 source_count: 6
 ---
@@ -23,3 +27,6 @@ source_count: 6
 - [[2026-09-27_radar_bootandydust|bootandy/dust]] · [link](https://github.com/bootandy/dust)
 - [[2026-09-25_radar_acsandmannrift|acsandmann/rift]] · [link](https://github.com/acsandmann/rift)
 - [[2026-09-25_radar_mesamirhMovieBox-Tui|mesamirh/MovieBox-Tui]] · [link](https://github.com/mesamirh/MovieBox-Tui)
+
+## Liên quan
+- [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]

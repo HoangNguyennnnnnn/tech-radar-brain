@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Next.js
 - Payload CMS
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-10'
+updated: '2026-10-03'
 ---
 
 # Phát triển Web, Giao diện và CMS Mã nguồn mở
@@ -44,6 +44,7 @@ updated: '2026-08-10'
 - [[2026-08-06_radar_ln-dev7circle|ln-dev7/circle]] · [link](https://github.com/ln-dev7/circle)
 
 ## Liên quan
+- [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]
 - [[Radar — Phát triển Web, Tiện ích & Đa phương tiện]]
 - [[Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS]]
 - [[Radar — -Công cụ phát triển & Framework Rust-]]

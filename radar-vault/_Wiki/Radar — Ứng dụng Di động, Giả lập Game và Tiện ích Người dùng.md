@@ -14,7 +14,7 @@ aliases:
 - Rose
 - Firebase iOS SDK
 - qBittorrent
-updated: '2026-10-02'
+updated: '2026-10-03'
 status: draft
 source_count: 9
 ---
@@ -50,6 +50,7 @@ source_count: 9
 - [[2026-09-27_radar_Alban1911Rose|Alban1911/Rose]] · [link](https://github.com/Alban1911/Rose)
 
 ## Liên quan
+- [[Radar — Giải trí, Truyền phát Media & Game cổ điển]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D (chi tiết)]]
 - [[Radar — Truyền thông, trò chơi, đồ họa 3D và tài chính]]

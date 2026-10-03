@@ -1,5 +1,5 @@
 ---
-source_count: 37
+source_count: 44
 status: draft
 tags:
 - type/radar
@@ -7,20 +7,20 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-10-02
+updated: 2026-10-03
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nền tảng và Công cụ Phát triển AI Agent]] · 37 nguồn · 🗓 2026-10-02
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nền tảng và Công cụ Phát triển AI Agent]] · 44 nguồn · 🗓 2026-10-03
 
 ## Tổng hợp đầy đủ
 
-Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật, tích hợp đầy đủ các thông tin cũ và mới:
+Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật, tích hợp đầy đủ và tối ưu hóa các thông tin cũ và mới:
 
 # BẢN TỔNG HỢP TIN CÔNG NGHỆ: AI AGENT & HỆ SINH THÁI
 
-Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng loạt công cụ và nền tảng mới nhằm nâng cao khả năng của các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]], đặc biệt trong lĩnh vực lập trình.
+Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng loạt công cụ và nền tảng mới nhằm nâng cao khả năng của các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]], đặc biệt trong lĩnh vực lập trình. Làn sóng này đang chuyển dịch mạnh mẽ từ các chatbot đơn lẻ sang các hệ thống đa agent (multi-agent) có khả năng phối hợp phức tạp và chạy cục bộ.
 
 ### Công cụ và Framework phát triển Agent
 - **Pi** (5) và **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|oh-my-pi]]** (2): Cung cấp bộ công cụ [[AI Agent]] mạnh mẽ cho [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]], với khả năng chỉnh sửa code được neo bằng hash, bộ công cụ tối ưu hóa, hỗ trợ LSP và tích hợp trình duyệt.
@@ -28,23 +28,25 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **pi-web** (36): Cung cấp giao diện web cho Pi, giúp quản lý phiên làm việc, cấu hình model và xem trước dự án.
 - **[[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]]** (5): "Agent Operating System" mã nguồn mở, tập trung vào các agent tự động hoạt động 24/7.
 - **Agent-Native** (54): Framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp.
-- **[[Radar — Nền tảng và Công cụ Phát triển AI Agent|Pydantic AI]]**: SDK Python hỗ trợ xây dựng vòng lặp agent hướng kiểu (typed agent loop), tích hợp tạo ảnh, xử lý giọng nói, nhúng (embeddings), Pydantic Graph (luồng kiểm soát), Pydantic Evals (kiểm thử), cùng Pydantic Logfire và Pydantic AI Gateway để giám sát chi phí.
-- **VoltAgent**: Nền tảng kỹ nghệ [[AI Agent]] gồm Framework TypeScript ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], RAG, Guardrails, MCP, Voice, Workflow) và VoltOps Console (giám sát, triển khai, đánh giá), hỗ trợ hệ thống đa agent với agent giám sát (supervisor).
+- **[[Radar — Nền tảng và Công cụ Phát triển AI Agent|Pydantic AI]]**: SDK Python hỗ trợ định kiểu toàn diện (typed end-to-end) cho agent và xây dựng vòng lặp agent hướng kiểu (typed agent loop), tích hợp tạo ảnh, xử lý giọng nói, nhúng (embeddings), Pydantic Graph (luồng kiểm soát), Pydantic Evals (kiểm thử), cùng Pydantic Logfire (tích hợp sẵn khả năng quan sát) và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Pydantic AI]] Gateway để giám sát chi phí.
+- **VoltAgent**: Nền tảng kỹ nghệ [[AI Agent]] mã nguồn mở gồm Framework TypeScript ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], RAG, Guardrails, MCP, Voice, Workflow) và VoltOps Console để giám sát, đánh giá và triển khai agent trong sản xuất, hỗ trợ hệ thống đa agent với agent giám sát (supervisor).
 - **[[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|AstrBot]]** (22): Framework phát triển [[AI Agent]] đa năng, tích hợp nhiều nền tảng IM, LLM và plugin, hỗ trợ sandbox thực thi code an toàn.
+- **Desktop CC GUI**: Cung cấp giao diện đồ họa trực quan thay thế cho dòng lệnh terminal truyền thống, hiển thị trực quan các bước suy nghĩ (thinking traces) và lượt gọi công cụ (tool calls).
 
 ### Điều phối, Quản lý và Hạ tầng
 - **Orca** (8, 47): "AI Orchestrator" cho phép chạy song song các coding agent (Codex, ClaudeCode, [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|OpenCode]], Pi) trong các worktree riêng biệt, tích hợp GitHub/Linear, ứng dụng di động và chế độ thiết kế UI.
+- **OpenRig** và **Zeron**: Đóng vai trò là lớp điều khiển cục bộ (control plane), cho phép chạy đồng thời Claude Code và Codex trong cùng một hệ thống để giải quyết vấn đề quản lý và vận hành.
 - **SkyPilot** (27): Nền tảng điện toán AI quản lý khối lượng công việc trên mọi hạ tầng, với SkyPilot Sandboxes chạy code trên Kubernetes.
-- **StarNet**: Công cụ điều phối agent (desktop harness) với giao diện trạm vũ trụ pixel-art, hỗ trợ kết nối các mô hình qua OpenRouter hoặc tài khoản trực tiếp với khóa bảo mật lưu trong OS keychain.
-- **AgentENV (AENV)**: Nền tảng phân tán huấn luyện RL quy mô lớn, sử dụng Firecracker (khởi động <50ms) và overlaybd để quản lý tới 1,5 triệu hình ảnh container.
+- **[[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn|StarNet]]**: Công cụ điều phối agent (desktop harness) với giao diện trạm vũ trụ pixel-art sinh động giúp hình ảnh hóa trạng thái hoạt động của agent, hỗ trợ kết nối các mô hình qua OpenRouter hoặc tài khoản trực tiếp với khóa bảo mật lưu trong OS keychain.
+- **AgentENV (AENV)**: Nền tảng phân tán huấn luyện học tăng cường (RL) quy mô lớn cho mô hình Kimi K3, hỗ trợ chạy hàng triệu môi trường Firecracker siêu nhanh (khởi động <50ms) và overlaybd để quản lý tới 1,5 triệu hình ảnh container.
 
 ### Bộ nhớ, Dữ liệu và Tích hợp
 - **Atlas** (10): Hệ thống kiểm soát phiên bản cho các agent lập trình.
 - **LibreChat** (17): Bản sao ChatGPT nâng cao với nhiều tính năng agentic.
 - **ZeroClaw** (30): Trợ lý AI cá nhân tự động, triển khai linh hoạt.
-- **Cognee**: Nền tảng bộ nhớ AI mã nguồn mở, cung cấp bộ nhớ dài hạn qua đồ thị tri thức tự lưu trữ, chạy cục bộ trên CPU không cần khóa API.
-- **AnythingMCP**: Máy chủ và cổng kết nối MCP tự lưu trữ, biến các API (REST, SOAP, SQL...) thành công cụ MCP cho Claude, ChatGPT, Copilot; tích hợp sẵn 265 cổng kết nối (SAP, Odoo, WooCommerce...).
-- **TencentDB-Agent-Memory** (41): Tạo "bộ nhớ" cho nhóm AI Agent, biến tài liệu và mã nguồn thành tài sản tái sử dụng.
+- **Cognee**: Nền tảng bộ nhớ AI mã nguồn mở, cung cấp giải pháp lưu trữ bộ nhớ dài hạn cục bộ miễn phí bằng cách chuyển đổi tài liệu thành đồ thị tri thức tự lưu trữ, chạy cục bộ trên CPU không cần khóa API.
+- **AnythingMCP**: Máy chủ và cổng kết nối MCP tự lưu trữ, giúp chuyển đổi nhanh chóng bất kỳ API (REST, SOAP, GraphQL, SQL...) thành công cụ tương thích với giao thức MCP của Claude, ChatGPT, Copilot; tích hợp sẵn 265 cổng kết nối (SAP, Odoo, WooCommerce...).
+- **TencentDB-Agent-Memory** (41): Tạo "bộ nhớ" cho nhóm [[AI Agent]], biến tài liệu và mã nguồn thành tài sản tái sử dụng.
 
 ### Đánh giá, Kiểm thử và Kỹ năng
 - **OpenSpec** (7): Phương pháp phát triển dựa trên đặc tả (SDD) cho trợ lý lập trình AI.
@@ -59,6 +61,8 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **[[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]** (6) và **Agent Skills** (37): Bộ kỹ năng chuyên biệt cho các framework lập trình (NestJS, React...).
 - **Nango** (26): Kết nối ứng dụng với hơn 1000 API.
 - **Gemini Skills** (52): Kỹ năng cho API Gemini.
+- **Humanizer-zh**: Kỹ năng tùy chỉnh giúp tinh chỉnh văn bản tiếng Trung cho Claude Code.
+- **Claude Code Usage Monitor**: Công cụ giúp người dùng Windows theo dõi hạn mức sử dụng API trực quan ngay trên thanh tác vụ.
 
 ### Tài nguyên và Phân tích
 - **awesome-ai-agents** (29): Tổng hợp hơn 300 tài nguyên về [[AI Agent]].
@@ -67,14 +71,21 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]]** (34): Phân tích việc sử dụng trợ lý AI để đưa ra đề xuất cải thiện.
 - **Dictionary of [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]]** (32): Giải thích thuật ngữ chuyên ngành [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]].
 
-## Nguồn (37)
-- [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
+## Nguồn (44)
 - [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)
+- [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
+- [[2026-10-02_radar_colbymchenrycodegraph|colbymchenry/codegraph]] · [link](https://github.com/colbymchenry/codegraph)
 - [[2026-10-01_radar_VoltAgentvoltagent|VoltAgent/voltagent]] · [link](https://github.com/VoltAgent/voltagent)
 - [[2026-09-30_radar_topoteretescognee|topoteretes/cognee]] · [link](https://github.com/topoteretes/cognee)
 - [[2026-09-30_radar_HelpCode-aianythingmcp|HelpCode-ai/anythingmcp]] · [link](https://github.com/HelpCode-ai/anythingmcp)
+- [[2026-09-28_radar_zenbu-labsterminal-browser|zenbu-labs/terminal-browser]] · [link](https://github.com/zenbu-labs/terminal-browser)
+- [[2026-09-27_radar_zhukunpenglinyutongdesktop-cc-|zhukunpenglinyutong/desktop-cc-gui]] · [link](https://github.com/zhukunpenglinyutong/desktop-cc-gui)
+- [[2026-09-27_radar_mvschwarzopenrig|mvschwarz/openrig]] · [link](https://github.com/mvschwarz/openrig)
 - [[2026-09-27_radar_androoAGIstarnet|androoAGI/starnet]] · [link](https://github.com/androoAGI/starnet)
+- [[2026-09-27_radar_CodeZenoClaude-Code-Usage-Moni|CodeZeno/Claude-Code-Usage-Monitor]] · [link](https://github.com/CodeZeno/Claude-Code-Usage-Monitor)
+- [[2026-09-26_radar_zeronshzeron|zeronsh/zeron]] · [link](https://github.com/zeronsh/zeron)
 - [[2026-09-26_radar_kvcache-aiAgentENV|kvcache-ai/AgentENV]] · [link](https://github.com/kvcache-ai/AgentENV)
+- [[2026-09-26_radar_op7418Humanizer-zh|op7418/Humanizer-zh]] · [link](https://github.com/op7418/Humanizer-zh)
 - [[2026-09-17_radar_RightNow-AIopenfang|RightNow-AI/openfang]] · [link](https://github.com/RightNow-AI/openfang)
 - [[2026-09-17_radar_Jeffallanclaude-skills|Jeffallan/claude-skills]] · [link](https://github.com/Jeffallan/claude-skills)
 - [[2026-09-17_radar_pacifioatlas|pacifio/atlas]] · [link](https://github.com/pacifio/atlas)

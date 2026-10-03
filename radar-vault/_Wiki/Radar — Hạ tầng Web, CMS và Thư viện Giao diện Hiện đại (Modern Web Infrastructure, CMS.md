@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Payload CMS
 - Nitro
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-10'
+updated: '2026-10-03'
 ---
 
 # Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS
@@ -43,6 +43,7 @@ updated: '2026-08-10'
 - [[2026-08-08_radar_element-pluselement-plus|element-plus/element-plus]] · [link](https://github.com/element-plus/element-plus)
 
 ## Liên quan
+- [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]
 - [[Radar — Phát triển Web, Tiện ích & Đa phương tiện]]
 - [[Radar — Bộ công cụ, Thư viện và Môi trường thực thi Lập trình (Developer Toolkits (chi tiết)]]
 - [[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở]]

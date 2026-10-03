@@ -4012,3 +4012,35 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 652 gray
 
 ## [2026-10-02] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-03] radar | 8 note
+→ mode=llm · 4 cập nhật · 12 archived
+
+## [2026-10-03] evolve | Radar — Nền tảng và Công cụ Phát triển AI Agent
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ lập trình, Radar — Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments & (chi tiết), Radar — Môi trường phát triển và Huấn luyện Agentic
+
+## [2026-10-03] evolve | Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật
+→ nối Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ, Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị (chi tiết), Radar — An toàn AI, Vượt rào và Khả năng Giải thích
+
+## [2026-10-03] evolve | Radar — Hệ sinh thái Lập trình Hệ thống & Ngôn ngữ Rust
+→ nối Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch
+
+## [2026-10-03] evolve | Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân
+→ nối Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống
+
+## [2026-10-03] evolve | Radar — An ninh mạng và Kiểm thử Bảo mật
+→ nối Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị (chi tiết)
+
+## [2026-10-03] evolve | Radar — Phát triển Web & Trình biên dịch Thế hệ mới
+→ nối Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch, Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở, Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS
+
+## [2026-10-03] evolve | Radar — Giải trí, Truyền phát Media & Game cổ điển
+→ nối Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng, Radar — Công nghệ Game, Giả lập và Đồ họa 3D, Radar — Công nghệ Game, Giả lập và Đồ họa 3D (chi tiết)
+
+## [2026-10-03] evolve | Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên
+→ nối Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản (chi tiết), Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển, Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản
+
+## [2026-10-03] link | 23 link / 16 trang
+→ cascade T0/T1 · 665 gray
+
+## [2026-10-03] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

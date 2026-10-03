@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 8
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-09-30
+updated: '2026-10-03'
 ---
 
 # AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị — Chi tiết
@@ -29,3 +29,6 @@ updated: 2026-09-30
 - [[2026-09-26_radar_pydanticmonty|pydantic/monty]] · [link](https://github.com/pydantic/monty)
 - [[2026-09-26_radar_aayushchlaya|aayushch/laya]] · [link](https://github.com/aayushch/laya)
 - [[2026-09-26_radar_FosowlagenticSeek|Fosowl/agenticSeek]] · [link](https://github.com/Fosowl/agenticSeek)
+
+## Liên quan
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]

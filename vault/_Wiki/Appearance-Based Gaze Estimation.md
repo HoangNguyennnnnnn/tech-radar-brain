@@ -6,15 +6,8 @@ sources: []
 updated: '2026-10-03'
 status: draft
 source_count: 0
+aliases: ["Appearance-based gaze", "Gaze estimation from appearance"]
 ---
-
-# Appearance-Based Gaze Estimation
-
----
-tags: [concept, gaze-estimation, computer-vision, deep-learning]
-aliases: [Appearance-based gaze, Gaze estimation from appearance]
----
-
 # Appearance-Based Gaze Estimation
 
 ## Tổng quan
@@ -36,7 +29,7 @@ Appearance-Based Gaze Estimation là hướng tiếp cận **ước lượng hư
 ### Input types
 1. **Eye-only:** Chỉ dùng ảnh cắt vùng mắt
 2. **Face + Eyes:** Kết hợp ảnh mặt và ảnh mắt (e.g., iTracker)
-3. **Full-face:** Dùng toàn bộ ảnh khuôn mặt (e.g., [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]])
+3. **Full-face:** Dùng toàn bộ ảnh khuôn mặt (e.g., [[Full-Face Gaze Estimation (Spatial Weights CNN)]])
 
 ### Kiến trúc
 - **Traditional:** HOG, LBP features + SVR/Random Forest
@@ -52,7 +45,7 @@ Appearance-Based Gaze Estimation là hướng tiếp cận **ước lượng hư
 
 ## Liên kết
 
-- **Papers:** [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]]
+- **Papers:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
 - **Related:** CNN Architecture, Attention Mechanism
 
 ## Liên quan

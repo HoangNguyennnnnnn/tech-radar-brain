@@ -1,22 +1,15 @@
 ---
-type: note
+type: "concept"
 tags:
 - type/note
-sources: []
+sources: ["2026-10-03_arxiv_210514424_Gaze_Estimation_using_Transfor"]
 updated: '2026-10-03'
 status: draft
-source_count: 0
+source_count: 1
+aliases: ["GazeTR-Hybrid", "GazeTR-Pure", "Gaze Transformer", "Gaze Estimation using Transformer"]
 ---
 
-# Gaze Estimation using Transformer
-
----
-tags: [paper, computer-vision, gaze-estimation, transformer, CNN, deep-learning, hybrid-architecture, ViT]
-aliases: [GazeTR, GazeTR-Hybrid, GazeTR-Pure, Gaze Transformer]
-date: 2022
----
-
-# Gaze Estimation using Transformer
+# GazeTR
 
 ## Metadata
 
@@ -45,7 +38,7 @@ Bài báo **đánh giá một cách có hệ thống** hiệu quả của kiến
 - Câu hỏi: Transformer có thể thay thế hoặc bổ sung CNN trong gaze estimation không?
 
 ### 2.2 Hạn chế của phương pháp hiện tại
-- **CNN-only methods** (e.g., [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]]):
+- **CNN-only methods** (e.g., [[Full-Face Gaze Estimation (Spatial Weights CNN)]]):
   - Tốt ở trích xuất **local features** (cạnh, texture, chi tiết mắt)
   - Hạn chế trong việc nắm bắt **long-range dependencies** giữa các vùng xa nhau trên khuôn mặt
   - Receptive field tăng chậm qua các layers
@@ -76,7 +69,7 @@ Face Image → Patch Splitting → Linear Projection → [CLS] + Positional Enco
 Đây là kiến trúc chính và đóng góp cốt lõi:
 
 ```
-Face Image (224×224) → ResNet-18 Backbone → Feature Map (7×7×512) → 1×1 Conv (7×7×32) → Flatten (49 tokens × 32-dim) → Transformer Encoder (6 layers) → FC Layer → Gaze Direction (yaw, pitch)
+Face Image (224×224) → ResNet-18 Backbone → Feature Map (7×7×512) → 1×1 Conv (7×7×32) → Flatten (7×7 token × 32 chiều) → Transformer Encoder (6 layers) → FC Layer → Gaze Direction (yaw, pitch)
 ```
 
 #### a) CNN Backbone (ResNet-18)
@@ -86,7 +79,7 @@ Face Image (224×224) → ResNet-18 Backbone → Feature Map (7×7×512) → 1×
 - Kết quả: Feature map **7×7×32**
 
 #### b) Token Embedding
-- Feature map 7×7×32 được **flatten** thành **49 tokens** (mỗi token 32-dim)
+- Feature map 7×7×32 được **flatten** thành **7×7 token** (mỗi token 32 chiều)
 - Mỗi token tương ứng với một vùng spatial trên khuôn mặt
 - Thêm **positional encoding** để giữ thông tin vị trí không gian
 
@@ -114,7 +107,7 @@ Face Image (224×224) → ResNet-18 Backbone → Feature Map (7×7×512) → 1×
 ## 4. Training Details
 
 ### 4.1 Loss Function
-- **L2 Loss (MSE)** trên gaze vector
+- **L1-loss** (paper: "We use L1-loss as the loss function")
 - Minimize angular error giữa predicted và ground truth gaze direction
 - Gaze direction biểu diễn dưới dạng (yaw, pitch) angles
 
@@ -134,7 +127,7 @@ Face Image (224×224) → ResNet-18 Backbone → Feature Map (7×7×512) → 1×
 | Method | Params | MPIIFaceGaze | Gaze360 | EyeDiap | RT-Gene |
 |---|---|---|---|---|---|
 | **GazeTR-Hybrid** | **11.4M** | **4.00°** | **10.62°** | **5.17°** | **6.55°** |
-| GazeTR-Conv (CNN only) | — | 4.21° | 11.09° | 5.35° | 6.95° |
+| GazeTR-Conv (CNN only) | 11.2M | 4.21° | 11.09° | 5.35° | 6.95° |
 | ResNet-50 | 25.5M | 4.11° | 10.73° | 5.27° | 6.54° |
 | GazeTR-Pure | ~104M | 4.74° | 13.58° | 5.72° | 8.06° |
 
@@ -197,7 +190,7 @@ Face Image (224×224) → ResNet-18 Backbone → Feature Map (7×7×512) → 1×
 ## 9. Connections
 
 - **Builds on:** [[Attention Mechanism]], [[CNN Architecture]], [[Appearance-Based Gaze Estimation]]
-- **So sánh với:** [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]], [[iTracker]]
+- **So sánh với:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]], [[iTracker]]
 - **Datasets:** [[MPIIGaze]], [[EYEDIAP]], ETH-XGaze, Gaze360, RT-Gene
 - **Kiến trúc nền:** [[AlexNet]] → ResNet-18 (evolution)
 

@@ -6,15 +6,8 @@ sources: []
 updated: '2026-10-01'
 status: draft
 source_count: 0
+aliases: ["EYEDIAP Dataset", "Eye-DIAP"]
 ---
-
-# EYEDIAP
-
----
-tags: [dataset, gaze-estimation, benchmark, computer-vision]
-aliases: [EYEDIAP Dataset, Eye-DIAP]
----
-
 # EYEDIAP
 
 ## Tổng quan
@@ -41,7 +34,7 @@ EYEDIAP (EYE Dataset for the Interaction Analysis of People) là một dataset c
 
 ## Liên kết
 
-- **Sử dụng trong:** [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]]
+- **Sử dụng trong:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
 - **Related:** [[MPIIGaze]], Appearance-Based Gaze Estimation
 
 ## Liên quan

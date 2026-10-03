@@ -6,15 +6,8 @@ sources: []
 updated: '2026-10-03'
 status: draft
 source_count: 0
+aliases: ["iTracker model", "GazeCapture iTracker"]
 ---
-
-# iTracker
-
----
-tags: [model, gaze-estimation, CNN, computer-vision, deep-learning]
-aliases: [iTracker model, GazeCapture iTracker]
----
-
 # iTracker
 
 ## Tổng quan
@@ -63,7 +56,7 @@ iTracker là mô hình **appearance-based gaze estimation** sử dụng deep lea
 
 ## Liên kết
 
-- **So sánh trong:** [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]]
+- **So sánh trong:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
 - **Related:** [[AlexNet]], [[Appearance-Based Gaze Estimation]], [[MPIIGaze]]
 
 ## Citation

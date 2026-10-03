@@ -6,15 +6,8 @@ sources: []
 updated: '2026-10-01'
 status: draft
 source_count: 0
+aliases: ["MPII Gaze", "MPIIGaze Dataset"]
 ---
-
-# MPIIGaze
-
----
-tags: [dataset, gaze-estimation, benchmark, computer-vision]
-aliases: [MPII Gaze, MPIIGaze Dataset]
----
-
 # MPIIGaze
 
 ## Tổng quan
@@ -48,7 +41,7 @@ MPIIGaze là một **large-scale benchmark dataset** cho bài toán appearance-b
 
 ## Liên kết
 
-- **Sử dụng trong:** [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]]
+- **Sử dụng trong:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
 - **Related:** EYEDIAP, Appearance-Based Gaze Estimation
 
 ## Tham khảo

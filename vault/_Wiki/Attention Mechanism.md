@@ -6,15 +6,8 @@ sources: []
 updated: '2026-10-01'
 status: draft
 source_count: 0
+aliases: ["Attention", "Self-Attention", "Spatial Attention"]
 ---
-
-# Attention Mechanism
-
----
-tags: [concept, deep-learning, neural-network, attention]
-aliases: [Attention, Self-Attention, Spatial Attention]
----
-
 # Attention Mechanism
 
 ## Tổng quan
@@ -25,7 +18,7 @@ Attention Mechanism là cơ chế cho phép mô hình neural network **tập tru
 
 ### 1. Spatial Attention
 - Tập trung vào **vùng không gian** cụ thể trên feature map
-- Ví dụ: Spatial weights trong [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]]
+- Ví dụ: Spatial weights trong [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
 - Sinh ra weight map $W$ áp dụng element-wise lên feature tensor: $V = U \odot W$
 
 ### 2. Channel Attention
@@ -48,7 +41,7 @@ Attention Mechanism là cơ chế cho phép mô hình neural network **tập tru
 
 ## Liên kết
 
-- **Ứng dụng trong:** [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]]
+- **Ứng dụng trong:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
 - **Related:** CNN Architecture, [[Appearance-Based Gaze Estimation]]
 
 ## Liên quan

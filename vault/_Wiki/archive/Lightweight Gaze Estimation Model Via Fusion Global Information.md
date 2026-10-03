@@ -238,14 +238,14 @@ $$F_{out} = F_{in} + f_{DW}^{3 \times 3}(M_s(F) \otimes M_c(F) \otimes F_{in})$$
 
 | Method | Architecture | Params | FLOPs | MPIIFaceGaze | Gaze360 | EyeDiap | RT-Gene |
 |---|---|---|---|---|---|---|---|
-| [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation\|Full-Face]] | CNN | — | — | 4.93° | — | 6.53° | — |
+| [[Full-Face Gaze Estimation (Spatial Weights CNN)\|Full-Face]] | CNN | — | — | 4.93° | — | 6.53° | — |
 | CA-Net | CNN | — | — | 4.27° | — | 5.42° | — |
 | Gaze360 (LSTM) | CNN+LSTM | — | — | — | 11.40° | — | — |
 | PureGaze | CNN (ResNet-18) | — | — | 4.23° | — | 5.42° | — |
-| [[L2CS-Net - Fine-Grained Gaze Estimation in Unconstrained Environments\|L2CS-Net]] | CNN (ResNet-50) | — | — | 3.92° | 10.41° | — | — |
+| [[L2CS-Net\|L2CS-Net]] | CNN (ResNet-50) | — | — | 3.92° | 10.41° | — | — |
 | Self-Learning | CNN | — | — | 4.18° | 11.70° | 5.82° | 6.53° |
 | EFE | CNN | — | — | 3.99° | — | — | — |
-| [[Gaze Estimation using Transformer\|GazeTR]] | CNN+Transformer | 11.4M | 4.7G | 4.00° | 10.62° | 5.17° | 6.55° |
+| [[GazeTR\|GazeTR]] | CNN+Transformer | 11.4M | 4.7G | 4.00° | 10.62° | 5.17° | 6.55° |
 | GazeCaps | CNN+Capsule | 11.8M | 4.7G | 4.06° | **10.19°** | 5.44° | 6.92° |
 | **FGI-Net** | **CNN+Swin Trans** | **1.5M** | **0.98G** | **3.74°** | 10.50° | **5.15°** | **6.02°** |
 
@@ -336,7 +336,7 @@ $$F_{out} = F_{in} + f_{DW}^{3 \times 3}(M_s(F) \otimes M_c(F) \otimes F_{in})$$
 
 ## 9. Connections
 
-- **So sánh với:** [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]], [[Gaze Estimation using Transformer]], [[L2CS-Net - Fine-Grained Gaze Estimation in Unconstrained Environments]], [[iTracker]]
+- **So sánh với:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]], [[GazeTR]], [[L2CS-Net]], [[iTracker]]
 - **Backbone:** [[CNN Architecture]], EfficientNet, Swin Transformer
 - **Attention:** [[Attention Mechanism]], CBAM
 - **Concept:** [[Appearance-Based Gaze Estimation]]

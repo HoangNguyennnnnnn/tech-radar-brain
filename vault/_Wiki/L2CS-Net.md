@@ -1,22 +1,15 @@
 ---
-type: note
+type: "concept"
 tags:
 - type/note
-sources: []
+sources: ["2026-10-03_arxiv_220303339_L2CS-Net_Fine-Grained_Gaze_Est", "2026-10-03_arxiv_210514424_Gaze_Estimation_using_Transfor"]
 updated: '2026-10-03'
 status: draft
-source_count: 0
+source_count: 2
+aliases: ["L2CS Net", "Log Softmax Classification and Soft Regression", "L2CS-Net: Fine-Grained Gaze Estimation in Unconstrained Environments"]
 ---
 
-# L2CS-Net - Fine-Grained Gaze Estimation in Unconstrained Environments
-
----
-tags: [paper, computer-vision, gaze-estimation, CNN, deep-learning, classification-regression, ResNet, unconstrained]
-aliases: [L2CS-Net, L2CS Net, Log Softmax Classification and Soft Regression]
-date: 2022
----
-
-# L2CS-Net: Fine-Grained Gaze Estimation in Unconstrained Environments
+# L2CS-Net
 
 ## Metadata
 
@@ -64,13 +57,13 @@ L2CS-Net (**L**og Softmax **C**lassification and **S**oft Regression **Net**work
 ### 3.1 Tổng quan Pipeline
 
 ```
-Face Image (224×224) → ResNet-50 Backbone (ImageNet pretrained)
+Face Image (đã chuẩn hoá) → ResNet-50 Backbone (ImageNet pretrained)
                               ↓
                      Shared Feature Maps
                       ↙              ↘
             FC Head (Yaw)       FC Head (Pitch)
                ↓                      ↓
-     Softmax → 90 bins       Softmax → 90 bins
+     Softmax → N bins        Softmax → N bins
                ↓                      ↓
      Expectation → ŷaw       Expectation → p̂itch
                ↓                      ↓
@@ -82,10 +75,7 @@ Face Image (224×224) → ResNet-50 Backbone (ImageNet pretrained)
 
 #### a) Backbone: ResNet-50 (ImageNet Pretrained)
 - Sử dụng **ResNet-50** pretrained trên ImageNet làm feature extractor
-- Input: Face crop kích thước **224×224×3** (RGB)
-- Normalization: ImageNet statistics
-  - Mean: $[0.485, 0.456, 0.406]$
-  - Std: $[0.229, 0.224, 0.225]$
+- Đầu vào: ảnh khuôn mặt đã chuẩn hoá theo quy trình của [15] (Full-Face, Zhang et al.)
 - Output: Shared feature representation cho cả hai nhánh
 
 #### b) Two-Branch Architecture (Kiến trúc hai nhánh)
@@ -95,20 +85,19 @@ Face Image (224×224) → ResNet-50 Backbone (ImageNet pretrained)
 - **Nhánh Yaw:** FC layer riêng, dự đoán góc yaw (ngang)
 - **Nhánh Pitch:** FC layer riêng, dự đoán góc pitch (dọc)
 - Hai nhánh **chia sẻ backbone** nhưng **FC heads hoàn toàn độc lập**
-- Mỗi nhánh output **90 bins** (probability distribution)
+- Mỗi nhánh output một phân bố xác suất trên các bin góc
 
 > **Tại sao tách riêng?** Yaw và pitch có tính chất phân bố khác nhau, coupling chúng trong 1 regression head gây nhiễu lẫn nhau. Tách riêng cho phép tối ưu hóa từng góc.
 
 #### c) Bin-Based Classification (Phân loại theo bins)
 
 **Cách chia bins:**
-- Phạm vi góc: $[-180°, +180°]$ (toàn bộ 360°)
-- Số bins: $N = 90$
-- Độ phân giải: $\frac{360°}{90} = 4°$ mỗi bin
-- Mỗi bin $i$ có center value $c_i$
+- Góc liên tục được chia thành $N$ bin; mỗi bin $i$ có giá trị tâm $c_i$
+
+> [!warning] Số bin, độ rộng bin và miền góc KHÔNG được ghi trong văn bản paper (bản arXiv đã capture) — đối chiếu code chính thức trước khi trích dẫn con số cụ thể.
 
 **Classification output:**
-- Mỗi nhánh output vector $\mathbf{p} \in \mathbb{R}^{90}$ qua **Softmax**
+- Mỗi nhánh output vector $\mathbf{p} \in \mathbb{R}^{N}$ qua **Softmax**
 - $p_i$ = xác suất gaze angle rơi vào bin thứ $i$
 
 #### d) Expectation (Soft Regression) — Tính góc liên tục
@@ -118,7 +107,7 @@ Từ probability distribution, tính **expected value** để có góc liên t�
 $$\hat{\theta} = \sum_{i=0}^{N-1} p_i \cdot c_i$$
 
 Trong đó:
-- $N = 90$ (số bins)
+- $N$ = số bins
 - $p_i$ = xác suất từ Softmax cho bin $i$
 - $c_i$ = giá trị trung tâm của bin $i$
 - $\hat{\theta}$ = góc dự đoán liên tục (continuous)
@@ -179,15 +168,10 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{yaw}} + \mathcal{L}_{\text{pit
 | **Epochs** | 50 |
 | **Batch Size** | 16 |
 | **Backbone** | ResNet-50 (ImageNet pretrained) |
-| **Input Size** | 224 × 224 |
-| **Number of Bins** | 90 |
-| **Bin Resolution** | 4° per bin |
 
 ### 5.2 Data Preprocessing
-1. **Face Detection:** Detect và crop vùng khuôn mặt (có thể dùng MediaPipe hoặc RetinaFace)
-2. **Resize:** Crop face → 224×224
-3. **Normalize:** ImageNet mean/std normalization
-4. **Gaze Normalization:** Theo quy trình chuẩn (Sugano et al.) — warp vào normalized camera space
+- Chuẩn hoá ảnh theo đúng quy trình của [15] (Full-Face, Zhang et al.): xoay và tịnh tiến camera ảo để loại góc roll của đầu.
+- Paper KHÔNG nêu bước phát hiện mặt, kích thước ảnh đầu vào hay chuẩn hoá màu.
 
 ### 5.3 Evaluation Protocol
 - **MPIIGaze:** Leave-one-person-out cross-validation (15 folds)
@@ -203,7 +187,7 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{yaw}} + \mathcal{L}_{\text{pit
 | Method | Angular Error (°) |
 |---|---|
 | [[iTracker]] (AlexNet) | 5.6° |
-| [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation\|Full-Face]] (Zhang et al.) | 4.8° |
+| [[Full-Face Gaze Estimation (Spatial Weights CNN)\|Full-Face]] (Zhang et al.) | 4.8° |
 | FARE-Net | 4.3° |
 | CA-Net | 4.1° |
 | AGE-Net | 4.09° |
@@ -214,8 +198,11 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{yaw}} + \mathcal{L}_{\text{pit
 
 | Method | Front 180° | Front Facing |
 |---|---|---|
-| Gaze360 (LSTM baseline) | 11.4° | 11.1° |
-| [[Gaze Estimation using Transformer\|GazeTR-Hybrid]] | 10.62° | — |
+| FullFace | 14.99° | N/A |
+| Dilated-Net | 13.73° | N/A |
+| RT-Gene (4 ensemble) | 12.26° | N/A |
+| CA-Net | 12.26° | N/A |
+| Gaze360 (LSTM) | 11.4° | 11.1° |
 | **L2CS-Net ($\beta=1$)** | **10.41°** ✅ | **9.02°** ✅ |
 | L2CS-Net ($\beta=2$) | 10.54° | 9.13° |
 
@@ -223,7 +210,6 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{yaw}} + \mathcal{L}_{\text{pit
 
 | $\beta$ | MPIIGaze (°) | Gaze360 Front 180° (°) |
 |---|---|---|
-| 0 (cls only) | Cao hơn | Cao hơn |
 | 1 | 3.96 | **10.41** |
 | 2 | **3.92** | 10.54 |
 
@@ -231,9 +217,7 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{yaw}} + \mathcal{L}_{\text{pit
 - MPIIGaze (phạm vi gaze hẹp, dữ liệu đồng đều) → regression quan trọng hơn → $\beta=2$
 - Gaze360 (phạm vi gaze rộng, đa dạng) → classification quan trọng hơn → $\beta=1$
 
-### 6.4 Ablation — Tách riêng vs. Joint prediction
-- **Tách riêng yaw/pitch** (proposed): Tốt hơn đáng kể
-- **Joint prediction** (baseline): Hai góc interfere lẫn nhau, giảm accuracy
+> Lưu ý: thân bài paper viết "L2CS-Net ($\beta=1$) achieved … 3.92°" trên MPIIGaze, trong khi bảng 1 xếp 3.92° cho $\beta=2$. Trang này theo BẢNG; kiểm bản PDF gốc trước khi trích dẫn.
 
 ## 7. Đóng góp chính (Key Contributions)
 
@@ -251,10 +235,12 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{yaw}} + \mathcal{L}_{\text{pit
 | **Attention** | Spatial weights | Self-attention | Không có |
 | **Prediction** | Direct regression | Direct regression | **Cls + Soft Reg** |
 | **Yaw/Pitch** | Joint | Joint | **Separate** |
-| **Loss** | L1/L2 | L2 (MSE) | **CE + β·MSE** |
+| **Loss** | ℓ1 | L1 | **CE + β·MSE** |
 | **MPIIGaze** | ~4.8° | 4.00° | **3.92°** |
-| **Gaze360** | — | 10.62° | **10.41°** |
+| **Gaze360** (front 180°) | 14.99° | 10.62° | **10.41°** |
 | **Approach** | Full face input | CNN→Transformer | Bin classification |
+
+> Cột GazeTR lấy từ paper GazeTR ([[GazeTR]]); cột Full-Face và L2CS lấy từ bảng của paper L2CS.
 
 ## 9. Hạn chế & Hướng phát triển
 
@@ -273,7 +259,7 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{yaw}} + \mathcal{L}_{\text{pit
 
 ## 10. Connections
 
-- **So sánh với:** [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]], [[Gaze Estimation using Transformer]], [[iTracker]]
+- **So sánh với:** [[Full-Face Gaze Estimation (Spatial Weights CNN)]], [[GazeTR]], [[iTracker]]
 - **Backbone:** [[CNN Architecture]], [[AlexNet]] → ResNet-50 (evolution)
 - **Concept:** [[Appearance-Based Gaze Estimation]]
 - **Datasets:** [[MPIIGaze]], Gaze360

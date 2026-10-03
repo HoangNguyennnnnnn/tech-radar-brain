@@ -6,15 +6,8 @@ sources: []
 updated: '2026-10-01'
 status: draft
 source_count: 0
+aliases: ["Alex Net"]
 ---
-
-# AlexNet
-
----
-tags: [architecture, deep-learning, CNN, computer-vision, ImageNet]
-aliases: [Alex Net]
----
-
 # AlexNet
 
 ## Tổng quan
@@ -54,7 +47,7 @@ Input (227×227×3) → Conv1 → Pool1 → Conv2 → Pool2 → Conv3 → Conv4 
 ## Liên kết
 
 - **Dùng trong:** iTracker
-- **Related:** [[CNN Architecture]], [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]]
+- **Related:** [[CNN Architecture]], [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
 
 ## Citation
 

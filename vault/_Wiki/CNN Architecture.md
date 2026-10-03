@@ -6,16 +6,9 @@ sources: []
 updated: '2026-10-01'
 status: draft
 source_count: 0
+aliases: ["Convolutional Neural Network", "ConvNet", "CNN"]
 ---
-
 # CNN Architecture
-
----
-tags: [concept, deep-learning, neural-network, CNN, computer-vision]
-aliases: [Convolutional Neural Network, ConvNet, CNN]
----
-
-# CNN Architecture (Convolutional Neural Network)
 
 ## Tổng quan
 
@@ -43,7 +36,7 @@ Convolutional Neural Network (CNN) là kiến trúc mạng neural chuyên biệt
 
 - Trích xuất features từ ảnh mắt hoặc khuôn mặt
 - Backbone cho [[Appearance-Based Gaze Estimation]]
-- Kết hợp với [[Attention Mechanism]] (spatial weights) trong [[It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation]]
+- Kết hợp với [[Attention Mechanism]] (spatial weights) trong [[Full-Face Gaze Estimation (Spatial Weights CNN)]]
 
 ## Liên kết
 

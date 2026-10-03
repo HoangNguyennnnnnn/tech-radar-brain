@@ -1,22 +1,15 @@
 ---
-type: note
+type: "concept"
 tags:
 - type/note
-sources: []
+sources: ["2026-10-03_arxiv_161108860_Its_Written_All_Over_Your_Face"]
 updated: '2026-10-03'
 status: draft
-source_count: 0
+source_count: 1
+aliases: ["Full-Face Gaze Estimation", "Zhang2017 Gaze", "It's Written All Over Your Face: Full-Face Appearance-Based Gaze Estimation", "Full-Face", "Spatial Weights CNN"]
 ---
 
-# It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation
-
----
-tags: [paper, computer-vision, gaze-estimation, CNN, deep-learning, appearance-based]
-aliases: [Full-Face Gaze Estimation, Zhang2017 Gaze]
-date: 2017
----
-
-# It's Written All Over Your Face: Full-Face Appearance-Based Gaze Estimation
+# Full-Face Gaze Estimation (Spatial Weights CNN)
 
 ## Metadata
 
@@ -95,9 +88,8 @@ Quy trình tiền xử lý quan trọng:
 ## 4. Training Details
 
 ### 4.1 Loss Function
-- **Regression loss:** Minimize angular error giữa predicted gaze và ground truth
+- **Loss:** khoảng cách $\ell_1$ giữa vector góc nhìn dự đoán và nhãn (2D: giữa vị trí điểm nhìn)
 - Gaze direction được biểu diễn dưới dạng **3D unit vector**
-- Loss thường là **L1** hoặc **L2 loss** trên angular error
 
 ### 4.2 Evaluation Protocol
 - **Leave-one-person-out cross-validation**: Train trên tất cả người trừ 1, test trên người còn lại
@@ -114,7 +106,7 @@ Quy trình tiền xử lý quan trọng:
 ## 5. Kết quả thực nghiệm
 
 ### 5.1 Datasets
-- **MPIIGaze:** ~213,000 ảnh từ 15 người, thu thập trong điều kiện tự nhiên (in-the-wild) khi sử dụng laptop
+- **MPIIGaze:** 15 người (đánh giá leave-one-person-out trên cả 15), thu thập trong điều kiện tự nhiên (in-the-wild) khi sử dụng laptop
 - **EYEDIAP:** Dataset trong phòng lab với nhiều điều kiện ánh sáng và head pose
 
 ### 5.2 Kết quả nổi bật

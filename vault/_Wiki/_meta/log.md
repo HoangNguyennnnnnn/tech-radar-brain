@@ -7067,3 +7067,20 @@ orphan=0 broken=0 stale=0
 
 ## [2026-10-03] lint | 472 trang
 orphan=0 broken=0 stale=0
+
+## [2026-10-03] lint | 472 trang
+orphan=0 broken=0 stale=0
+
+## [2026-10-03] repair | 11 trang · gỡ 0 file lạ
+
+## [2026-10-03] rename | Gaze Estimation using Transformer
+→ [[GazeTR]], redirect 2 link
+
+## [2026-10-03] rename | L2CS-Net - Fine-Grained Gaze Estimation in Unconstrained Environments
+→ [[L2CS-Net]], redirect 0 link
+
+## [2026-10-03] rename | It's Written All Over Your Face - Full-Face Appearance-Based Gaze Estimation
+→ [[Full-Face Gaze Estimation (Spatial Weights CNN)]], redirect 12 link
+
+## [2026-10-03] lint | 472 trang
+orphan=0 broken=0 stale=0

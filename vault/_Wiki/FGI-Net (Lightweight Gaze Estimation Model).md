@@ -1,9 +1,6 @@
 ---
 type: concept
-aliases:
-- FGI-Net
-- Lightweight Gaze Estimation Model Via Fusion Global Information
-- Fusion Global Information Network
+aliases: ["FGI-Net", "Fusion Global Information Network"]
 summary: 'Mô hình gaze estimation nhẹ 1.51M tham số / 0.38G FLOPs: CNN (EfficientNet)
   xen kẽ shifting window (Swin) + Res_CBAM; MPIIFaceGaze 3.74°.'
 tags:

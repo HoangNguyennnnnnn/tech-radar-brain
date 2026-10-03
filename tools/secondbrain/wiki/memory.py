@@ -12,6 +12,8 @@ from ..vault_io import Note, load_note, save_note
 from .base import (
     _NAV_TYPES,
     DEEPLINK_RE,
+    MAX_PAGE_CHARS,
+    _is_active,
     deeplink,
     deeplink_target,
     iter_wiki_pages,
@@ -69,11 +71,61 @@ def _shouty_title(title: str) -> bool:
         sum(c.isupper() for c in letters) / len(letters) > 0.8
 
 
+_MAX_NEW_DUP_SENTENCES = 2    # ≥3 câu MỚI đã có nguyên văn ở trang khác = chép, không phải tổng hợp
+
+
+def content_guard(
+    vault: str | Path, target: str, body: str, *, prior_body: str = ""
+) -> dict | None:
+    """Chặn 2 kiểu hỏng có thật ở đường ghi (0 LLM). Trả dict lỗi, hoặc None nếu ổn.
+
+    1) TRANG QUÁ LỚN: ca 2026-10-03, Gemini dồn nguyên bản đặc tả ERCF (36k ký tự thân) vào MỘT
+       trang. Không trang hợp lệ nào trong vault vượt 21k; trang lớn hơn một ngân sách truy hồi
+       (12k) đã không bao giờ được đọc trọn trong một lượt.
+    2) TRÙNG LẶP GIỮA TRANG: câu mới mà đã nằm NGUYÊN VĂN ở trang khác. Đo vault thật: một khối 39
+       câu bị dán vào 5 trang; trang "Master Plan" của Gemini lặp lại 4 trang nó vừa tách.
+
+    Chỉ tính câu MỚI so với `prior_body` (bản cũ của chính trang): trang cũ đã lỡ trùng vẫn sửa
+    được — guard khoá luôn đường sửa thì agent hết cách chữa (cùng lý do với `_shouty_title`).
+    """
+    from .text import prose_sentences, sentence_owners
+
+    if len(body) > MAX_PAGE_CHARS:
+        return {"error": (
+            f"TRANG QUÁ LỚN ({len(body):,} ký tự > {MAX_PAGE_CHARS:,}). TÁCH thành nhiều trang "
+            "khái niệm — mỗi ý ở ĐÚNG MỘT trang, trang khác [[link]] tới; trang tổng quan chỉ giữ "
+            "ý chung + mục lục link. Nội dung người dùng dán → capture_text trước để có nguồn thô, "
+            "rồi wiki_save từng trang với sources=[nguồn] để đo độ phủ (không sợ bỏ sót)."),
+            "reason": "oversized", "chars": len(body)}
+    new = prose_sentences(body) - prose_sentences(prior_body)
+    if len(new) <= _MAX_NEW_DUP_SENTENCES:
+        return None
+    # Chỉ trang CÒN HIỆU LỰC: bản đã archive/superseded nằm ngoài truy hồi — tính chúng thì không
+    # thể viết lại nội dung sau khi dọn trang hỏng (đúng ca: archive trang dump ERCF rồi tách lại).
+    owners = sentence_owners({p.title: p.body for p in iter_wiki_pages(vault)
+                              if p.title != target and _is_active(p)})
+    dup = sorted(s for s in new if s in owners)
+    if len(dup) <= _MAX_NEW_DUP_SENTENCES:
+        return None
+    per_page: dict[str, int] = {}
+    for s in dup:
+        for t in owners[s]:
+            per_page[t] = per_page.get(t, 0) + 1
+    where = ", ".join(f"[[{t}]] ({n} câu)" for t, n in
+                      sorted(per_page.items(), key=lambda x: -x[1])[:5])
+    return {"error": (
+        f"TRÙNG LẶP: {len(dup)} câu đã có NGUYÊN VĂN ở trang khác — {where}. Mỗi ý chỉ ở MỘT "
+        "trang: bỏ các câu đó khỏi bài này và [[link]] tới trang đang giữ chúng (nếu trang kia "
+        f"mới là chỗ đặt sai thì sửa trang kia). Ví dụ: «{dup[0][:160]}»"),
+        "reason": "duplicate", "duplicate_sentences": dup[:20], "duplicate_pages": per_page}
+
+
 @locked_write
 def save_page(
     vault: str | Path, title: str, body: str, *,
     sources: list[str] | None = None, aliases: list[str] | None = None,
     page_type: str | None = None, summary: str | None = None, replace: bool = False,
+    guard: bool = True,
 ) -> dict:
     """Query → file back: lưu câu trả lời/phân tích thành trang wiki mới (compounding).
 
@@ -84,6 +136,8 @@ def save_page(
     ``replace``: trang ĐÃ có → GHI ĐÈ thân bằng bản đã tích hợp (MCP wiki_save — đúng như mô tả
     tool; trước đây vẫn append nên agent không sửa được trang sai), giữ meta + gộp sources.
     Mặc định append (CLI `wiki save` / `ask --save`).
+    ``guard``: chạy `content_guard` (trang quá lớn / chép trùng trang khác). CHỈ tắt cho
+    `ask --save` — câu trả lời ghép từ chính các trang wiki nên trùng câu là bản chất của nó.
     """
     from ..vault_io import patch_frontmatter
 
@@ -97,6 +151,25 @@ def save_page(
             f"Tên trang {title!r} là nguyên tiêu đề paper viết HOA. Đặt tên = TÊN KHÁI NIỆM "
             "(vd 'AWQ (Activation-aware Weight Quantization)'), tiêu đề đầy đủ để trong thân + "
             "`aliases`. Lý do: tên trang là khoá khớp link/alias/tìm kiếm.")}
+    if guard and decision["action"] != "noop" and aliases:
+        # Alias = "trang này CHÍNH LÀ X". Khai alias bằng TÊN một trang đang hiệu lực khác là tự
+        # thừa nhận 2 trang cùng một khái niệm. Ca 2026-10-03: Gemini tạo 'FGI-Net (…)' với alias
+        # đúng bằng tên trang 'Lightweight Gaze Estimation…' viết 2 ngày trước → một paper, hai
+        # trang, và hai trang còn mâu thuẫn số liệu (FLOPs 0.38G vs 0.98G).
+        live = {safe_title(p.title): p.title for p in iter_wiki_pages(vault)
+                if _is_active(p) and p.title != target}
+        if clash := [live[safe_title(a)] for a in aliases if safe_title(str(a)) in live]:
+            return {"error": (
+                f"Alias {clash!r} là TÊN của trang đã có → đó là CÙNG một khái niệm. Đừng tạo "
+                f"trang thứ hai: wiki_save/wiki_update vào [[{clash[0]}]], hoặc nếu tên trang đó "
+                "sai thì báo người dùng chạy `sb wiki rename`/`sb wiki merge`."),
+                "reason": "alias_clash", "title": target, "decision": decision["action"]}
+    if guard and decision["action"] != "noop":
+        prior = ""
+        if decision["action"] == "update":
+            prior = load_note(wiki_dir(vault) / f"{target}.md").body
+        if (bad := content_guard(vault, target, body, prior_body=prior)) is not None:
+            return {**bad, "title": target, "decision": decision["action"]}
     if decision["action"] == "noop":
         res = {"page": str(wiki_dir(vault) / f"{target}.md"), "action": "noop", "title": target}
         log_event(vault, "save", title, f"→ NOOP [[{target}]]")

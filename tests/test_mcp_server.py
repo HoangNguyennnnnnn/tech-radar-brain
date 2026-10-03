@@ -242,6 +242,31 @@ class TestMCPServer:
         assert cov["thin"] is False and cov["under_split"] is True   # đủ số chốt nhưng chưa tách
         assert "CHƯA TÁCH ĐỦ" in res["next_step"] and "wiki_read" in res["next_step"]
 
+    def test_pasted_document_flow_capture_then_split_without_duplication(self, server):
+        # Ca ERCF 2026-10-03, đi đúng đường agent: (1) dán tài liệu → capture_text lưu nguồn thô;
+        # (2) tách nhiều trang có sources → đo được độ phủ; (3) trang "tổng hợp" chép lại các câu
+        # của trang đã tách → server TỪ CHỐI (trước đây Gemini tạo được trang Master Plan như vậy).
+        s1 = "Backbone chung trích feature maps ở ba mức khác nhau cho cả hai nhánh mô hình."
+        s2 = "Nhánh cục bộ lấy ROI mắt từ các tầng sớm có độ phân giải không gian cao hơn."
+        s3 = "Query của cross-attention được điều kiện hoá bởi vector ngữ cảnh khuôn mặt."
+        doc = f"# Đặc tả X\n\n## 1. Backbone\n{s1}\n\n## 2. ROI\n{s2}\n\n## 3. Attention\n{s3}\n"
+        cap = server.capture_text(doc, ingest=False)
+        assert cap["status"] == "captured" and cap["saved_path"].startswith("00_Inbox/")
+        assert server.capture_text(doc, ingest=False)["status"] == "exists"   # không bản sao
+
+        src = [cap["saved_path"]]
+        for title, body in (("X — Backbone", s1), ("X — ROI", s2), ("X — Attention", s3)):
+            r = server.wiki_save(title, f"Phần {title} của mô hình X.\n\n{body}", sources=src,
+                                 page_type="concept")
+            assert "error" not in r and r["source_coverage"]
+        dump = server.wiki_save("X Master Plan", f"Tổng hợp toàn bộ.\n\n{s1}\n{s2}\n{s3}")
+        assert dump.get("reason") == "duplicate" and "TRÙNG LẶP" in dump["error"]
+
+    def test_wiki_save_long_unsourced_page_suggests_capture_text(self, server):
+        body = "Đoạn nội dung dài do người dùng dán vào cuộc trò chuyện, số {i}. " * 120
+        r = server.wiki_save("Ghi chép dài", "\n".join(body.format(i=i) for i in range(1)))
+        assert "error" not in r and "capture_text" in r.get("next_step", "")
+
     def test_wiki_save_refuses_paper_title_in_shouting_caps(self, server):
         # Gemini 3.1 Pro từng đặt tên trang = nguyên tiêu đề paper viết HOA → tên trang vô dụng
         # cho link/alias/tìm kiếm (file 'AWQ- ACTIVATION-AWARE WEIGHT QUANTIZATION FOR…').
@@ -472,7 +497,7 @@ class TestMCPRequestHandling:
         assert server._process_line(init)
         assert server._process_line(notif) is None
         data = json.loads(server._process_line(tools))
-        assert data["id"] == 2 and len(data["result"]["tools"]) == 15
+        assert data["id"] == 2 and len(data["result"]["tools"]) == 16   # +capture_text (2026-10-03)
 
     def test_process_line_missing_params_no_crash(self, server):
         # thiếu params/jsonrpc không được TypeError (trước đây MCPRequest(**) sập)

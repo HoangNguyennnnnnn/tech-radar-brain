@@ -138,6 +138,42 @@ def _content_words(text: str) -> set[str]:
     return {w.lower() for w in _WORD_RE.findall(text) if len(w) >= 2}
 
 
+# ── Câu văn xuôi: đơn vị đo TRÙNG LẶP giữa các trang (0 I/O) ─────────────────────────────
+_SENT_SPLIT = re.compile(r"(?<=[.!?…])\s+|\n+")
+_NAV_LINE = re.compile(r"^\s*(?:[-*+]|\d+[.)])\s*\[\[.*$", re.M)   # '- [[Trang]] — …' = điều hướng
+_WIKILINK = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
+_MD_MARK = re.compile(r"[*_`>#|]+")
+_LIST_MARK = re.compile(r"^\s*[-\d.)]+\s+")
+MIN_SENT_WORDS = 8
+
+
+def prose_sentences(text: str) -> set[str]:
+    """Các câu văn xuôi ≥`MIN_SENT_WORDS` từ, đã chuẩn hoá (thường hoá, gộp khoảng trắng, bỏ
+    markdown, `[[x|nhãn]]` → nhãn).
+
+    BỎ dòng điều hướng `- [[Trang]] — …`: đo thật trên vault, nếu không bỏ thì tên trang dài ≥8 từ
+    trong mục `## Liên quan` bị đếm thành "câu trùng" ở hàng chục trang. Câu <8 từ cũng bỏ — tiêu
+    đề mục, ô bảng, ký hiệu công thức trùng nhau là bình thường, không phải chép nội dung.
+    """
+    text = _WIKILINK.sub(lambda m: m.group(2) or m.group(1), _NAV_LINE.sub("", text))
+    out: set[str] = set()
+    for s in _SENT_SPLIT.split(text):
+        s = _LIST_MARK.sub("", _MD_MARK.sub(" ", s))
+        s = " ".join(s.lower().split()).strip(" .,:;")
+        if len(_WORD_RE.findall(s)) >= MIN_SENT_WORDS:
+            out.add(s)
+    return out
+
+
+def sentence_owners(pages: dict[str, str]) -> dict[str, set[str]]:
+    """câu → tập tên trang chứa NGUYÊN VĂN câu đó (`pages`: tên → thân trang)."""
+    owners: dict[str, set[str]] = {}
+    for title, body in pages.items():
+        for s in prose_sentences(body):
+            owners.setdefault(s, set()).add(title)
+    return owners
+
+
 # ── BM25 (dùng chung: wiki.search + eval/bench) — k1=1.5, b=0.75 ─────────────────────────
 def _bm25_prep(docs_toks: list[list[str]]) -> dict:
     """Tiền xử lý BM25 MỘT LẦN/corpus (tf, idf, độ dài) — tái dùng cho nhiều query."""

@@ -16,6 +16,10 @@ WIKI_SUBDIR = "_Wiki"
 # orphan / weak-tie / coverage để không gây nhiễu lint & dream.
 _NAV_TYPES = {"moc", "guide"}
 
+# Trần thân trang (ký tự). Trang hợp lệ lớn nhất đo được: 20,9k (KV Cache); bản đặc tả ERCF Gemini
+# dồn vào 1 trang là 36k. Dùng chung cho guard ghi (`content_guard`) và lint (`oversized_pages`).
+MAX_PAGE_CHARS = 25_000
+
 
 # Không cắt nguồn trong prompt — model compile ~1M ctx. 2-phase vẫn chunk để extract ổn định.
 _SRC_LIMIT: int | None = None  # None = không trần

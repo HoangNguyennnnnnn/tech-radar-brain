@@ -827,7 +827,8 @@ def wiki_ask(
     if res.get("answer"):
         console.print(res["answer"])
         if save:
-            r = wiki.save_page(vault, save, res["answer"])
+            # guard=False: câu trả lời GHÉP từ chính các trang wiki → trùng câu là bản chất.
+            r = wiki.save_page(vault, save, res["answer"], guard=False)
             console.print(f"[green]✓ Đã lưu → {r['page']}[/]")
     else:
         console.print(f"[yellow]Không gọi được LLM ({res.get('error', '')}). Trang liên quan:[/]")

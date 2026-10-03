@@ -274,3 +274,32 @@ def test_capture_arxiv_without_full_text_warns(tmp_path: Path):
         r = capture_from_url("https://arxiv.org/abs/2210.17323", tmp_path, save=False)
     assert "fulltext: false" in r.content and "⚠️ Chưa lấy được TOÀN VĂN" in r.content
     assert "We propose GPTQ, a one-shot weight quantization method." in r.content
+
+
+# ── capture_from_text (nội dung NGƯỜI DÙNG DÁN) ─────────────────────────────────────
+
+def test_capture_text_saves_verbatim_and_dedupes_by_content(tmp_path: Path):
+    # Ca 2026-10-03: văn bản dán vào chat không có đường vào 00_Inbox → agent ghi thẳng wiki với
+    # sources: [] → không đo được trang tách đã bỏ sót gì. Nay lưu NGUYÊN VĂN thành nguồn thô.
+    from secondbrain.capture import capture_from_text
+
+    doc = "# Đặc tả ERCF\n\nCông thức $$\\hat g=f_\\theta(I,b_L,b_R).$$\n\nMục 2 giữ nguyên."
+    a = capture_from_text(doc, tmp_path)
+    saved = (tmp_path / a.saved_path).read_text(encoding="utf-8")
+    assert a.saved_path.startswith("00_Inbox/") and not a.duplicate
+    assert "$$\\hat g=f_\\theta(I,b_L,b_R).$$" in saved and "Mục 2 giữ nguyên." in saved
+    assert saved.count("# Đặc tả ERCF") == 1            # heading đầu thành H1, không lặp 2 lần
+    assert "type: text-capture" in saved
+
+    # Dán lại (khác khoảng trắng, khác tiêu đề) → dùng lại note cũ, KHÔNG đẻ bản sao trong Inbox.
+    b = capture_from_text(doc.replace("Mục 2", "Mục   2"), tmp_path, title="Tên khác")
+    assert b.duplicate and b.saved_path == a.saved_path
+    assert len(list((tmp_path / "00_Inbox").glob("*.md"))) == 1
+
+
+def test_capture_text_rejects_empty(tmp_path: Path):
+    import pytest
+    from secondbrain.capture import capture_from_text
+
+    with pytest.raises(ValueError):
+        capture_from_text("   \n  ", tmp_path)

@@ -13,6 +13,7 @@ from ..vault_io import Note, load_note, save_note
 from .base import (
     _NAV_TYPES,
     DEEPLINK_RE,
+    MAX_PAGE_CHARS,
     _is_active,
     all_notes_outside_wiki,
     deeplink_target,
@@ -54,6 +55,9 @@ class LintReport:
     review_overdue: list[str] = field(default_factory=list)  # review_by quá hạn → đề xuất archive
     weak_support: list[str] = field(default_factory=list)  # provenance yếu (epistemic per-page)
     unsupported_numbers: list[str] = field(default_factory=list)  # số đo KHÔNG có trong nguồn
+    duplicated_passages: list[str] = field(default_factory=list)  # ≥3 câu nguyên văn ở 2 trang
+    oversized_pages: list[str] = field(default_factory=list)      # thân > trần → phải tách
+    vanished_pages: list[str] = field(default_factory=list)       # bị xoá NGOÀI tool → link gãy
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -77,6 +81,11 @@ class LintReport:
             ("Provenance yếu (epistemic: 0 nguồn + 0 trích inline)", self.weak_support),
             ("Số ĐO không thấy trong nguồn của trang (chép sai? nguồn chưa khai?)",
              self.unsupported_numbers),
+            ("TRÙNG LẶP: cặp trang chung ≥3 câu nguyên văn (mỗi ý chỉ nên ở 1 trang)",
+             self.duplicated_passages),
+            ("Trang QUÁ LỚN (phải tách thành nhiều trang khái niệm)", self.oversized_pages),
+            ("Trang BIẾN MẤT ngoài tool (log có tạo, không có merge/rename/archive → link gãy)",
+             self.vanished_pages),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
@@ -139,6 +148,9 @@ _ARXIV_ID_RE = re.compile(r"\b\d{4}\.\d{4,5}\b")          # 2309.11495 = ID pape
 # Số trong URL/đích link/TÊN TRANG wikilink không phải claim định lượng — `[[Llama 3.1 8B]]`,
 # `[[GLM 5.2 vs. Opus]]` là TÊN RIÊNG, đòi nguồn phải chứa chúng là báo oan.
 _LINK_TARGET_RE = re.compile(r"\[\[[^\]]*\]\]|\]\([^)]*\)|https?://\S+")
+# Số thứ tự MỤC ở đầu heading ('### 5.1. So với…') không phải số đo. Bị báo oan khi viết lại trang
+# FGI-Net 2026-10-03 (5.1/5.2/5.4); trang ERCF lọt qua chỉ vì nguồn tình cờ có cùng số mục.
+_HEADING_NUM_RE = re.compile(r"^(#{1,6}\s*)[\d.]+\s", re.M)
 
 
 def _number_readings(tok: str) -> set[float]:
@@ -191,7 +203,7 @@ def _unsupported_numbers(
         src |= cache[slug]
     if not src:
         return []                    # không nguồn nào đọc được → rule `weak_support` lo, đừng đoán
-    body = _LINK_TARGET_RE.sub(" ", _ARXIV_ID_RE.sub(" ", p.body))
+    body = _HEADING_NUM_RE.sub("", _LINK_TARGET_RE.sub(" ", _ARXIV_ID_RE.sub(" ", p.body)))
     miss = [t for t in dict.fromkeys(_MEASURE_RE.findall(body))
             if not (_number_readings(t) & src)]
     return miss[:limit]
@@ -367,7 +379,79 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
         if inbound[p.title] == 0 and str(p.meta.get("type")) not in _NAV_TYPES and _is_active(p)
     ]
     rep.missing_pages = [f"{t} ({c} trang trỏ tới)" for t, c in broken_by.most_common() if c >= 2]
+    rep.duplicated_passages = _duplicated_passages(pages)
+    rep.oversized_pages = [f"{p.title} ({len(p.body):,} ký tự)" for p in pages
+                           if len(p.body) > MAX_PAGE_CHARS and _is_active(p)]
+    rep.vanished_pages = _vanished_pages(vault, pages)
     return rep
+
+
+def _duplicated_passages(pages: list[Note], min_shared: int = 3) -> list[str]:
+    """Cặp trang dùng chung ≥`min_shared` câu NGUYÊN VĂN (≥8 từ, bỏ dòng điều hướng).
+
+    Đo vault thật 2026-10-03: 13/449 trang dính, nặng nhất là một khối 39 câu tiếng Anh dán vào 5
+    trang. Câu xuất hiện ở ≥6 trang thường là khuôn mẫu chung chứ không phải chép nội dung → bỏ.
+    """
+    from .text import sentence_owners
+
+    owners = sentence_owners({p.title: p.body for p in pages
+                              if _is_active(p) and str(p.meta.get("type")) not in _NAV_TYPES})
+    pair: Counter = Counter()
+    for ts in owners.values():
+        if 2 <= len(ts) <= 5:
+            ts_sorted = sorted(ts)
+            for i, a in enumerate(ts_sorted):
+                for b in ts_sorted[i + 1:]:
+                    pair[(a, b)] += 1
+    return [f"{a} ⟷ {b}: {n} câu" for (a, b), n in pair.most_common() if n >= min_shared]
+
+
+_LOG_HEAD = re.compile(r"^## \[[^\]]+\] ([a-z-]+) \| (.+?)\s*$", re.M)
+_LOG_CREATED = re.compile(r"→ \[\[([^\]]+)\]\] \(created\)")
+
+
+def _vanished_pages(vault: str | Path, pages: list[Note], recent_days: int = 14) -> list[str]:
+    """Trang log ghi ĐÃ TẠO mà nay mất file, KHÔNG có sự kiện merge/rename/archive nào cho nó.
+
+    Đúng dấu vết ca 2026-10-03: Gemini (agent IDE, có quyền filesystem) tạo 4 trang ERCF qua
+    `wiki_save` rồi XOÁ thẳng file — không tool nào ghi log, index vẫn liệt kê, trang khác vẫn
+    link tới → link gãy mà không ai biết vì sao. Mọi đường xoá hợp lệ đều đi qua tool có log.
+
+    Chỉ báo khi CÒN GÂY HẠI (trang khác/index còn trỏ tới) hoặc CÒN MỚI (≤`recent_days` — còn kịp
+    hỏi lại agent/khôi phục). Đo vault: 16 trang dọn từ đợt pivot 2026-06-20 không còn ai trỏ
+    tới — báo chúng mãi chỉ làm hàng đợi nhiễu, che mất ca thật.
+    """
+    from .base import index_path, log_path
+
+    lp = log_path(vault)
+    if not lp.exists():
+        return []
+    live = [p for p in pages if _is_active(p)]
+    titles = {p.title for p in pages}
+    # Tên cũ đã thành ALIAS của trang đang có = đã chuyển hướng (link cũ vẫn resolve) → không hại.
+    titles |= {str(a) for p in live for a in (p.meta.get("aliases") or [])}
+    # Chỉ link từ trang CÒN HIỆU LỰC mới gây hại; trang đã archive nằm ngoài đồ thị.
+    refs = {safe_title(t.split("|")[0]) for p in live for t in p.wikilinks}
+    ip = index_path(vault)
+    if ip.exists():
+        refs |= {safe_title(t) for t in
+                 re.findall(r"\[\[([^\]|]+)", ip.read_text(encoding="utf-8", errors="ignore"))}
+    cutoff = (datetime.date.today() - datetime.timedelta(days=recent_days)).isoformat()
+    text = lp.read_text(encoding="utf-8", errors="ignore")
+    created: dict[str, str] = {}
+    gone_ok: set[str] = set()
+    for m in _LOG_HEAD.finditer(text):
+        op, title = m.group(1), m.group(2)
+        if op in ("merge", "rename", "archive", "delete"):
+            gone_ok.add(safe_title(title))
+        elif op == "save":
+            nxt = text[m.end():m.end() + 400].split("\n## ", 1)[0]
+            if c := _LOG_CREATED.search(nxt):
+                created.setdefault(safe_title(c.group(1)), text[m.start() + 4:m.start() + 14])
+    have = {safe_title(t) for t in titles}
+    return [f"{t} (tạo {d}{', còn bị trỏ tới' if t in refs else ''})"
+            for t, d in created.items()
+            if t not in have and t not in gone_ok and (t in refs or d >= cutoff)]
 
 
 def _casefold_collisions(stems: list[str]) -> list[str]:

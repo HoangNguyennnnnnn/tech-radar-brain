@@ -450,6 +450,42 @@ def capture_from_file(path: str | Path, vault: Path, save: bool = True) -> Captu
     return CaptureResult(title=title, content=content, source=f"file:{src.name}", saved_path=saved)
 
 
+def capture_from_text(
+    text: str, vault: Path, *, title: str | None = None, save: bool = True
+) -> CaptureResult:
+    """Nội dung NGƯỜI DÙNG DÁN (tài liệu, bản thảo, ghi chú dài) → note THÔ trong 00_Inbox.
+
+    Vì sao cần: trước đây chỉ URL/file mới có đường vào 00_Inbox, nên văn bản dán thẳng vào chat
+    bị agent ghi THẲNG vào wiki với `sources: []`. Ca thật 2026-10-03: Gemini nhận bản đặc tả ERCF
+    (~45 KB) — không có nguồn để đối chiếu "đã bỏ sót gì chưa", nó chọn đường an toàn là dồn
+    NGUYÊN VĂN vào 1 trang 36 KB rồi xoá 4 trang đã tách. Có nguồn thô thì `wiki_save` đo được độ
+    phủ (`source_coverage`) cho từng trang tách → tách mà vẫn chứng minh được không mất thông tin.
+
+    Lưu NGUYÊN VĂN (nguồn thô bất biến). Chống trùng theo hash nội dung: dán lại cùng văn bản →
+    dùng lại note cũ (`duplicate=True`), không đẻ bản sao trong Inbox.
+    """
+    import hashlib
+
+    body = (text or "").strip()
+    if not body:
+        raise ValueError("nội dung rỗng")
+    source = "text:" + hashlib.sha1(" ".join(body.split()).encode("utf-8")).hexdigest()[:16]
+    if save and (prev := _find_captured(vault, source)) is not None:
+        rel = str(prev.relative_to(vault)).replace("\\", "/")
+        return CaptureResult(title=prev.stem, content=prev.read_text(encoding="utf-8"),
+                             source=source, saved_path=rel, duplicate=True)
+    if not title:
+        head, _, rest = body.partition("\n")
+        title = head.strip("# ").strip()[:80] or "Văn bản dán"
+        if head.lstrip().startswith("#"):
+            body = rest.strip()          # dòng đầu là heading → thành H1 của note, khỏi lặp 2 lần
+    content = _build_note(title, body, source=source, tags=["type/text-capture"])
+    saved = None
+    if save:
+        saved = _save(content, f"{date.today().isoformat()}_{_slugify(title)}.md", vault)
+    return CaptureResult(title=title, content=content, source=source, saved_path=saved)
+
+
 def capture_from_commit(
     message: str,
     vault: Path,

@@ -339,6 +339,9 @@ def handle(req: dict) -> dict[str, Any]:
             "weak_support": len(rep.weak_support),   # epistemic: provenance yếu (0-LLM)
             "outdated_sources": len(rep.outdated_sources),   # nguồn đổi sau khi trang biên dịch
             "unsupported_numbers": len(rep.unsupported_numbers),  # số đo không có trong nguồn
+            "duplicated_passages": len(rep.duplicated_passages),  # cặp trang chép câu của nhau
+            "oversized_pages": len(rep.oversized_pages),          # trang phải tách
+            "vanished_pages": len(rep.vanished_pages),            # bị xoá ngoài tool → link gãy
             # + DANH SÁCH tên cụ thể (để UI hiện file nào, bấm mở) — cắt 60 tránh phình.
             "orphan_list": list(rep.orphans)[:60],
             "stale_list": list(rep.stale)[:60],
@@ -346,6 +349,9 @@ def handle(req: dict) -> dict[str, Any]:
             "weak_support_list": list(rep.weak_support)[:60],
             "outdated_sources_list": list(rep.outdated_sources)[:60],
             "unsupported_numbers_list": list(rep.unsupported_numbers)[:60],
+            "duplicated_passages_list": list(rep.duplicated_passages)[:60],
+            "oversized_pages_list": list(rep.oversized_pages)[:60],
+            "vanished_pages_list": list(rep.vanished_pages)[:60],
         }
 
     if cmd == "autolink":

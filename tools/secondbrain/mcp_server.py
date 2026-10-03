@@ -166,7 +166,12 @@ _TOOLS = [
             "Lưu/GHI ĐÈ 1 trang wiki (_Wiki/). Trả decision (add/update/noop) + auto_linked "
             "(trang tự nối) + broken_links. Khi UPDATE: hãy wiki_query đọc trang cũ rồi gửi body "
             "ĐÃ TÍCH HỢP. Chỉ bổ sung 1 ý → dùng wiki_update thay vì wiki_save. Trang tổng hợp từ "
-            "NGUỒN (ingest): sources=[đường dẫn note thô] + type concept|entity + summary 1 dòng."
+            "NGUỒN (ingest): sources=[đường dẫn note thô] + type concept|entity + summary 1 dòng. "
+            "SERVER TỪ CHỐI (error) khi: trang > 25.000 ký tự (→ tách nhiều trang), hoặc ≥3 câu "
+            "đã có NGUYÊN VĂN ở trang khác (→ mỗi ý ở MỘT trang, chỗ khác [[link]] tới). Nội dung "
+            "người dùng DÁN → capture_text trước, đừng ghi thẳng. KHÔNG BAO GIỜ xoá/đổi tên file "
+            "trang bằng filesystem — link sẽ gãy âm thầm; trùng thì báo người dùng chạy "
+            "`sb wiki merge`."
         ),
         "inputSchema": {
             "type": "object",
@@ -287,6 +292,26 @@ _TOOLS = [
                 "ingest": {"type": "boolean", "default": True},
             },
             "required": ["path"],
+        },
+    },
+    {
+        "name": "capture_text",
+        "description": (
+            "Người dùng DÁN NỘI DUNG (tài liệu, bản thảo, đặc tả, ghi chú dài) và muốn đưa vào "
+            "bộ não → GỌI TOOL NÀY TRƯỚC: lưu NGUYÊN VĂN thành nguồn thô 00_Inbox/ rồi INGEST "
+            "trong cùng lượt (như capture_from_url). KHÔNG wiki_save thẳng nội dung dán: không có "
+            "nguồn thô thì không đo được trang tách đã BỎ SÓT gì, và trang sẽ không truy được "
+            "nguồn. Sau đó mỗi trang wiki_save với sources=[saved_path] — TÁCH theo khái niệm, "
+            "MỖI Ý CHỈ Ở MỘT TRANG (trang khác [[link]] tới), không dồn cả tài liệu vào 1 trang."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "content": {"type": "string", "description": "Nguyên văn nội dung người dùng dán"},
+                "title": {"type": "string", "description": "Tên nguồn (mặc định: dòng đầu)"},
+                "ingest": {"type": "boolean", "default": True},
+            },
+            "required": ["content"],
         },
     },
 ]
@@ -447,6 +472,8 @@ class MCPServer:
             "capture_from_url": lambda a: self.capture_from_url(
                 a.get("url"), a.get("ingest", True)),
             "capture_file": lambda a: self.capture_file(a.get("path"), a.get("ingest", True)),
+            "capture_text": lambda a: self.capture_text(
+                a.get("content", ""), a.get("title"), a.get("ingest", True)),
         }
         handler = handlers.get(name)
         return handler(args) if handler else None
@@ -845,6 +872,15 @@ class MCPServer:
                 f"{c['formulas'][1]}. Đọc tiếp nguồn (wiki_read) rồi TÁCH thêm trang theo khái "
                 "niệm (vấn đề → phương pháp → thí nghiệm → hạn chế), giữ nguyên số/công thức."
             )
+        # Trang DÀI mà KHÔNG có nguồn thô: thường là nội dung người dùng DÁN vào chat (ca ERCF
+        # 2026-10-03 — 13/13 trang Gemini viết hôm đó đều `sources: []`). Không có nguồn thì không
+        # đo được độ phủ khi tách → agent hoặc bỏ sót, hoặc dồn hết vào 1 trang cho chắc.
+        if not sources and len(body) >= 6_000 and "next_step" not in res:
+            res["next_step"] = (
+                "Trang dài nhưng KHÔNG có nguồn thô. Nếu nội dung đến từ tài liệu người dùng dán: "
+                "capture_text(content=<nguyên văn>) rồi wiki_save lại các trang với "
+                "sources=[saved_path] — khi đó source_coverage báo được còn thiếu gì. Nếu đây là "
+                "phần tổng hợp của chính bạn thì bỏ qua.")
         # Feedback ground-link: báo [[link]] trỏ trang chưa có + gợi ý tên gần đúng để agent sửa.
         chk = wiki.check_links(self.vault_path, body)
         res["broken_links"] = chk["broken_links"]
@@ -944,6 +980,18 @@ class MCPServer:
             result = capture_from_file(path, self.vault_path, save=True)
         except Exception as e:
             logger.warning(f"capture_file error: {e}")
+            return {"status": "failed", "reason": str(e)}
+        return self._after_capture(result, ingest)
+
+    def capture_text(self, content: str, title: str | None = None, ingest: bool = True) -> dict:
+        if not (content or "").strip():
+            return {"status": "failed", "reason": "content required"}
+        try:
+            from .capture import capture_from_text
+
+            result = capture_from_text(content, self.vault_path, title=title, save=True)
+        except Exception as e:
+            logger.warning(f"capture_text error: {e}")
             return {"status": "failed", "reason": str(e)}
         return self._after_capture(result, ingest)
 

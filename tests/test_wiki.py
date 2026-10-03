@@ -1336,6 +1336,104 @@ def test_page_write_holds_lock_so_concurrent_writer_fails_fast(tmp_path: Path):
     assert not (tmp_path / "_Wiki" / "Trang mới.md").exists()   # KHÔNG ghi gì khi chưa có khoá
 
 
+# ── Guard ghi + lint chống "dồn 1 trang / chép trùng / xoá ngầm" (ca ERCF 2026-10-03) ─────────
+
+_S1 = "Backbone chung trích feature maps ở ba mức khác nhau cho cả hai nhánh của mô hình."
+_S2 = "Nhánh cục bộ lấy ROI mắt từ các tầng sớm có độ phân giải không gian cao hơn."
+_S3 = "Query của cross-attention được điều kiện hoá bởi vector ngữ cảnh khuôn mặt toàn cục."
+
+
+def test_prose_sentences_ignores_nav_lines_and_short_fragments():
+    # Đo vault thật: không bỏ dòng '- [[Trang]]' thì tên trang dài ≥8 từ trong '## Liên quan' bị
+    # đếm thành "câu trùng" ở hàng chục trang.
+    from secondbrain.wiki.text import prose_sentences
+
+    body = (f"{_S1}\n\n## Liên quan\n- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp "
+            "Chuyên gia (MoE)]]\n| ô | bảng |\n### 5.1. Tiêu đề ngắn")
+    assert prose_sentences(body) == {_S1.lower().rstrip(".")}
+
+
+def test_save_refuses_oversized_page(tmp_path: Path):
+    # Gemini dồn nguyên bản đặc tả ERCF (36k ký tự) vào MỘT trang; trang hợp lệ lớn nhất: 20.9k.
+    big = "Một câu mô tả kiến trúc đủ dài để tính là văn xuôi số {i}. " * 600
+    res = wiki.save_page(tmp_path, "Trang khổng lồ", big.format(i=1))
+    assert res.get("reason") == "oversized" and "TÁCH" in res["error"]
+    assert not (tmp_path / "_Wiki" / "Trang khổng lồ.md").exists()
+
+
+def test_save_refuses_copying_sentences_from_another_page(tmp_path: Path):
+    _page(tmp_path, "Trang gốc", f"{_S1} {_S2} {_S3}")
+    res = wiki.save_page(tmp_path, "Trang chép", f"Mở đầu riêng.\n\n{_S1} {_S2} {_S3}")
+    assert res.get("reason") == "duplicate" and "[[Trang gốc]] (3 câu)" in res["error"]
+    assert not (tmp_path / "_Wiki" / "Trang chép.md").exists()
+    # Trích 1–2 câu (định nghĩa dùng chung) vẫn được — chỉ chặn chép hàng loạt.
+    ok = wiki.save_page(tmp_path, "Trang trích ít", f"Ý riêng hoàn toàn mới ở đây nhé.\n\n{_S1}")
+    assert "error" not in ok
+
+
+def test_save_guard_counts_only_new_sentences_and_skips_archived(tmp_path: Path):
+    # Trang CŨ đã lỡ trùng vẫn sửa được (chỉ tính câu MỚI so với bản cũ của chính nó) — guard mà
+    # khoá luôn đường sửa thì agent hết cách chữa trang xấu.
+    _page(tmp_path, "Trang gốc", f"{_S1} {_S2} {_S3}")
+    _page(tmp_path, "Trang lỡ trùng", f"{_S1} {_S2} {_S3}")
+    res = wiki.save_page(tmp_path, "Trang lỡ trùng", f"{_S1} {_S2} {_S3}\n\nBổ sung một ý mới.",
+                         replace=True)
+    assert "error" not in res
+    # Trang đã ARCHIVE nằm ngoài truy hồi → không chặn việc viết lại nội dung sau khi dọn (đúng ca:
+    # archive trang dump ERCF rồi tách lại thành nhiều trang).
+    wiki.archive_page(tmp_path, "Trang gốc")
+    wiki.archive_page(tmp_path, "Trang lỡ trùng")
+    assert "error" not in wiki.save_page(tmp_path, "Trang tách", f"{_S1} {_S2} {_S3}")
+
+
+def test_save_refuses_alias_equal_to_existing_page_title(tmp_path: Path):
+    # Gemini tạo 'FGI-Net (…)' với alias đúng bằng tên trang 'Lightweight Gaze…' đã có → 1 paper,
+    # 2 trang, còn mâu thuẫn số liệu (FLOPs 0.38G vs 0.98G).
+    _page(tmp_path, "Lightweight Gaze Model", "Trang có sẵn về một paper.")
+    res = wiki.save_page(tmp_path, "FGI-Net", "Trang mới về cùng paper đó.",
+                         aliases=["Lightweight Gaze Model"])
+    assert res.get("reason") == "alias_clash" and "[[Lightweight Gaze Model]]" in res["error"]
+
+
+def test_ask_save_path_can_skip_guard(tmp_path: Path):
+    # `ask --save` lưu câu trả lời GHÉP từ chính các trang wiki → trùng câu là bản chất.
+    _page(tmp_path, "Trang gốc", f"{_S1} {_S2} {_S3}")
+    res = wiki.save_page(tmp_path, "Câu trả lời", f"{_S1} {_S2} {_S3}", guard=False)
+    assert "error" not in res
+
+
+def test_lint_flags_duplicates_oversized_and_vanished_pages(tmp_path: Path):
+    from secondbrain.wiki.base import log_path
+
+    _page(tmp_path, "A", f"{_S1} {_S2} {_S3}")
+    _page(tmp_path, "B", f"{_S1} {_S2} {_S3}")
+    _page(tmp_path, "To", "x " * 13_000)                 # > trần 25k ký tự
+    _page(tmp_path, "Hub", "Xem [[Mất ngầm]] và [[Tên cũ]].")   # còn trỏ tới trang bị xoá ngầm
+    _page(tmp_path, "Tên mới", "Trang thay thế.", aliases="[Tên cũ]")  # tên cũ đã thành alias
+    lp = log_path(tmp_path)
+    lp.parent.mkdir(parents=True, exist_ok=True)
+    lp.write_text(
+        "## [2026-10-03] save | Tên cũ\n→ [[Tên cũ]] (created)\n\n"          # đã chuyển hướng
+        "## [2026-10-03] save | Mất ngầm\n→ [[Mất ngầm]] (created)\n\n"      # xoá ngoài tool
+        "## [2020-01-01] save | Cũ đã dọn\n→ [[Cũ đã dọn]] (created)\n\n"    # cũ + không ai trỏ
+        "## [2026-10-02] save | Đã gộp\n→ [[Đã gộp]] (created)\n\n"
+        "## [2026-10-02] merge | Đã gộp\n→ gộp vào [[A]]\n", encoding="utf-8")
+    rep = wiki.lint(tmp_path)
+    assert rep.duplicated_passages == ["A ⟷ B: 3 câu"]
+    assert rep.oversized_pages and rep.oversized_pages[0].startswith("To ")
+    assert [v.split(" (")[0] for v in rep.vanished_pages] == ["Mất ngầm"]
+
+
+def test_lint_numbers_ignore_heading_section_numbers(tmp_path: Path):
+    # '### 5.1. So với…' là số thứ tự mục, không phải số đo (báo oan khi viết lại trang FGI-Net).
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    (inbox / "p.md").write_text("---\ntags: []\n---\n# P\n\nSai số 3.74 độ.\n", encoding="utf-8")
+    _page(tmp_path, "Trang P", "## 5. Kết quả\n### 5.1. Bảng\nSai số 3.74°.\n### 5.2. Khác\n",
+          sources=["p"])
+    assert not any(s.startswith("Trang P") for s in wiki.lint(tmp_path).unsupported_numbers)
+
+
 def test_lint_flags_measurement_number_absent_from_sources(tmp_path: Path):
     # Điểm yếu #4/#8: fact-check bằng LLM phải TẮT (gắn cờ nhầm synthesis hợp lệ), nhưng một CON SỐ
     # thì kiểm được máy móc: số đo trên trang phải có trong nguồn trang đang trích.

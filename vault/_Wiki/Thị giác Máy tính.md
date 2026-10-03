@@ -3,26 +3,34 @@ type: concept
 aliases:
 - Computer Vision
 - CV
-source_count: 0
-sources: []
-status: draft
+summary: Thị giác máy tính (Computer vision) là một lĩnh vực liên ngành tập trung
+  vào việc giúp máy tính đạt được sự hiểu biết ở cấp độ cao từ hình ảnh hoặc video
+  kỹ thuật số.
 tags:
 - type/concept
 - auto-concept
-updated: '2026-10-01'
-summary: Lĩnh vực AI cho phép máy tính hiểu và xử lý hình ảnh hoặc video tương tự
-  như thị giác con người.
+sources:
+- 2026-10-04_Computer_vision_-_Wikipedia
+updated: '2026-10-04'
+status: draft
+source_count: 1
 ---
 
 # Thị giác Máy tính
 
-Thị giác Máy tính (Computer Vision) là một lĩnh vực của trí tuệ nhân tạo cho phép máy tính và các hệ thống hiểu, diễn giải và xử lý hình ảnh kỹ thuật số hoặc video tương tự như cách thị giác con người hoạt động. Mục tiêu là giúp máy móc 'nhìn' và 'hiểu' thế giới xung quanh từ dữ liệu hình ảnh.
+Thị giác máy tính (Computer vision) là một lĩnh vực liên ngành tập trung vào việc giúp máy tính đạt được sự hiểu biết ở cấp độ cao từ hình ảnh hoặc video kỹ thuật số. Về mặt kỹ thuật, nó bao gồm việc phát triển các cơ sở lý thuyết và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] để tự động hóa các tác vụ mà hệ thống thị giác của con người có thể thực hiện, như trích xuất, phân tích và hiểu thông tin hữu ích từ hình ảnh.
 
-- **Các tác vụ chính:** Thị giác Máy tính bao gồm nhiều tác vụ như nhận diện đối tượng, phân loại hình ảnh, phát hiện và theo dõi chuyển động, phân đoạn hình ảnh, nhận diện khuôn mặt, và tái tạo 3D.
-- **Ứng dụng đa dạng:** Lĩnh vực này có ứng dụng rộng rãi trong nhiều ngành, bao gồm xe tự lái, y tế (chẩn đoán hình ảnh), an ninh (giám sát), sản xuất (kiểm tra chất lượng), và giải trí (thực tế ảo/tăng cường).
-- **Tiến bộ nhờ học sâu:** Sự phát triển của học sâu, đặc biệt là mạng nơ-ron tích chập (CNN) và gần đây là [[Transformer (deep learning)|kiến trúc Transformer]], đã cách mạng hóa khả năng của Thị giác Máy tính.
-- **Liên kết với [[Multimodal AI|AI đa phương tiện]]:** Thị giác Máy tính thường được kết hợp với xử lý ngôn ngữ tự nhiên để tạo ra các mô hình đa phương tiện ([[Multimodal AI]]) có khả năng hiểu và tương tác với cả hình ảnh và văn bản.
-- **Nghiên cứu liên tục:** Các nghiên cứu mới liên tục xuất hiện, tập trung vào cải thiện độ chính xác, hiệu quả và khả năng ứng dụng của các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] Thị giác Máy tính trong các môi trường phức tạp.
+## Đặc điểm cốt lõi
+Computer vision liên quan đến việc thu thập, xử lý, phân tích và hiểu các hình ảnh kỹ thuật số để trích xuất dữ liệu đa chiều từ thế giới thực. Quá trình "hiểu" này chuyển đổi hình ảnh thị giác thành các mô tả có ý nghĩa, sử dụng các mô hình dựa trên hình học, vật lý, thống kê và lý thuyết học tập. Các phân ngành bao gồm tái tạo cảnh, nhận diện đối tượng, theo dõi video, ước tính tư thế 3D và phục hồi hình ảnh.
+
+## Lịch sử
+Lĩnh vực này bắt đầu vào cuối những năm 1960 tại các trường đại học tiên phong về trí tuệ nhân tạo với mục tiêu mô phỏng hệ thống thị giác con người cho robot. Năm 1966, người ta tin rằng việc gắn camera vào máy tính để "mô tả những gì nó thấy" có thể đạt được thông qua một dự án mùa hè. Trong những thập kỷ tiếp theo, nghiên cứu chuyển dịch từ phân tích toán học nghiêm ngặt sang các kỹ thuật [[Machine Learning|học máy]] và tối ưu hóa phức tạp. Sự tiến bộ của Deep learning gần đây đã mang lại sức sống mới, giúp cải thiện đáng kể độ chính xác trong các tác vụ như phân loại và phân đoạn hình ảnh.
+
+## Ứng dụng
+Computer vision được dùng trong thương mại điện tử thời trang, quản lý kho hàng, tìm kiếm bằng sáng chế, nội thất và ngành công nghiệp làm đẹp.
+
+## Hạn chế
+Các hệ thống Computer vision có thể gặp lỗi, chẳng hạn như việc tạo ra các kết quả dương tính giả khi các mô hình học máy phát triển các liên kết yếu giữa các đặc trưng thị giác và danh mục đầu ra không chính xác.
 
 ## Liên quan
 - [[Appearance-Based Gaze Estimation]]

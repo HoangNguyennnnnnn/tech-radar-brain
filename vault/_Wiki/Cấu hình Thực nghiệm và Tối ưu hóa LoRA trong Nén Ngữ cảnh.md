@@ -35,7 +35,7 @@ Chi tiết cấu hình phần cứng, siêu tham số huấn luyện LoRA và c�
 | Optimizer | AdamW, learning rate `2×10⁻⁵`, độ chính xác BF16 |
 | Số epoch | 45 |
 | Batch hiệu dụng | 8 (per-device 1 × 8 bước gradient accumulation) |
-| Phần cứng | 8× NVIDIA H100 (80 GB) |
+| Phần cứng | 8× [[NVIDIA]] H100 (80 GB) |
 | Dữ liệu | 2.000 mẫu tái dựng (reconstruction) + 2.000 truy vấn không liên quan lấy ngẫu nhiên từ Alpaca |
 | Giám sát | chỉ từ teacher đã đóng băng, qua mục tiêu KL-divergence (không dùng nhãn người) |
 

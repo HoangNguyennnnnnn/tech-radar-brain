@@ -43,4 +43,4 @@ Trước khi cài đặt, môi trường phát triển hoặc máy chủ cần t
 ## Liên quan
 - [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]
 - [[AI Agent]]
-- [[AutoGPT (GitHub Stats and Installation)]]
+- [[AutoGPT]]

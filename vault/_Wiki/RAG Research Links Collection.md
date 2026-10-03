@@ -26,7 +26,7 @@ Xem thêm: [[Bản đồ — Các biến thể RAG SOTA]], [[Bản đồ — Cá
 
 ## Liên quan
 - [[Machine Learning]]
-- [[Matryoshka Representation Learning]]
+- [[Matryoshka Representation Learning (MRL)]]
 - [[WikiEval (Dataset)]]
 - [[Corrective RAG]]
 - [[Các thế hệ phát triển RAG (SOTA)]]

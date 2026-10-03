@@ -4,7 +4,7 @@ tags:
 - type/moc
 - domain/ai
 sources: []
-updated: '2026-10-03'
+updated: '2026-10-04'
 status: evergreen
 source_count: 0
 ---
@@ -15,18 +15,18 @@ source_count: 0
 
 ## Danh mục (15)
 
-- [[AI Agent]] — Thực thể phần mềm tự trị có khả năng lập kế hoạch, sử dụng công cụ, ghi nhớ và tự điều chỉnh để đạt được các mục tiêu cụ thể mà không cần can thiệp.
-- [[An toàn AI]] — Lĩnh vực nghiên cứu đảm bảo các hệ thống AI hoạt động đáng tin cậy, minh bạch và căn chỉnh với giá trị con người để giảm thiểu rủi ro.
-- [[Công nghệ Tạo sinh]] — Nhánh AI tập trung tạo ra nội dung mới từ dữ liệu hiện có, sử dụng các kiến trúc như [[Transformer (deep learning)|Transformer]] và Diffusion Models.
-- [[Enterprise AI]] — Việc triển khai các công nghệ AI có khả năng mở rộng, bảo mật và tích hợp sâu vào quy trình vận hành, quản trị dữ liệu trong môi trường doanh nghiệp.
-- [[Gaussian Splatting]] — Kỹ thuật tái tạo 3D chất lượng cao và render thời gian thực từ hình ảnh 2D bằng cách sử dụng các Gaussian 3D.
-- [[Hugging Face]] — Nền tảng mã nguồn mở cung cấp công cụ, thư viện và kho lưu trữ mô hình AI, đóng vai trò trung tâm trong cộng đồng phát triển trí tuệ nhân tạo.
-- [[Học tăng cường]] — Nhánh [[Machine Learning|học máy]] nơi tác nhân học cách ra quyết định thông qua tương tác với môi trường để tối đa hóa phần thưởng tích lũy.
+- [[AI Agent]] — Intelligent agent là một thực thể nhận thức môi trường xung quanh, thực hiện các hành động một cách tự chủ để đạt được mục tiêu và có thể cải thiện hiệu suất thông qua việc tiếp nhận kiến thức.
+- [[An toàn AI]] — An toàn AI (AI safety) là một lĩnh vực liên ngành tập trung vào việc ngăn chặn các tai nạn, sự lạm dụng hoặc các hậu quả có hại khác phát sinh từ các hệ thống trí tuệ nhân tạo.
+- [[Công nghệ Tạo sinh]] — Generative AI (GenAI) là một phân ngành của trí tuệ nhân tạo (AI) sử dụng các mô hình tạo sinh để sản xuất văn bản, hình ảnh, video, âm thanh, mã máy tính hoặc các dạng dữ liệu số khác.
+- [[Enterprise AI]] — Enterprise AI là việc đưa AI vào quy trình nghiệp vụ của tổ chức để giải quyết vấn đề cụ thể (năng suất, chi phí, dự báo); Wikipedia không có bài riêng, khái niệm gần nhất là Industrial AI.
+- [[Gaussian Splatting]] — Gaussian splatting là một kỹ thuật dựng hình thể tích (volume rendering) dùng để hiển thị trực tiếp dữ liệu thể tích mà không cần chuyển đổi sang các nguyên thủy bề mặt hoặc đường thẳng.
+- [[Hugging Face]] — Hugging Face, Inc.
+- [[Học tăng cường]] — Học tăng cường (Reinforcement learning - RL), còn được gọi là lập trình động xấp xỉ, là một trong ba mô hình [[Machine Learning|học máy]] cơ bản.
 - [[LLM Serving]] — Quá trình triển khai và quản lý LLM để xử lý yêu cầu inference hiệu quả thông qua tối ưu hóa hiệu suất, quản lý tài nguyên và cân bằng tải.
-- [[Multimodal AI]] — Lĩnh vực AI tập trung phát triển hệ thống có khả năng xử lý, hiểu và kết hợp thông tin từ nhiều phương thức dữ liệu khác nhau như văn bản, hình ảnh và âm thanh.
-- [[NVIDIA]] — Công ty công nghệ hàng đầu cung cấp phần cứng GPU và hệ sinh thái phần mềm CUDA, đóng vai trò then chốt trong huấn luyện và triển khai các mô hình AI.
+- [[Multimodal AI]] — Multimodal learning là một nhánh của deep learning tập trung vào việc tích hợp và xử lý nhiều loại dữ liệu đầu vào khác nhau, được gọi là các modalities (ví dụ: văn bản, âm thanh, hình ảnh hoặc…
+- [[NVIDIA]] — Nvidia Corporation là một công ty công nghệ đa quốc gia của Mỹ, có trụ sở chính tại Santa Clara, California.
 - [[Nén mô hình ngôn ngữ lớn]] — Tập hợp các kỹ thuật giảm kích thước và yêu cầu tính toán của LLM nhằm tối ưu hóa hiệu suất, chi phí và khả năng triển khai trên các thiết bị hạn chế.
-- [[Ransomware]] — Phần mềm độc hại mã hóa dữ liệu của nạn nhân và đòi tiền chuộc, gây ra các mối đe dọa nghiêm trọng về an ninh mạng.
-- [[Thị giác Máy tính]] — Lĩnh vực AI cho phép máy tính hiểu và xử lý hình ảnh hoặc video tương tự như thị giác con người.
-- [[Tấn công mạng sử dụng AI]] — Tổng quan về các cuộc tấn công mạng dùng AI để tự động hóa, tăng cường hiệu quả hoặc tạo ra các phương thức tấn công mới, phức tạp.
-- [[World-Action Models]] — Loại mô hình AI dự đoán động lực môi trường và tác động của hành động, hỗ trợ lập kế hoạch và ra quyết định cho robot hoặc tác nhân AI.
+- [[Ransomware]] — Ransomware là một loại mã độc (malware) chiếm giữ dữ liệu cá nhân của nạn nhân cho đến khi tiền chuộc được thanh toán.
+- [[Thị giác Máy tính]] — Thị giác máy tính (Computer vision) là một lĩnh vực liên ngành tập trung vào việc giúp máy tính đạt được sự hiểu biết ở cấp độ cao từ hình ảnh hoặc video kỹ thuật số.
+- [[Tấn công mạng sử dụng AI]] — Tấn công mạng sử dụng AI là việc dùng AI để tìm, khai thác lỗ hổng và mở rộng quy mô, tốc độ, độ lén của tấn công mạng; cùng năng lực đó cũng được dùng phòng thủ để tìm và vá lỗ hổng trước.
+- [[World-Action Models]] — World-Action Model (WAM) là mô hình sinh duy nhất vừa dự đoán quan sát tương lai (như world model) vừa sinh hành động (quỹ đạo/điều khiển), dùng dự đoán tương lai làm nền cho hành động.

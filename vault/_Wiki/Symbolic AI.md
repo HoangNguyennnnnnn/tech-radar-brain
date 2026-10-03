@@ -1,6 +1,6 @@
 ---
-source_count: 2
-sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr", "2026-06-23_Sakana_Fugu_Guide_2026_Pricing_API_Bench"]
+source_count: 1
+sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr"]
 status: review
 tags:
 - type/note

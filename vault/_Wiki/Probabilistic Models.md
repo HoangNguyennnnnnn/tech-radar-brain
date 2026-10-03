@@ -1,18 +1,23 @@
 ---
+type: note
 source_count: 2
-sources: ["2026-06-21_Artificial_Intelligence_Breaking_Away_fr", "2026-06-21_httpsrawgithubusercontentcomnashsullm_wi"]
+sources:
+- 2026-06-21_Artificial_Intelligence_Breaking_Away_fr
+- 2026-06-21_httpsrawgithubusercontentcomnashsullm_wi
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-07-24'
-summary: "Probabilistic Models là nền tảng AI sử dụng phân phối xác suất để suy luận và định lượng sự không chắc chắn trong các môi trường dữ liệu phức tạp."
-aliases: []
+updated: '2026-10-03'
+summary: Probabilistic Models là nền tảng AI sử dụng phân phối xác suất để suy luận
+  và định lượng sự không chắc chắn trong các môi trường dữ liệu phức tạp.
+aliases:
+- Probabilistic Models (Non-neural)
+- Mô hình xác suất
 ---
 
 # Probabilistic Models
 
-**Probabilistic Models** ([[Probabilistic Models (Non-neural)|Mô hình Xác suất]]) là một nền tảng cốt lõi trong Trí tuệ Nhân tạo và [[Machine Learning]], cho phép hệ thống suy luận trong môi trường không chắc chắn [1][2][3]. Khác với các mô hình tất định (deterministic models) đưa ra một dự đoán duy nhất, mô hình xác suất biểu diễn các kết quả dưới dạng **phân phối xác suất** [4][5][6].
+**Probabilistic Models** (Mô hình Xác suất) là một nền tảng cốt lõi trong Trí tuệ Nhân tạo và [[Machine Learning]], cho phép hệ thống suy luận trong môi trường không chắc chắn [1][2][3]. Khác với các mô hình tất định (deterministic models) đưa ra một dự đoán duy nhất, mô hình xác suất biểu diễn các kết quả dưới dạng **phân phối xác suất** [4][5][6].
 
 ## Tại sao cần Mô hình Xác suất?
 Trong thế giới thực (như chẩn đoán y tế, dự báo tài chính, xe tự lái), dữ liệu thường không đầy đủ, có nhiễu hoặc mơ hồ [4][1][7]. Mô hình xác suất giải quyết vấn đề này bằng cách:
@@ -61,3 +66,9 @@ Xem thêm liên quan tại [[LLM Wiki App (nashsu)]], Schema (rules & config) v�
 - [[Expert Systems]]
 - [[World-Action Models]]
 - [[Model Predictive Control]]
+- Probabilistic Models
+- [[Non-neural Network AI and Alternative Approaches]]
+- [[Large Language Model]]
+- [[Applications of Network-free AI]]
+- [[Symbolic Artificial Intelligence]]
+- [[Non-neural network AI]]

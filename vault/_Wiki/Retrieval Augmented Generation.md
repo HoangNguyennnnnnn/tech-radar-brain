@@ -74,42 +74,6 @@ Thay vì truy xuất tài liệu tại thời điểm truy vấn, các hệ th�
 - Wikipedia: Retrieval Augmented Generation
 - arXiv:2606.09877 (OnlineWiCER-Streaming)
 
-## Liên quan
-- [[Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM]]
-- [[LlamaIndex]]
-- [[GraphRAG-Bench]]
-- [[Mem0]]
-- [[RAG truyền thống]]
-* [[A-MEM (Agentic Memory)]]
-* [[Chunk Compression (RAG)]]
-* [[Corrective RAG]]
-* [[Self-RAG]]
-* [[FLARE]]
-* [[Entity-Relation Extraction]]
-* [[LLM Serving]]
-* [[Context Bottleneck]]
-* [[Adaptive Retrieval (MRL)]]
-
-[[Streaming Knowledge Compilation]]: Proactive
-Materiality-Scored Pinning for Time-Evolving LLM
-Wikis
-Juan M. Huerta
-Zinnia Tech Solutions
-600 Steamboat Road
-Greenwich, CT 06830, USA
-juan.huerta@zinnia.com
-Abstract
-information landscape evolves continuously. We formalizeStreaming Knowledge
-against an offline oracle with perfect foresight. The enabling insight is amateriality
-metric for compiled knowledge systems. Finance cumulative regret converges to
-confound present in the finance evaluation. The predictive [[CEGAR (Counterexample-Guided Abstraction Refinement)|CEGAR]] formalization
-predicted from streaming signals.
-1 Introduction
-Preprint.
-
-This framework implicitly assumes astaticunderlying corpus. In practice, this assumption fails
-failures. Amateriality signal ϕt(k, n)∈[
-
 ## 2. Kiến trúc hoạt động của GraphRAG
 1. **Trích xuất Thực thể & Quan hệ ([[Entity-Relation Extraction]]):** LLM trích xuất các Node và Edge từ tài liệu.
 2. **Xây dựng [[Knowledge Graph|Đồ thị tri thức]]:** Lưu trữ cấu trúc đồ thị (dùng [[NetworkX]] hoặc cơ sở dữ liệu như [[Neo4j]]).
@@ -131,8 +95,6 @@ failures. Amateriality signal ϕt(k, n)∈[
 
 Retrieval Augmented Generation là kỹ thuật giúp [[Large Language Model]] truy xuất và kết hợp thông tin mới từ các nguồn dữ liệu bên ngoài, mở rộng khả năng tiếp cận thông tin cập nhật.
 
-## Cập nhật [2026-09-19]
-
 ## Tổng quan và Nguồn gốc
 
 Retrieval-Augmented Generation (RAG) là một kỹ thuật tiên tiến được đề xuất lần đầu tiên vào năm 2020 ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}. Công nghệ này cho phép các [[Large Language Model]] truy xuất và kết hợp các thông tin mới từ các nguồn dữ liệu bên ngoài hệ thống huấn luyện gốc ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}.
@@ -142,6 +104,38 @@ Retrieval-Augmented Generation (RAG) là một kỹ thuật tiên tiến đượ
 Nhờ có cơ chế RAG, các mô hình ngôn ngữ lớn có thể tận dụng dữ liệu theo từng lĩnh vực cụ thể (domain-specific) cũng như các thông tin mới được cập nhật liên tục — những yếu tố vốn không có sẵn trong tập dữ liệu huấn luyện ban đầu ^{ref:00_Inbox/Retrieval_augmented_generation.md#chunk_0}. Phương pháp này đóng vai trò quan trọng trong hệ sinh thái của các hệ thống tri thức, kết hợp chặt chẽ với các phương pháp như [[Advanced RAG]], [[Modular RAG]], và các mô hình [[Bản đồ — Các biến thể RAG SOTA]] để tối ưu hóa hiệu suất truy hồi thông tin.
 
 ## Liên quan
+- [[Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM]]
+- [[LlamaIndex]]
+- [[GraphRAG-Bench]]
+- [[Mem0]]
+- [[RAG truyền thống]]
+* [[A-MEM (Agentic Memory)]]
+* [[Chunk Compression (RAG)]]
+* [[Corrective RAG]]
+* [[Self-RAG]]
+* [[FLARE]]
+* [[Entity-Relation Extraction]]
+* [[LLM Serving]]
+* [[Context Bottleneck]]
+* [[Adaptive Retrieval (MRL)]]
+[[Streaming Knowledge Compilation]]: Proactive
+Materiality-Scored Pinning for Time-Evolving LLM
+Wikis
+Juan M. Huerta
+Zinnia Tech Solutions
+600 Steamboat Road
+Greenwich, CT 06830, USA
+juan.huerta@zinnia.com
+Abstract
+information landscape evolves continuously. We formalizeStreaming Knowledge
+against an offline oracle with perfect foresight. The enabling insight is amateriality
+metric for compiled knowledge systems. Finance cumulative regret converges to
+confound present in the finance evaluation. The predictive [[CEGAR (Counterexample-Guided Abstraction Refinement)|CEGAR]] formalization
+predicted from streaming signals.
+1 Introduction
+Preprint.
+This framework implicitly assumes astaticunderlying corpus. In practice, this assumption fails
+failures. Amateriality signal ϕt(k, n)∈[
 - [[Retrieval & Search Performance Metrics]]
 - [[Augmentation (LLM)]]
 - [[RAGAS (Retrieval Augmented Generation Assessment)]]

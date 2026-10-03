@@ -102,9 +102,9 @@ Modular RAG là bước trung gian quan trọng giữa [[Advanced RAG]] (chỉ t
 - [[A-RAG]]
 - [[Agentic RAG Taxonomy]]
 - [[Cache-Augmented Generation (CAG)]]
-- [[Matryoshka Representation Learning]]
+- [[Matryoshka Representation Learning (MRL)]]
 
-[[Matryoshka Representation Learning]]
+[[Matryoshka Representation Learning (MRL)]]
 Aditya Kusupati∗ †⋄, Gantavya Bhatt∗†, Aniket Rege∗†,
 Matthew Wallingford†, Aditya Sinha⋄, Vivek Ramanujan†, William Howard-Snyder†,
 Kaifeng Chen⋄, Sham Kakade‡, Prateek Jain⋄ and Ali Farhadi†
@@ -118,7 +118,7 @@ stream task are unknown. In this context, rigid fixed-capacity representations
 can be either over or under-accommodating to the task at hand. This leads us
 to ask: can we design a flexible representation that can adapt to multiple down-
 stream tasks with varying computational resources? Our main contribution is
-[[Matryoshka Representation Learning]]([[Matryoshka Representation Learning|MRL]]) which encodes information at
+[[Matryoshka Representation Learning (MRL)]]([[Matryoshka Representation Learning (MRL)|MRL]]) which encodes information at
 different granularities and allows a single embedding to adapt to the computational
 constraints of downstream tasks. MRL minimally modifies existing representation
 learning pipelines and imposes no additional cost during inference and deployment.
@@ -158,13 +158,13 @@ or a significant drop in accuracy. By encoding coarse-to-fine-grained representa
 accurate as the independently trained counterparts, we learn with minimal overhead a representation
 that can be deployed adaptively at no additional cost during inference.
 We introduce
- [[Matryoshka Representation Learning]](MRL) to induce flexibility in the learned
+ [[Matryoshka Representation Learning (MRL)]](MRL) to induce flexibility in the learned
 representation. MRL learns representations of varying capacities within the same high-dimensional
 vector through explicit optimization of O(log(d)) lower-dimensional vectors in a nested fashion,
 hence the name [[Thuật toán — Embeddings (EmbeddingGemma)|Matryoshka]]. MRL can be adapted to any existing representation pipeline and
 is easily extended to many standard tasks in [[Thị giác Máy tính|computer vision]] and natural language processing.
 Figure 1 illustrates the core idea of Matryoshka Representation Learning(MRL) and the adaptive
-deployment settings of the learned [[Matryoshka Representations]].
+deployment settings of the learned [[Matryoshka Representation Learning (MRL)]].
 Adaptive Retrieval
 ShortlistingRe-ranking
 Adaptive Classification

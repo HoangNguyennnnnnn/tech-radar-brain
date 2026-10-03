@@ -1,23 +1,41 @@
 ---
+type: concept
 aliases:
 - 3D Gaussian Splatting
-source_count: 0
-sources: []
-status: draft
+summary: Gaussian splatting là một kỹ thuật dựng hình thể tích (volume rendering)
+  dùng để hiển thị trực tiếp dữ liệu thể tích mà không cần chuyển đổi sang các nguyên
+  thủy bề mặt hoặc đường thẳng.
 tags:
 - type/concept
 - auto-concept
-type: concept
-updated: '2026-07-23'
-summary: "Kỹ thuật tái tạo 3D chất lượng cao và render thời gian thực từ hình ảnh 2D bằng cách sử dụng các Gaussian 3D."
+sources:
+- 2026-10-04_Gaussian_splatting_-_Wikipedia
+updated: '2026-10-04'
+status: draft
+source_count: 1
 ---
 
 # Gaussian Splatting
 
-Gaussian Splatting là một kỹ thuật tái tạo 3D mới nổi, cho phép tạo ra các mô hình 3D chất lượng cao và render theo thời gian thực từ một tập hợp các hình ảnh 2D. Kỹ thuật này biểu diễn cảnh 3D dưới dạng một tập hợp các "Gaussian" 3D (các hình elip có mật độ xác suất), mỗi Gaussian có vị trí, kích thước, hướng và màu sắc riêng, mang lại khả năng hiển thị nhanh chóng và chân thực.
+Gaussian splatting là một kỹ thuật dựng hình thể tích (volume rendering) dùng để hiển thị trực tiếp dữ liệu thể tích mà không cần chuyển đổi sang các nguyên thủy bề mặt hoặc đường thẳng. Đây là phương pháp cho phép biểu diễn và kết xuất các cảnh ba chiều chân thực từ một tập hợp thưa thớt các hình ảnh hai chiều.
 
--   **Tái tạo 3D nhanh chóng:** Có khả năng tạo ra các mô hình 3D chi tiết từ ảnh chụp chỉ trong vài phút hoặc vài giờ, nhanh hơn đáng kể so với các phương pháp truyền thống.
--   **Render thời gian thực:** Cho phép hiển thị cảnh 3D với tốc độ khung hình cao, phù hợp cho các ứng dụng thực tế ảo (VR), thực tế tăng cường (AR) và trò chơi điện tử.
--   **Chất lượng hình ảnh cao:** Tạo ra kết quả trực quan ấn tượng, thường vượt trội so với các phương pháp truyền thống như NeRF (Neural Radiance Fields) về tốc độ và đôi khi cả chất lượng.
--   **Ứng dụng:** Được sử dụng trong các lĩnh vực như đồ họa máy tính, robot học, định vị không gian và tạo nội dung 3D, mở ra nhiều khả năng mới cho việc tương tác với môi trường ảo.
--   **Liên hệ tin tức:** Xuất hiện trong các nghiên cứu về [[Thị giác Máy tính|thị giác máy tính]] và định vị không gian, cho thấy đây là một kỹ thuật đang được quan tâm và phát triển mạnh mẽ trong cộng đồng nghiên cứu AI và đồ họa.
+## Lịch sử
+Kỹ thuật này được Lee Westover giới thiệu lần đầu dưới tên gọi "splatting" vào đầu những năm 1990. Đến năm 2023, phương pháp này được hồi sinh và trở nên phổ biến khi một nhóm nghiên cứu từ Inria đề xuất 3D Gaussian splatting (3DGS), cung cấp khả năng kết xuất trường bức xạ (radiance field) theo thời gian thực.
+
+## Đặc điểm cốt lõi
+3DGS sử dụng các Gaussian 3D để biểu diễn cảnh, tích hợp các điểm thưa thớt từ quá trình hiệu chỉnh camera. Phương pháp này áp dụng biểu diễn bất đẳng hướng (anisotropic), tối ưu hóa xen kẽ và kiểm soát mật độ của các Gaussian. Để đạt hiệu suất cao trên GPU, kỹ thuật này sử dụng [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] kết xuất nhận biết khả năng hiển thị (visibility-aware) và bộ rasterizer dựa trên ô (tile-based). Ngoài ra, 3D temporal Gaussian splatting đã được phát triển để mở rộng khả năng xử lý các cảnh động.
+
+## Ứng dụng
+Công nghệ này đã được ứng dụng rộng rãi trong nhiều lĩnh vực như:
+*   Kết xuất cảnh động và tạo nội dung 4D.
+*   Mô phỏng cảm biến cho xe tự lái.
+*   Tái tạo lưới (mesh) chính xác và nhanh chóng (SuGaR).
+*   Định vị và lập bản đồ đồng thời (SLAM) với SplaTAM.
+*   Tạo nội dung 3D từ văn bản (Text-to-3D).
+
+## Hạn chế
+Một số hạn chế hiện tại bao gồm:
+*   Xuất hiện các hiện tượng tạo tác (artifacts) như các Gaussian bị kéo dài hoặc hiện tượng "popping" do các Gaussian lớn.
+*   Tiêu thụ bộ nhớ cao hơn so với các giải pháp dựa trên Neural Radiance Field (NeRF).
+*   Yêu cầu tinh chỉnh siêu tham số đối với các cảnh rất lớn.
+*   Mức tiêu thụ bộ nhớ GPU đỉnh điểm trong quá trình huấn luyện có thể vượt quá 20 GB ở các bản mẫu chưa tối ưu hóa.

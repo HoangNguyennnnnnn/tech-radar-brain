@@ -18,7 +18,7 @@ Trí tuệ nhân tạo biểu tượng dựa trên biểu diễn tri thức và 
 - [[Applied ontology]]
 - [[Ontology (information science)]]
 - [[Expert Systems]]
-- [[Probabilistic Models (Non-neural)]]
+- [[Probabilistic Models]]
 - [[Multimodal AI]]
 - [[Non-neural network AI]]
 - [[Symbolic AI]]

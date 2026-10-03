@@ -1,26 +1,38 @@
 ---
+type: concept
 aliases:
 - Mã độc tống tiền
-source_count: 0
-sources: []
-status: draft
+summary: Ransomware là một loại mã độc (malware) chiếm giữ dữ liệu cá nhân của nạn
+  nhân cho đến khi tiền chuộc được thanh toán.
 tags:
 - type/concept
 - auto-concept
-type: concept
-updated: '2026-07-24'
-summary: "Phần mềm độc hại mã hóa dữ liệu của nạn nhân và đòi tiền chuộc, gây ra các mối đe dọa nghiêm trọng về an ninh mạng."
+sources:
+- 2026-10-04_Ransomware_-_Wikipedia
+updated: '2026-10-04'
+status: draft
+source_count: 1
 ---
 
 # Ransomware
 
-Ransomware là một loại phần mềm độc hại (malware) mã hóa dữ liệu trên máy tính hoặc hệ thống của nạn nhân, sau đó yêu cầu một khoản tiền chuộc (thường bằng [[Cryptocurrency|tiền điện tử]]) để đổi lấy khóa giải mã. Nếu nạn nhân không trả tiền, dữ liệu có thể bị mất vĩnh viễn, bị công khai hoặc bị bán trên thị trường chợ đen, gây ra thiệt hại nghiêm trọng.
+Ransomware là một loại mã độc (malware) chiếm giữ dữ liệu cá nhân của nạn nhân cho đến khi tiền chuộc được thanh toán. Hành vi này có thể bao gồm việc mã hóa dữ liệu hoặc đánh cắp dữ liệu với lời đe dọa sẽ công khai chúng.
 
--   **Mã hóa dữ liệu:** Là đặc điểm cốt lõi, khiến nạn nhân không thể truy cập vào các tệp tin, hệ thống hoặc mạng lưới của mình.
--   **Yêu cầu tiền chuộc:** Mục tiêu chính của kẻ tấn công là kiếm tiền từ nạn nhân, thường thông qua các loại [[Cryptocurrency|tiền điện tử]] để tránh bị truy vết.
--   **Phương thức lây nhiễm đa dạng:** Có thể lây nhiễm qua email lừa đảo (phishing), lỗ hổng phần mềm, các trang web độc hại, hoặc thông qua các cuộc tấn công chuỗi cung ứng.
--   **Hậu quả nghiêm trọng:** Gây thiệt hại tài chính lớn, gián đoạn hoạt động kinh doanh, mất uy tín và rò rỉ dữ liệu nhạy cảm cho các tổ chức bị tấn công.
--   **Liên hệ tin tức:** Các tin tức gần đây liên tục cảnh báo về "Khủng hoảng An ninh mạng" với các vụ tấn công ransomware, backdoor tự hủy và rò rỉ chuỗi cung ứng, nhấn mạnh mối đe dọa thường trực và ngày càng tinh vi của loại hình tội phạm mạng này.
+## Đặc điểm cốt lõi
+*   **Cơ chế hoạt động:** Ransomware thường xâm nhập qua Trojan dưới dạng tệp tin hợp lệ mà người dùng bị lừa tải xuống hoặc mở ra. Một số loại mã độc khóa hệ thống bằng cách thay đổi Windows Shell hoặc sửa đổi bản ghi khởi động chính (MBR).
+*   **Mã hóa:** Các biến thể tinh vi sử dụng mã hóa lai (hybrid encryption), trong đó dữ liệu được mã hóa bằng khóa đối xứng, sau đó khóa này được mã hóa bằng khóa công khai.
+*   **Thanh toán:** Tiền chuộc thường được yêu cầu qua [[Cryptocurrency|tiền điện tử]] hoặc thẻ giá trị lưu trữ để khó truy vết.
+*   **Ransomware-as-a-service (RaaS):** Công nghệ này được bán dưới dạng dịch vụ đăng ký trên dark web, cho phép người dùng triển khai mã độc lên máy nạn nhân.
+
+## Lịch sử
+*   **Khởi đầu:** Mã độc tống tiền đầu tiên được ghi nhận là "AIDS Trojan" vào năm 1989.
+*   **Phát triển:** Khái niệm "cryptoviral extortion" (tống tiền bằng mật mã) được Young và Yung giới thiệu năm 1996.
+*   **Thống kê:** Năm 2018 ghi nhận 181,5 triệu cuộc tấn công trong 6 tháng đầu năm. Theo Statista, có khoảng 623 triệu cuộc tấn công vào năm 2021 và 493 triệu vào năm 2022.
+*   **Tài chính:** Các khoản thanh toán tiền chuộc đạt mức kỷ lục 1,25 tỷ USD vào năm 2023, trước khi giảm xuống còn 813 triệu USD vào năm 2024.
+
+## Hạn chế
+*   **Khả năng phục hồi:** Đôi khi tệp tin gốc có thể được khôi phục mà không cần trả tiền chuộc do lỗi triển khai, khóa mật mã bị rò rỉ hoặc ransomware không thực sự mã hóa dữ liệu.
+*   **Hiệu quả:** Theo Sophos (tháng 5/2020), 94% tổ chức khôi phục được dữ liệu, trong đó 56% lấy lại từ bản sao lưu, trong khi chỉ 26% lấy lại được dữ liệu sau khi trả tiền chuộc.
 
 ## Liên quan
 - [[Blockchain]]

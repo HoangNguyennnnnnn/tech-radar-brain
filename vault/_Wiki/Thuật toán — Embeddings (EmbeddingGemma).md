@@ -50,7 +50,7 @@ Nhiều embedder đòi thêm tiền tố khác nhau cho câu-hỏi vs tài-liệ
 
 ## 4. Matryoshka — cắt vector ngắn gần như không mất chất
 
-**[[Matryoshka Representation Learning]]:** huấn luyện sao cho **256 chiều ĐẦU** của vector 768 đã mang gần đủ thông
+**[[Matryoshka Representation Learning (MRL)]]:** huấn luyện sao cho **256 chiều ĐẦU** của vector 768 đã mang gần đủ thông
 tin (như búp bê Nga lồng nhau). → có thể **cắt 768 → 256** để lưu/so nhanh **3×** mà chất lượng gần như không giảm.
 
 ## 5. Cache — hai tầng, và vì sao GHIM vào repo
@@ -77,7 +77,7 @@ nhưng **CPU 3.5× chậm** — `bench-qwen3.md`). Cache-key gồm tên model �
 ## 8. Nguồn (THẬT)
 
 - **EmbeddingGemma** — Google, họ Gemma (`onnx-community/embeddinggemma-300m-ONNX`).
-- **[[Matryoshka Representation Learning]]** — Kusupati et al., arXiv **2205.13147** (2022).
+- **[[Matryoshka Representation Learning (MRL)]]** — Kusupati et al., arXiv **2205.13147** (2022).
 - **Sentence embeddings / mean-pooling** — Reimers & Gurevych, *"[[Sentence-BERT]]"* (arXiv 1908.10084, 2019).
 
 ## Liên quan

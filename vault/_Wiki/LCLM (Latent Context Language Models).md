@@ -47,11 +47,6 @@ Bên cạnh đó, mô hình tích hợp LCLM agent phân đoạn đầu vào th�
 
 ---
 
-## Liên quan
-- [[LLM Wiki Compiler]]
-- [[Experimental Results and Scoring Performance of Context Compression]]
-- [[Latent Context Compilation]]
-
 ## Cập nhật [2026-09-19]
 
 Latent Context Language Models (LCLMs) là một họ các [[encoder-decoder compressor]] được thiết kế để thực hiện [[Nén ngữ cảnh end-to-end]] ở quy mô lớn. Mục tiêu chính của LCLM là giải quyết nút thắt cổ chai về bộ nhớ trong [[Long-Context Language Model Inference]] do sự phát triển của [[KV Cache]]. LCLMs nén các chuỗi token đầu vào dài thành một chuỗi nhúng liên tục ngắn hơn, gọi là [[latent token]], được tiêu thụ bởi bộ giải mã.
@@ -76,6 +71,8 @@ LCLMs được đánh giá trên các benchmark như [[RULER (Benchmark)]] và [
 Các mô hình LCLM được công khai trên [[Hugging Face]] và mã nguồn có sẵn trên GitHub.
 
 ## Liên quan
+- [[LLM Wiki Compiler]]
+- [[Experimental Results and Scoring Performance of Context Compression]]
 - [[Latent Context Compilation]]
 - [[Huấn luyện và Quy trình Đào tạo LCLM]]
 - [[Qwen3-4B-Instruct-2507]]

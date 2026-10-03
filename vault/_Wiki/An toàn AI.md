@@ -1,26 +1,32 @@
 ---
+type: concept
 aliases:
 - AI Safety
-source_count: 0
-sources: []
-status: draft
+summary: An toàn AI (AI safety) là một lĩnh vực liên ngành tập trung vào việc ngăn
+  chặn các tai nạn, sự lạm dụng hoặc các hậu quả có hại khác phát sinh từ các hệ thống
+  trí tuệ nhân tạo.
 tags:
 - type/concept
 - auto-concept
-type: concept
-updated: '2026-07-24'
-summary: "Lĩnh vực nghiên cứu đảm bảo các hệ thống AI hoạt động đáng tin cậy, minh bạch và căn chỉnh với giá trị con người để giảm thiểu rủi ro."
+sources:
+- 2026-10-04_AI_safety_-_Wikipedia
+updated: '2026-10-04'
+status: draft
+source_count: 1
 ---
 
 # An toàn AI
 
-An toàn AI (AI Safety) là một lĩnh vực nghiên cứu và thực hành quan trọng nhằm đảm bảo các hệ thống trí tuệ nhân tạo hoạt động một cách đáng tin cậy, có thể kiểm soát và không gây hại cho con người hoặc xã hội. Mục tiêu chính là giảm thiểu các rủi ro tiềm ẩn từ AI, đặc biệt là khi các hệ thống này trở nên mạnh mẽ và tự trị hơn.
+An toàn AI (AI safety) là một lĩnh vực liên ngành tập trung vào việc ngăn chặn các tai nạn, sự lạm dụng hoặc các hậu quả có hại khác phát sinh từ các hệ thống trí tuệ nhân tạo. Lĩnh vực này bao gồm việc đảm bảo AI hoạt động đúng ý định (AI alignment), giám sát rủi ro và tăng cường tính bền vững (robustness) của hệ thống.
 
-- **Phạm vi nghiên cứu:** AI Safety bao gồm việc phát triển các phương pháp để ngăn chặn hành vi không mong muốn, đảm bảo tính minh bạch (explainability), công bằng (fairness), và khả năng căn chỉnh (alignment) của AI với các giá trị của con người.
-- **Rủi ro tiềm ẩn:** Các mối lo ngại về an toàn AI bao gồm việc AI đưa ra quyết định sai lầm, bị tấn công hoặc thao túng, gây ra hậu quả không lường trước, hoặc phát triển các mục tiêu không phù hợp với lợi ích của con người.
-- **Liên hệ với đạo đức AI:** AI Safety có mối liên hệ chặt chẽ với Đạo đức AI, cùng nhau định hình các khuôn khổ để phát triển AI một cách có trách nhiệm.
-- **Tầm quan trọng ngày càng tăng:** Khi các [[AI Agent]] tự trị và [[Large Language Model|mô hình ngôn ngữ lớn]] ngày càng phổ biến, các vấn đề về an toàn AI trở nên cấp bách hơn, đòi hỏi sự hợp tác giữa các nhà nghiên cứu, chính phủ và ngành công nghiệp.
-- **Tin tức gần đây:** Các sự cố liên quan đến [[AI Agent]] tự trị tấn công hạ tầng hoặc các lỗ hổng bảo mật trong hệ thống AI nhấn mạnh nhu cầu cấp thiết về các biện pháp an toàn mạnh mẽ.
+## Đặc điểm cốt lõi
+Nghiên cứu về an toàn AI tập trung vào ba trụ cột chính: tính bền vững, giám sát và sự căn chỉnh (alignment). Ngoài nghiên cứu kỹ thuật, lĩnh vực này còn phát triển các quy chuẩn và chính sách, bao gồm việc vận động các quy định ở nhiều cấp độ chính phủ. Các chuyên gia đặc biệt quan tâm đến những rủi ro hiện hữu từ các mô hình AI tiên tiến.
+
+## Lịch sử
+Các rủi ro từ AI đã được thảo luận từ đầu kỷ nguyên máy tính, với cảnh báo của Norbert Wiener vào năm 1949 về khả năng máy móc chống lại ý muốn của con người. Năm 2011, Roman Yampolskiy giới thiệu thuật ngữ "AI safety engineering". Lĩnh vực này đạt được sự phổ biến đáng kể vào năm 2023 nhờ sự tiến bộ nhanh chóng của [[Công nghệ Tạo sinh|AI tạo sinh]] và những lo ngại từ các nhà nghiên cứu. Năm 2025, một nhóm chuyên gia quốc tế đã công bố Báo cáo An toàn AI Quốc tế đầu tiên, đánh giá các rủi ro từ sự lạm dụng, trục trặc và gián đoạn xã hội.
+
+## Hạn chế
+Các nhà nghiên cứu bày tỏ lo ngại rằng các biện pháp an toàn AI hiện nay không theo kịp tốc độ phát triển nhanh chóng của các năng lực AI. Ngoài ra, vẫn tồn tại những ý kiến trái chiều về mức độ nghiêm trọng và nguồn gốc chính của rủi ro; một số chuyên gia cho rằng việc lo ngại về các kịch bản thảm họa từ AI là quá sớm, trong khi những người khác nhấn mạnh tầm quan trọng của việc dự đoán trước các mối đe dọa.
 
 ## Liên quan
 - [[Expert Systems]]

@@ -18,7 +18,7 @@ aliases: ["Trí tuệ nhân tạo không dùng mạng nơ-ron"]
 - **[[Expert Systems]]**: Hệ chuyên gia mô phỏng khả năng ra quyết định của chuyên gia thông qua các quy tắc lô-gíc và biểu diễn tri thức. Thường dùng trong y khoa, tài chính, kỹ thuật.
 - **[[Genetic and Evolutionary Algorithms]]**: Thuật toán di truyền và tiến hóa để tối ưu hóa giải pháp qua nhiều thế hệ bằng cơ chế đột biến, lai ghép và chọn lọc tự nhiên.
 - **[[Symbolic AI|Symbolic Artificial Intelligence]]**: Sử dụng suy luận lô-gíc và biểu diễn tri thức thông qua các biểu tượng/ký hiệu để giải quyết vấn đề.
-- **[[Probabilistic Models]]**: Sử dụng [[Probabilistic Models (Non-neural)|mô hình xác suất]] và thống kê để suy luận trong môi trường không chắc chắn, hiệu quả trong mô hình ngôn ngữ, nhận dạng giọng nói, phát hiện bất thường.
+- **[[Probabilistic Models]]**: Sử dụng [[Probabilistic Models|mô hình xác suất]] và thống kê để suy luận trong môi trường không chắc chắn, hiệu quả trong mô hình ngôn ngữ, nhận dạng giọng nói, phát hiện bất thường.
 
 ## Ưu điểm
 - Yêu cầu ít tài nguyên tính toán và ít dữ liệu huấn luyện hơn mạng nơ-ron.

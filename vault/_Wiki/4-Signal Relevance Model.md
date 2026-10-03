@@ -18,13 +18,6 @@ aliases:
 
 Mô hình tính toán độ liên quan dựa trên 4 loại tín hiệu để xây dựng và xếp hạng [[Knowledge Graph]] trong LLM Wiki.
 
-## Liên quan
-- [[LLM Wiki Graph & Search Signals]]
-- [[LLM Wiki Pattern by Andrej Karpathy]]
-- [[Kiến trúc ba lớp LLM Wiki]]
-- [[Wiki Index]]
-- [[Louvain Community Detection]]
-
 ## Cập nhật [2026-09-18]
 
 Mô hình tính toán độ liên quan 4 tín hiệu và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] phân cụm Louvain dùng trong LLM Wiki để quản lý cấu trúc mạng lưới tri thức.
@@ -49,7 +42,11 @@ Hệ thống định nghĩa và giám sát các cấu trúc đồ thị đặc b
 - **Cảnh báo độ gắn kết:** Các cụm tri thức có điểm số gắn kết thấp hơn $0.15$ sẽ bị gắn cờ cảnh báo để người dùng tinh chỉnh 29.
 
 ## Liên quan
+- [[LLM Wiki Graph & Search Signals]]
+- [[LLM Wiki Pattern by Andrej Karpathy]]
+- [[Kiến trúc ba lớp LLM Wiki]]
+- [[Wiki Index]]
+- [[Louvain Community Detection]]
 - [[Neo4j, Inc]]
 - [[LLM Wiki API & Local Server]]
 - [[LLM Wiki Compiler]]
-- [[LLM Wiki Graph & Search Signals]]

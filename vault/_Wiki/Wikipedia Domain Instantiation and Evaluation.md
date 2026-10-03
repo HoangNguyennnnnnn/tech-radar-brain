@@ -1,17 +1,21 @@
 ---
+type: concept
 aliases:
 - Wikipedia Domain Instantiation
 - Wikipedia Domain Evaluation
 source_count: 4
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming", "2026-07-23_260221221_LatentContextCompilation", "2026-07-23_240514831_HippoRAG"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
+- 2026-07-23_260221221_LatentContextCompilation
+- 2026-07-23_240514831_HippoRAG
 status: draft
 summary: Nghiên cứu thực nghiệm đánh giá mô hình Online WiCER trên dữ liệu Wikipedia,
   sử dụng chỉ số AER để phân tích động lực cập nhật tri thức.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-26'
+updated: '2026-10-04'
 ---
+
 # Wikipedia Domain Instantiation and Evaluation
 
 Đánh giá thực nghiệm mô hình [[Online WiCER framework]] trên cơ sở dữ liệu chỉnh sửa bản sửa đổi Wikipedia, sử dụng Tỷ lệ Chỉnh sửa Bất thường (AER) để phân tích động lực học cập nhật tri thức.
@@ -43,7 +47,7 @@ Toàn bộ quá trình biên dịch đầy đủ trong hệ thống kế thừa 
 > Câu hỏi: hôm nay, tôi đã thử nghiệm điều gì? Cảm nhận của tôi ra sao
 
 **Fact đã pin:**
-- **Cơ chế hoạt động của [[Sakana Fugu]]:** Sakana Fugu sử dụng hệ thống điều phối đa tác nhân (multi-agent orchestration) dựa trên các nghiên cứu ICLR 2026 ([[Trinity and Conductor|Trinity]] và Conductor) để tự động quyết định việc xử lý tác vụ trực tiếp hoặc chia nhỏ cho các chuyên gia, thay vì sử dụng các quy tắc if-else cứng nhắc.
+- **Cơ chế hoạt động của [[Sakana Fugu]]:** Sakana Fugu sử dụng hệ thống điều phối đa tác nhân ([[Điều phối đa tác nhân học được|multi-agent orchestration]]) dựa trên các nghiên cứu ICLR 2026 ([[Trinity and Conductor|Trinity]] và Conductor) để tự động quyết định việc xử lý tác vụ trực tiếp hoặc chia nhỏ cho các chuyên gia, thay vì sử dụng các quy tắc if-else cứng nhắc.
 - **Khả năng tự cải thiện (Recursive Orchestration):** Sakana Fugu có khả năng tự đọc kết quả đầu ra của chính nó để đánh giá chiến lược điều phối và thực hiện các bước sửa lỗi (re-do) mà không cần huấn luyện lại.
 - **Mô hình định giá và gói dịch vụ:** Sakana Fugu cung cấp các gói đăng ký hàng tháng ($20, $100, $200) và mô hình tính phí theo token (pay-as-you-go) với mức giá $5 cho 1 triệu token đầu vào và $30 cho 1 triệu token đầu ra đối với phiên bản Fugu Ultra.
 

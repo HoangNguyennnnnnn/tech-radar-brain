@@ -35,17 +35,6 @@ Hệ thống quản lý thông qua hai tệp đặc biệt đóng vai trò đi�
 
 Để hỗ trợ thu thập và tìm kiếm dữ liệu, hệ thống tích hợp các công cụ mạnh mẽ như [[Obsidian Web Clipper]] — tiện ích mở rộng trình duyệt chuyên dùng để chuyển đổi các bài báo web sang định dạng markdown ([[Obsidian Web Clipper]]) — kết hợp cùng [[qmd]], một công cụ tìm kiếm cục bộ dành cho các tệp markdown hỗ trợ tìm kiếm kết hợp hybrid [[Thuật toán — BM25|BM25]]/vector cùng khả năng tái xếp hạng bằng LLM ([[qmd]]).
 
-## Liên quan
-- [[LLM Wiki App (lucasastorian)]]
-- [[LlamaIndex]]
-- [[SingggggYee-awesome-llm-knowledge-bases]]
-- [[LLM Wiki v2 và Các Mở rộng Nâng cao]]
-- [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
-- [[LLM Wiki API & Local Server]]
-- [[Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM]]
-- [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]]
-- [[ussumantllm-wiki-compiler-github-repository]]
-
 ## Cập nhật [2026-07-26]
 
 Mô hình thiết kế bộ nhớ cho [[AI Agent]] được Andrej Karpathy phổ biến vào năm 2026, chuyển dịch từ tư duy tìm kiếm tức thời (Retrieval/[[RAG truyền thống]]) sang tư duy biên dịch và duy trì tri thức liên tục (Compilation/Stateful Wiki).
@@ -66,12 +55,6 @@ Khác với RAG truyền thống hoạt động theo cơ chế **Stateless (Inte
 - **Compounding Knowledge**: Bộ nhớ agent thông minh hơn theo thời gian khi nạp thêm dữ liệu.
 - **Tiết kiệm Token & Chi phí**: Tránh việc gửi lại vô số chunk thô trùng lặp vào context window.
 - **Dễ kiểm toán (Auditable)**: Dễ dàng mở và chỉnh sửa bằng các công cụ như [[Obsidian (software)|Obsidian]].
-
-## Liên quan
-- [[Large Language Model]]
-- [[LLM Agents & Frameworks]]
-- [[A-MEM (Agentic Memory)]]
-- [[Transformer (deep learning)]]
 
 ## Cập nhật [2026-09-18]
 
@@ -98,6 +81,19 @@ Bên cạnh đó, các tệp quản lý cốt lõi gồm có:
 - log.md: Mang tính chất niên đại, là nhật ký chỉ ghi nối (append-only) ghi nhận sự kiện diễn ra và thời gian. Khi định dạng tiền tố mỗi dòng trong nhật ký được giữ đồng nhất, tệp log có thể dễ dàng phân tích bằng [[Unix tools]] thông qua các lệnh như `grep "^## \[" log.md | tail -5` để lấy ra 5 mục gần nhất.
 
 ## Liên quan
+- [[LLM Wiki App (lucasastorian)]]
+- [[LlamaIndex]]
+- [[SingggggYee-awesome-llm-knowledge-bases]]
+- [[LLM Wiki v2 và Các Mở rộng Nâng cao]]
+- [[WiCER (Wiki-memory Compile, Evaluate, Refine)]]
+- [[LLM Wiki API & Local Server]]
+- [[Hệ sinh thái Công cụ Quản lý Tri thức và Hỗ trợ Lập trình LLM]]
+- [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]]
+- [[ussumantllm-wiki-compiler-github-repository]]
+- [[Large Language Model]]
+- [[LLM Agents & Frameworks]]
+- [[A-MEM (Agentic Memory)]]
+- [[Transformer (deep learning)]]
 - [[Zettelkasten]]
 - [[Hướng dẫn xây dựng LLM Wiki theo Andrej Karpathy]]
 - [[Claude Routines và Quy trình Tự động hóa tri thức]]

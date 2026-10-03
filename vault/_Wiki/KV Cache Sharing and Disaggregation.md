@@ -32,7 +32,7 @@ Các kỹ thuật này nhằm mục đích cải thiện hiệu quả sử dụn
 
 ## Liên quan
 - [[PagedAttention]]
-- [[In praise of memcached blog post]]
+- [[Memcached]]
 - [[Memcached]]
 - [[Embedding Cache]]
 - [[SnapKV]]

@@ -21,7 +21,7 @@ Tóm tắt: Danh sách các kho lưu trữ mã nguồn mở, công cụ tích h�
 - [[Claude Code]]
 - [[ussumantllm-wiki-compiler-github-repository]]
 - [[SingggggYee-awesome-llm-knowledge-bases]]
-- [[AutoGPT (GitHub Stats and Installation)]]
+- [[AutoGPT]]
 - [[LLM Wiki App (lucasastorian)]]
 - [[atomicstrata-llm-wiki-compiler]]
 - [[Triển khai Thực tế và Hệ sinh thái LLM Wiki]]

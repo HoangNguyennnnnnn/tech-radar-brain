@@ -15,13 +15,6 @@ aliases: ["Schema CLAUDE", "CLAUDE.md", "Claude Config File", "CLAUDE.md Schema"
 
 Tệp cấu hình quy tắc và frontmatter hướng dẫn LLM cách xây dựng và liên kết tri thức mới trong wiki.
 
-## Liên quan
-- [[AgentShield]]
-- [[Schema (LLM Wiki)]]
-- [[Công cụ và Thực thi LLM Wiki]]
-- [[Claude Code]]
-- CLAUDE
-
 ## Cập nhật [2026-09-18]
 
 Tệp quy tắc chuẩn hóa định hình hành vi của LLM agent, quy định cấu trúc trang, YAML frontmatter và quy trình xử lý.
@@ -35,9 +28,12 @@ Tệp quy tắc chuẩn hóa định hình hành vi của LLM agent, quy định
 Tên gọi bắt nguồn từ việc Karpathy sử dụng [[Claude Code]] làm môi trường agent chính, song mô hình này có thể áp dụng trên mọi agent LLM có quyền truy cập tệp.
 
 ## Liên quan
-- [[Claude Routines và Quy trình Tự động hóa tri thức]]
+- [[AgentShield]]
 - [[Schema (LLM Wiki)]]
+- [[Công cụ và Thực thi LLM Wiki]]
+- [[Claude Code]]
 - CLAUDE
+- [[Claude Routines và Quy trình Tự động hóa tri thức]]
 - [[Index (wiki-index.md)]]
 - [[Kiến trúc ba lớp LLM Wiki]]
 - [[LLM Agents & Frameworks]]

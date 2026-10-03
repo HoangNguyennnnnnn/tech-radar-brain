@@ -1,24 +1,29 @@
 ---
-source_count: 0
-sources: []
-status: draft
+type: concept
+summary: "Nvidia Corporation là một công ty công nghệ đa quốc gia của Mỹ, có trụ sở chính tại Santa Clara, California."
+aliases: []
 tags:
 - type/concept
 - auto-concept
-type: concept
-updated: '2026-07-24'
-summary: "Công ty công nghệ hàng đầu cung cấp phần cứng GPU và hệ sinh thái phần mềm CUDA, đóng vai trò then chốt trong huấn luyện và triển khai các mô hình AI."
-aliases: []
+sources:
+- 2026-10-04_Nvidia_-_Wikipedia
+updated: '2026-10-04'
+status: draft
+source_count: 1
 ---
 
 # NVIDIA
 
-NVIDIA là một công ty công nghệ đa quốc gia nổi tiếng với việc thiết kế và sản xuất các bộ xử lý đồ họa (GPU), chip AI và các nền tảng điện toán song song, đóng vai trò then chốt trong sự phát triển của trí tuệ nhân tạo, đồ họa máy tính và chơi game.
+Nvidia Corporation là một công ty công nghệ đa quốc gia của Mỹ, có trụ sở chính tại Santa Clara, California. Công ty chuyên phát triển các bộ xử lý đồ họa (GPU), hệ thống trên chip (SoC) và các giao diện lập trình ứng dụng (API) phục vụ cho trí tuệ nhân tạo (AI), khoa học dữ liệu, điện toán hiệu năng cao cùng các ứng dụng di động và ô tô.
 
-*   GPU của NVIDIA đã trở thành phần cứng tiêu chuẩn cho việc huấn luyện và triển khai các mô hình AI phức tạp, từ học sâu đến [[Large Language Model|mô hình ngôn ngữ lớn]].
-*   Công ty cung cấp một hệ sinh thái phần mềm mạnh mẽ, bao gồm CUDA và cuDNN, giúp các nhà phát triển AI tối ưu hóa hiệu suất của các ứng dụng trên phần cứng của họ.
-*   NVIDIA đang mở rộng sang các lĩnh vực như chip AI chuyên dụng, nền tảng điện toán đám mây AI và phần mềm cho xe tự lái, củng cố vị thế dẫn đầu trong ngành.
-*   Sự thống trị của NVIDIA trong thị trường phần cứng AI là một xu hướng quan trọng, ảnh hưởng đến chi phí, khả năng tiếp cận và tốc độ phát triển của công nghệ AI toàn cầu.
+## Lịch sử
+Nvidia được thành lập vào ngày 5 tháng 4 năm 1993 bởi Jensen Huang, Chris Malachowsky và Curtis Priem. Ý tưởng thành lập công ty bắt nguồn từ một cuộc họp tại quán ăn Denny's ở San Jose vào cuối năm 1992. Với số vốn ban đầu 40.000 USD, công ty tập trung vào đồ họa 3D cho trò chơi điện tử. Nvidia chính thức niêm yết trên thị trường chứng khoán vào ngày 22 tháng 1 năm 1999.
+
+## Đặc điểm cốt lõi
+Nvidia được xem là một công ty Big Tech. Trong giai đoạn đầu đến giữa những năm 2000, công ty đã đầu tư hơn một tỷ USD để phát triển CUDA, một nền tảng phần mềm và API cho phép GPU thực hiện các chương trình song song quy mô lớn. Đến năm 2025, Nvidia kiểm soát hơn 80% thị trường GPU dùng để huấn luyện và triển khai các mô hình AI, đồng thời cung cấp chip cho hơn 75% các siêu máy tính trong danh sách TOP500 thế giới. Năm 2025, Nvidia trở thành công ty đầu tiên trên thế giới vượt mốc vốn hóa thị trường 4 nghìn tỷ USD và 5 nghìn tỷ USD.
+
+## Ứng dụng
+Sản phẩm của Nvidia bao gồm dòng GPU GeForce cho chơi game và công việc sáng tạo, cùng các GPU chuyên dụng cho điện toán biên, nghiên cứu khoa học và ứng dụng công nghiệp. Công ty cũng cung cấp các dịch vụ như GeForce Now, Omniverse, DGX Cloud và Nvidia AI Enterprise. Ngoài ra, dòng bộ xử lý Tegra được phát triển cho điện thoại thông minh, máy tính bảng và hệ thống thông tin giải trí trên ô tô.
 
 ## Liên quan
 - [[Neo4j, Inc]]

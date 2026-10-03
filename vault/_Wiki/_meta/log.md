@@ -7110,3 +7110,41 @@ orphan=0 broken=0 stale=0
 
 ## [2026-10-03] autolink | 224 link
 trên 161 trang
+
+## [2026-10-03] update | Matryoshka Representation Learning (MRL)
+→ merged (2 nguồn)
+
+## [2026-10-03] merge | Matryoshka Representation Learning
+→ gộp vào [[Matryoshka Representation Learning (MRL)]], redirect 15 link
+
+## [2026-10-03] update | Matryoshka Representation Learning (MRL)
+→ merged (2 nguồn)
+
+## [2026-10-03] merge | Matryoshka Representations
+→ gộp vào [[Matryoshka Representation Learning (MRL)]], redirect 6 link
+
+## [2026-10-03] update | Probabilistic Models
+→ merged (2 nguồn)
+
+## [2026-10-03] merge | Probabilistic Models (Non-neural)
+→ gộp vào [[Probabilistic Models]], redirect 6 link
+
+## [2026-10-03] update | AutoGPT
+→ merged (1 nguồn)
+
+## [2026-10-03] merge | AutoGPT (GitHub Stats and Installation)
+→ gộp vào [[AutoGPT]], redirect 6 link
+
+## [2026-10-03] update | Matryoshka Representation Learning (MRL)
+→ merged (2 nguồn)
+
+## [2026-10-04] update | Memcached
+→ merged (1 nguồn)
+
+## [2026-10-04] merge | In praise of memcached blog post
+→ gộp vào [[Memcached]], redirect 2 link
+
+## [2026-10-04] repair | 17 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-04] autolink | 26 link
+trên 17 trang

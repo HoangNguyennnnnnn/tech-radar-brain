@@ -50,16 +50,6 @@ Claude và các agent tương tác thông qua tập hợp các công cụ chuyê
 
 ---
 
-## Liên quan
-- [[LLM Wiki v2 và Các Mở rộng Nâng cao]]
-- [[LLM Wiki Compiler]]
-- [[ussumantllm-wiki-compiler-github-repository]]
-- [[AutoGPT (GitHub Stats and Installation)]]
-- [[LLM Wiki App (nashsu)]]
-- [[Công cụ và Thực thi LLM Wiki]]
-- [[Open-Source LLM Wiki Implementations and Guides]]
-- [[LLM Wiki API & Local Server]]
-
 ## Cập nhật [2026-09-18]
 
 LLM Wiki App (lucasastorian) là hiện thực hóa nguồn mở dựa theo [[LLM Wiki Pattern by Andrej Karpathy]], giúp chuyển đổi các tài liệu đọc rời rạc và nghiên cứu thành một [[Personal Knowledge Management|bộ não thứ hai (second brain)]] được bảo trì tự động bởi AI. Dự án này được thiết kế để hoạt động ở ba quy mô khác nhau: cho cá nhân, cho AI ([[AI Agent]]), và cho tổ chức nhằm duy trì trí nhớ tập thể.
@@ -83,19 +73,6 @@ Thông qua lớp trừu tượng lưu trữ **[[VaultFS]]**, các thao tác củ
 - [[Tool — Capture (nạp nguồn)]]
 - [[Tool — Lint & Hygiene]]
 
-## Liên quan
-- [[Open-Source LLM Wiki Implementations and Guides]]
-- [[Wiki Compiler App (atomicstrata)]]
-- [[ussumantllm-wiki-compiler-github-repository]]
-- [[LLM Wiki Compiler]]
-- [[Wiki Compiler Implementations (Insight)]]
-- [[Kiến trúc ba lớp LLM Wiki]]
-- [[atomicstrata-llm-wiki-compiler]]
-- [[Wiki Log]]
-- [[Learning Layers (LLM Wiki)]]
-- [[Awesome LLM Knowledge Bases]]
-- [[LLM Wiki App (nashsu)]]
-
 ## Mẫu Triển khai trong Cộng đồng
 
 Mô hình [[LLM Wiki Pattern by Andrej Karpathy]] đã truyền cảm hứng cho nhiều triển khai mã nguồn mở và quy trình làm việc thực tế từ cộng đồng developer:
@@ -117,3 +94,20 @@ Hosuke đã phát triển một phiên bản mã nguồn mở của hệ thống
 Các chuỗi mô hình dự phòng (Model fallback chains) được đánh giá là rất hữu ích trong vận hành thực tế. Khi mô hình LLM chính bị hết thời gian xử lý (timeout) trong quá trình biên dịch giữa chừng, việc tự động chuyển sang mô hình phụ sẽ đảm bảo wiki tiếp tục tăng trưởng mà không cần sự can thiệp thủ công. Cơ chế fallback này đặc biệt phát huy hiệu quả khi kết hợp với một tiến trình tự động (autonomous worker) thực hiện việc nạp dữ liệu liên tục.
 
 Nguồn tài nguyên và thảo luận mã nguồn mở từ GitHub về pattern [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] của Karpathy.
+
+## Liên quan
+- [[LLM Wiki v2 và Các Mở rộng Nâng cao]]
+- [[LLM Wiki Compiler]]
+- [[ussumantllm-wiki-compiler-github-repository]]
+- [[AutoGPT]]
+- [[LLM Wiki App (nashsu)]]
+- [[Công cụ và Thực thi LLM Wiki]]
+- [[Open-Source LLM Wiki Implementations and Guides]]
+- [[LLM Wiki API & Local Server]]
+- [[Wiki Compiler App (atomicstrata)]]
+- [[Wiki Compiler Implementations (Insight)]]
+- [[Kiến trúc ba lớp LLM Wiki]]
+- [[atomicstrata-llm-wiki-compiler]]
+- [[Wiki Log]]
+- [[Learning Layers (LLM Wiki)]]
+- [[Awesome LLM Knowledge Bases]]

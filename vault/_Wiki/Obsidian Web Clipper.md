@@ -17,12 +17,6 @@ Tiện ích mở rộng trình duyệt giúp chuyển đổi trang web thành ma
 
 Obsidian Web Clipper là một tiện ích mở rộng trình duyệt chuyên dụng (Obsidian Web Clipper) đóng vai trò là cầu nối quan trọng trong việc đưa các tài liệu từ web vào [[Raw sources]] của hệ thống [[LLM Wiki Pattern by Andrej Karpathy]]. Bằng cách tự động hóa quy trình chuyển đổi các bài báo, tài liệu trực tuyến thành định dạng markdown chuẩn hóa, công cụ này giúp đơn giản hóa bước đầu tiên trong chu trình xử lý tri thức cá nhân.
 
-## Liên quan
-- [[Obsidian (software)]]
-- [[Git Version Control for Wikis]]
-- [[LLM Wiki Compiler]]
-- [[LLM Wiki Operations & System Tools]]
-
 ## Cập nhật [2026-09-18]
 
 Tiện ích mở rộng trình duyệt Chrome hỗ trợ thu thập trang web, tài liệu PDF, đồng thời tích hợp trực tiếp với hệ thống [[LLM Wiki App (lucasastorian)]] thông qua Model Context Protocol (MCP).
@@ -42,6 +36,7 @@ Hệ thống hỗ trợ lập chỉ mục hàng loạt đa dạng định dạng
 
 ## Liên quan
 - [[Obsidian (software)]]
+- [[Git Version Control for Wikis]]
 - [[LLM Wiki Compiler]]
-- [[Công cụ và Thực thi LLM Wiki]]
 - [[LLM Wiki Operations & System Tools]]
+- [[Công cụ và Thực thi LLM Wiki]]

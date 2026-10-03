@@ -1,33 +1,45 @@
 ---
+type: entity
 aliases:
 - memcached
-source_count: 2
-sources: ["2026-06-23_In_praise_of_memcached"]
+- In praise of memcached blog post
+source_count: 1
+sources:
+- 2026-06-23_In_praise_of_memcached
 status: draft
 tags:
-- type/note
-type: note
-updated: '2026-07-24'
-summary: "Memcached là hệ thống lưu trữ đối tượng bộ nhớ phân tán mã nguồn mở, hiệu năng cao, giúp tăng tốc ứng dụng web động thông qua cơ chế băm khóa phía client."
+- type/entity
+updated: '2026-10-04'
+summary: Memcached là hệ thống cache đối tượng trong bộ nhớ, phân tán, mã nguồn mở;
+  không lưu xuống đĩa và không có clustering tích hợp, nên vận hành đơn giản hơn Redis
+  khi chỉ cần một cache.
 ---
 
 # Memcached
 
-Hệ thống lưu trữ đối tượng bộ nhớ phân tán, hiệu năng cao, mã nguồn mở, được thiết kế để tăng tốc ứng dụng web động thông qua cơ chế phi trạng thái và băm khóa ở phía client.
+**Memcached** là hệ thống cache đối tượng trong bộ nhớ (distributed memory object caching system) miễn phí, mã nguồn mở, hiệu năng cao, tổng quát nhưng nhắm tới việc tăng tốc ứng dụng web động bằng cách giảm tải cho database. Trang này tóm tắt bài [In praise of memcached](https://jchri.st/blog/in-praise-of-memcached/) (jc's blog, 2/6/2026) — lập luận của một người làm vận hành vì sao chọn memcached thay vì Redis khi chỉ cần một cache.
 
-## Tổng quan và Kiến trúc Hệ thống
-Memcached là một hệ thống bộ nhớ đệm đối tượng phân tán (distributed memory object caching system) hoàn toàn miễn phí, mã nguồn mở và đạt hiệu năng cao, với mục đích chính là tăng tốc các ứng dụng web động. Khác với các cơ sở dữ liệu truyền thống, Memcached hoàn toàn không lưu trữ dữ liệu xuống đĩa (does not persist data to disk), từ đó biến nó thành một khối lượng công việc phi trạng thái (stateless workload) điển hình trong các hệ thống hạ tầng [[Infrastructure and Hardware Specifications]].
+## Vấn đề với Redis khi dùng làm cache
 
-Nhờ thiết kế tối ưu, người vận hành có thể chạy hàng chục instance của Memcached với kích thước bộ nhớ cache xấp xỉ $64\text{ MB}$ cho mỗi instance mà gần như không phát sinh thêm chi phí phần cứng hay tài nguyên thừa (close to no overhead).
+- `cache.set("key", "value")` là abstraction rất dễ dùng — dễ hơn `INSERT INTO table VALUES ('key', 'value')` — nên dần dần mọi người coi **RE**mote **DI**ctionary **S**erver như một thứ luôn có mặt, lưu dữ liệu bền vững, tức là một **database**.
+- Đội vận hành không biết điều này, nên hệ thống cảnh báo cũng không biết — vì ai cũng giả định cache là thứ dễ mất (volatile).
+- Người ta chỉ phát hiện khi đụng vào Redis: nâng cấp, chuyển node, hay hỏng ổ đĩa. Lúc đó thường đã quá muộn: Redis đã quấn chặt vào ứng dụng, không gỡ ra được, và phải chăm nó như "thú cưng".
+- Tác giả nhấn mạnh: vấn đề không phải Redis thiếu persistence, mà là Redis được đưa vào stack **như một cache** và được vận hành với giả định mọi người dùng nó như cache.
 
-## Cơ chế Phân cụm và Xử lý Lỗi Client
-Hệ thống Memcached đạt được tính năng phân cụm (clustering) không phải thông qua tầng server trung tâm phức tạp, mà dựa trên cấu hình ở phía client (client-side configuration) với nhiều URL khác nhau. Trong mô hình này, phía client sẽ chọn instance mục tiêu bằng cách thực hiện băm khóa (hashing the key). 
+## Vì sao memcached dễ vận hành hơn
 
-Về mặt khả năng chịu lỗi và độ bền vững của ứng dụng, các thư viện client (client libraries) thông thường được thiết kế để bỏ qua các ngoại lệ kết nối (ignore connection exceptions). Khi server Memcached gặp sự cố hoặc ngừng hoạt động, client sẽ trả về một giá trị mặc định hoặc không trả gì cả (none), giúp ứng dụng không bị sập dây chuyền.
+- **Sập server không làm sập ứng dụng:** thư viện client thường bỏ qua lỗi kết nối — một lệnh `get` đơn giản sẽ trả giá trị mặc định (hoặc `None`) nếu server không chạy.
+- **"Clustering" nằm ở phía client:** memcached không có clustering tích hợp. Muốn "cluster", ta cấu hình thư viện client với nhiều URL; client chọn instance đích bằng cách **băm khoá** (hashing the key). Khi phát hiện một instance chết, client gỡ node đó khỏi bộ băm, và sau một thời gian tự thử kết nối lại để dùng lại node đó.
+- **Không lưu xuống đĩa:** nên không có bài toán persistence, và có thể lập lịch chạy như một workload stateless ở bất cứ đâu.
+- **Nhẹ:** có thể chạy hàng chục instance với cache ~64 MB mỗi cái mà gần như không tốn overhead.
+- Framework như Django hỗ trợ cache dạng cắm-rút (pluggable), đổi backend cache dễ dàng.
 
-Liên kết hữu ích trong hệ sinh thái quản lý dữ liệu và lưu trữ: [[Redis]], Memcached, [[Traditional Database]], [[Vector Database]].
+Không điều nào ở trên là không làm được với Redis — chỉ là kiến trúc memcached nghiêng hẳn về các hướng này, nên về mặt vận hành đơn giản hơn nhiều.
+
+## Lời khuyên kèm theo
+
+Nhiều vấn đề "database chậm quá" thực ra bắt đầu từ "query chậm" hoặc "thiếu index" — trước khi thêm cache, hãy giúp lập trình viên tối ưu truy vấn.
 
 ## Liên quan
-- [[A-MEM (Agentic Memory)]]
-- [[Mem0]]
+- [[Redis]]
 - [[Embedding Cache]]

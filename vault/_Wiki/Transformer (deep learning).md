@@ -50,26 +50,6 @@ Mô hình đi qua $N$ khối (blocks) giống hệt nhau và kết thúc bằng 
 ## Ứng dụng
 Ứng dụng rộng rãi trong xử lý ngôn ngữ tự nhiên (NLP), [[Thị giác Máy tính|computer vision]] (Vision Transformer - ViT), và học đa phương thức [[Multimodal AI|multimodal]].
 
-## Liên quan
-- [[Tham số và Kỹ thuật Tối ưu hóa trong iMF]]
-- [[Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM]]
-- [[Kiến trúc và Lịch sử Tiến hóa Transformer]]
-- [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
-- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
-- [[Lịch sử và Tiến hóa của Kiến trúc Transformer]]
-- [[Traditional Machine Learning]]
-- [[Công nghệ Tạo sinh]]
-- [[Matryoshka Representation Learning]]
-- [[Context Bottleneck]]
-- [[Non-neural network AI]]
-- [[Multimodal AI]]
-- [[Encoder-decoder compressor]]
-- [[Non-neural network AI]]
-- [[Machine Learning]]
-- [[Blockchain]]
-- [[Large Language Model]]
-- [[Semantic Search]] · [[Cosine similarity]]
-
 ## Nguồn
 - Wikipedia: Transformer (deep learning)
 - Sidwyn Koh (Path to Staff, 06/2026)
@@ -154,8 +134,6 @@ Cơ chế parallel multi-head attention giúp điều phối tín hiệu thông 
 ## Xử lý Thứ tự Token bằng Thông tin Vị trí
 Bản thân cơ chế self-attention khi đứng độc lập có tính chất hoán vị bất biến (permutation-invariant), nghĩa là không tự nhận biết được thứ tự của các yếu tố đầu vào. Do đó, các mô hình Transformer (deep learning) phải nhúng thêm thông tin vị trí (positional information).
 
-## Cập nhật [2026-07-26]
-
 ## Các Thành phần cốt lõi
 1. **Self-Attention Mechanism**: Cho phép mô hình gán trọng số chú ý giữa các từ/token trong cùng một chuỗi đầu vào cùng một lúc.
 2. **Scaled Dot-Product Attention**: Công thức tính toán độ liên quan giữa Query ($Q$), Key ($K$), và Value ($V$):
@@ -170,13 +148,6 @@ Bản thân cơ chế self-attention khi đứng độc lập có tính chất h
 - **Song song hóa (Parallelization)**: Tăng tốc độ huấn luyện đáng kể so với các mạng tuần tự như RNN/LSTM.
 - **Nền tảng của [[Công nghệ Tạo sinh|Generative AI]]**: Đứng sau hầu hết các mô hình ngôn ngữ lớn (LLM) hiện đại như GPT, Gemini, Llama, cũng như ứng dụng trong [[Thị giác Máy tính]] (Vision Transformer - ViT).
 
-## Liên quan
-- [[Attention Is All You Need]]
-- [[LLM Wiki Pattern by Andrej Karpathy]]
-- [[Large Language Model]]
-- [[Embedding Cache]]
-- [[Machine Learning]]
-
 ## Cập nhật [2026-09-18]
 
 Kiến trúc Transformer là một kiến trúc mạng nơ-ron được giới thiệu vào năm 2017, đã cách mạng hóa lĩnh vực xử lý ngôn ngữ tự nhiên (NLP) và trở thành nền tảng cho hầu hết các mô hình AI tiên tiến hiện nay, bao gồm các [[Large Language Model|Mô hình ngôn ngữ lớn]] (LLM) và mô hình đa phương tiện.
@@ -186,3 +157,25 @@ Kiến trúc Transformer là một kiến trúc mạng nơ-ron được giới t
 - **Khả năng mở rộng:** Kiến trúc này cho phép xây dựng các mô hình với hàng tỷ tham số, dẫn đến sự ra đời của các LLM mạnh mẽ như GPT-3, BERT, và các biến thể khác.
 - **Ứng dụng rộng rãi:** Ban đầu được thiết kế cho NLP, Transformer đã được mở rộng thành công sang các lĩnh vực khác như [[Thị giác Máy tính|thị giác máy tính]] (Vision Transformers) và xử lý đa phương tiện.
 - **Nghiên cứu và tối ưu hóa:** Các nghiên cứu liên tục tập trung vào tối ưu hóa kiến trúc Transformer, cải thiện hiệu quả tính toán, giảm chi phí và mở rộng khả năng ứng dụng của nó trong nhiều bài toán AI phức tạp.
+
+## Liên quan
+- [[Tham số và Kỹ thuật Tối ưu hóa trong iMF]]
+- [[Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM]]
+- [[Kiến trúc và Lịch sử Tiến hóa Transformer]]
+- [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
+- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
+- [[Lịch sử và Tiến hóa của Kiến trúc Transformer]]
+- [[Traditional Machine Learning]]
+- [[Công nghệ Tạo sinh]]
+- [[Matryoshka Representation Learning (MRL)]]
+- [[Context Bottleneck]]
+- [[Non-neural network AI]]
+- [[Multimodal AI]]
+- [[Encoder-decoder compressor]]
+- [[Machine Learning]]
+- [[Blockchain]]
+- [[Large Language Model]]
+- [[Semantic Search]] · [[Cosine similarity]]
+- [[Attention Is All You Need]]
+- [[LLM Wiki Pattern by Andrej Karpathy]]
+- [[Embedding Cache]]

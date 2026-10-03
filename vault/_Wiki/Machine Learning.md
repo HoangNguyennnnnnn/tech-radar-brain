@@ -21,7 +21,7 @@ aliases: ["Học máy"]
 Mặc dù mạng nơ-ron (neural networks) thường được nhắc đến nhiều trong Machine Learning, lĩnh vực này còn có rất nhiều thuật toán khác không phụ thuộc vào cấu trúc mạng nơ-ron, được gọi chung là [[Non-neural network AI]].
 
 ## Liên quan
-- [[Matryoshka Representation Learning]]
+- [[Matryoshka Representation Learning (MRL)]]
 - [[Lộ trình học tập Crypto & Blockchain]]
 - [[Transformer (deep learning)]]
 - [[Expert Systems]]

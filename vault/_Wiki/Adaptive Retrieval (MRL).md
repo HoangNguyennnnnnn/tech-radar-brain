@@ -17,7 +17,7 @@ aliases:
 
 # Adaptive Retrieval (MRL)
 
-Adaptive Retrieval (MRL) là một ứng dụng quan trọng của [[Matryoshka Representation Learning (MRL)]] trong các hệ thống truy hồi quy mô lớn, như [[Vector Database]] và [[Semantic Search]]. Nó tận dụng tính chất [[Coarse-to-fine representations]] của [[Matryoshka Representations]] để tăng tốc độ truy hồi mà không làm giảm đáng kể độ chính xác.
+Adaptive Retrieval (MRL) là một ứng dụng quan trọng của [[Matryoshka Representation Learning (MRL)]] trong các hệ thống truy hồi quy mô lớn, như [[Vector Database]] và [[Semantic Search]]. Nó tận dụng tính chất [[Coarse-to-fine representations]] của [[Matryoshka Representation Learning (MRL)]] để tăng tốc độ truy hồi mà không làm giảm đáng kể độ chính xác.
 
 **Cơ chế:**
 Adaptive Retrieval (MRL) hoạt động theo hai bước chính:
@@ -32,20 +32,16 @@ Một triển khai đơn giản của phương pháp này có thể mang lại:
 
 Adaptive Retrieval (MRL) là một minh chứng rõ ràng về khả năng của [[Adaptive Deployment (MRL)]] trong việc cải thiện hiệu suất và hiệu quả của các hệ thống truy hồi trong các ứng dụng thực tế.
 
-## Liên quan
-- Adaptive Retrieval (MRL)
-- [[Modular RAG]]
-- [[Retrieval Augmented Generation]]
-- [[Adaptive Classification (MRL)]]
-
 ## Cập nhật [2026-09-23]
 
 Tóm tắt một dòng: Các phương pháp truy hồi và phân loại thích ứng dựa trên [[Matryoshka Representation Learning (MRL)]] giúp tối ưu hiệu năng thông qua cơ chế lọc ngắn (shortlisting) và phễu (funnel).
 
 ## Liên quan
+- Adaptive Retrieval (MRL)
+- [[Modular RAG]]
+- [[Retrieval Augmented Generation]]
+- [[Adaptive Classification (MRL)]]
 - [[Information retrieval]]
 - [[Retrieval & Search Performance Metrics]]
-- [[Matryoshka Representation Learning]]
+- [[Matryoshka Representation Learning (MRL)]]
 - [[Adaptive Deployment (MRL)]]
-- [[Adaptive Classification (MRL)]]
-- Adaptive Retrieval (MRL)

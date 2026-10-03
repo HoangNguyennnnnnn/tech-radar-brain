@@ -18,7 +18,7 @@ Lưu trữ wiki dưới dạng kho lưu trữ git chứa các tệp markdown gi�
 - [[MediaCrawler (NanmiCoder)]]
 - [[Obsidian Web Clipper]]
 - [[Claude Code]]
-- [[AutoGPT (GitHub Stats and Installation)]]
+- [[AutoGPT]]
 - [[Wiki Log]]
 - [[SoMaCoSF (SVG & Mermaid Gists)]]
 - [[Công cụ và Thực thi LLM Wiki]]

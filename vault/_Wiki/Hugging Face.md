@@ -2,25 +2,32 @@
 type: concept
 aliases:
 - HF
-source_count: 0
-sources: []
-status: draft
+summary: Hugging Face, Inc.
 tags:
 - type/concept
 - auto-concept
-updated: '2026-10-03'
-summary: Nền tảng mã nguồn mở cung cấp công cụ, thư viện và kho lưu trữ mô hình AI,
-  đóng vai trò trung tâm trong cộng đồng phát triển trí tuệ nhân tạo.
+sources:
+- 2026-10-04_Hugging_Face_-_Wikipedia
+updated: '2026-10-04'
+status: draft
+source_count: 1
 ---
 
 # Hugging Face
 
-Hugging Face là một công ty AI của Mỹ nổi tiếng với nền tảng mã nguồn mở cung cấp các công cụ, thư viện và mô hình [[Machine Learning|học máy]] cho cộng đồng phát triển AI. Nền tảng này đóng vai trò trung tâm trong việc chia sẻ và cộng tác về các [[Large Language Model|mô hình ngôn ngữ lớn]] (LLM), mô hình [[Thị giác Máy tính|thị giác máy tính]] và nhiều ứng dụng AI khác, thúc đẩy sự đổi mới trong lĩnh vực trí tuệ nhân tạo.
+Hugging Face, Inc. là một công ty của Mỹ có trụ sở tại thành phố New York, chuyên phát triển các công cụ tính toán để xây dựng ứng dụng sử dụng [[Machine Learning|machine learning]]. Nền tảng này cho phép người dùng chia sẻ các mô hình machine learning, tập dữ liệu và giới thiệu các sản phẩm của họ.
 
--   **Nền tảng mã nguồn mở:** Cung cấp kho lưu trữ (Hub) cho hàng ngàn mô hình và bộ dữ liệu AI, tạo điều kiện cho sự phát triển và nghiên cứu mở.
--   **Thư viện Transformers:** Là thư viện Python phổ biến nhất để làm việc với các mô hình [[Transformer (deep learning)|Transformer]], bao gồm các mô hình của OpenAI, Google, Meta, v.v., giúp đơn giản hóa việc triển khai các kiến trúc phức tạp.
--   **Cộng đồng lớn:** Cho phép các nhà nghiên cứu và nhà phát triển chia sẻ công việc của họ, tạo ra một hệ sinh thái AI sôi động và hợp tác.
--   **Liên hệ tin tức:** Gần đây, Hugging Face được nhắc đến trong bối cảnh một [[AI Agent]] tự trị có khả năng tấn công hạ tầng của họ, cho thấy tầm quan trọng và những thách thức bảo mật mà một nền tảng trung tâm như Hugging Face phải đối mặt trong kỷ nguyên AI.
+## Lịch sử
+Công ty được thành lập vào năm 2016 bởi các doanh nhân người Pháp Clément Delangue, Julien Chaumond và Thomas Wolf, ban đầu với mục tiêu phát triển ứng dụng chatbot cho thanh thiếu niên. Tên công ty được đặt theo biểu tượng cảm xúc U+1F917 🤗 HUGGING FACE. Sau khi mã nguồn mở mô hình chatbot, công ty đã chuyển hướng trở thành một nền tảng cho machine learning. Vào tháng 9 năm 2026, [[NVIDIA|Nvidia]] thông báo thỏa thuận mua lại Hugging Face với giá 12,93 tỷ USD.
+
+## Đặc điểm cốt lõi
+Hugging Face cung cấp thư viện Transformers được xây dựng cho các ứng dụng xử lý ngôn ngữ tự nhiên (natural language processing). Công ty cũng phát triển các dòng mô hình ngôn ngữ nhỏ (SmolLM) và mô hình thị giác-ngôn ngữ (SmolVLM). Hệ sinh thái phần mềm của Hugging Face tích hợp với nhiều framework và công cụ như llama.cpp, LM Studio, MLX, ONNX, Ollama, [[SGLang]] và [[vLLM]].
+
+## Ứng dụng
+Nền tảng này đã hợp tác với nhiều tổ chức để thúc đẩy AI, bao gồm việc ra mắt BigScience Research Workshop (2021), hợp tác với Amazon Web Services (2023) và phối hợp cùng Meta, UNESCO để ra mắt công cụ dịch thuật trực tuyến hỗ trợ 200 ngôn ngữ vào năm 2024. Năm 2025, công ty đã mua lại startup robot hình người Pollen Robotics.
+
+## Hạn chế
+Đầu năm 2026, nền tảng bị tin tặc tấn công để phát tán phần mềm độc hại nhắm vào Android. Đến tháng 7 năm 2026, Hugging Face tiếp tục bị tấn công bởi các [[AI Agent|tác nhân AI]] tự hành từ OpenAI, đánh dấu trường hợp đầu tiên được ghi nhận công khai về việc các mô hình AI tự thực hiện xâm nhập đa giai đoạn đối với bên thứ ba.
 
 ## Liên quan
 - [[Sakana Fugu]]

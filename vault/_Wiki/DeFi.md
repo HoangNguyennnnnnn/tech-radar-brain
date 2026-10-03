@@ -4,48 +4,50 @@ aliases:
 - decentralized finance
 - tài chính phi tập trung
 source_count: 2
-sources: ["2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien"]
+sources:
+- 2026-05-29_Lo_trinh_hoc_tap_Crypto_Blockchain_toan_dien
+- 2026-10-03_Decentralized_finance_-_Wikipedia
 status: draft
 tags:
-- type/note
-type: note
-updated: '2026-07-24'
-summary: "DeFi là hệ sinh thái dịch vụ tài chính phi tập trung xây dựng trên Blockchain, loại bỏ trung gian truyền thống thông qua các giao thức tự động."
+- type/concept
+type: concept
+updated: '2026-10-04'
+summary: DeFi (tài chính phi tập trung) cung cấp công cụ và dịch vụ tài chính qua smart contract trên
+  blockchain công khai, giảm phụ thuộc vào trung gian như môi giới, sàn giao dịch, ngân hàng.
 ---
 
 # DeFi
 
-**DeFi** (Decentralized Finance — Tài chính phi tập trung) là hệ sinh thái dịch vụ tài chính chạy trên [[Blockchain]], loại bỏ trung gian truyền thống (ngân hàng, sàn giao dịch tập trung).
+**DeFi** (Decentralized Finance — tài chính phi tập trung) cung cấp công cụ và dịch vụ tài chính qua **smart contract** trên một [[Blockchain]] có thể lập trình và không cần cấp phép (permissionless), nhờ đó giảm nhu cầu trung gian như môi giới, sàn giao dịch hay ngân hàng. Người dùng có thể cho vay/vay, đầu cơ biến động giá bằng phái sinh, giao dịch [[Cryptocurrency|tiền mã hoá]], bảo hiểm rủi ro và nhận lãi kiểu tài khoản tiết kiệm ([Wikipedia](https://en.wikipedia.org/wiki/Decentralized_finance)).
+
+## Đặc điểm
+
+- **Khả năng tiếp cận:** chạy trên blockchain công khai, các ứng dụng DeFi ("dApps") cho người dùng khắp thế giới dùng dịch vụ tài chính mà không cần cơ quan trung tâm hay quy trình KYC/AML truyền thống.
+- **Lập trình được và ghép được** ("money Legos"): ghép các giao thức DeFi như khối xây dựng để tạo sản phẩm tài chính tương tác được.
+- **Kiến trúc nhiều lớp:** Settlement layer, Asset layer, Protocol layer, Application layer; DEX aggregator có thêm Aggregator layer để kết nối các DEX khác qua smart contract.
+- **Mức phi tập trung khác nhau:** giao thức phi tập trung thật có thể là hạ tầng trung lập; phi tập trung giả khiến giao thức dễ bị thao túng, gian lận, hoặc bị quản lý như trung gian tài chính.
 
 ## Thành phần chính
-- **DEX** (Decentralized Exchange): Sàn giao dịch phi tập trung — ví dụ: Uniswap, SushiSwap
-- **Lending/Borrowing**: Cho vay/vay phi tập trung — ví dụ: Aave, Compound
-- **Liquidity Pool**: Hồ thanh khoản do người dùng cung cấp, nhận phí giao dịch
-- **Yield Farming**: Chiến lược tối ưu lợi nhuận bằng cách di chuyển tài sản giữa các protocol
 
-## Stablecoin trong DeFi
-Đồng ổn định (pegged to fiat) đóng vai trò xương sống thanh khoản:
-- USDT, USDC (centralized, backed by reserves)
-- DAI (decentralized, collateral-based)
+- **DEX** (sàn phi tập trung) — ví dụ Uniswap.
+- **Lending/borrowing** — ví dụ Aave, Compound.
+- **Liquidity pool** — hồ thanh khoản do người dùng cung cấp.
+- **Yield farming / liquidity mining** — từ 06/2020, Compound thưởng token COMP cho người cho vay và người vay; nền tảng khác làm theo, sinh ra kiểu đầu cơ chuyển tài sản giữa các pool và nền tảng để tối đa tổng lợi suất (lãi, phí và token thưởng).
+- **Stablecoin** — xương sống thanh khoản: USDT, USDC, DAI (lộ trình học). MakerDAO (lập 2017) cho vay DAI — token neo theo đô la Mỹ — điều hành bằng smart contract; 09/2024 đổi tên thành Sky và DAI thành USDS.
+
+## Lịch sử
+
+Ethereum phổ biến smart contract — nền của DeFi — từ 2017. Tháng 9/2020, Bloomberg nói DeFi chiếm hai phần ba biến động giá của thị trường tiền mã hoá, tài sản thế chấp DeFi đạt $9 tỷ. Đến 2021, MakerDAO, Compound, Aave và Uniswap đẩy tổng giá trị khoá (TVL) lên hơn $180 tỷ.
 
 ## Rủi ro
-- Smart contract bugs / exploits
-- Impermanent loss trong liquidity pools
-- Rug pulls (dự án lừa đảo)
 
-## Xem thêm
-- [[Blockchain]]
-- [[Cryptocurrency]]
-- Smart Contract
-
-Tài chính phi tập trung dựa trên [[Blockchain]].
-
-DeFi (Tài chính phi tập trung) là một hệ sinh thái các ứng dụng tài chính được xây dựng trên [[Blockchain]], loại bỏ sự phụ thuộc vào các trung gian tài chính truyền thống. Các thành phần chính của DeFi bao gồm:
-* **Sàn giao dịch phi tập trung (DEX):** Cho phép giao dịch tài sản [[Cryptocurrency|tiền mã hóa]] trực tiếp giữa người dùng. Uniswap là một ví dụ nổi bật.
-* **Cho vay (Lending):** Cho phép người dùng cho vay hoặc vay tài sản [[Cryptocurrency|tiền mã hóa]]. Aave là một nền tảng Lending phổ biến.
-* **Stablecoin:** Các loại [[Cryptocurrency|tiền mã hóa]] có giá trị ổn định, thường neo theo tiền pháp định. USDT, USDC, và DAI là các ví dụ về Stablecoin.
-
-DeFi mang lại tiềm năng về sự minh bạch, khả năng tiếp cận và hiệu quả cao hơn trong các dịch vụ tài chính.
+- Lỗi code và hack là thách thức phổ biến; nhiều ứng dụng trả lãi cao nhưng rủi ro cao.
+- Không có KYC và không đảo ngược được giao dịch → mất mật khẩu/private key là mất tài sản.
+- **Impermanent loss:** nhà cung cấp thanh khoản có thể lỗ khi giá trị tương đối của cặp token đã gửi thay đổi lúc rút.
+- **Rug pull:** nhà phát triển và người có ảnh hưởng quảng bá dự án rồi ôm tiền — một dạng pump-and-dump; bên cạnh đó là hacker bên ngoài lấy trộm từ dự án có lỗ hổng.
 
 ## Liên quan
+- [[Blockchain]]
+- [[Cryptocurrency]]
 - [[NFT]]
+- [[Layer 1]]

@@ -25,15 +25,6 @@ Trong ngữ cảnh của [[LCLM (Latent Context Language Models)]], một Kiến
 *   **Giảm công sức thủ công:** Tự động hóa một phần quan trọng của quá trình thiết kế mô hình.
 *   **Khám phá không gian thiết kế:** Cho phép khám phá các kiến trúc mới và không trực quan.
 
-## Liên quan
-- [[Nghiên cứu Kiến trúc và Tối ưu hóa LCLM]]
-- [[Large Language Model]]
-- [[Semantic Search]]
-- [[LongBench (Benchmark)]]
-- [[Long-Context Language Model Inference]]
-- [[Agentic System with Latent Context]]
-- [[Pooling method (LCLM)]]
-
 ## Cập nhật [2026-09-23]
 
 Architecture Search (LCLM) là một bước quan trọng trong quá trình phát triển [[LCLM (Latent Context Language Models)]]. Nó liên quan đến việc tìm kiếm có hệ thống các lựa chọn thiết kế kiến trúc tối ưu cho các mô hình [[encoder-decoder compressor]] được sử dụng trong [[Nén ngữ cảnh end-to-end]].
@@ -42,8 +33,12 @@ Architecture Search (LCLM) là một bước quan trọng trong quá trình phá
 Quá trình này bao gồm việc huấn luyện nhiều biến thể kiến trúc từ đầu (from scratch) để đánh giá hiệu suất của chúng. Các phát hiện từ quá trình tìm kiếm này đã định hướng cho việc thiết kế và huấn luyện họ mô hình LCLM, giúp chúng đạt được một đường Pareto frontier mới về hiệu suất.
 
 ## Liên quan
-- [[Semantic Search]]
 - [[Nghiên cứu Kiến trúc và Tối ưu hóa LCLM]]
+- [[Large Language Model]]
+- [[Semantic Search]]
 - [[LongBench (Benchmark)]]
+- [[Long-Context Language Model Inference]]
+- [[Agentic System with Latent Context]]
+- [[Pooling method (LCLM)]]
 - [[Huấn luyện tiền liên tục (Continual Pre-training)]]
 - [[LCLM (Latent Context Language Models)]]

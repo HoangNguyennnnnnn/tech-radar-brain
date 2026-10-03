@@ -1,46 +1,43 @@
 ---
+type: concept
 aliases:
 - Phục vụ LLM
 - Triển khai LLM
-source_count: 0
-sources: []
-status: draft
+- LLM inference serving
 tags:
 - type/concept
 - auto-concept
-type: concept
-updated: '2026-07-24'
-summary: "Quá trình triển khai và quản lý LLM để xử lý yêu cầu inference hiệu quả thông qua tối ưu hóa hiệu suất, quản lý tài nguyên và cân bằng tải."
+sources:
+- 2026-09-20_arxiv_230906180_Efficient_Memory_Management_fo
+summary: LLM serving là vận hành mô hình ngôn ngữ lớn như một dịch vụ nhận nhiều yêu
+  cầu cùng lúc; mục tiêu chính là tăng throughput (giảm chi phí mỗi yêu cầu) mà giữ
+  độ trễ, và nút thắt là bộ nhớ KV cache.
+updated: '2026-10-04'
+status: draft
+source_count: 1
 ---
 
 # LLM Serving
 
-LLM Serving (Phục vụ [[Large Language Model|Mô hình Ngôn ngữ Lớn]]) là quá trình triển khai và quản lý các [[Large Language Model|mô hình ngôn ngữ lớn]] (LLM) để chúng có thể nhận yêu cầu đầu vào và tạo ra phản hồi (inference) một cách hiệu quả và đáng tin cậy. Quá trình này bao gồm tối ưu hóa hiệu suất, quản lý tài nguyên phần cứng, cân bằng tải và đảm bảo khả năng mở rộng để đáp ứng nhu cầu sử dụng thực tế.
+**LLM serving** là vận hành một [[Large Language Model]] như **dịch vụ**: nhận rất nhiều yêu cầu đồng thời và sinh phản hồi cho từng yêu cầu. Các hãng đám mây đua nhau cung cấp ứng dụng LLM (trợ lý lập trình, chatbot) dạng dịch vụ host sẵn, nhưng chạy chúng rất đắt — cần nhiều GPU; theo ước tính được trích, xử lý một yêu cầu LLM có thể **đắt gấp 10×** một truy vấn từ khoá truyền thống. Vì vậy mục tiêu số một của hệ thống serving là **tăng throughput — tức giảm chi phí mỗi yêu cầu** — ở cùng mức độ trễ ([vLLM/PagedAttention, SOSP 2023](https://arxiv.org/abs/2309.06180)).
 
--   **Tối ưu hóa hiệu suất:** Giảm độ trễ (latency) và tăng thông lượng (throughput) khi xử lý các yêu cầu inference, đảm bảo phản hồi nhanh chóng cho người dùng.
--   **Quản lý tài nguyên:** Phân bổ và sử dụng hiệu quả các tài nguyên tính toán như GPU, bộ nhớ, đặc biệt quan trọng với các LLM lớn đòi hỏi nhiều tài nguyên.
--   **Cân bằng tải và mở rộng:** Đảm bảo hệ thống có thể xử lý lượng lớn yêu cầu đồng thời và dễ dàng mở rộng khi nhu cầu tăng lên, duy trì tính ổn định và khả dụng.
--   **Chi phí vận hành:** Một khía cạnh quan trọng của LLM Serving là quản lý chi phí liên quan đến điện toán và token, đặc biệt khi mô hình được sử dụng rộng rãi trong môi trường doanh nghiệp.
--   **Liên hệ tin tức:** Các nghiên cứu gần đây về "Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving)" cho thấy đây là một lĩnh vực kỹ thuật trọng yếu để đưa các LLM từ phòng thí nghiệm ra ứng dụng thực tế một cách hiệu quả về chi phí và hiệu suất.
+## Vì sao khó
+
+- **Sinh tự hồi quy (autoregressive):** [[Transformer (deep learning)|Transformer]] sinh từng token một, dựa trên prompt và các token đã sinh; lặp tới khi gặp token kết thúc. Quá trình tuần tự này khiến workload bị **giới hạn bởi bộ nhớ (memory-bound)**, không tận dụng hết sức tính của GPU.
+- **Muốn throughput cao phải gộp lô (batching)** đủ nhiều yêu cầu một lúc — mà muốn gộp nhiều thì bộ nhớ cho từng yêu cầu phải được quản lý hiệu quả.
+- **[[KV Cache]] là phần quyết định:** ví dụ một LLM 13B tham số trên GPU NVIDIA A100 40GB — khoảng **65%** bộ nhớ là trọng số mô hình (cố định suốt quá trình serving), phần lớn còn lại là KV cache (cấp/thu hồi theo từng yêu cầu), một phần nhỏ cho activation. Trọng số cố định và activation nhỏ, nên **cách quản lý KV cache quyết định batch size tối đa**, và do đó throughput.
+- **KV cache khó quản lý:** nó lớn lên và co lại theo thời gian khi sinh token, độ dài và vòng đời không biết trước. Hệ thống cũ lưu KV cache của mỗi yêu cầu vào vùng nhớ **liên tục**, cấp trước theo độ dài tối đa (vd 2048 token) → phân mảnh trong và ngoài; đo thực tế chỉ **20.4%–38.2%** bộ nhớ KV cache thực sự chứa trạng thái token. Chúng cũng không chia sẻ được KV cache giữa các chuỗi của cùng yêu cầu khi dùng parallel sampling hay beam search.
+
+## Hướng giải
+
+[[PagedAttention]] mượn ý tưởng bộ nhớ ảo và phân trang của hệ điều hành để quản lý KV cache theo khối không liên tục; hệ thống [[vLLM]] xây trên nó đạt gần như **không lãng phí** KV cache, chia sẻ KV cache linh hoạt trong và giữa các yêu cầu, và tăng throughput **2–4×** ở cùng độ trễ so với FasterTransformer và Orca — lợi thế lớn hơn khi chuỗi dài hơn, mô hình lớn hơn, [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] giải mã phức tạp hơn. Các hệ thống serving khác trong wiki: [[SGLang]]; các kỹ thuật tối ưu KV cache: [[KV Cache Optimization]], [[KV Cache Sharing and Disaggregation]].
 
 ## Liên quan
-- [[Chain-of-Verification (CoVe)]]
-- [[Prompt engineering]]
-- [[LangChain]]
-- [[LLM Wiki Pattern by Andrej Karpathy]]
-- [[Frontier LLMs]]
-- [[LlamaIndex]]
-- [[LongBench (Benchmark)]]
-- [[LLMLingua]]
-- [[LoRA (Low-Rank Adaptation)]]
-- [[Retrieval Augmented Generation]]
-- [[Llama 3.1 8B]]
-- [[Self-verification (LLM)]]
-- [[Chain-of-Thought]]
-- [[LM vs LM]]
-- [[Augmentation (LLM)]]
-- [[Generation-time correction (LLM)]]
-- [[Training-time correction (LLM)]]
-- [[Hallucination (LLM)]]
-- [[LLM-as-Judge Evaluation]]
-- [[Attention Dilution]]
+- [[vLLM]]
+- [[PagedAttention]]
+- [[SGLang]]
+- [[KV Cache]]
+- [[KV Cache Optimization]]
+- [[KV Cache Sharing and Disaggregation]]
+- [[Large Language Model]]
+- [[NVIDIA]]

@@ -37,7 +37,7 @@ Quản lý [[KV Cache]] hiệu quả là rất quan trọng để triển khai c
 - [[Full-Context KV cache inference vs RAG Benchmarks]]
 - [[Chain-of-Verification (CoVe)]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]
-- [[In praise of memcached blog post]]
+- [[Memcached]]
 - [[Mem0]]
 - [[Memcached]]
 - [[Embedding Cache]]

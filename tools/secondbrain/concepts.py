@@ -19,6 +19,25 @@ from .llm import parse_json
 
 logger = logging.getLogger("secondbrain.concepts")
 
+
+def _deferred_index(*arg_pos: int):
+    """Decorator: chạy hàm trong `wiki.defer_index` cho các vault ở vị trí đối số `arg_pos` → mỗi
+    vault dựng index.md MỘT lần cho cả lô thay vì sau từng trang (O(N²) → O(N))."""
+    import contextlib
+    import functools
+
+    def deco(fn):
+        @functools.wraps(fn)
+        def wrapper(*args, **kwargs):
+            from .wiki import defer_index
+
+            with contextlib.ExitStack() as stack:
+                for i in (j for j in arg_pos if j < len(args)):
+                    stack.enter_context(defer_index(args[i]))
+                return fn(*args, **kwargs)
+        return wrapper
+    return deco
+
 _CONCEPT_PROMPT = """Bạn xây trang KHÁI NIỆM cho một wiki tri thức cá nhân (LLM-Wiki). Dưới đây là
 danh mục CHỦ ĐỀ TIN công nghệ/AI gần đây (mỗi dòng 1 chủ đề radar + tóm tắt):
 
@@ -110,6 +129,7 @@ _MAP_PROMPT = """Cho mỗi khái niệm dưới đây, nêu tên bài Wikipedia 
 """
 
 
+@_deferred_index(0)
 def reground_concepts(vault: str | Path, *, cap: int = 5, apply: bool = False) -> dict:
     """Nợ cũ của `grow_concepts`: trang auto-concept KHÔNG nguồn → capture Wikipedia + viết lại
     CHỈ từ bài đó (DRY-RUN mặc định). Giữ alias/tag/'## Liên quan'; không lấy được bài → để
@@ -251,6 +271,7 @@ def refresh_concept_hub(vault: str | Path, *, apply: bool = True) -> dict:
     return out
 
 
+@_deferred_index(0, 1)
 def grow_concepts(
     radar_vault: str | Path, personal_vault: str | Path, *, cap: int = 10, dry_run: bool = True,
     autolink: bool = False,

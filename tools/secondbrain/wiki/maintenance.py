@@ -15,10 +15,10 @@ from .base import (
     DEEPLINK_RE,
     MAX_PAGE_CHARS,
     _is_active,
-    all_notes_outside_wiki,
     deeplink_target,
     iter_wiki_pages,
     log_event,
+    vault_root,
     wiki_dir,
 )
 from .ledger import is_source_ingested
@@ -59,6 +59,8 @@ class LintReport:
     oversized_pages: list[str] = field(default_factory=list)      # thân > trần → phải tách
     vanished_pages: list[str] = field(default_factory=list)       # bị xoá NGOÀI tool → link gãy
     unsourced_numbers: list[str] = field(default_factory=list)    # nhiều số đo mà KHÔNG nguồn
+    same_concept_pages: list[str] = field(default_factory=list)   # 2 trang cùng tên lõi + nguồn
+    stub_pages: list[str] = field(default_factory=list)           # trang khái niệm < 40 từ
 
     def to_text(self) -> str:
         out = [f"Lint wiki: {self.total_pages} trang"]
@@ -89,6 +91,10 @@ class LintReport:
              self.vanished_pages),
             ("Trang nhiều SỐ ĐO mà KHÔNG có nguồn (không kiểm được — gắn nguồn hoặc khai 'nội bộ')",
              self.unsourced_numbers),
+            ("Trang CÙNG KHÁI NIỆM (tên lõi trùng + chung nguồn → sb wiki merge)",
+             self.same_concept_pages),
+            ("Trang MỎNG (< 40 từ văn xuôi — bổ sung từ nguồn hoặc gộp vào trang anh em)",
+             self.stub_pages),
         ):
             out.append(f"  {label}: {len(items)}")
             out.extend(f"    - {x}" for x in items[:15])
@@ -239,7 +245,8 @@ def _source_drift(vault: str | Path, cite: str, cache: dict[str, str | None]) ->
         return cache[slug]
     cache[slug] = None
     p = _resolve_source_cite(vault, cite)
-    if p is None or wiki_dir(vault).resolve() in p.resolve().parents:
+    # p dựng từ gốc vault đã resolve (_resolve_source_cite) → so parents, khỏi realpath mỗi nguồn.
+    if p is None or vault_root(vault) / wiki_dir(vault).name in p.parents:
         return None                      # nguồn không phải note thô (hoặc đã mất) → rule khác lo
     try:
         raw = load_note(p)
@@ -261,14 +268,18 @@ def _source_drift(vault: str | Path, cite: str, cache: dict[str, str | None]) ->
 def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     pages = iter_wiki_pages(vault)
     titles = {p.title for p in pages}
-    raw_notes = all_notes_outside_wiki(vault)
+    from .rawindex import raw_entries
+
+    # Chỉ mục BỀN: tên/URL nguồn/cờ nhạy cảm note thô không parse + quét privacy lại mỗi lần
+    # (radar-vault 18,5k note: 12 s parse + 13 s quét secret mỗi lần lint).
+    raw_notes = raw_entries(vault)
     # Link tới nguồn raw (ngoài _Wiki) là HỢP LỆ — chỉ broken nếu không tồn tại ở đâu cả.
     all_titles = titles | {n.title for n in raw_notes}
     # Alias/viết tắt: link [[AI]] tới trang 'Artificial Intelligence' (alias/acronym) là HỢP LỆ
     # — đúng cách Obsidian resolve alias. Tránh false-broken (Todo wiki_save: alias auto-link).
     amap = _alias_map(pages)
     # Provenance audit (D2): URL nào ĐÃ capture (có note inbox với source: == URL đó).
-    captured_urls = {str(n.meta.get("source", "")).strip() for n in raw_notes}
+    captured_urls = {n.source for n in raw_notes}
     hash_cache: dict[str, str | None] = {}      # slug nguồn → mô tả drift (None = còn khớp)
     num_cache: dict[str, set[float]] = {}       # slug nguồn → mọi GIÁ TRỊ số đọc được trong nguồn
     captured_urls.discard("")
@@ -281,8 +292,11 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     # Dò "nhắc tên nhưng chưa link": gộp mọi tên trang ≥4 ký tự thành 1 regex alternation
     # → quét mỗi body ĐÚNG MỘT LẦN (O(n) thay cho O(n²) vòng lồng vòng ở quy mô lớn).
     mentionable = {p.title.replace("_", " ").lower(): p.title for p in pages if len(p.title) >= 4}
+    # Automaton Aho-Corasick: regex alternation N tên quét N trang là O(N²) (re thử lần lượt từng
+    # nhánh ở mỗi vị trí). Thiếu pyahocorasick → regex cũ (đúng, chỉ chậm).
+    xref_auto = _surface_automaton(list(mentionable))
     xref_re = None
-    if mentionable:
+    if mentionable and xref_auto is None:
         alt = "|".join(re.escape(d) for d in sorted(mentionable, key=len, reverse=True))
         xref_re = re.compile(rf"\b(?:{alt})\b")
 
@@ -379,12 +393,15 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
         # Che link/code/URL/heading như autolink: 'Matryoshka Representation Learning' NẰM TRONG
         # [[Matryoshka Representation Learning (MRL)]] hay 'GraphRAG' trong khối code không phải
         # "nhắc mà chưa link" — 76 cờ đo 2026-10-03 phần lớn là kiểu này, autolink bỏ qua là đúng.
-        if xref_re:
+        if mentionable:
             from ..wikilink import _mask_regions
 
             seen: set[str] = set()
-            for mobj in xref_re.finditer(_mask_regions(p.body).lower()):
-                slug = mentionable.get(mobj.group(0))
+            text = _mask_regions(p.body).lower()
+            found = (_leftmost_longest(text, xref_auto) if xref_auto is not None
+                     else [m.group(0) for m in xref_re.finditer(text)])
+            for surf in found:
+                slug = mentionable.get(surf)
                 if not slug or slug == p.title or slug in link_targets or slug in seen:
                     continue
                 seen.add(slug)
@@ -393,7 +410,7 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
                 )
 
     for n in raw_notes:
-        if is_sensitive_note(n):
+        if n.sensitive:
             try:
                 rel = n.path.relative_to(Path(vault))
             except ValueError:
@@ -412,7 +429,30 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
     rep.unsourced_numbers = [
         f"{p.title} ({len(nums)} số: {' · '.join(nums[:5])}…)" for p in pages
         if len(nums := numbers_needing_source(vault, p)) >= MIN_UNSOURCED_NUMBERS]
+    rep.same_concept_pages, rep.stub_pages = _concept_shape(pages)
     return rep
+
+
+def _concept_shape(pages: list[Note]) -> tuple[list[str], list[str]]:
+    """(cặp trang cùng khái niệm, trang mỏng) trên trang tri thức đang hiệu lực — O(N): gom theo
+    tên lõi một lượt. Bỏ radar/điều hướng/project (không phải trang khái niệm biên dịch)."""
+    from .text import MIN_PAGE_WORDS, concept_core, prose_word_count
+
+    know = [p for p in pages if _is_active(p) and str(p.meta.get("type")) in ("concept", "entity")
+            and not any(str(t) == "type/radar" or str(t).startswith("project/")
+                        for t in (p.meta.get("tags") or []))]
+    by_core: dict[str, list[Note]] = {}
+    for p in know:
+        by_core.setdefault(concept_core(p.title), []).append(p)
+    pairs = []
+    for group in by_core.values():
+        for i, a in enumerate(group):
+            sa = {str(s) for s in (a.meta.get("sources") or [])}
+            pairs += [" ↔ ".join(sorted((a.title, b.title))) for b in group[i + 1:]
+                      if sa & {str(s) for s in (b.meta.get("sources") or [])}]
+    stubs = [f"{p.title} ({n} từ)" for p in know
+             if (n := prose_word_count(p.body)) < MIN_PAGE_WORDS]
+    return pairs, stubs
 
 
 MIN_UNSOURCED_NUMBERS = 5   # đo vault: chỉ 1 trang ngoài project/ chạm ngưỡng (AWQ hay GPTQ, 20 số)
@@ -680,24 +720,22 @@ def weak_ties(
         return []
     links = _link_graph(pages)
     out: list[tuple[str, str, float]] = []
-    for i in range(len(pages)):
-        ti = pages[i].title
-        for j in range(i + 1, len(pages)):
-            tj = pages[j].title
-            if tj in links[ti] or ti in links[tj]:
-                continue                          # đã nối rồi
-            sim = embeddings.cosine(vecs[i], vecs[j])
-            if sim >= threshold:
-                out.append((ti, tj, round(sim, 3)))
+    for i, j, sim in embeddings.similar_pairs(vecs, threshold):  # numpy theo khối
+        ti, tj = pages[i].title, pages[j].title
+        if tj in links[ti] or ti in links[tj]:
+            continue                              # đã nối rồi
+        out.append((ti, tj, round(sim, 3)))
     out.sort(key=lambda x: x[2], reverse=True)
     return out[:limit]
 
 
 def forgotten_sources(vault: str | Path, *, limit: int = 30) -> list[str]:
     """Note raw trong 00_Inbox CHƯA từng ingest (frontmatter/ledger) → 'bị bỏ quên'."""
+    from .rawindex import raw_entries
+
     inbox = (Path(vault) / "00_Inbox").resolve()
     out: list[str] = []
-    for n in all_notes_outside_wiki(vault):
+    for n in raw_entries(vault):
         rp = n.path.resolve()
         if inbox in rp.parents and not is_source_ingested(vault, rp):
             out.append(n.title)
@@ -829,7 +867,9 @@ def measure(vault: str | Path) -> WikiMetrics:
     m.contradictions = len(rep.contradictions)
 
     # Chi phí nhập liệu: số nguồn raw người thả vào ↔ đòn bẩy biên dịch (nguồn/trang).
-    m.raw_notes = len(all_notes_outside_wiki(vault))
+    from .rawindex import raw_entries
+
+    m.raw_notes = len(raw_entries(vault))
     m.sources_total = sum(len(p.meta.get("sources") or []) for p in pages)
     m.avg_sources_per_page = m.sources_total / len(pages)
 
@@ -939,27 +979,94 @@ class AutolinkReport:
         return "\n".join(lines)
 
 
+def _is_word(c: str) -> bool:
+    return c.isalnum() or c == "_"                 # đúng định nghĩa \w của `re` với str
+
+
+def _surface_automaton(surfaces: list[str]):
+    """Automaton Aho-Corasick của mọi tên/alias (khớp chồng lấn, O(độ dài đoạn)); None nếu thiếu
+    pyahocorasick → `_autolink_segment` rơi về vòng `re.search` cũ (đúng, chỉ chậm)."""
+    if not surfaces:
+        return None
+    try:
+        import ahocorasick
+    except ImportError:
+        return None
+    a = ahocorasick.Automaton()
+    for s in surfaces:
+        a.add_word(s, s)
+    a.make_automaton()
+    return a
+
+
+def _first_hits(seg: str, automaton) -> dict[str, int] | None:
+    """Vị trí lần xuất hiện ĐẦU của từng surface trong `seg`, cùng ngữ nghĩa
+    `re.search(r'\\bS\\b', seg, re.I)` của bản cũ. None khi `lower()` đổi độ dài chuỗi (vài ký tự
+    Unicode hiếm) → caller dùng vòng cũ cho đoạn đó."""
+    low = seg.lower()
+    if len(low) != len(seg):
+        return None
+
+    def bnd(i: int) -> bool:                       # \b tại vị trí i
+        return (i > 0 and _is_word(seg[i - 1])) != (i < len(seg) and _is_word(seg[i]))
+
+    first: dict[str, int] = {}
+    for end, surf in automaton.iter(low):          # theo vị trí KẾT THÚC tăng dần
+        start = end - len(surf) + 1
+        if surf not in first and bnd(start) and bnd(end + 1):
+            first[surf] = start
+    return first
+
+
+def _leftmost_longest(text: str, automaton) -> list[str]:
+    """Các surface khớp theo đúng ngữ nghĩa `re.finditer(r'\\b(?:dài|…|ngắn)\\b', text)`: trái
+    nhất, cùng vị trí thì dài nhất (nhánh dài hỏng ranh giới → thử nhánh ngắn), không chồng lấn.
+    `text` đã thường hoá (khoá automaton là chữ thường)."""
+    def bnd(i: int) -> bool:
+        return (i > 0 and _is_word(text[i - 1])) != (i < len(text) and _is_word(text[i]))
+
+    out: list[str] = []
+    cursor = 0
+    for start, neg_len, surf in sorted((end - len(s) + 1, -len(s), s)
+                                       for end, s in automaton.iter(text)):
+        end = start - neg_len
+        if start >= cursor and bnd(start) and bnd(end):
+            out.append(surf)
+            cursor = end
+    return out
+
+
 def _autolink_segment(
     seg: str, surfaces: list[str], surface_map: dict[str, str],
-    linked: set[str], added: list[str], confirm=None,
+    linked: set[str], added: list[str], confirm=None, automaton=None,
 ) -> str:
     """Gắn `[[link]]` cho lần-nhắc-ĐẦU của mỗi trang trong 1 đoạn prose (đã tách code/link sẵn).
 
     Thu mọi match, chọn KHÔNG chồng lấn (trái→phải, ưu tiên surface dài: 'Knowledge Graph' trước
     'Graph'), mỗi trang đích link đúng 1 lần/trang. Giữ nguyên chữ gốc qua nhãn `[[Canon|chữ gốc]]`.
     ``confirm(canon, ctx)``: cổng tuỳ chọn — chỉ nối nếu ngữ cảnh đủ gần nghĩa trang đích.
+
+    ``automaton``: tìm lần-đầu của MỌI surface trong một lượt quét. Bản cũ chạy `re.search` cho
+    TỪNG surface trên TỪNG đoạn (O(trang × surface), vượt cache 512 regex của `re`) — đó là lý do
+    `sb wiki autolink` mất nhiều phút.
     """
+    hits = _first_hits(seg, automaton) if automaton is not None else None
+    if hits is None:
+        hits = {}
+        for surf in surfaces:
+            if surface_map[surf] in linked:
+                continue
+            if m := re.search(rf"\b{re.escape(surf)}\b", seg, re.IGNORECASE):
+                hits[surf] = m.start()
     matches = []
-    for surf in surfaces:
+    for surf, start in hits.items():
         canon = surface_map[surf]
         if canon in linked:
             continue
-        m = re.search(rf"\b{re.escape(surf)}\b", seg, re.IGNORECASE)
-        if not m:
-            continue
         if confirm is not None and not confirm(canon, seg):   # cổng ngữ nghĩa
             continue
-        matches.append((m.start(), m.end(), canon, seg[m.start():m.end()]))
+        end = start + len(surf)
+        matches.append((start, end, canon, seg[start:end]))
     matches.sort(key=lambda x: (x[0], -(x[1] - x[0])))
     out: list[str] = []
     cursor = 0
@@ -976,7 +1083,7 @@ def _autolink_segment(
 
 
 def _autolink_body(
-    page: Note, surfaces: list[str], surface_map: dict[str, str], confirm=None
+    page: Note, surfaces: list[str], surface_map: dict[str, str], confirm=None, automaton=None,
 ) -> tuple[str, list]:
     """Quét thân 1 trang, gắn link cho mention chưa nối. Bỏ qua code/heading/callout/link sẵn."""
     linked = {
@@ -999,7 +1106,8 @@ def _autolink_body(
         # Bảo vệ [[link]] sẵn và `inline code` — chỉ sửa các đoạn xen giữa.
         parts = re.split(r"(\[\[[^\]]*\]\]|`[^`]*`)", line)
         for i in range(0, len(parts), 2):
-            parts[i] = _autolink_segment(parts[i], surfaces, surface_map, linked, added, confirm)
+            parts[i] = _autolink_segment(parts[i], surfaces, surface_map, linked, added, confirm,
+                                         automaton)
         out_lines.append("".join(parts))
     return "\n".join(out_lines), added
 
@@ -1048,6 +1156,11 @@ def autolink(
     surface_map: dict[str, str] = {}
     for p in pages:
         for name in (p.title, *_page_aliases(p.meta)):
+            # Alias MỘT TỪ (không phải tên trang, không phải viết tắt in hoa) quá mơ hồ để tự nối:
+            # ca 2026-10-04 alias 'Orca' của Orca (ADE) nối nhầm hệ thống serving Orca trong trang
+            # LLM Serving. Tên trang vẫn khớp; alias nhiều từ / viết tắt (MRL, KV) vẫn khớp.
+            if name != p.title and len(name.split()) == 1 and not name.isupper():
+                continue
             # ≥ min_len (4): tránh nối nhầm từ ngắn (vd 'ai' tiếng Việt = đại từ).
             # Alias/acronym ngắn vẫn được resolve_action/check_links lo (dedup + validate link).
             key = name.replace("_", " ").lower()
@@ -1055,9 +1168,10 @@ def autolink(
                 surface_map.setdefault(key, p.title)
     surfaces = sorted(surface_map, key=len, reverse=True)   # dài trước để khớp cụm trước từ đơn
     confirm = _semantic_confirm(vault, pages, sem_threshold) if semantic else None
+    automaton = _surface_automaton(surfaces)
     rep = AutolinkReport(scanned=len(pages), applied=apply)
     for p in pages:
-        new_body, added = _autolink_body(p, surfaces, surface_map, confirm)
+        new_body, added = _autolink_body(p, surfaces, surface_map, confirm, automaton)
         if not added:
             continue
         rep.by_page[p.title] = added

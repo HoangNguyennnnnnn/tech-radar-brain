@@ -698,7 +698,7 @@ def test_save_page_from_raw_source_is_concept_with_canonical_sources(tmp_path: P
     raw = tmp_path / "00_Inbox" / "2026-09-19_arxiv_GPTQ.md"
     raw.parent.mkdir(parents=True)
     raw.write_text("---\ncreated: 2026-09-19\n---\n# GPTQ\n", encoding="utf-8")
-    res = wiki.save_page(tmp_path, "GPTQ", "Lượng tử hoá 3-4 bit.",
+    res = wiki.save_page(tmp_path, "GPTQ", "GPTQ lượng tử hoá trọng số LLM xuống 3-4 bit một lần.",
                          sources=["00_Inbox/2026-09-19_arxiv_GPTQ.md"],
                          summary="PTQ một lần cho LLM, dùng thông tin bậc hai.")
     meta = vault_io.load_note(res["page"]).meta
@@ -1254,6 +1254,19 @@ def test_lint_flags_source_changed_after_ingest(tmp_path: Path):
     assert out and out[0].startswith("P ← paper") and "đã đổi sau lần nạp" in out[0]
 
 
+def test_page_snapshot_rereads_after_a_write_inside_window(tmp_path: Path):
+    # save_page chạy trong cửa sổ snapshot (guard dùng chung 1 lần đọc) — trang vừa ghi phải
+    # thấy ngay ở lần đọc kế tiếp (rebuild_index, evolve…), không được trả danh sách cũ.
+    from secondbrain.wiki.base import page_snapshot
+
+    wiki.write_page(tmp_path, "A", "Nội dung A.", page_type="concept")
+    with page_snapshot(tmp_path):
+        assert [p.title for p in wiki.iter_wiki_pages(tmp_path)] == ["A"]
+        wiki.write_page(tmp_path, "B", "Nội dung B.", page_type="concept")
+        assert [p.title for p in wiki.iter_wiki_pages(tmp_path)] == ["A", "B"]
+    assert "[[B]]" in (tmp_path / "_Wiki" / "_meta" / "index.md").read_text(encoding="utf-8")
+
+
 def test_page_snapshot_reads_disk_once_per_window(tmp_path: Path):
     # Profile query_context: nó nạp lại TOÀN BỘ trang 3 lần/câu (chính nó + search + _page_vectors)
     # → parse YAML 445 trang ×3. Cửa sổ chỉ-đọc chụp 1 lần; ra khỏi cửa sổ phải thấy đĩa mới lại.
@@ -1467,7 +1480,9 @@ def test_save_refuses_full_paper_title_as_page_name(tmp_path: Path):
     res = wiki.save_page(tmp_path, "L2CS-Net - Fine-Grained Gaze Estimation in Unconstrained "
                          "Environments", "Trang về paper.", sources=["l2cs"])
     assert res.get("reason") == "paper_title"
-    assert "error" not in wiki.save_page(tmp_path, "L2CS-Net", "Trang về paper.", sources=["l2cs"])
+    assert "error" not in wiki.save_page(
+        tmp_path, "L2CS-Net", "L2CS-Net ước lượng hướng nhìn bằng hai nhánh hồi quy góc riêng.",
+        sources=["l2cs"])
 
 
 def test_save_refuses_second_page_for_same_paper_but_allows_sub_concepts(tmp_path: Path):
@@ -1479,7 +1494,9 @@ def test_save_refuses_second_page_for_same_paper_but_allows_sub_concepts(tmp_pat
                          sources=["fgi"])
     assert res.get("reason") == "same_paper" and res["existing"] == paper
     # Tách KHÁI NIỆM CON từ cùng paper (tên riêng, không tự nhận là trang paper) → hợp lệ.
-    assert "error" not in wiki.save_page(tmp_path, "Res_CBAM", "Module attention.", sources=["fgi"])
+    assert "error" not in wiki.save_page(
+        tmp_path, "Res_CBAM", "Res_CBAM là module attention kênh và không gian trong backbone.",
+        sources=["fgi"])
 
 
 def test_enrich_does_not_paste_same_raw_block_into_second_page(tmp_path: Path):
@@ -1761,6 +1778,127 @@ def test_write_page_update_keeps_unmanaged_meta(tmp_path: Path):
 
 
 # ── Autolink: quét cả vault, gắn [[link]] cho mention chưa nối ───────────────────
+
+def test_autolink_automaton_matches_regex_loop_exactly():
+    # Automaton (1 lượt quét) phải cho ĐÚNG kết quả vòng re.search cũ — kể cả ca 'Graph' chỉ xuất
+    # hiện lần đầu BÊN TRONG 'Knowledge Graph' (cũ: không nối lần sau), ranh giới quanh ký hiệu.
+    from secondbrain.vault_io import Note
+    from secondbrain.wiki.maintenance import _autolink_body, _surface_automaton
+
+    smap = {"knowledge graph": "Knowledge Graph", "graph": "Graph Theory", "c++": "C++",
+            "rag": "RAG", "vector database": "Vector Database", "database": "Database"}
+    surfaces = sorted(smap, key=len, reverse=True)
+    bodies = [
+        "Knowledge Graph dùng graph; sau đó lại nói Graph.",
+        "Dùng C++ và c++17, không phải xc++ hay RAGs; RAG thì có.",
+        "A vector database (Vector Database) khác database thường. Database!",
+        "`rag` trong code, [[RAG]] sẵn có, còn rag ở đây.",
+        "Đoạn tiếng Việt có İstanbul và graph-theory.",
+    ]
+    auto = _surface_automaton(surfaces)
+    for b in bodies:
+        note = Note(path=Path("T.md"), meta={}, body=b)
+        assert _autolink_body(note, surfaces, smap, None, auto) == \
+            _autolink_body(note, surfaces, smap, None, None), b
+
+
+def test_save_refuses_empty_shell_page_from_source_but_allows_short_real_page(tmp_path: Path):
+    # Di sản: 'Online WiCER' chỉ còn tiêu đề + mục lục link, 'Redis' rỗng — dù có nguồn thô.
+    _paper_raw(tmp_path, "src", "Some Paper", "Nội dung nguồn.")
+    res = wiki.save_page(tmp_path, "Vỏ", "# Vỏ\n\n## Liên quan\n- [[A]]\n- [[B]]", sources=["src"])
+    assert res.get("reason") == "stub"
+    ok = wiki.save_page(tmp_path, "Ngắn mà thật",
+                        "Khái niệm này nén KV cache bằng lượng tử hoá theo khối, giảm bộ nhớ.",
+                        sources=["src"])
+    assert "error" not in ok
+
+
+def test_save_refuses_same_concept_page_with_shared_source(tmp_path: Path):
+    # Ca MRL ×3: 'X (MRL)' và 'X' cùng một paper → trang thứ hai bị từ chối; khác nguồn thì được.
+    _paper_raw(tmp_path, "mrl", "Matryoshka Representation Learning", "Nội dung nguồn.")
+    _paper_raw(tmp_path, "other", "Another Source", "Nội dung khác.")
+    body = "Học biểu diễn lồng nhau cho phép cắt bớt số chiều embedding mà vẫn giữ độ chính xác."
+    assert "error" not in wiki.save_page(tmp_path, "Matryoshka Learning (MRL)", body,
+                                         sources=["mrl"])
+    res = wiki.save_page(tmp_path, "Matryoshka Learning", body + " Bản thứ hai.",
+                         sources=["mrl"])
+    # resolve_action (A-MEM) có thể đã gộp vào trang cũ; nếu không thì guard từ chối — cả hai
+    # đường đều KHÔNG được sinh trang thứ hai.
+    assert res.get("reason") == "same_concept" or res.get("title") == "Matryoshka Learning (MRL)"
+    assert not (tmp_path / "_Wiki" / "Matryoshka Learning.md").exists()
+    from secondbrain.wiki.memory import provenance_guard
+    direct = provenance_guard(tmp_path, "Matryoshka Learning", "Matryoshka Learning", body,
+                              sources=["mrl"], aliases=None, has_raw_source=True, exempt=False,
+                              is_new=True)
+    assert direct["reason"] == "same_concept"
+    assert direct["existing"] == "Matryoshka Learning (MRL)"
+    assert "error" not in wiki.save_page(tmp_path, "Matryoshka Learning (khác)",
+                                         body + " Góc nhìn khác.", sources=["other"])
+
+
+def test_lint_flags_same_concept_pages_and_stubs(tmp_path: Path):
+    wiki.write_page(tmp_path, "AutoGPT", "Nền tảng agent tự trị " * 10, sources=["s1"])
+    wiki.write_page(tmp_path, "AutoGPT (GitHub Stats)", "Thống kê kho GitHub " * 12,
+                    sources=["s1"])
+    wiki.write_page(tmp_path, "LLM Wiki App (a)", "Ứng dụng wiki của tác giả a " * 8,
+                    sources=["sa"])
+    wiki.write_page(tmp_path, "LLM Wiki App (b)", "Ứng dụng wiki của tác giả b " * 8,
+                    sources=["sb"])
+    wiki.write_page(tmp_path, "Vỏ Rỗng", "## Liên quan\n- [[AutoGPT]]", sources=["s2"])
+    rep = wiki.lint(tmp_path)
+    assert rep.same_concept_pages == ["AutoGPT ↔ AutoGPT (GitHub Stats)"]   # khác nguồn: không
+    assert any(s.startswith("Vỏ Rỗng") for s in rep.stub_pages)
+    assert not any(s.startswith("AutoGPT") for s in rep.stub_pages)
+
+
+def test_defer_index_rebuilds_once_with_every_page(tmp_path: Path, monkeypatch):
+    # Lô N lần ghi: index.md dựng 1 lần khi thoát (trước: sau MỖI lần ghi → O(N²)).
+    import secondbrain.wiki.pages as pg
+
+    calls = {"n": 0}
+    real = pg.iter_wiki_pages
+
+    def counting(v):
+        calls["n"] += 1
+        return real(v)
+    with wiki.defer_index(tmp_path):
+        for i in range(5):
+            wiki.write_page(tmp_path, f"Trang {i}", f"Nội dung {i}.", page_type="concept")
+        monkeypatch.setattr(pg, "iter_wiki_pages", counting)
+        with wiki.defer_index(tmp_path):                       # lồng nhau an toàn
+            wiki.rebuild_index(tmp_path)
+        assert calls["n"] == 0                                  # còn trong cửa sổ → chưa dựng
+    assert calls["n"] == 1
+    idx = (tmp_path / "_Wiki" / "_meta" / "index.md").read_text(encoding="utf-8")
+    assert all(f"[[Trang {i}]]" in idx for i in range(5))
+
+
+def test_leftmost_longest_matches_regex_finditer():
+    # lint missing_xrefs: automaton phải ra ĐÚNG chuỗi kết quả của regex alternation cũ.
+    import re as _re
+
+    from secondbrain.wiki.maintenance import _leftmost_longest, _surface_automaton
+
+    names = ["knowledge graph", "graph", "rag", "agentic rag", "c++", "kv cache", "cache"]
+    pat = _re.compile(r"\b(?:" + "|".join(_re.escape(n) for n in sorted(
+        names, key=len, reverse=True)) + r")\b")
+    auto = _surface_automaton(names)
+    for text in ["knowledge graph và graph, agentic rag rồi rag; kv cache khác cache.",
+                 "kv cachex không khớp nhưng cache thì có; c++ và xc++ và c++17.",
+                 "graphrag, ragtime, knowledge graphs, agentic ragx rag."]:
+        assert _leftmost_longest(text, auto) == [m.group(0) for m in pat.finditer(text)], text
+
+
+def test_autolink_skips_ambiguous_single_word_alias(tmp_path: Path):
+    # Ca thật: alias 'Orca' của 'Orca (ADE)' nối nhầm 'Orca' (hệ thống serving) trong LLM Serving.
+    wiki.write_page(tmp_path, "Orca (ADE)", "Môi trường chạy agent song song.",
+                    aliases=["Orca", "Orca ADE", "ADE"])
+    wiki.write_page(tmp_path, "LLM Serving", "So với FasterTransformer và Orca, còn Orca ADE "
+                    "là chuyện khác; ADE cũng vậy.")
+    added = wiki.autolink(tmp_path).by_page.get("LLM Serving", [])
+    assert any("Orca ADE" in a for a in added)                  # alias nhiều từ vẫn nối
+    assert not any(a.startswith("Orca →") for a in added)
+
 
 def test_autolink_wraps_first_mention_only(tmp_path: Path):
     _page(tmp_path, "GraphRAG", "đồ thị")

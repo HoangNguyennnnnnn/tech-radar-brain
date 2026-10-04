@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import contextlib
 import datetime
+import functools
 import re
 from pathlib import Path
 
-from ..vault_io import Note, iter_notes, load_note
+from ..vault_io import WRITE_GEN, Note, iter_notes, load_note
 
 WIKI_SUBDIR = "_Wiki"
 
@@ -33,6 +34,17 @@ def _clip(text: str, limit: int | None = _SRC_LIMIT) -> str:
 
 
 # ── đường dẫn ─────────────────────────────────────────────────────────────────
+
+def vault_root(vault: str | Path) -> Path:
+    """`Path(vault).resolve()` có memo: lint/drift/ledger gọi cho MỖI nguồn MỖI trang — đo 28k lần
+    syscall realpath, 1,2 s/lint ở 2k trang. Gốc vault không đổi trong một tiến trình."""
+    return _resolve_cached(str(vault))
+
+
+@functools.lru_cache(maxsize=256)
+def _resolve_cached(vault: str) -> Path:
+    return Path(vault).resolve()
+
 
 def wiki_dir(vault: str | Path) -> Path:
     return Path(vault) / WIKI_SUBDIR
@@ -165,7 +177,7 @@ def page_snapshot(vault: str | Path):
         finally:
             slot[0] -= 1
         return
-    _PAGE_SNAP[key] = [1, None]
+    _PAGE_SNAP[key] = [1, None, -1]          # [độ sâu, trang, thế hệ ghi lúc đọc]
     try:
         yield
     finally:
@@ -175,8 +187,8 @@ def page_snapshot(vault: str | Path):
 def iter_wiki_pages(vault: str | Path) -> list[Note]:
     """Trang wiki = mọi .md trong _Wiki/ TRỪ thư mục _meta (file hệ thống)."""
     if (slot := _PAGE_SNAP.get(str(Path(vault).resolve()))) is not None:
-        if slot[1] is None:
-            slot[1] = _read_wiki_pages(vault)
+        if slot[1] is None or slot[2] != WRITE_GEN[0]:      # có ghi trong cửa sổ → đọc lại
+            slot[1], slot[2] = _read_wiki_pages(vault), WRITE_GEN[0]
         return slot[1]
     return _read_wiki_pages(vault)
 
@@ -185,13 +197,50 @@ def _read_wiki_pages(vault: str | Path) -> list[Note]:
     wd = wiki_dir(vault)
     if not wd.exists():
         return []
-    # So sánh trên đường dẫn TƯƠNG ĐỐI (rglob luôn trả path dựng từ chính `wd`) thay vì
-    # `p.resolve()`: resolve gọi syscall realpath cho TỪNG trang — 454 lần/câu query, ~10% thời
-    # gian một lượt search.
-    return [
-        load_note(p) for p in sorted(wd.rglob("*.md"))
-        if meta_dir(vault).name not in p.relative_to(wd).parts
-    ]
+    # os.scandir: DirEntry trên Windows mang sẵn stat → `load_note` khỏi stat lần 2 (rglob + stat
+    # riêng từng file là nửa thời gian một lượt search ở 2k trang). Bỏ thư mục `_meta` ở mọi cấp,
+    # thứ tự = sorted(Path) như rglob cũ. Không `resolve()` (syscall realpath từng trang).
+    import os
+
+    skip = meta_dir(vault).name
+    found: dict[Path, os.stat_result] = {}
+    stack = [str(wd)]
+    while stack:
+        with os.scandir(stack.pop()) as it:
+            for e in it:
+                if e.is_dir(follow_symlinks=False):
+                    if e.name != skip:
+                        stack.append(e.path)
+                elif e.name.endswith(".md"):
+                    found[Path(e.path)] = e.stat()
+    return [load_note(p, stat=found[p]) for p in sorted(found)]
+
+
+def corpus_memo(fn):
+    """Memo kết quả của `fn(pages)` theo (tên, thân, aliases) của MỌI trang — cấu trúc dẫn xuất
+    (bản đồ alias, đồ thị link) không dựng lại ở mỗi câu hỏi/lần ghi khi trang không đổi.
+
+    Khoá rẻ: `load_note` trả CÙNG đối tượng str cho trang không đổi nên băm/so sánh chuỗi dùng
+    hash đã nhớ + so định danh. Giữ tối đa 8 kết quả (vài vault/tập lọc). Kết quả DÙNG CHUNG —
+    caller không được sửa nó (đã rà: không ai sửa)."""
+    import functools
+
+    memo: dict = {}
+
+    def _key(p: Note) -> tuple:
+        a = p.meta.get("aliases", p.meta.get("alias")) or ()
+        return p.title, p.body, ((a,) if isinstance(a, str) else tuple(map(str, a)))
+
+    @functools.wraps(fn)
+    def wrapper(pages, *args, **kwargs):
+        key = (tuple(_key(p) for p in pages), args, tuple(sorted(kwargs.items())))
+        if key in memo:
+            return memo[key]
+        if len(memo) >= 8:
+            memo.pop(next(iter(memo)))
+        memo[key] = out = fn(pages, *args, **kwargs)
+        return out
+    return wrapper
 
 
 def _is_active(note: Note) -> bool:
@@ -346,6 +395,7 @@ def log_query_stream(vault: str | Path, question: str, meta: dict | None = None)
 
 
 def all_notes_outside_wiki(vault: str | Path) -> list[Note]:
-    """Nguồn raw = note ngoài _Wiki (đọc, không sửa)."""
-    wd = wiki_dir(vault).resolve()
-    return [n for n in iter_notes(vault) if wd not in n.path.resolve().parents]
+    """Nguồn raw = note ngoài _Wiki (đọc, không sửa). Cần THÂN note; chỉ cần tên/nguồn/cờ nhạy cảm
+    thì dùng `rawindex.raw_entries` (bền, không parse lại). `iter_notes` đã loại `_Wiki` qua
+    IGNORED_DIRS — lọc `resolve()` từng file cũ tốn 3 s/18,5k note mà không loại thêm gì."""
+    return list(iter_notes(vault))

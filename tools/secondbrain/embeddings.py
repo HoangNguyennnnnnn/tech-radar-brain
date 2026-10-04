@@ -153,34 +153,106 @@ def embed_cached(texts: list[str], cache_path) -> list[list[float]]:
 
     Dùng chung cho wiki search + auto-link → tránh embed lại toàn corpus mỗi lần (O(n²)).
     Cache tự prune entry không còn dùng. Cùng text → cùng hash → tái dùng vector.
+
+    Lưu SQLite cạnh `cache_path` (`.embcache.json` → `.embcache.sqlite`, vector float32 — model trả
+    float32 nên không mất chính xác): chỉ ĐỌC đúng các hash cần, chỉ GHI phần thiếu. Bản JSON cũ
+    phải nạp NGUYÊN KHỐI mỗi query và ghi lại cả file mỗi lần miss (radar-vault: 24 MB). File JSON
+    cũ được nhập một lần rồi bỏ qua.
     """
     import hashlib
-    import json
-
-    cache_path = Path(cache_path)
-    cache: dict[str, list[float]] = {}
-    if cache_path.exists():
-        try:
-            cache = json.loads(cache_path.read_text(encoding="utf-8"))
-        except (ValueError, OSError):
-            cache = {}
 
     # Khoá băm gồm CẢ tên model → đổi SB_EMBEDDING_MODEL sẽ tự miss, không tái dùng
     # vector model cũ (khác số chiều → search hỏng âm thầm).
     model = get_settings().embedding_model
     hashes = [hashlib.sha1(f"{model}\x00{t}".encode()).hexdigest() for t in texts]
-    miss = [i for i, h in enumerate(hashes) if h not in cache]
-    if miss:
-        for i, v in zip(miss, embed([texts[i] for i in miss]), strict=False):
-            cache[hashes[i]] = v
-        keep = set(hashes)
-        cache = {h: cache[h] for h in cache if h in keep}
-        try:
-            cache_path.parent.mkdir(parents=True, exist_ok=True)
-            cache_path.write_text(json.dumps(cache), encoding="utf-8")
-        except OSError:
-            pass
-    return [cache[h] for h in hashes]
+    try:
+        con = _vec_store(Path(cache_path))
+    except Exception:  # noqa: BLE001 — cache hỏng/không ghi được → embed thẳng, không chặn search
+        return embed(list(texts)) if texts else []
+    try:
+        cache = _vec_get(con, list(dict.fromkeys(hashes)))
+        miss = [i for i, h in enumerate(hashes) if h not in cache]
+        if miss:
+            for i, v in zip(miss, embed([texts[i] for i in miss]), strict=False):
+                cache[hashes[i]] = v
+            _vec_put(con, {hashes[i]: cache[hashes[i]] for i in miss}, keep=set(hashes))
+        return [cache[h] for h in hashes]
+    finally:
+        con.close()
+
+
+def _vec_store(json_path: Path):
+    """Mở (tạo) kho vector SQLite cạnh `json_path`; lần đầu nhập file JSON cũ nếu có."""
+    import json
+    import sqlite3
+
+    db = json_path.with_suffix(".sqlite")
+    db.parent.mkdir(parents=True, exist_ok=True)
+    con = sqlite3.connect(db, timeout=10)
+    try:
+        con.execute("PRAGMA journal_mode=WAL")
+        con.execute("CREATE TABLE IF NOT EXISTS vecs(h TEXT PRIMARY KEY, v BLOB)")
+        if json_path.exists() and con.execute("SELECT 1 FROM vecs LIMIT 1").fetchone() is None:
+            try:
+                old = json.loads(json_path.read_text(encoding="utf-8"))
+            except (ValueError, OSError):
+                old = {}
+            _vec_put(con, old, keep=None)
+    except sqlite3.DatabaseError:
+        con.close()
+        db.unlink(missing_ok=True)                 # cache hỏng → bỏ, lần sau dựng lại
+        raise
+    return con
+
+
+def _vec_get(con, hashes: list[str]) -> dict[str, list[float]]:
+    import numpy as np
+
+    out: dict[str, list[float]] = {}
+    for s in range(0, len(hashes), 500):
+        chunk = hashes[s:s + 500]
+        for h, blob in con.execute(
+                f"SELECT h, v FROM vecs WHERE h IN ({','.join('?' * len(chunk))})", chunk):
+            out[h] = np.frombuffer(blob, dtype=np.float32).tolist()
+    return out
+
+
+def _vec_put(con, items: dict[str, list[float]], *, keep: set[str] | None) -> None:
+    """Ghi vector mới; `keep` ≠ None → prune hash không còn dùng (như bản JSON cũ)."""
+    import numpy as np
+
+    with con:
+        con.executemany("INSERT OR REPLACE INTO vecs VALUES(?, ?)", [
+            (h, np.asarray(v, dtype=np.float32).tobytes()) for h, v in items.items()])
+        if keep is not None:
+            con.execute("CREATE TEMP TABLE IF NOT EXISTS keep(h TEXT PRIMARY KEY)")
+            con.execute("DELETE FROM keep")
+            con.executemany("INSERT OR IGNORE INTO keep VALUES(?)", [(h,) for h in keep])
+            con.execute("DELETE FROM vecs WHERE h NOT IN (SELECT h FROM keep)")
+
+
+def similar_pairs(vecs, threshold: float, *, block: int = 1024) -> list[tuple[int, int, float]]:
+    """Mọi cặp (i, j), i < j, có cosine ≥ `threshold`, theo thứ tự (i, j) tăng dần — như vòng lồng
+    `for i: for j > i` cũ nên sort ổn định phía caller cho đúng thứ tự cũ.
+
+    Vì sao: dream (`weak_ties`), dedupe (`find_duplicates`), dedupe chủ đề radar so TỪNG CẶP bằng
+    `cosine` thuần Python — 1.537 trang ≈ 1,1 triệu cặp ≈ 2 phút; 10k trang: hàng giờ.
+    Ở đây: chuẩn hoá 1 lần, nhân ma trận theo khối (bộ nhớ O(block × N)), float64 để ngưỡng khớp
+    phép tính cũ.
+    """
+    import numpy as np
+
+    m = np.asarray(vecs, dtype=np.float64)
+    if m.ndim != 2 or len(m) < 2:
+        return []
+    m = m / np.where((nrm := np.linalg.norm(m, axis=1, keepdims=True)) == 0, 1.0, nrm)
+    out: list[tuple[int, int, float]] = []
+    for s in range(0, len(m), block):
+        sims = m[s:s + block] @ m.T
+        for r, c in zip(*np.nonzero(sims >= threshold), strict=True):
+            if c > s + r:
+                out.append((s + int(r), int(c), float(sims[r, c])))
+    return out
 
 
 def cosine(a: list[float], b: list[float]) -> float:

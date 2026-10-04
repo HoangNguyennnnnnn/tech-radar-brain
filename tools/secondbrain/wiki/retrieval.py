@@ -13,7 +13,7 @@ from ..vault_io import Note, load_note
 from .base import (
     _clip,
     _is_active,
-    all_notes_outside_wiki,
+    corpus_memo,
     embcache_path,
     index_path,
     iter_wiki_pages,
@@ -31,6 +31,7 @@ from .text import (
     _page_age_days,
     _recency_score,
     _tok,
+    _tok_doc,
     coverage_label,
 )
 
@@ -320,28 +321,25 @@ def find_duplicates(vault: str | Path, *, threshold: float = 0.92) -> list[dict]
                 inbound[t] += 1
 
     out: list[dict] = []
-    for i in range(len(pages)):
-        for j in range(i + 1, len(pages)):
-            # Cặp THIẾT KẾ 2 lớp radar 'X' ↔ 'X (chi tiết)': cùng chủ đề là CHỦ ĐÍCH
-            # (tóm tắt ↔ kho đầy đủ) — không phải bản trùng, đừng đề xuất gộp.
-            ti = pages[i].title.removesuffix(" (chi tiết)")
-            tj = pages[j].title.removesuffix(" (chi tiết)")
-            if ti == tj and pages[i].title != pages[j].title:
-                continue
-            s = embeddings.cosine(vecs[i], vecs[j])
-            if s < threshold:
-                continue
-            a, b = pages[i], pages[j]
-            keep, drop = (
-                (a, b)
-                if (inbound[a.title], len(a.body)) >= (inbound[b.title], len(b.body))
-                else (b, a)
-            )
-            out.append({"score": round(s, 3), "keep": keep.title, "drop": drop.title})
+    for i, j, s in embeddings.similar_pairs(vecs, threshold):   # numpy theo khối thay O(N²) Python
+        # Cặp THIẾT KẾ 2 lớp radar 'X' ↔ 'X (chi tiết)': cùng chủ đề là CHỦ ĐÍCH
+        # (tóm tắt ↔ kho đầy đủ) — không phải bản trùng, đừng đề xuất gộp.
+        ti = pages[i].title.removesuffix(" (chi tiết)")
+        tj = pages[j].title.removesuffix(" (chi tiết)")
+        if ti == tj and pages[i].title != pages[j].title:
+            continue
+        a, b = pages[i], pages[j]
+        keep, drop = (
+            (a, b)
+            if (inbound[a.title], len(a.body)) >= (inbound[b.title], len(b.body))
+            else (b, a)
+        )
+        out.append({"score": round(s, 3), "keep": keep.title, "drop": drop.title})
     out.sort(key=lambda x: x["score"], reverse=True)
     return out
 
 
+@corpus_memo
 def _assoc_graph(pages: list) -> dict[str, set[str]]:
     """Đồ thị [[link]] 2 CHIỀU giữa các trang (liên tưởng không hướng; alias resolve được).
 
@@ -407,7 +405,7 @@ def search(
     if not pages:
         return []
 
-    docs = [_tok(_search_text(p)) for p in pages]
+    docs = [_tok_doc(_search_text(p)) for p in pages]     # memo: chỉ tách lại trang đổi
     n = len(pages)
     q_terms = _tok(query)
     bm25 = _bm25_scores(docs, q_terms)
@@ -720,24 +718,25 @@ def search_raw(
     q_terms = {t for t in _tok(query) if len(t) > 1}
     if not q_terms and not hits:
         return hits
-    scored: list[tuple[float, Note]] = []
-    for n in all_notes_outside_wiki(vault):
-        key = str(n.path.resolve())
-        if key in seen:
-            continue
-        blob = f"{n.title} {n.body}".lower()
-        if not q_terms:
-            continue
-        overlap = sum(1 for t in q_terms if t in blob)
-        if overlap:
-            scored.append((overlap / len(q_terms), n))
-    scored.sort(key=lambda x: x[0], reverse=True)
-    for sc, n in scored:
+    if not q_terms:
+        return hits
+    from .rawindex import raw_term_hits
+
+    # Đếm số từ khớp bằng chỉ mục FTS5 (không đọc 18,5k file/câu như trước — 9,46 s ở radar-vault);
+    # thứ tự đồng điểm theo đường dẫn như vòng quét cũ, rồi chỉ NẠP các note thắng.
+    ranked = sorted(raw_term_hits(vault, q_terms).items(), key=lambda x: x[0])
+    ranked.sort(key=lambda x: x[1], reverse=True)
+    for path, cnt in ranked:
         if len(hits) >= k:
             break
-        key = str(n.path.resolve())
+        key = str(path.resolve())
         if key in seen:
             continue
+        try:
+            n = load_note(path)
+        except (OSError, ValueError):
+            continue
+        sc = cnt / len(q_terms)
         seen.add(key)
         hits.append({
             "title": n.title,

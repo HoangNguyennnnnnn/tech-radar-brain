@@ -12,6 +12,7 @@ from .ingestion import _parse_pages, _seed_pins, _wicer_loop
 from .ledger import _bundle_raw_notes, load_raw_sources
 from .memory import merge_page
 from .pages import (
+    batch_index,
     build_link_sanitize_ctx,
     rebuild_index,
     safe_title,
@@ -477,6 +478,7 @@ def enrich_from_raw(vault: str | Path, title: str) -> dict:
     }
 
 
+@batch_index
 def enrich_thin_pages(
     vault: str | Path,
     *,

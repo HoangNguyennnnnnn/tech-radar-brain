@@ -107,3 +107,30 @@ def test_fast_yaml_loader_parses_same_as_default(tmp_path: Path):
     plain = frontmatter.load(str(p))
     assert fast.meta == dict(plain.metadata)
     assert fast.body == plain.content
+
+
+def test_load_note_cache_returns_independent_meta_and_sees_changes(tmp_path: Path):
+    # Cache theo (mtime, size): note CŨ (mtime lùi 1 giờ) được cache; sửa meta trên kết quả không
+    # được rò vào lần đọc sau; file đổi (mtime/size khác) phải parse lại.
+    import os
+    import time
+
+    p = _write(tmp_path, "c.md", "---\naliases: [A]\n---\nthân cũ\n")
+    old = time.time() - 3600
+    os.utime(p, (old, old))
+    first = vault_io.load_note(p)
+    first.meta["aliases"].append("RÒ")
+    first.meta["x"] = 1
+    again = vault_io.load_note(p)
+    assert again.meta == {"aliases": ["A"]} and again.body == "thân cũ"
+    p.write_text("---\naliases: [B]\n---\nthân mới dài hơn\n", encoding="utf-8")
+    os.utime(p, (old + 5, old + 5))
+    assert vault_io.load_note(p).meta == {"aliases": ["B"]}
+
+
+def test_load_note_does_not_trust_cache_for_just_written_file(tmp_path: Path):
+    # Racy: ghi 2 lần liên tiếp CÙNG kích thước trong cùng nhịp mtime — không được trả bản cũ.
+    p = _write(tmp_path, "r.md", "---\nv: 1\n---\nAAAA\n")
+    assert vault_io.load_note(p).body == "AAAA"
+    p.write_text("---\nv: 2\n---\nBBBB\n", encoding="utf-8")
+    assert vault_io.load_note(p).body == "BBBB"

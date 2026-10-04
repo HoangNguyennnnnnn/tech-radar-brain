@@ -352,6 +352,10 @@ def handle(req: dict) -> dict[str, Any]:
             "duplicated_passages_list": list(rep.duplicated_passages)[:60],
             "oversized_pages_list": list(rep.oversized_pages)[:60],
             "vanished_pages_list": list(rep.vanished_pages)[:60],
+            "same_concept_pages": len(rep.same_concept_pages),    # 2 trang 1 khái niệm
+            "stub_pages": len(rep.stub_pages),                    # trang < 40 từ văn xuôi
+            "same_concept_pages_list": list(rep.same_concept_pages)[:60],
+            "stub_pages_list": list(rep.stub_pages)[:60],
         }
 
     if cmd == "autolink":

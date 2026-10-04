@@ -207,7 +207,7 @@ class TestMCPServer:
                  + "$\\Delta=max(|w|)$.\n")
         (inbox / "paper.md").write_text(paper, encoding="utf-8")
 
-        thin = server.wiki_save("Paper mỏng", "Một trang sơ sài không có số liệu nào.",
+        thin = server.wiki_save("Paper mỏng", "Một trang sơ sài không có số liệu, chỉ nhắc tên.",
                                 sources=["00_Inbox/paper.md"], page_type="concept")
         cov = thin["source_coverage"][0]
         assert cov["thin"] is True and cov["suggested_min_pages"] >= 3

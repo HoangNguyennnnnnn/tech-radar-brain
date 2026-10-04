@@ -5,7 +5,9 @@
 
 from __future__ import annotations
 
+import functools
 import json
+import os
 import re
 from collections.abc import Iterator
 from dataclasses import dataclass
@@ -31,6 +33,11 @@ IGNORED_DIRS = {
 _WIKILINK_RE = re.compile(r"\[\[([^\]|#]+)")
 
 
+@functools.lru_cache(maxsize=131_072)
+def _wikilinks_of(body: str) -> tuple[str, ...]:
+    return tuple(m.strip() for m in _WIKILINK_RE.findall(body))
+
+
 @dataclass
 class Note:
     path: Path
@@ -48,8 +55,9 @@ class Note:
 
     @property
     def wikilinks(self) -> list[str]:
-        """Tên các note được [[liên kết]] trong body."""
-        return [m.strip() for m in _WIKILINK_RE.findall(self.body)]
+        """Tên các note được [[liên kết]] trong body (memo theo thân — lint/search/dream đọc
+        thuộc tính này cho MỌI trang nhiều lần mỗi lượt)."""
+        return list(_wikilinks_of(self.body))
 
 
 class _FastYAMLHandler(frontmatter.default_handlers.YAMLHandler):
@@ -70,9 +78,45 @@ class _FastYAMLHandler(frontmatter.default_handlers.YAMLHandler):
 _FAST_YAML = _FastYAMLHandler()
 
 
-def load_note(path: str | Path) -> Note:
+_NOTE_CACHE: dict[str, tuple[int, int, dict[str, Any], str]] = {}
+_RACY_NS = 2_000_000_000      # sửa trong 2 s gần nhất → KHÔNG tin cache (mtime nhảy nhịp ms)
+
+
+def _copy_meta(meta: dict[str, Any]) -> dict[str, Any]:
+    """Bản sao 2 tầng (dict + list/dict ở giá trị) — đủ cho mọi kiểu sửa meta trong code (gán khoá,
+    `aliases.append`); rẻ hơn nhiều `copy.deepcopy` đệ quy (đo: là phần lớn chi phí đọc cache)."""
+    return {k: (list(v) if isinstance(v, list) else dict(v) if isinstance(v, dict) else v)
+            for k, v in meta.items()}
+
+
+def load_note(path: str | Path, *, stat: os.stat_result | None = None) -> Note:
+    """Đọc note; cache trong tiến trình theo (mtime_ns, size) — chỉ parse YAML file đổi/mới.
+
+    Đo radar-vault: mỗi lượt đọc lại 18,5k note thô + 1,5k trang tốn ~8 s chỉ để parse YAML, dù hầu
+    hết không đổi; MCP server sống lâu nên lần gọi sau gần như miễn phí. Trả BẢN SAO `meta` (có code
+    sửa meta tại chỗ, vd ledger) để không làm bẩn cache; `body` là str bất biến nên dùng chung.
+    ``stat``: kết quả stat có sẵn (từ `os.scandir`) → khỏi gọi stat lần hai.
+    """
+    import time
+
+    p = Path(path)
+    st = stat
+    if st is None:
+        try:
+            st = os.stat(p)
+        except OSError:
+            st = None
+    if st is not None:
+        hit = _NOTE_CACHE.get(str(p))
+        if hit is not None and hit[0] == st.st_mtime_ns and hit[1] == st.st_size:
+            return Note(path=p, meta=_copy_meta(hit[2]), body=hit[3])
     post = frontmatter.load(str(path), handler=_FAST_YAML)
-    return Note(path=Path(path), meta=dict(post.metadata), body=post.content)
+    meta = dict(post.metadata)
+    if st is not None and time.time_ns() - st.st_mtime_ns > _RACY_NS:
+        if len(_NOTE_CACHE) > 200_000:
+            _NOTE_CACHE.clear()
+        _NOTE_CACHE[str(p)] = (st.st_mtime_ns, st.st_size, _copy_meta(meta), post.content)
+    return Note(path=p, meta=meta, body=post.content)
 
 
 def iter_notes(vault: str | Path) -> Iterator[Note]:
@@ -127,12 +171,16 @@ def validate_frontmatter(note: Note) -> list[str]:
     return issues
 
 
+WRITE_GEN = [0]     # đếm lần ghi note trong tiến trình (vô hiệu snapshot đọc của wiki.base)
+
+
 def save_note(note: Note, path: str | Path = None) -> None:
     """Lưu note vào file (cập nhật frontmatter + body).
 
     Giữ THỨ TỰ field như trong `meta` và đặt `type:` lên dòng đầu (quy ước _SCHEMA) — YAML dump
     mặc định sort key sẽ xáo mọi note mỗi lần ghi.
     """
+    WRITE_GEN[0] += 1                 # cửa sổ page_snapshot thấy có ghi → đọc lại trang
     path = Path(path or note.path)
     path.parent.mkdir(parents=True, exist_ok=True)
 

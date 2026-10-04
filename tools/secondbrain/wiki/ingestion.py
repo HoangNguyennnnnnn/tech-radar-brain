@@ -7,11 +7,10 @@ from collections.abc import Callable
 from pathlib import Path
 
 from .. import wiki as _w  # tra qua package → monkeypatch còn hiệu lực
-from ..vault_io import Note, inbox_files, load_note
+from ..vault_io import IGNORED_DIRS, Note, inbox_files, load_note
 from .base import (
     _clip,
     add_fact_pins,
-    all_notes_outside_wiki,
     get_fact_pins,
     iter_wiki_pages,
     log_event,
@@ -29,6 +28,7 @@ from .memory import evolve_neighbors, merge_page, resolve_action
 from .pages import (
     _normalize_wikilinks,
     _strip_leading_frontmatter,
+    batch_index,
     build_link_sanitize_ctx,
     clean_wiki_artifacts,
     pages_with_facts_dump,
@@ -488,6 +488,7 @@ def recompile(
     return out
 
 
+@batch_index
 def recompile_all(
     vault: str | Path,
     *,
@@ -536,6 +537,7 @@ def recompile_all(
     }
 
 
+@batch_index
 def sync_vault(
     vault: str | Path,
     *,
@@ -586,19 +588,22 @@ def sync_vault(
     }
 
 
+@batch_index
 def ingest_folder(
     vault: str | Path, folder: str, *, force: bool = False, verify: bool = True,
     two_phase: bool | None = None,
 ) -> dict:
     """Batch ingest mọi note raw trong 1 thư mục. Bỏ qua nguồn chưa đổi (tiết kiệm token)."""
     target = (Path(vault) / folder).resolve()
-    notes = [n for n in all_notes_outside_wiki(vault) if target in n.path.resolve().parents]
+    # Chỉ duyệt THƯ MỤC ĐÍCH (cũ: parse mọi note thô của vault rồi lọc theo thư mục).
+    paths = sorted(p for p in target.rglob("*.md")
+                   if not any(part in IGNORED_DIRS for part in p.parts))
     results = [
-        ingest(vault, n.path, force=force, verify=verify, two_phase=two_phase)
-        for n in notes
+        ingest(vault, p, force=force, verify=verify, two_phase=two_phase)
+        for p in paths
     ]
     ok = [r for r in results if r.get("action") not in ("failed", "skipped")]
     skipped = [r for r in results if r.get("action") == "skipped"]
     log_event(vault, "ingest", f"batch {folder}", f"{len(ok)} mới, {len(skipped)} bỏ qua")
-    return {"folder": folder, "total": len(notes), "ingested": len(ok),
+    return {"folder": folder, "total": len(paths), "ingested": len(ok),
             "skipped": len(skipped), "results": results}

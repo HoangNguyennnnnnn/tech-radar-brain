@@ -19,6 +19,7 @@ from .base import (
     iter_wiki_pages,
     locked_write,
     log_event,
+    read_snapshot,
     sibling_vaults,
     wiki_dir,
 )
@@ -219,10 +220,33 @@ def provenance_guard(
                     f"hai cho cùng paper: cập nhật [[{live[key]}]], hoặc tách KHÁI NIỆM CON với "
                     "tên riêng (không lấy tiêu đề paper làm tên/alias/H1)."),
                     "reason": "same_paper", "existing": live[key]}
+    if is_new and not exempt:
+        from .text import STUB_WORDS, concept_core, prose_word_count
+
+        # 4) TRANG VỎ: tạo từ nguồn thô mà gần như không có văn xuôi (di sản kiểu này: 'Online
+        #    WiCER' chỉ còn mục lục link, 'Redis' rỗng) → nguồn bị bỏ sót gần hết. Chỉ chặn vỏ
+        #    RỖNG (<10 từ); trang mỏng 10–40 từ (bảng số liệu, mục ngắn tách từ tài liệu) để lint.
+        if has_raw_source and (n := prose_word_count(body)) < STUB_WORDS:
+            return {"error": (
+                f"TRANG VỎ: chỉ {n} từ văn xuôi (< {STUB_WORDS}) dù có nguồn thô. Viết nội dung "
+                "nguồn nói về khái niệm này (định nghĩa, cơ chế, số liệu), hoặc bổ sung vào trang "
+                "có sẵn bằng wiki_update thay vì tạo trang chỉ có tiêu đề + mục lục link."),
+                "reason": "stub", "prose_words": n}
+        # 5) CÙNG KHÁI NIỆM: tên lõi trùng (bỏ hậu tố ngoặc) VÀ chung nguồn với trang đang có —
+        #    đúng 3 ca đã phải gộp tay: MRL ×3, AutoGPT (GitHub Stats…), Probabilistic Models (…).
+        core, mine = concept_core(title), set(_normalize_sources(vault, sources)[0])
+        for p in iter_wiki_pages(vault):
+            if (_is_active(p) and p.title != target and concept_core(p.title) == core
+                    and mine & {str(s) for s in (p.meta.get("sources") or [])}):
+                return {"error": (
+                    f"[[{p.title}]] đã là trang của khái niệm này (cùng tên lõi, cùng nguồn). Cập "
+                    f"nhật [[{p.title}]] (wiki_update) thay vì tạo trang thứ hai."),
+                    "reason": "same_concept", "existing": p.title}
     return None
 
 
 @locked_write
+@read_snapshot          # các guard + resolve_action dùng CHUNG 1 lần đọc trang; ghi → tự đọc lại
 def save_page(
     vault: str | Path, title: str, body: str, *,
     sources: list[str] | None = None, aliases: list[str] | None = None,
@@ -380,6 +404,7 @@ def _novel_blocks(existing_body: str, addition: str, *, contain: float = 0.82) -
 
 
 @locked_write
+@read_snapshot
 def merge_page(
     vault: str | Path,
     title: str,

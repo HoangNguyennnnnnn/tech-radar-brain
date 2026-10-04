@@ -527,16 +527,14 @@ class MCPServer:
 
     def _raw_keyword_search(self, query: str, top_k: int) -> tuple[list[str], list[str]]:
         """Fallback 0-embedding: quét nguồn raw (ngoài _Wiki) bằng keyword overlap."""
-        from . import wiki
+        from .vault_io import load_note
+        from .wiki.rawindex import raw_term_hits
 
         q_terms = {t for t in query.lower().split() if len(t) > 2}
-        scored = []
-        for n in wiki.all_notes_outside_wiki(self.vault_path):
-            overlap = sum(1 for t in q_terms if t in f"{n.title} {n.body}".lower())
-            if overlap:
-                scored.append((n, overlap / max(len(q_terms), 1)))
-        scored.sort(key=lambda x: x[1], reverse=True)
-        top = scored[:top_k]
+        # Đếm từ khớp bằng chỉ mục FTS5 — không đọc toàn bộ note thô mỗi lần gọi.
+        ranked = sorted(raw_term_hits(self.vault_path, q_terms).items(), key=lambda x: x[0])
+        ranked.sort(key=lambda x: x[1], reverse=True)
+        top = [(load_note(p), c / max(len(q_terms), 1)) for p, c in ranked[:top_k]]
         return ([f"# {n.title}\n\n{n.body[:600].strip()}" for n, _ in top],
                 [n.title for n, _ in top])
 

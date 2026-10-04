@@ -44,6 +44,8 @@ dist/
 docs/nightly/            # báo cáo dreaming/lint tự-sinh theo ngày (đã đổi sang docs/nightly-latest.md)
 **/.embcache.json
 **/.linkcache.json
+**/.embcache.sqlite*
+**/.linkcache.sqlite*
 **/.ingest_ledger.json
 **/.error_book.jsonl
 **/.query_stream.jsonl
@@ -105,3 +107,4 @@ vault/.obsidian/plugins/obsidian-local-rest-api/
 .DS_Store
 Thumbs.db
 *.log
+**/_Wiki/_meta/.raw_index.sqlite*

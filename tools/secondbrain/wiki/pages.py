@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import contextlib
 import datetime
 import re
 from collections.abc import Callable, Iterable
@@ -12,7 +13,7 @@ from ..vault_io import Note, load_note, save_note
 from .base import (
     _NAV_TYPES,
     _is_active,
-    all_notes_outside_wiki,
+    corpus_memo,
     index_path,
     iter_wiki_pages,
     locked_write,
@@ -22,9 +23,46 @@ from .base import (
 from .privacy import is_sensitive_note
 from .text import _acronym, _first_prose, _norm_name, _sorted_norm, coverage_label
 
+_DEFERRED: dict[str, list] = {}       # vault → [độ sâu lồng, có lần rebuild bị hoãn]
+
+
+@contextlib.contextmanager
+def defer_index(vault: str | Path):
+    """Trong cửa sổ: mọi `rebuild_index(apply=True)` chỉ đánh dấu, dựng MỘT lần khi thoát.
+
+    Vì sao: `write_page`/`merge_page`/`save_page` dựng lại index.md (đọc mọi trang) ở MỖI lần ghi
+    → lô N trang là O(N²) (ingest thư mục, reground, repair…). Lồng nhau an toàn; lỗi giữa chừng
+    vẫn dựng index cho phần đã ghi."""
+    key = str(Path(vault).resolve())
+    slot = _DEFERRED.setdefault(key, [0, False])
+    slot[0] += 1
+    try:
+        yield
+    finally:
+        slot[0] -= 1
+        if slot[0] == 0:
+            pending = slot[1]
+            _DEFERRED.pop(key, None)
+            if pending:
+                rebuild_index(vault)
+
+
+def batch_index(fn):
+    """Decorator: cả hàm ghi-theo-lô chạy trong `defer_index` (đối số đầu là vault)."""
+    import functools
+
+    @functools.wraps(fn)
+    def wrapper(vault, *args, **kwargs):
+        with defer_index(vault):
+            return fn(vault, *args, **kwargs)
+    return wrapper
+
 
 def rebuild_index(vault: str | Path, *, apply: bool = True) -> str:
     """Sinh lại index.md từ frontmatter trang wiki CÒN HIỆU LỰC, gom theo `type` (bỏ archived)."""
+    if apply and (slot := _DEFERRED.get(str(Path(vault).resolve()))) is not None:
+        slot[1] = True                            # đang trong defer_index → dựng 1 lần khi thoát
+        return ""
     pages = [p for p in iter_wiki_pages(vault) if _is_active(p)]
     by_type: dict[str, list[Note]] = {}
     for p in pages:
@@ -128,8 +166,10 @@ def build_link_sanitize_ctx(
     vault: str | Path, *, extra_titles: Iterable[str] = (),
 ) -> LinkSanitizeCtx:
     """allowed = trang wiki + note raw + tiêu đề batch (peer cùng lần ingest)."""
+    from .rawindex import raw_entries
+
     pages = list(iter_wiki_pages(vault))
-    raws = list(all_notes_outside_wiki(vault))
+    raws = raw_entries(vault)      # bền: không parse lại note thô không đổi (7,75 s ở 18,5k note)
     allowed = {p.title for p in pages} | {n.title for n in raws}
     wiki_titles = {p.title for p in pages}
     for t in extra_titles:
@@ -138,7 +178,7 @@ def build_link_sanitize_ctx(
             wiki_titles.add(t)
     return LinkSanitizeCtx(
         allowed=allowed, alias_map=_alias_map(pages),
-        raw_urls={n.title.casefold(): str(n.meta.get("source") or "").strip() for n in raws},
+        raw_urls={n.title.casefold(): n.source for n in raws},
         wiki_titles=frozenset(wiki_titles),
     )
 
@@ -433,7 +473,9 @@ def check_links(vault: str | Path, body: str) -> dict:
 
     pages = list(iter_wiki_pages(vault))
     wiki_titles = sorted(p.title for p in pages)
-    valid = set(wiki_titles) | {n.title for n in all_notes_outside_wiki(vault)}
+    from .rawindex import raw_entries
+
+    valid = set(wiki_titles) | {n.title for n in raw_entries(vault)}
     amap = _alias_map(pages)        # alias/acronym/ký-hiệu → title: [[AI]] không bị tính broken
 
     def _resolvable(t: str) -> bool:
@@ -475,6 +517,7 @@ class AliasMap(dict):
     names: dict[str, str]
 
 
+@corpus_memo
 def _alias_map(pages: list[Note]) -> AliasMap:
     """norm-variant (title/alias/acronym) → title trang. Khớp link/alias O(1), 0 LLM.
 

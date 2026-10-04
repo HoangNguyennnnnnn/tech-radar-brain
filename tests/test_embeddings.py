@@ -72,3 +72,20 @@ def test_similarity_vectors_use_gemma_sts_prompt_only_for_gemma(monkeypatch):
                             lambda m=model: type("S", (), {"embedding_model": m})())
         emb.similarity_vectors(["câu hỏi"])
         assert seen[-1][0].startswith(emb._STS_PROMPT) is prefixed
+
+
+def test_similar_pairs_matches_pairwise_loop_across_blocks():
+    import random
+
+    from secondbrain import embeddings
+
+    rng = random.Random(3)
+    base = [[rng.gauss(0, 1) for _ in range(16)] for _ in range(5)]
+    vecs = [[x + rng.gauss(0, 0.3) for x in base[i % 5]] for i in range(37)] + [[0.0] * 16]
+    want = [(i, j, embeddings.cosine(vecs[i], vecs[j]))
+            for i in range(len(vecs)) for j in range(i + 1, len(vecs))
+            if embeddings.cosine(vecs[i], vecs[j]) >= 0.8]
+    got = embeddings.similar_pairs(vecs, 0.8, block=7)        # nhiều khối, khối lẻ
+    assert [(i, j) for i, j, _ in got] == [(i, j) for i, j, _ in want]
+    assert all(abs(a[2] - b[2]) < 1e-9 for a, b in zip(got, want, strict=True))
+    assert embeddings.similar_pairs(vecs[:1], 0.5) == []

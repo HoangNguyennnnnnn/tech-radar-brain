@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime
+import functools
 import math
 import re
 from collections import Counter
@@ -49,6 +50,13 @@ def _tok(text: str) -> list[str]:
         if cjk and len(w) >= 2 and _has_cjk(w):
             toks.extend(w[i:i + 2] for i in range(len(w) - 1))
     return toks
+
+
+@functools.lru_cache(maxsize=131_072)
+def _tok_doc(text: str) -> tuple[str, ...]:
+    """`_tok` có memo cho VĂN BẢN TRANG (bất biến tới khi trang đổi): search tách token mọi trang
+    ở MỖI câu hỏi — đo 2.000 trang 0,35 s/câu chỉ cho bước này. Trả tuple, dùng chung."""
+    return tuple(_tok(text))
 
 
 # Recency prior: nửa đời 180 ngày → hôm nay=1.0, ~6 tháng≈0.5, rất cũ→~0. Prior NHẸ (weight nhỏ
@@ -173,13 +181,36 @@ def consolidate_related(body: str) -> str:
     return f"{text}\n\n## Liên quan\n" + "\n".join(items) + "\n"
 
 
-def prose_sentences(text: str) -> set[str]:
+MIN_PAGE_WORDS = 40      # lint: trang khái niệm mỏng cần bổ sung (đo 2026-10-04: 63/432 trang)
+STUB_WORDS = 10          # guard khi lưu: dưới mức này là VỎ RỖNG (tiêu đề + mục lục link)
+
+
+def prose_word_count(body: str) -> int:
+    """Số từ VĂN XUÔI của thân trang: bỏ heading, dòng điều hướng `- [[…]]`, đường kẻ; link
+    `[[x|nhãn]]` tính theo nhãn. Trang chỉ có mục lục link → 0."""
+    body = re.sub(r"(?m)^(#.*|\s*[-*+]\s*\[\[.*|\s*-{3,}\s*)$", "", body)
+    body = _WIKILINK.sub(lambda m: m.group(2) or m.group(1), body)
+    return len(re.findall(r"\w+", body))
+
+
+def concept_core(title: str) -> str:
+    """Tên LÕI của khái niệm: bỏ hậu tố ngoặc cuối + chuẩn hoá — 'Matryoshka Representation Learning
+    (MRL)' ≡ 'Matryoshka Representation Learning'."""
+    return re.sub(r"[\W_]+", " ", re.sub(r"\s*\([^)]*\)\s*$", "", title).casefold()).strip()
+
+
+@functools.lru_cache(maxsize=65_536)
+def prose_sentences(text: str) -> frozenset[str]:
     """Các câu văn xuôi ≥`MIN_SENT_WORDS` từ, đã chuẩn hoá (thường hoá, gộp khoảng trắng, bỏ
     markdown, `[[x|nhãn]]` → nhãn).
 
     BỎ dòng điều hướng `- [[Trang]] — …`: đo thật trên vault, nếu không bỏ thì tên trang dài ≥8 từ
     trong mục `## Liên quan` bị đếm thành "câu trùng" ở hàng chục trang. Câu <8 từ cũng bỏ — tiêu
     đề mục, ô bảng, ký hiệu công thức trùng nhau là bình thường, không phải chép nội dung.
+
+    Memo theo chuỗi thân: guard ghi trang (`content_guard`, `drop_owned_elsewhere`) tách câu của
+    MỌI trang ở MỖI lần lưu; `load_note` trả CÙNG đối tượng str khi trúng cache nên lần sau chỉ là
+    một phép tra băm (hash str đã được Python nhớ sẵn trên đối tượng).
     """
     text = _WIKILINK.sub(lambda m: m.group(2) or m.group(1), _NAV_LINE.sub("", text))
     out: set[str] = set()
@@ -188,7 +219,7 @@ def prose_sentences(text: str) -> set[str]:
         s = " ".join(s.lower().split()).strip(" .,:;")
         if len(_WORD_RE.findall(s)) >= MIN_SENT_WORDS:
             out.add(s)
-    return out
+    return frozenset(out)
 
 
 def sentence_owners(pages: dict[str, str]) -> dict[str, set[str]]:

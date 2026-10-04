@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 from ..vault_io import Note, load_note, save_note
-from .base import meta_dir
+from .base import meta_dir, vault_root
 
 
 def _ingest_ledger(vault: str | Path) -> Path:
@@ -26,10 +26,14 @@ def _ledger_key(vault: str | Path, path: str | Path) -> str:
     ĐÃ nạp hiện 'chưa nạp'. Chuẩn hoá: bỏ tiền tố tên thư mục vault nếu key kiểu repo-relative
     (`vault/00_Inbox/...` → `00_Inbox/...`), tuyệt đối → relative_to(vault).
     """
-    vault_r = Path(vault).resolve()
+    vault_r = vault_root(vault)
     raw = str(path).replace("\\", "/")
     p = Path(raw)
     if p.is_absolute():
+        try:                                   # đa số đã dựng từ gốc đã resolve → khỏi realpath
+            return p.relative_to(vault_r).as_posix()
+        except ValueError:
+            pass
         try:
             return p.resolve().relative_to(vault_r).as_posix()
         except ValueError:
@@ -80,7 +84,7 @@ def _resolve_in_vault(vault: str | Path, path: str | Path) -> Path:
     Tránh ghép đôi: `vault` + `vault/00_Inbox/x.md` → `vault/vault/00_Inbox/...` (ảo) khiến
     is_source_ingested luôn False dù ledger/frontmatter đúng.
     """
-    vault_r = Path(vault).resolve()
+    vault_r = vault_root(vault)
     p = Path(path)
     if p.is_absolute():
         return p.resolve()
@@ -182,7 +186,7 @@ def _resolve_source_cite(vault: str | Path, cite: str) -> Path | None:
     slug = (m.group(1) if m else str(cite)).strip()
     if not slug:
         return None
-    vault_r = Path(vault).resolve()
+    vault_r = vault_root(vault)
     inbox = vault_r / "00_Inbox"
     cand = inbox / f"{Path(slug).name}.md"
     if not cand.exists():

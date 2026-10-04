@@ -103,17 +103,14 @@ def topic_dupes(vault: str | Path, *, threshold: float = 0.85) -> list[dict]:
     except Exception:  # noqa: BLE001
         return []
     out: list[dict] = []
-    for i in range(len(metas)):
-        for j in range(i + 1, len(metas)):
-            s = embeddings.cosine(vecs[i], vecs[j])
-            if s >= threshold:
-                a, b = metas[i], metas[j]
-                keep, drop = (a, b) if (a[2], a[3]) >= (b[2], b[3]) else (b, a)
-                out.append({
-                    "score": round(s, 3),
-                    "keep": keep[1], "keep_stem": keep[0],
-                    "drop": drop[1], "drop_stem": drop[0],
-                })
+    for i, j, s in embeddings.similar_pairs(vecs, threshold):   # numpy theo khối thay O(N²) Python
+        a, b = metas[i], metas[j]
+        keep, drop = (a, b) if (a[2], a[3]) >= (b[2], b[3]) else (b, a)
+        out.append({
+            "score": round(s, 3),
+            "keep": keep[1], "keep_stem": keep[0],
+            "drop": drop[1], "drop_stem": drop[0],
+        })
     out.sort(key=lambda x: x["score"], reverse=True)
     return out
 

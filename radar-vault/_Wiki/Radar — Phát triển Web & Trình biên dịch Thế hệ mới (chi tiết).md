@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-10-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-10-04'
 status: draft
 source_count: 3
 ---
@@ -22,3 +26,6 @@ Các công nghệ biên dịch và tối ưu hóa hiệu năng đang định hì
 - [[2026-10-02_radar_rubysroundhouse|rubys/roundhouse]] · [link](https://github.com/rubys/roundhouse)
 - [[2026-10-01_radar_cloudflarevinext|cloudflare/vinext]] · [link](https://github.com/cloudflare/vinext)
 - [[2026-09-28_radar_vercel-labsscriptc|vercel-labs/scriptc]] · [link](https://github.com/vercel-labs/scriptc)
+
+## Liên quan
+- [[Radar — Phát triển ứng dụng và Trình biên dịch]]

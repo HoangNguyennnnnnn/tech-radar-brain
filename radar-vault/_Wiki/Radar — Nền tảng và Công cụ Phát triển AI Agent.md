@@ -18,20 +18,21 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-10-03'
+updated: 2026-10-04
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
 
-> 📈 Xu hướng · 44 nguồn · 🗓 🔄 Cập nhật 2026-10-03
+> 📈 Xu hướng · 44 nguồn · 🗓 🔄 Cập nhật 2026-10-04
 
 ## Điểm chính
 
-- Pydantic AI và VoltAgent cung cấp các framework TypeScript/Python mạnh mẽ để xây dựng vòng lặp agent có định kiểu (typed agent loops).
-- Các công cụ quản lý và giao diện như Desktop CC GUI, OpenRig, Zeron và StarNet giúp hợp nhất, điều phối nhiều agent (Claude Code, Codex) chạy cục bộ.
-- Cognee mang lại bộ nhớ dài hạn (long-term [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) cho agent thông qua đồ thị tri thức (knowledge graphs).
-- iFixAi hỗ trợ kiểm thử độc lập hiệu năng của agent dựa trên KPI doanh nghiệp chỉ trong 120 giây.
-- AgentENV (AENV) giải quyết bài toán chạy môi trường agent ở quy mô lớn, hỗ trợ huấn luyện RL cho Kimi K3.
+- Pydantic AI ra mắt SDK viết bằng Python hỗ trợ vòng lặp agent có định kiểu (typed agent loop) và tích hợp Logfire để giám sát.
+- VoltAgent cung cấp nền tảng kỹ nghệ [[AI Agent]] mã nguồn mở bằng TypeScript kết hợp bảng điều khiển VoltOps Console.
+- Cognee xây dựng nền tảng bộ nhớ dài hạn (long-term [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) cục bộ cho AI Agent thông qua đồ thị tri thức.
+- AnythingMCP cho phép chuyển đổi bất kỳ API nào (REST, SOAP, SQL...) thành công cụ MCP cho Claude và ChatGPT với 265 cổng kết nối có sẵn.
+- iFixAi cung cấp giải pháp kiểm toán độc lập cho AI Agent dựa trên KPI doanh nghiệp và quy trình vận hành trong vòng dưới 120 giây.
+- OpenRig và [[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn|StarNet]] cung cấp các khung điều phối (harness/rig) để chạy phối hợp nhiều agent (như Claude Code và Codex) trong môi trường cục bộ.
 
 ## Chi tiết
 
@@ -39,15 +40,15 @@ updated: '2026-10-03'
 
 ## Nguồn (44)
 - [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)
-- [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
 - [[2026-10-02_radar_colbymchenrycodegraph|colbymchenry/codegraph]] · [link](https://github.com/colbymchenry/codegraph)
+- [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
 - [[2026-10-01_radar_VoltAgentvoltagent|VoltAgent/voltagent]] · [link](https://github.com/VoltAgent/voltagent)
 - [[2026-09-30_radar_topoteretescognee|topoteretes/cognee]] · [link](https://github.com/topoteretes/cognee)
 - [[2026-09-30_radar_HelpCode-aianythingmcp|HelpCode-ai/anythingmcp]] · [link](https://github.com/HelpCode-ai/anythingmcp)
-- [[2026-09-28_radar_zenbu-labsterminal-browser|zenbu-labs/terminal-browser]] · [link](https://github.com/zenbu-labs/terminal-browser)
-- [[2026-09-27_radar_zhukunpenglinyutongdesktop-cc-|zhukunpenglinyutong/desktop-cc-gui]] · [link](https://github.com/zhukunpenglinyutong/desktop-cc-gui)
 - [[2026-09-27_radar_mvschwarzopenrig|mvschwarz/openrig]] · [link](https://github.com/mvschwarz/openrig)
 - [[2026-09-27_radar_androoAGIstarnet|androoAGI/starnet]] · [link](https://github.com/androoAGI/starnet)
+- [[2026-09-28_radar_zenbu-labsterminal-browser|zenbu-labs/terminal-browser]] · [link](https://github.com/zenbu-labs/terminal-browser)
+- [[2026-09-27_radar_zhukunpenglinyutongdesktop-cc-|zhukunpenglinyutong/desktop-cc-gui]] · [link](https://github.com/zhukunpenglinyutong/desktop-cc-gui)
 - [[2026-09-27_radar_CodeZenoClaude-Code-Usage-Moni|CodeZeno/Claude-Code-Usage-Monitor]] · [link](https://github.com/CodeZeno/Claude-Code-Usage-Monitor)
 - [[2026-09-26_radar_zeronshzeron|zeronsh/zeron]] · [link](https://github.com/zeronsh/zeron)
 - [[2026-09-26_radar_kvcache-aiAgentENV|kvcache-ai/AgentENV]] · [link](https://github.com/kvcache-ai/AgentENV)
@@ -82,8 +83,3 @@ updated: '2026-10-03'
 - [[2026-07-24_radar_agegrpi-web|agegr/pi-web]] · [link](https://github.com/agegr/pi-web)
 - [[2026-07-24_radar_earthtojaketext-to-cad|earthtojake/text-to-cad]] · [link](https://github.com/earthtojake/text-to-cad)
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
-
-## Liên quan
-- [[Radar — Môi trường phát triển và Huấn luyện Agentic]]
-- [[Radar — Môi trường & Công cụ Phát triển AI Agent (Agent Development Environments & (chi tiết)]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]

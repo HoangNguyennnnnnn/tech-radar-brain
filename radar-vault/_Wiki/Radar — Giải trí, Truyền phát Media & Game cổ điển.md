@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Retro Gaming
 - Media Streaming
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-03'
+updated: '2026-10-04'
 ---
 
 # Giải trí, Truyền phát Media & Game cổ điển
@@ -45,6 +45,7 @@ updated: '2026-10-03'
 - [[2026-09-27_radar_Alban1911Rose|Alban1911/Rose]] · [link](https://github.com/Alban1911/Rose)
 
 ## Liên quan
+- [[Radar — Trình giả lập và Trình khởi chạy game cổ điển]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D (chi tiết)]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D]]
 - [[Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng]]

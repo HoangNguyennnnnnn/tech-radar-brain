@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - TensorFold
 - NobodyWho
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-03'
+updated: '2026-10-04'
 ---
 
 # Suy luận LLM Local và Xử lý Dữ liệu Bảo mật
@@ -48,6 +48,7 @@ updated: '2026-10-03'
 - [[2026-09-29_radar_microsoftdata-formulator|microsoft/data-formulator]] · [link](https://github.com/microsoft/data-formulator)
 
 ## Liên quan
+- [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]
 - [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích]]
 - [[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị (chi tiết)]]
 - [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-30
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-30
 ---
 
 # Hệ sinh thái và công cụ hỗ trợ AI Coding Agent — Chi tiết
@@ -23,7 +27,7 @@ Dưới đây là bản tổng hợp tin công nghệ đã được tích hợp 
   - **StarNet** là khung quản lý đa tác nhân (multi-agent harness) sử dụng giao diện pixel-art để mô phỏng trực quan các luồng công việc của agent.
 
 - **Trợ lý lập trình thế hệ mới**:
-  - **Step-Code** của StepFun là trợ lý lập trình chạy trên terminal, tối ưu hóa hiệu suất token và hỗ trợ MCP, Agent Skills. Điểm nổi bật là tính năng tích hợp plugin `steppage` giúp xuất bản thư mục cục bộ thành một trang web tĩnh có thể chia sẻ chỉ bằng một câu lệnh. Công cụ này hỗ trợ phân rã tác vụ dài hạn.
+  - **[[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal|Step-Code]]** của StepFun là trợ lý lập trình chạy trên terminal, tối ưu hóa hiệu suất token và hỗ trợ MCP, Agent Skills. Điểm nổi bật là tính năng tích hợp plugin `steppage` giúp xuất bản thư mục cục bộ thành một trang web tĩnh có thể chia sẻ chỉ bằng một câu lệnh. Công cụ này hỗ trợ phân rã tác vụ dài hạn.
   - **MiMo-Code** của Xiaomi là nhân lõi cho ứng dụng Xiaomi MiMo Desktop Beta. Công cụ này hỗ trợ điều phối thông minh giữa các mô hình tiêu chuẩn và cao cấp, chỉnh sửa chính xác vùng mã nguồn được chọn, kiểm soát chi phí tác vụ dài và đạt tỷ lệ trúng cache (cache hit rate) lên tới 95-99% trong cùng phiên làm việc. Phiên bản Desktop còn hỗ trợ tạo tài liệu đa phương tiện.
   - **terminal-browser** là một trình duyệt thực thụ chạy ngay trong terminal, cho phép các tác nhân AI (như Claude Code) truy cập web, tương tác với các phần tử HTML hoặc xem trước trang web đang chạy trên máy chủ từ xa qua SSH.
 

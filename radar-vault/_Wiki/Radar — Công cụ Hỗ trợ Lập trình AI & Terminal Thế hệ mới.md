@@ -16,7 +16,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-02'
+updated: '2026-10-04'
 ---
 
 # Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới
@@ -28,7 +28,7 @@ updated: '2026-10-02'
 - CodeGraph cung cấp đồ thị tri thức mã nguồn chạy local 100% bằng nhân Rust, giúp tối ưu hóa ngữ cảnh và giảm lượng token tiêu thụ cho các AI Agent.
 - Kaku là terminal macOS tối ưu cho lập trình AI, xây dựng trên WezTerm với cấu hình sẵn phông chữ, chủ đề và các phím tắt Mac quen thuộc.
 - terminal-browser tích hợp một trình duyệt thực tế ngay trong terminal, cho phép các AI Agent như Claude Code truy cập web và xem trước trang HTML.
-- ccgui (Desktop CC GUI) mang lại giao diện đồ họa (Tauri) cho hàng loạt [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] dạng dòng lệnh như Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], [[Radar — Hệ sinh thái AI Agent và Công cụ hỗ trợ lập trình|DeepSeek Harness]].
+- [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal|ccgui]] (Desktop CC GUI) mang lại giao diện đồ họa (Tauri) cho hàng loạt [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] dạng dòng lệnh như Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], [[Radar — Hệ sinh thái AI Agent và Công cụ hỗ trợ lập trình|DeepSeek Harness]].
 - OpenRig hỗ trợ điều phối và quản lý đồng thời nhiều [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] (như Claude Code và Codex) hoạt động như một nhóm thống nhất qua cấu hình YAML.
 - Step Code của Stepfun tối ưu hóa hiệu suất token, hỗ trợ phân tách tác vụ dài hạn qua các subagent song song và tích hợp tính năng xuất bản trang tĩnh StepPage.
 - navi cung cấp công cụ tra cứu phím tắt và câu lệnh tương tác (cheatsheet) trực tiếp trên dòng lệnh bằng fzf hoặc skim.
@@ -53,5 +53,6 @@ updated: '2026-10-02'
 - [[2026-09-26_radar_stepfun-aiStep-Code|stepfun-ai/Step-Code]] · [link](https://github.com/stepfun-ai/Step-Code)
 
 ## Liên quan
+- [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]]
 - [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal (chi tiết)]]
 - [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal]]

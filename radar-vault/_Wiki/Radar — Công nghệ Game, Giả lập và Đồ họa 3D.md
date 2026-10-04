@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-03'
+updated: '2026-10-04'
 ---
 
 # Công nghệ Game, Giả lập và Đồ họa 3D
@@ -42,6 +42,7 @@ updated: '2026-10-03'
 - [[2026-09-25_radar_harry7557558spirula-studio|harry7557558/spirula-studio]] · [link](https://github.com/harry7557558/spirula-studio)
 
 ## Liên quan
+- [[Radar — Trình giả lập và Trình khởi chạy game cổ điển]]
 - [[Radar — Giải trí, Truyền phát Media & Game cổ điển]]
 - [[Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng]]
 - [[Radar — Truyền thông, trò chơi, đồ họa 3D và tài chính (chi tiết)]]

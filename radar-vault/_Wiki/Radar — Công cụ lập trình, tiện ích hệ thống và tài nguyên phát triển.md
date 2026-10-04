@@ -13,7 +13,7 @@ aliases:
 - Dust
 - Alchemy
 - Rift
-updated: '2026-10-03'
+updated: '2026-10-04'
 status: draft
 source_count: 9
 ---
@@ -46,6 +46,7 @@ source_count: 9
 - [[2026-09-25_radar_acsandmannrift|acsandmann/rift]] · [link](https://github.com/acsandmann/rift)
 
 ## Liên quan
+- [[Radar — Công cụ dòng lệnh và Tiện ích hệ thống]]
 - [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]
 - [[Radar — Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao]]
 - [[Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản]]

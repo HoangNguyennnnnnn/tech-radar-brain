@@ -12,7 +12,7 @@ aliases:
 - Roundhouse
 - Scriptc
 - TypeScript Compiler
-updated: '2026-10-03'
+updated: '2026-10-04'
 status: draft
 source_count: 3
 ---
@@ -37,6 +37,7 @@ source_count: 3
 - [[2026-09-28_radar_vercel-labsscriptc|vercel-labs/scriptc]] · [link](https://github.com/vercel-labs/scriptc)
 
 ## Liên quan
+- [[Radar — Phát triển ứng dụng và Trình biên dịch]]
 - [[Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS]]
 - [[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở]]
 - [[Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch]]

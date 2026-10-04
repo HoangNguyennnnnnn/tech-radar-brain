@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-02'
+updated: '2026-10-04'
 status: draft
 source_count: 6
 ---
@@ -29,5 +29,6 @@ source_count: 6
 - [[2026-09-25_radar_westpoint-iomimik|westpoint-io/mimik]] · [link](https://github.com/westpoint-io/mimik)
 
 ## Liên quan
+- [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]]
 - [[Radar — Tài nguyên Học tập và Phát triển Cộng đồng]]
 - [[Radar — Hướng dẫn & Tài liệu học tập]]

@@ -7148,3 +7148,13 @@ trên 161 trang
 
 ## [2026-10-04] autolink | 26 link
 trên 17 trang
+
+## [2026-10-04] dream | 15 weak-tie · 0 nguồn quên · 14 thiếu nguồn
+
+## [2026-10-04] lint | 469 trang
+orphan=0 broken=0 stale=0
+
+## [2026-10-04] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-04] persona | _Persona.md
+→ cập nhật từ 150 trang + 4 note

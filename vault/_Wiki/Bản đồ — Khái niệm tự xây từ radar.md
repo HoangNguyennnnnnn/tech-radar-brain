@@ -21,8 +21,8 @@ source_count: 0
 - [[Enterprise AI]] — Enterprise AI là việc đưa AI vào quy trình nghiệp vụ của tổ chức để giải quyết vấn đề cụ thể (năng suất, chi phí, dự báo); Wikipedia không có bài riêng, khái niệm gần nhất là Industrial AI.
 - [[Gaussian Splatting]] — Gaussian splatting là một kỹ thuật dựng hình thể tích (volume rendering) dùng để hiển thị trực tiếp dữ liệu thể tích mà không cần chuyển đổi sang các nguyên thủy bề mặt hoặc đường thẳng.
 - [[Hugging Face]] — Hugging Face, Inc.
-- [[Học tăng cường]] — Học tăng cường (Reinforcement learning - RL), còn được gọi là lập trình động xấp xỉ, là một trong ba mô hình [[Machine Learning|học máy]] cơ bản.
-- [[LLM Serving]] — Quá trình triển khai và quản lý LLM để xử lý yêu cầu inference hiệu quả thông qua tối ưu hóa hiệu suất, quản lý tài nguyên và cân bằng tải.
+- [[Học tăng cường]] — Học tăng cường (Reinforcement learning - RL), còn được gọi là lập trình động xấp xỉ, là một trong ba mô hình học máy cơ bản.
+- [[LLM Serving]] — LLM serving là vận hành mô hình ngôn ngữ lớn như một dịch vụ nhận nhiều yêu cầu cùng lúc; mục tiêu chính là tăng throughput (giảm chi phí mỗi yêu cầu) mà giữ độ trễ, và nút thắt là bộ nhớ KV cache.
 - [[Multimodal AI]] — Multimodal learning là một nhánh của deep learning tập trung vào việc tích hợp và xử lý nhiều loại dữ liệu đầu vào khác nhau, được gọi là các modalities (ví dụ: văn bản, âm thanh, hình ảnh hoặc…
 - [[NVIDIA]] — Nvidia Corporation là một công ty công nghệ đa quốc gia của Mỹ, có trụ sở chính tại Santa Clara, California.
 - [[Nén mô hình ngôn ngữ lớn]] — Tập hợp các kỹ thuật giảm kích thước và yêu cầu tính toán của LLM nhằm tối ưu hóa hiệu suất, chi phí và khả năng triển khai trên các thiết bị hạn chế.

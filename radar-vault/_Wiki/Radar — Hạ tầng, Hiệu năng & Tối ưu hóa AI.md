@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - InferenceX
 - TensorFold
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-01'
+updated: '2026-10-04'
 ---
 
 # Hạ tầng, Hiệu năng & Tối ưu hóa AI
@@ -41,5 +41,6 @@ updated: '2026-10-01'
 - [[2026-09-26_radar_leejetstable-diffusioncpp|leejet/stable-diffusion.cpp]] · [link](https://github.com/leejet/stable-diffusion.cpp)
 
 ## Liên quan
+- [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]
 - [[Radar — Lõi Học máy & Xử lý Tài liệu]]
 - [[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn]]

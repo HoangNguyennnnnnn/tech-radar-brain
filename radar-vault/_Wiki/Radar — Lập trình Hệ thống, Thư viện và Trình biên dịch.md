@@ -13,7 +13,7 @@ aliases:
 - scriptc
 - Fearless SIMD
 - Reth
-updated: '2026-10-03'
+updated: '2026-10-04'
 status: draft
 source_count: 7
 ---
@@ -46,6 +46,7 @@ source_count: 7
 - [[2026-09-28_radar_vercel-labsscriptc|vercel-labs/scriptc]] · [link](https://github.com/vercel-labs/scriptc)
 
 ## Liên quan
+- [[Radar — Phát triển ứng dụng và Trình biên dịch]]
 - [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]
 - [[Radar — Hệ sinh thái Lập trình Hệ thống & Ngôn ngữ Rust]]
 - [[Radar — Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao]]

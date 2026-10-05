@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-05
-status: draft
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-05
 ---
 
 # Tích hợp Tài chính, Giao dịch & Dữ liệu thị trường — Chi tiết

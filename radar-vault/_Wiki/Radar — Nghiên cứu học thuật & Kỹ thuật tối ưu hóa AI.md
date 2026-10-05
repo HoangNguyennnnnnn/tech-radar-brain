@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Nghiên cứu học thuật
 - Kỹ thuật tối ưu hóa AI
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-17'
+updated: '2026-10-05'
 ---
 
 # Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI
@@ -42,6 +42,7 @@ updated: '2026-07-17'
 - [[2026-07-17_radar_Explaining_Reinforcement_Learn|Explaining Reinforcement Learning Agents via Inductive Logic Programming]] · [link](https://arxiv.org/abs/2607.13655) · 📅 Thu, 16 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]
 - [[Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức (chi tiết)]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)]]
 - [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)]]

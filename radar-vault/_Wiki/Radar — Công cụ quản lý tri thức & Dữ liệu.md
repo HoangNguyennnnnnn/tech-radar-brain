@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - OpenCTI
 - Cognee
 - Data Formulator
 - LangExtract
 - Laya
-updated: '2026-10-01'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-01'
 ---
 
 # Công cụ quản lý tri thức & Dữ liệu
@@ -22,7 +22,7 @@ source_count: 6
 
 ## Điểm chính
 
-- Chuyển dịch từ lưu trữ dữ liệu thô sang "Knowledge Graph" (đồ thị tri thức) để AI có thể truy xuất ngữ cảnh tốt hơn (Cognee, OpenCTI).
+- Chuyển dịch từ lưu trữ dữ liệu thô sang "Knowledge Graph" (đồ thị tri thức) để AI có thể truy xuất ngữ cảnh tốt hơn ([[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cognee]], OpenCTI).
 - **Data Formulator** và **LangExtract** tập trung vào việc trích xuất dữ liệu có cấu trúc từ văn bản phi cấu trúc với độ chính xác cao (source grounding).
 - **Laya** đóng vai trò là "trung tâm thông báo" thông minh, tổng hợp dữ liệu từ nhiều nguồn (Slack, Gmail, Jira) để đưa ra các thẻ hành động (Action Cards).
 

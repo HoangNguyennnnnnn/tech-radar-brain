@@ -18,7 +18,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: 2026-10-04
+updated: '2026-10-05'
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
@@ -27,10 +27,10 @@ updated: 2026-10-04
 
 ## Điểm chính
 
-- Pydantic AI ra mắt SDK viết bằng Python hỗ trợ vòng lặp agent có định kiểu (typed agent loop) và tích hợp Logfire để giám sát.
+- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Pydantic AI]] ra mắt SDK viết bằng Python hỗ trợ vòng lặp agent có định kiểu (typed agent loop) và tích hợp Logfire để giám sát.
 - VoltAgent cung cấp nền tảng kỹ nghệ [[AI Agent]] mã nguồn mở bằng TypeScript kết hợp bảng điều khiển VoltOps Console.
-- Cognee xây dựng nền tảng bộ nhớ dài hạn (long-term [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) cục bộ cho AI Agent thông qua đồ thị tri thức.
-- AnythingMCP cho phép chuyển đổi bất kỳ API nào (REST, SOAP, SQL...) thành công cụ MCP cho Claude và ChatGPT với 265 cổng kết nối có sẵn.
+- Cognee xây dựng nền tảng bộ nhớ dài hạn (long-term [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) cục bộ cho [[AI Agent]] thông qua đồ thị tri thức.
+- [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI|AnythingMCP]] cho phép chuyển đổi bất kỳ API nào (REST, SOAP, SQL...) thành công cụ MCP cho Claude và ChatGPT với 265 cổng kết nối có sẵn.
 - iFixAi cung cấp giải pháp kiểm toán độc lập cho AI Agent dựa trên KPI doanh nghiệp và quy trình vận hành trong vòng dưới 120 giây.
 - OpenRig và [[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn|StarNet]] cung cấp các khung điều phối (harness/rig) để chạy phối hợp nhiều agent (như Claude Code và Codex) trong môi trường cục bộ.
 
@@ -83,3 +83,6 @@ updated: 2026-10-04
 - [[2026-07-24_radar_agegrpi-web|agegr/pi-web]] · [link](https://github.com/agegr/pi-web)
 - [[2026-07-24_radar_earthtojaketext-to-cad|earthtojake/text-to-cad]] · [link](https://github.com/earthtojake/text-to-cad)
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
+
+## Liên quan
+- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

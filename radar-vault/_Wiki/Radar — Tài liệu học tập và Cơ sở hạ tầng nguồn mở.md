@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-04'
+updated: '2026-10-05'
 ---
 
 # Tài liệu học tập và Cơ sở hạ tầng nguồn mở
@@ -24,7 +24,7 @@ updated: '2026-10-04'
 ## Điểm chính
 
 - free-programming-books là một trong những kho lưu trữ phổ biến nhất trên GitHub, cung cấp danh sách sách lập trình miễn phí bằng nhiều ngôn ngữ.
-- CCF-Deadlines hỗ trợ các nhà nghiên cứu theo dõi thời hạn nộp bài (deadlines) của các hội nghị khoa học máy tính trên toàn thế giới.
+- CCF-Deadlines hỗ trợ các nhà nghiên cứu theo dõi thời hạn nộp bài (deadlines) của các hội nghị [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|khoa học máy tính]] trên toàn thế giới.
 - reth (Paradigm) là phiên bản thực thi giao thức [[Radar — Công nghệ Blockchain và Cầu nối phi tập trung|Ethereum]] hiệu năng cao, dạng mô-đun viết bằng Rust.
 - kubernetes-the-hard-way cung cấp tài liệu hướng dẫn từng bước thiết lập cụm Kubernetes thủ công để hiểu sâu kiến trúc hệ thống.
 - up (人生进阶指南) của tác giả Han Xiankai là tài liệu hướng dẫn học tập suốt đời và cộng tác với AI trong kỷ nguyên mới.
@@ -44,6 +44,7 @@ updated: '2026-10-04'
 - [[2026-09-27_radar_kelseyhightowerkubernetes-the-|kelseyhightower/kubernetes-the-hard-way]] · [link](https://github.com/kelseyhightower/kubernetes-the-hard-way)
 
 ## Liên quan
+- [[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]]
 - [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở (chi tiết)]]
 - [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở]]
 - [[Radar — Tài nguyên Học tập và Phát triển Cộng đồng]]

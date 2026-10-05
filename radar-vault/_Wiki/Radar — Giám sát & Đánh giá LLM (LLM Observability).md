@@ -5,7 +5,7 @@ aliases:
 - LLM Observability
 - AI Agent Tracing
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

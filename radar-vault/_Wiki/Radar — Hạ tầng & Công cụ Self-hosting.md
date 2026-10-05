@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - umbrelOS
 - OpenBao
@@ -13,7 +12,8 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-01'
+type: note
+updated: '2026-10-05'
 ---
 
 # Hạ tầng & Công cụ Self-hosting
@@ -22,7 +22,7 @@ updated: '2026-10-01'
 
 ## Điểm chính
 
-- Nhu cầu tự chủ dữ liệu (local-first) tăng cao với các hệ điều hành server tại gia như umbrelOS 2.0.
+- Nhu cầu tự chủ dữ liệu (local-first) tăng cao với các hệ điều hành server tại gia như [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình|umbrelOS 2.0]].
 - Các giải pháp quản lý hạ tầng đơn giản hóa: Nginx Proxy Manager (reverse proxy), OpenBao (quản lý bí mật), và Alchemy (Infrastructure-as-Effects).
 - Ứng dụng AI vào quản lý tài chính cá nhân ([[Radar — AI trong Tài chính và Đầu tư|PanWatch]]) và dữ liệu mạng xã hội (wx-cli) ngay trên thiết bị cá nhân.
 
@@ -41,6 +41,7 @@ updated: '2026-10-01'
 - [[2026-09-22_radar_pandorafuturewx-cli|pandorafuture/wx-cli]] · [link](https://github.com/pandorafuture/wx-cli)
 
 ## Liên quan
+- [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]]
 - [[Radar — Công cụ Self-hosted & Tiện ích hệ thống]]
 - [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]
 - [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống]]

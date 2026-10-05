@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - touchHLE
 - Exodium
@@ -12,9 +6,15 @@ aliases:
 - Pyxel
 - Retro Gaming
 - iOS Emulator
-updated: '2026-10-04'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-05'
 ---
 
 # Trình giả lập và Trình khởi chạy game cổ điển
@@ -23,7 +23,7 @@ source_count: 4
 
 ## Điểm chính
 
-- touchHLE là trình giả lập mức cao (HLE) viết bằng Rust, hỗ trợ chạy các ứng dụng và game iOS đời đầu (iOS 2.x đến 4.0.x) trên PC và Android.
+- [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)|touchHLE]] là trình giả lập mức cao (HLE) viết bằng Rust, hỗ trợ chạy các ứng dụng và game iOS đời đầu (iOS 2.x đến 4.0.x) trên PC và Android.
 - Madeira cho phép chạy các tựa game PC Windows x86-64 trên thiết bị iOS chưa jailbreak thông qua sự kết hợp của FEX-Emu, Wine và DXMT.
 - Exodium là trình khởi chạy trò chơi cổ điển đa nền tảng dựa trên bộ sưu tập eXoDOS, hỗ trợ tải và chơi game DOS, Windows 3.x/9x.
 - Pyxel là một game engine mã nguồn mở gọn nhẹ dành cho Python để phát triển các trò chơi phong cách retro (pixel-art).
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-09-27_radar_kitaopyxel|kitao/pyxel]] · [link](https://github.com/kitao/pyxel)
 
 ## Liên quan
+- [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D (chi tiết)]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D]]
 - [[Radar — Giải trí, Truyền phát Media & Game cổ điển]]

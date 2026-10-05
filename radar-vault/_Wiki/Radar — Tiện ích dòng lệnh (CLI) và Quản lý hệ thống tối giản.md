@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CLI
 - Submarine
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-04'
+updated: '2026-10-05'
 ---
 
 # Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản
@@ -42,6 +42,7 @@ updated: '2026-10-04'
 - [[2026-09-25_radar_mesamirhMovieBox-Tui|mesamirh/MovieBox-Tui]] · [link](https://github.com/mesamirh/MovieBox-Tui)
 
 ## Liên quan
+- [[Radar — Công cụ dòng lệnh, Tiện ích mạng & Tải xuống (CLI & Network Utilities)]]
 - [[Radar — Công cụ dòng lệnh và Tiện ích hệ thống]]
 - [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]
 - [[Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển (chi tiết)]]

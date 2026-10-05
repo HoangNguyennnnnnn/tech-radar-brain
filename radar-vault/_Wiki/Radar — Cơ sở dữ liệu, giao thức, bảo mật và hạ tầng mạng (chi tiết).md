@@ -27,7 +27,7 @@ updated: 2026-09-29
   - **Nginx Proxy Manager** cung cấp giao diện quản trị trực quan dựa trên Docker để quản lý các máy chủ proxy ngược Nginx, hỗ trợ cấp chứng chỉ SSL miễn phí qua Let's Encrypt và thiết lập danh sách kiểm soát truy cập (Access Lists).
 - **Hạ tầng mạng và hệ điều hành**:
   - **Reth** (Rust Ethereum) là client lớp thực thi Ethereum tập trung vào tính mô-đun, hiệu suất và sự thân thiện với nhà phát triển. Dự án do Paradigm dẫn dắt và tương thích với tất cả các triển khai lớp đồng thuận (Consensus Layer) hỗ trợ Engine API.
-  - **umbrelOS 2.0** (dự kiến phát hành bản ổn định vào ngày 22/09/2026) là hệ điều hành máy chủ gia đình trực quan, cho phép người dùng tự lưu trữ hơn 300 ứng dụng từ Umbrel App Store trên các phần cứng Intel/AMD, Raspberry Pi 5 hoặc máy ảo để giữ toàn quyền kiểm soát dữ liệu cá nhân.
+  - **[[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình|umbrelOS 2.0]]** (dự kiến phát hành bản ổn định vào ngày 22/09/2026) là hệ điều hành máy chủ gia đình trực quan, cho phép người dùng tự lưu trữ hơn 300 ứng dụng từ Umbrel App Store trên các phần cứng Intel/AMD, Raspberry Pi 5 hoặc máy ảo để giữ toàn quyền kiểm soát dữ liệu cá nhân.
   - **Kubernetes The Hard Way** của Kelsey Hightower là tài liệu hướng dẫn từng bước thiết lập thủ công một cụm Kubernetes (sử dụng k8s v1.32.x, containerd v2.1.x, etcd v3.6.x) trên các máy ảo ARM64 hoặc AMD64 nhằm mục đích giáo dục và hiểu sâu về kiến trúc hệ thống.
   - Thư viện **tokenizers** của [[Hugging Face]] đang tiến tới phiên bản v1.0.0.rc.0, tối ưu hóa hiệu suất xử lý ngôn ngữ tự nhiên trên mọi phần cứng và chuẩn bị đưa lại toàn bộ API Python tương thích với thư viện `transformers`.
 

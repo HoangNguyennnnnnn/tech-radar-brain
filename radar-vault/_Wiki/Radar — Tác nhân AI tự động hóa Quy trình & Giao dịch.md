@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CloddsBot
 - Prime Agent
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-14'
+updated: '2026-10-05'
 ---
 
 # Tác nhân AI tự động hóa Quy trình & Giao dịch
@@ -44,6 +44,7 @@ updated: '2026-09-14'
 - [[2026-09-10_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 
 ## Liên quan
+- [[Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)]]
 - [[Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)]]
 - [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán (chi tiết)]]
 - [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]]

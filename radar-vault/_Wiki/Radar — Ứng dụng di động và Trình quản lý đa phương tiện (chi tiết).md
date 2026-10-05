@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-05'
 status: draft
 source_count: 5
 ---
@@ -21,3 +25,6 @@ source_count: 5
 - [[2026-09-26_radar_julyx10lap|julyx10/lap]] · [link](https://github.com/julyx10/lap)
 - [[2026-09-26_radar_FxEmbedFxEmbed|FxEmbed/FxEmbed]] · [link](https://github.com/FxEmbed/FxEmbed)
 - [[2026-09-25_radar_mesamirhMovieBox-Tui|mesamirh/MovieBox-Tui]] · [link](https://github.com/mesamirh/MovieBox-Tui)
+
+## Liên quan
+- [[Radar — Đồ họa, Phân tích dữ liệu & Đa phương tiện (Graphics, Data & Media)]]

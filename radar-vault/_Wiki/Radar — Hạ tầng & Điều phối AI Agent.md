@@ -7,7 +7,7 @@ aliases:
 - Paperclip
 - Open Brain
 source_count: 9
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

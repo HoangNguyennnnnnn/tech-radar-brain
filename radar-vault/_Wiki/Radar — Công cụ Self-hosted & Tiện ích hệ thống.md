@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - umbrelOS
 - Nginx Proxy Manager
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-01'
+updated: '2026-10-05'
 ---
 
 # Công cụ Self-hosted & Tiện ích hệ thống
@@ -49,6 +49,7 @@ updated: '2026-10-01'
 - [[2026-09-28_radar_actionsrunner-images|actions/runner-images]] · [link](https://github.com/actions/runner-images)
 
 ## Liên quan
+- [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]]
 - [[Radar — Hạ tầng & Công cụ Self-hosting]]
 - [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân (chi tiết)]]
 - [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]

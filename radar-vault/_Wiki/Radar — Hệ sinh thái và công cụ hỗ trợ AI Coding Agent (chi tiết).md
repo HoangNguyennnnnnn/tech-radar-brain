@@ -38,7 +38,7 @@ Dưới đây là bản tổng hợp tin công nghệ đã được tích hợp 
   - Plugin **Spotify Portal AI** (hay **portal-ai-plugins**) mang các quy trình của Portal CLI vào Claude Code, Codex và Cursor, cho phép tác nhân AI tìm kiếm danh mục phần mềm, chạy chẩn đoán hệ thống và kích hoạt các hành động Portal an toàn.
 
 - **Kết nối và Truy vấn mã nguồn**:
-  - **anythingmcp** cho phép chuyển đổi bất kỳ API REST, SOAP, GraphQL hoặc SQL nào thành công cụ MCP cho Claude và ChatGPT với hơn 265 cổng kết nối có sẵn.
+  - **[[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI|anythingmcp]]** cho phép chuyển đổi bất kỳ API REST, SOAP, GraphQL hoặc SQL nào thành công cụ MCP cho Claude và ChatGPT với hơn 265 cổng kết nối có sẵn.
   - **codebase-memory-mcp** sử dụng phân tích AST (tree-sitter) để lập chỉ mục toàn bộ kho mã nguồn thành đồ thị tri thức chỉ trong vài mili giây, giúp giảm 99% lượng token tiêu thụ khi truy vấn cấu trúc code.
 
 ## Nguồn (14)

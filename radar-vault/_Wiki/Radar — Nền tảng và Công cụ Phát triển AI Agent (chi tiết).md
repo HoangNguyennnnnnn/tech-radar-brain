@@ -29,7 +29,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **[[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]]** (5): "Agent Operating System" mã nguồn mở, tập trung vào các agent tự động hoạt động 24/7.
 - **Agent-Native** (54): Framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp.
 - **[[Radar — Nền tảng và Công cụ Phát triển AI Agent|Pydantic AI]]**: SDK Python hỗ trợ định kiểu toàn diện (typed end-to-end) cho agent và xây dựng vòng lặp agent hướng kiểu (typed agent loop), tích hợp tạo ảnh, xử lý giọng nói, nhúng (embeddings), Pydantic Graph (luồng kiểm soát), Pydantic Evals (kiểm thử), cùng Pydantic Logfire (tích hợp sẵn khả năng quan sát) và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Pydantic AI]] Gateway để giám sát chi phí thời gian thực.
-- **VoltAgent**: Nền tảng kỹ nghệ [[AI Agent]] mã nguồn mở gồm Framework TypeScript ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], RAG, Guardrails, MCP, Voice, Workflow) và VoltOps Console để giám sát, đánh giá và triển khai agent trong sản xuất, hỗ trợ hệ thống đa agent với agent giám sát (supervisor).
+- **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|VoltAgent]]**: Nền tảng kỹ nghệ [[AI Agent]] mã nguồn mở gồm Framework TypeScript ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], RAG, Guardrails, MCP, Voice, Workflow) và VoltOps Console để giám sát, đánh giá và triển khai agent trong sản xuất, hỗ trợ hệ thống đa agent với agent giám sát (supervisor).
 - **[[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|AstrBot]]** (22): Framework phát triển [[AI Agent]] đa năng, tích hợp nhiều nền tảng IM, LLM và plugin, hỗ trợ sandbox thực thi code an toàn.
 - **Desktop CC GUI**: Cung cấp giao diện đồ họa trực quan thay thế cho dòng lệnh terminal truyền thống, hiển thị trực quan các bước suy nghĩ (thinking traces) và lượt gọi công cụ (tool calls).
 
@@ -45,7 +45,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **LibreChat** (17): Bản sao ChatGPT nâng cao với nhiều tính năng agentic.
 - **ZeroClaw** (30): Trợ lý AI cá nhân tự động, triển khai linh hoạt.
 - **Cognee**: Nền tảng bộ nhớ AI mã nguồn mở, cung cấp giải pháp lưu trữ bộ nhớ dài hạn cục bộ miễn phí bằng cách chuyển đổi tài liệu, mã nguồn và hội thoại thành đồ thị tri thức tự lưu trữ, chạy cục bộ trên CPU thông qua các mô hình nhỏ miễn phí không cần khóa API.
-- **AnythingMCP**: Máy chủ và cổng kết nối MCP tự lưu trữ không cần code, giúp chuyển đổi nhanh chóng bất kỳ API (REST, SOAP, GraphQL, SQL...) thành công cụ tương thích với giao thức MCP của Claude, ChatGPT, Copilot; tích hợp sẵn 265 cổng kết nối và hỗ trợ kết nối trực tiếp với các hệ thống ERP lớn như SAP S/4HANA, Odoo, WooCommerce.
+- **[[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI|AnythingMCP]]**: Máy chủ và cổng kết nối MCP tự lưu trữ không cần code, giúp chuyển đổi nhanh chóng bất kỳ API (REST, SOAP, GraphQL, SQL...) thành công cụ tương thích với giao thức MCP của Claude, ChatGPT, Copilot; tích hợp sẵn 265 cổng kết nối và hỗ trợ kết nối trực tiếp với các hệ thống ERP lớn như SAP S/4HANA, Odoo, WooCommerce.
 - **TencentDB-Agent-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]]** (41): Tạo "bộ nhớ" cho nhóm [[AI Agent]], biến tài liệu và mã nguồn thành tài sản tái sử dụng.
 - **CodeGraph**: Cung cấp đồ thị tri thức mã nguồn được lập chỉ mục trước (pre-indexed) hoàn toàn cục bộ, giúp giảm lượng token tiêu thụ và số lượng cuộc gọi công cụ cho các [[AI Agent]] phổ biến.
 

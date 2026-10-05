@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-10-04
+# Nightly Dreaming — 2026-10-05
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -45,7 +45,8 @@ Lint wiki: 469 trang
   Broken link [[...]]: 0
   Stale (updated cũ): 0
   Thiếu frontmatter type/updated: 0
-  Thiếu cross-ref (nhắc tên, chưa link): 0
+  Thiếu cross-ref (nhắc tên, chưa link): 1
+    - Bản đồ — Khái niệm tự xây từ radar nhắc 'KV Cache' → nên [[KV Cache]]
   Khái niệm nên có trang riêng: 0
   Write-back chưa review (LLM tự viết, status=draft): 0
   Nguồn không truy được (URL chưa capture → provenance đáng ngờ): 1
@@ -87,11 +88,29 @@ gãy): 0
 · 16 · 2 · 32…)
     - Cấu hình và Siêu tham số Huấn luyện iMF (11 số: 0.9 · 0.95 · 0.0001 · 0.0 
 · 0.9999…)
+  Trang CÙNG KHÁI NIỆM (tên lõi trùng + chung nguồn → sb wiki merge): 0
+  Trang MỎNG (< 40 từ văn xuôi — bổ sung từ nguồn hoặc gộp vào trang anh em): 63
+    - Bases plugin (24 từ)
+    - BatchWiCER and Academic References (0 từ)
+    - Buffer Tokens (19 từ)
+    - Bối cảnh và Nền tảng Kỹ thuật giảm Ảo giác LLM (33 từ)
+    - Cursor (Plan Mode) (27 từ)
+    - Các Mô hình Quỹ đạo và Dòng chảy Sinh ra Khác (22 từ)
+    - Các thế hệ phát triển RAG (SOTA) (25 từ)
+    - Dataview (18 từ)
+    - Disposable LoRA module (21 từ)
+    - Experimental Results and Scoring Performance of Context Compression (15 
+từ)
+    - Experimental Results and Scoring Performance (0 từ)
+    - FalkorDB (22 từ)
+    - Financial and Wikipedia Evaluation Datasets (0 từ)
+    - Flow Matching (24 từ)
+    - Gemini vs. Genkit JSON Parsing (25 từ)
 ✓ Layer-1: reindex + đóng 0 lỗi.
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-10-04 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-10-05 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |
@@ -111,6 +130,6 @@ https://huggingface.co/datasets/tekni |
 - Trích nguồn đúng dạng [] hoặc URL đầy đủ ĐÃ capture; không để ref rỗng/sai.
 
 File lạ ở _Wiki/: 0 · thiếu source_count: 0 · aliases gộp thêm: 0 · thân cần 
-dọn: 0 · stub radar đồng bộ: 0 · danh mục khái niệm: dựng lại · thiếu summary: 2
-(bỏ 0 trang nhạy cảm) · chưa rà alias: 0
+dọn: 0 · stub radar đồng bộ: 0 · danh mục khái niệm: ổn · thiếu summary: 2 (bỏ 0
+trang nhạy cảm) · chưa rà alias: 0
 ✓ Sửa 0 trang · gỡ 0 file lạ · reindex.

@@ -1,21 +1,36 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["ARES", "RedAmon", "OpenCTI", "OpenBao", "wifit3", "GhostTrack", "Red Teaming", "Cyber Threat Intelligence", "Wifit3", "OSINT"]
-updated: 2026-10-04
-status: draft
+aliases:
+- ARES
+- RedAmon
+- OpenCTI
+- OpenBao
+- wifit3
+- GhostTrack
+- Red Teaming
+- Cyber Threat Intelligence
+- Wifit3
+- OSINT
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-10-05
 ---
 
 # An ninh mạng và Kiểm thử Bảo mật
 
-> 📈 Xu hướng · 6 nguồn · 🗓 🔄 Cập nhật 2026-10-04
+> 📄 Thông tin · 6 nguồn · 🗓 🔄 Cập nhật 2026-10-05
 
 ## Điểm chính
 
-- redamon là khung thử nghiệm bảo mật (red team) tự động bằng AI, giải quyết thành công 97.1% bài kiểm tra bảo mật web XBOW ở chế độ black-box.
-- ARES là nền tảng điều phối red team tự động hướng vận hành, tích hợp 66 mô đun thực thi chủ động và cơ chế kiểm soát OPSEC.
-- OpenCTI là nền tảng mã nguồn mở quản lý tri thức về mối đe dọa an ninh mạng dựa trên tiêu chuẩn STIX2.
+- Xu hướng tự động hóa hoàn toàn các chiến dịch tấn công thử nghiệm ([[Radar — Bảo mật hệ thống và Đánh giá an ninh AI|Red Teaming]]) và đánh giá an ninh mạng bằng AI Agent.
+- RedAmon giải quyết thành công 97.1% (101/104) các bài kiểm tra bảo mật web của [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] XBOW mà không cần sự can thiệp của con người.
+- Nền tảng ARES kết hợp khả năng điều phối của con người với tự động hóa red-team, tích hợp các biện pháp kiểm soát OPSEC và cô lập lỗi.
+- OpenCTI tiếp tục là nền tảng quản lý tri thức về mối đe dọa an ninh mạng (Cyber Threat Intelligence) mã nguồn mở hàng đầu dựa trên tiêu chuẩn STIX2.
 
 ## Chi tiết
 
@@ -23,8 +38,8 @@ source_count: 6
 
 ## Nguồn (6)
 - [[2026-10-02_radar_MafifriziARES|Mafifrizi/ARES]] · [link](https://github.com/Mafifrizi/ARES)
+- [[2026-10-02_radar_HunxBytsGhostTrack|HunxByts/GhostTrack]] · [link](https://github.com/HunxByts/GhostTrack)
 - [[2026-10-01_radar_OpenCTI-Platformopencti|OpenCTI-Platform/opencti]] · [link](https://github.com/OpenCTI-Platform/opencti)
 - [[2026-09-30_radar_samugit83redamon|samugit83/redamon]] · [link](https://github.com/samugit83/redamon)
-- [[2026-10-02_radar_HunxBytsGhostTrack|HunxByts/GhostTrack]] · [link](https://github.com/HunxByts/GhostTrack)
 - [[2026-09-27_radar_derv82wifit3|derv82/wifit3]] · [link](https://github.com/derv82/wifit3)
 - [[2026-09-27_radar_openbaoopenbao|openbao/openbao]] · [link](https://github.com/openbao/openbao)

@@ -11,7 +11,7 @@ aliases:
 - Lap
 - FxEmbed
 - MovieBox-Tui
-updated: '2026-09-30'
+updated: '2026-10-05'
 status: draft
 source_count: 5
 ---
@@ -39,6 +39,7 @@ source_count: 5
 - [[2026-09-25_radar_mesamirhMovieBox-Tui|mesamirh/MovieBox-Tui]] · [link](https://github.com/mesamirh/MovieBox-Tui)
 
 ## Liên quan
+- [[Radar — Đồ họa, Phân tích dữ liệu & Đa phương tiện (Graphics, Data & Media)]]
 - [[Radar — Giải trí, Truyền thông và Game]]
 - [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media]]
 - [[Radar — Giải trí, Truyền thông và Game (chi tiết)]]

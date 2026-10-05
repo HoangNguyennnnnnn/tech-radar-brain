@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-03'
+updated: '2026-10-05'
 status: draft
 source_count: 6
 ---
@@ -29,4 +29,5 @@ source_count: 6
 - [[2026-09-25_radar_mesamirhMovieBox-Tui|mesamirh/MovieBox-Tui]] · [link](https://github.com/mesamirh/MovieBox-Tui)
 
 ## Liên quan
+- [[Radar — Công cụ dòng lệnh, Tiện ích mạng & Tải xuống (CLI & Network Utilities)]]
 - [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]

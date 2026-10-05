@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Code
 - Agentic Workflow
@@ -16,6 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-03'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-10-03'
 
 ## Điểm chính
 
-- Sự bùng nổ của các nền tảng "Agent Engineering" (VoltAgent, OpenRig, Zeron) giúp quản lý đa tác nhân (multi-agent) và điều phối công việc lập trình.
+- Sự bùng nổ của các nền tảng "Agent Engineering" ([[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|VoltAgent]], OpenRig, Zeron) giúp quản lý đa tác nhân (multi-agent) và điều phối công việc lập trình.
 - Các công cụ hỗ trợ trực quan hóa (GUI) cho AI Coding (Desktop CC GUI, [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|Kaku]]) đang thay thế dần giao diện dòng lệnh thuần túy.
 - Xu hướng "Local-first" (AgenticSeek, Starnet) cho phép chạy tác nhân AI cục bộ, đảm bảo quyền riêng tư và không phụ thuộc vào phí API đám mây.
 - Các thư viện kỹ năng ([[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]) mở rộng khả năng thực thi của AI trong các tác vụ chuyên biệt từ C-level đến DevOps.

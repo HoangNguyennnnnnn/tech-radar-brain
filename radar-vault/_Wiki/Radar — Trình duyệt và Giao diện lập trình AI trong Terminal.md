@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-05'
+updated: '2026-10-06'
 ---
 
 # Trình duyệt và Giao diện lập trình AI trong Terminal
@@ -39,6 +39,7 @@ updated: '2026-10-05'
 - [[2026-09-26_radar_stepfun-aiStep-Code|stepfun-ai/Step-Code]] · [link](https://github.com/stepfun-ai/Step-Code)
 
 ## Liên quan
+- [[Radar — Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI]]
 - [[Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)]]
 - [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]
 - [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]

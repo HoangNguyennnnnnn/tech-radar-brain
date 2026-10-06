@@ -28,7 +28,7 @@ updated: '2026-10-04'
 - Kaku là một terminal macOS tốc độ cao dựa trên WezTerm, được cấu hình sẵn tối ưu cho các tác vụ lập trình cùng AI.
 - Submarine là client SSH & SFTP hiện đại viết bằng Rust và Tauri, hỗ trợ quản lý máy chủ, chuyển tiếp cổng và đồng bộ hóa mã hóa đầu-cuối.
 - Data Formulator của Microsoft cung cấp không gian làm việc trực quan kết hợp AI để phân tích và vẽ biểu đồ dữ liệu thông qua các luồng (Data Threads).
-- Các tài liệu học tập chất lượng cao như "Kubernetes The Hard Way", "[[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)|Coursebook]]" (lập trình hệ thống của UIUC) và kho lưu trữ "Free Programming Books" được cung cấp hoàn toàn miễn phí.
+- Các tài liệu học tập chất lượng cao như "[[Radar — Tài nguyên Học tập và Phát triển Cộng đồng|Kubernetes The Hard Way]]", "[[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)|Coursebook]]" (lập trình hệ thống của UIUC) và kho lưu trữ "Free Programming Books" được cung cấp hoàn toàn miễn phí.
 - Firebase SDK cho Apple thông báo sẽ ngừng xuất bản lên CocoaPods sau tháng 10/2026, đồng thời ra mắt adapter thử nghiệm cho [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Foundation Models.
 
 ## Chi tiết

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ARES
 - RedAmon
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-10-05
+updated: '2026-10-06'
 ---
 
 # An ninh mạng và Kiểm thử Bảo mật
@@ -43,3 +43,6 @@ updated: 2026-10-05
 - [[2026-09-30_radar_samugit83redamon|samugit83/redamon]] · [link](https://github.com/samugit83/redamon)
 - [[2026-09-27_radar_derv82wifit3|derv82/wifit3]] · [link](https://github.com/derv82/wifit3)
 - [[2026-09-27_radar_openbaoopenbao|openbao/openbao]] · [link](https://github.com/openbao/openbao)
+
+## Liên quan
+- [[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]]

@@ -4108,3 +4108,38 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 688 gray
 
 ## [2026-10-05] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-06] radar | 9 note
+→ mode=llm · 0 cập nhật · 13 archived
+
+## [2026-10-06] evolve | Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent
+→ nối Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI, Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent, Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent (chi tiết)
+
+## [2026-10-06] evolve | Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent
+→ nối Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms), Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Mô hình hóa và Tối ưu hóa suy luận AI
+
+## [2026-10-06] evolve | Radar — Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI
+→ nối Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới, Radar — Trình duyệt và Giao diện lập trình AI trong Terminal, Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)
+
+## [2026-10-06] evolve | Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu
+→ nối Radar — An ninh mạng và Kiểm thử Bảo mật, Radar — An ninh mạng và Kiểm thử Bảo mật (chi tiết)
+
+## [2026-10-06] evolve | Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống
+→ nối Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống, Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình, Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân
+
+## [2026-10-06] evolve | Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu
+→ nối Radar — Phát triển ứng dụng và Trình biên dịch, Radar — Phát triển Web & Trình biên dịch Thế hệ mới, Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks &
+
+## [2026-10-06] evolve | Radar — Giả lập, Trò chơi & Đa phương tiện
+→ nối Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming), Radar — Trình giả lập và Trình khởi chạy game cổ điển, Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming) (chi tiết)
+
+## [2026-10-06] evolve | Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân
+→ nối Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models, Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)
+
+## [2026-10-06] evolve | Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)
+→ nối Radar — Công cụ dòng lệnh, Tiện ích mạng & Tải xuống (CLI & Network Utilities), Radar — Công cụ dòng lệnh và Tiện ích hệ thống, Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản (chi tiết)
+
+## [2026-10-06] link | 32 link / 26 trang
+→ cascade T0/T1 · 703 gray
+
+## [2026-10-06] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - touchHLE
 - Exodium
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-05'
+updated: '2026-10-06'
 ---
 
 # Trình giả lập và Trình khởi chạy game cổ điển
@@ -39,6 +39,7 @@ updated: '2026-10-05'
 - [[2026-09-27_radar_kitaopyxel|kitao/pyxel]] · [link](https://github.com/kitao/pyxel)
 
 ## Liên quan
+- [[Radar — Giả lập, Trò chơi & Đa phương tiện]]
 - [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D (chi tiết)]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D]]

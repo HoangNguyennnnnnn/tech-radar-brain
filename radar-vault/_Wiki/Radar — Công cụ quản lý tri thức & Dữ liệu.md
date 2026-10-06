@@ -22,7 +22,7 @@ updated: '2026-10-01'
 
 ## Điểm chính
 
-- Chuyển dịch từ lưu trữ dữ liệu thô sang "Knowledge Graph" (đồ thị tri thức) để AI có thể truy xuất ngữ cảnh tốt hơn ([[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cognee]], OpenCTI).
+- Chuyển dịch từ [[Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu|lưu trữ dữ liệu]] thô sang "Knowledge Graph" (đồ thị tri thức) để AI có thể truy xuất ngữ cảnh tốt hơn ([[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cognee]], OpenCTI).
 - **Data Formulator** và **LangExtract** tập trung vào việc trích xuất dữ liệu có cấu trúc từ văn bản phi cấu trúc với độ chính xác cao (source grounding).
 - **Laya** đóng vai trò là "trung tâm thông báo" thông minh, tổng hợp dữ liệu từ nhiều nguồn (Slack, Gmail, Jira) để đưa ra các thẻ hành động (Action Cards).
 

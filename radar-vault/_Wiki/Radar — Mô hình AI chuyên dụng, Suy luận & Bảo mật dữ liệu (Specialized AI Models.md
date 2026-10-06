@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-10-05'
+updated: '2026-10-06'
 ---
 
 # Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models
@@ -25,7 +25,7 @@ updated: '2026-10-05'
 
 - Ra mắt Chandra OCR 2 với cải tiến vượt bậc trong việc xử lý bảng biểu phức tạp, công thức toán học và chữ viết tay trên 90+ ngôn ngữ.
 - UniMate (SIGGRAPH Asia 2026) giới thiệu mô hình thống nhất đầu tiên có khả năng tạo hoạt ảnh cho nhiều cấu trúc xương đa dạng (người, thú, côn trùng).
-- InferenceX ra mắt AgentX - bảng [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng|đánh giá hiệu năng]] agent thực tế đầu tiên hỗ trợ ngữ cảnh dài 1 triệu token và hội thoại đa lượt.
+- InferenceX ra mắt [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]] - bảng [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng|đánh giá hiệu năng]] agent thực tế đầu tiên hỗ trợ ngữ cảnh dài 1 triệu token và hội thoại đa lượt.
 - TensorFold tối ưu hóa tốc độ giải mã (decoding) LLM trên Apple Silicon và GPU [[NVIDIA]] thông qua API tương thích OpenAI.
 - rizzo-pii cung cấp giải pháp ẩn danh thông tin cá nhân (PII) cục bộ cho văn bản pháp lý tiếng Ý trước khi gửi lên các LLM đám mây.
 
@@ -42,5 +42,6 @@ updated: '2026-10-05'
 - [[2026-09-30_radar_Rizzo-AI-Academyrizzo-pii|Rizzo-AI-Academy/rizzo-pii]] · [link](https://github.com/Rizzo-AI-Academy/rizzo-pii)
 
 ## Liên quan
+- [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân]]
 - [[Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI]]
 - [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]

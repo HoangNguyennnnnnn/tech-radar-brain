@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - InferenceX
 - TensorFold
@@ -14,7 +13,8 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-10-05'
+type: note
+updated: '2026-10-06'
 ---
 
 # Mô hình hóa và Tối ưu hóa suy luận AI
@@ -23,7 +23,7 @@ updated: '2026-10-05'
 
 ## Điểm chính
 
-- InferenceX ra mắt AgentX, [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] mã nguồn mở đầu tiên hỗ trợ ngữ cảnh dài hơn 1 triệu token và hội thoại nhiều lượt.
+- InferenceX ra mắt [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]], [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] mã nguồn mở đầu tiên hỗ trợ ngữ cảnh dài hơn 1 triệu token và hội thoại nhiều lượt.
 - TensorFold hỗ trợ giải mã mô hình ngôn ngữ lớn (LLM) tốc độ cao trên Apple Silicon (MLX) và GPU [[NVIDIA]] qua API tương thích OpenAI.
 - NobodyWho là công cụ suy luận [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|LLM cục bộ]], đa phương tiện (văn bản, hình ảnh, âm thanh) chạy ngoại tuyến trên nhiều thiết bị.
 - UniMate giới thiệu mô hình thống nhất đầu tiên có khả năng tạo chuyển động (animation) cho nhiều cấu trúc xương (skeleton) đa dạng.
@@ -41,6 +41,7 @@ updated: '2026-10-05'
 - [[2026-09-27_radar_nobodywho-ooonobodywho|nobodywho-ooo/nobodywho]] · [link](https://github.com/nobodywho-ooo/nobodywho)
 
 ## Liên quan
+- [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent]]
 - [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]
 - [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ]]
 - [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]

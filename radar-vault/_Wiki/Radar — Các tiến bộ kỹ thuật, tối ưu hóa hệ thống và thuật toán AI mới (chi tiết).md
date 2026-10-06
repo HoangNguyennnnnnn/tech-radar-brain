@@ -23,7 +23,7 @@ updated: '2026-07-26'
   - *ReTeX*: Khung khôi phục hiệu năng của các chuyên gia tác vụ riêng lẻ từ một mô hình đã hợp nhất (merged model) bằng cách dự đoán các sai lệch tham số dưới dạng biến đổi affine, đạt tỷ lệ khôi phục hơn 95% hiệu năng gốc.
 - **Mô hình thế giới và Agent tự tiến hóa**:
   - *Einstein World Models (EWM)*: Đóng vai trò như một hệ thống lập luận trực quan, cho phép LLM gọi một mô-đun thế giới để tạo ra các đoạn mô phỏng hình ảnh ngắn về các kịch bản giả định, giúp LLM kiểm chứng giả thuyết trực quan trước khi đưa ra kết luận bằng văn bản.
-  - *AgentX*: Hệ thống đa agent tự tiến hóa áp dụng cho các hệ thống gợi ý công nghiệp, tự động hóa toàn bộ chu trình từ lên ý tưởng, viết mã nguồn, triển khai thử nghiệm A/B trực tuyến đến tích lũy tri thức từ thất bại/thành công mà không cần kỹ sư con người can thiệp trực tiếp.
+  - *[[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]]*: Hệ thống đa agent tự tiến hóa áp dụng cho các hệ thống gợi ý công nghiệp, tự động hóa toàn bộ chu trình từ lên ý tưởng, viết mã nguồn, triển khai thử nghiệm A/B trực tuyến đến tích lũy tri thức từ thất bại/thành công mà không cần kỹ sư con người can thiệp trực tiếp.
   - *LiMoDE*: Kiến trúc hỗn hợp chuyên gia động (MoE) hai giai đoạn dành cho robot thao tác liên tục, giúp học kỹ năng mới và chuyển giao tri thức mà không bị quên các kỹ năng đã học trước đó.
 - **AI biên (Edge AI) và IoT**:
   - *Dot-Flik*: Hệ thống giám sát côn trùng phân tán sử dụng thuật toán lọc khung hình dựa trên phân tích mật độ chuyển động tại biên, giảm 60-80% lượng khung hình cần truyền tải và tiết kiệm 22.6% năng lượng trên phần cứng giá rẻ.

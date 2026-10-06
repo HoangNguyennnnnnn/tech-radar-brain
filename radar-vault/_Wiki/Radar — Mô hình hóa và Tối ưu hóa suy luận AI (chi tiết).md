@@ -16,7 +16,7 @@ updated: 2026-10-04
 
 ## Tổng hợp đầy đủ
 
-Các nghiên cứu và công cụ mới đang tập trung tối ưu hóa hiệu năng suy luận (inference) của AI trên các thiết bị phần cứng khác nhau, đồng thời đảm bảo tính riêng tư và khả năng xử lý đa dạng. Nền tảng nghiên cứu suy luận mã nguồn mở InferenceX đã công bố AgentX – benchmark thực tế đầu tiên trên thế giới (giấy phép Apache 2.0) dành cho các tác vụ ngữ cảnh siêu dài (hơn 1 triệu token) và hội thoại nhiều lượt, hỗ trợ đánh giá các mô hình như DeepSeek V4.1 Flash và Qwen3.8-Flash-Next.
+Các nghiên cứu và công cụ mới đang tập trung tối ưu hóa hiệu năng suy luận (inference) của AI trên các thiết bị phần cứng khác nhau, đồng thời đảm bảo tính riêng tư và khả năng xử lý đa dạng. Nền tảng nghiên cứu suy luận mã nguồn mở InferenceX đã công bố [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]] – benchmark thực tế đầu tiên trên thế giới (giấy phép Apache 2.0) dành cho các tác vụ ngữ cảnh siêu dài (hơn 1 triệu token) và hội thoại nhiều lượt, hỗ trợ đánh giá các mô hình như DeepSeek V4.1 Flash và Qwen3.8-Flash-Next.
 
 Về mặt tối ưu hóa phần cứng, TensorFold cung cấp giải pháp phục vụ mô hình văn bản tốc độ cao trên Apple Silicon (sử dụng thư viện MLX) và GPU [[NVIDIA]], hỗ trợ các kỹ thuật như sao chép ngữ cảnh (context copies) và đầu ra dự đoán đa token (MTP) tích hợp sẵn cho các dòng mô hình như Nemotron 3.5 Lightning và Qwen3.8. Đối với các thiết bị biên, NobodyWho là một engine suy luận ngoại tuyến viết bằng Rust (hỗ trợ binding cho Flutter, Python, Kotlin, Swift, React Native) tích hợp llama.cpp và ONNX Runtime, cho phép xử lý đa phương tiện bao gồm cả chuyển đổi văn bản thành giọng nói (Kokoro, Pocket TTS) và nhận dạng giọng nói (Whisper).
 

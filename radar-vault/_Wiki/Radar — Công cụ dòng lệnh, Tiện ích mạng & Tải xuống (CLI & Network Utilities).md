@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - FluxDown
 - yoinks
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-05'
+updated: '2026-10-06'
 ---
 
 # Công cụ dòng lệnh, Tiện ích mạng & Tải xuống (CLI & Network Utilities)
@@ -40,6 +40,7 @@ updated: '2026-10-05'
 - [[2026-09-29_radar_SinaXhpmSubmarine|SinaXhpm/Submarine]] · [link](https://github.com/SinaXhpm/Submarine)
 
 ## Liên quan
+- [[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)]]
 - [[Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản (chi tiết)]]
 - [[Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản]]
 - [[Radar — Công cụ dòng lệnh và Tiện ích hệ thống]]

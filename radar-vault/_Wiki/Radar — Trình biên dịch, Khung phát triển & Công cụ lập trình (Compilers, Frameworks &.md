@@ -13,7 +13,7 @@ aliases:
 - Toasty
 - Reth
 - TensorFlow
-updated: '2026-10-05'
+updated: '2026-10-06'
 status: draft
 source_count: 11
 ---
@@ -48,6 +48,7 @@ source_count: 11
 - [[2026-09-28_radar_actionsrunner-images|actions/runner-images]] · [link](https://github.com/actions/runner-images)
 
 ## Liên quan
+- [[Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu]]
 - [[Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch]]
 - [[Radar — Phát triển ứng dụng và Trình biên dịch]]
 - [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]

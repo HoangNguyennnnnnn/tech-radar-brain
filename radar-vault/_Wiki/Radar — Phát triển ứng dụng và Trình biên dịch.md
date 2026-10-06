@@ -12,7 +12,7 @@ aliases:
 - iced
 - Toasty
 - Firebase iOS SDK
-updated: '2026-10-05'
+updated: '2026-10-06'
 status: draft
 source_count: 7
 ---
@@ -43,6 +43,7 @@ source_count: 7
 - [[2026-09-28_radar_linebenderfearless_simd|linebender/fearless_simd]] · [link](https://github.com/linebender/fearless_simd)
 
 ## Liên quan
+- [[Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu]]
 - [[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks &]]
 - [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới (chi tiết)]]
 - [[Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch]]

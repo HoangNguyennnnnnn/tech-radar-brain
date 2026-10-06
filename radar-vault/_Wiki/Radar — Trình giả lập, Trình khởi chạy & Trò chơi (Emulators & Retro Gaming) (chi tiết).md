@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-05
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-06'
 status: draft
 source_count: 4
 ---
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-10-04_radar_touchHLEtouchHLE|touchHLE/touchHLE]] · [link](https://github.com/touchHLE/touchHLE)
 - [[2026-09-29_radar_tvollstaedtexodium|tvollstaedt/exodium]] · [link](https://github.com/tvollstaedt/exodium)
 - [[2026-09-29_radar_willfaustMadeira|willfaust/Madeira]] · [link](https://github.com/willfaust/Madeira)
+
+## Liên quan
+- [[Radar — Giả lập, Trò chơi & Đa phương tiện]]

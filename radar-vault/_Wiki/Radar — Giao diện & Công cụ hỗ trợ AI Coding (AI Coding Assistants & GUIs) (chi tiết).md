@@ -21,7 +21,7 @@ updated: 2026-10-05
 - **CodeGraph**: Đồ thị tri thức mã nguồn được lập chỉ mục trước, tự động đồng bộ khi mã nguồn thay đổi, hoạt động 100% cục bộ (local). Giúp các [[AI Agent]] (Claude Code, Cursor, Copilot, v.v.) sử dụng ít token hơn và giảm số lượng gọi công cụ (tool calls).
 - **Kaku**: Terminal macOS xây dựng trên WezTerm, được cấu hình sẵn font JetBrains Mono, giao diện sáng/tối tự động, phím tắt Mac và tích hợp AI coding.
 - **terminal-browser**: Trình duyệt web chạy trực tiếp bên trong terminal, cho phép [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] truy cập và tương tác đầy đủ với web, hoặc mở các bản thiết kế HTML ngay trong một khung chia đôi bên cạnh agent.
-- **desktop-cc-gui**: Khách hàng desktop đa công cụ (Tauri 2 + React + Rust) đưa các AI coding CLI (Claude Code, Codex, Kimi, Grok, Pi, DeepSeek Harness, v.v.) vào một giao diện đồ họa duy nhất, hiển thị trực quan luồng suy nghĩ (thinking traces) và lượng token tiêu thụ.
+- **[[Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)|desktop-cc-gui]]**: Khách hàng desktop đa công cụ (Tauri 2 + React + Rust) đưa các AI coding CLI (Claude Code, Codex, Kimi, Grok, Pi, DeepSeek Harness, v.v.) vào một giao diện đồ họa duy nhất, hiển thị trực quan luồng suy nghĩ (thinking traces) và lượng token tiêu thụ.
 
 ## Nguồn (6)
 - [[2026-10-05_radar_minghinmatthewlampi-gui|minghinmatthewlam/pi-gui]] · [link](https://github.com/minghinmatthewlam/pi-gui)

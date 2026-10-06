@@ -27,7 +27,7 @@ updated: '2026-10-01'
 - Sự bùng nổ của các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI Coding Agent]] như Claude Code, Codex, Cursor thúc đẩy sự ra đời của các công cụ quản lý và giám sát chuyên dụng.
 - Xuất hiện các giao diện đồ họa (GUI) đa công cụ như ccgui (Tauri) và hệ thống điều khiển cục bộ như Zeron để quản lý nhiều agent cùng lúc.
 - Các giải pháp bộ nhớ dài hạn (claude-mem) và mở rộng kỹ năng (claude-skills, Humanizer-zh) giúp tối ưu hóa ngữ cảnh và hiệu quả sử dụng token.
-- Giao thức MCP (Model Context Protocol) được ứng dụng mạnh mẽ để kết nối agent với cơ sở dữ liệu và API hệ thống ([[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI|anythingmcp]], codebase-memory-mcp).
+- Giao thức MCP (Model Context Protocol) được ứng dụng mạnh mẽ để kết nối agent với cơ sở dữ liệu và API hệ thống ([[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI|anythingmcp]], [[Radar — Cơ sở dữ liệu, giao thức, bảo mật và hạ tầng mạng|codebase-memory]]-mcp).
 - Các hãng công nghệ lớn như Xiaomi ([[Radar — Hệ sinh thái Agent Lập trình & Trợ lý Code|MiMo Code]]) và Stepfun ([[Radar — Hệ sinh thái Agent Lập trình & Trợ lý Code|Step Code]]) ra mắt các trợ lý lập trình [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]]-native tự phát triển.
 
 ## Chi tiết

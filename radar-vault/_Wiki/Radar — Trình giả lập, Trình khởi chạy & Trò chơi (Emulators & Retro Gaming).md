@@ -10,7 +10,7 @@ aliases:
 - touchHLE
 - Exodium
 - Madeira
-updated: '2026-10-05'
+updated: '2026-10-06'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-09-29_radar_willfaustMadeira|willfaust/Madeira]] · [link](https://github.com/willfaust/Madeira)
 
 ## Liên quan
+- [[Radar — Giả lập, Trò chơi & Đa phương tiện]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D]]
 - [[Radar — Trình giả lập và Trình khởi chạy game cổ điển (chi tiết)]]
 - [[Radar — Trình giả lập và Trình khởi chạy game cổ điển]]

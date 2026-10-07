@@ -27,7 +27,7 @@ updated: '2026-10-05'
 - CCF-Deadlines hỗ trợ các nhà nghiên cứu theo dõi thời hạn nộp bài (deadlines) của các hội nghị [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|khoa học máy tính]] trên toàn thế giới.
 - reth (Paradigm) là phiên bản thực thi giao thức [[Radar — Công nghệ Blockchain và Cầu nối phi tập trung|Ethereum]] hiệu năng cao, dạng mô-đun viết bằng Rust.
 - kubernetes-the-hard-way cung cấp tài liệu hướng dẫn từng bước thiết lập cụm Kubernetes thủ công để hiểu sâu kiến trúc hệ thống.
-- up (人生进阶指南) của tác giả Han Xiankai là tài liệu hướng dẫn học tập suốt đời và cộng tác với AI trong kỷ nguyên mới.
+- up (人生进阶指南) của tác giả [[Radar — Tài liệu Học tập & Phát triển Bản thân|Han Xiankai]] là tài liệu hướng dẫn học tập suốt đời và cộng tác với AI trong kỷ nguyên mới.
 
 ## Chi tiết
 

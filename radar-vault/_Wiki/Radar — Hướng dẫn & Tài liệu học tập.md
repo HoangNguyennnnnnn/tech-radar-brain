@@ -11,7 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-05'
+updated: '2026-10-07'
 ---
 
 # Hướng dẫn & Tài liệu học tập
@@ -34,6 +34,7 @@ updated: '2026-10-05'
 - [[2026-09-29_radar_EbookFoundationfree-programmin|EbookFoundation/free-programming-books]] · [link](https://github.com/EbookFoundation/free-programming-books)
 
 ## Liên quan
+- [[Radar — Tài liệu Học tập & Phát triển Bản thân]]
 - [[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]]
 - [[Radar — Tài nguyên Học tập và Phát triển Cộng đồng]]
 - [[Radar — Tài nguyên Giáo dục Mở (Open Educational Resources)]]

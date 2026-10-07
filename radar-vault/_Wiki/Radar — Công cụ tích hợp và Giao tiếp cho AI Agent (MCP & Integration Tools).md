@@ -5,7 +5,7 @@ aliases:
 - n8n-MCP
 - Model Context Protocol
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

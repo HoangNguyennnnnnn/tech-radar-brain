@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Orca
 - SkillOpt
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-06'
+updated: '2026-10-07'
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
@@ -85,5 +85,6 @@ updated: '2026-10-06'
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 
 ## Liên quan
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
 - [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent]]
 - [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

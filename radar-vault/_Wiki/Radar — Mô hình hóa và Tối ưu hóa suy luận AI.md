@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - InferenceX
 - TensorFold
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-06'
+updated: '2026-10-07'
 ---
 
 # Mô hình hóa và Tối ưu hóa suy luận AI
@@ -41,6 +41,7 @@ updated: '2026-10-06'
 - [[2026-09-27_radar_nobodywho-ooonobodywho|nobodywho-ooo/nobodywho]] · [link](https://github.com/nobodywho-ooo/nobodywho)
 
 ## Liên quan
+- [[Radar — Thư viện Lập trình, Phát triển Web & Nghiên cứu Hiệu năng]]
 - [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent]]
 - [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]
 - [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ]]

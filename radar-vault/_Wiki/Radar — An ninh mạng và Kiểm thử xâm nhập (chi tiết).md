@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-10-02'
+updated: '2026-10-07'
 status: draft
 source_count: 2
 ---
@@ -24,4 +24,5 @@ source_count: 2
 - [[2026-09-27_radar_derv82wifit3|derv82/wifit3]] · [link](https://github.com/derv82/wifit3)
 
 ## Liên quan
+- [[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team]]
 - [[Radar — An ninh mạng và Kiểm thử Bảo mật]]

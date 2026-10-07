@@ -4,7 +4,7 @@ aliases:
 - xử lý hình ảnh
 - đồ họa 3D-4D
 source_count: 11
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

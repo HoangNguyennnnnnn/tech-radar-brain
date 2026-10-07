@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-07
-status: draft
 source_count: 7
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-08-07
 ---
 
 # Công nghệ Đa phương tiện, Thị giác máy tính và Tạo nội dung AI (Multimedia — Chi tiết

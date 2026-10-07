@@ -9,7 +9,7 @@ aliases:
 - CCF-Deadlines
 - coursebook
 - free-programming-books
-updated: '2026-10-06'
+updated: '2026-10-07'
 status: draft
 source_count: 4
 ---
@@ -37,6 +37,7 @@ source_count: 4
 - [[2026-09-29_radar_EbookFoundationfree-programmin|EbookFoundation/free-programming-books]] · [link](https://github.com/EbookFoundation/free-programming-books)
 
 ## Liên quan
+- [[Radar — Tài liệu Học tập & Phát triển Bản thân]]
 - [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân]]
 - [[Radar — Hướng dẫn & Tài liệu học tập]]
 - [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]]

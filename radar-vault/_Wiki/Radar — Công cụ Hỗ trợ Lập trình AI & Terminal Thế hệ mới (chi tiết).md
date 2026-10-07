@@ -1,5 +1,5 @@
 ---
-source_count: 10
+source_count: 14
 status: draft
 tags:
 - type/radar
@@ -7,17 +7,19 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-10-02
+updated: 2026-10-07
 ---
 
 # Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]] · 10 nguồn · 🗓 2026-10-02
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]] · 14 nguồn · 🗓 2026-10-07
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|CodeGraph]]**: Nền tảng đồ thị tri thức mã nguồn chạy cục bộ 100% với nhân xử lý bằng Rust. Công cụ tự động đồng bộ hóa khi mã nguồn thay đổi, cung cấp ngữ cảnh chính xác cho các AI Agent (Claude Code, Cursor, Copilot, Gemini) giúp giảm số lượng token và số lần gọi công cụ (tool calls).
-- **Kaku**: Terminal dành cho macOS được thiết kế thân thiện với AI, phát triển dựa trên WezTerm. Kaku được cấu hình sẵn phông chữ JetBrains Mono, tự động chuyển đổi chủ đề sáng/tối, hỗ trợ chia màn hình (tabs/panes), menu chuột phải tích hợp chat AI và khả năng khôi phục trạng thái làm việc khi khởi động lại.
+Dưới đây là bản cập nhật tổng hợp tin công nghệ, đã tích hợp toàn bộ thông tin mới vào bản cũ theo đúng các nguyên tắc yêu cầu:
+
+- **[[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|CodeGraph]]**: Nền tảng đồ thị tri thức mã nguồn chạy cục bộ 100% với nhân xử lý bằng Rust. Công cụ tự động đồng bộ hóa khi mã nguồn thay đổi, cung cấp ngữ cảnh liên tệp (cross-file) chính xác cho các [[AI Agent]] (Claude Code, Cursor, GitHub Copilot, Gemini) giúp giảm số lượng token và số lần gọi công cụ (tool calls) dư thừa.
+- **Kaku**: Terminal dành cho macOS được thiết kế thân thiện với AI, phát triển dựa trên WezTerm. Kaku được cấu hình sẵn phông chữ JetBrains Mono, tự động chuyển đổi chủ đề sáng/tối, hỗ trợ chia màn hình (tabs/panes), menu chuột phải tích hợp chat AI, khả năng khôi phục trạng thái làm việc khi khởi động lại và hỗ trợ các phím tắt Mac quen thuộc.
 - **terminal-browser**: Trình duyệt web thực tế chạy trực tiếp bên trong terminal. Công cụ này cho phép các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] tương tác với web, thực hiện các yêu cầu mạng qua SSH để xem trước trang web chạy trên máy chủ từ xa, hoặc tự động mở các bản phác thảo HTML trong một khung màn hình chia đôi bên cạnh agent.
 - **ccgui (Desktop CC GUI)**: Ứng dụng máy tính mã nguồn mở xây dựng bằng Tauri 2, React 18 và Rust. ccgui đóng vai trò là giao diện đồ họa hợp nhất cho các công cụ lập trình AI dòng lệnh bao gồm Claude Code, Codex CLI, Kimi CLI, Grok CLI, DeepSeek Harness, Antigravity, và OpenCode. Ứng dụng hiển thị trực quan luồng suy nghĩ (thinking traces), kết quả gọi công cụ và thống kê token theo thời gian thực.
 - **OpenRig**: Công cụ điều phối (harness) chạy trên nền tmux, cho phép kết hợp Claude Code và Codex hoạt động cùng nhau trong một hệ thống duy nhất. Người dùng định nghĩa đội ngũ agent chuyên biệt thông qua tệp cấu hình YAML và khởi chạy bằng một câu lệnh duy nhất để giải quyết các tác vụ phức tạp trong kho lưu trữ mã nguồn.
@@ -26,8 +28,15 @@ updated: 2026-10-02
 - **dust**: Công cụ phân tích dung lượng đĩa cứng viết bằng Rust, hoạt động tương tự lệnh `du` nhưng trực quan hơn. `dust` hiển thị dung lượng thư mục dưới dạng biểu đồ thanh phần trăm và sơ đồ phân cấp thư mục trực tiếp trong terminal.
 - **Humanizer-zh**: Một kỹ năng (Skill) dành cho Claude Code, hướng dẫn AI chỉnh sửa và nhuận sắc các bài viết, tài liệu tiếng Trung nhằm loại bỏ các từ ngữ sáo rỗng, lặp đi lặp lại mang tính khuôn mẫu của AI, đồng thời giữ nguyên các sự thật khách quan, mức độ chắc chắn và giọng văn của tác giả.
 - **Claude Code Usage Monitor**: Widget mã nguồn mở chạy trên khay hệ thống Windows (hỗ trợ Windows 10/11) giúp người dùng theo dõi giới hạn sử dụng và thời gian reset của các tài khoản Claude Code, Codex, Cursor, Grok Build, và Google Antigravity mà không thu thập bất kỳ dữ liệu chẩn đoán nào.
+- **Prompt Optimizer**: Công cụ tối ưu hóa prompt mạnh mẽ, hỗ trợ chuyển đổi các prompt vai trò tối giản thành các cấu trúc đánh giá chi tiết, đồng thời cho phép quản lý các biến số cho các kịch bản hội thoại khác nhau.
+- **pi-gui**: Lớp giao diện Electron trực quan cho `pi-coding-agent`, cho phép lập trình viên chạy song song nhiều tác vụ trên các git worktree riêng biệt, theo dõi thay đổi qua tab Review và kiểm thử trực tiếp trong terminal tích hợp.
+- **SQLFluff**: Công cụ linter và tự động sửa lỗi định dạng SQL hàng đầu, hỗ trợ một danh sách dài các phương ngữ từ ANSI, Postgres, BigQuery cho đến các công cụ hiện đại như DuckDB và dbt.
 
-## Nguồn (10)
+## Nguồn (14)
+- [[2026-10-07_radar_linshenkxprompt-optimizer|linshenkx/prompt-optimizer]] · [link](https://github.com/linshenkx/prompt-optimizer)
+- [[2026-10-06_radar_michael-denyerpstack-claude|michael-denyer/pstack-claude]] · [link](https://github.com/michael-denyer/pstack-claude)
+- [[2026-10-05_radar_sqlfluffsqlfluff|sqlfluff/sqlfluff]] · [link](https://github.com/sqlfluff/sqlfluff)
+- [[2026-10-05_radar_minghinmatthewlampi-gui|minghinmatthewlam/pi-gui]] · [link](https://github.com/minghinmatthewlam/pi-gui)
 - [[2026-10-02_radar_colbymchenrycodegraph|colbymchenry/codegraph]] · [link](https://github.com/colbymchenry/codegraph)
 - [[2026-10-01_radar_tw93Kaku|tw93/Kaku]] · [link](https://github.com/tw93/Kaku)
 - [[2026-09-29_radar_denisidoronavi|denisidoro/navi]] · [link](https://github.com/denisidoro/navi)

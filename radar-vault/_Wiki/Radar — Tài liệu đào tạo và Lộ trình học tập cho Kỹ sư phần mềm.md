@@ -1,7 +1,11 @@
 ---
-aliases: ["AWS DevOps", "System Design", "LangGraph", "didilili"]
+aliases:
+- AWS DevOps
+- System Design
+- LangGraph
+- didilili
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -16,7 +16,7 @@ updated: 2026-09-20
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Khung phát triển & SDK cho AI Agent|Agent Lightning]] v1.0 (Microsoft)**: Được tái cấu trúc hoàn toàn để tối giản hóa việc huấn luyện học tăng cường (RL) cho AI Agent. Khung này cho phép huấn luyện trực tiếp trên Kubernetes thông qua K8s Jobs mà không cần sandbox bên ngoài. Với chỉ 6.000 mẫu huấn luyện, quy trình làm việc end-to-end giúp cải thiện đáng kể hiệu suất giải quyết lỗi phần mềm trên SWE-bench. Kiến trúc gồm 3 thành phần: Trainer (chạy verl và vLLM), API Gateway (proxy yêu cầu mô hình) và Agent Lightning proxy.
+- **[[Radar — Khung phát triển & SDK cho AI Agent|Agent Lightning]] v1.0 (Microsoft)**: Được tái cấu trúc hoàn toàn để tối giản hóa việc huấn luyện học tăng cường (RL) cho AI Agent. Khung này cho phép huấn luyện trực tiếp trên Kubernetes thông qua K8s Jobs mà không cần sandbox bên ngoài. Với chỉ 6.000 mẫu huấn luyện, quy trình làm việc end-to-end giúp cải thiện đáng kể hiệu suất giải quyết lỗi phần mềm trên SWE-bench. Kiến trúc gồm 3 thành phần: Trainer (chạy verl và vLLM), [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|API Gateway]] (proxy yêu cầu mô hình) và Agent Lightning proxy.
 - **Strands Agents SDK**: Giải pháp thay thế cho việc tự viết vòng lặp agent thủ công. SDK này chạy trực tiếp trong tiến trình của nhà phát triển, hỗ trợ đầy đủ các tính năng kiểm soát vòng đời (giới hạn lượt, ngân sách token, hủy bỏ), MCP (Model Context Protocol), đa agent, bộ nhớ, truyền dữ liệu (streaming) và đánh giá (evals).
 - **Hệ sinh thái Vercel**:
   - **Vercel AI SDK**: Bộ công cụ TypeScript hỗ trợ kết nối đồng thời nhiều nhà cung cấp lớn (OpenAI, Anthropic, Google) qua một API hợp nhất hoặc kết nối trực tiếp qua SDK riêng lẻ.

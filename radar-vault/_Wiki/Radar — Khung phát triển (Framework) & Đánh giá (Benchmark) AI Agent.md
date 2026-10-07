@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Pydantic AI
 - Agno
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-06'
+updated: '2026-10-07'
 ---
 
 # Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent
@@ -44,6 +44,7 @@ updated: '2026-10-06'
 - [[2026-09-30_radar_samugit83redamon|samugit83/redamon]] · [link](https://github.com/samugit83/redamon)
 
 ## Liên quan
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
 - [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

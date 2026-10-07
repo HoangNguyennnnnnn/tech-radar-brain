@@ -7,7 +7,7 @@ aliases:
 - Ego-lite
 - Model Context Protocol
 source_count: 10
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

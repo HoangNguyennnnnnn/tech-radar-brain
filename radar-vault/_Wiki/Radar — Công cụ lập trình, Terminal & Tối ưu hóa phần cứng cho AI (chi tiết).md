@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-06
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-07'
 status: draft
 source_count: 5
 ---
@@ -24,3 +28,6 @@ source_count: 5
 - [[2026-10-02_radar_colbymchenrycodegraph|colbymchenry/codegraph]] · [link](https://github.com/colbymchenry/codegraph)
 - [[2026-10-01_radar_tw93Kaku|tw93/Kaku]] · [link](https://github.com/tw93/Kaku)
 - [[2026-09-30_radar_ashhartTensorFold|ashhart/TensorFold]] · [link](https://github.com/ashhart/TensorFold)
+
+## Liên quan
+- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]

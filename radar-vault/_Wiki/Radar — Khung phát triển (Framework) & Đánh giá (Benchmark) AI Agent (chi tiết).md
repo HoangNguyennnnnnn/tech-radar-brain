@@ -18,7 +18,7 @@ updated: 2026-10-06
 
 - **Xu hướng định hình khung phát triển Agent**: Pydantic AI mang đến tư duy lập trình hướng đối tượng (type-safe) chặt chẽ cho [[AI Agent]] trong Python, đi kèm các công cụ bổ trợ như Pydantic Graph (kiểm soát luồng) và Pydantic Evals (kiểm thử). VoltAgent (phân nhánh TypeScript) và Agno (Python) cung cấp giải pháp quản lý vòng đời Agent từ chạy cục bộ bằng Docker đến triển khai đám mây, tích hợp sẵn hệ thống quản lý phân quyền dựa trên JWT.
 - **Đo lường và Kiểm toán Agent**: Nền tảng nghiên cứu suy luận InferenceX cập nhật [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]] hỗ trợ đánh giá các mô hình hàng đầu như DeepSeek V4.1 Flash và Qwen3.8-Flash-Next với khả năng dự đoán đa token (MTP). Đối với doanh nghiệp, iFixAi cung cấp quy trình kiểm toán nhanh dưới 120 giây qua 32 chỉ số thuộc 5 trụ cột chính để đảm bảo Agent hoạt động đúng mục tiêu kinh doanh.
-- **Khả năng tự trị trong bảo mật**: Khung thử nghiệm RedAmon chứng minh sức mạnh của AI Agent trong mảng an ninh mạng khi tự động hóa chuỗi hành động từ trinh sát, khai thác lỗ hổng đến tự động viết bản vá lỗi và mở Pull Request trên kho lưu trữ mã nguồn.
+- **Khả năng tự trị trong bảo mật**: Khung thử nghiệm RedAmon chứng minh sức mạnh của [[AI Agent]] trong mảng an ninh mạng khi tự động hóa chuỗi hành động từ trinh sát, khai thác lỗ hổng đến tự động viết bản vá lỗi và mở Pull Request trên kho lưu trữ mã nguồn.
 
 ---
 

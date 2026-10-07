@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-05'
+updated: '2026-10-07'
 ---
 
 # Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống
@@ -49,6 +49,7 @@ updated: '2026-10-05'
 - [[2026-09-09_radar_mukul975cve-mcp-server|mukul975/cve-mcp-server]] · [link](https://github.com/mukul975/cve-mcp-server)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI]]
 - [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol) (chi tiết)]]

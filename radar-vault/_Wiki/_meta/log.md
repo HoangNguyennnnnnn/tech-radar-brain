@@ -4143,3 +4143,35 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 703 gray
 
 ## [2026-10-06] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-07] radar | 8 note
+→ mode=llm · 3 cập nhật · 20 archived
+
+## [2026-10-07] evolve | Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent
+→ nối Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI (chi tiết), Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống, Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent
+
+## [2026-10-07] evolve | Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent
+→ nối Radar — Nền tảng và Công cụ Phát triển AI Agent, Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent, Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)
+
+## [2026-10-07] evolve | Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới
+→ nối Radar — Trình duyệt và Giao diện lập trình AI trong Terminal (chi tiết), Radar — Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI (chi tiết), Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên
+
+## [2026-10-07] evolve | Radar — An ninh mạng, Giám sát & Tự động hóa Red Team
+→ nối Radar — An ninh mạng và Kiểm thử Bảo mật, Radar — An ninh mạng và Kiểm thử xâm nhập (chi tiết), Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu
+
+## [2026-10-07] evolve | Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống
+→ nối Radar — Công cụ Self-hosted & Tiện ích hệ thống, Radar — DevOps, Cơ sở dữ liệu & Điều phối quy trình
+
+## [2026-10-07] evolve | Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập
+→ nối Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân
+
+## [2026-10-07] evolve | Radar — Thư viện Lập trình, Phát triển Web & Nghiên cứu Hiệu năng
+→ nối Radar — Mô hình hóa và Tối ưu hóa suy luận AI, Radar — Hạ tầng, Hiệu năng & Tối ưu hóa AI, Radar — Phát triển Web & Trình biên dịch Thế hệ mới
+
+## [2026-10-07] evolve | Radar — Tài liệu Học tập & Phát triển Bản thân
+→ nối Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers), Radar — Tài nguyên Học tập và Phát triển Cộng đồng, Radar — Hướng dẫn & Tài liệu học tập
+
+## [2026-10-07] link | 21 link / 18 trang
+→ cascade T0/T1 · 711 gray
+
+## [2026-10-07] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

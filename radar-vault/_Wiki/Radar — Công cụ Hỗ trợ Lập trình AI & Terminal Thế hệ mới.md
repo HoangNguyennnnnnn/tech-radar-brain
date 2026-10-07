@@ -1,5 +1,10 @@
 ---
 type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
 aliases:
 - Claude Code
 - CodeGraph
@@ -9,38 +14,34 @@ aliases:
 - Step Code
 - navi
 - dust
-source_count: 10
+- Prompt Optimizer
+- SQLFluff
+updated: '2026-10-07'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-updated: '2026-10-06'
+source_count: 14
 ---
 
 # Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới
 
-> 📄 Thông tin · 10 nguồn · 🗓 🆕 Mới 2026-10-02
+> 📄 Thông tin · 14 nguồn · 🗓 🔄 Cập nhật 2026-10-07
 
 ## Điểm chính
 
-- [[Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)|CodeGraph]] cung cấp đồ thị tri thức mã nguồn chạy local 100% bằng nhân Rust, giúp tối ưu hóa ngữ cảnh và giảm lượng token tiêu thụ cho các AI Agent.
-- Kaku là terminal macOS tối ưu cho lập trình AI, xây dựng trên WezTerm với cấu hình sẵn phông chữ, chủ đề và các phím tắt Mac quen thuộc.
-- terminal-browser tích hợp một trình duyệt thực tế ngay trong terminal, cho phép các AI Agent như Claude Code truy cập web và xem trước trang HTML.
-- [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal|ccgui]] (Desktop CC GUI) mang lại giao diện đồ họa (Tauri) cho hàng loạt [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] dạng dòng lệnh như Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], [[Radar — Hệ sinh thái AI Agent và Công cụ hỗ trợ lập trình|DeepSeek Harness]].
-- OpenRig hỗ trợ điều phối và quản lý đồng thời nhiều [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] (như Claude Code và Codex) hoạt động như một nhóm thống nhất qua cấu hình YAML.
-- Step Code của Stepfun tối ưu hóa hiệu suất token, hỗ trợ phân tách tác vụ dài hạn qua các subagent song song và tích hợp tính năng xuất bản trang tĩnh StepPage.
-- navi cung cấp công cụ tra cứu phím tắt và câu lệnh tương tác (cheatsheet) trực tiếp trên dòng lệnh bằng fzf hoặc skim.
-- dust là phiên bản trực quan hơn của lệnh du viết bằng Rust, giúp hiển thị dung lượng đĩa cứng dưới dạng biểu đồ thanh dễ hiểu.
-- Humanizer-zh cung cấp bộ quy tắc chỉnh sửa văn bản tiếng Trung cho Claude Code nhằm loại bỏ các dấu vết hành văn rập khuôn của AI.
-- Claude Code Usage Monitor là widget trên thanh tác vụ Windows giúp theo dõi hạn mức sử dụng và thời gian đặt lại của các công cụ AI.
+- Prompt Optimizer hỗ trợ tối ưu hóa, thử nghiệm và lưu trữ prompt dưới dạng tài sản tái sử dụng qua web, desktop và Chrome extension.
+- CodeGraph cung cấp đồ thị tri thức mã nguồn cục bộ (100% local) bằng Rust giúp giảm lượng token và cuộc gọi công cụ cho các AI agent.
+- Kaku là terminal macOS tối ưu cho lập trình AI, xây dựng trên nền WezTerm với cấu hình phông chữ, phím tắt Mac và tích hợp AI sẵn có.
+- pi-gui mang đến giao diện Electron trực quan cho pi coding agent, cho phép chạy song song nhiều luồng công việc trên các git worktree khác nhau.
+- SQLFluff tiếp tục là công cụ linter và tự động định dạng SQL linh hoạt, hỗ trợ hàng chục phương ngữ (dialect) và tích hợp dbt/Jinja.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới (chi tiết)|Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới — chi tiết]]
 
-## Nguồn (10)
+## Nguồn (14)
+- [[2026-10-07_radar_linshenkxprompt-optimizer|linshenkx/prompt-optimizer]] · [link](https://github.com/linshenkx/prompt-optimizer)
+- [[2026-10-06_radar_michael-denyerpstack-claude|michael-denyer/pstack-claude]] · [link](https://github.com/michael-denyer/pstack-claude)
+- [[2026-10-05_radar_sqlfluffsqlfluff|sqlfluff/sqlfluff]] · [link](https://github.com/sqlfluff/sqlfluff)
+- [[2026-10-05_radar_minghinmatthewlampi-gui|minghinmatthewlam/pi-gui]] · [link](https://github.com/minghinmatthewlam/pi-gui)
 - [[2026-10-02_radar_colbymchenrycodegraph|colbymchenry/codegraph]] · [link](https://github.com/colbymchenry/codegraph)
 - [[2026-10-01_radar_tw93Kaku|tw93/Kaku]] · [link](https://github.com/tw93/Kaku)
 - [[2026-09-29_radar_denisidoronavi|denisidoro/navi]] · [link](https://github.com/denisidoro/navi)
@@ -53,8 +54,6 @@ updated: '2026-10-06'
 - [[2026-09-26_radar_stepfun-aiStep-Code|stepfun-ai/Step-Code]] · [link](https://github.com/stepfun-ai/Step-Code)
 
 ## Liên quan
-- [[Radar — Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI]]
-- [[Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)]]
-- [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]]
-- [[Radar — Công cụ Lập trình và Trợ lý AI cho Terminal (chi tiết)]]
-- [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal]]
+- [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]
+- [[Radar — Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI (chi tiết)]]
+- [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal (chi tiết)]]

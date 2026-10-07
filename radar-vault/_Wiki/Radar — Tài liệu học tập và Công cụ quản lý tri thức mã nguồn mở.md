@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Systems Programming
 - Kubernetes
@@ -12,9 +6,15 @@ aliases:
 - llmwiki
 - Mimik
 - Life Guide
-updated: '2026-10-04'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-04'
 ---
 
 # Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở
@@ -27,7 +27,7 @@ source_count: 6
 - Kho lưu trữ free-programming-books duy trì danh sách khổng lồ các tài liệu lập trình miễn phí bằng nhiều ngôn ngữ.
 - Các công cụ quản lý tri thức như llmwiki giúp biên dịch các nguồn tài liệu thô thành các trang wiki liên kết chặt chẽ cho con người và AI.
 - Tiện ích mở rộng trình duyệt Mimik tự động ghi lại quy trình làm việc thành các hướng dẫn từng bước kèm ảnh chụp màn hình.
-- Các tài liệu phát triển bản thân trong kỷ nguyên AI (như của tác giả Han Xiankai) nhấn mạnh vào việc học tập trọn đời và thực hành dự án thực tế.
+- Các tài liệu phát triển bản thân trong kỷ nguyên AI (như của tác giả [[Radar — Tài liệu Học tập & Phát triển Bản thân|Han Xiankai]]) nhấn mạnh vào việc học tập trọn đời và thực hành dự án thực tế.
 
 ## Chi tiết
 

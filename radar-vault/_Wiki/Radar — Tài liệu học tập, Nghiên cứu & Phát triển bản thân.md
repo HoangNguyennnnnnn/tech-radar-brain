@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - UniMate
 - Chandra OCR
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-06'
+updated: '2026-10-07'
 ---
 
 # Tài liệu học tập, Nghiên cứu & Phát triển bản thân
@@ -41,5 +41,6 @@ updated: '2026-10-06'
 - [[2026-09-29_radar_EbookFoundationfree-programmin|EbookFoundation/free-programming-books]] · [link](https://github.com/EbookFoundation/free-programming-books)
 
 ## Liên quan
+- [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập]]
 - [[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]]
 - [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]

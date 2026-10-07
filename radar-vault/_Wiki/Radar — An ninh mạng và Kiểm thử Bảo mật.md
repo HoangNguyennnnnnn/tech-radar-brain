@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-06'
+updated: '2026-10-07'
 ---
 
 # An ninh mạng và Kiểm thử Bảo mật
@@ -45,4 +45,5 @@ updated: '2026-10-06'
 - [[2026-09-27_radar_openbaoopenbao|openbao/openbao]] · [link](https://github.com/openbao/openbao)
 
 ## Liên quan
+- [[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team]]
 - [[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]]

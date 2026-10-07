@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-04'
+updated: '2026-10-07'
 ---
 
 # Hạ tầng, Hiệu năng & Tối ưu hóa AI
@@ -41,6 +41,7 @@ updated: '2026-10-04'
 - [[2026-09-26_radar_leejetstable-diffusioncpp|leejet/stable-diffusion.cpp]] · [link](https://github.com/leejet/stable-diffusion.cpp)
 
 ## Liên quan
+- [[Radar — Thư viện Lập trình, Phát triển Web & Nghiên cứu Hiệu năng]]
 - [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]
 - [[Radar — Lõi Học máy & Xử lý Tài liệu]]
 - [[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn]]

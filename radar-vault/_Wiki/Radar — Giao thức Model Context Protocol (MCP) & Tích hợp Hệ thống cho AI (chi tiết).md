@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-05
+updated: '2026-10-07'
 ---
 
 # Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-10-05
 - [[2026-10-05_radar_modelcontextprotocolpython-sdk|modelcontextprotocol/python-sdk]] · [link](https://github.com/modelcontextprotocol/python-sdk)
 - [[2026-10-04_radar_zerx-labFluxDown|zerx-lab/FluxDown]] · [link](https://github.com/zerx-lab/FluxDown)
 - [[2026-09-30_radar_HelpCode-aianythingmcp|HelpCode-ai/anythingmcp]] · [link](https://github.com/HelpCode-ai/anythingmcp)
+
+## Liên quan
+- [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]

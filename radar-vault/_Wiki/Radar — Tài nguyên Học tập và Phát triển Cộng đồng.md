@@ -11,7 +11,7 @@ aliases:
 - Kubernetes The Hard Way
 - UIUC coursebook
 - hey
-updated: '2026-10-05'
+updated: '2026-10-07'
 status: draft
 source_count: 7
 ---
@@ -44,6 +44,7 @@ source_count: 7
 - [[2026-09-27_radar_kelseyhightowerkubernetes-the-|kelseyhightower/kubernetes-the-hard-way]] · [link](https://github.com/kelseyhightower/kubernetes-the-hard-way)
 
 ## Liên quan
+- [[Radar — Tài liệu Học tập & Phát triển Bản thân]]
 - [[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]]
 - [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]]
 - [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở (chi tiết)]]

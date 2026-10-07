@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CLI
 - Terminal
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-04'
+updated: '2026-10-07'
 ---
 
 # Công cụ Tiện ích & Tài liệu cho Lập trình viên
@@ -50,6 +50,7 @@ updated: '2026-10-04'
 - [[2026-09-27_radar_kelseyhightowerkubernetes-the-|kelseyhightower/kubernetes-the-hard-way]] · [link](https://github.com/kelseyhightower/kubernetes-the-hard-way)
 
 ## Liên quan
+- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]
 - [[Radar — Công cụ dòng lệnh và Tiện ích hệ thống]]
 - [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]]
 - [[Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản]]

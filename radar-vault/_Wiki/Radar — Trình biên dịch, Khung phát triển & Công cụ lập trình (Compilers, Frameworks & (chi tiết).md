@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-05
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-08'
 status: draft
 source_count: 11
 ---
@@ -36,3 +40,6 @@ source_count: 11
 - [[2026-09-28_radar_tensorflowtensorflow|tensorflow/tensorflow]] · [link](https://github.com/tensorflow/tensorflow)
 - [[2026-09-28_radar_vercel-labsscriptc|vercel-labs/scriptc]] · [link](https://github.com/vercel-labs/scriptc)
 - [[2026-09-28_radar_actionsrunner-images|actions/runner-images]] · [link](https://github.com/actions/runner-images)
+
+## Liên quan
+- [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]

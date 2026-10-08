@@ -12,7 +12,7 @@ aliases:
 - Roundhouse
 - Iced
 - Chandra OCR
-updated: '2026-10-07'
+updated: '2026-10-08'
 status: draft
 source_count: 15
 ---
@@ -52,6 +52,7 @@ source_count: 15
 - [[2026-09-30_radar_Rizzo-AI-Academyrizzo-pii|Rizzo-AI-Academy/rizzo-pii]] · [link](https://github.com/Rizzo-AI-Academy/rizzo-pii)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI]]
 - [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]
 - [[Radar — Hạ tầng, Hiệu năng & Tối ưu hóa AI]]
 - [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]

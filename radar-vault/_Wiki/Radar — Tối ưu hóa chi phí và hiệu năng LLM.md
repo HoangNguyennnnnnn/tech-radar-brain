@@ -25,7 +25,7 @@ updated: '2026-08-21'
 - FreeLLMAPI gộp các gói miễn phí của 28 nhà cung cấp LLM thành một cổng API duy nhất tương thích với OpenAI, cung cấp tới 4 tỷ token/tháng.
 - RTK là proxy CLI viết bằng Rust giúp cắt giảm 60-90% lượng token đầu ra từ các lệnh shell trước khi gửi tới LLM.
 - [[Radar — Tối ưu hóa Context và Token cho AI Coding Agents|Caveman]] 2 giảm 65% lượng token tiêu thụ bằng cách tối ưu hóa prompt (nói chuyện kiểu "người tiền sử") và nén dữ liệu đầu vào.
-- [[Radar — Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon|MTPLX]] tăng tốc độ chạy [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|LLM cục bộ]] trên Apple Silicon lên gấp đôi nhờ công nghệ suy luận suy đoán đa token (MTP Speculative Decoding).
+- [[Radar — Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon|MTPLX]] tăng tốc độ chạy [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|LLM cục bộ]] trên Apple Silicon lên gấp đôi nhờ công nghệ suy luận suy đoán đa token ([[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI|MTP]] Speculative Decoding).
 
 ## Chi tiết
 

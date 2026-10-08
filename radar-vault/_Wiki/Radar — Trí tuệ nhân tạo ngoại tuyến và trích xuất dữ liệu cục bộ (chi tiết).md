@@ -18,7 +18,7 @@ updated: 2026-09-29
 
 - **Công cụ suy luận cục bộ**:
   - **NobodyWho** là một công cụ suy luận cục bộ hiệu năng cao viết bằng Rust, hỗ trợ đa nền tảng (Flutter, Python, Godot, Kotlin, Swift, React Native). Công cụ tích hợp llama.cpp cho văn bản/hình ảnh và ONNX Runtime cho chuyển đổi văn bản thành giọng nói (TTS với Kokoro, Pocket TTS), nhận dạng giọng nói (STT với Whisper) và phát hiện hoạt động giọng nói (VAD với Silero).
-  - **Atomic Chat** cung cấp ứng dụng AI cục bộ chạy các mô hình mã nguồn mở (Llama, Gemma, Qwen, Mistral) và khởi tạo một máy chủ tương thích với OpenAI SDK tại địa chỉ `http://localhost:1337/v1`. Công cụ hỗ trợ công nghệ giải mã suy đoán Multi-Token Prediction (MTP) giúp tăng tốc độ xử lý từ 30% đến 70%.
+  - **Atomic Chat** cung cấp ứng dụng AI cục bộ chạy các mô hình mã nguồn mở (Llama, Gemma, Qwen, Mistral) và khởi tạo một máy chủ tương thích với OpenAI SDK tại địa chỉ `http://localhost:1337/v1`. Công cụ hỗ trợ công nghệ giải mã suy đoán Multi-Token Prediction ([[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI|MTP]]) giúp tăng tốc độ xử lý từ 30% đến 70%.
   - **stable-diffusion.cpp** là trình suy luận mô hình khuếch tán siêu nhẹ bằng C/C++ (dựa trên ggml, tương tự llama.cpp). Dự án liên tục cập nhật các mô hình mới như Qwen-Image-2.1 (20/09/2026), LTX-2.5 (20/08/2026), MiniMax-H3, và FLUX.2-dev.
 - **Tác nhân tự trị cục bộ**:
   - **AgenticSeek** là giải pháp thay thế Manus AI chạy 100% trên phần cứng của người dùng. Công cụ có khả năng tự duyệt web, trích xuất thông tin, điền biểu mẫu, viết và sửa lỗi mã nguồn (Python, C, Go, Java) và tự động phân chia các tác vụ phức tạp mà không phụ thuộc vào đám mây.

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Self-hosted
 - Mailflare
@@ -16,9 +10,15 @@ aliases:
 - WeFlow
 - WA-AKG
 - FluxDown
-updated: '2026-10-07'
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-10-08'
 ---
 
 # Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống
@@ -29,7 +29,7 @@ source_count: 12
 
 - Homarr cung cấp bảng điều khiển (dashboard) tự lưu trữ hiện đại, hỗ trợ kéo thả không cần YAML và tích hợp hơn 40 ứng dụng phổ biến.
 - Mailflare biến Cloudflare thành hòm thư điện tử tự lưu trữ cho tên miền riêng, hỗ trợ gửi/nhận email, lịch trình và tích hợp trợ lý AI.
-- openGym là ứng dụng tự lưu trữ theo dõi tập luyện và thể trọng, hỗ trợ đăng nhập bằng passkey, hoạt động ngoại tuyến và kiểm soát dữ liệu hoàn toàn.
+- [[Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân|openGym]] là ứng dụng tự lưu trữ theo dõi tập luyện và thể trọng, hỗ trợ đăng nhập bằng passkey, hoạt động ngoại tuyến và kiểm soát dữ liệu hoàn toàn.
 - WeFlow hỗ trợ giải mã, phân tích và xuất lịch sử trò chuyện WeChat cục bộ sang nhiều định dạng mà không cần tải dữ liệu lên máy chủ ngoài.
 - WA-AKG là cổng kết nối (Gateway) và bảng điều khiển WhatsApp tự lưu trữ đa phiên, xây dựng trên Next.js 15 và Baileys.
 - Dự án esp32-c3-adblock hiện thực hóa bộ chặn quảng cáo DNS kiểu Pi-hole trên chip ESP32-C3 giá 2 USD bằng cách lưu hash 40-bit trong bộ nhớ flash thay vì RAM.
@@ -53,5 +53,6 @@ source_count: 12
 - [[2026-09-29_radar_Gimanhtaskview-community|Gimanh/taskview-community]] · [link](https://github.com/Gimanh/taskview-community)
 
 ## Liên quan
+- [[Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân]]
 - [[Radar — DevOps, Cơ sở dữ liệu & Điều phối quy trình]]
 - [[Radar — Công cụ Self-hosted & Tiện ích hệ thống]]

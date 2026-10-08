@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-10-07
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-10-08'
 status: draft
 source_count: 12
 ---
@@ -40,3 +44,6 @@ Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật
 - [[2026-10-06_radar_michael-denyerpstack-claude|michael-denyer/pstack-claude]] · [link](https://github.com/michael-denyer/pstack-claude)
 - [[2026-10-05_radar_breferrariobsidian-mind|breferrari/obsidian-mind]] · [link](https://github.com/breferrari/obsidian-mind)
 - [[2026-09-30_radar_topoteretescognee|topoteretes/cognee]] · [link](https://github.com/topoteretes/cognee)
+
+## Liên quan
+- [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI]]

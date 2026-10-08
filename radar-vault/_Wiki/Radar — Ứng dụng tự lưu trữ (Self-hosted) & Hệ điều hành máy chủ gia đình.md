@@ -12,7 +12,7 @@ aliases:
 - WA-AKG
 - Homarr
 - TaskView
-updated: '2026-10-06'
+updated: '2026-10-08'
 status: draft
 source_count: 7
 ---
@@ -43,6 +43,7 @@ source_count: 7
 - [[2026-09-28_radar_getumbrelumbrel|getumbrel/umbrel]] · [link](https://github.com/getumbrel/umbrel)
 
 ## Liên quan
+- [[Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân]]
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]
 - [[Radar — Hạ tầng & Công cụ Self-hosting]]
 - [[Radar — Công cụ Self-hosted & Tiện ích hệ thống]]

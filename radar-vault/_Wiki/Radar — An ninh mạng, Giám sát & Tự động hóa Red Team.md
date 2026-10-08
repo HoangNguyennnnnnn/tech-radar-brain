@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Red Team
 - ARES
@@ -12,9 +6,15 @@ aliases:
 - OpenCTI
 - Shodan
 - OSINT
-updated: '2026-10-07'
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-10-08'
 ---
 
 # An ninh mạng, Giám sát & Tự động hóa Red Team
@@ -26,7 +26,7 @@ source_count: 5
 - RedAmon là framework Red Team tự động bằng AI, giải quyết thành công 97.1% bài kiểm thử bảo mật web XBOW hoàn toàn black-box và tự động tạo pull request sửa lỗi.
 - Nền tảng ARES cung cấp khả năng tự động hóa chiến dịch Red Team có kiểm soát, tích hợp cơ chế ScopeGuard chống tràn phạm vi và trình giải quyết tấn công dạng DAG.
 - OpenCTI tiếp tục nâng cấp nền tảng quản lý tri thức đe dọa an ninh mạng (CTI) dựa trên tiêu chuẩn STIX2 và tích hợp MITRE ATT&CK.
-- Thư viện Python chính thức của Shodan hỗ trợ tìm kiếm thiết bị kết nối Internet, tra cứu IP hàng loạt và API truyền dữ liệu thời gian thực.
+- Thư viện Python chính thức của [[Radar — An ninh mạng, Giám sát và Kiểm thử Tự động|Shodan]] hỗ trợ tìm kiếm thiết bị kết nối Internet, tra cứu IP hàng loạt và API truyền dữ liệu thời gian thực.
 - GhostTrack là công cụ OSINT mã nguồn mở hỗ trợ thu thập thông tin vị trí, số điện thoại và tài khoản mạng xã hội.
 
 ## Chi tiết
@@ -41,6 +41,7 @@ source_count: 5
 - [[2026-09-30_radar_samugit83redamon|samugit83/redamon]] · [link](https://github.com/samugit83/redamon)
 
 ## Liên quan
+- [[Radar — An ninh mạng, Giám sát và Kiểm thử Tự động]]
 - [[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]]
 - [[Radar — An ninh mạng và Kiểm thử xâm nhập (chi tiết)]]
 - [[Radar — An ninh mạng và Kiểm thử Bảo mật]]

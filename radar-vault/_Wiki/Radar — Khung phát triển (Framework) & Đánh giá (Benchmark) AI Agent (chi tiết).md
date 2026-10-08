@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-10-06
+updated: '2026-10-08'
 ---
 
 # Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-10-06
 - [[2026-10-01_radar_VoltAgentvoltagent|VoltAgent/voltagent]] · [link](https://github.com/VoltAgent/voltagent)
 - [[2026-10-01_radar_SemiAnalysisAIInferenceX|SemiAnalysisAI/InferenceX]] · [link](https://github.com/SemiAnalysisAI/InferenceX)
 - [[2026-09-30_radar_samugit83redamon|samugit83/redamon]] · [link](https://github.com/samugit83/redamon)
+
+## Liên quan
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]

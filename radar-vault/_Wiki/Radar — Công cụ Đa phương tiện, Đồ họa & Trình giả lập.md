@@ -13,7 +13,7 @@ aliases:
 - Benilla
 - ALVR
 - yoinks
-updated: '2026-10-07'
+updated: '2026-10-08'
 status: draft
 source_count: 9
 ---
@@ -47,4 +47,5 @@ source_count: 9
 - [[2026-10-02_radar_JayWebtechautoshorts|JayWebtech/autoshorts]] · [link](https://github.com/JayWebtech/autoshorts)
 
 ## Liên quan
+- [[Radar — Giả lập, Đồ họa và Đa phương tiện]]
 - [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân]]

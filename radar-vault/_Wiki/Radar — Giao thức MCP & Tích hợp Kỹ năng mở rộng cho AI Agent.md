@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-07'
+updated: '2026-10-08'
 ---
 
 # Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent
@@ -41,6 +41,7 @@ updated: '2026-10-07'
 - [[2026-08-12_radar_cathrynlaverydiagram-design|cathrynlavery/diagram-design]] · [link](https://github.com/cathrynlavery/diagram-design)
 
 ## Liên quan
+- [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
 - [[Radar — Khung phát triển và Giao thức kết nối AI Agent]]

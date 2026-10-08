@@ -4175,3 +4175,35 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 711 gray
 
 ## [2026-10-07] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-08] radar | 8 note
+→ mode=llm · 4 cập nhật · 15 archived
+
+## [2026-10-08] evolve | Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent
+→ nối Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent (chi tiết), Radar — Khung phát triển & SDK cho AI Agent, Radar — Khung phát triển & Môi trường thực thi AI Agent
+
+## [2026-10-08] evolve | Radar — Trình duyệt và Giao diện lập trình AI trong Terminal
+→ nối Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới
+
+## [2026-10-08] evolve | Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI
+→ nối Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent (chi tiết), Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent, Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &
+
+## [2026-10-08] evolve | Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI
+→ nối Radar — Thư viện Lập trình, Phát triển Web & Nghiên cứu Hiệu năng, Radar — Thư viện Lập trình, Phát triển Web & Nghiên cứu Hiệu năng (chi tiết), Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM
+
+## [2026-10-08] evolve | Radar — An ninh mạng, Giám sát và Kiểm thử Tự động
+→ nối Radar — An ninh mạng, Giám sát & Tự động hóa Red Team, Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu, Radar — An ninh mạng và Kiểm thử Bảo mật
+
+## [2026-10-08] evolve | Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân
+→ nối Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống, Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình
+
+## [2026-10-08] evolve | Radar — Phát triển Web & Trình biên dịch Thế hệ mới
+→ nối Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks & (chi tiết), Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu (chi tiết), Radar — Phát triển Web, Tiện ích & Đa phương tiện (chi tiết)
+
+## [2026-10-08] evolve | Radar — Giả lập, Đồ họa và Đa phương tiện
+→ nối Radar — Giả lập, Trò chơi & Đa phương tiện, Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập, Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)
+
+## [2026-10-08] link | 28 link / 21 trang
+→ cascade T0/T1 · 720 gray
+
+## [2026-10-08] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

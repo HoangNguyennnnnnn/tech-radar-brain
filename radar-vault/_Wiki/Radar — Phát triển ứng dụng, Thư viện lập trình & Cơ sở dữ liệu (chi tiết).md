@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-06
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-08'
 status: draft
 source_count: 8
 ---
@@ -26,3 +30,6 @@ source_count: 8
 - [[2026-10-01_radar_cloudflarevinext|cloudflare/vinext]] · [link](https://github.com/cloudflare/vinext)
 - [[2026-09-28_radar_linebenderfearless_simd|linebender/fearless_simd]] · [link](https://github.com/linebender/fearless_simd)
 - [[2026-09-28_radar_tokio-rstoasty|tokio-rs/toasty]] · [link](https://github.com/tokio-rs/toasty)
+
+## Liên quan
+- [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]

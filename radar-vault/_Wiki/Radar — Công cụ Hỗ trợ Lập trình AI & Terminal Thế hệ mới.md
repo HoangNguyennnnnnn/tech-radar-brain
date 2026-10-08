@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Claude Code
 - CodeGraph
@@ -16,9 +10,15 @@ aliases:
 - dust
 - Prompt Optimizer
 - SQLFluff
-updated: '2026-10-07'
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-08'
 ---
 
 # Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới
@@ -27,7 +27,7 @@ source_count: 14
 
 ## Điểm chính
 
-- Prompt Optimizer hỗ trợ tối ưu hóa, thử nghiệm và lưu trữ prompt dưới dạng tài sản tái sử dụng qua web, desktop và Chrome extension.
+- [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal|Prompt Optimizer]] hỗ trợ tối ưu hóa, thử nghiệm và lưu trữ prompt dưới dạng tài sản tái sử dụng qua web, desktop và Chrome extension.
 - CodeGraph cung cấp đồ thị tri thức mã nguồn cục bộ (100% local) bằng Rust giúp giảm lượng token và cuộc gọi công cụ cho các AI agent.
 - Kaku là terminal macOS tối ưu cho lập trình AI, xây dựng trên nền WezTerm với cấu hình phông chữ, phím tắt Mac và tích hợp AI sẵn có.
 - pi-gui mang đến giao diện Electron trực quan cho pi coding agent, cho phép chạy song song nhiều luồng công việc trên các git worktree khác nhau.
@@ -54,6 +54,7 @@ source_count: 14
 - [[2026-09-26_radar_stepfun-aiStep-Code|stepfun-ai/Step-Code]] · [link](https://github.com/stepfun-ai/Step-Code)
 
 ## Liên quan
+- [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]]
 - [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]
 - [[Radar — Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI (chi tiết)]]
 - [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal (chi tiết)]]

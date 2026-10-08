@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 15
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-10-07
+updated: '2026-10-08'
 ---
 
 # Thư viện Lập trình, Phát triển Web & Nghiên cứu Hiệu năng — Chi tiết
@@ -45,3 +45,6 @@ Về xử lý tài liệu và bảo mật dữ liệu, `Chandra OCR 2` giới th
 - [[2026-10-01_radar_SemiAnalysisAIInferenceX|SemiAnalysisAI/InferenceX]] · [link](https://github.com/SemiAnalysisAI/InferenceX)
 - [[2026-09-30_radar_ashhartTensorFold|ashhart/TensorFold]] · [link](https://github.com/ashhart/TensorFold)
 - [[2026-09-30_radar_Rizzo-AI-Academyrizzo-pii|Rizzo-AI-Academy/rizzo-pii]] · [link](https://github.com/Rizzo-AI-Academy/rizzo-pii)
+
+## Liên quan
+- [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI]]

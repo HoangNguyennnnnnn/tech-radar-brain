@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-08'
 status: draft
 source_count: 15
 ---
@@ -37,3 +41,6 @@ source_count: 15
 - [[2026-08-08_radar_glzr-ioglazewm|glzr-io/glazewm]] · [link](https://github.com/glzr-io/glazewm)
 - [[2026-08-08_radar_payloadcmspayload|payloadcms/payload]] · [link](https://github.com/payloadcms/payload)
 - [[2026-08-08_radar_element-pluselement-plus|element-plus/element-plus]] · [link](https://github.com/element-plus/element-plus)
+
+## Liên quan
+- [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]

@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-10-07'
+updated: '2026-10-08'
 ---
 
 # Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu
@@ -41,6 +41,7 @@ updated: '2026-10-07'
 - [[2026-09-30_radar_Rizzo-AI-Academyrizzo-pii|Rizzo-AI-Academy/rizzo-pii]] · [link](https://github.com/Rizzo-AI-Academy/rizzo-pii)
 
 ## Liên quan
+- [[Radar — An ninh mạng, Giám sát và Kiểm thử Tự động]]
 - [[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team]]
 - [[Radar — An ninh mạng và Kiểm thử Bảo mật (chi tiết)]]
 - [[Radar — An ninh mạng và Kiểm thử Bảo mật]]

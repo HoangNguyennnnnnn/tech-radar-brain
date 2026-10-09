@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Model Context Protocol
 - MCP
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-07'
+updated: '2026-10-09'
 ---
 
 # Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent
@@ -52,6 +52,7 @@ updated: '2026-10-07'
 - [[2026-09-30_radar_topoteretescognee|topoteretes/cognee]] · [link](https://github.com/topoteretes/cognee)
 
 ## Liên quan
+- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp]]
 - [[Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent]]
 - [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]]
 - [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI (chi tiết)]]

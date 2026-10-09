@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - SpiderFoot
 - check-if-email-exists
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-14'
+updated: '2026-10-09'
 ---
 
 # An ninh mạng, OSINT & Quản trị Hệ thống (Cybersecurity, OSINT & System Admin)
@@ -43,6 +43,7 @@ updated: '2026-09-14'
 - [[2026-09-11_radar_polarsquadkrops|polarsquad/krops]] · [link](https://github.com/polarsquad/krops)
 
 ## Liên quan
+- [[Radar — Tiện ích Số, OSINT và Công cụ Chuyên biệt]]
 - [[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động (chi tiết)]]
 - [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động (chi tiết)]]
 - [[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động]]

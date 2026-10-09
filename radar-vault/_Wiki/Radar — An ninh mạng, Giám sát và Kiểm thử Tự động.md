@@ -26,7 +26,7 @@ updated: '2026-10-08'
 - **ARES** cung cấp nền tảng tự động hóa chiến dịch Red-team có kiểm soát, sử dụng bộ giải tấn công DAG và cơ chế kiểm soát OPSEC.
 - **GhostTrack** là công cụ OSINT hỗ trợ thu thập thông tin, định vị IP, tra cứu số điện thoại và tên người dùng trên mạng xã hội.
 - **Thư viện Python chính thức của [[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team|Shodan]]** hỗ trợ lập trình viên tự động hóa việc tìm kiếm các thiết bị kết nối Internet và giám sát cảnh báo mạng.
-- **Khung kiểm thử e2e** cho phép mô tả mục tiêu bằng ngôn ngữ tự nhiên để AI agent tự động vận hành và kiểm tra ứng dụng web/di động.
+- **Khung kiểm thử [[Radar — An ninh, Kiểm thử và Đánh giá AI|e2e]]** cho phép mô tả mục tiêu bằng ngôn ngữ tự nhiên để AI agent tự động vận hành và kiểm tra ứng dụng web/di động.
 
 ## Chi tiết
 

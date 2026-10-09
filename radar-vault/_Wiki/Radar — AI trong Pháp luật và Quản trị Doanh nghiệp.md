@@ -3,7 +3,7 @@ aliases:
 - AI trong Pháp luật
 - Quản trị Doanh nghiệp
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

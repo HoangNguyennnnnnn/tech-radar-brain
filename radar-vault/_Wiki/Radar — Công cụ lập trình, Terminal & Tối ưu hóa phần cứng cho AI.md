@@ -26,7 +26,7 @@ updated: '2026-10-06'
 - **TensorFold** hỗ trợ giải mã và vận hành các mô hình ngôn ngữ lớn (LLM) tốc độ cao trên Apple Silicon (MLX) và GPU [[NVIDIA]] qua API tương thích OpenAI.
 - **Kaku** là terminal macOS được cấu hình sẵn tối ưu cho việc lập trình chung với các công cụ AI, phát triển dựa trên WezTerm.
 - **pi-gui** cung cấp giao diện đồ họa Electron cho trình chạy agent `pi-coding-agent`, hỗ trợ chạy song song nhiều luồng trên các nhánh Git khác nhau.
-- **pstack-claude** chuyển đổi các kỹ năng Cursor (pstack) sang các nền tảng Agent khác như Claude Code, Codex, và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]].
+- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|pstack-claude]]** chuyển đổi các kỹ năng Cursor (pstack) sang các nền tảng Agent khác như Claude Code, Codex, và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]].
 
 ## Chi tiết
 

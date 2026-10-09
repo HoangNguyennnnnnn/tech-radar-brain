@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-09
-status: draft
 source_count: 13
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-09
 ---
 
 # Các dự án mã nguồn mở độc đáo và Tài liệu Giáo dục (Unique OSS Projects & — Chi tiết

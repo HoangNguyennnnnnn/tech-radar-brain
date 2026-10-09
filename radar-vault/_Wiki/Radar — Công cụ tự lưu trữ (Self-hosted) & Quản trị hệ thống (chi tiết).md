@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 12
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-10-07
+updated: '2026-10-09'
 ---
 
 # Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống — Chi tiết
@@ -46,3 +46,6 @@ updated: 2026-10-07
 - [[2026-10-02_radar_qbittorrentsearch-plugins|qbittorrent/search-plugins]] · [link](https://github.com/qbittorrent/search-plugins)
 - [[2026-09-30_radar_mealie-recipesmealie|mealie-recipes/mealie]] · [link](https://github.com/mealie-recipes/mealie)
 - [[2026-09-29_radar_Gimanhtaskview-community|Gimanh/taskview-community]] · [link](https://github.com/Gimanh/taskview-community)
+
+## Liên quan
+- [[Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân]]

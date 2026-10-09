@@ -4207,3 +4207,35 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 720 gray
 
 ## [2026-10-08] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-09] radar | 10 note
+→ mode=llm · 1 cập nhật · 9 archived
+
+## [2026-10-09] evolve | Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent
+→ nối Radar — Khung phát triển và Môi trường chạy AI Agent, Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks), Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)
+
+## [2026-10-09] evolve | Radar — An ninh, Kiểm thử và Đánh giá AI
+→ nối Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation) (chi tiết)
+
+## [2026-10-09] evolve | Radar — Giao thức Model Context Protocol (MCP) và Tích hợp
+→ nối Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent, Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI, Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent (chi tiết)
+
+## [2026-10-09] evolve | Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI
+→ nối Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models (chi tiết), Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI, Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models
+
+## [2026-10-09] evolve | Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI
+→ nối Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập, Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập (chi tiết), Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models
+
+## [2026-10-09] evolve | Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân
+→ nối Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân, Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống, Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống (chi tiết)
+
+## [2026-10-09] evolve | Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành
+→ nối Radar — Giả lập, Đồ họa và Đa phương tiện, Radar — Giả lập, Đồ họa và Đa phương tiện (chi tiết), Radar — Giả lập, Trò chơi & Đa phương tiện
+
+## [2026-10-09] evolve | Radar — Tiện ích Số, OSINT và Công cụ Chuyên biệt
+→ nối Radar — Công cụ dòng lệnh và Tiện ích hệ thống, Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích, Radar — An ninh mạng, OSINT & Quản trị Hệ thống (Cybersecurity, OSINT & System Admin)
+
+## [2026-10-09] link | 24 link / 20 trang
+→ cascade T0/T1 · 732 gray
+
+## [2026-10-09] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

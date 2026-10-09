@@ -13,7 +13,7 @@ aliases:
 - ArtCraft
 - UniMate
 - Vela
-updated: '2026-10-08'
+updated: '2026-10-09'
 status: draft
 source_count: 9
 ---
@@ -47,6 +47,7 @@ source_count: 9
 - [[2026-10-02_radar_JayWebtechautoshorts|JayWebtech/autoshorts]] · [link](https://github.com/JayWebtech/autoshorts)
 
 ## Liên quan
+- [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành]]
 - [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]]
 - [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập]]
 - [[Radar — Giả lập, Trò chơi & Đa phương tiện]]

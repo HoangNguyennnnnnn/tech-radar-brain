@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-08-08
+updated: '2026-10-09'
 ---
 
 # Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation) — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-08-08
 - [[2026-08-07_radar_Unclecheng-liVulnClaw|Unclecheng-li/VulnClaw]] · [link](https://github.com/Unclecheng-li/VulnClaw)
 - [[2026-08-06_radar_uberADR|uber/ADR]] · [link](https://github.com/uber/ADR)
 - [[2026-08-06_radar_sierra-researchtau2-bench|sierra-research/tau2-bench]] · [link](https://github.com/sierra-research/tau2-bench)
+
+## Liên quan
+- [[Radar — An ninh, Kiểm thử và Đánh giá AI]]

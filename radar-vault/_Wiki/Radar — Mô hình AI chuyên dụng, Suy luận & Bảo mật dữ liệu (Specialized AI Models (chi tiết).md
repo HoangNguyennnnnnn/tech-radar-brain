@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-10-05
+updated: '2026-10-09'
 ---
 
 # Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-10-05
 - [[2026-10-01_radar_SemiAnalysisAIInferenceX|SemiAnalysisAI/InferenceX]] · [link](https://github.com/SemiAnalysisAI/InferenceX)
 - [[2026-09-30_radar_ashhartTensorFold|ashhart/TensorFold]] · [link](https://github.com/ashhart/TensorFold)
 - [[2026-09-30_radar_Rizzo-AI-Academyrizzo-pii|Rizzo-AI-Academy/rizzo-pii]] · [link](https://github.com/Rizzo-AI-Academy/rizzo-pii)
+
+## Liên quan
+- [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI]]

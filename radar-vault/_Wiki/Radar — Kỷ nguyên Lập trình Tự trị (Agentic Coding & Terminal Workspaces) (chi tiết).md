@@ -30,7 +30,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 *   **[[Radar — Kỷ nguyên Lập trình Tự trị (Agentic Coding & Terminal Workspaces)|Kun]]**: Không gian làm việc [[AI Agent]] ưu tiên chạy cục bộ (local-first), kết nối giao diện đồ họa (GUI) và terminal (TUI) qua một runtime chung (`kun serve`), hỗ trợ lập trình, viết lách, thiết kế và nghiên cứu tự động.
 *   **SwarmForge**: Nền tảng điều phối nhiều [[AI Agent]] dựa trên tmux, cho phép các agent cộng tác trên các nhánh git worktree khác nhau một cách có kỷ luật.
 *   **Prime Agent**: Agent tự cải thiện dựa trên mô hình RLM (Reinforcement Learning Model).
-*   **Agency Agents** (`agency-agents`): Ứng dụng hỗ trợ cài đặt nhanh các nhân vật agent chuyên biệt vào Claude Code hoặc Cursor.
+*   **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]** (`agency-agents`): Ứng dụng hỗ trợ cài đặt nhanh các nhân vật agent chuyên biệt vào Claude Code hoặc Cursor.
 *   **ai-website-cloner-template**: Công cụ hỗ trợ sao chép giao diện website sang Next.js bằng câu lệnh `/clone-website` thông qua agent.
 *   **agents**: Chợ plugin agentic tương thích với nhiều nền tảng dòng lệnh khác nhau.
 

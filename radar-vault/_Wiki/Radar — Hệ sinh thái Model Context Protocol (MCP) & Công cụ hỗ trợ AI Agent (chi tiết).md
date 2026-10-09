@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-10-08'
+updated: '2026-10-09'
 status: draft
 source_count: 12
 ---
@@ -46,4 +46,5 @@ Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật
 - [[2026-09-30_radar_topoteretescognee|topoteretes/cognee]] · [link](https://github.com/topoteretes/cognee)
 
 ## Liên quan
+- [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp]]
 - [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI]]

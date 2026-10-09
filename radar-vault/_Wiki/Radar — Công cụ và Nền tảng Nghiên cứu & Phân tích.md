@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GIS
 - Wealthfolio
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-17'
+updated: '2026-10-09'
 ---
 
 # Công cụ và Nền tảng Nghiên cứu & Phân tích
@@ -43,6 +43,7 @@ updated: '2026-09-17'
 - [[2026-09-13_radar_jordan-gibbshyperresearch|jordan-gibbs/hyperresearch]] · [link](https://github.com/jordan-gibbs/hyperresearch)
 
 ## Liên quan
+- [[Radar — Tiện ích Số, OSINT và Công cụ Chuyên biệt]]
 - [[Radar — Công cụ Phân tích và Giám sát Dữ liệu (chi tiết)]]
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools) (chi tiết)]]
 - [[Radar — AI trong Nghiên cứu, Phân tích Dữ liệu và Tài chính]]

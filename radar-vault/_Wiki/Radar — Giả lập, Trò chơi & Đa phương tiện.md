@@ -12,7 +12,7 @@ aliases:
 - Exodium
 - AutoShorts
 - PipePipe
-updated: '2026-10-08'
+updated: '2026-10-09'
 status: draft
 source_count: 8
 ---
@@ -44,6 +44,7 @@ source_count: 8
 - [[2026-09-29_radar_InfinityLoop1308PipePipe|InfinityLoop1308/PipePipe]] · [link](https://github.com/InfinityLoop1308/PipePipe)
 
 ## Liên quan
+- [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện]]
 - [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming) (chi tiết)]]
 - [[Radar — Trình giả lập và Trình khởi chạy game cổ điển]]

@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-02'
+updated: '2026-10-09'
 ---
 
 # Khung phát triển và Môi trường chạy AI Agent
@@ -38,6 +38,7 @@ updated: '2026-10-02'
 - [[2026-09-18_radar_verceleve|vercel/eve]] · [link](https://github.com/vercel/eve)
 
 ## Liên quan
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Khung phát triển và Điều phối AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Agentgateway
 - Mastra
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-28'
+updated: '2026-10-09'
 ---
 
 # Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)
@@ -43,6 +43,7 @@ updated: '2026-08-28'
 - [[2026-08-25_radar_trayceraitraycer|traycerai/traycer]] · [link](https://github.com/traycerai/traycer)
 
 ## Liên quan
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
 - [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent (chi tiết)]]

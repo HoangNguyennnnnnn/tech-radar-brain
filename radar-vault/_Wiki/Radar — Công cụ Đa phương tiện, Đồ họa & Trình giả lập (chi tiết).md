@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 9
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-07
+updated: '2026-10-09'
 ---
 
 # Công cụ Đa phương tiện, Đồ họa & Trình giả lập — Chi tiết
@@ -39,3 +39,6 @@ Bên cạnh đó, `ALVR` (Air Light VR) tiếp tục là giải pháp mã nguồ
 - [[2026-10-04_radar_pablostanleyyoinks|pablostanley/yoinks]] · [link](https://github.com/pablostanley/yoinks)
 - [[2026-10-04_radar_Friedrich-MUniMate|Friedrich-M/UniMate]] · [link](https://github.com/Friedrich-M/UniMate)
 - [[2026-10-02_radar_JayWebtechautoshorts|JayWebtech/autoshorts]] · [link](https://github.com/JayWebtech/autoshorts)
+
+## Liên quan
+- [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI]]

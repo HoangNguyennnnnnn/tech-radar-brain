@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Chandra OCR 2
 - UniMate
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-06'
+updated: '2026-10-09'
 ---
 
 # Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models
@@ -42,6 +42,8 @@ updated: '2026-10-06'
 - [[2026-09-30_radar_Rizzo-AI-Academyrizzo-pii|Rizzo-AI-Academy/rizzo-pii]] · [link](https://github.com/Rizzo-AI-Academy/rizzo-pii)
 
 ## Liên quan
+- [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI]]
+- [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI]]
 - [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân]]
 - [[Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI]]
 - [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]

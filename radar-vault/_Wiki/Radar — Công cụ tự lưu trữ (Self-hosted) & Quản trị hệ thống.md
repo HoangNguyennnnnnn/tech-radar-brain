@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Self-hosted
 - Mailflare
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-08'
+updated: '2026-10-09'
 ---
 
 # Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống
@@ -53,6 +53,7 @@ updated: '2026-10-08'
 - [[2026-09-29_radar_Gimanhtaskview-community|Gimanh/taskview-community]] · [link](https://github.com/Gimanh/taskview-community)
 
 ## Liên quan
+- [[Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân]]
 - [[Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân]]
 - [[Radar — DevOps, Cơ sở dữ liệu & Điều phối quy trình]]
 - [[Radar — Công cụ Self-hosted & Tiện ích hệ thống]]

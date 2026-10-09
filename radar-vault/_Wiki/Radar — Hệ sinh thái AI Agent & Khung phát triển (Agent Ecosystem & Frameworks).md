@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-09-24'
+updated: '2026-10-09'
 ---
 
 # Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)
@@ -46,6 +46,7 @@ updated: '2026-09-24'
 - [[2026-09-19_radar_codercoder|coder/coder]] · [link](https://github.com/coder/coder)
 
 ## Liên quan
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
 - [[Radar — Kỹ năng và Tích hợp công cụ cho AI Agent]]
 - [[Radar — Khung phát triển và Điều phối AI Agent]]
 - [[Radar — Khung phát triển & SDK cho AI Agent]]

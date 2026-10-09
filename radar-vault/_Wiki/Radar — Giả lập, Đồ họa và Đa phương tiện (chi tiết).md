@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-08
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-09'
 status: draft
 source_count: 9
 ---
@@ -34,3 +38,6 @@ source_count: 9
 - [[2026-10-04_radar_LuxAlgoVela|LuxAlgo/Vela]] · [link](https://github.com/LuxAlgo/Vela)
 - [[2026-10-04_radar_Friedrich-MUniMate|Friedrich-M/UniMate]] · [link](https://github.com/Friedrich-M/UniMate)
 - [[2026-10-02_radar_JayWebtechautoshorts|JayWebtech/autoshorts]] · [link](https://github.com/JayWebtech/autoshorts)
+
+## Liên quan
+- [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành]]

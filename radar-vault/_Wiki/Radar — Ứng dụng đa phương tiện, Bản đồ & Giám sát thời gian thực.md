@@ -27,7 +27,7 @@ updated: '2026-08-31'
 - [[Radar — Ứng dụng AI tạo tác & Đa phương tiện|God's Eye View]] và World Monitor tổng hợp các nguồn dữ liệu mở (OSINT) như định vị máy bay, tàu biển, động đất, camera công cộng lên bản đồ 3D trực quan.
 - [[Radar — Giám sát địa lý, Không gian & Mô phỏng thời gian thực|FlightScnr Pi]] biến Raspberry Pi và màn hình tròn 4 inch thành một radar theo dõi hàng hải và hàng không thời gian thực tại thực địa.
 - GPT-SoVITS hỗ trợ chuyển đổi văn bản thành giọng nói (TTS) và giả lập giọng nói (voice cloning) chất lượng cao chỉ với 1 phút dữ liệu huấn luyện.
-- wacrm cung cấp giải pháp CRM tự lưu trữ (self-host) cho WhatsApp tích hợp trợ lý soạn thảo tin nhắn bằng AI.
+- wacrm cung cấp giải pháp CRM tự lưu trữ (self-host) cho [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|WhatsApp]] tích hợp trợ lý soạn thảo tin nhắn bằng AI.
 
 ## Chi tiết
 

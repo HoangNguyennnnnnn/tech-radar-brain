@@ -28,7 +28,7 @@ updated: '2026-09-03'
 - Osmantic ODS biến máy tính cá nhân thành một máy chủ AI cục bộ tích hợp sẵn Ollama, Open WebUI, n8n và ComfyUI.
 - DBX là trình quản lý cơ sở dữ liệu siêu nhẹ (20 MB) hỗ trợ hơn 80 loại database, tích hợp sẵn AI và giao thức MCP.
 - OpenLogi là giải pháp thay thế mã nguồn mở, chạy cục bộ cho phần mềm Logitech Options+, viết bằng Rust.
-- BPB Worker Panel và TG WS Proxy cung cấp các giải pháp vượt tường lửa, định tuyến DNS và tăng tốc độ kết nối Telegram/VLESS.
+- BPB Worker Panel và TG WS Proxy cung cấp các giải pháp vượt tường lửa, định tuyến [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|DNS]] và tăng tốc độ kết nối Telegram/VLESS.
 
 ## Chi tiết
 

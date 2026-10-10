@@ -24,7 +24,7 @@ updated: '2026-09-21'
 
 - BPB-Worker-Panel cung cấp giao diện quản lý cấu hình proxy (VLESS, Trojan, Warp) và máy chủ DoH riêng tư miễn phí.
 - Cloudflare phát triển `quiche`, thư viện triển khai giao thức vận chuyển QUIC và HTTP/3 bằng ngôn ngữ Rust.
-- `quiche` được tích hợp rộng rãi trong mạng lưới biên của [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|Cloudflare]], trình phân giải DNS của Android và công cụ curl.
+- `quiche` được tích hợp rộng rãi trong mạng lưới biên của [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|Cloudflare]], trình phân giải [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|DNS]] của Android và công cụ curl.
 
 ## Chi tiết
 

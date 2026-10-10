@@ -1,8 +1,21 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Rust", "SQLx", "RustDesk", "Ratatui", "Gitoxide", "GitButler", "Sniffnet", "Martin", "OpenDAL"]
-updated: 2026-09-19
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Rust
+- SQLx
+- RustDesk
+- Ratatui
+- Gitoxide
+- GitButler
+- Sniffnet
+- Martin
+- OpenDAL
+updated: '2026-10-10'
 status: draft
 source_count: 15
 ---
@@ -44,6 +57,7 @@ source_count: 15
 - [[2026-08-28_radar_GyulyVGCsniffnet|GyulyVGC/sniffnet]] · [link](https://github.com/GyulyVGC/sniffnet)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
 - [[Radar — Hệ sinh thái Rust & Lập trình hệ thống]]
 - [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust]]
 - [[Radar — Hệ sinh thái Công cụ Hiệu năng cao viết bằng Rust (High-Performance Rust (chi tiết)]]

@@ -36,7 +36,7 @@ updated: '2026-09-18'
 - AndroidMic biến điện thoại Android thành micro cho PC.
 - Reacher kiểm tra sự tồn tại của email mà không cần gửi email.
 - iLoader giúp cài đặt SideStore và quản lý tệp ghép nối.
-- DeskcommCRM là hệ thống bán hàng AI tự lưu trữ, tích hợp CRM và WhatsApp.
+- DeskcommCRM là hệ thống bán hàng AI tự lưu trữ, tích hợp CRM và [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|WhatsApp]].
 
 ## Chi tiết
 

@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-20'
+updated: '2026-10-10'
 ---
 
 # Công cụ phát triển & Tiện ích hệ thống (Rust-based)
@@ -48,6 +48,7 @@ updated: '2026-09-20'
 - [[2026-09-04_radar_fujiapple852trippy|fujiapple852/trippy]] · [link](https://github.com/fujiapple852/trippy)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
 - [[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust]]
 - [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust]]
 - [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust]]

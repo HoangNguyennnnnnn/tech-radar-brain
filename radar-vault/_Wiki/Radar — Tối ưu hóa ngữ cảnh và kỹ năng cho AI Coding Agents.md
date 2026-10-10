@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codex
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-29'
+updated: '2026-10-10'
 ---
 
 # Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents
@@ -44,6 +44,7 @@ updated: '2026-07-29'
 - [[2026-07-27_radar_affaan-mECC|affaan-m/ECC]] · [link](https://github.com/affaan-m/ECC)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ AI Coding & Agent]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

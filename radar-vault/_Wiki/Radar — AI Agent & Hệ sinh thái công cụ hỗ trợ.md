@@ -1,5 +1,10 @@
 ---
-aliases: ["MCP", "Claude Code", "Codex", "Agent Governance"]
+type: note
+aliases:
+- MCP
+- Claude Code
+- Codex
+- Agent Governance
 source_count: 14
 status: draft
 tags:
@@ -7,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-24'
+updated: '2026-10-10'
 ---
 
 # AI Agent & Hệ sinh thái công cụ hỗ trợ
@@ -43,6 +47,7 @@ updated: '2026-08-24'
 - [[2026-07-28_radar_microsoftagent-governance-tool|microsoft/agent-governance-toolkit]] · [link](https://github.com/microsoft/agent-governance-toolkit)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ AI Coding & Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ điều hành & Khung điều phối AI Agent]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]

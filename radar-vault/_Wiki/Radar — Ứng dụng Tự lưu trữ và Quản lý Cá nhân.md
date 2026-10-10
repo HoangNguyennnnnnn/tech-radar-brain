@@ -23,7 +23,7 @@ updated: '2026-10-09'
 
 ## Điểm chính
 
-- **Homarr** là bảng điều khiển (dashboard) hiện đại, hỗ trợ kéo thả, tích hợp hơn 40 ứng dụng tự lưu trữ và quản lý người dùng qua OIDC/LDAP.
+- **Homarr** là bảng điều khiển ([[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu|dashboard]]) hiện đại, hỗ trợ kéo thả, tích hợp hơn 40 ứng dụng tự lưu trữ và quản lý người dùng qua OIDC/LDAP.
 - **[[Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân|FounderOS]]** cung cấp trung tâm điều hành doanh nghiệp một thành viên, tích hợp các phòng ban hỗ trợ bởi AI, tài chính và đồ thị tri thức trên nền SQLite.
 - **Mailflare** và **WA-AKG** hỗ trợ tự lưu trữ hệ thống email (trên Cloudflare) và cổng tự động hóa WhatsApp Gateway đa phiên (Next.js 15, Baileys).
 - **openGym** và **Mealie** là các ứng dụng tự lưu trữ giúp theo dõi tập luyện thể hình (hỗ trợ offline, passkey) và quản lý công thức nấu ăn, lên kế hoạch bữa ăn.

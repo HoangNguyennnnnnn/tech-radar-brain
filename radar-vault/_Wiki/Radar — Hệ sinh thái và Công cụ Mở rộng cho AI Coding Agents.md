@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-09-29'
+updated: '2026-10-10'
 ---
 
 # Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents
@@ -47,6 +47,7 @@ updated: '2026-09-29'
 - [[2026-09-25_radar_DeusDatacodebase-memory-mcp|DeusData/codebase-memory-mcp]] · [link](https://github.com/DeusData/codebase-memory-mcp)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ AI Coding & Agent]]
 - [[Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]

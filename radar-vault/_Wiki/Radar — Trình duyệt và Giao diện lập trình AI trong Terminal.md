@@ -30,7 +30,7 @@ updated: '2026-10-08'
 - **Kaku** là terminal macOS tối ưu cho lập trình AI, phát triển dựa trên WezTerm với cấu hình phông chữ, phím tắt Mac và tích hợp AI sẵn có.
 - **CodeGraph** cung cấp đồ thị tri thức mã nguồn cục bộ (100% local) bằng Rust, giúp giảm token và số lượt gọi công cụ cho các agent như Claude Code, Cursor.
 - **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]** và **pi-gui** mang đến giao diện native/Electron để quản lý, cài đặt các nhân vật agent (personas) và chạy song song các luồng lập trình.
-- **Obsidian Mind** và **pstack-claude** tối ưu hóa quy trình làm việc của Claude Code và các agent khác thông qua bộ nhớ Obsidian tự sắp xếp và các kỹ năng chuẩn hóa.
+- **Obsidian Mind** và **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|pstack-claude]]** tối ưu hóa quy trình làm việc của Claude Code và các agent khác thông qua bộ nhớ Obsidian tự sắp xếp và các kỹ năng chuẩn hóa.
 - **Prompt Optimizer** hỗ trợ tối ưu hóa, thử nghiệm và quản lý tài sản prompt AI dưới dạng ứng dụng web, desktop hoặc tiện ích mở rộng Chrome.
 
 ## Chi tiết

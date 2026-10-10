@@ -26,7 +26,7 @@ updated: 2026-10-09
 - Các giải pháp tối ưu hóa token và bộ nhớ dài hạn giúp AI coding agent hoạt động thông minh và tiết kiệm chi phí hơn.
 - Xerj giúp giảm tới 40 lần lượng token tiêu thụ so với lệnh grep truyền thống nhờ khả năng tự động lập chỉ mục (autoindex) dữ liệu cục bộ.
 - CodeGraph xây dựng đồ thị tri thức mã nguồn cục bộ 100%, giúp các agent nắm bắt ngữ cảnh nhanh chóng mà không cần gọi nhiều API.
-- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|OptMem]] và Obsidian Mind cung cấp cơ chế lưu trữ bộ nhớ vĩnh viễn cho agent, giúp tích lũy ngữ cảnh qua từng phiên làm việc.
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|OptMem]] và [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal|Obsidian Mind]] cung cấp cơ chế lưu trữ bộ nhớ vĩnh viễn cho agent, giúp tích lũy ngữ cảnh qua từng phiên làm việc.
 - cmux và pi-gui mang đến giao diện dòng lệnh (terminal) và đồ họa (GUI) chuyên dụng, hỗ trợ chạy agent song song và quản lý luồng công việc trực quan.
 
 ## Chi tiết

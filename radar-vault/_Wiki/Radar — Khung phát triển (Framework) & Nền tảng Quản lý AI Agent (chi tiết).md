@@ -37,7 +37,7 @@ Vấn đề mất ngữ cảnh giữa các phiên làm việc của agent đư�
 
 **Ứng dụng thực thi và quy trình làm việc:**
 - **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]**: Giải quyết bài toán phân mảnh định dạng agent bằng cách cung cấp một trình cài đặt native giúp đồng bộ hóa các vai trò agent trên các công cụ lập trình phổ biến như Claude Code, Cursor, hay Copilot.
-- **pstack-claude**: Mang đến các quy trình làm việc (workflow) nghiêm ngặt được tối ưu hóa từ Cursor sang các nền tảng agent khác, hỗ trợ cả kiểm chứng mô hình TLA+ và chứng minh Lean thông qua plugin bổ sung.
+- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|pstack-claude]]**: Mang đến các quy trình làm việc (workflow) nghiêm ngặt được tối ưu hóa từ Cursor sang các nền tảng agent khác, hỗ trợ cả kiểm chứng mô hình TLA+ và chứng minh Lean thông qua plugin bổ sung.
 
 ## Nguồn (11)
 - [[2026-10-08_radar_msitarzewskiagency-agents-app|msitarzewski/agency-agents-app]] · [link](https://github.com/msitarzewski/agency-agents-app)

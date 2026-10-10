@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-10-09'
+updated: '2026-10-10'
 ---
 
 # Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models
@@ -42,6 +42,7 @@ updated: '2026-10-09'
 - [[2026-09-30_radar_Rizzo-AI-Academyrizzo-pii|Rizzo-AI-Academy/rizzo-pii]] · [link](https://github.com/Rizzo-AI-Academy/rizzo-pii)
 
 ## Liên quan
+- [[Radar — AI & Mô hình hóa dữ liệu chuyên sâu]]
 - [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI]]
 - [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI]]
 - [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân]]

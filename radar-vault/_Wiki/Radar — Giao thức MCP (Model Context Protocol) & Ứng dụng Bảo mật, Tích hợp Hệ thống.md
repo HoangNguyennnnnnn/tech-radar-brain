@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Model Context Protocol
 - MCP Server
@@ -18,6 +17,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-07'
 ---
 
@@ -31,7 +31,7 @@ updated: '2026-10-07'
 - `freecad-mcp` cho phép người dùng điều khiển phần mềm thiết kế CAD 3D FreeCAD trực tiếp thông qua Claude Desktop.
 - `Escrcpy` tích hợp trợ lý AI Copilot dựa trên giao thức MCP để điều khiển và tự động hóa các thao tác trên thiết bị Android.
 - Các nền tảng quản trị dữ liệu như `DataHub` và phân tích sản phẩm như `PostHog` đều ra mắt máy chủ MCP riêng để [[AI Agent]] truy vấn thông tin.
-- `DeskcommCRM` là hệ điều hành bán hàng mã nguồn mở tích hợp sẵn các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] hỗ trợ MCP để tự động tư vấn trên WhatsApp.
+- `DeskcommCRM` là hệ điều hành bán hàng mã nguồn mở tích hợp sẵn các [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]] hỗ trợ MCP để tự động tư vấn trên [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|WhatsApp]].
 
 ## Chi tiết
 

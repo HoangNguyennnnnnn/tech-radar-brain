@@ -25,7 +25,7 @@ updated: 2026-09-22
 - **Cơ sở dữ liệu & Trích xuất dữ liệu**:
   - *HelixDB*: Loại bỏ sự cần thiết của các DB riêng biệt bằng cách hợp nhất KV, tài liệu, quan hệ, đồ thị và vector vào một nền tảng duy nhất chạy cục bộ hoặc trên Helix Cloud.
   - *GLiNER2*: Mô hình cục bộ chạy trên CPU giúp nhận diện thực thể (NER), phân loại văn bản và trích xuất quan hệ trong một lượt xử lý (forward pass) dựa trên schema định sẵn.
-  - *MinerU 4.0*: Cung cấp 4 cấp độ phân tích tài liệu (Flash, Basic, Standard, Advanced), hỗ trợ OCR và chuyển đổi nhiều định dạng (PDF, DOCX, PPTX, v.v.) thành [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]]/[[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] sẵn sàng cho Agent.
+  - *MinerU 4.0*: Cung cấp 4 cấp độ phân tích tài liệu (Flash, Basic, Standard, Advanced), hỗ trợ [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] và chuyển đổi nhiều định dạng (PDF, DOCX, PPTX, v.v.) thành [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]]/[[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] sẵn sàng cho Agent.
 
 ## Nguồn (9)
 - [[2026-09-22_radar_HelixDBhelix-db|HelixDB/helix-db]] · [link](https://github.com/HelixDB/helix-db)

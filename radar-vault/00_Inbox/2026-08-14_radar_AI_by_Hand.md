@@ -28,4 +28,4 @@ AI by Hand ✍️
  
  
  
- By subscribing, you agree Substack's Terms of Use , and acknowledge its Information Collection Notice and Privacy Policy .
+ By subscribing, you agree to Substack's Terms of Use , and acknowledge its Information Collection Notice and Privacy Policy .

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Pake
 - LocalSend
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-07'
+updated: '2026-10-11'
 ---
 
 # Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)
@@ -51,6 +51,7 @@ updated: '2026-09-07'
 - [[2026-08-11_radar_jtrookanata|jtroo/kanata]] · [link](https://github.com/jtroo/kanata)
 
 ## Liên quan
+- [[Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo]]
 - [[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết)]]
 - [[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)]]

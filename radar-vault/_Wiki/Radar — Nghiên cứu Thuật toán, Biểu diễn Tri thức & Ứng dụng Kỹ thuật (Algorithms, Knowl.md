@@ -21,7 +21,7 @@ updated: '2026-07-10'
 
 ## Điểm chính
 
-- Phân tích chi tiết cơ chế vận hành của nhân CUDA (CUDA kernel) từ mã nguồn xuống các warp trên phần cứng RTX 4090.
+- Phân tích chi tiết cơ chế vận hành của nhân [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] (CUDA kernel) từ mã nguồn xuống các warp trên phần cứng RTX 4090.
 - Giới thiệu "COOPA", kiến trúc đại lý LLM mô-đun giúp tự động hóa và tối ưu hóa việc giải quyết các bài toán Nghiên cứu Vận hành (Operations Research).
 - Đề xuất "GNBAN", mạng chú ý cơ sở đồ thị giúp dự đoán nhu cầu dài hạn trên tập hợp thực thể bán lẻ khổng lồ.
 - Giới thiệu "SemCityLoc", hệ thống định vị 6DoF trên không sử dụng mô hình thành phố 3D ngữ cảnh hóa để ước lượng tư thế của thiết bị bay không người lái (UAV).

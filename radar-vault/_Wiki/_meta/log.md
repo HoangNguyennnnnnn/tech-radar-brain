@@ -4259,3 +4259,38 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 744 gray
 
 ## [2026-10-10] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-11] radar | 10 note
+→ mode=llm · 0 cập nhật · 1 archived
+
+## [2026-10-11] evolve | Radar — Khung làm việc, Bộ nhớ và Công cụ Hỗ trợ AI Agent
+→ nối Radar — Hệ sinh thái Agent lập trình & Công cụ CLI, Radar — Công cụ hỗ trợ AI Coding & Agent (chi tiết), Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent
+
+## [2026-10-11] evolve | Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU
+→ nối Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI, Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI (chi tiết), Radar — Công cụ Lập trình, Trình biên dịch và Thư viện Hiệu năng cao (chi tiết)
+
+## [2026-10-11] evolve | Radar — An toàn AI, Red-Teaming và Đánh giá Prompt
+→ nối Radar — An ninh, Kiểm thử và Đánh giá AI, Radar — An ninh, Kiểm thử và Đánh giá AI (chi tiết), Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation) (chi tiết)
+
+## [2026-10-11] evolve | Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu
+→ nối Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI, Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media) (chi tiết), Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI (chi tiết)
+
+## [2026-10-11] evolve | Radar — Giả lập Phần cứng, Đồ họa và Kỹ thuật Ngược
+→ nối Radar — Giả lập, Đồ họa và Đa phương tiện, Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming), Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming) (chi tiết)
+
+## [2026-10-11] evolve | Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo
+→ nối Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập (chi tiết), Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở, Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)
+
+## [2026-10-11] evolve | Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng
+→ nối Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành (chi tiết), Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành
+
+## [2026-10-11] evolve | Radar — Giải pháp Tự Host (Self-Hosted), Truyền thông và Quản lý Doanh nghiệp
+→ nối Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân, Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân, Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân (chi tiết)
+
+## [2026-10-11] evolve | Radar — Kỹ thuật Phần mềm, Kiểm thử và Công cụ Dữ liệu
+→ nối Radar — Tiện ích Số, OSINT và Công cụ Chuyên biệt
+
+## [2026-10-11] link | 56 link / 51 trang
+→ cascade T0/T1 · 755 gray
+
+## [2026-10-11] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

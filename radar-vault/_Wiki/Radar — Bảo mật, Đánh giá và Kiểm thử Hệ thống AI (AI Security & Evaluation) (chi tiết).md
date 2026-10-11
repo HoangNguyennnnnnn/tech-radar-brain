@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-10-09'
+updated: '2026-10-11'
 ---
 
 # Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation) — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-10-09'
 - [[2026-08-06_radar_sierra-researchtau2-bench|sierra-research/tau2-bench]] · [link](https://github.com/sierra-research/tau2-bench)
 
 ## Liên quan
+- [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]
 - [[Radar — An ninh, Kiểm thử và Đánh giá AI]]

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - RAG
 - Semantic Layer
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-20'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-09-20'
 ## Điểm chính
 
 - Xu hướng chuyển dịch sang RAG thế hệ mới tích hợp Agent (Agentic RAG) và tự động hóa quản lý tri thức.
-- Tencent ra mắt [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)|WeKnora]], nền tảng tri thức LLM mã nguồn mở giúp biến tài liệu thô thành Wiki tự duy trì và đồ thị tri thức tương tác.
+- [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] ra mắt [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)|WeKnora]], nền tảng tri thức LLM mã nguồn mở giúp biến tài liệu thô thành Wiki tự duy trì và đồ thị tri thức tương tác.
 - Onyx cung cấp nền tảng AI mã nguồn mở hỗ trợ Agentic RAG, Deep Research và kết nối hơn 50 nguồn dữ liệu qua MCP.
 - Cube Core đóng vai trò lớp ngữ nghĩa (semantic layer) không giao diện (headless) giúp định nghĩa metrics một lần và dùng chung cho cả BI và AI Agent.
 - QuantMind tối ưu hóa việc trích xuất và truy xuất tri thức tài chính định lượng theo hướng thân thiện với Agent (agent-native).

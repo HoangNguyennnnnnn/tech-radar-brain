@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-09'
+updated: '2026-10-11'
 ---
 
 # Công cụ Đa phương tiện, Đồ họa & Trình giả lập — Chi tiết
@@ -41,4 +41,5 @@ Bên cạnh đó, `ALVR` (Air Light VR) tiếp tục là giải pháp mã nguồ
 - [[2026-10-02_radar_JayWebtechautoshorts|JayWebtech/autoshorts]] · [link](https://github.com/JayWebtech/autoshorts)
 
 ## Liên quan
+- [[Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo]]
 - [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI]]

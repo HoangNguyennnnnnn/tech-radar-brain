@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-11'
 status: draft
 source_count: 6
 ---
@@ -23,3 +27,6 @@ Khả năng tương thích ngược và tối ưu hóa phần cứng cũ đang n
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 - [[2026-10-05_radar_samwhosungbenilla|samwhosung/benilla]] · [link](https://github.com/samwhosung/benilla)
 - [[2026-10-04_radar_touchHLEtouchHLE|touchHLE/touchHLE]] · [link](https://github.com/touchHLE/touchHLE)
+
+## Liên quan
+- [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]

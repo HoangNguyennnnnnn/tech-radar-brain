@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - ZeroClaw
 - Transformers
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-30'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-09-30'
 
 - Xu hướng "[[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|Local-first]]": chạy AI hoàn toàn trên máy cá nhân để đảm bảo quyền riêng tư và sở hữu dữ liệu (ZeroClaw, Microsandbox).
 - Tối ưu hóa phần cứng: biên dịch code Rust trực tiếp sang CUDA (cuda-oxide) và phân tán tài nguyên GPU qua mạng (Mesh-LLM).
-- Runtime WebAssembly (Wasmtime) trở thành tiêu chuẩn cho việc thực thi code an toàn, hiệu suất cao.
+- Runtime [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu|WebAssembly]] (Wasmtime) trở thành tiêu chuẩn cho việc thực thi code an toàn, hiệu suất cao.
 
 ## Chi tiết
 

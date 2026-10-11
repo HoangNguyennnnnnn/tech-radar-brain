@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Homarr
 - openGym
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-09'
+updated: '2026-10-11'
 ---
 
 # Ứng dụng Tự lưu trữ và Quản lý Cá nhân
@@ -44,6 +44,7 @@ updated: '2026-10-09'
 - [[2026-09-30_radar_mealie-recipesmealie|mealie-recipes/mealie]] · [link](https://github.com/mealie-recipes/mealie)
 
 ## Liên quan
+- [[Radar — Giải pháp Tự Host (Self-Hosted), Truyền thông và Quản lý Doanh nghiệp]]
 - [[Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân]]
 - [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]]
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]

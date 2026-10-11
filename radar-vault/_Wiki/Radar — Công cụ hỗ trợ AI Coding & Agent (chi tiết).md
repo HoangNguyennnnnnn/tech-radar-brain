@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 15
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-10-10
+updated: '2026-10-11'
 ---
 
 # Công cụ hỗ trợ AI Coding & Agent — Chi tiết
@@ -34,3 +34,6 @@ Các công cụ trong nhóm này tập trung vào việc tối ưu hóa hiệu s
 - [[2026-10-05_radar_agno-agiagno|agno-agi/agno]] · [link](https://github.com/agno-agi/agno)
 - [[2026-10-05_radar_breferrariobsidian-mind|breferrari/obsidian-mind]] · [link](https://github.com/breferrari/obsidian-mind)
 - [[2026-10-05_radar_getsentrytoolkit|getsentry/toolkit]] · [link](https://github.com/getsentry/toolkit)
+
+## Liên quan
+- [[Radar — Khung làm việc, Bộ nhớ và Công cụ Hỗ trợ AI Agent]]

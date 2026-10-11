@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-10-09
+updated: '2026-10-11'
 ---
 
 # Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân — Chi tiết
@@ -26,3 +26,6 @@ Trào lưu "[[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản t
 - [[2026-10-06_radar_BennettxaiFounderOS-DEMO|Bennettxai/FounderOS-DEMO]] · [link](https://github.com/Bennettxai/FounderOS-DEMO)
 - [[2026-10-04_radar_mrifqidaffaadityaWA-AKG|mrifqidaffaaditya/WA-AKG]] · [link](https://github.com/mrifqidaffaaditya/WA-AKG)
 - [[2026-10-02_radar_homarr-labshomarr|homarr-labs/homarr]] · [link](https://github.com/homarr-labs/homarr)
+
+## Liên quan
+- [[Radar — Giải pháp Tự Host (Self-Hosted), Truyền thông và Quản lý Doanh nghiệp]]

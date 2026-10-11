@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-06'
+updated: '2026-10-11'
 status: draft
 source_count: 4
 ---
@@ -28,4 +28,5 @@ source_count: 4
 - [[2026-09-29_radar_willfaustMadeira|willfaust/Madeira]] · [link](https://github.com/willfaust/Madeira)
 
 ## Liên quan
+- [[Radar — Giả lập Phần cứng, Đồ họa và Kỹ thuật Ngược]]
 - [[Radar — Giả lập, Trò chơi & Đa phương tiện]]

@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-10-10'
+updated: '2026-10-11'
 ---
 
 # Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI
@@ -39,6 +39,7 @@ updated: '2026-10-10'
 - [[2026-09-30_radar_ashhartTensorFold|ashhart/TensorFold]] · [link](https://github.com/ashhart/TensorFold)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]
 - [[Radar — AI & Mô hình hóa dữ liệu chuyên sâu]]
 - [[Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM]]
 - [[Radar — Thư viện Lập trình, Phát triển Web & Nghiên cứu Hiệu năng (chi tiết)]]

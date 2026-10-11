@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-10-09
+updated: '2026-10-11'
 ---
 
 # An ninh, Kiểm thử và Đánh giá AI — Chi tiết
@@ -27,3 +27,6 @@ Khi AI và các hệ thống tự chủ đi sâu vào vận hành doanh nghiệp
 - [[2026-10-06_radar_tester-armye2e|tester-army/e2e]] · [link](https://github.com/tester-army/e2e)
 - [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)
 - [[2026-10-02_radar_MafifriziARES|Mafifrizi/ARES]] · [link](https://github.com/Mafifrizi/ARES)
+
+## Liên quan
+- [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]

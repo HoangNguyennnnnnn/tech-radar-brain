@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-11'
 status: draft
 source_count: 10
 ---
@@ -27,3 +31,6 @@ Sự phát triển của phần mềm hiện đại đòi hỏi sự tối ưu h
 - [[2026-10-02_radar_rubysroundhouse|rubys/roundhouse]] · [link](https://github.com/rubys/roundhouse)
 - [[2026-10-02_radar_iced-rsiced|iced-rs/iced]] · [link](https://github.com/iced-rs/iced)
 - [[2026-10-01_radar_cloudflarevinext|cloudflare/vinext]] · [link](https://github.com/cloudflare/vinext)
+
+## Liên quan
+- [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]

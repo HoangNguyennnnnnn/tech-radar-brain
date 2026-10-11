@@ -12,7 +12,7 @@ aliases:
 - ALVR
 - benilla
 - esp32-c3-adblock
-updated: '2026-10-09'
+updated: '2026-10-11'
 status: draft
 source_count: 6
 ---
@@ -42,6 +42,7 @@ source_count: 6
 - [[2026-10-04_radar_touchHLEtouchHLE|touchHLE/touchHLE]] · [link](https://github.com/touchHLE/touchHLE)
 
 ## Liên quan
+- [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]
 - [[Radar — Giả lập, Trò chơi & Đa phương tiện]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện (chi tiết)]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện]]

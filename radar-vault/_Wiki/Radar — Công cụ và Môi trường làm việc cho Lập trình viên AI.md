@@ -26,7 +26,7 @@ updated: '2026-08-28'
 - Sự chuyển dịch mạnh mẽ sang môi trường làm việc tối ưu hóa cho AI agent, giúp một lập trình viên có thể vận hành với hiệu suất tương đương một đội ngũ lớn.
 - `gstack` của Garry Tan (CEO Y Combinator) chia sẻ cấu hình Claude Code thực tế giúp tăng tốc độ phân phối sản phẩm gấp nhiều lần.
 - Các công cụ quản lý luồng công việc song song như `worktrunk` (quản lý Git worktree cho agent) và `luvus` (trung tâm điều khiển trạng thái agent).
-- Giải pháp tương tác trình duyệt thực tế `BrowserSkill` từ Tencent và cổng kết nối cục bộ `cursor-byok` giúp tùy biến mô hình cho Cursor.
+- Giải pháp tương tác trình duyệt thực tế `BrowserSkill` từ [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] và cổng kết nối cục bộ `cursor-byok` giúp tùy biến mô hình cho Cursor.
 
 ## Chi tiết
 

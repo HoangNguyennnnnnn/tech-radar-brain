@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-10-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-10-11'
 status: draft
 source_count: 2
 ---
@@ -19,3 +23,6 @@ Việc chuẩn bị dữ liệu sạch từ các tài liệu PDF và hình ảnh
 ## Nguồn (2)
 - [[2026-10-09_radar_allenaiolmocr|allenai/olmocr]] · [link](https://github.com/allenai/olmocr)
 - [[2026-10-05_radar_datalab-tochandra|datalab-to/chandra]] · [link](https://github.com/datalab-to/chandra)
+
+## Liên quan
+- [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu]]

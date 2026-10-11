@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-10-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-10-11'
 status: draft
 source_count: 9
 ---
@@ -24,3 +28,6 @@ Các công cụ này giải quyết nhu cầu trích xuất và xử lý dữ li
 - [[2026-10-04_radar_hicccc77WeFlow|hicccc77/WeFlow]] · [link](https://github.com/hicccc77/WeFlow)
 - [[2026-10-04_radar_mrifqidaffaadityaWA-AKG|mrifqidaffaaditya/WA-AKG]] · [link](https://github.com/mrifqidaffaaditya/WA-AKG)
 - [[2026-10-04_radar_pablostanleyyoinks|pablostanley/yoinks]] · [link](https://github.com/pablostanley/yoinks)
+
+## Liên quan
+- [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu]]

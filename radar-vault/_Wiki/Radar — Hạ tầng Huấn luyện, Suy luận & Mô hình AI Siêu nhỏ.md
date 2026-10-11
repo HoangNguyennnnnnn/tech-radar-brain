@@ -24,7 +24,7 @@ updated: '2026-08-30'
 ## Điểm chính
 
 - Thư viện Transformers của [[Hugging Face]] tiếp tục là trung tâm định nghĩa mô hình cho toàn bộ hệ sinh thái AI.
-- vLLM tối ưu hóa hiệu năng phục vụ (serving) thông qua PagedAttention và hỗ trợ đa dạng phương thức định lượng (quantization).
+- vLLM tối ưu hóa hiệu năng phục vụ (serving) thông qua PagedAttention và hỗ trợ đa dạng phương thức định lượng ([[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|quantization]]).
 - Xu hướng mô hình siêu nhỏ (Tiny AI) với Needle 2 chỉ nặng 14MB nhưng xử lý tốt các tác vụ gọi công cụ (tool calling).
 - Bùng nổ các mô hình nền tảng đa phương tiện mã nguồn mở cho video-âm thanh đồng bộ ([[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện|LTX-2]]) và giọng nói zero-shot (IndexTTS).
 

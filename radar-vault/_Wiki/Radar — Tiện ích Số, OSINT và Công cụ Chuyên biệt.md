@@ -14,7 +14,7 @@ aliases:
 - CCF-Deadlines
 - TradingView-API
 - Vela
-updated: '2026-10-09'
+updated: '2026-10-11'
 status: draft
 source_count: 15
 ---
@@ -53,6 +53,7 @@ source_count: 15
 - [[2026-10-01_radar_ccfddlccf-deadlines|ccfddl/ccf-deadlines]] · [link](https://github.com/ccfddl/ccf-deadlines)
 
 ## Liên quan
+- [[Radar — Kỹ thuật Phần mềm, Kiểm thử và Công cụ Dữ liệu]]
 - [[Radar — An ninh mạng, OSINT & Quản trị Hệ thống (Cybersecurity, OSINT & System Admin)]]
 - [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích]]
 - [[Radar — Công cụ dòng lệnh và Tiện ích hệ thống]]

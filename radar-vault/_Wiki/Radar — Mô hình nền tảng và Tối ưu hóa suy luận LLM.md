@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - TensorRT-LLM
 - mistral.rs
@@ -12,9 +6,15 @@ aliases:
 - Higgsfield
 - LongCat-Video
 - Vercel AI SDK
-updated: '2026-10-08'
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-08'
 ---
 
 # Mô hình nền tảng và Tối ưu hóa suy luận LLM
@@ -26,7 +26,7 @@ source_count: 7
 - Google Research ra mắt TimesFM 3.0, mô hình nền tảng dự báo chuỗi thời gian hỗ trợ phân tích đa biến bản xứ.
 - Meituan giới thiệu LongCat-Video, mô hình tạo video nền tảng 13.6B tham số hỗ trợ tạo video dài nhiều phút chất lượng cao.
 - NVIDIA TensorRT-LLM liên tục tối ưu hóa hiệu năng suy luận cho DeepSeek-V4 trên kiến trúc Blackwell và các tác vụ agentic.
-- mistral.rs v0.8.2 tối ưu hóa hiệu năng CUDA trên các dòng GPU GB10, B200 và H100 SXM, hỗ trợ API tương thích Anthropic và OpenAI.
+- mistral.rs v0.8.2 tối ưu hóa hiệu năng [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên các dòng GPU GB10, B200 và H100 SXM, hỗ trợ API tương thích Anthropic và OpenAI.
 - Higgsfield cung cấp framework điều phối GPU mã nguồn mở để huấn luyện các mô hình có quy mô từ hàng tỷ đến hàng nghìn tỷ tham số.
 - Thư viện OpenAI Python cập nhật hỗ trợ cho các mô hình thế hệ mới như gpt-5.5 thông qua Responses API.
 

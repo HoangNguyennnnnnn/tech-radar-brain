@@ -25,7 +25,7 @@ updated: '2026-08-29'
 - **Mô phỏng & Dự đoán**: `MiroFish` sử dụng công nghệ multi-agent để xây dựng một thế giới kỹ thuật số song song từ các thông tin đầu vào (tin tức, chính sách). Hàng ngàn agent có tính cách và trí nhớ riêng sẽ tương tác để người điều hành có thể thử nghiệm các biến số và dự đoán xu hướng tương lai ở quy mô vĩ mô.
 - **Tương tác & Âm thanh**:
   - `AIRI` là dự án nguồn mở tự host lấy cảm hứng từ Neuro-sama, tạo ra các nhân vật ảo (cyber waifu) có khả năng trò chuyện thoại thời gian thực và chơi game cùng người dùng.
-  - `VoiceStudio` (trước đây là OmniVoice-Studio) là giải pháp thay thế ElevenLabs chạy hoàn toàn cục bộ (offline-first). Công cụ hỗ trợ 16 công cụ TTS, 11 công cụ ASR, danh mục 646 ngôn ngữ, cho phép nhân bản giọng nói, lồng tiếng video và tạo sách nói trực tiếp trên thiết bị của người dùng (hỗ trợ CUDA, Apple Silicon MPS/[[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI|MLX]]).
+  - `VoiceStudio` (trước đây là OmniVoice-Studio) là giải pháp thay thế ElevenLabs chạy hoàn toàn cục bộ (offline-first). Công cụ hỗ trợ 16 công cụ TTS, 11 công cụ ASR, danh mục 646 ngôn ngữ, cho phép nhân bản giọng nói, lồng tiếng video và tạo sách nói trực tiếp trên thiết bị của người dùng (hỗ trợ [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]], Apple Silicon MPS/[[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI|MLX]]).
 
 ---
 

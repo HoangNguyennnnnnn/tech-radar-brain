@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - MCP
 - Agent Skills
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-30'
+updated: '2026-10-11'
 ---
 
 # Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent
@@ -47,6 +47,7 @@ updated: '2026-08-30'
 - [[2026-08-28_radar_NeoLabHQcontext-engineering-ki|NeoLabHQ/context-engineering-kit]] · [link](https://github.com/NeoLabHQ/context-engineering-kit)
 
 ## Liên quan
+- [[Radar — Khung làm việc, Bộ nhớ và Công cụ Hỗ trợ AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Công cụ & Kỹ năng tối ưu cho AI Coding Assistants]]

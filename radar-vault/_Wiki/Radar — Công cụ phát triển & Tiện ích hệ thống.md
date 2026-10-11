@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Rust
 - Caddy
@@ -12,9 +6,15 @@ aliases:
 - OpenCore
 - Black
 - Iced
-updated: '2026-10-10'
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-10'
 ---
 
 # Công cụ phát triển & Tiện ích hệ thống
@@ -25,7 +25,7 @@ source_count: 14
 
 - Ngôn ngữ **Rust** đang trở thành lựa chọn hàng đầu để xây dựng các công cụ hệ thống hiệu năng cao (debugger, trình giả lập, trình chỉnh sửa ảnh).
 - Các công cụ quản lý hệ thống (disk cleaner, debugger, web server) ngày càng chú trọng vào tính bảo mật và tự động hóa.
-- Xu hướng "CAD-as-code" (build123d) và các trình định dạng code (Black, SQLFluff) giúp chuẩn hóa quy trình phát triển phần mềm.
+- Xu hướng "CAD-as-code" (build123d) và các trình định dạng code ([[Radar — Kỹ thuật Phần mềm, Kiểm thử và Công cụ Dữ liệu|Black]], SQLFluff) giúp chuẩn hóa quy trình phát triển phần mềm.
 
 ## Chi tiết
 

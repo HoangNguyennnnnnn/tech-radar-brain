@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Alacritty
 - Kanata
@@ -14,7 +13,8 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-28'
+type: note
+updated: '2026-10-11'
 ---
 
 # Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở
@@ -28,7 +28,7 @@ updated: '2026-09-28'
 - `SD.Next` cung cấp giao diện WebUI toàn diện cho việc tạo và xử lý hình ảnh/video AI dựa trên Stable Diffusion, tích hợp công cụ nén SDNQ.
 - `Blitz` là một công cụ kết xuất HTML/CSS siêu mô-đun viết bằng Rust, sử dụng Stylo để thay thế các trình duyệt cồng kềnh.
 - `OpenCADStudio` mang đến ứng dụng CAD vẽ 2D/3D bằng Rust, hỗ trợ đọc/ghi file DWG/DXF tự nhiên và có phiên bản chạy trực tiếp trên trình duyệt.
-- `RustPython` phát triển bộ dịch Python 3 hoàn toàn bằng Rust, hỗ trợ chạy thử nghiệm trực tiếp trên WebAssembly.
+- `RustPython` phát triển bộ dịch Python 3 hoàn toàn bằng Rust, hỗ trợ chạy thử nghiệm trực tiếp trên [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu|WebAssembly]].
 
 ## Chi tiết
 
@@ -52,6 +52,7 @@ updated: '2026-09-28'
 - [[2026-08-09_radar_clarationImpactor|claration/Impactor]] · [link](https://github.com/claration/Impactor)
 
 ## Liên quan
+- [[Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo]]
 - [[Radar — Công cụ phát triển & Hiệu năng hệ thống]]
 - [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]

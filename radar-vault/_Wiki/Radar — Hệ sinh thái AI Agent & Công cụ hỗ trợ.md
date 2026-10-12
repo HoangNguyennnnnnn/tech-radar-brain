@@ -1,5 +1,11 @@
 ---
-aliases: ["MCP", "Claude Code", "Memory", "Skill Management", "Governance"]
+type: note
+aliases:
+- MCP
+- Claude Code
+- Memory
+- Skill Management
+- Governance
 source_count: 15
 status: draft
 tags:
@@ -7,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-18'
+updated: '2026-10-12'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
@@ -44,6 +49,7 @@ updated: '2026-09-18'
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển]]
 - [[Radar — Hệ sinh thái và Framework phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]]
 - [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent]]

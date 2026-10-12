@@ -23,7 +23,7 @@ updated: '2026-09-30'
 ## Điểm chính
 
 - Xu hướng "[[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|Local-first]]": chạy AI hoàn toàn trên máy cá nhân để đảm bảo quyền riêng tư và sở hữu dữ liệu (ZeroClaw, Microsandbox).
-- Tối ưu hóa phần cứng: biên dịch code Rust trực tiếp sang CUDA (cuda-oxide) và phân tán tài nguyên GPU qua mạng (Mesh-LLM).
+- Tối ưu hóa phần cứng: biên dịch code Rust trực tiếp sang [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] (cuda-oxide) và phân tán tài nguyên GPU qua mạng (Mesh-LLM).
 - Runtime [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu|WebAssembly]] (Wasmtime) trở thành tiêu chuẩn cho việc thực thi code an toàn, hiệu suất cao.
 
 ## Chi tiết

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - DeepGEMM
 - Hy-MT2
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-11'
+updated: '2026-10-12'
 ---
 
 # Tối ưu hóa Mô hình AI, Quantization và Kernel GPU
@@ -38,6 +38,7 @@ updated: '2026-10-11'
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
 
 ## Liên quan
+- [[Radar — Mô hình AI & Ứng dụng Chuyên biệt]]
 - [[Radar — Công cụ Lập trình, Trình biên dịch và Thư viện Hiệu năng cao (chi tiết)]]
 - [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI (chi tiết)]]
 - [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI]]

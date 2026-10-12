@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Readest
 - RomM
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-07'
+updated: '2026-10-12'
 ---
 
 # Ứng dụng tiện ích và công cụ cục bộ cho người dùng
@@ -52,6 +52,7 @@ updated: '2026-09-07'
 - [[2026-09-01_radar_Automatticharper|Automattic/harper]] · [link](https://github.com/Automattic/harper)
 
 ## Liên quan
+- [[Radar — Tiện ích & Ứng dụng Chuyên dụng]]
 - [[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source]]
 - [[Radar — Ứng dụng Năng suất, Giáo dục và Đọc sách]]
 - [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]

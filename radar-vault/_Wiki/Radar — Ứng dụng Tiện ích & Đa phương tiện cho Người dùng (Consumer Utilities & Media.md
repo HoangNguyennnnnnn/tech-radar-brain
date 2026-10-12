@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-30'
+updated: '2026-10-12'
 ---
 
 # Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media
@@ -42,6 +42,7 @@ updated: '2026-09-30'
 - [[2026-09-12_radar_jiji262douyin-downloader|jiji262/douyin-downloader]] · [link](https://github.com/jiji262/douyin-downloader)
 
 ## Liên quan
+- [[Radar — Tiện ích & Ứng dụng Chuyên dụng]]
 - [[Radar — Ứng dụng di động và Trình quản lý đa phương tiện]]
 - [[Radar — Công cụ và Nền tảng Đa phương tiện & Truyền thông]]
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]

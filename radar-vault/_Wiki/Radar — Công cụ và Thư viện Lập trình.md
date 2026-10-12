@@ -27,7 +27,7 @@ updated: '2026-09-11'
 - **Awesome Rust (23)**: Danh sách curated các mã nguồn và tài nguyên Rust.
 - **fmtlib (42)**: Thư viện định dạng hiện đại, nhanh và an toàn cho C++.
 - **trippy (50)**: Công cụ chẩn đoán mạng kết hợp traceroute và ping.
-- **wgpu (55)**: API [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] cross-platform, an toàn, thuần Rust.
+- **wgpu (55)**: API [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|cross-platform]], an toàn, thuần Rust.
 
 ## Chi tiết
 

@@ -24,7 +24,7 @@ updated: '2026-10-10'
 
 - Công nghệ [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu|OCR]] (Chandra, [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI|olmocr]]) đã đạt đến khả năng xử lý bảng biểu, công thức toán học và bố cục phức tạp với độ chính xác cao.
 - Các công cụ tự động hóa (automation) đang chuyển dịch sang mô hình "chạy ngầm" (background mode) và nhận diện hình ảnh thay vì can thiệp vào bộ nhớ game/ứng dụng.
-- Giải pháp DNS ad-blocker siêu nhẹ (ESP32-C3) cho thấy [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI|xu hướng tối ưu hóa]] phần cứng cực hạn.
+- Giải pháp DNS [[Radar — Tiện ích & Ứng dụng Chuyên dụng|ad-blocker]] siêu nhẹ (ESP32-C3) cho thấy [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI|xu hướng tối ưu hóa]] phần cứng cực hạn.
 
 ## Chi tiết
 

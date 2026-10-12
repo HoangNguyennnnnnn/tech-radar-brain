@@ -58,7 +58,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **iFixAi**: Công cụ kiểm toán độc lập đánh giá vai trò agent dựa trên KPI doanh nghiệp thay vì chỉ đo lường các thông số kỹ thuật như độ trễ hay token, thực hiện 32 bài kiểm tra trong 120 giây.
 - **SkillOpt** (30): Trình tối ưu hóa không gian văn bản cho các "kỹ năng" LLM agent.
 - **awesome-claude-skills** (38): Danh sách 1000+ kỹ năng/plugin cho Claude qua Composio.
-- **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|text-to-cad]]** (37): Thư viện kỹ năng chuyên biệt cho thiết kế CAD, robot và phần cứng.
+- **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|text-to-cad]]** (37): Thư viện kỹ năng chuyên biệt cho thiết kế [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|CAD]], robot và phần cứng.
 - **[[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]** (6) và **Agent Skills** (37): Bộ kỹ năng chuyên biệt cho các framework lập trình (NestJS, React...).
 - **Nango** (26): Kết nối ứng dụng với hơn 1000 API.
 - **Gemini Skills** (52): Kỹ năng cho API Gemini.

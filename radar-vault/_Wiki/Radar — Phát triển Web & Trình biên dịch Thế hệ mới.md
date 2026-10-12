@@ -16,7 +16,7 @@ aliases:
 - Vinext
 - SQLFluff
 - OpenCore Legacy Patcher
-updated: '2026-10-08'
+updated: '2026-10-12'
 status: draft
 source_count: 16
 ---
@@ -57,6 +57,7 @@ source_count: 16
 - [[2026-09-28_radar_vercel-labsscriptc|vercel-labs/scriptc]] · [link](https://github.com/vercel-labs/scriptc)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]
 - [[Radar — Phát triển Web, Tiện ích & Đa phương tiện (chi tiết)]]
 - [[Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu (chi tiết)]]
 - [[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks & (chi tiết)]]

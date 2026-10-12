@@ -25,7 +25,7 @@ updated: 2026-08-05
   - *egui* cung cấp giải pháp xây dựng giao diện di động, web và ứng dụng bản địa cực kỳ đơn giản và di động.
 - **pdf-inspector**: Được Firecrawl phát triển để xử lý cục bộ các tệp PDF dạng văn bản, giúp bỏ qua các dịch vụ OCR đắt đỏ cho khoảng 54% số lượng tệp PDF không thực sự cần đến OCR.
 - **Ruffle**: Trình giả lập Adobe Flash Player viết bằng Rust, nhắm đến cả môi trường desktop và web thông qua [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu|WebAssembly]], hỗ trợ ActionScript 1, 2 và 3.
-- **Dark Reader**: Tiện ích mở rộng trình duyệt Chrome/Firefox giúp phân tích trang web và tạo chế độ tối (dark mode) để giảm mỏi mắt, hỗ trợ xây dựng bằng NodeJS hoặc Deno.
+- **[[Radar — Công cụ tiện ích và Thư viện hỗ trợ phát triển phần mềm|Dark Reader]]**: Tiện ích mở rộng trình duyệt Chrome/Firefox giúp phân tích trang web và tạo chế độ tối (dark mode) để giảm mỏi mắt, hỗ trợ xây dựng bằng NodeJS hoặc Deno.
 
 ## Nguồn (12)
 - [[2026-08-05_radar_rust-langrustlings|rust-lang/rustlings]] · [link](https://github.com/rust-lang/rustlings)

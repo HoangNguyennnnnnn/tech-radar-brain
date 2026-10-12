@@ -7,7 +7,7 @@ aliases:
 - InsForge
 - PraisonAI
 source_count: 10
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

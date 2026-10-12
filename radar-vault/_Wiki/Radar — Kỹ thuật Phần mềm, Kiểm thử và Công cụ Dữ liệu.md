@@ -26,7 +26,7 @@ updated: '2026-10-11'
 
 - Caddy Web Server duy trì tiêu chuẩn tự động bật HTTPS bằng TLS mặc định.
 - Sự phát triển của các công cụ kiểm định mã nguồn (SQLFluff, Black) và công cụ định tra cứu an ninh mạng (Shodan Python, ALEAPP).
-- Ứng dụng AI vào kiểm thử tự động [[Radar — An ninh, Kiểm thử và Đánh giá AI|E2E]] (e2e framework) bằng ngôn ngữ tự nhiên.
+- Ứng dụng AI vào kiểm thử tự động [[Radar — An ninh, Kiểm thử và Đánh giá AI|E2E]] ([[Radar — An ninh, Kiểm thử và Đánh giá AI|e2e]] framework) bằng ngôn ngữ tự nhiên.
 - Bộ công cụ tài chính HFT và TradingView API hỗ trợ phát triển thuật toán giao dịch.
 
 ## Chi tiết

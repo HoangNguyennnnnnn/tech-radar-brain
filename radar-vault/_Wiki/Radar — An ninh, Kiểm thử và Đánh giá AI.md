@@ -25,7 +25,7 @@ updated: '2026-10-11'
 
 - Các công cụ đánh giá an ninh và kiểm thử tự động bằng AI đang phát triển mạnh mẽ để đảm bảo tính an toàn và hiệu quả vận hành.
 - [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt|G0DM0D3]] là giao diện chat đa mô hình nguồn mở hỗ trợ nghiên cứu nhận thức và thử nghiệm xâm nhập (red teaming) với 33 kỹ thuật nhiễu loạn đầu vào.
-- gpt-instruct cung cấp chuỗi công cụ đánh giá và các prompt bẻ khóa (jailbreak) Codex phục vụ mục đích nghiên cứu và củng cố ranh giới [[An toàn AI]].
+- [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt|gpt-instruct]] cung cấp chuỗi công cụ đánh giá và các prompt bẻ khóa (jailbreak) Codex phục vụ mục đích nghiên cứu và củng cố ranh giới [[An toàn AI]].
 - iFixAi cho phép kiểm toán độc lập các [[AI Agent]] dựa trên KPI doanh nghiệp và cấu trúc tổ chức chỉ trong vòng chưa đầy 120 giây.
 - ARES và e2e ứng dụng AI vào việc tự động hóa các chiến dịch mô phỏng tấn công (red-team) và kiểm thử giao diện người dùng ([[Radar — An ninh mạng, Giám sát và Kiểm thử Tự động|E2E testing]]).
 

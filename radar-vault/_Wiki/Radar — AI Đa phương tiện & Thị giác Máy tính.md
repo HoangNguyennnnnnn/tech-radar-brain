@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Qwen-Image-3.0
 - Med-OPD
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-22'
+updated: '2026-10-12'
 ---
 
 # AI Đa phương tiện & Thị giác Máy tính
@@ -47,6 +47,7 @@ updated: '2026-07-22'
 - [[2026-07-21_radar_CRISP_Pre-LLM_Yet_Text-Driven_|CRISP: Pre-LLM Yet Text-Driven Visual Token Pruning for Efficient LVLM Inference]] · [link](https://arxiv.org/abs/2607.16326) · 📅 Tue, 21 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Mô hình AI & Ứng dụng Chuyên biệt]]
 - [[Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức]]
 - [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D]]
 - [[Radar — Nghiên cứu Khoa học và Kỹ thuật AI mới]]

@@ -16,7 +16,7 @@ updated: 2026-10-11
 
 ## Tổng hợp đầy đủ
 
-Lĩnh vực [[AI Agent]] đang chứng kiến sự chuyển dịch từ các mô hình trò chuyện đơn thuần sang hệ sinh thái thực thi công việc tự động. Dự án **Cindy** (1) mở đường cho AI Agent mã nguồn mở chạy local, kết hợp đồng thời Claude Code và Codex để tương tác trực tiếp với ứng dụng desktop và điện thoại. **Agno** (57) cung cấp cả SDK lẫn AgentOS để biến ứng dụng agent thành dịch vụ production có khả năng quản lý bộ nhớ và phân quyền JWT.
+Lĩnh vực [[AI Agent]] đang chứng kiến sự chuyển dịch từ các mô hình trò chuyện đơn thuần sang hệ sinh thái thực thi công việc tự động. Dự án **Cindy** (1) mở đường cho [[AI Agent]] mã nguồn mở chạy local, kết hợp đồng thời Claude Code và Codex để tương tác trực tiếp với ứng dụng desktop và điện thoại. **Agno** (57) cung cấp cả SDK lẫn AgentOS để biến ứng dụng agent thành dịch vụ production có khả năng quản lý bộ nhớ và phân quyền JWT.
 
 Về mặt tiêu thụ tài nguyên và bối cảnh, các giải pháp nén dữ liệu như **Headroom** (5) giúp giảm 20–95% token đầu vào trước khi gửi tới LLM. Tương tự, **[[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|XERJ]]** (19) thay thế các lệnh grep/sed truyền thống bằng công cụ tự động đánh chỉ mục codebase, cắt giảm 2,7 đến 5 lần số lượng token đầu ra. Để giải quyết vấn đề mất ngữ cảnh giữa các phiên làm việc, **OptMem** (39) lưu trữ bộ nhớ vào tệp văn bản kết hợp tóm tắt dạng cây phân cấp, trong khi **Obsidian Mind** (49) biến kho lưu trữ Obsidian thành "bộ não" lưu giữ quyết định và tiến độ dự án cho Claude Code hay Gemini CLI.
 

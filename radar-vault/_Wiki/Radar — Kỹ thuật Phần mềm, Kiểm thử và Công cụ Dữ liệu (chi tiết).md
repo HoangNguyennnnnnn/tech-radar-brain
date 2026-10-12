@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 11
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-11
+updated: '2026-10-12'
 ---
 
 # Kỹ thuật Phần mềm, Kiểm thử và Công cụ Dữ liệu — Chi tiết
@@ -34,3 +34,6 @@ Trong lĩnh vực kiểm thử phần mềm, **e2e** (46) giới thiệu khung k
 - [[2026-10-06_radar_tester-armye2e|tester-army/e2e]] · [link](https://github.com/tester-army/e2e)
 - [[2026-10-06_radar_Mathieu2301TradingView-API|Mathieu2301/TradingView-API]] · [link](https://github.com/Mathieu2301/TradingView-API)
 - [[2026-10-05_radar_sqlfluffsqlfluff|sqlfluff/sqlfluff]] · [link](https://github.com/sqlfluff/sqlfluff)
+
+## Liên quan
+- [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]

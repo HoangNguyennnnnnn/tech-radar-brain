@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-10-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-10-12'
 status: draft
 source_count: 14
 ---
@@ -29,3 +33,6 @@ Nhóm này bao gồm các phần mềm tiện ích tập trung vào hiệu năng
 - [[2026-10-05_radar_mattermostmattermost|mattermost/mattermost]] · [link](https://github.com/mattermost/mattermost)
 - [[2026-10-04_radar_zerx-labFluxDown|zerx-lab/FluxDown]] · [link](https://github.com/zerx-lab/FluxDown)
 - [[2026-10-02_radar_iced-rsiced|iced-rs/iced]] · [link](https://github.com/iced-rs/iced)
+
+## Liên quan
+- [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]

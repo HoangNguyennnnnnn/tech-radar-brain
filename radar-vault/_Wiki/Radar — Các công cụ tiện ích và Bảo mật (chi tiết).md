@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 5
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-09-27'
 ---
 
@@ -17,7 +17,7 @@ updated: '2026-09-27'
 ## Tổng hợp đầy đủ
 
 - **[[Radar — Các công cụ tiện ích và Bảo mật|MVT]] (Mobile Verification Toolkit)**: Công cụ nghiên cứu pháp y kỹ thuật số do Phòng Thí nghiệm Bảo mật của Tổ chức Ân xá Quốc tế duy trì. Phiên bản v3 giới thiệu các thay đổi lớn về định dạng đầu ra, hỗ trợ quét thiết bị Android và iOS dựa trên các chỉ số thỏa hiệp (IOCs) công khai từ các chiến dịch phần mềm gián điệp.
-- **MinerU 4.0**: Cung cấp 4 cấp độ phân tích tài liệu (từ Flash đến Advanced) hỗ trợ nhiều định dạng đầu vào (PDF, hình ảnh, DOCX, PPTX, XLSX, EPUB, HTML). Công cụ tích hợp thư viện DocVortex giúp trích xuất chính xác bảng biểu, công thức toán học và duy trì các mốc trích dẫn ổn định cho AI Agent.
+- **MinerU 4.0**: Cung cấp 4 cấp độ phân tích tài liệu (từ Flash đến Advanced) hỗ trợ nhiều định dạng đầu vào ([[Radar — Công cụ xử lý tài liệu & OCR|PDF]], hình ảnh, DOCX, PPTX, XLSX, EPUB, HTML). Công cụ tích hợp thư viện DocVortex giúp trích xuất chính xác bảng biểu, công thức toán học và duy trì các mốc trích dẫn ổn định cho AI Agent.
 - **bazi-skill**: Kỹ năng giải trí chạy trên Claude Code. Sau khi thu thập thông tin ngày giờ sinh của người dùng, công cụ gọi một kịch bản Python 3 cục bộ (chỉ dùng thư viện tiêu chuẩn) để tính toán tứ trụ, đại vận, lưu niên và đối chiếu quy tắc từ 9 cuốn sách mệnh lý kinh điển (như *Tích Thiên Tủy*, *Tam Mệnh Thông Hội*).
 - **py12306**: Trợ lý mua vé tàu tự động chạy trên Python 3.6+. Hệ thống hỗ trợ truy vấn nhiều ngày, tự động nhận diện mã captcha (qua nền tảng chia sẻ miễn phí), gửi thông báo qua email/WeChat/cuộc gọi thoại và hỗ trợ kiến trúc phân tán Master-Slave đồng bộ qua Redis.
 - **OhMyKeymint**: Triển khai đầy đủ giao diện AIDL của AOSP (Android Open Source Project). Công cụ này giúp giả lập keystore trên Android 12 trở lên một cách tự nhiên, khiến các ứng dụng bảo mật khó phát hiện hành vi can thiệp hệ thống hơn so với các giải pháp cũ.

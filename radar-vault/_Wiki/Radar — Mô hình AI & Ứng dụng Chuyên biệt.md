@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Dịch thuật Đa ngôn ngữ
 - OCR
 - 3D Reconstruction
 - AI Sáng tạo
 - GPU Kernel
-updated: '2026-10-12'
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-12'
 ---
 
 # Mô hình AI & Ứng dụng Chuyên biệt
@@ -23,7 +23,7 @@ source_count: 9
 ## Điểm chính
 
 - Tencent Hunyuan ra mắt `Hy-MT2`, dòng mô hình dịch thuật đa ngôn ngữ "suy nghĩ nhanh" hỗ trợ 33 ngôn ngữ, vượt trội so với các đối thủ lớn.
-- Các công cụ OCR tiên tiến như `Umi-OCR` (offline, miễn phí) và `olmocr` (chuyển PDF sang Markdown sạch cho LLM) đang được phát triển.
+- Các công cụ OCR tiên tiến như `Umi-OCR` (offline, miễn phí) và `olmocr` (chuyển [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] sang Markdown sạch cho LLM) đang được phát triển.
 - AI đang thúc đẩy các ứng dụng sáng tạo và 3D, từ tái tạo 3D thời gian thực (`LingBot-Map`) đến tạo hình ảnh/video nghệ thuật (`ArtCraft`) và khám phá giải phẫu 3D (`anatomy`).
 - `DeepGEMM` của DeepSeek-AI cung cấp thư viện kernel tensor core hiệu suất cao cho GPU, tối ưu hóa các phép tính cốt lõi của LLM.
 - `G0DM0D3` là giao diện chat đa mô hình, mã nguồn mở, tập trung vào quyền riêng tư và nghiên cứu nhận thức, hỗ trợ nhiều nhà cung cấp mô hình và chạy cục bộ.

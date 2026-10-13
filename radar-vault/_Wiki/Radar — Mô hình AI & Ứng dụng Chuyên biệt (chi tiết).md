@@ -16,14 +16,14 @@ updated: 2026-10-12
 
 ## Tổng hợp đầy đủ
 
-Lĩnh vực AI tiếp tục chứng kiến những tiến bộ đáng kể trong các mô hình chuyên biệt và ứng dụng cụ thể, từ dịch thuật đến xử lý hình ảnh và tối ưu hóa phần cứng.
+Lĩnh vực AI tiếp tục chứng kiến những tiến bộ đáng kể trong các mô hình chuyên biệt và ứng dụng cụ thể, từ dịch thuật đến [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D|xử lý hình ảnh]] và tối ưu hóa phần cứng.
 
 **Dịch thuật và Xử lý Ngôn ngữ:**
-- `Hy-MT2` (11) của [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] Hunyuan là dòng mô hình dịch thuật đa ngôn ngữ "suy nghĩ nhanh" (1.8B, 7B, 30B-A3B MoE) được thiết kế cho các kịch bản thực tế phức tạp, hỗ trợ dịch giữa 33 ngôn ngữ. Phiên bản 1.8B có thể triển khai trên thiết bị với kích thước chỉ 440 MB và tốc độ nhanh hơn 1.5 lần nhờ lượng tử hóa AngelSlim 1.25-bit.
+- `Hy-MT2` (11) của [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] Hunyuan là dòng mô hình [[Radar — Mô hình AI & Ứng dụng Chuyên biệt|dịch thuật đa ngôn ngữ]] "suy nghĩ nhanh" (1.8B, 7B, 30B-A3B MoE) được thiết kế cho các kịch bản thực tế phức tạp, hỗ trợ dịch giữa 33 ngôn ngữ. Phiên bản 1.8B có thể triển khai trên thiết bị với kích thước chỉ 440 MB và tốc độ nhanh hơn 1.5 lần nhờ lượng tử hóa AngelSlim 1.25-bit.
 - `Mimi` (15) là công cụ dịch phụ đề trực tiếp từ âm thanh máy tính hoặc micrô, hỗ trợ macOS, Windows, Linux. Nó có thể sử dụng các dịch vụ đám mây như AliCloud, Google Gemini, hoặc các dịch vụ cục bộ của Apple (Apple Speech/Translate) để nhận diện và dịch.
 
 **OCR và Xử lý Tài liệu:**
-- `Umi-OCR` (6) là phần mềm OCR mã nguồn mở, miễn phí, chạy offline cho Windows và Linux. Nó hỗ trợ chụp màn hình, nhập ảnh hàng loạt, nhận diện tài liệu PDF, loại bỏ watermark/header/footer và mã QR, với các engine như Rapid-OCR và Paddle-OCR.
+- `Umi-OCR` (6) là phần mềm OCR mã nguồn mở, miễn phí, chạy offline cho Windows và Linux. Nó hỗ trợ chụp màn hình, nhập ảnh hàng loạt, nhận diện tài liệu [[Radar — Công cụ xử lý tài liệu & OCR|PDF]], loại bỏ watermark/header/footer và mã QR, với các engine như Rapid-OCR và Paddle-OCR.
 - `olmocr` (29) của AllenAI là bộ công cụ chuyển đổi PDF và các định dạng tài liệu dựa trên hình ảnh thành văn bản Markdown sạch, dễ đọc cho việc huấn luyện LLM. Nó hỗ trợ công thức, bảng, chữ viết tay, loại bỏ header/footer và duy trì thứ tự đọc tự nhiên, với chi phí hiệu quả (<$200/triệu trang).
 
 **AI Sáng tạo và 3D:**
@@ -32,7 +32,7 @@ Lĩnh vực AI tiếp tục chứng kiến những tiến bộ đáng kể trong
 - `anatomy` (18) là một trình khám phá giải phẫu người 3D tương tác được xây dựng bằng three.js và GPT 5.6 Sol, cung cấp một cách tiếp cận mới để học và khám phá cơ thể người.
 
 **Hạ tầng AI:**
-- `DeepGEMM` (34) của DeepSeek-AI là thư viện kernel tensor core hiệu suất cao, thống nhất các phép tính cốt lõi của các mô hình ngôn ngữ lớn hiện đại (GEMMs FP8, FP4, BF16, MoE hợp nhất, MQA scoring, HyperConnection) vào một codebase CUDA duy nhất, được biên dịch tại runtime thông qua DeepJIT. Nó đạt hiệu suất ngang hoặc vượt trội so với các thư viện chuyên biệt.
+- `DeepGEMM` (34) của DeepSeek-AI là thư viện kernel tensor core hiệu suất cao, thống nhất các phép tính cốt lõi của các mô hình ngôn ngữ lớn hiện đại (GEMMs FP8, FP4, BF16, MoE hợp nhất, MQA scoring, HyperConnection) vào một codebase [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] duy nhất, được biên dịch tại runtime thông qua DeepJIT. Nó đạt hiệu suất ngang hoặc vượt trội so với các thư viện chuyên biệt.
 
 **Giao diện Chat Đa mô hình:**
 - `G0DM0D3` (27) là giao diện chat đa mô hình mã nguồn mở, minh bạch về quyền riêng tư, được xây dựng cho các hacker, nhà triết học và những người mày mò hệ thống. Nó hỗ trợ hơn 60 mô hình OpenRouter, 44 mô hình Venice hoặc các [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ|mô hình cục bộ]], với các tính năng như GODMODE CLASSIC và ULTRAPLINIAN để đánh giá phản hồi.

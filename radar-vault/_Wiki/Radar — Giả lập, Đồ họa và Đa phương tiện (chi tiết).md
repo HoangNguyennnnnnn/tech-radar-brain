@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-09'
+updated: '2026-10-13'
 status: draft
 source_count: 9
 ---
@@ -40,4 +40,5 @@ source_count: 9
 - [[2026-10-02_radar_JayWebtechautoshorts|JayWebtech/autoshorts]] · [link](https://github.com/JayWebtech/autoshorts)
 
 ## Liên quan
+- [[Radar — Kỹ thuật & Phát triển phần cứng]]
 - [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành]]

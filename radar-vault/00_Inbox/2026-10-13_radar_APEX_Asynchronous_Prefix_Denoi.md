@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-10-13
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2610.12843
+published: "Mon, 12 Oct 2026 00:00:00 -0400"
+---
+
+# APEX: Asynchronous Prefix Denoising for Extreme Compression
+
+> Nguồn: https://arxiv.org/abs/2610.12843 · 📅 Mon, 12 Oct 2026 00:00:00 -0400
+
+arXiv:2610.12843v1 Announce Type: new 
+Abstract: Fewer latent tokens promise cheaper diffusion. Yet aggressive latent compression creates a reconstruction-generation dilemma: adding channels improves reconstruction but makes generation harder. We introduce APEX, short for Asynchronous Prefix denoising for EXtreme compression, which pairs a hierarchical latent space with asynchronous denoising over channel groups. Our autoencoder orders channel prefixes from structure to detail, while one shared denoiser generates them at staggered local times without adding tokens. On ImageNet-512, APEX outperforms existing methods at every evaluated channel count under 64x and 128x compression. At matched training and guided sampling compute, it also outperforms a 256-token model at every evaluated budget, with larger gains at lower compute. Code is available at https://daviddinkevich.github.io/APEX.

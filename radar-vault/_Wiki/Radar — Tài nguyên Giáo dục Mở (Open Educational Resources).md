@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - ChinaTextbook
 - PDF Textbook
@@ -11,6 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-01'
 ---
 
@@ -22,7 +22,7 @@ updated: '2026-10-01'
 
 - Dự án ChinaTextbook thu thập và mã nguồn mở toàn bộ sách giáo khoa PDF từ tiểu học, trung học đến đại học tại Trung Quốc.
 - Mục tiêu của dự án là xóa bỏ rào cản tiếp cận thông tin giáo dục và ngăn chặn tình trạng trục lợi từ việc bán tài nguyên có đóng dấu nước (watermark) cá nhân.
-- Dự án cung cấp công cụ gộp tệp PDF tự động cho các tệp lớn bị chia nhỏ do giới hạn dung lượng tải lên của GitHub.
+- Dự án cung cấp công cụ gộp tệp [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] tự động cho các tệp lớn bị chia nhỏ do giới hạn dung lượng tải lên của GitHub.
 
 ## Chi tiết
 

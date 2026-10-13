@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Agno
 - iFixAi
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-07'
+updated: '2026-10-13'
 ---
 
 # Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)
@@ -40,6 +40,7 @@ updated: '2026-10-07'
 - [[2026-09-30_radar_topoteretescognee|topoteretes/cognee]] · [link](https://github.com/topoteretes/cognee)
 
 ## Liên quan
+- [[Radar — AI Agent & Framework phát triển]]
 - [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
 - [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent]]
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]]

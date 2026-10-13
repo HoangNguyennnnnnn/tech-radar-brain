@@ -26,7 +26,7 @@ updated: '2026-09-19'
 - OpenKB thay thế RAG truyền thống bằng cách biên dịch tài liệu thô thành một cơ sở tri thức dạng wiki liên kết động, sử dụng cơ chế truy xuất không cần [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent|Vector DB]].
 - RAGFlow kết hợp công nghệ RAG tiên tiến với khả năng của [[AI Agent]], hỗ trợ đồng bộ dữ liệu từ Confluence, Notion, S3 và tích hợp các mô hình mới như DeepSeek v4.
 - Atomic tự động chuyển đổi ghi chú Markdown thành đồ thị tri thức (knowledge graph) được liên kết ngữ nghĩa và hỗ trợ giao diện chat RAG.
-- LiteParse cung cấp bộ phân tích cú pháp PDF cục bộ, tốc độ cao, trích xuất văn bản không gian và tạo ảnh chụp màn hình cho AI Agent.
+- LiteParse cung cấp bộ phân tích cú pháp [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] cục bộ, tốc độ cao, trích xuất văn bản không gian và tạo ảnh chụp màn hình cho AI Agent.
 
 ## Chi tiết
 

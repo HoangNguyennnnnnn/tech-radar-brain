@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-10-06
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-10-06
 ---
 
 # Tài liệu học tập, Nghiên cứu & Phát triển bản thân — Chi tiết
@@ -13,7 +17,7 @@ source_count: 6
 ## Tổng hợp đầy đủ
 
 - **Tiến bộ trong mô hình hóa hoạt ảnh 3D**: UniMate giới thiệu tập dữ liệu UniML3D quy mô lớn gồm 13.006 chuỗi chuyển động đi kèm mô tả văn bản, bao gồm nhiều dạng topology xương từ động vật hai chân, bốn chân, chim, côn trùng đến các vật thể cứng khớp nối.
-- **Trí tuệ tài liệu (Document Intelligence)**: Chandra OCR 2 cải thiện vượt trội khả năng chuyển đổi hình ảnh và PDF thành HTML/Markdown/JSON giữ nguyên bố cục ban đầu, hỗ trợ hơn 90 ngôn ngữ và nhận diện chính xác các hộp kiểm (checkbox) trong biểu mẫu.
+- **Trí tuệ tài liệu (Document Intelligence)**: Chandra OCR 2 cải thiện vượt trội khả năng chuyển đổi hình ảnh và [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] thành HTML/Markdown/JSON giữ nguyên bố cục ban đầu, hỗ trợ hơn 90 ngôn ngữ và nhận diện chính xác các hộp kiểm (checkbox) trong biểu mẫu.
 - **Tài nguyên giáo dục mở**: Giáo trình lập trình hệ thống CS 341 của Đại học Illinois Urbana-Champaign được mở mã nguồn dưới dạng Coursebook, chuẩn hóa kiến trúc hệ thống Linux bằng ngôn ngữ C. Dự án Free Programming Books tiếp tục mở rộng danh mục sách lập trình miễn phí được phân loại theo ngôn ngữ và chủ đề trên GitHub.
 
 ---

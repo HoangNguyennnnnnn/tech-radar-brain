@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-25'
+updated: '2026-10-13'
 ---
 
 # Framework & Công cụ phát triển ứng dụng (Generative UI & Web)
@@ -39,6 +39,7 @@ updated: '2026-09-25'
 - [[2026-09-12_radar_microsoftOntology-Playground|microsoft/Ontology-Playground]] · [link](https://github.com/microsoft/Ontology-Playground)
 
 ## Liên quan
+- [[Radar — AI Agent & Framework phát triển]]
 - [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)]]
 - [[Radar — Giao diện người dùng thế hệ mới cho AI]]
 - [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích]]

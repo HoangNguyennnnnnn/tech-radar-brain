@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-10-12'
+updated: '2026-10-13'
 status: draft
 source_count: 14
 ---
@@ -35,4 +35,5 @@ Nhóm này bao gồm các phần mềm tiện ích tập trung vào hiệu năng
 - [[2026-10-02_radar_iced-rsiced|iced-rs/iced]] · [link](https://github.com/iced-rs/iced)
 
 ## Liên quan
+- [[Radar — Ứng dụng & Tiện ích người dùng]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]

@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-09-27'
+updated: '2026-10-13'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code / Coding Agent
@@ -51,6 +51,7 @@ updated: '2026-09-27'
 - [[2026-08-21_radar_rtk-airtk|rtk-ai/rtk]] · [link](https://github.com/rtk-ai/rtk)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]]
 - [[Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents]]
 - [[Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ]]
 - [[Radar — AI Coding Agents & Công cụ hỗ trợ lập trình]]

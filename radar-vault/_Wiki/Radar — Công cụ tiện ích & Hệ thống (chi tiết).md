@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-08
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-13'
 status: draft
 source_count: 7
 ---
@@ -22,3 +26,6 @@ Nhóm này bao gồm các tiện ích tập trung vào trải nghiệm người 
 - [[2026-09-07_radar_JakubantalikLibrariesdev|Jakubantalik/Libraries.dev]] · [link](https://github.com/Jakubantalik/Libraries.dev)
 - [[2026-09-07_radar_BraveOPotatoFckSignups|BraveOPotato/FckSignups]] · [link](https://github.com/BraveOPotato/FckSignups)
 - [[2026-09-06_radar_clshortfuserenodx|clshortfuse/renodx]] · [link](https://github.com/clshortfuse/renodx)
+
+## Liên quan
+- [[Radar — Ứng dụng & Tiện ích người dùng]]

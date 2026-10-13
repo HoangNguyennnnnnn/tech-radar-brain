@@ -13,7 +13,7 @@ aliases:
 - ALVR
 - touchHLE
 - Bevy
-updated: '2026-10-11'
+updated: '2026-10-13'
 status: draft
 source_count: 7
 ---
@@ -43,6 +43,7 @@ source_count: 7
 - [[2026-10-04_radar_touchHLEtouchHLE|touchHLE/touchHLE]] · [link](https://github.com/touchHLE/touchHLE)
 
 ## Liên quan
+- [[Radar — Kỹ thuật & Phát triển phần cứng]]
 - [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming) (chi tiết)]]
 - [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện]]

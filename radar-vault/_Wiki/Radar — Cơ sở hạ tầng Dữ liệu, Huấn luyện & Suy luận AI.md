@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - TensorRT-LLM
 - TimesFM 3.0
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-09-24'
 ---
 
@@ -28,7 +28,7 @@ updated: '2026-09-24'
 - Higgsfield cung cấp khung điều phối GPU mã nguồn mở, hỗ trợ ZeRO-3 Deepspeed để huấn luyện các mô hình hàng nghìn tỷ tham số.
 - mistral.rs hỗ trợ suy luận LLM nhanh bằng Rust, tích hợp mô hình Muse Glimmer 30B và các API tương thích với OpenAI/Anthropic.
 - HelixDB là cơ sở dữ liệu đồ thị-vector (graph-vector) OLTP xây dựng bằng Rust trên Object Storage phục vụ bộ nhớ của Agent.
-- GLiNER2 và MinerU 4.0 tối ưu hóa việc trích xuất thông tin có cấu trúc từ văn bản và tài liệu phức tạp (PDF, Office).
+- GLiNER2 và MinerU 4.0 tối ưu hóa việc trích xuất thông tin có cấu trúc từ văn bản và tài liệu phức tạp ([[Radar — Công cụ xử lý tài liệu & OCR|PDF]], Office).
 
 ## Chi tiết
 

@@ -12,7 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-10'
+updated: '2026-10-13'
 ---
 
 # AI Agent & Hệ sinh thái công cụ hỗ trợ
@@ -47,6 +47,7 @@ updated: '2026-10-10'
 - [[2026-07-28_radar_microsoftagent-governance-tool|microsoft/agent-governance-toolkit]] · [link](https://github.com/microsoft/agent-governance-toolkit)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]]
 - [[Radar — Công cụ hỗ trợ AI Coding & Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ điều hành & Khung điều phối AI Agent]]

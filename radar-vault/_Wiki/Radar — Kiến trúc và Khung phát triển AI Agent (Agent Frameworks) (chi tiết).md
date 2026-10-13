@@ -21,7 +21,7 @@ updated: '2026-08-27'
   - **Deep Agents** (bài 23) xây dựng trên nền tảng [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)|LangGraph]], tối ưu hóa cho các tác vụ dài hạn (long-horizon) với khả năng persistence, checkpointing và hỗ trợ can thiệp của con người (human-in-the-loop).
   - **Hermes Agent** (bài 27) của Nous Research nổi bật với khả năng tự cải tiến: tự tạo kỹ năng mới sau các tác vụ phức tạp, tìm kiếm lịch sử hội thoại cũ và hoạt động đa nền tảng (Telegram, Discord, Slack, CLI).
 - **Quản lý dữ liệu và ngữ cảnh**:
-  - **CocoIndex** (bài 14) giải quyết bài toán dữ liệu bị lỗi thời bằng cách theo dõi và chỉ xử lý phần thay đổi (delta) từ các nguồn như Slack, PDF, video, mã nguồn để làm mới ngữ cảnh cho agent trong vòng 10 phút.
+  - **CocoIndex** (bài 14) giải quyết bài toán dữ liệu bị lỗi thời bằng cách theo dõi và chỉ xử lý phần thay đổi (delta) từ các nguồn như Slack, [[Radar — Công cụ xử lý tài liệu & OCR|PDF]], video, mã nguồn để làm mới ngữ cảnh cho agent trong vòng 10 phút.
   - **[[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|TencentDB Agent Memory]]** (bài 9) đóng vai trò là trung tâm lưu trữ bộ nhớ cấp đội ngũ, phân tách thành Chat [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], Skill, LLM-Wiki và Code-Graph.
 - **Ứng dụng thực tế và tài liệu**:
   - Nền tảng hỗ trợ khách hàng **[[Radar — AI Agent ứng dụng- Sáng tạo nội dung, Chăm sóc khách hàng & Tự động hóa|Chatwoot]]** (bài 33) ra mắt AI Agent "Captain" để tự động trả lời các câu hỏi thường gặp của khách hàng.

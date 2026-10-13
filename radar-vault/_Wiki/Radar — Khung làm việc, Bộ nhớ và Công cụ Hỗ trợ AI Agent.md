@@ -1,5 +1,11 @@
 ---
-aliases: ["MCP", "Claude Code", "OptMem", "Agno", "Windows-MCP", "Dyad"]
+aliases:
+- MCP
+- Claude Code
+- OptMem
+- Agno
+- Windows-MCP
+- Dyad
 source_count: 15
 status: draft
 tags:
@@ -19,7 +25,7 @@ updated: '2026-10-11'
 
 - Các dự án hạ tầng [[AI Agent]] tập trung mạnh vào việc thiết lập bộ nhớ dài hạn, giảm tiêu tốn token và tối ưu hóa môi trường lập trình.
 - Phát triển chuẩn kết nối MCP (Model Context Protocol) với SDK Python chính thức và các dịch vụ tích hợp hệ điều hành (Windows-MCP, Sentry MCP).
-- Sự bùng nổ của các ứng dụng tích hợp Agent trực tiếp vào môi trường desktop và terminal ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|cmux]], pi-gui, Dyad).
+- Sự bùng nổ của các ứng dụng tích hợp Agent trực tiếp vào môi trường desktop và terminal ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|cmux]], pi-gui, [[Radar — AI Agent & Framework phát triển|Dyad]]).
 - Xu hướng đóng gói kỹ năng (Agent Skills) cho các framework phổ biến như SwiftUI, Video.js, Remotion.
 - Giải pháp bộ nhớ bền vững (OptMem, Obsidian Mind) giải quyết triệt để hạn chế "quên bối cảnh" giữa các phiên làm việc của AI.
 

@@ -12,7 +12,7 @@ aliases:
 - Cursor
 - Codex
 - RAG
-updated: '2026-10-12'
+updated: '2026-10-13'
 status: draft
 source_count: 15
 ---
@@ -50,6 +50,7 @@ source_count: 15
 - [[2026-10-05_radar_getsentrytoolkit|getsentry/toolkit]] · [link](https://github.com/getsentry/toolkit)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển]]
 - [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]

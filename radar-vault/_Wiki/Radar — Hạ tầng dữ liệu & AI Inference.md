@@ -27,7 +27,7 @@ updated: '2026-08-31'
 - Các framework phục vụ inference LLM quy mô lớn như `SGLang` và `Dynamo` tập trung vào tối ưu hóa throughput và độ trễ.
 - `Burn` (framework Deep Learning bằng Rust) cho phép hợp nhất quy trình huấn luyện và triển khai.
 - Các giải pháp lưu trữ và API dữ liệu như `Hasura`, `Directus`, `SpacetimeDB` và `RustFS` đang tích hợp sâu với AI để hỗ trợ agent truy xuất dữ liệu trực tiếp.
-- `PaddleOCR` và `ScrapeGraphAI` cung cấp khả năng chuyển đổi dữ liệu phi cấu trúc (PDF, web) thành định dạng LLM-ready.
+- `PaddleOCR` và `ScrapeGraphAI` cung cấp khả năng chuyển đổi dữ liệu phi cấu trúc ([[Radar — Công cụ xử lý tài liệu & OCR|PDF]], web) thành định dạng LLM-ready.
 
 ## Chi tiết
 

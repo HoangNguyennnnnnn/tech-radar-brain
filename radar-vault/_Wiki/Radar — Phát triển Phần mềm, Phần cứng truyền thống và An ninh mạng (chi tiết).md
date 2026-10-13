@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 14
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-08-19'
+updated: '2026-10-13'
 ---
 
 # Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng — Chi tiết
@@ -52,4 +52,5 @@ updated: '2026-08-19'
 - [[2026-07-18_radar_Analytical_study_of_the_optima|Analytical study of the optimal combination of binary classifiers based on classifiers-induced partitioning of the training set]] · [link](https://arxiv.org/abs/2607.14889) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Kỹ thuật & Phát triển phần cứng]]
 - [[Radar — Phần cứng nguồn mở và Hệ thống Radar tự chế (DIY)]]

@@ -3,7 +3,7 @@ aliases:
 - Xe tự hành
 - Mô phỏng Giao thông thông minh
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

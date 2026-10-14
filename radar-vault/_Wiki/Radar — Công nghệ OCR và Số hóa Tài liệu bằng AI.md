@@ -22,7 +22,7 @@ updated: '2026-10-13'
 ## Điểm chính
 
 - Các mô hình [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] thế hệ mới tập trung vào việc chuyển đổi tài liệu phức tạp thành định dạng văn bản tuyến tính (linearized text) chất lượng cao cho LLM.
-- [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu|olmocr]] của Allen Institute là bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] chuyên chuyển đổi [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] và hình ảnh sang Markdown với chi phí cực thấp (dưới 200 USD cho 1 triệu trang).
+- [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu|olmocr]] của Allen Institute là bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] chuyên chuyển đổi [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] và hình ảnh sang [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] với chi phí cực thấp (dưới 200 USD cho 1 triệu trang).
 - Chandra OCR 2 của Datalab đạt hiệu năng vượt trội trong việc xử lý các bảng biểu phức tạp, chữ viết tay, công thức toán học và biểu mẫu.
 - Cả hai giải pháp đều hỗ trợ giữ nguyên bố cục tự nhiên của tài liệu bất kể cấu trúc nhiều cột hay có hình ảnh chèn giữa.
 

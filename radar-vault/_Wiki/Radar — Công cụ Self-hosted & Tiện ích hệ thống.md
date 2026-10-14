@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-07'
+updated: '2026-10-14'
 ---
 
 # Công cụ Self-hosted & Tiện ích hệ thống
@@ -49,6 +49,7 @@ updated: '2026-10-07'
 - [[2026-09-28_radar_actionsrunner-images|actions/runner-images]] · [link](https://github.com/actions/runner-images)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]
 - [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]]
 - [[Radar — Hạ tầng & Công cụ Self-hosting]]

@@ -24,7 +24,7 @@ Lĩnh vực AI tiếp tục chứng kiến những tiến bộ đáng kể trong
 
 **OCR và Xử lý Tài liệu:**
 - `Umi-OCR` (6) là phần mềm OCR mã nguồn mở, miễn phí, chạy offline cho Windows và Linux. Nó hỗ trợ chụp màn hình, nhập ảnh hàng loạt, nhận diện tài liệu [[Radar — Công cụ xử lý tài liệu & OCR|PDF]], loại bỏ watermark/header/footer và mã QR, với các engine như Rapid-OCR và Paddle-OCR.
-- `olmocr` (29) của AllenAI là bộ công cụ chuyển đổi PDF và các định dạng tài liệu dựa trên hình ảnh thành văn bản Markdown sạch, dễ đọc cho việc huấn luyện LLM. Nó hỗ trợ công thức, bảng, chữ viết tay, loại bỏ header/footer và duy trì thứ tự đọc tự nhiên, với chi phí hiệu quả (<$200/triệu trang).
+- `olmocr` (29) của AllenAI là bộ công cụ chuyển đổi [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] và các định dạng tài liệu dựa trên hình ảnh thành văn bản Markdown sạch, dễ đọc cho việc huấn luyện LLM. Nó hỗ trợ công thức, bảng, chữ viết tay, loại bỏ header/footer và duy trì thứ tự đọc tự nhiên, với chi phí hiệu quả (<$200/triệu trang).
 
 **AI Sáng tạo và 3D:**
 - `LingBot-Map` (13) là mô hình nền tảng 3D feed-forward cho tái tạo 3D streaming, đạt hiệu suất cao (~20 FPS) trên các chuỗi dài và kết quả vượt trội so với các phương pháp hiện có. Đây là một ứng cử viên giải thưởng ECCV 2026.

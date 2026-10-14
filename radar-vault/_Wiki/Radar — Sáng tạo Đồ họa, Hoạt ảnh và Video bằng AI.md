@@ -10,7 +10,7 @@ aliases:
 - UniMate
 - AutoShorts
 - SIGGRAPH Asia 2026
-updated: '2026-10-09'
+updated: '2026-10-14'
 status: draft
 source_count: 3
 ---
@@ -36,6 +36,7 @@ source_count: 3
 - [[2026-10-02_radar_JayWebtechautoshorts|JayWebtech/autoshorts]] · [link](https://github.com/JayWebtech/autoshorts)
 
 ## Liên quan
+- [[Radar — Đồ họa, Sáng tạo & Nội dung]]
 - [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]
 - [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập (chi tiết)]]
 - [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập]]

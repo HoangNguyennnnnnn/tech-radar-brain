@@ -22,7 +22,7 @@ updated: '2026-10-13'
 
 ## Điểm chính
 
-- Chandra OCR 2 và olmOCR đẩy mạnh khả năng trích xuất văn bản phức tạp (bảng biểu, công thức, chữ viết tay) sang định dạng Markdown/HTML phục vụ huấn luyện LLM.
+- Chandra OCR 2 và olmOCR đẩy mạnh khả năng trích xuất văn bản phức tạp (bảng biểu, công thức, chữ viết tay) sang định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]]/HTML phục vụ huấn luyện LLM.
 - [[Radar — Công cụ xử lý tài liệu & OCR|Umi-OCR]] tiếp tục duy trì giải pháp [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] ngoại tuyến, hoàn toàn miễn phí cho người dùng phổ thông trên Windows và Linux.
 
 ## Chi tiết

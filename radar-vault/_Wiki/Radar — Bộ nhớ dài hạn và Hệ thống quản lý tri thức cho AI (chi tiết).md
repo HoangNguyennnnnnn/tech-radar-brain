@@ -21,8 +21,8 @@ updated: '2026-08-21'
 - **GBrain (Bài 27)**: Hệ thống quản lý tri thức của Garry Tan (CEO Y Combinator) dành cho OpenClaw/Hermes, hỗ trợ tổng hợp, duyệt đồ thị và phân tích khoảng trống thông tin, phân quyền truy cập an toàn cho doanh nghiệp.
 - **Open Notebook (Bài 32)**: Giải pháp thay thế mã nguồn mở, bảo mật cho Google NotebookLM, chạy 100% cục bộ, hỗ trợ hơn 18 nhà cung cấp AI và khả năng tạo podcast đa giọng nói chuyên nghiệp.
 - **claude-obsidian (Bài 46)**: Hệ thống "bộ não thứ hai" tự tổ chức cho Obsidian và Claude Code, lưu trữ dưới dạng Markdown phẳng cục bộ dựa trên mô hình LLM Wiki của Karpathy.
-- **Hindsight (Bài 51)**: Hệ thống bộ nhớ Agent tập trung vào việc "học hỏi" thay vì chỉ ghi nhớ lịch sử trò chuyện, đạt điểm số tối ưu (SOTA) trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] LongMemEval.
-- **LiteParse (Bài 9)**: Công cụ phân tích cú pháp [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] cục bộ, cung cấp dữ liệu Markdown cấu trúc cao (bảng biểu, danh sách) làm đầu vào chất lượng cho RAG và LLM.
+- **Hindsight (Bài 51)**: Hệ thống bộ nhớ Agent tập trung vào việc "học hỏi" thay vì chỉ ghi nhớ lịch sử trò chuyện, đạt điểm số tối ưu (SOTA) trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] [[Radar — Bộ nhớ bền vững cho AI|LongMemEval]].
+- **LiteParse (Bài 9)**: Công cụ phân tích cú pháp [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] cục bộ, cung cấp dữ liệu [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] cấu trúc cao (bảng biểu, danh sách) làm đầu vào chất lượng cho RAG và LLM.
 - **QuantMind (Bài 43)**: Khung khai thác tri thức chuyên biệt cho ngành tài chính định lượng, chuyển đổi tài liệu, tin tức thành tri thức có định dạng và mốc thời gian rõ ràng.
 
 ## Nguồn (8)

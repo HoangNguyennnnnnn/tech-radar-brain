@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OneUptime
 - RustFS
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-16'
+updated: '2026-10-14'
 ---
 
 # Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống
@@ -56,6 +56,7 @@ updated: '2026-08-16'
 - [[2026-07-29_radar_freenetfreenet-core|freenet/freenet-core]] · [link](https://github.com/freenet/freenet-core)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
 - [[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu]]
 - [[Radar — Công cụ Bảo mật, Giám sát mạng và Quản lý Hệ thống (Security, Network]]
 - [[Radar — Công cụ tiện ích và Thư viện hỗ trợ phát triển phần mềm]]

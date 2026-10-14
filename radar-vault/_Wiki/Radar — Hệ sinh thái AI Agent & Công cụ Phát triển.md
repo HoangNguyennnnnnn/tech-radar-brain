@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - MCP
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-12'
+updated: '2026-10-14'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ Phát triển
@@ -51,6 +51,7 @@ updated: '2026-10-12'
 - [[2026-10-08_radar_morlutorea|morluto/rea]] · [link](https://github.com/morluto/rea)
 
 ## Liên quan
+- [[Radar — AI Agents & Công cụ hỗ trợ lập trình]]
 - [[Radar — Công cụ hỗ trợ AI Coding & Agent]]
 - [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]

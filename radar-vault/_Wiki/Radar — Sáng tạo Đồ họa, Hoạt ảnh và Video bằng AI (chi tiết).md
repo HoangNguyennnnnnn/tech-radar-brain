@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-14'
 status: draft
 source_count: 3
 ---
@@ -20,3 +24,6 @@ Sự can thiệp của AI vào nghệ thuật thị giác đang chuyển từ vi
 - [[2026-10-07_radar_storytoldartcraft|storytold/artcraft]] · [link](https://github.com/storytold/artcraft)
 - [[2026-10-04_radar_Friedrich-MUniMate|Friedrich-M/UniMate]] · [link](https://github.com/Friedrich-M/UniMate)
 - [[2026-10-02_radar_JayWebtechautoshorts|JayWebtech/autoshorts]] · [link](https://github.com/JayWebtech/autoshorts)
+
+## Liên quan
+- [[Radar — Đồ họa, Sáng tạo & Nội dung]]

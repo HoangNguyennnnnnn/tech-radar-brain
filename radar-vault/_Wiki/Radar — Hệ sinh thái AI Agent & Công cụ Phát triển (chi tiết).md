@@ -38,7 +38,7 @@ Sự bùng nổ của [[AI Agent]] đang dẫn đến một hệ sinh thái phon
 
 **Ứng dụng [[AI Agent]] Chuyên biệt:**
 - Các agent đang được áp dụng vào nhiều lĩnh vực. `Decepticon` (4) là agent hacking tự động cho Red Team, có thể chạy trên cloud hoặc CLI.
-- `Windows-MCP` (23) cho phép AI agent tương tác liền mạch với hệ điều hành Windows (điều hướng file, điều khiển ứng dụng, tương tác UI, kiểm thử QA) mà không cần kỹ thuật thị giác máy tính truyền thống.
+- `Windows-MCP` (23) cho phép [[AI Agent]] tương tác liền mạch với hệ điều hành Windows (điều hướng file, điều khiển ứng dụng, tương tác UI, kiểm thử QA) mà không cần kỹ thuật thị giác máy tính truyền thống.
 - `e2e` (48) là framework kiểm thử end-to-end thế hệ mới cho ứng dụng web và mobile, cho phép agent điều khiển ứng dụng để đạt được mục tiêu được mô tả bằng ngôn ngữ tự nhiên.
 - `REA` (35) là một MCP để reverse engineer (phân tích ngược) mọi thứ bằng agent, từ hành vi ứng dụng đến các binary native, kết nối agent với các công cụ như Hopper hoặc Ghidra.
 - `Mailflare` (51) tích hợp AI assistant vào hộp thư email tự host, giúp tìm kiếm mail, soạn thư trả lời và quản lý sự kiện lịch.

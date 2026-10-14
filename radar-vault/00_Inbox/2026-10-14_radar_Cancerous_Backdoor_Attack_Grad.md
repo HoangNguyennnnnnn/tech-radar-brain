@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-10-14
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2610.12644
+published: "Tue, 13 Oct 2026 00:00:00 -0400"
+---
+
+# Cancerous Backdoor Attack: Gradual Activation via Invisible Tokens and A Stage Controller
+
+> Nguồn: https://arxiv.org/abs/2610.12644 · 📅 Tue, 13 Oct 2026 00:00:00 -0400
+
+arXiv:2610.12644v1 Announce Type: cross 
+Abstract: Backdoor Attacks on Large Language Models (LLMs) typically follow a trigger-response pattern, where satisfying a trigger condition activates a single terminal behavior. However, this single-point backdoor activation does not explore attacks in which malicious behavior develops gradually through multiple intermediate stages before reaching the terminal activation stage. We present Cancerous Backdoor Attack, that gradually corrupts an LLM's reasoning over a sequence of interactions by leveraging invisible tokens and a stage controller. Specifically, invisible tokens provide hidden stages to the model without appearing in the user's visible request and the stage controller tracks the attack's progression during inference to realize gradual activation. We evaluate Cancerous Backdoor Attack across several reasoning datasets. The attack consistently produces gradual reasoning corruption across models and tasks. We compare Cancerous Backdoor Attack with prior backdoor attack baselines to demonstrate our proposed attack outperforms the baselines. Our results indicate that reasoning corruption can develop gradually before it becomes visible, making answer accuracy alone insufficient for detecting backdoor attacks.

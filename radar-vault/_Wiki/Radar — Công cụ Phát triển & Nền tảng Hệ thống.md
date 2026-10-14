@@ -12,7 +12,7 @@ aliases:
 - Web Server
 - CAD
 - Game Engine
-updated: '2026-10-12'
+updated: '2026-10-14'
 status: draft
 source_count: 8
 ---
@@ -46,6 +46,7 @@ source_count: 8
 - [[2026-10-05_radar_samwhosungbenilla|samwhosung/benilla]] · [link](https://github.com/samwhosung/benilla)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (chi tiết)]]
 - [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]
 - [[Radar — Kỹ thuật Phần mềm, Kiểm thử và Công cụ Dữ liệu (chi tiết)]]

@@ -1,7 +1,10 @@
 ---
-aliases: ["Transformers", "Model Definition", "ML Ecosystem"]
+aliases:
+- Transformers
+- Model Definition
+- ML Ecosystem
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

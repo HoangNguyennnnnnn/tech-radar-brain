@@ -24,7 +24,7 @@ updated: '2026-09-04'
 
 - `Open Notebook` là giải pháp mã nguồn mở, bảo mật và chạy cục bộ 100% thay thế cho Google NotebookLM, hỗ trợ hơn 18 nhà cung cấp AI.
 - Dự án `DeepTutor` phát triển hệ thống gia sư cá nhân hóa trọn đời, liên tục cập nhật các tính năng sửa lỗi hiển thị, tích hợp Codex và LightRAG.
-- `BabelDOC` cung cấp thư viện dịch thuật tài liệu khoa học [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] và so sánh song ngữ, hỗ trợ tích hợp sâu vào Zotero.
+- `BabelDOC` cung cấp thư viện dịch thuật tài liệu khoa học [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] và so sánh song ngữ, hỗ trợ tích hợp sâu vào [[Radar — Công cụ nghiên cứu, Phân tích & Tiện ích chuyên dụng|Zotero]].
 - `LifeOS` là hệ thống vận hành cuộc sống bằng AI, giúp người dùng chuyển đổi từ trạng thái hiện tại sang trạng thái lý tưởng thông qua các tác nhân lập trình.
 
 ## Chi tiết

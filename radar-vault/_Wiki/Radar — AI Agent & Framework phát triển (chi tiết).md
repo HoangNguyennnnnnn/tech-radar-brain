@@ -16,7 +16,7 @@ updated: 2026-10-13
 
 ## Tổng hợp đầy đủ
 
-Các dự án này cung cấp bộ công cụ toàn diện cho việc xây dựng [[AI Agent]]. **[[Radar — AI Agent & Framework phát triển|nao]]** tập trung vào phân tích dữ liệu với khả năng tùy biến ngữ cảnh cao. **Cindy** và **Dyad** hướng tới trải nghiệm "out-of-the-box", cho phép chạy cục bộ trên máy tính cá nhân để thực hiện các tác vụ thực tế. **Agno** cung cấp một nền tảng quản lý toàn diện từ SDK đến runtime và giao diện điều khiển, cho phép người dùng làm chủ hoàn toàn hạ tầng AI của mình.
+Các dự án này cung cấp bộ công cụ toàn diện cho việc xây dựng [[AI Agent]]. **[[Radar — AI Agent & Framework phát triển|nao]]** tập trung vào phân tích dữ liệu với khả năng tùy biến ngữ cảnh cao. **[[Radar — AI Agent & Framework phát triển|Cindy]]** và **Dyad** hướng tới trải nghiệm "out-of-the-box", cho phép chạy cục bộ trên máy tính cá nhân để thực hiện các tác vụ thực tế. **Agno** cung cấp một nền tảng quản lý toàn diện từ SDK đến runtime và giao diện điều khiển, cho phép người dùng làm chủ hoàn toàn hạ tầng AI của mình.
 
 ## Nguồn (4)
 - [[2026-10-13_radar_getnaonao|getnao/nao]] · [link](https://github.com/getnao/nao)

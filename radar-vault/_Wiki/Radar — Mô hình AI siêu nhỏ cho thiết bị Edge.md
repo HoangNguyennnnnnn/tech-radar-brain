@@ -5,7 +5,7 @@ aliases:
 - Simple Attention Network
 - Tool Calling
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

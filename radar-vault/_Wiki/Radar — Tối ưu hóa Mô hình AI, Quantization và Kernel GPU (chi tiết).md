@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-10-11
+updated: '2026-10-14'
 ---
 
 # Tối ưu hóa Mô hình AI, Quantization và Kernel GPU — Chi tiết
@@ -27,3 +27,6 @@ Tập trung vào tối ưu hóa chi phí tính toán và tốc độ suy luận 
 - [[2026-10-11_radar_Tencent-HunyuanHy-MT2|Tencent-Hunyuan/Hy-MT2]] · [link](https://github.com/Tencent-Hunyuan/Hy-MT2)
 - [[2026-10-09_radar_xerj-orgxerj|xerj-org/xerj]] · [link](https://github.com/xerj-org/xerj)
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
+
+## Liên quan
+- [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-13
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-15'
 status: draft
 source_count: 15
 ---
@@ -30,3 +34,6 @@ source_count: 15
 - [[2026-10-09_radar_eolixphotosuite|eolix/photosuite]] · [link](https://github.com/eolix/photosuite)
 - [[2026-10-09_radar_fabio-rovaiopen-ontologies|fabio-rovai/open-ontologies]] · [link](https://github.com/fabio-rovai/open-ontologies)
 - [[2026-10-07_radar_linshenkxprompt-optimizer|linshenkx/prompt-optimizer]] · [link](https://github.com/linshenkx/prompt-optimizer)
+
+## Liên quan
+- [[Radar — Ứng dụng và Tiện ích Cục bộ-Riêng tư]]

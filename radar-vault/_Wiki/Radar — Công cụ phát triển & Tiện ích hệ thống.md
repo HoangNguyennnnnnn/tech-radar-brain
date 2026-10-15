@@ -18,7 +18,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-14'
+updated: '2026-10-15'
 ---
 
 # Công cụ phát triển & Tiện ích hệ thống
@@ -29,7 +29,7 @@ updated: '2026-10-14'
 
 - Xu hướng viết lại các công cụ hệ thống bằng Rust để tăng hiệu năng và bảo mật (LiteBox, PhotoSuite, PlxNative).
 - Các công cụ tự động hóa và giả lập trình duyệt/phần cứng (Velxio, e2e, ALVR, HftBacktest).
-- Giải pháp quản lý dữ liệu và hệ thống: Mailflare (email trên Cloudflare), MangoDisk (dọn dẹp hệ thống), OpenCore (hỗ trợ macOS cũ).
+- Giải pháp quản lý dữ liệu và hệ thống: Mailflare (email trên Cloudflare), MangoDisk (dọn dẹp hệ thống), [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng|OpenCore]] (hỗ trợ macOS cũ).
 - Công cụ chuyển đổi định dạng file cục bộ bằng [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu|WebAssembly]] ([[Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo|VERT]]).
 
 ## Chi tiết
@@ -63,6 +63,7 @@ updated: '2026-10-14'
 - [[2026-10-02_radar_iced-rsiced|iced-rs/iced]] · [link](https://github.com/iced-rs/iced)
 
 ## Liên quan
+- [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]
 - [[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]
 - [[Radar — Công cụ Self-hosted & Tiện ích hệ thống]]

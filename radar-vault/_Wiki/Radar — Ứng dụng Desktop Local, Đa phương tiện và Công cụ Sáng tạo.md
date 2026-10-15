@@ -26,7 +26,7 @@ updated: '2026-10-11'
 - Xu hướng "Local-first" thống trị các phần mềm sáng tạo: xử lý hình ảnh, video, phụ đề và CAD hoàn toàn trên máy tính cá nhân.
 - PhotoSuite xây dựng trình chỉnh sửa PSD/PSB hoàn toàn bằng Rust thay thế Photoshop.
 - ArtCraft mang đến môi trường IDE cho nghệ sĩ dựng cảnh 3D và tạo video bằng AI.
-- build123d cung cấp thư viện [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|CAD]] tham số hoá dựa trên Pythonic.
+- [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng|build123d]] cung cấp thư viện [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|CAD]] tham số hoá dựa trên Pythonic.
 
 ## Chi tiết
 

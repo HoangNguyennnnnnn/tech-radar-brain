@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Orca
 - SkillOpt
@@ -11,34 +10,48 @@ aliases:
 - Nango
 - Open Source
 - Pydantic AI
-source_count: 44
+source_count: 58
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-07'
+type: note
+updated: '2026-10-15'
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
 
-> 📈 Xu hướng · 44 nguồn · 🗓 🔄 Cập nhật 2026-10-04
+> 📄 Thông tin · 58 nguồn · 🗓 🔄 Cập nhật 2026-10-15
 
 ## Điểm chính
 
-- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Pydantic AI]] ra mắt SDK viết bằng Python hỗ trợ vòng lặp agent có định kiểu (typed agent loop) và tích hợp Logfire để giám sát.
-- VoltAgent cung cấp nền tảng kỹ nghệ [[AI Agent]] mã nguồn mở bằng TypeScript kết hợp bảng điều khiển VoltOps Console.
-- Cognee xây dựng nền tảng bộ nhớ dài hạn (long-term [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) cục bộ cho [[AI Agent]] thông qua đồ thị tri thức.
-- [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI|AnythingMCP]] cho phép chuyển đổi bất kỳ API nào (REST, SOAP, SQL...) thành công cụ MCP cho Claude và ChatGPT với 265 cổng kết nối có sẵn.
-- iFixAi cung cấp giải pháp kiểm toán độc lập cho [[AI Agent]] dựa trên KPI doanh nghiệp và quy trình vận hành trong vòng dưới 120 giây.
-- OpenRig và [[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn|StarNet]] cung cấp các khung điều phối (harness/rig) để chạy phối hợp nhiều agent (như Claude Code và Codex) trong môi trường cục bộ.
+- Nhiều nền tảng và [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] mới giúp phát triển, triển khai và quản lý AI Agent.
+- Hỗ trợ đa dạng mô hình (cloud/local) và tích hợp sâu vào quy trình làm việc của nhà phát triển.
+- Tập trung vào khả năng tự động hóa tác vụ, quản lý kiến thức, kiểm thử và tối ưu hóa mã nguồn.
+- Các "Agent Skill" chuyên biệt giúp AI thực hiện các tác vụ phức tạp hơn (ví dụ: SwiftUI, video sản phẩm, reverse engineering).
+- Tích hợp với các môi trường phát triển phổ biến như [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]], Claude Code, Codex.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)|Nền tảng và Công cụ Phát triển AI Agent — chi tiết]]
 
-## Nguồn (44)
+## Nguồn (58)
+- [[2026-10-15_radar_Twigpineopenclaude|Twigpine/openclaude]] · [link](https://github.com/Twigpine/openclaude)
+- [[2026-10-15_radar_supabaseagent-skills|supabase/agent-skills]] · [link](https://github.com/supabase/agent-skills)
+- [[2026-10-15_radar_1Panel-devMaxKB|1Panel-dev/MaxKB]] · [link](https://github.com/1Panel-dev/MaxKB)
+- [[2026-10-11_radar_makecindycindy|makecindy/cindy]] · [link](https://github.com/makecindy/cindy)
+- [[2026-10-12_radar_Yeachan-Heooh-my-claudecode|Yeachan-Heo/oh-my-claudecode]] · [link](https://github.com/Yeachan-Heo/oh-my-claudecode)
+- [[2026-10-11_radar_twostrawsSwiftUI-Agent-Skill|twostraws/SwiftUI-Agent-Skill]] · [link](https://github.com/twostraws/SwiftUI-Agent-Skill)
+- [[2026-10-10_radar_videojsvideojs|videojs/video.js]] · [link](https://github.com/videojs/video.js)
+- [[2026-10-10_radar_Vincentwei1021video-shotcraft|Vincentwei1021/video-shotcraft]] · [link](https://github.com/Vincentwei1021/video-shotcraft)
+- [[2026-10-10_radar_CursorTouchWindows-MCP|CursorTouch/Windows-MCP]] · [link](https://github.com/CursorTouch/Windows-MCP)
+- [[2026-10-09_radar_xerj-orgxerj|xerj-org/xerj]] · [link](https://github.com/xerj-org/xerj)
+- [[2026-10-08_radar_msitarzewskiagency-agents-app|msitarzewski/agency-agents-app]] · [link](https://github.com/msitarzewski/agency-agents-app)
+- [[2026-10-08_radar_morlutorea|morluto/rea]] · [link](https://github.com/morluto/rea)
+- [[2026-10-06_radar_tester-armye2e|tester-army/e2e]] · [link](https://github.com/tester-army/e2e)
+- [[2026-10-06_radar_michael-denyerpstack-claude|michael-denyer/pstack-claude]] · [link](https://github.com/michael-denyer/pstack-claude)
 - [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)
 - [[2026-10-02_radar_colbymchenrycodegraph|colbymchenry/codegraph]] · [link](https://github.com/colbymchenry/codegraph)
 - [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
@@ -85,6 +98,6 @@ updated: '2026-10-07'
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 
 ## Liên quan
-- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
-- [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent]]
-- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]
+- [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent (chi tiết)]]
+- [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới]]
+- [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]

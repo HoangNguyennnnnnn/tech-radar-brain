@@ -24,7 +24,7 @@ updated: '2026-10-13'
 ## Điểm chính
 
 - Hệ sinh thái "Agent Skills" đang bùng nổ, giúp tối ưu hóa hiệu suất cho các AI coding assistant (Claude Code, Cursor, Codex).
-- Các công cụ tập trung vào: giảm token (Headroom), tối ưu hóa tìm kiếm code ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|XERJ]]), quản lý bộ nhớ dài hạn (Obsidian Mind, OptMem) và điều phối đa tác nhân (oh-my-claudecode, pstack).
+- Các công cụ tập trung vào: giảm token ([[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|Headroom]]), tối ưu hóa tìm kiếm code ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|XERJ]]), quản lý bộ nhớ dài hạn (Obsidian Mind, OptMem) và điều phối đa tác nhân (oh-my-claudecode, pstack).
 - Sử dụng giao thức MCP (Model Context Protocol) để kết nối AI với dữ liệu thực tế.
 
 ## Chi tiết

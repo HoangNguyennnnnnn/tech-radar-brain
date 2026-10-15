@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-10-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-10-15'
 status: draft
 source_count: 8
 ---
@@ -45,3 +49,6 @@ Lĩnh vực phát triển phần mềm tiếp tục chứng kiến sự ra đờ
 - [[2026-10-06_radar_caddyservercaddy|caddyserver/caddy]] · [link](https://github.com/caddyserver/caddy)
 - [[2026-10-05_radar_sqlfluffsqlfluff|sqlfluff/sqlfluff]] · [link](https://github.com/sqlfluff/sqlfluff)
 - [[2026-10-05_radar_samwhosungbenilla|samwhosung/benilla]] · [link](https://github.com/samwhosung/benilla)
+
+## Liên quan
+- [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]

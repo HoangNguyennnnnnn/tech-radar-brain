@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-13'
+updated: '2026-10-15'
 ---
 
 # Ứng dụng & Tiện ích người dùng
@@ -23,7 +23,7 @@ updated: '2026-10-13'
 ## Điểm chính
 
 - Các ứng dụng desktop và web tập trung vào quyền riêng tư, mã nguồn mở và thay thế các phần mềm thương mại đắt đỏ.
-- Bao gồm: chỉnh sửa ảnh (PhotoSuite), dọn dẹp hệ thống ([[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng|MangoDisk]]), quản lý email (Mailflare), [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|web server]] (Caddy), và các công cụ chuyên biệt (F1 Race Replay, [[Radar — Thị giác Máy tính và Tái tạo Không gian 3D|LingBot-Map]]).
+- Bao gồm: chỉnh sửa ảnh (PhotoSuite), dọn dẹp hệ thống ([[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng|MangoDisk]]), quản lý email (Mailflare), [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|web server]] (Caddy), và các công cụ chuyên biệt ([[Radar — Ứng dụng Chuyên biệt và Giải pháp Kỹ thuật|F1 Race Replay]], [[Radar — Thị giác Máy tính và Tái tạo Không gian 3D|LingBot-Map]]).
 
 ## Chi tiết
 
@@ -47,6 +47,7 @@ updated: '2026-10-13'
 - [[2026-10-07_radar_linshenkxprompt-optimizer|linshenkx/prompt-optimizer]] · [link](https://github.com/linshenkx/prompt-optimizer)
 
 ## Liên quan
+- [[Radar — Ứng dụng và Tiện ích Cục bộ-Riêng tư]]
 - [[Radar — Tiện ích & Ứng dụng Chuyên dụng]]
 - [[Radar — Công cụ tiện ích & Hệ thống (chi tiết)]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (chi tiết)]]

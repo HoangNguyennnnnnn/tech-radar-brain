@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Context7
 - SGLang
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-06'
+updated: '2026-10-15'
 ---
 
 # AI và Tối ưu hóa Mô hình Ngôn ngữ Lớn (LLM)
@@ -41,6 +41,7 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_superlinkedsie|superlinked/sie]] · [link](https://github.com/superlinked/sie)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]
 - [[Radar — Nền tảng và Cơ sở hạ tầng cho AI-LLM (chi tiết)]]
 - [[Radar — Hạ tầng Phục vụ và Huấn luyện Mô hình AI Hiệu năng cao]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết)]]

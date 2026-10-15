@@ -1,5 +1,10 @@
 ---
-aliases: ["Claude Code", "Codex", "MCP", "Prompt Engineering", "Memory"]
+aliases:
+- Claude Code
+- Codex
+- MCP
+- Prompt Engineering
+- Memory
 source_count: 15
 status: draft
 tags:
@@ -18,7 +23,7 @@ updated: '2026-10-14'
 ## Điểm chính
 
 - Bùng nổ các công cụ "Agent-first": tập trung vào việc tối ưu hóa ngữ cảnh (context), bộ nhớ dài hạn và khả năng điều phối đa tác nhân.
-- Xu hướng nén dữ liệu (compression) để tiết kiệm token và tăng tốc độ xử lý cho các agent (billion-context, Headroom, XERJ).
+- Xu hướng nén dữ liệu (compression) để tiết kiệm token và tăng tốc độ xử lý cho các agent ([[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|billion-context]], Headroom, XERJ).
 - Các bộ khung (framework) mới giúp agent hiểu codebase, quản lý tác vụ và tự động hóa quy trình làm việc (Repowise, [[Radar — AI Agent & Framework phát triển|Cindy]], Dyad, FounderOS).
 - Sự xuất hiện của các "kỹ năng" (skills) chuyên biệt cho agent (SwiftUI, Video production, Reverse Engineering).
 

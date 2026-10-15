@@ -42,7 +42,7 @@ Sự bùng nổ của [[AI Agent]] đang dẫn đến một hệ sinh thái phon
 - `e2e` (48) là framework kiểm thử end-to-end thế hệ mới cho ứng dụng web và mobile, cho phép agent điều khiển ứng dụng để đạt được mục tiêu được mô tả bằng ngôn ngữ tự nhiên.
 - `REA` (35) là một MCP để reverse engineer (phân tích ngược) mọi thứ bằng agent, từ hành vi ứng dụng đến các binary native, kết nối agent với các công cụ như Hopper hoặc Ghidra.
 - `Mailflare` (51) tích hợp AI assistant vào hộp thư email tự host, giúp tìm kiếm mail, soạn thư trả lời và quản lý sự kiện lịch.
-- `FounderOS` (53) là trung tâm điều khiển doanh nghiệp một người vận hành, với các "phòng ban" được hỗ trợ bởi AI agent (truyền thông, phễu khách hàng, mạng xã hội, tài chính, đồ thị tri thức).
+- `FounderOS` (53) là trung tâm điều khiển doanh nghiệp một người vận hành, với các "phòng ban" được hỗ trợ bởi [[AI Agent]] (truyền thông, phễu khách hàng, mạng xã hội, tài chính, đồ thị tri thức).
 
 **Giao thức và Công cụ Hỗ trợ Phát triển Agent:**
 - `Model Context Protocol (MCP)` (60) là giao thức chuẩn hóa để các server phơi bày dữ liệu và chức năng cho ứng dụng LLM một cách an toàn, với SDK Python chính thức.

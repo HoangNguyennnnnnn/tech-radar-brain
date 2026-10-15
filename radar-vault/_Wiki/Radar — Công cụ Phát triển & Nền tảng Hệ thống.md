@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Cross-platform
 - Embedded
@@ -12,9 +6,15 @@ aliases:
 - Web Server
 - CAD
 - Game Engine
-updated: '2026-10-14'
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-10-15'
 ---
 
 # Công cụ Phát triển & Nền tảng Hệ thống
@@ -23,7 +23,7 @@ source_count: 8
 
 ## Điểm chính
 
-- Flutter (Google) tiếp tục là SDK hàng đầu cho việc xây dựng ứng dụng đa nền tảng (mobile, web, desktop) từ một codebase duy nhất.
+- [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng|Flutter]] (Google) tiếp tục là SDK hàng đầu cho việc xây dựng ứng dụng đa nền tảng (mobile, web, desktop) từ một codebase duy nhất.
 - Các công cụ mô phỏng phần cứng nhúng như `Velxio` cho phép phát triển Arduino, ESP32, Raspberry Pi ngay trên trình duyệt.
 - Chất lượng code được đảm bảo bởi các công cụ tự động như `Black` (Python formatter) và `SQLFluff` (SQL linter).
 - `Caddy` là một máy chủ web HTTP/1-2-3 đa nền tảng, nhanh và mở rộng, với HTTPS tự động.
@@ -46,6 +46,7 @@ source_count: 8
 - [[2026-10-05_radar_samwhosungbenilla|samwhosung/benilla]] · [link](https://github.com/samwhosung/benilla)
 
 ## Liên quan
+- [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (chi tiết)]]
 - [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Helix
 - roadmap.sh
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-30'
+updated: '2026-10-15'
 ---
 
 # Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới
@@ -46,6 +46,7 @@ updated: '2026-08-30'
 - [[2026-08-28_radar_ajeetdsouzazoxide|ajeetdsouza/zoxide]] · [link](https://github.com/ajeetdsouza/zoxide)
 
 ## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
 - [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 11
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-08-12
+updated: '2026-10-15'
 ---
 
 # Khung phát triển, Môi trường chạy và Quản lý AI Agent — Chi tiết
@@ -42,3 +42,6 @@ updated: 2026-08-12
 - [[2026-08-09_radar_Mininglamp-OSSocto-web|Mininglamp-OSS/octo-web]] · [link](https://github.com/Mininglamp-OSS/octo-web)
 - [[2026-08-09_radar_InsForgeInsForge|InsForge/InsForge]] · [link](https://github.com/InsForge/InsForge)
 - [[2026-08-09_radar_KunAgentKun|KunAgent/Kun]] · [link](https://github.com/KunAgent/Kun)
+
+## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

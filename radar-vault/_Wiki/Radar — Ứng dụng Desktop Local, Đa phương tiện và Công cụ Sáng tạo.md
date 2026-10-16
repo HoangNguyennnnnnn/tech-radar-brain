@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - PhotoSuite
 - ArtCraft
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-11'
+updated: '2026-10-16'
 ---
 
 # Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo
@@ -41,6 +41,7 @@ updated: '2026-10-11'
 - [[2026-10-07_radar_gumyrbuild123d|gumyr/build123d]] · [link](https://github.com/gumyr/build123d)
 
 ## Liên quan
+- [[Radar — Công cụ giải trí, mô phỏng & Tiện ích cá nhân]]
 - [[Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)]]
 - [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]
 - [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập (chi tiết)]]

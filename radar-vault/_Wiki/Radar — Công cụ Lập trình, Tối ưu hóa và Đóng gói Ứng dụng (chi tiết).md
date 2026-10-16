@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-16
-status: draft
 source_count: 7
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-16
 ---
 
 # Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng — Chi tiết

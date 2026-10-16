@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - DeepGEMM
 - RAD Debugger
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-10-09
+updated: '2026-10-16'
 ---
 
 # Công cụ Lập trình, Trình biên dịch và Thư viện Hiệu năng cao
@@ -45,3 +45,6 @@ updated: 2026-10-09
 - [[2026-10-02_radar_rubysroundhouse|rubys/roundhouse]] · [link](https://github.com/rubys/roundhouse)
 - [[2026-10-02_radar_iced-rsiced|iced-rs/iced]] · [link](https://github.com/iced-rs/iced)
 - [[2026-10-01_radar_cloudflarevinext|cloudflare/vinext]] · [link](https://github.com/cloudflare/vinext)
+
+## Liên quan
+- [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng]]

@@ -1,5 +1,10 @@
 ---
-aliases: ["nao", "Cindy", "Dyad", "Agno"]
+type: note
+aliases:
+- nao
+- Cindy
+- Dyad
+- Agno
 source_count: 4
 status: draft
 tags:
@@ -7,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-13'
+updated: '2026-10-16'
 ---
 
 # AI Agent & Framework phát triển
@@ -32,6 +36,7 @@ updated: '2026-10-13'
 - [[2026-10-05_radar_agno-agiagno|agno-agi/agno]] · [link](https://github.com/agno-agi/agno)
 
 ## Liên quan
+- [[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ]]
 - [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)]]
 - [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]
 - [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

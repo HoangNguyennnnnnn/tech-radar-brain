@@ -27,7 +27,7 @@ updated: '2026-10-15'
 
 ## Điểm chính
 
-- Nhiều nền tảng và [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] mới giúp phát triển, triển khai và quản lý AI Agent.
+- Nhiều nền tảng và [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] mới giúp phát triển, triển khai và [[Radar — Chính sách và Quản lý AI|quản lý AI]] Agent.
 - Hỗ trợ đa dạng mô hình (cloud/local) và tích hợp sâu vào quy trình làm việc của nhà phát triển.
 - Tập trung vào khả năng tự động hóa tác vụ, quản lý kiến thức, kiểm thử và tối ưu hóa mã nguồn.
 - Các "Agent Skill" chuyên biệt giúp AI thực hiện các tác vụ phức tạp hơn (ví dụ: SwiftUI, video sản phẩm, reverse engineering).

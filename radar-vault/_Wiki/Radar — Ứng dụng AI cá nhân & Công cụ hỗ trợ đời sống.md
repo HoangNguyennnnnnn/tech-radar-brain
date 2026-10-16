@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Personal AI
 - Voice Agent
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-01'
+updated: '2026-10-16'
 ---
 
 # Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống
@@ -41,6 +41,7 @@ updated: '2026-08-01'
 - [[2026-07-28_radar_huggingfacespeech-to-speech|huggingface/speech-to-speech]] · [link](https://github.com/huggingface/speech-to-speech)
 
 ## Liên quan
+- [[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ]]
 - [[Radar — Nội dung & Ứng dụng AI thực tế]]
 - [[Radar — Trợ lý AI Cá nhân & Giao diện Web cho Agent]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]

@@ -1,28 +1,28 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Umi-OCR
 - olmocr
 - OCR
 - PDF
-updated: '2026-10-13'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-16'
 ---
 
 # Công cụ xử lý tài liệu & OCR
 
-> 📄 Thông tin · 2 nguồn · 🗓 🆕 Mới 2026-10-13
+> 📄 Thông tin · 2 nguồn · 🗓 🔄 Cập nhật 2026-10-16
 
 ## Điểm chính
 
-- Các công cụ OCR (nhận dạng ký tự quang học) tập trung vào tính miễn phí, ngoại tuyến (offline) và hiệu suất cao.
-- Hỗ trợ xử lý tài liệu phức tạp (PDF, bảng biểu, công thức) để chuẩn bị dữ liệu cho LLM.
+- Các công cụ OCR miễn phí, mã nguồn mở và chạy offline.
+- `olmocr` tập trung vào việc chuyển đổi PDF sang định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] sạch để huấn luyện AI.
 
 ## Chi tiết
 
@@ -33,6 +33,5 @@ source_count: 2
 - [[2026-10-09_radar_allenaiolmocr|allenai/olmocr]] · [link](https://github.com/allenai/olmocr)
 
 ## Liên quan
-- [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI (chi tiết)]]
-- [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI]]
-- [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu]]
+- [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)]]
+- [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media) (chi tiết)]]

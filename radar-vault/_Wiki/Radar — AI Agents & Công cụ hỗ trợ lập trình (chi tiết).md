@@ -16,7 +16,7 @@ updated: 2026-10-14
 
 ## Tổng hợp đầy đủ
 
-Các dự án tập trung vào việc giải quyết "bệnh hay quên" của AI bằng cách cung cấp bộ nhớ bền vững (OptMem, Obsidian Mind) hoặc nén dữ liệu đầu vào ([[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|Headroom]], [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|billion-context]]). Các công cụ như Repowise và XERJ giúp agent hiểu cấu trúc codebase mà không cần tiêu tốn quá nhiều token. Ngoài ra, các framework như `cmux` hay `FounderOS` đang định hình lại cách lập trình viên tương tác với AI thông qua giao diện dòng lệnh (CLI) và dashboard tập trung. Các dự án như `video-shotcraft` hay `rea` (Reverse Engineer Anything) cho thấy xu hướng mở rộng khả năng của agent sang các lĩnh vực chuyên sâu như thiết kế chuyển động và kỹ thuật đảo ngược.
+Các dự án tập trung vào việc giải quyết "bệnh hay quên" của AI bằng cách cung cấp bộ nhớ bền vững (OptMem, Obsidian Mind) hoặc nén dữ liệu đầu vào ([[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|Headroom]], [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|billion-context]]). Các công cụ như [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|Repowise]] và XERJ giúp agent hiểu cấu trúc codebase mà không cần tiêu tốn quá nhiều token. Ngoài ra, các framework như `cmux` hay `FounderOS` đang định hình lại cách lập trình viên tương tác với AI thông qua giao diện dòng lệnh (CLI) và dashboard tập trung. Các dự án như `video-shotcraft` hay `rea` (Reverse Engineer Anything) cho thấy xu hướng mở rộng khả năng của agent sang các lĩnh vực chuyên sâu như thiết kế chuyển động và kỹ thuật đảo ngược.
 
 ## Nguồn (15)
 - [[2026-10-14_radar_ranxiangleibillion-context|ranxianglei/billion-context]] · [link](https://github.com/ranxianglei/billion-context)

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OCR
 - Automation
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-10-10'
+updated: '2026-10-16'
 ---
 
 # Tự động hóa & Trích xuất dữ liệu (OCR/Media)
@@ -42,4 +42,5 @@ updated: '2026-10-10'
 - [[2026-10-04_radar_pablostanleyyoinks|pablostanley/yoinks]] · [link](https://github.com/pablostanley/yoinks)
 
 ## Liên quan
+- [[Radar — Công cụ xử lý tài liệu & OCR]]
 - [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI]]

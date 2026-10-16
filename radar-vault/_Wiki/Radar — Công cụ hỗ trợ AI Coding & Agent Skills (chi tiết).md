@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 13
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-13
+updated: '2026-10-16'
 ---
 
 # Công cụ hỗ trợ AI Coding & Agent Skills — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-10-13
 - [[2026-10-06_radar_michael-denyerpstack-claude|michael-denyer/pstack-claude]] · [link](https://github.com/michael-denyer/pstack-claude)
 - [[2026-10-05_radar_breferrariobsidian-mind|breferrari/obsidian-mind]] · [link](https://github.com/breferrari/obsidian-mind)
 - [[2026-10-05_radar_getsentrytoolkit|getsentry/toolkit]] · [link](https://github.com/getsentry/toolkit)
+
+## Liên quan
+- [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa Prompt]]

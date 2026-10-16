@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codex
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-13'
+updated: '2026-10-16'
 ---
 
 # Công cụ hỗ trợ AI Coding & Agent Skills
@@ -47,6 +47,7 @@ updated: '2026-10-13'
 - [[2026-10-05_radar_getsentrytoolkit|getsentry/toolkit]] · [link](https://github.com/getsentry/toolkit)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa Prompt]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]
 - [[Radar — Công cụ hỗ trợ AI Coding & Agent]]

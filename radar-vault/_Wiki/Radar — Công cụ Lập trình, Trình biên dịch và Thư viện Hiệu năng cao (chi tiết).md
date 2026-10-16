@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-11'
+updated: '2026-10-16'
 status: draft
 source_count: 10
 ---
@@ -33,4 +33,5 @@ Sự phát triển của phần mềm hiện đại đòi hỏi sự tối ưu h
 - [[2026-10-01_radar_cloudflarevinext|cloudflare/vinext]] · [link](https://github.com/cloudflare/vinext)
 
 ## Liên quan
+- [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]

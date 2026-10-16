@@ -32,8 +32,8 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|VoltAgent]]**: Nền tảng kỹ nghệ [[AI Agent]] mã nguồn mở gồm Framework TypeScript ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]], RAG, Guardrails, MCP, Voice, Workflow) và VoltOps Console để giám sát, đánh giá và triển khai agent trong sản xuất, hỗ trợ hệ thống đa agent với agent giám sát (supervisor).
 - **[[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn|AstrBot]]** (22): Framework phát triển [[AI Agent]] đa năng, tích hợp nhiều nền tảng IM, LLM và plugin, hỗ trợ sandbox thực thi code an toàn.
 - **Desktop CC GUI**: Cung cấp giao diện đồ họa trực quan thay thế cho dòng lệnh terminal truyền thống, hiển thị trực quan các bước suy nghĩ (thinking traces) và lượt gọi công cụ (tool calls).
-- **OpenClaude** (1): CLI mã nguồn mở cho coding agent, chạy trên nhiều mô hình (OpenAI-compatible, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], GitHub Models, Ollama), quy trình terminal-first với bash, file, grep, glob, MCP và tiện ích VS Code.
-- **MaxKB** (4): Nền tảng mã nguồn mở cho agent doanh nghiệp, tích hợp RAG pipeline, workflow mạnh mẽ, sử dụng công cụ MCP, hỗ trợ đa mô hình (private/public) và đa phương thức.
+- **OpenClaude** (1): CLI mã nguồn mở cho coding agent, chạy trên nhiều mô hình (OpenAI-compatible, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], GitHub Models, Ollama), quy trình terminal-first với bash, file, grep, glob, MCP và tiện ích [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]].
+- **[[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ|MaxKB]]** (4): Nền tảng mã nguồn mở cho agent doanh nghiệp, tích hợp RAG pipeline, workflow mạnh mẽ, sử dụng công cụ MCP, hỗ trợ đa mô hình (private/public) và đa phương thức.
 - **[[Radar — AI Agent & Framework phát triển|Cindy]]** (15): [[AI Agent]] mã nguồn mở chạy cục bộ, kết hợp nhiều harness (Claude Code, Codex), mô hình và công cụ để điều khiển trình duyệt, máy tính và điện thoại.
 - **oh-my-claudecode** (18): Điều phối đa agent cho Claude Code và OpenAI Codex CLI, phiên bản nhẹ là `gajae-code` với đường dẫn tích hợp dựa trên SDK.
 
@@ -71,14 +71,14 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **Gemini Skills** (52): Kỹ năng cho API Gemini.
 - **Humanizer-zh**: Kỹ năng tùy chỉnh giúp tinh chỉnh văn bản tiếng Trung cho Claude Code.
 - **Claude Code Usage Monitor**: Công cụ theo dõi hạn mức sử dụng API trên Windows.
-- **Supabase Agent Skills** (2): Thư mục tài liệu/script giúp AI agent sử dụng Supabase, tương thích 18+ agent (Claude Code, Copilot, Cursor).
+- **Supabase Agent Skills** (2): Thư mục tài liệu/script giúp [[AI Agent]] sử dụng Supabase, tương thích 18+ agent (Claude Code, Copilot, Cursor).
 - **SwiftUI Agent Skill** (21): Kỹ năng giúp AI viết mã SwiftUI thông minh, hiện đại.
 - **Video Shotcraft** (31): Kỹ năng biến Claude Code/Codex thành studio thiết kế chuyển động với Remotion.
-- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]** (45): Ứng dụng quản lý, cài đặt và theo dõi persona agent trên nhiều công cụ (Claude Code, Cursor, Gemini CLI, v.v.).
+- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]** (45): Ứng dụng quản lý, cài đặt và theo dõi persona agent trên nhiều công cụ (Claude Code, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, v.v.).
 - **REA (Reverse Engineer Anything)** (46): MCP cho reverse engineering binary/ứng dụng, tích hợp Hopper và Ghidra.
 - **Decepticon** (22): Autonomous Hacking Agent cho Red Team, hỗ trợ đa nền tảng và tích hợp Claude Code/Codex.
 - **e2e** (57): Framework kiểm thử end-to-end (web/di động) ghi lại và phát lại hành động, hỗ trợ Playwright và simulators.
-- **pstack-claude** (59): Workflow agent tích hợp kiểm tra mô hình TLA+ và chứng minh Lean.
+- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|pstack-claude]]** (59): Workflow agent tích hợp kiểm tra mô hình TLA+ và chứng minh Lean.
 - **Video.js AI Quickstart** (26): Kỹ năng giúp AI đọc tài liệu Video.js phù hợp phiên bản để viết mã chính xác.
 
 ### Tài nguyên và Phân tích

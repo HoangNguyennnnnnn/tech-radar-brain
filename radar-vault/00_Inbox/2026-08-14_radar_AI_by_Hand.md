@@ -20,7 +20,7 @@ AI by Hand ✍️
  
  
  
- · Over 77,000 subscribers 
+ · Over 78,000 subscribers 
  
  
  

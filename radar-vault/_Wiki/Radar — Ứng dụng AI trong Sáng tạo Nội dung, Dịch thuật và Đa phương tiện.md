@@ -7,7 +7,7 @@ aliases:
 - Seedance 2.0
 - LibreTranslate
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -24,7 +24,7 @@ updated: '2026-10-12'
 ## Điểm chính
 
 - DeepSeek phát hành DeepGEMM, thư viện kernel GPU hiệu năng cao hỗ trợ các định dạng tính toán FP8, FP4 và kiến trúc MoE.
-- Tencent công bố dòng mô hình dịch thuật đa ngôn ngữ [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|Hy-MT2]] với khả năng định lượng cực hạn AngelSlim 1.25-bit.
+- Tencent công bố dòng mô hình [[Radar — Mô hình AI & Ứng dụng Chuyên biệt|dịch thuật đa ngôn ngữ]] [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|Hy-MT2]] với khả năng định lượng cực hạn AngelSlim 1.25-bit.
 - Các kỹ thuật tối ưu hoá bối cảnh (Headroom, [[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|XERJ]]) giúp giảm tải chi phí API thông qua nén dữ liệu và indexing thông minh.
 
 ## Chi tiết

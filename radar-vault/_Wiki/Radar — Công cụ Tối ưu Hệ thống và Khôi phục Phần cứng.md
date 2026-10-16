@@ -11,7 +11,7 @@ aliases:
 - macOS
 - Storage Cleanup
 - Legacy Hardware
-updated: '2026-10-11'
+updated: '2026-10-16'
 status: draft
 source_count: 2
 ---
@@ -34,5 +34,6 @@ source_count: 2
 - [[2026-10-07_radar_dortaniaOpenCore-Legacy-Patche|dortania/OpenCore-Legacy-Patcher]] · [link](https://github.com/dortania/OpenCore-Legacy-Patcher)
 
 ## Liên quan
+- [[Radar — Công cụ giải trí, mô phỏng & Tiện ích cá nhân]]
 - [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành]]
 - [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành (chi tiết)]]

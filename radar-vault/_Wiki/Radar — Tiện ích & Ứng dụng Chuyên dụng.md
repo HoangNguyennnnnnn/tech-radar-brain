@@ -14,7 +14,7 @@ aliases:
 - Ad-blocker
 - Game Automation
 - Trading
-updated: '2026-10-15'
+updated: '2026-10-17'
 status: draft
 source_count: 15
 ---
@@ -57,6 +57,7 @@ source_count: 15
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
+- [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop]]
 - [[Radar — Ứng dụng Chuyên biệt và Giải pháp Kỹ thuật]]
 - [[Radar — Ứng dụng và Tiện ích Cục bộ-Riêng tư]]
 - [[Radar — Ứng dụng & Tiện ích người dùng]]

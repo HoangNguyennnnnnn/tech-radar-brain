@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AiToEarn
 - Web-Check
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-14'
+updated: '2026-10-17'
 ---
 
 # Ứng dụng người dùng & Tiện ích nguồn mở
@@ -52,6 +52,7 @@ updated: '2026-09-14'
 - [[2026-08-09_radar_fosrlpangolin|fosrl/pangolin]] · [link](https://github.com/fosrl/pangolin)
 
 ## Liên quan
+- [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop]]
 - [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media]]
 - [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật]]
 - [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]

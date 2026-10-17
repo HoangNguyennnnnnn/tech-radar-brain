@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Red Team", "Jailbreak", "Shodan", "Decepticon"]
-updated: 2026-10-14
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Red Team
+- Jailbreak
+- Shodan
+- Decepticon
+updated: '2026-10-17'
 status: draft
 source_count: 4
 ---
@@ -26,3 +34,6 @@ source_count: 4
 - [[2026-10-09_radar_elder-pliniusG0DM0D3|elder-plinius/G0DM0D3]] · [link](https://github.com/elder-plinius/G0DM0D3)
 - [[2026-10-09_radar_MDX-Tomgpt-instruct|MDX-Tom/gpt-instruct]] · [link](https://github.com/MDX-Tom/gpt-instruct)
 - [[2026-10-07_radar_achilleanshodan-python|achillean/shodan-python]] · [link](https://github.com/achillean/shodan-python)
+
+## Liên quan
+- [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - BitNet
 - 1-bit LLM
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-14'
+updated: '2026-10-17'
 ---
 
 # Tối ưu hóa mô hình & Hiệu năng AI
@@ -38,6 +38,7 @@ updated: '2026-10-14'
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
+- [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]
 - [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường]]
 - [[Radar — Kỹ thuật & Phát triển phần cứng]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU (chi tiết)]]

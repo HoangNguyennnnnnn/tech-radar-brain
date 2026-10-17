@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Umi-OCR
 - olmocr
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-16'
+updated: '2026-10-17'
 ---
 
 # Công cụ xử lý tài liệu & OCR
@@ -33,5 +33,6 @@ updated: '2026-10-16'
 - [[2026-10-09_radar_allenaiolmocr|allenai/olmocr]] · [link](https://github.com/allenai/olmocr)
 
 ## Liên quan
+- [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]]
 - [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)]]
 - [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media) (chi tiết)]]

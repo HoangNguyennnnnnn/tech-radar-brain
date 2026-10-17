@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-11
+updated: '2026-10-17'
 ---
 
 # Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo — Chi tiết
@@ -29,3 +29,6 @@ Dành cho người sáng tạo chuyên nghiệp, **PhotoSuite** (23) là phần 
 - [[2026-10-09_radar_eolixphotosuite|eolix/photosuite]] · [link](https://github.com/eolix/photosuite)
 - [[2026-10-07_radar_storytoldartcraft|storytold/artcraft]] · [link](https://github.com/storytold/artcraft)
 - [[2026-10-07_radar_gumyrbuild123d|gumyr/build123d]] · [link](https://github.com/gumyr/build123d)
+
+## Liên quan
+- [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]

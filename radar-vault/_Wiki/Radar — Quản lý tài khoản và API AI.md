@@ -5,7 +5,7 @@ aliases:
 - APIKEY.FUN
 - Multi-account
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

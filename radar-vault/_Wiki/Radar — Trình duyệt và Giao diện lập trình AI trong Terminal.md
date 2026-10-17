@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Kaku
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-08'
+updated: '2026-10-17'
 ---
 
 # Trình duyệt và Giao diện lập trình AI trong Terminal
@@ -50,4 +50,5 @@ updated: '2026-10-08'
 - [[2026-09-26_radar_stepfun-aiStep-Code|stepfun-ai/Step-Code]] · [link](https://github.com/stepfun-ai/Step-Code)
 
 ## Liên quan
+- [[Radar — Môi trường Terminal & Trình điều phối Agent Lập trình]]
 - [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]

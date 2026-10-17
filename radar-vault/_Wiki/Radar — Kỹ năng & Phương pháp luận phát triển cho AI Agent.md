@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - HyperFrames
 - Claude Ads
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-20'
+updated: '2026-10-17'
 ---
 
 # Kỹ năng & Phương pháp luận phát triển cho AI Agent
@@ -39,6 +39,7 @@ updated: '2026-08-20'
 - [[2026-08-18_radar_santifercareer-ops|santifer/career-ops]] · [link](https://github.com/santifer/career-ops)
 
 ## Liên quan
+- [[Radar — Mở rộng Hệ sinh thái & Skill cho Agent Lập trình]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết)]]

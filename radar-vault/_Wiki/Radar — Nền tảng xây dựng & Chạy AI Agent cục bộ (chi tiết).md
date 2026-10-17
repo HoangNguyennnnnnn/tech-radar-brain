@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-16
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-17'
 status: draft
 source_count: 10
 ---
@@ -27,3 +31,6 @@ source_count: 10
 - [[2026-10-10_radar_dyad-shdyad|dyad-sh/dyad]] · [link](https://github.com/dyad-sh/dyad)
 - [[2026-10-09_radar_elder-pliniusG0DM0D3|elder-plinius/G0DM0D3]] · [link](https://github.com/elder-plinius/G0DM0D3)
 - [[2026-10-08_radar_morlutorea|morluto/rea]] · [link](https://github.com/morluto/rea)
+
+## Liên quan
+- [[Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Công cụ mã nguồn mở
 - Ứng dụng năng suất
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-24'
+updated: '2026-10-17'
 ---
 
 # Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất
@@ -38,6 +38,7 @@ updated: '2026-07-24'
 - [[2026-06-26_radar_Collabora_releases_CODE_2604_a|Collabora releases CODE 26.04 as rivalry between FOSS cloudy office suites heats up]] · [link](https://www.theregister.com/applications/2026/06/25/collabora-releases-code-2604-as-rivalry-between-foss-cloudy-office-suites-heats-up/5261468) · 📅 Thu, 25 Jun 2026 13:47:00 +0200
 
 ## Liên quan
+- [[Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác]]
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)]]
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng]]
 - [[Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở]]

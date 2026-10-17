@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 13
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-16'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-10-16'
 
 ## Tổng hợp đầy đủ
 
-Đây là nhóm các công cụ bổ trợ giúp AI coding trở nên thông minh và tiết kiệm hơn. **[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|Headroom]]** giúp nén dữ liệu đầu vào để giảm chi phí token. **XERJ** và **Obsidian Mind** giải quyết bài toán "quên" của AI bằng cách cung cấp bộ nhớ ngữ cảnh và khả năng tìm kiếm code thông minh. Các dự án như **[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|pstack]]** hay **oh-my-claudecode** cung cấp các quy trình làm việc (workflow) chuẩn hóa, giúp AI thực hiện các tác vụ phức tạp với độ chính xác cao hơn thông qua các "skill" chuyên biệt.
+Đây là nhóm các công cụ bổ trợ giúp AI coding trở nên thông minh và tiết kiệm hơn. **[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|Headroom]]** giúp nén dữ liệu đầu vào để giảm chi phí token. **XERJ** và **Obsidian Mind** giải quyết bài toán "quên" của AI bằng cách cung cấp bộ nhớ ngữ cảnh và khả năng tìm kiếm code thông minh. Các dự án như **[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|pstack]]** hay **[[Radar — Mở rộng Hệ sinh thái & Skill cho Agent Lập trình|oh-my-claudecode]]** cung cấp các quy trình làm việc (workflow) chuẩn hóa, giúp AI thực hiện các tác vụ phức tạp với độ chính xác cao hơn thông qua các "skill" chuyên biệt.
 
 ## Nguồn (13)
 - [[2026-10-13_radar_repowise-devrepowise|repowise-dev/repowise]] · [link](https://github.com/repowise-dev/repowise)

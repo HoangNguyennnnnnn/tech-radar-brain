@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-10-15'
+updated: '2026-10-17'
 status: draft
 source_count: 4
 ---
@@ -25,4 +25,5 @@ Ngành công nghiệp đang chuyển dịch mạnh mẽ sang việc tối ưu h�
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
+- [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]
 - [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]

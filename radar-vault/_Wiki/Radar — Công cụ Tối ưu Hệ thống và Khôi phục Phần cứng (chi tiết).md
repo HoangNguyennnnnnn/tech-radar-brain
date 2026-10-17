@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-11
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-17'
 status: draft
 source_count: 2
 ---
@@ -21,3 +25,6 @@ Dự án **OpenCore Legacy Patcher** (32) cập nhật giải pháp cho phép c�
 ## Nguồn (2)
 - [[2026-10-09_radar_harry0703MangoDisk|harry0703/MangoDisk]] · [link](https://github.com/harry0703/MangoDisk)
 - [[2026-10-07_radar_dortaniaOpenCore-Legacy-Patche|dortania/OpenCore-Legacy-Patcher]] · [link](https://github.com/dortania/OpenCore-Legacy-Patcher)
+
+## Liên quan
+- [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính]]

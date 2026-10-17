@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Promptfoo
 - ADR
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-08-08'
+updated: '2026-10-17'
 ---
 
 # Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)
@@ -39,6 +39,7 @@ updated: '2026-08-08'
 - [[2026-08-06_radar_sierra-researchtau2-bench|sierra-research/tau2-bench]] · [link](https://github.com/sierra-research/tau2-bench)
 
 ## Liên quan
+- [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]
 - [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp]]
 - [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security) (chi tiết)]]
 - [[Radar — Hạ tầng, Giao thức và Bảo mật cho AI Agent (AI Agent Infrastructure & Security)]]

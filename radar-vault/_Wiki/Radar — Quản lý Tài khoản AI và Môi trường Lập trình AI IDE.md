@@ -7,7 +7,7 @@ aliases:
 - PackyCode
 - Fingerprint Browser
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

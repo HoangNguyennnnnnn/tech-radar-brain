@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - iii
 - Rowboat
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-20'
+updated: '2026-10-17'
 ---
 
 # Nền tảng Tri thức & Trợ lý AI Doanh nghiệp
@@ -41,6 +41,7 @@ updated: '2026-09-20'
 - [[2026-09-18_radar_TencentWeKnora|Tencent/WeKnora]] · [link](https://github.com/Tencent/WeKnora)
 
 ## Liên quan
+- [[Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo]]
 - [[Radar — Quản lý tri thức, RAG & Semantic Layer (chi tiết)]]
 - [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)]]
 - [[Radar — Quản lý tri thức, RAG & Semantic Layer]]

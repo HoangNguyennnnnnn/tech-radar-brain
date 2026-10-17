@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Xcode
 - SwiftPM
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-15'
+updated: '2026-10-17'
 ---
 
 # Ứng dụng và Công cụ Phát triển Đa nền tảng
@@ -44,6 +44,7 @@ updated: '2026-10-15'
 - [[2026-10-06_radar_caddyservercaddy|caddyserver/caddy]] · [link](https://github.com/caddyserver/caddy)
 
 ## Liên quan
+- [[Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống (chi tiết)]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]

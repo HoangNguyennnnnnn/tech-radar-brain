@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-17'
 status: draft
 source_count: 15
 ---
@@ -57,3 +61,6 @@ Trong thế giới công nghệ, luôn có chỗ cho các ứng dụng và tiệ
 - [[2026-10-07_radar_achilleanshodan-python|achillean/shodan-python]] · [link](https://github.com/achillean/shodan-python)
 - [[2026-10-06_radar_nkaz001hftbacktest|nkaz001/hftbacktest]] · [link](https://github.com/nkaz001/hftbacktest)
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
+
+## Liên quan
+- [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop]]

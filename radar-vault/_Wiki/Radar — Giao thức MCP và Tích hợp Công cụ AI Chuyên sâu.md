@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - MCP
 - Claude
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-12'
+updated: '2026-10-17'
 ---
 
 # Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu
@@ -39,6 +39,7 @@ updated: '2026-09-12'
 - [[2026-09-08_radar_ahujasidblender-mcp|ahujasid/blender-mcp]] · [link](https://github.com/ahujasid/blender-mcp)
 
 ## Liên quan
+- [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP]]
 - [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]

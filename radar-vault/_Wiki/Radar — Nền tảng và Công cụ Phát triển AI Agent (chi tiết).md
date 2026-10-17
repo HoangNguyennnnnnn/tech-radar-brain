@@ -77,7 +77,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]** (45): Ứng dụng quản lý, cài đặt và theo dõi persona agent trên nhiều công cụ (Claude Code, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, v.v.).
 - **REA (Reverse Engineer Anything)** (46): MCP cho reverse engineering binary/ứng dụng, tích hợp Hopper và Ghidra.
 - **Decepticon** (22): Autonomous Hacking Agent cho Red Team, hỗ trợ đa nền tảng và tích hợp Claude Code/Codex.
-- **e2e** (57): Framework kiểm thử end-to-end (web/di động) ghi lại và phát lại hành động, hỗ trợ Playwright và simulators.
+- **e2e** (57): Framework kiểm thử end-to-end (web/di động) ghi lại và phát lại hành động, hỗ trợ [[Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác|Playwright]] và simulators.
 - **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|pstack-claude]]** (59): Workflow agent tích hợp kiểm tra mô hình TLA+ và chứng minh Lean.
 - **Video.js AI Quickstart** (26): Kỹ năng giúp AI đọc tài liệu Video.js phù hợp phiên bản để viết mã chính xác.
 

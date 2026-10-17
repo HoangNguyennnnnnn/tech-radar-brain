@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Cross-platform
 - Embedded
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-15'
+updated: '2026-10-17'
 ---
 
 # Công cụ Phát triển & Nền tảng Hệ thống
@@ -46,6 +46,7 @@ updated: '2026-10-15'
 - [[2026-10-05_radar_samwhosungbenilla|samwhosung/benilla]] · [link](https://github.com/samwhosung/benilla)
 
 ## Liên quan
+- [[Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác]]
 - [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (chi tiết)]]

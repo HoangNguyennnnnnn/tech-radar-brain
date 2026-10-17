@@ -9,7 +9,7 @@ aliases:
 - Generative UI
 - 3D Reconstruction
 - ArtCraft
-updated: '2026-10-14'
+updated: '2026-10-17'
 status: draft
 source_count: 4
 ---
@@ -35,6 +35,7 @@ source_count: 4
 - [[2026-10-07_radar_storytoldartcraft|storytold/artcraft]] · [link](https://github.com/storytold/artcraft)
 
 ## Liên quan
+- [[Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo]]
 - [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI]]
 - [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI (chi tiết)]]
 - [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập (chi tiết)]]

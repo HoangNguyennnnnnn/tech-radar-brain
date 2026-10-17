@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-10-11
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-10-17'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-10-11_radar_Robbyantlingbot-map|Robbyant/lingbot-map]] · [link](https://github.com/Robbyant/lingbot-map)
+
+## Liên quan
+- [[Radar — Mô Phỏng Phần Cứng & Dựng Hình 3D Chuỗi Thời Gian]]

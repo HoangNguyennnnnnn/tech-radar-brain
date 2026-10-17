@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 10
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-15
+updated: '2026-10-17'
 ---
 
 # Ứng dụng và Tiện ích Cục bộ/Riêng tư — Chi tiết
@@ -51,3 +51,6 @@ Cuối cùng, **openGym (56)** là một công cụ theo dõi tập gym và th�
 - [[2026-10-09_radar_eolixphotosuite|eolix/photosuite]] · [link](https://github.com/eolix/photosuite)
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 - [[2026-10-07_radar_DuarteSantos8openGym|DuarteSantos8/openGym]] · [link](https://github.com/DuarteSantos8/openGym)
+
+## Liên quan
+- [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]]

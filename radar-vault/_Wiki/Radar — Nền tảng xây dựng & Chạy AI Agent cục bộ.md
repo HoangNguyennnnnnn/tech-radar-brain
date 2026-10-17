@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - MaxKB
 - Dyad
@@ -12,9 +6,15 @@ aliases:
 - G0DM0D3
 - REA
 - Jarvis
-updated: '2026-10-16'
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-17'
 ---
 
 # Nền tảng xây dựng & Chạy AI Agent cục bộ
@@ -25,7 +25,7 @@ source_count: 10
 
 - Xu hướng "Local-first": Các ứng dụng AI chạy hoàn toàn trên máy tính cá nhân, không cần cloud, đảm bảo quyền riêng tư.
 - Các nền tảng xây dựng Agent (Agent Builder) cho phép người dùng tạo ứng dụng AI mà không cần kiến thức lập trình sâu.
-- Tích hợp công cụ phân tích (Analytics Agent) và kiểm thử (Red Teaming) trực tiếp vào quy trình làm việc.
+- Tích hợp công cụ phân tích ([[Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo|Analytics Agent]]) và kiểm thử (Red Teaming) trực tiếp vào quy trình làm việc.
 
 ## Chi tiết
 
@@ -44,6 +44,7 @@ source_count: 10
 - [[2026-10-08_radar_morlutorea|morluto/rea]] · [link](https://github.com/morluto/rea)
 
 ## Liên quan
+- [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]
 - [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống]]
 - [[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị]]
 - [[Radar — AI Agent & Framework phát triển]]

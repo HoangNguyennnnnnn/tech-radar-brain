@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-06'
+updated: '2026-10-17'
 ---
 
 # Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent
@@ -39,6 +39,7 @@ updated: '2026-10-06'
 - [[2026-09-01_radar_punkpeyeawesome-mcp-servers|punkpeye/awesome-mcp-servers]] · [link](https://github.com/punkpeye/awesome-mcp-servers)
 
 ## Liên quan
+- [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI]]
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol) (chi tiết)]]

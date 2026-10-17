@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Context Mode
 - OmniRoute
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-22'
+updated: '2026-10-17'
 ---
 
 # Tối ưu hóa Context và Token cho AI Coding Agents
@@ -41,6 +41,7 @@ updated: '2026-08-22'
 - [[2026-08-21_radar_JuliusBrusseecaveman|JuliusBrussee/caveman]] · [link](https://github.com/JuliusBrussee/caveman)
 
 ## Liên quan
+- [[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]
 - [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents (chi tiết)]]
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent]]

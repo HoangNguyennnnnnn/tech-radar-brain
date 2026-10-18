@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-17'
+updated: '2026-10-18'
 ---
 
 # Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo — Chi tiết
@@ -31,4 +31,5 @@ Dành cho người sáng tạo chuyên nghiệp, **PhotoSuite** (23) là phần 
 - [[2026-10-07_radar_gumyrbuild123d|gumyr/build123d]] · [link](https://github.com/gumyr/build123d)
 
 ## Liên quan
+- [[Radar — Công cụ tự động hóa & Tiện ích Desktop]]
 - [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]

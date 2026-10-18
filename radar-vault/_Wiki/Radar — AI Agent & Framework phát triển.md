@@ -21,7 +21,7 @@ updated: '2026-10-16'
 
 ## Điểm chính
 
-- Các framework mới (nao, [[Radar — Môi trường Terminal & Trình điều phối Agent Lập trình|Cindy]], Dyad, Agno) tập trung vào việc xây dựng, triển khai và quản lý các [[AI Agent]] cục bộ (local).
+- Các framework mới ([[Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo|nao]], [[Radar — Môi trường Terminal & Trình điều phối Agent Lập trình|Cindy]], Dyad, Agno) tập trung vào việc xây dựng, triển khai và quản lý các [[AI Agent]] cục bộ (local).
 - Hỗ trợ đa dạng mô hình, công cụ và tích hợp sẵn các giao diện (UI) để người dùng tương tác trực tiếp.
 - Ưu tiên tính riêng tư, bảo mật và khả năng tự lưu trữ (self-hosted) thay vì phụ thuộc vào đám mây.
 

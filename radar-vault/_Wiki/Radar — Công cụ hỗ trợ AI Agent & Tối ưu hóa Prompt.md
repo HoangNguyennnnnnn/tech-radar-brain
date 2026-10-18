@@ -12,7 +12,7 @@ aliases:
 - OptMem
 - Headroom
 - XERJ
-updated: '2026-10-16'
+updated: '2026-10-18'
 status: draft
 source_count: 12
 ---
@@ -47,6 +47,7 @@ source_count: 12
 - [[2026-10-07_radar_VictorTaelinOptMem|VictorTaelin/OptMem]] · [link](https://github.com/VictorTaelin/OptMem)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]]
 - [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills (chi tiết)]]
 - [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]]
 - [[Radar — AI Agents & Công cụ hỗ trợ lập trình]]

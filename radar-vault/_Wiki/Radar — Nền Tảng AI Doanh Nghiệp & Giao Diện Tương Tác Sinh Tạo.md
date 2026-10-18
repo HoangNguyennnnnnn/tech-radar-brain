@@ -23,7 +23,7 @@ updated: '2026-10-17'
 ## Điểm chính
 
 - Các giải pháp RAG doanh nghiệp và framework UI mới chuyển đổi câu hỏi văn bản thành các giao diện tương tác trực quan.
-- [[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ|MaxKB]] cung cấp nền tảng xây dựng agent doanh nghiệp với đường ống RAG và Agentic Workflow.
+- [[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ|MaxKB]] cung cấp nền tảng xây dựng agent doanh nghiệp với đường ống RAG và [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình|Agentic Workflow]].
 - [[Radar — AI Agent & Framework phát triển|nao]] đóng vai trò framework xây dựng analytics agent, chuyển câu hỏi tự nhiên thành truy vấn và biểu đồ dữ liệu.
 - Open Intelligent UI mở ra chuẩn Generative UI, biến câu trả lời chat thành thành phần UI 3D, bảng so sánh và công cụ tính toán.
 

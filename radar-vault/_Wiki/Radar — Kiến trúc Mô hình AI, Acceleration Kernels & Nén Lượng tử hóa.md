@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-10-17'
+updated: '2026-10-18'
 ---
 
 # Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa
@@ -25,7 +25,7 @@ updated: '2026-10-17'
 - Các tối ưu hóa ở tầng toán tử (kernel) và kiến trúc mô hình giúp tăng tốc độ suy luận và giảm dung lượng phần cứng.
 - Microsoft cập nhật framework bitnet.cpp với dòng model nhúng 1-bit và engine VibeASR trên CPU.
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] ra mắt dòng mô hình dịch thuật Hy-MT2 (1.8B đến 30B MoE) và bộ tiêu chí IFMTBench.
-- DeepSeek phát hành thư viện DeepGEMM tối ưu toán tử CUDA BLAS cho FP8, FP4, BF16 và MoE.
+- DeepSeek phát hành thư viện DeepGEMM tối ưu toán tử [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] BLAS cho FP8, FP4, BF16 và MoE.
 
 ## Chi tiết
 
@@ -37,6 +37,7 @@ updated: '2026-10-17'
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
 
 ## Liên quan
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]
 - [[Radar — Tối ưu hóa mô hình & Hiệu năng AI (chi tiết)]]
 - [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]

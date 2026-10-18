@@ -10,7 +10,7 @@ aliases:
 - 3D Reconstruction
 - Geometric Context Transformer
 - ECCV
-updated: '2026-10-17'
+updated: '2026-10-18'
 status: draft
 source_count: 1
 ---
@@ -32,4 +32,5 @@ source_count: 1
 - [[2026-10-11_radar_Robbyantlingbot-map|Robbyant/lingbot-map]] · [link](https://github.com/Robbyant/lingbot-map)
 
 ## Liên quan
+- [[Radar — Nghiên cứu & Red Teaming AI]]
 - [[Radar — Mô Phỏng Phần Cứng & Dựng Hình 3D Chuỗi Thời Gian]]

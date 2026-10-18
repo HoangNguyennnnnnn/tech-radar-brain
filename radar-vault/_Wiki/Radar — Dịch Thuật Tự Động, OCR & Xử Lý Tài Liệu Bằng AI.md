@@ -25,7 +25,7 @@ updated: '2026-10-17'
 - Bộ công cụ mã nguồn mở phục vụ trích xuất văn bản từ tài liệu, hình ảnh và dịch thuật phụ đề thời gian thực.
 - Umi-OCR hỗ trợ nhận dạng chữ viết, [[Radar — Công cụ xử lý tài liệu & OCR|PDF]], mã QR hoàn toàn offline trên Windows và Linux.
 - Mimi hiển thị phụ đề dịch thuật thời gian thực từ âm thanh hệ thống hoặc micro, hỗ trợ Apple Speech và Apple Translate local.
-- olmOCR ([[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI|Allen Institute]] for AI) chuyển đổi PDF và tài liệu dạng ảnh thành [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] sạch phục vụ huấn luyện LLM.
+- olmOCR ([[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI|Allen Institute]] for AI) chuyển đổi [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] và tài liệu dạng ảnh thành [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] sạch phục vụ huấn luyện LLM.
 
 ## Chi tiết
 

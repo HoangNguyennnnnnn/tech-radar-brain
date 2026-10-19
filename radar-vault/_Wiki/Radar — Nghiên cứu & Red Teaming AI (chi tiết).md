@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-10-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-10-19'
 status: draft
 source_count: 5
 ---
@@ -20,3 +24,6 @@ Các dự án này đẩy giới hạn của AI vào các lĩnh vực khó. `V3R
 - [[2026-10-11_radar_Robbyantlingbot-map|Robbyant/lingbot-map]] · [link](https://github.com/Robbyant/lingbot-map)
 - [[2026-10-09_radar_elder-pliniusG0DM0D3|elder-plinius/G0DM0D3]] · [link](https://github.com/elder-plinius/G0DM0D3)
 - [[2026-10-09_radar_MDX-Tomgpt-instruct|MDX-Tom/gpt-instruct]] · [link](https://github.com/MDX-Tom/gpt-instruct)
+
+## Liên quan
+- [[Radar — AI Chuyên sâu- RAG Đồ thị, An ninh Mạng, Tái tạo 3D & Khoa học]]

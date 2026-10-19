@@ -7,7 +7,7 @@ aliases:
 - Observability
 - Dashboard
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

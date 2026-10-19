@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-19
-status: draft
 source_count: 3
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-19
 ---
 
 # Công cụ giám sát và Quan sát hệ thống (Observability) — Chi tiết

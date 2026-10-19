@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Jarvis
 - Locally Uncensored
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-18'
+updated: '2026-10-19'
 ---
 
 # Trợ lý AI Cá nhân & Studio Lập trình Chạy Local
@@ -37,6 +37,7 @@ updated: '2026-10-18'
 - [[2026-10-10_radar_dyad-shdyad|dyad-sh/dyad]] · [link](https://github.com/dyad-sh/dyad)
 
 ## Liên quan
+- [[Radar — Môi trường Trò chuyện & AI Assistant Cục bộ Bảo mật]]
 - [[Radar — Công cụ tự động hóa & Tiện ích Desktop]]
 - [[Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo (chi tiết)]]
 - [[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị]]

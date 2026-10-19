@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Playwright
 - OpenTerminal
@@ -12,9 +6,15 @@ aliases:
 - Flutter
 - ALVR
 - Black
-updated: '2026-10-17'
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-19'
 ---
 
 # Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác
@@ -24,7 +24,7 @@ source_count: 11
 ## Điểm chính
 
 - Tổng hợp các công cụ phát triển phần mềm, framework UI, giả lập và điều tra số nổi bật.
-- Playwright phát hành gói Playwright CLI và Playwright MCP phục vụ tự động hóa trình duyệt cho AI Agent.
+- Playwright phát hành gói Playwright CLI và [[Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển|Playwright]] MCP phục vụ tự động hóa trình duyệt cho AI Agent.
 - OpenTerminal xây dựng dashboard tài chính dạng terminal hoàn toàn từ dữ liệu thị trường công khai miễn phí.
 - xtool thay thế Xcode trên Linux, Windows và macOS để biên dịch ứng dụng iOS bằng SwiftPM.
 - Flutter tiếp tục cập nhật SDK đa nền tảng cho di động, web và desktop từ một codebase Dart duy nhất.
@@ -48,6 +48,7 @@ source_count: 11
 - [[2026-10-07_radar_alvr-orgALVR|alvr-org/ALVR]] · [link](https://github.com/alvr-org/ALVR)
 
 ## Liên quan
+- [[Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]
 - [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]

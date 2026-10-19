@@ -1,5 +1,10 @@
 ---
-aliases: ["Phone Harness", "MCP for Blender", "Windows-MCP", "Computer Use"]
+type: note
+aliases:
+- Phone Harness
+- MCP for Blender
+- Windows-MCP
+- Computer Use
 source_count: 3
 status: draft
 tags:
@@ -7,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-17'
+updated: '2026-10-19'
 ---
 
 # Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP
@@ -32,6 +36,7 @@ updated: '2026-10-17'
 - [[2026-10-10_radar_CursorTouchWindows-MCP|CursorTouch/Windows-MCP]] · [link](https://github.com/CursorTouch/Windows-MCP)
 
 ## Liên quan
+- [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent]]
 - [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]]
 - [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu]]

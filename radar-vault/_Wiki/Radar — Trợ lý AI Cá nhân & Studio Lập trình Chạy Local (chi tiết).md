@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-19'
 status: draft
 source_count: 3
 ---
@@ -22,3 +26,6 @@ source_count: 3
 - [[2026-10-16_radar_isairjarvis|isair/jarvis]] · [link](https://github.com/isair/jarvis)
 - [[2026-10-11_radar_PurpleDoubleDlocally-uncensore|PurpleDoubleD/locally-uncensored]] · [link](https://github.com/PurpleDoubleD/locally-uncensored)
 - [[2026-10-10_radar_dyad-shdyad|dyad-sh/dyad]] · [link](https://github.com/dyad-sh/dyad)
+
+## Liên quan
+- [[Radar — Môi trường Trò chuyện & AI Assistant Cục bộ Bảo mật]]

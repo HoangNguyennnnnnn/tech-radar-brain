@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-10-17
+updated: '2026-10-19'
 ---
 
 # Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-10-17
 - [[2026-10-17_radar_ShawnPanaphone-harness|ShawnPana/phone-harness]] · [link](https://github.com/ShawnPana/phone-harness)
 - [[2026-10-17_radar_ahujasidmcp-for-blender|ahujasid/mcp-for-blender]] · [link](https://github.com/ahujasid/mcp-for-blender)
 - [[2026-10-10_radar_CursorTouchWindows-MCP|CursorTouch/Windows-MCP]] · [link](https://github.com/CursorTouch/Windows-MCP)
+
+## Liên quan
+- [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]

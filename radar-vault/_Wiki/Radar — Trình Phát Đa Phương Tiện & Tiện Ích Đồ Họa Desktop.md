@@ -11,7 +11,7 @@ aliases:
 - PlxNative
 - VERT
 - PhotoSuite
-updated: '2026-10-17'
+updated: '2026-10-19'
 status: draft
 source_count: 5
 ---
@@ -41,6 +41,7 @@ source_count: 5
 - [[2026-10-09_radar_eolixphotosuite|eolix/photosuite]] · [link](https://github.com/eolix/photosuite)
 
 ## Liên quan
+- [[Radar — Ứng dụng Đa phương tiện, Giao diện Tài chính & Dự án Phần cứng Độc đáo]]
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]
 - [[Radar — Tiện ích & Ứng dụng Chuyên dụng]]
 - [[Radar — Tiện ích & Ứng dụng Chuyên dụng (chi tiết)]]

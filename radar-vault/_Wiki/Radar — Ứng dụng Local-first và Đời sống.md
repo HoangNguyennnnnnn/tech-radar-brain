@@ -12,7 +12,7 @@ aliases:
 - Actual Budget
 - Stirling-PDF
 - py12306
-updated: '2026-09-24'
+updated: '2026-10-19'
 status: draft
 source_count: 6
 ---
@@ -43,6 +43,7 @@ source_count: 6
 - [[2026-09-19_radar_Stirling-ToolsStirling-PDF|Stirling-Tools/Stirling-PDF]] · [link](https://github.com/Stirling-Tools/Stirling-PDF)
 
 ## Liên quan
+- [[Radar — Môi trường Trò chuyện & AI Assistant Cục bộ Bảo mật]]
 - [[Radar — Thiết bị thông minh và Dự án phần cứng cục bộ]]
 - [[Radar — Ứng dụng Đời sống, Giáo dục & Tiện ích Cá nhân]]
 - [[Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở]]

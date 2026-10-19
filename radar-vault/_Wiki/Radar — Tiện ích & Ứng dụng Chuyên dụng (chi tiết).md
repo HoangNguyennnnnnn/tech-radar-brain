@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-17'
+updated: '2026-10-19'
 status: draft
 source_count: 15
 ---
@@ -63,4 +63,5 @@ Trong thế giới công nghệ, luôn có chỗ cho các ứng dụng và tiệ
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
+- [[Radar — Ứng dụng Đa phương tiện, Giao diện Tài chính & Dự án Phần cứng Độc đáo]]
 - [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop]]

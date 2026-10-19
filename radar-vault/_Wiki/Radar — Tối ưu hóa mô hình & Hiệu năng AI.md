@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-10-18'
+updated: '2026-10-19'
 ---
 
 # Tối ưu hóa mô hình & Hiệu năng AI
@@ -38,6 +38,7 @@ updated: '2026-10-18'
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
+- [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]
 - [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường]]

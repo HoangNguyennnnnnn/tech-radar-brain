@@ -10,7 +10,7 @@ aliases:
 - Tiny11 Builder
 - MangoDisk
 - OpenCore Legacy Patcher
-updated: '2026-10-17'
+updated: '2026-10-19'
 status: draft
 source_count: 4
 ---
@@ -38,5 +38,6 @@ source_count: 4
 - [[2026-10-07_radar_dortaniaOpenCore-Legacy-Patche|dortania/OpenCore-Legacy-Patcher]] · [link](https://github.com/dortania/OpenCore-Legacy-Patcher)
 
 ## Liên quan
+- [[Radar — Phần mềm Tiện ích Hệ thống, Dọn dẹp & Phân tích Dữ liệu Cục bộ]]
 - [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng (chi tiết)]]
 - [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]

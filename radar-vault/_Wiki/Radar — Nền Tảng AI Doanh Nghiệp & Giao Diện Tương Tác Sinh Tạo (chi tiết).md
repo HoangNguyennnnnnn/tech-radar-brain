@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-17
+updated: '2026-10-19'
 ---
 
 # Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-10-17
 - [[2026-10-15_radar_1Panel-devMaxKB|1Panel-dev/MaxKB]] · [link](https://github.com/1Panel-dev/MaxKB)
 - [[2026-10-13_radar_getnaonao|getnao/nao]] · [link](https://github.com/getnao/nao)
 - [[2026-10-13_radar_CopilotKitOpenIntelligentUI|CopilotKit/OpenIntelligentUI]] · [link](https://github.com/CopilotKit/OpenIntelligentUI)
+
+## Liên quan
+- [[Radar — Công cụ AI Xây dựng Ứng dụng & Nền tảng Doanh nghiệp]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - MaxKB
 - nao
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-17'
+updated: '2026-10-19'
 ---
 
 # Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo
@@ -37,6 +37,7 @@ updated: '2026-10-17'
 - [[2026-10-13_radar_CopilotKitOpenIntelligentUI|CopilotKit/OpenIntelligentUI]] · [link](https://github.com/CopilotKit/OpenIntelligentUI)
 
 ## Liên quan
+- [[Radar — Công cụ AI Xây dựng Ứng dụng & Nền tảng Doanh nghiệp]]
 - [[Radar — Đồ họa, Sáng tạo & Nội dung]]
 - [[Radar — Nền tảng Tri thức & Trợ lý AI Doanh nghiệp]]
 - [[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ (chi tiết)]]

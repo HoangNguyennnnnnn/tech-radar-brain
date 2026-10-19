@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Microduck
 - Open Duck Mini
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-03'
+updated: '2026-10-19'
 ---
 
 # Robot học và Học tăng cường (Robotics & Reinforcement Learning)
@@ -37,6 +37,7 @@ updated: '2026-09-03'
 - [[2026-08-31_radar_apirroneOpen_Duck_Mini|apirrone/Open_Duck_Mini]] · [link](https://github.com/apirrone/Open_Duck_Mini)
 
 ## Liên quan
+- [[Radar — Ứng dụng Đa phương tiện, Giao diện Tài chính & Dự án Phần cứng Độc đáo]]
 - [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]]
 - [[Radar — Điều khiển Robot và Mô phỏng chuyển động]]
 - [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)]]

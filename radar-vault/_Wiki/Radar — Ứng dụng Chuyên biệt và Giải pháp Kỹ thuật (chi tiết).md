@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-19'
 status: draft
 source_count: 15
 ---
@@ -42,3 +46,6 @@ Cuối cùng, **F1 Race Replay (33)** là một ứng dụng Python để trực
 - [[2026-10-07_radar_achilleanshodan-python|achillean/shodan-python]] · [link](https://github.com/achillean/shodan-python)
 - [[2026-10-07_radar_boykopovarAnyPS5|boykopovar/AnyPS5]] · [link](https://github.com/boykopovar/AnyPS5)
 - [[2026-10-06_radar_ok-oldkingok-wuthering-waves|ok-oldking/ok-wuthering-waves]] · [link](https://github.com/ok-oldking/ok-wuthering-waves)
+
+## Liên quan
+- [[Radar — AI Chuyên sâu- RAG Đồ thị, An ninh Mạng, Tái tạo 3D & Khoa học]]

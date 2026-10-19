@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - billion-context
 - Repowise
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-17'
+updated: '2026-10-19'
 ---
 
 # Tối ưu Context & Quản lý Mã nguồn Cho LLM
@@ -39,6 +39,7 @@ updated: '2026-10-17'
 - [[2026-10-09_radar_xerj-orgxerj|xerj-org/xerj]] · [link](https://github.com/xerj-org/xerj)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Context & Bộ nhớ Cho Coding Agent]]
 - [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]
 - [[Radar — Tối ưu hóa Context và Token cho AI Coding Agents]]
 - [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa Prompt (chi tiết)]]

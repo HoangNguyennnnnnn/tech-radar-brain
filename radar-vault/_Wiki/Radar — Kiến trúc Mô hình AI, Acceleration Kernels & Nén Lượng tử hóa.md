@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - BitNet
 - Hy-MT2
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-18'
+updated: '2026-10-19'
 ---
 
 # Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa
@@ -37,6 +37,7 @@ updated: '2026-10-18'
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
 
 ## Liên quan
+- [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]
 - [[Radar — Tối ưu hóa mô hình & Hiệu năng AI (chi tiết)]]

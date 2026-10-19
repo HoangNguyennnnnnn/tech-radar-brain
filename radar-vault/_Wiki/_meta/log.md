@@ -4470,3 +4470,41 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 866 gray
 
 ## [2026-10-18] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-19] radar | 11 note
+→ mode=llm · 0 cập nhật · 23 archived
+
+## [2026-10-19] evolve | Radar — Tối ưu hóa Context & Bộ nhớ Cho Coding Agent
+→ nối Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM
+
+## [2026-10-19] evolve | Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP
+→ nối Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP, Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP (chi tiết), Radar — Tự động hóa & Điều khiển thiết bị
+
+## [2026-10-19] evolve | Radar — Hệ sinh thái Kỹ năng Chuyên biệt Cho Agent (Agent Skills)
+→ nối Radar — Mở rộng Hệ sinh thái & Skill cho Agent Lập trình
+
+## [2026-10-19] evolve | Radar — Môi trường Trò chuyện & AI Assistant Cục bộ Bảo mật
+→ nối Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local, Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local (chi tiết), Radar — Ứng dụng Local-first và Đời sống
+
+## [2026-10-19] evolve | Radar — Công cụ AI Xây dựng Ứng dụng & Nền tảng Doanh nghiệp
+→ nối Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ (chi tiết), Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo, Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo (chi tiết)
+
+## [2026-10-19] evolve | Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá
+→ nối Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa, Radar — Phát triển & Tối ưu hóa mô hình AI, Radar — Tối ưu hóa mô hình & Hiệu năng AI
+
+## [2026-10-19] evolve | Radar — AI Chuyên sâu- RAG Đồ thị, An ninh Mạng, Tái tạo 3D & Khoa học
+→ nối Radar — Nghiên cứu & Red Teaming AI, Radar — Nghiên cứu & Red Teaming AI (chi tiết), Radar — Ứng dụng Chuyên biệt và Giải pháp Kỹ thuật (chi tiết)
+
+## [2026-10-19] evolve | Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển
+→ nối Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác, Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng, Radar — Công cụ Phát triển & Nền tảng Hệ thống
+
+## [2026-10-19] evolve | Radar — Phần mềm Tiện ích Hệ thống, Dọn dẹp & Phân tích Dữ liệu Cục bộ
+→ nối Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính, Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính (chi tiết), Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng
+
+## [2026-10-19] evolve | Radar — Ứng dụng Đa phương tiện, Giao diện Tài chính & Dự án Phần cứng Độc đáo
+→ nối Radar — Tiện ích & Ứng dụng Chuyên dụng (chi tiết), Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop, Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)
+
+## [2026-10-19] link | 33 link / 24 trang
+→ cascade T0/T1 · 888 gray
+
+## [2026-10-19] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-17'
+updated: '2026-10-19'
 ---
 
 # Ứng dụng và Công cụ Phát triển Đa nền tảng
@@ -44,6 +44,7 @@ updated: '2026-10-17'
 - [[2026-10-06_radar_caddyservercaddy|caddyserver/caddy]] · [link](https://github.com/caddyserver/caddy)
 
 ## Liên quan
+- [[Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển]]
 - [[Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống (chi tiết)]]

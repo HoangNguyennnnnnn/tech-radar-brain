@@ -13,7 +13,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-10-18'
+updated: '2026-10-19'
 ---
 
 # Phát triển & Tối ưu hóa mô hình AI
@@ -25,7 +25,7 @@ updated: '2026-10-18'
 - BitNet (1-bit LLMs) tiếp tục phát triển với các mô hình nhúng (embedding) và tối ưu hóa suy luận trên CPU/GPU.
 - DeepGEMM cung cấp thư viện nhân tính toán hiệu năng cao cho các mô hình ngôn ngữ lớn (MoE, FP8/FP4).
 - Hy-MT2 của [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] giới thiệu mô hình dịch thuật "fast-thinking" với khả năng nén cực mạnh (1.25-bit).
-- ZLUDA tiếp tục là giải pháp quan trọng để chạy các tác vụ CUDA trên phần cứng không phải [[NVIDIA]].
+- ZLUDA tiếp tục là giải pháp quan trọng để chạy các tác vụ [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên phần cứng không phải [[NVIDIA]].
 
 ## Chi tiết
 
@@ -39,6 +39,7 @@ updated: '2026-10-18'
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
 
 ## Liên quan
+- [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]
 - [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]
 - [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]
 - [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]

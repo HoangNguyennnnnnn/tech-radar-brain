@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-17'
+updated: '2026-10-19'
 ---
 
 # Công cụ Phát triển & Nền tảng Hệ thống
@@ -46,6 +46,7 @@ updated: '2026-10-17'
 - [[2026-10-05_radar_samwhosungbenilla|samwhosung/benilla]] · [link](https://github.com/samwhosung/benilla)
 
 ## Liên quan
+- [[Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển]]
 - [[Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác]]
 - [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống]]

@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-19'
+updated: '2026-10-20'
 status: draft
 source_count: 3
 ---
@@ -28,4 +28,5 @@ source_count: 3
 - [[2026-10-10_radar_dyad-shdyad|dyad-sh/dyad]] · [link](https://github.com/dyad-sh/dyad)
 
 ## Liên quan
+- [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]]
 - [[Radar — Môi trường Trò chuyện & AI Assistant Cục bộ Bảo mật]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - BitNet
 - Hy-MT2
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-19'
+updated: '2026-10-20'
 ---
 
 # Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá
@@ -37,6 +37,7 @@ updated: '2026-10-19'
 - [[2026-10-10_radar_yuxinoMimi|yuxino/Mimi]] · [link](https://github.com/yuxino/Mimi)
 
 ## Liên quan
+- [[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]]
 - [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]

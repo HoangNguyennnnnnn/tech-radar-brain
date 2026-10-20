@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 11
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-15
+updated: '2026-10-20'
 ---
 
 # Tối ưu hóa và Mô hình AI chuyên biệt — Chi tiết
@@ -54,3 +54,6 @@ Cuối cùng, **OptMem (55)** cung cấp bộ nhớ vĩnh viễn cho [[AI Agent]
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
 - [[2026-10-07_radar_linshenkxprompt-optimizer|linshenkx/prompt-optimizer]] · [link](https://github.com/linshenkx/prompt-optimizer)
 - [[2026-10-07_radar_VictorTaelinOptMem|VictorTaelin/OptMem]] · [link](https://github.com/VictorTaelin/OptMem)
+
+## Liên quan
+- [[Radar — Giải pháp Nén Ngữ cảnh & Tối ưu Token cho LLM]]

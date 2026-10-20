@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-10-17
+updated: '2026-10-20'
 ---
 
 # Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-10-17
 - [[2026-10-14_radar_microsoftBitNet|microsoft/BitNet]] · [link](https://github.com/microsoft/BitNet)
 - [[2026-10-11_radar_Tencent-HunyuanHy-MT2|Tencent-Hunyuan/Hy-MT2]] · [link](https://github.com/Tencent-Hunyuan/Hy-MT2)
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
+
+## Liên quan
+- [[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Playwright
 - ZLUDA
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-19'
+updated: '2026-10-20'
 ---
 
 # Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển
@@ -46,6 +46,7 @@ updated: '2026-10-19'
 - [[2026-10-09_radar_fabio-rovaiopen-ontologies|fabio-rovai/open-ontologies]] · [link](https://github.com/fabio-rovai/open-ontologies)
 
 ## Liên quan
+- [[Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]
 - [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]
 - [[Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác]]

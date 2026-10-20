@@ -4508,3 +4508,41 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 888 gray
 
 ## [2026-10-19] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-20] radar | 11 note
+→ mode=llm · 0 cập nhật · 21 archived
+
+## [2026-10-20] evolve | Radar — Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents)
+→ nối Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP, Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP (chi tiết), Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP (chi tiết)
+
+## [2026-10-20] evolve | Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent
+→ nối Radar — Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent, Radar — Hệ sinh thái và Khung phát triển AI Agent
+
+## [2026-10-20] evolve | Radar — Giải pháp Nén Ngữ cảnh & Tối ưu Token cho LLM
+→ nối Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM, Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM (chi tiết), Radar — Tối ưu hóa và Mô hình AI chuyên biệt (chi tiết)
+
+## [2026-10-20] evolve | Radar — Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills)
+→ nối Radar — Hệ sinh thái Kỹ năng Chuyên biệt Cho Agent (Agent Skills)
+
+## [2026-10-20] evolve | Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở
+→ nối Radar — Nghiên cứu & Red Teaming AI, Radar — Ứng dụng Đa phương tiện, Giao diện Tài chính & Dự án Phần cứng Độc đáo, Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning) (chi tiết)
+
+## [2026-10-20] evolve | Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ
+→ nối Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá, Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa, Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa (chi tiết)
+
+## [2026-10-20] evolve | Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)
+→ nối Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local, Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local (chi tiết), Radar — Công cụ tự động hóa & Tiện ích Desktop
+
+## [2026-10-20] evolve | Radar — AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số
+→ nối Radar — Bảo mật & Red Teaming, Radar — Nghiên cứu & Red Teaming AI
+
+## [2026-10-20] evolve | Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình
+→ nối Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển, Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác, Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng
+
+## [2026-10-20] evolve | Radar — Tiện ích Hệ thống, Đa phương tiện & Phần mềm Nguồn Mở
+→ nối Radar — Ứng dụng người dùng & Tiện ích nguồn mở, Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop, Radar — Ứng dụng Đa phương tiện, Giao diện Tài chính & Dự án Phần cứng Độc đáo
+
+## [2026-10-20] link | 33 link / 23 trang
+→ cascade T0/T1 · 919 gray
+
+## [2026-10-20] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Google ARTEMIS
 - phone-harness
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-19'
+updated: '2026-10-20'
 ---
 
 # Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP
@@ -37,6 +37,7 @@ updated: '2026-10-19'
 - [[2026-10-10_radar_CursorTouchWindows-MCP|CursorTouch/Windows-MCP]] · [link](https://github.com/CursorTouch/Windows-MCP)
 
 ## Liên quan
+- [[Radar — Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents)]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị]]
 - [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP (chi tiết)]]
 - [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP]]

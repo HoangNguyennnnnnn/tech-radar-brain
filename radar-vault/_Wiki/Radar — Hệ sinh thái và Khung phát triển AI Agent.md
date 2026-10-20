@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - LibreChat
 - Nango
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-16'
+updated: '2026-10-20'
 ---
 
 # Hệ sinh thái và Khung phát triển AI Agent
@@ -49,6 +49,7 @@ updated: '2026-09-16'
 - [[2026-09-13_radar_superradcompanymicrosandbox|superradcompany/microsandbox]] · [link](https://github.com/superradcompany/microsandbox)
 
 ## Liên quan
+- [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

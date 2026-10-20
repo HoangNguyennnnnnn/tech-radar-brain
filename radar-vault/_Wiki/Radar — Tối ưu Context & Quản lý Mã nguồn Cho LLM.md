@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-19'
+updated: '2026-10-20'
 ---
 
 # Tối ưu Context & Quản lý Mã nguồn Cho LLM
@@ -39,6 +39,7 @@ updated: '2026-10-19'
 - [[2026-10-09_radar_xerj-orgxerj|xerj-org/xerj]] · [link](https://github.com/xerj-org/xerj)
 
 ## Liên quan
+- [[Radar — Giải pháp Nén Ngữ cảnh & Tối ưu Token cho LLM]]
 - [[Radar — Tối ưu hóa Context & Bộ nhớ Cho Coding Agent]]
 - [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]
 - [[Radar — Tối ưu hóa Context và Token cho AI Coding Agents]]

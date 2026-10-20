@@ -5,7 +5,7 @@ aliases:
 - OmniRoute
 - Apple Silicon
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

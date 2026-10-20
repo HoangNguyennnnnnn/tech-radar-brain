@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-19'
+updated: '2026-10-20'
 ---
 
 # Ứng dụng Đa phương tiện, Giao diện Tài chính & Dự án Phần cứng Độc đáo
@@ -28,7 +28,7 @@ updated: '2026-10-19'
 - PriceAI đóng vai trò radar so sánh giá các gói đăng ký AI chính thức và các kênh API trung gian từ 200+ nguồn.
 - LibreTV và PlxNative mang đến trải nghiệm xem phim聚合 và client Plex mượt mà 60 FPS viết bằng Rust cho TV LG webOS.
 - OpenTerminal và F1 Race Replay cung cấp bảng theo dõi thị trường tài chính kiểu Terminal và trình diễn dữ liệu đua xe F1 hoàn toàn miễn phí.
-- PhotoSuite, [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop|HeliosGen]], slot, LinkSwift, anatomy mang lại nhiều ứng dụng đa dạng từ chỉnh sửa ảnh PSD, làm game retro đến mô hình 3D cơ thể người.
+- PhotoSuite, [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop|HeliosGen]], slot, [[Radar — Tiện ích Hệ thống, Đa phương tiện & Phần mềm Nguồn Mở|LinkSwift]], anatomy mang lại nhiều ứng dụng đa dạng từ chỉnh sửa ảnh PSD, làm game retro đến mô hình 3D cơ thể người.
 
 ## Chi tiết
 
@@ -48,6 +48,8 @@ updated: '2026-10-19'
 - [[2026-10-09_radar_eolixphotosuite|eolix/photosuite]] · [link](https://github.com/eolix/photosuite)
 
 ## Liên quan
+- [[Radar — Tiện ích Hệ thống, Đa phương tiện & Phần mềm Nguồn Mở]]
+- [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]
 - [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)]]
 - [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop]]
 - [[Radar — Tiện ích & Ứng dụng Chuyên dụng (chi tiết)]]

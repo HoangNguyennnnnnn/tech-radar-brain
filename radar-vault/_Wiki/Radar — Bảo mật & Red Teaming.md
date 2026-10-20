@@ -10,7 +10,7 @@ aliases:
 - Jailbreak
 - Shodan
 - Decepticon
-updated: '2026-10-18'
+updated: '2026-10-20'
 status: draft
 source_count: 4
 ---
@@ -36,5 +36,6 @@ source_count: 4
 - [[2026-10-07_radar_achilleanshodan-python|achillean/shodan-python]] · [link](https://github.com/achillean/shodan-python)
 
 ## Liên quan
+- [[Radar — AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số]]
 - [[Radar — Nghiên cứu & Red Teaming AI]]
 - [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]

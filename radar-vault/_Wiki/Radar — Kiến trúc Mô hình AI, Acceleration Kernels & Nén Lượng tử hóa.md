@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-10-19'
+updated: '2026-10-20'
 ---
 
 # Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa
@@ -37,6 +37,7 @@ updated: '2026-10-19'
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
 
 ## Liên quan
+- [[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]]
 - [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-09-03'
+updated: '2026-10-20'
 ---
 
 # Robot học và Học tăng cường (Robotics & Reinforcement Learning) — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-09-03'
 - [[2026-08-31_radar_apirroneOpen_Duck_Mini|apirrone/Open_Duck_Mini]] · [link](https://github.com/apirrone/Open_Duck_Mini)
 
 ## Liên quan
+- [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]
 - [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]]

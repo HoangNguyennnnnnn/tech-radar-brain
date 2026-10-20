@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-17'
+updated: '2026-10-20'
 ---
 
 # Ứng dụng người dùng & Tiện ích nguồn mở
@@ -52,6 +52,7 @@ updated: '2026-10-17'
 - [[2026-08-09_radar_fosrlpangolin|fosrl/pangolin]] · [link](https://github.com/fosrl/pangolin)
 
 ## Liên quan
+- [[Radar — Tiện ích Hệ thống, Đa phương tiện & Phần mềm Nguồn Mở]]
 - [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop]]
 - [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media]]
 - [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật]]

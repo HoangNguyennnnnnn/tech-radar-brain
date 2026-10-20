@@ -11,7 +11,7 @@ aliases:
 - V3R1T4S
 - Decepticon
 - G0DM0D3
-updated: '2026-10-19'
+updated: '2026-10-20'
 status: draft
 source_count: 5
 ---
@@ -38,6 +38,8 @@ source_count: 5
 - [[2026-10-09_radar_MDX-Tomgpt-instruct|MDX-Tom/gpt-instruct]] · [link](https://github.com/MDX-Tom/gpt-instruct)
 
 ## Liên quan
+- [[Radar — AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số]]
+- [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]
 - [[Radar — AI Chuyên sâu- RAG Đồ thị, An ninh Mạng, Tái tạo 3D & Khoa học]]
 - [[Radar — Thị giác Máy tính và Tái tạo Không gian 3D]]
 - [[Radar — Bảo mật & Red Teaming]]

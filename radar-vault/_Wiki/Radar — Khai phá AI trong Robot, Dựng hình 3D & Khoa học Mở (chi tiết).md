@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-10-20
+updated: '2026-10-21'
 ---
 
 # Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở — Chi tiết
@@ -29,3 +29,6 @@ Các ứng dụng của AI trong các lĩnh vực nghiên cứu chuyên sâu:
 - [[2026-10-18_radar_pollen-roboticsmicroduck|pollen-robotics/microduck]] · [link](https://github.com/pollen-robotics/microduck)
 - [[2026-10-18_radar_elder-pliniusV3R1T4S|elder-plinius/V3R1T4S]] · [link](https://github.com/elder-plinius/V3R1T4S)
 - [[2026-10-11_radar_Robbyantlingbot-map|Robbyant/lingbot-map]] · [link](https://github.com/Robbyant/lingbot-map)
+
+## Liên quan
+- [[Radar — Giáo dục, Nghiên cứu & Công cụ chuyên biệt]]

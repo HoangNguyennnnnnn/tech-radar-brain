@@ -5,33 +5,47 @@ aliases:
 - Memory
 - Skill Management
 - Governance
-source_count: 15
+- Agentic Workflow
+- OpenClaude
+- oh-my-claudecode
+source_count: 26
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-12'
+updated: '2026-10-21'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
 
-> 📈 Xu hướng · 15 nguồn · 🗓 🆕 Mới 2026-07-30
+> 📄 Thông tin · 26 nguồn · 🗓 🔄 Cập nhật 2026-10-21
 
 ## Điểm chính
 
-- Bùng nổ các công cụ quản lý "kỹ năng" (skills) và bộ nhớ ([[Radar — AI Agents & Công cụ hỗ trợ lập trình|memory]]) cho [[AI Agent]] ([[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenSpace]], [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenViking]], [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AAS Core]]).
-- Xu hướng "Agent-first": Các nền tảng như [[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]], [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AG Kit]], DocsGPT tập trung vào việc điều phối đa tác nhân ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|multi-agent]]) và tự động hóa quy trình.
-- Tối ưu hóa chi phí: Các công cụ như jCodeMunch và [[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Tokscale]] giúp giảm thiểu tiêu thụ token và theo dõi hiệu suất sử dụng AI.
-- Quản trị và an toàn: Microsoft ra mắt bộ công cụ quản trị (Agent Governance Toolkit) để kiểm soát hành vi và bảo mật cho AI tự hành.
+- Xu hướng chuyển dịch sang các "Agent" có khả năng làm việc như đồng nghiệp, hỗ trợ quản lý dự án, lập trình và tự động hóa tác vụ.
+- Sự phổ biến của giao thức MCP (Model Context Protocol) giúp kết nối các [[AI Agent]] với dữ liệu và công cụ cục bộ.
+- Các công cụ như *oh-my-claudecode* hay *OpenClaude* tập trung vào việc điều phối đa agent (multi-agent orchestration) để tối ưu hóa hiệu suất.
+- Công nghệ nén ngữ cảnh (như *headroom*) giúp giảm lượng token tiêu thụ mà vẫn giữ nguyên chất lượng phản hồi.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ (chi tiết)|Hệ sinh thái AI Agent & Công cụ hỗ trợ — chi tiết]]
 
-## Nguồn (15)
+## Nguồn (26)
+- [[2026-10-21_radar_croffasiaitsaplan|croffasia/itsaplan]] · [link](https://github.com/croffasia/itsaplan)
+- [[2026-10-21_radar_leepokaiCodync|leepokai/Codync]] · [link](https://github.com/leepokai/Codync)
+- [[2026-10-20_radar_LibreChat-AILibreChat|LibreChat-AI/LibreChat]] · [link](https://github.com/LibreChat-AI/LibreChat)
+- [[2026-10-19_radar_maddadaGhostex|maddada/Ghostex]] · [link](https://github.com/maddada/Ghostex)
+- [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
+- [[2026-10-19_radar_OpenBMBPilotDeck|OpenBMB/PilotDeck]] · [link](https://github.com/OpenBMB/PilotDeck)
+- [[2026-10-15_radar_supabaseagent-skills|supabase/agent-skills]] · [link](https://github.com/supabase/agent-skills)
+- [[2026-10-15_radar_Twigpineopenclaude|Twigpine/openclaude]] · [link](https://github.com/Twigpine/openclaude)
+- [[2026-10-12_radar_Yeachan-Heooh-my-claudecode|Yeachan-Heo/oh-my-claudecode]] · [link](https://github.com/Yeachan-Heo/oh-my-claudecode)
+- [[2026-10-11_radar_headroomlabs-aiheadroom|headroomlabs-ai/headroom]] · [link](https://github.com/headroomlabs-ai/headroom)
+- [[2026-10-11_radar_makecindycindy|makecindy/cindy]] · [link](https://github.com/makecindy/cindy)
 - [[2026-07-30_radar_agentscope-aiQwenPaw|agentscope-ai/QwenPaw]] · [link](https://github.com/agentscope-ai/QwenPaw)
 - [[2026-07-30_radar_volcengineOpenViking|volcengine/OpenViking]] · [link](https://github.com/volcengine/OpenViking)
 - [[2026-07-30_radar_HKUDSOpenSpace|HKUDS/OpenSpace]] · [link](https://github.com/HKUDS/OpenSpace)
@@ -49,13 +63,6 @@ updated: '2026-10-12'
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển]]
-- [[Radar — Hệ sinh thái và Framework phát triển AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]]
-- [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent và Công cụ hỗ trợ lập trình]]
-- [[Radar — Hệ điều hành và Khung quản lý AI Agent]]
-- [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]]
-- [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
-- [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
-- [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
+- [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]
+- [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]]

@@ -1,0 +1,32 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-10-21
+status: draft
+source_count: 15
+---
+
+# Giáo dục, Nghiên cứu & Công cụ chuyên biệt — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Giáo dục, Nghiên cứu & Công cụ chuyên biệt]] · 15 nguồn · 🗓 2026-10-21
+
+## Tổng hợp đầy đủ
+
+Nhóm này bao gồm các dự án mang tính học thuật và kỹ thuật cao. *ASPIRE* đánh dấu bước tiến trong robot học, nơi các agent "tập luyện" kỹ năng thay vì chỉ học trọng số. *V3R1T4S* là một ví dụ điển hình về việc sử dụng AI để giải quyết các vấn đề toán học và mật mã học phức tạp. Các công cụ như *Velxio* (mô phỏng bo mạch nhúng) hay *PlxNative* (tối ưu hóa trình phát media) cho thấy sự sáng tạo của cộng đồng trong việc tận dụng Rust và các công nghệ web hiện đại để thay thế các phần mềm truyền thống nặng nề.
+
+## Nguồn (15)
+- [[2026-10-21_radar_withmarbleappos-taxonomy|withmarbleapp/os-taxonomy]] · [link](https://github.com/withmarbleapp/os-taxonomy)
+- [[2026-10-20_radar_NVlabsASPIRE|NVlabs/ASPIRE]] · [link](https://github.com/NVlabs/ASPIRE)
+- [[2026-10-18_radar_hmjz100LinkSwift|hmjz100/LinkSwift]] · [link](https://github.com/hmjz100/LinkSwift)
+- [[2026-10-19_radar_ScrapeCreatorssocial-media-res|ScrapeCreators/social-media-research-skills]] · [link](https://github.com/ScrapeCreators/social-media-research-skills)
+- [[2026-10-18_radar_elder-pliniusV3R1T4S|elder-plinius/V3R1T4S]] · [link](https://github.com/elder-plinius/V3R1T4S)
+- [[2026-10-17_radar_dimthinkPriceAI|dimthink/PriceAI]] · [link](https://github.com/dimthink/PriceAI)
+- [[2026-10-17_radar_ahujasidmcp-for-blender|ahujasid/mcp-for-blender]] · [link](https://github.com/ahujasid/mcp-for-blender)
+- [[2026-10-17_radar_LibreSparkLibreTV|LibreSpark/LibreTV]] · [link](https://github.com/LibreSpark/LibreTV)
+- [[2026-10-17_radar_ErTasselliOpenTerminal|ErTasselli/OpenTerminal]] · [link](https://github.com/ErTasselli/OpenTerminal)
+- [[2026-10-16_radar_ntdevlabstiny11builder|ntdevlabs/tiny11builder]] · [link](https://github.com/ntdevlabs/tiny11builder)
+- [[2026-10-16_radar_vosenZLUDA|vosen/ZLUDA]] · [link](https://github.com/vosen/ZLUDA)
+- [[2026-10-15_radar_raphaelmansuyedgequake|raphaelmansuy/edgequake]] · [link](https://github.com/raphaelmansuy/edgequake)
+- [[2026-10-14_radar_microsoftlitebox|microsoft/litebox]] · [link](https://github.com/microsoft/litebox)
+- [[2026-10-14_radar_ranxiangleibillion-context|ranxianglei/billion-context]] · [link](https://github.com/ranxianglei/billion-context)
+- [[2026-10-12_radar_flutterflutter|flutter/flutter]] · [link](https://github.com/flutter/flutter)

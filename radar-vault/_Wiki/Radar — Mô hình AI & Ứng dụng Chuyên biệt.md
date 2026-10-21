@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Dịch thuật Đa ngôn ngữ
 - OCR
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-12'
+updated: '2026-10-21'
 ---
 
 # Mô hình AI & Ứng dụng Chuyên biệt
@@ -44,6 +44,7 @@ updated: '2026-10-12'
 - [[2026-10-07_radar_storytoldartcraft|storytold/artcraft]] · [link](https://github.com/storytold/artcraft)
 
 ## Liên quan
+- [[Radar — AI tạo sinh & Công cụ nội dung cục bộ]]
 - [[Radar — AI Đa phương tiện & Thị giác Máy tính]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]
 - [[Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI]]

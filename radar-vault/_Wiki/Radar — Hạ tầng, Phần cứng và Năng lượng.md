@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Năng lượng
 source_count: 25
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-09'
+updated: '2026-10-21'
 ---
 
 # Hạ tầng, Phần cứng và Năng lượng
@@ -55,6 +55,7 @@ updated: '2026-07-09'
 - [[2026-06-27_radar_Engineer_accused_of_insider_tr|Engineer accused of insider trading tied to Microsoft's reboot of Three Mile Island nuclear plant]] · [link](https://www.theregister.com/systems/2026/06/26/engineer-accused-of-insider-trading-tied-to-microsofts-reboot-of-three-mile-island-nuclear-plant/5262452) · 📅 Fri, 26 Jun 2026 12:44:00 +0200
 
 ## Liên quan
+- [[Radar — Giáo dục, Nghiên cứu & Công cụ chuyên biệt]]
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]]
 - [[Radar — Thiết bị Phần cứng AI Thế hệ mới]]
 - [[Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường]]

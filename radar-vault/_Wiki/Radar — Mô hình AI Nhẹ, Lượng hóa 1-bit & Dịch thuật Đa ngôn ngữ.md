@@ -11,7 +11,7 @@ aliases:
 - Mimi
 - Quantization
 - Translation Model
-updated: '2026-10-20'
+updated: '2026-10-21'
 status: draft
 source_count: 3
 ---
@@ -37,6 +37,7 @@ source_count: 3
 - [[2026-10-10_radar_yuxinoMimi|yuxino/Mimi]] · [link](https://github.com/yuxino/Mimi)
 
 ## Liên quan
+- [[Radar — AI tạo sinh & Công cụ nội dung cục bộ]]
 - [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa (chi tiết)]]
 - [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]
 - [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]

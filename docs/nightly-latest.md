@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-10-20
+# Nightly Dreaming — 2026-10-21
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -43,9 +43,10 @@ Lint wiki: 469 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
   Broken link [[...]]: 0
-  Stale (updated cũ): 2
+  Stale (updated cũ): 3
     - Case 5 — Mâu thuẫn (thông tin trái nhau) (updated 2026-06-21)
     - Case 6 — Supersede (claim cũ sai) (updated 2026-06-21)
+    - Tool — Dream (Nightly Dreaming) (updated 2026-06-22)
   Thiếu frontmatter type/updated: 0
   Thiếu cross-ref (nhắc tên, chưa link): 1
     - Bản đồ — Khái niệm tự xây từ radar nhắc 'KV Cache' → nên [[KV Cache]]
@@ -112,7 +113,7 @@ từ)
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-10-20 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-10-21 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |

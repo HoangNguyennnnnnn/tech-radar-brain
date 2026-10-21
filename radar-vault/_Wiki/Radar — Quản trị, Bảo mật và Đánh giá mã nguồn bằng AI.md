@@ -5,7 +5,7 @@ aliases:
 - Open Code Review
 - OWASP Agentic Top 10
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

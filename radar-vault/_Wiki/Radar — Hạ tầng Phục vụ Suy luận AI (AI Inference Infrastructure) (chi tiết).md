@@ -19,7 +19,7 @@ updated: 2026-08-02
 - **Vai trò của [[Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)|Dynamo]]**: [[Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)|Dynamo]] (bài 59) không thay thế các engine suy luận hiện tại mà đóng vai trò kết nối chúng thành một hệ thống đa nút (multi-node) thống nhất. Framework này phù hợp cho các hệ thống [[LLM Serving|phục vụ LLM]] trên nhiều GPU hoặc nhiều nút mạng, nơi cần tối ưu hóa thông lượng và giảm thiểu độ trễ cho các tác vụ suy luận, lập luận (reasoning), đa phương thức và tạo video.
 - **Các công nghệ tối ưu hóa**:
   - **Disaggregated Serving**: Cho phép mở rộng quy mô độc lập giữa giai đoạn prefill (nạp ngữ cảnh) và decode (sinh từ tiếp theo) để tối ưu hóa tài nguyên.
-  - **KV-Aware Routing**: Định tuyến thông minh dựa trên bộ nhớ đệm Key-Value (KV cache) để tránh việc phải tính toán lại phần prefill bị trùng lặp.
+  - **KV-Aware Routing**: Định tuyến thông minh dựa trên bộ nhớ đệm Key-Value ([[Radar — Tối ưu hóa & Nén dữ liệu cho LLM|KV cache]]) để tránh việc phải tính toán lại phần prefill bị trùng lặp.
   - **Tự động co giãn (Auto-scaling)**: Tự động điều chỉnh số lượng bản sao (replicas) để đáp ứng các cam kết về độ trễ (SLA) với tổng chi phí sở hữu (TCO) thấp nhất, hỗ trợ khởi động lạnh (cold-start) nhanh chóng.
 
 ---

@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-18'
+updated: '2026-10-22'
 ---
 
 # AI Agents & Công cụ hỗ trợ lập trình
@@ -49,6 +49,7 @@ updated: '2026-10-18'
 - [[2026-10-07_radar_VictorTaelinOptMem|VictorTaelin/OptMem]] · [link](https://github.com/VictorTaelin/OptMem)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]]
 - [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa Prompt]]
 - [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codex
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-25'
+updated: '2026-10-22'
 ---
 
 # Hệ điều hành & Khung điều phối AI Agent
@@ -47,6 +47,7 @@ updated: '2026-09-25'
 - [[2026-08-11_radar_code-yeongyuoh-my-openagent|code-yeongyu/oh-my-openagent]] · [link](https://github.com/code-yeongyu/oh-my-openagent)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)]]
 - [[Radar — Hệ sinh thái và Framework phát triển AI Agent]]
 - [[Radar — Khung phát triển và Giao thức kết nối AI Agent]]

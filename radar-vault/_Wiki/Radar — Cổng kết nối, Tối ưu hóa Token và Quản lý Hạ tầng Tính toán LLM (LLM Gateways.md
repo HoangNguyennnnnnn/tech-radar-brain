@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-08-23'
+updated: '2026-10-22'
 ---
 
 # Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways
@@ -24,7 +24,7 @@ updated: '2026-08-23'
 ## Điểm chính
 
 - RTK (bài 27) là proxy CLI viết bằng Rust giúp nén và lọc đầu ra của các lệnh terminal, giảm từ 60-90% lượng token mà LLM phải đọc.
-- OmniRoute (bài 43) và LLM Gateway (bài 8) cung cấp giải pháp hợp nhất hàng trăm nhà cung cấp LLM vào một endpoint duy nhất, hỗ trợ tự động chuyển đổi dự phòng (fallback) và theo dõi chi phí.
+- OmniRoute (bài 43) và [[Radar — Tối ưu hóa & Nén dữ liệu cho LLM|LLM Gateway]] (bài 8) cung cấp giải pháp hợp nhất hàng trăm nhà cung cấp LLM vào một endpoint duy nhất, hỗ trợ tự động chuyển đổi dự phòng (fallback) và theo dõi chi phí.
 - SkyPilot (bài 39) ra mắt tính năng Sandboxes cho phép chạy mã độc hại do LLM tạo ra một cách an toàn trên cụm Kubernetes hiện có.
 - Outlines (bài 41) đảm bảo đầu ra của LLM luôn tuân thủ cấu trúc định sẵn (JSON, XML, Regex) ngay trong quá trình tạo, thay vì sửa lỗi sau khi tạo.
 - Danh sách Free LLM API Resources (bài 31) tổng hợp các nguồn cung cấp tài nguyên API LLM miễn phí hợp pháp từ các ông lớn công nghệ.
@@ -42,6 +42,7 @@ updated: '2026-08-23'
 - [[2026-07-26_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa & Nén dữ liệu cho LLM]]
 - [[Radar — Cổng kết nối API AI và tối ưu hóa chi phí Token]]
 - [[Radar — Tối ưu hóa chi phí và hiệu năng LLM]]
 - [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động]]

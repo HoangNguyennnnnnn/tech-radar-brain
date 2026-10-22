@@ -14,7 +14,7 @@ aliases:
 - Dyad
 - MangoDisk
 - PhotoSuite
-updated: '2026-10-18'
+updated: '2026-10-22'
 status: draft
 source_count: 10
 ---
@@ -47,6 +47,7 @@ source_count: 10
 - [[2026-10-07_radar_DuarteSantos8openGym|DuarteSantos8/openGym]] · [link](https://github.com/DuarteSantos8/openGym)
 
 ## Liên quan
+- [[Radar — Tiện ích đa phương tiện & Phần cứng]]
 - [[Radar — Công cụ tự động hóa & Tiện ích Desktop]]
 - [[Radar — Tiện ích & Ứng dụng Chuyên dụng]]
 - [[Radar — Ứng dụng & Tiện ích người dùng (chi tiết)]]

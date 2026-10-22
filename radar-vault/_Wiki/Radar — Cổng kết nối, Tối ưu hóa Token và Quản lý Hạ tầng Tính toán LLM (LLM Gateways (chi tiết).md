@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-07-28'
+updated: '2026-10-22'
 ---
 
 # Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways — Chi tiết
@@ -33,4 +33,5 @@ Khi việc [[LLM Serving|triển khai LLM]] đi vào thực tế, các vấn đ�
 - [[2026-07-26_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa & Nén dữ liệu cho LLM]]
 - [[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM]]

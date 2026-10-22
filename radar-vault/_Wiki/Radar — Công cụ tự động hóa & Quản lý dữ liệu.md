@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Automation
 - Graph Database
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-25'
+updated: '2026-10-22'
 ---
 
 # Công cụ tự động hóa & Quản lý dữ liệu
@@ -47,6 +47,7 @@ updated: '2026-09-25'
 - [[2026-09-19_radar_wilbowesEchoMuse|wilbowes/EchoMuse]] · [link](https://github.com/wilbowes/EchoMuse)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Quản lý mã nguồn]]
 - [[Radar — Công cụ nghiên cứu, Phân tích & Tiện ích chuyên dụng (chi tiết)]]
 - [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp]]
 - [[Radar — Công cụ Tiện ích, Bảo mật và Quản lý Dự án]]

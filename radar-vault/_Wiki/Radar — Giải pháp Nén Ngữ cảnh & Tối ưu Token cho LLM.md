@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - billion-context
 - Headroom
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-20'
+updated: '2026-10-22'
 ---
 
 # Giải pháp Nén Ngữ cảnh & Tối ưu Token cho LLM
@@ -36,6 +36,7 @@ updated: '2026-10-20'
 - [[2026-10-11_radar_headroomlabs-aiheadroom|headroomlabs-ai/headroom]] · [link](https://github.com/headroomlabs-ai/headroom)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa & Nén dữ liệu cho LLM]]
 - [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt (chi tiết)]]
 - [[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM (chi tiết)]]
 - [[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM]]

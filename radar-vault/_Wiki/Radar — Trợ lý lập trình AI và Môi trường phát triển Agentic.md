@@ -7,7 +7,7 @@ aliases:
 - Nodeterm
 - Desktop Commander MCP
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

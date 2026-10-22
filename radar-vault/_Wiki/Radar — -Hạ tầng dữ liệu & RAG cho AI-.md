@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GraphRAG
 - RisingWave
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-16'
+updated: '2026-10-22'
 ---
 
 # <Hạ tầng dữ liệu & RAG cho AI>
@@ -43,6 +43,7 @@ updated: '2026-08-16'
 - [[2026-08-05_radar_Graphify-Labsgraphify|Graphify-Labs/graphify]] · [link](https://github.com/Graphify-Labs/graphify)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Quản lý mã nguồn]]
 - [[Radar — Hệ thống Quản lý Tri thức Cá nhân và Công nghệ RAG]]
 - [[Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance]]
 - [[Radar — Hạ tầng dữ liệu & AI Inference]]

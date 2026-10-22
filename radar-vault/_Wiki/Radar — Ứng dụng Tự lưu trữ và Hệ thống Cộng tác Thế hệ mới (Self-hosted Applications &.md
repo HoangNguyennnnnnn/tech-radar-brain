@@ -28,7 +28,7 @@ updated: '2026-08-05'
 - Dify (bài 9) và Windmill (bài 19) cung cấp nền tảng mã nguồn mở mạnh mẽ để xây dựng quy trình công việc (workflows) và ứng dụng AI nội bộ.
 - Buzz (bài 57) là không gian làm việc cộng tác tự lưu trữ dựa trên giao thức Nostr, nơi con người và AI Agent chia sẻ chung phòng làm việc và lịch sử hoạt động.
 - RuView (bài 48) sử dụng tín hiệu sóng WiFi thông thường để theo dõi chuyển động, nhịp thở và nhịp tim xuyên tường mà không cần camera.
-- Instatic (bài 47) là giải pháp thay thế tự lưu trữ cho Webflow/WordPress, tích hợp CMS trực quan chạy trên máy chủ Bun và xuất ra trang tĩnh siêu sạch.
+- Instatic (bài 47) là giải pháp thay thế tự lưu trữ cho Webflow/WordPress, tích hợp [[Radar — Công cụ phát triển & Quản lý mã nguồn|CMS]] trực quan chạy trên máy chủ Bun và xuất ra trang tĩnh siêu sạch.
 
 ## Chi tiết
 

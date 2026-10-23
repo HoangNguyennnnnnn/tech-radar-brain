@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-08-23
-status: draft
 source_count: 5
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-08-23
 ---
 
 # Môi trường phát triển, Terminal và Hệ thống kiểm soát phiên bản thế hệ mới — Chi tiết

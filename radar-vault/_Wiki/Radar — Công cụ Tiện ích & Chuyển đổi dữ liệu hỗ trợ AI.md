@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Magika
 - MarkItDown
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-13'
+updated: '2026-10-23'
 ---
 
 # Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI
@@ -39,6 +39,7 @@ updated: '2026-09-13'
 - [[2026-09-09_radar_Nutlopelogocreator|Nutlope/logocreator]] · [link](https://github.com/Nutlope/logocreator)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Tiện ích nội dung]]
 - [[Radar — Công cụ Phát triển Phần mềm & Tiện ích Mã nguồn mở]]
 - [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật (chi tiết)]]
 - [[Radar — Ứng dụng AI chuyên biệt (Thị giác, Âm thanh, Giáo dục, Tự động hoá) (chi tiết)]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Decepticon
 - LiteBox
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-10-20'
+updated: '2026-10-23'
 ---
 
 # AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số
@@ -36,5 +36,6 @@ updated: '2026-10-20'
 - [[2026-10-10_radar_abrignoniALEAPP|abrignoni/ALEAPP]] · [link](https://github.com/abrignoni/ALEAPP)
 
 ## Liên quan
+- [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI]]
 - [[Radar — Nghiên cứu & Red Teaming AI]]
 - [[Radar — Bảo mật & Red Teaming]]

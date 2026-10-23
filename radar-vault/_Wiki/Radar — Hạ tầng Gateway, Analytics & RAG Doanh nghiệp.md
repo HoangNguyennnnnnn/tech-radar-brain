@@ -23,7 +23,7 @@ updated: 2026-10-20
 
 ## Điểm chính
 
-- Mozilla AI giới thiệu Otari, cổng [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways|LLM gateway]] nguồn mở tương thích với OpenAI API, hỗ trợ định tuyến đến hơn 40 nhà cung cấp.
+- Mozilla AI giới thiệu [[Radar — Hạ tầng & Gateway cho LLM|Otari]], cổng [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways|LLM gateway]] nguồn mở tương thích với OpenAI API, hỗ trợ định tuyến đến hơn 40 nhà cung cấp.
 - EdgeQuake triển khai GraphRAG hiệu năng cao bằng Rust và PostgreSQL, chuyển đổi tài liệu thành biểu đồ tri thức.
 - MaxKB 2.0 (1Panel) cung cấp nền tảng xây dựng agent doanh nghiệp tích hợp quy trình RAG và công cụ MCP.
 - nao và Repowise tập trung vào việc trích xuất tri thức, phân tích dữ liệu và đánh giá sức khỏe mã nguồn cho AI agent.

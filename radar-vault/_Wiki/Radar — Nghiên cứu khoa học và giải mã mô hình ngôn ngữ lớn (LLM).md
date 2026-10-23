@@ -2,7 +2,7 @@
 aliases:
 - giải mã mô hình ngôn ngữ lớn (LLM)
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

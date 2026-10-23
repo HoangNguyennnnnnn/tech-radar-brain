@@ -1,32 +1,57 @@
 ---
-aliases: ["Claude Code", "Cursor", "Dify", "MCP", "Rust", "Agent Skills", "OpenCodeReview", "Git AI"]
-source_count: 27
-status: draft
+type: note
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-20'
+aliases:
+- Claude Code
+- Cursor
+- Dify
+- MCP
+- Rust
+- Agent Skills
+- OpenCodeReview
+- Git AI
+- Codex
+- Agentic CRM
+updated: '2026-10-23'
+status: draft
+source_count: 42
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình
 
-> 📄 Thông tin · 27 nguồn · 🗓 🔄 Cập nhật 2026-09-15
+> 📄 Thông tin · 42 nguồn · 🗓 🔄 Cập nhật 2026-10-23
 
 ## Điểm chính
 
-- Xu hướng phát triển các "kỹ năng" (skills) và bộ nhớ (memory) chuyên biệt cho [[AI Agent]] để tăng tính chính xác và bảo mật.
-- Các công cụ mới giúp giám sát, đánh giá hiệu suất và quản lý phiên làm việc của AI (AI Engineer Coach, git-ai).
-- Tập trung vào tính bảo mật: các thư viện kỹ năng được kiểm duyệt (Agent Skills) nhằm thay thế các marketplace chứa [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]].
-- Sự trỗi dậy của các [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống Agent]] chuyên biệt: rà soát code ([[Radar — Nền tảng và Công cụ Phát triển AI Agent|OpenCodeReview]]), nghiên cứu chuyên sâu ([[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI|Hyperresearch]]), và bảo mật tấn công ([[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]], claude-red).
+- Xu hướng chuyển dịch sang các "Agentic-first" CRM và công cụ quản lý dự án (như Itsaplan, Comp AI CRM) nơi AI đóng vai trò thành viên nhóm thay vì chỉ là chatbot.
+- Sự bùng nổ của các trình quản lý agent (Codync, Ghostex, Rakazo, Cindy) giúp kết nối nhiều mô hình và công cụ vào một giao diện duy nhất.
+- Các công cụ tối ưu hóa (Headroom, billion-context) tập trung giảm thiểu token và nén ngữ cảnh để tăng hiệu suất cho agent.
+- Các bộ kỹ năng chuyên biệt (Agent Skills) cho phép agent thực hiện các tác vụ cụ thể như nghiên cứu mạng xã hội (ScrapeCreators), phát triển Supabase, hay lập trình SwiftUI.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình (chi tiết)|Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình — chi tiết]]
 
-## Nguồn (27)
+## Nguồn (42)
+- [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
+- [[2026-10-21_radar_trycompaicrm|trycompai/crm]] · [link](https://github.com/trycompai/crm)
+- [[2026-10-21_radar_croffasiaitsaplan|croffasia/itsaplan]] · [link](https://github.com/croffasia/itsaplan)
+- [[2026-10-21_radar_leepokaiCodync|leepokai/Codync]] · [link](https://github.com/leepokai/Codync)
+- [[2026-10-19_radar_maddadaGhostex|maddada/Ghostex]] · [link](https://github.com/maddada/Ghostex)
+- [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
+- [[2026-10-19_radar_ScrapeCreatorssocial-media-res|ScrapeCreators/social-media-research-skills]] · [link](https://github.com/ScrapeCreators/social-media-research-skills)
+- [[2026-10-19_radar_OpenBMBPilotDeck|OpenBMB/PilotDeck]] · [link](https://github.com/OpenBMB/PilotDeck)
+- [[2026-10-17_radar_ShawnPanaphone-harness|ShawnPana/phone-harness]] · [link](https://github.com/ShawnPana/phone-harness)
+- [[2026-10-15_radar_supabaseagent-skills|supabase/agent-skills]] · [link](https://github.com/supabase/agent-skills)
+- [[2026-10-15_radar_Twigpineopenclaude|Twigpine/openclaude]] · [link](https://github.com/Twigpine/openclaude)
+- [[2026-10-12_radar_Yeachan-Heooh-my-claudecode|Yeachan-Heo/oh-my-claudecode]] · [link](https://github.com/Yeachan-Heo/oh-my-claudecode)
+- [[2026-10-11_radar_headroomlabs-aiheadroom|headroomlabs-ai/headroom]] · [link](https://github.com/headroomlabs-ai/headroom)
+- [[2026-10-11_radar_twostrawsSwiftUI-Agent-Skill|twostraws/SwiftUI-Agent-Skill]] · [link](https://github.com/twostraws/SwiftUI-Agent-Skill)
+- [[2026-10-11_radar_makecindycindy|makecindy/cindy]] · [link](https://github.com/makecindy/cindy)
 - [[2026-09-15_radar_TencentCloudTencentDB-Agent-Me|TencentCloud/TencentDB-Agent-Memory]] · [link](https://github.com/TencentCloud/TencentDB-Agent-Memory)
 - [[2026-09-15_radar_microsoftAI-Engineering-Coach|microsoft/AI-Engineering-Coach]] · [link](https://github.com/microsoft/AI-Engineering-Coach)
 - [[2026-09-15_radar_ColeMurraybackground-agents|ColeMurray/background-agents]] · [link](https://github.com/ColeMurray/background-agents)
@@ -56,7 +81,6 @@ updated: '2026-09-20'
 - [[2026-09-03_radar_vitali87code-graph-rag|vitali87/code-graph-rag]] · [link](https://github.com/vitali87/code-graph-rag)
 
 ## Liên quan
-- [[Radar — Plugin, Kỹ năng & Bộ nhớ cho AI Agent]]
-- [[Radar — Agent Skills và Công cụ Phát triển AI]]
-- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển]]

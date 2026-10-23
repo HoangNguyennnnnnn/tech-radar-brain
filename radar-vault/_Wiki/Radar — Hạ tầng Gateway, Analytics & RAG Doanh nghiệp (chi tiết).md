@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-20
+updated: '2026-10-23'
 ---
 
 # Hạ tầng Gateway, Analytics & RAG Doanh nghiệp — Chi tiết
@@ -32,3 +32,6 @@ Hạ tầng quản lý, truy xuất và phân tích dữ liệu phục vụ cho 
 - [[2026-10-15_radar_1Panel-devMaxKB|1Panel-dev/MaxKB]] · [link](https://github.com/1Panel-dev/MaxKB)
 - [[2026-10-13_radar_getnaonao|getnao/nao]] · [link](https://github.com/getnao/nao)
 - [[2026-10-13_radar_repowise-devrepowise|repowise-dev/repowise]] · [link](https://github.com/repowise-dev/repowise)
+
+## Liên quan
+- [[Radar — Hạ tầng & Gateway cho LLM]]

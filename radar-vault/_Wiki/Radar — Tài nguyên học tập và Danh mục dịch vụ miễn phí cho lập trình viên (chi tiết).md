@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-23
-status: draft
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-23
 ---
 
 # Tài nguyên học tập và Danh mục dịch vụ miễn phí cho lập trình viên — Chi tiết

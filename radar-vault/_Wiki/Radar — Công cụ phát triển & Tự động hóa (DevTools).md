@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Playwright", "ARTEMIS", "Repowise", "Decepticon", "xtool"]
-updated: 2026-10-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Playwright
+- ARTEMIS
+- Repowise
+- Decepticon
+- xtool
+updated: '2026-10-23'
 status: draft
 source_count: 10
 ---
@@ -33,3 +42,6 @@ source_count: 10
 - [[2026-10-13_radar_repowise-devrepowise|repowise-dev/repowise]] · [link](https://github.com/repowise-dev/repowise)
 - [[2026-10-12_radar_BitterSecurityDecepticon|BitterSecurity/Decepticon]] · [link](https://github.com/BitterSecurity/Decepticon)
 - [[2026-10-10_radar_videojsvideojs|videojs/video.js]] · [link](https://github.com/videojs/video.js)
+
+## Liên quan
+- [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI]]

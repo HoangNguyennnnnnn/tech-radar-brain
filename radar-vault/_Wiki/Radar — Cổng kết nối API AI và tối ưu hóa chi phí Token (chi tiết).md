@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-23
-status: draft
 source_count: 4
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-23
 ---
 
 # Cổng kết nối API AI và tối ưu hóa chi phí Token — Chi tiết

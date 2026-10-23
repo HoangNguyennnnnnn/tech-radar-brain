@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-10-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2610.29248
+published: "Thu, 22 Oct 2026 00:00:00 -0400"
+---
+
+# ER-Chord: Spatially Consistent One-Step Image Editing via Equal-Energy Reliability Redistribution
+
+> Nguồn: https://arxiv.org/abs/2610.29248 · 📅 Thu, 22 Oct 2026 00:00:00 -0400
+
+arXiv:2610.29248v1 Announce Type: new 
+Abstract: One-step generative models enable fast text-guided image editing, yet they often introduce unintended changes to regions that should remain unchanged. Temporal aggregation stabilizes editing fields across noise levels, but leaves their spatial allocation insensitive to local variations in reliability. Consequently, temporal stability alone does not ensure spatially consistent editing. To address this lim- itation, we propose ER-Chord, a training-free and inversion-free framework for reliability-guided spatial redistribution. Our key insight is that agreement between editing fields at neighboring noise levels provides a local reliability signal for allocating editing strength. We formulate this allocation as an equal-energy op- timization that redistributes control energy according to local reliability while preserving the original editing directions and total control energy. This formu- lation admits a unique global solution that can be efficiently computed using existing field evaluations, requiring no additional denoiser calls. Experiments on two benchmarks, PIE-Bench and TEdBench, demonstrate improvements over state-of-the-art one-step editing baselines, achieving superior source preservation alongside consistent gains across multiple generative backbones.The project page is at https://github.com/Peizeli1/ER-Chord.

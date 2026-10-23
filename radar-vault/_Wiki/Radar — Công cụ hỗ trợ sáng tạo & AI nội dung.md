@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - LangExtract
 - Humanizer-zh
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-28'
+updated: '2026-10-23'
 ---
 
 # Công cụ hỗ trợ sáng tạo & AI nội dung
@@ -42,6 +42,7 @@ updated: '2026-09-28'
 - [[2026-09-22_radar_zhouxiaokaautoclip|zhouxiaoka/autoclip]] · [link](https://github.com/zhouxiaoka/autoclip)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Tiện ích nội dung]]
 - [[Radar — Giải trí, Truyền thông và Game]]
 - [[Radar — Giải trí, Truyền thông và Game (chi tiết)]]
 - [[Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI]]

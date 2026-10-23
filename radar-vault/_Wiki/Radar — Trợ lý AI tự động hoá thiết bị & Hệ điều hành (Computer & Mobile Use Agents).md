@@ -1,5 +1,10 @@
 ---
-aliases: ["ARTEMIS", "Phone Harness", "Windows-MCP", "Computer Use"]
+type: note
+aliases:
+- ARTEMIS
+- Phone Harness
+- Windows-MCP
+- Computer Use
 source_count: 3
 status: draft
 tags:
@@ -7,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-20'
+updated: '2026-10-23'
 ---
 
 # Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents)
@@ -33,6 +37,7 @@ updated: '2026-10-20'
 - [[2026-10-10_radar_CursorTouchWindows-MCP|CursorTouch/Windows-MCP]] · [link](https://github.com/CursorTouch/Windows-MCP)
 
 ## Liên quan
+- [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI]]
 - [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP (chi tiết)]]
 - [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP (chi tiết)]]
 - [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]

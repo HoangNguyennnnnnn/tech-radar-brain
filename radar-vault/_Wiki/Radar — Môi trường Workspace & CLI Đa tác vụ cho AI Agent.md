@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-20'
+updated: '2026-10-24'
 ---
 
 # Môi trường Workspace & CLI Đa tác vụ cho AI Agent
@@ -25,7 +25,7 @@ updated: '2026-10-20'
 
 - LibreChat phát hành v0.8.8 bổ sung Agent Management API (beta) và không gian làm việc đính kèm (attached workspaces).
 - Ghostex xây dựng không gian làm việc native bằng Rust/GPUI, hỗ trợ chạy đồng thời hơn 20 agent và tích hợp ứng dụng di động.
-- PilotDeck 2.0 (hợp tác giữa Đại học Thanh Hoa, ModelBest, OpenBMB) giới thiệu hệ điều hành agent quản lý ngữ cảnh qua 2.000 tin nhắn.
+- [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent|PilotDeck]] 2.0 (hợp tác giữa Đại học Thanh Hoa, ModelBest, OpenBMB) giới thiệu hệ điều hành agent quản lý ngữ cảnh qua 2.000 tin nhắn.
 - Các công cụ CLI như OpenClaude, oh-my-claudecode, [[Radar — Môi trường Trò chuyện & AI Assistant Cục bộ Bảo mật|Rakazo]] và Cindy đơn giản hóa việc điều phối đa mô hình và đa agent trong dòng lệnh.
 
 ## Chi tiết
@@ -42,5 +42,6 @@ updated: '2026-10-20'
 - [[2026-10-11_radar_makecindycindy|makecindy/cindy]] · [link](https://github.com/makecindy/cindy)
 
 ## Liên quan
+- [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]
 - [[Radar — Hệ sinh thái và Khung phát triển AI Agent]]
 - [[Radar — Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent]]

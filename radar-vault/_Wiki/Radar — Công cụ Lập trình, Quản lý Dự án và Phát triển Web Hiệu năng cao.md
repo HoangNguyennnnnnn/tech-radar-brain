@@ -27,7 +27,7 @@ updated: '2026-09-01'
 
 - Trình quản lý gói Python "uv" viết bằng Rust tiếp tục khẳng định vị thế với tốc độ vượt trội (nhanh hơn pip 10-100 lần).
 - Vite+ (Vite Plus) hợp nhất toàn bộ chuỗi công cụ phát triển web (Vite, Vitest, Oxlint, Rolldown) vào một dependency duy nhất không cần cấu hình.
-- TypePHP giới thiệu trình biên dịch AOT gốc cho PHP, dịch mã nguồn PHP sang C++ rồi sang mã máy trực tiếp để tối ưu hiệu năng.
+- TypePHP giới thiệu trình biên dịch AOT gốc cho [[Radar — Công cụ Phát triển Phần mềm, CMS và Hệ thống|PHP]], dịch mã nguồn PHP sang C++ rồi sang mã máy trực tiếp để tối ưu hiệu năng.
 - [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust|Harper]] cung cấp công cụ kiểm tra ngữ pháp tiếng Anh ngoại tuyến, bảo mật và siêu nhanh viết bằng Rust với dung lượng bộ nhớ cực nhỏ.
 - Apache Iggy là nền tảng truyền phát tin nhắn (message streaming) siêu hiệu quả viết bằng Rust, tận dụng kiến trúc thread-per-core và io_uring.
 - Tailcat (từ Tailscale) cho phép thiết lập kết nối giống netcat qua mặt phẳng dữ liệu của Tailscale mà không cần tài khoản hay quyền root.

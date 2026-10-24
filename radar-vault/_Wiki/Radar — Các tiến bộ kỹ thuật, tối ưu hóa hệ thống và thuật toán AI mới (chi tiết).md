@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-10-15'
+updated: '2026-10-24'
 ---
 
 # Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới — Chi tiết
@@ -52,6 +52,7 @@ updated: '2026-10-15'
 - [[2026-06-28_radar_Context_Recycling_for_Long-Hor|Context Recycling for Long-Horizon LLM Inference]] · [link](https://arxiv.org/abs/2606.26105) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM]]
 - [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]
 - [[Radar — Thư viện và Mô hình AI chuyên biệt cho Tính toán Hiệu năng cao (Specialized AI]]
 - [[Radar — Tài liệu, Giáo trình & Học tập Công nghệ]]

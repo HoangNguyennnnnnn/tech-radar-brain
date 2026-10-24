@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-08-07'
+updated: '2026-10-24'
 ---
 
 # Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-08-07'
 - [[2026-08-05_radar_Graphify-Labsgraphify|Graphify-Labs/graphify]] · [link](https://github.com/Graphify-Labs/graphify)
 
 ## Liên quan
+- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]]
 - [[Radar — -Hạ tầng dữ liệu & RAG cho AI-]]

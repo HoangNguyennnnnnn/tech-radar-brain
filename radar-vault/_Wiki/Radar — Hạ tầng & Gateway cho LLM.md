@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Uzu
 - Shepherd Model Gateway
@@ -12,9 +6,15 @@ aliases:
 - LibreChat
 - MaxKB
 - BitNet
-updated: '2026-10-23'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-24'
 ---
 
 # Hạ tầng & Gateway cho LLM
@@ -23,7 +23,7 @@ source_count: 6
 
 ## Điểm chính
 
-- Các giải pháp Gateway (SMG, Otari) giúp quản lý tập trung nhiều nhà cung cấp LLM, kiểm soát ngân sách và bảo mật API key.
+- Các giải pháp Gateway ([[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)|SMG]], Otari) giúp quản lý tập trung nhiều nhà cung cấp LLM, kiểm soát ngân sách và bảo mật API key.
 - Công nghệ inference engine (Uzu, BitNet) tập trung vào hiệu suất cao, độ trễ thấp và tối ưu hóa cho phần cứng cục bộ (Apple Silicon, CPU).
 - Các nền tảng như LibreChat và MaxKB cung cấp giải pháp RAG và quản lý agent doanh nghiệp mã nguồn mở.
 
@@ -40,6 +40,7 @@ source_count: 6
 - [[2026-10-14_radar_microsoftBitNet|microsoft/BitNet]] · [link](https://github.com/microsoft/BitNet)
 
 ## Liên quan
+- [[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)]]
 - [[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp (chi tiết)]]
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways (chi tiết)]]
 - [[Radar — Tối ưu hóa & Nén dữ liệu cho LLM]]

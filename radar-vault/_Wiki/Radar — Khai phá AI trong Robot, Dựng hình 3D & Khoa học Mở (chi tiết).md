@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-10-21'
+updated: '2026-10-24'
 ---
 
 # Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở — Chi tiết
@@ -31,4 +31,5 @@ Các ứng dụng của AI trong các lĩnh vực nghiên cứu chuyên sâu:
 - [[2026-10-11_radar_Robbyantlingbot-map|Robbyant/lingbot-map]] · [link](https://github.com/Robbyant/lingbot-map)
 
 ## Liên quan
+- [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]
 - [[Radar — Giáo dục, Nghiên cứu & Công cụ chuyên biệt]]

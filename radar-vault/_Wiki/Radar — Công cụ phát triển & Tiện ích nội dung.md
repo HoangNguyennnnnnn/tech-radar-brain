@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - EmDash
 - LosslessCut
@@ -12,9 +6,15 @@ aliases:
 - Umi-OCR
 - EdgeQuake
 - Repowise
-updated: '2026-10-23'
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-23'
 ---
 
 # Công cụ phát triển & Tiện ích nội dung
@@ -25,7 +25,7 @@ source_count: 15
 
 - Các công cụ hỗ trợ đời sống số: quản lý nội dung (EmDash), chỉnh sửa video (LosslessCut, Jasna), OCR (Umi-OCR), và chuyển đổi định dạng file (VERT).
 - Các công cụ phân tích dữ liệu và codebase: Repowise (codebase intelligence), PriceAI (so sánh giá dịch vụ AI), EdgeQuake (GraphRAG).
-- Tài nguyên học tập: Khóa học LLM của mlabonne và hệ thống phân loại kỹ năng (Marble Skill Taxonomy).
+- Tài nguyên học tập: Khóa học LLM của mlabonne và hệ thống phân loại kỹ năng ([[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục|Marble Skill Taxonomy]]).
 
 ## Chi tiết
 

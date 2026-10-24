@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-10-20
+updated: '2026-10-24'
 ---
 
 # Giải pháp Nén Ngữ cảnh & Tối ưu Token cho LLM — Chi tiết
@@ -25,3 +25,6 @@ Vấn đề giới hạn cửa sổ ngữ cảnh và chi phí token trong các p
 ## Nguồn (2)
 - [[2026-10-14_radar_ranxiangleibillion-context|ranxianglei/billion-context]] · [link](https://github.com/ranxianglei/billion-context)
 - [[2026-10-11_radar_headroomlabs-aiheadroom|headroomlabs-ai/headroom]] · [link](https://github.com/headroomlabs-ai/headroom)
+
+## Liên quan
+- [[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM]]

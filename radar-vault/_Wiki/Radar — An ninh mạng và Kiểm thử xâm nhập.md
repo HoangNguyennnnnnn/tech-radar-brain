@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Red Team
 - RedAmon
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-10-02'
+updated: '2026-10-24'
 ---
 
 # An ninh mạng và Kiểm thử xâm nhập
@@ -34,6 +34,7 @@ updated: '2026-10-02'
 - [[2026-09-27_radar_derv82wifit3|derv82/wifit3]] · [link](https://github.com/derv82/wifit3)
 
 ## Liên quan
+- [[Radar — An ninh mạng, Bảo mật và Mạng riêng tư]]
 - [[Radar — An ninh mạng và Kiểm thử Bảo mật]]
 - [[Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị (chi tiết)]]
 - [[Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị]]

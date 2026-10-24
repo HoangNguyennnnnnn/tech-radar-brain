@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-20
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-24'
 status: draft
 source_count: 13
 ---
@@ -32,3 +36,6 @@ Tóm tắt các phần mềm tiện ích và ứng dụng chuyên biệt:
 - [[2026-10-11_radar_hiroi-soraUmi-OCR|hiroi-sora/Umi-OCR]] · [link](https://github.com/hiroi-sora/Umi-OCR)
 - [[2026-10-10_radar_thebuggeddevanatomy|thebuggeddev/anatomy]] · [link](https://github.com/thebuggeddev/anatomy)
 - [[2026-10-10_radar_IAmTomShawf1-race-replay|IAmTomShaw/f1-race-replay]] · [link](https://github.com/IAmTomShaw/f1-race-replay)
+
+## Liên quan
+- [[Radar — Trình xử lý Đa phương tiện, Media Server và Generative UI]]

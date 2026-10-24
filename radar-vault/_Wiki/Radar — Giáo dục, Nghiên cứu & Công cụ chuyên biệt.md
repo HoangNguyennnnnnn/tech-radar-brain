@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ASPIRE
 - EdgeQuake
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-21'
+updated: '2026-10-24'
 ---
 
 # Giáo dục, Nghiên cứu & Công cụ chuyên biệt
@@ -49,6 +49,7 @@ updated: '2026-10-21'
 - [[2026-10-12_radar_flutterflutter|flutter/flutter]] · [link](https://github.com/flutter/flutter)
 
 ## Liên quan
+- [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]
 - [[Radar — Hạ tầng, Phần cứng và Năng lượng]]
 - [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở (chi tiết)]]
 - [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]

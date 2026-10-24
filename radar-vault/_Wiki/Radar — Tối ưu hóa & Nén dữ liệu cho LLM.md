@@ -12,7 +12,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-10-23'
+updated: '2026-10-24'
 ---
 
 # Tối ưu hóa & Nén dữ liệu cho LLM
@@ -22,7 +22,7 @@ updated: '2026-10-23'
 ## Điểm chính
 
 - Tập trung giải quyết [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp|bài toán chi phí]] và tốc độ thông qua [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|nén token]] và tối ưu hóa đường truyền.
-- Các giải pháp Gateway (SMG, Otari) giúp quản lý đa mô hình, kiểm soát ngân sách và bảo mật API key.
+- Các giải pháp Gateway ([[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)|SMG]], Otari) giúp quản lý đa mô hình, kiểm soát ngân sách và bảo mật API key.
 - Công nghệ 1-bit LLM (**BitNet**) và các kỹ thuật nén ngữ cảnh (billion-context) cho phép chạy mô hình lớn trên phần cứng hạn chế.
 
 ## Chi tiết
@@ -37,6 +37,7 @@ updated: '2026-10-23'
 - [[2026-10-11_radar_headroomlabs-aiheadroom|headroomlabs-ai/headroom]] · [link](https://github.com/headroomlabs-ai/headroom)
 
 ## Liên quan
+- [[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM]]
 - [[Radar — Hạ tầng & Gateway cho LLM]]
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]]
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways (chi tiết)]]

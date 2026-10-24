@@ -12,7 +12,7 @@ aliases:
 - LingBot-Map
 - Robotics
 - 3D Reconstruction
-updated: '2026-10-21'
+updated: '2026-10-24'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-10-11_radar_Robbyantlingbot-map|Robbyant/lingbot-map]] · [link](https://github.com/Robbyant/lingbot-map)
 
 ## Liên quan
+- [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]
 - [[Radar — Giáo dục, Nghiên cứu & Công cụ chuyên biệt]]
 - [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning) (chi tiết)]]
 - [[Radar — Ứng dụng Đa phương tiện, Giao diện Tài chính & Dự án Phần cứng Độc đáo]]

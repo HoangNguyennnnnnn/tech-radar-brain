@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-10-20
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-10-24'
 status: draft
 source_count: 3
 ---
@@ -23,3 +27,6 @@ source_count: 3
 - [[2026-10-14_radar_microsoftlitebox|microsoft/litebox]] · [link](https://github.com/microsoft/litebox)
 - [[2026-10-12_radar_BitterSecurityDecepticon|BitterSecurity/Decepticon]] · [link](https://github.com/BitterSecurity/Decepticon)
 - [[2026-10-10_radar_abrignoniALEAPP|abrignoni/ALEAPP]] · [link](https://github.com/abrignoni/ALEAPP)
+
+## Liên quan
+- [[Radar — An ninh mạng, Bảo mật và Mạng riêng tư]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-20
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-24'
 status: draft
 source_count: 9
 ---
@@ -31,3 +35,6 @@ Hệ sinh thái công cụ hỗ trợ lập trình viên và giả lập phần 
 - [[2026-10-10_radar_videojsvideojs|videojs/video.js]] · [link](https://github.com/videojs/video.js)
 - [[2026-10-10_radar_davidmonterocrespo24velxio|davidmonterocrespo24/velxio]] · [link](https://github.com/davidmonterocrespo24/velxio)
 - [[2026-10-10_radar_psfblack|psf/black]] · [link](https://github.com/psf/black)
+
+## Liên quan
+- [[Radar — Công cụ Phát triển Phần mềm, CMS và Hệ thống]]

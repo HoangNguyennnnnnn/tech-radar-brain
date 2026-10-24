@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-22'
+updated: '2026-10-24'
 ---
 
 # <Hạ tầng dữ liệu & RAG cho AI>
@@ -43,6 +43,7 @@ updated: '2026-10-22'
 - [[2026-08-05_radar_Graphify-Labsgraphify|Graphify-Labs/graphify]] · [link](https://github.com/Graphify-Labs/graphify)
 
 ## Liên quan
+- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]]
 - [[Radar — Công cụ phát triển & Quản lý mã nguồn]]
 - [[Radar — Hệ thống Quản lý Tri thức Cá nhân và Công nghệ RAG]]
 - [[Radar — Cơ sở dữ liệu và Công cụ xử lý dữ liệu hiệu năng cao cho AI (High-Performance]]

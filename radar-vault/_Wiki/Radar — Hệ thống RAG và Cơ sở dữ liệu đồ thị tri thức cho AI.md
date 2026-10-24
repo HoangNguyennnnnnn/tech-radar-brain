@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - FalkorDB
 - Code-Graph-RAG
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-03'
+updated: '2026-10-24'
 ---
 
 # Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI
@@ -38,6 +38,7 @@ updated: '2026-09-03'
 - [[2026-08-05_radar_Graphify-Labsgraphify|Graphify-Labs/graphify]] · [link](https://github.com/Graphify-Labs/graphify)
 
 ## Liên quan
+- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]]
 - [[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị]]
 - [[Radar — -Hạ tầng dữ liệu & RAG cho AI-]]
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - BitNet
 - Hy-MT2
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-20'
 ---
 
@@ -23,7 +23,7 @@ updated: '2026-10-20'
 ## Điểm chính
 
 - Các tối ưu hóa ở tầng toán tử (kernel) và kiến trúc mô hình giúp tăng tốc độ suy luận và giảm dung lượng phần cứng.
-- Microsoft cập nhật framework bitnet.cpp với dòng model nhúng 1-bit và engine VibeASR trên CPU.
+- Microsoft cập nhật framework [[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)|bitnet.cpp]] với dòng model nhúng 1-bit và engine VibeASR trên CPU.
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] ra mắt dòng mô hình dịch thuật Hy-MT2 (1.8B đến 30B MoE) và bộ tiêu chí IFMTBench.
 - DeepSeek phát hành thư viện DeepGEMM tối ưu toán tử [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] BLAS cho FP8, FP4, BF16 và MoE.
 

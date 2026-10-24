@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-10-23'
+updated: '2026-10-24'
 ---
 
 # AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số
@@ -36,6 +36,7 @@ updated: '2026-10-23'
 - [[2026-10-10_radar_abrignoniALEAPP|abrignoni/ALEAPP]] · [link](https://github.com/abrignoni/ALEAPP)
 
 ## Liên quan
+- [[Radar — An ninh mạng, Bảo mật và Mạng riêng tư]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI]]
 - [[Radar — Nghiên cứu & Red Teaming AI]]
 - [[Radar — Bảo mật & Red Teaming]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-23
+updated: '2026-10-24'
 ---
 
 # Hạ tầng & Gateway cho LLM — Chi tiết
@@ -25,3 +25,6 @@ Các dự án này giải quyết bài toán [[LLM Serving|triển khai LLM]] �
 - [[2026-10-20_radar_LibreChat-AILibreChat|LibreChat-AI/LibreChat]] · [link](https://github.com/LibreChat-AI/LibreChat)
 - [[2026-10-15_radar_1Panel-devMaxKB|1Panel-dev/MaxKB]] · [link](https://github.com/1Panel-dev/MaxKB)
 - [[2026-10-14_radar_microsoftBitNet|microsoft/BitNet]] · [link](https://github.com/microsoft/BitNet)
+
+## Liên quan
+- [[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)]]

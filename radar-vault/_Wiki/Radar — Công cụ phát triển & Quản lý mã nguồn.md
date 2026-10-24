@@ -10,7 +10,7 @@ aliases:
 - Graph Database
 - Agent Skills
 - Codebase Intelligence
-updated: '2026-10-22'
+updated: '2026-10-24'
 status: draft
 source_count: 9
 ---
@@ -41,6 +41,7 @@ source_count: 9
 - [[2026-10-11_radar_twostrawsSwiftUI-Agent-Skill|twostraws/SwiftUI-Agent-Skill]] · [link](https://github.com/twostraws/SwiftUI-Agent-Skill)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển Phần mềm, CMS và Hệ thống]]
 - [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích]]
 - [[Radar — Công cụ tự động hóa & Quản lý dữ liệu]]
 - [[Radar — -Hạ tầng dữ liệu & RAG cho AI-]]

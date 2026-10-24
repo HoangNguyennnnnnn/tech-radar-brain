@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Agent Skills
 - ScrapeCreators
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-20'
+updated: '2026-10-24'
 ---
 
 # Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills)
@@ -41,4 +41,5 @@ updated: '2026-10-20'
 - [[2026-10-10_radar_Vincentwei1021video-shotcraft|Vincentwei1021/video-shotcraft]] · [link](https://github.com/Vincentwei1021/video-shotcraft)
 
 ## Liên quan
+- [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]
 - [[Radar — Hệ sinh thái Kỹ năng Chuyên biệt Cho Agent (Agent Skills)]]

@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-10-24'
+updated: '2026-10-25'
 ---
 
 # Giáo dục, Nghiên cứu & Công cụ chuyên biệt
@@ -49,6 +49,7 @@ updated: '2026-10-24'
 - [[2026-10-12_radar_flutterflutter|flutter/flutter]] · [link](https://github.com/flutter/flutter)
 
 ## Liên quan
+- [[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)]]
 - [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]
 - [[Radar — Hạ tầng, Phần cứng và Năng lượng]]
 - [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở (chi tiết)]]

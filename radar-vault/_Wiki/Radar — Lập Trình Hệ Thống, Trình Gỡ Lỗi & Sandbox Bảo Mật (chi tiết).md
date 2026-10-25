@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-17
+updated: '2026-10-25'
 ---
 
 # Lập Trình Hệ Thống, Trình Gỡ Lỗi & Sandbox Bảo Mật — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-10-17
 - [[2026-10-14_radar_microsoftlitebox|microsoft/litebox]] · [link](https://github.com/microsoft/litebox)
 - [[2026-10-09_radar_fabio-rovaiopen-ontologies|fabio-rovai/open-ontologies]] · [link](https://github.com/fabio-rovai/open-ontologies)
 - [[2026-10-09_radar_EpicGamesraddebugger|EpicGames/raddebugger]] · [link](https://github.com/EpicGames/raddebugger)
+
+## Liên quan
+- [[Radar — Hạ Tầng Bảo Mật, Xác Thực Auth & CMS Mã Nguồn Mở]]

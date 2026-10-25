@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-10-20'
+updated: '2026-10-25'
 ---
 
 # Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP — Chi tiết
@@ -30,4 +30,5 @@ Khả năng "Computer Use" (sử dụng máy tính/điện thoại) của AI Age
 - [[2026-10-10_radar_CursorTouchWindows-MCP|CursorTouch/Windows-MCP]] · [link](https://github.com/CursorTouch/Windows-MCP)
 
 ## Liên quan
+- [[Radar — Mở Rộng Kỹ Năng (Agent Skills), MCP & Tự Động Hóa Thiết Bị]]
 - [[Radar — Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents)]]

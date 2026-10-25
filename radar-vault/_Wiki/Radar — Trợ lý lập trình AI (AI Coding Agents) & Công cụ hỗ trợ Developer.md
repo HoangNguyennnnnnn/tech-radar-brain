@@ -7,7 +7,7 @@ aliases:
 - GitHub Copilot SDK
 - Continue
 source_count: 9
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

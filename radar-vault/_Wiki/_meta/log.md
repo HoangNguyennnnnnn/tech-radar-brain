@@ -4638,3 +4638,35 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 958 gray
 
 ## [2026-10-24] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-10-25] radar | 10 note
+→ mode=llm · 0 cập nhật · 14 archived
+
+## [2026-10-25] evolve | Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành
+→ nối Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent, Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt, Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt (chi tiết)
+
+## [2026-10-25] evolve | Radar — Mở Rộng Kỹ Năng (Agent Skills), MCP & Tự Động Hóa Thiết Bị
+→ nối Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent, Radar — Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ, Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP (chi tiết)
+
+## [2026-10-25] evolve | Radar — Hạ Tầng AI Gateway, Tối Ưu Inference & Chạy Mô Hình Cục Bộ
+→ nối Radar — Hạ tầng & Gateway cho LLM, Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference) (chi tiết), Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)
+
+## [2026-10-25] evolve | Radar — Kiến Trúc GraphRAG, Quản Lý Tri Thức & Phân Tích Dữ Liệu
+→ nối Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp, Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp (chi tiết), Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị
+
+## [2026-10-25] evolve | Radar — AI Ứng Dụng- Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học
+→ nối Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent (chi tiết)
+
+## [2026-10-25] evolve | Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)
+→ nối Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục (chi tiết), Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở, Radar — Giáo dục, Nghiên cứu & Công cụ chuyên biệt
+
+## [2026-10-25] evolve | Radar — Hạ Tầng Bảo Mật, Xác Thực Auth & CMS Mã Nguồn Mở
+→ nối Radar — Công cụ Phát triển Phần mềm, CMS và Hệ thống (chi tiết), Radar — Lập Trình Hệ Thống, Trình Gỡ Lỗi & Sandbox Bảo Mật (chi tiết)
+
+## [2026-10-25] evolve | Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện
+→ nối Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình, Radar — Công cụ giải trí, mô phỏng & Tiện ích cá nhân, Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng (chi tiết)
+
+## [2026-10-25] link | 26 link / 20 trang
+→ cascade T0/T1 · 985 gray
+
+## [2026-10-25] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

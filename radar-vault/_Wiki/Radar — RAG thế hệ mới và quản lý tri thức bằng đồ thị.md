@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - PageIndex
 - Code-Graph-RAG
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-03'
+updated: '2026-10-25'
 ---
 
 # RAG thế hệ mới và quản lý tri thức bằng đồ thị
@@ -42,6 +42,7 @@ updated: '2026-09-03'
 - [[2026-08-31_radar_yifanfeng97Hyper-Extract|yifanfeng97/Hyper-Extract]] · [link](https://github.com/yifanfeng97/Hyper-Extract)
 
 ## Liên quan
+- [[Radar — Kiến Trúc GraphRAG, Quản Lý Tri Thức & Phân Tích Dữ Liệu]]
 - [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới (chi tiết)]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]

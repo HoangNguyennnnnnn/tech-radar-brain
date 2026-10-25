@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Uzu
 - Shepherd Model Gateway
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-24'
+updated: '2026-10-25'
 ---
 
 # Hạ tầng & Gateway cho LLM
@@ -40,6 +40,7 @@ updated: '2026-10-24'
 - [[2026-10-14_radar_microsoftBitNet|microsoft/BitNet]] · [link](https://github.com/microsoft/BitNet)
 
 ## Liên quan
+- [[Radar — Hạ Tầng AI Gateway, Tối Ưu Inference & Chạy Mô Hình Cục Bộ]]
 - [[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)]]
 - [[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp (chi tiết)]]
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways (chi tiết)]]

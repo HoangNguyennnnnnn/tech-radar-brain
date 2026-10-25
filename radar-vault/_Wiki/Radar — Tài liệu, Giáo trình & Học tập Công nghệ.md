@@ -6,7 +6,7 @@ aliases:
 - LikeC4
 - HN Hall of Fame
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

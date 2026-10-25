@@ -12,7 +12,7 @@ aliases:
 - OpenCore Legacy Patcher
 - ALVR
 - build123d
-updated: '2026-10-16'
+updated: '2026-10-25'
 status: draft
 source_count: 15
 ---
@@ -49,6 +49,7 @@ source_count: 15
 - [[2026-10-07_radar_achilleanshodan-python|achillean/shodan-python]] · [link](https://github.com/achillean/shodan-python)
 
 ## Liên quan
+- [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện]]
 - [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]
 - [[Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo]]

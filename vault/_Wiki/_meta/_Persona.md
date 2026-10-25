@@ -1,6 +1,6 @@
 ---
 type: persona
-updated: 2026-10-18
+updated: 2026-10-25
 status: draft
 ---
 # Hồ sơ chủ nhân — "AI của tôi"
@@ -41,7 +41,7 @@ status: draft
 *   **Tối ưu hóa MCP Server**: Hoàn thiện các công cụ `wiki_ingest` và `wiki_save` để AI Agent tương tác chuẩn xác.
 *   **Bù đắp dữ liệu**: Xử lý các nguồn URL "untraceable" từ `alphaxiv.org` và HuggingFace đang thiếu ở các trang RAG.
 *   **Tích hợp Antigravity**: Đã tích hợp thành công giao thức MCP vào Antigravity, kết nối trực tiếp tri thức cục bộ với AI editor.
-*   (suy luận) Đang quan tâm đến việc phát triển ứng dụng desktop bằng Deno, dựa trên sự tồn tại của trang wiki "Deno Desktop".
+*   **(suy luận)**: Đang quan tâm đến việc phát triển ứng dụng desktop bằng Deno, dựa trên sự tồn tại của trang wiki "Deno Desktop".
 
 ---
-*Tự sinh từ vault 2026-10-18 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*
+*Tự sinh từ vault 2026-10-25 — sửa tay cho chuẩn; AI tiêm vào mọi câu trả lời.*

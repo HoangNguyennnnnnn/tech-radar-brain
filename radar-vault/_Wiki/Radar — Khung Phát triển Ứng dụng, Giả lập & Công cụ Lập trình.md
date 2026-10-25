@@ -12,7 +12,7 @@ aliases:
 - xtool
 - OpenIntelligentUI
 - Velxio
-updated: '2026-10-20'
+updated: '2026-10-25'
 status: draft
 source_count: 9
 ---
@@ -45,6 +45,7 @@ source_count: 9
 - [[2026-10-10_radar_psfblack|psf/black]] · [link](https://github.com/psf/black)
 
 ## Liên quan
+- [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện]]
 - [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]
 - [[Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác]]
 - [[Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển]]

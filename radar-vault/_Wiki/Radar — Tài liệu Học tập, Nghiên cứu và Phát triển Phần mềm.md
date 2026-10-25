@@ -5,7 +5,7 @@ aliases:
 - Generative AI for beginners
 - Internships
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-10-24
+updated: '2026-10-25'
 ---
 
 # Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent — Chi tiết
@@ -16,7 +16,7 @@ updated: 2026-10-24
 
 ## Tổng hợp đầy đủ
 
-- **Tự động hóa văn phòng và thiết kế**: GenOffice là bộ ứng dụng văn phòng mã nguồn mở cho phép Agent (như Claude Code, Cursor) chỉnh sửa trực tiếp các tệp native .docx, .xlsx, .pptx, PDF mà vẫn giữ nguyên cấu trúc tệp gốc byte-for-byte. SuperDesign đóng vai trò là Agent thiết kế UI/UX ngay trong IDE hoặc qua web, sinh ra mockup và component từ prompt. mcp-for-blender tích hợp [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|Blender]] với các LLM thông qua giao thức MCP để dựng cảnh và dựng hình 3D bằng câu lệnh.
+- **Tự động hóa văn phòng và thiết kế**: GenOffice là bộ ứng dụng văn phòng mã nguồn mở cho phép Agent (như Claude Code, Cursor) chỉnh sửa trực tiếp các tệp native .docx, .xlsx, .pptx, PDF mà vẫn giữ nguyên cấu trúc tệp gốc byte-for-byte. SuperDesign đóng vai trò là Agent thiết kế UI/UX ngay trong IDE hoặc qua web, sinh ra mockup và component từ prompt. mcp-for-[[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|blender]] tích hợp [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|Blender]] với các LLM thông qua giao thức MCP để dựng cảnh và dựng hình 3D bằng câu lệnh.
 - **Điều khiển thiết bị di động**: ARTEMIS của Google chuyển đổi hướng dẫn bằng ngôn ngữ tự nhiên thành thao tác điều khiển Android thực tế với tỷ lệ thành công 99%+ trên bộ benchmark AndroidWorld, tích hợp MCP vào các IDE như Antigravity để lấy Logcat và ảnh màn hình. Phone Harness hỗ trợ kết nối Agent tới iPhone (qua iPhone Mirroring) hoặc Android (qua ADB) để thao tác chạm, gõ và đọc màn hình mà không cần jailbreak.
 - **Bộ kỹ năng chuyên biệt**: Supabase ra mắt `supabase/agent-skills` tương thích với hơn 18 Agent để hỗ trợ lập trình cơ sở dữ liệu, Auth, Edge Functions. SwiftUI-Agent-Skill cung cấp tri thức tối ưu code SwiftUI cho Agent. ScrapeCreators cung cấp bộ kỹ năng nghiên cứu mạng xã hội (trích xuất bài viết nổi bật, phân tích bình luận, đọc bản ghi nội dung video) cho các nền tảng TikTok, Instagram, YouTube, Reddit, X.
 
@@ -31,3 +31,6 @@ updated: 2026-10-24
 - [[2026-10-17_radar_ShawnPanaphone-harness|ShawnPana/phone-harness]] · [link](https://github.com/ShawnPana/phone-harness)
 - [[2026-10-15_radar_supabaseagent-skills|supabase/agent-skills]] · [link](https://github.com/supabase/agent-skills)
 - [[2026-10-11_radar_twostrawsSwiftUI-Agent-Skill|twostraws/SwiftUI-Agent-Skill]] · [link](https://github.com/twostraws/SwiftUI-Agent-Skill)
+
+## Liên quan
+- [[Radar — AI Ứng Dụng- Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học]]

@@ -29,7 +29,7 @@ Các dự án trong danh sách này tập trung vào việc biến AI từ một
 
 *   **Điều phối, kết nối và hệ thần kinh cho Agent:**
     *   **[[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]]** và **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AG Kit]]**: Đóng vai trò là "hệ thần kinh" điều phối các swarm (bầy) Agent làm việc song song.
-    *   *Codync*, **Ghostex**, và *OpenClaude*: Cho phép người dùng kết nối nhiều loại agent (Claude, Codex, Gemini, Grok) vào một giao diện thống nhất, hỗ trợ làm việc trên nhiều thiết bị.
+    *   *[[Radar — Môi trường & Công cụ Điều phối Coding Agent|Codync]]*, **Ghostex**, và *OpenClaude*: Cho phép người dùng kết nối nhiều loại agent (Claude, Codex, Gemini, Grok) vào một giao diện thống nhất, hỗ trợ làm việc trên nhiều thiết bị.
     *   **Claude Code**: Agent chuyên biệt thực hiện các tác vụ lập trình.
     *   **Phone Harness**: Công cụ cho phép agent điều khiển thiết bị ngoại vi (điện thoại).
     *   **nao** và **Decepticon**: Các agent thực hiện tác vụ chuyên biệt như phân tích dữ liệu (nao) và hacking (Decepticon).

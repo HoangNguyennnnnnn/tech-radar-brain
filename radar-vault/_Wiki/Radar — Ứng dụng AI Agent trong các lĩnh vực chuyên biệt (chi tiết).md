@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: '2026-09-14'
+updated: '2026-10-25'
 ---
 
 # Ứng dụng AI Agent trong các lĩnh vực chuyên biệt — Chi tiết
@@ -30,6 +30,7 @@ updated: '2026-09-14'
 - [[2026-08-05_radar_K-Dense-AIscientific-agent-ski|K-Dense-AI/scientific-agent-skills]] · [link](https://github.com/K-Dense-AI/scientific-agent-skills)
 
 ## Liên quan
+- [[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành]]
 - [[Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)]]
 - [[Radar — Hệ thống CRM mã nguồn mở hướng AI]]
 - [[Radar — Ứng dụng AI trong Tài chính, Tiếp thị & Đồ họa]]

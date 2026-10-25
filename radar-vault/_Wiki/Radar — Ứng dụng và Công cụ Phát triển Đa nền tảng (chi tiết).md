@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-25'
 status: draft
 source_count: 7
 ---
@@ -38,3 +42,6 @@ Cuối cùng, **Caddy (60)** là một máy chủ web HTTP/1-2-3 đa nền tản
 - [[2026-10-09_radar_EpicGamesraddebugger|EpicGames/raddebugger]] · [link](https://github.com/EpicGames/raddebugger)
 - [[2026-10-07_radar_gumyrbuild123d|gumyr/build123d]] · [link](https://github.com/gumyr/build123d)
 - [[2026-10-06_radar_caddyservercaddy|caddyserver/caddy]] · [link](https://github.com/caddyserver/caddy)
+
+## Liên quan
+- [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện]]

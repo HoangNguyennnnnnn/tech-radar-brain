@@ -12,7 +12,7 @@ aliases:
 - Supabase Agent Skills
 - MCP Blender
 - SwiftUI-Pro
-updated: '2026-10-24'
+updated: '2026-10-25'
 status: draft
 source_count: 8
 ---
@@ -43,6 +43,7 @@ source_count: 8
 - [[2026-10-11_radar_twostrawsSwiftUI-Agent-Skill|twostraws/SwiftUI-Agent-Skill]] · [link](https://github.com/twostraws/SwiftUI-Agent-Skill)
 
 ## Liên quan
+- [[Radar — Mở Rộng Kỹ Năng (Agent Skills), MCP & Tự Động Hóa Thiết Bị]]
 - [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ]]
 - [[Radar — Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills)]]

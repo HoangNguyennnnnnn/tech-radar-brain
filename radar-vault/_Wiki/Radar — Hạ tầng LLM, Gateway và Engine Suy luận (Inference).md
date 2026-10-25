@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - uzu
 - SMG
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-24'
+updated: '2026-10-25'
 ---
 
 # Hạ tầng LLM, Gateway và Engine Suy luận (Inference)
@@ -42,5 +42,6 @@ updated: '2026-10-24'
 - [[2026-10-14_radar_microsoftBitNet|microsoft/BitNet]] · [link](https://github.com/microsoft/BitNet)
 
 ## Liên quan
+- [[Radar — Hạ Tầng AI Gateway, Tối Ưu Inference & Chạy Mô Hình Cục Bộ]]
 - [[Radar — Hạ tầng & Gateway cho LLM (chi tiết)]]
 - [[Radar — Hạ tầng & Gateway cho LLM]]

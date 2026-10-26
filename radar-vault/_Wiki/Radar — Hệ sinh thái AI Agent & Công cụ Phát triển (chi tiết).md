@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 15
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-10-12
+updated: '2026-10-26'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ Phát triển — Chi tiết
@@ -68,3 +68,6 @@ Sự bùng nổ của [[AI Agent]] đang dẫn đến một hệ sinh thái phon
 - [[2026-10-09_radar_MDX-Tomgpt-instruct|MDX-Tom/gpt-instruct]] · [link](https://github.com/MDX-Tom/gpt-instruct)
 - [[2026-10-08_radar_msitarzewskiagency-agents-app|msitarzewski/agency-agents-app]] · [link](https://github.com/msitarzewski/agency-agents-app)
 - [[2026-10-08_radar_morlutorea|morluto/rea]] · [link](https://github.com/morluto/rea)
+
+## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]

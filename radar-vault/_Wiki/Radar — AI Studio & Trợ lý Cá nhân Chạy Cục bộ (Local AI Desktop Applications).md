@@ -11,7 +11,7 @@ aliases:
 - Locally Uncensored
 - Dyad
 - Local AI
-updated: '2026-10-20'
+updated: '2026-10-26'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-10-10_radar_dyad-shdyad|dyad-sh/dyad]] · [link](https://github.com/dyad-sh/dyad)
 
 ## Liên quan
+- [[Radar — AI trong sáng tạo nội dung & Đa phương tiện]]
 - [[Radar — Công cụ tự động hóa & Tiện ích Desktop]]
 - [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local (chi tiết)]]
 - [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]

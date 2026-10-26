@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-25'
+updated: '2026-10-26'
 ---
 
 # Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện
@@ -26,7 +26,7 @@ updated: '2026-10-25'
 
 - Hàng loạt công cụ mã nguồn mở giúp tùy biến giao diện desktop, xử lý đa phương tiện và tài chính.
 - Bloom mang giao diện động (Dynamic Island) và Taskbar mới lên Windows bằng Rust.
-- Xtool thay thế Xcode để build app iOS trên Linux/Windows; ZLUDA hỗ trợ chạy [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên GPU non-NVIDIA.
+- Xtool thay thế [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng|Xcode]] để build app iOS trên Linux/Windows; ZLUDA hỗ trợ chạy [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên GPU non-[[NVIDIA]].
 
 ## Chi tiết
 
@@ -48,6 +48,7 @@ updated: '2026-10-25'
 - [[2026-10-15_radar_xtool-orgxtool|xtool-org/xtool]] · [link](https://github.com/xtool-org/xtool)
 
 ## Liên quan
+- [[Radar — Hệ điều hành & Tương tác người dùng]]
 - [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng (chi tiết)]]
 - [[Radar — Công cụ giải trí, mô phỏng & Tiện ích cá nhân]]
 - [[Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình]]

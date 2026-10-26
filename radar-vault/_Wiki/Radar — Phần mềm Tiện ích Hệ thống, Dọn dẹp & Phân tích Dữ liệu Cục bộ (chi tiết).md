@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-19
+updated: '2026-10-26'
 ---
 
 # Phần mềm Tiện ích Hệ thống, Dọn dẹp & Phân tích Dữ liệu Cục bộ — Chi tiết
@@ -32,3 +32,6 @@ Nhu cầu sử dụng các ứng dụng tiện ích hệ thống bảo mật, ch
 - [[2026-10-11_radar_VERT-shVERT|VERT-sh/VERT]] · [link](https://github.com/VERT-sh/VERT)
 - [[2026-10-10_radar_abrignoniALEAPP|abrignoni/ALEAPP]] · [link](https://github.com/abrignoni/ALEAPP)
 - [[2026-10-09_radar_harry0703MangoDisk|harry0703/MangoDisk]] · [link](https://github.com/harry0703/MangoDisk)
+
+## Liên quan
+- [[Radar — Hệ điều hành & Tương tác người dùng]]

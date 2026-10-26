@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rust
 - Next.js
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-17'
+updated: '2026-10-26'
 ---
 
 # <Công cụ phát triển & Framework Rust>
@@ -43,6 +43,7 @@ updated: '2026-09-17'
 - [[2026-08-05_radar_bytecodealliancewasmtime|bytecodealliance/wasmtime]] · [link](https://github.com/bytecodealliance/wasmtime)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Hạ tầng phần mềm]]
 - [[Radar — Công cụ và Nền tảng Phát triển Phần mềm]]
 - [[Radar — Công cụ phát triển & Môi trường lập trình]]
 - [[Radar — Phát triển Ứng dụng Giao diện và Đồ họa Hiệu năng cao]]

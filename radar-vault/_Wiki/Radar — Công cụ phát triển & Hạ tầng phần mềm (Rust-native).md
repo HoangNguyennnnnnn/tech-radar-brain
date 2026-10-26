@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rust
 - Web Compiler
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-08'
+updated: '2026-10-26'
 ---
 
 # Công cụ phát triển & Hạ tầng phần mềm (Rust-native)
@@ -44,6 +44,7 @@ updated: '2026-09-08'
 - [[2026-07-28_radar_n0-computeriroh|n0-computer/iroh]] · [link](https://github.com/n0-computer/iroh)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Hạ tầng phần mềm]]
 - [[Radar — Hạ tầng & Framework phát triển phần mềm]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based)]]
 - [[Radar — Công cụ Lập trình & Phát triển Phần mềm bằng Rust]]

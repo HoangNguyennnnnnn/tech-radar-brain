@@ -16,7 +16,7 @@ updated: '2026-10-25'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Công cụ phát triển & Quản lý mã nguồn|CMS]] & Web Automation**: EmDash là [[Radar — Công cụ phát triển & Quản lý mã nguồn|CMS]] full-stack TypeScript xây dựng trên Astro, chạy trên Cloudflare (D1+R2+Workers) hoặc Node.js/SQLite. Hệ thống giải quyết lỗ hổng bảo mật của WordPress bằng cách cô lập plugin trong các Sandbox Worker. Playwright ra mắt gói `@playwright/mcp` và `@playwright/cli` hỗ trợ Agent điều khiển duyệt web và kiểm thử tự động.
+- **[[Radar — Công cụ phát triển & Quản lý mã nguồn|CMS]] & Web Automation**: EmDash là [[Radar — Công cụ phát triển & Quản lý mã nguồn|CMS]] full-stack TypeScript xây dựng trên [[Radar — Hạ tầng dữ liệu & Công cụ phát triển (DevTools)|Astro]], chạy trên Cloudflare (D1+R2+Workers) hoặc Node.js/SQLite. Hệ thống giải quyết lỗ hổng bảo mật của WordPress bằng cách cô lập plugin trong các Sandbox Worker. Playwright ra mắt gói `@playwright/mcp` và `@playwright/cli` hỗ trợ Agent điều khiển duyệt web và kiểm thử tự động.
 - **Công cụ phát triển & Di động**: `xtool` cho phép đóng gói, ký duyệt và triển khai ứng dụng iOS từ gói SwiftPM ngay trên Linux, Windows (WSL) và macOS mà không phụ thuộc Xcode. Impactor (PlumeImpactor) hỗ trợ sideload ứng dụng iOS/iPadOS/tvOS đa nền tảng bằng Apple ID.
 - **Hệ thống & Khung phát triển**: Microsoft duy trì tài nguyên mã nguồn PHP Interpreter (`php-src`). Flutter (Google) tiếp tục cung cấp SDK đa nền tảng cho di động, web và desktop. Tiny11 Builder cung cấp ứng dụng WinUI giúp tinh chỉnh và thu nhỏ bộ cài ISO Windows 11.
 

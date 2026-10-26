@@ -19,7 +19,7 @@ updated: '2026-08-05'
 - **Hạ tầng tính toán và Quản lý dữ liệu**:
   - **SkyPilot (Bài 52)**: Nền tảng điều phối tính toán AI, giúp các đội ngũ tối ưu hóa việc sử dụng GPU. Tính năng mới *SkyPilot Sandboxes* cho phép chạy mã độc hại do LLM tạo ra một cách an toàn trên Kubernetes.
   - **Windmill (Bài 37)**: Nền tảng nhà phát triển mã nguồn mở thay thế cho Retool và Temporal, tự động chuyển đổi các đoạn script thành webhook, workflow và giao diện người dùng với hiệu năng cao.
-  - **Crawl4AI (Bài 38)**: Công cụ cào và trích xuất dữ liệu web tối ưu cho LLM, chuyển đổi trang web thành định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] sạch. Phiên bản mới nâng cao tính bảo mật cho Docker API và tối ưu hóa bộ nhớ.
+  - **Crawl4AI (Bài 38)**: Công cụ cào và trích xuất dữ liệu web tối ưu cho LLM, chuyển đổi trang web thành định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] sạch. Phiên bản mới nâng cao tính bảo mật cho [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]] API và tối ưu hóa bộ nhớ.
   - **[[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways|LLM Gateway]] (Bài 45)**: Cổng API mã nguồn mở giúp định tuyến, quản lý khóa API và phân tích chi phí/token trên nhiều nhà cung cấp LLM.
   - **Apache Superset (Bài 26)**: Nền tảng khám phá và trực quan hóa dữ liệu cấp doanh nghiệp, hỗ trợ truy vấn SQL nâng cao và tích hợp nhiều nguồn dữ liệu.
 - **Ứng dụng Desktop và Tiện ích hệ thống**:

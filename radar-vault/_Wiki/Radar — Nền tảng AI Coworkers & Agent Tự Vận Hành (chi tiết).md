@@ -19,7 +19,7 @@ updated: 2026-10-25
 Xu hướng dịch chuyển từ AI Chatbot đơn thuần sang AI Coworkers (đồng nghiệp AI) có môi trường thực thi riêng biệt:
 - **[[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành|Open Duet]] (Bài 5) & OpenBot (Bài 12):** Cho phép người dùng tự tạo đội ngũ agent có tên gọi, chỉ dẫn, bộ nhớ và máy tính ảo riêng (trình duyệt, công cụ). Agent hoạt động theo khung [[Radar — Giao thức & Hạ tầng cho AI Agent|AG-UI]], tự phân chia công việc giữa các agent dẫn dắt (lead) và chuyên gia (specialist).
 - **Comp AI CRM (Bài 18):** CRM thiết kế riêng cho agent. Thay vì người dùng nhập thông tin, agent tự thực hiện nghiên cứu, đặt lịch làm việc, tích lũy bằng chứng thực tế vào sổ nhật ký mà không đoán mò dữ liệu khách hàng.
-- **It's a Plan (Bài 21) & PilotDeck (Bài 33):** Các hệ thống quản trị công việc mã nguồn mở. It's a Plan biến Agent thành thành viên trong nhóm làm việc chung bảng Kanban/Issue với con người; PilotDeck 2.0 (từ ĐH Thanh Hoa và các đối tác) cung cấp WorkSpace giúp giữ vững tiến độ các tác vụ chạy dài xuyên suốt hàng nghìn tin nhắn.
+- **[[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành|It's a Plan]] (Bài 21) & PilotDeck (Bài 33):** Các hệ thống quản trị công việc mã nguồn mở. It's a Plan biến Agent thành thành viên trong nhóm làm việc chung bảng Kanban/Issue với con người; PilotDeck 2.0 (từ ĐH Thanh Hoa và các đối tác) cung cấp WorkSpace giúp giữ vững tiến độ các tác vụ chạy dài xuyên suốt hàng nghìn tin nhắn.
 - **Rakazo (Bài 34):** Giải pháp AI teammate tự host trên đa nền tảng (Web, Electron, iOS, Android) hỗ trợ đàm thoại giọng nói và máy tính dùng chung/riêng biệt.
 
 ---

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Pixelle-Video
 - HyperFrames
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-04'
+updated: '2026-10-26'
 ---
 
 # Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp
@@ -48,6 +48,7 @@ updated: '2026-09-04'
 - [[2026-08-19_radar_rmyndharisOpenWA|rmyndharis/OpenWA]] · [link](https://github.com/rmyndharis/OpenWA)
 
 ## Liên quan
+- [[Radar — AI trong sáng tạo nội dung & Đa phương tiện]]
 - [[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI]]
 - [[Radar — Ứng dụng AI tạo tác & Đa phương tiện]]
 - [[Radar — Công cụ đa phương tiện, Trợ lý giọng nói và Tìm kiếm AI]]

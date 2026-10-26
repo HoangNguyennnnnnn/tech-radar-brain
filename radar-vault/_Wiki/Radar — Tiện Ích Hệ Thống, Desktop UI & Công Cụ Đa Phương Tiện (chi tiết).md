@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-25
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-10-26'
 status: draft
 source_count: 13
 ---
@@ -34,3 +38,6 @@ Tổng hợp các công cụ tiện ích phần mềm đa nền tảng:
 - [[2026-10-16_radar_ntdevlabstiny11builder|ntdevlabs/tiny11builder]] · [link](https://github.com/ntdevlabs/tiny11builder)
 - [[2026-10-16_radar_vosenZLUDA|vosen/ZLUDA]] · [link](https://github.com/vosen/ZLUDA)
 - [[2026-10-15_radar_xtool-orgxtool|xtool-org/xtool]] · [link](https://github.com/xtool-org/xtool)
+
+## Liên quan
+- [[Radar — Hệ điều hành & Tương tác người dùng]]

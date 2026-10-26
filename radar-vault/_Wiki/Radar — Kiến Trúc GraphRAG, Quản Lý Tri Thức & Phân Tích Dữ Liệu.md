@@ -23,7 +23,7 @@ updated: '2026-10-25'
 ## Điểm chính
 
 - Kết hợp Đồ thị tri thức (Knowledge Graph) và RAG truyền thống để giảm hiện tượng "ảo giác" của LLM.
-- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp|Omnigraph]] giới thiệu csdl đồ thị native cho Object Storage hỗ trợ branching kiểu Git.
+- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp|Omnigraph]] giới thiệu csdl đồ thị native cho [[Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI|Object Storage]] hỗ trợ branching kiểu Git.
 - EdgeQuake, MaxKB và Nao cung cấp khung giải pháp xây dựng trợ lý dữ liệu doanh nghiệp tự host.
 
 ## Chi tiết

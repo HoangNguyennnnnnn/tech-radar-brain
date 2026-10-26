@@ -12,7 +12,7 @@ aliases:
 - Token Compression
 - Repowise
 - XERJ
-updated: '2026-10-18'
+updated: '2026-10-26'
 status: draft
 source_count: 15
 ---
@@ -50,6 +50,7 @@ source_count: 15
 - [[2026-10-10_radar_Vincentwei1021video-shotcraft|Vincentwei1021/video-shotcraft]] · [link](https://github.com/Vincentwei1021/video-shotcraft)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]]
 - [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa Prompt]]
 - [[Radar — AI Agents & Công cụ hỗ trợ lập trình]]

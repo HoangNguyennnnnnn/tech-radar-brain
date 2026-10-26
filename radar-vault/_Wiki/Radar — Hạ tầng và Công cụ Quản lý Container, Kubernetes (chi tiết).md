@@ -17,7 +17,7 @@ updated: 2026-08-02
 ## Tổng hợp đầy đủ
 
 - **Quản lý Container trực quan**:
-  - **[[Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes|Podman Desktop]]** (bài 1) là giải pháp thay thế miễn phí cho Docker Desktop, hỗ trợ cài đặt, cấu hình và cập nhật Podman trên môi trường local, đồng thời cho phép kết nối và triển khai các pod lên môi trường Kubernetes.
+  - **[[Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes|Podman Desktop]]** (bài 1) là giải pháp thay thế miễn phí cho [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]] Desktop, hỗ trợ cài đặt, cấu hình và cập nhật Podman trên môi trường local, đồng thời cho phép kết nối và triển khai các pod lên môi trường Kubernetes.
   - **Portainer** (bài 4) cung cấp cả phiên bản Community Edition (mã nguồn mở) và Business Edition (bổ sung tính năng phân quyền RBAC, hỗ trợ doanh nghiệp) dưới dạng một container duy nhất để quản lý tài nguyên phân tán trên Docker, Swarm và Kubernetes.
 - **Bảo mật thực thi mã nguồn**:
   - **Microsoft eXecution Container (MXC)** (bài 15) là hệ thống sandbox chạy mã nguồn không tin cậy (như đầu ra của mô hình AI, plugin, công cụ) trên Windows, Linux và macOS. MXC hỗ trợ nhiều backend cô lập từ sandbox tiến trình gốc đến máy ảo siêu nhẹ (MicroVM, Hyperlight). Dự án hiện ở giai đoạn thử nghiệm sớm (early preview) và chưa được coi là ranh giới bảo mật tuyệt đối.

@@ -18,8 +18,8 @@ updated: 2026-10-25
 
 Lĩnh vực AI nhúng phần cứng và trợ lý riêng tư cục bộ:
 - **ASPIRE từ [[NVIDIA]] (Bài 26):** Cách tiếp cận mới cho robot. Mô hình huấn luyện là một kho lưu trữ kỹ năng cảm biến - vận động (sensorimotor skills). Kết hợp với các mô hình như Claude Opus 4.6 hay GPT-6 Astra, robot đã tự giải được khối Rubik và hoàn thành 99% tác vụ trong bộ benchmark LIBERO-Pro.
-- **Microduck (Bài 32):** Mẫu robot hai chân dài 25cm, nặng 800g chạy chip Rockchip RK3566. Hệ thống chạy vòng lặp điều khiển 50Hz điều khiển 15 động cơ servo từ các policy mạng nơ-ron huấn luyện qua MuJoCo/PPO.
-- **HEX (Bài 4) & Jarvis (Bài 47):** [[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)|HEX]] hỗ trợ nhập liệu bằng giọng nói trực tiếp on-device cho macOS/Linux/Windows viết bằng Rust. Jarvis cung cấp trải nghiệm trợ lý thoại cá nhân offline qua Ollama, giữ bộ nhớ và kiến thức hoàn toàn trên máy tính người dùng.
+- **Microduck (Bài 32):** Mẫu robot hai chân dài 25cm, nặng 800g chạy chip Rockchip RK3566. Hệ thống chạy vòng lặp điều khiển 50Hz điều khiển 15 động cơ servo từ các policy mạng nơ-ron huấn luyện qua [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)|MuJoCo]]/PPO.
+- **[[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)|HEX]] (Bài 4) & Jarvis (Bài 47):** [[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)|HEX]] hỗ trợ nhập liệu bằng giọng nói trực tiếp on-device cho macOS/Linux/Windows viết bằng Rust. Jarvis cung cấp trải nghiệm trợ lý thoại cá nhân offline qua Ollama, giữ bộ nhớ và kiến thức hoàn toàn trên máy tính người dùng.
 
 ---
 

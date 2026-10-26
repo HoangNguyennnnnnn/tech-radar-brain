@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - InvokeAI
 - Scientific Agent Skills
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-04'
+updated: '2026-10-26'
 ---
 
 # Công cụ AI cho Truyền thông & Khoa học
@@ -35,6 +35,7 @@ updated: '2026-09-04'
 - [[2026-08-04_radar_HuanshereVideoLingo|Huanshere/VideoLingo]] · [link](https://github.com/Huanshere/VideoLingo)
 
 ## Liên quan
+- [[Radar — AI trong sáng tạo nội dung & Đa phương tiện]]
 - [[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI]]
 - [[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện]]
 - [[Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics]]

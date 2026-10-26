@@ -26,7 +26,7 @@ updated: '2026-10-25'
 ## Điểm chính
 
 - Các nền tảng làm việc mở rộng tự cài đặt (self-hosted) chuyển hướng sang việc cấp cho [[AI Agent]] một không gian/máy tính riêng biệt thay vì chỉ giao diện chat đơn thuần.
-- Xuất hiện các hệ thống quản trị chuyên biệt như CRM thiết kế riêng cho Agent ([[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành|Comp AI CRM]]) hay công cụ quản lý dự án thay thế Linear/Jira cho phép Agent đóng vai trò như thành viên nhóm (It's a Plan).
+- Xuất hiện các hệ thống quản trị chuyên biệt như CRM thiết kế riêng cho Agent ([[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành|Comp AI CRM]]) hay công cụ quản lý dự án thay thế Linear/Jira cho phép Agent đóng vai trò như thành viên nhóm ([[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành|It's a Plan]]).
 - Các công cụ điều phối đa Agent (như oh-my-claudecode, Ghostex, [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]]) hỗ trợ quản lý quy trình làm việc phức tạp, bộ nhớ dài hạn và tương tác giữa nhiều mô hình mã nguồn (Claude Code, Codex, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]]).
 - Sự phát triển của giao diện thế hệ mới (Generative UI) cho phép Agent phản hồi bằng các thành phần tương tác trực tiếp thay vì chỉ có văn bản thô.
 

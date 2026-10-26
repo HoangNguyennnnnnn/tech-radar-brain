@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - AiToEarn
 - Web-Check
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-20'
 ---
 
@@ -28,7 +28,7 @@ updated: '2026-10-20'
 - SD.Next là giao diện WebUI tiên tiến hỗ trợ tạo, xử lý hình ảnh và video bằng Stable Diffusion với công nghệ nén SDNQ.
 - Fred TV (trước đây là Open TV) là ứng dụng IPTV đa nền tảng siêu nhanh, hỗ trợ ghi hình và điều khiển bằng remote.
 - Reactive Resume là trình xây dựng CV nguồn mở, miễn phí trọn đời và bảo mật tuyệt đối cho dữ liệu người dùng.
-- Impactor hỗ trợ cài đặt ứng dụng ngoài (sideloading) cho các thiết bị iOS/iPadOS/tvOS trên nhiều hệ điều hành.
+- Impactor hỗ trợ cài đặt ứng dụng ngoài ([[Radar — Hệ điều hành & Tương tác người dùng|sideloading]]) cho các thiết bị iOS/iPadOS/tvOS trên nhiều hệ điều hành.
 
 ## Chi tiết
 

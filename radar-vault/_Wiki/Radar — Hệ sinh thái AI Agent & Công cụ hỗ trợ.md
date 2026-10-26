@@ -1,41 +1,44 @@
 ---
-type: note
-aliases:
-- MCP
-- Claude Code
-- Memory
-- Skill Management
-- Governance
-- Agentic Workflow
-- OpenClaude
-- oh-my-claudecode
-- Codex
-source_count: 33
+aliases: ["MCP", "Claude Code", "Memory", "Skill Management", "Governance", "Agentic Workflow", "OpenClaude", "oh-my-claudecode", "Codex"]
+source_count: 45
 status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-23'
+type: note
+updated: '2026-10-26'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
 
-> 📈 Xu hướng · 33 nguồn · 🗓 🔄 Cập nhật 2026-10-22
+> 📈 Xu hướng · 45 nguồn · 🗓 🔄 Cập nhật 2026-10-26
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch từ chatbot đơn thuần sang các "[[Radar — Công cụ quản lý và Môi trường làm việc cho AI Agent|Agent Workspace]]" (không gian làm việc cho tác nhân AI) có khả năng thực thi tác vụ thực tế.
-- Tích hợp sâu với các công cụ lập trình (Claude Code, Codex) và giao thức MCP (Model Context Protocol) để kết nối dữ liệu.
-- Tập trung vào tính bền bỉ (persistent), khả năng ghi nhớ dài hạn và hỗ trợ đa nền tảng (Desktop/Mobile).
-- Nhiều dự án tập trung vào việc "tự động hóa" quy trình làm việc từ điện thoại đến máy tính (Phone Harness, ARTEMIS).
+- Sự bùng nổ của các framework điều phối đa tác nhân (CrewAI, PilotDeck, OpenBot).
+- Xu hướng "Agent-native": Các công cụ quản lý tác nhân (herdr, Ghostex, [[Radar — Môi trường & Công cụ Điều phối Coding Agent|Codync]]) giúp theo dõi, điều khiển và duy trì trạng thái làm việc của AI.
+- Tiêu chuẩn hóa khả năng của AI qua "Agent Skills" (agentskills.io) và giao thức MCP để kết nối AI với dữ liệu/công cụ thực tế.
+- Tập trung vào tính bảo mật và kiểm soát: Sandbox runtime (Anthropic), cơ chế phê duyệt trước khi hành động (Hallmark, GenOffice).
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ (chi tiết)|Hệ sinh thái AI Agent & Công cụ hỗ trợ — chi tiết]]
 
-## Nguồn (33)
+## Nguồn (45)
+- [[2026-10-26_radar_anthropicssandbox-runtime|anthropics/sandbox-runtime]] · [link](https://github.com/anthropics/sandbox-runtime)
+- [[2026-10-26_radar_firebasefirebase-tools|firebase/firebase-tools]] · [link](https://github.com/firebase/firebase-tools)
+- [[2026-10-26_radar_herdrdevherdr|herdrdev/herdr]] · [link](https://github.com/herdrdev/herdr)
+- [[2026-10-26_radar_crewAIInccrewAI|crewAIInc/crewAI]] · [link](https://github.com/crewAIInc/crewAI)
+- [[2026-10-26_radar_agentskillsagentskills|agentskills/agentskills]] · [link](https://github.com/agentskills/agentskills)
+- [[2026-10-26_radar_Nutlopehallmark|Nutlope/hallmark]] · [link](https://github.com/Nutlope/hallmark)
+- [[2026-10-25_radar_logto-iologto|logto-io/logto]] · [link](https://github.com/logto-io/logto)
+- [[2026-10-25_radar_liguobaods-harness-remote|liguobao/ds-harness-remote]] · [link](https://github.com/liguobao/ds-harness-remote)
+- [[2026-10-25_radar_Anil-matchaopen-duet|Anil-matcha/open-duet]] · [link](https://github.com/Anil-matcha/open-duet)
+- [[2026-10-24_radar_bowenliang123dsh-context|bowenliang123/dsh-context]] · [link](https://github.com/bowenliang123/dsh-context)
+- [[2026-10-24_radar_genspark-aigenoffice|genspark-ai/genoffice]] · [link](https://github.com/genspark-ai/genoffice)
+- [[2026-10-24_radar_CopilotKitOpenBot|CopilotKit/OpenBot]] · [link](https://github.com/CopilotKit/OpenBot)
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
 - [[2026-10-21_radar_trycompaicrm|trycompai/crm]] · [link](https://github.com/trycompai/crm)
 - [[2026-10-21_radar_croffasiaitsaplan|croffasia/itsaplan]] · [link](https://github.com/croffasia/itsaplan)
@@ -71,7 +74,6 @@ updated: '2026-10-23'
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]]
-- [[Radar — Hệ điều hành & Khung điều phối AI Agent]]
-- [[Radar — AI Agents & Công cụ hỗ trợ lập trình]]
-- [[Radar — Công cụ hỗ trợ AI Coding & Agent]]
+- [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển (chi tiết)]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]

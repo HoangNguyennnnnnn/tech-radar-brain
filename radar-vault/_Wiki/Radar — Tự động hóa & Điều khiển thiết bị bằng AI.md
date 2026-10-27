@@ -12,7 +12,7 @@ aliases:
 - Decepticon
 - PlxNative
 - LiteBox
-updated: '2026-10-23'
+updated: '2026-10-27'
 status: draft
 source_count: 10
 ---
@@ -44,6 +44,7 @@ source_count: 10
 - [[2026-10-12_radar_GLinnik21plx-native|GLinnik21/plx-native]] · [link](https://github.com/GLinnik21/plx-native)
 
 ## Liên quan
+- [[Radar — Công cụ điều khiển phần cứng & Robot]]
 - [[Radar — Công cụ phát triển & Tự động hóa (DevTools)]]
 - [[Radar — Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents)]]
 - [[Radar — AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số]]

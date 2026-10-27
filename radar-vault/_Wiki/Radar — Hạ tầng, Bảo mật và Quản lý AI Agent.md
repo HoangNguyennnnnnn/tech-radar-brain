@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ArcBox
 - SkillSpector
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: 2026-09-19
+updated: '2026-10-27'
 ---
 
 # Hạ tầng, Bảo mật và Quản lý AI Agent
@@ -51,6 +51,7 @@ updated: 2026-09-19
 - [[2026-09-01_radar_openinterpreteropeninterpreter|openinterpreter/openinterpreter]] · [link](https://github.com/openinterpreter/openinterpreter)
 
 ## Liên quan
+- [[Radar — Bảo mật & Kiểm soát AI Agent]]
 - [[Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent (chi tiết)]]
 - [[Radar — Môi trường thực thi & Tích hợp AI Agent an toàn (chi tiết)]]

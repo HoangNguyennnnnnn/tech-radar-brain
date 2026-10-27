@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenBot
 - Beav
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-25'
+updated: '2026-10-27'
 ---
 
 # Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent
@@ -48,6 +48,7 @@ updated: '2026-10-25'
 - [[2026-10-12_radar_Yeachan-Heooh-my-claudecode|Yeachan-Heo/oh-my-claudecode]] · [link](https://github.com/Yeachan-Heo/oh-my-claudecode)
 
 ## Liên quan
+- [[Radar — Tự động hóa & Công cụ hỗ trợ công việc]]
 - [[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành]]
 - [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent]]
 - [[Radar — Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent]]

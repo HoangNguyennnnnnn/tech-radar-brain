@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-30'
+updated: '2026-10-27'
 ---
 
 # Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên
@@ -50,6 +50,7 @@ updated: '2026-09-30'
 - [[2026-09-08_radar_coreyhaines31marketingskills|coreyhaines31/marketingskills]] · [link](https://github.com/coreyhaines31/marketingskills)
 
 ## Liên quan
+- [[Radar — Tài nguyên & Kiến thức cộng đồng]]
 - [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở]]
 - [[Radar — Tài nguyên học tập, Tuyển dụng & API cộng đồng (chi tiết)]]
 - [[Radar — Tài liệu, Thư viện và Tài nguyên Học tập Công nghệ (chi tiết)]]

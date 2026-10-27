@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-10-27
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2610.32087
+published: "Mon, 26 Oct 2026 00:00:00 -0400"
+---
+
+# Behaviour analysis for large language model-driven agents
+
+> Nguồn: https://arxiv.org/abs/2610.32087 · 📅 Mon, 26 Oct 2026 00:00:00 -0400
+
+arXiv:2610.32087v1 Announce Type: new 
+Abstract: Understanding language-agent behaviour requires learning how actions are organised across a trajectory and how this organisation relates to context and outcomes. We propose a general framework that connects data-driven behavioural discovery with analysis and experimental investigation. Categories developed from recorded activity define what is measured. Analyses preserve the behaviours' positions in the process and express their relationships as interpretable hypotheses. Statistical assessment and tests in held-out contexts examine the strength and scope of the evidence. Experiments, including prompt steering, then test how behaviour and outcomes change under deliberately varied conditions. A study of iterative self-reflection illustrates how discovery, dependency learning and prompt comparisons can inform one another. We develop this approach for trajectories of varying length, event order and agent roles, and identify advances in coding, analysis and experimentation needed to support its wider use.

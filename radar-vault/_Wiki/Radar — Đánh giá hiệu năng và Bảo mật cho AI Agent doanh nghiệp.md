@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - tau-bench
 - ADR
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-08-08'
+updated: '2026-10-27'
 ---
 
 # Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp
@@ -36,6 +36,7 @@ updated: '2026-08-08'
 - [[2026-08-06_radar_uberADR|uber/ADR]] · [link](https://github.com/uber/ADR)
 
 ## Liên quan
+- [[Radar — Bảo mật & Kiểm soát AI Agent]]
 - [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết)]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents) (chi tiết)]]

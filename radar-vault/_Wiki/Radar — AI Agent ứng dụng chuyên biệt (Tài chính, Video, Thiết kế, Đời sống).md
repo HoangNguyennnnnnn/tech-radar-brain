@@ -7,7 +7,7 @@ aliases:
 - UI Skills
 - GPT-Image-2
 source_count: 8
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

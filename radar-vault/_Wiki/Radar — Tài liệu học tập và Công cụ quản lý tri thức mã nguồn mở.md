@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Systems Programming
 - Kubernetes
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-04'
+updated: '2026-10-27'
 ---
 
 # Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở
@@ -42,6 +42,7 @@ updated: '2026-10-04'
 - [[2026-09-25_radar_westpoint-iomimik|westpoint-io/mimik]] · [link](https://github.com/westpoint-io/mimik)
 
 ## Liên quan
+- [[Radar — Tài nguyên & Kiến thức cộng đồng]]
 - [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]]
 - [[Radar — Tài nguyên Học tập và Phát triển Cộng đồng]]
 - [[Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa]]

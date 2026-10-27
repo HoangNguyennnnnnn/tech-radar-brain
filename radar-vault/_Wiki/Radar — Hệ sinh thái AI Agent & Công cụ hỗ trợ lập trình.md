@@ -16,7 +16,7 @@ aliases:
 - Git AI
 - Codex
 - Agentic CRM
-updated: '2026-10-24'
+updated: '2026-10-27'
 status: draft
 source_count: 42
 ---
@@ -81,6 +81,7 @@ source_count: 42
 - [[2026-09-03_radar_vitali87code-graph-rag|vitali87/code-graph-rag]] · [link](https://github.com/vitali87/code-graph-rag)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
 - [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]

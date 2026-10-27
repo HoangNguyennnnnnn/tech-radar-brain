@@ -1,5 +1,14 @@
 ---
-aliases: ["MCP", "Claude Code", "Memory", "Skill Management", "Governance", "Agentic Workflow", "OpenClaude", "oh-my-claudecode", "Codex"]
+aliases:
+- MCP
+- Claude Code
+- Memory
+- Skill Management
+- Governance
+- Agentic Workflow
+- OpenClaude
+- oh-my-claudecode
+- Codex
 source_count: 45
 status: draft
 tags:
@@ -8,7 +17,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-10-26'
+updated: '2026-10-27'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
@@ -17,10 +26,10 @@ updated: '2026-10-26'
 
 ## Điểm chính
 
-- Sự bùng nổ của các framework điều phối đa tác nhân (CrewAI, PilotDeck, OpenBot).
+- Sự bùng nổ của các framework điều phối đa tác nhân ([[Radar — Hệ sinh thái AI Agent & Công cụ điều phối|CrewAI]], PilotDeck, OpenBot).
 - Xu hướng "Agent-native": Các công cụ quản lý tác nhân (herdr, Ghostex, [[Radar — Môi trường & Công cụ Điều phối Coding Agent|Codync]]) giúp theo dõi, điều khiển và duy trì trạng thái làm việc của AI.
 - Tiêu chuẩn hóa khả năng của AI qua "Agent Skills" (agentskills.io) và giao thức MCP để kết nối AI với dữ liệu/công cụ thực tế.
-- Tập trung vào tính bảo mật và kiểm soát: Sandbox runtime (Anthropic), cơ chế phê duyệt trước khi hành động (Hallmark, GenOffice).
+- Tập trung vào tính bảo mật và kiểm soát: [[Radar — Bảo mật & Kiểm soát AI Agent|Sandbox runtime]] (Anthropic), cơ chế phê duyệt trước khi hành động (Hallmark, GenOffice).
 
 ## Chi tiết
 
@@ -74,6 +83,7 @@ updated: '2026-10-26'
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
 - [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển (chi tiết)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]

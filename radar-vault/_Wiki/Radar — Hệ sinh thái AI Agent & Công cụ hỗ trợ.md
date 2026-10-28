@@ -1,4 +1,10 @@
 ---
+type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
 aliases:
 - MCP
 - Claude Code
@@ -9,41 +15,46 @@ aliases:
 - OpenClaude
 - oh-my-claudecode
 - Codex
-source_count: 45
+- DeepSeek Harness
+updated: '2026-10-28'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
-type: note
-updated: '2026-10-27'
+source_count: 55
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
 
-> 📈 Xu hướng · 45 nguồn · 🗓 🔄 Cập nhật 2026-10-26
+> 📄 Thông tin · 55 nguồn · 🗓 🔄 Cập nhật 2026-10-28
 
 ## Điểm chính
 
-- Sự bùng nổ của các framework điều phối đa tác nhân ([[Radar — Hệ sinh thái AI Agent & Công cụ điều phối|CrewAI]], PilotDeck, OpenBot).
-- Xu hướng "Agent-native": Các công cụ quản lý tác nhân (herdr, Ghostex, [[Radar — Môi trường & Công cụ Điều phối Coding Agent|Codync]]) giúp theo dõi, điều khiển và duy trì trạng thái làm việc của AI.
-- Tiêu chuẩn hóa khả năng của AI qua "Agent Skills" (agentskills.io) và giao thức MCP để kết nối AI với dữ liệu/công cụ thực tế.
-- Tập trung vào tính bảo mật và kiểm soát: [[Radar — Bảo mật & Kiểm soát AI Agent|Sandbox runtime]] (Anthropic), cơ chế phê duyệt trước khi hành động (Hallmark, GenOffice).
+- Sự bùng nổ của các nền tảng "Agent-first" (hệ điều hành cho tác nhân AI) như OpenBot, PilotDeck, và Ghostex.
+- Xu hướng chuẩn hóa kỹ năng cho AI thông qua "Agent Skills" (SKILL.md) giúp các agent có thể chia sẻ và tái sử dụng quy trình làm việc.
+- Các công cụ quản lý tập trung (HarnessRouter, SMG, Otari) cho phép điều phối nhiều loại agent và mô hình qua một API duy nhất.
+- Chú trọng vào tính bền vững (persistence) và khả năng làm việc nhóm giữa các agent (multi-agent collaboration).
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ (chi tiết)|Hệ sinh thái AI Agent & Công cụ hỗ trợ — chi tiết]]
 
-## Nguồn (45)
-- [[2026-10-26_radar_anthropicssandbox-runtime|anthropics/sandbox-runtime]] · [link](https://github.com/anthropics/sandbox-runtime)
-- [[2026-10-26_radar_firebasefirebase-tools|firebase/firebase-tools]] · [link](https://github.com/firebase/firebase-tools)
-- [[2026-10-26_radar_herdrdevherdr|herdrdev/herdr]] · [link](https://github.com/herdrdev/herdr)
+## Nguồn (55)
+- [[2026-10-28_radar_nicobailonpi-subagents|nicobailon/pi-subagents]] · [link](https://github.com/nicobailon/pi-subagents)
+- [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
+- [[2026-10-28_radar_HarnessRouterharnessrouter|HarnessRouter/harnessrouter]] · [link](https://github.com/HarnessRouter/harnessrouter)
+- [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
+- [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
+- [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
+- [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
+- [[2026-10-27_radar_MoonshotAIkimi-code|MoonshotAI/kimi-code]] · [link](https://github.com/MoonshotAI/kimi-code)
+- [[2026-10-27_radar_JetBrainsthinkrail|JetBrains/thinkrail]] · [link](https://github.com/JetBrains/thinkrail)
 - [[2026-10-26_radar_crewAIInccrewAI|crewAIInc/crewAI]] · [link](https://github.com/crewAIInc/crewAI)
+- [[2026-10-26_radar_herdrdevherdr|herdrdev/herdr]] · [link](https://github.com/herdrdev/herdr)
+- [[2026-10-26_radar_basketikuninfinite-canvas|basketikun/infinite-canvas]] · [link](https://github.com/basketikun/infinite-canvas)
 - [[2026-10-26_radar_agentskillsagentskills|agentskills/agentskills]] · [link](https://github.com/agentskills/agentskills)
 - [[2026-10-26_radar_Nutlopehallmark|Nutlope/hallmark]] · [link](https://github.com/Nutlope/hallmark)
-- [[2026-10-25_radar_logto-iologto|logto-io/logto]] · [link](https://github.com/logto-io/logto)
 - [[2026-10-25_radar_liguobaods-harness-remote|liguobao/ds-harness-remote]] · [link](https://github.com/liguobao/ds-harness-remote)
+- [[2026-10-26_radar_anthropicssandbox-runtime|anthropics/sandbox-runtime]] · [link](https://github.com/anthropics/sandbox-runtime)
+- [[2026-10-26_radar_firebasefirebase-tools|firebase/firebase-tools]] · [link](https://github.com/firebase/firebase-tools)
+- [[2026-10-25_radar_logto-iologto|logto-io/logto]] · [link](https://github.com/logto-io/logto)
 - [[2026-10-25_radar_Anil-matchaopen-duet|Anil-matcha/open-duet]] · [link](https://github.com/Anil-matcha/open-duet)
 - [[2026-10-24_radar_bowenliang123dsh-context|bowenliang123/dsh-context]] · [link](https://github.com/bowenliang123/dsh-context)
 - [[2026-10-24_radar_genspark-aigenoffice|genspark-ai/genoffice]] · [link](https://github.com/genspark-ai/genoffice)
@@ -83,7 +94,6 @@ updated: '2026-10-27'
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
-- [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển (chi tiết)]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]

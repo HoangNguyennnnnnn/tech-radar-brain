@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 12
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-10-27
+updated: '2026-10-28'
 ---
 
 # Tự động hóa & Công cụ hỗ trợ công việc — Chi tiết
@@ -31,3 +31,6 @@ Các dự án này tập trung vào việc trao quyền cho người dùng tự 
 - [[2026-10-19_radar_ScrapeCreatorssocial-media-res|ScrapeCreators/social-media-research-skills]] · [link](https://github.com/ScrapeCreators/social-media-research-skills)
 - [[2026-10-18_radar_superdesigndevsuperdesign|superdesigndev/superdesign]] · [link](https://github.com/superdesigndev/superdesign)
 - [[2026-10-17_radar_dimthinkPriceAI|dimthink/PriceAI]] · [link](https://github.com/dimthink/PriceAI)
+
+## Liên quan
+- [[Radar — Hạ tầng & Công cụ phát triển (DevTools)]]

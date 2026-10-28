@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-26'
+updated: '2026-10-28'
 status: draft
 source_count: 13
 ---
@@ -40,4 +40,5 @@ Tổng hợp các công cụ tiện ích phần mềm đa nền tảng:
 - [[2026-10-15_radar_xtool-orgxtool|xtool-org/xtool]] · [link](https://github.com/xtool-org/xtool)
 
 ## Liên quan
+- [[Radar — Công cụ cá nhân & Tiện ích Desktop]]
 - [[Radar — Hệ điều hành & Tương tác người dùng]]

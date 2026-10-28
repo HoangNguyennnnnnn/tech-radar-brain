@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - PhotoSuite
 - MangoDisk
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-15'
+updated: '2026-10-28'
 ---
 
 # Ứng dụng & Tiện ích người dùng
@@ -47,6 +47,7 @@ updated: '2026-10-15'
 - [[2026-10-07_radar_linshenkxprompt-optimizer|linshenkx/prompt-optimizer]] · [link](https://github.com/linshenkx/prompt-optimizer)
 
 ## Liên quan
+- [[Radar — Công cụ cá nhân & Tiện ích Desktop]]
 - [[Radar — Ứng dụng và Tiện ích Cục bộ-Riêng tư]]
 - [[Radar — Tiện ích & Ứng dụng Chuyên dụng]]
 - [[Radar — Công cụ tiện ích & Hệ thống (chi tiết)]]

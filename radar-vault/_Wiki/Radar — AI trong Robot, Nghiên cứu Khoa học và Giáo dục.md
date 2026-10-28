@@ -11,7 +11,7 @@ aliases:
 - V3R1T4S
 - Marble Skill Taxonomy
 - LLM Course
-updated: '2026-10-24'
+updated: '2026-10-28'
 status: draft
 source_count: 5
 ---
@@ -39,6 +39,7 @@ source_count: 5
 - [[2026-10-18_radar_elder-pliniusV3R1T4S|elder-plinius/V3R1T4S]] · [link](https://github.com/elder-plinius/V3R1T4S)
 
 ## Liên quan
+- [[Radar — Nghiên cứu & Dữ liệu đặc thù]]
 - [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]
 - [[Radar — Giáo dục, Nghiên cứu & Công cụ chuyên biệt]]
 - [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở (chi tiết)]]

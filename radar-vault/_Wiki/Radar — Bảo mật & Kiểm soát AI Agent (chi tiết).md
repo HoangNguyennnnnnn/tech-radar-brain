@@ -16,7 +16,7 @@ updated: 2026-10-27
 
 ## Tổng hợp đầy đủ
 
-Khi [[AI Agent]] ngày càng có quyền truy cập sâu vào hệ thống, vấn đề bảo mật trở nên cấp thiết. **[[Radar — Bảo mật & Kiểm soát AI Agent|Sandbox Runtime]]** của Anthropic cho phép thực thi các tiến trình của Agent trong môi trường bị cô lập, ngăn chặn việc truy cập trái phép vào tệp tin nhạy cảm. **Hallmark** giải quyết vấn đề chất lượng bằng cách kiểm soát các tiêu chuẩn thiết kế, đảm bảo đầu ra của Agent đạt chuẩn thẩm mỹ. Ngoài ra, các Gateway như **Shepherd Model Gateway (SMG)** và **Otari** cung cấp lớp bảo vệ cho doanh nghiệp, giúp quản lý tập trung các khóa API, ngân sách và giám sát hành vi của Agent trước khi chúng tương tác với các mô hình bên ngoài.
+Khi [[AI Agent]] ngày càng có quyền truy cập sâu vào hệ thống, vấn đề bảo mật trở nên cấp thiết. **[[Radar — Bảo mật & Kiểm soát AI Agent|Sandbox Runtime]]** của Anthropic cho phép thực thi các tiến trình của Agent trong môi trường bị cô lập, ngăn chặn việc truy cập trái phép vào tệp tin nhạy cảm. **[[Radar — Bảo mật & Kiểm soát AI Agent|Hallmark]]** giải quyết vấn đề chất lượng bằng cách kiểm soát các tiêu chuẩn thiết kế, đảm bảo đầu ra của Agent đạt chuẩn thẩm mỹ. Ngoài ra, các Gateway như **Shepherd Model Gateway (SMG)** và **Otari** cung cấp lớp bảo vệ cho doanh nghiệp, giúp quản lý tập trung các khóa API, ngân sách và giám sát hành vi của Agent trước khi chúng tương tác với các mô hình bên ngoài.
 
 ## Nguồn (5)
 - [[2026-10-26_radar_anthropicssandbox-runtime|anthropics/sandbox-runtime]] · [link](https://github.com/anthropics/sandbox-runtime)

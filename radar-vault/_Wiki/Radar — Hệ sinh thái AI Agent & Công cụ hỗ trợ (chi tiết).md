@@ -1,52 +1,66 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-10-26
+source_count: 55
 status: draft
-source_count: 45
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-10-28
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]] · 45 nguồn · 🗓 2026-10-26
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]] · 55 nguồn · 🗓 2026-10-28
 
 ## Tổng hợp đầy đủ
 
 # BẢN TỔNG HỢP TIN CÔNG NGHỆ: AI AGENT & HỆ SINH THÁI LÀM VIỆC
 
-Các dự án trong danh sách này tập trung vào việc biến AI từ một chatbot đơn thuần thành các "nhân viên số", "đồng nghiệp" hoặc "thành viên" trong nhóm làm việc có khả năng thực thi công việc thực tế và có vai trò cụ thể. Các nền tảng này định nghĩa lại cách con người tương tác với AI, chuyển dịch từ các khung chat đơn lẻ sang các hệ thống vận hành (Agent OS) có khả năng truy cập tệp tin, thực thi lệnh Bash và quản lý dự án.
+Các dự án trong danh sách này tập trung vào việc biến AI từ một chatbot đơn thuần thành các "nhân viên số", "đồng nghiệp" hoặc "thành viên" trong nhóm làm việc có khả năng thực thi công việc thực tế và có vai trò cụ thể. Các nền tảng này định nghĩa lại cách con người tương tác với AI, chuyển dịch từ các khung chat đơn lẻ sang các hệ thống vận hành (Agent OS) và không gian làm việc (workspace) có khả năng truy cập tệp tin, ghi nhớ, thực thi lệnh Bash, quản lý dự án và đảm nhận các tác vụ dài hạn.
 
 *   **Quản lý bộ nhớ, kỹ năng và môi trường làm việc (Workspace & Terminal):**
-    *   **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenViking]]** và **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenSpace]]**: Cung cấp lớp quản lý bộ nhớ và kỹ năng, cho phép Agent tự học và tiến hóa qua từng tác vụ.
-    *   *Itsaplan* và **[[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]]**: Cung cấp môi trường quản lý dự án nơi AI có quyền hạn và vai trò cụ thể trong nhóm làm việc; cho phép AI truy cập tệp tin và thực thi lệnh.
+    *   **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenViking]]**, **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenSpace]]**, **[[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM|dsh-context]]** và **[[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|obsidian]]-second-brain**: Cung cấp lớp quản lý ngữ cảnh, bộ nhớ dài hạn và kỹ năng, cho phép Agent tự học, tiến hóa qua từng tác vụ và cùng truy cập vào một kho tri thức chung.
+    *   *Itsaplan*, **[[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]]**, **Ghostex** và *OpenBot*: Cung cấp môi trường workspace native và quản lý dự án, nơi AI có quyền hạn, vai trò cụ thể trong nhóm làm việc; hỗ trợ ghi nhớ, quản lý tệp tin, thực thi lệnh Bash và đảm nhận các tác vụ dài hạn.
     *   **herdr**: Công cụ quản lý terminal chuyên biệt cho agent.
-    *   **Ghostex**: Nền tảng workspace native dành riêng cho agent.
     *   **Cindy** và **LibreChat**: Các nền tảng cung cấp môi trường vận hành (Agent OS) cho phép AI tương tác sâu với hệ thống.
 
-*   **Điều phối, kết nối và hệ thần kinh cho Agent:**
-    *   **[[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]]** và **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AG Kit]]**: Đóng vai trò là "hệ thần kinh" điều phối các swarm (bầy) Agent làm việc song song.
+*   **Điều phối, kết nối và hạ tầng cho Agent:**
+    *   **[[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]]**, **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AG Kit]]**, *HarnessRouter*, *[[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)|SMG]]* (Shepherd Model Gateway) và *Otari*: Đóng vai trò là lớp hạ tầng và "hệ thần kinh" điều phối các swarm (bầy) Agent làm việc song song, hỗ trợ kết nối nhiều mô hình và hạ tầng agent.
     *   *[[Radar — Môi trường & Công cụ Điều phối Coding Agent|Codync]]* và *OpenClaude*: Cho phép người dùng kết nối nhiều loại agent (Claude, Codex, Gemini, Grok) vào một giao diện thống nhất, hỗ trợ làm việc trên nhiều thiết bị.
     *   **Claude Code**, **Cursor**, và **Codex**: Các agent và công cụ chuyên biệt được tích hợp sâu vào quy trình làm việc để thực hiện các tác vụ lập trình.
     *   **Phone Harness** và **ARTEMIS**: Giải pháp cho phép agent điều khiển thiết bị di động ngoại vi (Android/iOS) để thực hiện các tác vụ thực tế.
     *   **nao** và **Decepticon**: Các agent thực hiện tác vụ chuyên biệt như phân tích dữ liệu (nao) và hacking (Decepticon).
 
-*   **Tối ưu hóa, quản trị và tiêu chuẩn kết nối:**
+*   **Tiêu chuẩn hóa, tối ưu hóa và quản trị:**
+    *   **Tiêu chuẩn hóa kỹ năng (Agent Skills):** Các dự án như *Agent Skills* (agentskills.io) và *Skill Recorder* của Microsoft đang tạo ra một ngôn ngữ chung để "dạy" AI các quy trình cụ thể, áp dụng trong nhiều lĩnh vực như thiết kế (Huashu Design, Hallmark), nghiên cứu mạng xã hội (ScrapeCreators) và tác vụ văn phòng (GenOffice).
+    *   **Tiêu chuẩn MCP (Model Context Protocol):** Trở thành tiêu chuẩn kết nối cốt lõi (được hỗ trợ bởi các hạ tầng như HarnessRouter, SMG, Otari), cho phép các mô hình LLM/agent truy cập an toàn vào dữ liệu cục bộ, cơ sở dữ liệu (Firebase, Medusa), công cụ lập trình, hệ thống tệp tin và ứng dụng văn phòng (GenOffice) để thực hiện tác vụ chuyên biệt.
     *   Tối ưu hóa token (như **jCodeMunch**): Trở thành ưu tiên hàng đầu để [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|triển khai AI trong doanh nghiệp]].
     *   Khung quản trị ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Governance]]): Đảm bảo Agent không thực hiện các lệnh nguy hiểm (như xóa file hệ thống).
-    *   **Tiêu chuẩn MCP (Model Context Protocol)**: Trở thành tiêu chuẩn kết nối cốt lõi cho phép các mô hình LLM/agent truy cập an toàn vào dữ liệu cục bộ, cơ sở dữ liệu (Firebase, Medusa), công cụ lập trình, hệ thống tệp tin và các ứng dụng văn phòng (GenOffice) để thực hiện tác vụ chuyên biệt.
 
 *   **Xu hướng triển khai:**
     *   **Tự lưu trữ (Self-hosted)**: Xu hướng chung nhằm đảm bảo quyền riêng tư dữ liệu và kiểm soát chi phí vận hành cho các hệ thống [[AI Agent]].
 
-## Nguồn (45)
-- [[2026-10-26_radar_anthropicssandbox-runtime|anthropics/sandbox-runtime]] · [link](https://github.com/anthropics/sandbox-runtime)
-- [[2026-10-26_radar_firebasefirebase-tools|firebase/firebase-tools]] · [link](https://github.com/firebase/firebase-tools)
-- [[2026-10-26_radar_herdrdevherdr|herdrdev/herdr]] · [link](https://github.com/herdrdev/herdr)
+## Nguồn (55)
+- [[2026-10-28_radar_nicobailonpi-subagents|nicobailon/pi-subagents]] · [link](https://github.com/nicobailon/pi-subagents)
+- [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
+- [[2026-10-28_radar_HarnessRouterharnessrouter|HarnessRouter/harnessrouter]] · [link](https://github.com/HarnessRouter/harnessrouter)
+- [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
+- [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
+- [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
+- [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
+- [[2026-10-27_radar_MoonshotAIkimi-code|MoonshotAI/kimi-code]] · [link](https://github.com/MoonshotAI/kimi-code)
+- [[2026-10-27_radar_JetBrainsthinkrail|JetBrains/thinkrail]] · [link](https://github.com/JetBrains/thinkrail)
 - [[2026-10-26_radar_crewAIInccrewAI|crewAIInc/crewAI]] · [link](https://github.com/crewAIInc/crewAI)
+- [[2026-10-26_radar_herdrdevherdr|herdrdev/herdr]] · [link](https://github.com/herdrdev/herdr)
+- [[2026-10-26_radar_basketikuninfinite-canvas|basketikun/infinite-canvas]] · [link](https://github.com/basketikun/infinite-canvas)
 - [[2026-10-26_radar_agentskillsagentskills|agentskills/agentskills]] · [link](https://github.com/agentskills/agentskills)
 - [[2026-10-26_radar_Nutlopehallmark|Nutlope/hallmark]] · [link](https://github.com/Nutlope/hallmark)
-- [[2026-10-25_radar_logto-iologto|logto-io/logto]] · [link](https://github.com/logto-io/logto)
 - [[2026-10-25_radar_liguobaods-harness-remote|liguobao/ds-harness-remote]] · [link](https://github.com/liguobao/ds-harness-remote)
+- [[2026-10-26_radar_anthropicssandbox-runtime|anthropics/sandbox-runtime]] · [link](https://github.com/anthropics/sandbox-runtime)
+- [[2026-10-26_radar_firebasefirebase-tools|firebase/firebase-tools]] · [link](https://github.com/firebase/firebase-tools)
+- [[2026-10-25_radar_logto-iologto|logto-io/logto]] · [link](https://github.com/logto-io/logto)
 - [[2026-10-25_radar_Anil-matchaopen-duet|Anil-matcha/open-duet]] · [link](https://github.com/Anil-matcha/open-duet)
 - [[2026-10-24_radar_bowenliang123dsh-context|bowenliang123/dsh-context]] · [link](https://github.com/bowenliang123/dsh-context)
 - [[2026-10-24_radar_genspark-aigenoffice|genspark-ai/genoffice]] · [link](https://github.com/genspark-ai/genoffice)

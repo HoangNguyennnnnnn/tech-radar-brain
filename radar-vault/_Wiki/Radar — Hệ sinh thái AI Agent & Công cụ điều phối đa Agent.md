@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codex
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-25'
+updated: '2026-10-28'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ điều phối đa Agent
@@ -43,6 +43,7 @@ updated: '2026-09-25'
 - [[2026-08-11_radar_garrytangbrain|garrytan/gbrain]] · [link](https://github.com/garrytan/gbrain)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)]]
 - [[Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ]]
 - [[Radar — Hệ sinh thái và Framework phát triển AI Agent]]

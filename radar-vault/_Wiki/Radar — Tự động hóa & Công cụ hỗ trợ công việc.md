@@ -12,7 +12,7 @@ aliases:
 - Beav
 - PriceAI
 - Infinite Canvas
-updated: '2026-10-27'
+updated: '2026-10-28'
 status: draft
 source_count: 12
 ---
@@ -46,6 +46,7 @@ source_count: 12
 - [[2026-10-17_radar_dimthinkPriceAI|dimthink/PriceAI]] · [link](https://github.com/dimthink/PriceAI)
 
 ## Liên quan
+- [[Radar — Hạ tầng & Công cụ phát triển (DevTools)]]
 - [[Radar — Quản lý nội dung & Tự động hóa truyền thông]]
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &]]
 - [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-10-26
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-10-28'
 status: draft
 source_count: 14
 ---
@@ -29,3 +33,6 @@ Cộng đồng phát triển đang chuyển dịch mạnh mẽ sang các công c
 - [[2026-10-21_radar_withmarbleappos-taxonomy|withmarbleapp/os-taxonomy]] · [link](https://github.com/withmarbleapp/os-taxonomy)
 - [[2026-10-17_radar_microsoftplaywright|microsoft/playwright]] · [link](https://github.com/microsoft/playwright)
 - [[2026-10-17_radar_Crosstalk-Solutionsunifi-toolk|Crosstalk-Solutions/unifi-toolkit]] · [link](https://github.com/Crosstalk-Solutions/unifi-toolkit)
+
+## Liên quan
+- [[Radar — Hạ tầng & Công cụ phát triển (DevTools)]]

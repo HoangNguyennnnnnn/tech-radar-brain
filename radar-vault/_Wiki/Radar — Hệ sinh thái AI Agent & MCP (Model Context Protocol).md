@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - MCP
 - Claude Code
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-09-19
+updated: '2026-10-28'
 ---
 
 # Hệ sinh thái AI Agent & MCP (Model Context Protocol)
@@ -114,6 +114,7 @@ updated: 2026-09-19
 - [[2026-08-02_radar_TencentCloudTencentDB-Agent-Me|TencentCloud/TencentDB-Agent-Memory]] · [link](https://github.com/TencentCloud/TencentDB-Agent-Memory)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent]]
 - [[Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent]]

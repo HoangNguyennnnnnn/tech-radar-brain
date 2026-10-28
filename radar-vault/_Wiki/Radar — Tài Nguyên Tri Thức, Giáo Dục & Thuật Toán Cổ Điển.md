@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Ziwei Doushu", "Marble Skill Taxonomy", "LLM Course", "Maxime Labonne"]
-updated: 2026-10-25
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Ziwei Doushu
+- Marble Skill Taxonomy
+- LLM Course
+- Maxime Labonne
+updated: '2026-10-28'
 status: draft
 source_count: 3
 ---
@@ -25,3 +33,6 @@ source_count: 3
 - [[2026-10-25_radar_Renhuai123ziwei-doushu|Renhuai123/ziwei-doushu]] · [link](https://github.com/Renhuai123/ziwei-doushu)
 - [[2026-10-21_radar_withmarbleappos-taxonomy|withmarbleapp/os-taxonomy]] · [link](https://github.com/withmarbleapp/os-taxonomy)
 - [[2026-10-20_radar_mlabonnellm-course|mlabonne/llm-course]] · [link](https://github.com/mlabonne/llm-course)
+
+## Liên quan
+- [[Radar — Nghiên cứu & Dữ liệu đặc thù]]

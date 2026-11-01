@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-10-25
+updated: '2026-11-01'
 ---
 
 # Tài Nguyên Tri Thức, Giáo Dục & Thuật Toán Cổ Điển — Chi tiết
@@ -25,3 +25,6 @@ Hệ thống hóa tri thức từ giáo dục hiện đại đến thuật toán
 - [[2026-10-25_radar_Renhuai123ziwei-doushu|Renhuai123/ziwei-doushu]] · [link](https://github.com/Renhuai123/ziwei-doushu)
 - [[2026-10-21_radar_withmarbleappos-taxonomy|withmarbleapp/os-taxonomy]] · [link](https://github.com/withmarbleapp/os-taxonomy)
 - [[2026-10-20_radar_mlabonnellm-course|mlabonne/llm-course]] · [link](https://github.com/mlabonne/llm-course)
+
+## Liên quan
+- [[Radar — Phần mềm Chiêm tinh Mã nguồn mở]]

@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-10-09'
+updated: '2026-11-01'
 ---
 
 # Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống — Chi tiết
@@ -48,4 +48,5 @@ updated: '2026-10-09'
 - [[2026-09-29_radar_Gimanhtaskview-community|Gimanh/taskview-community]] · [link](https://github.com/Gimanh/taskview-community)
 
 ## Liên quan
+- [[Radar — Hệ thống Email Tự lưu trữ]]
 - [[Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - RAGFlow
 - OpenKB
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-19'
+updated: '2026-11-01'
 ---
 
 # Quản lý Tri thức Cá nhân & RAG Thế hệ Mới
@@ -41,6 +41,7 @@ updated: '2026-09-19'
 - [[2026-08-11_radar_garrytangbrain|garrytan/gbrain]] · [link](https://github.com/garrytan/gbrain)
 
 ## Liên quan
+- [[Radar — Quản lý Kiến thức và Dữ liệu Cá nhân]]
 - [[Radar — Quản lý tri thức, RAG & Semantic Layer]]
 - [[Radar — Quản lý tri thức & Công nghệ RAG thế hệ mới]]
 - [[Radar — Bộ nhớ dài hạn và Hệ thống quản lý tri thức cho AI (chi tiết)]]

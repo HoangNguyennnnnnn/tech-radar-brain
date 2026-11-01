@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-10-25
+updated: '2026-11-01'
 ---
 
 # AI Ứng Dụng: Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học — Chi tiết
@@ -31,3 +31,7 @@ updated: 2026-10-25
 - [[2026-10-18_radar_elder-pliniusV3R1T4S|elder-plinius/V3R1T4S]] · [link](https://github.com/elder-plinius/V3R1T4S)
 - [[2026-10-17_radar_SegFault42HeliosGen|SegFault42/HeliosGen]] · [link](https://github.com/SegFault42/HeliosGen)
 - [[2026-10-13_radar_CopilotKitOpenIntelligentUI|CopilotKit/OpenIntelligentUI]] · [link](https://github.com/CopilotKit/OpenIntelligentUI)
+
+## Liên quan
+- [[Radar — AI Hỗ trợ Công việc Chuyên môn]]
+- [[Radar — AI Tạo Nội dung và Thiết kế]]

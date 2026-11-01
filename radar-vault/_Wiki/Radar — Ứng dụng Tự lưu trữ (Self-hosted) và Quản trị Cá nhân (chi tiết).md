@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-10-11'
+updated: '2026-11-01'
 ---
 
 # Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân — Chi tiết
@@ -28,4 +28,5 @@ Trào lưu "[[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản t
 - [[2026-10-02_radar_homarr-labshomarr|homarr-labs/homarr]] · [link](https://github.com/homarr-labs/homarr)
 
 ## Liên quan
+- [[Radar — Hệ thống Email Tự lưu trữ]]
 - [[Radar — Giải pháp Tự Host (Self-Hosted), Truyền thông và Quản lý Doanh nghiệp]]

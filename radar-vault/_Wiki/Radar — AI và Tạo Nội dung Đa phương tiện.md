@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Image-to-3D
 - Digital Human
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-19'
+updated: '2026-11-01'
 ---
 
 # AI và Tạo Nội dung Đa phương tiện
@@ -35,6 +35,7 @@ updated: '2026-09-19'
 - [[2026-09-04_radar_hacksiderDeep-Live-Cam|hacksider/Deep-Live-Cam]] · [link](https://github.com/hacksider/Deep-Live-Cam)
 
 ## Liên quan
+- [[Radar — AI Tạo Nội dung và Thiết kế]]
 - [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện]]
 - [[Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp (chi tiết)]]
 - [[Radar — Xử lý và Sáng tạo Nội dung Đa phương tiện bằng AI (chi tiết)]]

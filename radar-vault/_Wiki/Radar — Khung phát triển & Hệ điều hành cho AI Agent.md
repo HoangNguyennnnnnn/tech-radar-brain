@@ -7,7 +7,7 @@ aliases:
 - Agenta
 - Tutti
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

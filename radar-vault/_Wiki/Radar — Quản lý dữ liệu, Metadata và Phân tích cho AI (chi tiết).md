@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-08-22'
+updated: '2026-11-01'
 ---
 
 # Quản lý dữ liệu, Metadata và Phân tích cho AI — Chi tiết
@@ -31,6 +31,8 @@ updated: '2026-08-22'
 - [[2026-07-27_radar_apachesuperset|apache/superset]] · [link](https://github.com/apache/superset)
 
 ## Liên quan
+- [[Radar — Hệ thống Quản lý và Phân tích Dữ liệu]]
+- [[Radar — Quản lý Kiến thức và Dữ liệu Cá nhân]]
 - [[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent]]
 - [[Radar — Trích xuất tài liệu, RAG và Quản trị tri thức doanh nghiệp bằng AI]]
 - [[Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer)]]

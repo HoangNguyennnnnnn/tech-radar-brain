@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-09'
+updated: '2026-11-01'
 ---
 
 # Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)
@@ -43,6 +43,7 @@ updated: '2026-10-09'
 - [[2026-08-25_radar_trayceraitraycer|traycerai/traycer]] · [link](https://github.com/traycerai/traycer)
 
 ## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
 - [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — Nền tảng và Framework Phát triển AI Agent]]

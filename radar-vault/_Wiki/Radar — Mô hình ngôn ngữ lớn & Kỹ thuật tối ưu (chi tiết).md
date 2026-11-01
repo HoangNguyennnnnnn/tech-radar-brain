@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-08-31
-status: draft
 source_count: 4
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-08-31
 ---
 
 # Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu — Chi tiết

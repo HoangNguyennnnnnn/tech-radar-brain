@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - DeskcommCRM
 - CloddsBot
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-14'
+updated: '2026-11-01'
 ---
 
 # AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)
@@ -35,6 +35,7 @@ updated: '2026-09-14'
 - [[2026-09-12_radar_alsk1992CloddsBot|alsk1992/CloddsBot]] · [link](https://github.com/alsk1992/CloddsBot)
 
 ## Liên quan
+- [[Radar — AI Hỗ trợ Công việc Chuyên môn]]
 - [[Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt (chi tiết)]]

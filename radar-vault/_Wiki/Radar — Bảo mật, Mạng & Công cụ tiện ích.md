@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - DPI Bypass
 - Mesh Network
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-09-16'
+updated: '2026-11-01'
 ---
 
 # Bảo mật, Mạng & Công cụ tiện ích
@@ -36,6 +36,7 @@ updated: '2026-09-16'
 - [[2026-07-28_radar_permissionlesstechbitchat-andr|permissionlesstech/bitchat-android]] · [link](https://github.com/permissionlesstech/bitchat-android)
 
 ## Liên quan
+- [[Radar — Bảo mật, Quyền riêng tư và Mạng]]
 - [[Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng]]
 - [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối]]
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng]]

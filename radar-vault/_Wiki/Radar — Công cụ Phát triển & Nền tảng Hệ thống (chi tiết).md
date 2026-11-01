@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-10-15'
+updated: '2026-11-01'
 status: draft
 source_count: 8
 ---
@@ -51,4 +51,5 @@ Lĩnh vực phát triển phần mềm tiếp tục chứng kiến sự ra đờ
 - [[2026-10-05_radar_samwhosungbenilla|samwhosung/benilla]] · [link](https://github.com/samwhosung/benilla)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển và Triển khai Ứng dụng]]
 - [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]

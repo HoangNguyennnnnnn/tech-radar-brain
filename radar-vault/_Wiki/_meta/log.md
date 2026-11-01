@@ -4733,3 +4733,59 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1014 gray
 
 ## [2026-10-28] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-01] radar | 16 note
+→ mode=llm · 1 cập nhật · 45 archived
+
+## [2026-11-01] evolve | Radar — Nền tảng và Công cụ Phát triển AI Agent
+→ nối Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent, Radar — Khung phát triển và Giao thức kết nối AI Agent (chi tiết), Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)
+
+## [2026-11-01] evolve | Radar — Bảo mật, Quyền riêng tư và Mạng
+→ nối Radar — Bảo mật, Mạng & Công cụ tiện ích (chi tiết), Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa (chi tiết), Radar — Bảo mật, Mạng & Công cụ tiện ích
+
+## [2026-11-01] evolve | Radar — AI Tạo Nội dung và Thiết kế
+→ nối Radar — AI Hỗ trợ Công việc Chuyên môn, Radar — AI Ứng Dụng- Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học (chi tiết), Radar — AI và Tạo Nội dung Đa phương tiện
+
+## [2026-11-01] evolve | Radar — Quản lý Kiến thức và Dữ liệu Cá nhân
+→ nối Radar — Hệ thống Quản lý và Phân tích Dữ liệu, Radar — Quản lý Tri thức Cá nhân & RAG Thế hệ Mới, Radar — Quản lý dữ liệu, Metadata và Phân tích cho AI (chi tiết)
+
+## [2026-11-01] evolve | Radar — Công cụ Phát triển và Triển khai Ứng dụng
+→ nối Radar — Công cụ Lập trình và Hạ tầng Hệ thống (chi tiết), Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích (chi tiết), Radar — Công cụ Phát triển & Nền tảng Hệ thống (chi tiết)
+
+## [2026-11-01] evolve | Radar — AI Hỗ trợ Công việc Chuyên môn
+→ nối Radar — AI Ứng Dụng- Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học (chi tiết), Radar — Công cụ và Nền tảng AI Chuyên biệt, Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)
+
+## [2026-11-01] evolve | Radar — Tùy chỉnh và Mở rộng Khả năng AI
+→ nối Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ
+
+## [2026-11-01] evolve | Radar — Trải nghiệm Người dùng và Giao diện
+→ nối Radar — Hệ điều hành & Tương tác người dùng, Radar — Bảo mật, Quyền riêng tư và Mạng, Radar — Trải nghiệm Người dùng & Dự án Độc đáo
+
+## [2026-11-01] evolve | Radar — Công cụ và Nền tảng AI Chuyên biệt
+→ nối Radar — AI Tạo Nội dung và Thiết kế, Radar — Công cụ Sáng tạo, Thiết kế & Tiện ích Media hỗ trợ bởi AI (chi tiết), Radar — Phần mềm Chiêm tinh Mã nguồn mở
+
+## [2026-11-01] evolve | Radar — Mạng và Truy cập Từ xa
+→ nối Radar — Bảo mật, Quyền riêng tư và Mạng
+
+## [2026-11-01] evolve | Radar — Ngôn ngữ Lập trình và Biên dịch
+→ nối Radar — Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức (chi tiết), Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn mở
+
+## [2026-11-01] evolve | Radar — Hệ thống Quản lý và Phân tích Dữ liệu
+→ nối Radar — Quản lý dữ liệu, Metadata và Phân tích cho AI (chi tiết), Radar — Trải nghiệm Người dùng và Giao diện
+
+## [2026-11-01] evolve | Radar — Cơ sở dữ liệu Đồ thị và Ontology
+→ nối Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp (chi tiết), Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp, Radar — Kiến Trúc GraphRAG, Quản Lý Tri Thức & Phân Tích Dữ Liệu
+
+## [2026-11-01] evolve | Radar — Hệ thống Email Tự lưu trữ
+→ nối Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống (chi tiết), Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân (chi tiết)
+
+## [2026-11-01] evolve | Radar — Phần mềm Chiêm tinh Mã nguồn mở
+→ nối Radar — Tài Nguyên Tri Thức, Giáo Dục & Thuật Toán Cổ Điển (chi tiết)
+
+## [2026-11-01] evolve | Radar — Công cụ Chỉnh sửa Video-Audio Lossless
+→ nối Radar — Trình xử lý Đa phương tiện, Media Server và Generative UI (chi tiết)
+
+## [2026-11-01] link | 35 link / 30 trang
+→ cascade T0/T1 · 1031 gray
+
+## [2026-11-01] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

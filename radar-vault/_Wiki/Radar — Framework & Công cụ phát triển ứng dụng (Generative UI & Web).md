@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - OpenUI
 - Dioxus
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-13'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-10-13'
 
 - Sự chuyển dịch sang "Generative UI": giao diện được tạo và render trực tiếp từ luồng dữ liệu của AI (OpenUI).
 - Các framework đa nền tảng (Dioxus, Expo) tiếp tục thống trị việc xây dựng ứng dụng web/mobile từ một codebase duy nhất.
-- Công cụ hỗ trợ thiết kế ontology (Ontology Playground) giúp trực quan hóa dữ liệu phức tạp mà không cần backend.
+- Công cụ hỗ trợ thiết kế [[Radar — Cơ sở dữ liệu Đồ thị và Ontology|ontology]] (Ontology Playground) giúp trực quan hóa dữ liệu phức tạp mà không cần backend.
 
 ## Chi tiết
 

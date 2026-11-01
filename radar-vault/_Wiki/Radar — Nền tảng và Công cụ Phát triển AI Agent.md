@@ -10,34 +10,48 @@ aliases:
 - Nango
 - Open Source
 - Pydantic AI
-source_count: 58
+source_count: 73
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-10-15'
+updated: '2026-11-01'
 ---
 
 # Nền tảng và Công cụ Phát triển AI Agent
 
-> 📄 Thông tin · 58 nguồn · 🗓 🔄 Cập nhật 2026-10-15
+> 📈 Xu hướng · 73 nguồn · 🗓 🔄 Cập nhật 2026-11-01
 
 ## Điểm chính
 
-- Nhiều nền tảng và [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] mới giúp phát triển, triển khai và [[Radar — Chính sách và Quản lý AI|quản lý AI]] Agent.
-- Hỗ trợ đa dạng mô hình (cloud/local) và tích hợp sâu vào quy trình làm việc của nhà phát triển.
-- Tập trung vào khả năng tự động hóa tác vụ, quản lý kiến thức, kiểm thử và tối ưu hóa mã nguồn.
-- Các "Agent Skill" chuyên biệt giúp AI thực hiện các tác vụ phức tạp hơn (ví dụ: SwiftUI, video sản phẩm, reverse engineering).
-- Tích hợp với các môi trường phát triển phổ biến như [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]], Claude Code, Codex.
+- Nhiều dự án tập trung vào việc tạo ra các nền tảng, framework và công cụ để phát triển, triển khai và [[Radar — Chính sách và Quản lý AI|quản lý AI]] Agent.
+- Các công cụ này hỗ trợ nhiều loại mô hình AI (Claude Code, Codex, Gemini, Grok, Mistral, Qwen, Llama, Gemma) và cung cấp các tính năng như giao diện dòng lệnh (CLI), tích hợp với các dịch vụ khác, quản lý phiên làm việc, và khả năng cộng tác giữa các agent.
+- Xu hướng phát triển các giải pháp "local-first" (chạy cục bộ) và mã nguồn mở ngày càng rõ nét, nhấn mạnh quyền riêng tư và khả năng tùy chỉnh.
+- Khái niệm "Agent Skills" (kỹ năng agent) đang trở nên phổ biến, cho phép mở rộng khả năng của [[AI Agent]] một cách có cấu trúc.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nền tảng và Công cụ Phát triển AI Agent (chi tiết)|Nền tảng và Công cụ Phát triển AI Agent — chi tiết]]
 
-## Nguồn (58)
+## Nguồn (73)
+- [[2026-11-01_radar_janhqjan|janhq/jan]] · [link](https://github.com/janhq/jan)
+- [[2026-11-01_radar_daeuniversehonk|daeuniverse/honk]] · [link](https://github.com/daeuniverse/honk)
+- [[2026-11-01_radar_nyakangnyaterm|nyakang/nyaterm]] · [link](https://github.com/nyakang/nyaterm)
+- [[2026-11-01_radar_ethanplusaiharvey|ethanplusai/harvey]] · [link](https://github.com/ethanplusai/harvey)
+- [[2026-11-01_radar_kirodotdevKiroCrew|kirodotdev/KiroCrew]] · [link](https://github.com/kirodotdev/KiroCrew)
+- [[2026-11-01_radar_togg53192-cmdjailbreaks|togg53192-cmd/jailbreaks]] · [link](https://github.com/togg53192-cmd/jailbreaks)
+- [[2026-11-01_radar_exposkills|expo/skills]] · [link](https://github.com/expo/skills)
+- [[2026-11-01_radar_milind-soniOpenMausBot|milind-soni/OpenMausBot]] · [link](https://github.com/milind-soni/OpenMausBot)
+- [[2026-10-28_radar_nicobailonpi-subagents|nicobailon/pi-subagents]] · [link](https://github.com/nicobailon/pi-subagents)
+- [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
+- [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
+- [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
+- [[2026-10-28_radar_homeassistant-aiha-mcp|homeassistant-ai/ha-mcp]] · [link](https://github.com/homeassistant-ai/ha-mcp)
+- [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
+- [[2026-10-28_radar_HarnessRouterharnessrouter|HarnessRouter/harnessrouter]] · [link](https://github.com/HarnessRouter/harnessrouter)
 - [[2026-10-15_radar_Twigpineopenclaude|Twigpine/openclaude]] · [link](https://github.com/Twigpine/openclaude)
 - [[2026-10-15_radar_supabaseagent-skills|supabase/agent-skills]] · [link](https://github.com/supabase/agent-skills)
 - [[2026-10-15_radar_1Panel-devMaxKB|1Panel-dev/MaxKB]] · [link](https://github.com/1Panel-dev/MaxKB)
@@ -98,6 +112,6 @@ updated: '2026-10-15'
 - [[2026-07-24_radar_ComposioHQawesome-claude-skill|ComposioHQ/awesome-claude-skills]] · [link](https://github.com/ComposioHQ/awesome-claude-skills)
 
 ## Liên quan
-- [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent (chi tiết)]]
-- [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới]]
-- [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
+- [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)]]
+- [[Radar — Khung phát triển và Giao thức kết nối AI Agent (chi tiết)]]
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]

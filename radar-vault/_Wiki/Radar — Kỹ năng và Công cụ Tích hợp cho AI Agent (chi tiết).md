@@ -26,7 +26,7 @@ updated: '2026-09-14'
   - **open-knowledge**: Trình soạn thảo Markdown WYSIWYG tích hợp sẵn AI-editing với Claude, Codex, OpenCode, hỗ trợ MCP và tìm kiếm agentic cho các LLM wiki.
   - **OpenResearch**: Không gian làm việc cục bộ cho các tác vụ nghiên cứu tự động, cho phép chạy song song các hướng nghiên cứu trên các git worktree độc lập thông qua Claude Code hoặc Codex.
 - **Thiết kế và Đa phương tiện**:
-  - **awesome-design-md**: Bộ sưu tập các tệp `DESIGN.md` (hệ thống thiết kế dạng plain-text) giúp [[AI Agent]] đọc và tạo ra giao diện người dùng có tính nhất quán cao về mặt thị giác.
+  - **awesome-[[Radar — AI Tạo Nội dung và Thiết kế|design]]-md**: Bộ sưu tập các tệp `DESIGN.md` (hệ thống thiết kế dạng plain-text) giúp [[AI Agent]] đọc và tạo ra giao diện người dùng có tính nhất quán cao về mặt thị giác.
   - **video-use**: Công cụ mã nguồn mở cho phép chỉnh sửa video bằng Claude Code (cắt khoảng lặng, chỉnh màu tự động, chèn phụ đề, tạo hiệu ứng đè hoạt ảnh).
   - **claude-watch**: Kỹ năng giúp Claude "xem" video bằng cách trích xuất các khung hình khi có sự thay đổi cảnh quay (scene-change) kết hợp với transcript từ Whisper.
 

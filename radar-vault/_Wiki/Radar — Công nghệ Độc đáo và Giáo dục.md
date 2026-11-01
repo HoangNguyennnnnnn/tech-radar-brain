@@ -5,7 +5,7 @@ aliases:
 - Apollo 11
 - AI Engineering
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

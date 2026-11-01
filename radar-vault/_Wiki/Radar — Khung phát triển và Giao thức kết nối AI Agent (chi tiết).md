@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-08-25
+updated: '2026-11-01'
 ---
 
 # Khung phát triển và Giao thức kết nối AI Agent — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-08-25
 - [[2026-08-25_radar_langchain-aiopen_deep_research|langchain-ai/open_deep_research]] · [link](https://github.com/langchain-ai/open_deep_research)
 - [[2026-08-25_radar_Tracer-Cloudopensre|Tracer-Cloud/opensre]] · [link](https://github.com/Tracer-Cloud/opensre)
 - [[2026-08-23_radar_modelcontextprotocolservers|modelcontextprotocol/servers]] · [link](https://github.com/modelcontextprotocol/servers)
+
+## Liên quan
+- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

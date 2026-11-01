@@ -19,7 +19,7 @@ updated: '2026-09-17'
 - **Quản lý bộ nhớ cấp doanh nghiệp**:
   - *TencentDB-Agent-Memory*: Hệ thống quản lý bộ nhớ nhóm giúp chuyển đổi hội thoại, tài liệu và mã nguồn thành 4 tài sản bộ nhớ tái sử dụng: Chat Memory, Skill, LLM-Wiki và Code-Graph. Hỗ trợ triển khai nhanh qua Docker và tích hợp trực tiếp với Claude.
   - *CocoIndex*: Động cơ xử lý gia tăng (incremental engine) giúp đồng bộ hóa liên tục mã nguồn, ghi chú họp, email, Slack, PDF và video thành ngữ cảnh thời gian thực cho [[AI Agent]] mà không cần xử lý lại toàn bộ dữ liệu từ đầu.
-- **Khung phát triển Agent (Agent Frameworks)**:
+- **Khung phát triển Agent ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Agent Frameworks]])**:
   - *[[Radar — Khung phát triển & Quản lý bộ nhớ cho AI Agent (Agent Frameworks & Memory)|DeerFlow]] 2.0 (ByteDance)*: Khung vận hành SuperAgent mã nguồn mở hỗ trợ điều phối sub-agent, bộ nhớ, môi trường sandbox và kỹ năng để xử lý các tác vụ phức tạp kéo dài từ vài phút đến vài giờ. Khuyên dùng với các mô hình Doubao-Seed-2.0-Code, DeepSeek v3.2 và Kimi 2.5.
   - *Deep Agents (LangChain)*: Thư viện JavaScript/TypeScript được tối ưu hóa cho các tác vụ dài hạn, đa bước. Tích hợp sẵn khả năng phân rã sub-agent, quản lý ngữ cảnh, truy cập shell trong sandbox, bộ nhớ vĩnh viễn và cơ chế duyệt thủ công (human-in-the-loop). Đi kèm công cụ dòng lệnh `dcode`.
   - *Flowise*: Công cụ xây dựng [[AI Agent]] trực quan (no-code/low-code) hỗ trợ cài đặt nhanh qua npm hoặc [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]].

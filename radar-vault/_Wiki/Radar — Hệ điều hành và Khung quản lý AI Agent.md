@@ -7,7 +7,7 @@ aliases:
 - DeerFlow
 - 500 AI Agents Projects
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

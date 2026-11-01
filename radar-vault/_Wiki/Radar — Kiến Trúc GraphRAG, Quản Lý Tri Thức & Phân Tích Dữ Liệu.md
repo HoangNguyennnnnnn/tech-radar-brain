@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Omnigraph
 - EdgeQuake
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-25'
+updated: '2026-11-01'
 ---
 
 # Kiến Trúc GraphRAG, Quản Lý Tri Thức & Phân Tích Dữ Liệu
@@ -37,6 +37,7 @@ updated: '2026-10-25'
 - [[2026-10-13_radar_getnaonao|getnao/nao]] · [link](https://github.com/getnao/nao)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu Đồ thị và Ontology]]
 - [[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị]]
 - [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp (chi tiết)]]
 - [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]]

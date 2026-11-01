@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-01
-status: draft
 source_count: 15
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-01
 ---
 
 # Công cụ Lập trình, Quản lý Dự án và Phát triển Web Hiệu năng cao — Chi tiết

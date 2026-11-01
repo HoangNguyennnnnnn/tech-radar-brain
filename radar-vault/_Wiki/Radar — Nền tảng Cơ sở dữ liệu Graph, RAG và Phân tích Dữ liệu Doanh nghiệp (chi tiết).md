@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-25'
+updated: '2026-11-01'
 ---
 
 # Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-10-25'
 - [[2026-10-13_radar_repowise-devrepowise|repowise-dev/repowise]] · [link](https://github.com/repowise-dev/repowise)
 
 ## Liên quan
+- [[Radar — Cơ sở dữ liệu Đồ thị và Ontology]]
 - [[Radar — Kiến Trúc GraphRAG, Quản Lý Tri Thức & Phân Tích Dữ Liệu]]

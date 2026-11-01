@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-08-31
-status: draft
 source_count: 12
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-08-31
 ---
 
 # Tài nguyên học tập, Bảo mật & Công cụ hệ thống — Chi tiết

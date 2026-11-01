@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 15
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-09-15'
+updated: '2026-11-01'
 ---
 
 # Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích — Chi tiết
@@ -54,5 +54,6 @@ updated: '2026-09-15'
 - [[2026-08-27_radar_midday-aimidday|midday-ai/midday]] · [link](https://github.com/midday-ai/midday)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển và Triển khai Ứng dụng]]
 - [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)]]
 - [[Radar — Ứng dụng tiện ích và công cụ cục bộ cho người dùng]]

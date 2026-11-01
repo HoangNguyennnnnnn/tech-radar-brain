@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-04
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-10-04
 ---
 
 # Công cụ dòng lệnh và Tiện ích hệ thống — Chi tiết
@@ -16,7 +20,7 @@ Các tiện ích hệ thống và công cụ dòng lệnh đang được nâng c
 
 Về mặt quản trị hệ thống và kết nối, Submarine cung cấp một client SSH & SFTP hiện đại viết bằng Rust và Tauri, hỗ trợ quản lý nhiều máy chủ trong một cửa sổ tab, chuyển tiếp cổng, và đồng bộ hóa cấu hình bảo mật không tri thức (zero-knowledge cloud sync) qua thuật toán Argon2id và AES-256-GCM. Đối với việc phân tích dữ liệu, Data Formulator của Microsoft mang đến một không gian làm việc trực quan, cho phép người dùng kết nối các nguồn dữ liệu và sử dụng các tác nhân AI để tạo biểu đồ thông qua ngôn ngữ trực quan hóa mã nguồn mở Flint.
 
-Trong mảng xử lý dữ liệu cá nhân và truyền thông, WeFlow là ứng dụng chạy hoàn toàn cục bộ giúp người dùng Windows, macOS và Linux giải mã, phân tích và xuất lịch sử trò chuyện WeChat, bao gồm cả hình ảnh, video và ảnh trực tiếp (Live Photos) từ朋友圈 (khoảnh khắc). WA-AKG biến tài khoản WhatsApp thành một RESTful API có thể lập trình được thông qua bảng điều khiển tự lưu trữ xây dựng bằng Next.js 15, hỗ trợ gửi tin nhắn theo lịch và thiết lập phản hồi tự động. AutoShorts hỗ trợ các nhà sáng tạo nội dung bằng cách tự động chuyển đổi các video dài thành các đoạn clip ngắn định dạng dọc (9:16) nhờ tích hợp ffmpeg và sử dụng mô hình DeepSeek hoặc Claude để phân tích, xếp hạng các khoảnh khắc có khả năng lan truyền cao.
+Trong mảng xử lý dữ liệu cá nhân và truyền thông, WeFlow là ứng dụng chạy hoàn toàn cục bộ giúp người dùng Windows, macOS và Linux giải mã, phân tích và xuất lịch sử trò chuyện WeChat, bao gồm cả hình ảnh, video và ảnh trực tiếp (Live Photos) từ朋友圈 (khoảnh khắc). WA-AKG biến tài khoản WhatsApp thành một RESTful API có thể lập trình được thông qua bảng điều khiển tự lưu trữ xây dựng bằng Next.js 15, hỗ trợ gửi tin nhắn theo lịch và thiết lập phản hồi tự động. AutoShorts hỗ trợ các nhà sáng tạo nội dung bằng cách tự động chuyển đổi các video dài thành các đoạn clip ngắn định dạng dọc (9:16) nhờ tích hợp [[Radar — Công cụ Chỉnh sửa Video-Audio Lossless|ffmpeg]] và sử dụng mô hình DeepSeek hoặc Claude để phân tích, xếp hạng các khoảnh khắc có khả năng lan truyền cao.
 
 Ngoài ra, nhóm công cụ này còn bao gồm: Vela (thư viện vẽ biểu đồ tài chính WebGL2 hiệu năng cao), yoinks (công cụ tải video terminal không quảng cáo dựa trên yt-dlp), qBittorrent search-plugins (các plugin tìm kiếm cho qBittorrent), GhostTrack (công cụ OSINT theo dõi vị trí và số điện thoại), hey (công cụ tạo tải HTTP thay thế ApacheBench viết bằng Go), navi (sổ tay phím tắt cheatsheet tương tác cho dòng lệnh), PipePipe (bản fork cải tiến của NewPipe để duyệt YouTube tự do trên Android), Vega-App (ứng dụng stream và tải media không quảng cáo cho Android), và dust (công cụ trực quan hóa dung lượng ổ đĩa trực quan viết bằng Rust thay thế cho lệnh `du`).
 

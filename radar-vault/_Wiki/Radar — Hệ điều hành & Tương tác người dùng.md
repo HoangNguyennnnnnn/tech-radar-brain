@@ -9,7 +9,7 @@ aliases:
 - Windows
 - Sideloading
 - Desktop UI
-updated: '2026-10-26'
+updated: '2026-11-01'
 status: draft
 source_count: 4
 ---
@@ -35,6 +35,7 @@ source_count: 4
 - [[2026-10-16_radar_isairjarvis|isair/jarvis]] · [link](https://github.com/isair/jarvis)
 
 ## Liên quan
+- [[Radar — Trải nghiệm Người dùng và Giao diện]]
 - [[Radar — Phần mềm Tiện ích Hệ thống, Dọn dẹp & Phân tích Dữ liệu Cục bộ (chi tiết)]]
 - [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện]]
 - [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện (chi tiết)]]

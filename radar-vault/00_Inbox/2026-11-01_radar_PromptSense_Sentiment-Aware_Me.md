@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-11-01
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2610.38044
+published: "Sat, 31 Oct 2026 00:00:00 -0400"
+---
+
+# PromptSense: Sentiment-Aware Mental Health Chatbot with Dynamic Prompting
+
+> Nguồn: https://arxiv.org/abs/2610.38044 · 📅 Sat, 31 Oct 2026 00:00:00 -0400
+
+arXiv:2610.38044v1 Announce Type: new 
+Abstract: Current Large Language Models (LLMs)-based mental health chatbots often lack sufficient empathy, contextual awareness, and safety mechanisms, potentially leading to ineffective or harmful interactions. This paper proposes a novel framework that integrates sentiment and depression analysis with a rule-based filtering mechanism prior to model inference. By dynamically constructing prompts based on emotional and risk-related insights, the framework aims to significantly improve the contextual relevance, empathy, and risk-aware of model-generated responses. We evaluated four model strategies and two prompt engineered variants across qualitative metrics such as empathy, helpfulness, clarity, relevance, safety, as well as toxicity assessments using the Perspective API. Experimental results indicate that the prompt engineering approaches outperforms DSFT and RLAIF by 1.8\% and 1.1\% respectively.

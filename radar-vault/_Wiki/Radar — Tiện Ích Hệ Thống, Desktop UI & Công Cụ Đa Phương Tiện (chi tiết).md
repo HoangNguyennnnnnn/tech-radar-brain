@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 13
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-28'
-status: draft
-source_count: 13
 ---
 
 # Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện — Chi tiết
@@ -18,7 +18,7 @@ source_count: 13
 
 Tổng hợp các công cụ tiện ích phần mềm đa nền tảng:
 - **Giao diện & Tùy biến:** Bloom (Bài 3) thay thế thanh taskbar và thêm notch tương tác vật lý sống động cho Windows. Tiny11 Builder (Bài 46) giúp tạo ISO Windows 11 tinh chỉnh gọn nhẹ.
-- **Phim ảnh & Giải trí:** LosslessCut (Bài 15) hỗ trợ cắt ghép video cực nhanh không mất chất lượng qua FFmpeg. Jasna (Bài 28) khôi phục video/ảnh bị mờ/mosaic bằng GPU. LibreTV (Bài 43) là nền tảng xem/tìm kiếm video truyền hình IPTV dựng bằng Next.js 15.
+- **Phim ảnh & Giải trí:** LosslessCut (Bài 15) hỗ trợ cắt ghép video cực nhanh không mất chất lượng qua [[Radar — Công cụ Chỉnh sửa Video-Audio Lossless|FFmpeg]]. Jasna (Bài 28) khôi phục video/ảnh bị mờ/mosaic bằng GPU. LibreTV (Bài 43) là nền tảng xem/tìm kiếm video truyền hình IPTV dựng bằng Next.js 15.
 - **Công cụ mạng & Dịch vụ:** Redlib (Bài 8) là frontend bảo mật cho Reddit viết bằng Rust (không JS, không tracking). LinkSwift (Bài 29) giúp lấy link tải trực tiếp cho 9 dịch vụ lưu trữ cloud Trung Quốc. PriceAI (Bài 40) hỗ trợ so sánh giá cước API và dịch vụ đăng ký AI.
 - **Lập trình & Phần cứng:** OpenTerminal (Bài 44) cung cấp giao diện theo dõi tài chính/chứng khoán chuẩn Terminal từ dữ liệu công khai miễn phí. UniFi Toolkit (Bài 45) giúp quản lý mạng Ubiquiti. Xtool (Bài 49) cho phép build/deploy ứng dụng iOS bằng SwiftPM trên Linux/Windows. ZLUDA (Bài 48) tiếp tục duy trì lớp dịch cho phép chạy ứng dụng CUDA trên GPU không phải của NVIDIA.
 

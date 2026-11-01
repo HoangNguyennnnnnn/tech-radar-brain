@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-01'
 status: draft
 source_count: 13
 ---
@@ -44,3 +48,6 @@ source_count: 13
 - [[2026-09-09_radar_koharu-rskoharu|koharu-rs/koharu]] · [link](https://github.com/koharu-rs/koharu)
 - [[2026-09-09_radar_louis-earnis|louis-e/arnis]] · [link](https://github.com/louis-e/arnis)
 - [[2026-09-09_radar_Nutlopelogocreator|Nutlope/logocreator]] · [link](https://github.com/Nutlope/logocreator)
+
+## Liên quan
+- [[Radar — Công cụ và Nền tảng AI Chuyên biệt]]

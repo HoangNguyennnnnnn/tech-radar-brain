@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 12
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-04
+updated: '2026-11-01'
 ---
 
 # Công cụ Lập trình và Hạ tầng Hệ thống — Chi tiết
@@ -48,3 +48,6 @@ updated: 2026-09-04
 - [[2026-09-03_radar_stalwartlabsstalwart|stalwartlabs/stalwart]] · [link](https://github.com/stalwartlabs/stalwart)
 - [[2026-09-03_radar_firecrawlpdf-inspector|firecrawl/pdf-inspector]] · [link](https://github.com/firecrawl/pdf-inspector)
 - [[2026-09-03_radar_Dokploydokploy|Dokploy/dokploy]] · [link](https://github.com/Dokploy/dokploy)
+
+## Liên quan
+- [[Radar — Công cụ Phát triển và Triển khai Ứng dụng]]

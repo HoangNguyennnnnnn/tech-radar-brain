@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Trải nghiệm Người dùng
 - Dự án Độc đáo
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-13'
+updated: '2026-11-01'
 ---
 
 # Trải nghiệm Người dùng & Dự án Độc đáo
@@ -35,6 +35,7 @@ updated: '2026-07-13'
 - [[2026-07-11_radar_From_Kickoff_To_First_Concept_|From Kickoff To First Concept: How To Turn Brand Strategy Into Visual Direction]] · [link](https://smashingmagazine.com/2026/07/how-turn-brand-strategy-into-visual-direction/) · 📅 Fri, 10 Jul 2026 13:00:00 GMT
 
 ## Liên quan
+- [[Radar — Trải nghiệm Người dùng và Giao diện]]
 - [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)]]
 - [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-11-01
+updated: '2026-11-02'
 ---
 
 # AI Tạo Nội dung và Thiết kế — Chi tiết
@@ -27,3 +27,6 @@ updated: 2026-11-01
 - [[2026-10-26_radar_Nutlopehallmark|Nutlope/hallmark]] · [link](https://github.com/Nutlope/hallmark)
 - [[2026-10-24_radar_genspark-aigenoffice|genspark-ai/genoffice]] · [link](https://github.com/genspark-ai/genoffice)
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
+
+## Liên quan
+- [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]

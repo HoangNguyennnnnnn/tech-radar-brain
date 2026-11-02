@@ -41,7 +41,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **OpenBot** (18, 48): Không gian làm việc desktop cho [[AI Agent]], cấp môi trường riêng biệt cho mỗi agent (trình duyệt, tệp tin, công cụ).
 - **KiroCrew** (6): Không gian làm việc phát triển bền vững và tự cải thiện cho các đội ngũ agent.
 - **Jan** (1): Giải pháp thay thế ChatGPT mã nguồn mở, hoạt động hoàn toàn offline.
-- **NyaTerm** (3): Terminal workspace hiện đại có tích hợp trợ lý AI trực tiếp.
+- **[[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic|NyaTerm]]** (3): Terminal workspace hiện đại có tích hợp trợ lý AI trực tiếp.
 - **Kimi Code CLI** (22): [[AI Agent]] hỗ trợ lập trình chạy trực tiếp trong terminal.
 - **GenOffice** (47): Bộ ứng dụng văn phòng AI mã nguồn mở, hỗ trợ làm việc với các định dạng tệp thực tế.
 - **ThinkRail** (23): Môi trường phát triển tích hợp (IDE) agentic, có khả năng tùy chỉnh linh hoạt theo quy trình làm việc của người dùng.
@@ -71,7 +71,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **CodeGraph**: Đồ thị tri thức mã nguồn được lập chỉ mục trước hoàn toàn cục bộ, giảm token và số lượng cuộc gọi công cụ.
 - **XERJ** (35): Công cụ tìm kiếm AI cục bộ lập chỉ mục thư mục (mã nguồn, log, PDF), giảm 40 lần token so với grep, tương thích Elasticsearch và tích hợp với Claude Code/Cursor.
 - **Repowise** (9): Cung cấp thông tin tình báo codebase (điểm sức khỏe, tài liệu tự động, phân tích git, mã chết) thông qua MCP, giúp giảm 31.6% đầu ra của agent.
-- **Obsidian Second Brain** (13): Giải pháp bộ nhớ bền vững cho nhiều [[AI Agent]], lưu trữ dưới dạng các tệp Markdown trong Obsidian.
+- **[[Radar — AI Cục bộ, Thực thi An toàn và Bộ nhớ Agent|Obsidian Second Brain]]** (13): Giải pháp bộ nhớ bền vững cho nhiều [[AI Agent]], lưu trữ dưới dạng các tệp Markdown trong Obsidian.
 - **Model Context Protocol (MCP) Integrations** (15, 28, 29, 37, 56, 59): Giao thức mở rộng khả năng tương tác hệ thống của agent, hỗ trợ kết nối trực tiếp với Home Assistant (15), Firebase (29) và nhiều nền tảng khác.
 
 ### Đánh giá, Kiểm thử và Kỹ năng
@@ -85,9 +85,9 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **awesome-claude-skills** (38): Danh sách 1000+ kỹ năng/plugin cho Claude qua Composio.
 - **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|text-to-cad]]** (37): Thư viện kỹ năng chuyên biệt cho thiết kế [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|CAD]], robot và phần cứng.
 - **[[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]** (6) và **Agent Skills** (35, 37): Định dạng mở và bộ kỹ năng chuyên biệt giúp nâng cao và mở rộng khả năng của các framework lập trình và [[AI Agent]].
-- **Expo Skills** (8) và **Higgsfield AI Skills** (11): Các bộ kỹ năng theo định dạng mở mở rộng năng lực xử lý cho agent.
+- **[[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Expo Skills]]** (8) và **Higgsfield AI Skills** (11): Các bộ kỹ năng theo định dạng mở mở rộng năng lực xử lý cho agent.
 - **Microsoft Skill Recorder** (12): Công cụ ghi lại phiên làm việc trên màn hình và tự động chuyển đổi thành Skill hoặc quy trình tự động hóa (Automation).
-- **Huashu Design** (16): Kỹ năng (skill) thiết kế cho phép agent tạo ra các sản phẩm thiết kế hoàn chỉnh có thể bàn giao.
+- **[[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent|Huashu Design]]** (16): Kỹ năng (skill) thiết kế cho phép agent tạo ra các sản phẩm thiết kế hoàn chỉnh có thể bàn giao.
 - **Nango** (26): Kết nối ứng dụng với hơn 1000 API.
 - **Gemini Skills** (52): Kỹ năng cho API Gemini.
 - **Humanizer-zh**: Kỹ năng tùy chỉnh giúp tinh chỉnh văn bản tiếng Trung cho Claude Code.

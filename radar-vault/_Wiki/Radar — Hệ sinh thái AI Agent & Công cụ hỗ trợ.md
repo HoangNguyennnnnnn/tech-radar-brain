@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - MCP
 - Claude Code
@@ -16,9 +10,15 @@ aliases:
 - oh-my-claudecode
 - Codex
 - DeepSeek Harness
-updated: '2026-10-28'
-status: draft
 source_count: 55
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-28'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
@@ -28,8 +28,8 @@ source_count: 55
 ## Điểm chính
 
 - Sự bùng nổ của các nền tảng "Agent-first" (hệ điều hành cho tác nhân AI) như OpenBot, PilotDeck, và Ghostex.
-- Xu hướng chuẩn hóa kỹ năng cho AI thông qua "Agent Skills" (SKILL.md) giúp các agent có thể chia sẻ và tái sử dụng quy trình làm việc.
-- Các công cụ quản lý tập trung (HarnessRouter, SMG, Otari) cho phép điều phối nhiều loại agent và mô hình qua một API duy nhất.
+- Xu hướng chuẩn hóa kỹ năng cho AI thông qua "Agent Skills" ([[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|SKILL.md]]) giúp các agent có thể chia sẻ và tái sử dụng quy trình làm việc.
+- Các công cụ quản lý tập trung ([[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|HarnessRouter]], SMG, Otari) cho phép điều phối nhiều loại agent và mô hình qua một API duy nhất.
 - Chú trọng vào tính bền vững (persistence) và khả năng làm việc nhóm giữa các agent (multi-agent collaboration).
 
 ## Chi tiết

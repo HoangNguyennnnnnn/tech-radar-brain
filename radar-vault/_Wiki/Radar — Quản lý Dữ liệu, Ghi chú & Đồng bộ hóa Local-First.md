@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Supermemory
 - Notesnook
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-12'
+updated: '2026-11-02'
 ---
 
 # Quản lý Dữ liệu, Ghi chú & Đồng bộ hóa Local-First
@@ -38,6 +38,7 @@ updated: '2026-09-12'
 - [[2026-09-09_radar_microsoftmarkitdown|microsoft/markitdown]] · [link](https://github.com/microsoft/markitdown)
 
 ## Liên quan
+- [[Radar — AI Cục bộ, Thực thi An toàn và Bộ nhớ Agent]]
 - [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first) (chi tiết)]]
 - [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]
 - [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)]]

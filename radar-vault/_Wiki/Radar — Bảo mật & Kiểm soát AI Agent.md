@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Sandbox Runtime
 - Hallmark
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-27'
+updated: '2026-11-02'
 ---
 
 # Bảo mật & Kiểm soát AI Agent
@@ -39,6 +39,7 @@ updated: '2026-10-27'
 - [[2026-10-18_radar_googleartemis|google/artemis]] · [link](https://github.com/google/artemis)
 
 ## Liên quan
+- [[Radar — AI Cục bộ, Thực thi An toàn và Bộ nhớ Agent]]
 - [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp]]
 - [[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent]]
 - [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]]

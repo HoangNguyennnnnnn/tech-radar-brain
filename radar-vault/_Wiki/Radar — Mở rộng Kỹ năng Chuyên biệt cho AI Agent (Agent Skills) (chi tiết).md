@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-20
+updated: '2026-11-02'
 ---
 
 # Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills) — Chi tiết
@@ -33,3 +33,6 @@ updated: 2026-10-20
 - [[2026-10-15_radar_supabaseagent-skills|supabase/agent-skills]] · [link](https://github.com/supabase/agent-skills)
 - [[2026-10-11_radar_twostrawsSwiftUI-Agent-Skill|twostraws/SwiftUI-Agent-Skill]] · [link](https://github.com/twostraws/SwiftUI-Agent-Skill)
 - [[2026-10-10_radar_Vincentwei1021video-shotcraft|Vincentwei1021/video-shotcraft]] · [link](https://github.com/Vincentwei1021/video-shotcraft)
+
+## Liên quan
+- [[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent]]

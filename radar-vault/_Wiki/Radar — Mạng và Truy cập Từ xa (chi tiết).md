@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-01
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-11-01
 ---
 
 # Mạng và Truy cập Từ xa — Chi tiết
@@ -12,7 +16,7 @@ source_count: 2
 
 ## Tổng hợp đầy đủ
 
-- **Proxy Mạng:** Honk (2) là một engine proxy trong suốt cho Linux.
+- **Proxy Mạng:** [[Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted|Honk]] (2) là một engine proxy trong suốt cho Linux.
 - **Truy cập Từ xa:** DS Harness Remote (39) cung cấp giải pháp truy cập từ xa đa thiết bị cho DeepSeek Harness, sử dụng mạng P2P ưu tiên, bảo mật và độ trễ thấp.
 
 ## Nguồn (2)

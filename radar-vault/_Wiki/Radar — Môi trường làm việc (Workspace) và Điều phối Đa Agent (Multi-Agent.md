@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-27'
+updated: '2026-11-02'
 ---
 
 # Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent
@@ -48,6 +48,7 @@ updated: '2026-10-27'
 - [[2026-10-12_radar_Yeachan-Heooh-my-claudecode|Yeachan-Heo/oh-my-claudecode]] · [link](https://github.com/Yeachan-Heo/oh-my-claudecode)
 
 ## Liên quan
+- [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop]]
 - [[Radar — Tự động hóa & Công cụ hỗ trợ công việc]]
 - [[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành]]
 - [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent]]

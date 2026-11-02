@@ -12,7 +12,7 @@ aliases:
 - V3R1T4S
 - HeliosGen
 - Open Intelligent UI
-updated: '2026-10-25'
+updated: '2026-11-02'
 status: draft
 source_count: 6
 ---
@@ -40,4 +40,5 @@ source_count: 6
 - [[2026-10-13_radar_CopilotKitOpenIntelligentUI|CopilotKit/OpenIntelligentUI]] · [link](https://github.com/CopilotKit/OpenIntelligentUI)
 
 ## Liên quan
+- [[Radar — Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung]]
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent (chi tiết)]]

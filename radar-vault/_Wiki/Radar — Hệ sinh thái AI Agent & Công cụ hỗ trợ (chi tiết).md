@@ -23,7 +23,7 @@ Các dự án trong danh sách này tập trung vào việc biến AI từ một
 *   **Quản lý bộ nhớ, kỹ năng và môi trường làm việc (Workspace & Terminal):**
     *   **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenViking]]**, **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenSpace]]**, **[[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM|dsh-context]]** và **[[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|obsidian]]-second-brain**: Cung cấp lớp quản lý ngữ cảnh, bộ nhớ dài hạn và kỹ năng, cho phép Agent tự học, tiến hóa qua từng tác vụ và cùng truy cập vào một kho tri thức chung.
     *   *Itsaplan*, **[[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]]**, **Ghostex** và *OpenBot*: Cung cấp môi trường workspace native và quản lý dự án, nơi AI có quyền hạn, vai trò cụ thể trong nhóm làm việc; hỗ trợ ghi nhớ, quản lý tệp tin, thực thi lệnh Bash và đảm nhận các tác vụ dài hạn.
-    *   **herdr**: Công cụ quản lý terminal chuyên biệt cho agent.
+    *   **[[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|herdr]]**: Công cụ quản lý terminal chuyên biệt cho agent.
     *   **Cindy** và **LibreChat**: Các nền tảng cung cấp môi trường vận hành (Agent OS) cho phép AI tương tác sâu với hệ thống.
 
 *   **Điều phối, kết nối và hạ tầng cho Agent:**
@@ -34,7 +34,7 @@ Các dự án trong danh sách này tập trung vào việc biến AI từ một
     *   **nao** và **Decepticon**: Các agent thực hiện tác vụ chuyên biệt như phân tích dữ liệu (nao) và hacking (Decepticon).
 
 *   **Tiêu chuẩn hóa, tối ưu hóa và quản trị:**
-    *   **Tiêu chuẩn hóa kỹ năng (Agent Skills):** Các dự án như *Agent Skills* (agentskills.io) và *Skill Recorder* của Microsoft đang tạo ra một ngôn ngữ chung để "dạy" AI các quy trình cụ thể, áp dụng trong nhiều lĩnh vực như thiết kế (Huashu Design, Hallmark), nghiên cứu mạng xã hội (ScrapeCreators) và tác vụ văn phòng (GenOffice).
+    *   **Tiêu chuẩn hóa kỹ năng (Agent Skills):** Các dự án như *Agent Skills* (agentskills.io) và *[[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Skill Recorder]]* của Microsoft đang tạo ra một ngôn ngữ chung để "dạy" AI các quy trình cụ thể, áp dụng trong nhiều lĩnh vực như thiết kế (Huashu Design, Hallmark), nghiên cứu mạng xã hội (ScrapeCreators) và tác vụ văn phòng (GenOffice).
     *   **Tiêu chuẩn MCP (Model Context Protocol):** Trở thành tiêu chuẩn kết nối cốt lõi (được hỗ trợ bởi các hạ tầng như HarnessRouter, SMG, Otari), cho phép các mô hình LLM/agent truy cập an toàn vào dữ liệu cục bộ, cơ sở dữ liệu (Firebase, Medusa), công cụ lập trình, hệ thống tệp tin và ứng dụng văn phòng (GenOffice) để thực hiện tác vụ chuyên biệt.
     *   Tối ưu hóa token (như **jCodeMunch**): Trở thành ưu tiên hàng đầu để [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|triển khai AI trong doanh nghiệp]].
     *   Khung quản trị ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Governance]]): Đảm bảo Agent không thực hiện các lệnh nguy hiểm (như xóa file hệ thống).

@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-25'
+updated: '2026-11-02'
 ---
 
 # Nền tảng AI Coworkers & Agent Tự Vận Hành
@@ -25,7 +25,7 @@ updated: '2026-10-25'
 
 - Các giải pháp thay thế mã nguồn mở cho Claude Duet, Grok Bot, OpenAI Dots và Meta Muse bùng nổ.
 - [[AI Agent]] được cấp "máy tính riêng", bộ nhớ tự điều hành, quy trình làm việc độc lập và cơ chế phê duyệt từ con người.
-- Ứng dụng đa dạng từ quản trị dự án (It's a Plan), CRM chuyên dụng cho Agent ([[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent|Comp AI CRM]]) đến hệ điều hành Agent đa nhiệm (PilotDeck).
+- Ứng dụng đa dạng từ quản trị dự án ([[Radar — Hạ tầng Nền tảng Web, CMS và Quản lý Dự án Phối hợp AI|It's a Plan]]), CRM chuyên dụng cho Agent ([[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent|Comp AI CRM]]) đến hệ điều hành Agent đa nhiệm (PilotDeck).
 
 ## Chi tiết
 
@@ -40,6 +40,7 @@ updated: '2026-10-25'
 - [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
 
 ## Liên quan
+- [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt (chi tiết)]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt]]
 - [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]

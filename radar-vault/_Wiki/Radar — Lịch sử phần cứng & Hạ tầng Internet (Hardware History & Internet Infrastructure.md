@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Lịch sử phần cứng
 - Hạ tầng Internet (Hardware History
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-06-30'
+updated: '2026-11-02'
 ---
 
 # Lịch sử phần cứng & Hạ tầng Internet (Hardware History & Internet Infrastructure
@@ -33,6 +33,7 @@ updated: '2026-06-30'
 - [[2026-06-30_radar_Sandia_National_Labs_SA3000_80|Sandia National Labs SA3000 8085 CPU]] · [link](https://www.cpushack.com/2026/06/03/sandia-national-labs-sa3000-8085-cpu/) · 📅 Mon, 29 Jun 2026 10:20:25 +0000
 
 ## Liên quan
+- [[Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]
 - [[Radar — Hạ tầng, Phần cứng và Năng lượng]]
 - [[Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n (chi tiết)]]

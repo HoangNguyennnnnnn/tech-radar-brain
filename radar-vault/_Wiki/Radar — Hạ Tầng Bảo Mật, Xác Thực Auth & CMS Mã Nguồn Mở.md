@@ -12,7 +12,7 @@ aliases:
 - EmDash
 - LibreChat
 - LiteBox
-updated: '2026-10-25'
+updated: '2026-11-02'
 status: draft
 source_count: 6
 ---
@@ -40,5 +40,6 @@ source_count: 6
 - [[2026-10-14_radar_microsoftlitebox|microsoft/litebox]] · [link](https://github.com/microsoft/litebox)
 
 ## Liên quan
+- [[Radar — Hạ tầng Nền tảng Web, CMS và Quản lý Dự án Phối hợp AI]]
 - [[Radar — Lập Trình Hệ Thống, Trình Gỡ Lỗi & Sandbox Bảo Mật (chi tiết)]]
 - [[Radar — Công cụ Phát triển Phần mềm, CMS và Hệ thống (chi tiết)]]

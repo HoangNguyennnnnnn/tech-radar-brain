@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 12
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-28
+updated: '2026-11-02'
 ---
 
 # Công cụ cá nhân & Tiện ích Desktop — Chi tiết
@@ -33,3 +33,6 @@ updated: 2026-10-28
 - [[2026-10-20_radar_clarationimpactor|claration/impactor]] · [link](https://github.com/claration/impactor)
 - [[2026-10-20_radar_Kruk2jasna|Kruk2/jasna]] · [link](https://github.com/Kruk2/jasna)
 - [[2026-10-18_radar_hmjz100LinkSwift|hmjz100/LinkSwift]] · [link](https://github.com/hmjz100/LinkSwift)
+
+## Liên quan
+- [[Radar — Trình duyệt và Tiện ích Hệ thống Desktop dành cho macOS - Windows]]

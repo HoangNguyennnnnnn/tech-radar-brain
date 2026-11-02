@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-01
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-11-02'
 status: draft
 source_count: 2
 ---
@@ -18,3 +22,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-10-26_radar_bendlangbend|bendlang/bend]] · [link](https://github.com/bendlang/bend)
 - [[2026-10-24_radar_phpphp-src|php/php-src]] · [link](https://github.com/php/php-src)
+
+## Liên quan
+- [[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic]]

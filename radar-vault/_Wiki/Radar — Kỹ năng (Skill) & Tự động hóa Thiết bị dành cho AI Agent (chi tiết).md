@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 8
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-10-25'
+updated: '2026-11-02'
 ---
 
 # Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent — Chi tiết
@@ -33,4 +33,5 @@ updated: '2026-10-25'
 - [[2026-10-11_radar_twostrawsSwiftUI-Agent-Skill|twostraws/SwiftUI-Agent-Skill]] · [link](https://github.com/twostraws/SwiftUI-Agent-Skill)
 
 ## Liên quan
+- [[Radar — Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung]]
 - [[Radar — AI Ứng Dụng- Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-01
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-11-02'
 status: draft
 source_count: 4
 ---
@@ -21,3 +25,6 @@ source_count: 4
 - [[2026-10-27_radar_ayangwebBongoCat|ayangweb/BongoCat]] · [link](https://github.com/ayangweb/BongoCat)
 - [[2026-10-25_radar_SehajveerSingh2005bloom|SehajveerSingh2005/bloom]] · [link](https://github.com/SehajveerSingh2005/bloom)
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
+
+## Liên quan
+- [[Radar — Trình duyệt và Tiện ích Hệ thống Desktop dành cho macOS - Windows]]

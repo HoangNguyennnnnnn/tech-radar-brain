@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-24'
+updated: '2026-11-02'
 ---
 
 # Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent
@@ -41,5 +41,6 @@ updated: '2026-10-24'
 - [[2026-10-09_radar_manaflow-aicmux|manaflow-ai/cmux]] · [link](https://github.com/manaflow-ai/cmux)
 
 ## Liên quan
+- [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop]]
 - [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]
 - [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent]]

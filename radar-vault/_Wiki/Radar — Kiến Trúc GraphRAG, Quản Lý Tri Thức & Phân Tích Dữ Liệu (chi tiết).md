@@ -17,7 +17,7 @@ updated: 2026-10-25
 ## Tổng hợp đầy đủ
 
 Quản trị tri thức cho Agent đòi hỏi cấu trúc dữ liệu chính xác và khả năng truy xuất đa mô thức:
-- **Omnigraph (Bài 16):** Cơ sở dữ liệu đồ thị hoạt động trực tiếp trên Object Storage (định dạng Lance), hỗ trợ phân nhánh (branching) kiểu Git và [[Radar — Cơ sở dữ liệu Đồ thị và Ontology|ontology]] có kiểu dữ liệu mạnh dành cho các agent chạy dài hạn.
+- **Omnigraph (Bài 16):** Cơ sở dữ liệu đồ thị hoạt động trực tiếp trên [[Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI|Object Storage]] (định dạng Lance), hỗ trợ phân nhánh (branching) kiểu Git và [[Radar — Cơ sở dữ liệu Đồ thị và Ontology|ontology]] có kiểu dữ liệu mạnh dành cho các agent chạy dài hạn.
 - **EdgeQuake (Bài 50):** Giải pháp GraphRAG viết bằng Rust (lấy cảm hứng từ LightRAG), chỉ cần 1 file binary và PostgreSQL để chuyển đổi tài liệu thành đồ thị tri thức thông minh.
 - **MaxKB (Bài 53) & Nao (Bài 57):** MaxKB hỗ trợ quy trình RAG doanh nghiệp, tích hợp sẵn MCP và mô hình riêng tư/công khai. Nao là framework mã nguồn mở dành riêng cho phân tích dữ liệu, tự động chuyển câu hỏi tiếng Anh tự nhiên thành biểu đồ trực quan và báo cáo minh bạch.
 

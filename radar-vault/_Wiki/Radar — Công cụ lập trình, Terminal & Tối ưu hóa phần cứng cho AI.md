@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Kaku
 - TensorFold
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-06'
+updated: '2026-11-02'
 ---
 
 # Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI
@@ -40,6 +40,7 @@ updated: '2026-10-06'
 - [[2026-09-30_radar_ashhartTensorFold|ashhart/TensorFold]] · [link](https://github.com/ashhart/TensorFold)
 
 ## Liên quan
+- [[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic]]
 - [[Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)]]
 - [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]]
 - [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]

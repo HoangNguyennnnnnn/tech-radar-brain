@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-11-01
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-11-02'
 status: draft
 source_count: 9
 ---
@@ -27,3 +31,6 @@ source_count: 9
 - [[2026-10-25_radar_logto-iologto|logto-io/logto]] · [link](https://github.com/logto-io/logto)
 - [[2026-10-25_radar_MailuMailu|Mailu/Mailu]] · [link](https://github.com/Mailu/Mailu)
 - [[2026-10-24_radar_redlib-orgredlib|redlib-org/redlib]] · [link](https://github.com/redlib-org/redlib)
+
+## Liên quan
+- [[Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted]]

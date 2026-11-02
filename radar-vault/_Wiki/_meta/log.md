@@ -4789,3 +4789,41 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1031 gray
 
 ## [2026-11-01] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-02] radar | 11 note
+→ mode=llm · 0 cập nhật · 0 archived
+
+## [2026-11-02] evolve | Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop
+→ nối Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent, Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành, Radar — Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent
+
+## [2026-11-02] evolve | Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent
+→ nối Radar — Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills) (chi tiết), Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent
+
+## [2026-11-02] evolve | Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent
+→ nối Radar — AI Tạo Nội dung và Thiết kế (chi tiết), Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI
+
+## [2026-11-02] evolve | Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic
+→ nối Radar — Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI, Radar — Ngôn ngữ Lập trình và Biên dịch, Radar — Ngôn ngữ Lập trình và Biên dịch (chi tiết)
+
+## [2026-11-02] evolve | Radar — AI Cục bộ, Thực thi An toàn và Bộ nhớ Agent
+→ nối Radar — Bảo mật & Kiểm soát AI Agent, Radar — Quản lý Dữ liệu, Ghi chú & Đồng bộ hóa Local-First
+
+## [2026-11-02] evolve | Radar — Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung
+→ nối Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent (chi tiết), Radar — AI Hỗ trợ Công việc Chuyên môn (chi tiết), Radar — AI Ứng Dụng- Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học
+
+## [2026-11-02] evolve | Radar — Hạ tầng Nền tảng Web, CMS và Quản lý Dự án Phối hợp AI
+→ nối Radar — Hạ Tầng Bảo Mật, Xác Thực Auth & CMS Mã Nguồn Mở
+
+## [2026-11-02] evolve | Radar — Trình duyệt và Tiện ích Hệ thống Desktop dành cho macOS - Windows
+→ nối Radar — Trải nghiệm Người dùng và Giao diện (chi tiết), Radar — Công cụ cá nhân & Tiện ích Desktop (chi tiết)
+
+## [2026-11-02] evolve | Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted
+→ nối Radar — Bảo mật, Quyền riêng tư và Mạng (chi tiết), Radar — Lịch sử phần cứng & Hạ tầng Internet (Hardware History & Internet Infrastructure
+
+## [2026-11-02] evolve | Radar — Thư viện Mã nguồn Mở, Game, Dữ liệu và Công cụ Xử lý Chuyên biệt
+→ nối Radar — Công cụ và Nền tảng AI Chuyên biệt (chi tiết)
+
+## [2026-11-02] link | 62 link / 40 trang
+→ cascade T0/T1 · 1047 gray
+
+## [2026-11-02] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

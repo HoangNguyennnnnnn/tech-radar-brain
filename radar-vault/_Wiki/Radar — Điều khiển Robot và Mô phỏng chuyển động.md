@@ -1,7 +1,11 @@
 ---
-aliases: ["GR00T", "Whole-Body Control", "GEAR-SONIC", "MotionBricks"]
+aliases:
+- GR00T
+- Whole-Body Control
+- GEAR-SONIC
+- MotionBricks
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

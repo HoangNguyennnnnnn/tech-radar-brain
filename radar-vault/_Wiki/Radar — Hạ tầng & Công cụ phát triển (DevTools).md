@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Coolify
 - Medusa
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-28'
+updated: '2026-11-03'
 ---
 
 # Hạ tầng & Công cụ phát triển (DevTools)
@@ -50,6 +50,7 @@ updated: '2026-10-28'
 - [[2026-10-20_radar_mozilla-aiotari|mozilla-ai/otari]] · [link](https://github.com/mozilla-ai/otari)
 
 ## Liên quan
+- [[Radar — Hạ tầng Mã nguồn mở, Công cụ Web, Mạng và Xác thực]]
 - [[Radar — Công cụ phát triển & Hạ tầng phần mềm (chi tiết)]]
 - [[Radar — Tự động hóa & Công cụ hỗ trợ công việc (chi tiết)]]
 - [[Radar — Tự động hóa & Công cụ hỗ trợ công việc]]

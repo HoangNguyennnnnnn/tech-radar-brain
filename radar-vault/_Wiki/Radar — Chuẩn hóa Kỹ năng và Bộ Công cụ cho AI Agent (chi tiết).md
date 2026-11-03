@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-11-02
+updated: '2026-11-03'
 ---
 
 # Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent — Chi tiết
@@ -31,3 +31,6 @@ Hệ sinh thái kỹ năng mở mở rộng năng lực xử lý cho các [[AI A
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 - [[2026-10-26_radar_agentskillsagentskills|agentskills/agentskills]] · [link](https://github.com/agentskills/agentskills)
 - [[2026-10-26_radar_firebasefirebase-tools|firebase/firebase-tools]] · [link](https://github.com/firebase/firebase-tools)
+
+## Liên quan
+- [[Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills]]

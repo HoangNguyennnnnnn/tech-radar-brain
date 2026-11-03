@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Agent Skills
 - SKILL.md
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-02'
+updated: '2026-11-03'
 ---
 
 # Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent
@@ -41,5 +41,6 @@ updated: '2026-11-02'
 - [[2026-10-26_radar_firebasefirebase-tools|firebase/firebase-tools]] · [link](https://github.com/firebase/firebase-tools)
 
 ## Liên quan
+- [[Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills]]
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]
 - [[Radar — Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills) (chi tiết)]]

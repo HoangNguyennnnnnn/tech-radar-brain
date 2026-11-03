@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-11-03
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2610.41069
+published: "Mon, 02 Nov 2026 00:00:00 -0500"
+---
+
+# Single-Annotation, Multi-Hypothesis Segmentation with Semantic-Spatial Residual Banks
+
+> Nguồn: https://arxiv.org/abs/2610.41069 · 📅 Mon, 02 Nov 2026 00:00:00 -0500
+
+arXiv:2610.41069v1 Announce Type: new 
+Abstract: Multi-rater segmentation datasets show that a single image can admit several valid masks, yet most training sets expose only one annotation per image. We study single-annotation multi-hypothesis segmentation: each training image exposes one fixed mask, while the model must return a finite bank that covers held-out human annotations at test time. Our experiments reveal a representation tradeoff. Banks learned directly from images recover variations in local boundaries and extent but lose structural hypotheses, whereas frozen semantic features preserve structural grouping but underrepresent spatial variation. We introduce the Semantic-Spatial Residual Bank (SSRB), which freezes a semantic bank trained with balanced assignments and learns a residual from the image for each hypothesis. Across five medical endpoints, SSRB improves coverage of held-out masks at $K=8$ over a Probabilistic U-Net under the same one-mask constraint. On LIDC and LIDC-hard, it also produces substantially more distinct useful masks. On BSDS, it preserves the semantic bank's performance in grouping regions. Its advantage grows as more masks are returned, showing that residuals learned for corresponding heads improve coverage of local annotation variation while preserving how regions are grouped.

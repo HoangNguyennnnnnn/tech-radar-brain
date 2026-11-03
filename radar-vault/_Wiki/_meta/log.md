@@ -4827,3 +4827,29 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1047 gray
 
 ## [2026-11-02] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-03] radar | 7 note
+→ mode=llm · 0 cập nhật · 10 archived
+
+## [2026-11-03] evolve | Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills
+→ nối Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent, Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent (chi tiết), Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent
+
+## [2026-11-03] evolve | Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)
+→ nối Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent
+
+## [2026-11-03] evolve | Radar — Công cụ Lập trình AI, Kiểm thử và Ngôn ngữ Lập trình An toàn
+→ nối Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic, Radar — Ngôn ngữ Lập trình và Biên dịch, Radar — Ngôn ngữ Lập trình và Biên dịch (chi tiết)
+
+## [2026-11-03] evolve | Radar — Suy luận LLM Cục bộ, Bảo mật AI và Môi trường Sandbox
+→ nối Radar — Bảo mật & Kiểm soát AI Agent, Radar — Môi trường thực thi mã an toàn (Sandboxed Code Execution)
+
+## [2026-11-03] evolve | Radar — Hạ tầng Mã nguồn mở, Công cụ Web, Mạng và Xác thực
+→ nối Radar — Hạ tầng & Công cụ phát triển (DevTools) (chi tiết), Radar — Hạ tầng & Công cụ phát triển (DevTools), Radar — Hạ Tầng Bảo Mật, Xác Thực Auth & CMS Mã Nguồn Mở (chi tiết)
+
+## [2026-11-03] evolve | Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức
+→ nối Radar — Tiện ích đa phương tiện & Phần cứng, Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến, Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến (chi tiết)
+
+## [2026-11-03] link | 30 link / 20 trang
+→ cascade T0/T1 · 1068 gray
+
+## [2026-11-03] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

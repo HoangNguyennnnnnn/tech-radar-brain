@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-10-25
+updated: '2026-11-03'
 ---
 
 # Hạ Tầng Bảo Mật, Xác Thực Auth & CMS Mã Nguồn Mở — Chi tiết
@@ -32,3 +32,6 @@ Cập nhật hạ tầng web và bảo mật máy chủ:
 - [[2026-10-22_radar_emdash-cmsemdash|emdash-cms/emdash]] · [link](https://github.com/emdash-cms/emdash)
 - [[2026-10-20_radar_LibreChat-AILibreChat|LibreChat-AI/LibreChat]] · [link](https://github.com/LibreChat-AI/LibreChat)
 - [[2026-10-14_radar_microsoftlitebox|microsoft/litebox]] · [link](https://github.com/microsoft/litebox)
+
+## Liên quan
+- [[Radar — Hạ tầng Mã nguồn mở, Công cụ Web, Mạng và Xác thực]]

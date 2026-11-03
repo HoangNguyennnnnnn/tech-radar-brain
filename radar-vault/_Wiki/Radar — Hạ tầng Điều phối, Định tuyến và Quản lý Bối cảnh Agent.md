@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["CrewAI", "HarnessRouter", "herdr", "pi-subagents", "dsh-context", "DS Harness Remote"]
-updated: 2026-11-02
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- CrewAI
+- HarnessRouter
+- herdr
+- pi-subagents
+- dsh-context
+- DS Harness Remote
+updated: '2026-11-03'
 status: draft
 source_count: 6
 ---
@@ -29,3 +39,6 @@ source_count: 6
 - [[2026-10-26_radar_crewAIInccrewAI|crewAIInc/crewAI]] · [link](https://github.com/crewAIInc/crewAI)
 - [[2026-10-25_radar_liguobaods-harness-remote|liguobao/ds-harness-remote]] · [link](https://github.com/liguobao/ds-harness-remote)
 - [[2026-10-24_radar_bowenliang123dsh-context|bowenliang123/dsh-context]] · [link](https://github.com/bowenliang123/dsh-context)
+
+## Liên quan
+- [[Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)]]

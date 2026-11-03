@@ -15,7 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-09-21'
+updated: '2026-11-03'
 ---
 
 # Môi trường thực thi mã an toàn (Sandboxed Code Execution)
@@ -37,6 +37,7 @@ updated: '2026-09-21'
 - [[2026-08-02_radar_microsoftmxc|microsoft/mxc]] · [link](https://github.com/microsoft/mxc)
 
 ## Liên quan
+- [[Radar — Suy luận LLM Cục bộ, Bảo mật AI và Môi trường Sandbox]]
 - [[Radar — Môi trường phát triển và Huấn luyện Agentic]]
 - [[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent]]
 - [[Radar — Hạ tầng và Công cụ Quản lý Container, Kubernetes]]

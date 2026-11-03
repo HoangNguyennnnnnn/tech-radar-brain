@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-11-02'
+updated: '2026-11-03'
 ---
 
 # Bảo mật & Kiểm soát AI Agent
@@ -39,6 +39,7 @@ updated: '2026-11-02'
 - [[2026-10-18_radar_googleartemis|google/artemis]] · [link](https://github.com/google/artemis)
 
 ## Liên quan
+- [[Radar — Suy luận LLM Cục bộ, Bảo mật AI và Môi trường Sandbox]]
 - [[Radar — AI Cục bộ, Thực thi An toàn và Bộ nhớ Agent]]
 - [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp]]
 - [[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent]]

@@ -11,7 +11,7 @@ aliases:
 - OCR
 - Emulator
 - 3D Reconstruction
-updated: '2026-10-22'
+updated: '2026-11-03'
 status: draft
 source_count: 15
 ---
@@ -48,6 +48,7 @@ source_count: 15
 - [[2026-10-12_radar_GLinnik21plx-native|GLinnik21/plx-native]] · [link](https://github.com/GLinnik21/plx-native)
 
 ## Liên quan
+- [[Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức]]
 - [[Radar — Ứng dụng và Tiện ích Cục bộ-Riêng tư]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]]
 - [[Radar — Công cụ giải trí, mô phỏng & Tiện ích cá nhân (chi tiết)]]

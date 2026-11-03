@@ -13,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-11-02'
+updated: '2026-11-03'
 ---
 
 # IDE, Terminal và Ngôn ngữ Lập trình Agentic
@@ -24,7 +24,7 @@ updated: '2026-11-02'
 
 - Trình trình IDE và Terminal thế hệ mới tích hợp trực tiếp khả năng quan sát, ra quyết định và tự sửa lỗi của [[AI Agent]].
 - ThinkRail (từ JetBrains) xây dựng môi trường IDE xung quanh agent `pi` với cơ chế cô lập không gian làm việc git-worktree.
-- Bend 2 giới thiệu ngôn ngữ lập trình hiệu năng cao chạy song song trên GPU/CPU, sử dụng hệ thống chứng minh toán học (proofs) để ngăn AI tạo code lỗi.
+- [[Radar — Công cụ Lập trình AI, Kiểm thử và Ngôn ngữ Lập trình An toàn|Bend 2]] giới thiệu ngôn ngữ lập trình hiệu năng cao chạy song song trên GPU/CPU, sử dụng hệ thống chứng minh toán học (proofs) để ngăn AI tạo code lỗi.
 - Kimi Code CLI và Claude Code Game Studios hiện thực hóa mô hình lập trình Agentic chuyên sâu trong terminal và phát triển game.
 
 ## Chi tiết
@@ -39,6 +39,7 @@ updated: '2026-11-02'
 - [[2026-10-26_radar_bendlangbend|bendlang/bend]] · [link](https://github.com/bendlang/bend)
 
 ## Liên quan
+- [[Radar — Công cụ Lập trình AI, Kiểm thử và Ngôn ngữ Lập trình An toàn]]
 - [[Radar — Ngôn ngữ Lập trình và Biên dịch (chi tiết)]]
 - [[Radar — Ngôn ngữ Lập trình và Biên dịch]]
 - [[Radar — Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI]]

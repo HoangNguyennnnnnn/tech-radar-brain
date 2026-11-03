@@ -7,7 +7,7 @@ aliases:
 - GGUF
 - LoRA
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -11,7 +11,7 @@ aliases:
 - Infinite Canvas
 - Hallmark
 - Claude Code
-updated: '2026-11-02'
+updated: '2026-11-03'
 status: draft
 source_count: 4
 ---
@@ -38,5 +38,6 @@ source_count: 4
 - [[2026-10-26_radar_Nutlopehallmark|Nutlope/hallmark]] · [link](https://github.com/Nutlope/hallmark)
 
 ## Liên quan
+- [[Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills]]
 - [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI]]
 - [[Radar — AI Tạo Nội dung và Thiết kế (chi tiết)]]

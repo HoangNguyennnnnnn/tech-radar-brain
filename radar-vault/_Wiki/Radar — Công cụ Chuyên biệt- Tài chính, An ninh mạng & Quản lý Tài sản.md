@@ -32,7 +32,7 @@ updated: '2026-08-05'
 - Snipe-IT phát hành phiên bản chạy trên Laravel 12 hỗ trợ quản lý tài sản và giấy phép CNTT mã nguồn mở.
 - Seerr là trình quản lý yêu cầu và khám phá phương tiện truyền thông mã nguồn mở tích hợp với Jellyfin, Plex và Emby.
 - FaceSwap là công cụ học sâu mã nguồn mở hỗ trợ nhận dạng và hoán đổi khuôn mặt trong ảnh và video.
-- Magic Resume cung cấp trình chỉnh sửa sơ yếu lý lịch AI trực tuyến miễn phí xây dựng trên TanStack Start và Framer Motion.
+- Magic Resume cung cấp trình chỉnh sửa sơ yếu lý lịch AI trực tuyến miễn phí xây dựng trên TanStack Start và Framer [[Radar — Hạ tầng Mã nguồn mở, Công cụ Web, Mạng và Xác thực|Motion]].
 
 ## Chi tiết
 

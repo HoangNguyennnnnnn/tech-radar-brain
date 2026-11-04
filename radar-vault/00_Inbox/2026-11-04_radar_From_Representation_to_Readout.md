@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-11-04
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2610.41445
+published: "Tue, 03 Nov 2026 00:00:00 -0500"
+---
+
+# From Representation to Readout: Mechanistic Analysis of Membership Signals in Language Models
+
+> Nguồn: https://arxiv.org/abs/2610.41445 · 📅 Tue, 03 Nov 2026 00:00:00 -0500
+
+arXiv:2610.41445v1 Announce Type: cross 
+Abstract: Membership inference aims to determine whether a particular example was included in a model's training data. Such membership signals are often broadly described as memorization, while the underlying mechanisms can involve both how information is represented internally and how it is accessed by the model to produce behaviors. We therefore present a mechanistic study of membership signals in large language models (LLMs). We introduce Decodable Information Score, Used Information Score, and Readout Accessibility Gap (DUG), a set of complementary measures that separately quantify membership information decodable from internal representations and the extent to which it is exposed through the model's readout. Across supervised fine-tuning (SFT) and reinforcement learning (RL)-based membership inference methods, membership-specific effects appear in both the amount of decodable information and readout under SFT, while under RL-based membership inference methods they appear primarily in readout. Activation patching further localizes this membership-specific effect to intermediate layers. To examine whether these findings extend to a more general RL setting, we further study reinforcement learning with verifiable rewards (RLVR) contamination, where the training reward is independent of the reference solution. In this setting, we find that behavioral changes can emerge without a corresponding increase in likelihood-based membership inference signals.

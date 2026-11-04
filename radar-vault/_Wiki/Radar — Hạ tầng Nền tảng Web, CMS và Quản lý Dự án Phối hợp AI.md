@@ -24,7 +24,7 @@ updated: '2026-11-02'
 
 - Các nền tảng quản lý dự án và phát triển ứng dụng bắt đầu coi [[AI Agent]] như thành viên thực sự trong đội ngũ.
 - [[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành|It's a Plan]] cho phép cấp quyền, gán task và quản lý quy trình làm việc của [[AI Agent]] tương tự như nhân sự con người.
-- EmDash CMS ra đời như giải pháp hiện đại hóa WordPress dựa trên Astro và Cloudflare Workers.
+- EmDash CMS ra đời như giải pháp hiện đại hóa WordPress dựa trên Astro và [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới|Cloudflare Workers]].
 - Coolify và Medusa tiếp tục mở rộng hệ sinh thái [[Radar — Công cụ Phát triển và Triển khai Ứng dụng|PaaS]] tự host và nền tảng thương mại điện tử mã nguồn mở.
 
 ## Chi tiết

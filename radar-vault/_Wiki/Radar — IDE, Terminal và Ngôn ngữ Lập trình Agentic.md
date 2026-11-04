@@ -25,7 +25,7 @@ updated: '2026-11-03'
 - Trình trình IDE và Terminal thế hệ mới tích hợp trực tiếp khả năng quan sát, ra quyết định và tự sửa lỗi của [[AI Agent]].
 - ThinkRail (từ JetBrains) xây dựng môi trường IDE xung quanh agent `pi` với cơ chế cô lập không gian làm việc git-worktree.
 - [[Radar — Công cụ Lập trình AI, Kiểm thử và Ngôn ngữ Lập trình An toàn|Bend 2]] giới thiệu ngôn ngữ lập trình hiệu năng cao chạy song song trên GPU/CPU, sử dụng hệ thống chứng minh toán học (proofs) để ngăn AI tạo code lỗi.
-- Kimi Code CLI và Claude Code Game Studios hiện thực hóa mô hình lập trình Agentic chuyên sâu trong terminal và phát triển game.
+- [[Radar — Công cụ Lập trình AI, Kiểm thử và Ngôn ngữ Lập trình An toàn|Kimi Code CLI]] và Claude Code Game Studios hiện thực hóa mô hình lập trình Agentic chuyên sâu trong terminal và phát triển game.
 
 ## Chi tiết
 

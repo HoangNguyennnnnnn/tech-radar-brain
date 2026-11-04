@@ -6,7 +6,7 @@ aliases:
 - OSINT
 - Tự động hoá
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

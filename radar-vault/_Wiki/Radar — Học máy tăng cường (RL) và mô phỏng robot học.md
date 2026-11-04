@@ -10,7 +10,7 @@ aliases:
 - Reinforcement Learning
 - Microduck
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - MCP
 - Claude Code
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-28'
+updated: '2026-11-04'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
@@ -94,6 +94,7 @@ updated: '2026-10-28'
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]]
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]

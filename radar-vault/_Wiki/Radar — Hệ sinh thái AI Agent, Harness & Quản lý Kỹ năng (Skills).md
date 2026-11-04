@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codex
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-14'
+updated: '2026-11-04'
 ---
 
 # Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)
@@ -48,6 +48,7 @@ updated: '2026-09-14'
 - [[2026-09-09_radar_huggingfacefunes|huggingface/funes]] · [link](https://github.com/huggingface/funes)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]]
 - [[Radar — Hệ sinh thái Kỹ năng cho AI Agent (Agent Skills Ecosystem)]]
 - [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent (chi tiết)]]

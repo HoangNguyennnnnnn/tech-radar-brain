@@ -4853,3 +4853,20 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1068 gray
 
 ## [2026-11-03] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-04] radar | 3 note
+→ mode=llm · 0 cập nhật · 18 archived
+
+## [2026-11-04] evolve | Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ, Radar — Hệ sinh thái AI Agent & Công cụ Phát triển, Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)
+
+## [2026-11-04] evolve | Radar — Công cụ phát triển & Hạ tầng AI
+→ nối Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted, Radar — Hạ tầng & Công cụ phát triển (DevTools)
+
+## [2026-11-04] evolve | Radar — Công cụ tiện ích & Sáng tạo nội dung
+→ nối Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức (chi tiết), Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức, Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến (chi tiết)
+
+## [2026-11-04] link | 10 link / 7 trang
+→ cascade T0/T1 · 1077 gray
+
+## [2026-11-04] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

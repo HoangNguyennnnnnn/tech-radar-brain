@@ -22,7 +22,7 @@ updated: '2026-11-03'
 
 ## Điểm chính
 
-- [[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic|Kimi Code CLI]] từ Moonshot AI ra mắt dưới dạng tệp thực thi đơn duy nhất, hoạt động trực tiếp trong terminal.
+- [[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic|Kimi Code CLI]] từ [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Moonshot AI]] ra mắt dưới dạng tệp thực thi đơn duy nhất, hoạt động trực tiếp trong terminal.
 - Ngôn ngữ Bend 2 giới thiệu cơ chế ngăn chặn lỗi AI bằng cách xác minh chứng minh toán học (proofs) với tốc độ biên dịch cao trên CPU/GPU.
 - PR Agent cung cấp trợ lý tự động kiểm tra mã nguồn (Code Review) mã nguồn mở cho Pull Request trên GitHub, GitLab, Bitbucket.
 - [[AI Agent]] bán hàng tự trị [[Radar — Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung|Harvey]] hỗ trợ tìm kiếm khách hàng và gửi email tự động dựa trên gói đăng ký Claude/Codex có sẵn mà không tốn phí API.

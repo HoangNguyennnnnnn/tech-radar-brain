@@ -7,7 +7,7 @@ aliases:
 - Club-3090
 - Dify
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

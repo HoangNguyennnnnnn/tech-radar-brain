@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-04'
 status: draft
 source_count: 11
 ---
@@ -28,3 +32,6 @@ source_count: 11
 - [[2026-10-26_radar_TriliumNextTrilium|TriliumNext/Trilium]] · [link](https://github.com/TriliumNext/Trilium)
 - [[2026-10-24_radar_redlib-orgredlib|redlib-org/redlib]] · [link](https://github.com/redlib-org/redlib)
 - [[2026-10-25_radar_Renhuai123ziwei-doushu|Renhuai123/ziwei-doushu]] · [link](https://github.com/Renhuai123/ziwei-doushu)
+
+## Liên quan
+- [[Radar — Công cụ tiện ích & Sáng tạo nội dung]]

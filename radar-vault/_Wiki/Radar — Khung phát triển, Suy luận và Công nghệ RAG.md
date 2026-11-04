@@ -7,7 +7,7 @@ aliases:
 - PageIndex
 - Code-Graph-RAG
 source_count: 9
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

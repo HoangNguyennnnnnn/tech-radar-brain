@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-27'
+updated: '2026-11-04'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ Phát triển
@@ -51,6 +51,7 @@ updated: '2026-10-27'
 - [[2026-10-08_radar_morlutorea|morluto/rea]] · [link](https://github.com/morluto/rea)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]]
 - [[Radar — AI Agents & Công cụ hỗ trợ lập trình]]

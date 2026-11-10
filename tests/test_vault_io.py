@@ -109,6 +109,28 @@ def test_fast_yaml_loader_parses_same_as_default(tmp_path: Path):
     assert fast.body == plain.content
 
 
+def test_load_note_without_frontmatter_keeps_body_despite_hr_lines(tmp_path: Path):
+    # Trang agent ghi thẳng file (không frontmatter) nhưng có dòng kẻ `---`: trước đây đoạn giữa
+    # hai dòng kẻ bị parse như YAML → ScannerError làm gate chặn, hoặc mất chữ đầu thân.
+    body = (
+        "# ERCF v2\n\n> **Một ảnh → backbone**\n\n---\n\n# 1. SOTA\n\n"
+        "| a | b |\n|---|---|\n| [x](https://e.x) | y: z |\n\n---\n\nKết.\n"
+    )
+    p = _write(tmp_path, "nofm.md", body)
+    n = vault_io.load_note(p)
+    assert n.meta == {}
+    assert n.body == body.strip()
+
+
+def test_load_note_frontmatter_after_bom(tmp_path: Path):
+    # PowerShell (Out-File) ghi UTF-8 CÓ BOM — frontmatter vẫn phải được nhận.
+    p = tmp_path / "bom.md"
+    p.write_text("\ufeff---\ntype: concept\n---\nThân.\n", encoding="utf-8")
+    n = vault_io.load_note(p)
+    assert n.meta == {"type": "concept"}
+    assert n.body == "Thân."
+
+
 def test_load_note_cache_returns_independent_meta_and_sees_changes(tmp_path: Path):
     # Cache theo (mtime, size): note CŨ (mtime lùi 1 giờ) được cache; sửa meta trên kết quả không
     # được rò vào lần đọc sau; file đổi (mtime/size khác) phải parse lại.

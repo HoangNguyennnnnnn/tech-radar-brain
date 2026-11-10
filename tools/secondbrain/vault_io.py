@@ -74,6 +74,16 @@ class _FastYAMLHandler(frontmatter.default_handlers.YAMLHandler):
         kwargs.setdefault("Loader", self._LOADER)
         return yaml.load(fm, **kwargs)  # type: ignore[arg-type]
 
+    def split(self, text: str) -> tuple[str, str]:
+        # Truyền `handler=` thì `frontmatter.parse` BỎ bước detect() → note KHÔNG frontmatter mà có
+        # dòng kẻ `---` bị coi đoạn giữa hai dòng kẻ là YAML: ScannerError (gate báo "YAML hỏng",
+        # search/lint bỏ trang) hoặc âm thầm MẤT đoạn đầu thân. ValueError → parse() trả nguyên văn,
+        # meta rỗng = đúng hành vi mặc định của thư viện. BOM (file PowerShell ghi) vẫn được nhận.
+        text = text.lstrip("\ufeff")
+        if not self.FM_BOUNDARY.match(text):
+            raise ValueError("không có frontmatter")
+        return super().split(text)
+
 
 _FAST_YAML = _FastYAMLHandler()
 

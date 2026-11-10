@@ -7366,3 +7366,50 @@ orphan=0 broken=0 stale=240
 
 ## [2026-11-30] lint | 469 trang
 orphan=0 broken=0 stale=240
+## [2026-10-05] query | 
+
+## [2026-10-05] query | 
+
+## [2026-10-14] save | Kolmogorov-Arnold Networks (KAN)
+→ [[Kolmogorov-Arnold Networks (KAN)]] (created)
+
+## [2026-10-14] save | Kolmogorov-Arnold Representation Theorem
+→ [[Kolmogorov-Arnold Representation Theorem]] (created)
+
+## [2026-10-14] save | B-spline
+→ [[B-spline]] (created)
+
+## [2026-10-14] save | Grid Extension
+→ [[Grid Extension]] (created)
+
+## [2026-10-14] save | KAN Simplification and Interpretability
+→ [[KAN Simplification and Interpretability]] (created)
+
+## [2026-10-14] save | Learnable Activation Networks
+→ [[Learnable Activation Networks]] (created)
+
+## [2026-10-14] evolve | Learnable Activation Networks
+→ nối Grid Extension
+
+## [2026-10-14] save | Multi-Layer Perceptron
+→ [[Multi-Layer Perceptron]] (created)
+
+## [2026-10-14] save | Physics-Informed Neural Networks
+→ [[Physics-Informed Neural Networks]] (created)
+
+## [2026-10-14] save | pykan
+→ [[pykan]] (created)
+
+## [2026-10-14] update | Catastrophic Forgetting
+→ merged (2 nguồn)
+
+## [2026-10-14] lint | 469 trang
+
+## [2026-10-14] lint | 469 trang
+
+## [2026-10-14] lint | 469 trang
+
+## [2026-10-14] query | subq sub-query decomposition thuật toán tìm kiếm thông tin
+
+## [2026-11-10] repair | ERCF
+khôi phục 14 trang ERCF bị xoá ngoài tool (link gãy từ v2.1/v3/FGI-Net) · frontmatter cho 2 trang ERCF v2 · 2 trang ERCF v3 trong archive/ → status archived, alias 'ERCF v3' chỉ còn ở bản Eye Transplant

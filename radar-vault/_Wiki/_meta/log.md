@@ -5193,3 +5193,5 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1224 gray
 
 ## [2026-11-30] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+## [2026-10-03] lint | 1537 trang
+orphan=0 broken=0 stale=0

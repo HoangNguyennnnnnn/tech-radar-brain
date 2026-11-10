@@ -1,13 +1,15 @@
 ---
-source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+type: concept
+source_count: 2
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
+- 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
 status: draft
 summary: Hiện tượng mạng nơ-ron quên đột ngột thông tin cũ khi học thông tin mới,
   một thách thức trong Test-Time Training.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-10-14'
 aliases: []
 ---
 
@@ -30,3 +32,10 @@ Kết quả thực nghiệm với [[Llama 3.1 8B]] đã chứng minh rằng [[La
 - [[Context Bottleneck]]
 - [[LLM-as-judge confound]]
 - [[Forgetting curve]]
+
+## Cập nhật [2026-10-14]
+
+**Trong ngữ cảnh của [[Kolmogorov-Arnold Networks (KAN)]]:**
+*   **Nguyên nhân ở [[Multi-Layer Perceptron|MLP]]**: Các mạng truyền thống sử dụng hàm kích hoạt toàn cục (global activations như ReLU, SiLU, Tanh). Khi học dữ liệu mới, bất kỳ thay đổi nào cũng lan truyền không kiểm soát ra toàn bộ không gian tham số, phá hủy tri thức cũ.
+*   **Giải pháp tự nhiên của KAN**: Nhờ tham số hóa hàm kích hoạt bằng [[B-spline]] có giá trị cục bộ (local compact support), một mẫu dữ liệu chỉ ảnh hưởng đến vài hệ số spline lân cận. Các vùng tham số ở xa lưu trữ tri thức cũ hoàn toàn được bảo toàn.
+*   **Thực nghiệm**: Trên bài toán hồi quy 1D liên tục với 5 đỉnh Gaussian (5 Gaussian peaks) nạp tuần tự, KAN chỉ tái cấu trúc vùng dữ liệu của pha hiện tại và duy trì nguyên vẹn các đỉnh đã học ở pha trước, trong khi MLP hoàn toàn bị xóa sạch thông tin cũ.

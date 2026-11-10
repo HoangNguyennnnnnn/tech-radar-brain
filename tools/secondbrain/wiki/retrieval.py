@@ -599,7 +599,8 @@ def query_context(
             if len(graph_added) >= neighbor_budget:
                 break
     ordered = direct + graph_added
-    log_event(vault, "query", question[:80])
+    if question.strip():                 # client gọi câu rỗng → đừng để dòng `query | ` rỗng vào sổ
+        log_event(vault, "query", question[:80])
     snip = {h.title: h.snippet for h in hits}
     q_tok = _tok(question)               # list (không dùng lại tên q_terms = set ở phần index trên)
     left = body_budget if body_budget > 0 else None      # None = không giới hạn (hành vi cũ)

@@ -944,6 +944,19 @@ def test_query_context_full_body_returns_page_body(tmp_path: Path):
     assert len(body) > 200 and "nội dung dài" in body        # full page, không phải snippet 200
 
 
+def test_query_context_blank_question_not_logged(tmp_path: Path):
+    # MCP từng nhận câu hỏi rỗng → log.md có dòng `## [..] query | ` trống, nhiễu sổ ghi.
+    _page(tmp_path, "RAG", "retrieval augmented generation")
+    wiki.rebuild_index(tmp_path)
+    wiki.query_context(tmp_path, "   ", k=3)
+    wiki.query_context(tmp_path, "retrieval", k=3)
+    import re
+
+    log = wiki.log_path(tmp_path).read_text(encoding="utf-8")
+    assert "query | retrieval" in log
+    assert not re.search(r"query \|\s*$", log, re.M)
+
+
 def test_answer_feeds_full_page_not_snippet(tmp_path: Path, monkeypatch):
     # Câu khác biệt nằm SAU mốc 200 ký tự → chỉ lọt vào prompt nếu answer đọc full body.
     tail = "ĐIỂM_MẤU_CHỐT_CUỐI_TRANG"

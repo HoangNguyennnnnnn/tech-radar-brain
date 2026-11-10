@@ -9,7 +9,7 @@
 ## 0. Chuẩn bị (1 lần)
 
 ```bash
-cd c:/Users/admin/Desktop/Intern/Second_Brain
+cd c:/Users/admin/Desktop/Hoc/Intern/Second_Brain
 uv sync --extra ai                          # cài litellm (ingest) + fastembed (search)
 uv run python scripts/fetch_embed_model.py  # tải model embedding (1 lần)
 echo '{"jsonrpc":"2.0","method":"initialize","params":{},"id":1}' | uv run sb-mcp
@@ -30,7 +30,7 @@ Mọi client đều dùng đoạn này (Windows — dùng **đường dẫn `uv.
   "mcpServers": {
     "secondbrain": {
       "command": "C:\\Users\\admin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\uv.exe",
-      "args": ["run", "--directory", "c:/Users/admin/Desktop/Intern/Second_Brain", "sb-mcp"],
+      "args": ["run", "--directory", "c:/Users/admin/Desktop/Hoc/Intern/Second_Brain", "sb-mcp"],
       "env": { "SB_MCP_CLIENT": "cursor" }
     }
   }
@@ -71,7 +71,7 @@ trong `"mcpServers"`, đừng ghi đè cả file.
 CLI npm trên máy này đang hỏng (thiếu binary). Cài lại rồi đăng ký user-scope:
 ```bash
 npm install -g @anthropic-ai/claude-code
-claude mcp add -s user secondbrain -- "C:\Users\admin\AppData\Local\Programs\Python\Python310\Scripts\uv.exe" run --directory c:/Users/admin/Desktop/Intern/Second_Brain sb-mcp
+claude mcp add -s user secondbrain -- "C:\Users\admin\AppData\Local\Programs\Python\Python310\Scripts\uv.exe" run --directory c:/Users/admin/Desktop/Hoc/Intern/Second_Brain sb-mcp
 claude mcp list      # kiểm tra
 ```
 

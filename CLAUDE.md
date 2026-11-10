@@ -40,7 +40,7 @@ luôn cập nhật. Người dùng: tìm nguồn, hỏi câu đúng. LLM: tóm t
 ## 3. Lệnh (giải thích + số đo từng lệnh: [`docs/BAN-DO-CODE-VA-LENH.md`](docs/BAN-DO-CODE-VA-LENH.md))
 
 ```bash
-uv sync --extra ai && uv run pytest && uv run ruff check .   # PHẢI xanh trước khi báo "xong"
+uv sync --all-extras && uv run pytest && uv run ruff check .   # (--all-extras: chỉ --extra ai sẽ GỠ pytest/ruff/pypdf) PHẢI xanh trước khi báo "xong"
 uv run sb setup                      # wizard non-tech: chọn AI + key → .env, model, MCP, Obsidian
 uv run sb capture url|file|rss|commit|meeting <...>          # → 00_Inbox (raw, bất biến)
 uv run sb wiki ingest <note> [--verify]                      # raw → trang wiki (cần LLM)

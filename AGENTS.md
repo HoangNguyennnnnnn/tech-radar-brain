@@ -78,7 +78,7 @@ AI/IT gom mỗi đêm (server **tech-radar**, `scripts/nightly.ps1` 02:00).
 
 ## 3. Lệnh hay dùng
 ```bash
-uv sync --extra ai && uv run pytest && uv run ruff check .      # PHẢI xanh trước khi báo "xong"
+uv sync --all-extras && uv run pytest && uv run ruff check .      # (--all-extras: chỉ --extra ai sẽ GỠ pytest/ruff/pypdf) PHẢI xanh trước khi báo "xong"
 uv run sb wiki query|ask|search "<câu hỏi>"                      # truy hồi (ask cần LLM)
 uv run sb wiki lint · sb wiki gate · sb wiki repair [--apply]    # sức khoẻ vault (0 LLM, repair DRY-RUN)
 uv run sb wiki dedupe → sb wiki merge "<GIỮ>" "<GỘP>" [--apply]  # gộp trùng (DRY-RUN mặc định)

@@ -11,14 +11,14 @@
   "mcpServers": {
     "secondbrain": {
       "type": "stdio",
-      "command": "c:\\Users\\admin\\Desktop\\Intern\\Second_Brain\\.venv\\Scripts\\sb-mcp.exe",
+      "command": "c:\\Users\\admin\\Desktop\\Hoc\\Intern\\Second_Brain\\.venv\\Scripts\\sb-mcp.exe",
       "args": []
     },
     "tech-radar": {
       "type": "stdio",
-      "command": "c:\\Users\\admin\\Desktop\\Intern\\Second_Brain\\.venv\\Scripts\\sb-mcp.exe",
+      "command": "c:\\Users\\admin\\Desktop\\Hoc\\Intern\\Second_Brain\\.venv\\Scripts\\sb-mcp.exe",
       "args": [],
-      "env": { "SB_VAULT_PATH": "c:/Users/admin/Desktop/Intern/Second_Brain/radar-vault" }
+      "env": { "SB_VAULT_PATH": "c:/Users/admin/Desktop/Hoc/Intern/Second_Brain/radar-vault" }
     }
   }
 }

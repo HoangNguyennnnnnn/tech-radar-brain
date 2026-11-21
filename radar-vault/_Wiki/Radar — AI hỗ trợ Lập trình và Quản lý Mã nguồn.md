@@ -7,7 +7,7 @@ aliases:
 - git-ai
 - No AI Slop
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -7,7 +7,7 @@ aliases:
 - Apache OpenDAL
 - Directus
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - OhMyKeymint
 - EchoMuse
@@ -13,9 +7,15 @@ aliases:
 - Remotion
 - Hyperswitch
 - Tinycast
-updated: '2026-09-21'
-status: draft
 source_count: 10
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-09-21'
 ---
 
 # Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở

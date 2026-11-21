@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-11-02'
+updated: '2026-11-21'
 ---
 
 # AI Tạo Nội dung và Thiết kế — Chi tiết
@@ -29,4 +29,5 @@ updated: '2026-11-02'
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
 
 ## Liên quan
+- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]

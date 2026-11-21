@@ -12,7 +12,7 @@ aliases:
 - Kornia
 - Trilium Notes
 - Ziwei Doushu
-updated: '2026-11-04'
+updated: '2026-11-21'
 status: draft
 source_count: 11
 ---
@@ -46,6 +46,7 @@ source_count: 11
 - [[2026-10-25_radar_Renhuai123ziwei-doushu|Renhuai123/ziwei-doushu]] · [link](https://github.com/Renhuai123/ziwei-doushu)
 
 ## Liên quan
+- [[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở]]
 - [[Radar — Công cụ tiện ích & Sáng tạo nội dung]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]]

@@ -6,7 +6,7 @@ aliases:
 - WeatherNext 2
 - Harvey LAB
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

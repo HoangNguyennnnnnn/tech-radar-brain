@@ -7,7 +7,7 @@ aliases:
 - Skill Store
 - Diagram Design
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

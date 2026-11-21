@@ -7,7 +7,7 @@ aliases:
 - Polar
 - Linkwarden
 source_count: 14
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

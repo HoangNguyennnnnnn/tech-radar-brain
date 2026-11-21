@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-12
-status: draft
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-09-12
 ---
 
 # Trình duyệt ẩn danh & Tối ưu hóa cho AI Agent — Chi tiết

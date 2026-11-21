@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - TimesFM
 - LongCat-Video
@@ -15,9 +9,15 @@ aliases:
 - GLiNER2
 - QuantMind
 - GRPO
-updated: '2026-09-21'
-status: draft
 source_count: 6
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-09-21'
 ---
 
 # Mô hình AI tạo sinh & Công nghệ đa phương tiện

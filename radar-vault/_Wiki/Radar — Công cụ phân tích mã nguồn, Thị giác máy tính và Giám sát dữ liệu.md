@@ -5,7 +5,7 @@ aliases:
 - changedetection.io
 - Marinara Engine
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

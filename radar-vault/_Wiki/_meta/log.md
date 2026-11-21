@@ -4870,3 +4870,38 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1077 gray
 
 ## [2026-11-04] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-21] radar | 9 note
+→ mode=llm · 0 cập nhật · 355 archived
+
+## [2026-11-21] evolve | Radar — Khung đa agent và hệ thống điều phối AI tự động
+→ nối Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems) (chi tiết), Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent, Radar — Nền tảng tự động hóa quy trình và điều phối công việc
+
+## [2026-11-21] evolve | Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc
+→ nối Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent (chi tiết), Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent, Radar — Công cụ điều khiển phần cứng & Robot
+
+## [2026-11-21] evolve | Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung
+→ nối Radar — Các công cụ tiện ích và Bảo mật
+
+## [2026-11-21] evolve | Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API
+→ nối Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI, Radar — Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng, Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference
+
+## [2026-11-21] evolve | Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game
+→ nối Radar — AI Tạo Nội dung và Thiết kế (chi tiết), Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent, Radar — Công nghệ Tạo hình 3D, Video & Đồ họa
+
+## [2026-11-21] evolve | Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ
+→ nối Radar — Ứng dụng AI Chuyên biệt- Nhập liệu, Ghi chú và Giao diện Sáng tạo (chi tiết), Radar — Ứng dụng AI Chuyên biệt- Nhập liệu, Ghi chú và Giao diện Sáng tạo, Radar — Trợ lý AI Cá nhân, Máy Game Cầm tay và Terminal Tài chính (chi tiết)
+
+## [2026-11-21] evolve | Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt
+→ nối Radar — An toàn AI, Vượt rào và Khả năng Giải thích, Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn
+
+## [2026-11-21] evolve | Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở
+→ nối Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức
+
+## [2026-11-21] evolve | Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng
+→ nối Radar — Bảo mật, Quyền riêng tư và Mạng (chi tiết), Radar — Bảo mật, Mạng & Công cụ tiện ích, Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa
+
+## [2026-11-21] link | 34 link / 26 trang
+→ cascade T0/T1 · 1087 gray
+
+## [2026-11-21] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

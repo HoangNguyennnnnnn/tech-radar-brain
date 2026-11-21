@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-17
-status: draft
 source_count: 1
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-09-17
 ---
 
 # Công cụ và Nền tảng Tài chính Cá nhân — Chi tiết

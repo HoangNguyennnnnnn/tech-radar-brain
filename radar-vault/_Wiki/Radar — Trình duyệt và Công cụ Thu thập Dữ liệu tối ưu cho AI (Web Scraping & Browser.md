@@ -7,7 +7,7 @@ aliases:
 - Ego-lite
 - Crawlee
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

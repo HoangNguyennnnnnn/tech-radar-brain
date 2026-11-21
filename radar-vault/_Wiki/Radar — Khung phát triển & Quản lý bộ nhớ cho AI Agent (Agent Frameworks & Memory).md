@@ -7,7 +7,7 @@ aliases:
 - Flowise
 - Autoresearch
 source_count: 8
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

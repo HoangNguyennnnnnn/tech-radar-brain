@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - SASE
 - eBPF
@@ -9,12 +8,13 @@ aliases:
 - NestJS
 - Droid ASC
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-09-21'
 ---
 

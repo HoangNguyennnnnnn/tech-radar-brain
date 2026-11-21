@@ -25,7 +25,7 @@ updated: '2026-10-08'
 
 - RedAmon là framework Red Team tự động bằng AI, giải quyết thành công 97.1% bài kiểm thử bảo mật web XBOW hoàn toàn black-box và tự động tạo pull request sửa lỗi.
 - Nền tảng ARES cung cấp khả năng tự động hóa chiến dịch Red Team có kiểm soát, tích hợp cơ chế ScopeGuard chống tràn phạm vi và trình giải quyết tấn công dạng DAG.
-- OpenCTI tiếp tục nâng cấp nền tảng quản lý tri thức đe dọa an ninh mạng (CTI) dựa trên tiêu chuẩn STIX2 và tích hợp MITRE ATT&CK.
+- OpenCTI tiếp tục nâng cấp nền tảng quản lý tri thức đe dọa an ninh mạng (CTI) dựa trên tiêu chuẩn STIX2 và tích hợp [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt|MITRE ATT&CK]].
 - Thư viện Python chính thức của [[Radar — An ninh mạng, Giám sát và Kiểm thử Tự động|Shodan]] hỗ trợ tìm kiếm thiết bị kết nối Internet, tra cứu IP hàng loạt và API truyền dữ liệu thời gian thực.
 - GhostTrack là công cụ OSINT mã nguồn mở hỗ trợ thu thập thông tin vị trí, số điện thoại và tài khoản mạng xã hội.
 

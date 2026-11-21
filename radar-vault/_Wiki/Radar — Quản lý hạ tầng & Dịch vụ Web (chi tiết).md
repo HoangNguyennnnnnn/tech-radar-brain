@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-09-10
-status: draft
 source_count: 13
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-09-10
 ---
 
 # Quản lý hạ tầng & Dịch vụ Web — Chi tiết

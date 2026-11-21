@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-09-14
-status: draft
 source_count: 1
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-09-14
 ---
 
 # AI trong Y sinh & Di truyền học (AI in Biomedicine & Genomics) — Chi tiết

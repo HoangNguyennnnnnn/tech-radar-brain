@@ -1,18 +1,604 @@
 ---
-type: rss-capture
-created: 2026-06-27
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-06-27
+published: Fri, 26 Jun 2026 17:06:55 +0000
 source: https://openai.com/index/previewing-gpt-5-6-sol/
-published: "Fri, 26 Jun 2026 17:06:55 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Previewing GPT‑5.6 Sol: a next-generation model
 
 > Nguồn: https://openai.com/index/previewing-gpt-5-6-sol/ · 📅 Fri, 26 Jun 2026 17:06:55 +0000
 
-System card: https://deploymentsafety.openai.com/gpt-5-6-preview 
- Comments URL: https://news.ycombinator.com/item?id=48689028 
- Points: 777 
- # Comments: 478
+OpenAI 0 0 . 0 . . 0 . . .
+ . 0 . 0 0 0 0 . 0
+ . . . 0
+ . . .. 0 0 .
+ . 0 . .
+ 0 0 .
+ . . . . .. . . . . . 0
+ 0 . . . . 0 . 0
+ . . . . 0 . . . . .. ..
+ . . . . 0 . . .
+ . 0 .
+ 0 0 . . . . .
+ . 0 . 0
+ 0 . . . 0 . . . . .
+ 0 . . . . 0 . .
+ . 0 0 0 .
+ . . .. . . .
+ . 0 0. 0 0 . .
+. 0 . .0 . 00 . 0
+ . . 0 . . . . .
+ . . 0 . . . . .
+. . 0 0 0 . . . 0 . . . 0 0
+ . . . . . . 0 .
+ . . . . . . . . 0 .. . . . 0 . .0
+ 0 .
+ . . . ..
+ 0 . . . 0 0 .
+ 0 .
+ 0 . .. .
+ . . .. . . . . .
+ . . .
+ 0 . 0
+. 0 . .0. .
+ . . . 0 . .
+ 0 . . .
+ . .. . . . . .
+ .. . . .
+ 0 . . 0 .
+ . . 0 . . ..
+ . . .
+ 0 .
+ . . . . 655655555555
+ 55555666655555.665
+ 555556565.55555655555665
+ 566656655555.565665556565.65
+ 555.55555655556565.56656.5555556
+ 5555.555555.55565655555.5665555655
+ 56.6.565.5.66..55655665.55555555.556
+ 56.566555.556556556.665556556565665.5.55
+ 55555.55555655555.55565.565.66555555.5.5
+ 65.555566555...565555..5.555.565555.56.655
+ 556.5555656556.56555.55556556555555565665565
+ 5556.55555555555566555.5566.5555.556656.655556
+ 6.555555655556565565.55.5555655555555555.66555
+ .66555.5.65555555655566555555.665556.5555.565566
+ 5555.655555655.65.5.5565.55.655..55656.555555555
+ 5665.55555565656.55556.5..6656565555656555.65555
+56.55655566555566565...5.5556.56.5655.555555655555
+6555555555556555555555555.555565565556.55.55565556
+5555.65555556565555556555.56665556566556.5556.5655
+.5665.5.55555555565556566556565655.6655556.5555555
+56656.565565555.5556.555555655555.5.55655.65.66.56
+56.55.655555555555555555.565..55666555555555.55555
+5555.556555665.5555555.555655555.5556565.555566555
+.665565656566.5566655556565655656.5..55.6.65556655
+ 55.565.55666555555566.5555555555566..55555556..6
+ 55.555556655.56566.6565655.555.555655.5655555555
+ 665555555.555556665.6566555565565.55565565565556
+ 655.55555555555.5.55.65655566.5566565.55555.55
+ 56555565.556.5666666555.65665555565556655.5565
+ 5.555656555555555555655..5.5.655555655565555
+ 56655665556565655555.665555556555565566655
+ .6655665.665555.55655655565665565555.555
+ 5555555655555565565555555.5.55.66656555.
+ 5565555556665.5.6555665556.665565555
+ 6.66566555555..5555555555555655555
+ 556656555555.55555555555555.5556
+ 56..5556665655.5565555555556
+ .55555655655..6665555655
+ 6565656.5555555555
+ 565555555665 565 5 
+ 6 5 
+ 5 5 5 5 
+ 6 5 5 5 
+ . 5 5 5 6 5 
+ 55 5 6 55 5 55 
+ 6 . 5 
+ 5 5 5 5 5 5 6 565 5 
+ 5 . 55 5 5 
+ 5 5 . 5 . 5 56 555 6 
+ 6 6 5 .5 65 5 6 
+ 5 6 5 5 5 5 5 .6 
+ 5 65 5.55 5 . 
+ 66 5 55 65 6 . 
+ 5 5 5 5.6 
+ . 6 55 . 6 6 5 
+ 5 5 5 56 5 5 
+6 5 55 56 5 65 5 
+ 5 5 5 .56 5 6 5 6 6 5 5
+ 5 6 5 5 
+ 6 5 . 5 5 5 5 
+ 5 5 55 55 5 
+ 5 5 6 5 6 . 5 
+. 5 6 5 5 . 5 
+ 5. . 6 5 . 5 . 5 
+ .5 .6 5 5 5 5 
+ 5 6 5 6 5 55 6 5 5 
+ 5 5 5 5 
+ 5 6 6 6 6 5 6 
+ 5 55 . 5 5 
+ 6 55 5 5 5 5 
+ . 6 5 5 5 
+ 55 5 5 5 5 . 5 5 
+ 5 5 65 5 
+ . 5 555 
+ 55 5 55 5 
+ . 5 5 5 5 
+ . 5 ..6 55 5 
+ 5 55 555 
+ 6 5 5 5 
+ 55 
+ 5 6 65 5 
+ 5. 
+ 5 6 5 5 
+ 5 5 6 
+ .5 6 5 5 
+ . 5 5 5 6 66 
+ 55 5 6 6 . 
+ 6 5 5 6 5 5 5 5 
+ 5 56 6 6 5 5 5 
+ 5 5 5 6.55 5 66 5 5 
+ 5 6 55 5 5 55 
+ . . 5 . 6 5 5 5 
+ 5 6 55 . 5 5 
+ 5 65 5 5 6 
+ 6 .. . 55 5 5 
+ 55 5 5 5 6 5 5 56
+ 5 65 5 5 
+ 6 5 5 56 . 55 6 5 
+ 6 5 55 5 . . 66 
+ 6 . 5 5 5 5 
+ 5 5 5 5 55 5 5
+ 6 6 . 5 5 5 5 6 6 
+ 5 6 5 5 5 5 5 5 . . 
+ 5 5 5 5 6 .5 5 5.5 5 
+ 6 6 . 55 6 
+ 6 . 55 5 6 5 
+ 6 5 5 6 6 5 65 5 6 
+ 6 5 5 6 6 5 
+ 6 5 6 5 5 
+ 6 566 .5 5 6 65 . 
+ 5 55 65 6 5 
+ 5 55 . 5 6 55 6 6 5 5 
+ 5 55 
+ 565 55 5 5 
+ 5 5 5 5 5 
+ 6 
+ 6 6 5 
+ 5 5 
+ 5 6 .6 
+ 5 .5 5 5 5 5 
+ 5 
+ 5 55 5 6 5. 
+ 5 6 5 55 
+ 5 5 5 6 
+ 5 6 5 
+ 5 . 5 
+ 66 5 . 6 5 
+ . 5 . 5 6 5 5 65 
+ . 55 5 6 5 5 6 5 
+ 6 55 
+ 5 55 5 5 . 5 
+ 5 5.6 . 5 5 555 
+ 6 5 56 65 . 5 55 5 5 5 
+ 6 5 6 . . 5 5 6 . 5
+ 55 5 55 5 5 . 55 6 
+5 5 6 5 
+. .5 5 55 55 5 6 5 6 55
+ 5 5 5 6 5 . 5 . 6
+ 5 .5 .55 
+ 5 5 . 5 55 . 5 6 5 6 
+ 6 5 5 6 . 
+ 6 5 5 6 555 6 
+ 55 6 5 5 5 
+ 55 5.55 6 5 6 
+ 5 55 5 .6 6 
+ 5 . 6 5 
+ 65 5 55 . 5 5 555 
+ 6 56 6 5 5 6665 
+ 6 6 55 
+ 6 5 . 6 
+ 55 . 5 6 5 
+ 6 6 5 5 5 5 
+ 6 . 5 5 
+ 5 6 
+ 55 5 6 65 
+ 5 5 
+ 5 5 6 5 
+ 55 6 
+ 5 6 
+ 66 5 5 5 6 6 5. 
+ 55 5 5 6. 5 5 6 
+ 5 5 6 
+ 6 6 5 55 6 5 5 
+ 5 . 5 5 . 
+ . 5 6 . 6 5 
+ 5 5 . .5 . 5 
+ 55 5 5 5 5 
+ 5 5 6 5 5 
+ 6 5 5 5 5 65 5 5 6 5 
+ . 6 6 5 555 5 66 
+ 5 5 5 . . 5 
+ 6 5 .5 5 5 
+ 6.5 6 5 5 6 5 65 
+ 5 55 55 5 5 556 5 
+ 6 556 55 5 6 5 5 6 
+ 5 5 6 5 6 5 5 5 
+56 5 6 5 5 5 5 6 5 
+5 . 55 5 5 5 655 5 
+5 5 6 5 5.5 5 
+ 5 6 5 5 6 6 5 6 
+ 5 5 6 5 555 6 5 6 
+ 5 6 5 5 5 
+ 5 5 6 5 5 6 
+ 5 5 5 6 5 5 .5 
+ 5 6 5 5 5 5 5 5 
+ . 5 5 5 6 5 
+ 55 5 6 5 5 
+ . 5 5 5 5 
+ 5 5 56 55 5 6 5 
+ 5 6 6 5 
+ 6 55 . 5 5 5 6 5 
+ 6 5 
+ 6 5. 
+ 
+ 5 6 . 5 5 
+ 55 6 5 5 5 
+ 5 5 6 5 5 5 
+ 5 5 5 6 5 
+ 6 55 5 
+ 5 6 5 
+ 5 5 55 5 5 5 5 
+ 5 . 56 6 5 5 5 
+ 6 6 . 6 6 6 6 5 5.55 
+ 55 5 5 5 5 5 5 6 5 
+ . 5 . 5 5 . 
+ 5 5 6 
+ 5 5 5 5 6 . 5 6 
+ . 5 6 5 .5 5 
+ 55 5 5 6 5 55 6 
+ 56 5 5 56 5 5 
+ 5 55 5 5 . 6 6 
+ 5 6 . 5 5 5 
+ 5 55 55 
+ 555 5 5 6 5 . 5 
+ 65 . 5 5 55 
+ 56 5 5 5 . 5 
+ 5 5 55 5 5. 6 5 5
+ . 5 5 65 5 5 6 5 
+ 6 65 6 6 5 . 55 5
+ 5 6 55 . 
+ . 5 5 5 6 
+ 66 5 5 5 5 
+ 55 565 5 6 . 5 
+ 5 5 5 6 6 5 66 5 
+ 5 5 5 5 . . 5 
+ 56 6 5 65 5 
+ 5 5 5 5 
+ 5 5 5 . 5 6 
+ 56 6 
+ .6 5 5 55 5 5 
+ 5 5 55 
+ . 6 6 5 5 5 
+ 5 5 5 
+ 6 
+ 5 5 
+ 6 
+ 6 
+ 66 5 6 5 56 6 
+ 6 5 5 
+ . 5 .5 . 6 
+ .5. 6. . 5 . 
+ 6 5 
+ 5 55 55 5 5 . 5 
+ 5 5 . 
+ 55 5 5 5 5 5 6 5 
+ 5 . 5 
+ 5 55 5 5 5 5 6 
+ 5 5 5 5 6 
+ 5 . 5 5.5 6 . 56 5 
+ 5 6 5 56 5. 
+5 5 6 5 5 5 5 5 5 
+ . 5. 
+ . 6555 56 . 
+ 656 5 6 . 5 
+ . 5 . 5 5 5 6 6 
+ 5 6 5 565. 6 5 5 
+ 555 5 65 5 
+ 5 6 65 56 . 5. 5 6 
+ 5 55 5 6 5 
+ 5 6 6 6 6 5 . 5 6 55 5 
+ 5 5 5 .65 6 5 5 5 5 
+ 55 5 5 . . 5 . 6 5 5 
+ 5. . 55 5 5. 
+ 55 55 5 5 5 6 
+ 5 55. 5 56 
+ 5 5 6 5 65 655 65 
+ 5 5 5 5 . 
+ 5 66 5 . 5 
+ 6 5 5 
+ 55 5 5 5 55. 6 
+ 6 56 6 5 5 5 
+ 5 6 5 6 5 5 
+ 5 
+ 5 6 5 6 5 6 6 6 5 5 5 5 5 5 5 5 6 5 . . 5 . 5 5 5 5 5 5 5 . . 5 5 . . 5 5 5 5 5 6 5 6 5 5 5 5 . 6 5 5 . 6 5 5 5 5 6 5 5 . 5 6 5 5 . 5 5 5 5 5 6 5 5 6 5 6 . 5 5 6 5 5 5 5 . 5 5 5 5 5 . 5 5 5 5 5 5 6 6 6 5 5 . 5 5 5 5 5 . 6 6 5 5 5 5 6 6 5 5 5 . 5 5 6 6 5 5 5 6 5 5 5 6 5 5 5 6 5 5 6 5 5 5 . 5 5 . 6 6 6 5 5 5 5 5 5 6 6 5 . 5 5 5 5 
+ 5 5 5 . 6 . . . 6 . 5 . . 6 . . 5 . . 5 5 5 5 5 5 
+ 
+ 
+ 565...65
+ 6555.5..6..565
+ .5....566.5.555655
+ 56.55.6555.5566656.5
+ 5565.5556.5...6..656.6
+ .65.56.566555555.5656..5
+ 656555565.65.6.5555566.556
+ 66.565.55566565555.5.555..
+5555556555.6565.6555556.6565
+5...56.55555...5..655.55..56
+5655.666665.5566.5655..56665
+55655566665.65555555655555..
+5.66556.5...55.56.6.5.5.55.6
+.6.5.65555..565.5555.55666..
+565.5565..66556..56.555.655.
+ 5.55556....5.6555.65..5..6
+ 56566556.5665556556555.6.6
+ 55.5555555..6..565655.65
+ 665.56565556555565.555
+ .555566.66..566..655
+ 56.65655566.655...
+ .65665556.6656
+ 56.55555 65 . 6 
+ 5 5 5 
+ . . 5 6. 6 5 
+ 5 55. 5 5 5 56 
+ 6 6 . .. 6.6 
+ 6 55 5. 56 5 
+ 5 6 5 5 . 
+ 6 5 5 66 5 . 
+ 55 55 5 . 5. 6 
+ . .5 5 . 5.. . 
+ 66 . 5 6 
+5 55 6 6 5 
+ . . 5 5 5 5 
+ 6 6 5 65 5 5 6 
+ 6 5 . 5 5 6 
+ 5 6 . 5 5 65 . 
+ 6 5 6 56 6 
+ 555 55 .. 
+ . 6 6 . 
+ 5 6 .5 6 
+ . 6. 5 . 
+ . 5 . 5 
+ 6 5 5 
+ 5 5 
+ . 55 5 
+ . 6 5 6 
+ . 5 
+ 5 5 5 
+ 55 . 5 
+ 6 5 5. 
+ 5 65 5 
+5 . . . 5 
+ 5 6 6 . 6 5 . 6 
+ 56 5 6 5 55 5 
+ 66 56 .. 5 6. . . 5 
+ 5 5 55 5 6 
+5 . 65 . 56 55 . 
+ . 6 6 
+ 56 . 5 6 
+ 5 .5 6 .6 
+ 6 5 5 5 55 
+ 6 6 . 55 
+ 6 56 6 65 . 
+ 5 6 6 6 6 
+ 55 5 . . 
+ . .. .. 6 
+ .. 5 
+ 5 
+ 5 . 5 . 6 
+ 6 . .5 . 
+ 6 5 . 5 6. 5 6 
+ 555 6 5 5 5 
+ 6 5 5 65
+ 6 5 5 65 .5 56
+5 . 6 5 6 5 5
+ 6 6 5 55 . 
+5. 5 . 6 . 6
+. . .5 5 5 . ..
+ 5 66 56. . 5 
+ . 5. .5 . 
+ 5 56655 5 5. . 
+ 5 5 
+ 6 65 55 555 
+ .5 5 6. . . 6 
+ 5 555 
+ 6 55 
+ 5 .5 5 
+ 6 5 6 
+ 5. 6 5 
+ 6 . 6 6 .5 
+ 5 5 55 5. 6 
+ . 56 6 5 56 . 
+ 65 5 6 5 6 556 
+ 6. . 5 5 . 5 . 
+5 5 56 655 5 6. 
+ 5 5. 5. 
+ 65 5 5 56 . 6 
+ 5 6 . 5 5 5 5 .
+ 5 5 . 
+ . . . 5 6 
+ 5 . 5 .
+ 5555 . .. 5 . 
+ 5 6 655 
+ 5 ..6 65 55 5 
+ 5 6 5 5 
+ 5 6 
+ 6 . 
+ 6 6 . 5 . 5 6 5 . . 6 6 5 5 . 5 5 5 6 5 6 . 6 6 . 5 6 . . . 6 . . 5 6 5 5 . 5 6 . 6 6 5 6 
+ 
+ 
+ 556565
+ 56.5666.66
+ 5555.6.6....
+.5.5...56.556.
+55656.55..655.
+5....555555.55
+.6.5.5566565.5
+6.65.566.5..6.
+ 556.555.5.6.
+ 66.55.6555
+ 6.5.55 5 6 
+ 6 66 
+ 5 . . 
+ . . . .
+ 6 5 
+5 . 5 5 5
+ 6.5. 66 5. 
+6.65 .6 
+ 5 
+ 6 5 5 
+ 5 5 
+ 5 . 
+ 5 6. . 
+ 5 
+5 5 . 5. 
+ . . 5 . 
+. 56 5
+ .
+ 5 . 5. . 
+ 6 . 
+ 5 565 
+ 6 5 6 
+ 5 5 . . 
+.5 5 5 
+ 5 6 
+ 5 
+ 5 
+ 566 5. 
+ . 
+ 5 5 
+ 6. 6 . 
+ 6 
+ 5.. 6 6 
+ 6 5 . 5.
+ . 55 5 
+ 5 
+ . . 
+ 56 5 5 6 
+ . 65 
+ 5. 5 . 6 5 . . 5 5 . 6 5 5 5 5 5 . 5 . . 5 . 5 6 
+ 
+ 
+ 
+ June 26, 2026 
+ Product Release 
+ Previewing GPT‑5.6 Sol: a next-generation model 
+ 
+ Read the launch post 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ We’re beginning a limited preview of the GPT‑5.6 series: Sol, our flagship model; Terra, a balanced model for everyday work; and Luna, a fast and affordable model. Terra has competitive performance to GPT‑5.5 while being 2x cheaper and Luna brings strong capability at our lowest cost. 
+ 
+ GPT‑5.6 Sol launches with our most robust safety stack to date. We strengthened protections for higher-risk activity, sensitive cyber requests, and repeated misuse, and spent multiple weeks finding weaknesses, pressure-testing our system, and hardening it against real-world attacks. 
+ 
+ We believe in broad access, and we plan to make GPT‑5.6 Sol, Terra, and Luna generally available in the coming weeks. As part of our ongoing engagement with the U.S. government, we previewed our plans and the models’ capabilities ahead of today’s launch. At their request, we are starting with a limited preview for a small group of trusted partners whose participation has been shared with the government, before releasing more broadly. During this preview, we will continue testing and coordinating closely with partners as we work toward broader availability. We don’t believe this kind of government access process should become the long-term default. It keeps the best tools from users, developers, enterprises, cyber defenders, and global partners who need them. We are taking this short-term step because we believe it is the strongest path to broader availability in the coming weeks, while we work with the Administration to develop the cyber Executive Order framework and a repeatable process for future model releases. 
+ 
+ Capabilities 
+ 
+ 
+ 
+ GPT‑5.6 Sol is our strongest model yet. To give a preview of model performance, we share a set of evaluations highlighting improved agentic capabilities in coding, biology, and cybersecurity, with additional safety and preparedness evaluations available in our system card ⁠ (opens in a new window) . We will share an expanded suite of evaluation results when we make the model broadly available. 
+ 
+ With GPT‑5.6, we’re introducing a new max reasoning effort to give Sol the most time to reason deeply. Additionally, we’re introducing a new ultra mode that goes beyond the capabilities of a single agent by leveraging subagents to accelerate complex work. 
+ 
+ For coding workflows, GPT‑5.6 Sol sets a new state of the art on Terminal‑Bench 2.1 , which tests command-line workflows requiring planning, iteration, and tool coordination. 
+ 
+ 
+ 
+ 
+ 
+ GPT‑5.6 Sol also shows broad improvements in biology workflows. On GeneBench v1 , which evaluates long-horizon genomics and quantitative-biology analyses, it achieves stronger results than GPT‑5.5 while using fewer tokens. 
+ 
+ 
+ 
+ 
+ 
+ GPT‑5.6 Sol is our most capable model yet for cybersecurity. It shifts the performance-efficiency frontier for long-horizon security tasks including vulnerability research and exploitation. On ExploitBench ², GPT‑5.6 Sol is competitive with Mythos Preview using only ~1/3 of the output tokens. On ExploitGym ⁠ (opens in a new window) 3 , a benchmark created by UC Berkeley researchers in collaboration with OpenAI and other frontier labs, GPT‑5.6 Sol, Terra, and Luna models all demonstrate strong improvements in cyber capabilities as we increase reasoning. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Stronger cyber capabilities with stronger safeguards 
+ 
+ 
+ 
+ We developed GPT‑5.6 Sol, Terra and Luna with our most robust safeguards to date, with configurations matched to each model’s capabilities. As the model becomes more capable, we design safeguards to increasingly hold up to real-world adversarial pressure while preserving access to legitimate work such as code review, vulnerability research, patch development, debugging, security education, and defensive testing. Our goal is to make prohibited offensive activity more difficult, uncertain, and detectable without unnecessarily limiting those beneficial uses. Based on our assessment of the model and safeguards, we expect substantial benefit for legitimate defensive work, while meaningfully constraining prohibited offensive use. 
+ 
+ GPT‑5.6 Sol is better at helping people find and fix vulnerabilities than reliably carrying out end-to-end attacks. As these capabilities continue to advance, our priority is to make sure they reach and benefit defenders, who can use these tools to find weaknesses, develop patches, and strengthen systems more broadly. 
+ 
+ GPT‑5.6 Sol does not cross the Cyber Critical threshold under our Preparedness Framework ⁠ . In evaluations involving Chromium and Firefox, it identified bugs and exploitation primitives—the building blocks of an exploit—but did not autonomously produce a functional full-chain exploit under the conditions tested. Still, benchmark thresholds cannot capture every way a model may be used or combined with other tools. That uncertainty, along with the model’s broader step change in capabilities, is why we are pairing the model’s increased capabilities with stronger safeguards and a phased release. We share more details about our safeguards in the GPT‑5.6 Preview system card ⁠ (opens in a new window) . 
+ 
+ A layered safeguard stack 
+ 
+ 
+ 
+ No single safeguard is sufficient against determined or adaptive misuse. Across the GPT‑5.6 preview, we use layered safeguards, with exact configurations varying across models, and pressure-test them for real-world attacks. These include protections trained into the model, real-time checks during generation, account-level signals, differentiated access, monitoring, enforcement, and continued testing. 
+ 
+ GPT‑5.6 is trained to refuse prohibited cyber assistance, including when users attempt to disguise their intent or jailbreak the model. These model-level safeguards establish the first boundary around what the model should and should not help with. 
+ 
+ Real-time cyber and biology misuse classifiers provide another layer by evaluating output as it is generated. For higher risk cases, if they detect a potential violation, the generation may be paused while a larger reasoning model reviews the conversation and its context. If the output is assessed as disallowed, it is withheld before it reaches the user. 
+ 
+ Flagged activity can also trigger account-level review across relevant conversations and risk signals, consistent with our terms and policies around content retention and review. Looking beyond a single conversation helps our systems distinguish persistent malicious behavior from legitimate dual-use security work, where similar technical concepts may appear in very different contexts. 
+ 
+ Together, these layers make the overall approach more robust than any one safeguard on

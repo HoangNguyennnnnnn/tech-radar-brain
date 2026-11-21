@@ -3,7 +3,7 @@ aliases:
 - A2UI
 - Hello-Agents
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

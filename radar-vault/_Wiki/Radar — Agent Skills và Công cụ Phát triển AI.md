@@ -1,13 +1,20 @@
 ---
-type: note
-aliases: ["Agent Skills", "Claude Code", "Codex", "OpenCode", "Google Cloud", "GitHub Copilot", "Agent Browser"]
+aliases:
+- Agent Skills
+- Claude Code
+- Codex
+- OpenCode
+- Google Cloud
+- GitHub Copilot
+- Agent Browser
 source_count: 13
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-20'
 ---
 

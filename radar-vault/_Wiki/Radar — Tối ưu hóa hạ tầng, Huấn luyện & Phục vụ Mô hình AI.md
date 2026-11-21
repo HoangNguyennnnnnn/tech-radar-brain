@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - PyTorch
 - Dynamo
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-08-30'
+updated: '2026-11-21'
 ---
 
 # Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI
@@ -47,6 +47,7 @@ updated: '2026-08-30'
 - [[2026-08-28_radar_pytorchpytorch|pytorch/pytorch]] · [link](https://github.com/pytorch/pytorch)
 
 ## Liên quan
+- [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ]]
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]
 - [[Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)]]

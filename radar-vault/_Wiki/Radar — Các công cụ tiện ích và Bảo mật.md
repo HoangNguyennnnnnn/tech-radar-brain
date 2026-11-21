@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["MVT", "MinerU", "bazi-skill", "py12306", "OhMyKeymint"]
-updated: 2026-09-24
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- MVT
+- MinerU
+- bazi-skill
+- py12306
+- OhMyKeymint
+updated: '2026-11-21'
 status: draft
 source_count: 5
 ---
@@ -29,3 +38,6 @@ source_count: 5
 - [[2026-09-20_radar_jinchenma94bazi-skill|jinchenma94/bazi-skill]] · [link](https://github.com/jinchenma94/bazi-skill)
 - [[2026-09-20_radar_pjialinpy12306|pjialin/py12306]] · [link](https://github.com/pjialin/py12306)
 - [[2026-09-20_radar_qwq233OhMyKeymint|qwq233/OhMyKeymint]] · [link](https://github.com/qwq233/OhMyKeymint)
+
+## Liên quan
+- [[Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung]]

@@ -7,7 +7,7 @@ aliases:
 - Kudu
 - Obsidian LiveSync
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

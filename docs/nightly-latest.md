@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-11-04
+# Nightly Dreaming — 2026-11-21
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -43,10 +43,22 @@ Lint wiki: 469 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
   Broken link [[...]]: 0
-  Stale (updated cũ): 3
+  Stale (updated cũ): 17
+    - Black-Scholes model (updated 2026-07-23)
+    - BloombergGPT (updated 2026-07-23)
     - Case 5 — Mâu thuẫn (thông tin trái nhau) (updated 2026-06-21)
     - Case 6 — Supersede (claim cũ sai) (updated 2026-06-21)
-    - Tool — Dream (Nightly Dreaming) (updated 2026-06-22)
+    - Coarse-to-fine representations (updated 2026-07-23)
+    - Credit Assignment in Generative AI (updated 2026-07-23)
+    - FinBERT (updated 2026-07-23)
+    - GARCH models (updated 2026-07-23)
+    - HAR model (updated 2026-07-23)
+    - Hướng dẫn — Vận hành note hằng ngày (mẫu + quy trình) (updated 2026-07-23)
+    - Hồ sơ chủ nhân (persona) (updated 2026-07-12)
+    - Pattern Separation (Memory) (updated 2026-07-23)
+    - Sentence-BERT (updated 2026-07-23)
+    - Thuật toán — Hybrid Search (updated 2026-07-23)
+    - Thuật toán — Prune Generic Links (updated 2026-07-23)
   Thiếu frontmatter type/updated: 0
   Thiếu cross-ref (nhắc tên, chưa link): 1
     - Bản đồ — Khái niệm tự xây từ radar nhắc 'KV Cache' → nên [[KV Cache]]
@@ -113,7 +125,7 @@ từ)
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-11-04 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-11-21 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-09-18
-status: draft
 source_count: 7
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-09-18
 ---
 
 # Giải pháp Vượt tường lửa và Bảo mật Mạng — Chi tiết

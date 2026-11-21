@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-11-02'
+updated: '2026-11-21'
 status: draft
 source_count: 9
 ---
@@ -33,4 +33,5 @@ source_count: 9
 - [[2026-10-24_radar_redlib-orgredlib|redlib-org/redlib]] · [link](https://github.com/redlib-org/redlib)
 
 ## Liên quan
+- [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted]]

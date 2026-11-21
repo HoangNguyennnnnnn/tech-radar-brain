@@ -26,7 +26,7 @@ updated: '2026-11-03'
 - Tiêu chuẩn mã nguồn mở Agent Skills định nghĩa định dạng lưu trữ tri thức và quy trình dạng thư mục chứa file `SKILL.md`.
 - [[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Skill Recorder]] ghi lại thao tác màn hình để tự động trích xuất intent và chuyển đổi thành quy trình có thể tái sử dụng cho agent.
 - Các bộ kỹ năng thiết kế chuyên biệt như [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent|Huashu Design]], Hallmark giúp AI tạo giao diện web, ứng dụng, slide PPTX chuẩn mỹ thuật và né tránh phong cách "AI slop".
-- Hệ sinh thái skill mở rộng cho đa dạng lĩnh vực: sản xuất đồ họa 2D cho game ([[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent|Agent Sprite Forge]]), tạo video/ảnh thương hiệu (Higgsfield, Scenario), phát triển di động ([[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Expo Skills]]) và quản lý cloud (Firebase Agent Skills).
+- Hệ sinh thái skill mở rộng cho đa dạng lĩnh vực: sản xuất đồ họa 2D cho game ([[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent|Agent Sprite Forge]]), tạo video/ảnh thương hiệu (Higgsfield, Scenario), phát triển di động ([[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Expo Skills]]) và quản lý cloud ([[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Firebase Agent Skills]]).
 
 ## Chi tiết
 

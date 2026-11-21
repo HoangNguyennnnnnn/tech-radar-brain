@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - JAX
 - ONNX Runtime
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-08-23'
+updated: '2026-11-21'
 ---
 
 # Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference
@@ -41,6 +41,7 @@ updated: '2026-08-23'
 - [[2026-08-21_radar_modularmodular|modular/modular]] · [link](https://github.com/modular/modular)
 
 ## Liên quan
+- [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM (chi tiết)]]
 - [[Radar — Thư viện và Trình tăng tốc Học máy (chi tiết)]]
 - [[Radar — Thư viện và Trình tăng tốc Học máy]]

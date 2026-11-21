@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Agent Sprite Forge
 - Huashu Design
 - Infinite Canvas
 - Hallmark
 - Claude Code
-updated: '2026-11-03'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-21'
 ---
 
 # Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent
@@ -24,7 +24,7 @@ source_count: 4
 
 - Các Agent Skills mới hỗ trợ biến câu lệnh văn bản (prompt) thành các sản phẩm thiết kế UI/UX, PPTX, nguyên mẫu ứng dụng và hoạt họa hoàn chỉnh.
 - Huashu Design 3.0 và Hallmark tập trung giải quyết vấn đề "AI slop" (sản phẩm AI kém chất lượng) thông qua hệ thống bộ quy chuẩn và kiểm thử giao diện tự động.
-- Agent Sprite Forge tự động hóa quy trình sản xuất bộ sprite 2D và hoạt họa game từ 1 bức ảnh tĩnh.
+- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game|Agent Sprite Forge]] tự động hóa quy trình sản xuất bộ sprite 2D và hoạt họa game từ 1 bức ảnh tĩnh.
 - Infinite Canvas cung cấp không gian vô cực mở tích hợp đa mô hình sinh ảnh/video và dàn dựng quy trình làm việc multi-agent.
 
 ## Chi tiết
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-10-26_radar_Nutlopehallmark|Nutlope/hallmark]] · [link](https://github.com/Nutlope/hallmark)
 
 ## Liên quan
+- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
 - [[Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills]]
 - [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI]]
 - [[Radar — AI Tạo Nội dung và Thiết kế (chi tiết)]]

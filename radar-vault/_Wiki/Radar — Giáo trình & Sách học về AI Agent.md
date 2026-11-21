@@ -4,7 +4,7 @@ aliases:
 - Understanding AI Agent
 - Agent Memory
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

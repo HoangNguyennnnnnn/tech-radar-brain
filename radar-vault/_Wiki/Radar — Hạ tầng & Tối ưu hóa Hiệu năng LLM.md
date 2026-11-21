@@ -8,7 +8,7 @@ aliases:
 - Supermemory
 - Speech-to-Speech
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

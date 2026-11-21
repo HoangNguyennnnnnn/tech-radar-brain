@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-27'
+updated: '2026-11-21'
 ---
 
 # Công nghệ Tạo hình 3D, Video & Đồ họa
@@ -43,6 +43,7 @@ updated: '2026-10-27'
 - [[2026-07-29_radar_lightningpixelmodly|lightningpixel/modly]] · [link](https://github.com/lightningpixel/modly)
 
 ## Liên quan
+- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
 - [[Radar — Tài nguyên & Kiến thức cộng đồng]]
 - [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D (chi tiết)]]
 - [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D (chi tiết)]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-11
-status: draft
 source_count: 15
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-09-11
 ---
 
 # Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình — Chi tiết

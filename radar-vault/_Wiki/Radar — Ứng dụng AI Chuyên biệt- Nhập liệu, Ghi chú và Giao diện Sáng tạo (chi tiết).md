@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-21'
 status: draft
 source_count: 4
 ---
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-11-01_radar_nyakangnyaterm|nyakang/nyaterm]] · [link](https://github.com/nyakang/nyaterm)
 - [[2026-10-26_radar_basketikuninfinite-canvas|basketikun/infinite-canvas]] · [link](https://github.com/basketikun/infinite-canvas)
 - [[2026-10-25_radar_anomalycohex|anomalyco/hex]] · [link](https://github.com/anomalyco/hex)
+
+## Liên quan
+- [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]]

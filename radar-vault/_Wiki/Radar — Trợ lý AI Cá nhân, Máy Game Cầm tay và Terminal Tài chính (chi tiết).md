@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-24
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-21'
 status: draft
 source_count: 3
 ---
@@ -22,3 +26,6 @@ source_count: 3
 - [[2026-10-17_radar_ErTasselliOpenTerminal|ErTasselli/OpenTerminal]] · [link](https://github.com/ErTasselli/OpenTerminal)
 - [[2026-10-16_radar_isairjarvis|isair/jarvis]] · [link](https://github.com/isair/jarvis)
 - [[2026-10-12_radar_BrandonKowalskislot|BrandonKowalski/slot]] · [link](https://github.com/BrandonKowalski/slot)
+
+## Liên quan
+- [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]]

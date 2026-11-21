@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Code
 - Agent Skills
@@ -8,12 +7,13 @@ aliases:
 - Claude Plugins
 - Cloudflare Security Audit
 source_count: 8
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-20'
 ---
 

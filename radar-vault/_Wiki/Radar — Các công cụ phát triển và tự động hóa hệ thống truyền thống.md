@@ -7,7 +7,7 @@ aliases:
 - Home Assistant
 - Inshellisense
 source_count: 11
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

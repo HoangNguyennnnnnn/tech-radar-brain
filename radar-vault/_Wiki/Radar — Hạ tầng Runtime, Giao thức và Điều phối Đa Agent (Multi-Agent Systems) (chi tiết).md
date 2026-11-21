@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 13
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-11-03
+updated: '2026-11-21'
 ---
 
 # Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems) — Chi tiết
@@ -39,3 +39,6 @@ Việc ứng dụng AI đang chuyển dịch mạnh mẽ từ các cửa sổ ch
 - [[2026-10-26_radar_herdrdevherdr|herdrdev/herdr]] · [link](https://github.com/herdrdev/herdr)
 - [[2026-10-25_radar_liguobaods-harness-remote|liguobao/ds-harness-remote]] · [link](https://github.com/liguobao/ds-harness-remote)
 - [[2026-10-25_radar_Anil-matchaopen-duet|Anil-matcha/open-duet]] · [link](https://github.com/Anil-matcha/open-duet)
+
+## Liên quan
+- [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]

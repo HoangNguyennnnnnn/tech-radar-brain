@@ -6,7 +6,7 @@ aliases:
 - ScrapeGraphAI
 - MiniMind
 source_count: 12
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

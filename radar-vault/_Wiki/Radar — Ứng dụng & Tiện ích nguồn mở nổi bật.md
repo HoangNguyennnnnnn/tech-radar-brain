@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - DBX
 - OpenWA
@@ -10,12 +9,13 @@ aliases:
 - Omarchy
 - Union
 source_count: 15
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-20'
 ---
 

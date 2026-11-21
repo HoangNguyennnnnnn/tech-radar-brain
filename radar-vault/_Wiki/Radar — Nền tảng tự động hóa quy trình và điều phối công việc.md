@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - n8n
 - Windmill
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-23'
+updated: '2026-11-21'
 ---
 
 # Nền tảng tự động hóa quy trình và điều phối công việc
@@ -35,6 +35,7 @@ updated: '2026-08-23'
 - [[2026-08-22_radar_ahmadrosidnakama|ahmadrosid/nakama]] · [link](https://github.com/ahmadrosid/nakama)
 
 ## Liên quan
+- [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]
 - [[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

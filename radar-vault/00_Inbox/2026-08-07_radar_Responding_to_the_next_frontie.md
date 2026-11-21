@@ -1,18 +1,124 @@
 ---
-type: rss-capture
-created: 2026-08-07
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-08-07
+published: Fri, 07 Aug 2026 16:39:36 +0000
 source: https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/
-published: "Fri, 07 Aug 2026 16:39:36 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Responding to the next frontier of critical cyber capabilities
 
 > Nguồn: https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/ · 📅 Fri, 07 Aug 2026 16:39:36 +0000
 
-Article URL: https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/ 
- Comments URL: https://news.ycombinator.com/item?id=49213029 
- Points: 141 
- # Comments: 157
+OpenAI August 7, 2026 
+ Security 
+ Responding to the next frontier of critical cyber capabilities 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Cybersecurity is rapidly changing as models become more capable in ways that can both strengthen cyberdefenses and enable attacks at unprecedented speed and scale. 
+ 
+ Our latest internal evaluations of Astra, one of our upcoming models, over the past few days indicate significant advancements in agentic coding and cybersecurity. These results, in addition to expert assessments, have led us to conclude last night that we cannot rule out critical cyber capabilities under our Preparedness Framework ⁠ (opens in a new window) . 
+ 
+ We are sharing this because we believe it’s important to be transparent with the public and the safety and security communities about this potential shift in capabilities. 
+ 
+ We first published our Preparedness Framework in December 2023, well before models approached biological, chemical, cybersecurity, and AI self-improvement capabilities at this level. We created it to give us a guide for identifying progress in capability and then planning what our company would do as those capabilities emerge. Previous models, including GPT‑5.6‑Sol, have been evaluated for frontier cyber capabilities and assessed at the High (rather than Critical) threshold. 
+ 
+ Measuring critical cybersecurity capabilities 
+ 
+ 
+ 
+ Under our Preparedness Framework, a model reaches the Critical cybersecurity threshold if it can identify and develop functional zero-day exploits of all severity levels in many hardened real-world critical systems without human intervention, or can devise and execute end-to-end novel strategies for cyberattacks against hardened targets given only a high level desired goal. 
+ 
+ While we continue to benchmark and assess this model, our preliminary evaluations indicate strong enough performance that we cannot rule out Critical capability level at this time. Astra is an upcoming model, and was not involved in exploiting Hugging Face. 
+ 
+ Steps we are taking 
+ 
+ 
+ 
+ Accordingly, we have scaled up robustness testing of our safeguards and security controls so that they are appropriate for a deployment of these capabilities. Internally, we have also taken the following steps so that further development of this model happens safely and securely: 
+ 
+ We are implementing stricter security controls for higher-capability models and associated activities, including isolated testing environments, restricted network and tool access, enhanced model weight protections and encryption, additional monitoring and detection capabilities, and sandboxed execution. 
+ 
+ We are pausing internal activities involving Astra that do not yet meet these strengthened security control requirements. 
+ 
+ We have implemented universal monitoring for risky actions and misalignment across all agentic applications of Astra, including training and evaluation. Monitors evaluate the model's Chain of Thought and trigger a security response to review and interrupt high risk activity. 
+ 
+ We will work with relevant government agencies and select AI safety organizations to test the capabilities for this model. 
+ 
+ We will be providing recommended security controls to third-party testing partners for running higher risk evaluations and workloads safely. 
+ 
+ 
+ The framework has already guided us through other capability transitions. In June 2025, as our models approached the high capability threshold for biology under the Preparedness Framework, we outlined the steps we were taking to strengthen safeguards, expand testing, work with external experts, and deploy additional security controls. We are applying the same principle here. 
+ 
+ We believe advanced cyber-capable models should help defenders identify and address vulnerabilities before attackers do. We’re committed to working alongside governments, safety institutes, and civil society to ensure that the frontier capabilities of models like Astra, and those that follow, are deployed responsibly and broadly for the benefit of all humanity. 
+ 
+ 
+ 
+ 2026 
+ Cybersecurity 
+ 
+ Author 
+ OpenAI 
+ 
+ 
+ 
+ 
+ Keep reading 
+ 
+ View all 
+ 
+ 
+ 
+ 
+ 
+ Partnering with Hacktron to strengthen OpenAI’s security 
+ Security Nov 6, 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents 
+ Product Nov 5, 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Daybreak Red is now available in AWS GovCloud (US-East) 
+ Product Nov 4, 2026

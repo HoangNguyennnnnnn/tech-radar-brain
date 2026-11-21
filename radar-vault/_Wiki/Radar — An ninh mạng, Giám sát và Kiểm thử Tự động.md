@@ -22,7 +22,7 @@ updated: '2026-10-08'
 
 ## Điểm chính
 
-- **OpenCTI** là nền tảng quản lý tri thức mối đe dọa an ninh mạng mã nguồn mở dựa trên tiêu chuẩn STIX2, GraphQL và tích hợp MITRE ATT&CK.
+- **OpenCTI** là nền tảng quản lý tri thức mối đe dọa an ninh mạng mã nguồn mở dựa trên tiêu chuẩn STIX2, GraphQL và tích hợp [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt|MITRE ATT&CK]].
 - **ARES** cung cấp nền tảng tự động hóa chiến dịch Red-team có kiểm soát, sử dụng bộ giải tấn công DAG và cơ chế kiểm soát OPSEC.
 - **GhostTrack** là công cụ OSINT hỗ trợ thu thập thông tin, định vị IP, tra cứu số điện thoại và tên người dùng trên mạng xã hội.
 - **Thư viện Python chính thức của [[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team|Shodan]]** hỗ trợ lập trình viên tự động hóa việc tìm kiếm các thiết bị kết nối Internet và giám sát cảnh báo mạng.

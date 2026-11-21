@@ -10,7 +10,7 @@ aliases:
 - Cursor
 - Memanto
 source_count: 25
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

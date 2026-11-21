@@ -12,7 +12,7 @@ aliases:
 - pi-subagents
 - dsh-context
 - DS Harness Remote
-updated: '2026-11-03'
+updated: '2026-11-21'
 status: draft
 source_count: 6
 ---
@@ -41,4 +41,5 @@ source_count: 6
 - [[2026-10-24_radar_bowenliang123dsh-context|bowenliang123/dsh-context]] · [link](https://github.com/bowenliang123/dsh-context)
 
 ## Liên quan
+- [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]
 - [[Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)]]

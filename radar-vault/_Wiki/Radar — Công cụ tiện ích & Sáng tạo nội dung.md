@@ -24,8 +24,8 @@ updated: '2026-11-04'
 ## Điểm chính
 
 - Các công cụ thay thế mã nguồn mở cho phần mềm trả phí (CapCut -> Concat, Screen Studio -> OpenScreen) đang phát triển mạnh với tiêu chí "local-first" (dữ liệu nằm trên máy).
-- Các tiện ích hệ thống ([[Radar — Trình duyệt và Tiện ích Hệ thống Desktop dành cho macOS - Windows|Vorssaint]], BleachBit) tập trung vào việc tối ưu hóa trải nghiệm người dùng Mac/Windows mà không cần đăng ký tài khoản hay telemetry.
-- Công cụ chuyên biệt cho sáng tạo (ScanRuler cho 3D, CalibRaw cho ảnh RAW, [[Radar — Hạ tầng Mã nguồn mở, Công cụ Web, Mạng và Xác thực|Motion]] cho animation) tích hợp sâu khả năng tăng tốc GPU.
+- Các tiện ích hệ thống ([[Radar — Trình duyệt và Tiện ích Hệ thống Desktop dành cho macOS - Windows|Vorssaint]], [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng|BleachBit]]) tập trung vào việc tối ưu hóa trải nghiệm người dùng Mac/Windows mà không cần đăng ký tài khoản hay telemetry.
+- Công cụ chuyên biệt cho sáng tạo ([[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở|ScanRuler]] cho 3D, CalibRaw cho ảnh RAW, [[Radar — Hạ tầng Mã nguồn mở, Công cụ Web, Mạng và Xác thực|Motion]] cho animation) tích hợp sâu khả năng tăng tốc GPU.
 
 ## Chi tiết
 

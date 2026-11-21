@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GPUStack
 - Colibrì
@@ -7,14 +8,13 @@ aliases:
 - MoE
 - Speech-to-Speech
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-15'
+updated: '2026-11-21'
 ---
 
 # Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng
@@ -39,6 +39,7 @@ updated: '2026-09-15'
 - [[2026-09-09_radar_vllm-projectagentic-api|vllm-project/agentic-api]] · [link](https://github.com/vllm-project/agentic-api)
 
 ## Liên quan
+- [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]
 - [[Radar — Hạ tầng AI, Runtime & Công cụ tối ưu hóa]]
 - [[Radar — Hạ tầng & Tối ưu hóa Hiệu năng LLM]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]

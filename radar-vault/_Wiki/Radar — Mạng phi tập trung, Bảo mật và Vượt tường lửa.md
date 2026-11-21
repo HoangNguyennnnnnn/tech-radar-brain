@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Iroh
 - Amnezia VPN
@@ -6,14 +7,13 @@ aliases:
 - MasterHttpRelayVPN
 - QUIC
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-18'
+updated: '2026-11-21'
 ---
 
 # Mạng phi tập trung, Bảo mật và Vượt tường lửa
@@ -39,6 +39,7 @@ updated: '2026-09-18'
 - [[2026-07-27_radar_permissionlesstechbitchat|permissionlesstech/bitchat]] · [link](https://github.com/permissionlesstech/bitchat)
 
 ## Liên quan
+- [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Giải pháp Vượt tường lửa và Bảo mật Mạng]]
 - [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích]]

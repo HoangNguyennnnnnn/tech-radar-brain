@@ -5,7 +5,7 @@ aliases:
 - DNA Regulatory Code
 - Variant Effect Prediction
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

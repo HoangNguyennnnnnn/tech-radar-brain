@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Microduck
 - ASPIRE
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-27'
+updated: '2026-11-21'
 ---
 
 # Công cụ điều khiển phần cứng & Robot
@@ -40,6 +40,7 @@ updated: '2026-10-27'
 - [[2026-10-17_radar_ShawnPanaphone-harness|ShawnPana/phone-harness]] · [link](https://github.com/ShawnPana/phone-harness)
 
 ## Liên quan
+- [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI (chi tiết)]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI]]
 - [[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)]]

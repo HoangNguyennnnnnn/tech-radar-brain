@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Agent Skills
 - SKILL.md
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-11-03'
 ---
 
@@ -27,7 +27,7 @@ updated: '2026-11-03'
 - Kỹ năng tích hợp được vào nhiều [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống Agent]] khác nhau như Claude Code, Codex, Cursor, OpenCode hay Kiro CLI.
 - Phát hành bộ kỹ năng chính thức từ các nền tảng phát triển lớn như Expo và Firebase.
 - Microsoft ra mắt Skill Recorder giúp quay màn hình thao tác của người dùng để chuyển thành Skill hoặc Automation tái sử dụng.
-- Higgsfield AI cung cấp kỹ năng cho Agent phục vụ tạo hình ảnh, video 3D và hệ thống nhận diện thương hiệu.
+- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game|Higgsfield AI]] cung cấp kỹ năng cho Agent phục vụ tạo hình ảnh, video 3D và hệ thống nhận diện thương hiệu.
 
 ## Chi tiết
 

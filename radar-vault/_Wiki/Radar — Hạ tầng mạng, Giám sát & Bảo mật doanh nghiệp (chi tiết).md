@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 5
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
+type: note
 updated: '2026-09-20'
-status: draft
-source_count: 5
 ---
 
 # Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp — Chi tiết

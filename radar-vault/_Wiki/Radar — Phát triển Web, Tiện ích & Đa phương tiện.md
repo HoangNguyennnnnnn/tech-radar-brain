@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Payload CMS
 - Element Plus
@@ -8,12 +7,13 @@ aliases:
 - celld
 - GlazeWM
 source_count: 15
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-20'
 ---
 

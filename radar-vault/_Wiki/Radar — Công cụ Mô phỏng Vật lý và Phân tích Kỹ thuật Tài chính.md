@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Newton", "NVIDIA Warp", "czsc", "Chan Theory", "Quant Trading", "PyO3"]
-updated: 2026-09-19
-status: draft
+aliases:
+- Newton
+- NVIDIA Warp
+- czsc
+- Chan Theory
+- Quant Trading
+- PyO3
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-09-19
 ---
 
 # Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính

@@ -7,7 +7,7 @@ aliases:
 - WeatherNext
 - OmniVoice
 source_count: 13
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

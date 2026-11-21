@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-09-19
-status: draft
 source_count: 12
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-09-19
 ---
 
 # Hệ sinh thái AI Agent & Khung điều phối cho Lập trình — Chi tiết

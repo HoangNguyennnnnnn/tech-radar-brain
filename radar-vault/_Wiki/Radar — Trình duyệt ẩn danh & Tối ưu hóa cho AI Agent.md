@@ -1,7 +1,12 @@
 ---
-aliases: ["Camoufox", "Lightpanda", "Headless Browser", "Anti-detection", "Zig"]
+aliases:
+- Camoufox
+- Lightpanda
+- Headless Browser
+- Anti-detection
+- Zig
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

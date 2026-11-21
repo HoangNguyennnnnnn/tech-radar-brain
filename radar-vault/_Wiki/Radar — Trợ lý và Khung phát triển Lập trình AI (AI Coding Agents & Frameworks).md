@@ -7,7 +7,7 @@ aliases:
 - Code Puppy
 - Agent Skills
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

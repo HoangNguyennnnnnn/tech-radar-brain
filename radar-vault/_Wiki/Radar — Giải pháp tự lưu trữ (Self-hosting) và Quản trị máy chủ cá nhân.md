@@ -30,7 +30,7 @@ updated: '2026-10-06'
 - umbrelOS công bố phiên bản 2.0 beta, hệ điều hành máy chủ gia đình hỗ trợ tự lưu trữ hơn 300 ứng dụng.
 - [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình|Homarr]] là bảng điều khiển ([[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu|dashboard]]) hiện đại, cấu hình kéo thả không cần YAML, tích hợp hơn 40 ứng dụng tự lưu trữ.
 - OpenBao là giải pháp mã nguồn mở giúp quản lý, lưu trữ và phân phối dữ liệu nhạy cảm như chứng chỉ, khóa và bí mật (secrets).
-- nginx-proxy-manager cung cấp giao diện [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]] đơn giản để quản lý các máy chủ proxy Nginx và cấp chứng chỉ SSL Let's Encrypt miễn phí.
+- nginx-proxy-manager cung cấp giao diện [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]] đơn giản để quản lý các máy chủ proxy [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng|Nginx]] và cấp chứng chỉ SSL Let's Encrypt miễn phí.
 - TaskView và [[Radar — Công cụ Self-hosted & Tiện ích hệ thống|Mealie]] là các ứng dụng tự lưu trữ chuyên dụng cho quản lý công việc nhóm và quản lý công thức nấu ăn gia đình.
 
 ## Chi tiết

@@ -1,13 +1,13 @@
 ---
+type: note
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: '2026-09-06'
+updated: '2026-11-21'
 ---
 
 # Giao diện điều khiển & Nền tảng quản lý AI Agent — Chi tiết
@@ -36,4 +36,5 @@ updated: '2026-09-06'
 - [[2026-08-17_radar_chaitanyagirimunder-difflin|chaitanyagiri/munder-difflin]] · [link](https://github.com/chaitanyagiri/munder-difflin)
 
 ## Liên quan
+- [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc]]
 - [[Radar — AI và Tương tác Người dùng-Giao diện]]

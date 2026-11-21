@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Onyx
 - Octop
@@ -7,12 +6,13 @@ aliases:
 - LibreChat
 - Agentic RAG
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-20'
 ---
 

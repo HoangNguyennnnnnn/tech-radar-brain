@@ -6,7 +6,11 @@ aliases:
 - Codync
 - Ghostex
 - PilotDeck
-source_count: 12
+- Codex
+- AgentScope
+- SWE-agent
+- Multi-agent
+source_count: 22
 status: draft
 tags:
 - type/radar
@@ -14,25 +18,35 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-10-27'
+updated: '2026-11-22'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ điều phối
 
-> 📈 Xu hướng · 12 nguồn · 🗓 🆕 Mới 2026-10-27
+> 📈 Xu hướng · 22 nguồn · 🗓 🔄 Cập nhật 2026-11-22
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch từ "chatbox" sang các "workspace" chuyên dụng cho [[AI Agent]].
-- Các nền tảng như CrewAI, OpenBot, Codync tập trung vào việc quản lý đa tác nhân (multi-agent), cho phép chúng làm việc độc lập trong môi trường riêng biệt.
-- Hỗ trợ đa dạng các mô hình (Claude, Codex, Grok, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]]) và tích hợp sâu vào quy trình làm việc của lập trình viên.
-- Chú trọng tính bền vững (persistent): các phiên làm việc của Agent không bị mất khi đóng ứng dụng hoặc khởi động lại máy.
+- Xu hướng chuyển dịch từ chatbot đơn lẻ sang hệ thống đa tác nhân (multi-agent) có khả năng phối hợp.
+- Các công cụ điều phối (orchestrator) như `cli-agent-orchestrator` hay `pi-subagents` cho phép chia nhỏ tác vụ cho các agent chuyên biệt.
+- Các framework như `AgentScope 2.0` và `mini-swe-agent` tập trung vào tính hiệu quả, khả năng tự vận hành và giải quyết vấn đề thực tế (như SWE-bench).
+- Sự xuất hiện của các "studio" ảo (ví dụ: [[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic|Claude Code Game Studios]]) giúp cấu trúc hóa quy trình làm việc của AI theo phân cấp nhân sự thực tế.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối (chi tiết)|Hệ sinh thái AI Agent & Công cụ điều phối — chi tiết]]
 
-## Nguồn (12)
+## Nguồn (22)
+- [[2026-11-21_radar_google-researchpaper-orchestra|google-research/paper-orchestra]] · [link](https://github.com/google-research/paper-orchestra)
+- [[2026-11-21_radar_phone-harnessphone-harness|phone-harness/phone-harness]] · [link](https://github.com/phone-harness/phone-harness)
+- [[2026-11-21_radar_awslabscli-agent-orchestrator|awslabs/cli-agent-orchestrator]] · [link](https://github.com/awslabs/cli-agent-orchestrator)
+- [[2026-11-21_radar_elementalsoulsClaude-BugHunter|elementalsouls/Claude-BugHunter]] · [link](https://github.com/elementalsouls/Claude-BugHunter)
+- [[2026-11-21_radar_agentscope-aiagentscope|agentscope-ai/agentscope]] · [link](https://github.com/agentscope-ai/agentscope)
+- [[2026-11-21_radar_SWE-agentmini-swe-agent|SWE-agent/mini-swe-agent]] · [link](https://github.com/SWE-agent/mini-swe-agent)
+- [[2026-11-02_radar_DonchitosClaude-Code-Game-Stud|Donchitos/Claude-Code-Game-Studios]] · [link](https://github.com/Donchitos/Claude-Code-Game-Studios)
+- [[2026-11-02_radar_Orkas-AIOrkas|Orkas-AI/Orkas]] · [link](https://github.com/Orkas-AI/Orkas)
+- [[2026-11-01_radar_kirodotdevKiroCrew|kirodotdev/KiroCrew]] · [link](https://github.com/kirodotdev/KiroCrew)
+- [[2026-10-28_radar_nicobailonpi-subagents|nicobailon/pi-subagents]] · [link](https://github.com/nicobailon/pi-subagents)
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 - [[2026-10-27_radar_MoonshotAIkimi-code|MoonshotAI/kimi-code]] · [link](https://github.com/MoonshotAI/kimi-code)
 - [[2026-10-27_radar_JetBrainsthinkrail|JetBrains/thinkrail]] · [link](https://github.com/JetBrains/thinkrail)
@@ -47,6 +61,6 @@ updated: '2026-10-27'
 - [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
+- [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)]]
+- [[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]]

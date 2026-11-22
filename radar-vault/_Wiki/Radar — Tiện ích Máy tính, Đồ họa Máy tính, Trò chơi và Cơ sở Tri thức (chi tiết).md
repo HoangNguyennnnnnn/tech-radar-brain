@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-11-04'
+updated: '2026-11-22'
 status: draft
 source_count: 11
 ---
@@ -34,4 +34,5 @@ source_count: 11
 - [[2026-10-25_radar_Renhuai123ziwei-doushu|Renhuai123/ziwei-doushu]] · [link](https://github.com/Renhuai123/ziwei-doushu)
 
 ## Liên quan
+- [[Radar — Công cụ đồ họa, Video & Tiện ích hệ thống]]
 - [[Radar — Công cụ tiện ích & Sáng tạo nội dung]]

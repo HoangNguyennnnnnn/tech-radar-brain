@@ -5,8 +5,13 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-aliases: ["MCP", "Agent Skills", "Claude Code", "Codex", "CrewAI"]
-updated: '2026-11-04'
+aliases:
+- MCP
+- Agent Skills
+- Claude Code
+- Codex
+- CrewAI
+updated: '2026-11-22'
 status: draft
 source_count: 15
 ---
@@ -44,6 +49,7 @@ source_count: 15
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
 - [[Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]

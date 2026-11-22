@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - ruanyf/weekly
 - freeCodeCamp
 - Rspack
 - Vitest
 - GitHub Desktop
-updated: '2026-09-22'
-status: draft
 source_count: 5
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-09-22'
 ---
 
 # Bản tin Công nghệ và Cộng đồng

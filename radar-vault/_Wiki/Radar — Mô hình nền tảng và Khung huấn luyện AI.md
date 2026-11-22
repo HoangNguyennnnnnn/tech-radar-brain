@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - TimesFM
 - slime
@@ -8,12 +7,13 @@ aliases:
 - vLLM
 - NeMo AutoModel
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-09-22'
 ---
 

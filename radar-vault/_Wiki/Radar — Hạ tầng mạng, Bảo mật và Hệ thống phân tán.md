@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - celld
 - Pangolin
@@ -15,9 +9,15 @@ aliases:
 - Celld
 - Lore VCS
 - Sentry
-updated: '2026-09-22'
-status: draft
 source_count: 10
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-09-22'
 ---
 
 # Hạ tầng mạng, Bảo mật và Hệ thống phân tán

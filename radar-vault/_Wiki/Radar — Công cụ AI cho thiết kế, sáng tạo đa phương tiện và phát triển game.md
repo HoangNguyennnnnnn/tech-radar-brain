@@ -27,7 +27,7 @@ updated: '2026-11-21'
 - FreeVideo hỗ trợ tạo video локально bằng mô hình MiniMax H3 trên cấu hình máy tính chỉ từ 8 GB VRAM và 16 GB RAM.
 - Doop cung cấp bảng không gian thiết kế chung (multiplayer canvas) cho phép con người và AI agent cùng chỉnh sửa giao diện web/HTML trực tiếp qua giao thức MCP.
 - Huashu Design 3.0 chuyển đổi câu lệnh văn bản thành sản phẩm thiết kế hoàn chỉnh (prototype App, PPTX, infographic, video quảng cáo).
-- Higgsfield AI, Scenario và [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent|Agent Sprite Forge]] cung cấp các kỹ năng cho agent để sản xuất video tiếp thị, tài nguyên đồ họa game 2D (sprite sheet) và mô hình 3D.
+- [[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Higgsfield AI]], Scenario và [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent|Agent Sprite Forge]] cung cấp các kỹ năng cho agent để sản xuất video tiếp thị, tài nguyên đồ họa game 2D (sprite sheet) và mô hình 3D.
 
 ## Chi tiết
 

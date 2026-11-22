@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - TokenSpeed
 - Candle
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-08-01'
+updated: '2026-11-22'
 ---
 
 # Hạ tầng kỹ thuật & Hiệu năng AI
@@ -37,6 +37,7 @@ updated: '2026-08-01'
 - [[2026-07-28_radar_rolldownrolldown|rolldown/rolldown]] · [link](https://github.com/rolldown/rolldown)
 
 ## Liên quan
+- [[Radar — Hạ tầng AI & Tối ưu hóa hiệu năng]]
 - [[Radar — Hạ tầng dữ liệu & AI Inference]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM]]
 - [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization]]

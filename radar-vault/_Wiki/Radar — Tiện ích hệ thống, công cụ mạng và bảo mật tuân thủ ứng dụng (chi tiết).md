@@ -20,7 +20,7 @@ Các dự án mã nguồn mở phục vụ hạ tầng, tiện ích máy tính v
 
 **Hạ tầng phần mềm & Mạng:**
 - **Nền tảng cốt lõi:** Apache Airflow cung cấp giải pháp lập lịch và giám sát quy trình công việc (DAGs) bằng mã nguồn. NGINX tiếp tục là máy chủ web, cân bằng tải và Reverse Proxy phổ biến.
-- **Nghiên cứu Mạng & Proxy:** Dự án experimental AIVPN kết hợp mã hóa đường hầm UDP với kỹ thuật giả lập ngụy trang gói tin (như STUN/QUIC) để nghiên cứu khả năng vô hình trước kiểm tra gói tin sâu (DPI). Dự án honk xây dựng engine transparent-proxy thử nghiệm cho Linux bằng Rust, tích hợp eBPF và API tương thích Clash.
+- **Nghiên cứu Mạng & Proxy:** Dự án experimental AIVPN kết hợp mã hóa đường hầm UDP với kỹ thuật giả lập ngụy trang gói tin (như STUN/QUIC) để nghiên cứu khả năng vô hình trước kiểm tra gói tin sâu (DPI). Dự án honk xây dựng engine transparent-proxy thử nghiệm cho Linux bằng Rust, tích hợp [[Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp|eBPF]] và API tương thích Clash.
 
 **Tiện ích hệ thống & Ứng dụng Desktop:**
 - **Tối ưu máy tính:** [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng|BleachBit]] hỗ trợ dọn dẹp tập tin rác để giải phóng dung lượng ổ cứng trên Windows và Linux. Vorssaint tích hợp hơn một tá tiện ích hệ thống (điều chỉnh âm lượng từng app, quản lý clipboard, phân cửa sổ) vào một biểu tượng menu bar duy nhất trên macOS.

@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-11-21'
+updated: '2026-11-22'
 ---
 
 # AI Agent điều khiển thiết bị và ghi lại quy trình công việc
@@ -23,7 +23,7 @@ updated: '2026-11-21'
 ## Điểm chính
 
 - Phát triển các công cụ cho phép [[AI Agent]] tương tác trực tiếp với giao diện máy tính và điện thoại thông minh.
-- Phone Harness hỗ trợ AI agent điều khiển điện thoại thật (iOS/Android) qua thao tác cuộn, chạm, gõ phím mà không cần bẻ khóa hay cài phần mềm trên điện thoại.
+- Phone Harness hỗ trợ [[AI Agent]] điều khiển điện thoại thật (iOS/Android) qua thao tác cuộn, chạm, gõ phím mà không cần bẻ khóa hay cài phần mềm trên điện thoại.
 - agent-desktop cung cấp giao diện CLI/C trên macOS, Windows và Linux giúp agent đọc cấu trúc cây hỗ trợ truy cập (accessibility tree) của OS để thao tác ứng dụng.
 - Skill Recorder của Microsoft ghi lại hành động của người dùng trên màn hình và tự động chuyển thành quy trình Skill/Automation tái sử dụng cho agent.
 
@@ -37,6 +37,7 @@ updated: '2026-11-21'
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
 - [[Radar — Công cụ điều khiển phần cứng & Robot]]
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]
 - [[Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent (chi tiết)]]

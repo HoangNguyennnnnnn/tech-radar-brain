@@ -25,7 +25,7 @@ updated: '2026-11-21'
 
 - Các framework điều phối đa agent phát triển mạnh nhằm xử lý luồng công việc phức tạp theo dạng nhóm phân cấp hoặc nối tiếp.
 - PaperOrchestra do Google Cloud AI Research phát triển giúp tự động viết bài báo khoa học AI hoàn chỉnh từ tài liệu thô thành bản LaTeX.
-- CLI Agent Orchestrator (AWS Labs) và HarnessRouter cung cấp hạ tầng giao diện thống nhất kết nối hàng chục công cụ agent CLI như Claude Code, Codex, Hermes.
+- CLI Agent Orchestrator (AWS Labs) và HarnessRouter cung cấp hạ tầng giao diện thống nhất kết nối hàng chục [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent|công cụ agent]] CLI như Claude Code, Codex, Hermes.
 - Giải pháp desktop như [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop|Orkas]], OpenBot và Kiro Crew hỗ trợ duy trì môi trường làm việc dai dẳng (persistent workspace), tự phân công nhiệm vụ và tương tác đa agent.
 - Các tiện ích mở rộng như [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|pi-subagents]] cho phép agent chính phân chia nhiệm vụ cho các agent con thực hiện [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]].
 

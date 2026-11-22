@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-01
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-11-22'
 status: draft
 source_count: 5
 ---
@@ -22,3 +26,6 @@ source_count: 5
 - [[2026-10-26_radar_umami-softwareumami|umami-software/umami]] · [link](https://github.com/umami-software/umami)
 - [[2026-10-26_radar_TriliumNextTrilium|TriliumNext/Trilium]] · [link](https://github.com/TriliumNext/Trilium)
 - [[2026-10-22_radar_ModernRelayomnigraph|ModernRelay/omnigraph]] · [link](https://github.com/ModernRelay/omnigraph)
+
+## Liên quan
+- [[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]]

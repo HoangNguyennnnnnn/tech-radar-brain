@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Agent Sprite Forge
 - Huashu Design
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-21'
+updated: '2026-11-22'
 ---
 
 # Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent
@@ -38,6 +38,7 @@ updated: '2026-11-21'
 - [[2026-10-26_radar_Nutlopehallmark|Nutlope/hallmark]] · [link](https://github.com/Nutlope/hallmark)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
 - [[Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills]]
 - [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI]]

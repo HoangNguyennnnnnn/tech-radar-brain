@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AiSOC
 - System Prompts
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-11-21'
+updated: '2026-11-23'
 ---
 
 # Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt
@@ -35,5 +35,6 @@ updated: '2026-11-21'
 - [[2026-11-01_radar_togg53192-cmdjailbreaks|togg53192-cmd/jailbreaks]] · [link](https://github.com/togg53192-cmd/jailbreaks)
 
 ## Liên quan
+- [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
 - [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn]]
 - [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích]]

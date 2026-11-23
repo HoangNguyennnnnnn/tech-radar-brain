@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-23'
 status: draft
 source_count: 9
 ---
@@ -34,3 +38,6 @@ Hệ sinh thái công cụ đồ họa và xử lý đa phương tiện phát tr
 - [[2026-11-03_radar_motiondivisionmotion|motiondivision/motion]] · [link](https://github.com/motiondivision/motion)
 - [[2026-11-03_radar_jub0tConcat|jub0t/Concat]] · [link](https://github.com/jub0t/Concat)
 - [[2026-11-03_radar_andreavolpatospektrafilm|andreavolpato/spektrafilm]] · [link](https://github.com/andreavolpato/spektrafilm)
+
+## Liên quan
+- [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu]]

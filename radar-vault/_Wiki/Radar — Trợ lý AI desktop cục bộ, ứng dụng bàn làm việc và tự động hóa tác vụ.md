@@ -15,7 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-11-22'
+updated: '2026-11-23'
 ---
 
 # Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ
@@ -45,6 +45,7 @@ updated: '2026-11-22'
 - [[2026-10-28_radar_homeassistant-aiha-mcp|homeassistant-ai/ha-mcp]] · [link](https://github.com/homeassistant-ai/ha-mcp)
 
 ## Liên quan
+- [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]
 - [[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]]
 - [[Radar — Trợ lý AI Cá nhân, Máy Game Cầm tay và Terminal Tài chính (chi tiết)]]
 - [[Radar — Ứng dụng AI Chuyên biệt- Nhập liệu, Ghi chú và Giao diện Sáng tạo]]

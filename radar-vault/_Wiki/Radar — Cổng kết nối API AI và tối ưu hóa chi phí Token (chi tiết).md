@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-08-23
+updated: '2026-11-23'
 ---
 
 # Cổng kết nối API AI và tối ưu hóa chi phí Token — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-08-23
 - [[2026-08-22_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
 - [[2026-08-22_radar_Alishahryar1free-claude-code|Alishahryar1/free-claude-code]] · [link](https://github.com/Alishahryar1/free-claude-code)
 - [[2026-08-21_radar_tashfeenahmedfreellmapi|tashfeenahmed/freellmapi]] · [link](https://github.com/tashfeenahmed/freellmapi)
+
+## Liên quan
+- [[Radar — Bộ Kỹ năng (Skills), Bộ nhớ chung & Quản lý Cổng API cho Đại lý AI]]

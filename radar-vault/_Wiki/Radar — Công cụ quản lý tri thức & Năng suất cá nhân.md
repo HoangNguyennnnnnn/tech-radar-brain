@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-11-22'
+updated: '2026-11-23'
 ---
 
 # Công cụ quản lý tri thức & Năng suất cá nhân
@@ -23,7 +23,7 @@ updated: '2026-11-22'
 
 ## Điểm chính
 
-- Các ứng dụng ghi chú và quản lý tri thức tích hợp AI ([[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ|EdgeEver]], Obsidian-second-brain) tập trung vào quyền sở hữu dữ liệu (local-first).
+- Các ứng dụng ghi chú và quản lý tri thức tích hợp AI ([[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ|EdgeEver]], [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|Obsidian]]-second-brain) tập trung vào quyền sở hữu dữ liệu (local-first).
 - `AiSOC` mang tư duy vận hành an ninh mạng (SOC) vào AI để giám sát và triage các mối đe dọa.
 - `Jan` và `anarlog` nhấn mạnh vào tính riêng tư, chạy hoàn toàn offline trên máy tính cá nhân.
 
@@ -40,6 +40,7 @@ updated: '2026-11-22'
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 
 ## Liên quan
+- [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]
 - [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]
 - [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]]
 - [[Radar — Quản lý Kiến thức và Dữ liệu Cá nhân (chi tiết)]]

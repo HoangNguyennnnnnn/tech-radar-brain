@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-23'
 status: draft
 source_count: 15
 ---
@@ -30,3 +34,6 @@ Nhóm này bao gồm các công cụ phục vụ nhu cầu hàng ngày của ng�
 - [[2026-11-02_radar_0x0funkyagent-sprite-forge|0x0funky/agent-sprite-forge]] · [link](https://github.com/0x0funky/agent-sprite-forge)
 - [[2026-11-01_radar_infosave2007aivpn|infosave2007/aivpn]] · [link](https://github.com/infosave2007/aivpn)
 - [[2026-11-01_radar_daeuniversehonk|daeuniverse/honk]] · [link](https://github.com/daeuniverse/honk)
+
+## Liên quan
+- [[Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ]]

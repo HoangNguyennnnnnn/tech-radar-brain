@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-11-21
+updated: '2026-11-23'
 ---
 
 # Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ — Chi tiết
@@ -31,3 +31,6 @@ Xu hướng cá nhân hóa và bảo mật dữ liệu thúc đẩy sự phát t
 - [[2026-11-01_radar_janhqjan|janhq/jan]] · [link](https://github.com/janhq/jan)
 - [[2026-11-01_radar_ethanplusaiharvey|ethanplusai/harvey]] · [link](https://github.com/ethanplusai/harvey)
 - [[2026-10-28_radar_homeassistant-aiha-mcp|homeassistant-ai/ha-mcp]] · [link](https://github.com/homeassistant-ai/ha-mcp)
+
+## Liên quan
+- [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]

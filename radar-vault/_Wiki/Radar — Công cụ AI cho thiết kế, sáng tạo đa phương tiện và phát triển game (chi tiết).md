@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-11-21
+updated: '2026-11-23'
 ---
 
 # Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game — Chi tiết
@@ -30,3 +30,6 @@ Lĩnh vực sáng tạo nội dung đa phương tiện chứng kiến sự tích
 - [[2026-11-02_radar_0x0funkyagent-sprite-forge|0x0funky/agent-sprite-forge]] · [link](https://github.com/0x0funky/agent-sprite-forge)
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
+
+## Liên quan
+- [[Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ]]

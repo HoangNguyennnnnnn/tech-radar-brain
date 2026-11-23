@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OmniRoute
 - Sub2API
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-23'
+updated: '2026-11-23'
 ---
 
 # Cổng kết nối API AI và tối ưu hóa chi phí Token
@@ -37,6 +37,7 @@ updated: '2026-08-23'
 - [[2026-08-21_radar_tashfeenahmedfreellmapi|tashfeenahmed/freellmapi]] · [link](https://github.com/tashfeenahmed/freellmapi)
 
 ## Liên quan
+- [[Radar — Bộ Kỹ năng (Skills), Bộ nhớ chung & Quản lý Cổng API cho Đại lý AI]]
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]]
 - [[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM (chi tiết)]]
 - [[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM]]

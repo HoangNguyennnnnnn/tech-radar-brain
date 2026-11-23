@@ -11,7 +11,7 @@ aliases:
 - torchtitan
 - nanochat
 - FreeToken
-updated: '2026-11-22'
+updated: '2026-11-23'
 status: draft
 source_count: 5
 ---
@@ -38,6 +38,7 @@ source_count: 5
 - [[2026-11-03_radar_FlashML-orgFreeToken|FlashML-org/FreeToken]] · [link](https://github.com/FlashML-org/FreeToken)
 
 ## Liên quan
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
 - [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]
 - [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]

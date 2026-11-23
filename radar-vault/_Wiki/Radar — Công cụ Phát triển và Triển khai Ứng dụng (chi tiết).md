@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-01
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-11-23'
 status: draft
 source_count: 4
 ---
@@ -22,3 +26,6 @@ source_count: 4
 - [[2026-10-26_radar_medusajsmedusa|medusajs/medusa]] · [link](https://github.com/medusajs/medusa)
 - [[2026-10-24_radar_phpphp-src|php/php-src]] · [link](https://github.com/php/php-src)
 - [[2026-10-22_radar_emdash-cmsemdash|emdash-cms/emdash]] · [link](https://github.com/emdash-cms/emdash)
+
+## Liên quan
+- [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu]]

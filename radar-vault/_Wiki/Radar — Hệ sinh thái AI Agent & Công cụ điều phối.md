@@ -18,7 +18,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-11-22'
+updated: '2026-11-23'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ điều phối
@@ -29,7 +29,7 @@ updated: '2026-11-22'
 
 - Xu hướng chuyển dịch từ chatbot đơn lẻ sang hệ thống đa tác nhân (multi-agent) có khả năng phối hợp.
 - Các công cụ điều phối (orchestrator) như `cli-agent-orchestrator` hay `pi-subagents` cho phép chia nhỏ tác vụ cho các agent chuyên biệt.
-- Các framework như `AgentScope 2.0` và `mini-swe-agent` tập trung vào tính hiệu quả, khả năng tự vận hành và giải quyết vấn đề thực tế (như SWE-bench).
+- Các framework như `AgentScope 2.0` và `mini-swe-agent` tập trung vào tính hiệu quả, khả năng tự vận hành và giải quyết vấn đề thực tế (như [[Radar — Môi trường phát triển và Huấn luyện Agentic|SWE-bench]]).
 - Sự xuất hiện của các "studio" ảo (ví dụ: [[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic|Claude Code Game Studios]]) giúp cấu trúc hóa quy trình làm việc của AI theo phân cấp nhân sự thực tế.
 
 ## Chi tiết
@@ -61,6 +61,7 @@ updated: '2026-11-22'
 - [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
 
 ## Liên quan
+- [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
 - [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)]]
 - [[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]]

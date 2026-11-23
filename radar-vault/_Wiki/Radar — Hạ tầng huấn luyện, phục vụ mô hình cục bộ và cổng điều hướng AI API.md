@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - torchtitan
 - vLLM Ascend
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-22'
+updated: '2026-11-23'
 ---
 
 # Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API
@@ -43,6 +43,7 @@ updated: '2026-11-22'
 - [[2026-11-03_radar_FlashML-orgFreeToken|FlashML-org/FreeToken]] · [link](https://github.com/FlashML-org/FreeToken)
 
 ## Liên quan
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
 - [[Radar — Hạ tầng AI & Tối ưu hóa hiệu năng]]
 - [[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference]]
 - [[Radar — Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng]]

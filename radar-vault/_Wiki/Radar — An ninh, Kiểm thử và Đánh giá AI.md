@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - G0DM0D3
 - gpt-instruct
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-10-11'
+updated: '2026-11-23'
 ---
 
 # An ninh, Kiểm thử và Đánh giá AI
@@ -42,5 +42,6 @@ updated: '2026-10-11'
 - [[2026-10-02_radar_MafifriziARES|Mafifrizi/ARES]] · [link](https://github.com/Mafifrizi/ARES)
 
 ## Liên quan
+- [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
 - [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]
 - [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation) (chi tiết)]]

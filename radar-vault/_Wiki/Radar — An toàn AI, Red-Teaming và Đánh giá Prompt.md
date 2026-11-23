@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Red Teaming
 - Jailbreak
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-10-17'
+updated: '2026-11-23'
 ---
 
 # An toàn AI, Red-Teaming và Đánh giá Prompt
@@ -43,6 +43,7 @@ updated: '2026-10-17'
 - [[2026-10-07_radar_linshenkxprompt-optimizer|linshenkx/prompt-optimizer]] · [link](https://github.com/linshenkx/prompt-optimizer)
 
 ## Liên quan
+- [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
 - [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)]]
 - [[Radar — Bảo mật & Red Teaming]]
 - [[Radar — Bảo mật & Red Teaming (chi tiết)]]

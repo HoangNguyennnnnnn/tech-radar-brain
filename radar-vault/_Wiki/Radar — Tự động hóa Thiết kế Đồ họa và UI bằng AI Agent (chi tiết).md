@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-11-02
+updated: '2026-11-23'
 ---
 
 # Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent — Chi tiết
@@ -29,3 +29,6 @@ Các công cụ tạo tác đồ họa và thiết kế được tích hợp tr�
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 - [[2026-10-26_radar_basketikuninfinite-canvas|basketikun/infinite-canvas]] · [link](https://github.com/basketikun/infinite-canvas)
 - [[2026-10-26_radar_Nutlopehallmark|Nutlope/hallmark]] · [link](https://github.com/Nutlope/hallmark)
+
+## Liên quan
+- [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]]

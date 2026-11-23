@@ -11,7 +11,7 @@ aliases:
 - Deployment
 - CMS
 - Serverless
-updated: '2026-11-01'
+updated: '2026-11-23'
 status: draft
 source_count: 4
 ---
@@ -36,6 +36,7 @@ source_count: 4
 - [[2026-10-22_radar_emdash-cmsemdash|emdash-cms/emdash]] · [link](https://github.com/emdash-cms/emdash)
 
 ## Liên quan
+- [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống (chi tiết)]]
 - [[Radar — Công cụ Phát triển Web, Quản trị và Ứng dụng Tiện ích (chi tiết)]]
 - [[Radar — Công cụ Lập trình và Hạ tầng Hệ thống (chi tiết)]]

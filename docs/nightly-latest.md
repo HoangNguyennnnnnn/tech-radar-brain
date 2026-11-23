@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-11-22
+# Nightly Dreaming — 2026-11-23
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -43,7 +43,7 @@ Lint wiki: 469 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
   Broken link [[...]]: 0
-  Stale (updated cũ): 225
+  Stale (updated cũ): 226
     - 2WikiMultiHopQA (Benchmark) (updated 2026-07-24)
     - A-RAG (updated 2026-07-24)
     - ARCH models (updated 2026-07-24)
@@ -125,7 +125,7 @@ từ)
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-11-22 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-11-23 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |

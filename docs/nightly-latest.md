@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-11-23
+# Nightly Dreaming — 2026-11-24
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -43,7 +43,7 @@ Lint wiki: 469 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
   Broken link [[...]]: 0
-  Stale (updated cũ): 226
+  Stale (updated cũ): 240
     - 2WikiMultiHopQA (Benchmark) (updated 2026-07-24)
     - A-RAG (updated 2026-07-24)
     - ARCH models (updated 2026-07-24)
@@ -54,11 +54,11 @@ Lint wiki: 469 trang
     - Agentic RAG Taxonomy (updated 2026-07-24)
     - Agentic RAG (updated 2026-07-24)
     - Agentic System with Latent Context (updated 2026-07-24)
+    - Antigravity (updated 2026-07-26)
     - Applications of Network-free AI (updated 2026-07-24)
     - Applied ontology (updated 2026-07-24)
     - Augmentation (LLM) (updated 2026-07-24)
     - AutoGPT System Requirements (updated 2026-07-24)
-    - Bases plugin (updated 2026-07-24)
   Thiếu frontmatter type/updated: 0
   Thiếu cross-ref (nhắc tên, chưa link): 1
     - Bản đồ — Khái niệm tự xây từ radar nhắc 'KV Cache' → nên [[KV Cache]]
@@ -125,7 +125,7 @@ từ)
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-11-23 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-11-24 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |

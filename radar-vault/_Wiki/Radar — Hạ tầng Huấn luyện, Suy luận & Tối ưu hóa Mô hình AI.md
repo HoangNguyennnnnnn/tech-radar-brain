@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenVINO
 - vLLM Ascend
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-11-23'
+updated: '2026-11-24'
 ---
 
 # Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI
@@ -41,6 +41,7 @@ updated: '2026-11-23'
 - [[2026-11-03_radar_FlashML-orgFreeToken|FlashML-org/FreeToken]] · [link](https://github.com/FlashML-org/FreeToken)
 
 ## Liên quan
+- [[Radar — Công cụ phát triển & Tối ưu hóa AI]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]
 - [[Radar — Hạ tầng AI & Tối ưu hóa hiệu năng]]
 - [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]

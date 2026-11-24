@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-09-24
-status: draft
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-09-24
 ---
 
 # Thiết bị thông minh và Dự án phần cứng cục bộ — Chi tiết

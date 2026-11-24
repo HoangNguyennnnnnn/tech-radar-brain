@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-11-22'
+updated: '2026-11-24'
 ---
 
 # Công cụ tiện ích & Sáng tạo nội dung
@@ -49,6 +49,7 @@ updated: '2026-11-22'
 - [[2026-10-26_radar_jbiaojerryebook-treasure-chest|jbiaojerry/ebook-treasure-chest]] · [link](https://github.com/jbiaojerry/ebook-treasure-chest)
 
 ## Liên quan
+- [[Radar — Công cụ năng suất & Tiện ích Desktop]]
 - [[Radar — Công cụ đồ họa, Video & Tiện ích hệ thống]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến (chi tiết)]]
 - [[Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức]]

@@ -12,7 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-11-03'
+updated: '2026-11-24'
 ---
 
 # Công cụ mã nguồn mở thay thế ứng dụng phổ biến
@@ -36,6 +36,7 @@ updated: '2026-11-03'
 - [[2026-08-09_radar_lanyeeeebilibili-video-downloa|lanyeeee/bilibili-video-downloader]] · [link](https://github.com/lanyeeee/bilibili-video-downloader)
 
 ## Liên quan
+- [[Radar — Công cụ năng suất & Tiện ích Desktop]]
 - [[Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức]]
 - [[Radar — Tiện ích đa phương tiện & Phần cứng]]
 - [[Radar — Công cụ và Nền tảng Đa phương tiện & Truyền thông]]

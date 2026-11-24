@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Code Haha
 - tty7
@@ -9,12 +8,13 @@ aliases:
 - OpenBitFun
 - Freebuff
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-24'
 ---
 

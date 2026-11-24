@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - EchoMuse
 - Fugleramme
@@ -12,9 +6,15 @@ aliases:
 - Home Assistant
 - ESPHome
 - BirdNET-Go
-updated: '2026-09-24'
-status: draft
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-09-24'
 ---
 
 # Thiết bị thông minh và Dự án phần cứng cục bộ

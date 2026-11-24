@@ -26,7 +26,7 @@ updated: '2026-11-23'
 - Các bộ kỹ năng (skills) và agent tối giản giúp nâng cao hiệu suất làm việc cho lập trình viên.
 - mini-swe-agent chỉ bao gồm khoảng 100 dòng mã Python nhưng đạt điểm số >74% trên benchmark SWE-bench verified.
 - CC-Switch CLI hỗ trợ quản lý và chuyển đổi nhanh giữa nhiều dòng lệnh AI như Claude Code, Codex, Gemini CLI từ một giao diện TUI.
-- Tích hợp kỹ năng chuyên biệt cho bảo mật ([[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý|Claude-BugHunter]]), đánh giá mã nguồn (PR-Agent), phát triển ứng dụng di động (Expo Skills) và quản lý dự án.
+- Tích hợp kỹ năng chuyên biệt cho bảo mật ([[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý|Claude-BugHunter]]), đánh giá mã nguồn ([[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình|PR-Agent]]), phát triển ứng dụng di động (Expo Skills) và quản lý dự án.
 - obsidian-second-brain (Crew) tạo bộ nhớ dai dẳng dùng chung giữa các agent (Claude Code, Codex, Cursor, Grok Bot) dưới dạng các tệp [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] trong [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|Obsidian]].
 
 ## Chi tiết

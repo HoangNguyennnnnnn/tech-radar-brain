@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 4
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
+type: note
 updated: '2026-09-24'
-status: draft
-source_count: 4
 ---
 
 # Ứng dụng AI trong Tài chính & Đầu tư — Chi tiết

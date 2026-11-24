@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 5
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-09-24'
-status: draft
-source_count: 5
 ---
 
 # Công cụ Đa phương tiện và Trình giả lập — Chi tiết

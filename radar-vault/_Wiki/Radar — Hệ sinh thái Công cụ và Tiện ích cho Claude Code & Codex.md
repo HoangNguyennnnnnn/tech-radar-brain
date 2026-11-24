@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Code
 - Codex-X
@@ -8,12 +7,13 @@ aliases:
 - Agent Skills
 - BMad Method
 source_count: 9
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-24'
 ---
 

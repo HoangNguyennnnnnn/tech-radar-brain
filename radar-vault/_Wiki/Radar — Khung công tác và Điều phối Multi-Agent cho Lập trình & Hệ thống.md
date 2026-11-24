@@ -24,7 +24,7 @@ updated: '2026-11-23'
 ## Điểm chính
 
 - Các bộ công cụ điều phối ([[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)|orchestration]]) cho phép gom nhiều AI CLI (Claude Code, Codex, Kiro, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], Grok) vào làm việc song song hoặc theo chuỗi.
-- Trình agent tương tác trực tiếp với thiết bị thực qua giao diện màn hình ([[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc|agent-desktop]]) và điều khiển điện thoại (phone-harness) không cần jailbreak.
+- Trình agent tương tác trực tiếp với thiết bị thực qua giao diện màn hình ([[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc|agent-desktop]]) và điều khiển điện thoại ([[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP|phone-harness]]) không cần jailbreak.
 - Xu hướng tối giản hóa agent lập trình như mini-swe-agent (chỉ ~100 dòng Python) nhưng đạt hiệu suất >74% trên SWE-bench verified.
 - Tự động hóa quy trình làm việc bằng cách ghi lại thao tác màn hình của con người và chuyển đổi thành Skill/Automation cho AI (Skill Recorder).
 - Khung chuẩn hóa HarnessRouter đề xuất chuẩn giao thức Unified Harness Protocol (UHP) để chuyển đổi linh hoạt giữa 30 nền tảng agent.

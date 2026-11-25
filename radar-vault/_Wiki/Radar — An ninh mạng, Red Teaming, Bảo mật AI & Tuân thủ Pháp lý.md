@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-11-23'
+updated: '2026-11-25'
 ---
 
 # An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý
@@ -24,7 +24,7 @@ updated: '2026-11-23'
 
 - Bộ công cụ bảo mật chuyên dụng biến AI đại lý thành chuyên gia kiểm thử xâm nhập (red-team) và săn lỗi nhận thưởng.
 - Xây dựng trung tâm vận hành an ninh mạng (SOC) mã nguồn mở hoàn toàn dựa trên đại lý AI với nhật ký quyết định có thể xem lại.
-- Tổng hợp 32 kịch bản prompt injection và jailbreak trên 26+ dòng mô hình AI nhằm phục vụ [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]].
+- Tổng hợp 32 kịch bản [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|prompt injection]] và jailbreak trên 26+ dòng mô hình AI nhằm phục vụ [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]].
 - Cung cấp sổ tay và công cụ tự động quét 117 nguyên nhân từ chối ứng dụng trên App Store / Google Play và kiểm tra 95 quy định pháp lý.
 
 ## Chi tiết
@@ -39,6 +39,7 @@ updated: '2026-11-23'
 - [[2026-11-01_radar_infosave2007aivpn|infosave2007/aivpn]] · [link](https://github.com/infosave2007/aivpn)
 
 ## Liên quan
+- [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An ninh, Kiểm thử và Đánh giá AI]]
 - [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt]]
 - [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]

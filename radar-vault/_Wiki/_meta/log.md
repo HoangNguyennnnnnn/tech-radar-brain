@@ -4977,3 +4977,41 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1122 gray
 
 ## [2026-11-24] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-25] radar | 10 note
+→ mode=llm · 0 cập nhật · 14 archived
+
+## [2026-11-25] evolve | Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent
+→ nối Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc, Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc (chi tiết), Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent
+
+## [2026-11-25] evolve | Radar — Hệ sinh thái Skill & Tiện ích chuyên biệt cho AI Coding Agent
+→ nối Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent, Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent, Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)
+
+## [2026-11-25] evolve | Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent
+→ nối Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems), Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop, Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent
+
+## [2026-11-25] evolve | Radar — Khung phát triển Agent tự động hoá nghiên cứu và quy trình công việc
+→ nối Radar — Khung đa agent và hệ thống điều phối AI tự động, Radar — Khung đa agent và hệ thống điều phối AI tự động (chi tiết), Radar — Nghiên cứu & Khung phát triển AI Agent
+
+## [2026-11-25] evolve | Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI
+→ nối Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API, Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI, Radar — Hạ tầng AI & Tối ưu hóa hiệu năng
+
+## [2026-11-25] evolve | Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ
+→ nối Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ, Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First), Radar — Công cụ quản lý tri thức & Năng suất cá nhân
+
+## [2026-11-25] evolve | Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ
+→ nối Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ (chi tiết), Radar — Công cụ đồ họa, Video & Tiện ích hệ thống, Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game
+
+## [2026-11-25] evolve | Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu
+→ nối Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở, Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu (chi tiết), Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở (chi tiết)
+
+## [2026-11-25] evolve | Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak
+→ nối Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt, Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý, Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt (chi tiết)
+
+## [2026-11-25] evolve | Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm
+→ nối Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng, Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng (chi tiết), Radar — Bảo mật, Quyền riêng tư và Mạng (chi tiết)
+
+## [2026-11-25] link | 31 link / 25 trang
+→ cascade T0/T1 · 1139 gray
+
+## [2026-11-25] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

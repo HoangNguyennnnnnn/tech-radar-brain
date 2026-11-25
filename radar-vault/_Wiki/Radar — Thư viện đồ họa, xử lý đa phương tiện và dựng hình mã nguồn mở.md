@@ -14,7 +14,7 @@ aliases:
 - CalibRaw
 - ScanRuler
 - Spektrafilm
-updated: '2026-11-22'
+updated: '2026-11-25'
 status: draft
 source_count: 9
 ---
@@ -47,5 +47,6 @@ source_count: 9
 - [[2026-11-03_radar_andreavolpatospektrafilm|andreavolpato/spektrafilm]] · [link](https://github.com/andreavolpato/spektrafilm)
 
 ## Liên quan
+- [[Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu]]
 - [[Radar — Công cụ đồ họa, Video & Tiện ích hệ thống]]
 - [[Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức]]

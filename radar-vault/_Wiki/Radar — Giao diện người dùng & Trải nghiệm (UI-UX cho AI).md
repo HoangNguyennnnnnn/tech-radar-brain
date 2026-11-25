@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Generative UI
 - Tiling Window Manager
 - Terminal
 - Typst
-updated: '2026-09-25'
-status: draft
 source_count: 6
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-09-25'
 ---
 
 # Giao diện người dùng & Trải nghiệm (UI/UX cho AI)

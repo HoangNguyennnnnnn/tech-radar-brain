@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Orkas
 - OpenMausBot
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-02'
+updated: '2026-11-25'
 ---
 
 # Môi trường đa Agent và Đồng nghiệp AI trên Desktop
@@ -41,6 +41,7 @@ updated: '2026-11-02'
 - [[2026-10-24_radar_CopilotKitOpenBot|CopilotKit/OpenBot]] · [link](https://github.com/CopilotKit/OpenBot)
 
 ## Liên quan
+- [[Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent]]
 - [[Radar — Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent]]
 - [[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành]]
 - [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]

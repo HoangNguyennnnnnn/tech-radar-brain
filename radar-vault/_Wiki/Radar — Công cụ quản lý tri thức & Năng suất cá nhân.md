@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - EdgeEver
 - Doop
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-23'
+updated: '2026-11-25'
 ---
 
 # Công cụ quản lý tri thức & Năng suất cá nhân
@@ -40,6 +40,7 @@ updated: '2026-11-23'
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 
 ## Liên quan
+- [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ]]
 - [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]
 - [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]
 - [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Phone Harness
 - agent-desktop
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-22'
+updated: '2026-11-25'
 ---
 
 # AI Agent điều khiển thiết bị và ghi lại quy trình công việc
@@ -37,6 +37,7 @@ updated: '2026-11-22'
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 
 ## Liên quan
+- [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent]]
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
 - [[Radar — Công cụ điều khiển phần cứng & Robot]]
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]

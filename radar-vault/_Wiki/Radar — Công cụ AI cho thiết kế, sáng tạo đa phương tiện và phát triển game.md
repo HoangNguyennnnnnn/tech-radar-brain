@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - FreeVideo
 - Doop
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-21'
+updated: '2026-11-25'
 ---
 
 # Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game
@@ -42,6 +42,7 @@ updated: '2026-11-21'
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 
 ## Liên quan
+- [[Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ]]
 - [[Radar — Công nghệ Tạo hình 3D, Video & Đồ họa]]
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]
 - [[Radar — AI Tạo Nội dung và Thiết kế (chi tiết)]]

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Jan AI
 - anarlog
@@ -15,7 +14,8 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-11-23'
+type: note
+updated: '2026-11-25'
 ---
 
 # Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ
@@ -28,7 +28,7 @@ updated: '2026-11-23'
 - Jan AI cung cấp ứng dụng mã nguồn mở thay thế ChatGPT, chạy hoàn toàn offline trên máy tính và tích hợp giao thức MCP.
 - anarlog là ứng dụng ghi chú họp riêng tư (thay thế Granola), thu âm trực tiếp trên thiết bị và lưu dữ liệu trong cơ sở dữ liệu SQLite cục bộ.
 - Harvey là agent bán hàng tự động chạy trên tài khoản Claude Code/Codex có sẵn, tự tìm kiếm khách hàng tiềm năng, gửi email và lên lịch họp.
-- NyaTerm kết hợp terminal điều khiển từ xa với trợ lý AI; HA-MCP kết nối các AI assistant với hệ thống nhà thông minh Home Assistant.
+- NyaTerm kết hợp terminal điều khiển từ xa với trợ lý AI; [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ|HA-MCP]] kết nối các AI assistant với hệ thống nhà thông minh Home Assistant.
 - EdgeEver mang lại ứng dụng ghi chú AI-native 3 ngăn mã nguồn mở, hoạt động miễn phí trên Cloudflare hoặc [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]].
 
 ## Chi tiết
@@ -45,6 +45,7 @@ updated: '2026-11-23'
 - [[2026-10-28_radar_homeassistant-aiha-mcp|homeassistant-ai/ha-mcp]] · [link](https://github.com/homeassistant-ai/ha-mcp)
 
 ## Liên quan
+- [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ]]
 - [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]
 - [[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]]
 - [[Radar — Trợ lý AI Cá nhân, Máy Game Cầm tay và Terminal Tài chính (chi tiết)]]

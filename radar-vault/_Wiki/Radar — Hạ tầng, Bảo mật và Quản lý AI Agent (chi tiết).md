@@ -17,7 +17,7 @@ updated: 2026-09-19
 ## Tổng hợp đầy đủ
 
 - **Bảo mật và Môi trường cô lập cho Agent**:
-  - NVIDIA ra mắt **[[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|SkillSpector]]**, một công cụ quét bảo mật dành cho các kỹ năng (skills) của AI Agent (như Claude Code, Codex). Công cụ này phát hiện 71 mẫu lỗ hổng thuộc 17 danh mục (tấn công prompt injection, rò rỉ dữ liệu, rủi ro chuỗi cung ứng). Thống kê cho thấy 26.1% kỹ năng chứa lỗ hổng và 5.2% có ý đồ độc hại.
+  - NVIDIA ra mắt **[[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|SkillSpector]]**, một công cụ quét bảo mật dành cho các kỹ năng (skills) của AI Agent (như Claude Code, Codex). Công cụ này phát hiện 71 mẫu lỗ hổng thuộc 17 danh mục (tấn công [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|prompt injection]], rò rỉ dữ liệu, rủi ro chuỗi cung ứng). Thống kê cho thấy 26.1% kỹ năng chứa lỗ hổng và 5.2% có ý đồ độc hại.
   - NVIDIA **OpenShell** cung cấp môi trường thực thi (runtime) an toàn, riêng tư cho các Agent tự trị, sử dụng các chính sách YAML khai báo để ngăn chặn truy cập tệp trái phép và rò rỉ dữ liệu.
   - **[[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|ArcBox]]** là một runtime container và VM mã nguồn mở viết bằng Rust cho macOS, cho phép chạy các AI Agent trên các máy ảo siêu nhỏ (microVMs) dùng riêng kernel, hệ thống tệp và mạng với thời gian khởi động dưới 100ms.
 - **Quản lý và Tối ưu hóa Mô hình**:

@@ -11,7 +11,7 @@ aliases:
 - Anarlog
 - OpenMausBot
 - Ardia
-updated: '2026-11-23'
+updated: '2026-11-25'
 status: draft
 source_count: 5
 ---
@@ -39,6 +39,7 @@ source_count: 5
 - [[2026-10-27_radar_mantrakp04ardia|mantrakp04/ardia]] · [link](https://github.com/mantrakp04/ardia)
 
 ## Liên quan
+- [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ]]
 - [[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]]
 - [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ (chi tiết)]]
 - [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]]

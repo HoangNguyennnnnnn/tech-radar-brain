@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - AiSOC
 - System Prompts
@@ -13,7 +12,8 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-11-23'
+type: note
+updated: '2026-11-25'
 ---
 
 # Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt
@@ -23,7 +23,7 @@ updated: '2026-11-23'
 ## Điểm chính
 
 - Ứng dụng AI vào vận hành an ninh mạng (SOC) và nghiên cứu cấu trúc prompt/jailbreak cho các mô hình ngôn ngữ.
-- [[Radar — Suy luận LLM Cục bộ, Bảo mật AI và Môi trường Sandbox|AiSOC]] là Trung tâm Vận hành An ninh mạng AI mã nguồn mở, tự động chuẩn hóa dữ liệu cảnh báo, phân loại sự cố bằng agent AI và theo dõi theo khung MITRE ATT&CK.
+- [[Radar — Suy luận LLM Cục bộ, Bảo mật AI và Môi trường Sandbox|AiSOC]] là Trung tâm Vận hành An ninh mạng AI mã nguồn mở, tự động chuẩn hóa dữ liệu cảnh báo, phân loại sự cố bằng agent AI và theo dõi theo khung [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|MITRE ATT&CK]].
 - Dự án jailbreaks tổng hợp 32 system prompt, định nghĩa nhân vật (persona lock) và chính sách không gian làm việc của 26+ mô hình AI phục vụ mục đích [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]] AI.
 
 ## Chi tiết
@@ -35,6 +35,7 @@ updated: '2026-11-23'
 - [[2026-11-01_radar_togg53192-cmdjailbreaks|togg53192-cmd/jailbreaks]] · [link](https://github.com/togg53192-cmd/jailbreaks)
 
 ## Liên quan
+- [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
 - [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn]]
 - [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích]]

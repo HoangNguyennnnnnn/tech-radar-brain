@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-25'
 status: draft
 source_count: 14
 ---
@@ -32,3 +36,6 @@ Cập nhật về các công cụ hạ tầng, thư viện lập trình và ti�
 - [[2026-11-01_radar_daeuniversehonk|daeuniverse/honk]] · [link](https://github.com/daeuniverse/honk)
 - [[2026-10-28_radar_ed0ardCS2-Bot-Improver|ed0ard/CS2-Bot-Improver]] · [link](https://github.com/ed0ard/CS2-Bot-Improver)
 - [[2026-10-27_radar_coollabsiocoolify|coollabsio/coolify]] · [link](https://github.com/coollabsio/coolify)
+
+## Liên quan
+- [[Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu]]

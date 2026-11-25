@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - ArcBox
 - SkillSpector
@@ -15,6 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-27'
 ---
 
@@ -30,7 +30,7 @@ updated: '2026-10-27'
 - Trình duyệt chuyên dụng [[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|BrowserOS]] neo và CLI [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|agent-browser]] hỗ trợ tự động hóa các tác vụ duyệt web song song cho [[AI Agent]].
 - Nghiên cứu thực tế chỉ ra 26.1% kỹ năng (skills) của [[AI Agent]] chứa lỗ hổng bảo mật và 5.2% có dấu hiệu độc hại.
 - NVIDIA ra mắt OpenShell, một runtime an toàn và riêng tư sử dụng các hộp cát (sandboxed environments) để cô lập hoạt động của agent tự trị.
-- [[NVIDIA]] giới thiệu SkillSpector, công cụ quét tĩnh giúp phát hiện [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]], rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
+- [[NVIDIA]] giới thiệu SkillSpector, công cụ quét tĩnh giúp phát hiện [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]], rò rỉ dữ liệu và [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|prompt injection]] trong các kỹ năng của agent trước khi cài đặt.
 - SkillSpector là một phần của đường ống kiểm duyệt "NVIDIA Verified Skills" nhằm đánh giá và ký xác nhận an toàn cho các kỹ năng trước khi đưa lên catalog.
 - [[NVIDIA]] giới thiệu SkillSpector, công cụ quét tĩnh giúp phát hiện [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]], rò rỉ dữ liệu và prompt injection trong các kỹ năng của agent trước khi cài đặt.
 - SkillSpector là một phần của đường ống kiểm duyệt "NVIDIA Verified Skills" nhằm đánh giá và ký xác nhận an toàn cho các kỹ năng trước khi đưa lên catalog.

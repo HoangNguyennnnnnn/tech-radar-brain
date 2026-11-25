@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 15
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-09-25'
-status: draft
-source_count: 15
 ---
 
 # Công cụ nghiên cứu, Phân tích & Tiện ích chuyên dụng — Chi tiết

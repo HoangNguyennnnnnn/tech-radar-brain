@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 9
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-11-21
+updated: '2026-11-25'
 ---
 
 # Khung đa agent và hệ thống điều phối AI tự động — Chi tiết
@@ -34,3 +34,6 @@ Về phía ứng dụng bàn làm việc (desktop workspace), các nền tảng 
 - [[2026-10-28_radar_nicobailonpi-subagents|nicobailon/pi-subagents]] · [link](https://github.com/nicobailon/pi-subagents)
 - [[2026-10-28_radar_HarnessRouterharnessrouter|HarnessRouter/harnessrouter]] · [link](https://github.com/HarnessRouter/harnessrouter)
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
+
+## Liên quan
+- [[Radar — Khung phát triển Agent tự động hoá nghiên cứu và quy trình công việc]]

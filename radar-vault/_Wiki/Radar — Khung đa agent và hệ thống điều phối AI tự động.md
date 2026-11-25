@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-23'
+updated: '2026-11-25'
 ---
 
 # Khung đa agent và hệ thống điều phối AI tự động
@@ -45,6 +45,7 @@ updated: '2026-11-23'
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 
 ## Liên quan
+- [[Radar — Khung phát triển Agent tự động hoá nghiên cứu và quy trình công việc]]
 - [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]]
 - [[Radar — Nền tảng tự động hóa quy trình và điều phối công việc]]
 - [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent]]

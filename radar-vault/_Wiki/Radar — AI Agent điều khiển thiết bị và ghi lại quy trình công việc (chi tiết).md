@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-11-21
+updated: '2026-11-25'
 ---
 
 # AI Agent điều khiển thiết bị và ghi lại quy trình công việc — Chi tiết
@@ -28,3 +28,6 @@ Công nghệ [[AI Agent]] điều khiển thiết bị (Computer/Phone Use) ti�
 - [[2026-11-21_radar_phone-harnessphone-harness|phone-harness/phone-harness]] · [link](https://github.com/phone-harness/phone-harness)
 - [[2026-11-04_radar_vercel-labsagent-desktop|vercel-labs/agent-desktop]] · [link](https://github.com/vercel-labs/agent-desktop)
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
+
+## Liên quan
+- [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent]]

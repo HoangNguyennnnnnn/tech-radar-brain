@@ -23,7 +23,7 @@ updated: '2026-11-02'
 
 ## Điểm chính
 
-- Phát hành bộ sưu tập 32 prompt jailbreak / persona lock nhằm phục vụ nghiên cứu an toàn AI và prompt injection.
+- Phát hành bộ sưu tập 32 prompt jailbreak / persona lock nhằm phục vụ nghiên cứu an toàn AI và [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|prompt injection]].
 - Ra mắt động cơ xếp hình Tử Vi Đấu Số mã nguồn mở kèm bộ dữ liệu giải đoán 56.6 GB.
 - Nâng cấp trải nghiệm bot trong game Counter-Strike 2 và nuôi thú cưng BongoCat trên máy tính.
 - Cập nhật các phần mềm tiện ích xử lý đa phương tiện (LosslessCut), nén dữ liệu ([[Radar — Hạ tầng & Công cụ phát triển (DevTools)|Brotli]]), ghi chú (Trilium) và trình thông dịch PHP.

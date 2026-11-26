@@ -12,7 +12,7 @@ aliases:
 - Image Generation
 - Video Generation
 - Document Editing
-updated: '2026-11-01'
+updated: '2026-11-26'
 status: draft
 source_count: 6
 ---
@@ -40,6 +40,7 @@ source_count: 6
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
 
 ## Liên quan
+- [[Radar — Công cụ AI tạo nội dung & Đồ họa]]
 - [[Radar — Công cụ và Nền tảng AI Chuyên biệt]]
 - [[Radar — AI và Tạo Nội dung Đa phương tiện]]
 - [[Radar — AI Ứng Dụng- Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học (chi tiết)]]

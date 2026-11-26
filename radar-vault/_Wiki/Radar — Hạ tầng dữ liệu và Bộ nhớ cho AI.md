@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Mem0
 - MinerU
@@ -12,9 +6,15 @@ aliases:
 - Cube Core
 - QuantMind
 - Semantic Layer
-updated: '2026-09-26'
-status: draft
 source_count: 5
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-09-26'
 ---
 
 # Hạ tầng dữ liệu và Bộ nhớ cho AI

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - System Prompts Leaks
 - AI Agent Book
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-14'
+updated: '2026-11-26'
 ---
 
 # Tài liệu, Học tập & Cơ hội Nghề nghiệp (Educational Resources, System Design &
@@ -42,6 +42,7 @@ updated: '2026-09-14'
 - [[2026-09-11_radar_liquidslrsystem-design-notes|liquidslr/system-design-notes]] · [link](https://github.com/liquidslr/system-design-notes)
 
 ## Liên quan
+- [[Radar — Tài nguyên học tập & Jailbreak]]
 - [[Radar — Tài liệu, Thư viện và Tài nguyên Học tập Công nghệ (chi tiết)]]
 - [[Radar — -Tài liệu học tập & Hướng dẫn- (chi tiết)]]
 - [[Radar — Giáo trình & Sách học về AI Agent]]

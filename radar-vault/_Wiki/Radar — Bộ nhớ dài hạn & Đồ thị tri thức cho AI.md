@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Mem0
 - Claude-Mem
 - Codebase-Memory MCP
 - LLM Wiki Compiler
-updated: '2026-09-26'
-status: draft
 source_count: 4
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-09-26'
 ---
 
 # Bộ nhớ dài hạn & Đồ thị tri thức cho AI

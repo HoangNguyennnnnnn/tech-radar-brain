@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-11-25'
+updated: '2026-11-26'
 ---
 
 # Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng
@@ -49,6 +49,7 @@ updated: '2026-11-25'
 - [[2026-10-27_radar_ayangwebBongoCat|ayangweb/BongoCat]] · [link](https://github.com/ayangweb/BongoCat)
 
 ## Liên quan
+- [[Radar — Hạ tầng kỹ thuật, Mạng & Hiệu năng]]
 - [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm]]
 - [[Radar — Mạng phi tập trung, Bảo mật và Vượt tường lửa]]
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích]]

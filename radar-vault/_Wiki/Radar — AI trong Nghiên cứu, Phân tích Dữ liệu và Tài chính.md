@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - changedetection.io
 - czsc
@@ -7,12 +6,13 @@ aliases:
 - hyperresearch
 - DataHub
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-26'
 ---
 

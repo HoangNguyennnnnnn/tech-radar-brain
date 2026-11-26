@@ -5015,3 +5015,26 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1139 gray
 
 ## [2026-11-25] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-26] radar | 5 note
+→ mode=llm · 2 cập nhật · 21 archived
+
+## [2026-11-26] evolve | Radar — Hệ sinh thái AI Agent & Công cụ điều phối
+→ nối Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent, Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent, Radar — Hệ điều hành và Môi trường quản lý AI Agent
+
+## [2026-11-26] evolve | Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình
+→ nối Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent, Radar — Công cụ quản lý tri thức & Năng suất cá nhân, Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent
+
+## [2026-11-26] evolve | Radar — Công cụ AI tạo nội dung & Đồ họa
+→ nối Radar — AI Tạo Nội dung và Thiết kế, Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game, Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game (chi tiết)
+
+## [2026-11-26] evolve | Radar — Hạ tầng kỹ thuật, Mạng & Hiệu năng
+→ nối Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng, Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng (chi tiết), Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm (chi tiết)
+
+## [2026-11-26] evolve | Radar — Tài nguyên học tập & Jailbreak
+→ nối Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak, Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt, Radar — Tài liệu, Học tập & Cơ hội Nghề nghiệp (Educational Resources, System Design &
+
+## [2026-11-26] link | 15 link / 14 trang
+→ cascade T0/T1 · 1151 gray
+
+## [2026-11-26] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

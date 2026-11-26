@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 11
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-11-25
+updated: '2026-11-26'
 ---
 
 # Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm — Chi tiết
@@ -34,3 +34,6 @@ Tổng hợp các [[Radar — Hệ điều hành, Lập trình & Công cụ phá
 - [[2026-10-28_radar_ed0ardCS2-Bot-Improver|ed0ard/CS2-Bot-Improver]] · [link](https://github.com/ed0ard/CS2-Bot-Improver)
 - [[2026-10-27_radar_mantrakp04ardia|mantrakp04/ardia]] · [link](https://github.com/mantrakp04/ardia)
 - [[2026-10-27_radar_ayangwebBongoCat|ayangweb/BongoCat]] · [link](https://github.com/ayangweb/BongoCat)
+
+## Liên quan
+- [[Radar — Hạ tầng kỹ thuật, Mạng & Hiệu năng]]

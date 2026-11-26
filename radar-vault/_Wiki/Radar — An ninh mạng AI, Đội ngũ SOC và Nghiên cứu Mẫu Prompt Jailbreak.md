@@ -11,7 +11,7 @@ aliases:
 - Prompt Injection
 - MITRE ATT&CK
 - OpenCode Zen
-updated: '2026-11-25'
+updated: '2026-11-26'
 status: draft
 source_count: 2
 ---
@@ -35,6 +35,7 @@ source_count: 2
 - [[2026-11-01_radar_togg53192-cmdjailbreaks|togg53192-cmd/jailbreaks]] · [link](https://github.com/togg53192-cmd/jailbreaks)
 
 ## Liên quan
+- [[Radar — Tài nguyên học tập & Jailbreak]]
 - [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt (chi tiết)]]
 - [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
 - [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt]]

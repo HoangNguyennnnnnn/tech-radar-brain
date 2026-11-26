@@ -1,17 +1,17 @@
 ---
-type: note
 aliases:
 - AiToEarn
 - TradingAgents
 - daily_stock_analysis
 - Next AI Draw.io
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-26'
 ---
 

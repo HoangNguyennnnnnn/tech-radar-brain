@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Spec-Driven Development
 - spec-kit
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-16'
+updated: '2026-11-26'
 ---
 
 # Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent
@@ -42,6 +42,7 @@ updated: '2026-08-16'
 - [[2026-08-13_radar_embabelembabel-agent|embabel/embabel-agent]] · [link](https://github.com/embabel/embabel-agent)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
 - [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI (chi tiết)]]
 - [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI]]

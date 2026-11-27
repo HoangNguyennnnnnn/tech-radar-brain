@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-11-25'
+updated: '2026-11-27'
 status: draft
 source_count: 14
 ---
@@ -38,4 +38,5 @@ Cập nhật về các công cụ hạ tầng, thư viện lập trình và ti�
 - [[2026-10-27_radar_coollabsiocoolify|coollabsio/coolify]] · [link](https://github.com/coollabsio/coolify)
 
 ## Liên quan
+- [[Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt]]
 - [[Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu]]

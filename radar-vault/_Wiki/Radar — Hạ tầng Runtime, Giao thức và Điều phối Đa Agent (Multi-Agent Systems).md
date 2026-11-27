@@ -15,7 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-25'
+updated: '2026-11-27'
 ---
 
 # Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)
@@ -49,5 +49,6 @@ updated: '2026-11-25'
 - [[2026-10-25_radar_Anil-matchaopen-duet|Anil-matcha/open-duet]] · [link](https://github.com/Anil-matcha/open-duet)
 
 ## Liên quan
+- [[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]]
 - [[Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent]]
 - [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent]]

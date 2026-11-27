@@ -8,7 +8,7 @@ aliases:
 - TradingAgents
 - Claude for Financial Services
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

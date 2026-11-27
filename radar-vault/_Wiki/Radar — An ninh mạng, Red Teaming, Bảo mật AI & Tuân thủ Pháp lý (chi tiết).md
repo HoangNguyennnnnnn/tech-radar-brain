@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-11-23
+updated: '2026-11-27'
 ---
 
 # An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý — Chi tiết
@@ -30,3 +30,6 @@ Vấn đề an toàn thông tin, bảo mật đại lý AI và tuân thủ quy �
 - [[2026-11-03_radar_beenuarAiSOC|beenuar/AiSOC]] · [link](https://github.com/beenuar/AiSOC)
 - [[2026-11-01_radar_togg53192-cmdjailbreaks|togg53192-cmd/jailbreaks]] · [link](https://github.com/togg53192-cmd/jailbreaks)
 - [[2026-11-01_radar_infosave2007aivpn|infosave2007/aivpn]] · [link](https://github.com/infosave2007/aivpn)
+
+## Liên quan
+- [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]

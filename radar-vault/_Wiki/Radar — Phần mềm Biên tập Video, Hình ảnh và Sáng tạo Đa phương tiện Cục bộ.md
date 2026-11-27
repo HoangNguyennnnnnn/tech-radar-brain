@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - FreeVideo
 - Concat
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-25'
+updated: '2026-11-27'
 ---
 
 # Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ
@@ -42,6 +42,7 @@ updated: '2026-11-25'
 - [[2026-11-03_radar_andreavolpatospektrafilm|andreavolpato/spektrafilm]] · [link](https://github.com/andreavolpato/spektrafilm)
 
 ## Liên quan
+- [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]]
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
 - [[Radar — Công cụ đồ họa, Video & Tiện ích hệ thống]]
 - [[Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ (chi tiết)]]

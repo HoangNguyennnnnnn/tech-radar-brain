@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - yt-dlp
 - Ruffle
@@ -10,12 +9,13 @@ aliases:
 - Clash Verge Rev
 - Windhawk
 source_count: 13
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-27'
 ---
 

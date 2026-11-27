@@ -12,7 +12,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-10-19'
+updated: '2026-11-27'
 ---
 
 # Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP
@@ -36,6 +36,7 @@ updated: '2026-10-19'
 - [[2026-10-10_radar_CursorTouchWindows-MCP|CursorTouch/Windows-MCP]] · [link](https://github.com/CursorTouch/Windows-MCP)
 
 ## Liên quan
+- [[Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành]]
 - [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent]]
 - [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]]

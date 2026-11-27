@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - App Store Compliance
 - Claude-BugHunter
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-11-25'
+updated: '2026-11-27'
 ---
 
 # An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý
@@ -39,6 +39,7 @@ updated: '2026-11-25'
 - [[2026-11-01_radar_infosave2007aivpn|infosave2007/aivpn]] · [link](https://github.com/infosave2007/aivpn)
 
 ## Liên quan
+- [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An ninh, Kiểm thử và Đánh giá AI]]
 - [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt]]

@@ -5038,3 +5038,35 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1151 gray
 
 ## [2026-11-26] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-27] radar | 8 note
+→ mode=llm · 0 cập nhật · 21 archived
+
+## [2026-11-27] evolve | Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent
+→ nối Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent, Radar — Hệ sinh thái AI Agent & Công cụ điều phối, Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)
+
+## [2026-11-27] evolve | Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành
+→ nối Radar — Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ, Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP
+
+## [2026-11-27] evolve | Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent
+→ nối Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc, Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent, Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent (chi tiết)
+
+## [2026-11-27] evolve | Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway
+→ nối Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI, Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API, Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI
+
+## [2026-11-27] evolve | Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ
+→ nối Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ
+
+## [2026-11-27] evolve | Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt
+→ nối Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu, Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu, Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu (chi tiết)
+
+## [2026-11-27] evolve | Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng
+→ nối Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý, Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý (chi tiết)
+
+## [2026-11-27] evolve | Radar — Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop
+→ nối Radar — Khung đa agent và hệ thống điều phối AI tự động, Radar — Ứng dụng AI Chuyên biệt- Nhập liệu, Ghi chú và Giao diện Sáng tạo, Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng
+
+## [2026-11-27] link | 16 link / 13 trang
+→ cascade T0/T1 · 1171 gray
+
+## [2026-11-27] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

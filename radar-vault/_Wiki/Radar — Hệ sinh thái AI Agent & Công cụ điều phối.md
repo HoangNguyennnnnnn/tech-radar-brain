@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CrewAI
 - OpenBot
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-26'
+updated: '2026-11-27'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ điều phối
@@ -71,6 +71,7 @@ updated: '2026-11-26'
 - [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
 
 ## Liên quan
+- [[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - CloddsBot
 - TradingAgents
@@ -7,12 +6,13 @@ aliases:
 - Polymarket
 - Multi-Agent Framework
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-27'
 ---
 

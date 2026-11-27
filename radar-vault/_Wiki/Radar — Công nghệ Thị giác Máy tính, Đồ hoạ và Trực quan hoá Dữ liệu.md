@@ -11,7 +11,7 @@ aliases:
 - ScanRuler
 - Kornia
 - Motion
-updated: '2026-11-25'
+updated: '2026-11-27'
 status: draft
 source_count: 5
 ---
@@ -40,6 +40,7 @@ source_count: 5
 - [[2026-11-03_radar_motiondivisionmotion|motiondivision/motion]] · [link](https://github.com/motiondivision/motion)
 
 ## Liên quan
+- [[Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt]]
 - [[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở (chi tiết)]]
 - [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu (chi tiết)]]
 - [[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở]]

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - AI-Trader
 - GS Quant
@@ -7,12 +6,13 @@ aliases:
 - Quantitative Finance
 - Lightweight Charts
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-27'
 ---
 

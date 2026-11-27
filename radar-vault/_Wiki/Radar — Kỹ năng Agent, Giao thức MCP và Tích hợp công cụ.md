@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-25'
+updated: '2026-11-27'
 ---
 
 # Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ
@@ -41,6 +41,7 @@ updated: '2026-10-25'
 - [[2026-08-11_radar_JimLiubaoyu-skills|JimLiu/baoyu-skills]] · [link](https://github.com/JimLiu/baoyu-skills)
 
 ## Liên quan
+- [[Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành]]
 - [[Radar — Mở Rộng Kỹ Năng (Agent Skills), MCP & Tự Động Hóa Thiết Bị]]
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]
 - [[Radar — Tích hợp Kỹ năng, Giao thức MCP và Tự động hóa Giao diện cho AI Agent]]

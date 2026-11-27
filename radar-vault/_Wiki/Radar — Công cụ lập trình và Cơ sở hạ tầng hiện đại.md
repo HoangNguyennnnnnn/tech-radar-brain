@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - NEO Emacs
 - mold linker
@@ -10,12 +9,13 @@ aliases:
 - Vitest
 - Typst
 source_count: 13
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-27'
 ---
 

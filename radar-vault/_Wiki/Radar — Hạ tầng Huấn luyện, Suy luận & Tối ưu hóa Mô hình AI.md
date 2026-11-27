@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-11-25'
+updated: '2026-11-27'
 ---
 
 # Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI
@@ -41,6 +41,7 @@ updated: '2026-11-25'
 - [[2026-11-03_radar_FlashML-orgFreeToken|FlashML-org/FreeToken]] · [link](https://github.com/FlashML-org/FreeToken)
 
 ## Liên quan
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
 - [[Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI]]
 - [[Radar — Công cụ phát triển & Tối ưu hóa AI]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]

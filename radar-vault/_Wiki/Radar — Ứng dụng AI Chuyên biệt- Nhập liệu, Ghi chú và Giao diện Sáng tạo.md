@@ -10,7 +10,7 @@ aliases:
 - HEX
 - NyaTerm
 - Infinite Canvas
-updated: '2026-11-21'
+updated: '2026-11-27'
 status: draft
 source_count: 4
 ---
@@ -37,4 +37,5 @@ source_count: 4
 - [[2026-10-25_radar_anomalycohex|anomalyco/hex]] · [link](https://github.com/anomalyco/hex)
 
 ## Liên quan
+- [[Radar — Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop]]
 - [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]]

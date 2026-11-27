@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Local LLM
 - TensorRT-LLM
 - 3D Gaussian Splatting
 - GLiNER2
-updated: '2026-09-27'
-status: draft
 source_count: 7
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-09-27'
 ---
 
 # Công cụ AI cục bộ & Tối ưu hóa mô hình

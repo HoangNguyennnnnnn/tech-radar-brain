@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Neil Rimer
 - Index Ventures
@@ -9,12 +8,13 @@ aliases:
 - XGBoost
 - Bitcoin
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-09-27'
 ---
 

@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Laya
 - Lap Photo
 - MovieBox-Tui
 - Atomic Chat
 - wx-cli
-updated: '2026-09-27'
-status: draft
 source_count: 5
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-09-27'
 ---
 
 # Ứng dụng Ưu tiên Cục bộ & Bảo mật dữ liệu

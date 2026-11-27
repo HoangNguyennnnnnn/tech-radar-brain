@@ -12,7 +12,7 @@ aliases:
 - Apache Airflow
 - ScanRuler
 - Coolify
-updated: '2026-11-23'
+updated: '2026-11-27'
 status: draft
 source_count: 14
 ---
@@ -49,6 +49,7 @@ source_count: 14
 - [[2026-10-27_radar_coollabsiocoolify|coollabsio/coolify]] · [link](https://github.com/coollabsio/coolify)
 
 ## Liên quan
+- [[Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt]]
 - [[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở (chi tiết)]]
 - [[Radar — Công cụ Phát triển và Triển khai Ứng dụng]]
 - [[Radar — Công cụ Phát triển và Triển khai Ứng dụng (chi tiết)]]

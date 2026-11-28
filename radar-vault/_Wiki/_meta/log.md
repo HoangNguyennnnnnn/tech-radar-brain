@@ -5070,3 +5070,35 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1171 gray
 
 ## [2026-11-27] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-28] radar | 8 note
+→ mode=llm · 0 cập nhật · 5 archived
+
+## [2026-11-28] evolve | Radar — Khung điều phối và môi trường làm việc Multi-Agent
+→ nối Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent, Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent, Radar — Khung đa agent và hệ thống điều phối AI tự động
+
+## [2026-11-28] evolve | Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI
+→ nối Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API, Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI, Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway
+
+## [2026-11-28] evolve | Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent
+→ nối Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung, Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer
+
+## [2026-11-28] evolve | Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game
+→ nối Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game, Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent, Radar — Công cụ AI tạo nội dung & Đồ họa
+
+## [2026-11-28] evolve | Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn
+→ nối Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent, Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc, Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc (chi tiết)
+
+## [2026-11-28] evolve | Radar — Ứng dụng AI cục bộ, cổng kết nối và công cụ bảo mật thông tin
+→ nối Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ, Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ, Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)
+
+## [2026-11-28] evolve | Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở
+→ nối Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở, Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu, Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt
+
+## [2026-11-28] evolve | Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm
+→ nối Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng, Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm, Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm (chi tiết)
+
+## [2026-11-28] link | 14 link / 10 trang
+→ cascade T0/T1 · 1181 gray
+
+## [2026-11-28] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

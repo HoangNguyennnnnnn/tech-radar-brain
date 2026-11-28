@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NGINX
 - Apache Airflow
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-25'
+updated: '2026-11-28'
 ---
 
 # Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm
@@ -49,6 +49,7 @@ updated: '2026-11-25'
 - [[2026-10-27_radar_ayangwebBongoCat|ayangweb/BongoCat]] · [link](https://github.com/ayangweb/BongoCat)
 
 ## Liên quan
+- [[Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm]]
 - [[Radar — Bảo mật, Quyền riêng tư và Mạng (chi tiết)]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng (chi tiết)]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]

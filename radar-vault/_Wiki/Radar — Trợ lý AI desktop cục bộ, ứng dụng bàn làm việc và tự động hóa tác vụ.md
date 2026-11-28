@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Jan AI
 - anarlog
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-25'
+updated: '2026-11-28'
 ---
 
 # Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ
@@ -45,6 +45,7 @@ updated: '2026-11-25'
 - [[2026-10-28_radar_homeassistant-aiha-mcp|homeassistant-ai/ha-mcp]] · [link](https://github.com/homeassistant-ai/ha-mcp)
 
 ## Liên quan
+- [[Radar — Ứng dụng AI cục bộ, cổng kết nối và công cụ bảo mật thông tin]]
 - [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ]]
 - [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]
 - [[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]]

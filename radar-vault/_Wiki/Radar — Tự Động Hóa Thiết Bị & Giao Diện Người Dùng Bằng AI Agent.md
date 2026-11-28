@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Phone Harness
 - agent-desktop
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-27'
+updated: '2026-11-28'
 ---
 
 # Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent
@@ -36,6 +36,7 @@ updated: '2026-11-27'
 - [[2026-11-01_radar_ethanplusaiharvey|ethanplusai/harvey]] · [link](https://github.com/ethanplusai/harvey)
 
 ## Liên quan
+- [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]]
 - [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent (chi tiết)]]
 - [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent]]
 - [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc]]

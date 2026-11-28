@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-26'
+updated: '2026-11-28'
 ---
 
 # Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game
@@ -42,6 +42,7 @@ updated: '2026-11-26'
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 
 ## Liên quan
+- [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]]
 - [[Radar — Công cụ AI tạo nội dung & Đồ họa]]
 - [[Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ]]
 - [[Radar — Công nghệ Tạo hình 3D, Video & Đồ họa]]

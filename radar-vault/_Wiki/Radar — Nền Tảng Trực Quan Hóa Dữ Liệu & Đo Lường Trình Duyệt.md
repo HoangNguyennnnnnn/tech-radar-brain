@@ -12,7 +12,7 @@ aliases:
 - OpenScreen
 - WebGL
 - WebAssembly
-updated: '2026-11-27'
+updated: '2026-11-28'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-11-03_radar_siddharthvaddemopenscreen|siddharthvaddem/openscreen]] · [link](https://github.com/siddharthvaddem/openscreen)
 
 ## Liên quan
+- [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]
 - [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu (chi tiết)]]
 - [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu]]
 - [[Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu]]

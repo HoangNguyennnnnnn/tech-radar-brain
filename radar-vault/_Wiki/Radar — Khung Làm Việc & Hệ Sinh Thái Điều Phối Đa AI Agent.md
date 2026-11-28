@@ -1,5 +1,11 @@
 ---
-aliases: ["HarnessRouter", "OpenBot", "CAO", "AgentScope", "mini-swe-agent"]
+type: note
+aliases:
+- HarnessRouter
+- OpenBot
+- CAO
+- AgentScope
+- mini-swe-agent
 source_count: 10
 status: draft
 tags:
@@ -7,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-27'
+updated: '2026-11-28'
 ---
 
 # Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent
@@ -39,6 +44,7 @@ updated: '2026-11-27'
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 
 ## Liên quan
+- [[Radar — Khung điều phối và môi trường làm việc Multi-Agent]]
 - [[Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
 - [[Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent]]

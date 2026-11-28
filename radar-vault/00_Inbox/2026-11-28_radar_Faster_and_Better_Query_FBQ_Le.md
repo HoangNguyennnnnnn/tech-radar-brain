@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-11-28
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2611.33679
+published: "Fri, 27 Nov 2026 00:00:00 -0500"
+---
+
+# Faster and Better Query (FBQ): Learning Future-Position Probes from the First Generated Token
+
+> Nguồn: https://arxiv.org/abs/2611.33679 · 📅 Fri, 27 Nov 2026 00:00:00 -0500
+
+arXiv:2611.33679v1 Announce Type: new 
+Abstract: When a large language model (LLM) evicts prompt keys and values at the end of prefill, it must decide what to keep before it sees the queries from subsequent decoding steps. Generating a draft continuation can approximate those queries at the cost of extra autoregressive steps. Can we use the embedding of the first output token, already available from the final prefill logits, to construct low-cost pseudo queries that approximate future decoding queries? We start with FTQ-8, which places eight copies of the first token ID at consecutive future positions and reads their attention to the prompt in one causal forward pass. Each copy sees a different prefix, but a generic opening such as the offers a poor literal guess for seven successive tokens. Faster and Better Query (FBQ) preserves the first embedding and learns an additive offset at each of the seven remaining positions. We train these offsets to predict the average prompt attention of a full-cache continuation. On LongBench, FBQ performs comparably to eight-step Lookahead Q-Cache at the same cache budget, using a single forward pass to compute all probe queries.

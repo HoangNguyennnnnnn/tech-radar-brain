@@ -12,7 +12,7 @@ aliases:
 - nanochat
 - OmniRoute
 - FreeToken
-updated: '2026-11-27'
+updated: '2026-11-28'
 status: draft
 source_count: 6
 ---
@@ -42,6 +42,7 @@ source_count: 6
 - [[2026-11-03_radar_FlashML-orgFreeToken|FlashML-org/FreeToken]] · [link](https://github.com/FlashML-org/FreeToken)
 
 ## Liên quan
+- [[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI]]
 - [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
 - [[Radar — Hạ tầng AI & Tối ưu hóa hiệu năng]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]

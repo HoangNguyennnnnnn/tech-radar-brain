@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - PaperOrchestra
 - AgentScope
@@ -14,7 +13,8 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-27'
+type: note
+updated: '2026-11-28'
 ---
 
 # Khung đa agent và hệ thống điều phối AI tự động
@@ -26,7 +26,7 @@ updated: '2026-11-27'
 - Các framework điều phối đa agent phát triển mạnh nhằm xử lý luồng công việc phức tạp theo dạng nhóm phân cấp hoặc nối tiếp.
 - PaperOrchestra do Google Cloud AI Research phát triển giúp tự động viết bài báo khoa học AI hoàn chỉnh từ tài liệu thô thành bản LaTeX.
 - CLI Agent Orchestrator (AWS Labs) và HarnessRouter cung cấp hạ tầng giao diện thống nhất kết nối hàng chục [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent|công cụ agent]] CLI như Claude Code, Codex, Hermes.
-- Giải pháp desktop như [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop|Orkas]], OpenBot và Kiro Crew hỗ trợ duy trì môi trường làm việc dai dẳng (persistent workspace), tự phân công nhiệm vụ và tương tác đa agent.
+- Giải pháp desktop như [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop|Orkas]], OpenBot và [[Radar — Khung điều phối và môi trường làm việc Multi-Agent|Kiro Crew]] hỗ trợ duy trì môi trường làm việc dai dẳng (persistent workspace), tự phân công nhiệm vụ và tương tác đa agent.
 - Các tiện ích mở rộng như [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|pi-subagents]] cho phép agent chính phân chia nhiệm vụ cho các agent con thực hiện [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]].
 
 ## Chi tiết
@@ -45,6 +45,7 @@ updated: '2026-11-27'
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 
 ## Liên quan
+- [[Radar — Khung điều phối và môi trường làm việc Multi-Agent]]
 - [[Radar — Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop]]
 - [[Radar — Khung phát triển Agent tự động hoá nghiên cứu và quy trình công việc]]
 - [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]]

@@ -12,7 +12,7 @@ aliases:
 - FreeToken
 - OmniRoute
 - Jan AI
-updated: '2026-11-27'
+updated: '2026-11-28'
 status: draft
 source_count: 7
 ---
@@ -42,6 +42,7 @@ source_count: 7
 - [[2026-11-01_radar_janhqjan|janhq/jan]] · [link](https://github.com/janhq/jan)
 
 ## Liên quan
+- [[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
 - [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]
 - [[Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI]]

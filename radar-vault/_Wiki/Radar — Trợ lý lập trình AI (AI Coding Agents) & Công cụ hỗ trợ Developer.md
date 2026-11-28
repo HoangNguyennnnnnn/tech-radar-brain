@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - OpenCode
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-25'
+updated: '2026-11-28'
 ---
 
 # Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer
@@ -45,6 +45,7 @@ updated: '2026-08-25'
 - [[2026-08-02_radar_cursorplugins|cursor/plugins]] · [link](https://github.com/cursor/plugins)
 
 ## Liên quan
+- [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]
 - [[Radar — Công cụ Lập trình, Quản lý Mã nguồn và Hạ tầng nguồn mở]]
 - [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic]]
 - [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal]]

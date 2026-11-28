@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - MCP
 - Agent Skills
 - Claude Code
 - Codex
 - CrewAI
-updated: '2026-11-25'
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-25'
 ---
 
 # Hệ sinh thái AI Agent & Kỹ năng (Skills)
@@ -24,7 +24,7 @@ source_count: 15
 
 - Sự bùng nổ của các "Agent Skills" (định dạng chuẩn hóa qua `SKILL.md`) giúp mở rộng khả năng cho AI trong các tác vụ chuyên biệt.
 - Xu hướng chuyển dịch từ chatbot đơn lẻ sang mô hình "đội ngũ" (multi-agent) với phân cấp quản lý (như Claude Code Game Studios).
-- Các công cụ quản lý workspace (Kiro Crew, OpenBot, herdr) tập trung vào tính bền bỉ, khả năng cộng tác giữa các agent và lưu trữ bộ nhớ dùng chung.
+- Các công cụ quản lý workspace ([[Radar — Khung điều phối và môi trường làm việc Multi-Agent|Kiro Crew]], OpenBot, herdr) tập trung vào tính bền bỉ, khả năng cộng tác giữa các agent và lưu trữ bộ nhớ dùng chung.
 - Các dự án tập trung vào việc "chống AI slop" (thiết kế/nội dung trông giống máy làm) thông qua các bộ lọc kiểm soát chất lượng (Hallmark, Huashu Design).
 
 ## Chi tiết

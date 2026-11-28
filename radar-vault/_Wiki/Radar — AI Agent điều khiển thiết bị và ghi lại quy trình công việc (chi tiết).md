@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-11-25'
+updated: '2026-11-28'
 ---
 
 # AI Agent điều khiển thiết bị và ghi lại quy trình công việc — Chi tiết
@@ -30,4 +30,5 @@ Công nghệ [[AI Agent]] điều khiển thiết bị (Computer/Phone Use) ti�
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 
 ## Liên quan
+- [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]]
 - [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent]]

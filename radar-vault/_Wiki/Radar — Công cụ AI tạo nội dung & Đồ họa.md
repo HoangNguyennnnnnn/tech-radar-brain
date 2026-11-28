@@ -12,7 +12,7 @@ aliases:
 - Concat
 - ScanRuler
 - Agent Sprite Forge
-updated: '2026-11-26'
+updated: '2026-11-28'
 status: draft
 source_count: 8
 ---
@@ -42,6 +42,7 @@ source_count: 8
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
 
 ## Liên quan
+- [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]]
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game (chi tiết)]]
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
 - [[Radar — AI Tạo Nội dung và Thiết kế]]

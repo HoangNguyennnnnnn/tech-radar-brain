@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - AgentENV
 - Google AX
@@ -7,12 +6,13 @@ aliases:
 - SmolVM
 - Flue Framework
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-29'
 ---
 

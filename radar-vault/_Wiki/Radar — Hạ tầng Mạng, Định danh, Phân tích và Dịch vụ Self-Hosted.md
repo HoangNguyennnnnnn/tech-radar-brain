@@ -13,7 +13,7 @@ aliases:
 - Logto
 - Mailu
 - Redlib
-updated: '2026-11-04'
+updated: '2026-11-29'
 status: draft
 source_count: 7
 ---
@@ -43,6 +43,7 @@ source_count: 7
 - [[2026-10-24_radar_redlib-orgredlib|redlib-org/redlib]] · [link](https://github.com/redlib-org/redlib)
 
 ## Liên quan
+- [[Radar — Ứng dụng Tự động hóa Tác vụ & Trợ lý AI Chuyên biệt]]
 - [[Radar — Công cụ phát triển & Hạ tầng AI]]
 - [[Radar — Lịch sử phần cứng & Hạ tầng Internet (Hardware History & Internet Infrastructure]]
 - [[Radar — Bảo mật, Quyền riêng tư và Mạng (chi tiết)]]

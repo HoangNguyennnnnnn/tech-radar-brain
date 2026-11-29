@@ -11,7 +11,7 @@ aliases:
 - bazi-skill
 - py12306
 - OhMyKeymint
-updated: '2026-11-21'
+updated: '2026-11-29'
 status: draft
 source_count: 5
 ---
@@ -40,4 +40,5 @@ source_count: 5
 - [[2026-09-20_radar_qwq233OhMyKeymint|qwq233/OhMyKeymint]] · [link](https://github.com/qwq233/OhMyKeymint)
 
 ## Liên quan
+- [[Radar — Bộ công cụ Agent Skills, Tiện ích Mở rộng & Bộ nhớ Dữ liệu]]
 - [[Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung]]

@@ -12,7 +12,7 @@ aliases:
 - Concat
 - Spektrafilm
 - Motion
-updated: '2026-11-27'
+updated: '2026-11-29'
 status: draft
 source_count: 6
 ---
@@ -41,4 +41,5 @@ source_count: 6
 - [[2026-11-03_radar_andreavolpatospektrafilm|andreavolpato/spektrafilm]] · [link](https://github.com/andreavolpato/spektrafilm)
 
 ## Liên quan
+- [[Radar — Công cụ Sáng tạo Đa phương tiện & Xử lý Hình ảnh - Video AI]]
 - [[Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ]]

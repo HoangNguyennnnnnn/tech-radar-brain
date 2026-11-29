@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - vLLM Ascend
 - torchtitan
@@ -12,9 +6,15 @@ aliases:
 - FreeToken
 - OmniRoute
 - Jan AI
-updated: '2026-11-28'
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-11-29'
 ---
 
 # Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway
@@ -26,7 +26,7 @@ source_count: 7
 - PyTorch ra mắt TorchTitan hỗ trợ huấn luyện mô hình sinh (Generative AI) quy mô lớn mã nguồn mở; Karpathy giới thiệu framework tối giản nanochat.
 - Công cụ tối ưu suy luận mở rộng trên nhiều phần cứng: vLLM Ascend cho chip Huawei, OpenVINO cho phần cứng Intel (CPU, GPU, NPU).
 - FreeToken mang khả năng phục vụ mô hình MoE kích thước lớn (>290B) lên máy tính cá nhân nhờ cơ chế quản lý bộ nhớ lai GPU-CPU.
-- OmniRoute cung cấp hạ tầng AI Gateway miễn phí điều phối 375 nhà cung cấp và hơn 1.400 mô hình LLM.
+- OmniRoute cung cấp hạ tầng [[Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI|AI Gateway]] miễn phí điều phối 375 nhà cung cấp và hơn 1.400 mô hình LLM.
 
 ## Chi tiết
 
@@ -42,6 +42,7 @@ source_count: 7
 - [[2026-11-01_radar_janhqjan|janhq/jan]] · [link](https://github.com/janhq/jan)
 
 ## Liên quan
+- [[Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI]]
 - [[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
 - [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]

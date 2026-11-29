@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - App Store Compliance
 - AiSOC
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-11-27'
+updated: '2026-11-29'
 ---
 
 # An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng
@@ -41,5 +41,6 @@ updated: '2026-11-27'
 - [[2026-11-01_radar_daeuniversehonk|daeuniverse/honk]] · [link](https://github.com/daeuniverse/honk)
 
 ## Liên quan
+- [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý (chi tiết)]]
 - [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]

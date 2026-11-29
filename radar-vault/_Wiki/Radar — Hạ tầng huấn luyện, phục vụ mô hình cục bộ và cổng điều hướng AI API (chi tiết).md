@@ -21,7 +21,7 @@ Hạ tầng phục vụ cho AI bao gồm cả các giải pháp quy mô siêu m�
 Ở mảng suy luận (inference) và tối ưu hóa phần cứng:
 - **Tối ưu phần cứng doanh nghiệp:** vLLM Ascend ra mắt các bản cập nhật mới (đạt bản v0.30.0) tối ưu hóa chạy Expert Parallelism trên NPU Huawei Ascend. Bộ công cụ OpenVINO của Intel tiếp tục hỗ trợ tối ưu và triển khai mô hình Deep Learning trên CPU, GPU tích hợp/rời và NPU của Intel.
 - **Suy luận trên thiết bị cá nhân:** FreeToken giải quyết bài toán phục vụ mô hình MoE kích thước lớn (như DeepSeek-V4-Flash, Qwen3.6-35B) trên PC bằng cách phối hợp tính toán giữa CPU-GPU, bộ đệm KV linh hoạt và định dạng trọng số nhanh FTW.
-- **Quản lý API:** OmniRoute hoạt động như một cổng AI gateway mã nguồn mở, tích hợp 375 nhà cung cấp và hơn 1.400 mô hình. Cổng này tích hợp tính năng tự động chuyển đổi dự phòng (auto-fallback) nhận biết ngạch khả dụng và [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|nén token]] RTK+Caveman giúp tiết kiệm từ 15-95% dung lượng token.
+- **Quản lý API:** OmniRoute hoạt động như một cổng [[Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI|AI gateway]] mã nguồn mở, tích hợp 375 nhà cung cấp và hơn 1.400 mô hình. Cổng này tích hợp tính năng tự động chuyển đổi dự phòng (auto-fallback) nhận biết ngạch khả dụng và [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|nén token]] RTK+Caveman giúp tiết kiệm từ 15-95% dung lượng token.
 
 ---
 

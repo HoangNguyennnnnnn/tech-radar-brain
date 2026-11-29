@@ -1,41 +1,41 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - AiSOC
 - Jailbreaks
 - Prompt Injection
 - MITRE ATT&CK
 - OpenCode Zen
-updated: '2026-11-26'
+- AIVPN
+- DPI Bypass
+source_count: 3
 status: draft
-source_count: 2
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-11-29'
 ---
 
 # An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak
 
-> ⚠️ Vấn đề · 2 nguồn · 🗓 🆕 Mới 2026-11-25
+> ⚠️ Vấn đề · 3 nguồn · 🗓 🔄 Cập nhật 2026-11-29
 
 ## Điểm chính
 
-- Trung tâm vận hành an ninh mạng (SOC) mã nguồn mở sử dụng LLM agent tự động phân tích và xử lý sự cố (AiSOC).
-- Tập hợp 32 cấu hình jailbreak, persona lock và chính sách không gian làm việc trên 26+ dòng mô hình AI (jailbreaks).
-- Sổ nhật ký quyết định (decision ledger) cho phép con người kiểm tra toàn bộ chuỗi lý luận của agent trước khi phê duyệt.
+- AiSOC cung cấp trung tâm vận hành an ninh mạng (SOC) mã nguồn mở, tự động hóa quy trình điều tra sự cố bằng [[AI Agent]] với sổ nhật ký minh bạch (decision ledger).
+- Bộ sưu tập Jailbreaks tổng hợp 32 cấu hình prompt, định dạng AGENTS.md và chính sách không gian làm việc dùng để nghiên cứu cơ chế phòng thủ prompt injection cho các mô hình AI.
+- AIVPN thử nghiệm phương pháp kết hợp mã hóa đường ống UDP và ngụy trang lưu lượng giao thức để chống kiểm tra gói tin sâu (DPI).
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak (chi tiết)|An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak — chi tiết]]
 
-## Nguồn (2)
+## Nguồn (3)
 - [[2026-11-03_radar_beenuarAiSOC|beenuar/AiSOC]] · [link](https://github.com/beenuar/AiSOC)
 - [[2026-11-01_radar_togg53192-cmdjailbreaks|togg53192-cmd/jailbreaks]] · [link](https://github.com/togg53192-cmd/jailbreaks)
+- [[2026-11-01_radar_infosave2007aivpn|infosave2007/aivpn]] · [link](https://github.com/infosave2007/aivpn)
 
 ## Liên quan
-- [[Radar — Tài nguyên học tập & Jailbreak]]
-- [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt (chi tiết)]]
-- [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
-- [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt]]
+- [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]

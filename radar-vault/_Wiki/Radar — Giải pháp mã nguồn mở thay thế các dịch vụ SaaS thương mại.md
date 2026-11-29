@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Twenty CRM
 - Documenso
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-17'
+updated: '2026-11-29'
 ---
 
 # Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại
@@ -54,6 +54,7 @@ updated: '2026-08-17'
 - [[2026-08-13_radar_OpenCut-appOpenCut|OpenCut-app/OpenCut]] · [link](https://github.com/OpenCut-app/OpenCut)
 
 ## Liên quan
+- [[Radar — Phần mềm Mã nguồn Mở, Trình duyệt & Tiện ích Hệ thống]]
 - [[Radar — Nền tảng Web và Dịch vụ Doanh nghiệp Mã nguồn mở]]
 - [[Radar — Hệ thống CRM mã nguồn mở hướng AI (chi tiết)]]
 - [[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise & (chi tiết)]]

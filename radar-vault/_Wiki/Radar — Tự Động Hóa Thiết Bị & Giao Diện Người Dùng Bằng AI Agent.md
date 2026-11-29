@@ -1,42 +1,45 @@
 ---
 type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
 aliases:
 - Phone Harness
 - agent-desktop
 - Harvey
 - Computer Use
 - Accessibility API
-source_count: 3
+- Skill Recorder
+- Copilot CLI
+updated: '2026-11-29'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
-updated: '2026-11-28'
+source_count: 4
 ---
 
 # Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent
 
-> 📈 Xu hướng · 3 nguồn · 🗓 🆕 Mới 2026-11-27
+> 📈 Xu hướng · 4 nguồn · 🗓 🔄 Cập nhật 2026-11-29
 
 ## Điểm chính
 
-- Phone Harness cho phép [[AI Agent]] điều khiển trực tiếp iPhone/Android thật mà không cần jailbreak hay cài thêm ứng dụng trên điện thoại.
-- agent-desktop tương tác với ứng dụng máy tính thông qua cây Accessibility của hệ điều hành, xuất dữ liệu dạng JSON thay vì khớp điểm ảnh.
-- Harvey triển khai agent bán hàng tự động chạy trên tài khoản đăng ký Claude Code hoặc Codex sẵn có mà không cần trả chi phí API key.
+- Khả năng "Computer Use" và điều khiển thiết bị di động đang chuyển từ thử nghiệm sang các công cụ điều khiển giao diện thực tế.
+- Phone Harness cho phép agent thao tác trên điện thoại iOS/Android thật (cuộn, chạm, đọc màn hình) thông qua kết nối ADB hoặc iPhone Mirroring mà không cần jailbreak.
+- agent-desktop cung cấp CLI và thư viện C truy xuất cây trợ năng (Accessibility Tree) của hệ điều hành, bỏ qua bước nhận diện điểm ảnh (pixel matching).
+- Skill Recorder của Microsoft ghi lại thao tác màn hình của người dùng và chuyển đổi thành quy trình Skill/Automation tái sử dụng cho các Copilot Autopilot.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent (chi tiết)|Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent — chi tiết]]
 
-## Nguồn (3)
+## Nguồn (4)
 - [[2026-11-21_radar_phone-harnessphone-harness|phone-harness/phone-harness]] · [link](https://github.com/phone-harness/phone-harness)
 - [[2026-11-04_radar_vercel-labsagent-desktop|vercel-labs/agent-desktop]] · [link](https://github.com/vercel-labs/agent-desktop)
+- [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 - [[2026-11-01_radar_ethanplusaiharvey|ethanplusai/harvey]] · [link](https://github.com/ethanplusai/harvey)
 
 ## Liên quan
-- [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]]
-- [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent (chi tiết)]]
-- [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent]]
-- [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc]]
+- [[Radar — Công cụ điều khiển phần cứng & Robot]]
+- [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc (chi tiết)]]
+- [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn (chi tiết)]]

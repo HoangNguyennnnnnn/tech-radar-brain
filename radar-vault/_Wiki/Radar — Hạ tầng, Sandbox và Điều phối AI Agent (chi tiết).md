@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 10
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
+type: note
 updated: '2026-09-29'
-status: draft
-source_count: 10
 ---
 
 # Hạ tầng, Sandbox và Điều phối AI Agent — Chi tiết

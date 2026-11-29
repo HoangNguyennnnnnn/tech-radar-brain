@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - PaperOrchestra
 - NGINX
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-27'
+updated: '2026-11-29'
 ---
 
 # Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop
@@ -48,6 +48,7 @@ updated: '2026-11-27'
 - [[2026-10-27_radar_mantrakp04ardia|mantrakp04/ardia]] · [link](https://github.com/mantrakp04/ardia)
 
 ## Liên quan
+- [[Radar — Phần mềm Mã nguồn Mở, Trình duyệt & Tiện ích Hệ thống]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Ứng dụng AI Chuyên biệt- Nhập liệu, Ghi chú và Giao diện Sáng tạo]]
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]

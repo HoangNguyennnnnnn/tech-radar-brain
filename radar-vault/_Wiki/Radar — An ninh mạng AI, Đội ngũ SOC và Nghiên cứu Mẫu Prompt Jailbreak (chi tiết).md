@@ -1,27 +1,24 @@
 ---
-source_count: 2
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-detail
 type: note
-updated: 2026-11-25
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
+updated: 2026-11-29
+status: draft
+source_count: 3
 ---
 
 # An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] · 2 nguồn · 🗓 2026-11-25
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] · 3 nguồn · 🗓 2026-11-29
 
 ## Tổng hợp đầy đủ
 
 Các khía cạnh an ninh mạng liên quan đến AI bao gồm ứng dụng AI để phòng vệ và nghiên cứu các lỗ hổng an toàn của chính mô hình AI:
-- **Trung tâm An ninh AI (AiSOC)**: Hệ thống tự host (self-hostable) ingests dữ liệu giám sát an ninh, chuẩn hóa và chạy qua thư viện 7.023 quy tắc (2.538 quy tắc thực thi). Các [[AI Agent]] tiến hành điều tra sự cố theo khuôn mẫu MITRE ATT&CK, ghi lại toàn bộ prompt và lệnh gọi công cụ để con người duyệt trước khi đưa ra hành động ứng phó.
-- **Nghiên cứu [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|Prompt Injection]] & Vượt rào (Jailbreaking)**: Bộ sưu tập `jailbreaks` tổng hợp chi tiết các system prompt, định nghĩa persona, chính sách không gian làm việc và Modelfiles của Ollama nhằm nghiên cứu cách thứ bậc chỉ thị (instruction hierarchy) và xung đột prompt ảnh hưởng đến hành vi của các dòng mô hình mở (GLM, DeepSeek, Qwen) lẫn mô hình đóng (Claude, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], Grok). Dự án hướng đến việc phục vụ nghiên cứu nâng cao khả năng kháng [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|prompt injection]] cho AI.
 
----
+- **Trung tâm An ninh AI (AiSOC)**: Hệ thống Security Operations Center mã nguồn mở, có khả năng tự host (self-hostable). AiSOC ingests và chuẩn hóa dữ liệu giám sát an ninh (dữ liệu viễn thám), nhóm các cảnh báo thành sự cố và chạy qua thư viện 7.023 quy tắc (2.538 quy tắc thực thi). Các [[AI Agent]] tiến hành điều tra sự cố theo khuôn mẫu MITRE ATT&CK, ghi lại toàn bộ prompt, chuỗi suy luận và lệnh gọi công cụ vào nhật ký quyết định (decision ledger) để con người duyệt trước khi đưa ra hành động ứng phó hoặc thực thi ngăn chặn.
+- **Nghiên cứu [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|Prompt Injection]] & Vượt rào (Jailbreaking)**: Bộ sưu tập/repo `jailbreaks` tổng hợp chi tiết 32 mẫu system prompt, định nghĩa và định dạng khóa nhân cách (persona / persona locks), cấu hình tệp `AGENTS.md`, chính sách không gian làm việc và Modelfiles của Ollama tác động đến hơn 26 mô hình AI khác nhau. Danh sách bao gồm các dòng mô hình mở / open-weight (GLM, DeepSeek, Qwen) lẫn mô hình đóng / closed frontier (Claude, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], Grok). Tài liệu này phục vụ nghiên cứu an ninh mạng, giúp các nhà phát triển hiểu rõ cách thứ bậc chỉ thị (instruction hierarchy), xung đột prompt và việc override chính sách ảnh hưởng đến hành vi mô hình, từ đó nâng cao khả năng kháng bẫy [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|prompt injection]] cho hệ thống AI.
+- **Kỹ thuật bảo vệ dữ liệu truyền tải (AIVPN)**: Dự án nghiên cứu khám phá phương pháp bảo vệ dữ liệu truyền tải trên mạng bằng cách kết hợp mã hóa đường ống UDP với các mặt nạ lưu lượng (traffic masks). Bằng cách giả lập các cấu trúc gói tin như STUN hoặc QUIC và sử dụng thẻ định danh ngẫu nhiên (resonance tag) tính toán ở thời gian O(1), AIVPN thử nghiệm khả năng ẩn giấu lưu lượng trước các hệ thống kiểm tra gói tin sâu (DPI) mà không làm rò rỉ ID phiên làm việc.
 
-## Nguồn (2)
+## Nguồn (3)
 - [[2026-11-03_radar_beenuarAiSOC|beenuar/AiSOC]] · [link](https://github.com/beenuar/AiSOC)
 - [[2026-11-01_radar_togg53192-cmdjailbreaks|togg53192-cmd/jailbreaks]] · [link](https://github.com/togg53192-cmd/jailbreaks)
+- [[2026-11-01_radar_infosave2007aivpn|infosave2007/aivpn]] · [link](https://github.com/infosave2007/aivpn)

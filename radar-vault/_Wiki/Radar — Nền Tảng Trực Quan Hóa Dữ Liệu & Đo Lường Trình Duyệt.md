@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - deck.gl
 - Perspective
@@ -12,9 +6,15 @@ aliases:
 - OpenScreen
 - WebGL
 - WebAssembly
-updated: '2026-11-28'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-11-28'
 ---
 
 # Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt
@@ -23,7 +23,7 @@ source_count: 4
 
 ## Điểm chính
 
-- deck.gl và Perspective cung cấp công cụ dựng hình và phân tích dữ liệu lớn/thời gian thực trên nền tảng WebGL2/WebGPU và WebAssembly.
+- deck.gl và Perspective cung cấp công cụ dựng hình và phân tích dữ liệu lớn/thời gian thực trên nền tảng [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao|WebGL2]]/WebGPU và WebAssembly.
 - ScanRuler hỗ trợ đo lường, phân tích sai lệch dữ liệu quét 3D và dựng mô hình CAD trực tiếp trên trình duyệt web mà không cần cài đặt.
 - OpenScreen mang đến giải pháp quay màn hình và demo sản phẩm mã nguồn mở thay thế cho Screen Studio.
 

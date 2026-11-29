@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codex
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-23'
+updated: '2026-11-29'
 ---
 
 # Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống
@@ -48,6 +48,7 @@ updated: '2026-11-23'
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 
 ## Liên quan
+- [[Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình]]
 - [[Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]

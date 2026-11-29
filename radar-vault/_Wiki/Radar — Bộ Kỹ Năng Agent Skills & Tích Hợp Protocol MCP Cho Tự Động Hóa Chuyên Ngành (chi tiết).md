@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 12
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-11-27
+updated: '2026-11-29'
 ---
 
 # Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành — Chi tiết
@@ -45,3 +45,6 @@ updated: 2026-11-27
 - [[2026-10-28_radar_homeassistant-aiha-mcp|homeassistant-ai/ha-mcp]] · [link](https://github.com/homeassistant-ai/ha-mcp)
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
+
+## Liên quan
+- [[Radar — Ứng dụng Tự động hóa Tác vụ & Trợ lý AI Chuyên biệt]]

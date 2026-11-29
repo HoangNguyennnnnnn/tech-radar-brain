@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - PR-Agent
 - App Store Compliance
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-26'
+updated: '2026-11-29'
 ---
 
 # Công cụ hỗ trợ lập trình & Tự động hóa quy trình
@@ -49,6 +49,7 @@ updated: '2026-11-26'
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
 
 ## Liên quan
+- [[Radar — Bộ công cụ Agent Skills, Tiện ích Mở rộng & Bộ nhớ Dữ liệu]]
 - [[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent]]
 - [[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]]
 - [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent]]

@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-11-27'
+updated: '2026-11-29'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ điều phối
@@ -71,6 +71,7 @@ updated: '2026-11-27'
 - [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
 
 ## Liên quan
+- [[Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình]]
 - [[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
 - [[Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent]]

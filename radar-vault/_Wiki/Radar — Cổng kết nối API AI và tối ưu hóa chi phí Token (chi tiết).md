@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-11-23'
+updated: '2026-11-29'
 ---
 
 # Cổng kết nối API AI và tối ưu hóa chi phí Token — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-11-23'
 - [[2026-08-21_radar_tashfeenahmedfreellmapi|tashfeenahmed/freellmapi]] · [link](https://github.com/tashfeenahmed/freellmapi)
 
 ## Liên quan
+- [[Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI]]
 - [[Radar — Bộ Kỹ năng (Skills), Bộ nhớ chung & Quản lý Cổng API cho Đại lý AI]]

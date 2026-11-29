@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Obsidian
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-04'
+updated: '2026-11-29'
 ---
 
 # Kỹ năng và Công cụ Tích hợp cho AI Agent
@@ -45,6 +45,7 @@ updated: '2026-09-04'
 - [[2026-09-01_radar_taoufik123-collabclaude-watch|taoufik123-collab/claude-watch]] · [link](https://github.com/taoufik123-collab/claude-watch)
 
 ## Liên quan
+- [[Radar — Bộ công cụ Agent Skills, Tiện ích Mở rộng & Bộ nhớ Dữ liệu]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Công cụ lập trình AI & Kỹ năng cho Coding Agents (chi tiết)]]

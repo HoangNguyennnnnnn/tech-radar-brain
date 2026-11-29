@@ -12,7 +12,7 @@ aliases:
 - vLLM Ascend
 - FreeToken
 - nanochat
-updated: '2026-11-28'
+updated: '2026-11-29'
 status: draft
 source_count: 5
 ---
@@ -41,6 +41,7 @@ source_count: 5
 - [[2026-11-03_radar_FlashML-orgFreeToken|FlashML-org/FreeToken]] · [link](https://github.com/FlashML-org/FreeToken)
 
 ## Liên quan
+- [[Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI]]
 - [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
 - [[Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI]]
 - [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]

@@ -12,7 +12,7 @@ aliases:
 - Skill Recorder
 - EdgeEver
 - Huashu Design
-updated: '2026-11-27'
+updated: '2026-11-29'
 status: draft
 source_count: 12
 ---
@@ -47,5 +47,6 @@ source_count: 12
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 
 ## Liên quan
+- [[Radar — Ứng dụng Tự động hóa Tác vụ & Trợ lý AI Chuyên biệt]]
 - [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP]]
 - [[Radar — Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ]]

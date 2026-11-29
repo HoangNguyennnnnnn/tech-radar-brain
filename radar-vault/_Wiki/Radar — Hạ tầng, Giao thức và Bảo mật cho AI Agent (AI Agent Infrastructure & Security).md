@@ -27,7 +27,7 @@ updated: '2026-08-08'
 - AWS phát hành bộ [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent|công cụ Agent]] Toolkit for AWS cung cấp các máy chủ MCP, kỹ năng và plugin chính thức để trợ lý AI xây dựng ứng dụng trên AWS.
 - [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Uber]] triển khai ADR ([[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Agentic AI]] Detection and Response), hệ thống bảo mật doanh nghiệp giúp giám sát, phát hiện mối đe dọa và đánh giá an toàn cho [[AI Agent]].
 - [[Radar — Giao thức mạng, Proxy và Bảo mật kết nối|Cloudflare]] giới thiệu bản xem trước [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|Cloudflare Computer]], một hệ thống tệp ảo nằm trong Durable Object phục vụ môi trường thực thi của [[AI Agent]].
-- [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiteLLM]] cung cấp cổng kết nối AI Gateway mã nguồn mở hỗ trợ hơn 100 LLM với khả năng cân bằng tải, theo dõi chi phí và độ trễ P95 đạt 8ms ở mức 1k RPS.
+- [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiteLLM]] cung cấp cổng kết nối [[Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI|AI Gateway]] mã nguồn mở hỗ trợ hơn 100 LLM với khả năng cân bằng tải, theo dõi chi phí và độ trễ P95 đạt 8ms ở mức 1k RPS.
 - Dự án τ-Bench (Tau-Bench) cập nhật phiên bản v1.0.1, chuẩn hóa việc đánh giá tương tác giữa Công cụ - Agent - Người dùng trong các lĩnh vực thực tế như ngân hàng và giọng nói.
 
 ## Chi tiết

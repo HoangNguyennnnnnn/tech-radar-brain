@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - EdgeEver
 - Perspective
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-11-24'
+updated: '2026-11-29'
 ---
 
 # Công cụ năng suất & Tiện ích Desktop
@@ -49,6 +49,7 @@ updated: '2026-11-24'
 - [[2026-11-02_radar_vorssaintvorssaint-utils|vorssaint/vorssaint-utils]] · [link](https://github.com/vorssaint/vorssaint-utils)
 
 ## Liên quan
+- [[Radar — Phần mềm Mã nguồn Mở, Trình duyệt & Tiện ích Hệ thống]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]]
 - [[Radar — Công cụ tiện ích & Sáng tạo nội dung]]

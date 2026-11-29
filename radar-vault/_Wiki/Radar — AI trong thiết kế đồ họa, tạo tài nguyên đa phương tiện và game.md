@@ -27,7 +27,7 @@ updated: '2026-11-28'
 - Huashu Design 3.0 chuyển câu lệnh văn bản thành bản thiết kế UI/App/PPTX/Infographic có thể chỉnh sửa.
 - FreeVideo chạy mô hình MiniMax H3 tạo video cục bộ chỉ với từ 8GB VRAM.
 - Agent Sprite Forge tự động sinh sprite sheet 2D và hoạt họa GIF/PNG từ một hình ảnh cố định.
-- Doop tạo canvas thiết kế thời gian thực (tương tự Paper.design) hỗ trợ người và AI agent làm việc chung qua MCP.
+- Doop tạo canvas thiết kế thời gian thực (tương tự Paper.[[Radar — AI Tạo Nội dung và Thiết kế|design]]) hỗ trợ người và [[AI Agent]] làm việc chung qua MCP.
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game|Scenario Skills]] và [[Radar — Bộ Kỹ năng (Skills), Bộ nhớ chung & Quản lý Cổng API cho Đại lý AI|Higgsfield Skills]] mở rộng khả năng sinh tài nguyên 2D/3D, video quảng cáo và điều khiển phần mềm 3D cho các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]].
 
 ## Chi tiết

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Shodan
 - Caddy
@@ -14,9 +8,15 @@ aliases:
 - CCF-Deadlines
 - TradingView-API
 - Vela
-updated: '2026-10-11'
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-11'
 ---
 
 # Tiện ích Số, OSINT và Công cụ Chuyên biệt
@@ -29,7 +29,7 @@ source_count: 15
 - WeFlow hỗ trợ giải mã, phân tích và xuất lịch sử trò chuyện WeChat cục bộ sang nhiều định dạng như HTML, JSON, Markdown.
 - FluxDown là trình quản lý tải xuống đa giao thức viết bằng Rust, tích hợp sẵn máy chủ MCP để AI điều khiển việc tải file.
 - GhostTrack và Shodan Python cung cấp các giải pháp thu thập thông tin tình báo nguồn mở (OSINT) và định vị thiết bị kết nối Internet.
-- Các thư viện tài chính như TradingView-API và Vela hỗ trợ lấy dữ liệu nến thời gian thực và dựng biểu đồ tài chính WebGL2 tốc độ cao.
+- Các thư viện tài chính như TradingView-API và Vela hỗ trợ lấy dữ liệu nến thời gian thực và dựng biểu đồ tài chính [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao|WebGL2]] tốc độ cao.
 
 ## Chi tiết
 

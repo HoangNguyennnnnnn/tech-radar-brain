@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-28
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-29'
 status: draft
 source_count: 9
 ---
@@ -30,3 +34,6 @@ Về công cụ dựng phim và đa phương tiện: Concat (Bài 32) là phần
 - [[2026-11-03_radar_korniakornia|kornia/kornia]] · [link](https://github.com/kornia/kornia)
 - [[2026-11-03_radar_motiondivisionmotion|motiondivision/motion]] · [link](https://github.com/motiondivision/motion)
 - [[2026-11-03_radar_jub0tConcat|jub0t/Concat]] · [link](https://github.com/jub0t/Concat)
+
+## Liên quan
+- [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao]]

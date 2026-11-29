@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - LLM Gateway
 - RTK
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-22'
+updated: '2026-11-29'
 ---
 
 # Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways
@@ -42,6 +42,7 @@ updated: '2026-10-22'
 - [[2026-07-26_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
 
 ## Liên quan
+- [[Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI]]
 - [[Radar — Tối ưu hóa & Nén dữ liệu cho LLM]]
 - [[Radar — Cổng kết nối API AI và tối ưu hóa chi phí Token]]
 - [[Radar — Tối ưu hóa chi phí và hiệu năng LLM]]

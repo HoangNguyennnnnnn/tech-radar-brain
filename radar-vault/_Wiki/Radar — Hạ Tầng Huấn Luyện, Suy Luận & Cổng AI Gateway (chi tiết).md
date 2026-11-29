@@ -24,7 +24,7 @@ updated: 2026-11-27
   - OpenVINO (Bài 9) tiếp tục tối ưu hóa triển khai suy luận các mô hình deep learning/GenAI đa nền tảng từ Edge đến Cloud trên chip CPU, GPU và NPU của Intel.
   - FreeToken (Bài 35) là engine phục vụ mô hình MoE biên (Edge-native) chạy các mô hình lớn như DeepSeek-V4-Flash, Qwen3.6 trên phần cứng tiêu dùng nhờ thuật toán điều phối bộ nhớ GPU-CPU và semantic caching.
 - **Cổng kết nối API & Ứng dụng cục bộ:**
-  - OmniRoute (Bài 21) là cổng AI Gateway mã nguồn mở (giấy phép MIT), tích hợp 375 nhà cung cấp và 1.400+ mô hình, tự động gom hạn ngạch free-tier và hỗ trợ cơ chế [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|nén token]] RTK+Caveman.
+  - OmniRoute (Bài 21) là cổng [[Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI|AI Gateway]] mã nguồn mở (giấy phép MIT), tích hợp 375 nhà cung cấp và 1.400+ mô hình, tự động gom hạn ngạch free-tier và hỗ trợ cơ chế [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|nén token]] RTK+Caveman.
   - Jan (Bài 46) ứng dụng mã nguồn mở chạy LLM hoàn toàn offline trên máy tính cá nhân, hỗ trợ các mô hình mở (Llama, Gemma, Qwen) và giao thức MCP.
 
 ---

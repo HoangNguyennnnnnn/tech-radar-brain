@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - HydraDB
 - HelixDB
@@ -8,12 +7,13 @@ aliases:
 - Graph Database
 - Object Storage
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-09-29'
 ---
 

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - AgentENV
 - Google AX
@@ -8,12 +7,13 @@ aliases:
 - SmolVM
 - Treg
 source_count: 10
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-09-29'
 ---
 

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - vLLM Ascend
 - TorchTitan
@@ -12,9 +6,15 @@ aliases:
 - nanochat
 - OmniRoute
 - FreeToken
-updated: '2026-11-28'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-11-28'
 ---
 
 # Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI
@@ -27,7 +27,7 @@ source_count: 6
 - Nền tảng huấn luyện PyTorch-native quy mô lớn hỗ trợ các kỹ thuật song song hóa N-D và RL (TorchTitan).
 - Phục vụ mô hình MoE kích thước lớn (>290B) ngay trên máy tính cá nhân tiêu dùng (FreeToken).
 - Khung tối ưu hóa suy luận đa nền tảng của Intel (OpenVINO) và dự án huấn luyện GPT-2 chi phí thấp $100 (nanochat).
-- Cổng kết nối trung gian (AI Gateway) hợp nhất 375 nhà cung cấp mô hình AI (OmniRoute).
+- Cổng kết nối trung gian ([[Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI|AI Gateway]]) hợp nhất 375 nhà cung cấp mô hình AI (OmniRoute).
 
 ## Chi tiết
 

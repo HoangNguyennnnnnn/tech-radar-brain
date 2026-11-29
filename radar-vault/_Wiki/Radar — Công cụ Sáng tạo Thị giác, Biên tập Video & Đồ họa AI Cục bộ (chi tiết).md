@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-11-25'
+updated: '2026-11-29'
 status: draft
 source_count: 6
 ---
@@ -31,4 +31,5 @@ Các công cụ xử lý đồ họa và video đang đẩy mạnh khả năng t
 - [[2026-11-03_radar_jub0tConcat|jub0t/Concat]] · [link](https://github.com/jub0t/Concat)
 
 ## Liên quan
+- [[Radar — Công cụ Sáng tạo Đa phương tiện & Xử lý Hình ảnh - Video AI]]
 - [[Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ]]

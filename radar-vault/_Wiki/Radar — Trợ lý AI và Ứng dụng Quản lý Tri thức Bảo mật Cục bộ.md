@@ -12,7 +12,7 @@ aliases:
 - NyaTerm
 - HA-MCP
 - Home Assistant
-updated: '2026-11-28'
+updated: '2026-11-30'
 status: draft
 source_count: 5
 ---
@@ -41,6 +41,7 @@ source_count: 5
 - [[2026-10-28_radar_homeassistant-aiha-mcp|homeassistant-ai/ha-mcp]] · [link](https://github.com/homeassistant-ai/ha-mcp)
 
 ## Liên quan
+- [[Radar — Ứng dụng Ghi chú AI & Quản trị Tri thức Cá nhân]]
 - [[Radar — Ứng dụng AI cục bộ, cổng kết nối và công cụ bảo mật thông tin]]
 - [[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]]
 - [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]

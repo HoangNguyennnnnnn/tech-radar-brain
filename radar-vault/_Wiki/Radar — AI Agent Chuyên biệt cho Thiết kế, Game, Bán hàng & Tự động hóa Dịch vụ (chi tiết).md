@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-23
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-11-23
 ---
 
 # AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ — Chi tiết
@@ -13,7 +17,7 @@ source_count: 8
 ## Tổng hợp đầy đủ
 
 Các đại lý AI đang chuyển dịch từ trợ lý tổng quát sang các gói chuyên môn hóa cao:
-- **Nghiên cứu khoa học & Viết lách:** *PaperOrchestra* (Google Cloud AI Research) phối hợp nhiều đại lý chuyên trách (Outline, Literature Review, Section Writing, Plotting) để tổng hợp tài liệu, vẽ đồ thị và xuất ra bản thảo LaTeX sẵn sàng nộp cho các hội nghị.
+- **Nghiên cứu khoa học & Viết lách:** *PaperOrchestra* ([[Radar — Nền tảng Huấn luyện AI & Tự động hoá Viết Báo cáo Khoa học|Google Cloud AI Research]]) phối hợp nhiều đại lý chuyên trách (Outline, Literature Review, Section Writing, Plotting) để tổng hợp tài liệu, vẽ đồ thị và xuất ra bản thảo LaTeX sẵn sàng nộp cho các hội nghị.
 - **Phát triển Game & Đồ họa 2D/3D:** *Claude Code Game Studios* thiết lập hệ thống 49 đại lý và 74 kỹ năng mô phỏng cấu trúc một studio game thực tế (Đạo diễn, Trưởng bộ phận, Chuyên viên); *Agent Sprite Forge* biến 1 hình ảnh tĩnh thành bộ sprite 2D hoàn chỉnh cho game (Godot, Aseprite) với hoạt ảnh di chuyển, tấn công được khớp thời gian tự động; *Scenario Agent Skills* cung cấp bộ kỹ năng tạo tài liệu 2D/3D, video, âm thanh và điều khiển trực tiếp phần mềm chuyên dụng như Blender, Maya, Unreal Engine, Unity.
 - **Thiết kế & UI/UX:** *Huashu Design 3.0* cho phép đại lý tạo nguyên mẫu App, trang web HTML, slide PPTX hay infographic đạt chuẩn thương mại từ câu lệnh; *Doop* cung cấp canvas thiết kế đa người chơi mã nguồn mở hỗ trợ cả người và AI agent (qua MCP server) cùng chỉnh sửa thời gian thực.
 - **Bán hàng & Nhà thông minh:** *Harvey* là đại lý bán hàng tự động tìm kiếm khách hàng tiềm năng, viết email tiếp cận cá nhân hóa và quản lý phản hồi dựa trên tài khoản Claude/Codex có sẵn; *ha-mcp* cho phép đại lý AI điều khiển các thiết bị nhà thông minh, thực thi kịch bản tự động hóa trong Home Assistant qua cổng MCP.

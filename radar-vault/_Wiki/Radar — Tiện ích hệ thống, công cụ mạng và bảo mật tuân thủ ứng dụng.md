@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - NGINX
 - Airflow
@@ -16,7 +15,8 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-11-28'
+type: note
+updated: '2026-11-30'
 ---
 
 # Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng
@@ -29,7 +29,7 @@ updated: '2026-11-28'
 - Apache Airflow và NGINX tiếp tục duy trì vị thế nền tảng tiêu chuẩn cho điều phối workflow và máy chủ web/load balancer.
 - AIVPN và honk thử nghiệm các phương pháp che giấu lưu lượng mạng (traffic masking) và proxy ẩn danh nhằm chống lại kiểm tra gói tin sâu (DPI) trên Linux.
 - Tiện ích hệ thống: BleachBit (dọn dẹp ổ đĩa hệ thống), [[Radar — Trình duyệt và Tiện ích Hệ thống Desktop dành cho macOS - Windows|Vorssaint]] (bộ công cụ menu bar cho macOS), Ardia (trình duyệt Chromium giao diện thanh bên Arc).
-- Hỗ trợ tuân thủ & Tự động hóa: app-store-compliance cung cấp bộ quy tắc phòng tránh từ chối ứng dụng trên App Store/Google Play; Microsoft-Rewards-Script tự động hóa điểm thưởng Microsoft.
+- Hỗ trợ tuân thủ & Tự động hóa: app-store-compliance cung cấp bộ quy tắc phòng tránh từ chối ứng dụng trên App Store/[[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|Google Play]]; Microsoft-Rewards-Script tự động hóa điểm thưởng Microsoft.
 
 ## Chi tiết
 
@@ -49,6 +49,7 @@ updated: '2026-11-28'
 - [[2026-10-27_radar_ayangwebBongoCat|ayangweb/BongoCat]] · [link](https://github.com/ayangweb/BongoCat)
 
 ## Liên quan
+- [[Radar — Hạ tầng Mạng, Tiện ích Hệ thống & Proxy Cục bộ]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm]]
 - [[Radar — Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop]]
 - [[Radar — Hạ tầng kỹ thuật, Mạng & Hiệu năng]]

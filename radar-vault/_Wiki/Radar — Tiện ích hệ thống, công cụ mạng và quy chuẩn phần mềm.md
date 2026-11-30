@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - NGINX
 - Apache Airflow
@@ -14,9 +8,15 @@ aliases:
 - Ardia
 - AIVPN
 - honk
-updated: '2026-11-28'
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-11-30'
 ---
 
 # Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm
@@ -29,7 +29,7 @@ source_count: 11
 - App Store Compliance Playbook tổng hợp 117 mẫu từ chối ứng dụng và 95 mốc pháp lý (EU AI Act, DSA) trên iOS/Android.
 - Vorssaint Utils và Ardia Browser mang đến các tiện ích nâng cao trải nghiệm người dùng trên hệ điều hành macOS.
 - honk và AIVPN thử nghiệm các giao thức proxy ẩn danh và mã hóa đường truyền chống kiểm tra gói tin sâu (DPI).
-- CS2-Bot-Improver nâng cấp trí thông minh (aim, nade, strategy) cho bot trong trò chơi Counter-Strike 2.
+- CS2-Bot-Improver nâng cấp trí thông minh (aim, nade, strategy) cho bot trong trò chơi [[Radar — Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game|Counter-Strike 2]].
 
 ## Chi tiết
 
@@ -49,6 +49,7 @@ source_count: 11
 - [[2026-10-27_radar_mantrakp04ardia|mantrakp04/ardia]] · [link](https://github.com/mantrakp04/ardia)
 
 ## Liên quan
+- [[Radar — Hạ tầng Mạng, Tiện ích Hệ thống & Proxy Cục bộ]]
 - [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm (chi tiết)]]
 - [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]

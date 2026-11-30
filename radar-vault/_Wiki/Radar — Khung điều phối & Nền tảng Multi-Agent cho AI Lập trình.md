@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CLI Agent Orchestrator
 - AgentScope
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-29'
+updated: '2026-11-30'
 ---
 
 # Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình
@@ -45,6 +45,7 @@ updated: '2026-11-29'
 - [[2026-10-28_radar_HarnessRouterharnessrouter|HarnessRouter/harnessrouter]] · [link](https://github.com/HarnessRouter/harnessrouter)
 
 ## Liên quan
+- [[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
 - [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
 - [[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]]

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - OpenObserve
 - Wealthfolio
@@ -10,12 +9,13 @@ aliases:
 - Frigate
 - Project NOMAD
 source_count: 8
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-30'
 ---
 

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-27
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-11-27
 ---
 
 # Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop — Chi tiết
@@ -13,7 +17,7 @@ source_count: 13
 ## Tổng hợp đầy đủ
 
 - **Tự động hóa nghiên cứu & Lập trình:**
-  - PaperOrchestra (Bài 8) từ Google Cloud AI Research sử dụng nhóm agent chuyên biệt (dàn bài, tổng quan tài liệu, viết phần, tinh chỉnh, vẽ biểu đồ) để chuyển dữ liệu thô thành bản thảo bài báo khoa học hoàn chỉnh.
+  - PaperOrchestra (Bài 8) từ [[Radar — Nền tảng Huấn luyện AI & Tự động hoá Viết Báo cáo Khoa học|Google Cloud AI Research]] sử dụng nhóm agent chuyên biệt (dàn bài, tổng quan tài liệu, viết phần, tinh chỉnh, vẽ biểu đồ) để chuyển dữ liệu thô thành bản thảo bài báo khoa học hoàn chỉnh.
   - PR Agent (Bài 36) công cụ tự động review mã nguồn pull request tích hợp trên GitHub/GitLab.
   - `ai-engineering-hub` (Bài 30) tổng hợp 93+ dự án hướng dẫn xây dựng ứng dụng LLM, RAG và AI Agent thực tế.
   - CC-Switch CLI (Bài 16) công cụ TUI/CLI đa nền tảng quản lý và chuyển đổi linh hoạt giữa các CLI agent như Claude Code, Codex, Gemini.
@@ -26,7 +30,7 @@ source_count: 13
   - Ardia (Bài 60) trình duyệt Chromium miễn phí cho Mac kết hợp thanh bên của Arc và giao diện tinh chỉnh, tích hợp sẵn uBlock Origin.
   - BleachBit (Bài 32) công cụ dọn dẹp hệ thống giải phóng dung lượng cho Windows và Linux.
   - Vorssaint-utils (Bài 37) bộ công cụ menu bar tất-cả-trong-một cho macOS (điều chỉnh âm lượng từng app, chuyển đổi màn hình, snapping cửa sổ).
-  - CS2-Bot-Improver (Bài 55) plugin nâng cấp trí tuệ nhân tạo (aim, di chuyển, ném bom, chiến thuật) cho bot trong Counter-Strike 2.
+  - CS2-Bot-Improver (Bài 55) plugin nâng cấp trí tuệ nhân tạo (aim, di chuyển, ném bom, chiến thuật) cho bot trong [[Radar — Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game|Counter-Strike 2]].
   - Microsoft-Rewards-Script (Bài 34) kịch bản tự động hóa Microsoft Rewards bằng TypeScript và Playwright.
 
 ## Nguồn (13)

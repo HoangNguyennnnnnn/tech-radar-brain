@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-28'
+updated: '2026-11-30'
 ---
 
 # Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung
@@ -43,6 +43,7 @@ updated: '2026-11-28'
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 
 ## Liên quan
+- [[Radar — Khung phát triển, Đánh giá & Kỹ năng AI phục vụ Lập trình viên]]
 - [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]
 - [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
 - [[Radar — Các công cụ tiện ích và Bảo mật]]

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Local LLM
 - llama.cpp
@@ -12,9 +6,15 @@ aliases:
 - Ollama
 - AgenticSeek
 - Atomic Chat
-updated: '2026-09-30'
-status: draft
 source_count: 10
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-09-30'
 ---
 
 # Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ

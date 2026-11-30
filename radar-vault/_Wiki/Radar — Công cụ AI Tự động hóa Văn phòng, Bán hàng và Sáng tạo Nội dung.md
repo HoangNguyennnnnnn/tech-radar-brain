@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GenOffice
 - Harvey
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-02'
+updated: '2026-11-30'
 ---
 
 # Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung
@@ -37,6 +37,7 @@ updated: '2026-11-02'
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
 
 ## Liên quan
+- [[Radar — AI Agent Tự động hoá Bán hàng và Tìm kiếm Khách hàng]]
 - [[Radar — AI Ứng Dụng- Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học]]
 - [[Radar — AI Hỗ trợ Công việc Chuyên môn (chi tiết)]]
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent (chi tiết)]]

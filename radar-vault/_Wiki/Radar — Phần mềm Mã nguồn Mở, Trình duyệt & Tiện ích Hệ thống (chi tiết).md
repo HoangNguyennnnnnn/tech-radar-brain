@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-29
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-30'
 status: draft
 source_count: 15
 ---
@@ -34,3 +38,6 @@ Về trình duyệt và môi trường làm việc trên máy tính, Ardia phát
 - [[2026-11-01_radar_janhqjan|janhq/jan]] · [link](https://github.com/janhq/jan)
 - [[2026-11-01_radar_milind-soniOpenMausBot|milind-soni/OpenMausBot]] · [link](https://github.com/milind-soni/OpenMausBot)
 - [[2026-11-01_radar_daeuniversehonk|daeuniverse/honk]] · [link](https://github.com/daeuniverse/honk)
+
+## Liên quan
+- [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng]]

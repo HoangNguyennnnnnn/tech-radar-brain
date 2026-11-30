@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-29
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-11-30'
 status: draft
 source_count: 6
 ---
@@ -27,3 +31,6 @@ Trong lĩnh vực tự động hóa kinh doanh, Harvey ra mắt dưới dạng a
 - [[2026-11-02_radar_fastreplanarlog|fastrepl/anarlog]] · [link](https://github.com/fastrepl/anarlog)
 - [[2026-11-01_radar_ethanplusaiharvey|ethanplusai/harvey]] · [link](https://github.com/ethanplusai/harvey)
 - [[2026-10-28_radar_homeassistant-aiha-mcp|homeassistant-ai/ha-mcp]] · [link](https://github.com/homeassistant-ai/ha-mcp)
+
+## Liên quan
+- [[Radar — Tự động hoá Terminal, Smart Home & Công cụ Hỗ trợ CLI với MCP]]

@@ -12,7 +12,7 @@ aliases:
 - PR Agent
 - Skill Recorder
 - Obsidian Second Brain
-updated: '2026-11-28'
+updated: '2026-11-30'
 status: draft
 source_count: 9
 ---
@@ -45,5 +45,6 @@ source_count: 9
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 
 ## Liên quan
+- [[Radar — Khung phát triển, Đánh giá & Kỹ năng AI phục vụ Lập trình viên]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer]]
 - [[Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung]]

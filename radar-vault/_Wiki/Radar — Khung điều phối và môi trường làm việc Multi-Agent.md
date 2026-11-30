@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Multi-Agent
 - HarnessRouter
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-28'
+updated: '2026-11-30'
 ---
 
 # Khung điều phối và môi trường làm việc Multi-Agent
@@ -46,6 +46,7 @@ updated: '2026-11-28'
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 
 ## Liên quan
+- [[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &]]
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]
 - [[Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent]]
 - [[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]]

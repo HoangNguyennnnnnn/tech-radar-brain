@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-29
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-30'
 status: draft
 source_count: 5
 ---
@@ -26,3 +30,6 @@ Công nghệ sáng tạo nội dung truyền thông bằng AI đang dịch chuy�
 - [[2026-11-03_radar_andreavolpatospektrafilm|andreavolpato/spektrafilm]] · [link](https://github.com/andreavolpato/spektrafilm)
 - [[2026-11-03_radar_korniakornia|kornia/kornia]] · [link](https://github.com/kornia/kornia)
 - [[2026-11-03_radar_jub0tConcat|jub0t/Concat]] · [link](https://github.com/jub0t/Concat)
+
+## Liên quan
+- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]

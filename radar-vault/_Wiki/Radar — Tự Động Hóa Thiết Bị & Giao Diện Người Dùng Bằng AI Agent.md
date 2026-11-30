@@ -13,7 +13,7 @@ aliases:
 - Accessibility API
 - Skill Recorder
 - Copilot CLI
-updated: '2026-11-29'
+updated: '2026-11-30'
 status: draft
 source_count: 4
 ---
@@ -40,6 +40,7 @@ source_count: 4
 - [[2026-11-01_radar_ethanplusaiharvey|ethanplusai/harvey]] · [link](https://github.com/ethanplusai/harvey)
 
 ## Liên quan
+- [[Radar — Công cụ điều khiển thiết bị và giao diện máy tính dành cho AI Agent]]
 - [[Radar — Công cụ điều khiển phần cứng & Robot]]
 - [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc (chi tiết)]]
 - [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn (chi tiết)]]

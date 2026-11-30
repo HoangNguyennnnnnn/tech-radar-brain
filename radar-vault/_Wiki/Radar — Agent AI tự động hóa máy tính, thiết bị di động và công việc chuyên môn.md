@@ -25,7 +25,7 @@ updated: '2026-11-28'
 - Phone Harness cho phép [[AI Agent]] điều khiển điện thoại thật (iOS/Android) qua tính năng mirroring hoặc ADB mà không cần jailbreak.
 - agent-desktop (Vercel Labs) thao tác với ứng dụng máy tính thông qua cây Accessibility của hệ điều hành.
 - Harvey là agent bán hàng tự động vận hành trên gói đăng ký Claude Pro/Codex hiện có để tìm kiếm khách hàng và gửi email.
-- PaperOrchestra (Google Cloud AI Research) tự động hóa việc viết bài báo nghiên cứu AI ra định dạng LaTeX.
+- PaperOrchestra ([[Radar — Nền tảng Huấn luyện AI & Tự động hoá Viết Báo cáo Khoa học|Google Cloud AI Research]]) tự động hóa việc viết bài báo nghiên cứu AI ra định dạng LaTeX.
 - [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ|HA-MCP]] tích hợp trợ lý AI để điều khiển thiết bị nhà thông minh trong Home Assistant.
 
 ## Chi tiết

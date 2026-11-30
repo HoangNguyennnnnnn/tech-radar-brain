@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-30'
 status: draft
 source_count: 5
 ---
@@ -25,3 +29,6 @@ Xu hướng local-first mang lại khả năng làm việc riêng tư, độc l�
 - [[2026-11-01_radar_janhqjan|janhq/jan]] · [link](https://github.com/janhq/jan)
 - [[2026-11-01_radar_milind-soniOpenMausBot|milind-soni/OpenMausBot]] · [link](https://github.com/milind-soni/OpenMausBot)
 - [[2026-10-27_radar_mantrakp04ardia|mantrakp04/ardia]] · [link](https://github.com/mantrakp04/ardia)
+
+## Liên quan
+- [[Radar — Ứng dụng Ghi chú AI & Quản trị Tri thức Cá nhân]]

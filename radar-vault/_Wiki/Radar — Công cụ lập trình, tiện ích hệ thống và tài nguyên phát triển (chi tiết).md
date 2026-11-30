@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 9
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-09-30'
-status: draft
-source_count: 9
 ---
 
 # Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển — Chi tiết

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Vega-App
 - Pyxel
@@ -13,9 +7,15 @@ aliases:
 - MovieBox-Tui
 - DmNote
 - Open Video Downloader
-updated: '2026-09-30'
-status: draft
 source_count: 8
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-09-30'
 ---
 
 # Giải trí, Truyền thông và Game

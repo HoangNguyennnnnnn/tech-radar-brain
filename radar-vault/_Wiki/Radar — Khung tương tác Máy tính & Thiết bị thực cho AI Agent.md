@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Phone Harness
 - agent-desktop
@@ -14,7 +13,8 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-27'
+type: note
+updated: '2026-11-30'
 ---
 
 # Khung tương tác Máy tính & Thiết bị thực cho AI Agent
@@ -24,7 +24,7 @@ updated: '2026-11-27'
 ## Điểm chính
 
 - Khung điều khiển thiết bị thực không cần bẻ khóa (jailbreak) hay cài app trên điện thoại (Phone Harness).
-- Công cụ CLI chuyển đổi giao diện hệ điều hành máy tính thành dạng Accessibility Tree định dạng [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] cho agent tương tác trực tiếp ([[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc|agent-desktop]]).
+- Công cụ CLI chuyển đổi giao diện hệ điều hành máy tính thành dạng [[Radar — Công cụ điều khiển thiết bị và giao diện máy tính dành cho AI Agent|Accessibility Tree]] định dạng [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] cho agent tương tác trực tiếp ([[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc|agent-desktop]]).
 - Ứng dụng ghi lại thao tác màn hình để tự động chuyển thành quy trình/kỹ năng (Skill) cho AI (Skill Recorder).
 - Hỗ trợ đa nền tảng gồm macOS, Windows, Linux, iOS và Android.
 
@@ -38,6 +38,7 @@ updated: '2026-11-27'
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 
 ## Liên quan
+- [[Radar — Công cụ điều khiển thiết bị và giao diện máy tính dành cho AI Agent]]
 - [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]

@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 8
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-09-30'
-status: draft
-source_count: 8
 ---
 
 # Giải trí, Truyền thông và Game — Chi tiết

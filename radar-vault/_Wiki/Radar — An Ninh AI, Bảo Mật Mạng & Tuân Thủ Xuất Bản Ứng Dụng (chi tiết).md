@@ -21,7 +21,7 @@ updated: 2026-11-27
   - Claude-BugHunter (Bài 15) gói kỹ năng tích hợp cho Claude Code chuyển đổi trợ lý thành công cụ đánh giá an ninh mạng: chứa 15 lệnh slash, 681 mẫu báo cáo lỗ hổng thuộc 24 lớp bảo mật và tích hợp Burp MCP.
   - Bộ sưu tập Jailbreaks (Bài 41) tổng hợp 32 prompt hệ thống, persona lock và chính sách không gian làm việc nhằm nghiên cứu xung đột chỉ thị và chống [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|Prompt Injection]] trên 26+ mô hình lớn.
 - **Tuân thủ xuất bản & Công cụ Mạng:**
-  - `app-store-compliance` (Bài 13) tài liệu hướng dẫn và công cụ quét mã tự động giúp các nhà phát triển và AI agent tránh các lỗi từ chối phổ biến khi nộp ứng dụng lên App Store / Google Play.
+  - `app-store-compliance` (Bài 13) tài liệu hướng dẫn và công cụ quét mã tự động giúp các nhà phát triển và AI agent tránh các lỗi từ chối phổ biến khi nộp ứng dụng lên App Store / [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|Google Play]].
   - AIVPN (Bài 48) dự án nghiên cứu phương thức ngụy trang lưu lượng UDP tunnel chống hệ thống DPI (Deep Packet Inspection) dựa trên resonance tag $O(1)$ và PFS.
   - `honk` (Bài 50) engine transparent-proxy thử nghiệm trên Linux viết bằng Rust, tích hợp TC eBPF, hỗ trợ các giao thức Shadowsocks, Trojan, Hysteria2, TUIC, Juicity.
 

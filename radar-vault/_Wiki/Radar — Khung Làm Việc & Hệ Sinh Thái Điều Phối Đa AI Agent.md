@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-29'
+updated: '2026-11-30'
 ---
 
 # Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent
@@ -44,6 +44,7 @@ updated: '2026-11-29'
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 
 ## Liên quan
+- [[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &]]
 - [[Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình]]
 - [[Radar — Khung điều phối và môi trường làm việc Multi-Agent]]
 - [[Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)]]

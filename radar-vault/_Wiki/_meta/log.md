@@ -5140,3 +5140,56 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1188 gray
 
 ## [2026-11-29] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-11-30] radar | 16 note
+→ mode=llm · 3 cập nhật · 14 archived
+
+## [2026-11-30] evolve | Radar — Công cụ điều khiển thiết bị và giao diện máy tính dành cho AI Agent
+→ nối Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc, Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent, Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent
+
+## [2026-11-30] evolve | Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &
+→ nối Radar — Khung điều phối và môi trường làm việc Multi-Agent, Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình, Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent
+
+## [2026-11-30] evolve | Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game
+→ nối Radar — Công cụ Sáng tạo Đa phương tiện & Xử lý Hình ảnh - Video AI (chi tiết), Radar — Công cụ Sáng tạo Đa phương tiện & Xử lý Hình ảnh - Video AI
+
+## [2026-11-30] evolve | Radar — Khung phát triển, Đánh giá & Kỹ năng AI phục vụ Lập trình viên
+→ nối Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent, Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung
+
+## [2026-11-30] evolve | Radar — Giải pháp Thực thi & Phục vụ Mô hình AI Cục bộ trên Phần cứng Cá nhân
+→ nối Radar — Hạ tầng AI & Tối ưu hóa hiệu năng, Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI, Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI
+
+## [2026-11-30] evolve | Radar — Nền tảng Huấn luyện AI & Tự động hoá Viết Báo cáo Khoa học
+→ nối Radar — Khung phát triển Agent tự động hoá nghiên cứu và quy trình công việc, Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI (chi tiết)
+
+## [2026-11-30] evolve | Radar — Ứng dụng Ghi chú AI & Quản trị Tri thức Cá nhân
+→ nối Radar — Công cụ quản lý tri thức & Năng suất cá nhân, Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First) (chi tiết), Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ
+
+## [2026-11-30] evolve | Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak
+→ nối Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý, Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng, Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak
+
+## [2026-11-30] evolve | Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở
+→ nối Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao, Radar — Công cụ đồ họa, Video & Tiện ích hệ thống, Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt (chi tiết)
+
+## [2026-11-30] evolve | Radar — AI Agent Tự động hoá Bán hàng và Tìm kiếm Khách hàng
+→ nối Radar — AI Hỗ trợ Công việc Chuyên môn (chi tiết), Radar — Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung
+
+## [2026-11-30] evolve | Radar — Hạ tầng Mạng, Tiện ích Hệ thống & Proxy Cục bộ
+→ nối Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm, Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng, Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm
+
+## [2026-11-30] evolve | Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng
+→ nối Radar — Phần mềm Mã nguồn Mở, Trình duyệt & Tiện ích Hệ thống (chi tiết)
+
+## [2026-11-30] evolve | Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI
+→ nối Radar — Bộ Kỹ năng (Skills), Bộ nhớ chung & Quản lý Cổng API cho Đại lý AI (chi tiết)
+
+## [2026-11-30] evolve | Radar — Tự động hoá Terminal, Smart Home & Công cụ Hỗ trợ CLI với MCP
+→ nối Radar — Ứng dụng Tự động hóa Tác vụ & Trợ lý AI Chuyên biệt, Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành (chi tiết), Radar — Ứng dụng Tự động hóa Tác vụ & Trợ lý AI Chuyên biệt (chi tiết)
+
+## [2026-11-30] evolve | Radar — Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game
+→ nối Radar — Công cụ và Nền tảng AI Chuyên biệt (chi tiết)
+
+## [2026-11-30] link | 45 link / 37 trang
+→ cascade T0/T1 · 1224 gray
+
+## [2026-11-30] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

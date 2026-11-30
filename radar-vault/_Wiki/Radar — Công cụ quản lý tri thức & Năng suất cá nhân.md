@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-11-26'
+updated: '2026-11-30'
 ---
 
 # Công cụ quản lý tri thức & Năng suất cá nhân
@@ -40,6 +40,7 @@ updated: '2026-11-26'
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 
 ## Liên quan
+- [[Radar — Ứng dụng Ghi chú AI & Quản trị Tri thức Cá nhân]]
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
 - [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ]]
 - [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]

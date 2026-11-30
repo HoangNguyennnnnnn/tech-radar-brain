@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Project Based Learning
 - Awesome Mac
@@ -8,12 +7,13 @@ aliases:
 - Arnis
 - Web-Check
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-30'
 ---
 

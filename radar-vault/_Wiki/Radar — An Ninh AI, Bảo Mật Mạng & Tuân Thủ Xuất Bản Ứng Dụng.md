@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-11-29'
+updated: '2026-11-30'
 ---
 
 # An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng
@@ -41,6 +41,7 @@ updated: '2026-11-29'
 - [[2026-11-01_radar_daeuniversehonk|daeuniverse/honk]] · [link](https://github.com/daeuniverse/honk)
 
 ## Liên quan
+- [[Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak]]
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý (chi tiết)]]
 - [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]

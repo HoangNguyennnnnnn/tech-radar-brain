@@ -8,7 +8,7 @@ aliases:
 - smolvm
 - Neomacs
 source_count: 15
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

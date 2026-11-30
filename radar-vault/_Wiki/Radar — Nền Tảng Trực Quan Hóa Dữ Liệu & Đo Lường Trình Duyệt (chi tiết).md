@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-11-29'
+updated: '2026-11-30'
 status: draft
 source_count: 4
 ---
@@ -32,4 +32,5 @@ source_count: 4
 - [[2026-11-03_radar_siddharthvaddemopenscreen|siddharthvaddem/openscreen]] · [link](https://github.com/siddharthvaddem/openscreen)
 
 ## Liên quan
+- [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]
 - [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao]]

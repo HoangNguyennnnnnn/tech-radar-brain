@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 5
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
+type: note
 updated: '2026-11-27'
 ---
 
@@ -20,7 +20,7 @@ Vấn đề an toàn thông tin, bảo mật đại lý AI và tuân thủ quy �
 - **Red Teaming & Tấn công thử nghiệm:** *Claude-BugHunter* đóng gói 82 kỹ năng và 15 câu lệnh slash cho Claude Code, tích hợp thông tin từ 681 báo cáo lỗ hổng thực tế để thực hiện quy trình red-team, săn lỗi webapp và hạ tầng doanh nghiệp; *jailbreaks* tập hợp 32 tệp prompt mẫu, cấu hình Modelfile phục vụ nghiên cứu cách thức các mô hình frontier và open-weight bị qua mặt chính sách hoặc can thiệp chỉ thị.
 - **Vận hành An ninh mạng (AiSOC):** *AiSOC* là hệ thống AI SOC mã nguồn mở tự host, tự động chuẩn hóa dữ liệu giám sát an ninh (telemetry), chạy 2.538 quy tắc phát hiện, dùng [[AI Agent]] phân tích sự cố và đề xuất phương án xử lý (yêu cầu con người phê duyệt trước khi thực thi).
 - **Mạng riêng ảo ẩn danh AI:** *AIVPN* là dự án nghiên cứu thử nghiệm kết hợp mã hóa đường hầm UDP với kỹ thuật giả lập mặt nạ giao thức (STUN/QUIC) nhằm chống lại các kỹ thuật phân tích gói tin sâu (DPI).
-- **Tuân thủ pháp lý ứng dụng:** *App Store Compliance Playbook* cung cấp công cụ tự động quét mã nguồn và tài liệu hướng dẫn xử lý 117 dạng từ chối ứng dụng phổ biến, tích hợp bộ kiểm tra tuân thủ 95 mốc thời hạn pháp lý (như EU AI Act, DSA, COPPA).
+- **Tuân thủ pháp lý ứng dụng:** *[[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|App Store Compliance Playbook]]* cung cấp công cụ tự động quét mã nguồn và tài liệu hướng dẫn xử lý 117 dạng từ chối ứng dụng phổ biến, tích hợp bộ kiểm tra tuân thủ 95 mốc thời hạn pháp lý (như EU AI Act, DSA, COPPA).
 
 ---
 

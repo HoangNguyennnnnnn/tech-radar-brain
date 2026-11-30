@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-11-30'
 status: draft
 source_count: 4
 ---
@@ -24,3 +28,6 @@ Hạ tầng bổ trợ giúp tăng tính nhất quán, bộ nhớ và tối ưu 
 - [[2026-11-01_radar_exposkills|expo/skills]] · [link](https://github.com/expo/skills)
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
+
+## Liên quan
+- [[Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI]]

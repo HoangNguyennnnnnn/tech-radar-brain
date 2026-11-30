@@ -29,7 +29,7 @@ updated: '2026-10-11'
 - WeFlow hỗ trợ giải mã, phân tích và xuất lịch sử trò chuyện WeChat cục bộ sang nhiều định dạng như HTML, JSON, Markdown.
 - FluxDown là trình quản lý tải xuống đa giao thức viết bằng Rust, tích hợp sẵn máy chủ MCP để AI điều khiển việc tải file.
 - GhostTrack và Shodan Python cung cấp các giải pháp thu thập thông tin tình báo nguồn mở (OSINT) và định vị thiết bị kết nối Internet.
-- Các thư viện tài chính như TradingView-API và Vela hỗ trợ lấy dữ liệu nến thời gian thực và dựng biểu đồ tài chính [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao|WebGL2]] tốc độ cao.
+- Các thư viện tài chính như [[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)|TradingView-API]] và Vela hỗ trợ lấy dữ liệu nến thời gian thực và dựng biểu đồ tài chính [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao|WebGL2]] tốc độ cao.
 
 ## Chi tiết
 

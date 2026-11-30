@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 10
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: '2026-11-02'
+updated: '2026-11-30'
 ---
 
 # AI Hỗ trợ Công việc Chuyên môn — Chi tiết
@@ -35,4 +35,5 @@ updated: '2026-11-02'
 - [[2026-10-21_radar_croffasiaitsaplan|croffasia/itsaplan]] · [link](https://github.com/croffasia/itsaplan)
 
 ## Liên quan
+- [[Radar — AI Agent Tự động hoá Bán hàng và Tìm kiếm Khách hàng]]
 - [[Radar — Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung]]

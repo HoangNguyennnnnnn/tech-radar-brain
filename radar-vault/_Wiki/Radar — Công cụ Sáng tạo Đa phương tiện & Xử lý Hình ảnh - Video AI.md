@@ -11,7 +11,7 @@ aliases:
 - Concat
 - Kornia
 - Spektrafilm
-updated: '2026-11-29'
+updated: '2026-11-30'
 status: draft
 source_count: 5
 ---
@@ -39,6 +39,7 @@ source_count: 5
 - [[2026-11-03_radar_jub0tConcat|jub0t/Concat]] · [link](https://github.com/jub0t/Concat)
 
 ## Liên quan
+- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
 - [[Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ]]
 - [[Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ (chi tiết)]]
 - [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]]

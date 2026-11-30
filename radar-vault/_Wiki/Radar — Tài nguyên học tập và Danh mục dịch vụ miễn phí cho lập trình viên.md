@@ -1,15 +1,15 @@
 ---
-type: note
 aliases:
 - free-for-dev
 - libros-programacion-gratis
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-30'
 ---
 

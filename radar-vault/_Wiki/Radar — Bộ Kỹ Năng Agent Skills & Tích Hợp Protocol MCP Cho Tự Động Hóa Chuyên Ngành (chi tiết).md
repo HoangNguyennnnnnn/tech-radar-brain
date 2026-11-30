@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-11-29'
+updated: '2026-11-30'
 ---
 
 # Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành — Chi tiết
@@ -47,4 +47,5 @@ updated: '2026-11-29'
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 
 ## Liên quan
+- [[Radar — Tự động hoá Terminal, Smart Home & Công cụ Hỗ trợ CLI với MCP]]
 - [[Radar — Ứng dụng Tự động hóa Tác vụ & Trợ lý AI Chuyên biệt]]

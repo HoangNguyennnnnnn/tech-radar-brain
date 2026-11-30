@@ -1,4 +1,4 @@
-# Pipeline chạy ĐÊM cho Bộ Não (headless, gọi từ Task Scheduler).
+﻿# Pipeline chạy ĐÊM cho Bộ Não (headless, gọi từ Task Scheduler).
 # Luồng: crawl tin mới → gom chủ đề → dọn link sai → TỰ XÂY trang khái niệm (concept chưa có →
 # LLM tự tra → vault cá nhân + stub radar) → dreaming. Trang mới = draft (chờ bạn duyệt).
 #

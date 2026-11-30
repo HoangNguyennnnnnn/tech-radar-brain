@@ -1,4 +1,4 @@
-# Đăng ký Windows Scheduled Task chạy nightly.ps1 mỗi đêm (mặc định 02:00).
+﻿# Đăng ký Windows Scheduled Task chạy nightly.ps1 mỗi đêm (mặc định 02:00).
 # Chạy 1 lần: powershell -NoProfile -ExecutionPolicy Bypass -File scripts\schedule-nightly.ps1
 # Đổi giờ:    ... schedule-nightly.ps1 -At 03:30
 # Gỡ lịch:    Unregister-ScheduledTask -TaskName "SecondBrain-Nightly" -Confirm:$false

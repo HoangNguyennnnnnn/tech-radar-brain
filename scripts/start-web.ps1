@@ -1,4 +1,4 @@
-# Nút desktop "Bo Nao - Second Brain": khởi động Web Control Panel + mở trình duyệt.
+﻿# Nút desktop "Bo Nao - Second Brain": khởi động Web Control Panel + mở trình duyệt.
 # Double-click (qua shortcut) là dùng — KHÔNG cần terminal.
 # - Server đã chạy → chỉ mở trình duyệt (không spawn trùng).
 # - Chưa chạy → npm install nếu thiếu node_modules → chạy dev server (cửa sổ thu nhỏ) → đợi

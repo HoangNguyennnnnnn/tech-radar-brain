@@ -1,4 +1,4 @@
-# Đồng bộ AN TOÀN Bộ Não giữa các máy — 1 lệnh, KHÔNG conflict.
+﻿# Đồng bộ AN TOÀN Bộ Não giữa các máy — 1 lệnh, KHÔNG conflict.
 #   powershell -NoProfile -ExecutionPolicy Bypass -File scripts\sync.ps1
 #
 # Vì sao cần: máy này tạo note trong khi máy kia (hoặc job đêm) sinh nội dung →

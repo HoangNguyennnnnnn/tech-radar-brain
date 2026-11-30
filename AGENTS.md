@@ -74,7 +74,7 @@ AI/IT gom mỗi đêm (server **tech-radar**, `scripts/nightly.ps1` 02:00).
 | `facts.py` `errorbook.py` | Trích fact 2 pha cho ingest · sổ lỗi 7 loại → luật nhét vào prompt ingest |
 | `eval.py` `ragas_eval.py` | Recall@k của đường production `query_context` (0 LLM) · A/B multihop · bench công khai · **RAGAS native** chấm câu trả lời (+ trần relevancy) |
 | `repair.py` | `sb wiki repair` — vault tự sạch (0 LLM, idempotent, nightly `--apply`): alias từ thân, khối Type/Summary di sản, stub radar + MOC khái niệm · opt-in LLM `--summaries` / `--aliases` |
-| `cli.py` `mcp_server.py` `web_bridge.py` | CLI `sb` · MCP 16 tool · cầu nối web Next.js (`web/`, localhost:8765) |
+| `cli.py` `mcp_server.py` `web_bridge.py` | CLI `sb` · MCP 17 tool · cầu nối web Next.js (`web/`, localhost:8765) |
 
 ## 3. Lệnh hay dùng
 ```bash

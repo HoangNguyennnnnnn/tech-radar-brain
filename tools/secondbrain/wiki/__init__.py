@@ -200,6 +200,7 @@ from .retrieval import (
     _page_vectors,
     _ppr,
     find_duplicates,
+    grep_corpus,
     page_outline,
     query_context,
     search,

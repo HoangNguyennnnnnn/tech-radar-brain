@@ -746,3 +746,82 @@ def search_raw(
             "score": round(sc, 3),
         })
     return hits[:k]
+
+
+def _grep_snippet(line: str, rx: re.Pattern[str], width: int = 240) -> str:
+    """Dòng khớp, cắt quanh chỗ khớp đầu tiên nếu dài (bảng/đoạn PDF hay dồn cả nghìn ký tự)."""
+    line = line.strip()
+    if len(line) <= width:
+        return line
+    m = rx.search(line)
+    start = max(0, (m.start() if m else 0) - width // 3)
+    return ("…" if start else "") + line[start:start + width] + "…"
+
+
+def grep_corpus(
+    vault: str | Path, pattern: str, *, scope: str = "all", regex: bool = False,
+    max_hits: int = 30, per_file: int = 3,
+) -> dict:
+    """Tìm CHÍNH XÁC chuỗi/regex trên trang wiki và/hoặc note thô, trả từng DÒNG khớp.
+
+    Direct Corpus Interaction (arXiv 2605.05242, NeurIPS 2026): agent tra thẳng kho bằng grep/đọc
+    vượt retriever thưa/dày/rerank ở chỗ similarity làm kém — tên riêng, con số, công thức, cụm
+    nguyên văn, ghép nhiều manh mối. Không phân biệt hoa/thường; bỏ note nhạy cảm + trang archived
+    như mọi đường đọc. Trang wiki xếp trước (đã biên dịch, rẻ để đọc), rồi note thô; trong mỗi nhóm
+    file nhiều khớp hơn lên trước. `path` của hit đưa thẳng vào `wiki_read`.
+
+    ponytail: wiki quét tuyến tính (cache `load_note`); raw lọc qua chỉ mục sqlite (`raw_grep`).
+    Regex do agent đưa không có timeout (ReDoS chỉ làm chậm server cục bộ) → chặn mẫu >200 ký tự.
+    Quá ~100k note: lọc ứng viên bằng BM25 trước khi grep (RISE, arXiv 2606.06880).
+    """
+    pattern = (pattern or "").strip()
+    if not pattern:
+        return {"error": "pattern rỗng"}
+    if len(pattern) > 200:
+        return {"error": "pattern dài quá 200 ký tự"}
+    if scope not in ("wiki", "raw", "all"):
+        return {"error": "scope phải là wiki | raw | all"}
+    try:
+        rx = re.compile(pattern if regex else re.escape(pattern), re.IGNORECASE)
+    except re.error as e:
+        return {"error": f"regex lỗi: {e}"}
+    max_hits = max(1, min(int(max_hits or 30), 100))
+
+    cands: list[tuple[int, int, str, Note | Path]] = []      # (nhóm, -số khớp, khoá xếp, note|path)
+    if scope in ("wiki", "all"):
+        for p in iter_wiki_pages(vault):
+            n = len(rx.findall(f"{p.title}\n{p.body}"))
+            if n and _is_active(p) and not is_sensitive_note(p):
+                cands.append((0, -n, p.title, p))
+    if scope in ("raw", "all"):
+        from .rawindex import raw_grep
+
+        for path, n in raw_grep(vault, rx, "" if regex else pattern.lower()).items():
+            cands.append((1, -n, str(path), path))
+    cands.sort(key=lambda c: c[:3])
+
+    hits: list[dict] = []
+    files: list[dict] = []
+    for group, neg, _key, obj in cands:
+        if len(files) >= 20 and len(hits) >= max_hits:
+            break
+        try:
+            note = obj if isinstance(obj, Note) else load_note(obj)
+        except (OSError, ValueError):
+            continue
+        kind = "wiki" if group == 0 else "raw"
+        path = note.title if kind == "wiki" else _ledger_key(vault, note.path)
+        if len(files) < 20:
+            files.append({"title": note.title, "path": path, "kind": kind, "matches": -neg})
+        if len(hits) >= max_hits:
+            continue
+        lines = [(i, ln) for i, ln in enumerate(note.body.splitlines(), 1) if rx.search(ln)]
+        for i, ln in (lines or [(0, note.title)])[:per_file]:    # chỉ khớp ở tên → dòng 0 = tên
+            hits.append({"title": note.title, "path": path, "kind": kind, "line": i,
+                         "text": _grep_snippet(ln, rx)})
+    return {
+        "pattern": pattern, "scope": scope, "regex": regex,
+        "files_matched": len(cands), "total_matches": -sum(c[1] for c in cands),
+        "files": files, "hits": hits[:max_hits],
+        "truncated": len(hits) > max_hits or len(cands) > len({h["path"] for h in hits}),
+    }

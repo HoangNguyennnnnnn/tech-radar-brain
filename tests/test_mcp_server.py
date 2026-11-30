@@ -394,6 +394,62 @@ class TestMCPServer:
         assert res["found"] and res["pages"][0]["title"] == "Alpha"
         assert res["pages"][0]["links"] == ["Beta"]
 
+    def test_wiki_read_pages_long_raw_by_offset(self, server):
+        # Hồi quy 2026-11-30: paper arXiv 160 KB trả nguyên văn → client MCP chặn ("exceeds
+        # maximum allowed tokens"). Thân dài trả theo LÁT, đọc tiếp bằng next_offset, không mất chữ.
+        from secondbrain import mcp_server
+
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        body = "\n".join(f"Dòng {i} của paper dài, có số liệu {i}.5%." for i in range(4000))
+        (inbox / "dai.md").write_text(f"---\ncreated: 2026-11-30\n---\n{body}\n", "utf-8")
+        got, offset, calls = "", 0, 0
+        while True:
+            page = server.wiki_read(["00_Inbox/dai.md"], offset)["pages"][0]
+            assert len(page["body"]) <= mcp_server._READ_BUDGET
+            got += page["body"]
+            calls += 1
+            if not page.get("truncated"):
+                break
+            offset = page["next_offset"]
+        assert calls > 1 and got.strip() == body.strip()
+
+    def test_wiki_read_shares_budget_across_pages(self, server, monkeypatch):
+        from secondbrain import mcp_server, wiki
+
+        monkeypatch.setattr(mcp_server, "_READ_BUDGET", 50)
+        wiki.write_page(server.vault_path, "A", "a" * 40, page_type="concept")
+        wiki.write_page(server.vault_path, "B", "b" * 40, page_type="concept")
+        pages = server.wiki_read(["A", "B"])["pages"]
+        assert sum(len(p["body"]) for p in pages) <= 50
+        assert pages[-1].get("body_omitted") or pages[-1].get("truncated")
+
+    def test_wiki_ingest_sends_long_source_in_slices(self, server, monkeypatch):
+        from secondbrain import mcp_server
+
+        inbox = server.vault_path / "00_Inbox"
+        inbox.mkdir(parents=True, exist_ok=True)
+        body = "\n".join(f"Câu {i} trong nguồn rất dài." for i in range(6000))
+        (inbox / "dai.md").write_text(f"---\ntags: []\n---\n{body}\n", encoding="utf-8")
+        monkeypatch.setenv("SB_MCP_SERVER", "1")
+        monkeypatch.setenv("SB_MCP_CLIENT", "cursor")
+        res = server.wiki_ingest("00_Inbox/dai.md")
+        assert len(res["source_content"]) <= mcp_server._READ_BUDGET
+        assert res["source_total_chars"] > res["source_next_offset"] > 0
+        assert f"offset={res['source_next_offset']}" in res["message"]
+
+    def test_wiki_grep_tool_via_dispatch(self, server):
+        from secondbrain import wiki
+
+        wiki.write_page(server.vault_path, "DCI", "đạt 80.8% trên BrowseComp-Plus",
+                        page_type="concept")
+        req = MCPRequest(method="tools/call", id=7, params={
+            "name": "wiki_grep", "arguments": {"pattern": "80.8%", "scope": "wiki"}})
+        data = json.loads(server.handle_request(req).result["content"][0]["text"])
+        assert data["hits"][0]["path"] == "DCI" and "instruction" in data
+        bad = server._dispatch("wiki_grep", {"pattern": "("  , "regex": True})
+        assert "error" in bad
+
     def test_read_brain_injects_persona(self, server):
         """'AI của [Tên]': _Persona.md được tiêm lên đầu context của read_brain."""
         meta = server.vault_path / "_Wiki" / "_meta"      # persona ở _meta (tách system file)
@@ -497,7 +553,7 @@ class TestMCPRequestHandling:
         assert server._process_line(init)
         assert server._process_line(notif) is None
         data = json.loads(server._process_line(tools))
-        assert data["id"] == 2 and len(data["result"]["tools"]) == 16   # +capture_text (2026-10-03)
+        assert data["id"] == 2 and len(data["result"]["tools"]) == 17   # +wiki_grep (2026-11-30)
 
     def test_process_line_missing_params_no_crash(self, server):
         # thiếu params/jsonrpc không được TypeError (trước đây MCPRequest(**) sập)

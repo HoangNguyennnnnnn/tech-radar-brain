@@ -2641,3 +2641,51 @@ def test_query_context_search_ranks_before_weak_index_matches(tmp_path: Path, mo
     res = wiki.query_context(tmp_path, "Mem0 ra quyết định gì khi ghi một fact mới?", k=3)
     assert res["pages"][0]["title"] == "Mem0"
     assert len(res["index_matches"]) >= 6          # index vẫn trả về cho client, chỉ không lấn
+
+
+def _raw(vault: Path, name: str, body: str, **meta) -> Path:
+    inbox = vault / "00_Inbox"
+    inbox.mkdir(parents=True, exist_ok=True)
+    fm = "\n".join(f"{k}: {v}" for k, v in {"created": "2026-11-30", **meta}.items())
+    f = inbox / f"{name}.md"
+    f.write_text(f"---\n{fm}\n---\n# {name}\n\n{body}\n", encoding="utf-8")
+    return f
+
+
+def test_grep_corpus_exact_lines_wiki_first_then_raw(tmp_path: Path):
+    # Direct Corpus Interaction: con số/tên riêng mà tìm theo nghĩa hay trượt → grep ra đúng DÒNG.
+    _page(tmp_path, "DCI", "Mở đầu.\nĐạt 80.8% trên BrowseComp-Plus.\nKết.")
+    _raw(tmp_path, "paper", "Table 2: DCI-Agent-CC reaches 80.8% accuracy.\nOther line.")
+    _raw(tmp_path, "khac", "không liên quan")
+    res = wiki.grep_corpus(tmp_path, "80.8%")
+    assert [h["kind"] for h in res["hits"]] == ["wiki", "raw"]          # wiki trước, raw sau
+    assert res["hits"][0]["path"] == "DCI" and res["hits"][0]["line"] == 4
+    assert res["hits"][1]["path"].endswith("paper.md") and "Table 2" in res["hits"][1]["text"]
+    assert res["files_matched"] == 2
+    # path dùng thẳng được cho wiki_read (đọc tiếp ngữ cảnh)
+    assert wiki.wiki_read(tmp_path, [res["hits"][1]["path"]])[0]["raw"] is True
+
+
+def test_grep_corpus_literal_is_not_regex_and_ignores_case(tmp_path: Path):
+    _page(tmp_path, "Mẫu", "Công thức g = R_A·R_B^T (x+y) ở đây.")
+    assert wiki.grep_corpus(tmp_path, "(X+Y)", scope="wiki")["files_matched"] == 1
+    assert wiki.grep_corpus(tmp_path, r"R_[AB]", scope="wiki")["files_matched"] == 0
+    assert wiki.grep_corpus(tmp_path, r"R_[AB]", scope="wiki", regex=True)["total_matches"] == 2
+
+
+def test_grep_corpus_skips_sensitive_and_archived(tmp_path: Path):
+    _page(tmp_path, "Cũ", "mật mã XYZQ", status="archived")
+    _raw(tmp_path, "kin", "mật mã XYZQ", tags="[confidential]")
+    _raw(tmp_path, "mo", "mật mã XYZQ")
+    res = wiki.grep_corpus(tmp_path, "xyzq")
+    assert [h["path"] for h in res["hits"]] == ["00_Inbox/mo.md"]
+
+
+def test_grep_corpus_rejects_bad_input_and_caps_hits(tmp_path: Path):
+    assert "error" in wiki.grep_corpus(tmp_path, "  ")
+    assert "error" in wiki.grep_corpus(tmp_path, "a(", regex=True)
+    assert "error" in wiki.grep_corpus(tmp_path, "x", scope="web")
+    for i in range(5):
+        _page(tmp_path, f"P{i}", "\n".join(f"dòng chung {j}" for j in range(5)))
+    res = wiki.grep_corpus(tmp_path, "dòng chung", scope="wiki", max_hits=4)
+    assert len(res["hits"]) == 4 and res["truncated"] and res["files_matched"] == 5

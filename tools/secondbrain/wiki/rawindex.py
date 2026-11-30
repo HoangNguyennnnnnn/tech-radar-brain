@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import contextlib
 import os
+import re
 import sqlite3
 import time
 from dataclasses import dataclass
@@ -145,3 +146,21 @@ def raw_term_hits(vault: str | Path, terms: set[str]) -> dict[Path, int]:
         con.close()
     root = Path(vault)
     return {root / p: c for p, c in rows}
+
+
+def raw_grep(vault: str | Path, rx: re.Pattern[str], literal: str = "") -> dict[Path, int]:
+    """Note thô KHÔNG nhạy cảm có khớp `rx` (phải IGNORECASE: `blob` đã hạ chữ thường) → số lần
+    khớp. `literal` (chữ thường): lọc trước bằng `instr()` ở tầng C, chỉ chạy regex Python trên note
+    chứa nó — grep chuỗi thường nhanh như `raw_term_hits`; regex thì quét blob lưu sẵn, không parse
+    lại file."""
+    con = refresh(vault)
+    try:
+        con.create_function("nmatch", 1, lambda b: len(rx.findall(b or "")))
+        sql, args = "SELECT path, nmatch(blob) FROM notes WHERE sensitive = 0", ()
+        if literal:
+            sql, args = f"{sql} AND instr(blob, ?) > 0", (literal,)
+        rows = [(p, n) for p, n in con.execute(sql, args) if n]
+    finally:
+        con.close()
+    root = Path(vault)
+    return {root / p: n for p, n in rows}

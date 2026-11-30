@@ -7,7 +7,8 @@ JSON-RPC over stdio. Tools exposed:
 - list_notes(folder)           → liệt kê note
 - wiki_ingest(source, title?)  → nguồn raw → trang wiki (LLM tổng hợp) + index + log
 - wiki_query(question)         → index-first hybrid search trên _Wiki
-- wiki_read(paths)             → đọc full trang + [[link]] RA → compositional multi-hop (SOTA)
+- wiki_read(paths, offset?)    → đọc trang + [[link]] RA → multi-hop (thân dài trả theo lát)
+- wiki_grep(pattern, scope?)   → grep chính xác wiki/nguồn thô (Direct Corpus Interaction)
 - wiki_lint()                  → health-check wiki (orphan/broken/stale)
 - capture_from_url(url)        → fetch web → note 00_Inbox (raw)
 """
@@ -150,14 +151,41 @@ _TOOLS = [
             "ĐỌC nguyên trang wiki + trả [[link]] RA (đường đi hop tiếp) → COMPOSITIONAL "
             "retrieval cho câu ĐA-HOP: sau wiki_query, gọi wiki_read(paths) để đọc FULL trang "
             "rồi ĐI THEO 'links' sang trang liên quan, lặp read→theo link→read tới khi ĐỦ trả "
-            "lời (agent-native, LLM-Wiki SOTA). paths=['Tên trang', ...] hoặc ['index'] xem mục."
+            "lời (agent-native, LLM-Wiki SOTA). paths=['Tên trang', ...] hoặc ['index'] xem mục. "
+            "Thân dài (nguồn thô, paper) trả theo LÁT: có 'next_offset' → gọi lại "
+            "wiki_read([cùng path], offset=next_offset) tới hết."
         ),
         "inputSchema": {
             "type": "object",
             "properties": {
                 "paths": {"type": "array", "items": {"type": "string"}},
+                "offset": {
+                    "type": "integer", "default": 0,
+                    "description": "Đọc TIẾP thân dài từ ký tự này (lấy từ 'next_offset')",
+                },
             },
             "required": ["paths"],
+        },
+    },
+    {
+        "name": "wiki_grep",
+        "description": (
+            "TÌM CHÍNH XÁC (grep) chuỗi hoặc regex trên trang wiki và/hoặc NGUỒN THÔ → từng DÒNG "
+            "khớp + số dòng + 'path' để wiki_read. Dùng khi tìm TÊN RIÊNG, CON SỐ, công thức, "
+            "cụm nguyên văn, hoặc ghép nhiều manh mối (grep lần lượt từng manh mối) — chỗ "
+            "wiki_query (tìm theo nghĩa) hay trượt. Câu hỏi theo nghĩa/diễn đạt lại → wiki_query. "
+            "scope=wiki|raw|all (mặc định all: wiki trước rồi raw); regex=true để dùng regex; "
+            "không phân biệt hoa/thường."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "pattern": {"type": "string", "description": "Chuỗi (hoặc regex nếu regex=true)"},
+                "scope": {"type": "string", "enum": ["wiki", "raw", "all"], "default": "all"},
+                "regex": {"type": "boolean", "default": False},
+                "max_hits": {"type": "integer", "default": 30},
+            },
+            "required": ["pattern"],
         },
     },
     {
@@ -356,6 +384,29 @@ def _tools_for(vault_path: Path) -> list[dict]:
     return tools
 
 
+# Client MCP CHẶN kết quả tool quá dài (Claude Code mặc định ~25k token → "exceeds maximum allowed
+# tokens", agent không đọc được chữ nào). capture paper arXiv 60–160 KB từng nhét NGUYÊN VĂN vào 1
+# phản hồi → ingest qua MCP hỏng chắc với mọi paper dài (2026-11-30, 6/6 paper NeurIPS). Thân dài
+# gửi theo LÁT + `next_offset` để agent đọc tiếp — tài liệu dài là MÔI TRƯỜNG để duyệt dần
+# (Recursive Language Models, NeurIPS 2026), không phải 1 khối nhồi vào ngữ cảnh.
+_READ_BUDGET = 30_000
+
+
+def _slice_body(body: str, offset: int = 0, budget: int = _READ_BUDGET) -> dict:
+    """Lát `body[offset:]` dài ≤ `budget` ký tự, cắt ở cuối dòng nếu được. Còn chữ phía sau →
+    kèm `truncated`/`next_offset`/`total_chars` để gọi tiếp."""
+    offset = max(0, int(offset or 0))
+    end = min(len(body), offset + max(0, budget))
+    if end < len(body):
+        nl = body.rfind("\n", offset + budget // 2, end)     # không cắt giữa câu nếu tránh được
+        if nl > offset:
+            end = nl + 1
+    out: dict = {"body": body[offset:end]}
+    if end < len(body):
+        out.update(truncated=True, next_offset=end, total_chars=len(body))
+    return out
+
+
 def _report_scaffold(query: str) -> dict:
     """Câu hỏi dạng BÁO CÁO (news/deepdive/daily/compare/decision) → trả kèm MẪU + hint để agent
     ĐIỀN theo mẫu, KỂ CẢ khi nó gọi read_brain/wiki_query (không riêng wiki_ask) → luôn 'chịu dùng
@@ -459,7 +510,10 @@ class MCPServer:
             "wiki_query": lambda a: self.wiki_query(a.get("question"), a.get("k", 8)),
             "wiki_ask": lambda a: self.wiki_ask(
                 a.get("question"), a.get("mode", "auto"), a.get("k", 8)),
-            "wiki_read": lambda a: self.wiki_read(a.get("paths") or []),
+            "wiki_read": lambda a: self.wiki_read(a.get("paths") or [], a.get("offset", 0)),
+            "wiki_grep": lambda a: self.wiki_grep(
+                a.get("pattern", ""), a.get("scope", "all"), bool(a.get("regex", False)),
+                a.get("max_hits", 30)),
             "wiki_save": lambda a: self.wiki_save(
                 a.get("title"), a.get("body"), a.get("sources"), a.get("aliases"),
                 a.get("type"), a.get("summary")),
@@ -670,6 +724,16 @@ class MCPServer:
                 "Nguồn CHỈ có abstract (fulltext: false) — trang viết từ đây sẽ thiếu phương pháp/"
                 "kết quả. Báo người dùng và đề nghị capture_file bản PDF trước khi ingest sâu."
                 if src_meta.get("fulltext") is False else "")
+            head = _slice_body(content)
+            if head.get("truncated"):
+                fulltext_warning = (
+                    f"{fulltext_warning}\n⚠️ " if fulltext_warning else ""
+                ) + (
+                    f"Nguồn dài {head['total_chars']:,} ký tự — source_content mới là "
+                    f"{len(head['body']):,} ký tự ĐẦU. ĐỌC TIẾP: wiki_read(['{source}'], "
+                    f"offset={head['next_offset']}) rồi theo 'next_offset' tới HẾT, TRƯỚC khi "
+                    "viết trang (phương pháp/thí nghiệm/bảng số thường nằm ở phần sau)."
+                )
             return {
                 "action": "delegate_to_agent",
                 "client": host,
@@ -718,7 +782,9 @@ class MCPServer:
                 ),
                 "source": source,
                 "cite": cite,
-                "source_content": content,
+                "source_content": head["body"],
+                **({"source_next_offset": head["next_offset"],
+                    "source_total_chars": head["total_chars"]} if head.get("truncated") else {}),
                 "source_outline": outline,
                 "suggested_min_pages": min_pages,
                 "existing_pages": existing,
@@ -761,21 +827,49 @@ class MCPServer:
             ),
         }
 
-    def wiki_read(self, paths: list[str]) -> dict:
+    def wiki_read(self, paths: list[str], offset: int = 0) -> dict:
         """Compositional retrieval (agent-native): đọc full trang + trả 'links' [[RA]] để agent
-        ĐI THEO sang trang liên quan (câu đa-hop). Lặp wiki_query→wiki_read→theo link→wiki_read."""
+        ĐI THEO sang trang liên quan (câu đa-hop). Lặp wiki_query→wiki_read→theo link→wiki_read.
+
+        Tổng thân trả về ≤ `_READ_BUDGET` ký tự (giới hạn client MCP): trang dài trả lát đầu +
+        `next_offset`; trang tới sau khi hết ngân sách chỉ còn `body_omitted` → đọc riêng."""
         from . import wiki
 
         pages = wiki.wiki_read(self.vault_path, paths or [])
+        left = _READ_BUDGET
+        for p in pages:
+            body = p.get("body") or ""
+            if left <= 0 and body:
+                p.update(body="", body_omitted=True, total_chars=len(body))
+                continue
+            p.update(_slice_body(body, offset, left))
+            left -= len(p["body"])
         return {
             "pages": pages,
             "found": bool(pages),
             "instruction": (
                 "Đọc 'body' mỗi trang. Chưa đủ? ĐI THEO 'links' (wiki) HOẶC 'source:00_Inbox/...' "
                 "(RAW — Reactive CEGAR / source dig). Gọi lại wiki_read. Trích [[Tên trang]] "
-                "từng ý khi trả lời."
+                "từng ý khi trả lời. Trang có 'next_offset' = thân còn tiếp → "
+                "wiki_read([path đó], offset=next_offset); 'body_omitted' → wiki_read riêng nó."
             ),
         }
+
+    def wiki_grep(
+        self, pattern: str, scope: str = "all", regex: bool = False, max_hits: int = 30,
+    ) -> dict:
+        """Direct Corpus Interaction: grep chính xác trên wiki/nguồn thô (xem wiki.grep_corpus)."""
+        from . import wiki
+
+        res = wiki.grep_corpus(
+            self.vault_path, pattern, scope=scope, regex=regex, max_hits=max_hits)
+        if "error" not in res:
+            res["instruction"] = (
+                "Mỗi hit = 1 dòng khớp. Đọc ngữ cảnh: wiki_read([path]) (nguồn thô dài → theo "
+                "'next_offset'). 0 khớp → thử từ khoá khác/viết tắt/regex, hoặc wiki_query "
+                "(tìm theo nghĩa). Ghép nhiều manh mối: grep từng manh mối rồi giao 'files'."
+            )
+        return res
 
     def _capture_url_sources(
         self, sources: list[str] | None,

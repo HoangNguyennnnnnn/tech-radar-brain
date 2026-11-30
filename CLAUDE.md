@@ -35,7 +35,7 @@ luôn cập nhật. Người dùng: tìm nguồn, hỏi câu đúng. LLM: tóm t
 | `radar/` | Crawl RSS → chủ đề 2 lớp (tóm tắt ↔ chi tiết) → dedupe/merge/relink/autolink |
 | `wikilink.py` `linking.py` | Auto-wikilink cascade T0 Aho-Corasick → T1 cổng ngữ nghĩa · gợi ý note liên quan |
 | `eval.py` `ragas_eval.py` `errorbook.py` `facts.py` | Recall@k đường production · RAGAS native · sổ lỗi 7 loại → luật vào prompt · trích fact |
-| `cli.py` `mcp_server.py` `web_bridge.py` | CLI `sb` · MCP 16 tool · cầu nối web `web/` (Next.js, localhost:8765) |
+| `cli.py` `mcp_server.py` `web_bridge.py` | CLI `sb` · MCP 17 tool · cầu nối web `web/` (Next.js, localhost:8765) |
 
 ## 3. Lệnh (giải thích + số đo từng lệnh: [`docs/BAN-DO-CODE-VA-LENH.md`](docs/BAN-DO-CODE-VA-LENH.md))
 
@@ -56,7 +56,7 @@ uv run sb radar reground [--apply]                           # trang khái niệ
 $env:SB_VAULT_PATH="radar-vault"; uv run sb …                # mọi lệnh chạy được trên vault radar
 ```
 
-MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_ingest` `wiki_query` `wiki_ask` `wiki_read` `wiki_save` `wiki_update` `wiki_supersede` `wiki_lint` `wiki_dream` `capture_from_url` `capture_file` `capture_text`.
+MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_ingest` `wiki_query` `wiki_ask` `wiki_read` `wiki_grep` `wiki_save` `wiki_update` `wiki_supersede` `wiki_lint` `wiki_dream` `capture_from_url` `capture_file` `capture_text`.
 
 > **Chủ động dùng MCP:** mô tả tool tự nhận diện vault (tech-radar = tin công nghệ/AI mới; secondbrain = kiến thức cá nhân). `wiki_ask(question, mode)` / `read_brain` / `wiki_query` trả `report_template` khi câu hỏi dạng báo cáo → ĐIỀN theo mẫu (giữ bảng, trích `[[nguồn]]`). `wiki_read` = đọc full trang + link RA để đi tiếp (multi-hop).
 > **NGÂN SÁCH ngữ cảnh khi truy hồi (2026-09-20):** đường đọc-thân tiêu 12.000 ký tự từ trang hạng cao xuống — trang đầu nguyên văn, trang kế bị cắt theo MỤC khớp query nhất (ghi rõ `✂️ Mục chưa hiện`), trang còn lại chỉ có THẺ (`outline` + `links` + `body_omitted`). **Thiếu thì gọi `wiki_read([tên trang])`** (không giới hạn, đọc được cả nguồn thô) — ĐỪNG đoán. Thẻ có `same_source` (`↔ Cùng nguồn thô: …`) = trang ANH EM biên dịch từ cùng note thô — 1 paper hay bị chẻ làm nhiều trang, ĐỌC TIẾP mấy trang đó trước khi kết luận nguồn chỉ nói ngần ấy. Thẻ có `same_source` (`↔ Cùng nguồn thô: …`) = trang ANH EM biên dịch từ cùng note thô — 1 paper hay bị chẻ thành nhiều trang, ĐỌC TIẾP mấy trang đó trước khi kết luận nguồn chỉ nói ngần ấy. Đo golden 40 câu: 15.406 → 6.543 token/câu (−58%), đáp án vẫn đủ 40/40 vì 39/40 câu đáp án nằm ngay trang hạng 1.
@@ -93,7 +93,7 @@ MCP tools: `read_brain` `reflect_to_brain` `save_learning` `list_notes` `wiki_in
 
 ## 7. Hành vi với "bộ não" (BẮT BUỘC)
 
-0. **DÙNG MCP TOOL, ĐỪNG `ls`/`cat`/`grep` vault thủ công.** Khi cần đọc kiến thức trong vault: gọi `read_brain` / `wiki_query` (server `secondbrain`) hoặc server `tech-radar` cho radar-vault — TRƯỚC TIÊN, chủ động, không đợi user nhắc. Chỉ đọc file thô bằng shell khi tool báo không có hoặc cần sửa file. Lý do: tool đã lo hybrid search (BM25+cosine, lọc stopword Việt) + tiêm persona → chính xác hơn `cat` nhiều.
+0. **DÙNG MCP TOOL, ĐỪNG `ls`/`cat`/`grep` vault thủ công.** Khi cần đọc kiến thức trong vault: gọi `read_brain` / `wiki_query` (server `secondbrain`) hoặc server `tech-radar` cho radar-vault — TRƯỚC TIÊN, chủ động, không đợi user nhắc. Chỉ đọc file thô bằng shell khi tool báo không có hoặc cần sửa file. Lý do: tool đã lo hybrid search (BM25+cosine, lọc stopword Việt) + tiêm persona → chính xác hơn `cat` nhiều. Tìm CHÍNH XÁC (tên riêng, con số, công thức, cụm nguyên văn) → `wiki_grep` (Direct Corpus Interaction, NeurIPS 2026 — grep thắng tìm theo nghĩa ở loại câu này), không grep file thủ công. Thân dài (`wiki_read`/ingest) trả theo LÁT: có `next_offset` → đọc tiếp tới hết.
 1. **Tra wiki TRƯỚC khi search web.** User hỏi kiến thức → gọi `wiki_query` / `read_brain` trước. Có thì trả lời dựa trên wiki, nói rõ `(Từ wiki: <tên trang>)`. Chỉ search web khi wiki thiếu/cũ.
 2. **Hỏi lưu kiến thức mới.** Sau khi giải thích concept có giá trị tham khảo lại → hỏi *"Lưu vào vault không?"* → nếu đồng ý gọi `save_learning` (tự gắn `[[wikilink]]`). Cân nhắc `wiki_ingest` để tổng hợp vào trang concept. KHÔNG hỏi lưu với thao tác file / chit-chat.
 3. **Thêm NGUỒN = capture + ingest TRONG 1 LƯỢT.** "Thêm/add/lưu paper/bài/URL/file vào vault/wiki/não" → `capture_from_url`/`capture_file`/**`capture_text` (nội dung người dùng DÁN vào chat)** (mặc định `ingest=true`, trả luôn hướng dẫn ingest) → viết trang NGAY, KHÔNG dừng ở `00_Inbox`, KHÔNG hỏi lại (`ingest=false` chỉ khi người dùng nói "chỉ lưu/đọc sau"). arXiv tự lấy TOÀN VĂN; `fulltext: false` → báo người dùng. Trang viết từ nguồn qua `wiki_save`: `type` concept|entity + `summary` + `sources=[note thô]` + aliases; CHỈ điều nguồn nói, trích `[[slug|nhãn]]` inline, giữ nguyên số/công thức/bảng, paper đủ vấn đề→phương pháp→thí nghiệm→hạn chế, `## Liên quan` chỉ trang thật sự liên quan (chi tiết AGENTS.md §4).

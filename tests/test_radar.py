@@ -504,7 +504,8 @@ def test_integrate_detail_union_when_llm_drops(monkeypatch):
 def test_integrate_detail_keeps_good_llm_merge(monkeypatch):
     # LLM gộp tử tế (đủ dài, giữ cũ + thêm mới) → dùng bản gộp.
     import secondbrain.llm as llm
-    good = "- Fact A\n- Fact B\n- Fact mới C — bản gộp đủ dài vượt guard 0.9*len(cũ)"
+    # (không chứa số lạ: cổng số liệu sẽ — đúng — từ chối bản gộp có số không có ở cũ ∪ mới)
+    good = "- Fact A\n- Fact B\n- Fact mới C — bản gộp đủ dài vượt guard độ dài của bản cũ"
     monkeypatch.setattr(llm, "complete", lambda *a, **k: good)
     assert radar._integrate_detail("- Fact A\n- Fact B", "- Fact mới C", "2026-07-02") == good
 
@@ -820,3 +821,31 @@ def test_build_alias_index_df_filters_generic_alias(tmp_path: Path):
     idx = wikilink.build_alias_index(tmp_path)
     assert wikilink._norm("AI Agent") not in idx.alias_pages       # alias chung → df-filter loại
     assert wikilink._norm("Radar — Sự cố Y") in idx.alias_pages    # tiêu đề → luôn giữ
+
+
+def test_integrate_detail_rejects_merge_that_invents_numbers(monkeypatch):
+    # "Useful Memories Become Faulty…" (NeurIPS 2026): LLM gộp đi gộp lại → bóp méo dần. Bản gộp
+    # đủ dài nhưng có số ĐO không có ở cũ ∪ mới → không tin, dùng union.
+    import secondbrain.llm as llm
+    old = "- Model X đạt 71.2% trên MMLU, giá 0.5$ mỗi triệu token, ra mắt tháng này"
+    bad = old.replace("71.2%", "74.6%") + "\n- Model Y thêm vào, tăng 12% tốc độ suy luận nhanh"
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: bad)
+    out = radar._integrate_detail(old, "- Model Y tăng 12% tốc độ", "2026-11-30")
+    assert "74.6%" not in out and "71.2%" in out and "Bổ sung 2026-11-30" in out
+
+
+def test_integrate_detail_rejects_merge_that_drops_old_numbers(monkeypatch):
+    import secondbrain.llm as llm
+    old = "- Bản A: 3.5B tham số\n- Bản B: 7.1B tham số"
+    drop = "- Bản A: 3.5B tham số, nhỏ gọn hơn nhiều\n- Bản C: mới ra mắt hôm nay, rất tốt"
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: drop)
+    out = radar._integrate_detail(old, "- Bản C: mới ra mắt", "2026-11-30")
+    assert "7.1B" in out and "Bản C" in out
+
+
+def test_integrate_detail_keeps_merge_with_same_numbers(monkeypatch):
+    import secondbrain.llm as llm
+    old = "- Model X đạt 71,2% trên MMLU"                         # dấu phẩy thập phân kiểu Việt
+    good = "- Model X đạt 71.2% trên MMLU\n- Model Y nhanh hơn 12% — bản gộp đủ dài, đủ số"
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: good)
+    assert radar._integrate_detail(old, "- Model Y nhanh hơn 12%", "2026-11-30") == good

@@ -236,7 +236,11 @@ truyền từ web — **toggle 🎯 "Chính xác cao"** ở tab Trò chuyện (t
   chống phình/trùng.
 - **Tích hợp zero-loss** (`_integrate_detail`): khi cập nhật, LLM GỘP mới vào cũ; **guard WiCER-lite**
   — nếu bản gộp ngắn bất thường (< 0.9× bản cũ = dấu hiệu rơi fact) → giữ NGUYÊN cũ + nối phần mới
-  (union) → **không mất fact**.
+  (union) → **không mất fact**. **Cổng số liệu** (0 LLM, 2026-11-30): bản gộp có số đo không có ở
+  cũ ∪ mới, hoặc làm rơi số đo của bản cũ → cũng union. Lý do: "Useful Memories Become Faulty When
+  Continuously Updated by LLMs" (arXiv 2605.12978, NeurIPS 2026) — bộ nhớ LLM gộp đi gộp lại tụt
+  dần, chữa bằng giữ bản gốc + chặn gộp khi không chắc. Đo lịch sử 60 đêm / 675 lần detail đổi:
+  cổng chỉ chặn 1 lần → bảo hiểm gần như 0 chi phí, không làm trang phình.
 - **Decay**: `Bảng tin nổi cộm` giảm theo tuổi tin; chủ đề nguội > 60 ngày → archived.
 - **TỪ KHOÁ → aliases** (frontmatter, merge giữ cũ) → nền cho cascade wikilink (§8).
 

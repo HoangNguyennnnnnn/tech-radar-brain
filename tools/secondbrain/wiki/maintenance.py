@@ -191,6 +191,15 @@ def _number_readings(tok: str) -> set[float]:
     return out
 
 
+def numbers_missing_from(body: str, reference: str) -> list[str]:
+    """Số ĐO trên `body` (như `measurement_numbers`) mà `reference` KHÔNG chứa — so theo GIÁ TRỊ,
+    mọi cách đọc ',' '.', dán số PDF chèn cách (0 LLM). Rỗng = mọi số của body đều có gốc."""
+    ref: set[float] = set()
+    for t in _ANY_NUM_RE.findall(_NUM_GLUE_RE.sub(r"\1", reference)):
+        ref |= _number_readings(t)
+    return [t for t in measurement_numbers(body) if not (_number_readings(t) & ref)]
+
+
 def _unsupported_numbers(
     vault: str | Path, p: Note, cache: dict[str, set[float]], limit: int = 6
 ) -> list[str]:

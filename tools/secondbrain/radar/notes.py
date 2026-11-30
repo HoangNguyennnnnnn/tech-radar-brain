@@ -234,6 +234,12 @@ def _integrate_detail(old: str, new: str, today: str) -> str:
 
     WiCER-lite: bản gộp PHẢI không ngắn hơn đáng kể bản cũ (vì phải chứa cũ + thêm mới). LLM lỗi
     hoặc rút ngắn bất thường (dấu hiệu rơi fact) → giữ NGUYÊN bản cũ và nối phần mới → 0 mất mát.
+
+    Cổng SỐ LIỆU (0 LLM): đủ dài chưa chắc đúng — "Useful Memories Become Faulty When Continuously
+    Updated by LLMs" (arXiv 2605.12978, NeurIPS 2026) cho thấy bộ nhớ để LLM gộp đi gộp lại mỗi
+    lượt thì tụt dần, có khi dưới cả mức không nhớ gì, và cách chữa là giữ bản gốc + CHẶN bước gộp
+    khi không chắc. Detail radar bị gộp lại MỖI ĐÊM nên lỗi cộng dồn: bản gộp có số ĐO không có ở
+    cũ ∪ mới (bịa/bóp méo) hoặc làm RƠI số đo của bản cũ → không tin, dùng union (luôn an toàn).
     """
     old, new = (old or "").strip(), (new or "").strip()
     if not old:
@@ -241,12 +247,15 @@ def _integrate_detail(old: str, new: str, today: str) -> str:
     if not new:
         return old
     from .. import llm
+    from ..wiki.maintenance import numbers_missing_from
 
     try:
         merged = llm.complete(_DETAIL_MERGE_PROMPT.format(old=old, new=new), task="cheap").strip()
     except Exception:  # noqa: BLE001 — LLM lỗi → union, không mất gì
         merged = ""
-    if len(merged) < 0.9 * len(old):
+    if (len(merged) < 0.9 * len(old)
+            or numbers_missing_from(merged, f"{old}\n{new}")      # số lạ: bịa / bóp méo
+            or numbers_missing_from(old, merged)):                # số cũ bị rơi
         return f"{old}\n\n**🔄 Bổ sung {today}:**\n{new}"
     return merged
 

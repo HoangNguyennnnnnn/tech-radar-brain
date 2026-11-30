@@ -5,10 +5,11 @@ aliases:
 source_count: 2
 sources:
 - 2026-06-21_250419413_Mem0_Building_Production-Ready
+- 2026-11-30_arxiv_260512978_Useful_Memories_Become_Faulty_
 status: review
 tags:
 - type/concept
-updated: '2026-09-20'
+updated: '2026-11-30'
 summary: Hệ thống quản lý bộ nhớ thông minh giúp cải thiện hiệu năng LLM thông qua
   tối ưu hóa độ trễ, chi phí token và tích hợp Knowledge Graph.
 ---
@@ -31,7 +32,14 @@ Các đánh giá thực nghiệm cho thấy Mem0 đạt được những cải t
 | **Chi phí Token** | Tiết kiệm hơn **90%** chi phí token so với phương pháp ngữ cảnh đầy đủ |
 
 ## Liên quan
+- [[Vòng designer tiến hoá skill từ ca khó]]
+- [[PagedAttention]]
+- [[Các kiểu hỏng của consolidation bộ nhớ]]
 - [[Memcached]]
 - [[Hệ thống Ngữ cảnh, Truy vấn và Tiện ích Mở rộng trong LLM Wiki]]
 - [[LLM Agents & Frameworks]]
 - [[A-MEM (Agentic Memory)]]
+
+## Cập nhật [2026-11-30]
+
+Đánh giá độc lập (NeurIPS 2026): trong paper *Useful Memories Become Faulty When Continuously Updated by LLMs*, Mem0 là một trong bảy framework bộ nhớ đã công bố (cùng LangMem, ProPlay, ACE, AWM, Letta, Dynamic Cheatsheet) được thử với hai backbone (GPT-5.4-mini, Claude Sonnet 5) trên AppWorld, WebShop, ScienceWorld — và **mọi framework đều tụt khỏi đỉnh lợi ích ở ít nhất một thiết lập** khi bộ nhớ được LLM cập nhật liên tục [Faulty Memories, arXiv 2605.12978](https://arxiv.org/abs/2605.12978). Xem [[Thoái hoá bộ nhớ khi LLM gộp liên tục]] và nguyên tắc chữa ở [[Bộ nhớ ưu tiên episode thô (gated consolidation)]].

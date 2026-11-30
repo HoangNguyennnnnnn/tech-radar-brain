@@ -8,7 +8,7 @@ tags:
 - type/concept
 sources:
 - 2026-09-20_arxiv_230906180_Efficient_Memory_Management_fo
-updated: '2026-10-03'
+updated: '2026-11-30'
 status: draft
 source_count: 1
 ---
@@ -53,6 +53,7 @@ Vì logic tách khỏi vật lý, nhiều chuỗi có thể trỏ CHUNG một kh
 | Prefix dùng chung (LLaMA-13B, WMT16) | **1,67×** với prefix 1 ví dụ (80 token), **3,58×** với 5 ví dụ (341 token) |
 
 ## Liên quan
+- [[Mem0]]
 - [[vLLM]] — hệ thống serving hiện thực thuật toán này (scheduler, preemption, phân tán)
 - [[KV Cache Optimization]] · [[KV Cache Sharing and Disaggregation]] · [[Context Bottleneck]]
 - [[Long-Context Language Model Inference]]

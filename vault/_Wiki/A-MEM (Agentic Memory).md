@@ -11,7 +11,7 @@ sources:
 status: review
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-11-30'
 summary: Hệ thống bộ nhớ tác nhân (AI Agent) tiên tiến giúp LLM tổ chức bộ nhớ linh
   hoạt, đạt hiệu năng vượt trội so với các baseline SOTA hiện có.
 ---
@@ -27,6 +27,8 @@ A-MEM (Agentic Memory) (được biết đến qua bài báo khoa học *A-MEM: 
 Các thí nghiệm thực nghiệm chuyên sâu được tiến hành trên sáu mô hình nền tảng ([[Frontier LLMs]]) khác nhau đã chứng minh rằng A-MEM (Agentic Memory) đạt được những cải tiến vượt trội về hiệu năng so với các phương pháp và mô hình cơ sở tiên tiến hiện có trong việc quản lý và tổ chức [[Long-Term Memory (AI)]] cho các hệ thống [[Agentic RAG]] và [[LLM Agents & Frameworks]].
 
 ## Liên quan
+- [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]
+- [[ARC-AGI Stream]]
 - [[Memcached]]
 - [[Mem0]]
 - [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]]

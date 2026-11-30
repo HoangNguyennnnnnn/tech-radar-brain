@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Kết quả kiểm tra các benchmark CoQA, GPQA và ứng dụng thực tế của kỹ thuật nén ngữ cảnh cho tác nhân và cơ sở tri thức."
-aliases: ["Benchmark Evaluation and Use Cases of Context Compilation"]
+updated: '2026-11-30'
+summary: Kết quả kiểm tra các benchmark CoQA, GPQA và ứng dụng thực tế của kỹ thuật
+  nén ngữ cảnh cho tác nhân và cơ sở tri thức.
+aliases:
+- Benchmark Evaluation and Use Cases of Context Compilation
 ---
 
 # Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh
@@ -15,6 +18,7 @@ aliases: ["Benchmark Evaluation and Use Cases of Context Compilation"]
 Kết quả kiểm tra trên các benchmark CoQA, GPQA cùng các ứng dụng thực tế cho agent cá nhân hóa và [[Knowledge base|cơ sở tri thức]] doanh nghiệp.
 
 ## Liên quan
+- [[Runtime Context Management (agent tìm kiếm dài hơi)]]
 - [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]]
 - [[Đánh giá Thực nghiệm và Điều kiện Chính quy hóa LCC]]
 - [[Latent Context Compilation]]

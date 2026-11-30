@@ -12,7 +12,7 @@ summary: Ghi chép quyết định kiến trúc về việc chọn bộ nhớ ng
 tags:
 - type/concept
 - project/algorithms
-updated: '2026-10-03'
+updated: '2026-11-30'
 ---
 
 # Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)
@@ -75,6 +75,7 @@ Gửi lên LLM mỗi lượt = **[tóm tắt tầng 2] + [verbatim tầng 1] + [
 - **Streaming token:** hiện câu trả lời dần → cảm giác tức thì (cần đổi giao thức bridge sang chunk).
 
 ## Liên quan
+- [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]
 - [[A-MEM (Agentic Memory)]]
 - [[So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA]]
 - [[Mem0]]

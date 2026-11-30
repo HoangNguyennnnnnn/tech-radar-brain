@@ -7413,3 +7413,122 @@ orphan=0 broken=0 stale=240
 
 ## [2026-11-10] repair | ERCF
 khôi phục 14 trang ERCF bị xoá ngoài tool (link gãy từ v2.1/v3/FGI-Net) · frontmatter cho 2 trang ERCF v2 · 2 trang ERCF v3 trong archive/ → status archived, alias 'ERCF v3' chỉ còn ở bản Eye Transplant
+
+## [2026-11-30] query | điểm yếu hệ thống Second Brain còn mở, hướng nâng cấp truy hồi, memory evolution
+
+## [2026-11-30] save | Direct Corpus Interaction (DCI)
+→ [[Direct Corpus Interaction (DCI)]] (created)
+
+## [2026-11-30] save | Coverage và Localization (đánh giá quỹ đạo truy hồi)
+→ [[Coverage và Localization (đánh giá quỹ đạo truy hồi)]] (created)
+
+## [2026-11-30] save | Runtime Context Management (agent tìm kiếm dài hơi)
+→ [[Runtime Context Management (agent tìm kiếm dài hơi)]] (created)
+
+## [2026-11-30] evolve | Runtime Context Management (agent tìm kiếm dài hơi)
+→ nối Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh, Long-Context Language Model Inference, LLM Agent and Tool Integration in LCLM
+
+## [2026-11-30] save | ARC-AGI Stream
+→ [[ARC-AGI Stream]] (created)
+
+## [2026-11-30] evolve | ARC-AGI Stream
+→ nối A-MEM (Agentic Memory)
+
+## [2026-11-30] save | Các kiểu hỏng của consolidation bộ nhớ
+→ [[Các kiểu hỏng của consolidation bộ nhớ]] (created)
+
+## [2026-11-30] evolve | Các kiểu hỏng của consolidation bộ nhớ
+→ nối Mem0, Training-time correction (LLM)
+
+## [2026-11-30] save | Bộ nhớ ưu tiên episode thô (gated consolidation)
+→ [[Bộ nhớ ưu tiên episode thô (gated consolidation)]] (created)
+
+## [2026-11-30] evolve | Bộ nhớ ưu tiên episode thô (gated consolidation)
+→ nối A-MEM (Agentic Memory), Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)
+
+## [2026-11-30] save | Thoái hoá bộ nhớ khi LLM gộp liên tục
+→ [[Thoái hoá bộ nhớ khi LLM gộp liên tục]] (created)
+
+## [2026-11-30] update | Mem0
+→ merged (2 nguồn)
+
+## [2026-11-30] evolve | Mem0
+→ nối PagedAttention
+
+## [2026-11-30] save | Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung)
+→ [[Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung)]] (created)
+
+## [2026-11-30] evolve | Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung)
+→ nối Thoái hoá bộ nhớ khi LLM gộp liên tục, Bộ nhớ ưu tiên episode thô (gated consolidation), Các kiểu hỏng của consolidation bộ nhớ
+
+## [2026-11-30] save | Sửa bộ nhớ khi bằng chứng mâu thuẫn (memory revision)
+→ [[Sửa bộ nhớ khi bằng chứng mâu thuẫn (memory revision)]] (created)
+
+## [2026-11-30] evolve | Sửa bộ nhớ khi bằng chứng mâu thuẫn (memory revision)
+→ nối Thoái hoá bộ nhớ khi LLM gộp liên tục, Các kiểu hỏng của consolidation bộ nhớ
+
+## [2026-11-30] save | EvoMemBench
+→ [[EvoMemBench]] (created)
+
+## [2026-11-30] evolve | EvoMemBench
+→ nối ARC-AGI Stream, Bộ nhớ ưu tiên episode thô (gated consolidation), Các kiểu hỏng của consolidation bộ nhớ
+
+## [2026-11-30] save | Thiết kế scaffold RLM (prompt là biến, đệ quy biểu tượng)
+→ [[Thiết kế scaffold RLM (prompt là biến, đệ quy biểu tượng)]] (created)
+
+## [2026-11-30] evolve | Thiết kế scaffold RLM (prompt là biến, đệ quy biểu tượng)
+→ nối LLM Agents & Frameworks, RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống, Long-Context Language Model Inference
+
+## [2026-11-30] save | Độ phức tạp xử lý ngữ cảnh dài (S-NIAH, OOLONG, OOLONG-Pairs)
+→ [[Độ phức tạp xử lý ngữ cảnh dài (S-NIAH, OOLONG, OOLONG-Pairs)]] (created)
+
+## [2026-11-30] evolve | Độ phức tạp xử lý ngữ cảnh dài (S-NIAH, OOLONG, OOLONG-Pairs)
+→ nối Runtime Context Management (agent tìm kiếm dài hơi), Prompt Bloat, Lost in the Middle Problem
+
+## [2026-11-30] save | Recursive Language Models (RLM)
+→ [[Recursive Language Models (RLM)]] (created)
+
+## [2026-11-30] evolve | Recursive Language Models (RLM)
+→ nối RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống, Frontier LLMs
+
+## [2026-11-30] save | Memory skill (kỹ năng bộ nhớ)
+→ [[Memory skill (kỹ năng bộ nhớ)]] (created)
+
+## [2026-11-30] evolve | Memory skill (kỹ năng bộ nhớ)
+→ nối Thoái hoá bộ nhớ khi LLM gộp liên tục, EvoMemBench, Các kiểu hỏng của consolidation bộ nhớ
+
+## [2026-11-30] save | Vòng designer tiến hoá skill từ ca khó
+→ [[Vòng designer tiến hoá skill từ ca khó]] (created)
+
+## [2026-11-30] evolve | Vòng designer tiến hoá skill từ ca khó
+→ nối Mem0
+
+## [2026-11-30] save | MemSkill
+→ [[MemSkill]] (created)
+
+## [2026-11-30] evolve | MemSkill
+→ nối Thoái hoá bộ nhớ khi LLM gộp liên tục, Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung), Các kiểu hỏng của consolidation bộ nhớ
+
+## [2026-11-30] save | Decoupling before aggregation (tách bằng chứng trước, gộp nhóm sau)
+→ [[Decoupling before aggregation (tách bằng chứng trước, gộp nhóm sau)]] (created)
+
+## [2026-11-30] evolve | Decoupling before aggregation (tách bằng chứng trước, gộp nhóm sau)
+→ nối Bộ nhớ ưu tiên episode thô (gated consolidation), Thoái hoá bộ nhớ khi LLM gộp liên tục, MemSkill
+
+## [2026-11-30] save | Mở rộng ngữ cảnh theo mức giảm bất định (truy hồi 2 giai đoạn)
+→ [[Mở rộng ngữ cảnh theo mức giảm bất định (truy hồi 2 giai đoạn)]] (created)
+
+## [2026-11-30] evolve | Mở rộng ngữ cảnh theo mức giảm bất định (truy hồi 2 giai đoạn)
+→ nối MemSkill, Thoái hoá bộ nhớ khi LLM gộp liên tục, Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung)
+
+## [2026-11-30] save | xMemory
+→ [[xMemory]] (created)
+
+## [2026-11-30] evolve | xMemory
+→ nối MemSkill, Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung), Memory skill (kỹ năng bộ nhớ)
+
+## [2026-11-30] update | Long-Term Memory (AI)
+→ merged (5 nguồn)
+
+## [2026-11-30] evolve | Long-Term Memory (AI)
+→ nối Parahippocampal Regions (HippoRAG), Neocortex (HippoRAG)

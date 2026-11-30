@@ -5195,3 +5195,5 @@ orphan=0 broken=0 stale=0
 ## [2026-11-30] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
 ## [2026-10-03] lint | 1537 trang
 orphan=0 broken=0 stale=0
+
+## [2026-11-30] query | NeurIPS 2026 paper nổi bật agent memory, retrieval, knowledge base, LLM wiki

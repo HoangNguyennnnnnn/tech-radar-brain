@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
+sources:
+- 2026-06-21_SOTA_RAG_Variants_Overview
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Vấn đề phát sinh khi prompt trở nên quá dài và phức tạp do chứa quá nhiều công cụ, ngữ cảnh hoặc lịch sử hội thoại, gây giảm hiệu suất LLM."
+updated: '2026-11-30'
+summary: Vấn đề phát sinh khi prompt trở nên quá dài và phức tạp do chứa quá nhiều
+  công cụ, ngữ cảnh hoặc lịch sử hội thoại, gây giảm hiệu suất LLM.
 aliases: []
 ---
 
@@ -34,6 +36,7 @@ Các hướng nghiên cứu như [[RAG-MCP]] đang tìm cách giải quyết Pro
 Giải quyết Prompt Bloat là rất quan trọng để xây dựng các hệ thống [[Large Language Model]] và [[Retrieval Augmented Generation]] có khả năng mở rộng và hiệu quả trong các ứng dụng thực tế.
 
 ## Liên quan
+- [[Độ phức tạp xử lý ngữ cảnh dài (S-NIAH, OOLONG, OOLONG-Pairs)]]
 - [[Long-Context Language Model Inference]]
 - [[LangChain]]
 - [[Frontier LLMs]]

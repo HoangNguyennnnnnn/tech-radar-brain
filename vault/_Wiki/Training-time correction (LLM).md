@@ -1,12 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_230911495_ChainOfVerification"]
+sources:
+- 2026-07-23_230911495_ChainOfVerification
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Nhóm các phương pháp điều chỉnh hoặc huấn luyện lại mô hình để giảm thiểu hallucination và cải thiện độ chính xác của LLM."
+updated: '2026-11-30'
+summary: Nhóm các phương pháp điều chỉnh hoặc huấn luyện lại mô hình để giảm thiểu
+  hallucination và cải thiện độ chính xác của LLM.
 aliases: []
 ---
 
@@ -25,6 +27,7 @@ Sửa lỗi trong quá trình huấn luyện khác với [[Generation-time corre
 Mặc dù các phương pháp này có thể cải thiện đáng kể hiệu suất, chúng thường đòi hỏi tài nguyên tính toán lớn và dữ liệu huấn luyện đặc biệt để đạt được hiệu quả tối ưu.
 
 ## Liên quan
+- [[Các kiểu hỏng của consolidation bộ nhớ]]
 - [[Nén mô hình ngôn ngữ lớn]]
 - [[Huấn luyện tiền liên tục (Continual Pre-training)]]
 - [[LLMLingua]]

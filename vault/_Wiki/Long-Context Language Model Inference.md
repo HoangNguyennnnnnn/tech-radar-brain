@@ -6,7 +6,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-09-20'
+updated: '2026-11-30'
 summary: Quá trình thực thi LLM với ngữ cảnh dài, đối mặt với thách thức về KV Cache
   và vấn đề Lost in the Middle.
 aliases:
@@ -30,6 +30,8 @@ Long-Context Language Model Inference là quá trình chạy các [[Large Langua
 Các giải pháp này nhằm mục đích cải thiện hiệu quả và khả năng của [[Large Language Model]]s trong việc xử lý các ngữ cảnh dài, vượt qua các hạn chế của [[Full-context KV cache inference]].
 
 ## Liên quan
+- [[Thiết kế scaffold RLM (prompt là biến, đệ quy biểu tượng)]]
+- [[Runtime Context Management (agent tìm kiếm dài hơi)]]
 - [[PagedAttention]]
 - [[Embedding Cache]]
 - [[Prompt engineering]]

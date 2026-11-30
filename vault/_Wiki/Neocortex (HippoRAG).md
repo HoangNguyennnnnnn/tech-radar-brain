@@ -1,13 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_240514831_HippoRAG"]
+sources:
+- 2026-07-23_240514831_HippoRAG
 status: draft
 summary: Thành phần trong HippoRAG mô phỏng Neocortex, sử dụng LLM để trích xuất thực
   thể và chuyển đổi corpus thành Knowledge Graph không schema.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-11-30'
 aliases: []
 ---
 
@@ -23,6 +24,7 @@ Trong kiến trúc [[Hippocampus (HippoRAG)|HippoRAG]], Neocortex (HippoRAG) là
 Tóm lại, Neocortex (HippoRAG) là bộ phận "nhận thức" của HippoRAG, chịu trách nhiệm hiểu và xử lý thông tin từ thế giới bên ngoài (corpus và truy vấn) để chuẩn bị cho việc lưu trữ và truy xuất bộ nhớ.
 
 ## Liên quan
+- [[Long-Term Memory (AI)]]
 - [[Hippocampus (HippoRAG)]]
 - [[Thuật toán — Graph Boost (PPR)]]
 - [[GraphRAG]]

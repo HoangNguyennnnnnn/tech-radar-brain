@@ -1,13 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_240514831_HippoRAG"]
+sources:
+- 2026-07-23_240514831_HippoRAG
 status: draft
 summary: Thành phần trong kiến trúc HippoRAG mô phỏng chức năng định tuyến và liên
   kết thông tin giữa Neocortex và Hippocampus.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-11-30'
 aliases: []
 ---
 
@@ -24,6 +25,7 @@ Trong kiến trúc [[Hippocampus (HippoRAG)|HippoRAG]], Parahippocampal Regions 
 Tóm lại, Parahippocampal Regions (HippoRAG) đảm bảo luồng thông tin hiệu quả và chính xác giữa các thành phần "vỏ não" và "hải mã" của HippoRAG, cho phép tích hợp và truy xuất kiến thức một cách mạch lạc.
 
 ## Liên quan
+- [[Long-Term Memory (AI)]]
 - [[Đánh giá và Phân tích Thực nghiệm của HippoRAG]]
 - [[Personalized PageRank (PPR)]]
 - [[Thuật toán — Graph Boost (PPR)]]

@@ -1,13 +1,14 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-06-21_SOTA_RAG_Variants_Overview"]
+sources:
+- 2026-06-21_SOTA_RAG_Variants_Overview
 status: draft
 summary: Các Large Language Model tiên tiến nhất với quy mô, hiệu suất và khả năng
   suy luận vượt trội, đại diện cho ranh giới công nghệ hiện tại.
 tags:
 - type/concept
-type: concept
-updated: '2026-09-18'
+updated: '2026-11-30'
 aliases: []
 ---
 
@@ -32,6 +33,7 @@ Trong các biến thể [[Retrieval Augmented Generation]] (RAG) tiên tiến nh
 Sự phát triển của Frontier LLMs liên tục thúc đẩy giới hạn của Trí tuệ Nhân tạo và mở ra những khả năng mới cho các hệ thống như RAG.
 
 ## Liên quan
+- [[Recursive Language Models (RLM)]]
 - [[Hallucination (LLM)]]
 - [[Prompt engineering]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]

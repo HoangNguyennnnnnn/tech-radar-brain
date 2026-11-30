@@ -1,14 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260507068_WiCER"]
+sources:
+- 2026-07-23_260507068_WiCER
 status: draft
 summary: Hiện tượng LLM khó truy xuất thông tin quan trọng nằm ở giữa ngữ cảnh dài,
   thường chỉ chú ý đến phần đầu hoặc cuối.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-aliases: ["Lost in the Middle"]
+updated: '2026-11-30'
+aliases:
+- Lost in the Middle
 ---
 
 # Lost in the Middle Problem
@@ -28,6 +30,7 @@ Lost in the Middle Problem có thể kết hợp với [[Attention Dilution]] đ
 **Liên quan:** [[Cache-Augmented Generation (CAG)]], [[Full-context KV cache inference]], [[Large Language Model]], [[Attention Dilution]].
 
 ## Liên quan
+- [[Độ phức tạp xử lý ngữ cảnh dài (S-NIAH, OOLONG, OOLONG-Pairs)]]
 - [[Latent Context Compilation]]
 - [[Hallucination (LLM)]]
 - [[Compilation Gap]]

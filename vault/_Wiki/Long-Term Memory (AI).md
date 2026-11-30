@@ -1,14 +1,20 @@
 ---
-source_count: 1
-sources: ["2026-07-23_240514831_HippoRAG"]
+type: concept
+source_count: 5
+sources:
+- 2026-07-23_240514831_HippoRAG
+- 2026-11-30_arxiv_260512978_Useful_Memories_Become_Faulty_
+- 2026-11-30_arxiv_260518421_EvoMemBench_Benchmarking_Agent
+- 2026-11-30_arxiv_260202474_MemSkill_Learning_and_Evolving
+- 2026-11-30_arxiv_260202007_Beyond_RAG_for_Agent_Memory_Re
 status: draft
 summary: Khái niệm mô phỏng khả năng lưu trữ và tích hợp kiến thức dài hạn của con
   người trong AI, bao gồm các framework như HippoRAG.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-aliases: ["Long-Term Memory in AI"]
+updated: '2026-11-30'
+aliases:
+- Long-Term Memory in AI
 ---
 
 # Long-Term Memory (AI)
@@ -26,9 +32,19 @@ Long-Term Memory (AI) là một khái niệm trong lĩnh vực AI nhằm mô ph�
 Mục tiêu cuối cùng của việc phát triển Long-Term Memory (AI) là cho phép các hệ thống AI duy trì một kho kiến thức khổng lồ, liên tục cập nhật, làm nền tảng cho khả năng suy luận và ra quyết định của chúng, tương tự như con người.
 
 ## Liên quan
+- [[Neocortex (HippoRAG)]]
+- [[Parahippocampal Regions (HippoRAG)]]
 - [[Forgetting curve]]
 - [[LLM Wiki Pattern by Andrej Karpathy]]
 - [[KV Cache]]
 - [[Multimodal AI]]
 - [[A-MEM (Agentic Memory)]]
 - [[Mem0]]
+
+## Cập nhật [2026-11-30]
+
+**Nghiên cứu NeurIPS 2026 về bộ nhớ dài hạn của agent** (đã nạp 2026-11-30):
+- [[Thoái hoá bộ nhớ khi LLM gộp liên tục]] — bộ nhớ dạng bài học do LLM viết lại liên tục tăng rồi tụt, có khi dưới mức không nhớ gì; chữa bằng [[Bộ nhớ ưu tiên episode thô (gated consolidation)]] [Faulty Memories, arXiv 2605.12978](https://arxiv.org/abs/2605.12978).
+- [[EvoMemBench]] — so 15 phương pháp bộ nhớ với baseline ngữ cảnh dài; baseline ngữ cảnh dài vẫn rất mạnh, phương pháp bộ nhớ giữ tốt nhưng sửa kém ([[Sửa bộ nhớ khi bằng chứng mâu thuẫn (memory revision)]]) [EvoMemBench, arXiv 2605.18421](https://arxiv.org/abs/2605.18421).
+- [[MemSkill]] — thao tác bộ nhớ thành kỹ năng học được, tiến hoá từ ca khó [MemSkill, arXiv 2602.02474](https://arxiv.org/abs/2602.02474).
+- [[xMemory]] — tách bằng chứng trước khi gộp nhóm, truy hồi từ trên xuống, chỉ mở văn bản gốc khi giảm bất định [xMemory, arXiv 2602.02007](https://arxiv.org/abs/2602.02007).

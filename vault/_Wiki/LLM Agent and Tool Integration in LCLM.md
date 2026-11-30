@@ -1,15 +1,16 @@
 ---
+type: concept
 aliases:
 - LCLM Agent Integration
 source_count: 1
-sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
+sources:
+- 2026-07-23_260609659_LCLM-ContextCompression
 status: draft
 summary: Cơ chế tích hợp Agent và công cụ EXPAND trong LCLM để truy xuất văn bản gốc,
   giúp cải thiện độ chính xác khi xử lý ngữ cảnh nén.
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
+updated: '2026-11-30'
 ---
 
 # LLM Agent and Tool Integration in LCLM
@@ -25,6 +26,7 @@ Tại mỗi lượt suy luận, agent có thể gọi công cụ dạng `EXPAND(
 - Ngữ cảnh $16\text{k}$: Điểm trung bình đạt $89.91$ với mức tăng delta agent là $+19.74$.
 
 ## Liên quan
+- [[Runtime Context Management (agent tìm kiếm dài hơi)]]
 - [[Semantic Search]]
 - [[Prompt engineering]]
 - [[Large Language Model]]

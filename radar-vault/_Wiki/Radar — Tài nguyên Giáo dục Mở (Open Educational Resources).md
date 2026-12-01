@@ -4,7 +4,7 @@ aliases:
 - PDF Textbook
 - Open Education
 source_count: 1
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -22,7 +22,7 @@ updated: '2026-11-30'
 
 ## Điểm chính
 
-- mini-swe-agent cô đọng logic AI coding agent vào khoảng 100 dòng mã Python nhưng đạt điểm số >74% trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] SWE-bench verified.
+- mini-swe-agent cô đọng logic [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] vào khoảng 100 dòng mã Python nhưng đạt điểm số >74% trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] SWE-bench verified.
 - CC-Switch CLI hỗ trợ quản lý và chuyển đổi qua lại giữa nhiều môi trường AI CLI (Claude Code, Codex, Gemini, OpenCode...).
 - Claude Code Game Studios biến một phiên làm việc Claude Code thành studio game với 49 agent chuyên biệt và 74 kỹ năng phân cấp theo cấu trúc công ty.
 - PR Agent là công cụ mã nguồn mở kiểm duyệt mã nguồn (PR reviewer) tự động tích hợp với GitHub, GitLab, Bitbucket.

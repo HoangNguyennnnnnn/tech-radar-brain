@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - stable-diffusion.cpp
 - Spirula Studio
@@ -7,12 +6,13 @@ aliases:
 - MinerU
 - json-render
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-01'
 ---
 

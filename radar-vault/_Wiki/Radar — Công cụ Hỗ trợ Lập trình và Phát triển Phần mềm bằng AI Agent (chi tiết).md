@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-08-22'
+updated: '2026-12-01'
 ---
 
 # Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-08-22'
 - [[2026-08-13_radar_embabelembabel-agent|embabel/embabel-agent]] · [link](https://github.com/embabel/embabel-agent)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
 - [[Radar — Công cụ Lập trình tích hợp AI và Môi trường Phát triển]]

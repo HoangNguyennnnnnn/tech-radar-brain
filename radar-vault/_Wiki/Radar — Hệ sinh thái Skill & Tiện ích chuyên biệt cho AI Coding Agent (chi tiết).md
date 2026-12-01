@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-25
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-12-01'
 status: draft
 source_count: 8
 ---
@@ -29,3 +33,6 @@ Khái niệm "Skill" đang biến các AI coding agent từ trợ lý lập trì
 - [[2026-11-01_radar_exposkills|expo/skills]] · [link](https://github.com/expo/skills)
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
+
+## Liên quan
+- [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]

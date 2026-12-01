@@ -7,7 +7,7 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: '2026-11-26'
+updated: '2026-12-01'
 ---
 
 # Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng — Chi tiết
@@ -27,7 +27,7 @@ Các dự án mã nguồn mở phục vụ hạ tầng, tiện ích máy tính v
 - **Trình duyệt & Giải trí:** Ardia mang lại trải nghiệm trình duyệt Chromium trên Mac với thanh bên tương tự Arc Browser và tích hợp sẵn chặn quảng cáo uBlock Origin. BongoCat cung cấp thú cưng Live2D tương tác trên màn hình desktop tương thích Windows và macOS. CS2-Bot-Improver là plugin nâng cao trí tuệ nhân tạo (ngắm, di chuyển, chiến thuật) cho bot trong game [[Radar — Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game|Counter-Strike 2]].
 
 **Tuân thủ quy định & Tự động hóa:**
-- **App Store Compliance Playbook:** Cung cấp cơ sở dữ liệu gồm 117 dạng mẫu từ chối ứng dụng phổ biến trên App Store và [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|Google Play]], tích hợp công cụ quét tự động và kiểm tra các đạo luật pháp lý (EU AI Act, DSA, COPPA).
+- **[[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|App Store Compliance Playbook]]:** Cung cấp cơ sở dữ liệu gồm 117 dạng mẫu từ chối ứng dụng phổ biến trên App Store và [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|Google Play]], tích hợp công cụ quét tự động và kiểm tra các đạo luật pháp lý (EU AI Act, DSA, COPPA).
 - **Microsoft Rewards Script:** Kịch bản tự động hóa viết bằng TypeScript và Playwright giúp thực hiện các tác vụ tìm kiếm, điểm danh và nhận điểm thưởng hàng ngày trên hệ thống Microsoft Rewards.
 
 ## Nguồn (11)
@@ -44,5 +44,6 @@ Các dự án mã nguồn mở phục vụ hạ tầng, tiện ích máy tính v
 - [[2026-10-27_radar_ayangwebBongoCat|ayangweb/BongoCat]] · [link](https://github.com/ayangweb/BongoCat)
 
 ## Liên quan
+- [[Radar — Hạ tầng, Mạng & Bảo mật]]
 - [[Radar — Hạ tầng kỹ thuật, Mạng & Hiệu năng]]
 - [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm]]

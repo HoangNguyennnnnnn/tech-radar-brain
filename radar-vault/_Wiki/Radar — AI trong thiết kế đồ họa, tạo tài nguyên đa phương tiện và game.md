@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Huashu Design
 - FreeVideo
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-28'
+updated: '2026-12-01'
 ---
 
 # AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game
@@ -44,6 +44,7 @@ updated: '2026-11-28'
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
 
 ## Liên quan
+- [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]]
 - [[Radar — Công cụ AI tạo nội dung & Đồ họa]]
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]

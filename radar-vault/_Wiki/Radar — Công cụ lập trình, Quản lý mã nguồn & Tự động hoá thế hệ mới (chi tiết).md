@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 9
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-08-30
+updated: '2026-12-01'
 ---
 
 # Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới — Chi tiết
@@ -37,3 +37,6 @@ updated: 2026-08-30
 - [[2026-08-28_radar_htdtgodogen|htdt/godogen]] · [link](https://github.com/htdt/godogen)
 - [[2026-08-28_radar_googleworkspacecli|googleworkspace/cli]] · [link](https://github.com/googleworkspace/cli)
 - [[2026-08-28_radar_ajeetdsouzazoxide|ajeetdsouza/zoxide]] · [link](https://github.com/ajeetdsouza/zoxide)
+
+## Liên quan
+- [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]

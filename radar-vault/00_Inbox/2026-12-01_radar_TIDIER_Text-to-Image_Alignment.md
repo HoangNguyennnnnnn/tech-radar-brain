@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-01
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2611.35485
+published: "Tue, 01 Dec 2026 00:00:00 -0500"
+---
+
+# TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair
+
+> Nguồn: https://arxiv.org/abs/2611.35485 · 📅 Tue, 01 Dec 2026 00:00:00 -0500
+
+arXiv:2611.35485v1 Announce Type: new 
+Abstract: Text-to-Image diffusion models are widely deployed but remain unsafe, generating hateful stereotypes, demographic bias, and dehumanizingcompositions under both adversarial and benign prompts. Existing safety methods rely on endpoint filtering or global trajectory steering overunstructured signals, leading to over-censorship, poor generalization, and failure on compositional harms. We instead introduce the Semantic Safety Margin (SSM), a structured similarity constraint over a Multimodal Knowledge Graph (MMKG) encoding harmful concepts, benign counterparts, and contextual relations. Building on this, we propose TIDIER, atraining-free framework with dual-space alignment: prompt-space repair and trajectory-space intervention. Open-World Concept Inference (OWCI) detects novel harmful semantics and proposes them for human-reviewed graphexpansion. Across four benchmarks (Detonate, I2P, T2I-Safety,T2I-RiskyPrompt), TIDIER reduces prompt-level toxicity by 65% and image toxicity by up to 64% while achieving a 9-10% relative gain in CLIP score.

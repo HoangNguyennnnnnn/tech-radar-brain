@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Firecrawl
 - LLM Wiki
@@ -9,12 +8,13 @@ aliases:
 - User Scanner
 - OSINT
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-01'
 ---
 

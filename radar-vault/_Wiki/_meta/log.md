@@ -5197,3 +5197,26 @@ orphan=0 broken=0 stale=0
 orphan=0 broken=0 stale=0
 
 ## [2026-11-30] query | NeurIPS 2026 paper nổi bật agent memory, retrieval, knowledge base, LLM wiki
+
+## [2026-12-01] radar | 5 note
+→ mode=llm · 2 cập nhật · 14 archived
+
+## [2026-12-01] evolve | Radar — Hệ sinh thái AI Agent & Công cụ điều phối
+→ nối Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems & (chi tiết)
+
+## [2026-12-01] evolve | Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình
+→ nối Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent (chi tiết), Radar — Hệ sinh thái Skill & Tiện ích chuyên biệt cho AI Coding Agent (chi tiết), Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới (chi tiết)
+
+## [2026-12-01] evolve | Radar — Công cụ sáng tạo nội dung & Đồ họa AI
+→ nối Radar — Công cụ AI tạo nội dung & Đồ họa, Radar — Công cụ AI tạo nội dung & Đồ họa (chi tiết), Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game
+
+## [2026-12-01] evolve | Radar — Hạ tầng, Mạng & Bảo mật
+→ nối Radar — Hạ tầng kỹ thuật, Mạng & Hiệu năng, Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp, Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng (chi tiết)
+
+## [2026-12-01] evolve | Radar — Nghiên cứu & Phát triển mô hình AI
+→ nối Radar — Công cụ phát triển & Tối ưu hóa AI, Radar — Công cụ phát triển & Tối ưu hóa AI (chi tiết), Radar — Hạ tầng AI & Tối ưu hóa hiệu năng
+
+## [2026-12-01] link | 13 link / 11 trang
+→ cascade T0/T1 · 1244 gray
+
+## [2026-12-01] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

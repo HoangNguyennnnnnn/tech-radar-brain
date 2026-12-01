@@ -24,7 +24,7 @@ updated: 2026-11-30
 
 - **CC-Switch CLI**: 
   - Công cụ đơn giản hóa việc quản lý cấu hình các CLI lập trình trên máy cá nhân thông qua giao diện TUI/CLI.
-  - Cho phép chuyển đổi nhanh chóng giữa các nhà cung cấp dịch vụ API và [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] bao gồm: Claude Code, Codex, Gemini CLI, OpenCode, Hermes, OpenClaw.
+  - Cho phép chuyển đổi nhanh chóng giữa các nhà cung cấp dịch vụ API và [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] bao gồm: Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, OpenCode, Hermes, OpenClaw.
   - Tương thích hoàn toàn với tính năng đồng bộ WebDAV, hỗ trợ giữ nguyên cấu hình làm việc đồng nhất trên nhiều thiết bị khác nhau.
 
 ## Nguồn (2)

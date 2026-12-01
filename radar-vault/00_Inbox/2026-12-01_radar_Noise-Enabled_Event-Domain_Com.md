@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-01
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2611.35442
+published: "Tue, 01 Dec 2026 00:00:00 -0500"
+---
+
+# Noise-Enabled Event-Domain Computing for Memristive Neural Hardware
+
+> Nguồn: https://arxiv.org/abs/2611.35442 · 📅 Tue, 01 Dec 2026 00:00:00 -0500
+
+arXiv:2611.35442v1 Announce Type: new 
+Abstract: Memristive crossbars perform vector-matrix multiplication efficiently in analog form, but the circuits surrounding the array offset much of this advantage. Here we use device noise to generate neuronal responses directly as stochastic binary events. Noisy comparison of array readout branches produces probabilistic firing events whose firing probability defines a smooth nonlinear response, and noisy competition among channels produces mutually exclusive selection events whose frequencies follow a Softmax-like distribution. Because the response curves are set by noise statistics and thresholds, no explicit activation-function evaluation is required. Finite-observation gradient gates and two-sample selection estimators connect both event types to backpropagation. On CIFAR-10 with PreActResNet-18, a network trained and inferred entirely with these events reaches 92.67% accuracy under 50-vote inference, within 0.20 percentage points of the 92.87% high-precision reference. With a numerical memristor model, device-aware training remains effective under bounded, discrete, nonlinear conductance updates, and limited endurances. Competitive selection events support base training and supervised fine-tuning of a 12-layer Transformer. These results establish device noise as a resource for neural computation and learning, removing reliance on multibit conversion and explicit activation-function evaluation at the array interface.

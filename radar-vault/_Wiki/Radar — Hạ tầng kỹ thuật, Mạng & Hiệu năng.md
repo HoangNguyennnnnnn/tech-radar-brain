@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - deck.gl
 - Perspective
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-11-26'
+updated: '2026-12-01'
 ---
 
 # Hạ tầng kỹ thuật, Mạng & Hiệu năng
@@ -51,6 +51,7 @@ updated: '2026-11-26'
 - [[2026-11-01_radar_infosave2007aivpn|infosave2007/aivpn]] · [link](https://github.com/infosave2007/aivpn)
 
 ## Liên quan
+- [[Radar — Hạ tầng, Mạng & Bảo mật]]
 - [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm (chi tiết)]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng (chi tiết)]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]

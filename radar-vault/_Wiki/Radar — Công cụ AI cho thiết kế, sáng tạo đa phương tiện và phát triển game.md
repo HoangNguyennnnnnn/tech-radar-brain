@@ -26,7 +26,7 @@ updated: '2026-11-30'
 
 - FreeVideo cho phép tạo video bằng mô hình MiniMax H3 trực tiếp trên phần cứng cá nhân chỉ từ 8GB VRAM và 16GB RAM.
 - Doop là nền tảng canvas thiết kế mã nguồn mở hỗ trợ tương tác thời gian thực giữa con người và [[AI Agent]] qua MCP.
-- Scenario Skills cung cấp bộ kỹ năng giúp AI agent kết nối với MCP hoặc trực tiếp điều khiển các phần mềm 3D/Game Engine (Blender, Maya, Unreal Engine, Unity).
+- Scenario Skills cung cấp bộ kỹ năng giúp [[AI Agent]] kết nối với MCP hoặc trực tiếp điều khiển các phần mềm 3D/Game Engine (Blender, Maya, Unreal Engine, Unity).
 - Agent Sprite Forge, Higgsfield AI và Huashu Design mở rộng năng lực tạo sprite 2D, dàn trang HTML-native, thiết kế PPTX, và sản xuất video quảng cáo cho Agent.
 - Concat là ứng dụng chỉnh sửa video mã nguồn mở chạy cục bộ dựa trên engine Rust và GPU compositor, thay thế cho CapCut.
 

@@ -1,5 +1,10 @@
 ---
 type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
 aliases:
 - CrewAI
 - OpenBot
@@ -11,26 +16,20 @@ aliases:
 - AgentScope
 - SWE-agent
 - Multi-agent
-source_count: 32
+updated: '2026-12-01'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-updated: '2026-11-29'
+source_count: 32
 ---
 
 # Hệ sinh thái AI Agent & Công cụ điều phối
 
-> 📄 Thông tin · 32 nguồn · 🗓 🔄 Cập nhật 2026-11-26
+> 📄 Thông tin · 32 nguồn · 🗓 🔄 Cập nhật 2026-12-01
 
 ## Điểm chính
 
-- Xu hướng phát triển các "studio" hoặc "đội ngũ" [[AI Agent]] chuyên biệt thay vì một chatbot đơn lẻ.
-- Các công cụ điều phối (orchestrator) cho phép kết nối nhiều CLI agent (Claude Code, Codex, Kiro, v.v.) để thực hiện tác vụ phức tạp.
-- Tập trung vào tính bền bỉ (persistence), khả năng tự học và chia sẻ ngữ cảnh giữa các agent.
-- Các dự án như `HarnessRouter` và `CLI Agent Orchestrator` chuẩn hóa giao thức kết nối giữa các harness khác nhau.
+- Xu hướng chuyển dịch từ các agent đơn lẻ sang hệ thống đa agent (multi-agent) có khả năng phối hợp, phân cấp và ủy quyền nhiệm vụ.
+- Các công cụ điều phối (orchestrator) cho phép kết nối nhiều CLI agent (Claude Code, Codex, v.v.) vào một luồng công việc thống nhất.
+- Tập trung vào tính bền bỉ (persistence), khả năng tự học và quản lý tác vụ theo thời gian thực thay vì chỉ phản hồi một lần.
 
 ## Chi tiết
 
@@ -40,15 +39,15 @@ updated: '2026-11-29'
 - [[2026-11-21_radar_phone-harnessphone-harness|phone-harness/phone-harness]] · [link](https://github.com/phone-harness/phone-harness)
 - [[2026-11-21_radar_awslabscli-agent-orchestrator|awslabs/cli-agent-orchestrator]] · [link](https://github.com/awslabs/cli-agent-orchestrator)
 - [[2026-11-21_radar_agentscope-aiagentscope|agentscope-ai/agentscope]] · [link](https://github.com/agentscope-ai/agentscope)
-- [[2026-11-21_radar_SaladDaycc-switch-cli|SaladDay/cc-switch-cli]] · [link](https://github.com/SaladDay/cc-switch-cli)
 - [[2026-11-21_radar_SWE-agentmini-swe-agent|SWE-agent/mini-swe-agent]] · [link](https://github.com/SWE-agent/mini-swe-agent)
-- [[2026-11-02_radar_DonchitosClaude-Code-Game-Stud|Donchitos/Claude-Code-Game-Studios]] · [link](https://github.com/Donchitos/Claude-Code-Game-Studios)
 - [[2026-11-02_radar_Orkas-AIOrkas|Orkas-AI/Orkas]] · [link](https://github.com/Orkas-AI/Orkas)
-- [[2026-11-01_radar_milind-soniOpenMausBot|milind-soni/OpenMausBot]] · [link](https://github.com/milind-soni/OpenMausBot)
 - [[2026-11-01_radar_kirodotdevKiroCrew|kirodotdev/KiroCrew]] · [link](https://github.com/kirodotdev/KiroCrew)
 - [[2026-10-28_radar_nicobailonpi-subagents|nicobailon/pi-subagents]] · [link](https://github.com/nicobailon/pi-subagents)
 - [[2026-10-28_radar_HarnessRouterharnessrouter|HarnessRouter/harnessrouter]] · [link](https://github.com/HarnessRouter/harnessrouter)
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
+- [[2026-11-21_radar_SaladDaycc-switch-cli|SaladDay/cc-switch-cli]] · [link](https://github.com/SaladDay/cc-switch-cli)
+- [[2026-11-02_radar_DonchitosClaude-Code-Game-Stud|Donchitos/Claude-Code-Game-Studios]] · [link](https://github.com/Donchitos/Claude-Code-Game-Studios)
+- [[2026-11-01_radar_milind-soniOpenMausBot|milind-soni/OpenMausBot]] · [link](https://github.com/milind-soni/OpenMausBot)
 - [[2026-11-21_radar_google-researchpaper-orchestra|google-research/paper-orchestra]] · [link](https://github.com/google-research/paper-orchestra)
 - [[2026-11-21_radar_elementalsoulsClaude-BugHunter|elementalsouls/Claude-BugHunter]] · [link](https://github.com/elementalsouls/Claude-BugHunter)
 - [[2026-11-04_radar_vercel-labsagent-desktop|vercel-labs/agent-desktop]] · [link](https://github.com/vercel-labs/agent-desktop)
@@ -71,8 +70,4 @@ updated: '2026-11-29'
 - [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
 
 ## Liên quan
-- [[Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình]]
-- [[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]]
-- [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]
-- [[Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems & (chi tiết)]]

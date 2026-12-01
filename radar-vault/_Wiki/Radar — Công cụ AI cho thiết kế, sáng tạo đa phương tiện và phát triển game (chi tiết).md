@@ -28,7 +28,7 @@ Lĩnh vực sáng tạo nội dung đa phương tiện chứng kiến sự tích
   - **Huashu Design 3.0:** Cho phép [[AI Agent]] thiết kế giao diện web, tạo prototype ứng dụng (có thể chỉnh sửa), bài trình diễn PPTX (chỉnh sửa được) hay infographic chuẩn thương hiệu chỉ từ một câu lệnh prompt duy nhất, tích hợp bộ kiểm tra thiết kế và thư viện 84 phong cách.
 
 - **Bộ kỹ năng chuyên dụng (Agent Skills):**
-  - **[[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game|Scenario Skills]]:** Cung cấp kỹ năng chuyên biệt tạo tài sản game 2D/3D cho AI Agent; kết nối agent với hệ thống MCP của Scenario và các phần mềm đồ họa DCC (Blender, Maya, ZBrush, Unreal Engine), hỗ trợ hệ thống tạo texture và mô hình 3D.
+  - **[[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game|Scenario Skills]]:** Cung cấp kỹ năng chuyên biệt tạo tài sản game 2D/3D cho [[AI Agent]]; kết nối agent với hệ thống MCP của Scenario và các phần mềm đồ họa DCC (Blender, Maya, ZBrush, Unreal Engine), hỗ trợ hệ thống tạo texture và mô hình 3D.
   - **Higgsfield AI Skills:** Mang lại khả năng tạo video/hình ảnh qua 30+ mô hình sinh tự động, tích hợp công cụ Marketing Studio và Virality Predictor để dự đoán xu hướng vi-rút và đánh giá khả năng lan truyền của video.
 
 ## Nguồn (7)

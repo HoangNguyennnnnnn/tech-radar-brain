@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 8
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-11-26
+updated: '2026-12-01'
 ---
 
 # Công cụ AI tạo nội dung & Đồ họa — Chi tiết
@@ -27,3 +27,6 @@ Các dự án này tập trung vào việc đưa khả năng sáng tạo chuyên
 - [[2026-11-03_radar_andreavolpatospektrafilm|andreavolpato/spektrafilm]] · [link](https://github.com/andreavolpato/spektrafilm)
 - [[2026-11-02_radar_0x0funkyagent-sprite-forge|0x0funky/agent-sprite-forge]] · [link](https://github.com/0x0funky/agent-sprite-forge)
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
+
+## Liên quan
+- [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]]

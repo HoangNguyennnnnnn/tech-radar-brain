@@ -1,28 +1,31 @@
-# Nightly Dreaming — 2026-11-30
+# Nightly Dreaming — 2026-12-01
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
 
 Liên kết yếu (giống nhau nhưng CHƯA nối) — 15:
+    - [[ERCF v2.1 — Self-Localized Geometry-Conditioned Gaze Refinement]] ↔ [[ERCF v3 — Foundation-backed Self-Localized Gaze Refinement]]  (sim 0.841)
     - [[Huấn luyện và Quy trình Đào tạo LCLM]] ↔ [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]  (sim 0.822)
+    - [[ERCF v2 — Planning Report]] ↔ [[ERCF — Fusion, gaze head, hàm mất mát và metric]]  (sim 0.817)
+    - [[ERCF v2.1 — Self-Localized Geometry-Conditioned Gaze Refinement]] ↔ [[ERCF — Kế hoạch cải tiến và lộ trình]]  (sim 0.807)
+    - [[ERCF v3 — Eye Transplant (tách đầu–mắt bằng ghép mắt có nhãn hình học)]] ↔ [[ERCF v3 — Foundation-backed Self-Localized Gaze Refinement]]  (sim 0.805)
+    - [[ERCF v2.1 — Self-Localized Geometry-Conditioned Gaze Refinement]] ↔ [[ERCF — Geometry-aware ROI tokens]]  (sim 0.802)
+    - [[ERCF v2.1 — Self-Localized Geometry-Conditioned Gaze Refinement]] ↔ [[ERCF — Reliability-aware eye fusion]]  (sim 0.802)
+    - [[ERCF v2 — Self-Localized Geometry-Conditioned Gaze Refinement]] ↔ [[ERCF — Kế hoạch cải tiến và lộ trình]]  (sim 0.798)
+    - [[ERCF v2 — Self-Localized Geometry-Conditioned Gaze Refinement]] ↔ [[ERCF — Fusion, gaze head, hàm mất mát và metric]]  (sim 0.797)
+    - [[ERCF — Reliability-aware eye fusion]] ↔ [[ERCF v3 — Eye Transplant (tách đầu–mắt bằng ghép mắt có nhãn hình học)]]  (sim 0.794)
+    - [[ERCF v2 — Planning Report]] ↔ [[ERCF — Cross-attention điều kiện hoá theo khuôn mặt]]  (sim 0.793)
+    - [[ERCF v2 — Self-Localized Geometry-Conditioned Gaze Refinement]] ↔ [[ERCF — Cross-attention điều kiện hoá theo khuôn mặt]]  (sim 0.792)
     - [[LCLM Architecture Search and Training Datasets]] ↔ [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]  (sim 0.791)
-    - [[Open-Source LLM Wiki Implementations and Guides]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.781)
-    - [[Ba thao tác cốt lõi trong LLM Wiki]] ↔ [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]  (sim 0.78)
-    - [[LLM-as-a-Judge Framework và Các Benchmark Đánh giá]] ↔ [[Đánh giá Thực nghiệm và Điều kiện Chính quy hóa LCC]]  (sim 0.778)
-    - [[Open-Source LLM Wiki Implementations and Guides]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.776)
-    - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[Wiki Compiler]]  (sim 0.771)
-    - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.769)
-    - [[Wiki Compiler Implementations (Insight)]] ↔ [[llmwiki (Compiler và Hệ sinh thái)]]  (sim 0.768)
-    - [[Triển khai Thực tế và Hệ sinh thái LLM Wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.764)
-    - [[Agentic RAG]] ↔ [[Các thế hệ phát triển RAG (SOTA)]]  (sim 0.762)
-    - [[atomicstrata-llm-wiki-compiler]] ↔ [[ussumantllm-wiki-compiler-github-repository]]  (sim 0.761)
-    - [[Công cụ và Thực thi LLM Wiki]] ↔ [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]]  (sim 0.759)
-    - [[Global wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.758)
-    - [[Kiến trúc Tự động hóa và Kiểm tra Sức khỏe LLM Wiki]] ↔ [[Wiki layer (LLM Wiki)]]  (sim 0.755)
+    - [[ERCF — Reliability-aware eye fusion]] ↔ [[ERCF v3 — Foundation-backed Self-Localized Gaze Refinement]]  (sim 0.79)
+    - [[ERCF v2 — Planning Report]] ↔ [[ERCF — Trích xuất ROI đa mức và token mắt]]  (sim 0.789)
 
 Nguồn bị bỏ quên (raw chưa ingest) — 0:
 
-Trang thiếu nguồn (coverage thấp) — 14:
+Trang thiếu nguồn (coverage thấp) — 19:
+    - ERCF v2 — Planning Report
+    - ERCF v2 — Self-Localized Geometry-Conditioned Gaze Refinement
+    - ERCF v2.1 — Self-Localized Geometry-Conditioned Gaze Refinement
     - Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)
     - Learning Layers (LLM Wiki)
     - Thuật toán — BM25
@@ -35,15 +38,13 @@ Trang thiếu nguồn (coverage thấp) — 14:
     - Tong-quan-ve-MCP-Second-Brain
     - Two-Vault Model (LLM Wiki)
     - Wiki Compiler Implementations (Insight)
-    - ERCF Master Plan (Full Specification and Research Roadmap)
-    - Lightweight Gaze Estimation Model Via Fusion Global Information
 ```
 ✓ 4 note hợp lệ.
-Lint wiki: 469 trang
+Lint wiki: 502 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
   Broken link [[...]]: 0
-  Stale (updated cũ): 240
+  Stale (updated cũ): 229
     - 2WikiMultiHopQA (Benchmark) (updated 2026-07-24)
     - A-RAG (updated 2026-07-24)
     - ARCH models (updated 2026-07-24)
@@ -60,8 +61,14 @@ Lint wiki: 469 trang
     - Augmentation (LLM) (updated 2026-07-24)
     - AutoGPT System Requirements (updated 2026-07-24)
   Thiếu frontmatter type/updated: 0
-  Thiếu cross-ref (nhắc tên, chưa link): 1
+  Thiếu cross-ref (nhắc tên, chưa link): 5
     - Bản đồ — Khái niệm tự xây từ radar nhắc 'KV Cache' → nên [[KV Cache]]
+    - ERCF v2 — Planning Report nhắc 'Appearance-Based Gaze Estimation' → nên 
+[[Appearance-Based Gaze Estimation]]
+    - ERCF v2 — Planning Report nhắc 'Attention Mechanism' → nên [[Attention 
+Mechanism]]
+    - ERCF v2 — Planning Report nhắc 'GazeTR' → nên [[GazeTR]]
+    - ERCF v2 — Planning Report nhắc 'L2CS-Net' → nên [[L2CS-Net]]
   Khái niệm nên có trang riêng: 0
   Write-back chưa review (LLM tự viết, status=draft): 0
   Nguồn không truy được (URL chưa capture → provenance đáng ngờ): 1
@@ -73,16 +80,19 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
   Sensitive note (bị loại khỏi retrieval/persona): 0
   Entity/concept thiếu aliases/summary (nền auto-link đa ngữ): 0
   review_by quá hạn (đề xuất archive — temporal hygiene): 0
-  Provenance yếu (epistemic: 0 nguồn + 0 trích inline): 0
+  Provenance yếu (epistemic: 0 nguồn + 0 trích inline): 2
+    - ERCF v2 — Planning Report
+    - ERCF v2.1 — Self-Localized Geometry-Conditioned Gaze Refinement
   Số ĐO không thấy trong nguồn của trang (chép sai? nguồn chưa khai?): 0
   TRÙNG LẶP: cặp trang chung ≥3 câu nguyên văn (mỗi ý chỉ nên ở 1 trang): 0
   Trang QUÁ LỚN (phải tách thành nhiều trang khái niệm): 0
   Trang BIẾN MẤT ngoài tool (log có tạo, không có merge/rename/archive → link 
 gãy): 0
   Trang nhiều SỐ ĐO mà KHÔNG có nguồn (không kiểm được — gắn nguồn hoặc khai 
-'nội bộ'): 62
+'nội bộ'): 80
     - 4-Signal Relevance Model (5 số: 3.0 · 4.0 · 1.5 · 1.0 · 0.15…)
     - AI Hermes (Nous Research) (14 số: 2.5 · 1 · 90 · 3.28084 · 40…)
+    - ARC-AGI Stream (11 số: 5.4 · 100 · 54 · 58.5 · 55.1…)
     - AWQ (Activation-aware Weight Quantization) (74 số: 1 · 0,1 · 1.3 · 14,62 ·
 119,00…)
     - AWQ hay GPTQ — chọn mặc định cho model mới (20 số: 1.3 · 2.7 · 6.7 · 13 · 
@@ -92,17 +102,15 @@ gãy): 0
     - Bandit Learning and Sub-Query Decomposition for Retrieval (19 số: 35 · 15 
 · 17 · 30 · 0.77…)
     - Blockchain (5 số: 20 · 13.5 · 1 · 8 · 600…)
+    - Bộ nhớ ưu tiên episode thô (gated consolidation) (8 số: 86 · 66 · 5.4 · 
+43.2 · 50.0…)
     - Cache-Augmented Generation (CAG) (8 số: 80 · 55 · 0.95 · 0.16 · 2.14…)
     - Chain-of-Verification (CoVe) (19 số: 2309.11495 · 65 · 0.17 · 0.36 · 3…)
     - Comparative Benchmarks and Execution Performance of Online WiCER (34 số: 
 24 · 94.5 · 38,102 · 94.8 · 37,992…)
     - Compilation Gap (5 số: 3.47 · 2.14 · 2.32 · 53 · 60…)
-    - Cơ chế Attention và Tối ưu hóa Vector trong Transformer (7 số: 7 · 4,096 ·
-0.42 · 0.30 · 4,000…)
-    - Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh (9 số: 3.1 · 8 
-· 16 · 2 · 32…)
-    - Cấu hình và Siêu tham số Huấn luyện iMF (11 số: 0.9 · 0.95 · 0.0001 · 0.0 
-· 0.9999…)
+    - Coverage và Localization (đánh giá quỹ đạo truy hồi) (22 số: 5.4 · 19.07 ·
+0.0527 · 63.0 · 42.8…)
   Trang CÙNG KHÁI NIỆM (tên lõi trùng + chung nguồn → sb wiki merge): 0
   Trang MỎNG (< 40 từ văn xuôi — bổ sung từ nguồn hoặc gộp vào trang anh em): 63
     - Bases plugin (24 từ)
@@ -125,7 +133,7 @@ từ)
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-11-30 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-12-01 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |

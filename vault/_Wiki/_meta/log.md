@@ -7532,3 +7532,8 @@ khôi phục 14 trang ERCF bị xoá ngoài tool (link gãy từ v2.1/v3/FGI-Net
 
 ## [2026-11-30] evolve | Long-Term Memory (AI)
 → nối Parahippocampal Regions (HippoRAG), Neocortex (HippoRAG)
+
+## [2026-12-01] dream | 15 weak-tie · 0 nguồn quên · 19 thiếu nguồn
+
+## [2026-12-01] lint | 502 trang
+orphan=0 broken=0 stale=229

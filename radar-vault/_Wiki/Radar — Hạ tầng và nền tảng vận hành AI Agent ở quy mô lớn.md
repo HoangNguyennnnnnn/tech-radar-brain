@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - AgentENV
 - Google AX
@@ -12,9 +6,15 @@ aliases:
 - Treg
 - StarNet
 - Firecracker
-updated: '2026-10-01'
-status: draft
 source_count: 6
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-01'
 ---
 
 # Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn

@@ -17,7 +17,7 @@ updated: 2026-11-30
 ## Tổng hợp đầy đủ
 
 Công nghệ [[AI Agent]] đang mở rộng mạnh mẽ sang khả năng thao tác giao diện thực tế (Computer Use / Phone Use):
-- **Phone Harness**: Giúp AI Agent thao tác trên điện thoại thật bằng cách nhận diện văn bản và gửi lệnh vuốt/chạm/gõ. Hỗ trợ iPhone thông qua ứng dụng iPhone Mirroring trên macOS 15+ (iOS 18+) và Android qua ADB trên macOS/Linux/Windows. Dự án cũng cung cấp hạ tầng cloud điện thoại ảo hóa với số điện thoại thật và xác thực 2FA.
+- **Phone Harness**: Giúp [[AI Agent]] thao tác trên điện thoại thật bằng cách nhận diện văn bản và gửi lệnh vuốt/chạm/gõ. Hỗ trợ iPhone thông qua ứng dụng iPhone Mirroring trên macOS 15+ (iOS 18+) và Android qua ADB trên macOS/Linux/Windows. Dự án cũng cung cấp hạ tầng cloud điện thoại ảo hóa với số điện thoại thật và xác thực 2FA.
 - **agent-desktop (Vercel Labs)**: Giải pháp CLI và thư viện C đa nền tảng (macOS, Windows, Linux) đọc giao diện ứng dụng dưới dạng cây truy cập (accessibility tree) và trả về định dạng JSON với các mã định danh (`ref`). Agent thực hiện hành động thông qua `ref` mà không cần khớp pixel (pixel matching), duy trì dữ liệu nhạy cảm cục bộ.
 - **Skill Recorder (Microsoft)**: Ứng dụng ghi màn hình và thao tác chuột/bàn phím, sử dụng GitHub Copilot CLI để phân tích ý định (intent) và quy trình thực hiện. Sau đó, công cụ tạo ra tệp kỹ năng chuẩn `SKILL.md` hoặc quy trình tự động hóa (Automation) tương thích với Copilot Studio, Microsoft Copilot Cowork và Scout.
 

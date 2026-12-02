@@ -92,3 +92,75 @@ def test_book_roundtrip_stable_id(tmp_path: Path):
     eb.save_book(tmp_path, [e])
     (loaded,) = eb.load_book(tmp_path)
     assert loaded.id == e.id and loaded.category == "dangling_link"
+
+
+# ── Kho luật tiến hoá (MemSkill, NeurIPS 2026) ───────────────────────────────────────────
+def test_select_constraints_equals_open_when_no_learned_rules(tmp_path: Path):
+    _page(tmp_path, "A", "trỏ [[Ma]]")
+    eb.discover(tmp_path)
+    assert eb.select_constraints(tmp_path, "nguồn bất kỳ") == eb.open_constraints(tmp_path)
+
+
+def test_select_constraints_picks_top_k_learned_by_context(tmp_path: Path, monkeypatch):
+    import secondbrain.embeddings as emb
+
+    rules = [{"id": f"r{i}", "description": d, "rule": f"Luật {d}", "status": s}
+             for i, (d, s) in enumerate([("bảng số", "active"), ("công thức", "active"),
+                                         ("danh sách", "active"), ("tên riêng", "active"),
+                                         ("bảng số 2", "rejected"), ("hình", "active")])]
+    eb.save_rules(tmp_path, rules)
+    vec = {"bảng số": [1, 0], "công thức": [0.9, 0.1], "danh sách": [0, 1], "tên riêng": [0.2, 1],
+           "hình": [0.1, 1]}
+    monkeypatch.setattr(emb, "embed", lambda ts: [[1, 0]] + [vec[t] for t in ts[1:]])
+    got = eb.select_constraints(tmp_path, "paper nhiều bảng số", k=2)
+    assert got == ["Luật bảng số", "Luật công thức"]        # rejected bị bỏ, xếp theo ngữ cảnh
+
+
+def test_hard_cases_interleave_dropped_facts_and_open_errors(tmp_path: Path):
+    from secondbrain.wiki.base import add_fact_pins
+
+    add_fact_pins(tmp_path, "src-a", ["fact A1", "fact A2"])
+    add_fact_pins(tmp_path, "src-b", ["fact B1"])
+    eb.save_book(tmp_path, [eb.ErrorEntry(id="x", category="unsupported_fact", page="P",
+                                           detail="claim bịa")])
+    cases = eb.hard_cases(tmp_path, limit=3)
+    assert len(cases) == 3 and "fact A1" in cases[0] and "fact B1" in cases[1]
+    assert "claim bịa" in cases[2]                          # mỗi nhóm một ca trước khi lặp lại
+
+
+def _save_facts(vault: Path, key: str, n: int) -> None:
+    from secondbrain import facts
+
+    facts.save_source_facts(vault, key, [
+        {"entity": "E", "fact": f"Kết quả thứ {i} đạt {i}.5 điểm", "category": "metric"}
+        for i in range(1, n + 1)])
+
+
+def test_evolve_rules_keeps_only_rules_that_raise_coverage(tmp_path: Path, monkeypatch):
+    import secondbrain.llm as llm
+    from secondbrain.wiki.base import add_fact_pins
+
+    add_fact_pins(tmp_path, "src", ["fact bị rơi: bảng có 12 dòng số liệu"])
+    for k in ("s1", "s2"):
+        _save_facts(tmp_path, k, 20)
+
+    def fake(prompt: str, **_kw) -> str:
+        if "Bạn thiết kế LUẬT" in prompt:
+            return ('[{"description": "nguồn có bảng", "rule": "GIỮ MỌI dòng số"},'
+                    ' {"description": "chung", "rule": "Viết ngắn gọn"}]')
+        keep = 20 if "GIỮ MỌI dòng số" in prompt else 10    # luật tốt → phủ đủ, còn lại một nửa
+        return "=== PAGE: T ===\n" + "\n".join(
+            f"Kết quả thứ {i} đạt {i}.5 điểm" for i in range(1, keep + 1))
+
+    monkeypatch.setattr(llm, "complete", fake)
+    dry = eb.evolve_rules(tmp_path, samples=2, seed=1)
+    assert [c["accepted"] for c in dry["candidates"]] == [True, False]
+    assert dry["baseline"] == 0.5 and not eb.load_rules(tmp_path)     # DRY-RUN: chưa ghi gì
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: (_ for _ in ()).throw(AssertionError))
+    assert eb.apply_pending(tmp_path) == 1          # ghi ĐÚNG kết quả đã kiểm, 0 lời gọi LLM
+    assert not eb.pending_path(tmp_path).exists()
+    rules = eb.load_rules(tmp_path)
+    assert [r["status"] for r in rules] == ["active", "rejected"]
+    assert eb.select_constraints(tmp_path, "x")[-1] == "GIỮ MỌI dòng số"
+    assert eb.disable_rule(tmp_path, rules[0]["id"])                    # rollback
+    assert "GIỮ MỌI dòng số" not in eb.select_constraints(tmp_path, "x")

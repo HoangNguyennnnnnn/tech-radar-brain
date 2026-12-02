@@ -48,6 +48,7 @@ docs/nightly/            # báo cáo dreaming/lint tự-sinh theo ngày (đã đ
 **/.linkcache.sqlite*
 **/.ingest_ledger.json
 **/.error_book.jsonl
+**/.error_rules_pending.json
 **/.query_stream.jsonl
 **/.fact_pins.json
 **/_Wiki/_meta/.source_facts/

@@ -81,6 +81,8 @@ Kết quả: phục hồi ~80% fact. Ledger hash → idempotent (nguồn không 
 
 ---
 
+> **Biên dịch ĐỆ QUY (2026-12-02, Recursive Language Models — NeurIPS 2026):** nguồn ≥40 fact → lời gọi 1 LẬP DÀN TRANG (gán mỗi fact cho đúng một trang, fact sót về Anchor), rồi MỖI trang một lời gọi con chỉ thấy fact của nó → không trang nào bị nén chung với cả nguồn (ca lịch sử: paper 65 KB thành 1 trang 4 KB). Dàn trang hỏng → rơi về một lời gọi như cũ.
+
 ## 3. Luồng ERROR BOOK — tự sửa lỗi BỀN (evolvability, SOTA arXiv 2605.25480)
 
 ### Bản chất
@@ -102,6 +104,8 @@ Layer-2 LLM fact-check (opt-in).
   chính ingest chạy.
 
 ---
+
+> **Luật HỌC được (2026-12-02, MemSkill — NeurIPS 2026):** `sb wiki errorbook --evolve` — designer LLM đọc ca khó (fact bị rơi + lỗi mở), đề xuất luật, chỉ GIỮ luật làm tăng độ phủ fact khi biên dịch lại bộ fact đã lưu (gác cổng + rollback); ingest nạp Top-4 luật hợp nguồn.
 
 ## 4. Luồng SEARCH — hybrid nhiều tín hiệu (0 LLM)
 

@@ -133,12 +133,18 @@ def _synthesize_from_facts(
     facts: list[dict], existing_titles: list[str], pinned: list[str], fallback: str,
     constraints: list[str] | None = None,
 ) -> list[tuple[str, str]]:
-    """Phase 2: compile wiki từ fact list (context gọn, không nhét raw 48k)."""
+    """Phase 2: compile wiki từ fact list (context gọn, không nhét raw 48k). Nguồn nhiều fact
+    (≥ `facts.RECURSIVE_MIN_FACTS`) → biên dịch ĐỆ QUY (dàn trang + mỗi trang một lời gọi con);
+    dàn trang hỏng → rơi về một lời gọi như cũ."""
     from .. import facts as facts_mod
     from .. import llm
 
     if not facts:
         return []
+    if len(facts) >= facts_mod.RECURSIVE_MIN_FACTS:
+        pages = _synthesize_recursive(facts, existing_titles, pinned, constraints)
+        if pages:
+            return pages
     return _parse_pages(
         llm.complete(
             facts_mod.compile_prompt_from_facts(
@@ -148,6 +154,37 @@ def _synthesize_from_facts(
         ),
         fallback,
     )
+
+
+def _synthesize_recursive(
+    facts: list[dict], existing_titles: list[str], pinned: list[str],
+    constraints: list[str] | None = None,
+) -> list[tuple[str, str]]:
+    """RLM (arXiv 2512.24601): lời gọi 1 lập dàn trang (gán fact → trang), rồi MỖI trang một lời
+    gọi con chỉ với fact của nó → không trang nào bị nén chung với cả nguồn. Fact PIN của WiCER đi
+    cùng danh sách fact để được gán như mọi fact khác. Trả [] nếu dàn trang không dùng được.
+
+    ponytail: lời gọi con TUẦN TỰ (≤ `MAX_PLANNED_PAGES`+1 lời gọi/lượt, nhân số vòng WiCER) —
+    gọi song song là đường nâng (paper RLM cũng ghi gọi chặn là nút chậm chính)."""
+    from .. import facts as facts_mod
+    from .. import llm
+
+    allf = [*facts, *({"entity": "", "fact": p, "category": "pin"} for p in pinned if p)]
+    plan = facts_mod.parse_plan(
+        llm.complete(facts_mod.plan_prompt(allf, existing_titles, constraints), task="compile"),
+        len(allf),
+    )
+    titles = [safe_title(p["title"]) for p in plan]
+    pages: list[tuple[str, str]] = []
+    for spec, title in zip(plan, titles, strict=False):
+        raw = llm.complete(facts_mod.compile_page_prompt(
+            title, spec["role"], [allf[i - 1] for i in spec["facts"]],
+            [t for t in titles if t != title], existing_titles, constraints,
+        ), task="compile")
+        body = "\n\n".join(b for _, b in _parse_pages(raw, title))
+        if body.strip():
+            pages.append((title, body))
+    return pages
 
 
 def _facts_as_src_note(facts: list[dict], title: str = "extracted-facts") -> Note:
@@ -337,7 +374,7 @@ def ingest(
     from .. import errorbook
 
     try:
-        constraints = errorbook.open_constraints(vault)
+        constraints = errorbook.select_constraints(vault, f"{src.title}\n{src.body[:2000]}")
     except Exception:  # noqa: BLE001 — sổ lỗi hỏng/thiếu → bỏ qua, không chặn ingest
         constraints = []
     vinfo: dict | None = None
@@ -450,7 +487,7 @@ def recompile(
     from .. import errorbook
 
     try:
-        constraints = errorbook.open_constraints(vault)
+        constraints = errorbook.select_constraints(vault, f"{src.title}\n{src.body[:2000]}")
     except Exception:  # noqa: BLE001
         constraints = []
     seed = get_fact_pins(vault, pin_key)

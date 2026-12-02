@@ -2689,3 +2689,26 @@ def test_grep_corpus_rejects_bad_input_and_caps_hits(tmp_path: Path):
         _page(tmp_path, f"P{i}", "\n".join(f"dòng chung {j}" for j in range(5)))
     res = wiki.grep_corpus(tmp_path, "dòng chung", scope="wiki", max_hits=4)
     assert len(res["hits"]) == 4 and res["truncated"] and res["files_matched"] == 5
+
+
+def test_query_context_spends_body_budget_on_complementary_pages(tmp_path: Path, monkeypatch):
+    # xMemory (NeurIPS 2026): trang gần trùng một trang ĐÃ có thân chỉ trả THẺ, trừ khi nó là bản
+    # rộng hơn hẳn (vd chi tiết sau tóm tắt). Thứ tự/`found` không đổi.
+    _page(tmp_path, "A tóm tắt", "agent bảo mật " * 30)
+    _page(tmp_path, "A gần trùng", "agent bảo mật khác " * 25)
+    _page(tmp_path, "A chi tiết", "agent bảo mật chi tiết " * 200)
+    _page(tmp_path, "B khác", "chủ đề khác hẳn " * 30)
+    order = ["A tóm tắt", "A gần trùng", "A chi tiết", "B khác"]
+    vec = {"A tóm tắt": [1.0, 0.0], "A gần trùng": [0.99, 0.14], "A chi tiết": [0.99, 0.14],
+           "B khác": [0.0, 1.0]}
+    monkeypatch.setattr(wiki, "_page_vectors", lambda v, ps: [vec[p.title] for p in ps])
+    monkeypatch.setattr(wiki, "search", lambda v, q, k=8, rerank=False: [
+        wiki.SearchHit(title=t, path="", score=1.0, snippet="") for t in order])
+    res = wiki.query_context(tmp_path, "agent bảo mật", k=4, full_body=True)
+    by = {p["title"]: p for p in res["pages"]}
+    assert [p["title"] for p in res["pages"]][:4] == order
+    assert by["A gần trùng"].get("near_duplicate_of") == "A tóm tắt"
+    assert by["A gần trùng"].get("body_omitted") and "body" not in by["A gần trùng"]
+    assert by["A chi tiết"].get("body") and by["B khác"].get("body")
+    off = wiki.query_context(tmp_path, "agent bảo mật", k=4, full_body=True, dedupe_bodies=False)
+    assert all(p.get("body") for p in off["pages"][:4])

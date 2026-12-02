@@ -215,6 +215,93 @@ def compile_prompt_from_facts(
     )
 
 
+# ── Phase 2 ĐỆ QUY cho nguồn nhiều fact (Recursive Language Models, arXiv 2512.24601, NeurIPS 2026)
+# Một lời gọi viết MỌI trang từ vài trăm fact thì bị trần output → trang bị nén (ca lịch sử: paper
+# 65 KB thành 1 trang 4 KB, giữ 4/99 số). RLM: coi nguồn là môi trường, phân rã bằng chương trình
+# rồi gọi con trên từng lát → lời gọi 1 LẬP DÀN TRANG (gán từng fact cho đúng một trang), rồi MỖI
+# trang một lời gọi con chỉ thấy fact của nó.
+RECURSIVE_MIN_FACTS = 40
+MAX_PLANNED_PAGES = 12
+
+
+def plan_prompt(
+    facts: list[dict[str, Any]], existing_titles: list[str], constraints: list[str] | None = None,
+) -> str:
+    """Lời gọi 1: lập dàn trang — CHỈ phân nhóm fact, chưa viết chữ nào."""
+    avail = ", ".join(sorted(existing_titles)[:300]) or "(chưa có trang nào)"
+    con = ("\n# LUẬT TRÁNH LỖI:\n" + "\n".join(f"- {c}" for c in constraints) + "\n"
+           if constraints else "")
+    lines = "\n".join(f"{i}. [{f.get('entity') or '?'}] {str(f.get('fact', ''))[:200]}"
+                      for i, f in enumerate(facts, 1))
+    return (
+        "Bạn lập DÀN TRANG wiki (pattern LLM-Wiki) cho các FACT dưới đây — CHƯA viết nội dung.\n"
+        "- Trang ĐẦU là Anchor (chủ đề chính của nguồn). Thêm trang khái niệm con khi khái niệm "
+        "có TÊN RIÊNG (method/dataset/tool) hoặc đủ rộng để nguồn khác cũng nhắc; tách theo "
+        f"KHÁI NIỆM, không theo section; tối đa {MAX_PLANNED_PAGES} trang.\n"
+        "- Tên trang = tên khái niệm tự nhiên, KHÔNG phải nguyên tiêu đề paper. Trùng khái niệm "
+        "với trang ĐÃ CÓ → dùng đúng tên đó.\n"
+        "- GÁN MỖI fact (theo số thứ tự) vào ĐÚNG MỘT trang hợp nhất; không bỏ fact nào.\n"
+        f"{con}\n# Trang ĐÃ CÓ: {avail}\n\n# FACTS\n{lines}\n\n"
+        'Trả DUY NHẤT JSON: [{"title": "...", "role": "anchor|sub|entity", "facts": [1, 2]}]\n'
+    )
+
+
+def parse_plan(raw: str, n_facts: int) -> list[dict[str, Any]]:
+    """Dàn trang hợp lệ hoặc [] (→ caller rơi về một lời gọi như cũ). Mỗi fact thuộc ĐÚNG một
+    trang (trang đầu thắng khi trùng); fact bị sót gom vào Anchor — không fact nào rơi khỏi đợt."""
+    from . import llm
+
+    data = llm.parse_json(raw, list)
+    if not isinstance(data, list):
+        return []
+    plan: list[dict[str, Any]] = []
+    used: set[int] = set()
+    titles: set[str] = set()
+    for item in data:
+        if not isinstance(item, dict) or len(plan) >= MAX_PLANNED_PAGES:
+            continue
+        title = str(item.get("title") or "").strip()
+        if not title or title.lower() in titles:
+            continue
+        idx = []
+        for v in item.get("facts") or []:
+            try:
+                i = int(v)
+            except (TypeError, ValueError):
+                continue
+            if 1 <= i <= n_facts and i not in used:
+                used.add(i)
+                idx.append(i)
+        titles.add(title.lower())
+        plan.append({"title": title, "role": str(item.get("role") or "sub"), "facts": idx})
+    if not plan:
+        return []
+    plan[0]["facts"] += [i for i in range(1, n_facts + 1) if i not in used]
+    return [p for p in plan if p["facts"]]
+
+
+def compile_page_prompt(
+    title: str, role: str, facts: list[dict[str, Any]], sibling_titles: list[str],
+    existing_titles: list[str], constraints: list[str] | None = None,
+) -> str:
+    """Lời gọi con: viết ĐÚNG một trang `title` chỉ từ fact của nó."""
+    con = ("\n# LUẬT TRÁNH LỖI (TUÂN THỦ nghiêm):\n" + "\n".join(f"- {c}" for c in constraints)
+           + "\n" if constraints else "")
+    linkable = ", ".join(f"[[{t}]]" for t in [*sibling_titles, *sorted(existing_titles)[:300]])
+    return (
+        f"Viết ĐÚNG MỘT trang wiki tên «{title}» (vai trò: {role}) theo pattern LLM-Wiki, CHỈ từ "
+        "các FACT dưới đây.\n"
+        "- TÍCH HỢP **MỌI** fact vào narrative tiếng Việt, giữ thuật ngữ Anh; KHÔNG bỏ sót số "
+        "liệu/công thức/tên; KHÔNG bịa fact ngoài danh sách.\n"
+        "- Giữ số liệu ĐÚNG; công thức display `\\[...\\]`, inline `$...$`; bảng markdown khi so "
+        "sánh nhiều biến thể.\n"
+        "- Chia `##` theo chủ đề; CẤM header `## Facts`/`## Narrative`. Không frontmatter.\n"
+        f"- Nối [[Tên trang]] CHỈ tới các trang sau (trang cùng đợt trước): {linkable or '(không)'}"
+        f".\n{con}\n# FACTS\n{format_facts_for_compile(facts)}\n\n"
+        "TRẢ VỀ chỉ thân trang markdown."
+    )
+
+
 _METRIC_NUM = re.compile(r"\d+(?:[.,]\d+)?")
 _FORMULA = re.compile(r"\$[^$\n]+\$")
 

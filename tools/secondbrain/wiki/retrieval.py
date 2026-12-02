@@ -527,11 +527,38 @@ def _same_source_siblings(by_source: dict[str, list[str]], note: Note, limit: in
     return out[:limit]
 
 
+# Ngân sách thân trang chỉ nên tiêu cho bằng chứng BỔ TRỢ (xMemory, arXiv 2602.02007, NeurIPS
+# 2026: truy hồi phẳng trả bằng chứng dư thừa; chọn tập bổ trợ thì đúng hơn mà ít token hơn). Đo
+# 2026-12-02 trên trang ĐƯỢC TRẢ THÂN: radar-vault 18% gần trùng (cos ≥ 0.90) trang có thân trước
+# nó — cặp tóm tắt/chi tiết, chủ đề chồng lấn — vault cá nhân 1%. 0.90 nằm giữa ngưỡng gộp trùng
+# 0.92 (26/26 bản nhồi, 0 oan — `find_duplicates`) và vùng "cùng chủ đề khác ý" ~0.85–0.88.
+_DUP_BODY_COS = 0.90
+_DUP_LONGER = 1.5       # dài hơn hẳn (≥1.5×) = bản RỘNG hơn (vd chi tiết sau tóm tắt) → vẫn đọc
+
+
+def _near_duplicate_of(
+    t: str, note: Note, bodied: list[str], vec_of: dict[str, list[float]],
+    page_by_title: dict[str, Note],
+) -> str | None:
+    """Trang ĐÃ có thân mà `note` gần trùng và `note` không rộng hơn hẳn → tên trang đó."""
+    v = vec_of.get(t)
+    if v is None:
+        return None
+    from .. import embeddings
+
+    for b in bodied:
+        bv = vec_of.get(b)
+        if (bv is not None and embeddings.cosine(v, bv) >= _DUP_BODY_COS
+                and len(note.body) < _DUP_LONGER * len(page_by_title[b].body)):
+            return b
+    return None
+
+
 @read_snapshot
 def query_context(
     vault: str | Path, question: str, k: int = 8, *, full_body: bool = False,
     graph_hops: int = 1, neighbor_budget: int = 4, exclude_sensitive: bool = True,
-    rerank: bool = False, body_budget: int = _BODY_BUDGET,
+    rerank: bool = False, body_budget: int = _BODY_BUDGET, dedupe_bodies: bool = True,
 ) -> dict:
     """Truy hồi cho answer/MCP/web: hybrid search xếp hạng → index.md BÙ trang search sót → 1-hop.
 
@@ -542,6 +569,8 @@ def query_context(
     sự cần. Đo golden 40 câu: 12.197 → 4.234 token/câu (−65%), đáp án vẫn nằm trong payload 40/40
     (39/40 câu đáp án ở NGAY trang hạng 1) — trả 12 trang đầy đủ là trả thừa, không phải trả đúng.
     `graph_hops=1`: thêm wikilink/backlink 1-hop từ trang direct, có budget riêng.
+    `dedupe_bodies`: trang gần trùng một trang ĐÃ có thân chỉ trả THẺ (`near_duplicate_of`) →
+    ngân sách dành cho trang bổ trợ xếp sau. Thứ hạng/`found` không đổi (recall@k giữ nguyên).
     """
     all_pages = iter_wiki_pages(vault)
     page_by_title = {
@@ -605,6 +634,15 @@ def query_context(
     q_tok = _tok(question)               # list (không dùng lại tên q_terms = set ở phần index trên)
     left = body_budget if body_budget > 0 else None      # None = không giới hạn (hành vi cũ)
     by_source = _pages_by_source(page_by_title) if full_body else {}
+    vec_of: dict[str, list[float]] = {}
+    if full_body and dedupe_bodies and len(ordered) > 1:
+        notes = [page_by_title[t] for t in ordered if t in page_by_title]
+        try:
+            vec_of = {n.title: v for n, v in
+                      zip(notes, _w._page_vectors(vault, notes), strict=False)}
+        except Exception:  # noqa: BLE001 — embedding lỗi/offline → không lọc trùng, như cũ
+            vec_of = {}
+    bodied: list[str] = []
     pages: list[dict] = []
     for t in ordered:
         note = page_by_title.get(t)
@@ -628,13 +666,18 @@ def query_context(
                 # trang khái niệm; đo `sb eval raw`: truy hồi trúng ≥1 trang gold 85% nhưng lấy ĐỦ
                 # mọi trang cùng nguồn chỉ ~46% @5 → agent cần biết còn trang nào để `wiki_read`.
                 entry["same_source"] = sib
-            if left is None or len(note.body) <= left:
+            if dup := _near_duplicate_of(t, note, bodied, vec_of, page_by_title):
+                entry["body_omitted"] = True             # gần trùng trang đã đọc → chỉ THẺ
+                entry["near_duplicate_of"] = dup
+            elif left is None or len(note.body) <= left:
                 entry["body"] = note.body
                 left = None if left is None else left - len(note.body)
+                bodied.append(t)
             elif left >= _MIN_CHUNK:
                 entry["body"] = _fit_body_capped(note.body, q_tok, left)
                 entry["body_trimmed"] = True
                 left = 0
+                bodied.append(t)
             else:
                 entry["body_omitted"] = True             # chỉ còn thẻ → wiki_read nếu cần
         pages.append(entry)

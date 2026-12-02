@@ -183,6 +183,214 @@ def open_constraints(vault: str | Path) -> list[str]:
     return [_RULES[c][1] for c in _RULES if c in cats and _RULES[c][1]]
 
 
+# ── Kho luật TIẾN HOÁ (MemSkill, arXiv 2602.02474, NeurIPS 2026) ─────────────────────────────
+# 7 luật taxonomy ở trên là "skill nguyên thuỷ" viết tay. MemSkill: designer (LLM) đọc CA KHÓ, đề
+# xuất luật mới; chỉ GIỮ luật nào làm điểm tăng (snapshot/rollback), và khi kho lớn thì controller
+# chọn Top-K luật hợp ngữ cảnh thay vì nạp hết. Ở đây: ca khó = fact bị RƠI khi biên dịch (sổ pin)
+# + lỗi mở trong sổ; điểm = độ phủ fact (`facts.coverage`, 0 LLM) khi biên dịch lại các bộ fact đã
+# lưu CÓ vs KHÔNG có luật. Luật học được lưu `_meta/.error_rules.json` (status active|rejected|
+# disabled) — luật bị loại vẫn ghi lại để không đề xuất lặp.
+LEARNED_TOP_K = 4
+_HARD_CATEGORIES = (
+    "unsupported_fact", "cross_page_contradiction", "dangling_link", "malformed_ref",
+)
+
+
+def rules_path(vault: str | Path) -> Path:
+    from .wiki import meta_dir
+
+    return meta_dir(vault) / ".error_rules.json"
+
+
+def load_rules(vault: str | Path) -> list[dict]:
+    p = rules_path(vault)
+    try:
+        data = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    except (ValueError, OSError):
+        return []
+    return [r for r in data if isinstance(r, dict) and r.get("rule")] if isinstance(data, list) \
+        else []
+
+
+def save_rules(vault: str | Path, rules: list[dict]) -> None:
+    p = rules_path(vault)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(rules, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def select_constraints(vault: str | Path, context: str = "", k: int = LEARNED_TOP_K) -> list[str]:
+    """Luật nạp vào prompt ingest = luật taxonomy của loại lỗi đang mở (`open_constraints`) + tối
+    đa `k` luật HỌC được hợp `context` nhất (cosine mô tả luật ↔ nguồn — controller kiểu MemSkill).
+    Chưa có luật học được → y hệt `open_constraints`."""
+    base = open_constraints(vault)
+    learned = [r for r in load_rules(vault) if r.get("status") == "active"]
+    if len(learned) > k and context.strip():
+        from . import embeddings
+
+        try:
+            vecs = embeddings.embed([context[:2000]] + [r.get("description") or r["rule"]
+                                                         for r in learned])
+            ranked = sorted(zip(learned, vecs[1:], strict=False),
+                            key=lambda x: embeddings.cosine(vecs[0], x[1]), reverse=True)
+            learned = [r for r, _ in ranked]
+        except Exception:  # noqa: BLE001 — embed lỗi → lấy k luật đầu (mới nhất sau cùng)
+            pass
+    return base + [r["rule"] for r in learned[:k] if r["rule"] not in base]
+
+
+def hard_cases(vault: str | Path, limit: int = 12) -> list[str]:
+    """Ca khó tiêu biểu, xen kẽ theo NGUỒN/loại (giữ đa dạng như phân cụm của MemSkill): fact bị
+    rơi khi biên dịch (sổ pin — lỗi biên dịch nặng nhất) + lỗi mở loại liên quan nội dung."""
+    from .wiki.base import load_fact_pins
+
+    groups: list[list[str]] = [
+        [f"[fact bị rơi khi biên dịch · {key}] {f}" for f in facts[:3]]
+        for key, facts in load_fact_pins(vault).items() if facts
+    ]
+    by_cat: dict[str, list[str]] = {}
+    for e in load_book(vault):
+        if e.status == "open" and e.category in _HARD_CATEGORIES:
+            by_cat.setdefault(e.category, []).append(f"[{e.category} · {e.page}] {e.detail}")
+    groups += list(by_cat.values())
+    out: list[str] = []
+    while len(out) < limit and any(groups):
+        for g in groups:
+            if g and len(out) < limit:
+                out.append(g.pop(0))
+    return out
+
+
+_DESIGNER_PROMPT = (
+    "Bạn thiết kế LUẬT cho bước biên dịch danh sách fact → trang wiki (LLM-Wiki). Dưới đây là các "
+    "CA KHÓ gần đây (fact bị rơi khi biên dịch, claim không nguồn, link gãy…) và các LUẬT ĐANG "
+    "CÓ.\nBước 1: phân tích hành vi biên dịch nào còn THIẾU hoặc luật nào ĐẶC TẢ CHƯA ĐỦ để tránh "
+    "các ca này. Bước 2: đề xuất tối đa {n} luật MỚI — cụ thể, kiểm chứng được, KHÔNG trùng ý luật "
+    "đang có, áp dụng chung (không nhắc tên trang/nguồn cụ thể).\n\n# LUẬT ĐANG CÓ\n{existing}\n\n"
+    "# CA KHÓ\n{cases}\n\nTrả DUY NHẤT JSON: "
+    '[{{"description": "khi nào áp dụng (1 câu)", "rule": "luật (1–2 câu, mệnh lệnh)"}}]'
+)
+
+
+def _validation_sets(vault: str | Path, n: int, rng, lo: int = 12, hi: int = 39) -> list[list]:
+    """Bộ fact đã lưu cỡ vừa (biên dịch MỘT lời gọi như production với nguồn < 40 fact)."""
+    from .wiki import meta_dir
+
+    sets = []
+    for f in sorted((meta_dir(vault) / ".source_facts").glob("*.json")):
+        try:
+            data = json.loads(f.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            continue
+        fs = data.get("facts") if isinstance(data, dict) else None
+        if isinstance(fs, list) and lo <= len(fs) <= hi:
+            sets.append(fs)
+    return rng.sample(sets, k=min(n, len(sets)))
+
+
+def _coverage_with(fs: list, titles: list[str], constraints: list[str]) -> float:
+    """Biên dịch `fs` (1 lời gọi, temperature 0) với `constraints` → tỷ lệ fact được phủ."""
+    from . import facts as facts_mod
+    from . import llm
+    from .wiki.ingestion import _parse_pages
+
+    raw = llm.complete(facts_mod.compile_prompt_from_facts(fs, titles, [], constraints),
+                       task="compile", temperature=0.0)
+    text = "\n".join(b for _, b in _parse_pages(raw, "fb"))
+    return facts_mod.coverage(fs, text)[0] / len(fs)
+
+
+def evolve_rules(
+    vault: str | Path, *, max_new: int = 3, samples: int = 3, min_gain: float = 0.03,
+    apply: bool = False, seed: int | None = None,
+) -> dict:
+    """Một vòng designer: ca khó → LLM đề xuất ≤ `max_new` luật → biên dịch lại `samples` bộ fact
+    đã lưu CÓ/KHÔNG luật → giữ luật nào tăng độ phủ TB ≥ `min_gain` và không làm bộ nào tụt > 5
+    điểm. `apply=False` (mặc định) chỉ báo cáo; `apply=True` ghi luật đạt vào kho (active) và luật
+    trượt (rejected).
+
+    ponytail: điểm là độ phủ fact trên VÀI bộ fact (nhiễu LLM ~vài điểm dù temperature 0) → ngưỡng
+    `min_gain` + chặn tụt; mở rộng = nhiều bộ hơn / lặp nhiều lần lấy trung bình."""
+    import random
+
+    from . import llm, wiki
+
+    rng = random.Random(seed)
+    cases = hard_cases(vault)
+    if not cases:
+        return {"error": "chưa có ca khó (sổ pin + lỗi mở trống)"}
+    known = load_rules(vault)
+    existing = [c for _, c in _RULES.values() if c] + [r["rule"] for r in known]
+    out = llm.parse_json(llm.complete(_DESIGNER_PROMPT.format(
+        n=max_new, existing="\n".join(f"- {c}" for c in existing),
+        cases="\n".join(f"- {c}" for c in cases)), task="compile"), list) or []
+    cands = [{"description": str(c.get("description") or "").strip(),
+              "rule": str(c.get("rule") or "").strip()}
+             for c in out if isinstance(c, dict) and str(c.get("rule") or "").strip()][:max_new]
+    sets = _validation_sets(vault, samples, rng)
+    if not cands or not sets:
+        return {"cases": len(cases), "candidates": [], "validation_sets": len(sets),
+                "error": "designer không đề xuất được luật" if not cands else "thiếu bộ fact"}
+    titles = [p.title for p in wiki.iter_wiki_pages(vault)]
+    base_cons = open_constraints(vault)
+    base = [_coverage_with(fs, titles, base_cons) for fs in sets]
+    today = datetime.date.today().isoformat()
+    results = []
+    for c in cands:
+        scores = [_coverage_with(fs, titles, [*base_cons, c["rule"]]) for fs in sets]
+        deltas = [s - b for s, b in zip(scores, base, strict=False)]
+        mean = sum(deltas) / len(deltas)
+        ok = mean >= min_gain and min(deltas) > -0.05
+        results.append({**c, "delta": round(mean, 4), "worst": round(min(deltas), 4),
+                        "accepted": ok})
+    records = [{
+        "id": hashlib.sha1(r["rule"].encode()).hexdigest()[:10],
+        "description": r["description"], "rule": r["rule"],
+        "status": "active" if r["accepted"] else "rejected",
+        "delta": r["delta"], "worst": r["worst"], "created": today, "origin": "designer",
+    } for r in results]
+    if apply:
+        save_rules(vault, known + records)
+    else:                                   # DRY-RUN: giữ đúng kết quả đã kiểm để --apply sau
+        pending_path(vault).write_text(json.dumps(records, ensure_ascii=False, indent=2),
+                                       encoding="utf-8")
+    return {"cases": len(cases), "validation_sets": len(sets),
+            "baseline": round(sum(base) / len(base), 4), "candidates": results, "applied": apply}
+
+
+def pending_path(vault: str | Path) -> Path:
+    return rules_path(vault).with_name(".error_rules_pending.json")
+
+
+def apply_pending(vault: str | Path) -> int:
+    """Ghi kết quả DRY-RUN gần nhất vào kho luật (không chạy lại designer — lần chạy lại sẽ ra luật
+    KHÁC lần người dùng đã xem). Trả số luật được bật (active)."""
+    p = pending_path(vault)
+    try:
+        pending = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    except (ValueError, OSError):
+        pending = []
+    known = load_rules(vault)
+    ids = {r.get("id") for r in known}
+    new = [r for r in pending if isinstance(r, dict) and r.get("rule") and r.get("id") not in ids]
+    if new:
+        save_rules(vault, known + new)
+    p.unlink(missing_ok=True)
+    return sum(1 for r in new if r.get("status") == "active")
+
+
+def disable_rule(vault: str | Path, rule_id: str) -> bool:
+    """Rollback một luật học được (status → disabled). Trả False nếu không thấy id."""
+    rules = load_rules(vault)
+    hit = False
+    for r in rules:
+        if r.get("id") == rule_id:
+            r["status"] = "disabled"
+            hit = True
+    if hit:
+        save_rules(vault, rules)
+    return hit
+
+
 def autofix(vault: str | Path) -> dict:
     """Layer 1 (0 LLM, AN TOÀN): rebuild index (sửa index_inconsistency) rồi verify_close.
     KHÔNG tự xoá dangling link — [[X]] có thể là forward-link cố ý (đánh dấu trang sẽ viết);
@@ -287,4 +495,12 @@ def report(vault: str | Path) -> str:
         "",
     ]
     lines += [f"- {c}" for c in cons] or ["- (chưa có luật mở)"]
+    learned = load_rules(vault)
+    if learned:
+        lines += ["", "## Luật HỌC được (designer kiểu MemSkill — `--evolve`)",
+                  f"> Nạp tối đa {LEARNED_TOP_K} luật hợp nguồn nhất mỗi lần ingest. Tắt: "
+                  "`sb wiki errorbook --disable-rule <id>`.", "",
+                  "| id | Trạng thái | Δ độ phủ | Luật |", "|---|---|---:|---|"]
+        lines += [f"| {r.get('id', '?')} | {r.get('status', '?')} | {r.get('delta', '—')} | "
+                  f"{r['rule'][:110].replace('|', '/')} |" for r in learned]
     return "\n".join(lines) + "\n"

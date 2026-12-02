@@ -1,0 +1,24 @@
+[
+  {
+    "id": "60cfd2fba6",
+    "description": "",
+    "rule": "Bắt buộc rà soát và đưa toàn bộ các thực thể, thông số kỹ thuật, công thức toán học và danh sách liệt kê có trong nguồn vào trang wiki mà không được lược bỏ.",
+    "status": "active",
+    "delta": 0.056,
+    "worst": 0.0,
+    "created": "2026-12-02",
+    "origin": "designer",
+    "note": "kiểm trên 3 bộ fact; quota Gemini cạn nên chạy bằng model dự phòng"
+  },
+  {
+    "id": "0eb6472330",
+    "description": "",
+    "rule": "Giữ nguyên vẹn toàn bộ các định nghĩa định tính kèm theo điều kiện đo lường hoặc cơ chế vận hành chi tiết được mô tả trong nguồn gốc.",
+    "status": "rejected",
+    "delta": 0.003,
+    "worst": -0.083,
+    "created": "2026-12-02",
+    "origin": "designer",
+    "note": "kiểm trên 3 bộ fact; quota Gemini cạn nên chạy bằng model dự phòng"
+  }
+]

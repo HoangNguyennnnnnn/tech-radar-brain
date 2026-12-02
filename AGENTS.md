@@ -83,7 +83,7 @@ uv run sb wiki query|ask|search "<câu hỏi>"                      # truy hồi
 uv run sb wiki lint · sb wiki gate · sb wiki repair [--apply]    # sức khoẻ vault (0 LLM, repair DRY-RUN)
 uv run sb wiki dedupe → sb wiki merge "<GIỮ>" "<GỘP>" [--apply]  # gộp trùng (DRY-RUN mặc định)
 uv run sb wiki rename "<CŨ>" "<MỚI>" [--apply]                    # đổi tên trang sai nghĩa + redirect link
-uv run sb eval qa · sb eval raw · sb eval ragas [--n N]          # đo retrieval (raw = câu hỏi lấy từ NGUỒN THÔ) · câu trả lời (LLM)
+uv run sb eval qa · sb eval raw · sb eval ragas [--n N] · sb eval longctx  # đo retrieval (raw = câu hỏi lấy từ NGUỒN THÔ) · câu trả lời (LLM) · wiki vs nguồn thô
 $env:SB_VAULT_PATH="radar-vault"; uv run sb radar dedupe         # lệnh radar chạy trên radar-vault
 ```
 
@@ -167,6 +167,13 @@ hướng dẫn `docs/web-clipper.md`. Clip bằng template GỐC (`Clippings/`, 
 tiêu đề) · vault: summary đủ, aliases đủ (từ thân + LLM có duyệt), 14 gộp vault + 25 gộp radar, 2 trang đổi tên
 đúng nghĩa (`CLAUDE.md (tệp quy tắc agent)`, `HM-RAG (…)`) — chi tiết `docs/vault-review.md`. Privacy precision:
 bỏ chữ mẫu README + số thẻ kiểm độ dài theo mạng (SĐT mẫu 13 số đầu 55 từng bị coi là Mastercard).
+
+**Đợt NeurIPS 2026 (2026-12-02) — số đo đáng nhớ:**
+- Golden sinh từ CHỮ WIKI thiên vị wiki: hit@1 97.5%. Golden sinh từ NGUỒN THÔ (`sb eval golden --from-raw` → `docs/eval/golden_raw.jsonl`, 40 câu nháp, vài câu hỏi nội dung ngoài lề cần duyệt): hit@1 40.0% · @3 72.5% · @5 75.0%. Trang ERCF hay chen top câu không liên quan — cần điều tra.
+- `sb eval longctx` (wiki vs đọc thẳng nguồn thô của trang gold): golden-wiki 1.000 vs 0.643; golden-thô 0.500 vs 0.900 (wiki trả lời 55%). Lý do chính: trang cũ biên dịch MỘT lời gọi chỉ phủ 28–48% fact.
+- Biên dịch ĐỆ QUY (RLM, nguồn ≥40 fact): độ phủ fact 34.7% → 69.6% TB trên 3 paper, số liệu giữ 52% → 81%; đổi lại ~13 lời gọi tuần tự (chậm 4–18×). Trang cũ chưa được recompile.
+- Chọn trang bổ trợ (xMemory): radar-vault 9 → 0 trang gần trùng trong phần thân/10 câu; vault cá nhân không đổi (gold có thân 44/46).
+- Luật học (MemSkill, `sb wiki errorbook --evolve`): 1 luật đạt (+0.056 độ phủ trên 3 bộ fact, chạy bằng model dự phòng vì hết quota) đã bật; `--disable-rule <id>` để rollback.
 
 **Còn mở (theo thứ tự ưu tiên):**
 1. Golden set 22 câu toàn `draft` (chỉ 3 multi-hop) → mở rộng + duyệt để số eval có sức nặng (`sb eval golden`).

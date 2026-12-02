@@ -95,3 +95,65 @@ def test_extract_facts_anchors_topic_and_skips_examples(monkeypatch):
     facts.extract_facts("Nội dung tài liệu. " * 80, source_title="Chain-of-Verification")
     assert "Chain-of-Verification" in seen["p"]              # neo chủ đề
     assert "BỎ QUA" in seen["p"] and "minh hoạ" in seen["p"]  # lọc ví dụ off-topic
+
+
+# ── Phase 2 ĐỆ QUY (RLM, NeurIPS 2026) ───────────────────────────────────────────────────
+def test_parse_plan_assigns_each_fact_once_and_sweeps_leftovers_to_anchor():
+    raw = ('```json\n[{"title": "Anchor", "role": "anchor", "facts": [1, 2]},'
+           '{"title": "Con A", "role": "sub", "facts": [2, 3, 99, "x"]},'
+           '{"title": "anchor", "facts": [4]}, {"title": "Rỗng", "facts": []}]\n```')
+    plan = facts.parse_plan(raw, 5)
+    assert [p["title"] for p in plan] == ["Anchor", "Con A"]      # trùng tên + trang rỗng bị bỏ
+    assert plan[0]["facts"] == [1, 2, 4, 5] and plan[1]["facts"] == [3]
+    assert facts.parse_plan("không phải json", 5) == []
+
+
+def _many_facts(n: int) -> list[dict]:
+    return [{"entity": f"E{i}", "fact": f"Fact số {i} đạt {i}.5% trên bench", "category": "metric"}
+            for i in range(1, n + 1)]
+
+
+def test_synthesize_from_facts_recursive_gives_each_page_only_its_facts(monkeypatch):
+    import secondbrain.llm as llm
+    from secondbrain.wiki import ingestion
+
+    calls: list[str] = []
+
+    def fake(prompt: str, **_kw) -> str:
+        calls.append(prompt)
+        if "Bạn lập DÀN TRANG" in prompt:
+            return ('[{"title": "Chủ đề chính", "role": "anchor", "facts": [1, 2]},'
+                    ' {"title": "Khái niệm con", "role": "sub", "facts": [3]}]')
+        title = prompt.split("«", 1)[1].split("»", 1)[0]
+        return f"Thân trang {title}."
+
+    monkeypatch.setattr(llm, "complete", fake)
+    fs = _many_facts(facts.RECURSIVE_MIN_FACTS)
+    pages = ingestion._synthesize_from_facts(fs, ["Trang cũ"], ["pin quan trọng"], "fb")
+    assert [t for t, _ in pages] == ["Chủ đề chính", "Khái niệm con"]
+    assert len(calls) == 3                                     # 1 dàn trang + 2 lời gọi con
+    sub = next(c for c in calls if "«Khái niệm con»" in c)
+    assert "Fact số 3 " in sub and "Fact số 1 " not in sub     # lời gọi con chỉ thấy fact của nó
+    anchor = next(c for c in calls if "«Chủ đề chính»" in c)
+    assert "pin quan trọng" in anchor and "Fact số 40 " in anchor   # pin + fact sót → Anchor
+    assert "[[Khái niệm con]]" in anchor                        # nối được trang cùng đợt
+
+
+def test_synthesize_from_facts_falls_back_to_single_call(monkeypatch):
+    import secondbrain.llm as llm
+    from secondbrain.wiki import ingestion
+
+    calls: list[str] = []
+
+    def fake(prompt: str, **_kw) -> str:
+        calls.append(prompt)
+        if "Bạn lập DÀN TRANG" in prompt:
+            return "xin lỗi, không lập được"
+        return "=== PAGE: Một trang ===\nThân."
+
+    monkeypatch.setattr(llm, "complete", fake)
+    pages = ingestion._synthesize_from_facts(_many_facts(45), [], [], "fb")
+    assert [t for t, _ in pages] == ["Một trang"] and len(calls) == 2
+    calls.clear()
+    ingestion._synthesize_from_facts(_many_facts(5), [], [], "fb")   # ít fact: 1 lời gọi như cũ
+    assert len(calls) == 1 and "Bạn lập DÀN TRANG" not in calls[0]

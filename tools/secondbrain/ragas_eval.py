@@ -216,6 +216,164 @@ def evaluate(
             "config": _config(k, len(items), gen_task, judge_task, judge_model)}
 
 
+# ── Đối chứng "ngữ cảnh dài": đọc THẲNG nguồn thô, không qua wiki ───────────────────────────
+# EvoMemBench (arXiv 2605.18421, NeurIPS 2026): baseline đưa thẳng ngữ cảnh gốc cho model "vẫn
+# rất mạnh" — một hệ bộ nhớ phải chứng minh nó hơn việc đó. Nhánh THÔ được cho sẵn đúng nguồn của
+# trang gold (oracle, 0 lỗi truy hồi) → là TRẦN TRÊN của đọc-ngữ-cảnh-dài; wiki thua ở đâu thì
+# lớp biên dịch đang làm rơi thông tin ở đó, thắng ở đâu thì biên dịch đáng tiền ở đó.
+RAW_BUDGET = 120_000        # ký tự nguồn thô tối đa mỗi câu (~30–40k token)
+
+
+def answer_correctness(ask: Ask, question: str, answer: str, reference: str) -> float | None:
+    """Tỷ lệ ý của `reference` mà CÂU TRẢ LỜI nêu đúng (từ chối → 0). Chỉ nhìn answer + reference
+    nên so được giữa hai nhánh có ngữ cảnh khác cỡ hẳn — faithfulness/context_* thì không (judge
+    chỉ thấy `CTX_CHARS` mỗi context, nhánh thô dài gấp chục lần)."""
+    if abstained(answer):
+        return 0.0
+    out = _parse_json(ask(
+        "Tách ĐÁP ÁN THAM CHIẾU thành các ý, rồi với MỖI ý xét CÂU TRẢ LỜI có nêu đúng ý đó không "
+        '(1 = có, 0 = không hoặc sai). Chỉ trả JSON list: [{"claim": "...", "stated": 1}].\n\n'
+        f"Câu hỏi: {question}\nĐáp án tham chiếu: {reference}\nCâu trả lời: {answer}"
+    ))
+    if not isinstance(out, list) or not out:
+        return None
+    bits = [_bit(o.get("stated")) if isinstance(o, dict) else None for o in out]
+    return None if None in bits else sum(bits) / len(bits)
+
+
+def raw_contexts(vault: Path, gold_notes: list[str], budget: int = RAW_BUDGET) -> list[str]:
+    """Nguồn THÔ (frontmatter `sources`) của các trang gold, nguyên văn tới `budget` ký tự. Bỏ
+    note nhạy cảm (không gửi cloud LLM) và cite trỏ ngược vào `_Wiki`."""
+    from . import wiki
+    from .wiki.pages import title_resolver
+
+    pages = {p.title: p for p in wiki.iter_wiki_pages(vault)}
+    canon = title_resolver(pages)
+    out: list[str] = []
+    seen: set[str] = set()
+    left = budget
+    for g in gold_notes:
+        page = pages.get(canon(g) or "")
+        if page is None:
+            continue
+        for n in wiki.load_raw_sources(vault, page.meta.get("sources") or []):
+            key = str(n.path)
+            if key in seen or "_Wiki" in n.path.parts or wiki.is_sensitive_note(n):
+                continue
+            seen.add(key)
+            text = f"# {n.title}\n{n.body}"[:left]
+            out.append(text)
+            left -= len(text)
+            if left <= 0:
+                return out
+    return out
+
+
+def compare_long_context(
+    vault: str | Path, golden: list[dict], *, k: int = 5, budget: int = RAW_BUDGET,
+    limit: int = 0, gen_task: str = "compile", judge_task: str = "cheap",
+    judge_model: str | None = None, progress: Callable[[str], None] | None = None,
+) -> dict:
+    """Cùng câu hỏi, cùng prompt sinh, hai nhánh ngữ cảnh: WIKI (đường production `query_context`,
+    k trang) vs THÔ (nguồn thô của trang gold). Chỉ câu có đáp án tham chiếu + có nguồn thô."""
+    from . import llm
+    from .eval import vault_snapshot
+
+    def ask(p: str) -> str:
+        return llm.complete(p, task=judge_task, model=judge_model, temperature=0.0)
+
+    items = [g for g in golden
+             if g.get("answer") and g.get("gold_notes") and g.get("type") != "abstention"]
+    items = items[:limit] if limit else items
+    rows: list[dict] = []
+    skipped = 0
+    with vault_snapshot(vault) as snap:
+        for i, g in enumerate(items, 1):
+            q, ref = g["question"], g["answer"]
+            if progress:
+                progress(f"[{i}/{len(items)}] {q[:70]}")
+            raw = raw_contexts(snap, g["gold_notes"], budget)
+            if not raw:
+                skipped += 1                          # trang gold tự viết, không có nguồn thô
+                continue
+            row: dict = {"question": q, "type": g.get("type", "single-hop")}
+            for arm, ctxs in (("wiki", contexts(snap, q, k)), ("raw", raw)):
+                try:
+                    prompt = _GEN_PROMPT.format(ctx=_numbered(ctxs) or "(trống)", question=q)
+                    ans = llm.complete(prompt, task=gen_task, temperature=0.0).strip()
+                    row[arm] = {
+                        "answer": ans, "abstained": abstained(ans),
+                        "ctx_chars": sum(len(c) for c in ctxs),
+                        "answer_correctness": answer_correctness(ask, q, ans, ref),
+                        "answer_relevancy": answer_relevancy(ask, q, ans),
+                    }
+                except Exception as e:  # noqa: BLE001 — 1 nhánh lỗi (quota…) không sập cả lượt
+                    row[arm] = {"error": f"{type(e).__name__}: {str(e)[:160]}"}
+            rows.append(row)
+    return {"rows": rows, "skipped_no_raw": skipped,
+            "config": {**_config(k, len(items), gen_task, judge_task, judge_model),
+                       "raw_budget": budget}}
+
+
+def _arm_summary(rows: list[dict], arm: str) -> dict[str, tuple]:
+    sel = [r[arm] for r in rows if "error" not in r.get(arm, {"error": 1})]
+    out: dict[str, tuple] = {"answer_rate": (
+        sum(0.0 if s["abstained"] else 1.0 for s in sel) / len(sel) if sel else None, len(sel))}
+    for m in ("answer_correctness", "answer_relevancy", "ctx_chars"):
+        vals = [s[m] for s in sel if s.get(m) is not None]
+        out[m] = (sum(vals) / len(vals) if vals else None, len(vals))
+    return out
+
+
+def report_long_context(result: dict) -> str:
+    rows, cfg = result["rows"], result["config"]
+    w, r = _arm_summary(rows, "wiki"), _arm_summary(rows, "raw")
+    both = [x for x in rows if all(x.get(a, {}).get("answer_correctness") is not None
+                                   for a in ("wiki", "raw"))]
+    win = sum(x["wiki"]["answer_correctness"] > x["raw"]["answer_correctness"] for x in both)
+    loss = sum(x["wiki"]["answer_correctness"] < x["raw"]["answer_correctness"] for x in both)
+
+    def f(v: tuple, pct: bool = False) -> str:
+        if v[0] is None:
+            return "—"
+        return f"{v[0]:,.0f}" if not pct else f"{v[0]:.3f}"
+
+    out = [
+        "# Đối chứng ngữ cảnh dài — wiki đã biên dịch vs đọc thẳng nguồn thô", "",
+        f"> `sb eval longctx` · {cfg['date']} · {len(rows)} câu có nguồn thô "
+        f"(bỏ {result['skipped_no_raw']} câu trang gold không có nguồn thô) · wiki k={cfg['k']} · "
+        f"thô ≤{cfg['raw_budget']:,} ký tự/câu", ">",
+        f"> generator `{cfg['generator']}` · judge `{cfg['judge']}`", "",
+        "| Nhánh | answer_rate | answer_correctness | answer_relevancy | Ký tự ngữ cảnh TB |",
+        "|---|---|---|---|---|",
+        f"| Wiki (production) | {f(w['answer_rate'], 1)} | {f(w['answer_correctness'], 1)} | "
+        f"{f(w['answer_relevancy'], 1)} | {f(w['ctx_chars'])} |",
+        f"| Nguồn thô (oracle) | {f(r['answer_rate'], 1)} | {f(r['answer_correctness'], 1)} | "
+        f"{f(r['answer_relevancy'], 1)} | {f(r['ctx_chars'])} |", "",
+        f"Theo từng câu (answer_correctness): wiki hơn **{win}**, thua **{loss}**, "
+        f"hoà **{len(both) - win - loss}** / {len(both)}.", "",
+        "## Đọc số cho đúng", "",
+        "- Nhánh thô là **oracle**: được cho sẵn đúng nguồn của trang gold, không có lỗi truy hồi →"
+        " trần trên của đọc-ngữ-cảnh-dài. Wiki phải tự tìm trang trong toàn vault.",
+        "- `answer_correctness` = tỷ lệ ý của đáp án tham chiếu mà câu trả lời nêu đúng (judge "
+        "chỉ thấy câu trả lời + tham chiếu → so được giữa hai nhánh). Câu từ chối = 0.",
+        "- Golden set nhỏ, toàn `draft` → chỉ báo xu hướng.", "",
+        "## Chi tiết", "", "| # | Câu hỏi | AC wiki | AC thô | ký tự wiki | ký tự thô |",
+        "|---|---|---|---|---|---|",
+    ]
+    for i, x in enumerate(rows, 1):
+        cells = []
+        for a in ("wiki", "raw"):
+            s = x.get(a, {})
+            v = s.get("answer_correctness")
+            cells.append("lỗi" if "error" in s else ("—" if v is None else f"{v:.2f}"))
+        q = x["question"].replace("|", "/")[:70]
+        out.append(f"| {i} | {q} | {cells[0]} | {cells[1]} | "
+                   f"{x.get('wiki', {}).get('ctx_chars', '—')} | "
+                   f"{x.get('raw', {}).get('ctx_chars', '—')} |")
+    return "\n".join(out) + "\n"
+
+
 def _config(k, n, gen_task, judge_task, judge_model) -> dict:
     from .config import get_settings
 

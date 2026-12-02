@@ -377,17 +377,48 @@ _GOLDEN_PROMPT = (
 )
 
 
-def generate_golden(vault: str | Path, *, n: int = 20) -> list[dict]:
-    """Sinh NHÁP golden set từ vault (LLM đề xuất câu hỏi, gold_notes = trang nguồn)."""
+_GOLDEN_RAW_PROMPT = (
+    "Từ ĐOẠN NGUỒN dưới đây, sinh 1 câu hỏi kiểm tra BẰNG TIẾNG VIỆT về MỘT fact cụ thể (tên, số "
+    "liệu, quan hệ, kết luận) mà đáp án NẰM TRONG đoạn, kèm đáp án ngắn. KHÔNG chép nguyên câu của "
+    "đoạn làm câu hỏi; bỏ qua mục lục, trích dẫn, tên tác giả. Trả DUY NHẤT JSON: "
+    '{"question": "...", "answer": "..."}.\n\n# Nguồn: '
+)
+
+
+def _raw_window(body: str, rng, width: int = 2000) -> str:
+    """Một cửa sổ ngẫu nhiên trong thân nguồn (không chỉ phần đầu — abstract dễ đoán nhất)."""
+    body = body.strip()
+    if len(body) <= width:
+        return body
+    start = rng.randrange(0, len(body) - width)
+    nl = body.find("\n", start)
+    start = nl + 1 if 0 <= nl < start + width // 2 else start
+    return body[start:start + width]
+
+
+def generate_golden(
+    vault: str | Path, *, n: int = 20, from_raw: bool = False, seed: int | None = None,
+) -> list[dict]:
+    """Sinh NHÁP golden set (LLM đề xuất câu hỏi + đáp án; người CHỐT rồi mới tính số).
+
+    `from_raw=False`: hỏi từ CHỮ TRANG WIKI (gold_notes = trang đó) — nhanh nhưng THIÊN VỊ wiki:
+    đo `sb eval longctx` 2026-12-02, câu sinh kiểu này luôn trả lời được từ wiki kể cả khi trang
+    chứa ý ngoài nguồn. `from_raw=True`: hỏi từ một đoạn NGẪU NHIÊN của NGUỒN THÔ, gold_notes = các
+    trang wiki trích nguồn đó → đo đúng "wiki có giữ được điều nguồn nói không". Note nhạy cảm và
+    nguồn chưa trang nào trích bị bỏ.
+    """
     import random
 
     from . import llm, wiki
 
+    rng = random.Random(seed)
+    if from_raw:
+        return _golden_from_raw(vault, n, rng)
     pages = [
         p for p in wiki.iter_wiki_pages(vault) if str(p.meta.get("type")) not in wiki._NAV_TYPES
     ]
     out: list[dict] = []
-    for p in random.sample(pages, k=min(n, len(pages))):
+    for p in rng.sample(pages, k=min(n, len(pages))):
         try:
             raw = llm.complete(_GOLDEN_PROMPT + f"{p.title}\n{p.body[:1500]}", task="cheap")
         except Exception:  # noqa: BLE001
@@ -398,6 +429,45 @@ def generate_golden(vault: str | Path, *, n: int = 20) -> list[dict]:
         out.append({
             "question": obj.get("question", ""), "gold_notes": [p.title],
             "answer": obj.get("answer", ""), "type": "single-hop", "status": "draft",
+        })
+    return out
+
+
+def _golden_from_raw(vault: str | Path, n: int, rng) -> list[dict]:
+    from . import llm, wiki
+    from .vault_io import load_note
+    from .wiki.ledger import _resolve_source_cite
+
+    citing: dict[str, list[str]] = {}               # đường dẫn note thô → trang wiki trích nó
+    for p in wiki.iter_wiki_pages(vault):
+        if not wiki._is_active(p) or wiki.is_sensitive_note(p):
+            continue
+        for s in p.meta.get("sources") or []:
+            rp = _resolve_source_cite(vault, str(s))
+            if rp is not None and "_Wiki" not in rp.parts:
+                citing.setdefault(str(rp), []).append(p.title)
+    raws = []
+    for path in sorted(citing):
+        try:
+            note = load_note(path)
+        except (OSError, ValueError):
+            continue
+        if not wiki.is_sensitive_note(note) and len(note.body.strip()) >= 300:
+            raws.append(note)
+    out: list[dict] = []
+    for note in rng.sample(raws, k=min(n, len(raws))):
+        try:
+            raw = llm.complete(
+                _GOLDEN_RAW_PROMPT + f"{note.title}\n{_raw_window(note.body, rng)}", task="cheap")
+        except Exception:  # noqa: BLE001
+            continue
+        obj = llm.parse_json(raw, dict)
+        if not obj or not obj.get("question") or not obj.get("answer"):
+            continue
+        out.append({
+            "question": obj["question"], "gold_notes": citing[str(note.path)][:3],
+            "answer": obj["answer"], "type": "single-hop", "status": "draft",
+            "origin": "raw", "source": note.path.stem,
         })
     return out
 

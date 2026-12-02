@@ -132,6 +132,35 @@ def eval_ragas_cmd(
     Path(out).with_suffix(".jsonl").write_text(rows, encoding="utf-8")
 
 
+@eval_app.command("longctx")
+def eval_longctx_cmd(
+    golden: str = _GOLDEN,
+    k: int = typer.Option(5, "--k", help="Số trang wiki đưa LLM (nhánh wiki)"),
+    n: int = typer.Option(0, "--n", help="Giới hạn số câu (0 = tất cả)"),
+    budget: int = typer.Option(120_000, "--budget", help="Ký tự nguồn thô tối đa mỗi câu"),
+    judge_model: str = typer.Option("", "--judge-model", help="Model judge (rỗng = SB_LLM_CHEAP)"),
+    out: str = typer.Option("docs/eval/longctx-report.md", "--out", help="File báo cáo"),
+) -> None:
+    """Đối chứng NGỮ CẢNH DÀI: wiki đã biên dịch vs đọc thẳng nguồn thô của trang gold.
+
+    Cần LLM (~3 call/nhánh/câu). Chỉ câu có `answer` tham chiếu + trang gold có nguồn thô; note
+    nhạy cảm bị loại. Chạy trên bản sao vault. Chi tiết → <out>.jsonl.
+    """
+    from . import ragas_eval as rg
+
+    if not (gold := _golden(golden)):
+        return
+    with console.status("Đối chứng ngữ cảnh dài: chuẩn bị bản sao vault...") as st:
+        res = rg.compare_long_context(get_settings().vault_path, gold, k=k, limit=n,
+                                      budget=budget, judge_model=judge_model or None,
+                                      progress=st.update)
+    text = rg.report_long_context(res)
+    console.print(text)
+    _save_report(text, out)
+    rows = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in res["rows"])
+    Path(out).with_suffix(".jsonl").write_text(rows, encoding="utf-8")
+
+
 @eval_app.command("bench")
 def eval_bench_cmd(
     n: int = typer.Option(200, "--n", help="Số câu hỏi mỗi bộ"),
@@ -157,13 +186,16 @@ def eval_bench_cmd(
 def eval_golden_cmd(
     n: int = typer.Option(20, "--n", help="Số câu sinh"),
     out: str = typer.Option("docs/eval/golden_qa.jsonl", "--out", help="File golden JSONL"),
+    from_raw: bool = typer.Option(
+        False, "--from-raw", help="Hỏi từ NGUỒN THÔ (không thiên vị chữ wiki) thay vì từ trang"),
+    seed: int = typer.Option(0, "--seed", help="Hạt ngẫu nhiên (0 = ngẫu nhiên)"),
 ) -> None:
     """Sinh NHÁP golden set từ vault (LLM đề xuất câu hỏi + gold_notes). Người CHỐT rồi mới eval."""
     from . import eval as ev
 
     vault = get_settings().vault_path
     with console.status("LLM đang đề xuất câu hỏi từ vault..."):
-        items = ev.generate_golden(vault, n=n)
+        items = ev.generate_golden(vault, n=n, from_raw=from_raw, seed=seed or None)
     p = Path(out)
     p.parent.mkdir(parents=True, exist_ok=True)
     with p.open("a", encoding="utf-8") as f:
@@ -1259,16 +1291,47 @@ def wiki_errorbook(
         0, "--verify-facts", help="Layer-2 (LLM): kiểm N trang claim-vô-căn-cứ vs nguồn (0=tắt)"
     ),
     out: str = typer.Option("", "--out", help="Ghi báo cáo markdown ra file"),
+    evolve: bool = typer.Option(
+        False, "--evolve", help="Designer (LLM): đề xuất luật mới từ ca khó + kiểm bằng độ phủ"),
+    apply: bool = typer.Option(
+        False, "--apply", help="Ghi luật đạt (kèm --evolve: chạy+ghi; không: ghi DRY-RUN cũ)"),
+    samples: int = typer.Option(3, "--samples", help="Số bộ fact dùng kiểm luật (--evolve)"),
+    max_new: int = typer.Option(3, "--max-new", help="Tối đa số luật đề xuất (--evolve)"),
+    disable_rule: str = typer.Option("", "--disable-rule", help="Tắt (rollback) luật học theo id"),
 ) -> None:
     """Error Book (LLM-Wiki SOTA): giữ sổ lỗi bền + luật INJECT vào ingest → LLM ngừng lặp lỗi.
 
     Vòng discover→constrain→inject→verify→close. Lõi 0 LLM. Luật lỗi mở tự nhét vào compile
     prompt mỗi lần `sb wiki ingest`. `--fix`: Layer-1 an toàn (rebuild index, không xoá dangling).
     `--verify-facts N`: Layer-2 LLM đối chiếu N trang với nguồn (tốn token).
+    `--evolve` (MemSkill, NeurIPS 2026): LLM đề xuất luật từ ca khó, chỉ GIỮ luật làm tăng độ phủ
+    fact khi biên dịch lại bộ fact đã lưu; DRY-RUN trừ khi có `--apply`.
     """
     from . import errorbook
 
     vault = get_settings().vault_path
+    if disable_rule:
+        ok = errorbook.disable_rule(vault, disable_rule)
+        console.print("[green]✓ Đã tắt luật.[/]" if ok
+                      else f"[red]Không thấy luật {disable_rule}[/]")
+    if evolve:
+        with console.status("Designer: phân tích ca khó + kiểm luật bằng độ phủ fact..."):
+            ev = errorbook.evolve_rules(vault, max_new=max_new, samples=samples, apply=apply)
+        if "error" in ev and not ev.get("candidates"):
+            console.print(f"[yellow]{ev['error']}[/]")
+        else:
+            console.print(f"[cyan]Designer:[/] {ev['cases']} ca khó · {ev['validation_sets']} bộ "
+                          f"fact kiểm · độ phủ gốc {ev['baseline']:.3f}")
+            for c in ev["candidates"]:
+                mark = "[green]ĐẠT[/]" if c["accepted"] else "[red]loại[/]"
+                console.print(f"  {mark} Δ{c['delta']:+.3f} (tệ nhất {c['worst']:+.3f}) · "
+                              f"{escape(c['rule'])}")
+            console.print("[green]✓ Đã ghi kho luật.[/]" if ev["applied"]
+                          else "[yellow]DRY-RUN — `sb wiki errorbook --apply` để ghi ĐÚNG các luật "
+                          "đã kiểm này vào kho (không chạy lại).[/]")
+    elif apply:
+        n_on = errorbook.apply_pending(vault)
+        console.print(f"[green]✓ Ghi kết quả DRY-RUN gần nhất vào kho: bật {n_on} luật.[/]")
     stat = errorbook.discover(vault)
     if verify_facts > 0:
         with console.status(f"Layer-2: LLM kiểm {verify_facts} trang..."):

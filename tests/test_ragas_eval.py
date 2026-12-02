@@ -160,3 +160,72 @@ def test_evaluate_records_llm_errors_per_row(tmp_path: Path, monkeypatch):
     res = rg.evaluate(vault, [{"question": "q", "type": "single-hop"}])
     assert res["rows"][0]["error"].startswith("RuntimeError") and res["ceiling"] is None
     assert "lỗi gọi LLM: 1" in rg.report(res)
+
+
+# ── Đối chứng ngữ cảnh dài (EvoMemBench, NeurIPS 2026) ───────────────────────────────────
+def test_answer_correctness_is_stated_fraction_and_abstain_is_zero():
+    ok = _script('[{"claim": "a", "stated": 1}, {"claim": "b", "stated": 0}]')
+    assert rg.answer_correctness(ok, "q", "trả lời a", "a và b") == 0.5
+    assert rg.answer_correctness(_script("rác"), "q", "trả lời", "a") is None
+    assert rg.answer_correctness(_script(), "q", "Không đủ thông tin.", "a") == 0.0  # 0 call
+
+
+def _longctx_vault(tmp_path: Path) -> Path:
+    vault = tmp_path / "vault"
+    (vault / "00_Inbox").mkdir(parents=True)
+    (vault / "_Wiki").mkdir()
+    (vault / "00_Inbox" / "mem0.md").write_text(
+        "---\ntags: []\n---\nMem0 là kiến trúc bộ nhớ dài hạn cho AI agent. " + "x" * 300 + "\n",
+        encoding="utf-8")
+    (vault / "00_Inbox" / "kin.md").write_text(
+        "---\ntags: [confidential]\n---\nMem0 bí mật nội bộ.\n", encoding="utf-8")
+    (vault / "_Wiki" / "Mem0.md").write_text(
+        "---\ntype: concept\nsummary: bộ nhớ dài hạn\nsources: [mem0, kin]\n---\n"
+        "Mem0 là kiến trúc bộ nhớ dài hạn cho AI agent.\n", encoding="utf-8")
+    (vault / "_Wiki" / "Tự viết.md").write_text(
+        "---\ntype: note\nsummary: ghi chú\n---\nTrang tự viết không có nguồn thô.\n",
+        encoding="utf-8")
+    return vault
+
+
+def test_raw_contexts_reads_gold_sources_skips_sensitive_and_caps_budget(tmp_path: Path):
+    vault = _longctx_vault(tmp_path)
+    ctx = rg.raw_contexts(vault, ["Mem0"])
+    assert len(ctx) == 1 and "bộ nhớ dài hạn" in ctx[0] and "bí mật" not in ctx[0]
+    assert sum(map(len, rg.raw_contexts(vault, ["Mem0"], budget=50))) == 50
+    assert rg.raw_contexts(vault, ["Tự viết"]) == [] and rg.raw_contexts(vault, ["Ma"]) == []
+
+
+def test_compare_long_context_end_to_end(tmp_path: Path, monkeypatch):
+    vault = _longctx_vault(tmp_path)
+    before = {p: p.read_bytes() for p in vault.rglob("*") if p.is_file()}
+
+    import secondbrain.embeddings as emb
+    import secondbrain.llm as llm
+
+    def fake(prompt: str, **_kw) -> str:
+        if "Trả lời câu hỏi CHỈ dựa trên NGỮ CẢNH" in prompt:
+            return "Mem0 là bộ nhớ dài hạn."
+        if "CÂU TRẢ LỜI có nêu đúng" in prompt:
+            return '[{"claim": "bộ nhớ dài hạn", "stated": 1}]'
+        if "câu hỏi khác nhau" in prompt:
+            return '{"questions": ["Mem0 là gì?"], "noncommittal": 0}'
+        raise AssertionError(f"prompt lạ: {prompt[:80]}")
+
+    monkeypatch.setattr(emb, "embed", lambda ts: [[1.0, 0.0] for _ in ts])
+    monkeypatch.setattr(llm, "complete", fake)
+    golden = [
+        {"question": "Mem0 là kiến trúc bộ nhớ gì?", "gold_notes": ["Mem0"],
+         "answer": "Bộ nhớ dài hạn", "type": "single-hop"},
+        {"question": "Trang tự viết nói gì?", "gold_notes": ["Tự viết"], "answer": "x"},
+        {"question": "Không có đáp án tham chiếu", "gold_notes": ["Mem0"]},
+    ]
+    res = rg.compare_long_context(vault, golden, k=3)
+
+    assert {p: p.read_bytes() for p in vault.rglob("*") if p.is_file()} == before
+    assert res["skipped_no_raw"] == 1 and len(res["rows"]) == 1
+    row = res["rows"][0]
+    assert row["wiki"]["answer_correctness"] == row["raw"]["answer_correctness"] == 1.0
+    assert row["raw"]["ctx_chars"] > row["wiki"]["ctx_chars"] > 0
+    text = rg.report_long_context(res)
+    assert "| Nguồn thô (oracle) | 1.000 | 1.000 |" in text and "hoà **1** / 1" in text

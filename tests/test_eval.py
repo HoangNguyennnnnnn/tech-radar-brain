@@ -123,3 +123,31 @@ def test_bench_public_rejects_unknown_set():
     """--sets sai tên phải fail NGAY (trước khi tải data/embed) với danh sách hợp lệ."""
     with pytest.raises(ValueError, match="jsquad-ja"):
         ev.bench_public(n=1, sets="hotpot,tieng-phap")
+
+
+def test_generate_golden_from_raw_asks_about_cited_raw_only(tmp_path: Path, monkeypatch):
+    # Golden sinh từ CHỮ WIKI thiên vị wiki (longctx 2026-12-02) → sinh từ NGUỒN THÔ, gold_notes =
+    # trang trích nguồn đó. Nguồn chưa trang nào trích / note nhạy cảm không được dùng.
+    inbox, wd = tmp_path / "00_Inbox", tmp_path / "_Wiki"
+    inbox.mkdir()
+    wd.mkdir()
+    body = "Paper này đo recall@5 đạt 91.2% trên HotpotQA. " * 20
+    (inbox / "paper.md").write_text(f"---\ncreated: x\n---\n{body}\n", encoding="utf-8")
+    (inbox / "mo-coi.md").write_text(f"---\ncreated: x\n---\n{body}\n", encoding="utf-8")
+    (inbox / "kin.md").write_text(f"---\ntags: [confidential]\n---\n{body}\n", encoding="utf-8")
+    (wd / "Recall.md").write_text("---\ntype: concept\nsources: [paper, kin]\n---\nThân.\n",
+                                  encoding="utf-8")
+    seen: list[str] = []
+
+    def fake(prompt: str, **_kw) -> str:
+        seen.append(prompt)
+        return '{"question": "Recall@5 trên HotpotQA là bao nhiêu?", "answer": "91.2%"}'
+
+    import secondbrain.llm as llm
+
+    monkeypatch.setattr(llm, "complete", fake)
+    items = ev.generate_golden(tmp_path, n=5, from_raw=True, seed=1)
+    assert len(items) == 1 and len(seen) == 1      # chỉ nguồn được trích, không nhạy cảm
+    it = items[0]
+    assert it["gold_notes"] == ["Recall"] and it["origin"] == "raw" and it["source"] == "paper"
+    assert "Paper này đo recall@5" in seen[0] and it["status"] == "draft"

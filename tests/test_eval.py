@@ -17,9 +17,10 @@ def test_recall_at_k_loose_match():
 
 def test_load_golden_skips_comments(tmp_path: Path):
     f = tmp_path / "g.jsonl"
-    f.write_text('# comment\n\n{"question":"q","gold_notes":["A"]}\n', encoding="utf-8")
+    f.write_text('# comment\n\n{"question":"q","gold_notes":["A"]}\n'
+                 '{"question":"rác","gold_notes":["A"],"status":"invalid"}\n', encoding="utf-8")
     g = ev.load_golden(f)
-    assert len(g) == 1 and g[0]["question"] == "q"
+    assert len(g) == 1 and g[0]["question"] == "q"          # câu đã duyệt là invalid bị bỏ
 
 
 def test_retrieval_report_measures_query_context_on_a_copy(tmp_path: Path, monkeypatch):

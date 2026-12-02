@@ -237,9 +237,12 @@ _TOOLS = [
     {
         "name": "wiki_update",
         "description": (
-            "UPDATE an toàn (Mem0/A-MEM): BỔ SUNG tri thức mới vào trang ĐÃ CÓ, KHÔNG ghi đè "
-            "(append section có ngày + hợp nhất sources). Nếu info mới TRÁI claim cũ → truyền "
-            "contradicts để gắn cờ ⚠️ Mâu thuẫn. Trả review_neighbors (trang cần rà lại sau update)."
+            "CẬP NHẬT tri thức vào trang ĐÃ CÓ = SỬA TẠI CHỖ (chuẩn OKF): đưa ý mới vào ĐÚNG mục "
+            "của trang, KHÔNG nối mục 'Cập nhật [ngày]'. Server có LLM → tự viết lại qua cổng "
+            "0-LLM (giữ số liệu/link cũ, không bịa); IDE agent → trả action=integrate_required "
+            "kèm thân trang hiện tại: BẠN viết lại TOÀN BỘ trang đã tích hợp rồi wiki_save. "
+            "Info mới TRÁI claim cũ → truyền contradicts (claim cũ được thay, ghi log). "
+            "Trả review_neighbors."
         ),
         "inputSchema": {
             "type": "object",
@@ -905,7 +908,7 @@ class MCPServer:
         aliases: list[str] | None = None, page_type: str | None = None,
         summary: str | None = None,
     ) -> dict:
-        from . import wiki
+        from . import vault_io, wiki
 
         if not title or not body:
             return {"error": "title + body required"}
@@ -914,11 +917,18 @@ class MCPServer:
             return {"error": f"type không hợp lệ: {page_type!r} (concept|entity|note)"}
         # Mem0: quyết định ADD/UPDATE/NOOP TRƯỚC khi ghi (cảnh báo nếu khái niệm đã có trang).
         decision = wiki.resolve_action(self.vault_path, title, body=body)
+        old_page = self.vault_path / "_Wiki" / f"{wiki.safe_title(title)}.md"
+        old_body = vault_io.load_note(old_page).body if old_page.exists() else ""
         res = wiki.save_page(self.vault_path, title, body, sources=sources, aliases=aliases,
                              page_type=page_type or None, summary=summary, replace=True)
         if "error" in res:                     # body ghi đè quá ngắn → không ghi, trả hướng dẫn
             return res
         res["decision"] = decision["action"]
+        # Ghi đè trang đã có = viết lại tại chỗ → soi cổng 0-LLM (KHÔNG chặn: agent có thể đang
+        # sửa claim sai) và báo nếu rơi số liệu / link cũ / còn mục 'Cập nhật [ngày]'.
+        if old_body and (warn := wiki.rewrite_guard(old_body, body, new_info=body)):
+            res["rewrite_warning"] = (f"{warn} — nếu không cố ý, wiki_query đọc lại bản cũ và "
+                                      "wiki_save bản giữ đủ.")
         if decision["action"] == "update":
             res["note"] = (
                 f"Concept đã có trang [[{decision['target']}]] — vừa GHI ĐÈ. Nếu chỉ muốn "
@@ -988,16 +998,42 @@ class MCPServer:
         self, title: str, new_info: str, sources: list[str] | None = None,
         contradicts: str | None = None,
     ) -> dict:
-        """UPDATE an toàn (A-MEM/Mem0): BỔ SUNG tri thức mới vào trang đã có, KHÔNG ghi đè.
+        """CẬP NHẬT = SỬA TẠI CHỖ (OKF): đưa `new_info` vào đúng mục của trang, không nối đuôi.
 
-        `contradicts`: claim cũ mà info mới mâu thuẫn → gắn cờ ⚠️ cho người duyệt.
+        Server tự gọi LLM được → `merge_page(integrate=True)` (cổng 0-LLM; bị chặn → lùi về nối
+        thêm, kèm `integrate_rejected`). Chạy dưới IDE agent (LLM là agent) → KHÔNG nối: trả
+        `integrate_required` + thân trang để agent viết lại rồi `wiki_save`.
+        `contradicts`: claim cũ mà info mới thay thế (sai/lỗi thời).
         """
         from . import wiki
+        from .agent_host import should_delegate_to_agent
+        from .vault_io import load_note
 
         if not title or not new_info:
             return {"error": "title + new_info required"}
+        page = self.vault_path / "_Wiki" / f"{wiki.safe_title(title)}.md"
+        if should_delegate_to_agent() and page.exists():
+            cur = _slice_body(load_note(page).body)
+            return {
+                "action": "integrate_required", "title": wiki.safe_title(title),
+                "current_body": cur["body"], "new_info": new_info,
+                **({"truncated": True, "next_offset": cur["next_offset"]}
+                   if cur.get("truncated") else {}),
+                "contradicts": contradicts or "",
+                "instructions": (
+                    "SỬA TẠI CHỖ (chuẩn OKF), KHÔNG nối mục 'Cập nhật [ngày]': viết lại TOÀN BỘ "
+                    "thân trang, đưa new_info vào ĐÚNG mục (sửa câu cũ / thêm câu, hàng bảng; mục "
+                    "## mới chỉ khi chưa có mục hợp). GIỮ mọi fact, số liệu, công thức, bảng, "
+                    "[[link]] cũ" + (" — trừ claim trong `contradicts`: THAY bằng info mới" if
+                                     contradicts else "") + ". Trang đang có mục 'Cập nhật "
+                    "[ngày]' cũ → gộp luôn vào đúng mục. Rồi gọi wiki_save(title, body, sources)"
+                    + (". Thân bị cắt (truncated) → wiki_read phần còn lại trước khi viết."
+                       if cur.get("truncated") else ".")
+                ),
+            }
         res = wiki.merge_page(
-            self.vault_path, title, new_info, sources=sources, contradicts=contradicts
+            self.vault_path, title, new_info, sources=sources, contradicts=contradicts,
+            integrate=True,
         )
         res["auto_linked"] = wiki.evolve_neighbors(self.vault_path, title)
         res["marked_sources"] = wiki.mark_sources_from_cites(self.vault_path, sources)

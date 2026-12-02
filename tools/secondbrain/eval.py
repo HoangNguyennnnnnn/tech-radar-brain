@@ -53,7 +53,8 @@ def recall_at_k(retrieved: list[str], gold: list[str]) -> float:
 
 
 def load_golden(path: str | Path) -> list[dict]:
-    """Đọc golden set JSONL (bỏ dòng trống/comment '#')."""
+    """Đọc golden set JSONL (bỏ dòng trống/comment '#' và câu đã duyệt là `status: invalid` —
+    giữ trong file để biết vì sao loại, không tính vào số đo)."""
     p = Path(path)
     if not p.exists():
         return []
@@ -61,7 +62,9 @@ def load_golden(path: str | Path) -> list[dict]:
     for ln in p.read_text(encoding="utf-8").splitlines():
         ln = ln.strip()
         if ln and not ln.startswith("#"):
-            out.append(json.loads(ln))
+            row = json.loads(ln)
+            if row.get("status") != "invalid":
+                out.append(row)
     return out
 
 

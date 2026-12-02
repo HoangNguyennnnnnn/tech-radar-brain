@@ -507,11 +507,29 @@ def radar_terms(
 @radar_app.command("dedupe")
 def radar_dedupe(
     threshold: float = typer.Option(0.85, "--threshold", help="Ngưỡng cosine coi là trùng nghĩa"),
+    judge: bool = typer.Option(
+        False, "--judge", help="LLM phán từng cặp ứng viên (CÙNG/KHÁC) — cosine dễ nhầm"),
+    apply: bool = typer.Option(False, "--apply", help="Với --judge: GỘP thật các cặp CÙNG"),
+    limit: int = typer.Option(0, "--limit", help="Với --judge: chỉ N cặp đầu"),
 ) -> None:
-    """Tìm chủ đề radar TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để duyệt (DRY-RUN, không ghi)."""
+    """Tìm chủ đề radar TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để duyệt (DRY-RUN, không ghi).
+
+    `--judge`: LLM xác nhận từng cặp; `--judge --apply`: gộp zero-loss các cặp CÙNG (log từng cặp).
+    """
     from . import radar
 
     vault = get_settings().vault_path
+    if judge:
+        with console.status("LLM phán từng cặp ứng viên…"):
+            rows = radar.judged_dedupe(vault, threshold=threshold, apply=apply, limit=limit)
+        for r in rows:
+            mark = "[green]CÙNG[/]" if r["same"] else "[dim]KHÁC[/]"
+            done = " ✓ gộp" if r.get("merged") else ""
+            console.print(f"{r['score']:.3f} {mark}{done} · {r['keep']} ← {r['drop']} · {r['why']}")
+        n = sum(r["same"] for r in rows)
+        console.print(f"{n}/{len(rows)} cặp CÙNG" + ("" if apply else
+                      " [dim](DRY-RUN — thêm --apply để gộp)[/]"))
+        return
     dupes = radar.topic_dupes(vault, threshold=threshold)
     if not dupes:
         console.print(f"[green]Không thấy chủ đề trùng (ngưỡng {threshold:.2f}).[/]")
@@ -736,20 +754,40 @@ def wiki_recompile(
         False, "--re-extract",
         help="Extract facts lại từ raw (tốn token hơn). Mặc định dùng cache.",
     ),
+    integrate: bool = typer.Option(
+        False, "--integrate",
+        help="VÁ AN TOÀN: trang đã có được SỬA TẠI CHỖ (đưa ý mới vào đúng mục, qua cổng "
+             "0-LLM; cổng chặn → nối thêm); nguồn phủ ≥85% bỏ qua",
+    ),
+    min_facts: int = typer.Option(0, "--min-facts", help="Với --all: chỉ nguồn có ≥ N fact"),
 ) -> None:
-    """Phase-2 lại từ fact cache → wiki narrative tiếng Việt (không dump ## Facts)."""
+    """Phase-2 lại từ fact cache → wiki narrative tiếng Việt (không dump ## Facts).
+
+    Mặc định GHI ĐÈ thân trang của nguồn. Trang đã sửa/bổ sung sau lần nạp → dùng `--integrate`.
+    """
     from . import wiki
 
     vault = get_settings().vault_path
+
+    def _cov(res: dict) -> str:
+        if "coverage_after" in res:
+            return f" · phủ {res['coverage_before']:.0%} → {res['coverage_after']:.0%}"
+        if res.get("action") == "skipped" and "coverage_before" in res:
+            return f" · đã phủ {res['coverage_before']:.0%}, bỏ qua"
+        return ""
+
     if all_sources:
         def _prog(i: int, total: int, rel: str, res: dict) -> None:
             mark = "✓" if res.get("action") != "failed" else "✗"
-            console.print(f"[{i}/{total}] {mark} {rel} · {res.get('n_facts', 0)} facts")
+            console.print(f"[{i}/{total}] {mark} {rel} · {res.get('n_facts', 0)} facts"
+                          f"{_cov(res)}")
 
         with console.status("Re-compile toàn vault từ fact cache…"):
-            res = wiki.recompile_all(vault, verify=verify, on_progress=_prog)
+            res = wiki.recompile_all(vault, verify=verify, on_progress=_prog, integrate=integrate,
+                                     min_facts=min_facts)
         console.print(
-            f"[green]✓ {res['ok']} ok, {res['fail']} fail / {res['total']} nguồn[/]"
+            f"[green]✓ {res['ok']} ok, {res['fail']} fail, {res['skipped']} bỏ qua "
+            f"/ {res['total']} nguồn[/]"
         )
         return
     if not source:
@@ -758,6 +796,7 @@ def wiki_recompile(
     with console.status("Re-compile từ fact cache…"):
         res = wiki.recompile(
             vault, source, verify=verify, from_cache=not re_extract, re_extract=re_extract,
+            integrate=integrate,
         )
     if res.get("action") == "failed":
         console.print(f"[red]Lỗi: {res.get('error')}[/]")
@@ -766,6 +805,7 @@ def wiki_recompile(
     vmsg = f" · verify {v['iters']}v pin {len(v['pinned'])}" if v else ""
     console.print(
         f"[green]✓ {len(res.get('pages', []))} trang · {res.get('n_facts', 0)} facts[/]{vmsg}"
+        f"{_cov(res)}"
     )
 
 
@@ -920,11 +960,29 @@ def wiki_search(
 @wiki_app.command("dedupe")
 def wiki_dedupe(
     threshold: float = typer.Option(0.92, "--threshold", help="Ngưỡng cosine coi là trùng nghĩa"),
+    judge: bool = typer.Option(
+        False, "--judge", help="LLM phán từng cặp ứng viên CÙNG/KHÁC (cosine dễ nhầm)"),
+    apply: bool = typer.Option(False, "--apply", help="Với --judge: GỘP thật các cặp CÙNG"),
+    limit: int = typer.Option(0, "--limit", help="Với --judge: chỉ N cặp đầu"),
 ) -> None:
-    """Tìm trang wiki TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để duyệt (DRY-RUN, không ghi)."""
+    """Tìm trang wiki TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để duyệt (DRY-RUN, không ghi).
+
+    `--judge [--apply]`: LLM xác nhận từng cặp → gộp zero-loss (sửa tại chỗ + redirect link).
+    """
     from . import wiki
 
     vault = get_settings().vault_path
+    if judge:
+        with console.status("LLM phán từng cặp ứng viên…"):
+            rows = wiki.judged_page_dedupe(vault, threshold=threshold, apply=apply, limit=limit)
+        for r in rows:
+            mark = "[green]CÙNG[/]" if r["same"] else "[dim]KHÁC[/]"
+            done = " ✓ gộp" if r.get("merged") else ""
+            console.print(f"{r['score']:.3f} {mark}{done} · {r['keep']} ← {r['drop']} · {r['why']}")
+        n = sum(r["same"] for r in rows)
+        console.print(f"{n}/{len(rows)} cặp CÙNG" + ("" if apply else
+                      " [dim](DRY-RUN — thêm --apply để gộp)[/]"))
+        return
     dupes = wiki.find_duplicates(vault, threshold=threshold)
     if not dupes:
         console.print(f"[green]Không thấy trang trùng nghĩa (ngưỡng {threshold:.2f}).[/]")
@@ -937,6 +995,31 @@ def wiki_dedupe(
         f"[dim]{len(dupes)} cặp nghi trùng — bản trùng chiếm chỗ top-k khi search. "
         "Duyệt rồi gộp: [b]sb wiki merge \"<GIỮ>\" \"<GỘP>\" --apply[/].[/]"
     )
+
+
+@wiki_app.command("fold-updates")
+def wiki_fold_updates(
+    apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định DRY-RUN)"),
+    limit: int = typer.Option(0, "--limit", help="Chỉ N trang đầu (0 = hết)"),
+    title: list[str] = typer.Option(None, "--title", help="Chỉ trang này (lặp được)"),
+) -> None:
+    """OKF: gộp mục '## Cập nhật [ngày]' vào ĐÚNG mục chủ đề của trang (sửa tại chỗ, có cổng).
+
+    LLM viết lại; cổng 0-LLM chặn nếu rơi số liệu / link / >25% nội dung → trang giữ nguyên."""
+    from . import wiki
+
+    vault = get_settings().vault_path
+    with console.status("Gộp mục 'Cập nhật' vào thân trang…"):
+        rows = wiki.fold_update_sections(vault, apply=apply, limit=limit, titles=title or None)
+    for r in rows:
+        if r["action"] in ("folded", "would_fold"):
+            a, b = r["chars"]
+            console.print(f"[green]✓[/] {r['title']} · {a} → {b} ký tự")
+        elif r["action"] == "rejected":
+            console.print(f"[yellow]✗[/] {r['title']} · chặn: {r['reason']}")
+    ok = sum(r["action"] in ("folded", "would_fold") for r in rows)
+    console.print(f"{ok}/{len(rows)} trang gộp được" + ("" if apply else
+                  " [dim](DRY-RUN — thêm --apply để ghi)[/]"))
 
 
 @wiki_app.command("repair")

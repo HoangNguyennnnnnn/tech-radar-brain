@@ -273,9 +273,12 @@ def compare_long_context(
     vault: str | Path, golden: list[dict], *, k: int = 5, budget: int = RAW_BUDGET,
     limit: int = 0, gen_task: str = "compile", judge_task: str = "cheap",
     judge_model: str | None = None, progress: Callable[[str], None] | None = None,
+    system: bool = True,
 ) -> dict:
     """Cùng câu hỏi, cùng prompt sinh, hai nhánh ngữ cảnh: WIKI (đường production `query_context`,
-    k trang) vs THÔ (nguồn thô của trang gold). Chỉ câu có đáp án tham chiếu + có nguồn thô."""
+    k trang) vs THÔ (nguồn thô của trang gold). Chỉ câu có đáp án tham chiếu + có nguồn thô.
+    `system=True`: thêm nhánh HỆ THỐNG = `wiki.answer` (wiki, thiếu thì tự quét nguồn thô — đúng
+    đường trả lời thật; nhánh 'wiki' thuần đánh giá thấp hệ thống vì không có bước này)."""
     from . import llm
     from .eval import vault_snapshot
 
@@ -297,13 +300,22 @@ def compare_long_context(
                 skipped += 1                          # trang gold tự viết, không có nguồn thô
                 continue
             row: dict = {"question": q, "type": g.get("type", "single-hop")}
-            for arm, ctxs in (("wiki", contexts(snap, q, k)), ("raw", raw)):
+            arms = [("wiki", contexts(snap, q, k)), ("raw", raw)] + (
+                [("system", None)] if system else [])
+            for arm, ctxs in arms:
                 try:
-                    prompt = _GEN_PROMPT.format(ctx=_numbered(ctxs) or "(trống)", question=q)
-                    ans = llm.complete(prompt, task=gen_task, temperature=0.0).strip()
+                    if ctxs is None:          # đường trả lời PRODUCTION: wiki → thiếu thì nguồn thô
+                        from . import wiki
+
+                        out = wiki.answer(snap, q, k=k, task=gen_task, refine=False)
+                        ans = (out.get("answer") or ABSTAIN).strip()
+                        size = None
+                    else:
+                        prompt = _GEN_PROMPT.format(ctx=_numbered(ctxs) or "(trống)", question=q)
+                        ans = llm.complete(prompt, task=gen_task, temperature=0.0).strip()
+                        size = sum(len(c) for c in ctxs)
                     row[arm] = {
-                        "answer": ans, "abstained": abstained(ans),
-                        "ctx_chars": sum(len(c) for c in ctxs),
+                        "answer": ans, "abstained": abstained(ans), "ctx_chars": size,
                         "answer_correctness": answer_correctness(ask, q, ans, ref),
                         "answer_relevancy": answer_relevancy(ask, q, ans),
                     }
@@ -327,7 +339,7 @@ def _arm_summary(rows: list[dict], arm: str) -> dict[str, tuple]:
 
 def report_long_context(result: dict) -> str:
     rows, cfg = result["rows"], result["config"]
-    w, r = _arm_summary(rows, "wiki"), _arm_summary(rows, "raw")
+    w, r, s = (_arm_summary(rows, a) for a in ("wiki", "raw", "system"))
     both = [x for x in rows if all(x.get(a, {}).get("answer_correctness") is not None
                                    for a in ("wiki", "raw"))]
     win = sum(x["wiki"]["answer_correctness"] > x["raw"]["answer_correctness"] for x in both)
@@ -349,7 +361,10 @@ def report_long_context(result: dict) -> str:
         f"| Wiki (production) | {f(w['answer_rate'], 1)} | {f(w['answer_correctness'], 1)} | "
         f"{f(w['answer_relevancy'], 1)} | {f(w['ctx_chars'])} |",
         f"| Nguồn thô (oracle) | {f(r['answer_rate'], 1)} | {f(r['answer_correctness'], 1)} | "
-        f"{f(r['answer_relevancy'], 1)} | {f(r['ctx_chars'])} |", "",
+        f"{f(r['answer_relevancy'], 1)} | {f(r['ctx_chars'])} |",
+        *([f"| Hệ thống (wiki → nguồn thô khi thiếu) | {f(s['answer_rate'], 1)} | "
+           f"{f(s['answer_correctness'], 1)} | {f(s['answer_relevancy'], 1)} | — |"]
+          if s["answer_rate"][1] else []), "",
         f"Theo từng câu (answer_correctness): wiki hơn **{win}**, thua **{loss}**, "
         f"hoà **{len(both) - win - loss}** / {len(both)}.", "",
         "## Đọc số cho đúng", "",
@@ -358,17 +373,18 @@ def report_long_context(result: dict) -> str:
         "- `answer_correctness` = tỷ lệ ý của đáp án tham chiếu mà câu trả lời nêu đúng (judge "
         "chỉ thấy câu trả lời + tham chiếu → so được giữa hai nhánh). Câu từ chối = 0.",
         "- Golden set nhỏ, toàn `draft` → chỉ báo xu hướng.", "",
-        "## Chi tiết", "", "| # | Câu hỏi | AC wiki | AC thô | ký tự wiki | ký tự thô |",
-        "|---|---|---|---|---|---|",
+        "## Chi tiết", "",
+        "| # | Câu hỏi | AC wiki | AC thô | AC hệ thống | ký tự wiki | ký tự thô |",
+        "|---|---|---|---|---|---|---|",
     ]
     for i, x in enumerate(rows, 1):
         cells = []
-        for a in ("wiki", "raw"):
+        for a in ("wiki", "raw", "system"):
             s = x.get(a, {})
             v = s.get("answer_correctness")
             cells.append("lỗi" if "error" in s else ("—" if v is None else f"{v:.2f}"))
         q = x["question"].replace("|", "/")[:70]
-        out.append(f"| {i} | {q} | {cells[0]} | {cells[1]} | "
+        out.append(f"| {i} | {q} | {cells[0]} | {cells[1]} | {cells[2]} | "
                    f"{x.get('wiki', {}).get('ctx_chars', '—')} | "
                    f"{x.get('raw', {}).get('ctx_chars', '—')} |")
     return "\n".join(out) + "\n"

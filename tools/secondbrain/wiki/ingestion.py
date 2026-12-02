@@ -139,6 +139,8 @@ def _synthesize_from_facts(
     from .. import facts as facts_mod
     from .. import llm
 
+    facts = facts_mod.substantive(facts) or facts      # bỏ trích dẫn/tài trợ (0 LLM)
+    pinned = [p for p in pinned if not facts_mod.is_reference_fact({"fact": p})]
     if not facts:
         return []
     if len(facts) >= facts_mod.RECURSIVE_MIN_FACTS:
@@ -164,8 +166,11 @@ def _synthesize_recursive(
     gọi con chỉ với fact của nó → không trang nào bị nén chung với cả nguồn. Fact PIN của WiCER đi
     cùng danh sách fact để được gán như mọi fact khác. Trả [] nếu dàn trang không dùng được.
 
-    ponytail: lời gọi con TUẦN TỰ (≤ `MAX_PLANNED_PAGES`+1 lời gọi/lượt, nhân số vòng WiCER) —
-    gọi song song là đường nâng (paper RLM cũng ghi gọi chặn là nút chậm chính)."""
+    Lời gọi con chạy SONG SONG (`_SUBCALL_WORKERS` luồng, thứ tự trang giữ theo dàn trang): A/B
+    tuần tự 2026-12-02 chậm 4–18× so với một lời gọi (paper RLM cũng ghi gọi chặn là nút chậm
+    chính). ponytail: 4 luồng vừa trần RPM free-tier Gemini; key trả phí thì nâng lên."""
+    from concurrent.futures import ThreadPoolExecutor
+
     from .. import facts as facts_mod
     from .. import llm
 
@@ -175,16 +180,23 @@ def _synthesize_recursive(
         len(allf),
     )
     titles = [safe_title(p["title"]) for p in plan]
-    pages: list[tuple[str, str]] = []
-    for spec, title in zip(plan, titles, strict=False):
+
+    def write(item: tuple[dict, str]) -> tuple[str, str]:
+        spec, title = item
         raw = llm.complete(facts_mod.compile_page_prompt(
             title, spec["role"], [allf[i - 1] for i in spec["facts"]],
             [t for t in titles if t != title], existing_titles, constraints,
         ), task="compile")
-        body = "\n\n".join(b for _, b in _parse_pages(raw, title))
-        if body.strip():
-            pages.append((title, body))
-    return pages
+        return title, "\n\n".join(b for _, b in _parse_pages(raw, title))
+
+    if not plan:
+        return []
+    with ThreadPoolExecutor(max_workers=min(_SUBCALL_WORKERS, len(plan))) as ex:
+        done = list(ex.map(write, zip(plan, titles, strict=False)))
+    return [(t, b) for t, b in done if b.strip()]
+
+
+_SUBCALL_WORKERS = 4
 
 
 def _facts_as_src_note(facts: list[dict], title: str = "extracted-facts") -> Note:
@@ -289,9 +301,24 @@ def _wicer_loop(
     return pages, {"probe": probe, "iters": iters, "pinned": pinned, "scores": scores}
 
 
+_WIKILINK_RE = re.compile(r"\[\[([^\]|#]+)((?:#[^\]|]*)?(?:\|[^\]]*)?)\]\]")
+
+
+def _retarget_links(body: str, remap: dict[str, str]) -> str:
+    """[[cũ]] / [[cũ|nhãn]] / [[cũ#mục]] → [[mới|…]] theo `remap` (khoá là safe_title)."""
+    def sub(m: re.Match) -> str:
+        name, rest = m.group(1).strip(), m.group(2) or ""
+        new = remap.get(safe_title(name))
+        if not new:
+            return m.group(0)
+        return f"[[{new}{rest if '|' in rest else rest + '|' + name}]]"
+
+    return _WIKILINK_RE.sub(sub, body)
+
+
 def _write_pages_evolving(
     vault: str | Path, pages: list[tuple[str, str]], src_link: str, *,
-    replace: bool = False,
+    replace: bool = False, integrate: bool = False,
 ) -> list[dict]:
     """Ghi nhiều trang theo ngữ nghĩa Mem0 + tự nối A-MEM.
 
@@ -300,10 +327,24 @@ def _write_pages_evolving(
     - Trang đã có & nguồn này ĐÃ đóng góp (src_link trong sources) → ghi đè lại trang của chính
       nguồn (re-ingest nguồn đã sửa, không nhân đôi).
     - Trang đã có nhưng từ nguồn KHÁC → MERGE (tích luỹ, không mất fact cũ).
+    - ``integrate=True``: trang đã có KHÔNG bị ghi đè bằng bản biên dịch mới — được SỬA TẠI CHỖ
+      (LLM đưa ý mới vào đúng mục, qua `rewrite_guard`; chuẩn OKF), cổng chặn thì lùi về nối
+      thêm. Dùng khi vá trang cũ đã được sửa/bổ sung sau lần nạp.
     Sau khi ghi xong tất cả → evolve_neighbors mỗi trang (graph tự dày lên).
     """
     written: list[dict] = []
     batch = {safe_title(t) for t, _ in pages}
+    # Trang dự kiến bị GỘP vào trang có sẵn KHÁC TÊN (khớp alias/mờ) → link [[tên dự kiến]] ở các
+    # trang cùng đợt thành gãy (vá HippoRAG 2026-12-02: [[HippoRAG]] trong khi anchor gộp vào
+    # 'Hippocampus (HippoRAG)'). Đổi link sang đích THẬT trước khi ghi, giữ chữ hiển thị.
+    remap = {}
+    for t, _ in pages:
+        tgt = resolve_action(vault, t)["target"]
+        if tgt != safe_title(t):
+            remap[safe_title(t)] = tgt
+    if remap:
+        pages = [(t, _retarget_links(b, remap)) for t, b in pages]
+        batch |= set(remap.values())
     link_ctx = build_link_sanitize_ctx(vault, extra_titles=batch)
     for t, b in pages:
         decision = resolve_action(vault, t, body=b)
@@ -311,6 +352,9 @@ def _write_pages_evolving(
         pf = wiki_dir(vault) / f"{target}.md"
         if decision["action"] == "noop":
             res = {"page": str(pf), "action": "noop", "title": target}
+        elif integrate and pf.exists():
+            res = merge_page(vault, target, b, sources=[src_link], link_ctx=link_ctx,
+                             integrate=True)
         elif replace and pf.exists():
             ex = load_note(pf)
             ex_srcs = list(dict.fromkeys((ex.meta.get("sources") or []) + [src_link]))
@@ -333,7 +377,9 @@ def _write_pages_evolving(
                     link_ctx=link_ctx,
                 )
             else:
-                res = merge_page(vault, target, b, sources=[src_link], link_ctx=link_ctx)
+                # Nguồn KHÁC chạm trang đã có → SỬA TẠI CHỖ (OKF), không nối '## Cập nhật'.
+                res = merge_page(vault, target, b, sources=[src_link], link_ctx=link_ctx,
+                                 integrate=True)
         else:
             res = write_page(
                 vault, t, b, sources=[src_link], page_type="concept", link_ctx=link_ctx,
@@ -422,8 +468,10 @@ def ingest(
     # fact/vòng) bằng QUÉT TOÀN BỘ fact list.
     cov: dict | None = None
     if extracted:
-        n_cov, missing = facts_mod.coverage(extracted, "\n".join(b for _, b in pages))
-        cov = {"total": len(extracted), "covered": n_cov, "missing": len(missing)}
+        # Mẫu số = fact KIẾN THỨC: trích dẫn/tài trợ không vào trang là ĐÚNG, không pin chúng.
+        know = facts_mod.substantive(extracted) or extracted
+        n_cov, missing = facts_mod.coverage(know, "\n".join(b for _, b in pages))
+        cov = {"total": len(know), "covered": n_cov, "missing": len(missing)}
         if missing:
             add_fact_pins(vault, pin_key, [str(m.get("fact", "")) for m in missing])
     detail = f"→ {len(written)} trang: " + ", ".join(f"[[{w['title']}]]" for w in written)
@@ -447,6 +495,15 @@ def ingest(
     return out
 
 
+def _pages_text_citing(vault: str | Path, src_title: str) -> str:
+    """Thân MỌI trang đang trích nguồn `src_title` (đo độ phủ fact của nguồn trên wiki)."""
+    want = cite_slug(src_title)
+    return "\n".join(
+        p.body for p in iter_wiki_pages(vault)
+        if any(cite_slug(str(s)) == want for s in p.meta.get("sources") or [])
+    )
+
+
 def recompile(
     vault: str | Path,
     source: str | Path,
@@ -454,10 +511,15 @@ def recompile(
     verify: bool = True,
     from_cache: bool = True,
     re_extract: bool = False,
+    integrate: bool = False,
+    skip_above: float = 0.85,
 ) -> dict:
     """Re-compile wiki từ fact cache (Phase 2 only) — không extract lại trừ khi ``re_extract``.
 
-    Dùng sau khi sửa prompt compile hoặc dọn vault hàng loạt. Luôn ``replace=True``.
+    Mặc định ``replace=True`` (ghi đè thân trang của nguồn). ``append=True``: VÁ AN TOÀN — trang
+    đã có chỉ được NỐI khối mới (không mất phần đã sửa/bổ sung sau lần nạp), trang mới thì tạo;
+    nguồn đã phủ ≥ ``skip_above`` fact thì bỏ qua (khỏi tốn LLM). Trả kèm độ phủ fact trước/sau
+    (đo trên MỌI trang đang trích nguồn — 2026-12-02: toàn vault mới phủ 49.5% fact đã trích).
     """
     from .. import facts as facts_mod
 
@@ -483,6 +545,11 @@ def recompile(
     if not extracted:
         return {"action": "failed", "error": "không có facts (cache trống)", "source": src.title}
 
+    know = facts_mod.substantive(extracted) or extracted     # mẫu số: fact kiến thức
+    cov_before = facts_mod.coverage(know, _pages_text_citing(vault, src.title))[0] / len(know)
+    if integrate and cov_before >= skip_above:
+        return {"action": "skipped", "source": src.title, "n_facts": len(extracted),
+                "coverage_before": round(cov_before, 3), "pages": []}
     existing_titles = [p.title for p in iter_wiki_pages(vault)]
     from .. import errorbook
 
@@ -510,8 +577,11 @@ def recompile(
         return {"action": "failed", "error": "LLM không trả trang nào", "source": src.title}
 
     src_link = src.title                     # slug trơn: wiki chỉ link wiki
-    written = _write_pages_evolving(vault, pages, src_link, replace=True)
-    detail = f"recompile → {len(written)} trang · {len(extracted)} facts (cache)"
+    written = _write_pages_evolving(
+        vault, pages, src_link, replace=not integrate, integrate=integrate)
+    cov_after = facts_mod.coverage(know, _pages_text_citing(vault, src.title))[0] / len(know)
+    detail = (f"recompile{' (sửa tại chỗ)' if integrate else ''} → {len(written)} trang · "
+              f"{len(extracted)} facts (cache) · phủ {cov_before:.0%} → {cov_after:.0%}")
     if vinfo:
         detail += f" · verify {vinfo['iters']}v pin {len(vinfo['pinned'])}"
     log_event(vault, "recompile", src.title, detail)
@@ -519,6 +589,7 @@ def recompile(
     out: dict = {
         "action": main["action"], "page": main["page"], "title": main["title"],
         "source": src.title, "pages": written, "n_facts": len(extracted),
+        "coverage_before": round(cov_before, 3), "coverage_after": round(cov_after, 3),
     }
     if vinfo:
         out["verify"] = vinfo
@@ -533,10 +604,13 @@ def recompile_all(
     from_cache: bool = True,
     only_with_cache: bool = True,
     on_progress: Callable[[int, int, str, dict], None] | None = None,
+    integrate: bool = False,
+    min_facts: int = 0,
 ) -> dict:
     """Re-compile mọi nguồn có fact cache (hoặc mọi file 00_Inbox).
 
     ``on_progress``: callback(i, total, rel, res) — in tiến độ (flush) khi batch dài.
+    ``append``/``min_facts``: vá an toàn chỉ nguồn có ≥ ``min_facts`` fact (xem `recompile`).
     """
     vault_p = Path(vault)
     inbox = sorted((vault_p / "00_Inbox").glob("*.md"))
@@ -548,10 +622,11 @@ def recompile_all(
     for path in inbox:
         rel = path.relative_to(vault_p).as_posix()
         pin_key = _ledger_key(vault, path)
-        if only_with_cache:
+        if only_with_cache or min_facts:
             from .. import facts as facts_mod
 
-            if not facts_mod.load_source_facts(vault_p, pin_key):
+            n_facts = len(facts_mod.load_source_facts(vault_p, pin_key))
+            if (only_with_cache and not n_facts) or n_facts < min_facts:
                 skipped += 1
                 continue
         todo.append(path)
@@ -559,11 +634,13 @@ def recompile_all(
     for i, path in enumerate(todo, 1):
         rel = path.relative_to(vault_p).as_posix()
         res = recompile(
-            vault, rel, verify=verify, from_cache=from_cache,
+            vault, rel, verify=verify, from_cache=from_cache, integrate=integrate,
         )
         results.append(res)
         if res.get("action") == "failed":
             fail += 1
+        elif res.get("action") == "skipped":
+            skipped += 1
         else:
             ok += 1
         if on_progress:

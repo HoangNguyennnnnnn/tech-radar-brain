@@ -323,7 +323,7 @@ def save_page(
             status=str(old.meta.get("status") or "draft"))
         log_event(vault, "save", title, f"→ REPLACE [[{target}]]")
     elif decision["action"] == "update":
-        res = merge_page(vault, target, body, sources=sources)
+        res = merge_page(vault, target, body, sources=sources, integrate=True)   # OKF: sửa tại chỗ
         log_event(vault, "save", title, f"→ UPDATE [[{target}]] ({res['action']})")
     else:
         res = write_page(vault, title, body, sources=sources, aliases=aliases,
@@ -403,6 +403,219 @@ def _novel_blocks(existing_body: str, addition: str, *, contain: float = 0.82) -
     return "\n\n".join(kept)
 
 
+# ── SỬA TẠI CHỖ (OKF): cập nhật tri thức = viết lại trang, không nối "## Cập nhật [ngày]" ────────
+# Open Knowledge Format (Google Cloud, v0.2): agent "liên tục viết lại" tài liệu; lịch sử nằm ở
+# log.md (`**Update**`), không dồn thành mục đuôi trang. Nối thêm làm trang thành nhật ký (54 trang
+# vault mang mục 'Cập nhật' 2026-12-02) — nhưng viết đè bằng LLM là bước GÂY HẠI NHẤT của bộ nhớ
+# ("Useful Memories Become Faulty", NeurIPS 2026) → mọi bản viết lại qua `rewrite_guard` 0-LLM.
+_UPDATE_HDR_RE = re.compile(r"^#{2,3}\s*Cập nhật\s*\[\d{4}-\d{2}-\d{2}\]", re.M)
+_LINK_TARGET_RE = re.compile(r"\[\[([^\]|#]+)")
+_MIN_PROSE_KEEP = 0.75     # ≥75% từ nội dung của bản cũ phải còn (diễn đạt lại thì vẫn giữ từ khoá)
+
+
+def rewrite_guard(old_body: str, new_body: str, *, new_info: str = "",
+                  allow_drop: str = "", min_len: float | None = None) -> str | None:
+    """Cổng 0-LLM cho bản VIẾT LẠI tại chỗ: trả lý do chặn, hoặc None nếu an toàn.
+
+    Chặn: còn mục 'Cập nhật [ngày]'; co ngắn bất thường; số đo của bản cũ biến mất (trừ số nằm trong
+    `allow_drop` — claim bị khai là sai/lỗi thời); số đo mới không có ở cũ ∪ `new_info` (bịa); mất
+    [[link]] cũ; rơi >25% từ nội dung của bản cũ (mất phần đã sửa/bổ sung)."""
+    from .maintenance import numbers_missing_from
+
+    if _UPDATE_HDR_RE.search(new_body):
+        return "bản viết lại vẫn còn mục 'Cập nhật [ngày]' — phải đưa ý vào đúng mục của trang"
+    floor = min_len if min_len is not None else (0.6 if allow_drop else 0.85)
+    if len(new_body.strip()) < floor * len(old_body.strip()):
+        return (f"co ngắn bất thường ({len(new_body.strip())} < {floor:.0%} của "
+                f"{len(old_body.strip())} ký tự)")
+    if dropped := numbers_missing_from(old_body, f"{new_body}\n{allow_drop}"):
+        return f"làm rơi số liệu cũ {dropped[:6]} (claim sai thì khai ở contradicts/supersede)"
+    if invented := numbers_missing_from(new_body, f"{old_body}\n{new_info}"):
+        return f"số liệu không có ở bản cũ lẫn thông tin mới {invented[:6]}"
+    old_links = {m.strip() for m in _LINK_TARGET_RE.findall(old_body)}
+    if lost := sorted(old_links - {m.strip() for m in _LINK_TARGET_RE.findall(new_body)}):
+        return f"mất link cũ {lost[:6]}"
+    old_w = _content_words(old_body)
+    if old_w and len(old_w & _content_words(f"{new_body}\n{allow_drop}")) / len(old_w) \
+            < _MIN_PROSE_KEEP:
+        return "rơi quá nhiều nội dung của bản cũ (giữ <75% từ khoá)"
+    return None
+
+
+_INTEGRATE_PROMPT = (
+    "Bạn SỬA TRỰC TIẾP một trang wiki (chuẩn Open Knowledge Format: tài liệu được viết lại tại "
+    "chỗ, lịch sử nằm ở log). Đưa THÔNG TIN MỚI vào ĐÚNG mục của trang — sửa câu cũ, thêm câu/hàng "
+    "bảng vào mục phù hợp, tạo mục `##` mới chỉ khi chưa có mục nào hợp.\n"
+    "- GIỮ mọi fact, số liệu, công thức, bảng và [[link]] của bản cũ{keep_note}.\n"
+    "- KHÔNG thêm mục 'Cập nhật', 'Bổ sung', ngày tháng sửa đổi; KHÔNG frontmatter; KHÔNG bịa.\n"
+    "- Trang đang có mục 'Cập nhật [ngày]' (kiểu nhật ký cũ) → GỘP nội dung các mục đó vào đúng "
+    "mục chủ đề rồi BỎ heading 'Cập nhật'.\n"
+    "- Tiếng Việt, giữ thuật ngữ Anh và trích nguồn `[Nhãn](URL)` sẵn có.\n"
+    "{contra}"
+    "\n# TRANG HIỆN TẠI: {title}\n{old}\n\n# THÔNG TIN MỚI\n{new}\n\n"
+    "TRẢ VỀ TOÀN BỘ thân trang sau khi sửa (markdown), không giải thích."
+)
+
+
+def rewrite_in_place(
+    title: str, old_body: str, new_info: str, *, contradicts: str = "",
+    guard_old: str | None = None, min_len: float | None = None,
+) -> tuple[str | None, str]:
+    """LLM viết lại `old_body` tích hợp `new_info` → (thân mới, "") hoặc (None, lý do chặn).
+    `guard_old`: bản đối chiếu của cổng (mặc định `old_body`; gộp mục 'Cập nhật' = cả trang)."""
+    from .. import llm
+
+    contra = (f"- Claim cũ sau đã SAI/lỗi thời, THAY bằng thông tin mới và bỏ claim cũ: "
+              f"«{contradicts.strip()}»\n" if contradicts else "")
+    try:
+        out = llm.complete(_INTEGRATE_PROMPT.format(
+            title=title, old=old_body, new=new_info, contra=contra,
+            keep_note=" (trừ claim được nêu là sai bên dưới)" if contradicts else ""),
+            task="compile", temperature=0.0)
+    except Exception as e:  # noqa: BLE001 — LLM lỗi/quota → caller giữ trang nguyên vẹn
+        return None, f"LLM lỗi: {type(e).__name__}"
+    body = strip_ingest_artifacts(_strip_leading_frontmatter(out or "")).strip()
+    if body.startswith("```"):
+        body = re.sub(r"^```\w*\n|\n```$", "", body).strip()
+    if body.startswith("# "):                          # bỏ H1 lặp tên trang
+        body = re.sub(r"^#(?!#).*\n+", "", body, count=1)
+    if not body:
+        return None, "LLM trả rỗng"
+    if h1 := re.match(r"\s*(#(?!#)[^\n]*)\n", old_body):  # bản cũ có H1 → giữ nguyên H1 đó
+        body = f"{h1.group(1).strip()}\n\n{body}"
+    reason = rewrite_guard(guard_old if guard_old is not None else old_body, body,
+                           new_info=new_info, allow_drop=contradicts, min_len=min_len)
+    return (None, reason) if reason else (body, "")
+
+
+@locked_write
+@read_snapshot
+def integrate_page(
+    vault: str | Path, title: str, new_info: str, *, sources: list[str] | None = None,
+    contradicts: str | None = None, link_ctx: LinkSanitizeCtx | None = None,
+) -> dict:
+    """CẬP NHẬT = SỬA TẠI CHỖ: LLM viết lại trang đưa `new_info` vào đúng mục, qua `rewrite_guard`.
+
+    Trả action `integrated` (đã ghi), `noop` (không có gì mới), hoặc `rejected` (+ `reason`, trang
+    KHÔNG đổi — caller quyết: `merge_page(integrate=True)` khi đó lùi về nối thêm để không mất tin).
+    Claim cũ bị thay (`contradicts`) ghi vào log.md, không để mục lịch sử trong trang (OKF §9)."""
+    title = safe_title(title)
+    page_file = wiki_dir(vault) / f"{title}.md"
+    if not page_file.exists():
+        return write_page(vault, title, new_info, sources=sources, page_type="concept",
+                          link_ctx=link_ctx)
+    existing = load_note(page_file)
+    ctx = link_ctx or build_link_sanitize_ctx(vault, extra_titles=[title])
+    addition = sanitize_wikilinks(
+        strip_ingest_artifacts(_strip_leading_frontmatter(new_info)).strip(),
+        page_title=title, allowed=ctx.allowed | {title}, alias_map=ctx.alias_map)
+    if not contradicts and not _novel_blocks(existing.body, addition).strip():
+        return {"page": str(page_file), "action": "noop", "title": title}
+    body, reason = rewrite_in_place(title, existing.body, addition, contradicts=contradicts or "")
+    if body is not None and len(body) > MAX_PAGE_CHARS:
+        body, reason = None, f"oversized: {len(body):,} > {MAX_PAGE_CHARS:,} ký tự"
+    if body is None:
+        return {"page": str(page_file), "action": "rejected", "title": title, "reason": reason}
+    body = sanitize_wikilinks(body, page_title=title, allowed=ctx.allowed | {title},
+                              alias_map=ctx.alias_map)
+    merged = list(dict.fromkeys((existing.meta.get("sources") or []) + (sources or [])))
+    meta = dict(existing.meta)
+    meta.update(sources=merged, source_count=len(merged),
+                updated=datetime.date.today().isoformat())
+    save_note(Note(path=page_file, meta=meta, body=body))
+    rebuild_index(vault)
+    detail = "**Update** — viết lại tại chỗ"
+    if contradicts:
+        detail += f"; claim cũ bị thay: «{contradicts.strip()[:300]}»"
+    log_event(vault, "update", title, detail)
+    return {"page": str(page_file), "action": "integrated", "title": title}
+
+
+def pages_with_update_sections(vault: str | Path) -> list[str]:
+    """Trang còn mục '## Cập nhật [ngày]' (di sản nhật ký) — ứng viên `fold_update_sections`."""
+    out = []
+    for f in sorted(wiki_dir(vault).glob("*.md")):
+        try:
+            if _UPDATE_HDR_RE.search(f.read_text(encoding="utf-8")):
+                out.append(f.stem)
+        except OSError:
+            continue
+    return out
+
+
+def _split_update_sections(body: str) -> tuple[str, str]:
+    """Tách thân → (phần chính, nội dung gộp của mọi mục 'Cập nhật [ngày]')."""
+    parts = re.split(r"(?m)^(?=#{2,3}\s)", body)
+    main, upd = [], []
+    for part in parts:
+        (upd if _UPDATE_HDR_RE.match(part) else main).append(part)
+    extra = "\n\n".join(re.sub(r"^#{2,3}[^\n]*\n", "", u, count=1).strip() for u in upd)
+    return "".join(main).strip(), extra.strip()
+
+
+@locked_write
+def fold_update_sections(
+    vault: str | Path, *, apply: bool = False, limit: int = 0,
+    titles: list[str] | None = None,
+) -> list[dict]:
+    """Di trú OKF: gộp mục '## Cập nhật [ngày]' vào đúng mục chủ đề của trang (LLM + cổng 0-LLM).
+
+    Cổng đối chiếu với TOÀN BỘ thân hiện tại (gồm các mục Cập nhật) → không fact/số/link nào rơi.
+    DRY-RUN mặc định (chỉ báo sẽ gộp được hay bị chặn); `apply=True` mới ghi + log `**Update**`."""
+    todo = titles or pages_with_update_sections(vault)
+    if limit:
+        todo = todo[:limit]
+    out = []
+    for t in todo:
+        pf = wiki_dir(vault) / f"{safe_title(t)}.md"
+        if not pf.exists():
+            continue
+        note = load_note(pf)
+        main, extra = _split_update_sections(note.body)
+        if not extra:
+            out.append({"title": t, "action": "noop"})
+            continue
+        # Mục 'Cập nhật' thường LẶP thân trang (gốc của bệnh) → gộp xong ngắn đi là đúng: nới trần
+        # độ dài 0.85→0.6; mất fact vẫn bị chặn bởi cổng số liệu / link / ≥75% từ khoá.
+        body, reason = rewrite_in_place(t, main, extra, guard_old=note.body, min_len=0.6)
+        if body is None:
+            out.append({"title": t, "action": "rejected", "reason": reason})
+            continue
+        ctx = build_link_sanitize_ctx(vault, extra_titles=[t])  # LLM hay bịa [[link]] → gỡ treo
+        body = sanitize_wikilinks(body, page_title=t, allowed=ctx.allowed | {t},
+                                  alias_map=ctx.alias_map)
+        row = {"title": t, "action": "folded" if apply else "would_fold",
+               "chars": (len(note.body), len(body))}
+        if apply:
+            meta = dict(note.meta)
+            meta["updated"] = datetime.date.today().isoformat()
+            save_note(Note(path=pf, meta=meta, body=body))
+            log_event(vault, "update", t, "**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)")
+        out.append(row)
+    if apply and any(r["action"] == "folded" for r in out):
+        rebuild_index(vault)
+    return out
+
+
+def _spill_to_child(
+    vault: str | Path, title: str, addition: str, *, sources: list[str] | None,
+    link_ctx: LinkSanitizeCtx | None, rejected: str = "",
+) -> dict:
+    """Trang `title` đã đầy → ghi `addition` vào trang con '<title> — <heading>' + nối 2 chiều."""
+    m = re.search(r"(?m)^#{2,3}\s+(.+?)\s*$", addition)
+    head = m.group(1).strip() if m and not _UPDATE_HDR_RE.match(m.group(0)) else "chi tiết"
+    child = safe_title(f"{title} — {head}")[:120]
+    if m and head != "chi tiết":                       # heading đã thành tên trang → bỏ khỏi thân
+        addition = (addition[:m.start()] + addition[m.end():]).strip()
+    addition = f"Phần mở rộng của [[{title}]].\n\n{addition}"
+    res = merge_page(vault, child, addition, sources=sources, link_ctx=None, integrate=True)
+    _append_related_link(vault, title, child)
+    log_event(vault, "update", title, f"→ trang đầy (>{MAX_PAGE_CHARS:,}) · tách ý mới sang "
+              f"[[{child}]]" + (f" · sửa tại chỗ bị chặn: {rejected}" if rejected else ""))
+    return {**res, "action": "spilled", "parent": title, "title": child,
+            **({"integrate_rejected": rejected} if rejected else {})}
+
+
 @locked_write
 @read_snapshot
 def merge_page(
@@ -413,8 +626,12 @@ def merge_page(
     sources: list[str] | None = None,
     contradicts: str | None = None,
     link_ctx: LinkSanitizeCtx | None = None,
+    integrate: bool = False,
 ) -> dict:
     """UPDATE an toàn (A-MEM): KHÔNG ghi đè — append section có ngày + hợp nhất sources.
+
+    ``integrate=True``: thử SỬA TẠI CHỖ trước (`integrate_page`, có cổng); cổng chặn / LLM lỗi →
+    lùi về nối thêm như dưới (kèm `integrate_rejected` = lý do) để không bao giờ mất tin mới.
 
     Giữ nguyên fact cũ (chống mất mát), thêm tri thức mới phía dưới. Tích hợp 'thông minh'
     (viết lại gọn) là việc của agent qua wiki_save; merge_page là primitive an toàn mặc định.
@@ -428,6 +645,13 @@ def merge_page(
         return write_page(
             vault, title, new_body, sources=sources, page_type="concept", link_ctx=link_ctx,
         )
+    rejected = ""
+    if integrate:
+        res = integrate_page(vault, title, new_body, sources=sources, contradicts=contradicts,
+                             link_ctx=link_ctx)
+        if res["action"] != "rejected":
+            return res
+        rejected = res["reason"]
     existing = load_note(page_file)
     today = datetime.date.today().isoformat()
     ctx = link_ctx or build_link_sanitize_ctx(vault, extra_titles=[title])
@@ -462,6 +686,12 @@ def merge_page(
         addition = _novel_blocks(existing.body, addition)
         if not addition.strip() and not related:
             return {"page": str(page_file), "action": "noop", "title": title}
+        if addition.strip() and len(existing.body) + len(addition) > MAX_PAGE_CHARS:
+            # Trang sẽ vượt trần → KHÔNG phình thêm: ý mới thành TRANG CON (tên theo heading đầu
+            # của phần thêm), 2 chiều [[link]] (OKF: chủ đề lớn = tài liệu điều hướng + tài liệu
+            # con; trang >12k đã không được đọc trọn trong một lượt truy hồi).
+            return _spill_to_child(vault, title, addition, sources=sources, link_ctx=ctx,
+                                   rejected=rejected)
         section = (f"\n\n## Cập nhật [{today}]\n\n{addition}\n" if addition.strip() else "") + (
             f"\n\n## Liên quan\n{related}\n" if related else "")
         action = "merged"
@@ -474,8 +704,12 @@ def merge_page(
     )
     save_note(Note(path=page_file, meta=meta, body=body))
     rebuild_index(vault)
-    log_event(vault, "update", title, f"→ {action} ({len(merged_sources)} nguồn)")
-    return {"page": str(page_file), "action": action, "title": title}
+    log_event(vault, "update", title, f"→ {action} ({len(merged_sources)} nguồn)"
+              + (f" · sửa tại chỗ bị chặn: {rejected}" if rejected else ""))
+    out = {"page": str(page_file), "action": action, "title": title}
+    if rejected:
+        out["integrate_rejected"] = rejected
+    return out
 
 
 @locked_write
@@ -632,7 +866,8 @@ def merge_pages(vault: str | Path, keep: str, drop: str, *, apply: bool = False)
     if not apply:
         return report
     drop_note = load_note(drop_fp)
-    merge_page(vault, keep_t, drop_note.body, sources=list(drop_note.meta.get("sources") or []))
+    merge_page(vault, keep_t, drop_note.body, sources=list(drop_note.meta.get("sources") or []),
+               integrate=True)                         # OKF: hút drop VÀO đúng mục của keep
     drop_fp.unlink()                                   # xoá TRƯỚC redirect (self-link hút OK)
     redirected = _redirect_links(vault, drop_t, keep_t, apply=True)
     _redirect_deeplinks(vault, drop_t, keep_t, apply=True)
@@ -648,6 +883,61 @@ def merge_pages(vault: str | Path, keep: str, drop: str, *, apply: bool = False)
     log_event(vault, "merge", drop_t, f"→ gộp vào [[{keep_t}]], redirect {redirected} link")
     report["redirected"] = redirected
     return report
+
+
+_SAME_PAGE_PROMPT = (
+    "Hai trang wiki dưới đây có phải CÙNG MỘT khái niệm (gộp làm một trang thì không mất phạm vi, "
+    "không trộn hai thứ khác nhau) không? Chỉ 'CÙNG' khi là cùng một đối tượng/khái niệm với tên "
+    "gọi khác. Khái niệm cha–con, hai phương pháp cùng họ, trang tổng quan vs trang chi tiết, "
+    "chồng lấn một phần → 'KHÁC'.\n\n# A: {a}\n{a_body}\n\n# B: {b}\n{b_body}\n\n"
+    "Trả đúng 1 dòng: CÙNG hoặc KHÁC, rồi ' — ' + lý do ≤15 từ."
+)
+
+
+def judged_page_dedupe(
+    vault: str | Path, *, threshold: float = 0.88, apply: bool = False, limit: int = 0,
+) -> list[dict]:
+    """`find_duplicates` (cosine = ỨNG VIÊN) → LLM phán CÙNG/KHÁC → (apply) `merge_pages` cặp CÙNG.
+
+    Cosine nhầm 'cùng vùng chủ đề' thành 'cùng khái niệm' → không bao giờ gộp mù. Gộp đi qua
+    `merge_page(integrate=True)` (sửa tại chỗ, có cổng) + redirect link + alias → tên cũ vẫn
+    resolve. Chuỗi A←B, B~C ⇒ A←C. LLM lỗi → coi KHÁC (an toàn)."""
+    from .. import llm
+    from .retrieval import find_duplicates
+
+    pairs = find_duplicates(vault, threshold=threshold)
+    if limit:
+        pairs = pairs[:limit]
+    moved: dict[str, str] = {}
+
+    def _final(t: str) -> str:
+        while t in moved:
+            t = moved[t]
+        return t
+
+    out = []
+    for p in pairs:
+        keep, drop = _final(p["keep"]), _final(p["drop"])
+        kf, df = wiki_dir(vault) / f"{keep}.md", wiki_dir(vault) / f"{drop}.md"
+        if keep == drop or not kf.exists() or not df.exists():
+            continue
+        try:
+            ans = llm.complete(_SAME_PAGE_PROMPT.format(
+                a=keep, a_body=load_note(kf).body[:2500],
+                b=drop, b_body=load_note(df).body[:2500]), task="cheap", temperature=0.0)
+            why = (ans or "").strip().splitlines()[0][:160] if (ans or "").strip() else ""
+        except Exception as e:  # noqa: BLE001
+            why = f"LLM lỗi: {type(e).__name__}"
+        same = why.upper().startswith("CÙNG")
+        row = {"score": p["score"], "keep": keep, "drop": drop, "same": same, "why": why}
+        if same and apply:
+            rep = merge_pages(vault, keep, drop, apply=True)
+            row["merged"] = "error" not in rep
+            if row["merged"]:
+                moved[drop] = keep
+                log_event(vault, "merge", drop, f"dedupe-judge cos {p['score']} · {why}")
+        out.append(row)
+    return out
 
 
 def _append_related_link(vault: str | Path, page_title: str, link_target: str) -> bool:

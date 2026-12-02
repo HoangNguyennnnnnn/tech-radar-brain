@@ -222,6 +222,31 @@ def compile_prompt_from_facts(
 # trang một lời gọi con chỉ thấy fact của nó.
 RECURSIVE_MIN_FACTS = 40
 MAX_PLANNED_PAGES = 12
+# Nhóm fact KHÔNG viết thành trang (trích dẫn, ví dụ minh hoạ, chi tiết vụn). Thử vá HippoRAG
+# 2026-12-02: thiếu nhóm này → dàn trang đẻ 'Knowledge Graph and Retrieval Literature References',
+# 'Geographical and Contextual Entities' — đúng loại trang rác "mỗi claim một trang".
+SKIP_TITLE = "_BỎ_QUA"
+
+
+# Fact là MỤC TÀI LIỆU THAM KHẢO / lời cảm ơn tài trợ — bước trích (Phase 1) hay vơ cả danh mục
+# tham khảo của paper. Đo HippoRAG 2026-12-02: ~60% fact đã lưu là loại này → (1) dàn trang đẻ trang
+# rác 'Literature References'; (2) độ phủ tính trên cả chúng nên PHÓNG ĐẠI mức mất kiến thức.
+_REF_RE = re.compile(
+    r"\bet al\b|và cộng sự|\barxiv(?:[:\s]|\.org)|\bpreprint\b|\bproceedings\b|kỷ yếu|"
+    r"\bdoi:|\bauthored\b|\bsupported in part by\b|\bgrant(?:s)?\b|tài trợ|\bfunded by\b|"
+    r"\b(?:published|presented)\b[^.]{0,120}\b(?:19|20)\d{2}\b",
+    re.I,
+)
+
+
+def is_reference_fact(fact: dict[str, Any]) -> bool:
+    """Fact chỉ là trích dẫn tài liệu / tài trợ (không phải kiến thức của nguồn) — 0 LLM."""
+    return bool(_REF_RE.search(str(fact.get("fact", ""))))
+
+
+def substantive(facts: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Fact KIẾN THỨC (bỏ trích dẫn/tài trợ) — mẫu số đúng cho độ phủ và đầu vào lập dàn trang."""
+    return [f for f in facts if not is_reference_fact(f)]
 
 
 def plan_prompt(
@@ -240,7 +265,11 @@ def plan_prompt(
         f"KHÁI NIỆM, không theo section; tối đa {MAX_PLANNED_PAGES} trang.\n"
         "- Tên trang = tên khái niệm tự nhiên, KHÔNG phải nguyên tiêu đề paper. Trùng khái niệm "
         "với trang ĐÃ CÓ → dùng đúng tên đó.\n"
-        "- GÁN MỖI fact (theo số thứ tự) vào ĐÚNG MỘT trang hợp nhất; không bỏ fact nào.\n"
+        "- GÁN MỖI fact (theo số thứ tự) vào ĐÚNG MỘT trang hợp nhất.\n"
+        f"- CHỈ khi CHẮC fact là ví dụ minh hoạ (nhân vật/địa danh/câu hỏi mẫu dùng làm ví dụ) "
+        f"hoặc trích dẫn tài liệu → gán vào trang đặc biệt \"{SKIP_TITLE}\" (không viết). Fact về "
+        "phương pháp, công thức, cấu hình/thiết lập thí nghiệm, kết quả, hạn chế → PHẢI gán vào "
+        "trang thật. KHÔNG tạo trang kiểu 'Tài liệu tham khảo', 'Các thực thể ví dụ'.\n"
         f"{con}\n# Trang ĐÃ CÓ: {avail}\n\n# FACTS\n{lines}\n\n"
         'Trả DUY NHẤT JSON: [{"title": "...", "role": "anchor|sub|entity", "facts": [1, 2]}]\n'
     )
@@ -258,10 +287,11 @@ def parse_plan(raw: str, n_facts: int) -> list[dict[str, Any]]:
     used: set[int] = set()
     titles: set[str] = set()
     for item in data:
-        if not isinstance(item, dict) or len(plan) >= MAX_PLANNED_PAGES:
+        if not isinstance(item, dict):
             continue
         title = str(item.get("title") or "").strip()
-        if not title or title.lower() in titles:
+        skip = title.upper() == SKIP_TITLE
+        if not title or title.lower() in titles or (len(plan) >= MAX_PLANNED_PAGES and not skip):
             continue
         idx = []
         for v in item.get("facts") or []:
@@ -273,7 +303,8 @@ def parse_plan(raw: str, n_facts: int) -> list[dict[str, Any]]:
                 used.add(i)
                 idx.append(i)
         titles.add(title.lower())
-        plan.append({"title": title, "role": str(item.get("role") or "sub"), "facts": idx})
+        if not skip:                       # fact nhóm bỏ qua: đã "dùng" nhưng không thành trang
+            plan.append({"title": title, "role": str(item.get("role") or "sub"), "facts": idx})
     if not plan:
         return []
     plan[0]["facts"] += [i for i in range(1, n_facts + 1) if i not in used]

@@ -106,6 +106,10 @@ def test_parse_plan_assigns_each_fact_once_and_sweeps_leftovers_to_anchor():
     assert [p["title"] for p in plan] == ["Anchor", "Con A"]      # trùng tên + trang rỗng bị bỏ
     assert plan[0]["facts"] == [1, 2, 4, 5] and plan[1]["facts"] == [3]
     assert facts.parse_plan("không phải json", 5) == []
+    # Nhóm _BỎ_QUA (trích dẫn/ví dụ): không thành trang và KHÔNG bị dồn vào Anchor.
+    skip = facts.parse_plan('[{"title": "Anchor", "facts": [1]},'
+                            f' {{"title": "{facts.SKIP_TITLE}", "facts": [2, 3]}}]', 4)
+    assert skip == [{"title": "Anchor", "role": "sub", "facts": [1, 4]}]
 
 
 def _many_facts(n: int) -> list[dict]:
@@ -157,3 +161,97 @@ def test_synthesize_from_facts_falls_back_to_single_call(monkeypatch):
     calls.clear()
     ingestion._synthesize_from_facts(_many_facts(5), [], [], "fb")   # ít fact: 1 lời gọi như cũ
     assert len(calls) == 1 and "Bạn lập DÀN TRANG" not in calls[0]
+
+
+def test_recursive_subcalls_run_in_parallel(monkeypatch):
+    # Tuần tự chậm 4–18× (A/B 2026-12-02) → lời gọi con chạy song song. Barrier(2): nếu hai lời gọi
+    # con KHÔNG cùng lúc thì barrier hết giờ → BrokenBarrierError → test fail.
+    import threading
+
+    import secondbrain.llm as llm
+    from secondbrain.wiki import ingestion
+
+    gate = threading.Barrier(2, timeout=5)
+
+    def fake(prompt: str, **_kw) -> str:
+        if "Bạn lập DÀN TRANG" in prompt:
+            return '[{"title": "A", "facts": [1]}, {"title": "B", "facts": [2]}]'
+        gate.wait()
+        return "Thân."
+
+    monkeypatch.setattr(llm, "complete", fake)
+    pages = ingestion._synthesize_from_facts(_many_facts(facts.RECURSIVE_MIN_FACTS), [], [], "fb")
+    assert [t for t, _ in pages] == ["A", "B"]
+
+
+def _src_with_page(tmp_path: Path, page_body: str) -> None:
+    inbox, wd = tmp_path / "00_Inbox", tmp_path / "_Wiki"
+    inbox.mkdir()
+    wd.mkdir()
+    (inbox / "paper.md").write_text("---\ncreated: x\n---\nNguồn gốc.\n", encoding="utf-8")
+    (wd / "Trang cũ.md").write_text(
+        f"---\ntype: concept\nsources: [paper]\nsummary: s\n---\n{page_body}\n", encoding="utf-8")
+    facts.save_source_facts(tmp_path, "00_Inbox/paper.md", [
+        {"entity": "E", "fact": f"Chỉ số thứ {i} đạt {i}.25 điểm", "category": "metric"}
+        for i in range(1, 11)])
+
+
+def test_recompile_append_keeps_hand_edits_and_adds_missing_facts(tmp_path: Path, monkeypatch):
+    # Vá trang cũ rơi fact KHÔNG được ghi đè phần đã sửa/bổ sung sau lần nạp (viết đè tại chỗ là
+    # bước hại nhất — NeurIPS 2026). --append: chỉ nối khối mới + đo độ phủ trước/sau.
+    import secondbrain.llm as llm
+
+    _src_with_page(tmp_path, "Nội dung sửa tay quan trọng.\n\nChỉ số thứ 1 đạt 1.25 điểm.")
+    monkeypatch.setattr(llm, "complete", lambda p, **k: "=== PAGE: Trang cũ ===\n" + "\n\n".join(
+        f"Chỉ số thứ {i} đạt {i}.25 điểm trong thí nghiệm." for i in range(1, 11)))
+    res = wiki.recompile(tmp_path, "00_Inbox/paper.md", verify=False, integrate=True)
+    body = (tmp_path / "_Wiki" / "Trang cũ.md").read_text(encoding="utf-8")
+    assert "Nội dung sửa tay quan trọng." in body and "Chỉ số thứ 9 đạt 9.25" in body
+    assert res["coverage_before"] == 0.1 and res["coverage_after"] == 1.0
+
+
+def test_recompile_append_skips_well_covered_source(tmp_path: Path, monkeypatch):
+    import secondbrain.llm as llm
+
+    _src_with_page(tmp_path, "\n".join(f"Chỉ số thứ {i} đạt {i}.25 điểm." for i in range(1, 11)))
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: (_ for _ in ()).throw(AssertionError))
+    res = wiki.recompile(tmp_path, "00_Inbox/paper.md", verify=False, integrate=True)
+    assert res["action"] == "skipped" and res["coverage_before"] == 1.0
+
+
+def test_reference_facts_are_not_compiled_nor_counted(monkeypatch):
+    # Phase 1 hay vơ danh mục tham khảo (HippoRAG: 78/147 fact) → dàn trang đẻ trang rác và độ phủ
+    # bị phóng đại. Nhận diện 0 LLM; biên dịch + độ phủ chỉ dùng fact KIẾN THỨC.
+    import secondbrain.llm as llm
+    from secondbrain.wiki import ingestion
+
+    refs = [{"fact": "B. Chen et al. presented AutoKG at the 2023 conference."},
+            {"fact": "Nghiên cứu được tài trợ bởi NSF."},
+            {"fact": "Symbolic distillation was published in the Proceedings of NAACL 2022."}]
+    know = [{"fact": "HippoRAG nhanh hơn 6-13 lần so với truy hồi lặp."}]
+    assert all(facts.is_reference_fact(f) for f in refs)
+    assert not facts.is_reference_fact(know[0]) and facts.substantive(refs + know) == know
+    seen: list[str] = []
+    monkeypatch.setattr(llm, "complete", lambda p, **k: seen.append(p) or "=== PAGE: X ===\nThân.")
+    ingestion._synthesize_from_facts(refs + know, [], ["A. Bosselut et al. authored COMET."], "fb")
+    assert "nhanh hơn 6-13 lần" in seen[0] and "AutoKG" not in seen[0] and "COMET" not in seen[0]
+
+
+def test_write_pages_retargets_links_to_page_merged_under_other_title(tmp_path: Path):
+    # Anchor dự kiến 'HippoRAG' bị gộp vào trang có sẵn 'Hippocampus (HippoRAG)' (alias) → link
+    # [[HippoRAG]] ở trang cùng đợt phải trỏ đích thật, không thành link gãy.
+    from secondbrain.wiki import ingestion
+
+    wd = tmp_path / "_Wiki"
+    wd.mkdir()
+    (wd / "Hippocampus (HippoRAG).md").write_text(
+        "---\ntype: concept\naliases: [HippoRAG]\nsummary: s\n---\nThân cũ.\n", encoding="utf-8")
+    ingestion._write_pages_evolving(tmp_path, [
+        ("HippoRAG", "Phương pháp truy hồi lấy cảm hứng hồi hải mã."),
+        ("Khái niệm con", "Là phần của [[HippoRAG]]; xem [[HippoRAG|HR]] và [[HippoRAG#Kết quả]]."),
+    ], "paper", integrate=True)
+    body = (wd / "Khái niệm con.md").read_text(encoding="utf-8")
+    assert "[[Hippocampus (HippoRAG)|HippoRAG]]" in body
+    assert "[[Hippocampus (HippoRAG)|HR]]" in body
+    assert "[[Hippocampus (HippoRAG)#Kết quả|HippoRAG]]" in body
+    assert wiki.lint(tmp_path).broken_links == []

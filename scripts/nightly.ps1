@@ -10,10 +10,8 @@ $radar = Join-Path $repo "radar-vault"
 $vault = Join-Path $repo "vault"
 $log   = Join-Path $repo "scripts\nightly.log"
 
-# Model: .env để 'antigravity' (chỉ chạy trong IDE) → chạy nền phải chỉ định gemini (cần GEMINI_API_KEY trong .env).
-# CHEAP (radar gom tin) = bản RPD CAO 3.1 Flash Lite (500 req/ngày) → job đêm không đụng trần 20/ngày.
-if (-not $env:SB_LLM_CHEAP)   { $env:SB_LLM_CHEAP   = "gemini/gemini-3.1-flash-lite" }
-if (-not $env:SB_LLM_COMPILE) { $env:SB_LLM_COMPILE = "gemini/gemini-2.5-flash" }
+# Model: lấy từ .env (SB_LLM_COMPILE / SB_LLM_CHEAP / SB_LLM_FALLBACK — Gemini + Groq free tier xoay vòng).
+# KHÔNG ép model ở đây nữa: env của process đè .env (load_dotenv không override) → từng ghim model cũ.
 $env:PYTHONUTF8 = "1"
 
 $uv = (Get-Command uv -ErrorAction SilentlyContinue).Source
@@ -39,6 +37,8 @@ if ($radarPaused) {
 } else {
   Step "radar notes"       { & $uv run --extra ai sb radar notes }
   Step "radar prune-links" { & $uv run --extra ai sb radar prune-links --apply }
+  # Chống TRÙNG chủ đề: cosine đề cử → LLM phán CÙNG/KHÁC → gộp zero-loss cặp CÙNG (log từng cặp)
+  Step "radar dedupe"      { & $uv run --extra ai sb radar dedupe --judge --apply --threshold 0.88 --limit 30 }
   # 2) TỰ XÂY khái niệm: concept nổi trong radar CHƯA có trang → vault cá nhân (full) + stub radar
   # --autolink: quét-nối toàn vault CHẬM nhiều phút — chạy đêm không ai chờ nên bật ở đây
   Step "radar concepts"    { & $uv run --extra ai sb radar concepts --apply --cap 10 --autolink }
@@ -51,6 +51,10 @@ Step "radar repair"      { & $uv run --extra ai sb wiki repair --apply }
 # 3) Dreaming trên vault cá nhân (weak-tie + nguồn quên) + DỌN link gãy (ingest hay đẻ dangling)
 $env:SB_VAULT_PATH = $vault
 Step "wiki dream"        { & $uv run --extra ai sb wiki dream }
+# Chống TRÙNG: trang gần trùng nghĩa → LLM phán → gộp (sửa tại chỗ + redirect link + alias)
+Step "wiki dedupe"       { & $uv run --extra ai sb wiki dedupe --judge --apply --threshold 0.90 --limit 20 }
+# OKF: mục '## Cập nhật [ngày]' còn sót → gộp vào đúng mục (cổng 0-LLM; bị chặn thì giữ nguyên)
+Step "wiki fold-updates" { & $uv run --extra ai sb wiki fold-updates --apply --limit 10 }
 Step "wiki fix-links"    { & $uv run --extra ai sb wiki fix-links --apply }
 # Tự dọn (0 LLM): source_count · alias trong thân → frontmatter · khối Type/Summary/Aliases di sản
 Step "wiki repair"       { & $uv run --extra ai sb wiki repair --apply }

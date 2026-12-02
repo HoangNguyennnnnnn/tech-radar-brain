@@ -375,3 +375,98 @@ def merge_topics(
     wiki.rebuild_index(vault)
     wiki.log_event(vault, "radar", "merge", f"[[{keep_stem}]] ← [[{drop_stem}]]")
     return report
+
+
+# ── Dedupe có GIÁM KHẢO: cosine chỉ là ỨNG VIÊN, LLM xác nhận CÙNG chủ đề mới gộp ─────────────
+# Đo radar-vault 2026-12-03: 92 cặp cos≥0.92 tồn đọng vì `dedupe` chỉ phát hiện. Không gộp mù theo
+# cosine được: cặp cao nhất 'Trình duyệt và Giao diện…' ↔ 'Công cụ Hỗ trợ Lập trình' (0.956) là 2
+# chủ đề KHÁC — tin radar cùng "vùng công nghệ" nên embedding gần nhau. Gộp lại không đảo được
+# (xoá file drop) → hướng "audited merge" của LLM-Wiki v2: phán xử từng cặp, ghi log, có DRY-RUN.
+_JUDGE_PROMPT = (
+    "Hai trang chủ đề tin công nghệ dưới đây có phải CÙNG MỘT chủ đề (gộp làm một trang thì không "
+    "mất phạm vi, người đọc không bị lẫn) không? Chỉ trả 'CÙNG' nếu phạm vi gần như trùng khít "
+    "(khác cách gọi tên). Liên quan / chồng lấn một phần / một bên rộng hơn hẳn → 'KHÁC'.\n\n"
+    "# A: {a}\n{a_pts}\n\n# B: {b}\n{b_pts}\n\n"
+    "Trả đúng 1 dòng: CÙNG hoặc KHÁC, rồi ' — ' + lý do ≤15 từ."
+)
+
+
+def judge_same_topic(vault: str | Path, a_stem: str, b_stem: str) -> tuple[bool, str]:
+    """LLM phán 2 chủ đề radar có CÙNG phạm vi không (đọc tiêu đề + Điểm chính). Lỗi → KHÁC."""
+    from .. import llm, wiki
+
+    wdir = wiki.wiki_dir(vault)
+
+    def _pts(stem: str) -> str:
+        fp = wdir / f"{stem}.md"
+        txt = fp.read_text("utf-8") if fp.exists() else ""
+        return "\n".join(_section_after(txt, "## Điểm chính")[:12])[:1500]
+
+    try:
+        out = llm.complete(_JUDGE_PROMPT.format(
+            a=a_stem.removeprefix("Radar — "), a_pts=_pts(a_stem),
+            b=b_stem.removeprefix("Radar — "), b_pts=_pts(b_stem)),
+            task="cheap", temperature=0.0).strip()
+    except Exception as e:  # noqa: BLE001 — không phán được → KHÔNG gộp (an toàn)
+        return False, f"LLM lỗi: {type(e).__name__}"
+    head = out.splitlines()[0] if out else ""
+    return head.upper().startswith("CÙNG"), head[:160]
+
+
+def wiki_max_chars() -> int:
+    from ..wiki.base import MAX_PAGE_CHARS
+
+    return MAX_PAGE_CHARS
+
+
+def _merged_chars(vault: str | Path, keep: str, drop: str) -> int:
+    """Ước lượng ký tự trang LỚN NHẤT sau gộp (lớp tóm tắt hoặc '(chi tiết)', cộng 2 bên)."""
+    from .. import wiki
+
+    wdir = wiki.wiki_dir(vault)
+
+    def _n(stem: str) -> int:
+        fp = wdir / f"{stem}.md"
+        return len(fp.read_text("utf-8")) if fp.exists() else 0
+
+    return max(_n(keep) + _n(drop),
+               _n(f"{keep}{_DETAIL_SUFFIX}") + _n(f"{drop}{_DETAIL_SUFFIX}"))
+
+
+def judged_dedupe(
+    vault: str | Path, *, threshold: float = 0.90, apply: bool = False, limit: int = 0,
+) -> list[dict]:
+    """`topic_dupes` → LLM phán từng cặp → (apply) `merge_topics` cặp CÙNG. Xử lý chuỗi: trang đã
+    bị gộp đi thì cặp sau trỏ về trang giữ cuối cùng (A←B, B~C ⇒ A←C), bỏ cặp tự-trùng."""
+    pairs = topic_dupes(vault, threshold=threshold)
+    if limit:
+        pairs = pairs[:limit]
+    moved: dict[str, str] = {}
+
+    def _final(stem: str) -> str:
+        while stem in moved:
+            stem = moved[stem]
+        return stem
+
+    out = []
+    for p in pairs:
+        keep, drop = _final(p["keep_stem"]), _final(p["drop_stem"])
+        if keep == drop:
+            continue
+        same, why = judge_same_topic(vault, keep, drop)
+        row = {"score": p["score"], "keep": keep, "drop": drop, "same": same, "why": why}
+        if same and _merged_chars(vault, keep, drop) > wiki_max_chars():
+            # Gộp theo chuỗi dễ dồn mọi thứ vào 1 trang 'AI Agent' khổng lồ → vượt trần thì GIỮ 2
+            # trang (trùng nhẹ còn hơn trang không ai đọc trọn được trong một lượt truy hồi).
+            row.update(same=False, why=f"{why} · bỏ gộp: vượt trần {wiki_max_chars():,} ký tự")
+        if row["same"] and apply:
+            rep = merge_topics(vault, keep, drop, apply=True)
+            row["merged"] = "error" not in rep
+            if row["merged"]:
+                moved[drop] = keep
+            from .. import wiki
+
+            wiki.log_event(vault, "radar", "dedupe-judge",
+                           f"[[{keep}]] ← {drop} · cos {p['score']} · {why}")
+        out.append(row)
+    return out

@@ -88,6 +88,8 @@ from .topics import (
     _topic_ref_pat,
     _union_cites,
     _union_lines,
+    judge_same_topic,
+    judged_dedupe,
     merge_topics,
     topic_dupes,
 )

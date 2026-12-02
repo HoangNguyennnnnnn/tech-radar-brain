@@ -152,7 +152,7 @@ def _name_bonus(q_terms: list[str], names: list[list[str]]) -> list[float]:
 
 
 def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str],
-                  query: str = "") -> list[float]:
+                  query: str = "", ref_idf: dict[str, float] | None = None) -> list[float]:
     """Thưởng theo PROVENANCE: query khớp NỘI DUNG NGUỒN THÔ → nâng trang biên dịch từ nguồn đó.
 
     Vì sao: trang wiki là bản ĐÃ NẤU — chữ trong paper thường không còn nguyên trên trang. Đo thật
@@ -163,6 +163,13 @@ def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str],
     nguồn trong thân chứ không ở `sources` nên tập này rỗng, không tốn gì. Thống kê BM25 của tập
     nguồn được cache theo VÂN TAY (slug, mtime) — đo: +45ms/câu nếu dựng lại mỗi lượt (224k token),
     còn ~3ms khi cache trúng; nguồn đổi/thêm → vân tay đổi → tự dựng lại.
+
+    `ref_idf` (IDF của kho TRANG WIKI, `search` truyền vào): nhân điểm với ĐỘ PHỦ — tỷ lệ thông tin
+    của câu hỏi (trọng số IDF-wiki) thật sự có mặt trong nguồn. Vì sao: chuẩn hoá theo nguồn khớp
+    nhất cho nguồn "ít tệ nhất" 1.0 kể cả khi chẳng liên quan; bản đặc tả ERCF là nguồn TIẾNG VIỆT
+    dài duy nhất giữa các paper tiếng Anh, nên âm tiết phổ thông của mọi câu hỏi tiếng Việt thành
+    "từ hiếm" trong kho nguồn → 14 trang ERCF lên top câu Tesla/Roformer/attention (2026-12-02).
+    IDF tính trên kho wiki (chủ yếu tiếng Việt): âm tiết phổ thông nhẹ ký, thuật ngữ hiếm nặng ký.
     """
     from .ledger import cite_slug
 
@@ -181,8 +188,14 @@ def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str],
     hi = max(scores)
     if hi <= 0 and not quote:
         return out
+    cover = [1.0] * len(slugs)
+    if ref_idf:
+        rare = max(ref_idf.values())               # từ chưa từng có trên trang wiki = hiếm nhất
+        w = {t: ref_idf.get(t, rare) for t in set(q_terms)}
+        tot = sum(w.values()) or 1.0
+        cover = [sum(v for t, v in w.items() if t in tf) / tot for tf in prep["tfs"]]
     for j, slug in enumerate(slugs):
-        sc = scores[j] / hi if hi > 0 else 0.0     # chuẩn hoá [0,1]
+        sc = scores[j] / hi * cover[j] if hi > 0 else 0.0     # chuẩn hoá [0,1] × độ phủ
         if quote and quote in texts[j]:
             sc = _QUOTE                            # câu hỏi nằm NGUYÊN VĂN trong nguồn
         if sc <= 0:
@@ -192,6 +205,7 @@ def _source_bonus(vault: str | Path, pages: list[Note], q_terms: list[str],
     return out
 
 
+_SOURCE_COVER = True     # nhân điểm khớp-nguồn với độ phủ IDF-wiki (xem `_source_bonus`)
 _QUOTE = 3.0             # nhân với source_weight (0.25) ⇒ +0.75 điểm, đủ lật trang "đúng chủ đề"
 _QUOTE_MIN_CHARS = 40    # cụm ngắn ('PagedAttention') trùng nguyên văn là thường → không tính
 _WS_RE = re.compile(r"\s+")
@@ -408,7 +422,8 @@ def search(
     docs = [_tok_doc(_search_text(p)) for p in pages]     # memo: chỉ tách lại trang đổi
     n = len(pages)
     q_terms = _tok(query)
-    bm25 = _bm25_scores(docs, q_terms)
+    wprep = _bm25_prep(docs)
+    bm25 = _bm25_scores(docs, q_terms, prep=wprep)
 
     cos = [0.0] * n
     if use_vector:
@@ -434,7 +449,9 @@ def search(
 
     # Precision: khớp TÊN = tín hiệu "đúng trang" mạnh. Tên ⊂ docs BM25 ⟹ bonus>0 kéo theo bm25>0.
     title_bonus = _name_bonus(q_terms, [_names(p) for p in pages])
-    sb = _source_bonus(vault, pages, q_terms, query) if source_weight > 0 else [0.0] * n
+    sb = (_source_bonus(vault, pages, q_terms, query,
+                        ref_idf=wprep["idf"] if _SOURCE_COVER else None)
+          if source_weight > 0 else [0.0] * n)
     today = datetime.date.today()
     rec = [_recency_score(_page_age_days(p, today)) for p in pages]
 

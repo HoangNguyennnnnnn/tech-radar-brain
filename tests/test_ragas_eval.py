@@ -212,8 +212,13 @@ def test_compare_long_context_end_to_end(tmp_path: Path, monkeypatch):
             return '{"questions": ["Mem0 là gì?"], "noncommittal": 0}'
         raise AssertionError(f"prompt lạ: {prompt[:80]}")
 
+    from secondbrain import wiki
+
     monkeypatch.setattr(emb, "embed", lambda ts: [[1.0, 0.0] for _ in ts])
     monkeypatch.setattr(llm, "complete", fake)
+    asked: list[dict] = []
+    monkeypatch.setattr(wiki, "answer", lambda v, q, **kw: (
+        asked.append(kw) or {"answer": "Mem0 là bộ nhớ dài hạn."}))
     golden = [
         {"question": "Mem0 là kiến trúc bộ nhớ gì?", "gold_notes": ["Mem0"],
          "answer": "Bộ nhớ dài hạn", "type": "single-hop"},
@@ -221,6 +226,8 @@ def test_compare_long_context_end_to_end(tmp_path: Path, monkeypatch):
         {"question": "Không có đáp án tham chiếu", "gold_notes": ["Mem0"]},
     ]
     res = rg.compare_long_context(vault, golden, k=3)
+    assert asked == [{"k": 3, "task": "compile", "refine": False}]    # production, không ghi trang
+    assert res["rows"][0]["system"]["answer_correctness"] == 1.0
 
     assert {p: p.read_bytes() for p in vault.rglob("*") if p.is_file()} == before
     assert res["skipped_no_raw"] == 1 and len(res["rows"]) == 1

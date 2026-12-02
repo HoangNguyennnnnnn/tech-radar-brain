@@ -175,6 +175,21 @@ bỏ chữ mẫu README + số thẻ kiểm độ dài theo mạng (SĐT mẫu 1
 - Chọn trang bổ trợ (xMemory): radar-vault 9 → 0 trang gần trùng trong phần thân/10 câu; vault cá nhân không đổi (gold có thân 44/46).
 - Luật học (MemSkill, `sb wiki errorbook --evolve`): 1 luật đạt (+0.056 độ phủ trên 3 bộ fact, chạy bằng model dự phòng vì hết quota) đã bật; `--disable-rule <id>` để rollback.
 
+**Cập nhật = SỬA TẠI CHỖ (OKF, 2026-12-03):** thông tin mới về trang đã có được LLM viết lại VÀO ĐÚNG MỤC
+(`wiki.integrate_page` / `merge_page(integrate=True)`), không nối `## Cập nhật [ngày]`; lịch sử nằm ở log.md
+(`**Update**`). Mọi bản viết lại qua `rewrite_guard` 0-LLM (cấm co ngắn <85%, rơi số liệu cũ, bịa số, mất
+[[link]], rơi >25% từ khoá); bị chặn / LLM lỗi → lùi về nối thêm (không mất tin). Trang sẽ vượt 25k ký tự →
+ý mới thành TRANG CON `<trang> — <heading>` link 2 chiều. MCP `wiki_update` dưới IDE agent trả
+`integrate_required` (agent viết lại rồi `wiki_save`); `wiki_save` ghi đè trả `rewrite_warning` nếu rơi số/link.
+`sb wiki recompile --integrate` (đổi tên từ `--append`), `sb wiki fold-updates [--apply]` gộp mục 'Cập nhật' cũ:
+37/54 trang đã gộp; 17 trang còn lại bị cổng chặn đúng (LLM làm rơi số liệu / mất [[link]]) → giữ nguyên,
+nightly thử lại 10 trang/đêm. Radar 2026-12-03: `dedupe --judge --apply` gộp 33 cặp chủ đề trùng (−66 file,
+0 link gãy); cổng chặn gộp nếu trang sau gộp vượt 25k ký tự. Nightly mới chạy `radar dedupe --judge`,
+`wiki dedupe --judge`, `wiki fold-updates`. Model: `.env` = Gemini 3.8-flash (compile) + Groq gpt-oss (cheap +
+dự phòng xen kẽ Gemini) — nightly KHÔNG còn ép model cũ. Radar: `sb radar dedupe --judge
+[--apply]` — LLM phán từng cặp cosine (cosine nhầm: cặp 0.956 'Trình duyệt…' ↔ 'Công cụ lập trình' là 2 chủ đề).
+Test: conftest chặn `llm.complete` thật (test nào cần LLM tự monkeypatch).
+
 **Còn mở (theo thứ tự ưu tiên):**
 1. Golden set 22 câu toàn `draft` (chỉ 3 multi-hop) → mở rộng + duyệt để số eval có sức nặng (`sb eval golden`).
 2. ✅ 2026-10-04: 15 trang khái niệm tự sinh đều đã có nguồn (Wikipedia/arXiv/bài gốc), `grow_concepts` nay chỉ viết

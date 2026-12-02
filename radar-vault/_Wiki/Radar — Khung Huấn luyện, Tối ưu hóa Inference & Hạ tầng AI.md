@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenVINO
 - torchtitan
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-11-29'
+updated: '2026-12-02'
 ---
 
 # Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI
@@ -39,6 +39,7 @@ updated: '2026-11-29'
 - [[2026-11-03_radar_FlashML-orgFreeToken|FlashML-org/FreeToken]] · [link](https://github.com/FlashML-org/FreeToken)
 
 ## Liên quan
+- [[Radar — Hạ tầng Phục vụ (Serving) và Huấn luyện mô hình AI]]
 - [[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
 - [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]

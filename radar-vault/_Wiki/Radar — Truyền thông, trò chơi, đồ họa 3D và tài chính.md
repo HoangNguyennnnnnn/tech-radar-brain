@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Exodium
 - Madeira
@@ -8,12 +7,13 @@ aliases:
 - MovieBox-TUI
 - PanWatch
 source_count: 12
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-02'
 ---
 

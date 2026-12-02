@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 47
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent — Chi tiết
@@ -23,7 +27,7 @@ source_count: 47
   - `compound-engineering-plugin`: Bộ 33 kỹ năng dành cho 14 nền tảng chạy agent, cấu trúc hóa công việc lập trình theo chu trình khép kín: động não, [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]], xây dựng, đánh giá và ghi nhận bài học.
   - `awesome-llm-apps`: Thư viện tổng hợp hơn 100 [[AI Agent]], kỹ năng và ứng dụng RAG mã nguồn mở, cho phép tích hợp nhanh vào các coding agent chỉ bằng một dòng lệnh npx.
 ---
-Khái niệm "Skill" đang biến các AI coding agent từ trợ lý lập trình chung thành các chuyên gia chuyên biệt trong từng lĩnh vực:
+Khái niệm "Skill" đang biến các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] từ trợ lý lập trình chung thành các chuyên gia chuyên biệt trong từng lĩnh vực:
 - **An ninh mạng**: `Claude-BugHunter` tích hợp 83 kỹ năng, 15 lệnh slash và 681 mẫu báo cáo lỗ hổng thực tế, giúp Claude Code thực thi quy trình Red-team, truy vết lỗ hổng bảo mật và kết nối trực tiếp với công cụ Burp Suite qua MCP.
 - **Thiết kế UI/UX & Đồ họa**: `Huashu Design 3.0` cung cấp khả năng tạo giao diện HTML-native, App prototype, slide PPTX và infographics chất lượng cao từ câu lệnh; `Agent Sprite Forge` tự động hóa việc tạo bảng sprite 2D, khung hình hoạt họa cho game từ một ảnh mẫu; `Higgsfield AI Skills` hỗ trợ tạo hệ thống nhận diện thương hiệu và dự đoán độ lan truyền của video.
 - **Phát triển Game & Ứng dụng di động**: `Claude Code Game Studios` phân cấp 49 agent chuyên biệt và 74 kỹ năng thành một mô hình studio game thực tế; `Expo Skills` từ đội ngũ Expo giúp agent nắm vững các quy tắc xây dựng, nâng cấp và sửa lỗi ứng dụng React Native/iOS/Android.

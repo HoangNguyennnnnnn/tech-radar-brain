@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Pi Agent
 - Oh-My-Pi
@@ -8,12 +7,13 @@ aliases:
 - RTK
 - Open Code Review
 source_count: 11
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-02'
 ---
 

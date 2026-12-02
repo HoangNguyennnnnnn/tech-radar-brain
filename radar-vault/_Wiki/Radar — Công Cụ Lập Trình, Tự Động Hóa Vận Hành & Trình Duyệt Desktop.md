@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-11-29'
+updated: '2026-12-02'
 ---
 
 # Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop
@@ -48,6 +48,7 @@ updated: '2026-11-29'
 - [[2026-10-27_radar_mantrakp04ardia|mantrakp04/ardia]] · [link](https://github.com/mantrakp04/ardia)
 
 ## Liên quan
+- [[Radar — AI Ứng dụng trong Công việc, Ghi chú và Nghiên cứu]]
 - [[Radar — Phần mềm Mã nguồn Mở, Trình duyệt & Tiện ích Hệ thống]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Ứng dụng AI Chuyên biệt- Nhập liệu, Ghi chú và Giao diện Sáng tạo]]

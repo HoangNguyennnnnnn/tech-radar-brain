@@ -5418,3 +5418,38 @@ orphan=0 broken=0 stale=0
 
 ## [2026-12-03] radar | dedupe-judge
 [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]] ← Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ · cos 0.86 · CÙNG — cùng nội dung công cụ xử lý ảnh/vid cục bộ, AI, mã nguồn mở.
+
+## [2026-12-02] radar | 9 note
+→ mode=llm · 2 cập nhật · 10 archived
+
+## [2026-12-02] evolve | Radar — Khung tác vụ và điều phối đa AI Agent
+→ nối Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &, Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems & (chi tiết)
+
+## [2026-12-02] evolve | Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn
+→ nối Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent (chi tiết), Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent (chi tiết), Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent
+
+## [2026-12-02] evolve | Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game
+→ nối Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game, Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ, Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent
+
+## [2026-12-02] evolve | Radar — Hạ tầng Phục vụ (Serving) và Huấn luyện mô hình AI
+→ nối Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI, Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway, Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI
+
+## [2026-12-02] evolve | Radar — Công cụ hỗ trợ Lập trình, Trình biên dịch và Gateway AI
+→ nối Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI (chi tiết), Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI, Radar — Công cụ Lập trình và Trợ lý AI cho Terminal (chi tiết)
+
+## [2026-12-02] evolve | Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng
+→ nối Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak (chi tiết), Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak (chi tiết), Radar — Bảo mật mã nguồn và An ninh mạng bằng AI
+
+## [2026-12-02] evolve | Radar — AI Ứng dụng trong Công việc, Ghi chú và Nghiên cứu
+→ nối Radar — Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung, Radar — Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop, Radar — Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI
+
+## [2026-12-02] evolve | Radar — Thư viện Đồ hoạ, Trực quan hoá Dữ liệu và Xử lý Ảnh
+→ nối Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở, Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở, Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu
+
+## [2026-12-02] evolve | Radar — Phần mềm Hệ thống, Tiện ích Mạng và Game
+→ nối Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng, Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm, Radar — Phần mềm Mã nguồn Mở, Trình duyệt & Tiện ích Hệ thống
+
+## [2026-12-02] link | 40 link / 30 trang
+→ cascade T0/T1 · 1223 gray
+
+## [2026-12-02] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

@@ -1,8 +1,22 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["NGINX", "Airflow", "BleachBit", "AIVPN", "honk", "App Store Compliance", "Vorssaint", "Ardia", "Apache Airflow", "Vorssaint Utils"]
-updated: 2026-12-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- NGINX
+- Airflow
+- BleachBit
+- AIVPN
+- honk
+- App Store Compliance
+- Vorssaint
+- Ardia
+- Apache Airflow
+- Vorssaint Utils
+updated: '2026-12-02'
 status: draft
 source_count: 12
 ---
@@ -43,6 +57,7 @@ source_count: 12
 - [[2026-11-03_radar_patchy631ai-engineering-hub|patchy631/ai-engineering-hub]] · [link](https://github.com/patchy631/ai-engineering-hub)
 
 ## Liên quan
+- [[Radar — Phần mềm Hệ thống, Tiện ích Mạng và Game]]
 - [[Radar — Hạ tầng Mạng, Tiện ích Hệ thống & Proxy Cục bộ]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm]]
 - [[Radar — Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop]]

@@ -25,7 +25,7 @@ updated: '2026-10-24'
 
 - LibreChat phát hành v0.8.8 bổ sung Agent Management API (beta) và không gian làm việc đính kèm (attached workspaces).
 - Ghostex xây dựng không gian làm việc native bằng Rust/GPUI, hỗ trợ chạy đồng thời hơn 20 agent và tích hợp ứng dụng di động.
-- [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent|PilotDeck]] 2.0 (hợp tác giữa Đại học Thanh Hoa, ModelBest, OpenBMB) giới thiệu hệ điều hành agent quản lý ngữ cảnh qua 2.000 tin nhắn.
+- [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent|PilotDeck]] 2.0 (hợp tác giữa Đại học Thanh Hoa, ModelBest, [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent|OpenBMB]]) giới thiệu hệ điều hành agent quản lý ngữ cảnh qua 2.000 tin nhắn.
 - Các công cụ CLI như OpenClaude, oh-my-claudecode, [[Radar — Môi trường Trò chuyện & AI Assistant Cục bộ Bảo mật|Rakazo]] và Cindy đơn giản hóa việc điều phối đa mô hình và đa agent trong dòng lệnh.
 
 ## Chi tiết

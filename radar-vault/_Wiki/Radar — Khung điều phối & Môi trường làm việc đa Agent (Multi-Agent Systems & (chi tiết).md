@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-12-01'
+updated: '2026-12-02'
 status: draft
 source_count: 8
 ---
@@ -36,4 +36,5 @@ Hệ sinh thái Agent phát triển từ tác vụ đơn lẻ sang các mô hìn
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 
 ## Liên quan
+- [[Radar — Khung tác vụ và điều phối đa AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]

@@ -1,0 +1,472 @@
+---
+type: rss-capture
+created: 2026-12-02
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://astral.sh/blog/ty-1.0
+published: "Tue, 01 Dec 2026 16:55:20 +0000"
+---
+
+# Ty 1.0: Fast Python type checker and language server
+
+> Nguồn: https://astral.sh/blog/ty-1.0 · 📅 Tue, 01 Dec 2026 16:55:20 +0000
+
+Back to blog 
+ December 
+ 1, 
+ 2026 
+ 
+ ty 1.0 
+ 
+ 
+ Charlie Marsh @ charliermarsh 
+ 
+ TL;DR: ty is an extremely fast Python type checker and
+language server, written in Rust, and designed as an alternative to tools like mypy, Pyright, and
+Pyrefly. 
+ Today, we're announcing the 1.0 release of ty . 
+ ty is now the default and most widely-deployed type checker at
+OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to
+ty resulted in a median 24x speedup and 73% reduction in peak memory usage . 
+ We’re ready to recommend it for production use, for all users. 
+ At Astral, we build high-performance developer tools for the Python ecosystem. We're best known for uv , our Python package manager, and Ruff , our linter and formatter. 
+ Today, we're announcing the 1.0 release of ty , an extremely fast
+Python type checker and language server, written in Rust. 
+ You can install ty today with uv tool install ty@latest , or via our VS Code extension . 
+ Type checking performance # 
+ Like the rest of the Astral toolchain, ty was built with an
+obsessive focus on performance. 
+ 
+ 
+ 
+ 
+ 
+ 
+ Mean time to type check each project on the command-line, without caching ( M3 Max ). In our benchmarks, ty was the fastest type checker on 16 out of 18 ecosystem projects: 1.46x faster
+than Pyrefly and 3.56x faster than Zuban (both written in Rust), by geometric mean. 
+ ty’s architecture is built around "incrementality", which makes live updates extremely fast in the
+context of an editor or long-lived process. (In the future, we plan to leverage this incrementality
+to power workflows beyond the editor.) 
+ 
+ 
+ 
+ 
+ 
+ 
+ Mean time to update diagnostics for open files after an edit ( M3 Max ). In our editor benchmarks, ty was the fastest language server on 14 out of 17 ecosystem projects
+(7.73x faster than Pyrefly, and 3.22x faster than Zuban). 
+ Type checker adoption # 
+ ty has grown rapidly over the past few months (despite its Beta status), with adoption in widely
+used projects like FastAPI and tox . 
+ ty’s PyPI downloads grew 29x between October 2025 and October 2026 
+ 
+ Distribution file downloads in October 2025 and October 2026, from PyPI’s public dataset . In a November audit of the 25,000 most-downloaded PyPI packages, 11.6% of repositories with a type
+checker used ty, placing it third behind mypy and Pyright. Among those repositories created in the
+last year, 22.6% used ty, 26.0% used Pyright, and 62.9% used mypy. 
+ Type checking in practice # 
+ ty takes a novel approach to Python typing based on gradual and set-theoretic typing. It’s our
+belief that this foundation will enable us to build more than a “faster type checker.” We want to
+build a better type checker, and one that can co-evolve with Python’s type system. 
+ On the Python typing conformance suite, an imperfect proxy for real-world correctness, ty now
+records just 14 false positives and 13 false negatives, down from 224 and 405 at the Beta release.
+(For comparison, mypy reports 190 false positives and 109 false negatives.) 
+ Inferring types from context # 
+ The 1.0 release includes extensive improvements to core type checking, including a novel generics
+solver and support for extensive bidirectional inference. Of the eight type checkers we tested, only
+ty both reported the misspelled key below and accepted the function after we corrected it. 
+ podium.py 
+ 
+ 
+ 1 from typing import TypedDict 
+ 
+ 
+ 
+ 
+ 
+ 4 class Runner(TypedDict): 
+ 
+ 5 name: str 
+ 
+ 6 seconds: float 
+ 
+ 
+ 
+ 
+ 
+ 9 def podium(runners: list[Runner]) -> list[Runner]: 
+ 
+ 10 ranked = sorted( 
+ 
+ 11 [*runners, { "name" : "Ada" , "seconds" : 53.2}], 
+ 
+ 12 key= lambda runner: runner[ "second" ], 
+ 
+ 13 ) 
+ 
+ 14 return ranked[:3] 
+ 
+ 
+ Runner defines a field named seconds. The list gives Ada’s dictionary the expected type Runner. The sort key receives a Runner, so ty can check the key. ty suggests replacing "second" with "seconds". 
+ $ ty check podium.py 
+ error[invalid-typed-dict-key] : Unknown key "second" for TypedDict `Runner` 
+ --> podium.py:12:35 
+ | 
+ 12 | key=lambda runner: runner["second"], 
+ | ------ ^^^^^^^^ Did you mean "seconds"? 
+ | | 
+ | TypedDict `Runner` 
+ 
+ 
+ help : Replace with "seconds" 
+ 
+ Found 1 diagnostic 
+ 
+ 
+ 
+ ty infers that Ada’s dictionary is a Runner , just like the other entries. It carries that type into the sort key, where it catches "second" and suggests "seconds" . For a more extreme example, consider satisfies_all , which conjoins an arbitrary number of
+predicates. ty infers that valid_batch needs an input that has a length and yields integers,
+accepting [1, 2, 3] and rejecting iter([1, 2, 3]) . 
+ batches.py 
+ 
+ 
+ 1 from collections.abc import Callable, Iterable, Sized 
+ 
+ 
+ 
+ 3 def satisfies_all[T]( 
+ 
+ 4 *predicates: Callable[[T], bool], 
+ 
+ 5 ) -> Callable[[T], bool]: 
+ 
+ 6 return lambda x: all(p(x) for p in predicates) 
+ 
+ 
+ 
+ 8 def large_enough(batch: Sized ) -> bool: 
+ 
+ 9 return len(batch) >= 3 
+ 
+ 
+ 
+ 11 def all_positive(batch: Iterable[int]) -> bool: 
+ 
+ 12 return all(n > 0 for n in batch) 
+ 
+ 
+ 
+ 14 valid_batch = satisfies_all(large_enough, all_positive) 
+ 
+ 15 valid_batch([1, 2, 3]) # True 
+ 
+ 16 valid_batch(iter([1, 2, 3])) # TypeError: the iterator has no length 
+ 
+ 
+ The first predicate needs a value with a length. The second needs a value that yields integers. valid_batch now expects Sized & Iterable[int]. A list of integers meets both requirements. The iterator yields integers but has no length. 
+ $ ty check batches.py 
+ error[invalid-argument-type] : Argument is incorrect 
+ --> batches.py:16:13 
+ | 
+ 16 | valid_batch(iter([1, 2, 3])) # TypeError: the iterator has no length 
+ | ^^^^^^^^^^^^^^^ Expected `Sized & Iterable[int]`, found `Iterator[int]` 
+ 
+ 
+ 
+ 
+ The list meets both requirements. The iterator yields integers but has no __len__ , so ty flags the second call. Mypy infers Never for the conjoined predicates’ input and rejects both calls. Pyright infers Sized from large_enough and flags the call to satisfies_all . Pyrefly infers Sized | Iterable[int] and accepts the iterator, which fails at runtime. 
+ Pydantic support # 
+ With the 1.0 release, ty now includes built-in support for foundational Python libraries like
+Pydantic, Django, pytest, and attrs. 
+ options.py 
+ 
+ 
+ 1 from pathlib import Path 
+ 
+ 2 from pydantic import BaseModel, Field 
+ 
+ 
+ 
+ 4 class Options(BaseModel): 
+ 
+ 5 output: Path 
+ 
+ 6 simulate: bool = Field( 
+ 
+ 7 default=False, 
+ 
+ 8 strict=True, 
+ 
+ 9 alias= "dry_run" , 
+ 
+ 10 ) 
+ 
+ 
+ 
+ 12 Options(output= "./exports" , dry_run=True) 
+ 
+ 13 Options(output= "./exports" , dry_run= "true" ) 
+ 
+ 14 Options(output= "./exports" , simulate=True) 
+ 
+ 
+ The constructor takes dry_run for this field. Pydantic converts the string to a Path. The strict field requires a bool. Pydantic discards this argument and keeps the default. 
+ $ ty check options.py 
+ error[invalid-argument-type] : Argument is incorrect 
+ --> options.py:13:29 
+ | 
+ 13 | Options(output="./exports", dry_run="true") 
+ | ^^^^^^^^^^^^^^ Expected `bool`, found `Literal["true"]` 
+ 
+ 
+ warning[pydantic-discarded-extra-argument] : Extra argument `simulate` is discarded by Pydantic 
+ --> options.py:14:8 
+ | 
+ 14 | Options(output="./exports", simulate=True) 
+ | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+ 
+ 
+ 
+ 
+ ty accepts the path string that Pydantic converts to a Path . It flags the string passed to the strict boolean field and warns about simulate=True because the constructor expects dry_run for that field. Return type inference # 
+ We’ve also added opt-in return type inference for functions without return annotations. In the
+example below, decode checks that a log record has an id before returning it. ty carries that
+information to the caller, so it accepts record.id . 
+ logs.py 
+ 
+ 
+ 1 import json 
+ 
+ 2 import logging 
+ 
+ 
+ 
+ 
+ 
+ 5 def decode(line: str) : def decode(line: str): 
+ 
+ 6 record = logging.makeLogRecord(json.loads(line)) 
+ 
+ 7 if not hasattr(record, "id" ): 
+ 
+ 8 raise ValueError( "Missing record id" ) 
+ 
+ 9 return record 
+ 
+ 
+ 
+ 
+ 
+ 12 def show(line: str) -> None : 
+ 
+ 13 record = decode(line) 
+ 
+ 14 print(record.id, record.getMessage()) 
+ 
+ 
+ By default, ty treats the result of decode as Unknown. With record typed as Unknown, ty permits both attribute accesses. With return type inference enabled, ty follows the id check. The id check holds on every successful return. Inferred return type: LogRecord with an id attribute of type object. 
+ $ ty check logs.py 
+ All checks passed! 
+ 
+ $ ty check -c 'analysis.return-type-inference="always"' logs.py 
+ 
+ All checks passed! 
+ 
+ 
+ 
+ With return type inference enabled, ty carries both the LogRecord type and the id check from decode to its caller. With return type inference enabled, Pyright, Pyrefly, and Zuban infer LogRecord and flag the
+access to record.id . Mypy infers Any . 
+ Diagnostic system # 
+ In the Beta announcement , we highlighted our best-in-class diagnostic
+system and editor integrations. A single ty diagnostic can connect a warning to its cause, even
+across files, and suggest a fix. 
+ quiz.py 
+ 
+ 
+ 1 from dataclasses import dataclass 
+ 
+ 
+ 
+ 
+ 
+ 4 @dataclass 
+ 
+ 5 class QuizResults: 
+ 
+ 6 scores: tuple[int] 
+ 
+ 
+ 
+ 8 def average(self) -> float | None : 
+ 
+ 9 if self.scores : 
+ 
+ 10 return sum(self.scores) / len(self.scores) 
+ 
+ 11 return None 
+ 
+ 
+ The check is meant to handle a quiz with no scores. The annotation requires exactly one score, so the check is always true. The branch for an empty tuple is unreachable. Use tuple[int, ...] to allow an empty tuple. 
+ $ ty check quiz.py 
+ warning[redundant-condition] : A 1-element tuple is always truthy 
+ --> quiz.py:9:12 
+ | 
+ 6 | scores: tuple[int] 
+ | ---------- 
+ | | 
+ | Inferred as a 1-element tuple due to this annotation 
+ | Did you mean `tuple[int, ...]`? 
+ 7 | 
+ 8 | def average(self) -> float | None: 
+ 9 | if self.scores: 
+ | ^^^^^^^^^^^ Inferred type `tuple[int]` is always truthy 
+ 
+ 
+ 10 | return sum(self.scores) / len(self.scores) 
+ 11 | return None 
+ | ----------- This following statement is unreachable 
+ 
+ 
+ Found 1 diagnostic 
+ 
+ 
+ 
+ tuple[int] describes a tuple with exactly one element, so ty can trace the unreachable return None back to the annotation. Use tuple[int, ...] for a tuple that can be empty. In 1.0, we also support applying those fixes automatically via ty check --fix . 
+ span.py 
+ 
+ 
+ 1 import typing 
+ 
+ 
+ 
+ 
+ 
+ 4 class Span(typing.NamedTuple): 
+ 
+ 5 start: int 
+ 
+ 6 end: int 
+ 
+ 
+ 
+ 8 def midpoint(self) -> int: 
+ 
+ 9 return typing.cast(int, self.start + self.end) // 2 return (self.start + self.end) // 2 return typing.cast(int, self.start + self.end) // 2 
+ 
+ 
+ Adding two integers already produces an int. ty identifies the redundant cast. The sum must stay grouped before floor division. The fixed expression adds first, then divides. The next check passes. 
+ $ ty check span.py 
+ warning[redundant-cast] : Value is already of type `int` 
+ 
+ $ ty check --fix span.py 
+ - return typing.cast(int, self.start + self.end) // 2 
+ + return (self.start + self.end) // 2 
+ 
+ Found 1 diagnostic (1 fixed, 0 remaining). 
+ 
+ $ ty check span.py 
+ All checks passed! 
+ 
+ 
+ 
+ Both endpoints are integers, so the cast in Span.midpoint is redundant. ty check --fix removes it and keeps the parentheses around the sum, preserving the order of operations. Migration support # 
+ When migrating an existing project, you can now run ty check --add-ignore to add suppression
+comments in one pass. 
+ Alternatively, configure a diagnostic baseline and run ty check --update-baseline to record existing diagnostics in a separate file. Commit that file,
+and CI can flag new errors while you fix existing diagnostics over time. 
+ invoice.py 
+ 
+ 
+ 1 def invoice_total(cents: int) -> int: 
+ 
+ 2 return str(cents) 
+ 
+ 
+ 
+ 
+ 
+ invoice_total("1200") 
+ 
+ 
+ The function promises an integer and returns a string. Save the existing error with ty check --update-baseline . The next check passes. Add a call in the same file and run ty check again. 
+ Saved in ty-baseline.json No saved diagnostics Line 2 Expected int , returned str . Line 2 Expected int , returned str . 
+ Reported by ty check Line 2 Expected int , returned str . All checks passed Line 5 Expected int , got str . 
+ 
+ The baseline saves individual diagnostics. A new error in the same file still fails the check. Script support # 
+ In our uv and ty integration announcement , we introduced
+support for type checking standalone Python scripts that declare their dependencies and Python
+requirements through inline metadata (PEP 723). 
+ By integrating with uv, ty can automatically prepare a separate environment for each script,
+allowing you to check an entire project and its scripts together, even when they require different
+Python versions or conflicting dependencies. The same integration powers completions, code
+navigation, and diagnostics in your editor. 
+ With the 1.0 release, this integration is available in preview and can now be enabled directly in your ty configuration with project-manager.script = "uv" . 
+ Gradual typing in practice # 
+ Finally, we’ve made ty stricter in some places and more permissive in others. 
+ For example, ty now infers more precise types for containers and attributes without annotations,
+enabling it to catch errors even in lightly typed code. 
+ retries.py 
+ 
+ 
+ 1 class RetryPolicy: 
+ 
+ 2 def __init__(self) -> None : 
+ 
+ 3 self.attempts = 3 
+ 
+ 
+ 
+ 
+ 
+ 6 policy = RetryPolicy() 
+ 
+ 7 policy.attempts = "three" 
+ 
+ 
+ ty infers that attempts is an int. That inferred type applies to attributes on this instance, too. The new value must match the inferred attribute type. 
+ $ ty check retries.py 
+ error[invalid-assignment] : Object of type `Literal["three"]` is not assignable to attribute `attempts` of type `int` 
+ --> retries.py:7:1 
+ | 
+ 7 | policy.attempts = "three" 
+ | ^^^^^^^^^^^^^^^ 
+ 
+ 
+ Found 1 diagnostic 
+ 
+ 
+ 
+ ty infers attempts as int from the assignment in __init__ and flags the string assigned later. We've also relaxed some of the rules for narrowing types after checks like isinstance , so common
+Python patterns need fewer casts or annotations. 
+ In the example below, the parameter is annotated as Term | list[Term] . After isinstance(terms, list) , we’d usually expect each item to be a Term . But a subclass of Term could also inherit from list[str] , so the list could contain strings. ty now accepts term.text by default and flags the access when strict generic narrowing is enabled. 
+ terms.py 
+ 
+ 
+ 1 from dataclasses import dataclass 
+ 
+ 
+ 
+ 
+ 
+ 4 @dataclass 
+ 
+ 5 class Term: 
+ 
+ 6 text: str 
+ 
+ 
+ 
+ 
+ 
+ 9 def render(terms: Term | list[Term] ) -> str: 
+ 
+ 10 if isinstance(terms, list): 
+ 
+ 11 parts = [term.text for term in terms] 
+ 
+ 12 return " + " .join(parts) 
+ 
+ 13 return terms.text 
+ 
+ 
+ The parameter annotation says that callers can pass a Term or a list of terms. The Term annotation also allows subclasses, including one that inherits from list[str]. Both a list of terms and that subclass p

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NGINX
 - Apache Airflow
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 
 # Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm
@@ -49,6 +49,7 @@ updated: '2026-11-30'
 - [[2026-10-27_radar_mantrakp04ardia|mantrakp04/ardia]] · [link](https://github.com/mantrakp04/ardia)
 
 ## Liên quan
+- [[Radar — Phần mềm Hệ thống, Tiện ích Mạng và Game]]
 - [[Radar — Hạ tầng Mạng, Tiện ích Hệ thống & Proxy Cục bộ]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng (chi tiết)]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]

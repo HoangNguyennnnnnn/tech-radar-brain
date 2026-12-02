@@ -12,7 +12,7 @@ aliases:
 - Agent Sprite Forge
 - Harvey
 - Huashu Design
-updated: '2026-11-23'
+updated: '2026-12-02'
 status: draft
 source_count: 8
 ---
@@ -44,6 +44,7 @@ source_count: 8
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 
 ## Liên quan
+- [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]]
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent (chi tiết)]]
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]

@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-11-27'
+updated: '2026-12-02'
 ---
 
 # Khung tương tác Máy tính & Thiết bị thực cho AI Agent — Chi tiết
@@ -29,4 +29,5 @@ Các công cụ mở rộng khả năng điều khiển thiết bị (Computer/P
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 
 ## Liên quan
+- [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]]
 - [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]

@@ -16,7 +16,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 
 # Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &
@@ -26,7 +26,7 @@ updated: '2026-11-30'
 ## Điểm chính
 
 - CLI Agent Orchestrator (AWS Labs) điều phối nhiều CLI coding agent chuyên biệt (Claude Code, Codex, Kiro) chạy song song/tuần tự trong các phiên tmux độc lập.
-- AgentScope 2.0 bổ sung tính năng quản lý giọng nói, giao tiếp WebRTC thời gian thực, quy trình vận hành chuẩn (SOP) và phân công nhóm (TeamPipeline).
+- [[Radar — Khung tác vụ và điều phối đa AI Agent|AgentScope 2.0]] bổ sung tính năng quản lý giọng nói, giao tiếp WebRTC thời gian thực, quy trình vận hành chuẩn (SOP) và phân công nhóm (TeamPipeline).
 - Xu hướng phần mềm quản lý Agent để bàn (Desktop [[Radar — Công cụ quản lý và Môi trường làm việc cho AI Agent|Agent Workspace]]) bùng nổ với các dự án mã nguồn mở như Orkas, OpenMausBot, Kiro Crew, OpenBot.
 - HarnessRouter xây dựng lớp hạ tầng giao tiếp chuẩn hóa (Unified Harness Protocol - UHP) giúp chuyển đổi giữa 30 loại harness như Codex, Claude Code, Hermes.
 - Extension `pi-subagents` cho phép chia nhỏ và ủy quyền công việc cho các agent con (subagent) thực hiện kiểm thử, đánh giá mã và tìm kiếm thông tin.
@@ -46,6 +46,7 @@ updated: '2026-11-30'
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 
 ## Liên quan
+- [[Radar — Khung tác vụ và điều phối đa AI Agent]]
 - [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
 - [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
 - [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]

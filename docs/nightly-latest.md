@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-12-01
+# Nightly Dreaming — 2026-12-02
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -44,7 +44,7 @@ Lint wiki: 502 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
   Broken link [[...]]: 0
-  Stale (updated cũ): 229
+  Stale (updated cũ): 221
     - 2WikiMultiHopQA (Benchmark) (updated 2026-07-24)
     - A-RAG (updated 2026-07-24)
     - ARCH models (updated 2026-07-24)
@@ -58,8 +58,8 @@ Lint wiki: 502 trang
     - Antigravity (updated 2026-07-26)
     - Applications of Network-free AI (updated 2026-07-24)
     - Applied ontology (updated 2026-07-24)
-    - Augmentation (LLM) (updated 2026-07-24)
     - AutoGPT System Requirements (updated 2026-07-24)
+    - Bases plugin (updated 2026-07-24)
   Thiếu frontmatter type/updated: 0
   Thiếu cross-ref (nhắc tên, chưa link): 5
     - Bản đồ — Khái niệm tự xây từ radar nhắc 'KV Cache' → nên [[KV Cache]]
@@ -133,7 +133,7 @@ từ)
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-12-01 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-12-02 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |
@@ -151,6 +151,17 @@ https://huggingface.co/datasets/tekni |
 > Mỗi lần `ingest`, các luật này được nhét vào prompt để LLM tránh lặp lỗi:
 
 - Trích nguồn đúng dạng [] hoặc URL đầy đủ ĐÃ capture; không để ref rỗng/sai.
+
+## Luật HỌC được (designer kiểu MemSkill — `--evolve`)
+> Nạp tối đa 4 luật hợp nguồn nhất mỗi lần ingest. Tắt: `sb wiki errorbook 
+--disable-rule <id>`.
+
+| id | Trạng thái | Δ độ phủ | Luật |
+|---|---|---:|---|
+| 60cfd2fba6 | active | 0.056 | Bắt buộc rà soát và đưa toàn bộ các thực thể, 
+thông số kỹ thuật, công thức toán học và danh sách liệt kê có tr |
+| 0eb6472330 | rejected | 0.003 | Giữ nguyên vẹn toàn bộ các định nghĩa định 
+tính kèm theo điều kiện đo lường hoặc cơ chế vận hành chi tiết được |
 
 File lạ ở _Wiki/: 0 · thiếu source_count: 0 · aliases gộp thêm: 0 · thân cần 
 dọn: 0 · stub radar đồng bộ: 0 · danh mục khái niệm: ổn · thiếu summary: 2 (bỏ 0

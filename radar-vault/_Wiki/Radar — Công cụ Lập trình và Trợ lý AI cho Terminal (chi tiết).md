@@ -1,13 +1,13 @@
 ---
 type: note
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-10-02'
+updated: '2026-12-02'
 ---
 
 # Công cụ Lập trình và Trợ lý AI cho Terminal — Chi tiết
@@ -34,4 +34,5 @@ updated: '2026-10-02'
 - [[2026-08-03_radar_anomalycoopencode|anomalyco/opencode]] · [link](https://github.com/anomalyco/opencode)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ Lập trình, Trình biên dịch và Gateway AI]]
 - [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]

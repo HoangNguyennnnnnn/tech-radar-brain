@@ -23,7 +23,7 @@ updated: '2026-11-30'
 ## Điểm chính
 
 - Claude-BugHunter cung cấp bộ 83 kỹ năng và 15 câu lệnh slash cho Claude Code phục vụ công tác red-team và săn lỗi nhận thưởng (bug hunting).
-- AiSOC là Trung tâm Điều hành An ninh (SOC) mã nguồn mở tự host, tích hợp [[AI Agent]] để phân tích sự cố theo khuôn mẫu MITRE ATT&CK.
+- AiSOC là Trung tâm Điều hành An ninh (SOC) mã nguồn mở tự host, tích hợp [[AI Agent]] để phân tích sự cố theo khuôn mẫu [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|MITRE ATT&CK]].
 - Kho lưu trữ `jailbreaks` tổng hợp 32 prompt hệ thống và chính sách đè (policy overrides) áp dụng trên 26+ mô hình AI phục vụ [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]] AI.
 
 ## Chi tiết

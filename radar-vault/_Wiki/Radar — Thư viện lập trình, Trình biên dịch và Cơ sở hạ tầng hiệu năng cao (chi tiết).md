@@ -1,12 +1,12 @@
 ---
-type: note
 source_count: 10
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
+type: note
 updated: '2026-10-02'
 ---
 

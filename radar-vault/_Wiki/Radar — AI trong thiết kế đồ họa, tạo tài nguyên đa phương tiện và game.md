@@ -15,7 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-12-01'
+updated: '2026-12-02'
 ---
 
 # AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game
@@ -44,6 +44,7 @@ updated: '2026-12-01'
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
 
 ## Liên quan
+- [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]]
 - [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]]
 - [[Radar — Công cụ AI tạo nội dung & Đồ họa]]
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]

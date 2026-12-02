@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-28'
+updated: '2026-12-02'
 ---
 
 # Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent
@@ -38,6 +38,7 @@ updated: '2026-11-28'
 - [[2026-10-26_radar_Nutlopehallmark|Nutlope/hallmark]] · [link](https://github.com/Nutlope/hallmark)
 
 ## Liên quan
+- [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]]
 - [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]]
 - [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]]
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]

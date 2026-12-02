@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Model Context Protocol", "MCP", "Claude Code", "Cursor", "Cognee", "AnythingMCP", "MCP Python SDK", "Sentry MCP", "Cloudflare", "API Gateway"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Model Context Protocol
+- MCP
+- Claude Code
+- Cursor
+- Cognee
+- AnythingMCP
+- MCP Python SDK
+- Sentry MCP
+- Cloudflare
+- API Gateway
 source_count: 23
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent
@@ -22,7 +36,7 @@ source_count: 23
 - **Sentry MCP** hoạt động như một middleware trung gian tối ưu hóa cho các agent lập trình (Cursor, Claude Code) truy vấn lỗi và hiệu năng hệ thống.
 - **REA (Reverse Engineer Anything)** sử dụng giao thức MCP để kết nối AI agent với các công cụ dịch ngược mã nguồn (Ghidra, Hopper) cục bộ.
 - **Mailflare** và **FluxDown** tích hợp cổng kết nối MCP cho phép các tác vụ AI tương tác trực tiếp với hộp thư điện tử và trình quản lý tải xuống.
-- Giao thức Model Context Protocol (MCP) trở thành tiêu chuẩn kết nối AI Agent với dữ liệu và công cụ bên ngoài như Apify Store, Obsidian, OpenSEO.
+- Giao thức Model Context Protocol (MCP) trở thành tiêu chuẩn kết nối [[AI Agent]] với dữ liệu và công cụ bên ngoài như Apify Store, Obsidian, OpenSEO.
 - Switchyard của NVIDIA-NeMo đóng vai trò là proxy dịch thuật API giữa các định dạng của OpenAI và Anthropic, giúp Agent tương thích với mọi mô hình mã nguồn mở.
 - Midscene.js tự động hóa giao diện người dùng (UI Automation) dựa trên thị giác máy tính (vision-driven), không phụ thuộc vào cấu trúc DOM truyền thống.
 - Diagram Design cung cấp kỹ năng thiết kế sơ đồ chất lượng cao (HTML + SVG) tương thích với Claude Code và Codex mà không cần dùng Figma hay Mermaid.

@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-23'
+updated: '2026-12-02'
 ---
 
 # Công cụ Tiện ích & Chuyển đổi dữ liệu hỗ trợ AI
@@ -39,6 +39,7 @@ updated: '2026-10-23'
 - [[2026-09-09_radar_Nutlopelogocreator|Nutlope/logocreator]] · [link](https://github.com/Nutlope/logocreator)
 
 ## Liên quan
+- [[Radar — AI Ứng dụng trong Công việc, Ghi chú và Nghiên cứu]]
 - [[Radar — Công cụ phát triển & Tiện ích nội dung]]
 - [[Radar — Công cụ Phát triển Phần mềm & Tiện ích Mã nguồn mở]]
 - [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật (chi tiết)]]

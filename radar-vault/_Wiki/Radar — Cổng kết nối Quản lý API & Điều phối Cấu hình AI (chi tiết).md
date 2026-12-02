@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-11-30
+updated: '2026-12-02'
 ---
 
 # Cổng kết nối Quản lý API & Điều phối Cấu hình AI — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-11-30
 ## Nguồn (2)
 - [[2026-11-04_radar_cheaper-inferenceOmniRoute|cheaper-inference/OmniRoute]] · [link](https://github.com/cheaper-inference/OmniRoute)
 - [[2026-11-21_radar_SaladDaycc-switch-cli|SaladDay/cc-switch-cli]] · [link](https://github.com/SaladDay/cc-switch-cli)
+
+## Liên quan
+- [[Radar — Công cụ hỗ trợ Lập trình, Trình biên dịch và Gateway AI]]

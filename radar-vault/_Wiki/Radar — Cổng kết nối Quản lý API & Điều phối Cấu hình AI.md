@@ -13,7 +13,7 @@ aliases:
 - Token Compression
 - Free Tier Aggregation
 - Context Caveman
-updated: '2026-11-30'
+updated: '2026-12-02'
 status: draft
 source_count: 2
 ---
@@ -37,4 +37,5 @@ source_count: 2
 - [[2026-11-21_radar_SaladDaycc-switch-cli|SaladDay/cc-switch-cli]] · [link](https://github.com/SaladDay/cc-switch-cli)
 
 ## Liên quan
+- [[Radar — Công cụ hỗ trợ Lập trình, Trình biên dịch và Gateway AI]]
 - [[Radar — Bộ Kỹ năng (Skills), Bộ nhớ chung & Quản lý Cổng API cho Đại lý AI (chi tiết)]]

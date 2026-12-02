@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - wifit3
 - MVT
 - Forensic
 - Wi-Fi Auditor
 - Spyware
-updated: '2026-10-02'
-status: draft
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-10-02'
 ---
 
 # Bảo mật, Giám sát mạng và Pháp y Thiết bị

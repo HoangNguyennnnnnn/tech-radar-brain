@@ -15,7 +15,7 @@ aliases:
 - ScanRuler
 - OpenScreen
 - spektrafilm
-updated: '2026-11-30'
+updated: '2026-12-02'
 status: draft
 source_count: 9
 ---
@@ -47,6 +47,7 @@ source_count: 9
 - [[2026-11-03_radar_jub0tConcat|jub0t/Concat]] · [link](https://github.com/jub0t/Concat)
 
 ## Liên quan
+- [[Radar — Thư viện Đồ hoạ, Trực quan hoá Dữ liệu và Xử lý Ảnh]]
 - [[Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt (chi tiết)]]
 - [[Radar — Công cụ đồ họa, Video & Tiện ích hệ thống]]
 - [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao]]

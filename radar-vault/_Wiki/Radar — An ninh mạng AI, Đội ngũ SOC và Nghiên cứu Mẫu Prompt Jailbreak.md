@@ -29,7 +29,7 @@ updated: 2026-12-03
 - Bộ sưu tập Jailbreaks tổng hợp 32 cấu hình prompt, định dạng AGENTS.md và chính sách không gian làm việc dùng để nghiên cứu cơ chế phòng thủ prompt injection cho các mô hình AI.
 - AIVPN thử nghiệm phương pháp kết hợp mã hóa đường ống UDP và ngụy trang lưu lượng giao thức để chống kiểm tra gói tin sâu (DPI).
 - Ứng dụng AI vào vận hành an ninh mạng (SOC) và nghiên cứu cấu trúc prompt/jailbreak cho các mô hình ngôn ngữ.
-- [[Radar — Suy luận LLM Cục bộ, Bảo mật AI và Môi trường Sandbox|AiSOC]] là Trung tâm Vận hành An ninh mạng AI mã nguồn mở, tự động chuẩn hóa dữ liệu cảnh báo, phân loại sự cố bằng agent AI và theo dõi theo khung MITRE ATT&CK.
+- [[Radar — Suy luận LLM Cục bộ, Bảo mật AI và Môi trường Sandbox|AiSOC]] là Trung tâm Vận hành An ninh mạng AI mã nguồn mở, tự động chuẩn hóa dữ liệu cảnh báo, phân loại sự cố bằng agent AI và theo dõi theo khung [[Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak|MITRE ATT&CK]].
 - Dự án jailbreaks tổng hợp 32 system prompt, định nghĩa nhân vật (persona lock) và chính sách không gian làm việc của 26+ mô hình AI phục vụ mục đích [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]] AI.
 
 ## Chi tiết

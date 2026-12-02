@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-30'
+updated: '2026-12-02'
 ---
 
 # Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung
@@ -37,6 +37,7 @@ updated: '2026-11-30'
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
 
 ## Liên quan
+- [[Radar — AI Ứng dụng trong Công việc, Ghi chú và Nghiên cứu]]
 - [[Radar — AI Agent Tự động hoá Bán hàng và Tìm kiếm Khách hàng]]
 - [[Radar — AI Ứng Dụng- Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học]]
 - [[Radar — AI Hỗ trợ Công việc Chuyên môn (chi tiết)]]

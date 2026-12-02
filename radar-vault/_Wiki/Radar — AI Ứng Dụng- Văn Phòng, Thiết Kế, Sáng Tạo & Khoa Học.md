@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - GenOffice
 - Beav
@@ -12,9 +6,15 @@ aliases:
 - V3R1T4S
 - HeliosGen
 - Open Intelligent UI
-updated: '2026-11-02'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-02'
 ---
 
 # AI Ứng Dụng: Văn Phòng, Thiết Kế, Sáng Tạo & Khoa Học
@@ -24,7 +24,7 @@ source_count: 6
 ## Điểm chính
 
 - GenOffice ra mắt bộ ứng dụng văn phòng AI mở hoàn toàn, đọc/ghi trực tiếp định dạng gốc .docx, .xlsx, .pptx.
-- SuperDesign và Open Intelligent UI đưa AI vào quy trình thiết kế UI/UX tương tác trực tiếp trong IDE và trình duyệt.
+- [[Radar — Công cụ AI Xây dựng Ứng dụng & Nền tảng Doanh nghiệp|SuperDesign]] và Open Intelligent UI đưa AI vào quy trình thiết kế UI/UX tương tác trực tiếp trong IDE và trình duyệt.
 - Dự án V3R1T4S sử dụng token AI rảnh rỗi để giải các bài toán khoa học/mật mã chưa có lời giải.
 
 ## Chi tiết

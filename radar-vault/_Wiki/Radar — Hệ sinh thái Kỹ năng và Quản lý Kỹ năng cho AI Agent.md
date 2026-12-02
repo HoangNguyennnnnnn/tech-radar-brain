@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Claude Code", "Agent Skills", "Skills Manager", "Archify", "Claude SEO", "Ponytail", "Claude-BugHunter", "Huashu Design", "Scenario MCP", "Expo Skills"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Claude Code
+- Agent Skills
+- Skills Manager
+- Archify
+- Claude SEO
+- Ponytail
+- Claude-BugHunter
+- Huashu Design
+- Scenario MCP
+- Expo Skills
 source_count: 47
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent
@@ -17,7 +31,7 @@ source_count: 47
 - Công cụ quản lý kỹ năng tập trung [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Skills Manager]] hỗ trợ đồng bộ và kích hoạt nhanh các gói kỹ năng trên hơn 50 công cụ lập trình.
 - Các bộ kỹ năng đa dạng từ thiết kế slide (open-slide, garden-skills), tối ưu hóa SEO (claude-seo), vẽ sơ đồ kiến trúc (archify), đến tối giản hóa mã nguồn (ponytail).
 - Xu hướng đóng gói kỹ năng thành các plugin mã nguồn mở giúp lập trình viên AI thực hiện các tác vụ phức tạp chỉ bằng câu lệnh tự nhiên.
-- Xu hướng đóng gói tri thức chuyên ngành thành các "Skill bundle" (định dạng Markdown/SKILL.md) cho AI coding agent (Claude Code, Cursor, Codex).
+- Xu hướng đóng gói tri thức chuyên ngành thành các "Skill bundle" (định dạng Markdown/SKILL.md) cho [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] (Claude Code, Cursor, Codex).
 - Mở rộng năng lực agent sang các mảng: An ninh mạng, Thiết kế đồ họa/UI, Game dev, Phát triển app Expo/React Native, và Tạo nội dung đa phương tiện.
 - Cung cấp hàng trăm quy trình chuẩn hóa, lệnh slash và liên kết MCP (Model Context Protocol).
 - ScrapeCreators phát hành bộ kỹ năng nghiên cứu mạng xã hội cho agent trên TikTok, YouTube, Reddit, X, LinkedIn.

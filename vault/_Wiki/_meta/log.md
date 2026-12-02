@@ -7654,3 +7654,8 @@ nối lại 0 · gỡ 1 link gãy/self
 
 ## [2026-12-03] update | Wiki Compiler App (ussumant)
 **Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-02] dream | 15 weak-tie · 0 nguồn quên · 19 thiếu nguồn
+
+## [2026-12-02] lint | 502 trang
+orphan=0 broken=0 stale=221

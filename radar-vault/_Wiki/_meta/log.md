@@ -5220,3 +5220,201 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1244 gray
 
 ## [2026-12-01] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]] ← [[Radar — AI Agents & Công cụ hỗ trợ lập trình]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]] ← Radar — AI Agents & Công cụ hỗ trợ lập trình · cos 0.906 · CÙNG — cùng chủ đề AI Agent, công cụ, tối ưu hóa, lập trình.
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]] ← [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]] ← Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI · cos 0.906 · CÙNG — cùng MCP, SDK, tích hợp AI, không lẫn lộn.
+
+## [2026-12-03] radar | merge
+[[Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình]] ← [[Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình]] ← Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent · cos 0.901 · CÙNG — cùng nội dung, cùng phạm vi về multi‑agent coordination.
+
+## [2026-12-03] radar | merge
+[[Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ]] ← [[Radar — Công cụ Sáng tạo Đa phương tiện & Xử lý Hình ảnh - Video AI]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ]] ← Radar — Công cụ Sáng tạo Đa phương tiện & Xử lý Hình ảnh - Video AI · cos 0.9 · CÙNG — cùng tập trung vào phần mềm chỉnh sửa video/ảnh AI cục bộ.
+
+## [2026-12-03] radar | merge
+[[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]] ← [[Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]] ← Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình · cos 0.9 · CÙNG — cùng nội dung, chỉ cách gọi tên khác.
+
+## [2026-12-03] radar | merge
+[[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]] ← [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]] ← Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc · cos 0.898 · CÙNG — cùng nội dung, AI Agent điều khiển thiết bị, ghi lại quy trình.
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]] ← [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]] ← Radar — Hệ sinh thái AI Agent & Công cụ Phát triển · cos 0.896 · CÙNG — cùng chủ đề về AI Agent và công cụ phát triển.
+
+## [2026-12-03] radar | merge
+[[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent]] ← [[Radar — Hệ sinh thái Kỹ năng Chuyên biệt Cho Agent (Agent Skills)]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent]] ← Radar — Hệ sinh thái Kỹ năng Chuyên biệt Cho Agent (Agent Skills) · cos 0.893 · CÙNG — nội dung về chuẩn và hệ sinh thái Agent Skills
+
+## [2026-12-03] radar | merge
+[[Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills]] ← [[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills]] ← Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent · cos 0.891 · CÙNG — cùng tiêu chuẩn Agent Skills, mở rộng năng lực AI Agent.
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]] ← [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]] ← Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent · cos 0.89 · CÙNG — Cùng đề cập tới hệ sinh thái AI Agent, nền tảng quản lý & phối hợp đa Agent.
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)]] ← [[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)]] ← Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent · cos 0.887 · CÙNG — cùng chủ đề về Multi‑Agent Systems và UHP.
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]] ← [[Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]] ← Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents · cos 0.883 · CÙNG — cùng nội dung về công cụ và hệ sinh thái AI coding agents
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]] ← [[Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]] ← Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills) · cos 0.883 · CÙNG — cùng chủ đề về AI Agent & quản lý kỹ năng.
+
+## [2026-12-03] radar | merge
+[[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]] ← [[Radar — Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]] ← Radar — Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent · cos 0.878 · CÙNG — Cùng đề cập tới workspace và điều phối đa agent cho AI, nội dung trùng lặp.
+
+## [2026-12-03] radar | merge
+[[Radar — An ninh mạng và Kiểm thử Bảo mật]] ← [[Radar — An ninh mạng và Kiểm thử xâm nhập]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — An ninh mạng và Kiểm thử Bảo mật]] ← Radar — An ninh mạng và Kiểm thử xâm nhập · cos 0.877 · CÙNG — nội dung, công cụ AI red‑team, kiểm thử bảo mật/xâm nhập trùng khớp.
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]] ← [[Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]] ← Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent · cos 0.876 · CÙNG — cùng chủ đề.
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]] ← [[Radar — Công cụ hỗ trợ AI Coding & Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]] ← Radar — Công cụ hỗ trợ AI Coding & Agent · cos 0.873 · CÙNG — Cùng đề cập công cụ, kỹ năng, tối ưu hoá cho AI agent.
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]] ← [[Radar — Giao thức Model Context Protocol (MCP) và Tích hợp]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]] ← Radar — Giao thức Model Context Protocol (MCP) và Tích hợp · cos 0.873 · CÙNG — cùng đề cập MCP, SDK, Sentry
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]] ← [[Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]] ← Radar — Chuẩn hoá & Mở rộng Năng lực cho AI Agent qua Hệ sinh thái Agent Skills · cos 0.871 · CÙNG — Cùng đề cập tới hệ sinh thái AI Agent & chuẩn hoá kỹ năng, phạm vi trùng nhau.
+
+## [2026-12-03] radar | merge
+[[Radar — Khung đa agent và hệ thống điều phối AI tự động]] ← [[Radar — Khung phát triển Agent tự động hoá nghiên cứu và quy trình công việc]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Khung đa agent và hệ thống điều phối AI tự động]] ← Radar — Khung phát triển Agent tự động hoá nghiên cứu và quy trình công việc · cos 0.871 · CÙNG — cùng chủ đề về khung đa agent và tự động hoá nghiên cứu.
+
+## [2026-12-03] radar | merge
+[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]] ← [[Radar — AI Agent & Framework phát triển]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]] ← Radar — AI Agent & Framework phát triển · cos 0.87 · CÙNG – cùng chủ đề về khung phát triển AI Agent.
+
+## [2026-12-03] radar | merge
+[[Radar — Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills)]] ← [[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills)]] ← Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills) · cos 0.87 · CÙNG — Cùng chủ đề về kỹ năng AI Agent và hệ sinh thái.
+
+## [2026-12-03] radar | merge
+[[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] ← [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] ← Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt · cos 0.868 · CÙNG — cùng nội dung về SOC AI và nghiên cứu jailbreak.
+
+## [2026-12-03] radar | merge
+[[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]] ← [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]] ← Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm · cos 0.868 · CÙNG – cùng tập trung vào tiện ích hệ thống, mạng và công cụ phát triển.
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]] ← [[Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]] ← Radar — Công cụ hỗ trợ AI Agent & Tối ưu hóa · cos 0.867 · CÙNG — Cùng đề cập AI Agent, công cụ, kỹ năng, tối ưu token, bộ nhớ
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]] ← [[Radar — Hệ sinh thái Skill & Tiện ích chuyên biệt cho AI Coding Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]] ← Radar — Hệ sinh thái Skill & Tiện ích chuyên biệt cho AI Coding Agent · cos 0.867 · CÙNG — cùng chủ đề về hệ sinh thái kỹ năng cho AI coding agent.
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]] ← [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]] ← Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu · cos 0.866 · CÙNG — Cùng đề cập MCP làm chuẩn kết nối AI Agent với công cụ, phạm vi gần trùng.
+
+## [2026-12-03] radar | merge
+[[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]] ← [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]] ← Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân · cos 0.866 · CÙNG — Cùng, hai đề cập tự lưu trữ và hệ điều hành máy chủ gia đình.
+
+## [2026-12-03] radar | merge
+[[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]] ← [[Radar — Công cụ điều khiển thiết bị và giao diện máy tính dành cho AI Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]] ← Radar — Công cụ điều khiển thiết bị và giao diện máy tính dành cho AI Agent · cos 0.865 · CÙNG — nội dung, công cụ, mục tiêu gần như giống.
+
+## [2026-12-03] radar | merge
+[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]] ← [[Radar — Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills)]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]] ← Radar — Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills) · cos 0.865 · CÙNG — Cùng đề cập tới hệ sinh thái kỹ năng và quản lý cho AI agents.
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)]] ← [[Radar — Khung điều phối và môi trường làm việc Multi-Agent]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)]] ← Radar — Khung điều phối và môi trường làm việc Multi-Agent · cos 0.862 · CÙNG — cùng chủ đề multi-agent, harness router, UHP, desktop workspace.
+
+## [2026-12-03] radar | merge
+[[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]] ← [[Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems)]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]] ← Radar — Hạ tầng Runtime, Giao thức và Điều phối Đa Agent (Multi-Agent Systems) · cos 0.861 · CÙNG — nội dung đa agent, UHP, HarnessRouter, mini‑swe‑agent trùng lặp
+
+## [2026-12-03] radar | merge
+[[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]] ← [[Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ]]
+
+## [2026-12-03] radar | dedupe-judge
+[[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]] ← Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ · cos 0.86 · CÙNG — cùng nội dung công cụ xử lý ảnh/vid cục bộ, AI, mã nguồn mở.

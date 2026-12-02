@@ -6,7 +6,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-03'
 summary: Khung phương pháp tích hợp học tập băng-địt và phân rã truy vấn phụ để tối
   ưu hóa độ chính xác khi truy hồi tài liệu phức tạp.
 aliases:
@@ -15,7 +15,7 @@ aliases:
 
 # Bandit Learning and Sub-Query Decomposition for Retrieval
 
-Khung phương pháp tích hợp học tập băng-địt (bandit learning) và phân rã truy vấn phụ cấp tầng (hierarchical sub-query decomposition) nhằm tối ưu hóa độ chính xác và độ đa dạng khi truy hồi tài liệu từ các tập dữ liệu đa ngôn ngữ và phức tạp.
+Khung phương pháp tích hợp học tập băng-địt (bandit learning) và phân rã truy vấn phụ cấp tầng (hierarchical sub-query decomposition), ứng dụng khung [[Multi-Armed Bandit (MAB)]] để tối ưu hóa [[Query Decomposition (RAG)]] và truy hồi tài liệu theo ngân sách hạn hẹp nhằm tối ưu hóa độ chính xác và độ đa dạng khi truy hồi tài liệu từ các tập dữ liệu đa ngôn ngữ và phức tạp.
 
 ## Phương pháp và Công thức Toán học
 
@@ -48,10 +48,6 @@ Bên cạnh đó, việc lựa chọn một tập con tài liệu có liên quan
 ## Tài trợ và Công nhận Nghiên cứu
 
 Nghiên cứu này nhận được sự hỗ trợ một phần từ Hội đồng Nghiên cứu Hà Lan (Dutch Research Council (NWO)) thông qua các mã dự án 024.004.022, NWA.1389.20.183 và KICH3.LTP.20.006. Ngoài ra, nghiên cứu cũng nhận được tài trợ từ Liên minh Châu Âu (European Union) theo các thỏa thuận tài trợ số 101070212 và số 101201510.
-
-## Cập nhật [2026-09-18]
-
-Trang này mô tả việc áp dụng khung [[Multi-Armed Bandit (MAB)]] để tối ưu hóa [[Query Decomposition (RAG)]] và truy hồi tài liệu theo ngân sách hạn hẹp.
 
 ## Liên quan
 - [[Information retrieval]]

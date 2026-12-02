@@ -36,5 +36,5 @@ updated: '2026-11-21'
 - [[2026-08-17_radar_chaitanyagirimunder-difflin|chaitanyagiri/munder-difflin]] · [link](https://github.com/chaitanyagiri/munder-difflin)
 
 ## Liên quan
-- [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc]]
+- [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]
 - [[Radar — AI và Tương tác Người dùng-Giao diện]]

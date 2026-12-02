@@ -41,7 +41,7 @@ updated: '2026-11-25'
 - [[2026-10-24_radar_CopilotKitOpenBot|CopilotKit/OpenBot]] · [link](https://github.com/CopilotKit/OpenBot)
 
 ## Liên quan
-- [[Radar — Nền tảng Điều phối, Router & Môi trường làm việc đa Agent (Multi-Agent]]
-- [[Radar — Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent]]
+- [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
+- [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]
 - [[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành]]
 - [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]

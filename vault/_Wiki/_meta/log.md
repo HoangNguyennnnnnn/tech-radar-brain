@@ -7537,3 +7537,120 @@ khôi phục 14 trang ERCF bị xoá ngoài tool (link gãy từ v2.1/v3/FGI-Net
 
 ## [2026-12-01] lint | 502 trang
 orphan=0 broken=0 stale=229
+
+## [2026-12-03] update | Augmentation (LLM)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | 4-Signal Relevance Model
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Adaptive Retrieval (MRL)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Amortized Compression
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Attention Is All You Need
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Augmentation (LLM)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Bandit Learning and Sub-Query Decomposition for Retrieval
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Bản đồ — Các biến thể RAG SOTA
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Catastrophic Forgetting
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | CLAUDE.md (tệp quy tắc agent)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Compilation Gap
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Full-Context KV cache inference vs RAG Benchmarks
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Genetic and Evolutionary Algorithms
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Kiến trúc tìm kiếm (Architecture Search)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | LCLM (Latent Context Language Models)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | LLM Wiki App (lucasastorian)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | LLM Wiki Pattern by Andrej Karpathy
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | LLM-as-Judge Evaluation
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | LM vs LM
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Long-Term Memory (AI)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Mem0
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Multi-hop Question Answering (QA)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Neo4j
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Non-neural network AI
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Nén mô hình ngôn ngữ lớn
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Obsidian Web Clipper
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Probabilistic Models
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | qmd
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Retrieval Encoders
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Templater Daily Note và Quy trình Trích xuất Dữ liệu
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Wiki Compiler
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Wiki Log
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] fix-links | 1 trang
+nối lại 0 · gỡ 1 link gãy/self
+
+## [2026-12-03] update | Case 4 — NOOP (tránh trùng lặp)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | ImageNet Benchmark and Datasets
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | MediaCrawler (NanmiCoder)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Transformer (deep learning)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)
+
+## [2026-12-03] update | Wiki Compiler App (ussumant)
+**Update** — gộp mục 'Cập nhật [ngày]' vào thân (OKF)

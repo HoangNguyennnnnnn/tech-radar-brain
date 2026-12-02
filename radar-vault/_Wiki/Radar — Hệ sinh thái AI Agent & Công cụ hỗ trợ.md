@@ -28,7 +28,7 @@ updated: '2026-11-24'
 ## Điểm chính
 
 - Sự bùng nổ của các nền tảng "Agent-first" (hệ điều hành cho tác nhân AI) như OpenBot, PilotDeck, và Ghostex.
-- Xu hướng chuẩn hóa kỹ năng cho AI thông qua "Agent Skills" ([[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|SKILL.md]]) giúp các agent có thể chia sẻ và tái sử dụng quy trình làm việc.
+- Xu hướng chuẩn hóa kỹ năng cho AI thông qua "Agent Skills" ([[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|SKILL.md]]) giúp các agent có thể chia sẻ và tái sử dụng quy trình làm việc.
 - Các công cụ quản lý tập trung ([[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|HarnessRouter]], SMG, Otari) cho phép điều phối nhiều loại agent và mô hình qua một API duy nhất.
 - Chú trọng vào tính bền vững (persistence) và khả năng làm việc nhóm giữa các agent (multi-agent collaboration).
 
@@ -95,7 +95,7 @@ updated: '2026-11-24'
 
 ## Liên quan
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
-- [[Radar — Hệ sinh thái AI Agent & Kỹ năng (Skills)]]
+- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]

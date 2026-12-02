@@ -1,19 +1,23 @@
 ---
+type: note
 aliases:
 - 2026-06-20 GitHub - lucasastorianllmwiki Open Sourc
 source_count: 4
-sources: ["2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc", "2026-06-20_gist_LLM_Wiki", "2026-06-20_gist_LLM_Wiki_2"]
+sources:
+- 2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc
+- 2026-06-20_gist_LLM_Wiki
+- 2026-06-20_gist_LLM_Wiki_2
 status: review
 tags:
 - type/note
-type: note
-updated: '2026-09-18'
-summary: "LLM Wiki App (lucasastorian) là hiện thực hóa mã nguồn mở của LLM Wiki Pattern, tích hợp Next.js và VaultFS để quản lý tri thức cục bộ."
+updated: '2026-12-03'
+summary: LLM Wiki App (lucasastorian) là hiện thực hóa mã nguồn mở của LLM Wiki Pattern,
+  tích hợp Next.js và VaultFS để quản lý tri thức cục bộ.
 ---
 
 # LLM Wiki App (lucasastorian)
 
-Triển khai mã nguồn mở của [[LLM Wiki Pattern by Andrej Karpathy]] do `lucasastorian/llmwiki` phát triển (giấy phép Apache 2.0), tích hợp giao diện Next.js, hệ thống [[VaultFS]], và công cụ CLI để quản lý tri thức cục bộ.
+Triển khai mã nguồn mở của [[LLM Wiki Pattern by Andrej Karpathy]] do `lucasastorian/llmwiki` phát triển (giấy phép Apache 2.0), tích hợp giao diện Next.js, hệ thống [[VaultFS]], và công cụ CLI để quản lý tri thức cục bộ. LLM Wiki App (lucasastorian) là hiện thực hóa nguồn mở dựa theo [[LLM Wiki Pattern by Andrej Karpathy]], giúp chuyển đổi các tài liệu đọc rời rạc và nghiên cứu thành một [[Personal Knowledge Management|bộ não thứ hai (second brain)]] được bảo trì tự động bởi AI. Dự án này được thiết kế để hoạt động ở ba quy mô khác nhau: cho cá nhân, cho AI ([[AI Agent]]), và cho tổ chức nhằm duy trì trí nhớ tập thể.
 
 ## Tổng quan Mã nguồn và Thống kê Dự án
 Kho lưu trữ `lucasastorian/llmwiki` là hiện thực hóa phổ biến của [[Hướng dẫn xây dựng LLM Wiki theo Andrej Karpathy]]. Tính đến các số liệu mới nhất, dự án đạt được:
@@ -49,10 +53,6 @@ Hệ thống cung cấp giao diện dòng lệnh (CLI) mạnh mẽ để tương
 Claude và các agent tương tác thông qua tập hợp các công cụ chuyên dụng bao gồm: `guide`, `list_knowledge_bases`, `search`, `read`, `create`, `edit`, `append`, `delete`, và `lint`. Đặc biệt, công cụ `delete` được thiết lập cơ chế bảo vệ nghiêm ngặt, ngăn chặn người dùng hoặc AI vô tình xóa bỏ hai tệp cốt lõi là `overview.md` và `log.md`. Các thay đổi thực hiện trong mỗi chu kỳ tự động đều được ghi vắn tắt vào tệp `wiki/log.md`.
 
 ---
-
-## Cập nhật [2026-09-18]
-
-LLM Wiki App (lucasastorian) là hiện thực hóa nguồn mở dựa theo [[LLM Wiki Pattern by Andrej Karpathy]], giúp chuyển đổi các tài liệu đọc rời rạc và nghiên cứu thành một [[Personal Knowledge Management|bộ não thứ hai (second brain)]] được bảo trì tự động bởi AI. Dự án này được thiết kế để hoạt động ở ba quy mô khác nhau: cho cá nhân, cho AI ([[AI Agent]]), và cho tổ chức nhằm duy trì trí nhớ tập thể.
 
 ## Tính năng chính
 - **Kết nối qua MCP**: Cho phép tích hợp các ứng dụng tương thích với Model Context Protocol như Claude.ai, Claude Cowork, [[Claude Code]] hoặc Codex ([[Hướng dẫn — Lệnh & MCP tools]]).

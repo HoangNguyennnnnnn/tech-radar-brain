@@ -38,7 +38,7 @@ updated: '2026-10-08'
 - [[2026-07-25_radar_t8y2dbx|t8y2/dbx]] · [link](https://github.com/t8y2/dbx)
 
 ## Liên quan
-- [[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI]]
+- [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
 - [[Radar — Cơ sở hạ tầng, Quản trị dữ liệu và Ứng dụng Desktop hiện đại]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

@@ -123,12 +123,12 @@ updated: '2026-09-30'
 
 ## Liên quan
 - [[Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent]]
-- [[Radar — Hệ sinh thái và Công cụ Mở rộng cho AI Coding Agents]]
+- [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]]
 - [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent]]
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
 - [[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent]]

@@ -27,7 +27,7 @@ updated: '2026-10-08'
 - PI-Desktop cung cấp không gian làm việc desktop độc lập (Electron + Rust) cho các AI coding agent mà không bị khóa vào một trình soạn thảo cụ thể.
 - ByteDance ra mắt DeerFlow 2.0, một khung SuperAgent mã nguồn mở xử lý các tác vụ dài hạn (long-horizon) thông qua sandbox, bộ nhớ và sub-agents.
 - vLLM phát triển Agentic API (viết bằng Rust) để chuyển dịch logic quản lý trạng thái, vòng lặp gọi công cụ từ phía client lên phía server.
-- Dự án `learn-claude-code` hướng dẫn xây dựng một "[[Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)|agent harness]]" siêu nhỏ bằng Bash từ con số 0 để hiểu cách vận hành của [[AI Agent]].
+- Dự án `learn-claude-code` hướng dẫn xây dựng một "[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|agent harness]]" siêu nhỏ bằng Bash từ con số 0 để hiểu cách vận hành của [[AI Agent]].
 
 ## Chi tiết
 

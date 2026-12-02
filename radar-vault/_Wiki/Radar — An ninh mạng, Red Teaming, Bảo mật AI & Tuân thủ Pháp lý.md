@@ -43,5 +43,5 @@ updated: '2026-11-30'
 - [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An ninh, Kiểm thử và Đánh giá AI]]
-- [[Radar — Giải pháp an ninh mạng AI, trung tâm SOC tự động và nghiên cứu prompt]]
+- [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]

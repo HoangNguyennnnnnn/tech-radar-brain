@@ -44,5 +44,5 @@ updated: '2026-11-30'
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 
 ## Liên quan
-- [[Radar — Công cụ Sáng tạo Đa phương tiện & Xử lý Hình ảnh - Video AI]]
-- [[Radar — Công cụ Sáng tạo Đa phương tiện & Xử lý Hình ảnh - Video AI (chi tiết)]]
+- [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]]
+- [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ (chi tiết)]]

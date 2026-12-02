@@ -44,8 +44,8 @@ updated: '2026-10-14'
 - [[2026-07-27_radar_affaan-mECC|affaan-m/ECC]] · [link](https://github.com/affaan-m/ECC)
 
 ## Liên quan
-- [[Radar — AI Agents & Công cụ hỗ trợ lập trình]]
-- [[Radar — Công cụ hỗ trợ AI Coding & Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

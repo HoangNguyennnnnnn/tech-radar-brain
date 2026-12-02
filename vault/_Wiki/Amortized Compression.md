@@ -7,7 +7,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-03'
 summary: Phương pháp giải quyết Context Bottleneck trong LLM bằng cách học chính sách
   nén cố định hoặc nén mềm để giảm độ dài đầu vào.
 aliases: []
@@ -54,14 +54,10 @@ Amortized Compression, còn được gọi là General Context Compression, là 
 - [[Training-time correction (LLM)]]
 - [[Nén mô hình ngôn ngữ lớn]]
 
-## Cập nhật [2026-07-24]
-
-[[AutoGPT]] Classic đại diện cho phiên bản gốc, dạng stand-alone của dự án [[AutoGPT]], tập trung vào việc cung cấp một [[AI Agent]] tự trị có khả năng thực hiện các chuỗi nhiệm vụ phức tạp dựa trên các mô hình ngôn ngữ lớn như [[Large Language Model]].
-
 ### Các Thành phần Cốt lõi
 - **Giao diện dòng lệnh (CLI)**: Cung cấp các lệnh quản lý trực tiếp tại thư mục gốc (`./run`), bao gồm các nhóm lệnh `agent` (tạo, khởi động, dừng agent), `benchmark` (chạy các bài kiểm tra từ agbenchmark), và `setup` (cài đặt tự động các phụ thuộc hệ thống).
 - **Tính tương thích**: Sử dụng chuẩn giao tiếp *Agent Protocol* do AI Engineer Foundation phát triển, giúp duy trì tính tương thích liền mạch giữa agent và các giao diện điều khiển, giao thức bên ngoài.
 
-Phiên bản này đóng vai trò là nền tảng tiền thân dẫn đến việc phát triển hệ sinh thái [[AutoGPT]] toàn diện hơn hiện nay, bao gồm cả nền tảng low-code mới trong thư mục `autogui_platform`.
+Phiên bản này đóng vai trò là nền tảng tiền thân dẫn đến việc phát triển hệ sinh thái [[AutoGPT]] toàn diện hơn hiện nay, bao gồm cả nền tảng low-code mới trong thư mục `autogui_platform`. [[AutoGPT]] Classic đại diện cho phiên bản gốc, dạng stand-alone của dự án [[AutoGPT]], tập trung vào việc cung cấp một [[AI Agent]] tự trị có khả năng thực hiện các chuỗi nhiệm vụ phức tạp dựa trên các mô hình ngôn ngữ lớn như [[Large Language Model]].
 
 Xem thêm: [[AutoGPT]], [[Forge]], [[LLM Agents & Frameworks]].

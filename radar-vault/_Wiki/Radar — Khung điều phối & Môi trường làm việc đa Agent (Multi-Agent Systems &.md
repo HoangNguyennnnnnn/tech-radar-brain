@@ -46,6 +46,6 @@ updated: '2026-11-30'
 - [[2026-10-27_radar_nightly-labsopenbot|nightly-labs/openbot]] · [link](https://github.com/nightly-labs/openbot)
 
 ## Liên quan
-- [[Radar — Khung Làm Việc & Hệ Sinh Thái Điều Phối Đa AI Agent]]
-- [[Radar — Khung điều phối & Nền tảng Multi-Agent cho AI Lập trình]]
-- [[Radar — Khung điều phối và môi trường làm việc Multi-Agent]]
+- [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
+- [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
+- [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]

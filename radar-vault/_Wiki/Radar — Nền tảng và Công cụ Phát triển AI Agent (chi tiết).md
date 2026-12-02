@@ -34,7 +34,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **Desktop CC GUI**: Cung cấp giao diện đồ họa trực quan thay thế cho dòng lệnh terminal truyền thống, hiển thị trực quan các bước suy nghĩ (thinking traces) và lượt gọi công cụ (tool calls).
 - **OpenClaude** (1): CLI mã nguồn mở cho coding agent, chạy trên nhiều mô hình (OpenAI-compatible, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], GitHub Models, Ollama), quy trình terminal-first với bash, file, grep, glob, MCP và tiện ích [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]].
 - **[[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ|MaxKB]]** (4): Nền tảng mã nguồn mở cho agent doanh nghiệp, tích hợp RAG pipeline, workflow mạnh mẽ, sử dụng công cụ MCP, hỗ trợ đa mô hình (private/public) và đa phương thức.
-- **[[Radar — AI Agent & Framework phát triển|Cindy]]** (15): [[AI Agent]] mã nguồn mở chạy cục bộ, kết hợp nhiều harness (Claude Code, Codex), mô hình và công cụ để điều khiển trình duyệt, máy tính và điện thoại.
+- **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cindy]]** (15): [[AI Agent]] mã nguồn mở chạy cục bộ, kết hợp nhiều harness (Claude Code, Codex), mô hình và công cụ để điều khiển trình duyệt, máy tính và điện thoại.
 - **oh-my-claudecode** (18): Điều phối đa agent cho Claude Code và OpenAI Codex CLI, phiên bản nhẹ là `gajae-code` với đường dẫn tích hợp dựa trên SDK.
 - **CrewAI** (32): Framework Python cho phép các [[AI Agent]] cộng tác hiệu quả thông qua cấu trúc "Crews" và "Flows".
 - **HarnessRouter** (17): Giao diện thống nhất cho nhiều loại harness AI, hỗ trợ chuyển đổi giữa các mô hình và tối ưu hóa chi phí/độ trễ.
@@ -66,7 +66,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **LibreChat** (17): Bản sao ChatGPT nâng cao với nhiều tính năng agentic.
 - **ZeroClaw** (30): Trợ lý AI cá nhân tự động, triển khai linh hoạt.
 - **Cognee**: Nền tảng bộ nhớ AI mã nguồn mở, cung cấp giải pháp lưu trữ bộ nhớ dài hạn cục bộ bằng cách chuyển đổi tài liệu, mã nguồn và hội thoại thành đồ thị tri thức tự lưu trữ.
-- **[[Radar — Giao thức Model Context Protocol (MCP) & Tích hợp Hệ thống cho AI|AnythingMCP]]**: Máy chủ và cổng kết nối MCP tự lưu trữ không cần code, chuyển đổi API (REST, SOAP, GraphQL, SQL...) thành công cụ tương thích MCP, hỗ trợ 265 cổng kết nối và hệ thống ERP lớn (SAP, Odoo, WooCommerce).
+- **[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|AnythingMCP]]**: Máy chủ và cổng kết nối MCP tự lưu trữ không cần code, chuyển đổi API (REST, SOAP, GraphQL, SQL...) thành công cụ tương thích MCP, hỗ trợ 265 cổng kết nối và hệ thống ERP lớn (SAP, Odoo, WooCommerce).
 - **TencentDB-Agent-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]]** (41): Tạo "bộ nhớ" cho nhóm [[AI Agent]], biến tài liệu và mã nguồn thành tài sản tái sử dụng.
 - **CodeGraph**: Đồ thị tri thức mã nguồn được lập chỉ mục trước hoàn toàn cục bộ, giảm token và số lượng cuộc gọi công cụ.
 - **XERJ** (35): Công cụ tìm kiếm AI cục bộ lập chỉ mục thư mục (mã nguồn, log, PDF), giảm 40 lần token so với grep, tương thích Elasticsearch và tích hợp với Claude Code/Cursor.
@@ -85,7 +85,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **awesome-claude-skills** (38): Danh sách 1000+ kỹ năng/plugin cho Claude qua Composio.
 - **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|text-to-cad]]** (37): Thư viện kỹ năng chuyên biệt cho thiết kế [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|CAD]], robot và phần cứng.
 - **[[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]** (6) và **Agent Skills** (35, 37): Định dạng mở và bộ kỹ năng chuyên biệt giúp nâng cao và mở rộng khả năng của các framework lập trình và [[AI Agent]].
-- **[[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Expo Skills]]** (8) và **[[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Higgsfield AI]] Skills** (11): Các bộ kỹ năng theo định dạng mở mở rộng năng lực xử lý cho agent.
+- **[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Expo Skills]]** (8) và **[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Higgsfield AI]] Skills** (11): Các bộ kỹ năng theo định dạng mở mở rộng năng lực xử lý cho agent.
 - **Microsoft Skill Recorder** (12): Công cụ ghi lại phiên làm việc trên màn hình và tự động chuyển đổi thành Skill hoặc quy trình tự động hóa (Automation).
 - **[[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent|Huashu Design]]** (16): Kỹ năng (skill) thiết kế cho phép agent tạo ra các sản phẩm thiết kế hoàn chỉnh có thể bàn giao.
 - **Nango** (26): Kết nối ứng dụng với hơn 1000 API.

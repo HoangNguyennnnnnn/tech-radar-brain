@@ -47,5 +47,5 @@ updated: '2026-08-25'
 ## Liên quan
 - [[Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

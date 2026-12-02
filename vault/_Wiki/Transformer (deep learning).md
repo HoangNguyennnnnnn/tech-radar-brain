@@ -15,7 +15,7 @@ summary: Họ kiến trúc mạng nơ-ron dựa trên multi-head attention — n
 tags:
 - type/concept
 - domain/ai
-updated: '2026-10-03'
+updated: '2026-12-03'
 ---
 
 **Transformer** là họ kiến trúc mạng nơ-ron dựa trên cơ chế multi-head [[Attention Mechanism|attention]] (self-attention), được giới thiệu lần đầu vào năm 2017 bởi Vaswani et al. trong bài báo đột phá *"[[Attention Is All You Need]]"*. Kiến trúc này giải quyết triệt để các hạn chế của mạng Recurrent Neural Networks (RNN/LSTM/GRU) như:
@@ -48,7 +48,7 @@ Mô hình đi qua $N$ khối (blocks) giống hệt nhau và kết thúc bằng 
 *   [[Mixture of Experts]] (MoE): Tối ưu hóa hiệu quả sử dụng tham số.
 
 ## Ứng dụng
-Ứng dụng rộng rãi trong xử lý ngôn ngữ tự nhiên (NLP), [[Thị giác Máy tính|computer vision]] (Vision Transformer - ViT), và học đa phương thức [[Multimodal AI|multimodal]].
+Ứng dụng rộng rãi trong xử lý ngôn ngữ tự nhiên (NLP), [[Thị giác Máy tính|computer vision]] (Vision Transformer - ViT), và học đa phương thức [[Multimodal AI|multimodal]]. Kiến trúc này đã cách mạng hóa lĩnh vực xử lý ngôn ngữ tự nhiên và trở thành nền tảng cho hầu hết các mô hình AI tiên tiến hiện nay, bao gồm các [[Large Language Model|Mô hình ngôn ngữ lớn]] (LLM) và mô hình đa phương tiện.
 
 ## Nguồn
 - Wikipedia: Transformer (deep learning)
@@ -135,7 +135,7 @@ Cơ chế parallel multi-head attention giúp điều phối tín hiệu thông 
 Bản thân cơ chế self-attention khi đứng độc lập có tính chất hoán vị bất biến (permutation-invariant), nghĩa là không tự nhận biết được thứ tự của các yếu tố đầu vào. Do đó, các mô hình Transformer (deep learning) phải nhúng thêm thông tin vị trí (positional information).
 
 ## Các Thành phần cốt lõi
-1. **Self-Attention Mechanism**: Cho phép mô hình gán trọng số chú ý giữa các từ/token trong cùng một chuỗi đầu vào cùng một lúc.
+1. **Self-Attention Mechanism**: Cho phép mô hình gán trọng số chú ý giữa các từ/token trong cùng một chuỗi đầu vào cùng một lúc. Điểm đột phá này giúp mô hình đánh giá tầm quan trọng của các phần khác nhau trong dữ liệu đầu vào khi xử lý từng phần tử, giúp nắm bắt các mối quan hệ ngữ cảnh xa.
 2. **Scaled Dot-Product Attention**: Công thức tính toán độ liên quan giữa Query ($Q$), Key ($K$), và Value ($V$):
    $$\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
 3. **Multi-Head Attention**: Chia $Q, K, V$ thành nhiều không gian con (heads) để học các khía cạnh cú pháp và ngữ nghĩa khác nhau song song.
@@ -145,18 +145,10 @@ Bản thân cơ chế self-attention khi đứng độc lập có tính chất h
    - **Decoder**: Sinh ra chuỗi đầu ra một cách tự hồi quy (autoregressively) dựa trên biểu diễn của Encoder và các token đã sinh trước đó.
 
 ## Ưu điểm và Tác động
-- **Song song hóa (Parallelization)**: Tăng tốc độ huấn luyện đáng kể so với các mạng tuần tự như RNN/LSTM.
-- **Nền tảng của [[Công nghệ Tạo sinh|Generative AI]]**: Đứng sau hầu hết các mô hình ngôn ngữ lớn (LLM) hiện đại như GPT, Gemini, Llama, cũng như ứng dụng trong [[Thị giác Máy tính]] (Vision Transformer - ViT).
-
-## Cập nhật [2026-09-18]
-
-Kiến trúc Transformer là một kiến trúc mạng nơ-ron được giới thiệu vào năm 2017, đã cách mạng hóa lĩnh vực xử lý ngôn ngữ tự nhiên (NLP) và trở thành nền tảng cho hầu hết các mô hình AI tiên tiến hiện nay, bao gồm các [[Large Language Model|Mô hình ngôn ngữ lớn]] (LLM) và mô hình đa phương tiện.
-
-- **Cơ chế Self-Attention:** Điểm đột phá của Transformer là cơ chế "self-attention" (tự chú ý), cho phép mô hình đánh giá tầm quan trọng của các phần khác nhau trong dữ liệu đầu vào khi xử lý từng phần tử, giúp nắm bắt các mối quan hệ ngữ cảnh xa.
-- **Xử lý song song:** Không giống như các kiến trúc tuần tự trước đây (như RNN hay LSTM), Transformer có khả năng xử lý dữ liệu song song, giúp tăng tốc độ huấn luyện đáng kể trên các bộ dữ liệu lớn.
-- **Khả năng mở rộng:** Kiến trúc này cho phép xây dựng các mô hình với hàng tỷ tham số, dẫn đến sự ra đời của các LLM mạnh mẽ như GPT-3, BERT, và các biến thể khác.
-- **Ứng dụng rộng rãi:** Ban đầu được thiết kế cho NLP, Transformer đã được mở rộng thành công sang các lĩnh vực khác như [[Thị giác Máy tính|thị giác máy tính]] (Vision Transformers) và xử lý đa phương tiện.
-- **Nghiên cứu và tối ưu hóa:** Các nghiên cứu liên tục tập trung vào tối ưu hóa kiến trúc Transformer, cải thiện hiệu quả tính toán, giảm chi phí và mở rộng khả năng ứng dụng của nó trong nhiều bài toán AI phức tạp.
+- **Song song hóa (Parallelization)**: Tăng tốc độ huấn luyện đáng kể so với các mạng tuần tự như RNN/LSTM. Không giống như các kiến trúc tuần tự trước đây, Transformer có khả năng xử lý dữ liệu song song, giúp tăng tốc độ huấn luyện đáng kể trên các bộ dữ liệu lớn.
+- **Khả năng mở rộng**: Kiến trúc này cho phép xây dựng các mô hình với hàng tỷ tham số, dẫn đến sự ra đời của các LLM mạnh mẽ như GPT-3, BERT, và các biến thể khác.
+- **Nền tảng của [[Công nghệ Tạo sinh|Generative AI]]**: Đứng sau hầu hết các mô hình ngôn ngữ lớn (LLM) hiện đại như GPT, Gemini, Llama, cũng như ứng dụng trong [[Thị giác Máy tính]] (Vision Transformer - ViT) và xử lý đa phương tiện.
+- **Nghiên cứu và tối ưu hóa**: Các nghiên cứu liên tục tập trung vào tối ưu hóa kiến trúc Transformer, cải thiện hiệu quả tính toán, giảm chi phí và mở rộng khả năng ứng dụng của nó trong nhiều bài toán AI phức tạp.
 
 ## Liên quan
 - [[Tham số và Kỹ thuật Tối ưu hóa trong iMF]]

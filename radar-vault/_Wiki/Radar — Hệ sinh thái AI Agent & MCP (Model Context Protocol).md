@@ -27,7 +27,7 @@ updated: '2026-10-28'
 ## Điểm chính
 
 - Sự bùng nổ của các "harness" (khung điều phối) giúp [[AI Agent]] kết nối với môi trường thực tế thông qua giao thức MCP.
-- Các công cụ chuyên biệt hóa cho Agent: từ bảo mật (HexStrike), marketing (NotFair, MarketingSkills), đến kỹ thuật phần cứng (Konnect cho [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu|KiCAD]], [[Radar — Giao thức MCP & Bảo mật cho AI Agent|FreeCAD MCP]]).
+- Các công cụ chuyên biệt hóa cho Agent: từ bảo mật (HexStrike), marketing (NotFair, MarketingSkills), đến kỹ thuật phần cứng (Konnect cho [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|KiCAD]], [[Radar — Giao thức MCP & Bảo mật cho AI Agent|FreeCAD MCP]]).
 - Xu hướng "Stateful API" (vLLM [[Radar — Khung phát triển & Môi trường thực thi AI Agent|Agentic API]]) và quản lý bộ nhớ dài hạn cho Agent ([[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent|Funes]], CocoIndex) để tăng tính nhất quán.
 - Chuyển dịch từ các prompt đơn lẻ sang các bộ kỹ năng (Skills) có thể tái sử dụng và chia sẻ trong cộng đồng.
 - Agenta cung cấp không gian làm việc mã nguồn mở để xây dựng, chạy và tự động hóa các agent bằng cách trò chuyện và kết nối ứng dụng.
@@ -117,10 +117,10 @@ updated: '2026-10-28'
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent]]
-- [[Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent]]
+- [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent (chi tiết)]]
 - [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]]
-- [[Radar — Giao thức MCP và Tích hợp Công cụ AI Chuyên sâu]]
+- [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ]]
 - [[Radar — Công cụ tích hợp và Giao tiếp cho AI Agent (MCP & Integration Tools)]]
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent]]

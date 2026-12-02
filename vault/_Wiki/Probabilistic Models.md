@@ -7,7 +7,7 @@ sources:
 status: review
 tags:
 - type/note
-updated: '2026-10-03'
+updated: '2026-12-03'
 summary: Probabilistic Models là nền tảng AI sử dụng phân phối xác suất để suy luận
   và định lượng sự không chắc chắn trong các môi trường dữ liệu phức tạp.
 aliases:
@@ -51,13 +51,9 @@ Mặc dù rất mạnh mẽ, mô hình xác suất có thể tốn kém tài ngu
 - [8] [Arxiv.org](https://arxiv.org/)
 - [9] [Scribd](https://www.scribd.com/)
 
-## Cập nhật [2026-07-24]
-
-Purpose.md là một tệp cấu hình cốt lõi được giới thiệu trong [[LLM Wiki App (nashsu)]], đóng vai trò là "linh hồn" của hệ thống tri thức, khác biệt hoàn toàn so với Schema (rules & config) vốn chỉ quy định các quy tắc cấu trúc kỹ thuật.
-
 ## Vai trò và Chức năng
 - **Định hướng mục tiêu:** Xác định rõ ràng mục đích tồn tại của [[Knowledge base]], các câu hỏi trọng tâm cần giải đáp, phạm vi nghiên cứu cụ thể và luận điểm đang tiến hóa của wiki.
-- **Cung cấp ngữ cảnh cho LLM:** LLM sẽ đọc `purpose.md` trong mọi quy trình nạp tài liệu ([[Retrieval Augmented Generation]] / [[LLM Wiki App (nashsu)]]) và truy vấn để đảm bảo các nội dung được tạo ra luôn bám sát mục tiêu định hướng ban đầu.
+- **Cung cấp ngữ cảnh cho LLM:** LLM sẽ đọc `purpose.md` trong mọi quy trình nạp tài liệu ([[Retrieval Augmented Generation]] / [[LLM Wiki App (nashsu)]]) và truy vấn để đảm bảo các nội dung được tạo ra luôn bám sát mục tiêu định hướng ban đầu. `Purpose.md` là một tệp cấu hình cốt lõi được giới thiệu trong [[LLM Wiki App (nashsu)]], đóng vai trò là "linh hồn" của hệ thống tri thức, khác biệt hoàn toàn so với Schema (rules & config) vốn chỉ quy định các quy tắc cấu trúc kỹ thuật.
 - **Tự động tiến hóa:** LLM có khả năng đề xuất các cập nhật cho `purpose.md` dựa trên các mẫu sử dụng thực tế của người dùng.
 
 Xem thêm liên quan tại [[LLM Wiki App (nashsu)]], Schema (rules & config) và [[LLM Wiki Pattern by Andrej Karpathy]].

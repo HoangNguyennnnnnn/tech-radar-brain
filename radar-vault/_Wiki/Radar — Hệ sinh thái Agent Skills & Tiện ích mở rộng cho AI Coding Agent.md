@@ -54,8 +54,8 @@ updated: '2026-11-25'
 - [[2026-08-29_radar_ChromeDevToolschrome-devtools-|ChromeDevTools/chrome-devtools-mcp]] · [link](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái Skill & Tiện ích chuyên biệt cho AI Coding Agent]]
+- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
 - [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]

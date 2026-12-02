@@ -29,4 +29,4 @@ Người dùng đang chuyển dịch sang các giải pháp tự lưu trữ đ�
 - [[2026-09-22_radar_pandorafuturewx-cli|pandorafuture/wx-cli]] · [link](https://github.com/pandorafuture/wx-cli)
 
 ## Liên quan
-- [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]
+- [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]]

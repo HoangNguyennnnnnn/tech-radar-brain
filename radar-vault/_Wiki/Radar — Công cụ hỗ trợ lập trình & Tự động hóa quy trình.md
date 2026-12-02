@@ -56,5 +56,5 @@ updated: '2026-12-01'
 
 ## Liên quan
 - [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới (chi tiết)]]
-- [[Radar — Hệ sinh thái Skill & Tiện ích chuyên biệt cho AI Coding Agent (chi tiết)]]
+- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent (chi tiết)]]
 - [[Radar — Công cụ Hỗ trợ Lập trình và Phát triển Phần mềm bằng AI Agent (chi tiết)]]

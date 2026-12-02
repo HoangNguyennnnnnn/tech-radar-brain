@@ -51,7 +51,7 @@ updated: '2026-11-26'
 - [[Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent]]
 - [[Radar — Quản lý Tài khoản AI và Môi trường Lập trình AI IDE]]
 - [[Radar — Hệ điều hành và Khung điều phối AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Hệ điều hành & Khung điều phối AI Agent]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ]]
 - [[Radar — Hệ điều hành và Khung quản lý AI Agent]]

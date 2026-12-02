@@ -34,7 +34,7 @@ Các dự án trong danh sách này tập trung vào việc biến AI từ một
     *   **nao** và **Decepticon**: Các agent thực hiện tác vụ chuyên biệt như phân tích dữ liệu (nao) và hacking (Decepticon).
 
 *   **Tiêu chuẩn hóa, tối ưu hóa và quản trị:**
-    *   **Tiêu chuẩn hóa kỹ năng (Agent Skills):** Các dự án như *Agent Skills* (agentskills.io) và *[[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent|Skill Recorder]]* của Microsoft đang tạo ra một ngôn ngữ chung để "dạy" AI các quy trình cụ thể, áp dụng trong nhiều lĩnh vực như thiết kế (Huashu Design, Hallmark), nghiên cứu mạng xã hội (ScrapeCreators) và tác vụ văn phòng (GenOffice).
+    *   **Tiêu chuẩn hóa kỹ năng (Agent Skills):** Các dự án như *Agent Skills* (agentskills.io) và *[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Skill Recorder]]* của Microsoft đang tạo ra một ngôn ngữ chung để "dạy" AI các quy trình cụ thể, áp dụng trong nhiều lĩnh vực như thiết kế (Huashu Design, Hallmark), nghiên cứu mạng xã hội (ScrapeCreators) và tác vụ văn phòng (GenOffice).
     *   **Tiêu chuẩn MCP (Model Context Protocol):** Trở thành tiêu chuẩn kết nối cốt lõi (được hỗ trợ bởi các hạ tầng như HarnessRouter, SMG, Otari), cho phép các mô hình LLM/agent truy cập an toàn vào dữ liệu cục bộ, cơ sở dữ liệu (Firebase, Medusa), công cụ lập trình, hệ thống tệp tin và ứng dụng văn phòng (GenOffice) để thực hiện tác vụ chuyên biệt.
     *   Tối ưu hóa token (như **jCodeMunch**): Trở thành ưu tiên hàng đầu để [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|triển khai AI trong doanh nghiệp]].
     *   Khung quản trị ([[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Governance]]): Đảm bảo Agent không thực hiện các lệnh nguy hiểm (như xóa file hệ thống).

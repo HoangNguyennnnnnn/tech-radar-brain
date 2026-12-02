@@ -33,6 +33,6 @@ source_count: 9
 - [[2026-10-24_radar_redlib-orgredlib|redlib-org/redlib]] · [link](https://github.com/redlib-org/redlib)
 
 ## Liên quan
-- [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm]]
+- [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted]]

@@ -47,7 +47,7 @@ updated: '2026-09-30'
 - [[2026-09-16_radar_Crosstalk-Solutionsproject-nom|Crosstalk-Solutions/project-nomad]] · [link](https://github.com/Crosstalk-Solutions/project-nomad)
 
 ## Liên quan
-- [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]
+- [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]]
 - [[Radar — Hạ tầng mạng, Giám sát & Bảo mật doanh nghiệp]]
 - [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống]]
 - [[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống (chi tiết)]]

@@ -12,7 +12,7 @@ summary: Bài báo khoa học giới thiệu kiến trúc Transformer, nền t�
   hết các mô hình ngôn ngữ lớn và AI tạo sinh hiện đại.
 tags:
 - type/concept
-updated: '2026-10-01'
+updated: '2026-12-03'
 ---
 
 # Attention Is All You Need
@@ -24,7 +24,7 @@ updated: '2026-10-01'
 
 ## Các Pinned Fact Bắt buộc
 - [[Transformer (deep learning)]] được giới thiệu trong bài báo "Attention Is All You Need".
-- Bài báo "Attention Is All You Need" được viết bởi Vaswani et al. (tám nhà nghiên cứu của Google).
+- Bài báo "Attention Is All You Need" được viết bởi Vaswani et al. (tám nhà nghiên cứu của Google Brain và Google Research).
 - Bài báo giới thiệu [[Transformer (deep learning)|kiến trúc transformer]] được xuất bản tại NeurIPS vào năm 2017.
 
 ## Động lực và Bối cảnh Kỹ thuật
@@ -65,15 +65,11 @@ Mô hình Transformer nguyên bản dạng Encoder-Decoder được phát triể
 - [[Matryoshka Representation Learning (MRL)]]
 - [[Coarse-to-fine representations]]
 
-## Cập nhật [2026-07-26]
-
-Bài báo khoa học ra đời năm 2017 bởi các tác giả Ashish Vaswani et al. từ Google Brain & Google Research, giới thiệu kiến trúc Transformer và cơ chế Attention thay thế cho mạng học sâu truyền thống.
-
 ## Thông tin chính
-- **Tác giả**: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin.
+- **Tác giả**: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin (từ Google Brain và Google Research).
 - **Hội nghị công bố**: NeurIPS 2017.
 - **Đóng góp quan trọng**:
-  - Đề xuất kiến trúc **Transformer**.
+  - Đề xuất kiến trúc **Transformer** và cơ chế Attention thay thế cho mạng học sâu truyền thống.
   - Đề xuất cơ chế **Scaled Dot-Product Attention** và **Multi-Head Attention**.
   - Chứng minh mô hình không cần đến các lớp tuần tự (RNN) hay chập (CNN) vẫn đạt kết quả SOTA trong dịch máy (Machine Translation).
 

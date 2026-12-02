@@ -12,7 +12,7 @@ summary: Khái niệm mô phỏng khả năng lưu trữ và tích hợp kiến 
   người trong AI, bao gồm các framework như HippoRAG.
 tags:
 - type/concept
-updated: '2026-11-30'
+updated: '2026-12-03'
 aliases:
 - Long-Term Memory in AI
 ---
@@ -24,6 +24,10 @@ Long-Term Memory (AI) là một khái niệm trong lĩnh vực AI nhằm mô ph�
 **Thách thức trong AI:**
 *   Các [[Large Language Model|LLM]] hiện tại, mặc dù có khả năng ấn tượng, vẫn gặp khó khăn trong việc tích hợp hiệu quả một lượng lớn kinh nghiệm mới sau giai đoạn tiền huấn luyện (pre-training) mà không gặp phải [[Catastrophic Forgetting]].
 *   [[Retrieval Augmented Generation|RAG]] đã trở thành giải pháp thực tế cho Long-Term Memory (AI) trong [[Large Language Model|LLM]], cho phép người dùng cung cấp kiến thức mới cho một mô hình tĩnh. Tuy nhiên, các phương pháp RAG hiện tại vẫn còn hạn chế trong việc tích hợp kiến thức sâu rộng qua nhiều đoạn văn bản.
+*   [[Thoái hoá bộ nhớ khi LLM gộp liên tục]] — bộ nhớ dạng bài học do LLM viết lại liên tục tăng rồi tụt, có khi dưới mức không nhớ gì; chữa bằng [[Bộ nhớ ưu tiên episode thô (gated consolidation)]] [Faulty Memories, arXiv 2605.12978](https://arxiv.org/abs/2605.12978).
+*   [[EvoMemBench]] — so 15 phương pháp bộ nhớ với baseline ngữ cảnh dài; baseline ngữ cảnh dài vẫn rất mạnh, phương pháp bộ nhớ giữ tốt nhưng sửa kém ([[Sửa bộ nhớ khi bằng chứng mâu thuẫn (memory revision)]]) [EvoMemBench, arXiv 2605.18421](https://arxiv.org/abs/2605.18421).
+*   [[MemSkill]] — thao tác bộ nhớ thành kỹ năng học được, tiến hoá từ ca khó [MemSkill, arXiv 2602.02474](https://arxiv.org/abs/2602.02474).
+*   [[xMemory]] — tách bằng chứng trước khi gộp nhóm, truy hồi từ trên xuống, chỉ mở văn bản gốc khi giảm bất định [xMemory, arXiv 2602.02007](https://arxiv.org/abs/2602.02007).
 
 **[[Thuật toán — Graph Boost (PPR)|HippoRAG]] và Long-Term Memory:**
 *   [[Hippocampus (HippoRAG)|HippoRAG]] được giới thiệu như một framework truy xuất mới, lấy cảm hứng từ [[Hippocampal Memory Indexing Theory]] của bộ nhớ dài hạn ở người, nhằm mục đích cung cấp một hệ thống Long-Term Memory (AI) hiệu quả hơn cho [[Large Language Model|LLM]].
@@ -40,11 +44,3 @@ Mục tiêu cuối cùng của việc phát triển Long-Term Memory (AI) là ch
 - [[Multimodal AI]]
 - [[A-MEM (Agentic Memory)]]
 - [[Mem0]]
-
-## Cập nhật [2026-11-30]
-
-**Nghiên cứu NeurIPS 2026 về bộ nhớ dài hạn của agent** (đã nạp 2026-11-30):
-- [[Thoái hoá bộ nhớ khi LLM gộp liên tục]] — bộ nhớ dạng bài học do LLM viết lại liên tục tăng rồi tụt, có khi dưới mức không nhớ gì; chữa bằng [[Bộ nhớ ưu tiên episode thô (gated consolidation)]] [Faulty Memories, arXiv 2605.12978](https://arxiv.org/abs/2605.12978).
-- [[EvoMemBench]] — so 15 phương pháp bộ nhớ với baseline ngữ cảnh dài; baseline ngữ cảnh dài vẫn rất mạnh, phương pháp bộ nhớ giữ tốt nhưng sửa kém ([[Sửa bộ nhớ khi bằng chứng mâu thuẫn (memory revision)]]) [EvoMemBench, arXiv 2605.18421](https://arxiv.org/abs/2605.18421).
-- [[MemSkill]] — thao tác bộ nhớ thành kỹ năng học được, tiến hoá từ ca khó [MemSkill, arXiv 2602.02474](https://arxiv.org/abs/2602.02474).
-- [[xMemory]] — tách bằng chứng trước khi gộp nhóm, truy hồi từ trên xuống, chỉ mở văn bản gốc khi giảm bất định [xMemory, arXiv 2602.02007](https://arxiv.org/abs/2602.02007).

@@ -44,4 +44,4 @@ updated: '2026-09-14'
 ## Liên quan
 - [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]
 - [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent (chi tiết)]]
-- [[Radar — Hệ sinh thái AI Agent, Harness & Quản lý Kỹ năng (Skills)]]
+- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]

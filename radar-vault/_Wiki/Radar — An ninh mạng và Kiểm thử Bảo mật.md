@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - ARES
 - RedAmon
@@ -18,12 +17,13 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-10-08'
+type: note
+updated: 2026-12-03
 ---
 
 # An ninh mạng và Kiểm thử Bảo mật
 
-> 📄 Thông tin · 6 nguồn · 🗓 🔄 Cập nhật 2026-10-05
+> 📄 Thông tin · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -31,6 +31,8 @@ updated: '2026-10-08'
 - RedAmon giải quyết thành công 97.1% (101/104) các bài kiểm tra bảo mật web của [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] XBOW mà không cần sự can thiệp của con người.
 - Nền tảng ARES kết hợp khả năng điều phối của con người với tự động hóa red-team, tích hợp các biện pháp kiểm soát OPSEC và cô lập lỗi.
 - OpenCTI tiếp tục là nền tảng quản lý tri thức về mối đe dọa an ninh mạng (Cyber Threat Intelligence) mã nguồn mở hàng đầu dựa trên tiêu chuẩn STIX2.
+- Sự xuất hiện của các khung kiểm thử xâm nhập ([[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|red team]]) tự động hóa hoàn toàn bằng AI như RedAmon, có khả năng tự sửa lỗi và mở pull request.
+- Các công cụ kiểm tra bảo mật Wi-Fi độc lập (wifit3) hỗ trợ đa nền tảng và không phụ thuộc vào trình điều khiển hạt nhân (kernel drivers).
 
 ## Chi tiết
 
@@ -48,3 +50,6 @@ updated: '2026-10-08'
 - [[Radar — An ninh mạng, Giám sát và Kiểm thử Tự động]]
 - [[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team]]
 - [[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]]
+- [[Radar — An ninh mạng, Bảo mật và Mạng riêng tư]]
+- [[Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị (chi tiết)]]
+- [[Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị]]

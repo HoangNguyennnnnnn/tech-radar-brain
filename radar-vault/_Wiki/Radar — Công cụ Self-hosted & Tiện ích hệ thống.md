@@ -25,7 +25,7 @@ updated: '2026-10-14'
 
 - Hệ sinh thái tự lưu trữ (self-hosted) phát triển mạnh với các hệ điều hành gia đình (umbrelOS) và công cụ quản lý proxy (Nginx Proxy Manager).
 - Các công cụ hỗ trợ lập trình hệ thống (Reth, Toasty, Fearless SIMD) tập trung vào hiệu năng và tính an toàn của ngôn ngữ Rust.
-- Các ứng dụng thay thế dịch vụ đám mây (PipePipe cho YouTube, Lap cho ảnh, [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân|Mealie]] cho công thức nấu ăn) nhấn mạnh vào quyền sở hữu dữ liệu cá nhân.
+- Các ứng dụng thay thế dịch vụ đám mây (PipePipe cho YouTube, Lap cho ảnh, [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình|Mealie]] cho công thức nấu ăn) nhấn mạnh vào quyền sở hữu dữ liệu cá nhân.
 
 ## Chi tiết
 
@@ -53,5 +53,5 @@ updated: '2026-10-14'
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]
 - [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]]
 - [[Radar — Hạ tầng & Công cụ Self-hosting]]
-- [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân (chi tiết)]]
-- [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]
+- [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình (chi tiết)]]
+- [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]]

@@ -53,7 +53,7 @@ updated: 2026-09-19
 - [[Radar — Hệ sinh thái và Framework phát triển AI Agent]]
 - [[Radar — Hệ sinh thái và Khung phát triển AI Agent]]
 - [[Radar — AI dự báo & Tự động hóa thông minh]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Khung phát triển, Môi trường chạy và Quản lý AI Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent]]

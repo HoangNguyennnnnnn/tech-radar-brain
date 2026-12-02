@@ -50,6 +50,6 @@ updated: '2026-11-30'
 
 ## Liên quan
 - [[Radar — Hạ tầng Mạng, Tiện ích Hệ thống & Proxy Cục bộ]]
-- [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm (chi tiết)]]
-- [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm]]
+- [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng (chi tiết)]]
+- [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]

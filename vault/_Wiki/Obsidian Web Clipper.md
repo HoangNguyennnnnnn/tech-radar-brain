@@ -1,25 +1,25 @@
 ---
 type: concept
 source_count: 2
-sources: ["2026-06-20_llm-wiki_GitHub", "2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc"]
+sources:
+- 2026-06-20_llm-wiki_GitHub
+- 2026-06-20_GitHub_-_lucasastorianllmwiki_Open_Sourc
 status: draft
 tags:
 - type/concept
-updated: '2026-09-18'
+updated: '2026-12-03'
 summary: Tiện ích mở rộng trình duyệt giúp chuyển đổi trang web thành định dạng Markdown
   để nạp nguồn cho hệ thống LLM Wiki.
-aliases: ["Obsidian Web Clipper và Công cụ Nạp nguồn LLM Wiki", "Web Clipper LLM Wiki"]
+aliases:
+- Obsidian Web Clipper và Công cụ Nạp nguồn LLM Wiki
+- Web Clipper LLM Wiki
 ---
 
 # Obsidian Web Clipper
 
 Tiện ích mở rộng trình duyệt giúp chuyển đổi trang web thành markdown phục vụ nạp nguồn LLM Wiki.
 
-Obsidian Web Clipper là một tiện ích mở rộng trình duyệt chuyên dụng (Obsidian Web Clipper) đóng vai trò là cầu nối quan trọng trong việc đưa các tài liệu từ web vào [[Raw sources]] của hệ thống [[LLM Wiki Pattern by Andrej Karpathy]]. Bằng cách tự động hóa quy trình chuyển đổi các bài báo, tài liệu trực tuyến thành định dạng markdown chuẩn hóa, công cụ này giúp đơn giản hóa bước đầu tiên trong chu trình xử lý tri thức cá nhân.
-
-## Cập nhật [2026-09-18]
-
-Tiện ích mở rộng trình duyệt Chrome hỗ trợ thu thập trang web, tài liệu PDF, đồng thời tích hợp trực tiếp với hệ thống [[LLM Wiki App (lucasastorian)]] thông qua Model Context Protocol (MCP).
+Obsidian Web Clipper là một tiện ích mở rộng trình duyệt chuyên dụng (Obsidian Web Clipper) đóng vai trò là cầu nối quan trọng trong việc đưa các tài liệu từ web vào [[Raw sources]] của hệ thống [[LLM Wiki Pattern by Andrej Karpathy]]. Bằng cách tự động hóa quy trình chuyển đổi các bài báo, tài liệu trực tuyến thành định dạng markdown chuẩn hóa, công cụ này giúp đơn giản hóa bước đầu tiên trong chu trình xử lý tri thức cá nhân. Tiện ích mở rộng trình duyệt Chrome hỗ trợ thu thập trang web, tài liệu PDF, đồng thời tích hợp trực tiếp với hệ thống [[LLM Wiki App (lucasastorian)]] thông qua Model Context Protocol (MCP).
 
 ## Cơ chế Hoạt động và Tích hợp Chế độ Cục bộ
 Obsidian Web Clipper phiên bản tích hợp trong hệ sinh thái LLM Wiki cho phép người dùng cắt (clip) trực tiếp nội dung các trang web, tài liệu PDF, đồng thời để lại các ghi chú/bình luận hiển thị trực tiếp cho Claude thông qua giao thức Model Context Protocol (MCP).

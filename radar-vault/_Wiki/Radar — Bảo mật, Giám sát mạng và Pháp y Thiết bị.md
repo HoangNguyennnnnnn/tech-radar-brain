@@ -36,5 +36,5 @@ source_count: 2
 
 ## Liên quan
 - [[Radar — An ninh mạng và Kiểm thử Bảo mật]]
-- [[Radar — An ninh mạng và Kiểm thử xâm nhập]]
+- [[Radar — An ninh mạng và Kiểm thử Bảo mật]]
 - [[Radar — Các công cụ tiện ích và Bảo mật (chi tiết)]]

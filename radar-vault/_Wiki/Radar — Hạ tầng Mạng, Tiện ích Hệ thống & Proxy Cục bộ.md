@@ -40,4 +40,4 @@ updated: '2026-11-30'
 ## Liên quan
 - [[Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
-- [[Radar — Tiện ích Hệ thống, Mạng và Công cụ Phát triển Phần mềm]]
+- [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]

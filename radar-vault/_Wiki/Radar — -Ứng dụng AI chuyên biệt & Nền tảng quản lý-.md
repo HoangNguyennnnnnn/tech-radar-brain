@@ -49,7 +49,7 @@ updated: '2026-10-13'
 - [[2026-08-05_radar_karakeep-appkarakeep|karakeep-app/karakeep]] · [link](https://github.com/karakeep-app/karakeep)
 
 ## Liên quan
-- [[Radar — AI Agent & Framework phát triển]]
+- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]
 - [[Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học]]
 - [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]
 - [[Radar — Hệ thống CRM mã nguồn mở hướng AI]]

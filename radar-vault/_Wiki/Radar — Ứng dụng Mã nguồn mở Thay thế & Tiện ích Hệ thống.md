@@ -27,7 +27,7 @@ updated: '2026-09-20'
 - Làn sóng mã nguồn mở cung cấp các giải pháp thay thế chất lượng cao cho các dịch vụ SaaS độc quyền (DocuSign, Salesforce, AirDrop, CapCut).
 - Công cụ đóng gói Pake giúp biến bất kỳ trang web nào thành ứng dụng desktop siêu nhẹ bằng Rust Tauri.
 - Các tiện ích tối ưu hóa phần cứng và trải nghiệm người dùng như Alacritty (terminal tăng tốc GPU) và Kanata (remapper bàn phím).
-- Xu hướng tự lưu trữ ([[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân|self-hosting]]) giúp cá nhân và doanh nghiệp làm chủ hoàn toàn dữ liệu.
+- Xu hướng tự lưu trữ ([[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình|self-hosting]]) giúp cá nhân và doanh nghiệp làm chủ hoàn toàn dữ liệu.
 
 ## Chi tiết
 

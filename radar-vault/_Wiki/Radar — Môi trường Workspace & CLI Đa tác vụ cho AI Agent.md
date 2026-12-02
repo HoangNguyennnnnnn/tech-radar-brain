@@ -44,4 +44,4 @@ updated: '2026-10-24'
 ## Liên quan
 - [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]
 - [[Radar — Hệ sinh thái và Khung phát triển AI Agent]]
-- [[Radar — Nền tảng Điều phối & Môi trường Làm việc Cho AI Agent]]
+- [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]

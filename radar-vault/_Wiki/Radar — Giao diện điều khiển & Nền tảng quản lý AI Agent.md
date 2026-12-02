@@ -44,6 +44,6 @@ updated: '2026-08-20'
 - [[2026-08-17_radar_chaitanyagirimunder-difflin|chaitanyagiri/munder-difflin]] · [link](https://github.com/chaitanyagiri/munder-difflin)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
 - [[Radar — Hệ điều hành và Môi trường quản lý AI Agent]]

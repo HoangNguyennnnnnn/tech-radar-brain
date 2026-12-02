@@ -51,8 +51,8 @@ source_count: 15
 ## Liên quan
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ Phát triển]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]]
 - [[Radar — Hệ điều hành & Khung điều phối AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]

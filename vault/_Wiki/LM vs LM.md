@@ -1,11 +1,12 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-07-23_230911495_ChainOfVerification"]
+sources:
+- 2026-07-23_230911495_ChainOfVerification
 status: draft
 tags:
 - type/concept
-updated: '2026-09-18'
+updated: '2026-12-03'
 summary: Kỹ thuật phát hiện ảo giác bằng cách mô phỏng cuộc thẩm vấn chéo giữa một
   LLM tạo sinh và một LLM kiểm tra để đối chiếu tính nhất quán.
 aliases:
@@ -14,7 +15,7 @@ aliases:
 
 # LM vs LM
 
-LM vs LM là một phương pháp được giới thiệu bởi Cohen et al. (2023) nhằm phát hiện và giảm thiểu [[Hallucination (LLM)|hallucination]] trong các [[Large Language Model]] (LLM) thông qua một thiết lập tương tác.
+LM vs LM là một phương pháp được giới thiệu bởi Cohen et al. (2023) nhằm phát hiện và giảm thiểu [[Hallucination (LLM)|hallucination]] trong các [[Large Language Model]] (LLM) thông qua một thiết lập tương tác, dựa trên việc kiểm tra tính nhất quán đầu ra giữa hai mô hình ngôn ngữ lớn.
 
 **Cơ chế hoạt động:**
 Phương pháp này mô phỏng một cuộc tranh luận hoặc thẩm vấn chéo giữa hai [[Large Language Model]]. Một LLM đóng vai trò là "người tạo sinh" (generator) đưa ra phản hồi, trong khi LLM còn lại đóng vai trò là "người kiểm tra" (examiner). Người kiểm tra sẽ liên tục đặt câu hỏi và thẩm vấn chéo đầu ra của người tạo sinh để kiểm tra tính nhất quán và phát hiện các thông tin không chính xác hoặc bị ảo giác.
@@ -47,7 +48,3 @@ Cả hai phương pháp đều thể hiện tiềm năng lớn trong việc nân
 - [[Self-verification (LLM)]]
 - [[Augmentation (LLM)]]
 - [[Training-time correction (LLM)]]
-
-## Cập nhật [2026-09-18]
-
-Phương pháp kiểm tra tính nhất quán đầu ra giữa hai mô hình ngôn ngữ lớn để phát hiện ảo giác.

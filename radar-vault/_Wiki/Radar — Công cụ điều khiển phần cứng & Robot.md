@@ -41,7 +41,7 @@ updated: '2026-11-29'
 
 ## Liên quan
 - [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]
-- [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc]]
+- [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI (chi tiết)]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI]]
 - [[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)]]

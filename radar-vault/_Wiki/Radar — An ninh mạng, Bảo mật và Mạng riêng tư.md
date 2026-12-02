@@ -40,6 +40,6 @@ source_count: 6
 - [[2026-10-12_radar_BitterSecurityDecepticon|BitterSecurity/Decepticon]] · [link](https://github.com/BitterSecurity/Decepticon)
 
 ## Liên quan
-- [[Radar — An ninh mạng và Kiểm thử xâm nhập]]
+- [[Radar — An ninh mạng và Kiểm thử Bảo mật]]
 - [[Radar — AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số]]
 - [[Radar — AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số (chi tiết)]]

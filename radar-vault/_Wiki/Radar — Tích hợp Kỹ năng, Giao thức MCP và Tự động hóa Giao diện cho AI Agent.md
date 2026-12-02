@@ -46,5 +46,5 @@ updated: '2026-08-16'
 
 ## Liên quan
 - [[Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)]]
-- [[Radar — Giao thức MCP & Tích hợp Kỹ năng mở rộng cho AI Agent]]
+- [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ]]

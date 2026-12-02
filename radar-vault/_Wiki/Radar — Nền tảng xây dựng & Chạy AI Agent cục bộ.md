@@ -47,4 +47,4 @@ updated: '2026-10-17'
 - [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]
 - [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống]]
 - [[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị]]
-- [[Radar — AI Agent & Framework phát triển]]
+- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

@@ -24,7 +24,7 @@ updated: '2026-11-30'
 ## Điểm chính
 
 - Khung điều khiển thiết bị thực không cần bẻ khóa (jailbreak) hay cài app trên điện thoại (Phone Harness).
-- Công cụ CLI chuyển đổi giao diện hệ điều hành máy tính thành dạng [[Radar — Công cụ điều khiển thiết bị và giao diện máy tính dành cho AI Agent|Accessibility Tree]] định dạng [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] cho agent tương tác trực tiếp ([[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc|agent-desktop]]).
+- Công cụ CLI chuyển đổi giao diện hệ điều hành máy tính thành dạng [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn|Accessibility Tree]] định dạng [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] cho agent tương tác trực tiếp ([[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent|agent-desktop]]).
 - Ứng dụng ghi lại thao tác màn hình để tự động chuyển thành quy trình/kỹ năng (Skill) cho AI (Skill Recorder).
 - Hỗ trợ đa nền tảng gồm macOS, Windows, Linux, iOS và Android.
 
@@ -38,9 +38,9 @@ updated: '2026-11-30'
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 
 ## Liên quan
-- [[Radar — Công cụ điều khiển thiết bị và giao diện máy tính dành cho AI Agent]]
+- [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]]
 - [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]
-- [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc (chi tiết)]]
-- [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc]]
+- [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent (chi tiết)]]
+- [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]

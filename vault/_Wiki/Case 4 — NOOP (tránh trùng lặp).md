@@ -8,7 +8,7 @@ tags:
 - type/guide
 - domain/dev
 - case
-updated: '2026-10-03'
+updated: '2026-12-03'
 ---
 
 # Case 4 — NOOP (tránh trùng lặp)
@@ -36,9 +36,8 @@ resolve_action (nội dung 'GraphRAG dùng cho QA doanh nghiệp.' đã có sẵ
 `wiki.resolve_action` + `wiki._norm_text` (`wiki.py`). Đây là phần "NOOP" trong bộ ADD/UPDATE/DELETE/NOOP
 của [[Mem0]].
 
-## Cập nhật [2026-07-24]
-
-Hôm nay không ghi nhận thông tin mới hoặc nội dung thay đổi nào trong nguồn nhật ký (`2026-06-21 Daily Note`), do đó hệ thống áp dụng nguyên tắc Case 4 — NOOP (tránh trùng lặp) để bảo toàn trạng thái hiện tại của [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy) mà không tạo ra các bản ghi thừa hoặc ghi đè không cần thiết.
+## Ứng dụng thực tế
+Khi không ghi nhận thông tin mới hoặc nội dung thay đổi nào trong nguồn nhật ký (ví dụ: `2026-06-21 Daily Note`), hệ thống áp dụng nguyên tắc Case 4 — NOOP (tránh trùng lặp) để bảo toàn trạng thái hiện tại của [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy) mà không tạo ra các bản ghi thừa hoặc ghi đè không cần thiết.
 
 Liên kết hệ thống:
 - [[LLM Wiki Pattern by Andrej Karpathy|LLM-Wiki]] (Karpathy)

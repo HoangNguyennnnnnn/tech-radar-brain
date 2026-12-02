@@ -1,23 +1,25 @@
 ---
 type: concept
 source_count: 2
-sources: ["2026-06-20_gist_LLM_Wiki_2", "2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp"]
+sources:
+- 2026-06-20_gist_LLM_Wiki_2
+- 2026-07-24_How_to_Build_Karpathys_LLM_Wiki_The_Comp
 status: draft
 tags:
 - type/concept
-updated: '2026-09-18'
+updated: '2026-12-03'
 summary: Tệp cấu hình quy tắc và frontmatter hướng dẫn LLM cách xây dựng và liên kết
   tri thức mới trong wiki.
-aliases: ["Schema CLAUDE", "CLAUDE.md", "Claude Config File", "CLAUDE.md Schema"]
+aliases:
+- Schema CLAUDE
+- CLAUDE.md
+- Claude Config File
+- CLAUDE.md Schema
 ---
 
 # CLAUDE.md (tệp quy tắc agent)
 
-Tệp cấu hình quy tắc và frontmatter hướng dẫn LLM cách xây dựng và liên kết tri thức mới trong wiki.
-
-## Cập nhật [2026-09-18]
-
-Tệp quy tắc chuẩn hóa định hình hành vi của LLM agent, quy định cấu trúc trang, YAML frontmatter và quy trình xử lý.
+Tệp cấu hình quy tắc và frontmatter hướng dẫn LLM cách xây dựng và liên kết tri thức mới trong wiki. Tệp quy tắc chuẩn hóa định hình hành vi của LLM agent, quy định cấu trúc trang, YAML frontmatter và quy trình xử lý.
 
 **Schema CLAUDE.md** là thành phần quan trọng nhất giúp chuyển đổi một LLM thông thường thành một trợ lý quản lý tri thức có kỷ luật trong [[LLM Wiki Pattern by Andrej Karpathy]]. File này định nghĩa rõ:
 - Cấu trúc thư mục dự án và nguyên tắc bất biến của tầng nguồn `raw/`.

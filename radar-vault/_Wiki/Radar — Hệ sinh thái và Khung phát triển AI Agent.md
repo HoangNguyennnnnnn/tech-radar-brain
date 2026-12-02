@@ -50,6 +50,6 @@ updated: '2026-10-20'
 
 ## Liên quan
 - [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối đa Agent]]
+- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]

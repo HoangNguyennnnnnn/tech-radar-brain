@@ -6,7 +6,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-03'
 summary: Mô hình thuật toán sử dụng 4 loại tín hiệu để đánh giá độ liên quan và xếp
   hạng các trang trong Knowledge Graph của LLM Wiki.
 aliases:
@@ -16,11 +16,7 @@ aliases:
 
 # 4-Signal Relevance Model
 
-Mô hình tính toán độ liên quan dựa trên 4 loại tín hiệu để xây dựng và xếp hạng [[Knowledge Graph]] trong LLM Wiki.
-
-## Cập nhật [2026-09-18]
-
-Mô hình tính toán độ liên quan 4 tín hiệu và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] phân cụm Louvain dùng trong LLM Wiki để quản lý cấu trúc mạng lưới tri thức.
+Mô hình tính toán độ liên quan dựa trên 4 loại tín hiệu để xây dựng, xếp hạng [[Knowledge Graph]] và [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] phân cụm Louvain dùng trong LLM Wiki để quản lý cấu trúc mạng lưới tri thức trong LLM Wiki.
 
 ## Mô hình Liên quan 4 Tín hiệu
 4-Signal Relevance Model là cơ chế cốt lõi trong hệ thống quản lý tri thức của [[LLM Wiki App (nashsu)]] nhằm đánh giá mức độ liên kết và tương quan giữa các trang wiki dựa trên cấu trúc đồ thị ([[Knowledge Graph]]) 4. Mô hình này phân bổ các trọng số cụ thể cho từng loại liên kết như sau:

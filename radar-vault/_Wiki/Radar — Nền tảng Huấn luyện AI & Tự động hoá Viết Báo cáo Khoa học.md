@@ -37,4 +37,4 @@ source_count: 3
 
 ## Liên quan
 - [[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI (chi tiết)]]
-- [[Radar — Khung phát triển Agent tự động hoá nghiên cứu và quy trình công việc]]
+- [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]

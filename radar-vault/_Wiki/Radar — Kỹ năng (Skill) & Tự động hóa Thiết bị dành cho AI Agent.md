@@ -45,9 +45,9 @@ source_count: 8
 ## Liên quan
 - [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent]]
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
-- [[Radar — AI Agent điều khiển thiết bị và ghi lại quy trình công việc]]
-- [[Radar — Chuẩn hóa Kỹ năng và Bộ Công cụ cho AI Agent]]
+- [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]
+- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
 - [[Radar — Mở Rộng Kỹ Năng (Agent Skills), MCP & Tự Động Hóa Thiết Bị]]
 - [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ]]
-- [[Radar — Mở rộng Kỹ năng Chuyên biệt cho AI Agent (Agent Skills)]]
+- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]

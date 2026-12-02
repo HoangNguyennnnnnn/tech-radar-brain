@@ -41,7 +41,7 @@ updated: '2026-10-06'
 
 ## Liên quan
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]
-- [[Radar — Giải pháp tự lưu trữ (Self-hosting) và Quản trị máy chủ cá nhân]]
+- [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình]]
 - [[Radar — Hạ tầng & Công cụ Self-hosting]]
 - [[Radar — Giải pháp phần mềm tự lưu trữ (Self-hosted) bảo mật quyền riêng tư]]
 - [[Radar — Hạ tầng mạng, Ảo hóa và Công cụ tự lưu trữ]]

@@ -25,7 +25,7 @@ updated: '2026-10-11'
 
 - Các dự án hạ tầng [[AI Agent]] tập trung mạnh vào việc thiết lập bộ nhớ dài hạn, giảm tiêu tốn token và tối ưu hóa môi trường lập trình.
 - Phát triển chuẩn kết nối MCP (Model Context Protocol) với SDK Python chính thức và các dịch vụ tích hợp hệ điều hành (Windows-MCP, Sentry MCP).
-- Sự bùng nổ của các ứng dụng tích hợp Agent trực tiếp vào môi trường desktop và terminal ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|cmux]], pi-gui, [[Radar — AI Agent & Framework phát triển|Dyad]]).
+- Sự bùng nổ của các ứng dụng tích hợp Agent trực tiếp vào môi trường desktop và terminal ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|cmux]], pi-gui, [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Dyad]]).
 - Xu hướng đóng gói kỹ năng (Agent Skills) cho các framework phổ biến như SwiftUI, Video.js, Remotion.
 - Giải pháp bộ nhớ bền vững (OptMem, Obsidian Mind) giải quyết triệt để hạn chế "quên bối cảnh" giữa các phiên làm việc của AI.
 
@@ -52,5 +52,5 @@ updated: '2026-10-11'
 
 ## Liên quan
 - [[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent]]
-- [[Radar — Công cụ hỗ trợ AI Coding & Agent (chi tiết)]]
+- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình (chi tiết)]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]]

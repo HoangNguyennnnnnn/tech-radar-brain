@@ -42,7 +42,7 @@ updated: '2026-11-25'
 - [[2026-07-21_radar_Nonuniformity_Principle_in_Hum|Nonuniformity Principle in Human-AI Coworking]] · [link](https://arxiv.org/abs/2607.16530) · 📅 Tue, 21 Jul 2026 00:00:00 -0400
 
 ## Liên quan
-- [[Radar — Khung phát triển Agent tự động hoá nghiên cứu và quy trình công việc]]
+- [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]
 - [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]
 - [[Radar — AI Agent trong Giáo dục và Lập trình]]
 - [[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &]]

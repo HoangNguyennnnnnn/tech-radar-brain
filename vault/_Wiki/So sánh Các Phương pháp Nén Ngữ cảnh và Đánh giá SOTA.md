@@ -1,11 +1,12 @@
 ---
 type: concept
 source_count: 1
-sources: ["2026-07-23_260221221_LatentContextCompilation"]
+sources:
+- 2026-07-23_260221221_LatentContextCompilation
 status: draft
 tags:
 - type/concept
-updated: '2026-09-19'
+updated: '2026-12-03'
 summary: Tổng hợp và so sánh các phương pháp nén ngữ cảnh, trích xuất văn bản và KV
   Cache với kết quả benchmark của Latent Context Compilation.
 aliases:
@@ -16,7 +17,7 @@ aliases:
 
 # So sánh Các Phương pháp Nén Ngữ cảnh và Đánh giá SOTA
 
-Tổng hợp các phương pháp nén ngữ cảnh kinh điển, trích xuất văn bản, [[KV Cache]] và kết quả benchmark so sánh với [[Latent Context Compilation]].
+Tổng hợp các phương pháp nén ngữ cảnh kinh điển, trích xuất văn bản, cắt tỉa trích xuất, mô hình autoencoder, kỹ thuật nén ngữ cảnh tiềm ẩn trong hệ sinh thái AI, [[KV Cache]] và kết quả benchmark so sánh với [[Latent Context Compilation]].
 
 ## Liên quan
 - [[Cartridges and Context Compression SOTA Methods]]
@@ -26,7 +27,3 @@ Tổng hợp các phương pháp nén ngữ cảnh kinh điển, trích xuất v
 - [[Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)]]
 - [[Attention Matching (KV Cache Compression)]]
 - [[Amortized Compression]]
-
-## Cập nhật [2026-09-19]
-
-Tổng hợp các phương pháp cắt tỉa trích xuất, mô hình autoencoder và kỹ thuật nén ngữ cảnh tiềm ẩn trong hệ sinh thái AI.

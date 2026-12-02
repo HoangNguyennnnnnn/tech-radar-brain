@@ -31,5 +31,5 @@ Các công cụ xử lý đồ họa và video đang đẩy mạnh khả năng t
 - [[2026-11-03_radar_jub0tConcat|jub0t/Concat]] · [link](https://github.com/jub0t/Concat)
 
 ## Liên quan
-- [[Radar — Công cụ Sáng tạo Đa phương tiện & Xử lý Hình ảnh - Video AI]]
-- [[Radar — Phần mềm Biên tập Video, Hình ảnh và Sáng tạo Đa phương tiện Cục bộ]]
+- [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]]
+- [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]]

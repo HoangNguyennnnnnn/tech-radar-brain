@@ -7659,3 +7659,5 @@ nối lại 0 · gỡ 1 link gãy/self
 
 ## [2026-12-02] lint | 502 trang
 orphan=0 broken=0 stale=221
+
+## [2026-12-03] query | LLM Wiki của Karpathy là gì

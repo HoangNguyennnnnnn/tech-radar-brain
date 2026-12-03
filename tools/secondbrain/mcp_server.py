@@ -17,7 +17,9 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import sys
+import threading
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -467,6 +469,9 @@ class MCPServer:
                 return MCPResponse(result={"tools": _tools_for(self.vault_path)}, id=request.id)
 
             if method == "tools/call":
+                # Đợi warm-up nền (nếu đang chạy) thay vì dựng cache SONG SONG 2 lần trên CPU.
+                # Giới hạn chờ < timeout client (~140s) để không treo vô hạn.
+                _WARM_DONE.wait(timeout=float(os.environ.get("SB_MCP_WARMUP_WAIT", "100")))
                 tool_name = params.get("name")
                 args = params.get("arguments", {})
                 result = self._dispatch(tool_name, args)
@@ -1223,7 +1228,40 @@ def main():
     if client:
         logger.info("MCP client: %s (LLM do host agent)", client)
     logger.info(f"Vault: {vault}")
+    _start_warmup(vault)
     MCPServer(vault).run()
+
+
+_WARM_DONE = threading.Event()
+_WARM_DONE.set()          # mặc định không chặn; _start_warmup clear() khi thật sự warm
+
+
+def _start_warmup(vault) -> None:
+    """Dựng cache truy hồi ở luồng nền NGAY khi server khởi động (SB_MCP_WARMUP=0 để tắt).
+
+    Trước: lần gọi tool ĐẦU phải tự embed ~2000 trang + đọc ~25k note thô → quá timeout client.
+    Giờ việc đó chạy trong lúc Claude Desktop còn đang mở; log ra stderr, KHÔNG đụng stdout."""
+    if os.environ.get("SB_MCP_WARMUP", "1").strip().lower() in ("0", "false", "off", "no"):
+        return
+    _WARM_DONE.clear()
+
+    def _run():
+        import time
+
+        t0 = time.time()
+        try:
+            from . import wiki
+            from .wiki import rawindex
+
+            rawindex.refresh(vault).close()
+            wiki.query_context(vault, "warm up cache", k=3)
+            logger.info("Warm-up xong sau %.1fs", time.time() - t0)
+        except Exception as e:  # noqa: BLE001 — warm-up hỏng không được làm sập server
+            logger.warning("Warm-up lỗi (bỏ qua): %s", e)
+        finally:
+            _WARM_DONE.set()
+
+    threading.Thread(target=_run, name="sb-warmup", daemon=True).start()
 
 
 if __name__ == "__main__":

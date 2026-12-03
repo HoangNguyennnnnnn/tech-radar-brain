@@ -5453,3 +5453,20 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1223 gray
 
 ## [2026-12-02] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-03] query | tin AI mới nhất
+
+## [2026-12-03] query | warm up cache
+
+## [2026-12-03] query | warm up cache
+
+## [2026-12-03] query | AI agent memory mới gần đây
+
+## [2026-12-03] query | bộ nhớ agent
+
+## [2026-12-03] query | thiết kế slide bố cục trình bày presentation
+
+## [2026-12-03] query | bản tin tổng hợp tuần này (2026-11-30 đến 2026-12-03) có gì mới
+
+## [2026-12-03] save | DSG (Decoupled Search Grounding) của DoorDash
+→ [[DSG (Decoupled Search Grounding) của DoorDash]] (created)

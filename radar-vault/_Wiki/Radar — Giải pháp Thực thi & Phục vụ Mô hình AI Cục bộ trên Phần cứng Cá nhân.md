@@ -39,6 +39,6 @@ source_count: 5
 - [[2026-11-01_radar_janhqjan|janhq/jan]] · [link](https://github.com/janhq/jan)
 
 ## Liên quan
-- [[Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI]]
-- [[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI]]
-- [[Radar — Hạ tầng AI & Tối ưu hóa hiệu năng]]
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]

@@ -43,7 +43,7 @@ source_count: 8
 
 ## Liên quan
 - [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]]
-- [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]]
+- [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]]
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game (chi tiết)]]
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
 - [[Radar — AI Tạo Nội dung và Thiết kế]]

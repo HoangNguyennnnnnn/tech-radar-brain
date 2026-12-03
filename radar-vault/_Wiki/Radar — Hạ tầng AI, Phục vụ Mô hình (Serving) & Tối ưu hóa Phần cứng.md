@@ -39,7 +39,7 @@ updated: '2026-11-21'
 - [[2026-09-09_radar_vllm-projectagentic-api|vllm-project/agentic-api]] · [link](https://github.com/vllm-project/agentic-api)
 
 ## Liên quan
-- [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
 - [[Radar — Hạ tầng AI, Runtime & Công cụ tối ưu hóa]]
 - [[Radar — Hạ tầng & Tối ưu hóa Hiệu năng LLM]]
 - [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]

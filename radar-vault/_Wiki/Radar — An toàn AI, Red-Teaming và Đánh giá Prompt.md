@@ -43,7 +43,7 @@ updated: '2026-11-23'
 - [[2026-10-07_radar_linshenkxprompt-optimizer|linshenkx/prompt-optimizer]] · [link](https://github.com/linshenkx/prompt-optimizer)
 
 ## Liên quan
-- [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
+- [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]
 - [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)]]
 - [[Radar — Bảo mật & Red Teaming]]
 - [[Radar — Bảo mật & Red Teaming (chi tiết)]]

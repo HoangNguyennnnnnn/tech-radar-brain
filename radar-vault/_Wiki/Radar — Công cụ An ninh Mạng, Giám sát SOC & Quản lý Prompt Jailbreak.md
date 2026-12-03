@@ -38,4 +38,4 @@ updated: '2026-11-30'
 ## Liên quan
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]
-- [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
+- [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]

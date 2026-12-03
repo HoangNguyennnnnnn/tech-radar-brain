@@ -1,26 +1,15 @@
 ---
 type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
-aliases:
-- Claude Code Game Studios
-- Huashu Design
-- FreeVideo
-- Agent Sprite Forge
-- Doop
-- Scenario MCP
-- Higgsfield AI
-updated: '2026-12-02'
+tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
+aliases: ["Claude Code Game Studios", "Huashu Design", "FreeVideo", "Agent Sprite Forge", "Doop", "Scenario MCP", "Higgsfield AI", "DaVinci Resolve MCP"]
+updated: 2026-12-03
 status: draft
 source_count: 8
 ---
 
 # Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game
 
-> 📈 Xu hướng · 8 nguồn · 🗓 🆕 Mới 2026-12-02
+> 📈 Xu hướng · 8 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -28,6 +17,11 @@ source_count: 8
 - Claude Code Game Studios tổ chức 49 agent chuyên biệt theo cấu trúc nhân sự studio game thực tế.
 - Huashu Design 3.0 và Doop mở rộng khả năng thiết kế giao diện HTML, slide, infographic và UI canvas trực tiếp qua MCP.
 - Phát sinh giải pháp tạo video, ảnh 2D sprite game local (FreeVideo, Agent Sprite Forge) và tích hợp công cụ chuyên nghiệp (Scenario, Higgsfield).
+- Huashu Design 3.0 chuyển câu lệnh văn bản thành bản thiết kế UI/App/PPTX/Infographic có thể chỉnh sửa.
+- FreeVideo chạy mô hình MiniMax H3 tạo video cục bộ chỉ với từ 8GB VRAM.
+- Agent Sprite Forge tự động sinh sprite sheet 2D và hoạt họa GIF/PNG từ một hình ảnh cố định.
+- Doop tạo canvas thiết kế thời gian thực (tương tự Paper.[[Radar — AI Tạo Nội dung và Thiết kế|design]]) hỗ trợ người và [[AI Agent]] làm việc chung qua MCP.
+- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game|Scenario Skills]] và [[Radar — Bộ Kỹ năng (Skills), Bộ nhớ chung & Quản lý Cổng API cho Đại lý AI|Higgsfield Skills]] mở rộng khả năng sinh tài nguyên 2D/3D, video quảng cáo và điều khiển phần mềm 3D cho các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]].
 
 ## Chi tiết
 
@@ -46,4 +40,6 @@ source_count: 8
 ## Liên quan
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]
 - [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]]
-- [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]]
+- [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]]
+- [[Radar — Công cụ AI tạo nội dung & Đồ họa]]
+- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]

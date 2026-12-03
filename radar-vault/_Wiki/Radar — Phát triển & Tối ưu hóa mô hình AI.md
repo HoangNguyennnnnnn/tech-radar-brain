@@ -39,7 +39,7 @@ updated: '2026-10-19'
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
 
 ## Liên quan
-- [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]
+- [[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]]
 - [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]
 - [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]
 - [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]

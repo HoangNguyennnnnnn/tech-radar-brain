@@ -1,27 +1,15 @@
 ---
-aliases:
-- billion-context
-- Repowise
-- Headroom
-- XERJ
-- Token Saving
-- dsh-context
-- Context Compression
-- DeepSeek Harness
-source_count: 5
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 type: note
-updated: '2026-10-24'
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["billion-context", "Repowise", "Headroom", "XERJ", "Token Saving", "dsh-context", "Context Compression", "DeepSeek Harness", "Token Savings"]
+updated: 2026-12-03
+status: draft
+source_count: 5
 ---
 
 # Tối ưu Context & Quản lý Mã nguồn Cho LLM
 
-> 🔬 Nghiên cứu · 5 nguồn · 🗓 🔄 Cập nhật 2026-10-24
+> 🔬 Nghiên cứu · 5 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -29,6 +17,11 @@ updated: '2026-10-24'
 - Công nghệ nén ngữ cảnh phân tầng cho phép duy trì các phiên làm việc kéo dài hàng tháng với lượng token tích lũy lên tới hàng tỷ mà không vượt quá giới hạn cửa sổ.
 - Các công cụ cắt giảm dữ liệu đầu vào (Tool outputs, RAG chunks, logs) trước khi gửi tới LLM giúp tiết kiệm từ 20% đến 95% số lượng token.
 - Trực quan hóa vòng đời context giúp lập trình viên hiểu rõ cách ngữ cảnh được tạo ra, nén và tiến hóa qua các Agent.
+- Xu hướng nén bối cảnh (context compression) và lập chỉ mục (indexing) giúp giảm chi phí token và kéo dài phiên làm việc của Agent.
+- billion-context cho phép duy trì phiên làm việc kéo dài hàng tháng, tiết kiệm 5 lần token chỉ với cửa sổ bối cảnh 100K.
+- Repowise lập chỉ mục codebase cục bộ một lần duy nhất, giúp agent giảm 31.6% lượng token đầu ra và giảm số lượng tool call từ 7.2 xuống 3.8.
+- Headroom đóng vai trò thư viện/proxy/MCP server giúp nén dữ liệu đầu vào (logs, RAG, JSON) trực tiếp trên máy người dùng, cắt giảm 20–95% token.
+- XERJ tự động lập chỉ mục codebase/PDF/logs để tra cứu tức thì, tiêu tốn ít hơn 40 lần token so với việc dùng grep và sed.
 
 ## Chi tiết
 

@@ -44,5 +44,5 @@ source_count: 7
 
 ## Liên quan
 - [[Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu]]
-- [[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở]]
+- [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]
 - [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]

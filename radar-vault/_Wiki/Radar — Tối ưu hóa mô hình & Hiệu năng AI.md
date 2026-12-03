@@ -38,7 +38,7 @@ updated: '2026-10-19'
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
-- [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]
+- [[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]
 - [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường]]

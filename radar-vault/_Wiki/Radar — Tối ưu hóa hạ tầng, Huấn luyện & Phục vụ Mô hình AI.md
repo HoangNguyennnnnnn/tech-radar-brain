@@ -47,7 +47,7 @@ updated: '2026-11-21'
 - [[2026-08-28_radar_pytorchpytorch|pytorch/pytorch]] · [link](https://github.com/pytorch/pytorch)
 
 ## Liên quan
-- [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Mô hình AI Siêu nhỏ]]
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]
 - [[Radar — Hạ tầng Phục vụ Suy luận AI (AI Inference Infrastructure)]]

@@ -41,7 +41,7 @@ updated: '2026-11-21'
 - [[2026-08-21_radar_modularmodular|modular/modular]] · [link](https://github.com/modular/modular)
 
 ## Liên quan
-- [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM (chi tiết)]]
 - [[Radar — Thư viện và Trình tăng tốc Học máy (chi tiết)]]
 - [[Radar — Thư viện và Trình tăng tốc Học máy]]

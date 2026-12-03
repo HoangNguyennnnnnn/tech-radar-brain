@@ -43,6 +43,6 @@ source_count: 5
 - [[Radar — Thư viện Đồ hoạ, Trực quan hoá Dữ liệu và Xử lý Ảnh]]
 - [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]
 - [[Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt]]
-- [[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở (chi tiết)]]
+- [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở (chi tiết)]]
 - [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu (chi tiết)]]
-- [[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở]]
+- [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]

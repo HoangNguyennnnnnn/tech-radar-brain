@@ -43,6 +43,6 @@ updated: '2026-12-01'
 - [[2026-10-28_radar_higgsfield-aiskills|higgsfield-ai/skills]] · [link](https://github.com/higgsfield-ai/skills)
 
 ## Liên quan
-- [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]]
+- [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]]
 - [[Radar — Công cụ AI tạo nội dung & Đồ họa (chi tiết)]]
 - [[Radar — Công cụ AI tạo nội dung & Đồ họa]]

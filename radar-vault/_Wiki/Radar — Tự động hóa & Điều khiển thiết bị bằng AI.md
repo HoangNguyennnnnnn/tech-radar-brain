@@ -46,5 +46,5 @@ source_count: 10
 ## Liên quan
 - [[Radar — Công cụ điều khiển phần cứng & Robot]]
 - [[Radar — Công cụ phát triển & Tự động hóa (DevTools)]]
-- [[Radar — Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents)]]
+- [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số]]

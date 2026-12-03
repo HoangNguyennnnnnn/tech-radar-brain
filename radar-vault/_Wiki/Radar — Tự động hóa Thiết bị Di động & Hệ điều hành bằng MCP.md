@@ -1,24 +1,15 @@
 ---
 type: note
-aliases:
-- Google ARTEMIS
-- phone-harness
-- Windows-MCP
-- MCP
-- Computer Use
-source_count: 3
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
+aliases: ["Google ARTEMIS", "phone-harness", "Windows-MCP", "MCP", "Computer Use", "ARTEMIS", "Phone Harness"]
+updated: 2026-12-03
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-updated: '2026-10-24'
+source_count: 3
 ---
 
 # Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP
 
-> 📄 Thông tin · 3 nguồn · 🗓 🆕 Mới 2026-10-19
+> 📄 Thông tin · 3 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -26,6 +17,11 @@ updated: '2026-10-24'
 - Google ARTEMIS đạt tỷ lệ hoàn thành nhiệm vụ trên 99% trên bộ kiểm thử AndroidWorld Benchmark bằng lệnh ngôn ngữ tự nhiên.
 - phone-harness kết nối Claude Code hoặc Codex trực tiếp với điện thoại thực tế (iPhone qua iPhone Mirroring, Android qua ADB).
 - Windows-MCP đóng vai trò máy chủ MCP cho phép các LLM thực hiện thao tác chuột, bàn phím và điều khiển ứng dụng Windows.
+- Google ra mắt ARTEMIS, công cụ tự động hóa Android đạt tỷ lệ thành công 99%+ trên benchmark AndroidWorld.
+- Phone Harness cho phép các [[AI Agent]] (Claude Code, Codex) điều khiển trực tiếp điện thoại iOS và Android thực tế mà không cần jailbreak hay Xcode.
+- Windows-MCP vượt mốc 2 triệu người dùng trên Claude Desktop Extensions, cho phép LLM tương tác trực tiếp với giao diện Windows.
+- Tích hợp giao thức Model Context Protocol (MCP) giúp kết nối liền mạch giữa môi trường lập trình (IDE) và các thiết bị phần cứng.
+- Vòng lặp phản hồi quan sát - hành động được tối ưu với tốc độ phản hồi từ 3-5 giây mỗi bước xử lý.
 
 ## Chi tiết
 
@@ -38,7 +34,7 @@ updated: '2026-10-24'
 
 ## Liên quan
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]
-- [[Radar — Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents)]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị]]
 - [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP (chi tiết)]]
 - [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP]]
+- [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI]]

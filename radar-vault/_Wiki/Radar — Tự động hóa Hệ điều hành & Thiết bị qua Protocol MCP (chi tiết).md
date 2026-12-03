@@ -28,5 +28,5 @@ updated: '2026-10-20'
 - [[2026-10-10_radar_CursorTouchWindows-MCP|CursorTouch/Windows-MCP]] · [link](https://github.com/CursorTouch/Windows-MCP)
 
 ## Liên quan
-- [[Radar — Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents)]]
+- [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]

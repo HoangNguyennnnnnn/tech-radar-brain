@@ -1,24 +1,15 @@
 ---
 type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
-aliases:
-- BitNet
-- Hy-MT2
-- Mimi
-- Quantization
-- Translation Model
-updated: '2026-10-21'
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["BitNet", "Hy-MT2", "Mimi", "Quantization", "Translation Model", "1-bit LLM"]
+updated: 2026-12-03
 status: draft
 source_count: 3
 ---
 
 # Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ
 
-> 🔬 Nghiên cứu · 3 nguồn · 🗓 🆕 Mới 2026-10-20
+> 🔬 Nghiên cứu · 3 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -26,6 +17,10 @@ source_count: 3
 - Tencent công bố họ mô hình dịch thuật Hy-MT2 (1.8B, 7B, 30B MoE), hỗ trợ 33 ngôn ngữ với kỹ thuật lượng hóa AngelSlim 1.25-bit.
 - Mimi cung cấp công cụ dịch phụ đề thời gian thực từ âm thanh máy tính hoặc micro trên macOS, Windows và Linux.
 - Bộ công cụ bitnet.cpp tích hợp VibeASR.cpp giúp nhận dạng giọng nói đa ngôn ngữ thời gian thực trên chip x86 và ARM.
+- Các kỹ thuật lượng hóa (Quantization) siêu nhỏ giúp đưa mô hình ngôn ngữ lớn và mô hình dịch thuật lên phần cứng thiết bị cuối.
+- Microsoft BitNet ra mắt bộ suy luận mô hình 1-bit, bao gồm mô hình embedding BitNet 0.6B/270M tăng tốc suy luận từ 1.32x–2.28x trên CPU.
+- [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] công bố dòng mô hình dịch thuật Hy-MT2 (1.8B, 7B, 30B-A3B) cùng công nghệ lượng hóa cực hạn AngelSlim 1.25-bit đưa mô hình 1.8B xuống còn 440 MB.
+- Mimi là ứng dụng hiển thị phụ đề dịch thuật thời gian thực từ âm thanh hệ thống hoặc micro trên máy tính.
 
 ## Chi tiết
 
@@ -40,4 +35,5 @@ source_count: 3
 - [[Radar — AI tạo sinh & Công cụ nội dung cục bộ]]
 - [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa (chi tiết)]]
 - [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]
-- [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]
+- [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI]]

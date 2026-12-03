@@ -5470,3 +5470,84 @@ orphan=0 broken=0 stale=0
 
 ## [2026-12-03] save | DSG (Decoupled Search Grounding) của DoorDash
 → [[DSG (Decoupled Search Grounding) của DoorDash]] (created)
+
+## [2026-12-03] radar | 0 note
+→ LLM tạm lỗi, giữ note cũ
+
+## [2026-12-03] radar | merge
+[[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]] ← [[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]] ← Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở · auto · chung 9 nguồn (Jaccard 1.00)
+
+## [2026-12-03] radar | merge
+[[Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI]] ← [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI]] ← Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API · auto · chung 6 nguồn (Jaccard 1.00)
+
+## [2026-12-03] radar | merge
+[[Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI]] ← [[Radar — Công cụ phát triển & Tối ưu hóa AI]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI]] ← Radar — Công cụ phát triển & Tối ưu hóa AI · auto · chung 5 nguồn (Jaccard 1.00)
+
+## [2026-12-03] radar | merge
+[[Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI]] ← [[Radar — Hạ tầng AI & Tối ưu hóa hiệu năng]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI]] ← Radar — Hạ tầng AI & Tối ưu hóa hiệu năng · auto · chung 5 nguồn (Jaccard 1.00)
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI]] ← [[Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI]] ← Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI · auto · chung 5 nguồn (Jaccard 1.00)
+
+## [2026-12-03] radar | merge
+[[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]] ← [[Radar — Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents)]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]] ← Radar — Trợ lý AI tự động hoá thiết bị & Hệ điều hành (Computer & Mobile Use Agents) · auto · chung 3 nguồn (Jaccard 1.00)
+
+## [2026-12-03] radar | merge
+[[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]] ← [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]] ← Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá · auto · chung 3 nguồn (Jaccard 1.00)
+
+## [2026-12-03] radar | merge
+[[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]] ← [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]] ← Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game · auto · chung 7 nguồn (Jaccard 0.88)
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] ← [[Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] ← Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI · auto · chung 6 nguồn (Jaccard 0.86)
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]] ← [[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]] ← Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI · auto · chung 5 nguồn (Jaccard 0.83)
+
+## [2026-12-03] radar | merge
+[[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]] ← [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]] ← Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý · auto · chung 5 nguồn (Jaccard 0.83)
+
+## [2026-12-03] radar | merge
+[[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM]] ← [[Radar — Tối ưu hóa Context & Bộ nhớ Cho Coding Agent]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM]] ← Radar — Tối ưu hóa Context & Bộ nhớ Cho Coding Agent · auto · chung 4 nguồn (Jaccard 0.80)
+
+## [2026-12-03] radar | merge
+[[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]] ← [[Radar — Kiến Trúc GraphRAG, Quản Lý Tri Thức & Phân Tích Dữ Liệu]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]] ← Radar — Kiến Trúc GraphRAG, Quản Lý Tri Thức & Phân Tích Dữ Liệu · auto · chung 4 nguồn (Jaccard 0.80)

@@ -42,6 +42,6 @@ source_count: 8
 - [[2026-11-01_radar_togg53192-cmdjailbreaks|togg53192-cmd/jailbreaks]] · [link](https://github.com/togg53192-cmd/jailbreaks)
 
 ## Liên quan
-- [[Radar — Hạ tầng AI & Tối ưu hóa hiệu năng]]
-- [[Radar — Công cụ phát triển & Tối ưu hóa AI (chi tiết)]]
-- [[Radar — Công cụ phát triển & Tối ưu hóa AI]]
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI (chi tiết)]]
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]

@@ -1,26 +1,15 @@
 ---
-aliases:
-- App Store Compliance
-- AiSOC
-- Claude-BugHunter
-- Jailbreaks
-- AIVPN
-- honk
-- Cybersecurity
-source_count: 6
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 type: note
-updated: '2026-12-02'
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
+aliases: ["App Store Compliance", "AiSOC", "Claude-BugHunter", "Jailbreaks", "AIVPN", "honk", "Cybersecurity", "Jailbreak Prompts"]
+updated: 2026-12-03
+status: draft
+source_count: 6
 ---
 
 # An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng
 
-> ⚠️ Vấn đề · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-02
+> ⚠️ Vấn đề · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -29,6 +18,10 @@ updated: '2026-12-02'
 - AiSOC ra mắt nền tảng SOC mã nguồn mở với khả năng truy vết logic suy luận của AI Agent theo chuẩn MITRE ATT&CK.
 - Bộ sưu tập Jailbreaks tổng hợp các Prompt hệ thống và kỹ thuật can thiệp chính sách mô hình AI.
 - [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|App Store Compliance Playbook]] giúp tự động hóa việc rà soát ứng dụng mobile tránh bị Apple/Google từ chối.
+- Bộ công cụ bảo mật chuyên dụng biến AI đại lý thành chuyên gia kiểm thử xâm nhập (red-team) và săn lỗi nhận thưởng.
+- Xây dựng trung tâm vận hành an ninh mạng (SOC) mã nguồn mở hoàn toàn dựa trên đại lý AI với nhật ký quyết định có thể xem lại.
+- Tổng hợp 32 kịch bản [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|prompt injection]] và jailbreak trên 26+ dòng mô hình AI nhằm phục vụ [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]].
+- Cung cấp sổ tay và công cụ tự động quét 117 nguyên nhân từ chối ứng dụng trên App Store / [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|Google Play]] và kiểm tra 95 quy định pháp lý.
 
 ## Chi tiết
 
@@ -46,3 +39,7 @@ updated: '2026-12-02'
 - [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI]]
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak (chi tiết)]]
 - [[Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak (chi tiết)]]
+- [[Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak]]
+- [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
+- [[Radar — An ninh, Kiểm thử và Đánh giá AI]]
+- [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]

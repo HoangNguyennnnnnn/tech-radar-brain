@@ -24,7 +24,7 @@ updated: '2026-10-18'
 ## Điểm chính
 
 - Các bộ công cụ (Agent Skills) giúp AI hiểu sâu về codebase và tài liệu dự án cụ thể.
-- Kỹ thuật nén ngữ cảnh ([[Radar — Tối ưu hóa Context & Bộ nhớ Cho Coding Agent|context compression]]) giúp giảm đáng kể lượng token tiêu thụ mà không mất thông tin.
+- Kỹ thuật nén ngữ cảnh ([[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM|context compression]]) giúp giảm đáng kể lượng token tiêu thụ mà không mất thông tin.
 - Các công cụ quản lý bộ nhớ dài hạn (long-term memory) cho phép AI duy trì ngữ cảnh qua nhiều phiên làm việc.
 - Xu hướng sử dụng CLI để tích hợp AI vào quy trình làm việc thay vì phụ thuộc vào giao diện web.
 

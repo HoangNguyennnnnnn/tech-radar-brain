@@ -47,8 +47,8 @@ updated: 2026-12-02
 - [[Radar — Khung tác vụ và điều phối đa AI Agent]] — 7 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Thư viện Đồ hoạ, Trực quan hoá Dữ liệu và Xử lý Ảnh]] — 7 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &]] — 8 nguồn · 2 ngày trước · *xu hướng*
-- [[Radar — Thư viện đồ họa, xử lý đa phương tiện và dựng hình mã nguồn mở]] — 9 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]] — 7 nguồn · 1 ngày trước · *xu hướng*
+- [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]] — 9 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]] — 7 nguồn · 1 ngày trước · *xu hướng*
 - [[Radar — An ninh mạng và Kiểm thử Bảo mật]] — 6 nguồn · -1 ngày trước · *thông tin*
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]] — 11 nguồn · 8 ngày trước · *xu hướng*
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]] — 7 nguồn · 2 ngày trước · *thông tin*
@@ -62,7 +62,7 @@ updated: 2026-12-02
 - [[Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted]] — 7 nguồn · 3 ngày trước · *thông tin*
 - [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]] — 7 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]] — 6 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Tối ưu hoá Huấn luyện, Phục vụ Mô hình và Cổng Gateway AI]] — 6 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] — 6 nguồn · 2 ngày trước · *thông tin*
 - [[Radar — Ứng dụng Tự động hóa Tác vụ & Trợ lý AI Chuyên biệt]] — 6 nguồn · 2 ngày trước · *xu hướng*
 - [[Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức]] — 11 nguồn · 11 ngày trước · *thông tin*
 - [[Radar — Hạ tầng Phục vụ (Serving) và Huấn luyện mô hình AI]] — 5 nguồn · mới hôm nay · *thông tin*
@@ -70,20 +70,20 @@ updated: 2026-12-02
 - [[Radar — Công cụ điều khiển phần cứng & Robot]] — 6 nguồn · 3 ngày trước · *thông tin*
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]] — 6 nguồn · 3 ngày trước · *thông tin*
 - [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]] — 6 nguồn · 3 ngày trước · *nghiên cứu*
-- [[Radar — Công cụ phát triển & Tối ưu hóa AI]] — 5 nguồn · 1 ngày trước · *nghiên cứu*
-- [[Radar — Hạ tầng AI & Tối ưu hóa hiệu năng]] — 5 nguồn · 1 ngày trước · *thông tin*
-- [[Radar — Hạ tầng huấn luyện, phục vụ mô hình cục bộ và cổng điều hướng AI API]] — 6 nguồn · 4 ngày trước · *thông tin*
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]] — 5 nguồn · 1 ngày trước · *nghiên cứu*
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]] — 5 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] — 6 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — Ứng dụng AI cục bộ, cổng kết nối và công cụ bảo mật thông tin]] — 6 nguồn · 4 ngày trước · *thông tin*
-- [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]] — 5 nguồn · 2 ngày trước · *vấn đề*
+- [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]] — 5 nguồn · 2 ngày trước · *vấn đề*
 - [[Radar — Giải pháp Thực thi & Phục vụ Mô hình AI Cục bộ trên Phần cứng Cá nhân]] — 5 nguồn · 2 ngày trước · *thông tin*
 - [[Radar — Hạ tầng Mạng, Tiện ích Hệ thống & Proxy Cục bộ]] — 5 nguồn · 2 ngày trước · *thông tin*
-- [[Radar — Hạ tầng đào tạo, phục vụ và tối ưu hóa mô hình AI]] — 5 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]] — 5 nguồn · 2 ngày trước · *thông tin*
 - [[Radar — Khung phát triển, Đánh giá & Kỹ năng AI phục vụ Lập trình viên]] — 5 nguồn · 2 ngày trước · *thông tin*
 - [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ]] — 5 nguồn · 2 ngày trước · *thông tin*
 - [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]] — 8 nguồn · 9 ngày trước · *xu hướng*
 - [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]] — 4 nguồn · -1 ngày trước · *xu hướng*
 - [[Radar — Các công cụ tiện ích và Bảo mật]] — 5 nguồn · 3 ngày trước · *thông tin*
-- [[Radar — Khung Huấn luyện, Tối ưu hóa Inference & Hạ tầng AI]] — 5 nguồn · 3 ngày trước · *nghiên cứu*
+- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]] — 5 nguồn · 3 ngày trước · *nghiên cứu*
 - [[Radar — AI Tạo Nội dung và Thiết kế]] — 6 nguồn · 6 ngày trước · *xu hướng*
 - [[Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu]] — 5 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]] — 5 nguồn · 4 ngày trước · *thông tin*
@@ -120,11 +120,11 @@ updated: 2026-12-02
 
 - [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]] — *xu hướng*
 - [[Radar — AI Tạo Nội dung và Thiết kế]] — *xu hướng*
-- [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]] — *xu hướng*
+- [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]] — *xu hướng*
 - [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]] — *xu hướng*
 - [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]] — *vấn đề*
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] — *vấn đề*
-- [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]] — *vấn đề*
+- [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]] — *vấn đề*
 - [[Radar — An ninh, Kiểm thử và Đánh giá AI]] — *vấn đề*
 - [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]] — *vấn đề*
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích]] — *vấn đề*

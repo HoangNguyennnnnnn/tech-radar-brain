@@ -38,7 +38,7 @@ updated: '2026-10-20'
 
 ## Liên quan
 - [[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]]
-- [[Radar — Công nghệ Mô hình AI, Quantization & Dịch thuật Đột phá]]
+- [[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]
 - [[Radar — Tối ưu hóa mô hình & Hiệu năng AI (chi tiết)]]

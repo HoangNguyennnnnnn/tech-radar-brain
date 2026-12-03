@@ -42,6 +42,6 @@ updated: '2026-11-23'
 - [[2026-10-02_radar_MafifriziARES|Mafifrizi/ARES]] · [link](https://github.com/Mafifrizi/ARES)
 
 ## Liên quan
-- [[Radar — An ninh mạng, Red Teaming, Bảo mật AI & Tuân thủ Pháp lý]]
+- [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]
 - [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]
 - [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation) (chi tiết)]]

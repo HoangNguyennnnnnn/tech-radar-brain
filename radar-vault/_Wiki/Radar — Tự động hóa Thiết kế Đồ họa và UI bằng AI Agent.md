@@ -39,7 +39,7 @@ updated: '2026-12-02'
 
 ## Liên quan
 - [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]]
-- [[Radar — AI trong thiết kế đồ họa, tạo tài nguyên đa phương tiện và game]]
+- [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]]
 - [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]]
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
 - [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]

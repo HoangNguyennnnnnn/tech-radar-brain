@@ -957,6 +957,29 @@ def wiki_search(
     console.print(tbl)
 
 
+@wiki_app.command("warm")
+def wiki_warm() -> None:
+    """Dựng sẵn cache (vector trang wiki, chỉ mục note thô, BM25 nguồn) để MCP trả lời nhanh.
+
+    Chạy sau `git pull` (hook `.githooks/post-merge` tự gọi). Lần đầu trên vault lớn mất vài phút
+    (embed toàn bộ trang bằng CPU); các lần sau chỉ embed trang mới/đổi."""
+    import time
+
+    from . import wiki
+    from .wiki import rawindex
+
+    vault = get_settings().vault_path
+    t0 = time.time()
+    try:
+        rawindex.refresh(vault).close()
+    except Exception as e:  # noqa: BLE001
+        console.print(f"[yellow]raw index: {e}[/]")
+    t1 = time.time()
+    wiki.query_context(vault, "warm up cache", k=3)
+    t2 = time.time()
+    console.print(f"[green]✓ Cache sẵn sàng[/] {vault} — raw index {t1 - t0:.1f}s · search {t2 - t1:.1f}s")
+
+
 @wiki_app.command("dedupe")
 def wiki_dedupe(
     threshold: float = typer.Option(0.92, "--threshold", help="Ngưỡng cosine coi là trùng nghĩa"),

@@ -221,6 +221,11 @@ _SRC_PATH_CACHE: dict[tuple[str, str], Path | None] = {}
 _SRC_PREP_CACHE: dict[tuple, tuple[list[str], dict, list[str]]] = {}
 
 
+def _env_on(name: str) -> bool:
+    """Env cờ bật/tắt: rỗng/0/false/off/no = TẮT (trước `SB_RERANKER=0` vẫn bị coi là BẬT)."""
+    return os.environ.get(name, "").strip().lower() not in ("", "0", "false", "off", "no")
+
+
 def _source_corpus(
     vault: str | Path, slugs: tuple[str, ...]
 ) -> tuple[list[str], dict, list[str]]:
@@ -393,6 +398,30 @@ def _ppr(adj: dict[str, set[str]], seeds: dict[str, float], *,
     return rank
 
 
+def _adaptive_select(order, evidence, k, *, keep, similar=None, ratio=0.5, dup=0.95):
+    """Chọn hit kiểu TASTE (arXiv 2611.35454) bản KHÔNG huấn luyện: duyệt theo thứ hạng `order`,
+
+    - bỏ ứng viên không có bằng chứng (`keep` sai) — không còn ai → trả RỖNG (câu không có đáp án),
+    - DỪNG khi bằng chứng < `ratio` × bằng chứng của hit đầu (đủ rồi, phần đuôi là nhiễu),
+    - BỎ ứng viên gần-trùng (`similar` ≥ `dup`) với trang đã chọn → mỗi hit thêm thông tin mới,
+    - tối đa `k`. Hàm thuần (không I/O) để test được độc lập."""
+    picked: list[int] = []
+    top = None
+    for i in order:
+        if len(picked) >= k:
+            break
+        if not keep(i):
+            continue
+        if top is None:
+            top = evidence[i]
+        elif evidence[i] < ratio * top:
+            break
+        if similar is not None and any(similar(i, j) >= dup for j in picked):
+            continue
+        picked.append(i)
+    return picked
+
+
 def search(
     vault: str | Path,
     query: str,
@@ -405,6 +434,7 @@ def search(
     graph_boost: bool = True,
     graph_weight: float = 0.15,
     rerank: bool = False,
+    adaptive: bool | None = None,
 ) -> list[SearchHit]:
     """Hybrid BM25 + cosine trên trang wiki, + thưởng KHỚP-TIÊU-ĐỀ và prior RECENCY nhẹ.
 
@@ -426,6 +456,7 @@ def search(
     bm25 = _bm25_scores(docs, q_terms, prep=wprep)
 
     cos = [0.0] * n
+    unit_vecs = None                                     # vector trang đã chuẩn hoá (cho lọc trùng)
     if use_vector:
         try:
             import numpy as np
@@ -438,6 +469,7 @@ def search(
             pm /= np.linalg.norm(pm, axis=1, keepdims=True) + 1e-12
             qa = np.asarray(qv, dtype=np.float32)
             cos = (pm @ (qa / (np.linalg.norm(qa) + 1e-12))).tolist()
+            unit_vecs = pm
         except Exception:  # noqa: BLE001 — offline / no model → BM25-only
             cos = [0.0] * n
 
@@ -472,7 +504,7 @@ def search(
     # Reranker cross-encoder OPT-IN (tham số `rerank=True` từ web UI, hoặc env SB_RERANKER=1/=tên
     # model): re-score top-20 hybrid bằng CE rồi xếp lại TRONG cửa sổ đó — trả giá chỉ lúc query
     # (~giây CPU). Guard 0-khớp-chữ giữ nguyên; offline/thiếu model CE → giữ nguyên thứ tự hybrid.
-    if rerank or os.environ.get("SB_RERANKER"):
+    if rerank or _env_on("SB_RERANKER"):
         order = sorted(range(n), key=base.__getitem__, reverse=True)
         top = [i for i in order[:20] if bm25[i] > 0 or cos[i] > 0 or sb[i] > 0]
         if top:
@@ -488,7 +520,23 @@ def search(
             except Exception:  # noqa: BLE001
                 pass
 
-    ranked = sorted(range(n), key=base.__getitem__, reverse=True)[:k]
+    if adaptive is None:
+        adaptive = _env_on("SB_ADAPTIVE_K")
+    if adaptive:
+        # TASTE-lite: k thành TRẦN, không phải số cố định — dừng khi bằng chứng yếu hẳn so với hit
+        # đầu, bỏ trang gần-trùng nội dung với trang đã chọn (thêm nó không thêm bằng chứng).
+        order = sorted(range(n), key=base.__getitem__, reverse=True)
+        evidence = [0.5 * cn[i] + 0.5 * bn[i] + source_weight * sb[i] for i in range(n)]
+        ranked = _adaptive_select(
+            order, evidence, k,
+            keep=lambda i: bm25[i] > 0 or cos[i] > 0 or sb[i] > 0,
+            similar=(None if unit_vecs is None
+                     else lambda a, b: float(unit_vecs[a] @ unit_vecs[b])),
+            ratio=float(os.environ.get("SB_ADAPTIVE_RATIO", "0.5")),
+            dup=float(os.environ.get("SB_ADAPTIVE_DUP", "0.95")),
+        )
+    else:
+        ranked = sorted(range(n), key=base.__getitem__, reverse=True)[:k]
     hits: list[SearchHit] = []
     for i in ranked:
         if bm25[i] == 0 and cos[i] == 0 and sb[i] == 0:

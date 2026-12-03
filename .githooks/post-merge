@@ -1,0 +1,21 @@
+#!/bin/sh
+# Second Brain — post-merge: sau `git pull`, dựng sẵn cache truy hồi ở NỀN để MCP trả lời nhanh
+# (embed trang wiki mới, cập nhật chỉ mục note thô). Không chặn git; log ở /tmp/sb-warm.log.
+# Cài (1 lần/clone):  git config core.hooksPath .githooks
+# Tắt: SB_POST_MERGE_WARM=0 git pull
+[ "${SB_POST_MERGE_WARM:-1}" = "0" ] && exit 0
+root=$(git rev-parse --show-toplevel)
+if [ -x "$root/.venv/bin/sb" ]; then
+  sb="$root/.venv/bin/sb"
+else
+  sb="uv run --no-sync --directory $root sb"
+fi
+(
+  cd "$root" || exit 0
+  $sb wiki index >/dev/null 2>&1
+  SB_VAULT_PATH=radar-vault $sb wiki index >/dev/null 2>&1
+  for v in vault radar-vault; do
+    [ -d "$root/$v" ] && SB_VAULT_PATH="$v" $sb wiki warm
+  done
+) >/tmp/sb-warm.log 2>&1 &
+exit 0

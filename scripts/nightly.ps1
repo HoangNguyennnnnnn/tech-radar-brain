@@ -35,8 +35,12 @@ Step "radar crawl"       { & $uv run --extra ai sb radar crawl --days 7 --enrich
 if ($radarPaused) {
   "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') | radar TẠM DỪNG → bỏ notes + concepts (tiết kiệm token)" | Tee-Object -FilePath $log -Append
 } else {
-  Step "radar notes"       { & $uv run --extra ai sb radar notes }
+  # Hàng đợi: CHỈ tin chưa tổng hợp (14 ngày), xen kẽ nguồn — không gom lại tin cũ (radar/queue.py)
+  Step "radar notes"       { & $uv run --extra ai sb radar notes --limit 240 --max-age 14 }
   Step "radar prune-links" { & $uv run --extra ai sb radar prune-links --apply }
+  # Nhãn ⚠️ cũ → LLM phán lại (≤30/đêm, idempotent); trùng chủ đề CHUNG NGUỒN → gộp (0 LLM khi chắc)
+  Step "radar rekind"      { & $uv run --extra ai sb radar rekind --apply --limit 30 }
+  Step "radar dedupe nguồn" { & $uv run --extra ai sb radar dedupe --sources --apply --limit 20 }
   # Chống TRÙNG chủ đề: cosine đề cử → LLM phán CÙNG/KHÁC → gộp zero-loss cặp CÙNG (log từng cặp)
   Step "radar dedupe"      { & $uv run --extra ai sb radar dedupe --judge --apply --threshold 0.88 --limit 30 }
   # 2) TỰ XÂY khái niệm: concept nổi trong radar CHƯA có trang → vault cá nhân (full) + stub radar
@@ -47,6 +51,8 @@ if ($radarPaused) {
 }
 # Tự dọn (0 LLM, idempotent): stub khái niệm đồng bộ summary/alias/deep-link + danh mục khái niệm
 Step "radar repair"      { & $uv run --extra ai sb wiki repair --apply }
+# Sức khoẻ radar (0 LLM): 4 bất biến → docs/radar-health.md
+Step "radar health"      { & $uv run --extra ai sb radar health --out docs/radar-health.md }
 
 # 3) Dreaming trên vault cá nhân (weak-tie + nguồn quên) + DỌN link gãy (ingest hay đẻ dangling)
 $env:SB_VAULT_PATH = $vault

@@ -10,6 +10,9 @@
 
 # Nhật ký wiki (append-only) — auto-gộp 2 phía khi merge/rebase, 0 conflict.
 **/_Wiki/_meta/log.md merge=union
+# Sổ hàng đợi tổng hợp radar (append-only: tin LLM bỏ sót / đã làm note thô) — cùng lý do.
+**/_Wiki/_meta/radar_queue.tsv merge=union
+**/_Wiki/_meta/radar_dedupe.tsv merge=union
 
 # Git hook (sh) BẮT BUỘC LF: CRLF → shebang '/bin/sh\r' hỏng ('bad interpreter: /bin/sh^M')
 # trên git-for-windows. eol=lf giữ LF khi checkout dù core.autocrlf=true.

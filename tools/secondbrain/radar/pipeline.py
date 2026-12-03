@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import date
 from pathlib import Path
 
-from .feeds import _recent_radar_records, logger
+from .feeds import logger
 from .links import _relink_inline_sources, backfill_aliases, relink_pages
 from .notes import (
     _DETAIL_SUFFIX,
@@ -17,33 +17,41 @@ from .notes import (
     _upsert_summary_note,
     _write_detail_note,
 )
+from .queue import log_slugs, queue_records
 from .topics import _existing_summary_index, _match_existing_topic
 from .trends import _build_trending_topics
 
 
 def synthesize_notes(
-    vault: str | Path, *, limit: int = 40, analyze: bool = True, link: bool = True,
-    decay_days: int = 21, archive_days: int = 60, batch_size: int = 60,
+    vault: str | Path, *, limit: int = 120, analyze: bool = True, link: bool = True,
+    decay_days: int = 21, archive_days: int = 60, batch_size: int = 60, max_age_days: int = 14,
 ) -> dict:
-    """Đọc tin radar gần đây → AI GOM thành topic note (CHỈ thông tin, không ý tưởng KD).
+    """Lấy tin CHƯA tổng hợp từ hàng đợi → AI GOM thành topic note (CHỈ thông tin, không ý tưởng).
 
     HAI LỚP mỗi chủ đề: note TÓM TẮT 'Radar — X' (chắt lọc Điểm chính) link sang note CHI TIẾT
     'Radar — X (chi tiết)' (bản tổng hợp đầy đủ). Cả hai do AI quản lý trong _Wiki.
-    Phân tích theo LÔ ``batch_size`` tin/lần gọi (tránh 1 prompt quá lớn rớt mạng) → phủ HẾT tin;
-    chủ đề trùng giữa các lô được UPSERT gộp lại; chủ đề tái xuất CẬP NHẬT thay vì tạo trùng.
+    Hàng đợi (`radar.queue.queue_records`): tin đã có trang trích / đã ghi sổ KHÔNG bao giờ gom lại;
+    tin chưa xử lý trong ``max_age_days`` ngày, mới trước, xen kẽ nguồn; tối đa ``limit`` tin/lượt
+    (≤0 = hết). Phân tích theo LÔ ``batch_size`` tin/lần gọi. Tin LLM bỏ sót (không thuộc chủ đề
+    nào) → ghi sổ 'unassigned' (không hỏi lại mãi). Lô lỗi → tin giữ nguyên trong hàng đợi.
     ``decay_days`` chủ đề nguội rơi khỏi 'Bảng tin nổi cộm'; ``archive_days`` quá lâu → archived.
-    Offline/quota → fallback note thô 1 tin (giữ thông tin).
     """
     from .. import capture, wiki
 
-    recs = _recent_radar_records(vault, limit)
-    if not recs:
-        return {"error": "chưa có tin radar — chạy `sb radar crawl` trước"}
+    recs, qstats = queue_records(vault, limit=limit, max_age_days=max_age_days)
     today = date.today().isoformat()
     wdir = wiki.wiki_dir(vault)
     wdir.mkdir(parents=True, exist_ok=True)
+    if not recs:
+        # Không còn tin mới chưa xử lý: KHÔNG gọi LLM, chỉ cho decay/bảng nổi cộm chạy tiếp (0 LLM).
+        archived = _archive_cold_topics(vault, today, archive_days=archive_days)
+        _build_trending_topics(vault, today, decay_days=decay_days)
+        wiki.log_event(vault, "radar", "0 note", f"→ hàng đợi trống · {archived} archived")
+        return {"notes": 0, "mode": "idle", "updated": 0, "archived": archived, "linked": 0,
+                "wikilinks": 0, "titles": [], "queue": qstats, "assigned": 0, "unassigned": 0}
     created: list[str] = []
     updated = archived = 0
+    assigned_total = unassigned_total = 0
     mode = "raw"
     if analyze:
         from .. import llm
@@ -63,6 +71,14 @@ def synthesize_notes(
             except Exception as e:  # noqa: BLE001 — lô lỗi không chặn lô khác
                 logger.warning(f"radar notes: lô {start // max(batch_size, 1)} lỗi ({e})")
                 continue
+            if not clusters:      # LLM trả rác → coi như lô lỗi: tin GIỮ trong hàng đợi, thử lại
+                logger.warning(f"radar notes: lô {start // max(batch_size, 1)} không ra chủ đề nào")
+                continue
+            in_topic = {a for c in clusters for a in c["articles"]}
+            left = [batch[i]["file"] for i in range(len(batch)) if i + 1 not in in_topic]
+            assigned_total += len(batch) - len(left)
+            # Tin LLM bỏ sót → ghi sổ (không đưa lại mãi, vẫn thấy trong `radar health`).
+            unassigned_total += log_slugs(vault, left, "unassigned", today)
             for c in clusters:
                 canon = _match_existing_topic(c["title"], c.get("points"), existing_index,
                                               register=True)
@@ -71,7 +87,8 @@ def synthesize_notes(
                 # Chuẩn hoá link LLM tự bịa ([[Tin N]]/[[arXiv:ID]]) → [[raw-slug]] NGAY khi sinh
                 c = {**c,
                      "points": _relink_inline_sources(c.get("points"), batch=batch),
-                     "detail": _relink_inline_sources(c.get("detail"), batch=batch)}
+                     "detail": _relink_inline_sources(c.get("detail"), batch=batch),
+                     "problem": _relink_inline_sources(c.get("problem"), batch=batch)}
                 # canonical_title: ngăn case-collision (LLM tạo 'Radar — X' rồi 'Radar — x')
                 stem = wiki.canonical_title(vault, wiki.safe_title(f"Radar — {c['title']}"))
                 srcs = [batch[i - 1] for i in c["articles"]]
@@ -97,17 +114,21 @@ def synthesize_notes(
             stem = wiki.safe_title(f"Radar — {capture._slugify(r['title'], 50)}")
             (wdir / f"{stem}.md").write_text(_render_raw_note(r, today), "utf-8")
             created.append(stem)
+        log_slugs(vault, [r["file"] for r in recs], "raw", today)   # không đưa lại vào hàng đợi
     else:                                     # analyze=True nhưng LLM lỗi toàn bộ lô (vd 503)
         logger.warning("radar notes: mọi lô LLM lỗi → GIỮ topic note cũ, không tạo note thô")
         wiki.log_event(vault, "radar", "0 note", "→ LLM tạm lỗi, giữ note cũ")
         return {
-            "error": "LLM tạm lỗi (vd 503 quá tải) — giữ note cũ, thử lại sau",
+            "error": "LLM tạm lỗi (vd 503 quá tải) — giữ note cũ, tin vẫn chờ trong hàng đợi",
             "mode": "raw", "notes": 0, "updated": 0, "archived": 0, "linked": 0, "titles": [],
+            "queue": qstats,
         }
     wiki.rebuild_index(vault)
     wiki.log_event(
         vault, "radar", f"{len(created)} note",
-        f"→ mode={mode} · {updated} cập nhật · {archived} archived",
+        f"→ mode={mode} · {updated} cập nhật · {archived} archived · hàng đợi: "
+        f"{len(recs)} tin ({assigned_total} vào chủ đề, {unassigned_total} bỏ sót) · "
+        f"còn chờ {qstats.get('pending_after', 0)}",
     )
     linked = 0
     if link and mode == "llm":                # nối topic note tương tự (cosine); offline → bỏ
@@ -130,4 +151,5 @@ def synthesize_notes(
     return {
         "notes": len(created), "mode": mode, "updated": updated, "archived": archived,
         "linked": linked, "wikilinks": wikilinks, "titles": created,
+        "queue": qstats, "assigned": assigned_total, "unassigned": unassigned_total,
     }

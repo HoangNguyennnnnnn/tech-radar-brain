@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import re
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -19,6 +21,9 @@ BÀI: <số thứ tự các tin thuộc chủ đề, vd 2, 5, 9>
 LOẠI: <thông tin|xu hướng|vấn đề|nghiên cứu>
 TỪ KHOÁ: <3–6 tên riêng/công nghệ NGẮN nổi bật trong chủ đề, cách nhau dấu phẩy — vd: OpenAI, \
 Claude Code, AI Agent, GhostApproval. Dùng làm alias nối wiki-link giữa các trang>
+VẤN ĐỀ: <CHỈ khi LOẠI = vấn đề: 1–3 gạch đầu dòng, mỗi dòng nêu RÕ một sự cố / rủi ro / hạn chế \
+CÒN TỒN TẠI mà các tin phản ánh (cái gì đang hỏng hoặc chưa giải quyết được, ai bị ảnh hưởng). \
+LOẠI khác → ghi '—'>
 ĐIỂM CHÍNH:
 - <3–6 gạch đầu dòng CÔ ĐỌNG NHẤT: ý cốt lõi, số liệu, tên công ty/sản phẩm — đủ để nắm tin ngay \
 mà chưa cần đọc thêm>
@@ -28,6 +33,15 @@ diễn biến, số liệu, các bên liên quan, công nghệ/sản phẩm cụ
 
 ĐIỂM CHÍNH = bản RÚT GỌN; CHI TIẾT = bản ĐẦY ĐỦ của cùng chủ đề. Chỉ dựa trên tin, KHÔNG bịa số \
 liệu/tên riêng, KHÔNG đưa ý tưởng hay lời khuyên kinh doanh.
+
+LOẠI — chọn đúng nghĩa:
+- thông tin: ra mắt / cập nhật sản phẩm, công cụ, dự án, mô hình.
+- xu hướng: nhiều tin cùng cho thấy một hướng chuyển dịch.
+- nghiên cứu: paper / kết quả nghiên cứu.
+- vấn đề: sự cố, lỗ hổng bị khai thác, rủi ro, tranh cãi, hạn chế CÒN TỒN TẠI — BẮT BUỘC điền \
+VẤN ĐỀ. Tin chỉ GIỚI THIỆU công cụ (kể cả công cụ bảo mật, công cụ "giải quyết vấn đề X") là \
+'thông tin', KHÔNG phải 'vấn đề'.
+MỌI tin đều phải thuộc ≥1 chủ đề (tin lẻ đứng riêng 1 chủ đề cũng được).
 
 {digest}
 """
@@ -39,11 +53,124 @@ _CLUSTER_LABELS = {
     "BÀI": "articles", "LOẠI": "kind",
     # cả 2 chính tả — LLM hay tự "chuẩn hoá" KHOÁ → KHÓA dù prompt viết KHOÁ
     "TỪ KHOÁ": "keywords", "TỪ KHÓA": "keywords",
+    "VẤN ĐỀ": "problem",
     "ĐIỂM CHÍNH": "points", "CHI TIẾT": "detail",
 }
 
 
-_PROSE_KEYS = ("points", "detail")
+_PROSE_KEYS = ("points", "detail", "problem")
+
+
+# ── Nhãn ⚠️ Vấn đề phải CÓ VẤN ĐỀ THẬT ───────────────────────────────────────────────────────────
+# Đo radar-vault 2026-12-02: 83 trang ⚠️ nhưng phần lớn chỉ là danh sách công cụ (self-hosted,
+# tiện ích desktop, red-team…) — LLM gắn LOẠI tự do, không gì kiểm. Bất biến mới (kiểm được, 0 LLM):
+#   ⚠️ ⇔ trang có mục '## Vấn đề' với ≥1 dòng nêu vấn đề được báo trong `_PROBLEM_TTL_DAYS` ngày.
+# LLM phải ĐIỀN trường VẤN ĐỀ mới được nhận LOẠI 'vấn đề'; trống → hạ về 'thông tin'. Mỗi dòng mang
+# ngày → vấn đề cũ không còn ai nhắc tự hết ⚠️ (vẫn giữ dòng làm lịch sử, 0 mất mát).
+_PROBLEM_HEADER = "## Vấn đề"
+_PROBLEM_TTL_DAYS = 60
+_PROBLEM_LINE_RE = re.compile(r"^-\s+(.*?)(?:\s+·\s+🗓\s+(\d{4}-\d{2}-\d{2}))?\s*$")
+_BULLET_RE = re.compile(r"^\s*(?:[-*•]|\d+[.)])\s+")
+
+
+def _problem_items(text: str) -> list[str]:
+    """Văn bản trường VẤN ĐỀ (gạch đầu dòng hoặc 1 đoạn) → danh sách câu vấn đề (bỏ rỗng/'—')."""
+    items: list[str] = []
+    for ln in (text or "").splitlines():
+        t = _BULLET_RE.sub("", ln).strip()
+        if t and t.lower() not in _EMPTY:
+            items.append(t)
+    return items
+
+
+def _parse_problem_line(ln: str) -> tuple[str, str]:
+    """'- <vấn đề> · 🗓 YYYY-MM-DD' → (vấn đề, ngày | '')."""
+    m = _PROBLEM_LINE_RE.match(ln.strip())
+    if not m:
+        return _BULLET_RE.sub("", ln).strip(), ""
+    return m.group(1).strip(), m.group(2) or ""
+
+
+def _merge_problems(old_lines: list[str], new_text: str, today: str) -> list[str]:
+    """Union dòng vấn đề cũ + mới (so theo nội dung chuẩn hoá). Báo lại → làm mới ngày.
+
+    0 mất mát: dòng cũ không bao giờ bị xoá."""
+    def key(t: str) -> str:
+        return re.sub(r"\s+", " ", t).strip().rstrip(".").lower()
+
+    rows: list[list[str]] = []
+    idx: dict[str, int] = {}
+    for ln in old_lines:
+        if not ln.strip().startswith("-"):
+            continue
+        text, d = _parse_problem_line(ln)
+        if text and key(text) not in idx:
+            idx[key(text)] = len(rows)
+            rows.append([text, d])
+    for t in _problem_items(new_text):
+        k = key(t)
+        if k in idx:
+            rows[idx[k]][1] = today
+        else:
+            idx[k] = len(rows)
+            rows.append([t, today])
+    return [f"- {t} · 🗓 {d}" if d else f"- {t}" for t, d in rows]
+
+
+def _union_problem_lines(a: list[str], b: list[str]) -> list[str]:
+    """Union 2 danh sách dòng vấn đề (đã có ngày) theo nội dung; trùng → giữ ngày MỚI hơn."""
+    def key(t: str) -> str:
+        return re.sub(r"\s+", " ", t).strip().rstrip(".").lower()
+
+    rows: list[list[str]] = []
+    idx: dict[str, int] = {}
+    for ln in [*a, *b]:
+        if not ln.strip().startswith("-"):
+            continue
+        text, d = _parse_problem_line(ln)
+        if not text:
+            continue
+        k = key(text)
+        if k in idx:
+            if d > rows[idx[k]][1]:
+                rows[idx[k]][1] = d
+        else:
+            idx[k] = len(rows)
+            rows.append([text, d])
+    return [f"- {t} · 🗓 {d}" if d else f"- {t}" for t, d in rows]
+
+
+def _has_recent_problem(lines: list[str], today, ttl_days: int = _PROBLEM_TTL_DAYS) -> bool:
+    """Có ≥1 dòng vấn đề còn hạn (≤ ttl ngày; dòng không ghi ngày coi như còn hạn)."""
+    if isinstance(today, str):
+        today = date.fromisoformat(today)
+    for ln in lines:
+        if not ln.strip().startswith("-"):
+            continue
+        text, d = _parse_problem_line(ln)
+        if not text:
+            continue
+        if not d:
+            return True
+        try:
+            if (today - date.fromisoformat(d)).days <= ttl_days:
+                return True
+        except ValueError:
+            return True
+    return False
+
+
+def _resolve_kind(llm_kind: str, problem_lines: list[str], today) -> str:
+    """Nhãn cuối: 'vấn đề' CHỈ khi có vấn đề còn hạn; nhãn 'vấn đề' suông → 'thông tin'."""
+    if _has_recent_problem(problem_lines, today):
+        return "vấn đề"
+    return llm_kind if llm_kind in _KINDS and llm_kind != "vấn đề" else "thông tin"
+
+
+def _kind_from_text(text: str) -> str:
+    """Đọc loại từ tag `radar-kind/<loại>` trong văn bản trang (không cần parse YAML)."""
+    m = re.search(r"radar-kind/([^\s,\]'\"]+)", text or "")
+    return m.group(1).replace("-", " ") if m else "thông tin"
 
 
 # Hậu tố tên trang chi tiết: 'Radar — X' (tóm tắt) ↔ 'Radar — X (chi tiết)' (bản đầy đủ).
@@ -64,8 +191,8 @@ def _parse_clusters(text: str, n_articles: int) -> list[dict]:
     Giữ NGUYÊN xuống dòng/gạch đầu dòng của các trường văn xuôi (points = tóm tắt, detail = đầy đủ)
     để note trình bày mạch lạc. AI tự quyết số cluster → wiki là lớp tổng hợp, không phải 1:1.
     """
-    import re
-
+    # NFC: nhãn có dấu ('VẤN ĐỀ', 'ĐIỂM CHÍNH') từ LLM có thể ở dạng tổ hợp (NFD) → regex trượt.
+    text = unicodedata.normalize("NFC", text or "")
     labels = "|".join(map(re.escape, _CLUSTER_LABELS))
     block_re = re.compile(r"(?ms)^\s*#{1,6}\s+(.+?)\s*$\n(.*?)(?=^\s*#{1,6}\s+|\Z)")
     field_re = re.compile(rf"(?ms)^\s*({labels})\s*[:：]\s*(.*?)(?=^\s*(?:{labels})\s*[:：]|\Z)")
@@ -91,6 +218,14 @@ def _parse_clusters(text: str, n_articles: int) -> list[dict]:
         for key in _PROSE_KEYS:
             val = raw.get(key, "").strip()
             cluster[key] = "" if val.lower() in _EMPTY else val
+        # Hợp đồng nhãn ⚠️: LOẠI 'vấn đề' VÀ trường VẤN ĐỀ có nội dung — cả hai mới tính.
+        # LOẠI 'vấn đề' suông → 'thông tin'; VẤN ĐỀ điền cho LOẠI khác → bỏ (prompt chỉ cho
+        # điền khi là vấn đề).
+        if kind == "vấn đề" and not _problem_items(cluster["problem"]):
+            cluster["kind"] = "thông tin"
+            cluster["problem"] = ""
+        elif kind != "vấn đề":
+            cluster["problem"] = ""
         kws = [k.strip() for k in re.split(r"[,;·]", raw.get("keywords", "")) if k.strip()]
         cluster["keywords"] = [
             k for k in dict.fromkeys(kws) if 3 <= len(k) <= 40 and k.lower() not in _EMPTY
@@ -173,9 +308,17 @@ def _upsert_summary_note(
     KHÔNG có mục ý tưởng/chiến lược — đúng yêu cầu "chỉ thông tin". Trả 'add'|'update'.
     `keywords` của chủ đề → frontmatter `aliases` (CHỈ note tóm tắt, tránh nhập nhằng với bản
     chi tiết) — nền cho cascade auto-wikilink nối từ khoá giữa các trang (kiểu Wikipedia).
+
+    Mục '## Vấn đề' = union dòng vấn đề cũ + mới (có ngày). Nhãn cuối do `_resolve_kind` quyết và
+    GHI LẠI vào ``c['kind']`` để bản chi tiết ghi đi kèm cùng nhãn.
     """
     fp = wdir / f"{stem}.md"
-    kind = c["kind"]
+    old_text = fp.read_text(encoding="utf-8") if fp.exists() else ""
+    old_probs = [ln for ln in _extract_section(old_text, _PROBLEM_HEADER).splitlines()
+                 if ln.strip()]
+    problems = _merge_problems(old_probs, c.get("problem", ""), today)
+    kind = _resolve_kind(c.get("kind", "thông tin"), problems, today)
+    c["kind"] = kind
     cites, action = _merged_cites(fp, srcs)
     aliases = _merge_aliases(fp, c.get("keywords") or [])
     badge = _KIND_BADGE.get(kind, "📄 Thông tin")
@@ -188,6 +331,8 @@ def _upsert_summary_note(
         f"# {c['title']}", "",
         f"> {badge} · {len(cites)} nguồn · 🗓 {note} {today}",
     ]
+    if problems:                             # vấn đề nêu rõ (có ngày) — lý do duy nhất cho ⚠️
+        lines += ["", _PROBLEM_HEADER, "", *problems]
     if c.get("points"):
         lines += ["", "## Điểm chính", "", c["points"]]
     else:

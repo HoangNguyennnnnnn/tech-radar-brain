@@ -398,6 +398,30 @@ def _ppr(adj: dict[str, set[str]], seeds: dict[str, float], *,
     return rank
 
 
+_PAIR_SUFFIX = " (chi tiết)"
+
+
+def _pair_key(stem: str) -> str:
+    """Khoá CẶP trang: 'X (chi tiết)' và 'X' là 2 lớp của CÙNG chủ đề (radar: tóm tắt/chi tiết)."""
+    return stem[: -len(_PAIR_SUFFIX)] if stem.endswith(_PAIR_SUFFIX) else stem
+
+
+def _collapse_pairs(order: list[int], keys: list[str]) -> list[int]:
+    """Giữ trang xếp CAO NHẤT mỗi cặp tóm tắt/chi tiết, bỏ trang còn lại.
+
+    Đo radar-vault: 1.001/2.023 trang là bản '(chi tiết)' song song bản tóm tắt cùng nội dung →
+    top-k hay chứa CẢ HAI ('Công cụ hỗ trợ AI Coding…' và '… (chi tiết)' cùng top-5) = phí 1 chỗ.
+    Trang tóm tắt đã link sang bản chi tiết (graph 1-hop của query_context vẫn kéo được nó)."""
+    seen: set[str] = set()
+    out: list[int] = []
+    for i in order:
+        if keys[i] in seen:
+            continue
+        seen.add(keys[i])
+        out.append(i)
+    return out
+
+
 def _adaptive_select(order, evidence, k, *, keep, similar=None, ratio=0.5, dup=0.95):
     """Chọn hit kiểu TASTE (arXiv 2611.35454) bản KHÔNG huấn luyện: duyệt theo thứ hạng `order`,
 
@@ -520,16 +544,18 @@ def search(
             except Exception:  # noqa: BLE001
                 pass
 
+    pair_keys = [_pair_key(p.path.stem) for p in pages]
     if adaptive is None:
         adaptive = _env_on("SB_ADAPTIVE_K")
     if adaptive:
         # TASTE-lite: k thành TRẦN, không phải số cố định — dừng khi bằng chứng yếu hẳn so với hit
         # đầu, bỏ trang gần-trùng nội dung với trang đã chọn (thêm nó không thêm bằng chứng).
-        order = sorted(range(n), key=base.__getitem__, reverse=True)
+        order = _collapse_pairs(sorted(range(n), key=base.__getitem__, reverse=True), pair_keys)
         evidence = [0.5 * cn[i] + 0.5 * bn[i] + source_weight * sb[i] for i in range(n)]
         # Bằng chứng TUYỆT ĐỐI: điểm đã chuẩn hoá min-max luôn đẩy hit đầu lên ~1 kể cả khi lạc đề,
         # và BM25 tiếng Việt khớp từ phổ thông ("công", "thức") → chỉ cosine GỐC tách được "có/không
-        # có đáp án". Đo trên radar (EmbeddingGemma): đúng chủ đề top cos 0.44–0.47; lạc đề 0.23–0.36.
+        # có đáp án". Đo trên radar (EmbeddingGemma): đúng chủ đề top cos 0.44–0.47; lạc đề
+        # 0.23–0.36.
         # Ngoại lệ: query nhắc NGUYÊN VẸN tên/alias trang (hỏi đúng tên riêng có thể cos thấp).
         # KHÔNG dùng tỷ lệ từ-trong-tên: "công thức nấu phở" khớp 2/4 từ với tên "...Công cụ... Tri
         # thức" → lọt (đo thật). Thiếu model → như cũ.
@@ -553,7 +579,8 @@ def search(
             dup=float(os.environ.get("SB_ADAPTIVE_DUP", "0.95")),
         )
     else:
-        ranked = sorted(range(n), key=base.__getitem__, reverse=True)[:k]
+        order = sorted(range(n), key=base.__getitem__, reverse=True)
+        ranked = _collapse_pairs(order, pair_keys)[:k]
     hits: list[SearchHit] = []
     for i in ranked:
         if bm25[i] == 0 and cos[i] == 0 and sb[i] == 0:

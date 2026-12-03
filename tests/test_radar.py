@@ -305,16 +305,46 @@ def test_radar_notes_llm_fail_keeps_existing(tmp_path: Path, monkeypatch):
     assert not list((tmp_path / "_Wiki").glob("Radar — *.md"))     # giữ nguyên (không tạo note rác)
 
 
+_RSS_NEW_CHIP = """<?xml version="1.0"?>
+<rss version="2.0"><channel>
+<item><title>AI chip maker ships inference card</title><link>https://ex.com/c</link>
+<description>New AI inference hardware card ships.</description>
+<pubDate>Mon, 22 Jun 2026 10:00:00 GMT</pubDate></item>
+</channel></rss>"""
+
+_ONE_CLUSTER = """### Phần cứng AI tăng tốc
+BÀI: 1
+LOẠI: thông tin
+ĐIỂM CHÍNH:
+- Card suy luận mới được giao.
+CHI TIẾT: —
+"""
+
+
 def test_radar_topic_note_updates_on_rerun(tmp_path: Path, monkeypatch):
+    """Chạy lại KHÔNG gom lại tin đã tổng hợp (gốc của chủ đề trùng mỗi đêm); chỉ tin MỚI cùng chủ
+    đề mới cập nhật note cũ — nguồn gộp dedup, không nhân đôi."""
     _mock_fetch(monkeypatch)
     radar.crawl(tmp_path, feeds=["http://feed"])
     import secondbrain.llm as llm
-    monkeypatch.setattr(llm, "complete", lambda *a, **k: _LLM_CLUSTERS)
+    prompts: list[str] = []
+
+    def fake(prompt, *a, **k):
+        prompts.append(prompt)
+        return _LLM_CLUSTERS if len(prompts) == 1 else _ONE_CLUSTER
+
+    monkeypatch.setattr(llm, "complete", fake)
     radar.synthesize_notes(tmp_path, limit=10, link=False)
-    res2 = radar.synthesize_notes(tmp_path, limit=10, link=False)   # chạy lại
-    assert res2["updated"] >= 1                                 # chủ đề cũ được CẬP NHẬT lại
+    res2 = radar.synthesize_notes(tmp_path, limit=10, link=False)   # chạy lại, không tin mới
+    assert res2["mode"] == "idle" and len(prompts) == 1           # KHÔNG gọi LLM, KHÔNG gom lặp
+    _mock_fetch(monkeypatch, _RSS_NEW_CHIP)
+    radar.crawl(tmp_path, feeds=["http://feed"])                  # 1 tin mới cùng chủ đề
+    res3 = radar.synthesize_notes(tmp_path, limit=10, link=False)
+    assert "ships inference card" in prompts[-1]
+    assert "raises 100M" not in prompts[-1]                       # tin cũ KHÔNG bị gửi lại
+    assert res3["updated"] >= 1                                   # chủ đề cũ được CẬP NHẬT
     note = (tmp_path / "_Wiki" / "Radar — Phần cứng AI tăng tốc.md").read_text(encoding="utf-8")
-    assert note.count("- [[") == 1                             # nguồn gộp dedup, không nhân đôi
+    assert note.count("- [[") == 2                     # 1 nguồn cũ + 1 mới, không nhân đôi
 
 
 def test_radar_trending_built(tmp_path: Path, monkeypatch):

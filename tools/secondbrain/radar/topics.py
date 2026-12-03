@@ -8,7 +8,16 @@ from datetime import date
 from pathlib import Path
 
 from .feeds import logger
-from .notes import _DETAIL_SUFFIX, _KIND_BADGE, _kind_from_post
+from .notes import (
+    _DETAIL_SUFFIX,
+    _KIND_BADGE,
+    _PROBLEM_HEADER,
+    _has_recent_problem,
+    _kind_from_post,
+    _kind_from_text,
+    _resolve_kind,
+    _union_problem_lines,
+)
 
 # ≥ ngưỡng → coi là CÙNG chủ đề (khớp về note cũ, không tạo trùng). NÂNG 0.82→0.86 (2026-07-23):
 # QC thấy cluster tin OpenAI bị hút vào chủ đề 'Thiết bị Phần cứng AI' (cosine ~0.83, cùng "vùng
@@ -222,6 +231,7 @@ def _count_topic_refs(wdir: Path, stem: str) -> int:
 def _build_summary(
     *, title: str, kind: str, detail_stem: str | None, points: list[str],
     cites: list[str], rel: list[str], aliases: list[str], today: str,
+    problems: list[str] | None = None,
 ) -> str:
     """Dựng lại note TÓM TẮT (khớp layout `_upsert_summary_note`) với các section ĐÃ union."""
     badge = _KIND_BADGE.get(kind, "📄 Thông tin")
@@ -232,6 +242,10 @@ def _build_summary(
         f"updated: {today}", "status: draft", f"source_count: {len(cites)}", "---", "",
         f"# {title}", "",
         f"> {badge} · {len(cites)} nguồn · 🗓 🔄 Cập nhật {today}",
+    ]
+    if problems:
+        lines += ["", _PROBLEM_HEADER, "", *problems]
+    lines += [
         "", "## Điểm chính", "", *(points or ["_(chưa tổng hợp — xem nguồn bên dưới)_"]),
     ]
     if detail_stem:
@@ -301,6 +315,13 @@ def merge_topics(
         _no_self(_section_after(drop_txt, "## Liên quan")),
     )
     aliases = list(dict.fromkeys([*_read_aliases(keep_fp), *_read_aliases(drop_fp)]))[:10]
+    # Mục Vấn đề: union theo nội dung (giữ ngày mới nhất) → nhãn tính lại theo bất biến ⚠️.
+    problems = _union_problem_lines(
+        _section_after(keep_txt, _PROBLEM_HEADER), _section_after(drop_txt, _PROBLEM_HEADER))
+    if problems:
+        kind = _resolve_kind(kind, problems, today)
+    elif "vấn đề" in (kind, _kind_from_text(drop_txt)):
+        kind = "vấn đề"      # nhãn ⚠️ CŨ chưa kiểm (không mục Vấn đề) → để `rekind` phán bản đã gộp
 
     # 2) Union lớp CHI TIẾT (nếu có).
     keep_det_fp = wdir / f"{keep_stem}{_DETAIL_SUFFIX}.md"
@@ -335,7 +356,8 @@ def merge_topics(
     # 4) Ghi keep (tóm tắt + chi tiết) rồi xoá drop.
     keep_fp.write_text(_build_summary(
         title=title, kind=kind, detail_stem=detail_stem, points=merged_pts,
-        cites=merged_cites, rel=merged_rel, aliases=aliases, today=today), "utf-8")
+        cites=merged_cites, rel=merged_rel, aliases=aliases, today=today,
+        problems=problems), "utf-8")
     if detail_stem:
         keep_det_fp.write_text(_build_detail(
             title=title, kind=kind, summary_stem=keep_stem, body=det_body,
@@ -469,4 +491,265 @@ def judged_dedupe(
             wiki.log_event(vault, "radar", "dedupe-judge",
                            f"[[{keep}]] ← {drop} · cos {p['score']} · {why}")
         out.append(row)
+    return out
+
+
+# ── Trùng chủ đề do GOM LẶP: phát hiện bằng NGUỒN CHUNG (dấu vân tay chắc hơn cosine) ─────────
+# Lỗi chọn tin cũ (xem `radar.queue`) gom CÙNG một nhóm tin nhiều đêm dưới tên khác nhau → các trang
+# có TẬP NGUỒN gần như trùng khít (đo 2026-12-02: 169 cặp Jaccard ≥ 0.5, nhiều cặp = 1.00) trong
+# khi cosine tiêu đề lại thấp ('Nền tảng xử lý đồ hoạ…' ↔ 'Thư viện đồ hoạ…' chung 9/9 nguồn).
+# Jaccard cao + chung ≥3 nguồn ⇒ cùng nhóm tin viết 2 lần ⇒ gộp KHÔNG cần LLM. Vùng giữa → LLM phán
+# (`judge_same_topic`) trong ngân sách ``limit`` mỗi lần chạy → hội tụ dần, không tái phát.
+_RAW_CITE_RE = re.compile(r"^- \[\[(\d{4}-\d{2}-\d{2}_radar_[^\]|]+)", re.M)
+_STATUS_ARCHIVED_RE = re.compile(r"^status:\s*['\"]?archived", re.M)
+_UPDATED_RE = re.compile(r"^updated:\s*['\"]?(\d{4}-\d{2}-\d{2})", re.M)
+
+
+DEDUPE_LOG = "radar_dedupe.tsv"
+
+
+def _dedupe_log_path(vault: str | Path) -> Path:
+    from .. import wiki
+
+    return wiki.meta_dir(vault) / DEDUPE_LOG
+
+
+def known_distinct(vault: str | Path) -> set[frozenset]:
+    """Cặp đã được LLM phán KHÁC (sổ append-only) → không hỏi lại mỗi đêm, không tính tồn đọng."""
+    p = _dedupe_log_path(vault)
+    out: set[frozenset] = set()
+    if not p.exists():
+        return out
+    for ln in p.read_text(encoding="utf-8").splitlines():
+        parts = ln.split("\t")
+        if len(parts) >= 4 and parts[1] == "distinct":
+            out.add(frozenset((parts[2], parts[3])))
+    return out
+
+
+def _log_distinct(vault: str | Path, a: str, b: str, today: str, why: str) -> None:
+    p = _dedupe_log_path(vault)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with p.open("a", encoding="utf-8") as fh:
+        fh.write(f"{today}\tdistinct\t{a}\t{b}\t{why[:120]}\n")
+
+
+def _active_summaries(wdir: Path) -> dict[str, dict]:
+    """stem → {cites:set[slug], updated, text} cho mọi trang TÓM TẮT radar đang hoạt động."""
+    out: dict[str, dict] = {}
+    for f in sorted(wdir.glob("Radar — *.md")):
+        if f.stem.endswith(_DETAIL_SUFFIX):
+            continue
+        try:
+            text = f.read_text(encoding="utf-8")
+        except OSError:
+            continue
+        head = text[:1200]
+        if _STATUS_ARCHIVED_RE.search(head):
+            continue
+        upd = _UPDATED_RE.search(head)
+        out[f.stem] = {"cites": set(_RAW_CITE_RE.findall(text)),
+                       "updated": upd.group(1) if upd else "", "text": text}
+    return out
+
+
+def _keep_drop(a: str, b: str, pages: dict[str, dict]) -> tuple[str, str]:
+    """Giữ trang nhiều nguồn hơn (hoà: cập nhật mới hơn) — cùng quy ước `topic_dupes`."""
+    ka = (len(pages[a]["cites"]), pages[a]["updated"])
+    kb = (len(pages[b]["cites"]), pages[b]["updated"])
+    return (a, b) if ka >= kb else (b, a)
+
+
+def source_dupes(
+    vault: str | Path, *, min_jaccard: float = 0.5, min_shared: int = 2,
+    pages: dict[str, dict] | None = None, skip_known: bool = True,
+) -> list[dict]:
+    """Cặp trang tóm tắt CHUNG NGUỒN (Jaccard tập tin thô ≥ ``min_jaccard``, chung ≥ min_shared).
+
+    0 LLM, 0 embedding. Sort Jaccard giảm dần → gộp chắc chắn nhất trước. ``skip_known``: bỏ cặp đã
+    được phán KHÁC (sổ `radar_dedupe.tsv`).
+    """
+    import itertools
+    from collections import Counter, defaultdict
+
+    from .. import wiki
+
+    pages = pages if pages is not None else _active_summaries(wiki.wiki_dir(vault))
+    inv: dict[str, set[str]] = defaultdict(set)
+    for stem, info in pages.items():
+        for c in info["cites"]:
+            inv[c].add(stem)
+    inter: Counter = Counter()
+    for stems in inv.values():
+        for a, b in itertools.combinations(sorted(stems), 2):
+            inter[(a, b)] += 1
+    distinct = known_distinct(vault) if skip_known else set()
+    out: list[dict] = []
+    for (a, b), n in inter.items():
+        if n < min_shared or frozenset((a, b)) in distinct:
+            continue
+        j = n / len(pages[a]["cites"] | pages[b]["cites"])
+        if j < min_jaccard:
+            continue
+        keep, drop = _keep_drop(a, b, pages)
+        out.append({"jaccard": round(j, 3), "shared": n, "keep_stem": keep, "drop_stem": drop})
+    out.sort(key=lambda x: (x["jaccard"], x["shared"], x["keep_stem"]), reverse=True)
+    return out
+
+
+def dedupe_by_sources(
+    vault: str | Path, *, auto_jaccard: float = 0.8, auto_min_shared: int = 3,
+    judge_jaccard: float = 0.5, min_shared: int = 2, limit: int = 20, apply: bool = False,
+) -> list[dict]:
+    """Gộp chủ đề trùng theo NGUỒN CHUNG. Hai tầng:
+
+    - ``auto``: Jaccard ≥ ``auto_jaccard`` và chung ≥ ``auto_min_shared`` tin → cùng nhóm tin viết 2
+      lần → gộp thẳng (0 LLM, zero-loss qua `merge_topics`).
+    - ``judge``: ``judge_jaccard`` ≤ Jaccard < ``auto_jaccard`` → LLM phán CÙNG/KHÁC, tối đa
+      ``limit`` lần gọi mỗi lần chạy (phần còn lại 'deferred' → đêm sau làm tiếp). Cặp phán KHÁC
+      ghi sổ `radar_dedupe.tsv` → không hỏi lại.
+    Chuỗi gộp (A←B, rồi B~C) tự trỏ về trang giữ cuối; Jaccard TÍNH LẠI trên tập nguồn hiện tại
+    trước mỗi lần gộp. Vượt trần ký tự 1 trang → giữ 2 trang. ``apply=False`` = DRY-RUN.
+    """
+    from .. import wiki
+
+    wdir = wiki.wiki_dir(vault)
+    pages = _active_summaries(wdir)
+    pairs = source_dupes(vault, min_jaccard=judge_jaccard, min_shared=min_shared, pages=pages)
+    moved: dict[str, str] = {}
+
+    def _final(stem: str) -> str:
+        while stem in moved:
+            stem = moved[stem]
+        return stem
+
+    judged = 0
+    out: list[dict] = []
+    for p in pairs:
+        a, b = _final(p["keep_stem"]), _final(p["drop_stem"])
+        if a == b or a not in pages or b not in pages:
+            continue
+        sa, sb = pages[a]["cites"], pages[b]["cites"]
+        shared = len(sa & sb)
+        j = shared / len(sa | sb) if (sa | sb) else 0.0
+        if j < judge_jaccard or shared < min_shared:
+            continue
+        keep, drop = _keep_drop(a, b, pages)
+        row = {"jaccard": round(j, 3), "shared": shared, "keep": keep, "drop": drop}
+        if j >= auto_jaccard and shared >= auto_min_shared:
+            row.update(tier="auto", same=True, why=f"chung {shared} nguồn (Jaccard {j:.2f})")
+        elif judged >= limit:
+            row.update(tier="deferred", same=False, why="hết ngân sách LLM lượt này")
+            out.append(row)
+            continue
+        else:
+            same, why = judge_same_topic(vault, keep, drop)
+            judged += 1
+            row.update(tier="judge", same=same, why=why)
+            if apply and not same and not why.startswith("LLM lỗi"):
+                _log_distinct(vault, keep, drop, date.today().isoformat(), why)   # không hỏi lại
+        if row["same"] and _merged_chars(vault, keep, drop) > wiki_max_chars():
+            row.update(same=False,
+                       why=f"{row['why']} · bỏ gộp: vượt trần {wiki_max_chars():,} ký tự")
+        if row["same"]:
+            ok = True
+            if apply:
+                rep = merge_topics(vault, keep, drop, apply=True)
+                ok = row["merged"] = "error" not in rep
+                if ok:
+                    wiki.log_event(vault, "radar", "dedupe-sources",
+                                   f"[[{keep}]] ← {drop} · {row['tier']} · {row['why']}")
+            if ok:      # DRY-RUN cũng mô phỏng chuỗi gộp → báo trước khớp số gộp thật
+                moved[drop] = keep
+                pages[keep]["cites"] |= pages[drop]["cites"]
+                pages.pop(drop, None)
+        out.append(row)
+    return out
+
+
+# ── Nhãn ⚠️ CŨ (trước bất biến): LLM phán lại trên nội dung trang, hội tụ theo ngân sách ─────────
+_REKIND_PROMPT = (
+    "Trang chủ đề tin công nghệ dưới đây đang gắn nhãn 'vấn đề'. Đọc tiêu đề + Điểm chính rồi "
+    "trả lời CHỈ dựa trên nội dung này (không bịa):\n"
+    "- Nếu trang chủ yếu GIỚI THIỆU công cụ / dự án / sản phẩm (kể cả công cụ bảo mật, công cụ "
+    "'giải quyết vấn đề X') → trả đúng 1 dòng: KHÔNG\n"
+    "- Nếu trang nêu sự cố / rủi ro / hạn chế CÒN TỒN TẠI → trả 1–3 dòng, mỗi dòng bắt đầu '- ' "
+    "nêu rõ một vấn đề (cái gì hỏng hoặc chưa giải quyết được, ai bị ảnh hưởng).\n\n"
+    "# {title}\n{points}\n"
+)
+
+
+def _rewrite_kind(wdir: Path, stem: str, kind: str, problems: list[str]) -> None:
+    """Đổi nhãn trang tóm tắt (tag + huy hiệu) + chèn mục Vấn đề; đồng bộ tag bản chi tiết."""
+    tag = f"radar-kind/{kind.replace(' ', '-')}"
+    fp = wdir / f"{stem}.md"
+    txt = fp.read_text(encoding="utf-8")
+    txt = re.sub(r"radar-kind/[^\s,\]'\"]+", tag, txt)
+    badges = "|".join(map(re.escape, _KIND_BADGE.values()))
+    badge = _KIND_BADGE.get(kind, "📄 Thông tin")
+    txt = re.sub(rf"^(> )(?:{badges})", lambda m: m.group(1) + badge, txt, count=1, flags=re.M)
+    if problems and f"\n{_PROBLEM_HEADER}\n" not in txt:
+        block = f"\n{_PROBLEM_HEADER}\n\n" + "\n".join(problems) + "\n"
+        for anchor in ("\n## Điểm chính", "\n## Chi tiết", "\n## Nguồn"):
+            if anchor in txt:
+                txt = txt.replace(anchor, block + anchor, 1)
+                break
+        else:
+            txt = txt.rstrip("\n") + "\n" + block
+    fp.write_text(txt, encoding="utf-8")
+    det = wdir / f"{stem}{_DETAIL_SUFFIX}.md"
+    if det.exists():
+        dtxt = det.read_text(encoding="utf-8")
+        det.write_text(re.sub(r"radar-kind/[^\s,\]'\"]+", tag, dtxt), encoding="utf-8")
+
+
+def rekind_legacy(
+    vault: str | Path, *, limit: int = 30, apply: bool = False, today: str | None = None,
+) -> list[dict]:
+    """Trang ⚠️ CŨ (không có mục '## Vấn đề') → LLM phán: 'KHÔNG' → hạ nhãn; có vấn đề → chèn mục.
+
+    Mới nhất trước, tối đa ``limit`` lần gọi/lượt. LLM lỗi/trả rác → BỎ QUA (lượt sau thử lại).
+    Dòng vấn đề mang ngày cập nhật của trang → vấn đề cũ quá hạn thì nhãn không còn ⚠️.
+    Idempotent: trang đã có mục Vấn đề hoặc đã hạ nhãn không bị hỏi lại.
+    """
+    from datetime import date as _date
+
+    from .. import llm, wiki
+
+    today = today or _date.today().isoformat()
+    wdir = wiki.wiki_dir(vault)
+    pages = _active_summaries(wdir)
+    todo = sorted(
+        (s for s, i in pages.items()
+         if _kind_from_text(i["text"]) == "vấn đề"
+         and not _section_after(i["text"], _PROBLEM_HEADER)),
+        key=lambda s: (pages[s]["updated"], s), reverse=True)
+    if limit > 0:
+        todo = todo[:limit]
+    out: list[dict] = []
+    for stem in todo:
+        info = pages[stem]
+        pts = "\n".join(_section_after(info["text"], "## Điểm chính")[:12])[:2000]
+        try:
+            ans = llm.complete(_REKIND_PROMPT.format(
+                title=stem.removeprefix("Radar — "), points=pts), task="cheap", temperature=0.0)
+        except Exception as e:  # noqa: BLE001 — không phán được → giữ nguyên, lượt sau thử lại
+            out.append({"page": stem, "error": f"LLM lỗi: {type(e).__name__}"})
+            continue
+        lines = [ln.strip() for ln in (ans or "").splitlines() if ln.strip()]
+        bullets = [ln[2:].strip() for ln in lines if ln.startswith("- ") and ln[2:].strip()]
+        if lines and lines[0].upper().startswith("KHÔNG") and not bullets:
+            problems: list[str] = []
+        elif bullets:
+            when = info["updated"] or today
+            problems = [f"- {b} · 🗓 {when}" for b in bullets[:3]]
+        else:
+            out.append({"page": stem, "error": "không đọc được câu trả lời"})
+            continue
+        kind = "vấn đề" if _has_recent_problem(problems, today) else "thông tin"
+        out.append({"page": stem, "kind": kind, "problems": len(problems)})
+        if apply:
+            _rewrite_kind(wdir, stem, kind, problems)
+            wiki.log_event(vault, "radar", "rekind",
+                           f"[[{stem}]] → {kind} · {len(problems)} vấn đề")
     return out

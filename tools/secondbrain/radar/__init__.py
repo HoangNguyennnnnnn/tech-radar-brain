@@ -8,7 +8,7 @@ Vòng lặp đêm (GitHub Action):
 
 Hợp pháp + $0: chỉ dùng RSS/Atom (kênh feed công khai), KHÔNG scrape HTML thẳng.
 
-Package `radar/`: feeds → notes → trends → links → topics → pipeline (xem docstring
+Package `radar/`: feeds → notes → trends → links → topics → queue → pipeline (xem docstring
 từng file). Mọi tên cũ của `radar.py` vẫn re-export ở đây → `radar.X` không đổi.
 """
 
@@ -20,11 +20,13 @@ from .feeds import (
     _TOPIC_TERMS,
     DEFAULT_FEEDS,
     RadarReport,
+    _capture_dt,
     _fetch_feeds,
     _inbox_sources,
     _is_relevant,
     _load_seen,
     _parse_pub,
+    _raw_record,
     _recent_radar_records,
     _save_seen,
     _seen_path,
@@ -58,23 +60,40 @@ from .notes import (
     _archive_cold_topics,
     _cite,
     _extract_section,
+    _has_recent_problem,
     _integrate_detail,
     _kind_from_post,
+    _kind_from_text,
     _merge_aliases,
+    _merge_problems,
     _merged_cites,
     _parse_clusters,
     _render_raw_note,
+    _resolve_kind,
     _roll_detail_archive,
     _topic_notes,
+    _union_problem_lines,
     _upsert_summary_note,
     _write_detail_note,
 )
 from .pipeline import (
     synthesize_notes,
 )
+from .queue import (
+    capture_date,
+    cited_slugs,
+    log_slugs,
+    logged_slugs,
+    processed_slugs,
+    queue_records,
+    radar_health,
+    render_health,
+    source_class,
+)
 from .topics import (
     _CITE_KEY_RE,
     _TOPIC_MATCH_THRESHOLD,
+    _active_summaries,
     _build_detail,
     _build_summary,
     _count_topic_refs,
@@ -88,9 +107,13 @@ from .topics import (
     _topic_ref_pat,
     _union_cites,
     _union_lines,
+    dedupe_by_sources,
     judge_same_topic,
     judged_dedupe,
+    known_distinct,
     merge_topics,
+    rekind_legacy,
+    source_dupes,
     topic_dupes,
 )
 from .trends import (

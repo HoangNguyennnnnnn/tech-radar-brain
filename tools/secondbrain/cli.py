@@ -439,27 +439,79 @@ def radar_enrich(
 
 @radar_app.command("notes")
 def radar_notes(
-    limit: int = typer.Option(40, "--limit", help="Số tin đưa vào tổng hợp (0 = tất cả)"),
+    limit: int = typer.Option(
+        120, "--limit", help="Tối đa số tin CHƯA tổng hợp lấy từ hàng đợi lượt này (0 = hết)"),
+    max_age: int = typer.Option(
+        14, "--max-age", help="Chỉ tin nạp trong N ngày (0 = mọi tuổi — tổng hợp bù tồn kho cũ)"),
     no_analyze: bool = typer.Option(False, "--no-analyze", help="Bỏ LLM, chỉ note thô từng tin"),
 ) -> None:
-    """AI gom tin liên quan → topic note tổng hợp (tự quyết số lượng), cập nhật chủ đề cũ."""
+    """Gom tin CHƯA tổng hợp (hàng đợi: không gom lại tin cũ, xen kẽ nguồn) → topic note."""
     from . import radar
 
     vault = get_settings().vault_path
     with console.status("Đang tổng hợp note..."):
-        res = radar.synthesize_notes(vault, limit=limit, analyze=not no_analyze)
+        res = radar.synthesize_notes(
+            vault, limit=limit, analyze=not no_analyze, max_age_days=max_age)
+    q = res.get("queue") or {}
+    qline = (f"hàng đợi: lấy {q.get('selected', 0)} tin (arXiv {q.get('selected_arxiv', 0)} · "
+             f"GitHub {q.get('selected_github', 0)} · tin {q.get('selected_news', 0)}) · "
+             f"còn chờ {q.get('pending_after', 0)} · quá hạn {q.get('expired', 0)}")
     if "error" in res:
-        console.print(f"[yellow]{res['error']}[/]")
+        console.print(f"[yellow]{res['error']}[/]\n[dim]{qline}[/]")
         raise typer.Exit(1)
-    tag = {"llm": "AI tổng hợp", "raw": "note thô (chưa có key/quota)"}[res["mode"]]
+    tag = {"llm": "AI tổng hợp", "raw": "note thô (chưa có key/quota)",
+           "idle": "hàng đợi trống — không gọi LLM"}[res["mode"]]
     extra = (
         f" · {res['updated']} cập nhật · {res['archived']} archived · {res['linked']} link"
         f" · {res.get('wikilinks', 0)} wikilink từ-khoá"
+        f" · {res.get('assigned', 0)} tin vào chủ đề · {res.get('unassigned', 0)} LLM bỏ sót"
         if res["mode"] == "llm" else ""
     )
     console.print(f"[green]✓ {res['notes']} topic note[/] ({tag}){extra}")
+    console.print(f"[dim]{qline}[/]")
     for t in res["titles"][:15]:
         console.print(f"  • {t}")
+
+
+@radar_app.command("health")
+def radar_health_cmd(
+    window: int = typer.Option(14, "--window", help="Cửa sổ ngày nạp tin để đo độ phủ"),
+    out: str = typer.Option(
+        "", "--out", help="Ghi báo cáo markdown ra file (vd docs/radar-health.md)"),
+) -> None:
+    """Đo 4 bất biến radar (0 LLM): phủ tin theo nguồn · không gom lặp · không trùng chủ đề ·
+    nhãn ⚠️ có vấn đề thật. In bảng; `--out` ghi file (nightly ghi đè mỗi đêm)."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    h = radar.radar_health(vault, window_days=window)
+    md = radar.render_health(h)
+    if out:
+        Path(out).parent.mkdir(parents=True, exist_ok=True)
+        Path(out).write_text(md, encoding="utf-8")
+    console.print(md, markup=False)
+
+
+@radar_app.command("rekind")
+def radar_rekind(
+    limit: int = typer.Option(30, "--limit", help="Tối đa N trang/lượt (ngân sách LLM)"),
+    apply: bool = typer.Option(False, "--apply", help="Ghi thay đổi (mặc định DRY-RUN)"),
+) -> None:
+    """Trang ⚠️ Vấn đề CŨ (thiếu mục '## Vấn đề') → LLM phán: chỉ là công cụ → hạ nhãn; có vấn đề
+    thật → chèn mục Vấn đề. Hội tụ dần theo ngân sách; chạy lại không hỏi trang đã xử lý."""
+    from . import radar
+
+    vault = get_settings().vault_path
+    with console.status("LLM phán lại nhãn ⚠️…"):
+        rows = radar.rekind_legacy(vault, limit=limit, apply=apply)
+    for r in rows:
+        if "error" in r:
+            console.print(f"[yellow]bỏ qua[/] {r['page']} · {r['error']}")
+        else:
+            console.print(f"{r['kind']:>9} · {r['problems']} vấn đề · {r['page']}")
+    n = sum(1 for r in rows if r.get("kind") == "thông tin")
+    console.print(f"{len(rows)} trang xét · {n} hạ nhãn" + ("" if apply else
+                  " [dim](DRY-RUN — thêm --apply để ghi)[/]"))
 
 
 @radar_app.command("autolink")
@@ -509,16 +561,38 @@ def radar_dedupe(
     threshold: float = typer.Option(0.85, "--threshold", help="Ngưỡng cosine coi là trùng nghĩa"),
     judge: bool = typer.Option(
         False, "--judge", help="LLM phán từng cặp ứng viên (CÙNG/KHÁC) — cosine dễ nhầm"),
-    apply: bool = typer.Option(False, "--apply", help="Với --judge: GỘP thật các cặp CÙNG"),
-    limit: int = typer.Option(0, "--limit", help="Với --judge: chỉ N cặp đầu"),
+    sources: bool = typer.Option(
+        False, "--sources",
+        help="Theo NGUỒN CHUNG: Jaccard ≥0.8 & chung ≥3 tin → gộp thẳng (0 LLM); "
+             "0.5–0.8 → LLM phán"),
+    apply: bool = typer.Option(
+        False, "--apply", help="Với --judge/--sources: GỘP thật các cặp CÙNG"),
+    limit: int = typer.Option(
+        0, "--limit",
+        help="--judge: chỉ N cặp đầu · --sources: tối đa N lần LLM (0 = chỉ gộp chắc chắn)"),
 ) -> None:
     """Tìm chủ đề radar TRÙNG NGHĨA (cosine, 0 LLM) → đề xuất gộp để duyệt (DRY-RUN, không ghi).
 
     `--judge`: LLM xác nhận từng cặp; `--judge --apply`: gộp zero-loss các cặp CÙNG (log từng cặp).
+    `--sources`: ứng viên theo tập nguồn chung (dấu vết gom lặp) — nightly chạy với --apply.
     """
     from . import radar
 
     vault = get_settings().vault_path
+    if sources:
+        with console.status("Gộp chủ đề chung nguồn…"):
+            rows = radar.dedupe_by_sources(vault, apply=apply, limit=limit)
+        for r in rows:
+            mark = "[green]CÙNG[/]" if r["same"] else "[dim]KHÁC[/]"
+            done = " ✓ gộp" if r.get("merged") else ""
+            console.print(f"J={r['jaccard']:.2f} ({r['shared']}) {r['tier']:>8} {mark}{done} · "
+                          f"{r['keep']} ← {r['drop']} · {r['why']}")
+        n_auto = sum(1 for r in rows if r["tier"] == "auto" and r["same"])
+        n_judge = sum(1 for r in rows if r["tier"] == "judge" and r["same"])
+        n_def = sum(1 for r in rows if r["tier"] == "deferred")
+        console.print(f"{n_auto} cặp gộp thẳng · {n_judge} cặp LLM xác nhận · {n_def} cặp hoãn" +
+                      ("" if apply else " [dim](DRY-RUN — thêm --apply để gộp)[/]"))
+        return
     if judge:
         with console.status("LLM phán từng cặp ứng viên…"):
             rows = radar.judged_dedupe(vault, threshold=threshold, apply=apply, limit=limit)
@@ -977,7 +1051,8 @@ def wiki_warm() -> None:
     t1 = time.time()
     wiki.query_context(vault, "warm up cache", k=3)
     t2 = time.time()
-    console.print(f"[green]✓ Cache sẵn sàng[/] {vault} — raw index {t1 - t0:.1f}s · search {t2 - t1:.1f}s")
+    console.print(
+        f"[green]✓ Cache sẵn sàng[/] {vault} — raw index {t1 - t0:.1f}s · search {t2 - t1:.1f}s")
 
 
 @wiki_app.command("dedupe")

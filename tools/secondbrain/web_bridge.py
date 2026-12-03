@@ -37,6 +37,11 @@ _KIND_SLUG = {
 }
 
 
+
+def _env_on(name: str) -> bool:
+    """Cờ env bật/tắt: rỗng/0/false/off/no = TẮT (đồng bộ `wiki.retrieval._env_on`)."""
+    return os.environ.get(name, "").strip().lower() not in ("", "0", "false", "off", "no")
+
 def _sub_template(text: str, title: str) -> str:
     """Thay placeholder Obsidian {{date}}/{{time}}/{{title}} khi tạo note từ mẫu."""
     import datetime as _dt
@@ -98,7 +103,7 @@ def handle(req: dict) -> dict[str, Any]:
         q = req.get("question", "")
         multihop = True if req.get("multihop") is None else bool(req.get("multihop"))
         rr = req.get("rerank")
-        rerank = os.environ.get("SB_RERANKER", "").strip().lower() not in ("", "0", "false", "off", "no") if rr is None else bool(rr)
+        rerank = _env_on("SB_RERANKER") if rr is None else bool(rr)
         raw_fallback = True if req.get("raw_fallback") is None else bool(req.get("raw_fallback"))
         refine = True if req.get("refine") is None else bool(req.get("refine"))
         model = req.get("model") or ""     # user chọn model ở web (rỗng → routing mặc định)
@@ -136,7 +141,7 @@ def handle(req: dict) -> dict[str, Any]:
 
     if cmd == "search":
         rr = req.get("rerank")
-        rerank = os.environ.get("SB_RERANKER", "").strip().lower() not in ("", "0", "false", "off", "no") if rr is None else bool(rr)
+        rerank = _env_on("SB_RERANKER") if rr is None else bool(rr)
         hits = wiki.search(vault, req.get("query", ""), k=req.get("k", 8), rerank=rerank)
         return {"results": [
             {"title": getattr(h, "title", None), "score": round(getattr(h, "score", 0.0), 3),

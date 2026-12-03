@@ -255,32 +255,59 @@ def crawl(
     return rep
 
 
-def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
-    """Tin radar MỚI NHẤT theo NGÀY ĐĂNG → dict {title, summary, source, published}. 0 LLM.
+_CAPTURE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_radar_")
 
-    Sort theo ngày đăng (không phải mtime) → note luôn ưu tiên tin sát ngày; tin lỗi thời
-    còn sót trong inbox bị đẩy xuống cuối, rơi khỏi ``limit``.
+
+def _capture_dt(stem: str) -> datetime | None:
+    """Ngày NẠP tin, đọc từ tên file `YYYY-MM-DD_radar_…` (crawl đặt tên theo ngày chạy).
+
+    Thay cho mtime làm ngày dự phòng: mtime KHÔNG ổn định — CI checkout mới thì mọi file có mtime
+    = lúc chạy. Đo radar-vault 2026-12-02: 1.699 tin GitHub Trending không có `published` → rơi về
+    mtime → luôn "mới nhất" → chiếm trọn lô tổng hợp đêm nào cũng vậy (gom lại tới 15 lần dưới tên
+    chủ đề khác nhau), còn 19.095 paper arXiv có ngày thật thì gần như không bao giờ được chọn.
+    """
+    m = _CAPTURE_RE.match(stem)
+    if not m:
+        return None
+    try:
+        return datetime.fromisoformat(m.group(1)).replace(tzinfo=UTC)
+    except ValueError:
+        return None
+
+
+def _raw_record(f: Path) -> dict:
+    """1 tin radar thô → {title, summary, source, published, file, _dt} (0 LLM).
+
+    ``_dt`` = ngày đăng; thiếu → ngày nạp trong tên file; thiếu nốt → rất cũ. KHÔNG dùng mtime.
     """
     import frontmatter
 
+    post = frontmatter.load(f)
+    lines = post.content.splitlines()
+    title = next((ln.lstrip("# ").strip() for ln in lines if ln.strip()), f.stem)
+    prose = "\n".join(
+        ln for ln in lines if ln.strip() and not ln.lstrip().startswith(("#", ">"))
+    ).strip()
+    pub = str(post.get("published", "") or "")
+    return {
+        "title": title,
+        "summary": prose[:8000],          # gần như đầy đủ (tin đã enrich) cho AI phân tích sâu
+        "source": str(post.get("source", "") or ""),
+        "published": pub,
+        "file": f.stem,                   # để topic note trỏ [[raw]] về tin gốc (truy nguồn)
+        "_dt": _parse_pub(pub) or _capture_dt(f.stem) or _MIN_DT,
+    }
+
+
+def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
+    """Tin radar MỚI NHẤT theo NGÀY ĐĂNG → dict {title, summary, source, published}. 0 LLM.
+
+    Sort theo ngày đăng (thiếu → ngày nạp trong tên file, KHÔNG phải mtime) → tin lỗi thời còn sót
+    trong inbox bị đẩy xuống cuối. Dùng cho thống kê (term_trends, relink). Tổng hợp chủ đề KHÔNG
+    chọn tin theo hàm này nữa mà theo hàng đợi trạng thái (`radar.queue.queue_records`).
+    """
     inbox = Path(vault) / "00_Inbox"
-    out: list[dict] = []
-    for f in inbox.glob("*_radar_*.md"):
-        post = frontmatter.load(f)
-        lines = post.content.splitlines()
-        title = next((ln.lstrip("# ").strip() for ln in lines if ln.strip()), f.stem)
-        prose = "\n".join(
-            ln for ln in lines if ln.strip() and not ln.lstrip().startswith(("#", ">"))
-        ).strip()
-        pub = str(post.get("published", ""))
-        out.append({
-            "title": title,
-            "summary": prose[:8000],          # gần như đầy đủ (tin đã enrich) cho AI phân tích sâu
-            "source": str(post.get("source", "")),
-            "published": pub,
-            "file": f.stem,                   # để topic note trỏ [[raw]] về tin gốc (truy nguồn)
-            "_dt": _parse_pub(pub) or datetime.fromtimestamp(f.stat().st_mtime, tz=UTC),
-        })
+    out = [_raw_record(f) for f in inbox.glob("*_radar_*.md")]
     out.sort(key=lambda r: r["_dt"], reverse=True)
     for r in out:
         r.pop("_dt", None)

@@ -22,6 +22,15 @@ source_count: 9
 - Kornia cung cấp thư viện thị giác máy tính vi phân (differentiable computer vision) trên PyTorch; Motion là thư viện hoạt ảnh cho React, JS, Vue.
 - Các phần mềm biên tập đa phương tiện mã nguồn mở: Concat (thay thế CapCut), CalibRaw (chỉnh sửa ảnh RAW hỗ trợ AI), OpenScreen (quay màn hình tạo demo) và ScanRuler (đo đạc/dựng hình 3D scan trong trình duyệt).
 - Spektrafilm mô phỏng vật lý quá trình chụp và trích xuất ảnh phim analog dựa trên dữ liệu quang phổ.
+- Các thư viện đồ họa và trực quan hóa dữ liệu quy mô lớn cập nhật công nghệ tính toán GPU và WebAssembly.
+- deck.gl và Perspective tối ưu hóa việc hiển thị dữ liệu lớn/thời gian thực trên trình duyệt và server.
+- CalibRaw và ScanRuler mang lại công cụ xử lý ảnh RAW và đo đạc 3D chạy hoàn toàn cục bộ.
+- Kornia phát triển mạnh công nghệ thị giác máy tính vi phân (Differentiable Computer Vision) trên PyTorch.
+- Framework biểu diễn dữ liệu quy mô lớn hiệu năng cao bằng WebGL2/WebGPU (deck.gl).
+- Thư viện xử lý thị giác máy tính vi phân (Differentiable Computer Vision) cho PyTorch (Kornia).
+- Engine hiển thị và phân tích dữ liệu dạng lưới/bảng xoay luồng thời gian thực chạy qua WebAssembly (Perspective).
+- Trình đo đạc, kiểm tra và đảo ngược thiết kế từ file quét 3D ngay trên trình duyệt (ScanRuler).
+- Thư viện chuyển động và hoạt họa hiện đại cho React, Vue và JavaScript (Motion).
 
 ## Chi tiết
 
@@ -39,9 +48,9 @@ source_count: 9
 - [[2026-11-03_radar_jub0tConcat|jub0t/Concat]] · [link](https://github.com/jub0t/Concat)
 
 ## Liên quan
-- [[Radar — Thư viện Đồ hoạ, Trực quan hoá Dữ liệu và Xử lý Ảnh]]
 - [[Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt (chi tiết)]]
 - [[Radar — Công cụ đồ họa, Video & Tiện ích hệ thống]]
 - [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao]]
-- [[Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu]]
 - [[Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức]]
+- [[Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt]]
+- [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu (chi tiết)]]

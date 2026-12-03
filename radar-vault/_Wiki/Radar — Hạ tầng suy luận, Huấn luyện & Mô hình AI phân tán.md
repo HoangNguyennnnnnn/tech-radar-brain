@@ -43,8 +43,8 @@ updated: '2026-11-23'
 - [[2026-08-13_radar_LightricksLTX-2|Lightricks/LTX-2]] · [link](https://github.com/Lightricks/LTX-2)
 
 ## Liên quan
-- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
-- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
 - [[Radar — Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng]]
 - [[Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI]]
 - [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)]]

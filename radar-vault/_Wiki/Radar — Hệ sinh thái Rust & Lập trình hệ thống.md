@@ -28,7 +28,7 @@ updated: '2026-08-28'
 - Wasmtime là trình chạy WebAssembly độc lập, nhẹ, bảo mật và tuân thủ các tiêu chuẩn chung.
 - Các thư viện đồ họa và giao diện như [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust|wgpu]] (API [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] thuần Rust), [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust|egui]] (thư viện GUI chế độ tức thời), và [[Radar — Công nghệ Lập trình Hệ thống và Công cụ Mã nguồn mở bằng Rust|forge3d]] (trình kết xuất 3D WebGPU cho Python) thể hiện sức mạnh xử lý đồ họa của Rust.
 - Turborepo (hệ thống build hiệu năng cao cho JS/TS) và WezTerm (trình giả lập terminal tăng tốc bằng GPU) là các ứng dụng thực tế nổi bật viết bằng Rust.
-- [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust|pdf-inspector]] là thư viện Rust tốc độ cao giúp phân loại và trích xuất văn bản [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] (phát hiện [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] dạng quét vs văn bản) trong dưới 200ms mà không cần [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]].
+- [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust|pdf-inspector]] là thư viện Rust tốc độ cao giúp phân loại và trích xuất văn bản [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] (phát hiện [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] dạng quét vs văn bản) trong dưới 200ms mà không cần [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]].
 
 ## Chi tiết
 

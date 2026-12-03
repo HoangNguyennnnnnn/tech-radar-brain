@@ -42,4 +42,4 @@ updated: '2026-09-08'
 ## Liên quan
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]
 - [[Radar — Tiện ích Đa phương tiện, Giả lập và Công cụ Hệ thống Mã nguồn mở (chi tiết)]]
-- [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở (chi tiết)]]
+- [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở (chi tiết)]]

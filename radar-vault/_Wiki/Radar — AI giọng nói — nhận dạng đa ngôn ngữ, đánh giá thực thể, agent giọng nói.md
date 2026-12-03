@@ -1,0 +1,31 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
+aliases: ["ASR", "agent giọng nói", "Rumble-2-Flash", "Open ASR Leaderboard", "timestamp"]
+updated: 2026-12-03
+status: draft
+source_count: 7
+---
+
+# AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói
+
+> 📄 Thông tin · 7 nguồn · 🗓 🆕 Mới 2026-12-03
+
+## Điểm chính
+
+- Mô hình và dịch vụ: Rumble-2-Flash — ASR mở 0,5B tham số cho hơn 40 ngôn ngữ, Apache 2.0 [[2026-11-21_radar_Rumble-2-Flash_an_open_05B_spe|nguồn]]; Quebec — API timestamp từng từ, 75% sai lệch dưới 20 ms [[2026-11-21_radar_Show_HN_An_API_for_word_timest|nguồn]]; IBM dựng agent giọng nói cho ngôn ngữ Ấn Độ [[2026-11-26_radar_An_Indic_Voice_Agent_with_CUGA|nguồn]].
+- Đánh giá đúng chỗ quan trọng: Voice Code Bench đo lỗi ở email, mã thành viên, lệnh mà WER bỏ qua [[2026-12-03_radar_Voice_Code_Bench_joins_the_Ope|nguồn]]; agent giọng nói phục vụ nhiều người cùng lúc (μ-Bench) [[2026-11-28_radar_mu-Bench_Benchmarking_Multi-Us|nguồn]]; mô hình ngôn ngữ nói tiếng Trung (TELEVAL) [[2026-11-21_radar_TELEVAL_A_Benchmark_Designed_f|nguồn]].
+- Thích ứng ASR chỉ bằng tài liệu viết của miền mới, không cần audio [[2026-11-24_radar_No_Audio_No_Transcripts_No_Pro|nguồn]].
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói (chi tiết)|AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói — chi tiết]]
+
+## Nguồn (7)
+- [[2026-11-28_radar_mu-Bench_Benchmarking_Multi-Us|$\mu$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents]] · [link](https://arxiv.org/abs/2611.34920) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
+- [[2026-11-24_radar_No_Audio_No_Transcripts_No_Pro|No Audio, No Transcripts, No Problem: LLM-based ASR Adaptation Using Only Domain Documents]] · [link](https://arxiv.org/abs/2611.27434) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_TELEVAL_A_Benchmark_Designed_f|TELEVAL: A Benchmark Designed for Spoken Language Models in Chinese Interactive Scenarios]] · [link](https://arxiv.org/abs/2507.18061) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-12-03_radar_Voice_Code_Bench_joins_the_Ope|Voice Code Bench joins the Open ASR Leaderboard]] · [link](https://huggingface.co/blog/voice-code-bench) · 📅 Wed, 02 Dec 2026 00:00:00 GMT
+- [[2026-11-26_radar_An_Indic_Voice_Agent_with_CUGA|An Indic Voice Agent with CUGA]] · [link](https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga) · 📅 Wed, 25 Nov 2026 10:22:09 GMT
+- [[2026-11-21_radar_Rumble-2-Flash_an_open_05B_spe|Rumble-2-Flash: an open 0.5B speech model for 40+ languages]] · [link](https://huggingface.co/blog/rumble-2-flash) · 📅 Wed, 18 Nov 2026 00:00:00 GMT
+- [[2026-11-21_radar_Show_HN_An_API_for_word_timest|Show HN: An API for word timestamps from speech, 75% within 20ms]] · [link](https://quebec.yarn.so) · 📅 Tue, 17 Nov 2026 15:16:45 +0000

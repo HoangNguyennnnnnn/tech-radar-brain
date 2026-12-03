@@ -84,5 +84,5 @@ updated: 2026-12-03
 - [[Radar — Khung phát triển và Giao thức kết nối AI Agent]]
 - [[Radar — Tích hợp Kỹ năng, Giao thức MCP và Tự động hóa Giao diện cho AI Agent]]
 - [[Radar — Giao thức MCP & Bảo mật cho AI Agent]]
-- [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP]]
+- [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol) (chi tiết)]]

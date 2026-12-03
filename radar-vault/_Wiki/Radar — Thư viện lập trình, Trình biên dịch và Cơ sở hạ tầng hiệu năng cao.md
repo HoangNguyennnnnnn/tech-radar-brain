@@ -47,7 +47,7 @@ updated: '2026-10-02'
 - [[2026-09-26_radar_alchemy-runalchemy|alchemy-run/alchemy]] · [link](https://github.com/alchemy-run/alchemy)
 
 ## Liên quan
-- [[Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch]]
+- [[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks &]]
 - [[Radar — Thư viện lập trình và hạ tầng phần mềm mã nguồn mở]]
 - [[Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển]]
 - [[Radar — Công cụ phát triển & Hiệu năng hệ thống]]

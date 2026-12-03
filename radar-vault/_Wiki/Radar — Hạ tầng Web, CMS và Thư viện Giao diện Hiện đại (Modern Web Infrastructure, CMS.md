@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Payload CMS
 - Nitro
@@ -8,12 +7,13 @@ aliases:
 - Element Plus
 - GlazeWM
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-03'
 ---
 

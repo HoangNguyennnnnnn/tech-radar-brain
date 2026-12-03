@@ -22,7 +22,7 @@ updated: '2026-10-01'
 
 - Dự án ChinaTextbook thu thập và mã nguồn mở toàn bộ sách giáo khoa PDF từ tiểu học, trung học đến đại học tại Trung Quốc.
 - Mục tiêu của dự án là xóa bỏ rào cản tiếp cận thông tin giáo dục và ngăn chặn tình trạng trục lợi từ việc bán tài nguyên có đóng dấu nước (watermark) cá nhân.
-- Dự án cung cấp công cụ gộp tệp [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] tự động cho các tệp lớn bị chia nhỏ do giới hạn dung lượng tải lên của GitHub.
+- Dự án cung cấp công cụ gộp tệp [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] tự động cho các tệp lớn bị chia nhỏ do giới hạn dung lượng tải lên của GitHub.
 
 ## Chi tiết
 
@@ -32,7 +32,7 @@ updated: '2026-10-01'
 - [[2026-08-07_radar_TapXWorldChinaTextbook|TapXWorld/ChinaTextbook]] · [link](https://github.com/TapXWorld/ChinaTextbook)
 
 ## Liên quan
-- [[Radar — Hướng dẫn & Tài liệu học tập]]
+- [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân]]
 - [[Radar — Công nghệ Độc đáo và Giáo dục (chi tiết)]]
 - [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education & (chi tiết)]]
 - [[Radar — Công nghệ Độc đáo và Giáo dục]]

@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 aliases:
 - Local AI
@@ -19,7 +19,7 @@ source_count: 15
 
 # Công cụ tự động hóa & Tiện ích Desktop
 
-> ⚠️ Vấn đề · 15 nguồn · 🗓 🆕 Mới 2026-10-18
+> 📄 Thông tin · 15 nguồn · 🗓 🆕 Mới 2026-10-18
 
 ## Điểm chính
 
@@ -52,5 +52,5 @@ source_count: 15
 ## Liên quan
 - [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]]
 - [[Radar — Ứng dụng và Tiện ích Cục bộ-Riêng tư]]
-- [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]
+- [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]]
 - [[Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo (chi tiết)]]

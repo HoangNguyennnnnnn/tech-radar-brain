@@ -47,8 +47,8 @@ updated: 2026-12-03
 - [[2026-09-27_radar_openbaoopenbao|openbao/openbao]] · [link](https://github.com/openbao/openbao)
 
 ## Liên quan
-- [[Radar — An ninh mạng, Giám sát và Kiểm thử Tự động]]
-- [[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team]]
+- [[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]]
+- [[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]]
 - [[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]]
 - [[Radar — An ninh mạng, Bảo mật và Mạng riêng tư]]
 - [[Radar — Bảo mật, Giám sát mạng và Pháp y Thiết bị (chi tiết)]]

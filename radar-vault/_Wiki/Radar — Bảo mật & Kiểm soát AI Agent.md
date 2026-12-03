@@ -25,7 +25,7 @@ updated: '2026-11-03'
 - Tập trung vào việc tạo ra "vùng an toàn" (sandbox) để ngăn chặn Agent thực hiện các hành vi độc hại hoặc sai sót.
 - Các giải pháp như Sandbox Runtime (của Anthropic) giúp giới hạn quyền truy cập hệ thống tệp và mạng ở cấp độ OS.
 - Hallmark cung cấp bộ lọc thiết kế để tránh các sản phẩm đầu ra mang tính "AI-slop" (kém chất lượng, máy móc).
-- Các Gateway ([[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)|SMG]], Otari) đóng vai trò trung gian kiểm soát chi phí, bảo mật và định tuyến yêu cầu cho các mô hình ngôn ngữ lớn.
+- Các Gateway ([[Radar — Hạ tầng & Gateway cho LLM|SMG]], Otari) đóng vai trò trung gian kiểm soát chi phí, bảo mật và định tuyến yêu cầu cho các mô hình ngôn ngữ lớn.
 
 ## Chi tiết
 

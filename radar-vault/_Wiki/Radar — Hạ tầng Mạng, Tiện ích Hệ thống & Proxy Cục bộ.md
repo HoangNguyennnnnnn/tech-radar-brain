@@ -38,6 +38,6 @@ updated: '2026-11-30'
 - [[2026-11-01_radar_daeuniversehonk|daeuniverse/honk]] · [link](https://github.com/daeuniverse/honk)
 
 ## Liên quan
-- [[Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm]]
+- [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]

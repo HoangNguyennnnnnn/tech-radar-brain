@@ -43,6 +43,6 @@ source_count: 6
 
 ## Liên quan
 - [[Radar — Tự động hoá Terminal, Smart Home & Công cụ Hỗ trợ CLI với MCP]]
-- [[Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted]]
+- [[Radar — Bảo mật, Quyền riêng tư và Mạng]]
 - [[Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành]]
 - [[Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành (chi tiết)]]

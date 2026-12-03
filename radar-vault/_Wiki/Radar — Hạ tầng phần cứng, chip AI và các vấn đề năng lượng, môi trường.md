@@ -39,7 +39,7 @@ updated: '2026-10-14'
 - [[2026-07-21_radar_Watching_the_world_burn_as_all|Watching the world burn as all the money flows into a multitrillion-dollar Magic 8 Ball]] · [link](https://www.theregister.com/ai-and-ml/2026/07/20/watching-the-world-burn-as-all-the-money-flows-into-a-multitrillion-dollar-magic-8-ball/5274553) · 📅 Mon, 20 Jul 2026 14:44:00 +0200
 
 ## Liên quan
-- [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]
 - [[Radar — Đột phá phần cứng- Chip dưới 1nm, Kiến trúc máy tính mới và Khủng hoảng giá bộ n]]
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]

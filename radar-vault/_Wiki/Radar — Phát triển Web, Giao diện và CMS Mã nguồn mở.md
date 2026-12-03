@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Next.js
 - Payload CMS
@@ -9,12 +8,13 @@ aliases:
 - Expo
 - Circle
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-03'
 ---
 

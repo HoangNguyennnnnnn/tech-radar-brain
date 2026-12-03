@@ -39,5 +39,5 @@ updated: '2026-10-27'
 ## Liên quan
 - [[Radar — Công cụ điều khiển phần cứng & Robot]]
 - [[Radar — Giáo dục, Nghiên cứu & Công cụ chuyên biệt]]
-- [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]
+- [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]
 - [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục (chi tiết)]]

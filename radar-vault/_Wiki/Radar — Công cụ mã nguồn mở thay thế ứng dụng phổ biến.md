@@ -41,6 +41,6 @@ updated: '2026-11-24'
 - [[Radar — Tiện ích đa phương tiện & Phần cứng]]
 - [[Radar — Công cụ và Nền tảng Đa phương tiện & Truyền thông]]
 - [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]
-- [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở (chi tiết)]]
+- [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

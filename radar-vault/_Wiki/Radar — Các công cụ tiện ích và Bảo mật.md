@@ -40,5 +40,5 @@ source_count: 5
 - [[2026-09-20_radar_qwq233OhMyKeymint|qwq233/OhMyKeymint]] · [link](https://github.com/qwq233/OhMyKeymint)
 
 ## Liên quan
-- [[Radar — Bộ công cụ Agent Skills, Tiện ích Mở rộng & Bộ nhớ Dữ liệu]]
-- [[Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung]]
+- [[Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành]]
+- [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]

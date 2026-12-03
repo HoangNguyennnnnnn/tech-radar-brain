@@ -42,7 +42,7 @@ source_count: 6
 - [[2026-10-04_radar_touchHLEtouchHLE|touchHLE/touchHLE]] · [link](https://github.com/touchHLE/touchHLE)
 
 ## Liên quan
-- [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]
+- [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính]]
 - [[Radar — Giả lập, Trò chơi & Đa phương tiện]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện (chi tiết)]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện]]

@@ -1,0 +1,38 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["alignment", "reward hacking", "CoT monitoring", "introspection", "an toàn trẻ em"]
+updated: 2026-12-03
+status: draft
+source_count: 13
+---
+
+# Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá
+
+> 🔬 Nghiên cứu · 13 nguồn · 🗓 🆕 Mới 2026-12-03
+
+## Điểm chính
+
+- Giám sát khó dần: mô hình như GPT-6 Astra suy luận nhiều mà không có chain-of-thought giám sát được — đề xuất kiến trúc phân ngăn 'giám sát được từ thiết kế' [[2026-11-27_radar_Monitorable-by-design_architec|nguồn]]; huấn luyện mô hình tự quan sát để báo cáo reward hacking, lừa dối, xu nịnh [[2026-11-21_radar_Training_Language_Models_for_I|nguồn]]; tối ưu prompt làm reward hacking 'đọc được' [[2026-12-01_radar_Prompt_Optimization_Makes_Rewa|nguồn]].
+- Đánh giá an toàn: rủi ro của chính quá trình đánh giá khi agent tự lập kế hoạch, dùng tool [[2026-11-21_radar_Safe_AI_Evaluation_A_Systems_P|nguồn]]; an toàn trẻ em ngoài các prompt gọi tên tác hại [[2026-11-24_radar_Beyond_Prompt_Heuristics_Asses|nguồn]]; VLM bằng tiếng Nhật (MSTS) [[2026-11-27_radar_Multimodal_Safety_Evaluation_o|nguồn]]; khôi phục an toàn cho LLM suy luận mã nguồn mở [[2026-11-27_radar_Evaluation_and_Restoration_of_|nguồn]].
+- Hành vi mô hình: dấu hiệu nói dối trong 150 ván Ma sói của 12 mô hình [[2026-11-27_radar_Tells_of_a_Lying_Machine_Analy|nguồn]]; phân xử chỉ thị persona mâu thuẫn [[2026-11-24_radar_Silent_Arbitration_How_Large_L|nguồn]]; làm mô hình tin sự thật sai chỉ bằng prompt [[2026-11-21_radar_Can_you_make_models_believe_fa|nguồn]].
+- Căn chỉnh đa mục tiêu, đa văn hoá: chuẩn mực văn hoá theo ngữ cảnh (NORMCRAFT) [[2026-11-27_radar_NORMCRAFT_Cultural_Norm_Genera|nguồn]], căn chỉnh lúc giải mã (Swiss-Knife) [[2026-11-21_radar_Swiss-Knife_A_Framework_for_Re|nguồn]], post-training ở mức niềm tin [[2026-11-21_radar_What_a_Calibrated_Probability_|nguồn]].
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá (chi tiết)|Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá — chi tiết]]
+
+## Nguồn (13)
+- [[2026-12-01_radar_Prompt_Optimization_Makes_Rewa|Prompt Optimization Makes Reward Hacking Legible]] · [link](https://arxiv.org/abs/2611.35282) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
+- [[2026-11-27_radar_Tells_of_a_Lying_Machine_Analy|Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf]] · [link](https://arxiv.org/abs/2611.33747) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_NORMCRAFT_Cultural_Norm_Genera|NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment]] · [link](https://arxiv.org/abs/2611.33726) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Multimodal_Safety_Evaluation_o|Multimodal Safety Evaluation of Vision-Language Models in Japanese]] · [link](https://arxiv.org/abs/2611.33789) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Monitorable-by-design_architec|Monitorable-by-design architectures for a post-Astra world: a compartmentalization-based approach]] · [link](https://arxiv.org/abs/2611.31610) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Evaluation_and_Restoration_of_|Evaluation and Restoration of Safety in Reasoning-Tuned LLMs]] · [link](https://arxiv.org/abs/2611.33515) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-24_radar_Silent_Arbitration_How_Large_L|Silent Arbitration: How Large Language Models Resolve Co-Authoritative Conflicting Instructions]] · [link](https://arxiv.org/abs/2611.27444) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
+- [[2026-11-24_radar_Beyond_Prompt_Heuristics_Asses|Beyond Prompt Heuristics: Assessing Child Safety Alignment in LLMs]] · [link](https://arxiv.org/abs/2611.26965) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_What_a_Calibrated_Probability_|What a Calibrated Probability Hides: Belief-Level Post-Training for Decision Models]] · [link](https://arxiv.org/abs/2611.25168) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Training_Language_Models_for_I|Training Language Models for Introspective Oversight]] · [link](https://arxiv.org/abs/2611.23365) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Swiss-Knife_A_Framework_for_Re|Swiss-Knife: A Framework for Reconfigurable Externalised Multi-Objective Alignment at Decode Time]] · [link](https://arxiv.org/abs/2609.22226) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Safe_AI_Evaluation_A_Systems_P|Safe AI Evaluation: A Systems Perspective]] · [link](https://arxiv.org/abs/2611.24987) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Can_you_make_models_believe_fa|Can you make models believe false facts in the prompt?]] · [link](https://arxiv.org/abs/2611.23938) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

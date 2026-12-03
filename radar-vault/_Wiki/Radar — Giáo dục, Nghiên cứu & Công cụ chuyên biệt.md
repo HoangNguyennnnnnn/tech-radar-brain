@@ -22,7 +22,7 @@ updated: '2026-10-25'
 
 ## Điểm chính
 
-- *[[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở|ASPIRE]]* (NVIDIA) giới thiệu phương pháp học kỹ năng mới cho robot thông qua tinh chỉnh thay vì gradient descent.
+- *[[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục|ASPIRE]]* (NVIDIA) giới thiệu phương pháp học kỹ năng mới cho robot thông qua tinh chỉnh thay vì gradient descent.
 - *EdgeQuake* ứng dụng GraphRAG để cải thiện khả năng truy xuất thông tin từ tài liệu.
 - *V3R1T4S* huy động sức mạnh của AI để giải quyết các bài toán khoa học chưa có lời giải.
 - Các công cụ mô phỏng phần cứng (*Velxio*) và tối ưu hóa hệ thống (*PlxNative*, *Tiny11Builder*) phục vụ các nhu cầu kỹ thuật chuyên sâu.
@@ -52,5 +52,5 @@ updated: '2026-10-25'
 - [[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)]]
 - [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]
 - [[Radar — Hạ tầng, Phần cứng và Năng lượng]]
-- [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở (chi tiết)]]
-- [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]
+- [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục (chi tiết)]]
+- [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]

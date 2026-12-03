@@ -44,5 +44,5 @@ updated: '2026-10-24'
 
 ## Liên quan
 - [[Radar — Công cụ phát triển & Quản lý mã nguồn]]
-- [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]
+- [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]
 - [[Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình (chi tiết)]]

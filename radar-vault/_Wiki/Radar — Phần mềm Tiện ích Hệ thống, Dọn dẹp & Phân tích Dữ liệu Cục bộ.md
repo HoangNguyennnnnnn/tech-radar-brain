@@ -42,6 +42,6 @@ source_count: 6
 - [[2026-10-09_radar_harry0703MangoDisk|harry0703/MangoDisk]] · [link](https://github.com/harry0703/MangoDisk)
 
 ## Liên quan
-- [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]
+- [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính]]
 - [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính (chi tiết)]]
 - [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính]]

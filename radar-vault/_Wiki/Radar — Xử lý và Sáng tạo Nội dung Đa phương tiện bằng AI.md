@@ -24,7 +24,7 @@ updated: '2026-09-06'
 - LiveTalking cung cấp công cụ tạo nhân vật số (digital human) tương tác thời gian thực, hỗ trợ WebRTC, RTMP và tính năng ngắt lời khi nói.
 - Deep-Live-Cam cho phép hoán đổi khuôn mặt (face swap) và tạo deepfake video thời gian thực chỉ với một hình ảnh duy nhất.
 - Modly hỗ trợ dựng mô hình 3D từ hình ảnh hoặc prompt bằng AI chạy hoàn toàn cục bộ trên GPU của người dùng.
-- PDFMathTranslate (pdf2zh) cập nhật phiên bản 2.0, dịch thuật tài liệu khoa học [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] giữ nguyên định dạng, công thức và sơ đồ.
+- PDFMathTranslate (pdf2zh) cập nhật phiên bản 2.0, dịch thuật tài liệu khoa học [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] giữ nguyên định dạng, công thức và sơ đồ.
 
 ## Chi tiết
 

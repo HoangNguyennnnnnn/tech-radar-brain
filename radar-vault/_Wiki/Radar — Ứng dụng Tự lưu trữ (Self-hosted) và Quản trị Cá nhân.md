@@ -40,7 +40,7 @@ source_count: 5
 - [[2026-10-02_radar_homarr-labshomarr|homarr-labs/homarr]] · [link](https://github.com/homarr-labs/homarr)
 
 ## Liên quan
-- [[Radar — Giải pháp Tự Host (Self-Hosted), Truyền thông và Quản lý Doanh nghiệp]]
+- [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống (chi tiết)]]
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]
-- [[Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân]]
+- [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]

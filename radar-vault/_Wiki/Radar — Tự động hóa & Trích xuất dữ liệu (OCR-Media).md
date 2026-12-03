@@ -11,18 +11,18 @@ status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 updated: '2026-10-16'
 ---
 
 # Tự động hóa & Trích xuất dữ liệu (OCR/Media)
 
-> ⚠️ Vấn đề · 9 nguồn · 🗓 🆕 Mới 2026-10-10
+> 📄 Thông tin · 9 nguồn · 🗓 🆕 Mới 2026-10-10
 
 ## Điểm chính
 
-- Công nghệ [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu|OCR]] (Chandra, [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI|olmocr]]) đã đạt đến khả năng xử lý bảng biểu, công thức toán học và bố cục phức tạp với độ chính xác cao.
+- Công nghệ [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|OCR]] (Chandra, [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|olmocr]]) đã đạt đến khả năng xử lý bảng biểu, công thức toán học và bố cục phức tạp với độ chính xác cao.
 - Các công cụ tự động hóa (automation) đang chuyển dịch sang mô hình "chạy ngầm" (background mode) và nhận diện hình ảnh thay vì can thiệp vào bộ nhớ game/ứng dụng.
 - Giải pháp DNS [[Radar — Tiện ích & Ứng dụng Chuyên dụng|ad-blocker]] siêu nhẹ (ESP32-C3) cho thấy [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI|xu hướng tối ưu hóa]] phần cứng cực hạn.
 
@@ -42,5 +42,5 @@ updated: '2026-10-16'
 - [[2026-10-04_radar_pablostanleyyoinks|pablostanley/yoinks]] · [link](https://github.com/pablostanley/yoinks)
 
 ## Liên quan
-- [[Radar — Công cụ xử lý tài liệu & OCR]]
-- [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI]]
+- [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]]
+- [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]]

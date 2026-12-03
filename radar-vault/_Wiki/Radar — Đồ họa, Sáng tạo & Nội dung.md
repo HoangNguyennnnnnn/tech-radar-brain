@@ -38,4 +38,4 @@ source_count: 4
 - [[Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo]]
 - [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI]]
 - [[Radar — Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI (chi tiết)]]
-- [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập (chi tiết)]]
+- [[Radar — Giả lập, Đồ họa và Đa phương tiện (chi tiết)]]

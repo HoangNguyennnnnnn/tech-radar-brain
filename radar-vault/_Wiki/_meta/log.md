@@ -5551,3 +5551,459 @@ orphan=0 broken=0 stale=0
 
 ## [2026-12-03] radar | dedupe-sources
 [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]] ← Radar — Kiến Trúc GraphRAG, Quản Lý Tri Thức & Phân Tích Dữ Liệu · auto · chung 4 nguồn (Jaccard 0.80)
+
+## [2026-12-03] radar | 7 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 58 tin (58 vào chủ đề, 0 bỏ sót) · còn chờ 754
+
+## [2026-12-03] radar | 9 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 57 tin (57 vào chủ đề, 0 bỏ sót) · còn chờ 697
+
+## [2026-12-03] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 54 tin (54 vào chủ đề, 0 bỏ sót) · còn chờ 643
+
+## [2026-12-03] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 59 tin (59 vào chủ đề, 0 bỏ sót) · còn chờ 584
+
+## [2026-12-03] radar | 7 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 55 tin (55 vào chủ đề, 0 bỏ sót) · còn chờ 529
+
+## [2026-12-03] radar | 10 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 60 tin (60 vào chủ đề, 0 bỏ sót) · còn chờ 469
+
+## [2026-12-03] radar | 8 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 57 tin (57 vào chủ đề, 0 bỏ sót) · còn chờ 412
+
+## [2026-12-03] radar | 7 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 55 tin (55 vào chủ đề, 0 bỏ sót) · còn chờ 357
+
+## [2026-12-03] radar | 6 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 56 tin (56 vào chủ đề, 0 bỏ sót) · còn chờ 301
+
+## [2026-12-03] radar | 7 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 52 tin (52 vào chủ đề, 0 bỏ sót) · còn chờ 249
+
+## [2026-12-03] radar | 9 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 57 tin (57 vào chủ đề, 0 bỏ sót) · còn chờ 192
+
+## [2026-12-03] radar | 5 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 48 tin (48 vào chủ đề, 0 bỏ sót) · còn chờ 144
+
+## [2026-12-03] radar | 7 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 57 tin (57 vào chủ đề, 0 bỏ sót) · còn chờ 87
+
+## [2026-12-03] radar | 10 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 56 tin (56 vào chủ đề, 0 bỏ sót) · còn chờ 31
+
+## [2026-12-03] radar | 4 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 31 tin (31 vào chủ đề, 0 bỏ sót) · còn chờ 0
+
+## [2026-12-03] radar | rekind
+[[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Hạ tầng, Mạng & Bảo mật]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Công cụ năng suất & Tiện ích Desktop]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — An ninh, Kiểm thử và Đánh giá AI]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Bảo mật, Mạng & Công cụ tiện ích]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Tiện ích đa phương tiện & Phần cứng]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Bảo mật, Quyền riêng tư và Mạng]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — AI trong sáng tạo nội dung & Đa phương tiện]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — An ninh mạng, Bảo mật và Mạng riêng tư]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Công cụ tự động hóa & Tiện ích Desktop]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Công cụ phát triển & Quản lý hệ thống]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — An ninh mạng, Giám sát và Kiểm thử Tự động]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | rekind
+[[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team]] → thông tin · 0 vấn đề
+
+## [2026-12-03] radar | merge
+[[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]] ← [[Radar — Thư viện Đồ hoạ, Trực quan hoá Dữ liệu và Xử lý Ảnh]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]] ← Radar — Thư viện Đồ hoạ, Trực quan hoá Dữ liệu và Xử lý Ảnh · judge · CÙNG — cùng phạm vi đồ hoạ và trực quan hoá dữ liệu, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]] ← [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]] ← Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game · judge · CÙNG — cùng phạm vi công cụ AI sáng tạo nội dung, đồ hoạ, game, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]] ← [[Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]] ← Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung · judge · CÙNG — cùng phạm vi kỹ năng và công cụ cho AI coding agent, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]] ← [[Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]] ← Radar — Tiện ích hệ thống, công cụ mạng và quy chuẩn phần mềm · judge · CÙNG — cùng phạm vi tiện ích hệ thống và công cụ mạng, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Phát triển ứng dụng và Trình biên dịch]] ← [[Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Phát triển ứng dụng và Trình biên dịch]] ← Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch · judge · CÙNG — cùng phạm vi khung phát triển, thư viện và trình biên dịch, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]] ← [[Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]] ← Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ · judge · CÙNG — cùng phạm vi xử lý, biên tập ảnh-video cục bộ, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]] ← [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]] ← Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent · judge · CÙNG — cùng phạm vi agent AI điều khiển máy tính và thiết bị, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tối ưu hóa mô hình & Hiệu năng AI]] ← [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tối ưu hóa mô hình & Hiệu năng AI]] ← Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa · judge · CÙNG — cùng phạm vi tối ưu và nén mô hình AI, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]] ← [[Radar — Hướng dẫn & Tài liệu học tập]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]] ← Radar — Hướng dẫn & Tài liệu học tập · judge · CÙNG — cùng phạm vi tài liệu học tập, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]] ← [[Radar — Tài liệu Học tập & Phát triển Bản thân]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]] ← Radar — Tài liệu Học tập & Phát triển Bản thân · judge · CÙNG — cùng phạm vi tài liệu học tập, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]] ← [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]] ← Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local · judge · CÙNG — cùng phạm vi trợ lý AI cá nhân chạy cục bộ, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]] ← [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]] ← Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ · judge · CÙNG — cùng phạm vi trợ lý, ứng dụng AI cục bộ trên desktop, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]] ← [[Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]] ← Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu · judge · CÙNG — cùng phạm vi đồ hoạ và trực quan hoá dữ liệu, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] ← [[Radar — Giải pháp Thực thi & Phục vụ Mô hình AI Cục bộ trên Phần cứng Cá nhân]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] ← Radar — Giải pháp Thực thi & Phục vụ Mô hình AI Cục bộ trên Phần cứng Cá nhân · judge · CÙNG — cùng phạm vi hạ tầng huấn luyện và phục vụ mô hình AI, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] ← [[Radar — Hạ tầng Phục vụ (Serving) và Huấn luyện mô hình AI]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] ← Radar — Hạ tầng Phục vụ (Serving) và Huấn luyện mô hình AI · judge · CÙNG — cùng phạm vi hạ tầng huấn luyện và phục vụ mô hình AI, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]] ← [[Radar — Công cụ AI tạo nội dung & Đồ họa]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]] ← Radar — Công cụ AI tạo nội dung & Đồ họa · judge · CÙNG — cùng phạm vi công cụ AI sáng tạo nội dung, đồ hoạ, game, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]] ← [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]] ← Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở · judge · CÙNG — cùng phạm vi ứng dụng và tiện ích mã nguồn mở, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]] ← [[Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]] ← Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân · judge · CÙNG — cùng phạm vi ứng dụng tự host, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]] ← [[Radar — Giải pháp Tự Host (Self-Hosted), Truyền thông và Quản lý Doanh nghiệp]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]] ← Radar — Giải pháp Tự Host (Self-Hosted), Truyền thông và Quản lý Doanh nghiệp · judge · CÙNG — cùng phạm vi ứng dụng tự host, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]] ← [[Radar — Tài nguyên Học tập và Phát triển Cộng đồng]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]] ← Radar — Tài nguyên Học tập và Phát triển Cộng đồng · judge · CÙNG — cùng phạm vi tài liệu học tập, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu]] ← [[Radar — Phát triển ứng dụng và Trình biên dịch]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu]] ← Radar — Phát triển ứng dụng và Trình biên dịch · judge · CÙNG — cùng phạm vi khung phát triển, thư viện và trình biên dịch, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]] ← [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]] ← Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game · judge · CÙNG — cùng phạm vi công cụ AI sáng tạo nội dung, đồ hoạ, game, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &]] ← [[Radar — Khung tác vụ và điều phối đa AI Agent]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &]] ← Radar — Khung tác vụ và điều phối đa AI Agent · judge · CÙNG — cùng phạm vi khung điều phối đa agent, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ Phát triển & Nền tảng Hệ thống]] ← [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công cụ Phát triển & Nền tảng Hệ thống]] ← Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng · judge · CÙNG — cùng phạm vi công cụ phát triển đa nền tảng, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân]] ← [[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân]] ← Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers) · judge · CÙNG — cùng phạm vi tài liệu học tập, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)]] ← [[Radar — Hạ Tầng AI Gateway, Tối Ưu Inference & Chạy Mô Hình Cục Bộ]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)]] ← Radar — Hạ Tầng AI Gateway, Tối Ưu Inference & Chạy Mô Hình Cục Bộ · judge · CÙNG — cùng phạm vi hạ tầng, gateway và suy luận LLM, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ tầng & Gateway cho LLM]] ← [[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Hạ tầng & Gateway cho LLM]] ← Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference) · judge · CÙNG — cùng phạm vi hạ tầng, gateway và suy luận LLM, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team]] ← [[Radar — An ninh mạng, Giám sát và Kiểm thử Tự động]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team]] ← Radar — An ninh mạng, Giám sát và Kiểm thử Tự động · judge · CÙNG — cùng phạm vi công cụ an ninh mạng và kiểm thử xâm nhập, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]] ← [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]] ← Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent · judge · CÙNG — cùng phạm vi agent AI điều khiển máy tính và thiết bị, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]] ← [[Radar — Công cụ xử lý tài liệu & OCR]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]] ← Radar — Công cụ xử lý tài liệu & OCR · judge · CÙNG — cùng phạm vi OCR và xử lý tài liệu, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]] ← [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]] ← Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu · judge · CÙNG — cùng phạm vi OCR và xử lý tài liệu, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]] ← [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]] ← Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI · judge · CÙNG — cùng phạm vi OCR và xử lý tài liệu, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks &]] ← [[Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks &]] ← Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu · judge · CÙNG — cùng phạm vi khung phát triển, thư viện và trình biên dịch, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình]] ← [[Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình]] ← Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển · judge · CÙNG — cùng phạm vi khung phát triển, giả lập và công cụ lập trình, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Giả lập, Đồ họa và Đa phương tiện]] ← [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Giả lập, Đồ họa và Đa phương tiện]] ← Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập · judge · CÙNG — cùng phạm vi giả lập, đồ hoạ và đa phương tiện, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] ← [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] ← Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI · judge · CÙNG — cùng phạm vi hạ tầng huấn luyện và phục vụ mô hình AI, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]] ← [[Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]] ← Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs) · judge · CÙNG — cùng phạm vi công cụ, giao diện AI coding và terminal, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Bảo mật, Quyền riêng tư và Mạng]] ← [[Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Bảo mật, Quyền riêng tư và Mạng]] ← Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted · judge · CÙNG — cùng phạm vi hạ tầng mạng, định danh và bảo mật, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]] ← [[Radar — Trình giả lập và Trình khởi chạy game cổ điển]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]] ← Radar — Trình giả lập và Trình khởi chạy game cổ điển · judge · CÙNG — cùng phạm vi giả lập và game cổ điển, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Phát triển & Tối ưu hóa mô hình AI]] ← [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Phát triển & Tối ưu hóa mô hình AI]] ← Radar — Tối ưu hóa mô hình & Hiệu năng AI · judge · CÙNG — cùng phạm vi tối ưu và nén mô hình AI, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành]] ← [[Radar — Bộ công cụ Agent Skills, Tiện ích Mở rộng & Bộ nhớ Dữ liệu]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành]] ← Radar — Bộ công cụ Agent Skills, Tiện ích Mở rộng & Bộ nhớ Dữ liệu · judge · CÙNG — cùng phạm vi bộ kỹ năng cho agent, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]] ← [[Radar — Phần mềm Hệ thống, Tiện ích Mạng và Game]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]] ← Radar — Phần mềm Hệ thống, Tiện ích Mạng và Game · judge · CÙNG — cùng phạm vi tiện ích hệ thống và công cụ mạng, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)]] ← [[Radar — Công cụ dòng lệnh, Tiện ích mạng & Tải xuống (CLI & Network Utilities)]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)]] ← Radar — Công cụ dòng lệnh, Tiện ích mạng & Tải xuống (CLI & Network Utilities) · judge · CÙNG — cùng phạm vi tiện ích dòng lệnh và mạng, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]] ← [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]] ← Radar — Mô hình hóa và Tối ưu hóa suy luận AI · judge · CÙNG — cùng phạm vi suy luận mô hình AI và bảo mật dữ liệu, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp]] ← [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp]] ← Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp · judge · CÙNG — cùng phạm vi RAG và phân tích dữ liệu doanh nghiệp, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]] ← [[Radar — An ninh mạng, Giám sát & Tự động hóa Red Team]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu]] ← Radar — An ninh mạng, Giám sát & Tự động hóa Red Team · judge · CÙNG — cùng phạm vi công cụ an ninh mạng và kiểm thử xâm nhập, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tiện ích đa phương tiện & Phần cứng]] ← [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tiện ích đa phương tiện & Phần cứng]] ← Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện · judge · CÙNG — cùng phạm vi tiện ích đa phương tiện và hệ thống, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]] ← [[Radar — Khung phát triển, Đánh giá & Kỹ năng AI phục vụ Lập trình viên]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]] ← Radar — Khung phát triển, Đánh giá & Kỹ năng AI phục vụ Lập trình viên · judge · CÙNG — cùng phạm vi kỹ năng và công cụ cho AI coding agent, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Khung đa agent và hệ thống điều phối AI tự động]] ← [[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Khung đa agent và hệ thống điều phối AI tự động]] ← Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems & · judge · CÙNG — cùng phạm vi khung điều phối đa agent, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]] ← [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]] ← Radar — Trình duyệt và Giao diện lập trình AI trong Terminal · judge · CÙNG — cùng phạm vi công cụ, giao diện AI coding và terminal, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]] ← [[Radar — Mở Rộng Kỹ Năng (Agent Skills), MCP & Tự Động Hóa Thiết Bị]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]] ← Radar — Mở Rộng Kỹ Năng (Agent Skills), MCP & Tự Động Hóa Thiết Bị · judge · CÙNG — cùng phạm vi kỹ năng agent và tự động hoá thiết bị, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]] ← [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]] ← Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First) · judge · CÙNG — cùng phạm vi trợ lý, ứng dụng AI cục bộ trên desktop, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Nghiên cứu & Red Teaming AI]] ← [[Radar — Bảo mật & Red Teaming]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Nghiên cứu & Red Teaming AI]] ← Radar — Bảo mật & Red Teaming · judge · CÙNG — cùng phạm vi red teaming và an toàn AI, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]] ← [[Radar — Ứng dụng Ghi chú AI & Quản trị Tri thức Cá nhân]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công cụ quản lý tri thức & Năng suất cá nhân]] ← Radar — Ứng dụng Ghi chú AI & Quản trị Tri thức Cá nhân · judge · CÙNG — cùng phạm vi quản lý tri thức cá nhân, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]] ← [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]] ← Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở · judge · CÙNG — cùng phạm vi AI trong robot và khoa học, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]] ← [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]] ← Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP · judge · CÙNG — cùng phạm vi tự động hoá hệ điều hành, thiết bị qua MCP, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính]] ← [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính]] ← Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng · judge · CÙNG — cùng phạm vi công cụ tối ưu hệ thống, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] ← [[Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] ← Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak · judge · CÙNG — cùng phạm vi SOC AI và bộ prompt jailbreak, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | merge
+[[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]] ← [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]
+
+## [2026-12-03] radar | dedupe-sources
+[[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]] ← Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models · judge · CÙNG — cùng phạm vi suy luận mô hình AI và bảo mật dữ liệu, chỉ khác cách đặt tên

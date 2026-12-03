@@ -40,5 +40,5 @@ source_count: 4
 
 ## Liên quan
 - [[Radar — Ứng dụng Local-first và Đời sống]]
-- [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local (chi tiết)]]
-- [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]
+- [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications) (chi tiết)]]
+- [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]]

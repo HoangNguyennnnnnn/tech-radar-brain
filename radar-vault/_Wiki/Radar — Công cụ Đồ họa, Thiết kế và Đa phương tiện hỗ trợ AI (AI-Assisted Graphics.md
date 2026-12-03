@@ -41,7 +41,7 @@ updated: '2026-09-27'
 
 ## Liên quan
 - [[Radar — Công cụ Sáng tạo Nội dung và Xử lý Video-Hình ảnh bằng AI]]
-- [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]
+- [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer (chi tiết)]]
 - [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh]]
 - [[Radar — Công cụ AI cho Truyền thông & Khoa học]]

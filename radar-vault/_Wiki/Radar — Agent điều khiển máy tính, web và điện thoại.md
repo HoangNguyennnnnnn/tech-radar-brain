@@ -1,0 +1,32 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["computer use", "GUI agent", "MolmoWeb 2", "Nemotron", "PhoneWorld"]
+updated: 2026-12-03
+status: draft
+source_count: 7
+---
+
+# Agent điều khiển máy tính, web và điện thoại
+
+> 🔬 Nghiên cứu · 7 nguồn · 🗓 🆕 Mới 2026-12-03
+
+## Điểm chính
+
+- Mô hình mới: Ai2 MolmoWeb 2 — agent web thị giác mở huấn luyện bằng RL, công bố cả dữ liệu và mã [[2026-12-02_radar_Introducing_MolmoWeb_2_Advanci|nguồn]]; NVIDIA hướng dẫn post-train Nemotron 3.5 Super VL thành computer-use agent chuyên biệt [[2026-12-01_radar_Post-Train_NVIDIA_Nemotron_35_|nguồn]].
+- Giao diện đổi trong lúc agent suy nghĩ: mô hình 4 'đồng hồ' giải thích vì sao chọn đúng hành động vẫn thất bại [[2026-11-27_radar_One_Step_Four_Clocks_How_GUI_A|nguồn]].
+- Nhanh và rẻ hơn: mô hình nhỏ nháp từng bước, biết khi nào tin bản nháp (Vanguard) [[2026-11-21_radar_Vanguard_Knowing_When_to_Trust|nguồn]]; giới hạn của test-time scaling trong GUI grounding [[2026-11-21_radar_ScaleDiag_Diagnosing_the_Limit|nguồn]]; can thiệp theo ứng viên cho agent chạy cục bộ (CANDID) [[2026-11-21_radar_CANDID_Candidate-Driven_Interv|nguồn]].
+- Môi trường huấn luyện: PhoneWorld dựng môi trường điện thoại kiểm chứng được từ quỹ đạo app thật [[2026-11-21_radar_PhoneWorld_From_Real-App_Traje|nguồn]].
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Agent điều khiển máy tính, web và điện thoại (chi tiết)|Agent điều khiển máy tính, web và điện thoại — chi tiết]]
+
+## Nguồn (7)
+- [[2026-11-27_radar_One_Step_Four_Clocks_How_GUI_A|One Step, Four Clocks: How GUI Agents Fall Out of Step]] · [link](https://arxiv.org/abs/2611.31522) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Vanguard_Knowing_When_to_Trust|Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents]] · [link](https://arxiv.org/abs/2611.23917) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_ScaleDiag_Diagnosing_the_Limit|ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding]] · [link](https://arxiv.org/abs/2611.25297) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_PhoneWorld_From_Real-App_Traje|PhoneWorld: From Real-App Trajectories to Dynamic and Verifiable Environments for Phone-Use Agents]] · [link](https://arxiv.org/abs/2605.29486) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_CANDID_Candidate-Driven_Interv|CANDID: Candidate-Driven Intervention for Disciplined Execution in Local Computer-Use Agents]] · [link](https://arxiv.org/abs/2611.24977) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-12-02_radar_Introducing_MolmoWeb_2_Advanci|Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning]] · [link](https://huggingface.co/blog/allenai/molmoweb2) · 📅 Wed, 02 Dec 2026 15:59:23 GMT
+- [[2026-12-01_radar_Post-Train_NVIDIA_Nemotron_35_|Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents]] · [link](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/) · 📅 2026-11-30T17:48:41Z

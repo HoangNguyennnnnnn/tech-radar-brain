@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 aliases:
 - Infinite Canvas
@@ -17,7 +17,7 @@ source_count: 11
 
 # AI trong sáng tạo nội dung & Đa phương tiện
 
-> ⚠️ Vấn đề · 11 nguồn · 🗓 🆕 Mới 2026-10-26
+> 📄 Thông tin · 11 nguồn · 🗓 🆕 Mới 2026-10-26
 
 ## Điểm chính
 

@@ -14,7 +14,7 @@ source_count: 21
 ## Điểm chính
 
 - Các bộ công cụ điều phối ([[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)|orchestration]]) cho phép gom nhiều AI CLI (Claude Code, Codex, Kiro, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], Grok) vào làm việc song song hoặc theo chuỗi.
-- Trình agent tương tác trực tiếp với thiết bị thực qua giao diện màn hình ([[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent|agent-desktop]]) và điều khiển điện thoại ([[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP|phone-harness]]) không cần jailbreak.
+- Trình agent tương tác trực tiếp với thiết bị thực qua giao diện màn hình ([[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn|agent-desktop]]) và điều khiển điện thoại ([[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP|phone-harness]]) không cần jailbreak.
 - Xu hướng tối giản hóa agent lập trình như mini-swe-agent (chỉ ~100 dòng Python) nhưng đạt hiệu suất >74% trên SWE-bench verified.
 - Tự động hóa quy trình làm việc bằng cách ghi lại thao tác màn hình của con người và chuyển đổi thành Skill/Automation cho AI (Skill Recorder).
 - Khung chuẩn hóa HarnessRouter đề xuất chuẩn giao thức Unified Harness Protocol (UHP) để chuyển đổi linh hoạt giữa 30 nền tảng agent.
@@ -69,10 +69,10 @@ source_count: 21
 - [[2026-11-21_radar_google-researchpaper-orchestra|google-research/paper-orchestra]] · [link](https://github.com/google-research/paper-orchestra)
 
 ## Liên quan
-- [[Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung]]
+- [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
 - [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent]]
-- [[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems &]]
+- [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]
 - [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop]]
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]

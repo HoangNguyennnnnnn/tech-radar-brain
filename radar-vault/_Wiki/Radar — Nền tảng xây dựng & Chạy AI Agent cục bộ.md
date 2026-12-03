@@ -44,7 +44,7 @@ updated: '2026-10-17'
 - [[2026-10-08_radar_morlutorea|morluto/rea]] · [link](https://github.com/morluto/rea)
 
 ## Liên quan
-- [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]
+- [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]]
 - [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống]]
 - [[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị]]
 - [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

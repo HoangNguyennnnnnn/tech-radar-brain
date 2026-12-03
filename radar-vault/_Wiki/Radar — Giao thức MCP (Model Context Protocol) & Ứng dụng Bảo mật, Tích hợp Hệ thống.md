@@ -49,7 +49,7 @@ updated: '2026-10-17'
 - [[2026-09-09_radar_mukul975cve-mcp-server|mukul975/cve-mcp-server]] · [link](https://github.com/mukul975/cve-mcp-server)
 
 ## Liên quan
-- [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP]]
+- [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent (chi tiết)]]

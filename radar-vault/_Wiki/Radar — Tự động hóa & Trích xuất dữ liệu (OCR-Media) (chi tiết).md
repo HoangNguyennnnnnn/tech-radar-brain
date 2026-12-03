@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-detail
 updated: '2026-10-16'
 status: draft
@@ -30,5 +30,5 @@ Các công cụ này giải quyết nhu cầu trích xuất và xử lý dữ li
 - [[2026-10-04_radar_pablostanleyyoinks|pablostanley/yoinks]] · [link](https://github.com/pablostanley/yoinks)
 
 ## Liên quan
-- [[Radar — Công cụ xử lý tài liệu & OCR]]
-- [[Radar — Công nghệ OCR và Xử lý Dữ liệu Tài liệu]]
+- [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]]
+- [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]]

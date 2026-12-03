@@ -18,12 +18,12 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-12-02'
+updated: 2026-12-03
 ---
 
 # Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn
 
-> 📈 Xu hướng · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-02
+> 📈 Xu hướng · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -31,6 +31,18 @@ updated: '2026-12-02'
 - Phone Harness cho phép agent điều khiển iPhone/Android thực tế qua iPhone Mirroring hoặc ADB mà không cần root/jailbreak.
 - Vercel Labs ra mắt agent-desktop sử dụng Accessibility Tree của hệ điều hành thay vì khớp pixel ảnh.
 - Microsoft ra mắt Skill Recorder ghi lại thao tác màn hình để chuyển thành kỹ năng tái sử dụng cho Copilot.
+- Khả năng "Computer Use" và điều khiển thiết bị di động đang chuyển từ thử nghiệm sang các công cụ điều khiển giao diện thực tế.
+- Phone Harness cho phép agent thao tác trên điện thoại iOS/Android thật (cuộn, chạm, đọc màn hình) thông qua kết nối ADB hoặc iPhone Mirroring mà không cần jailbreak.
+- agent-desktop cung cấp CLI và thư viện C truy xuất cây trợ năng (Accessibility Tree) của hệ điều hành, bỏ qua bước nhận diện điểm ảnh (pixel matching).
+- Skill Recorder của Microsoft ghi lại thao tác màn hình của người dùng và chuyển đổi thành quy trình Skill/Automation tái sử dụng cho các Copilot Autopilot.
+- Phát triển các công cụ cho phép [[AI Agent]] tương tác trực tiếp với giao diện máy tính và điện thoại thông minh.
+- Phone Harness hỗ trợ [[AI Agent]] điều khiển điện thoại thật (iOS/Android) qua thao tác cuộn, chạm, gõ phím mà không cần bẻ khóa hay cài phần mềm trên điện thoại.
+- agent-desktop cung cấp giao diện CLI/C trên macOS, Windows và Linux giúp agent đọc cấu trúc cây hỗ trợ truy cập (accessibility tree) của OS để thao tác ứng dụng.
+- Skill Recorder của Microsoft ghi lại hành động của người dùng trên màn hình và tự động chuyển thành quy trình Skill/Automation tái sử dụng cho agent.
+- Khung điều khiển thiết bị thực không cần bẻ khóa (jailbreak) hay cài app trên điện thoại (Phone Harness).
+- Công cụ CLI chuyển đổi giao diện hệ điều hành máy tính thành dạng Accessibility Tree định dạng [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] cho agent tương tác trực tiếp (agent-desktop).
+- Ứng dụng ghi lại thao tác màn hình để tự động chuyển thành quy trình/kỹ năng (Skill) cho AI (Skill Recorder).
+- Hỗ trợ đa nền tảng gồm macOS, Windows, Linux, iOS và Android.
 
 ## Chi tiết
 
@@ -46,5 +58,6 @@ updated: '2026-12-02'
 
 ## Liên quan
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]
-- [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent (chi tiết)]]
-- [[Radar — Khung tương tác Máy tính & Thiết bị thực cho AI Agent (chi tiết)]]
+- [[Radar — Công cụ điều khiển phần cứng & Robot]]
+- [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
+- [[Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent (chi tiết)]]

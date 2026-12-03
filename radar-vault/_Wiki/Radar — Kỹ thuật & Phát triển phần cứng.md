@@ -41,7 +41,7 @@ source_count: 8
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
-- [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng (chi tiết)]]
 - [[Radar — Giả lập Phần cứng, Đồ họa và Kỹ thuật Ngược]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện (chi tiết)]]

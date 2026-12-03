@@ -49,7 +49,7 @@ source_count: 15
 - [[2026-10-07_radar_achilleanshodan-python|achillean/shodan-python]] · [link](https://github.com/achillean/shodan-python)
 
 ## Liên quan
-- [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện]]
+- [[Radar — Tiện ích đa phương tiện & Phần cứng]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện]]
-- [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]
+- [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính]]
 - [[Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo]]

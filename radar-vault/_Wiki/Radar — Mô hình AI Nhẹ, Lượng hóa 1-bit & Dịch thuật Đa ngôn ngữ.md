@@ -33,7 +33,7 @@ source_count: 3
 
 ## Liên quan
 - [[Radar — AI tạo sinh & Công cụ nội dung cục bộ]]
-- [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa (chi tiết)]]
-- [[Radar — Kiến trúc Mô hình AI, Acceleration Kernels & Nén Lượng tử hóa]]
-- [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI (chi tiết)]]
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]

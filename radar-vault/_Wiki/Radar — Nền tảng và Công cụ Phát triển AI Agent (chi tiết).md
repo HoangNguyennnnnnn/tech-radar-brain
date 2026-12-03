@@ -58,7 +58,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **Codync** (58): Nền tảng giao tiếp cho phép nhắn tin và trao đổi công việc với các AI coding agent như đồng nghiệp.
 - **Pi-subagents** (10): Tiện ích cho phép agent Pi ủy quyền và phân chia công việc cho các agent con.
 - **Logto** (37): Hạ tầng xác thực và ủy quyền dành cho các ứng dụng SaaS và ứng dụng AI.
-- **[[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)|SMG]]** (56): Gateway LLM độc lập với engine (engine-agnostic) đạt hiệu suất cao.
+- **[[Radar — Hạ tầng & Gateway cho LLM|SMG]]** (56): Gateway LLM độc lập với engine (engine-agnostic) đạt hiệu suất cao.
 - **Otari** (59): Gateway LLM tương thích với OpenAI, hỗ trợ định tuyến linh hoạt đến nhiều nhà cung cấp mô hình.
 
 ### Bộ nhớ, Dữ liệu và Tích hợp

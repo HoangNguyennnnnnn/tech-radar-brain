@@ -25,7 +25,7 @@ updated: '2026-08-17'
 
 - Sự kết hợp giữa RAG (Retrieval-Augmented Generation) và [[AI Agent]] giúp tối ưu hóa việc khai thác tri thức từ dữ liệu phức tạp.
 - `Atomic` biến các ghi chú Markdown thành một đồ thị tri thức ngữ nghĩa tự lưu trữ, hỗ trợ tìm kiếm vector bằng `sqlite-vec`.
-- `LiteParse` là công cụ phân tích cú pháp [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] cục bộ, tập trung vào tốc độ và phân tích văn bản không gian bằng PDFium mà không cần LLM đám mây.
+- `LiteParse` là công cụ phân tích cú pháp [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] cục bộ, tập trung vào tốc độ và phân tích văn bản không gian bằng PDFium mà không cần LLM đám mây.
 - `RAGFlow` là động cơ RAG mã nguồn mở tích hợp khả năng của Agent, hỗ trợ đồng bộ dữ liệu từ Confluence, Notion, S3 và kết nối với OpenClaw.
 
 ## Chi tiết

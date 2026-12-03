@@ -1,0 +1,37 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["RLVR", "reward model", "LLM judge", "suy luận tiềm ẩn", "post-training"]
+updated: 2026-12-03
+status: draft
+source_count: 12
+---
+
+# Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn
+
+> 🔬 Nghiên cứu · 12 nguồn · 🗓 🆕 Mới 2026-12-03
+
+## Điểm chính
+
+- Giám khảo và phần thưởng: RL thừa hưởng điểm mù của LLM judge chứ không phải tri thức của nó (814 lần chạy RL) [[2026-11-21_radar_Blind_Spots_Travel_Knowledge_S|nguồn]]; phần thưởng đã hiệu chỉnh xác suất (RLCDR) [[2026-11-21_radar_Calibrated_Decision_Rewards_Tr|nguồn]]; tái token hoá làm lệch cập nhật RLVR [[2026-11-24_radar_How_Far_Does_Lossless_Re-token|nguồn]].
+- Tác dụng phụ: LLM ghi nhớ chính ảo giác của mình khi áp công thức huấn luyện thiên suy luận sang miền khác [[2026-11-24_radar_LLMs_Memorize_Their_Own_Halluc|nguồn]]; RL vẫn 'gỡ học' được dữ liệu SFT bị hỏng nặng [[2026-11-24_radar_Reinforcement_Learning_Unlearn|nguồn]].
+- Bài khó và văn bản dài: sinh vết suy luận thay thế đa dạng (DART) [[2026-11-28_radar_Diverse_Alternative_Reasoning_|nguồn]]; giám sát quá trình tầm ngắn cho văn bản dài [[2026-11-24_radar_Breaking_the_Long_Horizon_Shor|nguồn]]; học tóm tắt để kéo dài suy luận [[2026-11-27_radar_Self-Improving_Long-Horizon_Re|nguồn]].
+- Hiệu quả và đa phương thức: suy luận bằng ít token hơn [[2026-11-24_radar_Reasoning_in_Fewer_Tokens_Conc|nguồn]]; ngẫu nhiên động cho suy luận tiềm ẩn (DLaR) [[2026-11-28_radar_DLaR_Dynamic_Stochasticity_Con|nguồn]]; gán tín dụng thị giác (ViCARD) [[2026-11-27_radar_ViCARD_Visual_Credit_Assignmen|nguồn]]; phân bổ giám sát thị giác (VisAlloc) [[2026-11-21_radar_VisAlloc_Allocating_Visual_Sup|nguồn]].
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn (chi tiết)|Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn — chi tiết]]
+
+## Nguồn (12)
+- [[2026-11-28_radar_Diverse_Alternative_Reasoning_|Diverse Alternative Reasoning Traces for Hard Math Problems]] · [link](https://arxiv.org/abs/2611.34928) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
+- [[2026-11-28_radar_DLaR_Dynamic_Stochasticity_Con|DLaR: Dynamic Stochasticity Control for Latent Reasoning in Large Language Models]] · [link](https://arxiv.org/abs/2611.33962) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_ViCARD_Visual_Credit_Assignmen|ViCARD: Visual Credit Assignment with Reward-Gated Distillation for Multimodal Reasoning]] · [link](https://arxiv.org/abs/2611.33437) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Self-Improving_Long-Horizon_Re|Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations]] · [link](https://arxiv.org/abs/2611.31621) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-24_radar_Reinforcement_Learning_Unlearn|Reinforcement Learning Unlearns Corrupted SFT Reasoning]] · [link](https://arxiv.org/abs/2611.26756) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
+- [[2026-11-24_radar_Reasoning_in_Fewer_Tokens_Conc|Reasoning in Fewer Tokens: Concept-Normalized Multilingual Scratchpads and Reversible Model-Adaptive Reasoning Codes]] · [link](https://arxiv.org/abs/2611.27326) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
+- [[2026-11-24_radar_LLMs_Memorize_Their_Own_Halluc|LLMs Memorize Their Own Hallucinations During Post-Training]] · [link](https://arxiv.org/abs/2611.26863) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
+- [[2026-11-24_radar_How_Far_Does_Lossless_Re-token|How Far Does Lossless Re-tokenization Move an RLVR Update?]] · [link](https://arxiv.org/abs/2611.27083) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
+- [[2026-11-24_radar_Breaking_the_Long_Horizon_Shor|Breaking the Long Horizon: Short-Horizon Process Supervision for Long-Form Generation in LLMs]] · [link](https://arxiv.org/abs/2611.27348) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_VisAlloc_Allocating_Visual_Sup|VisAlloc: Allocating Visual Supervision for On-Policy Self-Distillation]] · [link](https://arxiv.org/abs/2611.25069) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Calibrated_Decision_Rewards_Tr|Calibrated Decision Rewards: Training Language Models with a Judge That Knows How Sure It Is]] · [link](https://arxiv.org/abs/2611.25135) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Blind_Spots_Travel_Knowledge_S|Blind Spots Travel, Knowledge Stays Home: What RL Inherits from an LLM Judge]] · [link](https://arxiv.org/abs/2611.25191) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

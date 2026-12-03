@@ -1,25 +1,15 @@
 ---
 type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
-aliases:
-- Claude Code
-- CC-Switch CLI
-- SWE-agent
-- PR Agent
-- Skill Recorder
-- Obsidian Second Brain
-updated: '2026-11-30'
+tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
+aliases: ["Claude Code", "CC-Switch CLI", "SWE-agent", "PR Agent", "Skill Recorder", "Obsidian Second Brain", "mini-swe-agent", "Claude-BugHunter", "PR-Agent", "Expo Skills"]
+updated: 2026-12-03
 status: draft
 source_count: 9
 ---
 
 # Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent
 
-> 📈 Xu hướng · 9 nguồn · 🗓 🆕 Mới 2026-11-28
+> 📈 Xu hướng · 9 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -28,6 +18,16 @@ source_count: 9
 - Claude Code Game Studios biến một phiên AI thành studio phát triển game với 49 agent chuyên biệt.
 - mini-swe-agent đạt trên 74% điểm số SWE-bench verified chỉ với khoảng 100 dòng mã Python.
 - Microsoft ra mắt Skill Recorder tự động ghi lại thao tác màn hình để tạo thành AI Skill cho Copilot.
+- Các bộ kỹ năng (skills) và agent tối giản giúp nâng cao hiệu suất làm việc cho lập trình viên.
+- mini-swe-agent chỉ bao gồm khoảng 100 dòng mã Python nhưng đạt điểm số >74% trên benchmark SWE-bench verified.
+- CC-Switch CLI hỗ trợ quản lý và chuyển đổi nhanh giữa nhiều dòng lệnh AI như Claude Code, Codex, Gemini CLI từ một giao diện TUI.
+- Tích hợp kỹ năng chuyên biệt cho bảo mật ([[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng|Claude-BugHunter]]), đánh giá mã nguồn ([[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình|PR-Agent]]), phát triển ứng dụng di động (Expo Skills) và quản lý dự án.
+- [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống|obsidian-second-brain]] (Crew) tạo bộ nhớ dai dẳng dùng chung giữa các agent (Claude Code, Codex, Cursor, Grok Bot) dưới dạng các tệp [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] trong [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|Obsidian]].
+- mini-swe-agent cô đọng logic [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] vào khoảng 100 dòng mã Python nhưng đạt điểm số >74% trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] SWE-bench verified.
+- CC-Switch CLI hỗ trợ quản lý và chuyển đổi qua lại giữa nhiều môi trường AI CLI (Claude Code, Codex, Gemini, OpenCode...).
+- Claude Code Game Studios biến một phiên làm việc Claude Code thành studio game với 49 agent chuyên biệt và 74 kỹ năng phân cấp theo cấu trúc công ty.
+- PR Agent là công cụ mã nguồn mở kiểm duyệt mã nguồn (PR reviewer) tự động tích hợp với GitHub, GitLab, Bitbucket.
+- Expo Skills cung cấp tri thức chuẩn hóa cho AI agent khi làm việc với dự án Expo và React Native.
 
 ## Chi tiết
 
@@ -45,6 +45,6 @@ source_count: 9
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 
 ## Liên quan
-- [[Radar — Khung phát triển, Đánh giá & Kỹ năng AI phục vụ Lập trình viên]]
 - [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer]]
-- [[Radar — Công cụ lập trình AI, hệ thống kỹ năng và bộ nhớ dùng chung]]
+- [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
+- [[Radar — Các công cụ tiện ích và Bảo mật]]

@@ -30,7 +30,7 @@ Trong lĩnh vực tái tạo 3D, **LingBot-Map (30)** là một mô hình nền 
 
 **G0DM0D3 (38)** là một giao diện chat đa mô hình mã nguồn mở, tập trung vào quyền riêng tư, đẩy giới hạn của lớp hậu huấn luyện cho red teaming và nghiên cứu nhận thức. Nó hỗ trợ 60 mô hình OpenRouter, 44 mô hình Venice và các mô hình cục bộ (Ollama, LM Studio, llama.cpp, vLLM). Các tính năng nổi bật bao gồm GODMODE CLASSIC (5 combo prompt/mô hình chạy song song) và ULTRAPLINIAN (engine đánh giá đa mô hình).
 
-**olmOCR (40)** là bộ công cụ của AllenAI để chuyển đổi [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] và các định dạng tài liệu hình ảnh khác thành văn bản thuần túy, sạch, dễ đọc (Markdown) cho tập dữ liệu/huấn luyện LLM. Nó hỗ trợ công thức, bảng, chữ viết tay, loại bỏ header/footer và tạo ra văn bản với thứ tự đọc tự nhiên. Công cụ này hiệu quả về chi phí (<200 USD/triệu trang) và yêu cầu GPU.
+**olmOCR (40)** là bộ công cụ của AllenAI để chuyển đổi [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] và các định dạng tài liệu hình ảnh khác thành văn bản thuần túy, sạch, dễ đọc (Markdown) cho tập dữ liệu/huấn luyện LLM. Nó hỗ trợ công thức, bảng, chữ viết tay, loại bỏ header/footer và tạo ra văn bản với thứ tự đọc tự nhiên. Công cụ này hiệu quả về chi phí (<200 USD/triệu trang) và yêu cầu GPU.
 
 **gpt-instruct (42)** cung cấp gói prompt và công cụ kiểm thử "jailbreak" cho dòng GPT của Codex. Dự án này tập trung vào việc cải thiện hiệu suất của mô hình trong các tác vụ phức tạp, tính liên tục, xác minh artifact và khả năng rollback, đồng thời nhấn mạnh vào an toàn AI.
 

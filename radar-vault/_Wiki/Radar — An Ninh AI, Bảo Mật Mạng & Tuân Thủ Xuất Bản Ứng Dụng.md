@@ -1,6 +1,6 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
 aliases: ["App Store Compliance", "AiSOC", "Claude-BugHunter", "Jailbreaks", "AIVPN", "honk", "Cybersecurity", "Jailbreak Prompts"]
 updated: 2026-12-03
 status: draft
@@ -9,7 +9,7 @@ source_count: 6
 
 # An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng
 
-> ⚠️ Vấn đề · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-03
+> 📄 Thông tin · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -38,8 +38,8 @@ source_count: 6
 ## Liên quan
 - [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI]]
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak (chi tiết)]]
-- [[Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak (chi tiết)]]
-- [[Radar — Công cụ An ninh Mạng, Giám sát SOC & Quản lý Prompt Jailbreak]]
+- [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak (chi tiết)]]
+- [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — An ninh, Kiểm thử và Đánh giá AI]]
 - [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt]]

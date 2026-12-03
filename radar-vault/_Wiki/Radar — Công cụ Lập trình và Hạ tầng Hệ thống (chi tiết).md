@@ -22,7 +22,7 @@ updated: '2026-11-01'
   - **workmux**: Công cụ quản lý quy trình làm việc song song, kết hợp Git Worktrees và các cửa sổ tmux (hoặc kitty, WezTerm, Zellij) để chạy nhiều tác vụ hoặc AI Agent song song mà không bị xung đột nhánh.
 - **Xử lý tệp và Định dạng**:
   - **ConvertX**: Công cụ chuyển đổi tệp trực tuyến tự lưu trữ viết bằng TypeScript, Bun và Elysia, hỗ trợ hơn 1000 định dạng thông qua các thư viện như FFmpeg, LibreOffice, Pandoc.
-  - **pdf-inspector**: Thư viện Rust tốc độ cao của Firecrawl giúp phân loại [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] (quét hay văn bản gốc) trong 10-50ms và trích xuất văn bản sang định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] sạch mà không cần OCR cho khoảng 54% tài liệu không cần thiết.
+  - **pdf-inspector**: Thư viện Rust tốc độ cao của Firecrawl giúp phân loại [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] (quét hay văn bản gốc) trong 10-50ms và trích xuất văn bản sang định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] sạch mà không cần OCR cho khoảng 54% tài liệu không cần thiết.
   - **{fmt}**: Thư viện định dạng mã nguồn mở cho C++ cung cấp giải pháp thay thế nhanh và an toàn cho C stdio và C++ iostreams.
 - **Hệ sinh thái Rust**:
   - **wgpu**: API đồ họa đa nền tảng, an toàn viết bằng Rust thuần, đóng vai trò cốt lõi cho tích hợp WebGPU trong Firefox, Servo và Deno.

@@ -45,7 +45,7 @@ source_count: 8
 - [[2026-09-26_radar_FosowlagenticSeek|Fosowl/agenticSeek]] · [link](https://github.com/Fosowl/agenticSeek)
 
 ## Liên quan
-- [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]
+- [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]]
 - [[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ]]
 - [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
 - [[Radar — Hạ tầng AI, Runtime & Công cụ tối ưu hóa]]

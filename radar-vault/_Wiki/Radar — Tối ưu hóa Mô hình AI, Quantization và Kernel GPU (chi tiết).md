@@ -29,4 +29,4 @@ Tập trung vào tối ưu hóa chi phí tính toán và tốc độ suy luận 
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
 
 ## Liên quan
-- [[Radar — Tối ưu hóa mô hình & Hiệu năng AI]]
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI]]

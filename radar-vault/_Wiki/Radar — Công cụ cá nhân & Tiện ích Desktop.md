@@ -46,6 +46,6 @@ source_count: 12
 - [[2026-10-18_radar_hmjz100LinkSwift|hmjz100/LinkSwift]] · [link](https://github.com/hmjz100/LinkSwift)
 
 ## Liên quan
-- [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện (chi tiết)]]
+- [[Radar — Tiện ích đa phương tiện & Phần cứng (chi tiết)]]
 - [[Radar — Ứng dụng & Tiện ích người dùng]]
 - [[Radar — Ứng dụng Desktop Local, Đa phương tiện và Công cụ Sáng tạo]]

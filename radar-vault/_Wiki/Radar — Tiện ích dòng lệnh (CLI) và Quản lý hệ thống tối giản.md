@@ -24,7 +24,7 @@ updated: '2026-10-05'
 ## Điểm chính
 
 - Các công cụ dòng lệnh hiện đại tập trung vào việc cải thiện trải nghiệm người dùng (UX) thông qua giao diện tương tác trực quan.
-- Trình duyệt web chạy trực tiếp trong terminal ([[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal|terminal-browser]]) hỗ trợ các agent lập trình và xem trước trang web qua SSH.
+- Trình duyệt web chạy trực tiếp trong terminal ([[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|terminal-browser]]) hỗ trợ các agent lập trình và xem trước trang web qua SSH.
 - Ứng dụng quản lý SSH & SFTP đa nền tảng (Submarine) viết bằng Rust và Tauri thay thế các công cụ truyền thống như PuTTY và WinSCP.
 - Tiện ích phân tích dung lượng đĩa (Dust) viết bằng Rust cung cấp biểu đồ trực quan hơn lệnh `du` truyền thống.
 - Trình quản lý cửa sổ dạng xếp gạch (Rift) mang lại hiệu năng cao và hoạt ảnh mượt mà cho hệ điều hành macOS.
@@ -42,7 +42,7 @@ updated: '2026-10-05'
 - [[2026-09-25_radar_mesamirhMovieBox-Tui|mesamirh/MovieBox-Tui]] · [link](https://github.com/mesamirh/MovieBox-Tui)
 
 ## Liên quan
-- [[Radar — Công cụ dòng lệnh, Tiện ích mạng & Tải xuống (CLI & Network Utilities)]]
+- [[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)]]
 - [[Radar — Công cụ dòng lệnh và Tiện ích hệ thống]]
 - [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]
 - [[Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển (chi tiết)]]

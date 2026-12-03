@@ -29,4 +29,4 @@ Trào lưu "[[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điề
 
 ## Liên quan
 - [[Radar — Hệ thống Email Tự lưu trữ]]
-- [[Radar — Giải pháp Tự Host (Self-Hosted), Truyền thông và Quản lý Doanh nghiệp]]
+- [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]

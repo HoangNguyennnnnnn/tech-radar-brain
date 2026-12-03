@@ -37,5 +37,5 @@ source_count: 4
 ## Liên quan
 - [[Radar — Trải nghiệm Người dùng và Giao diện]]
 - [[Radar — Phần mềm Tiện ích Hệ thống, Dọn dẹp & Phân tích Dữ liệu Cục bộ (chi tiết)]]
-- [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện]]
-- [[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện (chi tiết)]]
+- [[Radar — Tiện ích đa phương tiện & Phần cứng]]
+- [[Radar — Tiện ích đa phương tiện & Phần cứng (chi tiết)]]

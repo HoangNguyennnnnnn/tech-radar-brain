@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Rust
 - Iced
@@ -12,9 +6,15 @@ aliases:
 - Toasty ORM
 - Reth
 - Dust
-updated: '2026-10-03'
-status: draft
 source_count: 5
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-03'
 ---
 
 # Hệ sinh thái Lập trình Hệ thống & Ngôn ngữ Rust
@@ -41,4 +41,4 @@ source_count: 5
 - [[2026-09-27_radar_bootandydust|bootandy/dust]] · [link](https://github.com/bootandy/dust)
 
 ## Liên quan
-- [[Radar — Lập trình Hệ thống, Thư viện và Trình biên dịch]]
+- [[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks &]]

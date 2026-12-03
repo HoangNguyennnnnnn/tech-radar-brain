@@ -32,4 +32,4 @@ Dành cho người sáng tạo chuyên nghiệp, **PhotoSuite** (23) là phần 
 
 ## Liên quan
 - [[Radar — Công cụ tự động hóa & Tiện ích Desktop]]
-- [[Radar — Trợ lý AI Cá nhân & Studio Lập trình Chạy Local]]
+- [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]]

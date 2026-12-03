@@ -54,7 +54,7 @@ source_count: 15
 ## Liên quan
 - [[Radar — Tiện ích Số, OSINT và Công cụ Chuyên biệt]]
 - [[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)]]
-- [[Radar — Công cụ dòng lệnh, Tiện ích mạng & Tải xuống (CLI & Network Utilities)]]
+- [[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)]]
 - [[Radar — Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản]]
 - [[Radar — Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển]]
 - [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]

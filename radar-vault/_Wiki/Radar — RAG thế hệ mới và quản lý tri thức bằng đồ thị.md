@@ -42,7 +42,7 @@ updated: '2026-10-25'
 - [[2026-08-31_radar_yifanfeng97Hyper-Extract|yifanfeng97/Hyper-Extract]] · [link](https://github.com/yifanfeng97/Hyper-Extract)
 
 ## Liên quan
-- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]]
+- [[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp]]
 - [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới (chi tiết)]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]

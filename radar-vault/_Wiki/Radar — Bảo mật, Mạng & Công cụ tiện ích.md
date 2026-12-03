@@ -10,14 +10,14 @@ status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 updated: '2026-11-21'
 ---
 
 # Bảo mật, Mạng & Công cụ tiện ích
 
-> ⚠️ Vấn đề · 4 nguồn · 🗓 🆕 Mới 2026-07-30
+> 📄 Thông tin · 4 nguồn · 🗓 🆕 Mới 2026-07-30
 
 ## Điểm chính
 

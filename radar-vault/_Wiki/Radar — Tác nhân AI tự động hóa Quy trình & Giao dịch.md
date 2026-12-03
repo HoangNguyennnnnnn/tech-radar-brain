@@ -44,7 +44,7 @@ updated: '2026-10-05'
 - [[2026-09-10_radar_TauricResearchTradingAgents|TauricResearch/TradingAgents]] · [link](https://github.com/TauricResearch/TradingAgents)
 
 ## Liên quan
-- [[Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)]]
+- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]
 - [[Radar — AI Agent trong Thương mại & Bán hàng (AI Agents in Commerce & Sales)]]
 - [[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán (chi tiết)]]
 - [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI]]

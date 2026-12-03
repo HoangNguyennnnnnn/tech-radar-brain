@@ -1,0 +1,46 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-12-03
+status: draft
+source_count: 14
+---
+
+# Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý]] · 14 nguồn · 🗓 2026-12-03
+
+## Tổng hợp đầy đủ
+
+14 bài arXiv về học máy cho mô phỏng và tính toán khoa học, kỹ thuật.
+
+- PINN-Slicer: tận dụng đối xứng quay để giải phương trình quỹ đạo photon quanh hố đen bằng mạng nơ-ron có ràng buộc vật lý trên miền dài mà không phải huấn luyện lại. [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|nguồn]]
+- Hệ đa agent tự khám phá meta-solver tối ưu Pareto cho phương trình đạo hàm riêng — đề xuất, phản biện, cài đặt, đánh giá tổ hợp Krylov, tiền điều kiện… [[2026-11-27_radar_Multi-agent_System_for_Automat|nguồn]]
+- Mạng toán tử khả nghịch có ràng buộc địa vật lý cho nghịch đảo địa vật lý kiểu Bayes, thay MCMC vốn tốn quá nhiều mô phỏng thuận. [[2026-11-27_radar_Geophysics-informed_invertible|nguồn]]
+- Huấn luyện trình mô phỏng vật lý lai qua các 'công tắc cứng' (đường dây điện ngắt, ô lưới bốc cháy, mô não khử cực) — nơi hàm mất mát gián đoạn. [[2026-11-27_radar_Flipping_the_Coins_Training_Ph|nguồn]]
+- Học liên kết có định lượng bất định qua trao đổi nhãn giả cho học toán tử ngẫu nhiên (phương trình đạo hàm riêng ngẫu nhiên). [[2026-11-27_radar_Federated_Learning_with_Uncert|nguồn]]
+- Khám phá phương trình tổn hao lõi từ dạng tường minh bằng nhận dạng thưa ký hiệu — chính xác hơn phương trình Steinmetz mà vẫn diễn giải được. [[2026-11-27_radar_Discovering_Explicit_Magnetic_|nguồn]]
+- λSplit: tách phổ tự giám sát có nhận biết nội dung cho kính hiển vi huỳnh quang, thay phương pháp từng pixel dùng bình phương tối thiểu. [[2026-11-21_radar_lambdaSplit_Self-Supervised_Co|nguồn]]
+- Ngoại suy theo thời gian sự truyền sóng địa chấn đàn hồi trong môi trường phân lớp bằng toán tử nơ-ron. [[2026-11-21_radar_Temporal_Extrapolation_of_Elas|nguồn]]
+- Tìm biên Pareto: truy xuất đa mục tiêu cho dữ liệu khoa học dị phương thức trong vũ trụ học (các khảo sát phủ vùng trời và bước sóng khác nhau). [[2026-11-21_radar_Searching_the_Pareto_Front_Mul|nguồn]]
+- Lập trình khoa học bằng LLM — bằng chứng từ phân tích phần tử hữu hạn: mở rộng FEM-Bench lên 17 tác vụ phi tuyến, phụ thuộc lịch sử, nơi tính đúng số học là then chốt. [[2026-11-21_radar_Scientific_Coding_with_Large_L|nguồn]]
+- Điều kiện hoá theo trạng thái PDE cho bộ tối ưu học được của mạng nơ-ron có ràng buộc vật lý (PINN). [[2026-11-21_radar_PDE-State_Conditioning_for_Lea|nguồn]]
+- Học liên kết mô hình thay thế khí động học ô tô bằng bộ tối ưu phổ — CFD mất hàng giờ, dữ liệu thiết kế là tài sản độc quyền của từng hãng. [[2026-11-21_radar_Federated_Learning_of_Car_Aero|nguồn]]
+- DS3M: mô hình không gian trạng thái có cấu trúc sâu cho nhận dạng hệ động lực phi tuyến, chạy hiệu quả trên phần cứng hiện đại. [[2026-11-21_radar_DS3M_Deep_structured_state_spa|nguồn]]
+- Vượt rào rời rạc hoá khi học mô phỏng vật lý liên tục từ quan sát thưa và phân bố ngẫu nhiên. [[2026-11-21_radar_Breaking_the_Discretization_Ba|nguồn]]
+
+## Nguồn (14)
+- [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|PINN-Slicer: Exploiting Rotational Symmetry to Solve the Photon Orbit Equation Around a Black Hole]] · [link](https://arxiv.org/abs/2611.33953) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Multi-agent_System_for_Automat|Multi-agent System for Automatic Discovery of Pareto-optimal Meta-solvers for PDEs]] · [link](https://arxiv.org/abs/2611.31611) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Geophysics-informed_invertible|Geophysics-informed invertible operator network for Bayesian geophysical inversion]] · [link](https://arxiv.org/abs/2611.33178) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Flipping_the_Coins_Training_Ph|Flipping the Coins: Training Physical Simulators through Hard Switches]] · [link](https://arxiv.org/abs/2611.33716) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Federated_Learning_with_Uncert|Federated Learning with Uncertainty Quantification on Pseudo Label Exchange]] · [link](https://arxiv.org/abs/2611.33395) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Discovering_Explicit_Magnetic_|Discovering Explicit Magnetic Core-Loss Equations via Symbolic Sparse Identification]] · [link](https://arxiv.org/abs/2611.33364) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_lambdaSplit_Self-Supervised_Co|{\lambda}Split: Self-Supervised Content-Aware Spectral Unmixing for Fluorescence Microscopy]] · [link](https://arxiv.org/abs/2603.23647) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Temporal_Extrapolation_of_Elas|Temporal Extrapolation of Elastic Seismic Wave Propagation in Layered Media Using Neural Operators]] · [link](https://arxiv.org/abs/2611.25130) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Searching_the_Pareto_Front_Mul|Searching the Pareto Front: Multi-Objective Retrieval for Heterogeneous Scientific Modalities]] · [link](https://arxiv.org/abs/2611.23639) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Scientific_Coding_with_Large_L|Scientific Coding with Large Language Models: Evidence from Finite Element Analysis]] · [link](https://arxiv.org/abs/2611.21176) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_PDE-State_Conditioning_for_Lea|PDE-State Conditioning for Learned Optimization Using Physics-Informed Neural Networks]] · [link](https://arxiv.org/abs/2611.25185) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Federated_Learning_of_Car_Aero|Federated Learning of Car Aerodynamics Surrogates with Spectral Optimizers]] · [link](https://arxiv.org/abs/2611.25300) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_DS3M_Deep_structured_state_spa|DS3M: Deep structured state space models for nonlinear system identification on modern hardware]] · [link](https://arxiv.org/abs/2611.25274) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Breaking_the_Discretization_Ba|Breaking the Discretization Barrier of Continuous Physics Simulation Learning]] · [link](https://arxiv.org/abs/2509.17955) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

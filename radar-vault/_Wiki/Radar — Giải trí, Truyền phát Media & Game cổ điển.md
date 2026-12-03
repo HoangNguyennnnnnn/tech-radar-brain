@@ -45,7 +45,7 @@ updated: '2026-10-04'
 - [[2026-09-27_radar_Alban1911Rose|Alban1911/Rose]] · [link](https://github.com/Alban1911/Rose)
 
 ## Liên quan
-- [[Radar — Trình giả lập và Trình khởi chạy game cổ điển]]
+- [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D (chi tiết)]]
 - [[Radar — Công nghệ Game, Giả lập và Đồ họa 3D]]
 - [[Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng]]

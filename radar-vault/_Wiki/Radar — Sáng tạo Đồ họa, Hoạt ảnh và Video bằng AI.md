@@ -38,6 +38,6 @@ source_count: 3
 ## Liên quan
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]
 - [[Radar — Đồ họa, Sáng tạo & Nội dung]]
-- [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]
-- [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập (chi tiết)]]
-- [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập]]
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
+- [[Radar — Giả lập, Đồ họa và Đa phương tiện (chi tiết)]]
+- [[Radar — Giả lập, Đồ họa và Đa phương tiện]]

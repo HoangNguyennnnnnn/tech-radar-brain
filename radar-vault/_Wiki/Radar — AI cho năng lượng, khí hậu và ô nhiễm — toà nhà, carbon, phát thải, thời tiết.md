@@ -1,0 +1,30 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["hiệu quả năng lượng", "lưu trữ carbon", "phát thải giao thông", "GraphCast", "HVAC"]
+updated: 2026-12-03
+status: draft
+source_count: 5
+---
+
+# AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết
+
+> 🔬 Nghiên cứu · 5 nguồn · 🗓 🆕 Mới 2026-12-03
+
+## Điểm chính
+
+- Toà nhà: world model môi trường trong nhà giúp RL vượt quán tính nhiệt để tiết kiệm năng lượng (SDG 11, 13) [[2026-11-28_radar_Improving_Building_Energy_Effi|nguồn]]; nên ràng buộc hay vô hướng hoá yêu cầu tiện nghi khi tối thiểu chi phí điều khiển HVAC [[2026-11-28_radar_Should_Service_Requirements_Be|nguồn]].
+- Lưu trữ carbon địa chất: FlowersBench đánh giá mô hình thay thế qua nhiều cấu trúc địa chất [[2026-11-27_radar_FlowersBench_A_FluidFlower-Ins|nguồn]].
+- Ô nhiễm không khí đô thị: mô hình phát thải giao thông mức trung mô dung hoà tốc độ và độ chính xác [[2026-11-27_radar_Deep_Learning-Based_Mesoscopic|nguồn]].
+- Thời tiết: kiểm toán động lực học được bên trong GraphCast bằng sparse autoencoder [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|nguồn]].
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết (chi tiết)|AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết — chi tiết]]
+
+## Nguồn (5)
+- [[2026-11-28_radar_Should_Service_Requirements_Be|Should Service Requirements Be Scalarized or Constrained When Minimizing Costs? A Case Study on HVAC Control]] · [link](https://arxiv.org/abs/2611.33946) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
+- [[2026-11-28_radar_Improving_Building_Energy_Effi|Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning]] · [link](https://arxiv.org/abs/2611.33764) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_FlowersBench_A_FluidFlower-Ins|FlowersBench: A FluidFlower-Inspired Dataset for Benchmarking Carbon Storage Surrogates Across Geological Structures]] · [link](https://arxiv.org/abs/2611.33335) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Deep_Learning-Based_Mesoscopic|Deep Learning-Based Mesoscopic Emission Modeling]] · [link](https://arxiv.org/abs/2611.33179) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|Auditing Learned Dynamics in Weather Models]] · [link](https://arxiv.org/abs/2611.25119) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

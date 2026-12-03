@@ -1,0 +1,31 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["world model", "world action model", "Gaussian 3D", "lập kế hoạch dài hạn"]
+updated: 2026-12-03
+status: draft
+source_count: 6
+---
+
+# World model — video dài hạn, 3D thời gian thực, lập kế hoạch, xã hội ảo
+
+> 🔬 Nghiên cứu · 6 nguồn · 🗓 🆕 Mới 2026-12-03
+
+## Điểm chính
+
+- Nhất quán và điều khiển: world model video dài hạn với tiền nghiệm 3D giữ hình học, điều khiển camera chính xác (VivaWorld) [[2026-11-27_radar_VivaWorld_Long-Horizon_Video_W|nguồn]]; sinh tour camera từ một ảnh đúng hướng và quãng đường (DreamTour) [[2026-11-27_radar_DreamTour_Layout_Steering_for_|nguồn]].
+- Hành động: học động lực có điều kiện hành động trực tiếp trên Gaussian 3D, 'tưởng tượng 3D' thời gian thực (SplatWAM) [[2026-11-27_radar_SplatWAM_Splatting_World_Actio|nguồn]].
+- Lập kế hoạch dài hạn: bộ nhớ sinh và kinh nghiệm cho lập kế hoạch theo mục tiêu con (GEMS) [[2026-11-21_radar_GEMS_Generation_and_Experience|nguồn]]; world model quan hệ dạng đồ thị cho môi trường embodied và web [[2026-11-21_radar_Embodied_Graph_A_Relational_Wo|nguồn]].
+- 'Social world model': xã hội ảo bền vững với nhân vật tự trị, đòi giữ nhân quả xã hội giữa các sự kiện [[2026-12-01_radar_Toward_Social_World_Models_Eme|nguồn]].
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — World model — video dài hạn, 3D thời gian thực, lập kế hoạch, xã hội ảo (chi tiết)|World model — video dài hạn, 3D thời gian thực, lập kế hoạch, xã hội ảo — chi tiết]]
+
+## Nguồn (6)
+- [[2026-12-01_radar_Toward_Social_World_Models_Eme|Toward Social World Models: Emergent Stories and Playable Cinematic Worlds]] · [link](https://arxiv.org/abs/2611.35062) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
+- [[2026-11-27_radar_VivaWorld_Long-Horizon_Video_W|VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors]] · [link](https://arxiv.org/abs/2611.33591) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_SplatWAM_Splatting_World_Actio|SplatWAM: Splatting World Action Models for Real-Time 3D Imagination]] · [link](https://arxiv.org/abs/2611.33467) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_DreamTour_Layout_Steering_for_|DreamTour: Layout Steering for Training-Free World Exploration]] · [link](https://arxiv.org/abs/2611.33378) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_GEMS_Generation_and_Experience|GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning]] · [link](https://arxiv.org/abs/2611.25134) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Embodied_Graph_A_Relational_Wo|Embodied Graph: A Relational World Model for Long-Horizon Tasks]] · [link](https://arxiv.org/abs/2611.24115) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

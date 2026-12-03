@@ -37,4 +37,4 @@ updated: '2026-10-17'
 - [[2026-10-09_radar_manaflow-aicmux|manaflow-ai/cmux]] · [link](https://github.com/manaflow-ai/cmux)
 
 ## Liên quan
-- [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]]
+- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]

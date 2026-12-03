@@ -36,4 +36,4 @@ Nhóm này bao gồm các công cụ phục vụ nhu cầu hàng ngày của ng�
 - [[2026-11-01_radar_daeuniversehonk|daeuniverse/honk]] · [link](https://github.com/daeuniverse/honk)
 
 ## Liên quan
-- [[Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ]]
+- [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]]

@@ -24,7 +24,7 @@ updated: '2026-10-24'
 
 - **[[Radar — -Hạ tầng dữ liệu & RAG cho AI-|FalkorDB]]** là cơ sở dữ liệu đồ thị cực nhanh sử dụng ma trận thưa (sparse matrices) và đại số tuyến tính, tối ưu cho GraphRAG.
 - **[[Radar — -Hạ tầng dữ liệu & RAG cho AI-|Code-Graph-RAG]]** phân tích cú pháp mã nguồn đa ngôn ngữ bằng Tree-sitter và xây dựng đồ thị cấu trúc trong Memgraph để truy vấn bằng tiếng Anh.
-- **Graphify** chuyển đổi toàn bộ mã nguồn, tài liệu, cấu hình và file [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] thành đồ thị tri thức mà không cần đến cơ sở dữ liệu vector.
+- **Graphify** chuyển đổi toàn bộ mã nguồn, tài liệu, cấu hình và file [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] thành đồ thị tri thức mà không cần đến cơ sở dữ liệu vector.
 - Khóa học **Production [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)|Agentic RAG]]** hướng dẫn xây dựng hệ thống RAG thực tế (arXiv Paper Curator) kết hợp tìm kiếm từ khóa BM25 và [[Radar — Công cụ giám sát và Quan sát hệ thống (Observability)|vector]].
 
 ## Chi tiết
@@ -38,7 +38,7 @@ updated: '2026-10-24'
 - [[2026-08-05_radar_Graphify-Labsgraphify|Graphify-Labs/graphify]] · [link](https://github.com/Graphify-Labs/graphify)
 
 ## Liên quan
-- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]]
+- [[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp]]
 - [[Radar — RAG thế hệ mới và quản lý tri thức bằng đồ thị]]
 - [[Radar — -Hạ tầng dữ liệu & RAG cho AI-]]
 - [[Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến]]

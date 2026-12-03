@@ -1,24 +1,15 @@
 ---
 type: note
-aliases:
-- UniMate
-- Chandra OCR
-- CCF-Deadlines
-- UIUC Coursebook
-- Free Programming Books
-source_count: 6
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["UniMate", "Chandra OCR", "CCF-Deadlines", "UIUC Coursebook", "Free Programming Books", "coursebook", "free-programming-books", "Life Advancement Guide", "CS341 Coursebook", "Han Xiankai"]
+updated: 2026-12-03
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
-updated: '2026-10-07'
+source_count: 6
 ---
 
 # Tài liệu học tập, Nghiên cứu & Phát triển bản thân
 
-> 🔬 Nghiên cứu · 6 nguồn · 🗓 🆕 Mới 2026-10-06
+> 🔬 Nghiên cứu · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -27,6 +18,17 @@ updated: '2026-10-07'
 - **ccf-deadlines** hỗ trợ các nhà nghiên cứu theo dõi thời hạn nộp bài của các hội nghị khoa học máy tính xếp hạng CCF trên toàn thế giới.
 - **"人生进阶指南" (Hành trình tiến bước cuộc đời)** của tác giả Hàn Tiên Khải chia sẻ phương pháp học tập suốt đời kết hợp với AI.
 - **UIUC Coursebook** và **Free Programming Books** cung cấp kho tài liệu học tập lập trình hệ thống và [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|khoa học máy tính]] miễn phí.
+- Các dự án cộng đồng cung cấp tài nguyên học tập lập trình và theo dõi hạn nộp bài báo khoa học hoàn toàn miễn phí.
+- CCF-Deadlines giúp các nhà nghiên cứu theo dõi thời hạn nộp bài của các hội nghị khoa học máy tính xếp hạng CCF trên toàn thế giới.
+- "Nhân sinh tiến giai chỉ nam" (Life Advancement Guide) của tác giả Hàn Tiên Khải chia sẻ phương pháp học tập suốt đời trong kỷ nguyên AI.
+- UIUC phát hành Coursebook - sách giáo khoa mã nguồn mở giới thiệu về lập trình hệ thống bằng ngôn ngữ C.
+- free-programming-books tiếp tục là một trong những kho lưu trữ sách lập trình miễn phí lớn nhất trên GitHub do Free Ebook Foundation quản lý.
+- Tài liệu học tập mở (Open Source Textbook) cho lập trình hệ thống (CS341).
+- Hướng dẫn học tập trọn đời trong kỷ nguyên AI (Life Advancement Guide của Han Xiankai).
+- Kho lưu trữ sách lập trình miễn phí ([[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở|Free Programming Books]]).
+- Cuốn sách "人生进阶指南" (Hướng dẫn tiến bộ cuộc sống) của tác giả Han Xiankai chia sẻ phương pháp học tập trọn đời và cộng tác với AI trong kỷ nguyên mới.
+- Đại học Illinois Urbana-Champaign (UIUC) phát hành giáo trình lập trình hệ thống nhập môn mã nguồn mở (Coursebook) viết bằng ngôn ngữ C.
+- CCF-Deadlines hỗ trợ các nhà nghiên cứu theo dõi thời hạn nộp bài của các hội nghị [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|khoa học máy tính]] xếp hạng CCF trên toàn thế giới qua nhiều nền tảng.
 
 ## Chi tiết
 
@@ -41,6 +43,9 @@ updated: '2026-10-07'
 - [[2026-09-29_radar_EbookFoundationfree-programmin|EbookFoundation/free-programming-books]] · [link](https://github.com/EbookFoundation/free-programming-books)
 
 ## Liên quan
-- [[Radar — Công cụ Đa phương tiện, Đồ họa & Trình giả lập]]
-- [[Radar — Tài liệu học tập & Theo dõi thông tin khoa học (Learning & Academic Trackers)]]
-- [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]
+- [[Radar — Giả lập, Đồ họa và Đa phương tiện]]
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
+- [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]]
+- [[Radar — Tài nguyên Giáo dục Mở (Open Educational Resources)]]
+- [[Radar — Tài nguyên Giáo dục Mở (Open Educational Resources) (chi tiết)]]
+- [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở (chi tiết)]]

@@ -33,7 +33,7 @@ Sự bùng nổ của [[AI Agent]] đang dẫn đến một hệ sinh thái phon
 **Bộ nhớ và Tối ưu hóa Context cho Agent:**
 - Để giải quyết vấn đề "quên" của LLM, các giải pháp bộ nhớ dài hạn đã xuất hiện. `OptMem` (46) cung cấp bộ nhớ vĩnh viễn cho AI agent chỉ với một prompt 426 token, cho phép ghi nhớ, hợp nhất và truy xuất thông tin.
 - `Obsidian Mind` (55) là một vault Obsidian giúp các AI coding agent có bộ nhớ liên tục, ghi lại các cuộc trò chuyện, liên kết, chỉ mục và theo dõi hiệu suất.
-- `XERJ` (24) là công cụ tìm kiếm AI cục bộ tự động lập chỉ mục dữ liệu (code, tài liệu, log, [[Radar — Công cụ xử lý tài liệu & OCR|PDF]]) để giảm lượng token cần thiết (giảm 40 lần so với grep) khi agent cần tham chiếu code.
+- `XERJ` (24) là công cụ tìm kiếm AI cục bộ tự động lập chỉ mục dữ liệu (code, tài liệu, log, [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]]) để giảm lượng token cần thiết (giảm 40 lần so với grep) khi agent cần tham chiếu code.
 - `Headroom` (10) nén đầu ra công cụ, log, RAG chunks và lịch sử hội thoại trước khi đến LLM, giảm 20% token cho coding agent và 60-95% cho JSON mà vẫn giữ nguyên câu trả lời.
 **Ứng dụng [[AI Agent]] Chuyên biệt:**
 - Các agent đang được áp dụng vào nhiều lĩnh vực. `Decepticon` (4) là agent hacking tự động cho Red Team, có thể chạy trên cloud hoặc CLI.

@@ -20,7 +20,7 @@ Công nghệ RAG (Retrieval-Augmented Generation) đang tiến hóa mạnh mẽ 
 
 **RAGFlow** (27) tiếp tục khẳng định vị thế động cơ RAG mã nguồn mở hàng đầu khi tích hợp sâu năng lực Agent, hỗ trợ đồng bộ dữ liệu đa nguồn (Confluence, Notion, S3) và hỗ trợ các mô hình mới nhất như DeepSeek v4. Đối với nhu cầu bảo mật tuyệt đối, **Open Notebook** (43) ra đời như một giải pháp thay thế hoàn hảo cho Google NotebookLM, chạy cục bộ 100%, hỗ trợ hơn 18 nhà cung cấp mô hình và có khả năng tạo podcast đa giọng nói chuyên nghiệp.
 
-Ở lớp xử lý dữ liệu đầu vào, **LiteParse** (18) cung cấp công cụ phân tích [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] không gian tốc độ cao, chạy offline bằng PDFium và Tesseract OCR, tối ưu cho các đường ống RAG. Đặc biệt, dự án **GBrain** (44) do CEO Y Combinator Garry Tan phát triển và sử dụng thực tế cho thấy sức mạnh của một "bộ não AI" tự động tổng hợp thông tin từ lịch họp, email, tweet để làm giàu dữ liệu doanh nghiệp mà không lo rò rỉ thông tin giữa các phòng ban nhờ cơ chế phân quyền nghiêm ngặt.
+Ở lớp xử lý dữ liệu đầu vào, **LiteParse** (18) cung cấp công cụ phân tích [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] không gian tốc độ cao, chạy offline bằng PDFium và Tesseract OCR, tối ưu cho các đường ống RAG. Đặc biệt, dự án **GBrain** (44) do CEO Y Combinator Garry Tan phát triển và sử dụng thực tế cho thấy sức mạnh của một "bộ não AI" tự động tổng hợp thông tin từ lịch họp, email, tweet để làm giàu dữ liệu doanh nghiệp mà không lo rò rỉ thông tin giữa các phòng ban nhờ cơ chế phân quyền nghiêm ngặt.
 
 ---
 

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - PipePipe
 - Exodium
@@ -14,9 +8,15 @@ aliases:
 - Rose
 - Firebase iOS SDK
 - qBittorrent
-updated: '2026-10-03'
-status: draft
 source_count: 9
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-03'
 ---
 
 # Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng

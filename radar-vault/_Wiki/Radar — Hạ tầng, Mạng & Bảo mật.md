@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 aliases:
 - NGINX
@@ -19,7 +19,7 @@ source_count: 12
 
 # Hạ tầng, Mạng & Bảo mật
 
-> ⚠️ Vấn đề · 12 nguồn · 🗓 🆕 Mới 2026-12-01
+> 📄 Thông tin · 12 nguồn · 🗓 🆕 Mới 2026-12-01
 
 ## Điểm chính
 

@@ -30,6 +30,6 @@ source_count: 1
 - [[2026-10-22_radar_ModernRelayomnigraph|ModernRelay/omnigraph]] · [link](https://github.com/ModernRelay/omnigraph)
 
 ## Liên quan
-- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]]
-- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp]]
-- [[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp (chi tiết)]]
+- [[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp]]
+- [[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp]]
+- [[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp (chi tiết)]]

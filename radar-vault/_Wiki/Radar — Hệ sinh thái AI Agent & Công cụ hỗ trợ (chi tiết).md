@@ -27,7 +27,7 @@ Các dự án trong danh sách này tập trung vào việc biến AI từ một
     *   **Cindy** và **LibreChat**: Các nền tảng cung cấp môi trường vận hành (Agent OS) cho phép AI tương tác sâu với hệ thống.
 
 *   **Điều phối, kết nối và hạ tầng cho Agent:**
-    *   **[[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]]**, **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AG Kit]]**, *HarnessRouter*, *[[Radar — Hạ tầng LLM, Gateway và Engine Suy luận (Inference)|SMG]]* (Shepherd Model Gateway) và *Otari*: Đóng vai trò là lớp hạ tầng và "hệ thần kinh" điều phối các swarm (bầy) Agent làm việc song song, hỗ trợ kết nối nhiều mô hình và hạ tầng agent.
+    *   **[[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]]**, **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AG Kit]]**, *HarnessRouter*, *[[Radar — Hạ tầng & Gateway cho LLM|SMG]]* (Shepherd Model Gateway) và *Otari*: Đóng vai trò là lớp hạ tầng và "hệ thần kinh" điều phối các swarm (bầy) Agent làm việc song song, hỗ trợ kết nối nhiều mô hình và hạ tầng agent.
     *   *[[Radar — Môi trường & Công cụ Điều phối Coding Agent|Codync]]* và *OpenClaude*: Cho phép người dùng kết nối nhiều loại agent (Claude, Codex, Gemini, Grok) vào một giao diện thống nhất, hỗ trợ làm việc trên nhiều thiết bị.
     *   **Claude Code**, **Cursor**, và **Codex**: Các agent và công cụ chuyên biệt được tích hợp sâu vào quy trình làm việc để thực hiện các tác vụ lập trình.
     *   **Phone Harness** và **ARTEMIS**: Giải pháp cho phép agent điều khiển thiết bị di động ngoại vi (Android/iOS) để thực hiện các tác vụ thực tế.

@@ -23,7 +23,7 @@ updated: '2026-10-28'
 ## Điểm chính
 
 - Các ứng dụng desktop và web tập trung vào quyền riêng tư, mã nguồn mở và thay thế các phần mềm thương mại đắt đỏ.
-- Bao gồm: chỉnh sửa ảnh (PhotoSuite), dọn dẹp hệ thống ([[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng|MangoDisk]]), quản lý email (Mailflare), [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|web server]] (Caddy), và các công cụ chuyên biệt ([[Radar — Ứng dụng Chuyên biệt và Giải pháp Kỹ thuật|F1 Race Replay]], [[Radar — Thị giác Máy tính và Tái tạo Không gian 3D|LingBot-Map]]).
+- Bao gồm: chỉnh sửa ảnh (PhotoSuite), dọn dẹp hệ thống ([[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|MangoDisk]]), quản lý email (Mailflare), [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|web server]] (Caddy), và các công cụ chuyên biệt ([[Radar — Ứng dụng Chuyên biệt và Giải pháp Kỹ thuật|F1 Race Replay]], [[Radar — Thị giác Máy tính và Tái tạo Không gian 3D|LingBot-Map]]).
 
 ## Chi tiết
 

@@ -43,8 +43,8 @@ updated: '2026-10-12'
 
 ## Liên quan
 - [[Radar — Mô hình AI & Ứng dụng Chuyên biệt]]
-- [[Radar — Công nghệ OCR và Số hóa Tài liệu bằng AI]]
-- [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]
+- [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI]]
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
 - [[Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức (chi tiết)]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)]]
 - [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)]]

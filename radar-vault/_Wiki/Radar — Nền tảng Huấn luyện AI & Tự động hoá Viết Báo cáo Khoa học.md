@@ -36,5 +36,5 @@ source_count: 3
 - [[2026-11-03_radar_patchy631ai-engineering-hub|patchy631/ai-engineering-hub]] · [link](https://github.com/patchy631/ai-engineering-hub)
 
 ## Liên quan
-- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI (chi tiết)]]
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway (chi tiết)]]
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]

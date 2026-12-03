@@ -1,0 +1,28 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
+updated: 2026-12-03
+status: draft
+source_count: 5
+---
+
+# AI và việc làm — lập trình viên, freelancer, tổ chức — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức]] · 5 nguồn · 🗓 2026-12-03
+
+## Tổng hợp đầy đủ
+
+Năm bài viết và thảo luận về tác động của AI lên việc làm và tổ chức.
+
+- Bài 'AI adoption is an org design problem': triển khai AI là bài toán thiết kế tổ chức; dẫn vụ Proton bị phản ứng trong và ngoài công ty khi CEO trực tiếp xuống tuyến đầu (theo 404 Media). [[2026-12-03_radar_AI_adoption_is_an_org_design_p|nguồn]]
+- Một freelancer web 17 năm sắp đóng cửa dịch vụ vì khách tự dùng AI làm web cho kết quả tốt hơn — nghề freelance web 'thành quá khứ chỉ trong vài tháng'. [[2026-12-03_radar_The_end_of_freelance_web_devel|nguồn]]
+- 'The Bitter Lesson Ate Your AI Factory': mỗi workflow AI dựng ra (prompt, harness, spec-driven…) đều bị mô hình kế tiếp làm lỗi thời, nhưng đội ngũ vẫn bám vào hàng tháng. [[2026-12-02_radar_The_Bitter_Lesson_Ate_Your_AI_|nguồn]]
+- Ask HN: kỹ sư phần mềm 15 năm kinh nghiệm ở Mỹ thất nghiệp 2 năm, tiết kiệm chỉ còn đủ 4–5 tháng, đang dạy kèm toán. [[2026-11-22_radar_Ask_HN_I_have_been_unemployed_|nguồn]]
+- Bài 'We promoted developers into architects without informing them': với vibe coding, lập trình viên thực chất thành người duyệt thiết kế; ví dụ phần logging vibe-coded gây lỗi hiệu năng cho add-on Google Forms. [[2026-11-21_radar_We_promoted_developers_into_ar|nguồn]]
+
+## Nguồn (5)
+- [[2026-12-03_radar_AI_adoption_is_an_org_design_p|AI adoption is an org design problem]] · [link](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem) · 📅 Wed, 02 Dec 2026 18:22:32 +0000
+- [[2026-12-03_radar_The_end_of_freelance_web_devel|The end of freelance web development]] · [link](https://marcarea.com/weblog/2026/11/04/ai-and-me) · 📅 Wed, 02 Dec 2026 18:00:41 +0000
+- [[2026-12-02_radar_The_Bitter_Lesson_Ate_Your_AI_|The Bitter Lesson Ate Your AI Factory]] · [link](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/) · 📅 Wed, 02 Dec 2026 11:52:13 +0000
+- [[2026-11-22_radar_Ask_HN_I_have_been_unemployed_|Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?]] · [link](https://news.ycombinator.com/item?id=50583761) · 📅 Fri, 20 Nov 2026 23:18:32 +0000
+- [[2026-11-21_radar_We_promoted_developers_into_ar|We promoted developers into architects without informing them]] · [link](https://manidoraisamy.com/developer-to-architect.html) · 📅 Fri, 20 Nov 2026 18:17:51 +0000

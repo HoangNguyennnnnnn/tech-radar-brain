@@ -43,7 +43,7 @@ updated: '2026-10-05'
 
 ## Liên quan
 - [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]]
-- [[Radar — Trình giả lập và Trình khởi chạy game cổ điển]]
+- [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]]
 - [[Radar — Giải trí, Truyền phát Media & Game cổ điển]]
 - [[Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng]]
 - [[Radar — Truyền thông, trò chơi, đồ họa 3D và tài chính (chi tiết)]]

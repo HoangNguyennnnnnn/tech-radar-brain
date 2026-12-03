@@ -28,5 +28,5 @@ updated: '2026-10-20'
 - [[2026-08-31_radar_apirroneOpen_Duck_Mini|apirrone/Open_Duck_Mini]] · [link](https://github.com/apirrone/Open_Duck_Mini)
 
 ## Liên quan
-- [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]
+- [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]
 - [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]]

@@ -55,4 +55,4 @@ source_count: 15
 - [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI]]
 - [[Radar — Phát triển Web & Trình biên dịch Thế hệ mới]]
 - [[Radar — Hạ tầng, Hiệu năng & Tối ưu hóa AI]]
-- [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]

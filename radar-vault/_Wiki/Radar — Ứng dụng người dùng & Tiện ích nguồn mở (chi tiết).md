@@ -1,18 +1,14 @@
 ---
-source_count: 15
-status: archived
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
-updated: '2026-09-14'
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
+updated: 2026-12-03
+status: draft
+source_count: 18
 ---
 
 # Ứng dụng người dùng & Tiện ích nguồn mở — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]] · 15 nguồn · 🗓 2026-08-11
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]] · 18 nguồn · 🗓 2026-12-03
 
 ## Tổng hợp đầy đủ
 
@@ -32,8 +28,25 @@ updated: '2026-09-14'
 - **LifeOS**: Hệ thống hỗ trợ quản lý cuộc sống và công việc bằng AI, cài đặt thông qua một câu lệnh prompt duy nhất trên các Agent như Claude Code, Cursor.
 - **kanata**: Công cụ tùy biến bàn phím đa nền tảng, hỗ trợ gán nhiều lớp chức năng (multiple layers), macro và unicode.
 - **project-based-learning**: Danh sách tuyển chọn các bài hướng dẫn lập trình theo dự án thực tế trên nhiều ngôn ngữ khác nhau.
+- **Công cụ hệ thống và Tiện ích**:
+  - `uutils/coreutils` đặt mục tiêu thay thế hoàn toàn GNU [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|coreutils]] bằng Rust, đảm bảo đầu ra (stdout và error code) khớp chính xác tuyệt đối và đã được cài đặt mặc định trên Ubuntu từ bản 25.10.
+  - `kanata` là công cụ ánh xạ lại bàn phím (keyboard remapper) đa nền tảng, cho phép tùy biến các phím chức năng nâng cao như tap-hold, macros và gán nhiều lớp (layers) chức năng tương tự phím Shift.
+  - `Impactor` hỗ trợ sideload ứng dụng iOS/iPadOS/tvOS mã nguồn mở trên macOS, Linux và Windows bằng Apple ID cá nhân, tự động tạo file pairing cho SideStore và LiveContainer.
+  - `pangolin` là nền tảng truy cập từ xa dựa trên WireGuard, kết hợp tính năng reverse-proxy và VPN để vượt tường lửa (NAT traversal) mà không cần IP tĩnh.
+  - `reactive-resume` là trình xây dựng CV bảo mật, không quảng cáo, cho phép tự lưu trữ (self-host) và xuất file PDF trực tiếp.
+- **Đồ họa, Thiết kế và Đa phương tiện**:
+  - `SD.Next` hỗ trợ tải mô hình tự động, cân bằng tải động giữa CPU/GPU và giảm tới 4 lần dung lượng VRAM nhờ cơ chế lượng tử hóa SDNQ mà không làm giảm chất lượng ảnh.
+  - `manim` (phiên bản ManimGL của 3Blue1Brown) là công cụ lập trình hoạt ảnh toán học chính xác chạy trên Python 3.10+, yêu cầu FFmpeg và OpenGL.
+  - `OpenCADStudio` hỗ trợ các lệnh vẽ hình học cơ bản (LINE, PLINE, CIRCLE) và dựng hình 3D (EXTRUDE, REVOLVE, LOFT), xuất file STL, STEP, OBJ và in layout ra PDF.
+  - `bilibili-video-downloader` sử dụng Tauri v2 để tải video B站 (hỗ trợ video 8K, Dolby Vision, âm thanh lossless), tự động cạo thông tin NFO, tải phụ đề/danmaku và đánh dấu phân đoạn quảng cáo.
+  - `arnis` xử lý dữ liệu địa lý từ OpenStreetMap và dữ liệu độ cao để tái dựng bản đồ thế giới thực (địa hình, kiến trúc) vào game Minecraft với độ chi tiết cao.
+- **Phân tích và Tài liệu**:
+  - `web-check` là công cụ OSINT toàn diện giúp phân tích kiến trúc máy chủ, cấu hình bảo mật, chứng chỉ SSL, bản đồ trang và hiệu suất của bất kỳ website nào.
+  - `github/docs` là kho lưu trữ mã nguồn mở của trang tài liệu GitHub Docs, duy trì cơ chế đồng bộ liên tục giữa kho công khai (public) và kho nội bộ (private).
+  - `fast-flights` cung cấp thư viện Python cạo dữ liệu Google Flights nhanh chóng dựa trên chuỗi Protobuf mã hóa Base64.
+  - `project-based-learning` tổng hợp danh sách các hướng dẫn lập trình theo dự án thực tế (build từ đầu) trên nhiều ngôn ngữ phổ biến.
 
-## Nguồn (15)
+## Nguồn (18)
 - [[2026-08-11_radar_jtrookanata|jtroo/kanata]] · [link](https://github.com/jtroo/kanata)
 - [[2026-08-11_radar_Fredolxopen-tv|Fredolx/open-tv]] · [link](https://github.com/Fredolx/open-tv)
 - [[2026-08-11_radar_AWeirdDevflights|AWeirdDev/flights]] · [link](https://github.com/AWeirdDev/flights)
@@ -49,6 +62,6 @@ updated: '2026-09-14'
 - [[2026-08-09_radar_amruthpillaireactive-resume|amruthpillai/reactive-resume]] · [link](https://github.com/amruthpillai/reactive-resume)
 - [[2026-08-09_radar_clarationImpactor|claration/Impactor]] · [link](https://github.com/claration/Impactor)
 - [[2026-08-09_radar_fosrlpangolin|fosrl/pangolin]] · [link](https://github.com/fosrl/pangolin)
-
-## Liên quan
-- [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media]]
+- [[2026-08-11_radar_alacrittyalacritty|alacritty/alacritty]] · [link](https://github.com/alacritty/alacritty)
+- [[2026-08-09_radar_githubdocs|github/docs]] · [link](https://github.com/github/docs)
+- [[2026-08-09_radar_RustPythonRustPython|RustPython/RustPython]] · [link](https://github.com/RustPython/RustPython)

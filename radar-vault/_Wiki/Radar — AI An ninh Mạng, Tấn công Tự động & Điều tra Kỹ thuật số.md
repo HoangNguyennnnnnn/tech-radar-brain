@@ -11,14 +11,14 @@ status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 updated: '2026-10-24'
 ---
 
 # AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số
 
-> ⚠️ Vấn đề · 3 nguồn · 🗓 🆕 Mới 2026-10-20
+> 📄 Thông tin · 3 nguồn · 🗓 🆕 Mới 2026-10-20
 
 ## Điểm chính
 
@@ -39,4 +39,4 @@ updated: '2026-10-24'
 - [[Radar — An ninh mạng, Bảo mật và Mạng riêng tư]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI]]
 - [[Radar — Nghiên cứu & Red Teaming AI]]
-- [[Radar — Bảo mật & Red Teaming]]
+- [[Radar — Nghiên cứu & Red Teaming AI]]

@@ -25,7 +25,7 @@ updated: '2026-11-30'
 ## Điểm chính
 
 - Các thư viện trực quan hóa dữ liệu hiệu năng cao (deck.gl, Perspective) hỗ trợ xử lý tập dữ liệu lớn trên trình duyệt.
-- Công cụ sáng tạo nội dung ([[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game|FreeVideo]], Concat, CalibRaw) cho phép chỉnh sửa video/ảnh chuyên nghiệp với sự hỗ trợ của AI cục bộ.
+- Công cụ sáng tạo nội dung ([[Radar — Công cụ sáng tạo nội dung & Đồ họa AI|FreeVideo]], Concat, CalibRaw) cho phép chỉnh sửa video/ảnh chuyên nghiệp với sự hỗ trợ của AI cục bộ.
 - Tiện ích hệ thống (Vorssaint, Ardia, NyaTerm) tập trung vào việc thay thế các ứng dụng trả phí bằng các giải pháp mã nguồn mở, nhẹ và hiệu quả.
 
 ## Chi tiết
@@ -52,7 +52,7 @@ updated: '2026-11-30'
 ## Liên quan
 - [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]
 - [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]]
-- [[Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ]]
+- [[Radar — Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ]]
 - [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]
 - [[Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức (chi tiết)]]
 - [[Radar — Công cụ tiện ích & Sáng tạo nội dung]]

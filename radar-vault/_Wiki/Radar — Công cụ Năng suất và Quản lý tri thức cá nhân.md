@@ -24,7 +24,7 @@ updated: '2026-11-22'
 - Xu hướng cá nhân hóa việc quản lý tri thức và nhập liệu bằng giọng nói thông qua các mô hình AI chạy cục bộ.
 - FluidVoice mang đến giải pháp nhập liệu bằng giọng nói siêu nhanh cho macOS với mô hình làm mịn văn bản cục bộ.
 - Atomic biến các ghi chú Markdown rời rạc thành một đồ thị tri thức liên kết ngữ nghĩa và hỗ trợ giao diện chat RAG.
-- LiteParse tập trung vào việc phân tích cú pháp [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] cục bộ tốc độ cao, cung cấp tọa độ văn bản và ảnh chụp trang cho [[AI Agent]].
+- LiteParse tập trung vào việc phân tích cú pháp [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] cục bộ tốc độ cao, cung cấp tọa độ văn bản và ảnh chụp trang cho [[AI Agent]].
 
 ## Chi tiết
 

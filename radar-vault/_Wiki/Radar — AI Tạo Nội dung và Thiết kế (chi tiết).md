@@ -29,5 +29,5 @@ updated: '2026-11-21'
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
 
 ## Liên quan
-- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
+- [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]]
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]

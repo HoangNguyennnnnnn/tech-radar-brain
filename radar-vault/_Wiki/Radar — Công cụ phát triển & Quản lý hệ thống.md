@@ -12,14 +12,14 @@ status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 updated: '2026-10-10'
 ---
 
 # Công cụ phát triển & Quản lý hệ thống
 
-> ⚠️ Vấn đề · 15 nguồn · 🗓 🆕 Mới 2026-07-30
+> 📄 Thông tin · 15 nguồn · 🗓 🆕 Mới 2026-07-30
 
 ## Điểm chính
 
@@ -64,7 +64,7 @@ updated: '2026-10-10'
 - [[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu]]
 - [[Radar — Công cụ Lập trình & Môi trường Phát triển Hiện đại]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]]
-- [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]
+- [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]
 - [[Radar — Công cụ phát triển & Quản lý môi trường lập trình]]
 - [[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust]]
 - [[Radar — Công cụ Bảo mật, Giám sát mạng và Quản lý Hệ thống (Security, Network]]

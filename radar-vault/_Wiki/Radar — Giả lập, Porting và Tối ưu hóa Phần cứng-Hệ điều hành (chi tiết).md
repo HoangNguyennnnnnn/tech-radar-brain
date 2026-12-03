@@ -29,4 +29,4 @@ Khả năng tương thích ngược và tối ưu hóa phần cứng cũ đang n
 - [[2026-10-04_radar_touchHLEtouchHLE|touchHLE/touchHLE]] · [link](https://github.com/touchHLE/touchHLE)
 
 ## Liên quan
-- [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]
+- [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính]]

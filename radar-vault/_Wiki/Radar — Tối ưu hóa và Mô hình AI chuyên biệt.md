@@ -52,5 +52,5 @@ source_count: 11
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM]]
 - [[Radar — AI và Tối ưu hóa Mô hình Ngôn ngữ Lớn (LLM)]]
-- [[Radar — Tối ưu hóa mô hình & Hiệu năng AI (chi tiết)]]
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI (chi tiết)]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)]]

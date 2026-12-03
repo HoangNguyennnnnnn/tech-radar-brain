@@ -1,31 +1,24 @@
 ---
 type: note
-aliases:
-- EdgeEver
-- Doop
-- AiSOC
-- anarlog
-- Jan
-- Obsidian
-source_count: 6
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
+aliases: ["EdgeEver", "Doop", "AiSOC", "anarlog", "Jan", "Obsidian", "obsidian-second-brain", "Cloudflare", "Local-first"]
+updated: 2026-12-03
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-updated: '2026-11-30'
+source_count: 6
 ---
 
 # Công cụ quản lý tri thức & Năng suất cá nhân
 
-> 📄 Thông tin · 6 nguồn · 🗓 🆕 Mới 2026-11-22
+> 📄 Thông tin · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
 - Các ứng dụng ghi chú và quản lý tri thức tích hợp AI ([[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ|EdgeEver]], [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|Obsidian]]-second-brain) tập trung vào quyền sở hữu dữ liệu (local-first).
 - `AiSOC` mang tư duy vận hành an ninh mạng (SOC) vào AI để giám sát và triage các mối đe dọa.
 - `Jan` và `anarlog` nhấn mạnh vào tính riêng tư, chạy hoàn toàn offline trên máy tính cá nhân.
+- EdgeEver là ứng dụng ghi chú AI-native thay thế Evernote/Obsidian, hỗ trợ chạy 100% miễn phí trên Serverless Cloudflare hoặc Docker.
+- anarlog cung cấp giải pháp ghi chú họp riêng tư cục bộ (thay thế Granola), thu âm trực tiếp từ thiết bị không cần bot tham gia cuộc gọi.
+- obsidian-second-brain mở rộng bộ nhớ dài hạn cho 8 loại [[AI Agent]] (Claude Code, Codex, Cursor, Grok...) ngay trong Obsidian vault dạng tệp [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]].
 
 ## Chi tiết
 
@@ -40,10 +33,10 @@ updated: '2026-11-30'
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 
 ## Liên quan
-- [[Radar — Ứng dụng Ghi chú AI & Quản trị Tri thức Cá nhân]]
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
-- [[Radar — Trợ lý AI và Ứng dụng Quản lý Tri thức Bảo mật Cục bộ]]
-- [[Radar — Ứng dụng Desktop & Năng suất Chạy AI Cục bộ (Local-First)]]
+- [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]]
+- [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]]
 - [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]
 - [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ]]
 - [[Radar — Quản lý Kiến thức và Dữ liệu Cá nhân (chi tiết)]]
+- [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ (chi tiết)]]

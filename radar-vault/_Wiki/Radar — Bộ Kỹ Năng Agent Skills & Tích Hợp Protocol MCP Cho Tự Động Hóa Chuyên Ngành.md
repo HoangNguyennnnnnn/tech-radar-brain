@@ -1,25 +1,15 @@
 ---
 type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-aliases:
-- Model Context Protocol
-- MCP Server
-- Claude Code
-- Skill Recorder
-- EdgeEver
-- Huashu Design
-updated: '2026-11-29'
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
+aliases: ["Model Context Protocol", "MCP Server", "Claude Code", "Skill Recorder", "EdgeEver", "Huashu Design", "Agent Skills", "Claude-BugHunter", "Obsidian Second Brain", "Higgsfield AI"]
+updated: 2026-12-03
 status: draft
 source_count: 12
 ---
 
 # Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành
 
-> 📄 Thông tin · 12 nguồn · 🗓 🆕 Mới 2026-11-27
+> 📄 Thông tin · 12 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -27,6 +17,11 @@ source_count: 12
 - Định dạng Agent Skills đóng gói kiến thức chuyên môn cho AI coding agent: Huashu Design (thiết kế UI/PPT), Agent Sprite Forge (tạo sprite game 2D), Scenario/Higgsfield (tạo media/video), Expo Skills (phát triển ứng dụng).
 - Tự động hóa tạo kỹ năng và lưu trữ bộ nhớ: Microsoft Skill Recorder ghi lại thao tác màn hình thành Skill/Automation; Obsidian Second Brain đồng bộ nhật ký làm việc giữa các agent qua folder chung.
 - EdgeEver mang đến giải pháp không gian ghi chú AI-native mã nguồn mở chuẩn ba ngăn.
+- Các gói kỹ năng (Agent Skills) tiêu chuẩn hóa định dạng Markdown đang trở thành giao thức phổ biến để mở rộng năng lực cho [[AI Agent]].
+- Claude-BugHunter trang bị cho agent 82 kỹ năng bảo mật và 681 mẫu báo cáo lỗ hổng thực tế phục vụ công tác Red-Team.
+- Huashu Design 3.0 và [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI|Scenario Skills]] mang lại khả năng thiết kế giao diện HTML, vẽ sơ đồ, xuất PPTX và tạo tài nguyên 3D/Video trực tiếp từ prompt.
+- Obsidian Second Brain và Crew tạo cơ chế lưu trữ bộ nhớ dài hạn dưới dạng tệp Markdown dùng chung giữa nhiều agent khác nhau.
+- Expo và Higgsfield công bố bộ kỹ năng chính thức giúp agent hỗ trợ phát triển ứng dụng di động Expo và tạo nội dung truyền thông đa phương tiện.
 
 ## Chi tiết
 
@@ -48,5 +43,8 @@ source_count: 12
 
 ## Liên quan
 - [[Radar — Ứng dụng Tự động hóa Tác vụ & Trợ lý AI Chuyên biệt]]
-- [[Radar — Tự động hóa Hệ điều hành & Thiết bị qua Protocol MCP]]
+- [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — Kỹ năng Agent, Giao thức MCP và Tích hợp công cụ]]
+- [[Radar — Các công cụ tiện ích và Bảo mật]]
+- [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]
+- [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent]]

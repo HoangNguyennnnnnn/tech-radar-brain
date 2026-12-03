@@ -30,5 +30,5 @@ source_count: 6
 
 ## Liên quan
 - [[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)]]
-- [[Radar — Công cụ dòng lệnh, Tiện ích mạng & Tải xuống (CLI & Network Utilities)]]
+- [[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)]]
 - [[Radar — Công cụ Tiện ích & Tài liệu cho Lập trình viên]]

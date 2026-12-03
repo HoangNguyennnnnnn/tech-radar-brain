@@ -1,18 +1,14 @@
 ---
 type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-detail
-updated: '2026-12-02'
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
+updated: 2026-12-03
 status: draft
-source_count: 3
+source_count: 4
 ---
 
 # An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] · 3 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]] · 4 nguồn · 🗓 2026-12-03
 
 ## Tổng hợp đầy đủ
 
@@ -24,11 +20,13 @@ Khía cạnh an ninh mạng liên quan đến AI ghi nhận hai luồng phát tr
 Dự án AiSOC xây dựng mô hình Trung tâm Vận hành An ninh mạng (Security Operations Center) tự host, mã nguồn mở. Hệ thống tiếp nhận dữ liệu telemetry từ các công cụ bảo mật, chạy thư viện luật để phát hiện mối đe dọa và chuyển cho các agent AI điều tra. Mọi bước tư duy, lệnh gọi công cụ của agent đều được ghi lại trong sổ nhật ký (decision ledger) cho phép con người kiểm tra và phê duyệt trước khi thi hành phản ứng. Hệ thống hỗ trợ máy chủ MCP kết nối với Claude, Cursor và Continue.
 Ở mảng nghiên cứu an toàn prompt, dự án jailbreaks lưu trữ bộ sưu tập đầy đủ các câu lệnh hệ thống (system prompts), cấu hình quy tắc và kỹ thuật can thiệp prompt đối với 26+ mô hình bao gồm cả mô hình mã nguồn mở (GLM, DeepSeek, Qwen) và mô hình đóng (Claude, Gemini, Grok). Tài liệu này cung cấp dữ liệu phục vụ nghiên cứu sự ảnh hưởng của phân cấp lệnh (instruction hierarchies) và giúp các nhà phát triển xây dựng hệ thống kháng lại các đợt tấn công [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|prompt injection]].
 ---
+Ứng dụng AI trong an ninh mạng chuyên sâu và nghiên cứu các lỗ hổng an toàn prompt:
+- **Claude-BugHunter**: Tệp kỹ năng biến Claude Code thành công cụ hỗ trợ tấn công thử nghiệm (red-team). Tích hợp 681 mẫu báo cáo lỗ hổng thực tế được phân loại theo 24 lớp lỗ hổng mã nguồn/web, kết nối trực tiếp với Burp Suite qua MCP server.
+- **AiSOC**: Hệ thống SOC tự động hóa chuẩn hóa dữ liệu đo kiểm (telemetry), chạy 2.538 quy tắc phát hiện sự cố, nhóm các cảnh báo và sử dụng LLM agent cục bộ để điều tra. Mọi thao tác và công cụ agent sử dụng đều được ghi lại trong sổ nhật ký suy luận (decision ledger) để con người phê duyệt trước khi hành động.
+- **Tài nguyên Jailbreaks**: Bộ sưu tập các câu lệnh System Prompt, Persona Lock, Modelfile Ollama của nhiều dòng mô hình (GLM, DeepSeek, Kimi, Qwen, Claude, Gemini, Grok). Dự án phục vụ mục đích nghiên cứu cách đè lệnh (instruction hierarchy) và nâng cao khả năng phòng vệ trước các cuộc tấn công [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|Prompt Injection]].
 
-## Nguồn (3)
+## Nguồn (4)
 - [[2026-11-03_radar_beenuarAiSOC|beenuar/AiSOC]] · [link](https://github.com/beenuar/AiSOC)
 - [[2026-11-01_radar_togg53192-cmdjailbreaks|togg53192-cmd/jailbreaks]] · [link](https://github.com/togg53192-cmd/jailbreaks)
 - [[2026-11-01_radar_infosave2007aivpn|infosave2007/aivpn]] · [link](https://github.com/infosave2007/aivpn)
-
-## Liên quan
-- [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]
+- [[2026-11-21_radar_elementalsoulsClaude-BugHunter|elementalsouls/Claude-BugHunter]] · [link](https://github.com/elementalsouls/Claude-BugHunter)

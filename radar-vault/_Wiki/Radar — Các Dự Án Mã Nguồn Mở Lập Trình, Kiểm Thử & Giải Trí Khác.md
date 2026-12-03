@@ -24,7 +24,7 @@ updated: '2026-10-20'
 ## Điểm chính
 
 - Tổng hợp các [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm|công cụ phát triển phần mềm]], framework UI, giả lập và điều tra số nổi bật.
-- Playwright phát hành gói Playwright CLI và [[Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển|Playwright]] MCP phục vụ tự động hóa trình duyệt cho [[AI Agent]].
+- Playwright phát hành gói Playwright CLI và [[Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình|Playwright]] MCP phục vụ tự động hóa trình duyệt cho [[AI Agent]].
 - OpenTerminal xây dựng dashboard tài chính dạng terminal hoàn toàn từ dữ liệu thị trường công khai miễn phí.
 - xtool thay thế Xcode trên Linux, Windows và macOS để biên dịch ứng dụng iOS bằng SwiftPM.
 - Flutter tiếp tục cập nhật SDK đa nền tảng cho di động, web và desktop từ một codebase Dart duy nhất.
@@ -49,7 +49,7 @@ updated: '2026-10-20'
 
 ## Liên quan
 - [[Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình]]
-- [[Radar — Bộ Công cụ Lập trình, Giả lập Phần cứng & Framework Phát triển]]
+- [[Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]
-- [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng]]
+- [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]

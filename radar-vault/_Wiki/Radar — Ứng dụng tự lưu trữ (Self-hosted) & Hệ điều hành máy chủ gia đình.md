@@ -55,7 +55,7 @@ updated: 2026-12-03
 - [[2026-09-26_radar_julyx10lap|julyx10/lap]] · [link](https://github.com/julyx10/lap)
 
 ## Liên quan
-- [[Radar — Ứng dụng Tự lưu trữ và Quản lý Cá nhân]]
+- [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]]
 - [[Radar — Hạ tầng & Công cụ Self-hosting]]
 - [[Radar — Công cụ Self-hosted & Tiện ích hệ thống]]

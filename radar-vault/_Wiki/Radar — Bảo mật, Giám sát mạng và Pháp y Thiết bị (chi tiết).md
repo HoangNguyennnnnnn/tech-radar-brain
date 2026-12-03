@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 2
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
+type: note
 updated: '2026-10-03'
-status: draft
-source_count: 2
 ---
 
 # Bảo mật, Giám sát mạng và Pháp y Thiết bị — Chi tiết

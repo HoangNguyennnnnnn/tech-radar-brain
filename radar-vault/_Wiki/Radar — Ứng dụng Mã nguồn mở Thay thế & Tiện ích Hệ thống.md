@@ -57,6 +57,6 @@ updated: '2026-09-20'
 - [[Radar — Phần mềm Mã nguồn mở và Tiện ích hệ thống]]
 - [[Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)]]
 - [[Radar — Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại]]
-- [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở]]
+- [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]]

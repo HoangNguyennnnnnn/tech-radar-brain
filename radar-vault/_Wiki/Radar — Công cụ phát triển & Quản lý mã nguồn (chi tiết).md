@@ -16,7 +16,7 @@ updated: 2026-10-22
 
 ## Tổng hợp đầy đủ
 
-Các công cụ như **[[Radar — Công cụ phát triển & Tiện ích nội dung|EmDash]]** ([[Radar — Công cụ phát triển & Quản lý mã nguồn|CMS]] dựa trên [[Radar — Hạ tầng dữ liệu & Công cụ phát triển (DevTools)|Astro]]) hay **[[Radar — Nền tảng Cơ sở dữ liệu Graph, RAG và Phân tích Dữ liệu Doanh nghiệp|Omnigraph]]** (cơ sở dữ liệu đồ thị cho agent) cho thấy xu hướng xây dựng hạ tầng web và dữ liệu "thân thiện với AI". **Repowise** và các bộ **Agent Skills** (Supabase, SwiftUI) cung cấp khả năng "hiểu" codebase, giúp AI đưa ra các quyết định kiến trúc chính xác hơn thay vì chỉ viết code đơn thuần. Việc sử dụng đồ thị tri thức (Knowledge Graph) giúp các agent duy trì sự nhất quán trong các dự án dài hạn.
+Các công cụ như **[[Radar — Công cụ phát triển & Tiện ích nội dung|EmDash]]** ([[Radar — Công cụ phát triển & Quản lý mã nguồn|CMS]] dựa trên [[Radar — Hạ tầng dữ liệu & Công cụ phát triển (DevTools)|Astro]]) hay **[[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp|Omnigraph]]** (cơ sở dữ liệu đồ thị cho agent) cho thấy xu hướng xây dựng hạ tầng web và dữ liệu "thân thiện với AI". **Repowise** và các bộ **Agent Skills** (Supabase, SwiftUI) cung cấp khả năng "hiểu" codebase, giúp AI đưa ra các quyết định kiến trúc chính xác hơn thay vì chỉ viết code đơn thuần. Việc sử dụng đồ thị tri thức (Knowledge Graph) giúp các agent duy trì sự nhất quán trong các dự án dài hạn.
 
 ## Nguồn (9)
 - [[2026-10-22_radar_emdash-cmsemdash|emdash-cms/emdash]] · [link](https://github.com/emdash-cms/emdash)

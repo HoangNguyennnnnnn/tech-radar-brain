@@ -5,7 +5,7 @@ status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-detail
 updated: '2026-11-01'
 ---

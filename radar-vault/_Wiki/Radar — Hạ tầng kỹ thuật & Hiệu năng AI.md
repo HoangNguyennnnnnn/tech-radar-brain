@@ -37,7 +37,7 @@ updated: '2026-11-22'
 - [[2026-07-28_radar_rolldownrolldown|rolldown/rolldown]] · [link](https://github.com/rolldown/rolldown)
 
 ## Liên quan
-- [[Radar — Hạ tầng Huấn luyện, Suy luận & Tối ưu hóa Mô hình AI]]
+- [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]]
 - [[Radar — Hạ tầng dữ liệu & AI Inference]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM]]
 - [[Radar — Tối ưu hóa Hiệu năng LLM & Tokenization]]

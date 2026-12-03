@@ -25,7 +25,7 @@ updated: '2026-11-02'
 - `supermemory` giải quyết vấn đề "mất trí nhớ" của AI giữa các phiên hội thoại bằng cách tự động trích xuất sự thật và xây dựng hồ sơ người dùng.
 - `notesnook` cung cấp giải pháp ghi chú mã hóa đầu cuối (E2EE) mã nguồn mở thay thế cho Evernote, sử dụng XChaCha20-Poly1305.
 - `obsidian-livesync` hỗ trợ đồng bộ hóa Obsidian tự lưu trữ qua CouchDB hoặc WebRTC peer-to-peer không cần máy chủ trung tâm.
-- Microsoft phát hành `markitdown`, thư viện Python gọn nhẹ giúp chuyển đổi nhiều định dạng file ([[Radar — Công cụ xử lý tài liệu & OCR|PDF]], Office, Audio, YouTube) sang [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] cho LLM tiêu thụ.
+- Microsoft phát hành `markitdown`, thư viện Python gọn nhẹ giúp chuyển đổi nhiều định dạng file ([[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], Office, Audio, YouTube) sang [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] cho LLM tiêu thụ.
 
 ## Chi tiết
 

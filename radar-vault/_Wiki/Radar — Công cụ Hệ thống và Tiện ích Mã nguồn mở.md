@@ -51,6 +51,6 @@ updated: '2026-08-22'
 - [[2026-08-20_radar_ruvnetRuView|ruvnet/RuView]] · [link](https://github.com/ruvnet/RuView)
 
 ## Liên quan
-- [[Radar — Phần mềm Hệ thống, Đồ họa và Tiện ích mã nguồn mở (chi tiết)]]
+- [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở (chi tiết)]]
 - [[Radar — Công cụ phát triển phần mềm và Nền tảng Web nguồn mở]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

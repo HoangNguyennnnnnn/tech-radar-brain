@@ -30,5 +30,5 @@ source_count: 6
 
 ## Liên quan
 - [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]]
-- [[Radar — Tài nguyên Học tập và Phát triển Cộng đồng]]
-- [[Radar — Hướng dẫn & Tài liệu học tập]]
+- [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]]
+- [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân]]

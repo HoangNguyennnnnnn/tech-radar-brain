@@ -14,14 +14,14 @@ status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 updated: '2026-11-23'
 ---
 
 # An toàn AI, Red-Teaming và Đánh giá Prompt
 
-> ⚠️ Vấn đề · 5 nguồn · 🗓 🔄 Cập nhật 2026-10-17
+> 📄 Thông tin · 5 nguồn · 🗓 🔄 Cập nhật 2026-10-17
 
 ## Điểm chính
 
@@ -45,5 +45,5 @@ updated: '2026-11-23'
 ## Liên quan
 - [[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng]]
 - [[Radar — Bảo mật, Đánh giá và Kiểm thử Hệ thống AI (AI Security & Evaluation)]]
-- [[Radar — Bảo mật & Red Teaming]]
-- [[Radar — Bảo mật & Red Teaming (chi tiết)]]
+- [[Radar — Nghiên cứu & Red Teaming AI]]
+- [[Radar — Nghiên cứu & Red Teaming AI (chi tiết)]]

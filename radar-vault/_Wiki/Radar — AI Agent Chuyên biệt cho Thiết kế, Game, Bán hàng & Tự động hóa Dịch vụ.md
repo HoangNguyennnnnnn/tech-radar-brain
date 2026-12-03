@@ -44,7 +44,7 @@ source_count: 8
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 
 ## Liên quan
-- [[Radar — Kỹ năng Agent cho Thiết kế, Đồ hoạ và Làm game]]
+- [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]]
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent (chi tiết)]]
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]
 - [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]

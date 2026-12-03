@@ -42,6 +42,7 @@ source_count: 8
 - [[2026-11-03_radar_siddharthvaddemopenscreen|siddharthvaddem/openscreen]] · [link](https://github.com/siddharthvaddem/openscreen)
 
 ## Liên quan
-- [[Radar — Công cụ AI cho thiết kế, sáng tạo đa phương tiện và phát triển game]]
+- [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]]
 - [[Radar — Công cụ đồ họa, Video & Tiện ích hệ thống]]
-- [[Radar — Công cụ Sáng tạo Thị giác, Biên tập Video & Đồ họa AI Cục bộ (chi tiết)]]
+- [[Radar — Công cụ đồ họa, Video & Tiện ích hệ thống (chi tiết)]]
+- [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI (chi tiết)]]

@@ -33,6 +33,18 @@ Hệ sinh thái công cụ đồ họa và xử lý đa phương tiện phát tr
 - **Biên tập Video & Ảnh:** Concat là phần mềm chỉnh sửa video đa nền tảng chạy engine Rust cục bộ, hỗ trợ tự động phụ đề, AI cutout và tích hợp API JSON-RPC/MCP để tự động hóa. CalibRaw hỗ trợ chỉnh sửa ảnh RAW tăng tốc GPU tích hợp các công cụ AI chọn vùng/xóa vật thể chạy offline. OpenScreen cung cấp giải pháp quay màn hình và tạo video demo sản phẩm miễn phí.
 - **Công cụ chuyên dụng:** ScanRuler cho phép phân tích tệp 3D scan, đo độ lệch CAD và tạo tệp STEP ngay trên trình duyệt mà không cần tải dữ liệu lên server. Spektrafilm là mô hình mô phỏng quang phổ giúp tái tạo chính xác quá trình rọi rửa và quét phim chụp ảnh analog.
 ---
+Nâng cấp công nghệ trong lĩnh vực xử lý đồ họa, hình ảnh và trực quan hóa dữ liệu:
+- **deck.gl**: Framework hiển thị dữ liệu quy mô lớn hiệu năng cao hỗ trợ [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao|WebGL2]]/WebGPU, cho phép chồng xếp các lớp dữ liệu trực quan (icon, polygon, text) trên nhiều chế độ xem.
+- **perspective-dev/perspective**: Thành phần lưới dữ liệu (data grid) và bảng xoay (pivot table) mã nguồn mở dành cho dữ liệu thời gian thực. Engine truy vấn bằng C++ biên dịch sang WebAssembly (hỗ trợ memory64 cho dữ liệu >4GB trong trình duyệt) hoặc chạy trên Python/Rust.
+- **CalibRaw**: Phần mềm chỉnh sửa ảnh RAW mã nguồn mở đa nền tảng (Linux, Android, Windows, macOS). Xử lý qua GPU (Vulkan, Direct3D 12, Metal), tích hợp các mô hình AI cục bộ để tạo mặt nạ (mask) tách chủ thể/bầu trời, xóa vật thể và giảm nhiễu ISO cao.
+- **ScanRuler**: Công cụ đo đạc và ngược quy trình 3D (reverse engineering) chạy trực tiếp trong trình duyệt, xử lý tệp quét 3D local mà không gửi dữ liệu ra bên ngoài.
+- **spektrafilm**: Mô phỏng vật lý quá trình chụp và rửa ảnh phim analog dựa trên dữ liệu quang phổ (spectroscopic data) triển khai bằng Python và Vulkan.
+- **Kornia**: Thư viện thị giác máy tính vi phân cho PyTorch với hơn 1.200 toán tử (operator), hỗ trợ tính toán song song trên GPU cho các bài toán hình học Không gian AI (Spatial AI).
+- **Motion**: Thư viện diễn họa animation hiện đại mã nguồn mở cho JavaScript, React (thay thế cho Framer Motion) và Vue, kết hợp giữa JavaScript API và API trình duyệt gốc.
+Các công cụ cốt lõi phục vụ việc tính toán đồ họa, [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D|xử lý hình ảnh]] không gian và hiển thị dữ liệu lớn:
+- **[[Thị giác Máy tính]] Vi phân (Spatial AI)**: `Kornia` cung cấp hơn 1.200 toán tử vi phân hỗ trợ hình học camera, RANSAC, phát hiện đặc trưng, phép biến đổi màu sắc... chạy trực tiếp trên GPU, tích hợp sâu vào quy trình PyTorch.
+- **Trực quan hóa Dữ liệu & Luồng dữ liệu (Data Visualization)**: `deck.gl` giúp biến đổi dữ liệu JSON thành các lớp trực quan (icon, polygon, text) trên nền WebGL2/WebGPU; `Perspective` sử dụng C++ biên dịch sang WebAssembly (hỗ trợ 64-bit memory64 cho dữ liệu >4GB trong trình duyệt) để tạo các bảng dữ liệu, biểu đồ tương tác cập nhật theo thời gian thực từ Apache Arrow, CSV hoặc JSON.
+- **Đo đạc 3D & Hoạt họa Web**: `ScanRuler` chạy cục bộ trong trình duyệt cho phép khớp hình học (mặt cầu, hình trụ, mặt phẳng) vào dữ liệu quét 3D để đo sai số so với bản vẽ CAD hoặc dựng lại khối STEP solid. `Motion` (tên mới của Framer Motion) kết hợp JavaScript với API trình duyệt gốc để đạt hiệu suất hoạt họa 120fps tăng tốc qua GPU.
 
 ## Nguồn (9)
 - [[2026-11-21_radar_visgldeckgl|visgl/deck.gl]] · [link](https://github.com/visgl/deck.gl)

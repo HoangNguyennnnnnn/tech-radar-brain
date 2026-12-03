@@ -40,4 +40,4 @@ Cập nhật về các công cụ hạ tầng, thư viện lập trình và ti�
 ## Liên quan
 - [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao]]
 - [[Radar — Nền Tảng Trực Quan Hóa Dữ Liệu & Đo Lường Trình Duyệt]]
-- [[Radar — Công nghệ Thị giác Máy tính, Đồ hoạ và Trực quan hoá Dữ liệu]]
+- [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]

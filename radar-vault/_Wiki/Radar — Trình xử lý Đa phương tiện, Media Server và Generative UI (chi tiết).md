@@ -18,7 +18,7 @@ updated: '2026-11-01'
 
 - **Biên tập và Khôi phục Media**: LosslessCut đóng vai trò là giao diện GUI cho [[Radar — Công cụ Chỉnh sửa Video-Audio Lossless|FFmpeg]] giúp cắt, hợp nhất video/audio cực nhanh mà không cần mã hóa lại. Jasna là công cụ phục hồi vùng mosaic trên video/ảnh chạy trên GPU NVIDIA/AMD sử dụng mô hình BasicVSR++ và LTX. HeliosGen là ứng dụng desktop dựng đường ống (pipeline) sinh ảnh/video AI theo dạng node trên canvas vô tận.
 - **Media Streaming**: LibreTV chuyển sang Next.js 15, cho phép tìm kiếm phim từ nhiều nguồn, tích hợp trình phát ArtPlayer + hls.js và quản lý danh sách IPTV (M3U/EPG). PlxNative là ứng dụng Plex độc lập cho TV LG webOS viết bằng Rust/C++, vẽ trực tiếp lên GPU ở tốc độ 60 fps và phát video qua bộ giải mã phần cứng mà không dùng Chromium.
-- **Trích xuất văn bản**: Umi-OCR là phần mềm OCR mã nguồn mở, chạy offline trên Windows/Linux, hỗ trợ chụp màn hình, nhận diện [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] quét, mã QR và xử lý công thức toán học.
+- **Trích xuất văn bản**: Umi-OCR là phần mềm OCR mã nguồn mở, chạy offline trên Windows/Linux, hỗ trợ chụp màn hình, nhận diện [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] quét, mã QR và xử lý công thức toán học.
 
 ---
 

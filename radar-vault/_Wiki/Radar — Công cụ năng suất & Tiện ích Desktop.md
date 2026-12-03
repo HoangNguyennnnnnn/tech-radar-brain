@@ -12,14 +12,14 @@ status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 updated: '2026-11-29'
 ---
 
 # Công cụ năng suất & Tiện ích Desktop
 
-> ⚠️ Vấn đề · 15 nguồn · 🗓 🆕 Mới 2026-11-24
+> 📄 Thông tin · 15 nguồn · 🗓 🆕 Mới 2026-11-24
 
 ## Điểm chính
 

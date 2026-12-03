@@ -41,6 +41,6 @@ updated: '2026-11-02'
 
 ## Liên quan
 - [[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic]]
-- [[Radar — Giao diện & Công cụ hỗ trợ AI Coding (AI Coding Assistants & GUIs)]]
-- [[Radar — Trình duyệt và Giao diện lập trình AI trong Terminal]]
+- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]
+- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]
 - [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]

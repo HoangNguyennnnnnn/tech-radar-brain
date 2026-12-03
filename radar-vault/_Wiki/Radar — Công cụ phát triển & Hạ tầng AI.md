@@ -51,4 +51,4 @@ updated: '2026-11-04'
 
 ## Liên quan
 - [[Radar — Hạ tầng & Công cụ phát triển (DevTools)]]
-- [[Radar — Hạ tầng Mạng, Định danh, Phân tích và Dịch vụ Self-Hosted]]
+- [[Radar — Bảo mật, Quyền riêng tư và Mạng]]

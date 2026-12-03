@@ -1,0 +1,36 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-12-03
+status: draft
+source_count: 9
+---
+
+# Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling]] · 9 nguồn · 🗓 2026-12-03
+
+## Tổng hợp đầy đủ
+
+9 bài arXiv về dự báo chuỗi thời gian và học trên luồng dữ liệu.
+
+- Benchmark có nguyên tắc cho bộ phát hiện concept drift trong học luồng dữ liệu — thay giao thức lỏng, ngữ nghĩa cảnh báo mơ hồ. [[2026-11-27_radar_Yet_Another_Concept_Drift_Benc|nguồn]]
+- Thích ứng thưa cho in-context learning trên luồng dữ liệu IoT với mô hình nền dạng bảng. [[2026-11-27_radar_Sparse_Adaptation_for_In-Conte|nguồn]]
+- Kiểm định tuần tự và phát hiện điểm thay đổi trên luồng dữ liệu phức tạp nhiều chiều (vd metadata lưu lượng mạng) dựa trên lỗi của mô hình không giám sát. [[2026-11-27_radar_Sequential_Testing_on_Complex_|nguồn]]
+- Pretraining cho dự báo trên CSDL quan hệ (log giao dịch bất đồng bộ) thay vì huấn luyện riêng mô hình cho từng mục tiêu dự báo. [[2026-11-27_radar_Pretraining_for_Forecasting_in|nguồn]]
+- Hệ dự báo chuỗi thời gian trực tuyến cho autoscaling chủ động trong hệ phân tán lớn — ưu tiên dự báo ngắn hạn chính xác, độ trễ thấp. [[2026-11-27_radar_Online_Prediction_System_for_P|nguồn]]
+- FERRETS: biến đổi ký hiệu không cần nhãn, mở rộng được cho phân loại chuỗi thời gian (dựa trên WEASEL 2). [[2026-11-27_radar_FERRETS_A_Scalable_Symbolic_Tr|nguồn]]
+- CovNovBench: benchmark mô hình nền chuỗi thời gian có biến đồng hành khi giá trị biến đồng hành mới lạ (dự báo theo can thiệp). [[2026-11-27_radar_CovNovBench_A_Benchmark_for_Ev|nguồn]]
+- Thích ứng tăng dần theo miền có hồi quy cho mô hình nền chuỗi thời gian khi điều kiện vận hành thay đổi, không quên điều kiện cũ. [[2026-11-21_radar_Recurrent_Domain_Incremental_A|nguồn]]
+- FlexTSF: mô hình dự báo chuỗi thời gian linh hoạt cho dữ liệu lấy mẫu không đều, không phụ thuộc nội suy. [[2026-11-21_radar_FlexTSF_A_Flexible_Forecasting|nguồn]]
+
+## Nguồn (9)
+- [[2026-11-27_radar_Yet_Another_Concept_Drift_Benc|Yet Another Concept Drift Benchmark? A Principled Framework for Evaluating Drift Detectors]] · [link](https://arxiv.org/abs/2611.33424) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Sparse_Adaptation_for_In-Conte|Sparse Adaptation for In-Context Learning on Data Streams]] · [link](https://arxiv.org/abs/2611.33325) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Sequential_Testing_on_Complex_|Sequential Testing on Complex and High Dimensional Data Streams Leveraging Unsupervised Model Errors]] · [link](https://arxiv.org/abs/2611.33238) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Pretraining_for_Forecasting_in|Pretraining for Forecasting in Relational Databases]] · [link](https://arxiv.org/abs/2611.33645) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Online_Prediction_System_for_P|Online Prediction System for Proactive Autoscaling]] · [link](https://arxiv.org/abs/2611.33332) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_FERRETS_A_Scalable_Symbolic_Tr|FERRETS: A Scalable Symbolic Transform for Time Series Classification]] · [link](https://arxiv.org/abs/2611.33249) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_CovNovBench_A_Benchmark_for_Ev|CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty]] · [link](https://arxiv.org/abs/2611.33732) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Recurrent_Domain_Incremental_A|Recurrent Domain Incremental Adaptation of Time-Series Foundation Models]] · [link](https://arxiv.org/abs/2611.24075) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_FlexTSF_A_Flexible_Forecasting|FlexTSF: A Flexible Forecasting Model for Time Series with Variable Regularities]] · [link](https://arxiv.org/abs/2410.23160) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

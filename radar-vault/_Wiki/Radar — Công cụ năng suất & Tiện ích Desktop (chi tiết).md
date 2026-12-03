@@ -1,6 +1,6 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
 updated: 2026-11-24
 status: draft
 source_count: 15

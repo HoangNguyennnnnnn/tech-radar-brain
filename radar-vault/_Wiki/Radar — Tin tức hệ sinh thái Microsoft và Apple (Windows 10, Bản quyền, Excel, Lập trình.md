@@ -23,7 +23,7 @@ updated: '2026-07-14'
 - Microsoft gửi email nhắc nhở người dùng Windows 10 về việc gia hạn dịch vụ Cập nhật Bảo mật Mở rộng (ESU) thêm một năm đến tháng 10/2027.
 - Diarmuid Early giành chức vô địch giải đấu Excel thế giới (MEWC) Landmark Battle đầu tiên sau màn lội ngược dòng kịch tính trước Andrew Ngai.
 - API SpeechAnalyzer mới của Apple trên iOS/macOS 26 đạt tỷ lệ lỗi từ (WER) cực thấp (2,12%), vượt trội so với các mô hình Whisper của OpenAI chạy trên thiết bị.
-- Hướng dẫn quy trình phát triển và phát hành ứng dụng macOS/iOS hoàn toàn qua dòng lệnh mà không cần mở giao diện [[Radar — Ứng dụng và Công cụ Phát triển Đa nền tảng|Xcode]].
+- Hướng dẫn quy trình phát triển và phát hành ứng dụng macOS/iOS hoàn toàn qua dòng lệnh mà không cần mở giao diện [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|Xcode]].
 
 ## Chi tiết
 

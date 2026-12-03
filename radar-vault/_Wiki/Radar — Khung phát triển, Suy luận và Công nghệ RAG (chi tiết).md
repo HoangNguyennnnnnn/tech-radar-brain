@@ -21,7 +21,7 @@ updated: 2026-09-04
   - **WebLLM**: Trình suy luận LLM trực tiếp trong trình duyệt sử dụng WebGPU để tăng tốc phần cứng, tương thích hoàn toàn với API của OpenAI (hỗ trợ streaming, JSON-mode, function-calling).
   - **Superlinked Inference Engine (SIE)**: Máy chủ suy luận tự lưu trữ (self-hosted) dành cho các tác vụ của Agent (tìm kiếm, chuyển đổi tài liệu sang markdown, lọc an toàn), hỗ trợ phục vụ đồng thời hơn 100 mô hình.
 - **Công nghệ RAG và Trích xuất dữ liệu**:
-  - **PageIndex**: Giải pháp RAG dựa trên suy luận ngữ cảnh thay vì tìm kiếm tương đồng vector truyền thống. PageIndex SDK hỗ trợ chế độ chạy cục bộ và tính năng PageIndex Flash giúp trích xuất cấu trúc cây từ [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] trong vài giây.
+  - **PageIndex**: Giải pháp RAG dựa trên suy luận ngữ cảnh thay vì tìm kiếm tương đồng vector truyền thống. PageIndex SDK hỗ trợ chế độ chạy cục bộ và tính năng PageIndex Flash giúp trích xuất cấu trúc cây từ [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] trong vài giây.
   - **Code-Graph-RAG**: Công cụ phân tích mã nguồn đa ngôn ngữ bằng Tree-sitter, xây dựng đồ thị tri thức cấu trúc mã nguồn trong Memgraph để hỗ trợ truy vấn, chỉnh sửa và tối ưu hóa mã nguồn bằng ngôn ngữ tự nhiên.
   - **Scrapegraph-ai**: Thư viện Python cào dữ liệu web sử dụng LLM và logic đồ thị trực tiếp để tự động trích xuất thông tin theo yêu cầu từ các trang web hoặc tài liệu cục bộ.
 - **Nền tảng và Giao diện Agent**:

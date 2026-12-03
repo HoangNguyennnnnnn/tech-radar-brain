@@ -59,5 +59,5 @@ source_count: 16
 ## Liên quan
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]
 - [[Radar — Phát triển Web, Tiện ích & Đa phương tiện (chi tiết)]]
-- [[Radar — Phát triển ứng dụng, Thư viện lập trình & Cơ sở dữ liệu (chi tiết)]]
+- [[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks & (chi tiết)]]
 - [[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks & (chi tiết)]]

@@ -47,5 +47,5 @@ source_count: 8
 - [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành]]
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện]]
 - [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming) (chi tiết)]]
-- [[Radar — Trình giả lập và Trình khởi chạy game cổ điển]]
+- [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]]
 - [[Radar — Trình giả lập, Trình khởi chạy & Trò chơi (Emulators & Retro Gaming)]]

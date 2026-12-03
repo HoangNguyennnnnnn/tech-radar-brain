@@ -27,7 +27,7 @@ updated: '2026-10-27'
 - Kho lưu trữ free-programming-books duy trì danh sách khổng lồ các tài liệu lập trình miễn phí bằng nhiều ngôn ngữ.
 - Các công cụ quản lý tri thức như llmwiki giúp biên dịch các nguồn tài liệu thô thành các trang wiki liên kết chặt chẽ cho con người và AI.
 - Tiện ích mở rộng trình duyệt Mimik tự động ghi lại quy trình làm việc thành các hướng dẫn từng bước kèm ảnh chụp màn hình.
-- Các tài liệu phát triển bản thân trong kỷ nguyên AI (như của tác giả [[Radar — Tài liệu Học tập & Phát triển Bản thân|Han Xiankai]]) nhấn mạnh vào việc học tập trọn đời và thực hành dự án thực tế.
+- Các tài liệu phát triển bản thân trong kỷ nguyên AI (như của tác giả [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân|Han Xiankai]]) nhấn mạnh vào việc học tập trọn đời và thực hành dự án thực tế.
 
 ## Chi tiết
 
@@ -44,7 +44,7 @@ updated: '2026-10-27'
 ## Liên quan
 - [[Radar — Tài nguyên & Kiến thức cộng đồng]]
 - [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]]
-- [[Radar — Tài nguyên Học tập và Phát triển Cộng đồng]]
+- [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]]
 - [[Radar — Công cụ tiện ích, Thư viện lập trình và Bản đồ hóa]]
 - [[Radar — Tài nguyên học tập và Danh mục dịch vụ miễn phí cho lập trình viên]]
 - [[Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên]]

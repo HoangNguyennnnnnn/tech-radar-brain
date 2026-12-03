@@ -20,7 +20,7 @@ updated: 2026-09-12
 - **Ghi chú bảo mật & Đồng bộ**:
   - `notesnook` là ứng dụng ghi chú mã nguồn mở tập trung vào quyền riêng tư, mã hóa mọi dữ liệu trên thiết bị bằng thuật toán XChaCha20-Poly1305 và Argon2 để đảm bảo nguyên tắc zero-knowledge.
   - `obsidian-livesync` là plugin đồng bộ hóa do cộng đồng phát triển cho Obsidian, hỗ trợ đồng bộ qua CouchDB, MinIO, S3 hoặc kết nối peer-to-peer trực tiếp qua WebRTC (chỉ cần relay để phát hiện thiết bị).
-- **Xử lý tài liệu**: `markitdown` của Microsoft là công cụ Python giúp chuyển đổi các tài liệu văn phòng (Word, Excel, PowerPoint, [[Radar — Công cụ xử lý tài liệu & OCR|PDF]]), hình ảnh (OCR), âm thanh (transcription) và URL YouTube thành định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] có cấu trúc để các mô hình ngôn ngữ lớn dễ dàng phân tích.
+- **Xử lý tài liệu**: `markitdown` của Microsoft là công cụ Python giúp chuyển đổi các tài liệu văn phòng (Word, Excel, PowerPoint, [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]]), hình ảnh (OCR), âm thanh (transcription) và URL YouTube thành định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] có cấu trúc để các mô hình ngôn ngữ lớn dễ dàng phân tích.
 
 ## Nguồn (4)
 - [[2026-09-11_radar_supermemoryaisupermemory|supermemoryai/supermemory]] · [link](https://github.com/supermemoryai/supermemory)

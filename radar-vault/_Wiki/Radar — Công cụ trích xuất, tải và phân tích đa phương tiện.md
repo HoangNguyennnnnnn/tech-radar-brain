@@ -24,7 +24,7 @@ updated: '2026-09-04'
 ## Điểm chính
 
 - Firecrawl cung cấp API cào và tương tác web quy mô lớn, chuyển đổi trang web thành Markdown sạch cho LLM.
-- Thư viện [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust|pdf-inspector]] bằng Rust giúp phân loại nhanh [[Radar — Công cụ xử lý tài liệu & OCR|PDF]] (quét vs văn bản) trong dưới 200ms để tối ưu hóa việc chạy [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]].
+- Thư viện [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust|pdf-inspector]] bằng Rust giúp phân loại nhanh [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] (quét vs văn bản) trong dưới 200ms để tối ưu hóa việc chạy [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]].
 - Claude-watch cho phép AI "xem" video bằng cách trích xuất khung hình thay đổi cảnh (scene-change) kết hợp Whisper.
 - Các công cụ tải video mã nguồn mở như yt-dlp và ReClip (giao diện web tự lưu trữ) hỗ trợ tải từ hàng ngàn trang web.
 - Invidious cung cấp giao diện thay thế cho YouTube, tập trung vào quyền riêng tư, không quảng cáo và không theo dõi.

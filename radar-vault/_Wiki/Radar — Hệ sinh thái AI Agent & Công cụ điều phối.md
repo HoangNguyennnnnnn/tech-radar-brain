@@ -70,4 +70,4 @@ source_count: 32
 - [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
 
 ## Liên quan
-- [[Radar — Khung điều phối & Môi trường làm việc đa Agent (Multi-Agent Systems & (chi tiết)]]
+- [[Radar — Khung đa agent và hệ thống điều phối AI tự động (chi tiết)]]

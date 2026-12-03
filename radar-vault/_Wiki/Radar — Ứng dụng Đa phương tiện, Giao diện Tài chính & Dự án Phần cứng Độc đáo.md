@@ -49,7 +49,7 @@ updated: '2026-10-20'
 
 ## Liên quan
 - [[Radar — Tiện ích Hệ thống, Đa phương tiện & Phần mềm Nguồn Mở]]
-- [[Radar — Khai phá AI trong Robot, Dựng hình 3D & Khoa học Mở]]
+- [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]
 - [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)]]
 - [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop]]
 - [[Radar — Tiện ích & Ứng dụng Chuyên dụng (chi tiết)]]

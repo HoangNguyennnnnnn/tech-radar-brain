@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/vấn-đề
+- radar-kind/thông-tin
 - radar-summary
 aliases:
 - Decepticon
@@ -19,7 +19,7 @@ source_count: 6
 
 # An ninh mạng, Bảo mật và Mạng riêng tư
 
-> ⚠️ Vấn đề · 6 nguồn · 🗓 🆕 Mới 2026-10-24
+> 📄 Thông tin · 6 nguồn · 🗓 🆕 Mới 2026-10-24
 
 ## Điểm chính
 

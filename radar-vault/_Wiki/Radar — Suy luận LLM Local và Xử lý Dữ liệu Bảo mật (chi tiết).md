@@ -1,23 +1,18 @@
 ---
-source_count: 8
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-detail
 type: note
-updated: 2026-10-03
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-12-03
+status: draft
+source_count: 10
 ---
 
 # Suy luận LLM Local và Xử lý Dữ liệu Bảo mật — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]] · 8 nguồn · 🗓 2026-10-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]] · 10 nguồn · 🗓 2026-12-03
 
 ## Tổng hợp đầy đủ
 
 Dưới đây là bản cập nhật tích hợp đầy đủ thông tin mới vào bản cũ, đảm bảo giữ nguyên toàn bộ dữ liệu cũ và loại bỏ trùng lặp:
-
 - **TensorFold**: Thư viện phục vụ các mô hình ngôn ngữ lớn trên Apple Silicon và GPU [[NVIDIA]] thông qua API tương thích với OpenAI. TensorFold tối ưu hóa quá trình giải mã LLM, cung cấp các nhân (kernels) tối ưu riêng cho từng dòng mô hình, cơ chế xác thực bản nháp (draft verification), và hỗ trợ cơ chế đầu dự đoán đa token (MTP) cho các dòng mô hình Nemotron, Qwen và GLM. Thư viện hỗ trợ các mô hình như Nemotron 3.5 Lightning (30B), Qwen3.8 (27B & Flash Next), GLM-5.3-Flash, và Gemma 4 (26B).
 - **NobodyWho**: Engine suy luận ngoại tuyến chạy cục bộ trên nhiều thiết bị, bao gồm cả các thiết bị cấu hình thấp hơn (hỗ trợ Flutter, Python, Godot, Kotlin, Swift, React Native thông qua nhân Rust). Công cụ hỗ trợ tải mô hình trực tiếp từ [[Hugging Face]], tự động tạo ngữ pháp cấu trúc từ chữ ký hàm để gọi công cụ nhanh chóng, xử lý đa phương thức (hình ảnh, âm thanh), chuyển văn bản thành giọng nói (Kokoro, Pocket TTS) và chuyển giọng nói thành văn bản (Whisper, Silero VAD).
 - **rizzo-pii**: Giải pháp bảo vệ quyền riêng tư cục bộ dành cho văn bản pháp lý tiếng Ý, giúp giải quyết triệt để vấn đề bảo mật dữ liệu khi sử dụng các mô hình thương mại đám mây. Sử dụng mô hình phân loại token mmBERT/ModernBERT dung lượng siêu nhẹ (~0.3B tham số, chiếm ~0.5 GB RAM trên CPU) để phát hiện và ẩn danh hóa 22 danh mục dữ liệu cá nhân (bao gồm mã số thuế, mã số VAT, dữ liệu địa chính của Ý). Quy trình hoạt động khép kín: ẩn danh cục bộ bằng nhãn giữ chỗ trước khi gửi văn bản đã ẩn danh tới LLM đám mây -> khôi phục dữ liệu gốc cục bộ từ từ điển mã hóa.
@@ -26,8 +21,18 @@ Dưới đây là bản cập nhật tích hợp đầy đủ thông tin mới v
 - **InferenceX**: Nền tảng nghiên cứu suy luận mã nguồn mở cung cấp các công cụ đo kiểm (benchmarking) đầu-cuối, được tin dùng bởi các đơn vị vận hành nhà máy token nghìn tỷ USD như OpenAI, Meta, Microsoft. Dự án cung cấp các bộ [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] như InferenceX-[[Radar — An ninh, Kiểm thử và Đánh giá AI|e2e]] (đo hiệu năng suy luận đầu cuối), CollectiveX (truyền thông mạng), OperatorX (nhân tính toán) và [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]] (đánh giá agentic ngữ cảnh dài 1 triệu token). Nền tảng liên tục cập nhật dữ liệu hiệu năng và hỗ trợ các mô hình mới như DeepSeek V4.1 Flash, Qwen3.8-Flash-Next, GLM5.3, cũng như DeepSeek V4 Pro, Qwen3.5 và GLM5.
 - **TensorFlow**: Nền tảng học máy mã nguồn mở toàn diện của Google. TensorFlow cung cấp hệ sinh thái thư viện linh hoạt cho các nhà nghiên cứu và nhà phát triển, hỗ trợ các API ổn định cho Python và C++, đồng thời tương thích với các thiết bị phần cứng tăng tốc qua Device Plugins (như CUDA cho Windows/Ubuntu và Metal cho macOS).
 - **AutoShorts**: Ứng dụng desktop chạy cục bộ (Tauri 2 + React + TSX + Rust + SQLite) giúp chuyển đổi các bản ghi âm/video dài thành các đoạn clip ngắn dọc (9:16). Quy trình tự động bao gồm: nhập phương tiện, trích xuất âm thanh, chuyển chữ bằng Deepgram, phân tích và xếp hạng khoảnh khắc lan truyền bằng DeepSeek hoặc Claude, và tự động cắt khung hình bằng [[Radar — Công cụ Chỉnh sửa Video-Audio Lossless|FFmpeg]].
+- **[[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật|Chandra OCR 2]]**: Mô hình Document Intelligence thế hệ mới (phát hành tháng 3/2026) giúp chuyển đổi hình ảnh và PDF thành HTML/Markdown/JSON có cấu trúc. Đạt điểm số cao trên benchmark olmocr, hỗ trợ hơn 90 ngôn ngữ, nhận diện chữ viết tay và tái dựng biểu mẫu (bao gồm cả checkbox) chính xác.
+- **UniMate**: Mô hình thống nhất được chấp nhận tại SIGGRAPH Asia 2026, cho phép tạo hoạt ảnh cho các cấu trúc xương đa dạng (hai chân, bốn chân, chim, sinh vật biển, côn trùng, v.v.). Đi kèm bộ dữ liệu UniML3D gồm 13.006 chuỗi chuyển động ghép cặp với văn bản.
+- **InferenceX & [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]]**: Nền tảng nghiên cứu suy luận mã nguồn mở. [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]] là [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] mã nguồn mở (Apache 2.0) đầu tiên trên thế giới đánh giá agent trên ngữ cảnh dài hơn 1 triệu token và hội thoại đa lượt. Đã cập nhật bảng thử nghiệm cho DeepSeek V4.1 Flash và Qwen3.8-Flash-Next hỗ trợ dự đoán đa token ([[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI|MTP]]) gốc.
+- **TensorFold**: Công cụ phục vụ mô hình ngôn ngữ tốc độ cao trên Apple Silicon (MLX) và GPU [[NVIDIA]] ([[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]]) thông qua API tương thích OpenAI. Hỗ trợ các mô hình như Nemotron 3.5 Lightning 30B, Qwen3.8, GLM-5.3-Flash và [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|Gemma 4]] 26B.
+- **rizzo-pii**: Công cụ bảo vệ quyền riêng tư cục bộ (local-first) dành cho văn bản pháp lý tiếng Ý. Sử dụng mô hình phân loại token siêu nhẹ (~0.3B tham số, mmBERT/ModernBERT) chạy trên CPU để phát hiện 22 danh mục dữ liệu cá nhân (bao gồm mã số thuế, mã VAT của Ý) và thực hiện quy trình ẩn danh có thể đảo ngược trước khi gửi dữ liệu đến các LLM như ChatGPT hay Claude.
+- **AutoShorts**: Ứng dụng desktop chạy cục bộ (Tauri 2 + Rust + SQLite) giúp chuyển đổi video/audio dài thành các đoạn clip ngắn dọc (9:16) nhờ AI phân tích và xếp hạng các khoảnh khắc dễ lan truyền (viral), hỗ trợ DeepSeek và Claude.
+Các nghiên cứu và công cụ mới đang tập trung tối ưu hóa hiệu năng suy luận (inference) của AI trên các thiết bị phần cứng khác nhau, đồng thời đảm bảo tính riêng tư và khả năng xử lý đa dạng. Nền tảng nghiên cứu suy luận mã nguồn mở InferenceX đã công bố [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]] – [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] thực tế đầu tiên trên thế giới (giấy phép Apache 2.0) dành cho các tác vụ ngữ cảnh siêu dài (hơn 1 triệu token) và hội thoại nhiều lượt, hỗ trợ đánh giá các mô hình như DeepSeek V4.1 Flash và Qwen3.8-Flash-Next.
+Về mặt tối ưu hóa phần cứng, TensorFold cung cấp giải pháp phục vụ mô hình văn bản tốc độ cao trên Apple Silicon (sử dụng thư viện MLX) và GPU [[NVIDIA]], hỗ trợ các kỹ thuật như sao chép ngữ cảnh (context copies) và đầu ra dự đoán đa token (MTP) tích hợp sẵn cho các dòng mô hình như Nemotron 3.5 Lightning và Qwen3.8. Đối với các thiết bị biên, NobodyWho là một engine suy luận ngoại tuyến viết bằng Rust (hỗ trợ binding cho Flutter, Python, Kotlin, Swift, React Native) tích hợp llama.cpp và ONNX Runtime, cho phép xử lý đa phương tiện bao gồm cả chuyển đổi văn bản thành giọng nói (Kokoro, Pocket TTS) và nhận dạng giọng nói (Whisper).
+Trong lĩnh vực đồ họa và hoạt ảnh, nghiên cứu UniMate (được chấp nhận tại SIGGRAPH Asia 2026) giới thiệu một mô hình thống nhất duy nhất có thể tạo chuyển động cho các cấu trúc xương khác nhau (từ người, động vật bốn chân, chim, đến côn trùng và vật thể khớp nối) dựa trên tập dữ liệu UniML3D gồm 13.006 chuỗi chuyển động ghép cặp với văn bản.
+Về khía cạnh bảo mật dữ liệu, rizzo-pii mang đến giải pháp bảo vệ quyền riêng tư cục bộ thông qua mô hình phân loại token siêu nhẹ (0.3B tham số, phát triển trên nền mmBERT/ModernBERT). Mô hình này chạy trực tiếp trên CPU để phát hiện và ẩn danh hóa 22 danh mục dữ liệu cá nhân (PII) trong các văn bản pháp lý tiếng Ý trước khi người dùng chia sẻ chúng với các LLM thương mại như ChatGPT hay Claude, đảm bảo tuân thủ quy định GDPR.
 
-## Nguồn (8)
+## Nguồn (10)
 - [[2026-10-01_radar_SemiAnalysisAIInferenceX|SemiAnalysisAI/InferenceX]] · [link](https://github.com/SemiAnalysisAI/InferenceX)
 - [[2026-09-30_radar_ashhartTensorFold|ashhart/TensorFold]] · [link](https://github.com/ashhart/TensorFold)
 - [[2026-09-30_radar_Rizzo-AI-Academyrizzo-pii|Rizzo-AI-Academy/rizzo-pii]] · [link](https://github.com/Rizzo-AI-Academy/rizzo-pii)
@@ -36,3 +41,5 @@ Dưới đây là bản cập nhật tích hợp đầy đủ thông tin mới v
 - [[2026-09-27_radar_nobodywho-ooonobodywho|nobodywho-ooo/nobodywho]] · [link](https://github.com/nobodywho-ooo/nobodywho)
 - [[2026-10-02_radar_JayWebtechautoshorts|JayWebtech/autoshorts]] · [link](https://github.com/JayWebtech/autoshorts)
 - [[2026-09-29_radar_microsoftdata-formulator|microsoft/data-formulator]] · [link](https://github.com/microsoft/data-formulator)
+- [[2026-10-05_radar_datalab-tochandra|datalab-to/chandra]] · [link](https://github.com/datalab-to/chandra)
+- [[2026-10-04_radar_Friedrich-MUniMate|Friedrich-M/UniMate]] · [link](https://github.com/Friedrich-M/UniMate)

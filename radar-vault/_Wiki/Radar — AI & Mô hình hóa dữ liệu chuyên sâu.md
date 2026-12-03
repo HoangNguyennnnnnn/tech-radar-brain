@@ -46,6 +46,6 @@ updated: '2026-10-10'
 - [[2026-10-04_radar_Friedrich-MUniMate|Friedrich-M/UniMate]] · [link](https://github.com/Friedrich-M/UniMate)
 
 ## Liên quan
-- [[Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models]]
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
 - [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI]]
 - [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI (chi tiết)]]

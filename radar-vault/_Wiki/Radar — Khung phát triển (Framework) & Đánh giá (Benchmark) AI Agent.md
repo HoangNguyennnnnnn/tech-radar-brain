@@ -45,6 +45,6 @@ updated: '2026-10-07'
 
 ## Liên quan
 - [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
-- [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

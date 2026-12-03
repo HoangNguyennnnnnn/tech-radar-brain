@@ -1,0 +1,40 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-12-03
+status: draft
+source_count: 11
+---
+
+# Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm]] · 11 nguồn · 🗓 2026-12-03
+
+## Tổng hợp đầy đủ
+
+11 bài arXiv về mô hình sinh ảnh.
+
+- TIDIER: căn chỉnh mô hình text-to-image bằng phát hiện, diễn giải và sửa nội dung thù ghét có tri thức dẫn đường — thay cho lọc đầu cuối vốn kiểm duyệt quá mức. [[2026-12-01_radar_TIDIER_Text-to-Image_Alignment|nguồn]]
+- RL post-training thực sự dạy gì cho mô hình text-to-image? Flow-GRPO nâng GenEval của SD3.5-M từ 0,63 lên 0,95 — bài đo bao nhiêu phần đã có sẵn trong mẫu của mô hình gốc. [[2026-11-27_radar_What_Does_RL_Post-Training_Tea|nguồn]]
+- Lý giải mode collapse trong mô hình khuếch tán và flow dưới classifier-free guidance. [[2026-11-27_radar_Understanding_Mode_Collapse_in|nguồn]]
+- StyleID++: truy xuất phong cách tách khỏi vị trí, giữ nhất quán cấu trúc trên nhiều kiến trúc diffusion — chuyển phong cách bằng attention injection có lỗi do tín hiệu vị trí. [[2026-11-27_radar_StyleID_Position-Decoupled_and|nguồn]]
+- Chọn token ảnh bằng suy luận MAP với cùng tokenizer — gán mã gần nhất độc lập cho từng đặc trưng không tối ưu cho bộ giải mã. [[2026-11-27_radar_Same_Tokenizer_Better_Tokens_C|nguồn]]
+- MotifFlow: chuyển phong cách không cần huấn luyện từ màu sắc đến hoạ tiết trong rectified flow transformer (FLUX). [[2026-11-27_radar_MotifFlow_Training-Free_Self-C|nguồn]]
+- RL đáng giá bao nhiêu mẫu? So best-of-N với RL post-training cho mô hình text-to-image trên phần thưởng kiểm tra tự động được. [[2026-11-27_radar_How_Many_Samples_Is_RL_Worth_B|nguồn]]
+- Z-Erase: xoá khái niệm cho diffusion transformer một luồng (single-stream) — cơ chế an toàn gỡ khái niệm không mong muốn khỏi mô hình text-to-image. [[2026-11-21_radar_Z-Erase_Enabling_Concept_Erasu|nguồn]]
+- StyleQoRA: LoRA nhận biết chất lượng cho chỉnh sửa ảnh đa phong cách với ít mẫu. [[2026-11-21_radar_StyleQoRA_Quality-Aware_Low-Ra|nguồn]]
+- 'Show, Don't Tell': biến suy luận tiềm ẩn thành chính quá trình sinh ảnh, cho mô hình text-to-image suy luận và tinh chỉnh ngay trong lúc sinh. [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|nguồn]]
+- CalibCache: hiệu chỉnh động lực đặc trưng giữa bước cache và bước tính đầy đủ cho diffusion transformer, giữ chất lượng khi tăng tốc sinh ảnh. [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|nguồn]]
+
+## Nguồn (11)
+- [[2026-12-01_radar_TIDIER_Text-to-Image_Alignment|TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair]] · [link](https://arxiv.org/abs/2611.35485) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
+- [[2026-11-27_radar_What_Does_RL_Post-Training_Tea|What Does RL Post-Training Teach Text-to-Image Models? A Skill-Wise Analysis of Flow-GRPO]] · [link](https://arxiv.org/abs/2611.33316) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Understanding_Mode_Collapse_in|Understanding Mode Collapse in Diffusion Models under Classifier-Free Guidance]] · [link](https://arxiv.org/abs/2611.33719) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_StyleID_Position-Decoupled_and|StyleID++: Position-Decoupled and Structure-Coherent Style Retrieval across Diffusion Architectures]] · [link](https://arxiv.org/abs/2611.33323) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_Same_Tokenizer_Better_Tokens_C|Same Tokenizer, Better Tokens: Choosing Image Tokens by MAP Inference]] · [link](https://arxiv.org/abs/2611.33261) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_MotifFlow_Training-Free_Self-C|MotifFlow: Training-Free, Self-Contained Style Transfer from Color to Motif in Rectified Flow Transformers]] · [link](https://arxiv.org/abs/2611.33371) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-27_radar_How_Many_Samples_Is_RL_Worth_B|How Many Samples Is RL Worth? Best-of-N versus RL Post-Training for Text-to-Image Models]] · [link](https://arxiv.org/abs/2611.33232) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Z-Erase_Enabling_Concept_Erasu|Z-Erase: Enabling Concept Erasure in Single-Stream Diffusion Transformers]] · [link](https://arxiv.org/abs/2603.25074) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_StyleQoRA_Quality-Aware_Low-Ra|StyleQoRA: Quality-Aware Low-Rank Adaptation for Few-Shot Multi-Style Editing]] · [link](https://arxiv.org/abs/2511.11236) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|Show, Don't Tell: Morphing Latent Reasoning into Image Generation]] · [link](https://arxiv.org/abs/2602.02227) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+- [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|CalibCache: Cache-to-Full Feature Dynamics Calibration for Diffusion Transformers]] · [link](https://arxiv.org/abs/2611.25296) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

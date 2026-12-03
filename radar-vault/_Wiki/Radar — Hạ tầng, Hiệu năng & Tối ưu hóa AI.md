@@ -42,6 +42,6 @@ updated: '2026-10-07'
 
 ## Liên quan
 - [[Radar — Thư viện Lập trình, Phát triển Web & Nghiên cứu Hiệu năng]]
-- [[Radar — Mô hình hóa và Tối ưu hóa suy luận AI]]
+- [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
 - [[Radar — Lõi Học máy & Xử lý Tài liệu]]
 - [[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn]]

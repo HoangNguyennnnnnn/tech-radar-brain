@@ -25,7 +25,7 @@ updated: '2026-11-29'
 - Ứng dụng AI trong việc điều khiển thiết bị ngoại vi và robot ([[Radar — Hệ điều hành và Khung quản lý AI Agent|sim]]-to-real).
 - **Phone Harness** cho phép Agent điều khiển điện thoại (iPhone/Android) như một người dùng thực thụ.
 - **ASPIRE** (NVIDIA) là bước tiến trong việc huấn luyện robot thông qua việc khám phá kỹ năng thay vì chỉ dùng gradient descent.
-- Các công cụ như **[[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)|HEX]]** (nhập liệu giọng nói) và **[[Radar — Tiện Ích Hệ Thống, Desktop UI & Công Cụ Đa Phương Tiện|Bloom]]** (giao diện Windows) tối ưu hóa trải nghiệm tương tác người-máy.
+- Các công cụ như **[[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)|HEX]]** (nhập liệu giọng nói) và **[[Radar — Tiện ích đa phương tiện & Phần cứng|Bloom]]** (giao diện Windows) tối ưu hóa trải nghiệm tương tác người-máy.
 
 ## Chi tiết
 
@@ -40,8 +40,8 @@ updated: '2026-11-29'
 - [[2026-10-17_radar_ShawnPanaphone-harness|ShawnPana/phone-harness]] · [link](https://github.com/ShawnPana/phone-harness)
 
 ## Liên quan
-- [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]
-- [[Radar — Tự Động Hóa Thiết Bị & Giao Diện Người Dùng Bằng AI Agent]]
+- [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]]
+- [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI (chi tiết)]]
 - [[Radar — Tự động hóa & Điều khiển thiết bị bằng AI]]
 - [[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)]]

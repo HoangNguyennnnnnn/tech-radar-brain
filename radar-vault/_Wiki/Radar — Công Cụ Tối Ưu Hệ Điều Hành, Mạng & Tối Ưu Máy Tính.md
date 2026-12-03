@@ -1,23 +1,15 @@
 ---
 type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-aliases:
-- UniFi Toolkit
-- Tiny11 Builder
-- MangoDisk
-- OpenCore Legacy Patcher
-updated: '2026-10-19'
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
+aliases: ["UniFi Toolkit", "Tiny11 Builder", "MangoDisk", "OpenCore Legacy Patcher", "OpenCore", "macOS", "Storage Cleanup", "Legacy Hardware"]
+updated: 2026-12-03
 status: draft
 source_count: 4
 ---
 
 # Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính
 
-> 📄 Thông tin · 4 nguồn · 🗓 🆕 Mới 2026-10-17
+> 📄 Thông tin · 4 nguồn · 🗓 🔄 Cập nhật 2026-12-03
 
 ## Điểm chính
 
@@ -26,6 +18,8 @@ source_count: 4
 - Tiny11 Builder cung cấp ứng dụng WinUI giúp tinh chỉnh, cắt giảm dung lượng bộ cài Windows 11 ISO.
 - MangoDisk phân tích không gian đĩa cứng, dọn dẹp bộ nhớ đệm ứng dụng/Docker/AI model cho macOS, Windows, Linux.
 - OpenCore Legacy Patcher cho phép cài đặt các phiên bản macOS mới (Big Sur đến Sequoia) trên các dòng máy Mac cũ không còn được hỗ trợ.
+- OpenCore Legacy Patcher mở rộng khả năng cài đặt các phiên bản macOS mới (Big Sur đến Sequoia) trên các dòng máy Mac đời cũ từ năm 2007.
+- MangoDisk ra mắt ứng dụng dọn dẹp dung lượng đĩa cứng an toàn, hỗ trợ quét bộ nhớ đệm ứng dụng, công cụ lập trình và mô hình AI.
 
 ## Chi tiết
 
@@ -39,5 +33,6 @@ source_count: 4
 
 ## Liên quan
 - [[Radar — Phần mềm Tiện ích Hệ thống, Dọn dẹp & Phân tích Dữ liệu Cục bộ]]
-- [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng (chi tiết)]]
-- [[Radar — Công cụ Tối ưu Hệ thống và Khôi phục Phần cứng]]
+- [[Radar — Công cụ giải trí, mô phỏng & Tiện ích cá nhân]]
+- [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành]]
+- [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành (chi tiết)]]

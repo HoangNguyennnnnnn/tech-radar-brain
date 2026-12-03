@@ -527,9 +527,26 @@ def search(
         # đầu, bỏ trang gần-trùng nội dung với trang đã chọn (thêm nó không thêm bằng chứng).
         order = sorted(range(n), key=base.__getitem__, reverse=True)
         evidence = [0.5 * cn[i] + 0.5 * bn[i] + source_weight * sb[i] for i in range(n)]
+        # Bằng chứng TUYỆT ĐỐI: điểm đã chuẩn hoá min-max luôn đẩy hit đầu lên ~1 kể cả khi lạc đề,
+        # và BM25 tiếng Việt khớp từ phổ thông ("công", "thức") → chỉ cosine GỐC tách được "có/không
+        # có đáp án". Đo trên radar (EmbeddingGemma): đúng chủ đề top cos 0.44–0.47; lạc đề 0.23–0.36.
+        # Ngoại lệ: query nhắc NGUYÊN VẸN tên/alias trang (hỏi đúng tên riêng có thể cos thấp).
+        # KHÔNG dùng tỷ lệ từ-trong-tên: "công thức nấu phở" khớp 2/4 từ với tên "...Công cụ... Tri
+        # thức" → lọt (đo thật). Thiếu model → như cũ.
+        min_cos = float(os.environ.get("SB_ADAPTIVE_MINCOS", "0.40"))
+        if unit_vecs is not None:
+            qset = set(q_terms)
+            named = [any((t := frozenset(_tok(nm))) and t <= qset for nm in _names(p))
+                     for p in pages]
+
+            def _keep(i: int) -> bool:
+                return cos[i] >= min_cos or named[i]
+        else:
+            def _keep(i: int) -> bool:
+                return bm25[i] > 0 or cos[i] > 0 or sb[i] > 0
         ranked = _adaptive_select(
             order, evidence, k,
-            keep=lambda i: bm25[i] > 0 or cos[i] > 0 or sb[i] > 0,
+            keep=_keep,
             similar=(None if unit_vecs is None
                      else lambda a, b: float(unit_vecs[a] @ unit_vecs[b])),
             ratio=float(os.environ.get("SB_ADAPTIVE_RATIO", "0.5")),

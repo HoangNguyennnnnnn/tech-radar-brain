@@ -30,3 +30,12 @@ def test_skips_near_duplicates():
 def test_ratio_configurable():
     assert _sel([1.0, 0.4], ratio=0.3) == [0, 1]
     assert _sel([1.0, 0.4], ratio=0.5) == [0]
+
+
+def test_absolute_cos_floor_returns_empty_offtopic():
+    # Số đo thật trên radar: "cách nuôi mèo con" top cos 0.227; "AI agent memory" 0.47–0.436.
+    off = [0.227, 0.213, 0.211]
+    on = [0.470, 0.466, 0.453, 0.442, 0.436, 0.35]
+    floor = 0.40
+    assert _sel([1.0, 0.9, 0.8], keep=lambda i: off[i] >= floor) == []
+    assert _sel([1.0, 0.95, 0.9, 0.85, 0.8, 0.75], keep=lambda i: on[i] >= floor) == [0, 1, 2, 3, 4]

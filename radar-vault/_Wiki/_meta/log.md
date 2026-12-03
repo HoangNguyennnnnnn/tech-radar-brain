@@ -6007,3 +6007,8 @@ orphan=0 broken=0 stale=0
 
 ## [2026-12-03] radar | dedupe-sources
 [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]] ← Radar — Mô hình AI chuyên dụng, Suy luận & Bảo mật dữ liệu (Specialized AI Models · judge · CÙNG — cùng phạm vi suy luận mô hình AI và bảo mật dữ liệu, chỉ khác cách đặt tên
+
+## [2026-12-03] radar | 0 note
+→ LLM tạm lỗi, giữ note cũ
+
+## [2026-12-03] repair | 5 trang · gỡ 0 file lạ

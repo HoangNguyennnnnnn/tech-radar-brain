@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-03
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.02676
+published: "Thu, 03 Dec 2026 00:00:00 -0500"
+---
+
+# Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch
+
+> Nguồn: https://arxiv.org/abs/2612.02676 · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+arXiv:2612.02676v1 Announce Type: new 
+Abstract: Camera-based autonomous systems rely on dense perception models that jointly estimate motion, geometry, and semantics from video. This demo presents a live physical adversarial-patch system showing that a single printed road artifact can simultaneously disrupt optical flow, monocular depth estimation, and semantic segmentation. The patch is optimized in the latent space of a diffusion model, encouraging a visually plausible and printable appearance while preserving cross-task adversarial effect. In the demonstration, a camera-equipped robot car drives through a miniature road scene and streams video to a GPU server running RAFT, Depth-Anything-v2, and PSPNet. Attendees observe the RGB input together with the three model outputs in real time, revealing synchronized perception failures as the patch enters view. The demo highlights the need to evaluate physical adversarial robustness at the level of multi-task perception pipelines rather than isolated models.

@@ -1,7 +1,7 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Gaussian Splatting", "tái dựng 3D", "tái dựng 4D", "vật có khớp", "SLAM"]
+aliases: ["tái dựng 3D", "tái dựng 4D", "vật có khớp", "SLAM"]
 updated: 2026-12-03
 status: draft
 source_count: 12

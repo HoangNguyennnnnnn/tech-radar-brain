@@ -1,7 +1,7 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["an toàn AI", "mô hình mở", "Anthropic", "OpenAI", "siêu trí tuệ"]
+aliases: ["mô hình mở", "Anthropic", "OpenAI", "siêu trí tuệ"]
 updated: 2026-12-03
 status: draft
 source_count: 6

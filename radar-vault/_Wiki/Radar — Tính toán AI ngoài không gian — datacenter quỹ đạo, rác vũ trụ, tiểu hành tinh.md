@@ -1,7 +1,7 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["datacenter quỹ đạo", "SpaceX", "NVIDIA", "rác vũ trụ", "tiểu hành tinh"]
+aliases: ["datacenter quỹ đạo", "SpaceX", "rác vũ trụ", "tiểu hành tinh"]
 updated: 2026-12-03
 status: draft
 source_count: 4

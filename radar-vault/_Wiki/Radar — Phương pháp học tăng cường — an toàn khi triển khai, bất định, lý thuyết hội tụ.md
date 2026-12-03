@@ -1,7 +1,7 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["học tăng cường", "chứng chỉ rào cản", "RL phân phối", "bandit", "hội tụ"]
+aliases: ["chứng chỉ rào cản", "RL phân phối", "bandit", "hội tụ"]
 updated: 2026-12-03
 status: draft
 source_count: 6

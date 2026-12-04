@@ -42,6 +42,10 @@ LOẠI — chọn đúng nghĩa:
 VẤN ĐỀ. Tin chỉ GIỚI THIỆU công cụ (kể cả công cụ bảo mật, công cụ "giải quyết vấn đề X") là \
 'thông tin', KHÔNG phải 'vấn đề'.
 MỌI tin đều phải thuộc ≥1 chủ đề (tin lẻ đứng riêng 1 chủ đề cũng được).
+TÊN CHỦ ĐỀ: KHÔNG đánh số ('1.', '2)'…), KHÔNG tên chung chung kiểu 'Ứng dụng AI' hay 'Tối ưu \
+hoá mô hình' — gọi đúng phạm vi cụ thể. MỘT chủ đề = MỘT phạm vi: KHÔNG ghép hai mảng không \
+liên quan bằng 'và'/'&' (vd 'nhận dạng tiếng nói và dự báo ô nhiễm') — tin khác mảng thì tách \
+chủ đề riêng.
 
 {digest}
 """
@@ -59,6 +63,18 @@ _CLUSTER_LABELS = {
 
 
 _PROSE_KEYS = ("points", "detail", "problem")
+
+# Số thứ tự đầu tên chủ đề ("1. …", "2) …", "Chủ đề 3: …") — model dự phòng yếu (flash-lite) hay
+# trả danh sách đánh số → thành tên file "Radar — 1. Hệ thống AI…" (đêm 2026-12-04: 6 trang).
+# Bắt buộc có khoảng trắng sau dấu → không đụng "3D …", "5G …", "1.5B …", "2026: …" (>3 chữ số).
+_TITLE_NUM_RE = re.compile(
+    r"^\s*(?:(?:chủ đề|topic)\s*)?(?:#?\d{1,3}|[IVX]{1,4})\s*[.)\]:：\-–—]\s+", re.IGNORECASE)
+
+
+def _clean_title(title: str) -> str:
+    """Bỏ **đậm**, <…> và số thứ tự đầu dòng khỏi tên chủ đề LLM trả về."""
+    t = (title or "").strip().strip("*<> ").strip()
+    return _TITLE_NUM_RE.sub("", t).strip().strip("*<> ").strip()
 
 
 # ── Nhãn ⚠️ Vấn đề phải CÓ VẤN ĐỀ THẬT ───────────────────────────────────────────────────────────
@@ -199,7 +215,7 @@ def _parse_clusters(text: str, n_articles: int) -> list[dict]:
     out: list[dict] = []
     for bm in block_re.finditer(text):
         # bỏ **đậm** và <…> — LLM hay chép nguyên định dạng mẫu '### <Tên chủ đề>' của prompt
-        title = bm.group(1).strip().strip("*<> ").strip()
+        title = _clean_title(bm.group(1))
         if not title or title.upper() in _CLUSTER_LABELS:
             continue
         raw: dict[str, str] = {}

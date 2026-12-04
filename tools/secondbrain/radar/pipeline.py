@@ -18,13 +18,38 @@ from .notes import (
     _write_detail_note,
 )
 from .queue import log_slugs, queue_records
-from .topics import _existing_summary_index, _match_existing_topic
+from .topics import _existing_summary_index, _match_existing_topic, judge_cluster_fits
 from .trends import _build_trending_topics
+
+
+def _semantic_order(recs: list[dict]) -> list[dict]:
+    """Xếp tin theo chuỗi láng giềng gần nhất (embedding) trước khi chia lô.
+
+    Hàng đợi xếp tin cùng ngày theo TÊN FILE → mỗi lô là một lát A–Z; model dự phòng yếu gom luôn
+    các tin KỀ NHAU thành chủ đề kiểu '1. Hệ thống AI…' (đêm 2026-12-04: tin W/T/S chung một trang).
+    Xếp theo nghĩa → tin kề nhau cùng mảng, lô cũng gọn mảng hơn. Không có model → giữ nguyên.
+    """
+    if len(recs) < 3:
+        return recs
+    try:
+        from .. import embeddings
+
+        vecs = embeddings.embed([f"{r['title']}\n{(r.get('summary') or '')[:300]}" for r in recs])
+    except Exception:  # noqa: BLE001 — offline / không model
+        return recs
+    order, rest = [0], list(range(1, len(recs)))
+    while rest:
+        last = vecs[order[-1]]
+        nxt = max(rest, key=lambda k: embeddings.cosine(last, vecs[k]))
+        order.append(nxt)
+        rest.remove(nxt)
+    return [recs[i] for i in order]
 
 
 def synthesize_notes(
     vault: str | Path, *, limit: int = 120, analyze: bool = True, link: bool = True,
     decay_days: int = 21, archive_days: int = 60, batch_size: int = 60, max_age_days: int = 14,
+    max_judge: int = 40,
 ) -> dict:
     """Lấy tin CHƯA tổng hợp từ hàng đợi → AI GOM thành topic note (CHỈ thông tin, không ý tưởng).
 
@@ -57,6 +82,14 @@ def synthesize_notes(
         from .. import llm
         seen: set[str] = set()
         existing_index = _existing_summary_index(wdir)   # chủ đề đã có → khớp về, không tạo trùng
+        recs = _semantic_order(recs)                    # lô theo mảng, không theo A–Z
+        judge_budget = [max_judge]                      # trần lượt LLM phán vùng xám / đêm
+
+        def _judge(title: str, points: str, cand: str) -> bool:
+            if judge_budget[0] <= 0:
+                return False
+            judge_budget[0] -= 1
+            return judge_cluster_fits(vault, title, points, cand)
         for start in range(0, len(recs), max(batch_size, 1)):   # chia lô → tránh call quá lớn
             batch = recs[start:start + max(batch_size, 1)]
             # ~1500 ký tự/tin: đủ để AI gom + phân tích; ≤60 tin gọn trong 1 lần gọi nên chủ đề
@@ -77,11 +110,12 @@ def synthesize_notes(
             in_topic = {a for c in clusters for a in c["articles"]}
             left = [batch[i]["file"] for i in range(len(batch)) if i + 1 not in in_topic]
             assigned_total += len(batch) - len(left)
-            # Tin LLM bỏ sót → ghi sổ (không đưa lại mãi, vẫn thấy trong `radar health`).
+            # Tin LLM bỏ sót → ghi sổ; được đưa lại hàng đợi tới `_UNASSIGNED_MAX_TRIES` lần rồi mới
+            # tính 'LLM bỏ qua' (vẫn thấy trong `radar health`).
             unassigned_total += log_slugs(vault, left, "unassigned", today)
             for c in clusters:
                 canon = _match_existing_topic(c["title"], c.get("points"), existing_index,
-                                              register=True)
+                                              register=True, judge=_judge)
                 if canon:                        # tái xuất → gắn về note cũ (không tạo trùng)
                     c = {**c, "title": canon}
                 # Chuẩn hoá link LLM tự bịa ([[Tin N]]/[[arXiv:ID]]) → [[raw-slug]] NGAY khi sinh

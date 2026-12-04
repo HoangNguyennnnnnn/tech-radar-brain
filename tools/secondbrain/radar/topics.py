@@ -24,6 +24,10 @@ from .notes import (
 # công nghệ" nhưng KHÁC chủ đề) → Điểm chính lạc đề. 0.86 ngặt hơn: thà thêm 1 chủ đề mới còn hơn
 # trộn sai (dedupe/merge dọn trùng sau được, chứ trộn sai thì fact lạc vĩnh viễn trong note cũ).
 _TOPIC_MATCH_THRESHOLD = 0.86
+# Vùng XÁM [0.74, 0.86): không tự khớp (tránh trộn sai như trên) nhưng cũng KHÔNG tự tạo chủ đề mới
+# — hỏi LLM (rẻ) "cụm tin này có nằm trong phạm vi chủ đề cũ không". Đêm 2026-12-04 chỉ có ngưỡng
+# cứng 0.86 → 51 chủ đề mới · 0 cập nhật, nhiều trang trùng nghĩa chủ đề có sẵn (381 → 430 trang).
+_MATCH_JUDGE_LOW = 0.74
 
 
 def _summary_topic_texts(wdir: Path) -> tuple[list[tuple[str, str, int, str]], list[str]]:
@@ -71,6 +75,7 @@ def _existing_summary_index(wdir: Path) -> list[tuple[str, list[float]]]:
 def _match_existing_topic(
     title: str, points: str | None, index: list[tuple[str, list[float]]],
     *, threshold: float = _TOPIC_MATCH_THRESHOLD, register: bool = False,
+    judge=None, judge_low: float = _MATCH_JUDGE_LOW,
 ) -> str | None:
     """Khớp cluster (title + points) với chủ đề đã có (cosine). Trả TITLE cũ nếu ≥ threshold.
 
@@ -91,9 +96,43 @@ def _match_existing_topic(
             best_t, best_s = t, s
     if best_s >= threshold:
         return best_t
+    # Vùng xám: chỉ khớp khi LLM xác nhận cụm tin NẰM TRONG phạm vi chủ đề cũ (lỗi/không chắc → mới).
+    if judge is not None and best_t is not None and best_s >= judge_low:
+        try:
+            if judge(title, points or "", best_t):
+                return best_t
+        except Exception:  # noqa: BLE001
+            pass
     if register:
         index.append((title, qv))
     return None
+
+
+_FIT_PROMPT = (
+    "Một cụm tin công nghệ MỚI và một trang chủ đề CŨ trong wiki. Cụm mới có nằm TRONG phạm vi chủ "
+    "đề cũ không (gắn vào trang cũ thì người đọc vẫn thấy hợp lý, không lạc đề)? Trả 'CÙNG' nếu "
+    "cùng phạm vi hoặc là một nhánh hẹp hiển nhiên của nó; chỉ liên quan lỏng / khác mảng → 'KHÁC'."
+    "\n\n# MỚI: {a}\n{a_pts}\n\n# CŨ: {b}\n{b_pts}\n\n"
+    "Trả đúng 1 dòng: CÙNG hoặc KHÁC, rồi ' — ' + lý do ≤15 từ."
+)
+
+
+def judge_cluster_fits(vault: str | Path, title: str, points: str, cand_title: str) -> bool:
+    """LLM phán cụm tin mới (title + points) có thuộc chủ đề cũ ``cand_title`` không. Lỗi → KHÁC."""
+    from .. import llm, wiki
+
+    wdir = wiki.wiki_dir(vault)
+    stem = wiki.canonical_title(vault, wiki.safe_title(f"Radar — {cand_title}"))
+    fp = wdir / f"{stem}.md"
+    old = "\n".join(_section_after(fp.read_text("utf-8"), "## Điểm chính")[:12])[:1500] \
+        if fp.exists() else ""
+    try:
+        out = llm.complete(_FIT_PROMPT.format(a=title, a_pts=(points or "")[:1500],
+                                              b=cand_title, b_pts=old),
+                           task="cheap", temperature=0.0).strip()
+    except Exception:  # noqa: BLE001 — không phán được → tạo chủ đề mới (an toàn)
+        return False
+    return (out.splitlines()[0] if out else "").upper().startswith("CÙNG")
 
 
 def topic_dupes(vault: str | Path, *, threshold: float = 0.85) -> list[dict]:

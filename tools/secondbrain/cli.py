@@ -509,7 +509,7 @@ def radar_health_cmd(
     out: str = typer.Option(
         "", "--out", help="Ghi báo cáo markdown ra file (vd docs/radar-health.md)"),
 ) -> None:
-    """Đo 4 bất biến radar (0 LLM): phủ tin theo nguồn · không gom lặp · không trùng chủ đề ·
+    """Đo 5 bất biến radar (0 LLM): phủ tin theo nguồn · không gom lặp · không trùng chủ đề ·
     nhãn ⚠️ có vấn đề thật. In bảng; `--out` ghi file (nightly ghi đè mỗi đêm)."""
     from . import radar
 

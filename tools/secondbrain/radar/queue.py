@@ -99,8 +99,33 @@ def cited_slugs(vault: str | Path) -> set[str]:
     return out
 
 
+# Tin LLM bỏ sót ('unassigned') được thử lại ở đêm sau — 1 lần bỏ sót thường do lô đông / model dự
+# phòng yếu (đêm 2026-12-04: 18 tin), không phải tin vô giá trị. Bỏ sót đủ số lần này mới chốt.
+_UNASSIGNED_MAX_TRIES = 2
+
+
+def settled_logged(vault: str | Path) -> set[str]:
+    """Slug đã ghi sổ ở trạng thái CHỐT (không đưa lại hàng đợi).
+
+    'unassigned' chỉ chốt khi đã bị bỏ sót ≥ ``_UNASSIGNED_MAX_TRIES`` lần; trạng thái khác chốt ngay.
+    """
+    p = _queue_log_path(vault)
+    if not p.exists():
+        return set()
+    misses: Counter = Counter()
+    last: dict[str, str] = {}
+    for ln in p.read_text(encoding="utf-8").splitlines():
+        parts = ln.split("\t")
+        if len(parts) == 3 and parts[2]:
+            last[parts[2]] = parts[1]
+            if parts[1] == "unassigned":
+                misses[parts[2]] += 1
+    return {s for s, st in last.items()
+            if st != "unassigned" or misses[s] >= _UNASSIGNED_MAX_TRIES}
+
+
 def processed_slugs(vault: str | Path) -> set[str]:
-    return cited_slugs(vault) | set(logged_slugs(vault))
+    return cited_slugs(vault) | settled_logged(vault)
 
 
 def _interleave(groups: dict[str, list[dict]]) -> list[dict]:
@@ -191,7 +216,7 @@ def radar_health(
     today = today or date.today()
     inbox = Path(vault) / "00_Inbox"
     cited = cited_slugs(vault)
-    logged = logged_slugs(vault)
+    logged = settled_logged(vault)
     per: dict[str, Counter] = defaultdict(Counter)
     expired_recent = 0
     for f in inbox.glob("*_radar_*.md"):
@@ -236,6 +261,7 @@ def radar_health(
         and not _has_recent_problem(_section_lines(info["text"], "## Vấn đề"), today)
     )
     pending = sum(c["pending"] for c in per.values())
+    numbered, new_dups, dup_note = _title_hygiene(pages, today, window_days)
     checks = [
         ("Phủ tin mới", pending == 0 and all(c["synthesized"] + c["skipped"] > 0
                                              for c in per.values() if c["total"]),
@@ -244,6 +270,9 @@ def radar_health(
          f"{recited} tin mới (≤{window_days} ngày) bị ≥{recite_min} trang trích"),
         ("Không trùng chủ đề", not dups, f"{len(dups)} cặp chung nguồn (Jaccard ≥ {dup_jaccard})"),
         ("Nhãn ⚠️ có thật", not bad_kind, f"{len(bad_kind)} trang ⚠️ thiếu mục Vấn đề"),
+        ("Chủ đề mới không trùng nghĩa", not numbered and not new_dups,
+         f"{len(new_dups)} cặp chủ đề mới (≤{window_days} ngày) trùng nghĩa chủ đề khác{dup_note}"
+         f" · {len(numbered)} tên chủ đề có số thứ tự"),
     ]
     return {
         "today": today.isoformat(), "window_days": window_days,
@@ -251,7 +280,50 @@ def radar_health(
         "expired_recent": expired_recent, "recited": recited, "legacy_recited": legacy_recited,
         "dup_pairs": len(dups),
         "bad_kind": bad_kind, "active_summaries": len(pages), "checks": checks,
+        "numbered_titles": numbered, "new_topic_dups": new_dups,
     }
+
+
+_NEW_RE = re.compile(r"🆕 Mới (\d{4}-\d{2}-\d{2})")
+_H1_RE = re.compile(r"^# (.+)$", re.M)
+
+
+def _title_hygiene(pages: dict[str, dict], today: date, window_days: int,
+                   threshold: float | None = None) -> tuple[list[str], list[tuple], str]:
+    """Bất biến 5 (0 LLM): tên chủ đề không đánh số; chủ đề MỚI (header '🆕 Mới', ≤ cửa sổ) không
+    trùng nghĩa trang tóm tắt khác (cosine ≥ ngưỡng khớp chủ đề). Không có model embedding → chỉ đo
+    tên, ghi chú '(chưa đo trùng nghĩa)'."""
+    from .notes import _TITLE_NUM_RE
+    from .topics import _TOPIC_MATCH_THRESHOLD
+
+    thr = _TOPIC_MATCH_THRESHOLD if threshold is None else threshold
+    titles: dict[str, str] = {}
+    for stem, info in pages.items():
+        m = _H1_RE.search(info["text"])
+        titles[stem] = m.group(1).strip() if m else stem
+    numbered = sorted(s for s, t in titles.items() if _TITLE_NUM_RE.match(t))
+    new = set()
+    for stem, info in pages.items():
+        m = _NEW_RE.search(info["text"][:1500])
+        if m:
+            try:
+                if (today - date.fromisoformat(m.group(1))).days <= window_days:
+                    new.add(stem)
+            except ValueError:
+                pass
+    if not new:
+        return numbered, [], ""
+    from .. import embeddings
+
+    stems = sorted(pages)
+    texts = [f"{titles[s]}\n{pages[s]['text'][:400]}" for s in stems]
+    try:
+        vecs = embeddings.embed(texts)
+    except Exception:  # noqa: BLE001 — offline / không model
+        return numbered, [], " (chưa đo trùng nghĩa: không có model)"
+    dups = [(stems[i], stems[j], round(s, 3)) for i, j, s in embeddings.similar_pairs(vecs, thr)
+            if stems[i] in new or stems[j] in new]
+    return numbered, dups, ""
 
 
 def render_health(h: dict) -> str:
@@ -276,5 +348,7 @@ def render_health(h: dict) -> str:
         f"{h['legacy_recited']}",
         f"- Cặp chủ đề chung nguồn chờ gộp/phán (bỏ cặp đã phán KHÁC): {h['dup_pairs']}",
         f"- Trang ⚠️ chưa có mục Vấn đề (chờ `radar rekind`): {len(h['bad_kind'])}",
+        f"- Tên chủ đề có số thứ tự: {len(h.get('numbered_titles', []))} · cặp chủ đề mới trùng "
+        f"nghĩa: {len(h.get('new_topic_dups', []))}",
     ]
     return "\n".join(lines) + "\n"

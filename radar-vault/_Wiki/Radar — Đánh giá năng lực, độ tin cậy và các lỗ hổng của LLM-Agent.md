@@ -43,7 +43,7 @@ updated: '2026-12-04'
 - [[2026-06-28_radar_Know2Guess_A_Contamination-Awa|Know2Guess: A Contamination-Aware Multi-Zone Benchmark for Knowledge-Boundary Evaluation in Large Language Models]] · [link](https://arxiv.org/abs/2606.26101) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Semantic_Early-Stopping_for_It|Semantic Early-Stopping for Iterative LLM Agent Loops]] · [link](https://arxiv.org/abs/2606.27009) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Diagnosing_Task_Insensitivity_|Diagnosing Task Insensitivity in Language Agents]] · [link](https://arxiv.org/abs/2606.26918) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
-- [[2026-06-28_radar_TOPS_First-Principles_Visual_T|TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference]] · [link](https://arxiv.org/abs/2606.27161) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
+- [[2026-06-28_radar_TOPS_First-Principles_Visual_T|TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference]] · [link](https://arxiv.org/abs/2606.27161) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Helpfulness_Hurts_Domain-Depen|Helpfulness Hurts: Domain-Dependent Degradation of Mid-Trained Compassion Values Under Post-Training]] · [link](https://arxiv.org/abs/2606.26102) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan

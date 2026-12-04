@@ -24,7 +24,7 @@ updated: 2026-09-19
   - **CC Switch** là trợ lý All-in-One trên máy tính giúp cấu hình và chuyển đổi nhanh giữa các công cụ như Claude Code, Codex, OpenClaw, Hermes Agent và hỗ trợ mô hình Kimi K3 mới của Moonshot AI (mô hình lớp 3T với 2.8 nghìn tỷ tham số, ngữ cảnh 1 triệu token).
   - **Open Interpreter** (bản fork của OpenAI Codex) được tối ưu hóa để giả lập các [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] của Agent nhằm đạt hiệu năng cao nhất trên các mô hình chi phí thấp như Kimi K3, hỗ trợ giao thức thực thi của Codex.
   - **Hermes Agent** của Nous Research tích hợp vòng lặp tự học (learning loop), tự tạo kỹ năng từ trải nghiệm thực tế, hỗ trợ giao diện TUI và kết nối đa nền tảng (Telegram, Discord, [[Radar — Tự host dịch vụ và rời bỏ SaaS lớn|Slack]]).
-  - **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|Pi Agent]] Harness** cung cấp bộ công cụ gồm runtime cốt lõi, API LLM hợp nhất đa nhà cung cấp và CLI hỗ trợ viết mã tương tác.
+  - **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|Pi Agent]] [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]]** cung cấp bộ công cụ gồm runtime cốt lõi, API LLM hợp nhất đa nhà cung cấp và CLI hỗ trợ viết mã tương tác.
 - **Tự động hóa trình duyệt**:
   - **[[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|BrowserOS]] neo** là trình duyệt phụ chuyên dụng chạy song song bên cạnh Chrome, cho phép người dùng giao việc cho các Agent (Claude Code, Codex, MCP) thực hiện các tác vụ cần đăng nhập như đăng bài mạng xã hội, dọn dẹp hộp thư, cập nhật CRM.
   - **agent-browser** là một CLI tự động hóa trình duyệt viết bằng Rust dành riêng cho các [[AI Agent]].

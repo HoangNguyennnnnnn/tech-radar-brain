@@ -24,7 +24,7 @@ updated: '2026-12-04'
 - SuperMimic: học theo dõi chuyển động toàn thân điều khiển bằng hàng trăm cơ nhanh hơn nhờ world model khả vi — bộ điều khiển hiện tốn hàng giờ tới hàng ngày GPU. [[2026-11-27_radar_Fast_Muscle-Driven_Whole-Body_|nguồn]]
 - RoboBuilder: benchmark coding agent [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|đồng thiết kế]] phần cứng và chương trình robot từ linh kiện chuẩn, động cơ và phần in 3D — thiết kế qua mô phỏng được chế tạo thật, phản hồi bằng video. [[2026-11-21_radar_RoboBuilder_Agentic_Robot_Co-D|nguồn]]
 - 'Thành công ảo, thất bại thầm lặng': kiểm toán bộ kiểm thành công viết tay trong benchmark thao tác robot mô phỏng — chính sách học được có thể 'đạt' theo cách bộ kiểm không lường trước, hoặc làm đúng mà bị chấm trượt. [[2026-11-21_radar_Phantom_Success_Silent_Failure|nguồn]]
-- MAWAM: world-action model đa agent cho thao tác phối hợp — mỗi động tác của một robot làm đổi thế giới mà đồng đội phải hành động trong đó. [[2026-11-21_radar_MAWAM_A_Multi-Agent_World-Acti|nguồn]]
+- MAWAM: world-action model đa agent cho [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|thao tác phối hợp]] — mỗi động tác của một robot làm đổi thế giới mà đồng đội phải hành động trong đó. [[2026-11-21_radar_MAWAM_A_Multi-Agent_World-Acti|nguồn]]
 - ROAM: nối suy luận thị giác–ngôn ngữ cấp cao với điều khiển chuyển động học được cho robot chân điều hướng ngoài thực địa. [[2026-11-21_radar_Bridging_vision-language_reaso|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

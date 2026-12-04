@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Parkinson Fall Alert
 - ProtT5
@@ -12,7 +13,6 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
 updated: '2026-12-04'
 ---
 
@@ -36,6 +36,7 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_InfiMed2_Medical_MLLMs_from_He|InfiMed2: Medical MLLMs from Heterogeneous Evidence and Stability-Aware Explanatory Supervision]] · [link](https://arxiv.org/abs/2609.34798) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế và Sức khỏe Tâm thần]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology]]
 - [[Radar — Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học]]
 - [[Radar — Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học (chi tiết)]]

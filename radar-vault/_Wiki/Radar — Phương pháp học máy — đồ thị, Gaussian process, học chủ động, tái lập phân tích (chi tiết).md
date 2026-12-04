@@ -24,7 +24,7 @@ updated: 2026-12-04
 - ProPolar: phân rã cực tiến dần cho biểu diễn nơ-ron ngầm (INR), khớp với hành vi học từ thô đến tinh. [[2026-11-27_radar_ProPolar_Progressive_Polar_Dec|nguồn]]
 - Tập thô mờ chồng lấn bảo thủ (COFRS) cho rút gọn thuộc tính trong hệ thông tin thiếu dữ liệu. [[2026-11-27_radar_Conservative_Overlap_Fuzzy_Rou|nguồn]]
 - Có code là chưa đủ: schema để ghi lại và mở rộng chuỗi quyết định trong phân tích dữ liệu (từ làm sạch tới đặc tả mô hình) cùng lý do của từng bước. [[2026-11-27_radar_Code_availability_is_not_enoug|nguồn]]
-- Khung phân tích độ nhạy dựa trên nhiễu cho các phương pháp giảm chiều: đo biểu diễn thấp chiều đổi bao nhiêu khi đầu vào biến động hợp lý. [[2026-11-27_radar_A_Perturbation-Driven_Framewor|nguồn]]
+- Khung phân tích độ nhạy dựa trên nhiễu cho các phương pháp [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích|giảm chiều]]: đo biểu diễn thấp chiều đổi bao nhiêu khi đầu vào biến động hợp lý. [[2026-11-27_radar_A_Perturbation-Driven_Framewor|nguồn]]
 - Khi nào prior do LLM gợi ý có ích? Kiểm toán có kiểm soát việc dùng LLM đặt prior cho hồi quy Bayes mẫu nhỏ — benchmark thường dựng khớp với prior và mô hình có thể đã nhớ. [[2026-11-24_radar_When_Do_LLM-Elicited_Priors_He|nguồn]]
 - Học chủ động tối ưu rủi ro khi oracle có thể từ chối trả nhãn — bản thân việc từ chối cũng mang thông tin cho bộ phân loại. [[2026-11-21_radar_Risk-optimal_active_learning_w|nguồn]]
 - Hiệu chỉnh có kiểm soát rủi ro cho mô hình đa phương thức đã đóng băng khi bị thiếu phương thức sau triển khai. [[2026-11-21_radar_Risk-Controlled_Correction_for|nguồn]]
@@ -34,7 +34,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] và học trên đồ thị.
 
-- NLED: khung hậu kiểm gắn phân phối dự đoán (độ bất định) cho mô hình hồi quy đã triển khai, không cần huấn luyện lại [[2026-12-03_radar_A_General_Framework_for_Post-H|nguồn]]
+- NLED: khung hậu kiểm gắn phân phối dự đoán (độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]]) cho mô hình hồi quy đã triển khai, không cần huấn luyện lại [[2026-12-03_radar_A_General_Framework_for_Post-H|nguồn]]
 - Dự đoán bảo giới (conformal) cho bộ phân loại đa phương thức thiếu đầu vào: hiệu chỉnh theo mặt nạ lồng nhau thay vì chia dữ liệu cho từng tổ hợp phương thức [[2026-12-03_radar_Conformal_Prediction_with_Nest|nguồn]]
 - Học từ điển dạng sheaf cho tín hiệu mạng không đồng nhất, mở rộng từ tín hiệu vô hướng sang vector [[2026-12-03_radar_Sheaf_Dictionary_Learning_for_|nguồn]]
 

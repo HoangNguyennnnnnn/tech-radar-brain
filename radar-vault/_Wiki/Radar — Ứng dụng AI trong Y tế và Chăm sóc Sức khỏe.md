@@ -51,7 +51,7 @@ updated: '2026-07-11'
 - [[2026-06-28_radar_A_Pipeline_for_Generating_Long|A Pipeline for Generating Longitudinal Synthetic Clinical Notes Using Large Language Models]] · [link](https://arxiv.org/abs/2606.26879) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_TAVR-VLM_Risk-Conditioned_Caus|TAVR-VLM: Risk-Conditioned Causal Grounding for Hallucination-Resistant Report Generation]] · [link](https://arxiv.org/abs/2606.26874) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Reducing_Redundancy_in_Whole-S|Reducing Redundancy in Whole-Slide Image Patching for Scalable Indexing and Retrieval]] · [link](https://arxiv.org/abs/2606.26157) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
-- [[2026-06-28_radar_Language-Based_Digital_Twins_f|Language-Based Digital Twins for Elderly Cognitive Assistance]] · [link](https://arxiv.org/abs/2606.27334) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
+- [[2026-06-28_radar_Language-Based_Digital_Twins_f|Language-Based Digital Twins for Elderly Cognitive Assistance]] · [link](https://arxiv.org/abs/2606.27334) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Nghiên cứu và Ứng dụng AI (chi tiết)]]

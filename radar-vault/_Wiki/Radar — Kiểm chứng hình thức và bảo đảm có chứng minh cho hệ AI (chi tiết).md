@@ -18,7 +18,7 @@ updated: 2026-12-03
 
 10 bài arXiv về [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI|kiểm chứng hình thức]] có LLM tham gia và bảo đảm hình thức cho hệ AI.
 
-- DATUM: kiểm chứng hình thức suy luận không gian của LLM dưới dạng đồ thị có kiểu (nhân cú pháp + vỏ ngữ nghĩa), tương tự vai trò của Lean với chứng minh toán. [[2026-12-01_radar_DATUM_A_System_of_Syntactic_Ke|nguồn]]
+- DATUM: [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI|kiểm chứng hình thức]] suy luận không gian của LLM dưới dạng đồ thị có kiểu (nhân cú pháp + vỏ ngữ nghĩa), tương tự vai trò của Lean với chứng minh toán. [[2026-12-01_radar_DATUM_A_System_of_Syntactic_Ke|nguồn]]
 - Dùng chứng minh tương tác (interactive proofs) làm khung thống nhất để đánh giá và tận dụng khả năng sinh chứng minh kiểm chứng được của agent LLM. [[2026-11-28_radar_Interactive_Proofs_as_a_Unifie|nguồn]]
 - Tự động [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] an toàn: kiểm tra điều kiện đủ và cần bằng đồ thị kéo theo, vì đầu ra xác suất của LLM không có bảo đảm hình thức. [[2026-11-27_radar_Safe_Autoformalization_Suffici|nguồn]]
 - Diễn giải trừu tượng nhanh và mở rộng được để chứng nhận thuộc tính của mạng nơ-ron sâu. [[2026-11-27_radar_Fast_and_Scalable_Abstract_Int|nguồn]]
@@ -27,7 +27,7 @@ updated: 2026-12-03
 - Mở rộng tổng hợp GR(1) bằng khung tổ hợp cho điều khiển hệ sự kiện rời rạc với mục tiêu logic thời gian tuyến tính (LTL). [[2026-11-21_radar_Scaling_GR1_Synthesis_via_a_Co|nguồn]]
 - RefinementGuard: kiểm định phép dịch có dẫn hướng phản ví dụ cho thực thi tool ẩn của agent — runtime hạ thao tác agent chọn thành đồ thị song song ẩn, có thể dịch sai ngữ nghĩa. [[2026-11-21_radar_RefinementGuard_Counterexample|nguồn]]
 - Bộ giải quy hoạch nửa xác định (SDP) bậc nhất bằng Rust được kiểm chứng hình thức: tác giả viết tay solver rồi để Claude sinh toàn bộ phần chứng minh trong Verus. [[2026-11-21_radar_Formally_Verified_Semidefinite|nguồn]]
-- Formal Atlas: hình thức hoá ngữ nghĩa học hình thức bằng trợ lý chứng minh để kiểm dự đoán và so sánh các lý thuyết ngữ nghĩa. [[2026-11-21_radar_Formalizing_Formal_Semantics_T|nguồn]]
+- Formal Atlas: [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] ngữ nghĩa học hình thức bằng trợ lý chứng minh để kiểm dự đoán và so sánh các lý thuyết ngữ nghĩa. [[2026-11-21_radar_Formalizing_Formal_Semantics_T|nguồn]]
 
 ## Nguồn (10)
 - [[2026-12-01_radar_DATUM_A_System_of_Syntactic_Ke|DATUM: A System of Syntactic Kernel and Semantic Wrapper for Trustworthy LLM Spatial Reasoning]] · [link](https://arxiv.org/abs/2611.35600) · 📅 Tue, 01 Dec 2026 00:00:00 -0500

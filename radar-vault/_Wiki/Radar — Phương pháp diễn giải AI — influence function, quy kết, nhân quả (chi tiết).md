@@ -32,7 +32,7 @@ updated: 2026-12-04
 - ProtoCDisco: khám phá khái niệm thị giác không giám sát từ biểu diễn của [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]], gom mẫu lặp lại thành bộ từ vựng có cấu trúc [[2026-12-03_radar_ProtoCDisco_Unsupervised_Conce|nguồn]]
 - Nơ-ron của mô hình thị giác thường mã hoá nhiều khái niệm ở mọi lớp; đề xuất mô tả nhiều khái niệm cho mỗi [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] thay vì một mô tả cho mỗi nơ-ron [[2026-12-03_radar_Polysemanticity_Persists_Acros|nguồn]]
 - Dùng LLM khám phá nhiều mô hình nút cổ chai khái niệm (CBM) tốt ngang nhau, giúp người dùng kiểm tra cách mô hình ra quyết định [[2026-12-03_radar_LLM-Assisted_Exploration_of_Eq|nguồn]]
-- Học dạng Schur dễ diễn giải cho ma trận trọng số hồi quy, đọc động lực mạng như một mạch ẩn gồm các khối chức năng [[2026-12-03_radar_Learning_interpretable_Schur_f|nguồn]]
+- Học dạng [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả|Schur]] dễ diễn giải cho ma trận trọng số hồi quy, đọc động lực mạng như một mạch ẩn gồm các khối chức năng [[2026-12-03_radar_Learning_interpretable_Schur_f|nguồn]]
 
 ## Nguồn (11)
 - [[2026-12-03_radar_Same_Component_Different_Role_|Same Component, Different Role: Automatic Role-Aware Circuit Discovery]] · [link](https://arxiv.org/abs/2612.03340) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

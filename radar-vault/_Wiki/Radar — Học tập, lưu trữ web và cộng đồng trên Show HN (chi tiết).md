@@ -18,7 +18,7 @@ updated: 2026-12-03
 
 Tám dự án và tin về [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|học tập]], lưu trữ và cộng đồng trên Hacker News.
 
-- Show HN: web học kanji tiếng Nhật bằng cách hiểu các thành phần cấu tạo chữ. [[2026-12-02_radar_Show_HN_Learn_Japanese_kanji_b|nguồn]]
+- Show HN: web học [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|kanji]] tiếng Nhật bằng cách hiểu các thành phần cấu tạo chữ. [[2026-12-02_radar_Show_HN_Learn_Japanese_kanji_b|nguồn]]
 - Venndetta (Show HN): trò đố Venn hằng ngày dựa trên số liệu thật (Pew, Gallup, CDC…). [[2026-11-30_radar_Show_HN_Venndetta_daily_Venn_d|nguồn]]
 - Archive95: kho lưu trữ độc lập web thời kỳ đầu, ~270.000 trang và tệp khôi phục từ CD-ROM, cache trình duyệt và nguồn hiếm. [[2026-11-29_radar_Show_HN_Archive95_an_independe|nguồn]]
 - DragDropMath (Show HN): học rút gọn biểu thức và giải phương trình bằng kéo thả ký hiệu, do một nhà vật lý làm. [[2026-11-28_radar_Show_HN_DragDropMath_Learn_mat|nguồn]]

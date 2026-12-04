@@ -17,7 +17,7 @@ updated: 2026-09-13
 ## Tổng hợp đầy đủ
 
 - **Tác nhân giao dịch tự động**: 
-  - `CloddsBot` là thiết bị đầu cuối giao dịch AI cá nhân chạy trên máy của người dùng, tích hợp Claude để giao dịch trên hơn 10 thị trường dự đoán ([[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán|Polymarket]], Kalshi) và 7 sàn giao dịch tương lai, hỗ trợ đầy đủ các chuỗi Solana và EVM.
+  - `CloddsBot` là thiết bị đầu cuối giao dịch AI cá nhân chạy trên máy của người dùng, tích hợp Claude để giao dịch trên hơn 10 thị trường dự đoán ([[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán|Polymarket]], Kalshi) và 7 sàn giao dịch tương lai, hỗ trợ đầy đủ các chuỗi Solana và [[Radar — Hạ tầng Blockchain và Giao thức Cầu nối Web3|EVM]].
   - `TradingAgents` (phiên bản v0.4.0) là khung giao dịch tài chính đa tác nhân sử dụng LLM (như [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|GPT-5.6]], GLM-5.3), sửa lỗi dữ liệu look-ahead và tích hợp các nguồn phân tích tâm lý xã hội.
 - **Tác nhân lập trình tự cải thiện**: `Prime Agent` sử dụng khái niệm "prompt-as-a-variable" và gọi các tác nhân phụ đệ quy như các hàm lập trình. Nó duy trì một môi trường REPL Python liên tục và cho phép tinh chỉnh các kỹ năng thông qua lệnh `/refine` dựa trên bằng chứng thực tế của phiên làm việc.
 - **Không gian làm việc chuyên dụng**: 

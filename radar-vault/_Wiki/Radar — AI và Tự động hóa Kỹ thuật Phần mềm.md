@@ -22,7 +22,7 @@ updated: '2026-09-06'
 
 - Các dự án tập trung vào việc áp dụng AI để tự động hóa và cải thiện các quy trình kỹ thuật phần mềm.
 - **AI-DLC (25)**: Quy trình làm việc thích ứng cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agents.
-- **DeepSWE (27)**: [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] đo lường coding agents trên các tác vụ kỹ thuật phần mềm dài hạn.
+- **DeepSWE (27)**: [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] đo lường [[Radar — Kinh tế học và Kỹ thuật Sinh Mã nguồn với AI Agent|coding agents]] trên các tác vụ kỹ thuật phần mềm dài hạn.
 - **Hello-Agents (46)**: Hướng dẫn xây dựng [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] từ đầu, bao gồm các khía cạnh kỹ thuật phần mềm.
 
 ## Chi tiết

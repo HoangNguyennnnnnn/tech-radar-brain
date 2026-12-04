@@ -19,7 +19,7 @@ updated: 2026-12-04
 12 bài arXiv về huấn luyện năng lực suy luận cho mô hình ngôn ngữ.
 
 - DART: sinh vết suy luận thay thế đa dạng cho bài toán khó trong [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]] toán, vì vết qua được verifier rất hiếm khi lấy mẫu độc lập. [[2026-11-28_radar_Diverse_Alternative_Reasoning_|nguồn]]
-- DLaR: kiểm soát mức ngẫu nhiên động cho suy luận tiềm ẩn (latent reasoning) — suy luận tất định không khám phá được nhiều đường, còn nhiễu đồng đều thì có hạn chế. [[2026-11-28_radar_DLaR_Dynamic_Stochasticity_Con|nguồn]]
+- DLaR: kiểm soát mức ngẫu nhiên động cho [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|suy luận tiềm ẩn]] (latent reasoning) — suy luận tất định không khám phá được nhiều đường, còn nhiễu đồng đều thì có hạn chế. [[2026-11-28_radar_DLaR_Dynamic_Stochasticity_Con|nguồn]]
 - ViCARD: gán tín dụng thị giác kèm chưng cất có cổng phần thưởng cho suy luận đa phương thức — RL theo kết quả không có tín hiệu khi lỗi nhận thức làm mọi mẫu đều sai. [[2026-11-27_radar_ViCARD_Visual_Credit_Assignmen|nguồn]]
 - Tự cải thiện suy luận dài hạn bằng học tóm tắt từ các tiếp nối cục bộ — mô hình suy luận yếu đi khi ngữ cảnh dài, nên định kỳ nén lịch sử thành trạng thái gọn. [[2026-11-27_radar_Self-Improving_Long-Horizon_Re|nguồn]]
 - RL 'gỡ học' được suy luận SFT bị hỏng: trên GSM8K với 361 cấu hình làm hỏng quỹ đạo huấn luyện, RL vẫn thành công. [[2026-11-24_radar_Reinforcement_Learning_Unlearn|nguồn]]

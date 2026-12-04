@@ -19,7 +19,7 @@ updated: '2026-07-22'
 
 ## Điểm chính
 
-- Nhà nghiên cứu bảo mật cài đặt thành công [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|backdoor]] vào mô hình AI nguồn mở chỉ trong 1 giờ với chi phí dưới 100 USD.
+- Nhà nghiên cứu bảo mật cài đặt thành công [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|backdoor]] vào [[Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ|mô hình AI nguồn mở]] chỉ trong 1 giờ với chi phí dưới 100 USD.
 - LM Studio ra mắt "Bionic" - [[AI Agent]] chuyên dụng cho các mô hình nguồn mở hỗ trợ lập trình, nghiên cứu và nhập liệu bằng giọng nói ngoại tuyến.
 - [[NVIDIA]] phát hành bộ mô hình nhúng Nemotron 3 Embed, dẫn đầu bảng xếp hạng RTEB về chất lượng truy xuất thông tin.
 - Kimi giới thiệu Kimi K3, mô hình nguồn mở quy mô 2,8 nghìn tỷ (2.8T) tham số đầu tiên trên thế giới với cửa sổ ngữ cảnh 1 triệu token.

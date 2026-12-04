@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 10 bài arXiv về NLP, [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|bộ dữ liệu văn bản]] và ngôn ngữ học tính toán.
 
-- Cải thiện phương pháp Delta (xác định tác giả dựa trên các từ phổ biến nhất) bằng kỹ thuật lấy mẫu lại. [[2026-11-28_radar_How_resampling_method_can_help|nguồn]]
+- Cải thiện phương pháp Delta ([[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|xác định tác giả]] dựa trên các từ phổ biến nhất) bằng kỹ thuật lấy mẫu lại. [[2026-11-28_radar_How_resampling_method_can_help|nguồn]]
 - [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|Embedding]] câu kiểm chứng được nhưng không dự đoán được phân rã mệnh đề: biết mệnh đề có thuộc câu không, nhưng không đoán được câu có bao nhiêu mệnh đề. [[2026-11-27_radar_Verifiable_but_Not_Predictable|nguồn]]
 - Bundesrat corpus: bộ dữ liệu diễn ngôn chính trị của Thượng viện Liên bang Đức. [[2026-11-27_radar_The_Bundesrat_corpus_A_dataset|nguồn]]
 - Auto-Features: kho dữ liệu nhận dạng tính năng tiêu chuẩn/tuỳ chọn của ô tô trong tin rao bán theo danh mục của đúng mẫu xe, có LLM hỗ trợ [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]]. [[2026-11-27_radar_Auto-Features_An_LLM-Assisted_|nguồn]]

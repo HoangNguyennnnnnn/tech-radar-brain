@@ -16,7 +16,7 @@ updated: 2026-12-03
 
 ## Tổng hợp đầy đủ
 
-Bảy tin trong hai tuần về chuyển đổi sang [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã hậu lượng tử]] và kết quả mật mã lưới đến từ một lab AI.
+Bảy tin trong hai tuần về chuyển đổi sang [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã hậu lượng tử]] và kết quả [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã lưới]] đến từ một lab AI.
 
 - Jason Donenfeld (WireGuard) công bố hướng WireGuard hậu lượng tử và WireGuard v2, viện dẫn các tiến bộ toán học nhờ AI có thể ảnh hưởng an ninh mật mã. [[2026-12-03_radar_Post_Quantum_WireGuard_WireGua|nguồn]]
 - OpenSSH khuyến nghị mọi kết nối SSH dùng trao đổi khoá hậu lượng tử; mặc định từ bản 9.0 (4/2022, sntrup761x25519-sha512), bổ sung thuật toán mới từ 9.9. [[2026-12-03_radar_OpenSSH_Post-Quantum_Cryptogra|nguồn]]

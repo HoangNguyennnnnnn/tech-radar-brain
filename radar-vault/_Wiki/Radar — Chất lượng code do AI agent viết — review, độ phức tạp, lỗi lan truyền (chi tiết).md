@@ -25,7 +25,7 @@ updated: 2026-12-03
 - Mô hình ngưỡng về lan truyền lỗi trong hệ sinh thái phần mềm 'AI-native': nhiều coding agent cùng làm một repo, review từng thay đổi không thấy lỗi lan từ thay đổi khác. [[2026-11-27_radar_A_Threshold_Model_of_Fault_Pro|nguồn]]
 - 'Token đi đâu': lý thuyết 'nhiệt động lực học phần mềm' về nhiệt, entropy và lỗi trong lập trình agentic — coding agent tính tiền theo token nhưng chưa rõ mỗi token mua được gì. [[2026-11-21_radar_Where_the_Tokens_Go_Heat_Entro|nguồn]]
 - Xét lại 'tuổi thọ' của code do agent viết: các nghiên cứu cho kết luận trái ngược (giữ lâu hơn, ngang hay bị sửa sớm hơn code người) — chính lựa chọn đo lường quyết định kết luận. [[2026-11-21_radar_Revisiting_the_Survival_of_Age|nguồn]]
-- Metrics-in-the-Loop: đưa phản hồi về [[Radar — Chất lượng code do AI agent viết — review, độ phức tạp, lỗi lan truyền|độ phức tạp]] vào vòng lặp làm đổi cách agent viết code — chỉ dựa vào test qua thì độ phức tạp và lỗ hổng phủ test tích tụ khi agent tự mở rộng code của mình. [[2026-11-21_radar_Metrics-in-the-Loop_Complexity|nguồn]]
+- Metrics-in-the-Loop: đưa phản hồi về [[Radar — Chất lượng code do AI agent viết — review, độ phức tạp, lỗi lan truyền|độ phức tạp]] vào vòng lặp làm đổi cách agent viết code — chỉ dựa vào test qua thì [[Radar — Chất lượng code do AI agent viết — review, độ phức tạp, lỗi lan truyền|độ phức tạp]] và lỗ hổng phủ test tích tụ khi agent tự mở rộng code của mình. [[2026-11-21_radar_Metrics-in-the-Loop_Complexity|nguồn]]
 
 ## Nguồn (8)
 - [[2026-11-27_radar_The_Illusion_of_Safety_Multi-T|The Illusion of Safety: Multi-Tier Verification of AI vs. Human C++ Code]] · [link](https://arxiv.org/abs/2607.00107) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

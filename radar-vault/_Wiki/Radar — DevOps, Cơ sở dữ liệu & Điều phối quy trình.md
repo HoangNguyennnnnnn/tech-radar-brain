@@ -23,7 +23,7 @@ updated: '2026-10-07'
 ## Điểm chính
 
 - Meshery cung cấp nền tảng kỹ thuật tự phục vụ (self-service) để thiết kế và quản lý hạ tầng Kubernetes trực quan không cần YAML.
-- Neon là nền tảng cơ sở dữ liệu [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] không máy chủ (serverless) phân tách lớp lưu trữ và tính toán.
+- Neon là nền tảng cơ sở dữ liệu [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] không máy chủ ([[Radar — Công cụ Phát triển và Triển khai Ứng dụng|serverless]]) phân tách lớp lưu trữ và tính toán.
 - Prefect là framework điều phối quy trình giúp xây dựng các đường dẫn dữ liệu (data pipelines) tự phục hồi bằng Python.
 - Komodo hỗ trợ xây dựng và triển khai phần mềm tự động trên nhiều máy chủ không giới hạn số lượng.
 - check-if-email-exists cho phép kiểm tra sự tồn tại của địa chỉ email bằng Rust mà không cần gửi thư thực tế.

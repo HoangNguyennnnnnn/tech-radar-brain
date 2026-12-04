@@ -21,11 +21,11 @@ updated: 2026-12-04
 - Học nguyên mẫu tổn thương từ nhãn mức độ để chấm bệnh [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|võng mạc tiểu đường]] tổng quát hoá sang miền ảnh chưa thấy. [[2026-11-27_radar_Look_at_What_Matters_Learning_|nguồn]]
 - TRACE-Mal: học sâu giải thích được để phát hiện ký sinh trùng sốt rét và phân biệt P. falciparum với P. vivax (quyết định phác đồ) trên tiêu bản máu dày — nghiên cứu khả thi thí điểm. [[2026-11-27_radar_Explainable_Deep_Learning_for_|nguồn]]
 - DDxBasis: giải thích phân loại ảnh y khoa bằng chẩn đoán phân biệt chính xác (vài dấu hiệu tách chẩn đoán khỏi phương án khác) trên encoder nền đóng băng. [[2026-11-27_radar_DDxBasis_Explaining_Frozen_Fou|nguồn]]
-- CariesBench: benchmark đa góc nhìn, phân cấp cho sàng lọc sâu răng và suy luận chẩn đoán từ scan 3D trong miệng. [[2026-11-27_radar_CariesBench_A_Hierarchical_Mul|nguồn]]
+- CariesBench: benchmark đa góc nhìn, phân cấp cho sàng lọc [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|sâu răng]] và suy luận chẩn đoán từ scan 3D trong miệng. [[2026-11-27_radar_CariesBench_A_Hierarchical_Mul|nguồn]]
 - OpenTME: bộ dữ liệu mở hồ sơ vi môi trường khối u định lượng, tạo bằng AI từ ảnh nhuộm H&E của TCGA. [[2026-11-21_radar_OpenTME_An_Open_Dataset_of_AI-|nguồn]]
 - MADJEPA: kiến trúc JEPA đa giai đoạn cho phát hiện bất thường ảnh y khoa chỉ học từ dữ liệu người khoẻ. [[2026-11-21_radar_MADJEPA_Enhanced_Multi-Stage_J|nguồn]]
 - LoC-Path: học nén cho MLLM bệnh học — ảnh tiêu bản gigapixel sinh hàng nghìn token thị giác dư thừa. [[2026-11-21_radar_LoC-Path_Learning_to_Compress_|nguồn]]
-- ECG được hướng dẫn bởi [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim cho phép phát hiện bệnh cơ tim có cơ sở sinh học — MRI tim đắt và khó tiếp cận, ECG thì phổ biến. [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]
+- ECG được hướng dẫn bởi [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim cho phép phát hiện bệnh cơ tim có cơ sở sinh học — [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim đắt và khó tiếp cận, ECG thì phổ biến. [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về AI cho tiêu bản bệnh học, điện tâm đồ và nha khoa.

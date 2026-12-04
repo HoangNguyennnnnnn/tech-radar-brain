@@ -37,7 +37,7 @@ updated: 2026-12-03
 - Umi-OCR tiếp tục duy trì giải pháp [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] ngoại tuyến, hoàn toàn miễn phí cho người dùng phổ thông trên Windows và Linux.
 - Các mô hình [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] thế hệ mới tập trung vào việc chuyển đổi tài liệu phức tạp thành định dạng văn bản tuyến tính (linearized text) chất lượng cao cho LLM.
 - olmocr của Allen Institute là bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] chuyên chuyển đổi PDF và hình ảnh sang [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] với chi phí cực thấp (dưới 200 USD cho 1 triệu trang).
-- Chandra OCR 2 của Datalab đạt hiệu năng vượt trội trong việc xử lý các bảng biểu phức tạp, chữ viết tay, công thức toán học và biểu mẫu.
+- [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI|Chandra OCR 2]] của Datalab đạt hiệu năng vượt trội trong việc xử lý các bảng biểu phức tạp, chữ viết tay, công thức toán học và biểu mẫu.
 - Cả hai giải pháp đều hỗ trợ giữ nguyên bố cục tự nhiên của tài liệu bất kể cấu trúc nhiều cột hay có hình ảnh chèn giữa.
 
 ## Chi tiết

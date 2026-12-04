@@ -11,12 +11,12 @@
 
 | Nguồn | Tin | Đã tổng hợp | LLM bỏ qua | Còn chờ | Phủ |
 |---|--:|--:|--:|--:|--:|
-| arXiv | 1030 | 1013 | 17 | 0 | 100% |
-| GitHub | 44 | 44 | 0 | 0 | 100% |
-| Tin (HN/blog) | 175 | 174 | 1 | 0 | 100% |
+| arXiv | 1080 | 1063 | 17 | 0 | 100% |
+| GitHub | 45 | 45 | 0 | 0 | 100% |
+| Tin (HN/blog) | 182 | 181 | 1 | 0 | 100% |
 
 - Quá hạn chưa tổng hợp (rơi khỏi cửa sổ trong 30 ngày qua): 1628
-- Trang tóm tắt đang hoạt động: 430
+- Trang tóm tắt đang hoạt động: 443
 - Tin CŨ bị trích ở ≥3 trang (di chứng lỗi chọn tin trước, giảm dần): 258
 - Cặp chủ đề chung nguồn chờ gộp/phán (bỏ cặp đã phán KHÁC): 0
 - Trang ⚠️ chưa có mục Vấn đề (chờ `radar rekind`): 0

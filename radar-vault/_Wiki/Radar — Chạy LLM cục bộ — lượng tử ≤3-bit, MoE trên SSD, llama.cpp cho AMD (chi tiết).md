@@ -19,7 +19,7 @@ updated: 2026-12-03
 Sáu tin cho thấy chạy mô hình mạnh trên phần cứng cá nhân ngày càng khả thi.
 
 - Fork llama.cpp riêng cho GPU [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AMD]] (llama-cpp-rdna-boosts): tốc độ sinh token tăng từ 35 lên 55 tok/s, prefill 700 lên 1.300 tok/s; bối cảnh bùng nổ engine suy luận tự chế. [[2026-11-27_radar_AMD-specific_fork_of_llamacpp|nguồn]]
-- ggml-org ra dashboard benchmark llama.cpp cho AMD Ryzen và Radeon trên Hugging Face — theo dõi tốc độ xử lý prompt và sinh văn bản theo bản build, mô hình, phần cứng. [[2026-11-27_radar_Introducing_the_llamacpp_bench|nguồn]]
+- ggml-org ra dashboard benchmark llama.cpp cho [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AMD]] Ryzen và Radeon trên Hugging Face — theo dõi tốc độ xử lý prompt và sinh văn bản theo bản build, mô hình, phần cứng. [[2026-11-27_radar_Introducing_the_llamacpp_bench|nguồn]]
 - [[Hugging Face]] tối ưu suy luận Inkling 2 Mini trên một RTX PRO 6000 — mô hình ~26B tham số (3B active), đa phương thức, ngữ cảnh 1M token, đang dẫn đầu nhóm kích thước cho AI cục bộ. [[2026-11-26_radar_Hill-climbing_Inkling_2_Mini_i|nguồn]]
 - NariQ: lượng tử hoá Qwen3.8-27B xuống ≤3-bit (file ~10 GB) mà giữ chất lượng gần BF16 trên tác vụ agentic, toán, đa ngôn ngữ, hình ảnh; DeepSWE: BF16 39,8 · 3-bit 41,0 · 2,5-bit 41,9 · 2-bit 28,6. [[2026-11-24_radar_NariQ_BF16-level_Qwen38-27B_in|nguồn]]
 - Hướng dẫn cho người mới chạy AI cục bộ với Inkling, [[Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI|Qwen]] và Unsloth — 'ChatGPT riêng' miễn phí, riêng tư, cả nhà cùng dùng. [[2026-11-23_radar_A_Beginners_Guide_to_Local_AI_|nguồn]]

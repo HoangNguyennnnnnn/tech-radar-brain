@@ -24,7 +24,7 @@ updated: '2026-08-07'
 ## Điểm chính
 
 - ComfyUI tiếp tục khẳng định vị thế là công cụ GUI và backend dạng nút (node-based) mạnh mẽ nhất cho các mô hình khuếch tán (diffusion models).
-- NVIDIA NeMo Speech cập nhật các mô hình giọng nói thế hệ mới, bao gồm MagpieTTS hỗ trợ đa ngôn ngữ (có tiếng Việt) và Nemotron-3.5-[[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|ASR]]-Streaming.
+- NVIDIA NeMo Speech cập nhật các mô hình giọng nói thế hệ mới, bao gồm MagpieTTS hỗ trợ [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] (có tiếng Việt) và Nemotron-3.5-[[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|ASR]]-Streaming.
 - SuperSplat cung cấp trình chỉnh sửa và tối ưu hóa dữ liệu 3D Gaussian Splatting miễn phí chạy trực tiếp trên trình duyệt.
 - Supervision (Roboflow) cung cấp bộ công cụ tái sử dụng cho các tác vụ [[Thị giác Máy tính]] như phân loại, phát hiện vật thể và phân vùng.
 - Video-use cho phép biên tập video tự động (cắt khoảng lặng, chỉnh màu, chèn phụ đề) thông qua việc trò chuyện với Claude Code.

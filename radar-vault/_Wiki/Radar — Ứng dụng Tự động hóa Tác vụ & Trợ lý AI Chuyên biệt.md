@@ -23,8 +23,8 @@ updated: '2026-11-30'
 
 ## Điểm chính
 
-- Giao thức MCP (Model Context Protocol) tiếp tục mở rộng tầm ảnh hưởng, giúp AI tương tác trực tiếp với phần mềm dựng phim, thiết kế và nhà thông minh.
-- davinci-resolve-mcp và [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ|ha-mcp]] cho phép agent AI điều khiển toàn bộ chức năng dựng ảnh, chỉnh màu trong DaVinci Resolve Studio và điều khiển thiết bị Home Assistant qua câu lệnh tự nhiên.
+- Giao thức MCP (Model Context Protocol) tiếp tục mở rộng tầm ảnh hưởng, giúp AI tương tác trực tiếp với phần mềm dựng phim, thiết kế và [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|nhà thông minh]].
+- [[Radar — Tự động hoá Terminal, Smart Home & Công cụ Hỗ trợ CLI với MCP|davinci-resolve-mcp]] và [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ|ha-mcp]] cho phép agent AI điều khiển toàn bộ chức năng dựng ảnh, chỉnh màu trong DaVinci Resolve Studio và điều khiển thiết bị Home Assistant qua câu lệnh tự nhiên.
 - Harvey phát triển mô hình agent bán hàng tự động, chạy trực tiếp trên tài khoản đăng ký Claude Pro/Codex có sẵn mà không tốn phí API token.
 - Doop và Anarlog cung cấp các nền tảng cộng tác thiết kế và ghi chú cuộc họp ưu tiên tính riêng tư (local-first), lưu trữ dữ liệu hoàn toàn trên máy người dùng.
 - ScanRuler hỗ trợ đo đạc tệp quét 3D và tự động dựng ngược mô hình CAD STEP ngay trên trình duyệt mà không cần cài đặt.

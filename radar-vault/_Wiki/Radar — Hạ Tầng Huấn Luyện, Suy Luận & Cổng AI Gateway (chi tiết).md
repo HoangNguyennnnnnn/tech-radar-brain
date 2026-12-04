@@ -66,7 +66,7 @@ Các dự án này tập trung vào việc dân chủ hóa khả năng huấn lu
 **🔄 Bổ sung 2026-12-04:**
 1 bài blog [[NVIDIA]] (3/12) về kiểm tra hạ tầng AI trước khi có phần cứng.
 
-- NVIDIA Mokka cho kiểm tra phần mềm GPU khi chưa có phần cứng, rồi chạy trên nền mô phỏng DSX Air, để nghiệm thu 'nhà máy AI' trước khi giao máy [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|nguồn]]
+- [[NVIDIA]] Mokka cho kiểm tra phần mềm GPU khi chưa có phần cứng, rồi chạy trên nền mô phỏng DSX Air, để nghiệm thu 'nhà máy AI' trước khi giao máy [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|nguồn]]
 
 ## Nguồn (9)
 - [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|How to Validate an AI Factory Software Stack Ahead of Hardware Delivery]] · [link](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/) · 📅 2026-12-03T17:56:52Z

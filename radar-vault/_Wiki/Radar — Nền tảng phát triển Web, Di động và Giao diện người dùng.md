@@ -23,7 +23,7 @@ updated: '2026-09-18'
 
 ## Điểm chính
 
-- Supabase cung cấp nền tảng phát triển [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] mã nguồn mở thay thế Firebase, tích hợp sẵn bộ công cụ AI và Vector.
+- [[Radar — Phát triển Web, Cơ sở dữ liệu & Giám sát hệ thống|Supabase]] cung cấp nền tảng phát triển [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] mã nguồn mở thay thế [[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Firebase]], tích hợp sẵn bộ công cụ AI và Vector.
 - NestJS tiếp tục là framework Node.js tiến bộ hàng đầu cho các ứng dụng phía máy chủ quy mô doanh nghiệp.
 - GeoLibre là nền tảng GIS đám mây gọn nhẹ chạy trên WebAssembly, Tauri v2 và React.
 - BrewUI ra mắt giao diện đồ họa (GUI) chính thức cho trình quản lý gói Homebrew trên macOS.

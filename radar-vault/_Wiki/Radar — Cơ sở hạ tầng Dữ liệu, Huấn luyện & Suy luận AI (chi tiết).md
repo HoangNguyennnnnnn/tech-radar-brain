@@ -24,7 +24,7 @@ updated: 2026-09-22
   - *Tự học*: Dự án `train-llm-from-scratch` hướng dẫn tự viết toàn bộ [[Kiến trúc Transformer]] bằng PyTorch thuần (không dùng thư viện ngoài) từ tiền huấn luyện đến căn chỉnh (SFT, DPO, GRPO).
 - **Cơ sở dữ liệu & Trích xuất dữ liệu**:
   - *HelixDB*: Loại bỏ sự cần thiết của các DB riêng biệt bằng cách hợp nhất KV, tài liệu, quan hệ, đồ thị và vector vào một nền tảng duy nhất chạy cục bộ hoặc trên Helix Cloud.
-  - *GLiNER2*: Mô hình cục bộ chạy trên CPU giúp nhận diện thực thể (NER), [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|phân loại văn bản]] và trích xuất quan hệ trong một lượt xử lý (forward pass) dựa trên schema định sẵn.
+  - *GLiNER2*: [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ|Mô hình cục bộ]] chạy trên CPU giúp nhận diện thực thể (NER), [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|phân loại văn bản]] và trích xuất quan hệ trong một lượt xử lý (forward pass) dựa trên schema định sẵn.
   - *MinerU 4.0*: Cung cấp 4 cấp độ phân tích tài liệu (Flash, Basic, Standard, Advanced), hỗ trợ [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] và chuyển đổi nhiều định dạng ([[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], DOCX, PPTX, v.v.) thành [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]]/[[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] sẵn sàng cho Agent.
 
 ## Nguồn (9)

@@ -19,7 +19,7 @@ updated: 2026-07-27
 - **Sáng tạo nội dung và Nghiên cứu**:
   - **Sana (Bài 22)**: Dự án của NVIDIA Labs giới thiệu các mô hình như SANA-Streaming (mô hình 2B chỉnh sửa video thời gian thực 720p) và SANA-WM (mô hình thế giới 2.6B hỗ trợ điều khiển camera 6 độ tự do - 6-DoF).
   - **Banana Slides (Bài 9)**: Ứng dụng tạo slide thuyết trình (Vibe PPT) bằng AI, hỗ trợ phân tích tài liệu, chỉnh sửa vùng chỉ định bằng giọng nói và xuất ra file PPTX có thể chỉnh sửa.
-  - **SurfSense (Bài 28)**: Giải pháp thay thế mã nguồn mở cho NotebookLM, cho phép các [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] web trực tiếp với dữ liệu thời gian thực từ Reddit, YouTube, TikTok, Google Maps thông qua API hoặc MCP.
+  - **[[Radar — Ứng dụng AI thực tế, An ninh mạng và Sáng tạo nội dung đa phương tiện|SurfSense]] (Bài 28)**: Giải pháp thay thế mã nguồn mở cho NotebookLM, cho phép các [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] web trực tiếp với dữ liệu thời gian thực từ Reddit, YouTube, TikTok, Google Maps thông qua API hoặc MCP.
 - **Giám sát và Bảo mật**:
   - **Screenpipe (Bài 16)**: Thành viên YC S26, hoạt động hoàn toàn ngoại tuyến (local), tích hợp mô hình AI PII chạy trong 9ms trên thiết bị người dùng để bảo vệ thông tin nhạy cảm khi ghi màn hình.
   - **Strix (Bài 21)**: Agent kiểm thử bảo mật tự động hoạt động như hacker thực thụ, chạy thử nghiệm mã nguồn động để tạo ra các bằng chứng khai thác (PoC) thực tế thay vì chỉ quét tĩnh, tích hợp trực tiếp vào GitHub Actions.

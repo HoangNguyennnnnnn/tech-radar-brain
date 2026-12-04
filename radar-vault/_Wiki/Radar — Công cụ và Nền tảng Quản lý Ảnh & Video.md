@@ -22,7 +22,7 @@ updated: '2026-09-17'
 ## Điểm chính
 
 - Immich là giải pháp quản lý ảnh và video tự lưu trữ, hiệu năng cao.
-- Hỗ trợ sao lưu tự động, quản lý album, tìm kiếm theo siêu dữ liệu, đối tượng, khuôn mặt và CLIP.
+- Hỗ trợ sao lưu tự động, quản lý album, tìm kiếm theo siêu dữ liệu, đối tượng, khuôn mặt và [[Radar — Ứng dụng AI trong Y tế và Sức khỏe Tâm thần|CLIP]].
 - Có phiên bản web và ứng dụng di động.
 
 ## Chi tiết

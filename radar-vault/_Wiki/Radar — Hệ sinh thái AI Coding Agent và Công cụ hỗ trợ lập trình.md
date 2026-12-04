@@ -52,9 +52,9 @@ updated: '2026-09-30'
 - Claude Code và các hệ sinh thái kỹ năng liên quan ([[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]], Agent Skills) đang cách mạng hóa lập trình với sự hỗ trợ của AI.
 - Atlas cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình.
 - ZeroClaw là một trợ lý AI cá nhân tự động.
-- PentAGI là hệ thống [[AI Agent]] tự động cho kiểm thử thâm nhập.
+- [[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]] là hệ thống [[AI Agent]] tự động cho kiểm thử thâm nhập.
 - Hyperresearch biến Claude Code thành [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] sâu.
-- AI Engineer Coach phân tích việc sử dụng trợ lý AI để cải thiện hiệu suất.
+- AI Engineer Coach phân tích việc sử dụng [[Radar — Niềm tin vào mô hình AI và tác hại trong đời sống|trợ lý AI]] để cải thiện hiệu suất.
 
 ## Chi tiết
 

@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 Một tin và một bài arXiv về AI trong hạ tầng viễn thông.
 
-- SlicePlanner: AI agentic dẫn đường bằng logic cho [[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN|network slicing]] theo QoS trực tuyến trong Open RAN, giữ an toàn với ràng buộc SLA. [[2026-11-28_radar_SlicePlanner_Logic-Guided_Agen|nguồn]]
+- SlicePlanner: AI agentic dẫn đường bằng logic cho [[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN|network slicing]] theo QoS trực tuyến trong [[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN|Open RAN]], giữ an toàn với ràng buộc SLA. [[2026-11-28_radar_SlicePlanner_Logic-Guided_Agen|nguồn]]
 - NVIDIA Aerial Sense: cảm biến tích hợp truyền thông (ISAC) — mạng 5G dùng tín hiệu phản xạ để phát hiện và theo dõi vật thể. [[2026-12-02_radar_NVIDIA_Aerial_Sense_Unlocking_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

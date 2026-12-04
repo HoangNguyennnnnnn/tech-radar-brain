@@ -20,7 +20,7 @@ updated: 2026-12-04
 
 - [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|PINN]]-Slicer: tận dụng đối xứng quay để giải phương trình quỹ đạo photon quanh hố đen bằng mạng nơ-ron có ràng buộc vật lý trên miền dài mà không phải huấn luyện lại. [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|nguồn]]
 - Hệ đa agent tự khám phá meta-solver tối ưu Pareto cho phương trình đạo hàm riêng — đề xuất, phản biện, cài đặt, đánh giá tổ hợp Krylov, tiền điều kiện… [[2026-11-27_radar_Multi-agent_System_for_Automat|nguồn]]
-- Mạng toán tử khả nghịch có ràng buộc địa vật lý cho nghịch đảo địa vật lý kiểu Bayes, thay MCMC vốn tốn quá nhiều mô phỏng thuận. [[2026-11-27_radar_Geophysics-informed_invertible|nguồn]]
+- Mạng toán tử khả nghịch có ràng buộc địa vật lý cho nghịch đảo [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|địa vật lý]] kiểu Bayes, thay MCMC vốn tốn quá nhiều mô phỏng thuận. [[2026-11-27_radar_Geophysics-informed_invertible|nguồn]]
 - Huấn luyện trình mô phỏng vật lý lai qua các 'công tắc cứng' (đường dây điện ngắt, ô lưới bốc cháy, mô não khử cực) — nơi hàm mất mát gián đoạn. [[2026-11-27_radar_Flipping_the_Coins_Training_Ph|nguồn]]
 - Học liên kết có định lượng bất định qua trao đổi nhãn giả cho học toán tử ngẫu nhiên (phương trình đạo hàm riêng ngẫu nhiên). [[2026-11-27_radar_Federated_Learning_with_Uncert|nguồn]]
 - Khám phá phương trình tổn hao lõi từ dạng tường minh bằng nhận dạng thưa ký hiệu — chính xác hơn phương trình Steinmetz mà vẫn diễn giải được. [[2026-11-27_radar_Discovering_Explicit_Magnetic_|nguồn]]

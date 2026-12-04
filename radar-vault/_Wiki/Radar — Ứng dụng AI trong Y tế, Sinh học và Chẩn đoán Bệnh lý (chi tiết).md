@@ -16,7 +16,7 @@ updated: '2026-12-04'
 
 ## Tổng hợp đầy đủ
 
-Nghiên cứu về cảnh báo sự cố y tế đã phát triển thuật toán cảnh báo ngã sớm trước nhiều giây cho bệnh nhân mắc bệnh Parkinson dựa trên cảm biến động học (IMU) gắn ở giày và [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|điện tâm đồ]] (ECG) đeo ở ngực. Bằng cách trích xuất đặc trưng từ hai mô hình nền tảng NormWear và ECGFounder, hệ thống đạt AUROC 0.748 ở mốc dự báo trước 25 giây (dựa trên IMU) và AUROC 0.725 ở mốc 5 giây (nhờ sự kết hợp bổ trợ dữ liệu ECG tự chủ).
+Nghiên cứu về cảnh báo sự cố y tế đã phát triển thuật toán cảnh báo ngã sớm trước nhiều giây cho bệnh nhân mắc bệnh Parkinson dựa trên cảm biến động học (IMU) gắn ở giày và [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|điện tâm đồ]] ([[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|ECG]]) đeo ở ngực. Bằng cách trích xuất đặc trưng từ hai mô hình nền tảng NormWear và ECGFounder, hệ thống đạt AUROC 0.748 ở mốc dự báo trước 25 giây (dựa trên IMU) và AUROC 0.725 ở mốc 5 giây (nhờ sự kết hợp bổ trợ dữ liệu ECG tự chủ).
 
 Trong sinh học tính toán, kỹ thuật Permuted Evolutionary Tuning áp dụng mục tiêu giải mã chuỗi đồng dạng bị đảo trật tự để tinh chỉnh mô hình protein ProtT5. Kết quả cho thấy mô hình nâng hệ số tương quan Spearman trong dự đoán hiệu ứng biến thể đơn (substitutions) từ 0.397 lên 0.432 (vượt qua mô hình ESM2 là 0.414). Đột phá lớn nhất nằm ở khả năng dự đoán các đột biến thêm/bớt axit amin (indels), tăng chỉ số từ 0.215 lên 0.491.
 
@@ -30,4 +30,5 @@ Trong mảng AI y tế đa phương thức, mô hình InfiMed2 giải quyết h�
 - [[2026-12-04_radar_InfiMed2_Medical_MLLMs_from_He|InfiMed2: Medical MLLMs from Heterogeneous Evidence and Stability-Aware Explanatory Supervision]] · [link](https://arxiv.org/abs/2609.34798) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế và Sức khỏe Tâm thần]]
 - [[Radar — Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học]]

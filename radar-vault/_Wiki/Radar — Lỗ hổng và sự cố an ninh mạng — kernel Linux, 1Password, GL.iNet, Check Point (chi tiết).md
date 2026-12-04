@@ -19,7 +19,7 @@ updated: 2026-12-03
 Bảy tin về [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]], sự cố và một nghiên cứu về phát hiện–phản ứng.
 
 - Nghiên cứu thực nghiệm phát hiện–phản ứng thế hệ mới: so phân loại tĩnh, hợp nhất tín hiệu đồ thị và agent LLM phân loại cảnh báo dưới giới hạn thời gian của analyst (56 kịch bản [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích|tái lập]]), kèm thử né tránh đối kháng. [[2026-11-28_radar_Dynamic_Reasoning_in_Next-Gen_|nguồn]]
-- usb2shell: lỗ hổng chiếm root Linux chỉ bằng cắm thiết bị USB (Cynthion) vào kernel Debian 6.12.22 bản chuẩn; lần thử thứ ba chạy lệnh dưới quyền root. [[2026-12-01_radar_Usb2shell_Root_on_Linux_from_a|nguồn]]
+- usb2shell: [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] chiếm root Linux chỉ bằng cắm thiết bị USB (Cynthion) vào kernel Debian 6.12.22 bản chuẩn; lần thử thứ ba chạy lệnh dưới quyền root. [[2026-12-01_radar_Usb2shell_Root_on_Linux_from_a|nguồn]]
 - Gần 2 tỷ thông tin đăng nhập lộ trong CSDL công khai (Jeremiah Fowler, công bố qua ExpressVPN), có thể từ chợ đen ngầm hoặc một bộ dữ liệu nghiên cứu. [[2026-11-30_radar_Nearly_2B_credentials_exposed_|nguồn]]
 - Thảo luận trên oss-security (Openwall) về thời gian phản hồi bản vá bảo mật chậm của Ubuntu. [[2026-11-26_radar_Slow_Ubuntu_security_response_|nguồn]]
 - nfs2root: lỗi tràn heap trước xác thực trong NFS server của kernel Linux tồn tại từ 2014 (CVE-2026-99362, CVSS 9.8) — ai với tới cổng 2049 cũng ghi được vào bộ nhớ kernel; agent Antara của OpenSec tìm ra và lấy được root shell. [[2026-11-26_radar_Nfs2root_A_12-year-old_pre-aut|nguồn]]

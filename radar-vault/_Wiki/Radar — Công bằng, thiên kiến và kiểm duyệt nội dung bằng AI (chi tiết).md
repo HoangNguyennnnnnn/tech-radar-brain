@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 7 bài arXiv về đo lường [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|thiên kiến]] và dùng AI trong kiểm duyệt.
 
-- Kiểm toán công bằng theo từng tầng của pipeline kiểm duyệt video ngắn đa phương thức (hình, tiếng, chữ trên màn hình): một điểm chính xác chung có thể che lỗi dồn vào một số cộng đồng ngôn ngữ. [[2026-11-28_radar_Where_Does_the_Asymmetry_Enter|nguồn]]
+- [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|Kiểm toán]] [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|công bằng]] theo từng tầng của pipeline kiểm duyệt video ngắn đa phương thức (hình, tiếng, chữ trên màn hình): một điểm chính xác chung có thể che lỗi dồn vào một số cộng đồng ngôn ngữ. [[2026-11-28_radar_Where_Does_the_Asymmetry_Enter|nguồn]]
 - 'Từ chối không được chấm': kiểm toán thiên kiến thường loại câu từ chối trước khi chấm — quyết định đo lường này giới hạn những gì cuộc kiểm toán đánh giá được. [[2026-11-27_radar_Refusal_Is_Not_Scored_A_Covera|nguồn]]
 - Đánh giá LLM trên tiếng Anh người Mỹ gốc Phi (AAE) trong hội thoại thật: LLM thường hiểu sai, mô tả sai các biến thể tiếng Anh ngoài chuẩn Mỹ. [[2026-11-27_radar_Evaluating_Large_Language_Mode|nguồn]]
 - Điều gì giúp agent LLM review video bạo lực tốt hơn: so sánh có kiểm soát cách đưa quan sát của mô hình nhận thức vào quyết định, đối chiếu tham chiếu bằng chứng của người. [[2026-11-24_radar_What_Helps_Language-Model_Agen|nguồn]]

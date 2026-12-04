@@ -16,7 +16,7 @@ updated: 2026-12-03
 
 ## Tổng hợp đầy đủ
 
-3 bài arXiv về phát hiện [[Radar — Phát hiện chiến dịch thông tin và truy vết tin sai|chiến dịch thông tin]] và nguồn lan truyền tin sai.
+3 bài arXiv về phát hiện [[Radar — Phát hiện chiến dịch thông tin và truy vết tin sai|chiến dịch thông tin]] và nguồn lan truyền [[Radar — Phát hiện chiến dịch thông tin và truy vết tin sai|tin sai]].
 
 - Định vị nguồn lan truyền trên mạng (truy vết tin sai) khi dữ liệu quan sát lúc dùng khác lúc huấn luyện, bằng mô hình hoá phân phối tiềm ẩn. [[2026-12-01_radar_Latent_Distribution_Modeling_f|nguồn]]
 - 'Chữ ký sản xuất' xuyên nền tảng của các chiến dịch thông tin gắn với nhà nước: tên, persona, chủ đề đổi theo nền tảng nhưng nhịp đăng bài và trả lời thì khó đổi. [[2026-11-24_radar_Cross-Platform_Production_Sign|nguồn]]

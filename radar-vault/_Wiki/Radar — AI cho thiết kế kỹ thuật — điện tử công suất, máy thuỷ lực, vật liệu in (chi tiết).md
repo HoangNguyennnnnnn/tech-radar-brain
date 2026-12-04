@@ -18,9 +18,9 @@ updated: 2026-12-04
 
 3 bài arXiv đưa LLM và mô hình sinh vào thiết kế kỹ thuật.
 
-- PowerFix: sửa lặp có dẫn đường vật lý cho thiết kế [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|bộ chuyển đổi công suất]] có LLM hỗ trợ — tìm nguyên nhân vật lý, đúng biến thiết kế cần sửa mà không phá ràng buộc khác. [[2026-11-28_radar_PowerFix_Physics-Guided_Iterat|nguồn]]
+- PowerFix: sửa lặp có dẫn đường vật lý cho thiết kế [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|bộ chuyển đổi công suất]] có LLM hỗ trợ — tìm nguyên [[Radar — Sáng tác bằng LLM — đa dạng đầu ra và văn phong cá nhân|nhân vật]] lý, đúng biến thiết kế cần sửa mà không phá ràng buộc khác. [[2026-11-28_radar_PowerFix_Physics-Guided_Iterat|nguồn]]
 - VaneCraft: sinh mô hình CAD có điều khiển và chỉnh sửa tương tác rotor máy thuỷ lực theo ý đồ thiết kế, thay cho quy trình dựng riêng cho từng loại rotor. [[2026-11-28_radar_Controllable_CAD_Generation_an|nguồn]]
-- Diffusion tiềm ẩn dẫn bằng tri thức quy trình để thiết kế sinh các cấu trúc xốp — nghiên cứu điển hình trên in phun aerosol. [[2026-11-21_radar_Process-Knowledge-Guided_Laten|nguồn]]
+- Diffusion tiềm ẩn dẫn bằng tri thức quy trình để [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|thiết kế sinh]] các cấu trúc xốp — nghiên cứu điển hình trên in phun aerosol. [[2026-11-21_radar_Process-Knowledge-Guided_Laten|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv và 1 dự án Show HN về AI sinh bản vẽ kỹ thuật.

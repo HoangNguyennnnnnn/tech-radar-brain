@@ -19,8 +19,8 @@ updated: 2026-12-04
 10 bài arXiv về LLM cho các tác vụ kỹ nghệ phần mềm cụ thể.
 
 - RepoEviAgent: tổng hợp quy mô lớn tác vụ hỏi đáp mức repository có bằng chứng, để huấn luyện và đánh giá agent kỹ thuật phần mềm. [[2026-11-27_radar_RepoEviAgent_Scalable_Synthesi|nguồn]]
-- 'Đúng package, sai bộ điều khiển': kiểm toán tĩnh lệch nhà cung cấp–giao thức trong code [[Radar — LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API|PLC]] công nghiệp do LLM sinh — package có thật nhưng không hợp thiết bị đích. [[2026-11-27_radar_Real_Package_Wrong_Controller_|nguồn]]
-- Refactor mức phương thức cho code Rust bằng nhiều agent phối hợp, kiểm tra lại bằng chẩn đoán của compiler và test. [[2026-11-27_radar_Multi-Agent_Coordinated_Method|nguồn]]
+- 'Đúng package, sai bộ điều khiển': [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] tĩnh lệch nhà cung cấp–giao thức trong code [[Radar — LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API|PLC]] công nghiệp do LLM sinh — package có thật nhưng không hợp thiết bị đích. [[2026-11-27_radar_Real_Package_Wrong_Controller_|nguồn]]
+- [[Radar — LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API|Refactor]] mức phương thức cho code Rust bằng nhiều agent phối hợp, kiểm tra lại bằng chẩn đoán của compiler và test. [[2026-11-27_radar_Multi-Agent_Coordinated_Method|nguồn]]
 - GhostAPI-V: đánh giá chẩn đoán đã được người kiểm cho việc sửa lỗi khi di chuyển API nội bộ (nghĩa vụ biểu diễn bằng hợp đồng theo thời gian). [[2026-11-27_radar_GhostAPI-V_Evaluating_Audited_|nguồn]]
 - DRAFT: dùng LLM soạn hồ sơ quyết định kiến trúc (ADR) — ADR hữu ích nhưng ít được dùng vì tốn công viết tay. [[2026-11-27_radar_DRAFT-ing_Architectural_Design|nguồn]]
 - Đặc trưng hoá xuyên tầng và chẩn đoán có AI hỗ trợ về hiệu năng khi chuyển code C sang Rust (kiểm tra an toàn lúc chạy, tối ưu [[Radar — Ngôn ngữ Lập trình và Biên dịch|compiler]], vi kiến trúc). [[2026-11-27_radar_Cross-Layer_Characterization_a|nguồn]]

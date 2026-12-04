@@ -26,7 +26,7 @@ updated: '2026-09-11'
 - Supermemory giải quyết vấn đề "mất trí nhớ" của AI giữa các phiên hội thoại bằng cách tự động trích xuất sự thật, cập nhật hồ sơ người dùng trong ~50ms.
 - Supermemory đạt vị trí số 1 trên các bảng đo chuẩn bộ nhớ AI lớn như LongMemEval, LoCoMo và ConvoMem, với độ chính xác Recall@15 đạt 95%.
 - Funes (phát triển bởi [[Hugging Face]]) cung cấp bộ nhớ bền vững, có thể tìm kiếm cho các AI coding agent (Claude Code, Codex, pi, Hermes).
-- Bộ nhớ của Funes có thể được xuất bản trực tiếp lên [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|Hugging Face Hub]] dưới dạng tập dữ liệu để chia sẻ cho đồng đội hoặc các máy khác truy cập.
+- Bộ nhớ của [[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent|Funes]] có thể được xuất bản trực tiếp lên [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|Hugging Face Hub]] dưới dạng tập dữ liệu để chia sẻ cho đồng đội hoặc các máy khác truy cập.
 
 ## Chi tiết
 

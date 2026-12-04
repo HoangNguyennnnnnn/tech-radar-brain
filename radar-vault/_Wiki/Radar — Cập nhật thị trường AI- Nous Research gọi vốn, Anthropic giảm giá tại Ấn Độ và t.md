@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Cập nhật thị trường AI
 - Nous Research gọi vốn
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-14'
+updated: '2026-12-04'
 ---
 
 # Cập nhật thị trường AI: Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t
@@ -34,6 +34,7 @@ updated: '2026-07-14'
 - [[2026-07-13_radar_Waze_adds_new_AI-powered_featu|Waze adds new AI-powered features and customization updates]] · [link](https://techcrunch.com/2026/07/13/waze-adds-new-ai-powered-features-and-customization-updates/) · 📅 Mon, 13 Jul 2026 14:18:16 +0000
 
 ## Liên quan
+- [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]]
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp (chi tiết)]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI (chi tiết)]]
 - [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization]]

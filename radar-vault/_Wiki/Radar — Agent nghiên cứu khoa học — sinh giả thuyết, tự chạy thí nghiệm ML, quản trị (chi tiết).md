@@ -20,7 +20,7 @@ Hai tin và 7 bài arXiv về agent tự làm nghiên cứu khoa học.
 
 - FIG-MAC: hợp tác đa agent với đồ thị cảm hứng chi tiết để tự động sinh [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|giả thuyết khoa học]]. [[2026-11-28_radar_FIG-MAC_A_Fine-grained_Inspira|nguồn]]
 - REI: học cách nảy ý tưởng từ lịch sử [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tiến hoá]] của repository — khi AI đã chạy và đánh giá được thí nghiệm, sinh ý tưởng trở thành nút thắt. [[2026-11-27_radar_REI_Learning_Ideation_from_Rep|nguồn]]
-- Lái khám phá khoa học tự động bằng khám phá tri thức có kiểm toán — agent nghiên cứu hay đưa khẳng định không được quan sát hỗ trợ và chỉ khám phá một vùng giả thuyết hẹp. [[2026-11-21_radar_Steering_Automated_Scientific_|nguồn]]
+- Lái khám phá khoa học tự động bằng khám phá tri thức có kiểm toán — [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] hay đưa khẳng định không được quan sát hỗ trợ và chỉ khám phá một vùng giả thuyết hẹp. [[2026-11-21_radar_Steering_Automated_Scientific_|nguồn]]
 - MLE Agents: agent kỹ sư ML tự trị cải tiến mô hình xếp hạng và gợi ý quy mô lớn — tự lập giả thuyết, sửa code, huấn luyện, đánh giá offline và online. [[2026-11-21_radar_MLE_Agents_Autonomous_ML_Engin|nguồn]]
 - KnowMe Paper Radar: công cụ nhẹ phát hiện bài báo đáng đọc trong thời 'autoresearch', khi bài cùng chủ đề ra quá nhiều. [[2026-11-21_radar_KnowMe_Paper_Radar_Lightweight|nguồn]]
 - Đánh giá thử nghiệm ML do agent LLM điều khiển có quản trị: vòng đời, nguồn gốc, chỉ số thất bại — điểm tốt nhất không nói agent có giữ đúng phạm vi file, có lặng lẽ bỏ thử nghiệm hỏng không. [[2026-11-21_radar_Evaluating_Governed_LLM-Driven|nguồn]]

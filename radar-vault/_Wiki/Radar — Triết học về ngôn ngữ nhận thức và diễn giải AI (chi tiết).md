@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 4 bài arXiv mang tính triết học về cách nói và cách hiểu AI.
 
-- 'Trung thực mà sai': hình thức hoá nghĩa vụ rút lại khẳng định sai trong [[Radar — Triết học về ngôn ngữ nhận thức và diễn giải AI|đạo đức hành vi ngôn ngữ]] (performative disconfirm của FIPA-ACL). [[2026-11-28_radar_Honest_but_Wrong_Formalizing_R|nguồn]]
+- 'Trung thực mà sai': [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] nghĩa vụ rút lại khẳng định sai trong [[Radar — Triết học về ngôn ngữ nhận thức và diễn giải AI|đạo đức hành vi ngôn ngữ]] (performative disconfirm của FIPA-ACL). [[2026-11-28_radar_Honest_but_Wrong_Formalizing_R|nguồn]]
 - 'Từ quen, tâm trí lạ': việc mở rộng từ vựng về tâm trí sang mô hình ngôn ngữ tách rời hai quá trình quy ước hoá và hiệu chỉnh nghĩa. [[2026-11-28_radar_Familiar_Words_Unfamiliar_Mind|nguồn]]
 - 'Nhân hoá có kỷ luật': đề xuất cách mở rộng ngôn ngữ nhận thức ('hiểu', 'tin') sang AI, thay vì tranh luận AI có thuộc các khái niệm vốn làm cho con người hay không. [[2026-11-28_radar_Disciplined_Anthropomorphism_H|nguồn]]
 - 'Mechanistic Interpretability Needs Philosophy': diễn giải cơ chế cần soi lại các giả định, khái niệm nền của chính lĩnh vực khi ảnh hưởng ngày càng lớn. [[2026-11-21_radar_Mechanistic_Interpretability_N|nguồn]]
@@ -26,7 +26,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) mang tính triết học về tri thức và suy luận.
 
-- Lấy mô hình ngôn ngữ làm 'người bạn của Wigner' trong cách diễn giải đa thế giới: suy luận cần quên, nên một mô hình ngôn ngữ lượng tử không thể giữ giao thoa giữa các nhánh [[2026-12-03_radar_Thinking_Needs_Forgetting_A_Qu|nguồn]]
+- Lấy mô hình ngôn ngữ làm '[[Radar — Triết học về ngôn ngữ nhận thức và diễn giải AI|người bạn của Wigner]]' trong cách diễn giải đa thế giới: suy luận cần quên, nên một mô hình ngôn ngữ lượng tử không thể giữ giao thoa giữa các nhánh [[2026-12-03_radar_Thinking_Needs_Forgetting_A_Qu|nguồn]]
 - Đề xuất định nghĩa tri thức là sự 'bám theo' (trạng thái hệ thay đổi theo thế giới khi bị nhiễu) và 'biết' là tri thức nội tại, áp cho hệ vật lý [[2026-12-03_radar_Weighing_the_World_How_Physica|nguồn]]
 
 ## Nguồn (6)

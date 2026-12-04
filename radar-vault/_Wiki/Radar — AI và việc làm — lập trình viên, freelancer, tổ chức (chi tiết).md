@@ -18,7 +18,7 @@ updated: 2026-12-03
 
 Năm bài viết và thảo luận về tác động của AI lên [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|việc làm]] và tổ chức.
 
-- Bài 'AI adoption is an org design problem': triển khai AI là bài toán thiết kế tổ chức; dẫn vụ Proton bị phản ứng trong và ngoài công ty khi CEO trực tiếp xuống tuyến đầu (theo 404 Media). [[2026-12-03_radar_AI_adoption_is_an_org_design_p|nguồn]]
+- Bài 'AI adoption is an org [[Radar — AI Tạo Nội dung và Thiết kế|design]] problem': triển khai AI là bài toán [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|thiết kế tổ chức]]; dẫn vụ Proton bị phản ứng trong và ngoài công ty khi CEO trực tiếp xuống tuyến đầu (theo 404 Media). [[2026-12-03_radar_AI_adoption_is_an_org_design_p|nguồn]]
 - Một freelancer web 17 năm sắp đóng cửa dịch vụ vì khách tự dùng AI làm web cho kết quả tốt hơn — nghề freelance web 'thành quá khứ chỉ trong vài tháng'. [[2026-12-03_radar_The_end_of_freelance_web_devel|nguồn]]
 - 'The Bitter Lesson Ate Your [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng|AI Factory]]': mỗi workflow AI dựng ra (prompt, harness, spec-driven…) đều bị mô hình kế tiếp làm lỗi thời, nhưng đội ngũ vẫn bám vào hàng tháng. [[2026-12-02_radar_The_Bitter_Lesson_Ate_Your_AI_|nguồn]]
 - Ask HN: kỹ sư phần mềm 15 năm kinh nghiệm ở Mỹ thất nghiệp 2 năm, tiết kiệm chỉ còn đủ 4–5 tháng, đang dạy kèm toán. [[2026-11-22_radar_Ask_HN_I_have_been_unemployed_|nguồn]]

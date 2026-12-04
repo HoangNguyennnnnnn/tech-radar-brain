@@ -24,7 +24,7 @@ updated: '2026-12-04'
 
 - Tranh luận về hiện tượng "Pelicanmaxxing" - các phòng thí nghiệm AI có thể đang tối ưu hóa mô hình (benchmaxxing) theo các bài test không chính thức nổi tiếng như vẽ SVG chim bồ nông đi xe đạp.
 - Sự chia rẽ trong cộng đồng lập trình ("AI dev schism") giữa việc mất đi kỹ năng thủ công, tư duy giải quyết vấn đề cấp thấp và sự gia tăng hiệu suất giải quyết vấn đề cấp cao nhờ AI.
-- Cảnh báo về các hình thức lừa đảo [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]] công nghệ tinh vi thông qua các dự án bài tập về nhà (take-home project) chứa mã độc hoặc bẫy khai thác.
+- Cảnh báo về các hình thức [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng|lừa đảo]] [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]] công nghệ tinh vi thông qua các dự án bài tập về nhà (take-home project) chứa mã độc hoặc bẫy khai thác.
 - Giáo sư toán học Terence Tao chia sẻ lịch sử trò chuyện với ChatGPT thảo luận về phản ví dụ cho Giả thuyết Jacobian.
 - Cuốn sách mã nguồn mở "Deep Understanding of AI Agents" của tác giả Li Bojie cung cấp cái nhìn toàn diện từ nguyên lý đến thực tiễn kỹ thuật của [[AI Agent]].
 

@@ -25,7 +25,7 @@ Tập trung vào tối ưu hóa chi phí tính toán và tốc độ suy luận 
 **🔄 Bổ sung 2026-12-04:**
 1 bài blog [[NVIDIA]] (3/12) về lập trình kernel GPU.
 
-- [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA 13.5]]: kernel CUDA Tile (viết theo khối dữ liệu thay vì theo luồng) giờ gọi được hàm thư viện SIMT ngay trong cùng kernel [[2026-12-03_radar_Combine_Tile_Code_and_SIMT_Lib|nguồn]]
+- [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA 13.5]]: kernel [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA Tile]] (viết theo khối dữ liệu thay vì theo luồng) giờ gọi được hàm thư viện SIMT ngay trong cùng kernel [[2026-12-03_radar_Combine_Tile_Code_and_SIMT_Lib|nguồn]]
 
 ## Nguồn (5)
 - [[2026-12-03_radar_Combine_Tile_Code_and_SIMT_Lib|Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile]] · [link](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/) · 📅 2026-12-03T18:56:16Z

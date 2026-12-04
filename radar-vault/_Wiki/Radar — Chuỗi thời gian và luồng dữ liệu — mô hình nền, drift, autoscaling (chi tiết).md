@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-9 bài arXiv về dự báo [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]] và học trên luồng dữ liệu.
+9 bài arXiv về dự báo [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]] và học trên [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|luồng dữ liệu]].
 
 - Benchmark có nguyên tắc cho bộ phát hiện concept drift trong học luồng dữ liệu — thay giao thức lỏng, ngữ nghĩa cảnh báo mơ hồ. [[2026-11-27_radar_Yet_Another_Concept_Drift_Benc|nguồn]]
 - Thích ứng thưa cho in-context learning trên luồng dữ liệu [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|IoT]] với mô hình nền dạng bảng. [[2026-11-27_radar_Sparse_Adaptation_for_In-Conte|nguồn]]

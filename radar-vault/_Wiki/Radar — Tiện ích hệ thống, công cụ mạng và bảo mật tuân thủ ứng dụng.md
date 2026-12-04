@@ -38,7 +38,7 @@ updated: 2026-12-03
 - Trình duyệt Ardia (Chromium dành cho Mac tích hợp uBlock Origin) và BongoCat (thú cưng tương tác trên desktop).
 - Tiện ích lập trình & Game: [[Radar — Công cụ Lập trình AI, Kiểm thử và Ngôn ngữ Lập trình An toàn|AI Engineering Hub]] (93+ dự án học LLM/RAG) và [[Radar — Thư viện Mã nguồn Mở, Game, Dữ liệu và Công cụ Xử lý Chuyên biệt|CS2-Bot-Improver]] (nâng cấp AI cho bot Game CS2).
 - NGINX và Apache Airflow tiếp tục duy trì vai trò hạ tầng nòng cốt cho máy chủ web và quản lý quy trình công việc (workflow).
-- App Store Compliance Playbook tổng hợp 117 mẫu từ chối ứng dụng và 95 mốc pháp lý (EU AI Act, DSA) trên [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]]/Android.
+- [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|App Store Compliance Playbook]] tổng hợp 117 mẫu từ chối ứng dụng và 95 mốc pháp lý (EU AI Act, DSA) trên [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]]/Android.
 - Vorssaint Utils và Ardia Browser mang đến các tiện ích nâng cao trải nghiệm người dùng trên hệ điều hành macOS.
 - honk và AIVPN thử nghiệm các giao thức proxy ẩn danh và mã hóa đường truyền chống kiểm tra gói tin sâu (DPI).
 - CS2-Bot-Improver nâng cấp trí thông minh (aim, nade, strategy) cho bot trong trò chơi [[Radar — Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game|Counter-Strike 2]].

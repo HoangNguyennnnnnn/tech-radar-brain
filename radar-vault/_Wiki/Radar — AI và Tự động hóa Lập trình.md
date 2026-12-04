@@ -29,7 +29,7 @@ updated: '2026-09-17'
 - **Claude Code (15)**, **OpenCode (18)**: Các công cụ code agentic hỗ trợ lập trình viên.
 - **MathModelAgent (10)**: Agent chuyên dụng cho mô hình toán học, bao gồm cả việc viết code.
 - **AI-DLC (25)**: Quy trình làm việc thích ứng cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agents.
-- **DeepSWE (27)**: [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] đo lường coding agents trên các tác vụ kỹ thuật phần mềm dài hạn.
+- **DeepSWE (27)**: [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] đo lường [[Radar — Kinh tế học và Kỹ thuật Sinh Mã nguồn với AI Agent|coding agents]] trên các tác vụ kỹ thuật phần mềm dài hạn.
 - **Agent Skills (28)**, **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|Skills Hub]] (29)**: Công cụ quản lý và triển khai các kỹ năng cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agents.
 - **GEO-SEO (38)**: Kỹ năng SEO cho Claude Code.
 - **NotebookLM (41)**: API cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, tích hợp với các agent lập trình.

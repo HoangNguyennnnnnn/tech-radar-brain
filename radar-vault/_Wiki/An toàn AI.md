@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - AI Safety
 source_count: 0
@@ -9,8 +10,7 @@ summary: Lĩnh vực nghiên cứu đảm bảo các hệ thống AI hoạt đ�
 tags:
 - type/concept
 - concept-stub
-type: concept
-updated: '2026-07-23'
+updated: '2026-12-04'
 ---
 
 # An toàn AI
@@ -20,3 +20,6 @@ An toàn AI ([[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy L
 > 📖 Trang đầy đủ trong **bộ não cá nhân**: [An toàn AI](obsidian://open?vault=vault&file=_Wiki/An%20to%C3%A0n%20AI.md)
 
 *(Stub tự-sinh — khái niệm nổi trong tin radar, nối tới bộ não chính.)*
+
+## Liên quan
+- [[Radar — Lý thuyết An toàn AI, Triết học Quản trị và Bảo vệ Dữ liệu]]

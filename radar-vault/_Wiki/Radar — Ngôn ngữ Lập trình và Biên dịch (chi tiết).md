@@ -16,7 +16,7 @@ updated: '2026-11-03'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ Lập trình]] Mới:** Bend (31) là một ngôn ngữ lập trình nhanh, ngăn chặn lỗi AI thông qua chứng minh, với mục tiêu đạt hiệu suất cao và khả năng xác minh mạnh mẽ.
+- **[[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ Lập trình]] Mới:** Bend (31) là một [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] nhanh, ngăn chặn lỗi AI thông qua chứng minh, với mục tiêu đạt hiệu suất cao và khả năng xác minh mạnh mẽ.
 - **Ngôn ngữ Lập trình Phổ biến:** PHP (43) là một ngôn ngữ kịch bản phổ biến cho phát triển web.
 
 ## Nguồn (2)

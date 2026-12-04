@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 7 bài arXiv về [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt|tấn công đối kháng]]: tăng tốc và tăng chuyển giao tấn công, sinh trắc khuôn mặt, ảnh hưởng của nén, và bộ phát hiện.
 
-- Khởi tạo khấu hao cho tấn công đối kháng chuyển giao lên VLM hộp đen — bớt hàng trăm bước tối ưu cho mỗi cặp ảnh. [[2026-11-27_radar_Beyond_Random_Starts_Amortized|nguồn]]
+- Khởi tạo khấu hao cho [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt|tấn công đối kháng]] chuyển giao lên VLM hộp đen — bớt hàng trăm bước tối ưu cho mỗi cặp ảnh. [[2026-11-27_radar_Beyond_Random_Starts_Amortized|nguồn]]
 - Khảo sát toàn diện tấn công đối kháng và chiến lược phòng thủ cho hệ xác minh khuôn mặt (dùng trong xác thực, thanh toán di động). [[2026-11-27_radar_A_comprehensive_survey_of_deep|nguồn]]
 - Ảnh hưởng của các kỹ thuật giảm [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] tới tấn công đối kháng lên mô hình học máy. [[2026-11-21_radar_On_the_Impact_of_Feature_Reduc|nguồn]]
 - Nén mô hình và độ bền đối kháng: nghiên cứu thực nghiệm trên mô hình ngôn ngữ cho code. [[2026-11-21_radar_Model_Compression_vs_Adversari|nguồn]]

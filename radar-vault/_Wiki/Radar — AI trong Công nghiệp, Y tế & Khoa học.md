@@ -26,9 +26,9 @@ updated: '2026-07-22'
 
 - Sila gọi vốn thành công 300 triệu USD để mở rộng nhà máy sản xuất vật liệu cực dương silicon cho xe điện, giúp tăng 40% năng lượng lưu trữ.
 - [[NVIDIA]] nhấn mạnh vai trò của mô phỏng (Simulation) trong việc huấn luyện AI vật lý (Physical AI) và robot khi dữ liệu thực tế khan hiếm.
-- FUSAR-R1 là mô hình lập luận quy mô lớn đầu tiên tối ưu cho việc giải thích ảnh radar dị biệt (SAR).
+- FUSAR-R1 là mô hình lập luận quy mô lớn đầu tiên tối ưu cho việc giải thích ảnh radar dị biệt ([[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình|SAR]]).
 - NeoST là [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] tảng không-thời gian đầu tiên được huấn luyện hoàn toàn trên [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|dữ liệu tổng hợp]] quy mô lớn.
-- Building2Building (B2B) giới thiệu bộ môi trường mô phỏng HVAC quy mô lớn dựa trên EnergyPlus để nghiên cứu [[Học tăng cường]] tổng quát hóa.
+- Building2Building (B2B) giới thiệu bộ môi trường mô phỏng [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết|HVAC]] quy mô lớn dựa trên EnergyPlus để nghiên cứu [[Học tăng cường]] tổng quát hóa.
 - Các nghiên cứu chuyên ngành khác: MFGNet-Gear (kiểm định bánh răng 3D), AdaSurvMamba (tiên lượng ung thư), DiffARFNO (dự đoán tiến hóa giọt phun), RL-NSGA-II-GRC (tối ưu hóa danh mục đầu tư NASDAQ), độ cong Ricci rời rạc (phân loại nếp gấp protein), JEPA World Models (cho robot nông nghiệp ngoài trời), lọc dựa trên học sâu cho mã hóa video (DLF), loại bỏ nhiễu ảnh PACT, và phát hiện [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình|drone]] bằng CNN siêu nhẹ.
 
 ## Chi tiết

@@ -20,7 +20,7 @@ Năm tin về lớp trung gian giữa ứng dụng/agent và mô hình.
 
 - Coral (Show HN): gateway tự host đứng giữa agent và hệ thống — agent gọi tool bằng chương trình TypeScript ngắn, lưu thành tool tái dùng và chia sẻ cho cả nhóm agent. [[2026-11-21_radar_Show_HN_Coral_Open-source_gate|nguồn]]
 - [[Radar — Gateway và dịch vụ suy luận LLM giá rẻ, mã nguồn mở|GoModel]] (Show HN): AI gateway mã nguồn mở thay LiteLLM — sau ra mắt 4/2026 đạt 145K+ lượt docker pull, 45+ người đóng góp; một số công ty chuyển từ LiteLLM/OmniRoute sang. [[2026-12-02_radar_Show_HN_GoModel_an_open-source|nguồn]]
-- Hetzner Inference API: suy luận mô hình [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|open-weight]] tương thích OpenAI, giá minh bạch, không lưu dữ liệu (zero data retention). [[2026-12-01_radar_Hetzner_Inference_API|nguồn]]
+- [[Radar — Gateway và dịch vụ suy luận LLM giá rẻ, mã nguồn mở|Hetzner]] Inference API: suy luận mô hình [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|open-weight]] tương thích OpenAI, giá minh bạch, không lưu dữ liệu (zero data retention). [[2026-12-01_radar_Hetzner_Inference_API|nguồn]]
 - Moat: dịch vụ thay OpenRouter dạng hội viên 5 USD/tháng, truy cập mô hình chất lượng cao giá bán buôn, không giới hạn theo giờ/tuần/tháng. [[2026-11-27_radar_Moat_OpenRouter_replacement|nguồn]]
 - [[Hugging Face]] hợp tác OpenRouter để chạy mô hình open-weight dễ hơn. [[2026-11-21_radar_Hugging_Face_and_OpenRouter_jo|nguồn]]
 

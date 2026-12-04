@@ -20,7 +20,7 @@ Nhiều kết quả toán học gắn với AI được công bố cùng lúc, k
 
 - SkyLadder: giao thức nghiên cứu do agent dẫn dắt cho bài toán tìm kiếm chính xác, đạt cận dưới có chứng nhận là 25 cho tập Kochen–Specker trong R³. [[2026-12-01_radar_Climbing_the_SkyLadder_A_Certi|nguồn]]
 - PatternMiner: khám phá toán học tự động bằng cách để LLM dẫn dắt huấn luyện và diễn giải các [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]]. [[2026-11-28_radar_PatternMiner_Automated_Mathema|nguồn]]
-- AutoformBench: benchmark hình thức hoá Lean cho toán cao cấp — đòi tự xây định nghĩa và bổ đề trung gian nối kết quả với thư viện, không chỉ chứng minh định lý riêng lẻ. [[2026-11-28_radar_AutoformBench_A_Lean_Formaliza|nguồn]]
+- AutoformBench: benchmark [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] Lean cho toán cao cấp — đòi tự xây định nghĩa và bổ đề trung gian nối kết quả với thư viện, không chỉ chứng minh định lý riêng lẻ. [[2026-11-28_radar_AutoformBench_A_Lean_Formaliza|nguồn]]
 - Refactor chứng minh Lean 4 đã kiểm chứng bằng Codex CLI kết hợp Qwen chạy cục bộ: rút gọn mã nguồn và chi phí kiểm tra mà giữ nguyên định lý. [[2026-11-27_radar_Verified_Proof_Refactoring_wit|nguồn]]
 - NL2AGBench: benchmark LLM tự động hình thức hoá bài toán hình học từ ngôn ngữ tự nhiên sang dạng của AlphaGeometry. [[2026-11-21_radar_NL2AGBench_Benchmarking_LLM_Au|nguồn]]
 - Kho artifact nghiên cứu của Anthropic (không bảo trì) công bố bản ngắn hơn nhiều của chứng minh Lean 4 cho Giả thuyết Riemann và GRH với hàm L Dirichlet — dựa trên Mathlib, chỉ dùng 3 tiên đề chuẩn, theo chứng minh của Levent Alpöge làm cùng Claude. [[2026-11-26_radar_Much_shorter_version_of_GRH_Le|nguồn]]

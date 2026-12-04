@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Tìm kiếm ảnh phức hợp và ghép mở rộng trường thị giác (FoVE)|PACE]] & L-CIRR (Bài 5):** Khắc phục hạn chế của các tập dữ liệu CIR trước đây vốn chỉ dùng văn bản ngắn một câu gây mơ hồ. L-CIRR cung cấp các đoạn văn dài miêu tả chi tiết biến đổi hình ảnh. Khung PACE tận dụng dữ liệu này để tích lũy văn bản từng bước, xây dựng biểu diễn truy vấn có độ phân biệt cao.
+- **[[Radar — Tìm kiếm ảnh phức hợp và ghép mở rộng trường thị giác (FoVE)|PACE]] & [[Radar — Tìm kiếm ảnh phức hợp và ghép mở rộng trường thị giác (FoVE)|L-CIRR]] (Bài 5):** Khắc phục hạn chế của các tập dữ liệu CIR trước đây vốn chỉ dùng văn bản ngắn một câu gây mơ hồ. L-CIRR cung cấp các đoạn văn dài miêu tả chi tiết biến đổi hình ảnh. Khung PACE tận dụng dữ liệu này để tích lũy văn bản từng bước, xây dựng biểu diễn truy vấn có độ phân biệt cao.
 - **FoVE-Former & SimFoVEDS (Bài 8):** Mở rộng bài toán ghép ảnh (image stitching) thông qua định hình mới mang tên Field-of-View Expansion (FoVE). Phương pháp yêu cầu ước tính vùng nhìn thấy và tính nhất quán quang học rõ ràng. FoVE-Former thực hiện biến đổi từng pixel và trộn ảnh hiệu quả, thể hiện khả năng zero-shot mạnh mẽ trên ảnh thực tế.
 
 ---

@@ -31,7 +31,7 @@ updated: '2026-07-24'
 
 ## Nguồn (15)
 - [[2026-06-28_radar_DSpark_Speculative_decoding_ac|DSpark: Speculative decoding accelerates LLM inference [pdf]]] · [link](https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 09:18:52 +0000
-- [[2026-06-28_radar_AgentX_Towards_Agent-Driven_Se|AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems]] · [link](https://arxiv.org/abs/2606.26859) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
+- [[2026-06-28_radar_AgentX_Towards_Agent-Driven_Se|AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems]] · [link](https://arxiv.org/abs/2606.26859) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_LCAi_Life_Cycle_Assessment_wit|LCAi: Life Cycle Assessment with big data fusion and retrieval-augmented generation-assisted interpretation]] · [link](https://arxiv.org/abs/2606.26857) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_EO-WM_A_Physically_Informed_Wo|EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting]] · [link](https://arxiv.org/abs/2606.27277) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Look-Before-Move_Narrative-Gro|Look-Before-Move: Narrative-Grounded World Visual Attention in Dynamic 3D Story Worlds]] · [link](https://arxiv.org/abs/2606.26964) · 📅 Sat, 27 Jun 2026 00:00:00 -0400

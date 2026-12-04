@@ -38,7 +38,7 @@ updated: '2026-09-17'
 - No AI Slop loại bỏ các mẫu câu "AI slop" khỏi văn bản.
 - Gemini Skills cung cấp kỹ năng cho API [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]].
 - Agent-Native là framework để xây dựng ứng dụng agentic.
-- System Prompts Leaks cung cấp các prompt hệ thống của AI.
+- [[Radar — Tài liệu, Học tập & Cơ hội Nghề nghiệp (Educational Resources, System Design &|System Prompts Leaks]] cung cấp các prompt hệ thống của AI.
 - Hyperresearch biến Claude Code thành [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] sâu.
 - Angular là nền tảng phát triển web hiện đại.
 

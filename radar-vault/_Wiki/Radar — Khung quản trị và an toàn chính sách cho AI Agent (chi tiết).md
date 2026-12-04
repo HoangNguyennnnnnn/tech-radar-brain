@@ -17,7 +17,7 @@ updated: 2026-12-04
 ## Tổng hợp đầy đủ
 
 Hai nghiên cứu mới đề xuất các giải pháp quản trị và bảo mật toàn diện cho hệ thống [[AI Agent]] khi tương tác với công cụ bên ngoài:
-- **[[Radar — Khung quản trị và an toàn chính sách cho AI Agent|AgenticRei]] (Bài 19):** Xử lý rủi ro AI Agent bị thao túng qua câu lệnh (prompt injection) để thực hiện các hành động vượt quá thẩm quyền. Hệ thống tích hợp với OpenClaw, tách chính sách an toàn ra khỏi mã ứng dụng, giúp việc cập nhật và kiểm toán độc lập dễ dàng hơn. Hệ thống sử dụng chứng thư số được ký bởi các bên phát hành tin cậy thay vì tin vào khẳng định từ agent, kết hợp bộ lý giải ontology để đưa ra giải trình minh bạch cho mỗi quyết định phân quyền.
+- **[[Radar — Khung quản trị và an toàn chính sách cho AI Agent|AgenticRei]] (Bài 19):** Xử lý rủi ro [[AI Agent]] bị thao túng qua câu lệnh (prompt injection) để thực hiện các hành động vượt quá thẩm quyền. Hệ thống tích hợp với OpenClaw, tách chính sách an toàn ra khỏi mã ứng dụng, giúp việc cập nhật và kiểm toán độc lập dễ dàng hơn. Hệ thống sử dụng chứng thư số được ký bởi các bên phát hành tin cậy thay vì tin vào khẳng định từ agent, kết hợp bộ lý giải ontology để đưa ra giải trình minh bạch cho mỗi quyết định phân quyền.
 - **Agent Control as Code / ACaC (Bài 20):** Giải quyết tình trạng phân mảnh quy tắc vận hành khiến agent bị mất kiểm soát hoặc chặn nhầm các hành động hợp lệ (authority drift / discretion loss). ACaC định nghĩa hợp đồng độc lập dựa trên 4 thành phần $N = (H, M, T, O)$. Kiểm thử trên Cedar, Python và TLA+/TLC ghi nhận việc phát hiện 100% các lỗi vi phạm an toàn, loại bỏ hoàn toàn tình trạng leo thang sai lệch khi phát lại dữ liệu nhật ký thực tế trên LLM.
 
 ---

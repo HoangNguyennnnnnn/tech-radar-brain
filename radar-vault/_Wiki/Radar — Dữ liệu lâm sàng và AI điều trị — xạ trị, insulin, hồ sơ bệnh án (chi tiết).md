@@ -18,8 +18,8 @@ updated: 2026-12-04
 
 11 bài arXiv về [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án|dữ liệu lâm sàng]], đánh giá và AI hỗ trợ điều trị.
 
-- RadOncGym: khung agent tối ưu mô phỏng liều xạ trị — biến liều 3D do AI dự đoán thành kế hoạch điều trị thoả ràng buộc vật lý. [[2026-11-28_radar_RadOncGym_An_Agent-Based_Frame|nguồn]]
-- InterGenEHR+: sinh hồ sơ bệnh án điện tử tổng hợp và quỹ đạo bệnh nhân theo mô tả ngôn ngữ tự nhiên, để đánh giá mô hình học máy theo kịch bản. [[2026-11-28_radar_InterGenEHR_An_Interactive_Fra|nguồn]]
+- RadOncGym: khung agent tối ưu mô phỏng liều [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án|xạ trị]] — biến liều 3D do AI dự đoán thành kế hoạch điều trị thoả ràng buộc vật lý. [[2026-11-28_radar_RadOncGym_An_Agent-Based_Frame|nguồn]]
+- InterGenEHR+: sinh hồ sơ bệnh án điện tử tổng hợp và quỹ đạo bệnh nhân theo mô tả ngôn ngữ tự nhiên, để [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|đánh giá mô hình]] học máy theo kịch bản. [[2026-11-28_radar_InterGenEHR_An_Interactive_Fra|nguồn]]
 - EPPC-[[Radar — Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học|CARE]]: [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] phân cấp theo giai đoạn các hành vi giao tiếp trong tin nhắn bảo mật giữa bệnh nhân và nhân viên y tế. [[2026-11-28_radar_EPPC-CARE_Staged_Hierarchical_|nguồn]]
 - XRL4T1D: khung giải thích hậu kiểm cho RL định liều insulin tự động trong tiểu đường type 1 (trên bộ mô phỏng UVA/Padova). [[2026-11-27_radar_XRL4T1D_A_Post-hoc_Explainabil|nguồn]]
 - Lỗi tài liệu tồn tại lâu trong bộ dữ liệu Bệnh tim UCI: biến đau ngực bị lưu ngược với mô tả ở cả 4 cơ sở (mã 'không triệu chứng' thực ra là đau thắt ngực điển hình). [[2026-11-27_radar_Typical_Angina_Reversed_A_Long|nguồn]]

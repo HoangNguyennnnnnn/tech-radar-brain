@@ -24,7 +24,7 @@ Các công cụ và tài nguyên cho lập trình viên xuất hiện trên Hack
 - Intel One Mono (2023): [[Radar — Công cụ lập trình mới — ty 1.0, TLA+ trên GPU, ZAR, font và GUI Rust|font monospace]] mã nguồn mở cho lập trình viên, thiết kế (Frere-Jones Type) chú trọng người thị lực kém. [[2026-11-27_radar_Intel_One_Mono_font_2023|nguồn]]
 - Emittr (Show HN): biến điện thoại Android đã root thành bàn phím/chuột USB HID thật (USB gadget ConfigFS) để thao tác máy bị khoá USB, không cần cài gì lên máy đích. [[2026-11-21_radar_Show_HN_Nobody_blocks_a_keyboa|nguồn]]
 - Unref (Show HN): công cụ tìm code chết cho Python dựng trên parser của Ruff, viết bằng Rust. [[2026-11-21_radar_Show_HN_Unref_A_Python_dead_co|nguồn]]
-- Warpspec (Show HN): model checking TLA+ trên GPU nhanh hơn TLC 4.600 lần (PaxosCommit trong 3,65 giây), viết bằng CUDA/Rust. [[2026-12-03_radar_Show_HN_Warpspec_TLA_model_che|nguồn]]
+- Warpspec (Show HN): model checking [[Radar — Công cụ lập trình mới — ty 1.0, TLA+ trên GPU, ZAR, font và GUI Rust|TLA+]] trên GPU nhanh hơn TLC 4.600 lần (PaxosCommit trong 3,65 giây), viết bằng CUDA/Rust. [[2026-12-03_radar_Show_HN_Warpspec_TLA_model_che|nguồn]]
 - OpenMono: font monospace mã nguồn mở của Anomaly làm cho OpenCode, dựa trên Iosevka — 9 độ đậm, 5 độ rộng, 55 ligature. [[2026-12-02_radar_OpenMono_The_open-source_mono_|nguồn]]
 - ty 1.0 (Astral): bộ kiểm tra kiểu và language server Python cực nhanh viết bằng Rust, thay thế mypy/Pyright/Pyrefly; đã là type checker mặc định và triển khai rộng nhất tại OpenAI. [[2026-12-02_radar_Ty_10_Fast_Python_type_checker|nguồn]]
 - Show HN: sách 'Learning to Play Vim' — hướng dẫn Vim từ nền tảng đến nâng cao, viết trong 4 năm. [[2026-11-27_radar_Show_HN_I_wrote_an_entire_Vim_|nguồn]]

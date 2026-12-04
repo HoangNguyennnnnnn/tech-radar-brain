@@ -19,7 +19,7 @@ updated: 2026-12-04
 2 bài arXiv dùng AI cho tình huống khẩn cấp và dịch vụ xã hội.
 
 - Học đồ thị dự đoán lưu lượng [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] toàn mạng theo thời gian thực khi [[Radar — AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực|sơ tán cháy rừng]], trong điều kiện thiếu dữ liệu sơ tán thực tế. [[2026-12-01_radar_A_Graph_Learning_Approach_for_|nguồn]]
-- Làm rõ có điều kiện theo người nhận cho hệ đa agent hỗ trợ thực phẩm — mất an ninh lương thực đòi hướng dẫn nối điều kiện hưởng trợ cấp, ràng buộc tiếp cận và nhu cầu dinh dưỡng của từng hộ. [[2026-11-21_radar_Receiver-Conditioned_Clarifica|nguồn]]
+- Làm rõ có điều kiện theo người nhận cho hệ đa agent hỗ trợ thực phẩm — mất [[Radar — AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực|an ninh lương thực]] đòi hướng dẫn nối điều kiện hưởng trợ cấp, ràng buộc tiếp cận và nhu cầu dinh dưỡng của từng hộ. [[2026-11-21_radar_Receiver-Conditioned_Clarifica|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về dữ liệu nông nghiệp công có kiểm chứng nguồn cho trợ lý AI.

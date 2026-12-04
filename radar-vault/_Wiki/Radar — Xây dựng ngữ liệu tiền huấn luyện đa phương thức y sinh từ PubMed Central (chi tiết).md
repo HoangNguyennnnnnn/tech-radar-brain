@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-Hầu hết dữ liệu y tế đa phương thức hiện nay cắt gọt hình ảnh thành các cặp ảnh-chú thích ngắn rời rạc, làm mất đi ngữ cảnh diễn giải trong bài báo. Khung tái cấu trúc ngữ cảnh phục hồi chú thích và đoạn văn gốc thông qua tham chiếu native-figure, loại bỏ hình ảnh không đủ căn cứ và sửa chữa các đoạn văn bị ngắt quãng. Dữ liệu PMC-InterCPT giúp nâng cao đáng kể khả năng suy luận đa phương thức y sinh trên các mô hình như [[Radar — Xây dựng ngữ liệu tiền huấn luyện đa phương thức y sinh từ PubMed Central|Qwen3.5]]-2B/4B và LLaVA-OneVision-1.5-4B.
+Hầu hết dữ liệu y tế đa phương thức hiện nay cắt gọt hình ảnh thành các cặp ảnh-chú thích ngắn rời rạc, làm mất đi ngữ cảnh diễn giải trong bài báo. Khung tái cấu trúc ngữ cảnh phục hồi chú thích và đoạn văn gốc thông qua tham chiếu native-figure, loại bỏ hình ảnh không đủ căn cứ và sửa chữa các đoạn văn bị ngắt quãng. Dữ liệu [[Radar — Xây dựng ngữ liệu tiền huấn luyện đa phương thức y sinh từ PubMed Central|PMC-InterCPT]] giúp nâng cao đáng kể khả năng suy luận đa phương thức y sinh trên các mô hình như [[Radar — Xây dựng ngữ liệu tiền huấn luyện đa phương thức y sinh từ PubMed Central|Qwen3.5]]-2B/4B và LLaVA-OneVision-1.5-4B.
 
 ---
 

@@ -31,7 +31,7 @@ updated: 2026-09-19
 - SurrealDB tận dụng Rust để hợp nhất nhiều mô hình dữ liệu (tài liệu, đồ thị, quan hệ, [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]]) vào một công cụ duy nhất chạy được từ trình duyệt đến đám mây.
 - [[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust|uutils coreutils]] và [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở|RustPython]] tiếp tục mục tiêu thay thế các công cụ GNU cơ bản và trình thông dịch CPython bằng các phiên bản viết hoàn toàn bằng Rust.
 - OpenCADStudio và rhwp đưa các ứng dụng CAD 2D/3D và trình soạn thảo tài liệu văn phòng HWP lên môi trường web thông qua WebAssembly (WASM).
-- pgrust tái triển khai cơ sở dữ liệu Postgres bằng Rust, hướng tới hiệu năng phân tích nhanh hơn cả Postgres gốc và ClickHouse.
+- pgrust tái triển khai cơ sở dữ liệu [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] bằng Rust, hướng tới hiệu năng phân tích nhanh hơn cả Postgres gốc và ClickHouse.
 - SurrealDB là cơ sở dữ liệu đa mô hình (multi-model) viết bằng Rust, tối ưu làm lớp dữ liệu cho AI Agent và đồ thị tri thức.
 - OpenCADStudio mang đến ứng dụng CAD 2D/3D hiệu năng cao viết bằng Rust, hỗ trợ đọc/ghi DWG/DXF trực tiếp và có bản chạy trên web.
 - RustPython phát triển trình thông dịch Python 3 viết hoàn toàn bằng Rust, hỗ trợ chạy trên WebAssembly.

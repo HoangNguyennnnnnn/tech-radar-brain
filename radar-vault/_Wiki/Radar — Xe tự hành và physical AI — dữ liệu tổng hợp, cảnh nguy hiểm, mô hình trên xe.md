@@ -34,7 +34,7 @@ updated: 2026-12-04
 - Cảnh nguy hiểm: suy luận ngược từ tai nạn thật để học lái phòng thủ [[2026-12-03_radar_Abductive_Real-Crash_Elicitati|nguồn]]; agent sinh kịch bản thử nghiệm bằng ngôn ngữ Scenic (Loop2Scenic) [[2026-12-03_radar_Loop2Scenic_A_Self-Refining_Ag|nguồn]].
 - VLA lái xe mã nguồn mở mắc lỗi có hệ thống ở cảnh khó; tự chưng cất với thông tin đặc quyền để sửa [[2026-12-03_radar_Learning_from_Failures_via_Pri|nguồn]].
 - Nhận thức và bản sao số: phát hiện lề, vạch, mặt đường từ một lần quét LiDAR [[2026-12-03_radar_CuLaG-Net_An_Ultra_Fast_Physic|nguồn]]; dựng cảnh lái 4D tự giám sát [[2026-12-03_radar_Towards_Self-Supervised_Genera|nguồn]].
-- NVIDIA mở rộng Alpamayo sang robot hình người, xe công nghiệp và robot di động tự hành [[2026-12-03_radar_Enable_Reasoning-Based_Robotic|nguồn]].
+- [[NVIDIA]] mở rộng Alpamayo sang robot hình người, xe công nghiệp và robot di động tự hành [[2026-12-03_radar_Enable_Reasoning-Based_Robotic|nguồn]].
 
 ## Chi tiết
 

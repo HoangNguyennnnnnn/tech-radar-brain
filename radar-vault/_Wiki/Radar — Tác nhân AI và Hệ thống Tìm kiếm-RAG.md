@@ -34,7 +34,7 @@ updated: '2026-08-06'
 ## Nguồn (4)
 - [[2026-07-18_radar_Setting_up_your_spare_Mac_for_|Setting up your spare Mac for Claude Code to control, a step-by-step guide]] · [link](https://ykdojo.github.io/claude-controls-mac/) · 📅 Sat, 18 Jul 2026 16:12:08 +0000
 - [[2026-07-18_radar_SearchOS-V1_Towards_Robust_Ope|SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration]] · [link](https://arxiv.org/abs/2607.15257) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_SmartRAG_Native_Graph-Based_RA|SmartRAG: Native Graph-Based RAG for Mobile Device]] · [link](https://arxiv.org/abs/2607.14661) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_SmartRAG_Native_Graph-Based_RA|SmartRAG: Native Graph-Based RAG for Mobile Device]] · [link](https://arxiv.org/abs/2607.14661) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Eta_Given_Delta_Defining_LLM_T|Eta Given Delta: Defining LLM Tool Efficiency With Marginal Tool Utility]] · [link](https://arxiv.org/abs/2607.14108) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan

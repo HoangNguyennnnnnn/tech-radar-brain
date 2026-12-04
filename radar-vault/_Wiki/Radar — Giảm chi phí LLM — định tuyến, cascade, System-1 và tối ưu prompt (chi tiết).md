@@ -18,12 +18,12 @@ updated: 2026-12-04
 
 Một tin và 5 bài arXiv về giảm chi phí chạy LLM và agent.
 
-- Hợp nhất expert gating, model [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|cascade]] và điều phối agent thành một khung tính toán có điều kiện — không phải đầu vào nào cũng cần chạy toàn bộ mô hình/agent. [[2026-11-28_radar_Not_Every_Input_Needs_Everythi|nguồn]]
+- Hợp nhất expert gating, model [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|cascade]] và [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|điều phối agent]] thành một khung tính toán có điều kiện — không phải đầu vào nào cũng cần chạy toàn bộ mô hình/agent. [[2026-11-28_radar_Not_Every_Input_Needs_Everythi|nguồn]]
 - Partial routing: uỷ thác từng phần của tác vụ agentic cho mô hình rẻ hơn dựa trên vết thực thi — một tác vụ thường lẫn bước dễ và khó nên chọn một mô hình cho cả tác vụ là lãng phí. [[2026-11-27_radar_Partial_Routing_Trace-Tuned_De|nguồn]]
 - Không cấu hình cố định nào tốt nhất: tinh chỉnh theo ngữ cảnh và chi phí cho pipeline LLM nhiều tầng, áp dụng cho khớp và ánh xạ schema. [[2026-11-27_radar_No_Fixed_Configuration_Is_Best|nguồn]]
 - Một System-1 dùng chung cho mọi điểm quyết định trong workflow agent — gọi mô hình lớn ở mọi bước tốn chi phí và độ trễ dù nhiều bước chỉ chọn giữa vài ứng viên đã biết. [[2026-11-21_radar_Thinking_Fast_Anywhere_One_Sys|nguồn]]
 - 'ROI của ví dụ nhỏ': tối ưu in-context learning dưới ngân sách token cố định, vì prompt dài làm tăng chi phí và độ trễ. [[2026-11-21_radar_The_ROI_of_Small_Examples_Opti|nguồn]]
-- DoorDash giảm 98% chi phí tìm kiếm dùng LLM mà không mất độ chính xác (227 điểm HN). [[2026-12-01_radar_DoorDash_reduced_LLM_search_co|nguồn]]
+- [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|DoorDash]] giảm 98% chi phí tìm kiếm dùng LLM mà không mất độ chính xác (227 điểm HN). [[2026-12-01_radar_DoorDash_reduced_LLM_search_co|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về tối ưu prompt.

@@ -21,7 +21,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 *   **[[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|pgrust]]**:
     *   Dự án viết lại PostgreSQL bằng Rust nhằm trình diễn kiến trúc cơ sở dữ liệu hiện đại của năm 2026.
     *   Khắc phục triệt để các điểm yếu của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] về quản lý bộ nhớ (OOM) và lập lịch truy vấn.
-    *   Tương thích hoàn toàn với giao thức và cú pháp SQL của Postgres, vượt qua toàn bộ 46.066 bài kiểm tra hồi quy của Postgres.
+    *   Tương thích hoàn toàn với giao thức và cú pháp SQL của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]], vượt qua toàn bộ 46.066 bài kiểm tra hồi quy của Postgres.
     *   Vượt trội về tốc độ nhờ vào bộ thực thi vectorized push-based biên dịch JIT, mô hình luồng (thread-based concurrency) và bộ kiểm soát tràn bộ nhớ (OOM killer) tích hợp sẵn.
 *   **[[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|SurrealDB]]**:
     *   Cơ sở dữ liệu đa mô hình phân tán (hỗ trợ tài liệu, đồ thị, quan hệ, vector) viết bằng Rust.

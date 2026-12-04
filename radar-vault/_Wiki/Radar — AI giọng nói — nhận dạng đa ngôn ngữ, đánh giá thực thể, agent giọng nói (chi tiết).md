@@ -18,8 +18,8 @@ updated: 2026-12-04
 
 Bốn tin và 3 bài arXiv về nhận dạng giọng nói và [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|agent giọng nói]].
 
-- μ-Bench: benchmark agent giọng nói trong không gian chung phục vụ nhiều người cùng lúc (song công, người dùng phản ứng giữa phiên), phải giữ quyền hạn và riêng tư của từng người. [[2026-11-28_radar_mu-Bench_Benchmarking_Multi-Us|nguồn]]
-- Thích ứng nhận dạng giọng nói (ASR) dựa trên LLM chỉ bằng tài liệu viết của miền mới — không cần audio hay transcript đích, đúng tình huống onboarding khách hàng mới. [[2026-11-24_radar_No_Audio_No_Transcripts_No_Pro|nguồn]]
+- μ-Bench: [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|benchmark agent]] giọng nói trong không gian chung phục vụ nhiều người cùng lúc (song công, người dùng phản ứng giữa phiên), phải giữ quyền hạn và riêng tư của từng người. [[2026-11-28_radar_mu-Bench_Benchmarking_Multi-Us|nguồn]]
+- Thích ứng nhận dạng giọng nói ([[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|ASR]]) dựa trên LLM chỉ bằng tài liệu viết của miền mới — không cần audio hay transcript đích, đúng tình huống onboarding khách hàng mới. [[2026-11-24_radar_No_Audio_No_Transcripts_No_Pro|nguồn]]
 - TELEVAL: benchmark mô hình ngôn ngữ nói trong tương tác tiếng Trung — điểm tác vụ cao chưa chắc phản hồi bằng lời tự nhiên, phù hợp. [[2026-11-21_radar_TELEVAL_A_Benchmark_Designed_f|nguồn]]
 - Voice Code Bench gia nhập Open ASR Leaderboard ([[Hugging Face]]): đo lỗi nhận dạng các thực thể quan trọng (email, mã thành viên, lệnh) mà WER coi như mọi từ khác. [[2026-12-03_radar_Voice_Code_Bench_joins_the_Ope|nguồn]]
 - IBM Research dựng agent giọng nói cho các ngôn ngữ Ấn Độ trên nền CUGA. [[2026-11-26_radar_An_Indic_Voice_Agent_with_CUGA|nguồn]]

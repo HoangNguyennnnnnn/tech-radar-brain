@@ -22,7 +22,7 @@ updated: '2026-09-14'
 ## Điểm chính
 
 - [[AI Agent]] bắt đầu được ứng dụng sâu vào lĩnh vực an ninh mạng, tự động tìm kiếm [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] và thực thi khai thác thử nghiệm.
-- deepsec là trình quét lỗ hổng bảo mật mã nguồn quy mô lớn, tối ưu hóa chi phí bằng cách chạy song song trên nhiều máy trạm.
+- deepsec là trình quét [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] bảo mật mã nguồn quy mô lớn, tối ưu hóa chi phí bằng cách chạy song song trên nhiều máy trạm.
 - Shannon 2.0 hoạt động như một chuyên gia kiểm thử xâm nhập (pentester) tự trị cho ứng dụng web và API.
 - Cả hai công cụ đều tập trung vào việc giảm thiểu cảnh báo giả bằng cách xác thực lỗ hổng thông qua các kịch bản khai thác thực tế.
 

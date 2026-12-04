@@ -36,6 +36,7 @@ source_count: 2
 - [[2026-12-04_radar_Early_Depression_Detection_fro|Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning]] · [link](https://arxiv.org/abs/2612.03745) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế và Sức khỏe Tâm thần]]
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Chẩn đoán Bệnh lý (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Chẩn đoán Bệnh lý]]

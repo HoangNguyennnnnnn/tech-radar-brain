@@ -22,8 +22,8 @@ updated: '2026-10-09'
 
 ## Điểm chính
 
-- Stagehand cung cấp SDK đa ngôn ngữ (TypeScript, Python, Go) giúp Agent tương tác và trích xuất dữ liệu từ mọi trang web.
-- Flue và Strands Agents ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] SDK) là các khung lập trình (harness frameworks) giúp kiểm soát vòng lặp Agent end-to-end.
+- Stagehand cung cấp SDK [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] (TypeScript, Python, Go) giúp Agent tương tác và trích xuất dữ liệu từ mọi trang web.
+- [[Radar — Khung phát triển và Môi trường chạy AI Agent|Flue]] và Strands Agents ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] SDK) là các khung lập trình ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] frameworks) giúp kiểm soát vòng lặp Agent end-to-end.
 - Mem0 nâng cấp thuật toán bộ nhớ (tháng 4/2026) giúp tối ưu hóa token, truy xuất một lần (single-pass) và liên kết thực thể.
 - Agent Lightning của Microsoft là khung RL siêu nhẹ (~3.500 dòng code) giúp huấn luyện Agent trực tiếp trên Kubernetes.
 - WebCodex và Coder cung cấp môi trường phát triển thực tế (sandbox/workspace) an toàn cho Agent ngay trên máy cục bộ hoặc [[Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật|hạ tầng đám mây]].

@@ -22,7 +22,7 @@ Các quan điểm trái chiều quanh kiểm soát, minh bạch và rủi ro c�
 - Dwarkesh Patel kêu gọi Anthropic và OpenAI công bố các mô hình nội bộ đang giữ kín, lập luận vì minh bạch và để xã hội theo kịp nhịp phát triển. [[2026-12-03_radar_Anthropic_and_OpenAI_should_re|nguồn]]
 - OpenAI (Sam Altman, Greg Brockman): 'People must remain in control of the future' — AI phải tối đa hoá quyền năng con người, và cần giới hạn mức năng lực của [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|siêu trí tuệ]] so với con người. [[2026-12-01_radar_People_must_remain_in_control_|nguồn]]
 - Michael Nielsen gỡ cuốn sách 'Neural Networks and Deep Learning' (viết 2011–2015) vì quan điểm về rủi ro AI đã thay đổi: trước kia nghĩ AGI còn nhiều thập kỷ và thách thức sẽ được xử lý kịp. [[2026-11-28_radar_Michael_Nielsen_took_down_his_|nguồn]]
-- Yann LeCun cáo buộc Dario Amodei thổi phồng nguy cơ AI để mô hình mở bị cấm và giữ quyền kiểm soát, ví như Đế chế Ottoman cấm in ấn chữ Ả Rập. [[2026-11-24_radar_Dario_is_hyping_the_dangers_so|nguồn]]
+- Yann LeCun cáo buộc Dario Amodei thổi phồng nguy cơ AI để [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] bị cấm và giữ quyền kiểm soát, ví như Đế chế Ottoman cấm in ấn chữ Ả Rập. [[2026-11-24_radar_Dario_is_hyping_the_dangers_so|nguồn]]
 - Jakub Pachocki (Chief Scientist OpenAI) viết 'Perplexity and Intelligence' (mục Research/Safety): AI hiện đại không được xây từ các kỹ thuật riêng cho từng năng lực như phần mềm truyền thống. [[2026-11-23_radar_Perplexity_and_Intelligence|nguồn]]
 
 ## Nguồn (6)

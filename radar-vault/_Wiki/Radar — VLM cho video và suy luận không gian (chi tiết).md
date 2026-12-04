@@ -18,14 +18,14 @@ updated: 2026-12-04
 
 10 bài arXiv về mô hình đa phương thức hiểu video và không gian.
 
-- '[[Radar — VLM cho video và suy luận không gian|Streaming]] tax': VLM streaming (tương tác trực tiếp) có thay được mô hình offline gốc trên tác vụ offline không — để bớt phải duy trì hai mô hình. [[2026-11-27_radar_Streaming_Tax_Can_Streaming_VL|nguồn]]
+- '[[Radar — VLM cho video và suy luận không gian|Streaming]] tax': VLM [[Radar — VLM cho video và suy luận không gian|streaming]] (tương tác trực tiếp) có thay được mô hình offline gốc trên tác vụ offline không — để bớt phải duy trì hai mô hình. [[2026-11-27_radar_Streaming_Tax_Can_Streaming_VL|nguồn]]
 - SpatialCraft: [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tiến hoá]] trí tuệ thủ tục từ kinh nghiệm và kỹ năng cho agent suy luận không gian dùng tool ([[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|tái dựng 3D]], phân đoạn, tính hình học). [[2026-11-27_radar_SpatialCraft_Evolving_Procedur|nguồn]]
 - Tìm kiếm trong video siêu dài bằng mô hình quyết định — truy xuất theo độ tương đồng mã hoá câu hỏi và video riêng rẽ nên bỏ sót bằng chứng cần suy luận. [[2026-11-27_radar_Searching_Ultra-Long_Videos_wi|nguồn]]
 - Tâm–vật lý học về cảm nhận thời lượng trong mô hình đa phương thức lớn: đo giới hạn cảm nhận thời gian trôi. [[2026-11-27_radar_Psychophysics_of_Duration_Perc|nguồn]]
 - AVQFormer: kiến trúc phụ đề video audio-visual đặt ngữ nghĩa lên trước (LLM 2,7B, module căn chỉnh 16 token cố định), ổn định bằng RL tự phê bình. [[2026-11-27_radar_A_Semantics-First_Approach_to_|nguồn]]
 - Tưởng tượng khi nào và bao nhiêu: mở rộng tính toán lúc test có thích ứng với world model cho suy luận không gian thị giác ở góc nhìn chưa thấy. [[2026-11-21_radar_When_and_How_Much_to_Imagine_A|nguồn]]
 - SpecLook: đầu cơ chỗ cần nhìn để MLLM 'suy nghĩ bằng ảnh' (xen suy luận với zoom) chạy nhanh hơn và có điểm tin cậy cho câu trả lời. [[2026-11-21_radar_SpecLook_Speculating_Where_to_|nguồn]]
-- Space-X: agent suy luận không gian tự tiến hoá, dệt các manh mối thị giác, hình học, ngôn ngữ thành chuỗi bằng chứng nhất quán. [[2026-11-21_radar_Space-X_Self-Evolving_Spatial_|nguồn]]
+- Space-X: agent suy luận không gian [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]], dệt các manh mối thị giác, hình học, ngôn ngữ thành chuỗi bằng chứng nhất quán. [[2026-11-21_radar_Space-X_Self-Evolving_Spatial_|nguồn]]
 - EgoPass-Bench: nhận diện vật có thể cản lối đi của người đeo camera trong video góc nhìn thứ nhất. [[2026-11-21_radar_EgoPass-Bench_Identifying_Obje|nguồn]]
 - Căn chỉnh không gian và thời gian tách rời cho bài toán định vị đối tượng trong video theo câu hỏi ngôn ngữ. [[2026-11-21_radar_Bridging_Time_and_Space_Decoup|nguồn]]
 

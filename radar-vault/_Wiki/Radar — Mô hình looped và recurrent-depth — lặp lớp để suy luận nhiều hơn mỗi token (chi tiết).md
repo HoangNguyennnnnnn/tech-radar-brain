@@ -21,13 +21,13 @@ Hai mô hình thương mại và ba bài arXiv trong cùng tháng về kiến tr
 - Mô hình 'looped' là bộ dự đoán đa token nhanh: đổi số vòng lặp để vòng nông làm nháp, vòng sâu kiểm tra (self-speculative decoding) mà không thêm tham số. [[2026-11-28_radar_Looped_Models_are_Fast_Multi-T|nguồn]]
 - FlyingStart: khởi động ấm học được giữa các token cho giải mã điểm bất động ở mô hình recurrent-depth — hiện mỗi token bắt đầu từ nhiễu và trả trọn chi phí hội tụ. [[2026-11-28_radar_FlyingStart_Learned_Cross-Toke|nguồn]]
 - Học từ đệ quy: mô hình ngôn ngữ looped nội hoá 'sở thích' của độ sâu lặp lớn hơn vào khối dùng chung. [[2026-11-27_radar_Learning_from_Recurrence_Inter|nguồn]]
-- Z.ai ra [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|GLM-5.4]], hướng tới lập trình tổng quát với 'loop transformer' đầu tiên của hãng (1.099 điểm HN). [[2026-11-24_radar_GLM-54_Toward_generalized_codi|nguồn]]
+- [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|Z.ai]] ra [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|GLM-5.4]], hướng tới lập trình tổng quát với 'loop [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]]' đầu tiên của hãng (1.099 điểm HN). [[2026-11-24_radar_GLM-54_Toward_generalized_codi|nguồn]]
 - Inkling 2 Mini: [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] chạy được trên laptop, kiến trúc looped transformer — chạy các lớp giữa 3 lần cho mỗi token để suy luận nhiều hơn với ít token hơn; có trên Tinker và Hugging Face. [[2026-11-21_radar_Inkling_2_Mini|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về mô hình lặp lớp: bộ nhớ, kiến trúc và hậu huấn luyện.
 
-- DLA: nén bộ nhớ KV của mô hình ngôn ngữ lặp lớp (looped) bằng cách lưu trung bình đầy đủ giữa các vòng và nén phần chênh [[2026-12-03_radar_DLA_Decomposed_Latent_Attentio|nguồn]]
+- [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|DLA]]: nén bộ nhớ KV của mô hình ngôn ngữ lặp lớp (looped) bằng cách lưu trung bình đầy đủ giữa các vòng và nén phần chênh [[2026-12-03_radar_DLA_Decomposed_Latent_Attentio|nguồn]]
 - Recurloop [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|Transformer]]: chồng chập tính toán theo cả chiều sâu lẫn chiều token, tái dùng trọng số để tăng hiệu quả ở số tham số cố định [[2026-12-03_radar_Recurloop_Transformer_Superpos|nguồn]]
 - [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|Fine-tune]] theo phần thưởng cho mô hình lặp lớp (Looped-DiT, Ouro...): huấn luyện ở độ sâu nông vẫn cải thiện tính toán sâu khi triển khai [[2026-12-03_radar_Shallow_Training_Deep_Gains_Sc|nguồn]]
 

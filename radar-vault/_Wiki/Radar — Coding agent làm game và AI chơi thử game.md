@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["phát triển game", "playtest", "coding agent", "world model dạng code"]
-updated: 2026-12-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- phát triển game
+- playtest
+- coding agent
+- world model dạng code
+updated: '2026-12-04'
 status: draft
 source_count: 4
 ---
@@ -25,3 +33,6 @@ source_count: 4
 - [[2026-11-27_radar_Playfulness_as_Feedback_for_Ag|Playfulness as Feedback for Agentic Game Development]] · [link](https://arxiv.org/abs/2611.33457) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Off-the-Shelf_Autonomous_Agent|Off-the-Shelf Autonomous Agents for Game Playtesting]] · [link](https://arxiv.org/abs/2611.31570) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_3D_GameDev_Arena_Benchmarking_|3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games]] · [link](https://arxiv.org/abs/2611.24073) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Kinh tế học và Kỹ thuật Sinh Mã nguồn với AI Agent]]

@@ -23,7 +23,7 @@ updated: '2026-08-19'
 - VectorizationLLM - trợ lý AI chuyên biệt dựa trên mô hình nguồn mở của Google để hỗ trợ sinh viên học lập trình vectơ hóa và phân tích Fourier trong MATLAB.
 - Xây dựng các mô hình nền móng quan sát Trái Đất (Earth Observation Foundation Models) có khả năng mở rộng và đáng tin cậy.
 - Dự báo sự bùng phát của tảo độc Pseudo-nitzschia dọc bờ biển Bồ Đào Nha bằng học máy dựa trên dữ liệu vệ tinh.
-- Khung PARA-PV kết hợp [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] móng chuỗi thời gian Chronos và cơ chế hiệu chỉnh vật lý để dự báo công suất điện mặt trời (PV).
+- Khung PARA-PV kết hợp [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] móng [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]] Chronos và cơ chế hiệu chỉnh vật lý để dự báo công suất điện mặt trời (PV).
 - INTENT - khung mạng LSTM dự đoán ý định chuyển hướng của phương tiện tại các giao lộ trước 2 giây với độ chính xác 99,71%.
 
 ## Chi tiết

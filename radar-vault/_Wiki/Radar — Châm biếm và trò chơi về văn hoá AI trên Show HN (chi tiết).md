@@ -18,8 +18,8 @@ updated: 2026-12-03
 
 Ba dự án Show HN lấy chính văn hoá AI làm đề tài.
 
-- Worker 755 (Show HN): game trình duyệt nơi người chơi đóng vai [[Radar — Châm biếm và trò chơi về văn hoá AI trên Show HN|subagent]] của một LLM thật (Claude, GPT, Gemini, DeepSeek, GLM, Kimi) làm orchestrator. [[2026-11-23_radar_Show_HN_I_built_a_game_where_y|nguồn]]
-- Physics Breakthrough Simulator: trò châm biếm 'nói yes 2.000 lần với trợ lý AI là có đột phá vật lý', có thanh đo nợ ngủ và 'psychosis' — chế giễu ảo tưởng khám phá nhờ AI. [[2026-11-29_radar_Physics_Breakthrough_Simulator|nguồn]]
+- Worker 755 (Show HN): game trình duyệt nơi người chơi đóng vai [[Radar — Châm biếm và trò chơi về văn hoá AI trên Show HN|subagent]] của một LLM thật (Claude, GPT, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|DeepSeek]], GLM, Kimi) làm orchestrator. [[2026-11-23_radar_Show_HN_I_built_a_game_where_y|nguồn]]
+- Physics Breakthrough Simulator: trò [[Radar — Châm biếm và trò chơi về văn hoá AI trên Show HN|châm biếm]] 'nói yes 2.000 lần với trợ lý AI là có đột phá vật lý', có thanh đo nợ ngủ và 'psychosis' — chế giễu ảo tưởng khám phá nhờ AI. [[2026-11-29_radar_Physics_Breakthrough_Simulator|nguồn]]
 - Fakemetrics.com (Show HN): tạo số liệu 'build in public' giả như thật — châm biếm trào lưu khoe doanh thu app vibe-coded; tác giả làm để thử Claude Opus dựng UI giống hệt từng pixel. [[2026-11-21_radar_Show_HN_Fakemetricscom_build_i|nguồn]]
 
 ## Nguồn (3)

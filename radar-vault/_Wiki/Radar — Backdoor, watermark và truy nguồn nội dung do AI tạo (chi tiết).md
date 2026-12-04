@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-9 bài arXiv về cấy và gỡ [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|backdoor]], watermark và phát hiện nội dung giả.
+9 bài arXiv về cấy và gỡ [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|backdoor]], [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|watermark]] và phát hiện nội dung giả.
 
 - TrojanMaxxing: cấy backdoor vào mô hình thị giác–ngôn ngữ chỉ một lần bằng 'lập trình trong không gian trọng số'. [[2026-11-30_radar_TrojanMaxxing_One-shotting_VLM|nguồn]]
 - SOLO: watermark LLM giữ trung thành mẫu và phát hiện được khi ứng dụng lấy nhiều mẫu cho một prompt — cấu hình watermark không méo đang triển khai làm các câu trả lời bị ghép nối. [[2026-11-28_radar_SOLO_Towards_Sample-Faithful_a|nguồn]]

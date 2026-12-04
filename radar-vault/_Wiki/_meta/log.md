@@ -6142,3 +6142,38 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1276 gray
 
 ## [2026-12-04] repair | 4 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-04] radar | 13 note
+→ mode=llm · 0 cập nhật · 0 archived · hàng đợi: 58 tin (58 vào chủ đề, 0 bỏ sót) · còn chờ 0
+
+## [2026-12-04] evolve | Radar — Thị trường, Tài chính và Địa chính trị Ngành AI
+→ nối Radar — Đầu tư, Nhân sự & Xu hướng thị trường Công nghệ-AI, Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t
+
+## [2026-12-04] evolve | Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent
+→ nối Radar — Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai, Radar — Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai (chi tiết), Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent
+
+## [2026-12-04] evolve | Radar — Kinh tế học và Kỹ thuật Sinh Mã nguồn với AI Agent
+→ nối Radar — Coding agent làm game và AI chơi thử game, Radar — AI Agent Nghiên cứu Khoa học và Quản trị Tri thức, Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn
+
+## [2026-12-04] evolve | Radar — Ứng dụng AI trong Y tế và Sức khỏe Tâm thần
+→ nối Radar — Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học, Radar — Ứng dụng AI trong Y tế, Sinh học và Chẩn đoán Bệnh lý (chi tiết), Radar — Ứng dụng AI trong Y tế, Sinh học và Chẩn đoán Bệnh lý
+
+## [2026-12-04] evolve | Radar — AI Agent Nghiên cứu Khoa học và Quản trị Tri thức
+→ nối Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị, Radar — Lý thuyết An toàn AI, Triết học Quản trị và Bảo vệ Dữ liệu
+
+## [2026-12-04] evolve | Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt
+→ nối Radar — Chuẩn hóa Bộ Đánh giá (Benchmark) cho AI Agent và Mô hình Chuyên biệt, Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp (chi tiết), Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp
+
+## [2026-12-04] evolve | Radar — Tự động hóa Thiết kế Kỹ thuật, Đô thị và Hàng không
+→ nối Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics, Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in
+
+## [2026-12-04] evolve | Radar — Lý thuyết An toàn AI, Triết học Quản trị và Bảo vệ Dữ liệu
+→ nối An toàn AI
+
+## [2026-12-04] evolve | Radar — Học máy Nâng cao, Học Tăng cường và Điều độ Hệ thống
+→ nối Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining, Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning), Radar — Học Tăng cường Thuận-Nghịch & Phân bổ Tài nguyên
+
+## [2026-12-04] link | 421 link / 304 trang
+→ cascade T0/T1 · 1387 gray
+
+## [2026-12-04] repair | 2 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

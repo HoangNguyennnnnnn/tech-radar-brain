@@ -28,7 +28,7 @@ updated: '2026-12-04'
 - Kỹ thuật mang từ mô hình tự hồi quy sang phải làm lại: [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn|chưng cất]] forward-KL có hai thất bại phản trực giác [[2026-11-27_radar_Rethinking_Knowledge_Distillat|nguồn]]; lượng tử hoá cần nhận biết 'cam kết' token [[2026-12-01_radar_CommitQuant_Commitment-Aware_Q|nguồn]].
 - Đa phương thức: dẫn giải mã bằng bằng chứng thị giác [[2026-11-27_radar_Look_Before_You_Commit_Visual-|nguồn]].
 - Hạ tầng: chuyển mô hình lai tích chập–attention sang khuếch tán (DiCALM) [[2026-11-27_radar_DiCALM_Converting_Autoregressi|nguồn]]; Open CDLM chuẩn hoá [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|đánh giá mô hình]] khuếch tán liên tục [[2026-11-24_radar_Open_CDLM_A_Benchmark_and_Libr|nguồn]].
-- Chưng cất kiến thức từ mô hình tự hồi quy sang mô hình ngôn ngữ khuếch tán [[2026-12-03_radar_Distilling_Language_Knowledge_|nguồn]]; với mô hình thứ tự bất kỳ, xác suất của một chuỗi phụ thuộc nhiều vào thứ tự giải mã [[2026-12-03_radar_Order-Marginalized_Scoring_for|nguồn]].
+- [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn|Chưng cất]] kiến thức từ mô hình tự hồi quy sang mô hình ngôn ngữ khuếch tán [[2026-12-03_radar_Distilling_Language_Knowledge_|nguồn]]; với mô hình thứ tự bất kỳ, xác suất của một chuỗi phụ thuộc nhiều vào thứ tự giải mã [[2026-12-03_radar_Order-Marginalized_Scoring_for|nguồn]].
 
 ## Chi tiết
 

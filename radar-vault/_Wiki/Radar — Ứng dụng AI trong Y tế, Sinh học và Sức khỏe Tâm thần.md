@@ -20,7 +20,7 @@ updated: '2026-12-04'
 ## Điểm chính
 
 - Mô hình MAE-3D (3D Masked Autoencoders) vượt trội hơn các mô hình 2D trong việc học biểu diễn tế bào đa phương thức từ kính hiển vi huỳnh quang.
-- Hệ thống ATRIA sử dụng các tác nhân AI lặp (iterative agents) để tự động tạo báo cáo [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|điện tâm đồ]] (ECG) có thể truy xuất nguồn gốc lâm sàng.
+- Hệ thống ATRIA sử dụng các tác nhân AI lặp (iterative agents) để tự động tạo báo cáo [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|điện tâm đồ]] ([[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|ECG]]) có thể truy xuất nguồn gốc lâm sàng.
 - ReXTrust (phương pháp hộp trắng) đạt AUC cao nhất (lên tới 93,0) trong việc phát hiện ảo giác của mô hình thị giác - ngôn ngữ (VLM) trong nội soi tiêu hóa.
 - RaDaR là mô hình ngôn ngữ lập luận chuyên biệt (32B) giúp tăng độ chính xác chẩn đoán bệnh hiếm gặp của bác sĩ thêm 21,44%.
 - SurfBind ứng dụng Transformer để dự đoán epitope dựa trên bề mặt phân tử 3D, cải thiện khả năng nhận diện kháng nguyên - kháng thể.

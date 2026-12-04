@@ -39,13 +39,13 @@ updated: 2026-12-03
 - CLI Agent Orchestrator (AWS Labs) điều phối nhiều CLI coding agent chuyên biệt (Claude Code, Codex, Kiro) chạy song song/tuần tự trong các phiên tmux độc lập.
 - AgentScope 2.0 bổ sung tính năng quản lý giọng nói, giao tiếp WebRTC thời gian thực, quy trình vận hành chuẩn (SOP) và phân công nhóm (TeamPipeline).
 - Xu hướng phần mềm quản lý Agent để bàn (Desktop [[Radar — Công cụ quản lý và Môi trường làm việc cho AI Agent|Agent Workspace]]) bùng nổ với các dự án mã nguồn mở như [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop|Orkas]], OpenMausBot, Kiro Crew, OpenBot.
-- HarnessRouter xây dựng lớp hạ tầng giao tiếp chuẩn hóa (Unified [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Protocol - UHP) giúp chuyển đổi giữa 30 loại harness như Codex, Claude Code, Hermes.
+- HarnessRouter xây dựng lớp hạ tầng giao tiếp chuẩn hóa (Unified [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Protocol - UHP) giúp chuyển đổi giữa 30 loại [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] như Codex, Claude Code, Hermes.
 - Extension `pi-subagents` cho phép chia nhỏ và ủy quyền công việc cho các agent con (subagent) thực hiện kiểm thử, đánh giá mã và tìm kiếm thông tin.
 - Phát triển mạnh mẽ các khung tác vụ (framework) và công cụ cho phép nhiều [[AI Agent]] phối hợp thực thi nhiệm vụ phức tạp.
 - AWS Labs ra mắt CLI Agent Orchestrator (CAO) quản lý agent trên các phiên tmux cô lập.
 - AgentScope 2.0 cập nhật tính năng quản lý/nhân bản giọng nói qua WebRTC và quy trình thao tác chuẩn (SOP).
 - mini-swe-agent v2 đạt mức điểm >74% trên SWE-bench verified chỉ với 100 dòng mã Python cốt lõi.
-- Xuất hiện các ứng dụng desktop cho phép quản lý đội ngũ agent chạy cục bộ như Orkas, OpenMausBot và Kiro Crew.
+- Xuất hiện các ứng dụng desktop cho phép quản lý đội ngũ agent chạy cục bộ như [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop|Orkas]], OpenMausBot và Kiro Crew.
 - Tiện ích [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|pi-subagents]] bổ sung khả năng phân quyền ủy thác tác vụ phụ ([[Radar — Châm biếm và trò chơi về văn hoá AI trên Show HN|subagent]]) cho Pi CLI.
 
 ## Chi tiết

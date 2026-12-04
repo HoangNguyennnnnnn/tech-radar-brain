@@ -30,7 +30,7 @@ updated: 2026-12-04
 - Ngữ cảnh như một trục scaling: nhiều thất bại do ngữ cảnh lệch trạng thái nhiệm vụ [[2026-11-28_radar_Context_Scaling_A_New_Frontier|nguồn]]; cho mô hình tự quyết nén gì qua context API [[2026-11-28_radar_Letting_Models_Manage_Their_Ow|nguồn]].
 - Học từ kinh nghiệm: bộ nhớ thủ tục meta-learning [[2026-11-28_radar_MetaDecomp_Adaptive_Task_Decom|nguồn]], bộ nhớ hai cực thành công/thất bại [[2026-11-27_radar_Failure_Broadens_Success_Sharp|nguồn]], đo test-time learning thực sự đổi gì [[2026-12-01_radar_FINDER_Studying_and_Repairing_|nguồn]].
 - Đánh giá: nhiễu giữa nhiều mục tiêu (MINTEval) [[2026-11-21_radar_MINTEval_Evaluating_Memory_und|nguồn]]; ký ức lưu trong tham số bền và phai ra sao [[2026-11-21_radar_Some_Memories_Must_Fade_Persis|nguồn]].
-- Bộ nhớ có cấu trúc, [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]] cho agent hội thoại dài hạn (Schema-Mem) [[2026-12-03_radar_Schema-Mem_Structured_and_Evol|nguồn]]; agent tự tiến hoá bộ luật trong ngữ cảnh từ các lần chạy trước (RACE) [[2026-12-03_radar_RACE_Rule-evolving_Agentic_Con|nguồn]].
+- Bộ nhớ có cấu trúc, [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]] cho agent hội thoại dài hạn (Schema-Mem) [[2026-12-03_radar_Schema-Mem_Structured_and_Evol|nguồn]]; agent [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]] bộ luật trong ngữ cảnh từ các lần chạy trước (RACE) [[2026-12-03_radar_RACE_Rule-evolving_Agentic_Con|nguồn]].
 
 ## Chi tiết
 

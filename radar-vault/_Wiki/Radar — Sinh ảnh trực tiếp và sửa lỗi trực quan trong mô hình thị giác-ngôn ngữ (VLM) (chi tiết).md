@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Sinh ảnh trực tiếp và sửa lỗi trực quan trong mô hình thị giác-ngôn ngữ (VLM)|Beers]] (Bài 11):** Đóng góp kiến trúc UMM (Unified Multimodal Model) tích hợp toàn bộ các tác vụ hiểu, sinh và chỉnh sửa ảnh vào một luồng tính toán duy nhất. Bằng cách thêm Nút thắt chiều (Dimension Bottleneck) vào đường dẫn residual chi tiết và 3 khối Transformer ở đầu dự đoán pixel, Beers cho phép VLM chuyển đổi mượt mà từ hiểu sang sinh ảnh zero-shot đa lượt.
+- **[[Radar — Sinh ảnh trực tiếp và sửa lỗi trực quan trong mô hình thị giác-ngôn ngữ (VLM)|Beers]] (Bài 11):** Đóng góp kiến trúc UMM ([[Radar — Sinh ảnh trực tiếp và sửa lỗi trực quan trong mô hình thị giác-ngôn ngữ (VLM)|Unified Multimodal Model]]) tích hợp toàn bộ các tác vụ hiểu, sinh và chỉnh sửa ảnh vào một luồng tính toán duy nhất. Bằng cách thêm Nút thắt chiều (Dimension Bottleneck) vào đường dẫn residual chi tiết và 3 khối Transformer ở đầu dự đoán pixel, Beers cho phép VLM chuyển đổi mượt mà từ hiểu sang sinh ảnh zero-shot đa lượt.
 - **Write-Time Verification (Bài 21):** Giải quyết vấn đề sai lầm ban đầu trong quá trình giải mã VLM bị suy diễn thành tiền đề sai cho các câu tiếp theo. Kỹ thuật này đặt một bộ giám sát trực tuyến để đánh giá câu chữ đang hình thành, kết hợp bộ kiểm tra bên ngoài với phân phối xác xuất bước cam kết (commit-step distribution) để cập nhật trạng thái trước khi văn bản phụ thuộc được tạo ra, áp dụng thành công trên 9 mô hình VLM kích thước từ 7B đến 32B.
 
 ---

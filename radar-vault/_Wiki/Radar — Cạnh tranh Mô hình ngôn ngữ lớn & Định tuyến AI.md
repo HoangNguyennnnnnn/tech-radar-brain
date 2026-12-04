@@ -28,13 +28,13 @@ updated: 2026-09-19
 ## Điểm chính
 
 - Mô hình [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI|Kimi K3]] của Moonshot AI đạt hiệu năng cạnh tranh với [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Fable 5]], mở ra xu hướng định tuyến mô hình (Routing) giúp giảm 50 lần chi phí.
-- Mỹ đe dọa trừng phạt các mô hình AI nguồn mở của [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] (như Kimi K3) vì cáo buộc đánh cắp sở hữu trí tuệ.
+- Mỹ đe dọa trừng phạt các [[Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ|mô hình AI nguồn mở]] của [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] (như Kimi K3) vì cáo buộc đánh cắp sở hữu trí tuệ.
 - Google ra mắt loạt mô hình Gemini mới (3.6 Flash, 3.5 Flash-Lite, 3.5 Flash Cyber) tối ưu cho [[AI Agent]], nhưng chưa có bản Pro.
 - poolside ra mắt Laguna S 2.1 (118B [[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)|MoE]]) tối ưu cho tác vụ lập trình dài hạn.
 - Moonshot AI (Trung Quốc) ra mắt mô hình mã nguồn mở [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI|Kimi K3]] đạt hiệu suất tiệm cận các mô hình thương mại hàng đầu của Mỹ.
 - GPT-5.6 Sol của OpenAI giải quyết bài toán tối ưu hóa lồi (convex optimization) tồn tại suốt 30 năm chỉ bằng một prompt.
 - [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|Claude Fable 5]] thể hiện sức mạnh vượt trội trên bài toán tối ưu hóa NP-hard (KIRO) so với GPT-5.6 Sol.
-- Sự trỗi dậy của AI Trung Quốc khiến phố Wall lo ngại, kéo chỉ số Nasdaq giảm 1% và gây bán tháo cổ phiếu chip như [[NVIDIA]].
+- Sự trỗi dậy của AI [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] khiến phố Wall lo ngại, kéo chỉ số Nasdaq giảm 1% và gây bán tháo cổ phiếu chip như [[NVIDIA]].
 - Chủ tịch Trung Quốc Tập Cận Bình kêu gọi xây dựng hệ thống ứng phó khẩn cấp và giám sát công nghệ để đảm bảo AI luôn nằm trong tầm kiểm soát của con người.
 - Moonshot AI ra mắt mô hình mã nguồn mở Kimi K3, đạt hiệu suất tiệm cận các mô hình thương mại hàng đầu như [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|Claude Fable 5]] và [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|GPT-5.6]] Sol.
 - Cựu đặc sứ AI của chính quyền Trump, David Sacks, chỉ trích Mỹ đang tự kìm hãm sự phát triển công nghệ trong nước bằng các quy định phức tạp.

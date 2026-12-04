@@ -25,7 +25,7 @@ updated: '2026-12-04'
 - **Rủi ro "Overthinking" & "Looping":** Mô hình suy luận quá mức gây lãng phí tài nguyên và sai lệch kết quả. · 🗓 2026-12-04
 - **Sự không nhất quán:** Các mô hình thường đưa ra câu trả lời khác nhau dựa trên cách đặt câu hỏi (framing) hoặc vai trò (role) được gán. · 🗓 2026-12-04
 - **Đánh giá sai lệch:** Các benchmark hiện tại dễ bị "đánh lừa" bởi các mô hình đưa ra kết quả đúng nhờ may mắn hoặc do lỗi của trình đánh giá (evaluator). · 🗓 2026-12-04
-- **Khó khăn trong việc "quên" ([[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|unlearning]]):** Việc xóa bỏ thông tin nhạy cảm khỏi mô hình vẫn chưa triệt để. · 🗓 2026-12-04
+- **Khó khăn trong việc "[[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]]" ([[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|unlearning]]):** Việc xóa bỏ thông tin nhạy cảm khỏi mô hình vẫn chưa triệt để. · 🗓 2026-12-04
 
 ## Điểm chính
 

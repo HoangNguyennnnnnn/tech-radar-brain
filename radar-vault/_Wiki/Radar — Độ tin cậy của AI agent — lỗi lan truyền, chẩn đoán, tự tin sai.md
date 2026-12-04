@@ -37,7 +37,7 @@ updated: '2026-12-04'
 
 - Lỗi lan và tích tụ: nội dung lỗi trong ngữ cảnh [[2026-12-01_radar_The_Cost_of_Failure_Quantifyin|nguồn]], phán đoán trung gian thiếu [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] [[2026-11-21_radar_LProp_Propagating_Latent_Uncer|nguồn]], phục hồi hỏng [[2026-11-27_radar_Agent_Recovery_Gone_Wrong_Meas|nguồn]], 'Agent Meltdowns' [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|nguồn]].
 - Chẩn đoán vì sao agent thất bại: ProbeAgent [[2026-11-24_radar_ProbeAgent_Principled_Diagnosi|nguồn]], Fine-MFA cho agent đa phương thức [[2026-12-01_radar_Fine-MFA_Towards_Fine-grained_|nguồn]], quy lỗi VLM trong môi trường 2D [[2026-11-27_radar_Attributing_Agentic_Failure_in|nguồn]], Taxi giám sát hàng triệu bước [[2026-11-27_radar_Taxi_Analyzing_Agents_at_Real_|nguồn]].
-- Định lượng bất định và từ chối đúng lúc: hợp nhất bằng chứng Bayes [[2026-12-01_radar_Bayesian_Evidence_Fusion_for_U|nguồn]], điểm tin cậy cho tự động hoá có cổng [[2026-11-27_radar_Confidence_scores_for_gated_au|nguồn]], LLM vốn biết mức tin cậy khi phân loại [[2026-11-21_radar_LLMs_Are_Already_Confidence-Aw|nguồn]], RL dạy từ chối [[2026-11-21_radar_Cross-Question_Reliable_Reinfo|nguồn]].
+- Định lượng [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] và từ chối đúng lúc: hợp nhất bằng chứng Bayes [[2026-12-01_radar_Bayesian_Evidence_Fusion_for_U|nguồn]], điểm tin cậy cho [[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá|tự động hoá]] có cổng [[2026-11-27_radar_Confidence_scores_for_gated_au|nguồn]], LLM vốn biết mức tin cậy khi phân loại [[2026-11-21_radar_LLMs_Are_Already_Confidence-Aw|nguồn]], RL dạy từ chối [[2026-11-21_radar_Cross-Question_Reliable_Reinfo|nguồn]].
 - Trình mô phỏng do LLM viết tái hiện đúng lịch sử vẫn có thể sai khi hỏi 'what-if' [[2026-11-27_radar_Reproducing_History_Is_Not_Eno|nguồn]].
 - ReAgent: vòng tự sửa (bộ luật tìm lỗi, thầy sửa có kiểm chứng, QLoRA, cổng duyệt) hạ hội thoại có lỗi bịa từ 95% xuống 10%, việc xong từ 14,5% lên 51,5%; huấn luyện thêm đạt 60%, ngang GPT-4.1 (61,5%) với chi phí chưa tới 1/3 [[2026-12-03_radar_ReAgent_Closed-Loop_Self-Heali|nguồn]].
 - Báo cáo giả từ trình kiểm chứng làm mô hình bỏ chứng minh đúng [[2026-12-03_radar_Language_Models_Under_False_Le|nguồn]]; tài liệu công cụ thiếu làm hiệu năng tụt theo đúng phần thông tin bị thiếu [[2026-12-03_radar_On_Tool_Use_and_Selection_Unde|nguồn]].
@@ -67,4 +67,5 @@ updated: '2026-12-04'
 - [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents]] · [link](https://arxiv.org/abs/2605.19149) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]

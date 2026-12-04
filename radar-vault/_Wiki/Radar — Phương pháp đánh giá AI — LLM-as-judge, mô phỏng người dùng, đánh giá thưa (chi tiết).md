@@ -16,11 +16,11 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-Tin và nghiên cứu về cách đánh giá mô hình và agent cho đáng tin.
+Tin và nghiên cứu về cách [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|đánh giá mô hình]] và agent cho đáng tin.
 
 - [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|Mô phỏng người dùng]] tin cậy cho workflow nhiều bước: bộ mô phỏng LLM hay trôi khỏi mục tiêu hoặc không thử hết lựa chọn, khiến lỗi bị quy sai cho trợ lý được đánh giá. [[2026-11-28_radar_Reliable_User_Simulation_in_Co|nguồn]]
 - E2SIM: mô phỏng dài hạn hành vi đời thường của người dùng với trạng thái tiến hoá (mục tiêu, sở thích, hoạt động thay đổi theo thời gian). [[2026-11-27_radar_E2SIM_Long-Horizon_Simulation_|nguồn]]
-- COGENT: kiến trúc nhận thức mô-đun cho mô phỏng người dùng bằng agent — tái hiện cách người cảm nhận, suy luận, hành động thay vì chỉ hoàn thành tác vụ. [[2026-11-27_radar_COGENT_A_Modular_Cognitive_Arc|nguồn]]
+- COGENT: kiến trúc nhận thức mô-đun cho [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|mô phỏng người dùng]] bằng agent — tái hiện cách người cảm nhận, suy luận, hành động thay vì chỉ hoàn thành tác vụ. [[2026-11-27_radar_COGENT_A_Modular_Cognitive_Arc|nguồn]]
 - Đánh giá agent khi không có đáp án chuẩn: góc nhìn tỉ lệ null, cho agent code/khoa học được giao làm end-to-end. [[2026-11-27_radar_Agent_Evaluation_Without_Groun|nguồn]]
 - 'Giám khảo thừa hưởng prompt của bạn': thiên lệch nhãn trong các ví dụ mẫu của LLM-as-judge có hướng, không đối xứng. [[2026-11-24_radar_Your_Judge_Inherits_Your_Promp|nguồn]]
 - Đánh giá LLM bền với giám khảo 'xấu có giới hạn': ước lượng hợp lý cực đại có ràng buộc để hoà nhãn người đắt nhưng tin cậy với nhãn LLM-judge rẻ nhưng nhiễu. [[2026-11-21_radar_Robust_LLM_Evaluation_with_Bou|nguồn]]

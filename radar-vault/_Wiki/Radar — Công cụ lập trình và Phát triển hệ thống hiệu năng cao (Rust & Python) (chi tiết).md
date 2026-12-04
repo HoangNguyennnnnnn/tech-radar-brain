@@ -23,7 +23,7 @@ updated: '2026-08-08'
   - **Oxc (Bài 59)**: Bộ công cụ biên dịch (Oxidation Compiler) viết bằng Rust cho JS/TS, bao gồm trình phân tích cú pháp (Parser), linter (Oxlint) và minifier, giúp tăng tốc độ đáng kể cho các công cụ phát triển web thế hệ mới.
   - **Tile Language (Bài 46)**: Ngôn ngữ đặc tả miền (DSL) dựa trên TVM giúp đơn giản hóa việc viết các nhân tính toán (kernels) hiệu năng cao cho GPU/CPU (như FlashAttention, GEMM).
   - **Zed (Bài 39)**: Trình biên tập mã nguồn siêu nhanh, hỗ trợ làm việc nhóm thời gian thực (multiplayer), được phát triển bởi những người tạo ra Atom và Tree-sitter.
-  - **Topcoat (Bài 51)**: Khung phát triển web full-stack bằng Rust, hỗ trợ render phía máy chủ (SSR) kết hợp phản ứng phía máy khách (client reactivity) mà không cần sinh mã JS phức tạp hay bundle WASM.
+  - **Topcoat (Bài 51)**: Khung phát triển web full-stack bằng Rust, hỗ trợ render phía máy chủ (SSR) kết hợp phản ứng phía máy khách (client reactivity) mà không cần sinh mã JS phức tạp hay bundle [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|WASM]].
   - **rustup (Bài 14)**: Trình cài đặt và quản lý chuỗi công cụ (toolchain) chính thức của [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] Rust.
 
 ## Nguồn (7)

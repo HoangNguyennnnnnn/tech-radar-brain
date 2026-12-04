@@ -34,7 +34,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **Desktop CC GUI**: Cung cấp giao diện đồ họa trực quan thay thế cho dòng lệnh terminal truyền thống, hiển thị trực quan các bước suy nghĩ (thinking traces) và lượt gọi công cụ (tool calls).
 - **OpenClaude** (1): CLI mã nguồn mở cho coding agent, chạy trên nhiều mô hình (OpenAI-compatible, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], GitHub Models, Ollama), quy trình terminal-first với bash, file, grep, glob, MCP và tiện ích [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]].
 - **[[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ|MaxKB]]** (4): Nền tảng mã nguồn mở cho agent doanh nghiệp, tích hợp RAG pipeline, workflow mạnh mẽ, sử dụng công cụ MCP, hỗ trợ đa mô hình (private/public) và đa phương thức.
-- **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cindy]]** (15): [[AI Agent]] mã nguồn mở chạy cục bộ, kết hợp nhiều harness (Claude Code, Codex), mô hình và công cụ để điều khiển trình duyệt, máy tính và điện thoại.
+- **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cindy]]** (15): [[AI Agent]] mã nguồn mở chạy cục bộ, kết hợp nhiều [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] (Claude Code, Codex), mô hình và công cụ để điều khiển trình duyệt, máy tính và điện thoại.
 - **oh-my-claudecode** (18): Điều phối đa agent cho Claude Code và OpenAI Codex CLI, phiên bản nhẹ là `gajae-code` với đường dẫn tích hợp dựa trên SDK.
 - **CrewAI** (32): Framework Python cho phép các [[AI Agent]] cộng tác hiệu quả thông qua cấu trúc "Crews" và "Flows".
 - **HarnessRouter** (17): Giao diện thống nhất cho nhiều loại harness AI, hỗ trợ chuyển đổi giữa các mô hình và tối ưu hóa chi phí/độ trễ.
@@ -105,7 +105,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 ### Tài nguyên và Phân tích
 - **awesome-ai-agents** (29): Tổng hợp hơn 300 tài nguyên về [[AI Agent]].
 - **Hyperresearch** (56): Biến Claude Code thành [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] sâu, tổng hợp thông tin vào wiki.
-- **System Prompts Leaks** (55): Thu thập các prompt hệ thống bị rò rỉ.
+- **[[Radar — Tài liệu, Học tập & Cơ hội Nghề nghiệp (Educational Resources, System Design &|System Prompts Leaks]]** (55): Thu thập các prompt hệ thống bị rò rỉ.
 - **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]]** (34): Phân tích việc sử dụng [[Radar — Niềm tin vào mô hình AI và tác hại trong đời sống|trợ lý AI]] để đưa ra đề xuất cải thiện.
 - **Dictionary of [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]]** (32): Giải thích thuật ngữ chuyên ngành [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]].
 

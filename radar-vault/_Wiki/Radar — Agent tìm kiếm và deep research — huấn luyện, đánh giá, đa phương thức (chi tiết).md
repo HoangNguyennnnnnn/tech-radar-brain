@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 4 bài arXiv về [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|agent tìm kiếm]] và deep research.
 
-- VGR-Searcher: tăng suy luận dựa trên hình ảnh cho agent tìm kiếm đa phương thức, vì nhiều câu hỏi trong dữ liệu huấn luyện hiện có gần như không cần suy luận hình ảnh sau khi nhận ra thực thể. [[2026-12-01_radar_VGR-Searcher_Enhancing_Visuall|nguồn]]
+- VGR-Searcher: tăng suy luận dựa trên hình ảnh cho [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|agent tìm kiếm]] đa phương thức, vì nhiều câu hỏi trong dữ liệu huấn luyện hiện có gần như không cần suy luận hình ảnh sau khi nhận ra thực thể. [[2026-12-01_radar_VGR-Searcher_Enhancing_Visuall|nguồn]]
 - Lặp lại có đăng ký trước phương pháp TreeOPSD trên Qwen3-4B: huấn luyện agent tìm kiếm trên HotpotQA, đo chuyển giao sang BrowseComp-Plus; exact-match hơn đối chứng TreePO khoảng +3,76 điểm. [[2026-12-01_radar_A_Preregistered_Replication_of|nguồn]]
 - DRBench Pro: benchmark lấy tri thức làm trung tâm cho agent deep research chuyên nghiệp — đo báo cáo bao phủ hướng nghiên cứu nào và sâu tới đâu. [[2026-11-28_radar_DRBench_Pro_A_Knowledge-Centri|nguồn]]
 - Gán tín dụng dựa trên bằng chứng cho mô hình ngôn ngữ có tìm kiếm — thưởng theo đáp án cuối chia đều công cho mọi lượt tìm, bất kể lượt nào thật sự giúp. [[2026-11-21_radar_Evidence-Based_Credit_Assignme|nguồn]]

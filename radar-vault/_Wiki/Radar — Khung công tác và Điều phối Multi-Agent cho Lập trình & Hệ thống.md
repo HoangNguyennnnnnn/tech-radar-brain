@@ -32,7 +32,7 @@ updated: 2026-12-03
 - Xu hướng tối giản hóa agent lập trình như mini-swe-agent (chỉ ~100 dòng Python) nhưng đạt hiệu suất >74% trên SWE-bench verified.
 - Tự động hóa quy trình làm việc bằng cách ghi lại thao tác màn hình của con người và chuyển đổi thành Skill/Automation cho AI (Skill Recorder).
 - Khung chuẩn hóa HarnessRouter đề xuất chuẩn giao thức Unified [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Protocol (UHP) để chuyển đổi linh hoạt giữa 30 nền tảng agent.
-- Giao thức Unified Harness Protocol (UHP) và công cụ HarnessRouter giúp hợp nhất các agent backend như Codex, Claude Code, Hermes qua một API duy nhất.
+- Giao thức Unified [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Protocol (UHP) và công cụ HarnessRouter giúp hợp nhất các agent backend như Codex, Claude Code, Hermes qua một API duy nhất.
 - Sự bùng nổ của các môi trường làm việc đa agent (Multi-agent workspace) cho phép phân công công việc giữa Chỉ huy (Commander) và các Agent chuyên trách.
 - Runtime chuyên biệt như [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|Herdr]] giúp duy trì phiên làm việc của agent dưới dạng server chạy ngầm, không bị gián đoạn khi ngắt kết nối SSH hay đóng ứng dụng.
 - Trí nhớ dùng chung giữa các agent được giải quyết thông qua sổ nhật ký chung (logbook) lưu dưới dạng file [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] ([[Radar — AI Cục bộ, Thực thi An toàn và Bộ nhớ Agent|Obsidian Second Brain]] Crew).

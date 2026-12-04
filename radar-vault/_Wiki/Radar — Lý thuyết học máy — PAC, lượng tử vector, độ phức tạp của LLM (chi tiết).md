@@ -21,7 +21,7 @@ updated: 2026-12-04
 - Bảo đảm thống kê cho việc học tham số của mạch xác suất (probabilistic circuits). [[2026-12-01_radar_Statistical_Guarantees_for_Pro|nguồn]]
 - Bộ ước lượng một-bit qua biến đổi [[Radar — Lý thuyết học máy — PAC, lượng tử vector, độ phức tạp của LLM|Johnson–Lindenstrauss]] nhanh cân bằng, dùng để nén vector cho CSDL vector và phát hiện gần trùng. [[2026-12-01_radar_One-Bit_Estimators_via_the_Bal|nguồn]]
 - PAC học cách lấy mẫu: khía cạnh tính toán của sinh ngôn ngữ trong mô hình 'generation in the limit' của Kleinberg–Mullainathan. [[2026-11-28_radar_PAC_Learning_to_Sample_On_Comp|nguồn]]
-- Product Quantization gần tối ưu có chứng minh trong mô hình Zador mở rộng: SVD là phép quay tiền xử lý tối ưu. [[2026-11-27_radar_Provably_Near-Optimal_PQ_in_th|nguồn]]
+- [[Radar — Lý thuyết học máy — PAC, lượng tử vector, độ phức tạp của LLM|Product Quantization]] gần tối ưu có chứng minh trong mô hình Zador mở rộng: SVD là phép quay tiền xử lý tối ưu. [[2026-11-27_radar_Provably_Near-Optimal_PQ_in_th|nguồn]]
 - Phân cấp chứng chỉ rủi ro cho dự đoán dựa trên biểu diễn — một predictor không đạt yêu cầu chưa chứng minh cả lớp biểu diễn–giải mã đó không đạt. [[2026-11-27_radar_A_Hierarchy_of_Risk_Certificat|nguồn]]
 - 'LLM Complexity': nhìn suy luận của LLM qua lăng kính lý thuyết độ phức tạp tính toán. [[2026-11-21_radar_LLM_Complexity_Towards_a_Compu|nguồn]]
 - DL101: năng lực biểu diễn của mạng nơ-ron — tổng quan các định lý xấp xỉ phổ quát (Cybenko, Funahashi, Hornik & Leshno). [[2026-11-21_radar_DL101_The_Representation_Capab|nguồn]]

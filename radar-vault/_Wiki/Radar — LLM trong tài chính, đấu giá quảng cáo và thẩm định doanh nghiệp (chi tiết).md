@@ -19,7 +19,7 @@ updated: 2026-12-04
 7 bài arXiv về dùng LLM và agent trong tài chính, quảng cáo và thẩm định.
 
 - Mô hình suy luận nhỏ (4–14B) mất giá trị ở đâu khi đặt giá thầu quảng cáo: ngân sách, đọc đường cong thắng hay suy luận (dữ liệu đóng phiên eBay)? [[2026-11-28_radar_Budget_Readout_or_Reasoning_Wh|nguồn]]
-- Kiểm toán 1.000 thương hiệu B2B SaaS: LLM nêu được tên thương hiệu chưa chắc phân loại đúng; [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|Gemma 4]] 12B không truy xuất chỉ gợi ra 510 thương hiệu (51%) từ prompt theo danh mục. [[2026-11-28_radar_Brand_Recall_and_Category_Accu|nguồn]]
+- [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|Kiểm toán]] 1.000 thương hiệu B2B SaaS: LLM nêu được tên thương hiệu chưa chắc phân loại đúng; [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|Gemma 4]] 12B không truy xuất chỉ gợi ra 510 thương hiệu (51%) từ prompt theo danh mục. [[2026-11-28_radar_Brand_Recall_and_Category_Accu|nguồn]]
 - RL tự giám sát với mục tiêu cắt cho quản lý danh mục đầu tư có nhận biết rủi ro. [[2026-11-27_radar_Self-supervised_Clipped-object|nguồn]]
 - Tách lợi ích của số hoá và kiểm thử tất định khỏi đóng góp thật của agent LLM trong thẩm định mô hình ngân hàng — so với làm tay dễ gán nhầm công cho agent. [[2026-11-24_radar_Separating_Automation_Gains_fr|nguồn]]
 - Kiểm toán thước đo FinReason Cup 2026 Task 3 (dữ liệu XBRL) bằng hệ luật tất định: phần lớn 'lỗi tính toán' bị chấm thực ra không phải lỗi số học. [[2026-11-24_radar_How_Much_of_a_Calculation-Erro|nguồn]]

@@ -23,7 +23,7 @@ updated: '2026-12-04'
 
 ## Vấn đề
 
-- Kỹ thuật Học tăng cường với phần thưởng xác minh được ([[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|RLVR]]) khiến mô hình suy luận toán học có xu hướng lặp lại đáp án của bài toán cũ thay vì giải toán mới bị biến đổi. · 🗓 2026-12-04
+- Kỹ thuật Học tăng cường với phần thưởng xác minh được ([[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|RLVR]]) khiến mô hình [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|suy luận toán]] học có xu hướng lặp lại đáp án của bài toán cũ thay vì giải toán mới bị biến đổi. · 🗓 2026-12-04
 - Coding agent đạt tỷ lệ vượt qua bài kiểm tra (test-passing) cao nhưng tỷ lệ sẵn sàng hợp nhất mã nguồn (Merge-Ready) lại cực thấp và thường tạo ra lỗi ngầm (silent errors). · 🗓 2026-12-04
 - Sự tập trung chú ý (attention localization) cải thiện không đồng nghĩa với việc VLM nâng cao khả năng căn chỉnh thị giác (visual grounding); giao tiếp ẩn (latent communication) giữa các LLM agent kém hiệu quả hơn giao tiếp bằng văn bản công khai. · 🗓 2026-12-04
 

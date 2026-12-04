@@ -25,7 +25,7 @@ updated: '2026-09-11'
 
 - OmniVoice hỗ trợ nhân bản giọng nói (voice cloning) chất lượng cao cho hơn 600 ngôn ngữ với tốc độ xử lý cực nhanh.
 - [[NVIDIA]] ra mắt PersonaPlex, mô hình hội thoại song công (full-duplex) cho phép kiểm soát giọng nói và vai trò theo thời gian thực.
-- Các ứng dụng dịch thuật và chuyển văn bản cục bộ (local-first) như Koharu (dịch manga), OpenWhispr và Vibe (sử dụng Whisper/Parakeet ngoại tuyến) bảo vệ tối đa quyền riêng tư.
+- Các ứng dụng dịch thuật và chuyển văn bản cục bộ (local-first) như Koharu (dịch manga), OpenWhispr và [[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source|Vibe]] (sử dụng Whisper/Parakeet ngoại tuyến) bảo vệ tối đa quyền riêng tư.
 - OpenMed cung cấp khả năng trích xuất [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án|dữ liệu lâm sàng]] và xóa thông tin định danh y tế (PII) cục bộ trên thiết bị Apple Silicon và Android.
 
 ## Chi tiết

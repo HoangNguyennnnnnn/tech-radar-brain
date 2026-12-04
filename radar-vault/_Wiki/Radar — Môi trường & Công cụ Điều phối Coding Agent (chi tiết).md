@@ -16,7 +16,7 @@ updated: 2026-10-25
 
 ## Tổng hợp đầy đủ
 
-Sự phát triển của các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] (coding agents) kéo theo nhu cầu quản lý giao diện, phiên làm việc và ngữ cảnh (context). 
+Sự phát triển của các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] ([[Radar — Kinh tế học và Kỹ thuật Sinh Mã nguồn với AI Agent|coding agents]]) kéo theo nhu cầu quản lý giao diện, phiên làm việc và ngữ cảnh (context). 
 - **ds-[[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]-remote (Bài 1):** Giải pháp mạng P2P độ trễ thấp, mã hóa đầu cuối cho phép điều khiển từ xa DeepSeek Harness và CodeX từ thiết bị di động hay trình duyệt Web mà vẫn giữ nguyên không gian làm việc trên máy trạm.
 - **[[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM|dsh-context]] (Bài 10) & billion-context (Bài 56):** Cung cấp bộ công cụ trực quan hóa ngữ cảnh và thuật toán nén ngữ cảnh phân cấp theo chuỗi thời gian. Billion-context hỗ trợ giữ tỷ lệ hit cache 95–97% cho các phiên làm việc dài hàng tháng mà chỉ cần cửa sổ ngữ cảnh 100K token.
 - **Ghostex (Bài 31) & [[Radar — Môi trường & Công cụ Điều phối Coding Agent|Codync]] (Bài 22):** Không gian làm việc native viết bằng Rust (GPUI) cho phép chạy hàng chục agent đồng thời, chuyển đổi model linh hoạt và kết nối tới ứng dụng di động iOS/Android để theo dõi tiến độ.

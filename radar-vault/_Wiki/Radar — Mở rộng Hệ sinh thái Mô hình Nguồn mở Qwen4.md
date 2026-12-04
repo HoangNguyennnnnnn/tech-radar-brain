@@ -1,0 +1,26 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
+aliases: ["Qwen4-35B-A3B", "Qwen4-Max", "vLLM", "Qwen Cloud", "Mã nguồn mở"]
+updated: 2026-12-04
+status: draft
+source_count: 1
+---
+
+# Mở rộng Hệ sinh thái Mô hình Nguồn mở Qwen4
+
+> 📄 Thông tin · 1 nguồn · 🗓 🆕 Mới 2026-12-04
+
+## Điểm chính
+
+- Qwen chính thức phát hành trọng số mô hình Qwen4-35B-A3B trên định dạng Hugging Face Transformers.
+- Mô hình tương thích hoàn toàn với các hạ tầng suy luận phổ biến như vLLM, SGLang và TokenSpeed.
+- Kiến trúc Qwen4 hướng tới tối ưu hóa suy luận hiệu quả, đặc biệt cho việc tự triển khai nội bộ (self-hosted).
+- Dòng mô hình Qwen4 bao gồm phiên bản cờ đầu Qwen4-Max chuyên xử lý các tác vụ agent dài hạn với chi phí tối ưu.
+
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Mở rộng Hệ sinh thái Mô hình Nguồn mở Qwen4 (chi tiết)|Mở rộng Hệ sinh thái Mô hình Nguồn mở Qwen4 — chi tiết]]
+
+## Nguồn (1)
+- [[2026-12-04_radar_Qwen4-35B-A3B|Qwen4-35B-A3B]] · [link](https://huggingface.co/Qwen/Qwen4-35B-A3B) · 📅 Fri, 04 Dec 2026 02:12:12 +0000

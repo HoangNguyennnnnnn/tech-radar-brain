@@ -19,14 +19,14 @@ updated: 2026-12-04
 Một tin và 11 bài arXiv về nhận dạng và hiểu hình ảnh, video.
 
 - DuSAM: backbone nhận dạng thị giác lấy bộ nhớ liên kết hai kho (làm việc + dài hạn) làm nguyên lý tổ chức. [[2026-11-27_radar_Memory_as_the_Backbone_A_Dual-|nguồn]]
-- LGCount: diffusion dẫn bằng bố cục cho [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|đếm vật thể]] zero-shot — chỉ rõ đếm gì, ở vùng nào, bỏ qua vật gây nhiễu nào. [[2026-11-27_radar_LGCount_Layout-Guided_Diffusio|nguồn]]
+- LGCount: diffusion dẫn bằng bố cục cho [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|đếm vật thể]] zero-shot — chỉ rõ [[Radar — Độ tin cậy của VLM — ảo giác thị giác, biết từ chối, cảm nhận số|đếm]] gì, ở vùng nào, bỏ qua vật gây nhiễu nào. [[2026-11-27_radar_LGCount_Layout-Guided_Diffusio|nguồn]]
 - EgoCARBS: kết hợp video góc nhìn thứ nhất với cảm biến âm chủ động để hiểu hành động trong bếp khi tay rời khỏi khung hình. [[2026-11-27_radar_EgoCARBS_Egocentric_Video_Meet|nguồn]]
 - CoSMo: không gian phổ gọn cho chuyển động cơ thể trong video — mỗi chuyển động là một mã để so sánh, chỉnh, chuyển sang người khác, nội suy mà không cần huấn luyện. [[2026-11-27_radar_CoSMo_A_Compact_Spectral_Space|nguồn]]
 - Phát hiện người đi bộ bền vững khi phương thức bất định (RGB ban ngày + hồng ngoại nhiệt ban đêm cho giám sát 24 giờ). [[2026-11-21_radar_Robust_Pedestrian_Detection_wi|nguồn]]
 - Nhận dạng chữ trong cảnh với từ vựng mở (cả từ ngoài từ điển) bằng [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] ảnh giả và margin loss. [[2026-11-21_radar_Open-Vocabulary_Scene_Text_Rec|nguồn]]
 - MV-JEPA: post-train encoder video kiểu JEPA để hiểu xuyên góc nhìn nhờ tận dụng cặp camera. [[2026-11-21_radar_MV-JEPA_Post-Training_Video_En|nguồn]]
 - Sinh chuỗi ánh nhìn vô hạn cho video bằng diffusion tự hồi quy, thay cho bản đồ saliency hay scanpath vốn làm mất chi tiết. [[2026-11-21_radar_Infinite_Gaze_Generation_for_V|nguồn]]
-- Identity World Model: nhận dạng người trong một thế giới tiềm ẩn 'tưởng tượng', gắn danh tính với đặc điểm bền thay vì quần áo, tư thế, góc nhìn. [[2026-11-21_radar_Identity_World_Model_Recognizi|nguồn]]
+- Identity World Model: [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|nhận dạng người]] trong một thế giới tiềm ẩn 'tưởng tượng', gắn danh tính với đặc điểm bền thay vì quần áo, tư thế, góc nhìn. [[2026-11-21_radar_Identity_World_Model_Recognizi|nguồn]]
 - Phân đoạn vật thể ngụy trang trong điều kiện ảnh suy giảm thực tế bằng tách nhân tố nội dung và suy giảm. [[2026-11-21_radar_Beyond_Restoration_Content-Deg|nguồn]]
 - Mô hình nền thị giác có thật sự 'nền tảng' cho phân đoạn ảnh kính hiển vi điện tử dị loại không. [[2026-11-21_radar_Are_Vision_Foundation_Models_F|nguồn]]
 - tamserve (Show HN): theo dõi đối tượng thời gian thực trên camera trực tiếp bằng SAM 3 — gõ 'forklift' là tìm và bám; SAM 3 gốc chỉ ~8 fps và hết bộ nhớ với video dài. [[2026-11-21_radar_Show_HN_Open-source_real-time_|nguồn]]

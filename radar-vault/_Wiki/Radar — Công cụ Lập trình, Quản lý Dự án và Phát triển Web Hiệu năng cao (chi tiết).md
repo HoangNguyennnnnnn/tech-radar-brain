@@ -26,7 +26,7 @@ updated: 2026-09-01
   - **tuicr**: Giao diện dòng lệnh (TUI) hỗ trợ review code với phím tắt Vim, hiển thị diff liên tục kiểu GitHub và hỗ trợ xuất kết quả lên GitHub, GitLab, Bitbucket.
   - **Helix**: Trình soạn thảo văn bản modal hiện đại viết bằng Rust, lấy cảm hứng từ Kakoune và Neovim, tích hợp sẵn LSP và tree-sitter.
   - **vgpu**: Thư viện WebGPU dạng mô-đun cho TypeScript, hỗ trợ import shader có định dạng kiểu dữ liệu tĩnh (.wgsl) và chạy đồng nhất trên trình duyệt lẫn Node headless.
-  - **Neon**: Nền tảng cơ sở dữ liệu [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] không máy chủ (serverless), phân tách lớp lưu trữ và tính toán để hỗ trợ tự động co giãn ([[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|autoscaling]]) và phân nhánh cơ sở dữ liệu giống như phân nhánh code.
+  - **Neon**: Nền tảng cơ sở dữ liệu [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] không máy chủ ([[Radar — Công cụ Phát triển và Triển khai Ứng dụng|serverless]]), phân tách lớp lưu trữ và tính toán để hỗ trợ tự động co giãn ([[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|autoscaling]]) và phân nhánh cơ sở dữ liệu giống như phân nhánh code.
 
 ---
 

@@ -24,7 +24,7 @@ updated: 2026-12-04
 - Phần thưởng theo từng khẳng định cho agent chăm sóc khách hàng: khoảng 1/4 khẳng định trong câu trả lời của nhân viên thiếu căn cứ đầy đủ trong KB và log tool, nên coi chúng là khẳng định cần kiểm chứng thay vì đáp án để bắt chước. [[2026-11-28_radar_Learning_from_Unreliable_Opera|nguồn]]
 - PRIOR: lập luận trước khi gọi tool trong dữ liệu SFT ảnh hưởng tới việc giữ kỹ năng dùng tool khi chuyển sang RL. [[2026-11-27_radar_PRIOR_Pre-Call_Reasoning_in_SF|nguồn]]
 - Học 'cái gì' và học 'cách nào': tách năng lực giải nhiệm vụ khỏi năng lực dùng giao diện ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]) trong huấn luyện agent. [[2026-11-27_radar_Learning_What_vs_Learning_How_|nguồn]]
-- FEAST: lấy mẫu thích ứng công bằng và hiệu quả cho học [[Radar — Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực|on-policy]] không theo nhiệm vụ — phân bổ ngân sách rollout giữa các năng lực khác nhau. [[2026-11-27_radar_FEAST_Fair_and_Efficient_Adapt|nguồn]]
+- FEAST: lấy mẫu thích ứng [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|công bằng]] và hiệu quả cho học [[Radar — Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực|on-policy]] không theo nhiệm vụ — phân bổ ngân sách rollout giữa các năng lực khác nhau. [[2026-11-27_radar_FEAST_Fair_and_Efficient_Adapt|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về dữ liệu và chia điểm thưởng khi huấn luyện agent ngôn ngữ.

@@ -36,6 +36,7 @@ _(chưa tổng hợp — xem nguồn bên dưới)_
 - [[2026-12-04_radar_LLM_Benchmark_Compression_via_|LLM Benchmark Compression via Maximum Independent Set Prompt Selection on Proximity Graphs]] · [link](https://arxiv.org/abs/2606.01400) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt]]
 - [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức]]
 - [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp (chi tiết)]]
 - [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp]]

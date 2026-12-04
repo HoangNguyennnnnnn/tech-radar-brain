@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - ArtCraft
 - UniMate
 - AutoShorts
 - SIGGRAPH Asia 2026
-updated: '2026-11-02'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-11-02'
 ---
 
 # Sáng tạo Đồ họa, Hoạt ảnh và Video bằng AI
@@ -24,7 +24,7 @@ source_count: 3
 - Ứng dụng AI vào quy trình sáng tạo nghệ thuật, hoạt họa 3D và sản xuất video ngắn đang ngày càng trở nên trực quan và dễ kiểm soát.
 - ArtCraft hoạt động như một "IDE dành cho nghệ sĩ", cho phép dàn dựng cảnh 3D, tạo dáng nhân vật và chuyển đổi hình ảnh thành lưới 3D (mesh).
 - UniMate (được chấp nhận tại SIGGRAPH Asia 2026) là mô hình thống nhất đầu tiên có khả năng tạo hoạt ảnh cho nhiều loại khung xương dị biệt.
-- AutoShorts hỗ trợ tự động hóa quy trình cắt ghép video dài thành các clip ngắn định dạng dọc (9:16) kèm theo xếp hạng độ lan truyền bằng AI.
+- AutoShorts hỗ trợ tự động hóa quy trình cắt ghép video dài thành các [[Radar — Ứng dụng AI trong Y tế và Sức khỏe Tâm thần|clip]] ngắn định dạng dọc (9:16) kèm theo xếp hạng độ lan truyền bằng AI.
 
 ## Chi tiết
 

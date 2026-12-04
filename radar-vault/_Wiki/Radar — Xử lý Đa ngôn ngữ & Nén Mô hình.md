@@ -24,7 +24,7 @@ updated: 2026-12-04
 ## Điểm chính
 
 - Nghiên cứu MTEB nhóm ngôn ngữ Slavic hé lộ sự thiếu hụt dữ liệu trầm trọng, khiến việc đánh giá mô hình nhúng [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] dễ bị sai lệch.
-- Chắt lọc kiến thức (KD) trên VLM đa ngôn ngữ giúp giảm một nửa kích thước bộ mã hóa văn bản nhưng vẫn duy trì hoặc cải thiện độ ổn định truy xuất.
+- Chắt lọc kiến thức (KD) trên VLM [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] giúp giảm một nửa kích thước bộ mã hóa văn bản nhưng vẫn duy trì hoặc cải thiện độ ổn định truy xuất.
 - Hol-PCFG tái cấu trúc việc tính điểm luật PCFG thành mô hình quan hệ đại số trên không gian hình xuyến (torus), giảm 99,94% tham số tính điểm.
 
 ## Chi tiết

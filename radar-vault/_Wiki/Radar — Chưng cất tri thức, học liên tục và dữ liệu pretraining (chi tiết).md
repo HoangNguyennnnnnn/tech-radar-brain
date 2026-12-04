@@ -20,7 +20,7 @@ updated: 2026-12-04
 
 - [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|Chưng cất on-policy]] từ nhiều mô hình chuyên gia đa phương thức: khởi tạo mô hình học trò tốt là then chốt, công thức đơn giản là đủ. [[2026-11-28_radar_Strong_Starts_Simple_Recipes_U|nguồn]]
 - Chuyển năng lực suy luận từ mô hình lớn sang nhỏ bằng chiếu vector [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả|Chain-of-Thought]] giữa hai mô hình, giữ cả hai đóng băng. [[2026-11-28_radar_Lightweight_Reasoning_Transfer|nguồn]]
-- Chưng cất on-policy thích ứng cho agent dài hạn: thu thập để phủ tình huống, phát lại có bằng chứng từ lịch sử (prefix replay) thay vì luôn chạy rollout mới tốn kém. [[2026-11-28_radar_Collect_for_Coverage_Replay_wi|nguồn]]
+- [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|Chưng cất on-policy]] thích ứng cho agent dài hạn: thu thập để phủ tình huống, phát lại có bằng chứng từ lịch sử (prefix replay) thay vì luôn chạy rollout mới tốn kém. [[2026-11-28_radar_Collect_for_Coverage_Replay_wi|nguồn]]
 - Hai thang thời gian của quên khi [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]]: hành vi bị ức chế nhanh, còn biểu diễn trôi chậm. [[2026-11-27_radar_Two_Timescales_of_Forgetting_i|nguồn]]
 - Học tuần tự tri thức khái niệm để dẫn dắt học liên tục, cân bằng giữa tiếp thu mới và giữ kiến thức cũ. [[2026-11-27_radar_Sequentially_Acquiring_Concept|nguồn]]
 - Search-Native Pretraining: đưa năng lực dùng công cụ tìm kiếm vào ngay từ pretraining thay vì chỉ thêm ở post-training. [[2026-11-24_radar_Search_From_the_Start_Search-N|nguồn]]
@@ -33,7 +33,7 @@ updated: 2026-12-04
 
 - Chưng cất mạch suy luận bên trong của mô hình thầy sang mô hình trò, thay vì chỉ khớp phân phối đầu ra [[2026-12-03_radar_Distilling_Model-Inherent_Reas|nguồn]]
 - ECR-LoRA: học tăng dần lớp không cần lưu dữ liệu cũ cho ViT, dùng một LoRA lõi tiến hoá và các LoRA bổ sung [[2026-12-03_radar_ECR-LoRA_Evolving_Core_LoRA_an|nguồn]]
-- Thuộc tính nào của bản cập nhật quyết định mức quên khi fine-tune LoRA: kiểm tra lại khẳng định 'KL là chỉ báo nhất quán' bằng cách đổi optimizer, giữ nguyên nhiệm vụ, mô hình, adapter [[2026-12-03_radar_What_Predicts_Forgetting_in_Lo|nguồn]]
+- Thuộc tính nào của bản cập nhật quyết định mức quên khi [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] LoRA: kiểm tra lại khẳng định 'KL là chỉ báo nhất quán' bằng cách đổi optimizer, giữ nguyên nhiệm vụ, mô hình, adapter [[2026-12-03_radar_What_Predicts_Forgetting_in_Lo|nguồn]]
 - MoE cho học liên tục đa phương thức: khi số nhiệm vụ tăng, phần tham số chung thành nút cổ chai gây quên; đề xuất trộn chuyên gia theo độ tự tin [[2026-12-03_radar_Mixing_Expertise_with_Confiden|nguồn]]
 - Nên đưa nhãn khan hiếm vào hàm mất mát tương phản hay đợi sau tiền huấn luyện không nhãn: so sánh công bằng khi cùng tính toán và đánh giá sát thực tế [[2026-12-03_radar_Where_Do_Scarce_Labels_Belong_|nguồn]]
 

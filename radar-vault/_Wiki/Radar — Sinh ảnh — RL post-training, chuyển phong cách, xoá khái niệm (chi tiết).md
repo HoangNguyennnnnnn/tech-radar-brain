@@ -19,7 +19,7 @@ updated: 2026-12-04
 11 bài arXiv về mô hình sinh ảnh.
 
 - TIDIER: căn chỉnh mô hình text-to-image bằng phát hiện, diễn giải và sửa nội dung thù ghét có tri thức dẫn đường — thay cho lọc đầu cuối vốn kiểm duyệt quá mức. [[2026-12-01_radar_TIDIER_Text-to-Image_Alignment|nguồn]]
-- RL post-training thực sự dạy gì cho mô hình [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm|text-to-image]]? Flow-GRPO nâng GenEval của SD3.5-M từ 0,63 lên 0,95 — bài đo bao nhiêu phần đã có sẵn trong mẫu của mô hình gốc. [[2026-11-27_radar_What_Does_RL_Post-Training_Tea|nguồn]]
+- RL [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]] thực sự dạy gì cho mô hình [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm|text-to-image]]? [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm|Flow-GRPO]] nâng GenEval của SD3.5-M từ 0,63 lên 0,95 — bài đo bao nhiêu phần đã có sẵn trong mẫu của mô hình gốc. [[2026-11-27_radar_What_Does_RL_Post-Training_Tea|nguồn]]
 - Lý giải mode collapse trong mô hình khuếch tán và flow dưới classifier-free guidance. [[2026-11-27_radar_Understanding_Mode_Collapse_in|nguồn]]
 - StyleID++: truy xuất phong cách tách khỏi vị trí, giữ nhất quán cấu trúc trên nhiều kiến trúc diffusion — chuyển phong cách bằng attention injection có lỗi do tín hiệu vị trí. [[2026-11-27_radar_StyleID_Position-Decoupled_and|nguồn]]
 - Chọn token ảnh bằng suy luận MAP với cùng [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|tokenizer]] — gán mã gần nhất độc lập cho từng [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] không tối ưu cho bộ giải mã. [[2026-11-27_radar_Same_Tokenizer_Better_Tokens_C|nguồn]]
@@ -28,7 +28,7 @@ updated: 2026-12-04
 - Z-Erase: xoá khái niệm cho diffusion transformer một luồng (single-stream) — cơ chế an toàn gỡ khái niệm không mong muốn khỏi mô hình text-to-image. [[2026-11-21_radar_Z-Erase_Enabling_Concept_Erasu|nguồn]]
 - StyleQoRA: LoRA nhận biết chất lượng cho chỉnh sửa ảnh đa phong cách với ít mẫu. [[2026-11-21_radar_StyleQoRA_Quality-Aware_Low-Ra|nguồn]]
 - 'Show, Don't Tell': biến suy luận tiềm ẩn thành chính quá trình sinh ảnh, cho mô hình text-to-image suy luận và tinh chỉnh ngay trong lúc sinh. [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|nguồn]]
-- CalibCache: hiệu chỉnh động lực đặc trưng giữa bước cache và bước tính đầy đủ cho diffusion transformer, giữ chất lượng khi tăng tốc sinh ảnh. [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|nguồn]]
+- CalibCache: hiệu chỉnh động lực [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] giữa bước cache và bước tính đầy đủ cho diffusion transformer, giữ chất lượng khi tăng tốc sinh ảnh. [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 6 bài arXiv (3/12) về tăng tốc, gỡ học và chỉnh sửa trong mô hình sinh ảnh.

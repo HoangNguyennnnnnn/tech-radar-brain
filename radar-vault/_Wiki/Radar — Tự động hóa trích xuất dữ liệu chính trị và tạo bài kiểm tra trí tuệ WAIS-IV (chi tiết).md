@@ -17,7 +17,7 @@ updated: 2026-12-04
 ## Tổng hợp đầy đủ
 
 - **Trích xuất tiểu sử chính trị (Bài 18):** Tự động hóa quá trình xây dựng tập dữ liệu chính trị học quy mô lớn. Giai đoạn Synthesis dùng Agentic LLM tìm kiếm, lọc và tổng hợp thông tin mật độ cao từ mạng; giai đoạn Coding chuyển đổi thông tin này thành bảng dữ liệu cấu trúc, giúp loại bỏ định kiến khi mô hình đọc trực tiếp các tài liệu dài [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]].
-- **Tạo đề thi nhận thức [[Radar — Tự động hóa trích xuất dữ liệu chính trị và tạo bài kiểm tra trí tuệ WAIS-IV|WAIS-IV]] (Bài 12):** Giải quyết tình trạng lặp lại đề thi làm ảnh hưởng đến kết quả đánh giá trí tuệ ở người và mô hình nền tảng. Hệ thống tạo ra các hình thức bài thi mới cho 15 subtest của WAIS-IV, cho phép tạo ra $6.27 \times 10^{60}$ bộ câu hỏi khác nhau từ 280 mục tiêu, hỗ trợ đánh giá chính xác tác động của việc tiếp xúc lặp lại (repeated exposure).
+- **Tạo đề thi nhận thức [[Radar — Tự động hóa trích xuất dữ liệu chính trị và tạo bài kiểm tra trí tuệ WAIS-IV|WAIS-IV]] (Bài 12):** Giải quyết tình trạng lặp lại đề thi làm ảnh hưởng đến kết quả đánh giá trí tuệ ở người và mô hình nền tảng. Hệ thống tạo ra các hình thức bài thi mới cho 15 subtest của [[Radar — Tự động hóa trích xuất dữ liệu chính trị và tạo bài kiểm tra trí tuệ WAIS-IV|WAIS-IV]], cho phép tạo ra $6.27 \times 10^{60}$ bộ câu hỏi khác nhau từ 280 mục tiêu, hỗ trợ đánh giá chính xác tác động của việc tiếp xúc lặp lại (repeated exposure).
 
 ---
 

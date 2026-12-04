@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 Một tin và 9 bài arXiv về [[Radar — Sinh video, chuyển động và nội dung 3D|sinh video]], chuyển động và nội dung 3D.
 
-- PoVi: benchmark và khung agentic sinh video từ thơ, có tri thức văn hoá–lịch sử và hiểu ẩn dụ. [[2026-11-28_radar_PoVi_Agentic_Poetry-to-Video_G|nguồn]]
+- PoVi: benchmark và khung agentic [[Radar — Sinh video, chuyển động và nội dung 3D|sinh video]] từ thơ, có tri thức văn hoá–lịch sử và hiểu ẩn dụ. [[2026-11-28_radar_PoVi_Agentic_Poetry-to-Video_G|nguồn]]
 - NeurCo (Neural Rendering Compiler): biến mô hình sinh video thành renderer lập trình được, với giao diện điều khiển dự đoán được như HTML/CSS hay Blender. [[2026-11-28_radar_Neural_Rendering_Compiler_Gene|nguồn]]
 - LLMVC: nén video sinh tạo có LLM dẫn đường, tách ngữ nghĩa cấp cao khỏi chi tiết hình ảnh dày. [[2026-11-27_radar_LLMVC_Large_Language_Model-Gui|nguồn]]
 - JetDiffusion: đẩy tốc độ sinh video bằng [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|sparse attention]] lượng tử NVFP4 huấn luyện được (VSQA) cùng kernel suy luận riêng. [[2026-11-27_radar_JetDiffusion_Pushing_the_Speed|nguồn]]

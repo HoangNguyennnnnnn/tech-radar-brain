@@ -24,7 +24,7 @@ Một tin và 6 bài arXiv về hệ nhiều agent LLM phối hợp.
 - CypherMAS: benchmark độ tin cậy định tuyến tin nhắn và gọi tool trong hệ đa agent LLM, tách riêng khỏi độ khó của tác vụ mở. [[2026-11-27_radar_CypherMAS_Benchmarking_Routing|nguồn]]
 - Agent cấp trên có làm đúng việc? Đo 'toàn vẹn vai trò' khi agent cấp cao biến báo cáo của subagent thành câu trả lời cuối trong hệ đa agent. [[2026-11-24_radar_Do_Senior_Agents_Do_Their_Job_|nguồn]]
 - HEDGE: bộ nhớ siêu đồ thị có cổng giúp tranh luận đa agent mở rộng được, giữ và tìm lại lập luận qua nhiều vòng. [[2026-11-21_radar_HEDGE_Gated_Hypergraph_Memory_|nguồn]]
-- [[Hugging Face]] mở loạt bài 'Swarms, Flocks, Gangs': cách xây, huấn luyện và đánh giá hệ đa agent — phần 1 về swarm và huấn luyện agent giao tiếp với nhau. [[2026-11-27_radar_Swarms_Flocks_Gangs_How_to_bui|nguồn]]
+- [[Hugging Face]] mở loạt bài 'Swarms, Flocks, Gangs': cách xây, huấn luyện và đánh giá hệ đa agent — phần 1 về [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|swarm]] và huấn luyện agent giao tiếp với nhau. [[2026-11-27_radar_Swarms_Flocks_Gangs_How_to_bui|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về cách các agent tranh luận, thiết kế workflow và giao tiếp với nhau.

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Xu hướng thị trường Công nghệ-AI
 source_count: 7
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-17'
+updated: '2026-12-04'
 ---
 
 # Đầu tư, Nhân sự & Xu hướng thị trường Công nghệ/AI
@@ -38,6 +38,7 @@ updated: '2026-07-17'
 - [[2026-07-17_radar_AI_power_binge_delivers_best_h|AI power binge delivers best half since 2022 for climate tech venture funding]] · [link](https://www.theregister.com/ai-and-ml/2026/07/16/ai-power-binge-delivers-best-half-since-2022-for-climate-tech-venture-funding/5272401) · 📅 Thu, 16 Jul 2026 14:05:25 +0200
 
 ## Liên quan
+- [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]]
 - [[Radar — Đầu tư và Xu hướng Thị trường AI (chi tiết)]]
 - [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp (chi tiết)]]
 - [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ]]
